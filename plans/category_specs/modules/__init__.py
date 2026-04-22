@@ -82,6 +82,7 @@ from .axioms import (
     _WithOrderedGeneratingSet,
 )
 from .homsets import RModuleHomsets, _RModMorphisms
+from .specialized import _NamedModules
 
 if TYPE_CHECKING:
     from sage.matrix.matrix0 import Matrix
@@ -577,6 +578,11 @@ class Modules(Category_module):
     # Constructors
     # ------------------------------------------------------------------
 
+    @cached_method
+    def NamedModules(self):
+        r"""Return the named Sage module constructor collector over ``self.base_ring()``."""
+        return _NamedModules(self)
+
     def zero_module(self) -> RModule: ...
 
     def R(self) -> FreeModule:
@@ -696,6 +702,13 @@ class Modules(Category_module):
         def FinitelyPresented(self):
             return self._with_axiom("FinitelyPresented")
 
+        ## Named Sage-backed constructors
+
+        @cached_method
+        def NamedModules(self):
+            r"""Return the named Sage module constructor collector over this base ring."""
+            return _NamedModules(self)
+
         ## Functorial constructions
 
         @cached_method
@@ -754,7 +767,6 @@ class Modules(Category_module):
     # ------------------------------------------------------------------
 
     RIdeals = _RIdeals
-
     # ------------------------------------------------------------------
     # Axiomatic subcategories — ring properties
     # ------------------------------------------------------------------
