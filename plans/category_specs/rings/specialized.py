@@ -36,10 +36,10 @@ from sage.categories.rings import Rings as SageRings
 from sage.categories.unique_factorization_domains import (
     UniqueFactorizationDomains as SageUniqueFactorizationDomains,
 )
+from sage.matrix.matrix_space import MatrixSpace
 from sage.misc.abstract_method import abstract_method
 from sage.misc.cachefunc import cached_method
 from sage.misc.lazy_import import LazyImport
-from sage.matrix.matrix_space import MatrixSpace
 from sage.rings.abc import ComplexBallField as SageComplexBallField
 from sage.rings.abc import ComplexDoubleField as SageComplexDoubleField
 from sage.rings.abc import ComplexField as SageComplexField
@@ -1201,14 +1201,11 @@ class _AlgebraicFields(Category_singleton):
         def polynomial_root(self, poly, interval, multiplicity=1): ...
 
 
-class _NamedRings(Category_singleton):
-    r"""Facade for Sage's named ring constructors and named singleton rings."""
+class _NamedRings:
+    r"""Constructor collector for Sage's named ring entry points."""
 
-    def _repr_object_names(self) -> str:
-        return "named Sage rings and ring constructors"
-
-    def super_categories(self) -> list[Any]:
-        return [Rings()]
+    def __repr__(self) -> str:
+        return "named Sage ring constructors"
 
     def __contains__(self, R: Any) -> bool:
         if isinstance(R, MatrixSpace):

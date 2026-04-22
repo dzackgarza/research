@@ -25,20 +25,18 @@ from ._selectors import (
     _RingSubcategorySelectors,
 )
 from .constructions import (
+    _MatrixAlgebras,
     _Quotients,
     _RingsOver,
     _RingsUnder,
     _Subobjects,
     _Subquotients,
 )
-from .constructions import _MatrixAlgebras
 from .specialized import (
     _CC,
     _QQ,
-    _Qp,
     _RR,
     _ZZ,
-    _Zp,
     _AlgebraicallyClosedFields,
     _ArchimedeanGlobalFields,
     _CommutativeRings,
@@ -68,12 +66,14 @@ from .specialized import (
     _PowerSeriesRings,
     _PrincipalIdealDomains,
     _PuiseuxSeriesRings,
+    _Qp,
     _QuadraticNumberFields,
     _QuotientFields,
     _ReducedRings,
     _TopologicalRings,
     _UniqueFactorizationDomains,
     _ValuedRings,
+    _Zp,
 )
 
 if TYPE_CHECKING:
