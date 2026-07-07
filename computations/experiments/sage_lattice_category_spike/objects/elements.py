@@ -66,5 +66,10 @@ class SyntheticLatticeElement(ElementCarrier, Element):
                 return self.parent().b(self, other)
             case SyntheticLatticeElement():
                 raise ValueError("Elements must belong to the same lattice")
-            case _:
+            case _ if other in QQ:
                 return self._lmul_(other)
+            case _:
+                assert False, (
+                    f"unsupported operand for *: SyntheticLatticeElement and "
+                    f"{type(other).__name__}"
+                )

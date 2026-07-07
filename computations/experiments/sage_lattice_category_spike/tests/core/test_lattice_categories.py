@@ -459,6 +459,12 @@ def test_lattice_element_pairs_through_the_star_operator():
     with pytest.raises(ValueError):
         e * A2.gen(0)
 
+    # unsupported operand types hit assert never
+    with pytest.raises(AssertionError):
+        e * "not a scalar"
+    with pytest.raises(AssertionError):
+        e * [1, 2]
+
 
 def test_discriminant_group_element_pairs_through_the_star_operator():
     r"""
@@ -480,6 +486,12 @@ def test_discriminant_group_element_pairs_through_the_star_operator():
     D2 = Lattice(matrix(ZZ, 1, 1, [5]), label="<5>").discriminant_group()
     with pytest.raises(ValueError):
         g * D2.gen(0)
+
+    # unsupported operand types hit assert never
+    with pytest.raises(AssertionError):
+        g * "not a scalar"
+    with pytest.raises(AssertionError):
+        g * (QQ(1) / 3)  # non-integer rational is not valid for torsion groups
 
 
 def test_explicit_isometries_act_on_discriminant_groups():

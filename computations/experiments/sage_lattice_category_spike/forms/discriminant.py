@@ -262,8 +262,13 @@ class SyntheticDiscriminantGroupElement(Element):
                 return self.parent().b(self, other)
             case SyntheticDiscriminantGroupElement():
                 raise ValueError("Elements must belong to the same discriminant form")
-            case _:
+            case _ if other in ZZ:
                 return self._lmul_(other)
+            case _:
+                assert False, (
+                    f"unsupported operand for *: SyntheticDiscriminantGroupElement and "
+                    f"{type(other).__name__}"
+                )
 
     def __hash__(self):
         return hash((self.parent(), tuple(self.coefficient_vector())))
