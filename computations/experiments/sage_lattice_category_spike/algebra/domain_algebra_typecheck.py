@@ -26,8 +26,8 @@ Notable coherence facts the types already enforce, on purpose:
 from __future__ import annotations
 
 from .domain_algebra import (
-    DiscriminantOrthogonalGroup,
     DiscriminantFormElement,
+    DiscriminantOrthogonalGroup,
     ExactScalar,
     GramMatrix,
     Lattice,

@@ -435,7 +435,8 @@ def test_lattice_element_pairs_through_the_star_operator():
     r"""
     Issue #2: ``v * w`` computes the bilinear pairing ``b(v, w)``;
     ``v * v`` computes the quadratic form ``q(v) = b(v, v)``.
-    Scalar multiplication still works in both directions.
+    Scalar multiplication works for R-scalars (ZZ) and S-scalars (QQ)
+    via base change to ``M ⊗_R S``.
     """
     U = Lattice("U", label="U")
     e, f = U.gens()
@@ -443,8 +444,15 @@ def test_lattice_element_pairs_through_the_star_operator():
     for name in ("inner_product", "dot_product", "norm", "hermitian_inner_product"):
         assert not hasattr(e, name)
 
-    # scalar multiplication: both directions
+    # R-scalar action (n ∈ ZZ): result stays in L
     assert 2 * e == U([2, 0]) and e * 2 == U([2, 0])
+
+    # S-scalar action (q ∈ QQ \ ZZ): base change to L_QQ
+    s = QQ(1) / 3
+    result = e * s
+    assert result.parent().base_ring() is QQ
+    assert result.parent().rank() == U.rank()
+    assert tuple(result.coefficient_vector()) == (QQ(1) / 3, 0)
 
     # pairing via * (issue #2)
     assert e * f == 1 and f * e == 1
@@ -454,16 +462,24 @@ def test_lattice_element_pairs_through_the_star_operator():
     # b() and q() still work and agree with *
     assert e.b(f) == e * f and (e + f).q() == (e + f) * (e + f)
 
-    # cross-lattice pairing raises
+    # different-parent lattice element: assertion error (not ValueError)
     A2 = Lattice("A2", label="A2")
-    with pytest.raises(ValueError):
+    with pytest.raises(AssertionError):
         e * A2.gen(0)
+
+    # unsupported operand types hit assert_never
+    with pytest.raises(AssertionError):
+        e * "not a scalar"
+    with pytest.raises(AssertionError):
+        e * [1, 2]
 
 
 def test_discriminant_group_element_pairs_through_the_star_operator():
     r"""
     Issue #2 (discriminant side): ``x * y`` computes ``b(x, y)``
     on ``SyntheticDiscriminantGroupElement`` with strict same-parent identity.
+    R-scalar action (ZZ) stays in D; S-scalar (QQ) base-changes to
+    ``D ⊗_ZZ QQ = 0`` (torsion killed by localization).
     """
     L = Lattice(matrix(ZZ, 1, 1, [3]), label="<3>")
     D = L.discriminant_group()
@@ -473,13 +489,22 @@ def test_discriminant_group_element_pairs_through_the_star_operator():
     assert g.q() == g * g  # q() agrees with *
     assert D.b(g, g) == g * g  # parent b() agrees with *
 
-    # scalar multiplication still works
+    # R-scalar action (n ∈ ZZ): result stays in D
     assert 2 * g == D([2]) and g * 2 == D([2])
 
-    # cross-parent pairing raises
+    # S-scalar action (q ∈ QQ \ ZZ): D ⊗_ZZ QQ = 0, result is zero
+    result = g * (QQ(1) / 3)
+    assert result.parent().invariants() == ()
+    assert result.parent().cardinality() == 1
+
+    # different-parent discriminant element: assertion error
     D2 = Lattice(matrix(ZZ, 1, 1, [5]), label="<5>").discriminant_group()
-    with pytest.raises(ValueError):
+    with pytest.raises(AssertionError):
         g * D2.gen(0)
+
+    # unsupported operand types hit assert_never
+    with pytest.raises(AssertionError):
+        g * "not a scalar"
 
 
 def test_explicit_isometries_act_on_discriminant_groups():
