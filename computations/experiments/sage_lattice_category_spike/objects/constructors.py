@@ -50,8 +50,7 @@ def RootLattice(type_, n=None, negative=False, label=None):
     else:
         letter, n = str(type_).upper(), int(n)
     assert letter in ("A", "D", "E"), (
-        f"RootLattice supports the simply-laced types A/D/E; found {letter!r} "
-        "(B/C/F/G Cartan matrices are not symmetric, hence not Gram matrices)"
+        f"RootLattice supports the simply-laced types A/D/E; found {letter!r} (B/C/F/G Cartan matrices are not symmetric, hence not Gram matrices)"
     )
     gram = matrix(QQ, CartanMatrix([letter, n]))
     if negative:
@@ -77,8 +76,7 @@ def IntegralLatticeGluing(lattices, glue, return_embeddings=False, label="gluing
 
     for glue_vector in glue:
         assert len(glue_vector) == len(lattices), (
-            "each glue vector must provide one discriminant element per lattice; "
-            f"lattices={len(lattices)}, glue_vector={glue_vector}; fix the caller's glue data"
+            f"each glue vector must provide one discriminant element per lattice; lattices={len(lattices)}, glue_vector={glue_vector}; fix the caller's glue data"
         )
         row = [QQ.zero()] * ambient.rank()
         for lattice, start, discriminant_element in zip(lattices, offsets, glue_vector):
@@ -98,8 +96,5 @@ def _embedding_matrix(domain, codomain, start):
     ambient_basis = codomain._rationalization_module().basis()
     return column_matrix(
         ZZ,
-        [
-            codomain._underlying_module().coordinate_vector(ambient_basis[start + j])
-            for j in range(domain.rank())
-        ],
+        [codomain._underlying_module().coordinate_vector(ambient_basis[start + j]) for j in range(domain.rank())],
     )

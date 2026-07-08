@@ -45,7 +45,8 @@ realizations live in the concrete modules.
 
 from __future__ import annotations
 
-from typing import Callable, Iterator, Literal, NewType, Protocol, Sequence, TypeAlias
+from collections.abc import Callable, Iterator, Sequence
+from typing import Literal, NewType, Protocol
 
 __all__ = [
     # boundary codecs
@@ -110,10 +111,10 @@ __all__ = [
 # through the grammar, and leaves it only at declared Sage-call points)
 # ---------------------------------------------------------------------------
 
-RawGramMatrix: TypeAlias = object
+type RawGramMatrix = object
 """Untrusted matrix-like input to the grammar; parsed once, never circulated."""
 
-RawMorphismMatrix: TypeAlias = object
+type RawMorphismMatrix = object
 """Untrusted matrix-like input to homset/element constructors."""
 
 GramMatrix = NewType("GramMatrix", object)
@@ -129,12 +130,12 @@ ExactScalar = NewType("ExactScalar", object)
 BaseRing = NewType("BaseRing", object)
 """ZZ or QQ, parsed by parse_base_ring."""
 
-SignaturePair: TypeAlias = tuple[int, int]
+type SignaturePair = tuple[int, int]
 """Sylvester pair (p, n); p + n < rank exactly for degenerate lattices."""
 
-FormKind: TypeAlias = Literal["group", "bilinear", "quadratic"]
+type FormKind = Literal["group", "bilinear", "quadratic"]
 
-CartanType: TypeAlias = tuple[Literal["A", "D", "E"], int]
+type CartanType = tuple[Literal["A", "D", "E"], int]
 
 
 class ValueModule(Protocol):
@@ -151,14 +152,15 @@ class ValueModule(Protocol):
 # Elements
 # ---------------------------------------------------------------------------
 
+
 class LatticeElement:
-    def parent(self) -> "Lattice":
+    def parent(self) -> Lattice:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
     def coefficient_vector(self) -> Sequence[ExactScalar]:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def b(self, other: "LatticeElement") -> ExactScalar:
+    def b(self, other: LatticeElement) -> ExactScalar:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
     def q(self) -> ExactScalar:
@@ -166,16 +168,16 @@ class LatticeElement:
 
 
 class DiscriminantFormElement:
-    def parent(self) -> "DiscriminantForm":
+    def parent(self) -> DiscriminantForm:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def b(self, other: "DiscriminantFormElement") -> ExactScalar:
+    def b(self, other: DiscriminantFormElement) -> ExactScalar:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
     def q(self) -> ExactScalar:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def lift(self) -> "LatticeElement":
+    def lift(self) -> LatticeElement:
         """Coset lift to the dual lattice; meaningful for sourced forms."""
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
@@ -189,6 +191,7 @@ class DiscriminantFormElement:
 # ---------------------------------------------------------------------------
 # Lattices: the base vocabulary (defined for EVERY lattice, degenerate included)
 # ---------------------------------------------------------------------------
+
 
 class Lattice:
     """A based free R-module (R, G) with symmetric bilinear form; possibly degenerate."""
@@ -253,7 +256,7 @@ class Lattice:
         the leaner super-category no longer inherits it, so we own it."""
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def clear_denominators(self) -> "Lattice":
+    def clear_denominators(self) -> Lattice:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
     # predicates (total; used by the narrowing functions below)
@@ -291,105 +294,102 @@ class Lattice:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
     # radical theory (the functor that STAYS a lattice)
-    def radical(self) -> "Lattice":
+    def radical(self) -> Lattice:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def radical_quotient(self) -> "NondegenerateLattice":
+    def radical_quotient(self) -> NondegenerateLattice:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
     # constructions
-    def twist(self, scalar: ExactScalar) -> "Lattice":
+    def twist(self, scalar: ExactScalar) -> Lattice:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def scale(self, scalar: ExactScalar) -> "Lattice":
+    def scale(self, scalar: ExactScalar) -> Lattice:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def direct_sum(self, other: "Lattice") -> "Lattice":
+    def direct_sum(self, other: Lattice) -> Lattice:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def tensor_product(self, other: "Lattice") -> "Lattice":
+    def tensor_product(self, other: Lattice) -> Lattice:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def rationalization(self) -> "Lattice":
+    def rationalization(self) -> Lattice:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def base_extend(self, ring: BaseRing) -> "Lattice":
+    def base_extend(self, ring: BaseRing) -> Lattice:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
     # subobject algebra
-    def sublattice(self, generators: Sequence[Sequence[ExactScalar]]) -> "Lattice":
+    def sublattice(self, generators: Sequence[Sequence[ExactScalar]]) -> Lattice:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def lattice_in_rationalization(self, generators: Sequence[Sequence[ExactScalar]]) -> "Lattice":
+    def lattice_in_rationalization(self, generators: Sequence[Sequence[ExactScalar]]) -> Lattice:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def span(self, generators: Sequence[Sequence[ExactScalar]]) -> "Lattice":
+    def span(self, generators: Sequence[Sequence[ExactScalar]]) -> Lattice:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def span_of_basis(self, basis: Sequence[Sequence[ExactScalar]]) -> "Lattice":
+    def span_of_basis(self, basis: Sequence[Sequence[ExactScalar]]) -> Lattice:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def sum(self, other: "Lattice") -> "Lattice":
+    def sum(self, other: Lattice) -> Lattice:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def intersection(self, other: "Lattice") -> "Lattice":
+    def intersection(self, other: Lattice) -> Lattice:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def saturation(self) -> "Lattice":
+    def saturation(self) -> Lattice:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def primitive_closure(self, ambient: "Lattice") -> "Lattice":
+    def primitive_closure(self, ambient: Lattice) -> Lattice:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def index_in(self, other: "Lattice") -> ExactScalar:
+    def index_in(self, other: Lattice) -> ExactScalar:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
     def index_in_saturation(self) -> ExactScalar:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def is_submodule(self, other: "Lattice") -> bool:
+    def is_submodule(self, other: Lattice) -> bool:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def is_primitive(self, sublattice: "Lattice") -> bool:
+    def is_primitive(self, sublattice: Lattice) -> bool:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def overlattice(self, generators: Sequence[Sequence[ExactScalar]]) -> "Lattice":
+    def overlattice(self, generators: Sequence[Sequence[ExactScalar]]) -> Lattice:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def orthogonal_complement(self, other: "Lattice") -> "Lattice":
+    def orthogonal_complement(self, other: Lattice) -> Lattice:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def zero_lattice(self) -> "Lattice":
+    def zero_lattice(self) -> Lattice:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
     # quotients (the functor that LEAVES: plain finite abelian quotient, no form axioms)
-    def finite_quotient(self, sublattice: "Lattice") -> "DiscriminantForm":
+    def finite_quotient(self, sublattice: Lattice) -> DiscriminantForm:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
     # morphisms
-    def Hom(self, codomain: "Lattice") -> "LatticeHomset":
+    def Hom(self, codomain: Lattice) -> LatticeHomset:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def hom(self, matrix: RawMorphismMatrix, codomain: "Lattice") -> "LatticeMorphism":
+    def hom(self, matrix: RawMorphismMatrix, codomain: Lattice) -> LatticeMorphism:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def embedding(self, matrix: RawMorphismMatrix, codomain: "Lattice") -> "LatticeMorphism":
+    def embedding(self, matrix: RawMorphismMatrix, codomain: Lattice) -> LatticeMorphism:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def similarity(
-        self, matrix: RawMorphismMatrix, codomain: "Lattice", scalar: ExactScalar
-    ) -> "LatticeSimilarity":
+    def similarity(self, matrix: RawMorphismMatrix, codomain: Lattice, scalar: ExactScalar) -> LatticeSimilarity:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def reflection(self, vector: LatticeElement) -> "LatticeMorphism":
+    def reflection(self, vector: LatticeElement) -> LatticeMorphism:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
     # groups and isometry
-    def isometry_group(self) -> "IsometryGroup":
+    def isometry_group(self) -> IsometryGroup:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-
-    def is_isometric(self, other: "Lattice") -> bool:
+    def is_isometric(self, other: Lattice) -> bool:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
 
@@ -397,41 +397,38 @@ class Lattice:
 # Subcategory vocabularies (axis 1: definedness -> placement, as types)
 # ---------------------------------------------------------------------------
 
+
 class NondegenerateLattice(Lattice):
-    def dual(self) -> "Lattice":
+    def dual(self) -> Lattice:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def dual_inclusion(self) -> "LatticeMorphism":
+    def dual_inclusion(self) -> LatticeMorphism:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
 
 class IntegralNondegenerateLattice(NondegenerateLattice):
-    def discriminant_group(self, primary: int = 0) -> "SourcedDiscriminantForm":
+    def discriminant_group(self, primary: int = 0) -> SourcedDiscriminantForm:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def genus(self) -> "Genus":
+    def genus(self) -> Genus:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def same_genus(self, other: "IntegralNondegenerateLattice") -> bool:
+    def same_genus(self, other: IntegralNondegenerateLattice) -> bool:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def glue(self, isotropic_subgroup: "DiscriminantSubgroup") -> "Lattice":
+    def glue(self, isotropic_subgroup: DiscriminantSubgroup) -> Lattice:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def maximal_overlattice(self, p: int | None = None) -> "Lattice":
+    def maximal_overlattice(self, p: int | None = None) -> Lattice:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def local_modification(self, data: object, p: int) -> "Lattice":
+    def local_modification(self, data: object, p: int) -> Lattice:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def embeds_primitively_in_unimodular(
-        self, signature_pair: SignaturePair, even: bool = True
-    ) -> bool:
+    def embeds_primitively_in_unimodular(self, signature_pair: SignaturePair, even: bool = True) -> bool:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def primitive_embedding_into_unimodular(
-        self, signature_pair: SignaturePair, even: bool = True
-    ) -> "LatticeMorphism":
+    def primitive_embedding_into_unimodular(self, signature_pair: SignaturePair, even: bool = True) -> LatticeMorphism:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
 
@@ -469,16 +466,16 @@ class PositiveDefiniteLattice(DefiniteLattice):
     Sage's own crypto lattice implementations presuppose exactly positive
     definiteness, so the suite is ordinary vocabulary here, never opt-in."""
 
-    def LLL(self) -> "PositiveDefiniteLattice":
+    def LLL(self) -> PositiveDefiniteLattice:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
     def reduced_basis(self) -> tuple[LatticeElement, ...]:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def BKZ(self, block_size: int = 10) -> "PositiveDefiniteLattice":
+    def BKZ(self, block_size: int = 10) -> PositiveDefiniteLattice:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def HKZ(self) -> "PositiveDefiniteLattice":
+    def HKZ(self) -> PositiveDefiniteLattice:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
     def babai(self, target: Sequence[ExactScalar]) -> LatticeElement:
@@ -490,9 +487,7 @@ class PositiveDefiniteLattice(DefiniteLattice):
     def closest_vector(self, target: Sequence[ExactScalar]) -> LatticeElement:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def enumerate_close_vectors(
-        self, target: Sequence[ExactScalar], radius: ExactScalar
-    ) -> Sequence[LatticeElement]:
+    def enumerate_close_vectors(self, target: Sequence[ExactScalar], radius: ExactScalar) -> Sequence[LatticeElement]:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
     def voronoi_cell(self, radius: int | None = None) -> object:
@@ -507,7 +502,7 @@ class PositiveDefiniteLattice(DefiniteLattice):
     def hadamard_ratio(self) -> object:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def update_reduced_basis(self, vector: LatticeElement) -> "PositiveDefiniteLattice":
+    def update_reduced_basis(self, vector: LatticeElement) -> PositiveDefiniteLattice:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
 
@@ -525,7 +520,7 @@ class IndefiniteLattice(Lattice):
 class HyperbolicLattice(IndefiniteLattice):
     """Signature (1, rank-1). Names fixed now; the implementations are the Vinberg workstream."""
 
-    def weyl_group(self) -> "IsometrySubgroup":
+    def weyl_group(self) -> IsometrySubgroup:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
     def fundamental_chamber(self) -> object:
@@ -547,13 +542,14 @@ class RootGeneratedLattice(Lattice):
     def cartan_type(self) -> CartanType:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def irreducible_root_components(self) -> tuple["RootGeneratedLattice", ...]:
+    def irreducible_root_components(self) -> tuple[RootGeneratedLattice, ...]:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
 
 # ---------------------------------------------------------------------------
 # Morphisms
 # ---------------------------------------------------------------------------
+
 
 class LatticeMorphism:
     """Form-preserving by construction: A^T G_M A = G_L, enforced at creation."""
@@ -605,12 +601,13 @@ class LatticeMorphism:
     def image(self) -> Lattice:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def cokernel(self) -> "DiscriminantForm":
+    def cokernel(self) -> DiscriminantForm:
         """Finite-cokernel case only; the general case is a gap-ledger contract."""
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def induced_map_on_discriminant_group(self) -> "DiscriminantAction":
+    def induced_map_on_discriminant_group(self) -> DiscriminantAction:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
+
     """Per-element functor; defined when domain == codomain is integral nondegenerate."""
 
 
@@ -646,6 +643,7 @@ class LatticeHomset:
 # Isometry groups (O(L) exists for EVERY lattice; enumeration is per-leaf)
 # ---------------------------------------------------------------------------
 
+
 class IsometryGroup:
     """O(L). Membership/construction/is_finite are total; gens/order/iteration
     are contracts implemented exactly where the group is finite."""
@@ -674,16 +672,16 @@ class IsometryGroup:
     def __iter__(self) -> Iterator[LatticeMorphism]:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def subgroup(self, generators: Sequence[LatticeMorphism]) -> "IsometrySubgroup":
+    def subgroup(self, generators: Sequence[LatticeMorphism]) -> IsometrySubgroup:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def discriminant_action(self, isometry: LatticeMorphism) -> "DiscriminantAction":
+    def discriminant_action(self, isometry: LatticeMorphism) -> DiscriminantAction:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def discriminant_representation(self) -> "DiscriminantOrthogonalGroup":
+    def discriminant_representation(self) -> DiscriminantOrthogonalGroup:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def stable_kernel(self) -> "IsometrySubgroup":
+    def stable_kernel(self) -> IsometrySubgroup:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
     # structure vocabulary through the GAP seams (gap-ledger row 9e)
@@ -717,7 +715,7 @@ class IsometrySubgroup:
     def preserves(self, sublattice: Lattice) -> bool:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def discriminant_image(self) -> "DiscriminantOrthogonalGroup":
+    def discriminant_image(self) -> DiscriminantOrthogonalGroup:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
     def order(self) -> int:  # implemented only when the ambient is finite
@@ -737,10 +735,10 @@ class DiscriminantOrthogonalGroup:
     """O(q) (or a subgroup of it): FINITE for every discriminant form, so the
     full set of group operations is total on this side."""
 
-    def discriminant_form(self) -> "DiscriminantForm":
+    def discriminant_form(self) -> DiscriminantForm:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def gens(self) -> tuple["DiscriminantAction", ...]:
+    def gens(self) -> tuple[DiscriminantAction, ...]:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
     def order(self) -> int:
@@ -749,7 +747,7 @@ class DiscriminantOrthogonalGroup:
     def __contains__(self, candidate: object) -> bool:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def __iter__(self) -> Iterator["DiscriminantAction"]:
+    def __iter__(self) -> Iterator[DiscriminantAction]:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
     def as_matrix_group(self) -> object:
@@ -760,7 +758,7 @@ class DiscriminantOrthogonalGroup:
 
 
 class DiscriminantAction:
-    def discriminant_form(self) -> "DiscriminantForm":
+    def discriminant_form(self) -> DiscriminantForm:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
     def matrix(self) -> MorphismMatrix:
@@ -772,7 +770,7 @@ class DiscriminantAction:
     def is_identity(self) -> bool:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def inverse(self) -> "DiscriminantAction":
+    def inverse(self) -> DiscriminantAction:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
     def preserves_bilinear_form(self) -> bool:
@@ -785,6 +783,7 @@ class DiscriminantAction:
 # ---------------------------------------------------------------------------
 # Discriminant forms (one consolidated parent; axioms select the vocabulary)
 # ---------------------------------------------------------------------------
+
 
 class DiscriminantForm:
     """The finite-abelian-group operations (every finite quotient, form or not)."""
@@ -840,21 +839,19 @@ class DiscriminantForm:
     def discrete_log(self, element: DiscriminantFormElement) -> tuple[int, ...]:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def subgroup_generated_by(
-        self, generators: Sequence[DiscriminantFormElement]
-    ) -> "DiscriminantSubgroup":
+    def subgroup_generated_by(self, generators: Sequence[DiscriminantFormElement]) -> DiscriminantSubgroup:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def quotient_group(self, subgroup: "DiscriminantSubgroup") -> "DiscriminantForm":
+    def quotient_group(self, subgroup: DiscriminantSubgroup) -> DiscriminantForm:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def primary_part(self, p: int) -> "DiscriminantForm":
+    def primary_part(self, p: int) -> DiscriminantForm:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def primary_decomposition(self) -> tuple["DiscriminantForm", ...]:
+    def primary_decomposition(self) -> tuple[DiscriminantForm, ...]:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def all_submodules(self) -> tuple["DiscriminantSubgroup", ...]:
+    def all_submodules(self) -> tuple[DiscriminantSubgroup, ...]:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
     def automorphism_group(self) -> DiscriminantOrthogonalGroup:
@@ -890,10 +887,10 @@ class DiscriminantForm:
     def linear_combination_of_invariant_factor_gens(self, coefficients: Sequence[int]) -> DiscriminantFormElement:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def torsion_subgroup(self) -> "DiscriminantSubgroup":
+    def torsion_subgroup(self) -> DiscriminantSubgroup:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def p_torsion(self, p: int, k: int = 1) -> "DiscriminantSubgroup":
+    def p_torsion(self, p: int, k: int = 1) -> DiscriminantSubgroup:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
     def relations_among(self, generators: Sequence[DiscriminantFormElement]) -> MorphismMatrix:
@@ -902,20 +899,20 @@ class DiscriminantForm:
     def basis_from_generators(self, generators: Sequence[DiscriminantFormElement]) -> tuple[DiscriminantFormElement, ...]:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def cosets(self, subgroup: "DiscriminantSubgroup") -> tuple[tuple[DiscriminantFormElement, ...], ...]:
+    def cosets(self, subgroup: DiscriminantSubgroup) -> tuple[tuple[DiscriminantFormElement, ...], ...]:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def contains_subgroup(self, subgroup: "DiscriminantSubgroup") -> bool:
+    def contains_subgroup(self, subgroup: DiscriminantSubgroup) -> bool:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def quotient_map(self, subgroup: "DiscriminantSubgroup") -> Callable[[DiscriminantFormElement], DiscriminantFormElement]:
+    def quotient_map(self, subgroup: DiscriminantSubgroup) -> Callable[[DiscriminantFormElement], DiscriminantFormElement]:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def hom(self, images: Sequence[DiscriminantFormElement]) -> "DiscriminantAction":
+    def hom(self, images: Sequence[DiscriminantFormElement]) -> DiscriminantAction:
         """Endomorphism from generator images; cross-form homs typed at V1."""
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def is_isomorphic(self, other: "DiscriminantForm", kind: FormKind = "quadratic") -> bool:
+    def is_isomorphic(self, other: DiscriminantForm, kind: FormKind = "quadratic") -> bool:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
 
@@ -928,9 +925,7 @@ class BilinearDiscriminantForm(DiscriminantForm):
         Quadratic subcategory refines it (finer value module)."""
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def b(
-        self, left: DiscriminantFormElement, right: DiscriminantFormElement
-    ) -> ExactScalar:
+    def b(self, left: DiscriminantFormElement, right: DiscriminantFormElement) -> ExactScalar:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
     def gram_matrix_bilinear(self) -> GramMatrix:
@@ -939,31 +934,31 @@ class BilinearDiscriminantForm(DiscriminantForm):
     def value_module(self) -> ValueModule:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def radical(self) -> "DiscriminantSubgroup":
+    def radical(self) -> DiscriminantSubgroup:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
     def is_nondegenerate(self) -> bool:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def orthogonal_submodule_to(self, subgroup: "DiscriminantSubgroup") -> "DiscriminantSubgroup":
+    def orthogonal_submodule_to(self, subgroup: DiscriminantSubgroup) -> DiscriminantSubgroup:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def orthogonal(self, subgroup: "DiscriminantSubgroup") -> "DiscriminantSubgroup":
+    def orthogonal(self, subgroup: DiscriminantSubgroup) -> DiscriminantSubgroup:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def is_isotropic_subgroup(self, subgroup: "DiscriminantSubgroup") -> bool:
+    def is_isotropic_subgroup(self, subgroup: DiscriminantSubgroup) -> bool:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def isotropic_subgroups(self) -> tuple["DiscriminantSubgroup", ...]:
+    def isotropic_subgroups(self) -> tuple[DiscriminantSubgroup, ...]:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def is_lagrangian(self, subgroup: "DiscriminantSubgroup") -> bool:
+    def is_lagrangian(self, subgroup: DiscriminantSubgroup) -> bool:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def lagrangian_subgroups(self) -> tuple["DiscriminantSubgroup", ...]:
+    def lagrangian_subgroups(self) -> tuple[DiscriminantSubgroup, ...]:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def metabolizer(self) -> "DiscriminantSubgroup":
+    def metabolizer(self) -> DiscriminantSubgroup:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
     def is_metabolic(self) -> bool:
@@ -972,10 +967,10 @@ class BilinearDiscriminantForm(DiscriminantForm):
     def is_anisotropic(self) -> bool:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def maximal_isotropic_subgroups(self) -> tuple["DiscriminantSubgroup", ...]:
+    def maximal_isotropic_subgroups(self) -> tuple[DiscriminantSubgroup, ...]:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def orthogonal_quotient(self, subgroup: "DiscriminantSubgroup") -> "DiscriminantForm":
+    def orthogonal_quotient(self, subgroup: DiscriminantSubgroup) -> DiscriminantForm:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
     def orthogonal_group(self) -> DiscriminantOrthogonalGroup:
@@ -1001,10 +996,10 @@ class QuadraticDiscriminantForm(BilinearDiscriminantForm):
     def is_genus(self, signature_pair: SignaturePair, even: bool = True) -> bool:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def genus(self, signature_pair: SignaturePair, even: bool = True) -> "Genus":
+    def genus(self, signature_pair: SignaturePair, even: bool = True) -> Genus:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def twist(self, scalar: ExactScalar) -> "QuadraticDiscriminantForm":
+    def twist(self, scalar: ExactScalar) -> QuadraticDiscriminantForm:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
 
@@ -1032,35 +1027,25 @@ class SourcedDiscriminantForm(QuadraticDiscriminantForm):
     def projection(self, element: LatticeElement) -> DiscriminantFormElement:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def preimage_lattice(self, subgroup: "DiscriminantSubgroup") -> Lattice:
+    def preimage_lattice(self, subgroup: DiscriminantSubgroup) -> Lattice:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def overlattice_from_isotropic_subgroup(
-        self, subgroup: "DiscriminantSubgroup"
-    ) -> Lattice:
+    def overlattice_from_isotropic_subgroup(self, subgroup: DiscriminantSubgroup) -> Lattice:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def discriminant_form_of_overlattice(
-        self, subgroup: "DiscriminantSubgroup"
-    ) -> "DiscriminantForm":
+    def discriminant_form_of_overlattice(self, subgroup: DiscriminantSubgroup) -> DiscriminantForm:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
     def action_of_isometry(self, isometry: LatticeMorphism) -> DiscriminantAction:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def orbit(
-        self, element: DiscriminantFormElement, group: DiscriminantOrthogonalGroup
-    ) -> tuple[DiscriminantFormElement, ...]:
+    def orbit(self, element: DiscriminantFormElement, group: DiscriminantOrthogonalGroup) -> tuple[DiscriminantFormElement, ...]:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def orbits(
-        self, group: DiscriminantOrthogonalGroup
-    ) -> tuple[tuple[DiscriminantFormElement, ...], ...]:
+    def orbits(self, group: DiscriminantOrthogonalGroup) -> tuple[tuple[DiscriminantFormElement, ...], ...]:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
-    def orbits_on_isotropic_subgroups(
-        self, group: DiscriminantOrthogonalGroup
-    ) -> tuple[tuple["DiscriminantSubgroup", ...], ...]:
+    def orbits_on_isotropic_subgroups(self, group: DiscriminantOrthogonalGroup) -> tuple[tuple[DiscriminantSubgroup, ...], ...]:
         assert False, "declared contract; Sage computes this per the parity-plan triage"
 
 
@@ -1081,6 +1066,7 @@ class DiscriminantSubgroup:
 # ---------------------------------------------------------------------------
 # Genus objects
 # ---------------------------------------------------------------------------
+
 
 class Genus:
     def signature_pair(self) -> SignaturePair:
@@ -1148,6 +1134,7 @@ class Genus:
 # Conceptually functors on the category namespace; realized at T1.
 # ---------------------------------------------------------------------------
 
+
 def parse_base_ring(raw: object) -> BaseRing:
     """Codec: asserts raw is ZZ or QQ."""
     assert False, "typed declaration only; the runtime entry is Lattices(R).from_gram_matrix / constructors.py (realized at T1)"
@@ -1159,9 +1146,7 @@ def parse_gram_matrix(raw: RawGramMatrix, ring: BaseRing) -> GramMatrix:
     assert False, "typed declaration only; the runtime entry is Lattices(R).from_gram_matrix / constructors.py (realized at T1)"
 
 
-def from_gram_matrix(
-    gram: RawGramMatrix, base_ring: BaseRing | None = None, label: str = "L"
-) -> Lattice:
+def from_gram_matrix(gram: RawGramMatrix, base_ring: BaseRing | None = None, label: str = "L") -> Lattice:
     """Functor from square symmetric matrices over R into Lattices(R).
 
     Asserts its domain contract (square, symmetric, R in {ZZ, QQ}) ADDD-style
@@ -1188,9 +1173,7 @@ def U(n: int = 1) -> HyperbolicLattice:
     assert False, "typed declaration only; the runtime entry is Lattices(R).from_gram_matrix / constructors.py (realized at T1)"
 
 
-def RootLattice(
-    type_: Literal["A", "D", "E"], n: int, negative: bool = False
-) -> RootGeneratedLattice:
+def RootLattice(type_: Literal["A", "D", "E"], n: int, negative: bool = False) -> RootGeneratedLattice:
     """ADE root lattice with construction-provenance RootGenerated axiom;
     ``negative=True`` is the K3-convention twist by -1."""
     assert False, "typed declaration only; the runtime entry is Lattices(R).from_gram_matrix / constructors.py (realized at T1)"
@@ -1201,11 +1184,9 @@ def RootLattice(
 # Runtime truth is category membership; these lift it to the type level.
 # ---------------------------------------------------------------------------
 
+
 def in_nondegenerate(lattice: Lattice) -> NondegenerateLattice:
-    assert lattice.is_nondegenerate(), (
-        f"nondegenerate lattice required; gram={lattice.gram_matrix()!r}; "
-        "pass through radical_quotient() or fix the construction site"
-    )
+    assert lattice.is_nondegenerate(), f"nondegenerate lattice required; gram={lattice.gram_matrix()!r}; pass through radical_quotient() or fix the construction site"
     return lattice  # type: ignore[return-value]
 
 
@@ -1219,30 +1200,20 @@ def in_integral_nondegenerate(lattice: Lattice) -> IntegralNondegenerateLattice:
 
 
 def in_definite(lattice: Lattice) -> DefiniteLattice:
-    assert lattice.is_definite(), (
-        f"definite lattice required; signature_pair={lattice.signature_pair()}; "
-        "an indefinite lattice has no finite enumeration vocabulary"
-    )
+    assert lattice.is_definite(), f"definite lattice required; signature_pair={lattice.signature_pair()}; an indefinite lattice has no finite enumeration vocabulary"
     return lattice  # type: ignore[return-value]
 
 
 def in_positive_definite(lattice: Lattice) -> PositiveDefiniteLattice:
-    assert lattice.is_positive_definite(), (
-        f"positive-definite lattice required; signature_pair={lattice.signature_pair()}"
-    )
+    assert lattice.is_positive_definite(), f"positive-definite lattice required; signature_pair={lattice.signature_pair()}"
     return lattice  # type: ignore[return-value]
 
 
 def in_indefinite(lattice: Lattice) -> IndefiniteLattice:
-    assert lattice.is_indefinite(), (
-        f"indefinite lattice required; signature_pair={lattice.signature_pair()}"
-    )
+    assert lattice.is_indefinite(), f"indefinite lattice required; signature_pair={lattice.signature_pair()}"
     return lattice  # type: ignore[return-value]
 
 
 def in_hyperbolic(lattice: Lattice) -> HyperbolicLattice:
-    assert lattice.is_hyperbolic(), (
-        f"hyperbolic lattice (signature (1, n-1)) required; "
-        f"signature_pair={lattice.signature_pair()}"
-    )
+    assert lattice.is_hyperbolic(), f"hyperbolic lattice (signature (1, n-1)) required; signature_pair={lattice.signature_pair()}"
     return lattice  # type: ignore[return-value]
