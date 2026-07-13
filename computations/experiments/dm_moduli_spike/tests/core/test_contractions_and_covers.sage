@@ -2,12 +2,12 @@ r"""Contraction morphisms and the covers they witness."""
 
 from __future__ import annotations
 
-from dm_moduli_spike import DMCompactificationModel, StableCurveTypes
+from dm_moduli_spike import DMCompactificationModel, StableGraphTypes
 from dm_moduli_spike.objects.contractions import contract_edges
 
 
 def test_loop_contraction_adds_one_to_genus():
-    types = StableCurveTypes(1, 1)
+    types = StableGraphTypes(1, 1)
     loop = types.from_vertices(genera=(0,), markings=((1,),), edges=((0, 0),))
     graph = loop.canonical_representative()
     edge = graph.internal_edges()[0]
@@ -21,7 +21,7 @@ def test_loop_contraction_adds_one_to_genus():
 
 
 def test_nonloop_contraction_merges_and_sums_genera():
-    types = StableCurveTypes(1, 2)
+    types = StableGraphTypes(1, 2)
     gamma = types.from_vertices(genera=(1, 0), markings=((), (1, 2)), edges=((0, 1),))
     graph = gamma.canonical_representative()
     edge = graph.internal_edges()[0]
@@ -60,7 +60,7 @@ def test_covers_change_edge_count_by_one_and_carry_a_valid_witness():
 
 
 def test_contraction_composition_contracts_the_union_of_edges():
-    types = StableCurveTypes(0, 5)
+    types = StableGraphTypes(0, 5)
     # A chain of two edges: three genus-0 vertices in a path.
     gamma = types.from_vertices(
         genera=(0, 0, 0),

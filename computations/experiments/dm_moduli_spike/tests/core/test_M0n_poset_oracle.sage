@@ -18,10 +18,17 @@ from tests.support.poset_oracle import (
 )
 
 
-@pytest.mark.parametrize("n", range(3, 7))
+@pytest.mark.parametrize("n", range(3, 6))
 def test_full_M0n_poset_is_compatible_split_poset(n):
     actual = specialization_poset(0, n)
     expected = expected_M0n_specialization_poset(n)
+    assert actual.is_isomorphic(expected)
+
+
+@pytest.mark.slow
+def test_full_M06_poset_is_compatible_split_poset():
+    actual = specialization_poset(0, 6)
+    expected = expected_M0n_specialization_poset(6)
     assert actual.is_isomorphic(expected)
 
 
@@ -32,7 +39,7 @@ def test_full_M07_poset_is_compatible_split_poset():
     assert actual.is_isomorphic(expected)
 
 
-@pytest.mark.parametrize("n", range(3, 7))
+@pytest.mark.parametrize("n", range(3, 6))
 def test_dual_tree_to_split_system_is_the_poset_isomorphism(n):
     poset = specialization_poset(0, n)
     expected = expected_M0n_specialization_poset(n)
@@ -83,7 +90,7 @@ def test_M05_split_compatibility_graph_is_petersen():
     assert graph.is_isomorphic(graphs.PetersenGraph())
 
 
-@pytest.mark.parametrize("n", [4, 5, 6])
+@pytest.mark.parametrize("n", [4, 5])
 def test_M0n_marking_relabeling_is_poset_equivariant(n):
     poset = specialization_poset(0, n)
 
@@ -106,6 +113,22 @@ def test_M0n_marking_relabeling_is_poset_equivariant(n):
             assert target_splits == expected_target
 
 
+@pytest.mark.slow
+@pytest.mark.parametrize("n", [6])
+def test_M0n_marking_relabeling_is_poset_equivariant_large_n(n):
+    poset = specialization_poset(0, n)
+
+    for sigma in SymmetricGroup(n).gens():
+        relabel = {stratum: stratum.relabel_markings(sigma) for stratum in poset}
+
+        assert set(relabel.values()) == set(poset)
+
+        for left in poset:
+            for right in poset:
+                assert poset.is_lequal(left, right) == poset.is_lequal(relabel[left], relabel[right])
+
+
+@pytest.mark.slow
 @pytest.mark.parametrize("n", [4, 5, 6])
 def test_M0n_boundary_order_complex_homology(n):
     poset = specialization_poset(0, n)

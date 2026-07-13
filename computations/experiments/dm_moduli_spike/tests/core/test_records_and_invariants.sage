@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import pytest
 
-from dm_moduli_spike import DMCompactificationModel, StableCurveTypes, StableGraph
+from dm_moduli_spike import DMCompactificationModel, StableGraphTypes, StableGraph
 
 
 def test_record_rejects_a_non_involution():
@@ -40,7 +40,7 @@ def test_record_rejects_a_disconnected_graph():
 
 def test_record_requires_markings_to_be_exactly_1_to_n():
     with pytest.raises(AssertionError):
-        StableCurveTypes(0, 4).from_vertices(
+        StableGraphTypes(0, 4).from_vertices(
             genera=(0,),
             markings=((1, 2, 3, 5),),  # 5 is not in 1..4
             edges=(),
@@ -48,7 +48,7 @@ def test_record_requires_markings_to_be_exactly_1_to_n():
 
 
 def test_smooth_type_is_edge_free_and_carries_all_markings():
-    types = StableCurveTypes(2, 3)
+    types = StableGraphTypes(2, 3)
     smooth = types.smooth()
     assert smooth.is_smooth()
     assert smooth.num_edges() == 0
@@ -90,7 +90,7 @@ def test_genus_matches_betti_plus_vertex_genera():
 
 
 def test_from_vertices_builds_the_expected_boundary_type():
-    types = StableCurveTypes(0, 4)
+    types = StableGraphTypes(0, 4)
     gamma = types.from_vertices(
         genera=(0, 0),
         markings=((1, 2), (3, 4)),

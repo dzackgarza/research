@@ -7,13 +7,9 @@ from collections import Counter
 from sage.all import posets
 
 from dm_moduli_spike import DMCompactificationModel
+from dm_moduli_spike.objects.edge_orbits import contraction_target_multiset
 from tests.support.fixtures import m11_types, m12_types, m20_types
 from tests.support.poset_oracle import specialization_poset
-
-
-def contraction_target_multiplicities(gamma):
-    r"""Number of elementary Aut edge-orbits landing on each contraction target."""
-    return Counter(orbit.target().canonical_key() for orbit in gamma.elementary_contraction_orbits())
 
 
 def test_M11_is_two_element_chain():
@@ -85,7 +81,9 @@ def test_M12_parallel_edges_give_two_contraction_witnesses():
     stratification = DMCompactificationModel(1, 2).stratification()
     types = m12_types(stratification)
 
-    multiplicities = contraction_target_multiplicities(types["E"].curve_type())
+    multiplicities = Counter(
+        target.canonical_key() for target, _size in contraction_target_multiset(types["E"].curve_type())
+    )
     assert multiplicities == Counter({types["B"].curve_type().canonical_key(): 1})
 
 
@@ -93,15 +91,17 @@ def test_M20_contraction_multiplicities():
     stratification = DMCompactificationModel(2, 0).stratification()
     types = m20_types(stratification)
 
-    assert contraction_target_multiplicities(types["I"].curve_type()) == Counter(
-        {types["III"].curve_type().canonical_key(): 1}
-    )
-    assert contraction_target_multiplicities(types["II"].curve_type()) == Counter(
+    assert Counter(
+        target.canonical_key() for target, _size in contraction_target_multiset(types["I"].curve_type())
+    ) == Counter({types["III"].curve_type().canonical_key(): 1})
+    assert Counter(
+        target.canonical_key() for target, _size in contraction_target_multiset(types["II"].curve_type())
+    ) == Counter(
         {
             types["III"].curve_type().canonical_key(): 1,
             types["IV"].curve_type().canonical_key(): 1,
         }
     )
-    assert contraction_target_multiplicities(types["III"].curve_type()) == Counter(
-        {types["V"].curve_type().canonical_key(): 1}
-    )
+    assert Counter(
+        target.canonical_key() for target, _size in contraction_target_multiset(types["III"].curve_type())
+    ) == Counter({types["V"].curve_type().canonical_key(): 1})

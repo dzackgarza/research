@@ -5,7 +5,7 @@ from __future__ import annotations
 import json
 import pickle
 
-from dm_moduli_spike import DMCompactificationModel, StableCurveTypes
+from dm_moduli_spike import DMCompactificationModel, StableGraphTypes
 
 
 def test_pickle_round_trip_preserves_parent_and_equality():
@@ -19,7 +19,7 @@ def test_pickle_round_trip_preserves_parent_and_equality():
 
 
 def test_json_round_trip_preserves_equality():
-    types = StableCurveTypes(2, 1)
+    types = StableGraphTypes(2, 1)
     model = DMCompactificationModel(2, 1)
     for level in model.stratification().curve_type_levels():
         for gamma in level:
@@ -30,7 +30,7 @@ def test_json_round_trip_preserves_equality():
 
 
 def test_json_schema_shape():
-    types = StableCurveTypes(2, 1)
+    types = StableGraphTypes(2, 1)
     gamma = types.from_vertices(genera=(1, 0), markings=((1,), ()), edges=((0, 1), (1, 1)))
     data = gamma.to_json()
     assert data["schema"] == 1
@@ -40,12 +40,12 @@ def test_json_schema_shape():
 
 
 def test_parent_is_unique_representation():
-    assert StableCurveTypes(2, 1) is StableCurveTypes(2, 1)
+    assert StableGraphTypes(2, 1) is StableGraphTypes(2, 1)
     assert DMCompactificationModel(2, 1) is DMCompactificationModel(2, 1)
 
 
 def test_from_json_rejects_unsupported_schema():
-    types = StableCurveTypes(2, 1)
+    types = StableGraphTypes(2, 1)
     payload = {
         "schema": 99,
         "ambient": {"g": 2, "n": 1},
@@ -61,7 +61,7 @@ def test_from_json_rejects_unsupported_schema():
 
 
 def test_from_json_rejects_duplicate_vertex_ids():
-    types = StableCurveTypes(2, 1)
+    types = StableGraphTypes(2, 1)
     payload = {
         "schema": 1,
         "ambient": {"g": 2, "n": 1},
@@ -80,7 +80,7 @@ def test_from_json_rejects_duplicate_vertex_ids():
 
 
 def test_from_json_rejects_unknown_edge_endpoints():
-    types = StableCurveTypes(2, 1)
+    types = StableGraphTypes(2, 1)
     payload = {
         "schema": 1,
         "ambient": {"g": 2, "n": 1},
@@ -96,7 +96,7 @@ def test_from_json_rejects_unknown_edge_endpoints():
 
 
 def test_from_json_rejects_malformed_vertex_object():
-    types = StableCurveTypes(2, 1)
+    types = StableGraphTypes(2, 1)
     payload = {
         "schema": 1,
         "ambient": {"g": 2, "n": 1},
@@ -112,7 +112,7 @@ def test_from_json_rejects_malformed_vertex_object():
 
 
 def test_from_json_rejects_missing_required_keys():
-    types = StableCurveTypes(2, 1)
+    types = StableGraphTypes(2, 1)
     for payload in (
         {"ambient": {"g": 2, "n": 1}, "vertices": [], "edges": []},
         {"schema": 1, "vertices": [], "edges": []},
@@ -128,7 +128,7 @@ def test_from_json_rejects_missing_required_keys():
 
 
 def test_from_json_rejects_bad_marking_labels():
-    types = StableCurveTypes(2, 1)
+    types = StableGraphTypes(2, 1)
     payload = {
         "schema": 1,
         "ambient": {"g": 2, "n": 1},
@@ -144,7 +144,7 @@ def test_from_json_rejects_bad_marking_labels():
 
 
 def test_canonical_form_certificate_commutes_with_contraction():
-    types = StableCurveTypes(0, 5)
+    types = StableGraphTypes(0, 5)
     gamma = types.from_vertices(
         genera=(0, 0, 0),
         markings=((1, 2), (3,), (4, 5)),
