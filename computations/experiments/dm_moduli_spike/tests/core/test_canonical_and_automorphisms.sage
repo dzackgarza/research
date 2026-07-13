@@ -4,7 +4,7 @@ from __future__ import annotations
 
 from sage.combinat.permutation import Permutations
 
-from dm_moduli_spike import DMCompactificationModel, StableCurveTypes, StableGraph
+from dm_moduli_spike import DMCompactificationModel, StableGraphTypes, StableGraph
 from dm_moduli_spike.backends.admcycles_stable import AdmcyclesStableGraphBackend
 
 
@@ -31,7 +31,7 @@ def _relabel(record, vertex_perm, flag_perm):
 
 
 def test_random_relabelings_produce_the_same_canonical_key():
-    types = StableCurveTypes(2, 1)
+    types = StableGraphTypes(2, 1)
     model = DMCompactificationModel(2, 1)
     for level in model.stratification().curve_type_levels():
         for gamma in level:
@@ -48,7 +48,7 @@ def test_random_relabelings_produce_the_same_canonical_key():
 
 
 def test_loop_has_a_branch_swap_automorphism():
-    types = StableCurveTypes(1, 1)
+    types = StableGraphTypes(1, 1)
     loop = types.from_vertices(genera=(0,), markings=((1,),), edges=((0, 0),))
     assert loop.automorphism_number() == 2
 
@@ -64,7 +64,7 @@ def test_automorphism_numbers_agree_with_admcycles():
 
 
 def test_high_genus_vertex_labels_do_not_break_canonical_keys():
-    types = StableCurveTypes(12, 0)
+    types = StableGraphTypes(12, 0)
     left = types.from_vertices(genera=(10, 2), markings=((), ()), edges=((0, 1),))
     right = types.from_vertices(genera=(2, 10), markings=((), ()), edges=((0, 1),))
     assert left.canonical_key() == right.canonical_key()

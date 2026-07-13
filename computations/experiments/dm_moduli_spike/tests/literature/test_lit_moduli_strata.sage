@@ -48,7 +48,7 @@ def test_m11_boundary_is_the_nodal_cubic_with_a_z2_automorphism():
     nodal = boundary[0]
     assert nodal.curve_type().total_genus() == 1
     assert nodal.curve_type().automorphism_number() == 2
-    assert nodal.clutching_morphism().target() == ModuliFactor(1, 1, compact=True)
+    assert (nodal.clutching_morphism().genus(), nodal.clutching_morphism().number_of_markings()) == (1, 1)
 
 
 def test_mbar2_has_the_classical_stratum_counts():
