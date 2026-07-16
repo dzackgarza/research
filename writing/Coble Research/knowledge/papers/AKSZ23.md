@@ -24,9 +24,13 @@ We construct a modular compactification via stable slc pairs for the moduli spac
 # Contents
 
 1. Introduction 1
+
 2. Moduli of K3s with a nonsymplectic automorphism 37
+
 3. Stable pair compactifications
+
 4. Moduli of quotient surfaces 15
+
 5. Extensions 16\
    References 17
 

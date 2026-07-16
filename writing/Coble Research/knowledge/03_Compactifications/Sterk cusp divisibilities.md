@@ -28,4 +28,5 @@ created: 2026-05-10
   $$
   (9,9,1)_1 \mapsto (18,0,0)_1.
   $$
+
 - The divisibility data distinguishes the boundary components and is used to identify the correct orbit of isotropic vectors in the Enriques and degree-2 K3 moduli spaces [@Ste91].

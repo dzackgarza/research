@@ -44,9 +44,13 @@ just -f computations/experiments/sage_lattice_feature_spike/justfile test
 ## Repository Layout
 
 - `computations/`: scratchpad code, notebooks, named computation threads, generated artifacts, and exploratory scripts.
+
 - `computations/scripts/`: user-authored exploratory code (including former `components/`, `lattice-orbits/`, and `enriques-moduli/`); excluded from generic QC.
+
 - `notes/`: human mathematical notes, paper notes, findings, extraction plans, and computation notes.
+
 - `projects/`: live research projects tracked as submodules once they deserve their own history.
+
 - `references/`: PDFs, generated indexes, upstream references, and local dependency notes.
 
 ## Live Projects

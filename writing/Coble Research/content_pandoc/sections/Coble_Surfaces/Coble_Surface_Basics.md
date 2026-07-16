@@ -1,6 +1,6 @@
 # Basics of Coble surfaces
 
-:::{.remark}
+::: {.remark}
 
 Following [@DM19 §5.1], a **Coble surface** is a smooth projective rational
 surface with $\abs{-K_S} = \emptyset$ but $\abs{-2K_S} \neq \emptyset$.
@@ -14,7 +14,7 @@ The $C_i$ are referred to as the _boundary components_ of $S$.
 One can show $n = -K_S^2$ and $n\leq 10$.
 :::
 
-:::{.remark}
+::: {.remark}
 
 Such a Coble surface $S$ can be shown to be a _basic rational surface_, i.e. it
 admits a birational morphism to $\pi: S\to \PP^2$ which decomposes as blowups of
@@ -46,7 +46,7 @@ longer a Coble surface, or equivalently if $S$ does not admit a birational but
 not biregular morphism onto another Coble surface.
 :::
 
-:::{.remark}
+::: {.remark}
 
 Following [@CDL24 §1.4], a point set
 $\mathcal{P}=\ts{p_{1}, \ldots, p_{n}}$ of $\PP^{2}$ is called
@@ -76,4 +76,3 @@ This is [@CDL24 §. 3.1].
 ```
 
 [^3]: By the proof of [@DK24 Prop 9.13].
-

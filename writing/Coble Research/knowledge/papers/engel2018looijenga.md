@@ -64,6 +64,7 @@ When $S$ is a disc whose boundary satisfies a negativity condition, we define an
 In the fourth section, we construct from an anticanonical pair $( Y , D )$ a surface $\mathcal { X } _ { 0 }$ satisfying the conditions of the theorem of FriedmanMiranda, thus proving Looijenga’s conjecture:
 
 1. We express $( Y , D )$ as a sequence of internal blow-ups and node smoothings of a toric surface $( \overline { { Y } } , \overline { { D } } )$ . By performing the analogous surgeries on a moment polygon $S$ for $( \overline { { Y } } , \overline { { D } } )$ , we produce the base $S$ of an almost toric fibration of a symplectic surface $( Y , D , \omega )$ . We complete to $\hat { S }$ and take an order $k$ refinement $\hat { S } [ k ]$ which admits a triangulation.
+
 2. We show that a neighborhood of every vertex $v _ { i }$ of the triangulation of $\hat { S } [ k ]$ with $i \neq 0$ is locally modeled by the pseudo-fan of an anticanonical pair $( V _ { i } , D _ { i } )$ . The cone point $v _ { 0 }$ is locally modeled
 
 by the pseudo-fan of the hyperbolic Inoue pair $( V _ { 0 } , D ^ { \prime } )$ . By gluing the surfaces $V _ { i }$ together, we produce a surface $\mathcal { X } _ { 0 }$ whose dual complex is $\hat { S } [ k ]$ , as a triangulated integral-affine surface.
@@ -505,7 +506,9 @@ This problem is resolved by working in a chart on the universal cover of a neigh
 Definition 4.3. We define an internal blow-up of $S$ on the boundary component $P _ { i }$ . First, delete a triangle $T \subset S$ satisfying:
 
 1. One edge of $T$ is a proper subset of $P _ { i }$ .
+
 2. The remainder of $T$ lies in the interior of $S - S _ { s i n g }$ .
+
 3. $T$ is an integer multiple $n$ of a basis triangle.
 
 ![](images/0fff6ae428158aadbcd5cdac37f77eca194c640fc30aafb353b8b9b5b4bc327a.jpg)\

@@ -1,6 +1,6 @@
 # Enriques to Coble correspondence
 
-:::{#thm:cusp_correspondence .theorem}
+::: {#thm:cusp_correspondence .theorem}
 
 The embedding $F_\Co\to F_\En$ induces the correspondence on boundary cusps of
 the Baily-Borel compactifications shown in \cref{fig:enriques-coble-correspondence}.
@@ -249,7 +249,6 @@ that the divisibility is one.
 Thus $\tilde w_2$ is odd, and we apply case (a) of [@AE22 Thm.
 5.10].
 :::
-
 :::
 
 ::: {.remark}

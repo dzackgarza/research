@@ -26,17 +26,23 @@ We establish a precise dictionary between the fibers in a rational elliptic surf
 1. Introduction 2\
    Organization 4\
    Acknowledgments 4
+
 2. The Log Canonical Threshold 5
+
 3. Rational Elliptic Surfaces with a Multiple Fiber 6\
    3.1. Halphen Pencils 7\
    3.2. The Jacobian 7
+
 4. Halphen Pencils and Rational Elliptic Surfaces of index $m$ 8\
    4.1. The (unique) multiple cubic 11\
    4.2. The singularities of $B$ and the log canonical threshold 12
+
 5. The curve $B$ when $F$ is of type $I I ^ { * } , I I I ^ { * }$ o r $I V ^ { * }$ 15\
    5.1. Non-Examples 16\
    5.2. All possible examples 24
+
 6. Constructions of Halphen Pencils of index two 25
+
 7. Geometric Descriptions 33\
    7.1. Type $I _ { n }$ 33\
    7.2. Type $I I$ 36\

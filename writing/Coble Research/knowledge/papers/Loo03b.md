@@ -147,20 +147,29 @@ List of Notation 4
 1. Structure associated to boundary components 6\
    1A. Isotropic planes 7\
    1B. Isotropic lines 8
+
 2. The Baily-Borel compactification 9
+
 3. Modification over a one-dimensional boundary component 12\
    3A. Arrangements near the boundary component 13\
    3B. Arrangements that define $\mathbb { Q }$ -Cartier divisors 15\
    3C. Application to moduli spaces of $K 3$ surfaces 15
+
 4. Semitoric extension of certain tube domains 16
+
 5. Arrangements on tube domains 22\
    5A. Arrangements definable by a product expansion 24
+
 6. Semi-toric compactification of type IV domains 28
+
 7. Arrangements on a type IV domain 30
+
 8. Applications to period mappings of polarized $K 3$ -surfaces 35\
    8A. Semiample linear systems on $K 3$ -surfaces 35\
    8B. $K 3$ -surfaces of small genus 38
+
 9. Application to moduli of general Enriques surfaces 40
+
 10. Application to smoothing components of triangle singularities 42\
     References 45
 

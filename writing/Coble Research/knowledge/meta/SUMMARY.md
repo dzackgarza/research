@@ -88,7 +88,9 @@ This identifies the Coble 0-cusp with the **folding of Sterk cusp 2** by horizon
 ## Connections to Degenerations
 
 - **Morrison's flowerpot degenerations**: Certain Coble degenerations correspond to Type I semistable degenerations of Enriques surfaces with klt singularities, built from flowers ($\mathbb{P}^2$ with conic), stalks (rational ruled $\Sigma_4$), and pots (rational surfaces with $(-4)$-curve boundaries).
+
 - **Halphen surfaces**: Every Coble surface is the blowup of a singular point of an irreducible fiber of a **Halphen surface of index 2**. The moduli of Halphen surfaces of index 2 is also 9-dimensional.
+
 - **Conjectured Kulikov models**: The author conjectures that Coble degenerations correspond to integral-affine discs (rather than spheres or $\mathbb{RP}^2$).
 
 ## Paper Status
@@ -118,29 +120,44 @@ This identifies the Coble 0-cusp with the **folding of Sterk cusp 2** by horizon
 #### §2 Lattice Theoretic Preliminaries (`010_Lattices.tex`)
 
 2. **Lemma** (L19) `lem:primitive_embedding_eta` — Primitive embedding $\eta: T_{\mathrm{Co}} = \langle 2 \rangle \oplus E_{10}(2) \hookrightarrow T_{\mathrm{En}} = U \oplus E_{10}(2)$ sending $h \mapsto \tilde{e}+\tilde{f}$.
+
 3. **Lemma** (L33) `lem:sequence_of_embeddings` — Chain of primitive embeddings $T_{\mathrm{Co}} \hookrightarrow T_{\mathrm{En}} \hookrightarrow T_{\mathrm{dP}} \hookrightarrow \Lambda_{\mathrm{K3}}$, unique up to $O(\Lambda)$; induces $F_{\mathrm{Co}} \hookrightarrow F_{(2,2,0)}$.
+
    - **Proof** (L46) — Uniqueness via $E_{10}(2) \hookrightarrow \langle -2 \rangle \oplus E_{10}(2)$ and Nikulin surjectivity.
+
 4. **Lemma** (L58) `lem:locally_closed_embedding_BB` — The lattice embeddings induce locally closed embeddings on period domains extending to Baily-Borel compactifications.
    Cites [KK72].
+
    - **Proof** (L61) — Direct application of Kiernan–Kobayashi.
 
 #### §4 Cusp Correspondence (`030_Cusp_Correspondence.tex`)
 
 5. **Theorem** (L443) `thm:cusp_correspondence` — The embedding $F_{\mathrm{Co}} \to F_{\mathrm{En}}$ induces the cusp correspondence $(9,9,1) \mapsto (10,8,0)$ and $(7,7,1) \mapsto (8,6,0)$.
+
 6. **Lemma** (L473) `lem:divisibility_always_two_Tco` — Every non-degenerate vector in $T_{\mathrm{Co}}$ has divisibility 2.
+
    - **Proof** (L476) — Gram matrix 2-divisibility argument.
+
 7. **Lemma** (L489) `lem:divisibility_Tco_one` — Isotropic vectors $v_1, v_2$ and their images under $\eta$; $\operatorname{div}_{T_{\mathrm{En}}}(w_1)=2$.
+
    - **Proof** (L499) — Direct computation of pairing $\tilde{e}' \cdot \tilde{f}' = 2$.
+
 8. **Lemma** (L513) `lem:w1_perp_calculation` — 0-cusp $(9,9,1)$ maps to $(10,8,0)$.
+
    - **Proof** (L517) — Quotient $w_1^{\perp}/w_1 \cong U \oplus E_8(2)$; alternative via divisibility characterization.
+
 9. **Lemma** (L536) `lem:1_cusp_correspondence` — 1-cusp $(7,7,1)$ maps to $(8,6,0)$.
+
    - **Proof** (L540) — Divisibility of $w_2$ in $U \oplus E_8(2)$ is 2; $E_8(2)$ pairings are even.
+
 10. **Lemma** (L570) `lem:cusp_map_dP` — Cusp map under $F_{\mathrm{Co}} \hookrightarrow F_{(2,2,0)}$: $(9,9,1) \mapsto (18,0,0)$ and $(7,7,1) \mapsto (16,0,0)$.
+
     - **Proof** (L583) — Quotient computation; divisibility of $\tilde{w}_2$ is 1 (odd case).
 
 #### Appendix (`999_Appendix.tex`, currently commented out)
 
 11. **Lemma** (L7) `lem:rational_sextic_ten_nodes` — Genus-degree formula: a generic irreducible sextic is rational iff it has exactly 10 $A_1$ singularities.
+
     - **Proof** (L11) — Direct genus-degree formula computation.
 
 * * *

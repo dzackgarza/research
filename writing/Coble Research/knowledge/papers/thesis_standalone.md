@@ -52,7 +52,7 @@ This provides a natural association of a classical $ADE+BC$ diagram (decorated w
 We refer to such surfaces as **$ADE+BC$ surfaces**. This thesis details the construction of an isomorphism between the normalization of the KSBA stable pair compactification $\overline{F_{{\mathrm{En}}, 2}}$ and a semitoroidal compactification $\overline{F_{{\mathrm{En}}, 2}}^{  \mathcal{F} _{\bullet} }$ for the moduli space of Enriques surfaces with *numerical polarization* of degree 2. The main theorem establishes an isomorphism $\overline{F_{{\mathrm{En}}, 2}}^{  \mathcal{F} _{\bullet} } \to  \overline{F_{{\mathrm{En}}, 2}} $ where $  \mathcal{F} _{\bullet}  = \left\{{  \mathcal{F} _k }\right\}_{k=1,1,2,3,45}$ is a collection of semifans determined by the five 0-dimensional boundary components of the Baily-Borel compactification $\overline{F_{{\mathrm{En}}, 2}}^{ \operatorname{BB} }$.
 Our goal is to prove the following:
 
-:::{#thm:main-identification .theorem title="{[@AEGS23, Thm. 1.1]}
+::: {#thm:main-identification .theorem title="{[@AEGS23, Thm. 1.1]}
 "}
 Let $F_{{\mathrm{En}}, 2}$ be the moduli space of numerically polarized degree 2 Enriques surfaces, and let $\overline{F_{{\mathrm{En}}, 2}}$ be its KSBA compactification.
 There is a morphism [ \overline{F_{{\mathrm{En}}, 2}}^{ \mathcal{F} _{\bullet} } { \, \xrightarrow{\sim}\, } \overline{F_{{\mathrm{En}}, 2}} ,] where $ {({-})}^{\nu} $ denotes the normalization, the left-hand side is the semitoroidal compactification corresponding to an explicit collection $ \mathcal{F} _{\bullet} = \left\{{ \mathcal{F} \_1, \Sigma \_2, \mathcal{F} \_3, \Sigma \_4, \mathcal{F} \_5}\right\}$ of semifans, one for each $0$-cusp of the Baily-Borel compactification $\overline{F_{{\mathrm{En}}, 2}}^{ \operatorname{BB} }$, and the right-hand side is the KSBA compactification. The semifans $ \Sigma _2,  \Sigma _4$ are fans, while $ \mathcal{F} \_1, \mathcal{F} \_2, \mathcal{F} \_3$ are strict semifans.
@@ -260,7 +260,7 @@ In later chapters, we will see how the the explicit classification of isotropic 
 
 ##### Pairings
 
-:::{#def:symmetric-bilinear-form .definition title="{Symmetric Bilinear Form}
+::: {#def:symmetric-bilinear-form .definition title="{Symmetric Bilinear Form}
 "}
 Let $L$ be a ${\mathbf{Z}}$-module.
 A **bilinear form** $\beta$ on $L$ is a morphism $\beta: L \otimes_{{\mathbf{Z}}} L \to {\mathbf{Q}}$.
@@ -275,7 +275,7 @@ A bilinear form $\beta$ is:
 - **Nondegenerate** if the map $L\to \operatorname{Hom}_{\mathbf{Z}}(L, {\mathbf{Z}})$ given by $v\mapsto \beta(v, \cdot)$ is injective.
 :::
 
-:::{#def:quadratic-form .definition title="{Quadratic Form and Associated Bilinear Form}
+::: {#def:quadratic-form .definition title="{Quadratic Form and Associated Bilinear Form}
 "}
 A **quadratic form** on a ${\mathbf{Z}}$-module $L$ is a map of sets $q: L \to {\mathbf{Q}}$ such that $q(\lambda v) = \lambda^2 q(v)$ for all $v \in L, \lambda \in {\mathbf{Q}}$, and such that its **polar form** $\beta_q$ is a symmetric bilinear form on $L$: `\begin{align*}
 \beta_q: L \otimes_{{\mathbf{Z}}} L &\to {\mathbf{Q}} \\
@@ -284,13 +284,13 @@ A **quadratic form** on a ${\mathbf{Z}}$-module $L$ is a map of sets $q: L \to {
 The pair $(L,q)$ is called a **quadratic ${\mathbf{Z}}$-module**.
 :::
 
-:::{#lem:bilinear-quadratic-correspondence .lemma title="{Correspondence between Bilinear and Quadratic Forms}
+::: {#lem:bilinear-quadratic-correspondence .lemma title="{Correspondence between Bilinear and Quadratic Forms}
 "}
 Every ${\mathbf{Q}}$-valued bilinear module $(L,\beta)$ determines a ${\mathbf{Q}}$-valued quadratic module $(L,q_\beta)$ by $q_\beta(v) \mathrel{\mathop:}= \beta(v,v)$, which depends only on the symmetric part of $\beta$.
 Conversely, every ${\mathbf{Q}}$-valued quadratic module $(L,q)$ determines a symmetric bilinear module $(L,\beta_q)$ via the polar form.
 :::
 
-:::{#lem:even-lattice-bijection .lemma title="{Bijection for Even Lattices}
+::: {#lem:even-lattice-bijection .lemma title="{Bijection for Even Lattices}
 "}
 There is a bijection between even symmetric integral forms and integral quadratic forms: $$\begin{aligned}
 \{\beta \in \operatorname{Sym}_{{\mathbf{Z}}}^2(L {}^{ \vee }) {~\mathrel{\Big\vert}~} \beta \text{ is even}\} &\rightleftharpoons \mathrm{Quad}_{{\mathbf{Z}}}(L) \\
@@ -302,7 +302,7 @@ Conversely, every even symmetric integral form $\beta$ is the polar form of the 
 
 ##### Lattices
 
-:::{#def:lattice .definition title="{Lattice}
+::: {#def:lattice .definition title="{Lattice}
 "}
 A **lattice** is a pair $(L,\beta)$ where $L$ is a free ${\mathbf{Z}}$-module of finite rank and $\beta$ is a nondegenerate symmetric bilinear form, which is typically integral but may be ${\mathbf{Q}}$-valued.
 A **quadratic lattice** is a pair $(L,q)$ where $q$ is a nondegenerate quadratic form.
@@ -311,7 +311,7 @@ A lattice $(L,\beta)$ is **even** if $\beta(v,v) \in 2{\mathbf{Z}}$ for all $v \
 
 ##### Gram Matrices
 
-:::{#def:gram-matrices .definition title="{Gram Matrix}
+::: {#def:gram-matrices .definition title="{Gram Matrix}
 "}
 Given a basis $B_L = (e_i)_{1 \leq i \leq n}$ for a bilinear module $(L,\beta)$, the **Gram matrix** of $\beta$ is $G_\beta \mathrel{\mathop:}= (\beta(e_i, e_j))_{i,j} \in \operatorname{Mat}_{n \times n}({\mathbf{Q}})$.
 For vectors $v = \sum a_j e_j$ and $w = \sum b_j e_j$, we have $\beta(v,w) = v^t G_\beta w$.
@@ -324,7 +324,7 @@ We say $L$ is **unimodular** of $\operatorname{disc}(L) = \pm 1$.
 The Gram matrix reflects properties of the form: $\beta$ is symmetric iff $G_\beta^t = G_\beta$, skew-symmetric iff $G_\beta^t = -G_\beta$, and an integral lattice is even iff $G_\beta$ is an integer matrix with diagonal entries in $2{\mathbf{Z}}$.
 :::
 
-:::{#prop:divisibility-properties-revised .proposition title="{Primitive Isotropic Vectors, Divisibility, and Hyperbolic Splittings}
+::: {#prop:divisibility-properties-revised .proposition title="{Primitive Isotropic Vectors, Divisibility, and Hyperbolic Splittings}
 "}
 Let $S$ be any unimodular lattice admitting a primitive embedding into a nondegenerate lattice $L$.
 Then $L \cong S \oplus T$ where $$
@@ -341,7 +341,7 @@ By unimodularity, $\operatorname{disc}(S) = \pm 1$ forces $c_S = \pm 1$ and $[S\
 For the second, we note that $\operatorname{disc}(S\oplus T) = \operatorname{disc}(S) \cdot \operatorname{disc}(T)$ by standard properties of determinants, forcing $\operatorname{disc}(T) = \pm 1$.
 :::
 
-:::{#def:rank-signature .definition title="{Rank and Signature}
+::: {#def:rank-signature .definition title="{Rank and Signature}
 "}
 Let $(L, \beta)$ be a nondegenerate lattice.
 We say it is:
@@ -363,7 +363,7 @@ We note that $L$ is positive-definite if $q=0$, negative-definite if $p=0$, and 
 We say $L$ is **hyperbolic** if its signature is $(1, n-1)$ or $(n-1, 1)$.
 :::
 
-:::{#def:scaled-lattices .definition title="{Scaled Lattices}
+::: {#def:scaled-lattices .definition title="{Scaled Lattices}
 "}
 
 ```meta
@@ -377,7 +377,7 @@ The signature of $L(m)$ is the same as $L$, but the discriminant scales as $\ope
 If $L$ is unimodular and $m>1$, $L(m)$ is not unimodular.
 :::
 
-:::{.example title="{Diagonal and Hyperbolic Lattices}
+::: {.example title="{Diagonal and Hyperbolic Lattices}
 "}
 The **diagonal lattice** $\left\langle a_1, \ldots, a_n \right\rangle$ is ${\mathbf{Z}}^n$ with the bilinear form $\beta(x,y) = \sum a_i x_i y_i$ and diagonal Gram matrix $\operatorname{diag}(a_1, \ldots, a_n)$.
 In the special case $a_1,\cdots, a_{p} = 1$ and $a_{m+1}, \cdots, a_n = -1$, we write this lattice as ${\textrm{I}}_{p, q}$, due to its distinguished nature as the unique nondegenerate odd unimodular lattice of signature $p, q$.
@@ -389,7 +389,7 @@ G_U = \matt 0110
 
 #### Sublattices, Embeddings, and Isometries
 
-:::{#def:lattice-morphisms .definition title="{Lattice Morphisms and Embeddings}
+::: {#def:lattice-morphisms .definition title="{Lattice Morphisms and Embeddings}
 "}
 A **morphism** between lattices $(L_1, \beta_1)$ and $(L_2, \beta_2)$ is a morphism of ${\mathbf{Z}}$-modules $f: L_1 \to L_2$ that preserves the bilinear form: $\beta_1(v,w) = \beta_2(f(v), f(w))$ for all $v,w \in L_1$.
 We write $\operatorname{Lat}$ for the category of integral lattices, and $\operatorname{Hom}_{\operatorname{Lat}}(L_1, L_2)$ for their spaces of morphisms.
@@ -404,12 +404,12 @@ In terms of a Gram matrix $G_\beta$, the orthogonal group has the characterizati
 $$
 :::
 
-:::{#def:primitive-sublattice .definition title="{Primitive and Saturated Sublattices}
+::: {#def:primitive-sublattice .definition title="{Primitive and Saturated Sublattices}
 "}
 A sublattice $S \leq L$ is **primitive** (or **saturated**) if the quotient module $L/S$ is torsion-free. An element $v \in L$ is **primitive** if the sublattice $\left\langle v \right\rangle_{{\mathbf{Z}}}$ is primitive.
 :::
 
-:::{#prop:saturation-characterization .proposition title="{Characterization of Primitive Sublattices}
+::: {#prop:saturation-characterization .proposition title="{Characterization of Primitive Sublattices}
 "}
 For a sublattice $S \subseteq L$, the following are equivalent:
 
@@ -423,7 +423,7 @@ For a sublattice $S \subseteq L$, the following are equivalent:
 -   Every integral linear functional on $S$ can be lifted to an integral linear functional on $L$.
 :::
 
-:::{#def:embedding-equivalence .definition title="{Equivalence of Embeddings}
+::: {#def:embedding-equivalence .definition title="{Equivalence of Embeddings}
 "}
 Two primitive embeddings $\iota_1{~\mathrel{\Big\vert}~} S \hookrightarrow L_1$ and $\iota_2{~\mathrel{\Big\vert}~} S \hookrightarrow L_2$ are **equivalent** if there exists an isometry $f \in \operatorname{Isom}(L_1, L_2)$ such that $f \circ \iota_1 = \iota_2$, so the following diagram commutes
 
@@ -435,7 +435,7 @@ S \arrow[r, "\iota_1"] \arrow[rd, "\iota_2"'] & L_1 \arrow[d, "f", dashed] \\
 If $L_1 = L_2 = L$ is a single lattice, two primitive embeddings $\iota_1, \iota_2: S \hookrightarrow L$ are **equivalent** if they are equivalent by an element of $\operatorname{O}(L)$ as above. The set of equivalence classes of primitive embeddings of $S$ into $L$ is denoted $\operatorname{Emb}(S, L)$.
 :::
 
-:::{#def:isotropic-submodules .definition title="{Isotropic Submodules and Vectors}
+::: {#def:isotropic-submodules .definition title="{Isotropic Submodules and Vectors}
 "}
 ``` meta
 corpus-references: ""
@@ -446,12 +446,12 @@ audited: false
 For a lattice $(L,\beta)$, a submodule $W \subseteq L$ is **isotropic** if $\beta|_W = 0$ (equivalently, $W \subseteq W^{\perp L}$). An **isotropic vector** is an element $v \in L$ with $\beta(v,v) = 0$. The **Witt index** $\operatorname{WI}(L)$ is the maximal rank of an isotropic sublattice.
 :::
 
-:::{#def:divisibility-primitive-elements .definition title="{Divisibility}
+::: {#def:divisibility-primitive-elements .definition title="{Divisibility}
 "}
 Let $L$ be a lattice with form $\beta$, and let $v \in L$. The **divisibility** of $v$ in $L$, denoted $\operatorname{div}_L(v)$, is the positive generator of the ideal $\{\beta(v, w){~\mathrel{\Big\vert}~} w \in L\} \subseteq {\mathbf{Z}}$.
 :::
 
-:::{#prop:divisibility-discriminant .proposition title="{Divisibility and Discriminant for Primitive Vectors}
+::: {#prop:divisibility-discriminant .proposition title="{Divisibility and Discriminant for Primitive Vectors}
 "}
 Let $L$ be a nondegenerate lattice, and $v \in L$ an arbitrary (not necessarily isotropic) vector. The element $v^* \mathrel{\mathop:}= v/\operatorname{div}_L(v) \in L {}^{ \vee }$ is primitive in the dual lattice, and its image in the discriminant group $A_L \mathrel{\mathop:}= L {}^{ \vee }/L$ has order $\operatorname{div}_L(v)$. In particular, $\operatorname{div}_L(v)$ divides the order of $A_L$, and hence $|\operatorname{disc}(L)|$.
 :::
@@ -461,7 +461,7 @@ proof
 Since the divisibility $\operatorname{div}_L(v) = d$ is by definition the positive generator of the ideal $\{(v, w){~\mathrel{\Big\vert}~} w \in L\}$, one has $v/d \in L {}^{ \vee }$ and this vector is primitive in $L {}^{ \vee }$. Indeed, if $v/d = m y$ for some $m \in {\mathbf{Z}}$, $y \in L {}^{ \vee }$, then $v = d m y \in L$, and primitivity of $v$ in $L$ implies $m = \pm 1$. The order of $v^*$ in $A_L$ is the minimal positive $n$ such that $n v^* \in L$. This occurs precisely when $n$ is divisible by $d$, so the order is $d = \operatorname{div}_L(v)$. Since $A_L$ is finite of order $|\operatorname{disc}(L)|$, it follows in particular that $\operatorname{div}_L(v)$ divides $|\operatorname{disc}(L)|$.
 :::
 
-:::{#lem:isotropic-pairing-unimodular .lemma title="Divisibility of Isotropic Vectors in Unimodular Lattices"}
+::: {#lem:isotropic-pairing-unimodular .lemma title="Divisibility of Isotropic Vectors in Unimodular Lattices"}
 Let $L$ be a nondegenerate unimodular lattice, and let $v \in L$ be a primitive isotropic vector. Then there exists $w \in L$ such that $(v, w) = 1$. In particular, $\operatorname{div}_L(v) = 1$ for all $v\in L$.
 :::
 
@@ -472,19 +472,19 @@ Since $L$ is unimodular, $L  { \, \xrightarrow{\sim}\, }   L {}^{ \vee }$. The l
 
 #### Dual Lattices and Discriminant Forms
 
-:::{#def:dual-lattice-construction .definition title="{Dual Lattice}
+::: {#def:dual-lattice-construction .definition title="{Dual Lattice}
 "}
 For an integral lattice $(L,\beta)$, the **dual lattice** is the ${\mathbf{Z}}$-module of linear functionals $L {}^{ \vee } \mathrel{\mathop:}= \operatorname{Hom}_{{\mathbf{Z}}}(L, {\mathbf{Z}})$.
 :::
 
-:::{#thm:geometric-identification-dual .theorem title="{Geometric Identification of the Dual Lattice}
+::: {#thm:geometric-identification-dual .theorem title="{Geometric Identification of the Dual Lattice}
 "}
 For a nondegenerate integral lattice $(L,\beta)$, the dual lattice can be identified with a sublattice of $L_{{\mathbf{Q}}} \mathrel{\mathop:}= L \otimes_{{\mathbf{Z}}} {\mathbf{Q}}$ via the bijection: `\begin{align*}
 L {}^{ \vee } \cong \{ v \in L_{{\mathbf{Q}}} {~\mathrel{\Big\vert}~} \beta_{{\mathbf{Q}}}(v,L) \subseteq {\mathbf{Z}}\}
 \end{align*}`{=tex} where a functional $\phi \in L {}^{ \vee }$ corresponds to the unique vector $v_\phi \in L_{\mathbf{Q}}$ such that $\phi(w) = \beta(v_\phi, w)$ for all $w \in L$. Under this identification, we have the inclusions $L \subseteq L {}^{ \vee } \subseteq L_{{\mathbf{Q}}}$.
 :::
 
-:::{#rem:dual-lattice-properties .remark title="{Properties of Dual Lattices}
+::: {#rem:dual-lattice-properties .remark title="{Properties of Dual Lattices}
 "}
 We summarize some standard properties of dual lattices
 
@@ -493,22 +493,22 @@ We summarize some standard properties of dual lattices
 -   The discriminant of the dual satifies $\operatorname{disc}(L {}^{ \vee }) = 1/\operatorname{disc}(L)$, and the dual of a scaled lattice is $(L(m))^\vee = L {}^{ \vee }(1/m)$.
 :::
 
-:::{#def:discriminant-group .definition title="{Discriminant Group and Discriminant}
+::: {#def:discriminant-group .definition title="{Discriminant Group and Discriminant}
 "}
 For a nondegenerate lattice $(L,\beta)$, the **discriminant group** is the finite abelian group $A_L \mathrel{\mathop:}= L {}^{ \vee } / L$. The order of the discriminant group equals the absolute value of the discriminant, i.e. $|A_L| = |\operatorname{disc}(L)| = [L {}^{ \vee }{~\mathrel{\Big\vert}~} L]$, so $L$ is unimodular if and only if $A_L$ is trivial.
 :::
 
-:::{#def:discriminant-forms .definition title="{Discriminant Forms [@PS24, Def. 1.6.5] }
+::: {#def:discriminant-forms .definition title="{Discriminant Forms [@PS24, Def. 1.6.5] }
 "}
 For a nondegenerate *even* lattice $(L,\beta)$, the **discriminant bilinear form** is $\beta_{A_L}: A_L \times A_L \to {\mathbf{Q}}/{\mathbf{Z}}$, given by $\beta_{A_L}(\overline{x}, \overline{y}) = \beta(x,y) \bmod {\mathbf{Z}}$ for any lifts $x,y \in L {}^{ \vee }$ and $\beta$ the induced form on $L {}^{ \vee }$. It admits an associated quadratic form $q_{A_L}(\overline{x}) = \beta(x,x)\pmod{{\mathbf{Z}}} \in {\mathbf{Q}}/{\mathbf{Z}}$ for any lift $x$. We note that there are two conventions in the literature, where one sometimes defines $q_{A_L}(\overline{x}) \mathrel{\mathop:}= \beta(x,x)\pmod{2{\mathbf{Z}}}\in {\mathbf{Q}}/2{\mathbf{Z}}$; these agree by the isomorphism ${\mathbf{Q}}/{\mathbf{Z}}  { \, \xrightarrow{\sim}\, }   {\mathbf{Q}}/2{\mathbf{Z}}$ induced by multiplication by $2$. We define its **orthogonal group** $\operatorname{O}(A_L)$ as the automorphisms that preserve $q_{A_L}$. The **length** $\ell(L)$ of $L$ is the minimal number of generators for the abelian group $A_L$.
 :::
 
-:::{#prop:discriminant-form-properties .proposition title="{Properties of Discriminant Forms}
+::: {#prop:discriminant-form-properties .proposition title="{Properties of Discriminant Forms}
 "}
 The discriminant forms $b_L$ and $q_L$ of a nondegenerate lattice $L$ are themselves nondegenerate. For any $[v], [w] \in A_L$, the bilinear and quadratic forms are related by $\beta_{A_L}([v],[w]) = {1\over 2}(q_{A_L} ([v]+[w]) - q_{A_L} ([v]) - q_{A_L} ([w]))$, where multiplication by ${1\over 2}$ is interpreted as an isomorphism ${\mathbf{Q}}/2{\mathbf{Z}} \to {\mathbf{Q}}/{\mathbf{Z}}$.
 :::
 
-:::{#prop:scaled-lattice-sequence .proposition title="{Exact Sequence for Scaled Lattices}
+::: {#prop:scaled-lattice-sequence .proposition title="{Exact Sequence for Scaled Lattices}
 "}
 For any lattice $L$ and positive integer $m$, there is a short exact sequence: $$
 0 \to L/mL \hookrightarrow A_{L(m)} \to A_L \to 0
@@ -517,13 +517,13 @@ $$ If $L$ is unimodular, this implies $A_{L(m)} \cong L/mL$. Similarly, by funct
 $$ where $\operatorname{O}^*(L) \mathrel{\mathop:}= \ker(\psi)$ and $\operatorname{O}^*(A_L) \mathrel{\mathop:}= \operatorname{coker}(\psi)$ are the **stable orthogonal groups** of $L$ and $A_L$. The cokernel, $\operatorname{O}^*(A_L) \mathrel{\mathop:}= \operatorname{coker}(\psi)$, measures the obstruction to lifting isometries from the discriminant form $A_L$ to the lattice $L$. We note that $\psi$ is surjective (i.e., $\operatorname{O}^*(A_L) = 0$) when $L$ is indefinite and satisfies $\ell(A_L) + 2 \leq \operatorname{rank}(L)$, where $\ell(A_L)$ is the minimal number of generators of $A_L$. For unimodular lattices like $U$ and $E_8$, the discriminant group is trivial, so $\operatorname{O}^*(L) = \operatorname{O}(L)$.
 :::
 
-:::{#ex:hyperbolic-duals .example title="$U$ and $U(2)$"}
+::: {#ex:hyperbolic-duals .example title="$U$ and $U(2)$"}
 The hyperbolic lattice $U$ is unimodular, so $U^\vee = U$ and its discriminant group $A_U$ is trivial. For the scaled lattice $U(2)$, with Gram matrix $\matt 0220$, the dual is $U(2)^\vee = {1\over 2}U = U$ and we have $A_{U(2)} = U/U(2) \cong ({\mathbf{Z}}/2{\mathbf{Z}})^2 \cong U/2U$.
 :::
 
 #### Torsion Forms over ${\mathbf{Q}}/{\mathbf{Z}}$
 
-:::{#def:torsion-forms .definition title="{Torsion Bilinear and Quadratic Forms}
+::: {#def:torsion-forms .definition title="{Torsion Bilinear and Quadratic Forms}
 "}
 A **torsion bilinear form** is a pair $(G,\beta)$ where $G$ is a finitely generated torsion ${\mathbf{Z}}$-module and $\beta: G \otimes_{{\mathbf{Z}}} G \to {\mathbf{Q}}/{\mathbf{Z}}$ is a bilinear form. A **torsion quadratic form** is a pair $(G,q)$ where $G$ is a torsion module and $q: G \to {\mathbf{Q}}/{\mathbf{Z}}$ is a quadratic form.
 :::
@@ -682,12 +682,12 @@ The following can be found in (Milnor 1958; Serre 1973): if $L$ is an even indef
 
 We conclude with the major classification theorems:
 
-:::{.theorem title="Classification of indefinite unimodular lattices"}
+::: {.theorem title="Classification of indefinite unimodular lattices"}
 Any indefinite unimodular lattice is determined up to isometry by its rank, index, and parity.
 The same is true for _definite_ unimodular lattices $L$ with $\operatorname{rank} L \leq 8$.
 :::
 
-:::{.theorem title="Classification of small unimodular lattices"}
+::: {.theorem title="Classification of small unimodular lattices"}
 Let $L$ be _any_ unimodular integral lattice, definite or indefinite, with $\operatorname{rank}_{{\mathbf{Z}}} L \leq 4$.
 Then either
 
@@ -717,7 +717,7 @@ These lattices contribute to the indecomposable factors of general 2-elementary 
 
 ### Classification Results {#section-2-3}
 
-:::{#def:genus .definition title="{Genus of a Lattice}
+::: {#def:genus .definition title="{Genus of a Lattice}
 "}
 Two lattices $L_1, L_2$ belong to the same **genus** if $L_{1, {\mathbf{Z}}_p} \cong L_{2, {\mathbf{Z}}_p}$ for all primes $p$ and $L_{1, {\mathbf{R}}} \cong L_{2, {\mathbf{R}}}$.
 Lattices in the same genus have the same rank, signature, and determinant, but may not be isometric over ${\mathbf{Z}}$.
@@ -830,7 +830,7 @@ They are partitioned by divisibility: there is one orbit of divisibility 1 vecto
 We are thus interested in classifying orbits of primitive isotropic vectors.
 For lattices containing a double hyperbolic plane $U^2$, we recount the following useful theorems:
 
-:::{#thm:eichler-siegel-transformations .theorem}
+::: {#thm:eichler-siegel-transformations .theorem}
 There is an isometry $$
 \phi: U \oplus U \to (\operatorname{Mat}_{2 \times 2}({\mathbf{Z}}), 2\cdot \operatorname{det})
 .$$ Under $\phi$, the group generated by Eichler-Siegel transformations corresponds to the image of $\operatorname{SL}_2({\mathbf{Z}}) \times \operatorname{SL}_2({\mathbf{Z}})$ acting on a matrix $X$ by $(A, B)\curvearrowright X \mathrel{\mathop:}= A X B^{-1}$.
@@ -849,7 +849,7 @@ The action of $SL_2({\mathbf{Z}})$ by left multiplication corresponds to element
 We conclude using the fact that $SL_2({\mathbf{Z}})$ is generated by elementary matrices.
 :::
 
-:::{.theorem title="{[@Sca87, Prop 3.7.3]}
+::: {.theorem title="{[@Sca87, Prop 3.7.3]}
 "}
 Let $L$ be an even lattice that decomposes as $L  { \, \xrightarrow{\sim}\, }   U^{2} \oplus M$ where $M$ is any lattice, and suppose $v, w \in L[k]$ for some fixed $k$.
 Then $$
@@ -858,7 +858,7 @@ v \sim*{E(L)} w \Longleftrightarrow\left[v^{*}\right]=\left[w^{*}\right] \in A\*
 $$
 :::
 
-:::{.proof title="Sketch"}
+::: {.proof title="Sketch"}
 Suppose that $\phi(v)=w$ for some $\phi \in E(L)$. Then necessarily $\phi^{*}\left(\left[v^{*}\right]\right)=\left[w^{*}\right]$ in $A_{L}$ by restriction. However, $E(L) \subseteq \operatorname{O}^*(L)$, so $\phi$ must induce the identity on $A_{L}$ and thus $\left[v^{*}\right]=\left[w^{*}\right]$. Conversely, suppose that $\left[v^{*}\right]=\left[w^{*}\right]$ in $A_{L}$. Write $L=U_{1} \oplus U_{2} \oplus M$; then by the above proposition we may assume that $v, w \in L^{\prime}\mathrel{\mathop:}= M \oplus U_{1}$ up to $E\left(U_{1} \oplus U_{2}\right)$. Since $\left[v^{*}\right]=\left[w^{*}\right]$, in particular these elements have the same order in $A_{L}$, and so $\operatorname{div}_{L}(v)=\operatorname{div}_{L}(w)=d$ is a fixed positive integer. Thus there exist $x, y \in L^{\prime}$ such that $\beta(x, v)=d$ and $\beta(y, w)=d$. We now claim that $z\mathrel{\mathop:}= \frac{v}{d}-\frac{w}{d}=\frac{v-w}{d}$ is an element of $M \oplus U_{1}$. This follows from the fact that $v^{*} \equiv w^{*}\left(\bmod L^{\prime}\right)$, so $\frac{v}{d} \equiv \frac{w}{d}$ $\left(\bmod L^{\prime}\right)$. Thus $z\mathrel{\mathop:}= \frac{v}{d}-\frac{w}{d} \equiv 0 \bmod L$ is an element of $L^{\prime}$. Using the fact that $d z^{2}=2 v z$, a direct calculation shows that the following composition maps $v$ to $w$: $$
 E_{e, y} \circ E_{f,-z} \circ E_{e,-x}
 .
@@ -873,7 +873,7 @@ If $I \in \operatorname{O}^*(L)$ is an involution and $L$ is 2-elementary, then 
 
 #### Applications
 
-:::{#def:overlattices-gluing .definition title="{Overlattices and Gluing Theory}
+::: {#def:overlattices-gluing .definition title="{Overlattices and Gluing Theory}
 "}
 An **overlattice** $L$ of a lattice $S$ is a lattice containing $S$ as a finite-index sublattice.
 Nikulin's theory provides a classification of even overlattices of $S$ in terms of isotropic subgroups of $A_S$ up to $\operatorname{O}(S)$.
@@ -892,7 +892,7 @@ We first note a basic tool: for any lattice $L$, there is a canonical primitive 
 
 #### Scattone's Methods
 
-:::{#rem:scattone-method-niemeier .remark title="Scattone's Method: Enumerating Boundary Components via Niemeier Lattices"}
+::: {#rem:scattone-method-niemeier .remark title="Scattone's Method: Enumerating Boundary Components via Niemeier Lattices"}
 To motivate the detailed study of primitive embeddings, we note that the method of (Scattone 1987) provides a concrete arithmetic approach to enumerating $0$-cusps in the Baily--Borel compactification $\overline{F_{2d}}^{ \operatorname{BB} }$ of the moduli space of degree-$2d$ polarized K3 surfaces.
 
 By the classification of boundary components for arithmetic quotients of Hermitian symmetric domains ((Baily and Borel 1966)), $0$-cusps correspond to $\Gamma_{2d}$-orbits of primitive isotropic lines $I \subset L_{2d}$, where $$
@@ -909,7 +909,7 @@ From this, we find that the class number $\operatorname{cl}(T)$ directly indluen
 
 #### Existence and Uniqueness
 
-:::{#thm:nik79-1-14-4 .theorem title="{Nikulin's Analog of Witt's Theorem [@Nik79, Thm.~1.14.4]}
+::: {#thm:nik79-1-14-4 .theorem title="{Nikulin's Analog of Witt's Theorem [@Nik79, Thm.~1.14.4]}
 "}
 Let $S$ be an even lattice and $L$ an even unimodular lattice.
 Then
@@ -957,10 +957,8 @@ When $\ell(A) > \max_p \ell(A_p)$, the weak criterion is strictly more restricti
 ::: {.proposition title="Finiteness of embeddings for even, unimodular lattices"}
 If $S$ and $L$ are even lattices and $L$ is unimodular, then $\operatorname{Emb}(S, L)$ is a finite set.
 :::
-
 :::
-proof
-By (Nikulin 1979c, Prop.
+proof By (Nikulin 1979c, Prop.
 1.6.1), such a primitive embedding $\iota: S \hookrightarrow L$ is determined by an isometry $\gamma: A_{S}  { \, \xrightarrow{\sim}\, }   A_{T}(-1)$, two such primitive embeddings are equivalent if and only if $\gamma_{1}$ is conjugate to $\gamma_{2}$ under $\operatorname{O}\left(A_{T}\right)$, and $\iota_{1}\left(S_{1}\right)  { \, \xrightarrow{\sim}\, }   \iota_{2}\left(S_{2}\right)$ are equivalent primitive sublattices if $\exists(\phi, \psi) \in \operatorname{O}(S) \oplus \operatorname{O}(T)$ such that $\left.\gamma_{1} \circ \phi\right|_{A_{S}}=\left.\psi\right|_{A_{T}} \circ \gamma_{2}$.
 Since $A_{S}, A_{T}$ are finite abelian groups, $\operatorname{Isom}\left(A_{S}, A_{T}\right)$ is a finite set, as is $\operatorname{O}\left(A_{T}\right)$.
 Moreover, noting that if $S_{1}  { \, \xrightarrow{\sim}\, }   S_{2}$ then $A_{S_{1}}  { \, \xrightarrow{\sim}\, }   A_{S_{2}}$ and thus $\operatorname{Emb}\left(S_{1}, L\right) \cong \operatorname{Emb}\left(S_{2}, L\right)$, so $\operatorname{Emb}(S, L)$ only depends on the isometry class of $S$.
@@ -1123,7 +1121,7 @@ By (Nikulin 1979a, Thm.
 By construction, $f*{T}$ and $f_{S}$ act identically on $A_S$ and $A_T$, and so lift to an isometry $f\in \operatorname{O}(L)$ preserving both $S$ and $T$.
 :::
 
-:::{.lemma title="{[@AEGS23, Lemma 2.8]}
+::: {.lemma title="{[@AEGS23, Lemma 2.8]}
 "}
 There exists a closed subscheme $X \subset F_{(2,2,0)}$ such that $F_{{\mathrm{En}}, 2}$ is canonically isomorphic to the normalization of $X$.
 :::
@@ -1153,7 +1151,7 @@ The rational boundary components (or **cusps**) of $\partial\overline{F_\Gamma}^
 In particular, **0-cusps** correspond to orbits of isotropic lines $\eta \subset L$, and **1-cusps** correspond to orbits of isotropic planes $I \subset L$.
 We can thus often combinatorially understand a compactification by first constructing the following:
 
-:::{#def:cusp-diagrams-moduli .definition title="{Cusp Diagrams}
+::: {#def:cusp-diagrams-moduli .definition title="{Cusp Diagrams}
 "}
 Let $X$ be a complex analytic space equipped with a stratification $\partial X = \bigsqcup_{i \geq 0} \partial_i X$ by boundary strata indexed by codimension.
 The **cusp diagram** of $X$ is the directed graph whose vertices index the irreducible components of $\partial_i X$, with a directed edge $e_{i \to j}$ corresponding to components $V_i$ and $V_j$ whenever $V_j$ lies in the Zariski closure of $V_i$.
@@ -1169,7 +1167,7 @@ This yields integral affine structures and ultimately dlt models of stable degen
 
 #### Root Systems and Weyl Groups
 
-:::{#def:root-system-k-roots .definition title="{Root System and k-Roots}
+::: {#def:root-system-k-roots .definition title="{Root System and k-Roots}
 "}
 Let $L$ be a nondegenerate integranl lattice and let $v\in L$ be a primitive vector.
 We recall that the reflection in $v$ is defined by the formula $$
@@ -1187,7 +1185,7 @@ We say $L$ is a **root lattice** if it is generated by a set of roots.
 We call any group generated by roots a **reflection group**.
 :::
 
-:::{#def:discriminant-locus-chambers .definition title="{Discriminant Locus and Weyl Chambers}
+::: {#def:discriminant-locus-chambers .definition title="{Discriminant Locus and Weyl Chambers}
 "}
 The **discriminant locus** is the union of all mirrors, $$
 \Delta(L) \mathrel{\mathop:}=  \bigcup_{v \in \Phi_2(L)} v^{\perp L}
@@ -1783,7 +1781,7 @@ The fixed sublattice under this involution is precisely the Enriques transcenden
 At each 0-cusp $\eta$ of $\partial\overline{F_{(2,2,0)}}^{ \operatorname{BB} }$, which are distinguished by primitive isotropic vectors $\eta\in T_{\operatorname{dP}}$ of divisibility 1 or 2, there exists a stable reflection group $\Gamma_\eta$ whose reflection group $W(\Gamma_\eta)$ and associated Coxeter diagram $G(\Gamma\eta)$ encodes the incidence relations of points and curves in $\partial \overline{F_{(2,2,0)}}^{ \operatorname{BB} }$ at $I$.
 T The key technical result governing the folding is:
 
-:::{#lem-which-roots-descend .lemma title="Root folding criterion"}
+::: {#lem-which-roots-descend .lemma title="Root folding criterion"}
 Let $\Phi(T_{\operatorname{dP}})$ be the root syste of $T_{\operatorname{dP}}$ and $I$ be the induced involution.
 The folded roots $\beta_{[v]} \in\Phi( T_{\operatorname{dP}}^{\left\langle I \right\rangle} )$ arise in exactly one of the following ways:
 
@@ -2698,10 +2696,8 @@ We then find that all divisibility one vectors are in the same orbit:
 "}
 If $\operatorname{div}_{T_{{\mathrm{En}}}}(v)=1$, then $v \sim_{{\Gamma_{{\mathrm{En}}, 2}}  } v_{1} \mathrel{\mathop:}= e \in U$.
 :::
-
 :::
-proof
-We apply \Cref{orbit-classification-sterk}: since
+proof We apply \Cref{orbit-classification-sterk}: since
 
 - $v^{2}=e^{2}=0$,
 - $\operatorname{div}_{T_{{\mathrm{En}}}}(v)=\operatorname{div}_{T_{{\mathrm{En}}}}(e)=1$, and
@@ -3377,6 +3373,46 @@ This section formalizes semifans and semitoroidal compactifications, describes a
     title="{ Semifans [@???] }
     title="{ Semifans [@???] }
     title="{ Semifans [@???] }
+    title="{ Semifans [@???] }
+    title="{ Semifans [@???] }
+    title="{ Semifans [@???] }
+    title="{ Semifans [@???] }
+    title="{ Semifans [@???] }
+    title="{ Semifans [@???] }
+    title="{ Semifans [@???] }
+    title="{ Semifans [@???] }
+    title="{ Semifans [@???] }
+    title="{ Semifans [@???] }
+    title="{ Semifans [@???] }
+    title="{ Semifans [@???] }
+    title="{ Semifans [@???] }
+    title="{ Semifans [@???] }
+    title="{ Semifans [@???] }
+    title="{ Semifans [@???] }
+    title="{ Semifans [@???] }
+    title="{ Semifans [@???] }
+    title="{ Semifans [@???] }
+    title="{ Semifans [@???] }
+    title="{ Semifans [@???] }
+    title="{ Semifans [@???] }
+    title="{ Semifans [@???] }
+    title="{ Semifans [@???] }
+    title="{ Semifans [@???] }
+    title="{ Semifans [@???] }
+    title="{ Semifans [@???] }
+    title="{ Semifans [@???] }
+    title="{ Semifans [@???] }
+    title="{ Semifans [@???] }
+    title="{ Semifans [@???] }
+    title="{ Semifans [@???] }
+    title="{ Semifans [@???] }
+    title="{ Semifans [@???] }
+    title="{ Semifans [@???] }
+    title="{ Semifans [@???] }
+    title="{ Semifans [@???] }
+    title="{ Semifans [@???] }
+    title="{ Semifans [@???] }
+    title="{ Semifans [@???] }
 
 } let $V$ be a real finite-dimensional vector space, and let $C \subset V$ be an open, nondegenerate convex cone. A **semifan** ${\mathcal{F}}$ in $C$ is a collection of closed, convex, rational polyhedral cones $\sigma \subset  \mathfrak{C} _{{\mathbf{Q}}}$ such that:
 
@@ -3386,22 +3422,18 @@ This section formalizes semifans and semitoroidal compactifications, describes a
 
 Unlike a fan, ${\mathcal{F}}$ is not required to be locally finite, nor to cover all of $C$. In particular, ${\mathcal{F}}$ may be infinite and its support $\bigcup_{\sigma \in {\mathcal{F}}} \sigma$ may be a proper subset of $ \mathfrak{C} _{{\mathbf{Q}}}$. This generalization allows, for example, arrangements arising from infinite or non-polyhedral wall structures, as well as dual complexes of degenerations; it thus extends the toroidal theory to situations where global polyhedrality or local finiteness fails.
 :::
-
 :::
-remark
-Recall that the positive cone associated to a primitive isotropic sublattice and its rational closure are defined by
+remark Recall that the positive cone associated to a primitive isotropic sublattice and its rational closure are defined by
 $$
 
 \mathfrak{C} _{I} \mathrel{\mathop:}= \left\{{ v \in \overline{T}_{ I, {\mathbf{R}} } {~\mathrel{\Big\vert}~} (v, v) > 0}\right\}, \quad
 \mathfrak{C} _{I, {\mathbf{Q}}} \mathrel{\mathop:}= \bigcup \left\{{
 {\mathbf{R}}_{\geq 0} \cdot v {~\mathrel{\Big\vert}~} v \in \overline{T}_{ I, {\mathbf{Q}} } , v^2 \geq 0
 }\right\}
-,$$ \todo{Duplicated.
-Also, should include isotropic rays...?} which defines a real hyperbolic space by projectivization: $$
-\mathbb{H}\_I \mathrel{\mathop:}= {\mathbf{P}}( \mathfrak{C} _{I}) \mathrel{\mathop:}= \left\{{
-\left\langle v \right\rangle*{{\mathbf{R}}*{>0}} \subset \overline{T}_{ I, {\mathbf{R}} } {~\mathrel{\Big\vert}~} v^2 > 0
-}\right\}
-.$$ A **tiling** $\mathcal{T}_I$ of $\mathbb{H}_I$ is a locally finite collection of convex polyhedral subsets $\{\tau_\alpha\}_{\alpha \in A}$ such that $\mathbb{H}\_I = \bigcup_\alpha \tau*\alpha^\circ$ is disjoint union of the relative interiors of the tiles, and for each $\alpha$, there is a cone $\sigma \in {\mathcal{F}}_I$ with $\tau*\alpha = {\mathbf{P}}(\sigma)$ where ${\mathcal{F}}_I$ is a semifan in $ \mathfrak{C} _{I, {\mathbf{Q}}}$. If for every cone $\sigma \in {\mathcal{F}}_I$ there is a decomposition $\sigma = P \times H_{I, {\mathbf{R}}}$ where $P \subset  \overline{T}_{ I, {\mathbf{R}}  } $ is a convex polytope and $H_{I, {\mathbf{R}}} \subset  \overline{T}_{ I, {\mathbf{R}}  } $ is a fixed real linear subspace, then we say the lattice $H_I \mathrel{\mathop:}=  H_{I, {\mathbf{R}}} \cap  \overline{T}_{ I  } $ is the **coning direction**, and the semifan (or equivalently the tiling) is **coned in the direction of $H_I$\*\*.
+,$$ \todo{Duplicated.Also, should include isotropic rays...?} which defines a real hyperbolic space by projectivization:
+$$
+\mathbb{H}\_I \mathrel{\mathop:}= {\mathbf{P}}( \mathfrak{C} *{I}) \mathrel{\mathop:}= \left\{{ \left\langle v \right\rangle*{{\mathbf{R}}*{>0}} \subset \overline{T}*{ I, {\mathbf{R}} } {~~\mathrel{\Big\vert}~~} v^2 > 0 }\right\} .$$ A **tiling** $\mathcal{T}_I$ of $\mathbb{H}_I$ is a locally finite collection of convex polyhedral subsets $\{\tau_\alpha\}_{\alpha \in A}$ such that $\mathbb{H}\_I = \bigcup_\alpha \tau*\alpha^\circ$ is disjoint union of the relative interiors of the tiles, and for each $\alpha$, there is a cone $\sigma \in {\mathcal{F}}_I$ with $\tau*\alpha = {\mathbf{P}}(\sigma)$ where ${\mathcal{F}}_I$ is a semifan in $ \mathfrak{C} _{I, {\mathbf{Q}}}$.
+If for every cone $\sigma \in {\mathcal{F}}_I$ there is a decomposition $\sigma = P \times H_{I, {\mathbf{R}}}$ where $P \subset  \overline{T}_{ I, {\mathbf{R}}  } $ is a convex polytope and $H_{I, {\mathbf{R}}} \subset  \overline{T}_{ I, {\mathbf{R}}  } $ is a fixed real linear subspace, then we say the lattice $H_I \mathrel{\mathop:}=  H_{I, {\mathbf{R}}} \cap  \overline{T}_{ I  } $ is the **coning direction**, and the semifan (or equivalently the tiling) is **coned in the direction of $H_I$\*\*.
 :::
 
 :::{.definition title="$\\Gamma$-admissible semifans"}
@@ -3492,7 +3524,7 @@ Our work in (**AEGS23?**) relies on the fact that recognizability was proved for
 
 #### Generalized Coxeter Semifans and Relevant Roots
 
-:::{#def:relevant-irrelevant .definition title="Relevant and irrelevant roots"}
+::: {#def:relevant-irrelevant .definition title="Relevant and irrelevant roots"}
 Let $ \overline{T}_{ \eta } $ be the boundary lattice of signature $(1, n-1)$ for a $0$-cusp $\eta$, with stable reflection group $W = W(\Gamma_\eta)$, simple root system $\Phi = \Phi(\Gamma_\eta)$, and fundamental chamber $ \mathfrak{C} = \mathfrak{C} _\eta$.
 The Coxeter diagram is $G = G(\Gamma_\eta)$. A partition $\Phi = \Phi^{\mathrm{rel}} \sqcup \Phi^{\mathrm{irr}}$ into **relevant** and **irrelevant** simple roots is defined as follows:
 
@@ -3501,7 +3533,7 @@ The Coxeter diagram is $G = G(\Gamma_\eta)$. A partition $\Phi = \Phi^{\mathrm{r
 - The **relevant roots** are those in $\Phi^{\mathrm{rel}} = \Phi \setminus \Phi^{\mathrm{irr}}$.
 :::
 
-:::{.definition title="Generalized Coxeter Semifan {[@AET19a, Def.~4.16]}
+::: {.definition title="Generalized Coxeter Semifan {[@AET19a, Def.~4.16]}
 "}
 Fix a partition $\Phi = \Phi^{\mathrm{irr}} \sqcup \Phi^{\mathrm{rel}}$.
 Let $W^{\mathrm{irr}} = \langle w_\alpha {~\mathrel{\Big\vert}~} \alpha \in \Phi^{\mathrm{irr}} \rangle \subset W$ denote the reflection subgroup generated by reflections in the irrelevant roots.
@@ -3523,14 +3555,14 @@ The chambers cut out by relevant walls in $ \mathfrak{C} $ correspond to regions
 
 We thus obtain a natural, purely combinatorial way to interpolate between the maximal and minimal compactifications of $F_\Gamma$, which can be encoded in a single combinatorial object that we now describe.
 
-:::{#def:semifanposet .definition title="{The semifan poset of a cone}
+::: {#def:semifanposet .definition title="{The semifan poset of a cone}
 "}
 Let $V$ be a real finite-dimensional vector space and $ \mathfrak{C} \subset V$ an open convex cone.
 The **semifan poset** $\mathrm{SFan}( \mathfrak{C} )$ is the set of all semifans in $ \mathfrak{C} $, partially ordered by refinement: ${\mathcal{F}} \leq {\mathcal{F}}'$ if every cone of ${\mathcal{F}}$ is contained in a cone of ${\mathcal{F}}'$.
 The maximal (finest) and minimal (coarsest) elements correspond to the finest locally polyhedral subdivision and the single full cone, respectively.
 :::
 
-:::{#def:semitoroidalposet .definition title="{The semitoroidal compactification poset}
+::: {#def:semitoroidalposet .definition title="{The semitoroidal compactification poset}
 "}
 The **semitoroidal compactification poset** $ \mathcal{S} _\Gamma$ of $F_\Gamma$ is the set of isomorphism classes of semitoroidal compactifications $\overline{F_\Gamma,   \mathcal{F} _{\bullet} }^{  \mathcal{F} _{\bullet} }$ constructed from compatible systems of $\Gamma$-admissible semifans $ \mathcal{F} _{\bullet} $ ranging over the cusps $I$ of $\overline{F_\Gamma}^{ \operatorname{BB} }$. $ \mathcal{S} _\Gamma$ is partially ordered: $\overline{F_\Gamma}^{   \mathcal{F} _{\bullet}  } \leq \overline{F_\Gamma}^{   \mathcal{G} _{\bullet}  }$ if $ \mathcal{F} \_I$ refines $ \mathcal{G} \_I$ for all $I$.
 This order is reversed under induced morphisms, i.e., coarser semifans yield "smaller" compactifications.
@@ -3539,7 +3571,7 @@ This order is reversed under induced morphisms, i.e., coarser semifans yield "sm
 
 \todo{Repeated}
 
-:::{#def:coxetersemiposet .definition title="{The Coxeter semitoroidal compactification poset}
+::: {#def:coxetersemiposet .definition title="{The Coxeter semitoroidal compactification poset}
 "}
 For each $0$-cusp $\eta$ of $\overline{F_\Gamma}^{ \operatorname{BB} }$, let $G(\Gamma_\eta)$ be the stable Coxeter diagram, and $ \mathcal{P} _{G(\Gamma_\eta)}$ the poset of subdiagrams under inclusion.
 Define the **Coxeter semitoroidal compactification poset** of $F_\Gamma$ as the coproduct poset $$
@@ -3547,7 +3579,7 @@ Define the **Coxeter semitoroidal compactification poset** of $F_\Gamma$ as the 
 .$$ An element $(D_\eta) \in  \mathcal{P} _\Gamma$ specifies, for each $0$-cusp, a subdiagram $D_\eta \subset G(\Gamma_\eta)$ and thus a set of irrelevant roots at each cusp.
 :::
 
-:::{#prop:coxsemiposetmap .proposition title="{Coxeter semifan system and main identification}
+::: {#prop:coxsemiposetmap .proposition title="{Coxeter semifan system and main identification}
 "}
 There is a canonical poset morphism $\Psi\colon  \mathcal{P} _\Gamma \longrightarrow  \mathcal{S} _\Gamma$ which sends a tuple $(D_\eta)$ of subdiagrams, one for each $0$-cusp $\eta$, to the induced semitoroidal compactification, constructed by gluing together maximal cones of generalized Coxeter semifans (as in \Cref{def:coxetersemiposet}) along all omitted walls, corresponding to the nodes omitted in $D_\eta$.
 The maximal element of $ \mathcal{P} _\Gamma$, where no nodes are omitted, corresponds to the Coxeter fan and thus the toroidal compactification. The minimal element, where all nodes are omitted at each cusp, corresponds to the Baily--Borel fan $\Sigma^{\operatorname{BB}}$ and thus $\overline{F_\Gamma}^{ \operatorname{BB} }$. Morphisms in $ \mathcal{P} _\Gamma$ corresponding to deleting more nodes correspond to coarsenings of the semifans and thus to proper birational morphisms between the corresponding semitoroidal compactifications.
@@ -3606,25 +3638,25 @@ These are in turn parametrized by $\mathrm{IAS}^2$ with involutions.
 
 \todo{Copy in all of the comments/remarks from notes.}
 
-:::{#sing-deminormal .definition title="Demi-normal Variety"}
+::: {#sing-deminormal .definition title="Demi-normal Variety"}
 A variety $X$ is **demi-normal** if $X$ is reduced, \$ X \$ is \$ S_2 \$ and normal crossing in codimension one (every codimension one singularity is analytically isomorphic to a normal crossing or ordinary node).
 :::
 
-:::{#sing-s2 .definition title="Serre’s $S_2$ Condition"}
+::: {#sing-s2 .definition title="Serre’s $S_2$ Condition"}
 A Noetherian scheme $X$ satisfies **Serre's $S_2$ condition** if, for every $x\in X$, $\operatorname{depth}\, {\mathcal{O}}_{X,x} \geq \min\{2, \dim {\mathcal{O}}_{X,x}\}.$ For surfaces, $S_2$ implies $X$ is Cohen--Macaulay in codimension one.
 :::
 
-:::{#sing-snc .definition title="Simple Normal Crossings (snc)"}
+::: {#sing-snc .definition title="Simple Normal Crossings (snc)"}
 A variety $X$ has **simple normal crossings (snc)** singularities if, at each point $x \in X$, there exists an analytic or étale neighborhood isomorphic to $(x_1 x_2 \cdots x_k = 0)\subset {\mathbf{A}}^n$ for some $k \leq n$, i.e., $X$ locally looks like $k$ coordinate hyperplanes.
 :::
 
-:::{#sing-gor-qgor .definition title="Gorenstein and $\{\mathbf{Q}
+::: {#sing-gor-qgor .definition title="Gorenstein and $\{\mathbf{Q}
 }$-Gorenstein Varieties"}
 A scheme $X$ of pure dimension is **Gorenstein** if it is Cohen--Macaulay and its dualizing sheaf $\omega_X$ is invertible.
 $X$ is **${\mathbf{Q}}$-Gorenstein** if $\omega_X$ is ${\mathbf{Q}}$-Cartier, i.e., some positive tensor power $\omega_X^{\otimes m}$ is invertible for $m > 0$.
 :::
 
-:::{#pairs-ade .definition title="ADE Singularities (Du Val, Rational Double Points)"}
+::: {#pairs-ade .definition title="ADE Singularities (Du Val, Rational Double Points)"}
 An **ADE singularity** (Du Val or rational double point) is a normal surface singularity whose minimal resolution has exceptional curves intersecting according to an ADE Dynkin diagram with analytic forms:
 
 `\begin{align*}
@@ -3636,7 +3668,7 @@ E_8 &\colon x^2 + y^3 + z^5 = 0
 \end{align*}`{=tex}
 :::
 
-:::{#sing-normalization .definition title="Normalization and Double Locus"}
+::: {#sing-normalization .definition title="Normalization and Double Locus"}
 Let \$ X \$ be a reduced, demi-normal scheme, as defined above.
 The **normalization** of $X$ is a finite birational morphism [ \nu\colon \overline{X} \to X ] with $ {X}^{\nu} $ normal, universal among morphisms from normal schemes to $X$.
 \### Definition: The Conductor Subscheme and Double Locus
@@ -3666,7 +3698,7 @@ Its practical implications by dimension are as follows:
 
 - $\dim(X) \geq 3:$ The singular locus of $ {X}^{\nu} $ is of codimension at least 2, and consists of *normal singularities* -- these can generally be complicated.
 
-:::{.theorem title="Zariski's Main Theorem (Recognition Theorem for Normalizations)"}
+::: {.theorem title="Zariski's Main Theorem (Recognition Theorem for Normalizations)"}
 Let $X$ be a reduced, separated, Noetherian scheme, and let $f \colon Y \to X$ be a morphism.
 Then $f$ is (up to unique isomorphism) the normalization of $X$ if and only if:
 
@@ -3686,11 +3718,11 @@ In this case, $f$ is an isomorphism over the smooth locus of $X$.
 
 #### Pairs
 
-:::{#pairs-logpair .definition title="Log Pair $(X, D)$"}
+::: {#pairs-logpair .definition title="Log Pair $(X, D)$"}
 A **log pair** is a pair $(X, D)$, where $X$ is a normal variety over ${\mathbf{C}}$ and $D = \sum d_i D_i$ is an effective ${\mathbf{Q}}$-divisor on $X$ with coefficients $0 \leq d_i \leq 1$.
 :::
 
-:::{#pairs-lc .definition title="Log Canonical (lc) Singularities"}
+::: {#pairs-lc .definition title="Log Canonical (lc) Singularities"}
 Let \$ X \$ be a normal variety over \$ {\mathbf{C}} \$, and let \$ R = \sum r_i R_i \$ be an effective \$ {\mathbf{Q}} \$-divisor with \$ 0 \leq r_i \leq 1 \$.
 For any log resolution \$ f\colon Y \to X \$, and for each prime divisor \$ E \$ on \$ Y \$, the **discrepancy** \$ a(E, X, R) \$ is defined by [ K_Y = f\^\*(K_X + R) + \sum\_E a(E, X, R), E. ] Let \$ (X, D) \$ be a log pair, where \$ X \$ is a normal variety and \$ D \$ is a $\mathbb{Q}$-divisor.
 The pair is said to be **log canonical** (lc) if \$ K_X + D \$ is $\mathbb{Q}$-Cartier and, for every log resolution \$ f: Y \to X \$ and every prime divisor \$ E \$ on \$ Y \$, the discrepancy satisfies \$ a(E, X, D) \geq -1 \$.
@@ -3749,7 +3781,7 @@ Thus, log canonical singularities constitute the maximal class for which the pro
 Canonical and log canonical singularities appear naturally on canonical models of varieties of general type, and this inclusion ensures that the canonical ring has the necessary finiteness properties.
 The MMP is specifically designed so that, under finite generation, canonical models admit at worst lc singularities, which are thus the natural endpoint for varieties of general type constructed via the MMP.
 
-:::{#pairs-dlt .definition title="Divisorial Log Terminal (dlt) Singularities"}
+::: {#pairs-dlt .definition title="Divisorial Log Terminal (dlt) Singularities"}
 A pair \$ (X, D) \$, where \$ X \$ is normal and \$ D \$ is an effective \$ {\mathbf{Q}} \$-divisor, is said to be **divisorial log terminal (dlt)** if \$ K_X + D \$ is \$ {\mathbf{Q}} \$-Cartier, and there exists a log resolution \$ f \colon Y \to X \$ such that:
 
 - for every \$ f \$-exceptional divisor \$ E \$, the discrepancy \$ a(E, X, D) \> -1 \$,
@@ -3757,7 +3789,7 @@ A pair \$ (X, D) \$, where \$ X \$ is normal and \$ D \$ is an effective \$ {\ma
 - all log canonical centers are contained in the support of the strict transform of \$ D \$.
 :::
 
-:::{#pairs-slc .definition title="Semi-Log Canonical (slc) Pairs"}
+::: {#pairs-slc .definition title="Semi-Log Canonical (slc) Pairs"}
 Let \$ X \$ be a demi-normal scheme and \$ R = \sum r_i R_i \$ an effective \$ {\mathbf{Q}} \$-divisor on \$ X \$ with \$ 0 \leq r_i \leq 1 \$.
 The pair \$ (X, R) \$ is called **semi-log canonical (slc)** if:
 
@@ -4385,10 +4417,8 @@ For each component $V_i$, let $D_i = V_i \cap \overline{({\mathcal{X}}_0 \setmin
 Then the sum of the charges of these pairs is constant: [ \sum\_{i=1}\^n Q(V_i, D_i) = 24. ] This imposes the constraint that at most 24 of the components $V_i$ can be non-toric, as toric pairs contribute zero to the sum.
 This result provides a rigidity condition on the combinatorics of K3 degenerations (Friedman and Miranda 1983, Thm.\~2.2), (Friedman 2015).
 :::
-
 :::
-remark
-The conservation property constrains the possible combinatorial types of ${\mathcal{X}}_0$s and ensures that the total complexity of a degeneration, as measured by the charge, remains constant across the moduli space.
+remark The conservation property constrains the possible combinatorial types of ${\mathcal{X}}_0$s and ensures that the total complexity of a degeneration, as measured by the charge, remains constant across the moduli space.
 This invariance establishes the relationship between the KSBA and Baily-Borel compactifications of the moduli space.
 :::
 
@@ -4435,10 +4465,8 @@ This equator corresponds to the flat limit divisor ${\mathcal{R}}_0$ in the dege
 For the cusp $(18,2,0)_1$, $R_{\mathrm{IA}}$ consists of edges along the equator with weights alternating between $2$ and $1$.\
 For the cusp $(18,0,0)_1$, $R_{\mathrm{IA}}$ has no support on the bottom edge of $P(\lambda)$, and the associated components of ${\mathcal{R}}_0$ in ${\mathcal{X}}_0$ are empty.
 :::
-
 :::
-remark
-The construction of $P(\lambda)$ and $B(\lambda)$ may require certain coordinates of $\ell$ to be even, depending on the configuration of the singularities and the structure of the underlying lattice.
+remark The construction of $P(\lambda)$ and $B(\lambda)$ may require certain coordinates of $\ell$ to be even, depending on the configuration of the singularities and the structure of the underlying lattice.
 These divisibility conditions ensure, for example, that an $I_2$-type singularity may be split into two $I_1$-type singularities in the integral-affine structure.
 Coordinates such as $\ell_{20}$ and $\ell_{21}$ for cusps \todo{???} correspond to twice the lattice distance between pairs of integral-affine singularities that are introduced via surgery or gluing operations in the polytope.
 These entries record the geometric distances between ingularities or their collisions in integral affine structure.
@@ -4902,20 +4930,18 @@ The image $j(F_{{\mathrm{En}}, 2})$ consists precisely of those $(X, H, \iota_{\
 
 Equivalently, [ j(F_{{\mathrm{En}}, 2}) = \left{ (X, H, \iota_{\operatorname{dP}}) \in F_{(2,2,0)} : \exists \iota_{{\mathrm{En}}}, [\iota_{{\mathrm{En}}},\iota_{\operatorname{dP}}]=0, \text{ and } \operatorname{Pic}(X)\^{I_{{\mathrm{En}}} = -1} = T_{{\mathrm{En}}} \right}. ]
 :::
-
 :::
-proof
-For $X = \pi^{-1}(Z)$ as above, the involution $\iota_{{\mathrm{En}}}$ is fixed-point-free, $\iota_{\operatorname{dP}}$ arises canonically from the polarization, and the anti-invariant lattice is explicitly computed as $T_{{\mathrm{En}}}$ using the cohomology of double covers and the configuration of the involutions. The presence of these two commuting involutions together with the polarization forces the Picard lattice to contain $T_{{\mathrm{En}}}$ primitively. Conversely, any $(X, H, \iota_{\operatorname{dP}})$ with such a primitive embedding and compatible involutions arises as the canonical cover of some Enriques surface with polarization of degree $2$.
+proof For $X = \pi^{-1}(Z)$ as above, the involution $\iota_{{\mathrm{En}}}$ is fixed-point-free, $\iota_{\operatorname{dP}}$ arises canonically from the polarization, and the anti-invariant lattice is explicitly computed as $T_{{\mathrm{En}}}$ using the cohomology of double covers and the configuration of the involutions.
+The presence of these two commuting involutions together with the polarization forces the Picard lattice to contain $T_{{\mathrm{En}}}$ primitively.
+Conversely, any $(X, H, \iota_{\operatorname{dP}})$ with such a primitive embedding and compatible involutions arises as the canonical cover of some Enriques surface with polarization of degree $2$.
 :::
 
 :::{#prop:period-compatibility .proposition title="{Period Compatibility and Linear Subdomain}
 "}
 Let $S_{\operatorname{dP}}$ be the invariant lattice of $\iota_{\operatorname{dP}}$ and $S_{{\mathrm{En}}}$ that of $\iota_{{\mathrm{En}}}$. Then [ T_{\operatorname{dP}} \oplus S_{\operatorname{dP}} = T\_{\mathrm{en}} \oplus S_{{\mathrm{En}}} \hookrightarrow H\^2(X, \mathbb{Z}), ] with $T_{\operatorname{dP}} \cong U(2)$ and $T_{\mathrm{en}} \cong U(2) \oplus E_8(-2)$. For any $(Z,L) \in F_{{\mathrm{En}}, 2}$, the period point for $X$ lies in the orthogonal complement of $T_{{\mathrm{En}}}$ in the K3 period domain. Thus, the image $j(F_{{\mathrm{En}}, 2})$ is described as the subset of the moduli space where the periods are orthogonal to the fixed lattice $T_{{\mathrm{En}}}$.
 :::
-
 :::
-proof
-This follows directly from the construction: the double cover, involutions, and polarization together prescribe the lattice embedding, forcing the period to be on the locus cut out by the orthogonality to $T_{{\mathrm{En}}}$.
+proof This follows directly from the construction: the double cover, involutions, and polarization together prescribe the lattice embedding, forcing the period to be on the locus cut out by the orthogonality to $T_{{\mathrm{En}}}$.
 :::
 
 :::{#def:zariski-closure-b .definition title="{Zariski Closure $B$}
@@ -4927,10 +4953,10 @@ Define [ B := \overline{j(F_{{\mathrm{En}}, 2})} \subset  \overline{F_{(2,2,0)}}
 "}
 $F_{{\mathrm{En}}, 2}$ is realized as a locally closed, irreducible component of the Noether--Lefschetz locus $\mathrm{NL}_{T_{{\mathrm{En}}}} \subset F_{(2,2,0)}$. The Zariski closure $B$ in $ \overline{F_{(2,2,0)}} $ parametrizes exactly all (possibly degenerate) degree-4 K3 surfaces $(X, H)$ with a compatible pair of involutions $(\iota_{{\mathrm{En}}}, \iota_{\operatorname{dP}})$ arising from a numerically polarized Enriques surface (or its stable degeneration).
 :::
-
 :::
-proof
-By the arguments above, the construction $j$ embeds $F_{{\mathrm{En}}, 2}$ into $\mathrm{NL}_{T_{{\mathrm{En}}}}$ defined by the period and lattice conditions. Local closedness follows because the period subdomain is defined by a linear orthogonality condition. The irreducibility and dimension count come from the identification of the period domain for Enriques surfaces as a 10-dimensional linear section inside the ambient 20-dimensional K3 period domain by the global Torelli theorem.
+proof By the arguments above, the construction $j$ embeds $F_{{\mathrm{En}}, 2}$ into $\mathrm{NL}_{T_{{\mathrm{En}}}}$ defined by the period and lattice conditions.
+Local closedness follows because the period subdomain is defined by a linear orthogonality condition.
+The irreducibility and dimension count come from the identification of the period domain for Enriques surfaces as a 10-dimensional linear section inside the ambient 20-dimensional K3 period domain by the global Torelli theorem.
 :::
 
 : Both $B$ and $F_{{\mathrm{En}}, 2}$ are 10-dimensional: this dimension is determined by period theory.
@@ -4942,10 +4968,8 @@ The full modular datum of the point, including degenerations, is encoded by the 
 "}
 For any $(Z, L) \in F_{{\mathrm{En}}, 2}$, the Hodge structure on its canonical K3 cover $X$ lies in the orthogonal complement of $T_{{\mathrm{En}}}$ in the K3 period domain. The period map for $F_{{\mathrm{En}}, 2}$ factors through the period map for $F_{(2,2,0)}$ as a linear subspace cut out by the linear condition of being orthogonal to $T_{{\mathrm{En}}}$.
 :::
-
 :::
-proof
-The characterization of the period domain for Enriques surfaces (with fixed degree-2 polarization) as a linear section of the K3 period domain follows immediately from the splitting of the full lattice into invariant and anti-invariant parts for the involutions, and the polarization data forces a unique class in the orthogonal complement.
+proof The characterization of the period domain for Enriques surfaces (with fixed degree-2 polarization) as a linear section of the K3 period domain follows immediately from the splitting of the full lattice into invariant and anti-invariant parts for the involutions, and the polarization data forces a unique class in the orthogonal complement.
 :::
 
 <!-- Source: 3-part-main-theorem/6-chapter/300-extend-univ-family.md -->
@@ -4992,10 +5016,11 @@ There exists a unique global involution [ \iota_{{\mathrm{En}}} : {\mathcal{X}}\
 -   $\iota_{{\mathrm{En}}}({\mathcal{R}}_B) = {\mathcal{R}}_B$.
 -   For every $b \in B$, the restriction $(\iota_{{\mathrm{En}}})_b$ is fixed-point-free on the smooth locus of the fiber ${\mathcal{X}}_b$.
 :::
-
 :::
-proof
-Over $B^\circ$ the involution $\iota_{{\mathrm{En}}}$ is part of the moduli data. Since the universal family in the KSBA moduli problem is separated and proper for automorphism group actions preserving the pair structure, any automorphism defined on the ${\mathcal{X}}_t$ extends uniquely to the ${\mathcal{X}}_0$s, as in the valuative criterion for the separatedness of the moduli functor. The extension respects all divisor and commutativity data because these are closed conditions on the moduli stack of stable pairs with automorphism. Functoriality and the rigidity of automorphism schemes in the KSBA theory propagate these compatibilities to all fibers.
+proof Over $B^\circ$ the involution $\iota_{{\mathrm{En}}}$ is part of the moduli data.
+Since the universal family in the KSBA moduli problem is separated and proper for automorphism group actions preserving the pair structure, any automorphism defined on the ${\mathcal{X}}_t$ extends uniquely to the ${\mathcal{X}}_0$s, as in the valuative criterion for the separatedness of the moduli functor.
+The extension respects all divisor and commutativity data because these are closed conditions on the moduli stack of stable pairs with automorphism.
+Functoriality and the rigidity of automorphism schemes in the KSBA theory propagate these compatibilities to all fibers.
 :::
 
 Once constructed, this global involution $\iota_{{\mathrm{En}}}$ satisfies all required compatibilities:
@@ -5039,10 +5064,11 @@ Let $\iota_{{\mathrm{En}}}: {\mathcal{X}}_B \to {\mathcal{X}}_B$ denote the glob
 
 -   The construction is well-defined: $\iota_{{\mathrm{En}}}$ acts biregularly, freely in codimension $1$, and preserves both the KSBA (slc) pair structure and the boundary divisor.
 :::
-
 :::
-proof
-The quotient ${\mathcal{Z}}$ is constructed as the coarse moduli space of $[{\mathcal{X}}_B/\langle \iota_{{\mathrm{En}}}\rangle]$. Since $\iota_{{\mathrm{En}}}$ is biregular and, by construction, acts freely on the smooth locus of each fiber and preserves the divisor ${\mathcal{R}}_B$ (see previous sections and [(**nonsymplectic-involutions?**), \S 3.2]), standard descent theory for group actions on surfaces with semi-log-canonical singularities applies. The finite morphism property, and the pullback structure on boundary divisors, follow from the theory of quotients of pairs and functoriality on the category of KSBA pairs with finite group actions (cf. [KM98, Prop. 5.20]). The claimed Cartesian property is formal from the construction.
+proof The quotient ${\mathcal{Z}}$ is constructed as the coarse moduli space of $[{\mathcal{X}}_B/\langle \iota_{{\mathrm{En}}}\rangle]$.
+Since $\iota_{{\mathrm{En}}}$ is biregular and, by construction, acts freely on the smooth locus of each fiber and preserves the divisor ${\mathcal{R}}_B$ (see previous sections and [(**nonsymplectic-involutions?**), \S 3.2]), standard descent theory for group actions on surfaces with semi-log-canonical singularities applies.
+The finite morphism property, and the pullback structure on boundary divisors, follow from the theory of quotients of pairs and functoriality on the category of KSBA pairs with finite group actions (cf.
+[KM98, Prop. 5.20]). The claimed Cartesian property is formal from the construction.
 :::
 
 :::{#prop:fiberwise-analysis-quotient .proposition title="{Fiberwise Analysis of the Quotient}
@@ -5059,10 +5085,9 @@ Let $b \in B$ be a geometric point and ${\mathcal{X}}_b$, ${\mathcal{Z}}_b$ the 
     -   The quotient ${\mathcal{Z}}_b$ is again semi-log-canonical by [KM98, Prop. 5.20], as is the pair $({\mathcal{Z}}_b, \varepsilon {\mathcal{R}}_{Z,b})$.
     -   The canonical bundle $K_{{\mathcal{Z}}_b}$ remains numerically trivial: $2K_{{\mathcal{Z}}_b} \sim 0$.
 :::
-
 :::
-proof
-In the smooth case, this is the standard construction of Enriques surfaces as fixed-point-free quotients of K3 surfaces by involution. In the presence of singularities, since $\iota_{{\mathrm{En}}}$ is biregular and fixes only loci of codimension at least $2$, the quotient remains slc by [KM98, Prop. 5.20]. The canonical bundle calculation follows from the adjunction formula and the behavior of $\iota_{{\mathrm{En}}}$ on $K_{{\mathcal{X}}_b} \sim 0$; the pushforward identifies $K_{{\mathcal{X}}_b}$ with $\rho^* K_{{\mathcal{Z}}_b}$ so that $2K_{{\mathcal{Z}}_b} \sim 0$.
+proof In the smooth case, this is the standard construction of Enriques surfaces as fixed-point-free quotients of K3 surfaces by involution.
+In the presence of singularities, since $\iota_{{\mathrm{En}}}$ is biregular and fixes only loci of codimension at least $2$, the quotient remains slc by [KM98, Prop. 5.20]. The canonical bundle calculation follows from the adjunction formula and the behavior of $\iota_{{\mathrm{En}}}$ on $K_{{\mathcal{X}}_b} \sim 0$; the pushforward identifies $K_{{\mathcal{X}}_b}$ with $\rho^* K_{{\mathcal{Z}}_b}$ so that $2K_{{\mathcal{Z}}_b} \sim 0$.
 :::
 
 :::{#prop:preservation-ksba-stability .proposition title="{Preservation of KSBA Stability and Ample Boundary}
@@ -5072,10 +5097,8 @@ For every $b \in B$, consider the pair $({\mathcal{Z}}_b, \varepsilon {\mathcal{
 -   $({\mathcal{Z}}_b, \varepsilon {\mathcal{R}}_{Z,b})$ is KSBA-stable,
 -   The polarization (ample boundary) descends: $\rho^*(K_{{\mathcal{Z}}_b} + \varepsilon {\mathcal{R}}_{Z,b}) = K_{{\mathcal{X}}_b} + \varepsilon {\mathcal{R}}_b$.
 :::
-
 :::
-proof
-Since $({\mathcal{X}}_b, \varepsilon {\mathcal{R}}_b)$ is KSBA-stable by construction, we use that ampleness is preserved under finite morphism: if $L$ is ample and $f: X \to Y$ finite surjective, then $f^* L$ ample $\implies L$ ample ([Hartshorne, III.Ex.5.7]). The quotient construction is functorial in the category of pairs, so all stability, numerical, and singularity conditions are satisfied in the target $({\mathcal{Z}}, \varepsilon {\mathcal{R}}_Z)$.
+proof Since $({\mathcal{X}}_b, \varepsilon {\mathcal{R}}_b)$ is KSBA-stable by construction, we use that ampleness is preserved under finite morphism: if $L$ is ample and $f: X \to Y$ finite surjective, then $f^* L$ ample $\implies L$ ample ([Hartshorne, III.Ex.5.7]). The quotient construction is functorial in the category of pairs, so all stability, numerical, and singularity conditions are satisfied in the target $({\mathcal{Z}}, \varepsilon {\mathcal{R}}_Z)$.
 :::
 
 :::{#cor:degenerations-flatness-dual-complex .corollary title="{Degenerations, Flatness, Dual Complex, and Monodromy}
@@ -5089,10 +5112,11 @@ Let $\Delta$ be a smooth curve with generic point $\eta$ and special point $0$, 
 
 Monodromy operators on the local system $H^2({\mathcal{X}}_\eta, {\mathbf{Z}})$ commuting with $\iota_{{\mathrm{En}}}^*$ descend to $H^2({\mathcal{Z}}_\eta, {\mathbf{Z}})$. Period data, lattice-theoretic structures, and cohomological invariants remain compatible under the quotient.
 :::
-
 :::
-proof
-Flatness follows from the finiteness and flatness properties of group quotients on flat families. That semi-log-canonicity is preserved in ${\mathcal{X}}_0$s follows as above. The dual complex statement follows from the equivariant semistable reduction theory and the definition of the dual complex as depending only on the combinatorics of components and double curves modulo group action. Monodromy compatibility is a standard consequence of functoriality of Galois covers and representations.
+proof Flatness follows from the finiteness and flatness properties of group quotients on flat families.
+That semi-log-canonicity is preserved in ${\mathcal{X}}_0$s follows as above.
+The dual complex statement follows from the equivariant semistable reduction theory and the definition of the dual complex as depending only on the combinatorics of components and double curves modulo group action.
+Monodromy compatibility is a standard consequence of functoriality of Galois covers and representations.
 :::
 
 :::{.remark title="{Summary and Structural Consequences}
@@ -5111,10 +5135,9 @@ This normalization process allows the descent of the ramification semifans from 
 "}
 Let $\nu:  {B}^{\nu}  \to B$ be the normalization of $B$. Then: - $ {B}^{\nu} $ is a normal projective variety, - The morphism $\nu$ is finite, surjective, birational, and proper, - The pullback family $\nu^*({\mathcal{Z}}, \epsilon {\mathcal{R}}_Z)$ is a family of KSBA-stable Enriques pairs of degree two over the normal base $ {B}^{\nu} $.
 :::
-
 :::
-proof
-By construction, $B$ is a closed subvariety of the projective stack $\overline{F_{(2,2,0)}}$; thus, the integral closure is finite, and normality follows from standard algebraic geometry. The KSBA stability of fibers is preserved under finite base change, giving the desired family structure.
+proof By construction, $B$ is a closed subvariety of the projective stack $\overline{F_{(2,2,0)}}$; thus, the integral closure is finite, and normality follows from standard algebraic geometry.
+The KSBA stability of fibers is preserved under finite base change, giving the desired family structure.
 :::
 
 :::{#prop:non-normality-nl-locus .proposition title="{Non-normality of the Noether–Lefschetz Locus}
@@ -5127,7 +5150,6 @@ Let \$ B \subset {\mathcal{M}} \$ be a Noether--Lefschetz locus with compactific
 
 It follows that normalization of \$ \overline{B} \$ corresponds to resolving the branching and non-normal crossing behavior caused by failure of injectivity of the period map, singularities in the intersection of boundary divisors, and ramification induced by the global monodromy representation.
 :::
-
 :::
 ::::::::::::::::::::::::::::::::::::: proof
 Let \$ \mathsf{P}: F_{{\mathrm{En}}, 2} \to F_{(2,2,0)} \$ denote the period map between the moduli stack of lattice-polarized K3 (or Enriques) surfaces and its image in the period domain, extended to suitable toroidal or semi-toric compactifications \$ \overline{F_{{\mathrm{En}}, 2}} \to \overline{F_{(2,2,0)}} \$ as established in (**AEGS3?**). Both source and target are Deligne--Mumford stacks, locally of finite type over \$ \mathbb{C} \$.
@@ -5135,22 +5157,34 @@ Let \$ \mathsf{P}: F_{{\mathrm{En}}, 2} \to F_{(2,2,0)} \$ denote the period map
 ::: proposition
 The non-normality of the scheme-theoretic image of \$ \overline{F_{{\mathrm{En}}, 2}} \to \overline{F_{(2,2,0)}} \$ (and in particular for the closures of Noether--Lefschetz loci) along the boundary \$ \Delta = \overline{F_{(2,2,0)}} \setminus F_{(2,2,0)} \$ is a consequence of failures of separatedness and unramifiedness of the period map at points of \$ \Delta \$, due to three mechanisms: (1) failure of injectivity of the period map at the boundary, (2) non-transversality of the intersection of irreducible components of \$ \Delta \$, and (3) identifications arising from monodromy action.
 :::
-
 :::
 proof
-1.  **Failure of injectivity over boundary divisors.**
 
-    Let \$ x \in D \subset \Delta \$ be a point lying on a boundary divisor. Consider the local behavior of \$ \overline{F_{{\mathrm{En}}, 2}} \$ and the period map over a small analytic neighborhood \$ U \$ of \$ x \$. The period map may send distinct limit points in \$ \overline{F_{{\mathrm{En}}, 2}} \$ (corresponding to non-isomorphic degenerations with the same mixed Hodge structure or period data) to the same point in \$ \overline{F_{(2,2,0)}} \$, particularly when the monodromy representation around \$ D \$ is nontrivial. Formally, there exist \$ y_1, y_2 \in \overline{F_{{\mathrm{En}}, 2}} \$ with \$ \mathsf{P}(y_1) = \mathsf{P}(y_2) = x \$ but which are not identified scheme-theoretically in \$ \overline{F_{{\mathrm{En}}, 2}} \$. The completed local ring \$ \widehat{\mathcal{O}}*{\overline{F_{{\mathrm{En}}, 2}},y_1} \times \widehat{\mathcal{O}}*{\overline{F_{{\mathrm{En}}, 2}},y_2} \$ then maps finitely (and possibly not surjectively) into \$ \widehat{\mathcal{O}}\_{\overline{F_{(2,2,0)}},x} \$, so the scheme-theoretic image is not normal at \$ x \$: it has multiple analytic branches glued via the period map, and integral closure introduces a normalization that separates these branches.
+1. **Failure of injectivity over boundary divisors.**
 
-2.  **Non-transversality of boundary divisor intersections.**
+   Let \$ x \in D \subset \Delta \$ be a point lying on a boundary divisor.
+   Consider the local behavior of \$ \overline{F_{{\mathrm{En}}, 2}} \$ and the period map over a small analytic neighborhood \$ U \$ of \$ x \$.
+   The period map may send distinct limit points in \$ \overline{F_{{\mathrm{En}}, 2}} \$ (corresponding to non-isomorphic degenerations with the same mixed Hodge structure or period data) to the same point in \$ \overline{F_{(2,2,0)}} \$, particularly when the monodromy representation around \$ D \$ is nontrivial.
+   Formally, there exist \$ y_1, y_2 \in \overline{F_{{\mathrm{En}}, 2}} \$ with \$ \mathsf{P}(y_1) = \mathsf{P}(y_2) = x \$ but which are not identified scheme-theoretically in \$ \overline{F_{{\mathrm{En}}, 2}} \$.
+   The completed local ring \$ \widehat{\mathcal{O}}*{\overline{F_{{\mathrm{En}}, 2}},y_1} \times \widehat{\mathcal{O}}*{\overline{F_{{\mathrm{En}}, 2}},y_2} \$ then maps finitely (and possibly not surjectively) into \$ \widehat{\mathcal{O}}\_{\overline{F_{(2,2,0)}},x} \$, so the scheme-theoretic image is not normal at \$ x \$: it has multiple analytic branches glued via the period map, and integral closure introduces a normalization that separates these branches.
 
-    Suppose \$ x \in D_1 \cap D_2 \$, where \$ D_1, D_2 \subset \Delta \$ are distinct irreducible components and their intersection is non-transverse. Locally, the structure of \$ \overline{F_{(2,2,0)}} \$ near \$ x \$ is modeled as \$ \operatorname{Spec} \mathbb{C}[[u,v]]/(uv) \$ or, for higher codimension intersections, as the vanishing locus of a product of local coordinates. If \$ \overline{F_{{\mathrm{En}}, 2}} \$ maps into \$ \overline{F_{(2,2,0)}} \$ so that the scheme-theoretic fiber above \$ x \$ is reducible or singular, then the local ring at \$ x \$ fails Serre's condition \$ (R_1) \$ or \$ (S_2) \$ for normality, as integral closure may add missing functions or resolve multiple components. The normalization then corresponds to separating these intersection branches, producing a cover ramified along \$ D_1 \cap D_2 \$.
+2. **Non-transversality of boundary divisor intersections.**
 
-3.  **Monodromy identifications and stack-theoretic quotients.**
+   Suppose \$ x \in D_1 \cap D_2 \$, where \$ D_1, D_2 \subset \Delta \$ are distinct irreducible components and their intersection is non-transverse.
+   Locally, the structure of \$ \overline{F_{(2,2,0)}} \$ near \$ x \$ is modeled as \$ \operatorname{Spec} \mathbb{C}[[u,v]]/(uv) \$ or, for higher codimension intersections, as the vanishing locus of a product of local coordinates.
+   If \$ \overline{F_{{\mathrm{En}}, 2}} \$ maps into \$ \overline{F_{(2,2,0)}} \$ so that the scheme-theoretic fiber above \$ x \$ is reducible or singular, then the local ring at \$ x \$ fails Serre's condition \$ (R_1) \$ or \$ (S_2) \$ for normality, as integral closure may add missing functions or resolve multiple components.
+   The normalization then corresponds to separating these intersection branches, producing a cover ramified along \$ D_1 \cap D_2 \$.
 
-    The global monodromy group \$ \Gamma \leq \mathrm{O}(L) \$ acts on the boundary components and may have nontrivial stabilizer orbits in the boundary. This manifests locally as a finite group action (coming from automorphisms in the degenerating family or stacky structure in the moduli) on the germ \$ U \$ of \$ \overline{F_{(2,2,0)}} \$: the scheme-theoretic image is modeled by the quotient \$ U/G \$, where \$ G \$ is a subgroup of \$ \Gamma \$. The resulting singularities are quotient singularities, and the local ring of invariants is not integrally closed unless the action is free. Thus, normalization corresponds to passing to the cover \$ U \$ before forming the quotient, and non-normality reflects the presence of ramification or fixed points for the group action.
+3. **Monodromy identifications and stack-theoretic quotients.**
 
-Each of these three mechanisms can be realized concretely in families of degenerating lattice-polarized K3 or Enriques surfaces (see (**AEGS3?**), for explicit models). In each case, non-normality of the scheme-theoretic image of the period map along the boundary is a direct consequence of the existence of multiple branches, nontransverse intersections, or stacky (ramified) structure resulting from monodromy. The normalization resolves the non-normal behavior, yielding a finite (possibly ramified) cover of the image, as required.
+   The global monodromy group \$ \Gamma \leq \mathrm{O}(L) \$ acts on the boundary components and may have nontrivial stabilizer orbits in the boundary.
+   This manifests locally as a finite group action (coming from automorphisms in the degenerating family or stacky structure in the moduli) on the germ \$ U \$ of \$ \overline{F_{(2,2,0)}} \$: the scheme-theoretic image is modeled by the quotient \$ U/G \$, where \$ G \$ is a subgroup of \$ \Gamma \$.
+   The resulting singularities are quotient singularities, and the local ring of invariants is not integrally closed unless the action is free.
+   Thus, normalization corresponds to passing to the cover \$ U \$ before forming the quotient, and non-normality reflects the presence of ramification or fixed points for the group action.
+
+Each of these three mechanisms can be realized concretely in families of degenerating lattice-polarized K3 or Enriques surfaces (see (**AEGS3?**), for explicit models).
+In each case, non-normality of the scheme-theoretic image of the period map along the boundary is a direct consequence of the existence of multiple branches, nontransverse intersections, or stacky (ramified) structure resulting from monodromy.
+The normalization resolves the non-normal behavior, yielding a finite (possibly ramified) cover of the image, as required.
 :::
 
 \todo{Check}
@@ -5163,10 +5197,10 @@ The pulled-back family [ ({\mathcal{Z}}\^\nu, \epsilon {\mathcal{R}}\_Z\^\nu) :=
 -   The family is universal among stable families over normal bases mapping to $\overline{F_{{\mathrm{En}}, 2}}$,
 -   There exists a canonical classifying morphism $\phi:  {B}^{\nu}  \to \overline{F_{{\mathrm{En}}, 2}}$ compatible with the moduli functor.
 :::
-
 :::
-proof
-Stability is preserved by finite base change. The normalization $ {B}^{\nu} $ is initial among all normalizations, so universality follows for any family over a normal base mapping to $B$. Existence of the classifying morphism is a consequence of functoriality and the representability of KSBA moduli stacks.
+proof Stability is preserved by finite base change.
+The normalization $ {B}^{\nu} $ is initial among all normalizations, so universality follows for any family over a normal base mapping to $B$.
+Existence of the classifying morphism is a consequence of functoriality and the representability of KSBA moduli stacks.
 :::
 
 :::{#prop:restriction-semifans .proposition title="{Restriction of Semifans and Semitoroidal Compactification}
@@ -5177,10 +5211,10 @@ The embedding $B \hookrightarrow \overline{F_{(2,2,0)}}$ induces on $ {B}^{\nu} 
 -   The rational polyhedral cones from the ramification semifan $ \mathcal{F} _{\operatorname{ram}}$ on $\overline{F_{(2,2,0)}}$ restrict to produce a semifan $ \mathcal{F} _B$ on $ {B}^{\nu} $,
 -   The normalization $ {B}^{\nu} $ is isomorphic, as a modular compactification, to the semitoroidal compactification associated to $ \mathcal{F} _B$.
 :::
-
 :::
-proof
-The restriction of the period domain reflects the imposition of involution-invariant lattice conditions cutting out Enriques double covers. The restriction of the polyhedral structure from $\overline{F_{(2,2,0)}}$ follows functorially from intersecting the hyperplane arrangements of $ \mathcal{F} _{\operatorname{ram}}$ with the subdomain $D_{B}$, as the arrangement is defined by orthogonality to lattice roots/divisors that may be fixed or permuted by the involution. The unique semitoroidal compactification is then determined by the induced semifan structure on the normalization.
+proof The restriction of the period domain reflects the imposition of involution-invariant lattice conditions cutting out Enriques double covers.
+The restriction of the polyhedral structure from $\overline{F_{(2,2,0)}}$ follows functorially from intersecting the hyperplane arrangements of $ \mathcal{F} _{\operatorname{ram}}$ with the subdomain $D_{B}$, as the arrangement is defined by orthogonality to lattice roots/divisors that may be fixed or permuted by the involution.
+The unique semitoroidal compactification is then determined by the induced semifan structure on the normalization.
 :::
 
 :::{#const:folded-semifans .construction title="{Folded Semifans and Complete Boundary Stratification}
@@ -5201,10 +5235,10 @@ The classifying morphism $\phi :  {B}^{\nu}  \to \overline{F_{{\mathrm{En}}, 2}}
 -   $\phi$ is proper as a morphism between proper Deligne--Mumford stacks,
 -   $\phi$ respects the combinatorial boundary stratification induced by the semitoroidal structures: the combinatorial types of boundary strata, as encoded by cones of the folded semifans, correspond under $\phi$, so that degeneration types are preserved.
 :::
-
 :::
-proof
-Birationality and identification on the open locus is a consequence of the moduli interpretation and the universal property of normalization. Properness follows from the properness of the moduli stacks and the modular representability. Compatibility with the combinatorial stratification is a consequence of the construction of the semifans and their folding, and is treated in full detail in (**AEGS?**), where the identification of cone data is checked for every boundary component.
+proof Birationality and identification on the open locus is a consequence of the moduli interpretation and the universal property of normalization.
+Properness follows from the properness of the moduli stacks and the modular representability.
+Compatibility with the combinatorial stratification is a consequence of the construction of the semifans and their folding, and is treated in full detail in (**AEGS?**), where the identification of cone data is checked for every boundary component.
 :::
 
 <!-- Source: 3-part-main-theorem/6-chapter/600-finite-coarsening.md -->
@@ -5316,6 +5350,46 @@ This assertion is the final step needed for modular identification of the compac
     title="{Finiteness of the Classifying Map}
     title="{Finiteness of the Classifying Map}
     title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
 "
     title="{Finiteness of the Classifying Map}"
     #thm:finiteness-classifying
@@ -5327,6 +5401,46 @@ To establish this result, we compare the semitoroidal structures on source and t
 The proof is based on the matching of boundary stratifications and the maximality of degenerations as detected in the geometry of Kulikov models.
 
 :::{.lemma
+    title="{Semifan Comparison}
+    title="{Semifan Comparison}
+    title="{Semifan Comparison}
+    title="{Semifan Comparison}
+    title="{Semifan Comparison}
+    title="{Semifan Comparison}
+    title="{Semifan Comparison}
+    title="{Semifan Comparison}
+    title="{Semifan Comparison}
+    title="{Semifan Comparison}
+    title="{Semifan Comparison}
+    title="{Semifan Comparison}
+    title="{Semifan Comparison}
+    title="{Semifan Comparison}
+    title="{Semifan Comparison}
+    title="{Semifan Comparison}
+    title="{Semifan Comparison}
+    title="{Semifan Comparison}
+    title="{Semifan Comparison}
+    title="{Semifan Comparison}
+    title="{Semifan Comparison}
+    title="{Semifan Comparison}
+    title="{Semifan Comparison}
+    title="{Semifan Comparison}
+    title="{Semifan Comparison}
+    title="{Semifan Comparison}
+    title="{Semifan Comparison}
+    title="{Semifan Comparison}
+    title="{Semifan Comparison}
+    title="{Semifan Comparison}
+    title="{Semifan Comparison}
+    title="{Semifan Comparison}
+    title="{Semifan Comparison}
+    title="{Semifan Comparison}
+    title="{Semifan Comparison}
+    title="{Semifan Comparison}
+    title="{Semifan Comparison}
+    title="{Semifan Comparison}
+    title="{Semifan Comparison}
+    title="{Semifan Comparison}
     title="{Semifan Comparison}
     title="{Semifan Comparison}
     title="{Semifan Comparison}
@@ -5362,6 +5476,46 @@ By [@AE23, Theorem 7.18], the normalization of any KSBA compactification with re
     title="{Maximality of Degenerations}
     title="{Maximality of Degenerations}
     title="{Maximality of Degenerations}
+    title="{Maximality of Degenerations}
+    title="{Maximality of Degenerations}
+    title="{Maximality of Degenerations}
+    title="{Maximality of Degenerations}
+    title="{Maximality of Degenerations}
+    title="{Maximality of Degenerations}
+    title="{Maximality of Degenerations}
+    title="{Maximality of Degenerations}
+    title="{Maximality of Degenerations}
+    title="{Maximality of Degenerations}
+    title="{Maximality of Degenerations}
+    title="{Maximality of Degenerations}
+    title="{Maximality of Degenerations}
+    title="{Maximality of Degenerations}
+    title="{Maximality of Degenerations}
+    title="{Maximality of Degenerations}
+    title="{Maximality of Degenerations}
+    title="{Maximality of Degenerations}
+    title="{Maximality of Degenerations}
+    title="{Maximality of Degenerations}
+    title="{Maximality of Degenerations}
+    title="{Maximality of Degenerations}
+    title="{Maximality of Degenerations}
+    title="{Maximality of Degenerations}
+    title="{Maximality of Degenerations}
+    title="{Maximality of Degenerations}
+    title="{Maximality of Degenerations}
+    title="{Maximality of Degenerations}
+    title="{Maximality of Degenerations}
+    title="{Maximality of Degenerations}
+    title="{Maximality of Degenerations}
+    title="{Maximality of Degenerations}
+    title="{Maximality of Degenerations}
+    title="{Maximality of Degenerations}
+    title="{Maximality of Degenerations}
+    title="{Maximality of Degenerations}
+    title="{Maximality of Degenerations}
+    title="{Maximality of Degenerations}
+    title="{Maximality of Degenerations}
+    title="{Maximality of Degenerations}
 "
     title="{Maximality of Degenerations}"
     #def:maximality-degenerations
@@ -5370,6 +5524,46 @@ A degeneration $(X_0, \epsilon R_0)$ of K3 pairs is called **maximal** if the du
 :::
 
 :::{.proposition
+    title="{The Double Curve Constraint}
+    title="{The Double Curve Constraint}
+    title="{The Double Curve Constraint}
+    title="{The Double Curve Constraint}
+    title="{The Double Curve Constraint}
+    title="{The Double Curve Constraint}
+    title="{The Double Curve Constraint}
+    title="{The Double Curve Constraint}
+    title="{The Double Curve Constraint}
+    title="{The Double Curve Constraint}
+    title="{The Double Curve Constraint}
+    title="{The Double Curve Constraint}
+    title="{The Double Curve Constraint}
+    title="{The Double Curve Constraint}
+    title="{The Double Curve Constraint}
+    title="{The Double Curve Constraint}
+    title="{The Double Curve Constraint}
+    title="{The Double Curve Constraint}
+    title="{The Double Curve Constraint}
+    title="{The Double Curve Constraint}
+    title="{The Double Curve Constraint}
+    title="{The Double Curve Constraint}
+    title="{The Double Curve Constraint}
+    title="{The Double Curve Constraint}
+    title="{The Double Curve Constraint}
+    title="{The Double Curve Constraint}
+    title="{The Double Curve Constraint}
+    title="{The Double Curve Constraint}
+    title="{The Double Curve Constraint}
+    title="{The Double Curve Constraint}
+    title="{The Double Curve Constraint}
+    title="{The Double Curve Constraint}
+    title="{The Double Curve Constraint}
+    title="{The Double Curve Constraint}
+    title="{The Double Curve Constraint}
+    title="{The Double Curve Constraint}
+    title="{The Double Curve Constraint}
+    title="{The Double Curve Constraint}
+    title="{The Double Curve Constraint}
+    title="{The Double Curve Constraint}
     title="{The Double Curve Constraint}
     title="{The Double Curve Constraint}
     title="{The Double Curve Constraint}
@@ -5422,6 +5616,46 @@ Thus the dual complex and monodromy invariants classify the degeneration up to e
     title="{No Coarsening Occurs}
     title="{No Coarsening Occurs}
     title="{No Coarsening Occurs}
+    title="{No Coarsening Occurs}
+    title="{No Coarsening Occurs}
+    title="{No Coarsening Occurs}
+    title="{No Coarsening Occurs}
+    title="{No Coarsening Occurs}
+    title="{No Coarsening Occurs}
+    title="{No Coarsening Occurs}
+    title="{No Coarsening Occurs}
+    title="{No Coarsening Occurs}
+    title="{No Coarsening Occurs}
+    title="{No Coarsening Occurs}
+    title="{No Coarsening Occurs}
+    title="{No Coarsening Occurs}
+    title="{No Coarsening Occurs}
+    title="{No Coarsening Occurs}
+    title="{No Coarsening Occurs}
+    title="{No Coarsening Occurs}
+    title="{No Coarsening Occurs}
+    title="{No Coarsening Occurs}
+    title="{No Coarsening Occurs}
+    title="{No Coarsening Occurs}
+    title="{No Coarsening Occurs}
+    title="{No Coarsening Occurs}
+    title="{No Coarsening Occurs}
+    title="{No Coarsening Occurs}
+    title="{No Coarsening Occurs}
+    title="{No Coarsening Occurs}
+    title="{No Coarsening Occurs}
+    title="{No Coarsening Occurs}
+    title="{No Coarsening Occurs}
+    title="{No Coarsening Occurs}
+    title="{No Coarsening Occurs}
+    title="{No Coarsening Occurs}
+    title="{No Coarsening Occurs}
+    title="{No Coarsening Occurs}
+    title="{No Coarsening Occurs}
+    title="{No Coarsening Occurs}
+    title="{No Coarsening Occurs}
+    title="{No Coarsening Occurs}
+    title="{No Coarsening Occurs}
 "
     title="{No Coarsening Occurs}"
     #thm:no-coarsening
@@ -5436,6 +5670,46 @@ Consider points in $ {B}^{\nu} $ mapping to $\sigma$ via the period map: these c
 :::
 
 :::{.corollary
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
+    title="{Finiteness of the Classifying Map}
     title="{Finiteness of the Classifying Map}
     title="{Finiteness of the Classifying Map}
     title="{Finiteness of the Classifying Map}
@@ -5468,12 +5742,15 @@ Its proof relies on a precise, scheme-theoretic analysis of the combinatorial bo
 "}
 Let $\overline{F_{{\mathrm{En}}, 2}}^{  \mathcal{F} _{\bullet} }$ be the semitoroidal compactification defined using the five semifans $ \mathcal{F}  = \{ \mathcal{F} _k\}_{k=1}^5$ as in [AEGS, §5.2][AEGS.pdf]. There exist semifans $ \mathcal{G}  = \{ \mathcal{G} _k\}_{k=1}^5$ associated with the normalization of the KSBA compactification $ \overline{F_{{\mathrm{En}}, 2}} $ such that: 1. $ \overline{F_{{\mathrm{En}}, 2}}  = \overline{F_{{\mathrm{En}}, 2}}^{  \mathcal{F} _{\bullet} }$ if and only if $ \mathcal{G} _k =  \mathcal{F} _k$ for all $k$. 2. Each $ \mathcal{G} _k$ is a coarsening of $ \mathcal{F} _k$. 3. The morphism $\phi$ is finite if and only if all $ \mathcal{G} _k =  \mathcal{F} _k$.
 :::
-
 :::
-proof
-By [AE23, Theorem 7.18][AEGS.pdf], any KSBA compactification with recognized boundary divisors admits a canonical semitoroidal structure determined by a tuple of semifans $ \mathcal{G} _k$. By construction, these semifans are universal for the normalization and can only coarsen the initially defined Coxeter semifans $ \mathcal{F} _k$. Explicitly, a cone in $ \mathcal{F} _k$ may be identified in $ \mathcal{G} _k$, corresponding to an identification of the associated boundary stratum in the KSBA moduli space.
+proof By [AE23, Theorem 7.18][AEGS.pdf], any KSBA compactification with recognized boundary divisors admits a canonical semitoroidal structure determined by a tuple of semifans $ \mathcal{G} _k$.
+By construction, these semifans are universal for the normalization and can only coarsen the initially defined Coxeter semifans $ \mathcal{F} _k$.
+Explicitly, a cone in $ \mathcal{F} _k$ may be identified in $ \mathcal{G} _k$, corresponding to an identification of the associated boundary stratum in the KSBA moduli space.
 
-The crux is that given any coarsening, there exists some codimension-one cone $\sigma$ in $ \mathcal{F} _k$ (for some $k$), a common face of two maximal cones $\tau_1, \tau_2$, that is identified in $ \mathcal{G} _k$. Strata moduli points corresponding to distinct degenerations---specifically, configurations differing by the presence of a double curve in the dual complex---would thus be glued together in the target. Thus, $\phi$ is finite if and only if no such coarsening occurs, that is, all semifans agree. This reduces the global finiteness to the combinatorial modularity of the boundary fans, with no lurking positive-dimensional fibers away from the boundary: by the normality, properness, and functoriality of the compactification morphisms, any such fiber must arise from a non-separated boundary stratum---precisely what semifan agreement guarantees cannot occur.
+The crux is that given any coarsening, there exists some codimension-one cone $\sigma$ in $ \mathcal{F} _k$ (for some $k$), a common face of two maximal cones $\tau_1, \tau_2$, that is identified in $ \mathcal{G} _k$.
+Strata moduli points corresponding to distinct degenerations---specifically, configurations differing by the presence of a double curve in the dual complex---would thus be glued together in the target.
+Thus, $\phi$ is finite if and only if no such coarsening occurs, that is, all semifans agree.
+This reduces the global finiteness to the combinatorial modularity of the boundary fans, with no lurking positive-dimensional fibers away from the boundary: by the normality, properness, and functoriality of the compactification morphisms, any such fiber must arise from a non-separated boundary stratum---precisely what semifan agreement guarantees cannot occur.
 :::
 
 #### 2. Maximality, Moduli, and Injectivity: Scheme-Theoretic Proof
@@ -5487,16 +5764,16 @@ A degeneration $(X_0, \epsilon R_0)$ of K3 pairs is **maximal** if its dual comp
 "}
 Let $(X_0, \epsilon R_0)$ be a degeneration of K3 pairs with a fixed-point-free Enriques involution $\iota_{{\mathrm{En}}}$, with quotient $(Z_0, \epsilon R_{Z,0})$. Then: - The number of irreducible components of $Z_0$ is the number of $\iota_{{\mathrm{En}}}$-orbits of components of $X_0$; - The number of double curves in $Z_0$ is the number of $\iota_{{\mathrm{En}}}$-orbits of double curves in $X_0$; - $(Z_0, \epsilon R_{Z,0})$ is maximal if and only if $(X_0, \epsilon R_0)$ is maximal.
 :::
-
 :::
-proof
-This is established by [AEGS, Prop. 4.8][AEGS.pdf] via an explicit analysis of half-divisor models and their quotients. The scenarios at each cusp of the compactification---Type $\mathrm{III}$ cusps (with dual complex $\mathbb{RP}^2$ or $\mathbb{D}^2$) and Type $\mathrm{II}$ (dual complex $\mathbb{D}^1$)---are treated explicitly:
+proof This is established by [AEGS, Prop. 4.8][AEGS.pdf] via an explicit analysis of half-divisor models and their quotients.
+The scenarios at each cusp of the compactification---Type $\mathrm{III}$ cusps (with dual complex $\mathbb{RP}^2$ or $\mathbb{D}^2$) and Type $\mathrm{II}$ (dual complex $\mathbb{D}^1$)---are treated explicitly:
 
--   At cusp $1$ (Type $\mathrm{III}$), all components of ${\mathcal{X}}_0$ map to unique components of $V_i$.
--   At cusps $2,3,4,5$ (Type $\mathrm{III}$), the involution may act with isolated fixed points on components or double curves.
--   In Type $\mathrm{II}$ degenerations, $\iota_{{\mathrm{En}}, 0}$ may act by reflection, or as a fixed-point-free involution, or as an elliptic involution with explicit fixed locus on certain double curves.
+- At cusp $1$ (Type $\mathrm{III}$), all components of ${\mathcal{X}}_0$ map to unique components of $V_i$.
+- At cusps $2,3,4,5$ (Type $\mathrm{III}$), the involution may act with isolated fixed points on components or double curves.
+- In Type $\mathrm{II}$ degenerations, $\iota_{{\mathrm{En}}, 0}$ may act by reflection, or as a fixed-point-free involution, or as an elliptic involution with explicit fixed locus on certain double curves.
 
-By [AEGS, Cor. 4.9][AEGS.pdf], the boundary degenerations (up to stable isomorphism) are fully classified by the monodromy and dual complex combinatorics---this is encoded in the semifan. The folding operations and passage to quotients by $\iota_{{\mathrm{En}}}$ preserve the relation between the moduli of stable limits and the boundary cones.
+By [AEGS, Cor. 4.9][AEGS.pdf], the boundary degenerations (up to stable isomorphism) are fully classified by the monodromy and dual complex combinatorics---this is encoded in the semifan.
+The folding operations and passage to quotients by $\iota_{{\mathrm{En}}}$ preserve the relation between the moduli of stable limits and the boundary cones.
 :::
 
 #### 3. The Core Finiteness-Injectivity Argument
@@ -5505,14 +5782,15 @@ By [AEGS, Cor. 4.9][AEGS.pdf], the boundary degenerations (up to stable isomorph
 "}
 For each $k \in \{1,2,3,4,5\}$, the boundary semifans satisfy $ \mathcal{G} _k =  \mathcal{F} _k$.
 :::
-
 :::
-proof
-Suppose, for contradiction, that for some $k$ the semifan $ \mathcal{G} _k$ is a proper coarsening of $ \mathcal{F} _k$, and let $\sigma$ be a codimension-one cone which is a face of two maximal cones $\tau_1, \tau_2$ in $ \mathcal{F} _k$ that become identified in $ \mathcal{G} _k$. These maximal cones parameterize distinct maximal degeneration types, specifically boundary degenerations where the dual complex differs by exactly one double curve---maximality vs. non-maximality for a fixed monodromy.
+proof Suppose, for contradiction, that for some $k$ the semifan $ \mathcal{G} _k$ is a proper coarsening of $ \mathcal{F} _k$, and let $\sigma$ be a codimension-one cone which is a face of two maximal cones $\tau_1, \tau_2$ in $ \mathcal{F} _k$ that become identified in $ \mathcal{G} _k$.
+These maximal cones parameterize distinct maximal degeneration types, specifically boundary degenerations where the dual complex differs by exactly one double curve---maximality vs. non-maximality for a fixed monodromy.
 
-Under the period map, points of $ {B}^{\nu} $ mapping to $\sigma$ correspond to K3 degenerations $(X_0, \epsilon R_0)$ missing a single double curve from the maximal configuration; the quotient $(Z_0, \epsilon R_{Z,0})$ encodes this as well. But in the compactification, the KSBA theory (by the stable limit algorithm and [AEGS, Thm. 5.9][AEGS.pdf]) asserts that each combinatorial dual complex arises as a distinct boundary stratum, and maximality is a complete moduli invariant---distinct configurations cannot be identified.
+Under the period map, points of $ {B}^{\nu} $ mapping to $\sigma$ correspond to K3 degenerations $(X_0, \epsilon R_0)$ missing a single double curve from the maximal configuration; the quotient $(Z_0, \epsilon R_{Z,0})$ encodes this as well.
+But in the compactification, the KSBA theory (by the stable limit algorithm and [AEGS, Thm. 5.9][AEGS.pdf]) asserts that each combinatorial dual complex arises as a distinct boundary stratum, and maximality is a complete moduli invariant---distinct configurations cannot be identified.
 
-Therefore, identification of such cones in a coarsened semifan would force positive-dimensional or non-separated fibers, contradicting the representability and separatedness of the moduli functor. Thus, no coarsening occurs, and $ \mathcal{G} _k =  \mathcal{F} _k$ for all $k$.
+Therefore, identification of such cones in a coarsened semifan would force positive-dimensional or non-separated fibers, contradicting the representability and separatedness of the moduli functor.
+Thus, no coarsening occurs, and $ \mathcal{G} _k =  \mathcal{F} _k$ for all $k$.
 :::
 
 #### 4. Properness, Quasi-finiteness, and Conclusion
@@ -5521,10 +5799,11 @@ Therefore, identification of such cones in a coarsened semifan would force posit
 "}
 By the previous lemma, the boundary stratifications, as encoded by semifans, agree identically. Therefore, the morphism $\phi:  {B}^{\nu}  \to \overline{F_{{\mathrm{En}}, 2}}$ is finite.
 :::
-
 :::
-proof
-It remains to ensure that no positive-dimensional fibers exist away from the boundary and that the map is proper. Since both $ {B}^{\nu} $ and $\overline{F_{{\mathrm{En}}, 2}}$ are normal, proper algebraic spaces (by the properness of the moduli of stable pairs and period spaces, see [AEGS, Thm. 2.6][AEGS.pdf]), and semifan agreement guarantees finite fibers at the boundary, the only possible source of positive-dimensional fibers would be in the interior. However, in the open moduli, the period map is finite (by Torelli for K3, and the specified nature of the Enriques period domain and automorphism group). Hence the morphism is quasi-finite and proper, and by Zariski's Main Theorem, $\phi$ is finite.
+proof It remains to ensure that no positive-dimensional fibers exist away from the boundary and that the map is proper.
+Since both $ {B}^{\nu} $ and $\overline{F_{{\mathrm{En}}, 2}}$ are normal, proper algebraic spaces (by the properness of the moduli of stable pairs and period spaces, see [AEGS, Thm. 2.6][AEGS.pdf]), and semifan agreement guarantees finite fibers at the boundary, the only possible source of positive-dimensional fibers would be in the interior.
+However, in the open moduli, the period map is finite (by Torelli for K3, and the specified nature of the Enriques period domain and automorphism group).
+Hence the morphism is quasi-finite and proper, and by Zariski's Main Theorem, $\phi$ is finite.
 :::
 
 <!-- Source: 3-part-main-theorem/6-chapter/700-zmt-isomorphism.md -->
@@ -5544,10 +5823,8 @@ Let $f: X \to Y$ be a morphism of varieties. Suppose:
 
 Then $f$ is an isomorphism.
 :::
-
 :::
-proof
-This is standard; see, for example, Hartshorne[\text{Corollary III.11.4}] or Liu[\text{Theorem 8.12}].
+proof This is standard; see, for example, Hartshorne[\text{Corollary III.11.4}] or Liu[\text{Theorem 8.12}].
 :::
 
 :::{#lem:verification-hypotheses .lemma title="{Verification of Hypotheses for the Classifying Map}
@@ -5559,20 +5836,20 @@ The morphism $\phi:  {B}^{\nu}  \to \overline{F_{{\mathrm{En}}, 2}}$ constructed
 3.  Normality: $ {B}^{\nu} $ is normal by definition as normalization; $ \overline{F_{{\mathrm{En}}, 2}} $ is normal as the normalization of the proper algebraic stack $\overline{F_{{\mathrm{En}}, 2}}$.
 4.  Properness: $\overline{F_{{\mathrm{En}}, 2}}$ is proper by the general theory of KSBA compactification for surfaces with numerically trivial canonical class (see Kollár[\text{Theorem 1.2}]).
 :::
-
 :::
-proof
-Each item follows from the explicit construction and previous cited results in this monograph. In particular, items (1) and (2) are established in Sections 7.5 and 7.6, and items (3)-(4) are standard in the theory of moduli stacks of stable pairs.
+proof Each item follows from the explicit construction and previous cited results in this monograph.
+In particular, items (1) and (2) are established in Sections 7.5 and 7.6, and items (3)-(4) are standard in the theory of moduli stacks of stable pairs.
 :::
 
 :::{#thm:main-isomorphism .theorem title="{Main Isomorphism: KSBA and Semitoroidal Compactifications}
 "}
 The classifying morphism induces canonical isomorphisms: [ \phi:  {B}^{\nu}  \xrightarrow{\sim}  \overline{F_{{\mathrm{En}}, 2}}  ] and hence, [  \overline{F_{{\mathrm{En}}, 2}}  \cong \overline{F_{{\mathrm{En}}, 2}}^{  \mathcal{F} _{\bullet} } ] where $\mathcal{F} = \{\mathcal{F}_k\}_{k=1}^5$ denotes the system of folded semifans constructed in Section 5.2.
 :::
-
 :::
-proof
-By Lemma 7.7.2 and Theorem 7.7.1, $\phi$ is an isomorphism of normal proper spaces. Surjectivity onto $ \overline{F_{{\mathrm{En}}, 2}} $ is built into the modular construction of $\phi$. From Section 7.5, $ {B}^{\nu} $ is canonically identified, as a semitoroidal compactification via $\mathcal{F}$, with $\overline{F_{{\mathrm{En}}, 2}}^{  \mathcal{F} _{\bullet} }$. The identification is functorial with respect to the delineated semifan combinatorics.
+proof By Lemma 7.7.2 and Theorem 7.7.1, $\phi$ is an isomorphism of normal proper spaces.
+Surjectivity onto $ \overline{F_{{\mathrm{En}}, 2}} $ is built into the modular construction of $\phi$.
+From Section 7.5, $ {B}^{\nu} $ is canonically identified, as a semitoroidal compactification via $\mathcal{F}$, with $\overline{F_{{\mathrm{En}}, 2}}^{  \mathcal{F} _{\bullet} }$.
+The identification is functorial with respect to the delineated semifan combinatorics.
 :::
 
 :::{#rem:toroidal-vs-semitoroidal .remark title="{Toroidal vs. Semitoroidal Structure}
@@ -5673,25 +5950,21 @@ More precisely:
 
 -   In the case of Type $\mathrm{II}$ degenerations, $\Gamma({\mathcal{Z}}_0)$ is a segment, and the quotient is described by the action of $\iota_{{\mathrm{En}}, 0}$ as detailed in [2, Proposition 4.5].
 :::
-
 :::
-proof
-See detailed analyses in (**AEGS23?**, Prop. 4.5), which classify Enriques degenerations by their dual complex and describe the induced slc structure and divisor support in every case.
+proof See detailed analyses in (**AEGS23?**, Prop.
+4.5), which classify Enriques degenerations by their dual complex and describe the induced slc structure and divisor support in every case.
 :::
 
 :::{#cor:ksba-stable-limit .corollary title="{Computability of the KSBA Stable Limit}
 "}
 Given a degeneration $({\mathcal{Z}}^*, \epsilon {\mathcal{R}}_{{\mathcal{Z}}}^*) \to C^*$, the KSBA-stable limit is [ \operatorname{Proj}*C \bigoplus*{n \geq 0} H\^0({\mathcal{Z}}, n {\mathcal{R}}\_{{\mathcal{Z}}}), ] where the right-hand side is computed from the data of the half-divisor model $({\mathcal{Z}}, {\mathcal{R}}_{{\mathcal{Z}}}) \to (C, 0)$.
 :::
-
 :::
-remark
-The quotient $\Gamma({\mathcal{Z}}_0) = \Gamma({\mathcal{X}}_0) / \iota_{{\mathrm{En}}, \mathrm{IA}}$ always inherits a natural integral-affine structure, encoding both the combinatorics and divisor data of the degeneration[2, Prop. 4.5]. In Type ${\textrm{III}}$, certain boundary components are the images of the "Enriques equator" and are characterized by four $A_1$ singularities.
+remark The quotient $\Gamma({\mathcal{Z}}_0) = \Gamma({\mathcal{X}}_0) / \iota_{{\mathrm{En}}, \mathrm{IA}}$ always inherits a natural integral-affine structure, encoding both the combinatorics and divisor data of the degeneration[2, Prop. 4.5]. In Type ${\textrm{III}}$, certain boundary components are the images of the "Enriques equator" and are characterized by four $A_1$ singularities.
 :::
-
 :::
-remark
-For general monodromy invariant $\lambda$, half-divisor models exist only generically: the involution $\iota_{{\mathrm{En}}}$ may be only birational on ${\mathcal{X}}_0$s. After contracting exceptional loci to resolve indeterminacies, one obtains only a dlt pair. This supports the broader philosophy (see , ) that dlt models, rather than strictly semistable ones, are the correct analogues of Kulikov models for $K$-trivial surface degenerations.
+remark For general monodromy invariant $\lambda$, half-divisor models exist only generically: the involution $\iota_{{\mathrm{En}}}$ may be only birational on ${\mathcal{X}}_0$s. After contracting exceptional loci to resolve indeterminacies, one obtains only a dlt pair.
+This supports the broader philosophy (see , ) that dlt models, rather than strictly semistable ones, are the correct analogues of Kulikov models for $K$-trivial surface degenerations.
 :::
 
 <!-- Source: 3-part-main-theorem/7-chapter/900- five-cusps.md -->
@@ -5730,10 +6003,8 @@ Let $({\mathcal{Z}}, {\mathcal{R}}_{{\mathcal{Z}}})$ be a half-divisor model as 
 
 - If a component $V_i \subset {\mathcal{Z}}_0$ is covered by two irreducible components of ${\mathcal{X}}_0$, then (up to normalization) $V_i$ is isomorphic to either.
 - If $V_i$ is covered by a single irreducible component $\widetilde{V}_i \subset {\mathcal{X}}_0$, then $\iota_{{\mathrm{En}}, 0}$ acts on $\widetilde{V}_i$ with exactly four fixed points, occurring as two pairs on double curves $\widetilde{D}_{ij}$, $\widetilde{D}_{ik}$.
-
 :::
-proof
-See [AE23, Prop. 4.8].
+proof See [AE23, Prop. 4.8].
 :::
 
 #### Remark 8.3.3 (Topology of Dual Complexes by Degeneration Type)

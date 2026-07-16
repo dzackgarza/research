@@ -34,23 +34,33 @@ In characteristic 0, one can extend this count to associate a $\mathbb { Z }$ -l
 # CONTENTS
 
 0. Introduction 25
+
 1. Boundedness
+
 2. One-parameter families 8
+
 3. Construction of the moduli space 11
+
 4. Examples 14\
    4.1. Further elementary examples 14\
    4.2. Stable toric varieties 16\
    4.3. Balanced normal cones 17\
    4.4. Chiriv\`ı’s degeneration of flag manifolds as a limit of branchvarieties 17
+
 5. Line bundles on Branch 18
+
 6. K-classes of degenerations 19
+
 7. The forest of a branchvariety 20
+
 8. U-invariant branchvarieties 23\
    8.1. Spaces of cubic curves 25
+
 9. Relations to other moduli spaces 25\
    9.1. Branch vs. Hilbert 26\
    9.2. Branch vs. Chow 27\
    9.3. Branch vs. stable maps 27
+
 10. Other versions 27\
     10.1. Multigraded Branch 27\
     10.2. Complex-analytic Branch 27\

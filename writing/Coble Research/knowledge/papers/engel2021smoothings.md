@@ -2157,7 +2157,9 @@ There are three ways that we can deform $Y _ { 0 }$ in a locally trivial way (cf
 [11, (4.3)] for more details):
 
 1. We change the gluings $C _ { i j } \subseteq V _ { i } \cong C _ { j i } \subseteq V _ { j }$ by multiplying by $\lambda \in \mathbb { C } ^ { * }$ .
+
 2. If $V _ { i }$ is obtained by blowing up a point $p \in C _ { i j } ^ { \mathrm { i n t } } \cong \mathbb { C } ^ { * }$ , we can deform the point $p$ to a point $p ^ { \prime } \in C _ { i j } ^ { \mathrm { i n t } }$ . (Note that a blowup at a singular point of the anticanonical divisor has no moduli.)
+
 3. In most cases, $V _ { i }$ is obtained via iterated blowups from a minimal pair with no moduli (taut, in the terminology of [9]). In a very small number of exceptional cases ( $V _ { i } = \mathbb { F } _ { 0 }$ or $\mathbb { F } _ { 2 }$ is already minimal and the double curve on $V _ { i }$ is either irreducible nodal or has two components of self-intersection 2), the pair $( V _ { i } , C _ { i } )$ has moduli $\cong \mathbb { C } ^ { * }$ .
 
 There is then a “universal” deformation $( \mathcal { U } , \mathcal { D } )$ of $Y _ { 0 }$ , parametrized by $T \ = \ ( \mathbb { C } ^ { * } ) ^ { M }$ , corresponding to the different possibilities (1), (2), (3) above.

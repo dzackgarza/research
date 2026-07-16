@@ -992,11 +992,13 @@ Let $L$ be as in Proposition 3.1 and let $r\in L$ be primitive.
 If $-\sigma_{r}\in\widetilde{\mathrm{O}}(L)$, i.e. $\sigma_{r}|_{A_{L}}=-\,\mathrm{id}$, then
 
 - $r^{2}=\pm 2D$ and $\mathrm{div}(r)=D\equiv 1\mod 2$, or $r^{2}=\pm D$ and $\mathrm{div}(r)=D$ or $D/2$;
+
 - $A_{L}\cong(\mathbb{Z}/2\mathbb{Z})^{m}\times(\mathbb{Z}/D\mathbb{Z})$.
 
 In the opposite direction we have
 
 - If $r^{2}=\pm D$ and either $\mathrm{div}(r)=D$ or $\mathrm{div}(r)=D/2\equiv 1\mod 2$, then $-\sigma_{r}\in\widetilde{\mathrm{O}}(L)$;
+
 - If $r^{2}=\pm 2D$ and $\mathrm{div}(r)=D\equiv 1\mod 2$, then $-\sigma_{r}\in\widetilde{\mathrm{O}}(L)$.
 
 Proof.
@@ -1053,6 +1055,7 @@ Let $L$ be an even integral lattice and $|A_{L}|=|\det L|$ be odd.
 Then
 
 - $\sigma_{r}\in\widetilde{\mathrm{O}}(L)$ if and only if $r^{2}=\pm 2$;
+
 - $-\sigma_{r}\in\widetilde{\mathrm{O}}(L)$ if and only if $r^{2}=\pm 2D$ and $\mathrm{div}(r)=D$.
 
 With K3 surfaces in mind, we consider in more detail the lattice $L_{2d}=2U\oplus 2E_{8}(-1)\oplus\langle-2d\rangle$.
@@ -1773,6 +1776,7 @@ Therefore we have proved the following
 $l\in L_{1}^{\perp}$ (see (35)) is orthogonal to at least $8$ and at most $12$ roots of $E_{8}$ if and only if
 
 - $m_{j}\neq 0$ for any $j$ and $m_{i}\neq m_{j}$ for any $i\neq j$;
+
 - There is at most one relation of type $m_{k}=\pm m_{i}\pm m_{j}$ for $i<j<k$.
 
 This lemma gives us a set of vectors $l\in L_{1}^{\perp}$ with
@@ -1826,6 +1830,7 @@ $$
 There are two different cases:
 
 - if $3m_{5} = \pm m_{6} \pm m_{7} \pm m_{8}$ then there are 4 half-integral roots orthogonal to $l$ , since there are two choices for $(\nu_{1}, \nu_{2})$ and for the sign of $r$ ;
+
 - if $m_5 = \pm m_6 \pm m_7 \pm m_8$ then there are 12 half-integral roots orthogonal to $l$ , since there are three choices for $(\nu_3, \nu_4, \nu_5)$ .
 
 Let us find integral roots of $E_8$ (not in $L_2$ ) orthogonal to $l$ :
@@ -1973,27 +1978,35 @@ Grundlehren der mathematischen Wissenschaften 290. Springer-Verlag, New York, 19
 
 - [E] M. Eichler, Quadratische Formen und orthogonale Gruppen.
   Grundlehren der mathematischen Wissenschaften 63. Springer-Verlag, Berlin–Göttingen–Heidelberg, 1952.
+
 - [EZ] M. Eichler, D. Zagier, The theory of Jacobi forms.
   Progress in Mathematics 55. Birkhäuser, Boston, Mass., 1985.
+
 - [G] V. Gritsenko, Modular forms and moduli spaces of abelian and K3 surfaces.
   Algebra i Analiz 6 (1994), 65–102; English translation in St. Petersburg Math.
   J. 6 (1995), 1179–1208.
+
 - [GH1] V. Gritsenko, K. Hulek, Appendix to the paper “Irrationality of the moduli spaces of polarized abelian surfaces”.
   Abelian varieties.
   Proceedings of the international conference held in Egloffstein, 83–84. Walter de Gruyter Berlin, 1995.
+
 - [GH2] V. Gritsenko, K. Hulek, Minimal Siegel modular threefolds.
   Math.
   Proc.
   Cambridge Philos.
   Soc.
   123 (1998), 461–485.
+
 - [GHS1] V. Gritsenko, K. Hulek, G.K. Sankaran, The Hirzebruch-Mumford volume for the orthogonal group and applications.
   Preprint 2005 (math.NT/0512595, 27 pp.)
+
 - [GHS2] V. Gritsenko, K. Hulek, G.K. Sankaran, The orthogonal modular varieties of K3 types (in preparation).
+
 - [GN] V. Gritsenko, V.V. Nikulin, Automorphic forms and Lorentzian Kac-Moody algebras.
   II. Internat.
   J. Math.
   9 (1998), 201–275.
+
 - [GS] V. Gritsenko, G.K. Sankaran, Moduli of abelian surfaces with a $(1,p^{2})$ polarisation.
   Izv.
   Ross.
@@ -2003,14 +2016,18 @@ Grundlehren der mathematischen Wissenschaften 290. Springer-Verlag, New York, 19
   60 (1996), 19–26; reprinted in Izv.
   Math.
   60 (1996), 893–900.
+
 - [HW] G.H. Hardy, E.M. Wright, An introduction to the theory of numbers.
   Fifth edition.
   Oxford University Press, Oxford, 1979.
+
 - [Kob] N. Koblitz Introduction to elliptic curves and modular forms.
   Graduate Texts in Mathematics 97. Springer-Verlag, New York, 1984.
+
 - [Ko1] S. Kondo, On the Kodaira dimension of the moduli space of K3 surfaces.
   Compositio Math.
   89 (1993), 251–299.
+
 - [Ko2] S. Kondo, On the Kodaira dimension of the moduli space of K3 surfaces.
   II. Compositio Math.
   116 (1999), 111–117.
@@ -2022,13 +2039,16 @@ Algebraic geometry and commutative algebra, Vol. I, 357–377, Kinokuniya, Tokyo
   Complex projective geometry (Trieste, 1989/Bergen, 1989), 264–276, London Math.
   Soc.
   Lecture Note Ser., 179, Cambridge Univ. Press, Cambridge, 1992.
+
 - [Mu3] S. Mukai, Curves and K3 surfaces of genus eleven.
   Moduli of vector bundles (Sanda, 1994; Kyoto, 1994), 189–197, Lecture Notes in Pure and Appl.
   Math., 179, Dekker, New York, 1996.
+
 - [Mum] D. Mumford, Hirzebruch’s proportionality theorem in the noncompact case.
   Invent.
   Math.
   42 (1977), 239–272.
+
 - [Nik1] V.V. Nikulin, Finite automorphism groups of Kähler K3 surfaces.
   Trudy Moskov.
   Mat.
@@ -2038,6 +2058,7 @@ Algebraic geometry and commutative algebra, Vol. I, 357–377, Kinokuniya, Tokyo
   Math.
   Soc.
   2, 71-135 (1980).
+
 - [Nik2] V.V. Nikulin, Integral symmetric bilinear forms and some of their applications.
   Izv.
   Akad.
@@ -2045,6 +2066,7 @@ Algebraic geometry and commutative algebra, Vol. I, 357–377, Kinokuniya, Tokyo
   Mat.
   43 (1979), 111–177. English translation in Math.
   USSR, Izvestiia 14 (1980), 103–167.
+
 - [Nik3] V. Nikulin, Factor groups of automorphisms of hyperbolic forms with respect to subgroups generated by $2$-reflections.
   Algebro-geometric applications.
   Itogi Nauki Tekh., Ser.
@@ -2054,8 +2076,10 @@ Algebraic geometry and commutative algebra, Vol. I, 357–377, Kinokuniya, Tokyo
   18 (1981), 3–114. English translation in J. Sov.
   Math.
   22 (1983), 1401–1475.
+
 - [Od] T. Oda, Convex bodies and algebraic geometry.
   Ergebnisse der Mathematik und ihrer Grenzgebiete (3) 15. Springer-Verlag, Berlin, 1988.
+
 - [P-SS] I. Piatetskii-Shapiro, I. Shafarevich, A Torelli theorem for algebraic surfaces of type K3. Izv.
   Akad.
   Nauk SSSR, Ser.
@@ -2063,13 +2087,16 @@ Algebraic geometry and commutative algebra, Vol. I, 357–377, Kinokuniya, Tokyo
   35, 530-572 (1971). English translation in Math.
   USSR, Izv.
   5 (1971), 547-588 (1972).
+
 - [Re] M. Reid, Canonical $3$-folds.
   Journées de Géometrie Algébrique d’Angers 1979, 273–310. Sijthoff &amp; Noordhoff, Alphen aan den Rijn, 1980.
+
 - [Sc] F. Scattone, On the compactification of moduli spaces of algebraic K3 surfaces., Mem.
   Amer.
   Math.
   Soc.
   70, no. 374, (1987)
+
 - [S-B] N.I. Shepherd-Barron, Perfect forms and the moduli space of abelian varieties.
   Invent.
   Math.

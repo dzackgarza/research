@@ -39,22 +39,28 @@ Introduction 2\
    1.1. Looijenga pairs 13\
    1.2. Tropical Looijenga pairs 15\
    1.3. The Mumford degeneration and Givental’s construction 19
+
 2. Modified Mumford degenerations 23\
    2.1. The uncorrected degeneration 23\
    2.2. Scattering diagrams on $B$ 28\
    2.3. Broken lines 31\
    2.4. The algebra structure 39
+
 3. The canonical scattering diagram 40\
    3.1. Definition 40\
    3.2. Consistency: Overview of the proof 45\
    3.3. Consistency: Reduction to the Gross–Siebert locus 48\
    3.4. Step V: The proof of Theorem 3.25 and the connection with [GPS09] 63
+
 4. Smoothness: Around the Gross–Siebert locus 66
+
 5. The relative torus 72
+
 6. Extending the family over boundary strata 74\
    6.1. Theorem 0.2 in the case that $( Y , D )$ has a toric model 74\
    6.2. Proof of Theorems 0.1 and 0.2 in general 78\
    6.3. The case that $( Y , D )$ is positive 81
+
 7. Looijenga’s conjecture 84\
    7.1. Duality of cusp singularities 84\
    7.2. Cusp family 86\

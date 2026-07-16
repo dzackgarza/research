@@ -797,6 +797,7 @@ $$
 (2.4) We use two main tools in construction of $(\Gamma \backslash D)^{\overline{2}}$ :
 
 1. realization of a domain as a Siegel domain of the third kind concerning (rational) boundary components (due to Korányi-Wolf [20]);
+
 2. theory of torus embeddings (due to Mumford et al.).
 
 Here we show the first theory in the case of $\mathcal{D} = \mathbf{G}_{\mathbf{g}}$ , where it can be obtained elementarily and explicitly ( $\rightarrow$ §5), and give an outline of the second theory without proof ( $\rightarrow$ §6).
@@ -2219,12 +2220,17 @@ is an epimorphism of real analytic groups whose kernel is a real compact torus.
 1. An *affine torus embedding* (resp.
    a *torus embedding*) of $T$, $X$, is an affine $\mathbb{C}$-scheme (resp.
    a $\mathbb{C}$-scheme) such that
+
 2. $X$ contains $T$ as a Zariski open dense subset;
+
 3. $T$ acts on $X$ extending the natural action on itself defined by translation.
+
 4. Let $X$ (resp.
    $X'$) be a torus embedding of $T$ (resp.
    $T'$). A *morphism* $f: X \to X'$ of *torus embeddings* is a morphism of $\mathbb{C}$-schemes such that
+
 5. $f(T) = T'$,
+
 6. $g = f|_{T}: T \to T'$ is a homomorphism of groups, hence the diagram
 
 $$
@@ -2246,6 +2252,7 @@ commutes where the horizontal arrows denote the action of $T$ and $T'$ on $X$ an
    &amp; \text{with } r_i \in M \text{ (or } N).
    \end{array}
    $$
+
 2. A (*finite*) rational partial polyhedral decomposition (abbr.
 
 41
@@ -3276,8 +3283,11 @@ whose restriction on $\Gamma \backslash D$ is the identity map.
 **(7.5) Steps of construction.**
 
 1. 1st partial quotient (by $U_{\alpha}$);
+
 2. partial compactification (with $\Sigma_{\alpha}$);
+
 3. 2nd partial quotient (by $\Gamma_{\alpha}$);
+
 4. gluing.
 
 **(7.6) Step 1. Take the quotient of $D$ by $U_{\alpha}$.**
@@ -3870,7 +3880,9 @@ $$
 such that
 
 1. $f(u) &gt; 0$ for $u \neq 1$ ($= 0$ in $\mathbf{u}_\alpha$);
+
 2. for each $\sigma_\mu \in \Sigma_\alpha$ there is a linear function $\ell_\mu$ on $\mathbf{u}_\alpha$ such that a) $\ell_\mu \geq f$ on $\Omega_\alpha$ and b) $\sigma_\mu = \{u \in \mathbf{u}_\alpha; \ell_\mu(u) = f(u)\}$;
+
 3. $f(\Gamma \cap \Omega) &lt; \mathbb{Z}$;
 
 (1) -3) $\leq f|_{\mathbf{u}_\alpha}$ is a polar function (6.14); 4) $f$ is $\Gamma$-invariant.
@@ -4478,6 +4490,7 @@ Q.E.D. of (7.29).
 **Remark (7.30).**
 
 1. The above theorem (7.29) shows a very special property of the domain $\mathcal{D}$ which more generally any "period domain" enjoys as the nilpotent orbit theorem asserts ([12], [29]).
+
 2. As the above proof of (7.29.2) shows, the point is to consider $(D^*)^m$ as a subset of torus $(\mathbb{C}^*)^m$ and $D^m$ as a subset of the torus embedding $\mathbb{C}^m$ of $(\mathbb{C}^*)^m$ associated with the cone $U_{\mathbb{R}}^{+}$ with $U'$ as its lattice of one-parameter subgroups of $(\mathbb{C}^*)^m$.
    Then the condition 2) in (7.29) is nothing but the linear map
 
@@ -5571,6 +5584,7 @@ for which we have the following claim:
 
 1. The action of $X/X''$ on $\mathfrak{C}_g$ extends to that on $\mathfrak{B}_g$.
    ($\because$) $(y, x) \rightarrow (y, x - 2x'y)$ for $x' \in \mathbb{Z}^g$ induces an automorphism of $\mathfrak{B}_g$ by (9.3) vii).
+
 2. On $\mathfrak{B}_g^\circ$ the action of $X/X''$ is properly discontinuous and free.
 
 Finally the quotient, which exists by the above claim,
@@ -6440,6 +6454,7 @@ $$
 2. If moreover $\varphi$ is simple, then either:
 
 - Case $C_r$) $\mathbb{R}^{\Psi} = \{ \pm \frac{\gamma_1 + \gamma_j}{2}, 1 \geq j, \pm \frac{\gamma_1 - \gamma_j}{2}, 1 &gt; j \}$ all $(b_{1j})$-factor occur, but no $(c_1)$-factors; or
+
 - Case $BC_r$) $\mathbb{R}^{\Psi} = \{ \pm \frac{\gamma_1 + \gamma_j}{2}, 1 \geq j, \pm \frac{\gamma_1 - \gamma_j}{2}, 1 &gt; j, \pm \frac{\gamma_1}{2} \}$ all $(b_{1j})$- and all $(c_1)$-factors occur.
 
 126

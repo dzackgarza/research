@@ -26,8 +26,11 @@ created: 2026-05-10
 ## Basic properties
 
 - $S_{\mathrm{Co}}$ has signature $(1,10)$.
+
 - $T_{\mathrm{Co}}$ has signature $(2,9)$.
+
 - Both are even 2-elementary lattices with discriminant group $(\mathbf{Z}/2)^{11}$ and $\delta = 1$ [@DM19; @DK13].
+
 - The identification of $T_{\mathrm{Co}}$ follows from the anti-isometry of discriminant forms in the primitive embedding
   $$
   S_{\mathrm{Co}} \hookrightarrow \Lambda_{K3}

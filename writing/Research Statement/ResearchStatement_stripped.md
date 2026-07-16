@@ -48,7 +48,7 @@ A central theme in my research is to construct KSBA compactifications and classi
 In this way, one can construct compactifications that are simultaneously modular and amenable to explicit computations.
 In `\cite{AEGS23}`{=tex}, we prove the following:
 
-:::{.theorem title="\\cite{AEGS23}
+::: {.theorem title="\\cite{AEGS23}
 , Thm. 1.1"}
 `\label{thm:aegs-normalization-comparison-morphism}`{=tex} There is an isomorphism
 \[
@@ -270,11 +270,17 @@ As a starting point, the Coxeter diagram for \( S \coloneqq(10, 10, 1) \) is wel
 Further study would include
 
 - Constructing the period domain \( F_{S} \),
+
 - Constructing Baily-Borel compactification \( \overline{F_{S}}^{\operatorname{BB}} \),
+
 - Studying \( {\operatorname{O}}(S) \)-orbits of isotropic vectors \( e_i \) in \( S \),
+
 - Using lattice-theoretic techniques to determine the cusp diagram of \( \partial \overline{ F_{S}}^{\operatorname{BB}} \),
+
 - Computing \( e_i^\perp/\left\langle{e_i}\right\rangle \) and the Coxeter diagrams at the corresponding 0-cusps,
+
 - Finding an appropriate recognizable divisor \( R \) and constructing the stable pair compactification \( \overline{F_S}^R \), and
+
 - Leveraging `\cite{AE22nonsympinv}`{=tex} to construct dlt models and integral affine structures classifying \( \partial\overline{F_S}^R \).
 
 This would open an avenue of research comparing GIT compactifications to KSBA compactifications, and generalizing these techniques to compactifications \( \overline{M_{H, m}}^R \) for \( m > 2 \) to construct new moduli spaces of general rational elliptic surfaces (with no restrictions on the fiber type).

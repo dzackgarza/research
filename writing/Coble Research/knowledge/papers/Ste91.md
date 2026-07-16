@@ -1371,13 +1371,19 @@ The fact that in the left column all of the last five lattices contain $( - 2 )$
 5.15These considerations finally lead to the following correspondence.
 
 1. $B _ { 8 }$ (type {2,4,5}) : case (6.);
+
 2. $B _ { 6 } \oplus B _ { 2 }$ ： case (3.);
+
 3. $E _ { 8 }$ ： case (4.);\
    4 $D _ { 8 }$ ： case $\mathbf { ( 7 a ) }$
+
 4. $B _ { 4 } \oplus B _ { 4 }$ ： case (7b);
+
 5. $E _ { 7 } \oplus A _ { 1 }$ ： case (5b);\
    7 $B _ { 3 } \oplus B _ { 3 } \oplus B _ { 2 } \ ;$ case (5a);
+
 6. $A _ { 7 } \oplus A _ { 1 }$ ： case (1.);
+
 7. $B _ { 8 }$ ： case (2.).
 
 Acknowledgements.The work presented here is based on a chapter of the author's Ph.D.thesis at the Katholieke Universiteit Nijmegen,The Netherlands.I would like to take this opportunity to thank my supervisor,Eduard Looijenga,for introducing me to the subject and for mathematical guidance.Furthermore,I would like to thank Chris Peters for several helpful conversations.

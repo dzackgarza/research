@@ -5,7 +5,7 @@ abstract: "We describe a modular KSBA stable pair compactification of the moduli
 
 # Introduction
 
-:::{.remark}
+::: {.remark}
 A Coble surface is a smooth projective rational surface $S$ with $\abs{-K_S} = \emptyset$ but $\abs{-2K_S}\neq \emptyset$.
 Such surfaces arise from the work of \cite{Cob19} and \cite{Cob29} on Cremona transformations of $\PP^2$ preserving an irreducible rational sextic $C$ with ten nodes -- the blowup $S$ along these nodes yields a Coble surface. \cite{Cob19} shows that the Cremona class of such a curve $C$ can be written as a union of finitely many projective equivalence classes, and that if $C$ is sufficiently general then $\Aut(S) \cong W(E_{10})$, the Weyl group of an infinite root system of type $E_{10}$.
  Moreover, he shows that that modulo $\Aut(S)$, there are only finitely many smooth rational negative curves on $S$.
@@ -21,7 +21,7 @@ A natural question is whether or not $F_{\Co}$ admits a geometrically meaningful
 Toward this end, we turn to the stable pair compactifications of Kollár, Shepherd-Barron, and Alexeev \cite{kollar1988threefolds-and-deformations,alexeev1996moduli-spaces,Kol23}.
 :::
 
-:::{.remark}
+::: {.remark}
 The search for modular compactifications of moduli spaces is a central problem in algebraic geometry. 
 The prototypical example stems from the work of \cite{deligne1969the-irreducibility-of-the-space, knudsen1976the-projectivity-of-the-moduli,knudsen1983the-projectivity-of-the-moduli23} on the Deligne-Mumford-Knudsen compactification $\overline{\Mgn}$ of the moduli space of stable pointed curves $\Mgn$. 
 By \cite{mumford1965git, namikawa1976a-new-compactification-of-the-siegel1, alexeev1999on-mumfords-construction, alexeev2002complete-moduli}, a similarly modular compactification $\overline{\Ag}$ of the moduli space $\Ag$ of principally polarized abelian varieties via stable pairs exists, the normalization of which coincides with a particular choice of toroidal \cite{AMRT75} compactification by the work of \cite{kollar1988threefolds-and-deformations} and \cite{alexeev1996moduli-spaces}.
@@ -38,7 +38,7 @@ Perhaps more naturally, one can also search for a semifan $\cF$ such that the re
 To this end, we prove the following:
 :::
 
-:::{.theorem}
+::: {.theorem}
 There is a semifan $\cF$ such that there exists a morphism
 \[
 \Psi: (\overline{F_\Co})^{\nu} \to \overline{F_\Co}^{\cF}
@@ -47,7 +47,7 @@ from the normalization of the KSBA compactification to the semitoroidal compacti
 The Coxeter fan of $T_{\Co}$ is a refinement of $\cF$, and stable Coble surfaces in the boundary of $\overline{F_\Co}$ admit explicit descriptions in terms of surfaces associated to sub-Dynkin diagrams of Coxeter diagrams.
 :::
 
-:::{.remark}
+::: {.remark}
 This result is made possible by recent advances in \cite{AE22,alexeev2021nonsymplectic} on compactifications of K3 surfaces with nonsymplectic automorphisms, along with the theory of recognizable divisors developed in \cite{alexeev2023compact}.
 We also critically leverage the related stable pair compactification of the moduli spaces of Enriques surfaces studied in \cite{AEGS23}. In particular, we use the folding theory of Coxeter diagrams, their associated integral affine structures, and the theory of $ADE+BC$ surfaces in order to explicitly describe stable degenerations of Coble surfaces.
 :::
@@ -60,7 +60,7 @@ I would also like to gratefully acknowledge financial support from the Office of
 
 ## The geometry of Coble surfaces
 
-:::{.remark}
+::: {.remark}
 For the general theory of Coble surfaces, we refer to \cite{EnriquesOne,EnriquesTwo}, along with \cite{DM19, DZ99, dolgachev2013the-rationality, CD89, CD12, Dol17}.
 Following \cite[\S 5.1]{DM19}, a \textbf{Coble surface} is a smooth projective rational surface $S$ with $\abs{-K_S} = \emptyset$ but $\abs{-2K_S} \neq \emptyset$. 
 We say $S$ is of **K3 type** if $\abs{-2K_S}$ consists of a single smooth divisor $C = C_1 + \cdots + C_n$, the union of $n$ disjoint smooth rational curves satisfying $C_i\cdot C_j = -4\delta_{ij}$. For Coble surfaces obtained as the blowup along ten nodes of a nodal plane sextic, this calculation follows from adjunction and the genus formula.
@@ -75,7 +75,7 @@ We will primarily be interested in the case $n=1$, whence $S$ is obtained as the
 Such Coble surfaces are not the image of any birational but not biregular morphism from another Coble surface and are said to be \textbf{terminal}. We say $S$ is \textbf{minimal} if the blowdown of any $(-1)$-curve on $S$ is no longer a Coble surface, or equivalently if $S$ does not admit a birational but not biregular morphism onto another Coble surface.
 :::
 
-:::{.remark}
+::: {.remark}
 Let $\cL \da \OO_S(-K_S) \in \Pic(S)$; By \cite[Prop. 9.1.1]{EnriquesTwo}, taking a section $s\in H^0(\cL ^{\otimes 2})$ with $Z(s) = C$ yields a double branched double cover $f: X\to S$ where $X$ is a smooth K3 surface. By \cite[Def. 5.4.3]{EnriquesOne}, the preimages $f^{-1}(C_i)$ are disjoint $(-2)$-curves and $\Pic(X)$ is a 2-elementary lattice with invariants of the form 
 \[
 (r,a,\delta)_1 = (10+n, 12-n, \delta)_1
@@ -109,7 +109,7 @@ Alternatively, this can be seen directly using the mirror move $S\leadsto T$ of 
 The lattices $S_{\Co}$ and $T_{\Co}$ will be of fundamental importance in constructing the Hodge-theoretic period domain for Coble surfaces, yielding a coarse space for the corresponding moduli space.
 :::
 
-:::{.remark}
+::: {.remark}
 Following \cite{CD12}, we note that this computation is a special case of a general construction. Let $S$ be any basic rational surface and write $S$ as the blowup of $\PP^2$ at $N$ points $p_1,\cdots, p_N$ with $N\geq 9$.
 It is a fact that $\Pic(S) \cong \rm{I}_{1, N}$, since one can construct a **geometric basis** in the following way: let $e_0$ be the class of the total transform of a hyperplane class in $\PP^2$ and for $1\leq i\leq N$, let $e_i$ be the class of the total transform of the exceptional divisor over $p_i$.
 Then $\Pic(S) = \gens{e_0,e_1,\cdots, e_N}$ and $\rho(X) = N+1$; one verifies that $e_0^2 = 1$, and for $i\geq 1$, that $e_i^2 = -1$. Moreover $e_ie_j = 0$ for $i\neq j$, making this an orthogonal basis with respect to the intersection pairing, yielding $\rm{I}_{1, N}$.
@@ -122,7 +122,7 @@ K_S = -3e_0 + e_1 + \cdots + e_N
 
 # Lattice Theory
 
-:::{.remark}
+::: {.remark}
 We refer to:
 
 - \cite{vinberg1985hyperbolic-groups}
@@ -131,11 +131,11 @@ We refer to:
 
 ## Basic Theory
 
-:::{.remark}
+::: {.remark}
 The study of semitoroidal compactifications of moduli spaces of Coble surfaces largely reduces to lattice theory, of which we will now recall the essential notions.
 :::
 
-:::{.remark title="Basic invariants"}
+::: {.remark title="Basic invariants"}
 By a **lattice**, we mean a free $\ZZ$-module $L$ of finite rank equipped with a nondegenerate[^1] symmetric integral bilinear form $\beta_L: L \otimes_\ZZ L \to \ZZ$. 
 We abbreviate $vw \da \beta_L(v, w)$ and $v^2 \da \beta_L(v, v)$ and refer to the latter as the \textbf{norm} of $v$. 
 We write $L_R \da L\otimes_{\ZZ} R$  and $\beta_{L_R}$ for $R = \QQ, \RR, \CC$ for the $\ZZ$-linear extensions of $(L, \beta_L)$ to the rational, real, and complex numbers respectively. 
@@ -156,7 +156,7 @@ Fixing a generating set $e_i$ of $L$, we define the **Gram matrix** of $L$ as th
 The discriminant is independent of the choice of generating set.
 :::
 
-:::{.remark title="Discriminant forms"}
+::: {.remark title="Discriminant forms"}
 
 The **dual lattice** to $L$ is denoted $L\dual \da \Hom_\ZZ(L, \ZZ)$,
 and there is an morphism 
@@ -194,7 +194,7 @@ preserve the quadratic form. There is a natural group homomorphism
 $\Orth(L)\to\Orth(q_L)$, the kernel is denoted $\tilde \Orth(L)$.
 :::
 
-:::{.remark title="Orthogonal complements"}
+::: {.remark title="Orthogonal complements"}
 
 Given two lattices $L_1, L_2$ we write $L_1\oplus L_2$ for the
 **orthogonal direct sum**, which is the direct sum of the underlying
@@ -214,7 +214,7 @@ A_{L_1 \oplus \cdots \oplus L_n} = A_{L_1} \oplus \cdots \oplus A_{L_n}
 \]
 :::
 
-:::{.remark title="2-elementary lattices"}
+::: {.remark title="2-elementary lattices"}
 Let $L$ be a 2-elementary lattice. The **divisibility** of a vector
 $v\in L$, denoted $\operatorname{div}_L(v)$, is defined by
 $\beta_L(v, L) = \operatorname{div}_L(v)\ZZ$, i.e. the positive
@@ -244,17 +244,17 @@ We accordingly specify such lattices using the notation
 $(r,a,\delta)_{n_+}$.
 :::
 
-:::{.remark title="Twists of a lattice"}
+::: {.remark title="Twists of a lattice"}
 If $L$ is a lattice with bilinear for $\beta_L$, define $L(n)$ to be the twist of $L$ by $n$, which has the same underlying $\ZZ$-module but is equipped with the scaled bilinear form 
 \[\beta_{L(n)}(v,w) \da n\cdot \beta_L(v, w).\]
 :::
 
-:::{.remark title="The lattice $\gens{n}
+::: {.remark title="The lattice $\gens{n}
 $"}
 The lattice $\gens{n}$ is defined as the rank 1 lattice $\ZZ$ with one generator $v$ satisfying $\beta_{\gens{n}}(v,v) = n$. The Gram matrix is the $1\times 1$ matrix $G_{\gens n} = [n]$, and the associated quadratic form is $q_{\gens{n}}(x) = nx^2$. 
 :::
 
-:::{.remark title="The hyperbolic lattice"}
+::: {.remark title="The hyperbolic lattice"}
 In rank 2, there are two unimodular hyperbolic lattices: the odd $\rm{I}_{1, 1} \da \gens{1} \oplus \gens{-1}$, and the even $U\da \rm{II}_{1, 1}$.
 We refer to the latter as the \textbf{hyperbolic lattice}, which can be realized as $U \da \ZZ e \oplus \ZZ f$ with $e^2=f^2 = 0$ and $ef = 1$, and thus the following Gram matrix:
 \[ 
@@ -262,7 +262,7 @@ G_U = \begin{bmatrix}0&1\\1&0\end{bmatrix}
 .\]
 :::
 
-:::{.remark title="ADE lattices"}
+::: {.remark title="ADE lattices"}
 Any Dynkin diagram of type $A_n, D_n, E_6, E_7, E_8$ corresponds to a root lattice of the respective type. By convention, we take the negative definite twists of these lattices. Of particular importance to us is the $E_8$ lattice associated to the following Dynkin diagram:
 
 
@@ -276,7 +276,7 @@ Any Dynkin diagram of type $A_n, D_n, E_6, E_7, E_8$ corresponds to a root latti
 \end{figure}
 :::
 
-:::{.remark title="The lattice ${{\rm{I}
+::: {.remark title="The lattice ${{\rm{I}
 }_{p, q}}$."}
 For any pair of non-negative integers $(p, q)$, there exists an odd indefinite unimodular lattice determined up to isomorphism by its rank and signature:
 \[
@@ -284,7 +284,7 @@ For any pair of non-negative integers $(p, q)$, there exists an odd indefinite u
 .\]
 :::
 
-:::{.remark title="The lattice ${\rm{II}
+::: {.remark title="The lattice ${\rm{II}
 }_{p, q}$"}
 Let $L$ be an even indefinite unimodular lattice of signature $(p, q)$. Then $p-q\equiv 0 \pmod 8$, and $L$ is uniquely determined up to isomorphism by its rank and signature:
 \[ 
@@ -298,11 +298,11 @@ Let $L$ be an even indefinite unimodular lattice of signature $(p, q)$. Then $p-
 
 [^1]: A bilinear form is *nondegenerate* if for any $x$, $\beta_L(x, L) = 0$ implies $x=0$.
     [^2]: For example, let $L = U = \gens{e,f}$ and $M = \gens{e}$.
-    Then $M^{\perp L} = M$.
+        Then $M^{\perp L} = M$.
 
 ## Summary
 
-:::{.remark}
+::: {.remark}
 We summarize the lattices that will be relevant to our discussion:
 
 $$\begin{aligned}
@@ -317,7 +317,7 @@ $$\begin{aligned}
 \end{aligned}$$
 :::
 
-:::{.lemma}
+::: {.lemma}
 \label{lem:embedding_eta}
 Writing
 \begin{align*}
@@ -332,7 +332,7 @@ there is an embedding of lattices $T_{\Co} \injects T_{\En}$:
 which sends the generator $h$ of $\gens{2}$ to $\tilde e+\tilde f\in U$ and is the identity on the $E_{10}(2)$ summand. Since $\coker \eta$ is torsionfree, $\eta$ is a primitive embedding.
 :::
 
-:::{.lemma}
+::: {.lemma}
 There is a sequence of primitive embeddings
 \[
 T_{\Co} \injects T_{\En} \injects T_{\dP} \injects \lkthree
@@ -345,7 +345,7 @@ which is unique up to $\Orth(\lkthree)$. In particular, this yields an embedding
 and thus an embedding $F_{\Co} \injects F_{(2,2,0)}$.
 :::
 
-:::{.proof}
+::: {.proof}
 By \cite[Lem.\,2.4]{AEGS23}, it suffices to show uniqueness of $S_{\En} \injects S_{\Co}$, i.e.
 \[
 E_{10}(2) \injects \gens{-2}\oplus E_{10}(2)
@@ -357,20 +357,20 @@ E_{10} \injects \gens{-1}\oplus E_{10}
 This embedding is unique since one can write the codomain as $E_{10}^\perp \oplus E_{10}$. Similarly, by \cite[Cor.\,1.5.2, Thm.\,3.6.3]{nikulin1979integer-symmetric}, the homomorphism $\Orth(L)\to \Orth(T_{\Co})$ is surjective.
 :::
 
-:::{.lemma}
+::: {.lemma}
 \label{lem:lattice-embeddings-induce-morphisms}
 The embeddings of lattices $\eta: T_{\Co}\injects T_{\En}$ (resp. $T_{\Co} \injects T_{\dP}$) induce locally closed embedding $F_{\Co} \injects F_{\En}$ (resp. $F_{\Co} \injects F_{(2,2,0)}$) which extend to morphisms on the Baily-Borel compactifications.
 :::
 
-:::{.proof}
+::: {.proof}
 This follows from \cite[\S 5, Thm.\,2]{kiernan1972satake-compactification}.
 :::
 
-:::{.theorem}
+::: {.theorem}
 $F_{\Co}$ is the normalization of a closed subvariety of $F_{\En}$.
 :::
 
-:::{.proof}
+::: {.proof}
 It suffices to show that $D(T_{\Co})/\Orth(T_{\Co}) \to D(T_{\En})/\Orth(T_{\En})$ is a finite morphism which is generically injective. 
 The lattice embedding $T_{\Co}\injects T_{\En}$ induces an injective morphism $D(T_{\Co}) \injects D(T_{\En})$.
 It remains to show that the stabilizer of $T_{\Co}$ in $\Orth(T_{\En})$ is precisely $\Orth(T_{\Co})$ and the morphism is finite.
@@ -391,7 +391,7 @@ What are the fibers, and how can we tell if they are finite?}
 
 ## Moduli of Coble Surfaces
 
-:::{.remark}
+::: {.remark}
 We begin with a naive parameter space for Coble surfaces.
 Following \cite{DK13}, by varying the coefficients of $p_i$ in the planar blowup construction, one can construct $F_\Co$ as a locally closed subvariety of $(\PP^2)^{10}/\PGL_3$, which is of dimension
 \[
@@ -402,12 +402,12 @@ Letting $D$ be the corresponding discriminant locus, we can identify $F_{\Co}$ a
 We note that \cite{DK13} shows that $F_\Co$ is rational by relating it to a codimension one subvariety of a moduli space of certain cuspidal quintics in $\PP^2$.
 :::
 
-:::{.remark}
+::: {.remark}
 Alternatively, Horikawa \cite{Hor78b} and more recently \cite{AEGS23} consider the following: let $Y\da \PP^1\times \PP^1$ and define an involution $\tau(x,y) \da (-x,-y)$. Let $B\in\abs{-2K_{Y}}^\tau$ be a $\tau$-invariant anti-bicanonical curve in $Y$. If $B$ passes through a $\tau$-fixed point $x,y\in \ts{0, \pm \infty}$, then the corresponding double branched cover branched over $B$ is a nodal K3 surface $X$ with covering involution $\iota_{\dP}$ such that $Y = X/\gens{\iota_{\dP}}$. Letting $\iota_{\En}$ be a lift of $\tau$, the quotient $Z\da X/\gens{\iota_{\En}}$ is a Coble surface. The case in which $B$ does not pass through a $\tau$-invariant point yields an Enriques surface $Z$, and an analysis of the corresponding moduli space is carried out in \cite{AEGS23}.
 In this way, one realizes the moduli space $F_{\Co}$ of unpolarized Coble surfaces as a boundary divisor in $F_{\En}$, the 10-dimensional moduli space of unpolarized Enriques surfaces.
 :::
 
-:::{.remark}
+::: {.remark}
 By passing to the K3 cover, one can embed $F_\Co$ into an arithmetic quotient of a 9-dimensional Hermitian symmetric domain of type $\rm{IV}$. Let $\lkt = U^3 \oplus E_8^2$ be the canonical K3 lattice. We recall that for any primitively embedded lattice $S\injects \lkt$, letting $T \da S^{\perp \lkt}$, there is a Hodge-theoretic description of the coarse moduli space $F_S$ of $S$-polarized K3 surfaces given by
 \[
 F_S \da D_T/\tilde\Orth(T)
@@ -429,7 +429,7 @@ F_{\Co} &= \cH_{-2} / \tilde \Orth(T_{\En}) \\
 where surfaces along the divisor $\cH_{-2}$ in $F_{\En}$ correspond precisely to Coble surfaces. We note that surfaces along $\cH_{-4}\setminus \cH_{-2}$ correspond to nodal Enriques surfaces, an interesting divisor in its own right.
 :::
 
-:::{.remark}
+::: {.remark}
 We summarize the relevant moduli spaces:
 \begin{align*}
 F_{\En} &= D_{T_{\En}}/\tilde \Orth(T_{\En}) & 
@@ -446,11 +446,11 @@ where $T_{\dP}$ is described in \cite{AEGS23}.
 Note that we implicitly use the embedding $\eta: T_{\Co} \injects T_{\En}$ of \cref{lem:embedding_eta}.
 :::
 
-:::{.remark}
+::: {.remark}
 By \cref{lem:lattice-embeddings-induce-morphisms}, there are morphisms $\overline{F_{\Co}}^{\bb} \to \overline{F_{\En}}^{\bb}$ and $\overline{F_{\Co}}^{\bb} \to \overline{F_{(2,2,0)}}^{\bb}$ which induce correspondences between the boundary cusps.
 :::
 
-:::{.remark}
+::: {.remark}
 We set up the moduli space of KSBA stable pairs for Coble surfaces, possibly using the ramification divisor of the K3 involution (which is in this case not fixed-point free).
 The above embeddings should allow us to take closures of stable pairs in already existing moduli spaces.
 :::
@@ -459,7 +459,7 @@ The above embeddings should allow us to take closures of stable pairs in already
 
 ## Coble Cusps
 
-:::{.remark}
+::: {.remark}
 We recall the mirror move algorithm from \cite{AE22nonsympinv}.
 We have Nikulin's 2-elementary diagram:
 
@@ -471,7 +471,7 @@ We have Nikulin's 2-elementary diagram:
 \end{figure}
 :::
 
-:::{.remark}
+::: {.remark}
 Having identified the 2-elementary lattice $S_\Co = (11, 11, 0)_1$, one can apply the mirror move algorithm of \cite[Thm. 5.10]{AE22nonsympinv} to determine the 0-cusps and 1-cusps of $F_\Co$.
 The outcome of the algorithm is summarized by the following tree:
 
@@ -520,7 +520,7 @@ For an isotropic plane $J$, we denote the divisibilities of the constituent gene
 \end{figure}
 :::
 
-:::{.remark}
+::: {.remark}
 As further proof that this cusp diagram is correct, we can use the theory of Coxeter diagrams.
 Given an isotropic vector $e\in L$ a lattice of signature $(2, n)$, the lattice $e^{\perp L}/\gens{e}$ is a hyperbolic lattice equipped with a root system $R_e$ with a Coxeter diagram $G_e$. Generally, when $e$ corresponds to a 0-cusp in a Baily-Borel compactification, the adjacent 1-cusps correspond precisely to maximal parabolic subdiagrams of $G_e$. The cusp diagram above suggests that the 0-cusp $v_0$ should have a Coxeter diagram $G_{v_0}$ with precisely one maximal parabolic subdiagram. One can run Vinberg's algorithm to determine the Coxeter diagram for $v_0$, and it is a straightforward check to determine that there is indeed a unique maximal parabolic subdiagram of the form $\tilde B_7(2)$:
 
@@ -532,7 +532,7 @@ Given an isotropic vector $e\in L$ a lattice of signature $(2, n)$, the lattice 
 \end{figure}
 :::
 
-:::{.remark}
+::: {.remark}
 \begin{align*}
 \div_{T_{\dP}}(v_0) = 2 &&
 \div_{T_{\dP}}(v_1) = 1 
@@ -542,7 +542,7 @@ The former is clear, since the image of $v_0$ in $T_{\dP}$ is $e'\in U(2)$ and $
 The latter follows from the fact that $v_1\alpha_3 = 1$.
 :::
 
-:::{.remark}
+::: {.remark}
 We note the divisibilities of $v_i$ under various lattice embeddings:
 
 \begin{table}[H]
@@ -575,7 +575,7 @@ $T_{\dP}$ & $e'$ & $2e + 2f + \alpha_1 + \tilde\alpha_1 + \alpha_2 + \tilde \alp
 
 ## Enriques Cusps
 
-:::{.remark}
+::: {.remark}
 We recall the cusp diagram of $F_{\En}$:
 
 % Cusp diagram F_En
@@ -596,7 +596,7 @@ This can be recovered using the mirror move algorithm:
 \end{figure}
 :::
 
-:::{.remark}
+::: {.remark}
 We recall the Coxeter diagrams and their maximal parabolic subdiagrams at the 0-cusps of $F_{\En}$:
 
 \begin{figure}[H]
@@ -609,7 +609,7 @@ We recall the Coxeter diagrams and their maximal parabolic subdiagrams at the 0-
 
 ## Sterk Cusps
 
-:::{.remark}
+::: {.remark}
 We recall Sterk's cusp diagram for $F_{\En, 2}$:
 
 \begin{figure}[H]
@@ -639,7 +639,7 @@ Sterk Cusp & Vector                           & $\mathrm{div}_{T_{\En}}$ & $\mat
 
 ## K3 Cusps
 
-:::{.remark}
+::: {.remark}
 We recall the cusp diagram for $F_{(2,2,0)}$:
 
 \begin{figure}[H]
@@ -652,7 +652,7 @@ We recall the cusp diagram for $F_{(2,2,0)}$:
 
 ## Coble to Enriques Cusp Correspondence
 
-:::{.theorem}
+::: {.theorem}
 The embedding $\eta: F_{\Co}\to F_{\En}$ induces the correspondence on boundary cusps of the Baily-Borel compactifications shown in \cref{fig:enriques-coble-correspondence}.
 
 \begin{figure}[H]
@@ -663,12 +663,12 @@ The embedding $\eta: F_{\Co}\to F_{\En}$ induces the correspondence on boundary 
 \end{figure}
 :::
 
-:::{.remark}
+::: {.remark}
 We prove this correspondence by considering divisibilities at the corresponding 0-cusps and 1-cusps in both moduli spaces.
 We first note that since $T_{\Co}$ can be written as $L(2)$ where $L = \gens{1} \oplus E_8$, every $v\in T_{\Co}$ satisfies $\div_{T_{\Co}}(v) = 2$.
 :::
 
-:::{.lemma}
+::: {.lemma}
 \label{lem:divisibility_Tco_one}
 Fixing notation,
 \begin{align*}
@@ -679,7 +679,7 @@ Fixing notation,
 We then have $\mathrm{div}_{T_{\En} }(w_1) = 2$.
 :::
 
-:::{.proof}
+::: {.proof}
 This follows from the fact that $\tilde e\in U(2)$ where 
 $T_{\En} = U \oplus U(2) \oplus E_8(2)$ 
 Noting that
@@ -697,12 +697,12 @@ since $y\in U(2)$ and $\tilde e'\in (U\oplus E_8(2))^{\perp T_{\En}}$.
 Thus $\beta_{T_{\En}}(\tilde e', T_{\En}) = \beta_{T_{\En}}(\tilde e', U(2)) = 2\bZ$ since $\tilde e'\cdot\tilde f' = 2$.
 :::
 
-:::{.lemma}
+::: {.lemma}
 \label{lem:w1_perp_calculation}
 The 0-cusp $(9,9,1)_1$ in $F_{\Co}$ maps to the zero-cusp $(10, 8, 0)_1$ in $F_{\En}$.
 :::
 
-:::{.proof}
+::: {.proof}
 The cusp correspondence follows from computing the lattice $w_1^{\perp T_{\En}}/\gens{w_1}$ under the primitive embedding $\eta$, since $\eta(v_1) = w_1$ and $v_1$ is the isotropic vector corresponding to $(9,9,1)_1$ in $F_{\Co}$.
 This particular case follows from a direct computation:
 \begin{align*}
@@ -721,12 +721,12 @@ Alternatively, by \cite[Prop. 5.5]{AE22nonsympinv}, the isomorphism type of $w_1
 Since the divisibility of the isotropic vector at the Enriques 0-cusp $(10, 8, 0)_1$ is also 2 and the two Enriques 0-cusps are distinguished by divisibility, the correspondence follows.
 :::
 
-:::{.lemma}
+::: {.lemma}
 \label{lem:1_cusp_correspondence}
 Cusp $(7,7,1)_0$ in $F_{\Co}$ maps to cusp $(8, 6, 0)_0$ in $F_{\En}$.
 :::
 
-:::{.proof}
+::: {.proof}
 The results follows from verifying that the unique orbit $J$ of a primitive isotropic plane in $T_{\Co}$ satisfies $J^{\perp T_{\Co}}/J \cong (7,7,1)$, and identifying the isomorphism type of its image $\tilde J^{\perp T_{\En}}/\tilde J$ in $T_{\En}$.
 One checks that both $v_2$ and $w_2$ are isotropic, and $v_2 \in v_1^{\perp T_{\Co}}/v_1$, and so $J$ and $\tilde J$ define isotropic planes in $T_{\Co}$ and $T_{\En}$ respectively. By \cite[Prop. 5.5, Lem. 5.9]{AE22nonsympinv}, it suffices to show
 \[
@@ -743,24 +743,24 @@ where we've used orthogonality relations. We note that the first term is evident
 
 # Degenerations of stable Coble surfaces
 
-:::{.remark}
+::: {.remark}
 We describe the KSBA stable limits of Coble surfaces.
 :::
 
-:::{.remark}
+::: {.remark}
 We give an example of an integral affine structure for a degeneration of Coble surfaces.
 :::
 
 # Appendix
 
-:::{.remark}
+::: {.remark}
 Following \cite{AEGS23}, a **Kulikov model** is a $K$-trivial semistable model $\cX \to (C, 0)$ of a degeneration of K3 surfaces over a pointed curve $C$. 
 For each such degeneration, one can define the dual complex of the central fiber $\Gamma(\cX_0)$. For Type II degenerations of K3 surfaces, this yields an integral affine $S^2$ with singularities of total charge $24$, and for Type III the dual complex is an interval $\bD^1$.
 The additional data of an integral affine polarization $R_{\IA} \subset \Gamma(\cX_0)$ describes the KSBA stable limit of a degeneration $(\cX^*, \varepsilon \cR^*)$.
 For Enriques (and hence Coble) surfaces, we take the corresponding dlt models $\cZ \da \cX/\iota_{\En}$ and half-divisor models $(\cZ, \cR_{\cZ}) \da (\cX, \cR)/\iota_{\En}$ where $\cX \to (C, 0)$ and $(\cX, \cR)$ are Kulikov and divisor models of their K3 covers.
 :::
 
-:::{.remark}
+::: {.remark}
 The following is a representation of a Type II degeneration -- it is a chain of surfaces whose dual complex is an interval $\bD^1$, where the ends $V_1$ and $V_n$ are rational and the remaining $V_i$ are isomorphic to $E\times \PP^1$ for a fixed elliptic curve $E$.
 The intersections $V_i \intersect V_{i+1}$ are double curves isomorphic to $E$.
 
@@ -782,7 +782,7 @@ A Type III degeneration can be represented by a triangulation of $S^2$ with sing
 \end{figure}
 :::
 
-:::{.remark}
+::: {.remark}
 The following is a combinatorial representation of a Kulikov model for Sterk 2.
 
 \begin{figure}[H]
