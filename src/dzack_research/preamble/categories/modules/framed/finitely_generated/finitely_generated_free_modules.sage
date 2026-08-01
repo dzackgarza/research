@@ -30,13 +30,23 @@ class FinitelyGeneratedFreeModules(Category_over_base_ring):
     class ParentMethods:
         def rank(self: Any) -> Any:
             r"""Return the cardinality of the finite generating set."""
-            return ZZ(self.generating_set().cardinality())
+            return self.generating_set().cardinality().finite_value()
 
         def ngens(self: Any) -> int:
-            return int(self.generating_set().cardinality())
+            return int(self.generating_set().cardinality().finite_value())
 
         def is_torsion(self: Any) -> bool:
             return self.is_zero()
+
+        def dimension(self: Any) -> int:
+            return self.rank()
+
+        def echelonized_basis_matrix(self: Any) -> Any:
+            return matrix.identity(self.base_ring(), self.rank())
+
+        def basis_matrix(self: Any) -> Any:
+            return matrix.identity(self.base_ring(), self.rank())
+
 
         def Aut(self: Any) -> Any:
             cached = self.__dict__.get("_preamble_Aut")
@@ -60,6 +70,19 @@ class FinitelyGeneratedFreeModules(Category_over_base_ring):
                 }
             )
             return Subobject(embedding)
+
+        def submodule(self: Any, generators: Any, *args: Any, **kwargs: Any) -> Any:
+            if hasattr(generators, "basis") and callable(generators.basis):
+                generators = generators.basis()
+            elif hasattr(generators, "gens") and callable(generators.gens):
+                generators = generators.gens()
+            elif hasattr(generators, "rows") and callable(generators.rows):
+                generators = [self.linear_combination(row) for row in generators.rows()]
+            gens_tuple = tuple(self(g) if not hasattr(g, "parent") or g.parent() is not self else g for g in generators)
+            return self.subobject_on(gens_tuple)
+
+        def span_of_basis(self: Any, basis: Any, *args: Any, **kwargs: Any) -> Any:
+            return self.submodule(basis, *args, **kwargs)
 
         def linear_combination(self: Any, coefficients: Any) -> Any:
             r"""Read a finite coefficient vector in the chosen ordered basis."""
@@ -188,7 +211,8 @@ class BasedFreeModule(FreeModuleOnSet):
 
     Element = BasedFreeModuleElement
 
-    def __init__(self, base_ring: Any, generating_set: Any) -> None:
+    @staticmethod
+    def __classcall_private__(cls, base_ring: Any, generating_set: Any) -> Any:
         match generating_set:
             case int() | SageInteger():
                 assert generating_set >= 0, (
@@ -198,13 +222,16 @@ class BasedFreeModule(FreeModuleOnSet):
             case Parent():
                 pass
             case Iterable():
-                generating_set = _as_set(generating_set)
+                pass
             case _:
                 raise TypeError(
                     "a generating set is a finite set, a finite iterable, or "
                     "a nonnegative cardinality"
                 )
         generating_set = finite_ordered_set(generating_set)
+        return super().__classcall__(cls, base_ring, generating_set)
+
+    def __init__(self, base_ring: Any, generating_set: Any) -> None:
         FreeModuleOnSet.__init__(self, base_ring, generating_set)
         refine(self, FinitelyGeneratedFreeModules(base_ring))
 
@@ -218,12 +245,6 @@ class BasedFreeModule(FreeModuleOnSet):
             [self.base_ring()(position == index) for position in range(self.ngens())]
         )
 
-    def ngens(self) -> int:
-        return int(self.generating_set().cardinality())
-
-    def rank(self) -> Any:
-        return ZZ(self.generating_set().cardinality())
-
     def zero(self) -> BasedFreeModuleElement:
         return self._from_coordinates([self.base_ring().zero()] * self.ngens())
 
@@ -231,30 +252,15 @@ class BasedFreeModule(FreeModuleOnSet):
         return self.element_class(self, coordinates)
 
     def _element_constructor_(self, value: Any) -> BasedFreeModuleElement:
-        assert isinstance(value, BasedFreeModuleElement) and value.parent() is self, (
-            f"{value} is not an element of {self}"
-        )
-        return value
+        if isinstance(value, BasedFreeModuleElement) and value.parent() is self:
+            return value
+        if isinstance(value, (list, tuple, FreeModuleElement, Sequence)) and len(value) == self.ngens():
+            return self._from_coordinates([self.base_ring()(x) for x in value])
+        raise TypeError(f"cannot convert {value!r} to an element of {self}")
+
 
     def __contains__(self, value: Any) -> bool:
         return isinstance(value, BasedFreeModuleElement) and value.parent() is self
-
-    def __eq__(self, other: Any) -> bool:
-        return (
-            isinstance(other, BasedFreeModule)
-            and self.base_ring() == other.base_ring()
-            and tuple(self.generating_set())
-            == tuple(other.generating_set())
-        )
-
-    def __hash__(self) -> int:
-        return hash(
-            (
-                type(self),
-                self.base_ring(),
-                tuple(self.generating_set()),
-            )
-        )
 
     def _repr_(self) -> str:
         return (

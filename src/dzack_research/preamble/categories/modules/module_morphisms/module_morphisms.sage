@@ -196,9 +196,22 @@ class ModuleMorphism(Morphism):
                     set_homset,
                     values.__getitem__,
                 )
+            case list() | tuple() | _ if isinstance(images, (list, tuple)):
+                gens = tuple(generating_set)
+                assert len(images) == len(gens), f"expected {len(gens)} images, got {len(images)}"
+                values = dict(zip(gens, images, strict=True))
+                assert all(
+                    image.parent() is parent.codomain()
+                    for image in values.values()
+                ), "every specified generator image must belong to the codomain"
+                generator_morphism = SetMorphism(
+                    set_homset,
+                    values.__getitem__,
+                )
             case _ if callable(images):
                 generator_morphism = SetMorphism(set_homset, images)
             case _:
+
                 raise TypeError(
                     "a module morphism is the linear extension of a set "
                     "morphism from the domain's generating set"
@@ -354,7 +367,7 @@ class ModuleMorphism(Morphism):
         return codomain.subobject_on(
             [
                 codomain.linear_combination(row)
-                for row in pairing.left_kernel().basis()
+                for row in pairing.left_kernel_matrix().rows()
             ]
         )
 
@@ -502,7 +515,10 @@ class ModuleAutomorphismGroup(ModuleHomset):
             self._elements = self._close()
 
     def _element_constructor_(self, images: Any) -> ModuleAutomorphism:
+        if hasattr(images, "generator_morphism"):
+            images = images.generator_morphism()
         return ModuleAutomorphism(self, images)
+
 
     def module(self) -> Any:
         return self.domain()
@@ -645,10 +661,11 @@ class GroupActionHomset(Homset):
 def group_action_homset(group: Any, module: Any) -> GroupActionHomset:
     r"""Return the canonical homset \(G\to\operatorname{Aut}_R(M)\)."""
     cache = module.__dict__.setdefault("_group_action_homsets", {})
-    homset = cache.get(group)
+    key = id(group)
+    homset = cache.get(key)
     if homset is None:
         homset = GroupActionHomset(group, module)
-        cache[group] = homset
+        cache[key] = homset
     return homset
 
 

@@ -10,24 +10,24 @@ Clone or copy anything here:
     git clone https://github.com/foo/bar computations/vendor/bar
     cp somescript.py computations/vendor/
 
-`dzack_research.preamble.vendor` owns the import paths. `sage-init.sage` calls it,
-so every interactive Sage session — REPL and every Jupyter kernel — sees these
-with no restart and no per-package step:
+Notebook startup (`preamble/init.sage`) owns the import paths, so every Jupyter /
+IPython Sage session sees these with no restart and no per-package step:
 
     vendor/           ->  loose scripts: vendor/foo.py       imports as `foo`
     vendor/*          ->  flat clones:   vendor/bar/bar/     imports as `bar`
     vendor/*/src      ->  src layouts:   vendor/bar/src/bar/ imports as `bar`
+    vendor/*/src/sage ->  loose Sage modules, e.g. vinal.py imports as `vinal`
 
-A clone whose module sits deeper than that needs one explicit line from whichever
-module imports it — `vendor.activate_clone("vinal", "src", "sage")` — because no
-general glob can find `vinal/src/sage/vinal.py`, and adding `vinal/src` would put
-a `sage/` directory on `sys.path`.
+The startup file scans `computations/vendor` for directories that directly expose
+loose `.py` modules or package directories, then appends those import roots to
+`sys.path` once. It skips hidden directories and `__pycache__`.
 
 Non-interactive callers (`sage -c`, `sage -python`, pytest) do **not** get this
 automatically, because Sage only reads its startup file for interactive sessions.
-They call `vendor.activate()` themselves. This is deliberately narrower than the
-`.pth` file that used to live in Sage's venv: that covered every process, but it
-was untracked, unreviewable, and destroyed by any Sage rebuild.
+They either load the preamble startup sequence themselves or add the same import roots
+before importing vendored code. This is deliberately narrower than the `.pth` file that
+used to live in Sage's venv: that covered every process, but it was untracked,
+unreviewable, and destroyed by any Sage rebuild.
 
 Contents are gitignored: these are other people's repos. **A consequence worth
 knowing: local edits to vendored code are invisible to git and lost on re-clone.**
@@ -41,7 +41,7 @@ Anything with a `pyproject.toml` you intend to hack on is better handled by
 
 Check the mechanism:
 
-    sage -c 'from dzack_research.preamble import vendor; vendor.activate(); import _vendor_selfcheck, _srclayout; print(_vendor_selfcheck.ok, _srclayout.ok)'
+    sage -c 'import os; os.environ["SAGE_STARTUP_FILE"] = "src/dzack_research/preamble/init.sage"; load(os.environ["SAGE_STARTUP_FILE"]); import _vendor_selfcheck, _srclayout, vinal; print(_vendor_selfcheck.ok, _srclayout.ok, vinal.__name__)'
 
 (`_vendor_selfcheck.py` and `_fakeclone/` here exist only for that check.)
 

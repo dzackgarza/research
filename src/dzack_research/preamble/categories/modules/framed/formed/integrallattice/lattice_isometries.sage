@@ -64,7 +64,7 @@ class LatticeIsometries(Category):
             ), "composition is internal to one isometry group"
             return self.parent()(
                 {
-                    label: self(other.domain().generator(label))
+                    label: self(other(other.domain().generator(label)))
                     for label in other.domain().generating_set()
                 }
             )

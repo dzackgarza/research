@@ -614,11 +614,11 @@ class IntegralLattices(Category):
 
             def term(name: str, coefficient: Any) -> str | None:
                 match coefficient:
-                    case 0:
+                    case value if value == 0:
                         return None
-                    case 1:
+                    case value if value == 1:
                         return name
-                    case -1:
+                    case value if value == -1:
                         return f"-{name}"
                     case value if value not in (0, 1, -1):
                         return f"{value}*{name}"
@@ -772,7 +772,7 @@ class IntegralLattices(Category):
             and computing it that way here would state the method as the
             definition.
             """
-            return self._acted_on_by(action).invariant_lattice()
+            return self._acted_on_by(action).invariant_lattice().forget_action()
 
         def coinvariant_lattice(self: Any, action: Any) -> Any:
             r"""Return the formed coinvariants $(L^G)^{\perp L}\hookrightarrow L$."""
@@ -780,7 +780,8 @@ class IntegralLattices(Category):
 
         def formed_coinvariants(self: Any, action: Any) -> Any:
             r"""Return $(L^G)^{\perp L}\hookrightarrow L$."""
-            return self._acted_on_by(action).formed_coinvariants()
+            return self._acted_on_by(action).formed_coinvariants().forget_action()
+
 
         def coinvariant_inclusion(self: Any, action: Any) -> Any:
             r"""Return the primitive inclusion $(L^G)^{\perp}\hookrightarrow L$.
@@ -789,7 +790,7 @@ class IntegralLattices(Category):
             subobject is an object equipped with its inclusion, so there is
             nothing here to build.
             """
-            return self.coinvariant_lattice(action).embedding()
+            return self.coinvariant_lattice(action).structure_morphism()
 
         def _induced_lattice(self: Any, coordinate_basis: Any) -> Any:
             """Return the integral lattice with Gram form induced on ``coordinate_basis``."""
@@ -1288,3 +1289,12 @@ def _integral_lattice_with_names(
     if names is not None:
         lattice = _apply_names(lattice, names)
     return lattice
+
+
+IntegralLattice = _integral_lattice_with_names
+
+
+def install_integral_lattices() -> None:
+    r"""Idempotent installation hook for integral lattices."""
+    pass
+

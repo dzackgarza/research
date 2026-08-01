@@ -145,7 +145,7 @@ class TorsionModulesWithForm(Category_over_base_ring):
                 primary = p ** order.valuation(p)
                 assert primary >= 1
                 match primary:
-                    case 1:
+                    case value if value == 1:
                         return ()
                     case value if value > 1:
                         return ((order // value) * generator,)
@@ -401,7 +401,7 @@ def relations_among(form: Any, generators: Any) -> Matrix:
     lifts = matrix(
         ZZ, len(generators), width, [list(g._coordinates()) for g in generators]
     )
-    kernel = lifts.stack(known).left_kernel().basis_matrix()
+    kernel = lifts.stack(known).left_kernel_matrix()
     return kernel[:, : lifts.nrows()]
 
 
@@ -427,7 +427,7 @@ def p_adic_jordan_generators(form: Any) -> list[Any]:
         # The primary decomposition is where the reduction can run: it is one
         # generator per $p$-primary cyclic factor, so the form written on it
         # has the rank the group has.
-        embedding = form.primary_part(p).embedding()
+        embedding = form.primary_part(p).structure_morphism()
         component = embedding.domain()
         engine = _p_adic_engine_matrix(component)
 
@@ -519,9 +519,9 @@ def _format_cyclic_group_latex(orders: tuple[int, ...]) -> str:
     def cyclic_factor(n: int, multiplicity: int) -> str:
         assert multiplicity >= 1
         match multiplicity:
-            case 1:
+            case value if value == 1:
                 return f"C_{{{n}}}"
-            case _ if multiplicity > 1:
+            case value if value > 1:
                 return f"C_{{{n}}}^{{{multiplicity}}}"
 
     return " \\oplus ".join(

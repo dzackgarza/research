@@ -23,15 +23,16 @@ from sage_lattice_category_spike.objects.sets import Sets
 def Set(source: Any) -> Parent:
     r"""Return ``source`` as an object of the owned category of sets."""
     match source:
+        case Parent() if source.category().is_subcategory(Sets()):
+            return source
         case Parent():
-            result = source
+            return refine(SageSet(source), Sets())
         case Iterable():
-            result = SageSet(source)
+            return refine(SageSet(source), Sets().Finite())
         case _:
             raise TypeError(
                 f"a set is constructed from a parent or iterable, got {source!r}"
             )
-    return refine(result, Sets())
 
 
 def ConditionSet(
@@ -78,13 +79,19 @@ def finite_ordered_set(source: Any) -> TotallyOrderedFiniteSet:
     ``TotallyOrderedFiniteSet``; category placement is not standing in for the
     relation.
     """
-    source = _as_set(source)
-    assert source in Sets().Finite(), f"{source} is not a finite set"
-    if source in Sets().TotallyOrdered():
-        return source
+    match source:
+        case Parent():
+            assert source in Sets().Finite(), f"{source} is not a finite set"
+            elements = tuple(source)
+        case Iterable():
+            elements = tuple(source)
+        case _:
+            raise TypeError(
+                f"a finite ordered set is constructed from a set or iterable, got {source!r}"
+            )
     return refine(
-        TotallyOrderedFiniteSet(tuple(source)),
-        Sets().TotallyOrdered(),
+        TotallyOrderedFiniteSet(elements),
+        Sets().Finite().TotallyOrdered(),
     )
 
 
@@ -97,7 +104,7 @@ class _Delta:
                 assert n >= -1, f"a simplex ordinal has dimension at least -1, got {n}"
                 return refine(
                     TotallyOrderedFiniteSet(range(int(n) + 1)),
-                    Sets().TotallyOrdered(),
+                    Sets().Finite().TotallyOrdered(),
                 )
             case _:
                 raise TypeError(f"Δ expects an integer, got {n!r}")

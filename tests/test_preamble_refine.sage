@@ -25,19 +25,13 @@ def _ensure_preamble():
     Lattices.install(globals())
 
 
-def _hyperbolic_lattice():
+def _refined_lattice():
+    _ensure_preamble()
     from sage.matrix.constructor import matrix
-    from sage.modules.free_quadratic_module_integer_symmetric import IntegralLattice
     from sage.rings.integer_ring import ZZ
 
     return IntegralLattice(matrix(ZZ, [[0, 1], [1, 0]]))
 
-
-def _refined_lattice():
-    _ensure_preamble()
-    lattice = _hyperbolic_lattice()
-    refine(lattice, IntegralLattices())
-    return lattice
 
 
 def _sentinel_morphisms():
@@ -88,9 +82,10 @@ def test_element_methods_come_from_refined_category():
     assert element ** 2 == 0
     assert (-element) + element == lattice.zero()
     assert {element: 1}[element] == 1
-    identity = lattice.Aut()({g: g for g in lattice.gens()})
+    identity = lattice.Aut()({g: lattice.generator(g) for g in lattice.generating_set()})
     assert identity.is_identity()
     assert identity(element) == element
+
 
 
 def test_refined_element_compares_without_coercion_recursion():

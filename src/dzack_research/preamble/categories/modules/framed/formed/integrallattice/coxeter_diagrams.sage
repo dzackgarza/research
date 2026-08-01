@@ -234,9 +234,11 @@ class FiniteCoxeterDiagram(CoxeterDiagramParent):
         )
         match index_set:
             case None:
-                index_set = Sets.Δ[rank - 1]
+                index_set = finite_ordered_set(tuple(range(rank)))
             case Sequence():
                 index_set = finite_ordered_set(index_set)
+
+
             case Parent():
                 index_set = finite_ordered_set(index_set)
             case _:
@@ -382,15 +384,17 @@ class FiniteCoxeterDiagram(CoxeterDiagramParent):
         r"""Return the lattice in which the diagram roots are realized."""
         return self.root_morphism().codomain()
 
+    embedding_codomain = root_realization
+    root_embedding = root_morphism
+
     def roots(self) -> Any:
         r"""Return the roots realizing the diagram vertices."""
         morphism = self.root_morphism()
-        return finite_ordered_set(
-            tuple(
-                morphism(morphism.domain().generator(label))
-                for label in morphism.domain().generating_set()
-            )
+        return tuple(
+            morphism(morphism.domain().generator(label))
+            for label in morphism.domain().generating_set()
         )
+
 
     def root(self, vertex: Hashable) -> Any:
         r"""Return the root element attached to ``vertex``."""
@@ -665,10 +669,13 @@ class CoxeterDiagramMorphism(Morphism):
                 assert set(image_map) == set(domain.index_set()), (
                     f"a diagram morphism needs one image for every vertex; domain={domain.index_set()!r}, supplied={tuple(image_map)!r}"
                 )
-            case Sequence():
-                assert len(images) == domain.cardinality(), f"a diagram morphism needs one image for every vertex; expected={domain.cardinality()}, found={len(images)}"
-                image_map = dict(zip(domain.index_set(), images, strict=True))
+            case _ if isinstance(images, (Sequence, Iterable, Parent)):
+                seq_images = tuple(images)
+                assert len(seq_images) == domain.cardinality(), f"a diagram morphism needs one image for every vertex; expected={domain.cardinality()}, found={len(seq_images)}"
+                image_map = dict(zip(domain.index_set(), seq_images, strict=True))
             case _:
+
+
                 raise TypeError(
                     "a diagram morphism is specified by a vertex map or an "
                     "ordered sequence of images"

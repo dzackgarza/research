@@ -244,14 +244,26 @@ class GroupModule(Parent):
 
     Element = GroupModuleElement
 
-    def __init__(self, module: Any, action: GroupAction) -> None:
+    def __init__(self, module: Any, action: Any) -> None:
         assert module in FinitelyGeneratedFreeModules(module.base_ring()), (
             "an R[G]-module is constructed from an actual finite framed free module"
         )
+        if not isinstance(action, GroupAction):
+            group = action
+            automorphisms = module.Aut()
+            if hasattr(group, "ambient"):
+                action = group_action_homset(group, module)({g: automorphisms(group.ambient()(g)) for g in group})
+            elif hasattr(group, "embedding"):
+                action = group_action_homset(group, module)({g: automorphisms(group.embedding()(g)) for g in group})
+            else:
+                action = group_action_homset(group, module)({g: automorphisms(g) for g in group})
+
         assert isinstance(action, GroupAction) and action.module() is module, (
             "the action must be a morphism into the supplied module's Aut homset"
         )
+
         self._module = module
+        self._action = action
         Parent.__init__(
             self,
             base=module.base_ring(),
@@ -340,7 +352,7 @@ def _invariant_generators(module: Any) -> list:
     )
     return [
         module.linear_combination(row)
-        for row in constraints.right_kernel().basis()
+        for row in constraints.right_kernel_matrix().rows()
     ]
 
 

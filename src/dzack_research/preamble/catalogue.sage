@@ -18,8 +18,9 @@ negative-definite quotient's own $(r,a,\delta)$ invariants.
 from sage.matrix.constructor import matrix
 from sage.matrix.special import diagonal_matrix
 # The preamble's own constructor, installed over Sage's name.
-from sage.modules.free_quadratic_module_integer_symmetric import IntegralLattice
+IntegralLattice = _integral_lattice_with_names
 from sage.rings.integer_ring import ZZ
+
 
 __all__ = [
     "Embeddings",

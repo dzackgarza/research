@@ -76,10 +76,10 @@ class HyperbolicLattices(Category):
             # ones needing the twist, and their roots come back negated.
             pos, neg = self.signature_pair()
             match pos, neg:
-                case _, 1:
+                case _, negative if negative == 1:
                     source = self
                     negate_roots = False
-                case 1, _:
+                case positive, _ if positive == 1:
                     source = self.twist(-1)
                     negate_roots = True
                 case _:

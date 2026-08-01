@@ -26,7 +26,9 @@ from typing import TYPE_CHECKING, cast
 
 from sage.categories.category import Category
 from sage.categories.category_with_axiom import CategoryWithAxiom, all_axioms
+from sage.categories.posets import Posets as SagePosets
 from sage.categories.sets_cat import Sets as SageSets
+from sage.structure.parent import Parent as SageParent
 
 from .functors import CatObject
 
@@ -40,7 +42,7 @@ if TYPE_CHECKING:
 else:
     from sage.misc.abstract_method import abstract_method
 
-_SET_AXIOMS = ("Countable", "Uncountable")
+_SET_AXIOMS = ("Countable", "Uncountable", "PartiallyOrdered", "TotallyOrdered")
 
 
 def register_set_axioms() -> None:
@@ -80,11 +82,20 @@ class CountabilitySubcategoryMethods:
         assert "Countable" not in category.axioms(), "Countable and Uncountable are disjoint"
         return category._with_axiom("Uncountable")
 
+    def PartiallyOrdered(self) -> Category:
+        r"""Objects equipped with a chosen partial order."""
+        return cast(Category, self)._with_axiom("PartiallyOrdered")
+
+    def TotallyOrdered(self) -> Category:
+        r"""Objects equipped with a chosen total order."""
+        return cast(Category, self)._with_axiom("TotallyOrdered")
+
 
 class Sets(CatObject, Category):
     r"""The owned category of sets: declaration owner of the generic
     meanings of cardinality, finiteness, infinitude, countability,
-    uncountability, enumeration, indexing, and reverse lookup."""
+    uncountability, enumeration, indexing, reverse lookup, and transported
+    order."""
 
     def super_categories(self) -> list[Category]:
         return [SageSets()]
@@ -96,6 +107,8 @@ class Sets(CatObject, Category):
         # class-resolution shortcut and is runtime-only.
         def Countable(self) -> Sets: ...
         def Uncountable(self) -> Sets: ...
+        def PartiallyOrdered(self) -> Sets: ...
+        def TotallyOrdered(self) -> Sets: ...
         def Finite(self) -> Sets: ...
         def Infinite(self) -> Sets: ...
         def Facade(self) -> Sets: ...
@@ -108,6 +121,11 @@ class Sets(CatObject, Category):
 
     class ParentMethods:
         @abstract_method
+        def cardinality(self) -> Cardinal:
+            r"""The cardinality of this set, supplied by its placement or
+            concrete construction."""
+
+        @abstract_method
         def is_countable(self) -> bool:
             r"""Whether this set admits an enumeration; determined by the
             ``Countable``/``Uncountable`` placement, abstract when neither
@@ -117,6 +135,14 @@ class Sets(CatObject, Category):
         def is_uncountable(self) -> bool:
             r"""Whether this set is beyond every enumeration; determined by
             the placement, abstract when undetermined."""
+
+        @abstract_method
+        def is_partially_ordered(self) -> bool:
+            r"""Whether this set has a chosen partial order."""
+
+        @abstract_method
+        def is_totally_ordered(self) -> bool:
+            r"""Whether this set has a chosen total order."""
 
 
 class FiniteSets(CatObject, CategoryWithAxiom):
@@ -129,6 +155,22 @@ class FiniteSets(CatObject, CategoryWithAxiom):
         return [cast("Sets", self.base_category()).Countable()]
 
     class ParentMethods:
+        def equal_as_sets(self, other: object) -> bool:
+            r"""Whether two finite parents have the same elements."""
+            return (
+                self is other
+                or (
+                    isinstance(other, SageParent)
+                    and other in Sets().Finite()
+                    and self.cardinality() == other.cardinality()
+                    and all(element in other for element in self)
+                )
+            )
+
+        def __len__(self) -> int:
+            card = self.cardinality()
+            return int(card.finite_value() if hasattr(card, "finite_value") else card)
+
         def cardinality(self) -> Cardinal:
             r"""The exact count, by materializing the chosen enumeration —
             finite sets own the termination-dependent implementation,
@@ -151,6 +193,64 @@ class InfiniteSets(CatObject, CategoryWithAxiom):
     _base_category_class_and_axiom = (Sets, "Infinite")
 
 
+class PartiallyOrderedSets(CatObject, CategoryWithAxiom):
+    r"""Sets equipped with a chosen partial order."""
+
+    _base_category_class_and_axiom = (Sets, "PartiallyOrdered")
+
+    def extra_super_categories(self) -> list[Category]:
+        return [SagePosets()]
+
+    class ParentMethods:
+        def is_partially_ordered(self) -> bool:
+            return True
+
+
+class TotallyOrderedSets(CatObject, CategoryWithAxiom):
+    r"""Sets equipped with a chosen total order."""
+
+    _base_category_class_and_axiom = (Sets, "TotallyOrdered")
+
+    def extra_super_categories(self) -> list[Category]:
+        return [cast("Sets", self.base_category()).PartiallyOrdered()]
+
+    class ParentMethods:
+        def __eq__(self, other: object) -> bool:
+            if self is other:
+                return True
+            if (
+                not isinstance(other, SageParent)
+                or other not in Sets().TotallyOrdered()
+                or self not in Sets().Finite()
+                or other not in Sets().Finite()
+                or not FiniteSets.ParentMethods.equal_as_sets(self, other)
+            ):
+                return False
+            return all(
+                self.le(left, right) == other.le(left, right)
+                for left in self
+                for right in self
+            )
+
+        def __hash__(self) -> int:
+            if self not in Sets().Finite():
+                return object.__hash__(self)
+            members = frozenset(self)
+            relation = frozenset(
+                (left, right)
+                for left in members
+                for right in members
+                if self.le(left, right)
+            )
+            return hash((members, relation))
+
+        def is_partially_ordered(self) -> bool:
+            return True
+
+        def is_totally_ordered(self) -> bool:
+            return True
+
+
 class CountableSets(CatObject, CategoryWithAxiom):
     r"""Countable sets: membership forces the executable witness suite.
 
@@ -166,7 +266,7 @@ class CountableSets(CatObject, CategoryWithAxiom):
     def extra_super_categories(self) -> list[Category]:
         from sage.categories.enumerated_sets import EnumeratedSets
 
-        return [EnumeratedSets()]
+        return [EnumeratedSets(), cast("Sets", self.base_category()).TotallyOrdered()]
 
     class ParentMethods:
         # The enumeration is the sole abstract witness obligation: indexing,
@@ -178,13 +278,16 @@ class CountableSets(CatObject, CategoryWithAxiom):
             r"""A chosen computable, exhaustive, duplicate-free enumeration
             of this set."""
 
-        def __getitem__(self, n: int) -> object:
-            r"""The ``n``-th element of the chosen enumeration, ``n >= 0``."""
+        def __getitem__(self, n: int | slice) -> object:
+            r"""The ``n``-th element or slice of the chosen enumeration."""
+            if isinstance(n, slice):
+                return tuple(list(self)[n])
             assert n >= 0, f"enumeration indices are nonnegative; found {n}"
             for position, element in enumerate(self):
                 if position == n:
                     return element
             assert False, f"index {n} exceeds the enumeration of {self}"
+
 
         def index(self, element: object) -> int:
             r"""Reverse lookup in the chosen enumeration: terminates for
@@ -194,6 +297,10 @@ class CountableSets(CatObject, CategoryWithAxiom):
                 if candidate == element:
                     return position
             assert False, f"{element} is not in the enumeration of {self}"
+
+        def le(self, left: object, right: object) -> bool:
+            r"""The total order transported from the chosen enumeration."""
+            return self.index(left) <= self.index(right)
 
         def enumeration_injection(self) -> object:
             r"""The monomorphism into the SET of nonnegative integers
@@ -246,6 +353,12 @@ class UncountableSets(CatObject, CategoryWithAxiom):
         return [cast("Sets", self.base_category()).Infinite()]
 
     class ParentMethods:
+        def is_partially_ordered(self) -> bool:
+            return False
+
+        def is_totally_ordered(self) -> bool:
+            return False
+
         def is_countable(self) -> bool:
             return False
 
@@ -269,4 +382,6 @@ if not TYPE_CHECKING:
     Sets.Infinite = InfiniteSets
     Sets.Countable = CountableSets
     Sets.Uncountable = UncountableSets
+    Sets.PartiallyOrdered = PartiallyOrderedSets
+    Sets.TotallyOrdered = TotallyOrderedSets
     CountableSets.Infinite = CountablyInfiniteSets

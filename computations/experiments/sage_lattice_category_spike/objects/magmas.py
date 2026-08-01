@@ -83,7 +83,7 @@ class CountableMagmas(CatObject, CategoryWithAxiom):
     def extra_super_categories(self) -> list[Category]:
         from sage.categories.enumerated_sets import EnumeratedSets
 
-        return [EnumeratedSets()]
+        return [EnumeratedSets(), self.base_category().TotallyOrdered()]
 
 
 class UncountableMagmas(CatObject, CategoryWithAxiom):
@@ -144,7 +144,7 @@ class CountableAdditiveMagmas(CatObject, CategoryWithAxiom):
     def extra_super_categories(self) -> list[Category]:
         from sage.categories.enumerated_sets import EnumeratedSets
 
-        return [EnumeratedSets()]
+        return [EnumeratedSets(), self.base_category().TotallyOrdered()]
 
 
 class UncountableAdditiveMagmas(CatObject, CategoryWithAxiom):

@@ -13,6 +13,7 @@ Sage's generator-declaration grammar.
 from __future__ import annotations
 
 import io
+import keyword
 import tokenize
 from typing import Any
 
@@ -84,13 +85,17 @@ def _condition_builder(
 
 
 def _implicit_products(tokens: list[tuple[int, str]]) -> list[tuple[int, str]]:
-    """Insert the multiplication Sage's preparser cannot insert in lambdas."""
+    """Insert implicit products without splitting valid numeric literals."""
     result: list[tuple[int, str]] = []
     for token in tokens:
         if (
             result
-            and result[-1][0] == tokenize.NUMBER
+            and (
+                result[-1][0] == tokenize.NUMBER
+                or result[-1][1] in {")", "]"}
+            )
             and token[0] == tokenize.NAME
+            and not keyword.iskeyword(token[1])
         ):
             result.append((tokenize.OP, "*"))
         result.append(token)
@@ -229,8 +234,10 @@ def _rewrite_set_literals(source: str) -> str:
 
 def preparse(source: str, *args: Any, **kwargs: Any) -> str:
     r"""Apply Sage's preparser and then the research notation."""
-    sage_preparse.implicit_multiplication(True)
-    return _rewrite_set_literals(_native_preparse(source, *args, **kwargs))
+    sage_preparse.implicit_multiplication(False)
+    native = _native_preparse(source, *args, **kwargs)
+    with_products = _untokenize(_implicit_products(_tokens(native)))
+    return _rewrite_set_literals(with_products)
 
 
 def install_preparser() -> None:

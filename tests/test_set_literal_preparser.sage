@@ -1,10 +1,14 @@
 r"""Isolated behavioral proofs for the notebook's mathematical preparser."""
 
 from itertools import islice
+from pathlib import Path
 
+import dzack_research
 from dzack_research.preamble.preparser import preparse
-from sage.sets.condition_set import ConditionSet
-from sage.sets.image_set import ImageSet
+
+
+_preamble = Path(dzack_research.__file__).resolve().parent / "preamble"
+load(str(_preamble / "install.sage"))
 
 
 def _execute(source):

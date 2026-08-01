@@ -760,6 +760,190 @@ def test_eigenlattice_ranks_sum_to_22():
         assert plus.rank() + minus.rank() == 22, name
 
 
+def test_isotypic_decomposition_is_a_group_module_subobject():
+    """The decomposition is a direct-sum module included with finite index."""
+    _ensure_preamble()
+    import pytest
+
+    module = BasedFreeModule(ZZ, 2)
+    e = module.gens()
+    involution = module.Aut()([e[1], e[0]])
+    group = involution.cyclic_subgroup()
+    module = GroupModule(module, group)
+
+    with pytest.raises(AttributeError):
+        module.endomorphism(identity_matrix(ZZ, 2))
+    with pytest.raises(AssertionError, match="values on the generators"):
+        ModuleMorphism({})
+    with pytest.raises(TypeError):
+        GroupModule(ZZ, 2, group, [identity_matrix(ZZ, 2)])
+    with pytest.raises(AssertionError, match="semantic morphism"):
+        GroupModule(BasedFreeModule(ZZ, 2), CyclicPermutationGroup(2))
+
+    assert module.hom(module.gens()).matrix() == identity_matrix(ZZ, 2)
+    with pytest.raises(AssertionError, match="not equivariant"):
+        module.hom([module.gens()[0], -module.gens()[1]])
+
+    decomposition = module.isotypic_decomposition()
+
+    assert decomposition.rank() == module.rank()
+    assert decomposition in GroupModules(ZZ)
+    assert decomposition in DirectSumObjects()
+    assert decomposition in Subobjects()
+    assert decomposition.embedding().codomain() is module
+    assert abs(decomposition.embedding().matrix().det()) == 2
+    assert decomposition.embedding().index() == 2
+    assert decomposition.index() == 2
+    assert tuple(component.rank() for component in decomposition.components()) == (1, 1)
+    assert all(component in GroupModules(ZZ) for component in decomposition)
+    assert all(component.embedding().codomain() is module for component in decomposition)
+    assert tuple(summand.rank() for summand in decomposition.summands()) == (1, 1)
+    characters = group.irreducible_characters()
+    spaces = tuple(decomposition.multiplicity_space(character) for character in characters)
+    assert tuple(space.rank() for space in spaces) == (1, 1)
+    assert all(space.base_ring() is QQ for space in spaces)
+
+
+def test_framed_axiom_marks_categories_with_chosen_generators():
+    """Framed is data-bearing, not a synonym for finite generation."""
+    _ensure_preamble()
+    framed = Modules(ZZ).Framed()
+    module = BasedFreeModule(ZZ, 2)
+
+    assert module.category().is_subcategory(framed)
+    assert module.is_framed()
+    basis = module.basis()
+    assert basis.category().is_subcategory(OrderedSets())
+    assert basis.category().is_subcategory(OrderedSets().TotallyOrdered())
+    assert basis[0] == module.gens()[0]
+    assert tuple(basis) == module.gens()
+    assert basis[0] in basis
+    assert tuple(module.generating_set()) == (1, 2)
+    assert not FreeModules(ZZ).is_subcategory(framed)
+    assert FramedFreeModules(ZZ).is_subcategory(framed)
+    assert FramedFreeModules(ZZ).is_subcategory(FreeModules(ZZ))
+    assert FinitelyPresentedModules(ZZ).is_subcategory(framed)
+    assert not FinitelyGeneratedModules(ZZ).is_subcategory(framed)
+    assert not TorsionModules(ZZ).is_subcategory(framed)
+
+
+def test_module_morphism_index_is_the_image_index():
+    """Index belongs to the morphism, including rectangular presentations."""
+    _ensure_preamble()
+
+    source = BasedFreeModule(ZZ, 3)
+    target = BasedFreeModule(ZZ, 2)
+    images = [target.gens()[0], target.gens()[1], target.gens()[0]]
+    morphism = source.hom(images)
+
+    assert morphism.index() == 1
+
+
+def test_group_module_coinvariants_are_the_augmentation_quotient():
+    """Coinvariants retain free rank and record integral torsion when present."""
+    _ensure_preamble()
+
+    for ring in (ZZ, QQ, RR, CC):
+        module = BasedFreeModule(ring, 2)
+        basis = module.gens()
+        swap = GroupModule(
+            module, module.Aut()([basis[1], basis[0]]).cyclic_subgroup()
+        )
+        swap_coinvariants = swap.module_coinvariants()
+        assert swap_coinvariants.rank() == 1
+        assert swap_coinvariants.is_torsion_free()
+        assert swap_coinvariants.gens()[0] == swap_coinvariants.gens()[1]
+        if ring is ZZ:
+            assert swap_coinvariants.invariants() == ()
+
+    module = BasedFreeModule(ZZ, 2)
+    basis = module.gens()
+    sign = GroupModule(
+        module, module.Aut()([-basis[0], -basis[1]]).cyclic_subgroup()
+    )
+    sign_coinvariants = sign.module_coinvariants()
+    assert sign_coinvariants.rank() == 0
+    assert sign_coinvariants.is_torsion()
+    assert sign_coinvariants.invariants() == (ZZ(2), ZZ(2))
+    assert sign_coinvariants.cardinality() == 4
+    assert all(
+        2 * generator == sign_coinvariants.zero()
+        for generator in sign_coinvariants.gens()
+    )
+
+    trivial = GroupModule(module, module.Aut().one().cyclic_subgroup())
+    assert trivial.module_coinvariants().rank() == 2
+
+
+def test_formed_coinvariants_are_the_lattice_perpendicular_complement():
+    """The formed API exposes the orthogonal complement of the invariants."""
+    _ensure_preamble()
+    lattice = IntegralLattice(matrix(ZZ, [[0, 1], [1, 0]]))
+    basis = lattice.gens()
+    involution = lattice.Aut()([basis[1], basis[0]])
+    formed = lattice.formed_coinvariants(involution)
+
+    assert formed.embedding().codomain() is lattice
+    assert formed.rank() == 1
+    assert formed.is_isometric(IntegralLattice(matrix(ZZ, [[-2]])))
+    assert lattice.coinvariant_lattice(involution).is_isometric(formed)
+
+
+def test_group_module_scalar_ring_and_invariant_contract():
+    """Supported scalar rings construct modules and invariants need no split."""
+    _ensure_preamble()
+    import pytest
+
+    group = CyclicPermutationGroup(2)
+    for ring in (ZZ, QQ, RR, CC):
+        module = BasedFreeModule(ring, 2)
+        e = module.gens()
+        involution = module.Aut()([e[1], e[0]])
+        action = GroupAction.from_generators(group, module, [involution])
+        module = GroupModule(module, action)
+        invariants = module.invariants()
+        assert invariants.rank() == 1
+        assert invariants.embedding().codomain() is module
+
+    with pytest.raises(AssertionError, match="base ring"):
+        module = BasedFreeModule(GF(2), 2)
+        e = module.gens()
+        GroupModule(module, module.Aut()([e[1], e[0]]).cyclic_subgroup())
+    with pytest.raises(AssertionError, match="finite group"):
+        module = BasedFreeModule(ZZ, 2)
+        e = module.gens()
+        action = GroupAction.from_generators(
+            FreeGroup(1), module, [module.Aut()(e)]
+        )
+        GroupModule(module, action)
+
+
+def test_character_indexed_multiplicity_spaces_use_character_degree():
+    """Multiplicity ranks divide isotypic ranks by the character degree."""
+    _ensure_preamble()
+    group = SymmetricGroup(3)
+    elements = tuple(group)
+    index = {element: i for i, element in enumerate(elements)}
+
+    module = BasedFreeModule(QQ, len(elements))
+    basis = module.gens()
+    generator_images = [
+        module.Aut()(
+            [basis[index[element * basis_element]] for basis_element in elements]
+        )
+        for element in group.gens()
+    ]
+    action = GroupAction.from_generators(group, module, generator_images)
+    module = GroupModule(module, action)
+    decomposition = module.isotypic_decomposition()
+
+    assert tuple(component.rank() for component in decomposition) == (1, 4, 1)
+    assert tuple(
+        decomposition.multiplicity_space(character).rank()
+        for character in group.irreducible_characters()
+    ) == (1, 2, 1)
+
+
 # --------------------------------------------------------------------------
 # the source's claim block (old lines 365-388)
 # --------------------------------------------------------------------------

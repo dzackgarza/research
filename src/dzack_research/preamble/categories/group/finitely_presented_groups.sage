@@ -114,9 +114,9 @@ def _fp_format_word_latex(group: Any, word: Any) -> str:
     def syllable(idx: int, exponent: int) -> str:
         generator = gnames[idx]
         match exponent:
-            case 1:
+            case value if value == 1:
                 return generator
-            case -1:
+            case value if value == -1:
                 return f"{generator}^{{-1}}"
             case value if value not in (1, -1):
                 return f"{generator}^{{{value}}}"

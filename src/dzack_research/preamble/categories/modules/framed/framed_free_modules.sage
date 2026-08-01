@@ -19,6 +19,7 @@ from sage.categories.morphism import SetMorphism
 from sage.structure.element import ModuleElement
 from sage.structure.parent import Parent
 from sage.structure.richcmp import richcmp
+from sage.structure.unique_representation import UniqueRepresentation
 
 from sage_lattice_category_spike.objects.sets import Sets
 from sage_lattice_category_spike.objects.underlying_sets import UnderlyingSet
@@ -169,13 +170,17 @@ class FreeModuleOnSetElement(ModuleElement):
         )
 
 
-class FreeModuleOnSet(Parent):
+class FreeModuleOnSet(UniqueRepresentation, Parent):
     r"""The free \(R\)-module on the actual set \(S\)."""
 
     Element = FreeModuleOnSetElement
 
-    def __init__(self, base_ring: Any, generating_set: Any) -> None:
+    @staticmethod
+    def __classcall_private__(cls, base_ring: Any, generating_set: Any) -> Any:
         generating_set = _as_set(generating_set)
+        return super().__classcall__(cls, base_ring, generating_set)
+
+    def __init__(self, base_ring: Any, generating_set: Any) -> None:
         self._generating_set = generating_set
         Parent.__init__(
             self,
@@ -220,16 +225,6 @@ class FreeModuleOnSet(Parent):
     def __contains__(self, value: Any) -> bool:
         return isinstance(value, FreeModuleOnSetElement) and value.parent() is self
 
-    def __eq__(self, other: Any) -> bool:
-        return (
-            isinstance(other, FreeModuleOnSet)
-            and self.base_ring() == other.base_ring()
-            and self._generating_set == other._generating_set
-        )
-
-    def __hash__(self) -> int:
-        return hash((type(self), self.base_ring(), self._generating_set))
-
     def _repr_(self) -> str:
         return f"Free {self.base_ring()}-module on {self._generating_set}"
 
@@ -238,11 +233,9 @@ def FreeModuleOn(base_ring: Any, generating_set: Any) -> FreeModuleOnSet:
     r"""Construct \(F_R(S)\) on the supplied set \(S\)."""
     generating_set = _as_set(generating_set)
     set_category = generating_set.category()
-    match (
-        set_category.is_subcategory(Sets().Finite()),
-        set_category.is_subcategory(Sets().TotallyOrdered()),
-    ):
-        case (True, True):
-            return BasedFreeModule(base_ring, generating_set)
-        case (True, False) | (False, True) | (False, False):
+    match set_category.is_subcategory(Sets().Finite()):
+        case True:
+            underlying_finite_set = Set(frozenset(generating_set))
+            return BasedFreeModule(base_ring, underlying_finite_set)
+        case False:
             return FreeModuleOnSet(base_ring, generating_set)

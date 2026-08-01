@@ -194,16 +194,16 @@ Top-level directories (this is a navigational map; each tree owns its own README
   **Implicit typesetting:** a bare `X` at the end of a cell renders as LaTeX when Sage can genuinely typeset `X`, so `show()` is not needed for ordinary inspection.
   Explicit `show()` still works and is still worth writing where the intent is presentation rather than inspection.
 
-  The source of that behaviour is **`sage-init.sage` at the repo root** — tracked here, because it is part of how this repo's notebooks are meant to read.
+  The source of that behaviour is **`src/dzack_research/preamble/init.sage`** — the notebook/IPython session preamble, tracked with the other preamble scripts.
   It becomes active only by being linked to Sage's startup file:
 
   ```
-  just sage-init-install   # links ${DOT_SAGE:-~/.sage}/init.sage -> sage-init.sage
+  just sage-init-install   # links ${DOT_SAGE:-~/.sage}/init.sage -> preamble/init.sage
   just sage-init-check     # proves in a real kernel that Sage objects typeset and plain text does not
   ```
 
   `sage-init-install` is idempotent and refuses to replace anything it did not create, including a symlink pointing elsewhere — a pre-existing `init.sage` is never clobbered.
-  Sage reads that one file for the terminal REPL *and* every Jupyter kernel, so installing it once covers both with nothing to remember per notebook.
+  Sage's IPython extension loads that file for the interactive REPL and every Jupyter kernel (`sage -c` does not). One install covers notebooks with nothing to remember per session.
 
   It is deliberately *not* `%display latex`, which also typesets strings, numpy arrays and opaque objects into unreadable character-by-character fallbacks; the file's own header comment records the measurements behind that choice.
   Being a tracked `.sage` file it is in Sage QC scope: it passes `_sage-syntax` (the commit tier) and draws no vulture findings.
@@ -216,11 +216,11 @@ Top-level directories (this is a navigational map; each tree owns its own README
 | Kind | Home | Made importable by |
 | --- | --- | --- |
 | External, published | — | `sage -pip install <pkg>` (or `sage -pip install "<name> @ git+<url>"` when it has no PyPI wheel, as `ore_algebra` does) |
-| External, unpackaged | `computations/vendor/` | drop it there; `dzack_research.preamble.vendor` puts it on the path, called from `sage-init.sage` (interactive sessions; non-interactive callers call `vendor.activate()`) |
+| External, unpackaged | `computations/vendor/` | drop it there; `preamble/init.sage` appends import roots for loose `.py` modules and package parents under `computations/vendor/` |
 | Ours, spike | `computations/experiments/<name>_spike/` | `sage -pip install --no-deps -e <spike-dir>` (already done for both spikes; edits are live) |
 | Ours, graduated | `src/dzack_research/` | `sage -pip install --no-deps -e .` (already done; edits are live) |
 
-Editable installs point at the working tree, so a rebuilt or reinstalled Sage is the only thing that breaks them — re-run the two `-e` installs and check the vendor path with `sage -c 'import _vendor_selfcheck'`.
+Editable installs point at the working tree, so a rebuilt or reinstalled Sage is the only thing that breaks them — re-run the two `-e` installs and check the vendor path with the command in `computations/vendor/README.md`.
 
 - **`tests/`** — tests for the `src/` package surface only.
   Spike tests live in each spike's own `tests/` tree.
@@ -479,7 +479,7 @@ Every entity has exactly one kind of home:
 Freestanding files, string registries, factory functions, module `__getattr__`, and dual module-level aliases of the same object are symptoms of placement by accident of authorship, not by what the entity is.
 
 Named lookup is by attribute (`Lattices.U`).
-Keys that are mathematics stay typed (`Lattices.TwoElementary[8, 8, 0]` for Nikulin $(r,a,\delta)$), never stringified tuples.
+Keys that are mathematics stay typed (`TwoElementary[8, 8, 1]` for Nikulin $(r,a,\delta)$), never stringified tuples.
 Put such tables on the namespace that owns the specimens.
 
 Prefer **one clean export** for a catalogue surface: import `Lattices`, use `Lattices.…`. Do not re-export every attribute at module level.
@@ -530,7 +530,46 @@ Rules distilled from preamble work on direct-sum coordinates, embeddings, and co
 
 **Eigenlattices and inclusions are computed on the lattice.** Invariant/coinvariant lattices and primitive inclusions (`invariant_lattice`, `coinvariant_lattice`, `coinvariant_inclusion`) are category methods on `IntegralLattices`; the coinvariant is $(L^G)^{\perp L}$. Catalogue must not ship helpers that take a named lattice plus an involution and assert kernel rank or Gram agreement — that certifies a guess, it does not construct. Named literature embeddings *use* the generic interface; they do not reimplement it.
 
-**Catalogue is specimens plus nested namespaces, not ceremony.** Call `categories.install()` before building catalogue lattices; no manual `refine_one_lattice`. No `_with_names`, `_involutions`, `_embeddings`, or similar factories around one-liners or class bodies. Nested `Involutions` / `Embeddings` belong in the `Lattices` class body (populate empty nested classes in that body when Python scoping requires it); no post-hoc `__qualname__` patching or `Lattices.X = …` assignment after the class is built. Once the principled block or coinvariant API exists, catalogue entries use it everywhere — flat lists or kernel-basis shortcuts left “because they still work” are drift.
+**Catalogue is specimens plus nested namespaces, not ceremony.** Importing ``preamble`` installs category hooks before catalogue lattices are built; no manual ``refine_one_lattice``. No `_with_names`, `_involutions`, `_embeddings`, or similar factories around one-liners or class bodies. Morphisms that need lattice locals live as sibling top-level catalogue classes (`Involutions`, `Embeddings`), not nested shells or `type(...)` dicts. Once the principled block or coinvariant API exists, catalogue entries use it everywhere — flat lists or kernel-basis shortcuts left “because they still work” are drift.
+
+**Concrete red flags (this chat).** Each of these was emitted and corrected once; treat recurrence as a hard stop.
+
+*Mathematical / preamble shape:*
+
+| red flag | what it looked like | replace with |
+| --- | --- | --- |
+| Wrong morphism domain for ergonomics | “`L.diagonal(): L → L⊕L`” | the isometry is $L(2)\hookrightarrow L\oplus L$; name the real domain |
+| Flat generator Hom/Aut when blocks exist | `Hom([e+f] + gens[2:])`, `Aut({v1: -v1, …})` over 22 gens | `{z1: w1[0]+w1[1], z2: w2}` / `{v: -v, u: up, up: u, e: -e, ep: -ep}` via `summands()` |
+| Manual refine in the catalogue | `refine_one_lattice(lattice)` next to every `IntegralLattice(...)` | post-init hooks own refinement (`preamble` installs categories on import) |
+| Trivial wrap | `_with_names(L, names)` → `_assign_names` | call `_assign_names` (or the category `with_names`) inline |
+| Factory around a class body | `_involutions(LK3)`, `_embeddings(...)` returning a patched type | top-level `Involutions` / `Embeddings` classes next to `Lattices` |
+| Post-build namespace surgery | `Cls.__qualname__ = "Lattices.…"`, `Lattices.X = Cls`, `del _temps` | the nested class *is* the definition; no patching after |
+| Assert-helper posing as construction | `_coinvariant_inclusion(LK3, I, TEn)` builds kernel basis and asserts `rank == TEn.rank()` | `LK3.coinvariant_inclusion(I)`; tests may check isometry to `TEn` |
+| Principled API unused in specimens | block Hom exists, catalogue still ships flat image lists | rewrite the specimen; leave no parallel spelling |
+| Named involution on every lattice | `L.named_involution("I_En")`, freestanding `involutions.py` | `Involutions.I_En` — literature involutions are catalogue specimens |
+| Non-idiomatic morphism constructor | `L.isometry(matrix)`, `_named_involution_matrix(...)` | `L.Aut()({e: image, …})` or `L.Hom(M)({…})`; matrix is derived via `.matrix()` |
+| Indirect Aut images | `("v1", -1)` tuples, then a second pass building image lists | `L.Aut()({v1: -v1, …})` on generators (or block dicts) |
+
+*Basic code shape (same session):*
+
+| red flag | what it looked like | replace with |
+| --- | --- | --- |
+| Invented monoid when `+` exists | `_oplus`, `.direct_sum().direct_sum()…` chains | `L + M`, `sum([...])`, `L ** n` |
+| String lookup for named objects | `involution("I_En")`, `two_elementary_lattices()` | `Involutions.I_En`, `TwoElementary[r,a,d]` |
+| Module `__getattr__` registry | `__getattr__` exposing `I_dP` / `I_En` from a hidden dict | nested class attributes on `Lattices` |
+| Split definition | empty `NAMED = {}` then `NAMED["U"] = …` after the class | inline in the class body: `U = IntegralLattice("H")` |
+| Mirror alias | `COMPUTED_ROOT_COUNTS = COMPUTED_ROOT_COUNTS` | one definition in `fixtures`; import or assign the object once |
+| Re-export noise | `from catalogue import U, E8, …` for every specimen | one export: `from … import Lattices` |
+| Namespace enumerator methods | `.namespace()`, `.two_elementary()`, wrapper getters | the class *is* the namespace; typed `__getitem__` on a dict attr if needed |
+| `staticmethod` alias of module helper | `root_lattice = staticmethod(_root_lattice)` | `@staticmethod def root_lattice(...):` on the class; specimens inline |
+| Ceremony re-wrap | `def enable_X(): install(); real_enable_X()` in ergonomics | call the real function at load in `init.sage` / ergonomics; star-import the module |
+| Catch-and-rethrow | `try: … except KeyError: raise KeyError(f"nicer…")` | let the native exception stand, or fix the lookup |
+| Import-time Gram checks | `assert L.gram_matrix() == …` beside construction | construction *is* the definition; object identity or tests own verification |
+| Post-Hom form-preservation assert | `_assert_form_preserving(name, morph)` after `L.Hom(M)(…)` | Hom construction rejects non-form-preserving maps; catalogue specimens need no second check |
+| Redundant image list | build `{e: img}` then `images = [img for e in gens]` for Hom | pass the dict (or ordered images only when there is no dict API) |
+| Workaround instead of owned interface | unwrap facades at every Hom/Aut call site | own the element/morphism interface in the category (façade + refine) |
+| Tests of artificial “conflicts” | assert a fake class method “wins” over category in a contrived scenario | test the intended contract: refined category methods dispatch on real objects |
+| Pointless method surface | rewrapping `gram_matrix` / frames / `bilinear_form` on a research class | delete; expose only nontrivial research content (named embeddings, root configs) |
 
 # Addendum: installing methods on Sage objects via category refinement
 
@@ -540,6 +579,44 @@ For preamble and owned APIs, use override-refine (`dzack_research.preamble.refin
 Sage objects (parents, elements, morphisms) carry methods through their **category's dynamic MRO**.
 A category defines `ParentMethods`, `ElementMethods`, and `SubcategoryMethods` inner classes;
 any parent whose category (or join of categories) includes that category gains those methods automatically.
+
+**Sage preamble scripts have no non-Sage mode.** A `.sage` preamble file may import Sage
+modules directly and fail loudly if Sage is unavailable. Do not wrap Sage imports in
+`try`/`except`, do not swallow `import sage.all` failures, and do not invent a CPython
+degraded path. If a preamble file cannot import Sage, the process is invalid and must
+stop.
+
+**Run individual `.sage` tests through Sage preparse, not pytest directly.** Pytest does
+not collect `tests/foo.sage` as a test file. To run one Sage test file or a `-k`
+selection, copy it into a temporary tree, preparse it with Sage, strip the `.sage.py`
+suffix to a normal `.py` test module, then run pytest under Sage's Python:
+
+```bash
+direnv exec /home/dzack/research bash -lc '
+set -euo pipefail
+sage_preparse_dir=$(mktemp -d "${TMPDIR:-/tmp}/preamble-target.XXXXXX")
+trap '\''gio trash "$sage_preparse_dir" 2>/dev/null || true'\'' EXIT
+mkdir -p "$sage_preparse_dir/tests"
+cp tests/test_preamble.sage "$sage_preparse_dir/tests/test_preamble.sage"
+(
+  cd "$sage_preparse_dir"
+  "$SAGE_BIN" --preparse tests/test_preamble.sage >/dev/null
+)
+mv "$sage_preparse_dir/tests/test_preamble.sage.py" "$sage_preparse_dir/tests/test_preamble.py"
+"$SAGE_BIN" -python -m pytest "$sage_preparse_dir/tests/test_preamble.py" -q -k "two_elementary"
+'
+```
+
+The root `just test-push` path does the same preparse step for the full suite. Use the
+manual shape only for targeted iteration.
+
+**Constructor shadowing must not depend on the shadowed name.** When Sage preparser
+idioms require a constructor wrapper, import the real Sage constructor from its owning
+module under a distinct name such as `SageIntegralLattice`. The wrapper calls that
+precise constructor, and installation then assigns the public `IntegralLattice` binding
+to the wrapper once. Never build the wrapper from whatever object currently happens to
+be named `IntegralLattice` in `sage.all`, module globals, or the session namespace;
+reloads must not wrap the wrapper.
 
 **The correct way to install new methods on existing Sage objects** — in exploratory notebooks,
 preamble files, or a spike's initialization — is:
@@ -665,3 +742,5 @@ objects that already exist at import time or are created by Sage's existing cons
 It is not a replacement for defining a proper category hierarchy from scratch;
 it is the bridge between Sage's compiled algebra and this repo's semantic needs during
 exploratory and spike work.
+
+> Optimized tool-use workflow for agents: see [SDL.md](./SDL.md).

@@ -74,10 +74,28 @@ class FramedModules(CategoryWithAxiom_over_base_ring):
 
     _base_category_class_and_axiom = (Modules, "Framed")
 
+    class Subobjects(CategoryWithAxiom_over_base_ring):
+        class ParentMethods:
+            def embedded_gens(self: Any) -> Any:
+                return finite_ordered_set(
+                    tuple(
+                        self.structure_morphism()(generator)
+                        for generator in self.gens()
+                    )
+                )
+
     class ParentMethods:
-        @abstract_method
         def framing_morphism(self) -> "FramingMorphism":
+
             r"""Return the framing morphism \(F_R(S)\to M\)."""
+            morphism = self._framing_morphism
+            assert isinstance(morphism, FramingMorphism), (
+                "a framed module stores its declared framing morphism"
+            )
+            assert morphism.codomain() is self, (
+                "the stored framing morphism does not land in this module"
+            )
+            return morphism
 
         @cached_method
         def generator_morphism(self):

@@ -785,6 +785,7 @@ class RootGeneratedLattice(Lattice):
     @abstract_method
     def irreducible_root_components(self) -> tuple[RootGeneratedLattice, ...]: ...
 
+
 # ---------------------------------------------------------------------------
 # Morphisms
 # ---------------------------------------------------------------------------

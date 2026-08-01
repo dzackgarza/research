@@ -64,6 +64,7 @@ else:
 
     load(str(_PREAMBLE / "refine.sage"))
     load(str(_PREAMBLE / "categories/forms/gram_matrices.sage"))
+    load(str(_PREAMBLE / "categories/abstract_categories/slice_categories.sage"))
     load(str(_PREAMBLE / "categories/sets/sets.sage"))
     load(str(_PREAMBLE / "categories/modules/pure/finitely_generated/finitely_generated_modules.sage"))
     load(str(_PREAMBLE / "categories/modules/pure/free_modules.sage"))
@@ -82,7 +83,6 @@ else:
     load(str(_PREAMBLE / "categories/group/groups.sage"))
     load(str(_PREAMBLE / "categories/group/finitely_presented_groups.sage"))
     load(str(_PREAMBLE / "categories/modules/framed/formed/integrallattice/integral_lattices.sage"))
-    load(str(_PREAMBLE / "categories/modules/framed/formed/integrallattice/subobjects.sage"))
     load(str(_PREAMBLE / "categories/modules/group_modules/group_lattices.sage"))
     load(str(_PREAMBLE / "categories/modules/framed/formed/integrallattice/lattice_homomorphisms.sage"))
     load(str(_PREAMBLE / "categories/modules/framed/formed/integrallattice/lattice_isometries.sage"))
@@ -155,12 +155,26 @@ else:
         for _name, _value in globals().items()
         if _name not in _exported_before and not _name.startswith("__")
     }
+    class _OrderedSetsWrapper:
+        def __call__(self) -> Any:
+            return Sets().PartiallyOrdered()
+        def TotallyOrdered(self) -> Any:
+            return Sets().PartiallyOrdered()
+
+    _OrderedSets = _OrderedSetsWrapper()
+
+
     _preamble_namespace.update(
         {
             "ConditionSet": ConditionSet,
             "ImageSet": ImageSet,
             "Set": Set,
             "Sets": Sets,
+            "OrderedSets": _OrderedSets,
+            "IntegralLattice": IntegralLattice,
+            "install_integral_lattices": install_integral_lattices,
         }
     )
+
+
     _dzack_research._preamble_namespace = _preamble_namespace

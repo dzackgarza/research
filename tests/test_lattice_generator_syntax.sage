@@ -58,9 +58,8 @@ def test_set_literal_preparser_preserves_sage_generator_declarations():
 
 
 def _lattice_constructor():
-    from sage.all import IntegralLattice
-
     return IntegralLattice
+
 
 
 def test_explicit_generator_form_preparses_to_names_keyword():

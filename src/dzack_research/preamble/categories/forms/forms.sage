@@ -132,8 +132,11 @@ class BilinearFormMorphism(Morphism):
         Morphism.__init__(self, parent)
         gram = gram if isinstance(gram, Matrix) else matrix(gram)
         module = parent.module()
-        size = module.generating_set().cardinality()
-        assert size in ZZ, "a Gram matrix requires a finite framing set"
+        generating_set = module.generating_set()
+        assert generating_set in Sets().Finite(), (
+            "a Gram matrix requires a finite framing set"
+        )
+        size = generating_set.cardinality().finite_value()
         assert gram.nrows() == size and gram.ncols() == size, (
             f"the Gram matrix is {gram.nrows()}x{gram.ncols()} but the "
             f"framing set has cardinality {size}"
@@ -228,8 +231,11 @@ class QuadraticFormMorphism(Morphism):
     def __init__(self, parent: QuadraticFormHomset, gram: Any) -> None:
         Morphism.__init__(self, parent)
         gram = gram if isinstance(gram, Matrix) else matrix(gram)
-        size = parent.domain().generating_set().cardinality()
-        assert size in ZZ, "a Gram matrix requires a finite framing set"
+        generating_set = parent.domain().generating_set()
+        assert generating_set in Sets().Finite(), (
+            "a Gram matrix requires a finite framing set"
+        )
+        size = generating_set.cardinality().finite_value()
         assert gram.is_symmetric(), (
             "the diagonal lift of a quadratic form is symmetric"
         )
@@ -301,6 +307,9 @@ class QuadraticFormMorphism(Morphism):
 
     def on_module(self, module: Any) -> "QuadraticFormMorphism":
         return QuadraticForms(module, self.codomain())(self._lift_matrix)
+
+    def reduced(self, value_module: Any) -> "QuadraticFormMorphism":
+        return QuadraticForms(self.module(), value_module)(self._lift_matrix)
 
     def pullback(self, morphism: Any) -> "QuadraticFormMorphism":
         matrix_of_map = morphism.matrix()

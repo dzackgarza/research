@@ -603,10 +603,13 @@ class SyntheticBilinearDiscriminantForm(BilinearDiscriminantForm, SyntheticDiscr
     def value_module(self) -> Any:
         return value_module(ZZ, ZZ.one())
 
-    def gram_matrix_bilinear(self) -> Any:
+    def gram_matrix(self) -> Any:
         form = self._gram_matrix.apply_map(lambda entry: rational_mod(entry, 1))
         form.set_immutable()
         return form
+
+    def gram_matrix_bilinear(self) -> Any:
+        return self.gram_matrix()
 
     def b(self, left: Any, right: Any) -> Any:
         left = self(left) if left.parent() is not self else left
@@ -876,14 +879,26 @@ class SyntheticQuadraticDiscriminantForm(QuadraticDiscriminantForm, SyntheticBil
     def value_module_qf(self) -> Any:
         return value_module(ZZ, self._quadratic_modulus() * ZZ.one())
 
-    def gram_matrix_quadratic(self) -> Any:
+    def gram_matrix(self) -> Any:
         return self._gram_matrix
+
+    def gram_matrix_quadratic(self) -> Any:
+        return self.gram_matrix()
+
+    def associated_bilinear_form(self) -> Any:
+        return SyntheticBilinearDiscriminantForm(
+            self.gram_matrix().apply_map(lambda entry: rational_mod(entry, 1)),
+            invariants=self.invariants(),
+        )
+
+    def gram_matrix_bilinear(self) -> Any:
+        return self.associated_bilinear_form().gram_matrix()
 
     def q(self, element: Any) -> Any:
         element = self(element) if element.parent() is not self else element
         coordinates = vector(QQ, element.coefficient_vector())
         return rational_mod(
-            coordinates * self.gram_matrix_quadratic() * coordinates,
+            coordinates * self.gram_matrix() * coordinates,
             self._quadratic_modulus(),
         )
 
@@ -1120,22 +1135,34 @@ class SyntheticSourcedDiscriminantForm(SourcedDiscriminantForm, SyntheticQuadrat
         return form
 
     @cached_method
-    def gram_matrix_bilinear(self) -> Any:
+    def _associated_bilinear_form_matrix(self) -> Any:
         raw_form = self._raw_form_matrix()
         form = raw_form.apply_map(lambda entry: rational_mod(entry, 1))
         form.set_immutable()
         return form
 
     @cached_method
-    def gram_matrix_quadratic(self) -> Any:
+    def gram_matrix(self) -> Any:
         raw_form = self._raw_form_matrix()
-        bilinear_form = self.gram_matrix_bilinear()
+        bilinear_form = self._associated_bilinear_form_matrix()
         form = bilinear_form + matrix.diagonal(
             QQ,
             [rational_mod(raw_form[i, i], self._quadratic_modulus()) - bilinear_form[i, i] for i in range(raw_form.nrows())],
         )
         form.set_immutable()
         return form
+
+    def gram_matrix_quadratic(self) -> Any:
+        return self.gram_matrix()
+
+    def associated_bilinear_form(self) -> Any:
+        return SyntheticBilinearDiscriminantForm(
+            self._associated_bilinear_form_matrix(),
+            invariants=self.invariants(),
+        )
+
+    def gram_matrix_bilinear(self) -> Any:
+        return self.associated_bilinear_form().gram_matrix()
 
     def _old_dual_coordinates(self, element: Any) -> Any:
         full_coordinates = vector(ZZ, [ZZ.zero()] * self.rank())

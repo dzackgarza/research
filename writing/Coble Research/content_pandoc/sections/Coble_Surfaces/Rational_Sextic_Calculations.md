@@ -53,7 +53,7 @@ Thus if $S$ is of K3 type, then the universal double cover $f: X\to S$ is a sing
 Moreover, by the proof of [@AD18 Lem. 2.2], a Hurwitz-type formula yields
 
 $$
-0 = 2K_X = 2\qty{ f^*(K_S) + \sum_{k=1}^{10} E_k } = f^*(2K_S + C)
+0 = 2K_X = 2\qty{ f^*(K_S) + R } = f^*(2K_S + C)
 $$
 
 yielding $C\sim -2K_S$.

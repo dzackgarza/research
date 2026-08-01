@@ -26,11 +26,47 @@ class FormModules(Category_over_base_ring):
     def _repr_object_names(cls) -> str:
         return "form modules"
 
-    def super_categories(self) -> list:
-        return [Modules(self.base_ring()).Framed()]
+    class Subobjects(Category_over_base_ring):
+        class ParentMethods:
+            def isotropic_reduction(self: Any) -> Any:
+                assert self.gram_matrix().is_zero(), (
+                    "isotropic reduction requires the form to vanish on the subobject"
+                )
+                codomain = self.structure_morphism().codomain()
+                perpendicular = self.structure_morphism().orthogonal_complement()
+                inclusion = perpendicular.structure_morphism()
+                relations = matrix(
+                    ZZ,
+                    [
+                        _coordinate_vector(
+                            inclusion.lift(image)
+                        )
+                        for image in self.embedded_gens()
+                    ],
+                )
+                lifts = _free_quotient_lifts(perpendicular.rank(), relations)
+                generators = tuple(
+                    perpendicular.linear_combination(lift)
+                    for lift in lifts
+                )
+                gram = matrix(
+                    ZZ,
+                    [
+                        [
+                            left.b(right)
+                            for right in generators
+                        ]
+                        for left in generators
+                    ],
+                )
+                return codomain._sub_form_module(
+                    gram,
+                    finite_ordered_set(generators),
+                )
 
     class ParentMethods:
         def value_module(self: Any) -> Any:
+
             return self.form().value_module()
 
         def gram_matrix(self: Any) -> Matrix:
@@ -254,7 +290,7 @@ class FinitelyGeneratedFormModules(Category_over_base_ring):
 
     class ParentMethods:
         def ngens(self: Any) -> int:
-            return int(self.generating_set().cardinality())
+            return int(self.generating_set().cardinality().finite_value())
 
         def linear_combination(self: Any, coefficients: Any) -> Any:
             match coefficients:
@@ -330,10 +366,14 @@ class FormModuleElement(Element):
 
     def __init__(self, parent: Any, element: Any) -> None:
         Element.__init__(self, parent)
+        while hasattr(element, "forget_action") and element.parent() is not parent.forget_form():
+            element = element.forget_action()
         assert element.parent() is parent.forget_form(), (
             f"{element} is not an element of {parent.forget_form()}"
         )
         self._underlying = element
+
+
 
     def forget_form(self) -> Any:
         return self._underlying
@@ -625,7 +665,10 @@ class FormMorphism(Morphism):
     def __init__(self, parent: FormHomset, module_morphism: ModuleMorphism) -> None:
         Morphism.__init__(self, parent)
         pulled_back = parent.codomain().form().pullback(module_morphism)
-        assert parent.domain().form() == pulled_back, (
+        transported_domain_form = parent.domain().form().reduced(
+            parent.codomain().value_module()
+        )
+        assert transported_domain_form == pulled_back, (
             "the module morphism does not preserve the stated form"
         )
         self._module_morphism = module_morphism
@@ -662,6 +705,18 @@ class FormMorphism(Morphism):
 
     def orthogonal_complement(self) -> Any:
         return self._module_morphism.orthogonal_complement()
+
+    def is_involution(self) -> bool:
+        assert self.domain() == self.codomain(), "only an endomorphism can be an involution"
+        return self.matrix() ** 2 == matrix.identity(self.domain().base_ring(), self.domain().rank())
+
+    def invariant_lattice(self) -> Any:
+        assert self.domain() == self.codomain(), "only an endomorphism has an invariant lattice"
+        return self.domain().invariant_lattice(self)
+
+    def coinvariant_lattice(self) -> Any:
+        assert self.domain() == self.codomain(), "only an endomorphism has a coinvariant lattice"
+        return self.domain().coinvariant_lattice(self)
 
     def then(self, other: "FormMorphism") -> "FormMorphism":
         assert other.domain() is self.codomain(), (

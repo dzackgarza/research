@@ -83,11 +83,12 @@ docs-preview: docs-bib
     @sleep 1
     uvx --from quarto-cli quarto preview docs --no-browser --port 7654
 
-# Link sage-init.sage as Sage's startup file (${DOT_SAGE:-~/.sage}/init.sage), giving every Sage process — terminal REPL and every Jupyter kernel — implicit LaTeX rendering of cell results. Idempotent, and refuses to replace anything it did not create.
+# Link preamble/init.sage as Sage's IPython startup file (${DOT_SAGE:-~/.sage}/init.sage).
+# Notebooks and the interactive REPL load it; ``sage -c`` does not. Idempotent, and refuses to replace anything it did not create.
 sage-init-install:
     #!/usr/bin/env bash
     set -euo pipefail
-    source="{{justfile_directory()}}/sage-init.sage"
+    source="{{justfile_directory()}}/src/dzack_research/preamble/init.sage"
     target="${DOT_SAGE:-$HOME/.sage}/init.sage"
     [ -f "${source}" ] || { echo "sage-init-install: missing ${source}" >&2; exit 1; }
     mkdir -p "$(dirname "${target}")"
@@ -134,6 +135,51 @@ sage-init-check:
         kc.stop_channels()
         km.shutdown_kernel()
     PY
+
+# Link and enable the jupyter-sagemath user systemd service (~/.config/systemd/user/jupyter-sagemath.service).
+# Idempotent: symlinks unit and helper files from systemd/ into ~/.config/systemd/user/, reloads systemd daemon, and enables the service.
+jupyter-service-install:
+    #!/usr/bin/env bash
+    set -euo pipefail
+    target_dir="${HOME}/.config/systemd/user"
+    mkdir -p "${target_dir}"
+    for file in jupyter-sagemath.service check-port-8888.py; do
+        source="{{justfile_directory()}}/systemd/${file}"
+        target="${target_dir}/${file}"
+        [ -f "${source}" ] || { echo "jupyter-service-install: missing ${source}" >&2; exit 1; }
+        if [ -L "${target}" ]; then
+            current="$(readlink -f "${target}")"
+            if [ "${current}" = "$(readlink -f "${source}")" ]; then
+                echo "jupyter-service-install: ${file} already linked -> ${source}"
+                continue
+            fi
+            echo "jupyter-service-install: updating existing symlink ${target} -> ${source}"
+            rm -f "${target}"
+        elif [ -e "${target}" ]; then
+            echo "jupyter-service-install: replacing file ${target} with symlink to ${source}"
+            rm -f "${target}"
+        fi
+        ln -s "${source}" "${target}"
+        echo "jupyter-service-install: linked ${target} -> ${source}"
+    done
+    systemctl --user daemon-reload
+    systemctl --user enable jupyter-sagemath.service
+    echo "jupyter-service-install: service installed and daemon reloaded"
+
+# Prove the jupyter-sagemath user systemd service is active and running in computations/notebooks
+jupyter-service-check:
+    #!/usr/bin/env bash
+    set -euo pipefail
+    systemctl --user is-active --quiet jupyter-sagemath.service || { echo "jupyter-service-check: jupyter-sagemath.service is not active" >&2; exit 1; }
+    pid="$(systemctl --user show --property=MainPID --value jupyter-sagemath.service)"
+    [ -n "${pid}" ] && [ "${pid}" -ne 0 ] || { echo "jupyter-service-check: missing MainPID" >&2; exit 1; }
+    cwd="$(pwdx "${pid}" | awk '{print $2}')"
+    expected="$(readlink -f "{{justfile_directory()}}/computations/notebooks")"
+    if [ "${cwd}" != "${expected}" ]; then
+        echo "jupyter-service-check: unexpected working directory '${cwd}' (expected '${expected}')" >&2
+        exit 1
+    fi
+    echo "jupyter-service-check: ok — jupyter-sagemath.service running (PID ${pid}) in ${cwd}"
 
 [private]
 _lock:

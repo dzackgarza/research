@@ -20,6 +20,9 @@ build-backend = "setuptools.build_meta"
 [tool.setuptools.packages.find]
 where = ["src"]
 
+[tool.setuptools.package-data]
+dzack_research = ["preamble/**/*.sage"]
+
 [tool.uv.sources]
 sage-lattice-category-spike = { workspace = true }
 sage-lattice-feature-spike = { workspace = true }

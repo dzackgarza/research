@@ -16,12 +16,14 @@ Hierarchy:
           └── .ClosedEmbedding()
 """
 
+from sage.categories.category import Category
 from sage.categories.category_types import Category_over_base_ring
 from sage.categories.category_with_axiom import (
     all_axioms,
     axiom,
 )
 from sage.matrix.constructor import matrix
+from sage.misc.abstract_method import abstract_method
 from sage.misc.cachefunc import cached_method
 from sage.schemes.toric.all import toric_varieties
 from sage.rings.integer_ring import ZZ
@@ -41,6 +43,8 @@ for _axiom_name in (
     "Smooth",
     "OpenImmersion",
     "ClosedEmbedding",
+    "SliceOver",
+    "CosliceUnder",
 ):
     if _axiom_name not in all_axioms:
         all_axioms.add(_axiom_name)
@@ -60,9 +64,6 @@ class Scheme(LocallyRingedSpace):
         LocallyRingedSpace.__init__(self, base_ring=base_ring)
         refine(self, Schemes(base_ring))
 
-
-class SchemeMorphism(Morphism):
-    r"""Morphism of schemes over S."""
 
 
 class Schemes(Category_over_base_ring):
@@ -90,12 +91,30 @@ class Schemes(Category_over_base_ring):
         OpenImmersion = axiom("OpenImmersion")
         ClosedEmbedding = axiom("ClosedEmbedding")
 
+        def SliceOver(self: Category, X: Scheme) -> Category:
+            r"""Return axiomatic subcategory for schemes over X."""
+            assert X in self, f"{X} must be an object in {self}"
+            return self._with_axiom(f"SliceOver_{id(X)}")
+
+        def CosliceUnder(self: Category, X: Scheme) -> Category:
+            r"""Return axiomatic subcategory for schemes under X."""
+            assert X in self, f"{X} must be an object in {self}"
+            return self._with_axiom(f"CosliceUnder_{id(X)}")
+
     class ParentMethods:
         r"""Scheme parent methods."""
 
         def base_scheme(self):
             r"""Return the base scheme or ring S."""
             return self.base_ring()
+
+        @abstract_method
+        def slice_morphism(self) -> SchemeMorphism:
+            r"""Return the structure morphism i: Y -> X to the slice target X."""
+
+        @abstract_method
+        def coslice_morphism(self) -> SchemeMorphism:
+            r"""Return the structure morphism j: X -> Y from the coslice source X."""
 
         def is_affine(self) -> bool:
             r"""Return whether the scheme is affine."""

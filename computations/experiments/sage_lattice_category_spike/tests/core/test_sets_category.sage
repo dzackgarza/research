@@ -47,6 +47,8 @@ _OWNED_REGISTRATIONS = {
     "WithSourceLattice",
     "Countable",
     "Uncountable",
+    "PartiallyOrdered",
+    "TotallyOrdered",
 }
 
 

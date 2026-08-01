@@ -97,7 +97,7 @@ class GroupLattices(Category):
 
         @cached_method
         def coinvariant_lattice(self: Any) -> Any:
-            return self.invariant_lattice().embedding().orthogonal_complement()
+            return self.invariant_lattice().structure_morphism().orthogonal_complement()
 
         formed_coinvariants = coinvariant_lattice
 
@@ -218,7 +218,7 @@ def _formed_group_subobject(
 ) -> Any:
     r"""Equip a \(G\)-submodule with the pulled-back form and its inclusion."""
     representation = representation_subobject.underlying_object()
-    module_embedding = representation_subobject.embedding()
+    module_embedding = representation_subobject.structure_morphism()
     restricted = FormModule(
         group_lattice_.form().pullback(module_embedding)
     )
@@ -233,6 +233,8 @@ def _formed_group_subobject(
             for label in representation.generating_set()
         }
     )
+
+
     return Subobject(embedding)
 
 
