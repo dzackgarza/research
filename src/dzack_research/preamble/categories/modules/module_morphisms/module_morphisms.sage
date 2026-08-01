@@ -298,7 +298,7 @@ class ModuleMorphism(Morphism):
             "this kernel construction requires a free domain"
         )
         basis = self.matrix().left_kernel_matrix().rows()
-        return self.domain().subobject_on(
+        return self.domain().span_of(
             [self.domain().linear_combination(row) for row in basis]
         )
 
@@ -306,7 +306,7 @@ class ModuleMorphism(Morphism):
         return TorsionModule(self)
 
     def image(self) -> Any:
-        return self.codomain().subobject_on(list(self.images()))
+        return self.codomain().span_of(list(self.images()))
 
     def is_injective(self) -> bool:
         r"""Return whether this morphism is a monomorphism."""
@@ -351,7 +351,7 @@ class ModuleMorphism(Morphism):
             "orthogonal complement is defined here in a free codomain"
         )
         pairing = matrix(codomain.gram_matrix()) * self.matrix().transpose()
-        return codomain.subobject_on(
+        return codomain.span_of(
             [
                 codomain.linear_combination(row)
                 for row in pairing.left_kernel().basis()

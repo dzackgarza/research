@@ -108,7 +108,7 @@ class IntegralLattices(Category):
 
         def div(self: Any, x: Any) -> Any:
             r"""Return the positive generator of $\{\langle x, y\rangle : y \in L\}$."""
-            pairings = [self.b(x, v) for v in self.basis()]
+            pairings = [self.b(x, v) for v in self.gens()]
             return abs(gcd(pairings))
 
         def gram_of(self: Any, vectors: Any) -> Any:
@@ -174,7 +174,7 @@ class IntegralLattices(Category):
             The isotropic reduction of that subobject, under the name this
             category has always called it by.
             """
-            return self.subobject_on(vectors).isotropic_reduction()
+            return self.span_of(vectors).isotropic_reduction()
 
         # ---- overlattices ----
 

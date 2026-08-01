@@ -26,7 +26,10 @@ class LatticeHomomorphisms(Category):
                     )
                     return images
                 case dict():
-                    match any(source in Subobjects() for source in images):
+                    match any(
+                        isinstance(c, SubobjectCategory)
+                        for c in source.category().all_super_categories()
+                    ) for source in images:
                         case True:
                             expanded = _expand_direct_sum_hom_dict(
                                 self.domain(),
