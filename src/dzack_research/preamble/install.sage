@@ -11,7 +11,7 @@ its own copy.
 Loading twice re-exports the *same* objects rather than re-running the scripts.
 Categories are compared by identity, and the post-init hooks patch the Sage
 classes once, process-wide: a second set of category classes would leave
-objects refined into one ``DirectSumObjects`` and tested against another.
+objects refined into one set and tested against another.
 
 Callers that also want the named specimens continue with ``utilities.py``,
 ``catalogue.sage``, ``sterk.sage``, and ``Lattices.install(globals())``.
@@ -64,6 +64,8 @@ else:
 
     load(str(_PREAMBLE / "refine.sage"))
     load(str(_PREAMBLE / "categories/forms/gram_matrices.sage"))
+    load(str(_PREAMBLE / "categories/abstract_categories/slice_categories.sage"))
+    load(str(_PREAMBLE / "categories/abstract_categories/products.sage"))
     load(str(_PREAMBLE / "categories/sets/sets.sage"))
     load(str(_PREAMBLE / "categories/modules/pure/finitely_generated/finitely_generated_modules.sage"))
     load(str(_PREAMBLE / "categories/modules/pure/free_modules.sage"))
@@ -71,6 +73,7 @@ else:
     load(str(_PREAMBLE / "categories/modules/framed/finitely_generated/finitely_presented_modules.sage"))
     load(str(_PREAMBLE / "categories/modules/framed/framed_free_modules.sage"))
     load(str(_PREAMBLE / "categories/modules/framed/finitely_generated/finitely_generated_free_modules.sage"))
+    load(str(_PREAMBLE / "categories/modules/functors/free_forgetful_adjunction.sage"))
 
     load(str(_PREAMBLE / "categories/modules/direct_sum_objects.sage"))
     load(str(_PREAMBLE / "categories/modules/module_morphisms/module_morphisms.sage"))
@@ -82,7 +85,6 @@ else:
     load(str(_PREAMBLE / "categories/group/groups.sage"))
     load(str(_PREAMBLE / "categories/group/finitely_presented_groups.sage"))
     load(str(_PREAMBLE / "categories/modules/framed/formed/integrallattice/integral_lattices.sage"))
-    load(str(_PREAMBLE / "categories/modules/framed/formed/integrallattice/subobjects.sage"))
     load(str(_PREAMBLE / "categories/modules/group_modules/group_lattices.sage"))
     load(str(_PREAMBLE / "categories/modules/framed/formed/integrallattice/lattice_homomorphisms.sage"))
     load(str(_PREAMBLE / "categories/modules/framed/formed/integrallattice/lattice_isometries.sage"))
@@ -106,7 +108,6 @@ else:
     load(str(_PREAMBLE / "categories/schemes/ambient_spaces.sage"))
     load(str(_PREAMBLE / "categories/schemes/subschemes.sage"))
     load(str(_PREAMBLE / "categories/schemes/varieties.sage"))
-    load(str(_PREAMBLE / "catalogue.sage"))
     install_finitely_presented_groups()
     install_algebras()
     install_ringed_spaces()

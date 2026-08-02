@@ -91,9 +91,9 @@ class FinitelyPresentedModule(Parent):
         codomain = presentation.codomain()
         base_ring = codomain.base_ring()
         relations = matrix(base_ring, presentation.matrix())
-        assert relations.ncols() == codomain.generating_set().cardinality(), (
+        assert relations.ncols() == codomain.num_module_generators(), (
             "the presentation matrix does not have the codomain's number of "
-            "distinguished generators as its number of columns"
+            "module generators as its number of columns"
         )
         Parent.__init__(
             self,
@@ -117,7 +117,7 @@ class FinitelyPresentedModule(Parent):
         if base_ring is ZZ and self.is_torsion():
             refine(self, FinitelyPresentedTorsionModules(base_ring))
         source = _underlying_module(codomain)
-        source_generator_morphism = source.generator_morphism()
+        source_generator_morphism = source.underlying_set_map()
         quotient_generator_morphism = SetMorphism(
             Hom(
                 source_generator_morphism.domain(),
@@ -142,32 +142,52 @@ class FinitelyPresentedModule(Parent):
     def presentation(self) -> Any:
         return self._presentation
 
+    def relations(self) -> Any:
+        r"""Return the finite set of defining relations as elements of the free framing module."""
+        return finite_ordered_set(self._presentation.images())
+
     def relation_matrix(self) -> Matrix:
         return self._relations
 
-    def ngens(self) -> int:
-        return self._relations.ncols()
+    def smith_form(self) -> Any:
+        r"""Return the canonical isomorphism to the invariant-factor presentation as a slice object."""
+        return self.presentation().smith_form()
+
+    def module_generators(self) -> tuple:
+        r"""Return the module generators $e_i \in U(M)$."""
+        return tuple(self.generating_set())
+
+    def module_generating_set(self) -> Any:
+        r"""Return the set of module generators $S = U(M)$."""
+        return self.generating_set()
+
+    def num_module_generators(self) -> Any:
+        r"""Return the number of module generators $|U(M)|$."""
+        return self.module_generating_set().cardinality()
+
+    def ngens(self) -> Any:
+        return self.num_module_generators()
 
     def rank(self) -> Any:
-        return ZZ(self.ngens() - self._relations.rank())
+        return ZZ(self.num_module_generators() - self._presentation.matrix().rank())
 
     def is_torsion(self) -> bool:
         return self.base_ring() is ZZ and self.rank() == 0
 
     def is_torsion_free(self) -> bool:
         if self.base_ring() is not ZZ:
-            return True
-        smith = self._relations.smith_form()[0]
-        return all(abs(entry) == 1 for entry in smith.diagonal() if entry != 0)
+            raise NotImplementedError("torsion-free decision for presented modules over general rings R != ZZ is not implemented")
+        return len(self.invariants()) == 0
 
     def is_zero(self) -> bool:
-        return all(generator == self.zero() for generator in self.gens())
+        return all(e_i == self.zero() for e_i in self.module_generators())
 
     def invariants(self) -> tuple:
         assert self.base_ring() is ZZ, "invariants are defined here over ZZ"
-        smith = self._relations.smith_form()[0]
+        smith_iso = self.presentation().smith_form()
+        target = smith_iso.codomain()
         return tuple(
-            abs(entry) for entry in smith.diagonal() if abs(entry) > 1
+            abs(entry) for entry in target._relations.diagonal() if abs(entry) > 1
         )
 
     def cardinality(self) -> Any:

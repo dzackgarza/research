@@ -115,7 +115,6 @@ def _concrete_base(obj: Any) -> type:
 _OWNED_CATEGORY_NAMES = frozenset(
     {
         "IntegralLattices",
-        "DirectSumObjects",
         "HyperbolicLattices",
         "LatticeHomomorphisms",
         "LatticeIsometries",
@@ -135,7 +134,6 @@ _OWNED_CATEGORY_NAMES = frozenset(
         "BilinearFormModules",
         "SymmetricBilinearFormModules",
         "QuadraticFormModules",
-        "Subobjects",
         "FreeFormModules",
         "FinitelyGeneratedFormModules",
         "FinitelyGeneratedFreeFormModules",

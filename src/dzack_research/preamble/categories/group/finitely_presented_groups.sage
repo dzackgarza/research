@@ -113,13 +113,11 @@ def _fp_format_word_latex(group: Any, word: Any) -> str:
         return f"[{gnames[syl[0][0]]}, {gnames[syl[1][0]]}]"
     def syllable(idx: int, exponent: int) -> str:
         generator = gnames[idx]
-        match exponent:
-            case 1:
-                return generator
-            case -1:
-                return f"{generator}^{{-1}}"
-            case value if value not in (1, -1):
-                return f"{generator}^{{{value}}}"
+        if exponent == 1:
+            return generator
+        if exponent == -1:
+            return f"{generator}^{{-1}}"
+        return f"{generator}^{{{exponent}}}"
 
     return "".join(syllable(idx, exponent) for idx, exponent in syl)
 

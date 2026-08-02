@@ -78,13 +78,24 @@ def finite_ordered_set(source: Any) -> TotallyOrderedFiniteSet:
     ``TotallyOrderedFiniteSet``; category placement is not standing in for the
     relation.
     """
-    source = _as_set(source)
-    assert source in Sets().Finite(), f"{source} is not a finite set"
-    if source in Sets().TotallyOrdered():
-        return source
+    match source:
+        case Parent():
+            set_source = source
+            assert set_source in Sets().Finite(), f"{set_source} is not a finite set"
+            enumeration = tuple(source)
+        case Iterable():
+            enumeration = tuple(source)
+            set_source = _as_set(enumeration)
+        case _:
+            raise TypeError(
+                f"an ordered finite set is constructed from a parent or iterable, got {source!r}"
+            )
+    assert set_source in Sets().Finite(), f"{set_source} is not a finite set"
+    if set_source in Sets().TotallyOrdered():
+        return set_source
     return refine(
-        TotallyOrderedFiniteSet(tuple(source)),
-        Sets().TotallyOrdered(),
+        TotallyOrderedFiniteSet(enumeration),
+        Sets().Finite().TotallyOrdered(),
     )
 
 
@@ -97,7 +108,7 @@ class _Delta:
                 assert n >= -1, f"a simplex ordinal has dimension at least -1, got {n}"
                 return refine(
                     TotallyOrderedFiniteSet(range(int(n) + 1)),
-                    Sets().TotallyOrdered(),
+                    Sets().Finite().TotallyOrdered(),
                 )
             case _:
                 raise TypeError(f"Δ expects an integer, got {n!r}")

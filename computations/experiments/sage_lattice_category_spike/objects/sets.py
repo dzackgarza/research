@@ -26,6 +26,7 @@ from typing import TYPE_CHECKING, cast
 
 from sage.categories.category import Category
 from sage.categories.category_with_axiom import CategoryWithAxiom, all_axioms
+from sage.categories.morphism import SetMorphism
 from sage.categories.sets_cat import Sets as SageSets
 
 from .functors import CatObject
@@ -41,13 +42,13 @@ else:
     from sage.misc.abstract_method import abstract_method
 
 _SET_AXIOMS = ("Countable", "Uncountable")
+_TOTALLY_ORDERED_AXIOM = "TotallyOrdered"
 
 
 def register_set_axioms() -> None:
-    r"""Register exactly ``Countable`` and ``Uncountable`` in Sage's global
-    axiom registry. Idempotent: after the first registration, repeated calls
-    leave the registry unchanged."""
-    for axiom_name in _SET_AXIOMS:
+    r"""Register ``Countable``, ``Uncountable``, and ``TotallyOrdered`` in Sage's
+    global axiom registry. Idempotent."""
+    for axiom_name in _SET_AXIOMS + (_TOTALLY_ORDERED_AXIOM,):
         if axiom_name not in all_axioms:
             all_axioms.add(axiom_name)
     assert all(axiom_name in all_axioms for axiom_name in _SET_AXIOMS)
@@ -68,7 +69,9 @@ class CountabilitySubcategoryMethods:
         r"""Objects whose underlying set has a chosen computable,
         exhaustive, duplicate-free enumeration."""
         category = cast(Category, self)
-        assert "Uncountable" not in category.axioms(), "Countable and Uncountable are disjoint"
+        assert "Uncountable" not in category.axioms(), (
+            "Countable and Uncountable are disjoint"
+        )
         return category._with_axiom("Countable")
 
     def Uncountable(self) -> Category:
@@ -77,8 +80,15 @@ class CountabilitySubcategoryMethods:
         then ``Finite``, is refused by Sage's native finite/infinite
         incompatibility because ``Uncountable`` implies ``Infinite``.)"""
         category = cast(Category, self)
-        assert "Countable" not in category.axioms(), "Countable and Uncountable are disjoint"
+        assert "Countable" not in category.axioms(), (
+            "Countable and Uncountable are disjoint"
+        )
         return category._with_axiom("Uncountable")
+
+    def TotallyOrdered(self) -> Category:
+        r"""Sets equipped with a total order relation."""
+        category = cast(Category, self)
+        return category._with_axiom("TotallyOrdered")
 
 
 class Sets(CatObject, Category):
@@ -98,6 +108,7 @@ class Sets(CatObject, Category):
         def Uncountable(self) -> Sets: ...
         def Finite(self) -> Sets: ...
         def Infinite(self) -> Sets: ...
+        def TotallyOrdered(self) -> Sets: ...
         def Facade(self) -> Sets: ...
         # Sage synthesizes the construction category from the Sage Sets
         # SubcategoryMethods (covariant-construction machinery), for every
@@ -203,7 +214,6 @@ class CountableSets(CatObject, CategoryWithAxiom):
             the naturals: the injection is a set map, so it forgets the
             semiring structure of its codomain.)"""
             from sage.categories.homset import Hom
-            from sage.categories.morphism import SetMorphism
 
             from .fundamental_sets import NonNegativeIntegers
             from .underlying_sets import UnderlyingSet
@@ -260,6 +270,12 @@ class UncountableSets(CatObject, CategoryWithAxiom):
             return continuum
 
 
+class TotallyOrderedSets(CatObject, CategoryWithAxiom):
+    r"""Sets equipped with a total order relation."""
+
+    _base_category_class_and_axiom = (Sets, "TotallyOrdered")
+
+
 if not TYPE_CHECKING:
     # Sage's class-resolution shortcut: the axiom category class must be
     # reachable as `<BaseCategory>.<Axiom>` for `_base_category_class_and_axiom`
@@ -269,4 +285,5 @@ if not TYPE_CHECKING:
     Sets.Infinite = InfiniteSets
     Sets.Countable = CountableSets
     Sets.Uncountable = UncountableSets
+    Sets.TotallyOrdered = TotallyOrderedSets
     CountableSets.Infinite = CountablyInfiniteSets

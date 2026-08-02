@@ -49,8 +49,8 @@ def _finite_generator_assignment(
 ) -> tuple[Any, dict]:
     r"""Return the codomain and finite generator assignment."""
     images = tuple(images)
-    assert len(images) == module.ngens(), (
-        f"{module} has {module.ngens()} generators, got {len(images)} images"
+    assert len(images) == module.num_module_generators(), (
+        f"{module} has {module.num_module_generators()} generators, got {len(images)} images"
     )
     match images:
         case (first, *_):
@@ -62,7 +62,7 @@ def _finite_generator_assignment(
             target = codomain
     return target, dict(
         zip(
-            module.generating_set(),
+            module.module_generators(),
             images,
             strict=True,
         )
@@ -80,8 +80,8 @@ class FramedModules(CategoryWithAxiom_over_base_ring):
             r"""Return the framing morphism \(F_R(S)\to M\)."""
 
         @cached_method
-        def generator_morphism(self):
-            r"""Return the set morphism \(S\to U(M)\) supplied by the framing."""
+        def underlying_set_map(self):
+            r"""Return the set map \(f = U(\pi) \circ \eta_S: S \to U(M)\) corresponding to the framing epimorphism under $F_R \dashv U$."""
             framing = self.framing_morphism()
             assert isinstance(framing, FramingMorphism), (
                 "the Framed axiom is witnessed by a declared epimorphism"
@@ -98,9 +98,24 @@ class FramedModules(CategoryWithAxiom_over_base_ring):
             )
             return framing.generator_morphism()
 
+        def generator_morphism(self):
+            return self.underlying_set_map()
+
+        def module_generating_set(self):
+            r"""Return the set $S$ indexing the free module framing $F_R(S) \twoheadrightarrow M$."""
+            return self.underlying_set_map().domain()
+
+        def module_generators(self):
+            r"""Return the module generators $e_i \in U(M)$."""
+            return tuple(self.underlying_set_map().values())
+
+        def num_module_generators(self):
+            r"""Return the number of module generators $|U(M)|$."""
+            return self.module_generating_set().cardinality()
+            return self.module_generating_set().cardinality()
+
         def generating_set(self):
-            r"""Return the domain \(S\) of the distinguished-generator morphism."""
-            return self.generator_morphism().domain()
+            return self.module_generating_set()
 
         def generator(self, element_of_S: Any):
             r"""Return the distinguished generator associated to \(s\in S\)."""

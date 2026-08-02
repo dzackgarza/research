@@ -1,107 +1,28 @@
-r"""Objects equipped with a chosen ordered direct-sum decomposition."""
+r"""Direct sums as biproducts in \(R\)-Mod.
 
-from collections.abc import Iterable
-from typing import Any
+A direct sum is the biproduct of its summands. The underlying module is
+refined into ``DirectSum((X_i)_i)`` carrying its canonical projections and injections.
 
-from sage.categories.category import Category
+The helpers ``_direct_sum_assignment_pairs`` and
+``_expand_direct_sum_hom_dict`` translate summand-level assignments into
+generator-image pairs for the framed-module morphism constructor.
+"""
+
+from sage.structure.element import Element
 from sage.structure.parent import Parent
 
-from sage_lattice_category_spike.objects.sets import Sets
 
-
-class DirectSumObjects(Category):
-    r"""Pairs \((M,(M_i)_i)\) with a chosen ordered direct-sum structure."""
-
-    @classmethod
-    def _repr_object_names(cls) -> str:
-        return "objects with a direct-sum decomposition"
-
-    def super_categories(self) -> list:
-        return [Sets()]
-
-    class ParentMethods:
-        def underlying_object(self: Any) -> Any:
-            return self._underlying_object
-
-        def summands(self: Any) -> tuple:
-            return self._summands
-
-        def summand_index_set(self: Any) -> Any:
-            return self._summand_index_set
-
-        def summand(self: Any, label: Any) -> Any:
-            assert label in self._summand_index_set, (
-                f"{label!r} is not a summand label"
-            )
-            return self._summands[self._summand_index_set.index(label)]
-
-        def gens(self: Any) -> Any:
-            return self._underlying_object.gens()
-
-        def generating_set(self: Any) -> Any:
-            return self._underlying_object.generating_set()
-
-        def rank(self: Any) -> Any:
-            return self._underlying_object.rank()
-
-        def group(self: Any) -> Any:
-            return self._underlying_object.group()
-
-        def embedding(self: Any) -> Any:
-            return self._underlying_object.embedding()
-
-
-class DirectSumObject(Parent):
-    r"""One object together with one chosen ordered tuple of summands."""
-
-    def __init__(
-        self,
-        underlying_object: Any,
-        summands: Any,
-        summand_index_set: Any,
-    ) -> None:
-        self._underlying_object = underlying_object
-        self._summands = tuple(summands)
-        self._summand_index_set = summand_index_set
-        assert summand_index_set.cardinality() == len(self._summands), (
-            "the summand-indexing set and summand family have different sizes"
-        )
-        Parent.__init__(self, category=DirectSumObjects())
-
-    def _repr_(self) -> str:
-        return (
-            f"{self._underlying_object} with {len(self._summands)} "
-            "chosen summands"
-        )
-
-
-def DirectSum(
-    underlying_object: Any,
-    summands: Any,
-    summand_index_set: Any = None,
-) -> DirectSumObject:
-    summands = tuple(summands)
-    match summand_index_set:
-        case None:
-            summand_index_set = Sets.Δ[len(summands) - 1]
-        case Parent() | Iterable():
-            summand_index_set = finite_ordered_set(
-                summand_index_set
-            )
-        case _:
-            raise TypeError(
-                "a summand index set is a finite set or finite iterable"
-            )
-    return DirectSumObject(
-        underlying_object,
-        summands,
-        summand_index_set,
-    )
-
-
-def _direct_sum_assignment_pairs(source: Any, target: Any) -> tuple:
+def _direct_sum_assignment_pairs(source: Parent, target: Parent | Element) -> tuple[tuple[Element, Element], ...]:
     r"""Expand one declared summand assignment into generator-image pairs."""
-    match source in Subobjects(), target in Subobjects(), target:
+    source_is_subobject = any(
+        isinstance(c, SubobjectCategory)
+        for c in source.category().all_super_categories()
+    )
+    target_is_subobject = isinstance(target, Parent) and any(
+        isinstance(c, SubobjectCategory)
+        for c in target.category().all_super_categories()
+    )
+    match source_is_subobject, target_is_subobject, target:
         case True, True, _:
             source_images = source.embedded_gens()
             target_images = target.embedded_gens()
@@ -132,11 +53,11 @@ def _direct_sum_assignment_pairs(source: Any, target: Any) -> tuple:
     return tuple(zip(source_images, target_images, strict=True))
 
 
-def _expand_direct_sum_hom_dict(domain: Any, mapping: dict) -> list:
-    r"""Expand a summand-level assignment to the domain's framing labels."""
-    images = dict(
+def _expand_direct_sum_hom_dict(domain: Parent, mapping: dict[Parent, Parent | Element]) -> list[Element]:
+    r"""Expand a summand-level assignment to the domain's module generators."""
+    images: dict[Element, Element] = dict(
         pair
         for source, target in mapping.items()
         for pair in _direct_sum_assignment_pairs(source, target)
     )
-    return [images[generator] for generator in domain.gens()]
+    return [images[e_i] for e_i in domain.module_generators()]

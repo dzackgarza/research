@@ -191,7 +191,7 @@ class FiniteCoxeterDiagram(CoxeterDiagramParent):
         self._index_set = finite_ordered_set(
             tuple(self._coxeter_matrix.index_set())
         )
-        rank = len(self._index_set)
+        rank = self._index_set.cardinality().finite_value()
         if names is None:
             names = tuple(f"s_{i}" for i in self._index_set)
         if root_morphism is not None:
@@ -333,7 +333,7 @@ class FiniteCoxeterDiagram(CoxeterDiagramParent):
         return (self(vertex) for vertex in self._index_set)
 
     def cardinality(self) -> Integer:
-        return ZZ(len(self._index_set))
+        return self._index_set.cardinality().finite_value()
 
     def vertex(self, index: int) -> CoxeterVertex:
         return self(self._index_set[index])
@@ -387,8 +387,8 @@ class FiniteCoxeterDiagram(CoxeterDiagramParent):
         morphism = self.root_morphism()
         return finite_ordered_set(
             tuple(
-                morphism(morphism.domain().generator(label))
-                for label in morphism.domain().generating_set()
+                morphism(e_i)
+                for e_i in morphism.domain().module_generators()
             )
         )
 
@@ -428,7 +428,7 @@ class FiniteCoxeterDiagram(CoxeterDiagramParent):
                     intersections[i, j],
                 )
                 for i, left in enumerate(self._index_set)
-                for j in range(i + 1, len(self._index_set))
+                for j in range(i + 1, self._index_set.cardinality().finite_value())
                 if intersections[i, j] != 0
             ]
         )
@@ -522,7 +522,7 @@ class FiniteCoxeterDiagram(CoxeterDiagramParent):
         edge_lines = [
             edge(i, left, j)
             for i, left in enumerate(self._index_set)
-            for j in range(i + 1, len(self._index_set))
+            for j in range(i + 1, self._index_set.cardinality().finite_value())
             if intersections[i, j] != 0
         ]
 

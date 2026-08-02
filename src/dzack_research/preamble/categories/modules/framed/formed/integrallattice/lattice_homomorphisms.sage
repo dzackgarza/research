@@ -3,6 +3,7 @@ r"""Form-preserving homomorphisms of integral lattices."""
 from typing import Any
 
 from sage.categories.category import Category
+from sage.structure.parent import Parent
 
 from sage_lattice_category_spike.objects.sets import Sets
 
@@ -26,32 +27,38 @@ class LatticeHomomorphisms(Category):
                     )
                     return images
                 case dict():
-                    match any(source in Subobjects() for source in images):
-                        case True:
-                            expanded = _expand_direct_sum_hom_dict(
-                                self.domain(),
-                                images,
+                    if any(
+                        isinstance(source, Parent)
+                        and any(
+                            isinstance(c, SubobjectCategory)
+                            for c in source.category().all_super_categories()
+                        )
+                        for source in images
+                    ):
+                        expanded = _expand_direct_sum_hom_dict(
+                            self.domain(),
+                            images,
+                        )
+                        assignment = dict(
+                            zip(
+                                self.domain().module_generators(),
+                                expanded,
+                                strict=True,
                             )
-                            assignment = dict(
-                                zip(
-                                    self.domain().generating_set(),
-                                    expanded,
-                                    strict=True,
-                                )
-                            )
-                        case False:
-                            assignment = images
+                        )
+                    else:
+                        assignment = images
                 case list() | tuple():
-                    assert len(images) == self.domain().ngens(), (
-                        "the number of images does not match the framing set"
+                    assert len(images) == self.domain().num_module_generators(), (
+                        "the number of images does not match the module generators"
                     )
                     assignment = dict(
-                        zip(self.domain().generating_set(), images)
+                        zip(self.domain().module_generators(), images)
                     )
                 case _:
                     raise TypeError(
                         "a lattice morphism is declared by images of the "
-                        "domain's framing labels"
+                        "domain's module generators"
                     )
             return FormHomset._element_constructor_(self, assignment)
 

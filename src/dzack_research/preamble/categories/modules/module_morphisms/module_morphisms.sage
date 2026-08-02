@@ -83,11 +83,6 @@ def module_homset(domain: Any, codomain: Any) -> ModuleHomset:
     return homset
 
 
-def _module_morphism(domain: Any, codomain: Any, images: Any) -> "ModuleMorphism":
-    r"""Construct a module morphism through its canonical homset."""
-    return module_homset(domain, codomain)(images)
-
-
 def _underlying_module(module: Any) -> Any:
     match module:
         case FormModule():
@@ -173,10 +168,20 @@ class ModuleMorphism(Morphism):
         )
         match images:
             case SetMorphism():
-                assert images.parent() is set_homset, (
-                    "the generator morphism must belong to "
-                    f"{set_homset}, got {images.parent()}"
-                )
+                if images.parent() is not set_homset:
+                    assert images.parent().domain() is set_homset.domain(), (
+                        "the generator morphism has a different generating set"
+                    )
+                    assert isinstance(images.parent().codomain(), UnderlyingSet), (
+                        "the generator morphism must land in an underlying set"
+                    )
+                    assert (
+                        images.parent().codomain().structured_parent()
+                        is parent.codomain()
+                    ), (
+                        "the generator morphism has a different structured codomain"
+                    )
+                    images = SetMorphism(set_homset, images)
                 generator_morphism = images
             case dict():
                 assert generating_set in Sets().Finite(), (
@@ -231,35 +236,38 @@ class ModuleMorphism(Morphism):
             for relation in domain.relation_matrix().rows()
         ), "the assignment does not kill every relation"
 
-    def generator_morphism(self) -> SetMorphism:
-        r"""Return the set morphism whose linear extension is this morphism."""
+    def underlying_set_map(self) -> SetMorphism:
+        r"""Return the set map $U(\pi) \circ \eta_S: S \to U(M)$ corresponding under $F_R \dashv U$."""
         return self._generator_morphism
+
+    def generator_morphism(self) -> SetMorphism:
+        return self.underlying_set_map()
 
     def _generator_image(self, element_of_S: Any) -> Any:
         r"""Evaluate the generator map on an element already in its domain."""
-        return self.generator_morphism()._call_(element_of_S)
+        return self.underlying_set_map()._call_(element_of_S)
 
     def images(self) -> tuple:
-        generating_set = self.domain().generating_set()
-        assert generating_set in Sets().Finite(), (
-            "listing all images requires a finite framing set"
+        module_gen_set = self.domain().module_generating_set()
+        assert module_gen_set in Sets().Finite(), (
+            "listing all images requires a finite module generating set"
         )
         return tuple(
             self._generator_image(element_of_S)
-            for element_of_S in generating_set
+            for element_of_S in module_gen_set
         )
 
     def matrix(self) -> Matrix:
-        r"""Return the matrix in the finite ordered framings."""
-        domain_labels = self.domain().generating_set()
-        codomain_labels = self.codomain().generating_set()
+        r"""Return the matrix in the finite ordered module generating sets."""
+        domain_set = self.domain().module_generating_set()
+        codomain_set = self.codomain().module_generating_set()
         assert (
-            domain_labels in Sets().Finite()
-            and codomain_labels in Sets().Finite()
-        ), "a matrix requires finite ordered framings"
+            domain_set in Sets().Finite()
+            and codomain_set in Sets().Finite()
+        ), "a matrix requires finite ordered module generating sets"
         images = self.images()
         if not images:
-            return matrix(self.codomain().base_ring(), 0, len(codomain_labels))
+            return matrix(self.codomain().base_ring(), 0, codomain_set.cardinality())
         return matrix([_coordinate_vector(image) for image in images])
 
     def _call_(self, element: Any) -> Any:
@@ -298,7 +306,7 @@ class ModuleMorphism(Morphism):
             "this kernel construction requires a free domain"
         )
         basis = self.matrix().left_kernel_matrix().rows()
-        return self.domain().subobject_on(
+        return self.domain().span_of(
             [self.domain().linear_combination(row) for row in basis]
         )
 
@@ -306,7 +314,45 @@ class ModuleMorphism(Morphism):
         return TorsionModule(self)
 
     def image(self) -> Any:
-        return self.codomain().subobject_on(list(self.images()))
+        return self.codomain().span_of(list(self.images()))
+
+    def smith_form(self) -> Any:
+        r"""Return the canonical isomorphism A -> A_Smith to the invariant-factor presentation of the cokernel."""
+        M = self.matrix()
+        R = self.codomain().base_ring()
+        smith, _, right = M.smith_form()
+        inverse = right.inverse().change_ring(R)
+        non_units = [
+            (i, entry) for i, entry in enumerate(smith.diagonal())
+            if entry != R.one()
+        ]
+        if not non_units:
+            diag_matrix = matrix(R, 0, 0)
+        else:
+            diag_matrix = diagonal_matrix(R, [entry for _, entry in non_units])
+
+        domain_free = R**diag_matrix.nrows()
+        codomain_free = R**diag_matrix.ncols()
+        pres = domain_free.Hom(codomain_free)(diag_matrix)
+        target_module = TorsionModule(pres)
+
+        original_module = self.cokernel()
+        mapping = {}
+        for idx, orig_gen in enumerate(original_module.generating_set()):
+            coords = inverse.row(idx)
+            img_coords = tuple(coords[i] for i, _ in non_units)
+            mapping[orig_gen] = target_module._from_coordinates(img_coords)
+        return original_module.Hom(target_module)(mapping)
+
+    def elements(self) -> Any:
+        r"""Yield elements of the cokernel of this presentation morphism."""
+        from sage.misc.mrange import cartesian_product_iterator
+
+        hermite = self.matrix().hermite_form(include_zero_rows=False)
+        bounds = [int(hermite[i, i]) for i in range(self.codomain().ngens())]
+        target = self.cokernel()
+        for point in cartesian_product_iterator([range(b) for b in bounds]):
+            yield target._from_coordinates(point)
 
     def is_injective(self) -> bool:
         r"""Return whether this morphism is a monomorphism."""
@@ -351,10 +397,10 @@ class ModuleMorphism(Morphism):
             "orthogonal complement is defined here in a free codomain"
         )
         pairing = matrix(codomain.gram_matrix()) * self.matrix().transpose()
-        return codomain.subobject_on(
+        return codomain.span_of(
             [
                 codomain.linear_combination(row)
-                for row in pairing.left_kernel().basis()
+                for row in pairing.left_kernel_matrix().rows()
             ]
         )
 
@@ -644,11 +690,13 @@ class GroupActionHomset(Homset):
 
 def group_action_homset(group: Any, module: Any) -> GroupActionHomset:
     r"""Return the canonical homset \(G\to\operatorname{Aut}_R(M)\)."""
+    # A literal subgroup's parent identity is part of its element contract;
+    # structural parent equality is too weak for this cache.
     cache = module.__dict__.setdefault("_group_action_homsets", {})
-    homset = cache.get(group)
+    homset = cache.get(id(group))
     if homset is None:
         homset = GroupActionHomset(group, module)
-        cache[group] = homset
+        cache[id(group)] = homset
     return homset
 
 

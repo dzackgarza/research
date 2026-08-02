@@ -35,23 +35,16 @@ class FramedFreeModules(Category_over_base_ring):
         return [FreeModules(self.base_ring()), Modules(self.base_ring()).Framed()]
 
     class ParentMethods:
-        def generator_morphism(self: Any) -> SetMorphism:
-            r"""Return the canonical set morphism \(S\to U(F_R(S))\)."""
+        def underlying_set_map(self: Any) -> SetMorphism:
+            r"""Return the canonical set map \eta_S: S \to U(F_R(S)) corresponding to $F_R \dashv U$."""
             morphism = self._free_generator_morphism
             assert isinstance(morphism, SetMorphism), (
-                "a framed free module stores its canonical generator morphism"
-            )
-            assert (
-                isinstance(morphism.codomain(), UnderlyingSet)
-                and morphism.codomain().structured_parent() is self
-            ), (
-                "the canonical generator morphism has the wrong codomain"
+                "a framed free module stores its canonical underlying set map"
             )
             return morphism
 
-        def basis(self):
-            r"""Return the image of the canonical generator morphism."""
-            return self.gens()
+        def generator_morphism(self: Any) -> SetMorphism:
+            return self.underlying_set_map()
 
         def hom(self: Any, images: Any, codomain: Any = None) -> Any:
             r"""Extend a set morphism \(S\to U(N)\) \(R\)-linearly."""
@@ -182,16 +175,25 @@ class FreeModuleOnSet(Parent):
             base=base_ring,
             category=FramedFreeModules(base_ring),
         )
-        refine(self, FramedFreeModules(base_ring))
         self._free_generator_morphism = SetMorphism(
             Hom(generating_set, UnderlyingSet(self), Sets()),
-            self._generator_element,
+            self.module_generator_element,
         )
         self._framing_morphism = framing_morphism(
             self,
             self,
             self._free_generator_morphism,
         )
+        refine(self, FramedFreeModules(base_ring))
+
+    def module_generating_set(self) -> Parent:
+        return self._generating_set
+
+    def module_generators(self) -> tuple:
+        return tuple(self._generating_set)
+
+    def num_module_generators(self) -> Any:
+        return self._generating_set.cardinality()
 
     def generating_set(self) -> Parent:
         return self._generating_set
@@ -199,7 +201,7 @@ class FreeModuleOnSet(Parent):
     def framing_morphism(self) -> "FramingMorphism":
         return self._framing_morphism
 
-    def _generator_element(self, element_of_S: Any) -> FreeModuleOnSetElement:
+    def module_generator_element(self, element_of_S: Any) -> FreeModuleOnSetElement:
         assert element_of_S in self._generating_set, (
             f"{element_of_S!r} is not in {self._generating_set}"
         )

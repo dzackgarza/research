@@ -88,12 +88,24 @@ class IntegralLattices(Category):
             r"""Return the chosen block decomposition, or ``None``."""
             return self._orthogonal_decomposition
 
+        def module_generators(self: Any) -> tuple:
+            r"""Return the module generators $e_i \in U(L)$."""
+            return tuple(self.generating_set())
+
+        def module_generating_set(self: Any) -> Any:
+            r"""Return the set of module generators $S = U(L)$."""
+            return self.generating_set()
+
+        def num_module_generators(self: Any) -> Any:
+            r"""Return the number of module generators $|U(L)|$."""
+            return self.module_generating_set().cardinality()
+
         def summands(self: Any) -> tuple:
             decomposition = self.decomposition()
             assert decomposition is not None, (
                 "this lattice has no chosen nontrivial block decomposition"
             )
-            return decomposition.summands()
+            return decomposition
 
         def is_decomposable(self: Any) -> bool:
             return self.decomposition() is not None
@@ -108,7 +120,7 @@ class IntegralLattices(Category):
 
         def div(self: Any, x: Any) -> Any:
             r"""Return the positive generator of $\{\langle x, y\rangle : y \in L\}$."""
-            pairings = [self.b(x, v) for v in self.basis()]
+            pairings = [self.b(x, v) for v in self.gens()]
             return abs(gcd(pairings))
 
         def gram_of(self: Any, vectors: Any) -> Any:
@@ -174,7 +186,7 @@ class IntegralLattices(Category):
             The isotropic reduction of that subobject, under the name this
             category has always called it by.
             """
-            return self.subobject_on(vectors).isotropic_reduction()
+            return self.span_of(vectors).isotropic_reduction()
 
         # ---- overlattices ----
 
@@ -308,16 +320,18 @@ class IntegralLattices(Category):
                     )
                 )
 
-            if self.rank() == 2:
+            if self.genus() != other.genus():
+                return False
 
-                def _binary(L):
-                    g = L.gram_matrix()
-                    assert g[0, 0] % 2 == 0 and g[1, 1] % 2 == 0
-                    return BinaryQF([g[0, 0] // 2, g[0, 1], g[1, 1] // 2])
+            # Genus equality is necessary. For indefinite lattices, it guarantees isometry
+            # if the lattice is unimodular or meets Nikulin's / Eichler's uniqueness criterion.
+            if self.is_unimodular():
+                return True
 
-                return bool(_binary(self).is_equivalent(_binary(other)))
-
-            return bool(self.genus() == other.genus())
+            raise NotImplementedError(
+                "Isometry decision for non-unimodular indefinite lattices requires "
+                "an explicit isometry search or Nikulin/Eichler criterion evaluation."
+            )
 
         def _sub_form_module(
             self: Any,
@@ -613,15 +627,13 @@ class IntegralLattices(Category):
             coords = element._coordinates()
 
             def term(name: str, coefficient: Any) -> str | None:
-                match coefficient:
-                    case 0:
-                        return None
-                    case 1:
-                        return name
-                    case -1:
-                        return f"-{name}"
-                    case value if value not in (0, 1, -1):
-                        return f"{value}*{name}"
+                if coefficient == 0:
+                    return None
+                if coefficient == 1:
+                    return name
+                if coefficient == -1:
+                    return f"-{name}"
+                return f"{coefficient}*{name}"
 
             terms = tuple(
                 rendered
@@ -712,7 +724,7 @@ class IntegralLattices(Category):
         def Aut(self: Any) -> Any:
             r"""Return $\mathrm{Aut}(L)=O(L)$ as an endomorphism Homset.
 
-            Elements are constructed by their images on the framing labels.
+            Elements are constructed by their images on the module generators.
             """
             cached = self.__dict__.get("_preamble_Aut")
             if cached is not None:
@@ -754,8 +766,8 @@ class IntegralLattices(Category):
             images = [
                 self.Aut()(
                     {
-                        label: generator(self.generator(label))
-                        for label in self.generating_set()
+                        gen: generator(self.generator(gen))
+                        for gen in self.generating_set()
                     }
                 )
                 for generator in subgroup.gens()
@@ -789,7 +801,7 @@ class IntegralLattices(Category):
             subobject is an object equipped with its inclusion, so there is
             nothing here to build.
             """
-            return self.coinvariant_lattice(action).embedding()
+            return self.coinvariant_lattice(action).structure_morphism()
 
         def _induced_lattice(self: Any, coordinate_basis: Any) -> Any:
             """Return the integral lattice with Gram form induced on ``coordinate_basis``."""
@@ -977,22 +989,18 @@ def _lattice_with_gram(
 
 
 def _direct_sum_framing_set(left: Any, right: Any) -> Any:
-    r"""Return the ordered coproduct of two finite framing sets."""
-    labels = tuple(
-        (0, label) for label in left.generating_set()
+    r"""Return the ordered coproduct of two finite generator sets."""
+    gens = tuple(
+        (0, gen) for gen in left.gens()
     ) + tuple(
-        (1, label) for label in right.generating_set()
+        (1, gen) for gen in right.gens()
     )
-    return finite_ordered_set(labels)
+    return finite_ordered_set(gens)
 
 def _discriminant_lift_row(element: Any, rank: int) -> list[Any]:
     r"""Return a representative row in $L^*$ for a discriminant-group element."""
     assert isinstance(element, FormModuleElement), (
-        f"glue is defined on classes in A_L, and this is {element!r}. Build an "
-        "element of L^v with dual_lattice_element(...), then project it with "
-        "project_to_discriminant_group(...); a coordinate vector is not a "
-        "discriminant class until someone says which combination of generators "
-        "it names."
+        f"glue is defined on classes in A_L, and this is {element!r}."
     )
     lift = element.parent().projection().lift(element)
     row = [QQ(coordinate) for coordinate in lift._coordinates()]
@@ -1104,22 +1112,21 @@ def _decompose_lattice(L: Any) -> None:
         return
 
     bounds = list(zip([0] + cuts, cuts + [gram.nrows()]))
-    labels = tuple(L.generating_set())
+    gens = tuple(L.generating_set())
     blocks = [
         _lattice_with_gram(
             gram.submatrix(start, start, end - start, end - start),
-            finite_ordered_set(labels[start:end]),
+            finite_ordered_set(gens[start:end]),
         )
         for start, end in bounds
     ]
 
     _subdivide_gram(L, cuts, cuts)
-    generators = tuple(L.gens())
-    summands = tuple(
-        Subobject(block.Hom(L)(generators[start:end]))
+    gens = tuple(L.gens())
+    L._orthogonal_decomposition = tuple(
+        Subobject(block.Hom(L)(gens[start:end]))
         for block, (start, end) in zip(blocks, bounds)
     )
-    L._orthogonal_decomposition = DirectSum(L, summands)
 
 
 def _summand_ranks(L: Any) -> tuple[int, ...]:

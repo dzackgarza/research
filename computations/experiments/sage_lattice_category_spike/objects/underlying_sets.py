@@ -59,7 +59,9 @@ class UnderlyingSet(SageUniqueRepresentation, SageParent):
 
     def __init__(self, structured: SageParent) -> None:
         self._structured = structured
-        SageParent.__init__(self, facade=structured, category=_translated_placement(structured).Facade())
+        SageParent.__init__(
+            self, facade=structured, category=_translated_placement(structured).Facade()
+        )
 
     def _repr_(self) -> str:
         return f"Underlying set of {self._structured}"
@@ -74,6 +76,20 @@ class UnderlyingSet(SageUniqueRepresentation, SageParent):
         discovery wanders into the structured parent's homset machinery
         (surfaced by the #197 route audit's morphism-action check)."""
         return cast(Any, self._structured)(element)
+
+    def cardinality(self) -> Cardinal:
+        r"""The cardinality of ``U(X)``, from the structured parent's generating set."""
+        from sage.rings.integer_ring import ZZ
+
+        structured = self._structured
+        if hasattr(structured, "generating_set"):
+            return structured.generating_set().cardinality()
+        if hasattr(structured, "ngens"):
+            return ZZ(structured.ngens())
+        return ZZ(sum(1 for _ in structured))
+
+    def is_finite(self) -> bool:
+        return True
 
     def __iter__(self) -> Iterator[object]:
         # The structured parent's enumeration is its witness data, supplied

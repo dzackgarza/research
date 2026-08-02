@@ -144,11 +144,9 @@ class TorsionModulesWithForm(Category_over_base_ring):
                 order = generator.order()
                 primary = p ** order.valuation(p)
                 assert primary >= 1
-                match primary:
-                    case 1:
-                        return ()
-                    case value if value > 1:
-                        return ((order // value) * generator,)
+                if primary == 1:
+                    return ()
+                return ((order // primary) * generator,)
 
             generators = tuple(
                 primary_element
@@ -294,13 +292,12 @@ class CokernelForms(Category):
             built from a group and a matrix has no such morphism, which is the
             point of the refinement.
             """
-            cover = self.cover()
-            return _module_morphism(
-                cover,
-                self,
+            cover = _underlying_module(self.cover())
+            target = self.forget_form()
+            return cover.Hom(target)(
                 {
-                    label: self.generator(label)
-                    for label in cover.generating_set()
+                    e_i: target(e_i)
+                    for e_i in cover.module_generators()
                 },
             )
 
@@ -386,22 +383,25 @@ def regenerating_data(form: Any, generators: Any) -> tuple:
         "a generating set for this object is made of its own elements; "
         "elements of another module reach it through a morphism"
     )
-    rows = matrix(QQ, [list(generator._coordinates()) for generator in generators])
+    num_generators = form.forget_form().num_module_generators()
+    rows = matrix(
+        QQ, len(generators), num_generators, [list(generator._coordinates()) for generator in generators]
+    )
     # The symmetric matrix the object is built on, whichever form it carries:
     # for a bilinear one its own, for a quadratic one its polarization's lift.
     gram = form.form().polar_form().gram_matrix()
-    return relations_among(form, generators), rows * gram * rows.transpose()
+    return _relations_among(form, generators), rows * gram * rows.transpose()
 
 
-def relations_among(form: Any, generators: Any) -> Matrix:
+def _relations_among(form: Any, generators: Any) -> Matrix:
     r"""Return the relations among ``generators``: the kernel of $\mathbb Z^m\to A$."""
     generators = list(generators)
-    known = form.forget_form().relation_matrix()
-    width = known.ncols()
+    known = form.forget_form().presentation().matrix()
+    num_generators = known.ncols()
     lifts = matrix(
-        ZZ, len(generators), width, [list(g._coordinates()) for g in generators]
+        ZZ, len(generators), num_generators, [list(g._coordinates()) for g in generators]
     )
-    kernel = lifts.stack(known).left_kernel().basis_matrix()
+    kernel = lifts.stack(known).left_kernel_matrix()
     return kernel[:, : lifts.nrows()]
 
 
@@ -427,7 +427,7 @@ def p_adic_jordan_generators(form: Any) -> list[Any]:
         # The primary decomposition is where the reduction can run: it is one
         # generator per $p$-primary cyclic factor, so the form written on it
         # has the rank the group has.
-        embedding = form.primary_part(p).embedding()
+        embedding = form.primary_part(p).structure_morphism()
         component = embedding.domain()
         engine = _p_adic_engine_matrix(component)
 
@@ -518,11 +518,9 @@ def _format_cyclic_group_latex(orders: tuple[int, ...]) -> str:
 
     def cyclic_factor(n: int, multiplicity: int) -> str:
         assert multiplicity >= 1
-        match multiplicity:
-            case 1:
-                return f"C_{{{n}}}"
-            case _ if multiplicity > 1:
-                return f"C_{{{n}}}^{{{multiplicity}}}"
+        if multiplicity == 1:
+            return f"C_{{{n}}}"
+        return f"C_{{{n}}}^{{{multiplicity}}}"
 
     return " \\oplus ".join(
         cyclic_factor(n, counts[n])

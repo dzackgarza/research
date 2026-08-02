@@ -1,5 +1,6 @@
 r"""Finite-group representations on finitely generated free modules."""
 
+from collections.abc import Iterable
 from typing import Any
 
 from sage.categories.category import Category
@@ -8,7 +9,7 @@ from sage.categories.morphism import SetMorphism
 from sage.matrix.matrix0 import Matrix
 from sage.rings.integer_ring import ZZ
 from sage.rings.rational_field import QQ
-from sage.structure.element import ModuleElement
+from sage.structure.element import Element, ModuleElement
 from sage.structure.parent import Parent
 from sage.structure.richcmp import richcmp
 
@@ -65,7 +66,7 @@ class GroupModules(Category):
                 for element in self.group()
             )
 
-        def subobject_on(self: Any, generators: Any) -> Any:
+        def span_of(self: Parent, generators: Iterable[Element]) -> Parent:
             return _group_subobject(self, generators)
 
         def hom(self: Any, images: Any, codomain: Any = None) -> Any:
@@ -252,6 +253,7 @@ class GroupModule(Parent):
             "the action must be a morphism into the supplied module's Aut homset"
         )
         self._module = module
+        self._action = action
         Parent.__init__(
             self,
             base=module.base_ring(),
@@ -340,7 +342,7 @@ def _invariant_generators(module: Any) -> list:
     )
     return [
         module.linear_combination(row)
-        for row in constraints.right_kernel().basis()
+        for row in constraints.right_kernel_matrix().rows()
     ]
 
 
