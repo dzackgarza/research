@@ -7,6 +7,7 @@ from dzack_research.preamble.categories.schemes.ringed_spaces import (
     distinguished_affine_coverage,
     LocallyRingedSpaces,
     ModuleSheaves,
+    PresheafObjects,
     QuasiCoherentSheaves,
     RingedSpaces,
     SheafObjects,
@@ -112,23 +113,22 @@ from dzack_research.preamble.categories.schemes.toric.blowups import ToricFixedP
 
 from dzack_research.preamble.categories.schemes.toric.fans import RationalPolyhedralFans
 
-from dzack_research.preamble.categories.schemes.toric.toric_schemes import ToricSchemes, SmoothCompleteRationalToricSchemes
+from dzack_research.preamble.categories.schemes.toric.toric_schemes import (
+    GorensteinToricSchemes,
+    SmoothCompleteRationalToricSchemes,
+    ToricProjectiveSpaces,
+    ToricSchemes,
+)
 
 from dzack_research.preamble.categories.schemes.invariant_quotient_gluing import FiniteGluedInvariantQuotient
 
 from dzack_research.preamble.categories.schemes.geometric_cohomology import (
     ToricGeometricLineBundleCohomologySpaces,
-    GeometricFundamentalGroups,
-    IntegralTopologicalCohomologyGroups,
-    ResolutionIntegralCohomologyGroups,
     NodalCubic,
     NodalCubicNormalization,
     NodalCubicIntegralTopology,
-    IntegralSingularCohomologyGroups,
     PGL2IntegralTopology,
     ProjectiveGeneralLinearGroup2,
-    ToricIntegralSingularCohomologyGroups,
-    ToricFundamentalGroups,
     ToricWeightCohomologyComplexes,
 )
 
@@ -193,6 +193,7 @@ __all__ = [
     'ProjectiveLines',
     'ProductProjectiveSpaces',
     'ProductSchemes',
+    'PresheafObjects',
     'QuasiCoherentSheaves',
     'RationalPolyhedralFans',
     'RingedSpaces',
@@ -210,18 +211,14 @@ __all__ = [
     'ToricFixedPointBlowups',
     'ToricSchemes',
     'SmoothCompleteRationalToricSchemes',
+    'GorensteinToricSchemes',
+    'ToricProjectiveSpaces',
     'ToricGeometricLineBundleCohomologySpaces',
-    'GeometricFundamentalGroups',
-    'IntegralTopologicalCohomologyGroups',
-    'ResolutionIntegralCohomologyGroups',
     'NodalCubic',
     'NodalCubicNormalization',
     'NodalCubicIntegralTopology',
-    'IntegralSingularCohomologyGroups',
     'PGL2IntegralTopology',
     'ProjectiveGeneralLinearGroup2',
-    'ToricIntegralSingularCohomologyGroups',
-    'ToricFundamentalGroups',
     'ToricWeightCohomologyComplexes',
     'Varieties',
     'FiniteGluedInvariantQuotient',

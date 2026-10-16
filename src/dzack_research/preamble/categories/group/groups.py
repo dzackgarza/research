@@ -300,14 +300,40 @@ def _element_from_engine(group, gap_element):
             return group._from_engine(engine(gap_element))
 
 
+def _finite_group_centralizer_generators(group, element):
+    r"""Return a generating set of ``C_G(g) = {x in G : x g = g x}`` computed by GAP.
+
+    Protected engine contract (``OWN-05``, ``OWN-06``).  Owner: this
+    module's GAP adapter.  Permitted caller: the arithmetic centralizer route
+    of ``lattice_centralizers``, which supplies ``G = O(L)`` of a definite
+    lattice over ``ZZ`` -- a finite group, whose engine is Sage's
+    ``GroupOfIsometries`` and whose elements GAP encodes.  GAP's
+    ``Centralizer(G, g)`` computes the centralizer of an element of a finite
+    group; commuting is symmetric, so the answer does not depend on whether
+    the engine law is the owned law or its reverse.  Every returned value is
+    an element of ``group``.
+    """
+    assert element in group, f"{element} is not an element of {group}, so it has no centralizer there"
+    engine_centralizer = libgap.Centralizer(_gap_model(group), _element_to_engine(group, element))
+    return finite_ordered_set(
+        tuple(
+            _element_from_engine(group, generator)
+            for generator in engine_centralizer.GeneratorsOfGroup()
+        )
+    )
+
+
 def _matrix_group_element_matrix(group, element):
     r"""Return the private exact matrix of one owned matrix-group element.
 
     Protected group contract (\`OWN-05\`--\`OWN-07\`).  The permitted
-    external caller is the Eichler determinant-model lattice adapter for its
-    represented \`SL_2(ZZ)\` action.  The group owner validates and lowers the
-    owned element; only the exact matrix required by that adapter crosses, and
-    its entries are immediately raised into the lattice's owned scalar ring.
+    external callers are the Eichler determinant-model lattice adapter for its
+    represented \`SL_2(ZZ)\` action, and the Siegel upper half-space
+    realization in \`manifolds.py\` for the action of a group of integral
+    symplectic matrices by \`Z |-> (AZ + B)(CZ + D)^{-1}\`.  The group owner
+    validates and lowers the owned element; only the exact matrix required by
+    that adapter crosses, and the adapter raises its result into owned data
+    at once: lattice scalars, or the complex coordinates of a point.
     """
     represented = group._to_engine(group(element))
     matrix = getattr(represented, "matrix", None)
@@ -330,6 +356,40 @@ def _subgroup_from_gap(group, gap_subgroup):
             return _transported_subgroup(group, engine._subgroup_constructor(gap_subgroup))
         case _:
             assert False, f"{group} does not construct subgroups from GAP data in this engine"
+
+
+def _group_cardinality(group):
+    r"""``|G|`` from the placement of the group ``G``.
+
+    Protected computation of the groups owner (``OWN-05``).  Callers: the
+    default of ``OwnedGroups.ParentMethods._cardinality_decision``, and a
+    realization of that hook which decides only a case of its own and
+    leaves every other group to this computation (``CoreMor``, which counts
+    the bijections of finite sets).  A realization hook replaces the default
+    body, so such a realization reaches the group cases only through here.
+
+    A finite group is counted by its engine.  A free group on a basis ``S``
+    is trivial for empty ``S`` and otherwise has ``max(aleph_0, |S|)``
+    elements, its reduced words.  An infinite finitely generated group is a
+    quotient of a free group of finite rank, so it is countably infinite.  A
+    subcategory whose datum determines more supplies its own answer.
+    """
+    match group:
+        case _ if group in OwnedFiniteGroups():
+            return cardinal(_finite_order(group))
+        case _ if group in GroupsWithChosenFreeBasis():
+            basis_cardinality = group.free_basis().cardinality()
+            if basis_cardinality == cardinal(0):
+                return cardinal(1)
+            return Cardinalities().supremum(aleph(0), basis_cardinality)
+        case _ if group in OwnedInfiniteGroups() and group in OwnedGroups().FinitelyGeneratedAsMagma():
+            return aleph(0)
+        case _:
+            assert False, (
+                f"cannot compute the cardinality of the group {group}: it is not known to be finite, "
+                f"it has no chosen free basis, and it is not known to be infinite and finitely "
+                f"generated (it is in {group.category()})"
+            )
 
 
 def _finite_order(group):
@@ -742,8 +802,29 @@ def _engine_element_text(group, backend_element) -> str:
         case PermutationGroup_generic():
             cycles = tuple(tuple(cycle) for cycle in backend_element.cycle_tuples())
             return "".join("(" + " ".join(map(str, cycle)) + ")" for cycle in cycles)
+        case MatrixGroup_generic():
+            return "[" + "; ".join(" ".join(map(str, row)) for row in backend_element.matrix().rows()) + "]"
         case _:
             return ""
+
+
+def _rational_matrix_order(matrix):
+    r"""The multiplicative order of an invertible rational matrix ``A``.
+
+    ``A`` has finite order exactly when its minimal polynomial divides some
+    ``x^m - 1``, that is, when it is squarefree and each irreducible factor is
+    a cyclotomic polynomial ``Phi_n``; the order is then the least common
+    multiple of those ``n``.  Sage implements this over ``ZZ``
+    (``Matrix.multiplicative_order``, sage/matrix/matrix0.pyx), the reference
+    implementation; it refuses ``QQ``, where the same criterion holds.
+    """
+    from sage.arith.functions import lcm
+
+    minimal = matrix.minpoly()
+    factors = tuple(factor for factor, _ in minimal.factor())
+    if not minimal.is_squarefree() or not all(factor.is_cyclotomic() for factor in factors):
+        return infinity
+    return lcm(factor.is_cyclotomic(certificate=True) for factor in factors)
 
 
 def _engine_element_latex(group, backend_element) -> str:
@@ -1178,7 +1259,14 @@ class _GroupEngine:
         return engine_subgroup(self._to_engine(element))
 
     def _engine_subgroup_contains(self, element, engine_subgroup):
-        return self._to_engine(element) in engine_subgroup
+        # A matrix subgroup over a smaller ring (SL_n(ZZ) in GL_n(QQ)) does
+        # not coerce the elements of its containing group; it decides
+        # membership of their matrices.
+        match engine_subgroup:
+            case MatrixGroup_generic():
+                return self._to_engine(element).matrix() in engine_subgroup
+            case _:
+                return self._to_engine(element) in engine_subgroup
 
     def _from_subgroup_engine(self, engine_element):
         return self._from_engine(engine_element)
@@ -1326,7 +1414,12 @@ class _GroupElement(MultiplicativeGroupElement):
 
     def order(self):
         r"""The order of this element: an integer when finite, else the cardinality of ``<g>``."""
-        backend_order = self._backend().order()
+        engine = _engine_group(self.parent())
+        match engine:
+            case MatrixGroup_generic() if engine.base_ring() is QQ:
+                backend_order = _rational_matrix_order(self._backend().matrix())
+            case _:
+                backend_order = self._backend().order()
         if backend_order == infinity:
             return aleph(0)
         return _owned_engine_element(ZZ, ZZ(backend_order))
@@ -1559,7 +1652,7 @@ def _transported_subgroup(group, engine_subgroup):
     return subgroup
 
 
-def _integral_points_subgroup(group, engine_subgroup, ring, *, refinements=()):
+def _integral_points_subgroup(group, engine_subgroup, ring, *, refinements=(), description=None):
     r"""The subgroup of integral points ``G(ring)`` of ``group``, computed by ``engine_subgroup``.
 
     The construction records ``ring`` as its datum: a subgroup built here is
@@ -1577,12 +1670,13 @@ def _integral_points_subgroup(group, engine_subgroup, ring, *, refinements=()):
         _ambient=OwnedGroups(),
         _engine=(OwnedGroups(), _GroupEngine, _GroupElement),
         engine=engine_subgroup,
+        description=description,
         supergroup=group,
         integral_points_ring=ring,
     )
 
 
-def _generated_subgroup(group, engine_subgroup, generators):
+def _generated_subgroup(group, engine_subgroup, generators, description=None):
     r"""Return the subgroup of ``group`` generated by ``generators``, computed by ``engine_subgroup``."""
     return _object_of(
         Cat().meet(
@@ -1598,16 +1692,18 @@ def _generated_subgroup(group, engine_subgroup, generators):
         engine=engine_subgroup,
         supergroup=group,
         selected_subgroup_generators=generators,
+        description=description,
     )
 
 
-def _engine_subgroup(group, generators):
-    r"""Return the subgroup of ``group`` generated by ``generators``."""
+def _engine_subgroup(group, generators, description=None):
+    r"""Return the subgroup of ``group`` generated by ``generators``, named ``description`` when given."""
     selected = finite_ordered_set(tuple(group(generator) for generator in generators))
     return _generated_subgroup(
         group,
         group._engine_subgroup_from_generators(selected),
         selected,
+        description,
     )
 
 
@@ -1918,13 +2014,25 @@ def _SL(degree, ring, var="a"):
     # SL_n(ZZ) is constructed as the integral points of SL_n inside
     # GL_n(QQ): arithmeticity is a property of that subgroup (Mathlib
     # Subgroup.IsArithmetic), not an axiom of the abstract group.  SL_2(ZZ)
-    # is generated by S and T (Serre, A Course in Arithmetic, VII.1, Thm. 2).
-    if _owned_ring(ring) is ZZ:
-        return _integral_points_subgroup(
+    # is generated by S and T (Serre, A Course in Arithmetic, VII.1, Thm. 2),
+    # and SL_n(ZZ) by the elementary matrices, since ZZ is Euclidean; the
+    # engine's finite generating set is selected as the group generators.
+    if _owned_ring(ring) is _own_ring(ZZ):
+        engine = SL(int(degree), _engine_ring(ZZ), var=var)
+        group = _integral_points_subgroup(
             _GL(int(degree), _own_ring(QQ)),
-            SL(int(degree), _engine_ring(ZZ), var=var),
+            engine,
             _owned_ring(ring),
-            refinements=(OwnedGroups().FinitelyGeneratedAsMagma(),) if degree == 2 else (),
+            refinements=(OwnedGroups().FinitelyGeneratedAsMagma(),),
+            description=f"SL_{int(degree)}(ZZ)",
+        )
+        return group.select_group_generators(
+            lambda: finite_ordered_set(
+                tuple(
+                    group([[int(entry) for entry in row] for row in generator.matrix().rows()])
+                    for generator in engine.gens()
+                )
+            )
         )
     return _group_over_ring(SL, degree, ring, var=var)
 
@@ -1932,6 +2040,52 @@ def _SL(degree, ring, var="a"):
 def _Sp(degree, ring, var="a", invariant_form=None):
     from sage.groups.matrix_gps.catalog import Sp
 
+    # Sp_{2g}(ZZ) is the group of integral points of Sp_{2g} inside
+    # GL_{2g}(QQ) for the form J = [[0, 1_g], [-1_g, 0]], the form of the
+    # Siegel action Z |-> (AZ + B)(CZ + D)^{-1}.  It is generated by J and the
+    # translations [[1_g, S], [0, 1_g]] with S an integral symmetric matrix
+    # (Hua and Reiner, Trans. AMS 65 (1949); Klingen, Introductory Lectures on
+    # Siegel Modular Forms, Ch. I), so by J and the translations for S in the
+    # basis E_ii, E_ij + E_ji of Sym_g(ZZ).  Sage's Sp(2g, ZZ) has membership
+    # but no generators, so the generators are selected here.
+    if _owned_ring(ring) is _own_ring(ZZ) and invariant_form is None:
+        if degree not in ZZ or degree < 2 or ZZ(degree) % 2 != 0:
+            raise ValueError("Sp_{2g}(ZZ) requires an even positive degree 2g")
+        genus = int(degree) // 2
+
+        def block(upper_left, upper_right, lower_left, lower_right):
+            return [
+                *(upper_left[row] + upper_right[row] for row in range(genus)),
+                *(lower_left[row] + lower_right[row] for row in range(genus)),
+            ]
+
+        def square(entry):
+            return [[entry(row, column) for column in range(genus)] for row in range(genus)]
+
+        one = square(lambda row, column: int(row == column))
+        zero = square(lambda row, column: 0)
+        minus_one = square(lambda row, column: -int(row == column))
+        form = block(zero, one, minus_one, zero)
+        group = _integral_points_subgroup(
+            _GL(2 * genus, _own_ring(QQ)),
+            Sp(2 * genus, _engine_ring(ZZ), var=var, invariant_form=form),
+            _owned_ring(ring),
+            refinements=(OwnedGroups().FinitelyGeneratedAsMagma(),),
+            description=f"Sp_{2 * genus}(ZZ)",
+        )
+        translations = tuple(
+            block(
+                one,
+                square(lambda row, column, i=i, j=j: int({row, column} == {i, j})),
+                zero,
+                one,
+            )
+            for i in range(genus)
+            for j in range(i, genus)
+        )
+        return group.select_group_generators(
+            lambda: finite_ordered_set(tuple(group(matrix) for matrix in (form, *translations)))
+        )
     return _group_over_ring(Sp, degree, ring, var=var, invariant_form=invariant_form)
 
 
@@ -4874,29 +5028,9 @@ class OwnedGroups(CategoryPacketMethods, OwnedCategory):
             does from its selected generators, supplies this hook on its own
             class; this body is the answer when no realization decides.
 
-            A finite group is counted by its engine.  A free group on a basis
-            ``S`` is trivial for empty ``S`` and otherwise has
-            ``max(aleph_0, |S|)`` elements, its reduced words.  An infinite
-            finitely generated group is a quotient of a free group of finite
-            rank, so it is countably infinite.  A subcategory whose datum
-            determines more supplies its own answer.
+            The computation is :func:`_group_cardinality`.
             """
-            match self:
-                case _ if self in OwnedFiniteGroups():
-                    return cardinal(_finite_order(self))
-                case _ if self in GroupsWithChosenFreeBasis():
-                    basis_cardinality = self.free_basis().cardinality()
-                    if basis_cardinality == cardinal(0):
-                        return cardinal(1)
-                    return Cardinalities().supremum(aleph(0), basis_cardinality)
-                case _ if self in OwnedInfiniteGroups() and self in OwnedGroups().FinitelyGeneratedAsMagma():
-                    return aleph(0)
-                case _:
-                    assert False, (
-                        f"cannot compute the cardinality of the group {self}: it is not known to be finite, "
-                        f"it has no chosen free basis, and it is not known to be infinite and finitely "
-                        f"generated (it is in {self.category()})"
-                    )
+            return _group_cardinality(self)
 
         def order(self):
             r"""The set cardinality, read as an integer when finite."""
@@ -5134,8 +5268,9 @@ class OwnedGroups(CategoryPacketMethods, OwnedCategory):
                 lambda value: lifts[image_set(value)]
             )
 
-        def subgroup(self, generators):
-            return _engine_subgroup(self, generators)
+        def subgroup(self, generators, description=None):
+            r"""Return the subgroup of ``self`` generated by ``generators``, named ``description`` when given."""
+            return _engine_subgroup(self, generators, description)
 
         def predicate_subgroup(
             self,
@@ -5163,12 +5298,27 @@ class OwnedGroups(CategoryPacketMethods, OwnedCategory):
                 generating_morphism=generating_morphism,
             )
 
+        @RealizationHook
+        def _centralizer_construction(self, element):
+            r"""Supply a selected construction of ``Z_self(element)``, or None.
+
+            Protected construction contract under OWN-05. Only centralizer
+            calls this hook. A realization may return the centralizer
+            subgroup with a generating datum it selects (``O(L)`` glues it
+            from the cyclotomic summands of ``element``); None selects the
+            general predicate subgroup.
+            """
+            return None
+
         def centralizer(self, element):
             r"""Return the subgroup of elements commuting with ``element``."""
             from dzack_research.preamble.categories.group.predicate_subgroups import (
                 CentralizerSubgroups,
             )
 
+            selected = self._centralizer_construction(element)
+            if selected is not None:
+                return selected
             return CentralizerSubgroups(self)(element)
 
         @RealizationHook
@@ -5935,6 +6085,59 @@ class TopologicalGroups(OwnedCategory):
             )
 
             return True if self in ProfiniteGroups() else AtomicProposition("is_profinite", self)
+
+
+class LieGroups(OwnedCategory):
+    r"""Real Lie groups: group objects in the category of smooth manifolds.
+
+    A Lie group is a smooth manifold ``G`` with a group structure whose
+    multiplication ``G x G -> G`` and inversion ``G -> G`` are smooth; a
+    morphism is a smooth group homomorphism (Mathlib
+    ``Mathlib/Geometry/Manifold/Algebra/LieGroup.lean``, ``LieGroup``;
+    lean-categories ``LeanCategories/Topology/LieFunctorData.lean``,
+    ``SmoothLieGroupData``).  Helgason, *Differential Geometry, Lie Groups,
+    and Symmetric Spaces*, Ch. II, §1, states the definition with an
+    analytic manifold and an analytic map ``(s, t) -> s t^{-1}``.
+
+    Forgetting the group law gives the smooth manifold ``G``; forgetting the
+    smooth structure gives the topological group ``G`` with the manifold
+    topology, since smooth maps are continuous.  The two declarations name
+    these two immediate forgetful functors.  Both composites to ``Sets()``
+    return the same underlying set of ``G``, which is the join the
+    declaration states.
+    """
+
+    def an_object(self):
+        r"""The circle group ``SO(2)``."""
+        assert False, "an_object on LieGroups: not implemented"
+
+    def super_categories(self):
+        from dzack_research.preamble.categories.manifolds import SmoothManifolds
+
+        return [SmoothManifolds(), TopologicalGroups()]
+
+    @classmethod
+    def _repr_object_names(cls):
+        return "Lie groups"
+
+    def _call_(self, manifold, multiplication, inversion):
+        r"""Return the Lie group ``(G, m, i)`` on the smooth manifold ``G``.
+
+        ``multiplication`` is a smooth map ``m: G x G -> G`` and
+        ``inversion`` a smooth map ``i: G -> G`` satisfying the group axioms.
+        The construction stores the data and checks nothing.
+        """
+        assert False, "construction of an object of LieGroups: not implemented"
+
+    class ParentMethods:
+        def lie_algebra(self):
+            r"""Return ``Lie(G)``, the real Lie algebra of left-invariant vector fields on ``G``.
+
+            Its underlying vector space is the tangent space ``T_e G`` at the
+            identity (Helgason, Ch. II, §1).  This is the object part of the
+            Lie functor from ``LieGroups()`` to real Lie algebras.
+            """
+            assert False, "lie_algebra on LieGroups: not implemented"
 
 
 class GroupsWithChosenFreeBasis(OwnedCategory):
