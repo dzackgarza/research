@@ -11,7 +11,6 @@ from itertools import combinations
 from sage.categories.category_with_axiom import all_axioms
 from sage.combinat.root_system.coxeter_group import CoxeterGroup
 from sage.combinat.root_system.coxeter_matrix import CoxeterMatrix
-from sage.manifolds.manifold import Manifold as _SageManifold
 from sage.matrix.constructor import matrix as _engine_matrix
 from sage.matrix.special import identity_matrix as _engine_identity_matrix
 from sage.misc.cachefunc import cached_function, cached_method
@@ -401,6 +400,8 @@ class TopologicalManifolds(OwnedCategory):
         return self(1, "M_top")
 
     def _call_(self, dimension, name):
+        from sage.manifolds.manifold import Manifold as _SageManifold
+
         dimension = int(dimension)
         if dimension <= 0:
             raise ValueError(
@@ -745,6 +746,8 @@ class DifferentiableManifolds(OwnedCategory):
         return self(1, "M_C1", 1)
 
     def _call_(self, dimension, name, differentiability_degree):
+        from sage.manifolds.manifold import Manifold as _SageManifold
+
         dimension = int(dimension)
         degree = int(differentiability_degree)
         if dimension <= 0:
@@ -798,6 +801,8 @@ class SmoothManifolds(OwnedCategory):
         return self(1, "M_smooth")
 
     def _call_(self, dimension, name):
+        from sage.manifolds.manifold import Manifold as _SageManifold
+
         dimension = int(dimension)
         if dimension <= 0:
             raise ValueError(
@@ -835,6 +840,8 @@ class SmoothManifolds(OwnedCategory):
         adapter: SageManifolds' open subsets, charts and transition maps, the
         atlas of its ``Sphere``.
         """
+        from sage.manifolds.manifold import Manifold as _SageManifold
+
         dimension = int(dimension)
         if name is None:
             name = f"S^{dimension}"
@@ -1091,6 +1098,8 @@ class RiemannianManifolds(OwnedCategory):
             Satake diagram by the Iwasawa decomposition.  The orbit-space
             route above and the metric are not constructed.
             """
+            from sage.manifolds.manifold import Manifold as _SageManifold
+
             from dzack_research.preamble.categories.satake_diagrams import SatakeDiagrams
 
             assert satake_diagram in SatakeDiagrams(), (
@@ -1144,6 +1153,8 @@ class RiemannianManifolds(OwnedCategory):
             with ``s = sqrt((1 - q(y))/q(t)) > 0`` is a diffeomorphism
             ``t^perp_RR -> HH(C^+)``, since ``t^perp`` is negative definite.
             """
+            from sage.manifolds.manifold import Manifold as _SageManifold
+
             from dzack_research.preamble.categories.hyperbolic_geometry import (
                 HyperbolicSpaces,
             )
@@ -1557,6 +1568,8 @@ class ComplexManifolds(OwnedCategory):
         return self.affine_space(1, name="C")
 
     def _call_(self, dimension, name):
+        from sage.manifolds.manifold import Manifold as _SageManifold
+
         dimension = int(dimension)
         if dimension <= 0:
             raise ValueError(
@@ -1611,6 +1624,8 @@ class ComplexManifolds(OwnedCategory):
         Engine adapter: SageManifolds' open subsets, charts and transition
         maps, the pattern of its ``RealProjectiveSpace`` with complex field.
         """
+        from sage.manifolds.manifold import Manifold as _SageManifold
+
         dimension = int(dimension)
         if name is None:
             name = f"CP^{dimension}"
@@ -1954,6 +1969,8 @@ class ComplexManifolds(OwnedCategory):
             Its complex dimension is ``dim p_0 / 2``; the complex manifold has
             no chart until its Harish-Chandra realization is constructed.
             """
+            from sage.manifolds.manifold import Manifold as _SageManifold
+
             from dzack_research.preamble.categories.lattices import Lattices
             from dzack_research.preamble.categories.satake_diagrams import SatakeDiagrams
 

@@ -654,3 +654,30 @@ Edits to existing files are live; a new module needs the install again.
 direnv exec ~/research "$SAGE_BIN" -pip install --no-deps \
   --config-settings editable_mode=strict -e ~/gitclones/tree-sitter-sage
 ```
+
+
+### Loading SageManifolds while importing the preamble
+
+Measured 2026-10-16 with Sage 11.0.beta1. The specimen is one fresh
+process importing `dzack_research.preamble.all` after `sage.all`; it has no
+size parameter. An import-time profile of the pre-edit source attributed
+0.971 s cumulatively to `sage.manifolds.manifold`. Its imported `Manifold`
+constructor is used only inside the manifold construction adapters in
+`src/dzack_research/preamble/categories/manifolds.py`.
+
+Route chosen: import that same constructor inside each adapter that calls
+it, preserving the constructor arguments and all non-import statements.
+Two fresh uninstrumented runs after this change measured 1.774 s and
+2.828 s. These measurements do not establish a stable pass of the unchanged
+2 s suite startup ceiling. A subsequent native focused suite run reported
+1.78 s for startup with time gates on and executed the unchanged analytic
+disc-family specimen successfully in 3.79 s. The run then failed its
+0.3 s session budget for three selected tests before executing the other
+two specimens; it was not a passing suite. The native suite remains the
+acceptance gate.
+
+Reproduce from the research checkout with its native Sage Python launcher:
+
+```bash
+PYTHONPATH=src /home/dzack/.local/bin/sage-docker-python -c 'import sage.all; from sage.version import version; import time; start=time.perf_counter(); import dzack_research.preamble.all; print("Sage",version,"preamble import seconds",time.perf_counter()-start)'
+```
