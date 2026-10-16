@@ -9,7 +9,6 @@ from sage.categories.morphism import Morphism
 from sage.matrix.constructor import matrix as engine_matrix
 from sage.misc.cachefunc import cached_function, cached_method
 from sage.quadratic_forms.binary_qf import BinaryQF
-from sage.quadratic_forms.quadratic_form import QuadraticForm
 from sage.rings.integer_ring import ZZ as SageZZ
 from sage.structure.element import parent as element_parent
 
@@ -77,6 +76,7 @@ from dzack_research.preamble.tensors.tensor import (
     _engine_column_matrix_from_row_action,
     _engine_component_matrix,
     _engine_definite_isometry_matrix,
+    _engine_definite_orthogonal_group,
     _engine_row_action_matrix,
     tensor,
 )
@@ -2421,23 +2421,17 @@ class LatticeIsometryMor(LatticeEmbeddingMor, CoreMor):
         are transposed when converted to this Mor's column-image convention.
         Over ``QQ`` the Gram matrix cleared of denominators presents only the
         integral span of the chosen basis, whose finite group is not ``O(V)``.
+        The tensor adapter transports PARI's full scaled-dual group back to
+        the original basis; see ``TRAPS.md``, "Scaled-dual qfauto supplies
+        complete definite orthogonal groups".
         """
         lattice = self.domain()
         if lattice is not self.codomain():
             raise ValueError(f"the isometries {lattice} -> {self.codomain()} are not an orthogonal group O(L): domain and codomain are different lattices")
         self._assert_definite_over_integers("compute")
-        from sage.modules.free_quadratic_module_integer_symmetric import IntegralLattice
-
-        gram = _engine_component_matrix(lattice.gram_tensor()).change_ring(SageZZ)
-        signature = lattice.signature_pair()
-        if signature.first() == lattice.base_ring().zero() and signature.second() != lattice.base_ring().zero():
-            gram = -gram
-        engine = IntegralLattice(gram).orthogonal_group()
-        # PARI's ``qfauto`` (Plesken--Souvignier) returns |O(L)| with the
-        # generators; GAP would otherwise recompute the order of the matrix
-        # group by an orbit algorithm.  TRAPS.md records both wall times.
-        engine.gap().SetSize(SageZZ(QuadraticForm(SageZZ, 2 * gram).number_of_automorphisms()))
-        return engine
+        return _engine_definite_orthogonal_group(
+            _engine_component_matrix(lattice.gram_tensor()).change_ring(SageZZ)
+        )
 
     def _from_engine(self, _engine_element):
         r"""Transport one backend row-action isometry to a live automorphism."""

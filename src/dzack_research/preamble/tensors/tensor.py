@@ -1132,8 +1132,9 @@ def _engine_component_matrix(value):
 # back (``LatticeIsometryMor``, ``ModuleAutomorphismGroup`` and the module
 # engine adapter ``_flag_stabilizer_engine_data``).  Inputs are owned
 # morphisms or raw engine matrices produced by these functions; outputs are
-# raw engine matrices that the caller raises immediately.  Mathematical
-# code never receives them.
+# raw engine matrices, or a definite orthogonal-group engine whose matrices
+# the caller raises to live isometries. Engines stay private to the adapter;
+# mathematical code never receives them.
 
 
 def _engine_flag_adapted_rows(spans, engine_ring):
@@ -1251,6 +1252,44 @@ def _engine_definite_isometry_matrix(domain_gram, codomain_gram):
         return False
     dual_witness = codomain_basis * witness * domain_basis.inverse()
     return dual_witness.inverse().transpose().change_ring(ZZ)
+
+
+def _engine_definite_orthogonal_group(gram):
+    r"""Private definite ``O(L)`` engine for ``LatticeIsometryMor`` (``OWN-24``).
+
+    ``gram`` is a nonempty definite integral Gram matrix. Compute the full
+    automorphism group of an LLL-reduced integral multiple of its positive
+    dual form. If ``U`` is the dual basis change and ``T`` a column
+    automorphism there, ``S = U T U^-1`` is an original-basis dual
+    automorphism. The corresponding primal column action is ``S^-t``;
+    Sage's row action is ``S^-1``. This bijection transports all generators
+    of the dual group to generators of the full original group.
+
+    One quadratic form retains both PARI's generators and order. Sage's
+    native lattice group receives the converted generators in the original
+    ambient basis and keeps its usual invariant lattice and quotient data.
+    See ``TRAPS.md``, "Scaled-dual qfauto supplies complete definite
+    orthogonal groups", for the measured specimens and independent checks.
+    """
+    from sage.modules.free_quadratic_module_integer_symmetric import IntegralLattice
+    from sage.quadratic_forms.quadratic_form import QuadraticForm
+    from sage.rings.integer_ring import ZZ
+
+    sign = ZZ.one() if gram[0, 0] > 0 else -ZZ.one()
+    positive = sign * gram
+    dual = positive.inverse()
+    integral_dual = (dual.denominator() * dual).change_ring(ZZ)
+    basis = integral_dual.LLL_gram()
+    reduced = basis.transpose() * integral_dual * basis
+    form = QuadraticForm(ZZ, 2 * reduced)
+    basis_inverse = basis.inverse()
+    row_actions = [
+        (basis * generator.matrix().inverse() * basis_inverse).change_ring(ZZ)
+        for generator in form.automorphism_group().gens()
+    ]
+    engine = IntegralLattice(positive).orthogonal_group(gens=row_actions, is_finite=True)
+    engine.gap().SetSize(ZZ(form.number_of_automorphisms()))
+    return engine
 
 
 def _engine_general_linear_two_word(row_action):
