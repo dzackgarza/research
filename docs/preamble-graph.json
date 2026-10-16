@@ -1,6 +1,6 @@
 {
   "source": {
-    "fingerprint": "a8972ed5aeea3890ce8b11726649003d1e94f4c448b0a6ec91cf8282943a2ea9",
+    "fingerprint": "01b3c079f7e5c8b0ae33f260a3fff28b3544d91cad0a96191f54eae8213abeb3",
     "scope": "src/dzack_research/preamble/**/*.py",
     "basis": "live session; each category record states its sampled parameters in probed_as"
   },

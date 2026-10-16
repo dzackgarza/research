@@ -22706,7 +22706,7 @@ EXAMPLES::
     ((\mathbb{Z}^{2})^{*})^{\otimes 2}
 ```
 
-- **defined at** `src/dzack_research/preamble/tensors/tensor.py:2285`
+- **defined at** `src/dzack_research/preamble/tensors/tensor.py:2324`
 
 - **built by** `TensorModule(base_ring, upper_ranks, lower_ranks)`
 
@@ -22726,7 +22726,7 @@ dimensions and ``qs`` lower-index dimensions.  Hence vectors and covectors
 are different constructor calls even though both have one index.
 ```
 
-- **defined at** `src/dzack_research/preamble/tensors/tensor.py:2553`
+- **defined at** `src/dzack_research/preamble/tensors/tensor.py:2592`
 
 - **built by** `tensor(base_ring: sage.structure.parent.Parent, upper_ranks, lower_ranks, components=None, **kwds) -> dzack_research.preamble.tensors.tensor.Tensor`
 
