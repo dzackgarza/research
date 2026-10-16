@@ -684,3 +684,17 @@ Reproduce from the research checkout with its native Sage Python launcher:
 ```bash
 PYTHONPATH=src /home/dzack/.local/bin/sage-docker-python -c 'import sage.all; from sage.version import version; import time; start=time.perf_counter(); import dzack_research.preamble.all; print("Sage",version,"preamble import seconds",time.perf_counter()-start)'
 ```
+
+### Session assignment recognition scanned unrelated assignments
+
+Measured 2026-10-16 with Sage 11.0.beta1, pytest 9.0.2 and tree-sitter-sage at `9d7901bbdb5983fa6f47c88c275904c7d6012b4a`. The full native inventory contained 1410 files (1405 Sage sessions and five Python files), collecting 19205 items.
+A collection-only cProfile run through the native Sage collector attributed 41.525 s cumulatively to `_has_session_star_import` within 42.031 s in `_lower_session_assignment`; instrumented collection exceeded the unchanged 30 s ceiling.
+The rule scanned the entire syntax tree before asking whether the assignment used any session name.
+
+Route chosen: test the assignment-local shape and session-name predicate before the pure whole-source star-import predicate in `preamble/language_runtime.py`; preserve the delegated research assignment operation.
+With the actual preamble installed, implicit products, both registered extension tables and all 532 session names, alternating the old and new rules over all 1410 raw files produced byte-identical Python output.
+Total preparsing times in that diagnostic process were 19.812 s for the old order and 6.529 s for the new order.
+These are diagnostic measurements, not a passing full suite.
+
+The comparison command was the native Sage Python launcher running `/home/dzack/research-collection-profile/compare_assignment_order.py` with `PYTHONPATH=src` and the checkout's `SAGE_STARTUP_FILE`; its inventory, old/new rule extraction and raw output are retained beside it.
+Reproduce collection through `just -f /home/dzack/ai-review-ci/justfiles/sage.just -d . _sage-pytest`; the unchanged native budget and assertions decide acceptance.

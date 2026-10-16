@@ -175,8 +175,8 @@ def _lower_session_assignment(node: Node, context: Context) -> str | None:
     """
     if (
         _SESSION_NAMES
-        and _has_session_star_import(node, context)
         and _assignment_uses_session_name(node, context)
+        and _has_session_star_import(node, context)
     ):
         return splice(node, context)
     return _RESEARCH_ASSIGNMENT(node, context)
