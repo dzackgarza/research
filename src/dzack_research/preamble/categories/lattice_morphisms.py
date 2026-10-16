@@ -76,6 +76,7 @@ from dzack_research.preamble.tensors.tensor import (
     _engine_binary_form_pullback,
     _engine_column_matrix_from_row_action,
     _engine_component_matrix,
+    _engine_definite_isometry_matrix,
     _engine_row_action_matrix,
     tensor,
 )
@@ -2965,7 +2966,12 @@ class LatticeIsometryMor(LatticeEmbeddingMor, CoreMor):
         citation of what established nonemptiness.  No isometry is
         constructed here; :meth:`an_element` constructs one on request.
 
-        After the invariant obstructions the decision compares the owned
+        For definite lattices, after the elementary invariant obstructions,
+        the exact equivalence search of :meth:`_witness_matrix` decides and
+        retains its witness [CS99, Ch. 15, §10-§11, l.12775, l.12905].
+        It needs neither the discriminant module nor the genus.
+
+        For indefinite lattices the decision compares the owned
         genera, ``L.genus() == M.genus()`` (equal signature and canonical
         ``ZZ_p``-symbols at every ``p | 2d``)
         [CS99, Ch. 15, §7, Thms 9-10; extraction
@@ -2980,10 +2986,7 @@ class LatticeIsometryMor(LatticeEmbeddingMor, CoreMor):
           adapter ``integer_lattices_are_isometric``;
         - indefinite, rank 2: comparison of the cycles of reduced binary
           forms [CS99, Ch. 15, §3.3, l.11569; Thm 1, l.11482], whose walk
-          yields the equivalence matrix, cached by :meth:`_witness_matrix`;
-        - definite: the exact equivalence search of :meth:`_witness_matrix`
-          (PARI ``qfisom``) decides and retains its witness
-          [CS99, Ch. 15, §10-§11, l.12775, l.12905].
+          yields the equivalence matrix, cached by :meth:`_witness_matrix`.
         """
         domain = self.domain()
         codomain = self.codomain()
@@ -3013,31 +3016,28 @@ class LatticeIsometryMor(LatticeEmbeddingMor, CoreMor):
             return (True, None)
         if domain.discriminant() != codomain.discriminant():
             return (True, None)
+        signature = domain.signature_pair()
+        if signature.first() == 0 or signature.second() == 0:
+            if self._witness_matrix() is False:
+                return (True, None)
+            return (False, "the exact equivalence search found an isometry [CS99, Ch. 15, §10-§11]")
         if domain.discriminant_module().invariant_factors() != codomain.discriminant_module().invariant_factors():
             return (True, None)
 
         if domain.genus() != codomain.genus():
             return (True, None)
 
-        signature = domain.signature_pair()
-        definite = signature.first() == 0 or signature.second() == 0
-        match definite, int(rank.finite_value()) >= 3:
-            case False, True:
+        match int(rank.finite_value()) >= 3:
+            case True:
                 if domain.genus().spinor_genus_count() == domain.base_ring().one():
                     return (False, "one genus with one spinor genus is one class [CS99, Ch. 15, Thm 14]")
                 if lattice_engines.isometric_within_genus(domain, codomain):
                     return (False, "one spinor genus [CS99, Ch. 15, Thms 14-15]")
                 return (True, None)
-            case False, False:
+            case False:
                 if self._witness_matrix() is False:
                     return (True, None)
                 return (False, "equivalent in the cycle classification of binary forms [CS99, Ch. 15, §3.3]")
-            case True, _:
-                # The isometry test itself (PARI qfisom) decides emptiness and
-                # retains the witness; |O(L)| is not needed.
-                if self._witness_matrix() is False:
-                    return (True, None)
-                return (False, "the exact equivalence search found an isometry [CS99, Ch. 15, §10-§11]")
 
     @cached_method
     def _engine_grams(self):
@@ -3051,20 +3051,19 @@ class LatticeIsometryMor(LatticeEmbeddingMor, CoreMor):
     def _witness_matrix(self):
         r"""The equivalence matrix the deciding search produces, or ``False`` when it finds none.
 
-        Private engine data, for a definite pair (Sage's exact equivalence
-        search, PARI ``qfisom``) or an indefinite binary pair (the cycle
+        Private engine data, for a definite pair (PARI ``qfisom`` on the
+        scaled dual forms, converted by the tensor adapter back to the
+        original Gram matrices) or an indefinite binary pair (the cycle
         walk of :func:`_binary_indefinite_isometry_matrix`).  Its columns
         are the coordinates of the images of the domain generators.
+        The measured engine specimen is recorded in ``TRAPS.md``,
+        "Integral isometries of scaled dual forms convert by inverse transpose".
         """
         domain_gram, codomain_gram = self._engine_grams()
         signature = self.domain().signature_pair()
         positive, negative = signature.first(), signature.second()
         if positive == 0 or negative == 0:
-            sign = SageZZ.one() if negative == 0 else -SageZZ.one()
-            return QuadraticForm(SageZZ, 2 * sign * codomain_gram).is_globally_equivalent_to(
-                QuadraticForm(SageZZ, 2 * sign * domain_gram),
-                return_matrix=True,
-            )
+            return _engine_definite_isometry_matrix(domain_gram, codomain_gram)
         assert int(self.domain().module_rank()) == 2, (
             f"an equivalence search between {self.domain()} and {self.codomain()} is run here only for a definite or a binary pair"
         )

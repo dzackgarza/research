@@ -1211,6 +1211,48 @@ def _engine_column_matrix_from_row_action(row_action):
     return row_action.transpose()
 
 
+def _engine_definite_isometry_matrix(domain_gram, codomain_gram):
+    r"""Private definite-isometry adapter for ``LatticeIsometryMor`` (``OWN-24``).
+
+    Inputs are definite integral Gram matrices ``G`` and ``H`` of the same sign.
+    Return the integral column matrix ``P`` with ``P^t H P = G``, or
+    ``False`` when PARI's exact equivalence search finds none.
+
+    Run ``qfisom`` on integral multiples of the dual forms. PARI enumerates
+    vectors up to the largest diagonal entry; a long primitive direction in
+    the primal lattice can make that enumeration expensive even after LLL.
+    The common denominator clears both inverse forms without changing their
+    integral equivalence problem. Both LLL transformations are unimodular.
+
+    If ``U`` and ``V`` reduce ``c G^-1`` and ``c H^-1`` and PARI returns
+    ``T`` between the reduced forms, then ``S = V T U^-1`` satisfies
+    ``S^t H^-1 S = G^-1``. Hence ``P = S^-t`` satisfies the original Gram
+    equation and is integral unimodular. The dual operation is involutive,
+    so absence of a dual isometry also decides absence of a primal one.
+    All coordinate changes stay inside this tensor engine boundary.
+    """
+    from sage.quadratic_forms.quadratic_form import QuadraticForm
+    from sage.rings.integer_ring import ZZ
+
+    sign = ZZ.one() if domain_gram[0, 0] > 0 else -ZZ.one()
+    domain_dual = sign * domain_gram.inverse()
+    codomain_dual = sign * codomain_gram.inverse()
+    scale = domain_dual.denominator().lcm(codomain_dual.denominator())
+    domain_dual = (scale * domain_dual).change_ring(ZZ)
+    codomain_dual = (scale * codomain_dual).change_ring(ZZ)
+    domain_basis = domain_dual.LLL_gram()
+    codomain_basis = codomain_dual.LLL_gram()
+    reduced_domain = domain_basis.transpose() * domain_dual * domain_basis
+    reduced_codomain = codomain_basis.transpose() * codomain_dual * codomain_basis
+    witness = QuadraticForm(ZZ, 2 * reduced_codomain).is_globally_equivalent_to(
+        QuadraticForm(ZZ, 2 * reduced_domain), return_matrix=True
+    )
+    if witness is False:
+        return False
+    dual_witness = codomain_basis * witness * domain_basis.inverse()
+    return dual_witness.inverse().transpose().change_ring(ZZ)
+
+
 def _engine_general_linear_two_word(row_action):
     r"""Private engine adapter (`OWN-05`, `OWN-06`, `OWN-24`): an element of ``GL_2(ZZ)`` as a word.
 

@@ -452,6 +452,55 @@ An indefinite genus of rank at least 3 with one spinor genus is one class; other
 The wall time of the whole partition as a function of the number of lattices is untested.
 Depends on this: `Lattices(ZZ).isometry_classes`, and through it lattice-db duplicate detection.
 
+### Integral isometries of scaled dual forms convert by inverse transpose
+
+For integral definite Gram matrices `G,H` of the same sign, let `c` clear both inverse-form denominators. An integral unimodular `S` with `S^t H^-1 S = G^-1` gives the primal isometry `P = S^-t`, satisfying `P^t H P = G`. Thus PARI `qfisom` on LLL-reduced `c G^-1,c H^-1`, made positive by their common sign, decides the original integral isometry problem and returns a witness in the original bases after this conversion.
+
+SageMath 11.0.beta1, 2026-10-16, default PARI stack, one process: the adapter on the rank-9 pair below took 0.077 s for the negative-definite pair on its first call and 0.013 s for the positive-definite pair on its second call. Both returned integral unimodular matrices satisfying the original Gram equation. These timings include inversion, denominator clearing, LLL, `qfisom`, and witness conversion. The rank-2 nonisometric pairs of determinant 20 below returned `False` in both signs; their times were not measured. These specimens establish the output convention, not a general cost curve.
+
+Route chosen: `LatticeIsometryMor._witness_matrix` calls `_engine_definite_isometry_matrix` in `preamble/tensors/tensor.py`. Definite emptiness uses that exact decision before constructing a discriminant module or genus. The tensor adapter owns all basis changes and inverse transposes; the lattice owner reconstructs the semantic isometry.
+
+Reproduce from this repository root: save the following as `.tmp/dual-isometry-probe.sage` and run `PYTHONPATH=src sage .tmp/dual-isometry-probe.sage`.
+
+```python
+import time
+from sage.all import matrix, ZZ
+from dzack_research.preamble.tensors.tensor import _engine_definite_isometry_matrix
+
+G = matrix(ZZ, [
+    [-32, -31, 8, -4, 4, 4, 4, 0, 4],
+    [-31, -32, 8, -4, 4, 4, 4, 0, 4],
+    [8, 8, -4, 1, -1, -1, -1, 0, -2],
+    [-4, -4, 1, -2, 1, 0, 1, -1, 0],
+    [4, 4, -1, 1, -2, -1, 0, 0, 0],
+    [4, 4, -1, 0, -1, -2, 0, 0, -1],
+    [4, 4, -1, 1, 0, 0, -2, 1, -1],
+    [0, 0, 0, -1, 0, 0, 1, -2, 0],
+    [4, 4, -2, 0, 0, -1, -1, 0, -2],
+])
+H = matrix(ZZ, [
+    [-72, -47, 12, -6, 6, 6, 6, 24, 6],
+    [-47, -32, 8, -4, 4, 4, 4, 16, 4],
+    [12, 8, -4, 1, -1, -1, -1, -4, -2],
+    [-6, -4, 1, -2, 1, 0, 1, 1, 0],
+    [6, 4, -1, 1, -2, -1, 0, -2, 0],
+    [6, 4, -1, 0, -1, -2, 0, -2, -1],
+    [6, 4, -1, 1, 0, 0, -2, -1, -1],
+    [24, 16, -4, 1, -2, -2, -1, -10, -2],
+    [6, 4, -2, 0, 0, -1, -1, -2, -2],
+])
+for sign in (1, -1):
+    start = time.monotonic()
+    P = _engine_definite_isometry_matrix(sign * G, sign * H)
+    assert P is not False and P.base_ring() is ZZ and abs(P.det()) == 1
+    assert P.transpose() * H * P == G
+    print(sign, time.monotonic() - start)
+A = matrix(ZZ, [[2, 0], [0, 10]])
+B = matrix(ZZ, [[4, 2], [2, 6]])
+for sign in (1, -1):
+    assert _engine_definite_isometry_matrix(sign * A, sign * B) is False
+```
+
 ### `IntegralLattice.short_vectors` enumerates a rank-8 shell of 66,805 vectors in about a second; a preamble element per vector costs about 2 ms
 
 `IntegralLattice(G).short_vectors(n)` returns every vector of norm below `n`, grouped by norm, through fplll.
