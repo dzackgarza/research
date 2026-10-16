@@ -455,15 +455,25 @@ def _engine_subgroup_admits(subgroup, element) -> bool:
 
 def _engine_cosets(group, subgroup, side):
     r"""Return the cosets of ``subgroup`` on ``side``, each an ordered set of elements."""
+    from sage.groups.libgap_wrapper import ParentLibGAP
+
     engine = _engine_group(group)
-    assert _encodes_as_permutations(engine), (
-        f"the cosets of {subgroup} in {group} cannot be listed: cosets are enumerated only in permutation groups, "
-        f"and {group} is not a permutation group"
-    )
     # The owned coset gH = {g h} is {h *_engine g} when the engine law is
     # the owned law reversed: the engine's coset on the other side.
     engine_side = {"left": "right", "right": "left"}[side] if _law_reversed(group) else side
-    backend_cosets = engine.cosets(_engine_group(subgroup), side=engine_side)
+    match engine:
+        case _ if _encodes_as_permutations(engine):
+            backend_cosets = engine.cosets(_engine_group(subgroup), side=engine_side)
+        case ParentLibGAP():
+            # GAP lists right cosets Hg; the left coset gH is the elementwise
+            # inverse of the right coset H g^{-1}.
+            right = [[engine(x) for x in coset.AsList()] for coset in engine.gap().RightCosets(_engine_group(subgroup).gap())]
+            backend_cosets = right if engine_side == "right" else [[x.inverse() for x in coset] for coset in right]
+        case _:
+            assert False, (
+                f"the cosets of {subgroup} in {group} cannot be listed: cosets are enumerated in permutation "
+                f"groups and GAP-based groups, and the engine of {group} is {engine}"
+            )
     coset_positions = Sets.Δ[len(backend_cosets) - 1]
 
     def own_coset(backend_members):

@@ -491,22 +491,6 @@ function number_field_witt_index(defining_coefficients, gram_entries)
     return div(nrows(hyperbolic), 2)
 end
 
-function centralizer_discriminant_image(gram_entries, isometry_entries)
-    gram = _zz_matrix(gram_entries)
-    lattice = integer_lattice(; gram = change_base_ring(QQ, gram))
-    isometry = _zz_matrix(isometry_entries)
-    lattice_with_isometry = integer_lattice_with_isometry(
-        lattice,
-        change_base_ring(QQ, isometry);
-        check = true,
-    )
-    invariant_rank = nrows(basis_matrix(invariant_lattice(lattice_with_isometry)))
-    coinvariant_rank = nrows(basis_matrix(coinvariant_lattice(lattice_with_isometry)))
-    image, _ = image_centralizer_in_Oq(lattice_with_isometry)
-    generators = [matrix(generator) for generator in gens(image)]
-    return [generators, order(image), invariant_rank, coinvariant_rank]
-end
-
 function even_unimodular_primitive_embedding(gram_entries, positive, negative)
     gram = _zz_matrix(gram_entries)
     source = integer_lattice(; gram = change_base_ring(QQ, gram))
@@ -680,33 +664,6 @@ class _OscarLatticeAdapter:
         if not 0 <= 2 * index <= engine_gram.nrows():
             raise ArithmeticError(f"Hecke computed Witt index {index} for the form {gram} over {field}, but a Witt index r satisfies 0 <= 2r <= the dimension")
         return index
-
-    def centralizer_discriminant_image(self, gram, isometry):
-        result = self._bridge().call(
-            "DzackResearchOscarLatticeAdapter.centralizer_discriminant_image",
-            _integer_engine_matrix(gram),
-            _engine_row_action_matrix(isometry).change_ring(SageZZ),
-        )
-        if not isinstance(result, list) or len(result) != 4:
-            raise RuntimeError(f"the image of the centralizer of {isometry} in O(A_L) for the form {gram} came back from OSCAR as {result!r}, not a list of four entries")
-        engine_generators, order, invariant_rank, coinvariant_rank = result
-        generators = tuple(
-            tensor.matrix(
-                SageZZ,
-                generator.nrows(),
-                generator.ncols(),
-                tuple(SageZZ(entry) for entry in generator.list()),
-            )
-            for generator in engine_generators
-        )
-        if any(generator.tensor_shape()[0] != generator.tensor_shape()[1] for generator in generators):
-            raise ArithmeticError(f"OSCAR returned generators {generators} for the image of the centralizer of {isometry} in O(A_L), and some are not square matrices")
-        return (
-            generators,
-            SageZZ(order),
-            SageZZ(invariant_rank),
-            SageZZ(coinvariant_rank),
-        )
 
     def even_unimodular_primitive_embedding(self, gram, positive, negative):
         result = self._bridge().call(

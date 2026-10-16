@@ -1244,15 +1244,6 @@ class TorsionFormOrthogonalGroup(CategoricalMor):
             )
         return normalized_form.module_category().Mor(normalized_form, normalized_form)(images)
 
-    def _from_engine_matrix(self, engine_matrix):
-        r"""Cross one private engine matrix to an owned form automorphism.
-
-        Implementation endpoint of
-        :func:\`_torsion_form_automorphism_from_engine_matrix\`.  No
-        engine-group parent escapes this object.
-        """
-        return self._from_engine(self._engine_group()(engine_matrix))
-
     def _transported_map(self, engine_automorphism):
         r"""Return ``n^{-1} a n`` on the form, for the normalization ``n`` and engine automorphism ``a``."""
         normalization = self.normalization_isometry()
@@ -1437,24 +1428,6 @@ class TorsionFormOrthogonalGroup(CategoricalMor):
 
     def _repr_(self):
         return f"Orthogonal group of {self.domain()}"
-
-
-def _torsion_form_automorphism_from_engine_matrix(orthogonal_group, engine_matrix):
-    r"""Raise one exact backend matrix to an owned torsion-form automorphism.
-
-    Protected torsion-form contract (\`OWN-05\`--\`OWN-07\`).  The
-    permitted caller is the lattice centralizer-image adapter, which receives
-    exact matrices from OSCAR in the common Smith-generator row convention.
-    The matrix is consumed by this torsion-form owner and the returned value is
-    an owned automorphism; neither the private orthogonal-group parent nor an
-    engine element leaves this dispatcher.
-    """
-    if not isinstance(orthogonal_group, TorsionFormOrthogonalGroup):
-        raise TypeError(
-            f"an automorphism matrix is interpreted only in the orthogonal group of a torsion form, "
-            f"but {orthogonal_group} is not one"
-        )
-    return orthogonal_group._from_engine_matrix(engine_matrix)
 
 
 def _torsion_form_automorphism_group(form, *, quadratic: bool):

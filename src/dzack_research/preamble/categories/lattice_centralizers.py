@@ -1288,11 +1288,14 @@ def _arithmetic_centralizer_group_generators(centralizer):
     - Two or more summands: ``Z`` is glued from the component centralizers
       ``Z_{O(L_d)}(f_d)`` by
       :meth:`CyclotomicDecomposition.glued_centralizer_generators`.
+    - One summand with ``d > 2`` and ``rank L = phi(d)``: a hermitian lattice
+      of rank one, whose unitary group is the roots of unity ``<-1, f>``.
     - One summand with ``d > 2`` in an indefinite ``L``: ``L`` is a hermitian
       lattice over ``ZZ[zeta_d]`` with ``f`` acting by ``zeta_d``, and no
       route computes the generators of its unitary group (port #18,
       2026-10-15).  That frontier asserts.
     """
+    from sage.arith.misc import euler_phi
     from sage.rings.infinity import Infinity
 
     from dzack_research.preamble.categories.group.groups import (
@@ -1317,6 +1320,11 @@ def _arithmetic_centralizer_group_generators(centralizer):
             generators = _finite_group_centralizer_generators(group, isometry)
         case (_, _, *_):
             generators = decomposition.glued_centralizer_generators()
+        case (divisor,) if lattice.module_rank() == euler_phi(divisor):
+            # Hermitian rank one: Z(f) is the group of norm-one units of the
+            # maximal order ZZ[zeta_d] acting on L, the roots of unity <-1, f>
+            # (OSCAR image_centralizer_in_Oq, branch rank(L) == degree(chi)).
+            generators = (group(lambda label: -lattice.module_generator(label)), group(isometry))
         case (divisor,):
             assert False, (
                 f"the centralizer of {isometry} in {group} is the unitary group of {lattice} "

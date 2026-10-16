@@ -516,7 +516,7 @@ class FiniteOrderedSets(OwnedCategory):
                     if self.cardinality() != other.cardinality():
                         return False
                     return conjunction(
-                        True if left is right else left == right
+                        True if left is right else _point_equality(left, right)
                         for left, right in zip(self, other, strict=True)
                     )
                 case _:
@@ -754,3 +754,17 @@ def finite_ordered_set[PointT](
 ) -> FiniteOrderedSets().ObjectType:
     r"""The finite ordered set a finite set or finitely many points present."""
     return FiniteOrderedSets()(elements)
+
+
+def _point_equality(left, right):
+    r"""Equality of two points, with Sage's symbolic equations read as their structural decision.
+
+    ``left == right`` for a symbolic variable ``e_0`` and an integer is the
+    symbolic equation ``e_0 == 0`` rather than a truth value; Sage decides it
+    by ``bool`` (structurally, ``False`` for a free variable), which is the
+    equality of the two points.
+    """
+    from sage.symbolic.expression import Expression
+
+    result = left == right
+    return bool(result) if isinstance(result, Expression) else result
