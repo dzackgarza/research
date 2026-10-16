@@ -9,14 +9,11 @@ represented atlas transition.
 from itertools import combinations
 
 from sage.categories.category_with_axiom import all_axioms
-from sage.combinat.root_system.coxeter_group import CoxeterGroup
-from sage.combinat.root_system.coxeter_matrix import CoxeterMatrix
-from sage.manifolds.manifold import Manifold as _SageManifold
 from sage.matrix.constructor import matrix as _engine_matrix
 from sage.matrix.special import identity_matrix as _engine_identity_matrix
 from sage.misc.cachefunc import cached_function, cached_method
+from sage.misc.lazy_import import lazy_import
 from sage.rings.infinity import Infinity
-from sage.rings.qqbar import QQbar as SageQQbar
 from sage.structure.element import Element
 from sage.structure.element import parent as element_parent
 from sage.structure.parent import Parent
@@ -54,6 +51,10 @@ from dzack_research.preamble.owned_category import _object_of
 from dzack_research.preamble.owned_category_bases import CategoryWithAxiom
 from dzack_research.preamble.rings.real import RR
 from dzack_research.preamble.categories.abstract_categories.mor_foundation import object_level
+
+# SageManifolds is used only when an owned manifold is actually realized, not
+# when the category is imported into a fresh mathematical session.
+lazy_import("sage.manifolds.manifold", "Manifold", as_="_SageManifold")
 
 for _manifold_axiom in ("GloballySymmetric", "BoundedSymmetric"):
     if _manifold_axiom not in all_axioms:
@@ -277,6 +278,9 @@ def _engine_positive_definite(hermitian):
 
 def _engine_positive_root_count(diagram, vertices):
     r"""``|Phi_X^+|`` for the subdiagram on ``vertices``: the length of the longest element of ``W_X``."""
+    from sage.combinat.root_system.coxeter_group import CoxeterGroup
+    from sage.combinat.root_system.coxeter_matrix import CoxeterMatrix
+
     from dzack_research.preamble.categories.coxeter_diagrams import (
         _engine_coxeter_matrix_entry,
     )
@@ -1248,6 +1252,8 @@ def _is_zero_rational_function(expression):
     Engine adapter: the numerator of the normalized symbolic expression is
     read as a polynomial with exact coefficients in ``QQbar``.
     """
+    from sage.rings.qqbar import QQbar as SageQQbar
+
     return _engine_manifold_expression(expression).numerator().polynomial(SageQQbar).is_zero()
 
 

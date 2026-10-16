@@ -68,6 +68,12 @@ def test_the_double_cosets_of_gamma_zero_two_are_its_two_cusps():
 
     general_linear.select_left_cosets(general_linear.finite_index_left_cosets(gamma_zero_two, 6))
 
+    cosets = general_linear.right_cosets(gamma_zero_two)
+    projection = cosets.right_coset_projection()
+    section = cosets.right_coset_section()
+    assert cosets.cardinality() == cardinal(6)
+    assert all(projection(section(coset)) == coset for coset in cosets)
+
     assert general_linear.double_cosets(gamma_zero_two, line_stabilizer).cardinality() == cardinal(2)
 
 

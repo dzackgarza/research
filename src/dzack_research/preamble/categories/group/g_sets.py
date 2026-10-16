@@ -77,10 +77,18 @@ def _orbit_schreier_morphism(orbit, word_section, augmentation):
     from dzack_research.preamble.categories.sets.set_categories import finite_ordinal_set
 
     free = augmentation.domain()
-    words = tuple(
-        (~word_section(orbit.act(augmentation(generator), point))) * generator * word_section(point)
-        for point in orbit
+    # The orbit representation already supplies the action of each selected
+    # generator. Read that arrow once, then evaluate it on every orbit point;
+    # rebuilding it per point needlessly repeats the actual group morphism
+    # (and its lattice-isometry source admission) for the same generator.
+    steps = tuple(
+        (generator, orbit.action_of(augmentation(generator)))
         for generator in free.group_generators()
+    )
+    words = tuple(
+        (~word_section(permutation(point))) * generator * word_section(point)
+        for point in orbit
+        for generator, permutation in steps
     )
     labels = finite_ordinal_set(len(words))
     source = OwnedGroups.Free(index_set=labels)
@@ -612,6 +620,18 @@ class LeftCosetGSets(OwnedParameterizedCategory):
         @cached_method
         def right_coset_section(self):
             r"""The right-coset transversal ``p |-> t_p^-1``: ``H t_p^-1`` is the right coset presented by ``p``."""
+            if self._coset_word_section is not None:
+                # The selected representatives are words s(p) in F, with
+                # augmentation pi:F -> G. Invert before applying pi: the
+                # composite pi * inverse_F * s retains a witness that each
+                # result lies in the generated group G. Inverting pi(s(p))
+                # with a fresh Sets arrow instead discards that witness and
+                # asks undecidable membership in an infinite subgroup.
+                augmentation = self._coset_augmentation
+                words = augmentation.domain()
+                inversion = Sets().Mor(words, words)(lambda word: ~word)
+                identify = Sets().Mor(self, self._coset_action)(lambda point: point)
+                return augmentation * inversion * self._coset_word_section * identify
             section = self.representative_map()
             return Sets().Mor(self, self.acting_group())(lambda point: ~section(point))
 
