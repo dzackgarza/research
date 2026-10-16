@@ -299,6 +299,7 @@ class FiniteGSets(CategoryPacketMethods, OwnedParameterizedCategory):
             r"""Return the chosen action as the group morphism ``G -> Sym(X)``."""
             return self._permutation_representation
 
+        @cached_method
         def action_of(self, group_element):
             r"""Evaluate the retained group map to obtain the permutation of ``X``.
 
@@ -306,6 +307,11 @@ class FiniteGSets(CategoryPacketMethods, OwnedParameterizedCategory):
             a supplied word in a generated subgroup retains that premise when
             its element is represented in the containing group; evaluating the
             action does not ask the subgroup's membership problem again.
+
+            The retained action is fixed, so each group element determines
+            one map. Reuse it when an orbit search applies the same generator
+            to successive points, rather than reconstructing its permutation
+            of the entire point set at each step.
             """
             permutation = self.permutation_representation()(group_element)
             return Sets().Mor(self, self)(

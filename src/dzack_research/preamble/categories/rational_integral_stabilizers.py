@@ -212,10 +212,20 @@ class _FiniteIntegralRepresentation(SageObject):
         return tuple(section(point) for point in self.g_set())
 
     def transporter_to(self, submodule):
+        r"""Evaluate one orbit word carrying the selected lattice to ``submodule``.
+
+        A single witness needs the section of the finite orbit, not generators
+        of its point stabilizer. The free-word action retains that section;
+        its augmentation evaluates the witness in the supplied rational group.
+        """
         position = self._position_of(submodule)
         if position is None:
             return None
-        return self.orbit_section()(self.g_set().point_set()(_owned_integers()(position)))
+        points = self._word_orbit.point_set()
+        word = self._word_orbit.transporter_witness(
+            points(_owned_integers().zero()), points(_owned_integers()(position))
+        )
+        return None if word is None else self.generating_augmentation()(word)
 
     def _selected_point(self):
         return self.g_set().point_set()(_owned_integers().zero())

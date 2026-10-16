@@ -2981,11 +2981,8 @@ class LatticeIsometryMor(LatticeEmbeddingMor, CoreMor):
         - indefinite, rank 2: comparison of the cycles of reduced binary
           forms [CS99, Ch. 15, §3.3, l.11569; Thm 1, l.11482], whose walk
           yields the equivalence matrix, cached by :meth:`_witness_matrix`;
-        - definite: a genus whose mass ``sum_i 1/|O(L_i)|``
-          [Conway--Sloane, *Low-dimensional lattices IV*, eq. (1);
-          ``references/literature/lattice-research/conway1988mass.md``
-          l.13-16] equals ``1/|O(L)|`` is the one class of ``L``; otherwise
-          the exact equivalence search of :meth:`_witness_matrix` decides
+        - definite: the exact equivalence search of :meth:`_witness_matrix`
+          (PARI ``qfisom``) decides and retains its witness
           [CS99, Ch. 15, §10-§11, l.12775, l.12905].
         """
         domain = self.domain()
@@ -3036,9 +3033,8 @@ class LatticeIsometryMor(LatticeEmbeddingMor, CoreMor):
                     return (True, None)
                 return (False, "equivalent in the cycle classification of binary forms [CS99, Ch. 15, §3.3]")
             case True, _:
-                order = domain.orthogonal_group().cardinality()
-                if domain.genus().mass() * domain.base_ring().fraction_field()(order) == 1:
-                    return (False, "a genus of mass 1/|O(L)| is one class [Conway--Sloane, Low-dimensional lattices IV, eq. (1)]")
+                # The isometry test itself (PARI qfisom) decides emptiness and
+                # retains the witness; |O(L)| is not needed.
                 if self._witness_matrix() is False:
                     return (True, None)
                 return (False, "the exact equivalence search found an isometry [CS99, Ch. 15, §10-§11]")
