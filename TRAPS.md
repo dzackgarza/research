@@ -467,6 +467,48 @@ assert MatrixGroup([g.matrix().change_ring(GF(3)) for g in engine.gens()]).order
 
 Depends on this: `LatticeIsometryMor._engine_group`, hence definite `O(L)` generators and cardinality, and the indefinite recursion's perpendicular-group consumers.
 
+### Repeated integral preimages retain the fixed coordinate problem
+
+`ModuleMorphismMethods._preimage_through_the_extension_framing` formerly rebuilt a denominator-cleared morphism for every target, including the target in the denominator calculation.
+Its finite-free preimage path then recomputed the same Smith normalization.
+The frozen E10 reflection case `r_-1` timed out at 1813.56 s in invariant-module containment for `-e_0-12e_1 -> -12e_0-e_1`, after the separate definite-group overflow had been repaired.
+This is a total consumer time, not an isolated containment timing.
+
+Route chosen: retain the denominator-cleared morphism on the original morphism, using a denominator `d` of its generator images.
+Every integral combination of those images has coordinates in `(1/d)R`. A target outside that module has no preimage; other targets solve the same cleared integral equation.
+Retain that equation's exact Smith solver on the finite free morphism.
+Each target still receives a fresh solve; no target result or approximate membership decision replaces it.
+
+Measured 2026-10-16, SageMath 11.0.beta1, fresh process for each version: 40 rank-ten preimage queries took 30.5966 s before the repair and 2.5146 s afterwards.
+The three existing tests in `tests/modules/test_lifting_into_a_restricted_rational_space.sage` passed before and after, including rejection of a half-integral target.
+These were diagnostic runs with `--no-time-gates`; they do not discharge the import or suite runtime gates.
+Reproduce the query timing with `PYTHONPATH=src sage -python probe.py` and:
+
+```python
+import time
+from dzack_research.preamble.all import ZZ, QQ
+
+plane = QQ.free_module(10)
+space = plane.restrict_scalars(ZZ.Mor(QQ)(lambda element: QQ(element)))
+source = ZZ.free_module(10)
+images = {
+    i: space(plane.scalar_multiple(QQ(1) / QQ(i + 2), plane.module_generator(i)))
+    for i in range(10)
+}
+inclusion = source.Mono(space)(images)
+inside = inclusion(source.module_generator(0) + 3 * source.module_generator(1))
+outside = space(plane.scalar_multiple(QQ(1) / QQ(5), plane.module_generator(0)))
+start = time.monotonic()
+for _ in range(20):
+    lifted = inclusion.lift(inside)
+    assert lifted == source.module_generator(0) + 3 * source.module_generator(1)
+    assert inclusion(lifted) == inside
+    assert not inclusion.is_in_image(outside)
+print(time.monotonic() - start)
+```
+
+Depends on this: integral image membership and preimages of fixed module morphisms, including invariant containing modules and bilateral lattice-containment verification.
+
 ### `TorsionQuadraticModule.orthogonal_group()` enumerates isometries by brute force in `_isom_fqf`
 
 With no generators given, `TorsionQuadraticModule.orthogonal_group()` calls `sage.groups.fqf_orthogonal._isom_fqf`, which its own docstring calls "a slow brute force approach", and caches the generators on the module as `_orthogonal_group_gens`. At `n = 6` almost all of the time is in `_isom_fqf`: 394 calls of `fgp_module.submodule` take 2.49 s cumulative, `free_quadratic_module.span` and `FreeModule.__init__` about 2.3 s, `TorsionQuadraticModule._mul_` 1.40 s, and `matrix_space._element_constructor_` 1.02 s of own time.

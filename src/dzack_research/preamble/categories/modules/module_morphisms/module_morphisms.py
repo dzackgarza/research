@@ -1558,13 +1558,22 @@ class ModuleMorphismMethods:
         codomain_labels = tuple(self.codomain().module_generating_set())
         coordinates = element.to_vector()
         target = [coordinates(label) for label in codomain_labels]
-        coordinate_map = self.domain().module_category().Mor(
-            self.domain(), self.codomain()
-        )(self)
-        solution = _solve_preimage_integrally(coordinate_map, target, ring)
+        solution = self._integral_coordinate_preimage_solver()(target)
         if solution is None:
             return None
         return self.domain().linear_combination({label: coefficient for label, coefficient in zip(self.domain().module_generating_set(), solution, strict=True) if coefficient})
+
+    @cached_method
+    def _integral_coordinate_preimage_solver(self):
+        r"""The exact integral solver of this fixed finite free morphism.
+
+        Its Smith normalization depends on the morphism, not on the target
+        of a lift. Retain it for all image-membership and preimage queries.
+        """
+        coordinate_map = self.domain().module_category().Mor(
+            self.domain(), self.codomain()
+        )(self)
+        return _integral_preimage_positional_solver(coordinate_map, self.domain().base_ring())
 
     def lift(self, element):
         r"""Return the unique preimage of ``element``; an element outside the image is rejected with ``ValueError``.
@@ -1745,11 +1754,10 @@ class ModuleMorphismMethods:
         solve coordinates against.  The image of this morphism is still the
         ``R``-span of the finitely many images of the domain framing, and
         that span is read in the ``Frac(R)``-framing ``W`` does carry: one
-        common denominator carries the generator images and the target into
-        the free ``R``-module on that framing, without changing which
-        ``R``-combinations of the images the target is.  The coordinate lift
-        decides there, which is the rational solve of the linear system
-        followed by the integrality of its solution.
+        denominator of the generator images fixes one free ``R``-module
+        coordinate problem. Every image has coordinates in ``(1/d)R``, so
+        a target outside that module has no preimage. Other targets use the
+        same denominator-cleared morphism and its retained integral solver.
         """
         from dzack_research.preamble.categories.modules.pure.modules import (
             FinitelyGeneratedModules,
@@ -1781,17 +1789,41 @@ class ModuleMorphismMethods:
         if element.parent() is not codomain:
             element = codomain(element)
 
+        extension_framing, scale, cleared_span = self._extension_framing_integral_image()
+        target_coordinates = extension_framing.lift(element.underlying_element())
+        scaled_coordinates = {
+            label: scale * coefficient
+            for label, coefficient in target_coordinates.parent()._selected_module_coefficients(target_coordinates).items()
+        }
+        if any(coefficient not in ring for coefficient in scaled_coordinates.values()):
+            return None
+        cleared_target = cleared_span.codomain().linear_combination({
+            label: ring(coefficient) for label, coefficient in scaled_coordinates.items()
+        })
+        return cleared_span._preimage_or_none(cleared_target)
+
+    @cached_method
+    def _extension_framing_integral_image(self):
+        r"""The fixed denominator-cleared morphism into a fraction-field framing.
+
+        Called after the restriction-of-scalars and finite free framing
+        hypotheses of ``_preimage_through_the_extension_framing``. Only the
+        generator images determine the denominator and cleared morphism;
+        no target-dependent module or Smith normalization is constructed.
+        """
+        domain, codomain = self.domain(), self.codomain()
+        ring = domain.base_ring()
+        extension = codomain.module_over_extension()
         extension_framing = extension.framing_morphism()
         image_coordinates = {
             label: extension_framing.lift(self(domain.module_generator(label)).underlying_element())
             for label in domain.module_generating_set()
         }
-        target_coordinates = extension_framing.lift(element.underlying_element())
         denominator = reduce(
             lambda current, coefficient: current.lcm(coefficient.denominator()),
             tuple(
                 coefficient
-                for coordinates in (*image_coordinates.values(), target_coordinates)
+                for coordinates in image_coordinates.values()
                 for coefficient in coordinates.parent()._selected_module_coefficients(coordinates).values()
             ),
             ring.one(),
@@ -1806,7 +1838,7 @@ class ModuleMorphismMethods:
             })
 
         cleared_span = domain.module_category().Mor(domain, cleared_module)({label: cleared(coordinates) for label, coordinates in image_coordinates.items()})
-        return cleared_span._preimage_or_none(cleared(target_coordinates))
+        return extension_framing, scale, cleared_span
 
     def orthogonal_complement(self):
         r"""Return ``im(self)^perp`` when the codomain carries a scalar-valued pairing."""
