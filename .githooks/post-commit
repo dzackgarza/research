@@ -1,4 +1,4 @@
 #!/bin/sh
 set -eu
 hooks=$(git config --global --path --get core.hooksPath)
-exec "$hooks/post-commit" "$@"
+exec git -c core.hooksPath="$hooks" hook run --ignore-missing post-commit -- "$@"
