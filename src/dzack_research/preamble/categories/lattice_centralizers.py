@@ -31,6 +31,7 @@ from sage.structure.sage_object import SageObject
 from dzack_research.preamble.categories.group.g_sets import FiniteGSets
 from dzack_research.preamble.categories.isotropic_orbits import _same_subobject
 from dzack_research.preamble.categories.modules.pure.modules import ModuleSubobjects
+from dzack_research.preamble.categories.rings.ring_foundation import _owned_integers
 from dzack_research.preamble.categories.sets.finite_ordered_sets import finite_ordered_set
 from dzack_research.preamble.categories.sets.indexed_families import finite_indexed_family
 from dzack_research.preamble.categories.sets.set_categories import Sets
@@ -410,7 +411,8 @@ class CyclotomicDecomposition(SageObject):
                     f"{proper_divisor}-th power is the identity of {lattice}"
                 )
 
-        self._divisors = finite_ordered_set(tuple(divisors(self._order)))
+        integers = _owned_integers()
+        self._divisors = finite_ordered_set(tuple(integers(int(divisor)) for divisor in divisors(self._order)))
         self._summands = finite_indexed_family(
             self._divisors,
             lambda divisor: isometry.cyclotomic_summand(int(divisor)),
@@ -897,7 +899,7 @@ class IsometryPrimitiveExtension:
             element = coinvariant_form.module_generator(label)
             twisted = twisted_coinvariant_form(element)
             target_element = target_inclusion.lift(twisted)
-            source_element = glue.inverse_morphism()(target_element)
+            source_element = glue.inverse().forward()(target_element)
             invariant_class = source_inclusion(source_element)
             moved_invariant_class = invariant_automorphism(invariant_class)
             moved_source = source_inclusion.lift(moved_invariant_class)
@@ -905,7 +907,13 @@ class IsometryPrimitiveExtension:
             moved_twisted = target_inclusion(moved_target)
             images[label] = coinvariant_form(moved_twisted)
         morphism = coinvariant_form.module_category().Mor(coinvariant_form, coinvariant_form)(images)
-        return coinvariant_form.O()(morphism)
+        from dzack_research.preamble.categories.modules.framed.formed.torsion_form_modules import (
+            _torsion_form_isometry,
+        )
+
+        group = coinvariant_form.O()
+        isometry = _torsion_form_isometry(morphism, morphism.inverse(), quadratic=group.is_quadratic())
+        return group.from_morphism(isometry)
 
     def lift_coinvariant_extension_element(self, coinvariant_part):
         r"""Lift ``g_-`` from the anti-invariant extension group to ``O(L,f)``.

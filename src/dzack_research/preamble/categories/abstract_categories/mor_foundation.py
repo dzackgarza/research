@@ -7,6 +7,7 @@ from typing import TYPE_CHECKING
 
 from sage.categories.category import Category
 from sage.categories.homset import Homset as SageHomset
+from sage.categories.map import Map
 from sage.categories.morphism import Morphism, SetMorphism
 from sage.categories.sets_cat import Sets as SageSets
 from sage.misc.cachefunc import cached_method
@@ -43,7 +44,20 @@ class OwnedMor(SageHomset):
     # its category is set; the presented-modules slot starts empty here too.
     _selected_module_presentation = None
 
+    def _already_parented_arrow(self, arrow: Morphism) -> bool:
+        return arrow.parent() is self
+
     def __call__(self, *args, **kwargs) -> Morphism:
+        if len(args) == 1 and isinstance(args[0], Map):
+            arrow = args[0]
+            if self._already_parented_arrow(arrow):
+                if not kwargs:
+                    return arrow
+            elif arrow.domain() is self.domain() and arrow.codomain() is self.codomain():
+                raise TypeError(
+                    f"{arrow} belongs to {arrow.parent()}, not to {self}; apply the functor between "
+                    "the categories instead of constructing an arrow from another arrow (CON-17)"
+                )
         return self._element_constructor_(*args, **kwargs)
 
     def identity_at(self, obj: Parent) -> Morphism:
@@ -52,6 +66,25 @@ class OwnedMor(SageHomset):
                 f"the identity of {obj} is not in Mor({self.domain()}, {self.codomain()})"
             )
         return self.identity()
+
+
+def _refuse_foreign_arrow(mor: Parent, arrow: Morphism, functor: str) -> None:
+    r"""Refuse ``arrow``, an arrow of another Mor, at the element constructor of ``mor``.
+
+    ``CON-17``, owner ruling 2026-10-16: the element constructor of
+    ``Mor_C(A, B)`` admits an arrow already in it and the defining data of a
+    new arrow.  An arrow of a different Mor -- another category, or other
+    structure on the same endpoints -- reaches it only as the image under a
+    functor, never by reading its formula, matrix or callable to rebuild it:
+    almost no arrow of a weaker category lifts, and admitting it unchecked is
+    a backdoor to an ill-defined arrow.  ``functor`` names the route the
+    caller takes instead.
+    """
+    raise TypeError(
+        f"{arrow} is an arrow of {arrow.parent()}, not of {mor}: an element of {mor} is constructed from "
+        f"its defining data (a function on elements, generator images, a matrix of a framed map), and an "
+        f"arrow of another category reaches it only as the image under a functor (CON-17); {functor}"
+    )
 
 
 __all__ = [
@@ -71,7 +104,7 @@ class UnderlyingSetMor(OwnedMor):
         SageHomset.__init__(self, domain, codomain, category=SageSets())
 
     def _element_constructor_(self, datum):
-        if isinstance(datum, SetMorphism):
+        if isinstance(datum, Map):
             if datum.domain() is not self.domain() or datum.codomain() is not self.codomain():
                 raise ValueError(
                     f"cannot view {datum} as a map {self.domain()} -> {self.codomain()}: it is a map "
@@ -79,7 +112,11 @@ class UnderlyingSetMor(OwnedMor):
                 )
             if datum.parent() is self:
                 return datum
-            datum = datum._call_
+        if isinstance(datum, Map):
+            _refuse_foreign_arrow(
+                self, datum, "the underlying map of an arrow of a structured category is its image under that "
+                "category's forgetful functor to sets"
+            )
         if not callable(datum):
             raise TypeError(
                 f"a map {self.domain()} -> {self.codomain()} needs a function on points, but {datum!r} is not callable"

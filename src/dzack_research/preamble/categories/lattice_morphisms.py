@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from typing import TYPE_CHECKING
 
+from sage.categories.map import Map
 from sage.groups.matrix_gps.finitely_generated import MatrixGroup
 from sage.categories.morphism import Morphism
 from sage.matrix.constructor import matrix as engine_matrix
@@ -26,6 +27,7 @@ from dzack_research.preamble.categories.abstract_categories.mor_categories impor
     CategoricalIsomorphism,
     CategoricalMor,
     _distinct_supercategories,
+    _category_accepts_morphism,
 )
 from dzack_research.preamble.categories.group.cyclic_subgroups import CyclicGroups
 from dzack_research.preamble.categories.group.groups import (
@@ -47,12 +49,15 @@ from dzack_research.preamble.categories.modules.framed.formed.torsion_form_modul
     _torsion_form_automorphism_from_engine_matrix,
     _torsion_form_isometry,
 )
+from dzack_research.preamble.categories.abstract_categories.mor_foundation import (
+    _refuse_foreign_arrow,
+)
 from dzack_research.preamble.categories.modules.framed.formed.form_modules import (
+    FormedModuleMorphism,
     _represented_value_module,
 )
 from dzack_research.preamble.categories.modules.module_morphisms.module_morphisms import (
     ModuleAutomorphismMethods,
-    ModuleEmbeddingMethods,
     ModuleMorphism,
     ModuleMorphismMethods,
 )
@@ -367,6 +372,20 @@ class LatticeMorphismMethods:
         {"module_morphism", "value_morphism"}
     )
 
+    def _factor_from_generator_preimages(self, target_embedding, preimages):
+        r"""Factor a form-preserving map through a lattice embedding.
+
+        Injectivity of the subobject map and preservation of the same form
+        give the factor's form equation; a monic source map gives a monic
+        factor.  Its selected generator images are computed by the module
+        factorization owner, without reconstructing an existing arrow.
+        """
+        base = self.parent().base_category()
+        assert _category_accepts_morphism(base, target_embedding.domain(), self.codomain(), target_embedding), (
+            f"factorization in {base} needs a lattice subobject map of {base}"
+        )
+        return self.domain().Mor(target_embedding.domain())(preimages)
+
     def __init__(self, parent, images, *, elementwise=False) -> None:
         domain = parent.domain()
         codomain = parent.codomain()
@@ -400,6 +419,13 @@ class LatticeMorphism(LatticeMorphismMethods, ModuleMorphism):
 
 class LatticeEmbeddingMethods:
     r"""A form-preserving monomorphism of lattices."""
+
+    def _factor_from_generator_preimages(self, target_embedding, preimages):
+        base = self.domain().lattice_category()
+        assert _category_accepts_morphism(base, target_embedding.domain(), self.codomain(), target_embedding), (
+            f"factorization of a lattice embedding needs a lattice subobject map of {base}"
+        )
+        return self.domain().Emb(target_embedding.domain())(preimages)
 
     @validator
     def validate_injectivity(self) -> None:
@@ -712,7 +738,8 @@ class LatticeEmbedding(LatticeEmbeddingMethods, LatticeMorphism):
 class LatticeIsometryMethods:
     r"""An invertible lattice morphism."""
 
-    def __init__(self, parent, images) -> None:
+    def __init__(self, parent, images, *, inverse_computation=None) -> None:
+        self._isometry_inverse_computation = inverse_computation
         match images:
             # A module isomorphism of the underlying modules: an inverse pair,
             # or an element of Aut_R(M) = Core(Mod_R)(M, M) when L = M.
@@ -1076,7 +1103,8 @@ class LatticeIsometryMethods:
         target_map = frame.from_summands(
             target_inclusion * self, Modules(field).Mor(scalars, target)(lambda label: target_vector)
         )
-        extension = source.Isom(target)(target_map * source_map.section())
+        extended_map = target_map * source_map.section()
+        extension = source.Isom(target)(lambda label: extended_map(source.module_generator(label)))
         points = locus.object()
         return points.inclusion()(points(extension))
 
@@ -1147,6 +1175,10 @@ class LatticeIsometryMethods:
     def inverse(self):
         r"""Return the inverse isometry."""
         codomain = self.codomain()
+        if self._isometry_inverse_computation is not None:
+            inverse = self._isometry_inverse_computation()
+            target = codomain.Isom(self.domain())
+            return target._from_inverse_computation(inverse, lambda: self)
         module_isomorphism = self._underlying_module_isomorphism
         if module_isomorphism is not None:
             target = codomain.Isom(self.domain())
@@ -1478,7 +1510,7 @@ class LatticeIsometryMethods:
                 f"{self} induces no automorphism of a discriminant form: it is an isometry from {self.domain()} to {self.codomain()}, not an automorphism of one lattice"
             )
         form = self.domain().discriminant_group()
-        return form.orthogonal_group().from_morphism(self._discriminant_forward_morphism())
+        return form.orthogonal_group().from_morphism(self.discriminant_isometry())
 
     def is_involution(self) -> bool:
         r"""Return whether this lattice automorphism satisfies ``self^2 = 1``."""
@@ -1619,27 +1651,21 @@ class LatticeMor(CategoricalMor):
         return morphism
 
     def _morphism_from_images(self, images):
-        if isinstance(images, ModuleMorphismMethods):
-            if images.domain() is not self.domain() or images.codomain() is not self.codomain():
-                raise ValueError(
-                    f"the module morphism {images} goes from {images.domain()} to "
-                    f"{images.codomain()}, so it is not a lattice morphism from "
-                    f"{self.domain()} to {self.codomain()}"
-                )
-            if images.parent() is self:
-                return images
-            return self.element_class(self, images)
-        if isinstance(images, Morphism):
+        if isinstance(images, Map):
             if images.domain() is not self.domain() or images.codomain() is not self.codomain():
                 raise ValueError(
                     f"the morphism {images} goes from {images.domain()} to {images.codomain()}, so it is not a lattice morphism from {self.domain()} to {self.codomain()}"
                 )
-            return self.elementwise(lambda element: images(element))
+            if images.parent() is self:
+                return images
+            _refuse_foreign_arrow(self, images, "use the functor between the source and target categories")
         if isinstance(images, dict):
             images = _labelled_generator_images(self.domain(), images)
         return self.element_class(self, images)
 
     def elementwise(self, function):
+        if isinstance(function, Map):
+            return self(function)
         if not callable(function):
             raise TypeError(f"{function} cannot define a lattice morphism from {self.domain()} to {self.codomain()}: it is not a function of the elements of {self.domain()}")
         source = self.domain()
@@ -1684,35 +1710,21 @@ class LatticeEmbeddingMor(CategoricalMor):
         return embedding
 
     def _morphism_from_images(self, images):
-        if isinstance(images, ModuleEmbeddingMethods):
-            if images.domain() is not self.domain() or images.codomain() is not self.codomain():
-                raise ValueError(
-                    f"the module embedding {images} goes from {images.domain()} to "
-                    f"{images.codomain()}, so it is not a lattice embedding of "
-                    f"{self.domain()} into {self.codomain()}"
-                )
-            return self.element_class(self, images)
-        if isinstance(images, ModuleMorphismMethods):
-            if images.domain() is not self.domain() or images.codomain() is not self.codomain():
-                raise ValueError(
-                    f"the module morphism {images} goes from {images.domain()} to "
-                    f"{images.codomain()}, so it is not a lattice embedding of "
-                    f"{self.domain()} into {self.codomain()}"
-                )
-            if images.parent() is self:
-                return images
-            return self.element_class(self, images)
-        if isinstance(images, Morphism):
+        if isinstance(images, Map):
             if images.domain() is not self.domain() or images.codomain() is not self.codomain():
                 raise ValueError(
                     f"the morphism {images} goes from {images.domain()} to {images.codomain()}, so it is not a lattice embedding of {self.domain()} into {self.codomain()}"
                 )
-            return self.elementwise(lambda element: images(element))
+            if images.parent() is self:
+                return images
+            _refuse_foreign_arrow(self, images, "use the functor between the source and target categories")
         if isinstance(images, dict):
             images = _labelled_generator_images(self.domain(), images)
         return self.element_class(self, images)
 
     def elementwise(self, function):
+        if isinstance(function, Map):
+            return self(function)
         if not callable(function):
             raise TypeError(f"{function} cannot define a lattice embedding of {self.domain()} into {self.codomain()}: it is not a function of the elements of {self.domain()}")
         source = self.domain()
@@ -2052,9 +2064,12 @@ class LatticeIsometryMor(LatticeEmbeddingMor, CoreMor):
         return self._from_inverse_computation(forward, lambda: inverse)
 
     def _from_inverse_computation(self, forward, inverse_computation):
-        r"""The isometry whose forward arrow is ``forward``; the isometry computes its own inverse."""
-        domain = self.domain()
-        return self(lambda label: forward(domain.module_generator(label)))
+        r"""Retain the core's forward lattice arrow and lazy inverse (``CoreMor``'s protected contract)."""
+        base = self.core_category().base_category()
+        assert _category_accepts_morphism(base, self.domain(), self.codomain(), forward), (
+            f"{forward} is not a lattice morphism {self.domain()} -> {self.codomain()}"
+        )
+        return self.element_class(self, forward, inverse_computation=inverse_computation)
 
     def __init__(self, mor_family, domain, codomain) -> None:
         group = CoreMor._vertex_group_placement(domain, codomain)
@@ -2088,7 +2103,14 @@ class LatticeIsometryMor(LatticeEmbeddingMor, CoreMor):
                 )
             if images.parent() is self:
                 return images
-            return self.element_class(self, images)
+            _refuse_foreign_arrow(self, images, "use the functor between the source and target categories")
+        if isinstance(images, Map):
+            # A module isomorphism or automorphism, a lattice endomorphism or a
+            # set map: almost none is an isometry (``CON-17``).
+            _refuse_foreign_arrow(
+                self, images, "an isometry is given by its generator images, a function on elements or a "
+                "matrix; the scalar extension of an isometry is its base_change"
+            )
         if isinstance(images, dict):
             images = _labelled_generator_images(self.domain(), images)
         return self.element_class(self, images)

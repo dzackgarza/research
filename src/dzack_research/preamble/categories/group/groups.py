@@ -11,6 +11,7 @@ from functools import reduce, wraps
 from itertools import combinations
 from operator import mul
 
+from sage.categories.map import Map
 from sage.categories.category import Category
 from sage.categories.category_with_axiom import all_axioms
 from sage.categories.finite_groups import FiniteGroups as SageFiniteGroups
@@ -3556,6 +3557,8 @@ class _GroupMorRealizationMixin:
         free source still uses its existing basis realization through
         ``_from_elementwise_rule``; no second group-map engine is created.
         """
+        if isinstance(function, Map):
+            return self(function)
         if not callable(function):
             raise TypeError(f"a morphism in {self} needs a function on elements")
         return self._from_elementwise_rule(function)
@@ -3708,6 +3711,8 @@ class IndexedFreeGroupMor(_GroupMorRealizationMixin, CategoricalMor):
                     f"element of the free basis {indices}, but it has keys {tuple(images)}"
                 )
                 generator_morphism = set_mor(images.__getitem__)
+            case Map():
+                raise TypeError(f"{images} is a whole arrow; the defining map must have the free basis as source")
             case _ if callable(images):
                 generator_morphism = set_mor(images)
             case _ if self in AbelianGroupEndomorphismRings():
@@ -3769,6 +3774,18 @@ class GroupMor(_GroupMorRealizationMixin, CategoricalMor):
             ),
         )
 
+    def _from_engine_morphism(self, mapping, *, check=False):
+        r"""Raise the selected GAP computation of this group map at exact owned endpoints.
+
+        Protected crossing for group universal constructions, automorphism
+        arithmetic and functor adapters. The element owner checks Source
+        and Range against these endpoints; public construction takes group
+        generator images or a declared function.
+        """
+        morphism = self.element_class(self, mapping)
+        morphism.validate_homomorphism(check=check)
+        return morphism
+
     def _element_constructor_(self, images, *, check=False, **_options):
         match images:
             case dict():
@@ -3780,9 +3797,11 @@ class GroupMor(_GroupMorRealizationMixin, CategoricalMor):
                 # regardless of the optional check flag.
                 morphism.validate_homomorphism(check=True)
             case GapElement():
-                morphism = self.element_class(self, images)
-            case Morphism() if images.parent() is self:
+                raise TypeError("a GAP whole group map is private engine output; give generator images")
+            case Map() if self._already_parented_arrow(images):
                 return images
+            case Map():
+                raise TypeError(f"{images} is an arrow of another Mor; give generator images or apply the functor")
             case tuple() | list():
                 morphism = self._from_gap_generator_images(images)
             case _ if callable(images):
@@ -3861,7 +3880,7 @@ class GroupMor(_GroupMorRealizationMixin, CategoricalMor):
 class GroupAutomorphismMethods:
     def inverse(self):
         r"""Invert inside this represented automorphism group."""
-        return self.parent()(
+        return self.parent()._from_engine_morphism(
             self._gap_morphism_crossing().InverseGeneralMapping(),
             check=False,
         )
@@ -3875,7 +3894,7 @@ class GroupAutomorphismMethods:
     def _composition(self, right):
         r"""Compose automorphisms inside their represented automorphism group."""
         if right.parent() is self.parent():
-            return self.parent()(
+            return self.parent()._from_engine_morphism(
                 right._gap_morphism_crossing() * self._gap_morphism_crossing(),
                 check=False,
             )
@@ -3919,7 +3938,7 @@ class GroupAutomorphismGroups(OwnedCategory):
 
         def _from_engine(self, engine_automorphism):
             r"""Raise one private engine element as an ambient automorphism."""
-            return self(engine_automorphism.gap(), check=False)
+            return self._from_engine_morphism(engine_automorphism.gap(), check=False)
 
         def _engine_subgroup_from_generators(self, generators):
             return _engine_generated_subgroup(
@@ -3934,10 +3953,10 @@ class GroupAutomorphismGroups(OwnedCategory):
             return self._to_engine(automorphism) in engine_subgroup
 
         def _from_subgroup_engine(self, engine_automorphism):
-            return self(engine_automorphism.gap(), check=False)
+            return self._from_engine_morphism(engine_automorphism.gap(), check=False)
 
         def one(self):
-            return self(libgap.IdentityMapping(_gap_model(self.domain())), check=False)
+            return self._from_engine_morphism(libgap.IdentityMapping(_gap_model(self.domain())), check=False)
 
         def __iter__(self):
             r"""Enumerate automorphisms when the underlying group is finite."""
@@ -3979,7 +3998,7 @@ class GroupAutomorphismGroups(OwnedCategory):
     class ElementMethods:
         def _composition_(self, right, mor):
             assert right.parent() is self.parent(), f"cannot compose {self} with {right}: they are automorphisms of different groups, in {self.parent()} and {right.parent()}"
-            return self.parent()(
+            return self.parent()._from_engine_morphism(
                 right._gap_morphism_crossing() * self._gap_morphism_crossing(),
                 check=False,
             )
@@ -4031,7 +4050,7 @@ class GroupAutomorphismGroup(GroupMor):
 
     @object_level
     def identity(self):
-        return self(libgap.IdentityMapping(_gap_model(self.domain())), check=False)
+        return self._from_engine_morphism(libgap.IdentityMapping(_gap_model(self.domain())), check=False)
 
     one = identity
     identity_automorphism = identity
@@ -4060,8 +4079,10 @@ class GeneralGroupMor(_GroupMorRealizationMixin, CategoricalMor):
 
     def _element_constructor_(self, datum):
         match datum:
-            case Morphism() if datum.parent() is self:
+            case Map() if self._already_parented_arrow(datum):
                 return datum
+            case Map():
+                raise TypeError(f"{datum} is an arrow of another Mor; give defining data or apply the functor")
             case _ if callable(datum):
                 return self._from_elementwise_rule(datum)
             case _ if self in AbelianGroupEndomorphismRings():
@@ -4397,7 +4418,7 @@ class OwnedGroups(CategoryPacketMethods, OwnedCategory):
                 result = libgap.Projection(product_engine, position)
                 if presentation_isomorphisms:
                     result = result * presentation_isomorphisms[position - 1].InverseGeneralMapping()
-                return product.Mor(family[label])(result)
+                return product.Mor(family[label])._from_engine_morphism(result)
 
             universal_cone = (diagram).ProductCones().cone(
                 product,
@@ -4611,7 +4632,7 @@ class OwnedGroups(CategoryPacketMethods, OwnedCategory):
 
             def injection(label):
                 position = labels.index(label)
-                return family[label].Mor(coproduct)(
+                return family[label].Mor(coproduct)._from_engine_morphism(
                     presentation_isomorphisms[position] * embeddings[position]
                 )
 
