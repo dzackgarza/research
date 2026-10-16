@@ -672,7 +672,8 @@ A subsequent full native push at `7fa5266783` failed before collection: the meas
 
 The same pre-edit profile attributed 0.126 s cumulatively to `sage.rings.lazy_series_ring`, imported at module scope by `categories/functions/real_functions.py` solely for its Taylor-series backend.
 Route chosen: import the same `LazyPowerSeriesRing` in `taylor_series`, preserving all non-import statements and the public package exports.
-With both backend import relocations, the native command below measured startup at 1.64 s. It then failed at `C(oo, RR, RR)` because the codomain was not in `VectorSpaces(RR)`, before calling the deferred Taylor backend; the selected-session budget was also exceeded. No Taylor execution or passing suite is established.
+With both backend import relocations, the native command below measured startup at 1.64 s. It then failed at `C(oo, RR, RR)` because the codomain was not in `VectorSpaces(RR)`, before calling the deferred Taylor backend; the selected-session budget was also exceeded.
+No Taylor execution or passing suite is established.
 
 ```bash
 just -f /home/dzack/ai-review-ci/justfiles/sage.just -d . sage-pytest-focus tests/functions/test_real_functions.sage::test_maclaurin_and_taylor_coefficients_of_elementary_functions
