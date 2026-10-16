@@ -51,7 +51,6 @@ from sage.misc.cachefunc import cached_function
 from sage.misc.latex import latex
 from sage.rings.infinity import Infinity
 from sage.rings.integer_ring import ZZ
-from sage.rings.lazy_series_ring import LazyPowerSeriesRing
 from sage.rings.power_series_ring import PowerSeriesRing
 from sage.rings.qqbar import AA
 from sage.rings.rational_field import QQ
@@ -661,6 +660,8 @@ class _DifferentiableMap(_FunctionSpaceMap):
 
     def taylor_series(self, centre):
         r"""The Taylor series at ``centre`` in \(t=x-a\): untruncated for \(C^\infty\), the jet of order \(k\) otherwise."""
+        from sage.rings.lazy_series_ring import LazyPowerSeriesRing
+
         space = self.parent()
         assert space.domain() is RR and space.codomain() is RR, (
             f"the Taylor series is defined here for maps RR -> RR, not for {space}"

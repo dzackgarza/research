@@ -668,6 +668,15 @@ Route chosen: import that same constructor inside each adapter that calls it, pr
 Two fresh uninstrumented runs after this change measured 1.774 s and 2.828 s. These measurements do not establish a stable pass of the unchanged 2 s suite startup ceiling.
 A subsequent native focused suite run reported 1.78 s for startup with time gates on and executed the unchanged analytic disc-family specimen successfully in 3.79 s. The run then failed its 0.3 s session budget for three selected tests before executing the other two specimens; it was not a passing suite.
 The native suite remains the acceptance gate.
+A subsequent full native push at `7fa5266783` failed before collection: the measured star import was 2.15 s against the unchanged 2 s ceiling.
+
+The same pre-edit profile attributed 0.126 s cumulatively to `sage.rings.lazy_series_ring`, imported at module scope by `categories/functions/real_functions.py` solely for its Taylor-series backend.
+Route chosen: import the same `LazyPowerSeriesRing` in `taylor_series`, preserving all non-import statements and the public package exports.
+With both backend import relocations, the native command below measured startup at 1.64 s. It then failed at `C(oo, RR, RR)` because the codomain was not in `VectorSpaces(RR)`, before calling the deferred Taylor backend; the selected-session budget was also exceeded. No Taylor execution or passing suite is established.
+
+```bash
+just -f /home/dzack/ai-review-ci/justfiles/sage.just -d . sage-pytest-focus tests/functions/test_real_functions.sage::test_maclaurin_and_taylor_coefficients_of_elementary_functions
+```
 
 Reproduce from the research checkout with its native Sage Python launcher:
 
