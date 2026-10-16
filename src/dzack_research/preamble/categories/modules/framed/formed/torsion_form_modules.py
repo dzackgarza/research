@@ -74,6 +74,7 @@ from dzack_research.preamble.tensors.tensor import (
     tensor,
 )
 from dzack_research.preamble.validation import validator
+from dzack_research.preamble.categories.abstract_categories.mor_foundation import object_level
 
 
 def _gram_rows(gram, rank):
@@ -162,7 +163,7 @@ class TorsionFormIsometry(CategoricalIsomorphism):
         ``check=True``, or strict checking, runs the validators
         :meth:`validate_inverse` and :meth:`validate_form_preservation`.
         """
-        super().__init__(parent, forward, inverse, verify=False)
+        super().__init__(parent, forward, lambda: inverse, verify=False)
         self._quadratic = bool(quadratic)
         self.validate_inverse(check=check)
         self.validate_form_preservation(check=check)
@@ -223,7 +224,7 @@ class TorsionFormIsometry(CategoricalIsomorphism):
 
     def inverse_morphism(self):
         r"""Return the underlying inverse module morphism."""
-        return self._inverse
+        return self._inverse_morphism()
 
 
 def _torsion_form_isometry(forward, inverse, *, quadratic: bool):
@@ -1348,6 +1349,7 @@ class TorsionFormOrthogonalGroup(CategoricalMor):
     def one(self):
         return self._from_engine(self._engine_group().one())
 
+    @object_level
     def identity(self, *args, **kwargs):
         return self.one(*args, **kwargs)
     def identity_automorphism(self, *args, **kwargs):
