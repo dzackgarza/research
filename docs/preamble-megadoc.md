@@ -2423,7 +2423,7 @@ Construction calls ``validate_placement`` once with ``check=False``
 (``OWN-22``).
 ```
 
-- **defined at** `src/dzack_research/preamble/categories/lattice_morphisms.py:1452`
+- **defined at** `src/dzack_research/preamble/categories/lattice_morphisms.py:1476`
 
 - **not placed**: `LatticeMor(mor_family, domain, codomain)` annotates no parameter, so the survey has nothing to construct it from (`LEX-12`)
 
@@ -2852,7 +2852,7 @@ the square ``g left = right f``.
 
 Compatibility shell for private lattice-embedding realizations.
 
-- **defined at** `src/dzack_research/preamble/categories/lattice_morphisms.py:556`
+- **defined at** `src/dzack_research/preamble/categories/lattice_morphisms.py:557`
 
 - **built by** `LatticeEmbedding(parent, images, *, elementwise=False)`
 
@@ -2866,7 +2866,7 @@ Compatibility shell for private lattice-embedding realizations.
 
 Compatibility shell for private lattice-isometry realizations.
 
-- **defined at** `src/dzack_research/preamble/categories/lattice_morphisms.py:1448`
+- **defined at** `src/dzack_research/preamble/categories/lattice_morphisms.py:1472`
 
 - **built by** `LatticeIsometry(parent, images)`
 
@@ -2874,7 +2874,7 @@ Compatibility shell for private lattice-isometry realizations.
 
 Compatibility shell for private lattice-arrow realizations not yet graph-generated.
 
-- **defined at** `src/dzack_research/preamble/categories/lattice_morphisms.py:394`
+- **defined at** `src/dzack_research/preamble/categories/lattice_morphisms.py:395`
 
 - **built by** `LatticeMorphism(parent, images, *, elementwise=False)`
 
@@ -9874,7 +9874,7 @@ An `A`-linear map horizontal for the selected connections.
 
 Compatibility shell for private tensor-product arrow realizations.
 
-- **defined at** `src/dzack_research/preamble/categories/modules/module_morphisms/module_morphisms.py:3200`
+- **defined at** `src/dzack_research/preamble/categories/modules/module_morphisms/module_morphisms.py:3232`
 
 - **built by** `BilinearFormMorphism(parent, images, *, elementwise=False, scalar_extension_of=None, scalar_extension_functor=None, lift=None, linearity_premises=None, bilinear_evaluation=None)`
 
@@ -9898,7 +9898,7 @@ Compatibility shell for private equivariant-module arrow realizations.
 
 Compatibility shell for private tensor-product arrow realizations.
 
-- **defined at** `src/dzack_research/preamble/categories/modules/module_morphisms/module_morphisms.py:3200`
+- **defined at** `src/dzack_research/preamble/categories/modules/module_morphisms/module_morphisms.py:3232`
 
 - **built by** `PairingMorphism(parent, images, *, elementwise=False, scalar_extension_of=None, scalar_extension_functor=None, lift=None, linearity_premises=None, bilinear_evaluation=None)`
 
@@ -22706,7 +22706,7 @@ EXAMPLES::
     ((\mathbb{Z}^{2})^{*})^{\otimes 2}
 ```
 
-- **defined at** `src/dzack_research/preamble/tensors/tensor.py:2324`
+- **defined at** `src/dzack_research/preamble/tensors/tensor.py:2413`
 
 - **built by** `TensorModule(base_ring, upper_ranks, lower_ranks)`
 
@@ -22726,7 +22726,7 @@ dimensions and ``qs`` lower-index dimensions.  Hence vectors and covectors
 are different constructor calls even though both have one index.
 ```
 
-- **defined at** `src/dzack_research/preamble/tensors/tensor.py:2592`
+- **defined at** `src/dzack_research/preamble/tensors/tensor.py:2681`
 
 - **built by** `tensor(base_ring: sage.structure.parent.Parent, upper_ranks, lower_ranks, components=None, **kwds) -> dzack_research.preamble.tensors.tensor.Tensor`
 

@@ -75,6 +75,7 @@ from dzack_research.preamble.tensors.tensor import (
     _engine_binary_form_pullback,
     _engine_column_matrix_from_row_action,
     _engine_component_matrix,
+    _engine_coisotropic_witt_extension,
     _engine_definite_isometry_matrix,
     _engine_definite_orthogonal_group,
     _engine_row_action_matrix,
@@ -798,9 +799,20 @@ class LatticeIsometryMethods:
         return Sets().equalizer_construction(restriction, constant)
 
     def witt_extension(self, source_inclusion, target_inclusion):
-        r"""Extend a codimension-one partial rational isometry when compatible with radicals.
+        r"""Extend a rational partial isometry in the represented Witt regimes.
 
-        The affine pairing fibre supplies the image of a complementary vector.
+        For higher codimension, nondegenerate ambient quadratic spaces and
+        coisotropic subspaces use the full complementary pairing equations
+        and their affine norm-correction fibre (Indefinite.jl ``374a5ebb``,
+        ``Lorentzian.g:115-249``). Its saturated integral directions remove
+        superfluous prime denominators in the chosen framings before
+        selecting the extension. For example, in ``2U + A2``, take the
+        perpendicular of the two standard null vectors. The restriction
+        of the product of their Eichler transvections at the two simple
+        roots admits an integral extension, even when the particular
+        symmetric norm correction has half-integral cross terms.
+
+        In codimension one, the affine pairing fibre supplies the image of a complementary vector.
         Its norm equation is linear for an isotropic normal, and quadratic
         otherwise. A complementary ambient radical vector is handled as a
         radical vector. This is the codimension-one Witt construction; the
@@ -837,7 +849,19 @@ class LatticeIsometryMethods:
         source, target = source_inclusion.codomain(), target_inclusion.codomain()
         field = source.base_ring()
         if field is not _owned_rationals() or target.base_ring() is not field:
-            raise TypeError("this codimension-one extension requires rational quadratic spaces")
+            raise TypeError("this Witt extension computation requires rational quadratic spaces")
+        source_codimension = int(source.module_rank()) - int(self.domain().module_rank())
+        target_codimension = int(target.module_rank()) - int(self.codomain().module_rank())
+        if source_codimension != target_codimension:
+            raise ValueError("the source and target partial isometries must have equal codimension")
+        if source_codimension > 1:
+            column = _engine_coisotropic_witt_extension(
+                source.gram_tensor(), target.gram_tensor(),
+                source_inclusion, target_inclusion * self,
+            )
+            extension = source.Isom(target)._isometry_from_column_matrix(column)
+            points = locus.object()
+            return points.inclusion()(points(extension))
         for inclusion in (source_inclusion, target_inclusion):
             if inclusion.domain().module_rank() + 1 != inclusion.codomain().module_rank():
                 raise ValueError("the specified subspaces must have codimension one")

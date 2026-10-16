@@ -1292,6 +1292,95 @@ def _engine_definite_orthogonal_group(gram):
     return engine
 
 
+def _engine_coisotropic_witt_extension(source_gram, target_gram, source_inclusion, prescribed):
+    r"""Private rational coisotropic Witt extension, returned in column convention.
+
+    The two morphisms have the same domain: the first embeds the source
+    subspace and the second prescribes its image in the target. The ambient
+    forms are nondegenerate and the subspaces coisotropic.
+
+    This is the independent extension calculation in Indefinite.jl
+    ``374a5ebb``, ``Lorentzian.g:115-249``. Pairing equations determine the
+    complementary images modulo the target isotropic perpendicular. Their
+    norm defect is ``X A + (X A)^t = B``. The antisymmetric homogeneous
+    solutions retain the whole affine fibre, not only one arbitrary lift.
+    ``Fundamental.g:751-784`` then projects off its saturated integral
+    direction module in a unimodular frame, eliminating superfluous prime
+    denominators. Sage's Smith transformations supply that frame directly.
+    """
+    from sage.matrix.constructor import matrix
+    from sage.modules.free_module_element import vector
+    from sage.rings.integer_ring import ZZ
+    from sage.rings.rational_field import QQ
+
+    gram = _engine_component_matrix(source_gram).change_ring(QQ)
+    target = _engine_component_matrix(target_gram).change_ring(QQ)
+    source_linear = source_inclusion.domain().module_category().Mor(
+        source_inclusion.domain(), source_inclusion.codomain()
+    )(source_inclusion)
+    prescribed_linear = prescribed.domain().module_category().Mor(
+        prescribed.domain(), prescribed.codomain()
+    )(prescribed)
+    rows = _engine_module_matrix(source_linear).transpose().change_ring(QQ)
+    images = _engine_module_matrix(prescribed_linear).transpose().change_ring(QQ)
+    size = gram.nrows()
+    if target.nrows() != size or not gram.is_symmetric() or not target.is_symmetric():
+        raise ValueError("a coisotropic Witt extension requires symmetric ambient forms of the same dimension")
+    if gram.determinant() == 0 or target.determinant() == 0:
+        raise ValueError("the coisotropic extension computation requires nondegenerate ambient forms")
+    if rows.ncols() != size or images.dimensions() != rows.dimensions() or rows.rank() != rows.nrows() or images.rank() != rows.nrows():
+        raise ValueError("the prescribed coisotropic maps must be embeddings of the same subspace")
+    if rows * gram * rows.transpose() != images * target * images.transpose():
+        raise ValueError("the prescribed partial map does not preserve the restricted form")
+    source_pairings = rows * gram
+    target_pairings = images * target
+    source_radical = source_pairings.right_kernel_matrix()
+    radical = target_pairings.right_kernel_matrix()
+    if source_radical * gram * source_radical.transpose() != 0 or radical * target * radical.transpose() != 0:
+        raise ValueError("the prescribed subspaces must be coisotropic")
+
+    # Fundamental.g:509-516 chooses the perpendicular for the auxiliary
+    # Euclidean coordinate form, not for the given quadratic form.
+    complement = rows.right_kernel_matrix()
+    source_frame = rows.stack(complement)
+    source_frame_inverse = source_frame.inverse()
+    candidates = matrix(QQ, [
+        target_pairings.solve_right(source_pairings * row)
+        for row in complement.rows()
+    ])
+    pairing = radical * target * candidates.transpose()
+    defect = complement * gram * complement.transpose() - candidates * target * candidates.transpose()
+    pairing_inverse = pairing.inverse()
+    correction = (defect / 2) * pairing_inverse
+    transformation = source_frame_inverse * images.stack(candidates + correction * radical)
+
+    directions = []
+    codimension = radical.nrows()
+    for first in range(codimension):
+        for second in range(first + 1, codimension):
+            antisymmetric = matrix(QQ, codimension, codimension)
+            antisymmetric[first, second] = 1
+            antisymmetric[second, first] = -1
+            shift = antisymmetric * pairing_inverse * radical
+            direction = source_frame_inverse * matrix(QQ, rows.nrows(), size).stack(shift)
+            directions.append(direction.list())
+    if directions:
+        direction_rows = matrix(QQ, directions)
+        integral_rows = (direction_rows.denominator() * direction_rows).change_ring(ZZ)
+        diagonal, _left, right = integral_rows.smith_form()
+        rank = diagonal.rank()
+        # The first rank rows of right^-1 span the saturated direction
+        # lattice. The remaining rows are its integral complement, exactly
+        # the datum of Fundamental.g's SubspaceCompletionInt (471-510).
+        coordinates = vector(QQ, transformation.list()) * right
+        retained = vector(QQ, [QQ.zero()] * rank + list(coordinates[rank:]))
+        transformation = matrix(QQ, size, size, list(retained * right.inverse()))
+
+    if transformation * target * transformation.transpose() != gram or rows * transformation != images:
+        raise ArithmeticError("the coisotropic Witt extension failed its form or restriction equation")
+    return transformation.transpose()
+
+
 def _engine_general_linear_two_word(row_action):
     r"""Private engine adapter (`OWN-05`, `OWN-06`, `OWN-24`): an element of ``GL_2(ZZ)`` as a word.
 

@@ -1,6 +1,6 @@
 {
   "source": {
-    "fingerprint": "01b3c079f7e5c8b0ae33f260a3fff28b3544d91cad0a96191f54eae8213abeb3",
+    "fingerprint": "429da7c59b71277da261358d917e999519815315e030e19d02943450a1089ff6",
     "scope": "src/dzack_research/preamble/**/*.py",
     "basis": "live session; each category record states its sampled parameters in probed_as"
   },
@@ -19205,7 +19205,7 @@
     "LatticeMor": {
       "display": "LatticeMor",
       "subsystem": "abstract_categories",
-      "source": "src/dzack_research/preamble/categories/lattice_morphisms.py:1452",
+      "source": "src/dzack_research/preamble/categories/lattice_morphisms.py:1476",
       "summary": "A represented Mor object which is both a Sage Mor and a category.",
       "owned": true,
       "exported": true,
