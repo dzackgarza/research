@@ -156,9 +156,9 @@ The determinant of the twisted adjoint (@def:adjoint-morphism) is $m^{\rank L}$ 
 
 ::: {.definition #def:spinor-genus-partition title="Spinor genera" defines="$V$; $\mathbb A_{K,f}$; $\widehat R$; $\widehat L$; $V_{\mathbb A_f}$; $\spinornorm_{\mathbb A_f}$; adelic spinor kernel; $\Theta_{\mathbb A_f}(V)$; spinor genus; $\operatorname{SpinGen}(L)$"}
 
-Let $R$ be the ring of integers of a global field $K$, let
-$L\in\mathbf{Lat}_R^{\mathrm{nd}}$, put $V\definedas L\tensor_RK$, and let
-$\mathbb A_{K,f}$ be the finite adeles of $K$.
+Let $R$ be the ring of integers of a global field $K$ of characteristic different from $2$, let
+$L\in\mathbf{Lat}_R^{\mathrm{nd}}$ have symmetric pairing, and put $V\definedas L\tensor_RK$.
+Write $v\nmid\infty$ for places corresponding to primes of $R$ and $\mathbb A_{K,f}$ for the restricted product at these places.
 Write
 $$
 \widehat R\definedas\prod_{v\nmid\infty}R_v,
@@ -186,9 +186,10 @@ $$
 \too
 1.
 $$
-For $M\in\operatorname{Gen}(L)$ choose
-$\alpha\in\Orth(V_{\mathbb A_f})$ with
+For $M\in\operatorname{Gen}(L)$, the integral local isometries of @def:genus give isometries of the rational spaces at all places. By Hasse--Minkowski ([Yihang Zhu, *Algebraic Number Theory (II)*, Theorem 3.3.1, p. 75](https://yhzhumath.github.io/ANT2.pdf)), identify $M\tensor_R K$ isometrically with $V$.
+Under this identification regard $M$ and $L$ as full lattices in $V$. Clearing denominators in both inclusions gives $0\ne a\in R$ with $aL\subset M\subset a^{-1}L$. At primes not dividing $a$ their completions agree. At every remaining prime use the $R_v$-linear isometry of @def:genus and extend scalars to $K_v$; at other primes use the identity. These maps form a finite adelic isometry $\alpha\in\Orth(V_{\mathbb A_f})$ satisfying
 $\alpha(\widehat L)=\widehat M$.
+Changing the rational identification of $M\tensor_RK$ with $V$ changes $\alpha$ on the left by an element of $\Orth(V)$.
 The lattices $L$ and $M$ lie in the same **spinor genus** exactly when
 $$
 \alpha

@@ -319,8 +319,17 @@ In an abelian category (@def:abelian-category), the analogous cardinality of a c
 
 ::: {.definition #def:genus title="Genus and class set" defines="genus groupoid; $\operatorname{Gen}(L)$; class set; $\Cl(L)$; class number; $\cl(L)$"}
 
-Let $R$ be the ring of integers of a global field $K$ and let $L\in\mathbf{Lat}_R^{\mathrm{nd}}$.
-The **genus groupoid** $\operatorname{Gen}(L)\hookrightarrow\mathbf{Lat}_R^{\mathrm{nd},\simeq}$ is the full subgroupoid on lattices $M$ satisfying $M\otimes_RK_v\isoto L\otimes_RK_v$ for every place $v$ of $K$.
+Let $R$ be the ring of integers of a global field $K$ (with a choice of places at infinity in the function-field case), and let $L\in\mathbf{Lat}_R^{\mathrm{nd}}$.
+For a place $v$ corresponding to a nonzero prime $\mathfrak p_v$ of $R$, write $R_v=\widehat{R_{\mathfrak p_v}}$ for the completed local integer ring and $K_v$ for its fraction field.
+The **genus groupoid** $\operatorname{Gen}(L)\hookrightarrow\mathbf{Lat}_R^{\mathrm{nd},\simeq}$ is the full subgroupoid on lattices $M$ satisfying
+$$
+M\otimes_R R_v\isoto L\otimes_R R_v
+\quad\text{at every prime of }R,
+\qquad
+M\otimes_R K_v\isoto L\otimes_R K_v
+\quad\text{at every remaining place of }K.
+$$
+The first isomorphisms are $R_v$-linear and preserve the pairing; the second are $K_v$-linear isometries. In particular, at a finite place of a number field the integral lattice, not merely its rational span, is retained.
 Its **class set** and **class number** are
 $$
 \begin{aligned}
@@ -329,4 +338,8 @@ $$
 \cl(L)&\definedas\cardinality{\Cl(L)}.
 \end{aligned}
 $$
+:::
+
+::: {.remark title="Integral local isometry cannot be replaced by rational local isometry"}
+Over $\bZ$, let $L$ have rank $r>0$ and nonsingular Gram matrix $B$. For $m>1$, the lattice $mL$ has Gram matrix $m^2B$ in its scaled basis, so its determinant is $m^{2r}\det B$. It cannot lie in $\operatorname{Gen}(L)$: at a prime $p\mid m$, an integral local isometry changes the Gram determinant by the square of a $\bZ_p^\times$-unit, preserving its valuation, whereas the scaled determinant has valuation greater by $2r\operatorname{ord}_p(m)$. Nevertheless $mL$ and $L$ span the same rational space and hence have isometric fraction-field extensions at every place. Thus the fraction-field-only condition would give infinitely many different integral classes even for a positive-definite lattice.
 :::
