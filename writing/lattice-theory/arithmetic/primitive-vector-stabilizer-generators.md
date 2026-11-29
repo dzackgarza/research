@@ -504,6 +504,36 @@ The identity, $\mathrm{diag}(1,-1)$ and $-\id$ do lie in $\overline G_v$.
 Hence $\overline G_v=\Gamma_v(2)$ has index $2$ in $\Orth(K_v)$: the congruence subgroup of @thm:isotropic-stabilizer-image-level is attained here, while the crude bound $\abs{\Orth(K_v/dK_v)}$ is not sharp.
 :::
 
+::: {.example #ex:isotropic-image-weyl title="The image can be the Weyl group of a root lattice"}
+
+Let $L$ have basis $k_1,k_2,f,v$ and Gram matrix
+$$
+\begin{pmatrix}2&1&1&0\\1&2&0&0\\1&0&0&3\\0&0&3&0\end{pmatrix},
+$$
+which is even of determinant $-27$ and signature $(3,1)$; let $v$ be the fourth basis vector and $f$ the third.
+Then $v$ is primitive isotropic with $d=3$, $M_v=\langle k_1,k_2,v\rangle$, and $K_v=\langle k_1,k_2\rangle$ is the root lattice $A_2$ with Gram matrix $\begin{pmatrix}2&1\\1&2\end{pmatrix}$, so $\Orth(K_v)\cong D_6$ has order $12$.
+Here $\kappa_v(k_1)=1$ and $\kappa_v(k_2)=0$, so $\kappa_v^*=\tfrac23k_1-\tfrac13k_2$, and $\overline G_v$ is the Weyl group $W(A_2)\cong S_3$, of index $2$: the six elements
+$$
+\id,\quad \begin{pmatrix}-1&-1\\0&1\end{pmatrix},\quad \begin{pmatrix}-1&-1\\1&0\end{pmatrix},\quad
+\begin{pmatrix}0&1\\-1&-1\end{pmatrix},\quad \begin{pmatrix}0&1\\1&0\end{pmatrix},\quad \begin{pmatrix}1&0\\-1&-1\end{pmatrix}
+$$
+lie in $\overline G_v$ and the other six, including $-\id$, do not.
+For $-\id$ the criterion fails already at the first step: $\bar\nu_{-\id}=-2\kappa_v^*=-\tfrac43k_1+\tfrac23k_2$, and no element of $(\bar\nu_{-\id}+3K_v^\#)\cap K_v$ has $\Phi_v$ divisible by $3$.
+The six lifts are realised by the integral isometries with matrices, in the basis $(k_1,k_2,f,v)$,
+$$
+\begin{pmatrix}1&0&0&0\\0&1&0&0\\0&0&1&0\\0&0&0&1\end{pmatrix},\quad
+\begin{pmatrix}-1&-1&-1&0\\0&1&0&0\\0&0&1&0\\0&0&0&1\end{pmatrix},\quad
+\begin{pmatrix}-1&-1&-1&0\\1&0&1&0\\0&0&1&0\\0&0&0&1\end{pmatrix},
+$$
+$$
+\begin{pmatrix}0&1&-1&0\\-1&-1&0&0\\0&0&1&0\\0&0&0&1\end{pmatrix},\quad
+\begin{pmatrix}0&1&-1&0\\1&0&1&0\\0&0&1&0\\0&0&0&1\end{pmatrix},\quad
+\begin{pmatrix}1&0&0&0\\-1&-1&0&0\\0&0&1&0\\0&0&0&1\end{pmatrix},
+$$
+each of which is a $\ZZ$-linear isometry of $L$ fixing $v$ and inducing the corresponding element above.
+So the image is neither all of $\Orth(K_v)$ nor of diagonal type: it is one of the three index-two subgroups of $D_6$, namely the Weyl group $W(A_2)$, and the excluded coset is $-\id\cdot W(A_2)$.
+:::
+
 ::: {.example #ex:isotropic-image-all title="Divisibility one is always surjective, split or not"}
 
 Let $L$ be the rank-three lattice with basis $v,f,w$ and Gram matrix
