@@ -1,0 +1,26 @@
+research#856: exact verification of the isotropic stabilizer theorems
+
+== the examples of the page
+  ex:isotropic-kernel-grows: d=2 [P_v:K_v]=2 |O(K_v)|=4 image=4
+  ex:isotropic-integrality-pairing: d=2 [P_v:K_v]=2 |O(K_v)|=2 image=2
+  ex:isotropic-naive-conditions-not-sufficient: d=2 [P_v:K_v]=2 |O(K_v)|=8 image=4
+  ex:isotropic-kernel-does-not-grow: d=2 [P_v:K_v]=1 |O(K_v)|=2 image=2
+  ex:isotropic-image-trivial: d=3 [P_v:K_v]=1 |O(K_v)|=2 image=1
+  ex:isotropic-image-proper: d=2 [P_v:K_v]=2 |O(K_v)|=8 image=4
+  ex:isotropic-image-weyl: d=3 [P_v:K_v]=1 |O(K_v)|=12 image=6
+  ex:isotropic-image-all: d=1 [P_v:K_v]=1 |O(K_v)|=2 image=2
+
+== the displayed matrices, pairings and test values
+  checked
+
+== the specimen sweep (rank 3, |entries| <= 2)
+   1909 specimens: {'specimens': 1909, 'index': 1909, 'transvections': 1909, 'criterion': 1909, 'level': 3810, 'split': 186, 'psi': 3818, 'distribution': {(1, 1): 1056, (2, 1): 417, (2, 2): 428, (3, 1): 8}}
+== the specimen sweep (rank 4, |entries| <= 1)
+   934 specimens: {'specimens': 934, 'index': 934, 'transvections': 934, 'criterion': 934, 'level': 4006, 'split': 10, 'psi': 4038, 'distribution': {(1, 1): 922, (2, 1): 4, (3, 1): 6, (4, 1): 2}}
+
+
+  the sweep enumerates O(K_v) only when K_v is definite; for indefinite K_v of
+  rank two the listed elements are genuine isometries but not all of O(K_v), so
+  the image counts there are lower bounds and every check made is one-directional.
+
+ALL EXACT CHECKS PASSED
