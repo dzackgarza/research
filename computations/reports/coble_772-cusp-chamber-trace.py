@@ -28,8 +28,9 @@ decides by exact integer and rational arithmetic, and nothing else:
   (H) the count does not depend on which chamber of W_v is cut.  C_v is one fundamental
       domain for W_v [@AEGS25, Cor. 3.12]; if a chamber gC_v meets the wall H_delta in a
       codimension-one facet then g^-1(delta) is a printed wall of square -2, so the trace is
-      C_v cut at a printed (-2)-wall.  Every printed (-2)-wall is cut, by the integral
-      projection 2w + (w, d)d, and the counts are 9 at the single (-2)-wall of cusp 2, 11 at
+      C_v cut at a printed (-2)-wall.  Every printed (-2)-wall is cut, by the honest integral
+      projection w + (w, d)/2 * d, whose squares are asserted to be -2 or -4, so the normals
+      are roots; the counts are 9 at the single (-2)-wall of cusp 2, 11 at
       both of cusp 3, 10 at both of cusp 4 and 13 at all four of cusp 5, asserted in the code
       and not only printed; each trace lattice is again (9,9,1)_1, of determinant 512.
 
@@ -330,9 +331,13 @@ def trace(walls, v, d, label):
 
     d is a printed wall, so d is orthogonal to v and d^2 = -2; the trace is computed in
     (v^perp cap d^perp)/Z d.  The normal of the trace of the wall w^perp is the orthogonal
-    projection of w to d^perp, and `2 * w + (w, d) * d` is twice it, which is integral and
-    cuts out the same hyperplane.  The wall proportional to d projects to 0 and is dropped.
-    The index correction gives |det| of the quotient lattice, not of the rational basis.
+    projection w + (w, d)/2 * d of w to d^perp, integral because (w, d) is even.  Its square
+    is w^2 + (w, d)^2/2, which the record asserts to lie in {-2, -4}: a vector of square -2 or
+    -4 in an even lattice is primitive, so the transported normal is a root.  Clearing the
+    half by writing 2w + (w, d) * d instead would multiply every square by four and make the
+    class generate an index-two sublattice.  The wall proportional to d projects to 0 and is
+    dropped.  The index correction gives |det| of the quotient lattice, not of the rational
+    basis.
     """
     Wq = qbasis([[ip(v, unit(j)) for j in range(N)],
                  [ip(d, unit(j)) for j in range(N)]])
@@ -345,9 +350,11 @@ def trace(walls, v, d, label):
     projected = []
     for w in walls:
         c = ip(w, d)
-        assert c % 2 == 0 or c == 0
-        projected.append([2 * w[i] + c * d[i] for i in range(N)])
+        assert c % 2 == 0, (label, c)
+        projected.append([w[i] + (c // 2) * d[i] for i in range(N)])
     keep = [i for i, p in enumerate(projected) if any(ip(b, p) != 0 for b in basis)]
+    squares = [ip(projected[i], projected[i]) for i in keep]
+    assert all(q in (-2, -4) for q in squares), (label, squares)
     names = ["printed %d" % (i + 1) for i in keep]
     r = cone([projected[i] for i in keep], basis, label, names=names)
     assert abs(det) == 512, (label, det)
@@ -435,6 +442,8 @@ def main():
             if any(ip(b, p) != 0 for b in basis):
                 keep.append(i)
         P = [projected[i] for i in keep]
+        squares_delta = [ip(p, p) for p in P]
+        assert all(q in (-2, -4) for q in squares_delta), (k, squares_delta)
         names = ["printed %d" % (i + 1) for i in keep]
         print()
         print("cusp %s: kept printed walls %s; dropped (trace in Q v) %s"
