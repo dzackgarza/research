@@ -39,7 +39,7 @@ Put $k=\gcd(a,b,c)$, $q_0=q/k=a_0x^2+b_0xy+c_0y^2$, and $D=b_0^2-4a_0c_0>0$. The
    (g^*y,g^*\ell)=(\varepsilon\ell,\varepsilon y).
    $$
    Retain the integral solutions and transport them back. These at most four matrices are all of $\Orth(q_0)$.
-2. **Non-square discriminant.** Compute the fundamental solution $(t,u)$, with $u>0$ minimal, of the Pell equation $t^2-Du^2=4$ by binary-form reduction, and put
+2. **Non-square discriminant.** Compute the fundamental solution $(t,u)$, with $t>0$ and with $u>0$ minimal, of the Pell equation $t^2-Du^2=4$ by binary-form reduction, and put
    $$
    A(t,u)=\begin{pmatrix}
    (t-b_0u)/2&-c_0u\\
