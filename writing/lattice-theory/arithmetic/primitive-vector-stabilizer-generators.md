@@ -4,6 +4,7 @@ A Schreier family over a generating set of $\Orth(L)$ does not generate $\Stab_{
 This page proves what does generate it, for an arbitrary even indefinite integral lattice $L$ (@def:even-lattice) and an arbitrary primitive $v\in L$ (@def:primitive-embedding), with no hypothesis on the divisibility (@def:lattice-divisibility) in the isotropic case.
 The answer has two layers: an explicitly computed lattice of Eichler transvections (@def:eichler-siegel), and the lifts of a Schreier family for an explicit finite-index subgroup of the orthogonal group of the orthogonal complement.
 The isotropic case is @thm:isotropic-stabilizer-kernel, @prop:isotropic-stabilizer-image and @thm:isotropic-stabilizer-generators; the anisotropic case is @thm:anisotropic-stabilizer-image and @thm:anisotropic-stabilizer-generators.
+The analogue of the isotropic factorization for an isotropic *plane*, where the unipotent radical carries two Eichler parameters instead of one and the Levi part is normalized by the plane rather than by one vector, is a computation for $B=U\perp U\perp\generators{-1}^{7}$ at @thm:coble-plane-stabilizer-image(1); this page is the general statement for a single primitive vector.
 
 ## The isotropic case
 
@@ -203,7 +204,7 @@ So a computation that tests only the classes $a\in K_v$ when $d>1$ undercounts t
 ::: {.proposition #prop:isotropic-stabilizer-image title="The exact image in the orthogonal group of the quotient"}
 
 Let $v$ be primitive isotropic, let $f\in L$ satisfy $(v,f)=d$, and let $\kappa_v\in K_v^*$ be the functional $\kappa_v(y)\definedas(f,y)$.
-Let $\kappa_v^*\in K_v^\#$ be the element with $(\kappa_v^*,y)=\kappa_v(y)$ for all $y\in K_v$, which exists and is unique modulo $K_v$ because $K_v$ is nondegenerate, and let $\bar\kappa_v$ be its class in $A_{K_v}=K_v^\#/K_v$.
+Let $\kappa_v^*\in K_v^\#$ be the element with $(\kappa_v^*,y)=\kappa_v(y)$ for all $y\in K_v$, which exists and is unique because $K_v$ is nondegenerate and $\kappa_v$ is integral-valued on $K_v$, and let $\bar\kappa_v$ be its class in $A_{K_v}=K_v^\#/K_v$.
 For $\psi\in\Orth(K_v)$ let
 $$
 \bar\nu_\psi\definedas\psi\kappa_v^*-\kappa_v^*\in K_v^\# ,
