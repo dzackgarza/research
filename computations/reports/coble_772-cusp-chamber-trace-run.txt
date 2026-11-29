@@ -157,7 +157,9 @@ cusp 2: kept printed walls [1, 2, 3, 4, 5, 6, 7, 8, 9]; dropped (trace in Q v) [
      -> 9 facets
    the basis of W = v^perp cap delta^perp generates a sublattice of index 1, so det K_v = 512
    K_v: rank 9, even True, |det K_v| = 512 = 2^9 True
-   det of the Gram of the traces is 512 = |det K_v|, so the traces are a Z-basis of the dual of K_v
+   det of the Gram of the nine integral traces is 512 = |det K_v|; in the
+   saturated basis of section K this makes them a Z-basis of K_v, not of
+   K_v^*, whose Gram determinant would be 1/512
 
 cusp 3: kept printed walls [1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12]; dropped (trace in Q v) [8]
    squares of the traces: [-4, -4, -4, -4, -4, -4, -4, -4, -2, -2, -2]
@@ -284,13 +286,23 @@ so the two traces are isometric, both with 10 facets
 ====================================================================================================
 H. the choice of chamber does not change the count: every printed (-2)-wall
 ====================================================================================================
-The printed chamber C_v is one fundamental domain for W_v in C^+(Q_v) [@AEGS25,
-Cor. 3.12].  For any chamber g C_v whose closure meets the wall H_delta in a
-codimension-one facet, g^-1 H_delta = (g^-1 delta)^perp is a wall of C_v, so
-g^-1 delta = +-alpha_i for a printed wall alpha_i, and alpha_i^2 = delta^2 = -2;
-g^-1 carries g C_v cap H_delta isometrically onto C_v cap alpha_i^perp.  So the
-only chambers that can occur give the trace at a printed (-2)-wall, and every
-printed (-2)-wall is cut here.
+C_v is a fundamental chamber for W(Gamma_En,2,e) in C^+(T^En), by [@AEGS25,
+Lemma 3.8]: C_v is the folded chamber C cap (T_En (x) R) of the chamber C of
+W(Gamma_dP,e) on the boundary lattice T^dP [@AEGS25, Fig. 5, Section 3.5,
+Lemmas 3.9-3.10], and the lemma's hypothesis - that this intersection have
+maximal dimension - is the full-dimensionality asserted in section C and
+section M: all ten, twelve, eleven and fourteen printed walls are facets of a
+cone of dimension 10 in T^En = v^perp/Z v.  [@AEGS25, Cor. 3.12] supplies only
+the classification of the five folded diagrams, not the chamber.
+For any chamber gC_v whose closure meets the wall H_delta in a codimension-one
+facet, g^-1(H_delta) contains a facet of C_v, so (g^-1 delta)^perp = alpha_i^perp
+for a printed wall normal alpha_i.  Every printed wall normal is primitive
+(content 1, asserted in section M), so hyperplane equality gives only
+g^-1 delta = t alpha_i with t rational; applying the form, -2 = t^2 alpha_i^2.
+For alpha_i^2 = -2 this forces t = +-1; for alpha_i^2 = -4 it asks for
+t^2 = 1/2, which no rational t satisfies.  So only the printed (-2)-walls can
+be reached, and g^-1 carries gC_v cap H_delta isometrically onto
+C_v cap alpha_i^perp.  Every printed (-2)-wall is cut below.
 
 cusp 2: 1 printed (-2)-walls, at printed nodes [10]
   cusp 2 cut by printed 10: 9 walls, ambient dimension 9, determinant of the form on the chosen rational basis 512 (a basis, not a Z-basis)
@@ -458,9 +470,314 @@ faceting wall gives one of the traces computed above; their counts are 9 at cusp
 (3) depends on which chamber of W_v is chosen.
 
 ====================================================================================================
+I. saturated integral bases of K_v, and its finite discriminant form
+====================================================================================================
+
+cusp 2: Lambda = v^perp cap delta^perp in Z^12, saturated, ten columns:
+    [1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+    [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+    [0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0]
+    [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0]
+    [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0]
+    [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+   the nine vectors of the quotient basis, each orthogonal to v and to delta:
+    [1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+    [0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0]
+    [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0]
+    [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0]
+    [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+   Gram matrix of K_v in that Z-basis:
+    [2, 0, 0, 0, 0, 0, 0, 0, 0]
+    [0, -4, 0, 2, 0, 0, 0, 0, 0]
+    [0, 0, -4, 0, 2, 0, 0, 0, 0]
+    [0, 2, 0, -4, 2, 0, 0, 0, 0]
+    [0, 0, 2, 2, -4, 2, 0, 0, 0]
+    [0, 0, 0, 0, 2, -4, 2, 0, 0]
+    [0, 0, 0, 0, 0, 2, -4, 2, 0]
+    [0, 0, 0, 0, 0, 0, 2, -4, 2]
+    [0, 0, 0, 0, 0, 0, 0, 2, -4]
+   rank 9, even True, |det| = 512, signature (1, 8)
+   Smith invariant factors of the Gram matrix: [2, 2, 2, 2, 2, 2, 2, 2, 2], so A(K_v) = (Z/2)^9
+   q-values on A = (1/2)Z^9/Z^9 with multiplicities: [('0', 136), ('1', 120), ('1/2', 136), ('3/2', 120)]
+   delta(K_v) = 1, so (t_+, t_-, a, delta) = (1, 8, 9, 1)
+   the Gram matrix is, entry by entry, the standard block matrix of
+   <2> + E8(2) = diag(2) + (-2 Cartan(E8)): K_v is that lattice in this
+   exhibited saturated Z-basis, so no isometry has to be cited for it
+
+cusp 3: Lambda = v^perp cap delta^perp in Z^12, saturated, ten columns:
+    [1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+    [0, 0, -1, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+    [0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0]
+    [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0]
+    [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0]
+    [0, 0, -1, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+   the nine vectors of the quotient basis, each orthogonal to v and to delta:
+    [1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+    [0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0]
+    [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0]
+    [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0]
+    [0, 0, -1, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+   Gram matrix of K_v in that Z-basis:
+    [2, 0, 0, 0, 0, 0, 0, 0, 0]
+    [0, -4, 0, 2, 0, 0, 0, 0, 0]
+    [0, 0, -4, 0, 2, 0, 0, 0, 0]
+    [0, 2, 0, -4, 2, 0, 0, 0, 0]
+    [0, 0, 2, 2, -4, 2, 0, 0, 0]
+    [0, 0, 0, 0, 2, -4, 2, 0, 0]
+    [0, 0, 0, 0, 0, 2, -4, 2, 0]
+    [0, 0, 0, 0, 0, 0, 2, -4, 2]
+    [0, 0, 0, 0, 0, 0, 0, 2, -4]
+   rank 9, even True, |det| = 512, signature (1, 8)
+   Smith invariant factors of the Gram matrix: [2, 2, 2, 2, 2, 2, 2, 2, 2], so A(K_v) = (Z/2)^9
+   q-values on A = (1/2)Z^9/Z^9 with multiplicities: [('0', 136), ('1', 120), ('1/2', 136), ('3/2', 120)]
+   delta(K_v) = 1, so (t_+, t_-, a, delta) = (1, 8, 9, 1)
+
+cusp 4: Lambda = v^perp cap delta^perp in Z^12, saturated, ten columns:
+    [1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+    [0, 0, -2, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+    [0, 0, -1, 0, 1, 0, 0, 0, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0]
+    [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0]
+    [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0]
+    [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+   the nine vectors of the quotient basis, each orthogonal to v and to delta:
+    [1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+    [0, 0, -1, 0, 1, 0, 0, 0, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0]
+    [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0]
+    [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0]
+    [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+   Gram matrix of K_v in that Z-basis:
+    [2, 0, 0, 0, 0, 0, 0, 0, 0]
+    [0, -4, 0, 2, 0, 0, 0, 0, 0]
+    [0, 0, -4, 0, 2, 0, 0, 0, 0]
+    [0, 2, 0, -4, 2, 0, 0, 0, 0]
+    [0, 0, 2, 2, -4, 2, 0, 0, 0]
+    [0, 0, 0, 0, 2, -4, 2, 0, 0]
+    [0, 0, 0, 0, 0, 2, -4, 2, 0]
+    [0, 0, 0, 0, 0, 0, 2, -4, 2]
+    [0, 0, 0, 0, 0, 0, 0, 2, -4]
+   rank 9, even True, |det| = 512, signature (1, 8)
+   Smith invariant factors of the Gram matrix: [2, 2, 2, 2, 2, 2, 2, 2, 2], so A(K_v) = (Z/2)^9
+   q-values on A = (1/2)Z^9/Z^9 with multiplicities: [('0', 136), ('1', 120), ('1/2', 136), ('3/2', 120)]
+   delta(K_v) = 1, so (t_+, t_-, a, delta) = (1, 8, 9, 1)
+
+cusp 4.5: Lambda = v^perp cap delta^perp in Z^12, saturated, ten columns:
+    [1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+    [0, 0, 1, -2, 0, 0, 0, 0, 0, 0, 0, 0]
+    [0, 0, 0, -1, 1, 0, 0, 0, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0]
+    [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0]
+    [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0]
+    [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+   the nine vectors of the quotient basis, each orthogonal to v and to delta:
+    [1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+    [0, 0, 0, -1, 1, 0, 0, 0, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0]
+    [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0]
+    [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0]
+    [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+   Gram matrix of K_v in that Z-basis:
+    [2, 0, 0, 0, 0, 0, 0, 0, 0]
+    [0, -4, 0, 2, 0, 0, 0, 0, 0]
+    [0, 0, -4, 0, 2, 0, 0, 0, 0]
+    [0, 2, 0, -4, 2, 0, 0, 0, 0]
+    [0, 0, 2, 2, -4, 2, 0, 0, 0]
+    [0, 0, 0, 0, 2, -4, 2, 0, 0]
+    [0, 0, 0, 0, 0, 2, -4, 2, 0]
+    [0, 0, 0, 0, 0, 0, 2, -4, 2]
+    [0, 0, 0, 0, 0, 0, 0, 2, -4]
+   rank 9, even True, |det| = 512, signature (1, 8)
+   Smith invariant factors of the Gram matrix: [2, 2, 2, 2, 2, 2, 2, 2, 2], so A(K_v) = (Z/2)^9
+   q-values on A = (1/2)Z^9/Z^9 with multiplicities: [('0', 136), ('1', 120), ('1/2', 136), ('3/2', 120)]
+   delta(K_v) = 1, so (t_+, t_-, a, delta) = (1, 8, 9, 1)
+
+cusp 5: Lambda = v^perp cap delta^perp in Z^12, saturated, ten columns:
+    [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+    [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+    [1, 1, 0, 0, -2, 0, 0, 0, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0]
+    [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0]
+    [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0]
+    [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+   the nine vectors of the quotient basis, each orthogonal to v and to delta:
+    [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+    [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]
+    [1, 1, 0, 0, -2, -2, 0, 0, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0]
+    [0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0]
+    [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0]
+    [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0]
+    [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1]
+   Gram matrix of K_v in that Z-basis:
+    [0, 2, 0, 0, 0, 0, 0, 0, 0]
+    [2, 0, 0, 0, 0, 0, 0, 0, 0]
+    [0, 0, -30, -4, -4, 0, 0, 0, 0]
+    [0, 0, -4, -4, 2, 0, 0, 0, 0]
+    [0, 0, -4, 2, -4, 2, 0, 0, 0]
+    [0, 0, 0, 0, 2, -4, 2, 0, 0]
+    [0, 0, 0, 0, 0, 2, -4, 2, 0]
+    [0, 0, 0, 0, 0, 0, 2, -4, 2]
+    [0, 0, 0, 0, 0, 0, 0, 2, -4]
+   rank 9, even True, |det| = 512, signature (1, 8)
+   Smith invariant factors of the Gram matrix: [2, 2, 2, 2, 2, 2, 2, 2, 2], so A(K_v) = (Z/2)^9
+   q-values on A = (1/2)Z^9/Z^9 with multiplicities: [('0', 136), ('1', 120), ('1/2', 136), ('3/2', 120)]
+   delta(K_v) = 1, so (t_+, t_-, a, delta) = (1, 8, 9, 1)
+
+====================================================================================================
+J. the nine trace lattices are (9,9,1)_1, by Smith data and discriminant form
+====================================================================================================
+cusp 2 cut at printed 10: |det| 512, Smith [2]*9, signature (1, 8), delta 1
+cusp 3 cut at printed 8 : |det| 512, Smith [2]*9, signature (1, 8), delta 1
+cusp 3 cut at printed 12: |det| 512, Smith [2]*9, signature (1, 8), delta 1
+cusp 4 cut at printed 8 : |det| 512, Smith [2]*9, signature (1, 8), delta 1
+cusp 4 cut at printed 10: |det| 512, Smith [2]*9, signature (1, 8), delta 1
+cusp 5 cut at printed 11: |det| 512, Smith [2]*9, signature (1, 8), delta 1
+cusp 5 cut at printed 12: |det| 512, Smith [2]*9, signature (1, 8), delta 1
+cusp 5 cut at printed 13: |det| 512, Smith [2]*9, signature (1, 8), delta 1
+cusp 5 cut at printed 14: |det| 512, Smith [2]*9, signature (1, 8), delta 1
+
+====================================================================================================
+K. the cusp-2 normals are a Z-basis of K_v, and not of K_v^*
+====================================================================================================
+the nine normals in the saturated Z-basis, one column per printed wall [1, 2, 3, 4, 5, 6, 7, 8, 9]:
+    [0, 0, 0, 0, 0, 0, 0, 0, 1]
+    [1, 0, 0, 0, 0, 0, 0, 0, -2]
+    [0, 1, 0, 0, 0, 0, 0, 0, -3]
+    [0, 0, 1, 0, 0, 0, 0, 0, -4]
+    [0, 0, 0, 1, 0, 0, 0, 0, -6]
+    [0, 0, 0, 0, 1, 0, 0, 0, -5]
+    [0, 0, 0, 0, 0, 1, 0, 0, -4]
+    [0, 0, 0, 0, 0, 0, 1, 0, -3]
+    [0, 0, 0, 0, 0, 0, 0, 1, -2]
+N is integral and det N = 1: the normals are a Z-basis of K_v
+N^T G_K N, entry by entry the chamber matrix of section L:
+    [-4, 0, 2, 0, 0, 0, 0, 0, 0]
+    [0, -4, 0, 2, 0, 0, 0, 0, 0]
+    [2, 0, -4, 2, 0, 0, 0, 0, 0]
+    [0, 2, 2, -4, 2, 0, 0, 0, 0]
+    [0, 0, 0, 2, -4, 2, 0, 0, 0]
+    [0, 0, 0, 0, 2, -4, 2, 0, 0]
+    [0, 0, 0, 0, 0, 2, -4, 2, 0]
+    [0, 0, 0, 0, 0, 0, 2, -4, 2]
+    [0, 0, 0, 0, 0, 0, 0, 2, -2]
+det G_K = 512; the dual K_v^* has Gram G_K^-1 of determinant 1/512 = 1/512, so the
+integral normals with Gram determinant 512 are a basis of K_v, not of K_v^*.
+the dual basis, for contrast, is the nine columns of G_K^-1:
+    ['1/2', '0', '0', '0', '0', '0', '0', '0', '0']
+    ['0', '-2', '-5/2', '-7/2', '-5', '-4', '-3', '-2', '-1']
+    ['0', '-5/2', '-4', '-5', '-15/2', '-6', '-9/2', '-3', '-3/2']
+    ['0', '-7/2', '-5', '-7', '-10', '-8', '-6', '-4', '-2']
+    ['0', '-5', '-15/2', '-10', '-15', '-12', '-9', '-6', '-3']
+    ['0', '-4', '-6', '-8', '-12', '-10', '-15/2', '-5', '-5/2']
+    ['0', '-3', '-9/2', '-6', '-9', '-15/2', '-6', '-4', '-2']
+    ['0', '-2', '-3', '-4', '-6', '-5', '-4', '-3', '-3/2']
+    ['0', '-1', '-3/2', '-2', '-3', '-5/2', '-2', '-3/2', '-1']
+
+====================================================================================================
+L. the chamber transport is an integral isometry of lattices
+====================================================================================================
+The chamber matrix entered from the bond list of thm:coble-cusp-chamber, which is
+also the matrix of [@AN06, Table 1, entry N = 10, (9,9,1), g = 2, k = 0]:
+    [-4, 0, 2, 0, 0, 0, 0, 0, 0]
+    [0, -4, 0, 2, 0, 0, 0, 0, 0]
+    [2, 0, -4, 2, 0, 0, 0, 0, 0]
+    [0, 2, 2, -4, 2, 0, 0, 0, 0]
+    [0, 0, 0, 2, -4, 2, 0, 0, 0]
+    [0, 0, 0, 0, 2, -4, 2, 0, 0]
+    [0, 0, 0, 0, 0, 2, -4, 2, 0]
+    [0, 0, 0, 0, 0, 0, 2, -4, 2]
+    [0, 0, 0, 0, 0, 0, 0, 2, -2]
+det = 512 = |det K_v|, so nine roots with this Gram matrix span a sublattice of
+index 1 in K_v; det N = 1 says the same directly for the traced normals.
+So e_i -> n_i extends to an integral isometry phi: (Z^9, G_chamber) -> K_v, with
+matrix N and inverse
+    [2, 1, 0, 0, 0, 0, 0, 0, 0]
+    [3, 0, 1, 0, 0, 0, 0, 0, 0]
+    [4, 0, 0, 1, 0, 0, 0, 0, 0]
+    [6, 0, 0, 0, 1, 0, 0, 0, 0]
+    [5, 0, 0, 0, 0, 1, 0, 0, 0]
+    [4, 0, 0, 0, 0, 0, 1, 0, 0]
+    [3, 0, 0, 0, 0, 0, 0, 1, 0]
+    [2, 0, 0, 0, 0, 0, 0, 0, 1]
+    [1, 0, 0, 0, 0, 0, 0, 0, 0]
+Both sides are Z-bases of their lattices - on the chamber side because
+det G_chamber = 512 = |det K_v| forces index 1.  The trace cone is therefore the
+chamber of W^(2,4)(K_v) [@AN06, Thm. 3.1 and Table 1] carried by an isometry of
+the integral lattices, not an isometry of their real spans alone.
+
+====================================================================================================
+M. the remaining hypotheses, checked: maximal dimension, primitive normals, roots
+====================================================================================================
+cusp 2  : 10 printed walls, all primitive (content 1): True; all of them facets
+           of a full-dimensional cone in T^En = v^perp/Z v, of dimension 10
+cusp 3  : 12 printed walls, all primitive (content 1): True; all of them facets
+           of a full-dimensional cone in T^En = v^perp/Z v, of dimension 10
+cusp 4  : 11 printed walls, all primitive (content 1): True; all of them facets
+           of a full-dimensional cone in T^En = v^perp/Z v, of dimension 10
+cusp 4.5: 11 printed walls, all primitive (content 1): True; all of them facets
+           of a full-dimensional cone in T^En = v^perp/Z v, of dimension 10
+cusp 5  : 14 printed walls, all primitive (content 1): True; all of them facets
+           of a full-dimensional cone in T^En = v^perp/Z v, of dimension 10
+
+the wall scalars: t^2 = -2/alpha_i^2 is 1 for alpha_i^2 = -2, and irrational for
+alpha_i^2 = -4: sqrt(-2/-2) = 1, sqrt(-2/-4) rational: False
+
+the transported normals at cusp 2: square, and div in K_v = gcd of the pairings
+with the nine basis vectors; a (-4)-vector is a root only if that gcd is even:
+   square -4, div 2, root True
+   square -4, div 2, root True
+   square -4, div 2, root True
+   square -4, div 2, root True
+   square -4, div 2, root True
+   square -4, div 2, root True
+   square -4, div 2, root True
+   square -4, div 2, root True
+   square -2, div 2, root True
+the eight (-4)-normals have even divisibility, and a (-2)-vector is a root
+whatever its divisibility is, so all nine are roots of K_v [@AEGS25, 3.4].
+
+====================================================================================================
 VERDICT
 ====================================================================================================
 At each of Sterk's cusps 2, 3, 4, 5 exactly one printed wall is +-delta and it is a facet of the printed chamber.
 The trace of the chamber on delta^perp has 9, 11, 10 and 13 facets at cusps 2, 3, 4, 5, and every other printed wall is one of them.
 At cusp 2 the traces have eight norms -4 and one -2 and their Gram matrix is the bond list of the Coble chamber, [@AN06, Table 1, N = 10, (9,9,1), g = 2, k = 0].
+The nine traced normals are a Z-basis of K_v (det N = 1 in a saturated Z-basis),
+all nine are roots (eight of square -4 with divisibility 2, one of square -2),
+and the map from the chamber matrix to K_v is an integral isometry of the two
+lattices.  K_v is <2> + E8(2) in an exhibited saturated Z-basis, and the nine
+trace lattices are each (9,9,1)_1 by Smith invariants nine 2s and delta = 1.
 No two of the four traces are isometric, so the local reflection chamber singles out cusp 2.
