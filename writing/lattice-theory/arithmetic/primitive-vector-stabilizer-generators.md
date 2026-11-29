@@ -245,6 +245,15 @@ The set is finite because $K_v\subseteq K_v^\#$ has finite index and $dK_v^\#\su
 
 :::
 
+::: {.remark #rem:isotropic-image-lift-dependence title="The criterion quantifies over lifts, and a single lift will not do"}
+
+Fixing one lift $h$ of $\psi$ and testing only the class $p$ that @eq-isotropic-image-linear produces from it is *not* a criterion for $\psi\in\overline G_v$; the criterion of @prop:isotropic-stabilizer-image quantifies over the whole coset $\bar\nu_\psi+dK_v^\#$, which is the set of classes produced by all lifts.
+An example is $L=U(2)\perp\langle 2\rangle$: a basis $e,f,k$ with $e^2=f^2=(e,k)=(f,k)=0$, $(e,f)=2$ and $k^2=2$, and $v\definedas e$.
+Then $d=2$, $M_v=\langle e,k\rangle$, $K_v=\langle k\rangle\cong\langle 2\rangle$ and $\kappa_v=0$, so $\bar\nu_\psi=0$ and the coset is $dK_v^\#=K_v$.
+The lifts of $-\id_{K_v}$ are $h_c(k)=-k+ce$ for $c\in\ZZ$; the lift $h_c$ produces $p_h=-ck$, and $\Phi_v(p_h)=c^2$ by @prop:isotropic-stabilizer-image, which lies in $d\ZZ=2\ZZ$ exactly for $c$ even.
+So the fixed-lift test rejects $-\id_{K_v}$ for $c$ odd, although $-\id_{K_v}\in\overline G_v$ by @cor:isotropic-stabilizer-split: the lift $h_0$ realises it.
+:::
+
 ::: {.theorem #thm:isotropic-stabilizer-image-level title="The image has finite index, with an explicit congruence level"}
 
 Let $R$ be a positive integer and let $\Gamma_v(R)\definedas\ker\qty{\Orth(K_v)\too\Orth(K_v/RK_v)}$ be the principal congruence subgroup (@def:discriminant-rep) of level $R$ of $\Orth(K_v)$.
@@ -306,6 +315,26 @@ and the second subgroup contains the first with index $2$.
 The elements $\sigma_{t,s}$ generate $\overline G_v$ by Schreier's lemma, since $S$ generates $\Orth(K_v)$ and $T$ is a transversal.
 The subgroup on the right of the first display maps onto $\langle\sigma_{t,s}\rangle=\overline G_v$ under $\rho_v$ and contains $\ker\rho_v=U_v$; hence it equals the full preimage of $\overline G_v$, which is $\Stab_{\Orth(L)}(v)$.
 The element $-\id_L$ is an isometry of $L$ sending $v$ to $-v$, so $\Stab_{\Orth(L)}(\ZZ v)=\Stab_{\Orth(L)}(v)\cup(-\id_L)\Stab_{\Orth(L)}(v)$, and $-\id_L\notin\Stab_{\Orth(L)}(v)$ since $v\ne0$.
+
+:::
+
+::: {.corollary #cor:two-sided-transfer title="The two stabilizers generate each other"}
+
+Let $u\definedas-\id_L$ and let $X\subseteq\Stab_{\Orth(L)}(\ZZ v)$ be a generating set with $X^{-1}=X$.
+Put $X_0\definedas X\cap\Stab_{\Orth(L)}(v)$ and $X_1\definedas X\setminus X_0$, and for $x\in X$ let $\varepsilon(x)\in\{\pm1\}$ be the sign with $x(v)=\varepsilon(x)v$.
+Then
+$$
+\Stab_{\Orth(L)}(v)=\left\langle X_0,\ \theset{xu,\ ux\mid x\in X_1},\ \theset{uxu\mid x\in X_0}\right\rangle .
+$$
+Together with @thm:isotropic-stabilizer-generators, which passes from a generating set of $\Stab_{\Orth(L)}(v)$ to one of $\Stab_{\Orth(L)}(\ZZ v)$, this shows that the two stabilizers generate each other.
+:::
+
+::: {.proof}
+
+Every listed element fixes $v$: for $x\in X_0$ both $x$ and $u x u$ do, and for $x\in X_1$ one has $x(v)=-v$, so $(xu)(v)=x(-v)=v$ and $(ux)(v)=u(-v)=v$.
+Conversely let $g\in\Stab_{\Orth(L)}(v)$ and write $g=y_1\cdots y_k$ with $y_i\in X$; put $g_i\definedas y_1\cdots y_i$ and $\eta_i\definedas\varepsilon(g_i)\in\{\pm1\}$, so $\eta_0=1$ and $\eta_k=\varepsilon(g)=1$, and let $\bar g_i\in\{\id,u\}$ be $u$ if $\eta_i=-1$ and $\id$ otherwise.
+Then $y_i=\bar g_{i-1}^{-1}c_i\bar g_i$ with $c_i\definedas\bar g_{i-1}y_i\bar g_i^{-1}$, and $c_i$ fixes $v$ because $\varepsilon(c_i)=\eta_{i-1}\varepsilon(y_i)\eta_i^{-1}=1$; moreover $c_i$ is one of $y_i$, $u y_i u$, $y_i u$, $u y_i$ according as $y_i\in X_0$ or $X_1$ and $\eta_{i-1}=\pm1$.
+Multiplying, the factors $\bar g_i^{-1}\bar g_i$ telescope and $\bar g_k=\id$, so $g=c_1\cdots c_k$ lies in the displayed subgroup.
 
 :::
 
