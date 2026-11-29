@@ -23,8 +23,15 @@ decides by exact integer and rational arithmetic, and nothing else:
       to the nine-facet cone at cusp 2, and no two of them are isometric to each other;
   (G) the cusp-4 chamber is drawn at the representative 2e' + f' + abar_1 of Sterk (4.3.8),
       not at the (4.2.3) representative e' + 2f' + abar_1; the swap e <-> f, e' <-> f' is an
-      isometry of T_En carrying one chamber to the other and fixing delta, so the two
-      representatives give isometric traces.
+      isometry of T_En carrying one chamber to the other and preserving the wall delta^perp,
+      so the two representatives give isometric traces;
+  (H) the count does not depend on which chamber of W_v is cut.  C_v is one fundamental
+      domain for W_v [@AEGS25, Cor. 3.12]; if a chamber gC_v meets the wall H_delta in a
+      codimension-one facet then g^-1(delta) is a printed wall of square -2, so the trace is
+      C_v cut at a printed (-2)-wall.  Every printed (-2)-wall is cut, by the integral
+      projection 2w + (w, d)d, and the counts are 9 at the single (-2)-wall of cusp 2, 11 at
+      both of cusp 3, 10 at both of cusp 4 and 13 at all four of cusp 5, asserted in the code
+      and not only printed; each trace lattice is again (9,9,1)_1, of determinant 512.
 
 How each decision is made
 -------------------------
@@ -234,35 +241,6 @@ def in_lattice(basis, x):
     return all(Rational(c).q == 1 for c in sol)
 
 
-def saturated(basis, n=N):
-    """A Z-basis of the saturation of the lattice the rows of basis generate."""
-    basis = [primitive(b) for b in basis]
-    r = len(basis)
-    for p in (2, 3, 5):
-        progress = True
-        while progress:
-            progress = False
-            for coeffs in itertools.product(range(p), repeat=r):
-                if not any(coeffs):
-                    continue
-                x = [sum(coeffs[i] * basis[i][k] for i in range(r)) for k in range(n)]
-                if any(v % p for v in x):
-                    continue
-                cand = [v // p for v in x]
-                if in_lattice(basis, cand):
-                    continue
-                basis = [cand] + basis[1:]
-                progress = True
-                break
-    assert lattice_index(basis, n) == 1, "saturation incomplete"
-    return [primitive(b) for b in basis]
-
-
-def sati(rows, n=N):
-    """A Z-basis of {x in Z^n : rows . x = 0}."""
-    return saturated(qbasis(rows, n), n)
-
-
 def with_vector(vector, basis, rank):
     """Reorder or replace so that `vector` is one of the `rank` basis vectors."""
     basis = list(basis)
@@ -345,6 +323,36 @@ def bonds(walls):
                 label = {Rational(1, 4): 3, Rational(1, 2): 4, Rational(3, 4): 6}.get(x)
                 out.append((i + 1, j + 1, int(g[i, j]), x, label))
     return out
+
+
+def trace(walls, v, d, label):
+    """The trace of the printed chamber on d^perp, for a printed wall d orthogonal to v.
+
+    d is a printed wall, so d is orthogonal to v and d^2 = -2; the trace is computed in
+    (v^perp cap d^perp)/Z d.  The normal of the trace of the wall w^perp is the orthogonal
+    projection of w to d^perp, and `2 * w + (w, d) * d` is twice it, which is integral and
+    cuts out the same hyperplane.  The wall proportional to d projects to 0 and is dropped.
+    The index correction gives |det| of the quotient lattice, not of the rational basis.
+    """
+    Wq = qbasis([[ip(v, unit(j)) for j in range(N)],
+                 [ip(d, unit(j)) for j in range(N)]])
+    assert len(Wq) == 10, len(Wq)
+    b10 = with_vector(v, Wq, 10)
+    basis = b10[:9]
+    index = lattice_index(basis + [v])
+    gram = Matrix(9, 9, lambda i, j: ip(basis[i], basis[j]))
+    det = abs(Rational(gram.det())) / index ** 2
+    projected = []
+    for w in walls:
+        c = ip(w, d)
+        assert c % 2 == 0 or c == 0
+        projected.append([2 * w[i] + c * d[i] for i in range(N)])
+    keep = [i for i, p in enumerate(projected) if any(ip(b, p) != 0 for b in basis)]
+    names = ["printed %d" % (i + 1) for i in keep]
+    r = cone([projected[i] for i in keep], basis, label, names=names)
+    assert abs(det) == 512, (label, det)
+    print("     |det| of the quotient lattice: %d" % abs(det))
+    return r, keep
 
 
 def banner(text):
@@ -496,6 +504,37 @@ def main():
     print("the trace Gram matrices at the two representatives agree entry by entry: %s"
           % (traces[4]["M"].tolist() == traces[4.5]["M"].tolist()))
     print("so the two traces are isometric, both with %d facets" % counts[4])
+
+    banner("H. the choice of chamber does not change the count: every printed (-2)-wall")
+    print("The printed chamber C_v is one fundamental domain for W_v in C^+(Q_v) [@AEGS25,")
+    print("Cor. 3.12].  For any chamber g C_v whose closure meets the wall H_delta in a")
+    print("codimension-one facet, g^-1 H_delta = (g^-1 delta)^perp is a wall of C_v, so")
+    print("g^-1 delta = +-alpha_i for a printed wall alpha_i, and alpha_i^2 = delta^2 = -2;")
+    print("g^-1 carries g C_v cap H_delta isometrically onto C_v cap alpha_i^perp.  So the")
+    print("only chambers that can occur give the trace at a printed (-2)-wall, and every")
+    print("printed (-2)-wall is cut here.")
+    expected = {2: [9], 3: [11, 11], 4: [10, 10], 5: [13, 13, 13, 13]}
+    for k in (2, 3, 4, 5):
+        walls = WALLS[k]()
+        v = CUSPS[k][1]
+        neg2 = [i for i, w in enumerate(walls) if ip(w, w) == -2]
+        print()
+        print("cusp %s: %d printed (-2)-walls, at printed nodes %s"
+              % (k, len(neg2), [i + 1 for i in neg2]))
+        per_wall = []
+        for i in neg2:
+            r, keep = trace(walls, v, walls[i], "cusp %s cut by printed %d" % (k, i + 1))
+            per_wall.append(len(r["facets"]))
+            print("   printed %2d: %d facets of the trace, from the %d non-vanishing walls"
+                  % (i + 1, len(r["facets"]), len(keep)))
+        assert per_wall == expected[k], (k, per_wall, expected[k])
+        print("   asserted: the trace has %s facets at cusp %s, at every printed (-2)-wall"
+              % (" and ".join(str(c) for c in per_wall), k))
+    print()
+    print("Every printed (-2)-wall is a (-2)-vector, so every chamber that meets H_delta in a")
+    print("faceting wall gives one of the traces computed above; their counts are 9 at cusp 2,")
+    print("11 at cusp 3, 10 at cusp 4 and 13 at cusp 5, the same as at delta.  No count in item")
+    print("(3) depends on which chamber of W_v is chosen.")
 
     banner("VERDICT")
     print("At each of Sterk's cusps 2, 3, 4, 5 exactly one printed wall is +-delta and it is "
