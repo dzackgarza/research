@@ -1,0 +1,37 @@
+research#783 acceptance item by item
+Page reviewed at cb1117ab4a; base 8013c881f9a1f67e0b5e007d4f41ee8344af1aaf.
+
+Original question, same objects and quantifiers: MET.
+For every even indefinite L and primitive v, primitive-vector-stabilizer-generators.md:9-105,398-422,487-505 gives a computable finite generating family of Stab_O(L)(v), and of Stab_O(L)(Zv) in the isotropic case. No U+U decomposition, definite-complement hypothesis, or divisibility-one hypothesis is used.
+
+General ambient finite generation: MET.
+thm:even-orthogonal-group-generators supplies S(M) for every nondegenerate even M: proved coordinate-box enumeration for definite M (:13-25), explicit square/non-square-discriminant algorithms for indefinite binary M (:27-64), and the exact Li--Margulis box for rank >= 3 (:66-79). The rank, integrality, symmetry, non-degeneracy and effectiveness hypotheses of Li--Margulis Theorem 2 and section 1.7 are checked. The old split-plane supply is not reused.
+
+Computable Schreier transversal: MET.
+lem:finite-image-schreier-transversal (:94-105) enumerates the finite image with S union S^-1, traverses all right cosets, stores representative words, and proves the Schreier generating statement. It never traverses the infinite O(L)-orbit of v.
+
+Isotropic lift: MET.
+thm:isotropic-stabilizer-generators (:398-422) takes S=S(K_v), computes the image subgroup modulo d, checks mod-d invariance on K_v^#, and lifts every Schreier element by the previously proved coset criterion. The full unipotent kernel and the primitive line stabilizer (index two) are included.
+
+Anisotropic lift: MET.
+thm:anisotropic-stabilizer-generators (:487-505) takes S=S(M_v), intersects the gluing stabilizer with the actual discriminant image, computes the transversal, and extends the Schreier elements by identity on Qv. No split-plane or definite-complement condition remains.
+
+Primitive unipotent, Levi, gluing and spinor quantifiers: MET.
+rem:primitive-stabilizer-quantifiers (:508-514) states that U_v is the full superlattice transvection kernel, arbitrary Schreier lifts need not form a Levi subgroup, the anisotropic family is the exact discriminant-gluing preimage, and S(M) generates full O(M) without a stable/discriminant/spinor restriction. A narrower consumer subgroup requires its own deciding finite representation.
+
+Known algorithms and hypotheses: MET.
+Li--Margulis Theorem 2 and section 1.7; Buchmann--Vollmer Proposition 6.12.7 as quoted by Uludag--Zeytin--Durmus section 4 equations (2)--(4) for primitive non-square binary forms; Conway--Sloane Chapter 15 section 3.1 Theorem 1 under the same non-square-determinant condition. Square discriminants are handled by the proved factor-permutation enumeration. No software black box or uncertified subgroup is used.
+
+Current page and valid examples preserved: MET.
+All seven existing example blocks are byte-identical to the parent. The Examples suffix has SHA-256 63534a4e7eeaf34d53341ce88985fbd64dfdcdb3c0422bbbb4078b04da48c35a at HEAD^ and HEAD.
+
+Proof sources: MET.
+Every new assertion is proved in an adjacent proof or cites a published numbered statement with hypotheses checked. The definite box cites the step-checked prop:definite-coordinate-bound. The Schreier argument is direct. Stabilizer lifts cite the page's existing proved kernel/image theorems. No approximate or merely spanning family is used.
+
+Checks.
+PASS: exact SymPy probe computations/reports/783-orthogonal-generation-probe.py; output in 783-orthogonal-generation-probe-run.txt. Five Pell automorphisms, minimal solutions for D=5,8,12, content normalization, an improper automorphism, and square-discriminant candidates all passed. Two erroneous probe drafts failed before this final passing version: an unavailable SymPy import and an invalid direct application of the primitive formula to an unnormalized form; neither is a failed mathematical example of the stated algorithm.
+PASS: git diff --check; 46 fenced blocks match and the six new block ids are unique.
+PASS: docs_check.py --source with the shared bibliography staged. Book-wide pre-existing bibliography/inline-URL findings remain; none is on primitive-vector-stabilizer-generators.md.
+NOT RUN: Quarto render; neither quarto nor uvx is installed (NO_QUARTO_OR_UVX).
+NOT RUN: engineering pytest; Sage/sage_extensions/dzack_research dependencies are unavailable. No suite or CI pass is claimed.
+NOT POSTED: no issue comment or closure through the read-only issue connector.
