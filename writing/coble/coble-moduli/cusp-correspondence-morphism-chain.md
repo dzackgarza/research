@@ -177,17 +177,18 @@ By [@AEGS25, §3.1, printed p. 589], two primitive isotropic lines of $T_{\mathr
 
 Retain $T=T_\Co$, $M=T_{\mathrm{dP}}$, the primitive embedding $\iota\colon T\injects M$, $G=\Orth^+(T)$ and $H=R_{\gent}\cap G$ of @prop:coble-k3-cusp-descent-group, and for a primitive isotropic line $\ell=\bZ v$ the invariants $c(\ell)=[v/2]\in A_T$ and $d(\ell)=\divisibility_{T_{\mathrm{dP}}}(\iota v)$ of that proposition. Write $A^0=[h/2]^{\perp}=A_{U(2)}\oplus A_{E_8(2)}$, with $u_1=[p/2]$ and $u_2=[q/2]$ the two nonzero isotropic classes of $A_{U(2)}$, $u_3=[(p+q)/2]$ its nonsingular class, and $E_0$, $E_1$ the $135$ nonzero singular and the $120$ nonsingular classes of $A_{E_8(2)}$.
 
-1. **(The four $H$-orbits, integrally classified.)** $H$ has exactly four orbits on the primitive isotropic lines of $T$. The class map $\ell\mapsto c(\ell)$ identifies them with the orbits of $P=\Orth(q_{U(2)})\times\Orth(q_{E_8(2)})$ on the $527$ nonzero isotropic classes $\mathcal C$ of $A^0$, and these are the four types
+1. **(The four $H$-orbits, integrally classified.)** $H$ has exactly four orbits on the primitive isotropic lines of $T$. The class map $\ell\mapsto c(\ell)$ identifies them with the orbits of $P=\Orth(q_{U(2)})\times\Orth(q_{E_8(2)})$ on the $527$ nonzero isotropic classes $\mathcal C$ of $A^0$, and these are the four types of classes
 $$
 \begin{aligned}
-(\text{nonzero singular},0) &= \theset{u_1,u_2}, &&\text{of size }2,\\
-(0,\text{nonzero singular}) &= \theset{(0,e):e\in E_0}, &&\text{of size }135,\\
-(\text{nonzero singular},\text{nonzero singular}) &= \theset{(u,e):u\in\theset{u_1,u_2},\ e\in E_0}, &&\text{of size }270,\\
-(\text{nonsingular},\text{nonsingular}) &= \theset{(u_3,e'):e'\in E_1}, &&\text{of size }120 .
+(\text{nonzero singular},0) &= \theset{u_1,u_2} &&(2\text{ classes}),\\
+(0,\text{nonzero singular}) &= \theset{(0,e):e\in E_0} &&(135\text{ classes}),\\
+(\text{nonzero singular},\text{nonzero singular}) &= \theset{(u,e):u\in\theset{u_1,u_2},\ e\in E_0} &&(270\text{ classes}),\\
+(\text{nonsingular},\text{nonsingular}) &= \theset{(u_3,e'):e'\in E_1} &&(120\text{ classes}).
 \end{aligned}
 $$
+The cardinalities $2$, $135$, $270$, $120$ are those of the four $P$-orbits, that is, the numbers of classes; the corresponding $H$-orbits of lines are the full preimages of these sets, one $\widetilde\Orth^+$-fibre over each class (@lem:o2-line-classmap(3)).
 2. **(Primitivity, and functoriality of the cusp map.)** $\iota v$ is primitive in $M$ for every primitive isotropic $v$ of $T$, so $\bZ\iota v$ is a primitive isotropic line and names a $0$-cusp of $\bbcpt{\fttz}$ (@lem:cusp-map-of-a-period-lattice-embedding(1)). Every $h\in H$ extends to an element of $\Orth^+(M)$ carrying $\iota v$ to $\iota(hv)$, and the resulting morphism $\bD(T)/H\to\bD(M)/\Orth^+(M)$, extended to the Baily--Borel compactifications, carries the $0$-cusp $[\ell]$ to $[\iota\ell]$ (@lem:cusp-map-of-a-period-lattice-embedding(2)). Hence the image cusp depends only on the $H$-orbit of $\ell$.
-3. **(The target images.)** $d$ is constant on $H$-orbits and equals $2$ exactly on the first type of (1); on the other three types it is $1$. So exactly one $H$-orbit --- the size-$2$ orbit $\theset{u_1,u_2}$ --- has image the $(18,0,0)_1$ cusp of $\bbcpt{\fttz}$, whose boundary lattice is $U\oplus E_8^2$, and the other three have image the $(18,2,0)_1$ cusp, whose boundary lattice is $U(2)\oplus E_8^2$ [@AEGS25, §3.1, printed p. 589]. The first is Sterk cusp $2$ [@AEGS25, Lem. 3.2 and Fig. 4, printed p. 590]; the other three are the cusps $3$, $4$, $5$, in an order this theorem does not determine.
+3. **(The target images.)** $d$ is constant on $H$-orbits and equals $2$ exactly on the first type of (1); on the other three types it is $1$. So exactly one $H$-orbit --- the one over the two-class type $\theset{u_1,u_2}$ --- has image the $(18,0,0)_1$ cusp of $\bbcpt{\fttz}$, whose boundary lattice is $U\oplus E_8^2$, and the other three have image the $(18,2,0)_1$ cusp, whose boundary lattice is $U(2)\oplus E_8^2$ [@AEGS25, §3.1, printed p. 589]. The first is Sterk cusp $2$ [@AEGS25, Lem. 3.2 and Fig. 4, printed p. 590]; the other three are the cusps $3$, $4$, $5$, in an order this theorem does not determine.
 4. **(The group hypothesis, and the full quotient.)** The assignment of (3) is available for $H$ and for every arithmetic subgroup of $H$, and for no larger arithmetic subgroup of $G$ (@prop:coble-k3-cusp-descent-group). No such assignment exists on the orbits of $G$ itself: for the full positive group it is not well defined, and no extension $\overline{\eta}$ of the inclusion of period domains to the Baily--Borel compactifications exists (@prop:unpolarized-coble-k3-cusp-nondescend).
 :::
 
