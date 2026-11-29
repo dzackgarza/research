@@ -6,6 +6,104 @@ The answer has two layers: an explicitly computed lattice of Eichler transvectio
 The isotropic case is @thm:isotropic-stabilizer-kernel, @prop:isotropic-stabilizer-image and @thm:isotropic-stabilizer-generators; the anisotropic case is @thm:anisotropic-stabilizer-image and @thm:anisotropic-stabilizer-generators.
 The analogue of the isotropic factorization for an isotropic *plane*, where the unipotent radical carries two Eichler parameters instead of one and the Levi part is normalized by the plane rather than by one vector, is a computation for $B=U\perp U\perp\generators{-1}^{7}$ at @thm:coble-plane-stabilizer-image(1); this page is the general statement for a single primitive vector.
 
+## A general generating family for the orthogonal group
+
+Throughout this section $M$ is a nondegenerate even integral lattice and $B$ is its Gram matrix in a selected $\ZZ$-basis. There is no hyperbolic-splitting hypothesis.
+
+::: {.lemma #lem:definite-orthogonal-enumeration title="Exact enumeration in the definite case"}
+
+If $M$ is definite of rank $r$, then $\Orth(M)$ is finite and its elements can be enumerated exactly. More precisely, replace $B$ by $-B$ if necessary so that $B$ is positive definite. The image of the $j$-th basis vector under an isometry satisfies
+$$
+|x_i|\le \left\lfloor\sqrt{B_{jj}(B^{-1})_{ii}}\right\rfloor .
+$$
+Enumerating these integral boxes and retaining the matrices $g$ with $g^TBg=B$ therefore returns a finite generating set $S_{\mathrm{def}}(M)$ of $\Orth(M)$.
+:::
+
+::: {.proof}
+
+The displayed bounds are @prop:definite-coordinate-bound. There are finitely many candidate images of the selected basis. Every isometry occurs among them, and the matrix equation selects exactly the isometries; it also implies $\det(g)^2=1$. Thus the returned set is all of the finite group $\Orth(M)$, not merely a spanning subset.
+:::
+
+::: {.lemma #lem:indefinite-binary-orthogonal-generators title="An explicit binary indefinite generating family"}
+
+Suppose that $M$ is indefinite of rank $2$, and write
+$$
+B=\begin{pmatrix}2a&b\\b&2c\end{pmatrix},\qquad
+q(x,y)=ax^2+bxy+cy^2 .
+$$
+Put $k=\gcd(a,b,c)$, $q_0=q/k=a_0x^2+b_0xy+c_0y^2$, and $D=b_0^2-4a_0c_0>0$. Then $\Orth(M)=\Orth(q_0)$, and the following finite procedure returns a generating set $S_{\mathrm{bin}}(M)$.
+
+1. **Square discriminant.** If $D$ is a square, transport $q_0$ by a computable element of $\GL_2(\ZZ)$ so that $q_0=y\ell$ with $\ell=b'x+c'y$ and $\gcd(b',c')=1$. For each $\varepsilon=\pm1$, solve the two linear systems
+   $$
+   (g^*y,g^*\ell)=(\varepsilon y,\varepsilon\ell),\qquad
+   (g^*y,g^*\ell)=(\varepsilon\ell,\varepsilon y).
+   $$
+   Retain the integral solutions and transport them back. These at most four matrices are all of $\Orth(q_0)$.
+2. **Non-square discriminant.** Compute the fundamental solution $(t,u)$, with $u>0$ minimal, of the Pell equation $t^2-Du^2=4$ by binary-form reduction, and put
+   $$
+   A(t,u)=\begin{pmatrix}
+   (t-b_0u)/2&-c_0u\\
+   a_0u&(t+b_0u)/2
+   \end{pmatrix}.
+   $$
+   Buchmann–Vollmer, *Binary Quadratic Forms*, Proposition 6.12.7, as quoted by [Uludağ–Zeytin–Durmuş, §4, eqs. (2)–(4)](https://www.numdam.org/item/JTNB_2017__29_2_445_0.pdf), identifies the fundamental proper automorphism by this minimality condition and gives the displayed parametrization of all proper automorphisms. Thus the proper automorphism group is $\langle-\id,A(t,u)\rangle$.
+   To decide whether there is an improper automorphism, put $J=\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$ and compare the reduction cycles of $q_0$ and $q_0\circ J$ using Conway–Sloane [@CS10, Chap. 15, §3.1, Thm. 1]. If they coincide, the tracked unimodular transformations give $H\in\SL_2(\ZZ)$ with $H^T B_0H=J^TB_0J$, where $B_0=B/k$; set $R=HJ$. Then
+   $$
+   S_{\mathrm{bin}}(M)=\{-\id,A(t,u)\}\cup\theset{R:\text{such an }H\text{ exists}},
+   $$
+   where the last set has at most one element. Transport the matrices to the selected basis of $M$ if the reduction used another basis.
+
+In both cases $S_{\mathrm{bin}}(M)$ generates $\Orth(M)$.
+:::
+
+::: {.proof}
+
+Scaling by $k$ does not change the isometry group. In the square-discriminant case, primitive integral isotropic vectors exist, and extending one to a basis gives the displayed factorization. Gauss's lemma says that $y$ and $\ell$ are primitive irreducible linear polynomials. An integral automorphism must permute these two factors up to signs, and preservation of their product forces the same sign on both. The four systems therefore exhaust the group; in particular it is finite.
+
+In the non-square case, $q_0$ is primitive, as required by the cited Pell parametrization. Its proper automorphism group is infinite cyclic modulo $\pm\id$, and the cited proposition selects a generator by the least positive Pell second coordinate. Every automorphism of determinant $+1$ is taken care of by $-\id$ and $A(t,u)$. If $g$ has determinant $-1$, then $H=gJ$ has determinant $+1$ and $H^TB_0H=J^TB_0J$, so the cycle comparison finds an $H$. Conversely, such an $H$ gives $R^TB_0R=B_0$ for $R=HJ$, with $\det R=-1$. Thus the improper elements are either empty or the single coset $R\langle-\id,A(t,u)\rangle$. The cycle theorem applies because $\det B_0=-D$ is nonzero and not a square, and its tracked steps are integral unimodular transformations.
+:::
+
+::: {.lemma #lem:li-margulis-generating-box title="The Li–Margulis generating box"}
+
+Suppose that $M$ has rank $r\ge3$ and write $\|B\|_\infty=\max_{i,j}|B_{ij}|$. There is a computable constant $C_r$, depending only on $r$, such that
+$$
+S_{\mathrm{LM}}(M)=\theset{g\in\Mat_r(\ZZ):\ g^TBg=B,\quad
+\|g\|_\infty<C_r|\det B|^{r^6}\|B\|_\infty^{3r^4}}
+$$
+is finite and generates $\Orth(M)$.
+:::
+
+::: {.proof}
+
+Since $B$ is integral, symmetric and nondegenerate, Li–Margulis [@LM16b, Theorem 2] applies with $n=r$. It asserts precisely that this set generates. Their §1.7 states that the dimensional constants can be evaluated from the argument, and their appendix supplies the compact set needed for the one constant singled out there. Hence the bound can be evaluated algorithmically from $r$. The set is finite because it is contained in a finite matrix box, and the congruence test is exact. Neither isotropy nor an integral split hyperbolic plane is a hypothesis of their theorem.
+:::
+
+::: {.theorem #thm:even-orthogonal-group-generators title="A computable finite generating family for every even orthogonal group"}
+
+Define $S(M)$ as follows: the empty set for rank zero; $S_{\mathrm{def}}(M)$ from @lem:definite-orthogonal-enumeration if $M$ is definite; $S_{\mathrm{bin}}(M)$ from @lem:indefinite-binary-orthogonal-generators if $M$ is indefinite of rank $2$; and $S_{\mathrm{LM}}(M)$ from @lem:li-margulis-generating-box if $M$ is indefinite of rank at least $3$. Then $S(M)$ is finite, computable from the Gram matrix of $M$, and
+$$
+\Orth(M)=\langle S(M)\rangle .
+$$
+:::
+
+::: {.proof}
+
+A nondegenerate form of positive rank is definite or indefinite. Rank one is definite, so the four items exhaust every possibility. The three preceding lemmas prove each one.
+:::
+
+::: {.lemma #lem:finite-image-schreier-transversal title="A computable Schreier transversal in a finite quotient"}
+
+Let $G$ be generated by a finite set $S$, let $\varrho:G\to F$ be a homomorphism to a finite group, and let $H=\varrho^{-1}(D)$ for a subgroup $D\le F$. Put $X=S\cup S^{-1}$. Enumerate $F$ from $\varrho(X)$ and breadth-first traverse the right-coset graph $D\backslash F$, with an edge $C\mapsto C\varrho(x)$ for $x\in X$. Store a word $t_C$ in $X$ lifting a representative of each reached coset, with $t_D=1$. Then $T=\{t_C:C\in D\backslash F\}$ is a right transversal for $H$ in $G$, and
+$$
+H=\left\langle t_Cx\,t_{C\varrho(x)}^{-1}\ \middle|\ C\in D\backslash F,\ x\in X\right\rangle .
+$$
+:::
+
+::: {.proof}
+
+Because $S$ generates $G$, $\varrho(X)$ generates $F$, so the traversal reaches every right coset. If $C=Df$, then $C\varrho(x)=Df\varrho(x)$ is independent of $f$, hence the graph is well defined. The displayed products lie in $H$ because the two endpoint cosets agree. They are the Schreier family associated with the inverse-closed generating alphabet $X$ and the transversal $T$; the ordinary Schreier telescope proves generation.
+:::
+
 ## The isotropic case
 
 ::: {.notation #not:primitive-vector-stabilizer-data title="Data of a primitive isotropic vector" defines="$d$; $M_v$; $K_v$; $\rho_v$; $U_v$; $\overline G_v$"}
@@ -299,21 +397,26 @@ For $d=1$ we have $P_v=K_v$ by @thm:isotropic-stabilizer-kernel, and $\ZZ v\oplu
 
 ::: {.theorem #thm:isotropic-stabilizer-generators title="A finite generating family for the isotropic stabilizer"}
 
-Let $S\subseteq\Orth(K_v)$ be a finite generating set and let $T\subseteq\Orth(K_v)$ be a Schreier transversal for $\overline G_v$, which exists because the index is finite by @thm:isotropic-stabilizer-image-level and is computable from the membership test of @prop:isotropic-stabilizer-image.
-For $s\in S$ and $t\in T$ put $\sigma_{t,s}\definedas ts\,\overline{ts}^{-1}\in\overline G_v$ and let $g_{t,s}\in\Stab_{\Orth(L)}(v)$ be a lift of $\sigma_{t,s}$, constructed as in the proof of @prop:isotropic-stabilizer-image.
+Take $S=S(K_v)$ from @thm:even-orthogonal-group-generators and put $X=S\cup S^{-1}$. Let $r_d$ be reduction of $\Orth(K_v)$ on $K_v/dK_v$. The criterion of @prop:isotropic-stabilizer-image is invariant under $\Gamma_v(d)$, so $\overline G_v=r_d^{-1}(D_v)$ for an explicitly computable subgroup $D_v$ of the finite image $F_v=\im r_d$. Let $T$ and the Schreier elements $\sigma_{t,x}=tx\,\overline{tx}^{-1}$ be the output of @lem:finite-image-schreier-transversal for $(S,r_d,D_v)$. Let $g_{t,x}\in\Stab_{\Orth(L)}(v)$ be a lift of $\sigma_{t,x}$, constructed as in the proof of @prop:isotropic-stabilizer-image.
 Then
 $$
-\Stab_{\Orth(L)}(v)=\left\langle U_v,\ g_{t,s}\ (t\in T,\ s\in S)\right\rangle ,
+\Stab_{\Orth(L)}(v)=\left\langle U_v,\ g_{t,x}\ (t\in T,\ x\in X)\right\rangle ,
 \qquad
 \Stab_{\Orth(L)}(\ZZ v)=\left\langle\Stab_{\Orth(L)}(v),\ -\id_L\right\rangle ,
 $$
-and the second subgroup contains the first with index $2$.
+and the second subgroup contains the first with index $2$. In particular, no definite-complement or hyperbolic-splitting hypothesis remains on $K_v$.
 :::
 
 ::: {.proof}
 
-The elements $\sigma_{t,s}$ generate $\overline G_v$ by Schreier's lemma, since $S$ generates $\Orth(K_v)$ and $T$ is a transversal.
-The subgroup on the right of the first display maps onto $\langle\sigma_{t,s}\rangle=\overline G_v$ under $\rho_v$ and contains $\ker\rho_v=U_v$; hence it equals the full preimage of $\overline G_v$, which is $\Stab_{\Orth(L)}(v)$.
+If $\psi'=\psi\gamma$ with $\gamma\in\Gamma_v(d)$, then for $z\in K_v$ and $y=\psi^{-1}z$,
+$$
+\left(\psi(\gamma-\id)\kappa_v^*,z\right)
+=\left(\kappa_v^*,(\gamma^{-1}-\id)y\right)\in d\ZZ ,
+$$
+because $(\gamma^{-1}-\id)K_v\subseteq dK_v$ and $\kappa_v^*\in K_v^\#$. Hence $(\psi'\kappa_v^*-\kappa_v^*)-(\psi\kappa_v^*-\kappa_v^*)=\psi(\gamma-\id)\kappa_v^*\in dK_v^\#$. Thus the coset in @prop:isotropic-stabilizer-image, and hence membership in $\overline G_v$, depends only on $r_d(\psi)$. This proves $\overline G_v=r_d^{-1}(D_v)$, where $D_v$ is computed by applying that finite membership test to the enumerated elements of $F_v$.
+The elements $\sigma_{t,x}$ generate $\overline G_v$ by @lem:finite-image-schreier-transversal, since $S$ generates $\Orth(K_v)$ by @thm:even-orthogonal-group-generators and $T$ is its computed transversal.
+The subgroup on the right of the first display maps onto $\langle\sigma_{t,x}\rangle=\overline G_v$ under $\rho_v$ and contains $\ker\rho_v=U_v$; hence it equals the full preimage of $\overline G_v$, which is $\Stab_{\Orth(L)}(v)$.
 The element $-\id_L$ is an isometry of $L$ sending $v$ to $-v$, so $\Stab_{\Orth(L)}(\ZZ v)=\Stab_{\Orth(L)}(v)\cup(-\id_L)\Stab_{\Orth(L)}(v)$, and $-\id_L\notin\Stab_{\Orth(L)}(v)$ since $v\ne0$.
 
 :::
@@ -383,40 +486,30 @@ This is Nikulin's criterion [@Nik80, Cor. 1.5.2] in the form used by @thm:automo
 
 ::: {.theorem #thm:anisotropic-stabilizer-generators title="A finite generating family for the anisotropic stabilizer"}
 
-Let $S\subseteq\Orth(M_v)$ be a finite generating set and let $T\subseteq\Orth(M_v)$ be a Schreier transversal for $G_{v,\mathrm{glue}}$, which exists and is computable because the index is finite and the defining condition is checked on the finite group $A_{M_v}$.
-For $s\in S$ and $t\in T$ put $\sigma_{t,s}\definedas ts\,\overline{ts}^{-1}\in G_{v,\mathrm{glue}}$ and $g_{t,s}\definedas\id_{\QQ v}\perp\sigma_{t,s}$, which lies in $\Stab_{\Orth(L)}(v)$ by @thm:anisotropic-stabilizer-image.
+Take $S=S(M_v)$ from @thm:even-orthogonal-group-generators and put $X=S\cup S^{-1}$. Let $\rho_{M_v}:\Orth(M_v)\to\Orth(A_{M_v})$ be the discriminant representation, put $F_v=\im\rho_{M_v}$, and let $D_v=F_v\cap\Stab_{\Orth(A_{M_v})}(H_v)$. Let $T$ and the Schreier elements $\sigma_{t,x}=tx\,\overline{tx}^{-1}$ be the output of @lem:finite-image-schreier-transversal for $(S,\rho_{M_v},D_v)$. Put $g_{t,x}\definedas\id_{\QQ v}\perp\sigma_{t,x}$, which lies in $\Stab_{\Orth(L)}(v)$ by @thm:anisotropic-stabilizer-image.
 Then
 $$
-\Stab_{\Orth(L)}(v)=\left\langle g_{t,s}\ (t\in T,\ s\in S)\right\rangle ,
+\Stab_{\Orth(L)}(v)=\left\langle g_{t,x}\ (t\in T,\ x\in X)\right\rangle ,
 \qquad
 \Stab_{\Orth(L)}(\ZZ v)=\left\langle\Stab_{\Orth(L)}(v),\ -\id_L\right\rangle ,
 $$
-and the second subgroup contains the first with index $2$.
+and the second subgroup contains the first with index $2$. In particular, no definite-complement or hyperbolic-splitting hypothesis remains on $M_v$.
 :::
 
 ::: {.proof}
 
-The $\sigma_{t,s}$ generate $G_{v,\mathrm{glue}}$ by Schreier's lemma, and $\rho_v$ is a bijection onto $G_{v,\mathrm{glue}}$ by @thm:anisotropic-stabilizer-image, so their lifts generate $\Stab_{\Orth(L)}(v)$.
+The $\sigma_{t,x}$ generate $G_{v,\mathrm{glue}}=\rho_{M_v}^{-1}(D_v)$ by @lem:finite-image-schreier-transversal, and $\rho_v$ is a bijection onto $G_{v,\mathrm{glue}}$ by @thm:anisotropic-stabilizer-image, so their lifts generate $\Stab_{\Orth(L)}(v)$.
 The last sentence is the argument of @thm:isotropic-stabilizer-generators.
 
 :::
 
-## Where the ambient generating family comes from
+## The quantifiers in the original question
 
-::: {.remark #rem:orthogonal-group-generating-supply title="Proved finite generating families of the ambient orthogonal group"}
+::: {.remark #rem:primitive-stabilizer-quantifiers title="Unipotent, Levi, gluing and spinor roles"}
 
-The theorems above reduce the problem for $\Stab_{\Orth(L)}(v)$ to a finite generating set of an ambient group, namely $\Orth(K_v)$ in the isotropic case and $\Orth(M_v)$ in the anisotropic case.
-Two supplies are available.
+The family of @thm:even-orthogonal-group-generators generates the full group $\Orth(M)$, without a discriminant-kernel or spinor-norm restriction. In the isotropic theorem, $U_v$ is the full unipotent kernel of @thm:isotropic-stabilizer-kernel, generated by the explicit basis of @cor:isotropic-kernel-basis; it is not only the subgroup with integral Eichler parameters in $K_v$. The Schreier lifts need not form a Levi subgroup, and no such assertion is made. The semidirect-product statement is used only under the separate hypothesis of @cor:isotropic-stabilizer-split. In the anisotropic theorem, the generators lie in exactly the discriminant-gluing preimage of @thm:anisotropic-stabilizer-image.
 
-1. *Definite ambient lattice.* If $M$ is positive definite (@def:definiteness) then $\Orth(M)$ is finite: an isometry permutes the finite set of vectors of minimal nonzero norm, that set spans $M_\QQ$, and $\Orth(M)$ acts faithfully on $M$, so $\Orth(M)$ embeds in a finite symmetric group. A finite generating set is obtained by enumerating the isometries of $M$.
-2. *Indefinite ambient lattice splitting off two hyperbolic planes.* If $M=U\perp U_1\perp L_0$ then
-$$
-\Orth(M)=\left\langle E_U(U_1\perp L_0),\ \Orth(U_1\perp L_0)\right\rangle
-$$
-by [@GHS08, Prop. 3.3(iii)], where $E_U(U_1\perp L_0)$ is generated by the finitely many transvections $t(e,a)$ and $t(f,a)$ for $a$ in a $\ZZ$-basis of $U_1\perp L_0$, by multiplicativity of $t$ in its second argument [@GHS08, §3.1, eq. (5)].
-Applying the same statement to the orthogonal complement of a hyperbolic plane inside $U_1\perp L_0$, and repeating, reduces the problem to the preceding item whenever the complement of the last pair of hyperbolic planes is definite.
-
-A generating set of $\Orth(K_v)$ or of $\Orth(M_v)$ that is not certified complete cannot be used: the theorems above turn a generating set into a generating set, and a spanning set into nothing.
+Consequently no spinor computation is hidden in either generating family. If a consumer instead wants the preimage of a stable, discriminant, or spinor subgroup, it must name a finite representation deciding that subgroup and apply @lem:finite-image-schreier-transversal to that representation; membership is not inferred from the lifts constructed here.
 :::
 
 ## Examples
