@@ -457,6 +457,24 @@ In @eq-isotropic-integrality the two terms $d\tilde a=2a=e_3$ and $\left[(a,f)+\
 Correspondingly $m\definedas e_3$ lies in $\tilde P_v$, because $(e_3,M_v)\subseteq2\ZZ$ and $(e_3,f)+\tfrac12e_3^2=1+1=2\in2\ZZ$, and here $\tilde P_v=M_v$, so $P_v\supseteq K_v$ has index $2$ with $[P_v:K_v]=d^{n-2}=2$.
 :::
 
+::: {.example #ex:isotropic-naive-conditions-not-sufficient title="The separate conditions are not sufficient either"}
+
+Let $L$ be the lattice with basis $e_1,e_2,e_3,e_4$ and Gram matrix
+$$
+\begin{pmatrix}0&2&0&0\\2&0&1&0\\0&1&2&0\\0&0&0&2\end{pmatrix},
+$$
+which is even of determinant $-16$; let $v\definedas e_1$ and $f\definedas e_2$, so that $v$ is primitive isotropic with $d=2$, $M_v=\langle e_1,e_3,e_4\rangle$, $K_v=\langle e_3,e_4\rangle\cong\langle2\rangle\oplus\langle2\rangle$ and $(v,f)=2$.
+Put $a\definedas\tfrac14e_1+\tfrac12e_3+\tfrac12e_4$. Then
+$$
+(a,L)=(0,1,1,1)\subseteq\ZZ,\qquad
+da=\tfrac12v+(e_3+e_4)\in L+\QQ v,\qquad
+\tfrac12d(a,a)=1\in\ZZ ,
+$$
+so the three conditions tested separately all hold, and yet $t(v,a)\notin\Orth(L)$: it sends $e_2$ to $-\tfrac32e_1+e_2+e_3+e_4$, which is not in $L$.
+The condition of @thm:isotropic-stabilizer-kernel is the correct one: the class of $a$ modulo $\QQ v$ is $\tfrac12(e_3+e_4)+\QQ v$, and for $m=e_3+e_4$ its second condition reads $(m,f)+\tfrac12m^2=1+2=3\notin d\ZZ=2\ZZ$.
+So the two terms cannot be separated in either direction: @ex:isotropic-integrality-pairing shows that they can cancel when both separate conditions fail, and this example shows that they can fail to combine when every separate condition holds.
+:::
+
 ::: {.example #ex:isotropic-image-trivial title="A purely unipotent stabilizer"}
 
 Let $L$ be the rank-three lattice with basis $v,f,w$ and Gram matrix
