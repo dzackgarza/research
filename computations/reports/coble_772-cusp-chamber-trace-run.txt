@@ -1,0 +1,290 @@
+
+====================================================================================================
+A. Sterk's five printed cusp vectors and the (-2)-wall of the Coble embedding
+====================================================================================================
+T_En = U + U(2) + E8(2) in the basis (e, f, e', f', alpha_1..alpha_8), E8(2) = -2 Cartan(E8)
+   convention check, norms of alpha_1..alpha_8: [-4, -4, -4, -4, -4, -4, -4, -4]
+   the E8 bonds are those of the Cartan matrix: [(1, 3), (2, 4), (3, 4), (4, 5), (5, 6), (6, 7), (7, 8)]
+   coordinates of abar_8, the (-4)-vector of (4.2.3): [0, 0, 0, 0, -2, -3, -4, -6, -5, -4, -3, -2]
+   norms abar_1, abar_8, which Sterk gives as -8 and -4: -8, -4
+delta = e - f: square -2, content 1
+cusp 2   v = e'                                                       v^2 = 0, primitive: True, (v, delta) = 0
+cusp 3   v = e' + f' + abar_8                                         v^2 = 0, primitive: True, (v, delta) = 0
+cusp 4   v = 2e' + f' + abar_1, the representative Fig. 10 draws      v^2 = 0, primitive: True, (v, delta) = 0
+cusp 4.5 v = e' + 2f' + abar_1, the (4.2.3) representative            v^2 = 0, primitive: True, (v, delta) = 0
+cusp 5   v = 2e + 2f + abar_1                                         v^2 = 0, primitive: True, (v, delta) = 0
+T_Co = delta^perp cap T_En: rank 11, det 2048
+
+====================================================================================================
+B. the printed wall lists, and which printed wall is the Coble wall
+====================================================================================================
+
+cusp 2: 10 printed walls, Sterk's printed count 10
+   every printed wall is orthogonal to v: True
+   every printed wall is primitive: True
+   norms of the printed walls: [-4, -4, -4, -4, -4, -4, -4, -4, -4, -2]
+   printed walls proportional to delta: [10]
+   pairings of the printed walls with delta: [(9, 2), (10, -2)]
+   printed bonds (i, j, pairing, cos^2, label): [(1, 3, 2, '1/4', 3), (2, 4, 2, '1/4', 3), (3, 4, 2, '1/4', 3), (4, 5, 2, '1/4', 3), (5, 6, 2, '1/4', 3), (6, 7, 2, '1/4', 3), (7, 8, 2, '1/4', 3), (8, 9, 2, '1/4', 3), (9, 10, 2, '1/2', 4)]
+
+cusp 3: 12 printed walls, Sterk's printed count 12
+   every printed wall is orthogonal to v: True
+   every printed wall is primitive: True
+   norms of the printed walls: [-4, -4, -4, -4, -4, -4, -4, -2, -4, -4, -4, -2]
+   printed walls proportional to delta: [8]
+   pairings of the printed walls with delta: [(8, 2), (10, -2), (11, -2)]
+   printed bonds (i, j, pairing, cos^2, label): [(1, 3, 2, '1/4', 3), (1, 11, 2, '1/4', 3), (2, 4, 2, '1/4', 3), (3, 4, 2, '1/4', 3), (4, 5, 2, '1/4', 3), (5, 6, 2, '1/4', 3), (6, 7, 2, '1/4', 3), (7, 12, 2, '1/2', 4), (8, 10, 2, '1/2', 4), (8, 11, 2, '1/2', 4), (9, 10, 4, '1', None), (9, 12, 2, '1/2', 4)]
+
+cusp 4: 11 printed walls, Sterk's printed count 11
+   every printed wall is orthogonal to v: True
+   every printed wall is primitive: True
+   norms of the printed walls: [-4, -4, -4, -4, -4, -4, -4, -2, -4, -2, -4]
+   printed walls proportional to delta: [8]
+   pairings of the printed walls with delta: [(8, 2), (11, -2)]
+   printed bonds (i, j, pairing, cos^2, label): [(1, 3, 2, '1/4', 3), (2, 3, 2, '1/4', 3), (2, 10, 2, '1/2', 4), (3, 4, 2, '1/4', 3), (4, 5, 2, '1/4', 3), (5, 6, 2, '1/4', 3), (6, 7, 2, '1/4', 3), (7, 9, 2, '1/4', 3), (7, 11, 2, '1/4', 3), (8, 11, 2, '1/2', 4)]
+
+cusp 4.5: 11 printed walls, Sterk's printed count 11
+   every printed wall is orthogonal to v: True
+   every printed wall is primitive: True
+   norms of the printed walls: [-4, -4, -4, -4, -4, -4, -4, -2, -4, -2, -4]
+   printed walls proportional to delta: [8]
+   pairings of the printed walls with delta: [(8, -2), (11, 2)]
+   printed bonds (i, j, pairing, cos^2, label): [(1, 3, 2, '1/4', 3), (2, 3, 2, '1/4', 3), (2, 10, 2, '1/2', 4), (3, 4, 2, '1/4', 3), (4, 5, 2, '1/4', 3), (5, 6, 2, '1/4', 3), (6, 7, 2, '1/4', 3), (7, 9, 2, '1/4', 3), (7, 11, 2, '1/4', 3), (8, 11, 2, '1/2', 4)]
+
+cusp 5: 14 printed walls, Sterk's printed count 14
+   every printed wall is orthogonal to v: True
+   every printed wall is primitive: True
+   norms of the printed walls: [-4, -4, -4, -4, -4, -4, -4, -4, -4, -4, -2, -2, -2, -2]
+   printed walls proportional to delta: [11]
+   pairings of the printed walls with delta: [(9, -2), (10, -2), (11, 2)]
+   printed bonds (i, j, pairing, cos^2, label): [(1, 2, 2, '1/4', 3), (1, 10, 2, '1/4', 3), (2, 3, 2, '1/4', 3), (2, 14, 2, '1/2', 4), (3, 4, 2, '1/4', 3), (4, 5, 2, '1/4', 3), (4, 12, 2, '1/2', 4), (5, 6, 2, '1/4', 3), (6, 8, 2, '1/4', 3), (6, 13, 2, '1/2', 4), (7, 9, 4, '1', None), (7, 13, 2, '1/2', 4), (7, 14, 2, '1/2', 4), (8, 10, 2, '1/4', 3), (9, 11, 2, '1/2', 4), (9, 12, 2, '1/2', 4), (10, 11, 2, '1/2', 4)]
+
+====================================================================================================
+C. the printed chamber in Q_v = v^perp / Z v is the facet set of Sterk's cone
+====================================================================================================
+  cusp 2, Q_v: 10 walls, ambient dimension 10, determinant of the form on the chosen rational basis -256 (a basis, not a Z-basis)
+     extreme rays 10, squares [0, 2, 4, 6, 8, 10, 12]; projective classes of the walls 10
+     wall 1          facet; rays on it  9; witness square  560; strictly inside every other non-proportional wall: True
+     wall 2          facet; rays on it  9; witness square  528; strictly inside every other non-proportional wall: True
+     wall 3          facet; rays on it  9; witness square  500; strictly inside every other non-proportional wall: True
+     wall 4          facet; rays on it  9; witness square  440; strictly inside every other non-proportional wall: True
+     wall 5          facet; rays on it  9; witness square  460; strictly inside every other non-proportional wall: True
+     wall 6          facet; rays on it  9; witness square  476; strictly inside every other non-proportional wall: True
+     wall 7          facet; rays on it  9; witness square  488; strictly inside every other non-proportional wall: True
+     wall 8          facet; rays on it  9; witness square  496; strictly inside every other non-proportional wall: True
+     wall 9          facet; rays on it  9; witness square  500; strictly inside every other non-proportional wall: True
+     wall 10         facet; rays on it  9; witness square  560; strictly inside every other non-proportional wall: True
+     -> 10 facets
+  cusp 3, Q_v: 12 walls, ambient dimension 10, determinant of the form on the chosen rational basis -256 (a basis, not a Z-basis)
+     extreme rays 33, squares [0, 2, 4, 6, 8, 10, 12]; projective classes of the walls 12
+     wall 1          facet; rays on it 30; witness square 9400; strictly inside every other non-proportional wall: True
+     wall 2          facet; rays on it 28; witness square 8412; strictly inside every other non-proportional wall: True
+     wall 3          facet; rays on it 28; witness square 7564; strictly inside every other non-proportional wall: True
+     wall 4          facet; rays on it 28; witness square 7228; strictly inside every other non-proportional wall: True
+     wall 5          facet; rays on it 28; witness square 7564; strictly inside every other non-proportional wall: True
+     wall 6          facet; rays on it 30; witness square 9400; strictly inside every other non-proportional wall: True
+     wall 7          facet; rays on it 24; witness square 5108; strictly inside every other non-proportional wall: True
+     wall 8          facet; rays on it 25; witness square 6352; strictly inside every other non-proportional wall: True
+     wall 9          facet; rays on it 15; witness square 1736; strictly inside every other non-proportional wall: True
+     wall 10         facet; rays on it 15; witness square 1736; strictly inside every other non-proportional wall: True
+     wall 11         facet; rays on it 24; witness square 5108; strictly inside every other non-proportional wall: True
+     wall 12         facet; rays on it 25; witness square 6352; strictly inside every other non-proportional wall: True
+     -> 12 facets
+  cusp 4, Q_v: 11 walls, ambient dimension 10, determinant of the form on the chosen rational basis -256 (a basis, not a Z-basis)
+     extreme rays 26, squares [0, 2, 4, 6, 8, 10, 12]; projective classes of the walls 11
+     wall 1          facet; rays on it 21; witness square 3476; strictly inside every other non-proportional wall: True
+     wall 2          facet; rays on it 21; witness square 3152; strictly inside every other non-proportional wall: True
+     wall 3          facet; rays on it 21; witness square 3012; strictly inside every other non-proportional wall: True
+     wall 4          facet; rays on it 21; witness square 2884; strictly inside every other non-proportional wall: True
+     wall 5          facet; rays on it 25; witness square 4792; strictly inside every other non-proportional wall: True
+     wall 6          facet; rays on it 21; witness square 2884; strictly inside every other non-proportional wall: True
+     wall 7          facet; rays on it 21; witness square 3012; strictly inside every other non-proportional wall: True
+     wall 8          facet; rays on it 21; witness square 3334; strictly inside every other non-proportional wall: True
+     wall 9          facet; rays on it 21; witness square 3476; strictly inside every other non-proportional wall: True
+     wall 10         facet; rays on it 21; witness square 3334; strictly inside every other non-proportional wall: True
+     wall 11         facet; rays on it 21; witness square 3152; strictly inside every other non-proportional wall: True
+     -> 11 facets
+  cusp 4.5, Q_v: 11 walls, ambient dimension 10, determinant of the form on the chosen rational basis -1024 (a basis, not a Z-basis)
+     extreme rays 26, squares [0, 2, 4, 6, 8, 10, 12, 16, 24, 40]; projective classes of the walls 11
+     wall 1          facet; rays on it 21; witness square 5296; strictly inside every other non-proportional wall: True
+     wall 2          facet; rays on it 21; witness square 3516; strictly inside every other non-proportional wall: True
+     wall 3          facet; rays on it 21; witness square 5196; strictly inside every other non-proportional wall: True
+     wall 4          facet; rays on it 21; witness square 4996; strictly inside every other non-proportional wall: True
+     wall 5          facet; rays on it 25; witness square 7472; strictly inside every other non-proportional wall: True
+     wall 6          facet; rays on it 21; witness square 4212; strictly inside every other non-proportional wall: True
+     wall 7          facet; rays on it 21; witness square 4804; strictly inside every other non-proportional wall: True
+     wall 8          facet; rays on it 21; witness square 5246; strictly inside every other non-proportional wall: True
+     wall 9          facet; rays on it 21; witness square 5224; strictly inside every other non-proportional wall: True
+     wall 10         facet; rays on it 21; witness square 5656; strictly inside every other non-proportional wall: True
+     wall 11         facet; rays on it 21; witness square 5008; strictly inside every other non-proportional wall: True
+     -> 11 facets
+  cusp 5, Q_v: 14 walls, ambient dimension 10, determinant of the form on the chosen rational basis -1024 (a basis, not a Z-basis)
+     extreme rays 115, squares [0, 4, 8, 12, 24, 40]; projective classes of the walls 14
+     wall 1          facet; rays on it 86; witness square 194540; strictly inside every other non-proportional wall: True
+     wall 2          facet; rays on it 82; witness square 166924; strictly inside every other non-proportional wall: True
+     wall 3          facet; rays on it 86; witness square 194540; strictly inside every other non-proportional wall: True
+     wall 4          facet; rays on it 82; witness square 166924; strictly inside every other non-proportional wall: True
+     wall 5          facet; rays on it 86; witness square 194540; strictly inside every other non-proportional wall: True
+     wall 6          facet; rays on it 82; witness square 166924; strictly inside every other non-proportional wall: True
+     wall 7          facet; rays on it 47; witness square 49548; strictly inside every other non-proportional wall: True
+     wall 8          facet; rays on it 86; witness square 194540; strictly inside every other non-proportional wall: True
+     wall 9          facet; rays on it 47; witness square 49548; strictly inside every other non-proportional wall: True
+     wall 10         facet; rays on it 82; witness square 166924; strictly inside every other non-proportional wall: True
+     wall 11         facet; rays on it 70; witness square 108460; strictly inside every other non-proportional wall: True
+     wall 12         facet; rays on it 70; witness square 108460; strictly inside every other non-proportional wall: True
+     wall 13         facet; rays on it 70; witness square 108460; strictly inside every other non-proportional wall: True
+     wall 14         facet; rays on it 70; witness square 108460; strictly inside every other non-proportional wall: True
+     -> 14 facets
+
+====================================================================================================
+D. the trace on the Coble wall: K_v = (v^perp cap delta^perp) / Z v
+====================================================================================================
+
+cusp 2: kept printed walls [1, 2, 3, 4, 5, 6, 7, 8, 9]; dropped (trace in Q v) [10]
+   squares of the traces: [-4, -4, -4, -4, -4, -4, -4, -4, -2]
+   rank of the traces 9; bonds (kept index, pairing, cos^2, label): [(1, 3, 2, '1/4', 3), (2, 4, 2, '1/4', 3), (3, 4, 2, '1/4', 3), (4, 5, 2, '1/4', 3), (5, 6, 2, '1/4', 3), (6, 7, 2, '1/4', 3), (7, 8, 2, '1/4', 3), (8, 9, 2, '1/2', 4)]
+  cusp 2, K_v: 9 walls, ambient dimension 9, determinant of the form on the chosen rational basis 512 (a basis, not a Z-basis)
+     extreme rays 9, squares [0, 2, 4, 6, 8, 10, 12]; projective classes of the walls 9
+     wall printed 1  facet; rays on it  8; witness square  504; strictly inside every other non-proportional wall: True
+     wall printed 2  facet; rays on it  8; witness square  474; strictly inside every other non-proportional wall: True
+     wall printed 3  facet; rays on it  8; witness square  448; strictly inside every other non-proportional wall: True
+     wall printed 4  facet; rays on it  8; witness square  392; strictly inside every other non-proportional wall: True
+     wall printed 5  facet; rays on it  8; witness square  410; strictly inside every other non-proportional wall: True
+     wall printed 6  facet; rays on it  8; witness square  424; strictly inside every other non-proportional wall: True
+     wall printed 7  facet; rays on it  8; witness square  434; strictly inside every other non-proportional wall: True
+     wall printed 8  facet; rays on it  8; witness square  440; strictly inside every other non-proportional wall: True
+     wall printed 9  facet; rays on it  8; witness square  442; strictly inside every other non-proportional wall: True
+     -> 9 facets
+   the basis of W = v^perp cap delta^perp generates a sublattice of index 1, so det K_v = 512
+   K_v: rank 9, even True, |det K_v| = 512 = 2^9 True
+   det of the Gram of the traces is 512 = |det K_v|, so the traces are a Z-basis of the dual of K_v
+
+cusp 3: kept printed walls [1, 2, 3, 4, 5, 6, 7, 9, 10, 11, 12]; dropped (trace in Q v) [8]
+   squares of the traces: [-4, -4, -4, -4, -4, -4, -4, -4, -2, -2, -2]
+   rank of the traces 9; bonds (kept index, pairing, cos^2, label): [(1, 3, 2, '1/4', 3), (1, 10, 2, '1/2', 4), (2, 4, 2, '1/4', 3), (3, 4, 2, '1/4', 3), (4, 5, 2, '1/4', 3), (5, 6, 2, '1/4', 3), (6, 7, 2, '1/4', 3), (7, 11, 2, '1/2', 4), (8, 9, 4, '2', None), (8, 11, 2, '1/2', 4), (9, 10, 2, '1', None)]
+  cusp 3, K_v: 11 walls, ambient dimension 9, determinant of the form on the chosen rational basis 512 (a basis, not a Z-basis)
+     extreme rays 25, squares [0, 2, 4, 6, 8, 10, 12]; projective classes of the walls 11
+     wall printed 1  facet; rays on it 22; witness square 5124; strictly inside every other non-proportional wall: True
+     wall printed 2  facet; rays on it 21; witness square 4896; strictly inside every other non-proportional wall: True
+     wall printed 3  facet; rays on it 21; witness square 4466; strictly inside every other non-proportional wall: True
+     wall printed 4  facet; rays on it 21; witness square 4016; strictly inside every other non-proportional wall: True
+     wall printed 5  facet; rays on it 21; witness square 4204; strictly inside every other non-proportional wall: True
+     wall printed 6  facet; rays on it 23; witness square 5472; strictly inside every other non-proportional wall: True
+     wall printed 7  facet; rays on it 18; witness square 2820; strictly inside every other non-proportional wall: True
+     wall printed 9  facet; rays on it 13; witness square 1398; strictly inside every other non-proportional wall: True
+     wall printed 10 facet; rays on it  8; witness square  442; strictly inside every other non-proportional wall: True
+     wall printed 11 facet; rays on it 16; witness square 1830; strictly inside every other non-proportional wall: True
+     wall printed 12 facet; rays on it 18; witness square 3136; strictly inside every other non-proportional wall: True
+     -> 11 facets
+   the basis of W = v^perp cap delta^perp generates a sublattice of index 1, so det K_v = 512
+   K_v: rank 9, even True, |det K_v| = 512 = 2^9 True
+   the traces are more numerous than rank K_v, so their Gram is singular and its determinant is 0: they generate K_v^* with relations, not a basis
+
+cusp 4: kept printed walls [1, 2, 3, 4, 5, 6, 7, 9, 10, 11]; dropped (trace in Q v) [8]
+   squares of the traces: [-4, -4, -4, -4, -4, -4, -4, -4, -2, -2]
+   rank of the traces 9; bonds (kept index, pairing, cos^2, label): [(1, 3, 2, '1/4', 3), (2, 3, 2, '1/4', 3), (2, 9, 2, '1/2', 4), (3, 4, 2, '1/4', 3), (4, 5, 2, '1/4', 3), (5, 6, 2, '1/4', 3), (6, 7, 2, '1/4', 3), (7, 8, 2, '1/4', 3), (7, 10, 2, '1/2', 4)]
+  cusp 4, K_v: 10 walls, ambient dimension 9, determinant of the form on the chosen rational basis 512 (a basis, not a Z-basis)
+     extreme rays 21, squares [0, 2, 4, 6, 8, 10, 12]; projective classes of the walls 10
+     wall printed 1  facet; rays on it 17; witness square 2374; strictly inside every other non-proportional wall: True
+     wall printed 2  facet; rays on it 17; witness square 2112; strictly inside every other non-proportional wall: True
+     wall printed 3  facet; rays on it 17; witness square 2016; strictly inside every other non-proportional wall: True
+     wall printed 4  facet; rays on it 17; witness square 2014; strictly inside every other non-proportional wall: True
+     wall printed 5  facet; rays on it 20; witness square 3190; strictly inside every other non-proportional wall: True
+     wall printed 6  facet; rays on it 16; witness square 1706; strictly inside every other non-proportional wall: True
+     wall printed 7  facet; rays on it 16; witness square 1780; strictly inside every other non-proportional wall: True
+     wall printed 9  facet; rays on it 16; witness square 2154; strictly inside every other non-proportional wall: True
+     wall printed 10 facet; rays on it 17; witness square 2144; strictly inside every other non-proportional wall: True
+     wall printed 11 facet; rays on it 16; witness square 1830; strictly inside every other non-proportional wall: True
+     -> 10 facets
+   the basis of W = v^perp cap delta^perp generates a sublattice of index 1, so det K_v = 512
+   K_v: rank 9, even True, |det K_v| = 512 = 2^9 True
+   the traces are more numerous than rank K_v, so their Gram is singular and its determinant is 0: they generate K_v^* with relations, not a basis
+
+cusp 4.5: kept printed walls [1, 2, 3, 4, 5, 6, 7, 9, 10, 11]; dropped (trace in Q v) [8]
+   squares of the traces: [-4, -4, -4, -4, -4, -4, -4, -4, -2, -2]
+   rank of the traces 9; bonds (kept index, pairing, cos^2, label): [(1, 3, 2, '1/4', 3), (2, 3, 2, '1/4', 3), (2, 9, 2, '1/2', 4), (3, 4, 2, '1/4', 3), (4, 5, 2, '1/4', 3), (5, 6, 2, '1/4', 3), (6, 7, 2, '1/4', 3), (7, 8, 2, '1/4', 3), (7, 10, 2, '1/2', 4)]
+  cusp 4.5, K_v: 10 walls, ambient dimension 9, determinant of the form on the chosen rational basis 2048 (a basis, not a Z-basis)
+     extreme rays 21, squares [0, 2, 4, 6, 8, 10, 12, 16, 24, 40]; projective classes of the walls 10
+     wall printed 1  facet; rays on it 17; witness square 3612; strictly inside every other non-proportional wall: True
+     wall printed 2  facet; rays on it 17; witness square 2406; strictly inside every other non-proportional wall: True
+     wall printed 3  facet; rays on it 17; witness square 3548; strictly inside every other non-proportional wall: True
+     wall printed 4  facet; rays on it 17; witness square 3526; strictly inside every other non-proportional wall: True
+     wall printed 5  facet; rays on it 20; witness square 5062; strictly inside every other non-proportional wall: True
+     wall printed 6  facet; rays on it 16; witness square 2506; strictly inside every other non-proportional wall: True
+     wall printed 7  facet; rays on it 16; witness square 2922; strictly inside every other non-proportional wall: True
+     wall printed 9  facet; rays on it 16; witness square 3276; strictly inside every other non-proportional wall: True
+     wall printed 10 facet; rays on it 17; witness square 3740; strictly inside every other non-proportional wall: True
+     wall printed 11 facet; rays on it 16; witness square 2994; strictly inside every other non-proportional wall: True
+     -> 10 facets
+   the basis of W = v^perp cap delta^perp generates a sublattice of index 2, so det K_v = 512
+   K_v: rank 9, even True, |det K_v| = 512 = 2^9 True
+   the traces are more numerous than rank K_v, so their Gram is singular and its determinant is 0: they generate K_v^* with relations, not a basis
+
+cusp 5: kept printed walls [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14]; dropped (trace in Q v) [11]
+   squares of the traces: [-4, -4, -4, -4, -4, -4, -4, -4, -2, -2, -2, -2, -2]
+   rank of the traces 9; bonds (kept index, pairing, cos^2, label): [(1, 2, 2, '1/4', 3), (1, 10, 2, '1/2', 4), (2, 3, 2, '1/4', 3), (2, 13, 2, '1/2', 4), (3, 4, 2, '1/4', 3), (4, 5, 2, '1/4', 3), (4, 11, 2, '1/2', 4), (5, 6, 2, '1/4', 3), (6, 8, 2, '1/4', 3), (6, 12, 2, '1/2', 4), (7, 9, 4, '2', None), (7, 12, 2, '1/2', 4), (7, 13, 2, '1/2', 4), (8, 10, 2, '1/2', 4), (9, 10, 2, '1', None), (9, 11, 2, '1', None)]
+  cusp 5, K_v: 13 walls, ambient dimension 9, determinant of the form on the chosen rational basis 2048 (a basis, not a Z-basis)
+     extreme rays 70, squares [0, 4, 8, 12, 24, 40]; projective classes of the walls 13
+     wall printed 1  facet; rays on it 48; witness square 52364; strictly inside every other non-proportional wall: True
+     wall printed 2  facet; rays on it 50; witness square 53376; strictly inside every other non-proportional wall: True
+     wall printed 3  facet; rays on it 53; witness square 62792; strictly inside every other non-proportional wall: True
+     wall printed 4  facet; rays on it 55; witness square 71088; strictly inside every other non-proportional wall: True
+     wall printed 5  facet; rays on it 53; witness square 62792; strictly inside every other non-proportional wall: True
+     wall printed 6  facet; rays on it 50; witness square 53376; strictly inside every other non-proportional wall: True
+     wall printed 7  facet; rays on it 35; witness square 23732; strictly inside every other non-proportional wall: True
+     wall printed 8  facet; rays on it 48; witness square 52364; strictly inside every other non-proportional wall: True
+     wall printed 9  facet; rays on it 17; witness square 4688; strictly inside every other non-proportional wall: True
+     wall printed 10 facet; rays on it 37; witness square 21688; strictly inside every other non-proportional wall: True
+     wall printed 12 facet; rays on it 41; witness square 22944; strictly inside every other non-proportional wall: True
+     wall printed 13 facet; rays on it 41; witness square 30352; strictly inside every other non-proportional wall: True
+     wall printed 14 facet; rays on it 41; witness square 30352; strictly inside every other non-proportional wall: True
+     -> 13 facets
+   the basis of W = v^perp cap delta^perp generates a sublattice of index 2, so det K_v = 512
+   K_v: rank 9, even True, |det K_v| = 512 = 2^9 True
+   the traces are more numerous than rank K_v, so their Gram is singular and its determinant is 0: they generate K_v^* with relations, not a basis
+
+====================================================================================================
+E. at cusp 2 the traces are the Coble chamber of thm:coble-cusp-chamber
+====================================================================================================
+cusp 2 norms [-4, -4, -4, -4, -4, -4, -4, -4, -2] against the Coble list [-4, -4, -4, -4, -4, -4, -4, -4, -2]: True
+cusp 2 bonds [(1, 3, 3), (2, 4, 3), (3, 4, 3), (4, 5, 3), (5, 6, 3), (6, 7, 3), (7, 8, 3), (8, 9, 4)]
+Coble bonds [(1, 3, 3), (2, 4, 3), (3, 4, 3), (4, 5, 3), (5, 6, 3), (6, 7, 3), (7, 8, 3), (8, 9, 4)]
+the two bond lists agree with the norms: True
+integer Gram matrix of the nine traces:
+    [-4, 0, 2, 0, 0, 0, 0, 0, 0]
+    [0, -4, 0, 2, 0, 0, 0, 0, 0]
+    [2, 0, -4, 2, 0, 0, 0, 0, 0]
+    [0, 2, 2, -4, 2, 0, 0, 0, 0]
+    [0, 0, 0, 2, -4, 2, 0, 0, 0]
+    [0, 0, 0, 0, 2, -4, 2, 0, 0]
+    [0, 0, 0, 0, 0, 2, -4, 2, 0]
+    [0, 0, 0, 0, 0, 0, 2, -4, 2]
+    [0, 0, 0, 0, 0, 0, 0, 2, -2]
+the nine traces are roots (every square is -2 or -4): True
+the cone at cusp 2 has 9 extreme rays, squares [0, 2, 2, 4, 4, 6, 8, 10, 12]: one ideal vertex and 8 finite ones, as for the Coble chamber
+they span K_v (Gram rank 9 of 9) and the Gram determinant is 512 = |det K_v|: True
+so the nine-facet cone at cusp 2 is isometric to the Coble chamber, and by [@AN06, Thm. 3.1 and Table 1] it is the chamber of the full W^{(2,4)}((9,9,1)_1)
+
+====================================================================================================
+F. the traces at cusps 3, 4, 5 are not isometric to the Coble chamber
+====================================================================================================
+facet counts {2: 9, 3: 11, 4: 10, 4.5: 10, 5: 13}
+an isometry of cones carries facets to facets; cusp 2 alone has nine
+
+====================================================================================================
+G. cusp 4: the two printed representatives give isometric traces
+====================================================================================================
+the swap e<->f, e'<->f' is an isometry of T_En: True
+it carries delta to -delta, so it preserves the wall delta^perp: True
+it carries the (4.3.8) representative to the (4.2.3) one: True
+it carries the printed cusp-4 walls to walls of the (4.2.3) representative: True
+the trace Gram matrices at the two representatives agree entry by entry: True
+so the two traces are isometric, both with 10 facets
+
+====================================================================================================
+VERDICT
+====================================================================================================
+At each of Sterk's cusps 2, 3, 4, 5 exactly one printed wall is +-delta and it is a facet of the printed chamber.
+The trace of the chamber on delta^perp has 9, 11, 10 and 13 facets at cusps 2, 3, 4, 5, and every other printed wall is one of them.
+At cusp 2 the traces have eight norms -4 and one -2 and their Gram matrix is the bond list of the Coble chamber, [@AN06, Table 1, N = 10, (9,9,1), g = 2, k = 0].
+No two of the four traces are isometric, so the local reflection chamber singles out cusp 2.

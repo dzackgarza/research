@@ -1,0 +1,107 @@
+#772 — the two original acceptance keys, item by item
+
+Issue: dzackgarza/research#772.  Base: 88519b05e60d1f0ae1de5505d159eaa88ef9ef39.
+Owner statement not edited.  Page: writing/coble/coble-moduli/cusp-correspondence-morphism-chain.md.
+
+KEY arithmetic_cusp_map — MET.
+
+  The question: for the fixed Coble mirror embedding, does the asserted correspondence on
+  zero-dimensional Baily-Borel boundary strata exist on the full quotient, which primitive
+  isotropic line orbits correspond to Sterk's cusp 2 for the arithmetic subgroup admitting the
+  map, with the group named for each correspondence and no identification with a geometric
+  monodromy group assumed.
+
+  1. The full quotient has no such map.  prop:unpolarized-coble-k3-cusp-nondescend: the
+     reflection s_b in b = q + r (r a root of E8(2), b^2 = -4) lies in O^+(T_Co), carries the
+     primitive isotropic p to p + q + r, and the two images have divisibility 2 and 1 in
+     T_dP and hence distinct 0-cusps of F_(2,2,0); a morphism out of D(T_Co)/O^+(T_Co) would
+     have to identify them.  So the owner's "correspondence" is not a correspondence of the
+     full quotient.
+  2. The group that carries the map is H = R_gent ∩ O^+(T_Co), and it is the largest
+     arithmetic subgroup that does: prop:coble-k3-cusp-descent-group proves
+     H = Stab_G(d) = {g : rho(g) permutes {[p/2],[q/2]}} = im(Stab_{O^+(T_dP)}(iota T) -> G),
+     and that the cusp assignment is constant on J-orbits exactly for J <= H.
+  3. The complete arithmetic correspondence, four orbits and four labels:
+     thm:coble-k3-cusp-target-images(1) classifies the H-orbits of primitive isotropic lines
+     integrally, one over each of the four P-orbits of the 527 nonzero isotropic classes of
+     A_T, of sizes 2, 120, 270 and 135; item (3) assigns them, in that order, to Sterk's cusps
+     2, 3, 4, 5 via the four printed representatives e', e'+f'+omega, e'+2f'+alpha,
+     2e+2f+alpha and Sterk 4.2.3/Rem 4.2.4; item (4) puts cusp 2 alone at divisibility 2 in
+     T_dP, hence alone over (18,0,0)_1, with cusps 3, 4, 5 over (18,2,0)_1.
+     Cusp 1 carries none, by divisibility 1 (item (1)).
+     Item (4) now records that e' is a chosen representative of its line and of its H-orbit,
+     not an invariant of the orbit.
+  4. No monodromy identification is used: rmk:coble-k3-cusp-target-images states that nothing
+     there identifies H with Gamma_Co,2.  That statement is untouched and still open.
+
+  Not merely a single representative or a discriminant-class count: the classification is of
+  the four H-orbits of lines with the four target cusps and the full quotient obstruction.
+
+KEY distinguishing_chamber — MET.
+
+  The question: decide the complete reflection-chamber assertion, with the cut taken in the
+  actual nondegenerate Lorentzian quotient, the projected normals in K_v, facet witnesses, and
+  the diagram matched to the full (2,4)-reflection chamber.
+
+  1. At each of cusps 2, 3, 4, 5 exactly one printed wall is a rational multiple of delta and
+     it is a facet of the printed chamber: printed a10 = e - f at cusp 2, printed a9 = f - e at
+     cusps 3 and 4, printed a11 = f - e at cusp 5.  Item (3), proof paragraph "The walls, and
+     the Coble wall at each cusp".
+  2. The printed chambers are facet sets of full-dimensional cones in Q_v (10, 12, 11, 14
+     facets), and their diagrams are the Coxeter diagrams of the reflection groups
+     W(Gamma_{En,2,e}) [@AEGS25, Cor. 3.12].
+  3. The trace on delta^perp, transported to K_v = (v^perp cap delta^perp)/Z v, is a cone with
+     9, 11, 10 and 13 facets at cusps 2, 3, 4, 5; every non-delta printed wall is one of them;
+     no two walls name the same hyperplane of K_v; each facet carries an exact witness of
+     positive square in its relative interior which satisfies every other non-proportional
+     inequality strictly.  Item (3); computations/reports/coble_772-cusp-chamber-trace.py and
+     its transcript coble_772-cusp-chamber-trace-run.txt.
+  4. At cusp 2 the nine traces are eight of square -4 and one of square -2, their Gram matrix
+     is entry by entry the bond list of thm:coble-cusp-chamber (tree, arms 1, 2, 5, the last
+     bond of the long arm of label 4), its determinant is 512 = |det K_v|, the cone has nine
+     extreme rays with one of square 0, so it is the eight-finite-one-ideal-vertex simplex;
+     hence it is isometric to the Coble chamber, and by [@AN06, Thm. 3.1 and Table 1] it is
+     the chamber of the full W^{(2,4)}(K_v).  Item (3).
+  5. At cusps 3, 4, 5 the traces have 11, 10, 13 facets, so none is isometric to the
+     nine-facet cone at cusp 2 nor to another; a cone isometry carries facets to facets.
+     Item (3).
+  6. Cusp 4: the chamber is drawn at the (4.3.8) representative 2e' + f' + abar_1; the swap
+     e<->f, e'<->f' is an isometry of T_En carrying it to the (4.2.3) representative e' + 2f' +
+     abar_1 and preserving the wall delta^perp, and the two trace Gram matrices agree entry by
+     entry.  Item (3) and the proof of (2); record part G.
+  7. The boundary lattice at all four cusps is I_{1,8}(2) = <2> + <-2>^8 by
+     cor:tco-isotropic-splitting, and that lattice is isometric to <2> + E8(2) = (9,9,1)_1 by
+     Nikulin's indefinite classification: same rank 9, determinant 2^9, signature (1,8),
+     discriminant group (Z/2)^9 and delta = 1.  Item (2), proved from the corollary rather
+     than from a database isometry verdict.
+
+  What this does not assert: nothing here identifies H with Gamma_Co,2, nothing infers a
+  reflection group from a finite list of walls at cusps 3, 4, 5, and nothing states a KSBA
+  conclusion.  The (2,4)-root set of K_v is infinite, so no count of roots is asserted.
+
+CLAIMS REFUTED ON THE WAY (none of them is asserted on main any more)
+
+  - "the record's cone on the projected normals ... every one of whose extreme rays is one of
+    them" as a facet test: the extreme rays of the cone generated by the normals are not the
+    facets of the intersection of the half-spaces.  Replaced by the exact extreme-ray facet
+    test inside K_v.
+  - proportionality of two projected walls tested in the ambient 12 coordinates: classes
+    differing by an integral multiple of v are one class of K_v, so the test belongs to the
+    quotient.  Replaced; the count is unchanged, no pair is proportional.
+  - "the cut delta^perp meets the interior of the chamber": false, delta is itself a printed
+    wall at each of the four cusps.  What holds and is used: the cut is that facet, and it is
+    full-dimensional in delta^perp, with a positive witness in its relative interior.
+  - "K_v contains 240 vectors of square -2 and 480 of square -4, and the nine facet
+    reflections act on the 720 roots": false.  K_v = <2> + E8(2) has infinitely many vectors
+    of square -2 and of square -4, and the orbit of the nine simple roots is infinite.  Nothing
+    on main counts roots.
+
+STILL OPEN (not part of these keys)
+
+  - the monodromy identification R_gent ∩ O^+(T_Co) vs Gamma_Co,2 (stack statement);
+  - the semifan obligations of AEGS Def. 5.1 ff.;
+  - cusp 4's printed chamber exists at two representatives and both are used; the (4.2.3)
+    chamber is the transported one, nothing is assumed about which Sterk drew.
+  - computations/reports/coble_672-zero-cusp-sterk-two-run.txt prints its degenerate projected
+    pairs in a node order that differs from the printed figure order at cusp 5 (its count, 2,
+    agrees with the printed order); a labelling of that record, not a count, and untouched.
