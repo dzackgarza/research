@@ -1,0 +1,23 @@
+[   0.00s] E8 Gram: negative definite, determinant 1
+[   0.00s] T = <2> + U(2) + E8(2): rank 11, determinant -2048
+[   0.01s] A_T = (Z/2)^11: 2048 classes, 528 isotropic, 527 nonzero
+[   0.01s] additivity of q over A_<2> + A_U(2) + A_E8(2): 0 failures
+[   0.01s] every nonzero isotropic class has zero <2>-coordinate, so C lies in A^0 = [h/2]^perp
+[   0.01s] A_E8(2): 135 nonzero singular classes, 120 nonsingular classes
+[   0.02s]   (nonzero singular,0)                       2
+[   0.02s]   (0,nonzero singular)                       135
+[   0.02s]   (nonzero singular,nonzero singular)        270
+[   0.02s]   (nonsingular,nonsingular)                  120
+[   0.02s] the four types have 2, 135, 270 and 120 classes and exhaust C
+[   0.02s] M = U + U(2) + E8 + E8: rank 20, determinant 4
+[   0.02s]   p                        [type (nonzero singular,0)] v^2=  0 primitive=True div_M=2
+[   0.02s]   2h + (a1 + a3)           [type (0,nonzero singular)] v^2=  0 primitive=True div_M=1
+[   0.02s]   2h + p + (a1 + a3)       [type (sing,sing)]          v^2=  0 primitive=True div_M=1
+[   0.02s]   p + q + a1                [type (nonsing,nonsing)]   v^2=  0 primitive=True div_M=1
+[   0.02s]   p' = s_{q+a1}(p) = p+q+a1 [full-quotient pair]       v^2=  0 primitive=True div_M=1
+[   0.02s] b = q + r: b^2 = -4, (p,b) = 2
+[   0.02s] the reflection s_b is integral: every (x,b) with x in a T-basis is even
+[   0.03s] s_b(p) = p + q + r, and s_b preserves the Gram of T: True
+[   0.03s] real spinor norm of s_b is [-b^2/2] = [2] = [1] > 0, so s_b lies in O^+(T)
+[   0.03s] the full-quotient pair p, p' is one O^+(T)-orbit of lines with target cusps div 2 and div 1
+[   0.03s] done
