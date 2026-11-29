@@ -44,9 +44,9 @@ writing/coble/papers/**/*.4ct
 writing/coble/papers/**/*.4tc
 writing/coble/papers/**/*.bbl
 
-# `just docs-lint FILE` renders one page with pandoc's working directory at the
-# page, so the .html lands beside the prose. It is a throwaway: the book's real
-# output is writing/.book/_site/. The two checked-in .html under
+# Quarto writes an intermediate .html beside the prose before moving it to
+# the output directory. The lint recipe uses a disposable directory under .tmp;
+# the book's real output is writing/.book/_site/. The two checked-in .html under
 # category-theory/lean/ are the generated category graph, listed in _quarto.yml
 # as a project resource, so they are named rather than covered by this rule.
 writing/coble/**/*.html

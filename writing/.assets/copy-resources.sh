@@ -12,6 +12,11 @@ set -euo pipefail
 
 out="${QUARTO_PROJECT_OUTPUT_DIR:?post-render step run outside Quarto}"
 
+# A lint render checks one page, not the complete site's publication artifacts.
+if [[ "${DOCS_LINT:-}" == 1 ]]; then
+    exit 0
+fi
+
 # The interactive category diagram is an ordinary file pair, not a tree. The page that
 # embeds it is category-theory/index.md, so the iframe's `category-graph.html` has to
 # sit beside that page's html, whatever directory the source lives in.
