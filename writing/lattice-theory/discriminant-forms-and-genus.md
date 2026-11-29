@@ -167,25 +167,20 @@ $$
 \qquad
 V_{\mathbb A_f}\definedas V\tensor_K\mathbb A_{K,f}.
 $$
-The local spinor norms (@def:lattice-basic-invariants) (@def:spinor-norm) of @def:spinor-norm assemble to
+The local normalized spinor norms of @def:spinor-norm assemble to
 $$
 \spinornorm_{\mathbb A_f}\colon
 \Orth(V_{\mathbb A_f})
 \too
-\mathbb A_{K,f}^{\times}/(\mathbb A_{K,f}^{\times})^2,
+\mathbb A_{K,f}^{\times}/(\mathbb A_{K,f}^{\times})^2.
 $$
-and define the adelic spinor kernel by the exact (@def:exact-complex) sequence
+For spinor genera the adelic spinor kernel is the kernel on the **special** orthogonal group, i.e. the intersection of the determinant-one subgroup with the full normalized spinor kernel:
 $$
-1
-\too
 \Theta_{\mathbb A_f}(V)
-\too
-\Orth(V_{\mathbb A_f})
-\xrightarrow{\spinornorm_{\mathbb A_f}}
-\operatorname{im}(\spinornorm_{\mathbb A_f})
-\too
-1.
+\definedas
+\ker\left(\spinornorm_{\mathbb A_f}\big|_{\SO(V_{\mathbb A_f})}\right).
 $$
+Equivalently this is the kernel of the ordinary spinor norm on the special orthogonal group: a determinant-one local isometry is a product of an even number of reflections by Cartan--Dieudonné, so the factors $-1/2$ in the normalized reflection norms multiply to a square. In particular, $\Theta_{\mathbb A_f}(V)$ is normal in $\Orth(V_{\mathbb A_f})$, being the intersection of the kernels of two homomorphisms. The full normalized kernel of @def:spinor-norm is a different construction and must not replace this intersection. For the classical rational case see [Guillermo Mantilla-Soler, *The spinor genus of the integral trace*, arXiv:1306.3998v2, Definition 1.1(3), p. 3](https://arxiv.org/pdf/1306.3998#page=3).
 For $M\in\operatorname{Gen}(L)$, the integral local isometries of @def:genus give isometries of the rational spaces at all places. By Hasse--Minkowski ([Yihang Zhu, *Algebraic Number Theory (II)*, Theorem 3.3.1, p. 75](https://yhzhumath.github.io/ANT2.pdf)), identify $M\tensor_R K$ isometrically with $V$.
 Under this identification regard $M$ and $L$ as full lattices in $V$. Clearing denominators in both inclusions gives $0\ne a\in R$ with $aL\subset M\subset a^{-1}L$. At primes not dividing $a$ their completions agree. At every remaining prime use the $R_v$-linear isometry of @def:genus and extend scalars to $K_v$; at other primes use the identity. These maps form a finite adelic isometry $\alpha\in\Orth(V_{\mathbb A_f})$ satisfying
 $\alpha(\widehat L)=\widehat M$.
@@ -198,8 +193,7 @@ $$
 \Theta_{\mathbb A_f}(V)\,
 \Orth(\widehat L).
 $$
-The resulting equivalence (@def:equivalence-of-objects) classes partition $\Cl(L)$; their set is denoted
-$\operatorname{SpinGen}(L)$.
+Since $\Theta_{\mathbb A_f}(V)$ is normal, $\Orth(V)\Theta_{\mathbb A_f}(V)$ is a subgroup of $\Orth(V_{\mathbb A_f})$. Its orbits on lattices in the genus give an equivalence relation containing integral isometry. Thus the ordinary spinor genera partition $\Cl(L)$; their set is denoted $\operatorname{SpinGen}(L)$. In the ordinary (rather than proper) class problem the two outer factors remain full orthogonal groups, even though the middle factor consists of determinant-one isometries at every finite place.
 :::
 
 ::: {.proposition #prop:spinor-genus-representative-independent title="The spinor genus does not depend on the adelic representative"}
@@ -259,7 +253,7 @@ For $R=\bZ$, every spinor genus (@def:spinor-genus-partition) of an indefinite (
 
 ::: {.proof}
 
-This is [@CS10, Ch. 15, Thm. 14].
+Apply Eichler's theorem for nondegenerate indefinite integral quadratic forms in at least three variables [@CS10, Ch. 15, Thm. 14]; see also [Mantilla-Soler, §1.2, p. 4](https://arxiv.org/pdf/1306.3998#page=4). Its ordinary spinor genus is defined using the special-orthogonal spinor kernel, as in @def:spinor-genus-partition, and the conclusion concerns ordinary integral isometry classes. The normalization of the reflection norms does not change their restriction to determinant-one isometries, as proved in that definition.
 :::
 ## Mass
 
