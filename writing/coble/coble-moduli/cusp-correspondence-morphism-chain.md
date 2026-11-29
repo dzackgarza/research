@@ -127,6 +127,52 @@ This obstruction is independent of the number of $H$-orbits and of the computati
 
 :::
 
+::: {.proposition #prop:coble-k3-cusp-descent-group title="The largest arithmetic subgroup admitting the degree-two K3 cusp map"}
+
+Retain $T,G,H,D,p,q$ of @prop:unpolarized-coble-k3-cusp-nondescend. Write $\iota:T\injects T_{\mathrm{dP}}$ for the composite embedding of @lem:sequence_of_embeddings, and let $\rho$ be the discriminant representation of $T$ (@def:discriminant-rep). For a primitive isotropic line $\ell=\ZZ v$ of $T$ put
+$$
+d(\ell)=\operatorname{div}_{T_{\mathrm{dP}}}(\iota v),
+\qquad c(\ell)=[v/2]\in A_T.
+$$
+These are independent of the choice of primitive generator. Then
+$$
+d(\ell)=2 \quad\Longleftrightarrow\quad
+c(\ell)\in \{[p/2],[q/2]\},
+$$
+and the following subgroups of $G$ coincide:
+$$
+\begin{aligned}
+H
+&=\operatorname{Stab}_G(d)\\
+&=\{g\in G:\rho(g)\{[p/2],[q/2]\}=\{[p/2],[q/2]\}\}\\
+&=\operatorname{im}\bigl(\operatorname{Stab}_{\Orth^+(T_{\mathrm{dP}})}
+                 (\iota T)\longrightarrow G\bigr).
+\end{aligned}
+$$
+Here $\operatorname{Stab}_G(d)$ consists of the isometries preserving $d$ on every primitive isotropic line, and the last map is restriction along $\iota$.
+
+For an arithmetic subgroup $J\leq G$, the assignment $\ell\mapsto[\iota\ell]$ to the two zero-cusps of $F_{(2,2,0)}$ is constant on $J$-orbits if and only if $J\leq H$. Equivalently, $H$ is the largest subgroup admitting this assignment, and the fixed embedding induces the corresponding arithmetic Baily--Borel morphism for every arithmetic $J\leq H$.
+
+:::
+
+::: {.proof}
+
+Write $v=mh+ap+bq+y$ with $m,a,b\in\ZZ$ and $y\in E_8(2)$, and denote by $y_0$ the same vector in $E_8$. Isotropy gives
+$$
+m^2+2ab+y_0^2=0.
+$$
+Since $E_8$ is even, $m$ is even. In the embedding of [@AEGS25, Def. 2.3, printed p. 586] and @lem:primitive_embedding_eta, the vector $\iota v$ has components $(m(e+f),ap+bq,y_0,-y_0)$. Its pairings with the two hyperbolic summands generate the ideal $(m,2a,2b)$; its pairings with the two $E_8$ summands are even exactly when $y_0\in 2E_8$, by unimodularity. The embedding is primitive, and $T_{\mathrm{dP}}$ is $2$-elementary, so the divisibility of $\iota v$ is either $1$ or $2$ (if it is $d$, then $2\iota v/d\in T_{\mathrm{dP}}$, whence $d\mid2$ by primitivity). Thus $d(\ell)=2$ exactly when $y_0\in2E_8$.
+
+If $y_0\in 2E_8$, the isotropy equation modulo $4$ gives $ab\equiv0\pmod2$. At least one of $a,b$ is odd, by primitivity and the evenness of $m,y_0$. Exactly one is therefore odd. Hence $[v/2]$ equals $[p/2]$ or $[q/2]$. The converse follows by reading the $E_8(2)$ component of either class, which is zero.
+
+If $g$ preserves $d$, apply the equivalence to the two lines $\ZZ p,\ZZ q$. Equivariance of $c$ and invertibility of $\rho(g)$ imply that $\rho(g)$ permutes their two classes. Conversely, any permutation of that pair preserves membership in the pair for every class, so preserves $d$. The two classes span $A_{U(2)}$, and are its only nonzero isotropic classes. Their setwise stabilizer in $\Orth(q_T)$ is therefore the stabilizer of $A_{U(2)}$. By @prop:coble-cong-point-stabilizer(1), the preimage of this stabilizer in $\Orth(T)$ is $R_{\gent}$; intersecting with $G$ proves the first three equalities.
+
+An isometry of $T_{\mathrm{dP}}$ preserving $\iota T$ restricts to an isometry preserving $d$. If it is positive, its restriction is positive: the two components of the period domain of $T$ lie in the corresponding two components of that of $T_{\mathrm{dP}}$. Its restriction belongs to $H$. Conversely every $g\in H$ extends first to an element of $\gent$ fixing $\delta$, by the definition of the restricted stabilizer, and then to an isometry of $T_{\mathrm{dP}}$ preserving $T_\En$, by [@AEGS25, Lem. 2.8, printed p. 587]. This extension preserves $\iota T$ and is positive because it sends a period in $D$ to a period in $D$. This proves the last equality.
+
+By [@AEGS25, §3.1, printed p. 589], two primitive isotropic lines of $T_{\mathrm{dP}}$ determine the same zero-cusp precisely when their divisibilities agree. Thus the cusp assignment on $J$-orbits exists exactly when $J$ preserves $d$, equivalently $J\leq H$. In that case the Baily--Borel quotient morphism $\overline{D/J}^{\mathrm{BB}}\to\overline{D/H}^{\mathrm{BB}}$ followed by @cons:coble-embedding-extensions gives the asserted extension. This argument concerns arithmetic groups and requires no identification with geometric monodromy.
+
+:::
+
 ::: {.theorem #thm:coble-zero-cusp-sterk-two title="Which cusp of $\fentwo$ carries the Coble $0$-cusp: cusps $2$--$5$ for the boundary lattice, cusp $2$ for the chamber"}
 
 Let $\delta = e-f$, $T_\Co = \delta^{\perp\ten}$, $R_{\gent}$ the image of $\Stab_{\gent}(\delta)$ in $\Orth(T_\Co)$ (@prop:gamma-co-images(3)) and $F_{\Co,2} = \bD(T_\Co)/\Gamma_{\Co,2}$ with $\Gamma_{\Co,2}$ the monodromy group (@def:transport-and-monodromy) of the family of @def:coble-family-degree-two (@def:gamma-co-groups), and let $\eta_1,\dots,\eta_5$ be Sterk's five cusp vectors in $\ten = U\oplus U(2)\oplus E_8(2)$, that is the vectors the lattice database returns as `Sterk.selected_isotropic_vectors()` [@Ste91, (4.2.2)--(4.2.3), printed p. 16], whose coordinates and divisibilities are tabulated in @ex:sterk-isotropic-divisibilities.
