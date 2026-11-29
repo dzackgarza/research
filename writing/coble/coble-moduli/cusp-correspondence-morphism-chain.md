@@ -173,6 +173,65 @@ By [@AEGS25, §3.1, printed p. 589], two primitive isotropic lines of $T_{\mathr
 
 :::
 
+::: {.proposition #prop:coble-boundary-modular-cover-degrees title="The degrees and cusp widths of the seven degree-two boundary curves"}
+
+Retain $G=\Orth^+(T_\Co)$ and $H=R_{\gent}\cap G$ of @prop:coble-k3-cusp-descent-group. For a primitive isotropic plane $I$ of $T_\Co$, write
+$$
+\Lambda_I=\operatorname{im}\bigl(\operatorname{Stab}_H(I)\longrightarrow\operatorname{GL}(I)\bigr).
+$$
+Choose an oriented basis of $I$ compatible with the period component, so that $\operatorname{SL}(I)=\operatorname{SL}_2(\ZZ)$. The compactified modular curve of this boundary component is denoted by $X(\Lambda_I)$; the full modular curve is $X(1)=X(\operatorname{SL}_2(\ZZ))$. Put
+$$
+\Gamma(2)=\ker(\operatorname{SL}_2(\ZZ)\to\operatorname{SL}_2(\mathbf F_2)),
+\qquad
+\Gamma_0(2)=\{A\in\operatorname{SL}_2(\ZZ):A_{21}\equiv0\pmod2\}.
+$$
+The seven planes, indexed by the increasing marked-space orbit sizes of @thm:coble-integral-marked-flag-incidence(3), have the following boundary groups up to an oriented integral change of basis. The degrees are those of $X(\Lambda_I)\to X(1)$ induced on the normalized closures of the one-dimensional Baily--Borel strata by $\overline{D/H}^{\mathrm{BB}}\to\overline{D/G}^{\mathrm{BB}}$. The numbers in the final column are the ramification indices over the zero-cusp of $X(1)$, labelled by the source zero-cusps using their Sterk images.
+
+| Plane index | Marked-space orbit size | $\Lambda_I$ | Degree | Sterk label : ramification index |
+|---:|---:|:---|---:|:---|
+| 0 | 768 | $\Gamma(2)$ | 6 | $2:2,\ 4:2,\ 5:2$ |
+| 1 | 1120 | $\operatorname{SL}_2(\ZZ)$ | 1 | $5:1$ |
+| 2 | 2688 | $\Gamma_0(2)$ | 3 | $5:1,\ 3:2$ |
+| 3 | 3360 | $\operatorname{SL}_2(\ZZ)$ | 1 | $5:1$ |
+| 4 | 8064 | $\Gamma_0(2)$ | 3 | $5:1,\ 3:2$ |
+| 5 | 24576 | $\Gamma_0(2)$ | 3 | $3:1,\ 4:2$ |
+| 6 | 26880 | $\Gamma_0(2)$ | 3 | $5:1,\ 4:2$ |
+
+The full parabolic indices $[\operatorname{Stab}_G(I):\operatorname{Stab}_H(I)]$ are instead the marked-space orbit sizes in the second column.
+
+:::
+
+::: {.proof}
+
+*The integral action on a boundary plane.* By @thm:plane-transitivity-tco, the underlying unscaled lattice is $B=U_1\perp U_2\perp K_0$, $K_0=\langle-1\rangle^7$, and one may transport $I$ to $I_0=\ZZ e_1+\ZZ e_2$ with the dual isotropic basis $f_1,f_2$. Transport the distinguished discriminant marking along this same isometry. In this split model each $A\in\operatorname{GL}_2(\ZZ)$ has the integral Levi extension $A\oplus A^{-t}\oplus\operatorname{id}_{K_0}$. The sign of the determinant on $I$ is the sign of the action on the two period components: for every oriented positive real two-plane $V$, the pairing map $V\to I_\RR^*$ is invertible since $I_\RR^\perp$ contains no positive vector. Its orientation sign distinguishes the two components, and under an isometry stabilizing $I$ it changes by the sign of the determinant on $I$. Consequently the positive full stabilizer induces precisely $\operatorname{SL}(I)$. The Levi extensions of the matrices congruent to the identity modulo two act trivially on $B/2B=A_{T_\Co}$, hence belong to $H$ by @prop:gamma-co-images(3). Thus $\Gamma(2)\leq\Lambda_I\leq\operatorname{SL}(I)$.
+
+The rational boundary component is one of the two half-planes in $\PP(I_\CC)\setminus\PP(I_\RR)$; the action there factors through the projective action of the stabilizer on $I$ [@AEGS25, Def. 2.9, printed p. 588; @Ste91, §4.1]. Its quotient is the open modular curve. Compactifying it adds the orbits of rational lines in $I_\QQ$. The map from this compactified curve to the Baily--Borel closure is an isomorphism over the open stratum and identifies only cusps as prescribed by the integral incidence relation; this is the normalization of that closure. The finite-index quotient maps are induced by the identity on the half-plane and extend at the rational boundary points. In particular the curve degree is $[\operatorname{SL}(I):\Lambda_I]$ because $-\operatorname{id}_I\in\Gamma(2)$ and the generic projective stabilizer is trivial.
+
+*The action on the three nonzero classes.* Let $J=I/2I\subset B/2B$ (equivalently, the subgroup of half-vector classes in $A_{T_\Co}$), and let $S_I$ be the reduction of $\Lambda_I$ in $\operatorname{SL}(J)\cong S_3$. The group $\Gamma(2)$ is transitive on the primitive lines with a given nonzero class in $J$: given primitive columns of the same parity, complete each to a determinant-one integral matrix and adjust the second columns by multiples of the first so their reductions agree. The quotient of the two matrices is then in $\Gamma(2)$. It follows that $\Lambda_I$ is the full inverse image of $S_I$, and its cusp set is the set of $S_I$-orbits on $J\setminus\{0\}$. These are precisely the integral flag orbits over $I$ for $H$. Their distinct endpoint labels and counts are @thm:coble-integral-marked-flag-incidence(3), with the positive-group comparison of @thm:o2-positive-parabolic-families(1). In particular three flags imply $S_I=1$, and two imply $S_I$ is an order-two stabilizer of one of the three classes.
+
+*The one-flag case.* It remains to distinguish $S_I=S_3$ from a cyclic group of order three when there is just one flag. Write $W=A_{U(2)}$ for the distinguished nondegenerate hyperbolic discriminant plane, transported with $I$; its complement in the characteristic perpendicular is $A_{E_8(2)}$ (@prop:coble-cong-point-stabilizer(1)). In a one-flag case all three nonzero elements of $J$ are in the same orbit under the block stabilizer of $W$. Their projections to $W$ must all be zero: a rank-one projection would have both a zero and nonzero image among them, and a rank-two projection would have the two isotropic and the one anisotropic nonzero images of $W$. Each distinction is invariant under the block stabilizer. Hence $J\perp W$.
+
+Now use the split model above and put $J=I_0/2I_0$. For the reduction of the unscaled pairing, $J^\perp=J\oplus(K_0/2K_0)$. Since the discriminant quadratic form is integral on $W$, its projection to $K_0/2K_0$ lies in the even-coordinate-sum hyperplane $V_0$. This hyperplane is nondegenerate for the reduced bilinear pairing: its perpendicular in the seven-dimensional coordinate space is the all-ones line, not contained in $V_0$. The projection $W\to V_0$ is injective since $W\cap J=0$ by nondegeneracy of $W$ and $W\perp J$. Thus $W$ is the graph of a linear map from a two-space $W_0\subset V_0$ to $J$.
+
+For $z\in K_0$ of even square, the integral Eichler transvection $E_{e_i,z}$ fixes $I_0$ pointwise and acts on $J^\perp$ modulo two by
+$$
+x\longmapsto x-(x,z)_B e_i .
+$$
+This follows from the formula of @thm:coble-plane-stabilizer-image(2); integrality holds because $z^2/2\in\ZZ$. Each linear functional on $W_0$ is a pairing with an element of $V_0$ by nondegeneracy of $V_0$, and each such element has an integral lift of even square in $K_0$. Choose the two functionals to cancel the two graph coordinates. The product of the corresponding transvections therefore moves $W$ onto $W_0$ while fixing $I_0$ pointwise. Every Levi extension of $A\in\operatorname{SL}_2(\ZZ)$ fixes $W_0$ modulo two. Conjugating these extensions back by this product yields integral positive isometries preserving $W$ and $I_0$, inducing all of $\operatorname{SL}(I_0)$. They belong to $H$ by @prop:coble-cong-point-stabilizer(1). This excludes the cyclic order-three alternative. The three cases give the respective groups $\Gamma(2)$, a conjugate of $\Gamma_0(2)$, and the full modular group.
+
+*Widths and labels.* At the rational line represented by a primitive column, choose a determinant-one matrix taking the first basis vector to that column. In the corresponding half-plane coordinate, the cusp stabilizer of the full group acts by integer translations and the least positive translation in the subgroup gives the ramification index, since the two local parameters are $\exp(2\pi i\tau/w)$ and $\exp(2\pi i\tau)$ for width $w$. Because $\Gamma(2)\leq\Lambda_I$, $w\in\{1,2\}$. Reduction of translation by one is the transposition of the other two nonzero classes fixing the given class. Thus in the trivial-image case all three widths are two; in the order-two case the fixed class has width one and the orbit of size two has width two; in the full-image case the width is one.
+
+To identify the fixed classes in the order-two cases, use the complete orbit record computations/reports/coble_834_835_orbit_fibres_run.txt of @thm:coble-integral-marked-flag-incidence(3), not merely its count of edges. With $Q=\Orth(q_{T_\Co})$, $P=\operatorname{Stab}_Q(W)$, and $Q_I,Q_f$ the finite images of the full plane and incident flag stabilizers, one has $[Q_I:Q_f]=3$ by the integral Levi action and @thm:coble-integral-marked-flag-incidence(1). The size of the orbit of a flag under the marked plane stabilizer on its three classes is
+$$
+\frac{3\,(\text{flag marked-space orbit size})}
+     {\text{plane marked-space orbit size}} .
+$$
+Indeed the numerator and denominator use the orbit sizes of $Q_f$ and $Q_I$ on the same $Q/P$ with stabilizers $Q_f\cap Q'$ and $Q_I\cap Q'$, for the conjugate $Q'$ of $P$ at that marked space. The displayed ratio is $[Q_I\cap Q':Q_f\cap Q']$. These are actual reduced integral stabilizers; the positive restriction has the same discriminant images by @thm:o2-positive-parabolic-families(1). The kernel of reduction on $\operatorname{Stab}_G(I)$ is contained in $\operatorname{Stab}_H(I)$, so the full parabolic index is $[Q_I:Q_I\cap Q']$, the marked-space orbit size of the plane.
+
+Similarly the marked-space orbit size at a line is its $P$-orbit size among the nonzero isotropic classes multiplied by $|Q_\ell|/|P|=67456/527=128$, by orbit--stabilizer on the two corresponding double-coset actions. Hence the increasing line indices $0,1,2,3$ have Sterk labels $2,3,5,4$ by @thm:orbit-per-cusp. In the exact record the singleton and two-element class orbits for plane indices $2,4,5,6$ have flag marked-space sizes respectively $(896,1792)$, $(2688,5376)$, $(8192,16384)$ and $(8960,17920)$. Combining these with the endpoint indices in the record gives the table. The degrees follow from the subgroup indices $6,3,1$ in $\operatorname{SL}_2(\mathbf F_2)$. The degree sums over the cusp agree with the stated widths in every row.
+
+:::
+
 ::: {.theorem #thm:coble-zero-cusp-sterk-two title="Which cusp of $\fentwo$ carries the Coble $0$-cusp: cusps $2$--$5$ for the boundary lattice, cusp $2$ for the chamber"}
 
 Let $\delta = e-f$, $T_\Co = \delta^{\perp\ten}$, $R_{\gent}$ the image of $\Stab_{\gent}(\delta)$ in $\Orth(T_\Co)$ (@prop:gamma-co-images(3)) and $F_{\Co,2} = \bD(T_\Co)/\Gamma_{\Co,2}$ with $\Gamma_{\Co,2}$ the monodromy group (@def:transport-and-monodromy) of the family of @def:coble-family-degree-two (@def:gamma-co-groups), and let $\eta_1,\dots,\eta_5$ be Sterk's five cusp vectors in $\ten = U\oplus U(2)\oplus E_8(2)$, that is the vectors the lattice database returns as `Sterk.selected_isotropic_vectors()` [@Ste91, (4.2.2)--(4.2.3), printed p. 16], whose coordinates and divisibilities are tabulated in @ex:sterk-isotropic-divisibilities.
