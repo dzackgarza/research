@@ -83,6 +83,50 @@ Finally, $\Phi$ is continuous and agrees with the inclusion on the dense open $\
 $$\Phi([\ell])=\lim_{t\to\infty}\Phi([w(z_t)])=\lim_{t\to\infty}[w(z_t)]=[\iota(\ell)].$$
 :::
 
+::: {.proposition #prop:unpolarized-coble-k3-cusp-nondescend title="The degree-two cusp map does not factor through the unpolarized arithmetic quotient"}
+
+Write $T=T_\Co=\langle2\rangle\oplus U(2)\oplus E_8(2)$ in the embedding of @lem:sequence_of_embeddings, and let $G=\Orth^+(T)$, $H=R_{\gent}\cap G$. Choose one component $D=\bD(T)$. The arithmetic morphism
+$$
+\overline{D/H}^{\mathrm{BB}}
+\longrightarrow \overline{F_{\En,2}}^{\mathrm{BB}}
+\longrightarrow \overline{F_{(2,2,0)}}^{\mathrm{BB}}
+$$
+of @cons:coble-embedding-extensions does not factor through the quotient map
+$\overline{D/H}^{\mathrm{BB}}\to\overline{D/G}^{\mathrm{BB}}$.
+In particular, the fixed period-lattice embedding does not define a map on zero-dimensional cusp orbits from the unpolarized arithmetic quotient to $F_{(2,2,0)}$. The analogous factorization with target $\overline{F_{\En,2}}^{\mathrm{BB}}$ does not exist either.
+
+:::
+
+::: {.proof}
+
+Let $p,q$ be the isotropic basis of $U(2)$, with $(p,q)=2$, and let $r$ be the vector of $E_8(2)$ corresponding to a root $r_0\in E_8$, so $r^2=-4$. Put $b=q+r$. The reflection
+$$
+s_b(x)=x-2\frac{(x,b)}{(b,b)}b
+=x+\frac{(x,b)}2 b
+$$
+is an integral isometry of $T$: all pairings in $T$ are even, and the reflection is its own inverse. Since $b^2=-4$, the real perpendicular $b^\perp$ has signature $(2,8)$; fixing an oriented positive plane there shows $s_b\in G$. Thus the primitive isotropic vectors
+$$
+p,\qquad p'=s_b(p)=p+q+r
+$$
+give the same $G$-orbit of primitive isotropic lines. Directly, $(p')^2=4-4=0$, and the coefficient of $p$ is one.
+
+In $T_\En=U\oplus U(2)\oplus E_8(2)$, these vectors both have divisibility two: their pairings are even and their pairing with $q$ equals two. For $T_{\mathrm{dP}}=U\oplus U(2)\oplus E_8^{\oplus2}$, use the inclusion of [@AEGS25, Def. 2.3, printed p. 586]: it sends $r$ to the anti-diagonal $(r_0,-r_0)$. The diagonal convention of @lem:sequence_of_embeddings is conjugate by negation in the second $E_8$ summand and has the same divisibilities. The root $r_0$ is primitive, since the square of a nontrivial integral multiple of a vector of the even lattice $E_8$ cannot be $-2$. Unimodularity gives an $x_0\in E_8$ with $(r_0,x_0)=1$. Consequently
+$$
+\operatorname{div}_{T_{\mathrm{dP}}}(p)=2,\qquad
+\operatorname{div}_{T_{\mathrm{dP}}}(p')=1;
+$$
+the first equality follows from the orthogonal $U(2)$ summand, the second from the pairing with $x_0$ in the first $E_8$ summand. Both images are primitive because the inclusions are primitive ([@AEGS25, Lem. 2.4, printed p. 586] and @lem:primitive_embedding_eta).
+
+Every element of $H$ is the restriction of an element of $\gent$ stabilizing $\delta$, and $\gent$ is the restriction of the stabilizer of $T_\En$ in $\Orth(T_{\mathrm{dP}})$ by [@AEGS25, Lem. 2.8, printed p. 587]. Hence the displayed divisibilities are invariants of the $H$-orbits. In particular the two $H$-cusps are distinct, with distinct images under the composite, by @lem:cusp-map-of-a-period-lattice-embedding and [@AEGS25, §3.1, printed p. 589]. Their images are the $(18,0,0)_1$ and $(18,2,0)_1$ cusps respectively. By [@AEGS25, Lem. 3.2 and Fig. 4, printed p. 590], the first line maps to Sterk cusp $2$. The second maps to one of cusps $3,4,5$: it has divisibility two in $T_\En$, excluding cusp $1$, and divisibility one in $T_{\mathrm{dP}}$, excluding cusp $2$. The quotient to $\overline{D/G}^{\mathrm{BB}}$ identifies the two $H$-cusps, so neither morphism can factor through that quotient.
+
+:::
+
+::: {.remark}
+
+This obstruction is independent of the number of $H$-orbits and of the computation of the geometric monodromy group. The unpolarized arithmetic quotient and the quotient by $H$ have different cusp correspondences. In particular the degree-two map cannot be used as a morphism out of the unpolarized arithmetic quotient merely by identifying all of its source zero-cusps. A geometric statement about either moduli stack still requires its actual period map and monodromy.
+
+:::
+
 ::: {.theorem #thm:coble-zero-cusp-sterk-two title="Which cusp of $\fentwo$ carries the Coble $0$-cusp: cusps $2$--$5$ for the boundary lattice, cusp $2$ for the chamber"}
 
 Let $\delta = e-f$, $T_\Co = \delta^{\perp\ten}$, $R_{\gent}$ the image of $\Stab_{\gent}(\delta)$ in $\Orth(T_\Co)$ (@prop:gamma-co-images(3)) and $F_{\Co,2} = \bD(T_\Co)/\Gamma_{\Co,2}$ with $\Gamma_{\Co,2}$ the monodromy group (@def:transport-and-monodromy) of the family of @def:coble-family-degree-two (@def:gamma-co-groups), and let $\eta_1,\dots,\eta_5$ be Sterk's five cusp vectors in $\ten = U\oplus U(2)\oplus E_8(2)$, that is the vectors the lattice database returns as `Sterk.selected_isotropic_vectors()` [@Ste91, (4.2.2)--(4.2.3), printed p. 16], whose coordinates and divisibilities are tabulated in @ex:sterk-isotropic-divisibilities.
