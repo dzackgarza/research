@@ -169,3 +169,20 @@ def test_plural_labels_name_each_result(tmp_path):
     graph, _, _ = run(tmp_path)
     targets = {e["target"] for e in graph["edges"] if e["source"] == "rmk:d"}
     assert {"Ray20 Fig. 7", "Ray20 Fig. 8", "Kul77 Thm. II", "Vin75 Thm. 2.6 bis", "Vin85 Intro. no. 1"} <= targets
+
+
+def test_source_policy_gate(tmp_path):
+    lua = tmp_path / "_extensions/local/amsthm-refs"
+    lua.mkdir(parents=True)
+    (lua / "amsthm-refs.lua").write_text(LUA)
+    (tmp_path / "_quarto.yml").write_text(CONFIG)
+    (tmp_path / "one.md").write_text("# Terms\n\n" + ONE)
+    (tmp_path / "two.md").write_text("# Part\n")
+    (tmp_path / "three.md").write_text("# More terms\n\n" + THREE)
+    done = subprocess.run(
+        ["uv", "run", "--script", str(SCRIPT), "--project", str(tmp_path), "--lint-only"],
+        capture_output=True, text=True, timeout=120, check=False)
+    assert done.returncode == 1, done.stderr
+    assert "DEF-26" in done.stderr and "round apple" in done.stderr
+    assert "SEC-6" in done.stderr and "thm:c" in done.stderr
+    assert not (tmp_path / "_site").exists()
