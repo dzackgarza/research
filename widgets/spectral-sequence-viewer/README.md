@@ -24,14 +24,24 @@ Use the page selector or Previous and Next. Select a cell to inspect both differ
 
 Run from this directory with Bun, Node.js, Python 3 and Chromium available.
 
-```sh
-bun install --frozen-lockfile
-bun run build
-bunx playwright install chromium
-bun run test:browser
-```
+Prepare dependencies once with `just test-prepare`. Use an installed Chromium through
+`CHROMIUM_PATH=/path/to/chromium`, or install the browser explicitly with
+`just browser-prepare`.
 
-For an installed Chromium, supply its executable with `CHROMIUM_PATH=/path/to/chromium bun run test:browser`. The tests serve the built assets over HTTP and open both article hosts.
+For one change, run `just test-file tests/pages.spec.ts`, or append one exact full
+Playwright case name. The shared `ai-test-focus` command runs one worker with no
+retries, retains the complete output, JUnit report and browser trace, and stops the
+owned process group after 60 seconds. Dependency installation and distribution
+builds are separate commands.
+
+Focused runs serve both article hosts through Vite's `test-source` mode. That mode
+resolves the articles' distribution import to the current `src/index.ts`, so an old
+committed bundle cannot satisfy a source-change check. The ordinary build and
+publication paths keep their distribution imports.
+
+Run `just test` or `just test-ci` at the acceptance milestone. These build the
+distributable assets, check TypeScript, then run every browser case against the
+distribution. Do not reconstruct that acceptance run by looping over `test-file`.
 
 Use `supportedColumns` to declare the columns that can contain nonzero terms on any page. Outside those columns all terms vanish, even beyond the supplied extent. The viewport only crops the drawing.
 

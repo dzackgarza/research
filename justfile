@@ -363,11 +363,11 @@ _lock:
 
 [doc("Development commits inspect staged source syntax only.")]
 test-commit:
-    @just -f ~/ai-review-ci/justfiles/sage.just -d . test-commit
+    @ai-review-ci local-check --scope staged
 
 [doc("No full-tree scan, test suite, or site deployment on the publication path.")]
 test-push:
-    @just -f ~/ai-review-ci/justfiles/sage.just -d . test-push
+    @ai-review-ci local-check --scope push
 
 [doc("Run the CI suites.")]
 test-ci:
