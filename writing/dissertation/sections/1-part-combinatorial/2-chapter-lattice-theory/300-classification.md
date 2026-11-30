@@ -16,7 +16,7 @@ The large-rank genus claim requires a definiteness hypothesis: as written, the i
 
 A lattice $(L,\beta)$ is **$p$-elementary** if its discriminant group $A_L$ is a $p$-elementary abelian group, i.e., $A_L \cong (\zpz)^a$ for some integer $a \geq 0$.
 We will be particularly concerned with the case $p=2$.
-We call the exponent $a = \rank_{\FF_2} A_L$ the **2-rank** of the discriminant group.
+We call the exponent $a = \rank_{\bF_2} A_L$ the **2-rank** of the discriminant group.
 For a 2-elementary lattice $L$, let $L^{\adjoint} \definedas \dualof{L}(2)$.
 We say $L$ is **co-even** if $L^{\adjoint}$ is even and define the invariant $\delta = 0$, and **co-odd** otherwise and set $\delta = 1$.
 Equivalently, \begin{align}
@@ -41,7 +41,7 @@ The classification of such lattices is determined by three invariants:
 
 1. the rank $r = \rank_{\ZZ}(L)$,
 
-2. the 2-rank $a = \dim_{\FF_2}(A_L)$, or equivalently $\ell(L)$, and
+2. the 2-rank $a = \dim_{\bF_2}(A_L)$, or equivalently $\ell(L)$, and
 
 3. the coparity $\delta \in \{0,1\}$ as defined above.
 
@@ -62,9 +62,9 @@ v \oplus p & =q^{ 3} \\
 v \oplus q & =p^{ 3}
 \end{align*}
 
-The six relations present the **entire** isometry-class monoid of nondegenerate finite $2$-elementary quadratic forms, by @thm:2elementary-decomposition. Their abelian-group completion is therefore the orthogonal-sum monoidal Grothendieck group (@def:k0-monoidal), not merely a quotient of a free group:
+The six relations present the **entire** isometry-class monoid of nondegenerate finite $2$-elementary quadratic forms, by @thm:2elementary-decomposition. Their abelian-group completion is therefore the orthogonal-sum monoidal Grothendieck group (@def:k0-monoidal, @prop:k0-group-completion), not merely a quotient of a free group:
 \[
-K_0^{\perp}(\mathcal Q_{2,W}^{\simeq})\cong
+K_0(\mathcal Q_{2,W}^{\simeq})\cong
 \ZZ\langle[q]\rangle\oplus(\ZZ/4\ZZ)\langle[p]-[q]\rangle.
 \]
 Indeed $u+p=2p+q$ and $v+p=3q$ yield $u=p+q$, $v=3q-p$, and $v+q=3p$ yields $4(p-q)=0$; the other three relations introduce nothing further. Thus $[q]$ generates the free summand, while $[p]-[q]$ has order exactly four. This is proved in @cor:twoelementary-monoidal-k0. No identification is asserted with a different $K_0$ defined by exact sequences in a category whose exact structure has not been specified.

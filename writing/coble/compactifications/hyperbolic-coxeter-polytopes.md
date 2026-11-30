@@ -67,7 +67,7 @@ This homomorphism is the *geometric representation* of $W$ [@Hum90, §5.3].
 
 ::: {.definition #def:coxeter-diagram-edge title="Edge of a Coxeter diagram" defines="edge joining vertices of a Coxeter diagram"}
 
-Let $\Sigma(M)$ be the Coxeter diagram (@def:coxeter-matrix) of a Coxeter matrix $M=(m_{st})$ on $S$.
+Let $\Sigma(M)$ be the Coxeter diagram (@def:coxeter-diagram) of a Coxeter matrix $M=(m_{st})$ on $S$.
 For distinct $s,t\in S$, the vertices $s$ and $t$ are joined by an edge exactly when $m_{st}>2$, and the edge is labelled by $m_{st}$.
 Vertices with $m_{st}=2$ are not joined [@Hum90, §2.1].
 :::
@@ -139,7 +139,7 @@ By @thm:coxeter-type-and-geometry(1), $(W,S)$ is spherical if and only if $W$ is
 
 ::: {.proposition #prop:euclidean-affine-hyperplane title="The affine action of a euclidean system"}
 
-Let $(W,S)$ be an irreducible euclidean Coxeter system (@def:coxeter-system-type) (@def:coxeter-group), and let $\ker G = \RR\delta$ as in @prop:euclidean-radical.
+Let $(W,S)$ be an irreducible euclidean Coxeter system (@def:euclidean-coxeter-system) (@def:coxeter-group), and let $\ker G = \RR\delta$ as in @prop:euclidean-radical.
 Then $W$ stabilizes the affine hyperplane $E \definedas \theset{f\in V^* \mid f(\delta) = 1}$ and acts on it faithfully.
 For the euclidean structure (@def:euclidean-structure) on $E$ induced by $G$, each $s\in S$ acts on $E$ as the orthogonal reflection in the affine hyperplane $E\intersect\theset{f \mid f(\alpha_s) = 0}$ [@Hum90, §6.5].
 :::
@@ -263,7 +263,7 @@ This is (2).
 
 A compact Coxeter simplex in $\HH^n$, in the sense of @cor:coxeter-simplex-volume(1), exists only for $n\in\theset{2,3,4}$ [@Hum90, §6.9].
 In $\HH^2$ the compact Coxeter simplices are the triangles of @ex:hyperbolic-triangle-groups with $p,q,r$ all finite and $\tfrac1p + \tfrac1q + \tfrac1r < 1$, and there are infinitely many.
-Up to isomorphism (@def:isomorphism-of-objects) of Coxeter diagrams (@def:coxeter-matrix) there are nine compact Coxeter simplices in $\HH^3$ and five in $\HH^4$.
+Up to isomorphism (@def:isomorphism-of-objects) of Coxeter diagrams (@def:coxeter-diagram) there are nine compact Coxeter simplices in $\HH^3$ and five in $\HH^4$.
 :::
 
 ::: {.proof}

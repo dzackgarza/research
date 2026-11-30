@@ -108,7 +108,7 @@ $(\widetilde V_7,\widetilde D_7)$ are twofold corner blowups of
 $\FF_6$; $(\widetilde V_1,\widetilde D_1)$ is the four-corner blowup
 of the anticanonical square in $\PP^1\times\PP^1$.
 The pairs $(\widetilde V_4,\widetilde D_4)$ and
-$(\widetilde V_5,\widetilde D_5)$ are $\FF_2$.
+$(\widetilde V_5,\widetilde D_5)$ are $\bF_2$.
 The pair $(\widetilde V_8,\widetilde D_8)$ resolves an $A_{15}$
 surface: it is the sixteenfold internal blowup of $\FF_8$ at
 involution-symmetric points of a section of square $8$.
@@ -149,7 +149,7 @@ $(\widetilde V_4,\widetilde D_4)$ are corner blowups of $D_4$
 involution pairs; $(\widetilde V_2,\widetilde D_2)$ is a corner
 blowup of a $D_8$ pair. The pair
 $(\widetilde V_1,\widetilde D_1)$ is an internal blowup of
-opposite fibers of an anticanonical square in $\FF_2$, with
+opposite fibers of an anticanonical square in $\bF_2$, with
 the blowup points exchanged by the involution.
 The K3 ramification squares are
 $$
@@ -285,7 +285,7 @@ Hence $\fentwo$ has a compactification $\ksbacpt{\fentwo}$ in the KSBA moduli sp
 Let $(\bar S, \eps R_{\bar S})$, $0 < \eps \ll 1$, be a KSBA stable limit of the pairs $(Z, \eps R_Z)$ of @thm:fen2-ksba-pair, and let $\rho \colon \bar S \to W$ be the morphism to the quotient by the descended del Pezzo involution, so that $\bar S$ is the quotient of a K3 stable limit by the Enriques involution (@prop:fen2-limits-are-k3-quotients).
 Then $R_{\bar S}$ is the divisorial part of the ramification divisor of $\rho$ that is not contained in the double locus of $\bar S$ [@AEGS25, §2.4, printed p. 588].
 For the dlt models (@def:dlt-model) of @prop:fen2-stable-limit-strata(3), $R_{\bar S} = \tfrac{1}{2}\rho^*(B_W)$ is a reduced divisor and equals the image of the invariant ramification divisor of the K3 cover [@AEGS25, Prop. 6.1(2), printed p. 616].
-On a Type III stable limit the boundary of the Coxeter diagram (@def:coxeter-matrix) of the cusp represents $R_{\bar S}$: a cycle at cusps $1$ and $5$, and a chain at cusps $2$, $3$ and $4$ [@AEGS25, §7.3, printed p. 622].
+On a Type III stable limit the boundary of the Coxeter diagram (@def:coxeter-diagram) of the cusp represents $R_{\bar S}$: a cycle at cusps $1$ and $5$, and a chain at cusps $2$, $3$ and $4$ [@AEGS25, §7.3, printed p. 622].
 :::
 
 ::: {.question #qst:coble-stable-pair title="Is the descended Coble pair KSBA stable?"}
@@ -373,7 +373,7 @@ The white nodes certify which root is the marking line: at cusps $3$ and $4$ it 
 ::: {.theorem #thm:face-irrelevant-marking title="Every admissible $T_\Co$-root at a marked cusp cuts the same cone of the restricted semifan"}
 
 Let $[I]$ be a marked $0$-cusp among Sterk's cusps $3$, $4$ and $5$, with boundary lattice $K_I = \eta_I^{\perp\ten}/\ZZ\eta_I$, fundamental chamber $\mathfrak{C}_I$ of the reflection group (@def:reflection-group) of $K_I$, and restricted Enriques semifan $\semifan{F}_I$ whose irrelevant roots are the foldings (@def:folding-bc) of the irrelevant roots of the K3 diagram (@prop:fen2-stable-limit-strata(1)).
-For a simple root $r$ of $K_I$, that is a vertex of the Coxeter diagram (@def:coxeter-matrix) $G_I$ of the cusp, let $\mathfrak{f}(r)$ be the cone (@def:closed-cone) of $\semifan{F}_I$ whose relative interior contains the relative interior of $r^{\perp}\intersect\mathfrak{C}_I$; it is unique, and one exists, because the relative interiors of the cones of $\semifan{F}_I$ partition its support. Of the two objects the question offers this is the smallest cone, and not the restricted fan: the fan $r^{\perp}\intersect\semifan{F}_I$ lies in a hyperplane that depends on $r$, so two of them are compared only after an identification is chosen, whereas $\mathfrak{f}(r)$ is a cone of the one semifan $\semifan{F}_I$ and is comparable without one. The restricted fan is not computed here.
+For a simple root $r$ of $K_I$, that is a vertex of the Coxeter diagram (@def:coxeter-diagram) $G_I$ of the cusp, let $\mathfrak{f}(r)$ be the cone (@def:closed-cone) of $\semifan{F}_I$ whose relative interior contains the relative interior of $r^{\perp}\intersect\mathfrak{C}_I$; it is unique, and one exists, because the relative interiors of the cones of $\semifan{F}_I$ partition its support. Of the two objects the question offers this is the smallest cone, and not the restricted fan: the fan $r^{\perp}\intersect\semifan{F}_I$ lies in a hyperplane that depends on $r$, so two of them are compared only after an identification is chosen, whereas $\mathfrak{f}(r)$ is a cone of the one semifan $\semifan{F}_I$ and is comparable without one. The restricted fan is not computed here.
 
 1. If $r$ is relevant then $\mathfrak{f}(r)$ is the wall (@not:coxeter-polytope-faces) $r^{\perp}\intersect\overline{\mathfrak{C}_I}$, of codimension one in $\mathfrak{C}_I$. If $r$ is irrelevant then $\mathfrak{f}(r)$ is the maximal cone (@def:maximal-cone-of-fan) $\mathfrak{C}_I^{\mathrm{gen}} = \bigcup_{h\in W^{\mathrm{irr}}_I} h(\mathfrak{C}_I)$ of $\semifan{F}_I$, and that value does not depend on which irrelevant root $r$ is.
 

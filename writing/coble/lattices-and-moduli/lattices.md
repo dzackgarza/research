@@ -920,13 +920,13 @@ It is contained in this set, because $u$ and $y_{0,1}$ are both integers or both
 For $(u,y')\in\ZZ^8\cup(\ZZ^8+s)$ choose $y_{0,1}$ in $\ZZ$ or in $\ZZ+\tfrac12$, matching $u$, with $y_{0,1}+\sum_j y'_j$ even; then $y_0 = (y_{0,1},y')\in E_8$, the numbers $a = y_{0,1}+u$ and $b = y_{0,1}-u$ are integers, and $\pi(ae+bf+y) = (u,y')$.
 The set $\ZZ^8\cup(\ZZ^8+s)$ is $D_8^*$ [@CS10, Ch. 4, §7.1], so $\pi$ induces an isometry $\varPi_2^\perp/\varPi_2\cong D_8^*(2)$.
 
-There is also a direct obstruction to a third, trivial-discriminant stratum, independent of the classification in (1). Reduce $N=U\perp U(2)\perp E_8(2)$ modulo $2N$. The alternating form induced by its integral pairing is supported entirely on $U/2U$, where it is nondegenerate of dimension two. For a primitive totally isotropic plane $\varPi$, primitivity gives an injection $\varPi/2\varPi\injects N/2N$. Its image is isotropic for the mod-two pairing, so its projection onto $U/2U$ has dimension at most one. Consequently a nonzero class of $\varPi/2\varPi$ has zero $U/2U$-projection. Choose a primitive lift $p\in\varPi$ of that nonzero parity class (any nonzero element of $\F_2^2$ lifts to a primitive vector of $\ZZ^2$). Its $U$-coordinates are even, while all pairings in the other two summands are even, so $(p,N)\subseteq2\ZZ$ and $p/2\in N^*$. The class $[p/2]\in A_N$ is nonzero: otherwise $p\in2N$, and primitivity of $\varPi$ would give $p\in2\varPi$, contrary to its nonzero parity class. In particular $D(\varPi)$ is **never trivial**: the zero-dimensional finite discriminant stratum cannot lift to a primitive isotropic plane. The other two strata are realized by $\varPi_1$ and $\varPi_2$, and all their finite subgroups are realized by the transitivity and surjectivity arguments of the cusp theorem (2).
+There is also a direct obstruction to a third, trivial-discriminant stratum, independent of the classification in (1). Reduce $N=U\perp U(2)\perp E_8(2)$ modulo $2N$. The alternating form induced by its integral pairing is supported entirely on $U/2U$, where it is nondegenerate of dimension two. For a primitive totally isotropic plane $\varPi$, primitivity gives an injection $\varPi/2\varPi\injects N/2N$. Its image is isotropic for the mod-two pairing, so its projection onto $U/2U$ has dimension at most one. Consequently a nonzero class of $\varPi/2\varPi$ has zero $U/2U$-projection. Choose a primitive lift $p\in\varPi$ of that nonzero parity class (any nonzero element of $\bF_2^2$ lifts to a primitive vector of $\ZZ^2$). Its $U$-coordinates are even, while all pairings in the other two summands are even, so $(p,N)\subseteq2\ZZ$ and $p/2\in N^*$. The class $[p/2]\in A_N$ is nonzero: otherwise $p\in2N$, and primitivity of $\varPi$ would give $p\in2\varPi$, contrary to its nonzero parity class. In particular $D(\varPi)$ is **never trivial**: the zero-dimensional finite discriminant stratum cannot lift to a primitive isotropic plane. The other two strata are realized by $\varPi_1$ and $\varPi_2$, and all their finite subgroups are realized by the transitivity and surjectivity arguments of the cusp theorem (2).
 :::
 
 ::: {.lemma #lem:half-vector-eichler title="Eichler transvections along a vector of divisibility two"}
 
 Let $A = A_{\ten}$ with its discriminant quadratic form (@def:discquad) $q$ of @def:discriminant.
-Then $q([x/2]) = x^2/4\bmod 2$, so $(A, q)$ is a quadratic space over $\F_2$, with polar form $\beta_q([x/2],[y/2]) = (x,y)/2\bmod 2$.
+Then $q([x/2]) = x^2/4\bmod 2$, so $(A, q)$ is a quadratic space over $\bF_2$, with polar form $\beta_q([x/2],[y/2]) = (x,y)/2\bmod 2$.
 Let $d\in A$ be isotropic and nonzero, and for $c\in d^\perp$ define
 $$
 T_{d,c}(a)\definedas a+\beta_q(a,d)\,c+\bigl(\beta_q(a,c)+q(c)\,\beta_q(a,d)\bigr)\,d .
@@ -1089,7 +1089,7 @@ So $\Phi(S)\supseteq 1\times\bar R$ with $\abs{\bar R} = 40\,320$.
 
 *The action on $D$.* By @lem:half-vector-eichler(1), $g_1 = E_{z,f'/2}$ and $g_2 = E_{e',y_s/2}$, with $y_s\in E_8(2)$ corresponding to $s$, lie in $\Stab_{\Orth(\ten)}(\varPi_2)$, and by @lem:half-vector-eichler(4) they act trivially on $D^\perp/D$.
 One has $g_1(e') = e'-\tfrac12(f',e')z = e'-z$, and $g_2(z) = z-\tfrac12(y_s,\alpha)e' = z+e'$ because $(y_s,\alpha) = -2\,s\cdot2e_1 = -2$.
-So $\rho(g_1)$ fixes $d_2$ and sends $d_1$ to $d_1+d_2$, and $\rho(g_2)$ fixes $d_1$ and sends $d_2$ to $d_1+d_2$; these two transvections generate $\GL(D)\cong\GL_2(\F_2)$.
+So $\rho(g_1)$ fixes $d_2$ and sends $d_1$ to $d_1+d_2$, and $\rho(g_2)$ fixes $d_1$ and sends $d_2$ to $d_1+d_2$; these two transvections generate $\GL(D)\cong\GL_2(\bF_2)$.
 So $\Phi(S)\supseteq\GL(D)\times 1$, and $\abs{\Phi(S)}\geq 6\cdot40\,320$.
 
 *The kernel of $\Phi$.* For $i = 1,2$ let $U_i = \theset{T_{d_i,c} \st c\in D^\perp}$.

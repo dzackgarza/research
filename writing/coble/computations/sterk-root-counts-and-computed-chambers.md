@@ -129,7 +129,7 @@ r_c
 $$
 of $N_c$.
 
-1. In $N_1$ all ten have square $-4$ and divisibility (@def:lattice-divisibility) $2$, so they are long roots (@def:2elementary-roots). They form a $\ZZ$-basis of $N_1$, and their Coxeter--Vinberg diagram (@def:coxeter-vinberg-diagram) is $T_{2,3,7}$ with every edge of label $3$.
+1. In $N_1$ all ten have square $-4$ and divisibility (@def:lattice-divisibility) $2$, so they are long roots (@def:2elementary-long-root). They form a $\ZZ$-basis of $N_1$, and their Coxeter--Vinberg diagram (@def:coxeter-vinberg-diagram) is $T_{2,3,7}$ with every edge of label $3$.
 2. In $N_2$ the vector $\eps_1-\eps_2$ has square $-2$ and is a short root, and the other nine have square $-4$ and divisibility $2$ and are long roots. They span a sublattice of index (@def:index) $2$ in $N_2$. Their Coxeter--Vinberg diagram has the same underlying graph (@def:free-category) as in (1), with label $4$ on the edge joining $\eps_1-\eps_2$ and $r_2$ and label $3$ on every other edge.
 3. In both cases distinct vectors of the list have products in $\{0,2\}$.
 :::
@@ -249,7 +249,7 @@ Let $\eta_1,\dots,\eta_5$ be the representatives Sterk uses in 4.3.5--4.3.9, put
 | 4 | 10 | 11 | 8 | $2,7,11$ | $\set{3{:}8,4{:}2}$ | $21+5$ | 26 |
 | 5 | 12 | 14 | 14 | --- | $\set{3{:}8,4{:}8,\infty{:}1}$ | $102+13$ | 115 |
 
-and these are the vertex counts of the polytopes his walls (@not:coxeter-polytope-faces) bound, the totals being the $f_0$ of the CoxIter runs recorded for the same figures in [@sec-coxiter-results-for-cusp-lattices].
+and these are the vertex counts of the polytopes his walls (@not:coxeter-polytope-faces) bound, the totals being the $f_0$ of the CoxIter runs recorded for the same figures in @sec-coxiter-results-for-cusp-lattices.
 :::
 
 ::: {.proof}

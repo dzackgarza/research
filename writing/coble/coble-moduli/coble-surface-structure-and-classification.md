@@ -73,7 +73,7 @@ with the restriction of the intersection form of $\Pic(S)_\QQ$ [@DK25, §9.2].
 Let $S$ be a terminal (@def:terminal-coble-surface) Coble surface of K3 type with $n$ boundary components.
 
 1. The form on $\CM(S)$ takes integer values [@DK25, §9.2].
-2. The quotient $\widetilde{\Pic}(S)/\Pic(S)$ is an $\mathbb{F}_2$-vector space of dimension at most $n-1$.
+2. The quotient $\widetilde{\Pic}(S)/\Pic(S)$ is an $\bF_2$-vector space of dimension at most $n-1$.
 3. $\CM(S)$ has rank $10$ and signature (@def:signature) $(1,9)$.
 4. $\Aut(S)$ permutes the curves $C_1,\ldots,C_n$ and so acts on $\CM(S)$ [@DK25, §9.2].
 5. If $n = 1$, then $\CM(S) = K_S^{\perp\,\Pic(S)}$, and it is isomorphic to the Enriques lattice $E_{10}$ (@def:enriques-lattice) [@DK25, §9.2].
@@ -92,7 +92,7 @@ y\cdot y' = x\cdot x' + \tfrac14\Sum_i r_i r'_i\,\beta_i^2 = x\cdot x' - \Sum_i 
 $$
 so $x\cdot x' = y\cdot y' + \Sum_i r_i r'_i\in\ZZ$.
 
-(2) The quotient is spanned by the classes of $\tfrac12\beta_1,\ldots,\tfrac12\beta_n$, and $2\cdot\tfrac12\beta_i = \beta_i\in\Pic(S)$, so it is an $\mathbb{F}_2$-vector space.
+(2) The quotient is spanned by the classes of $\tfrac12\beta_1,\ldots,\tfrac12\beta_n$, and $2\cdot\tfrac12\beta_i = \beta_i\in\Pic(S)$, so it is an $\bF_2$-vector space.
 Since $C\sim -2K_S$, $\Sum_i\tfrac12\beta_i = \tfrac12[C] = -K_S\in\Pic(S)$, so the $n$ spanning classes satisfy a nontrivial relation.
 
 (3) By @prop:terminal-coble-basic-rational and @prop:blowup-geometric-basis, $\Pic(S)\cong\latI_{1,9+n}$, of rank $10+n$ and signature $(1, 9+n)$.

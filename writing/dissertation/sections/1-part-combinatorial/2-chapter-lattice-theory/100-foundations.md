@@ -160,11 +160,6 @@ We say $L$ is *hyperbolic* if its signature is $(1, n-1)$ or $(n-1, 1)$.
 :::
 
 ::: {.definition title="{Scaled Lattices}" #def:scaled-lattices}
-```meta
-corpus-references: ""
-depends-on: "#def:lattice"
-audited: false
-```
 For any lattice $(L,\beta)$ and positive integer $m$, the *scaled lattice* $L(m)$ is the same $\ZZ$-module $L$ equipped with the bilinear form $\beta_m(v,w) = m \cdot \beta(v,w)$.
 The signature of $L(m)$ is the same as $L$, but the discriminant scales as $\disc{L(m)} = m^{\rank(L)} \cdot \disc{L}$.
 If $L$ is unimodular and $m>1$, $L(m)$ is not unimodular.
@@ -246,11 +241,6 @@ The set of equivalence classes of primitive embeddings of $S$ into $L$ is denote
 :::
 
 ::: {.definition title="{Isotropic Submodules and Vectors}" #def:isotropic-submodules}
-```meta
-corpus-references: ""
-depends-on: "#def:lattice"
-audited: false
-```
 For a lattice $(L,\beta)$, a submodule $W \iscontainedin L$ is *isotropic* if $\beta|_W = 0$ (equivalently, $W \iscontainedin W^{\perp L}$). An *isotropic vector* is an element $v \in L$ with $\beta(v,v) = 0$.
 The *Witt index* $\WI(L)$ is the maximal rank of an isotropic sublattice.
 :::

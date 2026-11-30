@@ -3,7 +3,7 @@
 Compactifications of $\fentwo$, and more generally moduli spaces of K3 surfaces, rely on the arithmetic and combinatorial structure of even indefinite (and often hyperbolic) lattices.
 This chapter discusses the lattice-theoretic techniques used in such problems, emphasizing both theoretical results and explicit computational techniques.
 
-Of particular importance is the structure theory of *2-elementary* lattices: even integral lattices whose discriminant group is an $\FF_2$-module.
+Of particular importance is the structure theory of *2-elementary* lattices: even integral lattices whose discriminant group is an $\bF_2$-module.
 In the context of $\fentwo$, the sublattice $\ten$ associated to the Enriques involution $\ien$ on a K3 cover $X$ is 2-elementary of signature $(2,10)$.
 The invariants $(r, a, \delta)$, recording the rank, length of the discriminant group, and *coparity*, completely determine the isometry classes of such lattices, as well as their embedding properties.
 The results of @Nik80 yield existence and uniqueness of the relevant period domains $\halfpd{\ten}$, their arithmetic quotients $\fentwo$, and the structure of boundary strata in various compactifications.
