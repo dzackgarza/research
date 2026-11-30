@@ -1142,8 +1142,8 @@ Mathematical prose in this repository (the book under `writing/`, papers,
 talks, docstrings, issue bodies, and plan cards) follows the
 [mathematical writing policy](https://github.com/dzackgarza/ai/blob/main/opencode/skills/mathematics/writing/policy/policy.md).
 The shared policy governs mathematical judgment. The source linter is the
-authority on mechanically checkable requirements; this section documents
-the authoring interface and mathematical choices specific to this repository.
+authority on mechanically checkable requirements; its diagnostics supply the
+necessary instructions at the point of failure.
 
 ### The book
 
@@ -1168,13 +1168,12 @@ The book builds from the repository root:
 
 ```bash
 just docs-preview                # serve the site locally with live reload
-just docs-lint                   # source-only mathematical writing and integrity gate
+just docs-lint [CHAPTER]         # actionable source diagnostics (all chapters if omitted)
 just docs-check                  # source gate, then full publication build and verification
 ```
 
-The publication gate runs source lint before rendering. Diagnostics are in
-`.tmp/docs-lint/dependency-findings.json`. Mathematical review establishes proof validity and checks that each defined
-use refers to the correct notion, including uses not detected by lexical matching.
+The publication gate runs full source lint before rendering. Mathematical
+review establishes proof validity and the intended meaning of terminology.
 
 ### The Coble part
 
@@ -1210,12 +1209,8 @@ of Georgia, 2025), and its build.
 
 - `main.md` holds the front matter (title page, committee, abstract, index
   words) and the ordered `include` list of section files.
-- `sections/` has one directory per part, one per chapter, and numbered files
-  per section. `#` is a part, `##` a chapter, `###` a section.
-  Theorem-like environments are fenced divs (`:::{.theorem title="..."}`);
-  cross-references use typed Pandoc-crossref ids and `@...` references;
-  citations use Better BibTeX keys (`@key`, `[@key]`). The full conventions
-  are `~/.pandoc/AUTHORING_STYLE.md`.
+- `sections/` contains the manuscript's parts, chapters and sections.
+  The standalone Pandoc pipeline is documented in `~/.pandoc/AUTHORING_STYLE.md`.
 - `figures` is a symlink to `~/.pandoc/figures`, the single owner of every
   figure and its editable source.
 - `submitted-2025-08-12.pdf` is the dissertation as submitted to the UGA
@@ -1236,44 +1231,6 @@ Everything the build needs lives in `~/.pandoc`: the page template
 `figures/tikz/dissertation/`, and the bibliography `bib/references.bib`, which
 is the live Zotero export. A citation key that does not resolve there is fixed
 in Zotero, never in a local bib file.
-
-### Numbered blocks (`DEF-4`)
-
-```markdown
-::: {.theorem #thm:coble-cusps title="Cusps of the Coble moduli space"}
-...
-:::
-```
-
-The block classes are in `writing/.book/_quarto.yml` and the identifier
-prefixes in `scripts/docs_dependency_graph.py` (`BLOCK_PREFIX`).
-
-### References (`XREF-1`, `XREF-4`, `XREF-5`)
-
-`@thm:coble-cusps` displays "Theorem 2.9", `[-@thm:coble-cusps]`
-displays "2.9", and `[see @thm:a, (ii); @lem:b]` preserves the cluster.
-Sections use `{#sec-x}`, `@sec-x`, or `[text](#sec-x)`; figures use
-`{#fig-x}` and `@fig-x`. Tables are reached through their sections.
-The shared figure sources live in pandoc-config.
-
-#### Semantic term references
-
-```markdown
-::: {.definition #def:odd-lattice title="Odd lattices" defines="odd lattice; plural|odd lattices; initial|Odd lattice"}
-An integral lattice $L$ is an @term:def:odd-lattice if ...
-:::
-
-An @term:def:odd-lattice can be compared with other @term:def:odd-lattice/plural.
-```
-
-The first form is the default; semicolons separate forms, and `name|display`
-declares a selector used as `/name`. A plain ASCII phrase also supplies
-its lowercase, hyphen-separated selector. The renderer resolves the
-wording, styling and hyperlink from the same definition ID.
-`@def:key` refers to the numbered block itself.
-`[word]{.other-sense}` distinguishes a genuine homonym; establishing the
-correct mathematical owner is not a lexical matching problem.
-Mathematical symbols in formulas retain their mathematical notation.
 
 ### Citations (`CITE-*`)
 
@@ -1334,14 +1291,6 @@ Distinguish proved results from conjectures. Before committing source-based
 exposition, check each added statement for a verified source or a derivation of a requested claim;
 remove additions that satisfy neither condition. Record unresolved source
 questions under the house rule for open problems.
-
-### Diagrams (`DIA-8`)
-
-Diagrams use the pandoc-config TikZ template and macro corpus.
-`writing/.book/_quarto.yml` selects the filter. Its inputs are raw
-`tikzcd` or `tikzpicture` blocks separated by blank lines, or
-`\input{...}` of a shared figure. Template, package, library and macro
-changes belong in pandoc-config.
 
 ### House parameters
 

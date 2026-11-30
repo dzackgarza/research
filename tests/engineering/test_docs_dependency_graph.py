@@ -185,6 +185,7 @@ def test_source_policy_gate(tmp_path):
     assert done.returncode == 1, done.stderr
     assert "DEF-26" in done.stderr and "round apple" in done.stderr
     assert "SEC-6" in done.stderr and "thm:c" in done.stderr
+    assert "Candidate declared forms: @term:def:a (round apple)" in done.stderr
     assert not (tmp_path / "_site").exists()
 
 
@@ -362,4 +363,27 @@ bibliography:
     good = subprocess.run(["python3", str(gate), "--source"], cwd=tmp_path, env=env,
                           capture_output=True, text=True, timeout=120)
     assert good.returncode == 0, good.stdout + good.stderr
+    assert not sentinel.exists()
+
+    # Chapter lint uses the book-wide catalogue but does not emit unrelated
+    # findings. Full lint still rejects those findings.
+    (writing / "index.md").write_text("""# Introduction
+
+::: {.definition #def:earlier title="Earlier notion" defines="earlier notion"}
+A @term:def:earlier is specified here.
+:::
+
+**Undue emphasis.** This is an introduction.
+""".replace("**Undue emphasis.**", "There is **undue emphasis**."))
+    chapter.write_text(chapter.read_text().replace("specified type.",
+                                                  "type of @term:def:earlier."))
+    focused = subprocess.run(
+        ["python3", str(gate), "--source", "--chapter", str(chapter)],
+        cwd=tmp_path, env=env, capture_output=True, text=True, timeout=120)
+    assert focused.returncode == 0, focused.stdout + focused.stderr
+    assert "category-theory/terms.md" in focused.stdout
+    whole = subprocess.run(["python3", str(gate), "--source"], cwd=tmp_path, env=env,
+                           capture_output=True, text=True, timeout=120)
+    assert whole.returncode == 1, whole.stdout + whole.stderr
+    assert "undue-emphasis" in whole.stdout and "Fix:" in whole.stdout
     assert not sentinel.exists()

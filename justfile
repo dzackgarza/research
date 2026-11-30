@@ -141,8 +141,8 @@ docs-citation-audit:
     cd writing/.book && uv run --script ../../scripts/docs_citation_audit.py --project . --out ../../.tmp/citation-audit.md
 
 [doc("Enforce the book's writing policy and source integrity. Never render or deploy; writes policy-coded AST findings to .tmp/docs-lint/dependency-findings.json")]
-docs-lint:
-    python3 scripts/docs_check.py --source
+docs-lint CHAPTER="":
+    python3 scripts/docs_check.py --source {{ if CHAPTER == "" { "" } else { "--chapter " + quote(CHAPTER) } }}
 
 [doc("Rename a docs cross-reference/anchor slug everywhere, then prove every reference still resolves. Rewrites {#slug} anchors, @slug crossrefs, and ](…#slug) link fragments in one hyphen-boundary-safe pass (a longer slug is never partially hit) and runs the docs gate. e.g. `just docs-rename-ref def-old-name def-new-name`")]
 docs-rename-ref OLD NEW:

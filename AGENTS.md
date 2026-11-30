@@ -748,21 +748,20 @@ Full catalogue: `.agents/references/terminology-dictionary.md`; code-shape patte
 
 Use MathJax as the sole renderer for all mathematics. This includes inline and display math in prose, headings, captions, diagrams, labels, and interactive controls.
 
-For an interactive mathematical article, use the mathematical writing policy and the writing house conventions before drafting the proof, figure captions, or worked example. This applies under `examples/` just as it does under `writing/`. When adapting a published calculation, cite the specific result, state what it establishes, and identify any further argument needed for the conclusion. Give a figure caption a mathematical job: name the class or map the reader should inspect and say what they can read from it.
+For an interactive mathematical article, consult the relevant mathematical writing policy when drafting a proof, figure caption, or worked example. This applies under `examples/` just as it does under `writing/`. When adapting a published calculation, cite the specific result, state what it establishes, and identify any further argument needed for the conclusion. Give a figure caption a mathematical job: name the class or map the reader should inspect and say what they can read from it.
 
 Use `design-taste-frontend` and `design` before laying out a research figure with controls. Start with the reader’s mathematical action: following a differential calls for a visible source, target, and map, with page navigation close to the diagram and display settings secondary. Use `responsive-design` when the figure is embedded at different widths. Inspect the figure inside its article with a term selected and after a page change. Check the mathematics in the controls and inspector as well as on the axes: a bidegree beside a status label still goes through MathJax.
 
-Use the [mathematical writing policy](https://github.com/dzackgarza/ai/blob/main/opencode/skills/mathematics/writing/policy/policy.md) for mathematical judgment and the [house conventions](CONTRIBUTING.md#writing-house-conventions) for the authoring interface.
+Consult the [mathematical writing policy](https://github.com/dzackgarza/ai/blob/main/opencode/skills/mathematics/writing/policy/policy.md) and [house conventions](CONTRIBUTING.md#writing-house-conventions) only for mathematical judgments relevant to the work.
 
-**Executable writing policy.** Mechanically checkable requirements belong in
-the source linter and its tests, not in duplicated prose rules, agent prompts,
-or review checklists. Run `just docs-lint` before rendering or accepting writing.
-When feedback admits a deterministic check, implement it and remove redundant
-instructions; otherwise record the mathematical judgment in the shared policy.
-All authored mathematical manuscripts require equivalent source enforcement;
-a missing document-pipeline integration is an implementation defect.
+**Executable writing policy.** Run `just docs-lint [CHAPTER]` on the source;
+the publication gate checks the whole book. Mechanically checkable rules
+and their corrective instructions live in lint diagnostics, disclosed only
+when a violation occurs. Implement new deterministic checks instead of
+writing prose rules. Every authored document pipeline requires equivalent
+enforcement.
 
-**Delegating a docs rewrite.** Give the writer the artifact itself, the writing policy and house conventions above, the chapter slice with the purpose and prerequisites of each section, the source passages whose mathematics must survive, the anchors of the definitions it uses, and the files it must not edit.
+**Delegating a docs rewrite.** Give the writer the artifact itself, the relevant mathematical requirements, the chapter slice with the purpose and prerequisites of each section, the source passages whose mathematics must survive, the anchors of the definitions it uses, and the files it must not edit.
 After the edit, compare the destination with the source for lost definitions, hypotheses, codomains, diagrams, citations, examples, and anchors. Apply the fresh-context mathematical audit (`.agents/references/mathematical-auditor-priming.md`) to substantive mathematical choices, not to the linter's checks.
 Each source proposition ends preserved, corrected with a mathematical reason, or recorded as an open contradiction.
 When a diagram fails to render, render it alone and read the first TeX diagnostic.

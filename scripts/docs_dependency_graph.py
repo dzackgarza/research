@@ -27,8 +27,8 @@ logical development (LOGICAL below) and `mentions` when either is commentary.
 
 The chapters are parsed by pandoc (through panflute), in `book.chapters` order;
 each node's `position` is its index in that order, and an edge's `forward` says
-the cited block comes later. The site is not read in order, so a forward edge is
-information, not a defect.
+the cited block comes later. In the graph export a forward edge is information; the source linter rejects forward
+mathematical prerequisites.
 
 Findings, each one a defect in the book:
   - a reference to a theorem-family id that no block defines;
@@ -226,6 +226,43 @@ POLICY_CODE = {
 }
 
 
+# These corrections are disclosed only for a finding, not preloaded in AGENTS
+# or CONTRIBUTING. Keep each correction usable without reading a policy manual.
+REMEDIATION = {
+    Kind.DANGLING: "Find the actual prerequisite in the book and cite its registered @family:key; if it does not exist, establish the required result or cite the exact result in the literature. Do not invent an ID.",
+    Kind.CYCLE: "Break the displayed circular dependency by establishing the prerequisites independently. Reorder the resulting acyclic development; merely deleting a necessary reference does not prove anything.",
+    Kind.ORPHAN_PROOF: "Attach the argument in a ::: {.proof} fenced div immediately after the numbered statement it proves, at the same nesting level.",
+    Kind.DUPLICATE_ID: "Give genuinely distinct blocks distinct stable IDs and update their references; consolidate duplicate definitions or results at their single owner.",
+    Kind.MISSING_ID: 'Give the numbered block its typed ID, e.g. ::: {.lemma #lem:descriptive-key title="Mathematical subject"}; use the prefix for its actual class.',
+    Kind.MISSING_DEFINES: 'Declare the actual vocabulary on the defining block with defines="term; plural|terms"; use @term:<block-id> in the defining occurrence and @term:<block-id>/plural for the plural.',
+    Kind.UNCITED_TERM: "Use the semantic citation for the actual meaning, not a manually typed word plus a numbered reference. Declare a missing grammatical form as name|display in the owning block's defines= attribute and select it with /name. Use [word]{.other-sense} only for a genuine homonym, never for an unconverted mathematical use.",
+    Kind.INVALID_TERM_REFERENCE: 'Use a single bare @term:<definition-id> or @{term:<definition-id>/form}. Check the actual owning block and its defines="term; plural|terms"; labels are unstyled inline text/math and the renderer supplies styling and the link. Correct the specific registry error above.',
+    Kind.PARSE_WARNING: "Correct the reported Markdown syntax at the parser's location; for a fenced div, close it with a matching ::: on its own line.",
+    Kind.UNLOCATED_CITATION: "Read the cited source and identify the precise result used, e.g. [@Key, Theorem 2.3]. If it merely attributes the argument, move the attribution to the statement or connecting prose.",
+    Kind.BLOCK_SYNTAX: 'Use one registered lowercase logical class and its typed identifier, e.g. ::: {.lemma #lem:descriptive-key title="Mathematical subject"} ... ::: on separate lines. Preserve mathematical identity when fixing IDs and update all citations.',
+    Kind.MISSING_TITLE: 'Give the block title="Mathematical subject", or a leading subject heading; name the mathematics, not its format.',
+    Kind.EMPTY_BLOCK: "Supply the actual statement with its hypotheses or the proof with its argument. If a block asserts an unproved claim, establish it before accepting the manuscript.",
+    Kind.NESTED_UNIT: "Close the enclosing logical block before introducing a distinct claim, definition, or remark. Use independent numbered blocks and cite their IDs; attach each proof to its own statement.",
+    Kind.MANUAL_DEFINIENDUM: "If this is a defining occurrence, declare its exact unstyled wording in the appropriate owning block's defines= attribute and use the semantic term citation. If it is a distinct notion, give it its own defining block. Otherwise remove the emphasis or cite its actual definition.",
+    Kind.MISSING_TERM_INTRODUCTION: 'Use the actual semantic term reference in the defining sentence. The defining block declares defines="term; plural|terms"; select the first form with @term:<block-id> or a named form with /plural.',
+    Kind.UNADDRESSABLE_FORM: "Declare the display with a distinct selector, e.g. name|display, in the existing defines= attribute and cite @term:<block-id>/name; do not change the mathematical wording merely to make a selector.",
+    Kind.UNDUE_EMPHASIS: "Remove manual bold emphasis; for a defined term use its semantic citation. A run-in case label has the form **Case 1.** at the beginning of a paragraph or list item.",
+    Kind.MISSING_PROOF: "Supply the mathematical argument in a ::: {.proof} fenced div immediately following this statement, then close it with :::. Establish the stated claim under its hypotheses, not merely a proof-shaped placeholder.",
+    Kind.FORWARD_DEPENDENCY: "Establish the cited prerequisite before this consumer in book.chapters order (and before it within a chapter). If the reference is not a mathematical dependency, correct its placement or the argument; do not remove a necessary dependency.",
+    Kind.INLINE_UNIT: 'Put the actual claim or example in a numbered div, e.g. ::: {.remark #rmk:subject title="Mathematical subject"} ... :::, rather than a prose label. A proof uses ::: {.proof} immediately after its statement.',
+    Kind.AUDIT_METADATA: "Move contributor audit status, internal workflow notes, or provenance bookkeeping to the repository's non-manuscript metadata; express mathematical dependencies with stable citations.",
+    Kind.POSITIONAL_REFERENCE: "Replace the positional description with the actual object's or result's name and its stable @family:key or @sec-key reference; use @term:<definition-id> for defined terminology.",
+    Kind.MANUAL_DELIMITER: r"Use the corresponding semantic delimiter macro from pandoc-config, e.g. \qty{x} for parentheses or \abs{x} for magnitude, instead of manual \left/\right or \bigl/\bigr sizing. Preserve the intended mathematical delimiters.",
+    Kind.DIAGRAM_SYNTAX: r"Use a raw \begin{tikzcd} ... \end{tikzcd} or \begin{tikzpicture} ... \end{tikzpicture} block, separated by blank lines, or \input{shared.tikzcd}. No code fence, math delimiters, or per-diagram preamble; extend the shared pandoc-config TikZ template for missing packages, libraries or macros.",
+    Kind.HEADING_STRUCTURE: "Give a chapter one H1 naming its mathematical subject, and use H2 or deeper headings for subdivisions. Replace a format-only heading with its actual mathematical subject.",
+    Kind.RETIRED_TERM: "Replace the retired locution with the standard mathematical category, functor, predicate, or construction actually meant; identify its source and cite its definition rather than coining a synonym.",
+    Kind.NOMINALIZED_PREDICATE: "State the mathematical predicate directly: is even, injective, or exact; or the diagram commutes. Keep the precise hypothesis and reference its actual definition.",
+    Kind.LOCAL_MACRO: "Use the existing shared semantic macro; if it is missing, add it at its owner in pandoc-config/styles/macros and regenerate the MathJax corpus with just docs-assets.",
+    Kind.PLACEHOLDER: "Complete the mathematical argument. A genuinely unresolved research question belongs outside the manuscript in the research issue tree (needs-research), not as a TODO/TBD/FIXME in reader-facing mathematics.",
+}
+assert REMEDIATION.keys() == POLICY_CODE.keys() == set(Kind)
+
+
 @dataclass(frozen=True)
 class Finding:
     """One defect: its kind, the chapter it is in, the block ids it concerns, a detail.
@@ -247,6 +284,37 @@ class Finding:
     def __str__(self) -> str:
         detail = f' "{self.detail}"' if self.detail else ""
         return f"{self.chapter}: {self.kind}{detail} {' '.join(self.blocks)}".rstrip()
+
+    def remediation(self, graph: nx.DiGraph) -> str:
+        instruction = REMEDIATION[self.kind]
+        if self.kind == Kind.UNCITED_TERM:
+            choices = []
+            for owner in self.blocks[1:]:
+                labels = graph.nodes[owner].get("term_forms", {})
+                matching = [(key, display) for key, display in labels.items()
+                            if display.lower() in {self.detail, self.detail + "s", self.detail + "es"}]
+                if matching:
+                    # Deduplicate aliases with identical display, prefer the canonical key.
+                    unique = {}
+                    for key, display in sorted(matching, key=lambda pair: (len(pair[0]), pair[0])):
+                        unique.setdefault(display, key)
+                    choices.extend(f"@{key} ({display})" for display, key in unique.items())
+                else:
+                    choices.append(f"@term:{owner}/<declared-form>")
+            if choices:
+                instruction = "Candidate declared forms: " + "; ".join(choices) + ". " + instruction
+        elif self.kind in {Kind.MANUAL_DEFINIENDUM, Kind.MISSING_DEFINES,
+                           Kind.MISSING_TERM_INTRODUCTION, Kind.UNADDRESSABLE_FORM} and self.blocks:
+            owner = self.blocks[0]
+            if owner in graph and graph.nodes[owner]["kind"] in DEFINING:
+                key = "@term:" + owner
+                instruction = instruction.replace("@term:<block-id>", key)
+                if self.kind == Kind.MANUAL_DEFINIENDUM:
+                    instruction += f" For the notion owned by {owner}, use {key} for the default form or {key}/name for a named form."
+        elif self.kind == Kind.FORWARD_DEPENDENCY and len(self.blocks) == 2:
+            source, target = self.blocks
+            instruction = f"Establish {target} ({graph.nodes[target]['chapter']}) before {source}. " + instruction
+        return instruction
 
 
 def theorem_prefixes(project: Path) -> set[str]:
@@ -641,6 +709,10 @@ def build(project: Path, *, lint: bool = False) -> tuple[nx.DiGraph, list[Findin
             findings.append(Finding(Kind.CYCLE, graph.nodes[cycle[0]]["chapter"], tuple(cycle)))
     findings.extend(uncited_terms(graph, prose, definers))
     if lint:
+        for key, entry in registry.export().items():
+            owner = entry["owner"]
+            if owner in graph:
+                graph.nodes[owner].setdefault("term_forms", {})[key] = entry["display"]
         for ident, data in graph.nodes(data=True):
             if data["kind"] in PROVABLE and not data["proved"]:
                 findings.append(Finding(Kind.MISSING_PROOF, data["chapter"], (ident,),
@@ -711,6 +783,7 @@ def main() -> None:
     parser.add_argument("--out", type=Path, help="directory for the graph files or lint findings")
     parser.add_argument("--lint-only", action="store_true",
                         help="enforce source writing policy; no graph export or render required")
+    parser.add_argument("--chapter", help="only report findings affecting this configured chapter (lint only)")
     parser.add_argument("--registry", type=Path,
                         help="custom-numbered-blocks registry (._htmlbook_xref.json) "
                              "to take printed block numbers from")
@@ -720,24 +793,46 @@ def main() -> None:
         parser.error("--out is required unless --lint-only is selected")
     if args.lint_only and args.registry is not None:
         parser.error("--lint-only does not read a render registry")
+    if args.chapter and not args.lint_only:
+        parser.error("--chapter requires --lint-only")
+    selected = None
+    if args.chapter:
+        config = yaml.safe_load((args.project / "_quarto.yml").read_text())
+        matches = [c for c in chapter_list(config["book"])
+                   if c == args.chapter or (args.project / c).resolve() == Path(args.chapter).resolve()]
+        if len(matches) != 1:
+            parser.error(f"{args.chapter!r} is not one configured book chapter")
+        selected = matches[0]
     graph, findings = build(args.project, lint=args.lint_only)
+    if selected:
+        findings = [f for f in findings if f.chapter == selected
+                    or (f.kind in {Kind.CYCLE, Kind.DUPLICATE_ID} and
+                        any(b in graph and graph.nodes[b]["chapter"] == selected for b in f.blocks))]
     if args.registry is not None:
         add_numbers(graph, args.registry)
     if args.lint_only:
         if args.out is not None:
             args.out.mkdir(parents=True, exist_ok=True)
             (args.out / "dependency-findings.json").write_text(json.dumps(
-                [dict(dataclasses.asdict(f), policy=POLICY_CODE[f.kind]) for f in findings],
+                [dict(dataclasses.asdict(f), policy=POLICY_CODE[f.kind], remediation=f.remediation(graph)) for f in findings],
                 indent=1))
     else:
         write(graph, findings, args.out)
     for finding in findings:
         code = f"[{POLICY_CODE[finding.kind]}] " if args.lint_only else ""
-        print(f"docs-deps: {code}{finding}", file=sys.stderr)
+        if args.lint_only:
+            location = (f" ({finding.part}, paragraph {finding.paragraph})"
+                        if isinstance(finding, TermUse) else "")
+            print(f"docs-deps: {code}{finding}{location} — Fix: {finding.remediation(graph)}",
+                  file=sys.stderr)
+        else:
+            print(f"docs-deps: {finding}", file=sys.stderr)
     works = sum(1 for _, kind in graph.nodes(data="kind") if kind == REFERENCE)
+    scope = f" in {selected}" if selected else ""
+    output = f" -> {args.out}" if args.out else ""
     print(f"docs-deps: {graph.number_of_nodes() - works} blocks, {works} cited results, "
           f"{graph.number_of_edges()} edges, "
-          f"{len(findings)} findings -> {args.out}", file=sys.stderr)
+          f"{len(findings)} findings{scope}{output}", file=sys.stderr)
     if (args.check or args.lint_only) and findings:
         sys.exit(1)
 
