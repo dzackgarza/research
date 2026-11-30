@@ -140,10 +140,9 @@ book-catalogue *ARGS:
 docs-citation-audit:
     cd writing/.book && uv run --script ../../scripts/docs_citation_audit.py --project . --out ../../.tmp/citation-audit.md
 
-[doc("Local check in seconds: the gate's source checks over the whole book (citation keys, cross-references, path links, heading numbers, inline citation URLs, theorem references), then one page rendered for tikz and markdown syntax errors. e.g. `just docs-lint coble/index.md`")]
-docs-lint FILE: docs-assets
+[doc("Enforce the book's writing policy and source integrity. Never render or deploy; writes policy-coded AST findings to .tmp/docs-lint/dependency-findings.json")]
+docs-lint:
     python3 scripts/docs_check.py --source
-    cd writing/.book && uvx --from quarto-cli quarto render "{{FILE}}" --to html
 
 [doc("Rename a docs cross-reference/anchor slug everywhere, then prove every reference still resolves. Rewrites {#slug} anchors, @slug crossrefs, and ](…#slug) link fragments in one hyphen-boundary-safe pass (a longer slug is never partially hit) and runs the docs gate. e.g. `just docs-rename-ref def-old-name def-new-name`")]
 docs-rename-ref OLD NEW:

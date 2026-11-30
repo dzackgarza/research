@@ -1170,9 +1170,22 @@ The book builds from the repository root:
 
 ```bash
 just docs-preview                # serve the site locally with live reload
-just docs-lint coble/<page>.md   # source checks over the book, then render one page
+just docs-lint                   # source-only mathematical writing and integrity gate
 just docs-check                  # the full build CI runs: render, then fail on any citation, cross-ref, or link defect
 ```
+
+The source gate precedes the render in both local and publication builds.
+It enforces the rules in the source, not in the resulting typography: block
+identity, metadata, title and type (DEF-4, SEC-6), semantic term ownership and
+manual emphasis (XREF-5, DEF-26, PR-10), the presence and declared prerequisites
+of proofs (SEC-6), citation locators (CITE-4), inline logical labels (SEC-2),
+nested logical blocks (DEF-15), audit metadata (SEC-17), positional references
+(XREF-1), house delimiter and macro syntax (NOT-9, NOT-6), diagram syntax
+(DIA-8), and explicitly banned prose forms (TERM-1, PR-50, PR-72). The
+policy-coded findings and candidate definition owners are in
+`.tmp/docs-lint/dependency-findings.json`. Inspect lexical matches in context
+and resolve their mathematical senses; a structural lint pass is not evidence
+that a proof is valid. No render is required for a source check.
 
 ### The Coble part
 

@@ -186,3 +186,172 @@ def test_source_policy_gate(tmp_path):
     assert "DEF-26" in done.stderr and "round apple" in done.stderr
     assert "SEC-6" in done.stderr and "thm:c" in done.stderr
     assert not (tmp_path / "_site").exists()
+
+
+def test_source_policy_gate_accepts_well_formed_source(tmp_path):
+    lua = tmp_path / "_extensions/local/amsthm-refs"
+    lua.mkdir(parents=True)
+    (lua / "amsthm-refs.lua").write_text(LUA)
+    (tmp_path / "_quarto.yml").write_text(CONFIG)
+    (tmp_path / "one.md").write_text(r"""# Terms
+
+::: {.definition #def:a title="Round apple" defines="round apple"}
+An @term:def:a is a fruit.
+:::
+
+::: {.lemma #lem:b title="Fruit"}
+Every @term:def:a is a fruit.
+:::
+
+::: {.proof}
+By @def:a.
+:::
+
+**Case 1.** The tuple is $\qty{x,y}$.
+
+> A quotation with **emphasis**, a reference to the previous theorem,
+> and $\left(x\right)$.
+
+~~~markdown
+**Remark.** A literal example.
+~~~
+""")
+    (tmp_path / "two.md").write_text("# Part\n")
+    (tmp_path / "three.md").write_text("# Further results\n")
+    done = subprocess.run(
+        ["uv", "run", "--script", str(SCRIPT), "--project", str(tmp_path), "--lint-only"],
+        capture_output=True, text=True, timeout=120, check=False)
+    assert done.returncode == 0, done.stderr
+
+
+def test_source_policy_gate_raises_independent_defects(tmp_path):
+    lua = tmp_path / "_extensions/local/amsthm-refs"
+    lua.mkdir(parents=True)
+    (lua / "amsthm-refs.lua").write_text(LUA)
+    (tmp_path / "_quarto.yml").write_text(CONFIG)
+    (tmp_path / "one.md").write_text(r"""# Terms
+
+::: {.definition #def:a title="Round apple" defines="round apple; $x$"}
+An @term:def:a is a *fruit*.
+:::
+
+::: {.definition #def:b title="Pear" defines="pear"}
+A fruit of a particular species.
+:::
+
+::: {.lemma #thm:wrong}
+An @term:def:a is a fruit.
+:::
+
+::: {.theorem #thm:later title="Fruit"}
+An @term:def:a is a fruit.
+:::
+
+::: {.proof}
+By @thm:after.
+:::
+
+::: {.theorem #thm:after title="Trees"}
+An @term:def:a grows on a tree.
+:::
+
+::: {.proof}
+By inspection of the tree.
+:::
+
+::: {.meta}
+Audit completed.
+:::
+
+**Remark.** The previous theorem uses $\left(x\right)$.
+
+This is **important**.
+
+The map satisfies the injectivity condition.
+
+The semantic interpretation is unspecified.
+
+TODO: finish the argument.
+
+$\newcommand{\foo}{x}$
+
+~~~tikzcd
+x \arrow[r] & y
+~~~
+""")
+    (tmp_path / "two.md").write_text("# Part\n")
+    (tmp_path / "three.md").write_text("# Further results\n")
+    out = tmp_path / "lint"
+    done = subprocess.run(
+        ["uv", "run", "--script", str(SCRIPT), "--project", str(tmp_path), "--lint-only",
+         "--out", str(out)], capture_output=True, text=True, timeout=120, check=False)
+    assert done.returncode == 1, done.stderr
+    findings = json.loads((out / "dependency-findings.json").read_text())
+    expected = {
+        "block-syntax": "DEF-4", "missing-title": "SEC-6",
+        "manual-definiendum": "DEF-26", "missing-term-introduction": "DEF-26",
+        "unaddressable-form": "XREF-5", "undue-emphasis": "PR-10",
+        "missing-proof": "SEC-6", "forward-dependency": "SEC-6",
+        "inline-unit": "SEC-2", "audit-metadata": "SEC-17",
+        "positional-reference": "XREF-1", "manual-delimiter": "NOT-9",
+        "diagram-syntax": "DIA-8", "retired-term": "TERM-1",
+        "nominalized-predicate": "PR-50", "local-macro": "NOT-6", "placeholder": "PR-72",
+    }
+    actual = {f["kind"]: f["policy"] for f in findings}
+    assert expected.items() <= actual.items(), findings
+    assert any(f["kind"] == "forward-dependency" and
+               f["blocks"] == ["thm:later", "thm:after"] for f in findings)
+    assert any(f["kind"] == "manual-definiendum" and
+               "fruit" in f["detail"] for f in findings)
+    assert not (tmp_path / "_site").exists()
+
+
+def test_publication_gate_rejects_source_defects_before_render(tmp_path):
+    import os
+
+    writing = tmp_path / "writing"
+    project = writing / ".book"
+    project.mkdir(parents=True)
+    for part in ("category-theory", "coble", "data", "lattice-theory", ".assets"):
+        (writing / part).mkdir()
+        (project / part).symlink_to(writing / part, target_is_directory=True)
+    (writing / "index.md").write_text("# Terms\n")
+    (project / "index.md").symlink_to(writing / "index.md")
+    chapter = writing / "category-theory/terms.md"
+    chapter.write_text("""# Mathematics
+
+::: {.definition #def:fruit title="Fruit" defines="round fruit"}
+A *round fruit* is an object of the specified type.
+:::
+""")
+    (project / "_quarto.yml").write_text("""book:
+  chapters: [index.md, category-theory/terms.md]
+custom-numbered-blocks:
+  classes:
+    definition: {}
+bibliography:
+  - .assets/references.bib
+""".replace("chapters: [index.md, category-theory/terms.md]",
+            "chapters:\n    - index.md\n    - category-theory/terms.md"))
+    extension = project / "_extensions/local/amsthm-refs"
+    extension.mkdir(parents=True)
+    (extension / "amsthm-refs.lua").write_text(LUA)
+    for name in ("references.bib", "refs-web.bib", "mathjax-macros.html"):
+        (writing / ".assets" / name).write_text("")
+    sentinel = tmp_path / "render-was-called"
+    probe = tmp_path / "quarto-probe.py"
+    probe.write_text(f"from pathlib import Path\nPath({str(sentinel)!r}).touch()\n")
+    env = dict(os.environ, QUARTO=f"python3 {probe}")
+    gate = SCRIPT.with_name("docs_check.py")
+
+    bad = subprocess.run(["python3", str(gate)], cwd=tmp_path, env=env,
+                         capture_output=True, text=True, timeout=120)
+    assert bad.returncode == 1, bad.stdout + bad.stderr
+    assert "FAILED (source)" in bad.stdout and "manual-definiendum" in bad.stdout
+    assert not sentinel.exists()
+
+    chapter.write_text(chapter.read_text().replace("*round fruit*", "@term:def:fruit"))
+    good = subprocess.run(["python3", str(gate), "--source"], cwd=tmp_path, env=env,
+                          capture_output=True, text=True, timeout=120)
+    assert good.returncode == 0, good.stdout + good.stderr
+    assert not sentinel.exists()

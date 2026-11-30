@@ -75,7 +75,7 @@ import networkx as nx
 import panflute as pf
 import yaml
 
-from docs_terms import DEFINING, TERM_PREFIX, Registry, chapter_list, defined_terms, parse
+from docs_terms import DEFINING, TERM_PREFIX, Registry, chapter_list, defined_terms, forms, parse
 
 AMSTHM_REFS = "_extensions/local/amsthm-refs/amsthm-refs.lua"
 
@@ -88,6 +88,14 @@ COMMENTARY = frozenset({
     "example", "remark", "note", "warning", "exercise", "problem", "question",
 })
 
+PROVABLE = frozenset({"theorem", "lemma", "corollary", "proposition", "observation", "claim"})
+BLOCK_PREFIX = {
+    "theorem": "thm", "lemma": "lem", "proposition": "prop", "corollary": "cor",
+    "definition": "def", "remark": "rmk", "example": "ex", "conjecture": "conj",
+    "claim": "clm", "observation": "obs", "question": "qst", "problem": "prob",
+    "assumption": "ass", "warning": "warn", "exercise": "exr",
+    "construction": "cons", "notation": "not", "convention": "conv",
+}
 REFERENCE = "reference"
 RESULT_KEY_PREFIXES = ("stacks-", "nlab:")
 RESULT_LABELS = {
@@ -177,6 +185,45 @@ class Kind(StrEnum):
     INVALID_TERM_REFERENCE = "invalid-term-reference"
     PARSE_WARNING = "parse-warning"
     UNLOCATED_CITATION = "unlocated-citation"
+    BLOCK_SYNTAX = "block-syntax"
+    MISSING_TITLE = "missing-title"
+    EMPTY_BLOCK = "empty-block"
+    NESTED_UNIT = "nested-unit"
+    MANUAL_DEFINIENDUM = "manual-definiendum"
+    MISSING_TERM_INTRODUCTION = "missing-term-introduction"
+    UNADDRESSABLE_FORM = "unaddressable-form"
+    UNDUE_EMPHASIS = "undue-emphasis"
+    MISSING_PROOF = "missing-proof"
+    FORWARD_DEPENDENCY = "forward-dependency"
+    INLINE_UNIT = "inline-unit"
+    AUDIT_METADATA = "audit-metadata"
+    POSITIONAL_REFERENCE = "positional-reference"
+    MANUAL_DELIMITER = "manual-delimiter"
+    DIAGRAM_SYNTAX = "diagram-syntax"
+    HEADING_STRUCTURE = "heading-structure"
+    RETIRED_TERM = "retired-term"
+    NOMINALIZED_PREDICATE = "nominalized-predicate"
+    LOCAL_MACRO = "local-macro"
+    PLACEHOLDER = "placeholder"
+
+
+POLICY_CODE = {
+    Kind.DANGLING: "XREF-1", Kind.CYCLE: "SEC-6", Kind.ORPHAN_PROOF: "SEC-6",
+    Kind.DUPLICATE_ID: "DEF-4", Kind.MISSING_ID: "DEF-4",
+    Kind.MISSING_DEFINES: "DEF-26", Kind.UNCITED_TERM: "XREF-5",
+    Kind.INVALID_TERM_REFERENCE: "XREF-5", Kind.PARSE_WARNING: "DEF-4",
+    Kind.UNLOCATED_CITATION: "CITE-4", Kind.BLOCK_SYNTAX: "DEF-4",
+    Kind.MISSING_TITLE: "SEC-6", Kind.EMPTY_BLOCK: "SEC-6",
+    Kind.NESTED_UNIT: "DEF-15", Kind.MANUAL_DEFINIENDUM: "DEF-26",
+    Kind.MISSING_TERM_INTRODUCTION: "DEF-26", Kind.UNADDRESSABLE_FORM: "XREF-5",
+    Kind.UNDUE_EMPHASIS: "PR-10", Kind.MISSING_PROOF: "SEC-6",
+    Kind.FORWARD_DEPENDENCY: "SEC-6", Kind.INLINE_UNIT: "SEC-2",
+    Kind.AUDIT_METADATA: "SEC-17", Kind.POSITIONAL_REFERENCE: "XREF-1",
+    Kind.MANUAL_DELIMITER: "NOT-9", Kind.DIAGRAM_SYNTAX: "DIA-8",
+    Kind.HEADING_STRUCTURE: "SEC-6", Kind.RETIRED_TERM: "TERM-1",
+    Kind.NOMINALIZED_PREDICATE: "PR-50", Kind.LOCAL_MACRO: "NOT-6",
+    Kind.PLACEHOLDER: "PR-72",
+}
 
 
 @dataclass(frozen=True)
@@ -307,7 +354,160 @@ def block_lists(e: pf.Element) -> list[list[pf.Element]]:
     return out
 
 
-def build(project: Path) -> tuple[nx.DiGraph, list[Finding]]:
+
+_POSITIONAL_REFERENCE = re.compile(
+    r"\b(?:the\s+(?:above|below|preceding|previous|following|next)\s+"
+    r"(?:definition|theorem|lemma|proposition|corollary|remark|section|chapter|example)"
+    r"|as\s+(?:discussed|shown|proved|defined|noted|stated)\s+(?:above|below))\b", re.I)
+_INLINE_UNIT = re.compile(
+    r"^(?:Definition|Theorem|Lemma|Proposition|Corollary|Remark|Example|Proof|Conjecture|"
+    r"Observation|Claim)\s*(?:\d+(?:\.\d+)*\s*)?[.:]", re.I)
+_DELIMITER = re.compile(r"\\(?:left|right|(?:big|Big|bigg|Bigg)[lmr]?)\b")
+_DIAGRAM = re.compile(r"\\begin\{(?:tikzcd|tikzpicture)\}")
+_LOCAL_MACRO = re.compile(
+    r"\\(?:newcommand|renewcommand|providecommand|DeclareMathOperator|def|gdef|edef|xdef|"
+    r"newenvironment|renewenvironment)\b")
+_DIAGRAM_PREAMBLE = re.compile(r"\\(?:usepackage|RequirePackage|usetikzlibrary|tikzset)\b")
+_RETIRED_TERMS = re.compile(r"\b(?:multi-sorted signature|semantic interpretation|executable interpretation)\b", re.I)
+_NOMINALIZED = re.compile(
+    r"\bsatisf(?:y|ies|ying)\s+(?:the\s+)?(?:evenness|injectivity|exactness|commutativity)"
+    r"\s+condition\b", re.I)
+_PLACEHOLDER = re.compile(r"(?:^|\s)(?:TODO|TBD|FIXME)(?:\s*[:.]|\s*$)", re.I)
+_AUDIT_CLASSES = frozenset({"meta", "corpus-references", "depends-on", "audited"})
+
+
+def lint_chapter(doc: pf.Doc, chapter: str, block_classes: set[str],
+                 prefixes: set[str]) -> list[Finding]:
+    """Check explicit source syntax independently of rendering or proof validity."""
+    findings: list[Finding] = []
+    headings = []
+
+    def visit(e: pf.Element, _: pf.Doc) -> None:
+        ancestors = []
+        parent = e.parent
+        while parent is not None:
+            ancestors.append(parent)
+            parent = parent.parent
+        if any(isinstance(a, pf.BlockQuote) for a in ancestors):
+            return
+        units = [a for a in ancestors if isinstance(a, pf.Div)
+                 and set(a.classes) & (block_classes | {"proof"})]
+        nearest = next((a.identifier for a in units if a.identifier), "")
+        context = (nearest,) if nearest else ()
+
+        def report(kind: Kind, detail: str, ident: str = "") -> None:
+            findings.append(Finding(kind, chapter, (ident,) if ident else context, detail))
+
+        if isinstance(e, pf.Header):
+            if e.level == 1 and not units:
+                headings.append(pf.stringify(e))
+            if e.level >= 2 and not units:
+                title = pf.stringify(e).strip()
+                if re.fullmatch(r"summary|notes|overview|details", title, re.I):
+                    report(Kind.HEADING_STRUCTURE, f"heading names its format, not its subject: {title}")
+            return
+
+        if isinstance(e, pf.Div):
+            classes = set(e.classes)
+            kinds = classes & block_classes
+            wrong_case = {c for c in classes if c.lower() in block_classes and c not in block_classes}
+            if wrong_case:
+                report(Kind.BLOCK_SYNTAX, "numbered block classes must be lowercase: "
+                       + ", ".join(sorted(wrong_case)), e.identifier)
+            metadata = classes & _AUDIT_CLASSES
+            if metadata:
+                report(Kind.AUDIT_METADATA, "reader-facing audit block: " + ", ".join(sorted(metadata)),
+                       e.identifier)
+            if kinds:
+                if len(kinds) != 1 or "proof" in classes:
+                    report(Kind.BLOCK_SYNTAX, "block has multiple logical types: " + ", ".join(sorted(kinds)),
+                           e.identifier)
+                else:
+                    kind = next(iter(kinds))
+                    prefix = BLOCK_PREFIX.get(kind)
+                    if (not prefix or prefix not in prefixes
+                            or not re.fullmatch(re.escape(prefix) + r":[\w.-]+", e.identifier)):
+                        report(Kind.BLOCK_SYNTAX,
+                               f"{e.identifier or '(no ID)'} does not have the registered {kind} ID prefix "
+                               f"{prefix or '(none)'}:", e.identifier)
+                    if not e.attributes.get("title", "").strip() and not (
+                            e.content and isinstance(e.content[0], pf.Header)):
+                        report(Kind.MISSING_TITLE, f"{kind} has no title", e.identifier)
+                    if units:
+                        report(Kind.NESTED_UNIT, f"{kind} nested in {nearest or 'proof'}; separate logical units",
+                               e.identifier)
+                    if kind in DEFINING:
+                        content = contents(e, block_classes)
+                        own = TERM_PREFIX + e.identifier
+                        if not any(key == own or key.startswith(own + "/") for key, _ in content.cited):
+                            report(Kind.MISSING_TERM_INTRODUCTION,
+                                   f"defining block has no own @{own} occurrence", e.identifier)
+                        for form in forms(e.attributes.get("defines", ""))[1:]:
+                            if form.selector is None:
+                                report(Kind.UNADDRESSABLE_FORM,
+                                       f"declared form {form.display!r} needs a named selector", e.identifier)
+                body = [b for b in e.content if not isinstance(b, pf.Header)]
+                if not body:
+                    report(Kind.EMPTY_BLOCK, "numbered block contains no statement", e.identifier)
+            elif "proof" in classes and not e.content:
+                report(Kind.EMPTY_BLOCK, "proof contains no argument")
+            elif e.identifier.partition(":")[0] in prefixes and ":" in e.identifier:
+                report(Kind.BLOCK_SYNTAX, f"registered block ID {e.identifier} has no declared logical class",
+                       e.identifier)
+            return
+
+        if isinstance(e, pf.CodeBlock):
+            if set(e.classes) & {"tikz", "tikzcd", "tikzpicture", "{.tikz}"}:
+                report(Kind.DIAGRAM_SYNTAX, "diagram in code fence; use a raw tikzcd/tikzpicture block")
+            return
+        if isinstance(e, (pf.Math, pf.RawInline, pf.RawBlock)):
+            raw = e.text
+            if isinstance(e, pf.Math):
+                for m in _DELIMITER.finditer(raw):
+                    report(Kind.MANUAL_DELIMITER, f"manual delimiter sizing {m.group()}; use house macro")
+                if _DIAGRAM.search(raw):
+                    report(Kind.DIAGRAM_SYNTAX, "diagram inside math delimiters")
+            if _LOCAL_MACRO.search(raw):
+                report(Kind.LOCAL_MACRO, "local macro declaration; use the shared macro corpus")
+            if _DIAGRAM.search(raw) and _DIAGRAM_PREAMBLE.search(raw):
+                report(Kind.DIAGRAM_SYNTAX, "diagram contains local preamble; use the shared template")
+            return
+
+        if isinstance(e, (pf.Emph, pf.Strong)):
+            label = pf.stringify(e).strip()
+            run_in = (isinstance(e, pf.Strong) and isinstance(e.parent, (pf.Para, pf.Plain))
+                      and len(e.parent.content) > 0 and e.parent.content[0] is e
+                      and label.endswith(".") and not _INLINE_UNIT.match(label))
+            if not run_in:
+                if units and set(units[0].classes) & DEFINING:
+                    report(Kind.MANUAL_DEFINIENDUM,
+                           f"manual emphasis {label!r} in a defining block; use its semantic ID")
+                elif isinstance(e, pf.Strong) and not _INLINE_UNIT.match(label):
+                    report(Kind.UNDUE_EMPHASIS,
+                           f"manual bold {label!r}; bold is reserved for run-in case labels")
+            return
+
+        if isinstance(e, (pf.Para, pf.Plain)):
+            # Do not match TeX, literal examples or citation keys as prose.
+            text = " ".join(contents(e, block_classes).paragraphs[0][0].split())
+            actual = pf.stringify(e).strip()
+            if _INLINE_UNIT.match(actual):
+                report(Kind.INLINE_UNIT, f"unfenced logical label: {actual[:100]}")
+            for regex, kind in (
+                    (_POSITIONAL_REFERENCE, Kind.POSITIONAL_REFERENCE),
+                    (_RETIRED_TERMS, Kind.RETIRED_TERM),
+                    (_NOMINALIZED, Kind.NOMINALIZED_PREDICATE),
+                    (_PLACEHOLDER, Kind.PLACEHOLDER)):
+                for match in regex.finditer(text):
+                    report(kind, match.group().strip())
+    doc.walk(visit)
+    if len(headings) != 1:
+        findings.append(Finding(Kind.HEADING_STRUCTURE, chapter, (),
+                                f"expected one chapter H1, found {len(headings)}"))
+    return findings
+
+
+def build(project: Path, *, lint: bool = False) -> tuple[nx.DiGraph, list[Finding]]:
     config = yaml.safe_load((project / "_quarto.yml").read_text())
     block_classes = set(config["custom-numbered-blocks"]["classes"])
     unclassified = block_classes - LOGICAL - COMMENTARY
@@ -326,6 +526,8 @@ def build(project: Path) -> tuple[nx.DiGraph, list[Finding]]:
     for chapter in chapter_list(config["book"]):
         doc, warnings = parse(project / chapter)
         registry.collect(doc, chapter)
+        if lint:
+            findings.extend(lint_chapter(doc, chapter, block_classes, prefixes))
         for warning in warnings:
             findings.append(Finding(Kind.PARSE_WARNING, chapter, (), warning))
 
@@ -396,7 +598,7 @@ def build(project: Path) -> tuple[nx.DiGraph, list[Finding]]:
             graph.add_edge(source, target, statement=False, proof=False)
         graph.edges[source, target][part] = True
 
-    for error in registry.validate():
+    for error in registry.validate(all_forms=lint):
         findings.append(Finding(Kind.INVALID_TERM_REFERENCE, error.chapter, (),
                                 f"@{error.key}: {error.reason}"))
 
@@ -438,6 +640,17 @@ def build(project: Path) -> tuple[nx.DiGraph, list[Finding]]:
             cycle = [u for u, _ in nx.find_cycle(uses.subgraph(component))]
             findings.append(Finding(Kind.CYCLE, graph.nodes[cycle[0]]["chapter"], tuple(cycle)))
     findings.extend(uncited_terms(graph, prose, definers))
+    if lint:
+        for ident, data in graph.nodes(data=True):
+            if data["kind"] in PROVABLE and not data["proved"]:
+                findings.append(Finding(Kind.MISSING_PROOF, data["chapter"], (ident,),
+                                        "statement has no following proof"))
+        for source, target, data in graph.edges(data=True):
+            if (data["relation"] == "uses" and data["forward"]
+                    and (data["proof"] or graph.nodes[target]["kind"] in DEFINING)):
+                part = "proof" if data["proof"] else "statement"
+                findings.append(Finding(Kind.FORWARD_DEPENDENCY, graph.nodes[source]["chapter"],
+                                        (source, target), f"{part} cites a later prerequisite"))
     return graph, findings
 
 
@@ -495,23 +708,37 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--project", type=Path, default=Path("."),
                         help="Quarto project root (the directory holding _quarto.yml)")
-    parser.add_argument("--out", type=Path, required=True, help="directory for the graph files")
+    parser.add_argument("--out", type=Path, help="directory for the graph files or lint findings")
+    parser.add_argument("--lint-only", action="store_true",
+                        help="enforce source writing policy; no graph export or render required")
     parser.add_argument("--registry", type=Path,
                         help="custom-numbered-blocks registry (._htmlbook_xref.json) "
                              "to take printed block numbers from")
     parser.add_argument("--check", action="store_true", help="exit 1 when there are findings")
     args = parser.parse_args()
-    graph, findings = build(args.project)
+    if not args.lint_only and args.out is None:
+        parser.error("--out is required unless --lint-only is selected")
+    if args.lint_only and args.registry is not None:
+        parser.error("--lint-only does not read a render registry")
+    graph, findings = build(args.project, lint=args.lint_only)
     if args.registry is not None:
         add_numbers(graph, args.registry)
-    write(graph, findings, args.out)
+    if args.lint_only:
+        if args.out is not None:
+            args.out.mkdir(parents=True, exist_ok=True)
+            (args.out / "dependency-findings.json").write_text(json.dumps(
+                [dict(dataclasses.asdict(f), policy=POLICY_CODE[f.kind]) for f in findings],
+                indent=1))
+    else:
+        write(graph, findings, args.out)
     for finding in findings:
-        print(f"docs-deps: {finding}", file=sys.stderr)
+        code = f"[{POLICY_CODE[finding.kind]}] " if args.lint_only else ""
+        print(f"docs-deps: {code}{finding}", file=sys.stderr)
     works = sum(1 for _, kind in graph.nodes(data="kind") if kind == REFERENCE)
     print(f"docs-deps: {graph.number_of_nodes() - works} blocks, {works} cited results, "
           f"{graph.number_of_edges()} edges, "
           f"{len(findings)} findings -> {args.out}", file=sys.stderr)
-    if args.check and findings:
+    if (args.check or args.lint_only) and findings:
         sys.exit(1)
 
 

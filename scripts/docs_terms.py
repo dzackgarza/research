@@ -157,10 +157,14 @@ class Registry:
                     self.errors.append(TermError(chapter, element.text, "malformed term citation"))
         doc.walk(visit)
 
-    def validate(self) -> list[TermError]:
+    def validate(self, *, all_forms: bool = False) -> list[TermError]:
         errors = list(self.errors)
         displays: dict[str, tuple[str, str]] = {}
-        for chapter, key in self.uses:
+        checked = list(self.uses)
+        if all_forms:
+            checked.extend((entries[0].chapter, key)
+                           for key, entries in self.entries.items())
+        for chapter, key in dict.fromkeys(checked):
             try:
                 entry = self.resolve(key)
                 displays.setdefault(entry.display, (chapter, key))

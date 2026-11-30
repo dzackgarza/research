@@ -788,6 +788,20 @@ use must resolve to its correct ID, with the displayed wording supplied by
 that owner. See [semantic term references](CONTRIBUTING.md#semantic-term-references)
 for the source syntax and validation rules.
 
+**Source enforcement (always-on).** A writing requirement with a deterministic
+source-level test MUST be enforced by the linter, not left to an agent's
+discretion. Run `just docs-lint` on the actual source. It checks
+the source integrity, the Pandoc syntax tree, the semantic term registry and
+the logical dependency graph, and fails on violations with their policy codes.
+Add an enforceable rule to the existing source checker together with passing
+and failing specimens; do not substitute a new prose warning for the check.
+Repair the findings at their mathematical owners. A missing proof, a later
+prerequisite, an unresolved ID, or a manually formatted definiendum is not a
+style preference. The source gate precedes any book render; rendering is not
+a method of repairing a source-policy finding. The linter can establish
+structural facts, not the truth of a proposition, the validity of a proof,
+or the intended sense of a homonym; those remain mathematical obligations.
+
 **Check feedback for the pattern, not just the instance.** Before applying any writing correction, check whether it instantiates a recorded item.
 If so, fix it and cite the id.
 If it is a *new* pattern, record it in the policy — forward-facing, with an example and remediation — before or alongside fixing the one instance; a correction that fixes a sentence and leaves the pattern unrecorded will recur, and the policy is where a one-off correction graduates into policy an auditor applies everywhere.

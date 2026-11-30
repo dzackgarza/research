@@ -66,7 +66,7 @@ if TYPE_CHECKING:
 INDEX_VERSION = 6
 EMBEDDING_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
 Row = dict[str, str | bool | int]
-PROVABLE = frozenset({"theorem", "lemma", "corollary", "proposition", "observation", "claim"})
+PROVABLE = ddg.PROVABLE
 _OPEN = re.compile(r"^\s*(:{3,})\s*(\{.*\}|[\w-]+)\s*$")
 _CLOSE = re.compile(r"^\s*:{3,}\s*$")
 _CODE_FENCE = re.compile(r"^\s*(`{3,}|~{3,})")
