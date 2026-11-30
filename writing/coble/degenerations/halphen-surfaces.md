@@ -5,12 +5,12 @@ part of the data. A fibration with a section is called Jacobian.
 
 ::: {.proposition #prop:halphen-surface-fibres title="Fibres of Halphen surfaces"}
 
-A relatively minimal rational elliptic surface (@def:halphen-surface-index) $V$ is a **Halphen surface of index (@def:index) $n$** if the class of its fibre is $-nK_V$.
-Every relatively minimal rational elliptic surface is a Halphen surface of some index $n$.
+A relatively minimal @{term:def:halphen-surface-index} $V$ is a **Halphen surface of index (@def:index) $n$** if the class of its fibre is $-nK_V$.
+Every relatively minimal @{term:def:halphen-surface-index} is a Halphen surface of some index $n$.
 
-1. A Halphen surface of index $1$ is a Jacobian rational elliptic surface: its fibration has no multiple fibres (@def:multiple-fibre), equivalently it has a section.
+1. A Halphen surface of index $1$ is a Jacobian @{term:def:halphen-surface-index}: its fibration has no @{term:def:multiple-fibre/multiple-fibres}, equivalently it has a section.
 
-2. A Halphen surface of index $n\geq2$ has a unique multiple fibre $nF_1'$, of multiplicity $n$, and $\abs{-iK_V} = \theset{iF_1'}$ for $1\leq i\leq n-1$
+2. A Halphen surface of index $n\geq2$ has a unique @{term:def:multiple-fibre} $nF_1'$, of multiplicity $n$, and $\abs{-iK_V} = \theset{iF_1'}$ for $1\leq i\leq n-1$
 
 [@DZ99, §2.4].
 :::
@@ -18,10 +18,10 @@ Every relatively minimal rational elliptic surface is a Halphen surface of some 
 ## Genus-one pencils on Enriques surfaces
 
 ::: {.proposition #prop:enriques-elliptic-half-fibres title="The two half-fibres of an Enriques pencil"}
-Let $Z$ be a complex Enriques surface (@def:enriques-surface) and let $|E|$ be an elliptic pencil:
-a one-dimensional complete linear system (@def:complete-linear-system) whose general member is a smooth
+Let $Z$ be a complex @{term:def:enriques-surface} and let $|E|$ be an elliptic pencil:
+a one-dimensional @{term:def:complete-linear-system} whose general member is a smooth
 curve of genus one. The pencil is basepoint-free and defines a genus-one
-fibration $Z\to\PP^1$. It has exactly two multiple fibres (@def:multiple-fibre), both of
+fibration $Z\to\PP^1$. It has exactly two @{term:def:multiple-fibre/multiple-fibres}, both of
 multiplicity $2$. Write them as $2F_1$ and $2F_2$, where $F_i$ is the
 reduced half-fibre. Then
 $$
@@ -62,7 +62,7 @@ particular, the matrices are representatives, not canonical matrices
 attached to the fibre.
 
 ::: {.question #qst:genus-one-monodromy-types title="How does the genus-one degeneration classification read directly from $M\in\mathrm{SL}_2(\ZZ)$?"}
-Let $M\in\mathrm{SL}_2(\ZZ)$ be the local monodromy around the puncture. After a base change $t=u^e$ making $M^e$ unipotent, what is the nilpotency index of $N=\log(M^e)$? Within each resulting type, which powers of the modular generators $S$, $ST$, or $T$, with which central sign, represent the integral conjugacy class of the original $M$?
+Let $M\in\mathrm{SL}_2(\ZZ)$ be the local monodromy around the puncture. After a base change $t=u^e$ making $M^e$ unipotent, what is the @{term:def:nilpotency-index} of $N=\log(M^e)$? Within each resulting type, which powers of the modular generators $S$, $ST$, or $T$, with which central sign, represent the integral conjugacy class of the original $M$?
 :::
 
 ::: {.example #ex:genus-one-monodromy-powers title="The Kodaira matrices as powers of modular generators"}
@@ -72,7 +72,7 @@ S=\begin{pmatrix}0&-1\\1&0\end{pmatrix},\qquad
 T=\begin{pmatrix}1&1\\0&1\end{pmatrix},\qquad
 R=ST=\begin{pmatrix}0&-1\\1&1\end{pmatrix}.
 $$
-Multiplication gives $S^2=R^3=-I$ and $R^{-1}=\left(\begin{smallmatrix}1&1\\-1&0\end{smallmatrix}\right)$. Substitution in the Kodaira table gives the following representatives on the first homology of the elliptic fibre. For comparison, in a Kulikov degeneration of K3 surfaces the nilpotency indices one and two on second cohomology characterize Types I and II, respectively (@def:kulikov-types).
+Multiplication gives $S^2=R^3=-I$ and $R^{-1}=\left(\begin{smallmatrix}1&1\\-1&0\end{smallmatrix}\right)$. Substitution in the Kodaira table gives the following representatives on the first homology of the elliptic fibre. For comparison, in a Kulikov degeneration of K3 surfaces the @{term:def:nilpotency-index/nilpotency-indices} one and two on second cohomology characterize Types I and II, respectively (@def:kulikov-types).
 
 | Nilpotency index of $N$ | Representative of $M$ | Kodaira fibre, in the same order |
 | --- | --- | --- |
@@ -82,15 +82,15 @@ Multiplication gives $S^2=R^3=-I$ and $R^{-1}=\left(\begin{smallmatrix}1&1\\-1&0
 | $1$ | $R^{-2},\ R^2$ | $IV,\ IV^*$ |
 | $2$ | $T^n,\ -T^n$ for $n>0$ | $I_n,\ I_n^*$ |
 
-For finite-order $M$, take $e$ equal to its order. Then $N=0$ has nilpotency index one. For $M=\pm T^n$, write $E=T-I$. Since $E^2=0$, one has $\log(T^n)=nE$ and $\log((-T^n)^2)=2nE$. Both have nilpotency index two. Before base change, the trace distinguishes the signs. The index of $(M\mp I)\ZZ^2$ in its saturation is $n$ for $M=\pm T^n$, so integral conjugacy also preserves the shear parameter.
+For finite-order $M$, take $e$ equal to its order. Then $N=0$ has @{term:def:nilpotency-index} one. For $M=\pm T^n$, write $E=T-I$. Since $E^2=0$, one has $\log(T^n)=nE$ and $\log((-T^n)^2)=2nE$. Both have @{term:def:nilpotency-index} two. Before base change, the trace distinguishes the signs. The index of $(M\mp I)\ZZ^2$ in its saturation is $n$ for $M=\pm T^n$, so integral conjugacy also preserves the shear parameter.
 :::
 
 ::: {.proposition #prop:terminal-coble-halphen-blowup title="Terminal Coble surfaces as blowups of Halphen surfaces"}
 
-Let $V$ be a terminal (@def:terminal-coble-surface) Coble surface of K3 type (@def:terminal-coble-k3-type).
+Let $V$ be a @{term:def:terminal-coble-surface/terminal} @{term:def:coble-surface} of K3 type (@def:terminal-coble-k3-type).
 Then $V$ is isomorphic to one of the following:
 
-1. the blowup of a Halphen surface of index (@def:index) $1$ at singular points of two simple reduced fibres;
+1. the blowup of a Halphen surface of @{term:def:index} $1$ at singular points of two simple reduced fibres;
 
 2. the blowup of a Halphen surface of index $2$ at singular points of one simple reduced fibre.
 
@@ -100,31 +100,31 @@ In case 2 the fibre is of type $\tilde A_k$ with $k\leq8$, and in case 1 the two
 
 ::: {.proposition #prop:coble-sextic-halphen-pencil title="The Halphen pencil of a Coble sextic"}
 
-Let $V$ be a terminal (@def:terminal-coble-surface) Coble surface of K3 type (@def:terminal-coble-k3-type) with $n = 1$, and let $W = V(F_6)$ be the irreducible plane sextic of @prop:coble-sextic-model, with $10$ ordinary nodes or cusps, possibly infinitely near.
+Let $V$ be a @{term:def:terminal-coble-surface/terminal} @{term:def:coble-surface} of K3 type (@def:terminal-coble-k3-type) with $n = 1$, and let $W = V(F_6)$ be the irreducible plane sextic of @prop:coble-sextic-model, with $10$ ordinary nodes or cusps, possibly infinitely near.
 Choose $9$ of the $10$ double points of $W$.
-Then a plane cubic $V(F_3)$ passes through them, and the pencil $V(\lambda F_6 + \mu F_3^2)$ is a Halphen pencil of index (@def:index) $2$.
-The minimal resolution (@def:minimal-resolution-of-surface-singularity) of its base points (@def:base-point-linear-system) is a Halphen surface of index $2$, and $V$ is the blowup of a singular point of an irreducible simple fibre of this pencil.
+Then a plane cubic $V(F_3)$ passes through them, and the pencil $V(\lambda F_6 + \mu F_3^2)$ is a Halphen pencil of @{term:def:index} $2$.
+The @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} of its @{term:def:base-point-linear-system/base-points} is a Halphen surface of index $2$, and $V$ is the blowup of a singular point of an irreducible simple fibre of this pencil.
 
 Let $F$ be a reducible simple fibre of the pencil.
-The blowup of a singular point of $F$ is a non-terminal Coble surface of K3 type with $n = 1$, whose anti-bicanonical curve is the proper transform (@def:strict-transform) of $F$.
-The blowup of the singular points of this curve is a terminal Coble surface of K3 type whose number $n$ of boundary components is the number of components of $F$ [@DK25, Ex. 9.1.7].
+The blowup of a singular point of $F$ is a non-terminal @{term:def:coble-surface} of K3 type with $n = 1$, whose anti-bicanonical curve is the @{term:def:strict-transform/proper-transform} of $F$.
+The blowup of the singular points of this curve is a @{term:def:terminal-coble-surface} of K3 type whose number $n$ of boundary components is the number of components of $F$ [@DK25, Ex. 9.1.7].
 :::
 
 ::: {.proposition #prop:terminal-coble-deformations title="Deformations of terminal Coble surfaces"}
 
 Let $k$ be the base field, of characteristic $p\neq2$.
-Let $V$ be a terminal (@def:terminal-coble-surface) Coble surface of K3 type (@def:terminal-coble-k3-type) with $K_V^2 = -n$ and anti-bicanonical curve $C$.
+Let $V$ be a @{term:def:terminal-coble-surface/terminal} @{term:def:coble-surface} of K3 type (@def:terminal-coble-k3-type) with $K_V^2 = -n$ and anti-bicanonical curve $C$.
 Then
 $$
 h^i(\Theta_{V/k}) = \begin{cases} 10 + 2n & i = 1, \\ 0 & \text{otherwise} \end{cases}
 $$
 [@DK25, Prop. 9.1.8].
-The number of moduli of Coble surfaces with $n$ boundary components is
+The number of moduli of @{term:def:coble-surface/coble-surfaces} with $n$ boundary components is
 $$
 h^1(\Theta_{V/k}(-C)) = 10 - n
 .
 $$
-For $n = 1$ it is $9$, the number of moduli of general Halphen surfaces of index (@def:index) $2$ [@DK25, Rem. 9.1.9].
+For $n = 1$ it is $9$, the number of moduli of general Halphen surfaces of @{term:def:index} $2$ [@DK25, Rem. 9.1.9].
 :::
 
 ::: {.lemma #lem:coble_halphen_blowdown title="Cobles to Halphens"}
@@ -133,9 +133,9 @@ Let $X$ be a smooth rational surface with $\abs{-K_X} = \varnothing$, $K_X^2 = -
 Let $\pi_{E}\colon X \to Y$ be the blowing down of a $(-1)$-curve $E$.
 Then
 
-- $Y$ is a Halphen surface of index (@def:index) 2;
+- $Y$ is a Halphen surface of @{term:def:index} 2;
 
-- $C$ is the proper transform (@def:strict-transform) of the fiber (@def:fiber-cofiber) $F$ containing $y_{0}=\pi_{E}(E)$;
+- $C$ is the @{term:def:strict-transform/proper-transform} of the @{term:def:fiber-cofiber} $F$ containing $y_{0}=\pi_{E}(E)$;
 
 - the fiber $F$ is irreducible, and $y_{0}$ is its unique singular point.
 
@@ -160,7 +160,7 @@ $$
 $$
 so $F$ is an irreducible curve in $\abs{-2K_Y}$.
 In particular $F^2 = 4K_Y^2 = 0$, and $-K_Y$ is nef.
-The morphism $\pi_E$ is an isomorphism (@def:isomorphism-of-objects) away from $E$, and $C$ is smooth, so $y_0$ is the unique singular point of $F$.
+The morphism $\pi_E$ is an @{term:def:isomorphism-of-objects/isomorphism} away from $E$, and $C$ is smooth, so $y_0$ is the unique singular point of $F$.
 
 By Riemann--Roch, $h^0(-K_Y) > 0$.
 If $h^0(-K_Y) > 1$, there is a curve $G\in\abs{-K_Y}$ through $y_0$.
@@ -175,11 +175,11 @@ Conversely, let $Y$ be a Halphen surface of index $2$, let $F$ be an irreducible
 Then $K_X^2 = K_Y^2 - 1 = -1$.
 Since $F\in\abs{-2K_Y}$ and its singular point is blown up, $\abs{-2K_X}$ is not empty and contains the proper transform $C$ of $F$, which is a smooth rational curve.
 Since $C$ is irreducible and $C^2 = 4K_X^2 = -4 < 0$, every $D\in\abs{-2K_X}$ satisfies $D\cdot C = C^2 < 0$, so $C$ is a component of $D$ and $D - C\sim 0$ is effective; thus $\abs{-2K_X} = \theset{C}$.
-The linear system $\abs{-K_X}$ is empty, because $\abs{-K_Y}$ consists of the unique multiple fibre (@def:multiple-fibre) $F_0$ of $Y$, and $F_0$ does not pass through $y_0$.
+The linear system $\abs{-K_X}$ is empty, because $\abs{-K_Y}$ consists of the unique @{term:def:multiple-fibre} $F_0$ of $Y$, and $F_0$ does not pass through $y_0$.
 :::
 
 ::: {.conjecture #conj:coble-halphen-moduli-correspondence title="Coble and Halphen moduli"}
 
-The constructions of @lem:coble_halphen_blowdown and @prop:terminal-coble-halphen-blowup give a correspondence between the moduli spaces of Coble surfaces with $n$ boundary components and the moduli spaces of index (@def:index) $2$ Halphen pencils on the $g=0$ line of Nikulin's diagram of $2$-elementary lattices, whose vertices are the triples $(r, a, \delta)$.
+The constructions of @lem:coble_halphen_blowdown and @prop:terminal-coble-halphen-blowup give a correspondence between the moduli spaces of @{term:def:coble-surface/coble-surfaces} with $n$ boundary components and the moduli spaces of @{term:def:index} $2$ Halphen pencils on the $g=0$ line of Nikulin's diagram of $2$-elementary lattices, whose vertices are the triples $(r, a, \delta)$.
 Under this correspondence the cusp diagrams of the two moduli spaces coincide.
 :::

@@ -4,7 +4,7 @@ Let $R$ be a Dedekind domain with fraction field $K$.
 
 ::: {.definition #def:reflection-in-a-vector title="Reflection in an anisotropic vector" defines="reflection in $v$; $s_v$"}
 
-Let $L\in\mathbf{Lat}_R$ and let $v\in L$ satisfy $\beta_L(v,v)\ne0$. The *reflection in $v$* is the $K$-linear morphism
+Let $L\in\mathbf{Lat}_R$ and let $v\in L$ satisfy $\beta_L(v,v)\ne0$. The @{term:def:reflection-in-a-vector} is the $K$-linear morphism
 $$
 \begin{aligned}
 s_v\colon L_K&\longrightarrow L_K,\\
@@ -16,7 +16,7 @@ where $L_K$ is the scalar extension of @def:module-base-change.
 
 ::: {.proposition #prop:reflection-rational-isometry title="The reflection is an involutive isometry"}
 
-The reflection $s_v$ is an involution in $\Orth(L_K)$, sends $v$ to $-v$, and restricts to the identity on the orthogonal-complement kernel (@def:kernel-cokernel) $v^{\perp L_K}\hookrightarrow L_K$ of @def:orthogonal-complement.
+The reflection $s_v$ is an involution in $\Orth(L_K)$, sends $v$ to $-v$, and restricts to the identity on the orthogonal-complement @{term:def:kernel-cokernel} $v^{\perp L_K}\hookrightarrow L_K$ of @def:orthogonal-complement.
 :::
 
 ::: {.proof}
@@ -41,7 +41,7 @@ Thus $s_v\in\Orth(L_K)$.
 
 ::: {.proposition #prop:reflection-integrality title="Integral reflections and their obstruction"}
 
-Let $L\in\mathbf{Lat}_R$ and let $v\in L$ be anisotropic. Write the exact (@def:exact-complex) sequence in $R\text{-}\mathbf{Mod}$
+Let $L\in\mathbf{Lat}_R$ and let $v\in L$ be anisotropic. Write the @{term:def:exact-complex/exact} sequence in $R\text{-}\mathbf{Mod}$
 $$
 0\too U(L)\xrightarrow{\iota_L}L_K
 \longrightarrow\operatorname{coker}(\iota_L)\too0.
@@ -51,15 +51,15 @@ $$
 U(L)\xrightarrow{\;s_v\circ\iota_L\;}L_K\longrightarrow\operatorname{coker}(\iota_L)
 $$
 is zero.
-If the rank-one morphism $R\to U(L)$ determined by $1\mapsto v$ is primitive (@def:primitive-embedding), this condition is equivalent to the ideal monomorphism
+If the rank-one morphism $R\to U(L)$ determined by $1\mapsto v$ is @{term:def:primitive-embedding/primitive}, this condition is equivalent to the ideal monomorphism
 $$
 2I_v\hookrightarrow\beta_L(v,v)R
 $$
-inside $R$, for the divisibility ideal $I_v$ of @def:lattice-divisibility.
+inside $R$, for the @{term:def:lattice-divisibility} $I_v$ of @def:lattice-divisibility.
 :::
 
 ::: {.proof}
-The displayed vanishing is exactly the condition that $s_v\circ\iota_L$ admit a unique lift along the kernel (@def:kernel-cokernel) $\iota_L$:
+The displayed vanishing is exactly the condition that $s_v\circ\iota_L$ admit a unique lift along the @{term:def:kernel-cokernel} $\iota_L$:
 
 \begin{tikzcd}
 U(L) \arrow[r,dashed,"\widetilde s_v"] \arrow[d,"\iota_L"'] &
@@ -67,7 +67,7 @@ U(L) \arrow[d,"\iota_L"]\\
 L_K \arrow[r,"s_v"'] & L_K.
 \end{tikzcd}
 
-Faithfulness of extension of scalars, together with $s_v^2=\id_{L_K}$ and the isometry identity of @prop:reflection-rational-isometry, gives $\widetilde s_v^2=\id_{U(L)}$ and preservation of $\beta_L$.
+Faithfulness of @{term:def:extension-of-scalars}, together with $s_v^2=\id_{L_K}$ and the isometry identity of @prop:reflection-rational-isometry, gives $\widetilde s_v^2=\id_{U(L)}$ and preservation of $\beta_L$.
 
-Suppose the rank-one embedding $R\to U(L)$ is primitive. Its cokernel (@def:kernel-cokernel) is finitely generated (@def:module-subcategories) torsion-free, hence projective (@def:projective-module) over the Dedekind domain $R$. Thus the sequence splits, and there is an $R$-linear retraction $r\colon U(L)\to R$ with $r(v)=1$. For $x\in U(L)$ put $c_x=2\beta_L(x,v)/\beta_L(v,v)\in K$. The formula $s_v(x)=x-c_xv$ lies in $U(L)$ exactly when $c_xv\in U(L)$. Applying the retraction proves that this is equivalent to $c_x\in R$. Requiring this for every $x$ is precisely $2I_v\hookrightarrow\beta_L(v,v)R$.
+Suppose the rank-one embedding $R\to U(L)$ is primitive. Its @{term:def:kernel-cokernel/cokernel} is @{term:def:module-subcategories} torsion-free, hence @{term:def:projective-module/projective} over the Dedekind domain $R$. Thus the sequence splits, and there is an $R$-linear retraction $r\colon U(L)\to R$ with $r(v)=1$. For $x\in U(L)$ put $c_x=2\beta_L(x,v)/\beta_L(v,v)\in K$. The formula $s_v(x)=x-c_xv$ lies in $U(L)$ exactly when $c_xv\in U(L)$. Applying the retraction proves that this is equivalent to $c_x\in R$. Requiring this for every $x$ is precisely $2I_v\hookrightarrow\beta_L(v,v)R$.
 :::

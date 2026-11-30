@@ -4,7 +4,7 @@ unit: method
 
 # Toric geometry from cones and polytopes {#sec-toric-geometry}
 
-A toric variety can be built from monomials on affine charts, then glued along the charts of faces. Its fan records the gluing, while a polytope records an ample divisor. These two descriptions are useful when a component of a K3 degeneration has a toric model and when an integral affine polygon describes that component's boundary.
+A toric variety can be built from monomials on affine charts, then glued along the charts of faces. Its fan records the gluing, while a polytope records an ample divisor. These two descriptions are useful when a component of a K3 degeneration has a @{term:def:toric-model-anticanonical} and when an integral affine polygon describes that component's boundary.
 
 ## Affine semigroup charts
 
@@ -16,18 +16,18 @@ $$
 \qquad S_\sigma=\sigma^\vee\cap M,
 \qquad U_\sigma=\operatorname{Spec}\mathbb C[S_\sigma].
 $$
-Gordan's lemma makes $S_\sigma$ finitely generated. The monomial $\chi^m$ corresponds to $m\in S_\sigma$, with $\chi^m\chi^{m'}=\chi^{m+m'}$ [@Ful93, §1.2, Prop. 1; @CLS11, Prop. 1.2.17 and Thm. 1.2.18]. A face $\tau=\sigma\cap m^\perp$, with $m\in S_\sigma$, gives the open immersion $U_\tau\simeq (U_\sigma)_{\chi^m}\hookrightarrow U_\sigma$. For a fan $\Sigma$, glue its $U_\sigma$ along these face opens. The result $X_\Sigma$ is a normal toric variety, and its dense torus is $\operatorname{Spec}\mathbb C[M]$ [@Ful93, §1.4 and §2.1].
+Gordan's lemma makes $S_\sigma$ @{term:def:module-subcategories}. The monomial $\chi^m$ corresponds to $m\in S_\sigma$, with $\chi^m\chi^{m'}=\chi^{m+m'}$ [@Ful93, §1.2, Prop. 1; @CLS11, Prop. 1.2.17 and Thm. 1.2.18]. A face $\tau=\sigma\cap m^\perp$, with $m\in S_\sigma$, gives the open immersion $U_\tau\simeq (U_\sigma)_{\chi^m}\hookrightarrow U_\sigma$. For a fan $\Sigma$, glue its $U_\sigma$ along these face opens. The result $X_\Sigma$ is a normal toric variety, and its dense torus is $\operatorname{Spec}\mathbb C[M]$ [@Ful93, §1.4 and §2.1].
 
-::: {.definition #def:maximal-cone-of-fan title="Maximal cone of a fan" defines="maximal cone of a fan; maximal cone"}
-Let $\Sigma$ be a fan in $N_{\mathbb R}$. A cone (@def:closed-cone) $\sigma\in\Sigma$ is a *maximal cone* of $\Sigma$ when it is not a proper subset of another cone of $\Sigma$. Equivalently, $\sigma$ is not a face of another cone of $\Sigma$, because every face of a cone of $\Sigma$ is a cone of $\Sigma$ and a cone contained in another cone of $\Sigma$ is a face of it [@CLS11, §4.2, before Prop. 4.2.2].
+::: {.definition #def:maximal-cone-of-fan title="Maximal cone of a fan" defines="maximal cone of a fan; maximal cone; maximal-cones|maximal cones"}
+Let $\Sigma$ be a fan in $N_{\mathbb R}$. A cone (@def:closed-cone) $\sigma\in\Sigma$ is a @{term:def:maximal-cone-of-fan/maximal-cone} of $\Sigma$ when it is not a proper subset of another cone of $\Sigma$. Equivalently, $\sigma$ is not a face of another cone of $\Sigma$, because every face of a cone of $\Sigma$ is a cone of $\Sigma$ and a cone contained in another cone of $\Sigma$ is a face of it [@CLS11, §4.2, before Prop. 4.2.2].
 :::
 
-::: {.definition #def:refinement-coarsening-of-fan title="Refinement and coarsening of a fan" defines="refinement of a fan; coarsening of a fan; strict coarsening"}
-Let $\Sigma$ be a fan in $N_{\mathbb R}$. A fan $\Sigma'$ *refines* $\Sigma$ when every cone (@def:closed-cone) of $\Sigma'$ is contained in a cone of $\Sigma$ and $|\Sigma'|=|\Sigma|$. Then every cone of $\Sigma$ is a union of cones of $\Sigma'$, and $\Sigma$ is a *coarsening* of $\Sigma'$; the coarsening is *strict* when $\Sigma\neq\Sigma'$ [@CLS11, §3.3, "Refinements of Fans and Blowups"].
+::: {.definition #def:refinement-coarsening-of-fan title="Refinement and coarsening of a fan" defines="refinement of a fan; coarsening of a fan; strict coarsening; refines|refines; coarsening|coarsening; strict|strict"}
+Let $\Sigma$ be a fan in $N_{\mathbb R}$. A fan $\Sigma'$ @{term:def:refinement-coarsening-of-fan/refines} $\Sigma$ when every cone (@def:closed-cone) of $\Sigma'$ is contained in a cone of $\Sigma$ and $|\Sigma'|=|\Sigma|$. Then every cone of $\Sigma$ is a union of cones of $\Sigma'$, and $\Sigma$ is a @{term:def:refinement-coarsening-of-fan/coarsening} of $\Sigma'$; the coarsening is @{term:def:refinement-coarsening-of-fan/strict} when $\Sigma\neq\Sigma'$ [@CLS11, §3.3, "Refinements of Fans and Blowups"].
 :::
 
-::: {.definition #def:complete-toric-variety title="Complete fan and complete toric variety" defines="complete fan; complete toric variety"}
-A fan $\Sigma$ in $N_{\mathbb R}$ is *complete* when its support $|\Sigma|=\bigcup_{\sigma\in\Sigma}\sigma$ is all of $N_{\mathbb R}$. A *complete toric variety* is a toric variety $X_\Sigma$ whose fan $\Sigma$ is complete. Completeness of $\Sigma$ is equivalent to compactness of $X_\Sigma$ in the classical topology [@CLS11, Def. 3.1.18(c) and Thm. 3.1.19(c); @Ful93, §2.4].
+::: {.definition #def:complete-toric-variety title="Complete fan and complete toric variety" defines="complete fan; complete toric variety; complete-toric-varieties|complete toric varieties"}
+A fan $\Sigma$ in $N_{\mathbb R}$ is *complete* when its support $|\Sigma|=\bigcup_{\sigma\in\Sigma}\sigma$ is all of $N_{\mathbb R}$. A @{term:def:complete-toric-variety/complete-toric-variety} is a toric variety $X_\Sigma$ whose fan $\Sigma$ is complete. Completeness of $\Sigma$ is equivalent to compactness of $X_\Sigma$ in the classical topology [@CLS11, Def. 3.1.18(c) and Thm. 3.1.19(c); @Ful93, §2.4].
 :::
 
 A cone is *strongly convex* when $\sigma\cap(-\sigma)=\{0\}$. This condition makes $\sigma^\vee$ full dimensional. A cone is *simplicial* when its rays are linearly independent. It is *regular* when its primitive ray generators extend to a basis of $N$; the affine toric chart is smooth exactly in this case. Thus full dimension of the dual tests strong convexity, while regularity tests smoothness [@CLS11, §§1.2, 3.1].
@@ -37,7 +37,7 @@ $$
 \sigma=\operatorname{Cone}((0,1),(2,-1)),\qquad
 \sigma^\vee=\operatorname{Cone}((1,2),(1,0)).
 $$
-For $\sigma=\operatorname{Cone}((0,1),(2,-1))$, the Hilbert basis is $(1,0),(1,1),(1,2)$. Hence
+For $\sigma=\operatorname{Cone}((0,1),(2,-1))$, the @{term:cons:chamber-integral-data/hilbert-basis} is $(1,0),(1,1),(1,2)$. Hence
 $$
 \mathbb C[S_\sigma]\simeq\mathbb C[x,y,z]/(y^2-xz).
 $$
@@ -57,7 +57,7 @@ U_\sigma\simeq\operatorname{Spec}\mathbb C[x,y,z,w]/(xw-yz).
 $$
 This cone is not simplicial: it has four extremal rays in dimension three. By contrast, every strongly convex two-dimensional cone is simplicial, though it need not be regular; the resulting affine toric surface singularity is a cyclic quotient singularity [@CLS11, §§1.3, 3.1].
 
-The semigroup of $C=\operatorname{Cone}((1,0),(1,4))\subset M_{\mathbb R}$ has Hilbert basis $(1,k)$ for $0\leq k\leq4$. Its algebra therefore needs the five monomials $x,xy,xy^2,xy^3,xy^4$. For $C'=\operatorname{Cone}((-2,3),(1,0))$, the Hilbert basis is $(-2,3),(-1,2),(0,1),(1,0)$. Consecutive vectors in this list have determinant of absolute value $1$, giving a regular subdivision of the cone. These examples show why extremal rays alone can miss semigroup generators.
+The semigroup of $C=\operatorname{Cone}((1,0),(1,4))\subset M_{\mathbb R}$ has @{term:cons:chamber-integral-data/hilbert-basis} $(1,k)$ for $0\leq k\leq4$. Its algebra therefore needs the five monomials $x,xy,xy^2,xy^3,xy^4$. For $C'=\operatorname{Cone}((-2,3),(1,0))$, the @{term:cons:chamber-integral-data/hilbert-basis} is $(-2,3),(-1,2),(0,1),(1,0)$. Consecutive vectors in this list have determinant of absolute value $1$, giving a regular subdivision of the cone. These examples show why extremal rays alone can miss semigroup generators.
 
 ## Normalization and finite maps
 
@@ -71,7 +71,7 @@ The torus-invariant prime divisors of a normal toric variety correspond to rays 
 $$
 P_D=\{m\in M_{\mathbb R}:\langle m,u_\rho\rangle\geq-a_\rho\text{ for all }\rho\}.
 $$
-Its lattice points index a basis $\{\chi^m:m\in P_D\cap M\}$ of $H^0(X_\Sigma,\mathcal O(D))$ when $D$ is Cartier. A compatible integral linear function on each cone is the Cartier condition. Set $\psi_D(u_\rho)=-a_\rho$. For a complete fan, $D$ is basepoint free exactly when $\psi_D$ is the minimum of its linear pieces, and ample exactly when this minimum is strictly piecewise linear across every wall. This is concavity in the usual analytic convention; toric references call it *upper convexity*. Thus arbitrary facet coefficients do not by themselves make a divisor Cartier or ample [@CLS11, §§4.2, 6.1].
+Its lattice points index a basis $\{\chi^m:m\in P_D\cap M\}$ of $H^0(X_\Sigma,\mathcal O(D))$ when $D$ is Cartier. A compatible integral linear function on each cone is the Cartier condition. Set $\psi_D(u_\rho)=-a_\rho$. For a @{term:def:complete-toric-variety}, $D$ is basepoint free exactly when $\psi_D$ is the minimum of its linear pieces, and ample exactly when this minimum is strictly piecewise linear across every wall. This is concavity in the usual analytic convention; toric references call it *upper convexity*. Thus arbitrary facet coefficients do not by themselves make a divisor Cartier or ample [@CLS11, §§4.2, 6.1].
 
 For any normal toric variety, the invariant divisors present its class group:
 $$
@@ -83,8 +83,8 @@ M\longrightarrow\operatorname{Div}_T(X_\Sigma)
 $$
 The first map is injective when the ray generators span $N_{\mathbb R}$; otherwise a character can be invertible on all of $X_\Sigma$ and have zero divisor. The matrix of primitive ray generators therefore computes the class group, including its torsion [@CLS11, §4.1].
 
-::: {.definition #def:facet-maximal-face title="Facet of a polytope" defines="maximal face of a polytope; maximal face; facet"}
-Let $P$ be a polytope. A face of $P$ is a set $P\cap\{x:cx=c_0\}$ for a valid inequality $cx\leq c_0$ of $P$; it is proper when it differs from $P$. A *maximal face* of $P$ is a proper face not contained in another proper face. Such a face is a *facet*, and the facets of $P$ are exactly its faces of dimension $\dim P-1$ [@Zie95, §2.1].
+::: {.definition #def:facet-maximal-face title="Facet of a polytope" defines="maximal face of a polytope; maximal face; facet; facets|facets"}
+Let $P$ be a polytope. A face of $P$ is a set $P\cap\{x:cx=c_0\}$ for a valid inequality $cx\leq c_0$ of $P$; it is proper when it differs from $P$. A @{term:def:facet-maximal-face/maximal-face} of $P$ is a proper face not contained in another proper face. Such a face is a @{term:def:facet-maximal-face/facet}, and the facets of $P$ are exactly its faces of dimension $\dim P-1$ [@Zie95, §2.1].
 :::
 
 For a smooth complete $n$-dimensional toric variety, the divisor sequence gives
@@ -95,7 +95,7 @@ $$
 $$
 For a full-dimensional polytope with this normal fan, its rays correspond to the *facets* of the polytope. The number of vertices need not equal the number of rays [@Ful93, §1.5 and §3.4; @CLS11, §4.2].
 
-A subdivision of a fan gives a proper toric birational morphism. In a smooth surface cone $\operatorname{Cone}(u_1,u_2)$, inserting the ray through $u_1+u_2$ is the ordinary blowup of the torus-fixed point. Inserting the primitive ray through a general $a u_1+b u_2$ instead gives a toric weighted blowup, possibly with quotient singularities; it is not generally the ordinary blowup of an ideal written $(x^a,y^b)$ [@CLS11, §3.3]. A complete fan is polytopal exactly when it admits a strictly concave integral piecewise-linear support function. Completeness alone does not ensure projectivity in dimensions at least three [@CLS11, §6.1].
+A subdivision of a fan gives a proper toric birational morphism. In a smooth surface cone $\operatorname{Cone}(u_1,u_2)$, inserting the ray through $u_1+u_2$ is the ordinary blowup of the torus-fixed point. Inserting the primitive ray through a general $a u_1+b u_2$ instead gives a toric weighted blowup, possibly with quotient singularities; it is not generally the ordinary blowup of an ideal written $(x^a,y^b)$ [@CLS11, §3.3]. A @{term:def:complete-toric-variety} is polytopal exactly when it admits a strictly concave integral piecewise-linear support function. Completeness alone does not ensure projectivity in dimensions at least three [@CLS11, §6.1].
 
 For a smooth projective toric variety with a torus-invariant Kähler form whose cohomology class is integral, the moment-map image is a polytope in $M_{\mathbb R}$; after fixing the moment-map translation and prequantum line bundle, this is the polytope of the associated ample line bundle. Its normal fan recovers the toric variety. This gives the symplectic reading of the same polytope used in the integral affine construction (@sec-lagrangian-affine) [@Ful93, §4.2; @CLS11, §12.3].
 
@@ -118,18 +118,18 @@ P^\circ=\{u\in N_{\mathbb R}:\langle m,u\rangle\geq-1
 $$
 The polytope $P$ is *reflexive* if $P^\circ$ is a lattice polytope. Equivalently, every facet has equation $\langle m,u_F\rangle=-1$ for a primitive inward normal $u_F\in N$, and $P^\circ=\operatorname{Conv}\{u_F\}$. A face $F$ of dimension $i$ corresponds to a face of $P^\circ$ of dimension $n-1-i$. The origin is the unique interior lattice point of a reflexive polytope [@CLS11, §8.3].
 
-The anticanonical divisor on $X_\Sigma$ is $-K_X=\sum_{\rho\in\Sigma(1)}D_\rho$. Therefore $X$ is Gorenstein Fano exactly when its anticanonical polytope $P_{-K_X}$ is reflexive and $\Sigma$ is its normal fan [@CLS11, Thm. 8.3.4]. Smoothness is a separate condition: every maximal cone of $\Sigma$ must be regular. There are sixteen reflexive polygons up to lattice equivalence, and five give smooth toric del Pezzo surfaces: $\mathbb P^2$, $\mathbb P^1\times\mathbb P^1$, and blowups of $\mathbb P^2$ at one, two, or three torus-fixed points [@CLS11, §8.3].
+The anticanonical divisor on $X_\Sigma$ is $-K_X=\sum_{\rho\in\Sigma(1)}D_\rho$. Therefore $X$ is Gorenstein Fano exactly when its anticanonical polytope $P_{-K_X}$ is reflexive and $\Sigma$ is its normal fan [@CLS11, Thm. 8.3.4]. Smoothness is a separate condition: every maximal cone of $\Sigma$ must be regular. There are sixteen reflexive polygons up to lattice equivalence, and five give smooth toric @{term:def:degree-of-del-pezzo-surface/del-pezzo-surfaces}: $\mathbb P^2$, $\mathbb P^1\times\mathbb P^1$, and blowups of $\mathbb P^2$ at one, two, or three torus-fixed points [@CLS11, §8.3].
 
 The Batyrev–Borisov construction extends reflexive-polytope duality
 from anticanonical hypersurfaces to certain Calabi–Yau complete
 intersections in Gorenstein toric Fano varieties. A *nef partition*
 decomposes the anticanonical divisor into nef summands; the dual
 partition defines the mirror family. The mirror relation exchanges
-appropriate Hodge numbers, with stringy Hodge numbers used when the
+appropriate @{term:def:polarized-integral-vhs/hodge-numbers}, with stringy @{term:def:polarized-integral-vhs/hodge-numbers} used when the
 ambient or complete-intersection models are singular. In Calabi–Yau
 dimension $d$ the expected smooth relation is
 $h^{p,q}(X)=h^{d-p,q}(X^\vee)$. This is a statement about paired
-families and Hodge numbers, rather than a canonical isomorphism
+families and @{term:def:polarized-integral-vhs/hodge-numbers}, rather than a canonical isomorphism
 between the deformation spaces of two specified varieties [@BN07].
 
 For $\mathbb P^n$, the anticanonical polytope is $(n+1)\Delta_n-\sum_{i=1}^n e_i$. Its normal fan gives $\mathbb P^n$. In dimension four, a general anticanonical hypersurface is a quintic Calabi–Yau threefold. In dimension two, the polytope is the triangle $3\Delta_2-e_1-e_2$, with polar $\operatorname{Conv}(e_1,e_2,-e_1-e_2)$ after a suitable identification of the dual lattice. For a smooth degree-$d$ hypersurface $D\subset\mathbb P^n$, adjunction gives $K_D=(d-n-1)H|_D$; hence $-K_D$ is ample when $d<n+1$, while $d=n+1$ gives trivial canonical bundle. For $n\geq2$ this is the Calabi–Yau degree.
@@ -149,13 +149,13 @@ This is the dual of the cone of directions from $F$ into $P$.
 ## Toric models of anticanonical pairs
 
 ::: {.definition #def:maximally-degenerate-family title="Maximally degenerate family" defines="maximally degenerate family; maximally degenerate; maximal degeneration"}
-Let $\pi:X\to\Delta$ be a degeneration of $d$-dimensional varieties with unipotent monodromy $T$ on the fiber (@def:fiber-cofiber) cohomology $H^d(X_s;\mathbb Q)$, and put $N=\log T$. The monodromy weight filtration of $N$ is the weight filtration of the limit mixed Hodge structure, and $N^{d+1}=0$. The family is *maximally degenerate* when this filtration has maximal length, that is, when $N^d\neq0$ [@CK99, §5.2, remarks after Def. 5.2.2]. For a degeneration of K3 surfaces ($d=2$), this is Type III: $N^2\neq0$ and $H^2=W_4\supset W_2\supset W_0$ with $W_0=\operatorname{Im}N^2$ of dimension one [@FS86, §1]. For a degeneration of principally polarized abelian varieties, it is the condition $W_{-2}=W_{-1}$ on the limit mixed Hodge structure [@EFS25, Def. 2.13].
+Let $\pi:X\to\Delta$ be a degeneration of $d$-dimensional varieties with unipotent monodromy $T$ on the @{term:def:fiber-cofiber} cohomology $H^d(X_s;\mathbb Q)$, and put $N=\log T$. The monodromy weight filtration of $N$ is the weight filtration of the limit mixed Hodge structure, and $N^{d+1}=0$. The family is @{term:def:maximally-degenerate-family/maximally-degenerate} when this filtration has maximal length, that is, when $N^d\neq0$ [@CK99, §5.2, remarks after Def. 5.2.2]. For a degeneration of K3 surfaces ($d=2$), this is Type III: $N^2\neq0$ and $H^2=W_4\supset W_2\supset W_0$ with $W_0=\operatorname{Im}N^2$ of dimension one [@FS86, §1]. For a degeneration of principally polarized abelian varieties, it is the condition $W_{-2}=W_{-1}$ on the limit mixed Hodge structure [@EFS25, Def. 2.13].
 :::
 
-A Type III Kulikov component is an anticanonical pair $(V,D)$: $K_V+D\sim0$. A toric model is a span
+A Type III Kulikov component is an @{term:def:anticanonical-pair} $(V,D)$: $K_V+D\sim0$. A @{term:def:toric-model-anticanonical} is a span
 $$
 (V,D)\longleftarrow(V',D')\longrightarrow(\bar V,\bar D),
 $$
-with corner blowups on the left and interior blowups from a toric boundary on the right (@def:toric-model-anticanonical). A corner blowup at a boundary node has $K_{V'}=\pi^*K_V+E$ and reduced boundary $D'=\pi^*D-E$, since the strict transform is $\pi^*D-2E$ and the exceptional curve joins the cycle. An interior blowup at a smooth boundary point has the same canonical formula and strict boundary $D'=\pi^*D-E$. In both cases $K_{V'}+D'=\pi^*(K_V+D)$. The interior blowup adds one unit of charge; the corner blowup preserves it (@prop:charge-under-blowup). These operations supply the local pieces of the integral affine sphere in @sec-integral-affine-geometry.
+with corner blowups on the left and interior blowups from a toric boundary on the right (@def:toric-model-anticanonical). A corner blowup at a boundary node has $K_{V'}=\pi^*K_V+E$ and reduced boundary $D'=\pi^*D-E$, since the strict transform is $\pi^*D-2E$ and the exceptional curve joins the cycle. An interior blowup at a smooth boundary point has the same canonical formula and strict boundary $D'=\pi^*D-E$. In both cases $K_{V'}+D'=\pi^*(K_V+D)$. The interior blowup adds one unit of charge; the corner blowup preserves it (@prop:charge-under-blowup). These operations supply the local pieces of the @{term:def:singular-integral-affine-surface/integral-affine-sphere} in @sec-integral-affine-geometry.
 
-A regular Lagrangian fiber of the corresponding almost toric fibration is a two-torus; a simple focus-focus fiber is a pinched torus (@sec-lagrangian-affine). On the mirror side, the dual complex of a Type III Kulikov fiber is an integral affine sphere of total charge $24$ (@sec-type-iii-ias). Thus the fan and polytope calculations here lead to the anticanonical components used in the stable Enriques construction, while the affine sphere also records their global gluing data.
+A regular Lagrangian fiber of the corresponding almost toric fibration is a two-torus; a simple focus-focus fiber is a pinched torus (@sec-lagrangian-affine). On the mirror side, the dual complex of a Type III Kulikov fiber is an @{term:def:singular-integral-affine-surface/integral-affine-sphere} of total charge $24$ (@sec-type-iii-ias). Thus the fan and polytope calculations here lead to the anticanonical components used in the stable Enriques construction, while the affine sphere also records their global @{term:cons:embedding-gluing-data}.

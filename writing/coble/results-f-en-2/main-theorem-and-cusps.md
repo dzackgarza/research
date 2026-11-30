@@ -6,10 +6,10 @@ The degree-six polarized Enriques model arising from Enriques' original construc
 
 ::: {.theorem #thm:fen2_main title="Compactification of $\fentwo$"}
 
-Let $\ksbacpt{\fentwo}$ denote the KSBA compactification (@def:ksba-compactification) of the moduli space $\fentwo$ of numerically polarized Enriques surfaces (@def:enriques-surface) of degree (@def:graded-object) (@def:numerical-polarization) $2$.
+Let $\ksbacpt{\fentwo}$ denote the @{term:def:ksba-compactification/ksba-compactification} of the moduli space $\fentwo$ of numerically polarized @{term:def:enriques-surface/enriques-surfaces} of degree (@def:graded-object) (@def:numerical-polarization) $2$.
 Let $\semitorfan = \theset{\semifan{F}_k}_{k=1}^5$ be the collection of folded semifans for the $0$-cusps.
 
-1. The normalization $\normksbacpt{\fentwo}$ is isomorphic to the semitoroidal compactification (@def:semitoroidal-compactification) $\semifancpt{\fentwo}{\semitorfan}$ [@AEGS25, Thm. 1.1].
+1. The normalization $\normksbacpt{\fentwo}$ is isomorphic to the @{term:def:semitoroidal-compactification} $\semifancpt{\fentwo}{\semitorfan}$ [@AEGS25, Thm. 1.1].
 
 2. This compactification is toroidal over the $0$-cusps $2$ and $4$, their adjacent $1$-cusps, and the $1$-cusp $35$, and strictly semitoroidal over all other cusps [@AEGS25, Lem. 5.7].
 
@@ -19,7 +19,7 @@ Let $\semitorfan = \theset{\semifan{F}_k}_{k=1}^5$ be the collection of folded s
 
 ::: {.notation #not:sterk-cusp-labels title="Two indexings of the boundary" defines="$i_1\dots i_k$"}
 
-The $0$-cusps carry Sterk's numbering $1,\dots,5$, as in the five-cusp example (@ex:fen2_five_cusps). A $1$-cusp is denoted $i_1\dots i_k$ when its closure contains the $0$-cusps $i_1,\dots,i_k$ [@AEGS25 Not. 3.1]; there are nine of them,
+The $0$-cusps carry Sterk's numbering $1,\dots,5$, as in the five-cusp example (@ex:fen2_five_cusps). A $1$-cusp is denoted @{term:not:sterk-cusp-labels} when its closure contains the $0$-cusps $i_1,\dots,i_k$ [@AEGS25 Not. 3.1]; there are nine of them,
 $$
 12,\quad 13,\quad 14,\quad 15,\quad 245,\quad 34,\quad 35,\quad 45,\quad 55 .
 $$
@@ -30,7 +30,7 @@ The $1$-cusp $35$ is the one whose closure contains the $0$-cusps $3$ and $5$, a
 
 ::: {.lemma #lem:fen2_normalization title="Normalization of $\fentwo$"}
 
-There exists a closed subscheme (@def:closed-subscheme) $X \subset \fttz$ such that $\fentwo$ is canonically isomorphic to the normalization of $X$.
+There exists a @{term:def:closed-subscheme} $X \subset \fttz$ such that $\fentwo$ is canonically isomorphic to the normalization of $X$.
 :::
 
 ::: {.proof}
@@ -73,13 +73,13 @@ Restricting $\Psi$ to its scheme-theoretic image $X$ yields a finite, birational
 \end{tikzpicture}
 
 The correspondence of Baily--Borel boundaries under $\Psi\colon \fentwo\to \fttz$: the $0$-cusps of $\bbcpt{\fentwo}$ (top) map to the $0$-cusps of $\bbcpt{\fttz}$ (bottom), and the $1$-cusps to $1$-cusps, by [@AEGS25 Lem. 3.2].
-The $0$-cusps of $\fttz$ are distinguished by the divisibility $\mathrm{div}(e)\in\theset{1,2}$ of the isotropic vector, and the map is read off from the divisibilities of Sterk's $e_1,\dots,e_5$ taken in $\ten$ and in $\tdp$ separately; the Enriques $1$-cusps are labelled as in the Sterk cusp-label notation (@not:sterk-cusp-labels).
+The $0$-cusps of $\fttz$ are distinguished by the divisibility $\mathrm{div}(e)\in\theset{1,2}$ of the @{term:def:isotropic-subspace/isotropic-vector}, and the map is read off from the divisibilities of Sterk's $e_1,\dots,e_5$ taken in $\ten$ and in $\tdp$ separately; the Enriques $1$-cusps are labelled as in the Sterk cusp-label notation (@not:sterk-cusp-labels).
 
 ## The five $0$-cusps
 
 ::: {.example #ex:fen2_five_cusps title="The five $0$-cusps of $\ksbacpt{\fentwo}$"}
 
-The boundary of the KSBA compactification $\ksbacpt{\fentwo}$ has $27$ divisors across five $0$-cusps: $6$ of Type II and $21$ of Type III [@AEGS25 Lem. 5.8].
+The boundary of the @{term:def:ksba-compactification/ksba-compactification} $\ksbacpt{\fentwo}$ has $27$ divisors across five $0$-cusps: $6$ of Type II and $21$ of Type III [@AEGS25 Lem. 5.8].
 The per-cusp counts below are counts of *rays*. A Type II divisor contributes one ray at each $0$-cusp it meets, so the per-cusp Type II counts sum to $13$, not to $6$.
 These counts are obtained from the numbers $4+4$, $2+8$, $3+15$, $4+12$, $5+17$ of Type II and Type III rays of the Coxeter fans [@AEGS25, Lem. 5.2] by removing the subgraphs that contain a connected component of irrelevant vertices [@AEGS25, proof of Lem. 5.8].
 Each item gives the topological type of the reduced dual complex $\Gamma(\mcz_0)$ [@AEGS25, Prop. 4.8], the numbers of Type II and Type III rays, and the integral-affine-structure (IAS) involution $\iota_{\En,\IA}$ [@AEGS25, Prop. 4.5].
@@ -110,7 +110,7 @@ The toroidal and semitoroidal cusps are those of @thm:fen2_main(2).
 
 ::: {.lemma #lem:enriques-embedding-chain title="Uniqueness of the period-lattice embedding chain"}
 
-The chain of primitive embeddings (@def:primitive-embedding)
+The chain of @{term:def:primitive-embedding/primitive-embeddings}
 $$
 \ten=U\oplus U(2)\oplus E_8(2)
 \hookrightarrow \tdp=U\oplus U(2)\oplus E_8^2
@@ -124,12 +124,12 @@ is unique up to the action of $\Orth(\lkt)$ [@AEGS25, Lem. 2.4].
 Taking orthogonal complements turns this into the chain $U(2)\hookrightarrow U(2)\oplus E_8(2)\hookrightarrow\lkt$. Nikulin's primitive embedding theorem gives uniqueness of the second inclusion [@Nik79, Thm. 1.14.4]. After scaling by $2$, uniqueness of the first reduces to the embedding $U\hookrightarrow U\oplus E_8$: its perpendicular is $E_8$, which determines the embedding up to isometry. Every isometry of $\tdp$ extends to one of $\lkt$ by the gluing and surjectivity results of [@Nik79, Props. 1.5.2, 3.6.3]. Thus an isometry taking one embedded copy of $\ten$ to another extends over the full chain [@AEGS25, proof of Lem. 2.4].
 :::
 
-::: {.construction #cons:fen2-cusp-involutions title="The five cusp folding involutions" defines="cusp folding involution; $\overline{T}_{\mathrm{En}}$; $\overline{T}_{\mathrm{dP}}$; $J$"}
+::: {.construction #cons:fen2-cusp-involutions title="The five cusp folding involutions" defines="cusp folding involution; $\overline{T}_{\mathrm{En}}$; $\overline{T}_{\mathrm{dP}}$; $J$; overline-t-mathrm-dp|$\overline{T}_{\mathrm{dP}}$"}
 
-Let $e\in\ten$ be a primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) vector.
+Let $e\in\ten$ be a @{term:def:primitive-embedding/primitive} @{term:def:orthogonal-complement/isotropic} vector.
 Let $\overline{T}_{\mathrm{En}} = e^\perp/e$ in $\ten$ and $\overline{T}_{\mathrm{dP}} = e^\perp/e$ in $\tdp$, so that $\overline{T}_{\mathrm{En}}\subset\overline{T}_{\mathrm{dP}}$.
-Let $J = -\overline{I}_{\mathrm{En}}$ be the involution of $\overline{T}_{\mathrm{dP}}$ induced by $-\Ien$, whose $(+1)$-eigenspace is $\overline{T}_{\mathrm{En}}$ [@AEGS25, Def. 3.5].
-The five involutions $J$ below are numbered by the $0$-cusps in Sterk's numbering, and the simple roots $\alpha_k$ of the Coxeter--Vinberg diagram $G(\overline{T}_{\mathrm{dP}})$ (@def:coxeter-vinberg-diagram) are numbered as in [@AEGS25, Fig. 5].
+Let $J = -\overline{I}_{\mathrm{En}}$ be the involution of @{term:cons:fen2-cusp-involutions/overline-t-mathrm-dp} induced by $-\Ien$, whose $(+1)$-eigenspace is $\overline{T}_{\mathrm{En}}$ [@AEGS25, Def. 3.5].
+The five involutions $J$ below are numbered by the $0$-cusps in Sterk's numbering, and the simple roots $\alpha_k$ of the @{term:def:coxeter-vinberg-diagram} $G(\overline{T}_{\mathrm{dP}})$ (@def:coxeter-vinberg-diagram) are numbered as in [@AEGS25, Fig. 5].
 
 | Cusp | $\overline{T}_{\mathrm{dP}}$ | Involution $J$ | $\overline{T}_{\mathrm{dP}}^{J=1}$ |
 | --- | --- | --- | --- |
@@ -151,7 +151,7 @@ For each of the five involutions $J$ of $\overline T_{\mathrm{dP}}$ in @cons:fen
 
 At cusp $2$, decompose $\tdp=U(2)\oplus\overline T_{\mathrm{dP}}$ and act trivially on the first factor. At cusp $1$, use $\tdp=U\oplus\overline T_{\mathrm{dP}}$ in the same way. At cusps $3$, $4$, and $5$, $\overline T_{\mathrm{dP}}=U(2)\oplus E_8^2$ has fixed lattice $U\oplus E_8(2)$, and the trivial extension does not have the required fixed lattice.
 
-Write $U=\langle e,f\rangle$, with $e^2=f^2=0$ and $e\cdot f=1$. A section of $\overline T_{\mathrm{dP}}$ into $\ZZ e\oplus\overline T_{\mathrm{dP}}$ is given by $a\in\overline T_{\mathrm{dP}}^*$, sending $x$ to $x+a(x)e$. Its perpendicular in $\tdp$ is $\langle e,2f-2a\rangle$ when $a\notin\overline T_{\mathrm{dP}}$; here $(2f-2a)^2=4a^2$. Choose $a=e'/2$ for a standard isotropic (@def:orthogonal-complement) basis (@def:based-module) vector $e'$ of the $U(2)$ summand of $\overline T_{\mathrm{dP}}$. Its discriminant value is integral, so this perpendicular is $U(2)$. Act by $J$ on the chosen section and trivially on its perpendicular. The resulting fixed lattice is
+Write $U=\langle e,f\rangle$, with $e^2=f^2=0$ and $e\cdot f=1$. A section of $\overline T_{\mathrm{dP}}$ into $\ZZ e\oplus\overline T_{\mathrm{dP}}$ is given by $a\in\overline T_{\mathrm{dP}}^*$, sending $x$ to $x+a(x)e$. Its perpendicular in $\tdp$ is $\langle e,2f-2a\rangle$ when $a\notin\overline T_{\mathrm{dP}}$; here $(2f-2a)^2=4a^2$. Choose $a=e'/2$ for a standard @{term:def:orthogonal-complement/isotropic} @{term:def:based-module} vector $e'$ of the $U(2)$ summand of $\overline T_{\mathrm{dP}}$. Its discriminant value is integral, so this perpendicular is $U(2)$. Act by $J$ on the chosen section and trivially on its perpendicular. The resulting fixed lattice is
 $$
 \tdp^{I=1}\cong U(2)\oplus\overline T_{\mathrm{dP}}^{J=1}
 \cong U\oplus U(2)\oplus E_8(2)=\ten.
@@ -162,26 +162,26 @@ The embedding-chain uniqueness of @lem:enriques-embedding-chain identifies this 
 ::: {.proposition #prop:fen2-folded-coxeter title="Folded Coxeter diagrams of $\fentwo$"}
 
 Let $e$, $\overline{T}_{\mathrm{En}}\subset\overline{T}_{\mathrm{dP}}$ and $J$ be as in @cons:fen2-cusp-involutions.
-The folded diagram $G(\overline{T}_{\mathrm{dP}})^J$ of the Coxeter--Vinberg diagram $G(\overline{T}_{\mathrm{dP}})$ (@def:coxeter-vinberg-diagram) has as nodes the folded vectors $\beta_{[\alpha]}$ (@def:folded-root) of the simple roots $\alpha$ for which these vectors are roots of $\overline{T}_{\mathrm{En}}$ [@AEGS25, Def. 3.7].
+The folded diagram $G(\overline{T}_{\mathrm{dP}})^J$ of the @{term:def:coxeter-vinberg-diagram} $G(\overline{T}_{\mathrm{dP}})$ (@def:coxeter-vinberg-diagram) has as nodes the folded vectors $\beta_{[\alpha]}$ (@def:folded-root) of the simple roots $\alpha$ for which these vectors are roots of $\overline{T}_{\mathrm{En}}$ [@AEGS25, Def. 3.7].
 
-1. Let $\mathfrak{C}$ be a chamber (@cons:chamber-cone) of $W(\Gamma_{\mathrm{dP},e})$ in the positive cone (@not:reflection-groups-sign-convention) of $\overline{T}_{\mathrm{dP}}$ whose intersection with $\overline{T}_{\mathrm{En}}\otimes\RR$ has maximal dimension.
-   Then $\mathfrak{C}^J = \mathfrak{C}\intersect\overline{T}_{\mathrm{En}}\otimes\RR$ is a fundamental chamber of $W(\Gamma_{\mathrm{En},2,e})$, and its Coxeter--Vinberg diagram is $G(\overline{T}_{\mathrm{dP}})^J$ [@AEGS25, Lem. 3.8].
+1. Let $\mathfrak{C}$ be a chamber (@cons:chamber-cone) of $W(\Gamma_{\mathrm{dP},e})$ in the @{term:not:reflection-groups-sign-convention/positive-cone} of $\overline{T}_{\mathrm{dP}}$ whose intersection with $\overline{T}_{\mathrm{En}}\otimes\RR$ has maximal dimension.
+   Then $\mathfrak{C}^J = \mathfrak{C}\intersect\overline{T}_{\mathrm{En}}\otimes\RR$ is a fundamental chamber of $W(\Gamma_{\mathrm{En},2,e})$, and its @{term:def:coxeter-vinberg-diagram} is $G(\overline{T}_{\mathrm{dP}})^J$ [@AEGS25, Lem. 3.8].
 
 2. The five involutions $J$ of @cons:fen2-cusp-involutions give the folded diagrams of the five $0$-cusps, in Sterk's numbering [@AEGS25, Lem. 3.9, Lem. 3.10].
 
-3. These five folded diagrams are precisely the Coxeter--Vinberg diagrams of the reflection groups (@def:reflection-group) $W(\Gamma_{\mathrm{En},2,e})$, for the isotropic vectors (@def:isotropic-subspace) $e\in\ten$ up to $\Gamma_{\mathrm{En},2}$ [@AEGS25, Cor. 3.12].
+3. These five folded diagrams are precisely the @{term:def:coxeter-vinberg-diagram/coxeter--vinberg-diagrams} of the @{term:def:reflection-group/reflection-groups} $W(\Gamma_{\mathrm{En},2,e})$, for the @{term:def:isotropic-subspace/isotropic-vectors} $e\in\ten$ up to $\Gamma_{\mathrm{En},2}$ [@AEGS25, Cor. 3.12].
 :::
 
 ::: {.proof}
 
-The root-folding criterion @lem:root-folding-tdp identifies the folded walls (@not:coxeter-polytope-faces) with root hyperplanes of $\overline T_{\mathrm{En}}$. Intersecting a chamber of the ambient reflection group with $\overline T_{\mathrm{En}}\otimes\RR$ gives the chamber in (1): the hyperplane of $\alpha$ restricts to that of $\alpha+J\alpha$ when $J\alpha\ne\alpha$, and a nonempty wall has negative folded norm. At cusp $2$, the orbit (@def:group-orbit) sums $\alpha_k+\alpha_{20-k}$, $1\le k\le8$, span $E_8(2)$, while $\alpha_{10}$ and the isotropic vector of the diagram relation span an orthogonal $U$ [@AEGS25, proof of Lem. 3.9]. For cusp $1$, the folded diagram contains $\widetilde E_8(2)$: half its null root and the disjoint simple root span $U(2)$ orthogonal to $E_8(2)$. At cusp $3$, the $E_7A_1(2)$ subsystem has index (@def:index) $2$ in $E_8(2)$, while half the null root of $\widetilde A_1(2)$ and its disjoint root span $U$. The diagrams at cusps $4$ and $5$ start from $\widetilde D_8(2)$ and $\widetilde A_7\widetilde A_1(2)$, respectively [@AEGS25, proofs of Lems. 3.9–3.10, printed pp. 594–595].
+The root-folding criterion @lem:root-folding-tdp identifies the folded @{term:not:coxeter-polytope-faces/walls} with root hyperplanes of $\overline T_{\mathrm{En}}$. Intersecting a chamber of the ambient @{term:def:reflection-group} with $\overline T_{\mathrm{En}}\otimes\RR$ gives the chamber in (1): the hyperplane of $\alpha$ restricts to that of $\alpha+J\alpha$ when $J\alpha\ne\alpha$, and a nonempty wall has negative folded norm. At cusp $2$, the @{term:def:group-orbit/orbit} sums $\alpha_k+\alpha_{20-k}$, $1\le k\le8$, span $E_8(2)$, while $\alpha_{10}$ and the @{term:def:isotropic-subspace/isotropic-vector} of the diagram relation span an orthogonal $U$ [@AEGS25, proof of Lem. 3.9]. For cusp $1$, the folded diagram contains $\widetilde E_8(2)$: half its null root and the disjoint simple root span $U(2)$ orthogonal to $E_8(2)$. At cusp $3$, the $E_7A_1(2)$ subsystem has @{term:def:index} $2$ in $E_8(2)$, while half the null root of $\widetilde A_1(2)$ and its disjoint root span $U$. The diagrams at cusps $4$ and $5$ start from $\widetilde D_8(2)$ and $\widetilde A_7\widetilde A_1(2)$, respectively [@AEGS25, proofs of Lems. 3.9–3.10, printed pp. 594–595].
 
-Each $J$ lifts to $\tdp$ by @lem:enriques-folding-lifts, so the five chambers correspond to Enriques cusp reflection groups. Sterk's classification gives exactly five $0$-cusps [@Ste91, §4.3]; hence the list is exhaustive [@AEGS25, proof of Cor. 3.12].
+Each $J$ lifts to $\tdp$ by @lem:enriques-folding-lifts, so the five chambers correspond to Enriques cusp @{term:def:reflection-group/reflection-groups}. Sterk's classification gives exactly five $0$-cusps [@Ste91, §4.3]; hence the list is exhaustive [@AEGS25, proof of Cor. 3.12].
 :::
 
 ::: {#rmk:archived-diagram-symmetries .remark title="The diagram symmetries in the archived computation"}
 
-The $22$ nodes of the $(18,2,0)_1$ diagram in @fig-k3-cusp-18-2-0-vinberg are numbered $v_1,\ldots,v_{22}$, where $v_i=\alpha_{i-1}$ in the canonical root coordinates. Its diagram automorphism group is the dihedral group $D_4$, generated by the following permutations:
+The $22$ nodes of the $(18,2,0)_1$ diagram in @fig-k3-cusp-18-2-0-vinberg are numbered $v_1,\ldots,v_{22}$, where $v_i=\alpha_{i-1}$ in the canonical root coordinates. Its diagram @{term:def:endomorphism-monoid/automorphism-group} is the dihedral group $D_4$, generated by the following permutations:
 $$
 \begin{aligned}
 \rho={}&(5,9,13,1)(6,10,14,2)(7,11,15,3)\\
@@ -197,12 +197,12 @@ d={}&(1,9)(2,8)(3,7)(4,6)(10,16)(11,15)(12,14)(17,19),\\
 h={}&(1,5)(2,4)(6,16)(7,15)(8,14)(9,13)(10,12)(17,18)(19,20)(21,22).
 \end{aligned}
 $$
-The generators preserve the norm marks and all $25$ weighted edges of the canonical diagram. The archive's geometric labels for the direction of $\rho$ and the intended lattice involutions were left under review; the cusp foldings above use the lattice involutions of [@AEGS25, Lems. 3.9–3.10, printed p. 594].
+The generators preserve the norm marks and all $25$ weighted edges of the canonical diagram. The archive's geometric labels for the direction of $\rho$ and the intended @{term:def:lattice-involutions-k3/lattice-involutions} were left under review; the cusp foldings above use the @{term:def:lattice-involutions-k3/lattice-involutions} of [@AEGS25, Lems. 3.9–3.10, printed p. 594].
 :::
 
 ### Root coordinates behind the cusp diagrams
 
-The archived coordinate calculation uses the negative definite $E_8$ root basis
+The archived coordinate calculation uses the @{term:def:definiteness/negative-definite} $E_8$ root basis
 $\alpha_1,\ldots,\alpha_8$ and a second copy $\alpha'_1,\ldots,\alpha'_8$.
 Write $\bar\alpha_i$ and $\bar\alpha'_i$ for their pairing-dual bases,
 and let $e\cdot f=1$ in $U$ and $e'\cdot f'=2$ in $U(2)$.
@@ -244,7 +244,7 @@ The corrected lists agree with the root construction in
 $22$-root diagram and all $171$ pairings of the $19$-root diagram
 against [@AEGS25, Fig. 5] (`computations/reports/sterk_figure5_adjacency.py`).
 
-For cusp $1$, the first seven folded roots are the paired simple roots
+For cusp $1$, the first seven @{term:def:folded-root/folded-roots} are the paired simple roots
 $\alpha_i+\alpha'_i$ for $i=1,3,4,5,6,7,8$. The next two are
 $v_2+v_{10}=2e'+2f'+\bar\alpha_1+\bar\alpha'_1+\bar\alpha_8+\bar\alpha'_8$
 and $v_{17}+v_{19}=2e'+\bar\alpha_8+\bar\alpha'_8$.

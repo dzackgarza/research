@@ -1,17 +1,17 @@
 # Determinant and spinor norm {#sec-lattice-spinor-norm}
 
-::: {.definition #def:spinor-norm title="Determinant and spinor-norm exact sequences" defines="$s_w$; normalized spinor norm; $\spinornorm_F$; $\SO(V)$; $\Theta_F(V)$"}
+::: {.definition #def:spinor-norm title="Determinant and spinor-norm exact sequences" defines="$s_w$; normalized spinor norm; $\spinornorm_F$; $\SO(V)$; $\Theta_F(V)$; normalized-spinor-norms|normalized spinor norms"}
 
-Let $F$ be a field of characteristic different from $2$, and let $(V,\beta)$ be a finite-dimensional nondegenerate (@def:polarization) symmetric $F$-bilinear space.
+Let $F$ be a field of characteristic different from $2$, and let $(V,\beta)$ be a finite-dimensional @{term:def:polarization/nondegenerate} symmetric $F$-bilinear space.
 For anisotropic $w\in V$, define the reflection
 $$
 s_w(x)
 \definedas
 x-2\frac{\beta(x,w)}{\beta(w,w)}w.
 $$
-By the Cartan--Dieudonné theorem, these reflections generate the group (@def:group) $\Orth(V)$ [@Mei13, Theorem 1.1].
+By the Cartan--Dieudonné theorem, these reflections generate the @{term:def:group/group} $\Orth(V)$ [@Mei13, Theorem 1.1].
 
-The normalized spinor norm is
+The @{term:def:spinor-norm/normalized-spinor-norm} is
 $$
 \spinornorm_F\colon
 \Orth(V)
@@ -24,7 +24,7 @@ $$
 =
 \left[-\frac{\beta(w,w)}2\right].
 $$
-Define $\SO(V)$ and $\Theta_F(V)$ by the short exact sequences (@def:exact-complex)
+Define $\SO(V)$ and $\Theta_F(V)$ by the @{term:def:exact-complex/short-exact-sequences}
 $$
 1
 \too
@@ -50,7 +50,7 @@ $$
 $$
 :::
 
-::: {.definition #def:lattice-spinor-kernels title="Spinor kernels of an integral lattice" defines="spinor kernel of an integral lattice; $\SO_F(L)$; $\Theta_F(L)$; $\Orth^+(L)$"}
+::: {.definition #def:lattice-spinor-kernels title="Spinor kernels of an integral lattice" defines="spinor kernel of an integral lattice; $\SO_F(L)$; $\Theta_F(L)$; $\Orth^+(L)$; so-f-l|$\SO_F(L)$"}
 
 Let $L$ be an integral lattice and let $F$ be a field equipped with a ring morphism
 $$
@@ -60,7 +60,7 @@ Scalar extension induces
 $$
 \Orth(L)\too\Orth(L_F).
 $$
-Composing with determinant and spinor norm (@not:lattice-basic-invariants) (@def:spinor-norm) defines short exact sequences (@def:exact-complex)
+Composing with determinant and spinor @{term:not:lattice-basic-invariants} (@def:spinor-norm) defines @{term:def:exact-complex/short-exact-sequences}
 $$
 1
 \too
@@ -85,15 +85,15 @@ $$
 1.
 $$
 
-Define
+Define @{term:def:lattice-spinor-kernels/so-f-l} as follows:
 $$
 \Orth^+(L)\definedas\Theta_\bR(L).
 $$
 :::
 
-::: {.convention #conv:spinor-positive-subgroup title="Spinor-positive subgroups" defines="spinor-positive subgroup; $G^+$; $\SO^+(L)$; $\widetilde\Orth^+(L)$"}
+::: {.convention #conv:spinor-positive-subgroup title="Spinor-positive subgroups" defines="spinor-positive subgroup; $G^+$; $\SO^+(L)$; $\widetilde\Orth^+(L)$; spinor-positive-subgroups|spinor-positive subgroups; g|$G^+$"}
 
-For a subgroup $G\le\Orth(L)$, define $G^+$ by the pullback
+For a subgroup $G\le\Orth(L)$, define @{term:conv:spinor-positive-subgroup/g} by the pullback
 
 \begin{tikzcd}
 G^+ \arrow[r] \arrow[d] \arrow[dr,phantom,very near start,"\lrcorner"] & G \arrow[d] \\
@@ -112,7 +112,7 @@ which is also the case $G=\Orth^+(L)$ of @conv:stable-subgroup.
 
 ::: {.lemma #lem:minus-identity-spinor-norm title="The spinor norm of $-\id$"}
 
-Let $L$ be a lattice of signature (@def:signature) $(p,q)$. Then
+Let $L$ be a lattice of @{term:def:signature} $(p,q)$. Then
 $$
 \spinornorm_\bR(-\id_L) = [(-1)^p],
 $$
@@ -122,7 +122,7 @@ and consequently $-\id_L\in\Orth^+(L)$ exactly when $p$ is even.
 ::: {.proof}
 
 Since $\bR^*/(\bR^*)^2=\theset{\pm1}$ and $2>0$, the class $[(-1)^p/2^{p+q}]$ is $[(-1)^p]$.
-Diagonalising $L_\bR$ presents it as $\generators{1}^p\perp\generators{-1}^q$ with orthogonal basis (@def:based-module) $f_1,\dots,f_{p+q}$, and $-\id_L=s_{f_1}\circ\cdots\circ s_{f_{p+q}}$.
+Diagonalising $L_\bR$ presents it as $\generators{1}^p\perp\generators{-1}^q$ with orthogonal @{term:def:based-module} $f_1,\dots,f_{p+q}$, and $-\id_L=s_{f_1}\circ\cdots\circ s_{f_{p+q}}$.
 Multiplicativity of $\spinornorm_\bR$ over the composition and $\spinornorm_\bR(s_w)=[-\beta(w,w)/2]$ give
 $$
 \spinornorm_\bR(-\id_L)
@@ -134,11 +134,11 @@ which is $[(-1)^p]$.
 
 ::: {.proposition #prop:spinor-plus-cone-components title="$\Orth^+$ in signature $(1,n)$ preserves each component of the positive cone"}
 
-Let $L$ be a lattice of signature (@def:signature) $(1,n)$ and let
+Let $L$ be a lattice of @{term:def:signature} $(1,n)$ and let
 $$
 C(L)\definedas\theset{x\in L\otimes\bR \st x^2>0}
 $$
-be its positive cone (@not:reflection-groups-sign-convention), which has two components.
+be its @{term:not:reflection-groups-sign-convention/positive-cone}, which has two components.
 Then $\Orth^+(L)=\Theta_\bR(L)$ is the subgroup of $\Orth(L)$ preserving each component of $C(L)$.
 :::
 
@@ -155,7 +155,7 @@ By the Cartan--Dieudonné theorem [@Mei13, Theorem 1.1] the reflections generate
 ## Orientation classes of a real quadratic space {#sec-orientation-classes}
 
 Throughout this section $(V,\beta)$ is a finite-dimensional nondegenerate symmetric $\bR$-bilinear space of signature $(p,q)$ in the sense of @def:signature.
-Write $\Gr^+(V)$ for the set of $p$-dimensional subspaces of $V$ on which $\beta$ is positive definite, topologized as a subset of the Grassmannian of $p$-planes in $V$, and write
+Write $\Gr^+(V)$ for the set of $p$-dimensional subspaces of $V$ on which $\beta$ is @{term:def:definiteness/positive-definite}, topologized as a subset of the Grassmannian of $p$-planes in $V$, and write
 $$
 \widetilde\Gr^+(V)\too\Gr^+(V)
 $$
@@ -166,25 +166,25 @@ When the form must be named, these spaces are written $\Gr^+(V,\beta)$ and $\wid
 
 ::: {.lemma #lem:positive-grassmannian title="Maximal positive-definite subspaces form a contractible space"}
 
-Let $W_0\in\Gr^+(V)$, and let $\pi_{W_0}\colon V\to W_0$ be the projection with kernel (@def:kernel-cokernel) $W_0^\perp$.
+Let $W_0\in\Gr^+(V)$, and let $\pi_{W_0}\colon V\to W_0$ be the projection with @{term:def:kernel-cokernel} $W_0^\perp$.
 
-1. For every $W\in\Gr^+(V)$, the restriction $\pi_{W_0}|_W\colon W\to W_0$ is an isomorphism (@def:isomorphism-of-objects).
+1. For every $W\in\Gr^+(V)$, the restriction $\pi_{W_0}|_W\colon W\to W_0$ is an @{term:def:isomorphism-of-objects/isomorphism}.
 2. The space $\Gr^+(V)$ is contractible, and $\widetilde\Gr^+(V)$ has exactly two connected components.
 3. Two points $(W,o)$ and $(W',o')$ of $\widetilde\Gr^+(V)$ lie in the same component exactly when $\pi_W|_{W'}\colon W'\to W$ carries $o'$ to $o$.
 :::
 
 ::: {.proof}
 
-By @thm:sylvester, $\beta$ is negative definite (@def:definiteness) on $W_0^\perp$.
+By @thm:sylvester, $\beta$ is @{term:def:definiteness/negative-definite} on $W_0^\perp$.
 A vector of $W\cap W_0^\perp$ has both nonnegative and nonpositive square, so it is zero; since $\dim W=\dim W_0$, this proves (1).
 
 By (1), every $W\in\Gr^+(V)$ is the graph of a unique linear map $\phi_W\colon W_0\to W_0^\perp$.
-The graph of $\phi$ is positive definite (@def:definiteness) exactly when
+The graph of $\phi$ is @{term:def:definiteness/positive-definite} exactly when
 $$
 -\beta(\phi x,\phi x)<\beta(x,x)
 \qquad\text{for all }0\neq x\in W_0,
 $$
-which says that $\phi$ has operator norm (@def:operator-norm) (@not:lattice-basic-invariants) less than $1$ for the Euclidean norms $\beta|_{W_0}$ and $-\beta|_{W_0^\perp}$.
+which says that $\phi$ has @{term:def:operator-norm} (@not:lattice-basic-invariants) less than $1$ for the Euclidean norms $\beta|_{W_0}$ and $-\beta|_{W_0^\perp}$.
 The map $W\mapsto\phi_W$ is therefore a homeomorphism from $\Gr^+(V)$ onto an open ball of $\Hom_\bR(W_0,W_0^\perp)$.
 A covering of a contractible space is trivial, so $\widetilde\Gr^+(V)$ has two components, and they are exchanged by $(W,o)\mapsto(W,-o)$.
 
@@ -195,33 +195,33 @@ It equals $+1$ on the diagonal (@def:polarization-functors) and changes sign whe
 Hence $c=+1$ exactly on the two components of the product that meet the diagonal.
 :::
 
-::: {.definition #def:orientation-classes title="Orientation classes of maximal positive-definite subspaces" defines="positive orientation class; negative orientation class"}
+::: {.definition #def:orientation-classes title="Orientation classes of maximal positive-definite subspaces" defines="positive orientation class; negative orientation class; positive-orientation-classes|positive orientation classes; negative-orientation-classes|negative orientation classes"}
 
-The two components of $\widetilde\Gr^+(V)$ are the *positive orientation classes* of $V$.
+The two components of $\widetilde\Gr^+(V)$ are the @{term:def:orientation-classes/positive-orientation-classes} of $V$.
 An isometry $g\in\Orth(V)$ *preserves the positive orientation classes* when it maps each of them to itself.
-The *negative orientation classes* of $V$ are the positive orientation classes of the twist $V(-1)$ of @def:form-twist, under the equality $\Orth(V)=\Orth(V(-1))$.
+The @{term:def:orientation-classes/negative-orientation-classes} of $V$ are the @{term:def:orientation-classes/positive-orientation-classes} of the twist $V(-1)$ of @def:form-twist, under the equality $\Orth(V)=\Orth(V(-1))$.
 :::
 
 ::: {.lemma #lem:orientation-classes-action title="The action of $\Orth(V)$ on the positive orientation classes"}
 
-1. For every $W\in\Gr^+(V)$, an isometry $g\in\Orth(V)$ preserves the positive orientation classes (@def:orientation-classes) exactly when
+1. For every $W\in\Gr^+(V)$, an isometry $g\in\Orth(V)$ preserves the @{term:def:orientation-classes/positive-orientation-classes} exactly when
 $$
 \det\qty{\pi_W\circ g|_W\colon W\too W}>0.
 $$
-2. The isometries that preserve the positive orientation classes form a subgroup of $\Orth(V)$ of index (@def:index) at most $2$, and this subgroup contains $\Orth(V)^\circ$.
-3. If $p=0$, then every $g\in\Orth(V)$ preserves the positive orientation classes.
+2. The isometries that preserve the @{term:def:orientation-classes/positive-orientation-classes} form a subgroup of $\Orth(V)$ of @{term:def:index} at most $2$, and this subgroup contains $\Orth(V)^\circ$.
+3. If $p=0$, then every $g\in\Orth(V)$ preserves the @{term:def:orientation-classes/positive-orientation-classes}.
 :::
 
 ::: {.proof}
 
-An isometry $g$ maps a maximal positive-definite subspace (@def:maximal-positive-definite-subspace) $W$ with orientation (@def:free-module-orientation) $o$ to the maximal positive-definite subspace $gW$ with orientation $g_*o$.
+An isometry $g$ maps a @{term:def:maximal-positive-definite-subspace/maximal-positive-definite-subspace-dc8bdee} $W$ with @{term:def:free-module-orientation/orientation} $o$ to the @{term:def:maximal-positive-definite-subspace/maximal-positive-definite-subspace-dc8bdee} $gW$ with orientation $g_*o$.
 This is an action of $\Orth(V)$ on $\widetilde\Gr^+(V)$ by homeomorphisms, so $\Orth(V)$ acts on the two-element set of components.
 
 For (1), let $o$ be an orientation of $W$.
 By @lem:positive-grassmannian (3), the points $(gW,g_*o)$ and $(W,o)$ lie in the same component exactly when $\pi_W|_{gW}$ carries $g_*o$ to $o$, that is, when the automorphism $\pi_W\circ g|_W$ of $W$ preserves $o$.
 An automorphism of a real vector space preserves an orientation exactly when its determinant is positive.
 
-For (2), the subgroup is the kernel (@def:kernel-cokernel) of the action on the two-element set of components, so its index is at most $2$.
+For (2), the subgroup is the @{term:def:kernel-cokernel} of the action on the two-element set of components, so its index is at most $2$.
 For fixed $W$, the determinant in (1) is a continuous function of $g$, so the subgroup is open and closed in $\Orth(V)$; it contains $\id$, and hence it contains the connected component $\Orth(V)^\circ$.
 
 For (3), if $p=0$ then $W=0$ is the only point of $\Gr^+(V)$, and $\pi_W\circ g|_W$ is the identity of the zero space, of determinant $1$.
@@ -231,15 +231,15 @@ For (3), if $p=0$ then $W=0$ is the only point of $\Gr^+(V)$, and $\pi_W\circ g|
 
 Identify $\bR^\times/(\bR^\times)^2$ with $\theset{\pm1}$.
 
-1. An isometry $g\in\Orth(V)$ satisfies $\spinornorm_\bR(g)=+1$ exactly when $g$ preserves the positive orientation classes (@def:orientation-classes) of $V$.
-2. For $g\in\Orth(V)=\Orth(V(-1))$, the real spinor norm (@not:lattice-basic-invariants) (@def:spinor-norm) of $g$ as an isometry of $V(-1)$ is $\det(g)\,\spinornorm_\bR(g)$. It is $+1$ exactly when $g$ preserves the negative orientation classes (@def:orientation-classes) of $V$.
+1. An isometry $g\in\Orth(V)$ satisfies $\spinornorm_\bR(g)=+1$ exactly when $g$ preserves the @{term:def:orientation-classes/positive-orientation-classes} of $V$.
+2. For $g\in\Orth(V)=\Orth(V(-1))$, the real spinor @{term:not:lattice-basic-invariants} (@def:spinor-norm) of $g$ as an isometry of $V(-1)$ is $\det(g)\,\spinornorm_\bR(g)$. It is $+1$ exactly when $g$ preserves the @{term:def:orientation-classes/negative-orientation-classes} of $V$.
 3. If $V=V_1\perp V_2$ and $g_i\in\Orth(V_i)$, then $\spinornorm_\bR(g_1\oplus g_2)=\spinornorm_\bR(g_1)\,\spinornorm_\bR(g_2)$.
-4. If $L$ is a lattice with $L_\bR=V$, then $\Orth^+(L)$ is the subgroup of $\Orth(L)$ of isometries that preserve the positive orientation classes of $V$, and $\Orth^+(L(-1))$ is the subgroup of isometries that preserve the negative orientation classes of $V$.
+4. If $L$ is a lattice with $L_\bR=V$, then $\Orth^+(L)$ is the subgroup of $\Orth(L)$ of isometries that preserve the @{term:def:orientation-classes/positive-orientation-classes} of $V$, and $\Orth^+(L(-1))$ is the subgroup of isometries that preserve the @{term:def:orientation-classes/negative-orientation-classes} of $V$.
 :::
 
 ::: {.proof}
 
-For (1), the action on the two positive orientation classes is a group (@def:group) morphism $\Orth(V)\to\theset{\pm1}$ (@lem:orientation-classes-action (2)), and so is $\spinornorm_\bR$.
+For (1), the action on the two @{term:def:orientation-classes/positive-orientation-classes} is a @{term:def:group/group} morphism $\Orth(V)\to\theset{\pm1}$ (@lem:orientation-classes-action (2)), and so is $\spinornorm_\bR$.
 The reflections generate $\Orth(V)$ [@Mei13, Theorem 1.1], so it suffices to compare the two morphisms on a reflection $s_w$.
 If $\beta(w,w)>0$, choose $W\in\Gr^+(V)$ containing $w$.
 Then $s_w$ preserves $W$ and acts on it with determinant $-1$, so $s_w(W,o)=(W,-o)$ and $s_w$ exchanges the two classes; also $\spinornorm_\bR(s_w)=[-\beta(w,w)/2]=-1$ (@def:spinor-norm).
@@ -274,11 +274,11 @@ $$
 
 Put $V\definedas L_\bR$.
 
-(1) If $p=0$, then every $g\in\Orth(V)$ preserves the positive orientation classes (@def:orientation-classes) by @lem:orientation-classes-action (3), so $\Orth^+(L)=\Orth(L)$ by @prop:spinor-norm-orientation-classes (4).
+(1) If $p=0$, then every $g\in\Orth(V)$ preserves the @{term:def:orientation-classes/positive-orientation-classes} by @lem:orientation-classes-action (3), so $\Orth^+(L)=\Orth(L)$ by @prop:spinor-norm-orientation-classes (4).
 
-(2) If $q=0$, then $V(-1)$ has signature $(0,p)$, and @lem:orientation-classes-action (3) for $V(-1)$ shows that every $g\in\Orth(V)$ preserves the negative orientation classes (@def:orientation-classes) of $V$.
+(2) If $q=0$, then $V(-1)$ has signature $(0,p)$, and @lem:orientation-classes-action (3) for $V(-1)$ shows that every $g\in\Orth(V)$ preserves the @{term:def:orientation-classes/negative-orientation-classes} of $V$.
 By @prop:spinor-norm-orientation-classes (2), $\det(g)\,\spinornorm_\bR(g)=+1$, so $\spinornorm_\bR(g)=\det(g)$ for every $g\in\Orth(V)$.
-The kernel (@def:kernel-cokernel) of $\det$ on $\Orth(L)$ is $\SO_\bR(L)$ (@def:lattice-spinor-kernels).
+The @{term:def:kernel-cokernel} of $\det$ on $\Orth(L)$ is $\SO_\bR(L)$ (@def:lattice-spinor-kernels).
 :::
 
 ::: {.lemma #lem:spinor-determinant-identity-component title="The common kernel of the determinant and the real spinor norm is the identity component"}
@@ -290,17 +290,17 @@ $$
 
 ::: {.proof}
 
-By @prop:spinor-norm-orientation-classes (1) and (2), an isometry lies in $\SO(V)\cap\Theta_\bR(V)$ exactly when it preserves both the positive and the negative orientation classes (@def:orientation-classes) of $V$.
+By @prop:spinor-norm-orientation-classes (1) and (2), an isometry lies in $\SO(V)\cap\Theta_\bR(V)$ exactly when it preserves both the positive and the @{term:def:orientation-classes/negative-orientation-classes} of $V$.
 The inclusion $\supseteq$ is therefore @lem:orientation-classes-action (2) for $V$ and for $V(-1)$.
 Let $g\in\SO(V)\cap\Theta_\bR(V)$, fix $W\in\Gr^+(V)$, and let $\phi\colon W\to W^\perp$ be the linear map whose graph is $gW$ (@lem:positive-grassmannian).
 For $t\in[0,1]$ let $W_t$ be the graph of $t\phi$; it lies in $\Gr^+(V)$, and $W_t^\perp$ is the graph of $t\phi^*\colon W^\perp\to W$, where $\beta(\phi x,y)=-\beta(x,\phi^*y)$.
-Choose bases (@def:based-module) of $W$ and of $W^\perp$ that are orthonormal for $\beta$ and for $-\beta$.
+Choose @{term:def:based-module/bases} of $W$ and of $W^\perp$ that are orthonormal for $\beta$ and for $-\beta$.
 Applying the Gram--Schmidt process to their images under $x\mapsto x+t\phi x$ and $y\mapsto y+t\phi^*y$ gives bases of $W_t$ and of $W_t^\perp$, orthonormal for $\beta$ and for $-\beta$, that depend continuously on $t$.
 Let $h_t\in\Orth(V)$ carry the chosen bases to these.
 Then $h_0=\id$, so $h_1\in\Orth(V)^\circ$, and $h_1W=gW$.
 
 The isometry $h_1^{-1}g$ lies in $\SO(V)\cap\Theta_\bR(V)$ and preserves $W$ and $W^\perp$; write it as $a\oplus b$ with $a\in\Orth(W)$ and $b\in\Orth(W^\perp)$.
-On the positive-definite space $W$ every reflection has real spinor norm (@not:lattice-basic-invariants) (@def:spinor-norm) $-1$ and determinant $-1$, so $\spinornorm_\bR(a)=\det a$.
+On the positive-definite space $W$ every reflection has real spinor @{term:not:lattice-basic-invariants} (@def:spinor-norm) $-1$ and determinant $-1$, so $\spinornorm_\bR(a)=\det a$.
 On the negative-definite space $W^\perp$ every reflection has real spinor norm $+1$, so $\spinornorm_\bR(b)=+1$.
 By @prop:spinor-norm-orientation-classes (3),
 $$
@@ -308,5 +308,5 @@ $$
 \qquad
 \det b=\det(h_1^{-1}g)\,(\det a)^{-1}=1.
 $$
-The group (@def:group) $\SO(W)\times\SO(W^\perp)$ is connected, so $h_1^{-1}g\in\Orth(V)^\circ$, and therefore $g\in\Orth(V)^\circ$.
+The @{term:def:group/group} $\SO(W)\times\SO(W^\perp)$ is connected, so $h_1^{-1}g\in\Orth(V)^\circ$, and therefore $g\in\Orth(V)^\circ$.
 :::

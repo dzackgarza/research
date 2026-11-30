@@ -8,7 +8,7 @@ $\gcd(a,b,c)=1$. Proper equivalence uses changes of variables in
 $\operatorname{SL}_2(\mathbb Z)$.
 
 For positive nonsquare $D\equiv0,1\pmod4$, let $h^+(D)$ count these proper
-equivalence classes. The discriminants in this definition include those of
+@{term:def:equivalence-relation/equivalence-classes}. The discriminants in this definition include those of
 nonmaximal quadratic orders.
 
 ## Average bound
@@ -22,7 +22,7 @@ h^+(D)
 $$
 
 The proof uses bounds for the frequency of small fundamental solutions of
-Pell equations. The source relates the proper class number to the least
+Pell equations. The source relates the proper @{term:def:genus/class-number} to the least
 totally positive unit $\eta_D^+$ of the order of discriminant $D$ by
 
 $$
@@ -50,8 +50,8 @@ supply their representatives or their equivalence decisions.
 
 The class-number formula also explains the role of Pell equations: with $D$
 and $L(1,\chi_D)$ fixed, a larger regulator $\log\eta_D^+$ gives a smaller
-class number. It does not turn a numerical approximation to the regulator or
-the $L$-value into an exact class number without adequate error bounds.
+@{term:def:genus/class-number}. It does not turn a numerical approximation to the regulator or
+the $L$-value into an exact @{term:def:genus/class-number} without adequate error bounds.
 
 ## SageMath conventions
 

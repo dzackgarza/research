@@ -2,10 +2,10 @@
 
 Let $R$ be a Dedekind domain with fraction field $K$; the main case is $R=\bZ$ and $K=\bQ$.
 
-::: {.definition #def:lattice title="Lattices" defines="$R$-lattice; $\mathbf{Lat}_R$; $\mathbf{Lat}_R^{\mathrm{nd}}$"}
+::: {.definition #def:lattice title="Lattices" defines="$R$-lattice; $\mathbf{Lat}_R$; $\mathbf{Lat}_R^{\mathrm{nd}}$; lattice|lattice"}
 
-An $R$-*lattice* is a bilinear module $(L,R,\beta_L)$ whose underlying $R$-module is finitely generated projective (@def:finitely-generated-projective-module).
-Write $\mathbf{Lat}_R\hookrightarrow\mathcal B_{R,R}$ for the replete full subcategory (@def:property-structure-stuff) of @def:form-categories on these objects, and $\mathbf{Lat}_R^{\mathrm{nd}}\hookrightarrow\mathbf{Lat}_R$ for the replete full subcategory cut out by nondegeneracy in @def:polarization.
+An @{term:def:lattice} is a bilinear module $(L,R,\beta_L)$ whose underlying $R$-module is @{term:def:finitely-generated-projective-module}.
+Write $\mathbf{Lat}_R\hookrightarrow\mathcal B_{R,R}$ for the @{term:def:property-structure-stuff/replete-full-subcategory} of @def:form-categories on these objects, and $\mathbf{Lat}_R^{\mathrm{nd}}\hookrightarrow\mathbf{Lat}_R$ for the replete full subcategory cut out by nondegeneracy in @def:polarization.
 :::
 
 
@@ -41,19 +41,19 @@ since $\bR$ is flat over $\bZ$.
 
 
 
-::: {.definition #def:even-lattice title="Even lattices" defines="even lattice; plural|even lattices; initial|Even lattice; symbol|$\mathbf{EvenLat}_R$"}
+::: {.definition #def:even-lattice title="Even lattices" defines="even lattice; plural|even lattices; initial|Even lattice; symbol|$\mathbf{EvenLat}_R$; even|even"}
 
 An $R$-lattice $L$ is an @term:def:even-lattice when $\beta_L$ is even in the sense of @def:even-bilinear-form.
-Write $\mathbf{EvenLat}_R\hookrightarrow\mathbf{Lat}_R$ for the corresponding replete full subcategory (@def:property-structure-stuff).
+Write $\mathbf{EvenLat}_R\hookrightarrow\mathbf{Lat}_R$ for the corresponding @{term:def:property-structure-stuff/replete-full-subcategory}.
 :::
 
 
 
 ## Classification by signature {#sec-lattice-signature}
 
-::: {.definition #def:signature-subcategories title="Signature subcategories" defines="signature subcategory; $\mathbf{Lat}_R^{\underline s}$; $\mathbf{Def}_{\bZ}^{+}$; $\mathbf{Def}_{\bZ}^{-}$; $\mathbf{Def}_{\bZ}$; $\mathbf{Indef}_{\bZ}$; $\mathbf{Hyp}_{\bZ}$"}
+::: {.definition #def:signature-subcategories title="Signature subcategories" defines="signature subcategory; $\mathbf{Lat}_R^{\underline s}$; $\mathbf{Def}_{\bZ}^{+}$; $\mathbf{Def}_{\bZ}^{-}$; $\mathbf{Def}_{\bZ}$; $\mathbf{Indef}_{\bZ}$; $\mathbf{Hyp}_{\bZ}$; mathbf-def-bz|$\mathbf{Def}_{\bZ}^{-}$"}
 
-For a signature tuple $\underline s=(s_\sigma)_{\sigma\in\Sigma_\infty(R)}$ of @def:signature, let $\mathbf{Lat}_R^{\underline s}\hookrightarrow\mathbf{Lat}_R$ be the replete full subcategory (@def:property-structure-stuff) of lattices with signature tuple $\underline s$.
+For a signature tuple $\underline s=(s_\sigma)_{\sigma\in\Sigma_\infty(R)}$ of @def:signature, let $\mathbf{Lat}_R^{\underline s}\hookrightarrow\mathbf{Lat}_R$ be the @{term:def:property-structure-stuff/replete-full-subcategory} of lattices with signature tuple $\underline s$.
 
 For $R=\bZ$, define
 $$
@@ -89,13 +89,13 @@ $$
 \isoto
 \mathbf{Def}_{\bZ}^{-}.
 $$
-The root lattices are objects of $\mathbf{Def}_{\bZ}^{-}$.
+The root lattices are objects of @{term:def:signature-subcategories/mathbf-def-bz}.
 :::
 
-::: {.definition #def:metric-dual title="Metric $I$-duals" defines="metric $I$-dual; $L^{\\# I}$; $I$-integral structure; $\eta_{L,I}$; $I$-integral lattice; $A_L^{\\# I}$; $L^{\\#}$; $\iota_L$; $A_L^{\\sharp}$"}
+::: {.definition #def:metric-dual title="Metric $I$-duals" defines="metric $I$-dual; $L^{\\# I}$; $I$-integral structure; $\eta_{L,I}$; $I$-integral lattice; $A_L^{\\# I}$; $L^{\\#}$; $\iota_L$; $A_L^{\\sharp}$; i--integral-structure|$I$-integral structure"}
 
 Let $L\in\mathbf{Lat}_R^{\mathrm{nd}}$ and let $I\injects K$ be a nonzero fractional ideal.
-The coefficient exact (@def:exact-complex) sequence is
+The coefficient @{term:def:exact-complex/exact} sequence is
 $$
 0\too I\too K\too K/I\too0
 $$ {#eq-metric-dual-coefficients}
@@ -123,7 +123,7 @@ L_K
 \isoto
 \Hom_R(L,K).
 $$
-The *metric $I$-dual* $L^{\# I}$ is the pullback
+The @{term:def:metric-dual} $L^{\# I}$ is the pullback
 
 \begin{tikzcd}
 L^{\# I} \arrow[r] \arrow[d] &
@@ -132,7 +132,7 @@ L_K \arrow[d,"\beta_{L_K}^{\sharp}"] \\
 \Hom_R(L,K)
 \end{tikzcd}
 
-An *$I$-integral structure* on $L$ is the unique morphism $\eta_{L,I}\colon L\too L^{\# I}$ in $R\text{-}\mathbf{Mod}$ making
+An @{term:def:metric-dual/i--integral-structure} on $L$ is the unique morphism $\eta_{L,I}\colon L\too L^{\# I}$ in $R\text{-}\mathbf{Mod}$ making
 
 \begin{tikzcd}
 & L^{\# I} \arrow[d] \\
@@ -162,22 +162,22 @@ A_L^\sharp\definedas A_L^{\# R}.
 $$
 :::
 
-::: {.definition #def:unimodular title="$I$-modular and unimodular lattices" defines="$I$-modular lattice; $\mathbf{ModLat}_{R,I}$; unimodular lattice; $\mathbf{Unimod}_R$"}
+::: {.definition #def:unimodular title="$I$-modular and unimodular lattices" defines="$I$-modular lattice; $\mathbf{ModLat}_{R,I}$; unimodular lattice; $\mathbf{Unimod}_R$; unimodular-lattices|unimodular lattices; i--modular|$I$-modular"}
 
-An $I$-integral lattice $L$ is *$I$-modular* when $A_L^{\# I}=0$.
-Equivalently, its defining exact (@def:exact-complex) sequence is
+An $I$-integral lattice $L$ is @{term:def:unimodular/i--modular} when $A_L^{\# I}=0$.
+Equivalently, its defining @{term:def:exact-complex/exact} sequence is
 $$
 0\too L\xrightarrow{\eta_{L,I}}L^{\# I}\too0.
 $$
-Write $\mathbf{ModLat}_{R,I}\hookrightarrow\mathbf{Lat}_R^{\mathrm{nd}}$ for the replete full subcategory (@def:property-structure-stuff) of $I$-modular lattices.
+Write $\mathbf{ModLat}_{R,I}\hookrightarrow\mathbf{Lat}_R^{\mathrm{nd}}$ for the @{term:def:property-structure-stuff/replete-full-subcategory} of $I$-modular lattices.
 For $I=R$ set $\mathbf{Unimod}_R\definedas\mathbf{ModLat}_{R,R}$.
 :::
 
 
-::: {.definition #def:discriminant title="Bilinear and quadratic discriminant forms" defines="$j_{b,L}$; $\boldsymbol\iota_L$; bilinear discriminant form; $A_L$; $\bar{\beta}_L$; $J_L$; $q_L$; quadratic discriminant form; $A_{L,q}$"}
+::: {.definition #def:discriminant title="Bilinear and quadratic discriminant forms" defines="$j_{b,L}$; $\boldsymbol\iota_L$; bilinear discriminant form; $A_L$; $\bar{\beta}_L$; $J_L$; $q_L$; quadratic discriminant form; $A_{L,q}$; quadratic-discriminant-forms|quadratic discriminant forms"}
 
 Let $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$ be integral.
-Let $N_b(L)=\exp\qty{A_L^\sharp}$ be the bilinear denominator of @def:lattice-level.
+Let $N_b(L)=\exp\qty{A_L^\sharp}$ be the @{term:def:lattice-level/bilinear-denominator} of @def:lattice-level.
 The restricted pairing has value module $\tfrac1{N_b(L)}\bZ$:
 $$
 L^\#\tensor_{\bZ}L^\#
@@ -193,7 +193,7 @@ $$
 \definedas
 (\iota_L,j_{b,L})
 $$
-is a morphism in $\mathbf{BilMod}_{\bZ}$, and the *bilinear discriminant form* is its cokernel (@def:kernel-cokernel) in that abelian category (@def:abelian-category):
+is a morphism in $\mathbf{BilMod}_{\bZ}$, and the @{term:def:discriminant/bilinear-discriminant-form} is its @{term:def:kernel-cokernel/cokernel} in that @{term:def:abelian-category}:
 $$
 (L,\bZ,\beta_L)
 \xrightarrow{\boldsymbol\iota_L}
@@ -219,7 +219,7 @@ $$
 \circ\beta_{L^\#}.
 $$
 
-Let $N_q(L)$ be the quadratic level of @def:lattice-level; no evenness hypothesis is required.
+Let $N_q(L)$ be the @{term:def:lattice-level} of @def:lattice-level; no evenness hypothesis is required.
 Define
 $$
 J_L
@@ -241,7 +241,7 @@ q_L\circ\pi_L(x)
 =
 \beta_{L_\bQ}(x,x)+J_L.
 $$
-The *quadratic discriminant form* is
+The @{term:def:discriminant/quadratic-discriminant-form} is
 $$
 A_{L,q}
 \definedas
@@ -251,9 +251,9 @@ If $L$ is even (@def:even-bilinear-form), then $J_L=2\bZ$, so this recovers the 
 $\tfrac2{N_q(L)}\bZ/2\bZ$-valued refinement [@Nik80, §1.1].
 :::
 
-::: {.definition #def:discbil title="Discriminant bilinear forms" defines="discriminant bilinear form; $\mathbf{DiscBil}_{\bZ}^{\simeq}$"}
+::: {.definition #def:discbil title="Discriminant bilinear forms" defines="discriminant bilinear form; $\mathbf{DiscBil}_{\bZ}^{\simeq}$; discriminant-bilinear-forms|discriminant bilinear forms"}
 
-The *discriminant bilinear forms* are the objects of
+The @{term:def:discbil/discriminant-bilinear-forms} are the objects of
 $\mathbf{BilMod}_{\bZ}$ isomorphic to $A_L$ for some
 $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$.
 Write
@@ -262,12 +262,12 @@ $$
 \hookrightarrow
 \mathbf{BilMod}_{\bZ}^{\simeq}
 $$
-for the full subgroupoid spanned by these cokernels (@def:kernel-cokernel).
+for the full subgroupoid spanned by these @{term:def:kernel-cokernel/cokernels}.
 :::
 
-::: {.definition #def:discquad title="Discriminant quadratic forms" defines="discriminant quadratic form; $\mathbf{DiscQuad}_{\bZ}^{\simeq}$"}
+::: {.definition #def:discquad title="Discriminant quadratic forms" defines="discriminant quadratic form; $\mathbf{DiscQuad}_{\bZ}^{\simeq}$; discriminant-quadratic-forms|discriminant quadratic forms"}
 
-The *discriminant quadratic forms* are the objects isomorphic to
+The @{term:def:discquad/discriminant-quadratic-forms} are the objects isomorphic to
 $A_{L,q}$ for some $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$.
 Their bilinearizations are $\operatorname{polar}(A_{L,q})$ in the sense of @def:polarization-functors.
 Write $\mathbf{DiscQuad}_{\bZ}^{\simeq}$ for their full subgroupoid in the groupoid of quadratic modules fibred over their value modules.
@@ -294,10 +294,10 @@ $$
 
 ## Elementary lattices {#sec-elementary-lattices}
 
-::: {.definition #def:p-elementary title="$p$-elementary lattices" defines="$p$-elementary lattice; $a$"}
+::: {.definition #def:p-elementary title="$p$-elementary lattices" defines="$p$-elementary lattice; $a$; p--elementary|$p$-elementary"}
 
 Let $p$ be a prime and let $S\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$.
-The lattice $S$ is *$p$-elementary* when the $\bZ$-module $A_S^\sharp$ is $p$-elementary.
+The lattice $S$ is @{term:def:p-elementary/p--elementary} when the $\bZ$-module $A_S^\sharp$ is $p$-elementary.
 Writing $a\definedas\ell\qty{A_S^\sharp}$, one has
 $$
 A_S^\sharp\isoto(\bZ/p\bZ)^a,
@@ -307,13 +307,13 @@ A_S^\sharp\isoto(\bZ/p\bZ)^a,
 \abs{\disc{S}}=p^a.
 $$
 For $p=2$ this is Nikulin's $2$-elementary condition [@Nik80, §3.6.1].
-The condition defines a replete full subcategory (@def:property-structure-stuff) of $\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$.
+The condition defines a @{term:def:property-structure-stuff/replete-full-subcategory} of $\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$.
 
 :::
 
-::: {.definition #def:lattice-coparity title="Coparity of an even 2-elementary lattice" defines="coparity; $\delta(L)$"}
+::: {.definition #def:lattice-coparity title="Coparity of an even 2-elementary lattice" defines="coparity; $\delta(L)$; delta-l|$\delta(L)$"}
 Let $L$ be an even $2$-elementary lattice (@def:p-elementary).
-Let $j_{q,L}\colon W_q(L)\injects\bQ/2\bZ$ be the coefficient inclusion of @def:discriminant. The *coparity* is $\delta(L)=0$ when the image of the composite $j_{q,L}\circ q_L$ lies in the canonical submodule $\bZ/2\bZ\injects\bQ/2\bZ$, and define $\delta(L)=1$ otherwise.
+Let $j_{q,L}\colon W_q(L)\injects\bQ/2\bZ$ be the coefficient inclusion of @def:discriminant. The @{term:def:lattice-coparity} is $\delta(L)=0$ when the image of the composite $j_{q,L}\circ q_L$ lies in the canonical submodule $\bZ/2\bZ\injects\bQ/2\bZ$, and define $\delta(L)=1$ otherwise.
 Equivalently, $\delta(L)=0$ when the submodule generated by the values of $j_{q,L}\circ q_L$ is contained in $\bZ/2\bZ$: containment of the generators is equivalent to containment of their span.
 :::
 
@@ -337,9 +337,9 @@ Hence $A_{A_3}^\sharp$ has exponent $4$, whereas a $2$-elementary $\bZ$-module h
 
 ## Radical and unimodularity {#sec-radical-unimodularity}
 
-::: {.definition #def:two-witnesses title="Radical and coradical" defines="radical; $\radic(M)$; coradical; $\operatorname{corad}_b(M)$"}
+::: {.definition #def:two-witnesses title="Radical and coradical" defines="radical; $\radic(M)$; coradical; $\operatorname{corad}_b(M)$; coradicals|coradicals; radicals|radicals"}
 
-For a symmetric bilinear form $b$ on a finitely generated projective (@def:finitely-generated-projective-module) $R$-module $M$, define its radical and coradical by the exact (@def:exact-complex) sequence
+For a symmetric bilinear form $b$ on a @{term:def:finitely-generated-projective-module} $R$-module $M$, define its @{term:def:two-witnesses} and coradical by the @{term:def:exact-complex/exact} sequence
 $$
 0
 \too
@@ -363,14 +363,14 @@ By @def:polarization, $b$ is nondegenerate exactly when $\radic(M)=0$, and perfe
 
 ::: {.theorem #thm:radical-splits title="The radical splits off"}
 
-Let $R$ be a Dedekind domain, let $M$ be a finitely generated projective (@def:finitely-generated-projective-module) $R$-module, and let $b$ be a symmetric $R$-valued bilinear form on $M$.
+Let $R$ be a Dedekind domain, let $M$ be a @{term:def:finitely-generated-projective-module} $R$-module, and let $b$ be a symmetric $R$-valued bilinear form on $M$.
 Let
 $$
 \rho_M\colon\radic(M)\injects M,
 \qquad
 q_M\colon M\surjects M^{\mathrm{nd}}
 $$
-be the radical (@def:two-witnesses) morphism and its cokernel (@def:kernel-cokernel) in $\mathbf{BilMod}_R$:
+be the radical (@def:two-witnesses) morphism and its @{term:def:kernel-cokernel/cokernel} in $\mathbf{BilMod}_R$:
 $$
 0\too\radic(M)\xrightarrow{\rho_M}M\xrightarrow{q_M}M^{\mathrm{nd}}\too0.
 $$
@@ -387,7 +387,7 @@ $$
 \isoto
 M
 $$
-is an isomorphism (@def:isomorphism-of-objects) of $R$-valued bilinear modules.
+is an @{term:def:isomorphism-of-objects/isomorphism} of $R$-valued bilinear modules.
 :::
 
 ::: {.proof}
@@ -405,9 +405,9 @@ M^{\mathrm{nd}}
 \xrightarrow{\overline b^\sharp}
 \Hom_R(M,R)
 $$
-is exact (@def:exact-complex).
-Thus the underlying $R$-module of $M^{\mathrm{nd}}$ is finitely generated (@def:module-subcategories) and torsion-free, hence projective (@def:projective-module) over the Dedekind domain $R$.
-The underlying short exact sequence (@def:exact-complex) of $R$-modules therefore splits; choose
+is @{term:def:exact-complex/exact}.
+Thus the underlying $R$-module of $M^{\mathrm{nd}}$ is @{term:def:module-subcategories} and torsion-free, hence @{term:def:projective-module/projective} over the Dedekind domain $R$.
+The underlying @{term:def:exact-complex/short-exact-sequence} of $R$-modules therefore splits; choose
 $$
 s_M\colon M^{\mathrm{nd}}\too M,
 \qquad
@@ -441,7 +441,7 @@ Let
 $$
 \mathcal E_R\colon 0\too R\too K\too K/R\too0
 $$
-be the coefficient exact (@def:exact-complex) sequence. Tensoring $\mathcal E_R$ with an $R$-module $M$ gives
+be the coefficient @{term:def:exact-complex/exact} sequence. Tensoring $\mathcal E_R$ with an $R$-module $M$ gives
 $$
 0
 \too
@@ -479,7 +479,7 @@ L^*
 \too
 0,
 $$ {#eq:dual-localization}
-again because $L$ is projective (@def:projective-module).
+again because $L$ is @{term:def:projective-module/projective}.
 :::
 
 ::: {.proof}
@@ -489,7 +489,7 @@ The long exact sequence is the snake lemma of @thm:diagram-lemmas applied to the
 
 ::: {.theorem #thm:double-complex title="Discriminant comparison via localization"}
 Let $L\in\mathbf{Lat}_R^{\mathrm{nd}}$.
-The adjoint (@def:adjoint-morphism) of the scalar-extended form gives the commutative (@def:operation-axioms) diagram
+The adjoint (@def:adjoint-morphism) of the scalar-extended form gives the @{term:def:operation-axioms/commutative} diagram
 
 \begin{tikzcd}
 0 \arrow[r] &
@@ -516,7 +516,7 @@ L\tensor_R(K/R)
 \too
 0
 $$
-and the canonical isomorphism (@def:isomorphism-of-objects)
+and the canonical @{term:def:isomorphism-of-objects/isomorphism}
 $$
 \operatorname{corad}_{b}(L)
 \isoto
@@ -527,5 +527,5 @@ For $R=\bZ$, this gives $U(A_L)=A_L^\sharp\isoto\operatorname{corad}_{b}(L)$.
 
 ::: {.proof}
 
-The double complex is the one associated with a resolution of each term, and its total complex computes the same homology (@def:homology) by the standard spectral sequence argument, and the total complex is exact (@def:exact-complex) when the columns are exact (@thm:chain-complexes-abelian).
+The double complex is the one associated with a resolution of each term, and its total complex computes the same @{term:def:homology/homology} by the standard spectral sequence argument, and the total complex is @{term:def:exact-complex/exact} when the columns are exact (@thm:chain-complexes-abelian).
 :::

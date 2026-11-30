@@ -6,7 +6,7 @@ For each of the main works cited in the Coble chapters, this appendix gives a su
 
 [@ABE22]
 
-*Summary.* KSBA and toroidal compactifications for elliptic K3 surfaces, used in the paper as background for stable-pair compactification techniques.
+*Summary.* KSBA and @{term:def:toroidal-compactification/toroidal-compactifications} for elliptic K3 surfaces, used in the paper as background for stable-pair compactification techniques.
 
 - **Used here for:** background on stable-pair compactifications of K3 moduli, especially in the IAS / stable-limits context.
 
@@ -16,7 +16,7 @@ For each of the main works cited in the Coble chapters, this appendix gives a su
 
 [@AEGS25]
 
-*Abstract.* We describe a geometric, stable pair compactification of the moduli space of Enriques surfaces with a numerical polarization of degree 2, and identify it with a semitoroidal compactification of the period space.
+*Abstract.* We describe a geometric, stable pair compactification of the moduli space of @{term:def:enriques-surface/enriques-surfaces} with a numerical polarization of degree 2, and identify it with a @{term:def:semitoroidal-compactification} of the period space.
 
 Contents:
 
@@ -27,19 +27,19 @@ Contents:
 - 2. General setup — 3
 
 
-- 3. Cusps and Coxeter diagrams — 8
+- 3. Cusps and @{term:def:coxeter-diagram/coxeter-diagrams} — 8
 
 
-- 4. Dlt models via integral-affine structures on the disk and $\mathbb{RP}^2$ — 16
+- 4. @{term:def:dlt-model/initial-dlt-models} via integral-affine structures on the disk and $\mathbb{RP}^2$ — 16
 
 
-- 5. Toroidal, semitoroidal, and KSBA compactifications — 28
+- 5. Toroidal, semitoroidal, and @{term:def:ksba-compactification/ksba-compactifications} — 28
 
 
 - 6. ABCDE surfaces — 31
 
 
-- 7. KSBA stable degenerations of Enriques surfaces — 38
+- 7. KSBA stable degenerations of @{term:def:enriques-surface/enriques-surfaces} — 38
 
 - References — 41
 
@@ -57,9 +57,9 @@ Contents:
 
 [@AN06]
 
-*Summary.* Reference on del Pezzo and K3 surfaces used for Coxeter diagrams, reflective lattices, and parabolic subdiagram calculations.
+*Summary.* Reference on del Pezzo and K3 surfaces used for @{term:def:coxeter-diagram/coxeter-diagrams}, reflective lattices, and @{term:def:elliptic-subdiagram/parabolic-subdiagram} calculations.
 
-- **Used here for:** the Coble Coxeter diagrams and the identification of maximal parabolic subdiagrams.
+- **Used here for:** the Coble @{term:def:coxeter-diagram/coxeter-diagrams} and the identification of @{term:def:parabolic-subdiagram/maximal-parabolic-subdiagrams}.
 
 - **Project relevance:** supports the cusp-diagram computations around $(9,9,1)_1$ and the $\wB_7(2)$ parabolic.
 
@@ -87,19 +87,19 @@ Contents:
 
 [@CD12]
 
-*Summary.* Reference on rational surfaces with large automorphism groups, including Cremona-special point sets, Coble and Halphen surfaces, and moduli consequences.
+*Summary.* Reference on rational surfaces with large @{term:def:endomorphism-monoid/automorphism-groups}, including Cremona-special point sets, Coble and Halphen surfaces, and moduli consequences.
 
-- **Used here for:** Cremona-special and unnodal Coble surfaces, the Halphen blowdown lemma, and the modular-curve description of Enriques and Coble cusps.
+- **Used here for:** Cremona-special and @{term:def:unnodal-coble-point-set/unnodal-coble-surfaces}, the Halphen blowdown lemma, and the modular-curve description of Enriques and Coble cusps.
 
-- **Project relevance:** provides geometric structure theorems for rational Coble surfaces and their automorphism groups.
+- **Project relevance:** provides geometric structure theorems for rational @{term:def:coble-surface/coble-surfaces} and their @{term:def:endomorphism-monoid/automorphism-groups}.
 
 ## CDL25 — Francois Cossec, Igor Dolgachev, Christian Liedtke (2024): Enriques surfaces I
 
 [@CDL25]
 
-*Summary.* Reference on Enriques and Coble surfaces used throughout the paper for 2-elementary lattice tables, fixed loci, and Coble/Halphen geometry.
+*Summary.* Reference on Enriques and @{term:def:coble-surface/coble-surfaces} used throughout the paper for 2-elementary lattice tables, fixed loci, and Coble/Halphen geometry.
 
-- **Used here for:** the lattice table for Coble surfaces, fixed-locus formulas for the K3 cover involution, boundary-component geometry, and Halphen/Coble results.
+- **Used here for:** the lattice table for @{term:def:coble-surface/coble-surfaces}, fixed-locus formulas for the K3 cover involution, boundary-component geometry, and Halphen/Coble results.
 
 - **Project relevance:** this is the main modern reference behind many Coble facts imported into the paper's introduction and appendix.
 
@@ -107,9 +107,9 @@ Contents:
 
 [@Cob19]
 
-*Summary.* Classical source for the rational sextic with ten nodes and the associated Coble surface construction.
+*Summary.* Classical source for the rational sextic with ten nodes and the associated @{term:def:coble-surface} construction.
 
-- **Used here for:** the original plane-sextic construction of the classical Coble surface.
+- **Used here for:** the original plane-sextic construction of the classical @{term:def:coble-surface}.
 
 - **Project relevance:** foundational citation for the blowup of the ten nodes of a rational sextic.
 
@@ -117,9 +117,9 @@ Contents:
 
 [@Cob29]
 
-*Summary.* Classical monograph on point configurations, Cremona geometry, and the background of Coble surfaces.
+*Summary.* Classical monograph on point configurations, Cremona geometry, and the background of @{term:def:coble-surface/coble-surfaces}.
 
-- **Used here for:** classical background on point configurations and the historical geometry surrounding Coble surfaces.
+- **Used here for:** classical background on point configurations and the historical geometry surrounding @{term:def:coble-surface/coble-surfaces}.
 
 - **Project relevance:** complements the original sextic-node construction with the broader classical theory.
 
@@ -127,19 +127,19 @@ Contents:
 
 [@DK25]
 
-*Summary.* Reference used for terminal Coble surfaces of K3 type, K3 double covers, basic rational surface structure, and Halphen constructions.
+*Summary.* Reference used for @{term:def:terminal-coble-surface/terminal-coble-surfaces} of K3 type, @{term:not:coble-ten-point-blowup/k3-double-covers}, basic rational surface structure, and Halphen constructions.
 
-- **Used here for:** the double-cover construction $X \to S$, the structure of terminal Coble surfaces of K3 type, and the Halphen-surface description.
+- **Used here for:** the double-cover construction $X \to S$, the structure of @{term:def:terminal-coble-surface/terminal-coble-surfaces} of K3 type, and the Halphen-surface description.
 
-- **Project relevance:** one of the main sources for the paper's introductory and geometric facts about Coble surfaces.
+- **Project relevance:** one of the main sources for the paper's introductory and geometric facts about @{term:def:coble-surface/coble-surfaces}.
 
 ## DM20 — Igor Dolgachev, Dimitri Markushevich (2020): Lagrangian tens of planes, Enriques surfaces and holomorphic symplectic fourfolds
 
 [@DM20]
 
-*Summary.* Source used for the definition of Coble surfaces and related Enriques-surface geometry.
+*Summary.* Source used for the definition of @{term:def:coble-surface/coble-surfaces} and related Enriques-surface geometry.
 
-- **Used here for:** an explicit modern definition of Coble surfaces.
+- **Used here for:** an explicit modern definition of @{term:def:coble-surface/coble-surfaces}.
 
 - **Project relevance:** supplies a concise reference point for the paper's opening definition of the Coble locus.
 
@@ -147,9 +147,9 @@ Contents:
 
 [@Dol12]
 
-*Summary.* Modern reference on classical algebraic geometry, used here for the geometric degeneration picture of Coble surfaces and the quartic del Pezzo model coming from isotropic sequences.
+*Summary.* Modern reference on classical algebraic geometry, used here for the geometric degeneration picture of @{term:def:coble-surface/coble-surfaces} and the quartic del Pezzo model coming from isotropic sequences.
 
-- **Used here for:** the geometric description of Coble surfaces as degenerations of Enriques/K3 quotients and the linear systems $|2f_i+2f_j|$ mapping to quartic del Pezzo surfaces.
+- **Used here for:** the geometric description of @{term:def:coble-surface/coble-surfaces} as degenerations of Enriques/K3 quotients and the linear systems $|2f_i+2f_j|$ mapping to quartic @{term:def:degree-of-del-pezzo-surface/del-pezzo-surfaces}.
 
 - **Project relevance:** anchors the source citations for the geometric Coble remarks migrated into the vault.
 
@@ -161,15 +161,15 @@ Contents:
 
 - **Used here for:** the geometric remark on degenerating an Enriques K3 cover to the Coble case.
 
-- **Project relevance:** provides background on Enriques involutions and automorphisms that informs the geometric discussion.
+- **Project relevance:** provides background on @{term:def:enriques-surface/enriques-involutions} and automorphisms that informs the geometric discussion.
 
 ## DZ99 — Igor Dolgachev, D. Zhang (1999): Coble rational surfaces
 
 [@DZ99]
 
-*Summary.* Foundational paper on Coble rational surfaces, including their relationship to Halphen surfaces and degenerations of Enriques surfaces.
+*Summary.* Foundational paper on Coble rational surfaces, including their relationship to Halphen surfaces and degenerations of @{term:def:enriques-surface/enriques-surfaces}.
 
-- **Used here for:** the relation between Coble surfaces and Halphen surfaces, and for the broader geometry of Coble rational surfaces.
+- **Used here for:** the relation between @{term:def:coble-surface/coble-surfaces} and Halphen surfaces, and for the broader geometry of Coble rational surfaces.
 
 - **Project relevance:** one of the main classical-modern references for the geometry behind the paper's moduli problem.
 
@@ -187,7 +187,7 @@ Contents:
 
 [@Hor77]
 
-*Summary.* Classical period-domain source behind the Horikawa model for Enriques and Coble surfaces.
+*Summary.* Classical period-domain source behind the Horikawa model for Enriques and @{term:def:coble-surface/coble-surfaces}.
 
 - **Used here for:** the $\mathbf{P}^1 \times \mathbf{P}^1$ model with a $\tau$-invariant anti-bicanonical branch curve.
 
@@ -197,7 +197,7 @@ Contents:
 
 [@KK72]
 
-*Summary.* Technical compactification result used to extend locally closed period-domain embeddings to Baily-Borel compactifications.
+*Summary.* Technical compactification result used to extend @{term:def:locally-closed-subset/locally-closed} period-domain embeddings to Baily-Borel compactifications.
 
 - **Used here for:** extending the lattice-induced embeddings on period spaces to morphisms of Baily-Borel compactifications.
 
@@ -227,11 +227,11 @@ Contents:
 
 [@Nue15]
 
-*Summary.* Reference used for the statement that the nodal quotient appearing on the Enriques boundary is a Coble surface.
+*Summary.* Reference used for the statement that the nodal quotient appearing on the Enriques boundary is a @{term:def:coble-surface}.
 
-- **Used here for:** the identification of a quotient with a Coble surface in the Enriques-boundary construction.
+- **Used here for:** the identification of a quotient with a @{term:def:coble-surface} in the Enriques-boundary construction.
 
-- **Project relevance:** provides a supporting citation for the geometric transition from nodal K3 covers to Coble surfaces.
+- **Project relevance:** provides a supporting citation for the geometric transition from nodal K3 covers to @{term:def:coble-surface/coble-surfaces}.
 
 ## Ols04 — Martin C. Olsson (2004): Semistable degenerations and period spaces for polarized K3 surfaces
 
@@ -239,7 +239,7 @@ Contents:
 
 *Summary.* Foundational treatment of semistable degenerations and period spaces for polarized K3 surfaces, used here for flowerpot degenerations and their relation to Coble boundary behavior.
 
-- **Used here for:** the flower, stalk, and pot terminology and the Type I / flowerpot degeneration picture applied to Coble surfaces.
+- **Used here for:** the flower, stalk, and pot terminology and the Type I / flowerpot degeneration picture applied to @{term:def:coble-surface/coble-surfaces}.
 
 - **Project relevance:** provides the older degeneration language that the vault uses to relate the Coble boundary to modern KSBA and IAS viewpoints.
 
@@ -257,7 +257,7 @@ Contents:
 
 [@Sha81a]
 
-*Summary.* Projective-degeneration source for Enriques surfaces, cited alongside Morrison in the discussion of flowerpot degenerations.
+*Summary.* Projective-degeneration source for @{term:def:enriques-surface/enriques-surfaces}, cited alongside Morrison in the discussion of flowerpot degenerations.
 
 - **Used here for:** projective degenerations related to the flowerpot picture.
 
@@ -267,6 +267,6 @@ Contents:
 
 [@Ste91]
 
-- **Used here for:** divisibilities of isotropic vectors, the cusp labels, and the two statements of @thm:coble-zero-cusp-sterk-two: each of Sterk's cusps $2$ to $5$ carries a Coble $0$-cusp with boundary lattice $(9,9,1)_1$, and cusp $2$ is the one whose restricted chamber is the Coble chamber and whose cusp vector has divisibility $2$ in $T_{\mathrm{dP}}$.
+- **Used here for:** divisibilities of @{term:def:isotropic-subspace/isotropic-vectors}, the cusp labels, and the two statements of @thm:coble-zero-cusp-sterk-two: each of Sterk's cusps $2$ to $5$ carries a Coble $0$-cusp with boundary lattice $(9,9,1)_1$, and cusp $2$ is the one whose restricted chamber is the Coble chamber and whose cusp vector has divisibility $2$ in $T_{\mathrm{dP}}$.
 
 - **Project relevance:** the Coble cusp map to $(18,0,0)_1$ is interpreted through Sterk's cusp classification: cusp $2$ alone among the five carries the Coble lattice's own isotropic generator, and its image in $\overline{F_{(2,2,0)}}^{\mathrm{BB}}$ is the $(18,0,0)_1$ cusp, while cusps $3$, $4$, $5$ carry Coble $0$-cusps whose images are $(18,2,0)_1$ (@thm:coble-zero-cusp-sterk-two(4)).

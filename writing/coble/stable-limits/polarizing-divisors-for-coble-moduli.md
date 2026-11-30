@@ -1,25 +1,25 @@
 # Polarizing divisors for the moduli of Coble surfaces {#sec-coble-polarizing-divisors}
 
-A KSBA compactification of a moduli space of K-trivial surfaces is the closure of a space of pairs $(X,\eps R)$, so it needs a polarizing divisor $R$ on each surface (@def:ksba-compactification).
+A @{term:def:ksba-compactification/ksba-compactification} of a moduli space of K-trivial surfaces is the closure of a space of pairs $(X,\eps R)$, so it needs a polarizing divisor $R$ on each surface (@def:ksba-compactification).
 In the sources the divisor is a *canonical choice*: a rational section of the projective bundle of a relatively big and nef line bundle over the moduli stack, equivalently an ample divisor on the generic surface [@AE23, Def. 6.1, arXiv v3 p. 16], or an algebraically varying big and nef divisor defined over a Zariski dense subset of the moduli space [@AEH24, Def. 3.3, arXiv v2 p. 8].
-This page decides which polarizing divisors exist for the Coble surfaces with one boundary component.
+This page decides which polarizing divisors exist for the @{term:def:coble-surface/coble-surfaces} with one boundary component.
 
 The results of this page that are not attributed to a source are original to this volume, and each is proved here.
 A statement that rests on another page of this volume, or on a published statement whose hypotheses are only checked here, says so in its text.
 
 The results are these.
 
-1. On $F^{\mathrm{un}}_\Co = \bD(T_\Co)/\Orth(T_\Co)$ no polarizing divisor exists. The classes that are invariant under the automorphisms of a general surface are the multiples of the canonical class (@thm:coble-invariant-classes), no line bundle among them is big (@cor:coble-no-canonical-polarization), and the period map of a family that has a polarization factors through a cover of $F^{\mathrm{un}}_\Co$ of degree divisible by $527$ (@thm:coble-polarized-family).
-2. A polarization is an added structure. Its arithmetic period quotient $\bD(T_\Co)/\Gamma_\lambda$ is a finite cover of $F^{\mathrm{un}}_\Co$ (@prop:coble-polarized-moduli); the actual polarized geometric locus is a separate matter (@prop:coble-polarized-actual-period-loci). No finite representable cover of the actual unmarked stack supplies a big and nef class (@thm:coble-finite-stack-cover-obstruction).
+1. On $F^{\mathrm{un}}_\Co = \bD(T_\Co)/\Orth(T_\Co)$ no polarizing divisor exists. The classes that are invariant under the automorphisms of a general surface are the multiples of the canonical class (@thm:coble-invariant-classes), no line bundle among them is big (@cor:coble-no-canonical-polarization), and the @{term:def:period-map/period-map} of a family that has a polarization factors through a cover of $F^{\mathrm{un}}_\Co$ of degree divisible by $527$ (@thm:coble-polarized-family).
+2. A polarization is an added structure. Its arithmetic period quotient $\bD(T_\Co)/\Gamma_\lambda$ is a finite cover of $F^{\mathrm{un}}_\Co$ (@prop:coble-polarized-moduli); the actual polarized geometric locus is a separate matter (@prop:coble-polarized-actual-period-loci). No finite representable cover of the actual unmarked stack supplies a big and @{term:def:nef-cone/nef-class} (@thm:coble-finite-stack-cover-obstruction).
 3. Two such structures occur in the sources: the plane model (@prop:coble-plane-model-space, @thm:coble-plane-model-compactification) and the numerical polarization of degree $2$ (@prop:coble-degree-two-space, @thm:coble-degree-two-compactification). Their actual stable-pair loci have projective closures with the normalized compactifications of @cor:coble-polarized-semitoroidal-closures.
-4. For $F^{\mathrm{un}}_\Co$ itself each cover gives the finite map to the Baily--Borel compactification (@prop:coble-bb-finite). The semifans of the degree-$2$ structure computed in @thm:coble-pair-semifan are not $\Orth(T_\Co)$-invariant (@prop:coble-degree-two-semifan-not-invariant). For the plane model the same question is not decided (@rmk:coble-plane-model-invariance-open). Nonetheless @thm:coble-symmetrized-compactification constructs a normal projective semitoroidal compactification of the unpolarized coarse arithmetic quotient by taking all conjugate polarized limits and their common refinement.
+4. For $F^{\mathrm{un}}_\Co$ itself each cover gives the finite map to the Baily--Borel compactification (@prop:coble-bb-finite). The semifans of the degree-$2$ structure computed in @thm:coble-pair-semifan are not $\Orth(T_\Co)$-invariant (@prop:coble-degree-two-semifan-not-invariant). For the plane model the same question is not decided (@rmk:coble-plane-model-invariance-open). Nonetheless @thm:coble-symmetrized-compactification constructs a normal projective @{term:def:semitoroidal-compactification} of the unpolarized coarse arithmetic quotient by taking all conjugate polarized limits and their common refinement.
 
 ## The surface and its automorphisms
 
 ::: {.notation #not:coble-polarizing-setting title="The surface, its K3 cover and the level-two group" defines="$\bar C$; $S_\Co$; $e_0$; $\Lambda$; $x_A$; $\mathcal C_\Lambda$; level-two group; $\Gamma_2$"}
 
-On this page $S = \Bl_{p_1,\dots,p_{10}}\PP^2$, the classes $H, E_1,\dots,E_{10}$ and the K3 double cover $f\colon X\to S$ are as in @not:coble-ten-point-blowup, where $p_1,\dots,p_{10}$ are the nodes of an irreducible rational plane sextic $B$ [@DK13, §3, arXiv v1 p. 5].
-The curve $C\iscontainedin S$ is the proper transform (@def:strict-transform) of $B$. It is the only member of $\abs{-2K_S}$, it is a smooth rational curve, and $C = -2K_S$ in $\Pic(S)$, so $C^2 = -4$ (@lem:coble-boundary-self-intersection, @prop:canonical-perp-is-e10).
+On this page $S = \Bl_{p_1,\dots,p_{10}}\PP^2$, the classes $H, E_1,\dots,E_{10}$ and the @{term:not:coble-ten-point-blowup/k3-double-cover} $f\colon X\to S$ are as in @not:coble-ten-point-blowup, where $p_1,\dots,p_{10}$ are the nodes of an irreducible rational plane sextic $B$ [@DK13, §3, arXiv v1 p. 5].
+The curve $C\iscontainedin S$ is the @{term:def:strict-transform/proper-transform} of $B$. It is the only member of $\abs{-2K_S}$, it is a smooth rational curve, and $C = -2K_S$ in $\Pic(S)$, so $C^2 = -4$ (@lem:coble-boundary-self-intersection, @prop:canonical-perp-is-e10).
 The involution $\sigma$ is the covering involution of $f$, and $\bar C\definedas f^{-1}(C)$ is its fixed curve, a $(-2)$-curve with $f^*C = 2\bar C$ (@prop:coble-k3-cover).
 The lattice $S_\Co\definedas f^*\Pic(S)$ is the invariant lattice $H^2(X,\ZZ)^{\sigma}$, it is isometric to $\latI_{1,10}(2)$, and $T_\Co$ is its orthogonal complement in $H^2(X,\ZZ)$ (@prop:coble-invariant-lattice; [@DK13, (3.7), arXiv v1 p. 5]).
 Put $e_0\definedas f^*H$.
@@ -27,8 +27,8 @@ Put $e_0\definedas f^*H$.
 Put $\Lambda\definedas K_S^{\perp}\iscontainedin\Pic(S)$.
 Then $\Pic(S) = \ZZ K_S\perp\Lambda$ and $\Lambda\cong E_{10}$ (@prop:canonical-perp-is-e10 and its proof).
 For an ample class $A$ on $S$ put $x_A\definedas A+(A\cdot K_S)K_S$. Then $x_A\cdot K_S = 0$ and $x_A^2 = A^2+(A\cdot K_S)^2>0$, because $K_S^2=-1$.
-Let $\mathcal C_\Lambda$ be the connected component of $\theset{x\in\Lambda\tensor\RR\st x^2>0}$ that contains the classes $x_A$. The ample cone (@def:ample-cone) of $S$ is connected, so there is one such component.
-The *level-two group* of $\Lambda$ is
+Let $\mathcal C_\Lambda$ be the connected component of $\theset{x\in\Lambda\tensor\RR\st x^2>0}$ that contains the classes $x_A$. The @{term:def:ample-cone} of $S$ is connected, so there is one such component.
+The @{term:not:coble-polarizing-setting/level-two-group} of $\Lambda$ is
 $$
 \Gamma_2\definedas\theset{g\in\Orth(\Lambda)\st g(\mathcal C_\Lambda)=\mathcal C_\Lambda,\ g(x)-x\in 2\Lambda\ \text{for all } x\in\Lambda}.
 $$
@@ -36,16 +36,16 @@ $$
 
 ::: {.definition #def:picard-general-coble title="Picard-general Coble surface" defines="Picard-general"}
 
-The surface $S$ of @not:coble-polarizing-setting is *Picard-general* if $\Pic(X) = f^*\Pic(S)$.
+The surface $S$ of @not:coble-polarizing-setting is @{term:def:picard-general-coble} if $\Pic(X) = f^*\Pic(S)$.
 :::
 
 Picard-general surfaces exist, and their periods are dense.
 The periods of the surfaces $X$ fill an open subset of $\bD(T_\Co)/\Orth(T_\Co)$ [@DK13, Prop. 3.2, arXiv v1 p. 5].
-The lattice $S_\Co$ is primitive, so $\Pic(X)\neq S_\Co$ exactly when the period of $X$ is orthogonal to a nonzero vector of $T_\Co$, and the periods with that property form a countable union of proper closed analytic subsets of $\bD(T_\Co)$.
+The lattice $S_\Co$ is primitive, so $\Pic(X)\neq S_\Co$ exactly when the period of $X$ is orthogonal to a nonzero vector of $T_\Co$, and the periods with that property form a countable union of proper @{term:def:closed-analytic-subset/closed-analytic-subsets} of $\bD(T_\Co)$.
 
 ::: {.lemma #lem:coble-k3-negative-curves title="Curves of negative square on the K3 cover, and the classes orthogonal to the canonical class"}
 
-Let $S$ be Picard-general (@def:picard-general-coble).
+Let $S$ be @{term:def:picard-general-coble}.
 
 1. An irreducible curve $D\iscontainedin X$ with $D^2<0$ is $\bar C$ or $f^*E$ for a $(-1)$-curve $E\iscontainedin S$.
 2. For every $(-1)$-curve $E\iscontainedin S$ and every $x\in\mathcal C_\Lambda$ one has $x\cdot E>0$.
@@ -63,12 +63,12 @@ The curve $E$ is irreducible and is not $C$, so $K_S\cdot E = -\tfrac12 C\cdot E
 
 (2) Put $E'\definedas E-K_S$. Then $E'\cdot K_S = -1+1 = 0$, so $E'\in\Lambda$, and $E'^2 = -1+2-1 = 0$. The class $E'$ is not zero, because $E$ is effective and $K_S$ is not.
 For $x\in\Lambda\tensor\RR$ one has $x\cdot E = x\cdot E'$.
-The lattice $\Lambda$ has signature (@def:signature) $(1,9)$, so no vector of positive square is orthogonal to a nonzero isotropic vector (@def:isotropic-subspace): the form would be positive semidefinite (@def:calculus-real-positivity) on their span, of dimension $2$, and that span would meet a negative definite (@def:definiteness) subspace of dimension $9$.
+The lattice $\Lambda$ has @{term:def:signature} $(1,9)$, so no vector of positive square is orthogonal to a nonzero @{term:def:isotropic-subspace/isotropic-vector}: the form would be @{term:def:calculus-real-positivity} on their span, of dimension $2$, and that span would meet a @{term:def:definiteness/negative-definite} subspace of dimension $9$.
 So $x\mapsto x\cdot E'$ has no zero on the connected set $\mathcal C_\Lambda$.
 At $x_A$ its value is $A\cdot E+(A\cdot K_S)(K_S\cdot E) = A\cdot E+\tfrac12A\cdot C>0$.
 
 (3) One has $f^*x\cdot\bar C = x\cdot C = -2x\cdot K_S = 0$ and $f^*x\cdot f^*E = 2x\cdot E>0$ by (2), and $(f^*x)^2 = 2x^2>0$.
-The class $f^*A$ is ample and $f^*x_A\cdot f^*A = 2(A^2+(A\cdot K_S)^2)>0$, so $f^*x_A$ lies in the component $\mathcal C_S$ of the positive cone of $\Pic(X)\tensor\RR$ that contains the ample cone (@lem:k3-positive-cone-component); $f^*\mathcal C_\Lambda$ is connected, so it lies in $\mathcal C_S$.
+The class $f^*A$ is ample and $f^*x_A\cdot f^*A = 2(A^2+(A\cdot K_S)^2)>0$, so $f^*x_A$ lies in the component $\mathcal C_S$ of the positive cone of $\Pic(X)\tensor\RR$ that contains the @{term:def:ample-cone} (@lem:k3-positive-cone-component); $f^*\mathcal C_\Lambda$ is connected, so it lies in $\mathcal C_S$.
 A class of $\mathcal C_S$ that is nonnegative on every $(-2)$-curve is nef [@AE22, §4D, arXiv v2 p. 17], and by (1) the $(-2)$-curves are $\bar C$ and the curves $f^*E$. So $f^*x$ is nef.
 If $D$ is irreducible with $f^*x\cdot D=0$, then $D^2<0$ by the Hodge index theorem, and by (1) and the two intersection numbers $D=\bar C$.
 
@@ -77,14 +77,14 @@ If $D$ is irreducible with $f^*x\cdot D=0$, then $D^2<0$ by the Hodge index theo
 
 ::: {.lemma #lem:coble-hodge-isometries title="The Hodge isometries of the transcendental lattice"}
 
-Let $S$ be Picard-general (@def:picard-general-coble). Then the group (@def:group) $G_X$ of Hodge isometries of $T_X = T_\Co$ (@not:k3-automorphism-data) is $\theset{\pm\id}$, and $\sigma_*$ acts on $T_X$ as $-\id$.
+Let $S$ be @{term:def:picard-general-coble}. Then the @{term:def:group/group} $G_X$ of Hodge isometries of $T_X = T_\Co$ (@not:k3-automorphism-data) is $\theset{\pm\id}$, and $\sigma_*$ acts on $T_X$ as $-\id$.
 :::
 
 ::: {.proof}
 
 Let $g\in G_X$ and let $\omega$ span $H^{2,0}(X)$.
-The isometry $g$ preserves the real plane $(H^{2,0}\oplus H^{0,2})\intersect(T_X\tensor\RR)$, on which the form is positive definite (@def:definiteness), and its orthogonal complement in $T_X\tensor\RR$, on which the form is negative definite (@def:definiteness). So $g$ lies in a compact group and in the discrete group $\Orth(T_X)$, and has finite order.
-Let $g\omega = \zeta\omega$, with $\zeta$ a primitive $m$-th root of unity, and let $K\iscontainedin T_X\tensor\QQ$ be the kernel (@def:kernel-cokernel) of $\Phi_m(g)$, for $\Phi_m$ the $m$-th cyclotomic polynomial.
+The isometry $g$ preserves the real plane $(H^{2,0}\oplus H^{0,2})\intersect(T_X\tensor\RR)$, on which the form is @{term:def:definiteness/positive-definite}, and its orthogonal complement in $T_X\tensor\RR$, on which the form is @{term:def:definiteness/negative-definite}. So $g$ lies in a compact group and in the discrete group $\Orth(T_X)$, and has finite order.
+Let $g\omega = \zeta\omega$, with $\zeta$ a primitive $m$-th root of unity, and let $K\iscontainedin T_X\tensor\QQ$ be the @{term:def:kernel-cokernel} of $\Phi_m(g)$, for $\Phi_m$ the $m$-th cyclotomic polynomial.
 Eigenvectors of an isometry for the eigenvalues $\mu,\mu'$ are orthogonal unless $\mu\mu'=1$, so the sum $K'$ of the kernels of the other cyclotomic factors is orthogonal to $K$ and to $\omega$.
 The integral classes of $K'$ are then of type $(1,1)$, so they lie in $\Pic(X)\intersect T_X = 0$.
 Hence $K = T_X\tensor\QQ$, the characteristic polynomial of $g$ is a power of $\Phi_m$, and $\varphi(m)$ divides $\rank T_X = 11$.
@@ -95,17 +95,17 @@ The involution $\sigma_*$ has invariant lattice $S_\Co$ (@prop:coble-invariant-l
 
 ::: {.proposition #prop:coble-automorphisms title="The automorphism groups of a Picard-general Coble surface and of its K3 cover"}
 
-Let $S$ be Picard-general (@def:picard-general-coble), and identify $\Pic(X)$ with $\Pic(S)(2) = (\ZZ K_S\perp\Lambda)(2)$ through $f^*$.
+Let $S$ be @{term:def:picard-general-coble}, and identify $\Pic(X)$ with $\Pic(S)(2) = (\ZZ K_S\perp\Lambda)(2)$ through $f^*$.
 
-1. The map $\varphi\mapsto\varphi_*|_{\Pic(X)}$ has kernel (@def:kernel-cokernel) $\theset{\id,\sigma}$, and its image is the group (@def:group) $A_1 = P_S\intersect\widetilde\Orth(\Pic(X))$ of @cor:k3-aut-projection-kernels. So $\Aut(X)\cong A_1\times\generators{\sigma}$.
+1. The map $\varphi\mapsto\varphi_*|_{\Pic(X)}$ has @{term:def:kernel-cokernel} $\theset{\id,\sigma}$, and its image is the @{term:def:group/group} $A_1 = P_S\intersect\widetilde\Orth(\Pic(X))$ of @cor:k3-aut-projection-kernels. So $\Aut(X)\cong A_1\times\generators{\sigma}$.
 2. $A_1 = \theset{\id_{\ZZ K_S}\perp g\st g\in\Gamma_2}$.
-3. Every automorphism of $X$ commutes (@def:commutative-diagram) with $\sigma$, and $\Aut(S)\cong\Aut(X)/\generators{\sigma}\cong\Gamma_2$. The group $\Aut(S)$ fixes $K_S$ and acts on $\Lambda$ through $\Gamma_2$.
-4. $\Gamma_2$ has finite index (@def:index) in $\Orth(\Lambda)$.
+3. Every automorphism of $X$ @{term:def:commutative-diagram/commutes} with $\sigma$, and $\Aut(S)\cong\Aut(X)/\generators{\sigma}\cong\Gamma_2$. The group $\Aut(S)$ fixes $K_S$ and acts on $\Lambda$ through $\Gamma_2$.
+4. $\Gamma_2$ has finite @{term:def:index} in $\Orth(\Lambda)$.
 :::
 
 ::: {.proof}
 
-For the unnodal Coble surfaces the inclusion $\Aut(S)\supseteq W_{10}(2)$, with $W_{10}(2)$ the subgroup of the Weyl group of $E_{10}$ that acts trivially on $E_{10}/2E_{10}$, is [@CD12, Thm. 3.5, arXiv v2 p. 20], and the equality for a general surface is stated in [@CD12, Remark after the proof of Thm. 3.5, arXiv v2 p. 24]. The proposition does not use them.
+For the @{term:def:unnodal-coble-point-set/unnodal-coble-surfaces} the inclusion $\Aut(S)\supseteq W_{10}(2)$, with $W_{10}(2)$ the subgroup of the @{term:def:weyl-group} of $E_{10}$ that acts trivially on $E_{10}/2E_{10}$, is [@CD12, Thm. 3.5, arXiv v2 p. 20], and the equality for a general surface is stated in [@CD12, Remark after the proof of Thm. 3.5, arXiv v2 p. 24]. The proposition does not use them.
 
 
 (1) By @thm:k3-aut-fibre-product, $\varphi\mapsto(\varphi_*|_{\Pic(X)},\varphi_*|_{T_X})$ is an isomorphism from $\Aut(X)$ onto the fibre product $P_S\times_QG_X$.
@@ -120,7 +120,7 @@ For $\delta\in\Delta$, Riemann--Roch on the K3 surface gives $\chi(\OO_X(\delta)
 
 Let $x\in\mathcal C_\Lambda$ and $p\definedas f^*x$.
 By @lem:coble-k3-negative-curves(3), $p$ is nef of positive square and $\bar C$ is the only irreducible curve orthogonal to $p$. If an effective root $\delta\in\Delta$ satisfies $\delta\cdot p=0$, take any effective representative $D=\sum_i m_iD_i$, with distinct irreducible curves $D_i$ and positive integer multiplicities $m_i$. Nefness gives $p\cdot D_i\ge0$ for all $i$, and $\sum_i m_i(p\cdot D_i)=0$ forces each summand to vanish. The Hodge index theorem gives $D_i^2<0$ because $p^2>0$ and the class of each $D_i$ is nonzero (it pairs positively with an ample class). The preceding lemma then forces every $D_i$ to be $\bar C$. Thus $D=m\bar C$, and $-2=D^2=-2m^2$ gives $m=1$. This proves the required assertion about roots orthogonal to $p$ without assuming that an arbitrary effective root divisor has only negative-square irreducible components.
-Only finitely many classes of $\Delta$ are orthogonal to a point of a compact neighbourhood $V$ of $p$ in $\mathcal C_S$: for $y\in V$ the form $N_y(v)\definedas 2(v\cdot y)^2/y^2-v^2$ is positive definite and depends continuously on $y$, and a class $\delta\in\Delta$ with $\delta\cdot y=0$ has $N_y(\delta)=2$, so these classes lie in a bounded subset of the lattice.
+Only finitely many classes of $\Delta$ are orthogonal to a point of a compact neighbourhood $V$ of $p$ in $\mathcal C_S$: for $y\in V$ the form $N_y(v)\definedas 2(v\cdot y)^2/y^2-v^2$ is @{term:def:definiteness/positive-definite} and depends continuously on $y$, and a class $\delta\in\Delta$ with $\delta\cdot y=0$ has $N_y(\delta)=2$, so these classes lie in a bounded subset of the lattice.
 So $p$ has a convex open neighbourhood $U_p\iscontainedin\mathcal C_S$ that meets no hyperplane $\delta^{\perp}$, $\delta\in\Delta$, other than $\bar C^{\perp}$.
 The half $U_p^+\definedas\theset{y\in U_p\st y\cdot\bar C>0}$ is convex and meets no hyperplane, so it lies in one chamber. For an ample class $A'$ and small $t>0$ the class $p+tA'$ is ample and lies in $U_p^+$. So $U_p^+\iscontainedin\Amp(X)$.
 
@@ -143,13 +143,13 @@ Hence $\Aut(S)\cong\Aut(X)/\generators{\sigma}\cong A_1$, and the action on $\Pi
 
 ::: {.lemma #lem:finite-index-no-finite-orbit title="A subgroup of finite index has no nonzero vector with a finite orbit"}
 
-Let $G\iscontainedin\Orth(\Lambda)$ be a subgroup of finite index (@def:index), and let $v\in\Lambda\tensor\QQ$ have a finite $G$-orbit. Then $v=0$.
+Let $G\iscontainedin\Orth(\Lambda)$ be a subgroup of finite @{term:def:index}, and let $v\in\Lambda\tensor\QQ$ have a finite $G$-orbit. Then $v=0$.
 :::
 
 ::: {.proof}
 
-The stabilizer (@def:group-orbit) of $v$ in $G$ has finite index in $\Orth(\Lambda)$, so it is enough to treat a vector $v$ that $G$ fixes.
-Let $e\in\Lambda$ be isotropic (@def:orthogonal-complement) and $a\in\Lambda$ with $a\cdot e=0$. The Eichler--Siegel transvection $E_{e,a}$ of @def:eichler-siegel maps $\Lambda$ to itself, because $\Lambda$ is even (@def:even-bilinear-form) and hence $a^2$ is even for $a\in\Lambda$ (@prop:eichler-integrality-criterion), and a substitution in its formula gives $E_{e,a}E_{e,b} = E_{e,a+b}$ for $a,b$ orthogonal to $e$.
+The @{term:def:group-orbit/stabilizer} of $v$ in $G$ has finite index in $\Orth(\Lambda)$, so it is enough to treat a vector $v$ that $G$ fixes.
+Let $e\in\Lambda$ be @{term:def:orthogonal-complement/isotropic} and $a\in\Lambda$ with $a\cdot e=0$. The @{term:def:eichler-siegel} $E_{e,a}$ of @def:eichler-siegel maps $\Lambda$ to itself, because $\Lambda$ is even (@def:even-bilinear-form) and hence $a^2$ is even for $a\in\Lambda$ (@prop:eichler-integrality-criterion), and a substitution in its formula gives $E_{e,a}E_{e,b} = E_{e,a+b}$ for $a,b$ orthogonal to $e$.
 So the elements $E_{e,ka}$, $k\in\ZZ$, form a cyclic subgroup, and $E_{e,Na}\in G$ for some $N\ge1$.
 Then
 $$
@@ -157,14 +157,14 @@ $$
 $$
 For $a$ not proportional to $e$ this gives $e\cdot v=0$ and then $a\cdot v=0$.
 The vectors $a\in e^{\perp}$ not proportional to $e$ span $e^{\perp}$, so $v$ is orthogonal to $e^{\perp}$, that is $v\in\QQ e$.
-The lattice $\Lambda\cong U\oplus E_8$ has two isotropic vectors (@def:isotropic-subspace) that are not proportional. So $v=0$.
+The lattice $\Lambda\cong U\oplus E_8$ has two @{term:def:isotropic-subspace/isotropic-vectors} that are not proportional. So $v=0$.
 :::
 
 ## No polarizing divisor on the unpolarized surfaces
 
 ::: {.theorem #thm:coble-invariant-classes title="The classes with a finite orbit are the multiples of the canonical class"}
 
-Let $S$ be Picard-general (@def:picard-general-coble).
+Let $S$ be @{term:def:picard-general-coble}.
 
 1. If the $\Aut(S)$-orbit of $L\in\Pic(S)\tensor\QQ$ is finite, then $L\in\QQ K_S$.
 2. If the $\Aut(X)$-orbit of $L\in\Pic(X)\tensor\QQ$ is finite, then $L\in\QQ\bar C$.
@@ -182,7 +182,7 @@ For (2), $\Pic(X)\tensor\QQ = f^*\Pic(S)\tensor\QQ$, the group (@def:group) $\Au
 
 ::: {.corollary #cor:coble-no-canonical-polarization title="No invariant big class, and the invariant effective divisors"}
 
-Let $S$ be Picard-general (@def:picard-general-coble).
+Let $S$ be @{term:def:picard-general-coble}.
 
 1. A line bundle on $S$ whose class is $\Aut(S)$-invariant is $\OO_S(aK_S)$, and $h^0(S,\OO_S(aK_S))\le1$ for every $a\in\ZZ$. So no such line bundle is big.
 2. An effective divisor on $S$ that $\Aut(S)$ preserves is $mC$ with $m\ge0$.
@@ -191,7 +191,7 @@ Let $S$ be Picard-general (@def:picard-general-coble).
 
 ::: {.proof}
 
-(1) The class is $aK_S$ by @thm:coble-invariant-classes, and $K_S$ is primitive (@def:primitive-embedding) in $\Pic(S)$.
+(1) The class is $aK_S$ by @thm:coble-invariant-classes, and $K_S$ is @{term:def:primitive-embedding/primitive} in $\Pic(S)$.
 For $a>0$, $h^0(aK_S)=0$ on the rational surface $S$.
 Let $a=-m<0$ and $D\in\abs{-mK_S}$. Then $D\cdot C = 2mK_S^2 = -2m<0$, so $C$ is a component of $D$ and $D-C\in\abs{-(m-2)K_S}$.
 By induction, $\abs{-mK_S}=\theset{\tfrac m2C}$ for even $m$, and $\abs{-mK_S}$ is empty for odd $m$ because $\abs{-K_S}$ is empty.
@@ -211,14 +211,14 @@ The fixed curve $\bar C$ is the one canonical effective divisor, and it fails th
 The following shorter argument reaches the same conclusion from three statements, and each of the three holds.
 A canonical divisor is invariant under $\Aut(X,\sigma)$.
 The automorphisms of a K3 surface that preserve a big and nef line bundle form a finite group; this is the step used in [@AEH24, Prop. 2.12 and its proof, arXiv v2 p. 6].
-The general K3 surface of type $(11,11,1)$ has an infinite automorphism group: of the $75$ families, $51$ satisfy the genus assumption, and the only other family with $\abs{\Aut(X)}<\infty$ is $(g,k,\delta)=(1,9,1)$ [@AEH24, §1, arXiv v2 p. 2], while $(11,11,1)$ has $g=k=0$ (@prop:nikulin-fixed-locus); here it is @prop:coble-automorphisms(4).
+The general K3 surface of type $(11,11,1)$ has an infinite @{term:def:endomorphism-monoid/automorphism-group}: of the $75$ families, $51$ satisfy the genus assumption, and the only other family with $\abs{\Aut(X)}<\infty$ is $(g,k,\delta)=(1,9,1)$ [@AEH24, §1, arXiv v2 p. 2], while $(11,11,1)$ has $g=k=0$ (@prop:nikulin-fixed-locus); here it is @prop:coble-automorphisms(4).
 @thm:coble-invariant-classes is sharper: it names the invariant classes, and it excludes a finite set of big classes that the automorphisms permute.
-The same finiteness holds for stable pairs, whose automorphism groups are finite [@AE23, §6B, arXiv v3 p. 17].
+The same finiteness holds for stable pairs, whose @{term:def:endomorphism-monoid/automorphism-groups} are finite [@AE23, §6B, arXiv v3 p. 17].
 :::
 
 ::: {.theorem #thm:coble-finite-stack-cover-obstruction title="Finite covers of the unmarked stack do not supply a polarization"}
 
-Work over $\CC$, and let $\mcM$ be the actual cover-retaining unpolarized Coble stack of @def:coble-moduli-functor, with the local cover presentations and descent of @lem:coble-moduli-functor-stack. Let $a:\mcP\to\mcM$ be a morphism of stacks. Suppose its geometric $2$-fibre over a Picard-general Coble cover $x=(X\to S,\sigma)$ is nonempty and has finitely many isomorphism classes. Then on $\mcP$ no assignment of a rational divisor class on the Coble surface or on its K3 cover, compatible with isomorphisms, can be big and nef over $x$. In particular a finite representable surjective morphism to a nonempty open substack of $\mcM$ cannot supply such a class on all its objects. This also holds for a finite collection of classes permuted by isomorphisms if each class is big and nef.
+Work over $\CC$, and let $\mcM$ be the actual cover-retaining unpolarized Coble stack of @def:coble-moduli-functor, with the local cover presentations and descent of @lem:coble-moduli-functor-stack. Let $a:\mcP\to\mcM$ be a morphism of stacks. Suppose its geometric $2$-fibre over a Picard-general Coble cover $x=(X\to S,\sigma)$ is nonempty and has finitely many isomorphism classes. Then on $\mcP$ no assignment of a rational divisor class on the @{term:def:coble-surface} or on its K3 cover, compatible with isomorphisms, can be big and nef over $x$. In particular a finite representable surjective morphism to a nonempty open substack of $\mcM$ cannot supply such a class on all its objects. This also holds for a finite collection of classes permuted by isomorphisms if each class is big and nef.
 
 In contrast, the arithmetic finite covers furnished by polarizations are covers of the separated period quotient, not finite representable covers of this stack. For the actual degree-two forgetful morphism of @def:coble-family-degree-two, the geometric $2$-fibre over a Picard-general point has infinitely many isomorphism classes, although the forgetful map of arithmetic quotients has degree $67\,456$.
 
@@ -228,38 +228,38 @@ In contrast, the arithmetic finite covers furnished by polarizations are covers 
 
 An object of the $2$-fibre is a pair $(y,\theta:a(y)\simeq x)$; an isomorphism from $(y,\theta)$ to $(y',\theta')$ is an isomorphism $b:y\simeq y'$ such that $\theta' a(b)=\theta$. The group $A=\Aut_{\mcM}(x)$ acts on its isomorphism classes by postcomposition of $\theta$. For any chosen $(y,\theta)$ the stabilizer of its class is exactly the image of $\Aut_{\mcP}(y)$ in $A$ under $b\mapsto\theta a(b)\theta^{-1}$: indeed, fixing the class is precisely the existence of such an isomorphism (inverting it if necessary). The orbit-stabilizer bijection identifies the index of this image with the orbit's cardinality, so the index is finite. No assertion of injectivity on inertia is needed for this argument.
 
-An assigned divisor class at $y$, transported by $\theta$ to the underlying surface or K3 cover of $x$, is invariant under this finite-index image. Consequently its $A$-orbit is finite. For a finite collection the stabilizer of any member has finite index in that image as well. By @prop:coble-automorphisms(1)--(4), on the Picard-general cover the images of $A$ on the two Picard groups are the automorphism actions used in @thm:coble-invariant-classes: automorphisms of the Coble surface lift to the cover, and the cover automorphisms commute with $\sigma$. Thus the finite-orbit theorem forces the class to be a rational multiple of $K_S$ or $\bar C$. Such a class is either zero or of strictly negative square. A big and nef rational class on a smooth projective surface has positive square (its volume is its self-intersection), hence none of these classes is big and nef. A finite representable morphism has a finite algebraic-space fibre, which over an algebraically closed field is a finite scheme with finitely many geometric points; this gives the asserted special case. Picard-general points meet every nonempty open of the period locus by the density argument preceding @lem:coble-k3-negative-curves and the local marked families of @thm:gamma-co-is-the-stack-monodromy.
+An assigned divisor class at $y$, transported by $\theta$ to the underlying surface or K3 cover of $x$, is invariant under this finite-index image. Consequently its $A$-orbit is finite. For a finite collection the stabilizer of any member has finite index in that image as well. By @prop:coble-automorphisms(1)--(4), on the Picard-general cover the images of $A$ on the two Picard groups are the automorphism actions used in @thm:coble-invariant-classes: automorphisms of the @{term:def:coble-surface} lift to the cover, and the cover automorphisms commute with $\sigma$. Thus the finite-orbit theorem forces the class to be a rational multiple of $K_S$ or $\bar C$. Such a class is either zero or of strictly negative square. A big and nef rational class on a @{term:def:smooth-projective-surface} has positive square (its volume is its self-intersection), hence none of these classes is big and nef. A finite representable morphism has a finite algebraic-space fibre, which over an @{term:def:algebraically-closed-field} is a finite scheme with finitely many geometric points; this gives the asserted special case. Picard-general points meet every nonempty open of the period locus by the density argument preceding @lem:coble-k3-negative-curves and the local marked families of @thm:gamma-co-is-the-stack-monodromy.
 
-For the degree-two forgetful morphism, a choice in the $2$-fibre over $x$ is exactly a nef degree-two numerical class on the fixed surface $S$, since $\theta$ identifies the underlying object and its cover. Its isomorphisms must induce the identity on that object via $\theta$; distinct classes are therefore not isomorphic in the $2$-fibre. Such classes exist by @prop:coble-degree-two-space(1), and the orbit of each under $A$ is infinite by the finite-orbit theorem just used. On passing instead to isomorphism classes of unmarked objects, classes on a fixed surface are taken modulo its automorphism group. Their number at the Picard-general point is the finite index computed in @prop:coble-degree-two-space(3). This is why the arithmetic covering degree does not contradict the infinite geometric fibre of the actual forgetful morphism.
+For the degree-two forgetful morphism, a choice in the $2$-fibre over $x$ is exactly a nef degree-two numerical class on the fixed surface $S$, since $\theta$ identifies the underlying object and its cover. Its isomorphisms must induce the identity on that object via $\theta$; distinct classes are therefore not isomorphic in the $2$-fibre. Such classes exist by @prop:coble-degree-two-space(1), and the orbit of each under $A$ is infinite by the finite-orbit theorem just used. On passing instead to isomorphism classes of unmarked objects, classes on a fixed surface are taken modulo its @{term:def:endomorphism-monoid/automorphism-group}. Their number at the Picard-general point is the finite index computed in @prop:coble-degree-two-space(3). This is why the arithmetic covering degree does not contradict the infinite geometric fibre of the actual forgetful morphism.
 
 :::
 
 ::: {.theorem #thm:coble-polarized-family title="A polarized family has a period map of degree divisible by $527$"}
 
-Let $g\colon\mathcal X\to B$ be a smooth proper family of K3 surfaces over a connected complex manifold, with an involution $\sigma_B$ of $\mathcal X$ over $B$, such that every fibre $(X_b,\sigma_b)$ is the K3 cover of a Coble surface as in @not:coble-polarizing-setting.
+Let $g\colon\mathcal X\to B$ be a smooth proper family of K3 surfaces over a connected complex manifold, with an involution $\sigma_B$ of $\mathcal X$ over $B$, such that every fibre $(X_b,\sigma_b)$ is the K3 cover of a @{term:def:coble-surface} as in @not:coble-polarizing-setting.
 Suppose that $\mathcal X$ has a line bundle that is big and nef on every fibre.
-Then the period map (@def:period-map) $p\colon B\to\bD(T_\Co)/\Orth(T_\Co)$ factors through $\bD(T_\Co)/\Gamma'$ for a subgroup $\Gamma'\iscontainedin\Orth(T_\Co)$ that contains the discriminant kernel (@def:mm-integral-spinor-data) and whose index (@def:index) is divisible by $17\cdot31=527$.
+Then the @{term:def:period-map/period-map} $p\colon B\to\bD(T_\Co)/\Orth(T_\Co)$ factors through $\bD(T_\Co)/\Gamma'$ for a subgroup $\Gamma'\iscontainedin\Orth(T_\Co)$ that contains the @{term:def:mm-integral-spinor-data} and whose @{term:def:index} is divisible by $17\cdot31=527$.
 If $p$ is a dominant generically finite algebraic map of integral varieties, its degree (@def:graded-object) is divisible by $527$. More generally the same conclusion holds when $p$ restricts to a finite surjective map over a nonempty Zariski open of the period quotient. In particular no such map is birational. For an arbitrary holomorphic parameter space the factorization still holds, but it does not by itself assign a global finite degree to the parameterization.
 :::
 
 ::: {.proof}
 
-Let $M$ be the line bundle. The class $\lambda\definedas c_1(M)+\sigma_B^*c_1(M)$ is a section of $R^2g_*\ZZ$ that is $\sigma_B$-invariant, and $\lambda_b^2>0$, because $\lambda_b$ is a sum of two big and nef classes (@def:nef-cone).
-Fix $b\in B$, put $S_b\definedas H^2(X_b,\ZZ)^{\sigma_b}\cong S_\Co$ and $T_b\definedas S_b^{\perp}\cong T_\Co$, and let $\mu$ be the monodromy representation (@def:transport-and-monodromy) of $\pi_1(B,b)$ on $H^2(X_b,\ZZ)$.
-It commutes (@def:commutative-diagram) with $\sigma_b^*$, so it preserves $S_b$ and $T_b$; write $\mu_S$ and $\mu_T$ for the two restrictions.
+Let $M$ be the line bundle. The class $\lambda\definedas c_1(M)+\sigma_B^*c_1(M)$ is a section of $R^2g_*\ZZ$ that is $\sigma_B$-invariant, and $\lambda_b^2>0$, because $\lambda_b$ is a sum of two big and @{term:def:nef-cone/nef-classes}.
+Fix $b\in B$, put $S_b\definedas H^2(X_b,\ZZ)^{\sigma_b}\cong S_\Co$ and $T_b\definedas S_b^{\perp}\cong T_\Co$, and let $\mu$ be the @{term:def:transport-and-monodromy/monodromy-representation} of $\pi_1(B,b)$ on $H^2(X_b,\ZZ)$.
+It @{term:def:commutative-diagram/commutes} with $\sigma_b^*$, so it preserves $S_b$ and $T_b$; write $\mu_S$ and $\mu_T$ for the two restrictions.
 By @cor:lifting-unimodular the discriminant actions of $\mu_S(c)$ and $\mu_T(c)$ correspond under the gluing isometry $\gamma_q$, for every $c$.
 
-The group (@def:group) $\mu_S(\pi_1(B,b))$ fixes $\lambda_b$, so it lies in $F\definedas\Stab_{\Orth(S_b)}(\lambda_b)$.
-The lattice $S_b$ has signature $(1,10)$ and $\lambda_b^2>0$, so $F$ acts faithfully on the negative definite (@def:definiteness) lattice $\lambda_b^{\perp}\intersect S_b$, and $F$ is finite.
+The @{term:def:group/group} $\mu_S(\pi_1(B,b))$ fixes $\lambda_b$, so it lies in $F\definedas\Stab_{\Orth(S_b)}(\lambda_b)$.
+The lattice $S_b$ has signature $(1,10)$ and $\lambda_b^2>0$, so $F$ acts faithfully on the @{term:def:definiteness/negative-definite} lattice $\lambda_b^{\perp}\intersect S_b$, and $F$ is finite.
 An element of prime order $\ell$ of $\mathrm{GL}_{11}(\ZZ)$ has a primitive $\ell$-th root of unity among its eigenvalues, so $\ell-1\le11$. So $F$ has no element of order $17$ or $31$, and $\abs F$ is prime to $17\cdot31$.
 Let $\bar F$ be the image of $F$ in $\Orth(q_{S_b})$ and $\Gamma'\iscontainedin\Orth(T_b)$ the preimage of $\gamma_q\bar F\gamma_q^{-1}$ under $\rho\colon\Orth(T_b)\to\Orth(q_{T_b})$.
 Then $\mu_T(\pi_1(B,b))\iscontainedin\Gamma'$ and $\ker\rho\iscontainedin\Gamma'$.
 The map $\rho$ is surjective (@thm:two-elementary-surjectivity) and $\abs{\Orth(q_{T_\Co})} = 2^{21}\cdot3^5\cdot5^2\cdot7\cdot17\cdot31$ (@prop:coble-discriminant-group), so $[\Orth(T_b):\Gamma'] = \abs{\Orth(q_{T_b})}/\abs{\bar F}$ is divisible by $17\cdot31$.
 
-On the universal cover of $B$ the local system $R^2g_*\ZZ$ is trivial, and the period map lifts to a map to $\bD(T_b)$ that is equivariant for $\mu_T$. So $p$ factors through $\bD(T_b)/\mu_T(\pi_1(B,b))$, and hence through $\bD(T_b)/\Gamma'$.
+On the universal cover of $B$ the local system $R^2g_*\ZZ$ is trivial, and the @{term:def:period-map/period-map} lifts to a map to $\bD(T_b)$ that is equivariant for $\mu_T$. So $p$ factors through $\bD(T_b)/\mu_T(\pi_1(B,b))$, and hence through $\bD(T_b)/\Gamma'$.
 Both $\Gamma'$ and $\Orth(T_b)$ contain $-\id$, and $\Orth(T_b)/\theset{\pm\id}$ acts effectively on $\bD(T_b)$, so $\bD(T_b)/\Gamma'\to\bD(T_b)/\Orth(T_b)$ has degree $[\Orth(T_b):\Gamma']$. In the algebraic case the intermediate lift can be taken algebraic: over the open on which the finite arithmetic cover is étale, its pullback to the normal parameter space is finite étale, and the holomorphic lift selects a connected component of degree one. Connected components of a finite étale cover of a complex algebraic variety agree with those of its analytification, by the Riemann existence theorem; the degree-one component is an algebraic section. Thus on this open the lift is algebraic. Dominance of the composite implies dominance of the lift, since the finite map between the integral period varieties preserves dimensions of closed images. Hence the extension of function fields factors through the field of the intermediate period variety and degrees multiply.
 
-In the other stated case, restrict the nonempty Zariski open further to the smooth locus of the target away from the branch locus of the finite arithmetic cover and of the given finite surjective map. These branch loci are proper closed analytic subsets on that open; they need not be algebraic for the latter map. The resulting restriction of the intermediate period variety is connected: first a nonempty Zariski open in an irreducible variety is connected, and deleting proper closed analytic subsets from its connected smooth locus leaves it path connected. The lift then gives a covering of that restriction: locally it is a map over the common base between finite topological covering spaces, so its image is a union of connected components. It is nonempty, hence surjective, and its degree is constant. The covering degrees again multiply. A holomorphic choice of a single local sheet over a small analytic open has no such consequence; it is not a birational map to the arithmetic quotient.
+In the other stated case, restrict the nonempty Zariski open further to the smooth locus of the target away from the branch locus of the finite arithmetic cover and of the given finite surjective map. These branch loci are proper @{term:def:closed-analytic-subset/closed-analytic-subsets} on that open; they need not be algebraic for the latter map. The resulting restriction of the intermediate period variety is connected: first a nonempty Zariski open in an irreducible variety is connected, and deleting proper @{term:def:closed-analytic-subset/closed-analytic-subsets} from its connected smooth locus leaves it @{term:def:path-connectedness/path-connected-00cc88d}. The lift then gives a covering of that restriction: locally it is a map over the common base between finite topological covering spaces, so its image is a union of connected components. It is nonempty, hence surjective, and its degree is constant. The covering degrees again multiply. A holomorphic choice of a single local sheet over a small analytic open has no such consequence; it is not a birational map to the arithmetic quotient.
 :::
 
 ## Polarizations as added structures
@@ -272,31 +272,31 @@ Let $\lambda\in S_\Co$ with $\lambda^2>0$, and put
 $$
 \Gamma_\lambda\definedas\theset{\gamma|_{T_\Co}\st\gamma\in\Orth(\lkt),\ \gamma(S_\Co)=S_\Co,\ \gamma(\lambda)=\lambda}.
 $$
-A pair $(S,\ell)$ of a Coble surface and a nef class (@def:nef-cone) $\ell\in\Pic(S)$ is *of type $\lambda$* if there is an isometry $\phi\colon H^2(X,\ZZ)\to\lkt$ with $\phi(f^*\Pic(S))=S_\Co$ and $\phi(f^*\ell)=\lambda$.
+A pair $(S,\ell)$ of a @{term:def:coble-surface} and a @{term:def:nef-cone/nef-class} $\ell\in\Pic(S)$ is *of type $\lambda$* if there is an isometry $\phi\colon H^2(X,\ZZ)\to\lkt$ with $\phi(f^*\Pic(S))=S_\Co$ and $\phi(f^*\ell)=\lambda$.
 
-1. $\Gamma_\lambda = b^{-1}\bigl(a(\Stab_{\Orth(S_\Co)}(\lambda))\bigr)$. It contains $\ker\rho$, the group (@def:group) $\Stab_{\Orth(S_\Co)}(\lambda)$ is finite, and
+1. $\Gamma_\lambda = b^{-1}\bigl(a(\Stab_{\Orth(S_\Co)}(\lambda))\bigr)$. It contains $\ker\rho$, the @{term:def:group/group} $\Stab_{\Orth(S_\Co)}(\lambda)$ is finite, and
 $$
 [\Orth(T_\Co):\Gamma_\lambda] = \frac{\abs{\Orth(q_{T_\Co})}}{\abs{a(\Stab_{\Orth(S_\Co)}(\lambda))}},
 $$
 which is divisible by $527$.
-2. The period $\phi_\CC(H^{2,0}(X))$ of a pair of type $\lambda$ is well defined in $\bD(T_\Co)/\Gamma_\lambda$, and two pairs of type $\lambda$ with Picard-general (@def:picard-general-coble) surfaces are isomorphic if and only if their periods in $\bD(T_\Co)/\Gamma_\lambda$ are equal.
-3. On a Picard-general surface $S$ whose K3 cover has a marking $\phi$ with $\phi(f^*\Pic(S))=S_\Co$, the nef classes $\ell$ with $(S,\ell)$ of type $\lambda$ form $[\Orth(T_\Co):\Gamma_\lambda]$ orbits (@def:group-orbit) of $\Aut(S)$, each of them infinite.
+2. The period $\phi_\CC(H^{2,0}(X))$ of a pair of type $\lambda$ is well defined in $\bD(T_\Co)/\Gamma_\lambda$, and two pairs of type $\lambda$ with @{term:def:picard-general-coble} surfaces are isomorphic if and only if their periods in $\bD(T_\Co)/\Gamma_\lambda$ are equal.
+3. On a Picard-general surface $S$ whose K3 cover has a marking $\phi$ with $\phi(f^*\Pic(S))=S_\Co$, the @{term:def:nef-cone/nef-classes} $\ell$ with $(S,\ell)$ of type $\lambda$ form $[\Orth(T_\Co):\Gamma_\lambda]$ @{term:def:group-orbit/orbits} of $\Aut(S)$, each of them infinite.
 :::
 
 ::: {.proof}
 
 (1) By @cor:lifting-unimodular, $s\perp t$ extends to $\lkt$ exactly when $a(s)=b(t)$, which is the first formula; it gives $\ker\rho=\ker b\iscontainedin\Gamma_\lambda$.
-The stabilizer (@def:group-orbit) is finite, and the order of its image is prime to $17\cdot31$, by the argument of the proof of @thm:coble-polarized-family.
-The map $b$ is surjective by @thm:two-elementary-surjectivity, which gives the index (@def:index), and the order of $\Orth(q_{T_\Co})$ is in @prop:coble-discriminant-group.
+The @{term:def:group-orbit/stabilizer} is finite, and the order of its image is prime to $17\cdot31$, by the argument of the proof of @thm:coble-polarized-family.
+The map $b$ is surjective by @thm:two-elementary-surjectivity, which gives the @{term:def:index}, and the order of $\Orth(q_{T_\Co})$ is in @prop:coble-discriminant-group.
 
 (2) Two markings as in the definition differ by an isometry of $\lkt$ that preserves $S_\Co$ and fixes $\lambda$, so the period is well defined modulo $\Gamma_\lambda$, and isomorphic pairs have the same period.
-Conversely let $(S,\ell)$ and $(S',\ell')$ have markings $\phi,\phi'$ with the same period. Then $\psi\definedas\phi'^{-1}\phi$ is a Hodge isometry from $H^2(X,\ZZ)$ to $H^2(X',\ZZ)$ with $\psi(f^*\ell)=f'^*\ell'$ and $\psi(\Pic(X))=\Pic(X')$.
+Conversely let $(S,\ell)$ and $(S',\ell')$ have markings $\phi,\phi'$ with the same period. Then $\psi\definedas\phi'^{-1}\phi$ is a @{term:not:k3-automorphism-data/hodge-isometry} from $H^2(X,\ZZ)$ to $H^2(X',\ZZ)$ with $\psi(f^*\ell)=f'^*\ell'$ and $\psi(\Pic(X))=\Pic(X')$.
 The classes $f^*\ell$ and $f'^*\ell'$ are nef of positive square, so $\psi$ carries the positive cone of $X$ to that of $X'$, and there is a unique $w$ in the group generated by the reflections in the $(-2)$-classes of $\Pic(X')$ such that $w\psi$ carries the Kähler cone (@def:closed-cone) of $X$ to that of $X'$ [@AE23, §2A, arXiv v3 p. 5].
-Then $w\psi = \varphi_*$ for an isomorphism (@def:isomorphism-of-objects) $\varphi\colon X\to X'$ [@AE23, Thm. 2.3, arXiv v3 p. 5].
-The classes $f'^*\ell'$ and $w(f'^*\ell')=\varphi_*(f^*\ell)$ are both nef, and the closure of $\Amp(X')$ is a fundamental domain (@def:fundamental-domain) for that reflection group (@def:reflection-group) [@PS24, Proposition 19.1.3(2)], so they are equal.
-The isometry $\varphi_*$ carries $\sigma_*$, which is $\id\perp-\id$ on $\Pic(X)\perp T_X$ (@lem:coble-hodge-isometries), to $\sigma'_*$; so $\varphi$ commutes (@def:commutative-diagram) with the involutions, it descends to an isomorphism $S\to S'$, and that isomorphism carries $\ell$ to $\ell'$.
+Then $w\psi = \varphi_*$ for an @{term:def:isomorphism-of-objects/isomorphism} $\varphi\colon X\to X'$ [@AE23, Thm. 2.3, arXiv v3 p. 5].
+The classes $f'^*\ell'$ and $w(f'^*\ell')=\varphi_*(f^*\ell)$ are both nef, and the closure of $\Amp(X')$ is a @{term:def:fundamental-domain} for that @{term:def:reflection-group}&#32;[@PS24, Proposition 19.1.3(2)], so they are equal.
+The isometry $\varphi_*$ carries $\sigma_*$, which is $\id\perp-\id$ on $\Pic(X)\perp T_X$ (@lem:coble-hodge-isometries), to $\sigma'_*$; so $\varphi$ @{term:def:commutative-diagram/commutes} with the involutions, it descends to an isomorphism $S\to S'$, and that isomorphism carries $\ell$ to $\ell'$.
 
-(3) Let $x\in\bD(T_\Co)$ be the period of $(X,\phi)$ and $t\in\Orth(T_\Co)$. The map $a$ is surjective (@thm:two-elementary-surjectivity), so $t$ extends to an isometry $\gamma$ of $\lkt$ that preserves $S_\Co$, and $\gamma\phi$ is a marking with period $tx$. The class $\phi^{-1}\gamma^{-1}(\lambda)$ lies in $\Pic(X)$ and has positive square; a product $w$ of reflections in $(-2)$-classes and of $\pm\id_{\Pic(X)}$ carries it to a nef class $f^*\ell$, and $\gamma\phi w^{-1}$ is a marking of $(S,\ell)$ with period $tx$, because $w$ acts trivially on the discriminant group and extends by the identity of $T_X$ or by $-\id$.
+(3) Let $x\in\bD(T_\Co)$ be the period of $(X,\phi)$ and $t\in\Orth(T_\Co)$. The map $a$ is surjective (@thm:two-elementary-surjectivity), so $t$ extends to an isometry $\gamma$ of $\lkt$ that preserves $S_\Co$, and $\gamma\phi$ is a marking with period $tx$. The class $\phi^{-1}\gamma^{-1}(\lambda)$ lies in $\Pic(X)$ and has positive square; a product $w$ of reflections in $(-2)$-classes and of $\pm\id_{\Pic(X)}$ carries it to a @{term:def:nef-cone/nef-class} $f^*\ell$, and $\gamma\phi w^{-1}$ is a marking of $(S,\ell)$ with period $tx$, because $w$ acts trivially on the discriminant group and extends by the identity of $T_X$ or by $-\id$.
 So every point of the fibre of $\bD(T_\Co)/\Gamma_\lambda\to\bD(T_\Co)/\Orth(T_\Co)$ over the class of $x$ is the period of a pair $(S,\ell)$, and by (2) the fibre is the set of $\Aut(S)$-orbits of such classes. Its cardinality is the index, the stabilizers in $\Orth(T_\Co)/\theset{\pm\id}$ of a Picard-general period being trivial by @lem:coble-hodge-isometries.
 An orbit is infinite because the stabilizer of $\ell$ in $\Aut(S)$ is finite, as in (1), and $\Aut(S)$ is infinite (@prop:coble-automorphisms).
 :::
@@ -305,12 +305,12 @@ An orbit is infinite because the stabilizer of $\ell$ in $\Aut(S)$ is finite, as
 
 Let $\lambda = e_0 = f^*H$, of square $2$, and write $\Gamma_P\definedas\Gamma_{e_0}$.
 
-1. $\Stab_{\Orth(S_\Co)}(e_0)$ is the group (@def:group) of signed permutations of $f^*E_1,\dots,f^*E_{10}$, its image under $a$ is the symmetric group $S_{10}$, and
+1. $\Stab_{\Orth(S_\Co)}(e_0)$ is the @{term:def:group/group} of signed permutations of $f^*E_1,\dots,f^*E_{10}$, its image under $a$ is the symmetric group $S_{10}$, and
 $$
 [\Orth(T_\Co):\Gamma_P] = \frac{2^{21}\cdot3^5\cdot5^2\cdot7\cdot17\cdot31}{10!} = 2^{13}\cdot3\cdot17\cdot31 = 12\,951\,552 .
 $$
-2. Let $F_2 = \bD(e_0^{\perp})/\theset{\gamma\in\Orth(\lkt)\st\gamma(e_0)=e_0}$ be the moduli space of polarized K3 surfaces of degree (@def:graded-object) $2$ [@AE23, Thm. 2.11, arXiv v3 p. 6]. The map $\bD(T_\Co)/\Gamma_P\to F_2$ is finite onto a closed subset (@def:closed-subset) $Z_P$ and injective (@def:injective-map) on the Picard-general (@def:picard-general-coble) periods. The general point of $Z_P$ is the double plane branched along an irreducible rational sextic with ten nodes.
-3. $\bD(T_\Co)/\Gamma_P$ has exactly five $0$-cusps. In the basis (@def:based-module) $[\tfrac12e_0],[\tfrac12f^*E_1],\dots,[\tfrac12f^*E_{10}]$ of $A_{S_\Co}$ they are the $S_{10}$-orbits of the nonzero isotropic classes (@def:descent-class) $\sum_ka_k[\,\cdot\,]$, $a_k\in\theset{0,1}$, namely those with $a_0=0$ and $4$ or $8$ further coordinates equal to $1$, and those with $a_0=1$ and $1$, $5$ or $9$ further coordinates equal to $1$; the orbits (@def:group-orbit) have $210$, $45$, $10$, $252$ and $10$ elements.
+2. Let $F_2 = \bD(e_0^{\perp})/\theset{\gamma\in\Orth(\lkt)\st\gamma(e_0)=e_0}$ be the moduli space of polarized K3 surfaces of degree (@def:graded-object) $2$ [@AE23, Thm. 2.11, arXiv v3 p. 6]. The map $\bD(T_\Co)/\Gamma_P\to F_2$ is finite onto a @{term:def:closed-subset} $Z_P$ and @{term:def:injective-map/injective} on the @{term:def:picard-general-coble} periods. The general point of $Z_P$ is the double plane branched along an irreducible rational sextic with ten nodes.
+3. $\bD(T_\Co)/\Gamma_P$ has exactly five $0$-cusps. In the @{term:def:based-module} $[\tfrac12e_0],[\tfrac12f^*E_1],\dots,[\tfrac12f^*E_{10}]$ of $A_{S_\Co}$ they are the $S_{10}$-orbits of the nonzero @{term:def:descent-class/isotropic-classes} $\sum_ka_k[\,\cdot\,]$, $a_k\in\theset{0,1}$, namely those with $a_0=0$ and $4$ or $8$ further coordinates equal to $1$, and those with $a_0=1$ and $1$, $5$ or $9$ further coordinates equal to $1$; the @{term:def:group-orbit/orbits} have $210$, $45$, $10$, $252$ and $10$ elements.
 :::
 
 ::: {.proof}
@@ -324,38 +324,38 @@ A signed permutation acts on $A_{S_\Co}\cong\Pic(S)/2\Pic(S)$ by the underlying 
 (2) An isometry of $\lkt$ preserves $S_\Co$ exactly when it preserves $T_\Co$, so $\Gamma_P$ is the image of the stabilizer of $T_\Co$ in the group of $F_2$, and the map is defined.
 Put $N\definedas S_\Co\intersect e_0^{\perp}\cong\generators{-2}^{10}$.
 A translate of $\bD(T_\Co)$ by an element $\gamma$ of the group of $F_2$ is $\bD(N'^{\perp})$ for $N'=\gamma(N)$, and $N'$ is spanned by ten vectors of square $-2$ that are orthogonal to every period of the translate.
-For a compact set $K$ of periods, the vectors of square $-2$ of $e_0^{\perp}$ that are orthogonal to a point of $K$ are finitely many: such a vector $v$ is orthogonal to the positive definite plane $P_x$ spanned by the real and imaginary parts of the period $x$, the form $-v^2+2\abs{\operatorname{pr}_{P_x}v}^2$ is positive definite and continuous in $x$, and it takes the value $2$ at $v$.
-So only finitely many translates meet $K$, the union of the translates is a closed analytic subset, and the map from $\bD(T_\Co)/\Gamma_P$ onto its image $Z_P$ is proper with finite fibres: the elements $\gamma$ with a given $\gamma(N)$ form one coset of the stabilizer of $T_\Co$.
+For a compact set $K$ of periods, the vectors of square $-2$ of $e_0^{\perp}$ that are orthogonal to a point of $K$ are finitely many: such a vector $v$ is orthogonal to the @{term:def:definiteness/positive-definite} plane $P_x$ spanned by the real and imaginary parts of the period $x$, the form $-v^2+2\abs{\operatorname{pr}_{P_x}v}^2$ is @{term:def:definiteness/positive-definite} and continuous in $x$, and it takes the value $2$ at $v$.
+So only finitely many translates meet $K$, the union of the translates is a @{term:def:closed-analytic-subset}, and the map from $\bD(T_\Co)/\Gamma_P$ onto its image $Z_P$ is proper with finite fibres: the elements $\gamma$ with a given $\gamma(N)$ form one coset of the stabilizer of $T_\Co$.
 If $x$ and $\gamma x$ are Picard-general periods in $\bD(T_\Co)$, then $\gamma$ carries $x^{\perp}\intersect\lkt=S_\Co$ to $(\gamma x)^{\perp}\intersect\lkt=S_\Co$, so $\gamma|_{T_\Co}\in\Gamma_P$.
 The general point is the pair $(X,e_0)$ of @not:coble-polarizing-setting: the linear system $\abs{e_0}$ is the composite of $f$ with the blowdown $S\to\PP^2$, a double cover of $\PP^2$ branched along $B$ [@DK13, §3, arXiv v1 p. 5].
 
-(3) $\Gamma_P$ contains $\ker\rho$, so by @thm:cusp-lifting(1) its orbits of primitive isotropic vectors correspond to the orbits of $\rho(\Gamma_P)$ on the nonzero isotropic classes of $A_{T_\Co}$, and by @prop:coble-polarized-moduli(1) and (1) these are the orbits of $S_{10}$ on the nonzero isotropic classes of $A_{S_\Co}$, the gluing isometry preserving isotropy.
+(3) $\Gamma_P$ contains $\ker\rho$, so by @thm:cusp-lifting(1) its orbits of primitive @{term:def:isotropic-subspace/isotropic-vectors} correspond to the orbits of $\rho(\Gamma_P)$ on the nonzero isotropic classes of $A_{T_\Co}$, and by @prop:coble-polarized-moduli(1) and (1) these are the orbits of $S_{10}$ on the nonzero isotropic classes of $A_{S_\Co}$, the gluing isometry preserving isotropy.
 The class with coordinates $a_k$ has $q$-value $\tfrac12\bigl(a_0-\sum_{i\ge1}a_i\bigr)$ modulo $2$, because $(\tfrac12e_0)^2=\tfrac12$ and $(\tfrac12f^*E_i)^2=-\tfrac12$. It is isotropic exactly when $a_0-\sum_{i\ge1}a_i$ is divisible by $4$, which gives the five orbits, and $\binom{10}4+\binom{10}8+\binom{10}1+\binom{10}5+\binom{10}9 = 527$, the number of nonzero isotropic classes (@thm:coble-zero-cusp-count(1)).
 :::
 
 ::: {.proposition #prop:coble-degree-two-space title="The numerical polarization of degree $2$"}
 
 Let $h = F_1+F_2\in\mathcal C_\Lambda$ with $F_1,F_2\in\Lambda$, $F_i^2=0$ and $F_1\cdot F_2=1$, a degree-$2$ numerical polarization (@def:coble-polarization-classes(2)), and $\lambda=\tilde h=f^*h$, of square $4$.
-Take the embedding $S_\Co\iscontainedin\lkt$ and the vector $\delta$ of @def:gamma-co-groups, so that $\delta$ is the class of $\bar C$, $S_\En = \delta^{\perp}\intersect S_\Co = f^*\Lambda$ and $T_\Co=\delta^{\perp}\intersect T_\En$, with $\tilde h$ the polarization vector (@def:polarization-vector) of [@AEGS25, Def. 2.5, arXiv v2 p. 6].
+Take the embedding $S_\Co\iscontainedin\lkt$ and the vector $\delta$ of @def:gamma-co-groups, so that $\delta$ is the class of $\bar C$, $S_\En = \delta^{\perp}\intersect S_\Co = f^*\Lambda$ and $T_\Co=\delta^{\perp}\intersect T_\En$, with $\tilde h$ the @{term:def:polarization-vector} of [@AEGS25, Def. 2.5, arXiv v2 p. 6].
 
-1. On a Picard-general (@def:picard-general-coble) surface $h$ is nef and big, and $C$ is the only irreducible curve on which it is zero.
-2. $\Gamma_{\tilde h} = R_{\gent}$, the restricted stabilizer (@def:group-orbit) of @def:gamma-co-groups(4). Its index in $\Orth(T_\Co)$ is $2^7\cdot17\cdot31 = 67\,456$, and $\bD(T_\Co)/R_{\gent}$ is the normalization of the Heegner divisor $\mch_{-2}/\gent$ of $\fentwo$ (@prop:gamma-co-images(3), @thm:normalization).
-3. On a Picard-general surface the degree-$2$ numerical polarizations form $67\,456$ orbits (@def:group-orbit) of $\Aut(S)$.
+1. On a @{term:def:picard-general-coble} surface $h$ is nef and big, and $C$ is the only irreducible curve on which it is zero.
+2. $\Gamma_{\tilde h} = R_{\gent}$, the restricted @{term:def:group-orbit/stabilizer} of @def:gamma-co-groups(4). Its index in $\Orth(T_\Co)$ is $2^7\cdot17\cdot31 = 67\,456$, and $\bD(T_\Co)/R_{\gent}$ is the normalization of the Heegner divisor $\mch_{-2}/\gent$ of $\fentwo$ (@prop:gamma-co-images(3), @thm:normalization).
+3. On a Picard-general surface the degree-$2$ numerical polarizations form $67\,456$ @{term:def:group-orbit/orbits} of $\Aut(S)$.
 :::
 
 ::: {.proof}
 
 (1) is @lem:coble-k3-negative-curves(3), with the remark that an irreducible curve $G\iscontainedin S$ with $h\cdot G=0$ has $f^*h\cdot f^*G=0$.
 
-(2) The group (@def:group) $\gent$ is the image in $\Orth(T_\En)$ of the isometries of $\lkt$ that commute with $I_\En$ and fix $\tilde h$, and $I_\En$ is $\id$ on $S_\En$ and $-\id$ on $T_\En$ [@AEGS25, Def. 2.3 and Def. 2.6, arXiv v2 pp. 5--6].
+(2) The @{term:def:group/group} $\gent$ is the image in $\Orth(T_\En)$ of the isometries of $\lkt$ that commute with $I_\En$ and fix $\tilde h$, and $I_\En$ is $\id$ on $S_\En$ and $-\id$ on $T_\En$ [@AEGS25, Def. 2.3 and Def. 2.6, arXiv v2 pp. 5--6].
 Let $\gamma\in\Orth(\lkt)$ preserve $S_\Co$ and fix $\tilde h$.
 The orthogonal complement of $\tilde h$ in $S_\Co\cong(\ZZ K_S\perp\Lambda)(2)$ is isometric to $(\generators{-1}\perp\generators{-2}\perp E_8)(2)$, whose only vectors of square $-2$ are $\pm\delta$; so $\gamma(\delta)=\pm\delta$.
 The reflection $s_\delta$ preserves $S_\Co$, fixes $\tilde h$ and acts trivially on $T_\Co$, so after composing with it $\gamma(\delta)=\delta$.
-Then $\gamma$ preserves $S_\En$ and $T_\En$, commutes (@def:commutative-diagram) with $I_\En$, and its restriction to $T_\En$ is an element of $\gent$ that fixes $\delta$. So $\gamma|_{T_\Co}\in R_{\gent}$.
+Then $\gamma$ preserves $S_\En$ and $T_\En$, @{term:def:commutative-diagram/commutes} with $I_\En$, and its restriction to $T_\En$ is an element of $\gent$ that fixes $\delta$. So $\gamma|_{T_\Co}\in R_{\gent}$.
 Conversely an element of $\Stab_{\gent}(\delta)$ is the restriction of an isometry $\gamma$ of $\lkt$ that commutes with $I_\En$ and fixes $\tilde h$; it preserves $T_\Co=\delta^{\perp}\intersect T_\En$, hence $S_\Co$, so its restriction to $T_\Co$ lies in $\Gamma_{\tilde h}$.
 The index and the normalization are the cited statements.
 
-(3) is @prop:coble-polarized-moduli(3). Every degree-$2$ numerical polarization $h' = F_1'+F_2'\in\mathcal C_\Lambda$ is nef by (1) and is of type $\tilde h$: the sublattice $\generators{F_1',F_2'}\cong U$ is unimodular, so $\Lambda$ is the orthogonal sum (@def:orthogonal-sum) of it and of an even unimodular negative definite (@def:definiteness) lattice of rank $8$, which is $E_8$, as in the proof of [@AEGS25, Lemma 2.4, arXiv v2 p. 6]. So an isometry $u$ of $\Lambda$ carries $F_i'$ to $F_i$; it preserves $\mathcal C_\Lambda$ because $h',h\in\mathcal C_\Lambda$, and $\id_{\ZZ K_S}\perp u$ extends to an isometry of $\lkt$ that preserves $S_\Co$, because $b$ is surjective.
+(3) is @prop:coble-polarized-moduli(3). Every degree-$2$ numerical polarization $h' = F_1'+F_2'\in\mathcal C_\Lambda$ is nef by (1) and is of type $\tilde h$: the sublattice $\generators{F_1',F_2'}\cong U$ is unimodular, so $\Lambda$ is the @{term:def:orthogonal-sum} of it and of an even unimodular @{term:def:definiteness/negative-definite} lattice of rank $8$, which is $E_8$, as in the proof of [@AEGS25, Lemma 2.4, arXiv v2 p. 6]. So an isometry $u$ of $\Lambda$ carries $F_i'$ to $F_i$; it preserves $\mathcal C_\Lambda$ because $h',h\in\mathcal C_\Lambda$, and $\id_{\ZZ K_S}\perp u$ extends to an isometry of $\lkt$ that preserves $S_\Co$, because $b$ is surjective.
 :::
 
 ::: {.remark #rmk:coble-half-pencil title="A half-pencil alone is not a polarization"}
@@ -369,24 +369,24 @@ The stabilizer of a class of positive square is finite (@prop:coble-polarized-mo
 ::: {.lemma #lem:coble-hyperplane-class-nef title="The hyperplane class is nef on every $S_\Co$-quasipolarized surface"}
 
 Let $\varepsilon_1,\dots,\varepsilon_{10}>0$ with $\sum_i\varepsilon_i^2<\tfrac15$, and $h_\varepsilon\definedas e_0-\sum_i\varepsilon_if^*E_i\in S_\Co\tensor\RR$.
-Let $X'$ be a K3 surface and $j\colon S_\Co\to\NS(X')$ a primitive embedding (@def:primitive-embedding) with $j(h_\varepsilon)$ big and nef.
+Let $X'$ be a K3 surface and $j\colon S_\Co\to\NS(X')$ a @{term:def:primitive-embedding/primitive-embedding} with $j(h_\varepsilon)$ big and nef.
 Then $j(e_0)$ is big and nef.
 :::
 
 ::: {.proof}
 
 Suppose a $(-2)$-curve $D$ has $D\cdot j(e_0)<0$, and let $v=c_0e_0+\sum_ic_if^*E_i$ be the orthogonal projection of $D$ to $j(S_\Co)\tensor\QQ$, written without $j$. Then $D\cdot e_0=2c_0$ and $D\cdot f^*E_i=-2c_i$, so $c_0\le-\tfrac12$.
-The orthogonal complement of $j(S_\Co)$ in $\NS(X')$ is negative definite (@def:definiteness), so $v^2\ge D^2=-2$, that is $\sum_ic_i^2\le c_0^2+1\le5c_0^2$.
+The orthogonal complement of $j(S_\Co)$ in $\NS(X')$ is @{term:def:definiteness/negative-definite}, so $v^2\ge D^2=-2$, that is $\sum_ic_i^2\le c_0^2+1\le5c_0^2$.
 Since $j(h_\varepsilon)$ is nef, $0\le D\cdot h_\varepsilon = 2c_0+2\sum_i\varepsilon_ic_i$, so $\abs{c_0}\le\sum_i\varepsilon_ic_i\le\bigl(\sum_i\varepsilon_i^2\bigr)^{1/2}\sqrt5\,\abs{c_0}<\abs{c_0}$, which is a contradiction.
 So $j(e_0)$ is nonnegative on every $(-2)$-curve, it has square $2$ and $j(e_0)\cdot j(h_\varepsilon)=2>0$, and it is nef and big.
 :::
 
 ::: {.theorem #thm:coble-plane-model-compactification title="The compactification by the plane model"}
 
-Let $\oF_2^R$ be the KSBA compactification of $F_2$ for the ramification divisor (@thm:degree-two-k3-semifan), and let $Z_P\iscontainedin F_2$ be as in @prop:coble-plane-model-space.
+Let $\oF_2^R$ be the @{term:def:ksba-compactification/ksba-compactification} of $F_2$ for the ramification divisor (@thm:degree-two-k3-semifan), and let $Z_P\iscontainedin F_2$ be as in @prop:coble-plane-model-space.
 
-1. For a Picard-general (@def:picard-general-coble) surface, let $X\to\bar X$ be the contraction of the ten curves $f^*E_i$ and $\bar R\iscontainedin\bar X$ the image of $\bar C$. Then $\bar X$ is the double plane branched along $B$, $\bar R$ is the ramification divisor of $\bar X\to\PP^2$, its pullback to $X$ is $\bar C+\sum_if^*E_i\in\abs{3e_0}$, and $(\bar X,\eps\bar R)$ is the pair that $\oF_2^R$ assigns to $(X,e_0)$. It is KSBA-stable, and so is the pair $\bigl(\PP^2,\tfrac{1+\eps}2B\bigr)$.
-2. The closure $\bar Z_P$ of the arithmetic locus $Z_P$ in $\oF_2^R$ is a closed subset (@def:closed-subset) of a projective variety (@def:projective-variety) whose points are KSBA-stable pairs. The actual irreducible ten-nodal stable-pair locus is a dense open of this closure; it is the plane-model moduli locus, not all of $Z_P$.
+1. For a @{term:def:picard-general-coble} surface, let $X\to\bar X$ be the contraction of the ten curves $f^*E_i$ and $\bar R\iscontainedin\bar X$ the image of $\bar C$. Then $\bar X$ is the double plane branched along $B$, $\bar R$ is the ramification divisor of $\bar X\to\PP^2$, its pullback to $X$ is $\bar C+\sum_if^*E_i\in\abs{3e_0}$, and $(\bar X,\eps\bar R)$ is the pair that $\oF_2^R$ assigns to $(X,e_0)$. It is KSBA-stable, and so is the pair $\bigl(\PP^2,\tfrac{1+\eps}2B\bigr)$.
+2. The closure $\bar Z_P$ of the arithmetic locus $Z_P$ in $\oF_2^R$ is a @{term:def:closed-subset} of a @{term:def:projective-variety} whose points are @{term:def:ksba-compactification/ksba-stable-pairs}. The actual irreducible ten-nodal stable-pair locus is a dense open of this closure; it is the plane-model moduli locus, not all of $Z_P$.
 :::
 
 ::: {.proof}
@@ -396,7 +396,7 @@ From $C = 6H-2\sum_iE_i$ one gets $3e_0 = f^*(\tfrac12C+\sum_iE_i) = \bar C+\sum
 The divisor on $(X,e_0)$ is the pullback of the ramification locus [@AE23, Ex. 9.20, arXiv v3 p. 33; @AET23, Thm. 1.2 and the paragraph before it, arXiv v3 p. 3].
 A K3 surface with ADE singularities and an effective ample divisor gives a stable pair [@AEH24, §3A, arXiv v2 p. 7], and $(X,\eps R)$ is stable exactly when the branch pair is (@ex:degree-two-k3-branch-pair).
 
-(2) $\oF_2^R$ is projective and its points are stable pairs [@AE23, Thm. 6.13, arXiv v3 p. 17], and it contains $F_2$ as an open subset because the ramification divisor is recognizable [@AE23, Prop. 6.12 and Ex. 9.20, arXiv v3 pp. 17, 33]. So $Z_P=\bar Z_P\intersect F_2$ is open in $\bar Z_P$. The actual nodal-sextic locus in the normalization of $Z_P$ is the open of [@YZZ25, Theorem 3.4 and Remark 3.10]; it is dense. Over a point represented by an irreducible ten-nodal double plane, the perpendicular root lattice to its hyperplane class in its Picard lattice is exactly the lattice generated by the ten exceptional $A_1$-roots, by the same source theorem. Thus any preimage in this normalization has the same invariant lattice, namely the primitive closure of the hyperplane class and these ten roots; the finite map of @prop:coble-plane-model-space(2) has only one preimage there. The image of the complement of the actual nodal locus is closed by finiteness and disjoint from the nodal locus, so the nodal locus is open in $Z_P$ and hence in $\bar Z_P$. Its closure equals $\bar Z_P$ by density. This is the stable-pair closure of the actual nodal locus.
+(2) $\oF_2^R$ is projective and its points are stable pairs [@AE23, Thm. 6.13, arXiv v3 p. 17], and it contains $F_2$ as an open subset because the ramification divisor is recognizable [@AE23, Prop. 6.12 and Ex. 9.20, arXiv v3 pp. 17, 33]. So $Z_P=\bar Z_P\intersect F_2$ is open in $\bar Z_P$. The actual nodal-sextic locus in the normalization of $Z_P$ is the open of [@YZZ25, Theorem 3.4 and Remark 3.10]; it is dense. Over a point represented by an irreducible ten-nodal double plane, the perpendicular root lattice to its @{term:def:coble-polarization-classes} in its Picard lattice is exactly the lattice generated by the ten exceptional $A_1$-roots, by the same source theorem. Thus any preimage in this normalization has the same invariant lattice, namely the primitive closure of the @{term:def:coble-polarization-classes} and these ten roots; the finite map of @prop:coble-plane-model-space(2) has only one preimage there. The image of the complement of the actual nodal locus is closed by finiteness and disjoint from the nodal locus, so the nodal locus is open in $Z_P$ and hence in $\bar Z_P$. Its closure equals $\bar Z_P$ by density. This is the stable-pair closure of the actual nodal locus.
 :::
 
 ::: {.remark #rmk:coble-plane-model-semitoroidal title="The published restriction statement, with its hypotheses checked"}
@@ -409,8 +409,8 @@ For the plane model the hypotheses are these.
 - $R\in\abs{3e_0}$ is recognizable for $M$ [@AE23, Ex. 9.20, arXiv v3 p. 33], with semifan the one of [@AET23, Thm. 1.2, arXiv v3 p. 3] (@thm:degree-two-k3-semifan).
 - The stack of $M'$-quasipolarized surfaces depends on a very irrational vector of $M'\tensor\RR$ [@AE23, Def. 2.6, arXiv v3 p. 5], and the map to the stack for $M$ needs $j(e_0)$ to be big and nef. For the vector $h_\varepsilon$ of @lem:coble-hyperplane-class-nef, with very irrational coordinates, it is.
 
-The conclusion is a statement about $F_{S_\Co}=\bD(T_\Co)/\ker\rho$, the space of surfaces with the ten curves ordered, and not about $\bD(T_\Co)/\Gamma_P$: the map from $F_{S_\Co}$ to the pairs forgets the order, so it has degree $10!$ onto $Z_P$ and is not the embedding that [@AE23, Rem. 6.10 and Prop. 6.12, arXiv v3 p. 17] suppose. So [@AE23, Thm. 9.1] is to be read for the group $\Gamma_P$: the normalization of $\bar Z_P$ is the semitoroidal compactification of $\bD(T_\Co)/\Gamma_P$ for the restricted semifan, which is $\Gamma_P$-invariant because the semifan of $F_2$ is invariant under the group of $F_2$.
-The proof in [@AE23] of the restriction statement is two sentences and rests on "the functoriality of the stable pair and semitoroidal constructions under restriction to Noether--Lefschetz subdomains"; the same step is used for the Enriques locus in the proof of [@AEGS25, Thm. 5.9, arXiv v2 p. 31], for a group that is also a stabilizer and not a pointwise stabilizer of $M'$.
+The conclusion is a statement about $F_{S_\Co}=\bD(T_\Co)/\ker\rho$, the space of surfaces with the ten curves ordered, and not about $\bD(T_\Co)/\Gamma_P$: the map from $F_{S_\Co}$ to the pairs forgets the order, so it has degree $10!$ onto $Z_P$ and is not the embedding that [@AE23, Rem. 6.10 and Prop. 6.12, arXiv v3 p. 17] suppose. So [@AE23, Thm. 9.1] is to be read for the group $\Gamma_P$: the normalization of $\bar Z_P$ is the @{term:def:semitoroidal-compactification} of $\bD(T_\Co)/\Gamma_P$ for the restricted semifan, which is $\Gamma_P$-invariant because the semifan of $F_2$ is invariant under the group of $F_2$.
+The proof in [@AE23] of the restriction statement is two sentences and rests on "the functoriality of the stable pair and semitoroidal constructions under restriction to Noether--Lefschetz subdomains"; the same step is used for the Enriques locus in the proof of [@AEGS25, Thm. 5.9, arXiv v2 p. 31], for a group that is also a stabilizer and not a @{term:def:pointwise-stabilizer-of-sublattice} of $M'$.
 The normalized-closure assertion is proved below in @thm:coble-semitoroidal-normalized-closure and applied in @cor:coble-polarized-semitoroidal-closures. This supplies the geometric normalization part of @prob:restricted-semifan without assuming the general combinatorial constancy statement for the Coble stable-pair family.
 
 A second published statement applies to the divisor of (1): for a K3 surface with a nonsymplectic group action, a combination of fixed curves and of $(-2)$-curves of the generic Picard lattice that is big and nef is said to be recognizable "with the same proof" [@AEH24, §5B, arXiv v2 p. 17]. The divisor $\bar C+\sum_if^*E_i$ is such a combination. The ten curves are not preserved by the monodromy of $\bD(T_\Co)/\Orth(T_\Co)$, so the statement is again one about a cover.
@@ -418,29 +418,29 @@ A second published statement applies to the divisor of (1): for a K3 surface wit
 
 ::: {.theorem #thm:coble-degree-two-compactification title="The compactification by the degree-$2$ polarization"}
 
-Let $\overline{\fentwo}$ be the KSBA compactification (@def:ksba-compactification) of [@AEGS25, Def. 2.10, arXiv v2 p. 8], let $\overline{\fentwo}^{\mcf}$ be the semitoroidal compactification (@def:semitoroidal-compactification) that is its normalization [@AEGS25, Thm. 5.9, arXiv v2 p. 31], and let $\Delta_2\definedas\mch_{-2}/\gent\iscontainedin\fentwo$ be the Coble divisor.
+Let $\overline{\fentwo}$ be the @{term:def:ksba-compactification/ksba-compactification} of [@AEGS25, Def. 2.10, arXiv v2 p. 8], let $\overline{\fentwo}^{\mcf}$ be the @{term:def:semitoroidal-compactification} that is its normalization [@AEGS25, Thm. 5.9, arXiv v2 p. 31], and let $\Delta_2\definedas\mch_{-2}/\gent\iscontainedin\fentwo$ be the Coble divisor.
 
-1. For an unnodal (@def:nodal-enriques-surface) surface $S$ with a degree-$2$ polarization $h$, the pair $\bigl(S,\tfrac12C+\eps W\bigr)$ of @thm:coble-pair-ksba is KSBA-stable, where $W$ is the fixed curve of the deck transformation of the map given by $\abs{2h}$. A Picard-general (@def:picard-general-coble) surface is unnodal (@lem:coble-k3-negative-curves(4)).
-2. The image $\bar\Delta$ of the closure $W_\Delta$ of $\Delta_2$ in $\overline{\fentwo}^{\mcf}$ is a closed subset (@def:closed-subset) of the projective variety (@def:projective-variety) $\overline{\fentwo}$, whose points are KSBA-stable pairs (@def:ksba-compactification).
-3. The normalization of $W_\Delta$ is a normal compactification of $\bD(T_\Co)/R_{\gent}$, and it maps finitely onto $\bar\Delta$. This map is birational exactly when the map $\fentwo\to\overline{\fentwo}$ is generically injective (@def:injective-map) on $\Delta_2$.
+1. For an unnodal (@def:nodal-enriques-surface) surface $S$ with a degree-$2$ polarization $h$, the pair $\bigl(S,\tfrac12C+\eps W\bigr)$ of @thm:coble-pair-ksba is KSBA-stable, where $W$ is the fixed curve of the deck transformation of the map given by $\abs{2h}$. A @{term:def:picard-general-coble} surface is unnodal (@lem:coble-k3-negative-curves(4)).
+2. The image $\bar\Delta$ of the closure $W_\Delta$ of $\Delta_2$ in $\overline{\fentwo}^{\mcf}$ is a @{term:def:closed-subset} of the @{term:def:projective-variety} $\overline{\fentwo}$, whose points are @{term:def:ksba-compactification/ksba-stable-pairs}.
+3. The normalization of $W_\Delta$ is a normal compactification of $\bD(T_\Co)/R_{\gent}$, and it maps finitely onto $\bar\Delta$. This map is birational exactly when the map $\fentwo\to\overline{\fentwo}$ is generically @{term:def:injective-map/injective} on $\Delta_2$.
 :::
 
 ::: {.proof}
 
 (1) is @thm:coble-pair-ksba.
-(2) The normalization map is finite, so the image of the closed set (@def:closed-subset) $W_\Delta$ is closed, and it is the closure of the image of $\Delta_2$.
+(2) The normalization map is finite, so the image of the @{term:def:closed-subset/closed-set} $W_\Delta$ is closed, and it is the closure of the image of $\Delta_2$.
 (3) $\overline{\fentwo}^{\mcf}$ contains $\fentwo$ as an open subset, so $\Delta_2$ is open in $W_\Delta$, and the normalization of $W_\Delta$ contains the normalization of $\Delta_2$ as an open dense subset; the latter is $\bD(T_\Co)/R_{\gent}$ by @thm:normalization. The map to $\bar\Delta$ is the composite of two finite maps, and a finite surjective map of irreducible varieties is birational exactly when it is generically injective.
 :::
 
 ::: {.proposition #prop:coble-nodal-ksba-specialization title="The stable pair at the general Coble period"}
 
-At a Picard-general point of $\Delta_2$ in the non-unigonal degree-$2$ model, write $S$ for the smooth Coble surface, $C$ for its anti-bicanonical curve, and $W$ for the divisorial fixed locus of the degree-$2$ deck transformation. Let $\mu\colon S\to Z$ contract $C$, and let $\bar W=\mu_*W$. For the rational coefficient $0<\eps\ll1$ of [@AEGS25, Def. 2.10], the pair assigned to this period by the normalization map $\overline{\fentwo}^{\mcf}\to\overline{\fentwo}$ is $(Z,\eps\bar W)$.
+At a Picard-general point of $\Delta_2$ in the non-unigonal degree-$2$ model, write $S$ for the smooth @{term:def:coble-surface}, $C$ for its anti-bicanonical curve, and $W$ for the divisorial fixed locus of the degree-$2$ deck transformation. Let $\mu\colon S\to Z$ contract $C$, and let $\bar W=\mu_*W$. For the rational coefficient $0<\eps\ll1$ of [@AEGS25, Def. 2.10], the pair assigned to this period by the normalization map $\overline{\fentwo}^{\mcf}\to\overline{\fentwo}$ is $(Z,\eps\bar W)$.
 
 :::
 
 ::: {.proof}
 
-**The parameter and its smoothing.** Use the non-unigonal diagram [@AEGS25, §2.1, pp. 584--585] with $Y=\PP^1\times\PP^1$, $\tau(x,y)=(-x,-y)$, and $D=Y/\tau$. The discriminant is the locus with a node fixed by the lifted Enriques involution [@AEGS25, Def. 2.7 and the discussion following it, p. 587]; the unigonal locus is a distinct Heegner divisor there. At the Picard-general Coble period the orthogonal complement of $\tilde h$ in $S_\Co$ is $(\generators{-1}\perp\generators{-2}\perp E_8)(2)$, with just the two opposite roots $\pm\delta$ (@prop:coble-degree-two-space). Thus the degree-four K3 model has exactly the one contracted $(-2)$-curve, and in the non-unigonal model its double-cover branch divisor has precisely an ordinary node at one fixed point of $\tau$ and no other singularities. This is the degree-two Coble model of [@DK13, §8, p. 522]. In particular we are working on a dense locus of the Coble divisor, not on a family of higher-codimension degenerations.
+**The parameter and its smoothing.** Use the non-unigonal diagram [@AEGS25, §2.1, pp. 584--585] with $Y=\PP^1\times\PP^1$, $\tau(x,y)=(-x,-y)$, and $D=Y/\tau$. The discriminant is the locus with a node fixed by the lifted @{term:def:enriques-surface/enriques-involution}&#32;[@AEGS25, Def. 2.7 and the discussion following it, p. 587]; the unigonal locus is a distinct Heegner divisor there. At the Picard-general Coble period the orthogonal complement of $\tilde h$ in $S_\Co$ is $(\generators{-1}\perp\generators{-2}\perp E_8)(2)$, with just the two opposite roots $\pm\delta$ (@prop:coble-degree-two-space). Thus the degree-four K3 model has exactly the one contracted $(-2)$-curve, and in the non-unigonal model its double-cover branch divisor has precisely an ordinary node at one fixed point of $\tau$ and no other singularities. This is the degree-two Coble model of [@DK13, §8, p. 522]. In particular we are working on a dense locus of the Coble divisor, not on a family of higher-codimension degenerations.
 
 Take the invariant branch section $f_0\in H^0(Y,\OO_Y(4,4))^\tau$ of this model, with $f_0(p)=0$ at that fixed point. Choose an invariant section $g$ nonzero at $p$ and a pencil $f_t=f_0+tg$ whose general member is smooth and misses all four fixed points. Such a pencil exists: the four corner monomials span the values at the four fixed points and generate the line bundle everywhere, so the invariant linear system is base-point-free and Bertini applies. After shrinking the base curve $A$ about $0$, the only singular branch fibre is the central one. Let $\pi\colon\mathcal X\to Y\times A$ be the finite flat double cover given in the total space of $\OO_Y(2,2)$ by $z^2=f_t$. Let $\mathcal R=(z=0)$ and let $\iota$ be the lift of $\tau$ acting as minus the natural linearization on the covering coordinate. Its fixed locus consists of the central point over $p$: the natural linearization of $\OO_Y(2,2)$ has eigenvalue $+1$ at each fixed point of $\tau$. Put $q\colon\mathcal X\to\mathcal Z=\mathcal X/\iota$, and let $\mathcal W=\mathcal R/\iota\subset\mathcal Z$. The quotient is projective and flat over $A$; invariants are a direct summand over the characteristic-zero base, and taking them commutes with base change. The branch divisor and hence $\mathcal R$ are flat over $A$, and exactness of invariants gives the flat closed divisor $\mathcal W$ with the stated fibres. Away from the central fixed point $q$ is étale of degree two. The generic fibre $(\mathcal Z_t,\eps\mathcal W_t)$ is precisely the pair in [@AEGS25, §2.1, Def. 2.10].
 
@@ -466,14 +466,14 @@ The finite morphism in @thm:coble-degree-two-compactification(3) is birational, 
 
 ::: {.proof}
 
-On the dense locus of @prop:coble-nodal-ksba-specialization, the pair $(Z,\eps\bar W)$ determines the minimal resolution $S$, the exceptional curve $C$, and the strict transform $W$. The equality $W\sim K_S+2h$ of @prop:coble-pair-class(1) recovers $h$ uniquely in the torsion-free group $\Pic(S)$ (the smooth Coble surface is a rational surface). The polarized pair determines its period by @prop:coble-polarized-moduli(2) and @prop:coble-degree-two-space(2). Hence the finite map is generically injective, and in characteristic zero a generically injective finite dominant morphism of integral varieties is birational. The source is normal, which gives the claimed normalization by the universal property of normalization.
+On the dense locus of @prop:coble-nodal-ksba-specialization, the pair $(Z,\eps\bar W)$ determines the minimal resolution $S$, the exceptional curve $C$, and the strict transform $W$. The equality $W\sim K_S+2h$ of @prop:coble-pair-class(1) recovers $h$ uniquely in the torsion-free group $\Pic(S)$ (the smooth @{term:def:coble-surface} is a rational surface). The polarized pair determines its period by @prop:coble-polarized-moduli(2) and @prop:coble-degree-two-space(2). Hence the finite map is generically injective, and in characteristic zero a generically injective finite dominant morphism of integral varieties is birational. The source is normal, which gives the claimed normalization by the universal property of normalization.
 
 :::
 
 
 ::: {.theorem #thm:coble-semitoroidal-normalized-closure title="Normalization of a type IV subdomain closure"}
 
-Let $V\subset V'$ be a rational nondegenerate quadratic subspace of signature $(2,n)$ in signature $(2,n')$, with $n\ge3$. Let $G'$ be an integral congruence arithmetic group on $V'$, and $H$ the image on $V$ of its setwise subdomain stabilizer. Use connected domains and component-preserving actions. Suppose $X=\bD(V)/H\to Y=\bD(V')/G'$ is generically injective. For a semitoroidal compactification $\overline Y^{\mathcal F}$, the normalization $Z$ of the reduced closure of $X$ in it is the semitoroidal compactification of $X$ whose maximal cones are the full-dimensional intersections of the ambient semifan with the cusp subspaces of $V$. The faces and rank-two compatibility data are those of this resulting semifan.
+Let $V\subset V'$ be a rational nondegenerate quadratic subspace of signature $(2,n)$ in signature $(2,n')$, with $n\ge3$. Let $G'$ be an integral congruence arithmetic group on $V'$, and $H$ the image on $V$ of its setwise subdomain stabilizer. Use connected domains and component-preserving actions. Suppose $X=\bD(V)/H\to Y=\bD(V')/G'$ is generically injective. For a @{term:def:semitoroidal-compactification} $\overline Y^{\mathcal F}$, the normalization $Z$ of the reduced closure of $X$ in it is the @{term:def:semitoroidal-compactification} of $X$ whose maximal cones are the full-dimensional intersections of the ambient semifan with the cusp subspaces of $V$. The faces and rank-two compatibility data are those of this resulting semifan.
 
 :::
 
@@ -481,7 +481,7 @@ Let $V\subset V'$ be a rational nondegenerate quadratic subspace of signature $(
 
 Choose an ambient toroidal fan $\mathcal G$ refining $\mathcal F$ by [@AE23, Thm. 5.14]. For each primitive isotropic line $I$ in $V$ the inclusion of cusp spaces is $I^{\perp V}/I\hookrightarrow I^{\perp V'}/I$. Intersect the ambient fan with these subspaces to obtain $\mathcal G_X$. The finite toroidal and minimal maps with these induced cones are supplied by K.-W. Lan, [@Lan22], Proposition 3.4(1)--(5), in Case (1), with the weaker level-inclusion hypothesis of Proposition 3.4. In particular part (4) specifies the induced cones, and part (5) gives finiteness, not just properness, for that choice.
 
-For application to these arithmetic quotients, take a normal neat principal congruence subgroup of the ambient group, preserving the component and with determinant one. Take it sufficiently deep that its subdomain stabilizer acts trivially on the negative definite orthogonal complement of $V$: the integral isometry group of the complementary lattice is finite. The source group on this level is the induced congruence group for the inclusion $\mathrm{SO}(V)\hookrightarrow\mathrm{SO}(V')$ acting identically on the orthogonal complement. This inclusion respects the type IV Shimura data. The rational cusp-space maps are precisely the above inclusions and their rank-two analogues. The rational cones are unchanged on passing to the neat level. Every element of $H$ lifts to the original ambient stabilizer, so the intersection fan is $H$-invariant. The maps descend after composition with the maps to the original targets: invariance under the finite level quotient holds on the dense domain and hence everywhere by separatedness. The descended maps are proper with finite fibres, hence finite. This argument requires neither that the original group be neat nor that the subdomain image be embedded without self-intersections.
+For application to these arithmetic quotients, take a normal neat principal congruence subgroup of the ambient group, preserving the component and with determinant one. Take it sufficiently deep that its subdomain stabilizer acts trivially on the @{term:def:definiteness/negative-definite} orthogonal complement of $V$: the integral isometry group of the complementary lattice is finite. The source group on this level is the induced @{term:def:congruence-group/congruence-group} for the inclusion $\mathrm{SO}(V)\hookrightarrow\mathrm{SO}(V')$ acting identically on the orthogonal complement. This inclusion respects the type IV Shimura data. The rational cusp-space maps are precisely the above inclusions and their rank-two analogues. The rational cones are unchanged on passing to the neat level. Every element of $H$ lifts to the original ambient stabilizer, so the intersection fan is $H$-invariant. The maps descend after composition with the maps to the original targets: invariance under the finite level quotient holds on the dense domain and hence everywhere by separatedness. The descended maps are proper with finite fibres, hence finite. This argument requires neither that the original group be neat nor that the subdomain image be embedded without self-intersections.
 
 The toroidal map $X^{\mathcal G_X}\to\overline Y^{\mathcal F}$ factors through $Z$, by dominance onto the reduced closure and normality of the source. The minimal map $X^{\mathrm{BB}}\to Y^{\mathrm{BB}}$ is finite and generically injective, so $X^{\mathrm{BB}}$ is the normalization of its reduced image. Thus the map from $Z$ to that image factors through $X^{\mathrm{BB}}$. Over the open period locus the same normalization identifies the interior with $X$, and boundary maps to minimal boundary by Lan, Proposition 3.4(1) and the compatibility of the minimal and toroidal maps. We have the sandwich
 $
@@ -499,15 +499,15 @@ This is the composite of the torus map of Lan, Proposition 3.4(2)--(3), and the 
 
 ::: {.corollary #cor:coble-polarized-semitoroidal-closures title="Normalized Coble stable-pair closures"}
 
-The normalization of $\bar Z_P$ in @thm:coble-plane-model-compactification is the semitoroidal compactification for the restricted degree-two K3 ramification semifan. The normalization of $\bar\Delta$ in @thm:coble-degree-two-compactification is the semitoroidal compactification for the restrictions $\mathcal F^k\cap\delta^\perp$, $k=2,3,4,5$, of @thm:coble-pair-semifan.
+The normalization of $\bar Z_P$ in @thm:coble-plane-model-compactification is the @{term:def:semitoroidal-compactification} for the restricted degree-two K3 ramification semifan. The normalization of $\bar\Delta$ in @thm:coble-degree-two-compactification is the @{term:def:semitoroidal-compactification} for the restrictions $\mathcal F^k\cap\delta^\perp$, $k=2,3,4,5$, of @thm:coble-pair-semifan.
 
 :::
 
 ::: {.proof}
 
-For the plane model take $V=T_\Co\otimes\QQ\subset V'=e_0^\perp\otimes\QQ$. The ambient group contains the discriminant kernel by unimodular gluing, and so is congruence. The stabilizer image and generically injective map are those of @prop:coble-plane-model-space. Algebraicity and the finite minimal extension follow from the neat-level construction in @thm:coble-semitoroidal-normalized-closure. Apply that theorem to the ambient semitoroidal normalization of [@AET23, Thm. 1.2]. The resulting normalized closure maps finitely onto the closure of the stable pairs. On the general double-plane locus the pair determines the minimal resolution and the pullback of the ramification divisor, of class $3e_0$; the Picard group of a smooth K3 is torsion-free, so the polarization $e_0$ is recovered. The polarized period therefore is recovered, by Torelli. The finite map is birational, so it is the normalization of the stable-pair closure.
+For the plane model take $V=T_\Co\otimes\QQ\subset V'=e_0^\perp\otimes\QQ$. The ambient group contains the @{term:def:mm-integral-spinor-data} by unimodular gluing, and so is congruence. The stabilizer image and generically @{term:def:injective-map} are those of @prop:coble-plane-model-space. Algebraicity and the finite minimal extension follow from the neat-level construction in @thm:coble-semitoroidal-normalized-closure. Apply that theorem to the ambient semitoroidal normalization of [@AET23, Thm. 1.2]. The resulting normalized closure maps finitely onto the closure of the stable pairs. On the general double-plane locus the pair determines the minimal resolution and the pullback of the ramification divisor, of class $3e_0$; the Picard group of a smooth K3 is torsion-free, so the polarization $e_0$ is recovered. The polarized period therefore is recovered, by Torelli. The finite map is birational, so it is the normalization of the stable-pair closure.
 
-For the numerical degree-two model use $V=T_\Co\otimes\QQ=\delta^\perp\subset T_\En\otimes\QQ$ and the ambient group $\Gamma_{\En,2}$, which contains the discriminant kernel by unimodular gluing with the identity on $S_\En$ fixing the polarization. The setwise stabilizer of the rational line $\QQ\delta$ sends its primitive vector to $\pm\delta$; the reflection in $\delta$ belongs to $\Gamma_{\En,2}$ and is trivial on its perpendicular, so its stabilizer image is exactly $R_{\gent}$. The interior map is generically injective by @prop:coble-degree-two-space(2) and its referenced normalization. Apply @thm:coble-semitoroidal-normalized-closure with [@AEGS25, Thm. 5.9]. The normalization of $W_\Delta$ is the asserted restricted compactification, and @cor:coble-degree-two-ksba-normalization identifies it with the normalization of $\bar\Delta$. Both assertions concern arithmetic compactifications; neither asserts that the actual geometric family monodromy equals a stabilizer image.
+For the numerical degree-two model use $V=T_\Co\otimes\QQ=\delta^\perp\subset T_\En\otimes\QQ$ and the ambient group $\Gamma_{\En,2}$, which contains the @{term:def:mm-integral-spinor-data} by unimodular gluing with the identity on $S_\En$ fixing the polarization. The setwise stabilizer of the rational line $\QQ\delta$ sends its primitive vector to $\pm\delta$; the reflection in $\delta$ belongs to $\Gamma_{\En,2}$ and is trivial on its perpendicular, so its stabilizer image is exactly $R_{\gent}$. The interior map is generically injective by @prop:coble-degree-two-space(2) and its referenced normalization. Apply @thm:coble-semitoroidal-normalized-closure with [@AEGS25, Thm. 5.9]. The normalization of $W_\Delta$ is the asserted restricted compactification, and @cor:coble-degree-two-ksba-normalization identifies it with the normalization of $\bar\Delta$. Both assertions concern arithmetic compactifications; neither asserts that the actual geometric family monodromy equals a stabilizer image.
 
 :::
 
@@ -524,17 +524,17 @@ D/H_P\longrightarrow D/G,\qquad D/H_A\longrightarrow D/G
 $$
 are finite of degrees $12\,951\,552$ and $67\,456$, respectively. On the degree-two side their restriction over the classical Coble period locus is the exact degree-two period space, including the special Picard loci at which the actual nef polarization is defined; for the wider smooth moduli problem the corresponding restriction is over the complement of the anti-invariant root arrangement. On the plane side the actual ten-nodal presentation has period space the quotient of the nodal-sextic arrangement complement by $H_P$. Its map is the restriction of the indicated arithmetic map, not in general the whole preimage of the classical locus. On a nonempty Zariski open of the unpolarized period quotient, the plane map is finite of the full stated degree.
 
-The normalized closures in @cor:coble-polarized-semitoroidal-closures are compactifications of these actual period spaces as dense open loci, in the sense that they contain these loci via their period maps and have the indicated full arithmetic quotients as open subvarieties. Their extra interior arithmetic points need not correspond to smooth Coble surfaces with the specified structures. They are normalizations of closures of KSBA stable-pair loci, not assertions of an equivalence of the actual unpolarized stack with a moduli stack of stable pairs.
+The normalized closures in @cor:coble-polarized-semitoroidal-closures are compactifications of these actual period spaces as dense open loci, in the sense that they contain these loci via their @{term:def:period-map/period-maps} and have the indicated full arithmetic quotients as open subvarieties. Their extra interior arithmetic points need not correspond to smooth @{term:def:coble-surface/coble-surfaces} with the specified structures. They are normalizations of closures of KSBA stable-pair loci, not assertions of an equivalence of the actual unpolarized stack with a moduli stack of stable pairs.
 
 :::
 
 ::: {.proof}
 
-The actual group identifications are @thm:gamma-co-is-the-stack-monodromy. The two full arithmetic groups contain the discriminant kernel by @prop:coble-polarized-moduli(1). That kernel contains a component-reversing isometry, the reflection in the positive norm-two generator of $T_\Co=\langle2\rangle\oplus E_{10}(2)$: it is minus the identity on the first factor, acts trivially on its order-two discriminant group and on the second factor, and reverses the orientation of a positive two-plane containing the generator. Thus restricting both ambient and covering groups to the stabilizer of $D$ leaves their indices unchanged. Since both covering groups contain the projectively trivial subgroup $\{\pm\id\}$, these indices are their generic covering degrees. Arithmetic finiteness is the finite-index quotient construction; the indices were computed in @prop:coble-plane-model-space(1) and @prop:coble-degree-two-space(2).
+The actual group identifications are @thm:gamma-co-is-the-stack-monodromy. The two full arithmetic groups contain the @{term:def:mm-integral-spinor-data} by @prop:coble-polarized-moduli(1). That kernel contains a component-reversing isometry, the reflection in the positive norm-two generator of $T_\Co=\langle2\rangle\oplus E_{10}(2)$: it is minus the identity on the first factor, acts trivially on its order-two discriminant group and on the second factor, and reverses the orientation of a positive two-plane containing the generator. Thus restricting both ambient and covering groups to the stabilizer of $D$ leaves their indices unchanged. Since both covering groups contain the projectively trivial subgroup $\{\pm\id\}$, these indices are their generic covering degrees. Arithmetic finiteness is the finite-index quotient construction; the indices were computed in @prop:coble-plane-model-space(1) and @prop:coble-degree-two-space(2).
 
-The exact degree-two loci, their saturation as preimages under $D/H_A\to D/G$, and Torelli on the actual isomorphism classes are @lem:d2-degree-two-base and @thm:coble-degree-two-torelli. In particular this uses the actual nef class, not a condition merely on a discriminant-group element. For the plane model, the group of the effective unlabelled presentation in [@YZZ25, Theorem 3.4 and Propositions 6.5--6.6] is precisely $H_P$: the gluing computation of @prop:coble-plane-model-space(1) fixes $e_0$ and permutes the ten perpendicular root classes up to signs, and the plane-period computation in @thm:gamma-co-is-stable identifies its positive restriction. The actual cover presentation has the same period space by @lem:d2-unpolarised-family and the projective monodromy computation there. The nodal locus is a nonempty algebraic open in this arithmetic quotient, by the arrangement-complement description in Yu--Zheng--Zhong, arXiv:2505.16727, Theorem 3.4 (p. 8), its proof and Remark 3.10 (p. 11), where the quotient of the excluded arrangement is a divisor. This uses the primitive closure of the invariant lattice for the irreducible ten-nodal type, not a claim that the number of nodes alone determines that lattice for reducible sextics. Its complement has closed image under the finite arithmetic forgetful map, of smaller dimension. Removing this image gives a nonempty open over which all sheets are actual ten-nodal presentations. No assertion of finiteness over every classical special point follows from this argument.
+The exact degree-two loci, their saturation as preimages under $D/H_A\to D/G$, and Torelli on the actual isomorphism classes are @lem:d2-degree-two-base and @thm:coble-degree-two-torelli. In particular this uses the actual @{term:def:nef-cone/nef-class}, not a condition merely on a discriminant-group element. For the plane model, the group of the effective unlabelled presentation in [@YZZ25, Theorem 3.4 and Propositions 6.5--6.6] is precisely $H_P$: the gluing computation of @prop:coble-plane-model-space(1) fixes $e_0$ and permutes the ten perpendicular root classes up to signs, and the plane-period computation in @thm:gamma-co-is-stable identifies its positive restriction. The actual cover presentation has the same period space by @lem:d2-unpolarised-family and the projective monodromy computation there. The nodal locus is a nonempty algebraic open in this arithmetic quotient, by the arrangement-complement description in Yu--Zheng--Zhong, arXiv:2505.16727, Theorem 3.4 (p. 8), its proof and Remark 3.10 (p. 11), where the quotient of the excluded arrangement is a divisor. This uses the primitive closure of the invariant lattice for the irreducible ten-nodal type, not a claim that the number of nodes alone determines that lattice for reducible sextics. Its complement has closed image under the finite arithmetic forgetful map, of smaller dimension. Removing this image gives a nonempty open over which all sheets are actual ten-nodal presentations. No assertion of finiteness over every classical special point follows from this argument.
 
-The actual period spaces contain the Picard-general points of their respective arithmetic quotients, by the marked-family construction and the two polarization computations. Hence the actual plane and degree-two loci have the same reduced closures as the arithmetic Noether--Lefschetz and Heegner loci used in the two compactification constructions. The plane stable pair at a nodal point recovers its degree-two quasipolarized K3 resolution and the ten exceptional curves: in the double plane their singularities are exactly ten $A_1$ points. The invariant sublattice is the primitive closure of the span of the hyperplane class and these ten roots, so any other preimage branch of the same ten-nodal period has the same invariant sublattice. The plane normalization is thus injective on that locus. The actual degree-two stable-pair closure is compared on its dense open by @prop:coble-nodal-ksba-specialization and @cor:coble-degree-two-ksba-normalization. Normalization of a reduced irreducible closure depends only on the closure, not on the choice of its dense open. The normalized closures are those of @cor:coble-polarized-semitoroidal-closures, which include the full arithmetic interior by @thm:coble-semitoroidal-normalized-closure. This proves the assertion about compactifications of the actual loci; the counterexample in @lem:d2-degree-two-base(4) prevents interpreting every point of the full Heegner locus as a smooth degree-two Coble pair.
+The actual period spaces contain the Picard-general points of their respective arithmetic quotients, by the marked-family construction and the two polarization computations. Hence the actual plane and degree-two loci have the same reduced closures as the arithmetic Noether--Lefschetz and Heegner loci used in the two compactification constructions. The plane stable pair at a nodal point recovers its degree-two quasipolarized K3 resolution and the ten exceptional curves: in the double plane their singularities are exactly ten $A_1$ points. The @{term:not:invariant-coinvariant-sublattices} is the primitive closure of the span of the @{term:def:coble-polarization-classes} and these ten roots, so any other preimage branch of the same ten-nodal period has the same @{term:not:invariant-coinvariant-sublattices}. The plane normalization is thus injective on that locus. The actual degree-two stable-pair closure is compared on its dense open by @prop:coble-nodal-ksba-specialization and @cor:coble-degree-two-ksba-normalization. Normalization of a reduced irreducible closure depends only on the closure, not on the choice of its dense open. The normalized closures are those of @cor:coble-polarized-semitoroidal-closures, which include the full arithmetic interior by @thm:coble-semitoroidal-normalized-closure. This proves the assertion about compactifications of the actual loci; the counterexample in @lem:d2-degree-two-base(4) prevents interpreting every point of the full Heegner locus as a smooth degree-two Coble pair.
 
 :::
 
@@ -547,18 +547,18 @@ Let $\Gamma'\iscontainedin\Orth(T_\Co)$ be a subgroup that contains $\ker\rho$. 
 
 ::: {.proof}
 
-Put $\Gamma=\Orth(T_\Co)$ and $N=\ker\rho$, a normal subgroup of finite index (@def:index), and for a group (@def:group) $G$ between $N$ and $\Gamma$ let $A(G)$ be the graded ring of $G$-automorphic forms on $\bD(T_\Co)$.
-The Baily--Borel compactification of $\bD(T_\Co)/G$ is the projective spectrum of $A(G)$, the forms of degree (@def:graded-object) $k$ being the sections of the $k$-th power of an ample line bundle on it [@Loo02, Thm. 2.4], as in the proof of @cor:looijenga-empty-arrangement. So $A(G)$ is a finitely generated (@def:module-subcategories) algebra.
+Put $\Gamma=\Orth(T_\Co)$ and $N=\ker\rho$, a normal subgroup of finite @{term:def:index}, and for a @{term:def:group/group} $G$ between $N$ and $\Gamma$ let $A(G)$ be the graded ring of $G$-automorphic forms on $\bD(T_\Co)$.
+The Baily--Borel compactification of $\bD(T_\Co)/G$ is the projective spectrum of $A(G)$, the forms of degree (@def:graded-object) $k$ being the sections of the $k$-th power of an ample line bundle on it [@Loo02, Thm. 2.4], as in the proof of @cor:looijenga-empty-arrangement. So $A(G)$ is a @{term:def:module-subcategories} algebra.
 The finite group $\Gamma/N$ acts on $A(N)$ with ring of invariants $A(\Gamma)$, so $A(N)$ is a finite module over $A(\Gamma)$, and so is its subring $A(\Gamma')$.
 A finite extension of graded rings induces a finite morphism of projective spectra, and on $\bD(T_\Co)/\Gamma'$ it is the covering.
 :::
 
-A semitoroidal compactification of $\bD(T_\Co)/\Gamma'$ maps to its Baily--Borel compactification (@cor:toroidal-to-baily-borel), and so to that of $F^{\mathrm{un}}_\Co$.
-A $\Gamma'$-admissible semifan $\mcf'$ is the restriction of an $\Orth(T_\Co)$-admissible semifan exactly when $g(\mcf'_I)=\mcf'_{gI}$ for every $g\in\Orth(T_\Co)$ and every primitive isotropic line $I$; then it defines a semitoroidal compactification of $F^{\mathrm{un}}_\Co$ (@def:semitoroidal-compactification), and the compactification of the cover maps finitely onto it. Call $\mcf'$ *$\Orth(T_\Co)$-invariant* in that case.
+A @{term:def:semitoroidal-compactification} of $\bD(T_\Co)/\Gamma'$ maps to its Baily--Borel compactification (@cor:toroidal-to-baily-borel), and so to that of $F^{\mathrm{un}}_\Co$.
+A $\Gamma'$-admissible semifan $\mcf'$ is the restriction of an $\Orth(T_\Co)$-admissible semifan exactly when $g(\mcf'_I)=\mcf'_{gI}$ for every $g\in\Orth(T_\Co)$ and every primitive isotropic line $I$; then it defines a @{term:def:semitoroidal-compactification} of $F^{\mathrm{un}}_\Co$ (@def:semitoroidal-compactification), and the compactification of the cover maps finitely onto it. Call $\mcf'$ *$\Orth(T_\Co)$-invariant* in that case.
 
 ::: {.theorem #thm:coble-symmetrized-compactification title="Semitoroidal descent using all conjugate polarizations"}
 
-Use one connected component $D$ of the Coble period domain and let $\Gamma$ be the component-preserving subgroup of $\Orth(T_\Co)$. Write $X_G=D/G$ for a finite-index subgroup $G$ of $\Gamma$. Take either normalized polarized compactification $Y_H$ from @cor:coble-polarized-semitoroidal-closures, at $H=\Gamma_P$ or $R_{\gent}$ intersected with $\Gamma$, with semifan $\mathcal F_H$. Then there is a normal projective semitoroidal compactification of $X_G$ whose maximal cones are the full-dimensional intersections of cones of the finite collection of translated semifans
+Use one connected component $D$ of the Coble period domain and let $\Gamma$ be the component-preserving subgroup of $\Orth(T_\Co)$. Write $X_G=D/G$ for a finite-index subgroup $G$ of $\Gamma$. Take either normalized polarized compactification $Y_H$ from @cor:coble-polarized-semitoroidal-closures, at $H=\Gamma_P$ or $R_{\gent}$ intersected with $\Gamma$, with semifan $\mathcal F_H$. Then there is a normal projective @{term:def:semitoroidal-compactification} of $X_G$ whose maximal cones are the full-dimensional intersections of cones of the finite collection of translated semifans
 $
 \{g\mathcal F_H:g\in G/(G\cap H)\}.
 $
@@ -577,7 +577,7 @@ Over the open $X_N$ the graph is closed because the factors are separated, and i
 
 Choose a toroidal fan refining $\mathcal F_H$ [@AE23, Thm. 5.14]. Take the common intersection refinement $\mathcal T$ of its finitely many $G$-translates on the common level $N$. This rational polyhedral fan has full support, is locally finite and $G$-invariant. For admissibility, one may first choose a common admissible refinement of the finite collection at a neat finite-index level, using the standard common refinement of toroidal fans (Lan, [@Lan22], Proposition 4.10 in the same-domain case). Every cone of the intersection fan contains a cone of that finer fan of the same dimension with relative interior in its own relative interior. Finiteness of the finer fan's orbits therefore gives finiteness of the intersection fan's orbits. For a noncongruence finite-index $G$ the same argument can be made in the congruence ambient group: include all translates by $\Gamma$ of a toroidal refinement for $H$, then use its $\Gamma$-invariant common refinement on every subgroup of finite index. The level changes do not change the rational cones.
 
-The toroidal compactification $X_N^{\mathcal T}$ maps to all factors $Y_H$ by the toroidal refinement, translation, the finite-level quotient with unchanged fan (Lan, Proposition 3.4(5) in the same-domain case, or the arithmetic toroidal charts), and semitoroidal contraction [@AE23, Thm. 5.13]. These maps together with the minimal map dominate the graph closure and factor through $Z_N$ by normality. The group $G/N$ acts on the product by its action on the minimal factor and permutation of the other factors, since $p_g(kx)=p_{k^{-1}g}(x)$. The closure and its normalization are invariant. The quotient $Z_G=Z_N/(G/N)$ is normal and projective, with open $X_G$; projectivity follows by tensoring the translates of an ample line bundle and descending a sufficiently divisible power. All maps are equivariant by separatedness, since they are equivariant on $X_N$. The finite-level toroidal quotient with the same $G$-invariant fan is $X_G^{\mathcal T}$, by the local arithmetic quotient construction. Thus
+The @{term:def:toroidal-compactification} $X_N^{\mathcal T}$ maps to all factors $Y_H$ by the toroidal refinement, translation, the finite-level quotient with unchanged fan (Lan, Proposition 3.4(5) in the same-domain case, or the arithmetic toroidal charts), and semitoroidal contraction [@AE23, Thm. 5.13]. These maps together with the minimal map dominate the graph closure and factor through $Z_N$ by normality. The group $G/N$ acts on the product by its action on the minimal factor and permutation of the other factors, since $p_g(kx)=p_{k^{-1}g}(x)$. The closure and its normalization are invariant. The quotient $Z_G=Z_N/(G/N)$ is normal and projective, with open $X_G$; projectivity follows by tensoring the translates of an ample line bundle and descending a sufficiently divisible power. All maps are equivariant by separatedness, since they are equivariant on $X_N$. The finite-level toroidal quotient with the same $G$-invariant fan is $X_G^{\mathcal T}$, by the local arithmetic quotient construction. Thus
 $
 X_G^{\mathcal T}\longrightarrow Z_G\longrightarrow X_G^{\mathrm{BB}}
 $
@@ -587,7 +587,7 @@ To determine the cones, use the proof of Theorem 5.14 on $X_N^{\mathcal T}\to Z_
 
 When $H\subseteq G$ and the original semifan already is $G$-invariant, the result is the compactified finite forgetful map for that same semifan. Otherwise the construction is a common refinement, not a quotient of the original polarized compactification by a group acting on that compactification. It yields a finite cover $Z_N\to Z_G$ and maps $Z_N\to Y_H$ recording the individual polarized limits.
 
-The resulting compactification is a coarse construction recording all these polarized limits. It is not a KSBA moduli space of pairs with a single canonical divisor on the unpolarized surface: even a finite orbit of big classes under its automorphism group is excluded by @thm:coble-invariant-classes. Neither the normalization nor the finite quotient proves existence of a descended universal stable pair. This is the distinction between a compactification constructed from polarized KSBA spaces and a KSBA compactification of the unpolarized moduli stack itself.
+The resulting compactification is a coarse construction recording all these polarized limits. It is not a KSBA moduli space of pairs with a single canonical divisor on the unpolarized surface: even a finite orbit of big classes under its @{term:def:endomorphism-monoid/automorphism-group} is excluded by @thm:coble-invariant-classes. Neither the normalization nor the finite quotient proves existence of a descended universal stable pair. This is the distinction between a compactification constructed from polarized KSBA spaces and a @{term:def:ksba-compactification/ksba-compactification} of the unpolarized moduli stack itself.
 
 :::
 
@@ -599,7 +599,7 @@ Then $\mcf_A$ is not $\Orth(T_\Co)$-invariant.
 
 ::: {.proof}
 
-The primitive (@def:primitive-embedding) isotropic vectors (@def:isotropic-subspace) of $T_\Co$ form one orbit (@def:group-orbit) of $\Orth(T_\Co)$ (@thm:unpolarized-cusps), so an element $g$ carries the cusp over $k=2$ to the cusp over $k=5$, and it induces an isometry of their boundary lattices.
+The @{term:def:primitive-embedding/primitive} @{term:def:isotropic-subspace/isotropic-vectors} of $T_\Co$ form one @{term:def:group-orbit/orbit} of $\Orth(T_\Co)$ (@thm:unpolarized-cusps), so an element $g$ carries the cusp over $k=2$ to the cusp over $k=5$, and it induces an isometry of their boundary lattices.
 If $\mcf_A$ were invariant, this isometry would carry $\mcf^2\intersect\delta^{\perp}$ to $\mcf^5\intersect\delta^{\perp}$.
 By @thm:coble-pair-semifan(3) the first is a fan and the second is not, and the image of a fan under an isometry is a fan.
 :::
@@ -614,14 +614,14 @@ The comparison that @prop:coble-degree-two-semifan-not-invariant makes for the d
 
 ::: {.remark #rmk:coble-unpolarized-what-remains title="What is defined on the unpolarized space"}
 
-On $F^{\mathrm{un}}_\Co$ the following are defined without a polarization: the Baily--Borel compactification, and the toroidal compactification for the Coxeter fan at its one $0$-cusp (@thm:coble-coxeter-semifan), which is invariant under the full isometry group of the boundary lattice.
-No interpretation of that toroidal compactification by stable pairs is known; the marking that a generalized Coxeter semifan needs is the missing datum of @warn:coble-marking, and by @prop:coble-degree-two-semifan-not-invariant the degree-$2$ structure supplies a nonconstant collection of restricted semifans over the one cusp. At the cusp over $k=2$ the semifan of the degree-$2$ structure is the coarsening of this Coxeter fan by one irrelevant wall (@thm:coble-pair-semifan(1) and (2)).
+On $F^{\mathrm{un}}_\Co$ the following are defined without a polarization: the Baily--Borel compactification, and the @{term:def:toroidal-compactification} for the Coxeter fan at its one $0$-cusp (@thm:coble-coxeter-semifan), which is invariant under the full isometry group of the boundary lattice.
+No interpretation of that @{term:def:toroidal-compactification} by stable pairs is known; the marking that a @{term:def:generalized-coxeter-semifan/generalized-coxeter-semifan} needs is the missing datum of @warn:coble-marking, and by @prop:coble-degree-two-semifan-not-invariant the degree-$2$ structure supplies a nonconstant collection of restricted semifans over the one cusp. At the cusp over $k=2$ the semifan of the degree-$2$ structure is the coarsening of this Coxeter fan by one irrelevant wall (@thm:coble-pair-semifan(1) and (2)).
 
 For the actual cover-retaining unpolarized stack, @thm:gamma-co-is-the-stack-monodromy gives $\Gamma_\Co=G=\Orth^+(T_\Co)$. Its arithmetic quotient $\fco=D/G$ is the same arithmetic variety as $F^{\mathrm{un}}_\Co$ (the other component is exchanged by the reflection described in @prop:coble-polarized-actual-period-loci). Its arithmetic Baily--Borel boundary is the one line and one plane orbit of @thm:o2-positive-parabolic-families, with one flag orbit, not the boundary of the stable discriminant-kernel quotient. The actual degree-two arithmetic quotient has four line, seven plane and thirteen flag orbits by the same theorem. The period loci need not be the full arithmetic quotients.
 
 The maps of arithmetic quotients go **from** the two polarized quotients to $\fco$, of degrees $12\,951\,552$ and $67\,456$ by @prop:coble-polarized-actual-period-loci. Their Baily--Borel extensions are finite. The normalized polarized stable-pair closures do not supply finite representable covers of the actual unmarked moduli stack, by @thm:coble-finite-stack-cover-obstruction. In particular neither a finite arithmetic cover nor a finite set of conjugate limits provides a canonical big and nef divisor on each unmarked object. For the effective plane presentation the chosen integral lift of projective monodromy can affect the central sign, but not its arithmetic period quotient or unoriented cusp orbits; for the universal unmarked stack the group itself is computed independently of this choice.
 
-Applying @thm:coble-symmetrized-compactification with this $G$ to either normalized polarized stable-pair closure constructs a projective semitoroidal compactification of $\fco$ recording the conjugate polarized limits on a common normal level. The noninvariance result for degree two precludes simply descending its original semifan unchanged. In the plane case the invariance of the five restricted cusp semifans remains undecided; the common-refinement construction does not require it. This answers what the normalized polarized closures supply at the level of coarse period varieties. It is not an assertion of the existence of a descended unpolarized universal stable pair, nor a classification of the stable limits or an identification of the two polarized refinements.
+Applying @thm:coble-symmetrized-compactification with this $G$ to either normalized polarized stable-pair closure constructs a projective @{term:def:semitoroidal-compactification} of $\fco$ recording the conjugate polarized limits on a common normal level. The noninvariance result for degree two precludes simply descending its original semifan unchanged. In the plane case the invariance of the five restricted cusp semifans remains undecided; the common-refinement construction does not require it. This answers what the normalized polarized closures supply at the level of coarse period varieties. It is not an assertion of the existence of a descended unpolarized universal stable pair, nor a classification of the stable limits or an identification of the two polarized refinements.
 
 The question of @qst:coble-n-polarizing-divisor has, for $n=1$, the following answer: a divisor $R+a\,f^*H$ with $H$ ample depends on the class $H$, no class $H$ is invariant (@thm:coble-invariant-classes), and for the hyperplane class of a plane model the divisor $\bar C+\sum_if^*E_i$ is the ramification divisor of the double plane (@thm:coble-plane-model-compactification(1)).
 :::

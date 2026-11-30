@@ -17,13 +17,13 @@ notes: |-
 
 ::: {.construction #cons:chamber-cone title="The chamber of a root set" defines="$R$; chamber of a root set; $C$"}
 
-Let $L$ be a hyperbolic lattice with bilinear form $\beta_L$ and Gram matrix $G$ in a chosen basis (@def:based-module), and let $R = \theset{r_1,\dots,r_k}\subset L$ be a set of roots.
+Let $L$ be a hyperbolic lattice with bilinear form $\beta_L$ and Gram matrix $G$ in a chosen @{term:def:based-module}, and let @{term:cons:chamber-cone} $=\theset{r_1,\dots,r_k}\subset L$ be a set of roots.
 The cone (@def:closed-cone) they bound is
 $$
 C \definedas \theset{\, x\in L_\RR \;:\; \beta_L(r_i, x)\geq 0 \ \textfor i = 1,\dots,k \,}
 \iscontainedin L_\RR ,
 $$
-and $C\intersect\HH^n_L$ is the polytope $P$ of @thm:coxeter-type-and-geometry(3). In coordinates the linear functional $\beta_L(r,-)$ is the row $r^{\mathsf T}G$, so the inequality defining the wall (@not:coxeter-polytope-faces) of $r$ is given by that row and not by the coordinate row of $r$.
+and $C\intersect\HH^n_L$ is the polytope $P$ of @thm:coxeter-type-and-geometry(3). In coordinates the linear functional $\beta_L(r,-)$ is the row $r^{\mathsf T}G$, so the inequality defining the @{term:not:coxeter-polytope-faces} of $r$ is given by that row and not by the coordinate row of $r$.
 :::
 
 ::: {.lemma #lem:chamber-cone-apex title="The cone has apex the origin"}
@@ -34,14 +34,14 @@ When $C$ is pointed, its only vertex as a polyhedron is $0$, which is not a poin
 
 ::: {.proof}
 
-Every hyperplane $\beta_L(r_i,-) = 0$ passes through $0$, and $C$ is the intersection of the corresponding closed half-spaces (@def:closed-half-space), so $C$ is a polyhedral cone with apex $0$.
+Every hyperplane $\beta_L(r_i,-) = 0$ passes through $0$, and $C$ is the intersection of the corresponding @{term:def:closed-half-space/closed-half-spaces}, so $C$ is a polyhedral cone with apex $0$.
 A pointed polyhedral cone has $0$ as its only vertex.
 Every point $v$ of $\HH^n_L$ has $v^2 = 1$ (@def:hyperbolic-model), and $0^2 = 0$.
 :::
 
 ::: {.proposition #prop:chamber-cone-criterion title="The volume criterion on the cone"}
 
-Let $L$ have signature (@def:signature) $(1,n)$, let $C_L^+$ be the chosen component of the positive cone (@not:reflection-groups-sign-convention), and let $C$ be as in @cons:chamber-cone.
+Let $L$ have @{term:def:signature} $(1,n)$, let $C_L^+$ be the chosen component of the @{term:not:reflection-groups-sign-convention/positive-cone}, and let $C$ be as in @cons:chamber-cone.
 Then $\vol(C\intersect\HH^n_L) < \infty$ if and only if
 
 1. every extremal ray generator $v$ of $C$ satisfies $v^2 \geq 0$;
@@ -51,7 +51,7 @@ Then $\vol(C\intersect\HH^n_L) < \infty$ if and only if
 3. the lineality space of $C$ is trivial.
 
 Under these conditions $C \iscontainedin \overline{C_L^+}$ and the closure of $C\intersect\HH^n_L$ in the projective model is the convex hull of the points determined by the extremal rays, which is criterion (1) of @thm:coxeter-polytope-volume.
-The rays with $v^2 > 0$ are the ordinary vertices and the rays with $v^2 = 0$ the ideal vertices of @prop:polytope-vertex-subdiagram, so by @thm:coxeter-polytope-volume(2) the polytope is compact exactly when no extremal ray is isotropic (@def:orthogonal-complement).
+The rays with $v^2 > 0$ are the ordinary vertices and the rays with $v^2 = 0$ the ideal vertices of @prop:polytope-vertex-subdiagram, so by @thm:coxeter-polytope-volume(2) the polytope is compact exactly when no extremal ray is @{term:def:orthogonal-complement/isotropic}.
 :::
 
 ::: {.proof}
@@ -76,43 +76,43 @@ By @thm:coxeter-polytope-volume(2) the polytope is compact exactly when it has n
 
 From the presentation of @cons:chamber-cone one reads off:
 
-- the extremal rays and the facets (@def:facet-maximal-face), with the incidence between them, the facets being the walls (@not:coxeter-polytope-faces) indexed by $R$;
+- the extremal rays and the @{term:def:facet-maximal-face/facets}, with the incidence between them, the facets being the @{term:not:coxeter-polytope-faces/walls} indexed by $R$;
 
-- a primitive integral generator of each ray, obtained by clearing denominators by their least common multiple and dividing by the greatest common divisor of the resulting entries;
+- a @{term:cons:chamber-integral-data} of each ray, obtained by clearing denominators by their least common multiple and dividing by the greatest common divisor of the resulting entries;
 
-- the Hilbert basis of the monoid (@def:semigroup-monoid) $C\intersect L$, that is, its unique minimal generating set as a monoid, together with generators for its integral points.
+- the @{term:cons:chamber-integral-data/hilbert-basis} of the @{term:def:semigroup-monoid/monoid} $C\intersect L$, that is, its unique minimal generating set as a monoid, together with generators for its integral points.
 
 The last two are the data of the chamber (@cons:chamber-cone) as a subset of $L$, and are what a computation inside $C\intersect L$ requires.
 :::
 
 ::: {#ex:chamber-of-phi-18-2-0 .example title="The chamber of the $22$ roots of $\Phi_{(18,2,0)}$"}
 
-Let $C$ be the cone cut out by the $22$ roots of $\Phi_{(18,2,0)}$ in $U(2)\oplus E_8^{\oplus 2}$ ([root vectors and folded Sterk diagrams](#sec-root-vectors-and-folded-sterk-diagrams)), or by their restriction to the rank-$10$ invariant sublattice of the block-exchange involution.
+Let $C$ be the cone cut out by the $22$ roots of $\Phi_{(18,2,0)}$ in $U(2)\oplus E_8^{\oplus 2}$ ([root vectors and folded Sterk diagrams](#sec-root-vectors-and-folded-sterk-diagrams)), or by their restriction to the rank-$10$ @{term:not:invariant-coinvariant-sublattices} of the block-exchange involution.
 In both cases $C$ is full-dimensional, closed and non-compact.
 :::
 
 ## An exact invariant for a pair of walls
 
-::: {.definition #def:bond-invariant title="The bond invariant of two roots" defines="bond invariant; $t(v,w)$"}
+::: {.definition #def:bond-invariant title="The bond invariant of two roots" defines="bond invariant; $t(v,w)$; t-v-w|$t(v,w)$"}
 
-For roots $v,w$ of an integral lattice $L$ with $v^2, w^2 \neq 0$, set
+For roots $v,w$ of an integral lattice $L$ with $v^2, w^2 \neq 0$, set @{term:def:bond-invariant/t-v-w} as follows:
 $$
 t(v,w) \definedas \frac{4\,\beta_L(v,w)^2}{v^2\, w^2} = 4\,g_{vw}^2 ,
 $$
 where $g_{vw}$ is the normalized pairing of @def:coxeter-vinberg-diagram.
-For a bond of Coxeter exponent (@def:coxeter-exponent) (@def:coxeter-matrix) $m$ one has $t = 4\cos^2(\pi/m)$, so
+For a bond of @{term:def:coxeter-exponent/coxeter-exponent} (@def:coxeter-matrix) $m$ one has $t = 4\cos^2(\pi/m)$, so
 $$
 m = 2,\ 3,\ 4,\ 6,\ \infty
 \quad\longleftrightarrow\quad
 t = 0,\ 1,\ 2,\ 3,\ 4 ,
 $$
-and $t > 4$ is the ultraparallel case, with $t = 4\cosh^2 d$ for $d$ the distance between the mirrors (@not:hyperbolic-polytope-setting) (@def:hyperbolic-model).
+and $t > 4$ is the ultraparallel case, with $t = 4\cosh^2 d$ for $d$ the distance between the @{term:not:hyperbolic-polytope-setting/mirrors} (@def:hyperbolic-model).
 :::
 
 ::: {.proposition #prop:bond-invariant-rational title="The bond invariant is rational"}
 
 Let $v,w$ be roots of an integral lattice $L$ with $v^2,w^2\neq0$.
-Then $t(v,w)\in\QQ$, and $v,w$ do not span a bond of Coxeter exponent (@def:coxeter-exponent) (@def:coxeter-matrix) $5$.
+Then $t(v,w)\in\QQ$, and $v,w$ do not span a bond of @{term:def:coxeter-exponent/coxeter-exponent} (@def:coxeter-matrix) $5$.
 For $v^2 = -2$, $w^2 = -4$ and $\beta_L(v,w) = \pm1$ the normalized pairing $g_{vw} = \pm1/(2\sqrt2)$ is irrational.
 :::
 

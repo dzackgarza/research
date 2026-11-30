@@ -10,16 +10,16 @@ tags:
 
 # Coble surfaces with finite automorphism group {#sec-coble-finite-automorphism}
 
-Kondō classifies the Coble surfaces whose automorphism group is finite in characteristic $p\neq 2$: there are exactly nine of them up to isomorphism, and the nine are distinguished by the dual graph of their effective irreducible roots [@Kon21, Theorem 1.1].
-This is the Coble analogue of the classification of complex Enriques surfaces with finite automorphism group by Nikulin and Kondō, and it replaces the Enriques lattice $\Num(Y)\iso E_{10}$ and the $(-2)$-curves on $Y$ by the Coble--Mukai lattice $\CM(S)$ of @def:coble-mukai-lattice and by effective irreducible roots.
-Two things should be separated from the start: the classification is a statement about surfaces, not about plane models, and its finiteness input is the automorphism group of a single surface, not the monodromy of any family (@rmk:kondo-what-the-classification-does-not-decide).
+Kondō classifies the @{term:def:coble-surface/coble-surfaces} whose @{term:def:endomorphism-monoid/automorphism-group} is finite in characteristic $p\neq 2$: there are exactly nine of them up to isomorphism, and the nine are distinguished by the dual graph of their @{term:def:effective-irreducible-root/effective-irreducible-roots}&#32;[@Kon21, Theorem 1.1].
+This is the Coble analogue of the classification of complex @{term:def:enriques-surface/enriques-surfaces} with finite @{term:def:endomorphism-monoid/automorphism-group} by Nikulin and Kondō, and it replaces the @{term:def:enriques-lattice} $\Num(Y)\iso E_{10}$ and the $(-2)$-curves on $Y$ by the Coble--Mukai lattice $\CM(S)$ of @def:coble-mukai-lattice and by @{term:def:effective-irreducible-root/effective-irreducible-roots}.
+Two things should be separated from the start: the classification is a statement about surfaces, not about plane models, and its finiteness input is the @{term:def:endomorphism-monoid/automorphism-group} of a single surface, not the monodromy of any family (@rmk:kondo-what-the-classification-does-not-decide).
 
 ## The classified objects
 
-::: {.definition #def:strong-coble-surface title="Coble surface in the strong sense" defines="strong Coble surface"}
+::: {.definition #def:strong-coble-surface title="Coble surface in the strong sense" defines="strong Coble surface; strong-coble-surfaces|strong Coble surfaces"}
 
 Let $S$ be a smooth projective rational surface over a field $k$ with $\abs{-K_S}=\varnothing$.
-Then $S$ is a *strong Coble surface* with boundary components $B_1,\ldots,B_n$ if
+Then $S$ is a @{term:def:strong-coble-surface} with boundary components $B_1,\ldots,B_n$ if
 $$
 \abs{-2K_S} = \theset{B_1+\cdots+B_n},
 $$
@@ -28,8 +28,8 @@ where each $B_i$ is a nonsingular rational curve and $B_i\intersect B_j=\varnoth
 
 ::: {.proposition #prop:strong-coble-is-terminal-coble title="The classified objects are exactly the terminal Coble surfaces of K3 type"}
 
-Let $S$ be a smooth projective rational surface over an algebraically closed field $k$ of characteristic $p$, with $\abs{-K_S}=\varnothing$ and $\abs{-2K_S}\neq\varnothing$.
-Then $S$ is a strong Coble surface with $n$ boundary components in the sense of @def:strong-coble-surface if and only if it is a terminal Coble surface of K3 type (@def:terminal-coble-k3-type) with $n$ boundary components (@def:coble-boundary-component).
+Let $S$ be a smooth projective rational surface over an @{term:def:algebraically-closed-field} $k$ of characteristic $p$, with $\abs{-K_S}=\varnothing$ and $\abs{-2K_S}\neq\varnothing$.
+Then $S$ is a @{term:def:strong-coble-surface} with $n$ boundary components in the sense of @def:strong-coble-surface if and only if it is a @{term:def:terminal-coble-k3-type/terminal-coble-surface-of-k3-type} with $n$ @{term:def:coble-boundary-component/boundary-components}.
 In that case $B_i^2=-4$, $K_S\cdot B_i=2$, $K_S^2=-n$, $\rho(S)=10+n$ and $n\le 10$ [@Kon21, §3; @DK25, §9.1, Corollary 9.1.5; @prop:terminal-coble-basic-rational].
 Let $\pi\colon X\too S$ be the canonical double cover defined by $\OO_S(-K_S)$.
 If $p\neq2$, then $\pi$ is separable, branched along $B_1+\cdots+B_n$, and $X$ is smooth and is a K3 surface [@DK25, Proposition 9.1.1 and the $p\neq2$ case of its proof; @KK21, Introduction].
@@ -51,14 +51,14 @@ The numerical invariants and the bound are those of @prop:terminal-coble-basic-r
 
 :::
 
-The passage between the two vocabularies matters for reading Theorem 1.1: the hypothesis is *strong*, so a Coble surface whose anti-bicanonical member is non-reduced, or which has several anti-bicanonical members, is outside the classification however many or few automorphisms it has.
-An object of the complex Coble stack $\mcM_\Co$ of @def:coble-moduli-functor has a single smooth anti-bicanonical curve, hence is strong and is classified by @thm:kondo-finite-aut-classification when its automorphism group is finite.
+The passage between the two vocabularies matters for reading Theorem 1.1: the hypothesis is *strong*, so a @{term:def:coble-surface} whose anti-bicanonical member is non-reduced, or which has several anti-bicanonical members, is outside the classification however many or few automorphisms it has.
+An object of the complex Coble stack $\mcM_\Co$ of @def:coble-moduli-functor has a single smooth anti-bicanonical curve, hence is strong and is classified by @thm:kondo-finite-aut-classification when its @{term:def:endomorphism-monoid/automorphism-group} is finite.
 
 ## The Coble--Mukai lattice and effective irreducible roots
 
 ::: {.proposition #prop:kondo-coble-mukai-is-e10 title="When the Coble--Mukai lattice is the Enriques lattice"}
 
-Let $S$ be a strong Coble surface with $n$ boundary components.
+Let $S$ be a @{term:def:strong-coble-surface} with $n$ boundary components.
 
 1. If $n=1$ or $n=2$, then $\CM(S)\iso E_{10}$ [@Kon21, Proposition 3.1(1)].
 2. If $k=\CC$, then $\CM(S)\iso E_{10}$ for every $n$ [@Kon21, Proposition 3.1(2)].
@@ -66,19 +66,19 @@ Let $S$ be a strong Coble surface with $n$ boundary components.
 For $n=1$ the lattice $\CM(S)$ is $K_S^{\perp}$ inside $\Pic(S)$ [@Kon21, Proposition 3.1, proof], and it is the home of the classes of the $(-2)$-curves, which are disjoint from the boundary.
 :::
 
-::: {.definition #def:effective-irreducible-root title="Effective roots and irreducible effective roots" defines="effective irreducible root"}
+::: {.definition #def:effective-irreducible-root title="Effective roots and irreducible effective roots" defines="effective irreducible root; effective-irreducible-roots|effective irreducible roots"}
 
-Let $S$ be a strong Coble surface.
+Let $S$ be a @{term:def:strong-coble-surface}.
 An effective class $\alpha\in\CM(S)$ with $\alpha^2=-2$ is an *effective root*, and $\alpha$ is *irreducible* if $\abs{\alpha-\beta}=\varnothing$ for every other effective root $\beta$ [@Kon21, §3].
-Since $\abs{-2K_S}=\theset{B_1+\cdots+B_n}$, the curves of negative self-intersection on $S$ are the boundary components and the $(-2)$- and $(-1)$-curves, so an effective irreducible root is either the class of a $(-2)$-curve or the class of a $(-1)$-curve boosted by half of two boundary components (@lem:effective-root-dichotomy).
-The *dual graph* of a set of effective irreducible roots has that set as its vertex set and joins two vertices by a single edge when their intersection number is $1$, by $m$ lines when it is $m$ [@Kon21, §2].
+Since $\abs{-2K_S}=\theset{B_1+\cdots+B_n}$, the curves of negative self-intersection on $S$ are the boundary components and the $(-2)$- and $(-1)$-curves, so an @{term:def:effective-irreducible-root} is either the class of a $(-2)$-curve or the class of a $(-1)$-curve boosted by half of two boundary components (@lem:effective-root-dichotomy).
+The *dual graph* of a set of @{term:def:effective-irreducible-root/effective-irreducible-roots} has that set as its vertex set and joins two vertices by a single edge when their intersection number is $1$, by $m$ lines when it is $m$ [@Kon21, §2].
 :::
 
 ::: {.lemma #lem:effective-root-dichotomy title="The two kinds of effective irreducible root, and their intersection numbers"}
 
-Let $S$ be a strong Coble surface with boundary components $B_1,\ldots,B_n$ and boundary classes $\beta_i$.
+Let $S$ be a @{term:def:strong-coble-surface} with boundary components $B_1,\ldots,B_n$ and boundary classes $\beta_i$.
 
-1. An effective irreducible root is either the class of a $(-2)$-curve on $S$, or has the form $2e+\tfrac12\beta_j+\tfrac12\beta_k$ where $E$ is a $(-1)$-curve meeting the two distinct boundary components $B_j$ and $B_k$ [@Kon21, Lemma 3.2].
+1. An @{term:def:effective-irreducible-root} is either the class of a $(-2)$-curve on $S$, or has the form $2e+\tfrac12\beta_j+\tfrac12\beta_k$ where $E$ is a $(-1)$-curve meeting the two distinct boundary components $B_j$ and $B_k$ [@Kon21, Lemma 3.2].
    The second kind is called a $(-1)$-**root**.
 2. For $(-1)$-roots $\alpha=2e+\tfrac12\beta_1+\tfrac12\beta_2$ and $\alpha'=2e'+\tfrac12\beta_1'+\tfrac12\beta_2'$,
 $$
@@ -97,7 +97,9 @@ For (3): $\alpha\cdot C=2e\cdot C$ for a $(-2)$-root $C$ as soon as $C$ is disjo
 
 ::: {.definition #def:coble-r-invariant title="The $R$-invariant in characteristic $p\neq2$" defines="R-invariant of a Coble surface"}
 
-Let $S$ be a strong Coble surface over an algebraically closed field $k$ of characteristic $p\neq2$, with boundary components $B_1,\dots,B_n$. Let $\pi\colon X\too S$ be the *separable* double cover branched along $\sum_iB_i$, with its nontrivial covering involution $\sigma$, and put $L^+=\pi^*\CM(S)$ and let $L^-$ be the orthogonal complement of $L^+$ in $\Pic(X)$; the $(-2)$-curves $\tilde B_i$ with $\pi^*(B_i)=2\tilde B_i$ lie in $L^-$ [@Kon21, §3].
+The @{term:def:coble-r-invariant} is defined using the double cover and its lattices.
+
+Let $S$ be a @{term:def:strong-coble-surface} over an @{term:def:algebraically-closed-field} $k$ of characteristic $p\neq2$, with boundary components $B_1,\dots,B_n$. Let $\pi\colon X\too S$ be the *separable* double cover branched along $\sum_iB_i$, with its nontrivial covering involution $\sigma$, and put $L^+=\pi^*\CM(S)$ and let $L^-$ be the orthogonal complement of $L^+$ in $\Pic(X)$; the $(-2)$-curves $\tilde B_i$ with $\pi^*(B_i)=2\tilde B_i$ lie in $L^-$ [@Kon21, §3].
 Put
 $$
 h^\pm = \theset{\delta^\pm\in L^\pm : \exists\delta^\mp\in L^\mp,\ (\delta^\pm)^2=-4,\ \tfrac12(\delta^+ + \delta^-)\in\Pic(X)}
@@ -121,16 +123,16 @@ The hypothesis $p\neq2$ is essential to this K3-cover formulation. In characteri
 $$
 (\tau(z)-z)^2=\tau(z^2)-z^2=0.
 $$
-Since $k(X)$ is a field, $\tau(z)=z$ for every $z$, whence $\tau=\id$. Thus **there is no nontrivial geometric deck involution** in characteristic $2$; the infinitesimal group scheme $\mu_2$ is not an order-two automorphism on geometric points, since $\mu_2(k)=\{1\}$. The source [@Kon21, §3], which assumes characteristic different from $2$, therefore does **not** define the displayed $R$-invariant through a covering involution on an arbitrary characteristic-two Coble surface. A characteristic-two analogue would require a separate definition and proof involving the $\mu_2$ action and the potentially singular cover. This does not change @def:strong-coble-surface or the characteristic-two canonical-cover theorem of @prop:strong-coble-is-terminal-coble.
+Since $k(X)$ is a field, $\tau(z)=z$ for every $z$, whence $\tau=\id$. Thus **there is no nontrivial geometric deck involution** in characteristic $2$; the infinitesimal group scheme $\mu_2$ is not an order-two automorphism on geometric points, since $\mu_2(k)=\{1\}$. The source [@Kon21, §3], which assumes characteristic different from $2$, therefore does **not** define the displayed $R$-invariant through a covering involution on an arbitrary characteristic-two @{term:def:coble-surface}. A characteristic-two analogue would require a separate definition and proof involving the $\mu_2$ action and the potentially singular cover. This does not change @def:strong-coble-surface or the characteristic-two canonical-cover theorem of @prop:strong-coble-is-terminal-coble.
 
-Under the hypotheses of @def:coble-r-invariant, a $(-2)$-curve $C$ contributes $\delta^\pm=\tilde C^+\pm\tilde C^-$, and a $(-1)$-root $2e+\tfrac12\beta_i+\tfrac12\beta_j$ contributes $\delta^+=2\tilde E+\tilde B_i+\tilde B_j$ and $\delta^-=\tilde B_i\pm\tilde B_j$, so both kinds of effective irreducible root are visible in $h^\pm$ [@Kon21, §3].
+Under the hypotheses of @def:coble-r-invariant, a $(-2)$-curve $C$ contributes $\delta^\pm=\tilde C^+\pm\tilde C^-$, and a $(-1)$-root $2e+\tfrac12\beta_i+\tfrac12\beta_j$ contributes $\delta^+=2\tilde E+\tilde B_i+\tilde B_j$ and $\delta^-=\tilde B_i\pm\tilde B_j$, so both kinds of @{term:def:effective-irreducible-root} are visible in $h^\pm$ [@Kon21, §3].
 Two differences from the Enriques case are recorded in [@Kon21, §3] and matter below: the overlattice $K_H$ may contain $(-1)$-vectors, and it does as soon as $n\ge2$, the $(-1)$-vectors being $\tfrac12(\tilde B_i+\tilde B_j)$; and $\CM(S)$ need not be $E_{10}$, so the $R$-invariant is not a refinement of a single lattice statement (@lem:kondo-possible-characteristics(1)).
 
 ::: {.corollary #cor:one-boundary-coble-roots-are-curves title="With one boundary component every effective irreducible root is a curve"}
 
-Let $S$ be a strong Coble surface with $n=1$ boundary component $B_1$.
-Then $S$ carries no $(-1)$-root, and every effective irreducible root of $S$ is the class of a $(-2)$-curve.
-Consequently, for a strong Coble surface with $n=1$ and finitely many effective irreducible roots, the vertices of the dual graph are all smooth rational curves on $S$.
+Let $S$ be a @{term:def:strong-coble-surface} with $n=1$ boundary component $B_1$.
+Then $S$ carries no $(-1)$-root, and every @{term:def:effective-irreducible-root} of $S$ is the class of a $(-2)$-curve.
+Consequently, for a @{term:def:strong-coble-surface} with $n=1$ and finitely many @{term:def:effective-irreducible-root/effective-irreducible-roots}, the vertices of the dual graph are all smooth rational curves on $S$.
 :::
 
 ::: {.proof}
@@ -143,7 +145,9 @@ A $(-1)$-root meets two *different* boundary components by @lem:effective-root-d
 
 ::: {.definition #def:coble-mukai-nef-domain title="The domain $D(S)$ and the reflection group $W(S)$" defines="Coble–Mukai nef domain"}
 
-Let $S$ be a strong Coble surface, let $\overline{\CM(S)}^+$ be the closure in $\CM(S)\otimes\RR$ of the component of $\theset{x^2>0}$ containing a nef class, and let $W(S)\subset\Orth(\CM(S))$ be generated by the reflections $s_\alpha\colon x\mapsto x+\langle x,\alpha\rangle\alpha$ in the effective irreducible roots.
+The @{term:def:coble-mukai-nef-domain} is defined as follows.
+
+Let $S$ be a @{term:def:strong-coble-surface}, let $\overline{\CM(S)}^+$ be the closure in $\CM(S)\otimes\RR$ of the component of $\theset{x^2>0}$ containing a @{term:def:nef-cone/nef-class}, and let $W(S)\subset\Orth(\CM(S))$ be generated by the reflections $s_\alpha\colon x\mapsto x+\langle x,\alpha\rangle\alpha$ in the @{term:def:effective-irreducible-root/effective-irreducible-roots}.
 Then
 $$
 D(S) = \theset{x\in\overline{\CM(S)}^+: x\cdot\alpha\ge0\text{ for every effective irreducible root }\alpha}
@@ -153,37 +157,37 @@ is preserved by $\Aut(S)$ [@Kon21, §3].
 
 ::: {.proposition #prop:coble-mukai-nef-and-completeness title="The nef cone is a fundamental domain, and a finite-index set of roots is all of them"}
 
-Let $S$ be a strong Coble surface.
+Let $S$ be a @{term:def:strong-coble-surface}.
 
-1. For $x\in\overline{\CM(S)}^+\intersect\CM(S)$, the class $x$ is nef if and only if $x\in D(S)$; the intersection of the nef cone of $S$ with $\overline{\CM(S)}^+$ is a fundamental domain for $W(S)$ [@Kon21, Proposition 3.4].
+1. For $x\in\overline{\CM(S)}^+\intersect\CM(S)$, the class $x$ is nef if and only if $x\in D(S)$; the intersection of the @{term:def:nef-cone} of $S$ with $\overline{\CM(S)}^+$ is a @{term:def:fundamental-domain} for $W(S)$ [@Kon21, Proposition 3.4].
 2. If $W(S)$ has finite index in $\Orth(\CM(S))$, then $\Aut(S)$ is finite [@Kon21, Proposition 3.5].
-3. Conversely, let $\Aut(S)$ be finite and let $\Gamma=\theset{\alpha_1,\ldots,\alpha_s}$ be a set of pairwise different effective irreducible roots whose reflection group $W(\Gamma)$ has finite index in $\Orth(\CM(S))$. Then $\alpha_1,\ldots,\alpha_s$ are the only effective irreducible roots on $S$ [@Kon21, Proposition 3.7].
+3. Conversely, let $\Aut(S)$ be finite and let $\Gamma=\theset{\alpha_1,\ldots,\alpha_s}$ be a set of pairwise different @{term:def:effective-irreducible-root/effective-irreducible-roots} whose @{term:def:reflection-group} $W(\Gamma)$ has finite index in $\Orth(\CM(S))$. Then $\alpha_1,\ldots,\alpha_s$ are the only @{term:def:effective-irreducible-root/effective-irreducible-roots} on $S$ [@Kon21, Proposition 3.7].
 :::
 
 ::: {.proof}
 
-(1) and (2) are [@Kon21, Proposition 3.4, Proposition 3.5]. (3) is [@Kon21, Proposition 3.7], proved as the corresponding statement for Enriques surfaces in Kondō's 1986 paper (Proposition 1.10 there, as cited at [@Kon21, Proposition 3.7]), and it uses the finiteness of $\Aut(S)$ to transport a root outside $\Gamma$ into one inside it by an automorphism.
+(1) and (2) are [@Kon21, Proposition 3.4, Proposition 3.5]. (3) is [@Kon21, Proposition 3.7], proved as the corresponding statement for @{term:def:enriques-surface/enriques-surfaces} in Kondō's 1986 paper (Proposition 1.10 there, as cited at [@Kon21, Proposition 3.7]), and it uses the finiteness of $\Aut(S)$ to transport a root outside $\Gamma$ into one inside it by an automorphism.
 
 :::
 
-Clause 3 is what makes a displayed set of roots an answer rather than a lower bound: it is the step that converts "these $k$ roots generate a finite-index reflection group" into "these are all the effective irreducible roots".
+Clause 3 is what makes a displayed set of roots an answer rather than a lower bound: it is the step that converts "these $k$ roots generate a finite-index @{term:def:reflection-group}" into "these are all the @{term:def:effective-irreducible-root/effective-irreducible-roots}".
 Clause 2 is the corresponding conversion in the other direction, and it is the only place where finiteness of $\Aut(S)$ enters the existence half of the classification.
 
 ## Genus one fibrations, extremality, and special bi-sections
 
 ::: {.proposition #prop:coble-fibration-dictionary title="Genus one fibrations, their Halphen models, and special bi-sections"}
 
-Let $S$ be a strong Coble surface with boundary components $B_1,\dots,B_n$.
+Let $S$ be a @{term:def:strong-coble-surface} with boundary components $B_1,\dots,B_n$.
 
-1. The genus one fibrations $p\colon S\too\PP^1$ correspond bijectively to the primitive isotropic vectors of $D(S)\intersect\CM(S)$ by taking the primitive generator $f$ of the fibre ray. For an actual general fibre $F$, [@Kon21, Lemma 3.11] gives that $[F]$ is isotropic in $D(S)\intersect\CM(S)$, not that $[F]$ is primitive; conversely a primitive isotropic $f$ gives a fibration whose pullback to the covering K3 surface is nef and isotropic. In the index-two Halphen case $[F]=2f$ with $f$ primitive [@DK25, Proposition 9.1.4, Example 9.1.7]. Thus the condition $r\cdot F=2$ in (4) says $r\cdot f=1$ when $[F]=2f$, and $r\cdot f=2$ when $[F]=f$.
+1. The genus one fibrations $p\colon S\too\PP^1$ correspond bijectively to the primitive @{term:def:isotropic-subspace/isotropic-vectors} of $D(S)\intersect\CM(S)$ by taking the primitive generator $f$ of the fibre ray. For an actual general fibre $F$, [@Kon21, Lemma 3.11] gives that $[F]$ is isotropic in $D(S)\intersect\CM(S)$, not that $[F]$ is primitive; conversely a primitive isotropic $f$ gives a fibration whose pullback to the covering K3 surface is nef and isotropic. In the index-two Halphen case $[F]=2f$ with $f$ primitive [@DK25, Proposition 9.1.4, Example 9.1.7]. Thus the condition $r\cdot F=2$ in (4) says $r\cdot f=1$ when $[F]=2f$, and $r\cdot f=2$ when $[F]=f$.
 2. Every genus one fibration on $S$ is obtained from a Halphen surface of index $2$ by blowing up all singular points, and their infinitely near points, of one reduced singular fibre, or from a Halphen surface of index $1$ by doing this to two reduced singular fibres [@Kon21, Proposition 3.8].
 3. If $F$ is blown up from a fibre of type $\II$, $\III$, $\IV$ or $\mathrm{I}_n$, then its inverse image on the covering K3 surface is of type $\IV$, $\mathrm{I}_0^*$, $\IV^*$ or $\mathrm{I}_{2n}$ respectively [@Kon21, Lemma 3.9].
-4. An effective irreducible root $r$ with $r\cdot F=2$ for a general fibre $F$ is a **special bi-section**, and the fibration is then **special**; if $\Aut(S)$ is finite, the Jacobian fibration of the minimal model of $p$ is extremal [@Kon21, Proposition 3.10]; and if $S$ has an effective irreducible root, then $S$ has a special genus one fibration [@Kon21, Lemma 3.13].
+4. An @{term:def:effective-irreducible-root} $r$ with $r\cdot F=2$ for a general fibre $F$ is a **special bi-section**, and the fibration is then **special**; if $\Aut(S)$ is finite, the Jacobian fibration of the minimal model of $p$ is extremal [@Kon21, Proposition 3.10]; and if $S$ has an @{term:def:effective-irreducible-root}, then $S$ has a special genus one fibration [@Kon21, Lemma 3.13].
 :::
 
 ::: {.proof}
 
-(1)--(3) are the cited numbered statements. For (4): special bi-sections are defined in [@Kon21, §1, §3]; extremality is [@Kon21, Proposition 3.10]; and the existence of a special fibration from a root is [@Kon21, Lemma 3.13], whose proof separates $n=1,2$, where $\CM(S)\iso E_{10}$ and Cossec's theorem for Enriques surfaces [@Kon21, Proposition 3.12] transfers, from $n\ge3$, where the bi-section of the Halphen model is examined case by case.
+(1)--(3) are the cited numbered statements. For (4): special bi-sections are defined in [@Kon21, §1, §3]; extremality is [@Kon21, Proposition 3.10]; and the existence of a special fibration from a root is [@Kon21, Lemma 3.13], whose proof separates $n=1,2$, where $\CM(S)\iso E_{10}$ and Cossec's theorem for @{term:def:enriques-surface/enriques-surfaces}&#32;[@Kon21, Proposition 3.12] transfers, from $n\ge3$, where the bi-section of the Halphen model is examined case by case.
 
 :::
 
@@ -194,12 +198,12 @@ The two kinds of root of @lem:effective-root-dichotomy are exactly the two ways 
 
 ::: {.lemma #lem:kondo-finite-aut-engine title="The engine: five moves from finiteness of $\Aut(S)$ to a complete graph of roots"}
 
-Let $S$ be a strong Coble surface in characteristic $p\neq2$ with $\Aut(S)$ finite.
+Let $S$ be a @{term:def:strong-coble-surface} in characteristic $p\neq2$ with $\Aut(S)$ finite.
 Then:
 
-1. every genus one fibration on $S$ has extremal Jacobian [@Kon21, Proposition 3.10]; each of the extremal fibrations of [@Kon21, §2, Table 3] that [@Kon21, §6] allows has a reducible fibre, whose vertices are represented by $(-1)$- and $(-2)$-roots [@Kon21, Remark 3.14], so $S$ carries an effective irreducible root;
+1. every genus one fibration on $S$ has extremal Jacobian [@Kon21, Proposition 3.10]; each of the extremal fibrations of [@Kon21, §2, Table 3] that [@Kon21, §6] allows has a reducible fibre, whose vertices are represented by $(-1)$- and $(-2)$-roots [@Kon21, Remark 3.14], so $S$ carries an @{term:def:effective-irreducible-root};
 2. some genus one fibration on $S$ is special;
-3. let $\Gamma$ be the graph of effective irreducible roots obtained from a special fibration by iterating (2) on the new fibrations produced by a special bi-section, and assume that $\Gamma$ has no $m$-tuple lines with $m\ge3$; then $W(\Gamma)$ has finite index in $\Orth(\CM(S))$ if and only if every connected parabolic subdiagram of $\Gamma$ is a component of a parabolic subdiagram of $\Gamma$ of rank $\rank\CM(S)-2=8$, and in that case $\Gamma$ is the whole set of effective irreducible roots.
+3. let $\Gamma$ be the graph of @{term:def:effective-irreducible-root/effective-irreducible-roots} obtained from a special fibration by iterating (2) on the new fibrations produced by a special bi-section, and assume that $\Gamma$ has no $m$-tuple lines with $m\ge3$; then $W(\Gamma)$ has finite index in $\Orth(\CM(S))$ if and only if every connected @{term:def:elliptic-subdiagram/parabolic-subdiagram} of $\Gamma$ is a component of a @{term:def:elliptic-subdiagram/parabolic-subdiagram} of $\Gamma$ of rank $\rank\CM(S)-2=8$, and in that case $\Gamma$ is the whole set of @{term:def:effective-irreducible-root/effective-irreducible-roots}.
 
 
 :::
@@ -210,7 +214,7 @@ Then:
 
 (2) is [@Kon21, Lemma 3.13] applied to the root of (1).
 
-(3) The graph $\Gamma$ is a finite set of $(-2)$-vectors in the even lattice $\CM(S)$ of signature $(1,9)$. Vinberg's criterion [@Kon21, Theorem 2.3] requires that set to be finite, $\Gamma$ to be non-degenerate, and the absence of $m$-tuple lines assumed in the statement, and it then gives the stated equivalence. For a lattice of signature $(1,n)$ the maximal parabolic rank is $n-1$; here $n=9$, hence the threshold is $\rank\CM(S)-2=8$.
+(3) The graph $\Gamma$ is a finite set of $(-2)$-vectors in the @{term:def:even-lattice} $\CM(S)$ of signature $(1,9)$. Vinberg's criterion [@Kon21, Theorem 2.3] requires that set to be finite, $\Gamma$ to be non-degenerate, and the absence of $m$-tuple lines assumed in the statement, and it then gives the stated equivalence. For a lattice of signature $(1,n)$ the maximal parabolic rank is $n-1$; here $n=9$, hence the threshold is $\rank\CM(S)-2=8$.
 The non-degeneracy hypothesis of that criterion is automatic here: the roots of the reducible fibres of an extremal fibration together with a special bi-section generate $\CM(S)\tensor\QQ$, so the cone $K(\Gamma)$ is strictly convex [@Kon21, Remark 3.6]. Moreover $W(\Gamma)\subseteq W(S)$, so finite index of $W(\Gamma)$ implies finite index of $W(S)$, to which @prop:coble-mukai-nef-and-completeness(2) applies. With the finite index in hand, $\Gamma$ is complete by @prop:coble-mukai-nef-and-completeness(3).
 
 The graph-finiteness sentence is [@Kon21, Theorem 5.1, §5]: the finite-index condition constrains the graph alone, with $\rank\CM(S)=10$ bounding the possible parabolic configurations. The subsequent deduction of the surface classification is [@Kon21, Theorem 1.1, §6, §7].
@@ -224,27 +228,27 @@ The two directions are used asymmetrically in [@Kon21]: the existence half (§5)
 
 ::: {.theorem #thm:kondo-possible-dual-graphs title="The possible dual graphs of effective irreducible roots"}
 
-Assume $\operatorname{char}(k)\neq2$ and let $S$ be an Enriques or a strong Coble surface with finite automorphism group.
-Then the dual graph of all effective irreducible roots on $S$ is of type $\mathrm{I}$, $\mathrm{II}$, ..., $\mathrm{VII}$, $\mathrm{MI}$ or $\mathrm{MII}$ [@Kon21, Theorem 5.1].
+Assume $\operatorname{char}(k)\neq2$ and let $S$ be an Enriques or a @{term:def:strong-coble-surface} with finite @{term:def:endomorphism-monoid/automorphism-group}.
+Then the dual graph of all @{term:def:effective-irreducible-root/effective-irreducible-roots} on $S$ is of type $\mathrm{I}$, $\mathrm{II}$, ..., $\mathrm{VII}$, $\mathrm{MI}$ or $\mathrm{MII}$ [@Kon21, Theorem 5.1].
 :::
 
 ::: {.proof}
 
-The proof is the induction of @lem:kondo-finite-aut-engine over the types of the singular fibres of a special fibration, ordered as in [@Kon21, §5, (4.4)--(4.28)], and it uses three lemmas: a reducible multiple fibre is of type $\tilde A_m$, and is of type $\mathrm{I}_n$ when it consists of $(-2)$-curves [@Kon21, Lemma 5.3]; a diagram of type $D_4$ can be realized only by $(-2)$-curves, because the intersection of a $(-2)$-root with a $(-1)$-root is even [@Kon21, Lemma 5.4]; and a special bi-section meets only the simple components of a fibre of type $\II^*$, $\III^*$, $\IV^*$ or $\mathrm{I}_n^*$ [@Kon21, Lemma 5.5].
-The steps [@Kon21, §5, (4.18), (4.23.2), (4.24.3), (4.24.4), (4.26)] are the ones where the cited 1986 proof used automorphisms of a complex K3 surface; they are replaced by the arguments producing $\Gamma_{\mathrm{MII}}$, $\Gamma_{\mathrm{MI}}$ and the two exclusions by extremal rational elliptic surfaces, and the two remaining multiple-fibre configurations are excluded by Martin's Lemma 10.12, as cited at [@Kon21, §5].
+The proof is the induction of @lem:kondo-finite-aut-engine over the types of the singular fibres of a special fibration, ordered as in [@Kon21, §5, (4.4)--(4.28)], and it uses three lemmas: a reducible @{term:def:multiple-fibre} is of type $\tilde A_m$, and is of type $\mathrm{I}_n$ when it consists of $(-2)$-curves [@Kon21, Lemma 5.3]; a diagram of type $D_4$ can be realized only by $(-2)$-curves, because the intersection of a $(-2)$-root with a $(-1)$-root is even [@Kon21, Lemma 5.4]; and a special bi-section meets only the simple components of a fibre of type $\II^*$, $\III^*$, $\IV^*$ or $\mathrm{I}_n^*$ [@Kon21, Lemma 5.5].
+The steps [@Kon21, §5, (4.18), (4.23.2), (4.24.3), (4.24.4), (4.26)] are the ones where the cited 1986 proof used automorphisms of a complex K3 surface; they are replaced by the arguments producing $\Gamma_{\mathrm{MII}}$, $\Gamma_{\mathrm{MI}}$ and the two exclusions by extremal @{term:def:halphen-surface-index/rational-elliptic-surfaces}, and the two remaining multiple-fibre configurations are excluded by Martin's Lemma 10.12, as cited at [@Kon21, §5].
 :::
 
 ## The classification
 
 ::: {.lemma #lem:kondo-exhibited-graph-finiteness title="Finite automorphism groups from the exhibited root graphs"}
-Let $S$ be one of the strong Coble surfaces exhibited in [@Kon21, Example 4.1, Example 4.3, Example 4.5, Example 4.7, Example 4.9, Example 4.12, Example 4.15, Example 4.17, Example 4.20], and let $\Gamma$ be its displayed graph of effective irreducible roots.
-Then $W(\Gamma)$ has finite index in $\Orth(\CM(S))$, $\Aut(S)$ is finite, and $\Gamma$ is the complete graph of effective irreducible roots on $S$.
+Let $S$ be one of the @{term:def:strong-coble-surface/strong-coble-surfaces} exhibited in [@Kon21, Example 4.1, Example 4.3, Example 4.5, Example 4.7, Example 4.9, Example 4.12, Example 4.15, Example 4.17, Example 4.20], and let $\Gamma$ be its displayed graph of @{term:def:effective-irreducible-root/effective-irreducible-roots}.
+Then $W(\Gamma)$ has finite index in $\Orth(\CM(S))$, $\Aut(S)$ is finite, and $\Gamma$ is the complete graph of @{term:def:effective-irreducible-root/effective-irreducible-roots} on $S$.
 This conclusion uses Kondō's Theorem 2.3 and Propositions 3.5 and 3.7, not a row of Theorem 1.1 or Table 2.
 :::
 
 ::: {.proof}
 
-The Coble--Mukai lattice has signature $(1,9)$ [@KK21, Introduction]. Vinberg's criterion [@Kon21, Theorem 2.3] therefore applies to a finite set $\Delta$ of $(-2)$-vectors precisely when $\Gamma$ is non-degenerate, contains no $m$-tuple lines with $m\ge3$, and every connected parabolic subdiagram of $\Gamma$ is a connected component of a parabolic subdiagram of rank $n-1=8$; then $W(\Gamma)$ has finite index in $\Orth(\CM(S))$.
+The Coble--Mukai lattice has signature $(1,9)$ [@KK21, Introduction]. Vinberg's criterion [@Kon21, Theorem 2.3] therefore applies to a finite set $\Delta$ of $(-2)$-vectors precisely when $\Gamma$ is non-degenerate, contains no $m$-tuple lines with $m\ge3$, and every connected @{term:def:elliptic-subdiagram/parabolic-subdiagram} of $\Gamma$ is a connected component of a @{term:def:elliptic-subdiagram/parabolic-subdiagram} of rank $n-1=8$; then $W(\Gamma)$ has finite index in $\Orth(\CM(S))$.
 Here $\Delta$ has $12$, $20$ or $40$ elements in the cited examples. Figures 2--6 have only single and double lines, and the definitions of the remaining two graphs likewise give only these two multiplicities [@Kon21, Figures 2--6, Example 4.17, Example 4.20], so no $m$-tuple line with $m\ge3$ occurs.
 For the graph types of Examples 4.1, 4.5, 4.7, 4.9 and 4.15, non-degeneracy is part of Kondō's graphwise assertion quoted below, whose fibration basis is [@Kon21, Remark 3.6]: the reducible fibres of an extremal genus-one fibration together with a special bi-section generate $\CM(S)\tensor\QQ$, hence $K(\Gamma)$ is strictly convex. For $\mathrm{MI}$ and $\mathrm{MII}$, [@Kon21, Lemma 4.18, Lemma 4.21] say explicitly that every maximal parabolic diagram defines a special genus-one fibration, so the same remark applies without assuming that the displayed roots are already complete. The two transferred cases are handled below by graph and lattice identification, not by assuming completeness.
 
@@ -261,15 +265,15 @@ The maximal-parabolic condition is checked graph by graph, not inferred from Tab
 | $\Gamma_{\mathrm{MII}}$ | [@Kon21, Lemma 4.21] proves the same statement, with component-rank multisets $\{7,1\}$, $\{5,2,1\}$, $\{3,3,1,1\}$ and $\{2,2,2,2\}$. |
 
 For the one-boundary type $\mathrm I$ example and the characteristic-$5$ type $\mathrm{VI}$ example, the two transfers asserted in the table are legitimate: the graphs are respectively the same abstract $\Gamma_{\mathrm I}$ and $\Gamma_{\mathrm{VI}}$, and the ambient lattice is $E_{10}$ for each one-boundary surface by [@Kon21, Proposition 3.1(1)], as it is for the type $\mathrm I$--$\mathrm{VII}$ companion graphs by [@Kon21, Lemma 6.1]. Vinberg's criterion therefore transfers together with the abstract graph and the ambient $E_{10}$. So every exhibited graph satisfies the complete hypothesis of that criterion and $W(\Gamma)$ has finite index.
-Since $W(\Gamma)\subseteq W(S)$, $W(S)$ has finite index in $\Orth(\CM(S))$ as well, and $\Aut(S)$ is finite by [@Kon21, Proposition 3.5]. Only with this finiteness established does [@Kon21, Proposition 3.7] apply, proving that the displayed $\Gamma$ is the whole set of effective irreducible roots. No finiteness assertion is made for any other strong or terminal Coble surface.
+Since $W(\Gamma)\subseteq W(S)$, $W(S)$ has finite index in $\Orth(\CM(S))$ as well, and $\Aut(S)$ is finite by [@Kon21, Proposition 3.5]. Only with this finiteness established does [@Kon21, Proposition 3.7] apply, proving that the displayed $\Gamma$ is the whole set of @{term:def:effective-irreducible-root/effective-irreducible-roots}. No finiteness assertion is made for any other strong or @{term:def:terminal-coble-surface}.
 
 :::
 
 ::: {.theorem #thm:kondo-finite-aut-classification title="Coble surfaces with finite automorphism group in characteristic $p\neq2$"}
 
-Let $S$ be a strong Coble surface over an algebraically closed field of characteristic $p\neq2$, with finite automorphism group.
+Let $S$ be a @{term:def:strong-coble-surface} over an @{term:def:algebraically-closed-field} of characteristic $p\neq2$, with finite @{term:def:endomorphism-monoid/automorphism-group}.
 Then $S$ is isomorphic to exactly one of the nine surfaces of the table below. Each row is realized by such a surface: existence and finiteness are @lem:kondo-exhibited-graph-finiteness, proved above independently of Table 2, and classification and uniqueness are [@Kon21, Theorem 1.1].
-Here $n$ is the number of boundary components, $k$ is the number of effective irreducible roots — Kondō's letter, which the ground-field symbol of @def:strong-coble-surface must not be confused with — the two middle columns count the roots by kind, and the last-but-one column is the $R$-invariant of @def:coble-r-invariant.
+Here $n$ is the number of boundary components, $k$ is the number of @{term:def:effective-irreducible-root/effective-irreducible-roots} — Kondō's letter, which the ground-field symbol of @def:strong-coble-surface must not be confused with — the two middle columns count the roots by kind, and the last-but-one column is the $R$-invariant of @def:coble-r-invariant.
 :::
 
 | type | $p$ | $n$ | $k$ | $(-2)$-roots | $(-1)$-roots | $\Aut(S)$ | $R$-invariant | source |
@@ -288,9 +292,9 @@ The $(-2)$/$(-1)$ split in the table is the one computed in [@Kon21, §6]: case 
 
 ::: {.corollary #cor:kondo-finite-aut-over-c title="Over the complex numbers there are exactly three"}
 
-Let $S$ be a strong Coble surface over $\CC$ with finite automorphism group.
+Let $S$ be a @{term:def:strong-coble-surface} over $\CC$ with finite @{term:def:endomorphism-monoid/automorphism-group}.
 Then $S$ is isomorphic to one of: the type $\mathrm{I}$ surface with one boundary component (@prop:kondo-type-i-one-boundary), the type $\mathrm{I}$ surface with two boundary components, and the type $\mathrm{II}$ surface with one boundary component.
-Each has twelve effective irreducible roots, and no other strong Coble surface over $\CC$ has finitely many automorphisms.
+Each has twelve @{term:def:effective-irreducible-root/effective-irreducible-roots}, and no other @{term:def:strong-coble-surface} over $\CC$ has finitely many automorphisms.
 :::
 
 ::: {.proof}
@@ -301,9 +305,9 @@ The three rows of @thm:kondo-finite-aut-classification whose characteristic colu
 
 ::: {.corollary #cor:kondo-finite-aut-locus-finite title="Finiteness of the object, and the count of roots"}
 
-Let $p\neq2$. The strong Coble surfaces over an algebraically closed field of characteristic $p$ with finite automorphism group form at most nine isomorphism classes, so in the moduli of Coble surfaces the strong objects with finite automorphism group are finitely many points, not a positive-dimensional family.
-The number of effective irreducible roots of such a surface is $12$, $20$ or $40$, and it is $12$ for the three complex ones.
-A Coble surface that is not strong is not covered by [@Kon21, Theorem 1.1], so no claim is made about its automorphism group: the finiteness here is a statement about the strong locus, which is what @prop:strong-coble-is-terminal-coble identifies.
+Let $p\neq2$. The @{term:def:strong-coble-surface/strong-coble-surfaces} over an @{term:def:algebraically-closed-field} of characteristic $p$ with finite @{term:def:endomorphism-monoid/automorphism-group} form at most nine isomorphism classes, so in the moduli of @{term:def:coble-surface/coble-surfaces} the strong objects with finite @{term:def:endomorphism-monoid/automorphism-group} are finitely many points, not a positive-dimensional family.
+The number of @{term:def:effective-irreducible-root/effective-irreducible-roots} of such a surface is $12$, $20$ or $40$, and it is $12$ for the three complex ones.
+A @{term:def:coble-surface} that is not strong is not covered by [@Kon21, Theorem 1.1], so no claim is made about its @{term:def:endomorphism-monoid/automorphism-group}: the finiteness here is a statement about the strong locus, which is what @prop:strong-coble-is-terminal-coble identifies.
 :::
 
 ::: {.proof}
@@ -312,14 +316,14 @@ Finiteness is @thm:kondo-finite-aut-classification, which gives existence *and* 
 
 :::
 
-This is where the strong hypothesis of @prop:strong-coble-is-terminal-coble does real work, and it is the sharpest form of the comparison with the unnodal objects, where $\Aut(S)$ contains $W_{10}(2)$ and is infinite: among the *strong* Coble surfaces in characteristic $p\neq2$, finite automorphism group is the property of nine isolated objects.
-It is not an open condition on the moduli of Coble surfaces, and the converse is not claimed: a Coble surface whose anti-bicanonical member is non-reduced lies outside [@Kon21, Theorem 1.1], so whether it can have finite automorphism group is not decided by the classification.
+This is where the strong hypothesis of @prop:strong-coble-is-terminal-coble does real work, and it is the sharpest form of the comparison with the unnodal objects, where $\Aut(S)$ contains $W_{10}(2)$ and is infinite: among the *strong* @{term:def:coble-surface/coble-surfaces} in characteristic $p\neq2$, finite @{term:def:endomorphism-monoid/automorphism-group} is the property of nine isolated objects.
+It is not an open condition on the moduli of @{term:def:coble-surface/coble-surfaces}, and the converse is not claimed: a @{term:def:coble-surface} whose anti-bicanonical member is non-reduced lies outside [@Kon21, Theorem 1.1], so whether it can have finite @{term:def:endomorphism-monoid/automorphism-group} is not decided by the classification.
 
 ## Characteristic and number of boundary components
 
 ::: {.lemma #lem:kondo-possible-characteristics title="Which characteristics and how many boundary components"}
 
-Let $S$ be a strong Coble surface over an algebraically closed field of characteristic $p\neq2$ whose dual graph of effective irreducible roots is of one of the types of @thm:kondo-possible-dual-graphs.
+Let $S$ be a @{term:def:strong-coble-surface} over an @{term:def:algebraically-closed-field} of characteristic $p\neq2$ whose dual graph of @{term:def:effective-irreducible-root/effective-irreducible-roots} is of one of the types of @thm:kondo-possible-dual-graphs.
 
 1. For types $\mathrm{I},\ldots,\mathrm{VII}$ the lattice $\CM(S)$ is $E_{10}$; for types $\mathrm{MI}$ and $\mathrm{MII}$ its determinant is $-2^l$ for some $l\ge0$ [@Kon21, Lemma 6.1].
 2. The characteristic and the number of boundary components are then as follows [@Kon21, §6, cases (1)--(8)]:
@@ -339,8 +343,8 @@ Let $S$ be a strong Coble surface over an algebraically closed field of characte
 
 ::: {.proof}
 
-(1) is [@Kon21, Lemma 6.1]: for types $\mathrm{I}$--$\mathrm{VII}$ the argument passes to the Enriques surface of the same type, whose $(-2)$-curves generate $E_{10}$ by the Enriques reducibility lemma of Cossec--Dolgachev--Liedtke, and for $\mathrm{MI}$, $\mathrm{MII}$ a parabolic subdiagram of type $\tilde A_7+\tilde A_1$ or $\tilde A_3+\tilde A_3+\tilde A_1+\tilde A_1$ together with a bi-section generates a finite-index sublattice of determinant $\pm2^j$.
-(2) uses [@Kon21, §6, cases (1)--(8)]. A parabolic subdiagram determines a genus-one fibration by @prop:coble-fibration-dictionary(2)--(3); its Halphen model determines the boundary components through the singular fibres that are blown up. [@Kon21, Lemmas 3.3 and 5.4] determine the kinds of roots. The characteristic-$5$ deductions in cases (5) and (6) use the proof in @rmk:kondo-supersingular-covers, not a prior assumption of the classification in Table 2.
+(1) is [@Kon21, Lemma 6.1]: for types $\mathrm{I}$--$\mathrm{VII}$ the argument passes to the @{term:def:enriques-surface} of the same type, whose $(-2)$-curves generate $E_{10}$ by the Enriques reducibility lemma of Cossec--Dolgachev--Liedtke, and for $\mathrm{MI}$, $\mathrm{MII}$ a @{term:def:elliptic-subdiagram/parabolic-subdiagram} of type $\tilde A_7+\tilde A_1$ or $\tilde A_3+\tilde A_3+\tilde A_1+\tilde A_1$ together with a bi-section generates a finite-index sublattice of determinant $\pm2^j$.
+(2) uses [@Kon21, §6, cases (1)--(8)]. A @{term:def:elliptic-subdiagram/parabolic-subdiagram} determines a genus-one fibration by @prop:coble-fibration-dictionary(2)--(3); its Halphen model determines the boundary components through the singular fibres that are blown up. [@Kon21, Lemmas 3.3 and 5.4] determine the kinds of roots. The characteristic-$5$ deductions in cases (5) and (6) use the proof in @rmk:kondo-supersingular-covers, not a prior assumption of the classification in Table 2.
 
 :::
 
@@ -354,14 +358,14 @@ For type $\mathrm{VI}$ with $p\neq3$, the fibrations attached to $\tilde E_6+\ti
 
 For type $\mathrm{VII}$, [@Kon21, §6, case (6), p. 39] first gives $n\in\theset{1,2}$ and proves that the fifteen vertices joined by single edges represent genuine $(-2)$-curves. The proof below uses these inputs to force $p=5$ before excluding the two-boundary case; it does not use the already classified characteristic-$5$ example.
 
-For type $\mathrm{MI}$, the four maximal parabolic subdiagrams give $n=6$ if $p\neq3$ and $n=2$ if $p=3$. Under $n=6$, the first fibration makes all triads $(-2)$-curves, all duads $(-1)$-roots, and all synthemes $(-2)$-curves (after interchanging duads and synthemes if necessary). In the fibration $(\mathrm{I}_4,\mathrm{I}_4,\mathrm{I}_2,\mathrm{I}_2)$ attached to $\tilde A_3+\tilde A_3+\tilde A_1+\tilde A_1$, one $\mathrm{I}_2$ fibre is blown up and the other is not; but one $\tilde A_1$ consists of a duad and a syntheme, while the other consists of triads. These root-kind assignments are incompatible, so $p=3$ and $n=2$ [@Kon21, §6, case (7); @Kon21, Lemma 4.18].
+For type $\mathrm{MI}$, the four @{term:def:parabolic-subdiagram/maximal-parabolic-subdiagrams} give $n=6$ if $p\neq3$ and $n=2$ if $p=3$. Under $n=6$, the first fibration makes all triads $(-2)$-curves, all duads $(-1)$-roots, and all synthemes $(-2)$-curves (after interchanging duads and synthemes if necessary). In the fibration $(\mathrm{I}_4,\mathrm{I}_4,\mathrm{I}_2,\mathrm{I}_2)$ attached to $\tilde A_3+\tilde A_3+\tilde A_1+\tilde A_1$, one $\mathrm{I}_2$ fibre is blown up and the other is not; but one $\tilde A_1$ consists of a duad and a syntheme, while the other consists of triads. These root-kind assignments are incompatible, so $p=3$ and $n=2$ [@Kon21, §6, case (7); @Kon21, Lemma 4.18].
 
-For type $\mathrm{MII}$, the maximal parabolic subdiagrams force $p=3$ and $n\in\theset{2,8}$. If $n=2$, the quasi-elliptic fibration $(\IV,\IV,\IV,\IV)$ would make all forty vertices $(-2)$-curves, whereas the blown-up $\mathrm{I}_2$ fibre in $(\mathrm{I}_4,\mathrm{I}_4,\mathrm{I}_2,\mathrm{I}_2)$ supplies a $(-1)$-root. Thus $n=8$ [@Kon21, §6, case (8); @Kon21, Lemma 4.21]. Types $\mathrm I$ and $\mathrm{II}$ instead have examples in every characteristic $p\neq2$, and types $\mathrm{III}$ and $\mathrm{IV}$ are empty by their fibration configurations [@Kon21, §6, cases (1)--(4)].
+For type $\mathrm{MII}$, the @{term:def:parabolic-subdiagram/maximal-parabolic-subdiagrams} force $p=3$ and $n\in\theset{2,8}$. If $n=2$, the quasi-elliptic fibration $(\IV,\IV,\IV,\IV)$ would make all forty vertices $(-2)$-curves, whereas the blown-up $\mathrm{I}_2$ fibre in $(\mathrm{I}_4,\mathrm{I}_4,\mathrm{I}_2,\mathrm{I}_2)$ supplies a $(-1)$-root. Thus $n=8$ [@Kon21, §6, case (8); @Kon21, Lemma 4.21]. Types $\mathrm I$ and $\mathrm{II}$ instead have examples in every characteristic $p\neq2$, and types $\mathrm{III}$ and $\mathrm{IV}$ are empty by their fibration configurations [@Kon21, §6, cases (1)--(4)].
 :::
 
 ::: {.remark #rmk:kondo-supersingular-covers title="Picard rank and the characteristic-five restrictions"}
 
-Let $S$ be a strong Coble surface over an algebraically closed field of characteristic $p\neq2$, with $n$ boundary components, and let $\pi\colon X\to S$ be its smooth canonical K3 cover with covering involution $\sigma$. Set $P=\Pic(X)$, $P_+=P^\sigma$, $N=\ker(1+\sigma^*)$, and $b_i=\tilde B_i$. The two pull-push identities $\pi_*\pi^*=2$ and $\pi^*\pi_*=1+\sigma^*$ imply
+Let $S$ be a @{term:def:strong-coble-surface} over an @{term:def:algebraically-closed-field} of characteristic $p\neq2$, with $n$ boundary components, and let $\pi\colon X\to S$ be its smooth canonical K3 cover with covering involution $\sigma$. Set $P=\Pic(X)$, $P_+=P^\sigma$, $N=\ker(1+\sigma^*)$, and $b_i=\tilde B_i$. The two pull-push identities $\pi_*\pi^*=2$ and $\pi^*\pi_*=1+\sigma^*$ imply
 $$
 (P_+)_{\QQ}=\pi^*\Pic(S)_{\QQ},\qquad
 \rank P_+=10+n .
@@ -370,7 +374,7 @@ Indeed $K_S^2=-n$, and a rational surface has Picard rank $10-K_S^2$. The $b_i$ 
 $$
 (L^-)_{\QQ}=N_{\QQ}\perp\bigoplus_i\QQ b_i .
 $$
-Here $L^-$ is not the true anti-invariant lattice. The latter $N$ is negative definite by the Hodge index theorem, since it is orthogonal to the pullback of an ample divisor of $S$. It contains no vector of square $-2$: K3 Riemann--Roch makes one sign of such a vector effective, contrary to its zero intersection with that ample divisor.
+Here $L^-$ is not the true anti-invariant lattice. The latter $N$ is @{term:def:definiteness/negative-definite} by the Hodge index theorem, since it is orthogonal to the pullback of an ample divisor of $S$. It contains no vector of square $-2$: K3 Riemann--Roch makes one sign of such a vector effective, contrary to its zero intersection with that ample divisor.
 
 For a generator $\delta^-\in h^-$ of $K(2)$, its compatible half-sum with an element of $L^+$ is integral. Pairing the half-sum with $b_i$ gives $(\delta^-,b_i)\in2\ZZ$. Thus $c_i=-(\delta^-,b_i)/2$ is integral and
 $$
@@ -383,7 +387,7 @@ $$
 $$
 For arbitrary $n$, the inclusion $K(2)\subset L^-$ still gives $\rho(X)\ge10+\rank K$.
 
-**Supersingularity and the odd-primary discriminant.** For a smooth K3 surface $\rho\ge21$ excludes characteristic zero (over $\CC$ use $h^{1,1}=20$; in general descend the surface and a finite set of independent divisor classes to a finitely generated characteristic-zero field and embed it into $\CC$). In positive characteristic the height inequality $\rho\le22-2h$ for finite height $h\ge1$ and the supersingular Tate theorem imply $\rho=22$ [@Mat23K3Mu, Lemma 8.3(2),(4)]. Artin's discriminant theorem now applies [@Kon21, Proposition 3.16]:
+**Supersingularity and the odd-primary discriminant.** For a smooth K3 surface $\rho\ge21$ excludes characteristic zero (over $\CC$ use $h^{1,1}=20$; in general descend the surface and a finite set of independent divisor classes to a @{term:def:module-subcategories} characteristic-zero field and embed it into $\CC$). In positive characteristic the height inequality $\rho\le22-2h$ for finite height $h\ge1$ and the supersingular Tate theorem imply $\rho=22$ [@Mat23K3Mu, Lemma 8.3(2),(4)]. Artin's discriminant theorem now applies [@Kon21, Proposition 3.16]:
 $$
 A_P\iso(\ZZ/p)^{2\sigma_0},\qquad 1\le\sigma_0\le10.
 $$
@@ -405,11 +409,11 @@ $$
 $$
 has ten distinct vertices and consecutive pairs are disjoint. Its nine edges induce a path in the line graph.
 
-For a genuine $(-2)$-curve $C$ on $S$, adjunction gives $K_S\cdot C=0$, so $B\cdot C=-2K_S\cdot C=0$ and $C$ misses the branch. Its inverse image consists of two disjoint rational curves $C^+,C^-$: the restriction is an étale double cover of $\PP^1$, which is trivial by Riemann--Hurwitz. Then $d_C=C^+-C^-\in N$ has square $-4$. For two such curves put $a=C^+\cdot D^+$ and $b=C^+\cdot D^-$. The deck involution and the projection formula give $a+b=C\cdot D$ and $d_C\cdot d_D=2(a-b)$. Thus the nine curves corresponding to the chosen path have difference classes with squares $-4$, pairings $\pm2$ along its edges, and zero elsewhere. Choosing signs successively along the path gives $A_9(2)\subset N$ (negative definite convention).
+For a genuine $(-2)$-curve $C$ on $S$, adjunction gives $K_S\cdot C=0$, so $B\cdot C=-2K_S\cdot C=0$ and $C$ misses the branch. Its inverse image consists of two disjoint rational curves $C^+,C^-$: the restriction is an étale double cover of $\PP^1$, which is trivial by Riemann--Hurwitz. Then $d_C=C^+-C^-\in N$ has square $-4$. For two such curves put $a=C^+\cdot D^+$ and $b=C^+\cdot D^-$. The deck involution and the projection formula give $a+b=C\cdot D$ and $d_C\cdot d_D=2(a-b)$. Thus the nine curves corresponding to the chosen path have difference classes with squares $-4$, pairings $\pm2$ along its edges, and zero elsewhere. Choosing signs successively along the path gives $A_9(2)\subset N$ (@{term:def:definiteness/negative-definite} convention).
 
 If $n=2$, this rank-nine lattice and the rank-twelve invariant lattice give $\rho\ge21$. Hence $\rho=22$ and $\rank N=10$. Applying the corank-one obstruction to $R=A_9(2)$ gives $p\mid2^9\cdot10$, so $p=5$.
 
-If $n=1$, all effective irreducible roots are genuine $(-2)$-curves [@Kon21, Lemma 3.2 and §6, case (6)]. For one of the five further vertices $r$, the corresponding $d_r$ has pairings $0$ or $\pm4$ with the fifteen differences. In the negative definite space $N_{\QQ}$, a pairing of absolute value $4$ between vectors of square $-4$ forces equality up to sign by Cauchy--Schwarz. Each vertex of the line graph has a single-edge neighbour, however, with difference pairing of absolute value $2$. Such equality would contradict the $0,\pm4$ pairings of $d_r$ with the entire family. Thus $d_r$ is orthogonal to the fifteen differences, and $R=A_9(2)\perp A_1(2)\subset N$ has rank ten. The rank-eleven invariant lattice gives $\rho\ge21$, whence $\rho=22$, $\rank N=11$, and $p\mid 2^{10}\cdot10\cdot2$. Again $p=5$.
+If $n=1$, all @{term:def:effective-irreducible-root/effective-irreducible-roots} are genuine $(-2)$-curves [@Kon21, Lemma 3.2 and §6, case (6)]. For one of the five further vertices $r$, the corresponding $d_r$ has pairings $0$ or $\pm4$ with the fifteen differences. In the @{term:def:definiteness/negative-definite} space $N_{\QQ}$, a pairing of absolute value $4$ between vectors of square $-4$ forces equality up to sign by Cauchy--Schwarz. Each vertex of the line graph has a single-edge neighbour, however, with difference pairing of absolute value $2$. Such equality would contradict the $0,\pm4$ pairings of $d_r$ with the entire family. Thus $d_r$ is orthogonal to the fifteen differences, and $R=A_9(2)\perp A_1(2)\subset N$ has rank ten. The rank-eleven invariant lattice gives $\rho\ge21$, whence $\rho=22$, $\rank N=11$, and $p\mid 2^{10}\cdot10\cdot2$. Again $p=5$.
 
 With $p=5$ established in both cases, the $\tilde A_4+\tilde A_4$ subdiagram corresponds to a Halphen model with fibres $(\mathrm{I}_5,\mathrm{I}_5,\II)$ [@Kon21, §6, case (6)]. By [@Kon21, Proposition 3.8 and proof of Lemma 3.9], one reduced singular fibre is blown up in the index-two case, or two in the index-one case. Blowing up a fibre of type $\mathrm{I}_5$ yields five boundary components and blowing up one of type $\II$ yields one. The resulting possible numbers are $5,1,10,6$, none equal to $2$. Thus $n=1$.
 
@@ -427,7 +431,7 @@ Each of the nine rows of @thm:kondo-finite-aut-classification contains one isomo
 
 ::: {.proof}
 
-For $n=1$, that is types $\mathrm{I}$, $\mathrm{II}$, $\mathrm{VI}$ and $\mathrm{VII}$, uniqueness is [@Kon21, §7], citing Martin's Propositions 3.4, 4.3, 8.5 and 9.4, which classify Enriques surfaces of the corresponding type in characteristic $\neq2$; the passage to the Coble surface is licensed because the $R$-invariant and the graph agree.
+For $n=1$, that is types $\mathrm{I}$, $\mathrm{II}$, $\mathrm{VI}$ and $\mathrm{VII}$, uniqueness is [@Kon21, §7], citing Martin's Propositions 3.4, 4.3, 8.5 and 9.4, which classify @{term:def:enriques-surface/enriques-surfaces} of the corresponding type in characteristic $\neq2$; the passage to the @{term:def:coble-surface} is licensed because the $R$-invariant and the graph agree.
 For type $\mathrm{I}$ with $n=2$ the construction of [@Kon21, Example 4.1] is reversed to produce the same divisors on $\PP^1\times\PP^1$; Martin's argument does not apply directly because it uses a fibration of type $(\III^*,\mathrm{I}_2)$, whereas here the corresponding fibration is $(\III^*,\III)$.
 For type $\mathrm{V}$ with $n=2$ the divisors are recovered as in the previous case; for type $\mathrm{VI}$ with $n=5$ the surface is recovered from the unique Jacobian rational elliptic fibration of type $(\mathrm{I}_6,\mathrm{I}_3,\III)$ [@Kon21, Remark 4.10]; for type $\mathrm{MI}$ the count below; for type $\mathrm{MII}$ from the uniqueness of the supersingular elliptic curve.
 
@@ -474,9 +478,9 @@ Let $X\too\PP^1\times\PP^1$ be the minimal resolution of the double cover branch
 
 1. The fixed points of $\phi$ are the four points $(1:0,1:0)$, $(1:0,0:1)$, $(0:1,1:0)$, $(0:1,0:1)$, and none of them lies on any $L_i$.
 2. A fixed point of $\phi$ lies on $C_\alpha$ for exactly three values of $\alpha$: at $\alpha=1$ the two points $(1:0,1:0)$ and $(0:1,0:1)$, at $\alpha=\tfrac12$ the point $(0:1,1:0)$, at $\alpha=\tfrac32$ the point $(1:0,0:1)$.
-   For all other $\alpha$ the involution $\sigma$ is fixed-point free and $S=X/\langle\sigma\rangle$ is an Enriques surface of type $\mathrm{I}$ [@Kon21, Example 4.1].
-3. At $\alpha=1$, $C_1=Q_1Q_2$ with $Q_\pm\colon u_1v_0\mp u_0v_1=0$, and $\sigma$ has two fixed curves; $S=X/\langle\sigma\rangle$ is the type $\mathrm{I}$ strong Coble surface with two boundary components and twelve effective irreducible roots, ten $(-2)$-curves and two $(-1)$-roots, with dual graph $\Gamma_{\mathrm{I}}$, $\Aut(S)\iso\mathrm{D}_8$ and $R$-invariant $(E_8\oplus A_1^{\oplus2},\ZZ/2\ZZ)$ [@Kon21, Example 4.1, Proposition 4.2].
-4. At $\alpha=\tfrac12$ and $\alpha=\tfrac32$ the singularity of $C_\alpha$ at the fixed point is an ordinary node, with quadratic term $u^2+w^2$ in the coordinates $u=u_0/u_1$, $w=v_1/v_0$ at $(0:1,1:0)$ and quadratic term $-(A^2+B^2)$ in $A=u_1/u_0$, $B=v_0/v_1$ at $(1:0,0:1)$; $\sigma$ has one fixed curve; $S$ is the type $\mathrm{I}$ strong Coble surface with one boundary component, twelve $(-2)$-curves, $\Aut(S)\iso\mathrm{D}_8$ and $R$-invariant $(E_8\oplus A_1,\theset{0})$ [@Kon21, Example 4.3, Proposition 4.4].
+   For all other $\alpha$ the involution $\sigma$ is fixed-point free and $S=X/\langle\sigma\rangle$ is an @{term:def:enriques-surface} of type $\mathrm{I}$ [@Kon21, Example 4.1].
+3. At $\alpha=1$, $C_1=Q_1Q_2$ with $Q_\pm\colon u_1v_0\mp u_0v_1=0$, and $\sigma$ has two fixed curves; $S=X/\langle\sigma\rangle$ is the type $\mathrm{I}$ @{term:def:strong-coble-surface} with two boundary components and twelve @{term:def:effective-irreducible-root/effective-irreducible-roots}, ten $(-2)$-curves and two $(-1)$-roots, with dual graph $\Gamma_{\mathrm{I}}$, $\Aut(S)\iso\mathrm{D}_8$ and $R$-invariant $(E_8\oplus A_1^{\oplus2},\ZZ/2\ZZ)$ [@Kon21, Example 4.1, Proposition 4.2].
+4. At $\alpha=\tfrac12$ and $\alpha=\tfrac32$ the singularity of $C_\alpha$ at the fixed point is an ordinary node, with quadratic term $u^2+w^2$ in the coordinates $u=u_0/u_1$, $w=v_1/v_0$ at $(0:1,1:0)$ and quadratic term $-(A^2+B^2)$ in $A=u_1/u_0$, $B=v_0/v_1$ at $(1:0,0:1)$; $\sigma$ has one fixed curve; $S$ is the type $\mathrm{I}$ @{term:def:strong-coble-surface} with one boundary component, twelve $(-2)$-curves, $\Aut(S)\iso\mathrm{D}_8$ and $R$-invariant $(E_8\oplus A_1,\theset{0})$ [@Kon21, Example 4.3, Proposition 4.4].
    By the uniqueness clause of @thm:kondo-finite-aut-classification the two surfaces are isomorphic.
 :::
 
@@ -484,7 +488,7 @@ Let $X\too\PP^1\times\PP^1$ be the minimal resolution of the double cover branch
 
 (1) is immediate from the action of $\phi$; none of the four points satisfies $u_0=\pm u_1$ or $v_0=\pm v_1$, both of which need both coordinates nonzero.
 
-(2) Evaluating the defining equation of $C_\alpha$ at the four fixed points gives $2=2\alpha$, $-2=1-2\alpha$, $-1=-2\alpha$ and $1=2\alpha-1$, that is $\alpha=1$, $\alpha=\tfrac32$, $\alpha=\tfrac12$ and $\alpha=1$, so the values are as listed and no other $\alpha$ puts a fixed point on $C_\alpha$. Since the branch divisor is $C_\alpha+\sum L_i$ and $\sigma$ fixes a curve exactly over the fixed points of $\phi$ lying on the branch divisor, $\sigma$ is fixed point free away from those three values, and $X/\langle\sigma\rangle$ is an Enriques surface.
+(2) Evaluating the defining equation of $C_\alpha$ at the four fixed points gives $2=2\alpha$, $-2=1-2\alpha$, $-1=-2\alpha$ and $1=2\alpha-1$, that is $\alpha=1$, $\alpha=\tfrac32$, $\alpha=\tfrac12$ and $\alpha=1$, so the values are as listed and no other $\alpha$ puts a fixed point on $C_\alpha$. Since the branch divisor is $C_\alpha+\sum L_i$ and $\sigma$ fixes a curve exactly over the fixed points of $\phi$ lying on the branch divisor, $\sigma$ is fixed point free away from those three values, and $X/\langle\sigma\rangle$ is an @{term:def:enriques-surface}.
 
 (3) is [@Kon21, Example 4.1, Proposition 4.2], with the splitting $C_1=Q_1Q_2$ checked by expansion: $(2u_0^2-u_1^2)(v_0^2-v_1^2)-(2v_0^2-v_1^2)(u_0^2-u_1^2)=u_1^2v_0^2-u_0^2v_1^2=Q_1Q_2$.
 
@@ -494,7 +498,7 @@ Let $X\too\PP^1\times\PP^1$ be the minimal resolution of the double cover branch
 
 Two remarks on @prop:kondo-type-i-one-boundary.
 
-First, in (4) the quadratic term of the local branch equation is nondegenerate precisely in characteristic different from $2$. In characteristic $2$ the tangent cone is the double line $(u+w)^2=0$, and the separable double-cover construction and its covering involution used in the proposition do not apply. This does not exclude characteristic-two Coble surfaces, whose canonical covers are described in @prop:strong-coble-is-terminal-coble.
+First, in (4) the quadratic term of the local branch equation is nondegenerate precisely in characteristic different from $2$. In characteristic $2$ the tangent cone is the double line $(u+w)^2=0$, and the separable double-cover construction and its covering involution used in the proposition do not apply. This does not exclude characteristic-two @{term:def:coble-surface/coble-surfaces}, whose canonical covers are described in @prop:strong-coble-is-terminal-coble.
 
 Second, the one-boundary members at $\alpha=\tfrac12,\tfrac32$ are exchanged by the factor interchange $s(u,v)=(v,u)$. Write $F_\alpha$ for the left side of the branch equation minus the right side. Expansion gives
 $$
@@ -507,8 +511,8 @@ hence $F_{2-\alpha}(v,u)=-F_\alpha(u,v)$. The remaining four branch fibres are e
 Let $S$ be the surface of @prop:kondo-type-i-one-boundary(4), over $\CC$.
 
 1. $\CM(S)\iso E_{10}$ and $\CM(S)=K_S^{\perp}$, and the twelve $(-2)$-curve classes span $\CM(S)\tensor\QQ$.
-2. The graph $\Gamma_{\mathrm{I}}$ contains a parabolic subdiagram $\tilde E_8$ [@Kon21, §6, case (1)], and since all twelve vertices are $(-2)$-curves, deleting the extending vertex of that $\tilde E_8$ leaves eight of them whose dual graph is $E_8$.
-3. Those eight classes span a primitive unimodular sublattice $E_8\subset\CM(S)$ whose orthogonal complement is the hyperbolic plane $U$:
+2. The graph $\Gamma_{\mathrm{I}}$ contains a @{term:def:elliptic-subdiagram/parabolic-subdiagram} $\tilde E_8$ [@Kon21, §6, case (1)], and since all twelve vertices are $(-2)$-curves, deleting the extending vertex of that $\tilde E_8$ leaves eight of them whose dual graph is $E_8$.
+3. Those eight classes span a primitive unimodular sublattice $E_8\subset\CM(S)$ whose orthogonal complement is the @{term:def:hyperbolic-plane} $U$:
 $$
 \CM(S) = E_8\oplus U .
 $$
@@ -516,18 +520,18 @@ $$
 
 ::: {.proof}
 
-(1) $\CM(S)\iso E_{10}$ and $\CM(S)=K_S^{\perp}$ are @prop:kondo-coble-mukai-is-e10 for $n=1$. @lem:kondo-exhibited-graph-finiteness, whose type $\mathrm I$ input is the same graph $\Gamma_{\mathrm I}$ of [@Kon21, Example 4.1] transferred to Example 4.3, gives finite index of $W(\Gamma_{\mathrm I})$ in $\Orth(\CM(S))$. A reflection group of finite index cannot fix a nonzero vector, so the twelve root classes generate $\CM(S)\tensor\QQ$.
+(1) $\CM(S)\iso E_{10}$ and $\CM(S)=K_S^{\perp}$ are @prop:kondo-coble-mukai-is-e10 for $n=1$. @lem:kondo-exhibited-graph-finiteness, whose type $\mathrm I$ input is the same graph $\Gamma_{\mathrm I}$ of [@Kon21, Example 4.1] transferred to Example 4.3, gives finite index of $W(\Gamma_{\mathrm I})$ in $\Orth(\CM(S))$. A @{term:def:reflection-group} of finite index cannot fix a nonzero vector, so the twelve root classes generate $\CM(S)\tensor\QQ$.
 
-(2) The parabolic subdiagram of type $\tilde E_8$ is [@Kon21, §6, case (1)]. Its nine vertices are $(-2)$-curves by @cor:one-boundary-coble-roots-are-curves, and the affine diagram $\tilde E_8$ is the Dynkin diagram $E_8$ with one vertex attached to the vertex adjacent to the branch node; deleting that vertex leaves $E_8$.
+(2) The @{term:def:elliptic-subdiagram/parabolic-subdiagram} of type $\tilde E_8$ is [@Kon21, §6, case (1)]. Its nine vertices are $(-2)$-curves by @cor:one-boundary-coble-roots-are-curves, and the affine diagram $\tilde E_8$ is the Dynkin diagram $E_8$ with one vertex attached to the vertex adjacent to the branch node; deleting that vertex leaves $E_8$.
 
-(3) $E_8$ is unimodular, so its image in the unimodular lattice $\CM(S)$ is primitive: a primitive vector of a unimodular lattice with unimodular orthogonal complement spans a direct summand, and here $A_{E_8}=0$ gives $\CM(S)=E_8\oplus E_8^{\perp}$. The complement is even, unimodular and of signature $(1,1)$ — the signature is $(1,9)-(0,8)$ — and the even unimodular lattice of signature $(1,1)$ is $U$ [@thm:indefinite-unimodular-classification; @def:enriques-lattice].
+(3) $E_8$ is unimodular, so its image in the @{term:def:unimodular/unimodular-lattice} $\CM(S)$ is primitive: a primitive vector of a @{term:def:unimodular/unimodular-lattice} with unimodular orthogonal complement spans a direct summand, and here $A_{E_8}=0$ gives $\CM(S)=E_8\oplus E_8^{\perp}$. The complement is even, unimodular and of signature $(1,1)$ — the signature is $(1,9)-(0,8)$ — and the even @{term:def:unimodular/unimodular-lattice} of signature $(1,1)$ is $U$ [@thm:indefinite-unimodular-classification; @def:enriques-lattice].
 
 :::
 
 ::: {.corollary #cor:type-i-one-boundary-not-classical title="The one-boundary type I surface has no presentation by ten distinct nodes"}
 
 Over $\CC$, let $S$ be the surface of @prop:kondo-type-i-one-boundary(4).
-Then $S$ is a strong Coble surface with one boundary component, so by @thm:coble-smooth-antibicanonical-is-a-plane-blowup it is $\Bl_{p_1,\dots,p_{10}}\PP^2$ for ten points, possibly infinitely near, its anti-bicanonical curve is $C=6H-2\sum_iE_i$, and its image $Z$ is an irreducible plane sextic with $\delta(Z)=10$.
+Then $S$ is a @{term:def:strong-coble-surface} with one boundary component, so by @thm:coble-smooth-antibicanonical-is-a-plane-blowup it is $\Bl_{p_1,\dots,p_{10}}\PP^2$ for ten points, possibly infinitely near, its anti-bicanonical curve is $C=6H-2\sum_iE_i$, and its image $Z$ is an irreducible plane sextic with $\delta(Z)=10$.
 By @prop:type-i-e8-summand it contains eight $(-2)$-curves with dual graph $E_8$, so by @prop:coble-e8-configuration-excludes-ten-distinct-centres $S$ has no ten pairwise disjoint $(-1)$-curves and no birational morphism to $\PP^2$ with ten distinct centres.
 In particular the ten points of the plane model are not ten distinct points at which $Z$ has an ordinary node.
 :::
@@ -546,7 +550,7 @@ Three statements are outside @thm:kondo-finite-aut-classification, and none of t
 
 1. *Isomorphism with any other non-classical object.* The one-boundary type $\mathrm{I}$ surface is non-classical by @cor:type-i-one-boundary-not-classical, and so are the surfaces $S_{Z_8}$ and $S_{Z_{64}}$ of @ex:coble-sextics-with-an-a15-point. The corollary does not assert non-classicality of the two-boundary type $\mathrm{I}$ surface. Sharing the property "non-classical" is not an isomorphism, and no comparison between the twelve-root configuration of @prop:kondo-type-i-one-boundary(4) and the configurations of those two surfaces is made here or in [@Kon21]. What the example gives the complex theory is a second, independent supply of objects with an $E_8$ configuration of $(-2)$-curves, hence a second family of plane models whose ten centres cannot be ten distinct nodes.
 2. *A presentation by ten distinct centres.* The contrary is proved: @cor:type-i-one-boundary-not-classical.
-3. *Monodromy.* Finiteness of $\Aut(S)$ at the nine surfaces is isotropy data at nine objects. The monodromy of a local system on a moduli stack is a property of a family over a base, computed from loops, and it is not a function of the automorphism group of a single fibre; @thm:kondo-finite-aut-classification constructs no family and no base, so it yields no statement about the monodromy groups $\Gamma_\Co$ and $\Gamma_{\Co,2}$ of the Coble families, and none about which lattice group the stack's monodromy is. In particular the nine surfaces do not supply a computation of the monodromy of $\mcM_\Co$ over $\CC$; the finite-isotropy locus being nine points is compatible with a monodromy group that is large on the complement.
+3. *Monodromy.* Finiteness of $\Aut(S)$ at the nine surfaces is isotropy data at nine objects. The monodromy of a local system on a moduli stack is a property of a family over a base, computed from loops, and it is not a function of the @{term:def:endomorphism-monoid/automorphism-group} of a single fibre; @thm:kondo-finite-aut-classification constructs no family and no base, so it yields no statement about the @{term:def:transport-and-monodromy/monodromy-groups} $\Gamma_\Co$ and $\Gamma_{\Co,2}$ of the Coble families, and none about which lattice group the stack's monodromy is. In particular the nine surfaces do not supply a computation of the monodromy of $\mcM_\Co$ over $\CC$; the finite-isotropy locus being nine points is compatible with a @{term:def:transport-and-monodromy/monodromy-group} that is large on the complement.
 
 :::
 

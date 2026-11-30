@@ -2,14 +2,14 @@
 
 ::: {.proposition #prop:coble-k3-type-snc title="Coble surfaces of K3 type and their terminal models"}
 
-Let $S$ be a Coble surface of K3 type, so that $\abs{-2K_S} = \theset{C}$ with $C$ a reduced divisor.
+Let $S$ be a @{term:def:coble-surface} of K3 type, so that $\abs{-2K_S} = \theset{C}$ with $C$ a reduced divisor.
 Then $C$ is a reduced union of smooth rational curves and is a simple normal crossing divisor.
-Blowing up the singular points of $C$ gives a terminal (@def:terminal-coble-surface) Coble surface of K3 type in the sense of @def:terminal-coble-k3-type [@DK25, §9.1].
+Blowing up the singular points of $C$ gives a @{term:def:terminal-coble-surface/terminal} @{term:def:coble-surface} of K3 type in the sense of @def:terminal-coble-k3-type [@DK25, §9.1].
 
 :::
 
 ::: {.lemma #lem:coble-boundary-pairing title="Pairwise intersection numbers of the boundary curves"}
-Let $C_1,\ldots,C_n$ be the boundary components (@def:coble-boundary-component) of a Coble surface $S$ terminal of K3 type (@def:terminal-coble-k3-type). Then $C_i\cdot C_j=-4\delta_{ij}$.
+Let $C_1,\ldots,C_n$ be the @{term:def:coble-boundary-component/boundary-components} of a @{term:def:coble-surface} $S$ @{term:def:terminal-coble-k3-type}. Then $C_i\cdot C_j=-4\delta_{ij}$.
 :::
 
 ::: {.proof}
@@ -17,11 +17,11 @@ For $i=j$ this is @lem:coble-boundary-self-intersection. For $i\ne j$, the curve
 :::
 
 ::: {.lemma #lem:coble-canonical-boundary-degree title="Canonical degree of a boundary curve"}
-Let $C_i$ be a boundary component (@def:coble-boundary-component) on a Coble surface $S$ terminal of K3 type (@def:terminal-coble-k3-type). Then $K_S\cdot C_i=2$.
+Let $C_i$ be a @{term:def:coble-boundary-component/boundary-component} on a @{term:def:coble-surface} $S$ @{term:def:terminal-coble-k3-type}. Then $K_S\cdot C_i=2$.
 :::
 
 ::: {.proof}
-The smooth divisor $C$ of @lem:coble-boundary-unique is reduced, so it is the sum of its boundary components (@def:coble-boundary-component), each with multiplicity one. Since $C\in\abs{-2K_S}$, the definition of the complete linear system (@def:complete-linear-system) gives $C\sim-2K_S$.
+The smooth divisor $C$ of @lem:coble-boundary-unique is reduced, so it is the sum of its @{term:def:coble-boundary-component/boundary-components}, each with multiplicity one. Since $C\in\abs{-2K_S}$, the definition of the @{term:def:complete-linear-system} gives $C\sim-2K_S$.
 By @lem:intersection-additive-divisor and @lem:intersection-linear-equivalence,
 $$
 -2(K_S\cdot C_i)=C\cdot C_i=\sum_j C_j\cdot C_i.
@@ -31,7 +31,7 @@ The sum is $-4$ by @lem:coble-boundary-pairing.
 
 ::: {.proposition #prop:coble-boundary-intersections title="Intersection numbers of the boundary components"}
 
-Let $S$ be a terminal (@def:terminal-coble-surface) Coble surface of K3 type (@def:terminal-coble-k3-type) with boundary components (@def:coble-boundary-component) $C_1, \ldots, C_n$.
+Let $S$ be a @{term:def:terminal-coble-surface/terminal} @{term:def:coble-surface} of K3 type (@def:terminal-coble-k3-type) with @{term:def:coble-boundary-component/boundary-components} $C_1, \ldots, C_n$.
 Then
 $$
 C_i\cdot C_j = -4\,\delta_{ij},
@@ -48,34 +48,34 @@ The first formula is @lem:coble-boundary-pairing. The second is @lem:coble-canon
 
 :::
 
-::: {.definition #def:minimal-coble-surface title="Minimal Coble surface" defines="minimal Coble surface"}
+::: {.definition #def:minimal-coble-surface title="Minimal Coble surface" defines="minimal Coble surface; minimal|minimal"}
 
-A Coble surface (@def:coble-surface) $S$ is *minimal (@def:minimal-coble-surface)* if, for every $(-1)$-curve $E$ on $S$, the surface obtained by blowing down $E$ is not a Coble surface [@DK25, proof of Prop. 9.1.4].
+A @{term:def:coble-surface} $S$ is @{term:def:minimal-coble-surface/minimal} if, for every $(-1)$-curve $E$ on $S$, the surface obtained by blowing down $E$ is not a @{term:def:coble-surface}&#32;[@DK25, proof of Prop. 9.1.4].
 
 :::
 
 ::: {.proposition #prop:coble-one-boundary-minimal title="One boundary component implies minimal"}
 
-A terminal (@def:terminal-coble-surface) Coble surface of K3 type (@def:terminal-coble-k3-type) with $n = 1$ is minimal (@def:minimal-coble-surface) in the sense of @def:minimal-coble-surface [@DK25, proof of Prop. 9.1.4].
+A @{term:def:terminal-coble-surface/terminal} @{term:def:coble-surface} of K3 type (@def:terminal-coble-k3-type) with $n = 1$ is minimal (@def:minimal-coble-surface) in the sense of @def:minimal-coble-surface [@DK25, proof of Prop. 9.1.4].
 
 :::
 
 ::: {.proof}
-The unique boundary component $C$ satisfies $C^2=-4$ by @lem:coble-boundary-self-intersection. Since $C\sim-2K_S$, this implies $K_S^2=-1$. Let $f\colon S\to S'$ contract any $(-1)$-curve. Then $S'$ is a smooth projective rational surface and the canonical divisor formula gives $K_{S'}^2=K_S^2+1=0$ (@prop:canonical-class-of-blowup). Riemann–Roch gives $\chi(\OO_{S'}(-K_{S'}))=\chi(\OO_{S'})+K_{S'}^2=1$. Serre duality gives $h^2(-K_{S'})=h^0(2K_{S'})=0$ because $S'$ is rational. Consequently $h^0(-K_{S'})=1+h^1(-K_{S'})\geq1$, so $S'$ is not a Coble surface.
+The unique boundary component $C$ satisfies $C^2=-4$ by @lem:coble-boundary-self-intersection. Since $C\sim-2K_S$, this implies $K_S^2=-1$. Let $f\colon S\to S'$ contract any $(-1)$-curve. Then $S'$ is a smooth projective rational surface and the canonical divisor formula gives $K_{S'}^2=K_S^2+1=0$ (@prop:canonical-class-of-blowup). Riemann–Roch gives $\chi(\OO_{S'}(-K_{S'}))=\chi(\OO_{S'})+K_{S'}^2=1$. Serre duality gives $h^2(-K_{S'})=h^0(2K_{S'})=0$ because $S'$ is rational. Consequently $h^0(-K_{S'})=1+h^1(-K_{S'})\geq1$, so $S'$ is not a @{term:def:coble-surface}.
 :::
 
 
 ::: {.definition #def:cremona-special title="Cremona-special point sets" defines="$\Aut(S)^*$; $W_S$; Cremona special point set"}
 
 Let $\mathcal{P} = \theset{p_1, \ldots, p_n}\iscontainedin\PP^2$ be a set of points, some possibly infinitely near, and let $S$ be the blowup of $\PP^2$ at $\mathcal{P}$.
-Let $\Aut(S)^*$ be the image of $\Aut(S)$ in $\Orth(\Pic(S))$.
-For a geometric basis (@def:based-module) $e_0, \ldots, e_n$ of $\Pic(S)$, let $W_S$ be the group (@def:group) of isometries of $\Pic(S)$ generated by the reflections in the classes $e_0 - e_1 - e_2 - e_3$ and $e_i - e_{i+1}$ for $1\leq i\leq n-1$.
+Let @{term:def:cremona-special} be the image of $\Aut(S)$ in $\Orth(\Pic(S))$.
+For a geometric @{term:def:based-module} $e_0, \ldots, e_n$ of $\Pic(S)$, let $W_S$ be the @{term:def:group/group} of isometries of $\Pic(S)$ generated by the reflections in the classes $e_0 - e_1 - e_2 - e_3$ and $e_i - e_{i+1}$ for $1\leq i\leq n-1$.
 
-$\mathcal{P}$ is *Cremona special* if $n\geq 9$ and $\Aut(S)^*$ has finite index (@def:index) in $W_S$. Then $S$ is also called Cremona special.
+$\mathcal{P}$ is *Cremona special* if $n\geq 9$ and $\Aut(S)^*$ has finite @{term:def:index} in $W_S$. Then $S$ is also called Cremona special.
 :::
 
-::: {.definition #def:unnodal-coble-point-set title="Unnodal point sets" defines="unnodal point set; unnodal Coble surface"}
-A point set $\mathcal P$ is *unnodal* if its blowup $S$ contains no smooth rational curve of self-intersection $-2$. In this case the surface is also called unnodal.
+::: {.definition #def:unnodal-coble-point-set title="Unnodal point sets" defines="unnodal point set; unnodal Coble surface; unnodal-point-sets|Unnodal point sets; unnodal-coble-surfaces|unnodal Coble surfaces; unnodal|unnodal"}
+A point set $\mathcal P$ is @{term:def:unnodal-coble-point-set/unnodal} if its blowup $S$ contains no smooth rational curve of self-intersection $-2$. In this case the surface is also called unnodal.
 :::
 
 The independence of $W_S$ from the geometric basis is the assertion of [@CD12, §1.1, §1.3, §1.4].
@@ -83,8 +83,8 @@ The independence of $W_S$ from the geometric basis is the assertion of [@CD12, �
 ::: {.theorem #thm:cremona-special-classification title="Cremona special point sets over the complex numbers"}
 
 Let $\mathcal{P}\iscontainedin\PP^2_\CC$ be a Cremona special (@def:cremona-special) point set.
-Then $\mathcal{P}$ is unnodal (@def:unnodal-coble-point-set), and either $n = 9$ and $\mathcal{P}$ is a Halphen set, or $n = 10$ and $\mathcal{P}$ is a Coble set: the set of the ten points blown up to give a Coble surface (@def:coble-surface) $S$ with $K_S^2 = -1$ and $\abs{-2K_S}$ consisting of one irreducible curve.
+Then $\mathcal{P}$ is unnodal (@def:unnodal-coble-point-set), and either $n = 9$ and $\mathcal{P}$ is a Halphen set, or $n = 10$ and $\mathcal{P}$ is a Coble set: the set of the ten points blown up to give a @{term:def:coble-surface} $S$ with $K_S^2 = -1$ and $\abs{-2K_S}$ consisting of one irreducible curve.
 Conversely, every unnodal Halphen set and every unnodal Coble set is Cremona special.
-Unnodal point sets form a Zariski open subset of the variety of point sets that define Halphen and Coble surfaces [@CD12, §1.4, Main Theorem; @CD12, §3].
+@{term:def:unnodal-coble-point-set/unnodal-point-sets} form a Zariski open subset of the variety of point sets that define Halphen and @{term:def:coble-surface/coble-surfaces}&#32;[@CD12, §1.4, Main Theorem; @CD12, §3].
 
 :::

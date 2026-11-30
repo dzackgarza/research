@@ -14,7 +14,7 @@ For $R$ a Dedekind domain, the lattice category $\mathbf{Lat}_R$ of @def:lattice
 
 Let $f\colon(M,b_M)\to(N,b_N)$ be a morphism of $\mathcal B_{R,W}$.
 Then $\ker f\iscontainedin\ker b_M^{\sharp}$, with $b_M^{\sharp}$ the adjoint (@def:adjoint-morphism) map of @def:polarization.
-If $b_M$ is nondegenerate then $f$ is injective (@def:injective-map).
+If $b_M$ is nondegenerate then $f$ is @{term:def:injective-map/injective}.
 In particular every morphism of $\mathbf{Lat}_R^{\mathrm{nd}}$ is injective, hence a monomorphism.
 :::
 
@@ -69,7 +69,7 @@ so $f+g$ is not a morphism of $\mathcal B_{\bZ,\bZ}$.
 
 ::: {.proposition #prop:form-initial-object title="The zero form module is initial"}
 
-The pair $(0,0)$, with $0$ the zero $R$-module and its unique bilinear form, is an initial object (@def:initial-terminal) of $\mathcal B_{R,W}$.
+The pair $(0,0)$, with $0$ the zero $R$-module and its unique bilinear form, is an @{term:def:initial-terminal/initial-object} of $\mathcal B_{R,W}$.
 For an object $(M,b_M)$, the set $\Hom_{\mathcal B_{R,W}}\bigl((M,b_M),(0,0)\bigr)$ has one element if $b_M=0$ and is empty otherwise.
 :::
 
@@ -84,16 +84,16 @@ So there is exactly one morphism out of $(0,0)$ into any object, and the pair is
 ::: {.proposition #prop:summand-functor-no-right-adjoint title="Adjoints of orthogonal sum with a fixed object"}
 
 Let $M=(M,b_M)$ be an object of $\mathcal B_{R,W}$ with $b_M\neq0$ and let $F_M=-\perp M$ be the functor of @def:hyperbolic-stabilization.
-Then $F_M$ does not preserve the initial object (@def:initial-terminal), so $F_M$ is neither a left adjoint (@def:pairing-adjoints) nor an equivalence (@def:equivalence-of-objects).
-For $R$ a Dedekind domain and $M$ an $R$-lattice the same holds for $F_M$ on $\mathbf{Lat}_R$; in particular the hyperbolic stabilization $S=F_{H(R)}$ has no right adjoint (@def:pairing-adjoints).
+Then $F_M$ does not preserve the @{term:def:initial-terminal/initial-object}, so $F_M$ is neither a left adjoint (@def:pairing-adjoints) nor an @{term:def:equivalence-of-objects}.
+For $R$ a Dedekind domain and $M$ an $R$-lattice the same holds for $F_M$ on $\mathbf{Lat}_R$; in particular the @{term:def:hyperbolic-stabilization/hyperbolic-stabilization} $S=F_{H(R)}$ has no right adjoint (@def:pairing-adjoints).
 :::
 
 ::: {.proof}
 
-By @prop:form-initial-object the pair $(0,0)$ is initial in $\mathcal B_{R,W}$, and it is an $R$-lattice, so it is initial in the full subcategory (@def:subcategory) $\mathbf{Lat}_R$ as well: the unique morphism out of it is the same map.
-Now $0\perp M\cong M$, and $\Hom\bigl(M,(0,0)\bigr)$ is empty by @prop:form-initial-object, since $b_M\neq0$; an initial object admits a morphism to every object, so $M$ is not initial, and $F_M$ carries an initial object to a non-initial one.
+By @prop:form-initial-object the pair $(0,0)$ is initial in $\mathcal B_{R,W}$, and it is an $R$-lattice, so it is initial in the @{term:def:subcategory} $\mathbf{Lat}_R$ as well: the unique morphism out of it is the same map.
+Now $0\perp M\cong M$, and $\Hom\bigl(M,(0,0)\bigr)$ is empty by @prop:form-initial-object, since $b_M\neq0$; an @{term:def:initial-terminal/initial-object} admits a morphism to every object, so $M$ is not initial, and $F_M$ carries an @{term:def:initial-terminal/initial-object} to a non-initial one.
 
-A left adjoint preserves colimits (@def:limit), and the initial object is the colimit of the empty diagram, so a left adjoint preserves initial objects; an equivalence does too, being part of an adjoint (@def:adjoint-morphism) equivalence.
+A left adjoint preserves @{term:def:limit/colimits}, and the @{term:def:initial-terminal/initial-object} is the colimit of the empty diagram, so a left adjoint preserves @{term:def:initial-terminal/initial-objects}; an equivalence does too, being part of an adjoint (@def:adjoint-morphism) equivalence.
 Hence $F_M$ is neither.
 A functor admits a right adjoint exactly when it is a left adjoint, so $F_M$ has no right adjoint either.
 For $S=F_{H(R)}$ the hypothesis is $h_R\neq0$, which holds by @ex:hyperbolic-plane, so $S$ has no right adjoint.
@@ -102,36 +102,36 @@ For $S=F_{H(R)}$ the hypothesis is $h_R\neq0$, which holds by @ex:hyperbolic-pla
 ::: {.theorem #thm:invertible-summand title="Invertible summands and the Witt class"}
 
 Let $R$ be a Dedekind domain.
-The zero lattice lies in $\mathbf{Lat}_R$ and an orthogonal sum of $R$-lattices is an $R$-lattice, so the symmetric monoidal structure of @def:orthogonal-sum restricts to $(\mathbf{Lat}_R,\perp,0)$.
+The zero lattice lies in $\mathbf{Lat}_R$ and an @{term:def:orthogonal-sum} of $R$-lattices is an $R$-lattice, so the symmetric monoidal structure of @def:orthogonal-sum restricts to $(\mathbf{Lat}_R,\perp,0)$.
 
 1. The only invertible object of $(\mathbf{Lat}_R,\perp,0)$ is the unit, and $[0]=0$ in $W(R)$.
 
 2. If $M$ is a unimodular $R$-lattice with $b_M=0$, then $M=0$.
 
-Consequently a unimodular $M$ with $[M]\neq0$ has $b_M\neq0$, so $F_M$ is not an equivalence (@def:equivalence-of-objects) of $\mathbf{Lat}_R$ by @prop:summand-functor-no-right-adjoint, while a unimodular $M$ for which $F_M$ is an equivalence has $[M]=0$ and induces the identity on $W(R)$ by @thm:witt-shift-by-summand.
+Consequently a unimodular $M$ with $[M]\neq0$ has $b_M\neq0$, so $F_M$ is not an @{term:def:equivalence-of-objects} of $\mathbf{Lat}_R$ by @prop:summand-functor-no-right-adjoint, while a unimodular $M$ for which $F_M$ is an equivalence has $[M]=0$ and induces the identity on $W(R)$ by @thm:witt-shift-by-summand.
 :::
 
 ::: {.proof}
 
-The zero module is finitely generated projective (@def:finitely-generated-projective-module), so $(0,0)$ is an $R$-lattice and the unit of the monoidal structure lies in $\mathbf{Lat}_R$; the underlying module of $M\perp N$ is $M\oplus N$ by @def:orthogonal-sum, and a biproduct (@def:preadditive) of finitely generated projective modules is finitely generated projective, so the orthogonal sum of lattices is a lattice.
+The zero module is @{term:def:finitely-generated-projective-module}, so $(0,0)$ is an $R$-lattice and the unit of the monoidal structure lies in $\mathbf{Lat}_R$; the underlying module of $M\perp N$ is $M\oplus N$ by @def:orthogonal-sum, and a @{term:def:preadditive/biproduct} of @{term:def:finitely-generated-projective-module} modules is @{term:def:finitely-generated-projective-module}, so the @{term:def:orthogonal-sum} of lattices is a lattice.
 
 For (1), an inverse of $M$ is a lattice $N$ with $M\perp N\cong0$.
 An isomorphism of lattices is in particular an isomorphism of underlying modules, and $M\oplus N=0$ forces $M=0$.
 The class of the zero lattice is zero in $W(R)$ by @prop:metabolic-witt-trivial, its lagrangian being $0$.
 
-For (2), if $b_M=0$ then $b_M^{\sharp}=0$, and the zero map is injective (@def:injective-map) only from the zero module, so $M=0$.
+For (2), if $b_M=0$ then $b_M^{\sharp}=0$, and the zero map is @{term:def:injective-map/injective} only from the zero module, so $M=0$.
 :::
 
 ::: {.theorem #thm:form-no-terminal title="Terminal objects"}
 
 Suppose $4\cdot1_R\neq0$ in $R$.
-Then $\mathcal B_{R,R}$ has no terminal object (@def:initial-terminal).
-If $R$ is in addition a Dedekind domain, then $\mathbf{Lat}_R$ has no terminal object.
+Then $\mathcal B_{R,R}$ has no @{term:def:initial-terminal}.
+If $R$ is in addition a Dedekind domain, then $\mathbf{Lat}_R$ has no @{term:def:initial-terminal}.
 :::
 
 ::: {.proof}
 
-Write $\langle1\rangle$ for the object $(R,b)$ with $b(x,y)=xy$; it lies in $\mathcal B_{R,R}$, and in $\mathbf{Lat}_R$ when $R$ is a Dedekind domain, $R$ being a finitely generated projective (@def:finitely-generated-projective-module) module over itself.
+Write $\langle1\rangle$ for the object $(R,b)$ with $b(x,y)=xy$; it lies in $\mathcal B_{R,R}$, and in $\mathbf{Lat}_R$ when $R$ is a Dedekind domain, $R$ being a @{term:def:finitely-generated-projective-module} module over itself.
 
 An $R$-linear map $u\colon R\to P$ is determined by $p=u(1)$.
 If $u$ is a morphism $\langle1\rangle\to(P,c)$ then $c(u x,u y)=xy$ for all $x,y$, and $x=y=1$ gives $c(p,p)=1$; conversely $c(px,py)=xy\,c(p,p)=xy$ when $c(p,p)=1$.
@@ -147,46 +147,46 @@ $$
 0=c(2p,2p)=4\,c(p,p)=4\cdot1_R
 $$
 by bilinearity, against the hypothesis.
-For $R$ a Dedekind domain the same argument runs in the full subcategory (@def:subcategory) $\mathbf{Lat}_R$, since $\langle1\rangle$ lies there and a terminal object of $\mathbf{Lat}_R$ would give a singleton hom-set from it.
+For $R$ a Dedekind domain the same argument runs in the @{term:def:subcategory} $\mathbf{Lat}_R$, since $\langle1\rangle$ lies there and a @{term:def:initial-terminal} of $\mathbf{Lat}_R$ would give a singleton hom-set from it.
 :::
 
 ::: {.theorem #thm:form-not-additive title="Additivity of the form categories"}
 
 Suppose $4\cdot1_R\neq0$.
-Then $\mathcal B_{R,R}$ has no zero object (@def:preadditive), so it is not additive, and by @def:abelian-category it is not abelian.
+Then $\mathcal B_{R,R}$ has no @{term:def:preadditive/zero-object}, so it is not additive, and by @def:abelian-category it is not abelian.
 For $R$ a Dedekind domain with $4\cdot1_R\neq0$ the same conclusions hold for $\mathbf{Lat}_R$.
 :::
 
 ::: {.proof}
 
-An additive category (@def:preadditive) is an $\mathbf{Ab}$-category with a zero object and finite products [@Wei94, §A.4].
-A zero object is an object that is both initial and terminal (@def:initial-terminal), so a category with no terminal object (@def:initial-terminal) has no zero object and is not additive.
+An @{term:def:preadditive/additive-category} is an $\mathbf{Ab}$-category with a zero object and finite products [@Wei94, §A.4].
+A zero object is an object that is both initial and terminal (@def:initial-terminal), so a category with no @{term:def:initial-terminal} has no zero object and is not additive.
 By @thm:form-no-terminal this applies to $\mathcal B_{R,R}$, and to $\mathbf{Lat}_R$ when $R$ is a Dedekind domain, under the hypothesis $4\cdot1_R\neq0$.
-An abelian category is additive by @def:abelian-category, so neither category is abelian.
+An @{term:def:abelian-category} is additive by @def:abelian-category, so neither category is abelian.
 :::
 
 ## Hypotheses of the homological constructions {#sec-additive-hypotheses}
 
 The constructions of @sec-stable-duality each state a hypothesis on their base category.
-A chain complex is a family $C_n$ with $d_{n-1}d_n=0$, an equation naming the zero morphism; the category $\mathbf{Ch}(\mca)$ and its homology functors are built for $\mca$ additive (@def:preadditive).
+A @{term:def:chain-complexes} is a family $C_n$ with $d_{n-1}d_n=0$, an equation naming the zero morphism; the category $\mathbf{Ch}(\mca)$ and its homology functors are built for $\mca$ additive (@def:preadditive).
 Normalization is an intersection of kernels and the Dold–Kan correspondence is stated for $\mca$ abelian (@thm:dold-kan).
-The bar resolution is the augmented simplicial object of the comonad of an adjunction, in a module category, and it computes the derived functors of an additive functor out of that category (@def:comonad-resolution).
-The projective model structure is stated for bounded-below complexes in an abelian category with enough projectives (@thm:projective-model-structure).
-A stable $\infty$-category has a zero object (@def:preadditive), and a prespectrum object is a diagram whose off-diagonal values are zero objects (@def:preadditive).
+The @{term:def:comonad-resolution/bar-resolution} is the augmented simplicial object of the comonad of an adjunction, in a module category, and it computes the derived functors of an additive functor out of that category (@def:comonad-resolution).
+The projective model structure is stated for bounded-below complexes in an @{term:def:abelian-category} with enough projectives (@thm:projective-model-structure).
+A stable $\infty$-category has a @{term:def:preadditive/zero-object}, and a @{term:def:prespectrum} is a diagram whose off-diagonal values are @{term:def:preadditive/zero-objects}.
 
 ::: {.theorem #thm:no-heart title="Hearts of $t$-structures"}
 
 Let $\mcc$ be a stable $\infty$-category with a $t$-structure and let $\mcc^{\heartsuit}$ be its heart.
-Then $\mcc^{\heartsuit}$ is equivalent to the nerve of its homotopy category (@def:model-category), and that homotopy category is abelian [@Lur09, Def. 6.11 and Rmk. 6.12].
+Then $\mcc^{\heartsuit}$ is equivalent to the nerve of its @{term:def:model-category/homotopy-category}, and that @{term:def:model-category/homotopy-category} is abelian [@Lur09, Def. 6.11 and Rmk. 6.12].
 Consequently, for $R$ with $4\cdot1_R\neq0$, no $t$-structure on a stable $\infty$-category has heart equivalent to the nerve of $\mathcal B_{R,R}$, or of $\mathbf{Lat}_R$ when $R$ is a Dedekind domain, by @thm:form-not-additive.
 :::
 
 ::: {.proof}
 
-The first two clauses are the cited result [@Lur09, Def. 6.11 and Rmk. 6.12]: the heart of a $t$-structure is equivalent to the nerve of its homotopy category, and that homotopy category is abelian.
-Suppose $\mcc^{\heartsuit}\simeq\mathrm N(\mcb)$ with $\mcb$ one of $\mathcal{B}_{R,R}$ or $\mathbf{Lat}_R$; by the first clause $\mcc^{\heartsuit}\simeq\mathrm N(\operatorname{Ho}\mcc^{\heartsuit})$ as well, so $\mathrm N(\mcb)$ is equivalent to the nerve of an abelian category.
-The nerve is fully faithful [@nlab:nerve], so that equivalence (@def:equivalence-of-objects) is induced by one of ordinary categories, giving $\mcb\simeq\operatorname{Ho}\mcc^{\heartsuit}$, and being abelian is invariant under equivalence.
+The first two clauses are the cited result [@Lur09, Def. 6.11 and Rmk. 6.12]: the heart of a $t$-structure is equivalent to the nerve of its @{term:def:model-category/homotopy-category}, and that @{term:def:model-category/homotopy-category} is abelian.
+Suppose $\mcc^{\heartsuit}\simeq\mathrm N(\mcb)$ with $\mcb$ one of $\mathcal{B}_{R,R}$ or $\mathbf{Lat}_R$; by the first clause $\mcc^{\heartsuit}\simeq\mathrm N(\operatorname{Ho}\mcc^{\heartsuit})$ as well, so $\mathrm N(\mcb)$ is equivalent to the nerve of an @{term:def:abelian-category}.
+The nerve is fully faithful [@nlab:nerve], so that @{term:def:equivalence-of-objects} is induced by one of ordinary categories, giving $\mcb\simeq\operatorname{Ho}\mcc^{\heartsuit}$, and being abelian is invariant under equivalence.
 Then $\mcb$ would be abelian, which @thm:form-not-additive forbids when $4\cdot1_R\neq0$.
 :::
 
-In @sec-stable-duality a form is a morphism of an additive category, and the constructions above apply to that category.
+In @sec-stable-duality a form is a morphism of an @{term:def:preadditive/additive-category}, and the constructions above apply to that category.

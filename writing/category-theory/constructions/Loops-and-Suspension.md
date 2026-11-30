@@ -2,7 +2,7 @@
 
 Let $\mcc$ be a pointed $\infty$-category, with zero object $*$, and suppose that it has the finite limits and colimits required below.
 
-::: {.definition #def:fiber-cofiber title="Fibers and cofibers" defines="fiber; cofiber; $\operatorname{Fib}(f)$; $\operatorname{Cof}(f)$"}
+::: {.definition #def:fiber-cofiber title="Fibers and cofibers" defines="fiber; cofiber; $\operatorname{Fib}(f)$; $\operatorname{Cof}(f)$; fibers|fibers"}
 []{#sec-cobase-changes}
 
 For $f\colon X\to Y$, its fiber over the zero morphism $0\colon *\to Y$ is defined by the cartesian square
@@ -31,16 +31,16 @@ Y \arrow[d,"i_Y"]\\
 * \arrow[r,"i_*"'] & \operatorname{Cof}(f)
 \end{tikzcd}
 
-The pushout (@def:pullback-square) notation for its apex is
+The @{term:def:pullback-square/pushout} notation for its apex is
 $$
 \operatorname{Cof}(f)=Y\amalg_X *.
 $$
-These definitions specialize in pointed spaces to the usual homotopy fiber and homotopy cofiber.
+These definitions specialize in pointed spaces to the usual homotopy @{term:def:fiber-cofiber} and homotopy cofiber.
 :::
 
 ::: {.definition #def:loops-suspension title="Loops and suspension" defines="loop object; suspension object; $\Omega X$; $\Sigma X$"}
 
-For an object $X$ of $\mcc$, loops (@def:based-loop) are defined by the pullback (@def:pullback-square) square
+For an object $X$ of $\mcc$, the @{term:def:loops-suspension} is defined by the @{term:def:pullback-square} square
 
 \begin{tikzcd}
 \Omega X
@@ -51,7 +51,7 @@ For an object $X$ of $\mcc$, loops (@def:based-loop) are defined by the pullback
 * \arrow[r,"0"'] & X
 \end{tikzcd}
 
-Suspension is defined by the pushout (@def:pullback-square) square
+Suspension is defined by the @{term:def:pullback-square/pushout} square
 
 \begin{tikzcd}
 X
@@ -73,14 +73,14 @@ In pointed spaces these are the usual loop-space and reduced-suspension construc
 
 ## Evaluation with a variable point {#sec-evaluation-variable-point}
 
-Let $\mathcal C$ be a cartesian closed category with pullbacks and terminal object $1$. The identity of $B^A$ corresponds under the exponential adjunction (@def:closed-monoidal) to $\mathrm{ev}\colon B^A\times A\to B$. Equivalently, internal composition gives $B^A\times A^1\to B^1$ under the canonical isomorphisms $A^1\cong A$ and $B^1\cong B$. For any test object $U$, evaluation sends a pair $f\colon U\times A\to B$, $a\colon U\to A$ to $f\circ(\mathrm{id}_U,a)\colon U\to B$. This formula commutes with precomposition in $U$.
+Let $\mathcal C$ be a cartesian closed category with pullbacks and @{term:def:initial-terminal} $1$. The identity of $B^A$ corresponds under the exponential adjunction (@def:closed-monoidal) to $\mathrm{ev}\colon B^A\times A\to B$. Equivalently, internal composition gives $B^A\times A^1\to B^1$ under the canonical isomorphisms $A^1\cong A$ and $B^1\cong B$. For any test object $U$, evaluation sends a pair $f\colon U\times A\to B$, $a\colon U\to A$ to $f\circ(\mathrm{id}_U,a)\colon U\to B$. This formula commutes with precomposition in $U$.
 
 A point $a\colon1\to A$ alone gives $\mathrm{ev}_a\colon B^A\to B$ by restriction along $(\mathrm{id},a\circ !)$. A point $b\colon1\to B$ alone gives a pullback with two projections:
 $$
 B^A\xleftarrow{\ \mathrm{pr}_1\ } E_b=(B^A\times A)\times_B1
 \xrightarrow{\ \mathrm{pr}_2\ } A.
 $$
-Over a point $f\colon1\to B^A$ corresponding to $\bar f\colon A\to B$, the fibre of $E_b\to B^A$ is $A\times_{B}1$ along $\bar f$ and $b$. Over $a\colon1\to A$, the fibre of $E_b\to A$ is $B^A\times_{B}1$ along $\mathrm{ev}_a$ and $b$. These identifications follow by pasting pullbacks (@def:pullback-square). In sets, the first projection sends $(f,a)$ with $f(a)=b$ to $f$. Its image consists of the maps that hit $b$, whereas its fibre over $f$ retains every choice of preimage. The second projection has as its fibre over $a$ the maps $(A,a)\to(B,b)$.
+Over a point $f\colon1\to B^A$ corresponding to $\bar f\colon A\to B$, the fibre of $E_b\to B^A$ is $A\times_{B}1$ along $\bar f$ and $b$. Over $a\colon1\to A$, the fibre of $E_b\to A$ is $B^A\times_{B}1$ along $\mathrm{ev}_a$ and $b$. These identifications follow by pasting @{term:def:pullback-square/pullbacks}. In sets, the first projection sends $(f,a)$ with $f(a)=b$ to $f$. Its image consists of the maps that hit $b$, whereas its fibre over $f$ retains every choice of preimage. The second projection has as its fibre over $a$ the maps $(A,a)\to(B,b)$.
 
 External global points $\Gamma=\operatorname{Hom}_{\mathcal C}(1,-)$ preserve pullbacks. Applied to the defining square of $E_b$, this gives
 $$
@@ -94,7 +94,7 @@ For an interval presented by a factorization $1\amalg1\xrightarrow{j}I\to1$, its
 
 ## Arrow categories and path spaces {#sec-interval-presentations}
 
-For a higher category $C$, evaluation at the endpoints of the constructed walking arrow gives
+For a @{term:def:higher-category} $C$, evaluation at the endpoints of the constructed walking arrow gives
 $$
 [[1],C]\too C\times C.
 $$
@@ -133,20 +133,20 @@ $$
 \pi_{-n}\operatorname{map}(A,A)=\Hom_{D(R)}(A,A[n])=\operatorname{Ext}^n_R(A,A),\qquad n\ge0 .
 $$
 
-What does a loop *at* $A$ in the space of objects give? The core $\mathcal C^\simeq$ retains only equivalences, so $\Omega_A(\mathcal C^\simeq)\simeq\operatorname{Aut}_{\mathcal C}(A)$. Inside $\Omega^\infty\operatorname{map}(A,A)$ this is the union of components invertible under composition. Thus shifting an object, taking homotopy groups of its endomorphism spectrum, and following an equivalence around a loop at that object answer different questions.
+What does a loop *at* $A$ in the space of objects give? The core $\mathcal C^\simeq$ retains only equivalences, so $\Omega_A(\mathcal C^\simeq)\simeq\operatorname{Aut}_{\mathcal C}(A)$. Inside $\Omega^\infty\operatorname{map}(A,A)$ this is the union of components invertible under composition. Thus shifting an object, taking @{term:def:homotopy-groups/homotopy-groups} of its endomorphism spectrum, and following an equivalence around a loop at that object answer different questions.
 :::
 
 ::: {.definition #def:fiber-sequence title="Fiber sequences" defines="fiber sequence"}
 
-A composable pair $F\to E\to B$ is a *fiber sequence* when $F$ is equivalent to the homotopy fiber (@def:fiber-cofiber) over a specified basepoint of $B$.
-Applying homotopy groups (@def:homotopy-groups) gives the long exact (@def:exact-complex) sequence.
+A composable pair $F\to E\to B$ is a @{term:def:fiber-sequence} when $F$ is equivalent to the homotopy @{term:def:fiber-cofiber} over a specified basepoint of $B$.
+Applying @{term:def:homotopy-groups/homotopy-groups} gives the long @{term:def:exact-complex/exact} sequence.
 Its component-level portion is the pointed-set sequence of @sec-pi0-fiber.
 :::
 
 ## The spaces of the sphere spectrum {#sec-sphere-spectrum-spaces}
 
 ::: {.definition #def:q-construction title="The infinite loop space $QX$" defines="$QX$"}
-For a based CW complex $X$, put
+For a based CW complex $X$, put @{term:def:q-construction} as follows:
 $$
 QX=\operatorname*{colim}_{r\geq 0}\Omega^r\Sigma^r X .
 $$
@@ -187,14 +187,14 @@ X\xrightarrow{\;f\;}Y\too
 $$
 each stage being the fiber or cofiber of the preceding morphism [@nlab:fiber_sequence].
 
-::: {.definition #def:homotopy-groups title="Homotopy groups of a pointed space" defines="homotopy group; $\pi_n(X,x)$; $\Omega^n_xX$"}
+::: {.definition #def:homotopy-groups title="Homotopy groups of a pointed space" defines="homotopy group; $\pi_n(X,x)$; $\Omega^n_xX$; homotopy-groups|homotopy groups"}
 
 Let $\mcs_*$ be the $\infty$-category of pointed spaces.
 For $(X,x)\in\mcs_*$ and $n\geq0$, set
 $$
 \pi_n(X,x):=\pi_0\bigl(\Omega^n_xX\bigr),
 $$
-where $\Omega^0_xX:=X$ and $\Omega^{n}_xX:=\Omega_x\Omega^{n-1}_xX$, each loop object (@def:bicomplete-cat-infinity) taken at the basepoint supplied by the previous stage.
-For $n\geq1$ the composition of loops (@def:based-loop) (@def:loops-suspension) makes $\pi_n(X,x)$ a group (@def:group), and for $n\geq2$ an abelian group.
-These are the groups appearing in the truncation conditions of @def:truncated and in the long exact (@def:exact-complex) sequence of homotopy groups.
+where $\Omega^0_xX:=X$ and $\Omega^{n}_xX:=\Omega_x\Omega^{n-1}_xX$, each @{term:def:bicomplete-cat-infinity} taken at the basepoint supplied by the previous stage.
+For $n\geq1$ the composition of @{term:def:based-loop/loops} (@def:loops-suspension) makes $\pi_n(X,x)$ a @{term:def:group/group}, and for $n\geq2$ an abelian group.
+These are the groups appearing in the truncation conditions of @def:truncated and in the long @{term:def:exact-complex/exact} sequence of @{term:def:homotopy-groups/homotopy-groups}.
 :::

@@ -2,7 +2,7 @@
 
 Exact lattice computation involves several distinct mathematical questions:
 existence of an isometry, construction of that isometry, orbit enumeration,
-and completeness of an automorphism group. The results below address these
+and completeness of an @{term:def:endomorphism-monoid/automorphism-group}. The results below address these
 questions under different hypotheses. The references fix the preprint
 versions used in their exposition.
 
@@ -22,13 +22,13 @@ Constructing one is a separate computational task. A classification by complete
 invariants can solve the first task without supplying the second.
 
 An orbit problem requires a specified group and its action. Primitive isotropic
-sublattices, isotropic vectors, and isotropic planes give different sets on which
+sublattices, @{term:def:isotropic-subspace/isotropic-vectors}, and isotropic planes give different sets on which
 an orthogonal group acts. A result about the boundary values of modular forms
 does not by itself enumerate these orbits. Enumeration also needs a termination
 argument, representatives, and a criterion for equivalence under the specified
 group.
 
-A class number counts equivalence classes. An analytic bound on a sum of class
+A @{term:def:genus/class-number} counts @{term:def:equivalence-relation/equivalence-classes}. An analytic bound on a sum of class
 numbers constrains their collective growth. It does not produce the individual
 classes. Likewise, an identity satisfied by a neighbor operator constrains that
 operator but need not determine every entry of its matrix.

@@ -2,20 +2,20 @@
 
 ::: {.definition #def:singular_ias defines="singular integral affine structure"}
 
-The dual complex $\Gamma(\mcx_0)$ of a Type III Kulikov model (@def:kulikov-model) has a canonical *singular integral affine structure*: away from a finite singular set its charts map to $\RR^2$ with transition functions in $\operatorname{GL}_2(\bZ) \ltimes \RR^2$, and its singularities correspond to the components of positive charge (@def:charge), the non-toric anticanonical pairs (@def:anticanonical-pair).
+The dual complex $\Gamma(\mcx_0)$ of a Type III @{term:def:kulikov-model} has a canonical @{term:def:singular_ias}: away from a finite singular set its charts map to $\RR^2$ with transition functions in $\operatorname{GL}_2(\bZ) \ltimes \RR^2$, and its singularities correspond to the components of positive @{term:def:charge}, the non-toric @{term:def:anticanonical-pair/anticanonical-pairs}.
 The total charge is $24$, which constrains the number and type of singularities; for instance one may have $24$ singularities of type $I_1$.
 :::
 
 ## Monodromy, fiber class, and affine volume
 
-Let $B$ be a generic integral affine sphere triangulated into lattice
+Let $B$ be a generic @{term:def:singular-integral-affine-surface/integral-affine-sphere} triangulated into lattice
 triangles of normalized volume $1$, and let
 $\mu\colon(S,\omega)\to B$ be its Lagrangian torus fibration. The
 class $f=[\mu^{-1}(p)]$ for a regular point $p\in B$ is the fiber class.
 It is also represented by a nodal $I_1$ fiber, whose class is the
 specialization of the nearby smooth fibers. For a Type III Kulikov
 degeneration with dual complex $B$, the diffeomorphism of
-[@AET23, Theorem 2.43] carries $f$ to the vanishing cycle $\delta$
+[@AET23, Theorem 2.43] carries $f$ to the @{term:cons:lefschetz-periods} $\delta$
 and $[\omega]$ to the monodromy invariant $\lambda$ in
 $\delta^\perp/\bZ\delta\otimes\RR$. Thus the fiber class does not
 depend on which $I_1$ point is used to represent it.
@@ -51,16 +51,16 @@ the identity as $t\to0$. This is the nilpotent orbit approximation;
 the translate $c$ records limiting period data, and the cocharacter
 $\lambda$ records the monodromy direction.
 
-At Sterk cusp $1$, the Enriques involution acts freely on the Type III integral affine sphere by the antipodal map [@AEGS25, Prop. 4.8]. Its quotient is an integral affine $\RP^2$. Each singularity downstairs has two lifts of the same charge upstairs, so the quotient has total charge $12$. This gives the charge-$12$ model sought by viewing an Enriques degeneration as the quotient of its charge-$24$ K3 cover. The equivariant divisor-model construction and smoothing, including its period condition, are given in [@AEGS25, Thm. 4.6]; the stable pair follows by the descended ramification contraction [@AEGS25, Cor. 4.9].
+At Sterk cusp $1$, the @{term:def:enriques-surface/enriques-involution} acts freely on the Type III @{term:def:singular-integral-affine-surface/integral-affine-sphere} by the antipodal map [@AEGS25, Prop. 4.8]. Its quotient is an integral affine $\RP^2$. Each singularity downstairs has two lifts of the same charge upstairs, so the quotient has total charge $12$. This gives the charge-$12$ model sought by viewing an Enriques degeneration as the quotient of its charge-$24$ K3 cover. The equivariant divisor-model construction and smoothing, including its period condition, are given in [@AEGS25, Thm. 4.6]; the stable pair follows by the descended ramification contraction [@AEGS25, Cor. 4.9].
 
 ::: {.definition #def:symington_polytope defines="Symington polytope; $P(\lambda)$; $B(\lambda)$"}
 
-Given a monodromy invariant $\lambda$ with barycentric coordinates $\ell_i = \lambda \cdot \alpha_i$, the *Symington polytope* $P(\lambda)$ is the integral affine polygon determined by these coordinates [@Sym02].
+Given a monodromy invariant $\lambda$ with barycentric coordinates $\ell_i = \lambda \cdot \alpha_i$, the @{term:def:symington_polytope} $P(\lambda)$ is the integral affine polygon determined by these coordinates [@Sym02].
 Gluing two copies along their boundary,
 $$
 B(\lambda) = P(\lambda) \union P(\lambda)^{\opop},
 $$
-produces the integral affine sphere (@def:singular-integral-affine-surface) realizing the dual complex $\Gamma(\mcx_0)$; the equator along which the two copies are glued supports the integral affine polarization $R_{\mathrm{IA}}$ [@AE23].
+produces the @{term:def:singular-integral-affine-surface/integral-affine-sphere} realizing the dual complex $\Gamma(\mcx_0)$; the equator along which the two copies are glued supports the integral affine polarization $R_{\mathrm{IA}}$ [@AE23].
 :::
 
 ::: {#fig-moduli-degeneration .figure}
@@ -78,7 +78,7 @@ A Type II Kulikov degeneration.
 ::: {#fig-triangulated-sphere-fan .figure}
 \input{tikz/triangulated_sphere_fan.tikz}
 
-A triangulated integral affine sphere.
+A triangulated @{term:def:singular-integral-affine-surface/integral-affine-sphere}.
 :::
 
 ::: {#fig-ias-sterk3-kulikov-model .figure}
@@ -86,7 +86,7 @@ A triangulated integral affine sphere.
 \pic {object=ias/sterk3-kulikov};
 \end{tikzpicture}
 
-A combinatorial Kulikov model whose dual complex is $B_3(\ell)$ at Sterk cusp $3$, $\ell = (2, 0^{15}, 2, 4, 6, 4, 0, 4)$ [@AEGS25, Ex. 4.13, Fig. 13].
+A combinatorial @{term:def:kulikov-model} whose dual complex is $B_3(\ell)$ at Sterk cusp $3$, $\ell = (2, 0^{15}, 2, 4, 6, 4, 0, 4)$ [@AEGS25, Ex. 4.13, Fig. 13].
 :::
 
 ## The integral affine structure $B_3(\ell)$ at Sterk cusp 3
@@ -184,16 +184,16 @@ the asserted eigenspace construction.
 
 ::: {.question #qst:ias-sterk-symmetry-realization title="Realizing the symmetric IAS assignments"}
 Which closure and integrality conditions turn these formal assignments
-into integral affine spheres with an Enriques involution? For cusp $5$,
+into @{term:def:singular-integral-affine-surface/integral-affine-spheres} with an @{term:def:enriques-surface/enriques-involution}? For cusp $5$,
 which marked vertices survive in the positive eigenspace of the ambient
-lattice involution?
+@{term:def:lattice-involutions-k3}?
 :::
 
 ::: {.question #qst:ias-model-correspondence title="Recovering equivariant Kulikov models"}
 Given a Vinberg chamber at an Enriques zero-cusp and an invariant
-monodromy vector, which additional affine, triangulation, and gluing data
-recover its Type III Kulikov models with both commuting involutions?
-Conversely, how does a chosen equivariant Kulikov model determine the
+monodromy vector, which additional affine, triangulation, and @{term:cons:embedding-gluing-data}
+recover its Type III @{term:def:kulikov-model/kulikov-models} with both commuting involutions?
+Conversely, how does a chosen equivariant @{term:def:kulikov-model} determine the
 chamber data? The constructions in @sec-type-iii-ias give the local
 dictionary; the gluing periods and changes of model must also be tracked.
 :::
@@ -201,8 +201,8 @@ dictionary; the gluing periods and changes of model must also be tracked.
 ## Mirror lattices and the Enriques half-twist {#sec-mirror-lattices-half-twist}
 
 ::: {.definition #def:admissible-mirror-cusp title="An admissible isotropic vector" defines="$m$-admissible"}
-Let $M\hookrightarrow\lkt$ be a primitive (@def:primitive-embedding) hyperbolic lattice (@not:reflection-groups-sign-convention) and put
-$N=M^\perp$. A primitive isotropic (@def:orthogonal-complement) vector $f\in N$ is *$m$-admissible*
+Let $M\hookrightarrow\lkt$ be a @{term:def:primitive-embedding/primitive} @{term:not:reflection-groups-sign-convention} and put
+$N=M^\perp$. A primitive @{term:def:orthogonal-complement/isotropic} vector $f\in N$ is @{term:def:admissible-mirror-cusp}
 if $\operatorname{div}_N(f)=m$ and there is a primitive isotropic
 $g\in N$ with $(f,g)=m$ and $\operatorname{div}_N(g)=m$
 [@Dol96, §5, Definition preceding Lemma 5.4].
@@ -216,12 +216,12 @@ N=\langle f,g\rangle\oplus\check M
 \qquad
 \check M\cong f^\perp_N/\ZZ f.
 $$
-If $M$ has rank $r$, then $\check M$ has signature (@def:signature) $(1,19-r)$ and
+If $M$ has rank $r$, then $\check M$ has @{term:def:signature} $(1,19-r)$ and
 rank $20-r$.
 :::
 
 ::: {.proof}
-For $x\in N$, divisibility (@def:lattice-divisibility) makes both $(x,g)/m$ and $(x,f)/m$ integers,
+For $x\in N$, @{term:def:lattice-divisibility/divisibility} makes both $(x,g)/m$ and $(x,f)/m$ integers,
 and
 $$
 x-\frac{(x,g)}m f-\frac{(x,f)}m g
@@ -235,8 +235,8 @@ $\operatorname{sig}(\lkt)=(3,19)$ gives the stated signature and rank
 
 After fixing this embedding and a positive chamber, Dolgachev's mirror
 moduli space is the moduli of $\check M$-polarized K3 surfaces
-[@Dol96, §6]. The summand is the scaled hyperbolic plane $U(m)$,
-not an orthogonal sum of $m$ hyperbolic planes. The choice of cusp and
+[@Dol96, §6]. The summand is the scaled @{term:def:hyperbolic-plane} $U(m)$,
+not an @{term:def:orthogonal-sum} of $m$ @{term:def:hyperbolic-plane/hyperbolic-planes}. The choice of cusp and
 embedding belongs to the mirror construction; the rank relation alone
 does not determine a mirror family.
 
@@ -295,5 +295,5 @@ Let $r$ be a root of the K3 lattice, and let the period lie on the Heegner divis
 $$
 \lambda \cdot r = 0.
 $$
-Does there exist an equivariant triangulation of the integral affine sphere $B(\lambda)$ compatible with the marked root $r$?
+Does there exist an equivariant triangulation of the @{term:def:singular-integral-affine-surface/integral-affine-sphere} $B(\lambda)$ compatible with the @{term:def:coble-marked-root/marked-root} $r$?
 :::

@@ -17,7 +17,7 @@ notes: |-
 
 ::: {.example #ex:coxiter-sterk-cusp-invariants title="CoxIter invariants of the folded Sterk diagrams"}
 
-For the folded Coxeter diagram of each of the five Sterk cusps of $\fentwo$, CoxIter returns dimension $9$, non-cocompact with finite covolume, Euler characteristic $0$, and the following data.
+For the folded @{term:def:coxeter-diagram} of each of the five Sterk cusps of $\fentwo$, CoxIter returns dimension $9$, non-cocompact with finite covolume, Euler characteristic $0$, and the following data.
 
 | Cusp | Nodes | Gram field | Vertices at $\infty$ | Signature line | $f$-vector |
 | --- | --- | --- | --- | --- | --- |
@@ -30,25 +30,25 @@ For the folded Coxeter diagram of each of the five Sterk cusps of $\fentwo$, Cox
 
 ::: {.example #ex:coxiter-sterk-one-growth-rate title="Growth rate of Sterk 1"}
 
-The growth rate of the Coxeter group of the folded Sterk 1 diagram is
+The growth rate of the @{term:def:coxeter-group} of the folded Sterk 1 diagram is
 $$
 2.6246613781819533651112379994955986218 ,
 $$
 a Perron number that is neither a Pisot number nor a Salem number.
-At rank $9$ the Sterk 1 diagram has $4$ spherical subdiagrams of type $A_1 \oplus E_8$, each with Weyl group of order $1393459200$.
+At rank $9$ the Sterk 1 diagram has $4$ spherical subdiagrams of type $A_1 \oplus E_8$, each with @{term:def:weyl-group} of order $1393459200$.
 :::
 
 ::: {.proposition #prop:aegs-coxeter-ray-counts title="Rays of the Coxeter fans and of the semifans"}
 
-For $k = 1,\dots,5$ let $G^k$ be the folded Coxeter--Vinberg diagram (@def:coxeter-vinberg-diagram) of the $0$-cusp $k$ of $\fentwo$, and let $\Gamma_k = \operatorname{Aut}(G^k)\ltimes W(G^k)$ be the group induced on $e^{\perp}/e$.
-The Type II rays of the Coxeter fan correspond to the maximal parabolic subdiagrams (@def:parabolic-subdiagram) of $G^k$, and the Type III cones (@def:closed-cone) to its elliptic subdiagrams (@def:elliptic-subdiagram) [@AEGS25, §5.1].
+For $k = 1,\dots,5$ let $G^k$ be the folded @{term:def:coxeter-vinberg-diagram} of the $0$-cusp $k$ of $\fentwo$, and let $\Gamma_k = \operatorname{Aut}(G^k)\ltimes W(G^k)$ be the group induced on $e^{\perp}/e$.
+The Type II rays of the Coxeter fan correspond to the @{term:def:parabolic-subdiagram/maximal-parabolic-subdiagrams} of $G^k$, and the Type III cones (@def:closed-cone) to its @{term:def:elliptic-subdiagram/elliptic-subdiagrams}&#32;[@AEGS25, §5.1].
 The numbers of Type II and Type III rays modulo $\Gamma_k$ are $4+4$, $2+8$, $3+15$, $4+12$, $5+17$ for $k = 1,\dots,5$ [@AEGS25, Lem. 5.2].
-After removal of every subdiagram (@def:coxeter-subdiagram) with a connected component of irrelevant roots (@def:generalized-coxeter-semifan), the numbers of Type II and Type III divisors at the cusps of the semitoroidal compactification (@def:semitoroidal-compactification) are $2+0$, $2+7$, $2+7$, $4+7$, $3+0$ [@AEGS25, Lem. 5.8].
+After removal of every @{term:def:coxeter-subdiagram} with a connected component of @{term:def:generalized-coxeter-semifan/irrelevant-roots}, the numbers of Type II and Type III divisors at the cusps of the @{term:def:semitoroidal-compactification} are $2+0$, $2+7$, $2+7$, $4+7$, $3+0$ [@AEGS25, Lem. 5.8].
 :::
 
 ::: {.example #ex:sterk-one-ideal-vertex-orbits title="Ideal vertices of Sterk 1 modulo diagram symmetries"}
 
-An ideal vertex of the Coxeter polytope of $G^1$ is a maximal parabolic subdiagram (@cor:ideal-vertices-are-parabolic).
+An ideal vertex of the @{term:def:coxeter-polytope} of $G^1$ is a @{term:def:parabolic-subdiagram} (@cor:ideal-vertices-are-parabolic).
 The polytope has nine ideal vertices (@ex:coxiter-sterk-cusp-invariants), and by @prop:aegs-coxeter-ray-counts they form four orbits under $\operatorname{Aut}(G^1)$.
 :::
 
@@ -71,7 +71,7 @@ The first is the Coble $0$-cusp lattice and the other two are the two Enriques $
 
 ::: {.proof}
 
-By @thm:two-elementary-classification an indefinite (@def:definiteness) even $2$-elementary lattice is determined by its signature, $a$ and $\delta$, so it suffices to compute these invariants.
+By @thm:two-elementary-classification an @{term:def:definiteness/indefinite} even $2$-elementary lattice is determined by its signature, $a$ and $\delta$, so it suffices to compute these invariants.
 The types of $U(2)\oplus E_8(2)$ and $U\oplus E_8(2)$ are computed in @prop:sterk-cusp-quotients.
 The lattice $\I_{1,8}$ is odd unimodular of rank $9$, so $\I_{1,8}(2)$ is even with discriminant group (@def:discriminant) $\tfrac12\I_{1,8}(2)/\I_{1,8}(2)\cong(\ZZ/2)^9$, and $a = 9$.
 Its quadratic form takes the value $\tfrac12 y^2$ on the class of $\tfrac12 y$, which is not in $\ZZ$ when $y^2$ is odd, so $\delta = 1$.
@@ -82,7 +82,7 @@ The identification with the $0$-cusp lattices is @thm:zero-cusp-chambers.
 
 ::: {.example #ex:sterk-elliptic-subdiagram-counts title="Connected elliptic subdiagrams of the folded Sterk diagrams"}
 
-The numbers of connected elliptic subdiagrams of the folded Sterk diagrams, counted without any quotient by diagram symmetries, are:
+The numbers of connected @{term:def:elliptic-subdiagram/elliptic-subdiagrams} of the folded Sterk diagrams, counted without any quotient by diagram symmetries, are:
 
 | Cusp | Elliptic subdiagrams | Node/rank range |
 | --- | --- | --- |

@@ -23,7 +23,7 @@ $$
 D_I=I^\perp/I
 $$
 
-is positive definite, even, and unimodular, of rank $n-2$. For the orthogonal
+is @{term:def:definiteness/positive-definite}, even, and unimodular, of rank $n-2$. For the orthogonal
 group, the isometry classes in the genus $II_{n-2,0}$ parameterize the
 one-dimensional cusps. The genus here means the collection of classes,
 not a single positive-definite lattice. For the special orthogonal group,
@@ -55,7 +55,7 @@ and $\operatorname{cl}(L)$ is its cardinality. The uniqueness statement is
 recalled in [@MS26, §5].
 It does not imply that the positive-definite genus $II_{n-2,0}$ has one class.
 Distinct positive-definite complements can give the same indefinite lattice
-after adjoining two hyperbolic planes.
+after adjoining two @{term:def:hyperbolic-plane/hyperbolic-planes}.
 
 The computational notes describe a preamble interface in which `L.genus()`
 denotes the finite set of isometry classes, that is, $\operatorname{Cl}(L)$.
@@ -69,9 +69,9 @@ The recorded interface separates this set from its enumeration:
 | Cardinality of the class set | `G.cardinality()` | Uses the same enumeration |
 
 For indefinite lattices of rank at least three, the recorded `_genus_classes` route constructs
-one representative per improper spinor genus, using the equality of spinor
+one representative per improper @{term:def:spinor-genus-partition/spinor-genus}, using the equality of spinor
 genus and isometry class in this setting. Thus an indefinite computation route
-exists in the source; the class number is not implemented as a separate
+exists in the source; the @{term:def:genus/class-number} is not implemented as a separate
 constant-time use of unimodular classification.
 
 For a positive-definite representative $D$ of $II_{n-2,0}$, the recorded route
@@ -79,19 +79,19 @@ uses neighbor enumeration and checks that the accumulated reciprocal
 automorphism orders equal the genus mass. The source imposes
 `max_classes=10**6` on each neighbor iteration and asserts mass equality before
 returning. This is an implemented enumeration route, not a claim of practical
-completion in every rank. Computing the class number follows that enumeration;
+completion in every rank. Computing the @{term:def:genus/class-number} follows that enumeration;
 the mass alone is a weighted sum, not the number of classes.
 
 These are historical implementation observations from the computational
 notes, whose source path was `sage_extensions/categories/lattices.py`.
 They do not establish the behavior of a current checkout, and no runtime
-computation of these expressions accompanies them. The class number one
+computation of these expressions accompanies them. The @{term:def:genus/class-number} one
 for the indefinite family is a mathematical conclusion independent of that
 runtime status.
 
 ## The eigenvalue identity
 
-Let $II_{n,2}$ be an even unimodular lattice of signature $(n,2)$, with
+Let $II_{n,2}$ be an even @{term:def:unimodular/unimodular-lattice} of signature $(n,2)$, with
 $n>2$ and $n\equiv2\pmod8$. Put $k=n/2-1$ and
 $\Gamma_n=\operatorname{O}^{+}(II_{n,2})$. Use the character
 $\chi\in\{1,\det\}$ and the corresponding space

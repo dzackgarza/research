@@ -6,7 +6,7 @@ Let $A\in\operatorname{Sym}_m(\bZ)$ and $G\in\operatorname{Sym}_n(\bZ)$ be nonde
 
 ::: {.proposition #prop:definite-coordinate-bound title="Definite square-fibre bound"}
 
-Let $G$ be definite (@def:definiteness) of positive rank, choose $\sigma\in\{\pm1\}$ such that $P=\sigma G$ is positive definite (@def:definiteness), and put $t=\sigma a$. If $t<0$, the square-$a$ fibre is empty. If $t\ge0$, every $x\in\bZ^n$ with $x^TGx=a$ satisfies
+Let $G$ be @{term:def:definiteness/definite} of positive rank, choose $\sigma\in\{\pm1\}$ such that $P=\sigma G$ is @{term:def:definiteness/positive-definite}, and put $t=\sigma a$. If $t<0$, the square-$a$ fibre is empty. If $t\ge0$, every $x\in\bZ^n$ with $x^TGx=a$ satisfies
 $$
 |x_i|\le\left\lfloor\sqrt{t(P^{-1})_{ii}}\right\rfloor
 \le b_G(a):=\left\lfloor\sqrt{t\max_i(P^{-1})_{ii}}\right\rfloor.
@@ -28,7 +28,7 @@ For $m>0$ put $B=\max_j b_G(A_{jj})$. Every column of every embedding lies in $[
 $$G=\begin{pmatrix}1&N\\N&N^2+1\end{pmatrix},\quad N>0,$$
 the vector $(-N,1)$ has square one and $b_G(1)=N$: a small bound after changing basis does not bound coordinates in the selected basis. For the zero source, the empty column family is the only candidate.
 
-The same inequality proves finiteness of a definite norm shell. A maintained exact short-vector enumeration may replace the box, provided its returned signs and original coordinates are restored. In particular a count returned by floating-point short-vector code is not an exclusion proof. The nonzero minimum of a positive definite integral form lies between one and the least diagonal Gram entry; the finite bound therefore allows exact minimization. The negative definite convention can report the negative of the corresponding positive minimum, the square closest to zero.
+The same inequality proves finiteness of a definite @{term:not:lattice-basic-invariants/norm-shell}. A maintained exact short-vector enumeration may replace the box, provided its returned signs and original coordinates are restored. In particular a count returned by floating-point short-vector code is not an exclusion proof. The nonzero minimum of a @{term:def:definiteness/positive-definite} integral form lies between one and the least diagonal Gram entry; the finite bound therefore allows exact minimization. The @{term:def:definiteness/negative-definite} convention can report the negative of the corresponding positive minimum, the square closest to zero.
 
 For $G=\left(\begin{smallmatrix}2&1\\1&2\end{smallmatrix}\right)$, the square-two shell is $\{\pm e_1,\pm e_2,\pm(e_1-e_2)\}$. Thus $\operatorname{Emb}_{\bZ}(\langle2\rangle,L)$ has six elements. Requiring a positive first target coordinate keeps $e_1$ and $e_1-e_2$, exactly two. This condition depends on the selected basis, so the example uses a box containing every embedding. For
 $$G=2^{34}\begin{pmatrix}2&-1\\-1&2\end{pmatrix},\qquad a=2^{35},$$
@@ -65,15 +65,15 @@ If $G$ is nonsingular integral of rank $n\ge1$ and $D=|\det G|$, some $P\in\math
 
 ::: {.proof}
 
-For a definite (@def:definiteness) form, negate if necessary and choose an LLL-reduced basis (@def:based-module) with parameter $3/4$. The reduced-basis inequalities [@LLL82, §1, conditions (1.4)–(1.5) and Proposition 1.6] give
+For a @{term:def:definiteness/definite} form, negate if necessary and choose an LLL-reduced @{term:def:based-module} with parameter $3/4$. The reduced-basis inequalities [@LLL82, §1, conditions (1.4)–(1.5) and Proposition 1.6] give
 $$\prod_i\|b_i\|^2\le2^{n(n-1)/2}D.$$
 Every squared length is a positive integer, hence at least one; each is at most the product. Cauchy–Schwarz bounds every Gram entry by $F(n,D)$.
 
-For an indefinite (@def:definiteness) form of rank at least three, Li–Margulis [@LM16b, §2.3, Lemma 13 and Appendix] give an explicit compact subset of unimodular Euclidean lattice space with minimum (@def:definite-minimum-shell) at least $E_n^{-1}$ meeting the relevant closed orthogonal orbit (@def:group-orbit). Minkowski's second theorem gives independent vectors of lengths less than $L_n$ [@Hen02, Theorem 1.3]. To see the bound, if the successive minima are $\lambda_i$, the unit-ball volume estimate gives $\prod\lambda_i\le n^{n/2}$, while every $\lambda_i\ge E_n^{-1}$.
+For an @{term:def:definiteness/indefinite} form of rank at least three, Li–Margulis [@LM16b, §2.3, Lemma 13 and Appendix] give an explicit compact subset of unimodular Euclidean lattice space with @{term:def:definite-minimum-shell} at least $E_n^{-1}$ meeting the relevant closed orthogonal @{term:def:group-orbit/orbit}. Minkowski's second theorem gives independent vectors of lengths less than $L_n$ [@Hen02, Theorem 1.3]. To see the bound, if the successive minima are $\lambda_i$, the unit-ball volume estimate gives $\prod\lambda_i\le n^{n/2}$, while every $\lambda_i\ge E_n^{-1}$.
 
-The independent vectors generate a sublattice of index (@def:index) $d\le L_n^n$ by Hadamard. If $d>1$, reduce a vector from a nonzero quotient coset to $w=\sum c_iv_i$ with $|c_i|\le1/2$. Replace a $v_j$ for which $c_j\ne0$ by $w$. The new index is $|c_j|d\le d/2$, and the largest length grows by at most a factor $n$. After at most $\log_2d$ replacements these vectors form a basis. Since $n\le2^n$, their lengths are at most $L_nn^{\log_2d}\le L_nd^n\le L_n^{n^2+1}<R_n$. A column sign adjusts the determinant. In the normalized expression $G=D^{1/n}g^TJg$, each Gram coefficient at that orbit point is bounded by $nR_n^2D^{1/n}\le I(n,D)$.
+The independent vectors generate a sublattice of @{term:def:index} $d\le L_n^n$ by Hadamard. If $d>1$, reduce a vector from a nonzero quotient coset to $w=\sum c_iv_i$ with $|c_i|\le1/2$. Replace a $v_j$ for which $c_j\ne0$ by $w$. The new index is $|c_j|d\le d/2$, and the largest length grows by at most a factor $n$. After at most $\log_2d$ replacements these vectors form a basis. Since $n\le2^n$, their lengths are at most $L_nn^{\log_2d}\le L_nd^n\le L_n^{n^2+1}<R_n$. A column sign adjusts the determinant. In the normalized expression $G=D^{1/n}g^TJg$, each Gram coefficient at that orbit point is bounded by $nR_n^2D^{1/n}\le I(n,D)$.
 
-For an indefinite binary isotropic (@def:orthogonal-complement) form, complete a primitive (@def:primitive-embedding) zero to a basis and reduce the other diagonal coefficient modulo twice the cross coefficient; its determinant is minus the cross coefficient squared, giving bound $D$. For an anisotropic binary form, choose a primitive $v$ minimizing $|q(v)|=|a|>0$, complete it to a basis and shift the other vector until $|b|\le|a|/2$. Minimality gives $|c|\ge|a|$. Since $ac=b^2-D$, the inequalities force $ac<0$, $a^2\le D-b^2$ and $|c|\le D$. Rank one has coefficient of absolute value $D$.
+For an indefinite binary @{term:def:orthogonal-complement/isotropic} form, complete a @{term:def:primitive-embedding/primitive} zero to a basis and reduce the other diagonal coefficient modulo twice the cross coefficient; its determinant is minus the cross coefficient squared, giving bound $D$. For an anisotropic binary form, choose a primitive $v$ minimizing $|q(v)|=|a|>0$, complete it to a basis and shift the other vector until $|b|\le|a|/2$. Minimality gives $|c|\ge|a|$. Since $ac=b^2-D$, the inequalities force $ac<0$, $a^2\le D-b^2$ and $|c|\le D$. Rank one has coefficient of absolute value $D$.
 :::
 
 The compact-subset step is a source-dependent estimate, not a bound on the change-of-basis matrix. In particular @prop:integral-representative-bound alone does not bound an embedding.
@@ -89,7 +89,7 @@ $$
 \le C:=K(k)a^kD+(m+1)^2\|A\|_\infty.
 \tag{2}
 $$
-It is unimodular exactly when $\tau(\bZ^m)$ is primitive (@def:primitive-embedding).
+It is unimodular exactly when $\tau(\bZ^m)$ is @{term:def:primitive-embedding/primitive}.
 :::
 
 ::: {.proof}
@@ -145,13 +145,13 @@ $$
 
 ::: {.proposition #prop:calderon-equivalence-bound title="Evaluated integral equivalence bound"}
 
-If $G,J$ are integrally isometric nondegenerate (@def:polarization) integral matrices of rank $n\ge3$ with heights at most $h,k$, some $U\in\mathrm{GL}_n(\bZ)$ satisfies
+If $G,J$ are integrally isometric @{term:def:polarization/nondegenerate} integral matrices of rank $n\ge3$ with heights at most $h,k$, some $U\in\mathrm{GL}_n(\bZ)$ satisfies
 $$U^TGU=J,\qquad \|U\|_\infty\le F_n(h,k).$$
 :::
 
 ::: {.proof}
 
-For indefinite (@def:definiteness) forms substitute (3) into Calderón's Appendix F constants and Theorem 5.1 with $S=\{\infty\}$ [@Cal23, Theorem 5.1 and Appendix F]. The factor $2^{2n^6}$ in (4) retains the closed-orbit volume factor without absorbing it into another constant. Replacing positive fractional exponents by their ceilings enlarges every bound, and polynomial coefficient height is at most twice matrix height. For definite (@def:definiteness) forms, negate both forms if needed. Each isometry column has square at most $k$; the inverse-Gram estimate bounds its coordinate square by $k(n-1)!h^{n-1}$, which is below $F_n(h,k)^2$.
+For @{term:def:definiteness/indefinite} forms substitute (3) into Calderón's Appendix F constants and Theorem 5.1 with $S=\{\infty\}$ [@Cal23, Theorem 5.1 and Appendix F]. The factor $2^{2n^6}$ in (4) retains the closed-orbit volume factor without absorbing it into another constant. Replacing positive fractional exponents by their ceilings enlarges every bound, and polynomial coefficient height is at most twice matrix height. For @{term:def:definiteness/definite} forms, negate both forms if needed. Each isometry column has square at most $k$; the inverse-Gram estimate bounds its coordinate square by $k(n-1)!h^{n-1}$, which is below $F_n(h,k)^2$.
 :::
 
 ::: {.proposition #prop:integral-embedding-orbit-bound title="Bound in every embedding orbit"}
@@ -160,14 +160,14 @@ Let $0<m\le n$, $n\ge3$, $a=|\det A|$, $h=\|G\|_\infty$, and let $C$ be (2) when
 $$
 \|gX\|_\infty\le n a(n-1)!F_n(h,n^2C). \tag{5}
 $$
-The image of $X$ need not be primitive (@def:primitive-embedding).
+The image of $X$ need not be @{term:def:primitive-embedding/primitive}.
 :::
 
 ::: {.proof}
 
-Complete $X$ to $\gamma$ as in @prop:integral-completion-bound; for $m=n$ take $\gamma=X$. Put $H=\gamma^TG\gamma$, $d=|\det\gamma|\le a$, and $P=\gamma^{-1}\bZ^n$. The lattice $dP$ has a column Hermite basis (@def:based-module) $B$ with entries at most $d$; $\beta=B/d$ is a basis of $P$ with $\|\beta\|_\infty\le1$ and $\beta^{-1}$ integral with entries bounded by $d(n-1)!$. Since $V=\gamma\beta$ is unimodular,
+Complete $X$ to $\gamma$ as in @prop:integral-completion-bound; for $m=n$ take $\gamma=X$. Put $H=\gamma^TG\gamma$, $d=|\det\gamma|\le a$, and $P=\gamma^{-1}\bZ^n$. The lattice $dP$ has a column Hermite @{term:def:based-module} $B$ with entries at most $d$; $\beta=B/d$ is a basis of $P$ with $\|\beta\|_\infty\le1$ and $\beta^{-1}$ integral with entries bounded by $d(n-1)!$. Since $V=\gamma\beta$ is unimodular,
 $$J=\beta^TH\beta=V^TGV,\qquad \|J\|_\infty\le n^2C.$$
-Choose $U$ from @prop:calderon-equivalence-bound with $U^TGU=J$. If $E$ selects the first $m$ columns, $X'=U\beta^{-1}E$ is integral, has Gram matrix $A$, and obeys (5). Moreover $g=UV^{-1}\in O(G,\bZ)$ and $gX=X'$. This last identity proves the orbit (@def:group-orbit) assertion, not only existence of some bounded embedding.
+Choose $U$ from @prop:calderon-equivalence-bound with $U^TGU=J$. If $E$ selects the first $m$ columns, $X'=U\beta^{-1}E$ is integral, has Gram matrix $A$, and obeys (5). Moreover $g=UV^{-1}\in O(G,\bZ)$ and $gX=X'$. This last identity proves the @{term:def:group-orbit/orbit} assertion, not only existence of some bounded embedding.
 :::
 
 The bound (5) is vast but finite and fully evaluated. It does not make the box polynomial in input *bit length*. For $A=H^{\oplus r}$ it gives a complete integral hyperbolic-summand decision when combined with @prop:hyperbolic-summand-splits.
@@ -176,7 +176,7 @@ The bound (5) is vast but finite and fully evaluated. It does not make the box p
 
 ::: {.proposition #prop:split-binary-all-embedding-bound title="All embeddings in a split binary target"}
 
-Let $G=\left(\begin{smallmatrix}a&b\\b&c\end{smallmatrix}\right)$ be integral, indefinite (@def:definiteness) and nondegenerate (@def:polarization), with $b^2-ac=s^2$ for an integer $s>0$. Let $A$ be a nondegenerate integral source (@def:globular-boundary) of rank one or two and $H_A=\max_{ij}|A_{ij}|$. Every integral $X$ with $X^TGX=A$ has entries bounded by $H_A$ when $a=c=0$, and by $2H_A\max(|a|,|b|,s)$ when $a\ne0$. If $a=0\ne c$, interchange target (@def:codomain-of-a-map) coordinates first.
+Let $G=\left(\begin{smallmatrix}a&b\\b&c\end{smallmatrix}\right)$ be integral, @{term:def:definiteness/indefinite} and @{term:def:polarization/nondegenerate}, with $b^2-ac=s^2$ for an integer $s>0$. Let $A$ be a nondegenerate integral source (@def:globular-boundary) of rank one or two and $H_A=\max_{ij}|A_{ij}|$. Every integral $X$ with $X^TGX=A$ has entries bounded by $H_A$ when $a=c=0$, and by $2H_A\max(|a|,|b|,s)$ when $a\ne0$. If $a=0\ne c$, interchange target (@def:codomain-of-a-map) coordinates first.
 :::
 
 ::: {.proof}
@@ -189,13 +189,13 @@ x_i=((b+s)v_i-(b-s)u_i)/(2as).$$
 These give the stated bound. If $a=c=0$, use $2bx_iy_i=A_{ii}$ and $b(x_iy_j+y_ix_j)=A_{ij}$ in the same way.
 :::
 
-The source must be nondegenerate: multiples of an isotropic vector in $U$ make its zero-norm fibre unbounded. This binary bound contains every embedding, so a finite box also settles arbitrary decidable filters.
+The source must be nondegenerate: multiples of an @{term:def:isotropic-subspace/isotropic-vector} in $U$ make its zero-norm fibre unbounded. This binary bound contains every embedding, so a finite box also settles arbitrary decidable filters.
 
 For $U(4)\to U$, the images $e\mapsto4e$, $f\mapsto f$ give a nonprimitive embedding inside the box. The same factor equations apply after a shear of the target basis, even when its displayed diagonal entries become large; the bound uses those displayed entries.
 
 ::: {.proposition #prop:nonsplit-binary-orbit-bound title="A norm-orbit bound in an anisotropic binary target"}
 
-Let $G$ be indefinite (@def:definiteness) binary with nonsquare discriminant and let $A$ be nondegenerate (@def:polarization) integral of rank $m=1$ or $2$. Put $\alpha=A_{11}$ and $h=\|G\|_\infty$. If $\alpha=0$, no embedding exists. Otherwise let $v_1,\ldots,v_s$ be a finite transversal for vectors of square $\alpha$ modulo $O(G,\bZ)$, and put $V=\max_{k,i}|(v_k)_i|$, with $V=0$ for an empty transversal. Every embedding orbit (@def:group-orbit) meets the box of radius
+Let $G$ be @{term:def:definiteness/indefinite} binary with nonsquare discriminant and let $A$ be @{term:def:polarization/nondegenerate} integral of rank $m=1$ or $2$. Put $\alpha=A_{11}$ and $h=\|G\|_\infty$. If $\alpha=0$, no embedding exists. Otherwise let $v_1,\ldots,v_s$ be a finite transversal for vectors of square $\alpha$ modulo $O(G,\bZ)$, and put $V=\max_{k,i}|(v_k)_i|$, with $V=0$ for an empty transversal. Every embedding @{term:def:group-orbit/orbit} meets the box of radius
 $$B=V\quad(m=1),\qquad B=(|A_{12}|+2h|\det A|)V\quad(m=2).$$
 :::
 
@@ -214,7 +214,7 @@ In $\langle1,-2\rangle$, the vectors $(1,0)$, $(0,1)$ and $(2,0)$ have squares $
 
 ::: {.proposition #prop:invariant-embedding-filter title="Finite search with an invariant condition"}
 
-Let $P$ be a decidable predicate on $\operatorname{Emb}_{\bZ}(T,L)$ such that $P(g\circ j)=P(j)$ for all $g\in O(L,\bZ)$. In each nondegenerate (@def:polarization) regime above, the $P$-locus is empty if and only if its intersection with the corresponding finite orbit (@def:group-orbit) box is empty.
+Let $P$ be a decidable predicate on $\operatorname{Emb}_{\bZ}(T,L)$ such that $P(g\circ j)=P(j)$ for all $g\in O(L,\bZ)$. In each @{term:def:polarization/nondegenerate} regime above, the $P$-locus is empty if and only if its intersection with the corresponding finite @{term:def:group-orbit/orbit} box is empty.
 :::
 
 ::: {.proof}

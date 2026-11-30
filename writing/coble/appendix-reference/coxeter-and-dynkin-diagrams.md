@@ -19,7 +19,7 @@ The table below lists the labelled classical and affine Dynkin diagrams.
 ::: {#fig-appendix-1 .figure}
 \input{tikz/fig_Coxeter_Diagram_L_Co_1.tex}
 
-Coxeter diagrams for $T_\Co$ and $\ten$ parabolics.
+@{term:def:coxeter-diagram/coxeter-diagrams} for $T_\Co$ and $\ten$ parabolics.
 :::
 
 * * *
@@ -29,7 +29,7 @@ Coxeter diagrams for $T_\Co$ and $\ten$ parabolics.
 \pic {object=mirror-moves/enriques};
 \end{tikzpicture}
 
-Mirror moves for the Enriques lattices.
+@{term:def:mirror-move/initial-mirror-moves} for the @{term:def:enriques-lattice/enriques-lattices}.
 :::
 
 * * *
@@ -47,5 +47,5 @@ Geometric cusp correspondence (Coble).
 ::: {#fig-coxeter-diagrams .figure}
 \input{tikz/fig_Coxeter_Diagram_L_Co_1.tex}
 
-The Coxeter diagram of $L_{\Co, 1} \definedas \generators{2} \oplus E_8(2)$.
+The @{term:def:coxeter-diagram} of $L_{\Co, 1} \definedas \generators{2} \oplus E_8(2)$.
 :::

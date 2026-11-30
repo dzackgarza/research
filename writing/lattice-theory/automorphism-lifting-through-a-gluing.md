@@ -5,7 +5,7 @@
 
 ::: {.notation #not:discriminant-representation title="Notation for discriminant actions" defines="$\rho_L$; $\bar{\varphi}$; $\bar{\varphi}_q$"}
 
-Let $\rho_L\colon\Orth(L)\too\Orth(A_L)$ be the bilinear discriminant representation of @def:discriminant-rep.
+Let @{term:not:discriminant-representation} be the map $\rho_L\colon\Orth(L)\too\Orth(A_L)$, namely the @{term:def:discriminant-rep/bilinear-discriminant-representation} of @def:discriminant-rep.
 For $\varphi\in\Orth(L)$ write $\bar{\varphi}\definedas\rho_L(\varphi)$.
 If $L$ is even, write $\bar{\varphi}_q\definedas\rho_{L,q}(\varphi)\in\Orth(A_{L,q})$.
 :::
@@ -15,7 +15,7 @@ If $L$ is even, write $\bar{\varphi}_q\definedas\rho_{L,q}(\varphi)\in\Orth(A_{L
 
 ::: {.definition #def:gluing-datum-of-a-pair title="The gluing datum of a pair of primitive inclusions" defines="gluing datum; $j$; $h$"}
 
-Let $\iota_M\colon M\injects L$ and $\iota_N\colon N\injects L$ be primitive embeddings (@def:primitive-embedding) with
+Let $\iota_M\colon M\injects L$ and $\iota_N\colon N\injects L$ be @{term:def:primitive-embedding/primitive-embeddings} with
 $\iota_N(N)=\iota_M(M)^{\perp L}$.
 Set $j\definedas\iota_M\perp\iota_N\colon M\perp N\injects L$. Its module-component cokernel sequence in $\bZ\text{-}\mathbf{Mod}$ is
 $$
@@ -32,7 +32,7 @@ L \arrow[r] \arrow[d,two heads,"c"'] & (M\perp N)^\# \arrow[d,two heads,"\pi_{M\
 H \arrow[r,hook,"U_{\mathrm{mod}}(h)"'] & A_{M\perp N}^\sharp
 \end{tikzcd}
 
-The gluing datum is the isotropic subobject $h$ of $A_{M\perp N}$, whose value module is $W_b(M\perp N)$ of @def:discriminant.
+The @{term:def:gluing-datum-of-a-pair} is the isotropic subobject $h$ of $A_{M\perp N}$, whose value module is $W_b(M\perp N)$ of @def:discriminant.
 
 If $L,M,N$ are even, $h$ refines to
 $h_q\colon(H,0)\injects A_{M\perp N,q}$
@@ -49,7 +49,7 @@ Let $L$, $M$, $N$ and $h\colon(H,0)\injects A_{M\perp N}$ be as in @def:gluing-d
 $\varphi_M\in\Orth(M)$ and $\varphi_N\in\Orth(N)$.
 Put $\psi\definedas\varphi_M\perp\varphi_N$ and $\bar\psi\definedas\rho_{M\perp N}(\psi)\in\Orth(A_{M\perp N})$.
 Then $\psi$ extends to an isometry of $L$ if and only if there exists
-$u\in\Aut_{\bZ\text{-}\mathbf{Mod}}(H)$ for which the following square commutes (@def:commutative-diagram):
+$u\in\Aut_{\bZ\text{-}\mathbf{Mod}}(H)$ for which the following square @{term:def:commutative-diagram/commutes}:
 
 \begin{tikzcd}
 H \arrow[r,"u"] \arrow[d,"h"'] & H \arrow[d,"h"] \\
@@ -80,7 +80,7 @@ In that case $\restrictionof{\psi_\QQ}{L}$ is the required isometry.
 
 With the notation of @thm:automorphism-lifting-criterion, fix $\varphi_N=\id_N$ and let
 $\Gamma\injects\Orth(M)$ be a subgroup morphism.
-Let $\Stab_{\Orth(A_M)}(h)\injects\Orth(A_M)$ be the stabilizer (@def:group-orbit) of the bilinear gluing subobject
+Let $\Stab_{\Orth(A_M)}(h)\injects\Orth(A_M)$ be the @{term:def:group-orbit/stabilizer} of the bilinear gluing subobject
 $h\colon(H,0)\injects A_{M\perp N}$ under the action through the first summand of the common-value isometry of @prop:discriminant-orthogonal-sum.
 The stabilizer $\Stab_\Gamma(h)$ is the pullback in $\mathbf{Grp}$
 
@@ -139,7 +139,7 @@ I_\Gamma\definedas\rho_M(\Gamma)\injects\Orth(A_M),
 \qquad
 J_h\definedas\Stab_{\Orth(A_M)}(h)\injects\Orth(A_M).
 $$
-The restriction of the discriminant representation (@def:discriminant-rep) gives the exact sequence of groups (@def:group)
+The restriction of the @{term:def:discriminant-rep/discriminant-representation} gives the exact sequence of @{term:def:group/groups}
 $$
 1\too\Gamma\cap\widetilde\Orth(M)
 \too\Stab_\Gamma(h)
@@ -161,11 +161,11 @@ $$
 [\Gamma:\Stab_\Gamma(h)]
 =[I_\Gamma:I_\Gamma\cap J_h]<\infty.
 $$
-The displayed coset sets are groups only when the corresponding stabilizers (@def:group-orbit) are normal.
+The displayed coset sets are groups only when the corresponding @{term:def:group-orbit/stabilizers} are normal.
 :::
 
 ::: {.proof}
-By the pullback in @cor:liftable-automorphisms, $\Stab_\Gamma(h)=\rho_M^{-1}(J_h)\cap\Gamma$. The restriction of $\rho_M$ therefore has image $I_\Gamma\cap J_h$ and kernel $\Gamma\cap\ker\rho_M=\Gamma\cap\widetilde\Orth(M)$, proving exactness. The coset bijection and index equality follow by the same pullback and the first isomorphism (@def:isomorphism-of-objects) theorem applied to the image of $\Gamma$.
+By the pullback in @cor:liftable-automorphisms, $\Stab_\Gamma(h)=\rho_M^{-1}(J_h)\cap\Gamma$. The restriction of $\rho_M$ therefore has image $I_\Gamma\cap J_h$ and kernel $\Gamma\cap\ker\rho_M=\Gamma\cap\widetilde\Orth(M)$, proving exactness. The coset bijection and index equality follow by the same pullback and the first @{term:def:isomorphism-of-objects/isomorphism} theorem applied to the image of $\Gamma$.
 :::
 
 

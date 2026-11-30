@@ -1,11 +1,11 @@
 # Module pairings and perfect duality {#sec-module-pairings}
 
-Fix a commutative ring $R$. The tensor product, internal Hom, and duality of $R\text{-}\mathbf{Mod}$ are those of @def:closed-monoidal and @def:dualizable-object.
+Fix a commutative ring $R$. The tensor product, @{term:def:closed-monoidal/internal-hom-ce95993}, and duality of $R\text{-}\mathbf{Mod}$ are those of @def:closed-monoidal and @def:dualizable-object.
 
 ## Pairings of two modules {#sec-general-pairings}
 
 ::: {.definition #def:module-pairing title="Bilinear pairings with general source and value modules" defines="$R$-bilinear pairing; $\operatorname{Pair}_{R,W}(A,B)$; category of pairings; $\mathbf{Pair}_{R,W}$"}
-For $A,B,W\in R\text{-}\mathbf{Mod}$, an *$R$-bilinear pairing* of $A$ and $B$ with values in $W$ is a morphism
+For $A,B,W\in R\text{-}\mathbf{Mod}$, an @{term:def:module-pairing} of $A$ and $B$ with values in $W$ is a morphism
 $$
 b\colon A\tensor_R B\longrightarrow W
 $$
@@ -17,7 +17,7 @@ $$
 $$
 Precomposition with $f\tensor_Rg$ for $f\colon A'\too A$ and $g\colon B'\too B$ makes $\operatorname{Pair}_{R,W}$ a contravariant functor on $R\text{-}\mathbf{Mod}\times R\text{-}\mathbf{Mod}$.
 
-The fixed-value *category of pairings* $\mathbf{Pair}_{R,W}$ has objects $(A,B,b)$ and morphisms
+The fixed-value @{term:def:module-pairing/category-of-pairings} $\mathbf{Pair}_{R,W}$ has objects $(A,B,b)$ and morphisms
 $$
 (f,g)\colon(A,B,b)\too(A',B',b')
 $$
@@ -25,7 +25,7 @@ satisfying $b=b'\circ(f\tensor_Rg)$. Pullback along the diagonal (@def:polarizat
 :::
 
 ::: {.definition #def:pairing-adjoints title="The adjoints and their exact sequences" defines="left adjoint; right adjoint; $b^\ell$; $b^r$; left radical; right radical; $\radic_\ell(b)$; $\radic_r(b)$; left coradical; right coradical; $\operatorname{corad}_\ell(b)$; $\operatorname{corad}_r(b)$; left nondegenerate pairing; right nondegenerate pairing; nondegenerate pairing; perfect pairing"}
-For $b\colon A\tensor_RB\too W$, the tensor–Hom adjunction gives the *left adjoint* $b^\ell$ and the *right adjoint* $b^r$
+For $b\colon A\tensor_RB\too W$, the tensor–Hom adjunction gives the @{term:def:pairing-adjoints} $b^\ell$ and the @{term:def:pairing-adjoints/right-adjoint} $b^r$
 $$
 \begin{aligned}
 b^\ell\colon A&\longrightarrow\Hom_R(B,W),
@@ -34,9 +34,9 @@ b^r\colon B&\longrightarrow\Hom_R(A,W),
 &b&\longmapsto(a\mapsto b(a,b)).
 \end{aligned}
 $$
-Here the symbols in parentheses designate evaluation (@def:dualizable-object) of the original pairing; these two curried morphisms are morphisms in $R\text{-}\mathbf{Mod}$.
+Here the symbols in parentheses designate @{term:def:dualizable-object/evaluation} of the original pairing; these two curried morphisms are morphisms in $R\text{-}\mathbf{Mod}$.
 
-The *left radical (@def:two-witnesses)*, *right radical*, *left coradical*, and *right coradical* are the kernels (@def:kernel-cokernel) and cokernels (@def:kernel-cokernel) in the complete exact (@def:exact-complex) sequences
+The *left radical (@def:two-witnesses)*, @{term:def:pairing-adjoints/right-radical}, @{term:def:pairing-adjoints/left-coradical}, and @{term:def:pairing-adjoints/right-coradical} are the @{term:def:kernel-cokernel/kernels} and @{term:def:kernel-cokernel/cokernels} in the complete @{term:def:exact-complex/exact} sequences
 $$
 \begin{aligned}
 0&\too\radic_\ell(b)\too A\xrightarrow{b^\ell}\Hom_R(B,W)
@@ -45,22 +45,22 @@ $$
 \twoheadrightarrow\operatorname{corad}_r(b)\too0.
 \end{aligned}
 $$
-The pairing is a *left nondegenerate pairing* when $\radic_\ell(b)=0$, a *right nondegenerate pairing* when $\radic_r(b)=0$, and a *nondegenerate pairing* when both radicals vanish. It is a *perfect pairing* when $b^\ell$ and $b^r$ are isomorphisms (@def:isomorphism-of-objects), equivalently when all four kernel and cokernel obstructions vanish.
+The pairing is a @{term:def:pairing-adjoints/left-nondegenerate-pairing} when $\radic_\ell(b)=0$, a @{term:def:pairing-adjoints/right-nondegenerate-pairing} when $\radic_r(b)=0$, and a @{term:def:pairing-adjoints/nondegenerate-pairing} when both radicals vanish. It is a @{term:def:pairing-adjoints/perfect-pairing} when $b^\ell$ and $b^r$ are @{term:def:isomorphism-of-objects/isomorphisms}, equivalently when all four kernel and cokernel obstructions vanish.
 :::
 
 ::: {.proposition #prop:perfect-pairing-projective title="Perfectness on finitely generated projective modules"}
-Suppose $A$ and $B$ are finitely generated projective (@def:finitely-generated-projective-module) and $W=R$. Then $b^\ell$ is an isomorphism (@def:isomorphism-of-objects) if and only if $b^r$ is an isomorphism; either condition is equivalent to perfectness.
+Suppose $A$ and $B$ are @{term:def:finitely-generated-projective-module} and $W=R$. Then $b^\ell$ is an @{term:def:isomorphism-of-objects/isomorphism} if and only if $b^r$ is an isomorphism; either condition is equivalent to perfectness.
 
 The evaluation pairing
 $$
 \operatorname{ev}_A\colon A^\vee\tensor_RA\longrightarrow R,
 \qquad A^\vee\definedas\Hom_R(A,R),
 $$
-is perfect (@def:polarization) for every finitely generated projective $A$.
+is @{term:def:polarization/perfect} for every @{term:def:finitely-generated-projective-module} $A$.
 :::
 
 ::: {.proof}
-Finitely generated projective modules are dualizable (@def:dualizable-object) by @prop:projective-dualizable, and the evaluation (@def:dualizable-object) morphism $B\longrightarrow B^{\vee\vee}$ is an isomorphism. The right adjoint (@def:pairing-adjoints) is the composite
+@{term:def:finitely-generated-projective-module/initial-finitely-generated-projective} modules are @{term:def:dualizable-object} by @prop:projective-dualizable, and the @{term:def:dualizable-object/evaluation} morphism $B\longrightarrow B^{\vee\vee}$ is an isomorphism. The right adjoint (@def:pairing-adjoints) is the composite
 $$
 B\xrightarrow{\sim}B^{\vee\vee}
 \xrightarrow{(b^\ell)^\vee}A^\vee.
@@ -70,18 +70,18 @@ Thus $b^\ell$ is invertible precisely when $b^r$ is. For $b=\operatorname{ev}_A$
 
 ## Orthogonality for pairings {#sec-pairing-orthogonality}
 
-::: {.definition #def:general-pairing-orthogonals title="The two orthogonal-complement functors" defines="right orthogonal complement of a pairing; left orthogonal complement of a pairing"}
-Fix $b\colon A\tensor_RB\too W$. For a monomorphism $i\colon S\injects A$, the *right orthogonal complement* is the kernel (@def:kernel-cokernel) of
+::: {.definition #def:general-pairing-orthogonals title="The two orthogonal-complement functors" defines="right orthogonal complement of a pairing; left orthogonal complement of a pairing; right-orthogonal-complement|right orthogonal complement; left-orthogonal-complement|left orthogonal complement"}
+Fix $b\colon A\tensor_RB\too W$. For a monomorphism $i\colon S\injects A$, the @{term:def:general-pairing-orthogonals/right-orthogonal-complement} is the @{term:def:kernel-cokernel} of
 $$
 B\xrightarrow{b^r}\Hom_R(A,W)
 \xrightarrow{\Hom_R(i,W)}\Hom_R(S,W).
 $$
-For a monomorphism $j\colon T\injects B$, the *left orthogonal complement* is the kernel of
+For a monomorphism $j\colon T\injects B$, the @{term:def:general-pairing-orthogonals/left-orthogonal-complement} is the kernel of
 $$
 A\xrightarrow{b^\ell}\Hom_R(B,W)
 \xrightarrow{\Hom_R(j,W)}\Hom_R(T,W).
 $$
-These yield order-reversing functors between the two module-subobject posets (@def:preorder-category) of @def:subobject-relation. They satisfy the Galois connection (@def:galois-connection)
+These yield order-reversing functors between the two module-subobject @{term:def:preorder-category/posets} of @def:subobject-relation. They satisfy the @{term:def:galois-connection/galois-connection}
 $$
 S\subseteq{}^{\perp_A}T
 \quad\Longleftrightarrow\quad
@@ -91,32 +91,32 @@ For $A=B=M$ and $b$ symmetric, the two constructions agree with the orthogonal-c
 :::
 
 ::: {.proposition #prop:pairing-duality-base-change title="Flat base change of adjoints and radicals"}
-Let $\varphi\colon R\too S$ be a homomorphism of commutative (@def:operation-axioms) rings and suppose $A,B$ are finitely generated projective (@def:finitely-generated-projective-module) $R$-modules. The base-changed pairing
+Let $\varphi\colon R\too S$ be a homomorphism of @{term:def:operation-axioms/commutative} rings and suppose $A,B$ are @{term:def:finitely-generated-projective-module} $R$-modules. The base-changed pairing
 $$
 b_S\colon(S\tensor_RA)\tensor_S(S\tensor_RB)
 \longrightarrow S\tensor_RW
 $$
-has adjoints (@def:adjoint-morphism) canonically isomorphic to $S\tensor_Rb^\ell$ and $S\tensor_Rb^r$. If $S$ is flat over $R$, the four exact (@def:exact-complex) kernel (@def:kernel-cokernel)–cokernel (@def:kernel-cokernel) sequences of @def:pairing-adjoints remain exact after base change (@def:module-base-change), so the radicals (@def:two-witnesses) and coradicals (@def:two-witnesses) commute with scalar extension. If $S$ is faithfully flat, $b$ is nondegenerate (@def:polarization), respectively perfect (@def:polarization), if and only if $b_S$ is.
+has @{term:def:adjoint-morphism/adjoints} canonically isomorphic to $S\tensor_Rb^\ell$ and $S\tensor_Rb^r$. If $S$ is flat over $R$, the four @{term:def:exact-complex/exact} @{term:def:kernel-cokernel}–@{term:def:kernel-cokernel/cokernel} sequences of @def:pairing-adjoints remain exact after base change (@def:module-base-change), so the @{term:def:two-witnesses/radicals} and @{term:def:two-witnesses/coradicals} commute with scalar extension. If $S$ is faithfully flat, $b$ is @{term:def:polarization/nondegenerate}, respectively @{term:def:polarization/perfect}, if and only if $b_S$ is.
 :::
 
 ::: {.proof}
-Dualizability gives natural isomorphisms (@def:isomorphism-of-objects)
+Dualizability gives natural @{term:def:isomorphism-of-objects/isomorphisms}
 $$
 S\tensor_R\Hom_R(A,W)
 \xrightarrow{\sim}
 \Hom_S(S\tensor_RA,S\tensor_RW)
 $$
-and the corresponding isomorphisms with $B$. They identify the adjoints after extension of scalars with the stated tensor products. Flatness preserves kernels and cokernels of the two complete exact sequences. Faithfully flat scalar extension also reflects zero modules, yielding the last equivalences.
+and the corresponding isomorphisms with $B$. They identify the adjoints after @{term:def:extension-of-scalars} with the stated tensor products. Flatness preserves kernels and cokernels of the two complete exact sequences. Faithfully flat scalar extension also reflects zero modules, yielding the last equivalences.
 :::
 
 ## Distributional kernels and pairings {#sec-distributional-kernel-pairings}
 
 ::: {.definition #def:distribution-dual title="The space of distributions" defines="distribution; $\mathcal D'(U)$"}
-For an open set $U\subseteq\RR^d$, let $\mathcal D(U)=C_c^\infty(U,\RR)$ with its usual test-function topology. A *distribution* on $U$ is a continuous linear functional on $\mathcal D(U)$. Write $\mathcal D'(U)$ for this dual. Evaluation is the pairing $\mathcal D'(U)\times\mathcal D(U)\to\RR$, $(u,f)\mapsto u(f)$ [@Fol99, §9.1].
+For an open set $U\subseteq\RR^d$, let $\mathcal D(U)=C_c^\infty(U,\RR)$ with its usual test-function topology. A @{term:def:distribution-dual} on $U$ is a continuous linear functional on $\mathcal D(U)$. Write $\mathcal D'(U)$ for this dual. Evaluation is the pairing $\mathcal D'(U)\times\mathcal D(U)\to\RR$, $(u,f)\mapsto u(f)$ [@Fol99, §9.1].
 :::
 
 ::: {.construction #cons:kernel-pairing title="The pairing associated to a distributional kernel" defines="pairing associated to a distributional kernel"}
-Write $\mu_\RR\colon\RR\times\RR\to\RR$ for multiplication. For $K\in\mathcal D'(U\times U)$ (@def:distribution-dual), put
+Write $\mu_\RR\colon\RR\times\RR\to\RR$ for multiplication. For $K\in\mathcal D'(U\times U)$ (@def:distribution-dual), define the @{term:cons:kernel-pairing} by
 $$
 b_K(f,g)=K(f\otimes g),\qquad
 (f\otimes g)(x,y)=\mu_\RR(f(x),g(y)),\qquad

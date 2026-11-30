@@ -2,8 +2,8 @@
 
 ::: {.definition #def:lattice-level title="Arithmetic level" defines="quadratic level; bilinear denominator; $N_q(L)$; $N_b(L)$"}
 
-Let $L$ be a nondegenerate (@def:polarization) integral lattice.
-Its *quadratic level* is
+Let $L$ be a @{term:def:polarization/nondegenerate} integral lattice.
+Its @{term:def:lattice-level} is
 $$
 N_q(L)
 \definedas
@@ -14,9 +14,9 @@ N\,\beta_{L_\bQ}(x,x)\in2\bZ
 \text{ for every }x\in L^\#
 }.
 $$
-Equivalently, after choosing an ordered basis (@def:based-module) with Gram matrix $G_L$, the matrix $N_q(L)G_L^{-1}$ is integral with even (@def:even-bilinear-form) diagonal (@def:polarization-functors).
+Equivalently, after choosing an ordered @{term:def:based-module} with Gram matrix $G_L$, the matrix $N_q(L)G_L^{-1}$ is integral with even (@def:even-bilinear-form) diagonal (@def:polarization-functors).
 For even $L$, this is the level used in the theory of theta series [@Han13; @SSP99].
-Its *bilinear denominator* is the exponent of the finite group (@def:group) $L^\#/L$,
+Its @{term:def:lattice-level/bilinear-denominator} is the exponent of the finite @{term:def:group/group} $L^\#/L$,
 $$
 N_b(L)\definedas\exp(L^\#/L),
 $$
@@ -26,10 +26,10 @@ N_q(L)\in\theset{N_b(L),\,2N_b(L)}.
 $$
 :::
 
-::: {.definition #def:modular-lattice-global title="$N$-modular lattices" defines="$N$-modular lattice"}
+::: {.definition #def:modular-lattice-global title="$N$-modular lattices" defines="$N$-modular lattice; n--modular|$N$-modular"}
 
-Let $L$ be a nondegenerate (@def:polarization) integral lattice and $N>0$.
-The lattice is *$N$-modular* when there exists an isometry
+Let $L$ be a @{term:def:polarization/nondegenerate} integral lattice and $N>0$.
+The lattice is @{term:def:modular-lattice-global/n--modular} when there exists an isometry
 $$
 \phi\colon L^\#(N)\isoto L.
 $$
@@ -37,9 +37,9 @@ Equivalently, the rational quadratic space $L_\bQ$ admits a similarity of multip
 For $N=1$ this is unimodularity.
 :::
 
-::: {.definition #def:lattice-bad-primes title="Bad primes of an integral lattice" defines="bad prime; $\Sigma_L$; $L_{\bF_p}$"}
+::: {.definition #def:lattice-bad-primes title="Bad primes of an integral lattice" defines="bad prime; $\Sigma_L$; $L_{\bF_p}$; bad-primes|bad primes; sigma-l|$\Sigma_L$"}
 
-For a nondegenerate (@def:polarization) integral lattice $L$, define
+For a @{term:def:polarization/nondegenerate} integral lattice $L$, define @{term:def:lattice-bad-primes/sigma-l} as follows:
 $$
 \Sigma_L
 \definedas
@@ -52,14 +52,14 @@ $$
 is nondegenerate.
 :::
 
-::: {.definition #def:lattice-discriminant-character title="The discriminant quadratic character" defines="discriminant quadratic character; $\Delta_L$; $d_L$; $\chi_L$"}
+::: {.definition #def:lattice-discriminant-character title="The discriminant quadratic character" defines="discriminant quadratic character; $\Delta_L$; $d_L$; $\chi_L$; d-l|$d_L$"}
 
-Let $L$ be a nondegenerate (@def:polarization) integral lattice of even (@def:even-bilinear-form) rank $2m$.
+Let $L$ be a @{term:def:polarization/nondegenerate} integral lattice of even (@def:even-bilinear-form) rank $2m$.
 Set
 $$
 \Delta_L\definedas(-1)^m\disc{L}.
 $$
-Let $d_L$ be the fundamental discriminant of $\bQ(\sqrt{\Delta_L})$, with $d_L=1$ when $\Delta_L$ is a square.
+Let @{term:def:lattice-discriminant-character/d-l} be the fundamental discriminant of $\bQ(\sqrt{\Delta_L})$, with $d_L=1$ when $\Delta_L$ is a square.
 Define
 $$
 \chi_L\colon(\bZ/|d_L|\bZ)^\times\too\theset{\pm1},
@@ -75,7 +75,7 @@ Let $p$ be an odd prime with
 $$
 p\nmid2\disc{L}.
 $$
-Then $L_{\bF_p}$ is a nondegenerate (@def:polarization) quadratic space of dimension $2m$, and
+Then $L_{\bF_p}$ is a @{term:def:polarization/nondegenerate} quadratic space of dimension $2m$, and
 $$
 \chi_L(p)=1
 $$
@@ -97,7 +97,7 @@ The quotient $\Delta_L/d_L$ is a rational square and $p\nmid d_L$, so this holds
 
 ::: {.proposition #prop:positive-lattice-theta-modularity title="Theta series of an even positive-definite lattice"}
 
-Let $L$ be an even (@def:even-lattice) positive-definite lattice of rank $2m$ and quadratic
+Let $L$ be an @{term:def:even-lattice/even} positive-definite lattice of rank $2m$ and quadratic
 level (@def:lattice-level) $N=N_q(L)$. Its theta series is
 $$
 \Theta_L(\tau)
@@ -112,6 +112,6 @@ It is a holomorphic modular form of weight $m$ on $\Gamma_0(N)$
 with discriminant character $\chi_L$ of
 @def:lattice-discriminant-character [@Han13, §3].
 The positive-definiteness assumption makes each coefficient finite.
-For an indefinite (@def:definiteness) lattice, this unregularized series does not define
+For an @{term:def:definiteness/indefinite} lattice, this unregularized series does not define
 the same holomorphic modular form.
 :::

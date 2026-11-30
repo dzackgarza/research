@@ -1,6 +1,6 @@
 # Clifford lifting and spinor obstructions {#sec-clifford-lifting}
 
-The occurrence of arithmetic orthogonal groups as monodromy groups motivates their intrinsic study. An identification
+The occurrence of arithmetic orthogonal groups as @{term:def:transport-and-monodromy/monodromy-groups} motivates their intrinsic study. An identification
 $$
 \operatorname{Mon}(\mathcal L)=\widetilde O^+(L)
 $$
@@ -8,12 +8,12 @@ is a theorem about a specified moduli problem and its integral variation $\mathc
 
 ## Quadratic modules and Clifford lifts
 
-Let $R$ be a commutative ring, let $M$ be a finitely generated projective $R$-module, and let $q\colon M\to R$ be a quadratic form. Write
+Let $R$ be a commutative ring, let $M$ be a @{term:def:finitely-generated-projective-module} $R$-module, and let $q\colon M\to R$ be a quadratic form. Write
 $$
 b_q(x,y)=q(x+y)-q(x)-q(y),\qquad
 b_q^\sharp\colon M\longrightarrow M^\vee.
 $$
-The polar form is *perfect* if $b_q^\sharp$ is an isomorphism. For a free module of finite rank, perfectness is equivalent to the polar Gram determinant being a unit. Over an integral domain, injectivity of $b_q^\sharp$ is equivalent to nondegeneracy over the fraction field.
+The polar form is *perfect* if $b_q^\sharp$ is an isomorphism. For a @{term:def:free-module} of finite rank, perfectness is equivalent to the polar Gram determinant being a unit. Over an integral domain, injectivity of $b_q^\sharp$ is equivalent to nondegeneracy over the fraction field.
 
 Hahn–O'Meara call the quadratic module *nonsingular* when its associated bilinear form is nonsingular; their bilinear definition requires an isomorphism to the dual. This is the hypothesis in their ring-valued spinor-norm construction, together with freeness of finite rank [@HO89, §5.1A, Proposition 5.1.5, §5.1D, and §7.2C, pp. 418–419].
 
@@ -39,11 +39,11 @@ The following construction applies to sheaves of groups on the fppf site of $S=\
 
 ::: {.proposition #prop:clifford-lift-obstruction title="Local existence and global lifting"}
 
-Let $p\colon G\to H$ be a homomorphism of fppf sheaves of groups (@def:group). Put $K=\ker p$ and let $I\subseteq H$ be its sheaf image. Then
+Let $p\colon G\to H$ be a homomorphism of fppf sheaves of @{term:def:group/groups}. Put $K=\ker p$ and let $I\subseteq H$ be its sheaf image. Then
 $$
 1\longrightarrow K\longrightarrow G\longrightarrow I\longrightarrow1
 $$
-is exact (@def:exact-complex). For $g\in I(S)$, the fiber (@def:fiber-cofiber) $P_g=p^{-1}(g)$ is a right $K$-torsor. There is an exact sequence of pointed sets
+is @{term:def:exact-complex/exact}. For $g\in I(S)$, the @{term:def:fiber-cofiber} $P_g=p^{-1}(g)$ is a right $K$-torsor. There is an exact sequence of pointed sets
 $$
 1\longrightarrow K(S)\longrightarrow G(S)\longrightarrow I(S)
 \xrightarrow{\delta}H^1_{\mathrm{fppf}}(S,K),\qquad
@@ -80,7 +80,7 @@ $$
 (L_g)_i=\{d\in C_i(M,q):g(x)d=(-1)^i d x\text{ for every }x\in M\},
 \qquad L_g=(L_g)_0\oplus(L_g)_1.
 $$
-Suppose $M$ is free of finite rank and $b_q$ is perfect. Then $L_g$ is invertible, and Clifford conjugation gives a perfect pairing
+Suppose $M$ is free of finite rank and $b_q$ is perfect. Then $L_g$ is invertible, and Clifford conjugation gives a @{term:def:pairing-adjoints/perfect-pairing}
 $$
 f_g\colon L_g^{\otimes2}\longrightarrow R,\qquad
 d\otimes e\longmapsto d\bar e.
@@ -143,7 +143,7 @@ Indeed, projection from the pullback has the same kernel as the field Clifford m
 
 ::: {.definition #def:integral-clifford-lifting-subgroup title="Integral Clifford lifting subgroup" defines="integral lifting subgroup; $K_{\mathrm{lift},R}(M)$"}
 
-For the norm-one Clifford map $p\colon G\to O(q)$ over an arbitrary ring, define the *integral lifting subgroup*
+For the norm-one Clifford map $p\colon G\to O(q)$ over an arbitrary ring, define the @{term:def:integral-clifford-lifting-subgroup}
 $$
 K_{\mathrm{lift},R}(M)=\operatorname{im}\bigl(G(R)\xrightarrow{p}O(M,q)(R)\bigr).
 $$
@@ -152,7 +152,7 @@ With $I$ and $K$ as in @prop:clifford-lift-obstruction, this is the inverse imag
 
 ::: {.definition #def:algebraic-spinor-kernels title="Full algebraic spinor kernel" defines="full algebraic spinor kernel; $K_R(M)$"}
 
-For $M$ free (@def:free-module) of finite rank with perfect (@def:polarization) polar form, the *full algebraic spinor kernel* is
+For $M$ @{term:def:free-module/free} of finite rank with @{term:def:polarization/perfect} polar form, the @{term:def:algebraic-spinor-kernels} is
 $$
 K_R(M)=\ker\bigl(\theta_R\colon O(M,q)(R)\to\operatorname{Disc}(R)\bigr).
 $$
@@ -160,7 +160,7 @@ $$
 
 ::: {.definition #def:even-algebraic-spinor-kernel title="Even algebraic spinor kernel" defines="even algebraic spinor kernel; $K_R^{\mathrm{ev}}(M)$"}
 
-For $M$ free (@def:free-module) of finite rank with perfect (@def:polarization) polar form, the *even algebraic spinor kernel* is
+For $M$ @{term:def:free-module/free} of finite rank with @{term:def:polarization/perfect} polar form, the @{term:def:even-algebraic-spinor-kernel} is
 $$
 K_R^{\mathrm{ev}}(M)=K_R(M)\cap O_{\mathrm{rot}}(M).
 $$
@@ -173,15 +173,15 @@ K_R^{\mathrm{ev}}(M)=\operatorname{im}\bigl(\operatorname{Spin}(M)(R)\to O(M,q)(
 $$
 Thus the image of $\operatorname{Spin}$ is the residue-zero subgroup of the full spinor kernel.
 
-::: {.definition #def:generic-spinor-kernel title="Generic spinor kernel" defines="generic spinor kernel; $\theta_F^M$; $K_F(M)$"}
+::: {.definition #def:generic-spinor-kernel title="Generic spinor kernel" defines="generic spinor kernel; $\theta_F^M$; $K_F(M)$; k-f-m|$K_F(M)$"}
 
-For a domain $R$ with fraction field $F$ of characteristic different from $2$, assume only that $q_F$ is nondegenerate (@def:polarization). Define
+For a domain $R$ with fraction field $F$ of characteristic different from $2$, assume only that $q_F$ is @{term:def:polarization/nondegenerate}. Define
 $$
 \theta_F^M\colon O(M,q)(R)\to F^\times/(F^\times)^2,\quad
 g\mapsto\theta_F(g_F),\qquad
 K_F(M)=\ker\theta_F^M.
 $$
-Then $K_F(M)$ is the image of $E_R^{\mathrm{gen}}$, and base change (@def:module-base-change) of lifts gives
+Then @{term:def:generic-spinor-kernel/k-f-m} is the image of $E_R^{\mathrm{gen}}$, and base change (@def:module-base-change) of lifts gives
 $K_{\mathrm{lift},R}(M)\subseteq K_F(M)$.
 :::
 
@@ -193,7 +193,7 @@ Indeed, a product of $r$ reflections has determinant $(-1)^r$, and each reflecti
 
 ::: {.proposition #prop:spinor-kernel-base-change title="Exact comparison of kernels"}
 
-Let $M$ be free (@def:free-module) of finite rank over $R$ with perfect (@def:polarization) polar form, and let $R\to A$ be a ring homomorphism. Write $j(g)=g_A$ and $c=\operatorname{Disc}(R\to A)$. Then $\theta_A\circ j=c\circ\theta_R$, and
+Let $M$ be @{term:def:free-module/free} of finite rank over $R$ with @{term:def:polarization/perfect} polar form, and let $R\to A$ be a ring homomorphism. Write $j(g)=g_A$ and $c=\operatorname{Disc}(R\to A)$. Then $\theta_A\circ j=c\circ\theta_R$, and
 $$
 1\longrightarrow K_R(M)
 \longrightarrow j^{-1}\bigl(K_A(M_A)\bigr)
@@ -201,7 +201,7 @@ $$
 \operatorname{im}(\theta_R)\cap\ker(c)
 \longrightarrow1
 $$
-is exact (@def:exact-complex). In particular, the two kernels (@def:kernel-cokernel) agree precisely when
+is @{term:def:exact-complex/exact}. In particular, the two @{term:def:kernel-cokernel/kernels} agree precisely when
 $\operatorname{im}(\theta_R)\cap\ker(c)=\{1\}$.
 :::
 
@@ -244,7 +244,7 @@ K_{\mathbb Z}(L)=K_{\mathbb Q}(L)=K_{\mathbb R}(L),
 \operatorname{im}\operatorname{Spin}(L)(\mathbb Z)
 =SO(L)\cap K_{\mathbb R}(L).
 $$
-For a nonunimodular lattice, the rational-to-real equality criterion still applies. The integral lifting subgroup is @def:integral-clifford-lifting-subgroup.
+For a nonunimodular lattice, the rational-to-real equality criterion still applies. The @{term:def:integral-clifford-lifting-subgroup} is @def:integral-clifford-lifting-subgroup.
 
 ## The real spinor kernel and its period interpretation
 
@@ -257,12 +257,12 @@ This is the group denoted $O^+(L)$ in [@Daw22, §1.3]. The subscript distinguish
 
 ::: {.definition #def:period-component-character title="Period-component character" defines="period-component character; type-IV period domain; $\Omega_L$; $\chi_{\mathrm{per}}$"}
 
-Let $L$ have signature (@def:signature) $(2,n)$, with $n\geq1$, and let $b$ be its bilinear form. Its type-IV period domain is
+Let $L$ have @{term:def:signature} $(2,n)$, with $n\geq1$, and let $b$ be its bilinear form. Its @{term:def:period-component-character/type-iv-period-domain} is
 $$
 \Omega_L=\{[\omega]\in\mathbb P(L\otimes\mathbb C):
 b(\omega,\omega)=0,\ b(\omega,\bar\omega)>0\}.
 $$
-The map $[\omega]\mapsto\langle\operatorname{Re}\omega,\operatorname{Im}\omega\rangle$, with this ordered orientation (@def:free-module-orientation), identifies it with the space of oriented positive-definite real two-planes. It has two connected components. The action on them defines
+The map $[\omega]\mapsto\langle\operatorname{Re}\omega,\operatorname{Im}\omega\rangle$, with this ordered @{term:def:free-module-orientation/orientation}, identifies it with the space of oriented positive-definite real two-planes. It has two connected components. The action on them defines
 $\chi_{\mathrm{per}}\colon O(L)\to\{+1,-1\}$, where $+1$ means that each component is preserved.
 :::
 
@@ -287,16 +287,16 @@ For the reflection normalization and component interpretation, see [@Daw22, §§
 
 ::: {.proof}
 
-Assume signature (@def:signature) $(2,n)$. We compare the two real characters before restricting to $O(L)$.
+Assume @{term:def:signature} $(2,n)$. We compare the two real characters before restricting to $O(L)$.
 
 1. **Negative reflection vector.** If $q(v)<0$, then $v^\perp$ contains a positive two-plane. The reflection fixes that plane pointwise and hence fixes its oriented point in $\Omega_L$. It preserves both components, so its component character is $+1=\operatorname{sgn}(-q(v))$.
-2. **Positive reflection vector.** If $q(v)>0$, choose a positive vector $w\in v^\perp$. On the positive plane $\langle v,w\rangle$, the reflection reverses orientation (@def:free-module-orientation). The two orientations lie in opposite components, so its component character is $-1=\operatorname{sgn}(-q(v))$.
-3. **Conclusion.** Real orthogonal transformations are products of anisotropic reflections by Cartan–Dieudonné. Steps 1–2 identify the characters on generators; restriction to $O(L)$ and base change (@def:module-base-change) identify the asserted maps and kernels (@def:kernel-cokernel).
+2. **Positive reflection vector.** If $q(v)>0$, choose a positive vector $w\in v^\perp$. On the positive plane $\langle v,w\rangle$, the reflection reverses @{term:def:free-module-orientation/orientation}. The two orientations lie in opposite components, so its component character is $-1=\operatorname{sgn}(-q(v))$.
+3. **Conclusion.** Real orthogonal transformations are products of anisotropic reflections by Cartan–Dieudonné. Steps 1–2 identify the characters on generators; restriction to $O(L)$ and base change (@def:module-base-change) identify the asserted maps and @{term:def:kernel-cokernel/kernels}.
 :::
 
 For signature $(1,n)$ the analogous geometric character is the action on the two components of $\{x:b(x,x)>0\}$. The same reflection argument identifies it with $\chi_{\mathrm{sp}}$. The geometric spaces are the positive-cone components in signature $(1,n)$ and the oriented-positive-two-plane components in signature $(2,n)$.
 
-For an even unimodular lattice $L$ of signature $(2,n)$,
+For an even @{term:def:unimodular/unimodular-lattice} $L$ of signature $(2,n)$,
 $$
 O_{\mathrm{rot}}(L)=SO(L)=\ker\det,\qquad
 O_{\mathrm{sp}}^+(L)=\ker\chi_{\mathrm{sp}}.
@@ -357,12 +357,12 @@ $$
 
 ::: {.theorem #thm:kneser-spinor-comparison title="Kneser conditions"}
 
-Let $L$ be an even lattice (@def:even-lattice) of signature (@def:signature) $(2,n)$ with $n\geq2$. Suppose $L$ represents $-2$, $\operatorname{rank}_3(L)\geq5$, and $\operatorname{rank}_2(L)\geq6$. Then
+Let $L$ be an @{term:def:even-lattice} of @{term:def:signature} $(2,n)$ with $n\geq2$. Suppose $L$ represents $-2$, $\operatorname{rank}_3(L)\geq5$, and $\operatorname{rank}_2(L)\geq6$. Then
 $$
 O'(L)=\widetilde{SO}_{\mathrm{sp}}^+(L)
 =\langle s_u s_v:u,v\in L,\ b(u,u)=b(v,v)=-2\rangle.
 $$
-The generation statement is Kneser's theorem, as stated in [@GHS08, Theorem 1.1]; the equality with the stable real kernel (@def:kernel-cokernel) is [@GHS08, Corollary 1.2].
+The generation statement is Kneser's theorem, as stated in [@GHS08, Theorem 1.1]; the equality with the stable real @{term:def:kernel-cokernel} is [@GHS08, Corollary 1.2].
 :::
 
 ::: {.proof}
@@ -390,9 +390,9 @@ Assume the Kneser conditions and choose a root $a\in L$.
 
 1. **Root reflection.** The formula $s_a(x)=x+b(x,a)a$ gives an integral isometry. For $x\in L^\vee$, its difference from $x$ lies in $L$, so $\rho_L(s_a)=1$. Also $\det(s_a)=-1$ and $\theta_{\mathbb Q}(s_a)=[1]$.
 2. **Even parts (@def:even-odd-part-reflection-group).** The determinant-one parts of $K_{\mathbb Q}(L)$ and $\widetilde O_{\mathrm{sp}}^+(L)$ coincide and are generated by pairs of root reflections, by @thm:kneser-spinor-comparison.
-3. **Odd parts (@def:even-odd-part-reflection-group).** Multiplication by $s_a$ identifies the determinant-minus-one part of each of these two groups (@def:group) with its determinant-one part, by step 1.
+3. **Odd parts (@def:even-odd-part-reflection-group).** Multiplication by $s_a$ identifies the determinant-minus-one part of each of these two @{term:def:group/groups} with its determinant-one part, by step 1.
 4. **Integral lifts.** The Clifford vector $a$ has $a^2=q(a)=-1$ and $a\bar a=1$. It is an integral norm-one lift of $s_a$. Products of these vectors lift the group generated by the root reflections; products of pairs lie in $\operatorname{Spin}(L)(\mathbb Z)$.
-5. **Conclusion.** Steps 2–3 identify $K_{\mathbb Q}(L)$ with $\widetilde O_{\mathrm{sp}}^+(L)$ and give the stated generators. Step 4 and $K_{\mathrm{lift},\mathbb Z}(L)\subseteq K_{\mathbb Q}(L)$ identify the integral lifting subgroup (@def:integral-clifford-lifting-subgroup). For the even subgroup, step 4 gives surjectivity onto $O'(L)$; scalar extension places the image of $\operatorname{Spin}(L)(\mathbb Z)$ in $O'(L)$.
+5. **Conclusion.** Steps 2–3 identify $K_{\mathbb Q}(L)$ with $\widetilde O_{\mathrm{sp}}^+(L)$ and give the stated generators. Step 4 and $K_{\mathrm{lift},\mathbb Z}(L)\subseteq K_{\mathbb Q}(L)$ identify the @{term:def:integral-clifford-lifting-subgroup}. For the even subgroup, step 4 gives surjectivity onto $O'(L)$; scalar extension places the image of $\operatorname{Spin}(L)(\mathbb Z)$ in $O'(L)$.
 :::
 
 ::: {.example #ex:polarized-k3-spinor-kernel title="The polarized K3 period lattice"}
@@ -441,23 +441,23 @@ To obtain a type-IV example, take $L=M\oplus\langle2\rangle$, where the last sum
 
 ## Period groups and monodromy applications
 
-::: {.definition #def:vhs-monodromy title="Monodromy of a lattice-valued variation" defines="monodromy of a lattice-valued variation; $m_{\mathbb V}$; $\Gamma_{\mathbb V}$"}
+::: {.definition #def:vhs-monodromy title="Monodromy of a lattice-valued variation" defines="monodromy of a lattice-valued variation; $m_{\mathbb V}$; $\Gamma_{\mathbb V}$; gamma-mathbb-v|$\Gamma_{\mathbb V}$"}
 
-Let $\mathbb V_{\mathbb Z}$ be a polarized integral variation of Hodge structure (@def:polarized-integral-vhs) of weight two on a connected complex manifold $B$, with a base point $b$ and an isometry $\mathbb V_{\mathbb Z,b}\simeq L$. Its parallel transport (@cons:calculus-transport) defines
+Let $\mathbb V_{\mathbb Z}$ be a polarized integral variation of Hodge structure (@def:polarized-integral-vhs) of weight two on a connected complex manifold $B$, with a base point $b$ and an isometry $\mathbb V_{\mathbb Z,b}\simeq L$. Its @{term:cons:calculus-transport/parallel-transport} defines
 $$
 m_{\mathbb V}\colon\pi_1(B,b)\longrightarrow O(L),\qquad
 \Gamma_{\mathbb V}=\operatorname{im}m_{\mathbb V}.
 $$
-For a moduli stack, use its orbifold fundamental group (@def:group). A different choice of fiber (@def:fiber-cofiber) isometry conjugates $\Gamma_{\mathbb V}$ in $O(L)$.
+For a moduli stack, use its orbifold fundamental @{term:def:group/group}. A different choice of @{term:def:fiber-cofiber} isometry conjugates @{term:def:vhs-monodromy/gamma-mathbb-v} in $O(L)$.
 :::
 
-For a weight-two variation of K3 type, with Hodge numbers $(1,n,1)$ and the type-IV sign convention, the period map from the connected universal cover of $B$ lands in one component of $\Omega_L$. Equivariance implies $\Gamma_{\mathbb V}\subseteq O_{\mathrm{sp}}^+(L)$. If the induced discriminant local system is constant, then $\rho_L\circ m_{\mathbb V}=1$, and consequently
+For a weight-two variation of K3 type, with @{term:def:polarized-integral-vhs/hodge-numbers} $(1,n,1)$ and the type-IV sign convention, the @{term:def:period-map/period-map} from the connected universal cover of $B$ lands in one component of $\Omega_L$. Equivariance implies $\Gamma_{\mathbb V}\subseteq O_{\mathrm{sp}}^+(L)$. If the induced discriminant local system is constant, then $\rho_L\circ m_{\mathbb V}=1$, and consequently
 $$
 \Gamma_{\mathbb V}\subseteq\widetilde O_{\mathrm{sp}}^+(L).
 $$
 ### Lattice-polarized K3 periods
 
-Fix a primitive embedding $P\hookrightarrow\Lambda_{\mathrm{K3}}$ of an even lattice of signature $(1,t)$, where $\Lambda_{\mathrm{K3}}$ is the even unimodular lattice of signature $(3,19)$. Put $T=P^\perp$. The group of changes of marking fixing the polarization pointwise is
+Fix a primitive embedding $P\hookrightarrow\Lambda_{\mathrm{K3}}$ of an @{term:def:even-lattice} of signature $(1,t)$, where $\Lambda_{\mathrm{K3}}$ is the even @{term:def:unimodular/unimodular-lattice} of signature $(3,19)$. Put $T=P^\perp$. The group of changes of marking fixing the polarization pointwise is
 $$
 \Gamma(P)=\{\gamma\in O(\Lambda_{\mathrm{K3}}):\gamma|_P=1\}.
 $$

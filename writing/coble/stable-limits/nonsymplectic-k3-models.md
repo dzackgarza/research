@@ -13,7 +13,7 @@ Alexeev and Nikulin divide these pairs by the geometry of $X^\iota$
 | Parabolic | One elliptic curve with possible disjoint rational curves, or two elliptic curves | $r+a=20$, except $(10,10,0)$, together with $(10,8,0)$ |
 | Hyperbolic | Disjoint rational curves, or the empty set | $r+a=22$, together with $(10,10,0)$ |
 
-The empty fixed locus occurs for the Enriques involution with
+The empty fixed locus occurs for the @{term:def:enriques-surface/enriques-involution} with
 invariant lattice $E_{10}(2)$, of type $(10,10,0)$.
 The genus-$g$ ramification construction below lies in the elliptic
 case of this terminology. The table classifies the *smooth fixed
@@ -42,19 +42,19 @@ A primitive isotropic cusp vector $e\in T$ is *odd* when
 $\operatorname{div}_T(e)=1$ and *even* when
 $\operatorname{div}_T(e)=2$. In the even case the class
 $e/2\in T^*/T$ can be characteristic or noncharacteristic; this
-distinction gives the two even mirror moves of [@AE22, §5A]. The
+distinction gives the two even @{term:def:mirror-move/mirror-moves} of [@AE22, §5A]. The
 hyperbolic quotient $\bar T=e^\perp/\ZZ e$ determines the reflection
 chamber used to construct the degeneration.
 
 ## Pumpkin and smashed-pumpkin surfaces
 
-Consider the Type III Kulikov models with nonsymplectic involution
+Consider the Type III @{term:def:kulikov-model/kulikov-models} with nonsymplectic involution
 constructed in [@AE22, §8], and suppose the ramification divisor has
 a component $C_g$ of genus $g\ge2$. Write
 $C_{g,i}=C_g|_{V_i}$ on each normalized component. The stable model
 contracts by this nef divisor after the modifications making it nef.
 
-In the doubled integral affine sphere $B=P\cup P^{\mathrm{op}}$ of the
+In the doubled @{term:def:singular-integral-affine-surface/integral-affine-sphere} $B=P\cup P^{\mathrm{op}}$ of the
 construction, the component $V_i$ corresponds to a lattice point $i$.
 The contraction has three cases: a point in the interior of either
 hemisphere gives a component contracted to a point; an equatorial point
@@ -64,7 +64,7 @@ The numerical dimension of $C_{g,i}$ on these components is respectively
 $0$, $1$, and $2$ [@AE22, Lemma 9.7].
 
 ::: {.definition #def:pumpkin-model title="Pumpkin type" defines="pumpkin type"}
-A stable surface is of *pumpkin type* if its normalized components
+A stable surface is of @{term:def:pumpkin-model} if its normalized components
 $\bar V_i$ have two boundary sides
 $\bar D_{i,\mathrm{left}}+\bar D_{i,\mathrm{right}}$, glued cyclically,
 and every side joins the same two points, the north and south poles
@@ -72,7 +72,7 @@ and every side joins the same two points, the north and south poles
 :::
 
 ::: {.definition #def:smashed-pumpkin-model title="Smashed-pumpkin type" defines="smashed pumpkin"}
-A *smashed pumpkin* is the stable surface obtained from a pumpkin by
+A @{term:def:smashed-pumpkin-model} is the stable surface obtained from a pumpkin by
 contracting a short side, thereby identifying the two poles
 [@AE22, Definition 9.8].
 :::
@@ -83,7 +83,7 @@ contracting a short side, thereby identifying the two poles
 
 Here short and long sides are measured on the K3 component by
 $C_{g,i}\cdot D=1$ and $2$, respectively. This differs from the
-polarization $-2(K_Y+C)$ on the quotient ADE surface.
+polarization $-2(K_Y+C)$ on the quotient @{term:def:ade-surfaces}.
 
 The contraction has two local forms. If
 $$
@@ -97,9 +97,9 @@ $C_{g,i}^2\ge2$, only the short side contracts; the resulting component
 is normal in codimension one, with the two poles identified
 [@AE22, Definition 9.8].
 
-For these constructed Kulikov models, [@AE22, Theorem 9.9] identifies
-the normalizations of the stable components with the ADE surfaces
-with involution of [@AT17, Table 2]. An odd cusp gives pumpkin type;
+For these constructed @{term:def:kulikov-model/kulikov-models}, [@AE22, Theorem 9.9] identifies
+the normalizations of the stable components with the @{term:def:ade-surfaces/ade-surfaces}
+with involution of [@AT17, Table 2]. An odd cusp gives @{term:def:pumpkin-model};
 an even cusp gives smashed-pumpkin type. The assertion follows by
 applying the contraction defined by $C_{g,i}$ to the components in
 the construction: the odd case retains the cyclic sides, while the
@@ -107,7 +107,7 @@ even case has a zero-length side and the contraction described above.
 The ADE shapes with a contracted side are exactly the indicated
 double-prime or $+$ shapes in that table.
 
-In the maximally degenerate odd model, the equatorial cycle has
+In the @{term:def:maximally-degenerate-family/maximally-degenerate} odd model, the equatorial cycle has
 $2\bar k$ edges. Its components are $2\bar k$ copies of
 $(\PP^2,\text{line}+\text{conic})$. Singly circled odd vertices record
 the lines and doubly circled even vertices the conics. The maximally

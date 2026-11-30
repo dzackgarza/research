@@ -135,7 +135,7 @@ L(f,s)=\sum_{n\geq1}\frac{a_n}{n^s}
 =\prod_p\left(1-a_pp^{-s}+\chi(p)p^{k-1-2s}\right)^{-1}.
 $$
 
-At a bad prime the quadratic term vanishes. For a newform these are the
+At a @{term:def:lattice-bad-primes} the quadratic term vanishes. For a newform these are the
 primitive local factors; an oldform or a chosen stabilization requires its
 own level and operator conventions [@DS05, Theorem 5.9.2].
 
@@ -187,7 +187,7 @@ kernel. A finite subgroup determines a quotient $E\to E/K$; for a separable
 kernel, Vélu's formulas give explicit equations for this quotient. An isogeny
 $\phi:E\to E'$ of degree $d$ has a dual $\widehat\phi:E'\to E$ with
 $\widehat\phi\phi=[d]$ and $\phi\widehat\phi=[d]$. Curves isogenous over
-$\mathbb Q$ have equal $a_p$ at their good primes. The field of definition
+$\mathbb Q$ have equal $a_p$ at their good primes. The @{term:def:coxeter-base-field}
 matters in this assertion [@Sil09, Prop. III.4.12, Thm. III.6.1 and Ex. V.5.4].
 
 For the complex torus $E(\mathbb C)=\mathbb C/\Lambda$, with

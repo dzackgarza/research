@@ -1,7 +1,7 @@
 # Stabilizers of primitive vectors {#sec-primitive-vector-stabilizers}
 
 A Schreier family over a generating set of $\Orth(L)$ does not generate $\Stab_{\Orth(L)}(v)$: the $\Orth(L)$-orbit of a primitive vector is infinite, so the index $[\Orth(L):\Stab_{\Orth(L)}(v)]$ is infinite and the orbit-stabilizer argument that produces a finite family for a finite-index subgroup does not apply.
-This page proves what does generate it, for an arbitrary even indefinite integral lattice $L$ (@def:even-lattice) and an arbitrary primitive $v\in L$ (@def:primitive-embedding), with no hypothesis on the divisibility (@def:lattice-divisibility) in the isotropic case.
+This page proves what does generate it, for an arbitrary even indefinite integral lattice $L$ (@def:even-lattice) and an arbitrary primitive $v\in L$ (@def:primitive-embedding), with no hypothesis on the @{term:def:lattice-divisibility/divisibility} in the isotropic case.
 The answer has two layers: an explicitly computed lattice of Eichler transvections (@def:eichler-siegel), and the lifts of a Schreier family for an explicit finite-index subgroup of the orthogonal group of the orthogonal complement.
 The isotropic case is @thm:isotropic-stabilizer-kernel, @prop:isotropic-stabilizer-image and @thm:isotropic-stabilizer-generators, and is the content of research#856; the anisotropic case is @thm:anisotropic-stabilizer-image and @thm:anisotropic-stabilizer-generators, and its review stays with research#783, which this page does not close.
 The general generating family of the first section is an input to both: @thm:isotropic-stabilizer-generators needs only that its set $S$ generate $\Orth(K_v)$, and the computations of $S(M)$ are @lem:definite-orthogonal-enumeration, @lem:indefinite-binary-orthogonal-generators and @lem:li-margulis-generating-box.
@@ -13,7 +13,7 @@ Throughout this section $M$ is a nondegenerate even integral lattice and $B$ is 
 
 ::: {.lemma #lem:definite-orthogonal-enumeration title="Exact enumeration in the definite case"}
 
-If $M$ is definite of rank $r$, then $\Orth(M)$ is finite and its elements can be enumerated exactly. More precisely, replace $B$ by $-B$ if necessary so that $B$ is positive definite. The image of the $j$-th basis vector under an isometry satisfies
+If $M$ is definite of rank $r$, then $\Orth(M)$ is finite and its elements can be enumerated exactly. More precisely, replace $B$ by $-B$ if necessary so that $B$ is @{term:def:definiteness/positive-definite}. The image of the $j$-th basis vector under an isometry satisfies
 $$
 |x_i|\le \left\lfloor\sqrt{B_{jj}(B^{-1})_{ii}}\right\rfloor .
 $$
@@ -47,7 +47,7 @@ Put $k=\gcd(a,b,c)$, $q_0=q/k=a_0x^2+b_0xy+c_0y^2$, and $D=b_0^2-4a_0c_0>0$. The
    a_0u&(t+b_0u)/2
    \end{pmatrix}.
    $$
-   Buchmann–Vollmer, *Binary Quadratic Forms*, Proposition 6.12.7, as quoted by [Uludağ–Zeytin–Durmuş, §4, eqs. (2)–(4)](https://www.numdam.org/item/JTNB_2017__29_2_445_0.pdf), identifies the fundamental proper automorphism by this minimality condition and gives the displayed parametrization of all proper automorphisms. Thus the proper automorphism group is $\langle-\id,A(t,u)\rangle$.
+   Buchmann–Vollmer, *Binary Quadratic Forms*, Proposition 6.12.7, as quoted by [Uludağ–Zeytin–Durmuş, §4, eqs. (2)–(4)](https://www.numdam.org/item/JTNB_2017__29_2_445_0.pdf), identifies the fundamental proper automorphism by this minimality condition and gives the displayed parametrization of all proper automorphisms. Thus the proper @{term:def:endomorphism-monoid/automorphism-group} is $\langle-\id,A(t,u)\rangle$.
    To decide whether there is an improper automorphism, put $J=\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$ and compare the reduction cycles of $q_0$ and $q_0\circ J$ using Conway–Sloane [@CS10, Chap. 15, §3.1, Thm. 1]. If they coincide, the tracked unimodular transformations give $H\in\SL_2(\ZZ)$ with $H^T B_0H=J^TB_0J$, where $B_0=B/k$; set $R=HJ$. Then
    $$
    S_{\mathrm{bin}}(M)=\{-\id,A(t,u)\}\cup\theset{R:\text{such an }H\text{ exists}},
@@ -59,9 +59,9 @@ In both cases $S_{\mathrm{bin}}(M)$ generates $\Orth(M)$.
 
 ::: {.proof}
 
-Scaling by $k$ does not change the isometry group. In the square-discriminant case, primitive integral isotropic vectors exist, and extending one to a basis gives the displayed factorization. Gauss's lemma says that $y$ and $\ell$ are primitive irreducible linear polynomials. An integral automorphism must permute these two factors up to signs, and preservation of their product forces the same sign on both. The four systems therefore exhaust the group; in particular it is finite.
+Scaling by $k$ does not change the isometry group. In the square-discriminant case, primitive integral @{term:def:isotropic-subspace/isotropic-vectors} exist, and extending one to a basis gives the displayed factorization. Gauss's lemma says that $y$ and $\ell$ are primitive irreducible linear polynomials. An integral automorphism must permute these two factors up to signs, and preservation of their product forces the same sign on both. The four systems therefore exhaust the group; in particular it is finite.
 
-In the non-square case, $q_0$ is primitive, as required by the cited Pell parametrization. Its proper automorphism group is infinite cyclic modulo $\pm\id$, and the cited proposition selects a generator by the least positive Pell second coordinate. Every automorphism of determinant $+1$ is taken care of by $-\id$ and $A(t,u)$. If $g$ has determinant $-1$, then $H=gJ$ has determinant $+1$ and $H^TB_0H=J^TB_0J$, so the cycle comparison finds an $H$. Conversely, such an $H$ gives $R^TB_0R=B_0$ for $R=HJ$, with $\det R=-1$. Thus the improper elements are either empty or the single coset $R\langle-\id,A(t,u)\rangle$. The cycle theorem applies because $\det B_0=-D$ is nonzero and not a square, and its tracked steps are integral unimodular transformations.
+In the non-square case, $q_0$ is primitive, as required by the cited Pell parametrization. Its proper @{term:def:endomorphism-monoid/automorphism-group} is infinite cyclic modulo $\pm\id$, and the cited proposition selects a generator by the least positive Pell second coordinate. Every automorphism of determinant $+1$ is taken care of by $-\id$ and $A(t,u)$. If $g$ has determinant $-1$, then $H=gJ$ has determinant $+1$ and $H^TB_0H=J^TB_0J$, so the cycle comparison finds an $H$. Conversely, such an $H$ gives $R^TB_0R=B_0$ for $R=HJ$, with $\det R=-1$. Thus the improper elements are either empty or the single coset $R\langle-\id,A(t,u)\rangle$. The cycle theorem applies because $\det B_0=-D$ is nonzero and not a square, and its tracked steps are integral unimodular transformations.
 :::
 
 ::: {.lemma #lem:li-margulis-generating-box title="The Li–Margulis generating box"}
@@ -76,7 +76,7 @@ is finite and generates $\Orth(M)$.
 
 ::: {.proof}
 
-Since $B$ is integral, symmetric and nondegenerate, Li–Margulis [@LM16b, Theorem 2] applies with $n=r$. It asserts precisely that this set generates. Their §1.7 states that the dimensional constants can be evaluated from the argument, and their appendix supplies the compact set needed for the one constant singled out there. Hence the bound can be evaluated algorithmically from $r$. The set is finite because it is contained in a finite matrix box, and the congruence test is exact. Neither isotropy nor an integral split hyperbolic plane is a hypothesis of their theorem.
+Since $B$ is integral, symmetric and nondegenerate, Li–Margulis [@LM16b, Theorem 2] applies with $n=r$. It asserts precisely that this set generates. Their §1.7 states that the dimensional constants can be evaluated from the argument, and their appendix supplies the compact set needed for the one constant singled out there. Hence the bound can be evaluated algorithmically from $r$. The set is finite because it is contained in a finite matrix box, and the congruence test is exact. Neither isotropy nor an integral split @{term:def:hyperbolic-plane} is a hypothesis of their theorem.
 :::
 
 ::: {.theorem #thm:even-orthogonal-group-generators title="A computable finite generating family for every even orthogonal group"}
@@ -107,9 +107,9 @@ Because $S$ generates $G$, $\varrho(X)$ generates $F$, so the traversal reaches 
 
 ## The isotropic case
 
-::: {.notation #not:primitive-vector-stabilizer-data title="Data of a primitive isotropic vector" defines="$d$; $M_v$; $K_v$; $\rho_v$; $U_v$; $\overline G_v$"}
+::: {.notation #not:primitive-vector-stabilizer-data title="Data of a primitive isotropic vector" defines="$d$; $M_v$; $K_v$; $\rho_v$; $U_v$; $\overline G_v$; m-v|$M_v$"}
 
-Let $L$ be a nondegenerate (@def:metric-dual) even integral lattice (@def:even-lattice) of rank $n$, and let $v\in L$ be primitive (@def:primitive-embedding) and isotropic (@def:orthogonal-complement), $v^2=0$.
+Let $L$ be a nondegenerate (@def:metric-dual) even integral lattice (@def:even-lattice) of rank $n$, and let $v\in L$ be @{term:def:primitive-embedding/primitive} and @{term:def:orthogonal-complement/isotropic}, $v^2=0$.
 Put
 $$
 d\definedas\divisibility_L(v),\qquad M_v\definedas v^{\perp L},\qquad K_v\definedas M_v/\ZZ v .
@@ -125,7 +125,7 @@ $$
 U_v\definedas\ker\rho_v,\qquad
 \overline G_v\definedas\im\rho_v .
 $$
-An element of $\Stab_{\Orth(L)}(v)$ preserves $M_v$ and the line $\ZZ v\subseteq M_v$, so $\rho_v$ is a well-defined homomorphism of groups (@def:group).
+An element of $\Stab_{\Orth(L)}(v)$ preserves @{term:not:primitive-vector-stabilizer-data/m-v} and the line $\ZZ v\subseteq M_v$, so $\rho_v$ is a well-defined homomorphism of @{term:def:group/groups}.
 Write $\pi_v\colon M_v\too K_v$ for the projection.
 Since $v$ is primitive in $L$, the quotient $M_v/\ZZ v$ embeds into the free abelian group $L/\ZZ v$. It is therefore free abelian. Lifting a basis of this quotient and adjoining $v$ gives $M_v$ a $\ZZ$-basis
 $$
@@ -329,7 +329,7 @@ Neither the separate conditions nor the smaller parameter lattice is the kernel;
 
 ::: {.notation #not:isotropic-image-section-data title="Section data for the image criterion" defines="$s$; $\kappa_s$; $\kappa_s^*$; $\bar\nu_{\psi,s}$; $\Phi_s$"}
 
-Keep the data of @not:primitive-vector-stabilizer-data, a vector $f\in L$ with $(v,f)=d$, and the section $s$ of @eq-isotropic-complement-basis.
+Keep the data of @not:primitive-vector-stabilizer-data, a vector $f\in L$ with $(v,f)=d$, and the section @{term:not:isotropic-image-section-data} of @eq-isotropic-complement-basis.
 Put
 $$
 \kappa_s\in K_v^*\definedas\Hom(K_v,\ZZ),\qquad \kappa_s(y)\definedas(f,s(y)),
@@ -344,7 +344,7 @@ Finally put
 $$
 \Phi_s(p)\definedas\kappa_s(p)+\tfrac12p^2\in\ZZ\qquad(p\in K_v),
 $$
-an integer because $p^2$ is even on the even lattice $K_v$.
+an integer because $p^2$ is even on the @{term:def:even-lattice} $K_v$.
 Replacing $s$ by the section $s+\lambda v$ of @not:primitive-vector-stabilizer-data replaces $\kappa_s$ by $\kappa_s+d\lambda$, hence $\kappa_s^*$ by $\kappa_s^*+d\hat\lambda$ for the dual $\hat\lambda\in K_v^\#$ of $\lambda$.
 :::
 
@@ -506,7 +506,7 @@ If $\bar\kappa_v=0$ then, with $f'$ as in the statement, $\kappa_s(z)=(f',s(z))=
 For the converse implication, if $\kappa_s^*(z)=(k_0,z)$ for some $k_0\in K_v$, then $f'\definedas f-s(k_0)$ satisfies $(f',s(z))=\kappa_s(z)-(k_0,z)=0$ for all $z\in K_v$, and $(v,f')=d$.
 With $(v,K_v)=(f',K_v)=0$ the module $L=\ZZ v\oplus\ZZ f'\oplus K_v$ is an orthogonal direct sum of $\langle v,f'\rangle$ and $K_v$, so the map fixing $v$ and $f'$ and acting as $\psi$ on $K_v$ is an isometry of $L$; it is a homomorphism splitting $\rho_v$.
 A splitting identifies the stabilizer with the semidirect product of the kernel $U_v$ and the image (@def:group).
-For $d=1$ we have $P_v=K_v$ by @thm:isotropic-stabilizer-kernel, and $\ZZ v\oplus\ZZ f'$ with $(v,f')=1$ and $v^2=0$ is a hyperbolic plane (@def:hyperbolic-plane) after replacing $f'$ by $f'-\tfrac12f'^2v$, which changes neither $(v,f')$ nor the hypothesis $(f',K_v)=0$.
+For $d=1$ we have $P_v=K_v$ by @thm:isotropic-stabilizer-kernel, and $\ZZ v\oplus\ZZ f'$ with $(v,f')=1$ and $v^2=0$ is a @{term:def:hyperbolic-plane} after replacing $f'$ by $f'-\tfrac12f'^2v$, which changes neither $(v,f')$ nor the hypothesis $(f',K_v)=0$.
 
 :::
 
@@ -571,7 +571,7 @@ $$
 H_v\definedas L/(\ZZ v\oplus M_v)
 $$
 be the gluing subobject of $A_{\ZZ v}\oplus A_{M_v}$ (@def:gluing-datum-of-a-pair), that is, the cokernel of the primitive inclusion $\ZZ v\perp M_v\injects L$; it has finite length.
-Since $v^2\ne0$, $M_v$ is nondegenerate of rank $n-1$ and $L_\QQ=\QQ v\perp M_{v,\QQ}$.
+Since $v^2\ne0$, @{term:not:anisotropic-vector-stabilizer-data} is nondegenerate of rank $n-1$ and $L_\QQ=\QQ v\perp M_{v,\QQ}$.
 Put
 $$
 G_{v,\mathrm{glue}}\definedas\theset{\psi\in\Orth(M_v)\mid(\id_{\ZZ v}\oplus\bar\psi)(H_v)=H_v},
@@ -597,7 +597,7 @@ is the preimage of a finite subgroup of $\Orth(A_{M_v})$ under $\Orth(M_v)\too\O
 
 *Injectivity.* An isometry fixing $v$ and $M_v$ pointwise fixes the spanning set $\QQ v\perp M_{v,\QQ}=L_\QQ$ pointwise.
 
-*Image.* Let $\psi\in\Orth(M_v)$, put $\varphi_N\definedas\id_{\ZZ v}$ and $\varphi_M\definedas\psi$ in @thm:automorphism-lifting-criterion, whose hypotheses hold with $N=\ZZ v$ and $M=M_v$: these are primitive (@def:primitive-embedding) subobjects of $L$ that are orthogonal complements, and the gluing subobject is $H_v$ by @def:gluing-datum-of-a-pair.
+*Image.* Let $\psi\in\Orth(M_v)$, put $\varphi_N\definedas\id_{\ZZ v}$ and $\varphi_M\definedas\psi$ in @thm:automorphism-lifting-criterion, whose hypotheses hold with $N=\ZZ v$ and $M=M_v$: these are @{term:def:primitive-embedding/primitive} subobjects of $L$ that are orthogonal complements, and the gluing subobject is $H_v$ by @def:gluing-datum-of-a-pair.
 That theorem states that $\id_{\ZZ v}\perp\psi$ extends to an isometry of $L$ if and only if the induced discriminant automorphism $\id_{A_{\ZZ v}}\oplus\bar\psi$ preserves the subobject $H_v$, which is the defining condition of $G_{v,\mathrm{glue}}$; the extension is then unique, and it is $\id_{\QQ v}\perp\psi$.
 This is Nikulin's criterion [@Nik80, Cor. 1.5.2] in the form used by @thm:automorphism-lifting-criterion.
 
@@ -767,7 +767,7 @@ $$
 $$
 which is even of determinant $-27$ and signature $(3,1)$; let $v$ be the fourth basis vector and $f$ the third.
 Then $v$ is primitive isotropic with $d=3$, $M_v=\langle k_1,k_2,v\rangle$, and $K_v=\langle k_1,k_2\rangle$ is the root lattice $A_2$ with Gram matrix $\begin{pmatrix}2&1\\1&2\end{pmatrix}$, so $\Orth(K_v)\cong D_6$ has order $12$.
-Here $\kappa_s(k_1)=1$ and $\kappa_s(k_2)=0$ for the section with $s(k_i)=k_i$, so $\kappa_s^*=\tfrac23k_1-\tfrac13k_2$, and $\overline G_v$ is the Weyl group $W(A_2)\cong S_3$, of index $2$: the six elements
+Here $\kappa_s(k_1)=1$ and $\kappa_s(k_2)=0$ for the section with $s(k_i)=k_i$, so $\kappa_s^*=\tfrac23k_1-\tfrac13k_2$, and $\overline G_v$ is the @{term:def:weyl-group} $W(A_2)\cong S_3$, of index $2$: the six elements
 $$
 \id,\quad \begin{pmatrix}-1&-1\\0&1\end{pmatrix},\quad \begin{pmatrix}-1&-1\\1&0\end{pmatrix},\quad
 \begin{pmatrix}0&1\\-1&-1\end{pmatrix},\quad \begin{pmatrix}0&1\\1&0\end{pmatrix},\quad \begin{pmatrix}1&0\\-1&-1\end{pmatrix}
@@ -787,7 +787,7 @@ $$
 \begin{pmatrix}1&0&0&0\\-1&-1&0&0\\0&0&1&0\\0&0&0&1\end{pmatrix},
 $$
 each of which is a $\ZZ$-linear isometry of $L$ fixing $v$ and inducing the corresponding element above.
-So the image is neither all of $\Orth(K_v)$ nor of diagonal type: it is one of the three index-two subgroups of $D_6$, namely the Weyl group $W(A_2)$, and the excluded coset is $-\id\cdot W(A_2)$.
+So the image is neither all of $\Orth(K_v)$ nor of diagonal type: it is one of the three index-two subgroups of $D_6$, namely the @{term:def:weyl-group} $W(A_2)$, and the excluded coset is $-\id\cdot W(A_2)$.
 :::
 
 ::: {.example #ex:isotropic-image-all title="Divisibility one is always surjective, split or not"}
@@ -805,5 +805,5 @@ $$
 (-w+2v,v)=0,\qquad(-w+2v,f)=-1+2\cdot1=1,\qquad(-w+2v,-w+2v)=2-0+0=2 .
 $$
 The shorter candidate $w\mapsto-w+v$ fails the second of them: $(-w+v,f)=-1+1=0\ne1=(w,f)$; so the coefficient $2$ in front of $v$ is the one the pairings force.
-So the surjectivity for $d=1$ does not require the hyperbolic plane to split off; only the splitting of @cor:isotropic-stabilizer-split does.
+So the surjectivity for $d=1$ does not require the @{term:def:hyperbolic-plane} to split off; only the splitting of @cor:isotropic-stabilizer-split does.
 :::

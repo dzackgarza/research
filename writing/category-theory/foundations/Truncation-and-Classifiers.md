@@ -8,24 +8,24 @@ Each category of structured objects comes with a specified forgetful functor.
 ::: {.definition #def:property-structure-stuff title="Property, structure, and stuff" defines="property of objects; structure on objects; stuff; replete full subcategory; $\mcc_P$"}
 Let $U\colon\mcs\to\mcc$ be a forgetful functor.
 
-- If $U$ is fully faithful, it describes at most a property of objects of $\mcc$.
+- If $U$ is fully faithful, it describes at most a @{term:def:property-structure-stuff} of $\mcc$.
 
-- If $U$ is faithful, it describes at most structure on objects of $\mcc$.
+- If $U$ is faithful, it describes at most @{term:def:property-structure-stuff/structure-on-objects} of $\mcc$.
 
 - A general $U$ may forget stuff [@BS07, §2; @nlab:stuff_structure_property].
 
 Repleteness is separate from these conditions.
-If $U$ is fully faithful, then it induces an equivalence (@def:equivalence-of-objects) from $\mcs$ to its replete (@def:replete-subcategory) full essential image in $\mcc$.
+If $U$ is fully faithful, then it induces an @{term:def:equivalence-of-objects} from $\mcs$ to its @{term:def:replete-subcategory/replete} full essential image in $\mcc$.
 An isomorphism-invariant property $P$ of objects of $\mcc$ defines the replete full subcategory $\mcc_P$ spanned by the objects satisfying $P$.
 :::
 
 ::: {.proposition #prop:forgetful-homotopy-fibers title="Forgetfulness read from homotopy fibers"}
 Let $U\colon\mcs\to\mcc$ be a functor between groupoids.
-For $x\in\mcc$, the homotopy fiber (@def:fiber-cofiber) $U^{-1}(x)$ is the groupoid of objects $e\in\mcs$ with an isomorphism (@def:isomorphism-of-objects) $U(e)\cong x$, and of morphisms of $\mcs$ compatible with these isomorphisms.
+For $x\in\mcc$, the homotopy @{term:def:fiber-cofiber} $U^{-1}(x)$ is the groupoid of objects $e\in\mcs$ with an @{term:def:isomorphism-of-objects/isomorphism} $U(e)\cong x$, and of morphisms of $\mcs$ compatible with these isomorphisms.
 
 - If every $U^{-1}(x)$ is a $(-1)$-groupoid, that is, empty or equivalent to a point, then $U$ forgets at most properties.
 - If every $U^{-1}(x)$ is a $0$-groupoid, that is, equivalent to a set, then $U$ forgets at most structure.
-- If the $U^{-1}(x)$ are arbitrary groupoids, then $U$ forgets stuff (@def:property-structure-stuff).
+- If the $U^{-1}(x)$ are arbitrary groupoids, then $U$ forgets @{term:def:property-structure-stuff/stuff}.
 
 [@BS07, §2, Fact 3]
 :::
@@ -36,13 +36,13 @@ This is [@BS07, §2, Fact 3].
 
 ## Chosen structure
 
-::: {.definition #def:chosen-structure title="Chosen structure as a homotopy fiber" defines="chosen structure"}
-A structure on $X\in\mcc$ is a chosen object of the homotopy fiber (@def:fiber-cofiber) of $U\colon\mcs\to\mcc$ over $X$.
+::: {.definition #def:chosen-structure title="Chosen structure as a homotopy fiber" defines="chosen structure; chosen-structures|chosen structures"}
+A structure on $X\in\mcc$ is a chosen object of the homotopy @{term:def:fiber-cofiber} of $U\colon\mcs\to\mcc$ over $X$.
 Several nonisomorphic choices may lie over the same $X$.
-A morphism in $\mcs$ must preserve the chosen structure.
+A morphism in $\mcs$ must preserve the @{term:def:chosen-structure}.
 
-For example, the unit of a monoid (@def:semigroup-monoid) is part of its structure.
-Although a two-sided unit is unique when it exists, a semigroup (@def:semigroup-monoid) homomorphism between unital semigroups need not preserve it.
+For example, the unit of a @{term:def:semigroup-monoid/monoid} is part of its structure.
+Although a two-sided unit is unique when it exists, a @{term:def:semigroup-monoid} homomorphism between unital semigroups need not preserve it.
 Hence $\mathbf{Mon}\to\mathbf{Semigrp}$ is faithful and is not full.
 :::
 
@@ -53,6 +53,8 @@ The structured objects of $\mcd$ obtained from $U$ are given by the pseudo-pullb
 
 ::: {.definition #def:axiom-through-functor title="Pulling back structured objects" defines="pullback of structured objects"}
 
+The @{term:def:axiom-through-functor} is specified by the following square:
+
 \begin{tikzcd}
 \mathcal P
   \arrow[r,"\operatorname{pr}_{\mathcal S}"]
@@ -62,22 +64,22 @@ The structured objects of $\mcd$ obtained from $U$ are given by the pseudo-pullb
 \mathcal D \arrow[r,"F"'] & \mathcal C
 \end{tikzcd}
 
-If $U$ is a replete (@def:replete-subcategory) full inclusion, it is an isofibration, and the strict pullback (@def:pullback-square) presents this pseudo-pullback up to equivalence (@def:equivalence-of-objects) (@sec-pullback-cat).
+If $U$ is a @{term:def:replete-subcategory/replete} full inclusion, it is an isofibration, and the strict @{term:def:pullback-square} presents this pseudo-pullback up to @{term:def:equivalence-of-objects} (@sec-pullback-cat).
 Its objects are exactly the $D\in\mcd$ for which $F(D)$ satisfies the stated property.
 :::
 
 ## Classifying objects and families {#sec-axiom-classifiers-general}
 
-::: {.definition #def:classifying-object title="Classifying objects and universal families" defines="represented functor; classifying object; universal family"}
-A functor $H\colon\mcc^{\opop}\to\mcs$ is *represented* by $B\in\mcc$ when there is a natural equivalence (@def:equivalence-of-objects)
+::: {.definition #def:classifying-object title="Classifying objects and universal families" defines="represented functor; classifying object; universal family; represented-functors|represented functors"}
+A functor $H\colon\mcc^{\opop}\to\mcs$ is *represented* by $B\in\mcc$ when there is a natural @{term:def:equivalence-of-objects}
 $$
 \eta\colon H(-)\simeq\operatorname{Map}_{\mcc}(-,B).
 $$
-Only then is $B$ called a classifying object for $H$.
+Only then is $B$ called a @{term:def:classifying-object/classifying-object} for $H$.
 
 Suppose $H(X)$ is the space of families of a specified kind over $X$.
-The *universal family* $p\colon E\to B$ is the family corresponding under $\eta_B^{-1}$ to $\id_B$.
-Naturality identifies pullback (@def:pullback-square) of $p$ along $f\colon X\to B$ with the family corresponding to $f$.
+The @{term:def:classifying-object/universal-family} $p\colon E\to B$ is the family corresponding under $\eta_B^{-1}$ to $\id_B$.
+Naturality identifies @{term:def:pullback-square} of $p$ along $f\colon X\to B$ with the family corresponding to $f$.
 Thus the equivalence $\eta$ records existence, equivalences between presentations, and automorphisms of families; mere existence of some pullback presentation is not a universal property.
 :::
 

@@ -41,9 +41,9 @@ The $+1$-eigenspaces of [Explicit root vectors and the folded Sterk diagrams](#s
 
 ::: {#cons:polygon-from-boundary-directions .construction title="From directions to a polygon with symmetry" defines="$\ell_i$; $p_i$; $\operatorname{Aut}(P)$"}
 
-1. Fix the ordered primitive (@def:primitive-embedding) boundary directions $v_i \in \ZZ^2$.
+1. Fix the ordered @{term:def:primitive-embedding/primitive} boundary directions $v_i \in \ZZ^2$.
 
-2. Solve $\Sum \ell_i v_i = 0$ by `A.right_kernel()`, then rescale for evenness and divisibility (@def:lattice-divisibility).
+2. Solve for @{term:cons:polygon-from-boundary-directions} using $\Sum \ell_i v_i = 0$ by `A.right_kernel()`, then rescale for evenness and @{term:def:lattice-divisibility/divisibility}.
 
 3. Walk the polygon by $p_{i+1} = p_i + \ell_i v_i$.
 

@@ -18,21 +18,21 @@ notes: |-
 
 ::: {.lemma #lem:signature-two-isotropic-dimension title="Totally isotropic subspaces in signature $(2,n)$"}
 
-Let $T$ be a nondegenerate (@def:polarization) lattice of signature (@def:signature) $(2,n)$.
-Every totally isotropic (@def:orthogonal-complement) subspace of $T\tensor\RR$ has dimension at most $2$.
+Let $T$ be a @{term:def:polarization/nondegenerate} lattice of @{term:def:signature} $(2,n)$.
+Every totally @{term:def:orthogonal-complement/isotropic} subspace of $T\tensor\RR$ has dimension at most $2$.
 :::
 
 ::: {.proof}
 
-Write $T\tensor\RR = P\perp N$ with $P$ positive definite (@def:definiteness) of dimension $2$ and $N$ negative definite (@def:definiteness) of dimension $n$.
-A totally isotropic subspace (@def:isotropic-subspace) $W$ meets $N$ only in $0$, because every nonzero vector of $N$ has negative square.
+Write $T\tensor\RR = P\perp N$ with $P$ @{term:def:definiteness/positive-definite} of dimension $2$ and $N$ @{term:def:definiteness/negative-definite} of dimension $n$.
+A @{term:def:isotropic-subspace/totally-isotropic-subspace} $W$ meets $N$ only in $0$, because every nonzero vector of $N$ has negative square.
 Hence $\dim W\leq\dim(T\tensor\RR)-\dim N = 2$.
 :::
 
 ::: {.definition #def:signature-two-tits-building title="The Tits building of a lattice of signature $(2,n)$" defines="Tits building"}
 
-Let $T$ be a nondegenerate (@def:polarization) lattice of signature (@def:signature) $(2,n)$.
-The *Tits building* of $T$ is the bipartite graph whose vertices are the primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) lines and the primitive totally isotropic planes of $T$, with an edge from a line $I$ to a plane $J$ when $I\subset J$.
+Let $T$ be a @{term:def:polarization/nondegenerate} lattice of @{term:def:signature} $(2,n)$.
+The @{term:def:signature-two-tits-building} of $T$ is the bipartite graph whose vertices are the @{term:def:primitive-embedding/primitive} @{term:def:orthogonal-complement/isotropic} lines and the primitive totally isotropic planes of $T$, with an edge from a line $I$ to a plane $J$ when $I\subset J$.
 A subgroup $\Gamma\leq\Orth(T)$ acts on it by graph automorphisms.
 By @lem:signature-two-isotropic-dimension these are all the nonzero primitive totally isotropic sublattices of $T$.
 :::
@@ -41,7 +41,7 @@ By @lem:signature-two-isotropic-dimension these are all the nonzero primitive to
 
 ::: {.proposition #prop:orbit-necessary-conditions title="Conditions necessary for equivalence"}
 
-Let $L$ be a nondegenerate (@def:polarization) lattice, $\Gamma\leq\Orth(L)$, and $v_1, v_2\in L$ primitive (@def:primitive-embedding) with $\phi(v_1) = v_2$ for some $\phi\in\Gamma$.
+Let $L$ be a @{term:def:polarization/nondegenerate} lattice, $\Gamma\leq\Orth(L)$, and $v_1, v_2\in L$ @{term:def:primitive-embedding/primitive} with $\phi(v_1) = v_2$ for some $\phi\in\Gamma$.
 Then
 
 1. $v_1^2 = v_2^2$;
@@ -53,11 +53,11 @@ Then
 
 ::: {.proof}
 
-All three are invariance under an isometry, and none needs $v_i$ isotropic (@def:orthogonal-complement).
+All three are invariance under an isometry, and none needs $v_i$ @{term:def:orthogonal-complement/isotropic}.
 
 (1) $\phi$ preserves the form, so $v_2^2=\phi(v_1)^2=v_1^2$.
 
-(2) $\phi$ induces an isomorphism (@def:isomorphism-of-objects) of the dual lattices, so $\beta_{L}(\phi v_1,\phi x)=\beta_L(v_1,x)$ shows that the divisibility ideals of @def:lattice-divisibility agree, hence $\divisibility_L(v_1)=\divisibility_L(v_2)$ as positive generators of the same ideal.
+(2) $\phi$ induces an @{term:def:isomorphism-of-objects/isomorphism} of the dual lattices, so $\beta_{L}(\phi v_1,\phi x)=\beta_L(v_1,x)$ shows that the @{term:def:lattice-divisibility/divisibility-ideals} of @def:lattice-divisibility agree, hence $\divisibility_L(v_1)=\divisibility_L(v_2)$ as positive generators of the same ideal.
 For the classes: $\phi$ carries $v_1/\divisibility_L(v_1)$ to $v_2/\divisibility_L(v_2)$ because it is linear and preserves the divisibility, and it passes to the quotient $A_L=L^\#/L$ because it maps $L$ to $L$; so the induced automorphism of $A_L$ sends $[v_1^*]$ to $[v_2^*]$ by @def:lattice-discriminant-class.
 
 (3) $\phi(v_1)=v_2$ gives $\phi(v_1^{\perp L})=v_2^{\perp L}$: if $x\perp v_1$ then $\beta(\phi x,v_2)=\beta(x,v_1)=0$, and conversely by applying $\phi^{-1}$.
@@ -66,7 +66,7 @@ The restriction is an isometry onto, hence an isometry of lattices, so the compl
 
 ::: {.lemma #lem:complement-determinant title="The determinant of a complement is fixed by the square and the divisibility"}
 
-Let $L$ be a nondegenerate (@def:polarization) integral lattice and $v\in L$ primitive (@def:primitive-embedding) with $q(v)\neq0$.
+Let $L$ be a @{term:def:polarization/nondegenerate} integral lattice and $v\in L$ @{term:def:primitive-embedding/primitive} with $q(v)\neq0$.
 Then
 $$
 \abs{\det\bigl(v^{\perp L}\bigr)}
@@ -78,7 +78,7 @@ $$
 
 ::: {.proof}
 
-The map $\varphi\colon L\to\ZZ$, $x\mapsto\beta(x,v)$, has image $\divisibility_L(v)\ZZ$ and kernel (@def:kernel-cokernel) $v^{\perp L}$, and it carries $\ZZ v$ onto $q(v)\ZZ$; so
+The map $\varphi\colon L\to\ZZ$, $x\mapsto\beta(x,v)$, has image $\divisibility_L(v)\ZZ$ and @{term:def:kernel-cokernel} $v^{\perp L}$, and it carries $\ZZ v$ onto $q(v)\ZZ$; so
 $$
 L\big/\bigl(\ZZ v+v^{\perp L}\bigr) \;\iso\; \divisibility_L(v)\ZZ\big/ q(v)\ZZ
 ,\qquad
@@ -90,17 +90,17 @@ On the other hand $\det(\ZZ v\oplus v^{\perp L}) = q(v)\cdot\det(v^{\perp L})$ a
 
 ::: {.proposition #prop:dawes-orbit-decision title="Deciding equivalence of non-isotropic vectors"}
 
-Let $L$ be an even (@def:even-lattice) nondegenerate (@def:polarization) lattice, let $\Gamma\leq\Orth(L)$, and let $v_1, v_2\in L\tensor\QQ$ with $v_1$ non-isotropic.
+Let $L$ be an @{term:def:even-lattice/even} @{term:def:polarization/nondegenerate} lattice, let $\Gamma\leq\Orth(L)$, and let $v_1, v_2\in L\tensor\QQ$ with $v_1$ non-isotropic.
 Whether $g(v_1) = v_2$ for some $g\in\Gamma$ is decidable in each of the following cases:
 
-1. $v_1^{\perp}$ is definite (@def:definiteness) [@Daw22, Alg. 2.1];
+1. $v_1^{\perp}$ is @{term:def:definiteness/definite}&#32;[@Daw22, Alg. 2.1];
 
-2. $v_1^{\perp}$ is indefinite (@def:definiteness), $\Gamma$ is the preimage in $\Orth(L)$ of a subgroup $\mathcal A\leq\Orth(q_L)$, and $\Orth(L)\too\Orth(q_L)$ is surjective [@Daw22, Alg. 2.2, Alg. 2.3].
+2. $v_1^{\perp}$ is @{term:def:definiteness/indefinite}, $\Gamma$ is the preimage in $\Orth(L)$ of a subgroup $\mathcal A\leq\Orth(q_L)$, and $\Orth(L)\too\Orth(q_L)$ is surjective [@Daw22, Alg. 2.2, Alg. 2.3].
 :::
 
 ::: {.corollary #cor:dawes-orbit-decision-two-elementary title="The surjectivity hypothesis for $2$-elementary lattices"}
 
-Let $L$ be an even (@def:even-bilinear-form) indefinite (@def:definiteness) nondegenerate (@def:polarization) $2$-elementary lattice.
+Let $L$ be an even (@def:even-bilinear-form) @{term:def:definiteness/indefinite} @{term:def:polarization/nondegenerate} $2$-elementary lattice.
 Then $\Orth(L)\too\Orth(q_L)$ is surjective, so case 2 of @prop:dawes-orbit-decision applies to every non-isotropic $v_1\in L\tensor\QQ$ with $v_1^\perp$ indefinite.
 In particular it applies to $L = T_\Co$.
 :::
@@ -136,19 +136,19 @@ Then $g(v_1) = v_2$ for some $g\in\wh{\Orth}^+(L)$.
 ::: {.proof}
 
 *The complements.*
-Both vectors are primitive (@def:primitive-embedding), with $v^2 = 20$ and $\divisibility_L(v) = 4$, so by @lem:complement-determinant both complements $N_i = v_i^{\perp L}$ have determinant $4\cdot 20/4^{2} = 5$.
+Both vectors are @{term:def:primitive-embedding/primitive}, with $v^2 = 20$ and $\divisibility_L(v) = 4$, so by @lem:complement-determinant both complements $N_i = v_i^{\perp L}$ have determinant $4\cdot 20/4^{2} = 5$.
 In $\ZZ$-bases of $N_1$ and $N_2$ their Gram matrices are
 $$
 G_1 = \begin{pmatrix} -2&-1&1&-1\\ -1&-2&1&-1\\ 1&1&-2&1\\ -1&-1&1&-2\end{pmatrix},
 \qquad
 G_2 = \begin{pmatrix} -182&-192&-445&-590\\ -192&-206&-476&-631\\ -445&-476&-1102&-1459\\ -590&-631&-1459&-1934\end{pmatrix}.
 $$
-Each is negative definite (@def:definiteness) with $20$ roots of type $A_4$, and a rank-$4$ lattice whose roots are of type $A_4$ and whose determinant equals $\det A_4 = 5$ is the root lattice $A_4$; so $N_1\iso N_2\iso -A_4$.
+Each is @{term:def:definiteness/negative-definite} with $20$ roots of type $A_4$, and a rank-$4$ lattice whose roots are of type $A_4$ and whose determinant equals $\det A_4 = 5$ is the root lattice $A_4$; so $N_1\iso N_2\iso -A_4$.
 The discriminant group (@def:discriminant) $A_{N_i}$ is $\ZZ/5$, and for a generator $m_i$ the form $q_{N_i}$ takes the value $6/5$ on $\pm m_i$ and $4/5$ on $\pm 2m_i$.
 
 *An isometry of $L$ carrying $v_1$ to $v_2$.*
-Since $|A_{\generators{v_i}}|\cdot|A_{N_i}| = 20\cdot 5 = 5^2\cdot|A_L|$, the lattice $L$ is an overlattice (@def:overlattice) of index (@def:index) $5$ of $\generators{v_i}\oplus N_i$, and it corresponds to an isotropic (@def:orthogonal-complement) subgroup $\Lambda_i\leq A_{\generators{v_i}}\oplus A_{N_i}\iso\ZZ/20\oplus\ZZ/5$ of order $5$.
-Since $\generators{v_i} = L\intersect\QQ v_i$ and $N_i = L\intersect(N_i\tensor\QQ)$, the subgroup $\Lambda_i$ meets neither summand, so it is the graph of an isomorphism (@def:isomorphism-of-objects) from the subgroup generated by the class of $v_i/5$ onto $A_{N_i}$: $\Lambda_i = \set{(j\,v_i/5,\ j c_i m_i)}$ for some $c_i\in(\ZZ/5)^\times$.
+Since $|A_{\generators{v_i}}|\cdot|A_{N_i}| = 20\cdot 5 = 5^2\cdot|A_L|$, the lattice $L$ is an @{term:def:overlattice} of @{term:def:index} $5$ of $\generators{v_i}\oplus N_i$, and it corresponds to an @{term:def:orthogonal-complement/isotropic} subgroup $\Lambda_i\leq A_{\generators{v_i}}\oplus A_{N_i}\iso\ZZ/20\oplus\ZZ/5$ of order $5$.
+Since $\generators{v_i} = L\intersect\QQ v_i$ and $N_i = L\intersect(N_i\tensor\QQ)$, the subgroup $\Lambda_i$ meets neither summand, so it is the graph of an @{term:def:isomorphism-of-objects/isomorphism} from the subgroup generated by the class of $v_i/5$ onto $A_{N_i}$: $\Lambda_i = \set{(j\,v_i/5,\ j c_i m_i)}$ for some $c_i\in(\ZZ/5)^\times$.
 Isotropy at $j = 1$ requires $q(v_i/5) + q_{N_i}(c_i m_i) = 4/5 + q_{N_i}(c_i m_i)\in 2\ZZ$, so $q_{N_i}(c_im_i) = 6/5$ and $c_i = \pm1$.
 Choose an isometry $h\colon N_1\to N_2$; composing it with $-1$ if necessary, its action on discriminant groups carries $c_1m_1$ to $c_2m_2$.
 Then $v_1\mapsto v_2$ together with $h$ is an isometry $\generators{v_1}\oplus N_1\to\generators{v_2}\oplus N_2$ carrying $\Lambda_1$ to $\Lambda_2$, so it extends to an isometry $g$ of the overlattice $L$ with $g(v_1) = v_2$.
@@ -163,7 +163,7 @@ So $g\in\wh{\Orth}^+(L)$.
 
 ::: {.proposition #prop:dawes-building-descent title="Computing quotients of the Tits building"}
 
-Let $T$ be an even (@def:even-lattice) nondegenerate (@def:polarization) lattice of signature (@def:signature) $(2,n)$, and for a subgroup $G\leq\Orth^+(T\tensor\QQ)$ let $G\backslash\mathcal B(T)$ be the quotient by $G$ of the Tits building of @def:signature-two-tits-building.
+Let $T$ be an @{term:def:even-lattice/even} @{term:def:polarization/nondegenerate} lattice of @{term:def:signature} $(2,n)$, and for a subgroup $G\leq\Orth^+(T\tensor\QQ)$ let $G\backslash\mathcal B(T)$ be the quotient by $G$ of the @{term:def:signature-two-tits-building} of @def:signature-two-tits-building.
 
 1. If $G_1\leq G_2\leq\Orth^+(T\tensor\QQ)$ with $[G_2:G_1]<\infty$, then $G_1\backslash\mathcal B(T)$ is computable from $G_2\backslash\mathcal B(T)$ and a transversal of $G_2/G_1$ [@Daw22, Alg. 3.1].
 
@@ -174,14 +174,14 @@ Let $T$ be an even (@def:even-lattice) nondegenerate (@def:polarization) lattice
 
 ::: {.theorem #thm:sh23-enriques-moduli-groups title="The arithmetic groups of polarized Enriques moduli"}
 
-Let $\ten = U\oplus U(2)\oplus E_8(2)$, of signature (@def:signature) $(2,10)$.
-For a polarization (@def:numerical-polarization) $h$ of an Enriques surface (@def:enriques-surface), let $\Gamma_h^+\leq\Orth^+(\ten)$ be the arithmetic group (@def:arithmetic-group) with $\mathcal M_{\En,h} = \Gamma_h^+\backslash\mathcal D_{\ten}$ [@SH23, §2, (5)].
+Let $\ten = U\oplus U(2)\oplus E_8(2)$, of @{term:def:signature} $(2,10)$.
+For a polarization (@def:numerical-polarization) $h$ of an @{term:def:enriques-surface}, let $\Gamma_h^+\leq\Orth^+(\ten)$ be the @{term:def:arithmetic-group} with $\mathcal M_{\En,h} = \Gamma_h^+\backslash\mathcal D_{\ten}$ [@SH23, §2, (5)].
 
 1. The groups $\Gamma_h^+$ fall into exactly $87$ conjugacy classes [@SH23, Thm. 3.5].
 
-2. Every moduli space $\mathcal M_{\En,h}$ is dominated by a moduli space of polarized Enriques surfaces of degree (@def:graded-object) (@def:numerical-polarization) $1240$ [@SH23, §3.4].
+2. Every moduli space $\mathcal M_{\En,h}$ is dominated by a moduli space of polarized @{term:def:enriques-surface/enriques-surfaces} of degree (@def:graded-object) (@def:numerical-polarization) $1240$ [@SH23, §3.4].
 
-3. The $0$- and $1$-dimensional cusps of $\mathcal M_{\En,h}$ are the $\Gamma_h^+$-orbits of primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) lines and planes of $\ten$, and $\Gamma_h^+\backslash\mathcal B(\ten)$ is computed for every $h$ [@SH23, §3.6, Tables 1 and 2].
+3. The $0$- and $1$-dimensional cusps of $\mathcal M_{\En,h}$ are the $\Gamma_h^+$-orbits of @{term:def:primitive-embedding/primitive} @{term:def:orthogonal-complement/isotropic} lines and planes of $\ten$, and $\Gamma_h^+\backslash\mathcal B(\ten)$ is computed for every $h$ [@SH23, §3.6, Tables 1 and 2].
 :::
 
 ::: {.corollary #cor:sh23-full-preimage-positive-comparison title="Full discriminant preimages compute the polarized Enriques cusp orbits"}
@@ -194,12 +194,12 @@ and
 $$
 \Gamma_h^+\backslash\mathcal F_{1,2}(\ten)\longrightarrow\Gamma_h\backslash\mathcal F_{1,2}(\ten)
 $$
-are bijections, where $\mathcal I_k$ denotes primitive totally isotropic rank-$k$ sublattices and $\mathcal F_{1,2}$ their incident flags. Moreover $\rho(\Gamma_h^+)=\rho(\Gamma_h)=M_h$. Thus a public computation using the *full* discriminant preimage $\Gamma_h$ can be compared to the $\Gamma_h^+$ cusp tables of [@SH23, §3.6] without an additional factor of two, provided the finite image is the **actual** polarization-family image $M_h$ rather than a stabilizer (@def:group-orbit) of one discriminant class (@def:lattice-discriminant-class).
+are bijections, where $\mathcal I_k$ denotes primitive totally isotropic rank-$k$ sublattices and $\mathcal F_{1,2}$ their incident flags. Moreover $\rho(\Gamma_h^+)=\rho(\Gamma_h)=M_h$. Thus a public computation using the *full* discriminant preimage $\Gamma_h$ can be compared to the $\Gamma_h^+$ cusp tables of [@SH23, §3.6] without an additional factor of two, provided the finite image is the **actual** polarization-family image $M_h$ rather than a @{term:def:group-orbit/stabilizer} of one @{term:def:lattice-discriminant-class/discriminant-class}.
 
 :::
 
 ::: {.proof}
 
-Apply @cor:enriques-preimage-vs-positive with $N=\ten$ and $M=M_h$. Its first item gives the equality of finite images; its second gives the two orbit (@def:group-orbit) bijections for lines and planes and, by @thm:enriques-flag-witnesses, for flags. The hypothesis that the group is the full discriminant preimage is essential: the argument uses the spinor-negative elements of $\ker\rho$ in every object stabilizer, and therefore does not apply to an arbitrary proper subgroup with the same finite image. The same distinction prevents replacing $M_h$ by a single-class stabilizer when forming the public arithmetic group (@def:arithmetic-group).
+Apply @cor:enriques-preimage-vs-positive with $N=\ten$ and $M=M_h$. Its first item gives the equality of finite images; its second gives the two @{term:def:group-orbit/orbit} bijections for lines and planes and, by @thm:enriques-flag-witnesses, for flags. The hypothesis that the group is the full discriminant preimage is essential: the argument uses the spinor-negative elements of $\ker\rho$ in every object stabilizer, and therefore does not apply to an arbitrary proper subgroup with the same finite image. The same distinction prevents replacing $M_h$ by a single-class stabilizer when forming the public @{term:def:arithmetic-group}.
 
 :::

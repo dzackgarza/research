@@ -16,7 +16,7 @@ $$
 \in
 \mathbf{Cat}_{\infty,\infty}
 $$
-be the internal hom of @def:internal-hom, and let
+be the @{term:def:closed-monoidal/internal-hom} of @def:internal-hom, and let
 $$
 \operatorname{Equiv}(C, D)
 \hookrightarrow
@@ -69,7 +69,7 @@ $$
 \qquad
 F\longmapsto(F(0),F(1)),
 $$
-and the fiber of $\ev_{0,1}$ over $(C,D)$ is the higher category of adjoint-equivalence data from $C$ to $D$.
+and the fiber of $\ev_{0,1}$ over $(C,D)$ is the @{term:def:higher-category} of adjoint-equivalence data from $C$ to $D$.
 Sending such data to its underlying functor $F(u)$ gives a map from that fiber to $\operatorname{Equiv}(C,D)$ whose fiber over a functor is the space of adjoint-equivalence structures on it, which by @sec-inverse-data is contractible for an equivalence and empty otherwise.
 The two presentations of $\operatorname{Equiv}(C,D)$ may therefore be used interchangeably, and $\operatorname{Way}$, $Q$, and $Q^0$ may be computed from either.
 
@@ -81,17 +81,17 @@ The construction $\widetilde{\operatorname{Eq}}$ of @sec-equality-predicate inhe
 
 - $\widetilde{\operatorname{Eq}}(C,D)$ implies $\widetilde{\operatorname{Eq}}(D,C)$, given that $\operatorname{Way}$ is closed under inverses, which exchanges the two endpoint maps $\bar s$ and $\bar t$.
 
-- $\widetilde{\operatorname{Eq}}(C,D)$ and $\widetilde{\operatorname{Eq}}(D,E)$ imply $\widetilde{\operatorname{Eq}}(C,E)$, given that $\operatorname{Way}$ is closed under composition.
+- $\widetilde{\operatorname{Eq}}(C,D)$ and $\widetilde{\operatorname{Eq}}(D,E)$ imply $\widetilde{\operatorname{Eq}}(C,E)$, given that $\operatorname{Way}$ is @{term:def:closed-under-composition/closed-under-composition}.
 
-For the slice presentation of @sec-equality-universe all three conditions hold, since equivalences over $W$ contain the identities and are closed under composition and inverses.
+For the slice presentation of @sec-equality-universe all three conditions hold, since equivalences over $W$ contain the identities and are @{term:def:closed-under-composition/closed-under-composition} and inverses.
 
 $\widetilde{\operatorname{Eq}}(C,D)$ implies $C\simeq D$, since a point of $Q^0(C,D)$ lies over a point of $\operatorname{Equiv}(C,D)$.
 The converse fails: an equivalence $C\to D$ whose image under $(\bar s,\bar t)$ misses the component of $(\id_C,\id_D)$ contributes no point of $Q^0$.
-If $C$ and $D$ are both terminal objects of the same category of cones, or more generally both satisfy a universal property that determines them up to a unique isomorphism, then the comparison between them is the unique one and $Q^0(C,D)\simeq*$.
+If $C$ and $D$ are both @{term:def:initial-terminal/terminal-objects} of the same category of cones, or more generally both satisfy a universal property that determines them up to a unique isomorphism, then the comparison between them is the unique one and $Q^0(C,D)\simeq*$.
 
 ## Over an equality-bearing universe {#sec-equality-universe}
 
-Which identifications *count* is fixed by placing the objects over a higher category $W$, with $p_C \colon C \to W$ and $p_D \colon D \to W$, and taking $\operatorname{Way}(C, D)$ to be the equivalences in the slice $\mathbf{Cat}_{\infty,\infty}/W$.
+Which identifications *count* is fixed by placing the objects over a @{term:def:higher-category} $W$, with $p_C \colon C \to W$ and $p_D \colon D \to W$, and taking $\operatorname{Way}(C, D)$ to be the equivalences in the slice $\mathbf{Cat}_{\infty,\infty}/W$.
 Such an equivalence lifts $\id_W$.
 
 ::: {.question #qst:canonical-equality-universe title="What determines which equivalences count as ways to identify two objects?"}
@@ -102,5 +102,5 @@ The equality predicate of @sec-equality-predicate depends on that subcategory.
 ## Truncation to propositional equality {#sec-equality-reduction}
 
 The homotopy-type functor $\Pi_\infty \colon \mathbf{Cat}_{\infty,\infty} \to \mathcal S = \mathbf{Types}$ (@def:core) strictly loses data.
-For $1$-categories (sets, rings, modules, algebras, lattices), the equality above truncates to the definitional equality of @def:equality-of-objects, so that $\sqrt 2 = \sqrt{1 + 1}$ holds without an infinite tower of coherence obligations.
+For $1$-categories (sets, rings, modules, algebras, lattices), the equality above truncates to the @{term:def:equality-of-objects} of @def:equality-of-objects, so that $\sqrt 2 = \sqrt{1 + 1}$ holds without an infinite tower of coherence obligations.
 The truncation loses information exactly at the identification of points carrying nontrivial automorphisms — inertia or stabilizers on a stack.

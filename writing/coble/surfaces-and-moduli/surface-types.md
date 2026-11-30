@@ -2,44 +2,44 @@
 
 All surfaces are over $\CC$.
 
-::: {.definition #def:smooth-projective-surface title="Smooth projective surface" defines="smooth projective surface; nonsingular projective surface"}
+::: {.definition #def:smooth-projective-surface title="Smooth projective surface" defines="smooth projective surface; nonsingular projective surface; smooth-projective-surfaces|smooth projective surfaces"}
 
-A *smooth projective surface* is a nonsingular projective variety (@def:projective-variety) of dimension $2$ over $\CC$ [@Har77, Ch. V, Sect. 1].
+A @{term:def:smooth-projective-surface} is a nonsingular @{term:def:projective-variety} of dimension $2$ over $\CC$ [@Har77, Ch. V, Sect. 1].
 :::
 
-::: {.definition #def:complete-linear-system title="Complete linear system" defines="complete linear system"}
+::: {.definition #def:complete-linear-system title="Complete linear system" defines="complete linear system; complete-linear-systems|complete linear systems"}
 
-Let $X$ be a smooth projective variety (@def:projective-variety) and $D_0$ a divisor on $X$.
-The *complete linear system* $|D_0|$ is the set of all effective divisors linearly equivalent to $D_0$ [@Har77, Ch. II, Sect. 7, definition before Lem. 7.8].
+Let $X$ be a smooth @{term:def:projective-variety} and $D_0$ a divisor on $X$.
+The @{term:def:complete-linear-system} $|D_0|$ is the set of all effective divisors linearly equivalent to $D_0$ [@Har77, Ch. II, Sect. 7, definition before Lem. 7.8].
 :::
 
 ::: {.definition #def:linear-system-divisors title="Linear system of divisors" defines="linear system of divisors; linear system"}
-A *linear system* on a smooth projective variety $X$ is a projective linear subspace of a complete linear system (@def:complete-linear-system). Its members are the zero divisors of nonzero sections in a fixed vector subspace of $H^0(X,\OO_X(D_0))$, up to scalar [@Har77, Ch. II, Sect. 7, linear systems].
+A @{term:def:linear-system-divisors/linear-system} on a smooth @{term:def:projective-variety} $X$ is a projective linear subspace of a @{term:def:complete-linear-system}. Its members are the zero divisors of nonzero sections in a fixed vector subspace of $H^0(X,\OO_X(D_0))$, up to scalar [@Har77, Ch. II, Sect. 7, linear systems].
 :::
 
-::: {.definition #def:base-point-linear-system title="Base point of a linear system" defines="base point of a linear system"}
-A *base point* of a linear system (@def:linear-system-divisors) on $X$ is a point $P\in X$ in the support of every divisor of the system [@Har77, Ch. II, Sect. 7, Lem. 7.8].
+::: {.definition #def:base-point-linear-system title="Base point of a linear system" defines="base point of a linear system; base-point|base point; base-points|base points"}
+A @{term:def:base-point-linear-system/base-point} of a @{term:def:linear-system-divisors/linear-system} on $X$ is a point $P\in X$ in the support of every divisor of the system [@Har77, Ch. II, Sect. 7, Lem. 7.8].
 :::
 
-::: {.definition #def:base-point-free-linear-system title="Base-point-free linear system" defines="base-point-free linear system"}
-A linear system is *base-point-free* if it has no base point (@def:base-point-linear-system) [@Har77, Ch. II, Sect. 7, Lem. 7.8].
+::: {.definition #def:base-point-free-linear-system title="Base-point-free linear system" defines="base-point-free linear system; base-point-free|base-point-free"}
+A linear system is @{term:def:base-point-free-linear-system/base-point-free} if it has no @{term:def:base-point-linear-system/base-point}&#32;[@Har77, Ch. II, Sect. 7, Lem. 7.8].
 :::
 
-::: {.definition #def:pullback-of-divisor title="Pullback of a divisor" defines="pullback of a divisor; inverse image of a divisor"}
+::: {.definition #def:pullback-of-divisor title="Pullback of a divisor" defines="pullback of a divisor; inverse image of a divisor; pullback|pullback"}
 
 Let $f\colon S\to X$ be a morphism of smooth varieties.
 The inverse image of an invertible sheaf gives a homomorphism $f^*\colon\Pic X\to\Pic S$.
-If $f$ is surjective, the *pullback (@def:pullback-square)* $f^*D$ of a divisor $D$ on $X$ is the divisor on $S$ with $f^*\OO_X(D)=\OO_S(f^*D)$ [@Bea96, Fact I.1].
+If $f$ is surjective, the @{term:def:pullback-of-divisor/pullback} $f^*D$ of a divisor $D$ on $X$ is the divisor on $S$ with $f^*\OO_X(D)=\OO_S(f^*D)$ [@Bea96, Fact I.1].
 :::
 
-::: {.definition #def:degree-line-bundle-curve title="Degree of a line bundle on a proper curve" defines="degree of a line bundle on a proper curve"}
-For a proper curve $C$ over a field and an invertible sheaf $L$ on $C$, its *degree* is $\deg L=\chi(C,L)-\chi(C,\OO_C)$ [@stacks-0AYR].
+::: {.definition #def:degree-line-bundle-curve title="Degree of a line bundle on a proper curve" defines="degree of a line bundle on a proper curve; degree|degree"}
+For a proper curve $C$ over a field and an invertible sheaf $L$ on $C$, its @{term:def:degree-line-bundle-curve/degree} is $\deg L=\chi(C,L)-\chi(C,\OO_C)$ [@stacks-0AYR].
 :::
 
-::: {.definition #def:intersection-number-divisor-curve title="Intersection number of a divisor and a curve" defines="intersection number of a divisor and a curve; $D\cdot C$"}
+::: {.definition #def:intersection-number-divisor-curve title="Intersection number of a divisor and a curve" defines="intersection number of a divisor and a curve; $D\cdot C$; intersection-number|intersection number"}
 
-Let $S$ be a smooth projective surface (@def:smooth-projective-surface), $C\subset S$ a nonsingular irreducible curve, and $D$ a divisor on $S$.
-The *intersection number* $D\cdot C$ is the degree (@def:degree-line-bundle-curve) of the restriction of the line bundle $\OO_S(D)$ to $C$:
+Let $S$ be a @{term:def:smooth-projective-surface}, $C\subset S$ a nonsingular irreducible curve, and $D$ a divisor on $S$.
+The @{term:def:intersection-number-divisor-curve/intersection-number} $D\cdot C$ is the degree (@def:degree-line-bundle-curve) of the restriction of the line bundle $\OO_S(D)$ to $C$:
 $$
 D\cdot C=\deg\bigl(\OO_S(D)|_C\bigr)
 $$
@@ -47,7 +47,7 @@ $$
 :::
 
 ::: {.lemma #lem:intersection-linear-equivalence title="Intersection with a curve respects linear equivalence"}
-On a smooth projective surface, linearly equivalent divisors $D$ and $D'$ have equal intersection numbers (@def:intersection-number-divisor-curve) with any nonsingular irreducible curve $C$.
+On a @{term:def:smooth-projective-surface}, linearly equivalent divisors $D$ and $D'$ have equal intersection numbers (@def:intersection-number-divisor-curve) with any nonsingular irreducible curve $C$.
 :::
 
 ::: {.proof}
@@ -55,7 +55,7 @@ Linear equivalence gives $\OO_S(D)\cong\OO_S(D')$ [@Har77, Ch. II, Prop. 6.13]. 
 :::
 
 ::: {.lemma #lem:intersection-additive-divisor title="Additivity in the divisor"}
-Fix a nonsingular irreducible curve $C$ on a smooth projective surface $S$. The map $D\mapsto D\cdot C$ (@def:intersection-number-divisor-curve) is a homomorphism from the divisor group of $S$ to $\ZZ$.
+Fix a nonsingular irreducible curve $C$ on a @{term:def:smooth-projective-surface} $S$. The map $D\mapsto D\cdot C$ (@def:intersection-number-divisor-curve) is a homomorphism from the divisor group of $S$ to $\ZZ$.
 :::
 
 ::: {.proof}
@@ -63,7 +63,7 @@ The identity $\OO_S(D+E)\cong\OO_S(D)\otimes\OO_S(E)$ [@Har77, Ch. II, Prop. 6.1
 :::
 
 ::: {.lemma #lem:intersection-disjoint-curves title="Intersection of disjoint curves"}
-Let $B,C$ be disjoint nonsingular irreducible curves on a smooth projective surface $S$. Then $B\cdot C=0$ (@def:intersection-number-divisor-curve).
+Let $B,C$ be disjoint nonsingular irreducible curves on a @{term:def:smooth-projective-surface} $S$. Then $B\cdot C=0$ (@def:intersection-number-divisor-curve).
 :::
 
 ::: {.proof}
@@ -72,95 +72,97 @@ The canonical section of $\OO_S(B)$ vanishes precisely on $B$ [@stacks-01X0], so
 
 ::: {.definition #def:strict-transform title="Strict transform" defines="strict transform; proper transform"}
 
-Let $\pi\colon\widetilde X\to X$ be the blow-up of $X$ along a closed subscheme (@def:closed-subscheme) with exceptional locus $E$, and let $Y\subset X$ be a closed subvariety (@def:closed-subvariety).
-The *strict transform* $\widetilde Y$ of $Y$ is the closure of $\pi^{-1}(Y\setminus\pi(E))$ in $\widetilde X$ [@Har77, Ch. II, Sect. 7, Def. 7.15 and Ex. 7.15.1].
+Let $\pi\colon\widetilde X\to X$ be the blow-up of $X$ along a @{term:def:closed-subscheme} with exceptional locus $E$, and let $Y\subset X$ be a @{term:def:closed-subvariety}.
+The @{term:def:strict-transform} $\widetilde Y$ of $Y$ is the closure of $\pi^{-1}(Y\setminus\pi(E))$ in $\widetilde X$ [@Har77, Ch. II, Sect. 7, Def. 7.15 and Ex. 7.15.1].
 :::
 
 ::: {.definition #def:resolution-of-base-points-of-a-pencil title="Resolution of the base points of a pencil" defines="resolution of base points of a pencil; elimination of indeterminacy"}
 
-Let $P$ be a pencil on a smooth projective surface (@def:smooth-projective-surface), that is, a linear system of dimension $1$ with no fixed component, defining a rational map $\varphi\colon S\dashrightarrow\PP^1$.
+The @{term:def:resolution-of-base-points-of-a-pencil} is the following procedure for a pencil.
+
+Let $P$ be a pencil on a @{term:def:smooth-projective-surface}, that is, a linear system of dimension $1$ with no fixed component, defining a rational map $\varphi\colon S\dashrightarrow\PP^1$.
 A *resolution of the base points (@def:base-point-linear-system)* of $P$ is a composite $\eta\colon S'\to S$ of finitely many blow-ups at base points, together with a morphism $f\colon S'\to\PP^1$ such that $f=\varphi\circ\eta$ [@Bea96, Thm. II.7].
 :::
 
-::: {.definition #def:degree-of-plane-pencil title="Degree of a pencil of plane curves" defines="degree of a pencil of curves; pencil of plane curves of degree $d$"}
+::: {.definition #def:degree-of-plane-pencil title="Degree of a pencil of plane curves" defines="degree of a pencil of curves; pencil of plane curves of degree $d$; degree|degree"}
 
-A *pencil of plane curves of degree (@def:graded-object) $d$* is a pencil (@def:resolution-of-base-points-of-a-pencil) in $\PP^2$ of curves $\lambda F+\mu G=0$ with $F,G$ forms of degree $d$; the integer $d$ is its *degree* [@CD89, §5.6, on Halphen pencils].
+A *pencil of plane curves of degree (@def:graded-object) $d$* is a pencil (@def:resolution-of-base-points-of-a-pencil) in $\PP^2$ of curves $\lambda F+\mu G=0$ with $F,G$ forms of degree $d$; the integer $d$ is its @{term:def:degree-of-plane-pencil/degree}&#32;[@CD89, §5.6, on Halphen pencils].
 :::
 
 ::: {.definition #def:cremona-equivalence-of-sextics title="Cremona equivalence of nodal sextics" defines="Cremona equivalence of plane models; Cremona equivalent; Cremona equivalence class"}
 
-Two irreducible sextic curves $C$ and $C'$ in $\PP^2$ with nodes are *Cremona equivalent* if there is a Cremona transformation $T$ whose fundamental points are among the nodes of $C$ such that $T(C)=C'$ [@MS87, §7].
+Two irreducible sextic curves $C$ and $C'$ in $\PP^2$ with nodes are @{term:def:cremona-equivalence-of-sextics/cremona-equivalent} if there is a Cremona transformation $T$ whose fundamental points are among the nodes of $C$ such that $T(C)=C'$ [@MS87, §7].
 :::
 
-::: {.definition #def:nodal-k3-surface title="Nodal K3 surface" defines="nodal K3 surface; nodal $K3$ surface"}
+::: {.definition #def:nodal-k3-surface title="Nodal K3 surface" defines="nodal K3 surface; nodal $K3$ surface; nodal-k3-surfaces|nodal K3 surfaces"}
 
-A *nodal K3 surface* is a K3 surface (@def:k3-surface) having a node, that is, a unique $A_1$ singularity (@def:ordinary-double-point); its desingularization contains the exceptional curve over the node [@Mez21, Rem. 4.3.9 and §4.5].
+A @{term:def:nodal-k3-surface} is a @{term:def:k3-surface/k3-surface} having a node, that is, a unique @{term:def:ordinary-double-point/a-1-singularity}; its desingularization contains the exceptional curve over the node [@Mez21, Rem. 4.3.9 and §4.5].
 :::
 
-::: {.definition #def:relatively-minimal-fibration title="Relatively minimal fibration" defines="relatively minimal fibration"}
+::: {.definition #def:relatively-minimal-fibration title="Relatively minimal fibration" defines="relatively minimal fibration; relatively-minimal|relatively minimal"}
 
-A fibration $f\colon X\to B$ from a smooth surface is *relatively minimal* if no fibre contains a $(-1)$-curve [@BHPV04, Ch. III, Sect. 8].
+A fibration $f\colon X\to B$ from a smooth surface is @{term:def:relatively-minimal-fibration/relatively-minimal} if no fibre contains a $(-1)$-curve [@BHPV04, Ch. III, Sect. 8].
 :::
 
-::: {.definition #def:multiple-fibre title="Multiple fibre" defines="multiple fibre; multiple fibre of an elliptic fibration"}
+::: {.definition #def:multiple-fibre title="Multiple fibre" defines="multiple fibre; multiple fibre of an elliptic fibration; multiple-fibres|multiple fibres"}
 
 Let $f\colon X\to B$ be a fibration from a smooth surface.
-A singular fibre $X_s=\sum n_iC_i$ is a *multiple fibre* of multiplicity $n$ if $n=\gcd\{n_i\}>1$.
+A singular fibre $X_s=\sum n_iC_i$ is a @{term:def:multiple-fibre} of multiplicity $n$ if $n=\gcd\{n_i\}>1$.
 Then $X_s=n\cdot F$ for an effective divisor $F$ [@BHPV04, Ch. III, Sect. 8].
 :::
 
-::: {.definition #def:ordinary-double-point title="Ordinary double point" defines="ordinary double point; node of a surface; $A_1$ singularity"}
+::: {.definition #def:ordinary-double-point title="Ordinary double point" defines="ordinary double point; node of a surface; $A_1$ singularity; a-1-singularity|$A_1$ singularity; ordinary-double-points|ordinary double points"}
 
-An *ordinary double point* of a surface is the singularity of type $A_1$, with local equation
+An @{term:def:ordinary-double-point} of a surface is the singularity of type $A_1$, with local equation
 $$
 x^2+y^2+z^2=0
 $$
 [@Dol12, Thm. 8.2.28 for $n=1$; @BHPV04, Ch. VIII, Sect. 16].
 :::
 
-::: {.definition #def:minimal-resolution-of-surface-singularity title="Minimal resolution of a surface singularity" defines="minimal resolution of a surface singularity; minimal resolution"}
+::: {.definition #def:minimal-resolution-of-surface-singularity title="Minimal resolution of a surface singularity" defines="minimal resolution of a surface singularity; minimal resolution; minimal|minimal"}
 
-A resolution of singularities $\pi\colon Y\to X$ of a normal surface $X$ is *minimal* if $\pi$ contracts no $(-1)$-curve of $Y$; every normal surface has a unique minimal resolution [@BHPV04, Ch. III, Sect. 6, Thm. 6.2].
+A resolution of singularities $\pi\colon Y\to X$ of a normal surface $X$ is @{term:def:minimal-resolution-of-surface-singularity/minimal} if $\pi$ contracts no $(-1)$-curve of $Y$; every normal surface has a unique minimal resolution [@BHPV04, Ch. III, Sect. 6, Thm. 6.2].
 :::
 
-::: {.definition #def:degree-of-del-pezzo-surface title="Degree of a del Pezzo surface" defines="degree of a del Pezzo surface; del Pezzo surface"}
+::: {.definition #def:degree-of-del-pezzo-surface title="Degree of a del Pezzo surface" defines="degree of a del Pezzo surface; del Pezzo surface; del-pezzo-surfaces|del Pezzo surfaces"}
 
-A *del Pezzo surface* is a normal surface $S$ whose canonical sheaf $\omega_S$ is invertible, with $\omega_S^{-1}$ ample and all singularities rational double points [@Dol12, Def. 8.1.12].
+A @{term:def:degree-of-del-pezzo-surface/del-pezzo-surface} is a normal surface $S$ whose canonical sheaf $\omega_S$ is invertible, with $\omega_S^{-1}$ ample and all singularities rational double points [@Dol12, Def. 8.1.12].
 Its *degree (@def:graded-object)* is the self-intersection number $d=K_S^2$ [@Dol12, Def. 8.1.16].
 :::
 
 ::: {.definition #def:index-of-log-del-pezzo-surface title="Index of a log del Pezzo surface" defines="index of a log del Pezzo surface; log del Pezzo surface; log del Pezzo surface of index $\leq 2$; log del Pezzo pair of index $2$; del Pezzo surface with boundary of index $\leq 2$"}
 
-A complete algebraic surface $Z$ with log terminal singularities is a *log del Pezzo surface* if its anticanonical divisor $-K_Z$ is ample. The *index (@def:index)* of a point $z\in Z$ is the minimal positive integer $i$ for which $iK_Z$ is a Cartier divisor in a neighbourhood of $z$ [@AN06, §0.1]. For a resolution of singularities $\pi\colon Y\to Z$ with $K_Y=\pi^*K_Z+\sum\alpha_iF_i$, the least common multiple of the denominators of the $\alpha_i$ is the *index* of $Z$ [@AN06, §1.1].
-A del Pezzo surface (@def:degree-of-del-pezzo-surface) with boundary $(Y,C)$ has *index $\leq 2$* if $-2(K_Y+C)$ is an ample Cartier divisor [@AT17, Lem. 2.3].
+A complete algebraic surface $Z$ with log terminal singularities is a @{term:def:index-of-log-del-pezzo-surface/log-del-pezzo-surface} if its anticanonical divisor $-K_Z$ is ample. The @{term:def:index} of a point $z\in Z$ is the minimal positive integer $i$ for which $iK_Z$ is a Cartier divisor in a neighbourhood of $z$ [@AN06, §0.1]. For a resolution of singularities $\pi\colon Y\to Z$ with $K_Y=\pi^*K_Z+\sum\alpha_iF_i$, the least common multiple of the denominators of the $\alpha_i$ is the *index* of $Z$ [@AN06, §1.1].
+A @{term:def:degree-of-del-pezzo-surface/del-pezzo-surface} with boundary $(Y,C)$ has *index $\leq 2$* if $-2(K_Y+C)$ is an ample Cartier divisor [@AT17, Lem. 2.3].
 :::
 
 ::: {.definition #def:index-of-calabi-yau-pair title="Index of a Calabi–Yau pair" defines="index of a Calabi–Yau pair; index of a CY pair; index of an anticanonical pair; Calabi–Yau pair; CY pair"}
 
-A projective slc pair (@def:demi-normal-slc) $(X,\Delta)$ is *CY* if $K_X+\Delta\sim_{\mathbb Q}0$. The *index* of a CY pair $(X,\Delta)$ is the smallest positive integer $N$ such that $N(K_X+\Delta)\sim0$ [@ABB+23, Def. 2.1].
+A projective slc pair (@def:demi-normal-slc) $(X,\Delta)$ is *CY* if $K_X+\Delta\sim_{\mathbb Q}0$. The *index* of a @{term:def:index-of-calabi-yau-pair/cy-pair} $(X,\Delta)$ is the smallest positive integer $N$ such that $N(K_X+\Delta)\sim0$ [@ABB+23, Def. 2.1].
 :::
 
 ::: {.definition #def:complete-intersection-variety title="Complete intersection" defines="complete intersection; strict complete intersection"}
 
-A variety $Y\subset\PP^n$ of dimension $r$ is a (strict) *complete intersection* if its homogeneous ideal $I(Y)$ can be generated by $n-r$ elements, the codimension of $Y$ [@Har77, Ch. I, Ex. 2.17].
+A variety $Y\subset\PP^n$ of dimension $r$ is a (strict) @{term:def:complete-intersection-variety} if its homogeneous ideal $I(Y)$ can be generated by $n-r$ elements, the codimension of $Y$ [@Har77, Ch. I, Ex. 2.17].
 :::
 
-::: {.definition #def:nondegenerate-projective-variety title="Nondegenerate projective variety" defines="nondegenerate projective variety; nondegenerate variety"}
+::: {.definition #def:nondegenerate-projective-variety title="Nondegenerate projective variety" defines="nondegenerate projective variety; nondegenerate variety; nondegenerate|nondegenerate"}
 
-A variety $X\subset\PP^n$ is *nondegenerate (@def:polarization)* if it spans $\PP^n$, that is, if $X$ is contained in no hyperplane [@Har92, Lecture 11].
+A variety $X\subset\PP^n$ is @{term:def:nondegenerate-projective-variety/nondegenerate} if it spans $\PP^n$, that is, if $X$ is contained in no hyperplane [@Har92, Lecture 11].
 :::
 
 ## Kodaira dimension and minimal surfaces
 
-For a smooth projective surface $S$, put $P_m(S)=h^0(S,mK_S)$.
+For a @{term:def:smooth-projective-surface} $S$, put $P_m(S)=h^0(S,mK_S)$.
 Its Kodaira dimension is the largest dimension of the image of a
 pluricanonical rational map $\varphi_{|mK_S|}$, or $-\infty$ if all
 $P_m$ vanish [@Bea96, Definition VII.1]. Equivalently it measures the
 growth of the nonzero plurigenera. The growth must be taken along
-sufficiently divisible degrees: on an Enriques surface $P_m$ is zero
+sufficiently divisible degrees: on an @{term:def:enriques-surface} $P_m$ is zero
 for odd $m$ and one for even $m$.
 
-The minimal smooth projective surfaces fall into the following classes
+The minimal @{term:def:smooth-projective-surface/smooth-projective-surfaces} fall into the following classes
 [@Bea96, Chapters III, VII–X].
 
 | Kodaira dimension | Minimal models |
@@ -172,7 +174,7 @@ The minimal smooth projective surfaces fall into the following classes
 
 Here a ruled surface is birational to $C\times\PP^1$; the rational
 case has $C\cong\PP^1$. Among ruled surfaces, $\mathbb F_1$ is not
-minimal. A smooth projective surface is ruled if and only if $P_{12}=0$;
+minimal. A @{term:def:smooth-projective-surface} is ruled if and only if $P_{12}=0$;
 in particular, $p_g=0$ and $q\geq2$ imply ruledness
 [@Bea96, Chapters V–VI]. Classification by Kodaira dimension separates
 birational types; it does not determine an individual surface or its
@@ -184,7 +186,7 @@ For compact complex surfaces the classification is broader. There are
 nonprojective complex tori and K3 surfaces, non-Kähler Kodaira surfaces
 of Kodaira dimension zero, and class VII surfaces of Kodaira dimension
 $-\infty$ [@BHPV04, Chapter VI]. These analytic surfaces are distinct
-from the smooth projective surfaces considered in the rest of this chapter.
+from the @{term:def:smooth-projective-surface/smooth-projective-surfaces} considered in the rest of this chapter.
 
 Kodaira dimension one does not prevent endomorphisms of degree greater
 than one. If $E$ is an elliptic curve and $C$ has genus at least two,
@@ -208,9 +210,9 @@ points. Smoothness is essential to this line count.
 
 ## $K3$ surfaces
 
-::: {.definition #def:k3-surface title="K3 surface" defines="$K3$ surface; $q(X)$"}
+::: {.definition #def:k3-surface title="K3 surface" defines="$K3$ surface; $q(X)$; k3-surface|K3 surface"}
 
-A *$K3$ surface* is a smooth, projective, geometrically integral surface $X$ over $k = \CC$ such that its canonical bundle is trivial,
+A @{term:def:k3-surface} is a smooth, projective, geometrically integral surface $X$ over $k = \CC$ such that its canonical bundle is trivial,
 $$
 \omega_X \cong \OO_X
 \qquad\text{(equivalently } K_X\sim 0\text{)},
@@ -237,18 +239,18 @@ $$
 \lkt = U^3 \oplus E_8^{2} = \latII_{3, 19}
 ,
 $$
-the orthogonal direct sum of three hyperbolic planes (@def:hyperbolic-plane) and two copies of the negative-definite $E_8$ lattice of @def:lattice-En.
-It is even, unimodular, of signature (@def:signature) $(3, 19)$ [@Huy16, Prop. 1.3.5].
+the orthogonal direct sum of three @{term:def:hyperbolic-plane/hyperbolic-planes} and two copies of the negative-definite $E_8$ lattice of @def:lattice-En.
+It is even, unimodular, of @{term:def:signature} $(3, 19)$ [@Huy16, Prop. 1.3.5].
 :::
 
 ::: {#not:k3-lattice-e8-sign .notation title="Sign of $E_8$ in the K3 lattice" defines="$E_8(-1)$"}
 
-If $E_8$ denotes the positive-definite root lattice, the K3 lattice is written $U^3\oplus E_8(-1)^2$.
+If $E_8$ denotes the positive-definite root lattice, write @{term:not:k3-lattice-e8-sign} for its negative twist; the K3 lattice is written $U^3\oplus E_8(-1)^2$.
 :::
 
 ::: {.definition #def:marked-k3-surface title="Marked K3 surface" defines="marked $K3$ surface"}
 
-A *marked $K3$ surface* is a pair $(X, \varphi)$ of a $K3$ surface $X$ and an isometry
+A @{term:def:marked-k3-surface} is a pair $(X, \varphi)$ of a $K3$ surface $X$ and an isometry
 $$
 \varphi\colon H^2(X; \ZZ) \iso \lkt
 $$
@@ -257,7 +259,7 @@ $$
 
 ::: {.proposition #prop:k3-hodge-diamond title="Hodge diamond of a K3 surface"}
 
-The Hodge numbers (@def:polarized-integral-vhs) of a $K3$ surface are
+The @{term:def:polarized-integral-vhs/hodge-numbers} of a $K3$ surface are
 $$
 h^{0,0} = h^{2,2} = 1,
 \qquad
@@ -265,7 +267,7 @@ h^{1,1} = 20,
 \qquad
 h^{2,0} = h^{0,2} = 1,
 $$
-and all other Hodge numbers vanish [@Huy16, Sec. 1.2, (2.7)].
+and all other @{term:def:polarized-integral-vhs/hodge-numbers} vanish [@Huy16, Sec. 1.2, (2.7)].
 So the Hodge diamond is
 $$
 \begin{matrix}
@@ -280,7 +282,7 @@ and the second Betti number is $b_2(X)=1+20+1=22$.
 In particular $\chi(\OO_X)=1-0+1=2$ and
 $e(X)=1+22+1=24$. Noether's formula gives
 $c_2(X)=12\chi(\OO_X)-K_X^2=24$.
-The intersection form has signature (@def:signature) $3-19=-16$.
+The intersection form has @{term:def:signature} $3-19=-16$.
 :::
 
 ::: {.proof}
@@ -289,7 +291,7 @@ For a complex K3 surface $X$, connectedness gives $h^{0,0}=1$, triviality of $K_
 :::
 
 The nowhere-vanishing holomorphic two-form on a K3 surface is
-symplectic and contracts vector fields to one-forms, giving
+symplectic and contracts @{term:def:calculus-tangent/vector-fields} to one-forms, giving
 $T_X\simeq\Omega_X^1$. Since $h^{1,0}(X)=0$, it follows that
 $H^0(X,T_X)=0$: there are no holomorphic infinitesimal
 automorphisms. A complex K3 surface is simply connected
@@ -309,7 +311,7 @@ smooth intersection of three quadrics in $\PP^5$: in each case the
 sum of the defining degrees equals the dimension of the ambient
 projective space plus one. The standard cohomology sequence for a
 complete intersection gives $H^1(X,\OO_X)=0$, so each is a K3 surface
-[@Huy16, §1.2]. Their hyperplane classes have squares $4$, $6$ and
+[@Huy16, §1.2]. Their @{term:def:coble-polarization-classes/hyperplane-classes} have squares $4$, $6$ and
 $8$, respectively.
 A quartic equation in four variables has
 $h^0(\PP^3,\OO(4))=\binom{7}{4}=35$ coefficients. Projectivizing and
@@ -327,7 +329,7 @@ The minimal resolution of the quotient of an abelian surface by
 $a\mapsto-a$ is a Kummer K3 surface [@Huy16, §1.2].
 
 For a quartic $X\subset\PP^3$ containing a line $R$, let $H$ be its
-hyperplane class and $E=H-R$. The plane sections through $R$ give a
+@{term:def:coble-polarization-classes} and $E=H-R$. The plane sections through $R$ give a
 genus-one pencil $|E|$: $H^2=4$, $R^2=-2$, $H\cdot R=1$, hence
 $E^2=0$ and $H\cdot E=3$. The classes
 $L_k=H+(k-1)E$ then have
@@ -361,8 +363,8 @@ A projective K3 surface $X$ admits a genus-one fibration
 $X\to\PP^1$ if and only if $\NS(X)$ contains a nonzero class $v$
 with $v^2=0$. In the forward direction the fibre gives such a class.
 Conversely, Riemann--Roch makes one of $v,-v$ effective. Reflections
-in effective $(-2)$-classes move an effective primitive (@def:primitive-embedding) isotropic class (@def:descent-class)
-to the nef cone (@def:nef-cone); its complete linear system (@def:complete-linear-system) is a basepoint-free
+in effective $(-2)$-classes move an effective @{term:def:primitive-embedding/primitive} @{term:def:descent-class/isotropic-class}
+to the @{term:def:nef-cone}; its @{term:def:complete-linear-system} is a basepoint-free
 genus-one pencil [@Huy16, Prop. 11.1.3 and Rem. 8.2.13].
 The statement concerns a genus-one fibration. A section, which makes
 it Jacobian, is additional data.
@@ -370,7 +372,7 @@ it Jacobian, is additional data.
 
 ### Linear systems, curves, and positivity
 
-For a line bundle $L$ on a projective variety $X$, the base scheme of
+For a line bundle $L$ on a @{term:def:projective-variety} $X$, the base scheme of
 $|L|$ is cut out by the image of the evaluation map
 $H^0(X,L)\otimes\mathcal O_X\to L$. Its support is the intersection of
 the zero sets of all sections. Sections define a rational map
@@ -380,7 +382,7 @@ defines a morphism on all of $X$. A rational map may also extend after
 removing a fixed divisor, so regularity of the rational map alone is
 not a basepoint-freeness test. A basepoint-free *multiple* of $L$
 means that $L$ is semiample [@Huy16, §2.3].
-For a smooth complex projective variety in a projective embedding,
+For a smooth complex @{term:def:projective-variety} in a projective embedding,
 Bertini's theorem makes a general hyperplane section smooth; for a
 basepoint-free linear system the general member is smooth under the
 usual separability hypotheses [@Huy16, §2.3].
@@ -402,16 +404,16 @@ sequence and $K_X=0$ give $h^0(X,\mathcal O_X(C))=g+1$
 [@Huy16, §§2.1–2.2].
 
 An unpointed stable curve of genus at least two is a connected,
-complete nodal curve with finite automorphism group. Its nodes have
+complete nodal curve with finite @{term:def:endomorphism-monoid/automorphism-group}. Its nodes have
 completed local ring $\mathbb C[[x,y]]/(xy)$. A smooth proper genus-one
 curve over a base scheme becomes an elliptic curve when supplied with
 a section; the section is its group identity. This distinction also
 applies to the generic fibers of genus-one fibrations on surfaces.
 
 A line bundle is nef when its intersection with every integral curve
-is nonnegative. On a smooth projective surface, a nef line bundle is
-big exactly when its square is positive. The ample cone is the
-interior of the nef cone; on a K3 it is the component of the positive
+is nonnegative. On a @{term:def:smooth-projective-surface}, a nef line bundle is
+big exactly when its square is positive. The @{term:def:ample-cone} is the
+interior of the @{term:def:nef-cone}; on a K3 it is the component of the positive
 cone cut out by positive intersection with every smooth rational
 $(-2)$-curve. Thus a nef and big class may lie on a wall and need not
 be ample. Even on a K3, $|L|$ itself need not be basepoint-free for a
@@ -422,7 +424,7 @@ nonnegative intersection with each curve.
 The cone of effective curves $\mathrm{NE}(X)\subset N_1(X)_{\mathbb R}$
 is generated by classes of integral curves with nonnegative real
 coefficients. Its closure $\overline{\mathrm{NE}}(X)$ is the closed
-Mori cone; the nef cone in $N^1(X)_{\mathbb R}$ is its dual under
+Mori cone; the @{term:def:nef-cone} in $N^1(X)_{\mathbb R}$ is its dual under
 intersection. This separates a cone generated by actual curves from
 its possible limit rays.
 
@@ -458,25 +460,25 @@ of a positive line bundle $L$ by the Lefschetz $(1,1)$ theorem.
 Then $c_1(L)^2>0$, so $X$ is projective [@BHPV04, Ch. IV, Thm. 6.2].
 :::
 
-::: {.definition #def:enriques-surface title="Enriques surface" defines="Enriques surface; Enriques involution"}
+::: {.definition #def:enriques-surface title="Enriques surface" defines="Enriques surface; Enriques involution; enriques-surfaces|Enriques surfaces; enriques-involutions|Enriques involutions"}
 
-An *Enriques surface* is a non-rational algebraic surface $Z$ of Kodaira dimension $\kappa(Z) = 0$ for which
+An @{term:def:enriques-surface} is a non-rational algebraic surface $Z$ of Kodaira dimension $\kappa(Z) = 0$ for which
 $$
 h^1(\OO_Z) = h^2(\OO_Z) = 0
 $$
 and the canonical class $K_Z$ is a nontrivial $2$-torsion element of $\Pic(Z)$.
 
-Equivalently, $Z=X/\langle\iota\rangle$ for a $K3$ surface $X$ and a fixed-point-free involution $\iota$, called an *Enriques involution*.
+Equivalently, $Z=X/\langle\iota\rangle$ for a $K3$ surface $X$ and a fixed-point-free involution $\iota$, called an @{term:def:enriques-surface/enriques-involution}.
 :::
 
 ::: {.proposition #prop:enriques-minimal title="Enriques surfaces are minimal"}
 
-An Enriques surface contains no smooth rational curve of square $-1$.
+An @{term:def:enriques-surface} contains no smooth rational curve of square $-1$.
 :::
 
 ::: {.proof}
 
-Let $Z$ be an Enriques surface and let $E\subset Z$ be a smooth rational curve with $E^2 = -1$.
+Let $Z$ be an @{term:def:enriques-surface} and let $E\subset Z$ be a smooth rational curve with $E^2 = -1$.
 By adjunction, $K_Z\cdot E = 2g(E) - 2 - E^2 = -2 + 1 = -1$.
 By @def:enriques-surface, $2K_Z\sim 0$, so $2(K_Z\cdot E) = 0$ and $K_Z\cdot E = 0$.
 This is a contradiction.
@@ -484,19 +486,19 @@ This is a contradiction.
 
 ::: {.proposition #prop:enriques-universal-cover title="The K3 cover of an Enriques surface"}
 
-Let $Z$ be an Enriques surface.
+Let $Z$ be an @{term:def:enriques-surface}.
 Then $\pi_1(Z)\cong\ZZ/2\ZZ$, and the universal covering $X\to Z$ is a $K3$ surface [@BHPV04, Lemma VIII.15.1(ii)].
-Its deck group (@def:group) is $\langle\iota\rangle\cong\ZZ/2\ZZ$, where $\iota$ is the Enriques involution of @def:enriques-surface.
+Its deck @{term:def:group/group} is $\langle\iota\rangle\cong\ZZ/2\ZZ$, where $\iota$ is the @{term:def:enriques-surface/enriques-involution} of @def:enriques-surface.
 :::
 
 ::: {.proof}
 
-The Enriques surface in @def:enriques-surface is the quotient of a K3 surface $X$ by its fixed-point-free involution $\iota$. Over $\CC$ the quotient map is a connected topological covering of degree two. The K3 surface is simply connected, so this covering is universal, and its deck transformations are the identity and $\iota$. The fundamental group of the quotient is isomorphic to this deck group.
+The @{term:def:enriques-surface} in @def:enriques-surface is the quotient of a K3 surface $X$ by its fixed-point-free involution $\iota$. Over $\CC$ the quotient map is a connected topological covering of degree two. The K3 surface is simply connected, so this covering is universal, and its deck transformations are the identity and $\iota$. The fundamental group of the quotient is isomorphic to this deck group.
 :::
 
 ::: {.proposition #prop:enriques-cohomology title="Hodge numbers and cohomology of an Enriques surface"}
 
-Let $Z$ be an Enriques surface (@def:enriques-surface).
+Let $Z$ be an @{term:def:enriques-surface}.
 Then
 $$
 h^{1,0}(Z) = h^{0,1}(Z) = h^{2,0}(Z) = h^{0,2}(Z) = 0,
@@ -504,12 +506,12 @@ h^{1,0}(Z) = h^{0,1}(Z) = h^{2,0}(Z) = h^{0,2}(Z) = 0,
 h^{1,1}(Z) = 10
 $$
 [@BHPV04, Lemma VIII.15.1(i)], and $h^{0,0}(Z)=h^{2,2}(Z)=1$.
-The first Chern class is an isomorphism (@def:isomorphism-of-objects)
+The first Chern class is an @{term:def:isomorphism-of-objects/isomorphism}
 $$
 c_1\colon\Pic(Z) \iso H^2(Z; \ZZ) \cong \ZZ^{10}\oplus \ZZ/2\ZZ
 $$
 [@BHPV04, Prop. VIII.15.2].
-The intersection form on the torsion-free quotient of $H^2(Z;\ZZ)$ is isometric to the Enriques lattice $E_{10}=U\oplus E_8\iso\latII_{1,9}$, of signature (@def:signature) $(1,9)$, of @def:enriques-lattice [@BHPV04, Lemma VIII.15.1(iii)].
+The intersection form on the torsion-free quotient of $H^2(Z;\ZZ)$ is isometric to the @{term:def:enriques-lattice} $E_{10}=U\oplus E_8\iso\latII_{1,9}$, of @{term:def:signature} $(1,9)$, of @def:enriques-lattice [@BHPV04, Lemma VIII.15.1(iii)].
 :::
 
 ::: {.remark #rmk:enriques-even-lattice-not-spin title="An even free intersection lattice does not make an Enriques surface spin"}
@@ -525,10 +527,10 @@ theorem for closed smooth **spin** four-manifolds does not apply.
 
 ::: {.proposition #prop:enriques-cover-eigenlattices title="Eigenlattices of an Enriques involution"}
 
-Let $X\to Z$ be the $K3$ cover of an Enriques surface (@def:enriques-surface), with Enriques involution $\iota$.
+Let $X\to Z$ be the $K3$ cover of an @{term:def:enriques-surface}, with @{term:def:enriques-surface/enriques-involution} $\iota$.
 Then there is an isometry $\varphi\colon H^2(X;\ZZ)\iso\lkt$ with $\varphi\circ\iota^* = \Ien\circ\varphi$, for $\Ien$ as in @def:lattice-involutions-k3.
-The invariant sublattice of $H^2(X;\ZZ)$ under $\iota^*$ is isometric to $\sen = E_{10}(2)=U(2)\oplus E_8(2)$.
-Its orthogonal complement is isometric to $\ten = U\oplus U(2)\oplus E_8(2)$, of signature (@def:signature) $(2,10)$.
+The @{term:not:invariant-coinvariant-sublattices} of $H^2(X;\ZZ)$ under $\iota^*$ is isometric to $\sen = E_{10}(2)=U(2)\oplus E_8(2)$.
+Its orthogonal complement is isometric to $\ten = U\oplus U(2)\oplus E_8(2)$, of @{term:def:signature} $(2,10)$.
 :::
 
 ::: {.proof}
@@ -536,7 +538,7 @@ Its orthogonal complement is isometric to $\ten = U\oplus U(2)\oplus E_8(2)$, of
 Write $\lkt = E_8\oplus E_8\oplus U\oplus U\oplus U$ and let $\rho(x, y, z_1, z_2, z_3) = (y, x, -z_1, z_3, z_2)$.
 There is an isometry $\varphi\colon H^2(X;\ZZ)\iso\lkt$ with $\varphi\circ\iota^* = \rho\circ\varphi$ [@BHPV04, Lemma VIII.19.1].
 After the summands are put in the order $U\oplus U\oplus U\oplus E_8\oplus E_8$, the involution $\rho$ is $\Ien$ of @def:lattice-involutions-k3.
-So $\varphi$ maps the invariant and coinvariant sublattices of $\iota^*$ isometrically to $\sen$ and $\ten$, whose isometry classes and signatures are given in @prop:k3-cover-eigenlattices.
+So $\varphi$ maps the invariant and @{term:not:invariant-coinvariant-sublattices/coinvariant-sublattices} of $\iota^*$ isometrically to $\sen$ and $\ten$, whose isometry classes and signatures are given in @prop:k3-cover-eigenlattices.
 :::
 
 ::: {.proposition #prop:enriques-period-domain title="The Enriques period domain"}
@@ -545,27 +547,27 @@ Let
 $$
 \Omega_{\ten}\definedas\theset{[x]\in\PP(\ten\tensor\CC) \mid x\cdot x = 0,\ x\cdot\bar x > 0}
 $$
-be the type IV period domain (@def:hsd-period-domain) of $\ten$, with its two connected components.
+be the @{term:def:hsd-period-domain} of $\ten$, with its two connected components.
 Let $\Gamma^K_{\En} = \Orth(\ten)$, and let $\widetilde\Delta\subset\Omega_{\ten}$ be the union of the hyperplane sections $\alpha^\perp$ over the vectors $\alpha\in\ten$ with $\alpha^2 = -2$; these vectors form one $\Gamma^K_{\En}$-orbit.
-Then the points of $(\Omega_{\ten}\setminus\widetilde\Delta)/\Gamma^K_{\En}$ are in bijection with the isomorphism (@def:isomorphism-of-objects) classes of Enriques surfaces (@def:enriques-surface) [@AEGS25, Defs. 2.5–2.7].
+Then the points of $(\Omega_{\ten}\setminus\widetilde\Delta)/\Gamma^K_{\En}$ are in bijection with the @{term:def:isomorphism-of-objects/isomorphism} classes of @{term:def:enriques-surface/enriques-surfaces}&#32;[@AEGS25, Defs. 2.5–2.7].
 The group $\Gamma^K_{\En}$ contains an isometry that exchanges the two components of $\Omega_{\ten}$, so this quotient is also $(\bD(\ten)\setminus\widetilde\Delta)/\Gamma^K_{\En}$ in the notation of @def:type-iv-period-domain (@lem:period-quotient-full-domain).
 :::
 
 ## $ADE$ and $BC$ surfaces
 
-::: {#not:surface-root-lattice-sign .notation title="Sign convention for root lattices" defines="negative definite root lattice"}
+::: {#not:surface-root-lattice-sign .notation title="Sign convention for root lattices" defines="negative definite root lattice; negative-definite-root-lattices|negative definite root lattices"}
 
-The root lattices $A_n$, $D_n$ and $E_n$ here are negative definite (@def:definiteness), with roots of square $-2$; see @def:root-lattice and @def:lattice-En.
+The $A_n$, $D_n$ and $E_n$ here are @{term:not:surface-root-lattice-sign/negative-definite-root-lattices}, with roots of square $-2$; see @def:root-lattice and @def:lattice-En.
 :::
 
 ::: {.definition #def:ade-surface title="ADE surface" defines="$ADE$ surface"}
 
-An *$ADE$ surface* is a normal surface $(Y, C)$ with reduced boundary $C$ given by one of the explicit constructions of [@AT17, Sec. 3, Def. 3.1].
+An @{term:def:ade-surface} is a normal surface $(Y, C)$ with reduced boundary $C$ given by one of the explicit constructions of [@AT17, Sec. 3, Def. 3.1].
 
 1. The $ADE$ surfaces of pure shape are toric. They are defined by the polytopes of [@AT17, Sec. 3A, Def. 3.5, Table 1].
 2. The $ADE$ surfaces of primed shape are obtained from surfaces of pure shape by priming (@def:priming; [@AT17, Sec. 3C, Def. 3.15]).
 
-Each $ADE$ surface is a log del Pezzo surface (@def:index-of-log-del-pezzo-surface) (@def:degree-of-del-pezzo-surface) of index (@def:index) $2$: the pair $(Y, C)$ is log canonical, and the divisor $-2(K_Y + C)$ is Cartier and ample [@AT17, Def. 3.1].
+Each $ADE$ surface is a @{term:def:index-of-log-del-pezzo-surface/log-del-pezzo-surface} (@def:degree-of-del-pezzo-surface) of @{term:def:index} $2$: the pair $(Y, C)$ is log canonical, and the divisor $-2(K_Y + C)$ is Cartier and ample [@AT17, Def. 3.1].
 The $ADE$ surfaces are of type III in the sense of [@AT17, Lem. 2.5], so the pair $(Y, C)$ is not klt [@AT17, Def. 3.1, Lem. 2.5].
 The construction associates to each $ADE$ surface a shape: a decorated $ADE$ Dynkin diagram, and the $ADE$ root lattice obtained by deleting the decorations [@AT17, Sec. 3].
 :::
@@ -573,14 +575,14 @@ The construction associates to each $ADE$ surface a shape: a decorated $ADE$ Dyn
 ::: {.definition #def:priming title="Priming" defines="priming"}
 
 Let $(Y, C)$ be an $ADE$ surface, let $P_1, \dots, P_k$ be distinct points of $C$ that are nonsingular on $Y$ and on $C$, and choose ideals $I_i \simeq (y, x^2)$ supported at $P_i$ and transverse to $C$.
-Let $Y'\to Y$ be the weighted blowup at $\prod_i I_i$, let $C'$ be the strict transform (@def:strict-transform) of $C$, and let $L_0 = -2(K_{Y'} + C')$.
+Let $Y'\to Y$ be the weighted blowup at $\prod_i I_i$, let $C'$ be the @{term:def:strict-transform} of $C$, and let $L_0 = -2(K_{Y'} + C')$.
 Assume that $L_0$ is big, nef and semiample.
-The *priming* of $(Y, C)$ is the pair obtained by composing the blowup with the contraction given by $\abs{N L_0}$ for $N\gg 0$, with boundary the strict transform of $C$ [@AT17, Def. 3.13].
+The @{term:def:priming} of $(Y, C)$ is the pair obtained by composing the blowup with the contraction given by $\abs{N L_0}$ for $N\gg 0$, with boundary the strict transform of $C$ [@AT17, Def. 3.13].
 :::
 
-::: {.definition #def:folding-bc title="Folding" defines="folding"}
+::: {.definition #def:folding-bc title="Folding" defines="folding; foldings|foldings"}
 
-A *folding* passes from a simply-laced $ADE$ diagram to a non-simply-laced $BC$ diagram by taking the quotient by a diagram automorphism $\tau$ [@AT17; @AET23].
+A @{term:def:folding-bc} passes from a simply-laced $ADE$ diagram to a non-simply-laced $BC$ diagram by taking the quotient by a diagram automorphism $\tau$ [@AT17; @AET23].
 :::
 
 ## The base surface $\PP^1\times\PP^1$
@@ -588,7 +590,7 @@ A *folding* passes from a simply-laced $ADE$ diagram to a non-simply-laced $BC$ 
 ::: {.definition #def:p1xp1 title="The base surface" defines="$Y$; $\ell_1$; $\ell_2$"}
 
 Let $Y = \PP^1\times\PP^1$ over $\CC$.
-The Picard group (@def:group) $\Pic(Y)\cong\ZZ^2$ is freely generated by the pullbacks of hyperplanes $\ell_1, \ell_2$ from the two factors.
+The Picard @{term:def:group/group} $\Pic(Y)\cong\ZZ^2$ is freely generated by the pullbacks of hyperplanes $\ell_1, \ell_2$ from the two factors.
 The intersection numbers are
 $$
 \ell_1^2 = \ell_2^2 = 0,
@@ -608,7 +610,7 @@ $$
 K_Y^2 = (-2\ell_1 - 2\ell_2)^2 = 8\,(\ell_1\cdot\ell_2) = 8
 ,
 $$
-so that $Y$ is a del Pezzo surface (@def:degree-of-del-pezzo-surface) of degree (@def:graded-object) $8$.
+so that @{term:def:p1xp1} is a @{term:def:degree-of-del-pezzo-surface/del-pezzo-surface} of degree (@def:graded-object) $8$.
 :::
 
 ## The toric surface $W$
@@ -616,7 +618,7 @@ so that $Y$ is a del Pezzo surface (@def:degree-of-del-pezzo-surface) of degree 
 ::: {.proposition #prop:toric-surface-w title="The toric surface $W$"}
 
 Let $Y = \PP^1\times\PP^1$ and let $\tau\colon (x, y)\mapsto(-x, -y)$ be the coordinate involution, which has $4$ fixed points.
-The quotient $W = Y/\tau$ is a quartic del Pezzo surface (@def:degree-of-del-pezzo-surface) with four $A_1$ singularities.
+The quotient $W = Y/\tau$ is a quartic @{term:def:degree-of-del-pezzo-surface/del-pezzo-surface} with four $A_1$ singularities.
 Both $Y$ and $W$ are toric, for the same polytope
 $$
 Q_{4, 4} \definedas [0, 4]^2
@@ -636,8 +638,8 @@ $$
 
 ::: {.definition #def:moduli-elliptic-k3 title="The moduli space $F_{\mathrm{ell}}$" defines="$F_{\mathrm{ell}}$; $s$; $f$"}
 
-The moduli space $F_{\mathrm{ell}}$ is the moduli space of $K3$ surfaces polarized by the hyperbolic plane (@def:hyperbolic-plane) $U = \latII_{1,1}$, with a choice of vectors $s, f\in U$ such that $s^2 = -2$, $f^2 = 0$ and $s\cdot f = 1$.
-For a suitable marking these are elliptic surfaces $X\to\PP^1$ with section $s$ and fiber (@def:fiber-cofiber) $f$ [@ABE22, Sec. 1].
+The moduli space @{term:def:moduli-elliptic-k3} is the moduli space of $K3$ surfaces polarized by the @{term:def:hyperbolic-plane} $U = \latII_{1,1}$, with a choice of vectors $s, f\in U$ such that $s^2 = -2$, $f^2 = 0$ and $s\cdot f = 1$.
+For a suitable marking these are elliptic surfaces $X\to\PP^1$ with section $s$ and @{term:def:fiber-cofiber} $f$ [@ABE22, Sec. 1].
 :::
 
 ::: {.proposition #prop:elliptic-period-lattice title="The period lattice of $F_{\mathrm{ell}}$"}
@@ -647,7 +649,7 @@ $$
 T_{\mathrm{ell}} \definedas U_1^{\perp\,\lkt} \cong U^2\oplus E_8^{2} = \latII_{2,18}
 ,
 $$
-of signature (@def:signature) $(2, 18)$.
+of @{term:def:signature} $(2, 18)$.
 :::
 
 ::: {.proof}
@@ -663,13 +665,13 @@ The following hold [@ABE22, Sec. 1, Thms. 1.1 and 1.2].
 
 1. **Ramification divisor compactification** $\overline{F}^{\,\operatorname{ram}}$.
    The polarizing divisor is the ramification divisor $R\in\abs{3(s + 2f)}$ of the double cover $X\to\PP(1, 1, 4)$.
-   The normalization of $\overline{F}^{\,\operatorname{ram}}$ is the toroidal compactification (@def:toroidal-compactification) for the $\Gamma$-orbit of one chamber (@cons:chamber-cone), which is the union of $4$ Coxeter chambers.
+   The normalization of $\overline{F}^{\,\operatorname{ram}}$ is the @{term:def:toroidal-compactification} for the $\Gamma$-orbit of one chamber (@cons:chamber-cone), which is the union of $4$ Coxeter chambers.
 
 2. **Rational curve divisor compactification** $\overline{F}^{\,\mathrm{rc}}$.
-   The polarizing divisor is $R = s + m\Sum_{i=1}^{24} f_i$, where $f_i$ are the $24$ singular fibers (@def:fiber-cofiber) counted with multiplicity, and any $m\geq 1$ gives the same result.
-   The normalization of $\overline{F}^{\,\mathrm{rc}}$ is the toroidal compactification for the $\Gamma$-orbit of a subdivision of the Coxeter chamber into $9$ sub-chambers.
+   The polarizing divisor is $R = s + m\Sum_{i=1}^{24} f_i$, where $f_i$ are the $24$ singular @{term:def:fiber-cofiber/fibers} counted with multiplicity, and any $m\geq 1$ gives the same result.
+   The normalization of $\overline{F}^{\,\mathrm{rc}}$ is the @{term:def:toroidal-compactification} for the $\Gamma$-orbit of a subdivision of the Coxeter chamber into $9$ sub-chambers.
 
 Here $\Gamma = O^+(\latII_{1,17})$.
 The Baily--Borel boundary of $F_{\mathrm{ell}}$ consists of a unique $0$-cusp and two $1$-cusps [@ABE22, Sec. 2C].
-For the two $1$-cusps, with primitive (@def:primitive-embedding) isotropic planes $J\subset\latII_{2,18}$, the lattices $J^\perp/J$ are $E_8^{2}$ and $D_{16}^{+} = \latII_{0,16}$ [@ABE22, Sec. 7I, proof of Thm. 7.58].
+For the two $1$-cusps, with @{term:def:primitive-embedding/primitive} isotropic planes $J\subset\latII_{2,18}$, the lattices $J^\perp/J$ are $E_8^{2}$ and $D_{16}^{+} = \latII_{0,16}$ [@ABE22, Sec. 7I, proof of Thm. 7.58].
 :::

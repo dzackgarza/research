@@ -36,7 +36,7 @@ header-includes:
 
 Let $T_{\mathrm{En}} \cong U\oplus U(2)\oplus E_8(2)$ be the Enriques anti-invariant lattice in the AEGS degree-$2$ construction, and let $\alpha\in T_{\mathrm{En}}$ be a primitive vector with $\alpha^2=-2$.
 The hyperplane $\bD(T_{\mathrm{En}})\intersect\alpha^\perp$ is the period domain of the Coble Heegner locus.
-The final problem is to identify the normalization of the KSBA closure of that locus as an explicit semitoroidal compactification, including the arithmetic group, all Baily--Borel cusps, the cusp reflection chambers, the integral-affine and dlt models, the relevant semifans, and the toroidal versus strictly semitoroidal locus.
+The final problem is to identify the normalization of the KSBA closure of that locus as an explicit @{term:def:semitoroidal-compactification}, including the arithmetic group, all Baily--Borel cusps, the cusp reflection chambers, the integral-affine and @{term:def:dlt-model/dlt-models}, the relevant semifans, and the toroidal versus strictly semitoroidal locus.
 
 ### Principal distinction between the two strategies {#sec-two-strategies}
 
@@ -63,11 +63,11 @@ The first strategy uses more existing geometry, but it requires careful normaliz
 
 The ground field is $\bC$.
 All lattices are free abelian groups of finite rank equipped with a nondegenerate symmetric bilinear form.
-The K3 lattice is $L_{K3}=II_{3,19}\cong U^3\oplus E_8^2$, where $E_8$ is negative definite.
+The K3 lattice is $L_{K3}=II_{3,19}\cong U^3\oplus E_8^2$, where $E_8$ is @{term:def:definiteness/negative-definite}.
 If $M$ is a lattice, then $M(n)$ denotes the same abelian group with its bilinear form multiplied by $n$.
 The orthogonal group preserving a chosen component of the positive cone is denoted $O^+(M)$.
 
-For an even lattice $M$, its discriminant group and discriminant quadratic form are $A_M=M^*/M$ and $q_M:A_M\too \bQ/2\bZ$.
+For an @{term:def:even-lattice} $M$, its discriminant group and @{term:def:discquad} are $A_M=M^*/M$ and $q_M:A_M\too \bQ/2\bZ$.
 
 A primitive embedding is an embedding whose cokernel is torsion free.
 The classification and gluing theory of even $2$-elementary lattices are used in the sense of Nikulin [@Nik80].
@@ -99,19 +99,19 @@ In particular, an slc pair is tested by requiring the normalized pair with condu
 
 ### K3, Enriques, and Coble terminology {#sec-surface-classes}
 
-A K3 surface is a smooth projective surface $X$ with $K_X\sim0$ and $H^1(X,\mathcal O_X)=0$.
-An Enriques surface is a smooth projective surface $Z$ with $2K_Z\sim0$, $K_Z\not\sim0$, and $q(Z)=0$; see [@CD89; @CDL25].
+A K3 surface is a @{term:def:smooth-projective-surface} $X$ with $K_X\sim0$ and $H^1(X,\mathcal O_X)=0$.
+An @{term:def:enriques-surface} is a @{term:def:smooth-projective-surface} $Z$ with $2K_Z\sim0$, $K_Z\not\sim0$, and $q(Z)=0$; see [@CD89; @CDL25].
 
 The word **Coble surface** is used in two closely related senses in the literature.
 To remove ambiguity, this report uses the following notation.
 
 ::: {.definition #def:singular-coble title="singular Coble quotient" defines="singular Coble quotient"}
-A *singular Coble quotient* is a normal rational surface $V^\sharp$ obtained as the quotient of a K3 surface $X^\sharp$ with one $A_1$-singularity by a nonsymplectic involution that fixes the singular point and is otherwise free in codimension one.
+A @{term:def:singular-coble} is a normal rational surface $V^\sharp$ obtained as the quotient of a K3 surface $X^\sharp$ with one $A_1$-singularity by a nonsymplectic involution that fixes the singular point and is otherwise free in codimension one.
 The quotient has one singularity of type $\frac{1}{4}(1,1)$.
 :::
 
 ::: {.definition #def:resolved-coble title="resolved Coble surface" defines="resolved Coble surface; $\wV$"}
-The *resolved Coble surface* (@def:coble-surface) $\wV$ is the minimal resolution (@def:minimal-resolution-of-surface-singularity) of $V^\sharp$.
+The @{term:def:resolved-coble} (@def:coble-surface) $\wV$ is the @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} of $V^\sharp$.
 It is a smooth rational surface satisfying
 
 \[
@@ -123,7 +123,7 @@ It is a smooth rational surface satisfying
 on the classical one-node locus.
 :::
 
-The resolved surface is the object traditionally called a classical Coble surface.
+The resolved surface is the object traditionally called a classical @{term:def:coble-surface}.
 The singular quotient is the natural $K$-trivial object for the small-coefficient KSBA problem.
 
 ### Polarizations {#sec-polarization-terminology}
@@ -148,9 +148,9 @@ For a lattice $T$ of signature $(2,n)$, a connected type-IV domain is
 
 If $\Gamma\subset O^+(T)$ is arithmetic, the quotient $\Gamma\backslash\bD(T)$ is a quasi-projective orthogonal modular variety.
 For a negative vector $r\in T$, the image of $\bD(T)\intersect r^\perp$ is a **Heegner divisor** or arrangement divisor.
-See [@BB66; @Loo03] for the compactification theory and [@Nik80; @Nam85] for the relevant Enriques lattice geometry.
+See [@BB66; @Loo03] for the compactification theory and [@Nik80; @Nam85] for the relevant @{term:def:enriques-lattice} geometry.
 
-A primitive isotropic line in $T$ determines a zero-dimensional Baily--Borel boundary component, called a **$0$-cusp**. A primitive isotropic plane determines a one-dimensional boundary component, called a **$1$-cusp**. The arithmetic orbit, not merely the rational isotropic subspace, is part of the cusp datum.
+A primitive isotropic line in $T$ determines a zero-dimensional Baily--Borel boundary component, called a **$0$-cusp**. A primitive isotropic plane determines a one-dimensional boundary component, called a **$1$-cusp**. The arithmetic orbit, not merely the rational @{term:def:isotropic-subspace}, is part of the cusp datum.
 
 ### Reflection theory {#sec-reflection-terminology}
 
@@ -163,10 +163,10 @@ w_r(x)=x-\frac{2(x,r)}{r^2}r.
 
 The vector $r$ is a **root** if $w_r\in O(M)$; equivalently, $2\divisibility(r)\in r^2\bZ$.
 
-A **Coxeter chamber** is a fundamental chamber for a reflection group acting on the positive cone.
+A **Coxeter chamber** is a fundamental chamber for a @{term:def:reflection-group} acting on the positive cone.
 Its codimension-one walls are perpendicular to simple roots.
-A maximal parabolic subdiagram determines an isotropic ray and hence a Type II direction.
-An elliptic subdiagram determines a Type III cone.
+A @{term:def:parabolic-subdiagram} determines an isotropic ray and hence a Type II direction.
+An @{term:def:elliptic-subdiagram} determines a Type III cone.
 The terminology and algorithms are those of Vinberg [@Vin72; @Vin75].
 
 ### Degenerations and integral-affine structures {#sec-degeneration-terminology}
@@ -175,7 +175,7 @@ A **Kulikov model** is a semistable $K$-trivial model of a degeneration of K3 su
 Type II degenerations have dual complex a segment; Type III degenerations have dual complex a $2$-sphere.
 Type III dual complexes carry canonical integral-affine structures with singularities [@Eng18; @EF21; @GHK15a].
 
-A **divisor model** is a Kulikov or dlt model carrying a nef extension of the distinguished divisor.
+A **divisor model** is a Kulikov or @{term:def:dlt-model} carrying a nef extension of the distinguished divisor.
 Its integral-affine polarization is a weighted balanced graph on the dual complex [@ABE22; @AE22].
 A **visible curve** is a curve class represented by a path joining affine singularities with parallel monodromy.
 Collapsing such a path can merge two $I_1$ affine singularities into an $I_2$ singularity.
@@ -185,9 +185,9 @@ Collapsing such a path can merge two $I_1$ affine singularities into an $I_2$ si
 A KSBA stable pair $(X,B)$ is a projective deminormal pair such that $(X,B)$ is slc and $K_X+B$ is ample and $\bQ$-Cartier [@Kol23].
 For small-coefficient polarized Calabi--Yau pairs, boundedness and independence of sufficiently small $\epsilon$ are used in the form of [@KX20; @Bir23].
 
-A toroidal compactification is defined by compatible rational polyhedral fans at the rational boundary components.
-A semitoroidal compactification is defined by compatible semifans; cones may have infinitely many rational generators [@Loo03; @AE23].
-A generalized Coxeter semifan is obtained from a Coxeter fan by removing the walls generated entirely by roots that do not occur in the stable-pair combinatorics [@AET23; @AEGS25].
+A @{term:def:toroidal-compactification} is defined by compatible rational polyhedral fans at the rational boundary components.
+A @{term:def:semitoroidal-compactification} is defined by compatible semifans; cones may have infinitely many rational generators [@Loo03; @AE23].
+A @{term:def:generalized-coxeter-semifan/generalized-coxeter-semifan} is obtained from a Coxeter fan by removing the walls generated entirely by roots that do not occur in the stable-pair combinatorics [@AET23; @AEGS25].
 
 ## The AEGS framework {#sec-aegs-framework}
 
@@ -213,7 +213,7 @@ Writing $X$ as $z^2+f(x,y)=0$, one has three commuting involutions
 
 The first two are nonsymplectic and the product is symplectic.
 The quotient $Z=X/\iota_{\mathrm{En}}$ is generically Enriques, while $X/\iota_{\mathrm{Nik}}$ is a K3 surface with eight $A_1$ singularities.
-The ramification divisor used in the AEGS stable-pair problem is the ramification of the **del Pezzo involution**, not the fixed locus of the Enriques involution.
+The ramification divisor used in the AEGS stable-pair problem is the ramification of the **del Pezzo involution**, not the fixed locus of the @{term:def:enriques-surface/enriques-involution}.
 
 ### Lattice conventions of AEGS {#sec-aegs-lattices}
 
@@ -234,7 +234,7 @@ T_{\mathrm{En}}\cong U\oplus U(2)\oplus E_8(2).
 The degree-$4$ K3 polarization is a vector $H\in S_{\mathrm{dP}}\subset S_{\mathrm{En}}$ with $H^2=4$.
 
 ::: {.theorem #thm:aegs-rigidity title="AEGS embedding rigidity"}
-The primitive embedding (@def:primitive-embedding) chain
+The @{term:def:primitive-embedding/primitive-embedding} chain
 
 \[
 T_{\mathrm{En}}\embeds T_{\mathrm{dP}}
@@ -248,7 +248,7 @@ is unique up to $O(L_{K3})$.
 
 This is [@AEGS25, Lem. 2.4].
 
-Uniqueness up to $O(L_{K3})$ means that every embedding of $T_{\mathrm{En}}$ into $L_{K3}$ extending the chosen one differs by an isometry of $L_{K3}$, so no construction built from the chain can depend on a choice of primitive (@def:primitive-embedding) complement.
+Uniqueness up to $O(L_{K3})$ means that every embedding of $T_{\mathrm{En}}$ into $L_{K3}$ extending the chosen one differs by an isometry of $L_{K3}$, so no construction built from the chain can depend on a choice of @{term:def:primitive-embedding/primitive} complement.
 :::
 
 ### AEGS arithmetic groups and period maps {#sec-aegs-groups}
@@ -265,7 +265,7 @@ AEGS define
 \]
 
 They prove that this is the stabilizer of the Enriques period subdomain inside the del Pezzo arithmetic quotient.
-Consequently the period-domain inclusion gives a finite generically injective map $\mcf_{\mathrm{En},2} \too \mcf_{(2,2,0)}$.
+Consequently the period-domain inclusion gives a finite generically @{term:def:injective-map} $\mcf_{\mathrm{En},2} \too \mcf_{(2,2,0)}$.
 
 The group definition is geometric: it is taken from the common K3 lattice, the involution, and the polarization.
 This is the standard that any direct Coble group must meet.
@@ -273,9 +273,9 @@ This is the standard that any direct Coble group must meet.
 ::: {.proposition #prop:coble-and-unigonal-heegner-divisors title="The Coble divisor and the unigonal divisor"}
 Let $\Gamma^K_{\mathrm{En}}=O(T_{\mathrm{En}})$, so that $\mcf_{(10,10,0)}=\bD(T_{\mathrm{En}})/\Gamma^K_{\mathrm{En}}$.
 
-1. Up to $\Gamma^K_{\mathrm{En}}$ there is a unique $(-2)$-vector $\alpha\in T_{\mathrm{En}}$. The discriminant divisor $\Delta=\alpha^\perp\subset\bD(T_{\mathrm{En}})/\Gamma^K_{\mathrm{En}}$ parameterizes quotients of nodal K3 surfaces (@def:nodal-k3-surface) by an involution that fixes a node. These quotients are rational Coble surfaces (@def:coble-surface) with a $\frac{1}{4}(1,1)$ singularity.
+1. Up to $\Gamma^K_{\mathrm{En}}$ there is a unique $(-2)$-vector $\alpha\in T_{\mathrm{En}}$. The discriminant divisor $\Delta=\alpha^\perp\subset\bD(T_{\mathrm{En}})/\Gamma^K_{\mathrm{En}}$ parameterizes quotients of @{term:def:nodal-k3-surface/nodal-k3-surfaces} by an involution that fixes a node. These quotients are rational @{term:def:coble-surface/coble-surfaces} with a $\frac{1}{4}(1,1)$ singularity.
 
-2. There are two $\Gamma^K_{\mathrm{En}}$-orbits of $(-4)$-vectors $\beta\in T_{\mathrm{En}}$. The divisor of the vector with $\beta^\perp\cong\langle4\rangle\oplus U\oplus E_8(2)$ parameterizes nodal Enriques surfaces (@def:nodal-enriques-surface) (@def:enriques-surface). The divisor of the other orbit (@def:group-orbit) parameterizes the unigonal Enriques surfaces, which are double covers of $\bP(1,1,2)$.
+2. There are two $\Gamma^K_{\mathrm{En}}$-orbits of $(-4)$-vectors $\beta\in T_{\mathrm{En}}$. The divisor of the vector with $\beta^\perp\cong\langle4\rangle\oplus U\oplus E_8(2)$ parameterizes @{term:def:nodal-enriques-surface/nodal-enriques-surfaces} (@def:enriques-surface). The divisor of the other @{term:def:group-orbit/orbit} parameterizes the unigonal @{term:def:enriques-surface/enriques-surfaces}, which are double covers of $\bP(1,1,2)$.
 
 3. On the unigonal Heegner divisor of $\mcf_{\mathrm{En},2}$, the projective diagram of @sec-aegs-projective is replaced by the diagram with $(Y,L)=(\bP(1,1,2),\mathcal O(4))$, a singular quadric.
 
@@ -285,7 +285,7 @@ Items 1 and 2 are [@AEGS25, §2.3]. Item 3 is [@AEGS25, §2.2].
 ### The AEGS compactification theorem {#sec-aegs-main-theorem}
 
 AEGS define stable pairs $(Z,\epsilon R_Z)$, where $R_Z$ is the divisorial ramification of the descended del Pezzo involution.
-Their main theorem identifies the normalization of the KSBA closure with a semitoroidal compactification described by five explicit semifans.
+Their main theorem identifies the normalization of the KSBA closure with a @{term:def:semitoroidal-compactification} described by five explicit semifans.
 The proof has the following indispensable stages.
 
 1. classify the Baily--Borel cusps;
@@ -298,13 +298,13 @@ The proof has the following indispensable stages.
 
 5. lift the cusp involutions through the discriminant gluing to the full period lattice;
 
-6. realize monodromy by integral-affine divisor models;
+6. realize monodromy by @{term:def:coble-divisor-model/integral-affine-divisor} models;
 
 7. extend the involution algebraically;
 
 8. take dlt quotients and the relative Proj;
 
-9. identify the generalized Coxeter semifans; and
+9. identify the @{term:def:generalized-coxeter-semifan/generalized-coxeter-semifans}; and
 
 10. prove that the classifying map is finite and that no further coarsening occurs.
 
@@ -334,7 +334,7 @@ The curve $B=(f=0)$ has an ordinary node at $p$ if and only if $a_{00}=0$ and $a
 ::: {.proof}
 The first condition says that $p\in B$.
 Invariance kills the linear part.
-The second condition says that the quadratic tangent cone (@def:closed-cone) is nondegenerate (@def:polarization).
+The second condition says that the quadratic tangent cone (@def:closed-cone) is @{term:def:polarization/nondegenerate}.
 This is the analytic criterion for an ordinary plane node.
 :::
 
@@ -383,7 +383,7 @@ $$
 X^\sharp_{\mathrm{an}}\cong\{xy-z^2=0\}\subseteq\bC^3
 $$
 at the preimage of the node.
-The map $\bA^2_{u,v}\to\{xy-z^2=0\}$, $(u,v)\mapsto(u^2,v^2,uv)$, is surjective with fibres the orbits (@def:group-orbit) of $(u,v)\mapsto(-u,-v)$, so $\{xy-z^2=0\}\cong\bA^2_{u,v}/\{\pm1\}$.
+The map $\bA^2_{u,v}\to\{xy-z^2=0\}$, $(u,v)\mapsto(u^2,v^2,uv)$, is surjective with fibres the @{term:def:group-orbit/orbits} of $(u,v)\mapsto(-u,-v)$, so $\{xy-z^2=0\}\cong\bA^2_{u,v}/\{\pm1\}$.
 
 The involution $\iota_{\Co}$ does not act here as the deck transformation $\iota_{\mathrm{dP}} = (x,y,-z)$ of the double cover, whose fixed locus through the node is the pair of branches $\{uv = 0\}$ of the branch curve, but as $(x,y,z)\mapsto(-x,-y,-z)$, which preserves $\{xy = z^2\}$ because $(-x)(-y) = (-z)^2$.
 On $\bA^2_{u,v}$ this is $(u,v)\mapsto(iu,iv)$: the unique lift, since $z=uv$ must change sign while $x=u^2$ and $y=v^2$ are fixed, and $iu$ and $iv$ retain the correct squares.
@@ -397,10 +397,10 @@ So the quotient has a $\frac14(1,1)$ point at the image of the node, and that is
 Vary the constant coefficient $a_{00}$ in a one-parameter family.
 For $a_{00}\ne0$, the branch curve avoids the fixed point $p$, the K3 cover is smooth near the corresponding fiber, and the involution $\iota_{\Co}$ has no point over $p$.
 If the branch curve avoids all four $\tau$-fixed points, then the same fixed-point calculation shows that $\iota_{\Co}$ is fixed-point free.
-Its quotient is an Enriques surface.
+Its quotient is an @{term:def:enriques-surface}.
 
 ::: {.proposition #prop:explicit-smoothing title="explicit Coble-to-Enriques smoothing"}
-The invariant $(4,4)$ family obtained by varying $a_{00}$ gives an explicit equivariant smoothing of the singular Coble quotient (@def:singular-coble) to Enriques quotients.
+The invariant $(4,4)$ family obtained by varying $a_{00}$ gives an explicit equivariant smoothing of the @{term:def:singular-coble} to Enriques quotients.
 :::
 
 ::: {.proof}
@@ -453,7 +453,7 @@ Then
 $$
 \alpha^2=-2,\qquad \eta^2=2,\qquad \alpha\cdot\eta=(e-f)\cdot(e+f)=e^2-f^2+e\cdot f-f\cdot e=0,
 $$
-and $e=\tfrac12(\eta+\alpha)$, $f=\tfrac12(\eta-\alpha)$, so $\bZ\alpha\oplus\bZ\eta$ is the sublattice of $U$ of index (@def:index) $2$ with Gram matrix $\operatorname{diag}(-2,2)$.
+and $e=\tfrac12(\eta+\alpha)$, $f=\tfrac12(\eta-\alpha)$, so $\bZ\alpha\oplus\bZ\eta$ is the sublattice of $U$ of @{term:def:index} $2$ with Gram matrix $\operatorname{diag}(-2,2)$.
 An element $x=ae+bf$ satisfies $x\cdot\alpha=(ae+bf)\cdot(e-f)=-a+b$, so $x\in\alpha^{\perp}$ exactly when $a=b$, that is $\alpha^{\perp}\cap U=\bZ\eta=\langle2\rangle$.
 Since $U=(\bZ\alpha\oplus\bZ\eta)\otimes$ nothing else in the summand, and $E(2)$ is orthogonal to $U$, the complement is
 $$
@@ -461,10 +461,10 @@ T_{\Co}=\alpha^{\perp}_{T_{\mathrm{En}}}=\bZ\eta\oplus E(2)\cong\langle2\rangle\
 $$
 
 *Rank and signature.*
-$\langle2\rangle$ contributes $(1,0)$, $U(2)$ contributes $(1,1)$ because the isotropic (@def:orthogonal-complement) basis (@def:based-module) $e,f$ of $U$ survives the twist (@def:form-twist), and $E_8(2)$ is negative definite (@def:definiteness) of rank $8$; by @def:signature signatures add over an orthogonal sum of nondegenerate (@def:polarization) summands, so $\signature(T_{\Co})=(2,1+8)=(2,9)$ and the rank is $1+2+8=11$.
+$\langle2\rangle$ contributes $(1,0)$, $U(2)$ contributes $(1,1)$ because the @{term:def:orthogonal-complement/isotropic} @{term:def:based-module} $e,f$ of $U$ survives the @{term:def:form-twist}, and $E_8(2)$ is @{term:def:definiteness/negative-definite} of rank $8$; by @def:signature signatures add over an @{term:def:orthogonal-sum} of @{term:def:polarization/nondegenerate} summands, so $\signature(T_{\Co})=(2,1+8)=(2,9)$ and the rank is $1+2+8=11$.
 
 *Discriminant group.*
-Each summand has determinant a power of $2$, so $T_{\Co}$ is integral and its discriminant is a $2$-group; by @prop:discriminant-orthogonal-sum the discriminant of an orthogonal sum is the orthogonal sum of the discriminants, and here
+Each summand has determinant a power of $2$, so $T_{\Co}$ is integral and its discriminant is a $2$-group; by @prop:discriminant-orthogonal-sum the discriminant of an @{term:def:orthogonal-sum} is the @{term:def:orthogonal-sum} of the discriminants, and here
 $$
 \abs{A_{\langle2\rangle}}=2,\qquad \abs{A_{U(2)}}=4=2^2,\qquad \abs{A_{E_8(2)}}=2^8,
 $$
@@ -473,7 +473,7 @@ So $\abs{A_{T_{\Co}}}=2^{1+2+8}=2^{11}$, and since $2T_{\Co}^{\#}\subseteq T_{\C
 
 *The invariant $\delta$.*
 By @def:two-elementary-isotropic-types and the criterion of @thm:two-elementary-classification, $\delta(T_{\Co})=0$ exactly when the quadratic form $q_L$ takes values in $\bZ/2\bZ\subseteq\bQ/2\bZ$.
-For the $\langle2\rangle$ summand with generator $\eta$ of square $2$, the dual vector is $\eta/2$ and
+For the $\langle2\rangle$ summand with generator $\eta$ of square $2$, the @{term:def:lattice-discriminant-class} is $\eta/2$ and
 $$
 q(\eta/2)=\tfrac{1}{4}\,\eta^2=\tfrac12.
 $$
@@ -484,11 +484,11 @@ Finally $T_{\Co}$ is even: every vector of $\langle2\rangle\perp U(2)\perp E_8(2
 
 ### The invariant lattice and the composite involution $I_{\Co}=w_\alpha I_{\mathrm{En}}$ {#sec-coble-involution}
 
-Let $I_{\mathrm{En}}$ be the Enriques involution on the K3 lattice, acting as $+1$ on $S_{\mathrm{En}}$ and as $-1$ on $T_{\mathrm{En}}$.
+Let $I_{\mathrm{En}}$ be the @{term:def:enriques-surface/enriques-involution} on the K3 lattice, acting as $+1$ on $S_{\mathrm{En}}$ and as $-1$ on $T_{\mathrm{En}}$.
 Let $w_\alpha$ be the reflection in the root $\alpha$.
 
 ::: {.construction #cons:coble-involution title="The composite involution $I_{\Co}=w_\alpha I_{\mathrm{En}}$" defines="$I_{\Co}$"}
-Define
+Define @{term:cons:coble-involution} by
 
 \[
 I_{\Co}:=w_\alpha I_{\mathrm{En}}.
@@ -514,7 +514,7 @@ L_{K3}^{I_{\Co}=-1}
   =T_{\Co}.
 \]
 
-Thus the invariant lattice (@def:invariant_coinvariant_lattices) is
+Thus the @{term:def:invariant_coinvariant_lattices/invariant-lattice} is
 
 \[
 S_{\Co}
@@ -527,21 +527,21 @@ S_{\Co}
 
 *The eigenspaces over* $\bQ$. The involution $I_{\mathrm{En}}$ acts as $+1$ on $S_{\mathrm{En}}$ and as $-1$ on $T_{\mathrm{En}}$, and $w_\alpha$ fixes $\alpha^\perp$ and sends $\alpha\mapsto-\alpha$, so over $\bQ$ the composite $I_\Co = w_\alpha I_{\mathrm{En}}$ acts as $+1$ on $S_{\mathrm{En}}\oplus\bZ\alpha$ and as $-1$ on $\alpha^{\perp T_{\mathrm{En}}} = T_\Co$.
 
-*The gluing, and the extension of the factors.* $S_\En\oplus T_\En\subseteq\lkt$ has index (@def:index) $2^{10}$ with the full graph gluing of its two discriminant forms; $I_\En$ acts trivially on $A_{S_\En}\oplus A_{T_\En}$ because the forms are $2$-elementary and $-\id$ is the identity there, so the gluing subgroup is preserved and $I_\En$ extends to an integral isometry of $\lkt$. And $w_\alpha(x) = x+(x\cdot\alpha)\alpha$ is integral on $\lkt$ because $x\cdot\alpha\in\bZ$ for $x\in\lkt$. Hence $I_\Co = w_\alpha I_\En\in\Orth(\lkt)$.
+*The gluing, and the extension of the factors.* $S_\En\oplus T_\En\subseteq\lkt$ has @{term:def:index} $2^{10}$ with the full graph gluing of its two discriminant forms; $I_\En$ acts trivially on $A_{S_\En}\oplus A_{T_\En}$ because the forms are $2$-elementary and $-\id$ is the identity there, so the gluing subgroup is preserved and $I_\En$ extends to an integral isometry of $\lkt$. And $w_\alpha(x) = x+(x\cdot\alpha)\alpha$ is integral on $\lkt$ because $x\cdot\alpha\in\bZ$ for $x\in\lkt$. Hence $I_\Co = w_\alpha I_\En\in\Orth(\lkt)$.
 
-*The invariant lattice.* Write $y\in\lkt^{I_\Co}$ as $y = y_S+y_T$ over $\bQ$ with $y_S\in S_\En^\#$ and $y_T\in T_\En^\#$, possible because $S_\En$ is primitive (@def:primitive-embedding). Then
+*The invariant lattice.* Write $y\in\lkt^{I_\Co}$ as $y = y_S+y_T$ over $\bQ$ with $y_S\in S_\En^\#$ and $y_T\in T_\En^\#$, possible because $S_\En$ is @{term:def:primitive-embedding/primitive}. Then
 $$I_\Co y = y_S - w_\alpha(y_T) = y_S - y_T - (y_T\cdot\alpha)\,\alpha,$$
 so $y = I_\Co y$ forces $2y_T = -(y_T\cdot\alpha)\alpha$. Writing $y_T = q\alpha + r$ with $r$ in the $\alpha$-orthogonal part of $T_\En^\#$ gives $2r = 0$ and hence $r = 0$, so $y_T = q\alpha$; and testing $q\alpha\in T_\En^\#$ against the generator $e$ of the summand $U$ of $T_\En$ gives $q\,(\alpha\cdot e) = -q\in\bZ$, so $q\in\bZ$. Therefore
 $$L_{K3}^{I_\Co = 1} = S_\En\oplus\bZ\alpha,$$
 and the $(-1)$-eigenspace is $T_\Co$ by the same computation with the sign reversed.
 
-*The type.* The summands $S_\En\cong U(2)\oplus E_8(2)$ and $\bZ\alpha\cong\langle-2\rangle$ are orthogonal, so the invariant lattice is $U(2)\oplus E_8(2)\oplus\langle-2\rangle$, of signature (@def:signature) $(1,\ 1+8+1) = (1,10)$ (summing to the rank $11$), determinant $(-2)\det S_\En = 2048$ and discriminant group $(\bZ/2)^{11}$: the even (@def:even-lattice) $2$-elementary lattice $I_{1,10}(2)$. The invariant lattice and $T_\Co$ are mutually orthogonal complements in $\lkt$ of ranks $11+11 = 22$, and $S_\Co\oplus T_\Co$ has index $2^{11}$ there.
+*The type.* The summands $S_\En\cong U(2)\oplus E_8(2)$ and $\bZ\alpha\cong\langle-2\rangle$ are orthogonal, so the invariant lattice is $U(2)\oplus E_8(2)\oplus\langle-2\rangle$, of @{term:def:signature} $(1,\ 1+8+1) = (1,10)$ (summing to the rank $11$), determinant $(-2)\det S_\En = 2048$ and discriminant group $(\bZ/2)^{11}$: the @{term:def:even-lattice/even} $2$-elementary lattice $I_{1,10}(2)$. The invariant lattice and $T_\Co$ are mutually orthogonal complements in $\lkt$ of ranks $11+11 = 22$, and $S_\Co\oplus T_\Co$ has index $2^{11}$ there.
 
 :::
 
 ::: {.example #ex:roots-of-t-en-outside-u title="roots of $T_\En$ outside $U$"}
-Let $e,f$ be the isotropic basis of the summand $U$ of $T_\En = U\oplus U(2)\oplus E_8(2)$, with $e\cdot f = 1$, so that $\alpha = e-f$.
-Since $E_8$ is negative definite, the vectors of square $-4$ in $E_8(2)$ are the $240$ roots of $E_8$.
+Let $e,f$ be the @{term:def:isotropic-basis-hyperbolic-plane/isotropic-basis} of the summand $U$ of $T_\En = U\oplus U(2)\oplus E_8(2)$, with $e\cdot f = 1$, so that $\alpha = e-f$.
+Since $E_8$ is @{term:def:definiteness/negative-definite}, the vectors of square $-4$ in $E_8(2)$ are the $240$ roots of $E_8$.
 For each such $v$ the vector $\beta = (e+f)+v$ has $\beta^2 = 2-4 = -2$, and $\beta\notin U$.
 So $T_\En$ has vectors of square $-2$ outside $U$, and @cons:coble-involution depends on the choice of $\alpha$.
 :::
@@ -609,7 +609,7 @@ Let $b$ be a one-node member of @prop:one-node-family.
 Then
 $$S_{\mathrm{dP},b}\subseteq S_{\Co,b}\subseteq\Pic(\widehat X_b),\qquad \rank S_{\mathrm{dP},b} = 3,\qquad \rank S_{\Co,b} = 11,$$
 and in particular $\rank\Pic(\widehat X_b)\ge11$.
-Moreover $S_{\Co,b}$ is an even $2$-elementary lattice of signature (@def:signature) $(1,10)$ with invariants $(r,a,\delta) = (11,11,1)$, so $S_{\Co,b}\cong\latI_{1,10}(2)\cong S_\Co$.
+Moreover $S_{\Co,b}$ is an even $2$-elementary lattice of @{term:def:signature} $(1,10)$ with invariants $(r,a,\delta) = (11,11,1)$, so $S_{\Co,b}\cong\latI_{1,10}(2)\cong S_\Co$.
 :::
 
 ::: {.proof}
@@ -630,14 +630,14 @@ Its signature is $(1,10)$, because it contains $H_b$ with $H_b^2 = 4$ and lies i
 The fixed locus of $\widehat\iota_{\Co,b}$ is the single $(-2)$-curve $D_b$ (proof of part (5) of @prop:tuple-of-the-construction, with $k = 1$).
 Since $r = 11$, the invariants are neither $(10,10,0)$ nor $(10,8,0)$, so @prop:nikulin-fixed-locus writes the fixed locus as $C^{(g)}+\Sum_{i=1}^{k'}R_i$; a single smooth rational curve forces $g = 0$ and $k' = 0$, that is $22-r-a = 0$ and $r = a$, so $a = 11$.
 The coparity is $\delta = 1$, because $\delta = 0$ requires $p-q\equiv0\pmod4$ and here $p-q = -9$ (@thm:two-elementary-classification).
-The lattice $\latI_{1,10}(2) = S_\Co$ is even and $2$-elementary with the same signature and invariants $(11,11,1)$ (@prop:coble-invariant-lattice), and both lattices are indefinite (@def:definiteness), so @thm:two-elementary-classification gives $S_{\Co,b}\cong S_\Co$.
+The lattice $\latI_{1,10}(2) = S_\Co$ is even and $2$-elementary with the same signature and invariants $(11,11,1)$ (@prop:coble-invariant-lattice), and both lattices are @{term:def:definiteness/indefinite}, so @thm:two-elementary-classification gives $S_{\Co,b}\cong S_\Co$.
 :::
 
 ::: {.proposition #prop:one-node-period-image title="the period map of the one-node family"}
 Let $B$ be the one-node locus of @prop:one-node-family.
-Let $\Gamma_{\mathrm{lab}}\subseteq\Orth(T_\Co)$ be the image of the stabilizer (@def:group-orbit) in $\Orth(\lkt)$ of the labels $(S_\Co,S_{\mathrm{dP}},H,\alpha)$, and let
+Let $\Gamma_{\mathrm{lab}}\subseteq\Orth(T_\Co)$ be the image of the @{term:def:group-orbit/stabilizer} in $\Orth(\lkt)$ of the labels $(S_\Co,S_{\mathrm{dP}},H,\alpha)$, and let
 $$\mathcal P\colon B\too\Gamma_{\mathrm{lab}}\backslash\bD(T_\Co)$$
-be the period map (@def:period-map) of the family.
+be the @{term:def:period-map/period-map} of the family.
 Let $G$ be the stabilizer of the point $p$ of @prop:one-node-family in the centralizer of $\tau$ in $\Aut(Y)$.
 Then:
 
@@ -649,34 +649,34 @@ Then:
 ::: {.proof}
 *The map.* By part (4) of @prop:tuple-of-the-construction, $I_{\Co,b}$ is nonsymplectic, so $H^{2,0}(\widehat X_b)\subseteq T_{\Co,b}\otimes\bC$.
 By @cor:construction-monodromy the monodromy of the family preserves the labels, so a marking that carries the labels of $\widehat X_b$ to $(S_\Co,S_{\mathrm{dP}},H,\alpha)$ is defined up to the stabilizer of the labels, and the period of $\widehat X_b$ is a point of $\bD(T_\Co)$ defined up to $\Gamma_{\mathrm{lab}}$.
-The family is smooth and proper over the smooth quasi-projective variety (@def:projective-variety) $B$, so $\mathcal P$ is holomorphic and lifts locally to $\bD(T_\Co)$.
+The family is smooth and proper over the smooth @{term:def:projective-variety/quasi-projective-variety} $B$, so $\mathcal P$ is holomorphic and lifts locally to $\bD(T_\Co)$.
 The group $\Gamma_{\mathrm{lab}}$ is arithmetic, being the image of the stabilizer of lattice data, so $\Gamma_{\mathrm{lab}}\backslash\bD(T_\Co)$ is quasi-projective.
 After passage to a neat subgroup of finite index and the corresponding finite étale cover of $B$, Borel's extension theorem [@Bor72, Thm. 3.10] makes $\mathcal P$ algebraic.
 
 *The fibres.* Let $b,b'\in B$ with $\mathcal P(b) = \mathcal P(b')$.
-Then there is a Hodge isometry $g\colon H^2(\widehat X_b,\bZ)\to H^2(\widehat X_{b'},\bZ)$ that carries the labels of $b$ to the labels of $b'$.
+Then there is a @{term:not:k3-automorphism-data/hodge-isometry} $g\colon H^2(\widehat X_b,\bZ)\to H^2(\widehat X_{b'},\bZ)$ that carries the labels of $b$ to the labels of $b'$.
 Each involution acts by $+1$ on its invariant lattice and by $-1$ on the orthogonal complement, so $g$ intertwines the involutions of $b$ and $b'$.
 Let $\sigma\colon\widehat Y=\Bl_{p_0}Y\to Y$ be the blow-up and $e$ its exceptional curve.
 By part (1) of @lem:face-at-H, $\alpha_b = \widehat\pi_b^*e$, and $H_b = \widehat\pi_b^*\sigma^*\OO_Y(1,1)$, so
 $$2H_b-\alpha_b = \widehat\pi_b^*\bigl(\sigma^*\OO_Y(2,2)-e\bigr) = \widehat\pi_b^*(-K_{\widehat Y}).$$
-The surface $\widehat Y$ is a del Pezzo surface (@def:degree-of-del-pezzo-surface) of degree (@def:graded-object) $7$, so $-K_{\widehat Y}$ is ample, and $\widehat\pi_b$ is finite, so $2H_b-\alpha_b$ is ample.
+The surface $\widehat Y$ is a @{term:def:degree-of-del-pezzo-surface/del-pezzo-surface} of degree (@def:graded-object) $7$, so $-K_{\widehat Y}$ is ample, and $\widehat\pi_b$ is finite, so $2H_b-\alpha_b$ is ample.
 The isometry $g$ carries $2H_b-\alpha_b$ to the ample class $2H_{b'}-\alpha_{b'}$, so by the strong Torelli theorem [@BHPV04, Ch. VIII, Thm. 11.1] $g = \varphi^*$ for an isomorphism $\varphi\colon\widehat X_{b'}\to\widehat X_b$.
-The action of the automorphism group (@def:endomorphism-monoid) of a K3 surface on its second cohomology is faithful, so $\varphi$ conjugates $\widehat\iota_{\mathrm{dP},b'}$ to $\widehat\iota_{\mathrm{dP},b}$ and $\widehat\iota_{\Co,b'}$ to $\widehat\iota_{\Co,b}$.
-So $\varphi$ descends to an automorphism of $\widehat X_b/\widehat\iota_{\mathrm{dP},b} = \widehat Y$ that commutes (@def:commutative-diagram) with $\tau$, carries the branch curve of $b'$ to the branch curve of $b$, and preserves $e$ because $g(\alpha_b)=\alpha_{b'}$.
+The action of the @{term:def:endomorphism-monoid/automorphism-group} of a K3 surface on its second cohomology is faithful, so $\varphi$ conjugates $\widehat\iota_{\mathrm{dP},b'}$ to $\widehat\iota_{\mathrm{dP},b}$ and $\widehat\iota_{\Co,b'}$ to $\widehat\iota_{\Co,b}$.
+So $\varphi$ descends to an automorphism of $\widehat X_b/\widehat\iota_{\mathrm{dP},b} = \widehat Y$ that @{term:def:commutative-diagram/commutes} with $\tau$, carries the branch curve of $b'$ to the branch curve of $b$, and preserves $e$ because $g(\alpha_b)=\alpha_{b'}$.
 It therefore descends to an element of $G$ that carries $b'$ to $b$.
 Conversely, an element of $G$ that carries $b'$ to $b$ lifts to an isomorphism $\widehat X_{b'}\to\widehat X_b$ that commutes with both involutions and preserves $H$ and $\alpha$, so $\mathcal P(b) = \mathcal P(b')$.
 This proves (1).
 
 *The image.* The identity component of the centralizer of $\tau$ in $\Aut(Y)$ is the product of the diagonal tori of the two factors $\mathrm{PGL}_2$, which fixes each $\tau$-fixed point.
 So $\dim G = 2$, and by (1) every fibre of $\mathcal P$ has dimension at most $2$.
-By @prop:one-node-connected, $B$ is a nonempty open subset of a projective space (@def:projective-morphism-of-schemes) of dimension $11$, so the closure of the image of $\mathcal P$ has dimension at least $11-2 = 9$.
+By @prop:one-node-connected, $B$ is a nonempty open subset of a @{term:def:projective-morphism-of-schemes} of dimension $11$, so the closure of the image of $\mathcal P$ has dimension at least $11-2 = 9$.
 The target has dimension $\rank T_\Co-2 = 9$, so the closure of the image is a component of the target.
 By Chevalley's theorem the image is constructible, so it contains a nonempty Zariski-open subset of that component.
 By generic smoothness in characteristic $0$, the differential of $\mathcal P$ has rank $9$ on a dense open subset of $B$.
 This proves (2).
 
 *The very general member.* Let $v\in T_\Co$ be nonzero.
-The set $\bD(T_\Co)\cap v^\perp$ has dimension $8$, so by (2) the set of $b\in B$ whose period is orthogonal to a $\Gamma_{\mathrm{lab}}$-translate of $v$ is a proper closed analytic subset (@def:closed-analytic-subset) of the irreducible variety $B$.
+The set $\bD(T_\Co)\cap v^\perp$ has dimension $8$, so by (2) the set of $b\in B$ whose period is orthogonal to a $\Gamma_{\mathrm{lab}}$-translate of $v$ is a proper @{term:def:closed-analytic-subset} of the irreducible variety $B$.
 There are countably many $v$, so a very general $b$ lies in none of these subsets, and for such $b$ no nonzero class of $T_{\Co,b}$ is orthogonal to $H^{2,0}(\widehat X_b)$, that is, $T_{\Co,b}\cap\Pic(\widehat X_b) = 0$.
 Let $x\in\Pic(\widehat X_b)$.
 The automorphism $\widehat\iota_{\Co,b}$ preserves $\Pic(\widehat X_b)$, so $x-I_{\Co,b}x$ lies in $T_{\Co,b}\cap\Pic(\widehat X_b) = 0$, and $x\in S_{\Co,b}$.
@@ -691,8 +691,8 @@ Hence the chamber clause of @prob:coble-rigidity is false, and that problem with
 
 ::: {.proof}
 *The chamber, in the corpus's definition.*
-By @def:coble-polarization-classes, part 3, the chamber of a member is the component of $\mathcal C_b\setminus\bigcup_{\delta\in\Delta_b}\delta^\perp$ containing the ample cone, inside $\Pic(\widehat X_b)\tensor\RR$, where $\Delta_b$ is the set of effective classes of square $-2$.
-So $\mathfrak c_b$ is open in $\Pic(\widehat X_b)\tensor\RR$ and every facet (@def:facet-maximal-face) of it lies in $\delta^\perp$ for some $\delta\in\Delta_b$, with normal $\pm\delta$: two primitive classes defining the same hyperplane are proportional.
+By @def:coble-polarization-classes, part 3, the chamber of a member is the component of $\mathcal C_b\setminus\bigcup_{\delta\in\Delta_b}\delta^\perp$ containing the @{term:def:ample-cone}, inside $\Pic(\widehat X_b)\tensor\RR$, where $\Delta_b$ is the set of effective classes of square $-2$.
+So $\mathfrak c_b$ is open in $\Pic(\widehat X_b)\tensor\RR$ and every @{term:def:facet-maximal-face/facet} of it lies in $\delta^\perp$ for some $\delta\in\Delta_b$, with normal $\pm\delta$: two primitive classes defining the same hyperplane are proportional.
 An isometry $\gamma$ with $\gamma\mathfrak c_{b_0}=\mathfrak c_{b_\star}$ therefore has $\gamma(\Pic(\widehat X_{b_0})\tensor\RR)=\Pic(\widehat X_{b_\star})\tensor\RR$, a chamber being open in its own linear span.
 
 *The invariant.*
@@ -709,12 +709,12 @@ So $\nu(b)$ is the number of components of $H_b$-degree $1$ in the reducible fib
 Take
 $$f_0=5x^4y^4-2x^4y^2+3x^4+x^3y^3-4x^3y+2x^2y^4+x^2y^2+2x^2-3xy^3+7xy-y^4-5y^2,$$
 $$f_\star=8x^4y^4+7x^4y^2+6x^4+5x^3y^3+4x^3y+3x^2y^4+2x^2y^2+3x^2-13xy^3-28xy-10y^4+13y^2.$$
-Both are $\tau$-invariant, both vanish at $p$ with nondegenerate (@def:polarization) quadratic part, $2x^2+7xy-5y^2$ and $3x^2-28xy+13y^2$, and both branch curves are smooth away from $p$: the Jacobian ideal (@cons:pf-from-jacobian) is $\generators{x,y}$ in the chart at $p$ and the unit ideal in each of the other three charts of $\PP^1\times\PP^1$.
+Both are $\tau$-invariant, both vanish at $p$ with @{term:def:polarization/nondegenerate} quadratic part, $2x^2+7xy-5y^2$ and $3x^2-28xy+13y^2$, and both branch curves are smooth away from $p$: the Jacobian ideal (@cons:pf-from-jacobian) is $\generators{x,y}$ in the chart at $p$ and the unit ideal in each of the other three charts of $\PP^1\times\PP^1$.
 So both are members of @prop:one-node-family and the tuples attached to them by @prop:tuple-of-the-construction satisfy the five conditions.
 
 For $b_0$ the $y$-discriminant of $f_0$ is $x^2$ times a squarefree polynomial of degree (@def:graded-object) $22$ coprime to $x^2-1$, the $x$-discriminant is $y^2$ times a squarefree polynomial of degree $22$, and the leading $x$-coefficient is the squarefree $5y^4-2y^2+3$.
 A ruling whose fibre is not reduced gives a multiple root of the relevant discriminant, and a simple root of a discriminant which is otherwise squarefree means exactly one double point, that is a nodal fibre; so every ruling of either fibration away from the node's has an irreducible nodal fibre.
-The ruling through $p$ is $F_1=\set{x=0}$, and its strict transform (@def:strict-transform) $\widetilde F_1$ in $\Bl_pY$ satisfies $h_1=[\widetilde F_1]+[e]$; applying $\widehat\pi_b^*$ and using $\widehat\pi_b^*e=D_b$ (@lem:face-at-H, part 1) gives $L_1=\widehat\pi_b^*\widetilde F_1+D_b$, so that fibre is $\widehat\pi_b^*F_1=(L_1-D_b)+D_b$, with $H_b$-degrees $2$ and $0$, and the fibres at $x=\infty$ and at $y=\infty$ are smooth elliptic.
+The ruling through $p$ is $F_1=\set{x=0}$, and its @{term:def:strict-transform} $\widetilde F_1$ in $\Bl_pY$ satisfies $h_1=[\widetilde F_1]+[e]$; applying $\widehat\pi_b^*$ and using $\widehat\pi_b^*e=D_b$ (@lem:face-at-H, part 1) gives $L_1=\widehat\pi_b^*\widetilde F_1+D_b$, so that fibre is $\widehat\pi_b^*F_1=(L_1-D_b)+D_b$, with $H_b$-degrees $2$ and $0$, and the fibres at $x=\infty$ and at $y=\infty$ are smooth elliptic.
 None of those fibres contributes a component of $H_b$-degree $1$, so $\nu(b_0)=0$.
 
 For $b_\star$ the $y$-discriminant is $x^2(x-1)^2(x+1)^2$ times a squarefree polynomial of degree $18$ that does not vanish at $x=0,1,-1$, the $x$-discriminant is $y^2$ times a squarefree polynomial of degree $22$, the leading $x$-coefficient is the squarefree $8y^4+7y^2+6$, and $f_\star(1,y)=(y-1)^2(y-3)^2$ and $f_\star(-1,y)=(y+1)^2(y+3)^2$.
@@ -804,7 +804,7 @@ After contracting the full $L$-null configuration, its descent is ample.
 
 ::: {.proof}
 
-Against the fixed curve: $\psi^*L=H$ and $\psi^*C=2E$, so $2\,L\cdot C=\psi^*L\cdot\psi^*C=H\cdot(2E)=2\,H\cdot E=0$, whence $L\cdot C=0$; and $H^2 = (\psi^*L)^2 = \deg\psi\cdot L^2 = 2\,L^2$ (pullback (@def:pullback-square) by a finite morphism of degree (@def:graded-object) (@def:numerical-polarization) $\deg\psi$ scales squares by $\deg\psi$, and here $H^2 = 4$), so $L^2 = H^2/\deg\psi = 2$, using that $\psi$ has degree $2$, being the quotient by the involution $\iota_{\Co}$.
+Against the fixed curve: $\psi^*L=H$ and $\psi^*C=2E$, so $2\,L\cdot C=\psi^*L\cdot\psi^*C=H\cdot(2E)=2\,H\cdot E=0$, whence $L\cdot C=0$; and $H^2 = (\psi^*L)^2 = \deg\psi\cdot L^2 = 2\,L^2$ (@{term:def:pullback-square} by a finite morphism of degree (@def:graded-object) (@def:numerical-polarization) $\deg\psi$ scales squares by $\deg\psi$, and here $H^2 = 4$), so $L^2 = H^2/\deg\psi = 2$, using that $\psi$ has degree $2$, being the quotient by the involution $\iota_{\Co}$.
 
 Not ample: an ample class meets every curve positively, and $L\cdot C=0$ with $C$ a curve.
 
@@ -830,7 +830,7 @@ Since $K_{\wX}\sim0$ and $\wV$ is rational, $C\sim-2K_{\wV}$.
 Moreover, $2C^2=(2E)^2=-8$ and $C^2=-4$.
 
 ::: {.proposition #prop:antibicanonical-system title="anti-bicanonical system on the one-node locus"}
-For the resolved one-node Coble surface (@def:coble-surface),
+For the resolved one-node @{term:def:coble-surface},
 
 \[
 |-K_{\wV}|=\varnothing,
@@ -844,7 +844,7 @@ If $D\in|-2K_{\wV}|$, then $\psi^*D\in|2E|$.
 Since $E^2=-2$, every effective divisor linearly equivalent to $2E$ contains $E$; iterating gives $|2E|=\{2E\}$.
 Thus $D=C$.
 If $D\in|-K_{\wV}|$, then $\psi^*D\in|E|=\{E\}$.
-The pullback of a divisor (@def:pullback-of-divisor) from the quotient has even (@def:even-bilinear-form) multiplicity along a branch component, so this is impossible.
+The @{term:def:pullback-of-divisor} from the quotient has even (@def:even-bilinear-form) multiplicity along a branch component, so this is impossible.
 
 If the invariant branch curve has ordinary nodes at $k$ distinct fixed points, the same argument gives $|-2K_{\wV}| =\{C_1+\cdots+C_k\}$, where the $C_i$ are disjoint rational $(-4)$-curves.
 Thus $n=1$ on the generic Heegner divisor but not on its higher-codimension multiple-node loci.
@@ -879,7 +879,7 @@ p_a(R_{\wV})=4.
 :::
 
 ::: {.proof}
-Pulling back $2L+K_{\wV}$ gives $2H-E=\wR$, and $R_{\wV}=\psi_*\wR$ is the divisor on $\wV$ whose pullback (@def:pullback-square) is that class.
+Pulling back $2L+K_{\wV}$ gives $2H-E=\wR$, and $R_{\wV}=\psi_*\wR$ is the divisor on $\wV$ whose @{term:def:pullback-square} is that class.
 
 For the self-intersection, $H=\pi^*\OO_Y(1,1)$ and $H\cdot E=0$ because $E$ is the exceptional curve of the minimal resolution (@def:minimal-resolution-of-surface-singularity) of the $A_1$ point, hence contracts to a point of $Y$, so $\pi_*E=0$ and $H\cdot E=\OO_Y(1,1)\cdot\pi_*E=0$.
 So
@@ -940,7 +940,7 @@ Locally, $R^\sharp$ is the image of the union of the coordinate axes $(uv=0)$ in
 Its local class is $2$ in $\operatorname{Cl}(\frac{1}{4}(1,1))\cong\bZ/4$, so it is $\bQ$-Cartier of index $2$.
 
 ::: {.definition #def:open-stable-coble-pair title="open stable Coble pair" defines="open degree-$2$ stable Coble pair"}
-An open degree-$2$ stable Coble pair is
+An @{term:def:open-stable-coble-pair} is
 
 \[
 (V^\sharp,\epsilon R^\sharp),
@@ -972,7 +972,7 @@ The autonomous strategy should begin with a stack of labeled K3-cover data.
 The following definition is a mathematical specification; representability and equivalence with the singular pair moduli are required theorems.
 
 ::: {.definition #def:resolved-coble-cover-tuple title="The tuple $(\widetilde{\mcx}/S,\mce,\iota_{\Co},\iota_{\mathrm{dP}},\mch,\mcc)$" defines="$\widetilde{\mcx}/S$; $\mce$; $\iota_{\Co}$; $\iota_{\mathrm{dP}}$; $\mch$; $\mcc$"}
-Over a scheme (@def:scheme-as-lrs) $S$, consider the tuple
+Over a @{term:def:scheme-as-lrs/scheme} $S$, consider the tuple
 
 \[
 (\widetilde{\mcx}/S,
@@ -985,9 +985,9 @@ Over a scheme (@def:scheme-as-lrs) $S$, consider the tuple
 
 with the following properties.
 
-1. $\widetilde{\mcx}/S$ is a family of K3 surfaces, or a family with the controlled ADE singularities allowed by the period problem.
+1. @{term:def:resolved-coble-cover-tuple} is a family of K3 surfaces, or a family with the controlled ADE singularities allowed by the period problem.
 
-2. $\mce$ is a relative Cartier divisor whose geometric fibers (@def:fiber-cofiber) are smooth $(-2)$-curves.
+2. $\mce$ is a relative Cartier divisor whose geometric @{term:def:fiber-cofiber/fibers} are smooth $(-2)$-curves.
 
 3. $\iota_{\Co}$ is a nonsymplectic involution whose divisorial fixed locus is $\mce$.
 
@@ -1004,7 +1004,7 @@ The chamber and the effective root are part of the data because an abstract latt
 
 ### The singular-pair moduli problem {#sec-singular-moduli}
 
-::: {.definition #def:singular-coble-pair-tuple title="The tuple $(\mcv^\sharp/S,\mcl^\sharp,\tau_{\mathrm{dP}},\mcr^\sharp)$" defines="$\mcv^\sharp/S$; $\mcl^\sharp$; $\tau_{\mathrm{dP}}$; $\mcr^\sharp$"}
+::: {.definition #def:singular-coble-pair-tuple title="The tuple $(\mcv^\sharp/S,\mcl^\sharp,\tau_{\mathrm{dP}},\mcr^\sharp)$" defines="$\mcv^\sharp/S$; $\mcl^\sharp$; $\tau_{\mathrm{dP}}$; $\mcr^\sharp$; tau-mathrm-dp|$\tau_{\mathrm{dP}}$"}
 Over $S$, consider the tuple
 
 \[
@@ -1014,7 +1014,7 @@ Over $S$, consider the tuple
  \mcr^\sharp)
 \]
 
-such that each geometric fiber (@def:fiber-cofiber) has the following properties.
+such that each geometric @{term:def:fiber-cofiber} has the following properties.
 
 1. $V^\sharp$ is a normal rational surface with one $\frac{1}{4}(1,1)$ singularity.
 
@@ -1022,7 +1022,7 @@ such that each geometric fiber (@def:fiber-cofiber) has the following properties
 
 3. $L^\sharp$ is an ample degree-$2$ class.
 
-4. $\tau_{\mathrm{dP}}$ is an involution whose divisorial fixed locus is $R^\sharp$.
+4. @{term:def:singular-coble-pair-tuple/tau-mathrm-dp} is an involution whose divisorial fixed locus is $R^\sharp$.
 
 5. $R^\sharp$ is ample, $\bQ$-Cartier, and $(R^\sharp)^2=8$.
 
@@ -1050,12 +1050,14 @@ Dropping the degree-$4$ polarization (@def:numerical-polarization) and the del P
  \right).
 \]
 
-The corresponding geometric monodromy group is defined from the direct unpolarized Coble moduli stack.
-The expected equality $\Gamma_{\Co}^{\mathrm{dir}}=O^+(T_{\Co})$ is compatible with the full stabilizer (@def:group-orbit) lemma below, but it remains a geometric monodromy statement until the direct period theorem is proved.
-The group $\Gamma_\Co$ of @def:gamma-co-groups, the monodromy group of the VHS on the universal family over the moduli stack of Coble surfaces, has $\Gamma_\Co(B)\subseteq\widetilde\Orth^+(T_\Co)$ on the labelled presentation (@thm:gamma-co-is-stable(1)), the reverse inclusion and the equality being @qst:gamma-co-sign-is-realised; no relation between $\Gamma_{\Co}^{\mathrm{dir}}$ and $\Gamma_\Co$ is established.
+The corresponding @{term:def:geometric-monodromy} is defined from the direct unpolarized Coble moduli stack.
+The expected equality $\Gamma_{\Co}^{\mathrm{dir}}=O^+(T_{\Co})$ is compatible with the full @{term:def:group-orbit/stabilizer} lemma below, but it remains a geometric monodromy statement until the direct period theorem is proved.
+The group $\Gamma_\Co$ of @def:gamma-co-groups, the @{term:def:transport-and-monodromy/monodromy-group} of the VHS on the universal family over the moduli stack of @{term:def:coble-surface/coble-surfaces}, has $\Gamma_\Co(B)\subseteq\widetilde\Orth^+(T_\Co)$ on the labelled presentation (@thm:gamma-co-is-stable(1)), the reverse inclusion and the equality being @qst:gamma-co-sign-is-realised; no relation between @{term:def:unpolarized-centralizer-image} and $\Gamma_\Co$ is established.
 :::
 
 ::: {.definition #def:heegner-stabilizer-image title="The image of the Heegner stabilizer in $O^+(T_{\Co})$" defines="$\Gamma_{\Co,2}^{\mathrm{Hdg}}$"}
+
+The subgroup @{term:def:heegner-stabilizer-image} is defined by the image below.
 
 \[
 \Gamma_{\Co,2}^{\mathrm{Hdg}}
@@ -1069,6 +1071,8 @@ The group $\Gamma_\Co$ of @def:gamma-co-groups, the monodromy group of the VHS o
 This image is the natural group of a fixed normalized Heegner component once the Enriques construction has been fixed.
 
 ::: {.definition #def:labeled-centralizer-image title="The image of the labeled centralizer in $O^+(T_{\Co})$" defines="$\Gamma_{\Co,2}^{\mathrm{dir}}$"}
+
+The subgroup @{term:def:labeled-centralizer-image} is defined by the image below.
 
 \[
 \Gamma_{\Co,2}^{\mathrm{dir}}
@@ -1086,8 +1090,8 @@ The chamber $\mcc$ is part of the datum of @def:labeled-centralizer-image. It is
 
 This is the arithmetic group naturally attached to the autonomous lattice datum, provided the labeled rigidity theorem holds.
 
-::: {.definition #def:geometric-monodromy title="geometric monodromy group" defines="geometric monodromy group; $\Gamma_{\Co,2}^{\mathrm{geom}}$"}
-$\Gamma_{\Co,2}^{\mathrm{geom}}$ is the image of the orbifold monodromy representation (@def:transport-and-monodromy) of the connected direct moduli stack of polarized Coble data on the local system of lattices (@def:local-system-of-lattices) $T_{\Co}$ of the universal family (@def:classifying-object) on that stack, that is, on the fundamental groupoid of the stack (@def:transport-and-monodromy).
+::: {.definition #def:geometric-monodromy title="geometric monodromy group" defines="geometric monodromy group; $\Gamma_{\Co,2}^{\mathrm{geom}}$; gamma-co-2-mathrm-geom|$\Gamma_{\Co,2}^{\mathrm{geom}}$"}
+@{term:def:geometric-monodromy/gamma-co-2-mathrm-geom} is the image of the orbifold @{term:def:transport-and-monodromy/monodromy-representation} of the connected direct moduli stack of polarized Coble data on the @{term:def:local-system-of-lattices} $T_{\Co}$ of the @{term:def:classifying-object/universal-family} on that stack, that is, on the fundamental groupoid of the stack (@def:transport-and-monodromy).
 :::
 
 Finally, the degree-$2$ marking gives an orthogonal decomposition $A_{T_{\mathrm{En}}} \cong A_{U(2)}\perp A_{E_8(2)}$, and hence the finite subgroup $P:=O(q_{U(2)})\cross O(q_{E_8(2)})$.
@@ -1109,9 +1113,9 @@ Prove
  =\Gamma_{\Co,2}^{\mathrm{cong}}.
 \]
 
-Each equality requires a separate argument: global Torelli and parallel transport for the first, labeled embedding comparison for the second, and discriminant-form gluing for the third.
-The third is now settled in the form it can hold in: the block condition on the two gluings is decided affirmatively, so $\Gamma^{\mathrm{Hdg}}_\Co = \Gamma^\theta_\Co = \Gamma^{\mathrm{cong}}_{\Co,2}\intersect\Orth^+(T_\Co)$ (@cor:gamma-hdg-is-congruence, with @prop:coble-block-compatibility), the congruence group exceeding that by the spinor sign of $s_\zeta$ alone.
-The second is decided at both its readings: the four-label image without the chamber is the Heegner group, by @thm:reflected-pair-integral-gluing; at a member with $\Pic(\widehat X_b)=S_{\Co,b}$ the chamber adds no condition, by @prop:direct-eq-heegner. For the actual chamber at the explicit special member, @thm:chamber-subscript-image gives a strict inclusion, so the memberwise equality in the displayed target is false. The monodromy calculation of @thm:B25 uses the arithmetic deck group, equivalently the four-label image or the chamber-preserving image at a generic basepoint. It must not identify that constant (up to conjugacy) monodromy group with the chamber stabilizer of every special member. The Heegner and $\theta$ groups are the component-preserving half of the congruence group, the latter being the union of this half with its $s_\zeta$-coset.
+Each equality requires a separate argument: global Torelli and @{term:cons:calculus-transport/parallel-transport} for the first, labeled embedding comparison for the second, and discriminant-form gluing for the third.
+The third is now settled in the form it can hold in: the block condition on the two gluings is decided affirmatively, so $\Gamma^{\mathrm{Hdg}}_\Co = \Gamma^\theta_\Co = \Gamma^{\mathrm{cong}}_{\Co,2}\intersect\Orth^+(T_\Co)$ (@cor:gamma-hdg-is-congruence, with @prop:coble-block-compatibility), the @{term:def:congruence-group/congruence-group} exceeding that by the spinor sign of $s_\zeta$ alone.
+The second is decided at both its readings: the four-label image without the chamber is the Heegner group, by @thm:reflected-pair-integral-gluing; at a member with $\Pic(\widehat X_b)=S_{\Co,b}$ the chamber adds no condition, by @prop:direct-eq-heegner. For the actual chamber at the explicit special member, @thm:chamber-subscript-image gives a strict inclusion, so the memberwise equality in the displayed target is false. The monodromy calculation of @thm:B25 uses the arithmetic deck group, equivalently the four-label image or the chamber-preserving image at a generic basepoint. It must not identify that constant (up to conjugacy) @{term:def:transport-and-monodromy/monodromy-group} with the chamber stabilizer of every special member. The Heegner and $\theta$ groups are the component-preserving half of the @{term:def:congruence-group/congruence-group}, the latter being the union of this half with its $s_\zeta$-coset.
 
 With $\alpha$ the vector $\delta$ of @lem:coble-heegner-vector, $\Gamma^{\mathrm{Hdg}}_{\Co,2}$ is the group $\Gamma^{\mathrm{Hdg}}_\Co$ of @prop:gamma-co-in-heegner-group.
 The images of $\Gamma^{\mathrm{Hdg}}_{\Co,2}$ and $\Gamma^{\mathrm{cong}}_{\Co,2}\intersect\Orth^+(T_\Co)$ in $\Orth(q_{T_\Co})$, their indices over $\widetilde\Orth^+(T_\Co)$, and the condition under which the two groups coincide are @prop:gamma-cong-eq-heegner.
@@ -1150,14 +1154,14 @@ The exact sequence is the one relating the two orthogonal groups through the ind
 
 *Surjectivity.*
 An isometry $g\in O^+(T_{\Co})$ preserves the discriminant form $q_{T_{\Co}}$, since $A_{T_{\Co}}$ is computed from $T_{\Co}$ alone.
-To extend it must also fix the gluing class $[\eta/2]$, and it does: by @prop:coble-discriminant-group the discriminant representation (@def:discriminant-rep) of $\Orth(T_{\Co})$ factors through the isomorphism $\Orth(A_{T_{\Co}}, q_{T_{\Co}})\iso\Orth(A^0, q_{T_{\Co}}|_{A^0})$, where $A^0$ is the index-$2$ subgroup carrying the classes of integral $q$-value, and injectivity of that restriction together with the orthogonality of the decomposition $A_{T_{\Co}} = \ZZ\overline{h}\perp A^0$ forces the image of $\overline{h} = [\eta/2]$ to be $\overline{h}$ itself.
+To extend it must also fix the gluing class $[\eta/2]$, and it does: by @prop:coble-discriminant-group the @{term:def:discriminant-rep/discriminant-representation} of $\Orth(T_{\Co})$ factors through the isomorphism $\Orth(A_{T_{\Co}}, q_{T_{\Co}})\iso\Orth(A^0, q_{T_{\Co}}|_{A^0})$, where $A^0$ is the index-$2$ subgroup carrying the classes of integral $q$-value, and injectivity of that restriction together with the orthogonality of the decomposition $A_{T_{\Co}} = \ZZ\overline{h}\perp A^0$ forces the image of $\overline{h} = [\eta/2]$ to be $\overline{h}$ itself.
 The classes of $q$-value $\tfrac12$ modulo $\ZZ$ form the coset $\overline{h} + A^0$, of order $2^{10}$, so the value of $q$ alone does not determine $\overline{h}$.
-So $g$ preserves the gluing subgroup $H$ of @thm:nikulin-gluing determined by the primitive (@def:primitive-embedding) vector $\eta$, and hence extends to the overlattice: by the gluing criterion, isometries of the two summands preserving $H$ glue to an isometry of the overlattice.
+So $g$ preserves the gluing subgroup $H$ of @thm:nikulin-gluing determined by the @{term:def:primitive-embedding/primitive} vector $\eta$, and hence extends to the overlattice: by the gluing criterion, isometries of the two summands preserving $H$ glue to an isometry of the overlattice.
 The two choices of sign of the action on the line $\ZZ\alpha$ are the two extensions, and both lie in $O^+(T_{\En})$ because $\alpha$ is negative and the positive plane is untouched.
 
 *The kernel.*
 The kernel of the restriction is the subgroup of $\Stab_{O^+(T_{\En})}(\bZ\alpha)$ acting trivially on $\alpha^{\perp}$.
-Such an isometry preserves $\alpha$ (the stabilizer (@def:group-orbit) condition) and the whole of $T_{\Co}$, and acts trivially there; it therefore acts by a scalar on the rank-one complement $\bZ\alpha$, and being an isometry with $\alpha^2=-2$ the only scalars are $\pm1$.
+Such an isometry preserves $\alpha$ (the @{term:def:group-orbit/stabilizer} condition) and the whole of $T_{\Co}$, and acts trivially there; it therefore acts by a scalar on the rank-one complement $\bZ\alpha$, and being an isometry with $\alpha^2=-2$ the only scalars are $\pm1$.
 The scalar $+1$ is the identity, and the scalar $-1$ is the reflection $w_\alpha$ in the root $\alpha$.
 So the kernel is $\langle w_\alpha\rangle$, of order $2$.
 :::
@@ -1189,7 +1193,7 @@ and
    \backslash\bD_{\Co}.
 \]
 
-The period theorem for classical Coble surfaces identifies an open subset of an orthogonal modular variety of this lattice type [@DK13, Prop. 3.2].
+The period theorem for classical @{term:def:coble-surface/coble-surfaces} identifies an open subset of an orthogonal modular variety of this lattice type [@DK13, Prop. 3.2].
 The direct polarized period theorem and the equality of the two polarized quotients are required results, not consequences of the abstract lattice isomorphism.
 
 ### The required diagram of period quotients {#sec-period-diagram}
@@ -1255,7 +1259,7 @@ The arithmetic group $\Gamma_e$, not the full orthogonal group of $\oT_e$, is th
 ### The unpolarized Coble boundary {#sec-unpolarized-cusps}
 
 ::: {.theorem #thm:unpolarized-cusps title="unpolarized Coble cusps"}
-The quotient $O^+(T_{\Co})\backslash\bD_{\Co}$ has one orbit (@def:group-orbit) of primitive isotropic lines and one orbit of primitive isotropic planes.
+The quotient $O^+(T_{\Co})\backslash\bD_{\Co}$ has one @{term:def:group-orbit/orbit} of primitive isotropic lines and one orbit of primitive isotropic planes.
 For representatives $e$ and $J$,
 
 \[
@@ -1274,8 +1278,8 @@ planes it is @thm:plane-transitivity-tco. The quotients are given by @cor:tco-is
 
 ### Reduction to the discriminant form {#sec-finite-shadow}
 
-For a $2$-elementary lattice, a primitive isotropic vector of divisibility $2$ determines a nonzero isotropic class in the discriminant group.
-Write $R_{\gent}$ for the image of $\Stab_{\gent}(\delta)$ in $\Orth(T_\Co)$ (@prop:gamma-co-images(3)), the arithmetic group that the computations of this section use; it is not the monodromy group $\Gamma_{\Co,2}$ of @def:gamma-co-groups (@thm:coble-monodromy-versus-enriques).
+For a $2$-elementary lattice, a primitive @{term:def:isotropic-subspace/isotropic-vector} of divisibility $2$ determines a nonzero isotropic class in the discriminant group.
+Write $R_{\gent}$ for the image of $\Stab_{\gent}(\delta)$ in $\Orth(T_\Co)$ (@prop:gamma-co-images(3)), the arithmetic group that the computations of this section use; it is not the @{term:def:transport-and-monodromy/monodromy-group} $\Gamma_{\Co,2}$ of @def:gamma-co-groups (@thm:coble-monodromy-versus-enriques).
 Thus reduction modulo the lattice gives maps
 
 \[
@@ -1342,16 +1346,16 @@ The sizes are @tbl-finite-vector-orbits and @tbl-finite-plane-orbits.
 
 : Finite totally singular plane orbits. {#tbl-finite-plane-orbits}
 
-::: {.definition #def:plane-star title="Stars of an order-$4$ isotropic subgroup" defines="star"}
-Let $J\leq A_{T_\Co}$ be an order-$4$ isotropic (@def:orthogonal-complement) subgroup. Put $A^0=[h/2]^\perp\subset A_{T_\Co}$ and $V=(J^\perp\cap A^0)/J$. Every isotropic class lies in $A^0$; under the identification of @lem:gco-orbit-transfer this is exactly the quotient $J^\perp/J$ formed in $A_{S_\En}$, with its $\bF_2$-valued quadratic form.
-A *star* of $J$ is a set of seven nonsingular vectors of $V$ that are pairwise non-orthogonal.
+::: {.definition #def:plane-star title="Stars of an order-$4$ isotropic subgroup" defines="star; stars|stars"}
+Let $J\leq A_{T_\Co}$ be an order-$4$ @{term:def:orthogonal-complement/isotropic} subgroup. Put $A^0=[h/2]^\perp\subset A_{T_\Co}$ and $V=(J^\perp\cap A^0)/J$. Every isotropic class lies in $A^0$; under the identification of @lem:gco-orbit-transfer this is exactly the quotient $J^\perp/J$ formed in $A_{S_\En}$, with its $\bF_2$-valued quadratic form.
+A @{term:def:plane-star} of $J$ is a set of seven nonsingular vectors of $V$ that are pairwise non-orthogonal.
 :::
 
 ::: {.lemma #lem:plane-stars title="Stars and the plane orbits over $J$"}
 Let $J$ be an order-$4$ isotropic subgroup and $F = \Stab_{\Orth(q)}(J)$.
 
-1. $J$ has eight stars (@def:plane-star), and $F$ permutes them transitively.
-2. For a primitive isotropic plane $P$ with $J(P) = J$, the group $\rho(\Stab_{\Orth(B)}(P))$ is the stabilizer (@def:group-orbit) in $F$ of exactly one star $s(P)$, and $s(gP) = \rho(g)\,s(P)$ for $g\in\Orth(B)$.
+1. $J$ has eight @{term:def:plane-star/stars}, and $F$ permutes them transitively.
+2. For a primitive isotropic plane $P$ with $J(P) = J$, the group $\rho(\Stab_{\Orth(B)}(P))$ is the @{term:def:group-orbit/stabilizer} in $F$ of exactly one star $s(P)$, and $s(gP) = \rho(g)\,s(P)$ for $g\in\Orth(B)$.
 3. The map $P\mapsto s(P)$ induces a bijection from the eight $\ker\rho$-orbits of primitive isotropic planes over $J$ onto the eight stars of $J$.
 :::
 
@@ -1359,7 +1363,7 @@ Let $J$ be an order-$4$ isotropic subgroup and $F = \Stab_{\Orth(q)}(J)$.
 In the coordinates of @thm:coble-plane-stabilizer-image(4), $V$ is the six-dimensional plus-type space $V_6$ of even-weight classes $\sum c_i\bar d_i$, and $\beta(x,y)$ is the parity of the number of common coordinates.
 The nonsingular vectors of $V_6$ are the $21$ classes of weight $2$ and the $7$ classes of weight $6$. Label them by the $28$ two-element subsets of $\{1,\dots,8\}$: the weight-$2$ class $\bar d_i+\bar d_j$ corresponds to $\{i,j\}$, and the weight-$6$ class missing $\bar d_i$ corresponds to $\{i,8\}$. Directly from the common-coordinate formula for $\beta$, two distinct nonsingular vectors have $\beta=1$ exactly when their two-element labels intersect. Thus a star is a collection of seven pairwise intersecting two-element subsets of an eight-element set. Such a collection must be the seven pairs containing a fixed label: indeed, if it contains $\{i,j\}$ and $\{i,k\}$ but not every pair contains $i$, a pair meeting both must be $\{j,k\}$, after which every pair meeting all three is one of these three. Hence there are exactly eight stars $s_i$, one for each label $i=1,\dots,8$.
 
-The stabilizer $F=\Stab_{\Orth(q)}(J)$ acts on $V_6$ through its full Levi quotient $\Orth^+(6,2)$ (@thm:coble-plane-stabilizer-image(4)). Each isometry preserves $\beta$ and hence permutes the eight maximal seven-cliques, giving a homomorphism $\Orth^+(6,2)\to S_8$. This homomorphism is injective (@def:injective-map): every nonsingular vector is the unique intersection of the two distinct stars indexed by its pair label, so an isometry fixing all stars fixes all $28$ nonsingular vectors; the weight-$2$ vectors span $V_6$, so it is the identity. Since $\abs{\Orth^+(6,2)}=8!$ by the exceptional isomorphism in @thm:coble-plane-stabilizer-image(4), the homomorphism is onto $S_8$. In particular $F$ acts transitively on the eight stars.
+The stabilizer $F=\Stab_{\Orth(q)}(J)$ acts on $V_6$ through its full Levi quotient $\Orth^+(6,2)$ (@thm:coble-plane-stabilizer-image(4)). Each isometry preserves $\beta$ and hence permutes the eight maximal seven-cliques, giving a homomorphism $\Orth^+(6,2)\to S_8$. This homomorphism is @{term:def:injective-map/injective}: every nonsingular vector is the unique intersection of the two distinct stars indexed by its pair label, so an isometry fixing all stars fixes all $28$ nonsingular vectors; the weight-$2$ vectors span $V_6$, so it is the identity. Since $\abs{\Orth^+(6,2)}=8!$ by the exceptional isomorphism in @thm:coble-plane-stabilizer-image(4), the homomorphism is onto $S_8$. In particular $F$ acts transitively on the eight stars.
 
 The image $S=\rho(\Stab_{\Orth(B)}(P))$ of the standard plane acts on $V_6$ through the coordinate permutations $S_7$, because its unipotent radical acts trivially on $J^{\perp}/J$; this is precisely the subgroup fixing label $8$ and permuting labels $1,\dots,7$. Since $S$ contains the full unipotent radical of $F$ and its Levi image is $S_3\times S_7$ (@thm:coble-plane-stabilizer-image(3), (4)), it equals the full stabilizer of $s_8$ in $F$.
 So each primitive isotropic plane $P$ determines one star $s(P)$ of $J(P)$, the star fixed by $\rho(\Stab_{\Orth(B)}(P))$, and $s(gP) = \rho(g)\,s(P)$.
@@ -1369,11 +1373,11 @@ There is also an **intrinsic integral construction** of $s(P)$, without choosing
 :::
 
 ::: {.lemma #lem:coble-full-finite-image-root-lifts title="Explicit integral reflection lifts of the full Coble discriminant group"}
-For $T_\Co=B(2)$ with $B\cong\latI_{2,9}$, the finite discriminant image $\rho(\Orth(B))=\Orth(q)$ is generated by the reductions of integral reflections in vectors of square $\pm2$ in $B$. One may construct $496$ such roots, one in each nonsingular class of the ten-dimensional even-norm subspace $V\subset B/2B$. Their action on the $527$ nonzero isotropic classes (@def:descent-class) is faithful and generates a group (@def:group) of order $46\,998\,591\,897\,600=\abs{\Orth(q)}$.
+For $T_\Co=B(2)$ with $B\cong\latI_{2,9}$, the finite discriminant image $\rho(\Orth(B))=\Orth(q)$ is generated by the reductions of integral reflections in vectors of square $\pm2$ in $B$. One may construct $496$ such roots, one in each nonsingular class of the ten-dimensional even-norm subspace $V\subset B/2B$. Their action on the $527$ nonzero @{term:def:descent-class/isotropic-classes} is faithful and generates a @{term:def:group/group} of order $46\,998\,591\,897\,600=\abs{\Orth(q)}$.
 :::
 
 ::: {.proof}
-The identification $B\cong\latI_{2,9}$ is @prop:tco-as-twist. In its diagonal basis $B=\generators{1}^{\oplus2}\perp\generators{-1}^{\oplus9}$, the characteristic vector (@def:characteristic-vector) $w=(1,\ldots,1)\bmod2$ is fixed by every integral isometry. The even-norm hyperplane $V=w^\perp\subset B/2B$ has dimension ten; the discriminant quadratic form (@def:discquad) restricts to $q(x)=(x,x)_B/2\bmod2$ on $V$. Since $w\notin V$, the decomposition $B/2B=V\oplus\generators{w}$ and the orthogonality of $w$ to $V$ identify $\Orth(q)$ with the orthogonal group of this ten-dimensional plus-type form. The latter has $527$ nonzero singular and $496$ nonsingular vectors and order
+The identification $B\cong\latI_{2,9}$ is @prop:tco-as-twist. In its diagonal basis $B=\generators{1}^{\oplus2}\perp\generators{-1}^{\oplus9}$, the @{term:def:characteristic-vector} $w=(1,\ldots,1)\bmod2$ is fixed by every integral isometry. The even-norm hyperplane $V=w^\perp\subset B/2B$ has dimension ten; the @{term:def:discquad} restricts to $q(x)=(x,x)_B/2\bmod2$ on $V$. Since $w\notin V$, the decomposition $B/2B=V\oplus\generators{w}$ and the orthogonality of $w$ to $V$ identify $\Orth(q)$ with the orthogonal group of this ten-dimensional plus-type form. The latter has $527$ nonzero singular and $496$ nonsingular vectors and order
 \[
 2\cdot2^{20}(2^5-1)\prod_{i=1}^{4}(2^{2i}-1)=46\,998\,591\,897\,600.
 \]
@@ -1382,19 +1386,19 @@ For a nonsingular class $x\in V$, take its coordinate vector $v\in\{0,1\}^{11}$.
 The executable certificate `computations/reports/coble_full_discriminant_root_lifts.py` constructs all $496$ roots, verifies the Gram identity and determinant of every integral reflection, and checks its reduction on all eleven coordinate basis vectors. It also supplies an explicit integral unimodular matrix $M$ of determinant $-1$ with $M\,\operatorname{diag}(1,1,-1,\ldots,-1)M^T=\langle1
 angle\oplus U\oplus E_8(-1)$, thereby transporting **every** root and reflection to the actual standard $T_\Co$ basis and verifying their integral Gram identities there. Finally it verifies that the $527$ nonzero singular classes span $V$ and computes the generated permutation group's order by Schreier--Sims. The returned order equals the full orthogonal-group order above, so these reflections generate the entire finite discriminant image. In fact, the certificate also checks that the ten parity masks $(1836,269,54,418,354,390,649,562,650,957)$ already generate the same group through their explicitly constructed integral root reflections. Thus these ten integral reflections suffice for every finite-image word lift; this asserts no generation of the integral discriminant kernel (@def:mm-integral-spinor-data). The executed output is `computations/reports/coble_full_discriminant_root_lifts-run.txt`. This constructs lifts of the *finite image*, not generators of $\ker\rho$.
 
-The same executable constructs a Schreier orbit (@def:group-orbit) tree on all $527$ nonzero singular discriminant classes using only these ten integral reflections. Starting from a primitive isotropic basis (@def:isotropic-basis-hyperbolic-plane) vector of $U$, each tree path (@def:path-connectedness) gives a product of explicit standard-basis integral reflection matrices carrying it to a primitive integral isotropic vector (@def:isotropic-subspace) in the prescribed discriminant class. All $527$ resulting integral vectors are checked for exact norm zero, primitivity, and reduction modulo $2$; a sample word is checked by multiplying the integral matrices and verifying exact equality of its image with the constructed vector. The complete machine-readable certificate `computations/reports/coble_singular_integral_representatives.json` records the standard Gram matrix, ten integral generator roots, and for every class its integral vector and generator word. An independent pure-integer replay checked all $527$ word products and their norm and primitivity. Thus every nonzero singular discriminant class has a constructively certified primitive integral isotropic representative. This does not supply transporters between arbitrary prescribed integral isotropic vectors or flags: the latter additionally requires the stabilizer-fibre theorem and its integral witnesses.
+The same executable constructs a Schreier @{term:def:group-orbit/orbit} tree on all $527$ nonzero singular @{term:def:lattice-discriminant-class/discriminant-classes} using only these ten integral reflections. Starting from a primitive @{term:def:isotropic-basis-hyperbolic-plane/isotropic-basis} vector of $U$, each tree @{term:def:path-connectedness} gives a product of explicit standard-basis integral reflection matrices carrying it to a primitive integral @{term:def:isotropic-subspace/isotropic-vector} in the prescribed @{term:def:lattice-discriminant-class/discriminant-class}. All $527$ resulting integral vectors are checked for exact norm zero, primitivity, and reduction modulo $2$; a sample word is checked by multiplying the integral matrices and verifying exact equality of its image with the constructed vector. The complete machine-readable certificate `computations/reports/coble_singular_integral_representatives.json` records the standard Gram matrix, ten integral generator roots, and for every class its integral vector and generator word. An independent pure-integer replay checked all $527$ word products and their norm and primitivity. Thus every nonzero singular @{term:def:lattice-discriminant-class/discriminant-class} has a constructively certified primitive integral isotropic representative. This does not supply transporters between arbitrary prescribed integral @{term:def:isotropic-subspace/isotropic-vectors} or flags: the latter additionally requires the stabilizer-fibre theorem and its integral witnesses.
 :::
 
 ::: {.lemma #lem:coble-explicit-vector-parabolic-image title="Explicit integral root section of the isotropic-vector parabolic image"}
-Let $B=\latI_{2,9}$ and $u=e_0+e_2$, with $e_0^2=1$ and $e_2^2=-1$. Write $c=u\bmod2\in V$. Every one of the $240$ nonsingular $x\in V\intersect c^\perp$ admits an integral norm-$\pm2$ lift $r_x\in u^\perp$ in its parity class. The integral reflections $s_{r_x}$ fix $u$ *exactly*, and their finite reductions generate the entire stabilizer (@def:group-orbit) $\Stab_{\Orth(q)}(c)$ of order $89\,181\,388\,800$. In particular,
+Let $B=\latI_{2,9}$ and $u=e_0+e_2$, with $e_0^2=1$ and $e_2^2=-1$. Write $c=u\bmod2\in V$. Every one of the $240$ nonsingular $x\in V\intersect c^\perp$ admits an integral norm-$\pm2$ lift $r_x\in u^\perp$ in its parity class. The integral reflections $s_{r_x}$ fix $u$ *exactly*, and their finite reductions generate the entire @{term:def:group-orbit/stabilizer} $\Stab_{\Orth(q)}(c)$ of order $89\,181\,388\,800$. In particular,
 \[
 \rho(\Stab_{\Orth(B)}(u))=\Stab_{\Orth(q)}(c).
 \]
-In fact, the ten root parity classes $(1919,215,58,359,311,335,591,538,2016,594)$ already generate this full finite stabilizer image, as the same exact Schreier--Sims computation verifies. The construction supplies a ten-generator finite-image word section using actual integral isometries that fix the prescribed primitive isotropic vector (@def:isotropic-subspace). As an executable word-lifting witness, the certificate factors an additional stabilizer symmetry through these ten generators using the exact permutation-group word problem, multiplies the corresponding integral reflection matrices, checks that the resulting matrix fixes $u$ exactly, and verifies its reduction on every singular discriminant class. The independent integer regression verifies the complete reduced matrix on an integral basis and exact vector fixing.
+In fact, the ten root parity classes $(1919,215,58,359,311,335,591,538,2016,594)$ already generate this full finite stabilizer image, as the same exact Schreier--Sims computation verifies. The construction supplies a ten-generator finite-image word section using actual integral isometries that fix the prescribed primitive @{term:def:isotropic-subspace/isotropic-vector}. As an executable word-lifting witness, the certificate factors an additional stabilizer symmetry through these ten generators using the exact permutation-group word problem, multiplies the corresponding integral reflection matrices, checks that the resulting matrix fixes $u$ exactly, and verifies its reduction on every singular @{term:def:lattice-discriminant-class/discriminant-class}. The independent integer regression verifies the complete reduced matrix on an integral basis and exact vector fixing.
 :::
 
 ::: {.proof}
-Represent $x$ by its zero-one coordinate vector $r$. The condition $(x,c)=0$ gives $r_0=r_2$, so $r\in u^\perp$ integrally. Its norm is $r_1^2-\sum_{j=3}^{10}r_j^2$, congruent to $2$ modulo $4$ and lying between $-8$ and $1$; hence it is $-6$ or $-2$. If it is $-6$, replace $r_1=0$ by $2$, increasing the norm by $4$, or replace $r_1=1$ by $3$, increasing the norm by $8$. This produces a root of norm $-2$ or $2$ in the same parity class, still orthogonal to $u$. Each root reflection is integral, fixes $u$, and reduces to the nonsingular symmetry $s_x$ on $V$. The exact certificate `computations/reports/coble_full_discriminant_root_lifts.py` enumerates these classes, verifies every root's norm, parity, and orthogonality to $u$, and computes the generated permutation group (@def:group) on the $527$ singular vectors by Schreier--Sims. Its order is $89\,181\,388\,800$, exactly $\abs{\Orth(q)}/527$. The full orthogonal group is transitive on the $527$ nonzero singular vectors, so this is the order of $\Stab_{\Orth(q)}(c)$. Containment and equality of orders prove the assertion. Conjugation by the integral reflection-word transporters of @lem:coble-full-finite-image-root-lifts gives the corresponding explicit section for any nonzero singular discriminant class and its constructed primitive integral representative.
+Represent $x$ by its zero-one coordinate vector $r$. The condition $(x,c)=0$ gives $r_0=r_2$, so $r\in u^\perp$ integrally. Its norm is $r_1^2-\sum_{j=3}^{10}r_j^2$, congruent to $2$ modulo $4$ and lying between $-8$ and $1$; hence it is $-6$ or $-2$. If it is $-6$, replace $r_1=0$ by $2$, increasing the norm by $4$, or replace $r_1=1$ by $3$, increasing the norm by $8$. This produces a root of norm $-2$ or $2$ in the same parity class, still orthogonal to $u$. Each root reflection is integral, fixes $u$, and reduces to the nonsingular symmetry $s_x$ on $V$. The exact certificate `computations/reports/coble_full_discriminant_root_lifts.py` enumerates these classes, verifies every root's norm, parity, and orthogonality to $u$, and computes the generated permutation @{term:def:group/group} on the $527$ singular vectors by Schreier--Sims. Its order is $89\,181\,388\,800$, exactly $\abs{\Orth(q)}/527$. The full orthogonal group is transitive on the $527$ nonzero singular vectors, so this is the order of $\Stab_{\Orth(q)}(c)$. Containment and equality of orders prove the assertion. Conjugation by the integral reflection-word transporters of @lem:coble-full-finite-image-root-lifts gives the corresponding explicit section for any nonzero singular @{term:def:lattice-discriminant-class/discriminant-class} and its constructed primitive integral representative.
 :::
 
 ::: {.lemma #lem:coble-eight-integral-plane-seeds title="Eight explicit integral plane lifts over every finite Coble plane"}
@@ -1406,11 +1410,11 @@ These eight primitive integral isotropic planes have the same order-four discrim
 :::
 
 ::: {.proof}
-Each $r_i$ has square $8-6=2$, so its reflection is integral. Its mod-two class is $w_i=\sum_{j\ne i}d_j$, orthogonal to $J_0$; thus $s_{r_i}$ fixes $J_0$ modulo two. The planes $P_i$ are primitive and isotropic because they are images of $P_0$ under integral isometries. In $J_0^\perp/J_0$, the intrinsic star (@def:plane-star) of $P_0$ is $s_0=\{w_1,\ldots,w_7\}$ (@lem:plane-stars). The image star $s_i=s_{w_i}(s_0)$ consists of $w_i$ and the six classes $w_i+w_j=d_i+d_j$ for $j\ne i$. Thus $s_i$ has exactly one weight-six class, namely $w_i$, while $s_0$ has seven; the eight stars are pairwise distinct. By @lem:plane-stars(3), they exhaust the eight integral $\ker\rho$-orbits above $J_0$. The ten reflections generate the full finite orthogonal image by @lem:coble-full-finite-image-root-lifts; this group acts transitively on the $23\,715$ totally singular two-planes, and its finite Schreier orbit (@def:group-orbit) tree is explicitly computed in `computations/reports/coble_plane_integral_star_section.py`. Transporting each of the eight seed planes along its tree words preserves primitivity, isotropy, and distinctness of the intrinsic stars. In each primitive rank-two plane, $a,b,a+b$ are primitive and represent the three nonzero discriminant classes; by @thm:cusp-lifting(3), their flags exhaust the three distinct stable-kernel flag orbits above the plane class. The compact certificate `computations/reports/coble_plane_integral_star_section.json` records the eight standard-basis seed planes, their eight distinct finite stars, a word for every finite plane, and the three line coefficients. Its independent integer replay checks all $23\,715$ words and their integral isotropic images, verifies eight pairwise distinct transported finite stars over **each** of the $23\,715$ finite planes, and checks the primitive isotropic seed flags.
+Each $r_i$ has square $8-6=2$, so its reflection is integral. Its mod-two class is $w_i=\sum_{j\ne i}d_j$, orthogonal to $J_0$; thus $s_{r_i}$ fixes $J_0$ modulo two. The planes $P_i$ are primitive and isotropic because they are images of $P_0$ under integral isometries. In $J_0^\perp/J_0$, the intrinsic @{term:def:plane-star} of $P_0$ is $s_0=\{w_1,\ldots,w_7\}$ (@lem:plane-stars). The image star $s_i=s_{w_i}(s_0)$ consists of $w_i$ and the six classes $w_i+w_j=d_i+d_j$ for $j\ne i$. Thus $s_i$ has exactly one weight-six class, namely $w_i$, while $s_0$ has seven; the eight stars are pairwise distinct. By @lem:plane-stars(3), they exhaust the eight integral $\ker\rho$-orbits above $J_0$. The ten reflections generate the full finite orthogonal image by @lem:coble-full-finite-image-root-lifts; this group acts transitively on the $23\,715$ totally singular two-planes, and its finite Schreier @{term:def:group-orbit/orbit} tree is explicitly computed in `computations/reports/coble_plane_integral_star_section.py`. Transporting each of the eight seed planes along its tree words preserves primitivity, isotropy, and distinctness of the intrinsic stars. In each primitive rank-two plane, $a,b,a+b$ are primitive and represent the three nonzero @{term:def:lattice-discriminant-class/discriminant-classes}; by @thm:cusp-lifting(3), their flags exhaust the three distinct stable-kernel flag orbits above the plane class. The compact certificate `computations/reports/coble_plane_integral_star_section.json` records the eight standard-basis seed planes, their eight distinct finite stars, a word for every finite plane, and the three line coefficients. Its independent integer replay checks all $23\,715$ words and their integral isotropic images, verifies eight pairwise distinct transported finite stars over **each** of the $23\,715$ finite planes, and checks the primitive isotropic seed flags.
 :::
 
 ::: {.lemma #lem:coble-explicit-plane-parabolic-image title="Twenty-one integral generators for the complete Coble plane-parabolic image"}
-In the decomposition $B=U_1\oplus U_2\oplus\generators{-1}^{7}$ of @lem:coble-eight-integral-plane-seeds, the finite image of the integral stabilizer (@def:group-orbit) of $P_0=\ZZ e_1+\ZZ e_2$ is generated by the reductions of the following $21$ explicitly integral isometries: twelve Eichler transvections $t(e_k,d_j+d_7)$ ($k=1,2$, $j=1,\ldots,6$), the central shear $x\mapsto x+(x,e_1)e_2-(x,e_2)e_1$, six reflections $s_{d_j-d_{j+1}}$ ($j=1,\ldots,6$), and the two isometries extending the elementary interchange and shear of the $\ZZ$-basis $(e_1,e_2)$ by the inverse-transpose action on $(f_1,f_2)$. Their reductions generate a group of order
+In the decomposition $B=U_1\oplus U_2\oplus\generators{-1}^{7}$ of @lem:coble-eight-integral-plane-seeds, the finite image of the integral @{term:def:group-orbit/stabilizer} of $P_0=\ZZ e_1+\ZZ e_2$ is generated by the reductions of the following $21$ explicitly integral isometries: twelve Eichler transvections $t(e_k,d_j+d_7)$ ($k=1,2$, $j=1,\ldots,6$), the central shear $x\mapsto x+(x,e_1)e_2-(x,e_2)e_1$, six reflections $s_{d_j-d_{j+1}}$ ($j=1,\ldots,6$), and the two isometries extending the elementary interchange and shear of the $\ZZ$-basis $(e_1,e_2)$ by the inverse-transpose action on $(f_1,f_2)$. Their reductions generate a group of order
 \[
 247\,726\,080=\frac{\abs{\Orth(q)}}{23\,715\cdot8}
 =\abs{\rho(\Stab_{\Orth(B)}(P_0))}.
@@ -1433,19 +1437,19 @@ It uses only the ten integral generators of the full finite discriminant image, 
 :::
 
 ::: {.proof}
-Let $W_J$ be the integral reflection word transporting the base finite plane to $J$, let $s_i$ transport the base integral plane to the seed of the required star (@def:plane-star), and let $h_t$ be the integral $\GL_2$ extension carrying $e_1$ to the selected one of $e_1,e_2,e_1+e_2$. Let $W_c$ be the integral reflection word carrying the base primitive isotropic vector (@def:isotropic-subspace) $e_1$ to $u_c$. Then
+Let $W_J$ be the integral reflection word transporting the base finite plane to $J$, let $s_i$ transport the base integral plane to the seed of the required @{term:def:plane-star}, and let $h_t$ be the integral $\GL_2$ extension carrying $e_1$ to the selected one of $e_1,e_2,e_1+e_2$. Let $W_c$ be the integral reflection word carrying the base primitive @{term:def:isotropic-subspace/isotropic-vector} $e_1$ to $u_c$. Then
 \[
 g=W_Js_ih_tW_c^{-1}\in\Orth(B),\qquad g(u_c)=v_{J,s,c}.
 \]
-Since both vectors have discriminant class $c$, the finite element $\rho(g)$ fixes $c$. Conjugating by $W_c$ identifies this finite stabilizer (@def:group-orbit) with the stabilizer of the base class. By @lem:coble-explicit-vector-parabolic-image, its full image is generated by ten explicit integral reflections fixing $e_1$ exactly. Factor $\rho(W_c^{-1}gW_c)$ as a word in these ten finite generators, replace each by its integral reflection, and conjugate the resulting integral matrix by $W_c$. This gives $h\in\Stab_{\Orth(B)}(u_c)$ with $\rho(h)=\rho(g)$. Therefore $k=gh^{-1}$ is integral, has trivial discriminant action, and maps $u_c$ to $v_{J,s,c}$. If the normalized real spinor sign is negative, multiply $k$ on the left by the established spinor-negative element of $\ker\rho\intersect\Stab(v_{J,s,c})$ to obtain the positive-sign transporter. The executable `computations/reports/coble_plane_integral_star_section.py` constructs and checks a nontrivial sample of both $g$ and $k$, including the finite stabilizer word, exact integral Gram identities, equality $k(u_c)=v_{J,s,c}$, and the identity reduction of the full $11\times11$ matrix modulo $2$. The independent permanent regression reconstructs these matrices from the recorded generator words and verifies the same assertions.
+Since both vectors have @{term:def:lattice-discriminant-class/discriminant-class} $c$, the finite element $\rho(g)$ fixes $c$. Conjugating by $W_c$ identifies this finite @{term:def:group-orbit/stabilizer} with the stabilizer of the base class. By @lem:coble-explicit-vector-parabolic-image, its full image is generated by ten explicit integral reflections fixing $e_1$ exactly. Factor $\rho(W_c^{-1}gW_c)$ as a word in these ten finite generators, replace each by its integral reflection, and conjugate the resulting integral matrix by $W_c$. This gives $h\in\Stab_{\Orth(B)}(u_c)$ with $\rho(h)=\rho(g)$. Therefore $k=gh^{-1}$ is integral, has trivial discriminant action, and maps $u_c$ to $v_{J,s,c}$. If the normalized real spinor sign is negative, multiply $k$ on the left by the established spinor-negative element of $\ker\rho\intersect\Stab(v_{J,s,c})$ to obtain the positive-sign transporter. The executable `computations/reports/coble_plane_integral_star_section.py` constructs and checks a nontrivial sample of both $g$ and $k$, including the finite stabilizer word, exact integral Gram identities, equality $k(u_c)=v_{J,s,c}$, and the identity reduction of the full $11\times11$ matrix modulo $2$. The independent permanent regression reconstructs these matrices from the recorded generator words and verifies the same assertions.
 The same executable accepts three positional indices selecting any of the $569\,160$ constructed flags, and returns its exact integral kernel transporter without overwriting the canonical certificate. The finite word is obtained directly from GAP's free-group epimorphism as an integer-pair sequence; parsing the displayed word would be invalid because it can contain parenthesized subwords and powers. The permanent regression also executes a distinct nondefault flag request and verifies that its kernel matrix fixes the discriminant group pointwise. This is an executable construction of the transporter for arbitrary requested indices, not a precomputed table of all transporter matrices. For the spinor-positive refinement, start with $\tau_0=-\id_{U_2}\oplus\id_{U_1\perp D}$, which fixes $e_1$, reduces to the identity modulo $2$, and reverses the orientation (@def:orientation-classes) of the positive two-plane. Conjugate $\tau_0$ by $W_Js_ih_t$ to obtain an integral kernel element $\tau_{J,s,c}$ fixing the selected flag vector. The normalized real spinor sign of any integral isometry of $I_{2,9}$ is the sign of the determinant of the upper-left $2\times2$ block in diagonal coordinates: projection of an oriented positive two-plane to the fixed positive coordinate plane is invertible. Thus the executable decides the sign of $k$ exactly and returns either $k$ or $\tau_{J,s,c}k$, verifying that the selected kernel transporter has positive real spinor sign, preserves the full integral Gram, reduces to the identity modulo $2$, and sends $u_c$ to $v_{J,s,c}$.
 :::
 
 ::: {.theorem #thm:cusp-lifting title="Integral cusp lifting"}
 Let $\Gamma$ be a group with $\widetilde\Orth^+(T_\Co)\subseteq\Gamma\subseteq\Orth(T_\Co)$, and let $H = \rho_{T_\Co}(\Gamma)$.
 
-1. The map $\Gamma v\mapsto H\cdot[v/2]$ is a bijection from the $\Gamma$-orbits of primitive isotropic vectors (@def:isotropic-subspace) of $T_\Co$, which are also its orbits (@def:group-orbit) of primitive isotropic lines, onto the $H$-orbits of nonzero isotropic classes of $A_{T_\Co}$.
-2. The map $\Gamma P\mapsto H\cdot(J(P),s(P))$ is a bijection from the $\Gamma$-orbits of primitive isotropic planes onto the $H$-orbits of pairs $(J,s)$ of an order-$4$ isotropic subgroup $J$ and a star (@def:plane-star) $s$ of $J$.
+1. The map $\Gamma v\mapsto H\cdot[v/2]$ is a bijection from the $\Gamma$-orbits of primitive @{term:def:isotropic-subspace/isotropic-vectors} of $T_\Co$, which are also its @{term:def:group-orbit/orbits} of primitive isotropic lines, onto the $H$-orbits of nonzero isotropic classes of $A_{T_\Co}$.
+2. The map $\Gamma P\mapsto H\cdot(J(P),s(P))$ is a bijection from the $\Gamma$-orbits of primitive isotropic planes onto the $H$-orbits of pairs $(J,s)$ of an order-$4$ isotropic subgroup $J$ and a @{term:def:plane-star} $s$ of $J$.
 3. The map $\Gamma(L\subset P)\mapsto H\cdot(J(P),s(P),[v_L/2])$, with $v_L$ a primitive vector of $L$, is a bijection from the $\Gamma$-orbits of flags of a primitive isotropic line in a primitive isotropic plane onto the $H$-orbits of triples $(J,s,c)$ with $c$ a nonzero element of $J$.
 4. Parts 1–3 hold with $\Gamma\intersect\Orth^+(T_\Co)$ in place of $\Gamma$, using its own finite image $H^+\definedas\rho(\Gamma\intersect\Orth^+(T_\Co))$. If $\ker\rho\subseteq\Gamma$, then $H^+=H$.
 
@@ -1454,13 +1458,13 @@ For $\rho_{T_\Co}^{-1}(G_\Co)$ they are $4$, $7$ and $13$.
 :::
 
 ::: {.proof}
-The $\widetilde\Orth^+(T_\Co)$-orbits on vectors, planes and flags coincide with the $\ker\rho$-orbits by the spinor-negative stabilizer (@def:group-orbit) witnesses below. Since $\widetilde\Orth^+(T_\Co)\subseteq\Gamma$, each part therefore reduces to the $\ker\rho$-orbits over a fixed finite datum, even when $\Gamma$ does not contain $\ker\rho$.
+The $\widetilde\Orth^+(T_\Co)$-orbits on vectors, planes and flags coincide with the $\ker\rho$-orbits by the spinor-negative @{term:def:group-orbit/stabilizer} witnesses below. Since $\widetilde\Orth^+(T_\Co)\subseteq\Gamma$, each part therefore reduces to the $\ker\rho$-orbits over a fixed finite datum, even when $\Gamma$ does not contain $\ker\rho$.
 Part 1: every nonzero isotropic class is $[v/2]$ for a primitive isotropic $v$, the zero class is not, and $\rho(\Stab_{\Orth(B)}(v)) = \Stab_{\Orth(q)}([v/2])$ (@lem:isotropic-classes-lift, @lem:cusp-vector-stabilizer-image(1)), so each fibre is one $\ker\rho$-orbit. Since $-\id\in\ker\rho$ and its normalized real spinor norm on $B$ of signature $(2,9)$ is $(-1)^2=1$ (write $-\id$ as the product of reflections in an orthogonal basis, with two positive and nine negative vectors), vector orbits are line orbits also for $\widetilde\Orth^+(T_\Co)$.
 Part 2 is @lem:plane-stars(3).
 Part 3: two flags with the same triple lie on planes in one $\widetilde\Orth^+(T_\Co)$-orbit by part 2 and the spinor stabilizer witness below, and with the plane fixed, the line action of $\Stab_{\widetilde\Orth^+(T_\Co)}(P)$ in the proof of @prop:coble-arithmetic-flag-incidence carries one line of class $c$ to the other.
 Part 4: the spinor witnesses of @lem:cusp-vector-stabilizer-image(2) and @thm:coble-plane-stabilizer-image(5) lie in $\ker\rho$, lie outside $\Orth^+(T_\Co)$, and stabilize the vector and the plane, respectively. For flags, use the standard plane $P=\generators{e_1,e_2}$ and the line $L=\ZZ e_2$. The element $\tau=-\id_{U_1}\oplus\id_{U_2\perp D}$ of the proof of @thm:coble-plane-stabilizer-image(5) fixes $e_2$, preserves $P$, belongs to $\ker\rho$ and has spinor norm $-1$. The integral Levi $GL_2(\ZZ)$ in @thm:coble-plane-stabilizer-image(1) acts transitively on primitive lines of $P$, and @thm:plane-transitivity-tco carries every primitive isotropic plane to $P$. Conjugating $\tau$ therefore supplies a spinor-negative element of $\ker\rho$ stabilizing each flag. Consequently no $\ker\rho$-orbit of vectors, planes or flags splits on intersection with $\Orth^+(T_\Co)$. The subgroup $\Gamma^+=\Gamma\intersect\Orth^+(T_\Co)$ contains $\widetilde\Orth^+(T_\Co)$, so parts 1–3 apply to it with image $H^+$. When $\ker\rho\subseteq\Gamma$, the fixed spinor-negative element $\tau\in\ker\rho\subseteq\Gamma$ implies $H^+=H$: for any $g\in\Gamma$ of negative spinor norm, $g\tau\in\Gamma^+$ and $\rho(g\tau)=\rho(g)$. Without this additional containment, equality of $H^+$ and $H$ is not asserted.
 For $\widetilde\Orth^+(T_\Co)$ the group $H$ is trivial.
-For $\rho^{-1}(G_\Co)$ the vector count is @tbl-finite-vector-orbits. The finite $G_\Co$-action on pairs $(J,s)$ has seven orbits of sizes $2160, 3150, 7560, 9450, 22680, 69120, 75600$; its action on triples $(J,s,c)$ has thirteen orbits of sizes $2160, 2160, 2160, 7560, 9450, 15120, 22680, 28350, 45360, 69120, 75600, 138240, 151200$. The independent enumeration in `computations/reports/coble_gco_plane-orbits.py`, with its output in `computations/reports/coble_gco_plane-orbits-run.txt`, constructs the $G_\Co$-generators as reductions of the nine root reflections, enumerates the $23715$ totally singular planes and eight stars of each plane, and computes these two orbit decompositions. The sums $189720$ and $569160$ independently check the cardinalities of the pair and triple sets. Independently of orbit enumeration, the same script constructs the permutation group generated by these nine reflections on the $527$ nonzero isotropic vectors. The vectors span the full ten-dimensional space over $\bF_2$ (checked by exact rank), so this permutation representation (@def:permutation-representation) is faithful; its Schreier--Sims order is $696\,729\,600$. All four orbit families (vectors, undecorated planes, decorated planes, flags) have orbit lengths dividing that computed group order, as checked by the script. This independently certifies the order of the *generated* finite action, rather than inferring it from the observed orbit partitions, and agrees with the independently proved order and generator identification of $G_\Co$ in @thm:coble-heegner-finite-orbits(1), (2). These are finite-action records, not an assertion that the public integral-lattice entry point or the lattice-database card has returned the corresponding cusp representatives.
+For $\rho^{-1}(G_\Co)$ the vector count is @tbl-finite-vector-orbits. The finite $G_\Co$-action on pairs $(J,s)$ has seven orbits of sizes $2160, 3150, 7560, 9450, 22680, 69120, 75600$; its action on triples $(J,s,c)$ has thirteen orbits of sizes $2160, 2160, 2160, 7560, 9450, 15120, 22680, 28350, 45360, 69120, 75600, 138240, 151200$. The independent enumeration in `computations/reports/coble_gco_plane-orbits.py`, with its output in `computations/reports/coble_gco_plane-orbits-run.txt`, constructs the $G_\Co$-generators as reductions of the nine root reflections, enumerates the $23715$ totally singular planes and eight stars of each plane, and computes these two orbit decompositions. The sums $189720$ and $569160$ independently check the cardinalities of the pair and triple sets. Independently of orbit enumeration, the same script constructs the permutation group generated by these nine reflections on the $527$ nonzero @{term:def:isotropic-subspace/isotropic-vectors}. The vectors span the full ten-dimensional space over $\bF_2$ (checked by exact rank), so this @{term:def:permutation-representation/permutation-representation} is faithful; its Schreier--Sims order is $696\,729\,600$. All four orbit families (vectors, undecorated planes, decorated planes, flags) have orbit lengths dividing that computed group order, as checked by the script. This independently certifies the order of the *generated* finite action, rather than inferring it from the observed orbit partitions, and agrees with the independently proved order and generator identification of $G_\Co$ in @thm:coble-heegner-finite-orbits(1), (2). These are finite-action records, not an assertion that the public integral-lattice entry point or the lattice-database card has returned the corresponding cusp representatives.
 :::
 
 ::: {.remark #rmk:cusp-lifting-context title="The double-quotient form of cusp lifting"}
@@ -1471,15 +1475,15 @@ The double-quotient form of parts 1--3, with the spinor hypothesis of part 4 sep
 ### Necessary restrictions on maps to Enriques cusps {#sec-possible-cusp-images}
 
 ::: {.proposition #prop:possible-cusp-images title="Enriques cusps that can contain Coble cusps"}
-Let $e$ be a primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) line and $J$ a primitive isotropic plane of $T_\Co = \alpha^{\perp}_{T_\En}$, viewed in $T_\En$.
+Let $e$ be a @{term:def:primitive-embedding/primitive} @{term:def:orthogonal-complement/isotropic} line and $J$ a primitive isotropic plane of $T_\Co = \alpha^{\perp}_{T_\En}$, viewed in $T_\En$.
 
 1. The lattice $e^{\perp T_\En}/e$ has a vector of square $-2$. So in the AEGS numbering the Enriques $0$-cusp of $e$ is not cusp $1$, and it is one of $2,3,4,5$.
 2. The lattice $J^{\perp T_\En}/J$ has a vector of square $-2$. So the Enriques $1$-cusp of $J$ is not one of the double-rectangle cusps $12,\ 13,\ 14,\ 15,\ 245$, and it is one of $34,\ 35,\ 45,\ 55$.
 :::
 
 ::: {.proof}
-The sublattice $T_\Co$ is primitive in $T_\En$, being an orthogonal complement, so $e$ and $J$ are primitive and isotropic in $T_\En$. Since $e, J\subset\alpha^{\perp}$, the root $\alpha$ lies in $e^{\perp T_\En}$ and in $J^{\perp T_\En}$. Adding an isotropic vector (@def:isotropic-subspace) orthogonal to $\alpha$ does not change $\alpha^2$, so the class of $\alpha$ in each quotient has square $-2$.
-The hyperbolic lattice (@not:reflection-groups-sign-convention) of the Enriques $0$-cusp $1$ has all norms (@not:lattice-basic-invariants) divisible by $4$, so it has no vector of square $-2$.
+The sublattice $T_\Co$ is primitive in $T_\En$, being an orthogonal complement, so $e$ and $J$ are primitive and isotropic in $T_\En$. Since $e, J\subset\alpha^{\perp}$, the root $\alpha$ lies in $e^{\perp T_\En}$ and in $J^{\perp T_\En}$. Adding an @{term:def:isotropic-subspace/isotropic-vector} orthogonal to $\alpha$ does not change $\alpha^2$, so the class of $\alpha$ in each quotient has square $-2$.
+The @{term:not:reflection-groups-sign-convention} of the Enriques $0$-cusp $1$ has all @{term:not:lattice-basic-invariants/norms} divisible by $4$, so it has no vector of square $-2$.
 The double-rectangle cusps $12,\ 13,\ 14,\ 15,\ 245$ lie over the segment-flipping $1$-cusp, whose negative quotient is $E_8(2)$ [@AEGS25, Fig. 4], and $E_8(2)$ has all norms divisible by $4$.
 :::
 
@@ -1519,7 +1523,7 @@ r_8^2=-2.
 \]
 
 ::: {.theorem #thm:unpolarized-coxeter title="unpolarized Coble Coxeter chamber"}
-A fundamental chamber (@cons:chamber-cone) for the reflection group (@def:reflection-group) (@def:group) of $I_{1,8}(2)$ is defined, for
+A fundamental chamber (@cons:chamber-cone) for the @{term:def:reflection-group} (@def:group) of $I_{1,8}(2)$ is defined, for
 
 \[
 x=aH_0-\Sum_{i=1}^8b_iE_i,
@@ -1547,8 +1551,8 @@ with $r_0$ attached to $r_3$ by a single edge.
 Signed permutations of the $E_i$ reduce to the ordered region, and the Cremona reflection in $r_0$ reduces the final inequality.
 This is the standard Vinberg chamber for $I_{1,8}$, with the form scaled by $2$.
 
-The unique maximal parabolic subdiagram (@def:parabolic-subdiagram) is obtained by deleting $r_1$ and has type $\widetilde B_7$.
-The rank-$8$ elliptic subdiagrams (@def:elliptic-subdiagram) are listed in @tbl-unpolarized-elliptic.
+The unique @{term:def:parabolic-subdiagram} is obtained by deleting $r_1$ and has type $\widetilde B_7$.
+The rank-$8$ @{term:def:elliptic-subdiagram/elliptic-subdiagrams} are listed in @tbl-unpolarized-elliptic.
 
 | Deleted node | Elliptic type |
 | :--- | :--- |
@@ -1561,7 +1565,7 @@ The rank-$8$ elliptic subdiagrams (@def:elliptic-subdiagram) are listed in @tbl-
 | $r_7$ | $E_7+A_1$ |
 | $r_8$ | $E_8$ |
 
-: Rank-$8$ elliptic subdiagrams of the unpolarized chamber. {#tbl-unpolarized-elliptic}
+: Rank-$8$ @{term:def:elliptic-subdiagram/elliptic-subdiagrams} of the unpolarized chamber. {#tbl-unpolarized-elliptic}
 :::
 
 ### Orthogonal wall links {#sec-orthogonal-link}
@@ -1570,7 +1574,7 @@ Let $a$ be a $(-2)$ root in a hyperbolic lattice $M$, and let $b$ be another neg
 The normal inside $a^\perp$ to the intersection $b^\perp\intersect a^\perp$ is the primitive vector proportional to the orthogonal projection of $b$ to $a^\perp$.
 
 ::: {.construction #cons:wall-link title="orthogonal wall link" defines="orthogonal wall link; $b_{\operatorname{link}}$"}
-Define
+Define the @{term:cons:wall-link} by
 
 \[
 b_{\operatorname{link}}
@@ -1618,39 +1622,39 @@ The chosen roots are $\alpha_{10}$, $\alpha_0$, $\alpha_6$, and $\alpha_{16}$, r
 Whether the displayed walls form a complete simple system is @prob:coxeter-completeness.
 
 ::: {.theorem #thm:one-cusp-lattice title="one cusp lattice for every $0$-cusp of $\bD(T_\Co)$"}
-Let $\Gamma\le\Orth(T_\Co)$ be any arithmetic subgroup (@def:hsd-arithmetic-subgroup) and let $e$ be a primitive isotropic vector (@def:isotropic-subspace) of $T_\Co$ whose line is a $0$-cusp of $\bD(T_\Co)/\Gamma$.
+Let $\Gamma\le\Orth(T_\Co)$ be any @{term:def:hsd-arithmetic-subgroup/arithmetic-subgroup} and let $e$ be a primitive @{term:def:isotropic-subspace/isotropic-vector} of $T_\Co$ whose line is a $0$-cusp of $\bD(T_\Co)/\Gamma$.
 Then
 $$e^{\perp}/\bZ e\cong I_{1,8}(2).$$
-In particular the four $0$-cusps of $\bD(T_\Co)/R_{\gent}$ and the one $0$-cusp of $F^{\mathrm{un}}_{\Co}$ have one and the same cusp lattice, and the Coxeter data by which they differ are the images $\Gamma_e\le\Orth(I_{1,8}(2))$ of their stabilizers (@def:group-orbit), not the lattice.
+In particular the four $0$-cusps of $\bD(T_\Co)/R_{\gent}$ and the one $0$-cusp of $F^{\mathrm{un}}_{\Co}$ have one and the same cusp lattice, and the Coxeter data by which they differ are the images $\Gamma_e\le\Orth(I_{1,8}(2))$ of their @{term:def:group-orbit/stabilizers}, not the lattice.
 :::
 
 ::: {.proof}
-By @prop:tco-as-twist, $T_\Co=I_{2,9}(2)$, and $O^+(T_\Co)$ is transitive on the primitive isotropic vectors of $T_\Co$ (@thm:unpolarized-cusps, whose proof is @lem:I29-plus-line-transitivity).
+By @prop:tco-as-twist, $T_\Co=I_{2,9}(2)$, and $O^+(T_\Co)$ is transitive on the primitive @{term:def:isotropic-subspace/isotropic-vectors} of $T_\Co$ (@thm:unpolarized-cusps, whose proof is @lem:I29-plus-line-transitivity).
 So there is an isometry $g$ of $T_\Co$ with $g(e)=e_0$ for the representative $e_0$ of @thm:unpolarized-cusps; it carries $\bZ e$ onto $\bZ e_0$ and hence induces an isometry $e^{\perp}/\bZ e\to e_0^{\perp}/\bZ e_0$, which is $I_{1,8}(2)$ by that theorem.
-The cusp lattice therefore depends on no orbit (@def:group-orbit), and in particular on no arithmetic group (@def:arithmetic-group).
+The cusp lattice therefore depends on no @{term:def:group-orbit/orbit}, and in particular on no @{term:def:arithmetic-group}.
 :::
 
 ::: {.remark #rmk:what-this-fixes-in-prob-coxeter-completeness-and-what-it-leaves title="what this fixes in @prob:coxeter-completeness, and what it leaves"}
 Item 1 of @prob:coxeter-completeness asks for the arithmetic cusp lattice and the image of its stabilizer.
 The lattice half is one computation and is done, for every cusp at once, at @thm:one-cusp-lattice; what that item still owes is the second half, the subgroups $\Gamma_e\le\Orth(I_{1,8}(2))$, which do depend on the cusp.
 Items 2 to 5 are therefore four problems on one diagram rather than one problem on four lattices, the candidates $G^2_{\mathrm{slice}},\dots,G^5_{\mathrm{slice}}$ above being read as the folded charts of that diagram at the four stabilizer images.
-At the one $0$-cusp of $F^{\mathrm{un}}_\Co$, whose group is $\Orth(T_\Co)$, the full reflection group's chamber is @thm:unpolarized-coxeter and its rank-$8$ elliptic subdiagrams are @tbl-unpolarized-elliptic, so the Type III cones are determined there and the comparison with the labelled cusps is a comparison of subgroups.
+At the one $0$-cusp of $F^{\mathrm{un}}_\Co$, whose group is $\Orth(T_\Co)$, the @{term:def:reflection}'s chamber is @thm:unpolarized-coxeter and its rank-$8$ @{term:def:elliptic-subdiagram/elliptic-subdiagrams} are @tbl-unpolarized-elliptic, so the Type III cones are determined there and the comparison with the labelled cusps is a comparison of subgroups.
 
 ::: {.lemma #lem:cusp-image-is-finite title="the cusp stabilizer image is a congruence subgroup, fixed by a finite datum"}
-Let $\eta$ be a primitive isotropic vector (@def:isotropic-subspace) of $T_\Co$ of divisibility $2$ and let $K=\eta^{\perp}/\bZ\eta$.
+Let $\eta$ be a primitive @{term:def:isotropic-subspace/isotropic-vector} of $T_\Co$ of divisibility $2$ and let $K=\eta^{\perp}/\bZ\eta$.
 The image $\Gamma_e$ of $\Stab_{R_{\gent}}(\eta)$ in $\Orth(K)$ is a congruence subgroup: it is the set of $\bar g\in\Orth(K)$ having a lift $\tilde g\in\Orth(T_\Co)$ that fixes $\eta$ and satisfies $\rho_{T_\Co}(\tilde g)\in P$, and the lifts of a fixed $\bar g$ have discriminant actions forming one coset of the finite group $\rho_{T_\Co}(\ker(\Orth(T_\Co)\to\Orth(K)))$.
-Consequently $\Gamma_e$ is determined by a finite computation on $O(A_{T_\Co})$, not by a stabilizer (@def:group-orbit) computation in the infinite group $R_{\gent}$.
+Consequently $\Gamma_e$ is determined by a finite computation on $O(A_{T_\Co})$, not by a @{term:def:group-orbit/stabilizer} computation in the infinite group $R_{\gent}$.
 :::
 
 ::: {.proof}
 $R_{\gent}=\rho_{T_\Co}^{-1}(P)$ (@prop:gamma-co-images(3)), so every element of $\Stab_{R_{\gent}}(\eta)$ has discriminant action in $P$; conversely an isometry of $T_\Co$ fixing $\eta$ whose discriminant action lies in $P$ lies in $R_{\gent}$. Hence the image is exactly the set of $\bar g\in\Orth(K)$ admitting such a lift.
 Lifts exist: the section $g\mapsto\id_{U(2)}\oplus g$ of @prop:cusp-stabilizer-orthogonal-coble(2) inverts the restriction on $\Orth(K_I)$, so the image of $\Stab_{\Orth(T_\Co)}(\eta)$ is all of $\Orth(K)$.
-Two lifts of one $\bar g$ differ by an element of the kernel of $\Orth(T_\Co)\to\Orth(K)$; such an element fixes $K\otimes\bQ$ and therefore acts on its orthogonal complement, the $U(2)$ summand of $T_\Co=\langle h\rangle\oplus U(2)\oplus E_8(2)$, preserving its integral structure, and that group is finite: a unipotent $f\mapsto f+ke$ or $e\mapsto e+kf$ moves a basis vector to one of square $4k$, so it is integral only for $k=0$, and what remains is the finite group of signed permutations of the two isotropic basis (@def:isotropic-basis-hyperbolic-plane) vectors.
+Two lifts of one $\bar g$ differ by an element of the kernel of $\Orth(T_\Co)\to\Orth(K)$; such an element fixes $K\otimes\bQ$ and therefore acts on its orthogonal complement, the $U(2)$ summand of $T_\Co=\langle h\rangle\oplus U(2)\oplus E_8(2)$, preserving its integral structure, and that group is finite: a unipotent $f\mapsto f+ke$ or $e\mapsto e+kf$ moves a basis vector to one of square $4k$, so it is integral only for $k=0$, and what remains is the finite group of signed permutations of the two @{term:def:isotropic-basis-hyperbolic-plane/isotropic-basis} vectors.
 Since $\rho_{T_\Co}$ is a homomorphism, the discriminant actions of the lifts of $\bar g$ are one coset of the image of that kernel, which is finite.
 :::
 
 ::: {.lemma #lem:root-reflections-in-the-labelled-cusp title="the $(-2)$-reflections of the cusp lattice lie in the image at every labelled cusp"}
-Let $\eta$ be a primitive isotropic vector (@def:isotropic-subspace) of $T_\Co$ of divisibility $2$, put $K=\eta^{\perp}/\bZ\eta$, and let $r\in K$ have $r^2=-2$.
+Let $\eta$ be a primitive @{term:def:isotropic-subspace/isotropic-vector} of $T_\Co$ of divisibility $2$, put $K=\eta^{\perp}/\bZ\eta$, and let $r\in K$ have $r^2=-2$.
 Then the reflection $s_r$ is an integral isometry of $K$, it acts trivially on the discriminant group $A_K$, and it lies in $\Gamma_e$ for every subgroup $\Gamma=\rho_{T_\Co}^{-1}(Q)$ with $\id\in Q\le O(A_{T_\Co})$ — in particular for $R_{\gent}$.
 Hence the image at a labelled $0$-cusp contains the group $W^{(-2)}(K)$ generated by the reflections in the $(-2)$-vectors of the cusp lattice, and what the $P$-condition can still exclude is the $(-4)$-reflections alone.
 :::
@@ -1663,7 +1667,7 @@ Since $\ker\rho_{T_\Co}\subseteq\Gamma$, the lift lies in $\Gamma$, and $s_r$ li
 :::
 
 ::: {.lemma #lem:cusp-image-is-the-stabilizer-of-a-class title="the image of the labelled cusp stabilizer is the stabilizer of one class of $A_K$"}
-Let $\eta$ be the primitive isotropic vector (@def:isotropic-subspace) $e$ of the $U(2)$ summand of $T_\Co=\langle h\rangle\oplus U(2)\oplus E_8(2)$, so that $K=\eta^{\perp}/\bZ\eta=\langle h\rangle\oplus E_8(2)$ (@prop:cusp-stabilizer-orthogonal-coble(1)), and let $\Gamma_e$ be the image of $\Stab_{R_{\gent}}(\eta)$ in $\Orth(K)$.
+Let $\eta$ be the primitive @{term:def:isotropic-subspace/isotropic-vector} $e$ of the $U(2)$ summand of $T_\Co=\langle h\rangle\oplus U(2)\oplus E_8(2)$, so that $K=\eta^{\perp}/\bZ\eta=\langle h\rangle\oplus E_8(2)$ (@prop:cusp-stabilizer-orthogonal-coble(1)), and let $\Gamma_e$ be the image of $\Stab_{R_{\gent}}(\eta)$ in $\Orth(K)$.
 Then
 $$
 \Gamma_e=\rho_K^{-1}\bigl(\Stab_{\Orth(q_K)}(e_0)\bigr),\qquad e_0\definedas[h/2]\in A_K,
@@ -1682,7 +1686,7 @@ For $r^2=-4$ one has $s_r(v)=v+\tfrac12(v,r)r$ on $K$, so $s_r(h/2)=h/2+\tfrac14
 ::: {.theorem #thm:labelled-chamber-is-the-unpolarized-chamber title="at a labelled cusp the reflection group is the full one, so the labelled chamber is the unpolarized chamber"}
 In the notation of @lem:cusp-image-is-the-stabilizer-of-a-class, $\Gamma_e$ contains $s_r$ for **every** root $r$ of $K$.
 Hence $W_e=W(K)$, and the chamber of $W_e$ containing the unpolarized chamber $C$ of @thm:unpolarized-coxeter is $C$ itself: the labelled diagram at a $0$-cusp is the nine-node Coble diagram, and no node is deleted.
-In particular all nine simple roots $r_0,\dots,r_8$ of the unpolarized chamber are walls (@not:coxeter-polytope-faces) of the labelled chamber.
+In particular all nine simple roots $r_0,\dots,r_8$ of the unpolarized chamber are @{term:not:coxeter-polytope-faces/walls} of the labelled chamber.
 :::
 
 ::: {.proof}
@@ -1730,7 +1734,7 @@ An earlier form of this remark said that Gram was archived nowhere in the reposi
 
 **The four cusps' lattice data, computed.** With that Gram the four representatives check out and their cusp lattices follow: each is primitive, isotropic and of divisibility $2$, the four classes $[v/2]$ of $A_{T_\Co}$ are pairwise distinct singular classes, and every one of the four cusp lattices $v^{\perp}/\bZ v$ has rank $9$, determinant $512$, signature $(1,8)$, is $2$-elementary with $a=9$ and $\delta=1$, and has level profile $\set{0:136,\ \tfrac12:136,\ 1:120,\ \tfrac32:120}$.
 By [@Nik80, Thm. 3.6.2] that is $\langle2\rangle\oplus E_8(-2)=I_{1,8}(2)$, so @thm:one-cusp-lattice is instantiated at the four public representatives, and the four Gram matrices are on record as the input a folding computation needs.
-The input that remains is the relevance marking: "fan versus semifan" at a cusp is a statement about the walls the retained roots generate, and the dictionary from a simple root of the chamber to a curve of the Coble surface is what @warn:coble-marking records as missing, so the phrase is not yet readable at a Coble cusp at all.
+The input that remains is the relevance marking: "fan versus semifan" at a cusp is a statement about the walls the retained roots generate, and the dictionary from a simple root of the chamber to a curve of the @{term:def:coble-surface} is what @warn:coble-marking records as missing, so the phrase is not yet readable at a Coble cusp at all.
 :::
 
 ::: {.problem #prob:coxeter-completeness title="Required theorem (Coble Vinberg and root completeness)"}
@@ -1742,9 +1746,9 @@ For every polarized Coble $0$-cusp:
 
 3. prove that the resulting simple roots define a fundamental chamber;
 
-4. compute the chamber automorphism group and reflection index; and
+4. compute the chamber @{term:def:endomorphism-monoid/automorphism-group} and reflection index; and
 
-5. enumerate all maximal parabolic and elliptic subdiagrams modulo the full arithmetic group.
+5. enumerate all maximal parabolic and @{term:def:elliptic-subdiagram/elliptic-subdiagrams} modulo the full arithmetic group.
 :::
 
 The reflections of $T_\Co$ that lie in $\widetilde\Orth^+(T_\Co)$ are given by @prop:gamma-co-reflective-set, and the index in $\widetilde\Orth^+(T_\Co)$ of the group they generate is @qst:gamma-co-generators.
@@ -1788,15 +1792,15 @@ Consider the tuple
 
 where
 
-1. $B(\lambda)$ is the integral-affine dual sphere (@def:spheres) (@def:singular-integral-affine-surface) or Type II segment of a K3 divisor model;
+1. @{term:def:coble-integral-affine-tuple} is the integral-affine dual @{term:def:spheres} (@def:singular-integral-affine-surface) or Type II segment of a K3 @{term:def:coble-divisor-model};
 
 2. $R_{\IA}$ is the weighted balanced graph recording the del Pezzo ramification divisor;
 
-3. $E_{\IA}$ records the visible class, collapsed path (@def:path-connectedness), or marked affine stratum associated with the exceptional root $\alpha$;
+3. $E_{\IA}$ records the visible class, collapsed @{term:def:path-connectedness}, or marked affine stratum associated with the exceptional root $\alpha$;
 
 4. the two affine involutions commute and preserve all five entries of this tuple;
 
-5. the quotient data predicts the branch curve $C$ and the divisor $R_{\wV}$ on a Coble dlt model (@def:dlt-model).
+5. the quotient data predicts the branch curve $C$ and the divisor $R_{\wV}$ on a Coble @{term:def:dlt-model}.
 :::
 
 The notation $E_{\IA}$ is schematic.
@@ -1815,7 +1819,7 @@ This is the same local operation used by AEGS for crossed nodes, but in the Cobl
 ### Required realization theorem {#sec-affine-realization}
 
 ::: {.problem #prob:affine-realization title="Which marked integral-affine spheres occur as actual Coble degenerations?"}
-For every sufficiently divisible monodromy invariant in each direct Coble cusp chamber, is there a K3 divisor model $(\mcx,\mcr,\mce)\too(C,0)$ realizing the prescribed marked sphere as its dual complex? Which choices of component periods and gluing parameters realize its markings and extend its affine symmetries to the algebraic involutions of @prob:algebraic-extension? Conversely, does every direct Coble degeneration admit such a model after finite base change and an allowed dlt modification?
+For every sufficiently divisible monodromy invariant in each direct Coble cusp chamber, is there a K3 @{term:def:coble-divisor-model} $(\mcx,\mcr,\mce)\too(C,0)$ realizing the prescribed marked sphere as its dual complex? Which choices of component periods and gluing parameters realize its markings and extend its affine symmetries to the algebraic involutions of @prob:algebraic-extension? Conversely, does every direct Coble degeneration admit such a model after finite base change and an allowed dlt modification?
 :::
 
 The proof must include polygon closure, parity and divisibility conditions, triangulation, component periods, gluing parameters, and the realization of the exceptional class as a Cartier divisor or contractible ADE configuration.
@@ -1823,11 +1827,11 @@ The proof must include polygon closure, parity and divisibility conditions, tria
 ## Required algebraic extension theorem {#sec-algebraic-extension}
 
 An affine symmetry is not automatically an algebraic involution.
-AEGS use limiting-period conditions and invariant component/gluing parameters to extend their involution over a general divisor model.
+AEGS use limiting-period conditions and invariant component/gluing parameters to extend their involution over a general @{term:def:coble-divisor-model}.
 The Coble version must also retain the exceptional root.
 
 ::: {.problem #prob:algebraic-extension title="Required theorem (algebraic extension of the tuple of integral-affine data)"}
-A general divisor model with direct Coble monodromy admits commuting regular involutions $\iota_{\Co}$ and $\iota_{\mathrm{dP}}$ such that
+A general @{term:def:coble-divisor-model} with direct Coble monodromy admits commuting regular involutions $\iota_{\Co}$ and $\iota_{\mathrm{dP}}$ such that
 
 \[
 \iota_{\Co}(\mce)=\mce,
@@ -1874,7 +1878,7 @@ One must analyze fixed components, fixed double curves, triple points, and the i
 
 ## Relative Proj and the stable model {#sec-relative-proj}
 
-The dlt model is not the KSBA stable model.
+The @{term:def:dlt-model} is not the KSBA stable model.
 The stable model is the relative log canonical model
 
 \[
@@ -1909,17 +1913,17 @@ D+\frac{1+\epsilon}{2}C+\epsilon R
 \]
 
 ::: {.problem #prob:component-classification title="Which component pairs actually occur on the KSBA boundary?"}
-Which finite Type III and affine Type II component pairs arise in direct Coble stable limits? For each type, what are its equations or toric model, involution, quotient singularities, branch divisors, decorations, and stable contraction? Which degeneration realizes each type, and why does every component of a direct stable limit occur in the classification?
+Which finite Type III and affine Type II component pairs arise in direct Coble stable limits? For each type, what are its equations or @{term:def:toric-model-anticanonical}, involution, quotient singularities, branch divisors, decorations, and stable contraction? Which degeneration realizes each type, and why does every component of a direct stable limit occur in the classification?
 :::
 
 This is the Coble analogue of the AEGS ABCDE surface classification.
-It cannot be obtained merely by replacing the Enriques involution in the existing tables: the resolved Coble involution has a fixed curve.
+It cannot be obtained merely by replacing the @{term:def:enriques-surface/enriques-involution} in the existing tables: the resolved Coble involution has a fixed curve.
 
 ## Adapting AEGS examples {#sec-example-status}
 
 ::: {.proposition #prop:aegs-nonsimple-mirror-bottom-edge title="The non-simple mirror cusp $(18,0,0)_1$"}
-The $0$-cusp $(18,0,0)_1$ of $\mcf_{(2,2,0)}$ corresponds to a non-simple mirror (@not:hyperbolic-polytope-setting) of $\mcf_{(2,2,0)}$.
-At this cusp the integral-affine polarization $R_{\IA}\subset B(\ell)$ has no support on the bottom edge of the Symington polytope (@def:symington_polytope) $P(\ell)$, and the ramification divisor $R_0$ is empty on the corresponding components of the central fiber (@def:fiber-cofiber) $X_0$ [@AEGS25, §4.2].
+The $0$-cusp $(18,0,0)_1$ of $\mcf_{(2,2,0)}$ corresponds to a non-simple @{term:not:hyperbolic-polytope-setting/mirror} of $\mcf_{(2,2,0)}$.
+At this cusp the integral-affine polarization $R_{\IA}\subset B(\ell)$ has no support on the bottom edge of the @{term:def:symington_polytope} $P(\ell)$, and the ramification divisor $R_0$ is empty on the corresponding components of the central @{term:def:fiber-cofiber} $X_0$ [@AEGS25, §4.2].
 :::
 
 Three recipes adapt AEGS examples:
@@ -1936,11 +1940,11 @@ An example must specify the integral root, the visible path, the compatible tria
 
 ### Coxeter fans and generalized Coxeter semifans {#sec-generalized-coxeter}
 
-Let $M$ be a hyperbolic cusp lattice, $W$ a reflection group, and $C$ a fundamental chamber.
+Let $M$ be a hyperbolic cusp lattice, $W$ a @{term:def:reflection-group}, and $C$ a fundamental chamber.
 The Coxeter fan consists of the $W$-translates of $C$ in the rational closure of the positive cone.
 If the chamber has finite volume, this is a rational polyhedral fan.
 
-Suppose the simple roots are partitioned into relevant and irrelevant roots.
+Suppose the simple roots are partitioned into relevant and @{term:def:generalized-coxeter-semifan/irrelevant-roots}.
 Let $W_{\mathrm{irr}}$ be generated by the irrelevant reflections.
 The generalized chamber is
 
@@ -1949,7 +1953,7 @@ C_{\mathrm{gen}}
  =\Union_{w\in W_{\mathrm{irr}}}wC.
 \]
 
-Its $W$-translates form the generalized Coxeter semifan.
+Its $W$-translates form the @{term:def:generalized-coxeter-semifan/generalized-coxeter-semifan}.
 Geometrically, a root is relevant only if crossing its wall changes the stable pair after the relative Proj.
 
 ### Direct Coble semifans {#sec-direct-semifans}
@@ -1968,27 +1972,27 @@ For each direct Coble $0$-cusp, define a root to be relevant if a general crossi
 5. the isomorphism class of the relative Proj.
 
 ::: {.problem #prob:direct-semifan title="Required theorem (direct Coble semifan)"}
-The maximal regions of combinatorial constancy of direct Coble stable pairs are exactly the cones of the generalized Coxeter semifan obtained from the direct Coble Coxeter diagram of @prob:coxeter-completeness and the intrinsic relevance marking.
+The maximal regions of combinatorial constancy of direct Coble stable pairs are exactly the cones of the @{term:def:generalized-coxeter-semifan/generalized-coxeter-semifan} obtained from the direct Coble @{term:def:coxeter-diagram} of @prob:coxeter-completeness and the intrinsic relevance marking.
 :::
 
-At the four $0$-cusps of $\bD(T_\Co)/R_{\gent}$ the generalized semifan is a theorem, with the effective marking obtained from the dihedral restriction rule of @thm:semifan-restriction: @thm:coble-pair-semifan answers the three questions of this unit at each of them. The $0$-cusps of $F_{\Co,2}$ sit over these four, and whether one of them splits is open (@lem:d2-degree-two-base(3)). At the one $0$-cusp of $F^{\mathrm{un}}_\Co$ there is no Enriques cusp above it to restrict from, and there the Coxeter part is @thm:coble-coxeter-semifan, a fan with one Type II ray; what is missing at that cusp is the marking, the dictionary from its nine simple roots to curves of the Coble surface, which @warn:coble-marking records.
+At the four $0$-cusps of $\bD(T_\Co)/R_{\gent}$ the generalized semifan is a theorem, with the effective marking obtained from the dihedral restriction rule of @thm:semifan-restriction: @thm:coble-pair-semifan answers the three questions of this unit at each of them. The $0$-cusps of $F_{\Co,2}$ sit over these four, and whether one of them splits is open (@lem:d2-degree-two-base(3)). At the one $0$-cusp of $F^{\mathrm{un}}_\Co$ there is no Enriques cusp above it to restrict from, and there the Coxeter part is @thm:coble-coxeter-semifan, a fan with one Type II ray; what is missing at that cusp is the marking, the dictionary from its nine simple roots to curves of the @{term:def:coble-surface}, which @warn:coble-marking records.
 
-The theorem must determine cusp by cusp whether the irrelevant reflection group is finite, whether the semifan is an actual fan, and whether any Type II parabolic component consists entirely of irrelevant roots.
+The theorem must determine cusp by cusp whether the irrelevant @{term:def:reflection-group} is finite, whether the semifan is an actual fan, and whether any Type II parabolic component consists entirely of @{term:def:generalized-coxeter-semifan/irrelevant-roots}.
 
 ### Normalized closure of a subtorus {#sec-subtorus-lemma}
 
 The Heegner-restriction strategy uses the following standard toric fact.
 
 ::: {.lemma #lem:subtorus-normalization title="normalization of a subtorus closure"}
-Let $N\subset M$ be a saturated (@def:saturation) sublattice of cocharacter lattices, let $T_N\subset T_M$ be the corresponding subtorus, and let $X_\torfan$ be a toric variety for a fan $\torfan\subset M_\bR$.
+Let $N\subset M$ be a @{term:def:saturation/saturated} sublattice of cocharacter lattices, let $T_N\subset T_M$ be the corresponding subtorus, and let $X_\torfan$ be a toric variety for a fan $\torfan\subset M_\bR$.
 The normalization of the closure of $T_N$ in $X_\torfan$ is the toric variety associated with the induced fan $\torfan|_{N_\bR} =\{\sigma\intersect N_\bR:\sigma\in\torfan\}$, with the induced lattices saturated.
 :::
 
 ::: {.proof}
 
-This is standard in toric geometry; the saturation (@def:saturation) hypothesis enters in the last step.
+This is standard in toric geometry; the @{term:def:saturation} hypothesis enters in the last step.
 
-The $T_M$-orbits of $X_\torfan$ correspond to the cones (@def:closed-cone) of $\torfan$, and the closure of $T_N$ meets exactly those orbits (@def:group-orbit) whose cone meets $N_\bR$ in a full-dimensional subset — that is, the closure is the union of the $T_N$-orbits indexed by the intersections $\sigma\cap N_\bR$.
+The $T_M$-orbits of $X_\torfan$ correspond to the cones (@def:closed-cone) of $\torfan$, and the closure of $T_N$ meets exactly those @{term:def:group-orbit/orbits} whose cone meets $N_\bR$ in a full-dimensional subset — that is, the closure is the union of the $T_N$-orbits indexed by the intersections $\sigma\cap N_\bR$.
 Each such intersection is a cone in $N_\bR$ because $\sigma$ is a cone and $N_\bR\subseteq M_\bR$ is a linear subspace, and the intersections are closed under taking faces, so they form the fan $\torfan|_{N_\bR}$.
 The toric variety of that fan is normal by construction, and it is the closure up to normalization; the two agree because $N$ is saturated in $M$, which is what makes $M/N$ torsion-free so that the intersections above are the faces of a genuine fan with saturated cones rather than only a rational polyhedral subdivision.
 :::
@@ -1998,13 +2002,13 @@ It does not by itself identify the normalized closure of a Heegner divisor in a 
 
 ### Semitoroidal normalization after the semifan theorem {#sec-semitoroidal-after-restriction}
 
-@thm:semifan-restriction is a statement about cone complexes and markings, not about the normalization of a Heegner closure. Its hypotheses are the conditions that must be checked to identify a restricted generalized Coxeter semifan; the assertions about branch saturation, arithmetic compatibility, normalization, and nonidentification of Coble branches are not consequences of it. For the Coble case, @thm:coble-restricted-semifan proves the cone and marking statements, leaving the following independent geometric problem.
+@thm:semifan-restriction is a statement about cone complexes and markings, not about the normalization of a Heegner closure. Its hypotheses are the conditions that must be checked to identify a restricted @{term:def:generalized-coxeter-semifan/generalized-coxeter-semifan}; the assertions about branch saturation, arithmetic compatibility, normalization, and nonidentification of Coble branches are not consequences of it. For the Coble case, @thm:coble-restricted-semifan proves the cone and marking statements, leaving the following independent geometric problem.
 
 ::: {.problem #prob:restricted-semifan title="Required theorem (semitoroidal restriction)"}
 After passage to a common toroidal refinement, prove that the normalization of the Heegner closure is obtained by saturated intersection with the Coble cusp subspaces, and that the induced semitoroidal contractions coincide with combinatorial constancy for the Coble stable-pair family.
 :::
 
-Without this theorem, the semifan identification does not by itself identify the normalized semitoroidal compactification.
+Without this theorem, the semifan identification does not by itself identify the normalized @{term:def:semitoroidal-compactification}.
 
 ## The KSBA moduli space and the two target theorems {#sec-ksba-targets}
 
@@ -2019,7 +2023,7 @@ Choosing a divisor separately on each fiber does not define a moduli problem.
 ### Autonomous target theorem {#sec-autonomous-target}
 
 ::: {.problem #prob:autonomous-theorem title="Target theorem A (autonomous Coble compactification)"}
-The direct open period map identifies
+The direct open @{term:def:period-map/period-map} identifies
 
 \[
 \mathfrak M_{\Co,2}^{\circ}
@@ -2029,8 +2033,8 @@ The direct open period map identifies
 \]
 
 for an explicit hyperplane complement.
-The normalization of $\overline{\mathfrak M}_{\Co,2}\uksba$ is the semitoroidal compactification defined by the explicit direct Coble semifans.
-All cusps, Coxeter diagrams, Type II and Type III strata, and fan-versus-semifan loci are explicitly determined.
+The normalization of $\overline{\mathfrak M}_{\Co,2}\uksba$ is the @{term:def:semitoroidal-compactification} defined by the explicit direct Coble semifans.
+All cusps, @{term:def:coxeter-diagram/coxeter-diagrams}, Type II and Type III strata, and fan-versus-semifan loci are explicitly determined.
 :::
 
 This theorem is logically independent of the Enriques Heegner comparison.
@@ -2041,7 +2045,7 @@ Let $X$ be a projective K3 surface, $\iota$ a nonsymplectic involution of $X$, $
 Then $T\intersect\Pic(X)$ contains no class of square $-2$.
 
 Consequently at every member $b$ of the direct one-node construction (@prop:one-node-family), with its Coble involution $\widehat\iota_{\Co,b}$, its invariant lattice $S_{\Co,b}$, its anti-invariant lattice $T_{\Co,b}=S_{\Co,b}^{\perp}$ and $A_b=2H_b-\alpha_b$, the lattice $T_{\Co,b}\intersect\Pic(\widehat X_b)$ contains no class of square $-2$.
-Equivalently, the period of $\widehat X_b$ is orthogonal to no $(-2)$-vector of $T_{\Co,b}$: the image of the direct period map (@def:period-map) is disjoint from the $(-2)$-Heegner divisor of $T_\Co$.
+Equivalently, the period of $\widehat X_b$ is orthogonal to no $(-2)$-vector of $T_{\Co,b}$: the image of the direct @{term:def:period-map/period-map} is disjoint from the $(-2)$-Heegner divisor of $T_\Co$.
 :::
 
 ::: {.proof}
@@ -2078,13 +2082,13 @@ The divisors of the classes of square $-4$ and below are not reached by Riemann-
 :::
 
 **What this fixes in @prob:autonomous-theorem.**
-The first clause of that problem asks the direct open period map to identify the moduli space with $\Gamma_{\Co,2}^{\mathrm{dir}}\backslash\bD_{\Co}^{\circ}$ for an explicit hyperplane complement, and to transfer that identification to the normalization of the KSBA closure.
+The first clause of that problem asks the direct open @{term:def:period-map/period-map} to identify the moduli space with $\Gamma_{\Co,2}^{\mathrm{dir}}\backslash\bD_{\Co}^{\circ}$ for an explicit hyperplane complement, and to transfer that identification to the normalization of the KSBA closure.
 What is settled below is the shape of that complement and the published status of the open identification.
 
-The unpolarized form of the open identification is published: [@DK13, Prop. 3.2] identifies the moduli space $\mcm_\Co$ of classical Coble surfaces with an open subset of $\bD(N)/\Orth(N)$, where $N=\langle2\rangle\oplus E(2)$ with $E=U\oplus E_8$ [@DK13, (3.6)], and that $N$ is $T_\Co$ by @prop:coble-transcendental.
+The unpolarized form of the open identification is published: [@DK13, Prop. 3.2] identifies the moduli space $\mcm_\Co$ of classical @{term:def:coble-surface/coble-surfaces} with an open subset of $\bD(N)/\Orth(N)$, where $N=\langle2\rangle\oplus E(2)$ with $E=U\oplus E_8$ [@DK13, (3.6)], and that $N$ is $T_\Co$ by @prop:coble-transcendental.
 Two qualifications belong with it.
 The group is the whole orthogonal group, so the quotient is $F^{\mathrm{un}}_\Co=\bD(T_\Co)/\Orth(T_\Co)$ and not the $\Gamma_{\Co,2}^{\mathrm{dir}}\backslash\bD_\Co$ of the clause: the passage from $\Orth(T_\Co)$ to the finite-index subgroup $\Gamma^{\mathrm{dir}}_{\Co,2}$ of @def:labeled-centralizer-image, which lies inside $\Orth^+(T_\Co)$ (@lem:minus-id-in-labeled-centralizer(2)), is @thm:B25, and the two-element ambiguity its proof recorded is decided: the sign is in the orbifold group of @def:geometric-monodromy (@thm:sign-is-isotropy) and in no loop (@thm:no-loop-carries-the-sign).
-And the Coble surfaces of [@DK13, §3] are the blowups of ten nodes of an irreducible plane sextic, so the proposition covers the unpolarized Coble moduli space and not the labeled tuple of @sec-labeled-lattice-data.
+And the @{term:def:coble-surface/coble-surfaces} of [@DK13, §3] are the blowups of ten nodes of an irreducible plane sextic, so the proposition covers the unpolarized Coble moduli space and not the labeled tuple of @sec-labeled-lattice-data.
 
 The complement is not empty and contains the whole root arrangement: @thm:direct-period-misses-root-walls.
 So the clause cannot be read with an empty complement, and every $(-2)$-Heegner divisor of $T_\Co$ lies in the excluded locus.
@@ -2110,7 +2114,7 @@ Second, the level set $\set{q_{T_\Co}=1}$ therefore has $496$ classes, and the $
 ::: {.theorem #thm:direct-period-meets-minus-four title="the direct period image meets a $(-4)$-Heegner divisor"}
 Let $b_\star$ be the one-node member of @prop:one-node-family exhibited in @thm:chamber-clause-fails, whose branch curve is bitangent to the two ruling fibres $\set{x=1}$ and $\set{x=-1}$.
 Then $T_{\Co,b_\star}\intersect\Pic(\widehat X_{b_\star})$ contains a primitive class of square $-4$, and the period of $b_\star$ lies on the $(-4)$-Heegner divisor of $T_\Co$ that this class defines.
-Together with @thm:direct-period-misses-root-walls this says that the excluded locus of the direct period map (@def:period-map) is a proper, nonempty subarrangement of the negative Heegner arrangement of $T_\Co$: it contains every $(-2)$-divisor and does not contain this $(-4)$-divisor.
+Together with @thm:direct-period-misses-root-walls this says that the excluded locus of the direct @{term:def:period-map/period-map} is a proper, nonempty subarrangement of the negative Heegner arrangement of $T_\Co$: it contains every $(-2)$-divisor and does not contain this $(-4)$-divisor.
 :::
 
 ::: {.proof}
@@ -2146,7 +2150,7 @@ Separating them class by class is the content of that record, and no part of it 
 
 **Clauses two and three are not established, so this problem is not settled, and this page claims no more than @tbl-status-ledger records.**
 What clause three has is a computation of the cusps and of one cusp lattice at all four of them — $I_{1,8}(2)$, at the four public representatives (`computations/reports/coble_671-four-cusps-run.txt`, which also states that the identification rests on the computed invariants and [@Nik80, Thm. 3.6.2] and not on a library call).
-What it owes is the four folded Coxeter diagrams, and with them the Type II and Type III strata at the labelled cusps, and that owes two inputs: the images $\Gamma_e\le\Orth(I_{1,8}(2))$ of the four stabilizers, which are a stabilizer computation in $R_{\gent}$ over the four representatives — the provider's own stabilizer families being labelled untrusted engine output, and the discriminant criterion being blocked by the lifting theory of [@Wal62], which is not among the sources at hand — and the relevance marking, without which "fan versus semifan" is not readable at a Coble cusp at all (@warn:coble-marking).
+What it owes is the four folded @{term:def:coxeter-diagram/coxeter-diagrams}, and with them the Type II and Type III strata at the labelled cusps, and that owes two inputs: the images $\Gamma_e\le\Orth(I_{1,8}(2))$ of the four stabilizers, which are a stabilizer computation in $R_{\gent}$ over the four representatives — the provider's own stabilizer families being labelled untrusted engine output, and the discriminant criterion being blocked by the lifting theory of [@Wal62], which is not among the sources at hand — and the relevance marking, without which "fan versus semifan" is not readable at a Coble cusp at all (@warn:coble-marking).
 Clause two, the semitoroidal identification of the normalized KSBA closure, waits on the direct dlt and stable-model theorem of @sec-coble-dlt, marked open, and on those diagrams.
 
 ### Heegner comparison target {#sec-heegner-target}
@@ -2159,15 +2163,15 @@ Under this isomorphism:
 
 1. the direct and Heegner arithmetic groups agree;
 
-2. the period maps to $\mcf_{\mathrm{En}}$, $\mcf_{\mathrm{En},2}$, $\mcf_{(2,2,0)}$, and $\mcf_4$ commute;
+2. the @{term:def:period-map/period-maps} to $\mcf_{\mathrm{En}}$, $\mcf_{\mathrm{En},2}$, $\mcf_{(2,2,0)}$, and $\mcf_4$ commute;
 
 3. the direct projective construction agrees with the Heegner specialization;
 
-4. the direct cusps and Coxeter diagrams map to the corresponding Enriques and K3 data;
+4. the direct cusps and @{term:def:coxeter-diagram/coxeter-diagrams} map to the corresponding Enriques and K3 data;
 
 5. the direct stable divisor agrees with the restriction of the AEGS ramification divisor $R_Z$; and
 
-6. the direct semitoroidal compactification is the normalization of the KSBA closure of the Heegner divisor inside the AEGS compactification.
+6. the direct @{term:def:semitoroidal-compactification} is the normalization of the KSBA closure of the Heegner divisor inside the AEGS compactification.
 :::
 
 Target theorem B is the comparison theorem of @sec-central-problem.
@@ -2198,10 +2202,10 @@ The strategy is to identify $H_\alpha$ with the normalization of the Coble KSBA 
 The strategy requires the following sequence.
 
 ::: {.problem #prob:A1 title="A1. Root-orbit and embedded-component lemma"}
-The relevant roots form one orbit under the actual degree-$2$ Enriques group, or the chosen component is otherwise specified intrinsically.
+The @{term:def:generalized-coxeter-semifan/relevant-roots} form one orbit under the actual degree-$2$ Enriques group, or the chosen component is otherwise specified intrinsically.
 The stabilizer image on $T_{\Co}$ is computed.
 
-Both clauses stand, and they stand differently. The first is settled affirmatively: the relevant roots are the $(-2)$ vectors of $T_\En$ with Coble complement, and they are one $\gent$-orbit, by [@Ste91, 2.10 and 3.6] (@thm:coble-root-orbit-uniqueness-published), so the alternative of specifying a component intrinsically is not needed. The second is @def:gamma-co-en, and for $\gent$ it is evaluated in @prop:gamma-co-images(3) as $R_{\gent} = \bar\rho^{-1}(P)$; items (1) and (2) there are the images for the other two Enriques-side groups, and the image for the monodromy group $\Gamma_\Co$ is not among the three.
+Both clauses stand, and they stand differently. The first is settled affirmatively: the @{term:def:generalized-coxeter-semifan/relevant-roots} are the $(-2)$ vectors of $T_\En$ with Coble complement, and they are one $\gent$-orbit, by [@Ste91, 2.10 and 3.6] (@thm:coble-root-orbit-uniqueness-published), so the alternative of specifying a component intrinsically is not needed. The second is @def:gamma-co-en, and for $\gent$ it is evaluated in @prop:gamma-co-images(3) as $R_{\gent} = \bar\rho^{-1}(P)$; items (1) and (2) there are the images for the other two Enriques-side groups, and the image for the @{term:def:transport-and-monodromy/monodromy-group} $\Gamma_\Co$ is not among the three.
 :::
 
 ::: {.problem #prob:A2 title="A2. Root-marked universal-family lemma"}
@@ -2261,7 +2265,7 @@ A restriction argument must not make the following inferences.
 
 4. An $O(A)$ computation solves the integral cusp problem.
 
-5. Hyperplane slices are Coxeter diagrams, without a root-completeness theorem.
+5. Hyperplane slices are @{term:def:coxeter-diagram/coxeter-diagrams}, without a root-completeness theorem.
 
 6. Normalization of a toric subtorus closure survives arithmetic quotienting and semitoroidal contraction.
 
@@ -2292,28 +2296,28 @@ Compute the simultaneous eigenspaces of the Klein-four action, their primitive c
 :::
 
 ::: {.theorem #thm:B24 title="B2.4. Direct global Torelli theorem — the period image, decided"}
-Let $p$ be the period map of the direct one-node construction into the component of $\bD(T_\Co)$ modulo $\Gamma_{\mathrm{lab}}$, the image in $\Orth(T_\Co)$ of the stabilizer (@def:group-orbit) in $\Orth(\lkt)$ of the labels $(I_\Co,I_{\mathrm{dP}},H,\alpha)$. Then the complement of $\mathrm{im}(p)$ is a union of Heegner divisors of $T_\Co$:
-1. no period of the construction lies on a wall (@not:coxeter-polytope-faces) $\delta^\perp$ with $\delta\in T_\Co$ of square $-2$;
-2. each of the $121$ classes whose glued image is the level $\set{q_{T_\Co} = 1}$ carries a wall that the image misses, and the single class $\eta_0$ of the other level $\set{q_{T_\Co} = 1/2}$ that the pinned gluing $\gamma_\Co$ could charge (@def:charge) carries no vector of norm $-2$, $-4$, $-6$ or $-8$, so no divisor of that level is excluded.
+Let $p$ be the @{term:def:period-map/period-map} of the direct one-node construction into the component of $\bD(T_\Co)$ modulo $\Gamma_{\mathrm{lab}}$, the image in $\Orth(T_\Co)$ of the @{term:def:group-orbit/stabilizer} in $\Orth(\lkt)$ of the labels $(I_\Co,I_{\mathrm{dP}},H,\alpha)$. Then the complement of $\mathrm{im}(p)$ is a union of Heegner divisors of $T_\Co$:
+1. no period of the construction lies on a @{term:not:coxeter-polytope-faces} $\delta^\perp$ with $\delta\in T_\Co$ of square $-2$;
+2. each of the $121$ classes whose glued image is the level $\set{q_{T_\Co} = 1}$ carries a wall that the image misses, and the single class $\eta_0$ of the other level $\set{q_{T_\Co} = 1/2}$ that the pinned gluing $\gamma_\Co$ could @{term:def:charge} carries no vector of norm $-2$, $-4$, $-6$ or $-8$, so no divisor of that level is excluded.
 
 So the marked direct Coble moduli stack is the complement of that subarrangement of walls — the ample/nef chamber and the exceptional root are encoded by the labels and the chamber, as @thm:chamber-pinned-by-labels makes explicit — and the reading of B2.4 that identifies it with the complement of the whole divisorial locus $\bD_\Co^\circ = \bD\setminus\mathrm{NL}_2$ is **false**: the excluded divisors are proper and nonempty on both sides.
 :::
 
 ::: {.proof}
 
-*The image.* This is the content of `computations/reports/smwo_direct-period.md`, Theorem D and the (T-mixed) block, at passes 7 and 8 there. The two inclusions are decided member by member rather than by a dominance argument: every member of the construction lies in the locus $O$ of the statement, because $\alpha$ is by construction the class of the node's exceptional curve and $A = 2H-\alpha$ is ample; and conversely every point of $O$ is reconstructed as the period of a member, by the realization of the $S_\Co$-polarized structure, the geometric realization of the two involutions at $A$ ample, and the reconstruction of the member from its period. Part 1 is no longer the record's: it is @thm:direct-period-misses-root-walls, which proves it from the Riemann–Roch effectivity of [@AN06, (11)] and the Nakai–Moishezon criterion [@AN06], without the record and without the programme's own constructions; part 2 is (X-TM), decided negatively there: the level-set identity $\set{z\in A_{T_\Co} : q_{T_\Co}(z) = 1} = \mathrm{BAD}_T(-4)$ has no slack on either side, and every class of $\mathrm{BAD}_S$ has $q_{S_\Co} = -1$, so the isotropy of the even lattice $\lkt$ forces the glue to carry all $121$ of them through to that level; the single class of the other level is carried by the corpus's own $\gamma_\Co$, so its wall is empty of members.
+*The image.* This is the content of `computations/reports/smwo_direct-period.md`, Theorem D and the (T-mixed) block, at passes 7 and 8 there. The two inclusions are decided member by member rather than by a dominance argument: every member of the construction lies in the locus $O$ of the statement, because $\alpha$ is by construction the class of the node's exceptional curve and $A = 2H-\alpha$ is ample; and conversely every point of $O$ is reconstructed as the period of a member, by the realization of the $S_\Co$-polarized structure, the geometric realization of the two involutions at $A$ ample, and the reconstruction of the member from its period. Part 1 is no longer the record's: it is @thm:direct-period-misses-root-walls, which proves it from the Riemann–Roch effectivity of [@AN06, (11)] and the Nakai–Moishezon criterion [@AN06], without the record and without the programme's own constructions; part 2 is (X-TM), decided negatively there: the level-set identity $\set{z\in A_{T_\Co} : q_{T_\Co}(z) = 1} = \mathrm{BAD}_T(-4)$ has no slack on either side, and every class of $\mathrm{BAD}_S$ has $q_{S_\Co} = -1$, so the isotropy of the @{term:def:even-lattice} $\lkt$ forces the glue to carry all $121$ of them through to that level; the single class of the other level is carried by the corpus's own $\gamma_\Co$, so its wall is empty of members.
 
 *The refutation.* With both parts, the excluded and the included divisors are both nonempty: no $(-2)$-wall of $T_\Co$ is met, and each of the $121$ walls of part 2 is missed, while the complement of the whole divisorial locus is dense. So the image is neither $\bD^\circ_\Co$ nor the whole domain, and the arrangement-complement form of B2.4 fails on the side of the $121$ divisors.
 :::
 
 ::: {.lemma #lem:chamber-from-marked-period title="The chamber is a function of the marked period"}
 
-In the situation of @prop:one-node-family, let $(X_b,\psi_b)$ and $(X_{b'},\psi_{b'})$ be marked tuples of the construction whose periods agree as points of $\bD(T_\Co)$ after transport by the markings. Then the two marked tuples are isomorphic, and their chambers — the nef cones (@def:nef-cone) of the two surfaces, transported by the markings — coincide.
+In the situation of @prop:one-node-family, let $(X_b,\psi_b)$ and $(X_{b'},\psi_{b'})$ be marked tuples of the construction whose periods agree as points of $\bD(T_\Co)$ after transport by the markings. Then the two marked tuples are isomorphic, and their chambers — the @{term:def:nef-cone/nef-cones} of the two surfaces, transported by the markings — coincide.
 :::
 
 ::: {.proof}
 
-The transition isometry $g = \psi_{b'}^{-1}\psi_b\colon H^2(X_b,\ZZ)\iso H^2(X_{b'},\ZZ)$ is a Hodge isometry, the periods agreeing. The class $A = 2H-\alpha\in\lkt$ is ample on every member of the construction: $H$ is nef and big and $\alpha$ is effective by @prop:tuple-of-the-construction, part 3, and in the model $2H_b-\alpha_b = \widehat\pi_b^*(-K_{\widehat Y})$ with $-K_{\widehat Y}$ ample and $\widehat\pi_b$ finite, as in the proof of @prop:one-node-period-image. So $g$ carries the ample class $\psi_b^{-1}A$ to the ample class $\psi_{b'}^{-1}A$, and the strong Torelli theorem [@BHPV04, Ch. VIII, Thm. 11.1] makes $g$ the pullback of an isomorphism $\varphi\colon X_{b'}\to X_b$, that is $g = \varphi^*$. Hence $\psi_{b'}^{-1}\psi_b = \varphi^*$ and $\psi_{b'} = \psi_b(\varphi^*)^{-1}$, so the two marked tuples agree and their chambers correspond.
+The transition isometry $g = \psi_{b'}^{-1}\psi_b\colon H^2(X_b,\ZZ)\iso H^2(X_{b'},\ZZ)$ is a @{term:not:k3-automorphism-data/hodge-isometry}, the periods agreeing. The class $A = 2H-\alpha\in\lkt$ is ample on every member of the construction: $H$ is nef and big and $\alpha$ is effective by @prop:tuple-of-the-construction, part 3, and in the model $2H_b-\alpha_b = \widehat\pi_b^*(-K_{\widehat Y})$ with $-K_{\widehat Y}$ ample and $\widehat\pi_b$ finite, as in the proof of @prop:one-node-period-image. So $g$ carries the ample class $\psi_b^{-1}A$ to the ample class $\psi_{b'}^{-1}A$, and the strong Torelli theorem [@BHPV04, Ch. VIII, Thm. 11.1] makes $g$ the pullback of an isomorphism $\varphi\colon X_{b'}\to X_b$, that is $g = \varphi^*$. Hence $\psi_{b'}^{-1}\psi_b = \varphi^*$ and $\psi_{b'} = \psi_b(\varphi^*)^{-1}$, so the two marked tuples agree and their chambers correspond.
 
 This is not in conflict with @thm:chamber-clause-fails: that theorem compares two members with different periods that share their labels, and shows that the labels alone do not determine the chamber. The chamber is a function of the marked period — the datum the moduli stack carries — and not of the labels alone.
 :::
@@ -2337,7 +2341,7 @@ So $g$ acts on $A_{S_\Co}\oplus A_{T_\Co}$ as $(-\id,\id)=(\id,\id)$, that is tr
 
 *The labels.*
 $I_\Co$ acts by $+\id$ on $S_\Co$ and by $-\id$ on $T_\Co$ (@cons:coble-involution, @prop:coble-transcendental), and $g$ acts by the same two scalars, so $gI_\Co=I_\Co g$.
-$I_{\mathrm{dP}}$ commutes (@def:commutative-diagram) with $I_\Co$, hence preserves each of the two lattices, and $g$ is a scalar on each, so $gI_{\mathrm{dP}}=I_{\mathrm{dP}}g$.
+$I_{\mathrm{dP}}$ @{term:def:commutative-diagram/commutes} with $I_\Co$, hence preserves each of the two lattices, and $g$ is a scalar on each, so $gI_{\mathrm{dP}}=I_{\mathrm{dP}}g$.
 $H$ and $\alpha$ lie in $S_\Co$, both being fixed by $I_\Co$ (@sec-labeled-lattice-data), and $g$ is the identity on $S_\Co$, so $gH=H$ and $g\alpha=\alpha$.
 For the chamber: at this member $\Delta_b\subseteq S_{\Co,b}$ and $\mcc_b$ is cut out of $\mathcal C_b$ by the sign conditions of @thm:chamber-pinned-by-labels, parts (1) and (2), and $g$ is the identity on $S_{\Co,b}$, hence on $\mathcal C_b\subseteq\Pic(\widehat X_b)\otimes\RR$, so it preserves $\mcc_b$; that is part (3) of the same theorem applied to $\id\in\Orth(S_{\Co,b})$, whose hypothesis at $H_b$ and $\alpha_b$ it meets.
 So $g\in Z$, and its image in $\Orth(T_\Co)$ is $-\id_{T_\Co}$.
@@ -2345,7 +2349,7 @@ So $g\in Z$, and its image in $\Orth(T_\Co)$ is $-\id_{T_\Co}$.
 *The spinor sign.*
 By @lem:minus-identity-spinor-norm, $\spinornorm_\bR(-\id_L) = [(-1)^p]$ for a lattice of signature $(p,q)$, so $-\id_L\in\Orth^+(L)$ exactly when $p$ is even.
 Here $T_\Co$ has signature $(2,9)$ (@prop:coble-transcendental), so $p = 2$ and $-\id_{T_\Co}\in\Theta_\bR(T_\Co) = \Orth^+(T_\Co)$ (@def:lattice-spinor-kernels).
-The same conclusion reads off the orientation (@def:orientation-classes) classes, without the spinor norm: on a positive definite $2$-plane $W$ the isometry $-\id$ has $\det(-\id|_W) = (-1)^2 = 1 > 0$, so it preserves the positive orientation classes (@def:orientation-classes), which is $\Orth^+$ by @prop:spinor-norm-orientation-classes(4).
+The same conclusion reads off the orientation (@def:orientation-classes) classes, without the spinor norm: on a @{term:def:definiteness/positive-definite} $2$-plane $W$ the isometry $-\id$ has $\det(-\id|_W) = (-1)^2 = 1 > 0$, so it preserves the @{term:def:orientation-classes/positive-orientation-classes}, which is $\Orth^+$ by @prop:spinor-norm-orientation-classes(4).
 The criterion by cone (@def:closed-cone) components must not be transported here: [@AEGS25, §5.1] defines $O^+(\Lambda)$ for a hyperbolic lattice of rank $r$ and signature $(1,r-1)$, where $C$ is one of the two halves of $\set{v\in\Lambda_\RR: v^2>0}$, and @prop:spinor-plus-cone-components proves the agreement of that reading with $\Theta_\bR$ for signature $(1,n)$ only.
 For signature $(2,9)$ the set $\set{v: v^2>0}$ is connected — $t\mapsto(\cos t,\sin t,0,\dots,0)$ joins a vector of square $1$ to its negative inside it — so there are no two halves for $-\id$ to exchange, and the cone reading has no content here.
 :::
@@ -2373,12 +2377,12 @@ The arrangement complement $O$ of @thm:B24 is connected, dense in its component 
 
 ::: {.proof}
 
-By @thm:B24 the complement of $\mathrm{im}(p)$ is a union of Heegner divisors, so $O$ is the complement in the component of $\bD(T_\Co)$ of a union of walls (@not:coxeter-polytope-faces); that union is locally finite, each compact subset of the domain meeting only the walls of the classes whose periods satisfy a bound, and the complement of a locally finite union of proper closed analytic subsets (@def:closed-analytic-subset) of a connected complex manifold is connected and dense. It is $\Gamma_{\mathrm{lab}}$-invariant as a preimage.
+By @thm:B24 the complement of $\mathrm{im}(p)$ is a union of Heegner divisors, so $O$ is the complement in the component of $\bD(T_\Co)$ of a union of @{term:not:coxeter-polytope-faces/walls}; that union is locally finite, each compact subset of the domain meeting only the walls of the classes whose periods satisfy a bound, and the complement of a locally finite union of proper @{term:def:closed-analytic-subset/closed-analytic-subsets} of a connected complex manifold is connected and dense. It is $\Gamma_{\mathrm{lab}}$-invariant as a preimage.
 :::
 
 ::: {.theorem #thm:B25 title="B2.5. Direct monodromy theorem — proved"}
 
-The deck group of the cover by markings and the geometric monodromy group of @def:geometric-monodromy differ by the isotropy of the moduli stack: the deck group is $\Gamma^{\mathrm{dir}}_{\Co,2}/\{\pm1\}$, the monodromy of loops over the coarse moduli space (@thm:no-loop-carries-the-sign), and the orbifold monodromy group is $\Gamma^{\mathrm{dir}}_{\Co,2}$ (@thm:sign-is-isotropy). The dichotomy an earlier form of this statement carried — $\Gamma^{\mathrm{dir}}_{\Co,2}$ if the $\{\pm1\}$-cover of the period image is nontrivial and $\Gamma^{\mathrm{dir}}_{\Co,2}/\{\pm1\}$ if it splits — is that difference, and both branches are computed. $\Gamma^{\mathrm{dir}}_{\Co,2} = \Gamma^{\mathrm{Hdg}}_{\Co,2} = \Gamma^{\mathrm{cong}}_{\Co,2}\intersect\Orth^+(T_\Co)$ in either case. The chamber datum is the member's own (@def:coble-polarization-classes, part 3), and by @lem:chamber-from-marked-period it is a function of the marked period, so no hypothesis on the labels beyond @sec-labeled-lattice-data enters.
+The deck group of the cover by markings and the @{term:def:geometric-monodromy} of @def:geometric-monodromy differ by the isotropy of the moduli stack: the deck group is $\Gamma^{\mathrm{dir}}_{\Co,2}/\{\pm1\}$, the monodromy of loops over the coarse moduli space (@thm:no-loop-carries-the-sign), and the orbifold @{term:def:transport-and-monodromy/monodromy-group} is $\Gamma^{\mathrm{dir}}_{\Co,2}$ (@thm:sign-is-isotropy). The dichotomy an earlier form of this statement carried — $\Gamma^{\mathrm{dir}}_{\Co,2}$ if the $\{\pm1\}$-cover of the period image is nontrivial and $\Gamma^{\mathrm{dir}}_{\Co,2}/\{\pm1\}$ if it splits — is that difference, and both branches are computed. $\Gamma^{\mathrm{dir}}_{\Co,2} = \Gamma^{\mathrm{Hdg}}_{\Co,2} = \Gamma^{\mathrm{cong}}_{\Co,2}\intersect\Orth^+(T_\Co)$ in either case. The chamber datum is the member's own (@def:coble-polarization-classes, part 3), and by @lem:chamber-from-marked-period it is a function of the marked period, so no hypothesis on the labels beyond @sec-labeled-lattice-data enters.
 :::
 
 ::: {.proof}
@@ -2393,7 +2397,7 @@ The deck group of the cover by markings and the geometric monodromy group of @de
 
 *What that leaves, and what answers it.* Over the coarse moduli space the monodromy is $\Gamma_{\mathrm{lab}}/\{\pm1\}$ and no loop carries $-\id_{T_\Co}$ (@thm:no-loop-carries-the-sign), while the orbifold monodromy of @def:geometric-monodromy is $\Gamma_{\mathrm{lab}}$ itself, the sign being the isotropy $I_\Co$ that every member carries (@thm:sign-is-isotropy):
 $$\Gamma^{\mathrm{geom}}_{\Co,2} = \Gamma^{\mathrm{dir}}_{\Co,2},$$
-and the quotient branch is the same statement read over the coarse space. The two branches an earlier form of this paragraph carried are that distinction, not two unknowns. What @thm:B24 does not supply is the word itself: it identifies which walls the image meets (@def:replete-full-meet), hence which reflections are carried by the loops around the Heegner divisors. The word is supplied by the arithmetic of @thm:coble-block-sign-in-w, which puts $\iota$ in $W(T_\Co)$; what it does not supply is the loop. Three facts about the ambiguity are established, and they are what the question starts from. First, it is genuine and internal to the label group, not a defect of the notation: $\iota\definedas\id_{S_\Co}\oplus(-\id_{T_\Co})$ is the involution $I_\Co$, it lies in $\Gamma^{\mathrm{dir}}_{\Co,2} = \rho_{T_\Co}^{-1}(P)\intersect\Orth^+(T_\Co)$ (@lem:minus-id-in-labeled-centralizer, part 1, and @prop:direct-eq-heegner), and it lies in $\Orth^+(T_\Co)$ because $\spinornorm_\bR(-\id_L) = [(-1)^p]$ with $p = 2$ (@lem:minus-identity-spinor-norm), equivalently because $\det(-1|_W) = (-1)^2 = 1$ on a positive $2$-plane (@prop:spinor-norm-orientation-classes(4)); so it is an element of the group the monodromy is asserted to equal, and the dichotomy asks which subgroup of that group is realized. Second, $\iota$ is not the square of any isometry of $\lkt$: from $g^2 = \iota$ one gets $g\iota = g\,g^2 = g^3 = g^2g = \iota g$, so $g$ preserves the two eigenspaces $S_\Co$ and $T_\Co$, and $g|_{T_\Co}$ is then an orthogonal complex structure (@def:calculus-module-complex-structure) on a space of signature $(2,9)$, which pairs positive vectors with positive and negative with negative and so forces both ranks even, against $9$. The sign therefore cannot arise as the square of an orbifold stabiliser, which is how $-1$ does enter the monodromy of the elliptic curves, where the local monodromy (@def:transport-and-monodromy) at $j=i$ has order $4$. Third, the branch "no loop carries it" is false one level up, where it can be checked: under the identification of the monodromy group of the degree-$2$ numerically polarized Enriques space with $\Gamma_{\En,2}$ that the corpus records (`writing/dissertation/sections/1-part-combinatorial/3-chapter-enriques-k3/475-our-cusps.md`:126, [@Ste91]) and uses in @def:gamma-co-groups, that group contains $I_\En$ itself — it commutes (@def:commutative-diagram) with $I_\En$ and fixes $h\in S_\En$ — and its image in $\Orth(T_\En)$ is $-\id_{T_\En}$; and that containment is of the group and not of the loop monodromy: the inference from the one to the other is what @thm:no-loop-carries-the-sign blocks in the Coble case, and it blocks it one level up for the same reason, where $I_\En$ is the isotropy of that moduli stack and $\delta^{\perp T_\En} = \eta(T_\Co)$ is the sublattice on which it acts by $-1$. That isotropy is not a loop of $\mathfrak M$, and the Coble statement does not follow from it, the group of the labelled base being only $\Gamma_\Co(B)\subseteq\widetilde\Orth^+(T_\Co)$ (@thm:gamma-co-is-stable(1)), with the equality itself open (@qst:gamma-co-sign-is-realised) and its transfer to $\Gamma_\Co$ the comparison of research#797, item 6. So the two-element question that @qst:b25-sign-holonomy posed is answered on both readings it can be read in: the sign is in the orbifold group through the isotropy and in no loop, and $\epsilon$ is a word too (@thm:coble-block-sign-in-w).
+and the quotient branch is the same statement read over the coarse space. The two branches an earlier form of this paragraph carried are that distinction, not two unknowns. What @thm:B24 does not supply is the word itself: it identifies which walls the image meets (@def:replete-full-meet), hence which reflections are carried by the loops around the Heegner divisors. The word is supplied by the arithmetic of @thm:coble-block-sign-in-w, which puts $\iota$ in $W(T_\Co)$; what it does not supply is the loop. Three facts about the ambiguity are established, and they are what the question starts from. First, it is genuine and internal to the label group, not a defect of the notation: $\iota\definedas\id_{S_\Co}\oplus(-\id_{T_\Co})$ is the involution $I_\Co$, it lies in $\Gamma^{\mathrm{dir}}_{\Co,2} = \rho_{T_\Co}^{-1}(P)\intersect\Orth^+(T_\Co)$ (@lem:minus-id-in-labeled-centralizer, part 1, and @prop:direct-eq-heegner), and it lies in $\Orth^+(T_\Co)$ because $\spinornorm_\bR(-\id_L) = [(-1)^p]$ with $p = 2$ (@lem:minus-identity-spinor-norm), equivalently because $\det(-1|_W) = (-1)^2 = 1$ on a positive $2$-plane (@prop:spinor-norm-orientation-classes(4)); so it is an element of the group the monodromy is asserted to equal, and the dichotomy asks which subgroup of that group is realized. Second, $\iota$ is not the square of any isometry of $\lkt$: from $g^2 = \iota$ one gets $g\iota = g\,g^2 = g^3 = g^2g = \iota g$, so $g$ preserves the two eigenspaces $S_\Co$ and $T_\Co$, and $g|_{T_\Co}$ is then an orthogonal @{term:def:calculus-module-complex-structure} on a space of signature $(2,9)$, which pairs positive vectors with positive and negative with negative and so forces both ranks even, against $9$. The sign therefore cannot arise as the square of an orbifold stabiliser, which is how $-1$ does enter the monodromy of the elliptic curves, where the local monodromy (@def:transport-and-monodromy) at $j=i$ has order $4$. Third, the branch "no loop carries it" is false one level up, where it can be checked: under the identification of the @{term:def:transport-and-monodromy/monodromy-group} of the degree-$2$ numerically polarized Enriques space with $\Gamma_{\En,2}$ that the corpus records (`writing/dissertation/sections/1-part-combinatorial/3-chapter-enriques-k3/475-our-cusps.md`:126, [@Ste91]) and uses in @def:gamma-co-groups, that group contains $I_\En$ itself — it @{term:def:commutative-diagram/commutes} with $I_\En$ and fixes $h\in S_\En$ — and its image in $\Orth(T_\En)$ is $-\id_{T_\En}$; and that containment is of the group and not of the loop monodromy: the inference from the one to the other is what @thm:no-loop-carries-the-sign blocks in the Coble case, and it blocks it one level up for the same reason, where $I_\En$ is the isotropy of that moduli stack and $\delta^{\perp T_\En} = \eta(T_\Co)$ is the sublattice on which it acts by $-1$. That isotropy is not a loop of $\mathfrak M$, and the Coble statement does not follow from it, the group of the labelled base being only $\Gamma_\Co(B)\subseteq\widetilde\Orth^+(T_\Co)$ (@thm:gamma-co-is-stable(1)), with the equality itself open (@qst:gamma-co-sign-is-realised) and its transfer to $\Gamma_\Co$ the comparison of research#797, item 6. So the two-element question that @qst:b25-sign-holonomy posed is answered on both readings it can be read in: the sign is in the orbifold group through the isotropy and in no loop, and $\epsilon$ is a word too (@thm:coble-block-sign-in-w).
 :::
 
 ::: {.question #qst:b25-sign-holonomy title="The sign holonomy of the direct Coble stack"}
@@ -2404,7 +2408,7 @@ The monodromy elements of this family that are computed are of two kinds, and bo
 
 What would decide it, and what is missing: a loop of $\mathfrak M$ together with the divisor or degeneration it goes around, with $\iota$ computed on the loop, or a word in the reflections above, verified exactly on $T_\Co$; or in the other direction a finite quotient of $\Orth(T_\Co)$ on which the group generated by the reflections in the classes of square $-2$ and $-4$ has an image missing $\iota$, which — if those reflections generate the monodromy, the content of (D1) of research#720 — would prove that no loop carries it. The query had the shape of the one @qst:gamma-co-generators(3) carried for (REL), and wanted the same operation: a membership test in a group generated by an infinite set of reflections, which the provider does not offer (`computations/reports/coble_rel-reflection-group-capability-run.txt`). (REL) itself is now met (@thm:coble-block-sign-in-w, @cor:coble-rel-section), by an arithmetic argument and not by that operation.
 
-**Answer, and it needs neither a loop nor that operation.** No loop carries $\iota$, and $\iota$ is in the geometric monodromy group anyway: the two are different group functors, and @def:geometric-monodromy names the second. See @thm:no-loop-carries-the-sign for the loop and @thm:sign-is-isotropy for the isotropy that supplies the sign.
+**Answer, and it needs neither a loop nor that operation.** No loop carries $\iota$, and $\iota$ is in the @{term:def:geometric-monodromy} anyway: the two are different group functors, and @def:geometric-monodromy names the second. See @thm:no-loop-carries-the-sign for the loop and @thm:sign-is-isotropy for the isotropy that supplies the sign.
 :::
 
 ::: {.theorem #thm:no-loop-carries-the-sign title="the sign is not the holonomy of a loop"}
@@ -2415,11 +2419,11 @@ Then the monodromy of $T_\Co$ over $\mathfrak M$ is $\Gamma^{\mathrm{dir}}_{\Co,
 ::: {.proof}
 *The marked moduli is the period image.*
 Let $\widetilde{\mathfrak M}$ be the set of isomorphism classes of marked tuples — tuples $(X_b,\iota_{\Co,b},H_b,\alpha_b;\psi)$ with $\psi\colon H^2(\widehat X_b,\ZZ)\to\lkt$ carrying the labels to the standard ones.
-Its period map to $\bD(T_\Co)$ is injective (@def:injective-map): two marked tuples with the same period differ by a Hodge isometry $g$ carrying the ample class $A=2H-\alpha$, which is a label, to the ample class, hence carrying the fundamental chamber to the fundamental chamber, and the Global Torelli theorem [@AN06] — in the form that a period isomorphism preserving $H^{2,0}$ and the fundamental chamber is induced by a unique isomorphism of the surfaces — makes $g=\varphi^*$ for an isomorphism $\varphi$ intertwining the markings.
+Its @{term:def:period-map/period-map} to $\bD(T_\Co)$ is @{term:def:injective-map/injective}: two marked tuples with the same period differ by a @{term:not:k3-automorphism-data/hodge-isometry} $g$ carrying the ample class $A=2H-\alpha$, which is a label, to the ample class, hence carrying the fundamental chamber to the fundamental chamber, and the Global Torelli theorem [@AN06] — in the form that a period isomorphism preserving $H^{2,0}$ and the fundamental chamber is induced by a unique isomorphism of the surfaces — makes $g=\varphi^*$ for an isomorphism $\varphi$ intertwining the markings.
 This is @lem:chamber-from-marked-period, and it holds at every member of the construction, the ample class being a label and not a datum of a general member.
 
 *The image and its connectedness.*
-By @thm:B24 the image of the period map is the arrangement complement $O$, and $O$ is connected (@lem:b25-O-connected).
+By @thm:B24 the image of the @{term:def:period-map/period-map} is the arrangement complement $O$, and $O$ is connected (@lem:b25-O-connected).
 
 *The deck group.*
 So $\widetilde{\mathfrak M}=O$, and the monodromy of $T_\Co$ over $\mathfrak M=O/\Gamma^{\mathrm{dir}}_{\Co,2}$ is the deck group of $O\to\mathfrak M$.
@@ -2429,7 +2433,7 @@ So the deck group is $\Gamma^{\mathrm{dir}}_{\Co,2}/\{\pm\id\}$, and $\iota$ is 
 
 ::: {.theorem #thm:sign-is-isotropy title="the sign is the isotropy of the moduli stack"}
 The connected direct moduli stack of labelled Coble data has at every object the automorphisms $\{\id, I_\Co, I_{\mathrm{dP}}, I_\Co I_{\mathrm{dP}}\}\cong(\bZ/2)^2$, and $I_\Co$ acts on $T_\Co$ by $\iota=-\id_{T_\Co}$.
-Hence the orbifold monodromy representation of @def:geometric-monodromy assigns $\iota$ to the isotropy at every object, and
+Hence the orbifold @{term:def:transport-and-monodromy/monodromy-representation} of @def:geometric-monodromy assigns $\iota$ to the isotropy at every object, and
 $$\Gamma^{\mathrm{geom}}_{\Co,2}=\Gamma^{\mathrm{dir}}_{\Co,2},$$
 not $\Gamma^{\mathrm{dir}}_{\Co,2}/\{\pm\id\}$.
 :::
@@ -2437,20 +2441,20 @@ not $\Gamma^{\mathrm{dir}}_{\Co,2}/\{\pm\id\}$.
 ::: {.proof}
 *The automorphisms.*
 $I_\Co$ and $I_{\mathrm{dP}}$ are automorphisms of every member of the construction (@prop:tuple-of-the-construction).
-They commute with each other and fix $H$ and $\alpha$ (@sec-labeled-lattice-data), and each commutes (@def:commutative-diagram) with both label involutions, so each is an automorphism of the labelled object; with the identity and the product they form $(\bZ/2)^2$.
+They commute with each other and fix $H$ and $\alpha$ (@sec-labeled-lattice-data), and each @{term:def:commutative-diagram/commutes} with both label involutions, so each is an automorphism of the labelled object; with the identity and the product they form $(\bZ/2)^2$.
 
 *Their action on $T_\Co$.*
 $T_\Co=\alpha^{\perp}_{T_\En}$ and $I_\Co=w_\alpha I_\En$ acts there as $I_\En$, which is $-1$ on $T_\En$; so $I_\Co$ acts on $T_\Co$ by $-1$ (@cons:coble-involution, @prop:coble-transcendental).
 
 *Why the isotropy is in the representation.*
-A local system on a Deligne--Mumford stack is a functor on its fundamental groupoid, so it assigns to every automorphism of every object an automorphism of the fibre at that object; the orbifold monodromy representation of @def:geometric-monodromy is therefore defined on the isotropy groups as well as on the loops.
+A local system on a Deligne--Mumford stack is a functor on its fundamental groupoid, so it assigns to every automorphism of every object an automorphism of the fibre at that object; the orbifold @{term:def:transport-and-monodromy/monodromy-representation} of @def:geometric-monodromy is therefore defined on the isotropy groups as well as on the loops.
 So $\iota$ is in the image, and with @thm:no-loop-carries-the-sign the image is $\Gamma^{\mathrm{dir}}_{\Co,2}$.
 :::
 
 ::: {.remark #rmk:the-dichotomy-of-prob-b25-is-the-coarse-versus-stacky-distinction-and-both-branches-are-compute title="the dichotomy of @thm:B25 is the coarse-versus-stacky distinction, and both branches are computed"}
 The two branches of the dichotomy are not two unknowns but two group functors, and both are now computed: $\Gamma^{\mathrm{dir}}_{\Co,2}/\{\pm\id\}$ is the monodromy over the coarse moduli space, by loops (@thm:no-loop-carries-the-sign), and $\Gamma^{\mathrm{dir}}_{\Co,2}$ is the orbifold monodromy over the stack (@thm:sign-is-isotropy), the two differing by the isotropy $\{\pm\id\}$ that every member carries.
 @def:geometric-monodromy names the orbifold one, so the geometric entry of @cor:four-groups-decided is $\Gamma^{\mathrm{dir}}_{\Co,2}$.
-The first clause of @thm:B25, which asserts that the deck group of the cover by markings and the geometric monodromy group coincide, is therefore false as it stands and is corrected at its line; the arithmetic identifications it records are unaffected.
+The first clause of @thm:B25, which asserts that the deck group of the cover by markings and the @{term:def:geometric-monodromy} coincide, is therefore false as it stands and is corrected at its line; the arithmetic identifications it records are unaffected.
 :::
 
 ::: {.warning #warn:no-word-for-the-sign title="withdrawn: no word in the reflection group gives the sign"}
@@ -2470,14 +2474,14 @@ which are both isometries of $T_\Co$ acting trivially on $A_{T_\Co}$ and satisfy
 
 ::: {.lemma #lem:sign-reduces-to-positive-plane title="The sign element is nine sign changes composed with $-1$ on a positive plane"}
 
-Let $B\cong\latI_{2,9}$ be the unimodular lattice with $T_\Co = B(2)$ (@prop:tco-as-twist), and write
+Let $B\cong\latI_{2,9}$ be the @{term:def:unimodular/unimodular-lattice} with $T_\Co = B(2)$ (@prop:tco-as-twist), and write
 $$B = \langle u_1,u_2\rangle\perp\langle c_1,\dots,c_9\rangle,\qquad u_i^2 = 1,\quad c_j^2 = -1,$$
 the orthogonal normal form of $\latI_{2,9}$. Then $c_1,\dots,c_9$ are pairwise orthogonal vectors of square $-2$ in $T_\Co$, the nine reflections $s_{c_j}$ lie in $W(T_\Co)$, and
 $$\iota = -\id_{T_\Co} = \epsilon\cdot s_{c_1}\cdots s_{c_9},\qquad
 \epsilon\definedas -\id_{\langle u_1,u_2\rangle}\oplus\id_{\langle c_1,\dots,c_9\rangle}.$$
 So $\iota\in W(T_\Co)$ if and only if $\epsilon\in W(T_\Co)$.
 
-Consequently the question of @qst:b25-sign-holonomy is not about the odd rank of $T_\Co$ and not about its $E_8(2)$ summand: it is the single question whether the reflection group contains the element that negates one positive definite $2$-plane and nothing else, and a certificate for $\iota$ needs only a word for that element.
+Consequently the question of @qst:b25-sign-holonomy is not about the odd rank of $T_\Co$ and not about its $E_8(2)$ summand: it is the single question whether the @{term:def:reflection-group} contains the element that negates one @{term:def:definiteness/positive-definite} $2$-plane and nothing else, and a certificate for $\iota$ needs only a word for that element.
 :::
 
 ::: {.proof}
@@ -2494,17 +2498,17 @@ The question of @lem:sign-reduces-to-positive-plane is answered, in the positive
 
 ::: {.corollary #cor:four-groups-decided title="The four arithmetic groups and the memberwise chamber obstruction"}
 
-The Heegner group equals $\Gamma^\theta_\Co=\Gamma^{\mathrm{cong}}_{\Co,2}\intersect\Orth^+(T_\Co)$, and the congruence group is the union of this half with its $s_\zeta$-coset. The actual chamber-preserving $\Gamma^{\mathrm{dir}}_{\Co,2}$ equals the Heegner group at a member with $\Pic=S_\Co$, but is strictly smaller at $b_\star$ (@thm:chamber-subscript-image). The arithmetic group used in the orbifold/coarse monodromy comparison of @thm:B25 is the four-label group (the generic chamber group); the original memberwise comparison is false.
+The Heegner group equals $\Gamma^\theta_\Co=\Gamma^{\mathrm{cong}}_{\Co,2}\intersect\Orth^+(T_\Co)$, and the @{term:def:congruence-group/congruence-group} is the union of this half with its $s_\zeta$-coset. The actual chamber-preserving $\Gamma^{\mathrm{dir}}_{\Co,2}$ equals the Heegner group at a member with $\Pic=S_\Co$, but is strictly smaller at $b_\star$ (@thm:chamber-subscript-image). The arithmetic group used in the orbifold/coarse monodromy comparison of @thm:B25 is the four-label group (the generic chamber group); the original memberwise comparison is false.
 :::
 
 ::: {.proof}
 
-The block-compatible identification and the equality of the four-label and generic chamber-preserving group with the Heegner group are @prop:direct-eq-heegner and @thm:reflected-pair-integral-gluing. The real spinor character is a homomorphism to $\{\pm1\}$; the reflection $s_\zeta$ lies in the congruence group and has negative real spinor character. Its kernel is the Heegner group, so the congruence group is the disjoint union of that subgroup and its $s_\zeta$-coset. The strict inclusion at $b_\star$ is @thm:chamber-subscript-image. The monodromy comparison concerns the four-label group rather than the smaller memberwise group, so equality of those groups at every member is ruled out by that strict inclusion.
+The block-compatible identification and the equality of the four-label and generic chamber-preserving group with the Heegner group are @prop:direct-eq-heegner and @thm:reflected-pair-integral-gluing. The real spinor character is a homomorphism to $\{\pm1\}$; the reflection $s_\zeta$ lies in the @{term:def:congruence-group/congruence-group} and has negative real spinor character. Its kernel is the Heegner group, so the @{term:def:congruence-group/congruence-group} is the disjoint union of that subgroup and its $s_\zeta$-coset. The strict inclusion at $b_\star$ is @thm:chamber-subscript-image. The monodromy comparison concerns the four-label group rather than the smaller memberwise group, so equality of those groups at every member is ruled out by that strict inclusion.
 :::
 
 ::: {.corollary #cor:g3-g4-decided title="The Heegner and congruence entries versus the member's direct entry"}
 
-With the notation $G_1=\Gamma^{\mathrm{geom}}_{\Co,2}$, $G_2=\Gamma^{\mathrm{dir}}_{\Co,2}$, $G_3=\Gamma^{\mathrm{Hdg}}_{\Co,2}$, $G_4=\Gamma^{\mathrm{cong}}_{\Co,2}$, we have $G_2=G_3$ at a member with $\Pic=S_\Co$ and $G_2\subsetneq G_3$ at $b_\star$. The inclusion $G_3\subsetneq G_4$ holds, of index two, independently of the chamber. In particular there is no identification $G_1=G_2=G_3$ uniform over all one-node members, even though the monodromy group of a connected family is independent of the chosen basepoint up to parallel transport.
+With the notation $G_1=\Gamma^{\mathrm{geom}}_{\Co,2}$, $G_2=\Gamma^{\mathrm{dir}}_{\Co,2}$, $G_3=\Gamma^{\mathrm{Hdg}}_{\Co,2}$, $G_4=\Gamma^{\mathrm{cong}}_{\Co,2}$, we have $G_2=G_3$ at a member with $\Pic=S_\Co$ and $G_2\subsetneq G_3$ at $b_\star$. The inclusion $G_3\subsetneq G_4$ holds, of index two, independently of the chamber. In particular there is no identification $G_1=G_2=G_3$ uniform over all one-node members, even though the @{term:def:transport-and-monodromy/monodromy-group} of a connected family is independent of the chosen basepoint up to @{term:cons:calculus-transport/parallel-transport}.
 :::
 
 ::: {.proof}
@@ -2523,8 +2527,8 @@ Classify all primitive isotropic lines, planes, and flags under $\Gamma_{\Co,2}^
 :::
 
 ::: {.problem #prob:B32 title="B3.2. Vinberg theorem at each $0$-cusp"}
-Run Vinberg's algorithm for each actual cusp lattice and arithmetic reflection group.
-Prove termination, completeness of the simple roots, and compute the chamber automorphism group.
+Run Vinberg's algorithm for each actual cusp lattice and arithmetic @{term:def:reflection-group}.
+Prove termination, completeness of the simple roots, and compute the chamber @{term:def:endomorphism-monoid/automorphism-group}.
 :::
 
 ::: {.problem #prob:B33 title="B3.3. Full-lattice lift theorem"}
@@ -2532,17 +2536,17 @@ Lift every cusp-lattice involution or description as a composite with a root ref
 :::
 
 ::: {.problem #prob:B34 title="B3.4. Parabolic and elliptic exhaustion theorem"}
-Enumerate all maximal parabolic and relevant elliptic subdiagrams modulo the arithmetic chamber automorphism group and verify agreement with the independently computed isotropic-plane orbits.
+Enumerate all maximal parabolic and relevant @{term:def:elliptic-subdiagram/elliptic-subdiagrams} modulo the arithmetic chamber @{term:def:endomorphism-monoid/automorphism-group} and verify agreement with the independently computed isotropic-plane orbits.
 :::
 
 #### Integral-affine and dlt models {#sec-strategy-B-section4}
 
 ::: {.problem #prob:B41 title="B4.1. Mirror and polygon theorem"}
-Construct, for every direct Coble cusp, the mirror anticanonical pair, moment polygons, Symington surgeries, and root-coordinate formulas.
+Construct, for every direct Coble cusp, the mirror @{term:def:anticanonical-pair}, moment polygons, Symington surgeries, and root-coordinate formulas.
 :::
 
 ::: {.problem #prob:B42 title="B4.2. Integral-affine realization theorem"}
-Realize every sufficiently divisible chamber point by a divisor model carrying the entire tuple of integral-affine data.
+Realize every sufficiently divisible chamber point by a @{term:def:coble-divisor-model} carrying the entire tuple of integral-affine data.
 :::
 
 ::: {.problem #prob:B43 title="B4.3. Affine-symmetry characterization theorem"}
@@ -2550,7 +2554,7 @@ Characterize the direct Coble period locus exactly by the presence of the prescr
 :::
 
 ::: {.problem #prob:B44 title="B4.4. Algebraic involution theorem"}
-Promote the affine symmetries to commuting regular involutions on general divisor models and control the birational-to-regular modification for special models.
+Promote the affine symmetries to commuting regular involutions on general @{term:def:coble-divisor-model/divisor-models} and control the birational-to-regular modification for special models.
 :::
 
 ::: {.problem #prob:B45 title="B4.5. dlt quotient and relative-Proj theorem"}
@@ -2568,7 +2572,7 @@ Determine exactly which direct Coxeter walls change the stable pair and hence wh
 :::
 
 ::: {.problem #prob:B53 title="B5.3. Generalized Coxeter semifan theorem"}
-Prove that the direct regions of combinatorial constancy are the generalized Coxeter semifans of the direct chambers of @prob:B32.
+Prove that the direct regions of combinatorial constancy are the @{term:def:generalized-coxeter-semifan/generalized-coxeter-semifans} of the direct chambers of @prob:B32.
 :::
 
 ::: {.problem #prob:B54 title="B5.4. Direct KSBA normalization theorem"}
@@ -2580,7 +2584,7 @@ Classify all finite and affine component pairs, including equations, quotient in
 :::
 
 ::: {.problem #prob:B71 title="B7.1. Complete boundary theorem"}
-List every Type II and Type III stable Coble surface and prove compatibility with the Baily--Borel and semitoroidal incidence diagrams.
+List every Type II and Type III stable @{term:def:coble-surface} and prove compatibility with the Baily--Borel and semitoroidal incidence diagrams.
 :::
 
 #### Advantages and principal difficulties {#sec-strategy-B-assessment}
@@ -2614,11 +2618,11 @@ Classify all orbits of roots of the two reflective K3 cusp lattices under the di
 :::
 
 ::: {.problem #prob:C3 title="C3. Chamber-intersection theorem"}
-Prove that the intersection of a Coxeter chamber of a reflective K3 cusp lattice with the direct Coble fixed subspace is a fundamental chamber for the direct Coble reflection group.
+Prove that the intersection of a Coxeter chamber of a reflective K3 cusp lattice with the direct Coble fixed subspace is a fundamental chamber for the direct Coble @{term:def:reflection-group}.
 :::
 
 ::: {.problem #prob:C4 title="C4. Full-lattice and geometric realization theorem"}
-Lift the cusp action to $L_{K3}$ and identify it with the geometric pair of involutions on divisor models.
+Lift the cusp action to $L_{K3}$ and identify it with the geometric pair of involutions on @{term:def:coble-divisor-model/divisor-models}.
 :::
 
 ::: {.problem #prob:C5 title="C5. Comparison with the wall-link construction"}
@@ -2628,7 +2632,7 @@ Prove that the direct folded chamber agrees with the orthogonal link of the corr
 #### Projection formula versus Coxeter diagram {#sec-strategy-C-failure}
 
 The orthogonal-projection formula for selected walls does not prove the root converse, chamber completeness, or full-lattice lifting.
-It gives wall-slice diagrams, not Coxeter diagrams.
+It gives wall-slice diagrams, not @{term:def:coxeter-diagram/coxeter-diagrams}.
 Strategy C succeeds only if C1--C5 are proved.
 
 ### Strategy D: computation-first arithmetic and Vinberg analysis {#sec-strategy-computational}
@@ -2639,13 +2643,13 @@ Computation is well suited to the following tasks.
 
 - verifying lattice signatures, discriminant groups, and primitive closures;
 
-- computing centralizers of explicit lattice involutions;
+- computing centralizers of explicit @{term:def:lattice-involutions-k3/lattice-involutions};
 
 - enumerating finite discriminant-form orbits once the integral stabilizer images are known;
 
 - running Vinberg's algorithm in explicit cusp lattices;
 
-- enumerating the parabolic and elliptic subdiagrams of an explicit diagram exhaustively;
+- enumerating the parabolic and @{term:def:elliptic-subdiagram/elliptic-subdiagrams} of an explicit diagram exhaustively;
 
 - checking integral-affine polygon closure and involution symmetry;
 
@@ -2693,7 +2697,7 @@ It is not equivalent to simply declaring the Coble compactification to be a clos
 
 ::: {.theorem #thm:semifan-restriction title="Restriction of a generalized Coxeter semifan to a $(-2)$-Heegner sublattice"}
 
-Let $T$ be an even lattice, $e\in T$ primitive isotropic, $\bar T=e^\perp/\ZZ e$, and $\delta\in T$ primitive with $\delta^2=-2$ and $(e,\delta)=0$. Put $H=\bar\delta^\perp$ and $\bar S=H\cap\bar T$. Let $W$ be an integral hyperbolic reflection group with chamber $C$ and generalized Coxeter semifan $\F^{\mathrm{gen}}(I\sqcup J)$, where $J$ is the set of irrelevant simple walls, as in [@AEGS25, §5.2]. Let $C_\delta=C\cap H_\RR$, assumed full dimensional in the positive cone of $\bar S$, and let $W_\delta$ be generated by reflections in its actual bounding walls.
+Let $T$ be an @{term:def:even-lattice}, $e\in T$ primitive isotropic, $\bar T=e^\perp/\ZZ e$, and $\delta\in T$ primitive with $\delta^2=-2$ and $(e,\delta)=0$. Put $H=\bar\delta^\perp$ and $\bar S=H\cap\bar T$. Let $W$ be an integral hyperbolic @{term:def:reflection-group} with chamber $C$ and @{term:def:generalized-coxeter-semifan/generalized-coxeter-semifan} $\F^{\mathrm{gen}}(I\sqcup J)$, where $J$ is the set of irrelevant simple walls, as in [@AEGS25, §5.2]. Let $C_\delta=C\cap H_\RR$, assumed full dimensional in the positive cone of $\bar S$, and let $W_\delta$ be generated by reflections in its actual bounding walls.
 
 **Case A.** If $\bar\delta$ is not a mirror of $W$, assume that the actual bounding walls of $C_\delta$ are integral reflective mirrors, their intersecting angles are submultiples of $\pi$, and walls of different relevance do not coincide upon restriction.
 
@@ -2712,12 +2716,12 @@ Then in either case:
 
 In Case B there are the following additional conclusions.
 
-3. The restriction $\F^{\mathrm{gen}}(I\sqcup J)\cap H_\RR$ is the generalized Coxeter semifan of $C_\delta$ for the **effective** irrelevant set
+3. The restriction $\F^{\mathrm{gen}}(I\sqcup J)\cap H_\RR$ is the @{term:def:generalized-coxeter-semifan/generalized-coxeter-semifan} of $C_\delta$ for the **effective** irrelevant set
 $$
 J_\delta=\{\alpha|_H:\alpha\in J,\quad (\alpha,\bar\delta)=0\ \text{or}\ \bar\delta\in J\}.
 $$
 Here $\alpha|_H$ denotes the mirror cut out by the orthogonal projection of $\alpha$, not the original root. In particular, if the cut mirror is relevant, an irrelevant ambient wall meeting it nonorthogonally becomes relevant in the restricted arrangement. Literal inheritance is valid if all the irrelevant bounding walls are orthogonal to the relevant cut mirror. If the cut mirror is irrelevant, all the remaining marks descend under the stated hypotheses.
-4. If the original restricted Coxeter chamber is rational polyhedral with all its extreme rays in the rational closure of the positive cone, the ideal rays are the Type II rays of the restricted *Coxeter* fan. At an ideal ray, the actual generalized semifan is toroidal over the associated rank-two cusp exactly when the subgroup generated by the effective irrelevant walls through that ray is finite. Equivalently, the Gram matrix on those walls is negative definite (the empty collection is allowed). An isolated finite irrelevant component does not force a Type II contraction.
+4. If the original restricted Coxeter chamber is rational polyhedral with all its extreme rays in the rational closure of the positive cone, the ideal rays are the Type II rays of the restricted *Coxeter* fan. At an ideal ray, the actual generalized semifan is toroidal over the associated rank-two cusp exactly when the subgroup generated by the effective irrelevant walls through that ray is finite. Equivalently, the Gram matrix on those walls is @{term:def:definiteness/negative-definite} (the empty collection is allowed). An isolated finite irrelevant component does not force a Type II contraction.
 
 :::
 
@@ -2725,28 +2729,28 @@ Here $\alpha|_H$ denotes the mirror cut out by the orthogonal projection of $\al
 
 Every ambient wall distinct from $H$ restricts by orthogonal projection of its normal. This proves (1). In Case A, the integral reflection and angle assumptions give (2) by Vinberg's polyhedral chamber criterion [@Vin67, §1]; there is no assertion in that case that the entire ambient tessellation restricts to the tessellation generated by the facet reflections.
 
-In Case B the reflections of the facet are induced by integral ambient isometries preserving $H$. If $\alpha\perp\bar\delta$, use $s_\alpha$. Otherwise, on the negative definite plane spanned by $\alpha,\bar\delta$, the product $s_{\bar\delta}s_\alpha$ is rotation through $\pi/k$. Its $k$-th power is minus the identity on this plane and the identity on its perpendicular. It preserves $H$ and induces the required reflection there. The reflection group $W_\delta$ has $C_\delta$ as fundamental chamber by (B3), (B4) and Vinberg's criterion. The induced ambient isometries preserve the entire ambient chamber arrangement, and a point in the relative interior of $C_\delta$ has only $H$ as an ambient mirror through it. Thus no other ambient mirror cuts the relative interior of any $W_\delta$-translate of $C_\delta$. Conversely these translates tile the positive cone. A full-dimensional ambient chamber trace cannot cross a wall of this tiling: that wall is the trace of an actual ambient mirror, and an ambient chamber lies on one side of that mirror. Consequently the full-dimensional traces of the ambient Coxeter chambers are exactly the $W_\delta$-chambers, with their faces.
+In Case B the reflections of the facet are induced by integral ambient isometries preserving $H$. If $\alpha\perp\bar\delta$, use $s_\alpha$. Otherwise, on the @{term:def:definiteness/negative-definite} plane spanned by $\alpha,\bar\delta$, the product $s_{\bar\delta}s_\alpha$ is rotation through $\pi/k$. Its $k$-th power is minus the identity on this plane and the identity on its perpendicular. It preserves $H$ and induces the required reflection there. The @{term:def:reflection-group} $W_\delta$ has $C_\delta$ as fundamental chamber by (B3), (B4) and Vinberg's criterion. The induced ambient isometries preserve the entire ambient chamber arrangement, and a point in the relative interior of $C_\delta$ has only $H$ as an ambient mirror through it. Thus no other ambient mirror cuts the relative interior of any $W_\delta$-translate of $C_\delta$. Conversely these translates tile the positive cone. A full-dimensional ambient chamber trace cannot cross a wall of this tiling: that wall is the trace of an actual ambient mirror, and an ambient chamber lies on one side of that mirror. Consequently the full-dimensional traces of the ambient Coxeter chambers are exactly the $W_\delta$-chambers, with their faces.
 
-We determine which adjacent chambers are joined in the actual restricted generalized semifan. Take a positive point in the relative interior of their common wall. By (B5), in the two-dimensional transverse normal plane the ambient arrangement is the finite dihedral arrangement of $\bar\delta,\alpha$, with $2m$ sectors of angle $\pi/m$, $m=2k$. Its walls bounding consecutive sectors have alternating simple types $\bar\delta$ and $\alpha$. This is the local chamber description of the rank-two parabolic subgroup. Under the coarsening of [@AEGS25, §5.2] a sector can join its neighbor across a wall precisely when its simple type is in $J$. Locally, the connected components of the sector adjacency graph with these deletions are the traces of the ambient generalized chambers. Indeed each generalized chamber is a union of chambers joined across the deleted walls, is convex by [@AET23, §4D], and its intersection with a sufficiently small normal disk is convex. Hence sectors in that intersection can be joined locally through adjacent sectors in it; a route outside the disk cannot create a further identification of disconnected sectors inside the disk.
+We determine which adjacent chambers are joined in the actual restricted generalized semifan. Take a positive point in the relative interior of their common wall. By (B5), in the two-dimensional transverse normal plane the ambient arrangement is the finite dihedral arrangement of $\bar\delta,\alpha$, with $2m$ sectors of angle $\pi/m$, $m=2k$. Its walls bounding consecutive sectors have alternating simple types $\bar\delta$ and $\alpha$. This is the local chamber description of the rank-two @{term:def:hsd-parabolic-subgroup}. Under the coarsening of [@AEGS25, §5.2] a sector can join its neighbor across a wall precisely when its simple type is in $J$. Locally, the connected components of the sector adjacency graph with these deletions are the traces of the ambient generalized chambers. Indeed each generalized chamber is a union of chambers joined across the deleted walls, is convex by [@AET23, §4D], and its intersection with a sufficiently small normal disk is convex. Hence sectors in that intersection can be joined locally through adjacent sectors in it; a route outside the disk cannot create a further identification of disconnected sectors inside the disk.
 
 The restricted line is $H$ in this normal plane. Its two opposite half-rays belong to the same generalized cone precisely when a connected block of merged sectors meets both half-rays in their relative interiors. If $m=2$, this holds exactly when the wall of type $\alpha$ is deleted, independently of whether the $\bar\delta$-wall is deleted. If $m>2$, deleting only one simple type joins at most two consecutive sectors, whose angular width $2\pi/m$ is strictly less than $\pi$; such a block cannot contain the opposite half-rays. Deleting both types joins all sectors, and deleting neither joins none. This proves the effective marking formula in (3).
 
 The rule is the same at every translated facet wall, since the facet reflection lifts to the ambient group and its generalized semifan is $W$-invariant. Each full-dimensional intersection of an ambient generalized chamber with $H$ is convex. Any two interior chambers of the restricted tiling in such an intersection can be joined by a path in the intersection and inside the positive cone crossing codimension-one walls only; local finiteness makes the crossing sequence finite. The preceding local criterion therefore identifies precisely the maximal cones of the trace with the unions of $W_\delta$-chambers joined across walls in $J_\delta$. Taking faces and rational closure gives (3). This argument does not use a literal projection of the ambient set of marks when the cut wall is nonorthogonal to a deleted wall.
 
-For (4), a rational polyhedral cone contained in the closure of the Lorentzian positive cone has its nonzero isotropic rays among its extreme rays: a sum of two nonproportional vectors of the closed positive cone has positive square. At an ideal ray $u$, the hyperbolic chamber induces a bounded Euclidean Coxeter tile on a horosphere centered at $u$. Reflections in the walls through $u$ preserve that horosphere and act on it as Euclidean affine reflections. The tile of the restricted generalized semifan is the union of these tiles under the subgroup generated by the effective irrelevant walls through $u$. To see that this is the whole tile, use the local Euclidean chamber adjacency graph at $u$: a path in the horospherical section of a generalized cone stays in that section by convexity, so all its chamber crossings are through the deleted walls of the parabolic arrangement. A finite subgroup gives a bounded union. An infinite discrete Euclidean reflection subgroup has an unbounded orbit (a discrete group of Euclidean isometries with a bounded orbit is finite), hence gives an unbounded tile. By [@AE23, Construction 5.10, Def. 5.11, Ex. 5.12] the Type II contraction is zero precisely for bounded tiles. In an affine Coxeter arrangement the subgroup generated by a subset of the simple reflections is finite precisely when its root Gram matrix is negative definite; one can see this by its decomposition into finite and affine connected Coxeter components. A connected singular negative semidefinite Gram block has a positive null relation in the Euclidean normal directions and is an affine component; a finite negative definite block is not. This proves (4), including the distinction between finite irrelevant components and affine irrelevant components.
+For (4), a rational polyhedral cone contained in the closure of the Lorentzian positive cone has its nonzero isotropic rays among its extreme rays: a sum of two nonproportional vectors of the closed positive cone has positive square. At an ideal ray $u$, the hyperbolic chamber induces a bounded Euclidean Coxeter tile on a horosphere centered at $u$. Reflections in the walls through $u$ preserve that horosphere and act on it as Euclidean affine reflections. The tile of the restricted generalized semifan is the union of these tiles under the subgroup generated by the effective irrelevant walls through $u$. To see that this is the whole tile, use the local Euclidean chamber adjacency graph at $u$: a path in the horospherical section of a generalized cone stays in that section by convexity, so all its chamber crossings are through the deleted walls of the parabolic arrangement. A finite subgroup gives a bounded union. An infinite discrete Euclidean reflection subgroup has an unbounded orbit (a discrete group of Euclidean isometries with a bounded orbit is finite), hence gives an unbounded tile. By [@AE23, Construction 5.10, Def. 5.11, Ex. 5.12] the Type II contraction is zero precisely for bounded tiles. In an affine Coxeter arrangement the subgroup generated by a subset of the simple reflections is finite precisely when its root Gram matrix is @{term:def:definiteness/negative-definite}; one can see this by its decomposition into finite and affine connected Coxeter components. A connected singular negative semidefinite Gram block has a positive null relation in the Euclidean normal directions and is an affine component; a finite @{term:def:definiteness/negative-definite} block is not. This proves (4), including the distinction between finite irrelevant components and affine irrelevant components.
 
 :::
 
 ::: {.proposition #prop:semifan-restriction-obstruction title="The hypothesis of Case A is not automatic"}
-Let $\bar T = U\oplus A_3$ with simple roots $\alpha_1,\alpha_2,\alpha_3$ of the $A_3$ summand, and $\bar\delta = \alpha_2$. Then $\bar S = U\oplus\langle\alpha_1-\alpha_3,\ \alpha_2+2\alpha_3\rangle$ has signature (@def:signature) $(1,2)$, and the wall (@not:coxeter-polytope-faces) cut by $\alpha_1$ is not reflective (@def:reflective-lattice) in $\bar S$: no multiple of the projection $\alpha_1+\tfrac12\alpha_2$ that lies in $\bar S$ has an integral reflection there. So the reflectivity condition (A1) fails and the restricted cone (@def:closed-cone) is not cut out by reflections of $\bar S$.
+Let $\bar T = U\oplus A_3$ with simple roots $\alpha_1,\alpha_2,\alpha_3$ of the $A_3$ summand, and $\bar\delta = \alpha_2$. Then $\bar S = U\oplus\langle\alpha_1-\alpha_3,\ \alpha_2+2\alpha_3\rangle$ has @{term:def:signature} $(1,2)$, and the @{term:not:coxeter-polytope-faces} cut by $\alpha_1$ is not @{term:def:reflective-lattice/reflective} in $\bar S$: no multiple of the projection $\alpha_1+\tfrac12\alpha_2$ that lies in $\bar S$ has an integral reflection there. So the reflectivity condition (A1) fails and the restricted cone (@def:closed-cone) is not cut out by reflections of $\bar S$.
 
 The example $U\oplus A_2$ with $\bar\delta = \alpha_1$ does **not** obstruct: the projection of $\alpha_2$ is $\tfrac12 v$ with $v = \alpha_1+2\alpha_2$ of square $-6$, the two have the same wall $v^{\perp}$ in $\bar S = U\oplus\ZZ v$, and $v\cdot\bar S = 6\ZZ$ makes $s_v(x) = x+\tfrac13(x\cdot v)v$ integral. That is why (H1) is a condition on walls and not on the vectors themselves.
 :::
 
 ::: {.proof}
-In $\bar T = U\oplus A_3$ the projection of $\alpha_1$ along $\bar\delta = \alpha_2$ is $\alpha_0 = \alpha_1+\tfrac12\alpha_2$: it has $(\alpha_0,\alpha_2) = 0$ and $\alpha_0 - \alpha_1\in\QQ\alpha_2$. Its square is $-2+1-\tfrac12 = -\tfrac32$. The vectors of the line $\QQ\alpha_0\cap\bar S$ are the multiples $m(2\alpha_0) = m(2\alpha_1+\alpha_2)$: since $\bar S$ is generated by $U$, $\alpha_1-\alpha_3$ and $\alpha_2+2\alpha_3$, one checks $2\alpha_0 = 2(\alpha_1-\alpha_3)+(\alpha_2+2\alpha_3)\in\bar S$ is primitive (@def:primitive-embedding) there, and $\alpha_0\notin\bar S$. For $w = m(2\alpha_0)$ the reflection is integral on $\bar S$ only if $w^2 = -6m^2$ divides $2(x,w) = 4m\,(x,\alpha_0)$ for all $x\in\bar S$, and $(x,\alpha_0)$ takes the value $1$ on $x = \alpha_2+2\alpha_3$; so $6m^2\mid 4m$, which has no positive solution. Hence the wall carries no integral reflection of $\bar S$.
+In $\bar T = U\oplus A_3$ the projection of $\alpha_1$ along $\bar\delta = \alpha_2$ is $\alpha_0 = \alpha_1+\tfrac12\alpha_2$: it has $(\alpha_0,\alpha_2) = 0$ and $\alpha_0 - \alpha_1\in\QQ\alpha_2$. Its square is $-2+1-\tfrac12 = -\tfrac32$. The vectors of the line $\QQ\alpha_0\cap\bar S$ are the multiples $m(2\alpha_0) = m(2\alpha_1+\alpha_2)$: since $\bar S$ is generated by $U$, $\alpha_1-\alpha_3$ and $\alpha_2+2\alpha_3$, one checks $2\alpha_0 = 2(\alpha_1-\alpha_3)+(\alpha_2+2\alpha_3)\in\bar S$ is @{term:def:primitive-embedding/primitive} there, and $\alpha_0\notin\bar S$. For $w = m(2\alpha_0)$ the reflection is integral on $\bar S$ only if $w^2 = -6m^2$ divides $2(x,w) = 4m\,(x,\alpha_0)$ for all $x\in\bar S$, and $(x,\alpha_0)$ takes the value $1$ on $x = \alpha_2+2\alpha_3$; so $6m^2\mid 4m$, which has no positive solution. Hence the wall carries no integral reflection of $\bar S$.
 
-For the second paragraph: $v = \alpha_1+2\alpha_2$ has $v^2 = -6$, its orthogonal complement in $\bar S$ is the same hyperplane as $\alpha_0^{\perp}$ because $\alpha_0 = \tfrac12v$, and $v\cdot\bar S\subseteq 6\ZZ$ since $v\cdot U = 0$, $v\cdot v = -6$ and $v\cdot(\alpha_1+2\alpha_2) = -6$; so $x\mapsto x+\tfrac13(x\cdot v)v$ is an integral reflection of $\bar S$ with mirror (@not:hyperbolic-polytope-setting) $v^{\perp}$. Here (A1) holds although $\alpha_0\notin\bar S$.
+For the second paragraph: $v = \alpha_1+2\alpha_2$ has $v^2 = -6$, its orthogonal complement in $\bar S$ is the same hyperplane as $\alpha_0^{\perp}$ because $\alpha_0 = \tfrac12v$, and $v\cdot\bar S\subseteq 6\ZZ$ since $v\cdot U = 0$, $v\cdot v = -6$ and $v\cdot(\alpha_1+2\alpha_2) = -6$; so $x\mapsto x+\tfrac13(x\cdot v)v$ is an integral reflection of $\bar S$ with @{term:not:hyperbolic-polytope-setting/mirror} $v^{\perp}$. Here (A1) holds although $\alpha_0\notin\bar S$.
 :::
 
 ::: {.proposition #prop:facet-angles-aegs title="The induced facet angles at every white node of the AEGS cusp diagrams"}
@@ -2764,7 +2768,7 @@ $$
 5&9,10,11,12&r_{14},r_{12},r_{11},r_{13}.
 \end{array}
 $$
-Cusp $1$ has no white node. The node order at each cusp, the coloured bond lists, the exact integral root representatives, and the resulting integral wall (@not:coxeter-polytope-faces) Gram matrices are printed in `computations/reports/coble_enriques-white-root-facets-run.txt`; the coloured graph match to Figures 7--8 is checked entry by entry in `computations/reports/coble_enriques-white-root-facets.py`.
+Cusp $1$ has no white node. The node order at each cusp, the coloured bond lists, the exact integral root representatives, and the resulting integral @{term:not:coxeter-polytope-faces} Gram matrices are printed in `computations/reports/coble_enriques-white-root-facets-run.txt`; the coloured graph match to Figures 7--8 is checked entry by entry in `computations/reports/coble_enriques-white-root-facets.py`.
 
 Let $\delta$ be a white node and let $i,j$ range over **every** pair of distinct walls other than $\delta^\perp$, including walls orthogonal to $\delta$. Put $\theta_{ij}=\arccos g_{ij}$ and define $\phi_{ij}$ by
 $$
@@ -2788,7 +2792,7 @@ $$
 5&12&13&62&6&7&2&1
 \end{array}
 $$
-Thus every intersecting pair of induced walls has angle $\pi/2$, $\pi/3$, or $\pi/4$. Exactly one of the nine facets (@def:facet-maximal-face) is the nine-wall chamber of @thm:coble-cusp-chamber: the facet at node $10$ of cusp $2$. Its bonds are
+Thus every intersecting pair of induced walls has angle $\pi/2$, $\pi/3$, or $\pi/4$. Exactly one of the nine @{term:def:facet-maximal-face/facets} is the nine-wall chamber of @thm:coble-cusp-chamber: the facet at node $10$ of cusp $2$. Its bonds are
 $$
 1-2,\quad 2-3,\quad 1-4,\quad 1-5,\quad 5-6,\quad 6-7,\quad 7-8,\quad 8-9,
 $$
@@ -2804,7 +2808,7 @@ At cusp $2$, deletion of the white node $10$ changes the bond $8-9$ from single 
 :::
 
 ::: {.lemma #lem:cusp-root-lift-independence title="Lift independence of the perpendicular discriminant form at a white cusp root"}
-Let $\eta\in T_{\En}$ be primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) and let $\delta\in\eta^\perp$ satisfy $\gcd((\delta,\eta^\perp))=1$. For every $k\in\ZZ$ there is an integral isometry $u_k$ that fixes $\eta$, acts trivially on $\eta^\perp/\ZZ\eta$, and satisfies $u_k(\delta)=\delta-k\eta$. Consequently the lattices $\delta^\perp$ and $(\delta+k\eta)^\perp$ are isometric and have the same discriminant quadratic form (@def:discquad).
+Let $\eta\in T_{\En}$ be @{term:def:primitive-embedding/primitive} @{term:def:orthogonal-complement/isotropic} and let $\delta\in\eta^\perp$ satisfy $\gcd((\delta,\eta^\perp))=1$. For every $k\in\ZZ$ there is an integral isometry $u_k$ that fixes $\eta$, acts trivially on $\eta^\perp/\ZZ\eta$, and satisfies $u_k(\delta)=\delta-k\eta$. Consequently the lattices $\delta^\perp$ and $(\delta+k\eta)^\perp$ are isometric and have the same @{term:def:discquad}.
 :::
 
 ::: {.proof}
@@ -2825,7 +2829,7 @@ $$
 T_{\Co}=\langle2\rangle\oplus E(2)
  =\langle2\rangle\oplus U(2)\oplus E_8(2),
 $$
-the lattice of [@DK13, (3.6)]. Its discriminant group is $(\ZZ/2\ZZ)^{11}$, and the normal form of its discriminant quadratic form (@def:discquad) is
+the lattice of [@DK13, (3.6)]. Its discriminant group is $(\ZZ/2\ZZ)^{11}$, and the normal form of its @{term:def:discquad} is
 $$
 \begin{pmatrix}0&1/2\\1/2&0\end{pmatrix}^{\oplus 5}
   \oplus(1/2),
@@ -2844,20 +2848,20 @@ The perpendicular is even because $T_{\En}$ is even, and it has signature $(p,q)
 :::
 
 ::: {.theorem #thm:coble-restricted-semifan title="The restricted Coxeter semifan at cusp 2 is the marked Coble semifan"}
-Let $\eta$ be the cusp-$2$ isotropic vector (@def:isotropic-subspace), let $\delta=r_{10}$, let $C_\delta$ be the facet (@def:facet-maximal-face) of the AEGS cusp-$2$ chamber computed in @prop:facet-angles-aegs, and put
+Let $\eta$ be the cusp-$2$ @{term:def:isotropic-subspace/isotropic-vector}, let $\delta=r_{10}$, let $C_\delta$ be the @{term:def:facet-maximal-face/facet} of the AEGS cusp-$2$ chamber computed in @prop:facet-angles-aegs, and put
 $$
 \bar S=(\delta^\perp\cap\eta^\perp)/\ZZ\eta .
 $$
 Then $\bar S\cong\langle2\rangle\oplus E_8(2)$ and:
 
-1. $C_\delta$ is a fundamental chamber of the full reflection group (@def:reflection) $W^{(2,4)}(\bar S)$, generated by all $(-2)$-roots and all $(-4)$-roots of divisibility $2$ in the sense of [@AN06, Thm. 3.1], and it is the chamber of [@AN06, Table 1], entry $(9,9,1)$;
-2. intersection with $\bar\delta^\perp$ identifies the AEGS semifan (@def:semitoroidal-compactification) $\mathcal F^2$ of [@AEGS25, Defs. 5.3 and 5.4], with the generalized Coxeter semifan (@def:generalized-coxeter-semifan) of $C_\delta$ whose irrelevant set is the single interior spur, in the manuscript's current wall labels $\{4\}$; and
+1. $C_\delta$ is a fundamental chamber of the @{term:def:reflection} $W^{(2,4)}(\bar S)$, generated by all $(-2)$-roots and all $(-4)$-roots of divisibility $2$ in the sense of [@AN06, Thm. 3.1], and it is the chamber of [@AN06, Table 1], entry $(9,9,1)$;
+2. intersection with $\bar\delta^\perp$ identifies the AEGS @{term:def:semitoroidal-compactification/semifan} $\mathcal F^2$ of [@AEGS25, Defs. 5.3 and 5.4], with the @{term:def:generalized-coxeter-semifan/generalized-coxeter-semifan} of $C_\delta$ whose irrelevant set is the single interior spur, in the manuscript's current wall labels $\{4\}$; and
 3. after reordering the walls as
 $$
 (v_1,v_2,v_3,v_4,v_5,v_6,v_7,v_8,v_9)
  =(3,2,1,5,6,7,8,9,4),
 $$
-the irrelevant root is $v_9$ and the restricted irrelevant group is $\langle s_{v_9}\rangle\cong S_2$, while $v_1,\dots,v_8$ are relevant.
+the @{term:def:generalized-coxeter-semifan/irrelevant-root} is $v_9$ and the restricted irrelevant group is $\langle s_{v_9}\rangle\cong S_2$, while $v_1,\dots,v_8$ are relevant.
 
 Cusp $2$ is the one cusp of $\fentwo$ at which this chamber occurs: at cusps $3$, $4$ and $5$ the facet of a white node has $11$, $10$ and $13$ distinct walls, and all four cusps carry Coble $0$-cusps with boundary lattice $(9,9,1)_1$, so the boundary lattice alone does not locate the chamber.
 :::
@@ -2865,9 +2869,9 @@ Cusp $2$ is the one cusp of $\fentwo$ at which this chamber occurs: at cusps $3$
 ::: {.proof}
 The exact representatives give $\bar S=\ZZ(e+f)\oplus E_8(2)$ in the basis used for Figure 7. For $i<10$, the projected normals are $w_i=r_i+\tfrac12(r_i,\delta)\delta$, integral vectors of $\bar S$; only $w_9=r_9+\delta$ differs from $r_i$. The record `computations/reports/coble_cusp2-restricted-semifan.py` and its transcript print these coordinates and verify $w_9^2=-2$, $w_i^2=-4$ for $i<9$, and the divisibility required for each reflection to be integral (divisibility $2$ at $w_9$ and at the eight $(-4)$-vectors). The nine hyperplanes are distinct because their Gram matrix is nonsingular.
 
-All hypotheses of Case B of @thm:semifan-restriction hold. The mirror (@not:hyperbolic-polytope-setting) $r_{10}$ is on the boundary of AEGS Figure 7's folded triangle, hence relevant by Definition 5.4. Its only nonorthogonal incidence is the double bond $9-10$, which has the even label $4$. The projected roots are reflective (@def:reflective-lattice) by the preceding paragraph. @prop:facet-angles-aegs gives only $\pi/2,\pi/3,\pi/4$ as intersecting induced angles, with no parallel pair at this candidate. Relevance is collision-free because the nine restricted hyperplanes are distinct, and the sole irrelevant wall (the spur) is orthogonal to the cut mirror, so the effective marking is the literal inherited one by part 3. Therefore $C_\delta$ is a fundamental chamber of $W_\delta$, and intersection is the generalized Coxeter semifan with the inherited marking.
+All hypotheses of Case B of @thm:semifan-restriction hold. The @{term:not:hyperbolic-polytope-setting/mirror} $r_{10}$ is on the boundary of AEGS Figure 7's folded triangle, hence relevant by Definition 5.4. Its only nonorthogonal incidence is the double bond $9-10$, which has the even label $4$. The projected roots are @{term:def:reflective-lattice/reflective} by the preceding paragraph. @prop:facet-angles-aegs gives only $\pi/2,\pi/3,\pi/4$ as intersecting induced angles, with no parallel pair at this candidate. Relevance is collision-free because the nine restricted hyperplanes are distinct, and the sole irrelevant wall (the spur) is orthogonal to the cut mirror, so the effective marking is the literal inherited one by part 3. Therefore $C_\delta$ is a fundamental chamber of $W_\delta$, and intersection is the @{term:def:generalized-coxeter-semifan/generalized-coxeter-semifan} with the inherited marking.
 
-Now let $W_\delta$ be generated by these nine projected reflections. Their Gram matrix in the displayed AN order is exactly that of @thm:coble-cusp-chamber, namely a chain $v_1-\cdots-v_8$ with $v_7-v_8$ double and $v_8$ open, and the additional $v_9$ attached to $v_3$. Mapping the nine projected normals to the corresponding normals of the AN chamber preserves all pairings; it therefore induces an isometry between their real spans and identifies the two simplicial chamber cones (@def:closed-cone). In particular, $C_\delta$ and the AN chamber have the same finite hyperbolic volume (@def:hyperbolic-volume), the AN chamber being of finite volume by @thm:coble-cusp-chamber's source in [@AN06, Table 1]. Also $W_\delta\subseteq W^{(2,4)}(\bar S)$ by the checked squares and divisibilities. The fundamental-covolumes of the two groups are the volumes of these chambers, so
+Now let $W_\delta$ be generated by these nine projected reflections. Their Gram matrix in the displayed AN order is exactly that of @thm:coble-cusp-chamber, namely a chain $v_1-\cdots-v_8$ with $v_7-v_8$ double and $v_8$ open, and the additional $v_9$ attached to $v_3$. Mapping the nine projected normals to the corresponding normals of the AN chamber preserves all pairings; it therefore induces an isometry between their real spans and identifies the two simplicial chamber cones (@def:closed-cone). In particular, $C_\delta$ and the AN chamber have the same finite @{term:def:hyperbolic-volume}, the AN chamber being of finite volume by @thm:coble-cusp-chamber's source in [@AN06, Table 1]. Also $W_\delta\subseteq W^{(2,4)}(\bar S)$ by the checked squares and divisibilities. The fundamental-covolumes of the two groups are the volumes of these chambers, so
 $$
 [W^{(2,4)}(\bar S):W_\delta]
  =\frac{\operatorname{vol}(C_\delta)}
@@ -2875,7 +2879,7 @@ $$
 $$
 The groups are equal and $C_\delta$ is a fundamental chamber of the full group, proving (1).
 
-The marking is AEGS Definition 5.4: roots on the folded triangle's boundary are relevant, and Figure 7's interior spur is the only irrelevant root. Lemma 5.5 attaches that marking to $\mathcal F^2$. It descends unchanged by @thm:semifan-restriction, while @thm:semifan-restriction(3) supplies the generalized fan identification. The only irrelevant reflection is integral and of order $2$, so its group is $S_2$, in agreement with AEGS Lemma 5.6. Current node $4$ is named $v_9$ by the displayed reordering, proving (2) and (3).
+The marking is AEGS Definition 5.4: roots on the folded triangle's boundary are relevant, and Figure 7's interior spur is the only @{term:def:generalized-coxeter-semifan/irrelevant-root}. Lemma 5.5 attaches that marking to $\mathcal F^2$. It descends unchanged by @thm:semifan-restriction, while @thm:semifan-restriction(3) supplies the generalized fan identification. The only irrelevant reflection is integral and of order $2$, so its group is $S_2$, in agreement with AEGS Lemma 5.6. Current node $4$ is named $v_9$ by the displayed reordering, proving (2) and (3).
 :::
 
 ::: {#rmk:mirror-case-parity-hypothesis .remark title="Why the mirror case has a parity hypothesis"}
@@ -3024,7 +3028,7 @@ So a general invariant curve with an ordinary node at $p$ is smooth away from $p
 ## Appendix: candidate wall-slice arrangements {#sec-appendix-wall-slices}
 
 This appendix gives the finite arrangements obtained by slicing selected AEGS Enriques chambers by selected white-root hyperplanes, with the Gram entry of @sec-gram-correction.
-Whether each is a complete Coxeter diagram is @prob:coxeter-completeness.
+Whether each is a complete @{term:def:coxeter-diagram} is @prob:coxeter-completeness.
 
 White vertices below have square $-2$ and black vertices have square $-4$.
 A double arrow denotes the non-simply-laced Coxeter edge between roots of unequal length; $==$ denotes a thick edge; and $\cdots$ denotes a dotted edge.
@@ -3129,17 +3133,17 @@ c_{11}\cdots c_{12}.
 
 The following references indicate where the standard theories used in this report may be consulted.
 
-- AEGS [@AEGS25] is the controlling model for the projective diagram, unique embedding chain, cusp folding, integral-affine quotient models, generalized Coxeter semifans, and the finite/no-further-coarsening step.
+- AEGS [@AEGS25] is the controlling model for the projective diagram, unique embedding chain, cusp folding, integral-affine quotient models, @{term:def:generalized-coxeter-semifan/generalized-coxeter-semifans}, and the finite/no-further-coarsening step.
 
 - Nikulin [@Nik80] is the primary source for even $2$-elementary lattices, discriminant forms, and primitive embeddings.
 
 - Namikawa [@Nam85] and Sterk [@Ste91] control the Enriques period and cusp theory used in the Heegner strategy.
 
-- Dolgachev--Kond\=o [@DK13] treat orthogonal modular descriptions of classical Coble surfaces.
+- Dolgachev--Kond\=o [@DK13] treat orthogonal modular descriptions of classical @{term:def:coble-surface/coble-surfaces}.
 
 - Vinberg [@Vin72; @Vin75] supplies the reflection-group algorithms and Coxeter theory.
 
-- Alexeev--Engel and related work [@AE22; @AE23; @AEH21; @AET23; @ABE22] supplies recognizable divisors, integral-affine models, and semitoroidal normalizations of K3 moduli.
+- Alexeev--Engel and related work [@AE22; @AE23; @AEH21; @AET23; @ABE22] supplies @{term:def:recognizable-divisor/recognizable-divisors}, integral-affine models, and semitoroidal normalizations of K3 moduli.
 
 - Koll\'ar, Koll\'ar--Mori, Koll\'ar--Xu, and Birkar [@KM98; @Kol23; @KX20; @Bir23] supply the MMP and KSBA framework.
 

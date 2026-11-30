@@ -1,11 +1,11 @@
 # Marked Coble covers and the period map {#sec-marked-coble-period}
 
-A marked Coble cover is a Coble cover together with a marking of its $K3$ double cover, and its period is a point of the period domain $\bD(T_\Co)$ of @def:gamma-co-groups (@rmk:marked-coble-covers-after-huybrechts).
+A @{term:def:marked-coble-cover} is a Coble cover together with a marking of its $K3$ double cover, and its period is a point of the period domain $\bD(T_\Co)$ of @def:gamma-co-groups (@rmk:marked-coble-covers-after-huybrechts).
 The question settled here is whether the period determines such a cover up to an isomorphism compatible with the involution and the marking (research#800), and it does not: @prop:marked-coble-period-not-injective exhibits two marked covers on one cover, with equal periods and with markings that differ on one of the eleven classes of [@DK13, §3], that no isomorphism identifies.
-research#802 asks for the same thing as an equivalence between the marked Coble covers and the period domain minus the $(-2)$-arrangement, and @prop:phi-marked-is-not-the-period-domain decides it: the period map there is essentially surjective and faithful and not full, so the equivalence fails; @rmk:phi-marked-what-is-decided states the exact form decided.
+research#802 asks for the same thing as an equivalence between the @{term:def:marked-coble-cover/marked-coble-covers} and the period domain minus the $(-2)$-arrangement, and @prop:phi-marked-is-not-the-period-domain decides it: the @{term:def:period-map/period-map} there is essentially surjective and faithful and not full, so the equivalence fails; @rmk:phi-marked-what-is-decided states the exact form decided.
 
-::: {.definition #def:marked-coble-cover title="Marked Coble covers" defines="marked Coble cover"}
-A *marked Coble cover* is a triple $(X,\iota,\varphi)$ with $X$ a $K3$ surface, $\iota$ a nonsymplectic involution whose quotient is a Coble surface of @def:coble-moduli-functor, and $\varphi\colon H^2(X,\bZ)\isoto\lkt$ an isometry with
+::: {.definition #def:marked-coble-cover title="Marked Coble covers" defines="marked Coble cover; marked-coble-covers|marked Coble covers"}
+A @{term:def:marked-coble-cover} is a triple $(X,\iota,\varphi)$ with $X$ a $K3$ surface, $\iota$ a nonsymplectic involution whose quotient is a @{term:def:coble-surface} of @def:coble-moduli-functor, and $\varphi\colon H^2(X,\bZ)\isoto\lkt$ an isometry with
 $$
 \varphi\circ\iota^*\circ\varphi^{-1} = \rho,
 $$
@@ -17,12 +17,12 @@ For the classical Coble cover of [@DK13, §3], that is for the double cover $X\t
    The eleven classes are those of pairwise orthogonal divisors of squares $2,-2,\dots,-2$ [@DK13, §3], hence of type $(1,1)$; a holomorphic $2$-form is orthogonal to $H^{1,1}(X)$, so $H^{2,0}(X)\subseteq T_\Co\tensor_\bZ\bC$.
 :::
 
-::: {.definition #def:marked-coble-cover-period title="Period of a marked Coble cover" defines="period of a marked Coble cover"}
-The *period* of $(X,\iota,\varphi)$ is the point $\varphi_\bC(H^{2,0}(X))$ of the period domain $\bD(T_\Co)$ of @def:type-iv-period-domain, the value of the period map $\mathcal P_\Co$ of @rmk:marked-coble-covers-after-huybrechts.
+::: {.definition #def:marked-coble-cover-period title="Period of a marked Coble cover" defines="period of a marked Coble cover; period|period"}
+The @{term:def:marked-coble-cover-period/period} of $(X,\iota,\varphi)$ is the point $\varphi_\bC(H^{2,0}(X))$ of the period domain $\bD(T_\Co)$ of @def:type-iv-period-domain, the value of the @{term:def:period-map/period-map} $\mathcal P_\Co$ of @rmk:marked-coble-covers-after-huybrechts.
 :::
 
-::: {.definition #def:marked-coble-cover-isomorphism title="Isomorphisms of marked Coble covers" defines="isomorphism of marked Coble covers"}
-An *isomorphism* of marked Coble covers $(X,\iota,\varphi)\to(X',\iota',\varphi')$ is a biholomorphic map $f\colon X\to X'$ with $f\circ\iota\circ f^{-1} = \iota'$ and $\varphi\circ f^* = \varphi'$.
+::: {.definition #def:marked-coble-cover-isomorphism title="Isomorphisms of marked Coble covers" defines="isomorphism of marked Coble covers; isomorphism|isomorphism"}
+An @{term:def:marked-coble-cover-isomorphism/isomorphism} of @{term:def:marked-coble-cover/marked-coble-covers} $(X,\iota,\varphi)\to(X',\iota',\varphi')$ is a biholomorphic map $f\colon X\to X'$ with $f\circ\iota\circ f^{-1} = \iota'$ and $\varphi\circ f^* = \varphi'$.
 :::
 
 By @ex:marked-classical-coble-cover and @prop:coble-cover-marking the lattice $S_\Co\perp T_\Co$ has finite index in $\lkt$, its gluing subgroup is the graph of the anti-isometry $\gamma_\Co\colon A_{S_\Co}\iso A_{T_\Co}$ with $q_{T_\Co}\circ\gamma_\Co = -q_{S_\Co}$, and both discriminant groups are $2$-elementary of order $2^{11}$ (@prop:theta-co-exists, @prop:coble-period-domain(2)).
@@ -31,7 +31,7 @@ The first is how @prop:theta-co-exists produces $\theta_\Co$ from $-\id_{S_\Co}$
 
 ::: {.proposition #prop:marked-coble-period-not-injective title="The period does not determine a marked Coble cover"}
 
-There are marked Coble covers $(X,\iota,\varphi)$ and $(X,\iota,\varphi')$ on one Coble cover, with
+There are @{term:def:marked-coble-cover/marked-coble-covers} $(X,\iota,\varphi)$ and $(X,\iota,\varphi')$ on one Coble cover, with
 $$
 \varphi'([E_0]) = -\varphi([E_0]),\qquad \varphi'([E_i]) = \varphi([E_i]) \quad (i = 1,\dots,10),
 $$
@@ -42,7 +42,7 @@ and with $\varphi'_\bC(H^{2,0}(X)) = \varphi_\bC(H^{2,0}(X))$ as points of $\bD(
 ::: {.proof}
 
 *The isometry.*
-Let $(X,\iota,\varphi)$ be a marked Coble cover of the classical kind, @ex:marked-classical-coble-cover, and put $c\definedas\varphi([E_0])\in S_\Co$, a class of square $2$.
+Let $(X,\iota,\varphi)$ be a @{term:def:marked-coble-cover} of the classical kind, @ex:marked-classical-coble-cover, and put $c\definedas\varphi([E_0])\in S_\Co$, a class of square $2$.
 Let $s_c\in\Orth(S_\Co)$ be the reflection in $c$.
 For $x\in S_\Co^\#$ one has $s_c(x) = x-(x,c)c$, and $(x,c)\in\bZ$, so $s_c(x)\in x+S_\Co$: the reflection acts trivially on $A_{S_\Co}$.
 Hence $s_c\perp\id_{T_\Co}$ preserves the gluing subgroup, and it extends to an isometry $g\in\Orth(\lkt)$ with $\restrictionof{g}{S_\Co} = s_c$ and $\restrictionof{g}{T_\Co} = \id_{T_\Co}$ (@thm:automorphism-lifting-criterion).
@@ -60,7 +60,7 @@ Let $f\colon X\to X$ be biholomorphic with $f\circ\iota\circ f^{-1} = \iota$ and
 Then $\varphi\circ f^* = g\circ\varphi$, so $f^* = \varphi^{-1}\circ g\circ\varphi = G$, an involution of $H^2(X,\bZ)$ acting as the reflection in the class $[E_0]$ on $\varphi^{-1}(S_\Co)$ and as the identity on $\varphi^{-1}(T_\Co)$.
 The class $[E_0]$ is that of the curve $E_0 = f^{-1}(\tilde L)$, where $\tilde L$ is the proper transform of a line meeting $C$ in six points away from its nodes [@DK13, §3]: the double cover restricted to $\tilde L\cong\PP^1$ is branched at the six points of $\tilde L\intersect\tilde C$, since $\tilde C\cdot H = 6$, so $E_0$ is a smooth connected curve of genus $2$, of square $2$.
 Let $A$ be an ample class on $X$.
-An ample class pairs positively with every curve of a smooth projective surface [@Huy16, Ch. 8, §1, Theorem 1.2], hence with every nonzero effective divisor, which is a sum of curves; applied to the ample class $f^*(A)$ this gives $f^*(A)\cdot[E_0]>0$.
+An ample class pairs positively with every curve of a @{term:def:smooth-projective-surface}&#32;[@Huy16, Ch. 8, §1, Theorem 1.2], hence with every nonzero effective divisor, which is a sum of curves; applied to the ample class $f^*(A)$ this gives $f^*(A)\cdot[E_0]>0$.
 On the other hand $f^*(A)\cdot[E_0] = A\cdot f_*([E_0]) = A\cdot G^{-1}([E_0]) = -A\cdot[E_0]<0$, since $G([E_0]) = -[E_0]$ and $G^{-1} = G$.
 This is a contradiction, so no such $f$ exists.
 
@@ -69,17 +69,17 @@ This is a contradiction, so no such $f$ exists.
 ::: {.remark #rmk:marked-coble-period-scope title="Which datum the counterexample shows to be missing"}
 
 1. The two marked covers differ by the reflection in $c = \varphi([E_0])$, which the period cannot see: $c$ lies in the invariant lattice $S_\Co$, on which $\iota$ acts trivially and on which the period therefore gives no information.
-   The failure is the standard one for marked $K3$ surfaces, whose period map is generically and not globally injective [@Huy16, Ch. 7, §2, Prop. 2.2; Ch. 7, §5, Cor. 5.1]; what a Coble cover adds is the eleven classes, and the counterexample moves the class of $E_0$, the only one of the eleven of positive square.
+   The failure is the standard one for marked $K3$ surfaces, whose @{term:def:period-map/period-map} is generically and not globally injective [@Huy16, Ch. 7, §2, Prop. 2.2; Ch. 7, §5, Cor. 5.1]; what a Coble cover adds is the eleven classes, and the counterexample moves the class of $E_0$, the only one of the eleven of positive square.
 2. It also keeps the chamber out of the marked datum: the reflection $s_c$ reverses the sign of the pairing with $c$, so it exchanges the two components of the positive cone of $\Pic(X)\tensor\RR$ and cannot preserve the chamber of $X$.
-   The two marked covers therefore do not carry the same chamber, and whether marked Coble covers with equal periods and equal chambers of positive roots are isomorphic is a different statement, not decided here.
+   The two marked covers therefore do not carry the same chamber, and whether @{term:def:marked-coble-cover/marked-coble-covers} with equal periods and equal chambers of positive roots are isomorphic is a different statement, not decided here.
 
 :::
 
-Write $\mcM^{\varphi}_\Co$ for the groupoid whose objects are the marked Coble covers of @def:marked-coble-cover and whose morphisms are the isomorphisms of @def:marked-coble-cover-isomorphism. research#802 asks for this object to be the period domain minus the $(-2)$-arrangement. What the two computations below give is the isotropy of $\mcM^{\varphi}_\Co$ and the interaction of the marking with the involution and the period, and with them the decision of that statement.
+Write $\mcM^{\varphi}_\Co$ for the groupoid whose objects are the @{term:def:marked-coble-cover/marked-coble-covers} of @def:marked-coble-cover and whose morphisms are the isomorphisms of @def:marked-coble-cover-isomorphism. research#802 asks for this object to be the period domain minus the $(-2)$-arrangement. What the two computations below give is the isotropy of $\mcM^{\varphi}_\Co$ and the interaction of the marking with the involution and the period, and with them the decision of that statement.
 
 ::: {.lemma #lem:phi-marked-objects-and-automorphisms title="A $\varphi$-marked Coble cover: the involution is determined by the marking, and every object is rigid"}
 
-Let $(X,\iota,\varphi)$ be a marked Coble cover of @def:marked-coble-cover and let
+Let $(X,\iota,\varphi)$ be a @{term:def:marked-coble-cover} of @def:marked-coble-cover and let
 $$\Gamma_\rho\definedas\theset{\gamma\in\Orth(\lkt)\mid\gamma\rho\gamma^{-1}=\rho}$$
 be the centraliser of $\rho$ in $\Orth(\lkt)$. Then:
 
@@ -104,12 +104,12 @@ because $\pi\subseteq T_\Co\tensor\bC$: $\iota$ is nonsymplectic, so $\iota^*\om
 
 Let $\bD\definedas\bD(T_\Co)^+$, let $Z$ be the $(-2)$-arrangement of @prop:the-coble-locus-in-the-period-domain and $U\definedas\bD\sm Z$, and let
 $$\mathcal P_\Co\colon\mcM^{\varphi}_\Co\too U,\qquad (X,\iota,\varphi)\longmapsto\varphi_\bC\qty(H^{2,0}(X)),$$
-be the period map of @def:marked-coble-cover-period. Then:
+be the @{term:def:period-map/period-map} of @def:marked-coble-cover-period. Then:
 
-1. *It is essentially surjective.* For $\pi\in U$ there are $X$, an isometry $\varphi\colon H^2(X,\bZ)\isoto\lkt$ with $\varphi_\bC\qty(H^{2,0}(X))=\pi$, and an involution $\iota$ with $\iota^*=\varphi^{-1}\rho\varphi$ whose fixed locus is one smooth rational curve and whose quotient is a Coble surface of @def:coble-moduli-functor (@thm:coble-period-surjectivity). So $(X,\iota,\varphi)$ is an object of $\mcM^{\varphi}_\Co$ with period $\pi$.
+1. *It is essentially surjective.* For $\pi\in U$ there are $X$, an isometry $\varphi\colon H^2(X,\bZ)\isoto\lkt$ with $\varphi_\bC\qty(H^{2,0}(X))=\pi$, and an involution $\iota$ with $\iota^*=\varphi^{-1}\rho\varphi$ whose fixed locus is one smooth rational curve and whose quotient is a @{term:def:coble-surface} of @def:coble-moduli-functor (@thm:coble-period-surjectivity). So $(X,\iota,\varphi)$ is an object of $\mcM^{\varphi}_\Co$ with period $\pi$.
 2. *It is faithful.* Both sides have at most one morphism between two objects: on the target $U$ is a set, and on the source this is @lem:phi-marked-objects-and-automorphisms(3).
 3. *It is not full.* By @prop:marked-coble-period-not-injective there are two objects with the same period and no isomorphism between them, while the target has the identity of that period as its only endomorphism.
-4. *Consequently it is not an equivalence, and research#802's marked clause is refuted in the form the volume can state it:* a marked Coble cover is **not** determined up to isomorphism by its period, and the period map is not an equivalence onto the period domain minus the arrangement. The counterexample is the pair of @prop:marked-coble-period-not-injective; in the notation of @lem:phi-marked-objects-and-automorphisms(4) its two markings differ by $s_{\varphi([E_0])}\perp\id_{T_\Co}\in\Gamma_\rho$, whose $T_\Co$-component is the identity, so the two lie in one $\Gamma_\rho$-orbit and have the same period, and no isomorphism exists.
+4. *Consequently it is not an equivalence, and research#802's marked clause is refuted in the form the volume can state it:* a @{term:def:marked-coble-cover} is **not** determined up to isomorphism by its period, and the @{term:def:period-map/period-map} is not an equivalence onto the period domain minus the arrangement. The counterexample is the pair of @prop:marked-coble-period-not-injective; in the notation of @lem:phi-marked-objects-and-automorphisms(4) its two markings differ by $s_{\varphi([E_0])}\perp\id_{T_\Co}\in\Gamma_\rho$, whose $T_\Co$-component is the identity, so the two lie in one $\Gamma_\rho$-orbit and have the same period, and no isomorphism exists.
 :::
 
 ::: {.proof}
@@ -123,9 +123,9 @@ be the period map of @def:marked-coble-cover-period. Then:
 
 ::: {.remark #rmk:phi-marked-what-is-decided title="The exact statement decided about the $\varphi$-marked covers, and the neighbouring ones that are not decided"}
 
-1. *Decided.* The statement is: the period map $\mathcal P_\Co\colon\mcM^{\varphi}_\Co\to\bD(T_\Co)^+\sm Z$ is an equivalence, that is, every period off $Z$ occurs and a marked Coble cover is determined up to isomorphism by its period. It is false: it is essentially surjective and faithful, and not full (@prop:phi-marked-is-not-the-period-domain).
+1. *Decided.* The statement is: the @{term:def:period-map/period-map} $\mathcal P_\Co\colon\mcM^{\varphi}_\Co\to\bD(T_\Co)^+\sm Z$ is an equivalence, that is, every period off $Z$ occurs and a @{term:def:marked-coble-cover} is determined up to isomorphism by its period. It is false: it is essentially surjective and faithful, and not full (@prop:phi-marked-is-not-the-period-domain).
    The period lands in the full period domain $\Omega$ of both components (@thm:coble-period-surjectivity(5)), of which $\bD(T_\Co)^+$ is one; the counterexample's two objects have one and the same period point, so the choice of component does not enter the refutation.
-2. *No weaker reading is at stake.* A groupoid whose automorphism groups are all trivial is equivalent to its set of isomorphism classes, the inclusion of a skeleton being an equivalence, so an equivalence of bare groupoids between $\mcM^{\varphi}_\Co$ and the points of $U$ would assert only that two sets have the same cardinality, and a set-theoretic comparison of the period locus is not the statement research#802 makes. The content of that statement is the period, and it is decided in (1). A version in families would need marked Coble covers over a base, which @def:marked-coble-cover does not define, and nothing here decides such a version.
+2. *No weaker reading is at stake.* A groupoid whose @{term:def:endomorphism-monoid/automorphism-groups} are all trivial is equivalent to its set of isomorphism classes, the inclusion of a skeleton being an equivalence, so an equivalence of bare groupoids between $\mcM^{\varphi}_\Co$ and the points of $U$ would assert only that two sets have the same cardinality, and a set-theoretic comparison of the period locus is not the statement research#802 makes. The content of that statement is the period, and it is decided in (1). A version in families would need @{term:def:marked-coble-cover/marked-coble-covers} over a base, which @def:marked-coble-cover does not define, and nothing here decides such a version.
 3. *What the counterexample shows to be missing.* @rmk:marked-coble-period-scope(1)--(2) records which datum the period cannot see — the class in $S_\Co$, on which $\iota$ acts trivially — and that the two marked covers of the counterexample do not carry the same chamber. Whether equal period together with equal chamber forces an isomorphism is a different statement, and it is not decided here.
 4. *What is not used and not claimed.* The eleven-class-labelled stack $\mcM^{\mathrm{lab}}_\Co$ is a different object, whose isotropy contains $\theset{\id,\iota}$ at every object where a $\varphi$-marked object has isotropy $\theset{\id}$ (@lem:phi-marked-objects-and-automorphisms(2)--(3)); nothing here is inferred from it, and nothing here is inferred from the unmarked statement @prop:no-identification-with-the-period-domain(3), nor does either imply the other.
 :::

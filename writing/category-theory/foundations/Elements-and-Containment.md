@@ -2,26 +2,26 @@
 
 ## Elements {#sec-elements}
 
-A generalized element of $X$ with domain $T$ is a morphism $T\to X$ (@def:generalized-element).
+A @{term:def:generalized-element} of $X$ with domain $T$ is a morphism $T\to X$ (@def:generalized-element).
 If $F\colon C^{\opop}\to\mathbf{Set}$ is a presheaf, an element $x\in F(T)$ is the object $(T,x)$ of $\int_C F$ defined in @def:category-of-elements.
 
-::: {.definition #def:element-functor title="Elements as maps from a corepresenting object" defines="corepresenting object"}
-If a concrete functor $U\colon C\to\mathbf{Set}$ is corepresented by $P$, a specified natural isomorphism (@def:isomorphism-of-objects)
+::: {.definition #def:element-functor title="Elements as maps from a corepresenting object" defines="corepresenting object; corepresenting-objects|corepresenting objects"}
+If a concrete functor $U\colon C\to\mathbf{Set}$ is corepresented by $P$, a specified natural @{term:def:isomorphism-of-objects/isomorphism}
 $$
 U\cong\Hom_C(P,-)
 $$
 identifies an element of $U(X)$ with a morphism $P\to X$.
-The corepresenting objects are a singleton for $\mathbf{Set}$, $\bZ$ for $\mathbf{Grp}$, $R$ for $R\text{-}\mathbf{Mod}$, and $\bZ[x]$ for $\mathbf{CommRing}$.
+The @{term:def:element-functor/corepresenting-objects} are a singleton for $\mathbf{Set}$, $\bZ$ for $\mathbf{Grp}$, $R$ for $R\text{-}\mathbf{Mod}$, and $\bZ[x]$ for $\mathbf{CommRing}$.
 :::
 
 An isomorphism-invariant property $P$ defines the replete full subcategory $C_P$ of objects satisfying $P$.
 A disjunction $P\lor Q$ defines the join of $C_P$ and $C_Q$ in the inclusion preorder (@def:join-diagram).
-Categories of objects with chosen structure are instead described by their forgetful functors.
+Categories of objects with @{term:def:chosen-structure} are instead described by their forgetful functors.
 
 ## Subobjects {#sec-containment}
 
-::: {.definition #def:subobject-relation title="Subobjects as monomorphisms up to isomorphism" defines="subobject"}
-A *subobject* of $M\in C$ is an isomorphism (@def:isomorphism-of-objects) class of monomorphisms $i\colon N\hookrightarrow M$.
+::: {.definition #def:subobject-relation title="Subobjects as monomorphisms up to isomorphism" defines="subobject; subobjects|subobjects"}
+A @{term:def:subobject-relation} of $M\in C$ is an @{term:def:isomorphism-of-objects/isomorphism} class of monomorphisms $i\colon N\hookrightarrow M$.
 A representative of the subobject is a specific monomorphism.
 Two representatives $i\colon N\hookrightarrow M$ and $i'\colon N'\hookrightarrow M$ define the same subobject when there is an isomorphism $u\colon N\isoto N'$ with $i=i'\circ u$ [@MM12, I.5].
 :::
@@ -48,8 +48,8 @@ The measure of a measurable subset is evaluated using a specified measure, here 
 
 ::: {.definition #def:fiber-over-point title="The fiber over a point" defines="fiber of $f$ over $y$"}
 
-Let $C$ have a terminal object (@def:initial-terminal) $1$ and the relevant pullbacks (@def:pullback-square), let $f\colon X\to Y$, and let $y\colon 1\to Y$ be a point.
-Choose a pullback (@def:pullback-square) $P$ of $f$ along $y$:
+Let $C$ have a @{term:def:initial-terminal} $1$ and the relevant @{term:def:pullback-square/pullbacks}, let $f\colon X\to Y$, and let $y\colon 1\to Y$ be a point.
+Choose a @{term:def:pullback-square} $P$ of $f$ along $y$:
 
 \begin{tikzcd}
 P
@@ -60,9 +60,9 @@ X \arrow[d,"f"]\\
 1 \arrow[r,"y"'] & Y
 \end{tikzcd}
 
-The *fiber of $f$ over $y$*, denoted $f^{-1}(y)$, is $P$.
+The @{term:def:fiber-over-point}, denoted $f^{-1}(y)$, is $P$.
 
-In a concrete category (@def:concrete-category) whose underlying-set functor is corepresented as in @def:element-functor, its points are the elements of $X$ sent by $f$ to $y$.
+In a @{term:def:concrete-category} whose underlying-set functor is corepresented as in @def:element-functor, its points are the elements of $X$ sent by $f$ to $y$.
 When $C$ is pointed and $y$ is the zero point, this is the fiber of @def:fiber-cofiber.
 :::
 
@@ -90,20 +90,20 @@ $$
 \operatorname{Sol}:=\operatorname{Eq}(\alpha,\beta)
 $$
 is the presheaf of solutions of the corresponding equations.
-If $\operatorname{Sol}\cong\Hom_C(-,X)$, the identity of $X$ determines its universal solution.
+If $\operatorname{Sol}\cong\Hom_C(-,X)$, the identity of $X$ determines its @{term:def:solution-presheaf/universal-solution}.
 :::
 
 ## Disjunction and cases {#sec-disjunction-and-cases}
 
 For object properties $P$ and $Q$, the full subcategory defined by $P\lor Q$ is valid.
 A proof by cases consists of implications $P\Rightarrow R$ and $Q\Rightarrow R$ together with the hypothesis $P\lor Q$.
-For chosen structures, a coproduct or union of their domains does not automatically define a category of objects equipped with either structure; its morphisms and universal property must be specified.
+For @{term:def:chosen-structure/chosen-structures}, a coproduct or union of their domains does not automatically define a category of objects equipped with either structure; its morphisms and universal property must be specified.
 
 ## Scalar extension, localization, and completion {#sec-scalar-extension}
 
-Extension of scalars along $\bZ\to\bZ_{(p)}$ is localization at the prime ideal $(p)$.
-Extension of scalars along $\bZ\to\bZ_p$ sends a $\bZ$-module $L$ to $L\tensor_{\bZ}\bZ_p$.
-If $L$ is finitely generated, the canonical map
+@{term:def:extension-of-scalars/initial-extension-of-scalars} along $\bZ\to\bZ_{(p)}$ is localization at the prime ideal $(p)$.
+@{term:def:extension-of-scalars/initial-extension-of-scalars} along $\bZ\to\bZ_p$ sends a $\bZ$-module $L$ to $L\tensor_{\bZ}\bZ_p$.
+If $L$ is @{term:def:module-subcategories}, the canonical map
 $$
 L\tensor_{\bZ}\bZ_p
 \too

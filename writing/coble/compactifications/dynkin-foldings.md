@@ -1,8 +1,8 @@
 # Foldings of Dynkin diagrams {#sec-dynkin-foldings}
 
-::: {#not:folding-sign-convention .notation title="Sign convention" defines="negative definite root lattice"}
+::: {#not:folding-sign-convention .notation title="Sign convention" defines="negative definite root lattice; negative-definite-root-lattices|negative definite root lattices"}
 
-Root lattices are negative definite (@def:definiteness) and roots have norm $-2$ (@def:root-lattice).
+We use @{term:not:folding-sign-convention/negative-definite-root-lattices} and roots have norm $-2$ (@def:root-lattice).
 :::
 
 ## Foldings of simply-laced diagrams
@@ -12,7 +12,7 @@ Root lattices are negative definite (@def:definiteness) and roots have norm $-2$
 Let $(X_N, r)$ be one of $(D_{n+1}, 2)$, $(A_{2n-1}, 2)$, $(E_6, 2)$ or $(D_4, 3)$, and let $\mu$ be the diagram automorphism of order $r$ of the simple Lie algebra $\mathfrak{g}(X_N)$.
 Then the fixed point subalgebra $\mathfrak{g}(X_N)^{\mu}$ is the simple Lie algebra of type $B_n$, $C_n$, $F_4$ or $G_2$, respectively.
 The simple roots of $X_N$ fixed by $\mu$ are long simple roots of $\mathfrak{g}(X_N)^{\mu}$, and the sum of the simple roots in a $\mu$-orbit of size $r$ is $r$ times a short simple root.
-So the orbit (@def:group-orbit) sums of the simple roots of $X_N$ are the simple coroots $\Pi_\ell \cup r\Pi_s$ of $\mathfrak{g}(X_N)^{\mu}$ [@Kac90, Prop. 7.9(b), (e), (f)].
+So the @{term:def:group-orbit/orbit} sums of the simple roots of $X_N$ are the simple coroots $\Pi_\ell \cup r\Pi_s$ of $\mathfrak{g}(X_N)^{\mu}$ [@Kac90, Prop. 7.9(b), (e), (f)].
 :::
 
 ::: {.proof}
@@ -22,12 +22,12 @@ This is [@Kac90, Prop. 7.9(b), (e), (f)].
 
 ## Folded roots and folded root systems
 
-::: {.definition #def:folded-root title="Folded root systems" defines="$[\alpha_i]$; folded root; folded root system; $\beta_{[\alpha_i]}$; $\Phi^G$"}
+::: {.definition #def:folded-root title="Folded root systems" defines="$[\alpha_i]$; folded root; folded root system; $\beta_{[\alpha_i]}$; $\Phi^G$; folded-roots|folded roots"}
 
-Let $L$ be a lattice containing a root system $\Phi$ (@def:root-system-base) and $G \subset \Orth(L)$ a finite group (@def:group) preserving $\Phi$.
+Let $L$ be a lattice containing a @{term:def:root-system-base/root-system} $\Phi$ (@def:root-system-base) and $G \subset \Orth(L)$ a finite @{term:def:group/group} preserving $\Phi$.
 Given a simple root $\alpha_i \in \Phi$, let $[\alpha_i] \subset \Phi$ denote its $G$-orbit.
 
-The associated *folded root* and *folded root system* are defined by
+The associated @{term:def:folded-root/folded-root} and @{term:def:folded-root/folded-root-system} are defined by
 $$
 \beta_{[\alpha_i]} \definedas \Sum_{\alpha_j \in [\alpha_i]} \alpha_j \in L^G,
 \qquad
@@ -35,8 +35,8 @@ $$
 .
 $$
 
-Each folded root corresponds to a folded node in the Dynkin diagram.
-For an involution $I$, the orbit (@def:group-orbit) $[\alpha_i]$ is $\theset{\alpha_i}$ or $\theset{\alpha_i, I(\alpha_i)}$, so $\beta_{[\alpha_i]} = \alpha_i$ if $I(\alpha_i) = \alpha_i$ and $\beta_{[\alpha_i]} = \alpha_i + I(\alpha_i)$ otherwise.
+Each @{term:def:folded-root/folded-root} corresponds to a folded node in the Dynkin diagram.
+For an involution $I$, the @{term:def:group-orbit/orbit} $[\alpha_i]$ is $\theset{\alpha_i}$ or $\theset{\alpha_i, I(\alpha_i)}$, so $\beta_{[\alpha_i]} = \alpha_i$ if $I(\alpha_i) = \alpha_i$ and $\beta_{[\alpha_i]} = \alpha_i + I(\alpha_i)$ otherwise.
 :::
 
 ## Examples
@@ -44,7 +44,7 @@ For an involution $I$, the orbit (@def:group-orbit) $[\alpha_i]$ is $\theset{\al
 ::: {.example #ex:classical-foldings title="Examples of classical foldings"}
 
 Number the simple roots as in Bourbaki and write Gram matrices for the positive-definite root lattices; the Gram matrices in the convention of @def:root-lattice are their negatives.
-For each diagram automorphism below, the simple roots in one orbit are pairwise orthogonal, and the folded roots of @def:folded-root have the following Gram matrices.
+For each diagram automorphism below, the simple roots in one orbit are pairwise orthogonal, and the @{term:def:folded-root/folded-roots} of @def:folded-root have the following Gram matrices.
 
 - **$A_5 \to B_3(2)$**: for the involution with orbits $\{\alpha_1, \alpha_5\}, \{\alpha_2, \alpha_4\}, \{\alpha_3\}$, the Gram matrix is $\begin{pmatrix} 4 & -2 & 0 \\ -2 & 4 & -2 \\ 0 & -2 & 2 \end{pmatrix} = 2\, G_{B_3}$ (norms $4, 4, 2$: two long, one short).
 
@@ -54,7 +54,7 @@ For each diagram automorphism below, the simple roots in one orbit are pairwise 
 
 - **$E_6 \to F_4(2)$**: for the involution with orbits $\{\alpha_1, \alpha_6\}, \{\alpha_3, \alpha_5\}, \{\alpha_4\}, \{\alpha_2\}$, the Gram matrix is $\begin{pmatrix} 4 & -2 & 0 & 0 \\ -2 & 4 & -2 & 0 \\ 0 & -2 & 2 & -1 \\ 0 & 0 & -1 & 2 \end{pmatrix} = 2\, G_{F_4}$.
 
-Here $G_{B_3}$, $G_{C_3}$, $G_{G_2}$ and $G_{F_4}$ are the Gram matrices of the simple roots of the root systems in their Bourbaki coordinates, and the scaling notation $B_3(2)$ and $F_4(2)$ records the factor $2$.
+Here $G_{B_3}$, $G_{C_3}$, $G_{G_2}$ and $G_{F_4}$ are the Gram matrices of the simple roots of the @{term:def:root-system-base/root-systems} in their Bourbaki coordinates, and the scaling notation $B_3(2)$ and $F_4(2)$ records the factor $2$.
 In each case the type is the Langlands dual of the type of the fixed point subalgebra in @prop:classical-foldings, as the orbit sums are its simple coroots.
 :::
 
@@ -62,7 +62,7 @@ In each case the type is the Langlands dual of the type of the fixed point subal
 
 ::: {#not:short-and-long-roots-tdp .notation title="Short and long roots of $\tdp$" defines="$\Phi^2$; $\Phi^4$"}
 
-$\Phi^2$ denotes the short roots (@def:2elementary-roots) ($(-2)$-roots) and $\Phi^4$ the long roots (@def:2elementary-long-root) ($(-4)$-roots, of divisibility (@def:lattice-divisibility) $2$) of @def:k-root.
+@{term:not:short-and-long-roots-tdp} denotes the @{term:def:2elementary-roots/short-roots} ($(-2)$-roots) and $\Phi^4$ the @{term:def:2elementary-long-root/long-roots} ($(-4)$-roots, of @{term:def:lattice-divisibility/divisibility} $2$) of @def:k-root.
 :::
 
 ::: {.lemma #lem:root-folding-tdp title="Root folding criterion"}
@@ -77,7 +77,7 @@ Then $\beta_{[v]}\in\Phi(\ten)$ if and only if exactly one of the following hold
 
 3. $v\in\Phi^2(\tdp)$ and $v\cdot I(v) = 0$, in which case $\beta_{[v]} = v + I(v)\in\Phi^4(\ten)$ is the sum of two orthogonal roots in $\Phi^2(\tdp)$.
 
-In particular, a long root (@def:2elementary-long-root) $v\in\Phi^4(\tdp)$ with $I(v)\neq v$ never folds to a root of $\ten$.
+In particular, a @{term:def:2elementary-long-root} $v\in\Phi^4(\tdp)$ with $I(v)\neq v$ never folds to a root of $\ten$.
 Moreover, if $\beta_{[v]}^2<0$, then $\beta_{[v]}\in\Phi(\ten)$.
 :::
 
@@ -89,7 +89,7 @@ Then $I(u, \alpha_1, \alpha_2) = -\Ien(u, \alpha_1, \alpha_2) = (u, -\alpha_2, -
 By @prop:k3-cover-eigenlattices both $\tdp$ and $\ten$ are even and $2$-elementary, so their roots are the two types of @def:2elementary-roots.
 
 Suppose $I(v) = v$, so $\beta_{[v]} = v\in\ten$.
-If $v = m y$ with $y\in\ten$ then $y\in\tdp$, so $v$ is primitive (@def:primitive-embedding) in $\ten$ because it is primitive in $\tdp$.
+If $v = m y$ with $y\in\ten$ then $y\in\tdp$, so $v$ is @{term:def:primitive-embedding/primitive} in $\ten$ because it is primitive in $\tdp$.
 If $v^2 = -2$, then $v\in\Phi^2(\ten)$.
 If $v^2 = -4$, then $v\cdot\ten\iscontainedin v\cdot\tdp\iscontainedin 2\ZZ$, so $v$ satisfies the integrality condition of @def:k-root in $\ten$, and $v\in\Phi^4(\ten)$ by @prop:root-integrality.
 So in this case $\beta_{[v]}\in\Phi(\ten)$, and (1) or (2) holds according to $v^2$.
@@ -127,7 +127,7 @@ v^2-v\cdot I(v)
 =(\alpha_1+\alpha_2)^2
 .
 $$
-The lattice $E_8$ is even and negative definite (@def:definiteness), so $v\cdot I(v)\geq v^2+2$, and $v\cdot I(v)=u^2-2\,\alpha_1\cdot\alpha_2$ is even.
+The lattice $E_8$ is even and @{term:def:definiteness/negative-definite}, so $v\cdot I(v)\geq v^2+2$, and $v\cdot I(v)=u^2-2\,\alpha_1\cdot\alpha_2$ is even.
 If $v\in\Phi^2(\tdp)$, then $v\cdot I(v)\geq0$, and $\beta_{[v]}^2=-4+2\,v\cdot I(v)<0$ gives $v\cdot I(v)<2$.
 So $v\cdot I(v)=0$, and $\beta_{[v]}\in\Phi(\ten)$ by (3).
 If $v\in\Phi^4(\tdp)$, then $\alpha_1,\alpha_2\in2E_8$ as above, so $(\alpha_1+\alpha_2)^2\leq-8$ and $v\cdot I(v)\geq4$.
@@ -137,15 +137,15 @@ The last statement and the list (1)--(3) together are the forward direction of [
 
 ## Mirror moves
 
-::: {.definition #def:mirror-move title="Mirror moves" defines="mirror move; $\overline{T}_\eta$"}
+::: {.definition #def:mirror-move title="Mirror moves" defines="mirror move; $\overline{T}_\eta$; mirror-moves|mirror moves; initial-mirror-moves|Mirror moves"}
 
-A *mirror move* is a lattice-theoretic operation governed by the existence of a primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) vector $\eta \in T$ of a specified type and splitting [@AE22, Def. 5.6, printed p. 23]:
+A @{term:def:mirror-move} is a lattice-theoretic operation governed by the existence of a @{term:def:primitive-embedding/primitive} @{term:def:orthogonal-complement/isotropic} vector $\eta \in T$ of a specified type and splitting [@AE22, Def. 5.6, printed p. 23]:
 
 - *Odd/simple:* $\divisibility_T(\eta) = 1$, splitting as $T \cong U \oplus K$.
-  The new invariants are $(r-2, a, \delta)$: the odd move preserves the coparity (@def:lattice-coparity).
+  The new invariants are $(r-2, a, \delta)$: the odd move preserves the @{term:def:lattice-coparity}.
 
 - *Even (@def:even-bilinear-form), ordinary:* $\divisibility_T(\eta) = 2$ and $\eta^*$ is ordinary, splitting as $T \cong U(2) \oplus K$.
-  The new invariants are $(r-2, a-2, \delta)$: the even ordinary (@def:two-elementary-isotropic-types) move preserves the coparity and lowers the generator length (@def:anticanonical-pair) by two.
+  The new invariants are $(r-2, a-2, \delta)$: the @{term:def:two-elementary-isotropic-types/even-ordinary} move preserves the coparity and lowers the generator length (@def:anticanonical-pair) by two.
 
 - *Even, characteristic:* $\divisibility_T(\eta) = 2$ and $\eta^*$ is characteristic, splitting as $T \cong I_{1,1}(2) \oplus K$.
   The move is possible only from a lattice of coparity $\delta = 1$, and the new invariants are $(r-2, a-2, 0)$.

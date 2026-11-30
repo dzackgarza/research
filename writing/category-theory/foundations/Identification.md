@@ -2,7 +2,7 @@
 
 ## Spaces of equivalences {#sec-equivalence-spaces}
 
-For objects $X,Y$ of a higher category $C$, $\operatorname{Equiv}_C(X,Y)\subseteq\operatorname{Map}_C(X,Y)$ is the space of equivalences of @def:equivalence-of-objects.
+For objects $X,Y$ of a @{term:def:higher-category} $C$, $\operatorname{Equiv}_C(X,Y)\subseteq\operatorname{Map}_C(X,Y)$ is the space of equivalences of @def:equivalence-of-objects.
 The automorphism space is $\Aut_C(X)=\operatorname{Equiv}_C(X,X)$.
 The spaces $\operatorname{Equiv}_{C,n}(X,Y)$ of $n$-equivalences and $\operatorname{Isom}_C(X,Y)$ of isomorphisms are those of @def:isomorphism-of-objects.
 

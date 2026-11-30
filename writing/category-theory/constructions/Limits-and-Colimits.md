@@ -6,46 +6,46 @@ Throughout, $\mcc$ is a category and $J$ is a small category, the *shape* of the
 
 ::: {.definition #def:diagram title="Diagrams and the diagonal functor" defines="diagram of shape $J$; constant functor; diagonal functor"}
 
-A *diagram of shape $J$* in $\mcc$ is a functor $D\colon J\to\mcc$.
-For an object $c\in\mcc$, the *constant functor* $\Delta c\colon J\to\mcc$ sends every object of $J$ to $c$ and every morphism of $J$ to $\id_c$.
-The assignment $c\mapsto\Delta c$, together with the constant natural transformation on a morphism $f\colon c\to c'$, is the *diagonal functor*
+A @{term:def:diagram} in $\mcc$ is a functor $D\colon J\to\mcc$.
+For an object $c\in\mcc$, the @{term:def:diagram/constant-functor} $\Delta c\colon J\to\mcc$ sends every object of $J$ to $c$ and every morphism of $J$ to $\id_c$.
+The assignment $c\mapsto\Delta c$, together with the constant natural transformation on a morphism $f\colon c\to c'$, is the @{term:def:diagram/diagonal-functor}
 $$
 \Delta\colon\mcc\too\mcc^{J}
 $$
 [@Rie16, Definition 3.1.1].
 :::
 
-::: {.definition #def:cone title="Cones and cocones" defines="cone over $D$ with apex $c$; legs; cocone under $D$ with nadir $c$; category of cones over $D$"}
+::: {.definition #def:cone title="Cones and cocones" defines="cone over $D$ with apex $c$; legs; cocone under $D$ with nadir $c$; category of cones over $D$; cocone-under-d-with-nadir-c|cocone under $D$ with nadir $c$; category-of-cones-over-d|category of cones over $D$"}
 
-A *cone over $D$ with apex $c$* is a natural transformation $\lambda\colon\Delta c\Rightarrow D$.
-Its components $\lambda_j\colon c\to D(j)$ are its *legs*, and naturality says that
+A @{term:def:cone} is a natural transformation $\lambda\colon\Delta c\Rightarrow D$.
+Its components $\lambda_j\colon c\to D(j)$ are its @{term:def:cone/legs}, and naturality says that
 $$
 D(u)\circ\lambda_j=\lambda_k
 \qquad\text{for every }u\colon j\to k\text{ in }J.
 $$
-A *cocone under $D$ with nadir $c$* is a natural transformation $\mu\colon D\Rightarrow\Delta c$, so that $\mu_k\circ D(u)=\mu_j$ for every $u\colon j\to k$ [@Rie16, Definition 3.1.2; @Mac98, §III.4].
+A @{term:def:cone/cocone-under-d-with-nadir-c} is a natural transformation $\mu\colon D\Rightarrow\Delta c$, so that $\mu_k\circ D(u)=\mu_j$ for every $u\colon j\to k$ [@Rie16, Definition 3.1.2; @Mac98, §III.4].
 
 Precomposition with $h\colon c'\to c$ sends a cone with apex $c$ to one with apex $c'$, so the cones over $D$ assemble into a presheaf
 $$
 \operatorname{Cone}(-,D)\colon\mcc^{\opop}\too\mathbf{Set},
 $$
 and dually the cocones under $D$ into a covariant functor $\operatorname{Cone}(D,-)$.
-The category of elements $\int_{\mcc}\operatorname{Cone}(-,D)$ of @def:category-of-elements is the *category of cones over $D$*: its objects are the cones, and a morphism from $\lambda$ with apex $c$ to $\lambda'$ with apex $c'$ is a morphism $h\colon c\to c'$ with $\lambda'_j\circ h=\lambda_j$ for every $j$.
+The @{term:def:category-of-elements} $\int_{\mcc}\operatorname{Cone}(-,D)$ of @def:category-of-elements is the @{term:def:cone/category-of-cones-over-d}: its objects are the cones, and a morphism from $\lambda$ with apex $c$ to $\lambda'$ with apex $c'$ is a morphism $h\colon c\to c'$ with $\lambda'_j\circ h=\lambda_j$ for every $j$.
 :::
 
 ## Limits {#sec-limits}
 
-::: {.definition #def:limit title="Limits and colimits" defines="limit of $D$; limit cone; colimit"}
+::: {.definition #def:limit title="Limits and colimits" defines="limit of $D$; limit cone; colimit; colimits|colimits; limit-cones|limit cones"}
 
-A *limit of $D$* is a representation of $\operatorname{Cone}(-,D)$ (@def:representable-presheaf): an object $\lim D$ together with a cone (@def:cone) $\lambda\colon\Delta\lim D\Rightarrow D$ inducing a natural isomorphism (@def:isomorphism-of-objects)
+A @{term:def:limit} is a representation of $\operatorname{Cone}(-,D)$ (@def:representable-presheaf): an object $\lim D$ together with a cone (@def:cone) $\lambda\colon\Delta\lim D\Rightarrow D$ inducing a natural @{term:def:isomorphism-of-objects/isomorphism}
 $$
 \Hom_{\mcc}(-,\lim D)\;\cong\;\operatorname{Cone}(-,D).
 $$
-The cone $\lambda$ is the *limit cone*, and it is the universal element of the representation.
-Equivalently, $\lambda$ is a terminal object (@def:initial-terminal) of the category of cones over $D$.
-Dually, a *colimit* of $D$ is a representation of $\operatorname{Cone}(D,-)$, equivalently an initial object (@def:initial-terminal) of the category of cocones under $D$ [@Rie16, Definitions 3.1.5 and 3.1.6].
+The cone $\lambda$ is the @{term:def:limit/limit-cone}, and it is the universal element of the representation.
+Equivalently, $\lambda$ is a @{term:def:initial-terminal} of the category of cones over $D$.
+Dually, a @{term:def:limit/colimit} of $D$ is a representation of $\operatorname{Cone}(D,-)$, equivalently an @{term:def:initial-terminal/initial-object} of the category of cocones under $D$ [@Rie16, Definitions 3.1.5 and 3.1.6].
 
-Limits of $D$ are unique up to a unique isomorphism compatible with the limit cones, since terminal objects are.
+Limits of $D$ are unique up to a unique isomorphism compatible with the @{term:def:limit/limit-cones}, since @{term:def:initial-terminal/terminal-objects} are.
 :::
 
 ::: {.question #qst:colimit-functor-model title="What turns objectwise universal constructions into one functor?"}
@@ -75,12 +75,12 @@ Each standard construction is the limit or colimit of a diagram of a specific sh
 | $\omega^{\opop}$ | inverse limit of a tower | — |
 | $\omega$ | — | colimit of a sequence |
 
-A cone over the empty diagram is an object with no further data, so the category of such cones is $\mcc$ itself and the limit is a terminal object of $\mcc$ [@Mac98, §III.4].
+A cone over the empty diagram is an object with no further data, so the category of such cones is $\mcc$ itself and the limit is a @{term:def:initial-terminal} of $\mcc$ [@Mac98, §III.4].
 A cone over a parallel pair $f,g\colon A\to B$ is determined by a single morphism $a\colon C\to A$ with $fa=ga$, its leg at $B$ being the common composite [@Rie16, Definition 3.1.13].
 
-::: {.definition #def:pullback-square title="Pullbacks" defines="pullback; $X\times_Z Y$; pushout; $X\amalg_Z Y$"}
+::: {.definition #def:pullback-square title="Pullbacks" defines="pullback; $X\times_Z Y$; pushout; $X\amalg_Z Y$; pullbacks|pullbacks; initial-pullback|Pullback"}
 
-For morphisms $f\colon X\to Z$ and $g\colon Y\to Z$, the limit of the diagram they form has apex written $X\times_ZY$ and legs (@def:cone) $p,q$, displayed by the cartesian square
+For morphisms $f\colon X\to Z$ and $g\colon Y\to Z$, the limit of the diagram they form has apex written $X\times_ZY$ and @{term:def:cone/legs} $p,q$, displayed by the cartesian square
 
 \begin{tikzcd}
 X\times_Z Y
@@ -98,7 +98,7 @@ $$
 \{(h,k)\;:\;fh=gk\},
 $$
 natural in $W$ [@Rie16, Definition 3.1.15].
-The dual construction, the colimit (@def:limit) of $X\from Z\to Y$, is the pushout $X\amalg_ZY$, displayed by the cocartesian square
+The dual construction, the @{term:def:limit/colimit} of $X\from Z\to Y$, is the @{term:def:pullback-square/pushout} $X\amalg_ZY$, displayed by the cocartesian square
 
 \begin{tikzcd}
 Z \arrow[r,"g"] \arrow[d,"f"'] &
@@ -112,16 +112,16 @@ X\amalg_Z Y
 
 ## Shape categories {#sec-shape-categories}
 
-::: {.definition #def:preorder-category title="Preorders and thin categories" defines="preorder; poset"}
+::: {.definition #def:preorder-category title="Preorders and thin categories" defines="preorder; poset; posets|posets"}
 
-A *preorder* is a category $P$ with at most one morphism $p\to p'$ for each pair of objects.
+A @{term:def:preorder-category} is a category $P$ with at most one morphism $p\to p'$ for each pair of objects.
 Writing $p\leq p'$ when such a morphism exists gives a reflexive transitive relation on the objects, and every reflexive transitive relation arises this way from a unique preorder.
-A preorder is a *poset* when the relation is antisymmetric, so that $p\leq p'$ and $p'\leq p$ imply $p=p'$ [@Mac98, §I.2].
+A preorder is a @{term:def:preorder-category/poset} when the relation is antisymmetric, so that $p\leq p'$ and $p'\leq p$ imply $p=p'$ [@Mac98, §I.2].
 :::
 
 
 ::: {.definition #def:galois-connection title="Antitone Galois connections" defines="antitone Galois connection; Galois connection"}
-For posets (@def:preorder-category) $P,Q$, an *antitone Galois connection* consists of order-reversing maps $F\colon P\to Q$ and $G\colon Q\to P$ such that, for every $p\in P$ and $q\in Q$,
+For @{term:def:preorder-category/posets} $P,Q$, an @{term:def:galois-connection} consists of order-reversing maps $F\colon P\to Q$ and $G\colon Q\to P$ such that, for every $p\in P$ and $q\in Q$,
 $$
 q\leq F(p)\quad\Longleftrightarrow\quad p\leq G(q).
 $$
@@ -133,10 +133,10 @@ The parallel pair is not a preorder, since it has two distinct morphisms between
 
 ::: {.definition #def:free-category title="Free categories on graphs" defines="directed graph; underlying graph; free category; insertion"}
 
-A *directed graph* $G$ consists of a set $O$ of vertices, a set $A$ of edges, and functions $\del_0,\del_1\colon A\to O$ assigning to each edge its source and target; a morphism of graphs is a pair of functions commuting with $\del_0$ and $\del_1$.
-Every category $\mcc$ has an underlying graph $U\mcc$ with the same objects and morphisms, and this defines $U\colon\mathbf{Cat}\to\mathbf{Grph}$.
+A @{term:def:free-category} $G$ consists of a set $O$ of vertices, a set $A$ of edges, and functions $\del_0,\del_1\colon A\to O$ assigning to each edge its source and target; a morphism of graphs is a pair of functions commuting with $\del_0$ and $\del_1$.
+Every category $\mcc$ has an @{term:def:free-category/underlying-graph} $U\mcc$ with the same objects and morphisms, and this defines $U\colon\mathbf{Cat}\to\mathbf{Grph}$.
 
-The *free category* $F(G)$ on a graph $G$ has the vertices of $G$ as objects and the finite paths (@def:path-connectedness) of $G$ as morphisms, with composition given by concatenation and the empty path at a vertex as its identity.
+The @{term:def:free-category/free-category} $F(G)$ on a graph $G$ has the vertices of $G$ as objects and the finite @{term:def:path-connectedness/paths} of $G$ as morphisms, with composition given by concatenation and the empty path at a vertex as its identity.
 The insertion $\eta\colon G\to UF(G)$ is universal: every morphism of graphs $G\to U\mcc$ extends along $\eta$ to a unique functor $F(G)\to\mcc$, so that
 $$
 \adj{\mathbf{Grph}}{\mathbf{Cat}}{F}{U},
@@ -147,21 +147,21 @@ $$
 
 ::: {.definition #def:presented-category title="Presented categories" defines="presented category"}
 
-Let $G$ be a graph and let $R$ be a set of pairs of parallel paths (@def:path-connectedness) of $G$.
-The category presented by $(G,R)$ is the quotient of $F(G)$ by the congruence generated by $R$: its morphisms are the classes of paths under the smallest equivalence (@def:equivalence-of-objects) relation containing $R$ and compatible with composition [@Mac98, §II.8].
-A functor out of the presented category is a graph morphism $G\to U\mcc$ whose extension identifies the two sides of each pair in $R$.
+Let $G$ be a graph and let $R$ be a set of pairs of parallel @{term:def:path-connectedness/paths} of $G$.
+The category presented by $(G,R)$ is the quotient of $F(G)$ by the congruence generated by $R$: its morphisms are the classes of paths under the smallest @{term:def:equivalence-of-objects} relation containing $R$ and compatible with composition [@Mac98, §II.8].
+A functor out of the @{term:def:presented-category} is a graph morphism $G\to U\mcc$ whose extension identifies the two sides of each pair in $R$.
 :::
 
-In $\mathbf{Cat}$ the walking arrow $[1]$ is the free category on the graph with two vertices and one edge, and the ordinal category $[n]$ of @def:walking-arrow is the free category on the linear graph with $n$ edges; the walking isomorphism is presented by two edges $f,g$ in opposite directions with the relations $gf=\id$ and $fg=\id$.
+In $\mathbf{Cat}$ the walking arrow $[1]$ is the @{term:def:free-category/free-category} on the graph with two vertices and one edge, and the ordinal category $[n]$ of @def:walking-arrow is the @{term:def:free-category/free-category} on the linear graph with $n$ edges; the walking isomorphism is presented by two edges $f,g$ in opposite directions with the relations $gf=\id$ and $fg=\id$.
 Each of these represents a functor on $\mathbf{Cat}$: $[0]$ represents the object functor, $[1]$ the morphism functor, and $[n]$ the functor sending a small category to its set of paths of $n$ composable morphisms [@Rie16, Example 2.1.5].
-A commutative square is presented by the four-edge square graph with the relation identifying its two paths; the free category on that graph, without the relation, has two distinct morphisms between the opposite corners.
+A commutative square is presented by the four-edge square graph with the relation identifying its two paths; the @{term:def:free-category/free-category} on that graph, without the relation, has two distinct morphisms between the opposite corners.
 
 ## Existence {#sec-completeness}
 
 ::: {.definition #def:complete title="Complete and cocomplete categories" defines="complete category; cocomplete category; bicomplete category; finitely complete; finitely cocomplete"}
 
-$\mcc$ is *complete* when every diagram of small shape has a limit, *cocomplete* when every such diagram has a colimit (@def:limit), and *bicomplete* when both hold.
-It is *finitely complete* when every diagram of finite shape has a limit, and *finitely cocomplete* dually.
+$\mcc$ is *complete* when every diagram of small shape has a limit, *cocomplete* when every such diagram has a @{term:def:limit/colimit}, and *bicomplete* when both hold.
+It is @{term:def:complete/finitely-complete} when every diagram of finite shape has a limit, and @{term:def:complete/finitely-cocomplete} dually.
 :::
 
 ::: {.theorem #thm:limits-from-products-equalizers title="Limits from products and equalizers"}
@@ -175,8 +175,8 @@ p_uf=p_{\operatorname{cod}u},
 \quad
 p_ug=D(u)\circ p_{\dom u},
 $$
-with limit cone (@def:limit) $\lambda_j=p_j\circ e$ for the equalizer $e$.
-Consequently a category with equalizers and all small products is complete (@def:complete), and a category with a terminal object (@def:initial-terminal), binary products, and equalizers is finitely complete (@def:complete) [@Mac98, §V.2, Theorem 1 and Corollaries 1–2].
+with @{term:def:limit/limit-cone} $\lambda_j=p_j\circ e$ for the equalizer $e$.
+Consequently a category with equalizers and all small products is complete (@def:complete), and a category with a @{term:def:initial-terminal}, binary products, and equalizers is @{term:def:complete/finitely-complete}&#32;[@Mac98, §V.2, Theorem 1 and Corollaries 1–2].
 :::
 
 ::: {.proof}
@@ -184,35 +184,35 @@ Consequently a category with equalizers and all small products is complete (@def
 This is [@Mac98, §V.2, Theorem 1 and Corollaries 1-2].
 :::
 
-A terminal object and pullbacks also suffice for finite completeness: the product $X\times Y$ is the pullback of $X\to *\from Y$, and the equalizer of $f,g\colon X\to Y$ is the pullback of $(\id,f)$ and $(\id,g)\colon X\to X\times Y$.
+A @{term:def:initial-terminal} and pullbacks also suffice for finite completeness: the product $X\times Y$ is the pullback of $X\to *\from Y$, and the equalizer of $f,g\colon X\to Y$ is the pullback of $(\id,f)$ and $(\id,g)\colon X\to X\times Y$.
 Completeness is a stronger hypothesis than finite completeness, and a small category that is complete is a preorder with all small meets [@Mac98, §V.2, Proposition 3].
 
 ## Preservation, reflection, and creation {#sec-preservation}
 
-::: {.definition #def:preserve-reflect-create title="Preservation, reflection, and creation of limits" defines="preservation of limits; reflection of limits; creation of limits"}
+::: {.definition #def:preserve-reflect-create title="Preservation, reflection, and creation of limits" defines="preservation of limits; reflection of limits; creation of limits; preserves|preserves; reflects|reflects; creates|creates"}
 
 Let $F\colon\mcc\to\mcd$ and fix a class of diagrams in $\mcc$.
-$F$ *preserves* those limits when the image of a limit cone (@def:limit) over $K$ is a limit cone over $FK$.
-$F$ *reflects* them when a cone (@def:cone) over $K$ whose image is a limit cone over $FK$ is already a limit cone.
-$F$ *creates* them when, whenever $FK$ has a limit in $\mcd$, some limit cone over $FK$ lifts to a limit cone over $K$, and $F$ reflects those limits.
-The dual conditions define preservation, reflection, and creation of colimits (@def:limit) [@Rie16, Definition 3.3.1].
+$F$ @{term:def:preserve-reflect-create/preserves} those limits when the image of a @{term:def:limit/limit-cone} over $K$ is a @{term:def:limit/limit-cone} over $FK$.
+$F$ @{term:def:preserve-reflect-create/reflects} them when a cone (@def:cone) over $K$ whose image is a @{term:def:limit/limit-cone} over $FK$ is already a @{term:def:limit/limit-cone}.
+$F$ @{term:def:preserve-reflect-create/creates} them when, whenever $FK$ has a limit in $\mcd$, some @{term:def:limit/limit-cone} over $FK$ lifts to a @{term:def:limit/limit-cone} over $K$, and $F$ reflects those limits.
+The dual conditions define preservation, reflection, and creation of @{term:def:limit/colimits}&#32;[@Rie16, Definition 3.3.1].
 
 If $F$ creates limits of a class of diagrams and $\mcd$ has those limits, then $\mcc$ has them and $F$ preserves them [@Rie16, Proposition 3.3.3].
 :::
 
 ## Kan extensions {#sec-kan}
 
-::: {.definition #def:kan-extension title="Right and left Kan extensions" defines="$\mca^{K}$; right Kan extension of $T$ along $K$; left Kan extension"}
+::: {.definition #def:kan-extension title="Right and left Kan extensions" defines="$\mca^{K}$; right Kan extension of $T$ along $K$; left Kan extension; right-kan-extension-of-t-along-k|right Kan extension of $T$ along $K$"}
 
 Let $K\colon M\to\mcc$ and $T\colon M\to\mca$ be functors, and let $\mca^{K}\colon\mca^{\mcc}\to\mca^{M}$ be the functor given by precomposition with $K$.
-A *right Kan extension of $T$ along $K$* is a pair
+A @{term:def:kan-extension/right-kan-extension-of-t-along-k} is a pair
 $$
 \bigl(\operatorname{Ran}_KT\in\mca^{\mcc},\quad
 \eps\colon(\operatorname{Ran}_KT)\circ K\Rightarrow T\bigr)
 $$
 that is universal among arrows from $\mca^{K}$ to $T$: every pair $(S,\sigma\colon S\circ K\Rightarrow T)$ factors as $\sigma=\eps\cdot(\alpha K)$ for a unique $\alpha\colon S\Rightarrow\operatorname{Ran}_KT$.
-Dually, a *left Kan extension* is a pair $(\operatorname{Lan}_KT,\;\eta\colon T\Rightarrow(\operatorname{Lan}_KT)\circ K)$ universal among arrows from $T$ to $\mca^{K}$ [@Mac98, §X.3].
-When these exist for every $T$, they are the adjoints (@def:adjoint-morphism) of precomposition:
+Dually, a @{term:def:kan-extension/left-kan-extension} is a pair $(\operatorname{Lan}_KT,\;\eta\colon T\Rightarrow(\operatorname{Lan}_KT)\circ K)$ universal among arrows from $T$ to $\mca^{K}$ [@Mac98, §X.3].
+When these exist for every $T$, they are the @{term:def:adjoint-morphism/adjoints} of precomposition:
 $$
 \adj{\mca^{M}}{\mca^{\mcc}}{\operatorname{Lan}_K}{\mca^{K}},
 \qquad
@@ -225,14 +225,14 @@ When the relevant limits exist, the right Kan extension is computed pointwise as
 $$
 (\operatorname{Ran}_KT)(c)\;=\;\lim\bigl((c\downarrow K)\too M\xrightarrow{\;T\;}\mca\bigr),
 $$
-the limit over the comma category $(c\downarrow K)$ of @def:comma-category, and dually $(\operatorname{Lan}_KT)(c)$ is the colimit (@def:limit) over $(K\downarrow c)$ [@Mac98, §X.3, Theorem 1 and §X.5].
+the limit over the @{term:def:comma-category} $(c\downarrow K)$ of @def:comma-category, and dually $(\operatorname{Lan}_KT)(c)$ is the @{term:def:limit/colimit} over $(K\downarrow c)$ [@Mac98, §X.3, Theorem 1 and §X.5].
 :::
 
 ::: {.theorem #thm:limits-as-kan title="Limits as Kan extensions"}
 
-Let $!\colon J\to\mathbf 1$ be the unique functor to the terminal category (@def:terminal-category).
+Let $!\colon J\to\mathbf 1$ be the unique functor to the @{term:def:terminal-category}.
 A functor $\mathbf 1\to\mca$ is an object of $\mca$, and a natural transformation $T\Rightarrow S\circ{!}$ is a cocone under $T$ with nadir the object $S$.
-Hence the left Kan extension (@def:kan-extension) $\operatorname{Lan}_{!}T$ is the colimit (@def:limit) of $T$, with its universal transformation the colimit cocone, and dually $\operatorname{Ran}_{!}T$ is the limit of $T$ [@Mac98, §X.7].
+Hence the @{term:def:kan-extension/left-kan-extension} $\operatorname{Lan}_{!}T$ is the @{term:def:limit/colimit} of $T$, with its universal transformation the colimit cocone, and dually $\operatorname{Ran}_{!}T$ is the limit of $T$ [@Mac98, §X.7].
 :::
 
 ::: {.proof}

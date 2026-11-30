@@ -4,7 +4,7 @@
 
 ::: {.proposition #prop:double-cover-canonical-bundle title="Canonical bundle of a double cover"}
 
-Let $Y$ be a smooth projective surface (@def:smooth-projective-surface), let $B\subset Y$ be a smooth divisor, and let $\mcl$ be a line bundle on $Y$ with $\mcl^{\tensor 2}\cong\OO_Y(B)$.
+Let $Y$ be a @{term:def:smooth-projective-surface}, let $B\subset Y$ be a smooth divisor, and let $\mcl$ be a line bundle on $Y$ with $\mcl^{\tensor 2}\cong\OO_Y(B)$.
 Let $\pi\colon X\to Y$ be the double cover branched along $B$ and determined by $\mcl$.
 Then $\pi_*\OO_X\cong\OO_Y\oplus\inverseof{\mcl}$ and
 $$
@@ -22,15 +22,15 @@ Substituting $\mcl = -K_Y$ gives $K_X = \pi^*(K_Y - K_Y) = \OO_X$.
 
 ::: {.proposition #prop:coble-canonical-cover title="The canonical cover of a terminal Coble surface"}
 
-Let $S$ be a terminal (@def:terminal-coble-surface) Coble surface of K3 type (@def:terminal-coble-k3-type) over $\CC$, with $\abs{-2K_S} = \theset{C}$ and $C = C_1+\cdots+C_n$ a disjoint union of $n$ smooth rational curves of square $-4$.
+Let $S$ be a @{term:def:terminal-coble-surface/terminal} @{term:def:coble-surface} of K3 type (@def:terminal-coble-k3-type) over $\CC$, with $\abs{-2K_S} = \theset{C}$ and $C = C_1+\cdots+C_n$ a disjoint union of $n$ smooth rational curves of square $-4$.
 Let $\mcl = \OO_S(-K_S)$, let $s\in H^0(\mcl^{\tensor_{\OO_S} 2})$ be a section with zero locus $C$, and let $f\colon X\to S$ be the double cover defined by $(\mcl, s)$.
 Then $X$ is a smooth K3 surface [@DK25, Prop. 9.1.1].
-For a general such $S$, $\Pic(X)$ is a $2$-elementary lattice of rank $10+n$ whose discriminant group (@def:group) has rank $12-n$ over $\bF_2$ [@CDL25, Sec. 5.4].
+For a general such $S$, $\Pic(X)$ is a $2$-elementary lattice of rank $10+n$ whose discriminant @{term:def:group/group} has rank $12-n$ over $\bF_2$ [@CDL25, Sec. 5.4].
 :::
 
 ## Geometric involutions on the double cover
 
-For a smooth complex Enriques surface $Z$, the canonical cover $q\colon X\to Z$ has the
+For a smooth complex @{term:def:enriques-surface} $Z$, the canonical cover $q\colon X\to Z$ has the
 intrinsic form
 $$
 X=\operatorname{Spec}_Z(\OO_Z\oplus\omega_Z),
@@ -44,13 +44,13 @@ q^*\colon\operatorname{Num}(Z)(2)\hookrightarrow H^2(X,\ZZ),
 \qquad \operatorname{im}(q^*)=H^2(X,\ZZ)^{\iota^*=1}
 $$
 (@prop:enriques-cohomology, @prop:enriques-cover-eigenlattices).
-Thus the induced K3 lattice polarization is by $E_{10}(2)$; the
+Thus the induced K3 @{term:def:lattice-polarization-k3/lattice-polarization} is by $E_{10}(2)$; the
 period-domain description must also impose the Enriques open locus
 of @prop:enriques-period-domain.
 
 The diagonal model makes the factor of $2$ in the pullback explicit.
 Set $M=U\oplus E_8$ and identify $H^2(X,\ZZ)$ with
-$M\oplus M\oplus U$. In this marking, the Enriques involution acts by
+$M\oplus M\oplus U$. In this marking, the @{term:def:enriques-surface/enriques-involution} acts by
 $$
 \iota^*(m,m',u)=(m',m,-u).
 $$
@@ -75,8 +75,8 @@ Then the following hold [@AEGS25, Sec. 2.1].
 1. $X$ is a K3 surface. The deck involution of $\pi$ is the **del Pezzo** involution $\idp(x,y,z) = (x,y,-z)$, and $X/\idp = Y$.
 
 2. The involution $\tau$ has two lifts to $X$:
-   - the **Enriques** involution $\ien(x,y,z) = (-x,-y,-z)$, which is fixed-point-free, and whose quotient $Z = X/\ien$ is an Enriques surface (@def:enriques-surface);
-   - the **Nikulin** involution $\inik(x,y,z) = (-x,-y,z)$, whose quotient $Z' = X/\inik$ has eight $A_1$ singularities and a K3 minimal resolution (@def:minimal-resolution-of-surface-singularity).
+   - the **Enriques** involution $\ien(x,y,z) = (-x,-y,-z)$, which is fixed-point-free, and whose quotient $Z = X/\ien$ is an @{term:def:enriques-surface};
+   - the **Nikulin** involution $\inik(x,y,z) = (-x,-y,z)$, whose quotient $Z' = X/\inik$ has eight $A_1$ singularities and a K3 @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution}.
 
 3. The involutions $\idp$, $\ien$ and $\inik$ commute, and with the identity they form a Klein four-group in $\Aut(X)$.
 
@@ -105,7 +105,7 @@ $\PP^1\times\PP^1$ branched in a bidegree-$(4,4)$ curve. The two
 branch classes describe different double covers; the $(4,6)$ class
 does not equal $\OO(4,4)$ [@Hor77, pp. 54--55].
 
-Let $(Z,[L])$ be a degree-two numerically polarized Enriques surface in
+Let $(Z,[L])$ be a degree-two numerically polarized @{term:def:enriques-surface} in
 this construction, and work with its normal projective models. The
 linear system $|L^{\otimes2}|$ determines the quotient surface $W$.
 It is independent of the choice between $L$ and $L\otimes K_Z$, since
@@ -139,7 +139,7 @@ ADE singularities, its minimal resolution gives the smooth K3 surface.
 
 If the branch divisor has ADE singularities, the double cover can be singular:
 its minimal resolution is a smooth K3 surface. The involutions lift to that
-resolution. The quotient by the Enriques involution is then a smooth Enriques
+resolution. The quotient by the @{term:def:enriques-surface/enriques-involution} is then a smooth Enriques
 surface, while the quotient of the unresolved cover is its ADE model
 [@AEGS25, Sec. 2.1].
 
@@ -170,7 +170,7 @@ $$
 G=(\mathbb G_m^2)\rtimes
 \bigl((\ZZ/2\ZZ)^2\rtimes\ZZ/2\ZZ\bigr).
 $$
-The finite factor is the dihedral group (@def:group) of order $8$: its generators
+The finite factor is the dihedral @{term:def:group/group} of order $8$: its generators
 invert either coordinate and interchange the two factors. The generic
 quotient of $U$ by $G$ has dimension $10$.
 :::
@@ -181,7 +181,7 @@ the two sets of exponent pairs. A projective transformation of $\PP^1$
 commuting with $x\mapsto-x$ preserves its fixed set $\{0,\infty\}$,
 so it is $x\mapsto ax$ or $x\mapsto a/x$. Applying this to each factor,
 and adjoining their interchange, gives $G$. A general branch curve has
-finite stabilizer (@def:group-orbit), so the quotient dimension is $12-2=10$, as in
+finite @{term:def:group-orbit/stabilizer}, so the quotient dimension is $12-2=10$, as in
 [@AEGS25, §2.1].
 :::
 
@@ -208,7 +208,7 @@ $\pi^*B=2R$. The map $q$ is étale and $q^*R_Z=R$
 [@AEGS25, §2.1], so $K_X=q^*K_Z$ and the second covering equality
 follows. On $Y$, $K_Y=(-2,-2)$ and $B=(4,4)$; hence
 $K_Y+(1+\epsilon)B/2=(2\epsilon,2\epsilon)$ has square $8\epsilon^2$.
-Pullback (@def:pullback-square) multiplies intersections by the degree (@def:graded-object) of the cover, which
+@{term:def:pullback-square/initial-pullback} multiplies intersections by the degree (@def:graded-object) of the cover, which
 gives the remaining equalities.
 :::
 
@@ -235,10 +235,10 @@ is developed in @sec-abcde-surfaces and the classifying map in
 
 ## Induced lattice involutions on $H^2$
 
-::: {.definition #def:lattice-involutions-k3 title="Lattice involutions for K3 covers" defines="lattice involution; $\Idp$; $\Ien$; $\Inik$"}
+::: {.definition #def:lattice-involutions-k3 title="Lattice involutions for K3 covers" defines="lattice involution; $\Idp$; $\Ien$; $\Inik$; lattice-involutions|lattice involutions; idp|$\Idp$"}
 
-Fix a basis (@def:based-module) of the K3 lattice $\lkt$ corresponding to the decomposition $U^3 \oplus E_8^2$, and write a general vector as $(u_1, u_2, u_3, \alpha_1, \alpha_2)$ with $u_i \in U$ and $\alpha_j \in E_8$.
-The three geometric involutions $\idp$, $\ien$, and $\inik$ of @prop:k3-cover-p1xp1-involutions induce isometries of $\lkt$, denoted $\Idp$, $\Ien$, and $\Inik$ respectively, given in this basis by
+Fix a @{term:def:based-module} of the K3 lattice $\lkt$ corresponding to the decomposition $U^3 \oplus E_8^2$, and write a general vector as $(u_1, u_2, u_3, \alpha_1, \alpha_2)$ with $u_i \in U$ and $\alpha_j \in E_8$.
+The three geometric involutions $\idp$, $\ien$, and $\inik$ of @prop:k3-cover-p1xp1-involutions induce isometries of $\lkt$, denoted @{term:def:lattice-involutions-k3/idp}, $\Ien$, and $\Inik$ respectively, given in this basis by
 $$
 \begin{aligned}
     \Idp(u_1, u_2, u_3, \alpha_1, \alpha_2)        &= (-u_1,\, u_3,\, u_2,\, -\alpha_1,\, -\alpha_2), \\
@@ -266,21 +266,21 @@ $$
 \end{aligned}
 $$
 Because $\Idp$ and $\Ien$ are involutions, $\Idp\circ\Inik = \Ien = \Inik\circ\Idp$ and $\Ien\circ\Inik = \Idp = \Inik\circ\Ien$.
-So the four elements are closed under composition (@def:closed-under-composition), they commute, and every element has order at most $2$.
+So the four elements are @{term:def:closed-under-composition/closed-under-composition}, they commute, and every element has order at most $2$.
 The three involutions are distinct and nontrivial: $\Idp$ and $\Ien$ send $(u_1, 0, 0, 0, 0)$ to $(-u_1, 0, 0, 0, 0)$ and $\Inik$ fixes it, and $\Idp$ sends $(0, 0, 0, \alpha_1, 0)$ to $(0, 0, 0, -\alpha_1, 0)$ while $\Ien$ sends it to $(0, 0, 0, 0, \alpha_1)$.
-A group (@def:group) of order $4$ in which every element has order at most $2$ is isomorphic to $\ZZ_2^2$.
+A @{term:def:group/group} of order $4$ in which every element has order at most $2$ is isomorphic to $\ZZ_2^2$.
 :::
 
-::: {#not:invariant-coinvariant-sublattices .notation title="Invariant and coinvariant sublattices of the lattice involutions" defines="invariant sublattice; coinvariant sublattice; $S_\star$; $T_\star$; $L_{\Nik}^{+}$; $L_{\Nik}^{-}$"}
+::: {#not:invariant-coinvariant-sublattices .notation title="Invariant and coinvariant sublattices of the lattice involutions" defines="invariant sublattice; coinvariant sublattice; $S_\star$; $T_\star$; $L_{\Nik}^{+}$; $L_{\Nik}^{-}$; coinvariant-sublattices|coinvariant sublattices"}
 
-For $\star\in\theset{\dP, \En, \Nik}$, write $S_\star \definedas \lkt^{I_\star = 1}$ for the invariant sublattice and $T_\star \definedas \lkt^{I_\star = -1}$ for the coinvariant sublattice of $I_\star$, in the sense of @def:invariant_coinvariant_lattices.
+For $\star\in\theset{\dP, \En, \Nik}$, write $S_\star \definedas \lkt^{I_\star = 1}$ for the @{term:not:invariant-coinvariant-sublattices} and $T_\star \definedas \lkt^{I_\star = -1}$ for the @{term:not:invariant-coinvariant-sublattices/coinvariant-sublattice} of $I_\star$, in the sense of @def:invariant_coinvariant_lattices.
 For the Nikulin involution these are also written $L_{\Nik}^{+} = S_{\Nik}$ and $L_{\Nik}^{-} = T_{\Nik}$.
 By @prop:involution_eigenspaces, $S_\star$ and $T_\star$ are orthogonal and rationally span $\lkt_\QQ$.
 :::
 
 ::: {.proposition #prop:k3-cover-eigenlattices title="Eigenlattices of the lattice involutions"}
 
-The invariant and coinvariant sublattices (@not:invariant-coinvariant-sublattices) of $\Idp$, $\Ien$ and $\Inik$ are even (@def:even-bilinear-form) and $2$-elementary.
+The invariant and @{term:not:invariant-coinvariant-sublattices/coinvariant-sublattices} of $\Idp$, $\Ien$ and $\Inik$ are even (@def:even-bilinear-form) and $2$-elementary.
 Their isometry classes and their invariants $(r,a,\delta)_n$, where $n = n_+$ is the number of positive eigenvalues, are the following [@AEGS25, Sec. 2.3].
 
 | $L$ | Isometry class | $\rank_\ZZ(L)$ | $\operatorname{sig}(L)$ | $(r,a,\delta)_n$ | $A_L$ |
@@ -297,18 +297,18 @@ Their isometry classes and their invariants $(r,a,\delta)_n$, where $n = n_+$ is
 
 ::: {.proposition #prop:del-pezzo-invariant-has-no-roots title="The del Pezzo invariant lattice contains no class of square $-2$"}
 
-Let $X$ be a K3 surface and let $\iota\in\Aut(X)$ be an involution whose invariant lattice (@def:invariant_coinvariant_lattices) is $H^2(X,\ZZ)^{\iota}\cong\sdp = U(2)$.
+Let $X$ be a K3 surface and let $\iota\in\Aut(X)$ be an involution whose @{term:def:invariant_coinvariant_lattices/invariant-lattice} is $H^2(X,\ZZ)^{\iota}\cong\sdp = U(2)$.
 Then $H^2(X,\ZZ)^{\iota}$ contains no class of square $-2$, and consequently $\iota$ fixes no smooth rational curve on $X$.
 :::
 
 ::: {.proof}
 
-With an isotropic basis (@def:isotropic-basis-hyperbolic-plane) (@def:based-module) $a,b$ of $U(2)$ satisfying $a\cdot b = 2$, the vectors are $ma+nb$ and have square $4mn$, so $-2$ is not attained; an integral class fixed by $\iota$ lies in $H^2(X,\ZZ)^{\iota}$, and the class of a smooth rational curve fixed by $\iota$ is such a class of square $-2$.
+With an @{term:def:isotropic-basis-hyperbolic-plane/isotropic-basis} (@def:based-module) $a,b$ of $U(2)$ satisfying $a\cdot b = 2$, the vectors are $ma+nb$ and have square $4mn$, so $-2$ is not attained; an integral class fixed by $\iota$ lies in $H^2(X,\ZZ)^{\iota}$, and the class of a smooth rational curve fixed by $\iota$ is such a class of square $-2$.
 :::
 
 ::: {#ex:square-minus-2-class-tdp .example title="A class of square $-2$ in $\tdp$"}
 
-Let $E,F$ be a hyperbolic basis of $U$ and $a,b$ an isotropic basis of $U(2)$ with $a\cdot b=2$.
+Let $E,F$ be a hyperbolic basis of $U$ and $a,b$ an @{term:def:isotropic-basis-hyperbolic-plane/isotropic-basis} of $U(2)$ with $a\cdot b=2$.
 In $\tdp=U\oplus U(2)\oplus E_8^2$ the class $E+F+a-b$ has square $2-4=-2$.
 So the anti-invariant lattice of an involution as in @prop:del-pezzo-invariant-has-no-roots can contain classes of square $-2$.
 :::

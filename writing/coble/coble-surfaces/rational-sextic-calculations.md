@@ -62,7 +62,7 @@ The image in characteristic zero is integral, since it is the reduced image of t
 
 For nodality, the bad singular-point scheme is closed in $\PP^2_{\bZ_{(101)}}$: it is given by $F$, its first partials and all the $2\times2$ minors of its homogeneous Hessian. At a singular point with representative $p$, the Hessian annihilates $p$ by the differentiated homogeneous Euler identity. On a chart with one coordinate of $p$ normalized to $1$, the two other coordinate directions and $p$ form a basis, and the Hessian has the chart Hessian as its upper $2\times2$ block and a zero last row and column. Thus the rank-at-most-one condition is precisely the vanishing in (4). The bad scheme has empty special fibre by (4), so its generic fibre is empty by properness. Since the characteristic is zero, a singular plane-curve point with nondegenerate quadratic part is an ordinary node. Now @lem:rational_sextic_ten_nodes gives exactly ten nodes.
 
-Let $S$ be the blowup at these nodes and $B$ the strict transform of $W$. The local ordinary-node calculation shows that $B$ is smooth, and the blowup formula gives $B\sim-2K_S$ and $B^2=-4$ by @prop:coble-canonical-class and @prop:antibicanonical-curve. If another effective divisor is linearly equivalent to $B$, its intersection with $B$ is $-4$, so it must contain $B$; the effective difference is linearly equivalent to zero and hence zero on the projective surface. Thus $\abs{-2K_S}=\{B\}$ and $\abs{-K_S}=\varnothing$ (otherwise twice an effective anticanonical divisor would equal the reduced irreducible $B$). This is the terminal Coble surface with a single branch component.
+Let $S$ be the blowup at these nodes and $B$ the strict transform of $W$. The local ordinary-node calculation shows that $B$ is smooth, and the blowup formula gives $B\sim-2K_S$ and $B^2=-4$ by @prop:coble-canonical-class and @prop:antibicanonical-curve. If another effective divisor is linearly equivalent to $B$, its intersection with $B$ is $-4$, so it must contain $B$; the effective difference is linearly equivalent to zero and hence zero on the projective surface. Thus $\abs{-2K_S}=\{B\}$ and $\abs{-K_S}=\varnothing$ (otherwise twice an effective anticanonical divisor would equal the reduced irreducible $B$). This is the @{term:def:terminal-coble-surface} with a single branch component.
 
 The double cover $f:X\to S$ branched along $B$ is smooth and is a K3 surface by @prop:double-cover-is-k3. It resolves the double plane: the pullback of $W$ to $S$ is $B+2\sum_i E_i$, so normalization of the pulled-back double plane is the double cover branched along $B$, defined by the line bundle $\OO_S(3H-\sum_i E_i)=\OO_S(-K_S)$. This gives a proper birational morphism to the double plane that is an isomorphism off the ten nodes. Smoothness of $X$ gives a resolution, and adjunction with $K_X=0$ excludes exceptional $(-1)$-curves, so the resolution is minimal.
 
@@ -86,7 +86,7 @@ $$
 1&-1&1&3&2&-1&2
 \end{pmatrix}.
 $$
-Each image is an irreducible rational plane sextic with ten ordinary nodes, and hence each supplies a Coble surface and K3 cover with the lattices of @ex:explicit-ten-nodal-sextic.
+Each image is an irreducible rational plane sextic with ten ordinary nodes, and hence each supplies a @{term:def:coble-surface} and K3 cover with the lattices of @ex:explicit-ten-nodal-sextic.
 
 :::
 
@@ -133,7 +133,7 @@ $$
 $$
 where $014$ denotes the line through points $0,1,4$.
 
-Let $S$ be the blowup of these points and $B$ the strict transform of the sextic. Then $S$ is a Coble surface. The strict transforms of the ten configuration lines are smooth rational $(-2)$-curves disjoint from $B$, whose classes generate a sublattice of index $16$ in $K_S^\perp$.
+Let $S$ be the blowup of these points and $B$ the strict transform of the sextic. Then $S$ is a @{term:def:coble-surface}. The strict transforms of the ten configuration lines are smooth rational $(-2)$-curves disjoint from $B$, whose classes generate a sublattice of index $16$ in $K_S^\perp$.
 
 :::
 
@@ -149,7 +149,7 @@ X(t)^2-Y(t)Z(t)=4(3t^6+12t^4-58t^3+15t^2+2)^2.
 $$
 None of the ten nodes lies on this conic.
 
-Write $H$ for the pullback of a line and $E_i$ for the exceptional divisors. The argument of @ex:explicit-ten-nodal-sextic gives the Coble surface and its K3 cover. The strict transform of the line indexed by $I$ has class $C_I=H-\sum_{i\in I}E_i$. By @prop:blowup-geometric-basis, $C_I^2=-2$, $K_S\cdot C_I=0$ and $B\cdot C_I=0$. The latter vanishing gives disjointness since the effective curves have no common component. The Gram matrix in the displayed order is $G_{IJ}=1-|I\cap J|$. Its determinant is $-256$, with characteristic polynomial $(\lambda-1)(\lambda+1)^5(\lambda+4)^4$. These ten classes therefore span a rank-ten sublattice of $K_S^\perp$. Since $K_S^2=-1$ and the blowup lattice is unimodular, it splits integrally as $\bZ K_S\perp K_S^\perp$ and $K_S^\perp$ is unimodular. The sublattice index is $\sqrt{256}=16$. This calculation does not assert that the curves exhaust the effective roots.
+Write $H$ for the pullback of a line and $E_i$ for the exceptional divisors. The argument of @ex:explicit-ten-nodal-sextic gives the @{term:def:coble-surface} and its K3 cover. The strict transform of the line indexed by $I$ has class $C_I=H-\sum_{i\in I}E_i$. By @prop:blowup-geometric-basis, $C_I^2=-2$, $K_S\cdot C_I=0$ and $B\cdot C_I=0$. The latter vanishing gives disjointness since the effective curves have no common component. The Gram matrix in the displayed order is $G_{IJ}=1-|I\cap J|$. Its determinant is $-256$, with characteristic polynomial $(\lambda-1)(\lambda+1)^5(\lambda+4)^4$. These ten classes therefore span a rank-ten sublattice of $K_S^\perp$. Since $K_S^2=-1$ and the blowup lattice is unimodular, it splits integrally as $\bZ K_S\perp K_S^\perp$ and $K_S^\perp$ is unimodular. The sublattice index is $\sqrt{256}=16$. This calculation does not assert that the curves exhaust the effective roots.
 
 :::
 
@@ -174,7 +174,7 @@ For general choices, every member other than $2D$ is integral. Indeed any compon
 
 The general admissible nine-point configuration has dimension $9+8=17$ (the cubic is uniquely determined by the points). In contrast, integral rational plane sextics having a nonnodal singularity form a locus of dimension at most $16$: the base-point-free birational parametrizations form an open parameter space in $\PP^{20}$, with fibres of dimension three over their implicit equations (reparametrizations of the normalization). The nonnodal locus is a proper closed condition relative to the integral rational locus by the singular-Hessian criterion and projectivity, and generic projection gives rational sextics with only nodes. Marking nine distinct singular points has finite fibres over this locus, so its image among nine-point configurations has dimension at most $16$. A general admissible configuration avoids that image.
 
-A singular integral fibre of the pencil has arithmetic genus one and rational normalization, so its plane image is an integral rational sextic. By the dimension argument it is nodal, with exactly ten nodes by the genus formula. Its strict transform is a nodal rational curve with Euler characteristic one. Every smooth fibre and the support of the multiple fibre has Euler characteristic zero. Additivity of Euler characteristic for the fibration and $e(Y)=3+9=12$ give exactly twelve singular integral fibres. Their remaining nodes lie off the nine exceptional curves and are on different fibres, hence have distinct plane images.
+A singular integral fibre of the pencil has arithmetic genus one and rational normalization, so its plane image is an integral rational sextic. By the dimension argument it is nodal, with exactly ten nodes by the genus formula. Its strict transform is a nodal rational curve with Euler characteristic one. Every smooth fibre and the support of the @{term:def:multiple-fibre} has Euler characteristic zero. Additivity of Euler characteristic for the fibration and $e(Y)=3+9=12$ give exactly twelve singular integral fibres. Their remaining nodes lie off the nine exceptional curves and are on different fibres, hence have distinct plane images.
 
 :::
 
@@ -232,7 +232,7 @@ Finally a paired smooth normalization determines the abstract nodal curve by glu
 
 ::: {.proposition #prop:sextic-plane-locus-immersion title="The integral nodal plane-sextic locus is locally closed in stable curve moduli"}
 
-Over $\CC$, the morphism in @prop:sextic-plane-recovery from the stack of integral plane sextics with at worst nodes (including smooth sextics) to $\overline{\mathcal M}_{10}$ is a locally closed immersion. Its image has a scheme-theoretic description by canonical multiplication maps and the orbit of the cubic Veronese quadratic ideal.
+Over $\CC$, the morphism in @prop:sextic-plane-recovery from the stack of integral plane sextics with at worst nodes (including smooth sextics) to $\overline{\mathcal M}_{10}$ is a @{term:def:locally-closed-subset/locally-closed} immersion. Its image has a scheme-theoretic description by canonical multiplication maps and the orbit of the cubic Veronese quadratic ideal.
 
 :::
 
@@ -244,22 +244,22 @@ E\otimes I_2\longrightarrow A_3.
 $
 On it the kernel $K$ is a vector bundle of rank $280-175=105$. Take in turn the scheme-theoretic rank-$27$ stratum of the contraction $E^\vee\otimes K\to I_2$. On this stratum its image $W$ is a rank-$27$ subbundle of $A_2$. Here exact rank $r$ means the closed condition of vanishing $(r+1)$-minors intersected with the open locus where the $r$-minors generate the unit ideal; it implies local split image and kernel, not just constant rank on geometric points.
 
-Trivialize $E$ locally. Then $W$ defines a map to $\operatorname{Gr}(27,\operatorname{Sym}^2\CC^{10})$. Require this map to factor through the reduced $\operatorname{GL}_{10}$-orbit $\mathcal O$ of the quadratic ideal space of the cubic Veronese surface. This is a locally closed condition: the orbit is locally closed and its orbit map from $\operatorname{GL}_{10}$ is faithfully flat and of finite presentation by [Milne, *Algebraic Groups* (2017), Propositions 1.65 and 7.4, §7c](https://www.jmilne.org/math/Books/iAG2017.pdf). In particular the condition descends under changes of frame and is imposed as a subscheme, not merely on geometric points. The successive open and locally closed conditions thus define a locally closed substack.
+Trivialize $E$ locally. Then $W$ defines a map to $\operatorname{Gr}(27,\operatorname{Sym}^2\CC^{10})$. Require this map to factor through the reduced $\operatorname{GL}_{10}$-orbit $\mathcal O$ of the quadratic ideal space of the cubic Veronese surface. This is a @{term:def:locally-closed-subset/locally-closed} condition: the orbit is @{term:def:locally-closed-subset/locally-closed} and its orbit map from $\operatorname{GL}_{10}$ is faithfully flat and of finite presentation by [Milne, *Algebraic Groups* (2017), Propositions 1.65 and 7.4, §7c](https://www.jmilne.org/math/Books/iAG2017.pdf). In particular the condition descends under changes of frame and is imposed as a subscheme, not merely on geometric points. The successive open and @{term:def:locally-closed-subset/locally-closed} conditions thus define a @{term:def:locally-closed-subset/locally-closed} substack.
 
 Every integral nodal plane sextic family factors through it. Indeed in the notation of @prop:sextic-plane-recovery, the canonical ring in degrees two and three is obtained by taking plane polynomials of degrees six and nine modulo the multiples of $F$. Both multiplication maps onto $\pi_*\omega_\pi^j$, $j=2,3$, are surjective by monomial factorization and restriction. Their kernels have ranks $55-27=28$ and $220-45=175$. Moreover the whole canonical ideal is generated by the Veronese quadrics and the lift $Q$ of $F$: in degree $j$ the additional equations modulo the Veronese ideal are exactly $F$ times plane forms of degree $3j-6$, and those forms are images of $A_{j-2}$. Consequently $E\otimes I_2$ surjects onto the degree-three ideal bundle. This verifies the first rank condition as a bundle map, also over nonreduced bases. The contraction has split image equal to the base extension of the Veronese quadratic ideal by @prop:sextic-plane-recovery, so the second rank condition and the orbit condition hold scheme-theoretically as well.
 
-Conversely, for any family in the specified locally closed substack, the faithfully flat orbit map permits an fppf-local change of frame carrying $W$ to the constant Veronese quadratic ideal space. Its common zero scheme $V$ in the canonical projective bundle is therefore fppf locally the cubic Veronese plane, and $C\subset V$ scheme-theoretically since $W\subset I_2$. On every geometric fibre the integral curve in this plane has degree six: its degree in the canonical embedding is $2\cdot10-2=18$, and the Veronese hyperplane bundle is the cube of the plane line bundle. The fibre inclusion is an effective Cartier divisor in the smooth plane. Since the curve and plane families are flat and locally of finite presentation over the base, the inclusion is a relative effective Cartier divisor by [@stacks-062Y]. Hence this is a family of degree-six plane divisors, with integral nodal geometric fibres, giving the required plane presentation locally. The intrinsic zero scheme of $W$ supplies the ambient plane form globally; the curve and the extensions of its isomorphisms descend by @prop:sextic-plane-recovery. The two constructions are inverse on arbitrary base schemes, proving the locally closed immersion.
+Conversely, for any family in the specified @{term:def:locally-closed-subset/locally-closed} substack, the faithfully flat orbit map permits an fppf-local change of frame carrying $W$ to the constant Veronese quadratic ideal space. Its common zero scheme $V$ in the canonical projective bundle is therefore fppf locally the cubic Veronese plane, and $C\subset V$ scheme-theoretically since $W\subset I_2$. On every geometric fibre the integral curve in this plane has degree six: its degree in the canonical embedding is $2\cdot10-2=18$, and the Veronese hyperplane bundle is the cube of the plane line bundle. The fibre inclusion is an effective Cartier divisor in the smooth plane. Since the curve and plane families are flat and locally of finite presentation over the base, the inclusion is a relative effective Cartier divisor by [@stacks-062Y]. Hence this is a family of degree-six plane divisors, with integral nodal geometric fibres, giving the required plane presentation locally. The intrinsic zero scheme of $W$ supplies the ambient plane form globally; the curve and the extensions of its isomorphisms descend by @prop:sextic-plane-recovery. The two constructions are inverse on arbitrary base schemes, proving the @{term:def:locally-closed-subset/locally-closed} immersion.
 
 :::
 
-For comparison, [@Lan26, Theorems 1.1 and 4.3] proves the locally closed embedding for smooth plane curves of every degree at least four. His smoothness hypothesis does not directly cover integral nodal sextics; the preceding argument gives the nodal degree-six statement using the canonical syzygies rather than a uniqueness theorem for linear series on smooth curves. The nodal image is smooth of dimension $19$, since the integral at-worst-nodal locus is open in the projective space $\PP^{27}$ of sextic equations and the smooth group $\mathrm{PGL}_3$ has dimension eight. For a fixed number of nodes one can restrict to the corresponding scheme-theoretic equisingular stratum; over nonreduced bases the number of geometric nodes alone is not a simultaneous-normalization condition (the local family $xy=\epsilon$ over $\CC[\epsilon]/(\epsilon^2)$ has a nodal geometric fibre but a nonzero smoothing parameter).
+For comparison, [@Lan26, Theorems 1.1 and 4.3] proves the @{term:def:locally-closed-subset/locally-closed} embedding for smooth plane curves of every degree at least four. His smoothness hypothesis does not directly cover integral nodal sextics; the preceding argument gives the nodal degree-six statement using the canonical syzygies rather than a uniqueness theorem for linear series on smooth curves. The nodal image is smooth of dimension $19$, since the integral at-worst-nodal locus is open in the projective space $\PP^{27}$ of sextic equations and the smooth group $\mathrm{PGL}_3$ has dimension eight. For a fixed number of nodes one can restrict to the corresponding scheme-theoretic equisingular stratum; over nonreduced bases the number of geometric nodes alone is not a simultaneous-normalization condition (the local family $xy=\epsilon$ over $\CC[\epsilon]/(\epsilon^2)$ has a nodal geometric fibre but a nonzero smoothing parameter).
 
-The proposition concerns the moduli of **plane presentations**. It does not identify distinct blowdown presentations of an abstract Coble surface, or assert that the plane-sextic locus is closed in the stable-curve stack. It gives a canonical recovery procedure on the entire integral nodal sextic locus, not merely a generic injectivity statement.
+The proposition concerns the moduli of **plane presentations**. It does not identify distinct blowdown presentations of an abstract @{term:def:coble-surface}, or assert that the plane-sextic locus is closed in the stable-curve stack. It gives a canonical recovery procedure on the entire integral nodal sextic locus, not merely a generic injectivity statement.
 
 ::: {.proposition #prop:coble-canonical-class title="Canonical class of the blowup of the ten nodes"}
 
 Let $W\subset \PP^2$ be an irreducible sextic whose singular points are exactly ten $A_1$ singularities $p_1, \ldots, p_{10}$.
-Let $\pi\colon S\to\PP^2$ be the blowup of $p_1, \ldots, p_{10}$, with geometric basis (@def:based-module) $e_0, \ldots, e_{10}$ as in @prop:blowup-geometric-basis, and let $C$ be the proper transform (@def:strict-transform) of $W$.
+Let $\pi\colon S\to\PP^2$ be the blowup of $p_1, \ldots, p_{10}$, with geometric @{term:def:based-module} $e_0, \ldots, e_{10}$ as in @prop:blowup-geometric-basis, and let $C$ be the @{term:def:strict-transform/proper-transform} of $W$.
 Then
 $$
 K_S = -3e_0 + \Sum_{k=1}^{10} e_k,
@@ -269,7 +269,7 @@ K_S^2 = -1,
 C \sim 6e_0 - 2\Sum_{k=1}^{10} e_k = -2K_S
 .
 $$
-The surface $S$ is a Coble surface (@def:coble-surface) [@DK13, §3].
+The surface $S$ is a @{term:def:coble-surface}&#32;[@DK13, §3].
 Coble studied the sets of ten nodes of rational sextics in [@Cob19].
 
 :::
@@ -283,15 +283,15 @@ K_S^2 = 9e_0^2 + \Sum_{k=1}^{10} e_k^2 = 9 - 10 = -1
 .
 $$
 An $A_1$ singularity of a plane curve is a double point, so $W$ has multiplicity $2$ at each $p_k$.
-The points $p_k$ are distinct points of $\PP^2$, so each blowup is an isomorphism (@def:isomorphism-of-objects) near the other points, and the proper transform of $W$ still has multiplicity $2$ at each point blown up later.
-By [@Har77, V.3.6], the pullback (@def:pullback-square) of a curve under the blowup of a point of multiplicity $r$ on it is its proper transform plus $r$ times the exceptional curve.
+The points $p_k$ are distinct points of $\PP^2$, so each blowup is an @{term:def:isomorphism-of-objects/isomorphism} near the other points, and the proper transform of $W$ still has multiplicity $2$ at each point blown up later.
+By [@Har77, V.3.6], the @{term:def:pullback-square} of a curve under the blowup of a point of multiplicity $r$ on it is its proper transform plus $r$ times the exceptional curve.
 Applied ten times, with $W\sim 6h$ for the class $h$ of a line [@Har77, II.6.4], this gives $6e_0 = C + 2\Sum_{k=1}^{10} e_k$ in $\Pic(S)$, so $C \sim 6e_0 - 2\Sum_k e_k = -2K_S$.
 
 :::
 
 ::: {.proposition #prop:antibicanonical-curve title="Invariants of an antibicanonical curve"}
 
-Let $S$ be a Coble surface (@def:coble-surface) of K3 type with $K_S^2 = -1$, and let $C\in\abs{-2K_S}$ be an integral curve.
+Let $S$ be a @{term:def:coble-surface} of K3 type with $K_S^2 = -1$, and let $C\in\abs{-2K_S}$ be an integral curve.
 Then $C$ is a smooth rational curve and $C^2 = -4$.
 
 :::
@@ -330,7 +330,7 @@ The monomials $x^iy^jz^k$ with $i+j+k=6$ number $\binom{6+2}{2} = 28$, giving th
 For a fixed $p$, singularity of $\theset{F = 0}$ at $p$ is the vanishing of the three partial derivatives $\del_x F(p)$, $\del_y F(p)$, $\del_z F(p)$; each is a linear condition on the coefficients of $F$, and $F(p) = 0$ follows from Euler's identity $\Sum_i x_i\,\del_i F = 6F$.
 Choose representatives $\tilde p_i\in\CC^3\setminus\theset{0}$ of the points $p_i$.
 The thirty conditions form the linear map $M(\tilde p_1, \ldots, \tilde p_{10})\colon H^0\bigl(\PP^2, \OO_{\PP^2}(6)\bigr)\cong\CC^{28}\to\CC^{30}$ that sends $F$ to the values of $\del_x F$, $\del_y F$, $\del_z F$ at the $\tilde p_i$.
-A sextic singular at all ten points is a nonzero vector of its kernel (@def:kernel-cokernel), and the kernel is nonzero if and only if the rank is at most $27$.
+A sextic singular at all ten points is a nonzero vector of its @{term:def:kernel-cokernel}, and the kernel is nonzero if and only if the rank is at most $27$.
 
 The partial derivatives are homogeneous of degree (@def:graded-object) (@def:numerical-polarization) $5$, so replacing $\tilde p_i$ by $\lambda\tilde p_i$ multiplies three rows by $\lambda^5$ and does not change the rank.
 The locus where the rank is $28$ is the complement of the common zero set of the $28\times 28$ minors, which are polynomials in the coordinates of the $\tilde p_i$; it therefore descends to a Zariski-open subset $\mathcal U\iscontainedin(\PP^2)^{10}$.
@@ -350,7 +350,7 @@ This is a computation in SageMath with exact rational arithmetic.
 ::: {.proposition #prop:sextic-equisingular-dimension title="Dimension of the space of sextics of a fixed singular type"}
 
 Let $Z$ be a reduced plane sextic with only simple singularities, with root lattices $R_1, \ldots, R_m$, and let $T$ be its singular type.
-Then $\PP\mcv_T$ (@not:sextic-singular-type) is a smooth irreducible quasi-projective variety (@def:projective-variety) of the expected dimension
+Then $\PP\mcv_T$ (@not:sextic-singular-type) is a smooth irreducible @{term:def:projective-variety/quasi-projective-variety} of the expected dimension
 $$
 \binom{6+2}{2} - 1 - \Sum_{i=1}^m \rank(R_i) = 27 - \Sum_{i=1}^m \rank(R_i)
 ,
@@ -400,6 +400,6 @@ $$
 $$
 that is $\Sum_i x_i\,\del_i\del_j F = (n-1)\,\del_j F$.
 Evaluating at $p$, where every first partial vanishes, gives $H(F)(p)\cdot p = 0$.
-Since $p\neq 0$ the kernel (@def:kernel-cokernel) of $H(F)(p)$ is nonzero, so by rank-nullity in dimension $3$ the rank is at most $2$.
+Since $p\neq 0$ the @{term:def:kernel-cokernel} of $H(F)(p)$ is nonzero, so by rank-nullity in dimension $3$ the rank is at most $2$.
 :::
 
