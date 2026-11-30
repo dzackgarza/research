@@ -13,9 +13,9 @@ membership is what `ls writing/.book` shows, and the writing that is not site co
 linked in. Edit the real file under `writing/`; the symlink is only how Quarto reaches it.
 
 - **Local site** — http://lattice-research.localhost/, served by nginx from
-  `/var/www/static-sites/lattice-research`, which is a symlink straight at
-  `writing/.book/_site`. `just docs-deploy` rebuilds it: the gate runs first, so a book
-  with a broken citation or a dangling reference never reaches the served copy. Local site updates use an explicit docs-deploy; the push gate does not render
+  `/var/www/static-sites/lattice-research`, a symlink to a completed release.
+  `just docs-deploy` runs the publication gate and switches the served release.
+  Use `just docs-lint` for source-only checks. The push gate does not render
   or deploy. GitHub Pages has a separate push-triggered docs workflow. The dashboard picks
   the site up on its own — it lists every directory under `/var/www/static-sites` that
   has an `index.html`, and takes the card's name from that page's `<title>`.

@@ -1141,8 +1141,9 @@ and [run it](#dev-58-run-it).
 Mathematical prose in this repository (the book under `writing/`, papers,
 talks, docstrings, issue bodies, and plan cards) follows the
 [mathematical writing policy](https://github.com/dzackgarza/ai/blob/main/opencode/skills/mathematics/writing/policy/policy.md).
-Cite its codes (`PR-30`, `DEF-26`, `SYM-1`, …) in commits and review. This
-section fixes the mechanisms that the policy leaves to the house.
+The shared policy governs mathematical judgment. The source linter is the
+authority on mechanically checkable requirements; this section documents
+the authoring interface and mathematical choices specific to this repository.
 
 ### The book
 
@@ -1163,29 +1164,17 @@ often settles its part: `unit:` separates a reusable `method` from the
 `status: conjectural` marks what is not proved. The Computations part and the
 open-problems part are grouped on these fields.
 
-Each page has one level-1 heading; later headings are `##` sections. Do not
-number headings by hand: sections number automatically.
-
 The book builds from the repository root:
 
 ```bash
 just docs-preview                # serve the site locally with live reload
 just docs-lint                   # source-only mathematical writing and integrity gate
-just docs-check                  # the full build CI runs: render, then fail on any citation, cross-ref, or link defect
+just docs-check                  # source gate, then full publication build and verification
 ```
 
-The source gate precedes the render in both local and publication builds.
-It enforces the rules in the source, not in the resulting typography: block
-identity, metadata, title and type (DEF-4, SEC-6), semantic term ownership and
-manual emphasis (XREF-5, DEF-26, PR-10), the presence and declared prerequisites
-of proofs (SEC-6), citation locators (CITE-4), inline logical labels (SEC-2),
-nested logical blocks (DEF-15), audit metadata (SEC-17), positional references
-(XREF-1), house delimiter and macro syntax (NOT-9, NOT-6), diagram syntax
-(DIA-8), and explicitly banned prose forms (TERM-1, PR-50, PR-72). The
-policy-coded findings and candidate definition owners are in
-`.tmp/docs-lint/dependency-findings.json`. Inspect lexical matches in context
-and resolve their mathematical senses; a structural lint pass is not evidence
-that a proof is valid. No render is required for a source check.
+The publication gate runs source lint before rendering. Diagnostics are in
+`.tmp/docs-lint/dependency-findings.json`. Mathematical review establishes proof validity and checks that each defined
+use refers to the correct notion, including uses not detected by lexical matching.
 
 ### The Coble part
 
@@ -1250,73 +1239,24 @@ in Zotero, never in a local bib file.
 
 ### Numbered blocks (`DEF-4`)
 
-A numbered block is a fenced div whose class is the full lowercase
-environment name and whose id is a family prefix, a colon, and a key:
-
 ```markdown
 ::: {.theorem #thm:coble-cusps title="Cusps of the Coble moduli space"}
 ...
 :::
 ```
 
-The family prefixes are `ass clm conj cons conv cor def ex exr lem not obs
-prob prop qst rmk thm warn`. Their registry is `THEOREM_FAMILY_METADATA` in
-the zettlr-pandoc fork; the amsenv filter
-(`~/.pandoc/filters/convert_amsthm_envs.lua`) and
-`writing/.book/_extensions/local/amsthm-refs` mirror it. The colon keeps these
-ids apart from Quarto's reserved hyphen prefixes (`def-`, `thm-`, `fig-`,
-`sec-`, …), which Quarto takes for its own cross-references. The declared
-block classes are listed at the bottom of `writing/.book/_quarto.yml`; add a
-class there before using it.
+The block classes are in `writing/.book/_quarto.yml` and the identifier
+prefixes in `scripts/docs_dependency_graph.py` (`BLOCK_PREFIX`).
 
 ### References (`XREF-1`, `XREF-4`, `XREF-5`)
 
-- Reference a block as `@thm:coble-cusps` ("Theorem 2.9") or
-  `[-@thm:coble-cusps]` ("2.9"). A bracketed cluster keeps its text:
-  `[see @thm:a, (ii); @lem:b]`. An ordinary block reference names the block
-  as a result; use a semantic term citation for its vocabulary.
-- The `amsthm-refs` filter rewrites each theorem-family citation into the
-  `\ref` and `\longref` commands that `custom-numbered-blocks` resolves
-  (`writing/.book/_extensions/dzackgarza/custom-numbered-blocks/cnb-3-crossref.lua`).
-  A cluster that holds any other key goes to citeproc unchanged.
-- A reference to an id that no block declares renders as nothing, and the
-  sentence around it is left dangling. Raw LaTeX such as `\cref{x}`
-  disappears the same way. `just docs-check` scans the sources for both,
-  because the rendered HTML has nothing to find.
-- A reference reaches any numbered block in the book, in any chapter, in
-  either direction. The forked resolver keeps one registry for the whole
-  book, and the gate renders twice, which lets a reference reach a later
-  block. `writing/.book/TRAPS.md` records what breaks without either. Ids are
-  therefore unique across the whole book.
-- A section is anchored `{#sec-x}` and referenced `@sec-x`, or linked as
-  `[text](#sec-x)`. Quarto finds the page that holds the id, so a link does
-  not change when either page moves. A link to a page links the id of its
-  `#` heading. A link by path, `[text](../dir/Page.md)`, fails
-  `just docs-check`. A table carries no number; link to the section that
-  holds it.
-- A numbered block is referenced `@thm:key`, never linked as
-  `[text](#thm:key)`. Quarto finds the page only for a heading id, so a
-  link to a block in another chapter is a dead anchor. Write
-  `the gluing theorem (@thm:key)`; `just docs-check` fails the link form.
-- A figure is anchored `{#fig-x}`, with a hyphen, and referenced `@fig-x`;
-  Quarto numbers it within its chapter. The image lives in the shared
-  pandoc-config repository and `scripts/docs_figures.py` stages it into the
-  book. A reference to a figure that is not there fails the build.
+`@thm:coble-cusps` displays "Theorem 2.9", `[-@thm:coble-cusps]`
+displays "2.9", and `[see @thm:a, (ii); @lem:b]` preserves the cluster.
+Sections use `{#sec-x}`, `@sec-x`, or `[text](#sec-x)`; figures use
+`{#fig-x}` and `@fig-x`. Tables are reached through their sections.
+The shared figure sources live in pandoc-config.
 
 #### Semantic term references
-
-**Mandatory invariant (XREF-5, DEF-26, PR-10).** Every defining block has a
-unique, stable ID and owns its complete displayed vocabulary in its `defines=`
-attribute. Every defining occurrence of each notion and every subsequent
-use in its defined sense MUST be expressed by the semantic term citation
-of its actual defining ID. This is a source invariant for all authored
-mathematical manuscripts, not an optional style choice.
-
-The author selects an ID and, where necessary, a declared form. The author
-never independently types the displayed term, applies emphasis to it,
-constructs a hyperlink for it, or follows the manually written term with
-a numbered definition reference. The renderer supplies the label,
-formatting, and link from that same ID. For example:
 
 ```markdown
 ::: {.definition #def:odd-lattice title="Odd lattices" defines="odd lattice; plural|odd lattices; initial|Odd lattice"}
@@ -1326,41 +1266,14 @@ An integral lattice $L$ is an @term:def:odd-lattice if ...
 An @term:def:odd-lattice can be compared with other @term:def:odd-lattice/plural.
 ```
 
-The first declared form is the canonical display. A semicolon separates forms.
-A named form `name|display` is selected with `/name`; a plain ASCII phrase also
-has a selector formed by lowercasing it and replacing spaces with hyphens.
-For instance, `defines="classical group; group"` permits
-`@term:def:group/group`. Declare plurals, sentence-initial spellings and named
-mathematical forms explicitly. Forms are unstyled text or inline mathematics,
-not independently authored formatting, links or citations. Notation,
-construction and convention identifiers use the same `@term:` prefix.
-
-The pre-render catalogue reads the defining blocks of the configured chapters.
-The renderer supplies both the italicized display and the hyperlink from one
-record. Missing or ambiguous forms, missing blocks, citation clusters and
-hand-wrapped styling or links are errors. The dependency graph records the
-owning block as the prerequisite in the statement or proof containing the tag.
-`just docs-deps` reports raw uses of declared lexical terms even when an ordinary
-block reference follows them. Use `[word]{.other-sense}` only for a genuine
-homonym. The checker does not infer which mathematical sense is intended.
-
-`@def:key` remains a numbered reference to a definition as a block, not a
-term. `*odd lattice*`, `odd lattice (@def:odd-lattice)`, and a
-manually linked spelling are invalid substitutes for `@term:def:odd-lattice`.
-Select the semantic owner by the mathematical sense, not by a similar
-spelling. The citation syntax does not replace mathematical symbols
-inside formulas.
-
-This invariant also applies to standalone Pandoc manuscripts: missing
-registry-aware renderer support is an implementation defect to repair,
-not permission to fall back to manual formatting or legacy references.
-Every definiendum and every use of a declared notion must be migrated;
-the presence of one semantic citation in a defining block is insufficient
-evidence of completion. Audit the actual defining occurrences and consumers
-against their owners. A raw lexical occurrence requires contextual review,
-and a genuine homonym must not be assigned an unrelated definition merely
-to satisfy the audit. Neither unresolved semantic tags nor raw defined
-uses may be accepted as completed migration.
+The first form is the default; semicolons separate forms, and `name|display`
+declares a selector used as `/name`. A plain ASCII phrase also supplies
+its lowercase, hyphen-separated selector. The renderer resolves the
+wording, styling and hyperlink from the same definition ID.
+`@def:key` refers to the numbered block itself.
+`[word]{.other-sense}` distinguishes a genuine homonym; establishing the
+correct mathematical owner is not a lexical matching problem.
+Mathematical symbols in formulas retain their mathematical notation.
 
 ### Citations (`CITE-*`)
 
@@ -1377,7 +1290,6 @@ uses may be accepted as completed migration.
   in prose cannot stand in for that citation.
 - `writing/coble/coble_supplement.bib` holds only entries with no global
   counterpart yet; the work still belongs in Zotero.
-- The docs gate rejects an inline URL to arXiv, a DOI, or nLab (`CITE-2`).
 - Cite the Stacks Project as `[@stacks-02LS]` (`CITE-3`). The `stacks-tags`
   filter rewrites the key to the one global Stacks entry and appends a linked
   `[Tag 02LS]`.
@@ -1425,89 +1337,23 @@ questions under the house rule for open problems.
 
 ### Diagrams (`DIA-8`)
 
-Every diagram in the book compiles through the user's figure template in
-pandoc-config. `writing/.book/_quarto.yml` loads the `pandoc-tikzcd` filter.
-That filter runs `~/.pandoc/filters/tikzcd.lua`, which puts each diagram into
-`~/.pandoc/templates/standalone-tikz.tex`. The template loads `dzg-tikz.sty`,
-and that style file loads the TikZ libraries, the styles, and the macro tiers
-in `~/.pandoc/styles/macros/`. The book's MathJax macros come from the same
-tiers (`mathjax-sources.txt`). Thus `\QQ`, `\Orth` and `\Sat` have the same
-meaning in a diagram and in the prose.
-
-The book's filter reads only a raw TeX block, so `DIA-8` has one accepted
-form here:
-
-- a block that starts with `\begin{tikzcd}` or `\begin{tikzpicture}` at
-  column 0 and ends with the matching `\end{…}`;
-- or a block that is one `\input{…}` of a `.tikz` or `.tikzcd` file;
-- with a blank line before and after it, and with no code fence around it.
-
-The figure holds only the diagram. A figure never loads a package, a TikZ
-library or a style, and never defines a macro. If a diagram needs a macro or a
-style that `dzg-tikz.sty` does not supply, add it to pandoc-config, at the
-tier that the macro README names. Then every document, and MathJax for a
-MathJax-safe macro, gets the same definition.
-
-Bad, three forms seen in this book:
-
-````markdown
-```{.tikz}
-%%| filename: finite-adelic-ring-pullback
-%%| additionalPackages: \usepackage{amsmath,amssymb,tikz-cd}
-\begin{tikzcd} R \arrow[r] & \widehat R \end{tikzcd}
-```
-
-```tikzcd
-R \arrow[r] & \widehat R
-```
-
-$$\begin{tikzcd} R \arrow[r] & \widehat R \end{tikzcd}$$
-````
-
-- The `{.tikz}` fence goes to the separate `tikz` Quarto extension. That
-  extension compiles the figure with its own preamble, not the template, so
-  the figure needs bespoke packages and its macros can differ from the book's.
-- The ```` ```tikzcd ```` fence is an ordinary code block. No filter compiles
-  it, so the page shows the TikZ source. 24 fences of this form were in the
-  book until `f5ce30a98f`.
-- The `$$` form is display math. MathJax receives the diagram source.
-
-Good:
-
-```markdown
-The square of inclusions
-
-\begin{tikzcd}
-R \arrow[r] \arrow[d] \arrow[dr,phantom,very near start,"\lrcorner"] & \widehat R \arrow[d] \\
-K \arrow[r] & \mathbb A_{K,f}
-\end{tikzcd}
-
-is a pullback of commutative rings.
-```
-
-After adding a diagram, render its page and look at it. A correct diagram is
-an inline SVG in a `span.tikzcd` or `span.tikzpic` element. A
-`pre.tikzcd` element, or TikZ source in a `code` element, is a failed
-diagram. A diagram that the filter does not recognise can also disappear and
-leave only its caption (`writing/.book/TRAPS.md`). On a compile failure, read
-the first `[tikzcd-figure-error]` line of the render log.
+Diagrams use the pandoc-config TikZ template and macro corpus.
+`writing/.book/_quarto.yml` selects the filter. Its inputs are raw
+`tikzcd` or `tikzpicture` blocks separated by blank lines, or
+`\input{...}` of a shared figure. Template, package, library and macro
+changes belong in pandoc-config.
 
 ### House parameters
 
-- **Definiendum (`DEF-26`, `PR-10`).** Every definiendum MUST be a
-  semantic term citation to its own defining block ID. Every subsequent
-  use of the defined notion MUST likewise reference that ID with its
-  appropriate declared form. The renderer alone selects the styling and
-  constructs the hyperlink. Manual styling is never a substitute, in any
-  document pipeline. See [semantic term references](#semantic-term-references).
 - **Audience (`PR-18`).** The book's reader is the audience of `DEF-12` and
   `DEF-13`: comfortable with $\infty$-categories, $\mathbb{E}_1$- and
   $\mathbb{E}_\infty$-ring spectra, $\mathbf{LMod}_R$ versus
   $\mathbf{RMod}_R$, derived stacks, and homotopy types.
 - **Ontology.** The book adopts the derived and homotopical ontology of
   `DEF-8` to `DEF-14`.
-- **Proof obligation (`SEC-6`, `EX-2`).** Every claim in a statement block
-  is proved in the book, and every lemma a proof uses is proved earlier.
+- **Proof obligation (`SEC-6`, `EX-2`).** Every mathematical claim in
+  a statement block requires a valid proof in the book under its stated
+  hypotheses.
 - **One notion per block (`DEF-15`).** A definition block defines one
   notion. An enumerated family of notions gets one block per notion.
 - **Pullbacks (`MA-8`, `DIA-*`).** A pullback is drawn in place as a

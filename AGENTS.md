@@ -752,73 +752,25 @@ For an interactive mathematical article, use the mathematical writing policy and
 
 Use `design-taste-frontend` and `design` before laying out a research figure with controls. Start with the reader’s mathematical action: following a differential calls for a visible source, target, and map, with page navigation close to the diagram and display settings secondary. Use `responsive-design` when the figure is embedded at different widths. Inspect the figure inside its article with a term selected and after a page change. Check the mathematics in the controls and inspector as well as on the axes: a bidegree beside a status label still goes through MathJax.
 
-Prose in the docs book is governed by the [mathematical writing policy](https://github.com/dzackgarza/ai/blob/main/opencode/skills/mathematics/writing/policy/policy.md) (the `mathematical-writing-policy` skill) — a citable policy index of banned prose patterns, each with a concrete example and remediation — together with the [writing house conventions](CONTRIBUTING.md#writing-house-conventions):
+Use the [mathematical writing policy](https://github.com/dzackgarza/ai/blob/main/opencode/skills/mathematics/writing/policy/policy.md) for mathematical judgment and the [house conventions](CONTRIBUTING.md#writing-house-conventions) for the authoring interface.
 
-- **Prose tells (`PR-*`)** — bad prose on its own terms; the fix is a rewrite.
-
-- **Evasion tells (`EV-*`)** — prose standing in for mathematical work not done; the fix is the work (name the morphism, write the definition), never a nicer phrase.
-  "carries" is the type case (see the banned-language index above).
-
-- **Mathematical tells (`MA-*`)** — reinvented or colloquial parlance in place of the standard notion or the established in-repo definition; the fix is to use the canonical definition through its semantic term citation.
-
-**Definition identity and presentation (always-on; XREF-5, DEF-26, PR-10).**
-Every definition has a stable, unique block ID and declares its terminology in
-that block's metadata. Every defining occurrence and every subsequent use of
-that terminology in its defined mathematical sense MUST use the semantic
-term reference to that ID (`@term:def:key` or a declared form
-`@term:def:key/form`). This applies to every definiendum, not
-merely one occurrence per block, and to all authored mathematical manuscripts.
-The defining block is the sole authority for the displayed term, its
-grammatical forms, and its target. The renderer is the sole authority for
-styling and linking. A manually typed or emphasized defined term, a manually
-authored hyperlink, and a word followed by an ordinary numbered definition
-reference are all violations. An ordinary block citation is appropriate only
-when referring to the block itself as a result or construction; it is not
-a term citation. Mathematical symbols within formulas remain mathematical
-notation, not prose citations.
-
-A homonym in a genuinely different sense does not reference the definition;
-do not use an alternate-sense marker to exempt a defined use. A missing
-declared form, missing definition, incorrect owner, unsupported renderer,
-or unconverted manuscript is a defect to repair, not an exception to this
-invariant. The requirement does not depend on whether a document is built
-by Quarto or standalone Pandoc. Do not claim migration complete merely
-because every block contains one tag: every defining occurrence and defined
-use must resolve to its correct ID, with the displayed wording supplied by
-that owner. See [semantic term references](CONTRIBUTING.md#semantic-term-references)
-for the source syntax and validation rules.
-
-**Source enforcement (always-on).** A writing requirement with a deterministic
-source-level test MUST be enforced by the linter, not left to an agent's
-discretion. Run `just docs-lint` on the actual source. It checks
-the source integrity, the Pandoc syntax tree, the semantic term registry and
-the logical dependency graph, and fails on violations with their policy codes.
-Add an enforceable rule to the existing source checker together with passing
-and failing specimens; do not substitute a new prose warning for the check.
-Repair the findings at their mathematical owners. A missing proof, a later
-prerequisite, an unresolved ID, or a manually formatted definiendum is not a
-style preference. The source gate precedes any book render; rendering is not
-a method of repairing a source-policy finding. The linter can establish
-structural facts, not the truth of a proposition, the validity of a proof,
-or the intended sense of a homonym; those remain mathematical obligations.
-
-**Check feedback for the pattern, not just the instance.** Before applying any writing correction, check whether it instantiates a recorded item.
-If so, fix it and cite the id.
-If it is a *new* pattern, record it in the policy — forward-facing, with an example and remediation — before or alongside fixing the one instance; a correction that fixes a sentence and leaves the pattern unrecorded will recur, and the policy is where a one-off correction graduates into policy an auditor applies everywhere.
-Run the index in the fresh-context audit (`.agents/references/mathematical-auditor-priming.md`) after every substantive docs edit, the same as the vocabulary pass.
-Requirements the docs must satisfy (definition-before-use, resolvable references) are audited against the artifact, never self-certified in prose (`PR-3`).
+**Executable writing policy.** Mechanically checkable requirements belong in
+the source linter and its tests, not in duplicated prose rules, agent prompts,
+or review checklists. Run `just docs-lint` before rendering or accepting writing.
+When feedback admits a deterministic check, implement it and remove redundant
+instructions; otherwise record the mathematical judgment in the shared policy.
+All authored mathematical manuscripts require equivalent source enforcement;
+a missing document-pipeline integration is an implementation defect.
 
 **Delegating a docs rewrite.** Give the writer the artifact itself, the writing policy and house conventions above, the chapter slice with the purpose and prerequisites of each section, the source passages whose mathematics must survive, the anchors of the definitions it uses, and the files it must not edit.
-After the edit, compare the destination with the source for lost definitions, hypotheses, codomains, diagrams, citations, examples, and anchors; then run the fresh-context audit above.
+After the edit, compare the destination with the source for lost definitions, hypotheses, codomains, diagrams, citations, examples, and anchors. Apply the fresh-context mathematical audit (`.agents/references/mathematical-auditor-priming.md`) to substantive mathematical choices, not to the linter's checks.
 Each source proposition ends preserved, corrected with a mathematical reason, or recorded as an open contradiction.
 When a diagram fails to render, render it alone and read the first TeX diagnostic.
 
-**Diagrams go through the user's TikZ template.** Write a diagram in a book page as a bare raw `\begin{tikzcd}` … `\end{tikzcd}` block, with no code fence. The figure holds only the diagram: never packages, `additionalPackages`, `\usetikzlibrary`, styles or macro definitions. The template in pandoc-config supplies them, and a missing one goes into pandoc-config. Read [Diagrams (`DIA-8`)](CONTRIBUTING.md#diagrams-dia-8) before adding or editing a diagram: it has the pipeline, the accepted forms, the bad forms and what each does, and the render check.
-
 Do not write a definition or insert a citation from memory. Before writing or editing any definition, open and read an actual source — the theory docs, the book's existing defining occurrence, the cited reference, or the upstream text — and transcribe from it.
 A definition recalled from training is a fabrication risk; a citation key recalled from memory is a fabrication risk (it may not exist in the bib file, or may point at the wrong entry).
-Verify the source exists and the citation key resolves before committing.
-An unverified definition or citation is worse than a TODO placeholder, so leave the placeholder when no source is at hand.
+Verify that the cited passage establishes the intended statement.
+If no source or proof is at hand, keep the mathematical question open rather than invent a definition or citation.
 
 # Docs workflow (always-on)
 
