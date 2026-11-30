@@ -128,7 +128,7 @@ The integers $m_i$ are the *exponents* of $W$ [@Hum90, §3.16; @Bou08, Ch. V, §
 ::: {.definition #def:even-odd-part-reflection-group title="Even and odd parts of a reflection group" defines="even part of a reflection group; odd part of a reflection group; even part; odd part"}
 
 Let $W$ be a finite @{term:def:reflection-group} acting on a real vector space.
-The @{term:def:even-odd-part-reflection-group/even-part} $W^{+}$ is the @{term:def:kernel-cokernel} of the determinant: the normal subgroup of @{term:def:index} $2$ of elements of determinant $1$ (the rotation subgroup), which are the products of an even (@def:even-bilinear-form) number of reflections [@Hum90, §2.12 and §5.2].
+The @{term:def:even-odd-part-reflection-group/even-part} $W^{+}$ is the @{term:def:kernel-cokernel} of the determinant: the normal subgroup of @{term:def:index} $2$ of elements of determinant $1$ (the rotation subgroup), which are the products of an even number of reflections [@Hum90, §2.12 and §5.2].
 The @{term:def:even-odd-part-reflection-group/odd-part} is the complementary coset $W\setminus W^{+}$ of elements of determinant $-1$, the products of an odd number of reflections.
 :::
 
@@ -136,7 +136,7 @@ The @{term:def:even-odd-part-reflection-group/odd-part} is the complementary cos
 
 Let $X$ be a @{term:def:smooth-projective-surface}.
 A class $\alpha\in\operatorname{NS}(X)_{\bR}$ is *nef* if $(\alpha\cdot C)\ge0$ for every curve $C\subset X$.
-The @{term:def:nef-cone} $\operatorname{Nef}(X)\subseteq\operatorname{NS}(X)_{\bR}$ is the cone (@def:closed-cone) of @{term:def:nef-cone/nef-classes}; it is convex and is the closure of the @{term:def:ample-cone}&#32;[@Huy16, Ch. 8, Def. 1.1; @Laz04, Def. 1.4.20].
+The @{term:def:nef-cone} $\operatorname{Nef}(X)\subseteq\operatorname{NS}(X)_{\bR}$ is the @{term:def:closed-cone/cone} of @{term:def:nef-cone/nef-classes}; it is convex and is the closure of the @{term:def:ample-cone}&#32;[@Huy16, Ch. 8, Def. 1.1; @Laz04, Def. 1.4.20].
 For a @{term:def:k3-surface/k3-surface} the @{term:def:ample-cone} is that of @def:ample-cone.
 :::
 
@@ -150,7 +150,7 @@ The polarization is *ample* when $j(C(M)^{+})$ contains an ample class [@Dol96, 
 
 ::: {.definition #def:polarization-vector title="Polarization vector" defines="polarization vector"}
 
-Let $X$ be a @{term:def:k3-surface/k3-surface} with a polarization $L$, an ample line bundle that is primitive in $\operatorname{Pic}(X)$ and has degree (@def:graded-object) $2d=(L)^2$ [@Huy16, Ch. 2, Def. 4.1].
+Let $X$ be a @{term:def:k3-surface/k3-surface} with a polarization $L$, an ample line bundle that is primitive in $\operatorname{Pic}(X)$ and has @{term:def:numerical-polarization/degree} $2d=(L)^2$ [@Huy16, Ch. 2, Def. 4.1].
 The @{term:def:polarization-vector} is the class $h=c_1(L)\in\operatorname{Pic}(X)$, a vector of @{term:not:lattice-basic-invariants} $2d$ in the lattice $\operatorname{Pic}(X)$.
 For a rank one @{term:def:lattice-polarization-k3/lattice-polarization} $j\colon\bZ\,h_0\hookrightarrow\operatorname{Pic}(X)$ (@def:lattice-polarization-k3) it is $j(h_0)$ [@Dol96, §1].
 :::

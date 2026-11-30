@@ -114,7 +114,7 @@ In particular the primitive @{term:def:orthogonal-complement/isotropic} vectors 
 
 ::: {.proof}
 
-By @prop:enriques-cover-eigenlattices, $\ten\cong U\oplus U(2)\oplus E_8(2)$, and $E_8(2)$ is even (@def:even-bilinear-form) and @{term:def:polarization/nondegenerate}.
+By @prop:enriques-cover-eigenlattices, $\ten\cong U\oplus U(2)\oplus E_8(2)$, and $E_8(2)$ is @{term:def:even-lattice/even} and @{term:def:polarization/nondegenerate}.
 For $p = 1$ the congruence $v\equiv w\pmod{\ten}$ holds for all $v, w\in\ten$, so @thm:sterk-orbit with $P = E_8(2)$ applies.
 :::
 

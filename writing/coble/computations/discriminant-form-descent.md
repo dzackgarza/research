@@ -80,7 +80,7 @@ An isometry $g$ preserves $L^\sharp$ and carries $X_\QQ$ to $(gX)_\QQ$, so it ca
 :::
 
 ::: {.theorem #thm:descent-double-coset title="The orbit fibre over one discriminant datum: the actual double cosets"}
-Let $L$ be even (@def:even-bilinear-form) and @{term:def:polarization/nondegenerate}, and let $Q=\rho_{L,q}(\Orth(L))$. Fix an actual integral object $x$ of one of the kinds above—@{term:def:primitive-embedding/primitive} vector, unoriented line, plane, or flag—and let $D(x)$ be its matching finite datum: a class for a vector, a cyclic subgroup for a line, an @{term:def:orthogonal-complement/isotropic} subgroup for a plane, or a chain of isotropic subgroups for a flag. Choose the full integral @{term:def:group-orbit/orbit} $\mathcal X=\Orth(L)\cdot x$, and put $D=D(x)$. Put
+Let $L$ be @{term:def:even-lattice/even} and @{term:def:polarization/nondegenerate}, and let $Q=\rho_{L,q}(\Orth(L))$. Fix an actual integral object $x$ of one of the kinds above—@{term:def:primitive-embedding/primitive} vector, unoriented line, plane, or flag—and let $D(x)$ be its matching finite datum: a class for a vector, a cyclic subgroup for a line, an @{term:def:orthogonal-complement/isotropic} subgroup for a plane, or a chain of isotropic subgroups for a flag. Choose the full integral @{term:def:group-orbit/orbit} $\mathcal X=\Orth(L)\cdot x$, and put $D=D(x)$. Put
 $$ F=\Stab_Q(D),\qquad \mathcal G_D=\rho_{L,q}^{-1}(F). $$
 If the orbit-fibre $\mathcal F_{\mathcal X}(D)=\{y\in\mathcal X:D(y)=D\}$ is nonempty, then $\mathcal G_D$ acts transitively on it. Thus $\mathcal F_{\mathcal X}(D)$ is the single orbit $\mathcal G_D\cdot x$, even when several integral objects of this fixed type have the same finite datum.
 
@@ -312,7 +312,7 @@ The last sentence applies this to $A=\Stab_{\Orth(L)}(P)$ and $B=\Stab_{\Orth(L)
 
 ::: {.proposition #prop:flag-incidence-bijection title="Flags over a plane orbit, and the bijection over a fixed chain"}
 
-Let $L$ be even (@def:even-bilinear-form) and @{term:def:polarization/nondegenerate}, $\Gamma\leq\Orth(L)$, and $P$ a @{term:def:primitive-embedding/primitive} @{term:def:orthogonal-complement/isotropic} plane with $J=D(P)$; let $\Pi_1(P)$ be the set of primitive isotropic lines contained in $P$, and for $C\leq J$ let $\Pi_1^C(P)\definedas\theset{\ell\in\Pi_1(P)\st D(\ell)=C}$; dually, for a primitive isotropic line $\ell$ with $C=D(\ell)$, let $\Pi_2(\ell)$ be the set of primitive isotropic planes containing $\ell$ and, for $J\geq C$, $\Pi_2^J(\ell)\definedas\theset{P\in\Pi_2(\ell)\st D(P)=J}$.
+Let $L$ be @{term:def:even-lattice/even} and @{term:def:polarization/nondegenerate}, $\Gamma\leq\Orth(L)$, and $P$ a @{term:def:primitive-embedding/primitive} @{term:def:orthogonal-complement/isotropic} plane with $J=D(P)$; let $\Pi_1(P)$ be the set of primitive isotropic lines contained in $P$, and for $C\leq J$ let $\Pi_1^C(P)\definedas\theset{\ell\in\Pi_1(P)\st D(\ell)=C}$; dually, for a primitive isotropic line $\ell$ with $C=D(\ell)$, let $\Pi_2(\ell)$ be the set of primitive isotropic planes containing $\ell$ and, for $J\geq C$, $\Pi_2^J(\ell)\definedas\theset{P\in\Pi_2(\ell)\st D(P)=J}$.
 
 1. **Unrestricted.** The map
 $$ \Gamma\backslash\theset{\text{flags }(\ell\subset P')\st P'\in\Gamma P}\ \longrightarrow\ \Stab_\Gamma(P)\backslash\Pi_1(P),\qquad
@@ -1126,7 +1126,7 @@ The cardinality of $\chi(A)/\chi(B)$ is $[\chi(A):\chi(B)]$, where $\chi(B)\leq\
 
 ::: {.corollary #cor:sign-sensitive-splitting title="Sign-sensitive splitting of a full orbit and of a fixed-datum fibre"}
 
-Let $L$ be even (@def:even-bilinear-form), let $\Gamma\leq\Orth(L)$ contain $\ker\rho_{L,q}$, and let $\beta$ be a character of $\theset{\pm1}^2$ with $\chi\definedas\beta\circ\epsilon$ surjective on $\Gamma$; put
+Let $L$ be @{term:def:even-lattice/even}, let $\Gamma\leq\Orth(L)$ contain $\ker\rho_{L,q}$, and let $\beta$ be a character of $\theset{\pm1}^2$ with $\chi\definedas\beta\circ\epsilon$ surjective on $\Gamma$; put
 $$ \Gamma_1\definedas\ker\chi=\theset{g\in\Gamma\st\beta(\epsilon(g))=1}, $$
 of index two in $\Gamma$.
 
@@ -1162,7 +1162,7 @@ Item 3 is @ex:sign-sensitive-splitting-u2. Item 4: the description of $\Gamma_1$
 
 ::: {.example #ex:sign-sensitive-splitting-u2 title="A fibre whose global index is two and whose restricted index is one: $L=U(2)$"}
 
-Let $L=U(2)=\bZ e\oplus\bZ f$ with $\beta(e,f)=2$, so that $L$ is even (@def:even-bilinear-form), of rank two and signature $(1,1)$.
+Let $L=U(2)=\bZ e\oplus\bZ f$ with $\beta(e,f)=2$, so that $L$ is @{term:def:even-lattice/even}, of rank two and signature $(1,1)$.
 For $x=\tfrac a2e+\tfrac b2f$ one has $(x,e)=b$ and $(x,f)=a$, so $L^\sharp=\bZ\qty(\tfrac e2)\oplus\bZ\qty(\tfrac f2)$ and $A_L=(\bZ/2)^2$.
 With the quadratic form of @def:discriminant,
 $$ q_L\qty(\tfrac a2e+\tfrac b2f)=ab\bmod2\bZ,\qquad b_L\qty(\tfrac e2,\tfrac f2)=\tfrac12 , $$

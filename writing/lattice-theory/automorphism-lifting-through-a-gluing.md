@@ -71,7 +71,7 @@ $$
 $$
 be the discriminant quotient morphism.
 By @def:gluing-datum-of-a-pair, $L$ is the inverse image under $\pi$ of the subobject $h\colon(H,0)\injects A_{M\perp N}$.
-The automorphism induced by $\psi_\QQ$ on the target (@def:codomain-of-a-map) of $\pi$ is $U_{\mathrm{mod}}(\bar\psi)$.
+The automorphism induced by $\psi_\QQ$ on the @{term:def:codomain-of-a-map/target} of $\pi$ is $U_{\mathrm{mod}}(\bar\psi)$.
 Hence $\psi_\QQ$ preserves $L$ exactly when $\bar\psi$ preserves the subobject $h$, which is equivalent to the existence of the automorphism $u$ in the commuting square above.
 In that case $\restrictionof{\psi_\QQ}{L}$ is the required isometry.
 :::

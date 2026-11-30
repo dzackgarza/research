@@ -8,7 +8,7 @@ The map $f$ is @{term:def:injective-map/injective} if $f(a_1)\neq f(a_2)$ whenev
 The @{term:def:injective-map/injective-maps} are exactly the monomorphisms of $\mathbf{Set}$ [@Rie16, Example 1.2.8].
 :::
 
-::: {.definition #def:codomain-of-a-map title="Domain, codomain and image of a map" defines="codomain of a map; codomain; domain of a map"}
+::: {.definition #def:codomain-of-a-map title="Domain, codomain and image of a map" defines="codomain of a map; codomain; domain of a map; source|source; target|target"}
 
 A map $f\colon A\to B$ has a *domain* $A$ and a @{term:def:codomain-of-a-map/codomain} $B$, both specified as part of the data of $f$ [@Rie16, Definition 1.1.1; @DF04, §0.1].
 The *image* of $f$ is the subset $f(A)=\{b\in B\mid b=f(a)\text{ for some }a\in A\}$ of the codomain [@DF04, §0.1].
@@ -50,7 +50,7 @@ Conversely, a homomorphism $\varphi\colon G\to S_A$ defines the action $g\cdot a
 
 ::: {.definition #def:commutative-diagram title="Commutative diagrams" defines="commutative diagram; commutes; commutative-diagrams|commutative diagrams"}
 
-A diagram (@def:diagram) presented as a @{term:def:free-category} of morphisms in a category @{term:def:commutative-diagram/commutes} if any two @{term:def:path-connectedness/paths} of composable arrows in the graph with the same source (@def:globular-boundary) and the same target (@def:globular-boundary) have the same composite; the diagram is then a @{term:def:commutative-diagram}&#32;[@Rie16, §1.6].
+A diagram (@def:diagram) presented as a @{term:def:free-category} of morphisms in a category @{term:def:commutative-diagram/commutes} if any two @{term:def:path-connectedness/paths} of composable arrows in the graph with the same @{term:def:codomain-of-a-map/source} and the same @{term:def:codomain-of-a-map/target} have the same composite; the diagram is then a @{term:def:commutative-diagram}&#32;[@Rie16, §1.6].
 :::
 
 ::: {.definition #def:diagonal-morphism title="The diagonal morphism" defines="diagonal morphism; diagonal map; diagonal-maps|diagonal maps"}
@@ -69,7 +69,7 @@ It is the @{term:def:initial-terminal} of $\mathbf{Cat}$ [@Rie16, Example 3.1.12
 ::: {.definition #def:graded-object title="Graded objects" defines="graded object; degree; graded-objects|graded objects; degrees|degrees"}
 
 Let $\mathcal A$ be an @{term:def:preadditive/additive-category}.
-A @{term:def:graded-object} of $\mathcal A$ is a family $A=(A^i)_{i\in\bZ}$ of objects of $\mathcal A$; the @{term:def:index} $i$ is the @{term:def:graded-object/degree} of the component $A^i$.
+A @{term:def:graded-object} of $\mathcal A$ is a family $A=(A^i)_{i\in\bZ}$ of objects of $\mathcal A$; the index $i$ is the @{term:def:graded-object/degree} of the component $A^i$.
 A morphism $A\to B$ of @{term:def:graded-object/graded-objects} is a family of morphisms $f^i\colon A^i\to B^i$ of $\mathcal A$ [@The25, Tag 0125].
 :::
 

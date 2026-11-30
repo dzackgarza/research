@@ -45,7 +45,7 @@ Hence $j_2$ is also a primitive embedding.
 
 The map $j_1\circ\sigma$ sends $e\mapsto\tilde e$ and $f\mapsto 2\tilde f+\tilde e+h$.
 Then $\tau$ sends these to $\tilde f$ and $2\tilde e+\tilde f+h$, which is $j_2$.
-A composite of a primitive embedding with isometries of the source (@def:globular-boundary) and of the target (@def:globular-boundary) is a primitive embedding.
+A composite of a primitive embedding with isometries of the @{term:def:codomain-of-a-map/source} and of the @{term:def:codomain-of-a-map/target} is a primitive embedding.
 :::
 
 ## The program
@@ -80,7 +80,7 @@ The class of $h/4$ has order $4$, so $A^\sharp_{T_{\Nod}}$ is not isomorphic to 
 1. Let $Q$ be the quadratic form of rank $10$ of the Dynkin diagram $T_{2,4,6}$, let $W$ be its @{term:def:weyl-group}, and let $\overline W(2)$ be the unique normal subgroup of $W$ that contains the $2$-congruence subgroup $W(2)$ and has $W/\overline W(2)\cong\mathrm{Sp}(8,\mathbb F_2)$.
    Over an @{term:def:algebraically-closed-field} of characteristic $p\notin\theset{2,3,5,7,17}$, the @{term:def:endomorphism-monoid/automorphism-group} of a generic nodal (@def:nodal-enriques-surface) @{term:def:enriques-surface} is isomorphic to $\overline W(2)$, and any two nonsingular rational curves on a generic @{term:def:nodal-enriques-surface} differ by an automorphism of the surface [@CD85, Thms. 1 and 3].
 
-2. Every classical @{term:def:nodal-enriques-surface} $X$ is a Reye congruence: $X$ has a Fano polarization (@def:numerical-polarization) $H$ whose morphism $\varphi_H\colon X\to\PP^5$ maps $X$ onto a nondegenerate surface of degree (@def:graded-object) (@def:numerical-polarization) $10$ and factors through a smooth quadric hypersurface [@MMV24, Def. 3.1 and Thm. 1.1].
+2. Every classical @{term:def:nodal-enriques-surface} $X$ is a Reye congruence: $X$ has a Fano polarization (@def:numerical-polarization) $H$ whose morphism $\varphi_H\colon X\to\PP^5$ maps $X$ onto a nondegenerate surface of @{term:def:numerical-polarization/degree} $10$ and factors through a smooth quadric hypersurface [@MMV24, Def. 3.1 and Thm. 1.1].
 
 3. Let $S$ be the @{term:def:nodal-enriques-surface} of a quartic symmetroid $D\subset\PP^3$, let $X$ be the nodal quartic double solid ramified in $D$, and let $X^+$ be a small resolution of $X$.
    Let $\mathcal A_S\subset D^b(S)$ be the orthogonal subcategory of the completely orthogonal exceptional collection $\theset{\mathcal O_S(-F_i^+)}_{i=1}^{10}$, where $F_i^+$ is a multiple fiber of the $i$-th of the ten elliptic pencils on $S$.

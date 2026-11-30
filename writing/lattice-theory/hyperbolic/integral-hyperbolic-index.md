@@ -35,7 +35,7 @@ $$
 
 ::: {.proof}
 
-Tensor an @{term:def:lattice-split} with $\bQ$ and then $\bR$. The rational span of one @{term:def:orthogonal-complement/isotropic} vector in each integral @{term:def:hyperbolic-plane} is totally isotropic. A @{term:def:isotropic-subspace/totally-isotropic-subspace} of $L_{\bR}=V^+\perp V^-$ meets (@def:replete-full-meet) either @{term:def:definiteness/definite} summand trivially, so both projections from it are @{term:def:injective-map/injective}. Its dimension is at most $n_+$ and $n_-$. Nondegeneracy matters: a radical (@def:two-witnesses) is totally isotropic but contributes no sign to the signature.
+Tensor an @{term:def:lattice-split} with $\bQ$ and then $\bR$. The rational span of one @{term:def:orthogonal-complement/isotropic} vector in each integral @{term:def:hyperbolic-plane} is totally isotropic. A @{term:def:isotropic-subspace/totally-isotropic-subspace} of $L_{\bR}=V^+\perp V^-$ meets (@def:replete-full-meet) either @{term:def:definiteness/definite} summand trivially, so both projections from it are @{term:def:injective-map/injective}. Its dimension is at most $n_+$ and $n_-$. Nondegeneracy matters: a @{term:def:two-witnesses} is totally isotropic but contributes no sign to the signature.
 :::
 
 ## Radical reduction {#sec-hyperbolic-radical}
@@ -49,7 +49,7 @@ A splitting of $L/N$ lifts to a splitting of $L$ whose complement contains $N$.
 
 ::: {.proof}
 
-If $ax\in N$ for nonzero $a\in R$, then $ab(x,y)=0$ for every $y$, hence $x\in N$. The quotient is free because $R$ is a field or $\bZ$; choose a linear section. The radical (@def:two-witnesses) is perpendicular to the section, proving the first decomposition. Its quotient form has zero radical. A hyperbolic (@def:definiteness) summand of $L/N$ lifts along the section, and @prop:hyperbolic-summand-splits splits (@def:hyperbolic-plane) it in $L$. Conversely, the image of a hyperbolic summand in $L/N$ remains hyperbolic.
+If $ax\in N$ for nonzero $a\in R$, then $ab(x,y)=0$ for every $y$, hence $x\in N$. The quotient is free because $R$ is a field or $\bZ$; choose a linear section. The @{term:def:two-witnesses} is perpendicular to the section, proving the first decomposition. Its quotient form has zero radical. A hyperbolic (@def:definiteness) summand of $L/N$ lifts along the section, and @prop:hyperbolic-summand-splits splits (@def:hyperbolic-plane) it in $L$. Conversely, the image of a hyperbolic summand in $L/N$ remains hyperbolic.
 :::
 
 The zero module has index zero; the empty basis change has determinant one.

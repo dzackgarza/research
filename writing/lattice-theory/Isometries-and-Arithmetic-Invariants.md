@@ -46,7 +46,7 @@ I_L
 $$
 is @{term:def:exact-complex/exact}.
 
-If $L$ is even (@def:even-bilinear-form), $\bar{\varphi}$ preserves $A_{L,q}$ and defines $\rho_{L,q}\colon\Orth(L)\too\Orth(A_{L,q})$.
+If $L$ is @{term:def:even-lattice/even}, $\bar{\varphi}$ preserves $A_{L,q}$ and defines $\rho_{L,q}\colon\Orth(L)\too\Orth(A_{L,q})$.
 The forgetful monomorphism $j_q\colon\Orth(A_{L,q})\injects\Orth(A_L)$ satisfies $\rho_L=j_q\circ\rho_{L,q}$.
 Let $I_{L,q}\injects\Orth(A_{L,q})$ be the image subobject.
 Since $j_q$ is monic,
@@ -296,7 +296,7 @@ The subgroup fixing $\radic(M)$ pointwise is the inverse image of $\{\id_{\radic
 
 ::: {.proof}
 
-$M^{\mathrm{nd}}$ is the cokernel of the radical (@def:two-witnesses) and $s_M$ a section of it, by @def:nondegenerate-reduction and @thm:radical-splits; that $\rho_M\perp s_M$ is an isometry is the vanishing of every pairing involving $\radic(M)$ in @def:polarization.
+$M^{\mathrm{nd}}$ is the cokernel of the @{term:def:two-witnesses} and $s_M$ a section of it, by @def:nondegenerate-reduction and @thm:radical-splits; that $\rho_M\perp s_M$ is an isometry is the vanishing of every pairing involving $\radic(M)$ in @def:polarization.
 
 An isometry $g$ preserves the radical: if $x\in\radic(M)$ then $b(gx,y)=b(x,g^{-1}y)=0$ for all $y$, so $gx\in\radic(M)$.
 In the decomposition its matrix is therefore block upper triangular with entries $a=g|_{\radic(M)}$, $d$ the induced map on $M^{\mathrm{nd}}$ and $\varphi$ the remaining block, and $a$ is invertible because $g$ is.

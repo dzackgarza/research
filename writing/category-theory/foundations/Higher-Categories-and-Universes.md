@@ -25,7 +25,7 @@ B
 \mathcal U.
 \end{tikzcd}
 
-The universe fibration classifies these morphisms: base change (@def:module-base-change) induces an @{term:def:equivalence-of-objects} of @{term:def:higher-category/higher-categories}
+The universe fibration classifies these morphisms: @{term:def:module-base-change/base-change} induces an @{term:def:equivalence-of-objects} of @{term:def:higher-category/higher-categories}
 $$
 [B,\mcu]_{\mck}
 \simeq
@@ -96,7 +96,7 @@ Writing $B:=\operatorname{Dec}_{\mcu}(b)$ and $C:=\operatorname{Dec}_{\mcu}(c)$,
 $$
 G^{\sharp}:=\operatorname{Dec}_{\mcu}(G)\colon C\too B.
 $$
-Let $\mathcal M$ be a @{term:def:replete-subcategory/replete} class of $1$-cells in $\mcu$ that is stable under base change (@def:module-base-change).
+Let $\mathcal M$ be a @{term:def:replete-subcategory/replete} class of $1$-cells in $\mcu$ that is stable under @{term:def:module-base-change/base-change}.
 An @{term:def:family-classifier/mathcal-m--family-over-b} is a family $G\colon c\to b$ that belongs to $\mathcal M$.
 Write $\mathcal M(b)$ for the replete full higher subcategory of $\mcu_{/b}$ on the $\mathcal M$-families.
 
@@ -371,7 +371,7 @@ Iterating the same point and @{term:def:internal-hom} constructions defines all 
 
 Write $[x,y]^{(1)}_C:=[x,y]_C$ and, for a choice of parallel $k$-cells $u,v$ of $C$, write $[u,v]^{(k+1)}_C$ for the @{term:def:internal-hom} formed at the $k$-th stage of @def:cells.
 By construction the $n$-cells of $[u,v]^{(k)}_C$ are the $(n+k)$-cells of $C$ that are parallel over the chosen $u,v$; in particular its $0$-cells are the $k$-cells of $C$ between them.
-Passing from $C$ to a @{term:def:internal-hom} therefore lowers the dimension of every cell by one, and its adjoint (@def:adjoint-morphism) (@def:pairing-adjoints) direction is $B_{01}\dashv\Omega_{01}$ (@def:B01-construction).
+Passing from $C$ to a @{term:def:internal-hom} therefore lowers the dimension of every cell by one, and its @{term:def:adjoint-morphism/adjoint} (@def:pairing-adjoints) direction is $B_{01}\dashv\Omega_{01}$ (@def:B01-construction).
 :::
 
 ::: {.proof}
@@ -430,12 +430,12 @@ Assume the adjunctions
 $$
 \Pi_\infty\dashv i\dashv(-)^\simeq.
 $$
-The left adjoint (@def:pairing-adjoints)
+The @{term:def:pairing-adjoints}
 $$
 \Pi_\infty\colon\mathbf{Cat}_{\infty,\infty}\too\mcs
 $$
 is the @{term:def:core} obtained by inverting every morphism.
-The right adjoint (@def:pairing-adjoints) $C\mapsto C^\simeq$ is the core obtained by retaining every object and only the @{term:def:equivalence-of-objects/equivalences}&#32;[@Lur18c, Tags 01DQ and 02F5].
+The @{term:def:pairing-adjoints/right-adjoint} $C\mapsto C^\simeq$ is the core obtained by retaining every object and only the @{term:def:equivalence-of-objects/equivalences}&#32;[@Lur18c, Tags 01DQ and 02F5].
 :::
 
 ::: {.definition #def:bicomplete-cat-infinity title="Limits, loops, and suspensions" defines="loop object; $\Omega_xX$; $\Sigma A$; sigma-a|$\Sigma A$"}
@@ -478,7 +478,7 @@ Since the @{term:def:pullback-square/pushout} of $*\from\varnothing\to*$ is the 
 
 ::: {.example #ex:initial-terminal-cat title="The initial and terminal higher categories"}
 
-Closedness makes $-\times C$ a left adjoint (@def:pairing-adjoints), so it preserves colimits and in particular the @{term:def:initial-terminal/initial-object}:
+Closedness makes $-\times C$ a @{term:def:pairing-adjoints}, so it preserves colimits and in particular the @{term:def:initial-terminal/initial-object}:
 $$
 \varnothing\times C\simeq\varnothing,
 \qquad
@@ -508,7 +508,7 @@ $$
 \qquad
 (X;x_0,x_1)\longmapsto[x_0,x_1]_X.
 $$
-Assume that $\Omega_{01}$ has a left adjoint (@def:pairing-adjoints)
+Assume that $\Omega_{01}$ has a @{term:def:pairing-adjoints}
 $$
 B_{01}\dashv\Omega_{01}.
 $$
@@ -671,7 +671,7 @@ Assume
 $$
 \tau_{\leq n}\dashv\iota_n.
 $$
-If $\iota_n$ also has a right adjoint (@def:pairing-adjoints), write
+If $\iota_n$ also has a @{term:def:pairing-adjoints/right-adjoint}, write
 $$
 \iota_n\dashv\tau_{\leq n}^{\mathrm R}.
 $$

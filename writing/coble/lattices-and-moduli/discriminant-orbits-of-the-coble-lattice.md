@@ -297,7 +297,7 @@ the added term counting the $G$-orbits that are unions of exactly two $H$-orbits
 
 ::: {.proof}
 
-The target (@def:codomain-of-a-map) of $\chi$ is abelian, so $\chi$ is constant on conjugacy classes, conjugates of $\Stab_G(x)$ have the same image, and "$\Stab_G(x)\subseteq H$" is a property of the @{term:def:group-orbit/orbit}.
+The @{term:def:codomain-of-a-map/target} of $\chi$ is abelian, so $\chi$ is constant on conjugacy classes, conjugates of $\Stab_G(x)$ have the same image, and "$\Stab_G(x)\subseteq H$" is a property of the @{term:def:group-orbit/orbit}.
 
 Since $\chi$ is surjective, choose $\sigma\in G$ with $\chi(\sigma)=-1$; then $G = H\cup\sigma H$.
 Suppose first that $s\in\Stab_G(x)$ has $\chi(s)=-1$; then $\chi(\sigma s^{-1}) = (-1)(-1) = +1$, so $\sigma s^{-1}\in H$ and $\sigma x = (\sigma s^{-1})sx = (\sigma s^{-1})x\in Hx$, whence $Gx = Hx\cup H\sigma x = Hx$. Conversely if $Gx = Hx$ then $\sigma x\in Hx$, say $\sigma x = hx$ with $h\in H$, and $h^{-1}\sigma\in\Stab_G(x)$ has $\chi = (-1)(-1) = -1$.
@@ -328,7 +328,7 @@ Now $\latI_{1,8}$ has a unit vector $v$, and $v\perp x$, so $s_v$ fixes $x$ whil
 
 ::: {.proposition #prop:tco-no-hyperbolic-plane title="$T_\Co$ contains no copy of $U$"}
 
-Every value of $\beta_{T_\Co}$ is even (@def:even-bilinear-form). Hence $T_\Co$ contains no sublattice isometric to $U$, and
+Every value of $\beta_{T_\Co}$ is @{term:def:even-bilinear-form/even}. Hence $T_\Co$ contains no sublattice isometric to $U$, and
 @thm:eichler-criterion does not apply to $T_\Co$: the lattice is even, so the evenness hypothesis of that criterion holds, and what fails is its splitting hypothesis.
 :::
 
@@ -357,7 +357,7 @@ This is the same obstruction that @prop:tco-no-hyperbolic-plane records for $T_\
 Let $T$ be $T_\En = U\perp U(2)\perp E_8(2)$ or $T_\Co = B(2)$ with $B = U\perp U\perp \I_{0,7}$, and let $v$ be a @{term:def:primitive-embedding/primitive} @{term:def:orthogonal-complement/isotropic} vector: the @{term:def:isotropic-basis-hyperbolic-plane/isotropic-basis} (@def:based-module) vector of a hyperbolic summand in either case.
 Then the cusp lattice $v^{\perp T}/\generators{v}$ is
 
-1. for $T_\En$, $U(2)\oplus E_8(2)$: rank $10$, determinant $-2^{10}$, signature $(1,9)$, even (@def:even-bilinear-form) $2$-elementary with invariants $(r,a,\delta) = (10,10,0)$;
+1. for $T_\En$, $U(2)\oplus E_8(2)$: rank $10$, determinant $-2^{10}$, signature $(1,9)$, @{term:def:even-lattice/even} $2$-elementary with invariants $(r,a,\delta) = (10,10,0)$;
 2. for $T_\Co$, $U(2)\oplus\generators{-2}^{7} = \I_{1,8}(2)$: rank $9$, determinant $2^{9}$, signature $(1,8)$, even $2$-elementary with invariants $(r,a,\delta) = (9,9,1)$.
 :::
 

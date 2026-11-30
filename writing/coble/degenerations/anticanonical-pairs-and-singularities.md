@@ -46,7 +46,7 @@ $$
 $$
 where $(\bar V,\bar D)$ is a smooth toric surface with its toric boundary, $V'\to V$ is a sequence of corner blowups at nodes of $D$, and $V'\to\bar V$ is the contraction of the exceptional curves of a sequence of interior blowups at smooth points of the boundary. The boundary on the corner blowup is the reduced inverse image; on an interior blowup it is the @{term:def:strict-transform}&#32;[@AE22, §6.1].
 
-The diagram gives a birational map $V\dashrightarrow\bar V$ through their common model $V'$. The intermediate $V'$ need not be toric: its map to the toric surface contracts curves created by interior blowups. Thus “@{term:def:toric-model-anticanonical}” names the toric target (@def:globular-boundary) of the diagram, rather than every surface in it [@AE22, §6.1].
+The diagram gives a birational map $V\dashrightarrow\bar V$ through their common model $V'$. The intermediate $V'$ need not be toric: its map to the toric surface contracts curves created by interior blowups. Thus “@{term:def:toric-model-anticanonical}” names the toric @{term:def:codomain-of-a-map/target} of the diagram, rather than every surface in it [@AE22, §6.1].
 :::
 
 ::: {.theorem #thm:anticanonical-toric-model title="Existence of toric models"}

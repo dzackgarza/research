@@ -268,7 +268,7 @@ $$
 $$
 for the moduli space of such curves, the quotient being taken in the sense of geometric invariant theory [@YZZ25 §2.1].
 Let $\wh X$ be the double cover of $\PP^2$ branched along $Z$, let $X$ be its @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} --- a K3 surface --- and let $H\in\Pic(X)$ be the pullback of the line class, so $H^2 = 2$.
-The exceptional curves of $X\to\wh X$ span a copy $L\iscontainedin\Pic(X)$ of the root lattice $R$, with the exceptional classes as a base (@def:root-system-base) $\Delta$.
+The exceptional curves of $X\to\wh X$ span a copy $L\iscontainedin\Pic(X)$ of the root lattice $R$, with the exceptional classes as a @{term:def:root-system-base/base} $\Delta$.
 Write $P$ for the @{term:def:primitive-embedding/primitive} hull of $\generators H\oplus L$ in $H^2(X;\ZZ)$ and $Q \definedas P^{\perp H^2(X;\ZZ)}$, of @{term:def:signature/signatures} $(1,\rank R)$ and $(2, 19 - \rank R)$ [@YZZ25 §2.3].
 For a general member of $\mcv_T$ one has $\Pic(X) = P$ [@YZZ25 §3.3].
 :::
@@ -675,7 +675,7 @@ the last equality because $S$ is smooth and a section over a dense open set of a
 
 *The Hirzebruch surfaces.* Let $F_n$ be the ruled surface $\PP\qty(\OO_{\PP^1}\oplus\OO_{\PP^1}(n))$ over $\PP^1$ with $n\neq1$, with cotangent sequence
 $$0\too f^*\Omega^1_{\PP^1}\too\Omega^1_{F_n}\too\Omega^1_{F_n/\PP^1}\too0 .$$
-A surjection onto a sheaf with no sections says nothing about the source (@def:globular-boundary), so the argument goes through the **filtration** of $\operatorname{Sym}^m\Omega^1_{F_n}$ induced by this extension: its graded pieces are
+A surjection onto a sheaf with no sections says nothing about the @{term:def:codomain-of-a-map/source}, so the argument goes through the **filtration** of $\operatorname{Sym}^m\Omega^1_{F_n}$ induced by this extension: its graded pieces are
 $$\operatorname{Sym}^k\qty(f^*\Omega^1_{\PP^1})\tensor\operatorname{Sym}^{m-k}\qty(\Omega^1_{F_n/\PP^1}),\qquad k=0,1,\dots,m .$$
 On a fibre $F\cong\PP^1$ one has $f^*\Omega^1_{\PP^1}|_F=\OO$ and $\Omega^1_{F_n/\PP^1}|_F=\Omega^1_F=\OO(-2)$, so the $k$-th piece restricts to $\OO(-2(m-k))$:
 
@@ -2632,7 +2632,7 @@ Let $\iota\colon X\to S=X/\iota$ be the Coble cover, with $X$ a $\mathrm{K3}$ su
 ::: {.proof}
 1. $h^1(\Theta_X)=20$ for a $\mathrm{K3}$ surface; $H^2(X,\CC)=M_\CC\oplus(T_\Co)_\CC$ with $\rank M=11$, and the period plane $\Pi$ is a positive $2$-plane inside $(T_\Co)_\RR$, so $H^{1,1}(X)$ has dimension $20$ and splits as $M_\CC$ of dimension $11$ and $\Pi^{\perp}\intersect(T_\Co)_\RR$ of dimension $11-2=9$; since $\iota$ acts as $-1$ on $T_\Co$, the anti-invariant part is the second summand. The contraction $\Theta_X\iso\Omega^1_X$ sends $w$ to $\iota_w\omega$, and $\alpha_{\iota_*w}=\iota^*\iota_w\omega=-\iota_w\iota^*\omega=-\iota^*\alpha_w$ because $\iota^*\omega=-\omega$; so the invariant part of $H^1(\Theta_X)$ is the anti-invariant part of $H^{1,1}$.
 2. $\chi(\Theta_S)=(7K_S^2-5e(S))/6$ is Riemann--Roch: with $c_1(\Theta_S)=-K_S$ and $c_2(\Theta_S)=e(S)$, the Chern character and Todd class give $\chi=(K_S^2-2e(S))/2+K_S^2/2+(K_S^2+e(S))/6$, which is that expression; for $\PP^2$ it gives $8=h^0(\Theta_{\PP^2})$, so the form is right. Then $K_S^2=9-10=-1$ and $e(S)=3+10=13$ give $-12$, and the two vanishing cohomology @{term:def:group/groups} give $h^1=12$.
-3. Passing to the quotient is compatible with base change (@def:module-base-change) for a finite group, so a family of $\mathrm{K3}$ surfaces with a fibrewise involution has a quotient family and the map exists; the dimensions of 1. and 2. give the rest, and $\mathrm{Def}(S)$ is that $\Ext^1$ by the deformation--obstruction sequence, unobstructed because $h^2(\Theta_S)=0$.
+3. Passing to the quotient is compatible with @{term:def:module-base-change/base-change} for a finite group, so a family of $\mathrm{K3}$ surfaces with a fibrewise involution has a quotient family and the map exists; the dimensions of 1. and 2. give the rest, and $\mathrm{Def}(S)$ is that $\Ext^1$ by the deformation--obstruction sequence, unobstructed because $h^2(\Theta_S)=0$.
 :::
 
 ### The transfer at the level of the stacks

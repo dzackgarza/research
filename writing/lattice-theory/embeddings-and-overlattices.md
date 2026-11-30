@@ -8,7 +8,7 @@ Throughout, $S$, $T$, and $L$ denote nondegenerate integral lattices. The notati
 ::: {.definition #def:saturation title="Saturation" defines="saturation; saturated; $\Sat_L(\iota)$; saturations|saturations"}
 
 Let $\iota\colon S\injects L$ be a morphism of lattices, let
-$\iota_\QQ\colon S_\QQ\injects L_\QQ$ be its base change (@def:module-base-change) along $\ZZ\to\QQ$, and let
+$\iota_\QQ\colon S_\QQ\injects L_\QQ$ be its @{term:def:module-base-change/base-change} along $\ZZ\to\QQ$, and let
 $j_L\colon L\to L_\QQ$ be the canonical map.
 The @{term:def:saturation} of $\iota$ is the @{term:def:pullback-square} in $\ZZ\text{-}\mathbf{Mod}$
 
@@ -95,7 +95,7 @@ M_1 \arrow[rr,"\varphi"'] && M_2
 
 commutes.
 
-For a fixed target (@def:codomain-of-a-map) $L$, write
+For a fixed @{term:def:codomain-of-a-map/target} $L$, write
 $\Emb(S,L)\definedas\operatorname{PrimEmb}(S,L)$ for the set of primitive embedding morphisms.
 Postcomposition by $\Orth(L)$ gives the fixed-target @{term:def:isomorphism-of-objects/isomorphism} classes
 $\Orth(L)\backslash\Emb(S,L)$.
@@ -121,7 +121,7 @@ Since $\iota_\QQ\colon S_\QQ\isoto L_\QQ$, its inverse induces
 $\lambda_\iota\colon L\injects S^\#$ with $\lambda_\iota\circ\iota=\iota_S$.
 Functoriality of the bilinear cokernel gives
 $\bar{\lambda}_\iota\colon(H_\iota,0)\injects A_S$.
-If $S$ is even (@def:even-bilinear-form), $L$ is even exactly when this refines to
+If $S$ is @{term:def:even-lattice/even}, $L$ is even exactly when this refines to
 $\bar{\lambda}_{\iota,q}\colon(H_\iota,0)\injects A_{S,q}$.
 :::
 
@@ -219,7 +219,7 @@ Equivariance under $\Orth(S)$ follows from functoriality of $S\mapsto(S^\#,A_S,q
 
 ::: {.construction #cons:embedding-gluing-data title="Gluing data of a primitive embedding" defines="gluing data; $h_{S,q}$; $h_{T,q}$; $\gamma_q$"}
 
-For the @{term:cons:embedding-gluing-data}, let $\iota_S\colon S\injects L$ be a @{term:def:primitive-embedding/primitive-embedding} of even (@def:even-bilinear-form) lattices with $L$ even, and let
+For the @{term:cons:embedding-gluing-data}, let $\iota_S\colon S\injects L$ be a @{term:def:primitive-embedding/primitive-embedding} of @{term:def:even-lattice/even} lattices with $L$ even, and let
 $\iota_T\colon T\injects L$ represent its orthogonal complement.
 Then $j\definedas\iota_S\perp\iota_T\colon S\perp T\injects L$ is an even @{term:def:overlattice}, with @{term:def:kernel-cokernel/cokernel} sequence
 $$
@@ -377,7 +377,7 @@ If $L$ is unimodular, then $S^{\perp L}$ is unimodular.
 
 ::: {.proof}
 
-Let $\beta_S^\sharp\colon S\isoto S^\vee$ be the adjoint (@def:adjoint-morphism) @{term:def:isomorphism-of-objects/isomorphism} of the @{term:def:unimodular/unimodular-lattice} $S$, and let
+Let $\beta_S^\sharp\colon S\isoto S^\vee$ be the @{term:def:adjoint-morphism/adjoint} @{term:def:isomorphism-of-objects/isomorphism} of the @{term:def:unimodular/unimodular-lattice} $S$, and let
 $\iota^\vee\colon L^\vee\to S^\vee$ be restriction along $\iota$.
 Define
 $$
@@ -441,7 +441,7 @@ The sublattice $P\definedas\generators{e, w}$ has Gram matrix $\begin{bmatrix}0 
 The isometry type of $P$ is governed by the parity of $k = w^2$: the Gram matrix $\begin{bmatrix}0 & 1\\ 1 & k\end{bmatrix}$ gives $P\cong U$ when $k$ is even and $P\cong\latI_{1, 1}$ (the odd rank-$2$ unimodular @{term:not:reflection-groups-sign-convention}) when $k$ is odd.
 We adjust $w$ within its coset to realize the parity dictated by $L$; note that adding to $w$ any vector of $\generators{e}^{\perp L}$ preserves $\beta_L(e, w) = 1$.
 
-If $L$ is even (@def:even-bilinear-form) then $k = w^2$ is even; replacing $w$ by $w - \tfrac{k}{2}e$ (and $e\in\generators{e}^{\perp L}$ since $e^2 = 0$) leaves $\beta_L(e, w) = 1$ unchanged and makes $w^2 = 0$, so $P\cong U$.
+If $L$ is @{term:def:even-lattice/even} then $k = w^2$ is even; replacing $w$ by $w - \tfrac{k}{2}e$ (and $e\in\generators{e}^{\perp L}$ since $e^2 = 0$) leaves $\beta_L(e, w) = 1$ unchanged and makes $w^2 = 0$, so $P\cong U$.
 
 If $L$ is odd we arrange $w^2$ to be odd, so that $P\cong\latI_{1, 1}$.
 Every $x\in L$ satisfies $x - \beta_L(e, x)\,w\in\generators{e}^{\perp L}$, so $L = \generators{e}^{\perp L} + \ZZ w$.
@@ -459,12 +459,12 @@ Since $P$ is unimodular, @prop:unimodular-splits gives $L\cong P\oplus P^{\perp 
 An @{term:def:even-lattice/even} lattice $L'$ is @{term:def:maximal-lattice/maximal} if $A_{L',q}$ has no nonzero @{term:def:orthogonal-complement/isotropic} quadratic @{term:def:subobject-relation}
 $(H,0)\injects A_{L',q}$.
 A maximal @{term:def:overlattice} of $L$ is an even overlattice morphism
-$\iota\colon L\injects L'$ whose target (@def:codomain-of-a-map) is maximal.
+$\iota\colon L\injects L'$ whose @{term:def:codomain-of-a-map/target} is maximal.
 :::
 
 ::: {.lemma #lem:maximal-overlattice-exists}
 
-Every @{term:def:even-lattice/even} lattice admits a maximal (@def:maximal-lattice) @{term:def:overlattice}.
+Every @{term:def:even-lattice/even} lattice admits a @{term:def:maximal-lattice/maximal} @{term:def:overlattice}.
 A @{term:def:unimodular/unimodular-lattice} is maximal.
 :::
 
@@ -484,14 +484,14 @@ For a @{term:def:unimodular/unimodular-lattice} $A_{L,q}=0$, so the zero subobje
 
 ::: {.definition #def:split-maximal title="Maximal lattices with two hyperbolic summands" defines="split maximal; $U^{\oplus2}$-decomposable; u-oplus2--decomposable|$U^{\oplus2}$-decomposable"}
 
-A maximal (@def:maximal-lattice) lattice $L'$ of @{term:def:signature} $(2,n)$ is @{term:def:split-maximal/u-oplus2--decomposable} if
+A @{term:def:maximal-lattice/maximal} lattice $L'$ of @{term:def:signature} $(2,n)$ is @{term:def:split-maximal/u-oplus2--decomposable} if
 $U^{\oplus2}\oplus L_0\isoto L'$ for some lattice $L_0$.
 Dawes uses the term @{term:def:split-maximal} for this decomposition hypothesis [@Daw22 §3.1].
 :::
 
 ::: {.theorem #thm:maximal-splits-for-large-n title="Maximal lattices of signature $(2,n)$ are $U^{\oplus2}$-decomposable for $n\geq5$"}
 
-Every maximal (@def:maximal-lattice) lattice of @{term:def:signature} $(2,n)$ with $n\geq5$ is $U^{\oplus2}$-decomposable.
+Every @{term:def:maximal-lattice/maximal} lattice of @{term:def:signature} $(2,n)$ with $n\geq5$ is $U^{\oplus2}$-decomposable.
 :::
 
 ::: {.proof}
@@ -502,7 +502,7 @@ Attwell-Duval; for smaller $n$, see also [@Nik80 Cor. 1.13.5].
 
 ::: {.theorem #thm:split-maximal-isotropic-transitivity title="Isotropic transitivity for an even maximal $U^{\oplus2}$-decomposable lattice"}
 
-Let $L'$ be an *even* (@def:form-axioms) maximal (@def:maximal-lattice) $U^{\oplus2}$-decomposable lattice of @{term:def:signature} $(2,n)$.
+Let $L'$ be an *even* (@def:form-axioms) @{term:def:maximal-lattice/maximal} $U^{\oplus2}$-decomposable lattice of @{term:def:signature} $(2,n)$.
 
 1. For any $x,y\in L'^{\mathrm{prim}}[0]$ there exists
    $\tau(x,y)\in\Orth^+(L')$ with $\tau(x,y)x=y$; hence $\Orth^+(L')$ acts
@@ -799,7 +799,7 @@ Unimodularity of $L$ gives an isometry $A_{S,q}\isoto A_{T,q}(-1)$.
 The @{term:def:signature} of $T$ together with $A_{T,q}$ is therefore fixed, so $T$ belongs to a fixed genus; that genus contains finitely many integral isometry classes.
 
 For each such $T$, the set $\operatorname{Iso}\qty{A_{S,q},A_{T,q}(-1)}$ is finite because the discriminant modules $A_S^\sharp$ and $A_T^\sharp$ have finite cardinality.
-Nikulin's @{term:def:equivalence-relation} on these @{term:cons:embedding-gluing-data} is induced by isometries of the target (@def:codomain-of-a-map) and complement [@Nik80, Prop. 1.15.1].
+Nikulin's @{term:def:equivalence-relation} on these @{term:cons:embedding-gluing-data} is induced by isometries of the @{term:def:codomain-of-a-map/target} and complement [@Nik80, Prop. 1.15.1].
 Hence only finitely many $\Orth(L)$-orbits of @{term:def:primitive-embedding/primitive-embeddings} occur.
 :::
 

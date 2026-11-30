@@ -47,7 +47,7 @@ Let $(W,S)$ be irreducible, so that its @{term:def:coxeter-diagram/coxeter-graph
 $W$ is finite if and only if $b$ is @{term:def:definiteness/negative-definite}, and in that case $W$ is a finite @{term:def:reflection-group}&#32;[@Hum90, §6.4].
 Such a system is spherical (elliptic), in the sense of @def:coxeter-system-type.
 
-If $b$ is negative semidefinite and degenerate, its radical (@def:two-witnesses) has rank exactly $1$ [@Hum90, §2.6], so the @{term:def:signature} is $(0,n-1,1)$ and $b$ is parabolic in the sense of @def:definiteness.
+If $b$ is negative semidefinite and degenerate, its @{term:def:two-witnesses} has rank exactly $1$ [@Hum90, §2.6], so the @{term:def:signature} is $(0,n-1,1)$ and $b$ is parabolic in the sense of @def:definiteness.
 Such a system is euclidean (parabolic), in the sense of @def:euclidean-coxeter-system.
 
 Otherwise $b$ takes both signs.
@@ -104,7 +104,7 @@ The condition on $C$ is a further restriction, and the two classes differ: @{ter
 ::: {.proposition #prop:hyperbolic-covolume title="Covolume"}
 
 Give the homogeneous space $O(V,b)/W$ the measure induced by the Haar measure of the @{term:def:real-lie-group} $O(V,b)$.
-That measure is finite exactly when $b$ is @{term:def:definiteness/negative-definite}, in which case $W$ is finite, or when $(W,S)$ is a @{term:def:hyperbolic-coxeter/hyperbolic-coxeter-system} in the sense of @def:hyperbolic-coxeter, the condition on the cone (@def:closed-cone) $C$ included [@Hum90, §6.8].
+That measure is finite exactly when $b$ is @{term:def:definiteness/negative-definite}, in which case $W$ is finite, or when $(W,S)$ is a @{term:def:hyperbolic-coxeter/hyperbolic-coxeter-system} in the sense of @def:hyperbolic-coxeter, the condition on the @{term:def:closed-cone/cone} $C$ included [@Hum90, §6.8].
 
 When $b$ has @{term:def:signature} $(1,n-1,0)$, one component of $\{\lambda\in V\mid b(\lambda,\lambda)=2\}$ is a model of hyperbolic space of dimension $n-1$ [@Hum90, §6.8].
 :::

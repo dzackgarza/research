@@ -13,7 +13,7 @@ For $R$ a Dedekind domain, the lattice category $\mathbf{Lat}_R$ of @def:lattice
 ::: {.proposition #prop:form-morphism-injective title="Kernels of form-preserving maps"}
 
 Let $f\colon(M,b_M)\to(N,b_N)$ be a morphism of $\mathcal B_{R,W}$.
-Then $\ker f\iscontainedin\ker b_M^{\sharp}$, with $b_M^{\sharp}$ the adjoint (@def:adjoint-morphism) map of @def:polarization.
+Then $\ker f\iscontainedin\ker b_M^{\sharp}$, with $b_M^{\sharp}$ the @{term:def:adjoint-morphism/adjoint} map of @def:polarization.
 If $b_M$ is nondegenerate then $f$ is @{term:def:injective-map/injective}.
 In particular every morphism of $\mathbf{Lat}_R^{\mathrm{nd}}$ is injective, hence a monomorphism.
 :::
@@ -84,8 +84,8 @@ So there is exactly one morphism out of $(0,0)$ into any object, and the pair is
 ::: {.proposition #prop:summand-functor-no-right-adjoint title="Adjoints of orthogonal sum with a fixed object"}
 
 Let $M=(M,b_M)$ be an object of $\mathcal B_{R,W}$ with $b_M\neq0$ and let $F_M=-\perp M$ be the functor of @def:hyperbolic-stabilization.
-Then $F_M$ does not preserve the @{term:def:initial-terminal/initial-object}, so $F_M$ is neither a left adjoint (@def:pairing-adjoints) nor an @{term:def:equivalence-of-objects}.
-For $R$ a Dedekind domain and $M$ an $R$-lattice the same holds for $F_M$ on $\mathbf{Lat}_R$; in particular the @{term:def:hyperbolic-stabilization/hyperbolic-stabilization} $S=F_{H(R)}$ has no right adjoint (@def:pairing-adjoints).
+Then $F_M$ does not preserve the @{term:def:initial-terminal/initial-object}, so $F_M$ is neither a @{term:def:pairing-adjoints} nor an @{term:def:equivalence-of-objects}.
+For $R$ a Dedekind domain and $M$ an $R$-lattice the same holds for $F_M$ on $\mathbf{Lat}_R$; in particular the @{term:def:hyperbolic-stabilization/hyperbolic-stabilization} $S=F_{H(R)}$ has no @{term:def:pairing-adjoints/right-adjoint}.
 :::
 
 ::: {.proof}

@@ -208,7 +208,7 @@ $\pi^*B=2R$. The map $q$ is étale and $q^*R_Z=R$
 [@AEGS25, §2.1], so $K_X=q^*K_Z$ and the second covering equality
 follows. On $Y$, $K_Y=(-2,-2)$ and $B=(4,4)$; hence
 $K_Y+(1+\epsilon)B/2=(2\epsilon,2\epsilon)$ has square $8\epsilon^2$.
-@{term:def:pullback-square/initial-pullback} multiplies intersections by the degree (@def:graded-object) of the cover, which
+@{term:def:pullback-square/initial-pullback} multiplies intersections by the degree of the cover, which
 gives the remaining equalities.
 :::
 

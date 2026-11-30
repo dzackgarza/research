@@ -200,7 +200,7 @@ $$
 \definedas
 \theset{(o_b)_{b\in O}\st o_b\in\operatorname{Or}^+_b,\ \gamma^*o_{\gamma(0)}=o_{\gamma(1)}\text{ for every path }\gamma\text{ in }O}.
 $$
-The sheaf $\operatorname{Or}^-_{\bL}$ of @{term:def:free-module-orientation/orientation} (@def:orientation-sheaf) classes of maximal (@def:maximal-lattice) negative-definite subspaces is $\operatorname{Or}^+$ of $(\bL,-\beta)$.
+The sheaf $\operatorname{Or}^-_{\bL}$ of @{term:def:free-module-orientation/orientation} (@def:orientation-sheaf) classes of maximal negative-definite subspaces is $\operatorname{Or}^+$ of $(\bL,-\beta)$.
 :::
 
 ::: {.proposition #prop:orientation-sheaf-section title="Monodromy lies in $\Orth^+$ exactly when $\operatorname{Or}^+_{\bL}$ has a global section"}
@@ -217,7 +217,7 @@ The same statements hold for $\Orth^+(\bL_s(-1))$ and $\operatorname{Or}^-_{\bL}
 ::: {.proof}
 
 Since $B$ is arcwise connected, a global section $(o_b)$ is determined by $o_s$, through $o_b=\gamma^*o_s$ for any @{term:def:path-connectedness} $\gamma$ from $s$ to $b$.
-A class $o_s\in\operatorname{Or}^+_s$ extends to a global section exactly when $\gamma^*o_s$ depends only on the endpoint of $\gamma$, that is, when every loop (@def:based-loop) $\gamma$ at $s$ has $\gamma^*o_s=o_s$.
+A class $o_s\in\operatorname{Or}^+_s$ extends to a global section exactly when $\gamma^*o_s$ depends only on the endpoint of $\gamma$, that is, when every @{term:def:based-loop} $\gamma$ at $s$ has $\gamma^*o_s=o_s$.
 The transport along a loop of class $\gamma$ is $\rho(\gamma)\in\Orth(\bL_s)$, and it fixes $o_s$ exactly when $\rho(\gamma)\in\Orth^+(\bL_s)$, by @prop:spinor-norm-orientation-classes (4).
 The condition does not depend on which of the two classes $o_s$ is chosen.
 The sheaf $\operatorname{Or}^-_{\bL}$ is $\operatorname{Or}^+$ of $(\bL,-\beta)$, whose @{term:def:stalk/stalk} at $s$ is the twist $\bL_s(-1)$ of @def:form-twist.
@@ -273,7 +273,7 @@ of $L_\RR$, so that $R_0=H^{m,m}\cap L_\RR$; only finitely many are nonzero.
 $$
 W^{\mathrm{odd}}_F\definedas\bigoplus_{j\text{ odd}}R_j
 $$
-is a subspace of maximal (@def:maximal-lattice) dimension among those on which $\epsilon Q$ is @{term:def:definiteness/positive-definite}, and
+is a subspace of maximal dimension among those on which $\epsilon Q$ is @{term:def:definiteness/positive-definite}, and
 $$
 W^{\mathrm{ev}}_F\definedas\bigoplus_{j\text{ even}}R_j
 $$
@@ -498,7 +498,7 @@ $$
 F^p\mathcal H^k_{\mathrm{prim}}\definedas F^p\mathcal H^k\cap\qty{\bV^k_{\mathrm{prim}}\tensor_\ZZ\OO_B}
 $$
 is a holomorphic subbundle of $\bV^k_{\mathrm{prim}}\tensor_\ZZ\OO_B$.
-The connection (@def:calculus-connection) $\nabla$ preserves the flat subbundle $\bV^k_{\mathrm{prim}}\tensor_\ZZ\OO_B$, so condition (2) of @def:polarized-integral-vhs for $F^\bullet\mathcal H^k_{\mathrm{prim}}$ follows from the inclusion $\nabla F^p\mathcal H^k\iscontainedin F^{p-1}\mathcal H^k\tensor\Omega_B$.
+The @{term:def:calculus-connection} $\nabla$ preserves the flat subbundle $\bV^k_{\mathrm{prim}}\tensor_\ZZ\OO_B$, so condition (2) of @def:polarized-integral-vhs for $F^\bullet\mathcal H^k_{\mathrm{prim}}$ follows from the inclusion $\nabla F^p\mathcal H^k\iscontainedin F^{p-1}\mathcal H^k\tensor\Omega_B$.
 Condition (1) is the pair of Hodge--Riemann bilinear relations for the @{term:def:primitive-cohomology} of each fibre [@Voi07a, Theorem 6.32, §7.1.2].
 :::
 
@@ -803,7 +803,7 @@ for the space of invariants.
 
 A flat global section $e$ of $\bL\tensor\CC$ is a global section of the local system $\bL\tensor_\ZZ\underline\CC_B$.
 For a @{term:def:path-connectedness} $\gamma$ from $s$ to $b$, the @{term:def:pullback-square} of $e$ is a section of $\gamma^{-1}\qty{\bL\tensor\underline\CC}$ over $[0,1]$, so $e(b)=\gamma^*e(s)$.
-Hence $e$ is determined by $e(s)$, and $e(s)$ is fixed by the transport along every loop (@def:based-loop) at $s$.
+Hence $e$ is determined by $e(s)$, and $e(s)$ is fixed by the transport along every @{term:def:based-loop} at $s$.
 Conversely, for $v\in L_\CC^\rho$ the vector $\gamma^*v\in\bL_b\tensor\CC$ does not depend on the path $\gamma$ from $s$ to $b$, and $b\mapsto\gamma^*v$ is a global section, because on a simply connected open set on which $\bL$ is constant the transport is the identification of the @{term:def:stalk/stalks}.
 This proves (1).
 
@@ -898,7 +898,7 @@ $$
 ::: {.proof}
 
 Let $M$ be the @{term:def:algebraic-monodromy-group} (@def:k3-moduli-functors) and let $H\iscontainedin M\cap\MT(V)$ be an algebraic subgroup of finite index in $M$, which exists by @thm:mumford-tate-contains-monodromy.
-The map $\Gamma/\qty{\Gamma\cap H(\QQ)}\to M(\overline\QQ)/H(\overline\QQ)$ is @{term:def:injective-map/injective} and its target (@def:globular-boundary) is finite, so $\Gamma\cap H(\QQ)$ has finite index in $\Gamma$; it is contained in $\Gamma'$.
+The map $\Gamma/\qty{\Gamma\cap H(\QQ)}\to M(\overline\QQ)/H(\overline\QQ)$ is @{term:def:injective-map/injective} and its @{term:def:codomain-of-a-map/target} is finite, so $\Gamma\cap H(\QQ)$ has finite index in $\Gamma$; it is contained in $\Gamma'$.
 This proves (1), and (2) is @prop:mumford-tate-sub-hodge-structures.
 
 For (3), let $h\in H^2(X_t,\ZZ)$ be the class of the polarization (@def:polarization-functors).

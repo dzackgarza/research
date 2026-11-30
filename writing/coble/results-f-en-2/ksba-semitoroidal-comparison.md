@@ -33,7 +33,7 @@ This gives a family of @{term:def:ksba-compactification/ksba-stable-pairs} over 
 
 It remains to show that $\normalize{B}\to\ksbacpt{\fentwo}$ is finite.
 By @prop:enriques-semifan-coarsening(1,2), it suffices to show that the @{term:def:maximal-cone-of-fan/maximal-cones} of the coarsening $\semifan{G}_k$ are the maximal cones of $\semifan{F}_k$.
-If the coarsening were strict, a codimension-one cone (@def:closed-cone) of some $\semifan{F}_k$ would parametrize a $1$-dimensional family of pairs $(X, \eps R)$ that are not @{term:def:maximally-degenerate-family/maximally-degenerate}, whose Enriques quotients $(Z, \eps R_Z)$ have the maximal number of double curves.
+If the coarsening were strict, a codimension-one @{term:def:closed-cone/cone} of some $\semifan{F}_k$ would parametrize a $1$-dimensional family of pairs $(X, \eps R)$ that are not @{term:def:maximally-degenerate-family/maximally-degenerate}, whose Enriques quotients $(Z, \eps R_Z)$ have the maximal number of double curves.
 This contradicts @prop:enriques-semifan-coarsening(3).
 The toroidal and strictly semitoroidal cusps are given by [@AEGS25, Lem. 5.7].
 :::

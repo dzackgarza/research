@@ -36,7 +36,7 @@ b^r\colon B&\longrightarrow\Hom_R(A,W),
 $$
 Here the symbols in parentheses designate @{term:def:dualizable-object/evaluation} of the original pairing; these two curried morphisms are morphisms in $R\text{-}\mathbf{Mod}$.
 
-The *left radical (@def:two-witnesses)*, @{term:def:pairing-adjoints/right-radical}, @{term:def:pairing-adjoints/left-coradical}, and @{term:def:pairing-adjoints/right-coradical} are the @{term:def:kernel-cokernel/kernels} and @{term:def:kernel-cokernel/cokernels} in the complete @{term:def:exact-complex/exact} sequences
+The @{term:def:pairing-adjoints/left-radical}, @{term:def:pairing-adjoints/right-radical}, @{term:def:pairing-adjoints/left-coradical}, and @{term:def:pairing-adjoints/right-coradical} are the @{term:def:kernel-cokernel/kernels} and @{term:def:kernel-cokernel/cokernels} in the complete @{term:def:exact-complex/exact} sequences
 $$
 \begin{aligned}
 0&\too\radic_\ell(b)\too A\xrightarrow{b^\ell}\Hom_R(B,W)
@@ -60,12 +60,12 @@ is @{term:def:polarization/perfect} for every @{term:def:finitely-generated-proj
 :::
 
 ::: {.proof}
-@{term:def:finitely-generated-projective-module/initial-finitely-generated-projective} modules are @{term:def:dualizable-object} by @prop:projective-dualizable, and the @{term:def:dualizable-object/evaluation} morphism $B\longrightarrow B^{\vee\vee}$ is an isomorphism. The right adjoint (@def:pairing-adjoints) is the composite
+@{term:def:finitely-generated-projective-module/initial-finitely-generated-projective} modules are @{term:def:dualizable-object} by @prop:projective-dualizable, and the @{term:def:dualizable-object/evaluation} morphism $B\longrightarrow B^{\vee\vee}$ is an isomorphism. The @{term:def:pairing-adjoints/right-adjoint} is the composite
 $$
 B\xrightarrow{\sim}B^{\vee\vee}
 \xrightarrow{(b^\ell)^\vee}A^\vee.
 $$
-Thus $b^\ell$ is invertible precisely when $b^r$ is. For $b=\operatorname{ev}_A$, the right adjoint is $\id_{A^\vee}$ and the left adjoint (@def:pairing-adjoints) is the evaluation biduality isomorphism $A\xrightarrow{\sim}A^{\vee\vee}$, up to the symmetry of the tensor product.
+Thus $b^\ell$ is invertible precisely when $b^r$ is. For $b=\operatorname{ev}_A$, the right adjoint is $\id_{A^\vee}$ and the @{term:def:pairing-adjoints} is the evaluation biduality isomorphism $A\xrightarrow{\sim}A^{\vee\vee}$, up to the symmetry of the tensor product.
 :::
 
 ## Orthogonality for pairings {#sec-pairing-orthogonality}
@@ -96,7 +96,7 @@ $$
 b_S\colon(S\tensor_RA)\tensor_S(S\tensor_RB)
 \longrightarrow S\tensor_RW
 $$
-has @{term:def:adjoint-morphism/adjoints} canonically isomorphic to $S\tensor_Rb^\ell$ and $S\tensor_Rb^r$. If $S$ is flat over $R$, the four @{term:def:exact-complex/exact} @{term:def:kernel-cokernel}–@{term:def:kernel-cokernel/cokernel} sequences of @def:pairing-adjoints remain exact after base change (@def:module-base-change), so the @{term:def:two-witnesses/radicals} and @{term:def:two-witnesses/coradicals} commute with scalar extension. If $S$ is faithfully flat, $b$ is @{term:def:polarization/nondegenerate}, respectively @{term:def:polarization/perfect}, if and only if $b_S$ is.
+has @{term:def:adjoint-morphism/adjoints} canonically isomorphic to $S\tensor_Rb^\ell$ and $S\tensor_Rb^r$. If $S$ is flat over $R$, the four @{term:def:exact-complex/exact} @{term:def:kernel-cokernel}–@{term:def:kernel-cokernel/cokernel} sequences of @def:pairing-adjoints remain exact after @{term:def:module-base-change/base-change}, so the @{term:def:two-witnesses/radicals} and @{term:def:two-witnesses/coradicals} commute with scalar extension. If $S$ is faithfully flat, $b$ is @{term:def:polarization/nondegenerate}, respectively @{term:def:polarization/perfect}, if and only if $b_S$ is.
 :::
 
 ::: {.proof}

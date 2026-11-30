@@ -153,7 +153,7 @@ $$
 $$
 in which $P_i$ is @{term:def:module-subcategories} for $0\le i\le n$.
 Type $FP_0$ is finite generation and type $FP_1$ is @{term:def:finite-presentation}.
-A chosen partial resolution @{term:def:module-subcategories} through degree (@def:graded-object) (@def:resolution) $n$ is structure on $M$; type $FP_n$ is the property asserting that one exists.
+A chosen partial resolution @{term:def:module-subcategories} through @{term:def:graded-object/degree} (@def:resolution) $n$ is structure on $M$; type $FP_n$ is the property asserting that one exists.
 :::
 
 ## Finite presentations over the integers: mixed modules and selected maps {#sec-integral-presentation-examples}
@@ -217,7 +217,7 @@ Since $su(a,b)=a=s(a,b)$, the element $u$ fixes $(M,s)$, so the action of @prop:
 
 ::: {.definition #def:free-module-functor title="Free modules on a set" defines="$R^{(-)}$; $\eta_I$; eta-i|$\eta_I$"}
 
-Sending a set $I$ to $R^{(I)}$ and a function $\varphi\colon I\to J$ to the $R$-linear map $e_i\mapsto e_{\varphi(i)}$ defines a functor $R^{(-)}\colon\mathbf{Set}\to R\text{-}\mathbf{Mod}$, left adjoint (@def:pairing-adjoints) to the underlying-set functor $U$:
+Sending a set $I$ to $R^{(I)}$ and a function $\varphi\colon I\to J$ to the $R$-linear map $e_i\mapsto e_{\varphi(i)}$ defines a functor $R^{(-)}\colon\mathbf{Set}\to R\text{-}\mathbf{Mod}$, left adjoint to the underlying-set functor $U$:
 $$
 \adj{\mathbf{Set}}{R\text{-}\mathbf{Mod}}{R^{(-)}}{U},
 \qquad

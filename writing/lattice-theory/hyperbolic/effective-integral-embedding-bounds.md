@@ -219,7 +219,7 @@ Let $P$ be a decidable predicate on $\operatorname{Emb}_{\bZ}(T,L)$ such that $P
 
 ::: {.proof}
 
-An embedding satisfying $P$ moves into the box by a target (@def:codomain-of-a-map) isometry. Invariance preserves $P$. The reverse implication is immediate. All entries in the box are integers, and the Gram equation and $P$ can be tested finitely.
+An embedding satisfying $P$ moves into the box by a @{term:def:codomain-of-a-map/target} isometry. Invariance preserves $P$. The reverse implication is immediate. All entries in the box are integers, and the Gram equation and $P$ can be tested finitely.
 :::
 
 Primitivity is invariant: postcomposition by $g$ identifies the quotient modules $L/j(T)$ and $L/(g\circ j)(T)$. For $U(2)\to U$, the map $e\mapsto2e$, $f\mapsto f$ is an embedding of index two. Every embedding has index two because $(\det j)^2=\det U(2)/\det U=4$; hence the embedding space is nonempty but its primitive subspace is empty. A fixed-coordinate sign condition need not be invariant under $O(L,\bZ)$. Its emptiness does not follow from an orbit box.

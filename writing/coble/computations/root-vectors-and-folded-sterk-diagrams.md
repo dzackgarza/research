@@ -17,7 +17,7 @@ notes: |-
 
 ::: {#not:coordinates-on-l-20-2-0 .notation title="Coordinates on $L_{20,2,0}$" defines="$L_{20,2,0}$; $e,f$; $e',f'$; $\alpha_i$; $\tilde\alpha_i$; $w_i$; $\tilde w_i$; e-f|$e',f'$"}
 
-Work in $L_{20,2,0} = U \oplus U(2) \oplus E_8 \oplus E_8$, with $e,f$ the $U$ @{term:def:based-module}, @{term:not:coordinates-on-l-20-2-0/e-f} the $U(2)$ basis, $\alpha_i$ and $\tilde\alpha_i$ the simple roots of the two $E_8$ summands, and $w_i, \tilde w_i$ the bases (@def:root-system-base) of the dual lattices $E_8^\# = E_8$ dual to them.
+Work in $L_{20,2,0} = U \oplus U(2) \oplus E_8 \oplus E_8$, with $e,f$ the $U$ @{term:def:based-module}, @{term:not:coordinates-on-l-20-2-0/e-f} the $U(2)$ basis, $\alpha_i$ and $\tilde\alpha_i$ the simple roots of the two $E_8$ summands, and $w_i, \tilde w_i$ the @{term:def:root-system-base/bases} of the dual lattices $E_8^\# = E_8$ dual to them.
 :::
 
 ## The $(18,2,0)_1$ diagram: 22 roots

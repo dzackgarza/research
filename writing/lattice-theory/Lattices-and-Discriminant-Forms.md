@@ -247,7 +247,7 @@ A_{L,q}
 \definedas
 \qty{A_L^\sharp,\tfrac2{N_q(L)}\bZ/J_L,q_L}.
 $$
-If $L$ is even (@def:even-bilinear-form), then $J_L=2\bZ$, so this recovers the usual
+If $L$ is @{term:def:even-lattice/even}, then $J_L=2\bZ$, so this recovers the usual
 $\tfrac2{N_q(L)}\bZ/2\bZ$-valued refinement [@Nik80, §1.1].
 :::
 
@@ -370,7 +370,7 @@ $$
 \qquad
 q_M\colon M\surjects M^{\mathrm{nd}}
 $$
-be the radical (@def:two-witnesses) morphism and its @{term:def:kernel-cokernel/cokernel} in $\mathbf{BilMod}_R$:
+be the @{term:def:two-witnesses} morphism and its @{term:def:kernel-cokernel/cokernel} in $\mathbf{BilMod}_R$:
 $$
 0\too\radic(M)\xrightarrow{\rho_M}M\xrightarrow{q_M}M^{\mathrm{nd}}\too0.
 $$
@@ -391,7 +391,7 @@ is an @{term:def:isomorphism-of-objects/isomorphism} of $R$-valued bilinear modu
 :::
 
 ::: {.proof}
-The adjoint (@def:adjoint-morphism) factors uniquely through $q_M$:
+The @{term:def:adjoint-morphism/adjoint} factors uniquely through $q_M$:
 $$
 M\xrightarrow{q_M}M^{\mathrm{nd}}
 \xrightarrow{\overline b^{\sharp}}
@@ -489,7 +489,7 @@ The long exact sequence is the snake lemma of @thm:diagram-lemmas applied to the
 
 ::: {.theorem #thm:double-complex title="Discriminant comparison via localization"}
 Let $L\in\mathbf{Lat}_R^{\mathrm{nd}}$.
-The adjoint (@def:adjoint-morphism) of the scalar-extended form gives the @{term:def:operation-axioms/commutative} diagram
+The @{term:def:adjoint-morphism/adjoint} of the scalar-extended form gives the @{term:def:operation-axioms/commutative} diagram
 
 \begin{tikzcd}
 0 \arrow[r] &

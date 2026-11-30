@@ -68,7 +68,7 @@ Let $G$ be the nine-node chamber diagram of @thm:coble-cusp-chamber at the one $
 
 1. the @{term:def:coxeter-semifan} $\F^{\cox}$ of [@AEGS25, Def. 5.1] --- support $C_\QQ$, @{term:def:maximal-cone-of-fan/maximal-cones} the chambers of $W$ --- is a **fan**, the chamber having finite volume;
 2. its **Type II rays** are in bijection with the @{term:def:parabolic-subdiagram/maximal-parabolic-subdiagrams} of $G$, which are the nine one-node deletions of @thm:coble-cusp-chamber; exactly one of them is affine, of type $\wt B_7$. The ray it gives is the ideal vertex of the simplex --- the intersection of the eight walls other than the deleted one --- and not a @{term:def:facet-maximal-face/facet}: it is the unique vertex at infinity that the recorded run reports, and it is the $1$-cusp adjacent to $v_0$, whose boundary lattice is $(7,7,1)_0 = A_1^{\oplus 7}$ (`computations/reports/one_cusp_plane_quotient.py` and its transcript);
-3. its **Type III cones (@def:closed-cone)** are the faces $\bigcap_{j\in S}\alpha_j^{\perp}\cap C$ for the @{term:def:elliptic-subdiagram/elliptic-subdiagrams} $S\subseteq\{1,\dots,9\}$ of $G$ --- all of them, the empty one included, which gives $C$ itself --- of every dimension, the face of an $S$ with $\abs{S} = k$ having dimension $8-k$. Since $G$ is a simplex diagram the faces of $C$ are counted by the $f$-vector $(9,36,84,126,126,84,36,9,1)$; a subset gives a face of the interior exactly when its diagram is elliptic, and the recorded run reports that the nine $8$-subsets give eight finite vertices and one vertex at infinity, so eight of them are elliptic and the ninth is the affine one of (2), while the whole of $G$ is neither. The Type III cones therefore number
+3. its Type III @{term:def:closed-cone/cones} are the faces $\bigcap_{j\in S}\alpha_j^{\perp}\cap C$ for the @{term:def:elliptic-subdiagram/elliptic-subdiagrams} $S\subseteq\{1,\dots,9\}$ of $G$ --- all of them, the empty one included, which gives $C$ itself --- of every dimension, the face of an $S$ with $\abs{S} = k$ having dimension $8-k$. Since $G$ is a simplex diagram the faces of $C$ are counted by the $f$-vector $(9,36,84,126,126,84,36,9,1)$; a subset gives a face of the interior exactly when its diagram is elliptic, and the recorded run reports that the nine $8$-subsets give eight finite vertices and one vertex at infinity, so eight of them are elliptic and the ninth is the affine one of (2), while the whole of $G$ is neither. The Type III cones therefore number
 $$
 1+9+36+84+126+126+84+36+8 = 510,
 $$
@@ -90,7 +90,7 @@ The chamber of @thm:coble-cusp-chamber, its diagram and the @{term:def:elliptic-
 :::
 
 ::: {.proposition #prop:coble-pair-boundary title="The boundary of the Coble pair, derived from the degree-$2$ construction"}
-Let $S$ be an unnodal (@def:unnodal-coble-point-set) @{term:def:coble-surface} with a degree-$2$ polarization (@def:numerical-polarization) $h = [F_1+F_2]$, $\varphi_h\colon S\to D\subset\PP^4$ the map given by $\abs{2h}$ onto a $4$-nodal quartic @{term:def:degree-of-del-pezzo-surface/del-pezzo-surface} $D$, $\sigma$ its deck transformation, $W$ the fixed curve of $\sigma$, and $\mathfrak c\in\abs{-2K_S}$ the anti-canonical curve. Then:
+Let $S$ be an unnodal (@def:unnodal-coble-point-set) @{term:def:coble-surface} with a degree-$2$ @{term:def:numerical-polarization/polarization} $h = [F_1+F_2]$, $\varphi_h\colon S\to D\subset\PP^4$ the map given by $\abs{2h}$ onto a $4$-nodal quartic @{term:def:degree-of-del-pezzo-surface/del-pezzo-surface} $D$, $\sigma$ its deck transformation, $W$ the fixed curve of $\sigma$, and $\mathfrak c\in\abs{-2K_S}$ the anti-canonical curve. Then:
 
 1. the fixed locus of $\sigma$ is the smooth curve $W$ of genus $4$ together with three isolated points, so $W$ is the ramification divisor of $\varphi_h$ and the isolated points contribute no component; $\mathfrak c$ maps to a singular point $q$ of $D$, $W$ meets $\mathfrak c$ in two points, and the image $\bar W\subset D$ has arithmetic genus $5$ with a double point at $q$ and is a @{term:def:complete-intersection-variety} of a net of quadrics ([@DK13], §8);
 2. $K_S = -\tfrac12\mathfrak c$, since $\mathfrak c\in\abs{-2K_S}$, so $K_S+\tfrac12\mathfrak c\equiv0$; and $\mathfrak c^2 = -4$ gives $K_S^2 = -1$, so $K_S$ is not numerically trivial. On the standard model $S = \Bl_{p_1,\dots,p_{10}}\PP^2$, where $\mathfrak c = 6H-2\sum_iE_i$ and $K_S = -3H+\sum_iE_i$, every exceptional curve has $K_S\cdot E_i = -1$ and $\mathfrak c\cdot E_i = 2$;
@@ -129,13 +129,13 @@ $$
 :::
 
 ::: {.proof}
-(1) Hurwitz's formula for the double cover $\varphi_h$, away from its contracted curve, reads $K_S = \varphi_h^*K_D + R$ with $R$ the ramification divisor, and $R = W$ by @prop:coble-pair-boundary(1). Since $D$ is anticanonically embedded --- a @{term:def:degree-of-del-pezzo-surface/del-pezzo-surface} of degree (@def:graded-object) $4$ in $\PP^4$ --- one has $K_D = -\mathcal O_D(1)$, so
+(1) Hurwitz's formula for the double cover $\varphi_h$, away from its contracted curve, reads $K_S = \varphi_h^*K_D + R$ with $R$ the ramification divisor, and $R = W$ by @prop:coble-pair-boundary(1). Since $D$ is anticanonically embedded --- a @{term:def:degree-of-del-pezzo-surface/del-pezzo-surface} of @{term:def:degree-of-del-pezzo-surface/degree} $4$ in $\PP^4$ --- one has $K_D = -\mathcal O_D(1)$, so
 $$
 W = R = K_S - \varphi_h^*K_D = K_S + \varphi_h^*\mathcal O_D(1) = K_S + 2h .
 $$
 The formula is applied on $S\smallsetminus\mathfrak c$, where $\varphi_h$ is finite; on $S$ itself the difference $W - K_S - 2h$ is a line bundle trivial off $\mathfrak c$, hence of the form $m\mathfrak c$ for an integer $m$. The cited intersection $W\cdot\mathfrak c = 2$ ([@DK13], §8, p. 522: $W$ meets $\mathfrak c$ in two points) and $h\cdot\mathfrak c = 0$, $K_S\cdot\mathfrak c = 2$ give $2 = 2 + m\,(\mathfrak c^2) = 2 - 4m$, so $m = 0$.
 
-The numbers follow in $K_S^{\perp}$: $h\cdot K_S = 0$ because $h$ is a polarization (@def:numerical-polarization) of $S$ lying in $K_S^{\perp}\cong E$ ([@DK13], §8, p. 522), so $W^2 = K_S^2 + 4h^2 = -1 + 8 = 7$ and $K_S\cdot W = K_S^2 = -1$; and $\mathfrak c = -2K_S$ gives $W\cdot\mathfrak c = -2K_S\cdot W = 2$. Then $2g(W)-2 = W\cdot(W+K_S) = 7 - 1 = 6$, which agrees with the genus $4$ of [@DK13], §8, p. 522.
+The numbers follow in $K_S^{\perp}$: $h\cdot K_S = 0$ because $h$ is a @{term:def:numerical-polarization/polarization} of $S$ lying in $K_S^{\perp}\cong E$ ([@DK13], §8, p. 522), so $W^2 = K_S^2 + 4h^2 = -1 + 8 = 7$ and $K_S\cdot W = K_S^2 = -1$; and $\mathfrak c = -2K_S$ gives $W\cdot\mathfrak c = -2K_S\cdot W = 2$. Then $2g(W)-2 = W\cdot(W+K_S) = 7 - 1 = 6$, which agrees with the genus $4$ of [@DK13], §8, p. 522.
 
 (2) is the first two displays.
 
@@ -159,7 +159,7 @@ Consequently $W\cdot C>0$ for every irreducible curve of negative square.
 ::: {.proof}
 (1) Adjunction on the smooth surface $S$ gives $2p_a(C)-2 = C^2 + K_S\cdot C = C^2 - m$, so $p_a(C) = 1 + \tfrac12(C^2-m)$, which is a non-negative integer; hence $C^2 \ge m-2$, and $C^2<0$ gives $m < 2$.
 
-(2) is the formula $W\cdot C = 2(h\cdot x) - m$ with $m\le-1$ and $h\cdot x = h\cdot C \ge 0$, the latter because $h$ is a polarization (@def:numerical-polarization) and $C$ is effective.
+(2) is the formula $W\cdot C = 2(h\cdot x) - m$ with $m\le-1$ and $h\cdot x = h\cdot C \ge 0$, the latter because $h$ is a @{term:def:numerical-polarization/polarization} and $C$ is effective.
 
 (3) With $m = 0$ the integrality in (1) forces $C^2$ even, and $C^2<0$ with $C^2\ge-2$ leaves $C^2 = -2$, so $p_a(C) = 0$ and $C$ is a smooth rational curve of self-intersection $-2$. The surface is unnodal, so there is none ([@DK13], §8).
 
@@ -167,7 +167,7 @@ Consequently $W\cdot C>0$ for every irreducible curve of negative square.
 :::
 
 ::: {.theorem #thm:coble-pair-ksba title="The fixed curve is ample, and the Coble pair is a KSBA stable pair"}
-Let $S$ be an unnodal (@def:unnodal-coble-point-set) @{term:def:coble-surface}, $h$ a degree-$2$ polarization (@def:numerical-polarization), $W$ the fixed curve of the deck transformation of $\varphi_h$ and $\mathfrak c\in\abs{-2K_S}$. Then $W$ is ample, and for $0<\eps\le\tfrac12$ the pair $\bigl(S,\;\tfrac12\mathfrak c+\eps W\bigr)$ is a KSBA stable pair.
+Let $S$ be an unnodal (@def:unnodal-coble-point-set) @{term:def:coble-surface}, $h$ a degree-$2$ @{term:def:numerical-polarization/polarization}, $W$ the fixed curve of the deck transformation of $\varphi_h$ and $\mathfrak c\in\abs{-2K_S}$. Then $W$ is ample, and for $0<\eps\le\tfrac12$ the pair $\bigl(S,\;\tfrac12\mathfrak c+\eps W\bigr)$ is a KSBA stable pair.
 :::
 
 ::: {.proof}
@@ -175,7 +175,7 @@ Ampleness by the Nakai--Moishezon criterion, in the two cases of the sign of $C^
 
 $W^2 = 7>0$ by @prop:coble-pair-class(1).
 
-*$C^2\ge0$.* $W$ is the fixed curve of an involution, hence effective, and $W^2 = 7>0$, so $W$ lies in the interior of the @{term:not:reflection-groups-sign-convention/positive-cone} of $S$; $C$, being effective, lies in its closure. Write $C = aW + C'$ with $C'\perp W$. Since the intersection form is @{term:def:definiteness/negative-definite} on $W^{\perp}$ (the Hodge index theorem, $W^2>0$) one has $C'^2\le0$, so $C^2 = 7a^2 + C'^2 \ge 0$ forces $a\neq0$ whenever $C\neq0$; then $W\cdot C = 7a$, and $a>0$ because $W$ and $C$ lie in the same cone (@def:closed-cone). Hence $W\cdot C>0$.
+*$C^2\ge0$.* $W$ is the fixed curve of an involution, hence effective, and $W^2 = 7>0$, so $W$ lies in the interior of the @{term:not:reflection-groups-sign-convention/positive-cone} of $S$; $C$, being effective, lies in its closure. Write $C = aW + C'$ with $C'\perp W$. Since the intersection form is @{term:def:definiteness/negative-definite} on $W^{\perp}$ (the Hodge index theorem, $W^2>0$) one has $C'^2\le0$, so $C^2 = 7a^2 + C'^2 \ge 0$ forces $a\neq0$ whenever $C\neq0$; then $W\cdot C = 7a$, and $a>0$ because $W$ and $C$ lie in the same @{term:def:closed-cone/cone}. Hence $W\cdot C>0$.
 
 *$C^2<0$.* @prop:coble-negative-curves gives $W\cdot C>0$ in every case of its list.
 

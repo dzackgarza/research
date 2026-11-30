@@ -17,8 +17,8 @@ notes: |-
 
 ::: {.construction #cons:chamber-cone title="The chamber of a root set" defines="$R$; chamber of a root set; $C$"}
 
-Let $L$ be a hyperbolic lattice with bilinear form $\beta_L$ and Gram matrix $G$ in a chosen @{term:def:based-module}, and let @{term:cons:chamber-cone} $=\theset{r_1,\dots,r_k}\subset L$ be a set of roots.
-The cone (@def:closed-cone) they bound is
+Let $L$ be a hyperbolic lattice with bilinear form $\beta_L$ and Gram matrix $G$ in a chosen @{term:def:based-module}, and let $R=\theset{r_1,\dots,r_k}\subset L$ be a set of roots. The set @{term:cons:chamber-cone} is the root set used in the following chamber construction.
+The @{term:def:closed-cone/cone} they bound is
 $$
 C \definedas \theset{\, x\in L_\RR \;:\; \beta_L(r_i, x)\geq 0 \ \textfor i = 1,\dots,k \,}
 \iscontainedin L_\RR ,
@@ -28,7 +28,7 @@ and $C\intersect\HH^n_L$ is the polytope $P$ of @thm:coxeter-type-and-geometry(3
 
 ::: {.lemma #lem:chamber-cone-apex title="The cone has apex the origin"}
 
-The set $C$ of @cons:chamber-cone is a polyhedral cone (@def:closed-cone) with apex $0$.
+The set $C$ of @cons:chamber-cone is a polyhedral @{term:def:closed-cone/cone} with apex $0$.
 When $C$ is pointed, its only vertex as a polyhedron is $0$, which is not a point of $\HH^n_L$.
 :::
 
@@ -57,7 +57,7 @@ The rays with $v^2 > 0$ are the ordinary vertices and the rays with $v^2 = 0$ th
 ::: {.proof}
 
 *The three conditions are necessary.*
-If some extremal ray generator $v$ of $C$ had $v^2<0$, then $v$ is a null direction of $C$ on which the hyperplane $v^{\perp}$ cuts $C$ in a face, and the ray recedes outside the closed positive cone $\overline{C_L^+}$; the intersection $C\cap\HH^n_L$ then has infinite volume in that direction, since a polyhedral cone (@def:closed-cone) meeting the hyperboloid in a receding ray contains a region of the form ray $\times$ ball.
+If some extremal ray generator $v$ of $C$ had $v^2<0$, then $v$ is a null direction of $C$ on which the hyperplane $v^{\perp}$ cuts $C$ in a face, and the ray recedes outside the closed positive cone $\overline{C_L^+}$; the intersection $C\cap\HH^n_L$ then has infinite volume in that direction, since a polyhedral @{term:def:closed-cone/cone} meeting the hyperboloid in a receding ray contains a region of the form ray $\times$ ball.
 Condition (2) is what makes $C$ lie on one side of the hyperplane perpendicular to a timelike vector, without which the identification of $C\cap\HH^n_L$ with a polyhedron in the projective model fails.
 Condition (3) is needed because a nontrivial lineality space means $C$ contains a line, and a line in $\overline{C_L^+}$ is null, again giving infinite volume.
 

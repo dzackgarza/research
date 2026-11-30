@@ -204,7 +204,7 @@ This is the Leibniz formulation of [@Ram04, Ch. 5, 1.4; @Huy05, Definition 4.2.1
 :::
 
 :::{.definition #def:calculus-horizontal-morphism title="Morphisms of connections" defines="morphism of connections"}
-A @{term:def:calculus-horizontal-morphism} $(\mathcal E,\nabla^{\mathcal E})\to(\mathcal F,\nabla^{\mathcal F})$ is an $\mathcal A$-linear sheaf map $u:\mathcal E\to\mathcal F$ satisfying $\nabla^{\mathcal F}\circ u=(1\otimes u)\circ\nabla^{\mathcal E}$. Such objects and morphisms form the category of modules with connection (@def:calculus-connection) for the chosen differential algebra; composition is composition of sheaf maps.
+A @{term:def:calculus-horizontal-morphism} $(\mathcal E,\nabla^{\mathcal E})\to(\mathcal F,\nabla^{\mathcal F})$ is an $\mathcal A$-linear sheaf map $u:\mathcal E\to\mathcal F$ satisfying $\nabla^{\mathcal F}\circ u=(1\otimes u)\circ\nabla^{\mathcal E}$. Such objects and morphisms form the category of modules with @{term:def:calculus-connection} for the chosen differential algebra; composition is composition of sheaf maps.
 :::
 
 :::{.definition #def:calculus-horizontal-section title="Horizontal sections" defines="horizontal section; $\mathcal E^\nabla$; horizontal-sections|horizontal sections"}
@@ -240,7 +240,7 @@ Subtracting the two Leibniz identities cancels $da\otimes s$ and gives $(\nabla'
 :::
 
 :::{.construction #cons:calculus-induced-connections title="Tensor, dual, and pullback connections" defines="induced connection; pullback connection; induced-connections|induced connections"}
-For @{term:def:finite-locally-free-module/finite-locally-free-modules} (@def:module-subcategories) with connection (@def:calculus-connection), the @{term:cons:calculus-induced-connections/induced-connections} are determined by
+For @{term:def:finite-locally-free-module/finite-locally-free-modules} (@def:module-subcategories) with @{term:def:calculus-connection}, the @{term:cons:calculus-induced-connections/induced-connections} are determined by
 
 \begin{align*}
 \nabla^{\mathcal E\otimes\mathcal F}(s\otimes t)
@@ -263,7 +263,7 @@ Here $q^*\mathcal E=\mathcal O_Y\otimes_{q^{-1}\mathcal O_X}q^{-1}\mathcal E$. T
 ## Curvature and flatness {#sec-calculus-curvature}
 
 :::{.construction #cons:calculus-exterior-connection title="Exterior covariant derivative" defines="exterior covariant derivative; $d_\nabla$"}
-A connection (@def:calculus-connection) extends to the @{term:cons:calculus-exterior-connection}, consisting of $\mathcal R$-linear maps $d_\nabla:\Omega^p(\mathcal E)\to\Omega^{p+1}(\mathcal E)$ by
+A @{term:def:calculus-connection} extends to the @{term:cons:calculus-exterior-connection}, consisting of $\mathcal R$-linear maps $d_\nabla:\Omega^p(\mathcal E)\to\Omega^{p+1}(\mathcal E)$ by
 
 \begin{align*}
 d_\nabla(\alpha\otimes s)&=d\alpha\otimes s+(-1)^p\alpha\wedge\nabla s.
@@ -321,7 +321,7 @@ Since $F_\nabla$ is $\mathcal A$-linear, its matrix in $eG$ is $G^{-1}FG$. $\squ
 :::
 
 :::{.definition #def:calculus-flat title="Flat connection" defines="flat connection; flat|flat"}
-A connection (@def:calculus-connection) is @{term:def:calculus-flat/flat}, or integrable, if $F_\nabla=0$. Flatness here is a property of the connection, distinct from flatness of its underlying module over a ring.
+A @{term:def:calculus-connection} is @{term:def:calculus-flat/flat}, or integrable, if $F_\nabla=0$. Flatness here is a property of the connection, distinct from flatness of its underlying module over a ring.
 :::
 
 :::{.proposition #prop:calculus-flat-complex title="The de Rham complex with coefficients"}
@@ -341,7 +341,7 @@ On $X=\operatorname{Spec}k[x,y]$, the connection $\nabla=d+x\,dy$ on $\mathcal O
 For this section assume that $\Omega^1$ is @{term:def:finite-locally-free-module/finite-locally-free} and that $2$ is invertible. Write $\mathcal T=(\Omega^1)^\vee$. The bracket of @{term:def:calculus-tangent/vector-fields} is linear over the base scalars and satisfies $[v,aw]=v(a)w+a[v,w]$.
 
 :::{.definition #def:calculus-torsion title="Torsion" defines="torsion of a connection; $T_\nabla$; torsion-free connection; torsion|torsion"}
-A connection (@def:calculus-connection) on $\mathcal T$ is an affine connection. Its @{term:def:calculus-torsion/torsion} is
+A @{term:def:calculus-connection} on $\mathcal T$ is an affine connection. Its @{term:def:calculus-torsion/torsion} is
 
 \begin{align*}
 T_\nabla(v,w)&=\nabla_vw-\nabla_wv-[v,w].
@@ -359,7 +359,7 @@ The identities $\nabla_w(av)=w(a)v+a\nabla_wv$ and $[av,w]=a[v,w]-w(a)v$ give $T
 :::
 
 :::{.definition #def:calculus-perfect-metric title="Perfect symmetric pairing" defines="perfect symmetric pairing; $g^\flat$"}
-For a @{term:def:finite-locally-free-module/finite-locally-free} $\mathcal A$-module $\mathcal E$, a symmetric pairing $g:\mathcal E\otimes\mathcal E\to\mathcal A$ is a @{term:def:calculus-perfect-metric} if its adjoint (@def:adjoint-morphism) $g^\flat:\mathcal E\to\mathcal E^\vee$, $s\mapsto g(s,-)$, is an @{term:def:isomorphism-of-objects/isomorphism}.
+For a @{term:def:finite-locally-free-module/finite-locally-free} $\mathcal A$-module $\mathcal E$, a symmetric pairing $g:\mathcal E\otimes\mathcal E\to\mathcal A$ is a @{term:def:calculus-perfect-metric} if its @{term:def:adjoint-morphism/adjoint} $g^\flat:\mathcal E\to\mathcal E^\vee$, $s\mapsto g(s,-)$, is an @{term:def:isomorphism-of-objects/isomorphism}.
 :::
 
 :::{.remark #rmk:calculus-pairing-adjoints title="The two adjoints of a pairing"}
@@ -386,7 +386,7 @@ The first line uses the dual of a morphism; the second uses $b\mapsto(s\mapsto b
 :::
 
 :::{.definition #def:calculus-real-positivity title="Positivity at real points" defines="positive semidefinite; nondegenerate at $p$"}
-Let $X$ be an $\mathbb R$-scheme, $\mathcal E$ @{term:def:finite-locally-free-module/finite-locally-free}, and $g$ a symmetric pairing on $\mathcal E$. At a real point $p:\operatorname{Spec}\mathbb R\to X$, the pairing is @{term:def:calculus-real-positivity} if $(p^*g)(v,v)\geq0$ for every $v\in p^*\mathcal E$, and @{term:def:definiteness/positive-definite} if the inequality is strict for every nonzero $v$. It is positive semidefinite or @{term:def:definiteness/positive-definite} on the real locus if the corresponding condition holds at every real point. Nondegeneracy at $p$ means that the adjoint (@def:adjoint-morphism) of $p^*g$ is an @{term:def:isomorphism-of-objects/isomorphism}.
+Let $X$ be an $\mathbb R$-scheme, $\mathcal E$ @{term:def:finite-locally-free-module/finite-locally-free}, and $g$ a symmetric pairing on $\mathcal E$. At a real point $p:\operatorname{Spec}\mathbb R\to X$, the pairing is @{term:def:calculus-real-positivity} if $(p^*g)(v,v)\geq0$ for every $v\in p^*\mathcal E$, and @{term:def:definiteness/positive-definite} if the inequality is strict for every nonzero $v$. It is positive semidefinite or @{term:def:definiteness/positive-definite} on the real locus if the corresponding condition holds at every real point. Nondegeneracy at $p$ means that the @{term:def:adjoint-morphism/adjoint} of $p^*g$ is an @{term:def:isomorphism-of-objects/isomorphism}.
 :::
 
 :::{.definition #def:calculus-isometric-endomorphism title="Endomorphisms compatible with a metric" defines="isometric endomorphism; compatible-with-g|compatible with $g$; isometric|isometric"}
@@ -404,7 +404,7 @@ Let $F\colon M\to N$ be a smooth map of @{term:def:smooth-manifold/smooth-manifo
 On an algebraic scheme, perfectness is expressed by $g^\flat$ being an isomorphism. Positivity requires ordered real fibers. In particular, positivity at real points of an $\mathbb R$-scheme does not replace perfectness on the scheme: the real locus can be empty. A fiberwise test for perfectness must concern every point, or must use hypotheses that justify a smaller test set.
 
 :::{.definition #def:calculus-metric-connection title="Metric compatibility" defines="compatible with $g$"}
-A connection (@def:calculus-connection) on $\mathcal E$ is @{term:def:calculus-metric-connection} if
+A @{term:def:calculus-connection} on $\mathcal E$ is @{term:def:calculus-metric-connection} if
 
 \begin{align*}
 v(g(s,t))&=g(\nabla_v s,t)+g(s,\nabla_v t)
@@ -414,7 +414,7 @@ for all local sections. Equivalently, the @{term:cons:calculus-induced-connectio
 :::
 
 :::{.theorem #thm:calculus-levi-civita title="Levi-Civita connection"}
-A @{term:def:calculus-perfect-metric} $g$ on $\mathcal T$ determines a unique @{term:def:calculus-torsion/torsion-free-connection} compatible with $g$. In the smooth real case this is the Levi-Civita connection (@def:calculus-connection) [@Huy05, Theorem 4.A.3; @Ram04, Ch. 7, Thm. 4.7]. Its defining formula is
+A @{term:def:calculus-perfect-metric} $g$ on $\mathcal T$ determines a unique @{term:def:calculus-torsion/torsion-free-connection} compatible with $g$. In the smooth real case this is the Levi-Civita @{term:def:calculus-connection}&#32; [@Huy05, Theorem 4.A.3; @Ram04, Ch. 7, Thm. 4.7]. Its defining formula is
 
 \begin{align*}
 2g(\nabla_u v,w)
@@ -454,7 +454,7 @@ For a smooth real or complex vector bundle, flatness of $\nabla$ is equivalent t
 
 :::{.proof title="Horizontal integral manifolds"}
 
-On the frame bundle, @{term:def:calculus-curvature} is the vertical component, up to sign, of the bracket of horizontal lifts. Its vanishing makes the horizontal distribution involutive. Frobenius gives integral manifolds transverse to the @{term:def:fiber-cofiber/fibers}; their local sections provide parallel frames [@Ram04, Chapter 5, Prop. 5.8]. Conversely, a parallel frame has connection (@def:calculus-connection) matrix zero and hence curvature zero.
+On the frame bundle, @{term:def:calculus-curvature} is the vertical component, up to sign, of the bracket of horizontal lifts. Its vanishing makes the horizontal distribution involutive. Frobenius gives integral manifolds transverse to the @{term:def:fiber-cofiber/fibers}; their local sections provide parallel frames [@Ram04, Chapter 5, Prop. 5.8]. Conversely, a parallel frame has @{term:def:calculus-connection} matrix zero and hence curvature zero.
 
 Transition matrices between parallel frames have derivative zero and are locally constant. @{term:cons:calculus-transport/initial-parallel-transport} in these frames is constant continuation. Subdividing a homotopy into frame neighborhoods proves homotopy invariance.
 
@@ -470,11 +470,11 @@ Let $M$ be connected, let $x\in M$, and let $\nabla$ be flat. @{term:cons:calcul
 :::
 
 :::{.proof title="Composition of parallel transports"}
-Theorem @thm:calculus-flat-local-system makes $P_\gamma$ depend only on $[\gamma]$. Uniqueness of the parallel solution gives $P_{\gamma_2\gamma_1}=P_{\gamma_2}P_{\gamma_1}$ and sends the constant loop (@def:based-loop) to the identity. Changing a basis conjugates each linear endomorphism by the same matrix. $\square$
+Theorem @thm:calculus-flat-local-system makes $P_\gamma$ depend only on $[\gamma]$. Uniqueness of the parallel solution gives $P_{\gamma_2\gamma_1}=P_{\gamma_2}P_{\gamma_1}$ and sends the constant @{term:def:based-loop} to the identity. Changing a basis conjugates each linear endomorphism by the same matrix. $\square$
 :::
 
 :::{.definition #def:calculus-geodesic title="Geodesic" defines="geodesic; geodesics|geodesics"}
-For an affine connection (@def:calculus-connection) on $M$, a smooth curve $\gamma$ is a @{term:def:calculus-geodesic} if $(\gamma^*\nabla)_{\partial_t}\dot\gamma=0$.
+For an affine @{term:def:calculus-connection} on $M$, a smooth curve $\gamma$ is a @{term:def:calculus-geodesic} if $(\gamma^*\nabla)_{\partial_t}\dot\gamma=0$.
 :::
 
 :::{.definition #def:calculus-geodesically-complete title="Geodesically complete Riemannian manifold" defines="geodesically complete Riemannian manifold; geodesically complete; complete Riemannian manifold"}
@@ -482,7 +482,7 @@ A Riemannian manifold $(M,g)$ is @{term:def:calculus-geodesically-complete/geode
 :::
 
 :::{.definition #def:calculus-sectional title="Sectional curvature" defines="sectional curvature; $K_x$"}
-For a @{term:def:calculus-riemannian} $g$ with Levi-Civita connection (@def:calculus-connection) and the @{term:def:calculus-curvature} sign convention of @prop:calculus-curvature-tensor, the @{term:def:calculus-sectional} of the plane spanned by linearly independent $u,v\in T_xM$ is
+For a @{term:def:calculus-riemannian} $g$ with Levi-Civita @{term:def:calculus-connection} and the @{term:def:calculus-curvature} sign convention of @prop:calculus-curvature-tensor, the @{term:def:calculus-sectional} of the plane spanned by linearly independent $u,v\in T_xM$ is
 
 \begin{align*}
 K_x(\langle u,v\rangle)&=\frac{g(F_\nabla(u,v)v,u)}{g(u,u)g(v,v)-g(u,v)^2}.
@@ -509,7 +509,7 @@ The original manifold is the quotient of its model by its deck transformations, 
 
 :::{.proof title="Normalization and the complete classification"}
 
-A constant rescaling $g'=cg$, $c>0$, has the same Levi-Civita connection (@def:calculus-connection) by the Koszul formula. In @def:calculus-sectional the numerator scales by $c$ and the denominator by $c^2$, so $K_{g'}=c^{-1}K_g$.
+A constant rescaling $g'=cg$, $c>0$, has the same Levi-Civita @{term:def:calculus-connection} by the Koszul formula. In @def:calculus-sectional the numerator scales by $c$ and the denominator by $c^2$, so $K_{g'}=c^{-1}K_g$.
 
 For $\kappa\ne0$, take $c=|\kappa|$. The complete classification at curvature $+1$, $0$, and $-1$ is [@Car92, Chapter 8, Theorem 4.1], proved there using Cartan's local-isometry theorem and completeness. Applying it to the complete universal cover and undoing the rescaling gives the displayed models.
 
@@ -591,7 +591,7 @@ For a complex @{term:def:scheme-as-lrs/scheme} $Y\to\operatorname{Spec}\mathbb C
 \overline Y&=Y\times_{\operatorname{Spec}\mathbb C,c}\operatorname{Spec}\mathbb C,
 \end{align*}
 
-where $c$ is induced by complex conjugation, and the second projection is the @{term:def:calculus-module-complex-structure} morphism. This is the fiber-product construction of [@stacks-01JO]. For $Y=\operatorname{Spec}B$, its coordinate algebra is $B\otimes_{\mathbb C,c}\mathbb C$; for a module $N$, conjugate base change (@def:module-base-change) is $N\otimes_{\mathbb C,c}\mathbb C$. Double conjugation recovers $Y$ and $N$ canonically. A @{term:def:calculus-real-structure} supplies an identification between $Y$ and $\overline Y$ satisfying the involution condition; conjugate base change itself does not require a chosen @{term:def:calculus-real-structure}.
+where $c$ is induced by complex conjugation, and the second projection is the @{term:def:calculus-module-complex-structure} morphism. This is the fiber-product construction of [@stacks-01JO]. For $Y=\operatorname{Spec}B$, its coordinate algebra is $B\otimes_{\mathbb C,c}\mathbb C$; for a module $N$, conjugate @{term:def:module-base-change/base-change} is $N\otimes_{\mathbb C,c}\mathbb C$. Double conjugation recovers $Y$ and $N$ canonically. A @{term:def:calculus-real-structure} supplies an identification between $Y$ and $\overline Y$ satisfying the involution condition; conjugate base change itself does not require a chosen @{term:def:calculus-real-structure}.
 :::
 
 :::{.remark #rmk:calculus-conjugate-descent title="Descent of a module and its conjugate"}
@@ -650,7 +650,7 @@ Integrability is equivalent to $d=\partial+\bar\partial$ on all complex differen
 
 For $\alpha\in\mathcal A^{1,0}$ and $v,w\in\mathcal T^{0,1}$, the exterior derivative formula gives $d\alpha(v,w)=-\alpha([v,w])$. Thus bracket closure is equivalent to the vanishing of the $(0,2)$-component of $d\alpha$ for all such $\alpha$.
 
-Complex conjugation gives the corresponding vanishing of the $(2,0)$-component on $\mathcal A^{0,1}$. Functions and one-forms generate the exterior algebra locally, so the graded Leibniz rule gives $d=\partial+\bar\partial$ in every degree (@def:graded-object). The converse follows by applying this equality to one-forms.
+Complex conjugation gives the corresponding vanishing of the $(2,0)$-component on $\mathcal A^{0,1}$. Functions and one-forms generate the exterior algebra locally, so the graded Leibniz rule gives $d=\partial+\bar\partial$ in every @{term:def:graded-object/degree}. The converse follows by applying this equality to one-forms.
 
 Separate the distinct bidegrees in $0=d^2=\partial^2+\partial\bar\partial+\bar\partial\partial+\bar\partial^2$. Each component vanishes. $\square$
 :::
@@ -697,7 +697,7 @@ An @{term:def:calculus-dolbeault-operator/integrable-dolbeault-operator} determi
 :::
 
 :::{.definition #def:calculus-compatible-holomorphic title="Compatibility with a holomorphic structure" defines="compatible with the holomorphic structure"}
-A smooth complex connection (@def:calculus-connection) $\nabla$ is @{term:def:calculus-compatible-holomorphic} if its $(0,1)$-part is $\bar\partial_{\mathcal E}$ [@Huy05, Definition 4.2.12].
+A smooth complex @{term:def:calculus-connection} $\nabla$ is @{term:def:calculus-compatible-holomorphic} if its $(0,1)$-part is $\bar\partial_{\mathcal E}$ [@Huy05, Definition 4.2.12].
 :::
 
 :::{.definition #def:calculus-holomorphic-connection title="Holomorphic connection" defines="holomorphic connection"}
@@ -705,7 +705,7 @@ A @{term:def:calculus-holomorphic-connection} on $\mathcal E^{\mathrm{hol}}$ is 
 :::
 
 :::{.proposition #prop:calculus-curvature-types title="Curvature and the Dolbeault operator"}
-For a smooth complex connection (@def:calculus-connection), $(\nabla^{0,1})^2=F_\nabla^{0,2}$. Thus $F_\nabla^{0,2}=0$ makes $\nabla^{0,1}$ a holomorphic structure by @thm:calculus-koszul-malgrange. If $\nabla$ is compatible with a fixed holomorphic structure, its $(1,0)$-part restricts to a @{term:def:calculus-holomorphic-connection} exactly when $F_\nabla^{1,1}=0$.
+For a smooth complex @{term:def:calculus-connection}, $(\nabla^{0,1})^2=F_\nabla^{0,2}$. Thus $F_\nabla^{0,2}=0$ makes $\nabla^{0,1}$ a holomorphic structure by @thm:calculus-koszul-malgrange. If $\nabla$ is compatible with a fixed holomorphic structure, its $(1,0)$-part restricts to a @{term:def:calculus-holomorphic-connection} exactly when $F_\nabla^{1,1}=0$.
 :::
 
 :::{.proof title="Calculation in a holomorphic frame"}
@@ -764,7 +764,7 @@ Thus Hermitian symmetry is exactly $h_1=\overline{h_2}$. In the algebraic base-c
 :::
 
 :::{.definition #def:calculus-hermitian-connection title="Hermitian connection" defines="Hermitian connection; hermitian|Hermitian"}
-A smooth complex connection (@def:calculus-connection) is @{term:def:calculus-hermitian-connection/hermitian} if $dh(s,t)=h(\nabla s,t)+h(s,\nabla t)$. Forms in the second argument are conjugated: $h(s,\alpha\otimes t)=\bar\alpha h(s,t)$ [@Huy05, Definition 4.2.9].
+A smooth complex @{term:def:calculus-connection} is @{term:def:calculus-hermitian-connection/hermitian} if $dh(s,t)=h(\nabla s,t)+h(s,\nabla t)$. Forms in the second argument are conjugated: $h(s,\alpha\otimes t)=\bar\alpha h(s,t)$ [@Huy05, Definition 4.2.9].
 :::
 
 :::{.theorem #thm:calculus-chern title="Chern connection"}
@@ -776,7 +776,7 @@ In the frame convention of @prop:calculus-local-curvature, put $H_{ij}=h(e_i,e_j
 
 Compatibility with $\bar\partial_{\mathcal E}$ forces $A$ to have type $(1,0)$. Metric compatibility is $dH=A^{\mathsf t}H+H\bar A$. Its $(1,0)$-part gives $A^{\mathsf t}=(\partial H)H^{-1}$, or $A=(H^{\mathsf t})^{-1}\partial H^{\mathsf t}$.
 
-This formula defines a local connection (@def:calculus-connection) satisfying both compatibility conditions: the $(0,1)$-part of the metric equation is the conjugate transpose of the $(1,0)$-part. Uniqueness makes these local connections agree on overlaps.
+This formula defines a local @{term:def:calculus-connection} satisfying both compatibility conditions: the $(0,1)$-part of the metric equation is the conjugate transpose of the $(1,0)$-part. Uniqueness makes these local connections agree on overlaps.
 
 Put $K=H^{\mathsf t}$. Differentiating $K^{-1}K=1$ gives $\partial K^{-1}=-K^{-1}(\partial K)K^{-1}$, hence $\partial A+A\wedge A=0$. There is no $(0,2)$-component, and $F^{\mathrm{Ch}}=\bar\partial A$ has type $(1,1)$. $\square$
 :::
@@ -834,7 +834,7 @@ Let $g_{\mathbb C}$ be the complex-bilinear extension of $g$ and $\xi(u)=\tfrac1
 :::
 
 :::{.definition #def:calculus-symplectic title="Symplectic form" defines="symplectic form"}
-A @{term:def:calculus-symplectic} is a closed two-form $\omega$ whose adjoint (@def:adjoint-morphism) $\omega^\flat:\mathcal T\to\mathcal T^\vee$ is an @{term:def:isomorphism-of-objects/isomorphism}. This definition applies to @{term:def:smooth-manifold/smooth-manifolds} and to relative differential forms on smooth @{term:def:scheme-as-lrs/schemes}.
+A @{term:def:calculus-symplectic} is a closed two-form $\omega$ whose @{term:def:adjoint-morphism/adjoint} $\omega^\flat:\mathcal T\to\mathcal T^\vee$ is an @{term:def:isomorphism-of-objects/isomorphism}. This definition applies to @{term:def:smooth-manifold/smooth-manifolds} and to relative differential forms on smooth @{term:def:scheme-as-lrs/schemes}.
 :::
 
 :::{.definition #def:calculus-almost-kahler title="Almost Kähler structure" defines="almost Kähler structure; almost-k-hler|almost Kähler"}
@@ -846,7 +846,7 @@ A @{term:def:calculus-kahler} is an integrable @{term:def:calculus-almost-hermit
 :::
 
 :::{.theorem #thm:calculus-kahler-equivalences title="Parallel complex structures"}
-For an almost Hermitian manifold $(M,J,g)$ with Levi-Civita connection (@def:calculus-connection) $\nabla$, the following are equivalent:
+For an almost Hermitian manifold $(M,J,g)$ with Levi-Civita @{term:def:calculus-connection} $\nabla$, the following are equivalent:
 
 1. $(M,J,g)$ is Kähler.
 2. $\nabla^{\operatorname{End}(\mathcal T_M)}J=0$.

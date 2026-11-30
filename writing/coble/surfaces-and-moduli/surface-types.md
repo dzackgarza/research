@@ -32,14 +32,14 @@ The inverse image of an invertible sheaf gives a homomorphism $f^*\colon\Pic X\t
 If $f$ is surjective, the @{term:def:pullback-of-divisor/pullback} $f^*D$ of a divisor $D$ on $X$ is the divisor on $S$ with $f^*\OO_X(D)=\OO_S(f^*D)$ [@Bea96, Fact I.1].
 :::
 
-::: {.definition #def:degree-line-bundle-curve title="Degree of a line bundle on a proper curve" defines="degree of a line bundle on a proper curve; degree|degree"}
+::: {.definition #def:degree-line-bundle-curve title="Degree of a line bundle on a proper curve" defines="degree of a line bundle on a proper curve; degree|degree; initial-degree|Degree"}
 For a proper curve $C$ over a field and an invertible sheaf $L$ on $C$, its @{term:def:degree-line-bundle-curve/degree} is $\deg L=\chi(C,L)-\chi(C,\OO_C)$ [@stacks-0AYR].
 :::
 
 ::: {.definition #def:intersection-number-divisor-curve title="Intersection number of a divisor and a curve" defines="intersection number of a divisor and a curve; $D\cdot C$; intersection-number|intersection number"}
 
 Let $S$ be a @{term:def:smooth-projective-surface}, $C\subset S$ a nonsingular irreducible curve, and $D$ a divisor on $S$.
-The @{term:def:intersection-number-divisor-curve/intersection-number} $D\cdot C$ is the degree (@def:degree-line-bundle-curve) of the restriction of the line bundle $\OO_S(D)$ to $C$:
+The @{term:def:intersection-number-divisor-curve/intersection-number} $D\cdot C$ is the @{term:def:degree-line-bundle-curve/degree} of the restriction of the line bundle $\OO_S(D)$ to $C$:
 $$
 D\cdot C=\deg\bigl(\OO_S(D)|_C\bigr)
 $$
@@ -51,7 +51,7 @@ On a @{term:def:smooth-projective-surface}, linearly equivalent divisors $D$ and
 :::
 
 ::: {.proof}
-Linear equivalence gives $\OO_S(D)\cong\OO_S(D')$ [@Har77, Ch. II, Prop. 6.13]. Their restrictions to $C$ are isomorphic and hence have the same degree (@def:degree-line-bundle-curve). Apply @def:intersection-number-divisor-curve.
+Linear equivalence gives $\OO_S(D)\cong\OO_S(D')$ [@Har77, Ch. II, Prop. 6.13]. Their restrictions to $C$ are isomorphic and hence have the same @{term:def:degree-line-bundle-curve/degree}. Apply @def:intersection-number-divisor-curve.
 :::
 
 ::: {.lemma #lem:intersection-additive-divisor title="Additivity in the divisor"}
@@ -59,7 +59,7 @@ Fix a nonsingular irreducible curve $C$ on a @{term:def:smooth-projective-surfac
 :::
 
 ::: {.proof}
-The identity $\OO_S(D+E)\cong\OO_S(D)\otimes\OO_S(E)$ [@Har77, Ch. II, Prop. 6.13] persists after restriction to $C$. Degree (@def:degree-line-bundle-curve) is additive on tensor products of invertible sheaves [@stacks-0AYX]. Apply @def:intersection-number-divisor-curve.
+The identity $\OO_S(D+E)\cong\OO_S(D)\otimes\OO_S(E)$ [@Har77, Ch. II, Prop. 6.13] persists after restriction to $C$. @{term:def:degree-line-bundle-curve/initial-degree} is additive on tensor products of invertible sheaves [@stacks-0AYX]. Apply @def:intersection-number-divisor-curve.
 :::
 
 ::: {.lemma #lem:intersection-disjoint-curves title="Intersection of disjoint curves"}
@@ -76,17 +76,15 @@ Let $\pi\colon\widetilde X\to X$ be the blow-up of $X$ along a @{term:def:closed
 The @{term:def:strict-transform} $\widetilde Y$ of $Y$ is the closure of $\pi^{-1}(Y\setminus\pi(E))$ in $\widetilde X$ [@Har77, Ch. II, Sect. 7, Def. 7.15 and Ex. 7.15.1].
 :::
 
-::: {.definition #def:resolution-of-base-points-of-a-pencil title="Resolution of the base points of a pencil" defines="resolution of base points of a pencil; elimination of indeterminacy"}
-
-The @{term:def:resolution-of-base-points-of-a-pencil} is the following procedure for a pencil.
+::: {.definition #def:resolution-of-base-points-of-a-pencil title="Resolution of the base points of a pencil" defines="resolution of base points of a pencil; elimination of indeterminacy; resolution-of-the-base-points|resolution of the base points"}
 
 Let $P$ be a pencil on a @{term:def:smooth-projective-surface}, that is, a linear system of dimension $1$ with no fixed component, defining a rational map $\varphi\colon S\dashrightarrow\PP^1$.
-A *resolution of the base points (@def:base-point-linear-system)* of $P$ is a composite $\eta\colon S'\to S$ of finitely many blow-ups at base points, together with a morphism $f\colon S'\to\PP^1$ such that $f=\varphi\circ\eta$ [@Bea96, Thm. II.7].
+A @{term:def:resolution-of-base-points-of-a-pencil/resolution-of-the-base-points} of $P$ is a composite $\eta\colon S'\to S$ of finitely many blow-ups at base points, together with a morphism $f\colon S'\to\PP^1$ such that $f=\varphi\circ\eta$ [@Bea96, Thm. II.7].
 :::
 
-::: {.definition #def:degree-of-plane-pencil title="Degree of a pencil of plane curves" defines="degree of a pencil of curves; pencil of plane curves of degree $d$; degree|degree"}
+::: {.definition #def:degree-of-plane-pencil title="Degree of a pencil of plane curves" defines="degree of a pencil of curves; pencil of plane curves of degree $d$; degree|degree; pencil-of-plane-curves-of-degree-d|pencil of plane curves of degree $d$"}
 
-A *pencil of plane curves of degree (@def:graded-object) $d$* is a pencil (@def:resolution-of-base-points-of-a-pencil) in $\PP^2$ of curves $\lambda F+\mu G=0$ with $F,G$ forms of degree $d$; the integer $d$ is its @{term:def:degree-of-plane-pencil/degree}&#32;[@CD89, §5.6, on Halphen pencils].
+A @{term:def:degree-of-plane-pencil/pencil-of-plane-curves-of-degree-d} is a pencil (@def:resolution-of-base-points-of-a-pencil) in $\PP^2$ of curves $\lambda F+\mu G=0$ with $F,G$ forms of degree $d$; the integer $d$ is its @{term:def:degree-of-plane-pencil/degree}&#32;[@CD89, §5.6, on Halphen pencils].
 :::
 
 ::: {.definition #def:cremona-equivalence-of-sextics title="Cremona equivalence of nodal sextics" defines="Cremona equivalence of plane models; Cremona equivalent; Cremona equivalence class"}
@@ -125,10 +123,10 @@ $$
 A resolution of singularities $\pi\colon Y\to X$ of a normal surface $X$ is @{term:def:minimal-resolution-of-surface-singularity/minimal} if $\pi$ contracts no $(-1)$-curve of $Y$; every normal surface has a unique minimal resolution [@BHPV04, Ch. III, Sect. 6, Thm. 6.2].
 :::
 
-::: {.definition #def:degree-of-del-pezzo-surface title="Degree of a del Pezzo surface" defines="degree of a del Pezzo surface; del Pezzo surface; del-pezzo-surfaces|del Pezzo surfaces"}
+::: {.definition #def:degree-of-del-pezzo-surface title="Degree of a del Pezzo surface" defines="degree of a del Pezzo surface; del Pezzo surface; del-pezzo-surfaces|del Pezzo surfaces; degree|degree"}
 
 A @{term:def:degree-of-del-pezzo-surface/del-pezzo-surface} is a normal surface $S$ whose canonical sheaf $\omega_S$ is invertible, with $\omega_S^{-1}$ ample and all singularities rational double points [@Dol12, Def. 8.1.12].
-Its *degree (@def:graded-object)* is the self-intersection number $d=K_S^2$ [@Dol12, Def. 8.1.16].
+Its @{term:def:degree-of-del-pezzo-surface/degree} is the self-intersection number $d=K_S^2$ [@Dol12, Def. 8.1.16].
 :::
 
 ::: {.definition #def:index-of-log-del-pezzo-surface title="Index of a log del Pezzo surface" defines="index of a log del Pezzo surface; log del Pezzo surface; log del Pezzo surface of index $\leq 2$; log del Pezzo pair of index $2$; del Pezzo surface with boundary of index $\leq 2$"}
@@ -454,7 +452,7 @@ Average a Kähler class over $\langle g\rangle$. The invariant real
 subspace of $H^2(X,\RR)$ is of type $(1,1)$, since the invariant
 subspaces of $H^{2,0}$ and $H^{0,2}$ vanish. The invariant subspace is
 defined over $\QQ$, so it contains a rational class arbitrarily close
-to the averaged Kähler class. Openness of the Kähler cone (@def:closed-cone) makes that
+to the averaged Kähler class. Openness of the Kähler @{term:def:closed-cone/cone} makes that
 rational class Kähler. An integral multiple is the first Chern class
 of a positive line bundle $L$ by the Lefschetz $(1,1)$ theorem.
 Then $c_1(L)^2>0$, so $X$ is projective [@BHPV04, Ch. IV, Thm. 6.2].
@@ -610,7 +608,7 @@ $$
 K_Y^2 = (-2\ell_1 - 2\ell_2)^2 = 8\,(\ell_1\cdot\ell_2) = 8
 ,
 $$
-so that @{term:def:p1xp1} is a @{term:def:degree-of-del-pezzo-surface/del-pezzo-surface} of degree (@def:graded-object) $8$.
+so that @{term:def:p1xp1} is a @{term:def:degree-of-del-pezzo-surface/del-pezzo-surface} of @{term:def:degree-of-del-pezzo-surface/degree} $8$.
 :::
 
 ## The toric surface $W$

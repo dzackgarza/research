@@ -154,7 +154,7 @@ Let $(W,S)$ be an irreducible @{term:def:coxeter-group/coxeter-system} of rank $
 
 All three are [@Hum90, §§6.4, 6.5 and 6.8] and the results of Bourbaki cited in the statement, with $G = -2B$ for $B$ the @{term:def:globular-boundary/sources}' invariant form, so that @{term:def:definiteness/definite} for $B$ is the corresponding definite sign for $G$.
 
-In (1) the sphere of the sources is that of $(\RR^S,2B)$, which is $(\RR^S,-G)$; rescaling a metric by a positive constant preserves the sphere, the reflections and their @{term:def:fundamental-domain}. The closed (@def:tits-cone) cone (@def:closed-cone) $\overline{C}_0$ on which every $B(\alpha_s,-)$ is nonnegative is a @{term:def:fundamental-domain}&#32;[@Bou08, Ch. V §4 no. 8, Prop. 9]. It is a simplicial cone because the $\alpha_s$ form a @{term:def:based-module}, so it meets the sphere in a spherical simplex.
+In (1) the sphere of the sources is that of $(\RR^S,2B)$, which is $(\RR^S,-G)$; rescaling a metric by a positive constant preserves the sphere, the reflections and their @{term:def:fundamental-domain}. The closed (@def:tits-cone) @{term:def:closed-cone/cone} $\overline{C}_0$ on which every $B(\alpha_s,-)$ is nonnegative is a @{term:def:fundamental-domain}&#32;[@Bou08, Ch. V §4 no. 8, Prop. 9]. It is a simplicial cone because the $\alpha_s$ form a @{term:def:based-module}, so it meets the sphere in a spherical simplex.
 In (2) the @{term:def:euclidean-structure/euclidean-space} is the affine hyperplane $A$ of [@Bou08, Ch. V §4 no. 9, Prop. 10]. Its translation space is dual to $\RR^S/\ker G$, and $G$ identifies it with $\RR^S/\ker G$, of dimension $n-1$. The affine reflections are the restrictions of the contragredient reflections of the $s_{\alpha_s}$ to $A$, and discreteness is properness of the action.
 In (3) the hyperboloid inside the @{term:def:polarization/nondegenerate} space $(\RR^S,G)$ is the model of $\HH^{n-1}$ of @def:hyperbolic-model, and $P$ is the chamber of @def:coxeter-polytope.
 :::
@@ -329,7 +329,7 @@ A @{term:def:coxeter-matrix} $M$ on $S$ is @{term:def:crystallographic-coxeter/c
 
 Let $M$ be a @{term:def:coxeter-matrix} on $S$, and let $W(M)$ act on $\RR^S$ by the reflections $s_{\alpha_s}$ of @def:coxeter-gram-form.
 If the @{term:def:coxeter-diagram} $\Sigma(M)$ contains no circuit, then $W(M)$ preserves a lattice of full rank in $\RR^S$ if and only if $M$ is crystallographic.
-In general, $W(M)$ preserves a lattice of full rank in $\RR^S$ if and only if $M$ is crystallographic and every circuit in $\Sigma(M)$ has an even (@def:even-bilinear-form) number of edges labelled $4$ and an even number of edges labelled $6$ [@Hum90, §6.6, Proposition].
+In general, $W(M)$ preserves a lattice of full rank in $\RR^S$ if and only if $M$ is crystallographic and every circuit in $\Sigma(M)$ has an even number of edges labelled $4$ and an even number of edges labelled $6$ [@Hum90, §6.6, Proposition].
 :::
 
 ::: {.proof}
@@ -380,7 +380,7 @@ In particular $K(M) = \QQ$ exactly when $m_{st}\in\theset{2,3,\infty}$ for all $
 The first identity is $\zeta_{2m} + \zeta_{2m}^{-1} = 2\cos(2\pi/2m) = 2\cos(\pi/m)$ for a primitive $2m$-th root, and $\zeta\mapsto\zeta^{-1}$ generates $\operatorname{Gal}(\QQ(\zeta_{2m})/\QQ)$, a @{term:def:group/group} of order $\#(\ZZ/2m\ZZ)^{\!\times}$.
 Complex conjugation is $\zeta\mapsto\zeta^{-1}$, so it is the involution $\sigma$ of that group, and an element $x$ of the cyclotomic field is fixed by $\sigma$ exactly when $x\in\QQ(\zeta_{2m})^{\langle\sigma\rangle}$.
 The fixed field of conjugation is the maximal totally real subfield, and $\zeta+\zeta^{-1}$ generates it: it is fixed, and $[\QQ(\zeta):\QQ(\zeta+\zeta^{-1})] = 2$ because $\zeta$ satisfies the quadratic $T^2 - (\zeta+\zeta^{-1})T + 1$ over that field and is not in it.
-Hence $\QQ(2\cos(\pi/m))$ is that fixed field, of degree (@def:graded-object) $\tfrac12\#(\ZZ/2m\ZZ)^{\!\times}$ over $\QQ$.
+Hence $\QQ(2\cos(\pi/m))$ is that fixed field, of @{term:def:degree-of-field-extension/degree} $\tfrac12\#(\ZZ/2m\ZZ)^{\!\times}$ over $\QQ$.
 
 For the specializations, Euler's $\varphi$ is $1$ exactly at $1$ and $2$, so $\tfrac12\varphi(2m) = 1$ exactly when $2m\in\{2,4\}$; $2m = 2$ would give $m = 1$, which is not an order $\geq2$, leaving $m = 2$.
 The value $m = 3$ gives $\varphi(6) = 2$ and degree $1$ as well, so these two orders give rational values, and they give $2\cos(\pi/2) = 0$ and $2\cos(\pi/3) = 1$; the order $m = \infty$ is not in the index set of the union and contributes the diagonal (@def:polarization-functors) value $2$ of @def:coxeter-gram-form.
@@ -395,7 +395,7 @@ Among the @{term:def:coxeter-matrix/coxeter-matrices} with every $m_{st}$ finite
 
 ::: {.proof}
 The entries are the values $2\cos(\pi/m_{st})$ of @def:coxeter-gram-form (@ex:coxeter-form-values), and an entry lies in $\ZZ$ only if it lies in $\QQ$.
-By @prop:coxeter-base-field-degree the degree (@def:graded-object) of $\QQ(2\cos(\pi/m))$ over $\QQ$ is $\tfrac12\#(\ZZ/2m\ZZ)^\times$, which equals $1$ exactly when $2m\in\theset{4,6}$, that is when $m\in\theset{2,3}$; the value at $m=\infty$ is $2$.
+By @prop:coxeter-base-field-degree the @{term:def:degree-of-field-extension/degree} of $\QQ(2\cos(\pi/m))$ over $\QQ$ is $\tfrac12\#(\ZZ/2m\ZZ)^\times$, which equals $1$ exactly when $2m\in\theset{4,6}$, that is when $m\in\theset{2,3}$; the value at $m=\infty$ is $2$.
 The remaining orders therefore give irrational entries, and the three admissible orders give $0$, $1$ and $2$.
 :::
 

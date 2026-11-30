@@ -116,7 +116,7 @@ $$
 :::
 
 ::: {.proposition #prop:form-symmetry-relations title="Relations between alternation, skew-symmetry and evenness"}
-Every @{term:def:alternating-form} is @{term:def:skew-symmetric-form/skew-symmetric}. If multiplication by $2$ on $W$ is @{term:def:injective-map/injective}, every @{term:def:skew-symmetric-form} is alternating. If multiplication by $2$ on $W$ is surjective, every bilinear form is even (@def:even-bilinear-form).
+Every @{term:def:alternating-form} is @{term:def:skew-symmetric-form/skew-symmetric}. If multiplication by $2$ on $W$ is @{term:def:injective-map/injective}, every @{term:def:skew-symmetric-form} is alternating. If multiplication by $2$ on $W$ is surjective, every bilinear form is @{term:def:even-bilinear-form/even}.
 :::
 
 ::: {.proof}
@@ -315,7 +315,7 @@ Both $S\subseteq T^\perp$ and $T\subseteq S^\perp$ state that $b(y,z)=0$ for all
 So the two conditions are equivalent.
 
 Regard $(-)^\perp$ as two order-preserving maps $F\colon\operatorname{Sub}(M)\too\operatorname{Sub}(M)^{\mathrm{op}}$ and $G\colon\operatorname{Sub}(M)^{\mathrm{op}}\too\operatorname{Sub}(M)$.
-The displayed @{term:def:equivalence-of-objects} states that $FS\supseteq T$ in $\operatorname{Sub}(M)$ if and only if $S\subseteq GT$, so $F$ is left adjoint (@def:pairing-adjoints) to $G$ and the pair is a @{term:def:galois-connection/galois-connection}&#32;[@Mac98, §IV.5, Thm. 1].
+The displayed @{term:def:equivalence-of-objects} states that $FS\supseteq T$ in $\operatorname{Sub}(M)$ if and only if $S\subseteq GT$, so $F$ is @{term:def:pairing-adjoints} to $G$ and the pair is a @{term:def:galois-connection/galois-connection}&#32;[@Mac98, §IV.5, Thm. 1].
 Taking $T=S^\perp$ gives $S\subseteq S^{\perp\perp}$.
 Applying the order-reversing map to $S\subseteq S^{\perp\perp}$ gives $S^{\perp\perp\perp}\subseteq S^\perp$, and $S^\perp\subseteq(S^\perp)^{\perp\perp}$ is the previous inclusion for $S^\perp$.
 Hence $S^\perp=S^{\perp\perp\perp}$.
@@ -327,7 +327,7 @@ Let $B$ be a symmetric bilinear module and let
 $$
 \rho_B\colon\radic(B)\too B
 $$
-be its radical (@def:two-witnesses) morphism.
+be its @{term:def:two-witnesses} morphism.
 Define
 $$
 B^{\mathrm{nd}}
@@ -537,7 +537,7 @@ The Gram matrix is the Kronecker product because $(b_M\tensor b_N)(e_i\tensor f_
 ::: {.definition #def:form-twist title="Twisting" defines="twist; $b(\lambda)$; $M(\lambda)$; twists|twists"}
 
 For $\lambda\in R$ the @{term:def:form-twist} $b(\lambda)$ of $(M,b)$ is the form $\lambda b$ on the same module, written $M(\lambda)$.
-Its Gram matrix in a @{term:def:based-module} is $\lambda G$, its adjoint (@def:adjoint-morphism) maps are $\lambda\,b^{\sharp}$ and $\lambda\,{}^{\sharp}b$, and on a @{term:def:free-module/free} module of rank $n$
+Its Gram matrix in a @{term:def:based-module} is $\lambda G$, its @{term:def:adjoint-morphism/adjoint} maps are $\lambda\,b^{\sharp}$ and $\lambda\,{}^{\sharp}b$, and on a @{term:def:free-module/free} module of rank $n$
 $$
 \det\bigl(b(\lambda)\bigr)=\lambda^{\,n}\det(b).
 $$
@@ -583,7 +583,7 @@ $$
 $$
 For $R=\bZ$ there is one real place and the tuple is identified with its single component.
 
-For a @{term:def:polarization/nondegenerate} form every component has radical (@def:two-witnesses) dimension $0$ and is written as a pair.
+For a @{term:def:polarization/nondegenerate} form every component has @{term:def:two-witnesses} dimension $0$ and is written as a pair.
 :::
 
 ::: {.theorem #thm:sylvester title="Sylvester's law of inertia"}

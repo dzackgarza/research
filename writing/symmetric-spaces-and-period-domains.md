@@ -342,7 +342,7 @@ The split real orthogonal group $\operatorname O(g,g)$ does not give type $II_g$
 :::
 
 :::{.definition #def:hsd-tube-type title="Tube domains" defines="tube domain; tube type; tube-types|tube types"}
-A @{term:def:hsd-tube-type} is $V+iC\subset V_{\mathbb C}$, where $V$ is a real vector space and $C\subset V$ is an open cone (@def:closed-cone). A bounded symmetric domain is *of tube type* if it is biholomorphic to such a domain.
+A @{term:def:hsd-tube-type} is $V+iC\subset V_{\mathbb C}$, where $V$ is a real vector space and $C\subset V$ is an open @{term:def:closed-cone/cone}. A bounded symmetric domain is *of tube type* if it is biholomorphic to such a domain.
 :::
 
 The irreducible @{term:def:hsd-tube-type/tube-types} are $I_{n,n}$, $II_{2n}$, $III_n$, $IV_n$ for $n\ne2$, and $VI$ [@Viv14, Corollary 4.45]. The product $IV_2$ is also of @{term:def:hsd-tube-type/tube-type}. In BDI this is the Hermitian case, where one signature index is two.
@@ -659,7 +659,7 @@ f(tz)=t^{-k}f(z),\qquad f(\gamma z)=\chi(\gamma)f(z)
 \quad(t\in\mathbb C^*,\ \gamma\in\Gamma).
 \]
 Write $M_k(\Gamma,\chi)$ for this vector space. The homogeneity condition is
-on the affine cone (@def:closed-cone), not on its projectivization [@GHS13, Definition 6.4].
+on the affine @{term:def:closed-cone/cone}, not on its projectivization [@GHS13, Definition 6.4].
 :::
 
 For $n\geq3$, Koecher's principle supplies holomorphy at the rational

@@ -27,7 +27,7 @@ is exact in $\mca$ [@Wei94, Thm. 1.2.3, Ex. 1.2.4].
 ::: {.proof}
 
 This is [@Wei94, Thm. 1.2.3 and Ex. 1.2.4].
-The reason it transfers is that every construction involved is degreewise: @{term:def:kernel-cokernel/kernels} and @{term:def:kernel-cokernel/cokernels} of a @{term:def:chain-complexes/chain-map} are taken in each degree (@def:graded-object) with the restricted differentials, which are well defined because $f$ intertwines them, and $\operatorname{Coim}\to\operatorname{Im}$ is degreewise the @{term:def:isomorphism-of-objects/isomorphism} of the abelian base (@def:abelian-category) and hence, by the degreewise criterion for a @{term:def:chain-complexes/chain-map} to be an isomorphism, one of complexes.
+The reason it transfers is that every construction involved is degreewise: @{term:def:kernel-cokernel/kernels} and @{term:def:kernel-cokernel/cokernels} of a @{term:def:chain-complexes/chain-map} are taken in each @{term:def:graded-object/degree} with the restricted differentials, which are well defined because $f$ intertwines them, and $\operatorname{Coim}\to\operatorname{Im}$ is degreewise the @{term:def:isomorphism-of-objects/isomorphism} of the abelian base (@def:abelian-category) and hence, by the degreewise criterion for a @{term:def:chain-complexes/chain-map} to be an isomorphism, one of complexes.
 Since kernels and cokernels are degreewise, monic, epic and exactness are checked in each degree, which is the second assertion.
 :::
 
@@ -53,7 +53,7 @@ $$
 
 ::: {.definition #def:exact-complex title="Exactness" defines="exact at $n$; exact; short exact sequence; short-exact-sequences|short exact sequences"}
 
-A complex $C$ is @{term:def:exact-complex} if $H_n(C)=0$, and @{term:def:exact-complex/exact} if it is exact at every degree (@def:graded-object).
+A complex $C$ is @{term:def:exact-complex} if $H_n(C)=0$, and @{term:def:exact-complex/exact} if it is exact at every @{term:def:graded-object/degree}.
 Exactness at $n$ and exactness are isomorphism-invariant properties of objects of $\mathbf{Ch}(\mca)$ and therefore define replete @{term:def:subcategory/full-subcategories}, the second being the intersection over $n\in\bZ$ of the first.
 
 A @{term:def:exact-complex/short-exact-sequence}
@@ -98,7 +98,7 @@ Z_{n-1}(C) & {}
 \end{tikzcd}
 
 whose rows are exact by @thm:chain-complexes-abelian and whose two ends the snake lemma of @thm:diagram-lemmas identifies as $H_n(C)$ and $H_{n-1}(A)$.
-Applying it to the translate $[n]$ gives the sequence in every degree (@def:graded-object) at once, and naturality is functoriality of the snake lemma.
+Applying it to the translate $[n]$ gives the sequence in every @{term:def:graded-object/degree} at once, and naturality is functoriality of the snake lemma.
 :::
 
 ## Translation, truncation, and the mapping cone {#sec-translation-cone}
@@ -204,7 +204,7 @@ $$
 ::: {.proposition #prop:complex-form-adjoint title="The adjoint chain map and the $n$-dual"}
 
 Let $W=R$ with the identity involution, and let $C^{n-*}$ be the $n$-dual complex of @def:n-dual-complex, so that $(C^{n-*})_r=\Hom_R(C_{n-r},R)$ with differential $(-1)^r(d^C)^{*}$.
-For a bilinear form $\beta$ of degree (@def:graded-object) (@def:complex-form) $n$ on $C$ set
+For a bilinear form $\beta$ of @{term:def:graded-object/degree} (@def:complex-form) $n$ on $C$ set
 $$
 \beta^{\sharp}_r\colon C_r\too(C^{n-*})_r,
 \qquad
@@ -238,7 +238,7 @@ A @{term:def:chain-complexes/chain-map} $\beta^{\sharp}$ is a chain equivalence 
 
 ::: {.proposition #prop:form-on-homology title="The induced pairing on homology"}
 
-Let $\beta$ be a $W$-valued bilinear form of degree (@def:graded-object) (@def:complex-form) $n$ on $C$ and let $p+q=n$.
+Let $\beta$ be a $W$-valued bilinear form of @{term:def:graded-object/degree} (@def:complex-form) $n$ on $C$ and let $p+q=n$.
 The assignment
 $$
 \bar\beta_{p,q}\bigl([x],[y]\bigr)=\beta_{p,q}(x,y)
@@ -271,7 +271,7 @@ Then $b_p=0$ for every $p$.
 
 ::: {.proof}
 
-Apply the hypothesis in degree (@def:graded-object) $p$, then in degree $p-1$ to the vectors $d^Cx,d^Cy\in C_{p-1}$, which is where that instance of the hypothesis lives; for $x,y\in C_p$,
+Apply the hypothesis in @{term:def:graded-object/degree} $p$, then in degree $p-1$ to the vectors $d^Cx,d^Cy\in C_{p-1}$, which is where that instance of the hypothesis lives; for $x,y\in C_p$,
 $$
 b_p(x,y)=b_{p-1}(d^Cx,d^Cy)=b_{p-2}\bigl((d^C)^2x,(d^C)^2y\bigr)=b_{p-2}(0,0)=0,
 $$
@@ -282,7 +282,7 @@ the last step because $(d^C)^2=0$ and a bilinear form vanishes on a pair with a 
 
 Let $C\in\mathbf{Ch}(R\text{-}\mathbf{Mod})$ and let $n=2m$.
 
-1. If $C$ is concentrated in degree (@def:graded-object) $m$, then $(C\tensor_RC)_n=C_m\tensor_RC_m$, the compatibility condition of @def:complex-form is vacuous, and a $W$-valued bilinear form of degree $n$ on $C$ is a $W$-valued bilinear form on the module $C_m$ in the sense of @def:form-presheaves.
+1. If $C$ is concentrated in @{term:def:graded-object/degree} $m$, then $(C\tensor_RC)_n=C_m\tensor_RC_m$, the compatibility condition of @def:complex-form is vacuous, and a $W$-valued bilinear form of degree $n$ on $C$ is a $W$-valued bilinear form on the module $C_m$ in the sense of @def:form-presheaves.
 
 2. For every $C$, a @{term:def:form-axioms} $\beta$ of degree $n$ induces on $H_m(C)$ a pairing satisfying
 $$
@@ -327,7 +327,7 @@ Every morphism $f'\colon M\to N$ lifts to a @{term:def:chain-complexes/chain-map
 ::: {.proof}
 
 This is [@Wei94, Thm. 2.2.6].
-The lift is built degree (@def:graded-object) by degree: $f_0$ lifts $f'\epsilon$ along the epimorphism $\eta$ because $P_0$ is @{term:def:projective-module/projective}, and $f_n$ lifts $f_{n-1}d^P_n$ along $Q_n\twoheadrightarrow\operatorname{im}d^Q_n$ for the same reason, the composite landing in $\ker d^Q_{n-1}=\operatorname{im}d^Q_n$ by exactness of $Q$ and $d^Pd^P=0$.
+The lift is built @{term:def:graded-object/degree} by degree: $f_0$ lifts $f'\epsilon$ along the epimorphism $\eta$ because $P_0$ is @{term:def:projective-module/projective}, and $f_n$ lifts $f_{n-1}d^P_n$ along $Q_n\twoheadrightarrow\operatorname{im}d^Q_n$ for the same reason, the composite landing in $\ker d^Q_{n-1}=\operatorname{im}d^Q_n$ by exactness of $Q$ and $d^Pd^P=0$.
 The homotopy is built by the same induction, from the observation that $d^Q_n\bigl(f_n-g_n-s_{n-1}d^P_n\bigr)=0$, so the difference lifts again.
 Only projectivity of the $P_n$, exactness of both augmented complexes and additivity are used; the $Q_n$ need not be projective.
 :::

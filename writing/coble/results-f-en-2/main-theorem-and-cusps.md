@@ -6,7 +6,7 @@ The degree-six polarized Enriques model arising from Enriques' original construc
 
 ::: {.theorem #thm:fen2_main title="Compactification of $\fentwo$"}
 
-Let $\ksbacpt{\fentwo}$ denote the @{term:def:ksba-compactification/ksba-compactification} of the moduli space $\fentwo$ of numerically polarized @{term:def:enriques-surface/enriques-surfaces} of degree (@def:graded-object) (@def:numerical-polarization) $2$.
+Let $\ksbacpt{\fentwo}$ denote the @{term:def:ksba-compactification/ksba-compactification} of the moduli space $\fentwo$ of numerically polarized @{term:def:enriques-surface/enriques-surfaces} of @{term:def:numerical-polarization/degree} $2$.
 Let $\semitorfan = \theset{\semifan{F}_k}_{k=1}^5$ be the collection of folded semifans for the $0$-cusps.
 
 1. The normalization $\normksbacpt{\fentwo}$ is isomorphic to the @{term:def:semitoroidal-compactification} $\semifancpt{\fentwo}{\semitorfan}$ [@AEGS25, Thm. 1.1].

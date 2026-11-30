@@ -74,7 +74,7 @@ This is [@Nik80, Thm. 3.6.2].
 :::
 
 ::: {.theorem #thm:two-elementary-surjectivity title="Nikulin's surjectivity theorem"}
-Let $L$ be an even (@def:even-bilinear-form) @{term:def:definiteness/indefinite} @{term:def:polarization/nondegenerate} $2$-elementary lattice. Its @{term:def:discriminant-rep/quadratic-discriminant-representation} is surjective; thus its @{term:def:mm-integral-spinor-data} fits into the @{term:def:exact-complex/exact} sequence of @{term:def:group/groups}
+Let $L$ be an @{term:def:even-lattice/even} @{term:def:definiteness/indefinite} @{term:def:polarization/nondegenerate} $2$-elementary lattice. Its @{term:def:discriminant-rep/quadratic-discriminant-representation} is surjective; thus its @{term:def:mm-integral-spinor-data} fits into the @{term:def:exact-complex/exact} sequence of @{term:def:group/groups}
 $$
 1\too\widetilde\Orth(L)\too\Orth(L)
 \xrightarrow{\rho_{L,q}}\Orth(A_{L,q})\too1.

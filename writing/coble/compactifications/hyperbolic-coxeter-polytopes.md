@@ -22,7 +22,7 @@ The @{term:def:closed-half-space} is the union of the @{term:def:closed-half-spa
 On a @{term:def:euclidean-structure/euclidean-space} with $f=(\,\cdot\,,\alpha)$ for a nonzero $\alpha$, the @{term:def:closed-half-space} is the union $H_\alpha\union A_\alpha$ of the hyperplane $H_\alpha=\alpha^{\perp}$ with the @{term:def:closed-half-space/open-half-space} $A_\alpha=\theset{\lambda\mid(\lambda,\alpha)>0}$ [@Hum90, §1.12].
 :::
 
-::: {.definition #def:closed-cone title="Closed cone" defines="cone in a real vector space; closed cone; cone|cone; closed-cones|closed cones"}
+::: {.definition #def:closed-cone title="Closed cone" defines="cone in a real vector space; closed cone; cone|cone; closed-cones|closed cones; cones|cones"}
 
 A @{term:def:closed-cone/cone} in a real vector space $V$ is a subset $C\subseteq V$ that is closed under multiplication by positive scalars: $\lambda x\in C$ for all $x\in C$ and $\lambda>0$.
 A @{term:def:closed-cone/closed-cone} is a cone that is a @{term:def:closed-subset} of $V$.
@@ -105,14 +105,14 @@ $$
 U \definedas \Union_{w\in W} w\!\left(\oC\right) \iscontainedin V^*
 .
 $$
-When $G$ is @{term:def:polarization/nondegenerate} it identifies $V$ with $V^*$, and $\oC$ becomes the cone (@def:closed-cone) $\theset{v\in V \mid \beta(v,\alpha_s)\geq 0}$ over the closure of a @{term:def:weyl-chamber} in the sense of @def:weyl-chamber.
+When $G$ is @{term:def:polarization/nondegenerate} it identifies $V$ with $V^*$, and $\oC$ becomes the @{term:def:closed-cone/cone} $\theset{v\in V \mid \beta(v,\alpha_s)\geq 0}$ over the closure of a @{term:def:weyl-chamber} in the sense of @def:weyl-chamber.
 :::
 
 ::: {.theorem #thm:tits-cone title="Properties of the Tits cone"}
 
 Let $(W,S)$, $\oC$ and $U$ be as in @def:tits-cone, and for $f\in \oC$ write $I(f) \definedas \theset{s\in S \mid f(\alpha_s) = 0}$.
 
-1. $U$ is a convex cone (@def:closed-cone), and $\oC$ is a @{term:def:fundamental-domain/strict-fundamental-domain} for the action of $W$ on $U$: every $W$-orbit in $U$ meets $\oC$ in exactly one point.
+1. $U$ is a convex @{term:def:closed-cone/cone}, and $\oC$ is a @{term:def:fundamental-domain/strict-fundamental-domain} for the action of $W$ on $U$: every $W$-orbit in $U$ meets $\oC$ in exactly one point.
 
 2. The @{term:def:group-orbit/stabilizer} of $f\in\oC$ in $W$ is the @{term:def:coxeter-subdiagram/standard-parabolic-subgroup} $W_{I(f)}$ of @def:coxeter-subdiagram.
 
@@ -146,7 +146,7 @@ For the @{term:def:euclidean-structure} on $E$ induced by $G$, each $s\in S$ act
 
 ::: {.proof}
 
-This is [@Hum90, §6.5], where the vector $\lambda$ spanning the radical (@def:two-witnesses) is $\delta$.
+This is [@Hum90, §6.5], where the vector $\lambda$ spanning the @{term:def:two-witnesses} is $\delta$.
 :::
 
 ## Vertices of a Coxeter polytope
@@ -172,7 +172,7 @@ Let $I\iscontainedin S$.
    $$
    is a single point of $\HH^n_L$, an **ordinary vertex** of $P$ when it lies in $\overline{P}$.
 
-2. If $\Sigma_I$ is parabolic (@def:definiteness) of rank $n-1$, then $\dim A_I = n$, the form $\restrictionof{\beta_L}{A_I}$ is negative semidefinite with radical (@def:two-witnesses) a line $\RR\eta$ spanned by an @{term:def:orthogonal-complement/isotropic} vector $\eta$, one has $A_I^{\perp L_\RR} = \RR\eta$, and
+2. If $\Sigma_I$ is parabolic (@def:definiteness) of rank $n-1$, then $\dim A_I = n$, the form $\restrictionof{\beta_L}{A_I}$ is negative semidefinite with @{term:def:two-witnesses} a line $\RR\eta$ spanned by an @{term:def:orthogonal-complement/isotropic} vector $\eta$, one has $A_I^{\perp L_\RR} = \RR\eta$, and
    $$
    \Intersect_{s\in I}\overline{H_s}
    $$
@@ -202,7 +202,7 @@ Sending an ideal vertex $[\eta]$ of $P$ to the set $I$ of all @{term:not:coxeter
 ::: {.proof}
 Let $[\eta]$ be an ideal vertex and $I$ the set of walls through it, so $A_I \iscontainedin \eta^{\perp}$ and $\Sigma_I$ is parabolic (@def:definiteness) of rank $n-1$ by @prop:polytope-vertex-subdiagram.
 Suppose $\Sigma_J$ is parabolic with $J\containing I$.
-Writing $r\leq 1$ for the dimension of the radical (@def:two-witnesses) of $\restrictionof{\beta_L}{A_J}$, one has $\dim A_J - r = \rank(\restrictionof{\beta_L}{A_J})\leq n_-(L_\RR) = n$, so $\dim A_J\leq n+1$; and $\dim A_J = n+1$ would make $A_J = L_\RR$, whose form is @{term:def:polarization/nondegenerate} of @{term:def:signature} $(1,n)$ rather than negative semidefinite.
+Writing $r\leq 1$ for the dimension of the @{term:def:two-witnesses} of $\restrictionof{\beta_L}{A_J}$, one has $\dim A_J - r = \rank(\restrictionof{\beta_L}{A_J})\leq n_-(L_\RR) = n$, so $\dim A_J\leq n+1$; and $\dim A_J = n+1$ would make $A_J = L_\RR$, whose form is @{term:def:polarization/nondegenerate} of @{term:def:signature} $(1,n)$ rather than negative semidefinite.
 Hence $\dim A_J\leq n = \dim A_I$, so $A_J = A_I$ and every wall indexed by $J$ contains $A_I^{\perp} = \RR\eta$, that is, passes through $[\eta]$.
 By the choice of $I$ this gives $J = I$.
 :::
@@ -249,7 +249,7 @@ Then
 
 Since $P$ is a simplex, the $\alpha_s$ for $s\in S$ form a @{term:def:based-module} of $L_\RR$, and the closure of $P$ in the projective (@def:hyperbolic-model) model is the convex hull of the $n+1$ points $v_s$, where $v_s$ spans the line $A_{S\sm\theset{s}}^{\perp}$.
 So $A_{S\sm\theset{s}} = v_s^{\perp}$, and $\Sigma_{S\sm\theset{s}}$ has the @{term:def:coxeter-gram-form} $\restrictionof{\beta_L}{v_s^\perp}$.
-As $L_\RR$ has signature $(1,n)$, @thm:sylvester gives: $v_s^2 > 0$ exactly when $v_s^{\perp}$ is @{term:def:definiteness/negative-definite}, that is $\Sigma_{S\sm\theset{s}}$ is elliptic; $v_s^2 < 0$ exactly when $v_s^{\perp}$ is @{term:def:polarization/nondegenerate} of signature $(1,n-1)$, that is $\Sigma_{S\sm\theset{s}}$ is hyperbolic; and $v_s^2 = 0$ exactly when $v_s^{\perp}$ is @{term:def:definiteness}, with radical (@def:two-witnesses) $\RR v_s$.
+As $L_\RR$ has signature $(1,n)$, @thm:sylvester gives: $v_s^2 > 0$ exactly when $v_s^{\perp}$ is @{term:def:definiteness/negative-definite}, that is $\Sigma_{S\sm\theset{s}}$ is elliptic; $v_s^2 < 0$ exactly when $v_s^{\perp}$ is @{term:def:polarization/nondegenerate} of signature $(1,n-1)$, that is $\Sigma_{S\sm\theset{s}}$ is hyperbolic; and $v_s^2 = 0$ exactly when $v_s^{\perp}$ is @{term:def:definiteness}, with @{term:def:two-witnesses} $\RR v_s$.
 
 By @thm:coxeter-polytope-volume(2), $P$ is compact exactly when every $v_s$ lies in $\HH^n_L$, which is (1).
 By @thm:coxeter-polytope-volume(3), $\vol(P) = \infty$ exactly when some $v_s$ lies outside $\overline{\HH^n_L}$, which is (3).

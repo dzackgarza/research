@@ -77,9 +77,9 @@ Enough projectives (@def:module-subcategories) is not used; the statement is for
 
 The @{term:def:comonad-resolution} associated to an adjunction is constructed as follows.
 
-Let $F\colon\mcc\to\mca$ be left adjoint (@def:pairing-adjoints) to $U\colon\mca\to\mcc$.
+Let $F\colon\mcc\to\mca$ be left adjoint to $U\colon\mca\to\mcc$.
 The composite $\bot=FU$, with counit $\eps\colon\bot\Rightarrow\id_{\mca}$ and comultiplication built from the unit, is a comonad on $\mca$ [@Wei94, Def. 8.6.1, Main Application 8.6.2].
-For an object $X$ of $\mca$, the associated augmented simplicial object has $\bot^{\,n+1}X$ in degree (@def:graded-object) $n$, with faces and degeneracies induced by $\eps$ and the unit [@Wei94, 8.6.4].
+For an object $X$ of $\mca$, the associated augmented simplicial object has $\bot^{\,n+1}X$ in @{term:def:graded-object/degree} $n$, with faces and degeneracies induced by $\eps$ and the unit [@Wei94, 8.6.4].
 If $\mca$ is abelian, its alternating-face @{term:def:chain-complexes} is defined, but *need not be an exact resolution of $X$*.
 The general result is that the augmented simplicial object becomes left contractible *after applying $U$* [@Wei94, Prop. 8.6.10]; exactness of the augmented @{term:def:chain-complexes} in $\mca$ follows, for example, when $X$ is $\bot$-projective [@Wei94, Prop. 8.6.8].
 For a counterexample to unconditional exactness, take $\mcc=\mca=\mathbf{Ab}$, $F(V)=(\bZ/2)\tensor_{\bZ}V$, $U(M)=\Hom_{\bZ}(\bZ/2,M)$, and $X=\bZ$. The tensor–Hom adjunction gives $\bot X=0$, so the augmented complex $0\to X\to0$ is not exact.
@@ -116,7 +116,7 @@ $L^{0}_{U}(A,\epsilon)$ is the Witt @{term:def:group/group} of nonsingular $\eps
 ::: {.proof}
 
 This is [@Ran98, Ex. 20.11].
-In dimension $0$ a Poincaré complex of @def:poincare-complex is a @{term:def:chain-complexes} concentrated in degree (@def:graded-object) $0$ together with a symmetric or quadratic structure whose component $\phi_0\colon C^0\to C_0$ is a chain @{term:def:equivalence-of-objects}, which is exactly a nonsingular form on $C_0$ in the sense of @def:polarization; cobordism of such complexes is @{term:def:witt-class/witt-equivalence} of @def:witt-class, and the intermediate $L$-group is the quotient by the forms admitting a lagrangian, which is @def:lagrangian.
+In dimension $0$ a Poincaré complex of @def:poincare-complex is a @{term:def:chain-complexes} concentrated in @{term:def:graded-object/degree} $0$ together with a symmetric or quadratic structure whose component $\phi_0\colon C^0\to C_0$ is a chain @{term:def:equivalence-of-objects}, which is exactly a nonsingular form on $C_0$ in the sense of @def:polarization; cobordism of such complexes is @{term:def:witt-class/witt-equivalence} of @def:witt-class, and the intermediate $L$-group is the quotient by the forms admitting a lagrangian, which is @def:lagrangian.
 A @{term:def:hyperbolic-form/hyperbolic-form} admits a lagrangian, so its class in $L^0$ is zero, as is its @{term:def:witt-class} by @prop:metabolic-witt-trivial.
 :::
 
@@ -139,7 +139,7 @@ Then $C_{+}(\mca)$ is a @{term:def:model-category} in which
 
 - the fibrations are the epimorphisms, and
 
-- the cofibrations are the @{term:def:injective-map/injective-maps} $i$ for which $\coker i$ has a projective object of $\mca$ in each degree (@def:graded-object)
+- the cofibrations are the @{term:def:injective-map/injective-maps} $i$ for which $\coker i$ has a projective object of $\mca$ in each @{term:def:graded-object/degree}
 
 [@Qui67, Ch. I §1, Ex. B].
 The cofibrant replacement of an object of $\mca$ concentrated in degree $0$ is a @{term:def:resolution/projective-resolution} of that object.

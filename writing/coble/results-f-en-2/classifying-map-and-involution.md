@@ -35,7 +35,7 @@ of @prop:enriques-involution-extends(2), from the normalization $\normalize{B}$ 
 
 The normalization of the @{term:def:ksba-compactification/ksba-compactification} dominates its Baily–Borel compactification: at a Type II boundary point, the elliptic modulus can be recovered from the slc Enriques pair. Either its double curve is elliptic, or it is a rational curve with four distinguished $A_1$ points. In the latter case, the double cover of $\PP^1$ branched at those points has the required $j$-invariant [@AEGS25, proof of Thm. 5.9; @AET23, Thm. 3.17].
 
-The normalized KSBA space therefore lies between the @{term:def:semitoroidal-compactification} determined by the folded semifans $\semifan{F}_k$ and Baily–Borel. The semitoroidal comparison theorem makes its semifans coarsenings $\semifan{G}_k$ of the $\semifan{F}_k$ [@AE23, Thm. 7.18]. If a maximal (@def:maximal-lattice) cone (@def:closed-cone) were lost in a @{term:def:refinement-coarsening-of-fan/strict-coarsening}, a codimension-one cone of some $\semifan{F}_k$ would parametrize a one-dimensional family of K3 pairs with fewer than the maximal number of double curves while their Enriques quotients had the maximal number. The explicit quotient models have the maximal number of double curves exactly when their K3 covers do [@AEGS25, Prop. 4.8, Cor. 4.9]. Thus the @{term:def:maximal-cone-of-fan/maximal-cones} remain distinct, and the classifying morphism is finite by the semitoroidal cone comparison [@AEGS25, proof of Thm. 5.9].
+The normalized KSBA space therefore lies between the @{term:def:semitoroidal-compactification} determined by the folded semifans $\semifan{F}_k$ and Baily–Borel. The semitoroidal comparison theorem makes its semifans coarsenings $\semifan{G}_k$ of the $\semifan{F}_k$ [@AE23, Thm. 7.18]. If a maximal @{term:def:closed-cone/cone} were lost in a @{term:def:refinement-coarsening-of-fan/strict-coarsening}, a codimension-one cone of some $\semifan{F}_k$ would parametrize a one-dimensional family of K3 pairs with fewer than the maximal number of double curves while their Enriques quotients had the maximal number. The explicit quotient models have the maximal number of double curves exactly when their K3 covers do [@AEGS25, Prop. 4.8, Cor. 4.9]. Thus the @{term:def:maximal-cone-of-fan/maximal-cones} remain distinct, and the classifying morphism is finite by the semitoroidal cone comparison [@AEGS25, proof of Thm. 5.9].
 :::
 
 ::: {.proposition #prop:enriques-semifan-coarsening title="The semifans of the normalized KSBA compactification"}
@@ -44,7 +44,7 @@ Let $\semitorfan = \theset{\semifan{F}_k}_{k=1}^5$ be the @{term:def:generalized
 
 1. The normalization $\normksbacpt{\fentwo}$ dominates the Baily--Borel compactification $\bbcpt{\fentwo}$, and it is the @{term:def:semitoroidal-compactification} for a collection of semifans $\semifan{G}_k$ that coarsen the $\semifan{F}_k$.
 
-2. If the maximal (@def:maximal-lattice) cones (@def:closed-cone) of the $\semifan{G}_k$ are the @{term:def:maximal-cone-of-fan/maximal-cones} of the $\semifan{F}_k$, then $\phi$ is finite.
+2. If the maximal @{term:def:closed-cone/cones} of the $\semifan{G}_k$ are the @{term:def:maximal-cone-of-fan/maximal-cones} of the $\semifan{F}_k$, then $\phi$ is finite.
 
 3. A degeneration of $(\mcz, \eps\mcr_\mcz)$ has the maximal number of double curves if and only if the corresponding degeneration of $(\mcx, \eps\mcr)$ does.
 

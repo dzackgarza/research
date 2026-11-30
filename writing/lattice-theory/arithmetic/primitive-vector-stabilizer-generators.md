@@ -137,7 +137,7 @@ Every section differs from $s$ by a homomorphism $\lambda\colon K_v\too\ZZ$, the
 
 ::: {.lemma #lem:isotropic-complement-structure title="The orthogonal complement of a primitive isotropic vector"}
 
-With the notation of @not:primitive-vector-stabilizer-data, $M_v$ is primitive of rank $n-1$ in $L$, its radical (@def:two-witnesses) is $\ZZ v$, and $K_v$ is an even integral lattice of rank $n-2$ with nondegenerate polarization, so $A_{K_v}=K_v^\#/K_v$ (@def:metric-dual) is finite.
+With the notation of @not:primitive-vector-stabilizer-data, $M_v$ is primitive of rank $n-1$ in $L$, its @{term:def:two-witnesses} is $\ZZ v$, and $K_v$ is an even integral lattice of rank $n-2$ with nondegenerate polarization, so $A_{K_v}=K_v^\#/K_v$ (@def:metric-dual) is finite.
 Moreover $\ZZ v$ is primitive in $M_v$.
 :::
 

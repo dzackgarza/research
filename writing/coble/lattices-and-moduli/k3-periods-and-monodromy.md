@@ -191,7 +191,7 @@ $$
 $$
 defines a @{term:def:orientation-classes} $o_s$ of $H^2(X_s,\RR)$ (@def:orientation-classes).
 
-This class is independent of the choices: replacing $\omega_s$ by $a\omega_s$ with $a\in\CC^*$ acts orientation-preservingly on the real plane $H^{2,0}(X_s)\oplus H^{0,2}(X_s)$, and the Kähler cone (@def:closed-cone) is connected.
+This class is independent of the choices: replacing $\omega_s$ by $a\omega_s$ with $a\in\CC^*$ acts orientation-preservingly on the real plane $H^{2,0}(X_s)\oplus H^{0,2}(X_s)$, and the Kähler @{term:def:closed-cone/cone} is connected.
 In a local trivialization of $\bV_f$, the Hodge line and a Kähler class vary continuously, so $(o_s)_{s\in S}$ is a global section of the sheaf $\operatorname{Or}^+_{\bV_f}$ of @def:orientation-sheaf.
 By @prop:orientation-sheaf-section, $\rho_{f,s_0}$ takes values in $\Orth^+\qty{H^2(X_{s_0},\ZZ)}$.
 The marking $\eta_{s_0}$ is an isometry, so conjugation by $\eta_{s_0}$ maps $\Orth^+\qty{H^2(X_{s_0},\ZZ)}$ onto $\Orth^+(\lkt)$ (@def:lattice-spinor-kernels).

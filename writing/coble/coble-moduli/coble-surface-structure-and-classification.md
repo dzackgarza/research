@@ -179,7 +179,7 @@ A @{term:def:terminal-coble-surface} is the minimal resolution of a maximum rati
 
 ::: {.proposition #prop:coble-degree-two-branch-geometry title="The branch geometry of a degree 2 polarization"}
 
-Let $S$ be a @{term:def:coble-surface} with no $(-2)$-curves, and let $h = [F_1 + F_2] \in \Pic(S)$ be a polarization (@def:polarization-functors) of degree (@def:graded-object) (@def:numerical-polarization) $2$.
+Let $S$ be a @{term:def:coble-surface} with no $(-2)$-curves, and let $h = [F_1 + F_2] \in \Pic(S)$ be a polarization (@def:polarization-functors) of @{term:def:numerical-polarization/degree} $2$.
 Then $\abs{2h}$ defines a morphism $\phi_h\colon S \to \PP^4$ whose image $\mathsf{D}$ is a $4$-nodal quartic @{term:def:degree-of-del-pezzo-surface/del-pezzo-surface}.
 Let $\sigma$ be its deck transformation, and let $C \in \abs{-2K_S}$ be the anti-bicanonical curve.
 

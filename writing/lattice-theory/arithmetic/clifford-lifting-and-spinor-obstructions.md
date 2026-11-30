@@ -181,7 +181,7 @@ $$
 g\mapsto\theta_F(g_F),\qquad
 K_F(M)=\ker\theta_F^M.
 $$
-Then @{term:def:generic-spinor-kernel/k-f-m} is the image of $E_R^{\mathrm{gen}}$, and base change (@def:module-base-change) of lifts gives
+Then @{term:def:generic-spinor-kernel/k-f-m} is the image of $E_R^{\mathrm{gen}}$, and @{term:def:module-base-change/base-change} of lifts gives
 $K_{\mathrm{lift},R}(M)\subseteq K_F(M)$.
 :::
 
@@ -207,7 +207,7 @@ $\operatorname{im}(\theta_R)\cap\ker(c)=\{1\}$.
 
 ::: {.proof}
 
-Assume the stated base change (@def:module-base-change). We prove the exact sequence.
+Assume the stated @{term:def:module-base-change/base-change}. We prove the exact sequence.
 
 1. **Image.** The identity $\theta_A(j(g))=c(\theta_R(g))$ says that $j(g)\in K_A(M_A)$ exactly when $\theta_R(g)\in\ker c$. Thus the indicated restriction of $\theta_R$ maps onto $\operatorname{im}(\theta_R)\cap\ker c$.
 2. **Kernel.** The kernel of that restriction is $\ker\theta_R=K_R(M)$.
@@ -291,7 +291,7 @@ Assume @{term:def:signature} $(2,n)$. We compare the two real characters before 
 
 1. **Negative reflection vector.** If $q(v)<0$, then $v^\perp$ contains a positive two-plane. The reflection fixes that plane pointwise and hence fixes its oriented point in $\Omega_L$. It preserves both components, so its component character is $+1=\operatorname{sgn}(-q(v))$.
 2. **Positive reflection vector.** If $q(v)>0$, choose a positive vector $w\in v^\perp$. On the positive plane $\langle v,w\rangle$, the reflection reverses @{term:def:free-module-orientation/orientation}. The two orientations lie in opposite components, so its component character is $-1=\operatorname{sgn}(-q(v))$.
-3. **Conclusion.** Real orthogonal transformations are products of anisotropic reflections by Cartan–Dieudonné. Steps 1–2 identify the characters on generators; restriction to $O(L)$ and base change (@def:module-base-change) identify the asserted maps and @{term:def:kernel-cokernel/kernels}.
+3. **Conclusion.** Real orthogonal transformations are products of anisotropic reflections by Cartan–Dieudonné. Steps 1–2 identify the characters on generators; restriction to $O(L)$ and @{term:def:module-base-change/base-change} identify the asserted maps and @{term:def:kernel-cokernel/kernels}.
 :::
 
 For signature $(1,n)$ the analogous geometric character is the action on the two components of $\{x:b(x,x)>0\}$. The same reflection argument identifies it with $\chi_{\mathrm{sp}}$. The geometric spaces are the positive-cone components in signature $(1,n)$ and the oriented-positive-two-plane components in signature $(2,n)$.

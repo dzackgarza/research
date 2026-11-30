@@ -44,7 +44,7 @@ It is $0$ or a prime number $p$ [@Lan05, Ch. II, §1].
 
 ::: {.definition #def:algebraically-closed-field title="Algebraically closed field" defines="algebraically closed field; algebraically-closed|algebraically closed"}
 
-A field $k$ is @{term:def:algebraically-closed-field/algebraically-closed} if every polynomial in $k[X]$ of degree (@def:degree-of-polynomial) $\ge1$ has a root in $k$ [@Lan05, Ch. IV, §1].
+A field $k$ is @{term:def:algebraically-closed-field/algebraically-closed} if every polynomial in $k[X]$ of @{term:def:degree-of-polynomial/degree} $\ge1$ has a root in $k$ [@Lan05, Ch. IV, §1].
 :::
 
 ::: {.definition #def:degree-of-polynomial title="Degree of a polynomial" defines="degree of a polynomial; degree|degree"}
@@ -106,7 +106,7 @@ The @{term:def:coble-discriminant-forms/discriminant-generator-length} of a latt
 ::: {.proposition #prop:discriminant-nondegenerate title="Nondegeneracy and polarization of discriminant forms"}
 
 The @{term:def:discriminant/bilinear-discriminant-form} $A_L$ is @{term:def:polarization/nondegenerate}.
-For even (@def:even-bilinear-form) $L$, the quadratic refinement $A_{L,q}$ has bilinearization given by postcomposition of $\bar{\beta}_L$ with
+For @{term:def:even-lattice/even} $L$, the quadratic refinement $A_{L,q}$ has bilinearization given by postcomposition of $\bar{\beta}_L$ with
 $$
 d_L\colon
 \tfrac1{N_b(L)}\bZ/\bZ
@@ -149,7 +149,7 @@ $$
 
 ::: {.proof}
 The first two @{term:def:isomorphism-of-objects/isomorphisms} follow by applying the metric-dual @{term:def:pullback-square} of @def:metric-dual to the orthogonal-sum and twist functors of @def:form-twist.
-The determinant of the twisted adjoint (@def:adjoint-morphism) is $m^{\rank L}$ times the determinant of the original adjoint, which gives the discriminant identity.
+The determinant of the twisted @{term:def:adjoint-morphism/adjoint} is $m^{\rank L}$ times the determinant of the original adjoint, which gives the discriminant identity.
 :::
 
 ## The genus, class set, and spinor genera

@@ -2,7 +2,7 @@
 
 ::: {.proposition #prop:coble-from-nodal-enriques-cover title="Coble surfaces from nodal K3 covers of Enriques surfaces"}
 
-Let the K3 cover of an @{term:def:enriques-surface} acquire an ordinary (@def:two-elementary-isotropic-types) double point that the @{term:def:enriques-surface/enriques-involution} fixes.
+Let the K3 cover of an @{term:def:enriques-surface} acquire an @{term:def:ordinary-double-point} that the @{term:def:enriques-surface/enriques-involution} fixes.
 Then the quotient surface has a quartic singularity whose resolution is an irreducible smooth rational curve $D_0$ with $D_0^2 = -4$.
 The resolved surface $S$ is a @{term:def:coble-surface}.
 It is the blowup of $\PP^2$ at the $10$ nodes of a rational plane sextic, and the @{term:def:strict-transform/proper-transform} of the sextic is $D_0\in\abs{-2K_S}$ [@Nue15, §3, p. 8].

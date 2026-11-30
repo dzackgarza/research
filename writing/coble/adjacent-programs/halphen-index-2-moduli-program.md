@@ -20,7 +20,7 @@ notes: |-
 
 A @{term:def:halphen-surface-index/rational-genus-one-surface} is a smooth projective rational surface $Y$ with a @{term:def:relatively-minimal-fibration} $\pi: Y\to\PP^1$ whose generic @{term:def:fiber-cofiber} is a smooth geometrically integral curve of genus one. The term @{term:def:halphen-surface-index} is also used here without requiring a section; a section makes the fibration Jacobian.
 Its **index (@def:index) (@def:halphen-surface-index)** is the minimal $m$ with $\pi$ given by $|-mK_Y|$.
-A @{term:def:halphen-surface-index/halphen-pencil-of-index-m} is a pencil of degree (@def:graded-object) $3m$ curves in $\PP^2$ with 9 basepoints (@def:based-loop); minimally resolving its basepoints gives a @{term:def:halphen-surface-index/halphen-surface-of-index-m}. Equivalently, $Y$ is Halphen of index $m$ when $|-mK_Y|$ has dimension 1, no fixed part, and is basepoint free.
+A @{term:def:halphen-surface-index/halphen-pencil-of-index-m} is a pencil of @{term:def:degree-of-polynomial/degree} $3m$ curves in $\PP^2$ with 9 basepoints (@def:based-loop); minimally resolving its basepoints gives a @{term:def:halphen-surface-index/halphen-surface-of-index-m}. Equivalently, $Y$ is Halphen of index $m$ when $|-mK_Y|$ has dimension 1, no fixed part, and is basepoint free.
 Every relatively minimal @{term:def:halphen-surface-index} is Halphen of some index.
 :::
 
