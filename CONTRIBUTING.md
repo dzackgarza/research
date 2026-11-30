@@ -1260,8 +1260,8 @@ class there before using it.
 
 - Reference a block as `@thm:coble-cusps` ("Theorem 2.9") or
   `[-@thm:coble-cusps]` ("2.9"). A bracketed cluster keeps its text:
-  `[see @thm:a, (ii); @lem:b]`. A use of a defined term links its block,
-  `@def:key`.
+  `[see @thm:a, (ii); @lem:b]`. An ordinary block reference names the block
+  as a result; use a semantic term citation for its vocabulary.
 - The `amsthm-refs` filter rewrites each theorem-family citation into the
   `\ref` and `\longref` commands that `custom-numbered-blocks` resolves
   (`writing/.book/_extensions/dzackgarza/custom-numbered-blocks/cnb-3-crossref.lua`).
@@ -1289,6 +1289,43 @@ class there before using it.
   Quarto numbers it within its chapter. The image lives in the shared
   pandoc-config repository and `scripts/docs_figures.py` stages it into the
   book. A reference to a figure that is not there fails the build.
+
+#### Semantic term references
+
+The defining block owns the displayed vocabulary in its `defines=` attribute.
+Use a bare semantic citation at both the defining occurrence and subsequent
+uses, rather than manually styling a word and appending a block reference:
+
+```markdown
+::: {.definition #def:odd-lattice title="Odd lattices" defines="odd lattice; plural|odd lattices; initial|Odd lattice"}
+An integral lattice $L$ is an @term:def:odd-lattice if ...
+:::
+
+An @term:def:odd-lattice can be compared with other @term:def:odd-lattice/plural.
+```
+
+The first declared form is the canonical display. A semicolon separates forms.
+A named form `name|display` is selected with `/name`; a plain ASCII phrase also
+has a selector formed by lowercasing it and replacing spaces with hyphens.
+For instance, `defines="classical group; group"` permits
+`@term:def:group/group`. Declare plurals, sentence-initial spellings and named
+mathematical forms explicitly. Forms are unstyled text or inline mathematics,
+not independently authored formatting, links or citations. Notation,
+construction and convention identifiers use the same `@term:` prefix.
+
+The pre-render catalogue reads the defining blocks of the configured chapters.
+The renderer supplies both the italicized display and the hyperlink from one
+record. Missing or ambiguous forms, missing blocks, citation clusters and
+hand-wrapped styling or links are errors. The dependency graph records the
+owning block as the prerequisite in the statement or proof containing the tag.
+`just docs-deps` reports raw uses of declared lexical terms even when an ordinary
+block reference follows them. Use `[word]{.other-sense}` only for a genuine
+homonym. The checker does not infer which mathematical sense is intended.
+
+`@def:key` remains a numbered reference to a definition as a block, not a
+term. The spelling and hyperlink of a semantic citation cannot be authored
+independently. This renderer is part of the Quarto book; standalone Pandoc
+documents need the corresponding registry-aware filter before adopting the tags.
 
 ### Citations (`CITE-*`)
 
@@ -1422,8 +1459,9 @@ the first `[tikzcd-figure-error]` line of the render log.
 
 ### House parameters
 
-- **Definiendum (`DEF-26`, `PR-10`).** The term being defined is in *italics*
-  at its defining occurrence and nowhere else.
+- **Definiendum (`DEF-26`, `PR-10`).** In the book, the semantic term citation
+  renders the declared form in *italics* and links to its owner, including at the
+  defining occurrence. Outside that pipeline, italicize the definiendum.
 - **Audience (`PR-18`).** The book's reader is the audience of `DEF-12` and
   `DEF-13`: comfortable with $\infty$-categories, $\mathbb{E}_1$- and
   $\mathbb{E}_\infty$-ring spectra, $\mathbf{LMod}_R$ versus

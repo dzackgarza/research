@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import shutil
 import subprocess
 from pathlib import Path
 
@@ -121,6 +122,7 @@ def test_semantic_uses_supply_graph_edges_without_manual_refs(tmp_path):
     "@term:prop:consumer",
     "[@term:def:odd-lattice]",
     "**@term:def:odd-lattice**",
+    "$@term:def:odd-lattice$",
     "[@term:def:odd-lattice](https://example.com)",
 ])
 def test_invalid_tags_fail_preflight_and_graph(tmp_path, bad):
@@ -137,3 +139,76 @@ def test_adjacent_manual_reference_does_not_satisfy_semantic_use(tmp_path):
     _, findings = run_graph(book(tmp_path, usage))
     assert any(f["kind"] == "uncited-term" and f["detail"] == "odd lattice"
                and f["blocks"][0] == "prop:consumer" for f in findings), findings
+
+
+def test_real_quarto_renders_link_label_and_math_from_one_declaration(tmp_path):
+    project = book(tmp_path)
+    extension = project / "_extensions/local/amsthm-refs"
+    shutil.copy(EXTENSIONS / "amsthm-refs/amsthm-refs.lua", extension)
+    shutil.copy(EXTENSIONS / "amsthm-refs/_extension.yml", extension)
+    shutil.copytree(EXTENSIONS / "amsthm-divs", project / "_extensions/local/amsthm-divs")
+    shutil.copytree(EXTENSIONS.parent / "dzackgarza/custom-numbered-blocks",
+                    project / "_extensions/dzackgarza/custom-numbered-blocks")
+    (project / "_quarto.yml").write_text(
+        "project:\n  type: book\n  output-dir: _site\n  pre-render: [./terms.sh]\n"
+        "book:\n  title: Semantic terms\n  chapters: [index.md, concepts/definitions.md]\n"
+        "format: html\nfilters: [amsthm-refs, amsthm-divs, custom-numbered-blocks]\n"
+        "custom-numbered-blocks:\n  appearances:\n    thmlike:\n"
+        "      container: quartothmlike\n  groups:\n    blocks:\n"
+        "      appearance: thmlike\n  classes:\n"
+        "    definition: {group: blocks, label: Definition}\n"
+        "    proposition: {group: blocks, label: Proposition}\n"
+        "    notation: {group: blocks, label: Notation}\n"
+    )
+    script = project / "terms.sh"
+    script.write_text(
+        f'#!/bin/sh\nuv run --script "{SCRIPTS / "docs_terms.py"}" '
+        '--project . --registry ._term_registry.json\n'
+    )
+    script.chmod(0o755)
+    proc = subprocess.run(["quarto", "render", str(project)], text=True,
+                          capture_output=True, timeout=180)
+    assert proc.returncode == 0, proc.stdout + proc.stderr
+    html = (project / "_site/index.html").read_text()
+    assert 'href="concepts/definitions.html#def:odd-lattice"' in html
+    assert '<em>odd lattice</em>' in html
+    assert '<em>odd lattices</em>' in html
+    assert 'data-definition="def:group"' in html
+    assert '<em>group</em>' in html
+    assert 'href="concepts/definitions.html#not:example-symbol"' in html
+    assert r'\(x\)' in html
+    assert '@term:' not in html
+    definitions = (project / "_site/concepts/definitions.html").read_text()
+    assert 'id="def:odd-lattice"' in definitions
+    assert 'href="definitions.html#def:odd-lattice"' in definitions or 'href="#def:odd-lattice"' in definitions
+
+    path = project / "concepts/definitions.md"
+    path.write_text(path.read_text().replace('defines="odd lattice;', 'defines="odd integral lattice;'))
+    proc = subprocess.run(["quarto", "render", str(project)], text=True,
+                          capture_output=True, timeout=180)
+    assert proc.returncode == 0, proc.stdout + proc.stderr
+    html = (project / "_site/index.html").read_text()
+    assert '<em>odd integral lattice</em>' in html
+    assert '<em>odd lattice</em>' not in html
+
+
+def test_invalid_declaration_cannot_reuse_a_stale_catalogue(tmp_path):
+    project = book(tmp_path)
+    assert run_registry(project).returncode == 0
+    path = project / "concepts/definitions.md"
+    path.write_text(path.read_text().replace(
+        "plural|odd lattices", "plural|odd lattices; plural|different lattices"
+    ))
+    result = run_registry(project)
+    assert result.returncode != 0
+    assert "ambiguous" in result.stderr
+    assert not (project / "._term_registry.json").exists()
+
+
+def test_declared_display_does_not_override_the_renderer(tmp_path):
+    project = book(tmp_path, definitions=DECLARATIONS.replace(
+        'defines="odd lattice;', 'defines="**odd lattice**;'
+    ))
+    result = run_registry(project)
+    assert result.returncode != 0
+    assert "unstyled inline text" in result.stderr

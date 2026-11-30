@@ -41,9 +41,9 @@ since $\bR$ is flat over $\bZ$.
 
 
 
-::: {.definition #def:even-lattice title="Even lattices" defines="even lattice; $\mathbf{EvenLat}_R$"}
+::: {.definition #def:even-lattice title="Even lattices" defines="even lattice; plural|even lattices; initial|Even lattice; symbol|$\mathbf{EvenLat}_R$"}
 
-An $R$-lattice $L$ is *even* when $\beta_L$ is even in the sense of @def:even-bilinear-form.
+An $R$-lattice $L$ is an @term:def:even-lattice when $\beta_L$ is even in the sense of @def:even-bilinear-form.
 Write $\mathbf{EvenLat}_R\hookrightarrow\mathbf{Lat}_R$ for the corresponding replete full subcategory (@def:property-structure-stuff).
 :::
 

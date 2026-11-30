@@ -212,6 +212,8 @@ CITE_KEY = re.compile(r"(?<![\w@/.])@\{?([A-Za-z0-9_][\w:.#$%&+?<>~/-]*\w)\}?")
 
 
 def key_kind(key: str) -> str:
+    if key.startswith("term:"):
+        return "term"
     sep = re.search(r"[-:]", key)
     prefix = key[:sep.start()] if sep else key
     if sep and sep.group() == "-" and prefix in QUARTO_PREFIXES:
@@ -221,6 +223,15 @@ def key_kind(key: str) -> str:
     if key.startswith("stacks-"):
         return "stacks"
     return "citation"
+
+if SOURCE_ONLY and any("@term:" in text for text in sources.values()):
+    result = subprocess.run(
+        ["uv", "run", "--script", str(Path(__file__).with_name("docs_terms.py")),
+         "--project", str(BOOK)],
+        capture_output=True, text=True,
+    )
+    if result.returncode:
+        failures.extend(result.stderr.splitlines() or [f'docs-terms failed (exit {result.returncode})'])
 
 
 for md, text in prose.items():

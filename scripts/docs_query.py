@@ -58,11 +58,12 @@ import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import docs_dependency_graph as ddg
+import docs_terms
 
 if TYPE_CHECKING:
     from txtai import Embeddings
 
-INDEX_VERSION = 5
+INDEX_VERSION = 6
 EMBEDDING_MODEL = "sentence-transformers/all-MiniLM-L6-v2"
 Row = dict[str, str | bool | int]
 PROVABLE = frozenset({"theorem", "lemma", "corollary", "proposition", "observation", "claim"})
@@ -170,7 +171,7 @@ def scan(file: str, lines: list[str], spans: dict[str, Span], headings: list[Hea
 
 def fingerprint(project: Path, chapters: list[str]) -> str:
     digest = hashlib.sha256(str(INDEX_VERSION).encode())
-    paths = [project / "_quarto.yml", Path(__file__), Path(ddg.__file__),
+    paths = [project / "_quarto.yml", Path(__file__), Path(ddg.__file__), Path(docs_terms.__file__),
              *(project / c for c in chapters)]
     for path in paths:
         stat = path.stat()
@@ -435,7 +436,7 @@ def cmd_catalogue(index: Index, args: argparse.Namespace) -> None:
             book_tasks[user].append({"part": finding.part, "paragraph": finding.paragraph,
                                      "term": finding.detail, "candidates": definitions,
                                      "passage": finding.excerpt,
-                                     "action": "Identify the sense in this passage and cite its definition."})
+                                     "action": "Replace the defined use with its semantic term citation, or mark a genuine homonym."})
         elif finding.kind == ddg.Kind.UNLOCATED_CITATION:
             user, = finding.blocks
             proof_sources[user].append(finding.detail)
@@ -626,7 +627,9 @@ def cmd_term(index: Index, args: argparse.Namespace) -> None:
 def cmd_where(index: Index, args: argparse.Namespace) -> None:
     """Every `@key` in the chapters: its locator, the enclosing block and the heading."""
     key = re.escape(args.key)
-    pattern = re.compile(r"(?<![\w@])-?@" + key + r"(?![\w:.-]*[\w])(?:,\s*([^;\]]*))?")
+    if index.graph.nodes.get(args.key, {}).get("kind") in ddg.DEFINING:
+        key = r"(?:term:" + key + r"(?:/[a-z0-9-]+)?|" + key + ")"
+    pattern = re.compile(r"(?<![\w@])-?@" + key + r"(?![\w:/.-]*[\w])(?:,\s*([^;\]]*))?")
     rows = []
     for chapter in index.chapters:
         file = index.files[chapter]

@@ -41,8 +41,10 @@ Findings, each one a defect in the book:
   - a defining block (definition, construction, notation, convention) with no
     `defines` attribute. The attribute lists what the block defines, separated by
     semicolons: `defines="even lattice; $L^\\#$"`. It is metadata and is not rendered;
-  - a use with no citation: a statement or proof paragraph uses a defined term
-    without citing one of its defining blocks in that paragraph;
+  - a raw use of a defined term, even when an ordinary block reference occurs
+    nearby; a semantic term citation supplies both its display and dependency;
+  - a semantic term reference that is malformed, ambiguous or names no declared
+    form;
   - an unlocated citation: the proof of a logical block cites a whole work, or a chapter,
     section or page of one. If the proof rests on one result of that work, the citation
     must name it; if the proof only says where the argument comes from, the citation is
@@ -62,10 +64,8 @@ from __future__ import annotations
 
 import argparse
 import dataclasses
-import io
 import json
 import re
-import subprocess
 import sys
 from dataclasses import dataclass
 from enum import StrEnum
@@ -74,6 +74,8 @@ from pathlib import Path
 import networkx as nx
 import panflute as pf
 import yaml
+
+from docs_terms import DEFINING, TERM_PREFIX, Registry, chapter_list, defined_terms, parse
 
 AMSTHM_REFS = "_extensions/local/amsthm-refs/amsthm-refs.lua"
 
@@ -162,12 +164,6 @@ def cited_results(key: str, locator: str) -> list[str]:
     return out
 QUARTO_CROSSREF_PREFIXES = ("sec-", "fig-", "tbl-", "eq-")
 
-DEFINING = frozenset({"definition", "construction", "notation", "convention"})
-
-
-def defined_terms(defines: str) -> list[str]:
-    """The terms a `defines` attribute lists, in order: "a; b" is ["a", "b"]."""
-    return [" ".join(t.split()) for t in defines.split(";") if t.strip()]
 
 
 class Kind(StrEnum):
@@ -178,6 +174,7 @@ class Kind(StrEnum):
     MISSING_ID = "missing-id"
     MISSING_DEFINES = "missing-defines"
     UNCITED_TERM = "uncited-term"
+    INVALID_TERM_REFERENCE = "invalid-term-reference"
     PARSE_WARNING = "parse-warning"
     UNLOCATED_CITATION = "unlocated-citation"
 
@@ -203,34 +200,6 @@ class Finding:
     def __str__(self) -> str:
         detail = f' "{self.detail}"' if self.detail else ""
         return f"{self.chapter}: {self.kind}{detail} {' '.join(self.blocks)}".rstrip()
-
-
-def parse(path: Path) -> tuple[pf.Doc, list[str]]:
-    """The chapter's pandoc AST, and the warnings pandoc gave while reading it."""
-    done = subprocess.run(["pandoc", "-f", "markdown", "-t", "json", str(path)],
-                          capture_output=True, text=True, check=True)
-    doc = pf.load(io.StringIO(done.stdout))
-    warnings = [" ".join(line.split()) for line in done.stderr.splitlines() if line.strip()]
-    return doc, warnings
-
-
-def chapter_list(book: dict[str, list[str | dict[str, str | list[str]]]]) -> list[str]:
-    out: list[str] = []
-
-    def walk(items: list[str | dict[str, str | list[str]]]) -> None:
-        for item in items:
-            if isinstance(item, str):
-                out.append(item)
-                continue
-            part = item.get("part")
-            if isinstance(part, str) and part.endswith(".md"):
-                out.append(part)
-            chapters = item.get("chapters")
-            if isinstance(chapters, list):
-                walk(list(chapters))
-
-    walk(book["chapters"])
-    return out
 
 
 def theorem_prefixes(project: Path) -> set[str]:
@@ -270,6 +239,8 @@ def contents(elem: pf.Element, block_classes: set[str]) -> Contents:
         ):
             return
         if isinstance(e, pf.Cite):
+            if any(c.id.startswith(TERM_PREFIX) for c in e.citations):
+                words.append(" ¤ ")
             found.cited.extend((c.id, pf.stringify(pf.Span(*c.suffix)).strip(" ,"))
                                for c in e.citations)
             return
@@ -349,10 +320,12 @@ def build(project: Path) -> tuple[nx.DiGraph, list[Finding]]:
     citations: list[tuple[str, str, str, str, str]] = []
     prose: dict[tuple[str, str], Contents] = {}
     definers: dict[str, set[str]] = {}
+    registry = Registry()
 
     position = 0
     for chapter in chapter_list(config["book"]):
         doc, warnings = parse(project / chapter)
+        registry.collect(doc, chapter)
         for warning in warnings:
             findings.append(Finding(Kind.PARSE_WARNING, chapter, (), warning))
 
@@ -423,7 +396,18 @@ def build(project: Path) -> tuple[nx.DiGraph, list[Finding]]:
             graph.add_edge(source, target, statement=False, proof=False)
         graph.edges[source, target][part] = True
 
+    for error in registry.validate():
+        findings.append(Finding(Kind.INVALID_TERM_REFERENCE, error.chapter, (),
+                                f"@{error.key}: {error.reason}"))
+
     for chapter, source, cited, locator, part in citations:
+        if cited.startswith(TERM_PREFIX):
+            try:
+                target = registry.resolve(cited).owner
+            except ValueError:
+                continue
+            add_edge(source, target, part)
+            continue
         if cited in graph:
             add_edge(source, cited, part)
             continue
@@ -459,10 +443,10 @@ def build(project: Path) -> tuple[nx.DiGraph, list[Finding]]:
 
 def uncited_terms(graph: nx.DiGraph, prose: dict[tuple[str, str], Contents],
                   definers: dict[str, set[str]]) -> list[Finding]:
-    """Find paragraphs using a declared term without a direct citation to a definer.
+    """Locate raw lexical occurrences, including ones beside an ordinary block reference.
 
-    Each finding locates a passage for editorial review. The author can cite the
-    intended definition or mark a homonym with the other-sense span.
+    Replace a use in its defined sense with a semantic term citation; use other-sense
+    only for a genuine homonym.
     """
     if not definers:
         return []
@@ -479,8 +463,6 @@ def uncited_terms(graph: nx.DiGraph, prose: dict[tuple[str, str], Contents],
         for number, (text, cited, excerpt) in enumerate(found.paragraphs, 1):
             for term in sorted({m.group(1) for m in pattern.finditer(text)}):
                 owners = definers[term]
-                if ident in owners or cited & owners:
-                    continue
                 out.append(TermUse(Kind.UNCITED_TERM, chapter, (ident, *sorted(owners)),
                                    term, part, number, excerpt))
     return out

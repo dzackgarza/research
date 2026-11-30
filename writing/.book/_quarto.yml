@@ -1,6 +1,8 @@
 project:
   type: book
   output-dir: _site
+  pre-render:
+    - .assets/term-registry.sh
   post-render:
     - .assets/copy-resources.sh
     - .assets/dependency-graph.sh

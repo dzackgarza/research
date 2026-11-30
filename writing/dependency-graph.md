@@ -150,7 +150,7 @@ Choose a block to see what it rests on, what rests on it, or both, to a chosen d
   const box = document.getElementById("depgraph-findings");
   const kindName = { "dangling": "reference to no block", "cycle": "circular uses",
     "orphan-proof": "proof of no block", "duplicate-id": "id defined twice",
-    "missing-id": "block without an id", "uncited-term": "uncited use",
+    "missing-id": "block without an id", "uncited-term": "untagged defined term", "invalid-term-reference": "invalid semantic term reference",
     "parse-warning": "pandoc warning", "unlocated-citation": "unlocated citation" };
   const counts = {};
   for (const f of findings) counts[f.kind] = (counts[f.kind] || 0) + 1;

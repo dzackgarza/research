@@ -13,9 +13,9 @@ $$
 When $L$ is even (@def:even-lattice) every norm is even, so $L[a]$ is empty for odd $a$.
 :::
 
-::: {.definition #def:odd-lattice title="Odd lattices" defines="odd lattice"}
+::: {.definition #def:odd-lattice title="Odd lattices" defines="odd lattice; plural|odd lattices; initial|Odd lattice"}
 
-An integral lattice $L$ is *odd* if it is not even (@def:even-lattice), that is, if some $v\in L$ has odd norm (@not:lattice-basic-invariants) $\beta_L(v,v)$ [@Nik80, §1.1; @CS10, Ch. 2, §2].
+An integral lattice $L$ is an @term:def:odd-lattice if it is not an @term:def:even-lattice, that is, if some $v\in L$ has odd norm (@not:lattice-basic-invariants) $\beta_L(v,v)$ [@Nik80, §1.1; @CS10, Ch. 2, §2].
 :::
 
 ::: {.definition #def:induced-integral-lattice-structure title="Induced integral lattice structure" defines="induced integral lattice structure; induced integral lattice"}
