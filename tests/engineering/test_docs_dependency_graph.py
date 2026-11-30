@@ -298,6 +298,14 @@ x \arrow[r] & y
         "nominalized-predicate": "PR-50", "local-macro": "NOT-6", "placeholder": "PR-72",
     }
     actual = {f["kind"]: f["policy"] for f in findings}
+    assert all(f["remediation"].strip() for f in findings)
+    assert all(f["remediation"] in done.stderr for f in findings)
+    assert any(f["kind"] == "manual-definiendum" and
+               "@term:def:a" in f["remediation"] and "defines=" in f["remediation"]
+               for f in findings)
+    assert any(f["kind"] == "missing-proof" and
+               "::: {.proof}" in f["remediation"] for f in findings)
+
     assert expected.items() <= actual.items(), findings
     assert any(f["kind"] == "forward-dependency" and
                f["blocks"] == ["thm:later", "thm:after"] for f in findings)
