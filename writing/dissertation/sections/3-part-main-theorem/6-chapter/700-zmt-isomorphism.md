@@ -68,7 +68,7 @@ Finally, $\normalize{B}$ is canonically identified, as a semitoroidal compactifi
 
 ::: {.remark
     title="{Toroidal vs. Semitoroidal Structure}"
-    #rem:toroidal-vs-semitoroidal
+    #rmk:toroidal-vs-semitoroidal
 }
 We finally remark that the resulting compactification exhibits hybrid toroidal/semitoroidal structures:
 

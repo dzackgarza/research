@@ -280,7 +280,7 @@ By @prop:involution_eigenspaces, $S_\star$ and $T_\star$ are orthogonal and rati
 
 ::: {.proposition #prop:k3-cover-eigenlattices title="Eigenlattices of the lattice involutions"}
 
-The invariant and coinvariant sublattices (@not:invariant-coinvariant-sublattices) of $\Idp$, $\Ien$ and $\Inik$ are even (@def:form-axioms) and $2$-elementary.
+The invariant and coinvariant sublattices (@not:invariant-coinvariant-sublattices) of $\Idp$, $\Ien$ and $\Inik$ are even (@def:even-bilinear-form) and $2$-elementary.
 Their isometry classes and their invariants $(r,a,\delta)_n$, where $n = n_+$ is the number of positive eigenvalues, are the following [@AEGS25, Sec. 2.3].
 
 | $L$ | Isometry class | $\rank_\ZZ(L)$ | $\operatorname{sig}(L)$ | $(r,a,\delta)_n$ | $A_L$ |

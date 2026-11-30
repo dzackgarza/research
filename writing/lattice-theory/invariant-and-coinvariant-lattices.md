@@ -3,9 +3,9 @@
 ::: {.definition #def:invariant_coinvariant_lattices title="Invariants and coinvariants of integral group actions" defines="$\epsilon_G$; augmentation ideal $J_G$; invariant lattice; $L^G$; geometric coinvariant lattice; $L_G$; translation submodule; $I_G L$; module coinvariants; $L_G^{\mathrm{mod}}$"}
 Let $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$ and let $\rho\colon G\too\Orth(L)$ be an action of a finite group (@def:group). The homomorphism $\rho$ makes $L$ a left module over the integral group ring $\bZ[G]$, with augmentation $\epsilon_G\colon\bZ[G]\too\bZ$ and augmentation ideal $J_G\definedas\ker(\epsilon_G)$.
 
-The **invariant lattice** is the evaluation (@def:dualizable-object) sublattice $L^G\isoto\Hom_{\bZ[G]}(\bZ,L)\injects L$, with $\bZ$ carrying the trivial action. Its **geometric coinvariant lattice** is $L_G\definedas(L^G)^{\perp_L}$, the orthogonal complement of @def:orthogonal-complement.
+The *invariant lattice* is the evaluation (@def:dualizable-object) sublattice $L^G\isoto\Hom_{\bZ[G]}(\bZ,L)\injects L$, with $\bZ$ carrying the trivial action. Its *geometric coinvariant lattice* is $L_G\definedas(L^G)^{\perp_L}$, the orthogonal complement of @def:orthogonal-complement.
 
-The **translation submodule** is $I_G L\definedas J_G L\injects L$, the image of the group-ring multiplication $J_G\tensor_{\bZ[G]}L\too L$. The **module coinvariants** are $L_G^{\mathrm{mod}}\definedas\bZ\tensor_{\bZ[G]}L$, with their defining cokernel (@def:kernel-cokernel) sequence in $\bZ\text{-}\mathbf{Mod}$
+The *translation submodule* is $I_G L\definedas J_G L\injects L$, the image of the group-ring multiplication $J_G\tensor_{\bZ[G]}L\too L$. The *module coinvariants* are $L_G^{\mathrm{mod}}\definedas\bZ\tensor_{\bZ[G]}L$, with their defining cokernel (@def:kernel-cokernel) sequence in $\bZ\text{-}\mathbf{Mod}$
 $$
 0\too I_G L\injects L\twoheadrightarrow L_G^{\mathrm{mod}}\too0.
 $$
@@ -14,7 +14,7 @@ $$
 ## Integral norm and coinvariant sequences {#sec-integral-coinvariants}
 
 ::: {.theorem #thm:invariants-coinvariants-integral title="Integral invariants, coinvariants, and splitting"}
-Let $G,L$ be as in @def:invariant_coinvariant_lattices, put $n\definedas\cardinality{G}$, and let the integral norm (@def:lattice-basic-invariants) $N_G\definedas\sum_{g\in G}\rho(g)$ factor as $\nu_G\colon L\too L^G\injects L$. Then
+Let $G,L$ be as in @def:invariant_coinvariant_lattices, put $n\definedas\cardinality{G}$, and let the integral norm (@not:lattice-basic-invariants) $N_G\definedas\sum_{g\in G}\rho(g)$ factor as $\nu_G\colon L\too L^G\injects L$. Then
 $$
 L_G=\ker(\nu_G)=\Sat_L(I_G L),
 \qquad
@@ -69,7 +69,7 @@ The image of $\mu_G$ is $I_G L$. The outer derived modules are $H_1(G,L)$ and $H
 :::
 
 ::: {.proof}
-Apply $-\tensor_{\bZ[G]}L$ to the right-module augmentation sequence and $\Hom_{\bZ[G]}(-,L)$ to the left-module sequence. The middle ring module is free (@def:module-subcategories), while $\bZ\tensor_{\bZ[G]}L=L_G^{\mathrm{mod}}$ and $\Hom_{\bZ[G]}(\bZ,L)=L^G$.
+Apply $-\tensor_{\bZ[G]}L$ to the right-module augmentation sequence and $\Hom_{\bZ[G]}(-,L)$ to the left-module sequence. The middle ring module is free (@def:free-module), while $\bZ\tensor_{\bZ[G]}L=L_G^{\mathrm{mod}}$ and $\Hom_{\bZ[G]}(\bZ,L)=L^G$.
 :::
 
 ::: {.proposition #prop:integral-tate-gluing title="Norm and orthogonal-splitting obstructions"}
@@ -91,13 +91,13 @@ In particular the ideal $(n)$ is contained in the annihilators over $\bZ$ of all
 :::
 
 ::: {.proof}
-The first two modules are the kernel (@def:kernel-cokernel) and cokernel (@def:kernel-cokernel) of the norm (@def:lattice-basic-invariants) on module coinvariants (@def:invariant_coinvariant_lattices). The surjection $L\too\nu_G(L)/nL^G$ has kernel $L^G+L_G$: if $\nu_G(x)=ns$, then $x-s\in\ker\nu_G=L_G$, and the converse is immediate. This gives the isomorphism with $C_G$. The inclusions $nL^G\subseteq\nu_G(L)\subseteq L^G$ yield the remaining exact sequence and annihilator containments.
+The first two modules are the kernel (@def:kernel-cokernel) and cokernel (@def:kernel-cokernel) of the norm (@not:lattice-basic-invariants) on module coinvariants (@def:invariant_coinvariant_lattices). The surjection $L\too\nu_G(L)/nL^G$ has kernel $L^G+L_G$: if $\nu_G(x)=ns$, then $x-s\in\ker\nu_G=L_G$, and the converse is immediate. This gives the isomorphism with $C_G$. The inclusions $nL^G\subseteq\nu_G(L)\subseteq L^G$ yield the remaining exact sequence and annihilator containments.
 :::
 
 ## Integral isotypic sublattices {#sec-integral-isotypic-sublattices}
 
 ::: {.definition #def:isotypic-sublattices title="Integral isotypic sublattices" defines="$\operatorname{Ann}_L(\mathfrak a)$; $\mathcal P_G$; integral isotypic sublattice; $L_{\mathfrak p}$"}
-For a two-sided ideal $\mathfrak a$ of the group (@def:group) ring $\bZ[G]$, let $\operatorname{Ann}_L(\mathfrak a)\injects L$ be its annihilator. Let $\mathcal P_G$ be the finite set of minimal two-sided prime ideals of $\bZ[G]$. The **integral isotypic sublattice** indexed by $\mathfrak p\in\mathcal P_G$ is $L_{\mathfrak p}\definedas\operatorname{Ann}_L(\mathfrak p)$.
+For a two-sided ideal $\mathfrak a$ of the group (@def:group) ring $\bZ[G]$, let $\operatorname{Ann}_L(\mathfrak a)\injects L$ be its annihilator. Let $\mathcal P_G$ be the finite set of minimal two-sided prime ideals of $\bZ[G]$. The *integral isotypic sublattice* indexed by $\mathfrak p\in\mathcal P_G$ is $L_{\mathfrak p}\definedas\operatorname{Ann}_L(\mathfrak p)$.
 
 The quotient-ring morphisms assemble into the module exact (@def:exact-complex) sequence
 $$
@@ -122,7 +122,7 @@ Thus invariant lattices are trivial integral isotypic components, and geometric 
 :::
 
 ::: {.proof}
-The integral group (@def:group) ring is an order in the semisimple rational algebra $\bQ[G]$, so $\Delta_G$ is injective (@def:injective-map) with finite cokernel. Let $d>0$ annihilate this cokernel. For each $\mathfrak p$, choose $a_{\mathfrak p}\in\bZ[G]$ mapping to $d$ in its factor and zero in all others. Since $\Delta_G$ is injective, $\sum_{\mathfrak p}a_{\mathfrak p}=d$ and $\mathfrak p\,a_{\mathfrak p}=0$. Consequently $a_{\mathfrak p}L\subseteq L_{\mathfrak p}$ and $dL\subseteq\sum L_{\mathfrak p}$, proving finite index (@def:index) and the annihilator containment. Each $L_{\mathfrak p}$ is saturated (@def:saturation) as an intersection of kernels (@def:kernel-cokernel) on the torsion-free module (@def:module-subcategories) $L$.
+The integral group (@def:group) ring is an order in the semisimple rational algebra $\bQ[G]$, so $\Delta_G$ is injective (@def:injective-map) with finite cokernel. Let $d>0$ annihilate this cokernel. For each $\mathfrak p$, choose $a_{\mathfrak p}\in\bZ[G]$ mapping to $d$ in its factor and zero in all others. Since $\Delta_G$ is injective, $\sum_{\mathfrak p}a_{\mathfrak p}=d$ and $\mathfrak p\,a_{\mathfrak p}=0$. Consequently $a_{\mathfrak p}L\subseteq L_{\mathfrak p}$ and $dL\subseteq\sum L_{\mathfrak p}$, proving finite index (@def:index) and the annihilator containment. Each $L_{\mathfrak p}$ is saturated (@def:saturation) as an intersection of kernels (@def:kernel-cokernel) on the torsion-free module (@def:free-module) $L$.
 
 Every simple rational $G$-module admits a $G$-invariant positive-definite rational symmetric form (@def:form-axioms) and hence is self-dual. Thus the group-ring involution $g\mapsto g^{-1}$ fixes each minimal prime, making $a_{\mathfrak p}$ self-adjoint. For $x\in L_{\mathfrak p}$ and $y\in L_{\mathfrak q}$ with $\mathfrak p\ne\mathfrak q$, $a_{\mathfrak p}x=dx$ while $a_{\mathfrak p}y=0$, so $d\beta_L(x,y)=\beta_L(x,a_{\mathfrak p}y)=0$. This gives orthogonality; nondegeneracy follows because the components span $L_\bQ$.
 
@@ -164,7 +164,7 @@ $$
 :::
 
 ::: {.proof}
-Put $S=L^G$, $T=L_G$. By @thm:invariants-coinvariants-integral both sublattices are primitive (@def:primitive-embedding). Each module cokernel (@def:kernel-cokernel) $L/M$, for $M=S,T$, is therefore free (@def:module-subcategories), so restriction of integral functionals is epic. With the form-induced identifications this says that every $x\in M^\#$ is the projection $P_M(w)$ of some $w\in L^\#$, where $P_S=N_G/n$ and $P_T=\id-N_G/n$.
+Put $S=L^G$, $T=L_G$. By @thm:invariants-coinvariants-integral both sublattices are primitive (@def:primitive-embedding). Each module cokernel (@def:kernel-cokernel) $L/M$, for $M=S,T$, is therefore free (@def:free-module), so restriction of integral functionals is epic. With the form-induced identifications this says that every $x\in M^\#$ is the projection $P_M(w)$ of some $w\in L^\#$, where $P_S=N_G/n$ and $P_T=\id-N_G/n$.
 
 The hypotheses give $nw\in L$ and $gw-w\in L$ for every $g\in G$. Thus
 $$
@@ -198,7 +198,7 @@ is the trivial homomorphism.
 :::
 
 ::: {.proof}
-The fixed and orthogonal coinvariant lattices are primitive, nondegenerate (@def:polarization), mutually orthogonal, and have finite-index sum by @thm:invariants-coinvariants-integral. The unimodular gluing correspondence identifies their discriminant modules anti-isometrically and with the gluing cokernel $C_G$. The integral norm (@def:lattice-basic-invariants) identity gives $nC_G=0$, hence the annihilator and length assertions.
+The fixed and orthogonal coinvariant lattices are primitive, nondegenerate (@def:polarization), mutually orthogonal, and have finite-index sum by @thm:invariants-coinvariants-integral. The unimodular gluing correspondence identifies their discriminant modules anti-isometrically and with the gluing cokernel $C_G$. The integral norm (@not:lattice-basic-invariants) identity gives $nC_G=0$, hence the annihilator and length assertions.
 
 The gluing graph is invariant under $G$ because $G$ preserves $L$. Its first projection identifies it with $A_{S,q}$, on which $G$ acts trivially because it fixes $S$ pointwise. Its other projection identifies it with $A_{T,q}$, so equivariance of the graph forces the action on that module to be trivial as well.
 :::

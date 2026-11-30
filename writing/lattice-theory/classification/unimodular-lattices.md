@@ -5,12 +5,12 @@
 ::: {.theorem #thm:indefinite-unimodular-classification title="Classification of indefinite unimodular lattices"}
 Let $L\in\mathbf{Unimod}_{\bZ}$ be indefinite (@def:definiteness), with $\operatorname{sig}(L)=(p,q)$, where $p,q>0$ in the convention of @def:signature.
 
-If $L$ is odd (@def:two-elementary-isotropic-types), there is an isometry
+If $L$ is odd (@def:odd-lattice), there is an isometry
 $$
 L\isoto\latI_{p,q}
 \definedas\generators{1}^{\perp p}\perp\generators{-1}^{\perp q}.
 $$
-If $L$ is even (@def:form-axioms), the Brown invariant of its quadratic discriminant form is zero, and by @thm:milgram this forces $\signature{L}\equiv0\pmod8$. There is then an isometry
+If $L$ is even (@def:even-bilinear-form), the Brown invariant of its quadratic discriminant form is zero, and by @thm:milgram this forces $\signature{L}\equiv0\pmod8$. There is then an isometry
 $$
 L\isoto\latII_{p,q},
 \qquad
@@ -31,7 +31,7 @@ The formulas for $\latI_{p,q}$ and $\latII_{p,q}$ exhibit unimodular integral la
 ## Definite unimodular lattices {#sec-definite-unimodular-classification}
 
 ::: {.theorem #thm:definite-unimodular-class-numbers title="Class numbers of definite unimodular lattices"}
-For each $n\ge1$, the isometry classes of positive-definite odd (@def:two-elementary-isotropic-types) unimodular integral lattices of rank $n$ form the class set $\Cl(\latI_{n,0})$ of @def:genus. Even (@def:form-axioms) positive-definite unimodular lattices (@def:unimodular) exist exactly when $8\mid n$; in rank $n=8k$ their isometry classes form $\Cl(E_8(-1)^{\perp k})$. The class numbers in ranks at most $24$ are recorded in @tbl-unimodular-definite-class-numbers. The odd, even, and total sequences are respectively [OEIS A054911](https://oeis.org/A054911), [OEIS A054909](https://oeis.org/A054909), and [OEIS A005134](https://oeis.org/A005134), in agreement with [@CS10, Table 2.2].
+For each $n\ge1$, the isometry classes of positive-definite odd (@def:odd-lattice) unimodular integral lattices of rank $n$ form the class set $\Cl(\latI_{n,0})$ of @def:genus. Even (@def:even-bilinear-form) positive-definite unimodular lattices (@def:unimodular) exist exactly when $8\mid n$; in rank $n=8k$ their isometry classes form $\Cl(E_8(-1)^{\perp k})$. The class numbers in ranks at most $24$ are recorded in @tbl-unimodular-definite-class-numbers. The odd, even, and total sequences are respectively [OEIS A054911](https://oeis.org/A054911), [OEIS A054909](https://oeis.org/A054909), and [OEIS A005134](https://oeis.org/A005134), in agreement with [@CS10, Table 2.2].
 
 
 The rank-$8$ even lattice (@def:even-lattice) is $E_8(-1)$. In rank $16$ the even lattices are $E_8(-1)^{\perp2}$ and $D_{16}^+(-1)$. In rank $24$ the even lattices are the $24$ Niemeier lattices, distinguished by their root lattices, including the rootless Leech lattice [@CS10, Table 2.2; @CS10, Ch. 16, Thm. 4].

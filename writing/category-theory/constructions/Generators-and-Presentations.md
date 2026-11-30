@@ -6,7 +6,7 @@ Fix a commutative ring $R$.
 
 ::: {.definition #def:generating-frame title="Generating frames" defines="$\operatorname{GenFrame}_I(R)$; generating frame; generating family"}
 
-Fix a set $I$ and write $R^{(I)}$ for the free (@def:module-subcategories) $R$-module on $I$.
+Fix a set $I$ and write $R^{(I)}$ for the free (@def:free-module) $R$-module on $I$.
 The comma category (@def:comma-category) $\bigl(R^{(I)}\downarrow R\text{-}\mathbf{Mod}\bigr)$ has objects the pairs $(M,s)$ with $s\colon R^{(I)}\to M$ an $R$-linear map, and a morphism $(M,s)\to(N,t)$ is an $R$-linear map $f\colon M\to N$ satisfying $fs=t$.
 Let
 $$
@@ -100,7 +100,7 @@ N \arrow[r] &
 0
 \end{tikzcd}
 
-so the datum of a morphism includes the pair $(A_1,A_0)$ of maps of free (@def:module-subcategories) modules.
+so the datum of a morphism includes the pair $(A_1,A_0)$ of maps of free (@def:free-module) modules.
 Relative to the standard bases (@def:based-module), $A_1$ and $A_0$ are matrices over $R$, and $f$ is the $R$-linear map they present.
 The projection $\operatorname{FinPres}(R)\to R\text{-}\mathbf{Mod}$ sends the diagram to $f$.
 :::
@@ -111,7 +111,7 @@ Every $R$-linear map $f\colon M\to N$ is the image of a morphism of $\operatorna
 :::
 
 ::: {.proof}
-Since $R^{n}$ is projective (@def:module-subcategories) and $q_N$ is surjective, $fq_M\colon R^{n}\to N$ factors as $q_NA_0$ for some $A_0\colon R^{n}\to R^{n'}$.
+Since $R^{n}$ is projective (@def:projective-module) and $q_N$ is surjective, $fq_M\colon R^{n}\to N$ factors as $q_NA_0$ for some $A_0\colon R^{n}\to R^{n'}$.
 Then $q_NA_0d_M=fq_Md_M=0$, so $A_0d_M$ lands in $\ker q_N=\im d_N$; since $R^{m}$ is projective and $R^{m'}\to\im d_N$ is surjective, $A_0d_M$ factors as $d_NA_1$ for some $A_1\colon R^{m}\to R^{m'}$.
 :::
 
@@ -138,7 +138,7 @@ In particular $A_0-A_0'=d_Nh_0$ for some $R$-linear map $h_0\colon R^{n}\to R^{m
 The extensions exist: by @def:resolution the modules $\ker d_M$ and $\ker d_N$ have projective resolutions, and splicing them onto the presentations gives $P$ and $Q$.
 The pair $(A_1,A_0)$ is a chain map $P\to Q$ in degrees (@def:graded-object) (@def:chain-complexes) $0$ and $1$ over $f$, because the two squares of @def:presentation-category commute.
 For degree $2$, the composite $A_1d^P_2$ satisfies $d_NA_1d^P_2=A_0d_Md^P_2=0$, so it lands in $\ker d_N=\im d^Q_2$, by exactness of $Q$.
-Since $P_2$ is projective (@def:module-subcategories), it lifts along $Q_2\twoheadrightarrow\im d^Q_2$ to $f_2$ with $d^Q_2f_2=A_1d^P_2$.
+Since $P_2$ is projective (@def:projective-module), it lifts along $Q_2\twoheadrightarrow\im d^Q_2$ to $f_2$ with $d^Q_2f_2=A_1d^P_2$.
 The higher degrees follow by the same induction as in the proof of @thm:resolution-comparison.
 The same argument extends $(A_1',A_0')$.
 Both chain maps lift $f$, so they are chain homotopic by @thm:resolution-comparison.

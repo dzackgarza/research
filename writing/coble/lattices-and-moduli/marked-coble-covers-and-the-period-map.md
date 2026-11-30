@@ -4,17 +4,17 @@ A marked Coble cover is a Coble cover together with a marking of its $K3$ double
 The question settled here is whether the period determines such a cover up to an isomorphism compatible with the involution and the marking (research#800), and it does not: @prop:marked-coble-period-not-injective exhibits two marked covers on one cover, with equal periods and with markings that differ on one of the eleven classes of [@DK13, §3], that no isomorphism identifies.
 research#802 asks for the same thing as an equivalence between the marked Coble covers and the period domain minus the $(-2)$-arrangement, and @prop:phi-marked-is-not-the-period-domain decides it: the period map there is essentially surjective and faithful and not full, so the equivalence fails; @rmk:phi-marked-what-is-decided states the exact form decided.
 
-::: {.definition #def:marked-coble-cover title="Marked Coble covers, their periods and their isomorphisms"}
+::: {.definition #def:marked-coble-cover title="Marked Coble covers, their periods and their isomorphisms" defines="marked Coble cover"}
 
-1. A **marked Coble cover** is a triple $(X,\iota,\varphi)$ with $X$ a $K3$ surface, $\iota$ a nonsymplectic involution whose quotient is a Coble surface of @def:coble-moduli-functor, and $\varphi\colon H^2(X,\bZ)\isoto\lkt$ an isometry with
+1. A *marked Coble cover* is a triple $(X,\iota,\varphi)$ with $X$ a $K3$ surface, $\iota$ a nonsymplectic involution whose quotient is a Coble surface of @def:coble-moduli-functor, and $\varphi\colon H^2(X,\bZ)\isoto\lkt$ an isometry with
 $$
 \varphi\circ\iota^*\circ\varphi^{-1} = \rho,
 $$
 where $\rho\in\Orth(\lkt)$ is $+\id$ on $S_\Co = \generators{2}\oplus\generators{-2}^{\oplus10}$ and $-\id$ on $T_\Co$; this is the notion of @rmk:marked-coble-covers-after-huybrechts, whose $\rho$ is written $I_\Co$ below.
 2. For the classical Coble cover of [@DK13, §3], that is for the double cover $X\to S$ of the blowup $S$ of $\PP^2$ at the ten nodes of an irreducible plane sextic branched along the proper transform of the sextic, the invariant lattice $H^2(X,\bZ)^\iota$ is $S_\Co$, spanned by the classes $e_0 = f^*H$ and $e_i = f^*E_i$ of the pullbacks of a line and of the $i$-th exceptional curve, and its orthogonal complement is $T_\Co$, with $\iota$ acting by $+\id$ on $S_\Co$ and by $-\id$ on $T_\Co$ (@prop:coble-cover-marking).
    The eleven classes are those of pairwise orthogonal divisors of squares $2,-2,\dots,-2$ [@DK13, §3], hence of type $(1,1)$; a holomorphic $2$-form is orthogonal to $H^{1,1}(X)$, so $H^{2,0}(X)\subseteq T_\Co\tensor_\bZ\bC$.
-3. The **period** of $(X,\iota,\varphi)$ is the point $\varphi_\bC(H^{2,0}(X))$ of the period domain $\bD(T_\Co)$ of @def:type-iv-period-domain, the value of the period map $\mathcal P_\Co$ of @rmk:marked-coble-covers-after-huybrechts.
-4. An **isomorphism** of marked Coble covers $(X,\iota,\varphi)\to(X',\iota',\varphi')$ is a biholomorphic map $f\colon X\to X'$ with $f\circ\iota\circ f^{-1} = \iota'$ and $\varphi\circ f^* = \varphi'$.
+3. The *period* of $(X,\iota,\varphi)$ is the point $\varphi_\bC(H^{2,0}(X))$ of the period domain $\bD(T_\Co)$ of @def:type-iv-period-domain, the value of the period map $\mathcal P_\Co$ of @rmk:marked-coble-covers-after-huybrechts.
+4. An *isomorphism* of marked Coble covers $(X,\iota,\varphi)\to(X',\iota',\varphi')$ is a biholomorphic map $f\colon X\to X'$ with $f\circ\iota\circ f^{-1} = \iota'$ and $\varphi\circ f^* = \varphi'$.
 
 :::
 

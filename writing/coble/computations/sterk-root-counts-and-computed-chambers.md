@@ -155,7 +155,7 @@ $$
 and in $N_2$ it is the same matrix with the entry in position $(9,9)$ replaced by $-2$.
 The matrix expressing the ten vectors in the basis $\eps_1,\dots,\eps_{10}$ has determinant $1$ for $c=1$ and $2$ for $c=2$, which gives the $\ZZ$-basis in (1) and the index in (2).
 
-Every product of two vectors of $N_1 = (U\oplus E_8)(2)$ is even (@def:form-axioms), so every vector of $N_1$ has even divisibility; the ten vectors are primitive (@def:primitive-embedding), so each has divisibility $2$.
+Every product of two vectors of $N_1 = (U\oplus E_8)(2)$ is even (@def:even-bilinear-form), so every vector of $N_1$ has even divisibility; the ten vectors are primitive (@def:primitive-embedding), so each has divisibility $2$.
 In $N_2$ the vectors $-\eps_{2+i}$ are orthogonal to $U$ and pair evenly with $E_8(2)$, and $r_2$ has $r_2\cdot\eps_1 = 2$, $r_2\cdot\eps_2 = 0$ and pairs evenly with $E_8(2)$; so these nine vectors have divisibility $2$.
 
 The bond invariant of @def:bond-invariant is $t = 4\cdot 2^2/((-4)(-4)) = 1$ for two vectors of square $-4$ with product $2$, which is label $3$, and $t = 4\cdot 2^2/((-2)(-4)) = 2$ for $\eps_1-\eps_2$ and $r_2$ in $N_2$, which is label $4$.

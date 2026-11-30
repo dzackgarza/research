@@ -71,7 +71,7 @@ $$
 $$
 be the discriminant quotient morphism.
 By @def:gluing-datum-of-a-pair, $L$ is the inverse image under $\pi$ of the subobject $h\colon(H,0)\injects A_{M\perp N}$.
-The automorphism induced by $\psi_\QQ$ on the target (@def:globular-boundary) of $\pi$ is $U_{\mathrm{mod}}(\bar\psi)$.
+The automorphism induced by $\psi_\QQ$ on the target (@def:codomain-of-a-map) of $\pi$ is $U_{\mathrm{mod}}(\bar\psi)$.
 Hence $\psi_\QQ$ preserves $L$ exactly when $\bar\psi$ preserves the subobject $h$, which is equivalent to the existence of the automorphism $u$ in the commuting square above.
 In that case $\restrictionof{\psi_\QQ}{L}$ is the required isometry.
 :::
@@ -108,7 +108,7 @@ $\varphi_N=\id_N$ exactly when $\rho_M(\varphi_M)$ lies in $\Stab_{\Orth(A_M)}(h
 This is precisely the universal property of the displayed pullback.
 The identity morphism of $A_M$ gives the induced monomorphism
 $\widetilde\Orth(M)\mathbin{\times}_{\Orth(M)}\Gamma\injects\Stab_\Gamma(h)$.
-The discriminant module $A_M^\sharp$ has finite length (@def:anticanonical-pair) over $\bZ$, hence finite cardinality; therefore $\Orth(A_M)$ is finite and $\Stab_\Gamma(h)\injects\Gamma$ has finite index.
+The discriminant module $A_M^\sharp$ has finite length (@def:module-of-finite-length) over $\bZ$, hence finite cardinality; therefore $\Orth(A_M)$ is finite and $\Stab_\Gamma(h)\injects\Gamma$ has finite index.
 :::
 
 
@@ -139,7 +139,7 @@ I_\Gamma\definedas\rho_M(\Gamma)\injects\Orth(A_M),
 \qquad
 J_h\definedas\Stab_{\Orth(A_M)}(h)\injects\Orth(A_M).
 $$
-The restriction of the discriminant representation (@def:representable-presheaf) gives the exact sequence of groups (@def:group)
+The restriction of the discriminant representation (@def:discriminant-rep) gives the exact sequence of groups (@def:group)
 $$
 1\too\Gamma\cap\widetilde\Orth(M)
 \too\Stab_\Gamma(h)

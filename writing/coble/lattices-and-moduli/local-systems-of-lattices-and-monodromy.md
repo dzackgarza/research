@@ -15,6 +15,11 @@ $$
 are isomorphisms (@def:isomorphism-of-objects).
 :::
 
+::: {.proof}
+
+The inverse image local system is locally constant on $[0,1]$. Choose a finite chain of overlapping open intervals on each of which it is constant, refining so that consecutive intersections are connected and no nonconsecutive intervals intersect. A section on the first interval extends uniquely across each consecutive overlap because restriction of sections of a constant sheaf to a nonempty connected subinterval is an isomorphism. Starting at either endpoint gives mutually inverse identifications of the global sections with the endpoint stalk. The same construction starting at any point identifies the local system with the constant sheaf of its global sections.
+:::
+
 ::: {.definition #def:transport-and-monodromy title="Transport and the monodromy representation" defines="transport along $\gamma$; $\gamma^*$; monodromy representation; $\rho$; monodromy group"}
 
 The *transport along $\gamma$* is the composite
@@ -50,7 +55,7 @@ Statement (3) follows from (1) and (2).
 
 ::: {.definition #def:local-system-of-lattices title="Local system of lattices" defines="local system of lattices; morphism of local systems of lattices"}
 
-A *local system of lattices* on $B$ is a pair $(\bL,\beta)$ in which $\bL$ is a local system on $B$ whose stalks (@def:stalk) are finitely generated (@def:module-subcategories) free (@def:module-subcategories) abelian groups (@def:group) and
+A *local system of lattices* on $B$ is a pair $(\bL,\beta)$ in which $\bL$ is a local system on $B$ whose stalks (@def:stalk) are finitely generated (@def:module-subcategories) free (@def:free-module) abelian groups (@def:group) and
 $$
 \beta\colon\bL\tensor_{\underline{\ZZ}_B}\bL\too\underline{\ZZ}_B
 $$
@@ -70,7 +75,7 @@ $$
 \rho\colon\pi_1(B,s)\too\Aut(\bL_s,\beta_s).
 $$
 2. All stalks (@def:stalk) of $(\bL,\beta)$ are isometric.
-   Symmetry, the alternating property and nondegeneracy of $\beta_b$ (@def:form-axioms), and the signature of a nondegenerate (@def:polarization) symmetric $\beta_b$ (@def:signature), are independent of $b$.
+   Symmetry (@def:form-axioms), the alternating property (@def:alternating-form) and nondegeneracy of $\beta_b$ (@def:polarization), and the signature of a nondegenerate (@def:polarization) symmetric $\beta_b$ (@def:signature), are independent of $b$.
 3. Let $(L,\beta_L)$ be a $\ZZ$-lattice and choose $\tilde s\in\widetilde B$ over $s$, where $\pi\colon\widetilde B\to B$ is the universal cover.
    Every group morphism $\rho\colon\pi_1(B,s)\to\Aut(L,\beta_L)$ is the monodromy representation of a local system of lattices $(\bL,\beta)$ on $B$, under an isometry $(\bL_s,\beta_s)\iso(L,\beta_L)$ determined by $\tilde s$.
 :::
@@ -230,7 +235,7 @@ Neither $\operatorname{Or}^+_{\bL}$ nor $\operatorname{Or}^-_{\bL}$ has a global
 
 ::: {.definition #def:polarized-integral-vhs title="Polarized integral variation of Hodge structure" defines="Hodge structure of weight $k$ on $L$ polarized by $Q$; $H^{p,q}$; Hodge numbers; $h^{p,q}$; polarized integral variation of Hodge structure of weight $k$; polarization form; $S$"}
 
-Let $k$ be an integer and let $(L,Q)$ be a $\ZZ$-lattice with $Q$ nondegenerate (@def:polarization), symmetric if $k$ is even (@def:form-axioms) and alternating (@def:form-axioms) if $k$ is odd.
+Let $k$ be an integer and let $(L,Q)$ be a $\ZZ$-lattice with $Q$ nondegenerate (@def:polarization), symmetric if $k$ is even (@def:even-bilinear-form) and alternating (@def:alternating-form) if $k$ is odd.
 A *Hodge structure (@def:polarized-integral-vhs) of weight $k$ on $L$ polarized by $Q$* is a decreasing filtration $F^\bullet$ of $L_\CC$ by complex subspaces such that the subspaces
 $$
 H^{p,q}\definedas F^p\cap\overline{F^q},\qquad p+q=k,
@@ -256,7 +261,7 @@ The polarization form of [@Sch73, (2.10)] is $S=(-1)^{k(k-1)/2}Q$.
 
 ::: {.lemma #lem:hodge-real-pieces title="Signs of the polarization on the real Hodge pieces"}
 
-Let $F^\bullet$ be a Hodge structure (@def:polarized-integral-vhs) of even (@def:form-axioms) weight $k=2m$ on $L$ polarized by $Q$, and put $\epsilon\definedas(-1)^{m+1}$.
+Let $F^\bullet$ be a Hodge structure (@def:polarized-integral-vhs) of even (@def:even-bilinear-form) weight $k=2m$ on $L$ polarized by $Q$, and put $\epsilon\definedas(-1)^{m+1}$.
 For $j\ge0$ define the real subspaces
 $$
 R_j\definedas\qty{H^{m+j,m-j}\oplus H^{m-j,m+j}}\cap L_\RR
@@ -366,7 +371,7 @@ If $g\in\Theta_\RR(L_\RR,-\epsilon Q)$, then $g\in G_\RR^\circ$ by @eq-identity-
 Otherwise choose $0\neq w\in R_0$.
 By @lem:hodge-real-pieces, $Q(w,w)$ has sign $-\epsilon$ and $w$ is orthogonal to $H^{p,q}_F$ for $(p,q)\neq(m,m)$.
 The reflection $s_w$ therefore fixes those subspaces pointwise and preserves $H^{m,m}_F$, so $s_w\in V_F$.
-By @def:spinor-norm, the real spinor norm (@def:lattice-basic-invariants) (@def:spinor-norm) of $s_w$ is $[-\epsilon Q(w,w)/2]=+1$ for the form $\epsilon Q$ and $[\epsilon Q(w,w)/2]=-1$ for the form $-\epsilon Q$.
+By @def:spinor-norm, the real spinor norm (@not:lattice-basic-invariants) (@def:spinor-norm) of $s_w$ is $[-\epsilon Q(w,w)/2]=+1$ for the form $\epsilon Q$ and $[\epsilon Q(w,w)/2]=-1$ for the form $-\epsilon Q$.
 Both $g$ and $s_w$ lie in $\Theta_\RR(L_\RR,\epsilon Q)$ and neither lies in $\Theta_\RR(L_\RR,-\epsilon Q)$, and the real spinor norm is a group morphism for each form, so $gs_w$ lies in both $\Theta_\RR(L_\RR,\epsilon Q)$ and $\Theta_\RR(L_\RR,-\epsilon Q)$.
 Hence $gs_w\in G_\RR^\circ$ by @eq-identity-component-two-spinor-kernels, and $g\in G_\RR^\circ\cdot V_F$.
 :::
@@ -421,7 +426,7 @@ The homeomorphism $\rho(\gamma)$ of $D$ permutes the components, so $\rho(\gamma
 For $k$ even, the table is @thm:period-domain-component-stabilizer intersected with $G_\ZZ$.
 If $h^{m,m}>0$, then $G_\ZZ=\Orth(L(\epsilon))$ and $G_\ZZ\cap\Theta_\RR(L_\RR,\epsilon Q)=\Orth^+(L(\epsilon))$ by @def:lattice-spinor-kernels.
 If $h^{m,m}=0$, then $G_\RR^\circ=\SO(L_\RR)\cap\Theta_\RR(L_\RR,Q)$ by @lem:spinor-determinant-identity-component, so $G_\ZZ\cap G_\RR^\circ=\SO^+(L)$ by @def:lattice-spinor-kernels and @conv:spinor-positive-subgroup.
-For $k$ odd, the form $Q$ is alternating (@def:form-axioms) and $G_\RR=\Sp(L_\RR)$ is the group (@def:group) of real points of a simply connected semisimple algebraic group [@Mil17, Example 23.61], so it is connected [@Mil17, Theorem 25.54].
+For $k$ odd, the form $Q$ is alternating (@def:alternating-form) and $G_\RR=\Sp(L_\RR)$ is the group (@def:group) of real points of a simply connected semisimple algebraic group [@Mil17, Example 23.61], so it is connected [@Mil17, Theorem 25.54].
 It acts transitively on $D$, so $D$ is connected, and $\Stab_{G_\ZZ}(D)=G_\ZZ=\Sp(L)$.
 :::
 
@@ -512,7 +517,7 @@ Statement (1) is @cor:vhs-monodromy-stabilizes-component for the variation of @p
 For (2), put $\kappa\definedas\omega|_{X_s}$.
 Then $Q(\kappa,\kappa)=\int_{X_s}\omega^2>0$, the class $\kappa$ is fixed by $\rho$, and $\bV^2_{\mathrm{prim},s}=\kappa^\perp$.
 Each $\rho(\gamma)$ is therefore $\id_{\RR\kappa}\oplus g$ on $\RR\kappa\perp\qty{\kappa^\perp}_\RR$, with $g$ the monodromy of the primitive (@def:primitive-embedding) part.
-By (1) with $m=1$ and $\epsilon=+1$, the real spinor norm (@def:lattice-basic-invariants) (@def:spinor-norm) of $g$ is $+1$, and so is that of $\id_{\RR\kappa}$.
+By (1) with $m=1$ and $\epsilon=+1$, the real spinor norm (@not:lattice-basic-invariants) (@def:spinor-norm) of $g$ is $+1$, and so is that of $\id_{\RR\kappa}$.
 By @prop:spinor-norm-orientation-classes (3), the real spinor norm of $\rho(\gamma)$ is $+1$, so $\rho(\gamma)\in\Orth^+\qty{H^2(X_s,\ZZ)/\text{torsion}}$ by @def:lattice-spinor-kernels.
 :::
 
@@ -570,7 +575,7 @@ For (2), let $t\in T$.
 Then $\beta(x_T,t)=\beta(x,t)\in\ZZ$, so $x_T\in T^\#$, and in the same way $x_S\in S^\#$.
 
 For (3), let $y\in T^\#$.
-By (1) the module $\Lambda/T$ is torsion-free; it is finitely generated (@def:module-subcategories), hence free (@def:module-subcategories), and $T$ is a direct summand of the module $\Lambda$.
+By (1) the module $\Lambda/T$ is torsion-free; it is finitely generated (@def:module-subcategories), hence free (@def:free-module), and $T$ is a direct summand of the module $\Lambda$.
 The linear form $\beta(y,-)\colon T\to\ZZ$ therefore extends to a linear form $\lambda\colon\Lambda\to\ZZ$.
 Since $\Lambda$ is unimodular, $\lambda=\beta(x,-)$ for some $x\in\Lambda$.
 Then $\beta(x_T-y,t)=0$ for every $t\in T$, and $T$ is nondegenerate, so $x_T=y$.

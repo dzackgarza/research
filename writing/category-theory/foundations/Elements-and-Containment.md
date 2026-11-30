@@ -49,16 +49,18 @@ The measure of a measurable subset is evaluated using a specified measure, here 
 ::: {.definition #def:fiber-over-point title="The fiber over a point" defines="fiber of $f$ over $y$"}
 
 Let $C$ have a terminal object (@def:initial-terminal) $1$ and the relevant pullbacks (@def:pullback-square), let $f\colon X\to Y$, and let $y\colon 1\to Y$ be a point.
-The *fiber of $f$ over $y$* is the apex of the cartesian square
+Choose a pullback (@def:pullback-square) $P$ of $f$ along $y$:
 
 \begin{tikzcd}
-f^{-1}(y)
+P
   \arrow[r]
   \arrow[d]
   \arrow[dr,phantom,very near start,"\lrcorner"] &
 X \arrow[d,"f"]\\
 1 \arrow[r,"y"'] & Y
 \end{tikzcd}
+
+The *fiber of $f$ over $y$*, denoted $f^{-1}(y)$, is $P$.
 
 In a concrete category (@def:concrete-category) whose underlying-set functor is corepresented as in @def:element-functor, its points are the elements of $X$ sent by $f$ to $y$.
 When $C$ is pointed and $y$ is the zero point, this is the fiber of @def:fiber-cofiber.

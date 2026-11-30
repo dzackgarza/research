@@ -16,7 +16,7 @@ with the following properties:
 - The divisor $\mcr \subset \mcx$ is the ramification locus of $\idp$, defined as the fixed locus of the involution.
 - The pair structure is preserved globally, including at all singular fibers.
 
-:::{.proposition
+::: {.proposition
     title="{Existence and Uniqueness of the Universal Family with Involution}"
     #prop:existence-uniqueness-universal-family
 }
@@ -31,7 +31,7 @@ Let $B \subset \cpt{\fttz}$ be the Zariski closure of the Noether–Lefschetz lo
 \pi_B: (\mcx_B, \epsilon \mcr_B) \to B
 .\end{align*}
 
-where $\mcx_B = \mcx \times_{\cpt{\fttz}} B$ and $\mcr_B = \mcr|_{\mcx_B}$. 
+where $\mcx_B = \mcx \times_{\cpt{\fttz}} B$ and $\mcr_B = \mcr|_{\mcx_B}$.
 This family retains the following structure:
 
 - Each geometric point $b \in B$ parametrizes a (possibly degenerate) K3 surface equipped with a degree-4 polarization and a prescribed involution $(\idp)_b$.
@@ -41,7 +41,7 @@ This family retains the following structure:
 For all $b \in \open{B}$, the involutions $(\idp)_b$ and $(\ien)_b$ commute and both preserve the polarized pair $(\mcx_b, \mcr_b)$. These involutions are compatible with the moduli-theoretic structure and cover the appropriate automorphism data underlying the Enriques construction.
 We now globalize the involution $\ien$ over the entire family $(\mcx_B, \mcr_B)$, including all degenerate fibers.
 
-:::{.theorem
+::: {.theorem
     title="{Global Extension of the Enriques Involution}"
     #thm:global-extension-enriques-involution
 }

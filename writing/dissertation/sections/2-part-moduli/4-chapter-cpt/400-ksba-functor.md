@@ -41,18 +41,18 @@ For Enriques surfaces the boundary of the KSBA compactification naturally includ
 
 #### Singularities
 
-:::{.definition title="Demi-normal Variety" #sing-deminormal}
-A variety $X$ is **demi-normal** if $X$ is reduced, $X$ is $S_2$ and normal crossing in codimension one (every codimension one singularity is analytically isomorphic to a normal crossing or ordinary node).
+:::{.definition title="Demi-normal Variety" #def:sing-deminormal}
+A variety $X$ is *demi-normal* if $X$ is reduced, $X$ is $S_2$ and normal crossing in codimension one (every codimension one singularity is analytically isomorphic to a normal crossing or ordinary node).
 :::
 
-:::{.definition title="Serre’s $S_2$ Condition" #sing-s2}
-A Noetherian scheme $X$ satisfies **Serre’s $S_2$ condition** if, for every $x\in X$,
+:::{.definition title="Serre’s $S_2$ Condition" #def:sing-s2}
+A Noetherian scheme $X$ satisfies *Serre’s $S_2$ condition* if, for every $x\in X$,
 $\operatorname{depth}\, \OO_{X,x} \geq \min\{2, \dim \OO_{X,x}\}.$
 For surfaces, $S_2$ implies $X$ is Cohen–Macaulay in codimension one.
 :::
 
-:::{.definition title="Simple Normal Crossings (snc)" #sing-snc}
-A variety $X$ has **simple normal crossings (snc)** singularities if, at each point $x \in X$, there exists an analytic or étale neighborhood isomorphic to
+:::{.definition title="Simple Normal Crossings (snc)" #def:sing-snc}
+A variety $X$ has *simple normal crossings (snc)* singularities if, at each point $x \in X$, there exists an analytic or étale neighborhood isomorphic to
 
 \begin{align*}
 (x_1 x_2 \cdots x_k = 0)\subset \AA^n
@@ -61,13 +61,13 @@ A variety $X$ has **simple normal crossings (snc)** singularities if, at each po
 for some $k \leq n$, i.e., $X$ locally looks like $k$ coordinate hyperplanes.
 :::
 
-:::{.definition title="Gorenstein and $\QQ$-Gorenstein Varieties" #sing-gor-qgor}
-A scheme $X$ of pure dimension is **Gorenstein** if it is Cohen–Macaulay and its dualizing sheaf $\omega_X$ is invertible.
-$X$ is **$\QQ$-Gorenstein** if $\omega_X$ is $\QQ$-Cartier, i.e., some positive tensor power $\omega_X^{\tensor_{\OO_X} m}$ is invertible for $m > 0$.
+:::{.definition title="Gorenstein and $\QQ$-Gorenstein Varieties" #def:sing-gor-qgor}
+A scheme $X$ of pure dimension is *Gorenstein* if it is Cohen–Macaulay and its dualizing sheaf $\omega_X$ is invertible.
+$X$ is *$\QQ$-Gorenstein* if $\omega_X$ is $\QQ$-Cartier, i.e., some positive tensor power $\omega_X^{\tensor_{\OO_X} m}$ is invertible for $m > 0$.
 :::
 
-:::{.definition title="ADE Singularities (Du Val, Rational Double Points)" #pairs-ade}
-An **ADE singularity** (Du Val or rational double point) is a normal surface singularity whose minimal resolution has exceptional curves intersecting according to an ADE Dynkin diagram with analytic forms:
+:::{.definition title="ADE Singularities (Du Val, Rational Double Points)" #def:pairs-ade}
+An *ADE singularity* (Du Val or rational double point) is a normal surface singularity whose minimal resolution has exceptional curves intersecting according to an ADE Dynkin diagram with analytic forms:
 
 \begin{align*}
 A_n &\colon x^2 + y^2 + z^{n+1} = 0 \\
@@ -79,9 +79,9 @@ E_8 &\colon x^2 + y^3 + z^5 = 0
 
 :::
 
-:::{.definition title="Normalization and Double Locus" #sing-normalization}
+:::{.definition title="Normalization and Double Locus" #def:sing-normalization}
 Let $X$ be a reduced, demi-normal scheme, as defined above.
-The **normalization** of $X$ is a finite birational morphism
+The *normalization* of $X$ is a finite birational morphism
 
 \begin{align*}
 \nu\colon \cpt{X} \to X
@@ -90,8 +90,8 @@ The **normalization** of $X$ is a finite birational morphism
 with $\normalize{X}$ normal, universal among morphisms from normal schemes to $X$.
 :::
 
-:::{.definition title="The Conductor Subscheme and Double Locus"}
-Let $X$ be a reduced scheme and let $\nu: \wX \to X$ denote its normalization. The **conductor ideal sheaf** is defined as
+:::{.definition #def:the-conductor-subscheme-and-double-locus title="The Conductor Subscheme and Double Locus"}
+Let $X$ be a reduced scheme and let $\nu: \wX \to X$ denote its normalization. The *conductor ideal sheaf* is defined as
 
 \begin{align*}
 \mathcal{C}_X := \operatorname{Ann}_{\OO_X}\big( \nu_* \OO_{\widetilde{X}} / \OO_X \big).
@@ -100,16 +100,16 @@ Let $X$ be a reduced scheme and let $\nu: \wX \to X$ denote its normalization. T
 
 This ideal sheaf gives rise to two closed subschemes:
 
-- The **conductor subscheme** (or **conductor locus**) on $X$, defined by $\mcc_X \iscontainedin \OO_X$. This locus coincides with the points where $\nu$ is not an isomorphism, i.e., where $X$ is not normal.
-- The **conductor divisor** on $\wX$, which is the closed subscheme cut out by pulling back the conductor ideal via $\nu$.
+- The *conductor subscheme* (or *conductor locus*) on $X$, defined by $\mcc_X \iscontainedin \OO_X$. This locus coincides with the points where $\nu$ is not an isomorphism, i.e., where $X$ is not normal.
+- The *conductor divisor* on $\wX$, which is the closed subscheme cut out by pulling back the conductor ideal via $\nu$.
 
-The **double locus** of $X$ is the support of the conductor subscheme on $X$. Equivalently, it is the locus where $X$ fails to be normal—typically, the set of points where two or more local analytic branches of the normalization are identified in $X$.
+The *double locus* of $X$ is the support of the conductor subscheme on $X$. Equivalently, it is the locus where $X$ fails to be normal—typically, the set of points where two or more local analytic branches of the normalization are identified in $X$.
 
 
 :::
 
 For algebraic surfaces, the double locus is a (possibly reducible) disjoint union of curves (i.e., it is of pure codimension one). In higher dimensions, the conductor always has pure codimension one in $X$. The preimage of the conductor divisor in $\wX$ records the precise locations where the gluing occurs in the normalization, thus encoding the identification data required to reconstruct $X$ from its normalization.
-Normalization replaces a reduced scheme $X$ with a normal scheme $\normalize{X}$ up to birational equivalence, and the fibers of $\normalize{X}\to X$ encode the branching behavior of the singularity at that point. 
+Normalization replaces a reduced scheme $X$ with a normal scheme $\normalize{X}$ up to birational equivalence, and the fibers of $\normalize{X}\to X$ encode the branching behavior of the singularity at that point.
 Its practical implications by dimension are as follows:
 
 - $\dim(X) = 1:$ The normalization of a reduced curve $C$ is a smooth curve $\widetilde{C}$.
@@ -119,7 +119,7 @@ Its practical implications by dimension are as follows:
 - $\dim(X) \geq 3:$ The singular locus of $\normalize{X}$ is of codimension at least 2, and consists of *normal singularities* -- these can generally be complicated.
 
 
-:::{.theorem title="Zariski's Main Theorem (Recognition Theorem for Normalizations)"}
+:::{.theorem #thm:zariski-s-main-theorem-recognition-theorem-for-normalizations title="Zariski's Main Theorem (Recognition Theorem for Normalizations)"}
 Let $X$ be a reduced, separated, Noetherian scheme, and let $f \colon Y \to X$ be a morphism. Then $f$ is (up to unique isomorphism) the normalization of $X$ if and only if:
 
 1. $Y$ is normal,
@@ -137,19 +137,19 @@ then $Y$ is the normalization of $X$ and $f$ is the normalization morphism. In t
 
 #### Pairs
 
-:::{.definition title="Log Pair $(X, D)$" #pairs-logpair}
-A **log pair** is a pair $(X, D)$, where $X$ is a normal variety over $\CC$ and $D = \Sum d_i D_i$ is an effective $\QQ$-divisor on $X$ with coefficients $0 \leq d_i \leq 1$.
+:::{.definition title="Log Pair $(X, D)$" #def:pairs-logpair}
+A *log pair* is a pair $(X, D)$, where $X$ is a normal variety over $\CC$ and $D = \Sum d_i D_i$ is an effective $\QQ$-divisor on $X$ with coefficients $0 \leq d_i \leq 1$.
 :::
 
-:::{.definition title="Log Canonical (lc) Singularities" #pairs-lc}
+:::{.definition title="Log Canonical (lc) Singularities" #def:pairs-lc}
 Let $X$ be a normal variety over $\CC$, and let $R = \Sum r_i R_i$ be an effective $\QQ$-divisor with $0 \leq r_i \leq 1$.
-For any log resolution $f\colon Y \to X$, and for each prime divisor $E$ on $Y$, the **discrepancy** $a(E, X, R)$ is defined by
+For any log resolution $f\colon Y \to X$, and for each prime divisor $E$ on $Y$, the *discrepancy* $a(E, X, R)$ is defined by
 
 \begin{align*}
 K_Y = f^*(K_X + R) + \sum_E a(E, X, R)\, E.
 .\end{align*}
 
-Let $(X, D)$ be a log pair, where $X$ is a normal variety and $D$ is a $\QQ$-divisor. The pair is said to be **log canonical** (lc) if $K_X + D$ is $\QQ$-Cartier and, for every log resolution $f: Y \to X$ and every prime divisor $E$ on $Y$, the discrepancy satisfies $a(E, X, D) \geq -1$. A **log canonical center** of $(X, D)$ is the image $f(E) \iscontainedin X$ of a prime divisor $E$ on some log resolution $f: Y \to X$ with discrepancy $a(E, X, D) = -1$; this locus is precisely where the singularities of the pair are exactly log canonical.
+Let $(X, D)$ be a log pair, where $X$ is a normal variety and $D$ is a $\QQ$-divisor. The pair is said to be *log canonical* (lc) if $K_X + D$ is $\QQ$-Cartier and, for every log resolution $f: Y \to X$ and every prime divisor $E$ on $Y$, the discrepancy satisfies $a(E, X, D) \geq -1$. A *log canonical center* of $(X, D)$ is the image $f(E) \iscontainedin X$ of a prime divisor $E$ on some log resolution $f: Y \to X$ with discrepancy $a(E, X, D) = -1$; this locus is precisely where the singularities of the pair are exactly log canonical.
 :::
 
 ### Classes of Singularities for Pairs $(X, D)$
@@ -181,8 +181,8 @@ where $D_Y$ is the strict transform of $D$. The classification of singularities 
 When the condition $a(E, X, D) \geq -1$ is enforced, the essential steps of the MMP -- flips, divisorial contractions, and the extraction of minimal and canonical models -- can be performed, and the canonical ring remains finitely generated. If one allows singularities with discrepancies less than $-1$, these procedures can fail, and fundamental theorems such as the existence of minimal models or the finiteness of the canonical ring may break down. Thus, log canonical singularities constitute the maximal class for which the program is expected to be valid.
 Canonical and log canonical singularities appear naturally on canonical models of varieties of general type, and this inclusion ensures that the canonical ring has the necessary finiteness properties. The MMP is specifically designed so that, under finite generation, canonical models admit at worst lc singularities, which are thus the natural endpoint for varieties of general type constructed via the MMP.
 
-:::{.definition title="Divisorial Log Terminal (dlt) Singularities" #pairs-dlt}
-A pair $(X, D)$, where $X$ is normal and $D$ is an effective $\QQ$-divisor, is said to be **divisorial log terminal (dlt)** if $K_X + D$ is $\QQ$-Cartier, and there exists a log resolution $f \colon Y \to X$ such that:
+:::{.definition title="Divisorial Log Terminal (dlt) Singularities" #def:pairs-dlt}
+A pair $(X, D)$, where $X$ is normal and $D$ is an effective $\QQ$-divisor, is said to be *divisorial log terminal (dlt)* if $K_X + D$ is $\QQ$-Cartier, and there exists a log resolution $f \colon Y \to X$ such that:
 
 - for every $f$-exceptional divisor $E$, the discrepancy $a(E, X, D) > -1$,
 - the union of the strict transform of $D$ with the $f$-exceptional divisors is a simple normal crossings (snc) divisor,
@@ -190,8 +190,8 @@ A pair $(X, D)$, where $X$ is normal and $D$ is an effective $\QQ$-divisor, is s
 
 :::
 
-:::{.definition title="Semi-Log Canonical (slc) Pairs" #pairs-slc}
-Let $X$ be a demi-normal scheme and $R = \Sum r_i R_i$ an effective $\QQ$-divisor on $X$ with $0 \leq r_i \leq 1$. The pair $(X, R)$ is called **semi-log canonical (slc)** if:
+:::{.definition title="Semi-Log Canonical (slc) Pairs" #def:pairs-slc}
+Let $X$ be a demi-normal scheme and $R = \Sum r_i R_i$ an effective $\QQ$-divisor on $X$ with $0 \leq r_i \leq 1$. The pair $(X, R)$ is called *semi-log canonical (slc)* if:
 
 1. $K_X + R$ is $\QQ$-Cartier.
 
@@ -209,19 +209,19 @@ Semi-log canonical singularities generalize lc singularities to possibly non-nor
 This allows the extension of the MMP and moduli of pairs to schemes that are not necessarily normal or irreducible. In particular, slc pairs arise naturally as stable limits of pairs in families where the total space acquires non-normal singularities, making them central objects in the compactification of moduli spaces of pairs.
 
 
-:::{.definition title="Quasi-polarized Minimal Resolutions and Deformation Types" #pairs-qp-minimalres}
-Given a pair $(X, R)$, where $X$ is a surface with at worst ADE or quotient singularities and $R$ is a nef (or ample) divisor, the **quasi-polarized minimal resolution** is the pair $(\tilde{X}, f^* R)$, where $f \colon \tilde{X} \to X$ is the minimal crepant resolution of $X$.
-The **deformation type** of a (possibly singular) surface with an ample line bundle (or quasi-polarization) is the isomorphism class (up to analytic or algebraic equivalence) of its quasi-polarized minimal resolution.
+:::{.definition title="Quasi-polarized Minimal Resolutions and Deformation Types" #def:pairs-qp-minimalres}
+Given a pair $(X, R)$, where $X$ is a surface with at worst ADE or quotient singularities and $R$ is a nef (or ample) divisor, the *quasi-polarized minimal resolution* is the pair $(\tilde{X}, f^* R)$, where $f \colon \tilde{X} \to X$ is the minimal crepant resolution of $X$.
+The *deformation type* of a (possibly singular) surface with an ample line bundle (or quasi-polarization) is the isomorphism class (up to analytic or algebraic equivalence) of its quasi-polarized minimal resolution.
 :::
 
 #### Numerical Conditions and Models
 
-:::{.definition title="Big and Nef Divisors" #div-big-nef}
+:::{.definition title="Big and Nef Divisors" #def:div-big-nef}
 Let $D$ be a $\QQ$-Cartier divisor on a projective surface $X$:
 
-- $D$ is **nef** (numerically effective) if $D \cdot C \geq 0$ for every irreducible curve $C \subset X$.
+- $D$ is *nef* (numerically effective) if $D \cdot C \geq 0$ for every irreducible curve $C \subset X$.
 
-- $D$ is **big** if its volume is positive,
+- $D$ is *big* if its volume is positive,
 
   \begin{align*}
   \operatorname{vol}_X(D) \definedas  \limsup_{m \to \infty} \frac{h^0(X, \OO_X(mD))}{m^{\dim X}/\dim X!} > 0
@@ -229,18 +229,18 @@ Let $D$ be a $\QQ$-Cartier divisor on a projective surface $X$:
 
 :::
 
-:::{.definition title="Polarizing, Primitive, and Quasi-Polarizing Divisors" #div-polarization}
+:::{.definition title="Polarizing, Primitive, and Quasi-Polarizing Divisors" #def:div-polarization}
 Let $X$ be a projective variety.
-A **polarizing divisor** is an ample Cartier divisor $R$ on $X$.
-We say $R$ is a **quasi-polarizing divisor** if it is only big and nef, but not necessarily ample.
-It is **primitive** if its class in $\Pic(X)$ cannot be written as $kL'$ for any integer $k > 1$ and any divisor $L'$.
+A *polarizing divisor* is an ample Cartier divisor $R$ on $X$.
+We say $R$ is a *quasi-polarizing divisor* if it is only big and nef, but not necessarily ample.
+It is *primitive* if its class in $\Pic(X)$ cannot be written as $kL'$ for any integer $k > 1$ and any divisor $L'$.
 :::
 
 Ample divisors guarantee that $X$ is projective. making polarizations especially common in moduli problems, where it ensures that the moduli stack is proper and separated. Nefness provides a numerical positivity condition that yields well-defined numerical invariants, and since it is preserved under birational equivalence, it ensures that the singularities of degenerations are mild enough to be controlled by the MMP. Bigness is a maximality condition, selecting divisors whose sections grow like ample divisors.
 Quasi-polarizations arise naturally as limits of polarizations: degenerations of polarized KSBA pairs can induce a loss of ampleness, while bigness and nefness persist. Finally, primitivity imposes a minimality and uniqueness condition (up to isomorphism) on the divisor class, ensuring that each isomorphism class is represented exactly once in the corresponding moduli problem, avoiding redundancies due to rescaling.
 
-:::{.definition title="Nef Model" #hdm-nefmodel}
-Let $\mcx^* \to \Delta^*$ be a flat family over a punctured disk, and let $\mcl^*$ be a relatively big and nef line bundle on $\mcx^*$. A **nef model** for $(\mcx^*, \mcl^*)$ is a pair $(\mcx, \mcl)$ where:
+:::{.definition title="Nef Model" #def:hdm-nefmodel}
+Let $\mcx^* \to \Delta^*$ be a flat family over a punctured disk, and let $\mcl^*$ be a relatively big and nef line bundle on $\mcx^*$. A *nef model* for $(\mcx^*, \mcl^*)$ is a pair $(\mcx, \mcl)$ where:
 
 - $\mcx \to \Delta$ is a flat extension of $\mcx^* \to \Delta^*$ (often a Kulikov or semistable model),
 - $\mcl$ is a line bundle on $\mcx$ extending $\mcl^*$,
@@ -260,16 +260,16 @@ Such extensions must satisfy several requirements dictated by the geometry of de
 Precisely formulating these extensions is essential for defining and constructing stable limits. They form the starting point for constructing stable limits, which are stable pairs arising as canonical limits of smooth pairs in families.
 The following definition captures the precise requirements for extending divisors across degenerations:
 
-:::{.definition title="Divisor Model" #hdm-divmodel}
-Let $\mcx^* \to \Delta^*$ be a family of varieties over a punctured disk and let $\mcr^* \subset \mcx^*$ be an effective divisor (usually a section of a relatively nef and big line bundle). A **divisor model** for $(\mcx^*, \mcr^*)$ is a pair $(\mcx, \mcr)$, where:
+:::{.definition title="Divisor Model" #def:hdm-divmodel}
+Let $\mcx^* \to \Delta^*$ be a family of varieties over a punctured disk and let $\mcr^* \subset \mcx^*$ be an effective divisor (usually a section of a relatively nef and big line bundle). A *divisor model* for $(\mcx^*, \mcr^*)$ is a pair $(\mcx, \mcr)$, where:
 
 - $\mcx \to \Delta$ is a flat family extending $\mcx^* \to \Delta^*$,
 - $\mcr$ is an effective divisor on $\mcx$ restricting to $\mcr^*$ on $\mcx^*$,
 - $\mcr$ is relatively nef over $\Delta$,
-- The $\mcx_0$ $\mcr_0$ does **not contain any stratum** of the $\mcx_0$ $\mcx_0$; that is, $\mcr_0$ does not contain any irreducible component or singular locus (double curves, triple points, etc.) of $\mcx_0$.
+- The $\mcx_0$ $\mcr_0$ does *not contain any stratum* of the $\mcx_0$ $\mcx_0$; that is, $\mcr_0$ does not contain any irreducible component or singular locus (double curves, triple points, etc.) of $\mcx_0$.
 :::
 
-:::{.proposition title="Existence and Uniqueness of Stable Limits via Divisor Models" #hdm-exuniq-prop}
+:::{.proposition title="Existence and Uniqueness of Stable Limits via Divisor Models" #prop:hdm-exuniq-prop}
 Let $(\mcx^*, \mcr^*)$ be a flat family of smooth pairs over $\Delta^*$. After finite base change, there exists a divisor model $(\mcx, \mcr)$ as above. The associated **stable model** is the pair $(\cpt{\mcx}, \cpt{\mcr} )$, where
 $$
 (\cpt{\mcx}, \cpt{\mcr}) \definedas  \Proj_\Delta \left(\bigoplus_{n \geq 0} H^0(\mcx, \OO_{\mcx}(n \mcr))\right)
@@ -279,8 +279,8 @@ For $0 < \eps \ll 1$, the pair $(\cpt{\mcx}, \eps \cpt{\mcr})$ is KSBA-stable: $
 This stable limit is unique up to isomorphism (after base change), and the construction is functorial in families. It provides a canonical procedure for extending any family of smooth pairs to a stable pair in the boundary of the KSBA moduli space, ensuring the properness of the compactification.
 :::
 
-:::{.definition title="Half-Divisor Model" #hdm-halfdivisor}
-A **half-divisor model** is a pair $(\mcz, \mcr_{\mcz})$ consisting of a flat family $\mcz \to C$ over a base curve $C$, together with a divisor $\mcr_{\mcz} \subset \mcz$, such that the pair arises as the quotient of a divisor model $(\mcx, \mcr) \to C$ by a fixed-point-free involution $\tau$ with $\mcr$ anti-invariant (i.e., $\mcr$ does not descend as a Cartier divisor, but $2\mcr$ does).
+:::{.definition title="Half-Divisor Model" #def:hdm-halfdivisor}
+A *half-divisor model* is a pair $(\mcz, \mcr_{\mcz})$ consisting of a flat family $\mcz \to C$ over a base curve $C$, together with a divisor $\mcr_{\mcz} \subset \mcz$, such that the pair arises as the quotient of a divisor model $(\mcx, \mcr) \to C$ by a fixed-point-free involution $\tau$ with $\mcr$ anti-invariant (i.e., $\mcr$ does not descend as a Cartier divisor, but $2\mcr$ does).
 Equivalently, $(\mcz, \mcr_{\mcz})$ is locally modeled as $(\mcx/\tau, \mcr/\tau)$ where $\mcr$ is a "half" of a Weil divisor that becomes Cartier only after passing to the double cover.
 :::
 
@@ -297,9 +297,9 @@ When the $\mcx_0$ degenerates ($(\mcx_0, \mcr_0)$), it may become reducible, and
 
 #### The KSBA Moduli Stack
 
-:::{.definition title="KSBA Stable Pair"}
+:::{.definition #def:ksba-stable-pair title="KSBA Stable Pair"}
 Let $X$ be a projective, demi-normal (in particular, $S_2$ and normal crossing in codimension one) variety over an algebraically closed field of characteristic $0$, and let $D = \Sum_j a_j D_j$ be an effective $\QQ$-divisor with $0 < a_j < 1$ and each component $D_j$ a Weil divisor whose support does not contain any component of the double locus of $X$.
-The pair $(X, D)$ is called a **(KSBA) stable pair** if:
+The pair $(X, D)$ is called a *(KSBA) stable pair* if:
 
 - $(X, D)$ is semi-log-canonical (slc): $X$ is $S_2$; $(X, D)$ is slc as previously described, i.e., the normalization with the conductor plus pullbacks of $D$ is log canonical, and $K_X + D$ is $\QQ$-Cartier,
 - $K_X + D$ is ample,
@@ -307,32 +307,32 @@ The pair $(X, D)$ is called a **(KSBA) stable pair** if:
 :::
 
 
-:::{.definition title="Dual Complex of a Stable Degeneration"}
-Let $\bar{X}$ be a reduced, finite-type, possibly reducible variety arising as the $\mcx_0$ of a degeneration of KSBA stable pairs. The **dual complex** $\Gamma(\bar{X})$ is the simplicial complex defined by:
+:::{.definition #def:dual-complex-of-a-stable-degeneration title="Dual Complex of a Stable Degeneration"}
+Let $\bar{X}$ be a reduced, finite-type, possibly reducible variety arising as the $\mcx_0$ of a degeneration of KSBA stable pairs. The *dual complex* $\Gamma(\bar{X})$ is the simplicial complex defined by:
 
-- **Vertices:** Each irreducible component $\bar{V}_i$ of $\bar{X}$ corresponds to a vertex.
+- *Vertices:* Each irreducible component $\bar{V}_i$ of $\bar{X}$ corresponds to a vertex.
 
-- **$k$-Simplices:** For every connected component of the intersection of $k+1$ distinct irre0ducible components $\bar{V}_{i_0} \cap \bar{V}_{i_1} \cap \cdots \cap \bar{V}_{i_k}$ (with nonempty intersection), include a $k$-simplex whose vertices correspond to the involved components.
+- *$k$-Simplices:* For every connected component of the intersection of $k+1$ distinct irre0ducible components $\bar{V}_{i_0} \cap \bar{V}_{i_1} \cap \cdots \cap \bar{V}_{i_k}$ (with nonempty intersection), include a $k$-simplex whose vertices correspond to the involved components.
 
-- **Faces and Gluing:** The simplices are glued according to inclusions of the corresponding strata.
+- *Faces and Gluing:* The simplices are glued according to inclusions of the corresponding strata.
 
 The dual complex $\Gamma(\bar{X})$ thus encodes precisely the combinatorics of how the irreducible components of the degeneration $\bar{X}$ meet along their strata of higher codimension.
 :::
 
 
-:::{.definition title="KSBA Moduli Functor" #moduli-functor}
-Fix numerical invariants (such as dimension $d$, Hilbert polynomial $h$, coefficients $\{a_j\}$, and volume $v = (K_X+D)^d$). The **KSBA moduli functor** is
+:::{.definition title="KSBA Moduli Functor" #def:moduli-functor}
+Fix numerical invariants (such as dimension $d$, Hilbert polynomial $h$, coefficients $\{a_j\}$, and volume $v = (K_X+D)^d$). The *KSBA moduli functor* is
 $$
 \mcm\uksba_{d,\vec{a},v} \colon (\Sch/k)^{\opop} \to \Sets
 $$
 assigning to each $S$ the set of isomorphism classes of families of KSBA stable pairs $(\mcx, \mcd ) \to S$ with the fixed invariants.
 :::
 
-:::{.definition title="KSBA Moduli Stack and Coarse Moduli Space" #moduli-dmstack}
-There exists a Deligne–Mumford stack $\mcm\uksba_{d, \vec{a}, v}$ of finite type over $k$, whose geometric points parametrize KSBA stable pairs with the chosen invariants. The associated **coarse moduli space** $M\uksba_{d, \vec{a}, v}$ is an algebraic space, which is a projective scheme in many important cases.
+:::{.definition title="KSBA Moduli Stack and Coarse Moduli Space" #def:moduli-dmstack}
+There exists a Deligne–Mumford stack $\mcm\uksba_{d, \vec{a}, v}$ of finite type over $k$, whose geometric points parametrize KSBA stable pairs with the chosen invariants. The associated *coarse moduli space* $M\uksba_{d, \vec{a}, v}$ is an algebraic space, which is a projective scheme in many important cases.
 :::
 
-:::{.theorem title="Properness and Projectivity of the KSBA Moduli Space" #moduli-properness}
+:::{.theorem title="Properness and Projectivity of the KSBA Moduli Space" #thm:moduli-properness}
 The stack $\mcm\uksba_{d, \vec{a},v}$ is separated and proper, and its coarse moduli space $M\uksba_{d, \vec{a}, v}$ is projective. Any family of smooth (or slc) stable pairs over a punctured disk extends (after finite base change) to a family over the disk with a unique stable pair as $\mcx_0$; any isomorphism over the $\mcx_t$ extends uniquely. Thus, $M\uksba_{d, \vec{a}, v}$ is a modular compactification of the moduli of smooth pairs.
 :::
 
@@ -350,9 +350,9 @@ This ensures that limits have only slc singularities and that stability is prese
 Thus, in the $K$-trivial setting, one "perturbs" the canonical class by achieve the necessary positivity, by considering pairs $(X, \eps R)$ with a small rational coefficient $0 < \eps \ll 1$. For sufficiently small $\eps$, the sum $K_X + \eps R$ becomes ample and thus $(X, \eps R)$ is KSBA stable.
 With this setup, the moduli of stable $K$-trivial pairs is realized as a special locus in the general KSBA moduli stack described above, and all the foundational results (properness, separatedness, projectivity, etc.) apply directly.
 
-:::{.definition title="Stable $K$-Trivial Pair"}
+:::{.definition #def:stable-k-trivial-pair title="Stable $K$-Trivial Pair"}
 Let $X$ be a projective, Gorenstein, connected, reduced variety with $K_X \cong \OO_X$ (that is, $K_X$ is trivial; for example, a $K3$ or Enriques surface). Fix a discrete invariant $e > 0$ (e.g., $e = R^2$ for surfaces), and let $0 < \eps \ll 1$ be a (sufficiently small) rational number.
-A **stable $K$-trivial pair of type $(e, \eps)$** is a KSBA stable pair $(X, \eps R)$ such that:
+A *stable $K$-trivial pair of type $(e, \eps)$* is a KSBA stable pair $(X, \eps R)$ such that:
 
 - $R$ is an effective Cartier divisor on $X$ with $R^2 = e$,
 
@@ -364,9 +364,9 @@ A **stable $K$-trivial pair of type $(e, \eps)$** is a KSBA stable pair $(X, \ep
 
 :::
 
-:::{.definition title="Family and Moduli Functor for Stable $K$-Trivial Pairs" #ktriv-moduli-functor}
+:::{.definition title="Family and Moduli Functor for Stable $K$-Trivial Pairs" #def:ktriv-moduli-functor}
 Let $e > 0$ and $0 < \eps \ll 1$.
-A **family of stable $K$-trivial pairs** over a scheme $S$ is a flat, projective morphism
+A *family of stable $K$-trivial pairs* over a scheme $S$ is a flat, projective morphism
 $f\colon (\mcx, \eps \mcr) \to S$
 such that every geometric fiber $(\mcx_s, \eps\mcr_s)$ is a stable $K$-trivial pair of type $(e, \eps)$ as above.
 The corresponding moduli functor $\mcm_e\uktriv(\eps)$ assigns to $S$ the set of isomorphism classes of such families over $S$.
@@ -382,7 +382,7 @@ The relevance of this construction is that the general results of KSBA theory—
 
 Thus by construction, the functor $\mcm_e\uktriv(\eps)$ ensures that the moduli problem for stable $K$-trivial pairs is embedded as a closed substack in the general KSBA stack, inheriting all of the necessary geometric properties. The existence of universal stable limits in families, the finiteness and separatedness of isomorphism classes, and the projectivity of the coarse moduli space are immediate consequences of this embedding.
 
-:::{.lemma title="Independence from Small Boundary $\eps$" #ktriv-eps-independence}
+:::{.lemma title="Independence from Small Boundary $\eps$" #lem:ktriv-eps-independence}
 Given $e>0$, there exists $\eps_0(e) > 0$ such that for all $0 < \eps \leq \eps_0$, the stacks and spaces
 $$
 \mcm_e\uktriv(\eps) \cong \mcm_e\uktriv(\eps_0),\qquad
@@ -396,25 +396,25 @@ Thus $\mcm_e\uktriv(\eps)$ is a locus in a general KSBA moduli stack cut out by 
 
 #### Boundaries of KSBA compactifications
 
-:::{.remark title="Combinatorial Organization of the Boundary" #boundary-organization-remark}
+:::{.remark title="Combinatorial Organization of the Boundary" #rmk:boundary-organization-remark}
 For moduli spaces such as $F_S$ of $S$-polarized K3 surfaces, and thus for spaces like $\fttz$ and $\fentwo$, the boundary of the KSBA compactification is stratified by SLC combinatorial type. Each stratum corresponds to a distinct type of geometric degeneration, classified via monodromy and combinatorial invariants which are encoded in dual complexes, fans, or semifans in related semitoroidal compactifications.
 :::
 
-:::{.definition title="Boundary Strata and Combinatorial Types" #boundary-stratum}
-A **boundary stratum** in a KSBA compactification $\cpt{X}$ of $X$ is a locally closed subset parameterizing stable pairs $(X, R)$ that are not smoot, i.e., those lying in the boundary $\bd\cpt{X} \definedas \cpt{X} \sm X$, where $X$ is the locus of smooth KSBA stable pairs.
-The **slc combinatorial type** of a stable KSBA limit $(\cpt{X}, \eps \cpt{R})$ is the discrete data given by the simplicial complex $\Gamma(\cpt{X})$, along with the deformation type of the quasi-polarized minimal resolution $(V_i, D_i, L_i)$ of each irreducible component $\cpt{V}_i$ of $\cpt{X}$, where $L_i = \OO_{V_i}(R_i)$ is the line bundle associated to the pullback $R_i$ of the boundary divisor to the resolution.
-An **slc stratum** is a boundary stratum of $\cpt{X}$ consisting of all stable pairs $(X, R)$ with the same slc combinatorial type.
+:::{.definition title="Boundary Strata and Combinatorial Types" #def:boundary-stratum}
+A *boundary stratum* in a KSBA compactification $\cpt{X}$ of $X$ is a locally closed subset parameterizing stable pairs $(X, R)$ that are not smoot, i.e., those lying in the boundary $\bd\cpt{X} \definedas \cpt{X} \sm X$, where $X$ is the locus of smooth KSBA stable pairs.
+The *slc combinatorial type* of a stable KSBA limit $(\cpt{X}, \eps \cpt{R})$ is the discrete data given by the simplicial complex $\Gamma(\cpt{X})$, along with the deformation type of the quasi-polarized minimal resolution $(V_i, D_i, L_i)$ of each irreducible component $\cpt{V}_i$ of $\cpt{X}$, where $L_i = \OO_{V_i}(R_i)$ is the line bundle associated to the pullback $R_i$ of the boundary divisor to the resolution.
+An *slc stratum* is a boundary stratum of $\cpt{X}$ consisting of all stable pairs $(X, R)$ with the same slc combinatorial type.
 :::
 
 
 Given a nonzero vector $\lambda$ in a lattice $T$, its **projective class** is $[\lambda] \definedas \theset{ a\lambda \st a\in \RR_{>0}}$, i.e. the ray it generates in $T_\RR$.
-Letting $T$ be the polarization lattice for a polarized moduli problem $\FG$ of K3 surfaces, we consider degenerations at a cusp $I$ in $\bd\bbcpt{\FG}$. 
+Letting $T$ be the polarization lattice for a polarized moduli problem $\FG$ of K3 surfaces, we consider degenerations at a cusp $I$ in $\bd\bbcpt{\FG}$.
 The logarithmic mondromy $N$ at $I$ determines, up to the monodromy group and scaling, elements $\eta\in T$ and $\lambda\in \eta^{\perp T}$ by the explicit formula
 $$
-N(\gamma) = (\gamma \cdot \eta)\lambda - (\gamma \cdot \lambda)\eta, 
+N(\gamma) = (\gamma \cdot \eta)\lambda - (\gamma \cdot \lambda)\eta,
 \,\,
 \eta^2 = 0,\,\,
-\lambda^2 = 
+\lambda^2 =
 \begin{cases}
 t > 0 & \text{if $I$ is a type $\III$ $0$-cusp  } \\
 t = 0 & \text{if $I$ is a type $\II$ $1$-cusp }

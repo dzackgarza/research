@@ -56,7 +56,7 @@ The forgetful functor $U$ sends an algebra bilinear form $\phi$ to a module bili
 ::: {.definition #def:algebra-generating-set title="Algebra generating sets and module bases" defines="$R\langle S\rangle$; module basis; algebra generating set"}
 
 Let $A$ be an associative (@def:operation-axioms) unital $R$-algebra.
-The free (@def:module-subcategories) unital associative $R$-algebra $R\langle S\rangle$ on a set $S$ represents $A\mapsto\mathbf{Set}(S,A)$: a function $S\to A$ of underlying sets (@def:concrete-category) extends uniquely to a homomorphism $R\langle S\rangle\to A$ in $R\text{-}\mathbf{Alg}$.
+The free (@def:free-module) unital associative $R$-algebra $R\langle S\rangle$ on a set $S$ represents $A\mapsto\mathbf{Set}(S,A)$: a function $S\to A$ of underlying sets (@def:concrete-category) extends uniquely to a homomorphism $R\langle S\rangle\to A$ in $R\text{-}\mathbf{Alg}$.
 
 - $A$ is free as an $R$-module on a set $E=\{e_i\}_{i\in I}$ when $U(A)\cong R^{(I)}$ on that basis (@def:based-module).
   Every $v\in A$ is then uniquely $v=\Sum_{i\in I} v^i e_i$ with finite support in $I$.
@@ -109,7 +109,7 @@ A linear form $\eps\colon A\to R$ is a *Frobenius form* when $(x,y)\mapsto\eps(x
 
 ::: {.proposition #prop:structure-constants title="Structure constants"}
 
-Suppose $A$ is free (@def:module-subcategories) on $E=\{e_i\}_{i\in I}$, and write $e_j e_k=\Sum_i\mu^i_{jk}e_i$ with finite support in $i$.
+Suppose $A$ is free (@def:free-module) on $E=\{e_i\}_{i\in I}$, and write $e_j e_k=\Sum_i\mu^i_{jk}e_i$ with finite support in $i$.
 Associativity of $B$ is equivalent to
 $$
 \Sum_k \mu^k_{ij} G_{kl}
@@ -151,7 +151,7 @@ The values of $B$ on $\operatorname{Span}_R\{1,x\}$ determine $\eps$ on $\{1,x,x
 
 ::: {.proposition #prop:generators-insufficient title="Algebra generators do not determine module bilinear forms"}
 
-Suppose $U(A)$ is free (@def:module-subcategories) on a basis (@def:based-module) $E$ that is not finite, and let $M\subseteq U(A)$ be a finitely generated (@def:module-subcategories) submodule.
+Suppose $U(A)$ is free (@def:free-module) on a basis (@def:based-module) $E$ that is not finite, and let $M\subseteq U(A)$ be a finitely generated (@def:module-subcategories) submodule.
 Then there are distinct module bilinear forms (@def:module-bilinear-form) on $U(A)$ that agree on $M\times M$.
 In particular the values of $B$ on pairs drawn from a finite algebra generating set (@def:algebra-generating-set) do not determine $B$.
 :::
@@ -266,7 +266,7 @@ Each is determined by the image of the algebra generator $x$.
 :::
 
 ::: {.proposition #prop:character-gram title="Gram matrices from characters"}
-If $A$ is free (@def:module-subcategories) on $E$, the Gram matrix of the module bilinear form (@def:module-bilinear-form) $U(\phi)$ is $G_{ij}=\chi_L(e_i)\chi_R(e_j)$.
+If $A$ is free (@def:free-module) on $E$, the Gram matrix of the module bilinear form (@def:module-bilinear-form) $U(\phi)$ is $G_{ij}=\chi_L(e_i)\chi_R(e_j)$.
 If $A$ is generated as a unital $R$-algebra by a finite set $S$, each of $\chi_L$ and $\chi_R$ is determined by its values on $S$, subject to the relations of $A$.
 :::
 

@@ -93,8 +93,8 @@ The signature is *one-sorted* because all operations act on a single set.
 
 ::: {.definition #def:groupoid-cardinality title="Groupoid cardinality" defines="essentially finite; groupoid cardinality"}
 
-An ordinary groupoid $\mathcal G$ is **essentially finite** when $\pi_0(\mathcal G)$ is finite and $\Aut_{\mathcal G}(x)$ is finite for every $x\in\mathcal G$.
-Its **groupoid cardinality** is
+An ordinary groupoid $\mathcal G$ is *essentially finite* when $\pi_0(\mathcal G)$ is finite and $\Aut_{\mathcal G}(x)$ is finite for every $x\in\mathcal G$.
+Its *groupoid cardinality* is
 $$
 \cardinality{\mathcal G}
 \definedas
@@ -123,19 +123,26 @@ For a pseudofunctor $F\colon C^{\opop}\to\mathbf{Cat}$, the Grothendieck constru
 The category of elements is its $\mathbf{Set}$-valued special case [@nlab:grothendieck_construction].
 A general forgetful functor need not arise from a category of elements.
 
-::: {.definition #def:subcategory title="Subobjects, full and replete subcategories" defines="subobject; full subcategory; replete"}
+::: {.proposition #prop:subobject-in-slice title="Representatives of subobjects as subterminal objects"}
+A representative $m\colon X\to Y$ of a subobject (@def:subobject-relation) is a subterminal object of the slice $C_{/Y}$. Conversely each subterminal object in the slice represents a subobject. If the pullback $X\times_YX$ exists, this condition is equivalent to the diagonal $X\to X\times_YX$ being an isomorphism.
+:::
 
-A *subobject* of $Y\in\mcc$ is a monomorphism $m:X\to Y$ in $\mcc$; the datum is the arrow $m$, not merely the domain $X$ [@Lur18c, Tag 04VD].
-Equivalently, $m$ is a subterminal object of the slice $\mcc_{/Y}$, and if the relevant pullback (@def:pullback-square) exists, $m$ is monic exactly when the diagonal $\Delta_m:X\to X\times_Y X$ is an equivalence (@def:equivalence-of-objects).
+::: {.proof}
+For each $t\colon T\to Y$, two maps from $t$ to $m$ are maps $u,v$ satisfying $mu=t=mv$. Thus there is at most one such map from each object of the slice exactly when $m$ is monic. For the pullback, monicity of $m$ implies equality of its projections, which makes the diagonal and either projection inverse by the pullback property. Conversely, if the diagonal is an isomorphism then the projections agree, so every pair $u,v$ with $mu=mv$ factors through equal projections and $u=v$.
+:::
 
-For ordinary $\mathbf{Cat}$, a functor $F:\mca\to\mathcal B$ is monic if and only if it is injective (@def:injective-map) on objects and faithful; hence subobjects in $\mathbf{Cat}$ are ordinary subcategories, up to isomorphism (@def:isomorphism-of-objects) over $\mathcal B$.
-In $\operatorname{Cat}_{\infty,\infty}$, a monomorphism must also contain every equivalence between objects in its image, so not every ordinary subcategory remains a subobject after passing to $\operatorname{Cat}_{\infty,\infty}$.
+In ordinary $\mathbf{Cat}$, a monic functor is injective on objects and faithful: cancellation against functors out of the terminal category tests injectivity, and cancellation against functors out of the walking arrow tests faithfulness. Conversely these two properties imply cancellation of arbitrary functors. In $\operatorname{Cat}_{\infty,\infty}$ the condition is the diagonal equivalence; the corresponding full equivalences between image objects must be present.
 
-A *full subcategory* $\mcd\iscontainedin\mcc$ is the special case where $m$ is fully faithful: a collection of objects of $\mcc$ with mapping spaces inherited from $\mcc$,
+::: {.definition #def:subcategory title="Full subcategories" defines="full subcategory"}
+
+A *full subcategory* $\mcd\iscontainedin\mcc$ is a subcategory whose inclusion is fully faithful: a collection of objects of $\mcc$ with mapping spaces inherited from $\mcc$,
 $$
 \operatorname{Map}_{\mcd}(x,y)\simeq\operatorname{Map}_{\mcc}(x,y).
 $$
-It is *replete* if every object of $\mcc$ equivalent to an object of $\mcd$ also belongs to $\mcd$.
+:::
+
+::: {.definition #def:replete-subcategory title="Replete subcategories" defines="replete subcategory; replete"}
+A full subcategory (@def:subcategory) is *replete* if every object of $\mcc$ equivalent to an object of $\mcd$ also belongs to $\mcd$.
 The objects of $\mcc$ satisfying an isomorphism-invariant condition span a full subcategory that is replete [@The25, Tag 001D; @nlab:replete_subcategory].
 :::
 
@@ -185,7 +192,7 @@ The corepresenting objects listed in @def:element-functor are the values of the 
 A *preadditive category*, or $\mathbf{Ab}$-category, is a category $\mca$ in which each $\Hom_{\mca}(b,c)$ is an abelian group (@def:group) and composition is bilinear.
 Its zero elements are the *zero morphisms* $0\colon b\to c$, and a composite with a zero morphism is zero.
 
-In a preadditive category an object $z$ is initial exactly when it is terminal (@def:terminal-coble-surface), exactly when $1_z=0$, and exactly when $\Hom_{\mca}(z,z)$ is the zero group; such a $z$ is a *zero object* [@Mac98, §VIII.2, Proposition 1].
+In a preadditive category an object $z$ is initial exactly when it is terminal (@def:initial-terminal), exactly when $1_z=0$, and exactly when $\Hom_{\mca}(z,z)$ is the zero group; such a $z$ is a *zero object* [@Mac98, §VIII.2, Proposition 1].
 
 A *biproduct diagram* for $a,b\in\mca$ consists of an object $c$ and morphisms
 $$
@@ -297,13 +304,13 @@ For a presheaf $F\colon C^{\opop}\to\mathbf{Set}$, an element $x\in F(T)$ is an 
 ::: {.definition #def:representable-presheaf title="Representable presheaves" defines="representation; universal element; representable"}
 
 Let $C$ be locally small and let $F\colon C^{\opop}\to\mathbf{Set}$ be a presheaf.
-A **representation** of $F$ is a pair $(X,u)$ with $X\in C$ and $u\in F(X)$ for which the maps
+A *representation* of $F$ is a pair $(X,u)$ with $X\in C$ and $u\in F(X)$ for which the maps
 $$
 \theta^u_T\colon\Hom_C(T,X)\too F(T),\qquad f\longmapsto F(f)(u)
 $$
 are bijections for every $T\in C$; equivalently, $\theta^u\colon\Hom_C(-,X)\isoto F$ is a natural isomorphism (@def:isomorphism-of-objects).
-The element $u$ is the **universal element** of the representation.
-The presheaf $F$ is **representable** if it admits a representation.
+The element $u$ is the *universal element* of the representation.
+The presheaf $F$ is *representable* if it admits a representation.
 The dual convention applies to corepresentable covariant functors.
 :::
 

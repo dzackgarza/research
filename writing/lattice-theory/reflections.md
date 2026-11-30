@@ -4,7 +4,7 @@ Let $R$ be a Dedekind domain with fraction field $K$.
 
 ::: {.definition #def:reflection-in-a-vector title="Reflection in an anisotropic vector" defines="reflection in $v$; $s_v$"}
 
-Let $L\in\mathbf{Lat}_R$ and let $v\in L$ satisfy $\beta_L(v,v)\ne0$. The **reflection in $v$** is the $K$-linear morphism
+Let $L\in\mathbf{Lat}_R$ and let $v\in L$ satisfy $\beta_L(v,v)\ne0$. The *reflection in $v$* is the $K$-linear morphism
 $$
 \begin{aligned}
 s_v\colon L_K&\longrightarrow L_K,\\
@@ -69,5 +69,5 @@ L_K \arrow[r,"s_v"'] & L_K.
 
 Faithfulness of extension of scalars, together with $s_v^2=\id_{L_K}$ and the isometry identity of @prop:reflection-rational-isometry, gives $\widetilde s_v^2=\id_{U(L)}$ and preservation of $\beta_L$.
 
-Suppose the rank-one embedding $R\to U(L)$ is primitive. Its cokernel (@def:kernel-cokernel) is finitely generated (@def:module-subcategories) torsion-free, hence projective (@def:module-subcategories) over the Dedekind domain $R$. Thus the sequence splits, and there is an $R$-linear retraction $r\colon U(L)\to R$ with $r(v)=1$. For $x\in U(L)$ put $c_x=2\beta_L(x,v)/\beta_L(v,v)\in K$. The formula $s_v(x)=x-c_xv$ lies in $U(L)$ exactly when $c_xv\in U(L)$. Applying the retraction proves that this is equivalent to $c_x\in R$. Requiring this for every $x$ is precisely $2I_v\hookrightarrow\beta_L(v,v)R$.
+Suppose the rank-one embedding $R\to U(L)$ is primitive. Its cokernel (@def:kernel-cokernel) is finitely generated (@def:module-subcategories) torsion-free, hence projective (@def:projective-module) over the Dedekind domain $R$. Thus the sequence splits, and there is an $R$-linear retraction $r\colon U(L)\to R$ with $r(v)=1$. For $x\in U(L)$ put $c_x=2\beta_L(x,v)/\beta_L(v,v)\in K$. The formula $s_v(x)=x-c_xv$ lies in $U(L)$ exactly when $c_xv\in U(L)$. Applying the retraction proves that this is equivalent to $c_x\in R$. Requiring this for every $x$ is precisely $2I_v\hookrightarrow\beta_L(v,v)R$.
 :::

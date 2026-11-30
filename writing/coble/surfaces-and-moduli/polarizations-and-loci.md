@@ -4,8 +4,8 @@
 
 ::: {.definition #def:numerical-polarization title="Numerical polarization" defines="numerical polarization; degree of a numerical polarization"}
 
-A **numerical polarization** $[h]$ on an algebraic surface $Z$ --- for instance an Enriques surface (@def:enriques-surface) --- is the numerical class of $h \definedas c_1(\mcl)$ for an ample line bundle $\mcl\in\Pic(Z)$, often written $[\mcl]$.
-The **degree (@def:graded-object)** of $[h]$ is its self-intersection $h^2$, computed in $\Num(Z)$.
+A *numerical polarization* $[h]$ on an algebraic surface $Z$ --- for instance an Enriques surface (@def:enriques-surface) --- is the numerical class of $h \definedas c_1(\mcl)$ for an ample line bundle $\mcl\in\Pic(Z)$, often written $[\mcl]$.
+The *degree (@def:graded-object)* of $[h]$ is its self-intersection $h^2$, computed in $\Num(Z)$.
 :::
 
 An ample numerical polarization differs from a *numerical
@@ -105,13 +105,13 @@ The surface $X$ and both involutions are determined by the pair $(Z,[\mcl_Z])$ [
 
 ::: {.definition #def:nl-locus-enriques title="Noether–Lefschetz locus \\mathrm{NL}_{S_{\\mathrm{En}}}" defines="Noether–Lefschetz locus; $\mathrm{NL}_{S_{\mathrm{En}}}$; $\sen$; Noether–Lefschetz closure; $B$"}
 
-The moduli space $\fentwo$ of degree-$2$ numerically polarized Enriques surfaces (@def:enriques-surface) maps to the K3 moduli space $\fttz$ via the canonical morphism $j$ of @lem:fen2_normalization. Its map to the scheme-theoretic image is the normalization; an embedding is not asserted. The image lies in the **Noether–Lefschetz locus** $\mathrm{NL}_{S_{\mathrm{En}}}$ defined by the primitive embedding (@def:primitive-embedding) of the **invariant** (algebraic) lattice of $\ien$,
+The moduli space $\fentwo$ of degree-$2$ numerically polarized Enriques surfaces (@def:enriques-surface) maps to the K3 moduli space $\fttz$ via the canonical morphism $j$ of @lem:fen2_normalization. Its map to the scheme-theoretic image is the normalization; an embedding is not asserted. The image lies in the *Noether–Lefschetz locus* $\mathrm{NL}_{S_{\mathrm{En}}}$ defined by the primitive embedding (@def:primitive-embedding) of the *invariant* (algebraic) lattice of $\ien$,
 $$
 \sen = E_{10}(2) = U(2)\oplus E_8(2)
 ,
 $$
 the rank-$10$, $2$-elementary, signature-$(1,9)$ lattice of type $(10,10,0)$ (see the Enriques-lattice definition (@def:enriques-lattice) and the Special Lattices section).
-The **Noether–Lefschetz closure** is the Zariski closure
+The *Noether–Lefschetz closure* is the Zariski closure
 $$
 B \definedas \overline{j(\fentwo)}\iscontainedin \ksbacpt{\fttz}
 .
@@ -132,7 +132,7 @@ $$
 \Sum_{i=1}^{10} b_i = 3a
 .
 $$
-The sublattice $K_S^{\perp}$ is even (@def:form-axioms) and unimodular of signature $(1, 9)$, hence
+The sublattice $K_S^{\perp}$ is even (@def:even-bilinear-form) and unimodular of signature $(1, 9)$, hence
 $$
 K_S^{\perp} \cong E_{10} = U\oplus E_8
 ,
@@ -164,11 +164,11 @@ Finally $C = -2K_S = 6H - 2\Sum_i E_i$ by the description of $K_S$.
 
 Let $f\colon X\to S$ be the K3 double cover (@not:coble-ten-point-blowup).
 
-1. The **hyperplane class** is $H\in\Pic(S)$, the pullback of $c_1(\OO_{\PP^2}(1))$, with $H^2 = 1$; its K3 pullback $e_0\definedas f^{*}H\in S_\Co$ has $e_0^2 = 2$ by the K3 double-cover proposition (@prop:double-cover-is-k3).
+1. The *hyperplane class* is $H\in\Pic(S)$, the pullback of $c_1(\OO_{\PP^2}(1))$, with $H^2 = 1$; its K3 pullback $e_0\definedas f^{*}H\in S_\Co$ has $e_0^2 = 2$ by the K3 double-cover proposition (@prop:double-cover-is-k3).
 
-2. The **degree-$2$ numerical polarization** is a class $h_\Co\in K_S^{\perp}\iscontainedin\Pic(S)$ of Enriques type: in the non-degenerate case $h_\Co = F_1 + F_2$ with $F_1,F_2\in K_S^{\perp}$, $F_i^2 = 0$ and $F_1\cdot F_2 = 1$, so that $h_\Co^2 = 2$; its K3 pullback $\tilde h_\Co\definedas f^{*}h_\Co$ lies in $f^{*}(K_S^{\perp})\iscontainedin S_\Co$ and has $\tilde h_\Co^2 = 4$. Thus $\tilde h_\Co = f^*F_1 + f^*F_2$ is the sum of the standard basis (@def:based-module) of $\generators{f^*F_1, f^*F_2}\cong U(2)$, as for the vector $h = e + f$ of [@AEGS25, Def. 2.5].
+2. The *degree-$2$ numerical polarization* is a class $h_\Co\in K_S^{\perp}\iscontainedin\Pic(S)$ of Enriques type: in the non-degenerate case $h_\Co = F_1 + F_2$ with $F_1,F_2\in K_S^{\perp}$, $F_i^2 = 0$ and $F_1\cdot F_2 = 1$, so that $h_\Co^2 = 2$; its K3 pullback $\tilde h_\Co\definedas f^{*}h_\Co$ lies in $f^{*}(K_S^{\perp})\iscontainedin S_\Co$ and has $\tilde h_\Co^2 = 4$. Thus $\tilde h_\Co = f^*F_1 + f^*F_2$ is the sum of the standard basis (@def:based-module) of $\generators{f^*F_1, f^*F_2}\cong U(2)$, as for the vector $h = e + f$ of [@AEGS25, Def. 2.5].
 
-3. Let $\mathcal C_X\iscontainedin\NS(X)\tensor\RR$ be the component of the positive cone (@not:reflection-groups-sign-convention) that contains the ample cone $\Amp(X)$ (@lem:k3-positive-cone-component), and let $\Delta_X$ be the set of classes of square $-2$ that are effective on $X$. The **chamber** $\mathfrak c$ of $X$ is the component of $\mathcal C_X\setminus\bigcup_{\delta\in\Delta_X}\delta^{\perp}$ that contains $\Amp(X)$; it exists because $\Amp(X)$ is convex and every ample class is positive on every $\delta\in\Delta_X$.
+3. Let $\mathcal C_X\iscontainedin\NS(X)\tensor\RR$ be the component of the positive cone (@not:reflection-groups-sign-convention) that contains the ample cone $\Amp(X)$ (@lem:k3-positive-cone-component), and let $\Delta_X$ be the set of classes of square $-2$ that are effective on $X$. The *chamber* $\mathfrak c$ of $X$ is the component of $\mathcal C_X\setminus\bigcup_{\delta\in\Delta_X}\delta^{\perp}$ that contains $\Amp(X)$; it exists because $\Amp(X)$ is convex and every ample class is positive on every $\delta\in\Delta_X$.
 :::
 
 ::: {.example #ex:coble-polarization-small-degree title="$h_\Co$ against $(-2)$-classes of $H$-degree at most $3$"}

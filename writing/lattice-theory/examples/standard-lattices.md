@@ -128,7 +128,7 @@ The bilinear value module is $\tfrac12\ZZ/\ZZ$, and
 $$
 \ell\qty{A_{E_8(2)}^\sharp}=8.
 $$
-Since $E_8$ is even (@def:form-axioms), $A_{E_8(2),q}$ has value module $\ZZ/2\ZZ$.
+Since $E_8$ is even (@def:even-bilinear-form), $A_{E_8(2),q}$ has value module $\ZZ/2\ZZ$.
 :::
 
 ::: {.proof}

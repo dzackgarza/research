@@ -96,7 +96,7 @@ A_L
 $$
 in $\mathcal B_{\bZ,W}$.
 
-If every $L_i$ is even (@def:form-axioms), let $N_q$ denote the quadratic level of @def:lattice-level and set
+If every $L_i$ is even (@def:even-lattice), let $N_q$ denote the quadratic level of @def:lattice-level and set
 $$
 N_q'\definedas\operatorname{lcm}_{1\leq i\leq n}N_q(L_i),
 \qquad
@@ -181,7 +181,7 @@ D(P)=\frac{N_V+L}{L}\cong\frac{N_V}{N_V\cap L}=\frac{N_V}{P},
 \cardinality{D(P)}=[N_V:P],
 $$
 the middle isomorphism (@def:isomorphism-of-objects) being Noether's, with $N_V\cap L=N\cap V\cap L=P$ because $L\cap V=P$.
-The subgroup is determined by $V$ alone, and it is totally isotropic: every class of $D(P)$ has a representative in the totally isotropic subspace (@def:isotropic-subspace) $V$, so $\beta_{L_{\bQ}}$ vanishes on $V\times V$ and, when $L$ is even (@def:form-axioms), $q_{A_L}$ vanishes there as well.
+The subgroup is determined by $V$ alone, and it is totally isotropic: every class of $D(P)$ has a representative in the totally isotropic subspace (@def:isotropic-subspace) $V$, so $\beta_{L_{\bQ}}$ vanishes on $V\times V$ and, when $L$ is even (@def:even-bilinear-form), $q_{A_L}$ vanishes there as well.
 
 :::
 
@@ -203,7 +203,7 @@ For $v\in V\subseteq W$ one has $\beta_{L_{\bQ}}(v,M)=0$, so $\theta(v)$ is defi
 If $\theta(v)=0$ then $v$ pairs trivially with $L$, hence with $L_{\bQ}$, so $v=0$ by nondegeneracy of $L_{\bQ}$; thus $\theta$ is injective (@def:injective-map).
 Both sides have rank $r$, so $\theta$ is an isomorphism.
 
-The coefficient morphism $\bQ\too\bQ/\bZ$ is surjective and $L/M$ is free (@def:module-subcategories) of rank $r$ by @prop:primitive-characterization, so a functional $L/M\too\bQ/\bZ$ lifts along a basis (@def:based-module) of $L/M$ to a functional $L/M\too\bQ$; the composite is therefore surjective.
+The coefficient morphism $\bQ\too\bQ/\bZ$ is surjective and $L/M$ is free (@def:free-module) of rank $r$ by @prop:primitive-characterization, so a functional $L/M\too\bQ/\bZ$ lifts along a basis (@def:based-module) of $L/M$ to a functional $L/M\too\bQ$; the composite is therefore surjective.
 Its kernel consists of those $v\in V$ with $\beta_{L_{\bQ}}(v,L)\subseteq\bZ$, that is of $N\cap V=N_V$.
 :::
 
@@ -248,7 +248,7 @@ $$
 
 ::: {.proof}
 
-By @prop:primitive-characterization the quotient $L/P$ is free (@def:module-subcategories), and $M/P$ is saturated in it because $M$ is saturated in $L$; choose a $\bZ$-basis (@def:based-module) $v_1,\dots,v_r$ of $P$, a $\bZ$-basis $\bar u_1,\dots,\bar u_s$ of $M/P$ with lifts $u_1,\dots,u_s\in M$, and lifts $w_1,\dots,w_r\in L$ completing to a basis of $L/P$.
+By @prop:primitive-characterization the quotient $L/P$ is free (@def:free-module), and $M/P$ is saturated in it because $M$ is saturated in $L$; choose a $\bZ$-basis (@def:based-module) $v_1,\dots,v_r$ of $P$, a $\bZ$-basis $\bar u_1,\dots,\bar u_s$ of $M/P$ with lifts $u_1,\dots,u_s\in M$, and lifts $w_1,\dots,w_r\in L$ completing to a basis of $L/P$.
 Then $(v,u,w)$ is a $\bZ$-basis of $L$, the pair $(v,u)$ is a $\bZ$-basis of $M$, and $s=\rank Q=\rank L-2r$.
 In this basis the Gram matrix of $L$ is
 $$
@@ -321,7 +321,7 @@ $$
 \beta_{A_Q}(y,y')=\beta_{A_L}\qty(\varphi_P(y),\varphi_P(y'))
 \qquad\text{for all } y,y'\in A_Q,
 $$
-and when $L$ is even (@def:form-axioms), so that $Q$ is even,
+and when $L$ is even (@def:even-bilinear-form), so that $Q$ is even,
 $$
 q_{A_Q}(y)=q_{A_L}\qty(\varphi_P(y))
 \qquad\text{for all } y\in A_Q .
@@ -368,7 +368,7 @@ $$
 because $\tilde y\in W=V^{\perp}$ and $V$ is totally isotropic.
 Hence $\ell\in P^{\perp_L}=M$, and $y=[\tilde y]=[\ell]\in M/P=Q$, that is $y=0$ in $A_Q$.
 
-*Surjectivity.* The target (@def:globular-boundary) has $\cardinality{D(P)^{\perp}/D(P)}=\cardinality{A_L}/\cardinality{D(P)}^2$ by @lem:isotropic-subgroup-quotient-order, applied to the nondegenerate (@def:polarization) form of $A_L$ of @prop:discriminant-nondegenerate and the isotropic subgroup $D(P)$ of @not:isotropic-reduction-setup.
+*Surjectivity.* The target (@def:codomain-of-a-map) has $\cardinality{D(P)^{\perp}/D(P)}=\cardinality{A_L}/\cardinality{D(P)}^2$ by @lem:isotropic-subgroup-quotient-order, applied to the nondegenerate (@def:polarization) form of $A_L$ of @prop:discriminant-nondegenerate and the isotropic subgroup $D(P)$ of @not:isotropic-reduction-setup.
 With $\cardinality{D(P)}=[N_V:P]$ and @lem:isotropic-reduction-index this equals $\cardinality{A_Q}$.
 An injective (@def:injective-map) morphism between finite groups of the same order is bijective.
 
@@ -381,7 +381,7 @@ $$
 the last equality because $\tilde y,\tilde y'$ represent $y,y'$ in $W/V\supseteq Q_{\bQ}$ and $\beta_{L_{\bQ}}$ vanishes on $V\times V$ and on $W\times V$.
 Passing to $\bQ/\bZ$ gives the displayed identity of discriminant forms.
 
-*The quadratic form.* Let $L$ be even; then $Q=M/P$ is even because the norms (@def:lattice-basic-invariants) of $M$ are norms of $L$.
+*The quadratic form.* Let $L$ be even; then $Q=M/P$ is even because the norms (@not:lattice-basic-invariants) of $M$ are norms of $L$.
 Since $\hat y-\tilde y\in V$ is isotropic and orthogonal to $\tilde y$, one has $\hat y^2=\tilde y^2$, and $\tilde y^2=y^2$ in $\bQ/2\bZ$ because a change of lift by $V$ leaves the square unchanged.
 Hence $q_{A_L}(\varphi_P(y))=\hat y^2\bmod2\bZ=y^2\bmod2\bZ=q_{A_Q}(y)$.
 

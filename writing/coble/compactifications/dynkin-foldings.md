@@ -27,7 +27,7 @@ This is [@Kac90, Prop. 7.9(b), (e), (f)].
 Let $L$ be a lattice containing a root system $\Phi$ (@def:root-system-base) and $G \subset \Orth(L)$ a finite group (@def:group) preserving $\Phi$.
 Given a simple root $\alpha_i \in \Phi$, let $[\alpha_i] \subset \Phi$ denote its $G$-orbit.
 
-The associated **folded root** and **folded root system** are defined by
+The associated *folded root* and *folded root system* are defined by
 $$
 \beta_{[\alpha_i]} \definedas \Sum_{\alpha_j \in [\alpha_i]} \alpha_j \in L^G,
 \qquad
@@ -139,15 +139,15 @@ The last statement and the list (1)--(3) together are the forward direction of [
 
 ::: {.definition #def:mirror-move title="Mirror moves" defines="mirror move; $\overline{T}_\eta$"}
 
-A **mirror move** is a lattice-theoretic operation governed by the existence of a primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) vector $\eta \in T$ of a specified type and splitting [@AE22, Def. 5.6, printed p. 23]:
+A *mirror move* is a lattice-theoretic operation governed by the existence of a primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) vector $\eta \in T$ of a specified type and splitting [@AE22, Def. 5.6, printed p. 23]:
 
-- **Odd/simple:** $\divisibility_T(\eta) = 1$, splitting as $T \cong U \oplus K$.
-  The new invariants are $(r-2, a, \delta)$: the odd move preserves the coparity (@def:p-elementary).
+- *Odd/simple:* $\divisibility_T(\eta) = 1$, splitting as $T \cong U \oplus K$.
+  The new invariants are $(r-2, a, \delta)$: the odd move preserves the coparity (@def:lattice-coparity).
 
-- **Even (@def:form-axioms), ordinary:** $\divisibility_T(\eta) = 2$ and $\eta^*$ is ordinary, splitting as $T \cong U(2) \oplus K$.
+- *Even (@def:even-bilinear-form), ordinary:* $\divisibility_T(\eta) = 2$ and $\eta^*$ is ordinary, splitting as $T \cong U(2) \oplus K$.
   The new invariants are $(r-2, a-2, \delta)$: the even ordinary (@def:two-elementary-isotropic-types) move preserves the coparity and lowers the generator length (@def:anticanonical-pair) by two.
 
-- **Even, characteristic:** $\divisibility_T(\eta) = 2$ and $\eta^*$ is characteristic, splitting as $T \cong I_{1,1}(2) \oplus K$.
+- *Even, characteristic:* $\divisibility_T(\eta) = 2$ and $\eta^*$ is characteristic, splitting as $T \cong I_{1,1}(2) \oplus K$.
   The move is possible only from a lattice of coparity $\delta = 1$, and the new invariants are $(r-2, a-2, 0)$.
 
 The move replaces $T$ with $\overline{T}_\eta = \eta^{\perp T}/\eta$.

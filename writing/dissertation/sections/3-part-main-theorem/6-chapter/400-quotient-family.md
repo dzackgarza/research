@@ -2,7 +2,7 @@
 
 This section constructs, analyzes, and establishes the modular properties of the family of stable Enriques pairs obtained as the quotient of the universal KSBA-stable family of K3 pairs by the global Enriques involution, particularly over the Noether–Lefschetz locus $B$.
 
-:::{.proposition
+::: {.proposition
     title="{Existence and Finiteness of the Quotient Family}"
     #prop:existence-finiteness-quotient
 }
@@ -30,7 +30,7 @@ where $\mcz = \mcx_B / \ien$ is the coarse space of the quotient stack $[\mcx_B 
 The quotient $\mcz$ is constructed as the stack quotient $[\mcx_B/\langle \ien\rangle]$. Since $\ien$ is biregular and, by construction, acts freely on the smooth locus of each fiber and preserves the divisor $\mcr_B$, descent for group actions on surfaces with semi-log-canonical singularities applies. The finite morphism property, and the pullback structure on boundary divisors, follow from the theory of quotients of pairs and functoriality on the category of KSBA pairs with finite group actions. The claimed Cartesian property is a formal consequence.
 :::
 
-:::{.proposition
+::: {.proposition
     title="{Fiberwise Analysis of the Quotient}"
     #prop:fiberwise-analysis-quotient
 }
@@ -51,7 +51,7 @@ Let $b \in B$ be a geometric point and $\mcx_b$, $\mcz_b$ the corresponding fibe
 In the smooth case, this is the standard construction of Enriques surfaces as fixed-point-free quotients of K3 surfaces by involution. In the presence of singularities, since $\ien$ is biregular and fixes only loci of codimension at least $2$, the quotient remains slc by @KM98. The canonical bundle calculation follows from the adjunction formula and the behavior of $\ien$ on $K_{\mcx_b} \sim 0$; the pushforward identifies $K_{\mcx_b}$ with $\rho^* K_{\mcz_b}$ so that $2K_{\mcz_b} \sim 0$.
 :::
 
-:::{.proposition
+::: {.proposition
     title="{Preservation of KSBA Stability and Ample Boundary}"
     #prop:preservation-ksba-stability
 }
@@ -65,7 +65,7 @@ For every $b \in B$, consider the pair $(\mcz_b, \eps \mcr_{Z,b})$. Then:
 Since $(\mcx_b, \eps \mcr_b)$ is KSBA-stable by construction, we use that ampleness is preserved under finite morphism: if $L$ is ample and $f: X \to Y$ finite surjective, then $f^* L$ ample $\implies L$ ample ([Hartshorne, III.Ex.5.7]). The quotient construction is functorial in the category of pairs, so all stability, numerical, and singularity conditions are satisfied in the target $(\mcz, \eps \mcr_Z)$.
 :::
 
-:::{.corollary
+::: {.corollary
     title="{Degenerations, Flatness, Dual Complex, and Monodromy}"
     #cor:degenerations-flatness-dual-complex
 }
@@ -83,7 +83,7 @@ Monodromy operators on the local system $H^2(\mcx_\eta, \ZZ)$ commuting with $\i
 Flatness follows from the finiteness and flatness properties of group quotients on flat families. That semi-log-canonicity is preserved in $\mcx_0$ follows as above. The dual complex statement follows from the equivariant semistable reduction theory and the definition of the dual complex as depending only on the combinatorics of components and double curves modulo group action. Monodromy compatibility is a standard consequence of functoriality of Galois covers and representations.
 :::
 
-:::{.remark
+::: {.remark #rmk:summary-and-structural-consequences
     title="{Summary and Structural Consequences}"
 }
 The quotient family $(\mcz, \eps \mcr_Z) \to B$ constructed thus provides a complete, modular KSBA-stable compactification for the moduli space of degree-2 polarized stable Enriques surfaces as quotients of K3 pairs, with all necessary boundary, polarization, and singularity structures explicitly accounted for.

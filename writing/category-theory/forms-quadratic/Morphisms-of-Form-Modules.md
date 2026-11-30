@@ -25,7 +25,7 @@ $$
 b_M(x,y)=b_N\bigl(f(x),f(y)\bigr)=b_N\bigl(0,f(y)\bigr)=0,
 $$
 so $b_M^{\sharp}(x)=0$ and $\ker f\iscontainedin\ker b_M^{\sharp}$.
-By @def:polarization, nondegeneracy of $b_M$ is the vanishing of $\ker b_M^{\sharp}$, so a nondegenerate source (@def:globular-boundary) has $\ker f=0$.
+By @def:polarization, nondegeneracy of $b_M$ is the vanishing of $\ker b_M^{\sharp}$, so a nondegenerate source has $\ker f=0$.
 
 The restriction to nondegenerate sources is necessary, and a lattice of @def:lattice need not be one: on $(\bZ,0)$, the lattice with zero form, the zero map to itself satisfies $0^{*}0=0$ and is a morphism, and it is not injective.
 The lattice category of @def:lattice is $\mathbf{Lat}_R$, with $\mathbf{Lat}_R^{\mathrm{nd}}$ the full subcategory cut out by nondegeneracy, which is where the assertion applies.
@@ -113,7 +113,7 @@ Consequently a unimodular $M$ with $[M]\neq0$ has $b_M\neq0$, so $F_M$ is not an
 
 ::: {.proof}
 
-The zero module is finitely generated projective (@def:module-subcategories), so $(0,0)$ is an $R$-lattice and the unit of the monoidal structure lies in $\mathbf{Lat}_R$; the underlying module of $M\perp N$ is $M\oplus N$ by @def:orthogonal-sum, and a biproduct (@def:preadditive) of finitely generated projective modules is finitely generated projective, so the orthogonal sum of lattices is a lattice.
+The zero module is finitely generated projective (@def:finitely-generated-projective-module), so $(0,0)$ is an $R$-lattice and the unit of the monoidal structure lies in $\mathbf{Lat}_R$; the underlying module of $M\perp N$ is $M\oplus N$ by @def:orthogonal-sum, and a biproduct (@def:preadditive) of finitely generated projective modules is finitely generated projective, so the orthogonal sum of lattices is a lattice.
 
 For (1), an inverse of $M$ is a lattice $N$ with $M\perp N\cong0$.
 An isomorphism of lattices is in particular an isomorphism of underlying modules, and $M\oplus N=0$ forces $M=0$.
@@ -131,7 +131,7 @@ If $R$ is in addition a Dedekind domain, then $\mathbf{Lat}_R$ has no terminal o
 
 ::: {.proof}
 
-Write $\langle1\rangle$ for the object $(R,b)$ with $b(x,y)=xy$; it lies in $\mathcal B_{R,R}$, and in $\mathbf{Lat}_R$ when $R$ is a Dedekind domain, $R$ being a finitely generated projective (@def:module-subcategories) module over itself.
+Write $\langle1\rangle$ for the object $(R,b)$ with $b(x,y)=xy$; it lies in $\mathcal B_{R,R}$, and in $\mathbf{Lat}_R$ when $R$ is a Dedekind domain, $R$ being a finitely generated projective (@def:finitely-generated-projective-module) module over itself.
 
 An $R$-linear map $u\colon R\to P$ is determined by $p=u(1)$.
 If $u$ is a morphism $\langle1\rangle\to(P,c)$ then $c(u x,u y)=xy$ for all $x,y$, and $x=y=1$ gives $c(p,p)=1$; conversely $c(px,py)=xy\,c(p,p)=xy$ when $c(p,p)=1$.
@@ -185,7 +185,7 @@ Consequently, for $R$ with $4\cdot1_R\neq0$, no $t$-structure on a stable $\inft
 
 The first two clauses are the cited result [@Lur09, Def. 6.11 and Rmk. 6.12]: the heart of a $t$-structure is equivalent to the nerve of its homotopy category, and that homotopy category is abelian.
 Suppose $\mcc^{\heartsuit}\simeq\mathrm N(\mcb)$ with $\mcb$ one of $\mathcal{B}_{R,R}$ or $\mathbf{Lat}_R$; by the first clause $\mcc^{\heartsuit}\simeq\mathrm N(\operatorname{Ho}\mcc^{\heartsuit})$ as well, so $\mathrm N(\mcb)$ is equivalent to the nerve of an abelian category.
-The nerve is fully faithful [@nlab:nerve], so that equivalence (@def:equivalence-of-objects) is induced by one of ordinary (@def:two-elementary-isotropic-types) categories, giving $\mcb\simeq\operatorname{Ho}\mcc^{\heartsuit}$, and being abelian is invariant under equivalence.
+The nerve is fully faithful [@nlab:nerve], so that equivalence (@def:equivalence-of-objects) is induced by one of ordinary categories, giving $\mcb\simeq\operatorname{Ho}\mcc^{\heartsuit}$, and being abelian is invariant under equivalence.
 Then $\mcb$ would be abelian, which @thm:form-not-additive forbids when $4\cdot1_R\neq0$.
 :::
 

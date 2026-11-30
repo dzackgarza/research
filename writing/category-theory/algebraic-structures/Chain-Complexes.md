@@ -288,7 +288,7 @@ Let $C\in\mathbf{Ch}(R\text{-}\mathbf{Mod})$ and let $n=2m$.
 $$
 \bar\beta_{m,m}(\eta,\xi)=(-1)^m\,\bar\beta_{m,m}(\xi,\eta),
 $$
-so that pairing is symmetric for even $m$ and skew-symmetric for odd (@def:form-axioms) $m$.
+so that pairing is symmetric for even $m$ and skew-symmetric (@def:skew-symmetric-form) for odd $m$.
 :::
 
 ::: {.proof}
@@ -313,9 +313,9 @@ $$
 \xrightarrow{\ \epsilon\ }M\too0
 $$
 is exact (@def:exact-complex).
-It is a *projective resolution* if every $P_i$ is projective (@def:module-subcategories) and a *free resolution* if every $P_i$ is free (@def:module-subcategories) [@Wei94, Def. 2.2.4].
+It is a *projective resolution* if every $P_i$ is projective (@def:projective-module) and a *free resolution* if every $P_i$ is free (@def:free-module) [@Wei94, Def. 2.2.4].
 Every $R$-module has a projective resolution, and every object of an abelian category (@def:abelian-category) with enough projectives has one [@Wei94, Lem. 2.2.5].
-A projective resolution of $M$ is a cofibrant replacement of $M$ in the projective model structure on bounded-below complexes. For modules, the **free-on-sets cotriple** of @def:comonad-resolution produces an ordinary free resolution [@Wei94, 8.6.14]; the relative bar cotriple of [@Wei94, 8.6.12] gives an exact resolution whose terms need not be projective.
+A projective resolution of $M$ is a cofibrant replacement of $M$ in the projective model structure on bounded-below complexes. For modules, the *free-on-sets cotriple* of @def:comonad-resolution produces an ordinary free resolution [@Wei94, 8.6.14]; the relative bar cotriple of [@Wei94, 8.6.12] gives an exact resolution whose terms need not be projective.
 :::
 
 ::: {.theorem #thm:resolution-comparison title="Comparison of resolutions"}
@@ -327,7 +327,7 @@ Every morphism $f'\colon M\to N$ lifts to a chain map (@def:chain-complexes) $f\
 ::: {.proof}
 
 This is [@Wei94, Thm. 2.2.6].
-The lift is built degree (@def:graded-object) by degree: $f_0$ lifts $f'\epsilon$ along the epimorphism $\eta$ because $P_0$ is projective (@def:module-subcategories), and $f_n$ lifts $f_{n-1}d^P_n$ along $Q_n\twoheadrightarrow\operatorname{im}d^Q_n$ for the same reason, the composite landing in $\ker d^Q_{n-1}=\operatorname{im}d^Q_n$ by exactness of $Q$ and $d^Pd^P=0$.
+The lift is built degree (@def:graded-object) by degree: $f_0$ lifts $f'\epsilon$ along the epimorphism $\eta$ because $P_0$ is projective (@def:projective-module), and $f_n$ lifts $f_{n-1}d^P_n$ along $Q_n\twoheadrightarrow\operatorname{im}d^Q_n$ for the same reason, the composite landing in $\ker d^Q_{n-1}=\operatorname{im}d^Q_n$ by exactness of $Q$ and $d^Pd^P=0$.
 The homotopy is built by the same induction, from the observation that $d^Q_n\bigl(f_n-g_n-s_{n-1}d^P_n\bigr)=0$, so the difference lifts again.
 Only projectivity of the $P_n$, exactness of both augmented complexes and additivity are used; the $Q_n$ need not be projective.
 :::
@@ -341,13 +341,13 @@ $$
 be a free resolution (@def:resolution) of an $R$-module $M$, so that $\coker\varphi_1=M$.
 The *$i$th syzygy module* of $M$ is $\im\varphi_i$ [@Eis95, §1.10].
 
-A surjection $F_0\twoheadrightarrow M$ determines its kernel (@def:kernel-cokernel); a free (@def:module-subcategories) module surjecting onto that kernel is a further choice, and the resolution records the whole sequence of such choices together with the chosen generating family (@def:generating-frame) of each syzygy module.
+A surjection $F_0\twoheadrightarrow M$ determines its kernel (@def:kernel-cokernel); a free (@def:free-module) module surjecting onto that kernel is a further choice, and the resolution records the whole sequence of such choices together with the chosen generating family (@def:generating-frame) of each syzygy module.
 :::
 
 ::: {.theorem #thm:hilbert-syzygy title="The Hilbert syzygy theorem"}
 
 Let $k$ be a field and $R=k[x_1,\dots,x_r]$.
-Every finitely generated (@def:module-subcategories) graded $R$-module has a graded free resolution (@def:resolution) of length at most $r$ by finitely generated free (@def:module-subcategories) modules [@Eis95, Thm. 1.13].
+Every finitely generated (@def:module-subcategories) graded $R$-module has a graded free resolution (@def:resolution) of length at most $r$ by finitely generated free (@def:free-module) modules [@Eis95, Thm. 1.13].
 :::
 
 ::: {.proof}
@@ -377,7 +377,7 @@ In either the local or graded setting, **if** $M$ admits a degreewise finite fre
 
 ::: {.proof}
 
-Write $K_0=M$. In the local case, choose lifts of a basis of the finite-dimensional residue vector space $K_i/\mathfrak m K_i$ and let $F_i\to K_i$ be the map from the free module on those lifts. Nakayama's lemma ([Stacks Project, Lemma 10.20.1(4), Tag 00DV](https://stacks.math.columbia.edu/tag/00DV)) proves that the map is onto when $K_i$ is finitely generated. Since the induced residue-space map is an isomorphism, its kernel $K_{i+1}$ is contained in $\mathfrak m F_i$. Noetherianity ensures that $K_{i+1}$ is finitely generated. Iterating, and composing $F_{i+1}\to K_{i+1}$ with the inclusion in $F_i$, gives the required exact minimal complex. The same induction proves the stated more general sufficient condition. In the graded case choose homogeneous residue-space bases and give each free generator the degree of its lift. Each finite graded module over a nonnegatively graded ring is bounded below in internal degree; if a bounded-below graded module $N$ satisfies $N=R_{>0}N$, its least nonzero homogeneous degree would be strictly greater than itself. Thus $N=0$, giving graded Nakayama and the same induction in graded modules. Noetherianity again ensures that each kernel is finite.
+Write $K_0=M$. In the local case, choose lifts of a basis of the finite-dimensional residue vector space $K_i/\mathfrak m K_i$ and let $F_i\to K_i$ be the map from the free module on those lifts. Nakayama's lemma ([@stacks-00DV]) proves that the map is onto when $K_i$ is finitely generated. Since the induced residue-space map is an isomorphism, its kernel $K_{i+1}$ is contained in $\mathfrak m F_i$. Noetherianity ensures that $K_{i+1}$ is finitely generated. Iterating, and composing $F_{i+1}\to K_{i+1}$ with the inclusion in $F_i$, gives the required exact minimal complex. The same induction proves the stated more general sufficient condition. In the graded case choose homogeneous residue-space bases and give each free generator the degree of its lift. Each finite graded module over a nonnegatively graded ring is bounded below in internal degree; if a bounded-below graded module $N$ satisfies $N=R_{>0}N$, its least nonzero homogeneous degree would be strictly greater than itself. Thus $N=0$, giving graded Nakayama and the same induction in graded modules. Noetherianity again ensures that each kernel is finite.
 
 For splitting, use @thm:resolution-comparison to choose chain maps $a:F\to G$ and $b:G\to F$ lifting the identity of $M$, in the indicated category. Their composite $ba$ is chain homotopic to $\id_F$. Minimality implies $(ba)_i\equiv\id_{F_i}\pmod{\mathfrak m}$, since both terms of the homotopy formula contain a differential of $F$. In the local case the determinant of $(ba)_i$ is a unit (finite freeness is essential here). In the graded case its cokernel is a bounded-below graded module and is zero by graded Nakayama, so $(ba)_i$ is surjective; since $F_i$ is finite free, a right inverse gives a unit determinant and hence invertibility. Its inverse is graded since the map is graded and bijective. Thus $ba$ is a chain automorphism, and replacing $b$ by $(ba)^{-1}b$ makes $ba=\id_F$. In particular $a$ identifies $F$ with a direct summand complex of $G$, with complementary complex $C=\ker b$.
 
@@ -434,7 +434,7 @@ $$
 L_*(A\tensor_R-)(B)\cong L_*(-\tensor_RB)(A)
 $$
 [@Wei94, §2.7].
-For projective (@def:module-subcategories) $A$, $\Tor^R_n(A,B)=0$ for $n\ne0$ [@Wei94, §2.6] and $\Ext^i_R(A,B)=0$ for $i\ne0$ [@Wei94, §2.5].
+For projective (@def:projective-module) $A$, $\Tor^R_n(A,B)=0$ for $n\ne0$ [@Wei94, §2.6] and $\Ext^i_R(A,B)=0$ for $i\ne0$ [@Wei94, §2.5].
 
 For a lattice $L$, projectivity kills $\Tor^R_1(L,K/R)$ and keeps $\Hom_R(L,-)$ exact (@def:exact-complex) on the coefficient sequence
 $$

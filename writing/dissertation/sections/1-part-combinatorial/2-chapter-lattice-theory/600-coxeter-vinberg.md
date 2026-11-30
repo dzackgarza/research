@@ -10,7 +10,7 @@ We can thus often combinatorially understand a compactification by first constru
 
 ::: {.definition title="{Cusp Diagrams}" #def:cusp-diagrams-moduli}
 Let $X$ be a complex analytic space equipped with a stratification $\partial X = \Disjoint_{i \geq 0} \partial_i X$ by boundary strata indexed by codimension.
-The **cusp diagram** of $X$ is the directed graph whose vertices index the irreducible components of $\partial_i X$, with a directed edge $e_{i \to j}$ corresponding to components $V_i$ and $V_j$ whenever $V_j$ lies in the Zariski closure of $V_i$.
+The *cusp diagram* of $X$ is the directed graph whose vertices index the irreducible components of $\partial_i X$, with a directed edge $e_{i \to j}$ corresponding to components $V_i$ and $V_j$ whenever $V_j$ lies in the Zariski closure of $V_i$.
 :::
 
 For a given $0$-cusp defined by $I$, the orthogonal complement modulo $I$, which we refer to as the *boundary lattice* $\bdlattice{T}{I} \definedas  I^\perp / I$, is an even lattice of signature $(1, n{-}1)$ and admits the structure of a hyperbolic lattice.

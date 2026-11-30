@@ -125,7 +125,7 @@ With $S$, $h$, $\varphi_h\colon S\to D\subset\PP^4$, $W$ and $\mathfrak c$ as in
 $$
 W\cdot C=2(h\cdot C)-\tfrac12(\mathfrak c\cdot C)=\tfrac12\bigl(\deg(\varphi_h|_C)(B\cdot\varphi_h(C))-\mathfrak c\cdot C\bigr).
 $$
-The ampleness of $B$ does not by itself give the strict positivity of $W\cdot C$ on the resolution; that positivity is proved in @thm:coble-pair-ksba.
+
 :::
 
 ::: {.proof}
@@ -142,8 +142,11 @@ The numbers follow in $K_S^{\perp}$: $h\cdot K_S = 0$ because $h$ is a polarizat
 (3) In [@DK13, §8, p. 522], $D$ is a complete intersection of two quadrics, and $B$ is cut out on $D$ by the additional quadric of the net. Thus $B\sim 2\mathcal O_D(1)$ is Cartier and ample. Away from $\mathfrak c$ the finite map is ramified to order two along $W$, so its Cartier pullback is $2W+m\mathfrak c$ for an integer $m$. Intersect with $\mathfrak c$: the projection formula gives zero because $\mathfrak c$ is contracted, while $(2W+m\mathfrak c)\cdot\mathfrak c=4-4m$ by (1). Hence $m=1$. Intersecting the pullback with any noncontracted $C$ gives the stated equality; the other expression follows from (1).
 :::
 
+The ampleness of $B$ does not by itself give the strict positivity of $W\cdot C$ on the resolution; that positivity is proved in @thm:coble-pair-ksba.
+
+
 ::: {.proposition #prop:coble-negative-curves title="The curves of negative square on an unnodal Coble surface, and $W$ on each"}
-Let $S$ be an unnodal (@def:nodal-enriques-surface) Coble surface (@def:coble-surface), so that $\Pic(S) = E\perp\ZZ K_S$ with $E = K_S^{\perp}\cong\II_{1,9}$ even (@def:form-axioms) unimodular, and let $C$ be an irreducible curve with $C^2<0$. Write $C = x + mK_S$ with $x\in E$ and $m = -K_S\cdot C$, so that $\mathfrak c\cdot C = 2m$ and $W\cdot C = 2\,(h\cdot x) - m$. Then:
+Let $S$ be an unnodal (@def:nodal-enriques-surface) Coble surface (@def:coble-surface), so that $\Pic(S) = E\perp\ZZ K_S$ with $E = K_S^{\perp}\cong\II_{1,9}$ even (@def:even-bilinear-form) unimodular, and let $C$ be an irreducible curve with $C^2<0$. Write $C = x + mK_S$ with $x\in E$ and $m = -K_S\cdot C$, so that $\mathfrak c\cdot C = 2m$ and $W\cdot C = 2\,(h\cdot x) - m$. Then:
 
 1. adjunction gives $p_a(C) = 1 + \tfrac12(C^2 - m)$, so $C^2 \ge m-2$; with $C^2<0$ this forces $m\le1$;
 2. $m\le-1$: then $W\cdot C = 2(h\cdot x) + \abs{m} \ge 1$;

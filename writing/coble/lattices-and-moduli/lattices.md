@@ -141,13 +141,13 @@ A statement about a quotient of $\bD(T_\Co)$ names the group it uses; in particu
 The Enriques root embedding induces the arithmetic mirror restriction of @prop:coble-enriques-maps-and-the-vhs. It does not restrict the universal smooth Enriques family to a boundary of smooth Coble covers. The actual universal Coble VHS pulls back K3 cohomology from the K3 stack and takes the integral anti-invariant subsystem. Its unmarked image is $\Orth^+(T_\Co)$, and its numerical degree-two image is $R_{\gent}\cap\Orth^+(T_\Co)$, by @thm:gamma-co-is-the-stack-monodromy. The stable positive group is the invariant-marked image in the stated component of @cor:coble-invariant-marking-monodromy. The projective images of the chosen plane-model families and the independent integral sign question are @thm:gamma-co-is-stable. None of these images identifies the actual stack with a separated period quotient stack, by @thm:coble-chamber-stack-presentations.
 :::
 
-::: {.remark #conj:gamma-co-stable title="The stable-group conjecture for the unmarked stack is false"}
+::: {.remark #rmk:gamma-co-stable title="The stable-group conjecture for the unmarked stack is false"}
 The conjecture was $\Gamma_\Co=\widetilde\Orth^+(T_\Co)$ (research#780). The monodromy of the universal anti-invariant local system over the actual cover-retaining stack is instead $\Gamma_\Co=\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy, proved by fixed-chamber paths in the genuine marked moduli. The positive group maps onto the discriminant group (@thm:two-elementary-surjectivity and the component-reversing reflection in the discriminant kernel of @prop:gamma-co-reflective-set(2)), whose order is $46\,998\,591\,897\,600$ (@prop:coble-discriminant-group). In particular the two groups are unequal. The separate question $\Gamma_\Co(B)=\widetilde\Orth^+(T_\Co)$ for a chosen labelled plane-model presentation is not settled by this result.
 :::
 
 ::: {.remark #rmk:gamma-co-nodal-pair-proposal title="The $(-4)$-reflection: what is computed, and the three inputs that are missing"}
 
-The lattice half of a refutation of @conj:gamma-co-stable is computed and stands, and by @thm:gamma-co-is-stable its hypothesis does not hold on the labelled base: if the nodal-pair element $w_\delta w_{\delta'}$ were a monodromy element of the family, then its action on $T_\Co$ would be the reflection $s_e$ in the class $e=\delta-\delta'$ of square $-4$ (`computations/reports/smwo_direct-period.md`, Theorem E, and the re-derivation in `computations/reports/coble_658-nodal-pair-refutation-probe-run.txt`), and every such reflection is an integral isometry of $T_\Co$ lying in $\Orth^+(T_\Co)$ and outside $\discriminantkernel{T_\Co}$ (@prop:gamma-co-reflective-set(3)). If that element is in $\Gamma_\Co$, then $\Gamma_\Co\not\subseteq\widetilde\Orth^+(T_\Co)$, the $\Gamma_\Co$ form of @prop:gamma-co-strong-lifting fails, and the cusp counts of $\fco$ are not those of the stable quotient.
+The lattice half of a refutation of @rmk:gamma-co-stable is computed and stands, and by @thm:gamma-co-is-stable its hypothesis does not hold on the labelled base: if the nodal-pair element $w_\delta w_{\delta'}$ were a monodromy element of the family, then its action on $T_\Co$ would be the reflection $s_e$ in the class $e=\delta-\delta'$ of square $-4$ (`computations/reports/smwo_direct-period.md`, Theorem E, and the re-derivation in `computations/reports/coble_658-nodal-pair-refutation-probe-run.txt`), and every such reflection is an integral isometry of $T_\Co$ lying in $\Orth^+(T_\Co)$ and outside $\discriminantkernel{T_\Co}$ (@prop:gamma-co-reflective-set(3)). If that element is in $\Gamma_\Co$, then $\Gamma_\Co\not\subseteq\widetilde\Orth^+(T_\Co)$, the $\Gamma_\Co$ form of @prop:gamma-co-strong-lifting fails, and the cusp counts of $\fco$ are not those of the stable quotient.
 
 Three inputs are missing, and none of them is a proved statement of this book:
 
@@ -202,10 +202,10 @@ is a homeomorphism, carrying $(g,u)\mapsto gu$ to the first projection and $(g,u
 
 ::: {.theorem #thm:quotient-local-system-descent title="Descent and monodromy of local systems along an atlas"}
 Let $p\colon U\to X$ be an atlas of a topological stack, and let $A$ be an abelian group. A *local system of $A$-modules on $X$* means a covering of stacks in the sense of [@Noo05, Definition 18.10], with an $A$-module structure on its fibres; equivalently, it is a locally constant sheaf of $A$-modules with its comparisons along all $2$-morphisms and their cocycle conditions. Let $R$ be the fibre product shown by the square
-$$\begin{tikzcd}
+\begin{tikzcd}
 R \ar[r,"t"] \ar[d,"s"'] \ar[dr,phantom,"\lrcorner",very near start] & U \ar[d,"p"]\\
 U \ar[r,"p"'] & X ,
-\end{tikzcd}$$
+\end{tikzcd}
 so that $R=U\times_XU\rightrightarrows U$. Then:
 
 1. Pullback along $p$ is an equivalence from local systems of $A$-modules on $X$ to $R$-equivariant local systems of $A$-modules on $U$. The $R$-action is precisely the comparison along $2$-morphisms and its cocycle condition. If $X=[U/G]$ for a topological group $G$ and $p$ is the quotient atlas, then $R\cong G\times U$, so this is an equivalence between local systems on $[U/G]$ and $G$-equivariant local systems on $U$, with pullback inverse to descent. The equivalence is natural in the coefficients and in base: for every map $f\colon Y\to X$, the pullback $f^*[E/R]$ is canonically the descended system of $f^{-1}E$ along the pullback groupoid $R_f=Y\times_XR\rightrightarrows Y\times_XU$. It preserves lattice forms preserved by the action.
@@ -726,7 +726,7 @@ Put $R=R_{\gent}=\bar\rho^{-1}(P)$ as in @prop:gamma-co-images(3), and $H=R\cap\
 The geometric monodromy equality, including the orientation inclusion and the reverse inclusion by actual paths, is @thm:gamma-co-is-the-stack-monodromy. The reflection assertion is @prop:gamma-co-reflective-set(2). Its other coset proves the component index two and, with the arithmetic index $67\,456$ from @prop:gamma-co-images(3), the asserted index in the full group. The definitions and @prop:direct-eq-heegner identify the arithmetic groups; the restriction on the memberwise special chamber is essential.
 :::
 
-::: {.remark #qst:coble-monodromy-equality title="The actual degree-two monodromy is the positive restricted stabilizer"}
+::: {.remark #rmk:coble-monodromy-equality title="The actual degree-two monodromy is the positive restricted stabilizer"}
 The question $\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T_\Co)$ is answered affirmatively by @thm:gamma-co-is-the-stack-monodromy. Equality with the whole two-component group $R_{\gent}$ is false by @thm:coble-monodromy-versus-enriques(2)--(3). The previous purported refutation of the positive-group equality used a plane-model classifier for the actual cover-retaining stack; the correction is @prop:coble-monodromy-equality-false.
 :::
 
@@ -848,7 +848,7 @@ The description by the two summands is [@Ste91, Prop. 2.7].
 
 (2) Because $U$ is unimodular, $A_{\ten} = A_{U(2)}\perp A_{E_8(2)}$, and an isometry of $q_{\ten}$ preserves both summands exactly when it is a pair of isometries of the summands.
 So (1) says $\gent = \rho^{-1}(M)$.
-The lattice $\ten$ is even (@def:form-axioms), indefinite (@def:definiteness) and $2$-elementary, so $\rho$ is surjective (@thm:two-elementary-surjectivity), and $\rho(\gent) = M$.
+The lattice $\ten$ is even (@def:even-bilinear-form), indefinite (@def:definiteness) and $2$-elementary, so $\rho$ is surjective (@thm:two-elementary-surjectivity), and $\rho(\gent) = M$.
 
 (3) The three nonzero classes of $A_{U(2)}$ are $[e'/2]$, $[f'/2]$ and $[(e'+f')/2]$, with $q$-values $0$, $0$ and $(e'+f')^2/4 = 1$.
 So every element of $\Orth(q_{U(2)})$ fixes $[(e'+f')/2]$, and $\gent$ stabilizes it by (2).
@@ -1279,7 +1279,7 @@ $$
 let $\Gamma(2)\definedas\ker\qty(\SL_2(\bZ)\too\SL_2(\bF_2))$ act on $\bZ^2$ and on $\PP^1(\bZ)$, and let $\Lambda\definedas\generators{A,B,-\id}$.
 Then $\Lambda\leq\Gamma(2)$, and for a primitive (@def:primitive-embedding) $(a,c)\in\bZ^2$:
 
-1. there is $\lambda\in\Lambda$ with $\lambda(a,c)$ equal to $\pm(1,0)$ if $a$ is odd and $c$ even (@def:form-axioms), to $\pm(0,1)$ if $a$ is even and $c$ odd, and to $\pm(1,1)$ if $a$ and $c$ are both odd;
+1. there is $\lambda\in\Lambda$ with $\lambda(a,c)$ equal to $\pm(1,0)$ if $a$ is odd and $c$ even (@def:even-bilinear-form), to $\pm(0,1)$ if $a$ is even and $c$ odd, and to $\pm(1,1)$ if $a$ and $c$ are both odd;
 2. every element of $\Gamma(2)$ is congruent to the identity modulo $2$ and therefore preserves the class of a vector modulo $2$ and sign, so the $\Gamma(2)$-orbits on $\PP^1(\bZ)$ are exactly the three classes $[1:0]$, $[0:1]$, $[1:1]$, and each of them is a single $\Lambda$-orbit of primitive vectors;
 3. $\mu$ is not congruent to the identity modulo $2$; it carries $[1:0]$ to $[1:1]$, and fixes $[0:1]$; and every element of $\generators{\Lambda,\mu}$ preserves the parity of the first coordinate, so that $\generators{\Lambda,\mu}$ has exactly two orbits (@def:group-orbit) on $\PP^1(\bZ)$, the primitive lines $[a:c]$ with $a$ odd and those with $a$ even.
 
@@ -1352,7 +1352,7 @@ Therefore $\spinornorm_\bR(g)=\chi(1)=1$.
 
 ::: {.lemma #lem:enriques-level-two-transvections title="The level-two transvections of $\ten$: images, plane actions and spinor signs"}
 
-Let $N=\ten=U\oplus U(2)\oplus E_8(2)$, with $e,f$ the hyperbolic basis of $U$, $e',f'$ that of $U(2)$, and $r_1,r_2$ two orthogonal roots of the summand $E_8(2)$ — the roots corresponding to $e_1-e_2$ and $e_1+e_2$ in the coordinates of @prop:ten-plane-classes; the summand is negative definite (@def:definiteness), so its norms (@def:lattice-basic-invariants) lie in $4\bZ$ and its inner products in $2\bZ$.
+Let $N=\ten=U\oplus U(2)\oplus E_8(2)$, with $e,f$ the hyperbolic basis of $U$, $e',f'$ that of $U(2)$, and $r_1,r_2$ two orthogonal roots of the summand $E_8(2)$ — the roots corresponding to $e_1-e_2$ and $e_1+e_2$ in the coordinates of @prop:ten-plane-classes; the summand is negative definite (@def:definiteness), so its norms (@not:lattice-basic-invariants) lie in $4\bZ$ and its inner products in $2\bZ$.
 Put $\alpha\definedas r_1+r_2$ and $z\definedas 2e+2f+\alpha$.
 Then $\alpha^2=-8$, the vector $z$ is primitive isotropic of divisibility (@def:lattice-divisibility) $2$, and $\beta(x,\alpha)\in2\bZ$ for every $x\in N$.
 
@@ -1472,7 +1472,7 @@ E_1|_{P_2}\colon[a:c]\mapsto[a:c+2a],&\qquad E_3|_{P_2}\colon[a:c]\mapsto[a+2c:c
 $$
 while $E_1^2$ acts on $P_1$ by $[a:c]\mapsto[a:2a+c]$. Then:
 
-1. $\theta$ stabilizes $P_2$, lies in $\ker\rho$, and fixes the *vector* $z+e'$; its spinor norm (@def:lattice-basic-invariants) is $-1$.
+1. $\theta$ stabilizes $P_2$, lies in $\ker\rho$, and fixes the *vector* $z+e'$; its spinor norm (@not:lattice-basic-invariants) is $-1$.
 2. For every primitive isotropic line $\ell\subset P_1$ there is $k\in\ker\rho\cap\Gamma$ with $\spinornorm_\bR(k)=-1$, $k(P_1)=P_1$ and $k(\ell)=\ell$.
 3. For every primitive isotropic line $\ell\subset P_2$ there is such a $k$.
 4. For every flag $\ell\subset P$, with $\ell$ a primitive isotropic line in a primitive isotropic plane, there is such a $k$ with $k(\ell)=\ell$ and $k(P)=P$.

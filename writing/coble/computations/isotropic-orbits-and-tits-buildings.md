@@ -32,7 +32,7 @@ Hence $\dim W\leq\dim(T\tensor\RR)-\dim N = 2$.
 ::: {.definition #def:signature-two-tits-building title="The Tits building of a lattice of signature $(2,n)$" defines="Tits building"}
 
 Let $T$ be a nondegenerate (@def:polarization) lattice of signature (@def:signature) $(2,n)$.
-The **Tits building** of $T$ is the bipartite graph whose vertices are the primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) lines and the primitive totally isotropic planes of $T$, with an edge from a line $I$ to a plane $J$ when $I\subset J$.
+The *Tits building* of $T$ is the bipartite graph whose vertices are the primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) lines and the primitive totally isotropic planes of $T$, with an edge from a line $I$ to a plane $J$ when $I\subset J$.
 A subgroup $\Gamma\leq\Orth(T)$ acts on it by graph automorphisms.
 By @lem:signature-two-isotropic-dimension these are all the nonzero primitive totally isotropic sublattices of $T$.
 :::
@@ -90,7 +90,7 @@ On the other hand $\det(\ZZ v\oplus v^{\perp L}) = q(v)\cdot\det(v^{\perp L})$ a
 
 ::: {.proposition #prop:dawes-orbit-decision title="Deciding equivalence of non-isotropic vectors"}
 
-Let $L$ be an even (@def:form-axioms) nondegenerate (@def:polarization) lattice, let $\Gamma\leq\Orth(L)$, and let $v_1, v_2\in L\tensor\QQ$ with $v_1$ non-isotropic.
+Let $L$ be an even (@def:even-lattice) nondegenerate (@def:polarization) lattice, let $\Gamma\leq\Orth(L)$, and let $v_1, v_2\in L\tensor\QQ$ with $v_1$ non-isotropic.
 Whether $g(v_1) = v_2$ for some $g\in\Gamma$ is decidable in each of the following cases:
 
 1. $v_1^{\perp}$ is definite (@def:definiteness) [@Daw22, Alg. 2.1];
@@ -100,7 +100,7 @@ Whether $g(v_1) = v_2$ for some $g\in\Gamma$ is decidable in each of the followi
 
 ::: {.corollary #cor:dawes-orbit-decision-two-elementary title="The surjectivity hypothesis for $2$-elementary lattices"}
 
-Let $L$ be an even (@def:form-axioms) indefinite (@def:definiteness) nondegenerate (@def:polarization) $2$-elementary lattice.
+Let $L$ be an even (@def:even-bilinear-form) indefinite (@def:definiteness) nondegenerate (@def:polarization) $2$-elementary lattice.
 Then $\Orth(L)\too\Orth(q_L)$ is surjective, so case 2 of @prop:dawes-orbit-decision applies to every non-isotropic $v_1\in L\tensor\QQ$ with $v_1^\perp$ indefinite.
 In particular it applies to $L = T_\Co$.
 :::
@@ -163,7 +163,7 @@ So $g\in\wh{\Orth}^+(L)$.
 
 ::: {.proposition #prop:dawes-building-descent title="Computing quotients of the Tits building"}
 
-Let $T$ be an even (@def:form-axioms) nondegenerate (@def:polarization) lattice of signature (@def:signature) $(2,n)$, and for a subgroup $G\leq\Orth^+(T\tensor\QQ)$ let $G\backslash\mathcal B(T)$ be the quotient by $G$ of the Tits building of @def:signature-two-tits-building.
+Let $T$ be an even (@def:even-lattice) nondegenerate (@def:polarization) lattice of signature (@def:signature) $(2,n)$, and for a subgroup $G\leq\Orth^+(T\tensor\QQ)$ let $G\backslash\mathcal B(T)$ be the quotient by $G$ of the Tits building of @def:signature-two-tits-building.
 
 1. If $G_1\leq G_2\leq\Orth^+(T\tensor\QQ)$ with $[G_2:G_1]<\infty$, then $G_1\backslash\mathcal B(T)$ is computable from $G_2\backslash\mathcal B(T)$ and a transversal of $G_2/G_1$ [@Daw22, Alg. 3.1].
 

@@ -102,7 +102,7 @@ The map $\rho'$ branches along $C_W$ and some isolated branch points of $\varphi
 
 The quotient diagram gives the divisor pullbacks (@def:pullback-square). Hurwitz gives the canonical identities. The involution $\iota_{\mathrm{Nik}}$ is symplectic, so its invariant canonical eigensheaf satisfies $\mathcal O_{Z'}(K_{Z'}+D_{Z'})\simeq\mathcal O_{Z'}$; the index-one assertion follows from the ADE double-cover correspondence [@AT17, Lem. 2.3].
 
-For either quotient $T$, the norm (@def:lattice-basic-invariants) of $K_X+D$ is $2(K_T+D_T)$, so $2(K_T+D_T)\sim0$. The eigensheaf decomposition is $\psi_{T*}\mathcal O_X=\mathcal O_T\oplus\mathcal A_T$, with $\mathcal A_T\not\simeq\mathcal O_T$ because $X$ is connected. The canonical eigensheaf is invariant for $Z'$ and anti-invariant for $Z$, hence $\mathcal O_Z(K_Z+D_Z)\simeq\mathcal A_Z$ is nontrivial.
+For either quotient $T$, the norm (@not:lattice-basic-invariants) of $K_X+D$ is $2(K_T+D_T)$, so $2(K_T+D_T)\sim0$. The eigensheaf decomposition is $\psi_{T*}\mathcal O_X=\mathcal O_T\oplus\mathcal A_T$, with $\mathcal A_T\not\simeq\mathcal O_T$ because $X$ is connected. The canonical eigensheaf is invariant for $Z'$ and anti-invariant for $Z$, hence $\mathcal O_Z(K_Z+D_Z)\simeq\mathcal A_Z$ is nontrivial.
 
 Finally, let $p\in\operatorname{Branch}(\varphi)\setminus C_W$ and let the two points over it in the anticanonical cover be $r_1,r_2$, interchanged by $\iota_{\mathrm{dP}}$. They coalesce in $Z$ exactly when $\iota_{\mathrm{En}}(r_1)=r_2$; as $\iota_{\mathrm{Nik}}=\iota_{\mathrm{dP}}\iota_{\mathrm{En}}$, this is exactly when they do not coalesce in $Z'$. This proves the complementary branching statement [@AEGS25, proof of Prop. 6.1].
 :::

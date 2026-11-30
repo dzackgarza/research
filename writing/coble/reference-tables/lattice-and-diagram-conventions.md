@@ -134,7 +134,7 @@ Related: [Explicit root vectors and the folded Sterk diagrams](#sec-root-vectors
 
 ## The four Coble groups
 
-Four groups act on the period domain of the Coble lattice, and every statement about a quotient of it names the one it uses (@def:gamma-co-groups, @conj:gamma-co-stable, @prop:gamma-co-images):
+Four groups act on the period domain of the Coble lattice, and every statement about a quotient of it names the one it uses (@def:gamma-co-groups, @rmk:gamma-co-stable, @prop:gamma-co-images):
 
 | group | what defines it | source |
 | --- | --- | --- |

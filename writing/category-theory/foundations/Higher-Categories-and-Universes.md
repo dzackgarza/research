@@ -31,7 +31,7 @@ $$
 \simeq
 \mck^{\mcu\text{-small}}_{/B},
 $$
-where the right-hand side is the replete (@def:subcategory) full higher subcategory of $\mck_{/B}$ on the $\mcu$-small morphisms.
+where the right-hand side is the replete (@def:replete-subcategory) full higher subcategory of $\mck_{/B}$ on the $\mcu$-small morphisms.
 
 For a point $h_A\colon *\to\mcu$, define its decoded object by the cartesian square
 
@@ -96,7 +96,7 @@ Writing $B:=\operatorname{Dec}_{\mcu}(b)$ and $C:=\operatorname{Dec}_{\mcu}(c)$,
 $$
 G^{\sharp}:=\operatorname{Dec}_{\mcu}(G)\colon C\too B.
 $$
-Let $\mathcal M$ be a replete (@def:subcategory) class of $1$-cells in $\mcu$ that is stable under base change (@def:module-base-change).
+Let $\mathcal M$ be a replete (@def:replete-subcategory) class of $1$-cells in $\mcu$ that is stable under base change (@def:module-base-change).
 An *$\mathcal M$-family over $b$* is a family $G\colon c\to b$ that belongs to $\mathcal M$.
 Write $\mathcal M(b)$ for the replete full higher subcategory of $\mcu_{/b}$ on the $\mathcal M$-families.
 
@@ -632,7 +632,7 @@ $$
 
 For a type $S$, $n$-truncation means $\pi_k(S,s)=0$ for every point $s$ and every $k>n$.
 A $(-2)$-truncated type is contractible, a $(-1)$-truncated type is empty or contractible, and a $0$-truncated type is a set.
-When the inclusion of $n$-truncated objects of $C$ is reflective (@def:reflective-lattice), write its reflector as $\tau_{\leq n}^C$.
+When the inclusion of $n$-truncated objects of $C$ admits a left adjoint, write its reflector as $\tau_{\leq n}^C$.
 :::
 
 ::: {.definition #def:infinity-category-universe title="The truncation tower" defines="$T_{\leq n}$; $\mathbf{Cat}_n$; $\iota_n$; $\tau_{\leq n}$; $\tau_{\leq n}^{\mathrm R}$; $n$-category structure; $\mathbf{Cat}_n^{\mathrm{loc}}$; $[C,D]_{\mathbf{Cat}_{\infty,\infty}}^{\leq n}$"}
@@ -698,7 +698,7 @@ An *$n$-category structure* on a higher category (@def:higher-category) $C=\int_
 
 together with a specified equivalence (@def:equivalence-of-objects) $\iota_n\circ\widetilde h_C\simeq h_C$.
 
-For $n\geq0$, a second construction begins with the full replete (@def:subcategory) subcategory
+For $n\geq0$, a second construction begins with the full replete (@def:replete-subcategory) subcategory
 $$
 \mathbf{Cat}_n^{\mathrm{loc}}
 \iscontainedin

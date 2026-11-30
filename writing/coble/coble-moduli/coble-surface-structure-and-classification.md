@@ -26,7 +26,7 @@ and if $E^2 = -4$ then $E$ is an irreducible component of $C$ [@DK25, Lem. 9.1.2
 
 Adjunction on the smooth rational curve $E$ gives $E^2 = -2 - E\cdot K_S$.
 Since $C\sim -2K_S$, this is $E^2 = -2 + \tfrac12\,E\cdot C$.
-If $E$ is not a component of $C$, then $E\cdot C\geq 0$, and $E\cdot C = -2E\cdot K_S$ is even (@def:form-axioms).
+If $E$ is not a component of $C$, then $E\cdot C\geq 0$, and $E\cdot C = -2E\cdot K_S$ is even (@def:even-bilinear-form).
 The values $E\cdot C = 0$ and $E\cdot C = 2$ give $E^2 = -2$ and $E^2 = -1$, and $E\cdot C\geq 4$ gives $E^2\geq 0$, which is excluded.
 If $E$ is a component of $C$, then $E$ is a boundary component (@def:coble-boundary-component) and $E^2 = -4$ by @lem:coble-boundary-self-intersection.
 :::
@@ -60,7 +60,7 @@ In particular, does every Coble surface of rational type in the sense of @def:co
 
 Let $S$ be a terminal (@def:terminal-coble-surface) Coble surface of K3 type (@def:terminal-coble-k3-type) with boundary components $C_1,\ldots,C_n$, and let $\beta_i\in\Pic(S)$ be the class of $C_i$.
 Let $\widetilde{\Pic}(S)$ be the $\ZZ$-submodule of $\Pic(S)_\QQ$ spanned by $\Pic(S)$ and $\tfrac12\beta_1,\ldots,\tfrac12\beta_n$.
-The **Coble-Mukai lattice** of $S$ is
+The *Coble-Mukai lattice* of $S$ is
 $$
 \CM(S) \definedas \theset{x\in\widetilde{\Pic}(S) \suchthat x\cdot\beta_i = 0 \text{ for } i = 1,\ldots,n}
 ,
@@ -115,8 +115,8 @@ The Coble surfaces with finite automorphism group are classified, in nine isomor
 
 Let $X$ be a Coble surface (@def:coble-surface), let $E$ be a $(-1)$-curve on $X$ with blowdown $\pi\colon X\to Y$, and assume that $p_a(-2K_X + 2E) = 1$.
 Write $\abs{-2K_X + 2E} = \abs{M} + P$, where $\abs{M}$ is the mobile part and $P$ is the fixed part.
-Then $X$ is of **elliptic type with respect to $E$** if $p_a(M) = 1$, and of **rational type with respect to $E$** if $p_a(M) = 0$ [@DZ99, 2.1].
-A Coble surface is of **elliptic type** if it is of Halphen type or of Jacobian type, and of **rational type** if it is not of elliptic type [@DZ99, 2.9].
+Then $X$ is of *elliptic type with respect to $E$* if $p_a(M) = 1$, and of *rational type with respect to $E$* if $p_a(M) = 0$ [@DZ99, 2.1].
+A Coble surface is of *elliptic type* if it is of Halphen type or of Jacobian type, and of *rational type* if it is not of elliptic type [@DZ99, 2.9].
 :::
 
 ::: {.theorem #thm:coble-elliptic-type-classification title="Coble surfaces of elliptic type"}
@@ -157,7 +157,7 @@ For a Coble surface (@def:coble-surface) $X$ the following are equivalent:
 
 ::: {.definition #def:rational-log-enriques title="Rational log Enriques surface of index 2" defines="rational log Enriques surface of index $2$"}
 
-A **rational log Enriques surface (@def:enriques-surface) of index (@def:index) $2$** is a normal rational surface $\bar X$ with at worst quotient singularities such that $\OO(-2K_{\bar X}) \cong \OO_{\bar X}$ [@DZ99, §6, paragraph before Prop. 6.4].
+A *rational log Enriques surface (@def:enriques-surface) of index (@def:index) $2$* is a normal rational surface $\bar X$ with at worst quotient singularities such that $\OO(-2K_{\bar X}) \cong \OO_{\bar X}$ [@DZ99, §6, paragraph before Prop. 6.4].
 :::
 
 ::: {.theorem #thm:coble-log-enriques-resolution title="Terminal Coble surfaces are resolutions of log Enriques surfaces"}

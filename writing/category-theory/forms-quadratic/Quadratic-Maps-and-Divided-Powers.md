@@ -14,12 +14,12 @@ x&\longmapsto q(rx)-r^2q(x)
 \qquad(r\in R).
 \end{aligned}
 $$
-The map $q$ is **$R$-quadratic** when $d_q$ is $R$-bilinear and $q_{[r]}$ is a morphism in $R\text{-}\mathbf{Mod}$ for every $r\in R$. It is **homogeneous quadratic** when $q_{[r]}=0$ for every $r\in R$. Denote the corresponding $R$-modules of maps by $\operatorname{RQuad}_R(M,W)$ and $\operatorname{HQuad}_R(M,W)$, respectively.
+The map $q$ is *$R$-quadratic* when $d_q$ is $R$-bilinear and $q_{[r]}$ is a morphism in $R\text{-}\mathbf{Mod}$ for every $r\in R$. It is *homogeneous quadratic* when $q_{[r]}=0$ for every $r\in R$. Denote the corresponding $R$-modules of maps by $\operatorname{RQuad}_R(M,W)$ and $\operatorname{HQuad}_R(M,W)$, respectively.
 :::
 
 ::: {.definition #def:quadratic-representing-modules title="Universal quadratic modules" defines="universal $R$-quadratic module; $P_R^2(M)$; $p_M$; degree-two divided-power module; $\Gamma_R^2(M)$; $\gamma_M$"}
 
-The **universal $R$-quadratic module** $P_R^2(M)$ and the **degree-two divided-power module** $\Gamma_R^2(M)$ are the representing objects in $R\text{-}\mathbf{Mod}$ for the two functors of @def:R-quadratic-maps. Their universal quadratic maps are $p_M\colon M\to P_R^2(M)$ and $\gamma_M\colon M\to\Gamma_R^2(M)$, with natural isomorphisms (@def:isomorphism-of-objects)
+The *universal $R$-quadratic module* $P_R^2(M)$ and the *degree-two divided-power module* $\Gamma_R^2(M)$ are the representing objects in $R\text{-}\mathbf{Mod}$ for the two functors of @def:R-quadratic-maps. Their universal quadratic maps are $p_M\colon M\to P_R^2(M)$ and $\gamma_M\colon M\to\Gamma_R^2(M)$, with natural isomorphisms (@def:isomorphism-of-objects)
 $$
 \begin{aligned}
 \Hom_{R\text{-}\mathbf{Mod}}\qty{P_R^2(M),W}
@@ -30,12 +30,12 @@ f&\longmapsto f\circ p_M,\\
 g&\longmapsto g\circ\gamma_M.
 \end{aligned}
 $$
-The latter representing object is the degree-two homogeneous component of the free (@def:module-subcategories) divided-power algebra $\Gamma_R(M)$. Homogeneity of $\gamma_M$ gives a natural epimorphism $P_R^2(M)\twoheadrightarrow\Gamma_R^2(M)$ carrying $p_M(x)$ to $\gamma_M(x)$.
+The latter representing object is the degree-two homogeneous component of the free (@def:free-module) divided-power algebra $\Gamma_R(M)$. Homogeneity of $\gamma_M$ gives a natural epimorphism $P_R^2(M)\twoheadrightarrow\Gamma_R^2(M)$ carrying $p_M(x)$ to $\gamma_M(x)$.
 :::
 
 ::: {.proposition #prop:universal-quadratic-presentations title="Presentations of the quadratic representing modules"}
 
-Let $F_R(M)$ be the free (@def:module-subcategories) $R$-module on symbols $[x]$ indexed by $x\in M$. Let $K_R(M)\injects F_R(M)$ be the submodule generated, for $x,y,z\in M$ and $r,s\in R$, by
+Let $F_R(M)$ be the free (@def:free-module) $R$-module on symbols $[x]$ indexed by $x\in M$. Let $K_R(M)\injects F_R(M)$ be the submodule generated, for $x,y,z\in M$ and $r,s\in R$, by
 $$
 \begin{aligned}
 &[x+y+z]-[x+y]-[x+z]-[y+z]+[x]+[y]+[z],\\

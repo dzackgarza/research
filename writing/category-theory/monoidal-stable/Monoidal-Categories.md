@@ -95,7 +95,7 @@ $$
 
 ::: {.proposition #prop:projective-dualizable title="Finitely generated projective modules are dualizable"}
 
-Let $R$ be a commutative (@def:operation-axioms) ring, let $A$ be a finitely generated projective (@def:module-subcategories) $R$-module, and put $A^\vee\definedas\Hom_R(A,R)$.
+Let $R$ be a commutative (@def:operation-axioms) ring, let $A$ be a finitely generated projective (@def:finitely-generated-projective-module) $R$-module, and put $A^\vee\definedas\Hom_R(A,R)$.
 Then $A$ is dualizable (@def:dualizable-object) in $(R\text{-}\mathbf{Mod},\tensor_R,R)$ with dual $A^\vee$ and evaluation (@def:dualizable-object) $\operatorname{ev}_A(f\tensor a)=f(a)$.
 The biduality morphism
 $$
@@ -198,7 +198,7 @@ $$
 is its group (@def:group) completion: the abelian group with one generator $[s]$ for each isomorphism class and the relations $[s\tensor t]=[s]+[t]$ [@Wei13, §II.5.1.2].
 
 When $S$ has a second symmetric monoidal product that distributes over the first, the group completion inherits a multiplication from it.
-For a commutative (@def:operation-axioms) ring $R$ and the category of finitely generated projective (@def:module-subcategories) $R$-modules under $\oplus$, the tensor product makes $K_0(R)$ a commutative ring with unit $[R]$ [@Wei13, §II.2].
+For a commutative (@def:operation-axioms) ring $R$ and the category of finitely generated projective (@def:finitely-generated-projective-module) $R$-modules under $\oplus$, the tensor product makes $K_0(R)$ a commutative ring with unit $[R]$ [@Wei13, §II.2].
 :::
 
 The set $S^{\mathrm{iso}}$ is $\pi_0$ of the core $S^{\simeq}$ (@def:core), so $K_0^{\tensor}$ is an invariant of isomorphism classes and is functorial for symmetric monoidal functors.

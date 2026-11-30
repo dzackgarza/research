@@ -10,7 +10,7 @@ Simple roots are negative-definite directions of norm $-2$, following the algebr
 ::: {.definition #def:coxeter-matrix defines="Coxeter matrix; Coxeter diagram; $\Sigma(M)$"}
 
 Let $S$ be a finite set.
-A **Coxeter matrix** on $S$ is a symmetric matrix $M = (m_{st})_{s,t\in S}$ with
+A *Coxeter matrix* on $S$ is a symmetric matrix $M = (m_{st})_{s,t\in S}$ with
 $$
 m_{ss} = 1,
 \qquad
@@ -18,7 +18,7 @@ m_{st} = m_{ts} \in \theset{2,3,4,\dots}\unioninfty
 \quad (s\neq t)
 .
 $$
-Its **Coxeter diagram** $\Sigma(M)$ is the graph on the vertex set $S$ with an edge $\theset{s,t}$ whenever $m_{st}\geq 3$, labelled by $m_{st}$ when $m_{st}\geq 4$.
+Its *Coxeter diagram* $\Sigma(M)$ is the graph on the vertex set $S$ with an edge $\theset{s,t}$ whenever $m_{st}\geq 3$, labelled by $m_{st}$ when $m_{st}\geq 4$.
 :::
 
 ::: {.example #ex:four-generator-coxeter-matrix title="Reading a four-generator Coxeter diagram"}
@@ -51,13 +51,13 @@ For $m=3$, the roots of $A_2$ meet at angle $2\pi/3$, while their perpendicular 
 ::: {.definition #def:coxeter-gram-form title="The Gram form of a Coxeter matrix" defines="Gram form; $G(M)$"}
 
 Let $M$ be a Coxeter matrix on $S$.
-The **Gram form** of $M$ is the symmetric bilinear form $G(M)$ on the real vector space $\RR^S$ with basis (@def:based-module) $\theset{\alpha_s}_{s\in S}$ determined by
+The *Gram form* of $M$ is the symmetric bilinear form $G(M)$ on the real vector space $\RR^S$ with basis (@def:based-module) $\theset{\alpha_s}_{s\in S}$ determined by
 $$
 G(M)_{st} \definedas \beta(\alpha_s,\alpha_t) = 2\cos\!\left(\frac{\pi}{m_{st}}\right)
 ,
 $$
 read on the diagonal (@def:polarization-functors) as $G(M)_{ss} = 2\cos\pi = -2$, and as $G(M)_{st} = 2$ when $m_{st} = \infty$.
-Each $\alpha_s$ has norm (@def:lattice-basic-invariants) $-2$ and is therefore a short root in the sense of @def:2elementary-roots; the reflections $s_{\alpha_s}$ of @def:reflection preserve $G(M)$, and $s\mapsto s_{\alpha_s}$ extends to an injective (@def:injective-map) homomorphism from the Coxeter group $W(M)$ of @def:coxeter-group to $\Orth(\RR^S, G(M))$ [@Bou08, Ch. V §4 no. 3, Prop. 3, and no. 4, Cor. 2 of Th. 1; @Hum90, §5.3, Proposition, and §5.4, Corollary]. These sources (@def:globular-boundary) use the form $B_M(\alpha_s,\alpha_t)=-\cos(\pi/m_{st})$, so $G(M)=-2B_M$, and their reflection $\sigma_s(x)=x-2B_M(\alpha_s,x)\alpha_s$ is the reflection $s_{\alpha_s}(x)=x+\beta(x,\alpha_s)\alpha_s$.
+Each $\alpha_s$ has norm (@not:lattice-basic-invariants) $-2$ and is therefore a short root in the sense of @def:2elementary-roots; the reflections $s_{\alpha_s}$ of @def:reflection preserve $G(M)$, and $s\mapsto s_{\alpha_s}$ extends to an injective (@def:injective-map) homomorphism from the Coxeter group $W(M)$ of @def:coxeter-group to $\Orth(\RR^S, G(M))$ [@Bou08, Ch. V §4 no. 3, Prop. 3, and no. 4, Cor. 2 of Th. 1; @Hum90, §5.3, Proposition, and §5.4, Corollary]. These sources (@def:globular-boundary) use the form $B_M(\alpha_s,\alpha_t)=-\cos(\pi/m_{st})$, so $G(M)=-2B_M$, and their reflection $\sigma_s(x)=x-2B_M(\alpha_s,x)\alpha_s$ is the reflection $s_{\alpha_s}(x)=x+\beta(x,\alpha_s)\alpha_s$.
 :::
 
 ::: {.proposition #prop:coxeter-normalized-pairing title="Normalized pairings of a Coxeter matrix"}
@@ -103,15 +103,15 @@ Then $C = -G(M)$, and the definiteness conditions of @def:coxeter-system-type ar
 Let $(W,S)$ be an irreducible Coxeter system (@def:coxeter-group) of rank $n$ with Coxeter matrix (@def:coxeter-matrix) $M$ and Gram form (@def:coxeter-gram-form) $G = G(M)$.
 Say that $(W,S)$, or $M$, is
 
-- **spherical** if $G$ is negative definite (@def:definiteness);
+- *spherical* if $G$ is negative definite (@def:definiteness);
 
-- **euclidean** if $G$ is negative semidefinite and $\ker G$ has rank $1$;
+- *euclidean* if $G$ is negative semidefinite and $\ker G$ has rank $1$;
 
-- **hyperbolic (@def:definiteness)** if $G$ is nondegenerate (@def:polarization) of signature (@def:signature) $(1, n-1)$.
+- *hyperbolic (@def:definiteness)* if $G$ is nondegenerate (@def:polarization) of signature (@def:signature) $(1, n-1)$.
 
 A Gram form of signature $(p,q)$ with $p\geq 2$ falls under none of the three.
 
-For subdiagrams (@def:coxeter-subdiagram), @def:elliptic-subdiagram names the corresponding conditions **elliptic**, **parabolic (@def:elliptic-subdiagram)**, and **hyperbolic**. An elliptic subdiagram is one all of whose components are spherical; a parabolic subdiagram on $k$ vertices with $c$ connected components has kernel (@def:kernel-cokernel) of rank $c$, hence rank $k-c$.
+For subdiagrams (@def:coxeter-subdiagram), @def:elliptic-subdiagram names the corresponding conditions *elliptic*, *parabolic (@def:elliptic-subdiagram)*, and *hyperbolic*. An elliptic subdiagram is one all of whose components are spherical; a parabolic subdiagram on $k$ vertices with $c$ connected components has kernel (@def:kernel-cokernel) of rank $c$, hence rank $k-c$.
 :::
 
 ::: {.proposition #prop:coxeter-type-signature title="The three types by signature"}
@@ -158,13 +158,13 @@ In (3) the hyperboloid inside the nondegenerate (@def:polarization) space $(\RR^
 ::: {.definition #def:coxeter-subdiagram defines="subdiagram; $\Sigma_I$; rank of a subdiagram; $W_I$; standard parabolic subgroup"}
 
 Let $\Sigma$ be the Coxeter diagram (@def:coxeter-matrix) of the Coxeter system (@def:coxeter-group) $(W,S)$ and let $I\iscontainedin S$.
-The **subdiagram** $\Sigma_I$ is the induced diagram on $I$, with Coxeter matrix $M[I,I]$ and Gram form (@def:coxeter-gram-form) the principal submatrix $G[I,I]$.
-The **rank** of $\Sigma_I$ is the rank of $G[I,I]$.
+The *subdiagram* $\Sigma_I$ is the induced diagram on $I$, with Coxeter matrix $M[I,I]$ and Gram form (@def:coxeter-gram-form) the principal submatrix $G[I,I]$.
+The *rank* of $\Sigma_I$ is the rank of $G[I,I]$.
 The subgroup
 $$
 W_I \definedas \generators{\, s \mid s\in I \,} \leq W
 $$
-is the **standard parabolic subgroup** determined by $I$, and $(W_I, I)$ is a Coxeter system with Coxeter matrix $M[I,I]$ [@Bou08, Ch. IV §1 no. 8, Th. 2; @Hum90, §5.5, Theorem].
+is the *standard parabolic subgroup* determined by $I$, and $(W_I, I)$ is a Coxeter system with Coxeter matrix $M[I,I]$ [@Bou08, Ch. IV §1 no. 8, Th. 2; @Hum90, §5.5, Theorem].
 :::
 
 ::: {#rmk:parabolic-subgroups-and-subdiagrams .remark title="Parabolic subgroups and parabolic subdiagrams"}
@@ -316,14 +316,14 @@ whose coefficients at $\alpha_1,\dots,\alpha_8$ are those of the highest root of
 
 ::: {.definition #def:crystallographic-coxeter defines="crystallographic Coxeter matrix"}
 
-A Coxeter matrix (@def:coxeter-matrix) $M$ on $S$ is **crystallographic** if $m_{st}\in\theset{2,3,4,6,\infty}$ for all $s\neq t$.
+A Coxeter matrix (@def:coxeter-matrix) $M$ on $S$ is *crystallographic* if $m_{st}\in\theset{2,3,4,6,\infty}$ for all $s\neq t$.
 :::
 
 ::: {.theorem #thm:crystallographic-lattice}
 
 Let $M$ be a Coxeter matrix on $S$, and let $W(M)$ act on $\RR^S$ by the reflections $s_{\alpha_s}$ of @def:coxeter-gram-form.
 If the Coxeter diagram $\Sigma(M)$ contains no circuit, then $W(M)$ preserves a lattice of full rank in $\RR^S$ if and only if $M$ is crystallographic.
-In general, $W(M)$ preserves a lattice of full rank in $\RR^S$ if and only if $M$ is crystallographic and every circuit in $\Sigma(M)$ has an even (@def:form-axioms) number of edges labelled $4$ and an even number of edges labelled $6$ [@Hum90, §6.6, Proposition].
+In general, $W(M)$ preserves a lattice of full rank in $\RR^S$ if and only if $M$ is crystallographic and every circuit in $\Sigma(M)$ has an even (@def:even-bilinear-form) number of edges labelled $4$ and an even number of edges labelled $6$ [@Hum90, §6.6, Proposition].
 :::
 
 ::: {.proof}
@@ -351,7 +351,7 @@ For $m_{st}\in\theset{2,3}$ the entries $0$ and $1$ are already integral, and th
 ::: {.definition #def:coxeter-base-field defines="field of definition; $K(M)$"}
 
 Let $M$ be a Coxeter matrix (@def:coxeter-matrix) on $S$.
-Its **field of definition** is the subfield
+Its *field of definition* is the subfield
 $$
 K(M) \definedas \QQ\!\left(\, 2\cos(\pi/m_{st}) \;:\; s\neq t,\ m_{st} < \infty \,\right) \iscontainedin \RR
 ,

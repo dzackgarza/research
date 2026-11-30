@@ -152,7 +152,7 @@ With $I$ and $K$ as in @prop:clifford-lift-obstruction, this is the inverse imag
 
 ::: {.definition #def:algebraic-spinor-kernels title="Full algebraic spinor kernel" defines="full algebraic spinor kernel; $K_R(M)$"}
 
-For $M$ free (@def:module-subcategories) of finite rank with perfect (@def:polarization) polar form, the *full algebraic spinor kernel* is
+For $M$ free (@def:free-module) of finite rank with perfect (@def:polarization) polar form, the *full algebraic spinor kernel* is
 $$
 K_R(M)=\ker\bigl(\theta_R\colon O(M,q)(R)\to\operatorname{Disc}(R)\bigr).
 $$
@@ -160,7 +160,7 @@ $$
 
 ::: {.definition #def:even-algebraic-spinor-kernel title="Even algebraic spinor kernel" defines="even algebraic spinor kernel; $K_R^{\mathrm{ev}}(M)$"}
 
-For $M$ free (@def:module-subcategories) of finite rank with perfect (@def:polarization) polar form, the *even algebraic spinor kernel* is
+For $M$ free (@def:free-module) of finite rank with perfect (@def:polarization) polar form, the *even algebraic spinor kernel* is
 $$
 K_R^{\mathrm{ev}}(M)=K_R(M)\cap O_{\mathrm{rot}}(M).
 $$
@@ -193,7 +193,7 @@ Indeed, a product of $r$ reflections has determinant $(-1)^r$, and each reflecti
 
 ::: {.proposition #prop:spinor-kernel-base-change title="Exact comparison of kernels"}
 
-Let $M$ be free (@def:module-subcategories) of finite rank over $R$ with perfect (@def:polarization) polar form, and let $R\to A$ be a ring homomorphism. Write $j(g)=g_A$ and $c=\operatorname{Disc}(R\to A)$. Then $\theta_A\circ j=c\circ\theta_R$, and
+Let $M$ be free (@def:free-module) of finite rank over $R$ with perfect (@def:polarization) polar form, and let $R\to A$ be a ring homomorphism. Write $j(g)=g_A$ and $c=\operatorname{Disc}(R\to A)$. Then $\theta_A\circ j=c\circ\theta_R$, and
 $$
 1\longrightarrow K_R(M)
 \longrightarrow j^{-1}\bigl(K_A(M_A)\bigr)

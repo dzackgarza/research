@@ -23,7 +23,7 @@ $$
 \qquad
 \bar{\varphi}([x])=[\varphi_\QQ(x)].
 $$
-The **bilinear discriminant representation** is $\rho_L\colon\Orth(L)\too\Orth(A_L)$, $\varphi\longmapsto\bar{\varphi}$.
+The *bilinear discriminant representation* is $\rho_L\colon\Orth(L)\too\Orth(A_L)$, $\varphi\longmapsto\bar{\varphi}$.
 Define $\widetilde\Orth(L)$ by the pullback
 
 \begin{tikzcd}
@@ -46,7 +46,7 @@ I_L
 $$
 is exact (@def:exact-complex).
 
-If $L$ is even (@def:form-axioms), $\bar{\varphi}$ preserves $A_{L,q}$ and defines $\rho_{L,q}\colon\Orth(L)\too\Orth(A_{L,q})$.
+If $L$ is even (@def:even-bilinear-form), $\bar{\varphi}$ preserves $A_{L,q}$ and defines $\rho_{L,q}\colon\Orth(L)\too\Orth(A_{L,q})$.
 The forgetful monomorphism $j_q\colon\Orth(A_{L,q})\injects\Orth(A_L)$ satisfies $\rho_L=j_q\circ\rho_{L,q}$.
 Let $I_{L,q}\injects\Orth(A_{L,q})$ be the image subobject.
 Since $j_q$ is monic,
@@ -166,7 +166,7 @@ $$
 f^\vee\definedas\Hom_{R\text{-}\mathbf{Mod}}(f,W)\colon
 \Hom_{R\text{-}\mathbf{Mod}}(N,W)\too\Hom_{R\text{-}\mathbf{Mod}}(M,W).
 $$
-An **adjoint** of $f$ is a morphism $f^*\in\Hom_{R\text{-}\mathbf{Mod}}(N,M)$ making the square
+An *adjoint* of $f$ is a morphism $f^*\in\Hom_{R\text{-}\mathbf{Mod}}(N,M)$ making the square
 
 \begin{tikzcd}
 N \arrow[r,"f^*"] \arrow[d,"b_N^\sharp"'] & M \arrow[d,"b_M^\sharp"] \\
@@ -180,7 +180,7 @@ If $b_M$ is perfect (@def:polarization), it exists and equals $(b_M^\sharp)^{-1}
 
 ::: {.proposition #prop:adjoint-matrix title="The adjoint in coordinates"}
 
-Let $(M,b_M),(N,b_N)\in\mathcal B_{R,R}$ have finite free (@def:module-subcategories) underlying $R$-modules.
+Let $(M,b_M),(N,b_N)\in\mathcal B_{R,R}$ have finite free (@def:free-module) underlying $R$-modules.
 Choose ordered bases $B_M,B_N$ and write
 $$
 G_M\definedas[b_M]_{B_M},\qquad G_N\definedas[b_N]_{B_N},\qquad
@@ -213,7 +213,7 @@ $$
 \Hom_{\mathcal B_{R,W}}\qty{M(\lambda),N},
 $$
 where $M(\lambda)$ is the twist of @def:form-twist.
-An element of this Hom-set is a **similarity morphism of multiplier $\lambda$**. For $W=R$, finite free (@def:module-subcategories) $M,N$, and chosen bases $B_M,B_N$, a morphism $f\in\operatorname{Sim}_\lambda(M,N)$ with matrix $A=[f]_{B_N\leftarrow B_M}$ satisfies $A^{\mathsf T}G_NA=\lambda G_M$.
+An element of this Hom-set is a *similarity morphism of multiplier $\lambda$*. For $W=R$, finite free (@def:free-module) $M,N$, and chosen bases $B_M,B_N$, a morphism $f\in\operatorname{Sim}_\lambda(M,N)$ with matrix $A=[f]_{B_N\leftarrow B_M}$ satisfies $A^{\mathsf T}G_NA=\lambda G_M$.
 If $M$ and $N$ have equal rank $n$, then $\det(A)^2\det(G_N)=\lambda^n\det(G_M)$.
 :::
 
@@ -237,7 +237,7 @@ $Q_f$ is finitely generated because $L$ is, and torsion because $f$ is injective
 
 For the matrix identity, apply the adjoint formula of @prop:adjoint-matrix: the identity $G_L=A^{\mathsf T}G_MA$ is the coordinate statement of $f^{*}b_M=b_L$, the condition for $f$ to be a morphism of $\mathbf{Lat}_\bZ$.
 Then $\det G_L=\det(A)^{2}\det G_M$, and by @def:determinant-class $\det b_L$ and $\det b_M$ are the classes of these determinants up to squares of units, so $\det(b_L)=\det(b_M)[M:f(L)]^{2}$ once $\abs{\det A}=[M:f(L)]$ is known.
-That last equality is the index formula for a map of free (@def:module-subcategories) $\bZ$-modules of equal rank: $Q_f\cong\bZ^{n}/A\bZ^{n}$, of order $\abs{\det A}$.
+That last equality is the index formula for a map of free (@def:free-module) $\bZ$-modules of equal rank: $Q_f\cong\bZ^{n}/A\bZ^{n}$, of order $\abs{\det A}$.
 
 Index $1$ is $\abs{\det A}=1$, that is $A\in\GL_n(\bZ)$, that is $A$ invertible over $\bZ$; and $G_L=A^{\mathsf T}G_MA$ with $A$ invertible is exactly $f\in O(L)$ by @prop:adjoint-matrix.
 :::
@@ -245,7 +245,7 @@ Index $1$ is $\abs{\det A}=1$, that is $A\in\GL_n(\bZ)$, that is $A$ invertible 
 ## Matrix realizations
 
 ::: {.proposition #prop:matrix-realizations title="Matrix realizations of isometry and automorphism groups"}
-Let $L\in\mathbf{Lat}_R$ with $U(L)$ free (@def:module-subcategories) of rank $n$.
+Let $L\in\mathbf{Lat}_R$ with $U(L)$ free (@def:free-module) of rank $n$.
 Choose an ordered basis (@def:based-module) $B_L$, let $c_{B_L}\colon U(L)\isoto R^n$ be the coordinate isomorphism (@def:isomorphism-of-objects), and write $G_L=[b_L]_{B_L}$.
 Conjugation by $c_{B_L}$ gives
 $$
@@ -275,7 +275,7 @@ The automorphisms of a finite module are the units of its endomorphism ring, and
 
 ::: {.proposition #prop:orthogonal-group-degenerate title="The orthogonal group of a degenerate form"}
 
-Let $R$ be a Dedekind domain and let $b$ be a symmetric $R$-valued bilinear form on a finitely generated projective (@def:module-subcategories) $R$-module $M$.
+Let $R$ be a Dedekind domain and let $b$ be a symmetric $R$-valued bilinear form on a finitely generated projective (@def:finitely-generated-projective-module) $R$-module $M$.
 Choose a section $s_M\colon M^{\mathrm{nd}}\to M$ of the cokernel (@def:kernel-cokernel) $q_M\colon M\to M^{\mathrm{nd}}$ from @thm:radical-splits, and identify $M$ through the isometry $\rho_M\perp s_M\colon\radic(M)\perp M^{\mathrm{nd}}\isoto M$.
 Every isometry preserves $\radic(M)$, so in this decomposition it has the unique block form
 $$
@@ -321,7 +321,7 @@ In an abelian category (@def:abelian-category), the analogous cardinality of a c
 
 Let $R$ be the ring of integers of a global field $K$ (with a choice of places at infinity in the function-field case), and let $L\in\mathbf{Lat}_R^{\mathrm{nd}}$.
 For a place $v$ corresponding to a nonzero prime $\mathfrak p_v$ of $R$, write $R_v=\widehat{R_{\mathfrak p_v}}$ for the completed local integer ring and $K_v$ for its fraction field.
-The **genus groupoid** $\operatorname{Gen}(L)\hookrightarrow\mathbf{Lat}_R^{\mathrm{nd},\simeq}$ is the full subgroupoid on lattices $M$ satisfying
+The *genus groupoid* $\operatorname{Gen}(L)\hookrightarrow\mathbf{Lat}_R^{\mathrm{nd},\simeq}$ is the full subgroupoid on lattices $M$ satisfying
 $$
 M\otimes_R R_v\isoto L\otimes_R R_v
 \quad\text{at every prime of }R,
@@ -330,7 +330,7 @@ M\otimes_R K_v\isoto L\otimes_R K_v
 \quad\text{at every remaining place of }K.
 $$
 The first isomorphisms are $R_v$-linear and preserve the pairing; the second are $K_v$-linear isometries. In particular, at a finite place of a number field the integral lattice, not merely its rational span, is retained.
-Its **class set** and **class number** are
+Its *class set* and *class number* are
 $$
 \begin{aligned}
 \Cl(L)&\definedas\pi_0\operatorname{Gen}(L)
@@ -340,6 +340,6 @@ $$
 $$
 :::
 
-::: {.remark title="Integral local isometry cannot be replaced by rational local isometry"}
+::: {.remark #rmk:integral-local-isometry-cannot-be-replaced-by-rational-local-isometry title="Integral local isometry cannot be replaced by rational local isometry"}
 Over $\bZ$, let $L$ have rank $r>0$ and nonsingular Gram matrix $B$. For $m>1$, the lattice $mL$ has Gram matrix $m^2B$ in its scaled basis, so its determinant is $m^{2r}\det B$. It cannot lie in $\operatorname{Gen}(L)$: at a prime $p\mid m$, an integral local isometry changes the Gram determinant by the square of a $\bZ_p^\times$-unit, preserving its valuation, whereas the scaled determinant has valuation greater by $2r\operatorname{ord}_p(m)$. Nevertheless $mL$ and $L$ span the same rational space and hence have isometric fraction-field extensions at every place. Thus the fraction-field-only condition would give infinitely many different integral classes even for a positive-definite lattice.
 :::

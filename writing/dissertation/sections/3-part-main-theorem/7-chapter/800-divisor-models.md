@@ -16,7 +16,7 @@ These weights obey a **balancing condition** at every vertex $v_i$.
 For a toric vertex, resp. a non-toric vertex arising from an internal blowup in the direction $\vec{e}$, we have
 
 \begin{align*}
-\sum_j n_{ij} \vec{e}_{ij} = 0, \qquad 
+\sum_j n_{ij} \vec{e}_{ij} = 0, \qquad
 \sum_j n_{ij} \vec{e}_{ij} \in \ZZ\,\vec{e}
 .\end{align*}
 
@@ -24,7 +24,7 @@ where $\vec{e}_{ij}$ is the primitive integral direction associated to the corre
 These constraints ensure that the line bundles patch together along double curves and that the data collectively define a global Cartier divisor structure in the smoothing.
 
 ::: {.definition title="{Divisor Model}" #def:divisor-model}
-A **divisor model** for a degeneration $\pi: \mcx \to C$ of K3 (or Enriques) surfaces is a degeneration of pairs $(\mcx, \mcr) \to C$ such that:
+A *divisor model* for a degeneration $\pi: \mcx \to C$ of K3 (or Enriques) surfaces is a degeneration of pairs $(\mcx, \mcr) \to C$ such that:
 
 - $\mcr$ is a Cartier divisor, with $\mcr_t = \mcr \cap \mcx_t$ effective for all $t \in C$,
 
@@ -70,7 +70,7 @@ This is the correspondence between polarized integral-affine data and dual compl
 
 ::: {.definition title="{Half-Divisor Model}" #def:half-divisor-model}
 Suppose $(\mcx, \mcr) \to (C,0)$ is a divisor model for a family of K3 surfaces admitting an involution $\ien$ that preserves $\mcr$.
-The **half-divisor model** is the quotient
+The *half-divisor model* is the quotient
 
 \begin{align*}
 (\mcz, \mcr_\mcz) := (\mcx, \mcr)/\ien
@@ -119,12 +119,12 @@ where the right-hand side is computed from the data of the half-divisor model $(
 The KSBA stable limit is by definition $\Proj$ of the log canonical ring of the family, and the half-divisor model computes it: its plurigenera are the invariant part of those of the divisor model under the involution, and the stable limit of the quotient family is cut out by exactly those sections.
 :::
 
-::: {.remark}
+::: {.remark #rmk:800-divisor-models}
 The quotient $\Gamma(\mcz_0) = \Gamma(\mcx_0) / \iota_{\En, \IA}$ always inherits a natural integral-affine structure, encoding both the combinatorics and divisor data of the degeneration[2, Prop.
 4.5]. In Type $\III$, certain boundary components are the images of the "Enriques equator" and are characterized by four $A_1$ singularities.
 :::
 
-::: {.remark}
+::: {.remark #rmk:800-divisor-models-2}
 For general monodromy invariant $\lambda$, half-divisor models exist only generically: the involution $\ien$ may be only birational on $\mcx_0$s. After contracting exceptional loci to resolve indeterminacies, one obtains only a dlt pair.
 This supports the broader philosophy (see , ) that dlt models, rather than strictly semistable ones, are the correct analogues of Kulikov models for $K$-trivial surface degenerations.
 :::

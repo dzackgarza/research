@@ -91,11 +91,11 @@ These types are naturally stratified by the rank of isotropic subspaces in the b
 ::: {.definition title="Picard–Lefschetz Transformation" #def:picard-lefschetz-transformation}
 Let $p\colon \mcx \to \Delta$ be a Kulikov model (or a semistable degeneration) with $\mcx_0$ $\mcx_0$.
 The sheaf $\RR^2 p_*\underline{\ZZ}_{\Delta}$ restricts to a locally constant system over the punctured disk $\Delta^*$, whose fiber over $t \in \Delta^*$ is $H^2(\mcx_t; \ZZ)$.
-After trivializing the pullback of this local system to the universal cover $\widetilde{\Delta^*}$, the fundamental group $\pi_1(\Delta^*, t)$ acts via monodromy $\pi_1(\Delta^*, t) \longrightarrow \operatorname{Aut}(H^2(\mcx_t; \ZZ)).$ The image of a simple closed loop $\gamma$ generating $\pi_1(\Delta^*, t)$ is the **Picard–Lefschetz transformation**:
+After trivializing the pullback of this local system to the universal cover $\widetilde{\Delta^*}$, the fundamental group $\pi_1(\Delta^*, t)$ acts via monodromy $\pi_1(\Delta^*, t) \longrightarrow \operatorname{Aut}(H^2(\mcx_t; \ZZ)).$ The image of a simple closed loop $\gamma$ generating $\pi_1(\Delta^*, t)$ is the *Picard–Lefschetz transformation*:
 $$
 T_\gamma \colon H^2(\mcx_t; \ZZ) \to H^2(\mcx_t; \ZZ)
 ,$$
-represented by the **monodromy matrix** $T \in \GL_n(\ZZ)$ where $n = \Pic\ H^2(\mcx_t; \ZZ)$ [@Kul77], [@FS86].
+represented by the *monodromy matrix* $T \in \GL_n(\ZZ)$ where $n = \Pic\ H^2(\mcx_t; \ZZ)$ [@Kul77], [@FS86].
 :::
 
 ::: {.theorem title="Quasi-Unipotency and Log Monodromy" #thm:quasi-unipotent-monodromy}
@@ -115,12 +115,12 @@ This is the monodromy theorem in the semistable case [@Kul77; @PP81]: the local 
 
 ::: {.definition title="Monodromy Around Singularities" #def:monodromy-singularities}
 Let $B$ be an integral affine manifold with singularities.
-The **monodromy** of $B$ around a singularity $p$ is the element of $\operatorname{Aff}(\ZZ^n)$ defined by parallel transport around a loop encircling $p$.
+The *monodromy* of $B$ around a singularity $p$ is the element of $\operatorname{Aff}(\ZZ^n)$ defined by parallel transport around a loop encircling $p$.
 For an $I_1$ singularity in dimension $2$, the monodromy matrix is $T = \begin{pmatrix} 1 & 1 \\ 0 & 1 \end{pmatrix}.$ This affine monodromy encodes the classical Picard–Lefschetz transformation for such degenerations [@KS06], [@Sym03].
 :::
 
-::: {.remark 
-  title="Monodromy Invariant as Structural Parameter" #rem:monodromy-invariant-parameter}
+::: {.remark
+  title="Monodromy Invariant as Structural Parameter" #rmk:monodromy-invariant-parameter}
 For a Type $\III$ Kulikov degeneration with $\mcx_0$ $\mcx_0$, the **monodromy invariant** $\lambda \in \bar{T}_\eta = \eta^\perp / \eta$ determines:
 
 1. The number of triple points of $\mcx_0$, with $\lambda^2 = \#\{\text{triple points}\}$;
@@ -131,7 +131,7 @@ For more details, see [@AEGS25; @GHK15; @Eng18].
 :::
 
 ::: {.definition title="Weight Filtration on Cohomology" #def:weight-filtration-cohomology}
-Let \(V=H^2(\mcx_t;\QQ)\) and let \(N=\log T\) be the nilpotent logarithm of the unipotent monodromy. The **monodromy weight filtration centred at weight \(2\)** is the unique increasing filtration
+Let \(V=H^2(\mcx_t;\QQ)\) and let \(N=\log T\) be the nilpotent logarithm of the unipotent monodromy. The *monodromy weight filtration centred at weight \(2\)* is the unique increasing filtration
 $$
 0=W_{-1}\subseteq W_0\subseteq W_1\subseteq W_2\subseteq W_3\subseteq W_4=V
 $$
@@ -141,7 +141,7 @@ N(W_k)\subseteq W_{k-2},
 \qquad
 N^\ell:\Gr^W_{2+\ell}V\iso\Gr^W_{2-\ell}V\quad(\ell=0,1,2),
 $$
-where \(W_k=0\) for \(k<0\), and \(\Gr_k^WV=W_k/W_{k-1}\) [@Sch73, Lemma 6.4, printed p. 247]. Extend \(W\) to \(H^2(\mcx_t;\CC)\) by scalar extension. This is the weight filtration of the limiting mixed Hodge structure. In particular, it is **not** given by the sequence of kernels of powers of \(N\): that sequence has a different indexing and in general different steps.
+where \(W_k=0\) for \(k<0\), and \(\Gr_k^WV=W_k/W_{k-1}\) [@Sch73, Lemma 6.4, printed p. 247]. Extend \(W\) to \(H^2(\mcx_t;\CC)\) by scalar extension. This is the weight filtration of the limiting mixed Hodge structure. In particular, it is *not* given by the sequence of kernels of powers of \(N\): that sequence has a different indexing and in general different steps.
 :::
 
 In the case of Kulikov degenerations of K3 surfaces, the filtration is as follows.
@@ -176,10 +176,10 @@ with \(\lambda^2\neq0\). Thus \(\im N^2=\QQ\delta\), \(\ker N^2=\delta^\perp\), 
 
 Degenerations with unipotent monodromy give rise to *monodromy invariants*, which we now describe.
 
-::: {.definition title="Monodromy Invariant and Barycentric Coordinates"}
+::: {.definition #def:monodromy-invariant-and-barycentric-coordinates title="Monodromy Invariant and Barycentric Coordinates"}
 Let $\lambda \in \bar{T}_\eta \definedas \eta^\perp / \eta$ denote the monodromy invariant associated to a degenerating family of K3 surfaces.
 Let $\{ \alpha_i \} \subset L$ be a set of simple roots defining a rational polyhedral chamber $\thecone{C} \subset L_{\RR}$, with wall hyperplanes $\alpha_i^\perp$.
-We define the **barycentric coordinates** of $\lambda$ by:
+We define the *barycentric coordinates* of $\lambda$ by:
 $$
 \ell_i \definedas  \lambda \cdot \alpha_i
 .$$

@@ -19,7 +19,7 @@ Consequently $\Orth(T_\Co) = \Orth(B)$ as subgroups of $\GL(B)$, and a vector of
 
 ::: {.proof}
 
-By @def:enriques-lattice, the lattice $E_{10} = U\oplus E_8$ is even (@def:form-axioms) and unimodular of signature $(1,9)$, so $B = \generators{1}\oplus E_{10}$ is unimodular of signature $(2,9)$ and is odd because the basis (@def:based-module) vector of $\generators{1}$ has norm (@def:lattice-basic-invariants) $1$.
+By @def:enriques-lattice, the lattice $E_{10} = U\oplus E_8$ is even (@def:even-bilinear-form) and unimodular of signature $(1,9)$, so $B = \generators{1}\oplus E_{10}$ is unimodular of signature $(2,9)$ and is odd because the basis (@def:based-module) vector of $\generators{1}$ has norm (@not:lattice-basic-invariants) $1$.
 By @thm:indefinite-unimodular-classification, an odd unimodular lattice (@def:unimodular) of signature $(2,9)$ is isometric to $\latI_{2,9}$.
 Twisting distributes over orthogonal direct sums and $\generators{1}(2) = \generators{2}$, whence $B(2) = \generators{2}\oplus E_{10}(2) = T_\Co$.
 
@@ -29,7 +29,7 @@ The same scaling shows $\beta_{T_\Co}(v,v) = 2\beta_B(v,v)$ vanishes exactly whe
 
 ::: {.proposition #prop:tco-split-maximal title="$T_\Co$ is the twist of a split maximal lattice"}
 
-The lattice $B\cong\latI_{2,9}$ of @prop:tco-as-twist is maximal in the sense of @def:maximal-lattice and split (@def:hyperbolic-plane) in the sense of @def:split-maximal:
+The lattice $B\cong\latI_{2,9}$ of @prop:tco-as-twist is maximal in the sense of @def:maximal-lattice and [split]{.other-sense} in the sense of @def:split-maximal:
 $$
 B \cong U\oplus U\oplus\latI_{0,7},
 \qquad\text{hence}\qquad
@@ -127,7 +127,7 @@ The zero count follows from $\#\inverseof{\bar q}(0)+\#\inverseof{\bar q}(1) = 2
 
 ::: {.lemma #lem:even-unimodular-mod-two-form title="The mod-$2$ form of an even unimodular lattice"}
 
-Let $M$ be an even (@def:form-axioms) unimodular lattice (@def:unimodular) of rank $2m$, and define $\bar q_M\colon M/2M\to\bF_2$ by $\bar q_M(x+2M) = \tfrac12\beta_M(x,x)\bmod 2$.
+Let $M$ be an even (@def:even-lattice) unimodular lattice (@def:unimodular) of rank $2m$, and define $\bar q_M\colon M/2M\to\bF_2$ by $\bar q_M(x+2M) = \tfrac12\beta_M(x,x)\bmod 2$.
 Then $\bar q_M$ is a quadratic form with nondegenerate (@def:polarization) polar form, it is of plus type, and it has $2^{2m-1}+2^{m-1}$ zeros.
 In particular $\bar q_{U}$, $\bar q_{E_8}$ and $\bar q_{E_{10}}$ have $3$, $136$ and $528$ zeros.
 :::
@@ -269,7 +269,7 @@ By @thm:coble-isotropic-class-orbits, the nonzero isotropic classes form a singl
 
 Let $B = U\oplus U\oplus\latI_{0,7}$ and $T_\Co = B(2)$ as in @prop:tco-split-maximal, and let $e, f$ be the isotropic basis (@def:isotropic-basis-hyperbolic-plane) (@def:based-module) vectors of the first hyperbolic summand of $B$, so that in $T_\Co$ they are primitive (@def:primitive-embedding) isotropic vectors (@def:isotropic-subspace) with $e\cdot f = 2$.
 Then no $g\in\widetilde\Orth^+(T_\Co)$ satisfies $g(\ZZ e) = \ZZ f$.
-So $\Orth^+(T_\Co)$ is transitive on the primitive isotropic vectors of $T_\Co$ (@thm:unpolarized-cusps) while the stable group $\widetilde\Orth^+(T_\Co)$ is not: $\ZZ e$ and $\ZZ f$ lie in different $\widetilde\Orth^+(T_\Co)$-orbits. Those two are the orbits (@def:group-orbit) of the classes $[e/2]$ and $[f/2]$, and the orbits of the stable group are indexed by the $527$ nonzero isotropic classes of $A_{T_\Co}$ (@thm:coble-zero-cusp-count(2)), the fibre over one class being a single orbit (@thm:coble-integral-lifting-fibre(1), (2)); hence $\bD(T_\Co)/\widetilde\Orth^+(T_\Co)$ has exactly $527$ $0$-cusps, and $\fco$ has $527$ of them under @conj:gamma-co-stable. The group $R = \bar\rho^{-1}(P)$ is the other extreme in this direction: it has four orbits (@thm:four-r-orbits), one over each of Sterk's cusps $2,3,4,5$, so $\bD(T_\Co)/R$ has four $0$-cusps (@thm:cusp-fibres-four) and its $1$-cusps and $0$-$1$ incidence are @thm:cusp-diagram-tco. For $\Gamma_{\Co,2}$ what is proved is the inclusion $\Gamma_{\Co,2}\subseteq R\intersect\Orth^+(T_\Co)$ (@lem:d2-degree-two-base(3)), so each of those four counts is a lower bound for the corresponding count of $\Gamma_{\Co,2}$ --- the orbits of $R$ on these lattices being those of $R\intersect\Orth^+(T_\Co)$ (@rmk:coble-monodromy-counts), and a subgroup having at least as many orbits as the group --- and whether the two counts coincide is open; for $\Gamma_\Co$ the containment in $R\intersect\Orth^+(T_\Co)$ is not proved either, following only from @conj:gamma-co-stable, so no bound and no inequality is asserted for its counts.
+So $\Orth^+(T_\Co)$ is transitive on the primitive isotropic vectors of $T_\Co$ (@thm:unpolarized-cusps) while the stable group $\widetilde\Orth^+(T_\Co)$ is not: $\ZZ e$ and $\ZZ f$ lie in different $\widetilde\Orth^+(T_\Co)$-orbits. Those two are the orbits (@def:group-orbit) of the classes $[e/2]$ and $[f/2]$, and the orbits of the stable group are indexed by the $527$ nonzero isotropic classes of $A_{T_\Co}$ (@thm:coble-zero-cusp-count(2)), the fibre over one class being a single orbit (@thm:coble-integral-lifting-fibre(1), (2)); hence $\bD(T_\Co)/\widetilde\Orth^+(T_\Co)$ has exactly $527$ $0$-cusps, and $\fco$ has $527$ of them under @rmk:gamma-co-stable. The group $R = \bar\rho^{-1}(P)$ is the other extreme in this direction: it has four orbits (@thm:four-r-orbits), one over each of Sterk's cusps $2,3,4,5$, so $\bD(T_\Co)/R$ has four $0$-cusps (@thm:cusp-fibres-four) and its $1$-cusps and $0$-$1$ incidence are @thm:cusp-diagram-tco. For $\Gamma_{\Co,2}$ what is proved is the inclusion $\Gamma_{\Co,2}\subseteq R\intersect\Orth^+(T_\Co)$ (@lem:d2-degree-two-base(3)), so each of those four counts is a lower bound for the corresponding count of $\Gamma_{\Co,2}$ --- the orbits of $R$ on these lattices being those of $R\intersect\Orth^+(T_\Co)$ (@rmk:coble-monodromy-counts), and a subgroup having at least as many orbits as the group --- and whether the two counts coincide is open; for $\Gamma_\Co$ the containment in $R\intersect\Orth^+(T_\Co)$ is not proved either, following only from @rmk:gamma-co-stable, so no bound and no inequality is asserted for its counts.
 :::
 
 ::: {.proof}
@@ -297,7 +297,7 @@ the added term counting the $G$-orbits that are unions of exactly two $H$-orbits
 
 ::: {.proof}
 
-The target (@def:globular-boundary) of $\chi$ is abelian, so $\chi$ is constant on conjugacy classes, conjugates of $\Stab_G(x)$ have the same image, and "$\Stab_G(x)\subseteq H$" is a property of the orbit (@def:group-orbit).
+The target (@def:codomain-of-a-map) of $\chi$ is abelian, so $\chi$ is constant on conjugacy classes, conjugates of $\Stab_G(x)$ have the same image, and "$\Stab_G(x)\subseteq H$" is a property of the orbit (@def:group-orbit).
 
 Since $\chi$ is surjective, choose $\sigma\in G$ with $\chi(\sigma)=-1$; then $G = H\cup\sigma H$.
 Suppose first that $s\in\Stab_G(x)$ has $\chi(s)=-1$; then $\chi(\sigma s^{-1}) = (-1)(-1) = +1$, so $\sigma s^{-1}\in H$ and $\sigma x = (\sigma s^{-1})sx = (\sigma s^{-1})x\in Hx$, whence $Gx = Hx\cup H\sigma x = Hx$. Conversely if $Gx = Hx$ then $\sigma x\in Hx$, say $\sigma x = hx$ with $h\in H$, and $h^{-1}\sigma\in\Stab_G(x)$ has $\chi = (-1)(-1) = -1$.
@@ -328,7 +328,7 @@ Now $\latI_{1,8}$ has a unit vector $v$, and $v\perp x$, so $s_v$ fixes $x$ whil
 
 ::: {.proposition #prop:tco-no-hyperbolic-plane title="$T_\Co$ contains no copy of $U$"}
 
-Every value of $\beta_{T_\Co}$ is even (@def:form-axioms). Hence $T_\Co$ contains no sublattice isometric to $U$, and
+Every value of $\beta_{T_\Co}$ is even (@def:even-bilinear-form). Hence $T_\Co$ contains no sublattice isometric to $U$, and
 @thm:eichler-criterion does not apply to $T_\Co$: the lattice is even, so the evenness hypothesis of that criterion holds, and what fails is its splitting hypothesis.
 :::
 
@@ -357,7 +357,7 @@ This is the same obstruction that @prop:tco-no-hyperbolic-plane records for $T_\
 Let $T$ be $T_\En = U\perp U(2)\perp E_8(2)$ or $T_\Co = B(2)$ with $B = U\perp U\perp \I_{0,7}$, and let $v$ be a primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) vector: the isotropic basis (@def:isotropic-basis-hyperbolic-plane) (@def:based-module) vector of a hyperbolic summand in either case.
 Then the cusp lattice $v^{\perp T}/\generators{v}$ is
 
-1. for $T_\En$, $U(2)\oplus E_8(2)$: rank $10$, determinant $-2^{10}$, signature $(1,9)$, even (@def:form-axioms) $2$-elementary with invariants $(r,a,\delta) = (10,10,0)$;
+1. for $T_\En$, $U(2)\oplus E_8(2)$: rank $10$, determinant $-2^{10}$, signature $(1,9)$, even (@def:even-bilinear-form) $2$-elementary with invariants $(r,a,\delta) = (10,10,0)$;
 2. for $T_\Co$, $U(2)\oplus\generators{-2}^{7} = \I_{1,8}(2)$: rank $9$, determinant $2^{9}$, signature $(1,8)$, even $2$-elementary with invariants $(r,a,\delta) = (9,9,1)$.
 :::
 
@@ -376,7 +376,7 @@ So $q$ is integral on $A_{(U\oplus E_8)(2)}$, giving $\delta = 0$, and takes the
 Let $K_\Co = \I_{1,8}(2)$ and $K_\En = U(2)\oplus E_8(2)$ be the cusp lattices of @prop:zero-cusp-lattices, halves $K'_\Co = \I_{1,8}$ and $K'_\En = U\oplus E_8$, and let $K(2)$ denote $K$ with the form doubled.
 Then
 
-1. $\Orth(K(2)) = \Orth(K)$, and the reflection $s_r$ of @def:spinor-norm is unchanged when the form is scaled, so the Coxeter chamber (@cons:chamber-cone) of $K(2)$ is the chamber of $K$ with every root norm (@def:lattice-basic-invariants) doubled;
+1. $\Orth(K(2)) = \Orth(K)$, and the reflection $s_r$ of @def:spinor-norm is unchanged when the form is scaled, so the Coxeter chamber (@cons:chamber-cone) of $K(2)$ is the chamber of $K$ with every root norm (@not:lattice-basic-invariants) doubled;
 
 2. the chamber of $K_\En = \eta_1^{\perp}/\eta_1$ has ten walls (@not:coxeter-polytope-faces), with Coxeter--Vinberg diagram (@def:coxeter-vinberg-diagram) $T_{2,3,7}$, all of whose edges have label $3$, one ideal vertex, and its ten walls are the roots
 $$

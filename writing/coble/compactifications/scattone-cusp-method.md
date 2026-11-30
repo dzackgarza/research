@@ -88,7 +88,7 @@ By @prop:coble-divisibility-discriminant, $\divisibility_L(v)$ is the order of $
 
 ::: {.theorem #thm:sterk-orbit title="Sterk's orbit criterion"}
 
-Let $P$ be an even (@def:form-axioms) nondegenerate (@def:polarization) lattice and let $T = U\oplus U(2)\oplus P$.
+Let $P$ be an even (@def:even-lattice) nondegenerate (@def:polarization) lattice and let $T = U\oplus U(2)\oplus P$.
 Let $\eta_1, \eta_2\in T$ be primitive (@def:primitive-embedding) vectors satisfying
 
 1. $\eta_1^2 = \eta_2^2$,
@@ -114,7 +114,7 @@ In particular the primitive isotropic (@def:orthogonal-complement) vectors of $\
 
 ::: {.proof}
 
-By @prop:enriques-cover-eigenlattices, $\ten\cong U\oplus U(2)\oplus E_8(2)$, and $E_8(2)$ is even (@def:form-axioms) and nondegenerate (@def:polarization).
+By @prop:enriques-cover-eigenlattices, $\ten\cong U\oplus U(2)\oplus E_8(2)$, and $E_8(2)$ is even (@def:even-bilinear-form) and nondegenerate (@def:polarization).
 For $p = 1$ the congruence $v\equiv w\pmod{\ten}$ holds for all $v, w\in\ten$, so @thm:sterk-orbit with $P = E_8(2)$ applies.
 :::
 
@@ -122,11 +122,11 @@ For $p = 1$ the congruence $v\equiv w\pmod{\ten}$ holds for all $v, w\in\ten$, s
 
 ::: {.proposition #prop:scattone-niemeier-complements title="Boundary lattices as complements in Niemeier lattices"}
 
-Let $d\geq 1$ and let $\mathcal G(d)$ be the genus of $\langle -2d\rangle\oplus E_8^{\oplus 2}$, a genus of even (@def:form-axioms) negative definite (@def:definiteness) lattices of rank $17$.
+Let $d\geq 1$ and let $\mathcal G(d)$ be the genus of $\langle -2d\rangle\oplus E_8^{\oplus 2}$, a genus of even (@def:even-bilinear-form) negative definite (@def:definiteness) lattices of rank $17$.
 
 1. For every primitive (@def:primitive-embedding) totally isotropic (@def:orthogonal-complement) plane $E\iscontainedin\lkttd$ that is primitive in $\lkttd^\#$, the lattice $E^{\perp}/E$ lies in $\mathcal G(d)$, and every lattice in $\mathcal G(d)$ is isometric to $E^{\perp}/E$ for such a plane $E$ [@Sca87, §5, (5.0.1)].
 
-2. There are exactly $24$ even unimodular negative definite lattices of rank $24$ up to isometry, and each is determined up to isometry by its sublattice spanned by the vectors of norm (@def:lattice-basic-invariants) $-2$ [@Sca87, Thm. 3.5.1].
+2. There are exactly $24$ even unimodular negative definite lattices of rank $24$ up to isometry, and each is determined up to isometry by its sublattice spanned by the vectors of norm (@not:lattice-basic-invariants) $-2$ [@Sca87, Thm. 3.5.1].
 
 3. Let $v\in E_8$ be primitive with $v^2 = -2d$ and let $N\definedas v^{\perp E_8}$.
    Every lattice in $\mathcal G(d)$ is isometric to the orthogonal complement $N^{\perp M}$ of some primitive embedding (@def:primitive-embedding) $N\injects M$ into a lattice $M$ of (2) [@Sca87, Prop. 6.1.2].
@@ -246,30 +246,28 @@ The direct Vinberg calculation starts from $\langle-4\rangle\oplus U\oplus E_8^2
 \pgfdeclarelayer{edgelayer}
 \pgfdeclarelayer{nodelayer}
 \pgfsetlayers{edgelayer,main,nodelayer}
-\tikzset{white node/.style={circle,draw,fill=white,inner sep=2.5pt},
-  plain edge/.style={draw},thick edge/.style={line width=1.5pt}}
 \begin{pgfonlayer}{nodelayer}
-\node[style=white node] (0) at (0,0) {}; \node[style=white node] (1) at (2,0) {};
-\node[style=white node] (2) at (4,0) {}; \node[style=white node] (3) at (6,0) {};
-\node[style=white node] (4) at (8,0) {}; \node[style=white node] (5) at (8,2) {};
-\node[style=white node] (6) at (8,4) {}; \node[style=white node] (7) at (8,6) {};
-\node[style=white node] (8) at (8,8) {}; \node[style=white node] (9) at (6,8) {};
-\node[style=white node] (10) at (4,8) {}; \node[style=white node] (11) at (2,8) {};
-\node[style=white node] (12) at (0,8) {}; \node[style=white node] (13) at (0,6) {};
-\node[style=white node] (14) at (0,4) {}; \node[style=white node] (15) at (0,2) {};
-\node[style=white node] (16) at (1,7) {}; \node[style=white node] (17) at (7,7) {};
-\node[style=white node] (18) at (1,1) {}; \node[style=white node] (19) at (7,1) {};
-\node[style=white node] (20) at (3,5.5) {}; \node[style=white node] (21) at (3,2.5) {};
-\node[style=white node] (22) at (5,2.5) {}; \node[style=white node] (23) at (5,5.5) {};
+\node[circle,draw,fill=white,inner sep=2.5pt] (0) at (0,0) {}; \node[circle,draw,fill=white,inner sep=2.5pt] (1) at (2,0) {};
+\node[circle,draw,fill=white,inner sep=2.5pt] (2) at (4,0) {}; \node[circle,draw,fill=white,inner sep=2.5pt] (3) at (6,0) {};
+\node[circle,draw,fill=white,inner sep=2.5pt] (4) at (8,0) {}; \node[circle,draw,fill=white,inner sep=2.5pt] (5) at (8,2) {};
+\node[circle,draw,fill=white,inner sep=2.5pt] (6) at (8,4) {}; \node[circle,draw,fill=white,inner sep=2.5pt] (7) at (8,6) {};
+\node[circle,draw,fill=white,inner sep=2.5pt] (8) at (8,8) {}; \node[circle,draw,fill=white,inner sep=2.5pt] (9) at (6,8) {};
+\node[circle,draw,fill=white,inner sep=2.5pt] (10) at (4,8) {}; \node[circle,draw,fill=white,inner sep=2.5pt] (11) at (2,8) {};
+\node[circle,draw,fill=white,inner sep=2.5pt] (12) at (0,8) {}; \node[circle,draw,fill=white,inner sep=2.5pt] (13) at (0,6) {};
+\node[circle,draw,fill=white,inner sep=2.5pt] (14) at (0,4) {}; \node[circle,draw,fill=white,inner sep=2.5pt] (15) at (0,2) {};
+\node[circle,draw,fill=white,inner sep=2.5pt] (16) at (1,7) {}; \node[circle,draw,fill=white,inner sep=2.5pt] (17) at (7,7) {};
+\node[circle,draw,fill=white,inner sep=2.5pt] (18) at (1,1) {}; \node[circle,draw,fill=white,inner sep=2.5pt] (19) at (7,1) {};
+\node[circle,draw,fill=white,inner sep=2.5pt] (20) at (3,5.5) {}; \node[circle,draw,fill=white,inner sep=2.5pt] (21) at (3,2.5) {};
+\node[circle,draw,fill=white,inner sep=2.5pt] (22) at (5,2.5) {}; \node[circle,draw,fill=white,inner sep=2.5pt] (23) at (5,5.5) {};
 \end{pgfonlayer}
 \begin{pgfonlayer}{edgelayer}
 \draw (0) to (4); \draw (4) to (8); \draw (8) to (12); \draw (12) to (0);
 \draw (0) to (18); \draw (4) to (19); \draw (8) to (17); \draw (12) to (16);
-\draw[style=thick edge] (20) to (21); \draw[style=thick edge] (23) to (22);
-\draw[style=plain edge] (16) to (23); \draw[style=plain edge] (16) to (21);
-\draw[style=plain edge] (17) to (20); \draw[style=plain edge] (17) to (22);
-\draw[style=plain edge] (19) to (21); \draw[style=plain edge] (19) to (23);
-\draw[style=plain edge] (18) to (20); \draw[style=plain edge] (18) to (22);
+\draw[line width=1.5pt] (20) to (21); \draw[line width=1.5pt] (23) to (22);
+\draw (16) to (23); \draw (16) to (21);
+\draw (17) to (20); \draw (17) to (22);
+\draw (19) to (21); \draw (19) to (23);
+\draw (18) to (20); \draw (18) to (22);
 \end{pgfonlayer}
 \end{tikzpicture}
 

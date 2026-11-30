@@ -28,9 +28,13 @@ On period domains the lattice embedding $\eta$ instead sends a line $[\omega]$ t
 $$
 f^\Gamma\colon\bD(T_\Co)/R_\Gamma\longrightarrow\bD(\ten)/\Gamma,
 $$
-where $R_\Gamma$ is the restriction of the stabilizer of $\ZZ\delta$. This map normalizes the Heegner divisor (@thm:normalization). Its Baily--Borel extension is $\overline f^\Gamma$ by @lem:locally_closed_embedding_BB. At degree two the further map $\tilde\eta$ is the composite of $\overline f^{\gent}$ with the Baily--Borel extension of $\fentwo\to\fttz$ from @prop:fen2-forgetful-maps(1) and [@AEGS25, Lem. 3.2]. Neither $\overline f^{\gent}$ nor $\tilde\eta$ uses a homomorphism into $\Orth(T_{\mathrm{dP}})$: the equivariance needed for the inclusion $T_\Co\subset\ten$ is that of the restriction isomorphism $\Stab_{\gent}(\delta)\iso R_{\gent}$ (@prop:gamma-co-images(3)), and the map out of a proper subgroup of $H$ is the composite with the finite quotient map. That composite is arithmetic: on $0$-cusps it sends exactly one of the four cusps of $\bD(T_\Co)/(R_{\gent}\cap\Orth^+(T_\Co))$ to the $(18,0,0)_1$ cusp of $\fttz$ and the other three to the $(18,2,0)_1$ cusp (@thm:coble-k3-cusp-target-images), while no such map exists out of the full quotient $\bD(T_\Co)/\Orth^+(T_\Co)$ (@prop:unpolarized-coble-k3-cusp-nondescend).
+where $R_\Gamma$ is the restriction of the stabilizer of $\ZZ\delta$. This map normalizes the Heegner divisor (@thm:normalization). Its Baily--Borel extension is $\overline f^\Gamma$ by @lem:locally_closed_embedding_BB. At degree two the further map $\tilde\eta$ is the composite of $\overline f^{\gent}$ with the Baily--Borel extension of $\fentwo\to\fttz$ from @prop:fen2-forgetful-maps(1) and [@AEGS25, Lem. 3.2]. Neither $\overline f^{\gent}$ nor $\tilde\eta$ uses a homomorphism into $\Orth(T_{\mathrm{dP}})$: the equivariance needed for the inclusion $T_\Co\subset\ten$ is that of the restriction isomorphism $\Stab_{\gent}(\delta)\iso R_{\gent}$ (@prop:gamma-co-images(3)), and the map out of a proper subgroup of $H$ is the composite with the finite quotient map.
 
 On the boundary, $\overline f^\Gamma$ sends the cusp indexed by $\ZZ v$ to the cusp indexed by $\ZZ\eta(v)$ (@lem:cusp-map-of-a-period-lattice-embedding). Its orbit depends on the target group (@prop:gamma-co-images).
+
+
+The quotient maps from the stable groups to the full groups commute with $f^\Gamma$. Both composites send $[\omega]$ to the full orbit of $[\eta_\CC(\omega)]$. At the boundary this sends the $527$ stable line classes to a single unpolarized cusp. On the full Coble quotient, the mirror moves for $(11,11,1)_1$ record the incidence of its unique zero-dimensional cusp with the one-dimensional boundary (@fig-mirror-moves-coble-simplified). For a geometric family the passage to any of these arithmetic quotients uses its actual marking data and monodromy (@prop:coble-enriques-maps-and-the-vhs).
+:::
 
 | Target group | Source group $R_\Gamma$ | Image on zero-dimensional cusps |
 |---|---|---|
@@ -38,8 +42,10 @@ On the boundary, $\overline f^\Gamma$ sends the cusp indexed by $\ZZ v$ to the c
 | Unpolarized $\Gamma^K_\En=\Orth(\ten)$ | $\Orth(T_\Co)$ | One cusp, represented by a line of divisibility two [@Ste91, Prop. 4.5]. |
 | Degree two $\gent$ | $R_{\gent}$ | The four cusps numbered $2$ through $5$ by Sterk (@thm:coble-zero-cusp-sterk-two). |
 
-The quotient maps from the stable groups to the full groups commute with $f^\Gamma$. Both composites send $[\omega]$ to the full orbit of $[\eta_\CC(\omega)]$. At the boundary this sends the $527$ stable line classes to a single unpolarized cusp. On the full Coble quotient, the mirror moves for $(11,11,1)_1$ record the incidence of its unique zero-dimensional cusp with the one-dimensional boundary (@fig-mirror-moves-coble-simplified). For a geometric family the passage to any of these arithmetic quotients uses its actual marking data and monodromy (@prop:coble-enriques-maps-and-the-vhs).
-:::
+
+
+That composite is arithmetic: on $0$-cusps it sends exactly one of the four cusps of $\bD(T_\Co)/(R_{\gent}\cap\Orth^+(T_\Co))$ to the $(18,0,0)_1$ cusp of $\fttz$ and the other three to the $(18,2,0)_1$ cusp (@thm:coble-k3-cusp-target-images), while no such map exists out of the full quotient $\bD(T_\Co)/\Orth^+(T_\Co)$ (@prop:unpolarized-coble-k3-cusp-nondescend).
+
 
 ## The two cusp identifications
 
@@ -123,7 +129,7 @@ Let $\Psi\colon\overline{D/H}^{\mathrm{BB}}\to\bbcpt{\fttz}$ be the map induced 
 
 :::
 
-::: {.remark}
+::: {.remark #rmk:cusp-correspondence-morphism-chain}
 
 This obstruction is independent of the number of $H$-orbits and of the computation of the geometric monodromy group. The unpolarized arithmetic quotient and the quotient by $H$ have different cusp correspondences. In particular the degree-two map cannot be used as a morphism out of the unpolarized arithmetic quotient merely by identifying all of its source zero-cusps. A geometric statement about either moduli stack still requires its actual period map and monodromy.
 
