@@ -491,8 +491,7 @@ For $d=1$ this gives $\overline G_v=\Orth(K_v)$.
 
 ::: {.corollary #cor:isotropic-stabilizer-split title="The stabilizer is a semidirect product over a split hyperbolic plane"}
 
-Assume that $\kappa_s^*\in K_v$, that is $\bar\kappa_v\definedas\kappa_s^*+K_v=0$ in $A_{K_v}=K_v^\#/K_v$; equivalently there is $f'\in L$ with $(v,f')=d$ and $(f',M_v)=0$.
-Such an $f'$ is unique when it exists, because $(f'-f'',M_v+M_{v,\QQ})=0$ forces $f'-f''\in\QQ v$ and $(v,f'-f'')=0$; hence the hypothesis does not depend on the choice of $f$, although the element $\bar\kappa_v$ of $A_{K_v}$ does (@not:isotropic-image-section-data).
+Assume that $\kappa_s^*\in K_v$, that is $\bar\kappa_v\definedas\kappa_s^*+K_v=0$ in $A_{K_v}=K_v^\#/K_v$ (@not:isotropic-image-section-data).
 Then $\overline G_v=\Orth(K_v)$ and
 $$
 \Stab_{\Orth(L)}(v)=U_v\rtimes\Orth(K_v),\qquad U_v\cong P_v ,
@@ -504,7 +503,7 @@ If moreover $d=1$ then $\bar\kappa_v=0$ is the statement $L\cong U\perp K_v$, an
 ::: {.proof}
 
 If $\bar\kappa_v=0$ then, with $f'$ as in the statement, $\kappa_s(z)=(f',s(z))=0$ for every $z\in K_v$, hence $\kappa_s=0$, $\kappa_s^*=0$, $\bar\nu_{\psi,s}=0$ for every $\psi$, and the class of $0$ lies in $\Sigma_\psi$ with $\bar\Phi_s(0)=0$; so $\overline G_v=\Orth(K_v)$ by @prop:isotropic-stabilizer-image.
-For the converse implication, if $\kappa_s^*(z)=(k_0,z)$ for some $k_0\in K_v$, then $f'\definedas f-s(k_0)$ satisfies $(f',s(z))=\kappa_s(z)-(k_0,z)=0$ and $(v,f')=d$, so $(f',M_v)=0$.
+For the converse implication, if $\kappa_s^*(z)=(k_0,z)$ for some $k_0\in K_v$, then $f'\definedas f-s(k_0)$ satisfies $(f',s(z))=\kappa_s(z)-(k_0,z)=0$ for all $z\in K_v$, and $(v,f')=d$.
 With $(v,K_v)=(f',K_v)=0$ the module $L=\ZZ v\oplus\ZZ f'\oplus K_v$ is an orthogonal direct sum of $\langle v,f'\rangle$ and $K_v$, so the map fixing $v$ and $f'$ and acting as $\psi$ on $K_v$ is an isometry of $L$; it is a homomorphism splitting $\rho_v$.
 A splitting identifies the stabilizer with the semidirect product of the kernel $U_v$ and the image (@def:group).
 For $d=1$ we have $P_v=K_v$ by @thm:isotropic-stabilizer-kernel, and $\ZZ v\oplus\ZZ f'$ with $(v,f')=1$ and $v^2=0$ is a hyperbolic plane (@def:hyperbolic-plane) after replacing $f'$ by $f'-\tfrac12f'^2v$, which changes neither $(v,f')$ nor the hypothesis $(f',K_v)=0$.
