@@ -482,3 +482,13 @@ sterk-link workspace=(justfile_directory() / "formalization/prove2me_workspace")
 sterk-check workspace=(justfile_directory() / "formalization/prove2me_workspace"):
     @formalization/sterk-enriques/verification/check_axioms.sh {{workspace}}
 
+[doc("Install or refresh the OpenMath OS worker tools.")]
+setup-openmath-os:
+    #!/usr/bin/env bash
+    set -euo pipefail
+    if [[ ! -e "$HOME/ai/.git" ]]; then
+        git clone --depth 1 --single-branch --branch main https://github.com/dzackgarza/ai.git "$HOME/ai"
+    else
+        git -C "$HOME/ai" pull --ff-only
+    fi
+    REPO="$HOME/ai" just -f "$HOME/ai/justfile" setup-openmath-os
