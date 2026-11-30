@@ -1292,9 +1292,18 @@ class there before using it.
 
 #### Semantic term references
 
-The defining block owns the displayed vocabulary in its `defines=` attribute.
-Use a bare semantic citation at both the defining occurrence and subsequent
-uses, rather than manually styling a word and appending a block reference:
+**Mandatory invariant (XREF-5, DEF-26, PR-10).** Every defining block has a
+unique, stable ID and owns its complete displayed vocabulary in its `defines=`
+attribute. Every defining occurrence of each notion and every subsequent
+use in its defined sense MUST be expressed by the semantic term citation
+of its actual defining ID. This is a source invariant for all authored
+mathematical manuscripts, not an optional style choice.
+
+The author selects an ID and, where necessary, a declared form. The author
+never independently types the displayed term, applies emphasis to it,
+constructs a hyperlink for it, or follows the manually written term with
+a numbered definition reference. The renderer supplies the label,
+formatting, and link from that same ID. For example:
 
 ```markdown
 ::: {.definition #def:odd-lattice title="Odd lattices" defines="odd lattice; plural|odd lattices; initial|Odd lattice"}
@@ -1323,9 +1332,22 @@ block reference follows them. Use `[word]{.other-sense}` only for a genuine
 homonym. The checker does not infer which mathematical sense is intended.
 
 `@def:key` remains a numbered reference to a definition as a block, not a
-term. The spelling and hyperlink of a semantic citation cannot be authored
-independently. This renderer is part of the Quarto book; standalone Pandoc
-documents need the corresponding registry-aware filter before adopting the tags.
+term. `*odd lattice*`, `odd lattice (@def:odd-lattice)`, and a
+manually linked spelling are invalid substitutes for `@term:def:odd-lattice`.
+Select the semantic owner by the mathematical sense, not by a similar
+spelling. The citation syntax does not replace mathematical symbols
+inside formulas.
+
+This invariant also applies to standalone Pandoc manuscripts: missing
+registry-aware renderer support is an implementation defect to repair,
+not permission to fall back to manual formatting or legacy references.
+Every definiendum and every use of a declared notion must be migrated;
+the presence of one semantic citation in a defining block is insufficient
+evidence of completion. Audit the actual defining occurrences and consumers
+against their owners. A raw lexical occurrence requires contextual review,
+and a genuine homonym must not be assigned an unrelated definition merely
+to satisfy the audit. Neither unresolved semantic tags nor raw defined
+uses may be accepted as completed migration.
 
 ### Citations (`CITE-*`)
 
@@ -1459,9 +1481,12 @@ the first `[tikzcd-figure-error]` line of the render log.
 
 ### House parameters
 
-- **Definiendum (`DEF-26`, `PR-10`).** In the book, the semantic term citation
-  renders the declared form in *italics* and links to its owner, including at the
-  defining occurrence. Outside that pipeline, italicize the definiendum.
+- **Definiendum (`DEF-26`, `PR-10`).** Every definiendum MUST be a
+  semantic term citation to its own defining block ID. Every subsequent
+  use of the defined notion MUST likewise reference that ID with its
+  appropriate declared form. The renderer alone selects the styling and
+  constructs the hyperlink. Manual styling is never a substitute, in any
+  document pipeline. See [semantic term references](#semantic-term-references).
 - **Audience (`PR-18`).** The book's reader is the audience of `DEF-12` and
   `DEF-13`: comfortable with $\infty$-categories, $\mathbb{E}_1$- and
   $\mathbb{E}_\infty$-ring spectra, $\mathbf{LMod}_R$ versus

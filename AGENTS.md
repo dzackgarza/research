@@ -759,7 +759,34 @@ Prose in the docs book is governed by the [mathematical writing policy](https://
 - **Evasion tells (`EV-*`)** — prose standing in for mathematical work not done; the fix is the work (name the morphism, write the definition), never a nicer phrase.
   "carries" is the type case (see the banned-language index above).
 
-- **Mathematical tells (`MA-*`)** — reinvented or colloquial parlance in place of the standard notion or the established in-repo definition; the fix is to use the definition and cite it (e.g. "equality" or "axiom" per priors instead of `@def-equality-of-objects` / `@def-axiom-classifier`).
+- **Mathematical tells (`MA-*`)** — reinvented or colloquial parlance in place of the standard notion or the established in-repo definition; the fix is to use the canonical definition through its semantic term citation.
+
+**Definition identity and presentation (always-on; XREF-5, DEF-26, PR-10).**
+Every definition has a stable, unique block ID and declares its terminology in
+that block's metadata. Every defining occurrence and every subsequent use of
+that terminology in its defined mathematical sense MUST use the semantic
+term reference to that ID (`@term:def:key` or a declared form
+`@term:def:key/form`). This applies to every definiendum, not
+merely one occurrence per block, and to all authored mathematical manuscripts.
+The defining block is the sole authority for the displayed term, its
+grammatical forms, and its target. The renderer is the sole authority for
+styling and linking. A manually typed or emphasized defined term, a manually
+authored hyperlink, and a word followed by an ordinary numbered definition
+reference are all violations. An ordinary block citation is appropriate only
+when referring to the block itself as a result or construction; it is not
+a term citation. Mathematical symbols within formulas remain mathematical
+notation, not prose citations.
+
+A homonym in a genuinely different sense does not reference the definition;
+do not use an alternate-sense marker to exempt a defined use. A missing
+declared form, missing definition, incorrect owner, unsupported renderer,
+or unconverted manuscript is a defect to repair, not an exception to this
+invariant. The requirement does not depend on whether a document is built
+by Quarto or standalone Pandoc. Do not claim migration complete merely
+because every block contains one tag: every defining occurrence and defined
+use must resolve to its correct ID, with the displayed wording supplied by
+that owner. See [semantic term references](CONTRIBUTING.md#semantic-term-references)
+for the source syntax and validation rules.
 
 **Check feedback for the pattern, not just the instance.** Before applying any writing correction, check whether it instantiates a recorded item.
 If so, fix it and cite the id.
