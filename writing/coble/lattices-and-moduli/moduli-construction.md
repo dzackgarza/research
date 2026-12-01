@@ -2379,7 +2379,7 @@ The marked period and this chamber give an actual K3 with the involution, by [Al
 $$
 r=e+f+e'-f'.
 $$
-Then $\delta^2=r^2=-2$ and $(\delta,r)=0$, since $(e+f)^2=2$ and $(e'-f')^2=-4$. Their span $A_0=\ZZ\delta\oplus\ZZ r$ is primitive: the matrix of its two columns on the $e,e'$ coordinates has determinant $1$, giving an integral projection which is an isomorphism on this span. It is negative definite of type $A_1^2$, and $A_0^\perp\otimes\RR$ has signature $(2,8)$.
+Then $\delta^2=r^2=-2$ and $(\delta,r)=0$, since $(e+f)^2=2$ and $(e'-f')^2=-4$. Their span $A_0=\ZZ\delta\oplus\ZZ r$ is primitive: projection to the second and third coordinate places has determinant $-1$ (the first two coordinate places have determinant $2$), so an integral complementary projection splits. It is negative definite of type $A_1^2$, and $A_0^\perp\otimes\RR$ has signature $(2,8)$.
 
 Choose a period $x$ in this perpendicular with $T_{\En}\cap x^\perp=A_0$. Such a period exists: for every integral vector not in the rational span of $A_0$ its perpendicular in the type IV domain of $A_0^\perp$ is a proper analytic subset (the domain spans the complexified nondegenerate perpendicular); a countable union of these cannot cover the domain, by the Baire theorem. Primitivity gives the asserted integral equality. The only square-minus-two vectors of $A_0$ are $\pm\delta,\pm r$, by the Gram matrix $-2I_2$. The point $y=[x]$ in the full Enriques arithmetic quotient is in $\Delta_2$, since $x\perp\delta$.
 
