@@ -25,3 +25,14 @@ provenance
 conclusion: at ell_10 = 0 the invariant is the null vector delta; the point is a Type II ray
 (AEGS25 Definition 5.1), G is the 17-node maximal parabolic subdiagram, and Gamma(X_0) is a
 segment (AEGS25 Section 4.2).  There is no Type III A'15 component at this point.
+
+6. Type III points of the same wall with a 15-node A_15 subdiagram
+   equatorial chain             lambda^2 = 6, G = [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+   off-equator chain (primed)   lambda^2 = 8, G = [1, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 19]
+   15-node path subgraphs: 6; J-stable: 2
+      (1, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 19)
+      (3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17)
+
+conclusion: the named point is Type II; the wall carries two Type III A_15 strata, the
+equatorial (unprimed) one and the off-equator (primed) one, and the Coble root alpha_10
+is the middle vertex of both chains.

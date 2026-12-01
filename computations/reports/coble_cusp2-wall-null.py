@@ -115,3 +115,38 @@ print()
 print("conclusion: at ell_10 = 0 the invariant is the null vector delta; the point is a Type II ray")
 print("(AEGS25 Definition 5.1), G is the 17-node maximal parabolic subdiagram, and Gamma(X_0) is a")
 print("segment (AEGS25 Section 4.2).  There is no Type III A'15 component at this point.")
+
+print()
+print("6. Type III points of the same wall with a 15-node A_15 subdiagram")
+for name, data in (("equatorial chain", {1: 1, 2: 1, 18: 1, 19: 1}),
+                   ("off-equator chain (primed)", {2: 1, 3: 1, 17: 1, 18: 1})):
+    ell = [int(v) for v in vec(data).T]
+    x, sq = monodromy(ell)
+    G = [i + 1 for i, v in enumerate(ell) if v == 0]
+    print("   %-28s lambda^2 = %s, G = %s" % (name, sq, G))
+
+# Exhaustive: every 15-node path subgraph of the cusp-2 diagram, and which are J-stable.
+adj = {i: set() for i in range(1, N + 1)}
+for i, j in EDGES:
+    adj[i].add(j)
+    adj[j].add(i)
+paths = set()
+for start in range(1, N + 1):
+    stack = [(start, [start])]
+    while stack:
+        u, p = stack.pop()
+        if len(p) == 15:
+            paths.add(tuple(sorted(p)))
+            continue
+        for w in adj[u]:
+            if w not in p and all(z == u or w not in adj[z] for z in p):
+                stack.append((w, p + [w]))
+J = lambda i: 20 - i
+stable = sorted(p for p in paths if all(J(i) in p for i in p))
+print("   15-node path subgraphs: %d; J-stable: %d" % (len(paths), len(stable)))
+for p in stable:
+    print("     ", p)
+print()
+print("conclusion: the named point is Type II; the wall carries two Type III A_15 strata, the")
+print("equatorial (unprimed) one and the off-equator (primed) one, and the Coble root alpha_10")
+print("is the middle vertex of both chains.")
