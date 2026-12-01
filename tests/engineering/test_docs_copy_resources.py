@@ -33,3 +33,17 @@ def test_post_render_creates_the_category_output_directory(tmp_path):
     assert (
         output / "category-theory/category-graph.dot"
     ).read_text() == graph_dot.read_text()
+
+
+def test_dependency_graph_hook_is_spawnable(tmp_path):
+    env = os.environ.copy()
+    env.pop("QUARTO_PROJECT_OUTPUT_DIR", None)
+    completed = subprocess.run(
+        [str(ROOT / "writing/.assets/dependency-graph.sh")],
+        cwd=tmp_path,
+        env=env,
+        capture_output=True,
+        text=True,
+    )
+    assert completed.returncode != 0
+    assert "post-render step run outside Quarto" in completed.stderr
