@@ -1,0 +1,27 @@
+provenance
+  AEGS25 Figure 5 right panel (cusp (18,0,0)_1), adjacency as in sterk_figure5_adjacency.py
+  AEGS25 (3.3): 3a1+2a2+4a3+6a4+5a5+4a6+3a7+2a8+a9 = 3a19+2a18+4a17+6a16+5a15+4a14+3a13+2a12+a11
+
+1. printed relation is the kernel
+   rank A = 18   A*k = [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+
+2-3. Example 4.15 and its ell_10 = 0 specialization
+   ell_10=2 (Example 4.15)    ell = [0, 1, 0, 0, 0, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 1, 0]
+      lambda^2 = 8
+   ell_10=0 (the wall)        ell = [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0]
+      lambda^2 = 0
+      delta = a1+a3+2(a4+...+a16)+a17+a19
+      (delta, alpha_i) = [0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0]
+      delta^2 = 0
+
+4. the family ell_10 = t
+   lambda^2 = 4*t
+
+5. zero sets G = {i : ell_i = 0} and their Gram ranks
+   ell_10=2                     #G = 16, rank Gram(G) = 16, G = [1, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 16, 17, 19]
+   ell_10=0                     #G = 17, rank Gram(G) = 16, G = [1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 19]
+   ell_10=0, l1=l2=l18=l19=1    #G = 15, rank Gram(G) = 15, G = [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+
+conclusion: at ell_10 = 0 the invariant is the null vector delta; the point is a Type II ray
+(AEGS25 Definition 5.1), G is the 17-node maximal parabolic subdiagram, and Gamma(X_0) is a
+segment (AEGS25 Section 4.2).  There is no Type III A'15 component at this point.
