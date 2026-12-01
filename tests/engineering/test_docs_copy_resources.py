@@ -4,7 +4,6 @@ import os
 import subprocess
 from pathlib import Path
 
-
 ROOT = Path(__file__).resolve().parents[2]
 SCRIPT = ROOT / "writing/.assets/copy-resources.sh"
 
@@ -41,6 +40,7 @@ def test_dependency_graph_hook_is_spawnable(tmp_path):
     completed = subprocess.run(
         [str(ROOT / "writing/.assets/dependency-graph.sh")],
         cwd=tmp_path,
+        check=False,
         env=env,
         capture_output=True,
         text=True,
