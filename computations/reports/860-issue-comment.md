@@ -19,8 +19,9 @@ its part F that the review falsified, and every other assertion is unchanged.
    quartics and a fixed hyperbolic plane contributing `X+1`. Both are now
    computed from the 10x10 matrix, and the script checks negatively that
    `X^4+X+1` does not annihilate the model, nor does `(X^4+X+1)(X^4+X^3+1)`.
-   `X^4+X+1` is the minimal polynomial of the action on one half of the block,
-   which is not a `g`-invariant subspace on its own.
+   `X^4+X+1` is the minimal polynomial of the action on one half `W` of the
+   block. That half is `g`-invariant by `g = (T, (T^{-1})^\vee)`, but it is
+   totally isotropic, so it is not a nondegenerate orthogonal summand.
 2. *The prime-order obstruction.* What is forced is that the minimal polynomial
    of an element of order `p` is divisible by `Phi_p`, so its degree is `p-1` or
    `p`; `(X-1)Phi_p` is permitted exactly when there are fixed vectors. With
