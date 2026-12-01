@@ -25,7 +25,7 @@ H_m(X_t,\ZZ)/\mathrm{tors}\longrightarrow\CC,\qquad
 $$
 Indeed integration on cycles gives the de Rham comparison with singular cohomology, and evaluation on integral homology identifies $H^m(X_t,\CC)$ with this space of functionals. For a morphism $f\colon Y\to X_t$, the comparison respects pullback because $\int_\gamma f^*\Omega=\int_{f_*\gamma}\Omega$.
 
-In a local holomorphic frame $\omega_1(t),\ldots,\omega_p(t)$ of $F^m_t=H^{m,0}(X_t)$, the **period matrix** is
+In a local holomorphic frame $\omega_1(t),\ldots,\omega_p(t)$ of $F^m_t=H^{m,0}(X_t)$, the *period matrix* is
 $$
 \Pi(t)_{ji}=\int_{\Sigma_i(t)}\omega_j(t).
 $$
@@ -33,7 +33,7 @@ Its rows are the coordinates of these classes in the cohomology basis dual to th
 
 Transport on the universal cover $\widetilde M$ therefore gives a holomorphic map to $\Gr(p,H^m(X,\CC))$. For a polarized variation the full Hodge filtration gives the period map $\mathcal P\colon M\to\mathcal D/\Gamma$, where $\mathcal D$ classifies filtrations of the prescribed Hodge numbers satisfying the Hodge--Riemann relations and $\Gamma$ is the monodromy group (@def:transport-and-monodromy). The row space above records its top filtration piece.
 
-When $p=1$, as for a K3 surface, choose a local generator $\Omega_t$ of the Hodge line and put $\omega_i(t)=\int_{\Sigma_i(t)}\Omega_t$. The **projective period map** in a flat marking is
+When $p=1$, as for a K3 surface, choose a local generator $\Omega_t$ of the Hodge line and put $\omega_i(t)=\int_{\Sigma_i(t)}\Omega_t$. The *projective period map* in a flat marking is
 $$
 \omega\colon\widetilde M\to\PP(H^m(X,\CC)),\qquad
 \tilde t\longmapsto P_{X_t,\tilde t}=[\omega_0(t):\cdots:\omega_{k-1}(t)].
@@ -62,7 +62,7 @@ The monic minimal operator for this class is its *Picard--Fuchs operator*. Clear
 Continue a fundamental system of solutions around a positively oriented loop. At a regular singular point, Frobenius expansions do this locally by continuing $t^\alpha$ and $\log t$. The former acquires the factor $e^{2\pi i\alpha}$, and the latter acquires the summand $2\pi i$. Thus the indicial roots give the eigenvalues. The logarithmic terms determine additional entries of the continuation matrix. Identifying an integral lattice in the solution space requires comparison with periods of integral cycles [@Mor92, §1, pp. 3–5].
 :::
 
-::: {.construction #cons:integral-monodromy-by-periods title="Monodromy in an integral basis of cycles"}
+::: {.construction #cons:integral-monodromy-by-periods title="Monodromy in an integral basis of cycles" defines="integral monodromy from periods"}
 
 In the family of @cons:pf-from-jacobian, choose a basis $\omega_1,\ldots,\omega_n$ of the full degree-$m$ de Rham cohomology over $\CC(t)$. Fix a base point $t_0$ and a loop $\ell$ along which these classes are a frame. Transport an integral basis $\gamma_1,\ldots,\gamma_n$ of $H_m(X_{t_0},\ZZ)/\mathrm{tors}$ along $\ell$. Write
 $$
@@ -161,7 +161,7 @@ The second statement is @cor:pf-unipotent-monodromy(3) applied to the single Jor
 Fix a projection $x\colon C_t\to\PP^1$ of a family of smooth connected projective curves over a punctured disc. Suppose its degree is constant and its distinct branch values move without collision. A positive loop in the parameter traces a braid of branch values. Which braids lift to the reference cover? What determines the lift for the given family? From the lift, how can one compute an integral matrix on $H_1(C_{t_0},\ZZ)$ and its Jordan form over $\CC$, including for covers of degree greater than two?
 :::
 
-::: {.construction #cons:branch-braid-lift title="Lifting the braid with its action on the sheets"}
+::: {.construction #cons:branch-braid-lift title="Lifting the braid with its action on the sheets" defines="lift of a branch braid"}
 
 Write $C=C_{t_0}$, let $B\subset\PP^1$ be the branch set (including infinity if it is branched), and choose a base point $x_*$ away from the paths of the branch values. Number the $d$ points over $x_*$. Path lifting gives the permutation representation $\theta\colon\pi_1(\PP^1\setminus B,x_*)\to\mathfrak S_d$. An isotopy moving the branch values along the braid and fixing $x_*$ ends at a homeomorphism $h$ of $(\PP^1,B)$. A lift $\widetilde h$ that induces the permutation $\sigma$ over $x_*$ must satisfy
 $$

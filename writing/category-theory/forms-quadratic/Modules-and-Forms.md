@@ -2,56 +2,74 @@
 
 Fix a commutative ring $R$.
 
-::: {.definition #def:modules-over-ring title="Modules over a ring" defines="$A\text{-}\mathbf{Mod}$; right module; $(A,B)$-bimodule; ${}_A\mathbf{Bimod}_B$"}
-
-For a ring $A$, write $A\text{-}\mathbf{Mod}$ for the category of left $A$-modules.
-A right $A$-module is a left $A^{\opop}$-module.
-An $(A,B)$-bimodule therefore has forgetful functors
-$$
-A\text{-}\mathbf{Mod}\longleftarrow
-{}_A\mathbf{Bimod}_B\too
-B^{\opop}\text{-}\mathbf{Mod}.
-$$
-When $A$ is commutative (@def:operation-axioms), the identity $A=A^{\opop}$ identifies left and right $A$-module conventions.
-For a general ring, an equivalence (@def:equivalence-of-objects) between left and right module categories is additional data; it does not follow merely from notation.
+::: {.definition #def:modules-over-ring title="Left modules" defines="$A\text{-}\mathbf{Mod}$; left $A$-module"}
+For a ring $A$, a *left $A$-module* is an abelian group (@def:group) $M$ with an action $A\times M\to M$ satisfying the distributive laws in both variables, $(ab)x=a(bx)$, and $1x=x$. Write $A\text{-}\mathbf{Mod}$ for the category of these modules and action-preserving additive maps.
 :::
 
-::: {.definition #def:module-base-change title="Base change" defines="base change; $b_B$"}
-
-Let $\varphi\colon A\to B$ be a homomorphism of commutative (@def:operation-axioms) rings.
-Extension and restriction of scalars define an adjunction
-$$
-\adj{A\text{-}\mathbf{Mod}}{B\text{-}\mathbf{Mod}}
-{B\tensor_A-}{\Res_{\varphi}},
-\qquad B\tensor_A-\dashv\Res_{\varphi}.
-$$
-Let $W$ be an $A$-module and let $b\colon M\times M\to W$ be $A$-bilinear.
-Its base change is the $B$-bilinear map
-$$
-b_B\colon(B\tensor_AM)\times(B\tensor_AM)\too B\tensor_AW,
-\qquad
-b_B(c\tensor_A x,d\tensor_A y)=cd\tensor_A b(x,y),
-$$
-whose value module is $B\tensor_AW$.
-For $W=A$ the isomorphism (@def:isomorphism-of-objects) $B\tensor_AA\cong B$ rewrites this as $b_B(c\tensor_A x,d\tensor_A y)=cd\,\varphi(b(x,y))$.
+::: {.definition #def:right-module title="Right modules" defines="right module"}
+A *right $A$-module* is a left module over the opposite ring $A^{\opop}$ (@def:modules-over-ring).
 :::
+
+::: {.definition #def:bimodule title="Bimodules" defines="$(A,B)$-bimodule"}
+For rings $A,B$, an *$(A,B)$-bimodule* is a left $A$-module (@def:modules-over-ring) and right $B$-module (@def:right-module) on the same abelian group (@def:group), with $(ax)b=a(xb)$. Denote their category with maps linear for both actions by ${}_A\mathbf{Bimod}_B$.
+:::
+
+Forgetting one action yields $A\text{-}\mathbf{Mod}\longleftarrow{}_A\mathbf{Bimod}_B\too B^{\opop}\text{-}\mathbf{Mod}$. If $A$ is commutative (@def:operation-axioms), the identity $A=A^{\opop}$ identifies left and right module categories.
+
+::: {.definition #def:extension-of-scalars title="Extension of scalars" defines="extension of scalars"}
+Let $\varphi\colon A\to B$ be a homomorphism of commutative (@def:operation-axioms) rings. The *extension of scalars* is the functor $B\tensor_A-\colon A\text{-}\mathbf{Mod}\to B\text{-}\mathbf{Mod}$.
+:::
+
+::: {.proposition #prop:extension-restriction-adjunction title="Extension and restriction of scalars"}
+Extension of scalars (@def:extension-of-scalars) is left adjoint to restriction of scalars:
+$$
+\adj{A\text{-}\mathbf{Mod}}{B\text{-}\mathbf{Mod}}{B\tensor_A-}{\Res_{\varphi}}.
+$$
+:::
+
+::: {.proof}
+For $M\in A\text{-}\mathbf{Mod}$ and $N\in B\text{-}\mathbf{Mod}$, a $B$-linear map $g\colon B\tensor_A M\to N$ gives the $A$-linear map $m\mapsto g(1\tensor m)$ into $\Res_\varphi N$. Conversely an $A$-linear map $h\colon M\to\Res_\varphi N$ gives $b\tensor m\mapsto bh(m)$ by the balanced tensor-product property. The constructions are inverse and natural in $M,N$.
+:::
+
+::: {.definition #def:module-base-change title="Base change of a bilinear map" defines="base change of a bilinear map; $b_B$"}
+Let $\varphi\colon A\to B$ be a homomorphism of commutative rings and $b\colon M\tensor_A M\to W$ an $A$-linear map. The *base change* $b_B$ is the composite
+$$
+(B\tensor_A M)\tensor_B(B\tensor_A M)
+\xrightarrow{\ \sim\ }B\tensor_A(M\tensor_A M)
+\xrightarrow{B\tensor_A b}B\tensor_A W.
+$$
+The first map is the canonical tensor comparison for extension of scalars (@def:extension-of-scalars).
+:::
+
+On pure tensors the comparison sends $(c\tensor_A x)\tensor_B(d\tensor_A y)$ to $cd\tensor_A(x\tensor_A y)$. Thus $b_B(c\tensor_A x,d\tensor_A y)=cd\tensor_A b(x,y)$. For $W=A$, the isomorphism (@def:isomorphism-of-objects) $B\tensor_AA\cong B$ gives $cd\,\varphi(b(x,y))$.
 
 ## Module properties {#sec-module-properties}
 
-::: {.definition #def:module-subcategories title="Standard subcategories of modules" defines="finitely generated; projective module; free module; finitely generated projective; torsion module; torsion-free module"}
-The following isomorphism-invariant properties define replete (@def:subcategory) full subcategories of $R\text{-}\mathbf{Mod}$:
-
-- finitely generated: some $R^n\twoheadrightarrow M$ is surjective;
-
-- projective: $M$ is a direct summand of a free module;
-
-- free: $M\cong R^{(I)}$ for some set $I$;
-
-- finitely generated projective: both of the first two conditions hold.
-
-If $R$ is an integral domain, $M$ is *torsion* when every element is annihilated by a nonzero element of $R$, and *torsion-free* when multiplication by every nonzero element of $R$ is injective (@def:injective-map).
-Over a general ring, a torsion subcategory is used only after a torsion theory has been specified.
+::: {.definition #def:module-subcategories title="Finitely generated modules" defines="finitely generated"}
+An $R$-module $M$ is *finitely generated* if there is a surjective homomorphism $R^n\twoheadrightarrow M$ for some $n\geq0$.
 :::
+
+::: {.definition #def:free-module title="Free modules" defines="free module"}
+An $R$-module $M$ is *free* if $M\cong R^{(I)}$ for a set $I$.
+:::
+
+::: {.definition #def:projective-module title="Projective modules" defines="projective module"}
+An $R$-module $M$ is *projective* if it is a direct summand of a free module (@def:free-module).
+:::
+
+::: {.definition #def:finitely-generated-projective-module title="Finitely generated projective modules" defines="finitely generated projective"}
+An $R$-module is *finitely generated projective* if it is finitely generated (@def:module-subcategories) and projective (@def:projective-module).
+:::
+
+::: {.definition #def:torsion-module title="Torsion modules over an integral domain" defines="torsion module"}
+Suppose $R$ is an integral domain. An $R$-module is *torsion* if each of its elements is annihilated by some nonzero element of $R$.
+:::
+
+::: {.definition #def:torsion-free-module title="Torsion-free modules over an integral domain" defines="torsion-free module"}
+Suppose $R$ is an integral domain. An $R$-module is *torsion-free* if multiplication by each nonzero element of $R$ is injective (@def:injective-map).
+:::
+
+Each property is invariant under module isomorphisms and hence specifies a replete full subcategory (@def:subcategory). For a general ring, a torsion subcategory requires a specified torsion theory.
 
 ::: {.definition #def:based-module title="Bases" defines="basis; based module; $\operatorname{Bas}_I(M)$; $R\text{-}\mathbf{Mod}^{\mathrm{bas}}_I$; $U_{\mathrm{bas}}$"}
 
@@ -93,7 +111,7 @@ A basis is structure and not a property: two bases (@def:based-module) of one mo
 
 ::: {.definition #def:free-module-orientation title="Orientation of a free module" defines="$\det(M)$; orientation; orientation modulo $U$"}
 
-Let $R$ be a commutative (@def:operation-axioms) ring and let $M$ be a free (@def:module-subcategories) $R$-module of finite rank $n$.
+Let $R$ be a commutative (@def:operation-axioms) ring and let $M$ be a free (@def:free-module) $R$-module of finite rank $n$.
 The top exterior power $\det(M)\definedas\bigwedge^n M$ is a free $R$-module of rank $1$.
 An *orientation* of $M$ is an isomorphism (@def:isomorphism-of-objects) of $R$-modules
 $$

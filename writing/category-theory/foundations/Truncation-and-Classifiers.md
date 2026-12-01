@@ -15,7 +15,7 @@ Let $U\colon\mcs\to\mcc$ be a forgetful functor.
 - A general $U$ may forget stuff [@BS07, §2; @nlab:stuff_structure_property].
 
 Repleteness is separate from these conditions.
-If $U$ is fully faithful, then it induces an equivalence (@def:equivalence-of-objects) from $\mcs$ to its replete (@def:subcategory) full essential image in $\mcc$.
+If $U$ is fully faithful, then it induces an equivalence (@def:equivalence-of-objects) from $\mcs$ to its replete (@def:replete-subcategory) full essential image in $\mcc$.
 An isomorphism-invariant property $P$ of objects of $\mcc$ defines the replete full subcategory $\mcc_P$ spanned by the objects satisfying $P$.
 :::
 
@@ -62,7 +62,7 @@ The structured objects of $\mcd$ obtained from $U$ are given by the pseudo-pullb
 \mathcal D \arrow[r,"F"'] & \mathcal C
 \end{tikzcd}
 
-If $U$ is a replete (@def:subcategory) full inclusion, it is an isofibration, and the strict pullback (@def:pullback-square) presents this pseudo-pullback up to equivalence (@def:equivalence-of-objects) (@sec-pullback-cat).
+If $U$ is a replete (@def:replete-subcategory) full inclusion, it is an isofibration, and the strict pullback (@def:pullback-square) presents this pseudo-pullback up to equivalence (@def:equivalence-of-objects) (@sec-pullback-cat).
 Its objects are exactly the $D\in\mcd$ for which $F(D)$ satisfies the stated property.
 :::
 

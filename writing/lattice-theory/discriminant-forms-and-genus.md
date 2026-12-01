@@ -10,26 +10,26 @@ Write $A_L$ and $A_{L,q}$ for the bilinear and quadratic discriminant objects of
 
 Let $R$ be a commutative ring with identity.
 Any two bases (@def:based-module) of a free $R$-module have the same cardinality [@Hun74, Ch. IV, Cor. 2.12].
-This cardinality is the **rank** of the free module (@def:module-subcategories) [@Hun74, Ch. IV, Def. 2.8].
+This cardinality is the *rank* of the free module (@def:free-module) [@Hun74, Ch. IV, Def. 2.8].
 :::
 
 ::: {.definition #def:module-of-finite-length title="Module of finite length" defines="module of finite length; length of a module"}
 
-A module $M$ over a ring is **of finite length** if $M=0$ or $M$ admits a finite filtration $M=M_1\supset M_2\supset\cdots\supset M_r=0$ in which each quotient $M_i/M_{i+1}$ is simple, meaning nonzero with no submodules other than $0$ and itself.
-By the Jordan–Hölder theorem the number $r$ of steps of such a filtration is uniquely determined by $M$; it is the **length** of $M$ [@Lan05, Ch. III, §8].
+A module $M$ over a ring is *of finite length* if $M=0$ or $M$ admits a finite filtration $M=M_1\supset M_2\supset\cdots\supset M_r=0$ in which each quotient $M_i/M_{i+1}$ is simple, meaning nonzero with no submodules other than $0$ and itself.
+By the Jordan–Hölder theorem the number $r$ of steps of such a filtration is uniquely determined by $M$; it is the *length* of $M$ [@Lan05, Ch. III, §8].
 :::
 
 ::: {.definition #def:exponent-of-abelian-group title="Exponent of a finite abelian group" defines="exponent of a finite abelian group; exponent of a group"}
 
 Let $A$ be an abelian group (@def:group), written additively.
 A positive integer $m$ is an exponent of $A$ if $mx=0$ for every $x\in A$ [@Lan05, Ch. I, §4].
-For a finite abelian group $A$, the **exponent** of $A$ is the least positive integer $n$ with $na=0$ for every $a\in A$.
+For a finite abelian group $A$, the *exponent* of $A$ is the least positive integer $n$ with $na=0$ for every $a\in A$.
 :::
 
 ::: {.definition #def:split-short-exact-sequence title="Split short exact sequence" defines="split short exact sequence; split exact sequence"}
 
 Let $0\to A\xrightarrow{f}B\xrightarrow{g}C\to0$ be a short exact sequence (@def:exact-complex) of modules (@def:modules-over-ring).
-The sequence is **split** if there is a homomorphism $\varphi\colon C\to B$ with $g\circ\varphi=\mathrm{id}_C$.
+The sequence is *split* if there is a homomorphism $\varphi\colon C\to B$ with $g\circ\varphi=\mathrm{id}_C$.
 In that case $B=\operatorname{Im}f\oplus\operatorname{Im}\varphi$ and $B\cong A\oplus C$ [@Lan05, Ch. III, §3, Prop. 3.2].
 Equivalently, $B=f(A)\oplus C'$ for the submodule $C'=\operatorname{Im}\varphi\cong C$.
 :::
@@ -38,75 +38,75 @@ Equivalently, $B=f(A)\oplus C'$ for the submodule $C'=\operatorname{Im}\varphi\c
 
 Let $K$ be a field.
 The ring homomorphism $\mathbb Z\to K$, $n\mapsto n\cdot1$, has kernel (@def:kernel-cokernel) $n_0\mathbb Z$ for a unique integer $n_0\ge0$.
-The **characteristic** of $K$ is $n_0$: the least $n>0$ with $n\cdot1=0$ in $K$ if such $n$ exists, and $0$ otherwise.
+The *characteristic* of $K$ is $n_0$: the least $n>0$ with $n\cdot1=0$ in $K$ if such $n$ exists, and $0$ otherwise.
 It is $0$ or a prime number $p$ [@Lan05, Ch. II, §1].
 :::
 
 ::: {.definition #def:algebraically-closed-field title="Algebraically closed field" defines="algebraically closed field"}
 
-A field $k$ is **algebraically closed** if every polynomial in $k[X]$ of degree (@def:graded-object) $\ge1$ has a root in $k$ [@Lan05, Ch. IV, §1].
+A field $k$ is *algebraically closed* if every polynomial in $k[X]$ of degree (@def:degree-of-polynomial) $\ge1$ has a root in $k$ [@Lan05, Ch. IV, §1].
 :::
 
 ::: {.definition #def:degree-of-polynomial title="Degree of a polynomial" defines="degree of a polynomial"}
 
-For a nonzero polynomial $f=\sum_{i=0}^{n}a_iX^i$ with $a_n\ne0$, the **degree (@def:graded-object)** of $f$ is $n$, the largest exponent occurring in $f$ [@Lan05, Ch. II, §3].
+For a nonzero polynomial $f=\sum_{i=0}^{n}a_iX^i$ with $a_n\ne0$, the *degree* of $f$ is $n$, the largest exponent occurring in $f$ [@Lan05, Ch. II, §3].
 :::
 
 ::: {.definition #def:degree-of-field-extension title="Degree of a field extension" defines="degree of a field extension; $[E:F]$"}
 
-For an extension field $E$ of a field $F$, the **degree (@def:graded-object)** $[E:F]$ is the dimension of $E$ as a vector space over $F$, possibly infinite [@Lan05, Ch. V, §1].
+For an extension field $E$ of a field $F$, the *degree* $[E:F]$ is the dimension of $E$ as a vector space over $F$, possibly infinite [@Lan05, Ch. V, §1].
 :::
 
 ::: {.definition #def:primitive-root-of-unity title="Primitive root of unity" defines="primitive root of unity; primitive $m$-th root of unity; $m$-th root of unity"}
 
 Let $k$ be a field.
 An element $\zeta\in k$ with $\zeta^m=1$ for some integer $m\ge1$ is an $m$-th root of unity.
-If $m$ is not divisible by the characteristic of $k$ (@def:characteristic-of-field), the $m$-th roots of unity in an algebraic closure of $k$ form a cyclic group (@def:group) of order $m$, and a generator of it is a **primitive $m$-th root of unity**, that is, an $m$-th root of unity of exact (@def:exact-complex) multiplicative order $m$ [@Lan05, Ch. VI, §3].
+If $m$ is not divisible by the characteristic of $k$ (@def:characteristic-of-field), the $m$-th roots of unity in an algebraic closure of $k$ form a cyclic group (@def:group) of order $m$, and a generator of it is a *primitive $m$-th root of unity*, that is, an $m$-th root of unity of exact (@def:exact-complex) multiplicative order $m$ [@Lan05, Ch. VI, §3].
 :::
 
 ::: {.definition #def:maximal-real-subfield-cyclotomic title="Maximal real subfield of a cyclotomic field" defines="maximal real subfield of a cyclotomic field; maximal totally real subfield of a cyclotomic field; $K^+$"}
 
 Let $\zeta_n$ be a primitive $n$-th root of unity (@def:primitive-root-of-unity) in $\bC$ and let $K=\bQ(\zeta_n)$ be the cyclotomic field of $n$-th roots of unity.
 Complex conjugation restricts to the automorphism $\zeta_n\mapsto\zeta_n^{-1}$ of $K$.
-The subfield of real elements of $K$ is $K^+=\bQ(\zeta_n+\zeta_n^{-1})$, the **maximal real subfield** of $K$ [@DF04, §14.5, Exercise 7].
+The subfield of real elements of $K$ is $K^+=\bQ(\zeta_n+\zeta_n^{-1})$, the *maximal real subfield* of $K$ [@DF04, §14.5, Exercise 7].
 :::
 
 ::: {.definition #def:norm-element title="Norm element of a group ring" defines="norm element of a group ring; norm element"}
 
 Let $G$ be a finite group (@def:group).
-The **norm element** of the group ring $\bZ G$ is the sum $N=\sum_{g\in G}g$.
+The *norm element* of the group ring $\bZ G$ is the sum $N=\sum_{g\in G}g$.
 It is central in $\bZ G$ and satisfies $hN=N=Nh$ for every $h\in G$ [@Wei94, 6.1.8].
 :::
 
 ::: {.definition #def:nilpotency-index title="Index of nilpotency" defines="nilpotency index; index of nilpotency; nilpotent element"}
 
-An element $z$ of a ring is **nilpotent** if $z^t=0$ for some $t\ge1$.
-The **index of nilpotency** of $z$ is the smallest $t$ with $z^t=0$, so that $z^{t-1}\neq0$ [@Jac85, §4.4, exercises].
+An element $z$ of a ring is *nilpotent* if $z^t=0$ for some $t\ge1$.
+The *index of nilpotency* of $z$ is the smallest $t$ with $z^t=0$, so that $z^{t-1}\neq0$ [@Jac85, §4.4, exercises].
 For an endomorphism $N$ of a module, this is the least $t$ with $N^t=0$ in the ring of endomorphisms.
 :::
 
 ::: {.definition #def:minimal-prime-ideal title="Minimal prime ideal" defines="minimal prime ideal"}
 
-A prime ideal of a commutative (@def:operation-axioms) ring $A$ is a **minimal prime ideal** if it is a minimal element, for inclusion, of the set of prime ideals of $A$.
+A prime ideal of a commutative (@def:operation-axioms) ring $A$ is a *minimal prime ideal* if it is a minimal element, for inclusion, of the set of prime ideals of $A$.
 If $A\ne0$, this set has minimal elements [@AM18, Ch. 1, Ex. 8].
 :::
 
 ::: {.definition #def:integrally-closed-ring title="Integrally closed domain" defines="integrally closed ring; integrally closed domain"}
 
 An element of the field of fractions $K$ of an integral domain $A$ is integral over $A$ if it satisfies a monic polynomial with coefficients in $A$.
-The domain $A$ is **integrally closed** if every element of $K$ integral over $A$ lies in $A$ [@AM18, Ch. 5].
+The domain $A$ is *integrally closed* if every element of $K$ integral over $A$ lies in $A$ [@AM18, Ch. 5].
 :::
 
-::: {.definition #def:coble-discriminant-forms title="Length of a lattice" defines="length of a finite $\bZ$-module; minimal number of generators of a finite abelian group; $\ell(A)$; length of a lattice; $\ell(L)$"}
+::: {.definition #def:coble-discriminant-forms title="Discriminant generator length" defines="generator length; minimal number of generators of a finite abelian group; $\ell(A)$; discriminant generator length; $\ell(L)$"}
 
-For a finite $\bZ$-module $A$, let $\ell(A)$ be the minimal cardinality of a set of module generators of $A$ [@Nik80, §1.9].
-Define $\ell(L)\definedas\ell(A_L)$.
+For a finite $\bZ$-module $A$, its *generator length* $\ell(A)$ is the minimal cardinality of a set of module generators of $A$ [@Nik80, §1.9].
+The *discriminant generator length* of a lattice $L$ is $\ell(L)\definedas\ell(A_L)$. It is not the composition length of $A_L$ (@def:module-of-finite-length): for example, $\bZ/4\bZ$ has generator length $1$ and composition length $2$.
 :::
 
 ::: {.proposition #prop:discriminant-nondegenerate title="Nondegeneracy and polarization of discriminant forms"}
 
 The bilinear discriminant form (@def:discriminant) $A_L$ is nondegenerate (@def:polarization).
-For even (@def:form-axioms) $L$, the quadratic refinement $A_{L,q}$ has bilinearization given by postcomposition of $\bar{\beta}_L$ with
+For even (@def:even-bilinear-form) $L$, the quadratic refinement $A_{L,q}$ has bilinearization given by postcomposition of $\bar{\beta}_L$ with
 $$
 d_L\colon
 \tfrac1{N_b(L)}\bZ/\bZ
@@ -174,18 +174,18 @@ $$
 \too
 \mathbb A_{K,f}^{\times}/(\mathbb A_{K,f}^{\times})^2.
 $$
-For spinor genera the adelic spinor kernel is the kernel on the **special** orthogonal group, i.e. the intersection of the determinant-one subgroup with the full normalized spinor kernel:
+For spinor genera the adelic spinor kernel is the kernel on the *special* orthogonal group, i.e. the intersection of the determinant-one subgroup with the full normalized spinor kernel:
 $$
 \Theta_{\mathbb A_f}(V)
 \definedas
 \ker\left(\spinornorm_{\mathbb A_f}\big|_{\SO(V_{\mathbb A_f})}\right).
 $$
-Equivalently this is the kernel of the ordinary spinor norm on the special orthogonal group: a determinant-one local isometry is a product of an even number of reflections by Cartan--Dieudonné, so the factors $-1/2$ in the normalized reflection norms multiply to a square. In particular, $\Theta_{\mathbb A_f}(V)$ is normal in $\Orth(V_{\mathbb A_f})$, being the intersection of the kernels of two homomorphisms. The full normalized kernel of @def:spinor-norm is a different construction and must not replace this intersection. For the classical rational case see [Guillermo Mantilla-Soler, *The spinor genus of the integral trace*, arXiv:1306.3998v2, Definition 1.1(3), p. 3](https://arxiv.org/pdf/1306.3998#page=3).
+Equivalently this is the kernel of the ordinary spinor norm on the special orthogonal group: a determinant-one local isometry is a product of an even number of reflections by Cartan--Dieudonné, so the factors $-1/2$ in the normalized reflection norms multiply to a square. In particular, $\Theta_{\mathbb A_f}(V)$ is normal in $\Orth(V_{\mathbb A_f})$, being the intersection of the kernels of two homomorphisms. The full normalized kernel of @def:spinor-norm is a different construction and must not replace this intersection. For the classical rational case see [@Man15, Definition 1.1(3), p. 3].
 For $M\in\operatorname{Gen}(L)$, the integral local isometries of @def:genus give isometries of the rational spaces at all places. By Hasse--Minkowski ([Yihang Zhu, *Algebraic Number Theory (II)*, Theorem 3.3.1, p. 75](https://yhzhumath.github.io/ANT2.pdf)), identify $M\tensor_R K$ isometrically with $V$.
 Under this identification regard $M$ and $L$ as full lattices in $V$. Clearing denominators in both inclusions gives $0\ne a\in R$ with $aL\subset M\subset a^{-1}L$. At primes not dividing $a$ their completions agree. At every remaining prime use the $R_v$-linear isometry of @def:genus and extend scalars to $K_v$; at other primes use the identity. These maps form a finite adelic isometry $\alpha\in\Orth(V_{\mathbb A_f})$ satisfying
 $\alpha(\widehat L)=\widehat M$.
 Changing the rational identification of $M\tensor_RK$ with $V$ changes $\alpha$ on the left by an element of $\Orth(V)$.
-The lattices $L$ and $M$ lie in the same **spinor genus** exactly when
+The lattices $L$ and $M$ lie in the same *spinor genus* exactly when
 $$
 \alpha
 \in
@@ -253,13 +253,13 @@ For $R=\bZ$, every spinor genus (@def:spinor-genus-partition) of an indefinite (
 
 ::: {.proof}
 
-Apply Eichler's theorem for nondegenerate indefinite integral quadratic forms in at least three variables [@CS10, Ch. 15, Thm. 14]; see also [Mantilla-Soler, §1.2, p. 4](https://arxiv.org/pdf/1306.3998#page=4). Its ordinary spinor genus is defined using the special-orthogonal spinor kernel, as in @def:spinor-genus-partition, and the conclusion concerns ordinary integral isometry classes. The normalization of the reflection norms does not change their restriction to determinant-one isometries, as proved in that definition.
+Apply Eichler's theorem for nondegenerate indefinite integral quadratic forms in at least three variables [@CS10, Ch. 15, Thm. 14]; see also [@Man15, §1.2, p. 4]. Its ordinary spinor genus is defined using the special-orthogonal spinor kernel, as in @def:spinor-genus-partition, and the conclusion concerns ordinary integral isometry classes. The normalization of the reflection norms does not change their restriction to determinant-one isometries, as proved in that definition.
 :::
 ## Mass
 
 ::: {.definition #def:mass title="Mass of a lattice genus" defines="mass of a lattice genus; $m(L)$"}
 
-When the genus groupoid (@def:genus) $\operatorname{Gen}(L)$ is essentially finite in the sense of @def:groupoid-cardinality, its **mass** is the groupoid cardinality
+When the genus groupoid (@def:genus) $\operatorname{Gen}(L)$ is essentially finite in the sense of @def:groupoid-cardinality, its *mass* is the groupoid cardinality
 $m(L)\definedas\cardinality{\operatorname{Gen}(L)}$.
 :::
 ## Brown invariant and Milgram's formula
@@ -276,7 +276,7 @@ $$
 \exp\qty{\pi i\,q(x)}
 \in\mu_8.
 $$
-The **Brown invariant** $\operatorname{Br}(A,q)\in\bZ/8\bZ$ is defined by
+The *Brown invariant* $\operatorname{Br}(A,q)\in\bZ/8\bZ$ is defined by
 $$
 \gamma(A,q)
 =

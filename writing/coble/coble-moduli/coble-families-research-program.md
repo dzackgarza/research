@@ -9,7 +9,7 @@ tags:
 notes: |-
   Provenance: `/home/dzack/gitclones/diss/100-corpus/100-data/dzg-research/research-statements/canonical/my_research_statement/ResearchStatement.md`, section "Future Work / Coble surfaces with $1\leq n\leq 10$ boundary components".
   Not in the dissertation.
-  The table of the lattices $M = (10+n,\, 12-n,\, \delta)$ and their orthogonal complements $N = M^\perp$ is **already recorded** in [[coble-lattice-table|the Coble lattice table]], sourced from Cossec-Dolgachev-Liedtke, *Enriques Surfaces I*, Table 5.1, p. 553. This note records only the research program built on it, which is not recorded elsewhere.
+  The table of the lattices $M = (10+n,\, 12-n,\, \delta)$ and their orthogonal complements $N = M^\perp$ is **already recorded** in [the Coble lattice table](#sec-coble-lattice-table), sourced from Cossec-Dolgachev-Liedtke, *Enriques Surfaces I*, Table 5.1, p. 553. This note records only the research program built on it, which is not recorded elsewhere.
 ---
 
 # The research program for $F_{\Co,n}$, $2 \leq n \leq 10$ {#sec-coble-families-research-program}
@@ -48,7 +48,7 @@ For $n = 1$, the image under the period map (@def:period-map) is an open subset 
 The programme's organizing observation is that the lattices of @tbl-coble-lattices are the $g = 0$ row of Nikulin's triangle.
 This section derives that row from the existence theorem for even $2$-elementary lattices, so that the objects are the row's and not a transcription, and records what the derivation corrects.
 
-::: {.notation title="The triangle and its edge" defines="Nikulin triangle; $(r, a, \delta)$; $(t_+, t_-)$"}
+::: {.notation #not:the-triangle-and-its-edge title="The triangle and its edge" defines="Nikulin triangle; $(r, a, \delta)$; $(t_+, t_-)$"}
 
 For an even $2$-elementary lattice $S$ write $(r, a, \delta)$ for the rank, the generator length $a(S)$ of @def:p-elementary and the coparity $\delta_S$, and $(t_+, t_-)$ for its signature; thus $r = t_+ + t_-$.
 Nikulin's Theorem 3.6.2 [@Nik80, Thm. 3.6.2, printed pp. 144--145] gives the conditions for the existence of an even $2$-elementary lattice with prescribed $(\delta; t_+, t_-, a)$, and it determines the lattice up to isometry once $t_+ > 0$ and $t_- > 0$.
@@ -128,7 +128,7 @@ Consequently:
 ::: {.proof}
 
 The complement column of @tbl-coble-lattices is @prop:coble-table-invariants, namely $N_n = \latI_{2,10-n}(2)$ in the ten rows with $\delta = 1$, and $N_n = U(2)^{\oplus 2} = (U^{\oplus 2})(2)$ in the row $(18,4,0)$, whose negative index (@def:negative-index) is $10 - 8 = 2$.
-The lattice $\latI_{2,10-n}$ is odd unimodular of signature $(2, 10-n)$ and $U^{\oplus 2}$ is even (@def:form-axioms) unimodular of signature $(2,2)$, so in each row $N_n = B_n(2)$ with $B_n$ unimodular of that signature.
+The lattice $\latI_{2,10-n}$ is odd unimodular of signature $(2, 10-n)$ and $U^{\oplus 2}$ is even (@def:even-bilinear-form) unimodular of signature $(2,2)$, so in each row $N_n = B_n(2)$ with $B_n$ unimodular of that signature.
 
 (1) For a unimodular $B$ the dual of $T = B(2)$ is $\tfrac12 B$: the form of $T$ is $2b_B$, its inverse form is $\tfrac12 b_B^{-1}$, and in a basis (@def:based-module) of $B$ the matrix of $b_B^{-1}$ is unimodular; so
 $$
@@ -153,7 +153,7 @@ The conjecture was that the Baily--Borel boundaries of all ten families are comp
 So the conjecture is false as stated.
 The ten families, which are the ten values of $n$, fall into four classes, each named by its values of $n$:
 
-- $n = 1$: established --- its $0$-cusps and $1$-cusps for the stable group are @thm:coble-zero-cusp-count and @thm:plane-fibre, each of them a count of lattice orbits through @thm:coble-integral-lifting-fibre, and @conj:gamma-co-stable carries them to $\fco$.
+- $n = 1$: established --- its $0$-cusps and $1$-cusps for the stable group are @thm:coble-zero-cusp-count and @thm:plane-fibre, each of them a count of lattice orbits through @thm:coble-integral-lifting-fibre, and @rmk:gamma-co-stable carries them to $\fco$.
 - $n = 2, 3, 4, 5, 6$: unproved, because @lem:I29-plus-line-transitivity and @lem:cusp-vector-stabilizer-image are stated for $B = \latI_{2,9}$ alone, and no row of this chapter proves them for another $B_n$.
 - $n = 7$, $n = 8$ with $\delta = 1$, and $n = 9$: non-reflective (@thm:nonreflective-r-plus-a-22), so the $n = 1$ chamber technique does not apply to them.
 - $n = 9$ and $n = 10$: no boundary of the shape the comparison needs, by (3).

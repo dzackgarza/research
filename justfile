@@ -369,11 +369,11 @@ _lock:
 
 [doc("Development commits inspect staged source syntax only.")]
 test-commit:
-    @just -f ~/ai-review-ci/justfiles/sage.just -d . test-commit
+    @ai-review-ci local-check --scope staged
 
 [doc("No full-tree scan, test suite, or site deployment on the publication path.")]
 test-push:
-    @just -f ~/ai-review-ci/justfiles/sage.just -d . test-push
+    @ai-review-ci local-check --scope push
 
 [doc("Run the CI suites.")]
 test-ci:
@@ -488,3 +488,13 @@ sterk-link workspace=(justfile_directory() / "formalization/prove2me_workspace")
 sterk-check workspace=(justfile_directory() / "formalization/prove2me_workspace"):
     @formalization/sterk-enriques/verification/check_axioms.sh {{workspace}}
 
+[doc("Install or refresh the OpenMath OS worker tools.")]
+setup-openmath-os:
+    #!/usr/bin/env bash
+    set -euo pipefail
+    if [[ ! -e "$HOME/ai/.git" ]]; then
+        git clone --depth 1 --single-branch --branch main https://github.com/dzackgarza/ai.git "$HOME/ai"
+    else
+        git -C "$HOME/ai" pull --ff-only
+    fi
+    REPO="$HOME/ai" just -f "$HOME/ai/justfile" setup-openmath-os

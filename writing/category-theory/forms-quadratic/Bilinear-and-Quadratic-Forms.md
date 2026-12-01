@@ -26,7 +26,7 @@ $$
 $$
 is a presheaf.
 
-For $M\in R\text{-}\mathbf{Mod}$, let $\Gamma_R^2(M)$ be the quotient of the free (@def:module-subcategories) $R$-module on symbols $[x]$, $x\in M$, by the relations
+For $M\in R\text{-}\mathbf{Mod}$, let $\Gamma_R^2(M)$ be the quotient of the free (@def:free-module) $R$-module on symbols $[x]$, $x\in M$, by the relations
 $$
 \begin{aligned}
 [rx]&=r^2[x],\\
@@ -81,49 +81,46 @@ The category-of-elements presentations of $\mathcal B_{R,W}$ and $\mcq_{R,W}$ ar
 Kernel (@def:kernel-cokernel), cokernel (@def:kernel-cokernel), image, and exact-sequence notation below is always taken in the explicitly named form category.
 :::
 
-::: {.definition #def:form-axioms title="Symmetry, alternation, and evenness" defines="$U$; $\Delta_M$; $q_b$; $\tau$; symmetric form; skew-symmetric; alternating; even"}
-
-Let $U\colon R\text{-}\mathbf{Mod}\to\mathbf{Set}$ be the forgetful functor and let
+::: {.notation #not:form-diagonal title="Diagonal and switch of a bilinear form" defines="$U$; $\Delta_M$; $q_b$; $\tau$"}
+Let $U\colon R\text{-}\mathbf{Mod}\to\mathbf{Set}$ be the forgetful functor and let $M$ be an $R$-module. The natural diagonal of the underlying sets is
 $$
-\Delta_M\colon U(M)\too U(M\tensor_RM),
-\qquad
-x\longmapsto x\tensor x
+\Delta_M\colon U(M)\too U(M\tensor_R M),\qquad x\longmapsto x\tensor x.
 $$
-be the natural diagonal (@def:polarization-functors) of underlying sets (@def:concrete-category). For a bilinear map $b\colon M\tensor_RM\to W$, define
+For a bilinear map $b\colon M\tensor_R M\to W$, define
 $$
-q_b
-\definedas
-U(b)\circ\Delta_M\colon U(M)\too U(W).
+q_b\definedas U(b)\circ\Delta_M\colon U(M)\too U(W).
 $$
-Let
+The tensor-factor switch is
 $$
-\tau\colon M\tensor_RM\isoto M\tensor_RM,
-\qquad
-x\tensor y\longmapsto y\tensor x.
+\tau\colon M\tensor_R M\isoto M\tensor_R M,\qquad x\tensor y\longmapsto y\tensor x.
 $$
+:::
 
-- $b$ is **symmetric** when $b\circ\tau=b$.
+::: {.definition #def:form-axioms title="Symmetric bilinear forms" defines="symmetric form"}
+The form $b$ is *symmetric* if $b\circ\tau=b$, with $\tau$ as in @not:form-diagonal.
+:::
 
-- $b$ is **skew-symmetric** when $b\circ\tau=-b$.
+::: {.definition #def:skew-symmetric-form title="Skew-symmetric bilinear forms" defines="skew-symmetric form; skew-symmetric"}
+The form $b$ is *skew-symmetric* if $b\circ\tau=-b$ (@not:form-diagonal).
+:::
 
-- $b$ is **alternating** when $q_b=0$.
+::: {.definition #def:alternating-form title="Alternating bilinear forms" defines="alternating form; alternating"}
+The form $b$ is *alternating* if $q_b=0$ (@not:form-diagonal).
+:::
 
-- Let multiplication by $2$ have image factorization
-  $$
-  W\xrightarrow{2}W
-  =
-  W\twoheadrightarrow 2W\injects W.
-  $$
-  The form $b$ is **even** when there is a quadratic map $\widetilde q_b\in\operatorname{Quad}_{R,2W}(M)$ for which
-  $$
-  q_b
-  =
-  U(2W\injects W)\circ U(\widetilde q_b).
-  $$
+::: {.definition #def:even-bilinear-form title="Even bilinear forms" defines="even bilinear form"}
+Let $2W$ be the image of multiplication by $2$ on $W$. The form $b$ is *even* if $q_b$ (@not:form-diagonal) factors through a quadratic map $\widetilde q_b\in\operatorname{Quad}_{R,2W}(M)$:
+$$
+q_b=U(2W\injects W)\circ U(\widetilde q_b).
+$$
+:::
 
-Alternating forms are skew-symmetric.
-The converse holds when multiplication by $2$ on $W$ is a monomorphism.
-When multiplication by $2$ is an epimorphism, every bilinear form is even.
+::: {.proposition #prop:form-symmetry-relations title="Relations between alternation, skew-symmetry and evenness"}
+Every alternating form (@def:alternating-form) is skew-symmetric (@def:skew-symmetric-form). If multiplication by $2$ on $W$ is injective (@def:injective-map), every skew-symmetric form is alternating. If multiplication by $2$ on $W$ is surjective, every bilinear form is even (@def:even-bilinear-form).
+:::
+
+::: {.proof}
+For an alternating form, $0=q_b(x+y)-q_b(x)-q_b(y)=b(x,y)+b(y,x)$ by bilinearity. If $b$ is skew-symmetric, then $2b(x,x)=0$, hence $b(x,x)=0$ when multiplication by $2$ is injective. If $2W=W$, take $\widetilde q_b=q_b$; the diagonal of a bilinear form is quadratic since $q_b(rx)=r^2q_b(x)$ and its polarization is bilinear.
 :::
 
 ::: {.definition #def:polarization title="Adjoints, radicals, and nondegeneracy" defines="$b^\sharp$; ${}^\sharp b$; nondegenerate; perfect"}
@@ -158,18 +155,18 @@ $$
 \too\operatorname{corad}_{\mathrm R}(M)
 \too0.
 $$
-The form is **nondegenerate** exactly when
+The form is *nondegenerate* exactly when
 $$
 \radic_{\mathrm L}(M)=0=\radic_{\mathrm R}(M).
 $$
-It is **perfect** exactly when
+It is *perfect* exactly when
 $$
 \radic_{\mathrm L}(M)=\radic_{\mathrm R}(M)
 =\operatorname{corad}_{\mathrm L}(M)=\operatorname{corad}_{\mathrm R}(M)=0.
 $$
 
 If $b$ is symmetric, $b^\sharp={}^\sharp b$, so the two exact sequences are the same and the common radical and coradical are written $\radic(M)$ and $\operatorname{corad}(M)$.
-If $b$ is skew-symmetric (@def:form-axioms), ${}^\sharp b=-b^\sharp$; multiplication by $-1$ on $\Hom_R(M,W)$ induces the unique isomorphisms between the corresponding kernels and cokernels.
+If $b$ is skew-symmetric (@def:skew-symmetric-form), ${}^\sharp b=-b^\sharp$; multiplication by $-1$ on $\Hom_R(M,W)$ induces the unique isomorphisms between the corresponding kernels and cokernels.
 :::
 
 ::: {.definition #def:orthogonal-sum title="Orthogonal sum" defines="orthogonal sum"}
@@ -228,7 +225,7 @@ M
 =
 b(\iota(t),x).
 $$
-Define the **left orthogonal complement** \({}^{\perp_b}T\), the **right orthogonal complement** \(T^{\perp_b}\), and their coradicals (@def:two-witnesses) by the exact (@def:exact-complex) sequences
+Define the *left orthogonal complement* \({}^{\perp_b}T\), the *right orthogonal complement* \(T^{\perp_b}\), and their coradicals (@def:two-witnesses) by the exact (@def:exact-complex) sequences
 $$
 0
 \too
@@ -260,7 +257,7 @@ $$
 $$
 commuting with the four structure morphisms above.
 
-The subobject $\iota$ is **isotropic** when
+The subobject $\iota$ is *isotropic* when
 $$
 \iota^*b=0.
 $$
@@ -295,7 +292,7 @@ S\subseteq T^\perp
 \quad\Longleftrightarrow\quad
 T\subseteq S^\perp .
 $$
-Thus $(-)^\perp$ is an antitone Galois connection (@def:calculus-connection) of $\operatorname{Sub}(M)$ with itself, and
+Thus $(-)^\perp$ is an antitone Galois connection (@def:galois-connection) of $\operatorname{Sub}(M)$ with itself, and
 $$
 S\subseteq S^{\perp\perp},
 \qquad
@@ -337,7 +334,7 @@ B^{\mathrm{nd}}
 \definedas
 \coker_{\mathbf{BilMod}_R}(\rho_B).
 $$
-This defines the **nondegenerate-reduction endofunctor**
+This defines the *nondegenerate-reduction endofunctor*
 $$
 (-)^{\mathrm{nd}}\colon
 \mathbf{BilMod}_R
@@ -383,7 +380,7 @@ The argument needs nothing of $M$: for $m\in M$ the functional $t\mapsto b(m,\io
 
 ::: {.proposition #prop:gram-matrix-free-module title="Gram matrix"}
 
-Let $M$ be free (@def:module-subcategories) as an $R$-module on $E=\{e_i\}_{i\in I}$, and let $b$ be a bilinear form on $M$ with values in $R$.
+Let $M$ be free (@def:free-module) as an $R$-module on $E=\{e_i\}_{i\in I}$, and let $b$ be a bilinear form on $M$ with values in $R$.
 The *Gram matrix* of $b$ with respect to $E$ is the family $G_{ij}=b(e_i,e_j)$ indexed by $I\times I$.
 If $v=\Sum_i a_i e_i$ and $w=\Sum_j c_j e_j$, then
 $$
@@ -401,7 +398,7 @@ This is the standard bijection between forms and matrices on a free module [@MH7
 
 ::: {.proposition #prop:gram-congruence title="Congruence"}
 
-Let $M$ be free (@def:module-subcategories) with basis (@def:based-module) $e_1,\dots,e_n$ and Gram matrix $G=\bigl(b(e_i,e_j)\bigr)$ as in @prop:gram-matrix-free-module.
+Let $M$ be free (@def:free-module) with basis (@def:based-module) $e_1,\dots,e_n$ and Gram matrix $G=\bigl(b(e_i,e_j)\bigr)$ as in @prop:gram-matrix-free-module.
 Let $e'_1,\dots,e'_n$ be a second basis and let $P$ be the invertible matrix whose $j$-th column holds the coordinates of $e'_j$ in the basis $e$.
 Then the Gram matrix in the basis $e'$ is
 $$
@@ -454,7 +451,7 @@ Here $d_2A_{12}=(-2)(-1)=2=G_{12}$, whereas $d_1A_{12}=(-1)(-1)=1$, so only the 
 ::: {.definition #def:determinant-class title="The determinant" defines="$R^{\bullet}$; $(R^{\bullet})^{2}$; determinant class"}
 
 Write $R^{\bullet}$ for the group (@def:group) of units of $R$ and $(R^{\bullet})^{2}$ for the subgroup of squares of units.
-By @prop:gram-congruence the determinant of a Gram matrix changes by the square of a unit under change of basis (@def:based-module), so a perfect (@def:polarization) form on a free (@def:module-subcategories) module has a well-defined
+By @prop:gram-congruence the determinant of a Gram matrix changes by the square of a unit under change of basis (@def:based-module), so a perfect (@def:polarization) form on a free (@def:free-module) module has a well-defined
 $$
 \det(b)\in R^{\bullet}/(R^{\bullet})^{2},
 $$
@@ -464,8 +461,8 @@ Under orthogonal sum (@def:orthogonal-sum) the rank adds and the determinant mul
 
 ::: {.proposition #prop:alternating-gram title="Alternating forms in a basis"}
 
-Let $b$ be skew-symmetric (@def:form-axioms) on a free (@def:module-subcategories) module with basis (@def:based-module) $e_1,\dots,e_n$.
-Then $b$ is alternating (@def:form-axioms) if and only if $b(e_i,e_i)=0$ for every $i$.
+Let $b$ be skew-symmetric (@def:skew-symmetric-form) on a free (@def:free-module) module with basis (@def:based-module) $e_1,\dots,e_n$.
+Then $b$ is alternating (@def:alternating-form) if and only if $b(e_i,e_i)=0$ for every $i$.
 :::
 
 ::: {.proof}
@@ -488,7 +485,7 @@ Then $b(e_1,e_1)=b(e_2,e_2)=0$, and
 $$
 b(e_1+e_2,e_1+e_2)=b(e_1,e_1)+2\,b(e_1,e_2)+b(e_2,e_2)=2\neq0,
 $$
-so $b$ is not alternating (@def:form-axioms).
+so $b$ is not alternating (@def:alternating-form).
 The form $b$ is not skew-symmetric, because $b(e_2,e_1)=1\neq-1=-b(e_1,e_2)$.
 So @prop:alternating-gram fails without its skew-symmetry hypothesis.
 :::
@@ -519,14 +516,14 @@ $$
 after the symmetry isomorphism (@def:isomorphism-of-objects) carrying $(M\tensor_RN)^{\tensor2}$ to $M\tensor_RM\tensor_RN\tensor_RN$ [@MH73, I §5.1].
 For $W_M=W_N=R$ the value module is $R$.
 
-Call a form $\eps$-symmetric when $b(x,y)=\eps\,b(y,x)$, so that $1$-symmetric means symmetric and $(-1)$-symmetric means skew-symmetric (@def:form-axioms).
+Call a form $\eps$-symmetric when $b(x,y)=\eps\,b(y,x)$, so that $1$-symmetric means symmetric and $(-1)$-symmetric means skew-symmetric (@def:skew-symmetric-form).
 The tensor product of an $\eps$-symmetric and an $\eps'$-symmetric form is $\eps\eps'$-symmetric [@MH73, I §5.2].
-If both forms are perfect (@def:polarization) and both modules are finitely generated projective (@def:module-subcategories), the tensor product is perfect [@MH73, I §5.3].
+If both forms are perfect (@def:polarization) and both modules are finitely generated projective (@def:finitely-generated-projective-module), the tensor product is perfect [@MH73, I §5.3].
 :::
 
 ::: {.proposition #prop:tensor-gram title="Gram matrix and determinant of a tensor product"}
 
-If $M$ and $N$ are free (@def:module-subcategories) of ranks $m$ and $n$ with Gram matrices $G_M$ and $G_N$, the Gram matrix of $b_M\tensor_R b_N$ in the product basis (@def:based-module) is the Kronecker product $G_M\tensor_R G_N$, and
+If $M$ and $N$ are free (@def:free-module) of ranks $m$ and $n$ with Gram matrices $G_M$ and $G_N$, the Gram matrix of $b_M\tensor_R b_N$ in the product basis (@def:based-module) is the Kronecker product $G_M\tensor_R G_N$, and
 $$
 \det(b_M\tensor_R b_N)=\det(b_M)^{\,n}\det(b_N)^{\,m}.
 $$
@@ -540,7 +537,7 @@ The Gram matrix is the Kronecker product because $(b_M\tensor b_N)(e_i\tensor f_
 ::: {.definition #def:form-twist title="Twisting" defines="twist; $b(\lambda)$; $M(\lambda)$"}
 
 For $\lambda\in R$ the *twist* $b(\lambda)$ of $(M,b)$ is the form $\lambda b$ on the same module, written $M(\lambda)$.
-Its Gram matrix in a basis (@def:based-module) is $\lambda G$, its adjoint (@def:adjoint-morphism) maps are $\lambda\,b^{\sharp}$ and $\lambda\,{}^{\sharp}b$, and on a free (@def:module-subcategories) module of rank $n$
+Its Gram matrix in a basis (@def:based-module) is $\lambda G$, its adjoint (@def:adjoint-morphism) maps are $\lambda\,b^{\sharp}$ and $\lambda\,{}^{\sharp}b$, and on a free (@def:free-module) module of rank $n$
 $$
 \det\bigl(b(\lambda)\bigr)=\lambda^{\,n}\det(b).
 $$
@@ -558,7 +555,7 @@ Define
 $$
 \operatorname{sig}(V,b)\definedas(p,q,r),
 $$
-where $p$ and $q$ are the maximal (@def:signature) dimensions of positive- and negative-definite subspaces and
+where $p$ and $q$ are the maximal dimensions of positive- and negative-definite subspaces and
 $$
 r\definedas\dim_F\radic(V).
 $$
@@ -635,20 +632,32 @@ Root lattices are taken negative definite (@def:definiteness) here, so the forms
 
 ## Isotropy and Witt decomposition {#sec-witt}
 
-::: {.definition #def:hyperbolic-plane title="Rank one forms, the hyperbolic plane, and split forms" defines="$\langle u\rangle$; hyperbolic plane; $U$; split form"}
-
-For a unit $u\in R^{\bullet}$ write $\langle u\rangle$ for the free (@def:module-subcategories) module of rank $1$ on a generator $e$ with $b(e,e)=u$.
-Then $\langle u\rangle\cong\langle u'\rangle$ if and only if $u'=\alpha^{2}u$ for some $\alpha\in R^{\bullet}$ [@MH73, I §2.4].
-
-The *hyperbolic plane* $U$ over $R$ is the free module on $e,f$ with
-$$
-b(e,e)=b(f,f)=0,\qquad b(e,f)=b(f,e)=1,
-$$
-so its Gram matrix is $\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$, its form is perfect (@def:polarization) and even, and its signature (@def:signature) over an ordered field is $(1,1,0)$.
-
-A perfect symmetric form $b$ on $M$ is *split* if $M$ has a direct summand $N$ with $N=N^{\perp_b}$ [@MH73, I §6.1].
-Over a ring whose finitely generated projective (@def:module-subcategories) modules are free and in which $2$ is a unit, a split form is an orthogonal sum (@def:orthogonal-sum) of hyperbolic planes, which is @thm:metabolic-is-hyperbolic; this applies to a field of characteristic other than $2$.
+::: {.notation #not:rank-one-form title="Rank-one forms" defines="$\langle u\rangle$"}
+For a unit $u\in R^\times$, write $\langle u\rangle$ for the free module of rank $1$ with basis $e$ and bilinear form $b(e,e)=u$.
 :::
+
+::: {.proposition #prop:rank-one-isometries title="Isometry of rank-one forms"}
+For units $u,u'\in R^\times$, $\langle u\rangle\cong\langle u'\rangle$ if and only if $u'=\alpha^2u$ for some $\alpha\in R^\times$.
+:::
+
+::: {.proof}
+An isomorphism of the underlying rank-one free modules sends the basis of the second to $\alpha e$ in the first for a unit $\alpha$. It preserves the form precisely when $u'=b(\alpha e,\alpha e)=\alpha^2u$.
+:::
+
+::: {.definition #def:hyperbolic-plane title="The hyperbolic plane" defines="hyperbolic plane; $U$"}
+The *hyperbolic plane* $U$ over $R$ is the free module on $e,f$ with bilinear form
+$$
+b(e,e)=b(f,f)=0,\qquad b(e,f)=b(f,e)=1.
+$$
+:::
+
+Its Gram matrix $\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)$ has determinant $-1$, so the form is perfect (@def:polarization). It is even (@def:even-bilinear-form), since $b(xe+yf,xe+yf)=2xy$. Over an ordered field its eigenvalues are $1,-1$, giving signature $(1,1,0)$.
+
+::: {.definition #def:split-form title="Split forms" defines="split form"}
+A perfect symmetric form $b$ on $M$ is *split* if $M$ has a direct summand $N$ with $N=N^{\perp_b}$ [@MH73, I §6.1].
+:::
+
+Over a ring whose finitely generated projective modules are free and in which $2$ is a unit, a split form is an orthogonal sum of hyperbolic planes by @thm:metabolic-is-hyperbolic. This applies to a field of characteristic other than $2$.
 
 ::: {.definition #def:witt-index title="Witt index" defines="Witt index; $i(V)$"}
 
@@ -657,7 +666,7 @@ It satisfies
 $$
 0\leq i(V)\leq\tfrac12\dim V,
 $$
-with $i(V)=0$ exactly when the form is anisotropic and $i(V)=\tfrac12\dim V$ exactly when the form is split (@def:hyperbolic-plane) [@MH73, III §1.2].
+with $i(V)=0$ exactly when the form is anisotropic and $i(V)=\tfrac12\dim V$ exactly when the form is split (@def:split-form) [@MH73, III §1.2].
 :::
 
 ::: {.theorem #thm:witt-decomposition title="Witt decomposition"}
@@ -666,7 +675,7 @@ Every perfect (@def:polarization) symmetric form (@def:form-axioms) on a finite-
 $$
 V\cong S\perp A
 $$
-with $S$ split (@def:hyperbolic-plane) and $A$ anisotropic [@MH73, III §1.1], and $A$ is determined up to isomorphism (@def:isomorphism-of-objects) by the Witt class (@def:witt-class) of $V$ [@MH73, III §1.7].
+with $S$ split (@def:split-form) and $A$ anisotropic [@MH73, III §1.1], and $A$ is determined up to isomorphism (@def:isomorphism-of-objects) by the Witt class (@def:witt-class) of $V$ [@MH73, III §1.7].
 Here $\dim S=2\,i(V)$ and $\dim A=\dim V-2\,i(V)$.
 :::
 

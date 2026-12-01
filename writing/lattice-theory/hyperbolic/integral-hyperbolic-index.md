@@ -42,7 +42,7 @@ Tensor an orthogonal splitting (@def:lattice-split) with $\bQ$ and then $\bR$. T
 
 ::: {.proposition #prop:hyperbolic-radical-reduction title="Radical reduction"}
 
-Let $N=\operatorname{rad}(L)$. Over each of the three rings above, $N$ is saturated (@def:saturation), $L/N$ is free (@def:module-subcategories) and nondegenerate (@def:polarization), and
+Let $N=\operatorname{rad}(L)$. Over each of the three rings above, $N$ is saturated (@def:saturation), $L/N$ is free (@def:free-module) and nondegenerate (@def:polarization), and
 $$L\cong N\perp(L/N),\qquad h_R(L)=h_R(L/N).$$
 A splitting of $L/N$ lifts to a splitting of $L$ whose complement contains $N$.
 :::
@@ -67,7 +67,7 @@ In particular an isometric integral embedding $U_{\bZ}^{\perp r}\to L$ has primi
 
 ::: {.proof}
 
-Pairing (2) with any $e_j$ or $f_j$ gives zero. The difference $x-\pi_{S^\perp}(x)$ lies in $S$, and pairing an element of $S\cap S^\perp$ with $f_j$ and $e_j$ kills every coefficient. Thus $L=S\oplus S^\perp$, with vanishing cross pairing. The integral formula makes this a direct sum of integral modules, so the quotient by $S$ is free (@def:module-subcategories).
+Pairing (2) with any $e_j$ or $f_j$ gives zero. The difference $x-\pi_{S^\perp}(x)$ lies in $S$, and pairing an element of $S\cap S^\perp$ with $f_j$ and $e_j$ kills every coefficient. Thus $L=S\oplus S^\perp$, with vanishing cross pairing. The integral formula makes this a direct sum of integral modules, so the quotient by $S$ is free (@def:free-module).
 :::
 
 In selected bases, let $X$ have the hyperbolic columns, $X^TGX=H^{\oplus r}$. A *full* basis $Y$ of $\ker_R(X^TG)$ gives

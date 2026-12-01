@@ -43,11 +43,11 @@ Its real eigenvalue $3+2\sqrt2>1$ implies that $M$ has infinite order; therefore
 ::: {.definition #def:definite-minimum-shell title="Minimum, minimal vectors, and kissing number" defines="minimum; $\mu(L)$; minimal shell; $\operatorname{Min}(L)$; kissing number; $\tau(L)$"}
 
 Let $L$ be definite (@def:definiteness).
-The **minimum** is
+The *minimum* is
 $$
 \mu(L)\definedas\min_{0\neq x\in L}|x^2|.
 $$
-The **minimal shell** is
+The *minimal shell* is
 $$
 \operatorname{Min}(L)
 \definedas
@@ -56,7 +56,7 @@ L[\mu(L)],&L\text{ positive definite},\\
 L[-\mu(L)],&L\text{ negative definite},
 \end{cases}
 $$
-and the **kissing number** is
+and the *kissing number* is
 $$
 \tau(L)\definedas\cardinality{\operatorname{Min}(L)}.
 $$
@@ -66,7 +66,7 @@ $$
 
 Let $L$ be definite (@def:definiteness).
 For $v\in L_\bQ$, let $v^{\otimes2}\in\operatorname{Sym}^2_\bQ(L_\bQ)$ be the corresponding rank-one symmetric tensor.
-The lattice is **Voronoi-perfect** when
+The lattice is *Voronoi-perfect* when
 $$
 \spanof_\bQ
 \theset{v^{\otimes2}\st v\in\operatorname{Min}(L)}
@@ -79,14 +79,14 @@ Equivalently, the values of the quadratic form on the minimal shell (@def:defini
 ::: {.definition #def:regular-ternary-lattice title="Regular and spinor-regular ternary lattices" defines="regular ternary lattice; spinor regular"}
 
 Let $L$ be a positive-definite integral ternary lattice, and let $\mathfrak s_L$ be the spinor genus containing $[L]$ in the partition of @def:spinor-genus-partition.
-The lattice $L$ is **regular** when
+The lattice $L$ is *regular* when
 $$
 \bigcup_{[M]\in\operatorname{Gen}(L)}
 \theset{n\in\bZ_{>0}\st M[n]\neq\varnothing}
 =
 \theset{n\in\bZ_{>0}\st L[n]\neq\varnothing}.
 $$
-It is **spinor regular** when
+It is *spinor regular* when
 $$
 \bigcup_{[M]\in\mathfrak s_L}
 \theset{n\in\bZ_{>0}\st M[n]\neq\varnothing}

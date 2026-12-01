@@ -83,7 +83,7 @@ One defines $R(A_n)$ to consist of the roots $r_{i,j} \definedas e_i - e_j$ in $
 There are $n$ simple roots forming $\Phi(A_n)$, which can be chosen as $\alpha_i \definedas e_i - e_{i+1}$ for $1\leq i \leq n$.
 
 ##### Type $D$
- 
+
 For any lattice $L$, one can consider the lattice $dL\definedas \theset{d\cdot v\st v\in L}$, noting that this differs from the twist $L(d)$.
 In particular, $d\ZZ^n$ forms a lattice for any $n$, and one can produce interesting lattices by taking the kernels of *reduced augmentation* morphisms $\eps_d: L\to \ZZ \to \ZZ/d\ZZ$ given by $v\mapsto \Sum v_i\pmod{d\ZZ}$.
 In particular, for $L = \ZZ^n$, we define $\ZZ^n_{\ev} = \ker(\ZZ^n\mapsvia{\eps_2}\ZZ_2)$, which can be realized as
@@ -239,7 +239,7 @@ The following can be found in [@Mil58; @Ser73]: if $L$ is an even indefinite uni
 
 We conclude with the major classification theorems:
 
-::: {.theorem title="Classification of indefinite unimodular lattices"}
+::: {.theorem #thm:classification-of-indefinite-unimodular-lattices title="Classification of indefinite unimodular lattices"}
 Any indefinite unimodular lattice is determined up to isometry by its rank, index, and parity.
 The same is true for *definite* unimodular lattices $L$ with $\rank L \leq 8$.
 :::
@@ -251,7 +251,7 @@ The parity datum matters only for indefinite lattices of rank at least $8$: an e
 :::
 
 
-::: {.theorem title="Classification of small unimodular lattices"}
+::: {.theorem #thm:classification-of-small-unimodular-lattices title="Classification of small unimodular lattices"}
 Let $L$ be *any* unimodular integral lattice, definite or indefinite, with $\rank_{\ZZ} L \leq 4$.
 Then either
 

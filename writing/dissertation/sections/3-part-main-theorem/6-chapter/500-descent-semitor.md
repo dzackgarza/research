@@ -41,7 +41,7 @@ Normalization addresses exactly these three: it separates the branches of (1), s
 
 Let $\mathsf{P}: \fentwo \to \fttz$ denote the period map between the moduli stack of lattice-polarized K3 (or Enriques) surfaces and its image in the period domain, extended to suitable toroidal or semi-toric compactifications $\cpt{\fentwo} \to \cpt{\fttz}$ as established in @AEGS25. Both source and target are Deligne–Mumford stacks, locally of finite type over $\CC$.
 
-::: {.proposition}
+::: {.proposition #prop:500-descent-semitor-2}
 The non-normality of the scheme-theoretic image of $\cpt{\fentwo} \to \cpt{\fttz}$ (and in particular for the closures of Noether–Lefschetz loci) along the boundary $\Delta = \cpt{\fttz} \sm \fttz$ is a consequence of failures of separatedness and unramifiedness of the period map at points of $\Delta$, due to three mechanisms: (1) failure of injectivity of the period map at the boundary, (2) non-transversality of the intersection of irreducible components of $\Delta$, and (3) identifications arising from monodromy action.
 :::
 

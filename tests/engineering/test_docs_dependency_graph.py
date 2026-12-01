@@ -122,10 +122,10 @@ def test_findings_name_each_defect(tmp_path):
     _, findings, _ = run(tmp_path)
     by_kind = {f["kind"]: f for f in findings}
     assert sorted(f["kind"] for f in findings) == [
-        "cycle", "dangling", "missing-id", "orphan-proof", "parse-warning", "uncited-term", "uncited-term", "uncited-term",
+        "cycle", "dangling", "missing-id", "orphan-proof", "parse-warning", "uncited-term", "uncited-term", "uncited-term", "uncited-term", "uncited-term",
         "unlocated-citation", "unlocated-citation"]
     uses = [f for f in findings if f["kind"] == "uncited-term"]
-    assert {tuple(f["blocks"]) for f in uses} == {("lem:e", "def:a"), ("thm:c", "def:a"), ("rmk:d", "def:a")}
+    assert {tuple(f["blocks"]) for f in uses} == {("lem:e", "def:a"), ("thm:c", "def:a"), ("rmk:d", "def:a"), ("def:a", "def:a"), ("lem:b", "def:a")}
     assert all(f["detail"] == "round apple" and f["part"] == "statement" for f in uses)
     assert by_kind["dangling"] == {"kind": "dangling", "chapter": "three.md",
                                    "blocks": ["thm:c", "thm:missing"], "detail": ""}

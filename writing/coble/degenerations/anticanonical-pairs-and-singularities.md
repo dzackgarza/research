@@ -4,17 +4,17 @@
 
 ::: {.definition #def:anticanonical-pair defines="anticanonical pair; length of an anticanonical pair; labeled anticanonical pair"}
 
-An **anticanonical pair** $(V, D)$ consists of a smooth rational surface $V$ and a divisor $D\in\abs{-K_V}$ that is a reduced cycle of rational curves $D = \sum_{i=1}^r D_i$, with $i$ taken mod $r$, together with an orientation (@def:free-module-orientation) of $D$.
+An *anticanonical pair* $(V, D)$ consists of a smooth rational surface $V$ and a divisor $D\in\abs{-K_V}$ that is a reduced cycle of rational curves $D = \sum_{i=1}^r D_i$, with $i$ taken mod $r$, together with an orientation (@def:free-module-orientation) of $D$.
 For $r\geq 2$, each $D_i$ is a smooth rational curve, and $D_i$ meets $D_{i\pm1}$ transversally.
 For $r = 1$, $D = D_1$ is an irreducible nodal (@def:nodal-enriques-surface) curve.
-The integer $r = r(D)$ is the **length** of $D$.
-The pair is **labeled** if the components of $D$ are indexed as above [@Fri15, Sec. 1].
+The integer $r = r(D)$ is the *length* of $D$.
+The pair is *labeled* if the components of $D$ are indexed as above [@Fri15, Sec. 1].
 :::
 
 ::: {.definition #def:charge defines="charge; $Q(V,D)$"}
 
 Let $V$ be a smooth surface and let $D$ be a reduced effective cycle of rational curves on $V$, with $r(D)$ irreducible components.
-The **charge** of $(V, D)$ is
+The *charge* of $(V, D)$ is
 $$
 Q(V, D) \definedas 12 - D^2 - r(D)
 $$
@@ -100,13 +100,13 @@ $$
 ::: {.definition #def:discrepancy defines="discrepancy; $a(E, X, D)$; $\operatorname{discrep}(X, D)$"}
 
 Let $(X, D)$ be a normal pair with $K_X + D$ $\QQ$-Cartier, and let $f\colon Y \to X$ be a birational morphism from a normal variety $Y$.
-The **discrepancy** $a(E, X, D)$ of an $f$-exceptional prime divisor $E$ is defined by
+The *discrepancy* $a(E, X, D)$ of an $f$-exceptional prime divisor $E$ is defined by
 $$
 K_Y + D_Y = f^*(K_X + D) + \Sum_E a(E, X, D)\, E
 ,
 $$
 where $D_Y = f_*^{-1}D$ is the birational transform of $D$ [@KM98, Def. 2.25].
-The **discrepancy** of $(X, D)$ is
+The *discrepancy* of $(X, D)$ is
 $$
 \operatorname{discrep}(X, D) \definedas \inf_E \theset{a(E, X, D) \mid E \text{ is an exceptional divisor over } X}
 $$
@@ -118,15 +118,15 @@ $$
 With discrepancies as in @def:discrepancy, write $D = \Sum_i a_i D_i$ with distinct prime divisors $D_i$.
 The pair $(X, D)$ is
 
-- **terminal (@def:mmp-singularities)** if $\operatorname{discrep}(X, D) > 0$;
+- *terminal (@def:mmp-singularities)* if $\operatorname{discrep}(X, D) > 0$;
 
-- **canonical** if $\operatorname{discrep}(X, D) \geq 0$;
+- *canonical* if $\operatorname{discrep}(X, D) \geq 0$;
 
-- **Kawamata log terminal (klt)** if $\operatorname{discrep}(X, D) > -1$ and $\lfloor D\rfloor\leq0$;
+- *Kawamata log terminal (klt)* if $\operatorname{discrep}(X, D) > -1$ and $\lfloor D\rfloor\leq0$;
 
-- **purely log terminal (plt)** if $\operatorname{discrep}(X, D) > -1$;
+- *purely log terminal (plt)* if $\operatorname{discrep}(X, D) > -1$;
 
-- **log canonical (lc)** if $\operatorname{discrep}(X, D) \geq -1$
+- *log canonical (lc)* if $\operatorname{discrep}(X, D) \geq -1$
 
 [@KM98, Def. 2.34].
 :::
@@ -134,7 +134,7 @@ The pair $(X, D)$ is
 ::: {.definition #def:divisorial-log-terminal title="Divisorial log terminal pairs" defines="divisorial log terminal (dlt) pair"}
 
 Let $X$ be a normal variety and let $D = \Sum_i a_i D_i$ be a sum of distinct prime divisors with $0\leq a_i\leq1$, such that $m(K_X + D)$ is Cartier for some $m > 0$.
-The pair $(X, D)$ is **divisorial log terminal (@def:divisorial-log-terminal) (dlt)** if there is a closed subset (@def:closed-subset) $Z\subset X$ such that:
+The pair $(X, D)$ is *divisorial log terminal (@def:divisorial-log-terminal) (dlt)* if there is a closed subset (@def:closed-subset) $Z\subset X$ such that:
 
 1. $X\sm Z$ is smooth and $D|_{X\sm Z}$ is an snc divisor;
 
@@ -145,9 +145,9 @@ The pair $(X, D)$ is **divisorial log terminal (@def:divisorial-log-terminal) (d
 
 ::: {.definition #def:demi-normal-slc defines="demi-normal scheme; semi-log canonical (slc) pair"}
 
-- A scheme (@def:scheme-as-lrs) $X$ is **demi-normal** if it satisfies Serre's condition $S_2$ and each of its codimension-$1$ points is a regular (@def:regular-ternary-lattice) point or a node [@Kol23a, Def. 11.10].
+- A scheme (@def:scheme-as-lrs) $X$ is *demi-normal* if it satisfies Serre's condition $S_2$ and each of its codimension-$1$ points is a regular (@def:regular-ternary-lattice) point or a node [@Kol23a, Def. 11.10].
 
 - Let $X$ be demi-normal, with normalization $\pi\colon\bar X\to X$ and conductors $\Sigma\subset X$ and $\bar\Sigma\subset\bar X$.
   Let $D$ be an effective $\RR$-divisor on $X$ whose support contains no irreducible component of $\Sigma$, and let $\bar D$ be the divisorial part of $\pi^{-1}(D)$.
-  The pair $(X, D)$ is **semi-log canonical (slc)** if $K_X + D$ is $\RR$-Cartier and $(\bar X, \bar\Sigma + \bar D)$ is log canonical [@Kol23a, Def. 11.11].
+  The pair $(X, D)$ is *semi-log canonical (slc)* if $K_X + D$ is $\RR$-Cartier and $(\bar X, \bar\Sigma + \bar D)$ is log canonical [@Kol23a, Def. 11.11].
 :::

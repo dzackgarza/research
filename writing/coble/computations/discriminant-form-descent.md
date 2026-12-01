@@ -23,12 +23,12 @@ A counting problem about primitive isotropic vectors of an indefinite lattice is
 
 ::: {.definition #def:descent-class title="The descent class of a primitive vector" defines="descent class; $v^*$; isotropic class; $\mathcal C(L)$"}
 
-Let $L$ be an even (@def:form-axioms) nondegenerate (@def:polarization) lattice with discriminant group (@def:group) $A_L=L^\sharp/L$ and discriminant form $q_L$.
+Let $L$ be an even (@def:even-lattice) nondegenerate (@def:polarization) lattice with discriminant group (@def:group) $A_L=L^\sharp/L$ and discriminant form $q_L$.
 For a nonzero $v\in L$ the divisibility $\divisibility_L(v)$ of @def:lattice-divisibility is a positive integer, and
 $$
 v^* \definedas \frac{v}{\divisibility_L(v)} \in A_L
 $$
-is its **descent class**.
+is its *descent class*.
 Write
 $$
 \mathcal C(L) \definedas \theset{c \in A_L \st q_L(c) = 0}
@@ -80,7 +80,7 @@ An isometry $g$ preserves $L^\sharp$ and carries $X_\QQ$ to $(gX)_\QQ$, so it ca
 :::
 
 ::: {.theorem #thm:descent-double-coset title="The orbit fibre over one discriminant datum: the actual double cosets"}
-Let $L$ be even (@def:form-axioms) and nondegenerate (@def:polarization), and let $Q=\rho_{L,q}(\Orth(L))$. Fix an actual integral object $x$ of one of the kinds above—primitive (@def:primitive-embedding) vector, unoriented line, plane, or flag—and let $D(x)$ be its matching finite datum: a class for a vector, a cyclic subgroup for a line, an isotropic (@def:orthogonal-complement) subgroup for a plane, or a chain of isotropic subgroups for a flag. Choose the full integral orbit (@def:group-orbit) $\mathcal X=\Orth(L)\cdot x$, and put $D=D(x)$. Put
+Let $L$ be even (@def:even-bilinear-form) and nondegenerate (@def:polarization), and let $Q=\rho_{L,q}(\Orth(L))$. Fix an actual integral object $x$ of one of the kinds above—primitive (@def:primitive-embedding) vector, unoriented line, plane, or flag—and let $D(x)$ be its matching finite datum: a class for a vector, a cyclic subgroup for a line, an isotropic (@def:orthogonal-complement) subgroup for a plane, or a chain of isotropic subgroups for a flag. Choose the full integral orbit (@def:group-orbit) $\mathcal X=\Orth(L)\cdot x$, and put $D=D(x)$. Put
 $$ F=\Stab_Q(D),\qquad \mathcal G_D=\rho_{L,q}^{-1}(F). $$
 If the orbit-fibre $\mathcal F_{\mathcal X}(D)=\{y\in\mathcal X:D(y)=D\}$ is nonempty, then $\mathcal G_D$ acts transitively on it. Thus $\mathcal F_{\mathcal X}(D)$ is the single orbit $\mathcal G_D\cdot x$, even when several integral objects of this fixed type have the same finite datum.
 
@@ -116,6 +116,11 @@ The map $g\mapsto gx$ identifies $\mathcal X$ with $\Orth(L)/\Stab_{\Orth(L)}(x)
 With $\mathcal X$ as above, let $\mathcal R$ be a set of representatives of the $H=\rho_{L,q}(\Gamma)$-orbits on the finite data attained by $\mathcal X$. If $K\subseteq\Gamma$, the total number of $\Gamma$-orbits in $\mathcal X$ is the sum over $D\in\mathcal R$ of the double-coset counts in @thm:descent-double-coset. No surjectivity assumption on $\rho_{L,q}(\Gamma)$ is used. Surjectivity of $\rho_{L,q}$ on $\Orth(L)$ is used only to choose an integral lift of any desired $q\in Q$.
 :::
 
+::: {.proof}
+
+The data map is $\Gamma$-equivariant with the action through $H$. Its preimages of the distinct $H$-orbits are disjoint $\Gamma$-invariant subsets partitioning $\mathcal X$. Every $\Gamma$-orbit over an $H$-orbit meets the fibre over its chosen representative $D$, since the image $H$ acts transitively on that orbit. Two elements in the fibre are $\Gamma$-equivalent precisely when they are equivalent under the stabilizer of $D$ in $\Gamma$. Applying @thm:descent-double-coset in each fibre and summing gives the result.
+:::
+
 Here $S\leq F$, because $\Stab_{\Orth(L)}(x)$ preserves $D(x)$ by @lem:descent-subobject-data; the fibre over $D$ is one $\Gamma_D$-orbit exactly when $(H\cap F)S=F$. This is a transitivity criterion for the **fibre-preserving** subgroup $\Gamma_D$, not a claim that the full $\Gamma$ acts on the fixed fibre.
 
 ::: {.example #ex:proper-line-stabilizer-image title="Distinct discriminant-kernel orbits over the same divided class"}
@@ -142,7 +147,7 @@ In particular, if $\chi(\Gamma)=\{\pm1\}$, that orbit remains one orbit exactly 
 With the notation of @thm:descent-double-coset, the $\Gamma^+\cap\mathcal G_D$-orbits in the fixed-datum fibre $\mathcal G_D\cdot x$ are always computed by the unreduced double cosets
 $$ (\Gamma^+\cap\mathcal G_D)\bigl\backslash\mathcal G_D\bigl/\Stab_{\mathcal G_D}(x). $$
 The analogous index formula holds within each $\Gamma\cap\mathcal G_D$-orbit in that fibre. If $K=\ker\rho_{L,q}\subseteq\Gamma^+$, these double cosets reduce to $(H^+\cap F)\backslash F/S$ with $H^+=\rho_{L,q}(\Gamma^+)$. This simplification is not allowed merely because $K\subseteq\Gamma$: $\Gamma^+$ need not contain $K$.
-A sign refinement is indexed at the group that acts on the object and not at a larger one: @cor:sign-sensitive-splitting states the full-orbit and the fixed-datum cases separately, and @ex:sign-sensitive-splitting-u2 is a fibre on which the global index is two and the index at $\Gamma\cap\mathcal G_D$ is one.
+
 
 :::
 
@@ -153,6 +158,9 @@ The orbit map identifies $\Gamma x$ with $\Gamma/B_x$. Hence its $\Gamma^+$-orbi
 Apply this argument also to $\Gamma\cap\mathcal G_D$ and its normal spinor kernel $\Gamma^+\cap\mathcal G_D$. The unreduced fixed-fibre formula is @thm:descent-double-coset with $\Gamma^+$ substituted for $\Gamma$, since it is the fibre-preserving subgroup that acts on that fibre. Only when $K\subseteq\Gamma^+$ does the reduction of that theorem apply.
 
 :::
+
+A sign refinement is indexed at the group that acts on the object and not at a larger one: @cor:sign-sensitive-splitting states the full-orbit and the fixed-datum cases separately, and @ex:sign-sensitive-splitting-u2 is a fibre on which the global index is two and the index at $\Gamma\cap\mathcal G_D$ is one.
+
 
 ## Flags {#sec-descent-flags}
 
@@ -206,7 +214,7 @@ Thus a finite computation of the orbit graph needs complete full-orbit represent
 
 ::: {.lemma #lem:flag-datum-compatibility title="The datum of a flag is the chain of the data of its components"}
 
-Let $L$ be even (@def:form-axioms) and nondegenerate (@def:polarization), let $x=(\ell\subset P)$ be a flag with $\ell$ a primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) line and $P$ a primitive isotropic plane, and put
+Let $L$ be even (@def:even-bilinear-form) and nondegenerate (@def:polarization), let $x=(\ell\subset P)$ be a flag with $\ell$ a primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) line and $P$ a primitive isotropic plane, and put
 $$ C\definedas D(\ell)\leq A_L,\qquad J\definedas D(P)\leq A_L, $$
 so that $C$ is the *cyclic subgroup* generated by the class of $v/\divisibility_L(v)$, for a generator $v$ of $\ell$, and $J$ is the isotropic subgroup $\im(P_\QQ\cap L^\sharp\to A_L)$ of @sec-descent-fibre; the datum of the flag is the pair $D(x)=(C,J)$.
 Then $C\subseteq J$, both are isotropic, and for every $g\in\Orth(L)$
@@ -237,7 +245,7 @@ The computation for $\pi_P$ is the same with the roles exchanged, and the inject
 
 ::: {.lemma #lem:chain-stabilizer title="The group of a fixed chain, and the sets it acts on"}
 
-Let $L$ be even (@def:form-axioms) and nondegenerate (@def:polarization), $\Gamma\leq\Orth(L)$, $Q=\rho_{L,q}(\Orth(L))$, and let $(C,J)$ be a chain of isotropic (@def:orthogonal-complement) subgroups of $A_L$ with $C\subseteq J$.
+Let $L$ be even (@def:even-bilinear-form) and nondegenerate (@def:polarization), $\Gamma\leq\Orth(L)$, $Q=\rho_{L,q}(\Orth(L))$, and let $(C,J)$ be a chain of isotropic (@def:orthogonal-complement) subgroups of $A_L$ with $C\subseteq J$.
 Put
 $$ F_{C,J}\definedas\Stab_Q(C)\intersect\Stab_Q(J),\qquad \Gamma_{(C,J)}\definedas\Gamma\intersect\rho_{L,q}^{-1}\qty(F_{C,J}), $$
 and write
@@ -304,7 +312,7 @@ The last sentence applies this to $A=\Stab_{\Orth(L)}(P)$ and $B=\Stab_{\Orth(L)
 
 ::: {.proposition #prop:flag-incidence-bijection title="Flags over a plane orbit, and the bijection over a fixed chain"}
 
-Let $L$ be even (@def:form-axioms) and nondegenerate (@def:polarization), $\Gamma\leq\Orth(L)$, and $P$ a primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) plane with $J=D(P)$; let $\Pi_1(P)$ be the set of primitive isotropic lines contained in $P$, and for $C\leq J$ let $\Pi_1^C(P)\definedas\theset{\ell\in\Pi_1(P)\st D(\ell)=C}$; dually, for a primitive isotropic line $\ell$ with $C=D(\ell)$, let $\Pi_2(\ell)$ be the set of primitive isotropic planes containing $\ell$ and, for $J\geq C$, $\Pi_2^J(\ell)\definedas\theset{P\in\Pi_2(\ell)\st D(P)=J}$.
+Let $L$ be even (@def:even-bilinear-form) and nondegenerate (@def:polarization), $\Gamma\leq\Orth(L)$, and $P$ a primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) plane with $J=D(P)$; let $\Pi_1(P)$ be the set of primitive isotropic lines contained in $P$, and for $C\leq J$ let $\Pi_1^C(P)\definedas\theset{\ell\in\Pi_1(P)\st D(\ell)=C}$; dually, for a primitive isotropic line $\ell$ with $C=D(\ell)$, let $\Pi_2(\ell)$ be the set of primitive isotropic planes containing $\ell$ and, for $J\geq C$, $\Pi_2^J(\ell)\definedas\theset{P\in\Pi_2(\ell)\st D(P)=J}$.
 
 1. **Unrestricted.** The map
 $$ \Gamma\backslash\theset{\text{flags }(\ell\subset P')\st P'\in\Gamma P}\ \longrightarrow\ \Stab_\Gamma(P)\backslash\Pi_1(P),\qquad
@@ -403,7 +411,7 @@ $$
 for each of those objects. This proves the assertion for every individual $K$-orbit, independently of the description of its finite datum.
 
 To compare with @thm:cusp-lifting, the finite invariants of the $K$-orbits are $[v/2]$ for vectors or lines, $(J(P),s(P))$ for planes, and $(J(P),s(P),[v_\ell/2])$ for flags. In particular the raw subgroup $D(P)=J(P)$ is not that complete invariant, and neither is the raw chain $D(\ell\subset P)=(D(\ell),J(P))$. The eight-plane distinction in item b is not erased on imposing the spinor condition. Indeed, @lem:plane-stars identifies the eight $K$-orbits over $J$ with the eight stars: the stabilizer image of $P_0$ in $F$ is precisely the stabilizer of its star, and equivariance transports this fact to every plane. The fixed-raw-datum fibre is the union of those eight distinct orbits for each of $K$ and $\Gamma^+$, not a single orbit.
-Item d follows directly on the plane $P_0$. A primitive line of $P_0$ is represented by a primitive column $v\in\ZZ^2$, and its discriminant class is $v\bmod 2$, because $B$ is unimodular. For two primitive columns $v,w$ in the same nonzero parity class, choose second columns $v',w'$ with $\det(v,v')=\det(w,w')=1$. Their reductions satisfy $\det(\bar v,\bar w'-\bar v')=0$ over $\F_2$, so $\bar w'-\bar v'$ is a multiple of $\bar v=\bar w$. Subtracting the corresponding multiple of $w$ from $w'$ makes the two determinant-one matrices equal modulo $2$. Their quotient is a matrix $A\in SL_2(\ZZ)$ with $Av=w$ and $A\equiv I_2\pmod2$. Its integral Levi extension on $B$ is trivial modulo $2B$ and spinor-positive, the real extension lying in the image of the connected group $SL_2(\RR)$. Thus $\Stab_{\Gamma^+}(P_0)$ acts transitively on the primitive lines in each of the three nonzero parity classes. Conjugation by an integral isometry carrying $P_0$ to another plane gives the same assertion there, since $\Gamma^+$ is normal. The unrestricted flag assembly in @prop:flag-incidence-bijection then gives exactly one flag orbit for each plane orbit and each of its three nonzero line classes. Over a fixed raw chain $(\generators c,J)$ with $c\ne0$ in $J$ there are therefore eight flag orbits, one for each star of $J$; over $J$ there are twenty-four. This proves item d without assuming that the raw chain determines a flag orbit.
+Item d follows directly on the plane $P_0$. A primitive line of $P_0$ is represented by a primitive column $v\in\ZZ^2$, and its discriminant class is $v\bmod 2$, because $B$ is unimodular. For two primitive columns $v,w$ in the same nonzero parity class, choose second columns $v',w'$ with $\det(v,v')=\det(w,w')=1$. Their reductions satisfy $\det(\bar v,\bar w'-\bar v')=0$ over $\bF_2$, so $\bar w'-\bar v'$ is a multiple of $\bar v=\bar w$. Subtracting the corresponding multiple of $w$ from $w'$ makes the two determinant-one matrices equal modulo $2$. Their quotient is a matrix $A\in SL_2(\ZZ)$ with $Av=w$ and $A\equiv I_2\pmod2$. Its integral Levi extension on $B$ is trivial modulo $2B$ and spinor-positive, the real extension lying in the image of the connected group $SL_2(\RR)$. Thus $\Stab_{\Gamma^+}(P_0)$ acts transitively on the primitive lines in each of the three nonzero parity classes. Conjugation by an integral isometry carrying $P_0$ to another plane gives the same assertion there, since $\Gamma^+$ is normal. The unrestricted flag assembly in @prop:flag-incidence-bijection then gives exactly one flag orbit for each plane orbit and each of its three nonzero line classes. Over a fixed raw chain $(\generators c,J)$ with $c\ne0$ in $J$ there are therefore eight flag orbits, one for each star of $J$; over $J$ there are twenty-four. This proves item d without assuming that the raw chain determines a flag orbit.
 :::
 
 ## The stabilizer's discriminant image is a congruence quotient {#sec-descent-congruence}
@@ -416,7 +424,7 @@ Let $T_\Co=B(2)$ and let $G_\Co\leq\Orth(q_{T_\Co})$ be the finite image of @thm
 The kernel inclusion $\ker\rho_{T_\Co}\subseteq\Gamma$ is immediate from the definition of $\Gamma$, and with $\widetilde\Orth^+(T_\Co)\subseteq\ker\rho_{T_\Co}$ it gives the hypothesis $\widetilde\Orth^+(T_\Co)\subseteq\Gamma\subseteq\Orth(T_\Co)$ of @thm:cusp-lifting and of @thm:coble-integral-lifting-fibre; the discriminant image is $\rho_{T_\Co}(\Gamma)=G_\Co$. By @thm:cusp-lifting(2), the integral plane orbits are the $G_\Co$-orbits of pairs $(J,s)$ consisting of an order-$4$ isotropic subgroup and one of its eight stars (@def:plane-star); by @thm:cusp-lifting(3), the flag orbits are the $G_\Co$-orbits of triples $(J,s,c)$ with $0\neq c\in J$. The exact finite enumeration in `computations/reports/coble_gco_plane-orbits.py` and `computations/reports/coble_gco_plane-orbits-run.txt`, cited in the proof of @thm:cusp-lifting, gives respectively seven and thirteen orbits. The spinor-negative stabilizers (@def:group-orbit) constructed in @thm:cusp-lifting(4) show that neither orbit set splits upon intersection with $\Orth^+(T_\Co)$. This is @thm:coble-integral-lifting-fibre(1) at $\Gamma=\rho^{-1}(G_\Co)$, and its item 2 is the step that lets the count be read off the finite $G_\Co$-orbits: the integral stabilizer of a plane or of a flag realizes the whole finite stabilizer of its datum, so the double quotient of the fibre is one point per datum.
 :::
 
-The five orbits of $G_\Co$ on *undecorated* finite isotropic planes in @tbl-finite-plane-orbits are not five integral plane orbits: the integral fibre over each finite plane has eight star choices by @lem:plane-stars, and the arithmetic group acts on those choices. In particular the seven integral plane orbits above do not follow from the five-row table without this stabilizer-image calculation. These statements concern $\rho^{-1}(G_\Co)$, identified with $R_{\gent}$ in @prop:coble-cong-point-stabilizer, and not the geometric monodromy group $\Gamma_\Co$ (@def:gamma-co-groups); the theorem proves only $\Gamma_\Co(B)\subseteq\widetilde\Orth^+(T_\Co)$ on the labelled presentation (@thm:gamma-co-is-stable(1)); equality for $\Gamma_\Co$ is @conj:gamma-co-stable.
+The five orbits of $G_\Co$ on *undecorated* finite isotropic planes in @tbl-finite-plane-orbits are not five integral plane orbits: the integral fibre over each finite plane has eight star choices by @lem:plane-stars, and the arithmetic group acts on those choices. In particular the seven integral plane orbits above do not follow from the five-row table without this stabilizer-image calculation. These statements concern $\rho^{-1}(G_\Co)$, identified with $R_{\gent}$ in @prop:coble-cong-point-stabilizer, and not the geometric monodromy group $\Gamma_\Co$ (@def:gamma-co-groups); the theorem proves only $\Gamma_\Co(B)\subseteq\widetilde\Orth^+(T_\Co)$ on the labelled presentation (@thm:gamma-co-is-stable(1)); equality for $\Gamma_\Co$ is @rmk:gamma-co-stable.
 
 The exact finite action also determines which of the five plane types split into distinct integral plane orbits. Forgetting the star gives the following fibres:
 
@@ -612,7 +620,7 @@ is a well-defined group (@def:group) homomorphism, with kernel (@def:kernel-coke
 $$ \rho_L(\Stab_G(L))=\generators{\rho_L(g_1),\dots,\rho_L(g_r)}\leq\Orth(A_L); $$
 4. every lift $g_i$ is an integral self-isometry of $L$, so the endomorphism case of the discriminant morphism applies to $\restrictionof{g_i}{L}\colon L\to L$.
 
-If $L$ is even, the same assignment lands in $\Orth(A_{L,q})$: an isometry stabilizing $L$ preserves $\beta$ and hence the norm (@def:lattice-basic-invariants) of every element of $L^\sharp$, so it preserves the quadratic refinement $q_L$, and $\Phi_m$ is $\Phi_{m,q}$ followed by the forgetful monomorphism of @def:discriminant-rep.
+If $L$ is even, the same assignment lands in $\Orth(A_{L,q})$: an isometry stabilizing $L$ preserves $\beta$ and hence the norm (@not:lattice-basic-invariants) of every element of $L^\sharp$, so it preserves the quadratic refinement $q_L$, and $\Phi_m$ is $\Phi_{m,q}$ followed by the forgetful monomorphism of @def:discriminant-rep.
 :::
 
 ::: {.proof}
@@ -926,7 +934,7 @@ for its discriminant kernel (@def:mm-integral-spinor-data) and for the group of 
 
 ::: {.definition #def:graph-character title="Graph characters of congruence data" defines="$N_m$; graph character"}
 
-Assume $m\geq1$ with $mM\subseteq L$, so that $\pi_m$ of @def:stabilizer-congruence-data is defined, and put $N_m\definedas\bar K_m\intersect\Stab_G(L)$ for the congruence kernel (@def:kernel-cokernel) inside the stabilizer (@def:group-orbit). A group homomorphism $\chi\colon\Stab_G(L)\to C$, for a group $C$, is said here to **factor through the congruence data** at $m$ when $\chi(N_m)=\{1_C\}$. Equivalently it is constant on the cosets of $N_m$, or $\chi=\bar\chi\circ\pi_m$ on $\Stab_G(L)$ for a unique homomorphism $\bar\chi\colon\bar H_m\to C$, where $\bar H_m=\pi_m(\Stab_G(L))$. For the sign group $C=\{\pm1\}$ such a character is called a **graph character** of the data. The equivalences follow from the first isomorphism theorem, since $N_m$ is precisely the kernel of the restricted congruence representation.
+Assume $m\geq1$ with $mM\subseteq L$, so that $\pi_m$ of @def:stabilizer-congruence-data is defined, and put $N_m\definedas\bar K_m\intersect\Stab_G(L)$ for the congruence kernel (@def:kernel-cokernel) inside the stabilizer (@def:group-orbit). A group homomorphism $\chi\colon\Stab_G(L)\to C$, for a group $C$, is said here to *factor through the congruence data* at $m$ when $\chi(N_m)=\{1_C\}$. Equivalently it is constant on the cosets of $N_m$, or $\chi=\bar\chi\circ\pi_m$ on $\Stab_G(L)$ for a unique homomorphism $\bar\chi\colon\bar H_m\to C$, where $\bar H_m=\pi_m(\Stab_G(L))$. For the sign group $C=\{\pm1\}$ such a character is called a *graph character* of the data. The equivalences follow from the first isomorphism theorem, since $N_m$ is precisely the kernel of the restricted congruence representation.
 
 Two objects are involved here and they must not be confused. The element $\pi_m(g)$ of $\bar H_m$ is a group element; the vertex $\pi_m(g)\bar L_m$ is a point of the finite action on $M/mM$. For $g\in\Stab_G(L)$ one has $gL=L$, hence $\pi_m(g)\bar L_m=\overline{gL}_m=\bar L_m$: the vertex is the constant $\bar L_m$ on the whole stabilizer, a function of the vertex alone is constant there, and the vertex records only the subgroup $\bar H_m$ that fixes it. A graph character is a function of the group element $\pi_m(g)$, and its triviality on $N_m$ is a condition on that element.
 :::
@@ -1118,7 +1126,7 @@ The cardinality of $\chi(A)/\chi(B)$ is $[\chi(A):\chi(B)]$, where $\chi(B)\leq\
 
 ::: {.corollary #cor:sign-sensitive-splitting title="Sign-sensitive splitting of a full orbit and of a fixed-datum fibre"}
 
-Let $L$ be even (@def:form-axioms), let $\Gamma\leq\Orth(L)$ contain $\ker\rho_{L,q}$, and let $\beta$ be a character of $\theset{\pm1}^2$ with $\chi\definedas\beta\circ\epsilon$ surjective on $\Gamma$; put
+Let $L$ be even (@def:even-bilinear-form), let $\Gamma\leq\Orth(L)$ contain $\ker\rho_{L,q}$, and let $\beta$ be a character of $\theset{\pm1}^2$ with $\chi\definedas\beta\circ\epsilon$ surjective on $\Gamma$; put
 $$ \Gamma_1\definedas\ker\chi=\theset{g\in\Gamma\st\beta(\epsilon(g))=1}, $$
 of index two in $\Gamma$.
 
@@ -1154,7 +1162,7 @@ Item 3 is @ex:sign-sensitive-splitting-u2. Item 4: the description of $\Gamma_1$
 
 ::: {.example #ex:sign-sensitive-splitting-u2 title="A fibre whose global index is two and whose restricted index is one: $L=U(2)$"}
 
-Let $L=U(2)=\bZ e\oplus\bZ f$ with $\beta(e,f)=2$, so that $L$ is even (@def:form-axioms), of rank two and signature $(1,1)$.
+Let $L=U(2)=\bZ e\oplus\bZ f$ with $\beta(e,f)=2$, so that $L$ is even (@def:even-bilinear-form), of rank two and signature $(1,1)$.
 For $x=\tfrac a2e+\tfrac b2f$ one has $(x,e)=b$ and $(x,f)=a$, so $L^\sharp=\bZ\qty(\tfrac e2)\oplus\bZ\qty(\tfrac f2)$ and $A_L=(\bZ/2)^2$.
 With the quadratic form of @def:discriminant,
 $$ q_L\qty(\tfrac a2e+\tfrac b2f)=ab\bmod2\bZ,\qquad b_L\qty(\tfrac e2,\tfrac f2)=\tfrac12 , $$
@@ -1223,7 +1231,7 @@ The joint image here is not the product of its two projections: its projection t
 **The coarser congruence data need an integral group.** At $M=L$ the rational generator $g$ does not act: $g(e)=f/2\notin L=M$, so the group $G=\generators{g,\tau,\tau'}$ of the Schreier data above is not a subgroup of $\Orth(M)$ and $\pi_2$ is not defined on it. Take instead $\widehat G\definedas\generators{\tau,\tau',s_a}\leq\Orth(L)$, which contains $\sigma=\tau'\tau$ and preserves $M=L$. Then $e_2=\exp(A_L)=2$, so $m=2$ is admissible, and $N_2=\bar K_2\intersect\Stab_{\widehat G}(L)=\generators{s_a,s_b,\sigma}\cong(\bZ/2)^3$, where $s_b=\tau s_a\tau^{-1}$ negates $b$ and fixes the other basis vectors. Indeed, $\widehat G$ is the direct product of $\generators{\sigma}$ with the signed permutation group $\generators{s_a,s_b,\tau}$ on $\bZ a\oplus\bZ b$: the two sign changes commute, and the swap conjugates one to the other. Reduction modulo $2L$ kills all three sign changes but detects the permutation of $a,b$, so its kernel is exactly the displayed subgroup. The three involutions in the kernel commute and act on independent summands, hence generate $(\bZ/2)^3$. On $N_2$ the determinant is $-1$ at $s_a$ and the spinor norm is $-1$ at $\sigma$, so *both* signs fail to be graph characters of these data (@prop:joint-character-congruence(2)). At the original data $M$, $m=4$, $G=\generators{g,\tau,\tau'}$ the opposite happens: $N_4=1$, because $\tau-\id$ and $\tau'-\id$ both carry $a$ to $b-a\notin4M$, while $(\sigma-\id)(e)=-2e\notin4M$; these computations exclude every nonidentity element of $\Stab_G(L)=\theset{\id,\tau,\tau',\sigma}$ from $\bar K_4$, so *both* signs are graph characters there. The failure recorded by the table above is of a different kind, namely that the spinor sign is not a function of the discriminant component $\rho_{L,q}$, the elements $\tau$ and $\tau'$ sharing the class $\bar\tau$ and carrying opposite spinor norms. Whether a sign factors through the congruence representation and whether it factors through the discriminant image are two distinct questions, and this lattice separates their answers.
 :::
 
-::: {.remark}
+::: {.remark #rmk:discriminant-form-descent}
 
 At the Enriques lattice the sufficient condition of @thm:joint-double-coset(3) fails for the spinor refinement, although the hypothesis $E_L\subseteq\Gamma_1$ of the theorem itself does hold for the pair considered there. With $N=T_\En$ the element $\sigma_U=-\id_U\oplus\id_{U(2)}\oplus\id_{E_8(2)}$ is trivial modulo $2N$, hence lies in $\ker\rho_N$ by @cor:stabilizer-modulus at $m=2$, and has determinant $(-1)^2=1$ and spinor norm $-1$ (@prop:spinor-congruence-obstruction(2)); so $\Sigma_{\Orth(N)}(\kappa)$ contains $(1,-1)$ and the spinor sign is not a graph character at $T_\En$. For a group $\Gamma\leq\Orth(N)$ containing $\ker\rho_N$ — for instance $\Gamma_{\En,2}=\rho^{-1}(M)$ of @prop:sterk-group-identification(2) — the subgroup $\Gamma^+=\Gamma\intersect\Orth^+(N)$ therefore does not contain $\ker\rho_N$, and item 3 does not apply to the pair $(\Gamma,\Gamma^+)$. That pair does satisfy $E_N\subseteq\Gamma^+$, because $E_N\subseteq\ker\spinornorm_\bR$, so the joint formula of item 1 applies; and whether the ordinary discriminant count coincides with it at a given fibre is decided by the fixed-fibre criterion of item 4, whose mechanism is the one of @prop:descent-spinor-fibre: the missing sign is supplied by a spinor-negative element in the stabilizer of the point, and not by the congruence quotient.
 :::

@@ -72,7 +72,7 @@ f_*\Omega^2_{\mcx/S},
 $$
 a line bundle whose fiber is $H^{2,0}(X_s)=\CC\omega_s$.
 
-The **marked K3 functor** $F_{\Kthree}^{\mathrm{marked}}(S)$ has objects $(f,\eta)$ with $f\in F_{\Kthree}(S)$ and
+The *marked K3 functor* $F_{\Kthree}^{\mathrm{marked}}(S)$ has objects $(f,\eta)$ with $f\in F_{\Kthree}(S)$ and
 $$
 \eta\colon
 \qty{\bV_f,\beta_f}

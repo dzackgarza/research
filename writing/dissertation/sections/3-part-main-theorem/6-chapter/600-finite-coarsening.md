@@ -62,7 +62,7 @@ Therefore $\semifan{G}_k=\semifan{F}_k$ for all $k$, which proves the only-if di
 #### Maximality, Moduli, and Injectivity: Scheme-Theoretic Proof
 
 ::: {.definition title="{Maximality of Degenerations}" #def:maximality-degenerations}
-A degeneration $(X_0, \epsilon R_0)$ of K3 pairs is **maximal** if $X_0$ realizes the largest possible number of double curves among all degenerations with the same monodromy data.
+A degeneration $(X_0, \epsilon R_0)$ of K3 pairs is *maximal* if $X_0$ realizes the largest possible number of double curves among all degenerations with the same monodromy data.
 The analogous definition applies for Enriques degenerations $(Z_0, \epsilon R_{Z,0})$.
 This is the "maximal number of double curves" of [@AEGS25, proof of Thm. 5.9, printed p. 612], the notion in which the comparison below is made.
 :::

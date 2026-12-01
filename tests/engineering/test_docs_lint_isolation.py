@@ -25,7 +25,6 @@ def book(tmp_path):
     (writing / "coble" / "index.md").write_text("# Chapter\n\nChapter text.\n")
     (writing / "category-theory" / "index.md").write_text("# Other chapter\n\nOther text.\n")
 
-    # Use the real project-level hook configuration; only the book content is a fixture.
     config = (REPO / "writing/.book/_quarto.yml").read_text().split("\nbook:", 1)[0]
     (project / "_quarto.yml").write_text(config + """
 book:
@@ -45,14 +44,12 @@ custom-numbered-blocks:
     lua.mkdir(parents=True)
     shutil.copyfile(REPO / "writing/.book/_extensions/local/amsthm-refs/amsthm-refs.lua",
                     lua / "amsthm-refs.lua")
-    for name in ("copy-resources.sh", "dependency-graph.sh"):
+    for name in ("term-registry.sh", "copy-resources.sh", "dependency-graph.sh"):
         shutil.copy2(REPO / "writing/.assets" / name, writing / ".assets" / name)
-    for name in ("docs_check.py", "docs_figures.py", "docs_dependency_graph.py"):
+    for name in ("docs_check.py", "docs_figures.py", "docs_dependency_graph.py", "docs_terms.py"):
         (tmp_path / "scripts").mkdir(exist_ok=True)
         shutil.copyfile(REPO / "scripts" / name, tmp_path / "scripts" / name)
     (writing / ".assets/refs-web.bib").touch()
-    # The resource belongs to a different chapter and has no destination on a
-    # single-page render. A full render must still stage it.
     diagram = writing / "category-theory/lean"
     diagram.mkdir()
     (diagram / "category-graph.html").write_text("<html>Diagram</html>")
@@ -67,7 +64,6 @@ custom-numbered-blocks:
     (pandoc / "bib/references.bib").touch()
     (pandoc / "templates/css/mathjax-macros.html").touch()
     env = dict(os.environ, HOME=str(home), PANDOC_DIR=str(pandoc))
-    # Reuse the tool cache when isolating the user's Pandoc inputs.
     env["UV_CACHE_DIR"] = subprocess.check_output(["uv", "cache", "dir"], text=True).strip()
 
     site = project / "_site"
@@ -111,7 +107,6 @@ def test_docs_lint_failure_keeps_site_and_cleans_scratch(book):
 
 def test_full_render_still_runs_publication_hooks(book):
     project, env = book
-    # This fixture has no numbered blocks, so the render's registry is empty.
     (project / "._htmlbook_xref.json").write_text("{}")
     subprocess.run(
         ["just", "--justfile", str(REPO / "justfile"), "--working-directory",

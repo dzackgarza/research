@@ -33,13 +33,13 @@ Here a modification of $\pi$ is a degeneration $\pi'\colon X'\to\Delta$ with a b
 Let $T$ be the unipotent Picard--Lefschetz monodromy of a Kulikov model and let $N = \log T$ be the associated *log monodromy* operator, a nilpotent endomorphism.
 Depending on the nilpotency index (@def:nilpotency-index) of $N$, Kulikov models are classified into three types [@Kul77, Thm. II]:
 
-- **Type $\latI$** ($N = 0$): $\mcx_0$ is a smooth K3 surface.
+- *Type $\latI$* ($N = 0$): $\mcx_0$ is a smooth K3 surface.
 
-- **Type $\latII$** ($N^2 = 0$, $N \neq 0$): $\mcx_0 = V_1 + \cdots + V_n$ is a chain of surfaces glued along elliptic curves $V_i\cap V_{i+1}$.
+- *Type $\latII$* ($N^2 = 0$, $N \neq 0$): $\mcx_0 = V_1 + \cdots + V_n$ is a chain of surfaces glued along elliptic curves $V_i\cap V_{i+1}$.
   The ends $V_1$ and $V_n$ are rational surfaces and $V_2, \dots, V_{n-1}$ are elliptic ruled surfaces.
   The dual complex is an interval.
 
-- **Type $\mathrm{III}$** ($N^3 = 0$, $N^2 \neq 0$): $\mcx_0$ is a union of rational surfaces glued along rational curves, forming an anticanonical cycle on each component.
+- *Type $\mathrm{III}$* ($N^3 = 0$, $N^2 \neq 0$): $\mcx_0$ is a union of rational surfaces glued along rational curves, forming an anticanonical cycle on each component.
   The dual complex is a triangulation of the sphere (@def:spheres) $S^2$; with the integral affine structure of @def:singular_ias it is an $\ias$.
 :::
 

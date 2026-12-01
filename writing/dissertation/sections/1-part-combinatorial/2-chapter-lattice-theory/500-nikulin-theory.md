@@ -12,9 +12,9 @@ v &\mapsto (v, v)
 
 #### Scattone's Methods
 
-::: {.remark 
+::: {.remark
     title="Scattone's Method: Enumerating Boundary Components via Niemeier Lattices"
-    #rem:scattone-method-niemeier
+    #rmk:scattone-method-niemeier
 }
 To motivate the detailed study of primitive embeddings, we note that the method of @Sca87 provides a concrete arithmetic approach to enumerating $0$-cusps in the Baily–Borel compactification $\bbcpt{\ftd}$ of the moduli space of degree-$2d$ polarized K3 surfaces.
 
@@ -91,7 +91,7 @@ When $\ell(A) > \max_p \ell(A_p)$, the weak criterion is strictly more restricti
 
 #### Finiteness
 
-::: {.proposition
+::: {.proposition #prop:finiteness-of-embeddings-for-even-unimodular-lattices
   title="Finiteness of embeddings for even, unimodular lattices"
 }
 If $S$ and $L$ are even lattices and $L$ is unimodular, then $\Emb(S, L)$ is a finite set.
@@ -106,7 +106,7 @@ Since gen $(S)$ is a finite set, there are only finitely many isometry classes o
 
 #### Splitting
 
-::: {.remark title="Discriminant form and anti-isometry"}
+::: {.remark #rmk:discriminant-form-and-anti-isometry title="Discriminant form and anti-isometry"}
 The discriminant group $A_S = S^\vee/S$ of $S$ carries a finite quadratic form $q_S$.
 The structure of the orthogonal complement $T$ and the existence of an overlattice are governed by the existence of an **anti-isometry** between $(A_S, q_S)$ and $(A_T, -q_T)$.
 This anti-isometry encodes the gluing data for constructing $L$ as an overlattice of $S \oplus T$.
@@ -167,7 +167,7 @@ L\definedas S_{H} & \leftarrow H
 
 We apply this to the following:
 
-::: {.proposition}
+::: {.proposition #prop:500-nikulin-theory-2}
 Let $L$ be a unimodular lattice and $\iota: S \injects L$ be a primitively embedded sublattice.
 Then $|\disc{S}|=|\disc{T}|$, and if $S$ is unimodular, then $L \cong$ $S \oplus T$.
 :::
@@ -228,9 +228,9 @@ In particular, if $C_1 = C_2 = L$ is a fixed lattice, then $\phi_C\in\Orth(L)$ a
 
 The following is proved as [@AEGS25, Lem. 2.4]:
 
-::: {.proposition}
+::: {.proposition #prop:500-nikulin-theory-3}
 The following sequence of primitive embeddings is unique up to isometry: \begin{align*}
-\tilde \Psi: \ten \injects \tdp \injects \lkt 
+\tilde \Psi: \ten \injects \tdp \injects \lkt
 .\end{align*}
 :::
 
@@ -264,7 +264,7 @@ This follows from Nikulin's version of Witt's @thm:nik79-1-14-4:
 We conclude by the observations above.
 :::
 
-::: {.proposition}
+::: {.proposition #prop:500-nikulin-theory-4}
 The map $\tilde \Psi$ descends to a well-defined algebraic morphism on arithmetic quotients:
 $$
 \Psi: \fentwo = \halfpd{\ten}/\gent \to \fttz = \halfpd{\tdp}/\Orth(\tdp)
@@ -283,7 +283,7 @@ By [@Nik80, Thm. 3.6.3], the restrictions $\Orth(S)\to\Orth(A_S)$ and $\Orth(T) 
 By construction, $f_{T}$ and $f_{S}$ act identically on $A_S$ and $A_T$, and so lift to an isometry $f\in \Orth(L)$ preserving both $S$ and $T$.
 :::
 
-::: {.lemma 
+::: {.lemma
   title="[@AEGS25, Lemma 2.8]"
   #lem:fent-to-fttz-closed-immersion
 }

@@ -2,7 +2,7 @@
 
 Throughout, $R$ is a Dedekind domain with fraction field $K$, the main case being $R=\bZ$ and $K=\bQ$, and $L\in\mathbf{Lat}_R$ is a lattice as in @def:lattice.
 
-::: {.notation #def:lattice-basic-invariants title="Norm and norm shells" defines="norm; norm shell; $L[a]$"}
+::: {.notation #not:lattice-basic-invariants title="Norm and norm shells" defines="norm; norm shell; $L[a]$"}
 
 Let $L$ be an integral lattice.
 The *norm* of $v\in L$ is the value of the form at the diagonal (@def:polarization-functors), $\beta_L(v,v)$; the notation $q_L$ is reserved for the quadratic discriminant form of @def:discriminant.
@@ -13,20 +13,20 @@ $$
 When $L$ is even (@def:even-lattice) every norm is even, so $L[a]$ is empty for odd $a$.
 :::
 
-::: {.definition #def:odd-lattice title="Odd lattices" defines="odd lattice"}
+::: {.definition #def:odd-lattice title="Odd lattices" defines="odd lattice; plural|odd lattices; initial|Odd lattice"}
 
-An integral lattice $L$ is *odd* if it is not even (@def:even-lattice), that is, if some $v\in L$ has odd norm (@def:lattice-basic-invariants) $\beta_L(v,v)$ [@Nik80, §1.1; @CS10, Ch. 2, §2].
+An integral lattice $L$ is an @term:def:odd-lattice if it is not an @term:def:even-lattice, that is, if some $v\in L$ has odd norm (@not:lattice-basic-invariants) $\beta_L(v,v)$ [@Nik80, §1.1; @CS10, Ch. 2, §2].
 :::
 
 ::: {.definition #def:induced-integral-lattice-structure title="Induced integral lattice structure" defines="induced integral lattice structure; induced integral lattice"}
 
 Let $L$ be a lattice (@def:lattice), with form $\beta_L$ extended bilinearly to $L\otimes\bQ$, and let $M\subseteq L\otimes\bQ$ be a subgroup that is free of finite rank.
-If $\beta_L(M,M)\subseteq\bZ$, the restriction $\beta_L|_{M\times M}$ makes $M$ an integral lattice (@def:lattice), the **integral lattice structure induced** on $M$ by $L$.
+If $\beta_L(M,M)\subseteq\bZ$, the restriction $\beta_L|_{M\times M}$ makes $M$ an integral lattice (@def:lattice), the *integral lattice structure induced* on $M$ by $L$.
 :::
 
 ::: {.definition #def:sign-twist-equivalence title="Sign-twist equivalence of lattices" defines="sign-twist equivalence of lattices; sign-twist equivalence; sign twist"}
 
-Two lattices $L$ and $M$ are **sign-twist equivalent** if $L\cong M$ or $L\cong M(-1)$, where $M(-1)$ is the twist (@def:form-twist) of $M$ by $-1$.
+Two lattices $L$ and $M$ are *sign-twist equivalent* if $L\cong M$ or $L\cong M(-1)$, where $M(-1)$ is the twist (@def:form-twist) of $M$ by $-1$.
 :::
 
 ::: {.definition #def:lattice-divisibility title="Divisibility of a vector" defines="divisibility ideal; $I_v$; divisibility; $\divisibility_L(v)$"}
@@ -62,7 +62,7 @@ under the cokernel (@def:kernel-cokernel) morphism $\pi_L\colon L^\#\twoheadrigh
 
 ::: {.definition #def:orthonormal-basis title="Orthonormal bases" defines="orthonormal basis"}
 
-Let $V$ be a finite-dimensional real inner product space with norm (@def:lattice-basic-invariants) $\|v\|=\sqrt{\langle v,v\rangle}$.
+Let $V$ be a finite-dimensional real inner product space with norm (@not:lattice-basic-invariants) $\|v\|=\sqrt{\langle v,v\rangle}$.
 A basis (@def:based-module) $e_1,\ldots,e_n$ of $V$ is *orthonormal* if $\|e_i\|=1$ for all $i$ and $\langle e_i,e_j\rangle=0$ for $i\ne j$ [@Axl15, Ch. 6B].
 :::
 
@@ -74,7 +74,7 @@ $$
 \|T\|\definedas\sup_{x\in X,\ x\ne0}\frac{\|Tx\|}{\|x\|},
 $$
 which is the smallest $c$ with $\|Tx\|\le c\|x\|$ for all $x\in X$; it is finite exactly when $T$ is bounded [@Kre78, §2.7, (2)].
-For a positive definite lattice (@def:definiteness) the norm on its real span is $\|x\|=\sqrt{\beta(x,x)}$, the Euclidean norm of @def:lattice-basic-invariants.
+For a positive definite lattice (@def:definiteness) the norm on its real span is $\|x\|=\sqrt{\beta(x,x)}$, the Euclidean norm of @not:lattice-basic-invariants.
 :::
 
 ::: {.definition #def:isotropic-subspace title="Isotropic subspaces" defines="isotropic subspace; totally isotropic subspace; isotropic vector"}
@@ -128,7 +128,7 @@ The integers $m_i$ are the *exponents* of $W$ [@Hum90, §3.16; @Bou08, Ch. V, §
 ::: {.definition #def:even-odd-part-reflection-group title="Even and odd parts of a reflection group" defines="even part of a reflection group; odd part of a reflection group; even part; odd part"}
 
 Let $W$ be a finite reflection group (@def:reflection-group) acting on a real vector space.
-The *even part* $W^{+}$ is the kernel (@def:kernel-cokernel) of the determinant: the normal subgroup of index (@def:index) $2$ of elements of determinant $1$ (the rotation subgroup), which are the products of an even (@def:form-axioms) number of reflections [@Hum90, §2.12 and §5.2].
+The *even part* $W^{+}$ is the kernel (@def:kernel-cokernel) of the determinant: the normal subgroup of index (@def:index) $2$ of elements of determinant $1$ (the rotation subgroup), which are the products of an even (@def:even-bilinear-form) number of reflections [@Hum90, §2.12 and §5.2].
 The *odd part* is the complementary coset $W\setminus W^{+}$ of elements of determinant $-1$, the products of an odd number of reflections.
 :::
 
@@ -144,13 +144,13 @@ For a K3 surface (@def:k3-surface) the ample cone is that of @def:ample-cone.
 
 Let $M$ be a lattice of signature (@def:signature) $(1,t)$ and $X$ a K3 surface (@def:k3-surface).
 A *lattice polarization* of $X$ by $M$ is a primitive embedding $j\colon M\hookrightarrow\operatorname{Pic}(X)$ (@def:primitive-embedding); the pair $(X,j)$ is an *$M$-polarized K3 surface*.
-Let $C(M)^{+}$ be the set of vectors of $M$ in the positive cone (@not:reflection-groups-sign-convention) of $M$ that pair positively with a fixed set $\Delta(M)^{+}$ of positive roots, the vectors of norm (@def:lattice-basic-invariants) $-2$.
+Let $C(M)^{+}$ be the set of vectors of $M$ in the positive cone (@not:reflection-groups-sign-convention) of $M$ that pair positively with a fixed set $\Delta(M)^{+}$ of positive roots, the vectors of norm (@not:lattice-basic-invariants) $-2$.
 The polarization is *ample* when $j(C(M)^{+})$ contains an ample class [@Dol96, §1, Definition].
 :::
 
 ::: {.definition #def:polarization-vector title="Polarization vector" defines="polarization vector"}
 
 Let $X$ be a K3 surface (@def:k3-surface) with a polarization $L$, an ample line bundle that is primitive in $\operatorname{Pic}(X)$ and has degree (@def:graded-object) $2d=(L)^2$ [@Huy16, Ch. 2, Def. 4.1].
-The *polarization vector* is the class $h=c_1(L)\in\operatorname{Pic}(X)$, a vector of norm (@def:lattice-basic-invariants) $2d$ in the lattice $\operatorname{Pic}(X)$.
+The *polarization vector* is the class $h=c_1(L)\in\operatorname{Pic}(X)$, a vector of norm (@not:lattice-basic-invariants) $2d$ in the lattice $\operatorname{Pic}(X)$.
 For a rank one lattice polarization $j\colon\bZ\,h_0\hookrightarrow\operatorname{Pic}(X)$ (@def:lattice-polarization-k3) it is $j(h_0)$ [@Dol96, §1].
 :::

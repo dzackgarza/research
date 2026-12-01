@@ -1,0 +1,12 @@
+(1, 1, -1) Pell (3, 1) matrix [[1, 1], [1, 2]]
+(1, 0, -2) Pell (6, 2) matrix [[3, 4], [2, 3]]
+(2, 0, -1) Pell (6, 2) matrix [[3, 2], [4, 3]]
+(1, 2, -2) Pell (4, 1) matrix [[1, 2], [1, 3]]
+(2, 2, -1) Pell (4, 1) matrix [[1, 1], [2, 3]]
+minimal positive Pell second coordinate 5 (3, 1)
+minimal positive Pell second coordinate 8 (6, 2)
+minimal positive Pell second coordinate 12 (4, 1)
+content-two form normalized before applying the primitive Pell formula
+improper automorphism [[1, 1], [0, -1]]
+square-discriminant factor candidates: all four preserve q(x,y)=xy
+ALL EXACT CHECKS PASSED

@@ -114,7 +114,7 @@ A direct computation shows that the group $\generators{\Idp, \Ien, \Inik}$ is is
 For each such involution $I_\star$, we write $S_\star \definedas \lkt^{I_\star = 1}$ and $T_\star = \lkt^{I_\star = -1}$ for the invariant and co-invariant sublattices under the group actions $\generators{ I_\star } \actson \lkt$.
 Similarly direct computations yield the invariant and coinvariant sublattices shown in the table below,
 where the triples $(r, a, \delta)_{n_+}$ are the invariants shown by @Nik80 to classify 2-elementary lattices $T$ which admit a primitive embedding $T\injects \lkt$.
-Concretely, $r \definedas \rank_\ZZ(T)$ is the rank, $a$ is the *length* of $L$, which can be expressed as $\dim_{\FF_2}(A_T)$ where $A_T\definedas \dualof{T}/T$ is the *discriminant group* of $T$, the integer $\delta\in \theset{0, 1}$ is the *coparity*, and the subscript $n$ is used to track the rank of a maximal positive-definite sublattice, which can be used to recover the signature as $(n_+, r-n_+)$.
+Concretely, $r \definedas \rank_\ZZ(T)$ is the rank, $a$ is the *length* of $L$, which can be expressed as $\dim_{\bF_2}(A_T)$ where $A_T\definedas \dualof{T}/T$ is the *discriminant group* of $T$, the integer $\delta\in \theset{0, 1}$ is the *coparity*, and the subscript $n$ is used to track the rank of a maximal positive-definite sublattice, which can be used to recover the signature as $(n_+, r-n_+)$.
 
 | $L$ | Isometry Class | $\rank_\ZZ(L)$ | $\signature(L)$ | $(r,a,\delta)_n$ | $A_L$ |
 |---|---|---:|---|---|---|

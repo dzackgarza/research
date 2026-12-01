@@ -27,7 +27,7 @@ $$
 \colon X^3\too X.
 $$
 It is *commutative* if $\mu=\mu\circ\tau$, where $\tau(x,y)=(y,x)$.
-These are isomorphism-invariant properties of magmas and define replete (@def:subcategory) full subcategories of $\mathbf{Mag}$.
+These are isomorphism-invariant properties of magmas and define replete (@def:replete-subcategory) full subcategories of $\mathbf{Mag}$.
 :::
 
 ::: {.definition #def:semigroup-monoid title="Semigroups and monoids" defines="semigroup; monoid; monoid homomorphism"}
@@ -48,7 +48,7 @@ Thus the unit is a chosen datum, while the unit laws are conditions on the point
 
 A *classical group* (a *group*) is a group object (@def:group-object) of $\mathbf{Set}$ for its cartesian structure: a monoid (@def:semigroup-monoid) $(G,\mu,e)$ in $\mathbf{Set}$ with a map $\zeta\colon G\to G$ that satisfies the inverse axiom of @def:group-object.
 The inverse is unique and is preserved by every monoid homomorphism (@def:semigroup-monoid).
-Therefore $\mathbf{Grp}\to\mathbf{Mon}$ is fully faithful, with replete (@def:subcategory) essential image the monoids in which every element is invertible.
+Therefore $\mathbf{Grp}\to\mathbf{Mon}$ is fully faithful, with replete (@def:replete-subcategory) essential image the monoids in which every element is invertible.
 :::
 
 ## Commutative algebraic categories

@@ -3,7 +3,7 @@
 ::: {.definition #def:lattice-level title="Arithmetic level" defines="quadratic level; bilinear denominator; $N_q(L)$; $N_b(L)$"}
 
 Let $L$ be a nondegenerate (@def:polarization) integral lattice.
-Its **quadratic level** is
+Its *quadratic level* is
 $$
 N_q(L)
 \definedas
@@ -14,9 +14,9 @@ N\,\beta_{L_\bQ}(x,x)\in2\bZ
 \text{ for every }x\in L^\#
 }.
 $$
-Equivalently, after choosing an ordered basis (@def:based-module) with Gram matrix $G_L$, the matrix $N_q(L)G_L^{-1}$ is integral with even (@def:form-axioms) diagonal (@def:polarization-functors).
+Equivalently, after choosing an ordered basis (@def:based-module) with Gram matrix $G_L$, the matrix $N_q(L)G_L^{-1}$ is integral with even (@def:even-bilinear-form) diagonal (@def:polarization-functors).
 For even $L$, this is the level used in the theory of theta series [@Han13; @SSP99].
-Its **bilinear denominator** is the exponent of the finite group (@def:group) $L^\#/L$,
+Its *bilinear denominator* is the exponent of the finite group (@def:group) $L^\#/L$,
 $$
 N_b(L)\definedas\exp(L^\#/L),
 $$
@@ -29,7 +29,7 @@ $$
 ::: {.definition #def:modular-lattice-global title="$N$-modular lattices" defines="$N$-modular lattice"}
 
 Let $L$ be a nondegenerate (@def:polarization) integral lattice and $N>0$.
-The lattice is **$N$-modular** when there exists an isometry
+The lattice is *$N$-modular* when there exists an isometry
 $$
 \phi\colon L^\#(N)\isoto L.
 $$
@@ -45,7 +45,7 @@ $$
 \definedas
 \theset{p\text{ prime}\st p\mid2\disc{L}}.
 $$
-For every odd (@def:two-elementary-isotropic-types) prime $p\notin\Sigma_L$, the reduction
+For every odd prime $p\notin\Sigma_L$, the reduction
 $$
 L_{\bF_p}\definedas L\tensor_\bZ\bF_p
 $$
@@ -54,7 +54,7 @@ is nondegenerate.
 
 ::: {.definition #def:lattice-discriminant-character title="The discriminant quadratic character" defines="discriminant quadratic character; $\Delta_L$; $d_L$; $\chi_L$"}
 
-Let $L$ be a nondegenerate (@def:polarization) integral lattice of even (@def:form-axioms) rank $2m$.
+Let $L$ be a nondegenerate (@def:polarization) integral lattice of even (@def:even-bilinear-form) rank $2m$.
 Set
 $$
 \Delta_L\definedas(-1)^m\disc{L}.
@@ -71,7 +71,7 @@ using the Kronecker symbol.
 
 ::: {.proposition #prop:discriminant-character-finite-field title="Finite-field characterization"}
 
-Let $p$ be an odd (@def:two-elementary-isotropic-types) prime with
+Let $p$ be an odd prime with
 $$
 p\nmid2\disc{L}.
 $$
@@ -83,7 +83,7 @@ exactly when
 $$
 L_{\bF_p}\isoto H^{\perp m}
 $$
-is split (@def:hyperbolic-plane) [@CS10, Ch. 15].
+is split (@def:split-form) [@CS10, Ch. 15].
 :::
 
 ::: {.proof}
@@ -97,7 +97,7 @@ The quotient $\Delta_L/d_L$ is a rational square and $p\nmid d_L$, so this holds
 
 ::: {.proposition #prop:positive-lattice-theta-modularity title="Theta series of an even positive-definite lattice"}
 
-Let $L$ be an even (@def:form-axioms) positive-definite lattice of rank $2m$ and quadratic
+Let $L$ be an even (@def:even-lattice) positive-definite lattice of rank $2m$ and quadratic
 level (@def:lattice-level) $N=N_q(L)$. Its theta series is
 $$
 \Theta_L(\tau)

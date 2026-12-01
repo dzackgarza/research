@@ -1,6 +1,8 @@
 project:
   type: book
   output-dir: _site
+  pre-render:
+    - .assets/term-registry.sh
   post-render:
     - .assets/copy-resources.sh
     - .assets/dependency-graph.sh
@@ -77,6 +79,7 @@ book:
         - lattice-theory/arithmetic/eichler-transvections.md
         - lattice-theory/arithmetic/clifford-lifting-and-spinor-obstructions.md
         - lattice-theory/automorphism-lifting-through-a-gluing.md
+        - lattice-theory/arithmetic/primitive-vector-stabilizer-generators.md
         - lattice-theory/root-systems.md
         - lattice-theory/discriminant-forms-and-genus.md
         - lattice-theory/examples/standard-lattices.md

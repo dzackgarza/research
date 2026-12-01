@@ -1,5 +1,15 @@
 import { defineConfig } from "vite";
-export default defineConfig({
+import { fileURLToPath } from "node:url";
+
+export default defineConfig(({ mode }) => ({
+  resolve: {
+    alias: mode === "test-source"
+      ? [{
+          find: /^(\.\.\/\.\.\/|\/)dist\/spectral-sequence-viewer\.js$/,
+          replacement: fileURLToPath(new URL("./src/index.ts", import.meta.url)),
+        }]
+      : [],
+  },
   build: {
     lib: {
       entry: "src/index.ts",
@@ -7,4 +17,4 @@ export default defineConfig({
       fileName: () => "spectral-sequence-viewer.js",
     },
   },
-});
+}));

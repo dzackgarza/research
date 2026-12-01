@@ -1,6 +1,6 @@
 # The cusps of $D(T_\Co)/R$ over Sterk's cusps {#sec-cusps-over-sterk-cusps}
 
-This section proves statement B2 of the plan for $F_\Co$ [research#786, Part I §5; research#789]: the $0$- and the $1$-cusps of $D(T_\Co)/R$ are the $\gent$-orbits of pairs $(\ell,\alpha)$, an isotropic line or plane $\ell$ of $\ten$ together with a $(-2)$-vector $\alpha$ perpendicular to it, and they fibre over Sterk's cusps of $F_{\En,2}$ by forgetting $\alpha$. The fibre over Sterk's cusp $[e_k]$ is the set of $\Stab_{\gent}(e_k)$-orbits of $(-2)$-vectors perpendicular to $e_k$, where the stabilizer is that of the isotropic *line* $\ZZ e_k$. The smallest case of that computation, Sterk's cusp $2$, is carried out here: the $(-2)$-vectors perpendicular to its representative form a single $\Orth(K_{\eta_2})$-orbit. Every statement below names its group, and none of the counts is established as the count for $F_\Co$ or for $F_{\Co,2}$: the group of this page is $R = \bar\rho^{-1}(P)$, of index $67\,456$ in $\Orth(T_\Co)$, whereas $\fco$ is $\bD(T_\Co)/\Gamma_\Co$, only $\Gamma_\Co(B)\subseteq\widetilde\Orth^+(T_\Co)$ is proved on the labelled presentation, and both that equality and $\Gamma_\Co=\Gamma_\Co(B)$ are open (@thm:gamma-co-is-stable(1),(2), @conj:gamma-co-stable, research#797, item 6); the counts $527$ and $189\,720$ are those of the stable quotient $\bD(T_\Co)/\widetilde\Orth^+(T_\Co)$ (@thm:coble-zero-cusp-count(2), @thm:coble-plane-orbit-counts(2)), and for $\fco$ they hold only under the equality. The passage from the counts below to $F_{\Co,2} = \bD(T_\Co)/\Gamma_{\Co,2}$ would be @qst:coble-monodromy-equality, whose forward inclusion is @thm:coble-monodromy-versus-enriques(4), conditional on (U) of @lem:coble-family-identification; that equality is false (@prop:coble-monodromy-equality-false). What is proved is the containment $\Gamma_{\Co,2}\subseteq R\intersect\Orth^+(T_\Co)$ (@lem:d2-degree-two-base(3)), which makes each count below a lower bound for the corresponding count of $F_{\Co,2}$ and not an equality, the orbits of $R$ on these lattices being those of $R\intersect\Orth^+(T_\Co)$ (@rmk:coble-monodromy-counts); whether the counts of $F_{\Co,2}$ equal those below is open.
+For the restricted arithmetic group $R$ of @def:gamma-co-groups(4), statements B2 and B4 of research#786 (Part I) and research#789 are the correspondence of isotropic sublattices with Enriques cusp root orbits and the resulting incidence diagram. The boundary groups and labels of [@Ste91, §§4.2--4.4] are identified directly from the published conventions of [@AEGS25, Defs. 2.3, 2.5--2.7, 2.9 and Fig. 4, printed pp. 586--590] in @prop:b2-sterk-labels. The line fibres are computed from the discriminant-kernel action on $U\perp E_8(2)$; the plane fibres are computed from the action of the Enriques plane stabilizer on the eight root pairs in $D_8^*(2)$. These calculations do not use a Coble cusp-orbit count. All counts on this page are for $R$ or its positive subgroup (which has the same cusp and flag orbits by @thm:o2-positive-parabolic-families(1)). Transfer to the period quotient for the geometric monodromy group $\Gamma_{\Co,2}$ requires research#779; the proof here does not assume that identification.
 
 ## Setting
 
@@ -41,6 +41,28 @@ e,\qquad e',\qquad e'+f'+y_3,\qquad 2e'+f'+y_4,\qquad 2e+2f+y_4,
 $$
 with $y_3 = -(2\alpha_1+3\alpha_2+4\alpha_3+6\alpha_4+5\alpha_5+4\alpha_6+3\alpha_7+2\alpha_8)$ of square $-4$ and $y_4 = -(4\alpha_1+5\alpha_2+7\alpha_3+10\alpha_4+8\alpha_5+6\alpha_6+4\alpha_7+2\alpha_8)$ of square $-8$ [@Ste91, (4.2.3)], and are numbered $1,\dots,5$ in that order; the numbering and the vectors are those of @ex:sterk-isotropic-divisibilities. Throughout, $\Stab_{\gent}(e_k)$ denotes the stabilizer in $\gent$ of the line $\ZZ e_k$.
 
+::: {.proposition #prop:b2-sterk-labels title="The discriminant block types and the published Enriques cusp labels"}
+
+For $\ten=U\perp U(2)\perp E_8(2)$ and $\gent$ as in [@AEGS25, Defs. 2.3, 2.5--2.7, printed pp. 586--587], put $W=A_{U(2)}$, $E=A_{E_8(2)}$. Then
+$$
+\gent=\rho^{-1}(\Orth(W)\times\Orth(E)).
+$$
+The four types $A,B,C,D$ of nonzero singular classes of @ex:gco-finite-orbits correspond respectively to Sterk's labels $5,2,4,3$ in [@AEGS25, Fig. 4, printed p. 590]. The divisibility-one line orbit has label $1$. The five plane types $ABC,ACC,ADD,CCD,AAA$ have labels $245,45,35,34,55$ in that figure.
+
+:::
+
+::: {.proof}
+
+In the primitive eigensublattice gluing of the K3 lattice of [@AEGS25, Def. 2.3], the discriminant anti-isometry identifies the diagonal and anti-diagonal blocks: the two half-vectors of a corresponding diagonal and anti-diagonal pair add to an integral vector. In particular it identifies the hyperbolic blocks. By [@AEGS25, Defs. 2.5--2.6] the group $\gent$ is the restriction of the integral centralizer fixing the invariant polarization $h=e+f\in U(2)$.
+
+After dividing the invariant form by two, its lattice is $U\perp E_8$ and $h^\perp=\langle-2\rangle\perp E_8$. The norm-minus-two roots in this negative-definite complement form the two orthogonal irreducible root systems $A_1$ and $E_8$: both summands are even, and a vector nonzero in both has square at most $-4$. Their spans are preserved by any isometry fixing $h$, because the root components have different ranks and the roots of $E_8$ span it. Hence the isometry preserves $E_8$ and $U$, and on $U$ is the identity or the swap of its two isotropic basis vectors. Conversely these isometries and every isometry of $E_8$ fix the polarization. The swap induces the full orthogonal group of $W$, and $W(E_8)$ surjects onto $\Orth(E)$ by @lem:weyl-E8-mod-two. The gluing criterion [@Nik80, Cor. 1.5.2] now gives the asserted preimage, with no use of a larger period group.
+
+The integral line classification @thm:sterk-line-fibres and the integral plane classification @thm:enriques-integral-plane-stabilizers(2), applied to this preimage, identify the line and plane orbits with the finite block orbits of @ex:gco-finite-orbits and @prop:ten-plane-classes. Those finite classifications use the orthogonal action on $W\perp E$, not an ambient Coble orbit enumeration. A plane with a divisibility-one vector has $D(\Pi)$ of order two and meets exactly that line orbit and the orbit of its nonzero discriminant class. All other planes have $D(\Pi)$ of order four; their three nonzero classes are the classes of their primitive lines, by @prop:ten-plane-classes(3). Thus exactly one plane type ($AAA$) meets only one line orbit. By [@AEGS25, Not. 3.1 and Fig. 4, printed p. 590] that plane has label $55$, so $A$ has label $5$. The divisibility-one line is the double-oval cusp of the unpolarized quotient (compare Figs. 3 and 4, printed pp. 589--590), hence has label $1$.
+
+For a primitive isotropic vector of divisibility two in $\ten$, its coordinates in the unimodular $U$ are even. Under the primitive embedding in $T_{\mathrm{dP}}$ of [@AEGS25, Def. 2.3 and Lem. 2.4, printed p. 586], its $E_8(2)$ component $y$ is sent to the anti-diagonal $(y_0,-y_0)$ with $y_0\in E_8$. Its divisibility in $T_{\mathrm{dP}}$ is two exactly when $y_0\in2E_8$: the remaining pairings are even and $E_8$ is unimodular, and the image is primitive in the $2$-elementary lattice. This condition is precisely type $B$. By [@AEGS25, §3.1 and Lem. 3.2, Figs. 2 and 4, printed pp. 589--590] the label $2$ is the unique Enriques zero-cusp mapping to the divisibility-two K3 zero-cusp. Consequently $B$ has label $2$. Among the planes without a divisibility-one vector the sole type meeting $B$ is $ABC$, and the sole plane at label $2$ not containing label $1$ is $245$. Hence $C$ has label $4$ and the remaining type $D$ has label $3$. The plane labels follow from their three class types.
+
+:::
+
 ## Primitivity
 
 ::: {.lemma #lem:primitivity-tco-in-ten title="A vector primitive in $T_\Co$ is primitive in $\ten$"}
@@ -51,7 +73,7 @@ If $v\in T_\Co$ is primitive (@def:primitive-embedding) in $T_\Co$, it is primit
 Suppose $v = mw$ with $w\in\ten$ and $m>1$. Since $v\in T_\Co = \delta^{\perp\ten}$, $0 = v\cdot\delta = m\,(w\cdot\delta)$, hence $w\cdot\delta = 0$ and $w\in\delta^{\perp\ten} = T_\Co$. So $v$ is not primitive in $T_\Co$.
 :::
 
-Consequently a primitive isotropic line or plane of $T_\Co$ is a primitive isotropic line or plane of $\ten$. Together with the fact that every $r\in R$ is the restriction of an element of $\Stab_{\gent}(\delta)$ (@prop:gamma-co-images(3)), this makes the forgetful map on cusps below well defined; a $\gent$-orbit of lines or planes of $\ten$ need not however preserve $\delta^{\perp}=T_\Co$, and none of the arguments below uses such a statement.
+More generally $T_\Co$ is saturated in $\ten$: if $mw\in T_\Co$ for $0\ne m\in\ZZ$ and $w\in\ten$, then $(w,\delta)=0$. Saturation is transitive, so every primitive isotropic line or plane of $T_\Co$ is primitive in $\ten$. Together with the fact that every $r\in R$ is the restriction of an element of $\Stab_{\gent}(\delta)$ (@prop:gamma-co-images(3)), this makes the forgetful map on cusps below well defined; a $\gent$-orbit of lines or planes of $\ten$ need not however preserve $\delta^{\perp}=T_\Co$, and none of the arguments below uses such a statement.
 
 ## The correspondence
 
@@ -81,7 +103,7 @@ $(2)$ Let $\mathcal Y_k$ be the set of primitive isotropic lines $\ell\subset T_
 $$
 \Psi_k\colon\tilde Y_k\longrightarrow L_k\definedas\{\alpha\in\ten : \alpha^2 = -2,\ \alpha\perp e_k\},\qquad \gamma\longmapsto \gamma^{-1}\delta .
 $$
-The target (@def:globular-boundary) is right: $(\gamma^{-1}\delta)\cdot e_k = \delta\cdot(\gamma e_k) = 0$ because $\gamma e_k\in T_\Co = \delta^{\perp}$, and $\delta^2 = -2$. The map is invariant under left multiplication by $\Stab_{\gent}(\delta)$, because $(r\gamma)^{-1}\delta = \gamma^{-1}r^{-1}\delta = \gamma^{-1}\delta$; and it is equivariant for right multiplication by $s\in\Stab_{\gent}(e_k)$, with $s e_k = \pm e_k$, acting on $L_k$ by $\alpha\mapsto s^{-1}\alpha$, which preserves $L_k$ because $(s^{-1}\alpha)\cdot e_k = \alpha\cdot(s e_k) = \pm\alpha\cdot e_k = 0$. It is surjective: for $\alpha\in L_k$, transitivity of $\gent$ on the $(-2)$-vectors of $\ten$ [@Ste91, 2.10] gives $\gamma\in\gent$ with $\gamma\alpha = \delta$, and then $\gamma e_k\perp\delta$ and $\Psi_k(\gamma) = \gamma^{-1}\delta = \alpha$. It is injective (@def:injective-map) on $\Stab_{\gent}(\delta)$-orbits: if $\gamma^{-1}\delta = \gamma'^{-1}\delta$ then $\gamma'\gamma^{-1}\delta = \delta$, so $\gamma'\gamma^{-1}\in\Stab_{\gent}(\delta)$ and $\gamma'$ lies in that stabilizer's orbit of $\gamma$. Hence $\Psi_k$ induces a bijection
+The target (@def:globular-boundary) is right: $(\gamma^{-1}\delta)\cdot e_k = \delta\cdot(\gamma e_k) = 0$ because $\gamma e_k\in T_\Co = \delta^{\perp}$, and $\delta^2 = -2$. The map is invariant under left multiplication by $\Stab_{\gent}(\delta)$, because $(r\gamma)^{-1}\delta = \gamma^{-1}r^{-1}\delta = \gamma^{-1}\delta$; and it is equivariant for right multiplication by $s\in\Stab_{\gent}(e_k)$, with $s e_k = \pm e_k$, acting on $L_k$ by $\alpha\mapsto s^{-1}\alpha$, which preserves $L_k$ because $(s^{-1}\alpha)\cdot e_k = \alpha\cdot(s e_k) = \pm\alpha\cdot e_k = 0$. It is surjective: for $\alpha\in L_k$, transitivity of $\gent$ on the $(-2)$-vectors of $\ten$ (@thm:coble-root-orbit-uniqueness-published, from [@Ste91, 2.10, 3.3, 3.6]) gives $\gamma\in\gent$ with $\gamma\alpha = \delta$, and then $\gamma e_k\perp\delta$ and $\Psi_k(\gamma) = \gamma^{-1}\delta = \alpha$. It is injective (@def:injective-map) on $\Stab_{\gent}(\delta)$-orbits: if $\gamma^{-1}\delta = \gamma'^{-1}\delta$ then $\gamma'\gamma^{-1}\delta = \delta$, so $\gamma'\gamma^{-1}\in\Stab_{\gent}(\delta)$ and $\gamma'$ lies in that stabilizer's orbit of $\gamma$. Hence $\Psi_k$ induces a bijection
 $$
 \Stab_{\gent}(\delta)\backslash\tilde Y_k/\Stab_{\gent}(e_k)\ \cong\ \Stab_{\gent}(e_k)\backslash L_k,
 $$
@@ -97,7 +119,7 @@ For such a $\Pi$ the quotient $\Pi^{\perp\ten}/\Pi$ is negative definite (@def:d
 :::
 
 ::: {.proof}
-Every step of the proof of @thm:b2-zero-cusps uses only that $\ell$ is a primitive isotropic subspace (@def:isotropic-subspace) of $\ten$ and that a primitive isotropic subspace of $T_\Co$ is one of $\ten$ (@lem:primitivity-tco-in-ten), so it applies verbatim to primitive isotropic planes. The identification of the $1$-cusps of $F_{\En,2}$ with the $\gent$-orbits of primitive isotropic planes is [@AEGS25, Def. 2.9]; Sterk's nine $1$-cusps are [@Ste91, §4.3]. The quotient $\Pi^{\perp}/\Pi$ has signature (@def:signature) $(0,8)$, because $\Pi$ is a maximal isotropic plane in a lattice of signature $(2,10)$, so a negative definite integral lattice has finitely many vectors of a given norm (@def:lattice-basic-invariants) --- finitely many $(-2)$-classes, but not yet finitely many orbits (@def:group-orbit) on their lifts; the lifts are controlled by @lem:one-cusp-fibre-finite below.
+Every step of the proof of @thm:b2-zero-cusps uses only that $\ell$ is a primitive isotropic subspace (@def:isotropic-subspace) of $\ten$ and that a primitive isotropic subspace of $T_\Co$ is one of $\ten$ (@lem:primitivity-tco-in-ten), so it applies verbatim to primitive isotropic planes. The identification of the $1$-cusps of $F_{\En,2}$ with the $\gent$-orbits of primitive isotropic planes is [@AEGS25, Def. 2.9]; Sterk's nine $1$-cusps are [@Ste91, §4.3]. The quotient $\Pi^{\perp}/\Pi$ has signature (@def:signature) $(0,8)$, because $\Pi$ is a maximal isotropic plane in a lattice of signature $(2,10)$, so a negative definite integral lattice has finitely many vectors of a given norm (@not:lattice-basic-invariants) --- finitely many $(-2)$-classes, but not yet finitely many orbits (@def:group-orbit) on their lifts; the lifts are controlled by @lem:one-cusp-fibre-finite below.
 :::
 
 ::: {.lemma #lem:one-cusp-fibre-finite title="The fibre over a $1$-cusp is finite"}
@@ -125,15 +147,19 @@ Let $[\Pi]$ be one of the four $1$-cusps of $F_{\En,2}$ whose closure contains S
 :::
 
 ::: {.proof}
-In the marked form this is @thm:coble-cusp-admissibility(3), whose four $1$-cusps carrying no marking are exactly these; the unmarked statement below is what the $1$-cusp map of @thm:b2-one-cusps needs. Sterk computes the four one-dimensional boundary components (@rmk:hsd-boundary-components) whose closure contains the $0$-cusp $e$ [@Ste91, 4.3.5]: "These four classes are not distinguished by the isomorphism (@def:isomorphism-of-objects) type of $F^{\perp}/F$ ... In all cases we even (@def:form-axioms) find the same isomorphism type, namely $E_8(-2)$" [@Ste91, 4.3.5], and the four types are listed in [@Ste91, 4.3.16]. In the notation of this page $E_8(-2)$ is $E_8(2)$. Its Gram matrix is $-2C(E_8)$, with diagonal (@def:polarization-functors) entries $-4$ and off-diagonal entries $0$ or $2$, so for $x = \sum x_i\alpha_i$ one has $x^2 = -4\sum x_i^2+4\sum_{i<j,\ \alpha_i\cdot\alpha_j = 2}x_ix_j$, a multiple of $4$; in particular $-2$ does not occur. Since $\Pi$ is isotropic (@def:orthogonal-complement), the class of a vector $\alpha\perp\Pi$ in $\Pi^{\perp}/\Pi$ has square $\alpha^2$, so an $\alpha$ with $\alpha^2 = -2$ cannot exist. The fibre, which is the set of $\Stab_{\gent}(\Pi)$-orbits of such $\alpha$ (@thm:b2-one-cusps), is therefore empty. The case $\Pi = \langle e,e'\rangle$ of the type $\{1,2\}$ is checked directly in `computations/reports/coble_789-one-cusp-empty.py`: $\Pi^{\perp\ten} = \langle e,e'\rangle\oplus E_8(2)$.
+In the marked form this is @thm:coble-cusp-admissibility(3), whose four $1$-cusps carrying no marking are exactly these; the unmarked statement below is what the $1$-cusp map of @thm:b2-one-cusps needs. Sterk computes the four one-dimensional boundary components (@rmk:hsd-boundary-components) whose closure contains the $0$-cusp $e$ [@Ste91, 4.3.5]: "These four classes are not distinguished by the isomorphism (@def:isomorphism-of-objects) type of $F^{\perp}/F$ ... In all cases we even (@def:even-bilinear-form) find the same isomorphism type, namely $E_8(-2)$" [@Ste91, 4.3.5], and the four types are listed in [@Ste91, 4.3.16]. In the notation of this page $E_8(-2)$ is $E_8(2)$. Its Gram matrix is $-2C(E_8)$, with diagonal (@def:polarization-functors) entries $-4$ and off-diagonal entries $0$ or $2$, so for $x = \sum x_i\alpha_i$ one has $x^2 = -4\sum x_i^2+4\sum_{i<j,\ \alpha_i\cdot\alpha_j = 2}x_ix_j$, a multiple of $4$; in particular $-2$ does not occur. Since $\Pi$ is isotropic (@def:orthogonal-complement), the class of a vector $\alpha\perp\Pi$ in $\Pi^{\perp}/\Pi$ has square $\alpha^2$, so an $\alpha$ with $\alpha^2 = -2$ cannot exist. The fibre, which is the set of $\Stab_{\gent}(\Pi)$-orbits of such $\alpha$ (@thm:b2-one-cusps), is therefore empty. The case $\Pi = \langle e,e'\rangle$ of the type $\{1,2\}$ is checked directly in `computations/reports/coble_789-one-cusp-empty.py`: $\Pi^{\perp\ten} = \langle e,e'\rangle\oplus E_8(2)$.
 :::
 
-::: {.lemma #lem:minus-id-in-gent title="$-\id_{T_\En}$ lies in $\gent$ and identifies a lift with its negative"}
-The isometry $-\id_{T_\En}$ lies in $\gent$; it fixes every primitive isotropic subspace of $\ten$ and sends $\alpha$ to $-\alpha$. Hence, for a primitive isotropic plane $\Pi$, the lifts of the class $r\in\Pi^{\perp\ten}/\Pi$ and of the class $-r$ lie in one $\Stab_{\gent}(\Pi)$-orbit, and the fibre of @thm:b2-one-cusps over $[\Pi]$ is a set of orbits on the antipodal pairs $\{\pm\bar\alpha\}$, of which there are at most eight.
+::: {.lemma #lem:minus-id-in-gent title="$-\id_{T_\En}$ identifies opposite root classes"}
+
+The isometry $-\id_{T_\En}$ belongs to $\gent$, fixes every isotropic sublattice, and sends $\alpha$ to $-\alpha$. Thus reduction of perpendicular roots to their antipodal classes in $K_\Pi$ induces a surjection from the B2 fibre to the orbits of $\Stab_{\gent}(\Pi)$ on those pairs. When lifts of each root class are transitive under this stabilizer, the surjection is a bijection.
+
 :::
 
 ::: {.proof}
-$\gent$ is the set of $g\in\Orth(\ten)$ whose induced map on $A_{\ten}$ preserves the decomposition $A_{U(2)}\oplus A_{E_8(2)}$ [@AEGS25, Def. 2.6; @Ste91, Prop. 2.7]. The group $A_{\ten}$ is $2$-torsion, so $-\id$ acts trivially on it, hence preserves the decomposition; so $-\id\in\gent$. It is scalar, so it fixes every subspace of $\ten$, in particular $\Pi$; and it sends a vector to its negative. So a lift of $r$ and a lift of $-r$ differ by an element of $\Stab_{\gent}(\Pi)$, and the map from the fibre to the set of pairs $\{\bar\alpha,-\bar\alpha\}$ is well defined. Since $\Pi$ is primitive, $\Pi^{\perp}/\Pi$ is torsion free, so $r\neq -r$ for a class with $r^2 = -2$; the pairs are two-element sets, and there are at most eight of them.
+
+The group $A_{T_\En}$ has exponent two, so $-\id$ acts trivially on it, hence belongs to $\gent$ by [@AEGS25, Def. 2.6, printed p. 587] and [@Ste91, Prop. 2.7]. Reduction is equivariant, and every quotient root lifts to a root because the square descends. If two pairs are equivalent, choose a stabilizer element taking one quotient class to the other or its negative, compose if necessary with $-\id$, then use transitivity of lifts. This proves injectivity under the stated hypothesis.
+
 :::
 
 ::: {.lemma #lem:k-pi-orthogonal-lines title="The sixteen classes of $K_\Pi$ are eight orthogonal lines, and $\Orth(K_\Pi)$ permutes them transitively"}
@@ -145,7 +171,7 @@ Consequently the image of $\Orth(K_\Pi)$ in the signed permutations of the eight
 :::
 
 ::: {.proof}
-The computation is `computations/reports/coble_789-kpi-gluing.py`, whose transcript is printed beside it. For each of the five planes it reuses the exact quotient of @lem:five-one-cusps-nonempty (unimodular complement, exact Gram matrix $G_0$ with $\det G_0 = 64$, exhaustive enumeration of the sixteen vectors of square $-2$ by rational $LDL^{\mathsf T}$ pruning), checks that the eight representatives are pairwise orthogonal and have determinant $2$, so that they span a sublattice $A$ of index $2$ with $A\cong\generators{-2}^{\oplus8}$. A vector $w\in K_\Pi$ outside $A$ has half-integral coordinates in the basis $l_j$, by the index; the run computes them and finds all eight half-integral in every one of the five cases, so the gluing class in $A^{*}/A\cong(\ZZ/2)^8$ is the all-ones vector, which is the displayed identity.
+The computation is `computations/reports/coble_789-kpi-gluing.py`, whose transcript is printed beside it. For each of the five planes it reuses the exact quotient of @thm:five-one-cusps-nonempty (unimodular complement, exact Gram matrix $G_0$ with $\det G_0 = 64$, exhaustive enumeration of the sixteen vectors of square $-2$ by rational $LDL^{\mathsf T}$ pruning), checks that the eight representatives are pairwise orthogonal and have determinant $2$, so that they span a sublattice $A$ of index $2$ with $A\cong\generators{-2}^{\oplus8}$. A vector $w\in K_\Pi$ outside $A$ has half-integral coordinates in the basis $l_j$, by the index; the run computes them and finds all eight half-integral in every one of the five cases, so the gluing class in $A^{*}/A\cong(\ZZ/2)^8$ is the all-ones vector, which is the displayed identity.
 
 For the last sentence: an isometry of $K_\Pi$ permutes its sixteen vectors of square $-2$, hence preserves $A$ and induces a signed permutation $l_i\mapsto\varepsilon_i l_{\sigma(i)}$ of the eight lines. Every signed permutation preserves the overlattice: writing $v = \tfrac12(l_1+\cdots+l_8)$ for the gluing vector, one has
 $$
@@ -175,26 +201,142 @@ $1$. Since $\Pi\subset\Pi^{\perp}$ one has $\Pi^{\perp}\subset w^{\perp}$, so th
 $2$. By $1$ and the hypothesis $d_w = 1$ for every $w\in\Pi$, so for each such $w$ there is $z\in w^{\perp}$ with $(\alpha,z) = 1$; the transvection $E_{w,z}$ of @lem:one-cusp-fibre-finite lies in $\gent$, preserves $\Pi$ setwise and sends $\alpha$ to $\alpha-w$. Every vector of $\Pi$ is isotropic, so taking $w$ to run over a basis $u,v$ of $\Pi$ shows that $\alpha-u$ and $\alpha-v$ lie in the orbit (@def:group-orbit), hence $\alpha-p$ lies in the orbit for every $p\in\Pi$. Any other lift of $r$ is $\alpha-p$ for some $p\in\Pi$. Hence one orbit.
 :::
 
-::: {.theorem #lem:five-one-cusps-nonempty title="The five remaining $1$-cusps: nonempty fibres, at most eight points each, seven in all"}
-Let $[\Pi]$ be one of Sterk's five further $1$-cusps, of types $\{2,4,5\}$, $\{4,5\}$, $\{3,5\}$, $\{3,4\}$ and $\{5,5\}$ [@Ste91, 4.3.17]. Then:
+::: {.theorem #thm:five-one-cusps-nonempty title="The five remaining one-cusps and their local root classes"}
 
-1. $\Pi$ is primitive in $\ten$, and for a choice of a complementary basis the Gram matrix $G_0$ of $L_0 = \Pi^{\perp\ten}/\Pi$ is exact: its determinant is $64$, and $L_0$ has exactly $16$ vectors of square $-2$;
-2. every one of those $16$ classes has $\mathrm{div}_{L_0}$ equal to $1$, certified by an explicit $z\in\Pi^{\perp}$ with $(\alpha,z) = 1$; this is the count of $16$ classes of square $-2$ that @thm:coble-cusp-admissibility(3) records at each of the five types, and it is a statement about $K_\Pi$, not about the number of $1$-cusps of $D(T_\Co)/R$;
-3. hence, by @lem:divisibility-decides-one-cusp, all lifts of any one class form a single $\Stab_{\gent}(\Pi)$-orbit, so the fibre of @thm:b2-one-cusps over $[\Pi]$ is the set of orbits on the eight antipodal pairs (@lem:minus-id-in-gent) and has at most $8$ points;
-4. the total number of $1$-cusps of $D(T_\Co)/R$ over the five types is $7$, not the number of pairs: the $R$-orbits on the primitive isotropic planes of $T_\Co$ number $7$ (@cor:coble-heegner-integral-plane-descent, which applies to $R$ because $\ker\bar\rho\subseteq R$; @thm:cusp-lifting(4)). So the five fibres are nonempty sets of at most $8$ points with total $7$, that is either $(3,1,1,1,1)$ or $(2,2,1,1,1)$ in some order.
+For each of the five plane types not containing $1$ [@AEGS25, Fig. 4, printed p. 590; @Ste91, §4.3.17]:
+
+1. The quotient lattice is $K_\Pi\cong D_8^*(2)$ by @prop:ten-plane-classes(3). In the negative Euclidean model this is $\ZZ^8+\ZZ(\tfrac12,\ldots,\tfrac12)$ with form $-2$ times the dot product. Its determinant has absolute value $64$ and its sixteen roots of square $-2$ are the signed coordinate vectors.
+2. Each root pairs to $-1$ with the half-sum vector, so has divisibility one in $K_\Pi$.
+3. The root lifts in $\Pi^\perp$ of each class are in a single $\Stab_{\gent}(\Pi)$-orbit, by @lem:divisibility-decides-one-cusp. Thus the B2 fibre of @thm:b2-one-cusps is the set of orbits of the actual plane stabilizer on the eight root pairs, and is nonempty.
+
+
 :::
 
 ::: {.proof}
-$1$ and $2$ are `computations/reports/coble_789-one-cusp-divisibility.py`, whose transcript is printed beside it: for each of the five planes the run checks that $\{u,v\}$ has Smith form $[1,1]$, so $\Pi$ is primitive in $\ten$; takes a basis $K$ of the kernel of the two functionals $(\cdot,u),(\cdot,v)$, which is $\Pi^{\perp}$; expresses $u,v$ in that basis with integer coordinates $C$; exhibits a complement $R_0$ with $\det(C;R_0) = \pm1$, the certificate that $R_0$ together with $u,v$ is a basis of $\Pi^{\perp}$, so that $G_0 = R_0\,G_{\Pi^{\perp}}\,R_0^{\mathsf T}$ is the Gram matrix of $L_0$ and not of a finite-index sublattice; finds the sixteen vectors of square $-2$ by an exact rational $LDL^{\mathsf T}$ pruning, with no short-vector library call; and lifts each to an integral $\alpha$ with $\alpha\perp\Pi$, $\alpha^2 = -2$, solving $(\alpha,z) = 1$ by extended gcd.
 
-$3$ is @lem:divisibility-decides-one-cusp(2), which gives one orbit per class, together with @lem:minus-id-in-gent, which identifies the classes $r$ and $-r$; the sixteen classes therefore fall into at most eight orbits, one for each antipodal pair.
+The index-two extension of the orthogonal norm-minus-two basis has absolute determinant $2^8/2^2=64$. The half-integral coset has squared Euclidean length at least $8/4=2$; in the integral coset the vectors of squared length one are precisely the signed coordinate vectors. Every root class has a lift of the same square, since the quotient form is the form induced on $\Pi^\perp/\Pi$. The translation argument of @lem:divisibility-decides-one-cusp applies to each lift. Signs are identified by $-\id$ as in @lem:minus-id-in-gent. The exact quotient calculations in computations/reports/coble_789-one-cusp-divisibility.py and computations/reports/coble_789-kpi-gluing.py give independent checks of these local lattice statements.
 
-$4$ is @cor:coble-heegner-integral-plane-descent as used at the count of primitive isotropic plane orbits of $R$; the five types are those with nonempty fibre by $1$--$3$ and @lem:one-cusp-over-cusp-one-empty, and they partition the seven. $5$: a computation of the orbits on the pairs would be a computation of the image of $\Stab_{\gent}(\Pi)$ in $\Orth(L_0)$, which neither the present record nor any other on the page performs.
 :::
 
-::: {.remark #rmk:five-one-cusps-which-split title="Which split of the seven $1$-cusps holds"}
+The total over these five types is seven, by @thm:b2-plane-root-pair-orbits, which computes the actual action on the pairs from the Enriques stabilizers.
 
-In @lem:five-one-cusps-nonempty(4), which of the two holds is decided by @thm:one-cusp-multiplicities(5): the double fibre is over $\{3,5\}$, the multiplicities being $1,1,2,1,2$ on $(\{2,4,5\},\{4,5\},\{3,5\},\{3,4\},\{5,5\})$, read off the seven plane orbits of `computations/reports/coble_gco_plane-orbits-run.txt` through the explicit identification of cusp labels given by @thm:orbit-per-cusp.
+
+::: {.theorem #thm:b2-plane-root-pair-orbits title="The root-pair orbits of the five Enriques plane stabilizers"}
+
+Let $\Pi$ be a primitive isotropic plane of $T_\En$ of one of the five types of [@Ste91, §4.3.17], let $J=D(\Pi)$ be its isotropic subgroup of order four in the discriminant form $A=A_{T_\En}$, and put
+$$
+W=A_{U(2)},\qquad E=A_{E_8(2)},\qquad
+M=\Orth(W)\times\Orth(E),\qquad A=W\perp E.
+$$
+The image of $\Stab_{\gent}(\Pi)$ in the permutations of the eight antipodal root pairs of $K_\Pi$ and its orbit sizes are as follows. The finite types refer to @ex:gco-finite-orbits and the published labels are identified in @prop:b2-sterk-labels.
+
+| Type of $\Pi$ | Type of $J$ | Image on root pairs, up to permutation conjugacy | Root-pair orbit sizes |
+|---|---|---|---|
+| $\{2,4,5\}$ | $ABC$ | $S_8$ | $8$ |
+| $\{4,5\}$ | $ACC$ | $(S_4\times S_4)\rtimes S_2$ | $8$ |
+| $\{3,5\}$ | $ADD$ | $S_2\times S_6$ | $2,6$ |
+| $\{3,4\}$ | $CCD$ | $S_8$ | $8$ |
+| $\{5,5\}$ | $AAA$ | the stabilizer of a hyperbolic two-space in $\Orth^+(6,2)\cong S_8$ | $2,6$ |
+
+By B2 and @thm:five-one-cusps-nonempty the fibre cardinalities are therefore $1,1,2,1,2$, independently of the orbit calculation on the Coble lattice.
+
+:::
+
+::: {.proof}
+
+**Reduction of the actual stabilizer.** By @thm:enriques-integral-plane-stabilizers(1), the discriminant image of the integral Enriques plane stabilizer is exactly $\Stab_M(J)$, since $\gent=\rho^{-1}(M)$ by @prop:b2-sterk-labels. By @thm:isotropic-reduction-discriminant and @cor:isotropic-reduction-stabilizer(2), its action on $A_{K_\Pi}$ is equivariantly identified with its action on $V=J^\perp/J$. Both $W$ and $E$ are nondegenerate and split, of dimensions two and eight; $V$ is split of dimension six. By the model $K_\Pi=D_8^*(2)$,
+$$
+A_{K_\Pi}\cong D_8/2D_8^*
+\cong
+\{x\in\mathbf F_2^8:\textstyle\sum x_i=0\}/\mathbf F_2(1,\ldots,1),
+\qquad q(x)=-\tfrac12\operatorname{wt}(x)\pmod2.
+$$
+The signed coordinate permutations are all the isometries of $K_\Pi$ by @lem:k-pi-orthogonal-lines, or directly by its list of norm-minus-two vectors. Sign changes act trivially on this form. Its nonzero nonsingular classes are precisely the $28$ two-element subsets, with their six-element complements identified; its $35$ nonzero singular classes are the unordered partitions into two four-element subsets. Coordinate permutations act faithfully, since fixing every two-element subset fixes each coordinate. Their image is all of $\Orth(V)$, whose order is $40\,320$ (the dimension-six plus-type order of @thm:enriques-integral-plane-stabilizers). Thus the finite action on $V$ determines exactly the permutation of root pairs. It suffices to compute the image of $\Stab_M(J)$ on $V$.
+
+**The types $ABC$, $ACC$, $ADD$.** In these cases $J\cap E=\mathbf F_2s$ for a nonzero singular vector $s$. Choose a hyperbolic partner of $s$ in $E$ and write $E=\langle s,s'\rangle\perp E'$, so $E'$ is split of dimension six. In $s^\perp$ the component in the hyperbolic summand is a multiple of $s$; after changing the second generator of $J$ by $s$ we may write it as $w+t$ with $0\ne w\in W$, $t\in E'$ and $q(w)=q(t)$. By the type definitions, $t=0$ for $ABC$, $t$ is nonzero singular for $ACC$, and $t$ is nonsingular for $ADD$. Reduction first by $s$ and then by $w+t$ gives
+$$
+V=(w+t)^{\perp\, (W\perp E')}/\mathbf F_2(w+t).
+$$
+For $ABC$ this is $E'$; the independent isometries of $E'$ extended by the identity on $W$ and $\langle s,s'\rangle$ belong to $\Stab_M(J)$ and induce all of $\Orth(E')$.
+
+For $ACC$ and $ADD$, the class $\bar w$ of $w$ in $V$ is nonzero and is fixed by $\Stab_M(J)$: the projection of $J$ to $W$ is the one-dimensional space $\mathbf F_2w$, so all such stabilizers fix $w$. Its norm is $q(w)$. The subgroup $\Stab_{\Orth(E')}(t)$ extends by the identity on the other summands to $\Stab_M(J)$. Its action on $V$ is faithful: for each $x\in E'$ choose $a\in W$ with $b(a,w)=b(x,t)$, possible by nondegeneracy of $W$, so $a+x\in(w+t)^\perp$. If the induced action of $g$ is trivial, $gx-x\in\mathbf F_2(w+t)\cap E'=0$ for every $x$. Since $E'$ and $V$ are split six-dimensional spaces, and $q(t)=q(\bar w)$, their stabilizers of these nonzero vectors have the same order by Witt's extension theorem. Equivalently the orders are $40\,320/35$ and $40\,320/28$, respectively, by transitivity on the singular and nonsingular classes just described. This proves equality of the image with $\Stab_{\Orth(V)}(\bar w)$. In the subset model these are respectively the stabilizer of a partition $4+4$, transitive on all eight coordinates, and the stabilizer of a two-element subset, with orbits of lengths two and six.
+
+**The type $CCD$.** Both projections of $J$ are injective: its projection to $W$ is onto, and its projection to $E$ identifies $J$ with a hyperbolic plane $W'$ by the identity $q_E(t)=q_W(w)$ for every $(w,t)\in J$. The graph of this isometry is maximal totally isotropic in $W\perp W'$. Thus $V\cong(W')^\perp\subset E$; the isometries of this six-dimensional complement extended by the identity on $W\perp W'$ fix $J$ and give all of $\Orth(V)$.
+
+**The type $AAA$.** Here $J\subset E$ and $V=W\perp (J^{\perp E}/J)$. The image is contained in the stabilizer of $W$. Choose two hyperbolic partners for a basis of $J$, splitting $E$ as two hyperbolic planes and their nondegenerate complement of dimension four. Isometries of that complement extend by the identity on the two planes, so the induced group on $J^{\perp E}/J$ is its full orthogonal group. Together with $\Orth(W)$ this proves equality with the stabilizer of $W$ in $\Orth(V)$.
+
+In the subset model of $V$, a hyperbolic two-space has a unique nonsingular element, represented after a coordinate permutation by the pair $\{1,2\}$. One of its singular elements is represented, after a further permutation preserving this pair, by $\{1,3,4,5\}$, because the polar pairing with the pair is one. Its other singular element is represented by $\{2,3,4,5\}$. The stabilizer preserves $\{1,2\}$, contains its transposition and all permutations within the triples $\{3,4,5\}$ and $\{6,7,8\}$, and also a permutation interchanging those triples while fixing $1,2$: the latter sends the first four-subset to the complement of the second. It is therefore transitive on the pair and on the remaining six coordinates, and cannot mix them.
+
+These are orbits of the actual integral stabilizers by the first paragraph, not just orbits of a proposed subgroup. The translations and signs in @thm:five-one-cusps-nonempty identify the fibres with these orbits.
+
+:::
+
+::: {.proposition #prop:b2-joint-plane-root-action title="Independence of the plane and root-pair actions"}
+
+Keep $J,V,M$ of @thm:b2-plane-root-pair-orbits, and write $P_J$ for its computed image on $V$. Let $L_J\leq\GL(J)$ be the stabilizer of the labels $A,B,C,D$ on $J\setminus0$ of @ex:gco-finite-orbits. Then the joint image is
+$$
+\operatorname{im}\bigl(\Stab_M(J)\longrightarrow
+\GL(J)\times\Orth(V)\bigr)=L_J\times P_J.
+$$
+In the order $ABC,ACC,ADD,CCD,AAA$, the groups $L_J$ are $1,C_2,C_2,C_2,S_3$, with each $C_2$ interchanging the two classes of repeated type.
+
+:::
+
+::: {.proof}
+
+The joint image lies in the displayed product because $M$ preserves the block types; its second projection is onto by @thm:b2-plane-root-pair-orbits. It suffices to realize $L_J\times1$.
+
+For $ABC$ there is nothing to prove. For $ACC$ and $ADD$, retain the splitting $E=\langle s,s'\rangle\perp E'$ and $J=\langle s,w+t\rangle$ from that theorem, with $t\ne0$. Choose $c\in E'$ with $b(t,c)=1$ by nondegeneracy of $E'$. The finite orthogonal transvection $T_{s,c}$ of @lem:half-vector-eichler, now on $E$, fixes $s$ and sends $t$ to $t+s$. Extended by the identity on $W$, it preserves $J$, interchanges $w+t$ and $w+t+s$, and is trivial on $V$, since its action on $s^\perp$ is the identity modulo $\langle s\rangle$.
+
+For $CCD$, $J$ is the graph of an isometry $W\to W'\subset E$, with $V=(W')^\perp$. The swap of the two isotropic nonzero classes of $W$, together with its transported swap on $W'$ and the identity on $(W')^\perp$, acts on $J$ by the required transposition and fixes $V$. For $AAA$ choose a hyperbolic splitting of $E$ along $J$ and a dual isotropic plane. The Levi action $A\oplus A^{-t}$ on this hyperbolic summand, extended by the identity on its perpendicular and on $W$, realizes every $A\in\GL(J)$ and is trivial on $V$.
+
+Hence the joint image contains $L_J\times1$. For every $p\in P_J$ it contains some $(l,p)$; multiplication by $(l^{-1},1)$ gives $(1,p)$. This proves the equality.
+
+:::
+
+::: {.theorem #thm:b2-boundary-modular-isomorphisms title="The Coble one-cusps map isomorphically onto the corresponding normalized Enriques boundary curves"}
+
+Let $\Pi$ be a primitive isotropic plane of $T_\En$, and let $\alpha\in\Pi^\perp$ have square $-2$. Put $G=\gent\cap\Orth^+(T_\En)$ and $G_\alpha=\Stab_G(\alpha)$. The restriction images of the two integral stabilizers on the actual plane agree:
+$$
+\operatorname{im}\bigl(\Stab_{G_\alpha}(\Pi)\to\GL(\Pi)\bigr)
+=\operatorname{im}\bigl(\Stab_G(\Pi)\to\GL(\Pi)\bigr)
+=\{A\in\SL(\Pi):\bar A\in L_J\},
+\qquad J=D(\Pi).
+$$
+Here $\bar A$ acts on $\Pi/2\Pi\cong J$ and $L_J$ is the group of @prop:b2-joint-plane-root-action. In an oriented integral basis the groups and the B2 fibre sizes are as follows; $\Gamma(2)$ is the principal level-two subgroup and $\Gamma_0(2)$ is the inverse image of the stabilizer of one nonzero class of $\mathbf F_2^2$.
+
+| Enriques one-cusp label | B2 fibre size | Modular group (up to basis) | Degree over $X(1)$ | Zero-cusp labels : widths |
+|---|---:|---|---:|---|
+| $245$ | $1$ | $\Gamma(2)$ | $6$ | $2:2,\ 4:2,\ 5:2$ |
+| $45$ | $1$ | $\Gamma_0(2)$ | $3$ | $5:1,\ 4:2$ |
+| $35$ | $2$ | $\Gamma_0(2)$ | $3$ | $5:1,\ 3:2$ |
+| $34$ | $1$ | $\Gamma_0(2)$ | $3$ | $3:1,\ 4:2$ |
+| $55$ | $2$ | $\SL_2(\ZZ)$ | $1$ | $5:1$ |
+
+In particular, on normalizations of the closures of one-dimensional Baily--Borel strata, each component of the arithmetic Coble quotient over one of these Enriques one-cusps maps isomorphically to the normalized Enriques boundary curve. This statement uses the restricted arithmetic group $R\cap\Orth^+(T_\Co)$, not an identification with geometric monodromy.
+
+:::
+
+::: {.proof}
+
+A plane with a perpendicular root cannot contain a divisibility-one vector, by @prop:ten-plane-classes(2): its quotient would be $E_8(2)$, which has no vector of square $-2$. Thus $\Pi/2\Pi\cong D(\Pi)$ via $v\mapsto[v/2]$, equivariantly for its integral stabilizer. An integral isometry preserving $\Pi$ preserves a chosen component of the type IV domain exactly when its action on $\Pi$ has positive determinant. Indeed the pairing of any oriented positive real two-plane with $\Pi_\RR$ is a nonsingular pairing, since $\Pi_\RR^\perp$ has no positive vector. Its orientation sign distinguishes the two components. Hence both restriction images lie in $\SL(\Pi)$, and their reductions lie in $L_J$.
+
+By @thm:enriques-integral-plane-stabilizers(1), the positive integral plane stabilizer in $G$ maps onto $\Stab_M(J)$ on the discriminant form. For $l\in L_J$, take an integral positive lift $g$ of an element of $\Stab_M(J)$ acting on $(J,V)$ by $(l,1)$, which exists by @prop:b2-joint-plane-root-action. The trivial action on $V$ means that the induced isometry of $K_\Pi$ fixes each antipodal root pair, by the faithful permutation description in @thm:b2-plane-root-pair-orbits. In particular the class of $g\alpha$ in $K_\Pi$ is $\pm[\alpha]$. If necessary compose with the reflection in $\alpha$; it fixes $\Pi$ pointwise, is discriminant-trivial since $\alpha^2=-2$, and preserves the positive component since $\alpha$ is negative. The resulting isometry sends $\alpha$ to $\alpha+p$ for some $p\in\Pi$ and still induces $l$ on $J$.
+
+Choose $z\in\Pi^\perp$ with $(\alpha,z)=1$: this is the divisibility-one assertion for the root class in $K_\Pi$ of @thm:five-one-cusps-nonempty(2). If $p\ne0$, the integral Eichler transvection $E_{p,z}$, with parameter $z$, fixes $\Pi$ pointwise and sends $\alpha+p$ to $\alpha$. Its discriminant action is trivial by the integrality calculation of @lem:one-cusp-fibre-finite, and it preserves the positive component because the corresponding real transvections $E_{p,tz}$, $t\in[0,1]$, join it continuously to the identity. For $p=0$ use the identity. Thus $\Stab_{G_\alpha}(\Pi)$ already induces all of $L_J$ modulo two, not merely the subgroup preserving the chosen root pair.
+
+It remains to lift the principal congruence subgroup on the integral plane. By @thm:stable-roots-of-doubled-unimodular-summand with $E=U\perp E_8$, the perpendicular lattice $\alpha^\perp$ is $I_{2,9}(2)$ and the discriminant kernel of its orthogonal group extends to the discriminant kernel of $\Orth(T_\En)$ fixing $\alpha$. The primitive plane $\Pi$ lies in $\alpha^\perp$ and is still primitive there. In the unscaled lattice $I_{2,9}$, transport it to the standard plane of the decomposition $U_1\perp U_2\perp\langle-1\rangle^7$ by @thm:plane-transitivity-tco. In that splitting every $A\in\Gamma(2)$ has the integral Levi lift $A\oplus A^{-t}\oplus\id$ trivial modulo two and hence trivial on the discriminant group of the scaled lattice. Transport the lift back and extend fixing $\alpha$. The determinant on $\Pi$ is $+1$, so this is an element of $\Stab_{G_\alpha}(\Pi)$. This proves both restriction images equal the entire inverse image of $L_J$.
+
+By the B2 correspondence, all the Coble planes above the Enriques plane orbit are obtained from the root orbits just considered. More precisely choose an integral transporter in $\gent$ taking $\alpha$ to $\delta$ by @thm:stable-roots-of-doubled-unimodular-summand and @prop:b2-sterk-labels. It identifies the stabilizer fixing $\alpha$ with the stabilizer fixing $\delta$ and preserves the positive subgroup under conjugation. Its restriction identifies the plane with the corresponding plane in $T_\Co$. The rational boundary component is a half-plane in $\PP(\Pi_\CC)\setminus\PP(\Pi_\RR)$, and the action there factors through the projective action of the restriction group [@AEGS25, Def. 2.9, printed p. 588]. The embedding of period domains induces the identity on this same boundary component (or the corresponding component after transport). The restriction groups being equal, the quotient modular curves and their compactifications are isomorphic. Equivalently the induced map of normalized boundary closures is the degree-one morphism defined by these identical modular quotients.
+
+The three possible reductions in $\SL_2(\mathbf F_2)$ give the modular subgroups and indices $6,3,1$ as in @prop:coble-boundary-modular-cover-degrees; the reduction map is onto by elementary shears. Each contains $-\id$. For a rational cusp the width is the least positive power of its unit translation lying in the subgroup. Modulo two the translation acts as the transposition fixing the corresponding nonzero vector, so the widths are $(2,2,2)$ for trivial reduction, $(1,2)$ for a transposition group (one fixed class and one pair), and $(1)$ for the full group. The types and their labels from @prop:b2-sterk-labels and the repeated-class actions in @prop:b2-joint-plane-root-action give the indicated labels and widths. The number of components in each fibre is @thm:b2-plane-root-pair-orbits. This also recovers the seven curve degrees of @prop:coble-boundary-modular-cover-degrees directly from the local Enriques stabilizers, without its Coble orbit record.
+
+:::
+
+::: {.remark #rmk:five-one-cusps-which-split title="The split of the seven one-cusps"}
+
+The root-pair calculation of @thm:b2-plane-root-pair-orbits gives the two double fibres over $\{3,5\}$ and $\{5,5\}$. The earlier discriminant calculation on the Coble lattice gives the same multiplicities by @thm:coble-integral-lifting-fibre(4)(b).
+
 :::
 
 ## The fibre over Sterk's cusp $2$: the smallest case
@@ -214,17 +356,35 @@ Let $K_{\eta_2} = U\oplus E_8(2)$ be the boundary lattice of Sterk's cusp $2$ (@
 :::
 
 ::: {.proof}
-By [@Ste91, 4.3.6], $K_{\eta_2} = (e')^{\perp\ten}/\ZZ e'$ is the boundary lattice of Sterk's cusp $2$, and $\Orth(K_{\eta_2}) = \{\pm1\}\cdot W_{e'}$, where $W_{e'}$ is the subgroup generated by the reflections of $\Orth(K)$.
 
-*A fundamental chamber (@def:coble-polarization-classes) of $W_{e'}$.* Take the chamber certified by the complete Vinberg search of `computations/reports/coble_TEn-chambers-run.txt`, section `K(L_2)`, which lists in the basis (@def:based-module) $e,f,\alpha_1,\dots,\alpha_8$ of $K$ the ten walls (@not:coxeter-polytope-faces)
-$$
-\alpha_1,\dots,\alpha_8,\qquad -e+f,\qquad \bar\alpha_8-2f,
-$$
-where $\bar\alpha_8 \definedas -(2\alpha_1+3\alpha_2+4\alpha_3+6\alpha_4+5\alpha_5+4\alpha_6+3\alpha_7+2\alpha_8)$ is Sterk's doubled fundamental weight (@def:coroot-weight), of square $-4$ and with $\bar\alpha_8\cdot\alpha_8 = 2$; there the wall Gram matrix has diagonal (@def:polarization-functors) $(-4,\dots,-4,-2,-4)$ and off-diagonal entries $0$ and $2$, so the dihedral angles are $\pi/2$, $\pi/3$ or $\pi/4$, all submultiples of $\pi$. That the search is complete --- that these ten walls bound a chamber and not a proper sub-polytope --- is the line `unrestricted certified search on this cusp: complete=True walls=10 ideal=2 finite=8` of `computations/reports/coble_sterk-reflection-subgroups-run.txt`. Sterk's printed ten roots at cusp $2$ are the same list except for the tenth wall, which he prints as $\alpha_9 = \bar\alpha_8+2f = -\omega_8+2f$ [@Ste91, 4.3.6], $\bar\alpha_8$ being the doubled fundamental weight $2\omega_8$: the record's `his walls among the walls of the certified chamber: 9 of 10 (his walls not among them: labels [9])` compares wall vectors, and $-\omega_8+2f$ and $-2f-\omega_8$ differ by $4f$. The argument below uses the certified chamber, and does not rely on the printed one.
+Apply @thm:stable-roots-of-doubled-unimodular-summand with $E=E_8$, of signature $(0,8)$. Allcock's construction [arXiv:math/9905166, Lem. 1, manuscript p. 2] applies to this even unimodular lattice just as it does to the Enriques lattice.
 
-By Vinberg's theorem [@Vin85, §1, no. 1], a Coxeter polytope (@def:coxeter-polytope) $P$ is a fundamental polytope for the group (@def:group) generated by the reflections in its walls, the polytopes $\gamma P$, $\gamma\in W_{e'}$, tessellate the hyperbolic (@def:definiteness) space $\mathbf H$ attached to $K$, and every mirror (@not:hyperbolic-polytope-setting) of a reflection of $W_{e'}$ is a wall of that tessellation.
+:::
 
-*Every $(-2)$-vector is a wall translate.* Let $x\in K$ with $x^2 = -2$ and let $s_x$ be the reflection in $x$. Since $s_x\in\Orth(K) = \{\pm1\}W_{e'}$ and $\pm1$ acts trivially on $\mathbf H$, the isometry of $\mathbf H$ induced by $s_x$ lies in the image of $W_{e'}$; it is the reflection of $\mathbf H$ with fixed hyperplane $x^{\perp}\cap\mathbf H$. By Vinberg's theorem that hyperplane is a wall of the tessellation, so $x^{\perp} = w(r_i^{\perp})$ for some $w\in W_{e'}$ and some $i\in\{1,\dots,10\}$, that is $x = \pm w(r_i)$, $r_i$ being the $i$-th wall root. Of the ten wall roots only $-e+f$ has square $-2$; the other nine have square $-4$. Hence every $(-2)$-vector of $K$ lies in the $W_{e'}$-orbit of $\pm(e-f)$, and $\Orth(K)$ is transitive.
+::: {.lemma #lem:b2-line-root-kernel-transitivity title="The discriminant kernel of the Enriques line quotient is transitive on its roots"}
+
+For $K=U\perp E_8(2)$, the kernel of $\rho_K:\Orth(K)\to\Orth(A_K)$ is transitive on the vectors of square $-2$.
+
+:::
+
+::: {.proof}
+
+This is the discriminant-kernel assertion of @thm:stable-roots-of-doubled-unimodular-summand for $E=E_8$. Its hypothesis on the negative index is satisfied, so the root complement has signature $(1,8)$ and Nikulin's indefinite surjectivity theorem applies.
+
+:::
+
+::: {.theorem #thm:b2-all-line-fibres title="All four divisibility-two line fibres directly from the Enriques stabilizers"}
+
+The fibre of @thm:b2-zero-cusps is empty over Sterk's cusp $1$ and consists of one point over each of his cusps $2,3,4,5$.
+
+:::
+
+::: {.proof}
+
+The first assertion is @prop:fibre-cusp-one-empty. For a primitive isotropic line of divisibility two, Allcock's Corollary 4 (arXiv:math/9905166, manuscript pp. 2--3), through the saturated-subspace identification of @prop:ten-plane-classes, identifies its full Enriques orthogonal-group orbit with $\ZZ e'$ (also [@Ste91, Prop. 4.5] and @lem:line-stabilizer-image). Work first at $\ZZ e'$ in the orthogonal decomposition $T_\En=U(2)\perp K$ with $K=U\perp E_8(2)$. Its perpendicular quotient is $K$, and extending any member of $\ker\rho_K$ by the identity on $U(2)$ yields a member of $\ker\rho_{T_\En}$ fixing $e'$. This is a subgroup of $\gent$, and acts transitively on the quotient roots by @lem:b2-line-root-kernel-transitivity.
+
+A root lift $\alpha=r+ne'$ with $r\in K$ satisfies $(\alpha,z)=1$ for some $z\in K$ since its divisibility divides $2=|r^2|$ and one of its pairings with the hyperbolic basis is odd ($2ab+2y_E^2=-2$ for $r=ae+bf+y$). The integral Eichler transvection $E_{e',z}$ fixes $e'$ and belongs to the discriminant kernel: for every $x\in T_\En^\vee$ the correction terms $(x,e')z-(x,z)e'-\tfrac12(z,z)(x,e')e'$ are integral. It sends $\alpha$ to $\alpha-e'$, so its powers identify all lifts of the root. Consequently the discriminant kernel's stabilizer of $\ZZ e'$ is transitive on all the perpendicular roots. Transport this action to any divisibility-two line by an integral isometry of $T_\En$; the discriminant kernel is normal, hence the transported stabilizer still belongs to $\gent$. This gives a single B2 orbit over every such line, including all four types of [@Ste91, (4.2.3)].
+
 :::
 
 ::: {.proposition #prop:isometry-k-roots title="An explicit isometry of $U\oplus E_8(2)$ sending $e-f$ to $e+f+\alpha_1$"}
@@ -243,11 +403,11 @@ N = \begin{pmatrix}
 0&0&0&0&0&0&0&0&0&-1
 \end{pmatrix}
 $$
-satisfies $N^{\mathsf T}GN = G$, $\det N = -1$ and $N(e-f) = e+f+\alpha_1$. Hence $e-f$ and $e+f+\alpha_1$ lie in one $\Orth(K)$-orbit, and the two orbits (@def:group-orbit) of @thm:ou-e8-transitive cannot be separated by the invariants that separate these two vectors.
+satisfies $N^{\mathsf T}GN = G$, $\det N = -1$ and $N(e-f) = e+f+\alpha_1$. Hence $e-f$ and $e+f+\alpha_1$ lie in one $\Orth(K)$-orbit, as predicted by @thm:ou-e8-transitive.
 :::
 
 ::: {.proof}
-The products $N^{\mathsf T}GN$ and $N(e-f)$ are computed in exact (@def:exact-complex) integer arithmetic in `computations/reports/coble_789-transvection-and-isometry.py`, whose transcript `-run.txt` prints `N^T G_K N = G_K: True`, `det N = -1` and `N(e-f) = e+f+a_1: True`. The computation serves @thm:ou-e8-transitive as a certificate for this one pair, not as its proof; the proof of transitivity is the chamber (@def:coble-polarization-classes) argument there.
+The products $N^{\mathsf T}GN$ and $N(e-f)$ are computed in exact (@def:exact-complex) integer arithmetic in `computations/reports/coble_789-transvection-and-isometry.py`, whose transcript `-run.txt` prints `N^T G_K N = G_K: True`, `det N = -1` and `N(e-f) = e+f+a_1: True`. The matrix gives an explicit transporter for this pair; the general transitivity proof is @thm:ou-e8-transitive.
 :::
 
 ::: {.lemma #lem:ze-translates-in-gent title="The $\ZZ e'$-translates of $\delta$ are realised by $\gent$"}
@@ -333,7 +493,9 @@ The map $\Phi_0$ of @thm:b2-zero-cusps has empty fibre over Sterk's cusp $1$ (@p
 :::
 
 ::: {.proof}
-The fibres of $\Phi_0$ partition the $0$-cusps of $D(T_\Co)/R$: $\Phi_0$ is well defined by @thm:b2-zero-cusps(1), and the cusp set of $F_{\En,2}$ is the disjoint union of the five orbits (@def:group-orbit) of Sterk's representatives. The fibre over cusp $1$ is empty (@prop:fibre-cusp-one-empty). For $k = 2,3,4,5$ the representative $\eta_k$ is a primitive isotropic vector (@def:isotropic-subspace) of $T_\Co$, so its $R$-orbit is a $0$-cusp of $D(T_\Co)/R$ lying over cusp $k$; by @thm:orbit-per-cusp the four classes $[\eta_k]$ lie in four distinct $P$-orbits, hence the four $R$-orbits are distinct, and by @thm:four-r-orbits there are exactly four of them. So each of the four fibres over $2,3,4,5$ contains exactly one of the four $R$-orbits.
+
+Apply @thm:b2-all-line-fibres to @thm:b2-zero-cusps. This gives all four fibres directly. The separate discriminant-class identification of @thm:orbit-per-cusp labels their classes.
+
 :::
 
 ::: {.lemma #lem:cusp-incidence-rule title="Incidence of the cusps of $D(T_\Co)/R$"}
@@ -349,7 +511,7 @@ For $k\in\{2,3,4,5\}$ let $0_k$ be the $0$-cusp of $D(T_\Co)/R$ over Sterk's $0$
 ::: {.theorem #thm:one-cusp-multiplicities title="The number of $1$-cusps of $D(T_\Co)/R$ over each Sterk type"}
 Let $m_T$ be the number of $1$-cusps of $D(T_\Co)/R$ lying over Sterk's $1$-cusp of type $T\subset\{1,2,3,4,5\}$ [@AEGS25, Not. 3.1]. Then
 
-1. $m_T = 0$ for the four types containing $1$ (@lem:one-cusp-over-cusp-one-empty), and $m_T\geq1$ for the five others (@lem:five-one-cusps-nonempty(3));
+1. $m_T = 0$ for the four types containing $1$ (@lem:one-cusp-over-cusp-one-empty), and $m_T\geq1$ for the five others (@thm:five-one-cusps-nonempty(3));
 2. $\sum_T m_T = 7$ and $\sum_T m_T\,\abs{T\cap\{2,3,4,5\}} = 13$;
 3. consequently $m_{\{2,4,5\}} = 1$, $m_{\{5,5\}} = 2$, and exactly one of $m_{\{4,5\}}$, $m_{\{3,5\}}$, $m_{\{3,4\}}$ equals $2$ while the other two equal $1$. In particular every nonempty fibre is a set of one or two points;
 4. the degrees of the four $0$-cusps are therefore $0_2$ of degree $1$ and
@@ -362,36 +524,28 @@ $$
 \end{cases}
 $$
 with $13$ incidence edges in each case;
-5. the third case occurs, by the computation of `computations/reports/coble_789-one-cusp-multiplicities.py` recorded at $5$ below: $m_{\{3,5\}} = 2$, $m_{\{3,4\}} = m_{\{4,5\}} = 1$. So the multiplicities are $(1,1,2,1,2)$ for the types $(\{2,4,5\},\{4,5\},\{3,5\},\{3,4\},\{5,5\})$, and the degrees of the four $0$-cusps are $1,3,3,6$ for $0_2,0_3,0_4,0_5$, with $13$ incidence edges.
+5. the third case occurs, by @thm:b2-plane-root-pair-orbits; the independent computation of `computations/reports/coble_789-one-cusp-multiplicities.py` gives the same result: $m_{\{3,5\}} = 2$, $m_{\{3,4\}} = m_{\{4,5\}} = 1$. So the multiplicities are $(1,1,2,1,2)$ for the types $(\{2,4,5\},\{4,5\},\{3,5\},\{3,4\},\{5,5\})$, and the degrees of the four $0$-cusps are $1,3,3,6$ for $0_2,0_3,0_4,0_5$, with $13$ incidence edges.
 :::
 
 ::: {.proof}
-$1$ is @lem:one-cusp-over-cusp-one-empty and @lem:five-one-cusps-nonempty(3).
 
-$2$. The left sum counts the $1$-cusps of $D(T_\Co)/R$, that is the $R$-orbits on the primitive isotropic planes of $T_\Co$, and these number $7$ [@thm:coble-integral-lifting-fibre(4)(b)]. The right sum counts the pairs (a $1$-cusp, a $0$-cusp of $D(T_\Co)/R$ in its closure), by the incidence of @lem:cusp-incidence-rule and [@AEGS25, Not. 3.1], which makes the $0$-cusps in the closure exactly the labels in $T$ intersected with $\{2,3,4,5\}$, since the $0$-cusps of $D(T_\Co)/R$ are $0_2$, $0_3$, $0_4$, $0_5$ (@thm:cusp-fibres-four) and there is none over $1$. Those pairs are the $R$-orbits of flags (a primitive isotropic line in a primitive isotropic plane) of $T_\Co$, and these number $13$: the flag orbits and the edges of $R_{\gent}$ are both $13$ [@thm:coble-integral-lifting-fibre(4)(b) and @prop:coble-flag-orbits-and-edges(3)].
+The vanishing in (1) is @lem:one-cusp-over-cusp-one-empty. The exact five multiplicities in (5) follow from @thm:b2-plane-root-pair-orbits and @thm:b2-one-cusps. Their sum is seven, and by @lem:cusp-incidence-rule the sum weighted by the number of distinct labels is $3+2+4+2+2=13$, giving (2). The alternatives in (3)--(4) can also be recovered from (1)--(2): starting with one at each of the five types gives five planes and ten edges; the two additional planes must contribute three edges, necessarily one of the one-label type and one of the two-label types. Summing the multiplicities at each label then gives the displayed three cases. The root-pair theorem fixes the third case, and summing at the four labels gives $1,3,3,6$. The earlier independent calculation of computations/reports/coble_789-one-cusp-multiplicities.py agrees; neither its total plane count nor its total flag count is needed for this proof.
 
-$3$. Put $e_T \definedas m_T - 1\geq0$ on the five types with nonempty fibre; by $2$, $\sum e_T = 7-5 = 2$ and $\sum e_T\abs{T\cap\{2,3,4,5\}} = 13-10 = 3$. The five weights are $3,2,2,2,1$ for $T = \{2,4,5\},\{4,5\},\{3,5\},\{3,4\},\{5,5\}$. Two units of excess with total weight $3$ must sit one on a type of weight $2$ and one on the type of weight $1$: a single type carrying both units would contribute twice its weight, which is even and not $3$, and two units on two types of weight $2$ contribute $4$. So $e_{\{5,5\}} = 1$, $e_{\{2,4,5\}} = 0$, and exactly one of the three remaining $e$'s equals $1$. Since each $m_T$ is the cardinality of the fibre over $T$ (@thm:b2-one-cusps), each nonempty fibre has one or two points.
-
-$4$ is the incidence rule of @lem:cusp-incidence-rule read with the multiplicities of $3$: the degree of $0_k$ is $\sum_{T\ni k}m_T$, and the three possibilities for the middle weights give the three triples displayed; the total is $\sum_T m_T\abs{T\cap\{2,3,4,5\}} = 13$ in each case by $2$.
-
-$5$. The record `computations/reports/coble_gco_plane-orbits-run.txt` prints, for each of the seven $R$-orbits of primitive isotropic planes of $T_\Co$, the class data of @prop:coble-flag-orbits-and-edges: the $H$-orbits of the nonzero classes of $J(\Pi)$ under their discriminant-orbit sizes, $(2,135,270)$, $(135)$, $(120,135)$, $(135)$, $(120,135)$, $(120,270)$, $(135,270)$, and the flag counts $3,1,2,1,2,2,2$. By @prop:coble-flag-orbits-and-edges(1) the primitive lines of a plane fall into the nonzero classes of $J(\Pi)$, and by (2), applied with $\Gamma = R$, an $R$-orbit of lines of $T_\Co$ is determined by the $H$-orbit of its class, $H = \bar\rho(R) = P$; so the $0$-cusps of $D(T_\Co)/R$ in the closure of the $1$-cusp are the $H$-orbits of those classes, one for each distinct size in the list. By @thm:orbit-per-cusp the $P$-orbit of $[\eta_k/2]$ has size $2$, $120$, $270$, $135$ for $k = 2,3,4,5$, so the size list is the set of Sterk labels of the plane, that is its type [@AEGS25, Not. 3.1]. The sizes are pairwise distinct in each plane, so the number of $0$-cusps through the $1$-cusp equals its flag count, which is the equality case of @prop:coble-flag-orbits-and-edges(3) and reproduces the $13$ edges. The seven planes are therefore of types $\{2,4,5\}$, $\{5\}$, $\{3,5\}$, $\{5\}$, $\{3,5\}$, $\{3,4\}$, $\{4,5\}$, where $\{5\}$ is Sterk's $\{5,5\}$. So $m$ is $1,1,2,1,2$ on $(\{2,4,5\},\{4,5\},\{3,5\},\{3,4\},\{5,5\})$, which is the third alternative of $3$ and $4$. The type $\{5,5\}$ is the label set $\{5\}$: the two plane orbits of that label set each meet $0_5$ once, which is the degree $2$ that $0_5$ gains from them. The computation is `computations/reports/coble_789-one-cusp-multiplicities.py`, which reads that record, checks that the sizes are pairwise distinct and that their number is the flag count plane by plane, and checks the totals $7$ and $13$.
 :::
 
 ::: {.theorem #thm:cusp-diagram-tco title="The cusp diagram of $D(T_\Co)/R$"}
 1. *$0$-cusps.* There are four, written $0_2$, $0_3$, $0_4$, $0_5$, lying one over each of Sterk's $0$-cusps $2$, $3$, $4$, $5$, and none over cusp $1$ (@thm:cusp-fibres-four); in the marked form the same four are the marked $0$-cusps of @thm:coble-cusp-admissibility(2).
-2. *$1$-cusps.* A $1$-cusp of $D(T_\Co)/R$ lies over exactly one of Sterk's nine $1$-cusps, whose type is a subset $T\subset\{1,2,3,4,5\}$ in the notation of [@AEGS25, Not. 3.1] and [@Ste91, §4.3.15], as the volume uses it at @thm:coble-cusp-admissibility(3). There are none over the four types $\{1,2\}$, $\{1,3\}$, $\{1,4\}$, $\{1,5\}$ (@lem:one-cusp-over-cusp-one-empty), and $7$ in all over the five types $\{2,4,5\}$, $\{4,5\}$, $\{3,5\}$, $\{3,4\}$, $\{5,5\}$: the fibre over $\{2,4,5\}$ is a single point, that over $\{5,5\}$ has two points, and exactly one of the fibres over $\{4,5\}$, $\{3,5\}$, $\{3,4\}$ has two points while the other two are single points (@thm:one-cusp-multiplicities).
+2. *$1$-cusps.* A $1$-cusp of $D(T_\Co)/R$ lies over exactly one of Sterk's nine $1$-cusps, whose type is a subset $T\subset\{1,2,3,4,5\}$ in the notation of [@AEGS25, Not. 3.1] and [@Ste91, §4.3.15], as the volume uses it at @thm:coble-cusp-admissibility(3). There are none over the four types $\{1,2\}$, $\{1,3\}$, $\{1,4\}$, $\{1,5\}$ (@lem:one-cusp-over-cusp-one-empty), and $7$ in all over the five types $\{2,4,5\}$, $\{4,5\}$, $\{3,5\}$, $\{3,4\}$, $\{5,5\}$: the fibre over $\{2,4,5\}$ is a single point, that over $\{5,5\}$ has two points, and the fibre over $\{3,5\}$ has two points and those over $\{4,5\}$ and $\{3,4\}$ are single points (@thm:b2-plane-root-pair-orbits).
 3. *Incidence.* For $k\in\{2,3,4,5\}$ the $0$-cusp $0_k$ lies in the closure of a $1$-cusp over $T$ exactly when $k\in T$ (@lem:cusp-incidence-rule). Consequently $0_2$ meets only the $1$-cusps over $\{2,4,5\}$, $0_3$ those over $\{3,5\}$ and $\{3,4\}$, $0_4$ those over $\{2,4,5\}$, $\{4,5\}$ and $\{3,4\}$, and $0_5$ those over $\{2,4,5\}$, $\{4,5\}$, $\{3,5\}$ and $\{5,5\}$.
-4. The number of incidence edges is $\sum_T m_T\,\#(T\cap\{2,3,4,5\}) = 13$, and the degrees of $0_2$, $0_3$, $0_4$, $0_5$ are $1$, $3$, $3$, $6$ (@thm:one-cusp-multiplicities(5), where the multiplicities are proved from the discriminant counts $7$ and $13$ of @thm:coble-integral-lifting-fibre(4)(b) and the plane-orbit record, read through @prop:coble-flag-orbits-and-edges and @thm:orbit-per-cusp).
+4. The number of incidence edges is $\sum_T m_T\,\#(T\cap\{2,3,4,5\}) = 13$, and the degrees of $0_2$, $0_3$, $0_4$, $0_5$ are $1$, $3$, $3$, $6$ (@thm:one-cusp-multiplicities(5), where the multiplicities are proved by the actual Enriques plane-stabilizer action of @thm:b2-plane-root-pair-orbits).
 :::
 
 ::: {.proof}
-$1$ is @thm:cusp-fibres-four, and $2$ is @thm:b2-one-cusps with @lem:one-cusp-over-cusp-one-empty and @lem:five-one-cusps-nonempty.
 
-$3$ is @lem:cusp-incidence-rule.
+The zero-cusp fibres are @thm:b2-all-line-fibres. The one-cusp fibres are @lem:one-cusp-over-cusp-one-empty and @thm:b2-plane-root-pair-orbits, by the B2 correspondence. Incidence is @lem:cusp-incidence-rule. For every label $k$, its degree is $\sum_{T\ni k}m_T$; the local multiplicities of @thm:one-cusp-multiplicities give $1,3,3,6$ and thirteen edges.
 
-$4$ is the incidence rule read with the multiplicities of @thm:one-cusp-multiplicities(5): the degree of $0_k$ is $\sum_{T\ni k}m_T$, which gives $1$, $3$, $3$, $6$, and the total is $13$ by @thm:one-cusp-multiplicities(2). Those multiplicities are proved on the discriminant route: the $R$-orbits on primitive isotropic planes and on flags number $7$ and $13$ (@thm:coble-integral-lifting-fibre(4)(b)); a plane's type is the set of $H$-orbits of the nonzero classes of $J(\Pi)$, one per distinct discriminant-orbit size (@prop:coble-flag-orbits-and-edges(1), (2)); those sizes are the labels $2,3,4,5$ by @thm:orbit-per-cusp; and the seven plane orbits of the record split $1,1,2,1,2$ over the five types.
+The argument uses the integral Enriques cusp stabilizers and their actual action on the boundary quotients, not the generators of $\Orth(T_\Co)$ or a prior Coble cusp count. The independent integral incidence theorem @thm:coble-integral-marked-flag-incidence gives the same graph.
 
-The separate computation of the stabilizer's orbits is a consistency check and not a proof step: it returns upper bounds $(1,4,2,2,3)$ from the library's `setwise_stabilizer` generator family, which is incomplete at three of the five types, as @rmk:plane-stabilizer-orbit-attempt records. Those bounds are consistent with the five values $1,1,2,1,2$ and do not sharpen them.
 :::
 
 ::: {.remark #rmk:plane-stabilizer-orbit-attempt title="The library's plane-stabilizer family, and the orbits it gives"}
@@ -399,13 +553,15 @@ The computation the $1$-cusp route needs — the image of $\Stab_{\gent}(\Pi)$ i
 
 The orbits it returns on the eight antipodal pairs are, for the types $(\{2,4,5\},\{4,5\},\{3,5\},\{3,4\},\{5,5\})$, the tuple $(1,4,2,2,3)$. A subgroup's orbits refine the whole stabilizer's, so these are UPPER BOUNDS for the five fibres, obtained from a generator family that is not complete: the independently computed values of @thm:one-cusp-multiplicities are $(1,1,2,1,2)$. The two agree at $\{2,4,5\}$ and $\{3,5\}$ and disagree at $\{4,5\}$, $\{3,4\}$ and $\{5,5\}$, so the family the library returns generates a proper subgroup of the stabilizer there: it is not certified complete, which is the same deficit that `vector_stabilizer_generators` is documented with for the vector case.
 
-Consequently the multiplicities remain those of the discriminant route, and the $1$-cusp side of the diagram is not derived from the cusp stabilizer. The request for a certified-complete plane-stabilizer family is written out in `computations/reports/coble_789-sage-extensions-request.md`, with this run as the witness; the connected GitHub connection is read-only for issues, so it is recorded there rather than posted.
+The exact action on root pairs is now obtained from the discriminant image of the integral Enriques plane stabilizer in @thm:b2-plane-root-pair-orbits, without requiring the incomplete library family to generate the whole stabilizer. The request for a certified-complete plane-stabilizer family is written out in `computations/reports/coble_789-sage-extensions-request.md`, with this run as the witness; the connected GitHub connection is read-only for issues, so it is recorded there rather than posted.
 :::
 
 ::: {.remark #rmk:certified-versus-printed-chamber title="The certified cusp-$2$ chamber and Sterk's printed roots"}
-The ten walls of the certified chamber of @thm:ou-e8-transitive are $\alpha_1,\dots,\alpha_8$, $-e+f$ and $\bar\alpha_8-2f$ in the coordinates of `computations/reports/coble_TEn-chambers-run.txt`. Sterk prints the last of them as $\alpha_9 = \bar\alpha_8+2f$ [@Ste91, 4.3.6], a different vector: the two differ by $4f$, and the record `computations/reports/coble_sterk-reflection-subgroups-run.txt` reports that nine of his ten printed roots are walls of the certified chamber. The count of $(-2)$-walls is one in both cases, since $-2f-\omega_8$ has square $-4$; what the printed set cannot be used for is the chamber-translate principle, which needs a fundamental chamber and is therefore applied above to the certified one. The identification of Sterk's ten printed roots with the white nodes of [@AEGS25, Figs.~7--8] is unaffected: it concerns the simple $(-2)$- and $(-4)$-roots at each cusp, and the white node at cusp $2$ is $e-f$ in both lists.
+The ten walls used in the earlier chamber proof of @thm:ou-e8-transitive are $\alpha_1,\dots,\alpha_8$, $-e+f$ and $\bar\alpha_8-2f$ in the coordinates of `computations/reports/coble_TEn-chambers-run.txt`. Sterk prints the last of them as $\alpha_9 = \bar\alpha_8+2f$ [@Ste91, 4.3.6], a different vector: the two differ by $4f$, and the record `computations/reports/coble_sterk-reflection-subgroups-run.txt` reports that nine of his ten printed roots are walls of the certified chamber. The count of $(-2)$-walls is one in both cases, since $-2f-\omega_8$ has square $-4$; what the printed set cannot be used for is the chamber-translate principle, which needs a fundamental chamber and was therefore applied in that argument to the computed chamber. The proof of @thm:ou-e8-transitive uses the odd unimodular realization, not a chamber certificate. The identification of Sterk's ten printed roots with the white nodes of [@AEGS25, Figs.~7--8] is unaffected: it concerns the simple $(-2)$- and $(-4)$-roots at each cusp, and the white node at cusp $2$ is $e-f$ in both lists.
 :::
 
-::: {.remark #rmk:cusp-fibre-what-remains title="Which input decides which fibre"}
-The fibre over Sterk's $0$-cusp $2$ is decided directly: the image of $\Stab_{\gent}(e')$ is the full orthogonal group of the cusp lattice [@Ste91, 4.3.6], that group is transitive on the $(-2)$-vectors (@thm:ou-e8-transitive), and the $\ZZ e'$-translates are absorbed by the transvections of @lem:ze-translates-in-gent. At Sterk's $0$-cusps $3$, $4$, $5$ the same argument does not apply, because the stabilizer image is the group generated by the printed reflections and the symmetries of their diagram, $\{\pm1\}W_k\rtimes S_k$ [@Ste91, 4.3.7--4.3.9], and $W_k$ is a proper subgroup of $W(K_k)$ of index $240$, $270$, $34\,560$ (@thm:sterk-reflection-subgroup-index); what decides those three fibres is the count of four $R$-orbits (@thm:four-r-orbits) together with @prop:fibres-three-four-five. The five $1$-cusp fibres are decided in two steps, and neither is a computation of the image of $\Stab_{\gent}(\Pi)$ in $\Orth(K_\Pi)$. What the published cusp groups give at a $1$-cusp is a subgroup of $\GL(\Pi)$: the intersection of the image of $\Stab_{\gent}(\Pi)$ in $\GL(\Pi)$ with $\SL(\Pi)$ is $\Gamma(2)$ for the type $\{2,4,5\}$ and $\Gamma^1(2)$ for $\{4,5\}$, $\{3,5\}$ and $\{3,4\}$ [@Ste91, §4.3.16--4.3.17], as the volume's count of plane orbits records. That group acts on $\Pi$, not on $K_\Pi$, so it does not act on the sixteen classes of square $-2$; the action of the stabilizer on those classes is a further datum. By @lem:reflections-fix-the-pairs the reflections inside $\Stab_{\gent}(\Pi)$ --- the ones @thm:coble-cusp-admissibility(1) certifies to lie in $\gent$ --- fix all eight pairs, so the orbits on the pairs are those of the image modulo the reflection subgroup, and no page of the volume states generators for that image; what reaches the pairs is the $P$-action on $A_{T_\Co}$ of @prop:coble-flag-orbits-and-edges, which is why the multiplicities are computed there and not here. First @lem:five-one-cusps-nonempty, from the divisibility computation of `computations/reports/coble_789-one-cusp-divisibility.py`, gives one orbit per $(-2)$-class and hence at most eight per fibre (@lem:minus-id-in-gent); then @thm:one-cusp-multiplicities fixes the five multiplicities from the counts $7$ and $13$ of @thm:coble-integral-lifting-fibre(4)(b) and the plane-orbit record `computations/reports/coble_gco_plane-orbits-run.txt`, read through @prop:coble-flag-orbits-and-edges and the explicit identification of cusp labels given by @thm:orbit-per-cusp. So the multiplicities are computed by the volume's discriminant route and attributed to the types here, not computed from the cusp stabilizer; the outcome agrees with the B2 bound of eight and with the total $7$.
+::: {.remark #rmk:cusp-fibre-what-remains title="The local stabilizers in B2 and B4"}
+
+The discriminant-kernel action on each divisibility-two line quotient suffices for the zero-cusp fibres (@thm:b2-all-line-fibres), including the three cases where the image of the marked Enriques stabilizer in the full orthogonal group of the cusp lattice is proper [@Ste91, §§4.3.7--4.3.9]. For planes the published modular subgroups of [@Ste91, §§4.3.16--4.3.17] act on $\Pi$ rather than on $K_\Pi$. The required additional action on the root pairs is computed in @thm:b2-plane-root-pair-orbits from the exact discriminant image of the Enriques plane stabilizer and its induced action on $D(\Pi)^\perp/D(\Pi)$. The resulting B4 graph is @thm:cusp-diagram-tco. These are statements about $D(T_\Co)/R$; their transfer to the geometric monodromy quotient requires the separate identification of research#779.
+
 :::

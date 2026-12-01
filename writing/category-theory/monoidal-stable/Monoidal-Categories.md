@@ -95,7 +95,7 @@ $$
 
 ::: {.proposition #prop:projective-dualizable title="Finitely generated projective modules are dualizable"}
 
-Let $R$ be a commutative (@def:operation-axioms) ring, let $A$ be a finitely generated projective (@def:module-subcategories) $R$-module, and put $A^\vee\definedas\Hom_R(A,R)$.
+Let $R$ be a commutative (@def:operation-axioms) ring, let $A$ be a finitely generated projective (@def:finitely-generated-projective-module) $R$-module, and put $A^\vee\definedas\Hom_R(A,R)$.
 Then $A$ is dualizable (@def:dualizable-object) in $(R\text{-}\mathbf{Mod},\tensor_R,R)$ with dual $A^\vee$ and evaluation (@def:dualizable-object) $\operatorname{ev}_A(f\tensor a)=f(a)$.
 The biduality morphism
 $$
@@ -188,17 +188,38 @@ The inverse axiom uses the diagonal, which the cartesian structure supplies; gro
 
 ## The Grothendieck group of a monoidal structure {#sec-k0}
 
-::: {.definition #def:k0-monoidal title="$K_0$ of a symmetric monoidal category" defines="$S^{\mathrm{iso}}$; Grothendieck group; $K_0^{\tensor}(S)$"}
-
-Let $S$ be a symmetric monoidal category (@def:braided-symmetric) whose isomorphism (@def:isomorphism-of-objects) classes of objects form a set $S^{\mathrm{iso}}=\pi_0(S^{\simeq})$.
-Then $\tensor$ makes $S^{\mathrm{iso}}$ an abelian monoid (@def:semigroup-monoid) with identity $[e]$, and
+::: {.construction #cons:monoidal-localization title="Quillen's symmetric monoidal localization" defines="$C^{-1}C$"}
+Let $S$ be a symmetric monoidal category (@def:braided-symmetric) with small core $C=S^{\simeq}$ (@def:core), and write $e$ for its monoidal unit. In a strict monoidal model of $C$, Quillen's localization $C^{-1}C$ has objects $(x,y)$ with $x,y\in C$. A morphism $(x,y)\to(x',y')$ is represented by an object $t\in C$ and isomorphisms
 $$
-K_0^{\tensor}(S)
+f\colon t\tensor x\isoto x',\qquad g\colon t\tensor y\isoto y'.
 $$
-is its group (@def:group) completion: the abelian group with one generator $[s]$ for each isomorphism class and the relations $[s\tensor t]=[s]+[t]$ [@Wei13, §II.5.1.2].
-
-When $S$ has a second symmetric monoidal product that distributes over the first, the group completion inherits a multiplication from it.
-For a commutative (@def:operation-axioms) ring $R$ and the category of finitely generated projective (@def:module-subcategories) $R$-modules under $\oplus$, the tensor product makes $K_0(R)$ a commutative ring with unit $[R]$ [@Wei13, §II.2].
+Representatives $(t,f,g)$ and $(u,f',g')$ are equivalent if an isomorphism $a\colon t\isoto u$ satisfies $f=f'\circ(a\tensor\id_x)$ and $g=g'\circ(a\tensor\id_y)$. Composition uses the tensor product of the stabilizing objects and composition of the respective isomorphisms. The monoidal operation on pairs is componentwise, using the symmetry to compose the stabilizations [@Wei13, Ch. IV, Definition 4.2 and Remark 4.2.2].
 :::
 
-The set $S^{\mathrm{iso}}$ is $\pi_0$ of the core $S^{\simeq}$ (@def:core), so $K_0^{\tensor}$ is an invariant of isomorphism classes and is functorial for symmetric monoidal functors.
+::: {.definition #def:monoidal-k-space title="Monoidal K-theory space" defines="$K(S)$"}
+The *monoidal K-theory space* of $S$ is the classifying space $K(S)=B(C^{-1}C)$ of @cons:monoidal-localization [@Wei13, Ch. IV, Definition 4.3].
+:::
+
+::: {.definition #def:k0-monoidal title="Monoidal Grothendieck group" defines="monoidal Grothendieck group; $K_0(S)$"}
+The *monoidal Grothendieck group* of $S$ is $K_0(S)=\pi_0K(S)$ (@def:monoidal-k-space), with its operation induced by the monoidal structure.
+:::
+
+::: {.proposition #prop:k0-group-completion title="The group-completion property of monoidal K-theory"}
+The canonical map $\pi_0(C)\to K_0(S)$, $[x]\mapsto[(x,e)]$, exhibits $K_0(S)$ as the universal abelian group completion of the commutative monoid $\pi_0(C)$ [@Wei13, Ch. IV, Lemma 4.3.1].
+:::
+
+::: {.proof}
+The component of $(y,x)$ is the inverse of that of $(x,y)$: their product is isomorphic to $(x\tensor y,x\tensor y)$, to which $(e,e)$ has a stabilization morphism. Thus $K_0(S)$ is an abelian group, and the indicated map is a monoid homomorphism. For any monoid homomorphism $\varphi\colon\pi_0(C)\to A$ to an abelian group, set $\widetilde\varphi([(x,y)])=\varphi([x])-\varphi([y])$. A morphism represented by $t$ identifies $[x']=[t]+[x]$ and $[y']=[t]+[y]$, so this difference is invariant along each edge of the nerve. It therefore descends to components and is additive. It extends $\varphi$, and uniqueness follows since every component $[(x,y)]$ is the difference of $[(x,e)]$ and $[(y,e)]$.
+:::
+
+::: {.corollary #cor:k0-multiplicative title="Multiplication on monoidal K-theory in degree zero"}
+If a second symmetric monoidal product on $S$ distributes over the first and induces a unital commutative semiring structure on $\pi_0(C)$, then $K_0(S)$ is a commutative ring under the induced multiplication.
+:::
+
+::: {.proof}
+Distributivity makes the second product additive in each variable. By @prop:k0-group-completion it extends uniquely in each variable to a bilinear map on $K_0(S)$. Associativity, commutativity, and the unit identity hold on the generating images of objects and hence on the whole group by additivity.
+:::
+
+::: {.example #ex:k0-projective-modules title="The Grothendieck ring of a commutative ring"}
+For a commutative ring $R$, take the symmetric monoidal category of finitely generated projective $R$-modules under direct sum. Tensor product of such modules induces the second product, so @cor:k0-multiplicative gives the usual ring $K_0(R)$ with unit $[R]$ [@Wei13, Ch. II, §2].
+:::

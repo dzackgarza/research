@@ -9,14 +9,14 @@ Lattices in the same genus have the same rank, signature, and determinant, but m
 We define the **class group** $\cl(L)$ to be the set of isometry classes within a genus, and the **class number** as the size of $\cl(L)$.
 We note that for indefinite even lattices $L$, one typically expects the class number of $L$ to be one.
 For definite lattices, the situation is reversed, and having class number one is somewhat rare.
-The large-rank genus claim requires a definiteness hypothesis: as written, the inequality $\rank(L)>16+\ell(L)$ does **not** imply that the genus contains at least two isometry classes. Indeed, $L=U\perp E_8(-1)^{\perp2}$ is an even unimodular lattice of rank $18$ and signature $(1,17)$, hence $\ell(L)=0$ and $18>16$, but its genus has exactly one class by the classification of indefinite even unimodular lattices ([Huybrechts, *Lectures on K3 Surfaces*, Ch. 14, Thm. 1.1](https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf#page=284)). More generally, for even indefinite lattices of fixed signature and discriminant quadratic form, $\rank(L)\geq\ell(A_L)+2$ is a sufficient uniqueness criterion ([ibid., Thm. 1.5](https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf#page=285)). The scope of the different bound attributed to [@Sca87, §3.4] must not be transferred to the indefinite case without verifying its hypotheses.
+The large-rank genus claim requires a definiteness hypothesis: as written, the inequality $\rank(L)>16+\ell(L)$ does **not** imply that the genus contains at least two isometry classes. Indeed, $L=U\perp E_8(-1)^{\perp2}$ is an even unimodular lattice of rank $18$ and signature $(1,17)$, hence $\ell(L)=0$ and $18>16$, but its genus has exactly one class by the classification of indefinite even unimodular lattices ([@Huy16, Ch. 14, Theorem 1.1]). More generally, for even indefinite lattices of fixed signature and discriminant quadratic form, $\rank(L)\geq\ell(A_L)+2$ is a sufficient uniqueness criterion ([@Huy16, Ch. 14, Theorem 1.5]). The scope of the different bound attributed to [@Sca87, §3.4] must not be transferred to the indefinite case without verifying its hypotheses.
 :::
 
 #### p-Elementary Lattices
 
 A lattice $(L,\beta)$ is **$p$-elementary** if its discriminant group $A_L$ is a $p$-elementary abelian group, i.e., $A_L \cong (\zpz)^a$ for some integer $a \geq 0$.
 We will be particularly concerned with the case $p=2$.
-We call the exponent $a = \rank_{\FF_2} A_L$ the **2-rank** of the discriminant group.
+We call the exponent $a = \rank_{\bF_2} A_L$ the **2-rank** of the discriminant group.
 For a 2-elementary lattice $L$, let $L^{\adjoint} \definedas \dualof{L}(2)$.
 We say $L$ is **co-even** if $L^{\adjoint}$ is even and define the invariant $\delta = 0$, and **co-odd** otherwise and set $\delta = 1$.
 Equivalently, \begin{align}
@@ -41,7 +41,7 @@ The classification of such lattices is determined by three invariants:
 
 1. the rank $r = \rank_{\ZZ}(L)$,
 
-2. the 2-rank $a = \dim_{\FF_2}(A_L)$, or equivalently $\ell(L)$, and
+2. the 2-rank $a = \dim_{\bF_2}(A_L)$, or equivalently $\ell(L)$, and
 
 3. the coparity $\delta \in \{0,1\}$ as defined above.
 
@@ -62,9 +62,9 @@ v \oplus p & =q^{ 3} \\
 v \oplus q & =p^{ 3}
 \end{align*}
 
-The six relations present the **entire** isometry-class monoid of nondegenerate finite $2$-elementary quadratic forms, by @thm:2elementary-decomposition. Their abelian-group completion is therefore the orthogonal-sum monoidal Grothendieck group (@def:k0-monoidal), not merely a quotient of a free group:
+The six relations present the **entire** isometry-class monoid of nondegenerate finite $2$-elementary quadratic forms, by @thm:2elementary-decomposition. Their abelian-group completion is therefore the orthogonal-sum monoidal Grothendieck group (@def:k0-monoidal, @prop:k0-group-completion), not merely a quotient of a free group:
 \[
-K_0^{\perp}(\mathcal Q_{2,W}^{\simeq})\cong
+K_0(\mathcal Q_{2,W}^{\simeq})\cong
 \ZZ\langle[q]\rangle\oplus(\ZZ/4\ZZ)\langle[p]-[q]\rangle.
 \]
 Indeed $u+p=2p+q$ and $v+p=3q$ yield $u=p+q$, $v=3q-p$, and $v+q=3p$ yields $4(p-q)=0$; the other three relations introduce nothing further. Thus $[q]$ generates the free summand, while $[p]-[q]$ has order exactly four. This is proved in @cor:twoelementary-monoidal-k0. No identification is asserted with a different $K_0$ defined by exact sequences in a category whose exact structure has not been specified.

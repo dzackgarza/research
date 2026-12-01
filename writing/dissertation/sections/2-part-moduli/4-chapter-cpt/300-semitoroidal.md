@@ -11,9 +11,9 @@ $$
 .$$
 More precisely,
 
-::: {.definition title="Semifans"}
+::: {.definition #def:semifans title="Semifans"}
 let $V$ be a real finite-dimensional vector space, and let $C \subset V$ be an open, nondegenerate convex cone.
-A **semifan** $\mcf$ in $C$ is a collection of closed, convex, rational polyhedral cones $\sigma \subset \thecone{C}_{\QQ}$ such that:
+A *semifan* $\mcf$ in $C$ is a collection of closed, convex, rational polyhedral cones $\sigma \subset \thecone{C}_{\QQ}$ such that:
 
 - every face of every $\sigma \in \mcf$ belongs to $\mcf$;
 
@@ -26,7 +26,7 @@ In particular, $\mcf$ may be infinite and its support $\bigcup_{\sigma \in \mcf}
 This generalization allows, for example, arrangements arising from infinite or non-polyhedral wall structures, as well as dual complexes of degenerations; it thus extends the toroidal theory to situations where the properties of being globally polyhedral or locally finite fail.
 :::
 
-::: {.remark}
+::: {.remark #rmk:300-semitoroidal}
 Recall that the positive cone associated to a primitive isotropic sublattice and its rational closure define a real hyperbolic space by projectivization:
 $$
 \HH_I \definedas  \PP(\thecone{C}_{I}) \definedas \theset{
@@ -37,14 +37,14 @@ A **tiling** $\tiling_I$ of $\HH_I$ is a locally finite collection of convex pol
 If for every cone $\sigma \in \mcf_I$ there is a decomposition $\sigma = P \times H_{I, \RR}$ where $P \subset \bdlattice{T}{I, \RR}$ is a convex polytope and $H_{I, \RR} \subset \bdlattice{T}{I, \RR}$ is a fixed real linear subspace, then we say the lattice $H_I \definedas  H_{I, \RR} \cap \bdlattice{T}{I}$ is the **coning direction**, and the semifan (or equivalently the tiling) is **coned in the direction of $H_I$**.
 :::
 
-::: {.definition title="$\Gamma$-admissible semifans"}
+::: {.definition #def:gamma-admissible-semifans title="$\Gamma$-admissible semifans"}
 Let $T$ be an even lattice of signature $(2, n)$ and $\Gamma \leq \Orth(T)$ a neat arithmetic group.
 Let $\FG$ be the arithmetic quotient, and $\bbcpt{\FG}$ its Baily–Borel compactification.
 Each cusp of $\bbcpt{\FG}$ corresponds to a primitive isotropic subspace $I \subset T$.
 Let $\bdlattice{T}{I} = I^\perp / I$ be the associated boundary lattice and $\thecone{C}_{I, \QQ}$ the rational closure of the positive cone in $\bdlattice{T}{I, \RR}$.
-A **$\Gamma$-admissible semifan at the cusp determined by $I$** is a semifan $\mcf_I$ in $\thecone{C}_{I, \QQ}$, invariant under $\Stab_\Gamma(I)$ with finitely many $\Stab_\Gamma(I)$-orbits of cones.
+A *$\Gamma$-admissible semifan at the cusp determined by $I$* is a semifan $\mcf_I$ in $\thecone{C}_{I, \QQ}$, invariant under $\Stab_\Gamma(I)$ with finitely many $\Stab_\Gamma(I)$-orbits of cones.
 The support of $\mcf_I$ need not cover all of $\thecone{C}_{I, \QQ}$ nor be locally finite.
-A **compatible system of $\Gamma$-admissible semifans** is a collection $\semitorfan$, one for each cusp $I$, such that for every inclusion of cusps $I \subset J$ (that is, for inclusions of the underlying isotropic subspaces), the natural projection $\pi_{IJ} \colon \bdlattice{T}{I, \RR} \to \bdlattice{T}{J, \RR}$ satisfies
+A *compatible system of $\Gamma$-admissible semifans* is a collection $\semitorfan$, one for each cusp $I$, such that for every inclusion of cusps $I \subset J$ (that is, for inclusions of the underlying isotropic subspaces), the natural projection $\pi_{IJ} \colon \bdlattice{T}{I, \RR} \to \bdlattice{T}{J, \RR}$ satisfies
 $$
 \mcf_J = \left\{ \pi_{IJ}(\sigma) \st \sigma \in \mcf_I,\, \pi_{IJ}(\sigma) \text{ a cone of positive dimension} \right\}
 .$$
@@ -62,7 +62,7 @@ These may fail to be locally finite -- the boundary decomposition then glues tog
 
 #### Construction
 
-::: {.theorem title="Existence of semitoroidal compactifications [@Loo03]"}
+::: {.theorem #thm:existence-of-semitoroidal-compactifications-loo03 title="Existence of semitoroidal compactifications [@Loo03]"}
 Let $T$ be an even lattice of signature $(2, n)$, $\Gamma \leq \discriminantkernel{T}$ a neat arithmetic group, and $\FG$ the associated locally symmetric modular variety.
 Let $\semitorfan$ be a compatible system of $\Gamma$-admissible semifans ranging over Baily-Borel cusps $I$ of $\bd\bbcpt{\FG}$, as defined above.
 Then there exists a normal compactification $\semitorcpt{\FG}$ containing $\FG$ as an open dense subset, called the **semitoroidal compactification** associated to $\semitorfan$, with the following properties:
@@ -84,7 +84,7 @@ Note that unlike for fans, strata corresponding to Type $\III$ cones of a semifa
 This is Looijenga's construction [@Loo03], stated in the form used here: the four properties are proved there for a compatible system of $\Gamma$-admissible semifans, and the closing note on Type $\III$ cones — that the stabilizer may be infinite while the stratum remains a finite quotient — is part of the statement.
 :::
 
-::: {.definition
+::: {.definition #def:semitoroidal-compactifications
     title="{ Semitoroidal compactifications}"
 }
 Given a compatible system $\semitorfan$ of $\Gamma$-admissible semifans, the local model of the semitoroidal compactification near the cusp associated to $I$ is a toroidal embedding constructed from $\mcf_I$, typically a finite quotient of a toric embedding $X(\semitorfan)$ associated with the semifan.
@@ -94,7 +94,7 @@ The boundary of $\semitorcpt{\FG}$ is stratified by the cones and faces of all s
 This local-to-global structure enables interpolation between the $\bbcpt{\FG}$ and the maximal $\torcpt{\FG}$ by allowing the semifans to vary from trivial to polyhedral and locally finite.
 :::
 
-::: {.theorem title="Birational tower characterization [@AE23, Theorem 5.14]"}
+::: {.theorem #thm:birational-tower-characterization-ae23-theorem-5-14 title="Birational tower characterization [@AE23, Theorem 5.14]"}
 Let $\FG$ be a Type $\IV$ arithmetic quotient, and let $\cpt{\FG}$ be any normal compactification of $\FG$.
 The following are equivalent:
 
@@ -114,7 +114,7 @@ This is [@AE23, Thm. 5.14].
 For $(2)\Rightarrow(1)$ refine the semifans to fans; for $(1)\Rightarrow(2)$ take the semifan whose cones are the images of the cones of maximal dimension of the toroidal fan.
 :::
 
-::: {.theorem title="Recognition theorem for KSBA compactifications [@AE23, Theorem 9.1]"}
+::: {.theorem #thm:recognition-theorem-for-ksba-compactifications-ae23-theorem-9-1 title="Recognition theorem for KSBA compactifications [@AE23, Theorem 9.1]"}
 Let $R$ be a recognizable divisor in the moduli space of $S$-polarized K3 surfaces (in the sense of [@AE23]) corresponding to the moduli space $F_{\Gamma}$, where $\Gamma$ is the appropriate arithmetic subgroup of $\Orth(T)$ and $T\definedas S^{\perp \lkt}$.
 Then there exists a unique semifan $\mcf_R$ such that the normalization morphism $\semifancpt{\FG}{\mcf_R} \to \ksbacpt{\FG}^R$ identifies $\semifancpt{F_M}{\mcf_R}$ as the normalization of the KSBA compactification $\ksbacpt{\FG}^R$ associated to $R$.
 The cones of $\mcf_R$ are precisely the maximal subsets in which the combinatorial type of slc stable pairs is constant as a function of the *monodromy invariant* $\lambda$.
@@ -125,7 +125,7 @@ The cones of $\mcf_R$ are precisely the maximal subsets in which the combinatori
 This is the recognition theorem of [@AE23, Thm. 9.1], applied to the divisor $R$: recognizability is what makes the semifan unique, and the description of its cones by constancy of the combinatorial type of the stable pairs is part of the statement there.
 :::
 
-::: {.remark}
+::: {.remark #rmk:300-semitoroidal-2}
 For any recognizable divisor $R$ on $F_S$, the normalization of the KSBA compactification $\cpt{F}^R$ is a semitoroidal compactification, with the associated semifan $\mcf_R$ determined by $R$.
 A fundamental example of a recognizable divisor is the **rational curves divisor** $R_{\rcop}$ for moduli of degree $2d$ K3 surfaces:
 
@@ -154,25 +154,25 @@ Our work in @AEGS25 relies on the fact that recognizability was proved for ramif
 ::: {.definition #def:relevant-irrelevant title="Relevant and irrelevant roots"}
 Let $\bdlattice{T}{\eta}$ be the boundary lattice of signature $(1, n-1)$ for a $0$-cusp $\eta$, with stable reflection group $W = W(\Gamma_\eta)$, simple root system $\Phi = \Phi(\Gamma_\eta)$, and fundamental chamber $\thecone{C} = \thecone{C}_\eta$.
 The Coxeter diagram is $G = G(\Gamma_\eta)$.
-A partition $\Phi = \Phi^{\relevant} \sqcup \Phi^{\irrelevant}$ into **relevant** and **irrelevant** simple roots is defined as follows:
+A partition $\Phi = \Phi^{\relevant} \sqcup \Phi^{\irrelevant}$ into *relevant* and *irrelevant* simple roots is defined as follows:
 
-- The roots in $\Phi^{\irrelevant}$ (the **irrelevant roots**) are those for which, in every Kulikov model over the cusp $\eta$, the faces of $\thecone{C}$ defined using only mirrors from $\Phi^{\irrelevant}$ correspond to strata that are contracted in the KSBA stable model over $\eta$.
+- The roots in $\Phi^{\irrelevant}$ (the *irrelevant roots*) are those for which, in every Kulikov model over the cusp $\eta$, the faces of $\thecone{C}$ defined using only mirrors from $\Phi^{\irrelevant}$ correspond to strata that are contracted in the KSBA stable model over $\eta$.
 
-- The **relevant roots** are those in $\Phi^{\relevant} = \Phi \sm \Phi^{\irrelevant}$.
+- The *relevant roots* are those in $\Phi^{\relevant} = \Phi \sm \Phi^{\irrelevant}$.
 
 :::
 
-::: {.definition title="Generalized Coxeter Semifan [@AET23, Def. 4.16]"}
+::: {.definition #def:generalized-coxeter-semifan-aet23-def-4-16 title="Generalized Coxeter Semifan [@AET23, Def. 4.16]"}
 Fix a partition $\Phi = \Phi^{\irrelevant} \sqcup \Phi^{\relevant}$.
 Let $W^{\irrelevant} = \langle w_\alpha \st \alpha \in \Phi^{\irrelevant} \rangle \subset W$ denote the reflection subgroup generated by reflections in the irrelevant roots.
 The corresponding generalized chamber is
 $$
 \thecone{L} = \bigcup_{h \in W^{\irrelevant}} h(\thecone{C})
 $$
-The corresponding **generalized Coxeter semifan** $\mcf_{\generic}$ is the semifan whose maximal cones are $g(\thecone{C}_{\generic} )$ for $g \in W$, with faces given by all intersections of maximal cones not contained in any wall $\alpha^\perp$ for $\alpha \in \Phi^{\relevant}$.
+The corresponding *generalized Coxeter semifan* $\mcf_{\generic}$ is the semifan whose maximal cones are $g(\thecone{C}_{\generic} )$ for $g \in W$, with faces given by all intersections of maximal cones not contained in any wall $\alpha^\perp$ for $\alpha \in \Phi^{\relevant}$.
 :::
 
-::: {.remark}
+::: {.remark #rmk:300-semitoroidal-3}
 Passing from the Coxeter fan to the generalized Coxeter semifan corresponds to deleting nodes of $G(\Gamma_\eta)$ representing the irrelevant roots: walls $\alpha^\perp$ for $\alpha \in \Phi^{\irrelevant}$ are omitted, so maximal cones become unions of Weyl chambers glued along these "inactive mirrors".
 If $\Phi^{\irrelevant} = \varnothing$, this recovers the Coxeter fan, while if $\Phi^{\relevant} = \varnothing$, there is a single chamber and this recovers the Baily–Borel fan.
 Moreover, if $|W^{\irrelevant}| = \infty$, the resulting semifan is not locally finite, and the compactification is strictly semitoroidal.
@@ -186,12 +186,12 @@ We thus obtain a natural, purely combinatorial way to interpolate between the ma
 
 ::: {.definition #def:semifanposet title="{The semifan poset of a cone}"}
 Let $V$ be a real finite-dimensional vector space and $\thecone{C} \subset V$ an open convex cone.
-The **semifan poset** $\mathrm{SFan}(\thecone{C})$ is the set of all semifans in $\thecone{C}$, partially ordered by refinement: $\mcf \leq \mcf'$ if every cone of $\mcf$ is contained in a cone of $\mcf'$.
+The *semifan poset* $\mathrm{SFan}(\thecone{C})$ is the set of all semifans in $\thecone{C}$, partially ordered by refinement: $\mcf \leq \mcf'$ if every cone of $\mcf$ is contained in a cone of $\mcf'$.
 The maximal (finest) and minimal (coarsest) elements correspond to the finest locally polyhedral subdivision and the single full cone, respectively.
 :::
 
 ::: {.definition #def:semitoroidalposet title="{The semitoroidal compactification poset}"}
-The **semitoroidal compactification poset** $\theposet{S}_\Gamma$ of $\FG$ is the set of isomorphism classes of semitoroidal compactifications $\semitorcpt{\FG, \semitorfan}$ constructed from compatible systems of $\Gamma$-admissible semifans $\semitorfan$ ranging over the cusps $I$ of $\bbcpt{\FG}$.
+The *semitoroidal compactification poset* $\theposet{S}_\Gamma$ of $\FG$ is the set of isomorphism classes of semitoroidal compactifications $\semitorcpt{\FG, \semitorfan}$ constructed from compatible systems of $\Gamma$-admissible semifans $\semitorfan$ ranging over the cusps $I$ of $\bbcpt{\FG}$.
 $\theposet{S}_\Gamma$ is partially ordered: $\semifancpt{\FG}{ \semitorfan } \leq \semifancpt{\FG}{ \semifans{G} }$ if $\semifan{F}_I$ refines $\semifan{G}_I$ for all $I$.
 This order is reversed under induced morphisms, i.e., coarser semifans yield "smaller" compactifications.
 The maximal element corresponds to the maximal toroidal compactification; the minimal to the Baily–Borel compactification.
@@ -199,7 +199,7 @@ The maximal element corresponds to the maximal toroidal compactification; the mi
 
 ::: {.definition #def:coxetersemiposet title="{The Coxeter semitoroidal compactification poset}"}
 For each $0$-cusp $\eta$ of $\bbcpt{\FG}$, let $G(\Gamma_\eta)$ be the stable Coxeter diagram, and $\theposet{P}_{G(\Gamma_\eta)}$ the poset of subdiagrams under inclusion.
-Define the **Coxeter semitoroidal compactification poset** of $\FG$ as the coproduct poset
+Define the *Coxeter semitoroidal compactification poset* of $\FG$ as the coproduct poset
 $$
 \theposet{P}_\Gamma \definedas  \coprod_{\eta \in \bd\bbcpt{\FG}} \theposet{P}_{G(\Gamma_\eta)}
 .$$
@@ -220,7 +220,7 @@ So a tuple $(D_\eta)$ determines a semifan $\semifan{F}(D)$ at each $0$-cusp, an
 Inclusion of subdiagrams corresponds to omitting fewer walls, hence to refinement of semifans, and refinement gives the morphisms of @prop:coxsemiposetmap's third sentence; the tuple with no node omitted reproduces the Coxeter fan, and the tuple with all nodes omitted gives the Baily--Borel fan $\BBfan$.
 :::
 
-::: {.remark}
+::: {.remark #rmk:300-semitoroidal-4}
 The poset $\theposet{S}_\Gamma$ of semitoroidal compactifications organizes all normal compactifications arising from systems of $\Gamma$-admissible semifans over the boundary strata of $\FG$.
 The Coxeter semitoroidal subposet $\theposet{P}_\Gamma$ parameterizes those compactifications obtained as Coxeter-type (generalized Coxeter semifan) coarsenings of local reflection decompositions, and is canonically identified with the product of subdiagram posets at all $0$-cusps.
 The product $\theposet{P}_\Gamma$ thus parameterizes exactly the semitoroidal compactifications of $\FG$ arising from generalized Coxeter semifans, distinguished in the full semitoroidal poset $\theposet{S}_\Gamma$.
