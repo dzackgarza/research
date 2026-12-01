@@ -11,7 +11,8 @@ Two artifacts, because the two obligations are different mathematics.
   its part F (see §"The two falsified assertions" below).
 * `computations/reports/coble_860-binary-models.py` with its run
   `computations/reports/coble_860-binary-models-run.txt` (Sage 10.8, about 13 s
-  wall, as its own header records, 737 assertions, exit 0, stderr empty), and
+  wall, as its own header records, 740 assertions, exit 0, stderr containing
+  only the wall/RSS line), and
   the two tables it generates,
   `computations/reports/860-binary-table.tsv` (machine readable) and
   `computations/reports/860-binary-table.md`. This is the BINARY_MODELS
@@ -19,6 +20,11 @@ Two artifacts, because the two obligations are different mathematics.
   characteristic-two models with their invariants, refinements, centralizers and
   Arf invariants; their application to the Coble complement; and the complete
   odd-order table, both types, through dimension ten.
+
+This bounded correction answers independent review `17be6f41`: the primal
+reciprocal-dual subspace is invariant, and the first and second plus-type
+order-15 configurations meet the block-preserving subgroup. It changes no model,
+class count, transport, integral-lifting claim, or accepted argument.
 
 Source read in the supplied full
 text `tmp/sources/knoetzele-moeller-2611.34787.html` (arXiv:2611.34787v1):
@@ -292,9 +298,12 @@ and the script computes both from the 10x10 matrix rather than asserting them,
 then checks negatively that `X^4+X+1` does not annihilate the model (and neither
 does `(X^4+X+1)(X^4+X^3+1)`), which is what makes the earlier claim false
 rather than merely imprecise. `X^4+X+1` is the minimal polynomial of the action
-on `W` alone, one half of the block; that half is not a `g`-invariant subspace
-of `A^0` all by itself, being only `B`-totally isotropic, and the block it
-belongs to has dimension 8 and minimal polynomial of degree 8.
+on `W` alone, one half of the block. Since `g = (T, (T^{-1})^\vee)`, that half
+is `g`-invariant: each of the four primal basis vectors is mapped back into
+`W`, as the script now asserts directly. It is totally isotropic for the polar
+form, so it is not a nondegenerate orthogonal summand; invariance and being an
+orthogonal summand are different properties. The block it belongs to has
+dimension 8 and minimal polynomial of degree 8.
 
 **2. The prime-order integral obstruction.** See "Lifting": the minimal
 polynomial of an element of order `p` is divisible by `Phi_p`, so
@@ -477,7 +486,7 @@ The construction gives exactly four classes of order 15 in `O^+(10,2)`:
     sel(X^2+X+1)^2 + sel(Phi_5) + fixed(2,1)       (dim 4 + 4 + 2)
     sel(X^2+X+1)^3 + sel(Phi_5)                    (dim 6 + 4)
 
-the first and the third meeting `P`. These are the six configurations of the
+the first and second meeting `P`. These are the six configurations of the
 earlier record with the two minus-type ones excluded, and the script confirms
 those two directly: `dua(X^4+X+1) + fixed(2,1)` and
 `sel(X^2+X+1) + dua(X^4+X+1)` have Arf invariant 1 and are classes of
