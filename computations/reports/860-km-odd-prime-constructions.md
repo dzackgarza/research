@@ -1,13 +1,19 @@
 # research#860 — Knoetzele–Moeller's prime-to-`p` classification, checked construction by construction, and the exact obstruction at the Coble discriminant form
 
 Evidence: `computations/reports/coble_860-km-odd-prime-forms.py` with its run
-`computations/reports/coble_860-km-odd-prime-forms-run.txt` (Sage 10.8, 12.6 s
-wall, 137 assertions, exit 0, stderr empty). Source read in the supplied full
+`computations/reports/coble_860-km-odd-prime-forms-run.txt` (Sage 10.8, 14.2 s
+wall, 178 assertions, exit 0, stderr empty). Source read in the supplied full
 text `tmp/sources/knoetzele-moeller-2611.34787.html` (arXiv:2611.34787v1):
-Definition 2.1, Definition 2.9, Notation 2.25, Example 2.26, Definition 4.1,
-the companion matrix displayed after Lemma 4.13, Definition 4.18 and Lemma
-4.19, Theorem 4.29, Remark 4.30, Example 4.31, Construction 4.32, Example
-4.33, and Lemma A.6.
+Definition 2.1 and its note, Definition 2.9 with the definition of `Hyp` that
+precedes Notation 2.25, Notation 2.25, Example 2.26, Definition 4.1, the
+companion matrix displayed after Lemma 4.13, Definition 4.18 and Lemma 4.19,
+Lemma 2.24 and the sentence after it, Theorem 4.29, Remark 4.30, Example 4.31,
+Construction 4.32, Example 4.33, Lemma A.6.
+
+This revision answers independent review `16eca4e4`
+(`tmp/sources/research-860-independent-review-findings.md`). Three corrections
+were required and are made below, with the exact failure or the exact
+derivation recorded in each case rather than a rescaling of the previous claim.
 
 ## What was asked and what this does
 
@@ -17,187 +23,218 @@ examples into the target discriminant form preserving the quadratic refinement
 rather than only the polar form — without enumerating the whole orthogonal
 group and without inferring integral lifting from discriminant conjugacy.
 
-The decisive result of this trial is that **no such transport exists**, and the
-obstruction is at the level of the underlying abelian groups, before any form
-is involved. `writing/coble/lattices-and-moduli/integral-line-and-plane-lifting.md`
-records `T_Co = B(2)` for `B = I_{2,9}`, so `T_Co = <2> + U(2) + E_8(2)`, and
-`prop:coble-discriminant-group` records `A_{T_Co} ~ (Z/2)^11` even and
-2-elementary. The script rebuilds that form from the Gram matrix and verifies:
-`|A_{T_Co}| = 2^11`, `2 G^{-1}` integral, `q` valued in `(1/4)Z/Z`, exponent 2,
+The decisive result is that **no such transport exists**, and the obstruction is
+at the level of the underlying abelian groups, before any form is involved.
+`writing/coble/lattices-and-moduli/integral-line-and-plane-lifting.md:7` records
+`B = I_{2,9}`, `T_Co = B(2)`, so `T_Co = <2> + E_10(2)` with `E_10 = U + E_8`
+and `E_8` negative definite; `writing/research-statement/ResearchStatement.md`
+102–106 records `T_Co ~ <2> + E_10(2)`. The script builds that lattice as
+`<2> + U(2) + E_8(2)` with the **negative-definite** Dynkin form and verifies
+`|det| = 2^11`, `2G^{-1}` integral, `q` valued in `(1/4)Z/Z`, exponent 2,
 `lambda_q` regular, `q(k) = 1/4`, `b(k,k) = 1/2`, `b(x,x) = b(x,k)` for every
-class (so every isometry fixes `k`), `A^0 = k^perp` of order 1024 with 528
+class (so every isometry fixes `k`), and `A^0 = k^\perp` of order 1024 with 528
 classes of value 0 and 496 of value `1/2`, hence Arf invariant 0 and
-`O(A^0,q) = O^+(10,2)` with `|O^+(10,2)| = 46 998 591 897 600` by the order
-formula, not by enumeration.
+`O(A^0,q) = O^+(10,2)`, of order 46 998 591 897 600 by the order formula, not
+by enumeration.
 
 Theorem 4.29 needs an Artinian local ring with finite residue field of **odd**
-characteristic and Construction 4.32 an **odd-order** discriminant form. The
-3- and 7-primary forms of Examples 4.31 and 4.33 satisfy those hypotheses; the
-Coble form does not, and cannot: an isometry into `A_{T_Co}` is injective, the
-group has exponent 2, so its only class of odd order is 0, and
-`gcd(|(3)^{-4}(7^2)^{+2}|, |A_{T_Co}|) = gcd(3^4 7^4, 2^11) = 1`. The only
-odd-primary quadratic subspace of `A_{T_Co}` is trivial. **Examples 4.31 and
-4.33 have no nonzero refinement-preserving transport into `A_{T_Co}`, and no
-Coble order-15 class comes from Construction 4.32.**
+characteristic and Construction 4.32 an action of order **coprime to the order
+of the discriminant form**. The 3- and 7-primary forms of Examples 4.31 and 4.33
+satisfy those hypotheses; the Coble form does not, and cannot: an isometry into
+`A_{T_Co}` is injective, that group has exponent 2, so its only class of odd
+order is 0, and `gcd(3^4 7^4, 2^11) = 1`. The only odd-primary quadratic
+subspace of `A_{T_Co}` is trivial. **Examples 4.31 and 4.33 have no nonzero
+refinement-preserving transport into `A_{T_Co}`, and no Coble order-15 class
+comes from any odd-prime construction of this paper.**
 
-## A. Canonical Hensel lifts (Definition 4.18)
+## Correction 1 — the normalization by two (review 16eca4e4, item 1)
 
-Implemented from the definition — linear Hensel lifting of the factor of
-`T^{ord P_0} - 1` — and calibrated on the paper's own worked example: the
-canonical Hensel lift of `T^2+3T+1` over `Z/(7^3)` is `T^2+108T+1`, which
-divides `T^8-1` over `Z/(7^3)` while `T^2+3T+1` itself does not, exactly as
-4.18 states. Lifts exist and reduce correctly for `p` in {3,5,7}, `l` in {1,2},
-degree at most 3.
+Two separate errors, both repaired, and the repaired statement is checked
+against the source rather than against the previous run.
 
-## B. Example 4.31, entry by entry
+**(a) The type-II module.** The source's `Hyp`: for a free `A`-module `U` with
+dual `U*`, `q_U(x + phi) = phi(x)`; in dual bases `q_U(sum a_i x_i + sum b_j
+phi_j) = sum_i a_i b_i`, whose polar form has the identity off the diagonal. By
+Definition 2.9 (2 a unit), the module is written with `q(v) = Lambda(v,v)` where
+`Lambda = (1/2) lambda_q`, so the off-diagonal entry of `Lambda` is `1/2` — the
+inverse of 2 in `A` — and **not** `1`. The previous version entered `1`, which
+models `2 q_U`; that is a different quadratic module, with a different class at
+every prime where 2 is a non-square, and it is a genuine error even where the
+printed signs happened to survive (they survive here only because 2 is a square
+in `F_7`). The script now verifies, on every vector of each type-II model, that
+`Lambda(v,v)` equals `q_U(v)` of the source, and that each companion action
+preserves that function (all 2401 vectors over `Z/49`, not only the matrix
+identity). Type I is checked the same way against its own source form
+`tr_{E/A}(x sigma(x))`.
 
-Over `F_7` the self-reciprocal irreducible quadratics are
-`1+T^2`, `1+3T+T^2`, `1+4T+T^2` with orders `4, 8, 8`, as printed — verified by
-enumerating all 21 monic irreducible quadratics with nonzero constant term and
-filtering by `P^* = P` in the sense of Definition 4.3.
+**(b) The discriminant-form conversion.** For a regular quadratic module
+`(M, qhat)` over `Z/(p^l)` the bijection of Lemma 2.24 is defined by
+`qhat = kappa_{p^l}(2q)`. The script previously divided the integer
+`qhat(x) = Lambda(x,x)` by `p^l`, which is off by the factor two; the review
+correctly requires the factor two, but the *exact* inverse is not the integer
+quotient `qhat(x)/(2p^l)`. The paper states the reason itself, in the sentence
+after 2.24: `p^{2l} q(x) = 0` and `2 p^l q(x) = 0`, "so that `q(x)` is in
+`(1/p^l)Z/Z` since `p` is odd". Writing `q(x) = c/p^l`, the identity
+`qhat(x) = kappa(2q(x))` reads `Lambda(x,x) = 2c` in `Z/(p^l)`, hence
 
-The involution trace `lambda_{E/A}(x,y) = tr_{E/A}(x sigma(y))` of Definition
-4.1 in the basis `(1,t)`, with `sigma(t) = t^{-1}`, equals the three printed
-matrices `[[2,0],[0,2]]`, `[[2,4],[4,2]]`, `[[2,3],[3,2]]` exactly. The
-quadratic refinement `q(x) = lambda(x,x)` of 2.9 is checked to satisfy
-`q(av) = a^2 q(v)` on all of `F_7^2` and to have polar form `2 lambda`, so
-(isometry preserving `lambda`) and (isometry preserving `q`) coincide here, and
-the script tests both.
+    q(x) = (2^{-1} Lambda(x,x) mod p^l) / p^l ,
 
-**Printed defect (reported, not repaired).** The `C(P)` row of the table in
-Example 4.31 is wrong in its first two entries. The companion matrix of the
-displayed formula after 4.13 gives `C(1+T^2) = [[0,6],[1,0]]`,
-`C(1+3T+T^2) = [[0,6],[1,4]]`, `C(1+4T+T^2) = [[0,6],[1,3]]`; the table prints
-`[[0,6],[1,4]]`, `[[0,6],[1,3]]`, `[[0,6],[1,3]]`. Each printed entry is the
-companion matrix of the *next* column's polynomial, with the third repeated.
-The two wrong entries are not right under any convention: `1+T^2` does not
-annihilate `[[0,6],[1,4]]`, `1+3T+T^2` does not annihilate `[[0,6],[1,3]]`,
-and neither matrix is an isometry of the `lambda` printed in its own column.
-The corrected companions are isometries preserving `q` exhaustively on all 49
-vectors, with the exact orders 4, 8, 8.
+with the halving performed in the ring. The integer quotient
+`Lambda(x,x)/(2p^l)` leaves `(1/p^l)Z/Z` whenever `Lambda(x,x)` is odd and then
+differs from the correct value by `1/2`; the script *prints* that failure rather
+than asserting around it: it happens on **30 of the 81** classes of the
+3-primary part and on **1134 of the 2401** classes of the 7-primary part. So the
+required factor two is real, and the source's own containment fixes where it
+goes. The script then verifies, for each primary part, that `q` takes values in
+`(1/p^l)Z/Z`, that it inverts 2.24 exactly (`qhat = kappa(2q)` on every class),
+that `q(nx) = n^2 q(x)`, that `q(x+y) - q(x) - q(y) = Lambda(x,y)/p^l` (all
+pairs on the 3-part, all `x` against a basis on the 7-part, which extends by
+bilinearity of both sides), and that `lambda_q` is regular.
 
-The three models are isometric: each has Witt class `(0,-1) = Lambda` (trivial
-discriminant, Arf invariant `-1`), as Lemma A.6 predicts for `rank_E M = 1`,
-and an explicit isometry matrix is exhibited for each pair, carrying `q` (not
-only the polar form) and verified on all 49 vectors.
+The normalization is pinned to the source's **own** displayed discriminant form
+in Example 2.26, `2/3, 2/3, 2/3, 1/3, 2/49, 2/49` on generators. Those entries
+must be `q` and not `lambda_q`: as `q` they lie in `(1/3)Z/Z` and `(1/49)Z/Z` as
+required, whereas as `lambda_q` the fourth 3-primary generator would give
+`q = 1/6`, outside `(1/3)Z/Z`, so that reading is not a discriminant form at
+all. Under the admissible reading `qhat = kappa(2q)` is `diag(1,1,1,2)` over
+`Z/3` (symbol `(3)^{-4}`, the printed one, and explicitly isometric to the
+`diag(2,2,2,1)` module used below) and `diag(4,4)` over `Z/49`.
 
-## C. Example 4.33, all five rows
+## Correction 2 — Construction 4.32 is outside its hypotheses for orders 3 and 15 (review item 2)
 
-Each row is built as Remark 4.30 says: type I as the involution-trace module
-of the canonical Hensel lift with companion action; type II as the hyperbolic
-module of `A[T]/(Q)` with `C(Q)` on `U` and `(C(Q)^{-1})^t` on the dual. For
-each row the script verifies: the printed polynomial is the canonical Hensel
-lift of its stated reduction (`T+31 = T-18` lifts `T+3`, `T+19 = T-30` lifts
-`T+5`, `T+30 = T-19` lifts `T+2`, `T+18 = T-31` lifts `T+4`, all over
-`Z/49`); the reciprocal column is the reciprocal in the sense of 4.3; the
-isometry preserves `q`; its order is exactly the tabulated `4, 5, 10, 3, 6`;
-its characteristic polynomial is `P` or `Q Q^*`, so its minimal polynomial is
-that polynomial; every nontrivial power is fixed-point free (the table is the
-fixed-point-free table of Section 5); and the symbol of the resulting module,
-computed from the group law of Notation 2.25, has the tabulated sign in all
-five rows. No row is inconsistent.
+`|Gamma| = 3^4 7^4`, so an action of order 3 or 15 on
+`(3)^{-4}(7^2)^{+2}` is **not** coprime to `|Gamma|` and Construction 4.32 does
+not apply to the composite; the script checks `gcd(N, 3^4 7^4) != 1` for both and
+says so, and the earlier framing of the four-class table as a 4.32 application is
+withdrawn.
 
-The type II rows are the reason the sign convention has to be read off 2.25
-rather than guessed: the class of `<a,b>` is `(0, -ab)` there, so the module
-`<2,2>` over `Z/49` is `(7^2)^{-2}`, while the hyperbolic module is
-`(7^2)^{+2}`. The table's `(7^2)^{+2}` rows use the hyperbolic module, as 4.30
-prescribes, and come out `+`, as printed.
+What replaces it is exact and componentwise. Each primary part is a single
+homocyclic form: `|Gamma^{(3)}| = 81` with `N = 5` coprime to it, and
+`|Gamma^{(7)}| = 2401` with `N = 3` coprime to it, so Theorem 4.29 (and 4.32, on
+that part alone) classifies the classes of those orders there. The two parts are
+`Gamma[3^\infty]` and `Gamma[7^\infty]`: 3 kills all of `Gamma_3`, 3 is a unit
+mod 49 and 7 a unit mod 3, so an element of `Gamma` is annihilated by a power of
+3 exactly when its `Gamma_7` coordinate vanishes, and dually. Each is therefore
+cut out by a power map on `Gamma` alone, hence characteristic, hence preserved by
+every isometry, so `O(q) = O(q_3) x O(q_7)` and the odd-order classes of the
+composite are exactly the products of odd-order classes of the primary parts,
+with the primary data multiplying componentwise. The script builds the order-5
+isometry on the 3-part (data `Phi_5`) and the order-3 isometry on the 7-part
+(data `{T+31 | T+19}`), verifies their exact orders 5 and 3, verifies the product
+fixes the six basis elements of `Gamma` at the 15th power and so has exact order
+`lcm(5,3) = 15`, and verifies the eigenspaces multiply:
+`|ker(phi - 1)| = |ker(phi_3 - 1)| |ker(phi_7 - 1)| = 1` and likewise for
+`ker(phi + 1)`, so the fixed-point-free property and every multiplicity are the
+componentwise ones.
 
-## D. Example 2.26, the decompositions
+**The complete odd-order table of `(3)^{-4}(7^2)^{+2}`** is therefore: order 1,
+one class; order 3, one class; order 5, one class; order 15, one class — the
+order-15 configuration being the `Phi_5` class on the 3-primary part times the
+`{T+31 | T+19}` class on the 7-primary part. Order 15 arises in no other way:
+the 3-part has odd orders `{1, 5}` and the 7-part `{1, 3}`.
 
-Exhaustive over the actual forms: every subspace of the 4-dimensional `F_3`
-space (all 40+130+40 nonzero ones) restricted, tested for nondegeneracy, and
-every orthogonal splitting into two or more pieces enumerated with
-nondecreasing dimensions; for `(Z/49)^2`, every primitive vector and its
-orthogonal complement.
+## Correction 3 — the signature of `T_Co` (review item 3)
 
-* `(3)^{-4}` has exactly **8** orthogonal decompositions into two or more
-  pieces, and they are exactly the eight printed. The text calls that list
-  "the nine decompositions"; the list itself has eight, and 8 + 1 = 9 is the
-  total count over the two prime parts.
-* `(7^2)^{+2}` has exactly **one** decomposition, `(7^2)^{+1}(7^2)^{-1}`. The
-  text says "the two decompositions" and displays one.
+The script previously inserted the positive-definite `E_8`, giving a lattice of
+signature `(10,1)`. The owner's `E_8` is negative definite
+(`integral-line-and-plane-lifting.md:7`: "`E_10 = U + E_8` with `E_8` negative
+definite"; `ResearchStatement.md`: the lattice associated to the `E_8` Dynkin
+diagram). The script now uses the Dynkin form as it stands, and computes the
+inertia exactly by a congruence over `Q`: `(2,9)`, from `(1,0)` for `<2>`,
+`(1,1)` for `U(2)` and `(0,8)` for `2E_8(-)`, whose negative definiteness is
+checked by Sylvester's criterion on the leading principal minors; the
+positive-`E_8` lattice is built alongside and shown to have `(10,1)`. As the
+review states, the correction touches nothing computed: `q_{T_Co}` is compared
+on all 2048 classes for the two signs of `E_8` and is identical, because that
+block takes values in `(1/2)Z/Z`, where `-1/2 = 1/2`. The rank obstruction is
+likewise unchanged.
 
-**Second printed defect (reported, not repaired).** The diagonal form
-displayed in Example 2.26, `diag(2/3,2/3,2/3,1/3, 2/7^2, 2/7^2)`, does not
-have the symbol the text attaches to it. Its 3-primary block is `(3)^{-4}`
-correctly. Its 7-primary block has Witt class `(0,-1)`, i.e. the symbol
-`(7^2)^{-2}`, not `(7^2)^{+2}`: its two rank-one decompositions are
-`(7^2)^{+1}(7^2)^{+1}` and `(7^2)^{-1}(7^2)^{-1}`, both of which sum to
-`(7^2)^{-2}` by the addition rule of 2.25, and the printed
-`(7^2)^{+1}(7^2)^{-1}`, which does sum to `(7^2)^{+2}`, is not a decomposition
-of that form. The symbol, the decomposition list and the Example 4.33 table
-are mutually consistent; only the displayed matrix is off.
+## Reproduced exactly
 
-## E. The complete classification of §4.29 data on these modules, and order 15
+* **A.** The canonical Hensel lift of Definition 4.18, implemented from the
+  definition and calibrated on the paper's own worked example: the lift of
+  `T^2+3T+1` over `Z/(7^3)` is `T^2+108T+1`, which divides `T^8-1` there while
+  `T^2+3T+1` does not.
+* **B.** Example 4.31, entry by entry: the three self-reciprocal irreducible
+  quadratics and their orders 4, 8, 8; the printed `lambda_{E/A}` matrices as
+  computed from the involution trace; the companions as isometries preserving
+  `q` exhaustively on `F_7^2`; the class `Lambda` of all three models, as Lemma
+  A.6 predicts for `rank_E M = 1`; and explicit isometries between the three
+  models carrying `q`.
+* **C.** All five rows of Example 4.33, each built as Remark 4.30 prescribes,
+  with the printed polynomial confirmed to be the canonical Hensel lift of its
+  reduction, the reciprocal column confirmed against Definition 4.3, the exact
+  orders 4, 5, 10, 3, 6, characteristic polynomials `P` and `Q Q^*`, every
+  nontrivial power fixed-point free, `q` literally the source form, and the
+  symbol recomputed from the group law of 2.25 matching the printed sign in all
+  five rows (`-`, `-`, `-`, `+`, `+`).
+* **D.** Example 2.26's decompositions, enumerated over the actual forms: the
+  3-primary part has exactly **8** orthogonal decompositions into two or more
+  pieces and they are the eight printed; the 7-primary hyperbolic module has
+  exactly **one**, `(7^2)^{+1}(7^2)^{-1}`.
+* **E.** The complete classification of the data of Theorem 4.29: **14**
+  classes on `(3)^{-4}` (orders 1, 2, 4, 5, 10) and **6** on `(7^2)^{+2}`
+  (orders 1, 2, 3, 6, with the order-3 row `{T+31 | T+19}` and the order-6 row
+  `{T+30 | T+18}`, and no type I row — a degree-2 type I block has rank 2, fills
+  the module and has class `Lambda`, so the Witt condition forbids it). Each
+  model is built and its invariants read back: exact order, characteristic
+  polynomial, eigenspace sizes, `phi^T Lambda phi = Lambda`, and an explicit
+  isometry onto the target module.
+* **F.** The Coble form and the transport obstruction, above.
 
-Theorem 4.29's data are enumerated for each module — every self-reciprocal
-irreducible of degree at least 2 (type I) and every reciprocal pair of
-non-self-reciprocal irreducibles (type II) with their multiplicities, subject
-to the rank equation and the Witt condition `[M] = [h_+] + [h_-] + sum r_i
-Lambda` — then every model is built and the invariants are read back off it:
-exact order, characteristic polynomial, eigenspace sizes `|ker(phi - 1)|` and
-`|ker(phi + 1)|`, `phi^T Lambda phi = Lambda`, and an explicit isometry onto
-the target module.
+## Printed defects: two, both recorded and not repaired
 
-`(3)^{-4} = diag(2,2,2,1)` over `Z/3` (class `(0,-1)`), **14 classes**:
-orders `1` (1), `2` (7), `4` (4), `5` (1), `10` (1). The order-5 and order-10
-rows are exactly the two rows of Example 4.33; the four order-4 rows are
-classes the paper's table does not list, which is consistent with that table
-being a selection, not a classification.
+1. **The `C(P)` row of Example 4.31.** The first two entries are the companion
+   matrices of the *next* column's polynomial: the table prints
+   `[[0,6],[1,4]]`, `[[0,6],[1,3]]`, `[[0,6],[1,3]]` where the companion matrix
+   of the displayed formula gives `[[0,6],[1,0]]`, `[[0,6],[1,4]]`,
+   `[[0,6],[1,3]]`. The two wrong entries are not right under any convention:
+   `1+T^2` does not annihilate `[[0,6],[1,4]]`, `1+3T+T^2` does not annihilate
+   `[[0,6],[1,3]]`, and neither is an isometry of the `lambda` printed in its own
+   column.
+2. **The 7-primary sign attached to the displayed matrix of Example 2.26.**
+   Under either admissible reading of that block its symbol is `(7^2)^{-2}`:
+   with the entries read as `q`, `qhat = diag(4,4)`; read as `lambda_q`,
+   `qhat = diag(2,2)`; both have class `(0,-1)`, i.e. `(7^2)^{-2}`, and not the
+   `(7^2)^{+2}` the text attaches to it. The symbol, the printed decomposition
+   list and the Example 4.33 table are mutually consistent — the hyperbolic
+   module `Hyp(Z/49)` does have `(7^2)^{+2}` — so only that matrix is
+   mislabelled.
 
-`(7^2)^{+2} = Hyp(Z/49)` (class 0), **6 classes**: orders `1` (1), `2` (3),
-`3` (1), `6` (1). The order-3 row is `{T+31 | T+19}` and the order-6 row is
-`{T+30 | T+18}`, exactly the two `(7^2)^{+2}` rows of Example 4.33. That the
-enumeration produces no type I row here is a nontrivial check: a degree-2
-type I block has rank 2, fills the module, and has nontrivial Witt class
-`Lambda`, so it cannot satisfy the Witt condition. It also reproduces the
-`p = 7, d = 1` entry of the paper's own enumeration table 4.37 (`3_1 6_1`:
-one pair of order 3, one of order 6).
+**Not a defect.** The word "nine decompositions" in Example 2.26 reads as the
+total over the two prime parts, `8 + 1 = 9`, and the review is right that this
+is a possible reading; the enumeration confirms the list itself has eight
+entries and is complete, and no third source error is claimed.
 
-**The complete odd-order table of the composite discriminant form
-`(3)^{-4}(7^2)^{+2}`** (an odd-order class is a product of odd-order classes on
-the prime parts, by Construction 4.32): order `1`, one class; order `3`, one
-class; order `5`, one class; order `15`, one class. The order-15 configuration
-is `Phi_5` on `(3)^{-4}` times `{T+31 | T+19}` on `(7^2)^{+2}`; the script
-builds it, verifies the components have exact orders 5 and 3, verifies the
-composite fixes the six basis elements of the composite group at the 15th
-power and has exact order `lcm(5,3) = 15`, and verifies `q` is preserved on
-both components, i.e. on
-`q(x) = lambda_3(x,x)/3 + lambda_7(y,y)/49` in `Q/Z` (the coefficient change of
-2.24), with `q(ng) = n^2 q(g)` checked on the generators. Order 15 arises in no
-other way: `lcm` of a 3-part order in `{1,2,4,5,10}` and a 7-part order in
-`{1,2,3,6}` is 15 only for `(5,3)`; there is no class of order 3 on
-`(3)^{-4}` and none of order 5 on `(7^2)^{+2}`.
+## Lifting
 
-## F. Lifting
+No integral lifting is claimed, and none is inferred from discriminant
+conjugacy. One rank obstruction is stated: if a finite-order isometry of `T_Co`
+had order `N` divisible by a prime `p`, its `(N/p)`-th power would have order
+`p`, hence minimal polynomial `Phi_p` of degree `p - 1`, at most
+`rank T_Co = 11`; so no finite-order isometry of `T_Co` has order divisible by
+13, 17, 19, 23, 29 or 31. That decides nothing about orders 15, 5 or 3, and
+nothing is claimed for them.
 
-No integral lifting is claimed anywhere, and none is inferred from
-discriminant conjugacy. What is stated is one rank obstruction: if a finite-order
-isometry of `T_Co` had order `N` divisible by a prime `p`, its `(N/p)`-th
-power would have order `p`, hence minimal polynomial `Phi_p` of degree `p - 1`,
-which must be at most `rank T_Co = 11`; so no such isometry has order divisible
-by 13, 17, 19, 23, 29 or 31. That argument decides nothing about orders 15, 5
-or 3, and nothing is claimed for them.
+`A_{T_Co}` does carry an order-15 isometry, and the script constructs and
+transports one: the hyperbolic block of `W = F_16` with `q(w,lambda) =
+lambda(w)` and multiplication by a root of `X^4+X+1`, plus a fixed hyperbolic
+plane; hyperbolic bases of that model and of `A^0` are built, the isometry
+between them preserves `q` on all 1024 classes of `A^0`, and the transported map
+has order 15 and preserves `q_{T_Co}` on all 1024 classes. Its minimal
+polynomial is `X^4+X+1` over `F_2`: it is a characteristic-two construction, not
+a class from any odd-prime construction of the paper.
 
-`A_{T_Co}` does carry an order-15 isometry, and the script constructs one
-explicitly and transports it: the hyperbolic block of `W = F_16` with
-`W + W^*`, `q(w,lambda) = lambda(w)`, and multiplication by a root of
-`X^4+X+1`, plus a fixed hyperbolic plane; a hyperbolic basis of that model and
-of `A^0` are built, the isometry between them preserves `q` on all 1024
-classes of `A^0`, and the transported map has order 15 and preserves
-`q_{T_Co}` on all 1024 classes. Its minimal polynomial is `X^4+X+1` over
-`F_2`: it is a characteristic-two construction, not a class from Construction
-4.32.
-
-## What is not done, and what remains open
+## What is not done
 
 * `BINARY_MODELS`, `BINARY_TABLE`, `LIFT_OBSTRUCTION` and
-  `DYADIC_AND_OTHER_LIFTS` are untouched by this report. The one binary object
-  here is the contrast in part F; it is one explicit class, not the table.
-* The three printed defects above are recorded, not repaired, and no statement
-  of the source was replaced.
+  `DYADIC_AND_OTHER_LIFTS` are untouched by this report and remain unshortened
+  obligations of #860 pending their own independent review, including the
+  binary table `G = 24`, `P = 12` recorded earlier. The one binary object here
+  is the contrast above: one explicit class, not the table.
+* The two printed defects are recorded, not repaired; no statement of the
+  source was replaced.
 * No conclusion is drawn about odd-prime examples other than the two modules
   classified, about mixed dyadic forms, about even-order actions of the
   odd-prime theory, about arbitrary-order lifts, or about integral lifting.
-* Independent review of this artifact is required and has not happened.
+* Independent review of this revision is still required and has not happened.

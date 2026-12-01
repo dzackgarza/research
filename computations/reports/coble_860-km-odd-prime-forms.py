@@ -25,9 +25,14 @@ Source, read in the supplied full text
   * Definition 4.18 / Lemma 4.19 (canonical Hensel lift: the unique monic
     divisor of T^{ord P_0} - 1 reducing to P_0), with the worked example
     T^2 + 108 T + 1 in Z/(7^3)[T] lifting T^2+3T+1.
+  * Definition 2.9's hyperbolic module, stated just before Notation 2.25:
+    q_U(x + phi) = phi(x) on U (+) U*.
+  * Lemma 2.24 and the sentence after it: qhat = kappa_{p^l}(2q), and
+    q(x) in (1/p^l)Z/Z for a discriminant form on a group of exponent p^l.
   * Theorem 4.29 (parametrisation), Remark 4.30 (the constructive inverse),
     Example 4.31 (p = 7, degree-2 self-reciprocal polynomials), Construction
-    4.32, Example 4.33 (the table for (3)^{-2}, (3)^{-4}, (7^2)^{+2}).
+    4.32 (which asks for N coprime to the order of the discriminant form),
+    Example 4.33 (the table for (3)^{-2}, (3)^{-4}, (7^2)^{+2}), Lemma A.6.
 
 What is computed, exactly, and nothing sampled or truncated:
 
@@ -42,10 +47,12 @@ What is computed, exactly, and nothing sampled or truncated:
      three models is exhibited by explicit matrices preserving q (not only
      the polar form).
   C. Example 4.33: each of the five rows is built as the module of Remark
-     4.30 (involution trace for type I, hyperbolic for type II), the isometry
-     is verified to preserve q and to have the tabulated exact order, its
-     minimal polynomial and primary data are read back off the model, and the
-     symbol of the resulting regular quadratic module is computed from the
+     4.30 (involution trace for type I, hyperbolic for type II), the model's
+     q is verified to be literally the source form -- tr_{E/A}(x sigma(x)),
+     respectively q_U(x + phi) = phi(x) -- on every vector, the isometry is
+     verified to preserve that function and to have the tabulated exact order,
+     its minimal polynomial and primary data are read back off the model, and
+     the symbol of the resulting regular quadratic module is computed from the
      group law of 2.25.
   D. Example 2.26: the orthogonal decompositions of (3)^{-4} and of
      (7^2)^{+2} are enumerated exhaustively over the actual forms (all
@@ -54,16 +61,25 @@ What is computed, exactly, and nothing sampled or truncated:
   E. The complete classification of isometries of order prime to the residue
      characteristic for the two modules of Example 4.33, by enumerating the
      data of Theorem 4.29 that satisfy its rank and Witt-class conditions,
-     building every model, and reading the invariants back; the composite
-     discriminant form (3)^{-4}(7^2)^{+2} then has its classes of each order,
-     including order 15, by Construction 4.32.
+     building every model, and reading the invariants back.  The composite
+     discriminant form (3)^{-4}(7^2)^{+2} has order 3^4 7^4, so an action of
+     order 3 or 15 on it is NOT coprime to its order and Construction 4.32 does
+     not apply to it; its odd-order classes come instead from Theorem 4.29 on
+     each primary part, which are Gamma[3^inf] and Gamma[7^inf] and so
+     characteristic, with the primary data multiplying componentwise, the
+     order-15 class being the order-5 class of the 3-part times the order-3
+     class of the 7-part.  Each module's discriminant form is computed by the
+     exact inverse of 2.24: q = (2^{-1} qhat)/p^l in (1/p^l)Z/Z.
   F. The Coble discriminant form A_{T_Co} = Z k perp A_{U(2)} perp A_{E8(2)}
-     is built exactly, its order 2^11 and exponent 2 verified, k verified to
-     be fixed by every isometry, and the transport of A--C into it is tested
-     and reported as obstructed: an isometry is injective, and there is no
-     nonzero homomorphism from an odd-order group to a 2-group.  What does
-     exist there is one explicit order-15 isometry coming from the binary
-     factor X^4+X+1, which is not a Knoetzele--Moeller construction.
+     is built exactly from T_Co = <2> + U(2) + E_8(2) with the NEGATIVE
+     definite E_8 of the owner definition; its signature (2,9) is computed by
+     an exact congruence, the invariance of q_{T_Co} under the sign of E_8 is
+     verified, its order 2^11 and exponent 2 are verified, k is verified to be
+     fixed by every isometry, and the transport of A--C into it is tested and
+     reported as obstructed: an isometry is injective, and there is no nonzero
+     homomorphism from an odd-order group to a 2-group.  What does exist there
+     is one explicit order-15 isometry coming from the binary factor X^4+X+1,
+     which is not a Knoetzele--Moeller construction.
 
 No conclusion is drawn here about the binary classification (a different,
 already recorded route), about mixed dyadic forms, about even-order actions of
@@ -587,25 +603,109 @@ def model_type_I(P, p, l, r=1):
 
 def model_type_II(Q, p, l, r=1):
     """Remark 4.30(4): r copies of Hyp(A[T]/(Q)), phi acting as C(Q) on U and
-    as (C(Q)^{-1})^t on the dual."""
+    as (C(Q)^{-1})^t on the dual.
+
+    Source Hyp (the definition preceding 2.25): for a free A-module U with dual
+    U*, the quadratic map on U (+) U* is q_U(x + phi) = phi(x).  In dual bases
+    (x_i), (phi_j), phi_j(x_i) = delta_ij, that is
+    q_U(sum a_i x_i + sum b_j phi_j) = sum_i a_i b_i, whose polar form has the
+    identity off the diagonal.  By Definition 2.9, with 2 a unit, the module is
+    written (M, q) with q(v) = Lambda(v,v) for Lambda = (1/2) lambda_q, so the
+    off-diagonal entry of Lambda is 1/2, not 1.  Entering 1 there models
+    2 q_U, a different quadratic module whose Wq class differs at every prime
+    where 2 is a non-square.  The entry is therefore the inverse of 2 in A.
+    """
     A = Zmod(p ** l)
     R = PolynomialRing(A, "T")
     Q = R(Q)
     d = Q.degree()
     C = companion(Q)
     Cinv = C ** -1
+    half = A(2) ** -1
     one_copy_Lam = matrix(A, 2 * d, 2 * d)
     for i in range(d):
-        one_copy_Lam[i, d + i] = A(1)
-        one_copy_Lam[d + i, i] = A(1)
+        one_copy_Lam[i, d + i] = half
+        one_copy_Lam[d + i, i] = half
     one_copy_phi = block_diag([C, Cinv.transpose()])
     Lam = block_diag([one_copy_Lam] * r)
     phi = block_diag([one_copy_phi] * r)
     return Lam, phi
 
 
+def hyperbolic_q(v, d):
+    """The source quadratic map of Hyp: q_U(x + phi) = phi(x) = sum_i x_i y_i
+    on U (+) U* in dual bases, the first d coordinates lying in U."""
+    return sum(v[i] * v[d + i] for i in range(d))
+
+
+def hyperbolic_lambda(p, l, d):
+    """Lambda = (1/2) lambda_{q_U} of the hyperbolic module of rank 2d: the
+    off-diagonal half-identity."""
+    A = Zmod(p ** l)
+    Lam = matrix(A, 2 * d, 2 * d)
+    half = A(2) ** -1
+    for i in range(d):
+        Lam[i, d + i] = half
+        Lam[d + i, i] = half
+    return Lam
+
+
+def A_of(p, l):
+    return Zmod(p ** l)
+
+
+def M_trace_q(P, p, l, v):
+    """The trace form of the type I block on a coordinate vector: the map
+    x -> tr_{E/A}(x sigma(x)) of Definition 4.1 with sigma(t) = t^{-1}."""
+    M = TraceModule(P, p, l)
+    return M.q(list(v))
+
+
 def q_from_lambda(Lam, v):
+    """The quadratic form of a quadratic module (Definition 2.9) in a basis
+    whose matrix of half the polar form is Lambda: q(v) = Lambda(v,v), so that
+    lambda_q = 2 Lambda."""
     return vector(v) * Lam * vector(v)
+
+
+def in_one_over(d, x):
+    """Whether x in Q/Z lies in (1/d)Z/Z, i.e. d x = 0 mod 1."""
+    return (d * x) % 1 == 0
+
+
+def q_disc(Lam, p, l, v):
+    """The discriminant form of the regular quadratic module (M, qhat) under
+    the bijection of Lemma 2.24, whose defining map is qhat = kappa_{p^l}(2 q).
+
+    The inverse has to be taken inside (1/p^l)Z/Z, not by dividing an integer by
+    2p^l.  The paper says so itself, in the sentence after 2.24: for x in Gamma
+    one has p^{2l} q(x) = q(p^l x) = 0 and 2 p^l q(x) = lambda_q(p^l x, x) = 0,
+    "so that q(x) in (1/p^l)Z/Z since p is odd".  Writing q(x) = c/p^l and
+    qhat(x) = Lambda(x,x), the identity qhat(x) = kappa(2q(x)) reads
+    Lambda(x,x) = 2c mod p^l, so
+
+        c = 2^{-1} Lambda(x,x)  in Z/(p^l),   q(x) = c / p^l.
+
+    Dividing Lambda(x,x) by 2 p^l as an integer instead gives Lambda(x,x)/(2p^l),
+    which lies in (1/p^l)Z/Z only when Lambda(x,x) is even, and then differs
+    from the correct value by 1/2; the check below exhibits such a vector, so
+    that reading is excluded by the paper's own containment, and the factor of
+    two has to be applied in the ring.
+    """
+    A = Lam.base_ring()
+    c = (A(2) ** -1) * q_from_lambda(Lam, v)
+    return Fraction(int(c), p ** l) % 1
+
+
+def q_disc_naive(Lam, p, l, v):
+    """qhat(x)/(2 p^l) as an integer quotient: kept only to record, exactly,
+    where it leaves (1/p^l)Z/Z and so cannot be the map of 2.24."""
+    return Fraction(int(q_from_lambda(Lam, v)), 2 * p ** l) % 1
+
+
+def disc_pairing(Lam, p, l, x, y):
+    """lambda_q(x,y) = Lambda(x,y)/p^l, the polar form of q_disc."""
+    return Fraction(int(vector(x) * Lam * vector(y)), p ** l) % 1
 
 
 def is_isometry_pair(Lam, phi):
@@ -666,8 +766,11 @@ def basis_vec(F, n, i):
 
 
 def symbol_of_module(Lam, p, l):
-    """The symbol (p^l)^{eps r} of a regular quadratic module: rank r and the
-    Arf invariant x of Notation 2.25, eps = Legendre(x)."""
+    """The symbol (p^l)^{eps r} attached by Notation 2.25 to the discriminant
+    form of the regular quadratic module (M, qhat): r = rank_A M and x the Arf
+    invariant of qhat, eps = Legendre(x).  By 2.20 the class is read off the
+    reduction mod p, and since qhat = kappa(2q) by 2.24 it is the class of the
+    module form qhat = Lambda(.,.), not of the discriminant form q."""
     Fp = GF(p)
     red = matrix(Fp, Lam.nrows(), Lam.ncols(),
                  [[int(x) % p for x in row] for row in Lam.rows()])
@@ -714,8 +817,36 @@ def part_C():
                   % (P, Prec))
         if typ == "I":
             Lam, phi = model_type_I(P, p, l)
+            # the source form of the type I block: q(x) = tr_{E/A}(x sigma(x))
+            # with sigma(t) = t^{-1} (Definition 4.1 and 2.9)
+            check(all(q_from_lambda(Lam, v) == M_trace_q(P, p, l, v)
+                      for v in itertools.product(A_of(p, l), repeat=Lam.nrows())),
+                  "the type I model's q is literally tr_{E/A}(x sigma(x)) on "
+                  "every vector, not merely a form of the same class")
         else:
             Lam, phi = model_type_II(P, p, l)
+            d = P.degree()
+            check(all(q_from_lambda(Lam, v) == hyperbolic_q(v, d)
+                      for v in itertools.product(A_of(p, l),
+                                                 repeat=Lam.nrows())),
+                  "the type II model's q is literally q_U(x + phi) = phi(x) of "
+                  "the source hyperbolic module on every vector -- the entry "
+                  "1/2 of Lambda, so qhat = q_U and not 2 q_U")
+            check(all(q_from_lambda(Lam, v) == sum(
+                          vector(v)[i] * vector(v)[d + i] for i in range(d))
+                      for v in itertools.product(A_of(p, l),
+                                                    repeat=Lam.nrows()))
+                  and all(hyperbolic_q(v, d) == sum(v[i] * v[d + i]
+                                                    for i in range(d))
+                          for v in itertools.product(A_of(p, l),
+                                                     repeat=Lam.nrows())),
+                  "and that agrees with sum_i x_i phi_i(v) in dual bases")
+            check(all(q_from_lambda(Lam, list(phi * vector(A_of(p, l), v)))
+                      == q_from_lambda(Lam, v)
+                      for v in itertools.product(A_of(p, l),
+                                                 repeat=Lam.nrows())),
+                  "phi preserves that q as a function of the vector (all "
+                  "vectors), not only the matrix identity")
         ordphi = matrix_order(phi)
         check(ordphi == N, "the constructed isometry has exact order %d" % N)
         check(is_isometry_pair(Lam, phi),
@@ -904,13 +1035,18 @@ def part_D():
           "the eight decompositions enumerated over the actual form are "
           "exactly the eight printed")
     check(len(decomps3) == 8,
-          "there are 8, not the 'nine' the text says of that list")
+          "the list printed for (3)^{-4} has 8 entries, and 8 is exactly what "
+          "the form has; the text's word 'nine' reads as the total over both "
+          "prime parts, 8 + 1 = 9, so it records no third source error "
+          "(independent review 16eca4e4)")
 
     # ---- the 7-primary module
     # The module of the discriminant form labelled (7^2)^{+2} is the hyperbolic
     # module Hyp(Z/49) of Remark 4.30: rank 2, Witt class trivial, eps = +1.
+    # Its Lambda is (1/2) lambda_{q_U}, the off-diagonal HALF identity, so that
+    # qhat = Lambda(v,v) = x y is the source q_U(x + phi) = phi(x).
     A49 = Zmod(49)
-    Lam7 = matrix(A49, [[0, 1], [1, 0]])
+    Lam7 = hyperbolic_lambda(7, 2, 1)
 
     def rank1_splits(Lam, p, l):
         out = set()
@@ -1200,7 +1336,7 @@ def part_E():
     A3 = Zmod(3)
     A49 = Zmod(49)
     M3 = diagonal_matrix(A3, [2, 2, 2, 1])       # the module of (3)^{-4}
-    M7 = matrix(A49, [[0, 1], [1, 0]])           # the module of (7^2)^{+2}
+    M7 = hyperbolic_lambda(7, 2, 1)              # the module of (7^2)^{+2}
     check(piece_type(M3, 3)[1] == WqClass(3, 0, -1),
           "(3)^{-4} is diag(2,2,2,1) over Z/3, class (0,-1)")
     check(piece_type(M7, 7)[1] == WqClass(7),
@@ -1218,20 +1354,57 @@ def part_E():
         mark = "  <- order coprime to 7" if order % 7 != 0 else ""
         print("      order %2d : %s%s" % (order, text, mark))
 
-    # Construction 4.32: the composite discriminant form (3)^{-4}(7^2)^{+2}
-    orders3 = sorted(set(o for o, _ in rows3))
-    orders7 = sorted(set(o for o, _ in rows7))
-    log("  component orders: 3-part %s, 7-part %s" % (orders3, orders7))
-    pair15 = []
-    for o3 in orders3:
-        for o7 in orders7:
-            if lcm(o3, o7) == 15:
-                pair15.append((o3, o7))
-    check(pair15 == [(5, 3)],
-          "order 15 arises exactly as lcm(order 5 on the 3-part, order 3 on "
-          "the 7-part): %s" % (pair15,))
-    # the complete odd-order table of the composite discriminant form: an
-    # odd-order class is a product of odd-order classes on the prime parts
+    # ---- the composite discriminant form (3)^{-4}(7^2)^{+2}
+    # Independent review 16eca4e4, correction 2: Construction 4.32 asks for an
+    # action of Z/(N) with N COPRIME TO |Gamma|, and |Gamma| = 3^4 7^4 is not
+    # coprime to 3 or 15.  So 4.32 is not invoked on the composite.  What is
+    # used instead: 4.32 (equivalently 4.29) on each primary part separately,
+    # where its hypothesis does hold, and then the orthogonal primary
+    # decomposition, which the next three checks establish as a statement about
+    # the isometry group and not about our chosen coordinates.
+    in3 = A3(0)
+    in7 = A49(0)
+    order_Gamma = 3 ** 4 * 7 ** 4
+    for N in (3, 15):
+        check(gcd(N, order_Gamma) != 1,
+              "N = %d is not coprime to |Gamma| = 3^4 7^4 = %d, so "
+              "Construction 4.32 is outside its hypotheses for an action of "
+              "order N on this composite form" % (N, order_Gamma))
+    for N, part, prime, order_part in ((5, "(3)^{-4}", 3, 3 ** 4),
+                                       (3, "(7^2)^{+2}", 7, 7 ** 4)):
+        check(gcd(N, order_part) == 1,
+              "N = %d IS coprime to |Gamma^{(%d)}| = %d, so Construction 4.32 "
+              "and Theorem 4.29 apply to the primary part %s with this order"
+              % (N, prime, order_part, part))
+
+    # the primary components are determined inside Gamma, so every isometry
+    # preserves each of them
+    G3 = [g for g in itertools.product(A3, repeat=4)]
+    G7 = [g for g in itertools.product(A49, repeat=2)]
+    check(len(G3) == 3 ** 4 and len(G7) == 7 ** 4,
+          "Gamma_3 has order 3^4 = %d and Gamma_7 has order 7^4 = %d"
+          % (len(G3), len(G7)))
+    check(all(tuple(int(3 * t) % 3 for t in a) == (0,) * 4 for a in G3)
+          and all(tuple(int(2 * t) % 49 for t in b) != (0, 0)
+                  for b in G7 if any(b)),
+          "3 kills all of Gamma_3, and 2 is a unit mod 49")
+    check(pow(3, 42, 49) == 1 and pow(7, 6, 3) == 1,
+          "3 is a unit mod 49 and 7 a unit mod 3, so an element of Gamma is "
+          "killed by a power of 3 exactly when its Gamma_7 coordinate is 0, "
+          "and by a power of 7 exactly when its Gamma_3 coordinate is 0: "
+          "Gamma_3 = Gamma[3^inf] and Gamma_7 = Gamma[7^inf] are cut out by "
+          "power maps on Gamma alone, hence characteristic, hence preserved by "
+          "every isometry")
+    log("  hence O(q) = O(q_3) x O(q_7): the odd-order classes of the "
+        "composite are exactly the products of odd-order classes of the two "
+        "primary parts, each classified by 4.29, with no invocation of 4.32 "
+        "on Gamma")
+
+    # the odd-order classes of O(q), as products of primary classes
+    orders3 = sorted(set(o for o, _ in rows3 if o % 2 == 1))
+    orders7 = sorted(set(o for o, _ in rows7 if o % 2 == 1))
+    log("  odd orders on the primary parts: 3-part %s, 7-part %s"
+        % (orders3, orders7))
     table = {}
     for o3, t3 in rows3:
         if o3 % 2 == 0:
@@ -1240,48 +1413,138 @@ def part_E():
             if o7 % 2 == 0:
                 continue
             table.setdefault(lcm(o3, o7), []).append((t3, t7))
-    log("  complete odd-order table of (3)^{-4}(7^2)^{+2}:")
+    log("  odd-order classes of (3)^{-4}(7^2)^{+2}, primary data multiplied "
+        "componentwise:")
     for o in sorted(table):
         for t3, t7 in table[o]:
             print("      order %2d : %s  (x)  %s" % (o, t3, t7))
     check(sorted(table) == [1, 3, 5, 15]
           and {o: len(v) for o, v in table.items()} == {1: 1, 3: 1, 5: 1,
-                                                        15: 1},
+                                                       15: 1},
           "the composite discriminant form has exactly four classes of odd "
-          "order, one of each of the orders 1, 3, 5 and 15")
+          "order, one of each of 1, 3, 5 and 15")
     n5 = sum(1 for o, _ in rows3 if o == 5)
     n3 = sum(1 for o, _ in rows7 if o == 3)
     check((n5, n3) == (1, 1),
           "there is exactly one class of order 5 on (3)^{-4} and one of order "
-          "3 on (7^2)^{+2}, so exactly one order-15 configuration")
+          "3 on (7^2)^{+2}")
 
-    # build that order-15 isometry explicitly on the composite form
-    data5 = [d for d in enumerate_data(3, 1, 4, cls3)
-             if lcm(1, 5) == 5 and d["order"] == 5]
+    # build the order-15 isometry as the product of the two primary ones
+    data5 = [d for d in enumerate_data(3, 1, 4, cls3) if d["order"] == 5]
     data3 = [d for d in enumerate_data(7, 2, 2, cls7) if d["order"] == 3]
     check(len(data5) == 1 and len(data3) == 1, "unique data of orders 5 and 3")
     Lam5, phi5 = build_model(data5[0], 3, 1)
-    Lam3, phi3 = build_model(data3[0], 7, 2)
+    Lam7o3, phi7o3 = build_model(data3[0], 7, 2)
     log("  the order-5 datum on (3)^{-4}: %s" % describe_data(data5[0], 3, 1))
     log("  the order-3 datum on (7^2)^{+2}: %s" % describe_data(data3[0], 7, 2))
 
-    # the composite discriminant form, as a Q/Z-valued quadratic form: for a
-    # module over Z/(p^l) with form lambda, q_disc(x) = lambda(x,x)/(2 p^l)
-    # by 2.24, q(x) = kappa^{-1}(qhat(x)) * inv(2) with qhat(x) = lambda(x,x);
-    # since lambda_q = 2 lambda, this is q(x) = lambda(x,x)/p^l mod 1
+    # the exact source refinement of each primary part, by Lemma 2.24:
+    #   q(x) = (2^{-1} qhat(x) in Z/(p^l)) / p^l,  qhat(x) = Lambda(x,x)
+    # -- the halving is in the ring and not in an integer quotient; see
+    # q_disc's docstring for the derivation and for the exact failure of the
+    # quotient, which is printed in the run.
     def q3(x):
-        s = sum(int(Lam5[i, j]) * int(x[i]) * int(x[j])
-                for i in range(4) for j in range(4))
-        return Fraction(s, 3) % 1
+        return q_disc(Lam5, 3, 1, x)
 
     def q7(y):
-        s = sum(int(Lam3[i, j]) * int(y[i]) * int(y[j])
-                for i in range(2) for j in range(2))
-        return Fraction(s, 49) % 1
+        return q_disc(Lam7o3, 7, 2, y)
 
-    # order of the composite isometry, by its matrices
-    # the composite isometry acts componentwise on (Z/3)^4 + (Z/49)^2; its
-    # order is lcm(5,3) = 15, checked on the six basis elements
+    # the normalization, checked against the source's OWN displayed
+    # discriminant form in Example 2.26: the entries 2/3,2/3,2/3,1/3,2/49,2/49
+    # on generators of (Z/3)^4 (+) (Z/49)^2.  q must take values in
+    # (1/p^l)Z/Z by the sentence after 2.24, which fixes the reading: with
+    # those entries as q itself, 2/3 and 2/49 lie in (1/3)Z/Z and (1/49)Z/Z;
+    # with them as lambda_q, the value 1/3 would give q = 1/6, outside
+    # (1/3)Z/Z, so that reading is impossible.
+    q3_disp = [Fraction(2, 3), Fraction(2, 3), Fraction(2, 3), Fraction(1, 3)]
+    q7_disp = [Fraction(2, 49), Fraction(2, 49)]
+    check(all(in_one_over(3, q) for q in q3_disp)
+          and all(in_one_over(49, q) for q in q7_disp),
+          "the displayed entries 2/3,2/3,2/3,1/3 and 2/49,2/49 lie in (1/3)Z/Z "
+          "and (1/49)Z/Z, as the note after 2.24 requires of any discriminant "
+          "form on a group of exponent 3 and 49")
+    check(Fraction(1, 3) / 2 == Fraction(1, 6)
+          and not in_one_over(3, Fraction(1, 6)),
+          "reading them as lambda_q would give q = lambda_q(x,x)/2 = 1/6 for "
+          "the fourth 3-primary generator, which is outside (1/3)Z/Z: so the "
+          "displayed entries are q")
+    qhat_disp3 = [(2 * q * 3) % 3 for q in q3_disp]
+    qhat_disp7 = [(2 * q * 49) % 49 for q in q7_disp]
+    check(qhat_disp3 == [1, 1, 1, 2] and qhat_disp7 == [4, 4],
+          "so qhat = kappa(2q) is diag(1,1,1,2) over Z/3 and diag(4,4) over "
+          "Z/49")
+    Md3 = diagonal_matrix(Zmod(3), [1, 1, 1, 2])
+    check(piece_type(Md3, 3)[1] == WqClass(3, 0, -1),
+          "the 3-primary module diag(1,1,1,2) has symbol (3)^{-4}, the printed "
+          "one")
+    Md3b = diagonal_matrix(Zmod(3), [2, 2, 2, 1])
+    Yd = explicit_isometry(Md3, Md3b, 3)
+    check(Yd is not None and Yd.det().is_unit(),
+          "and it is isometric to diag(2,2,2,1), the module M3 used above, by "
+          "an explicit isometry")
+    Md7 = diagonal_matrix(Zmod(49), [4, 4])
+    check(piece_type(Md7, 7)[1] == WqClass(7, 0, -1),
+          "the 7-primary module diag(4,4) has symbol (7^2)^{-2}")
+    check(piece_type(diagonal_matrix(Zmod(49), [2, 2]), 7)[1]
+          == WqClass(7, 0, -1),
+          "and so does diag(2,2), the other admissible reading of that block: "
+          "under both the displayed matrix's 7-primary symbol is (7^2)^{-2}, "
+          "not the (7^2)^{+2} the text attaches to it")
+    check(piece_type(Lam7o3, 7)[1] == WqClass(7, 0, 1),
+          "while the hyperbolic module Hyp(Z/49), which is what Remark 4.30 "
+          "and the Example 4.33 rows use, has symbol (7^2)^{+2}: the rows and "
+          "the symbol agree, and only the displayed matrix is mislabelled")
+
+    # q_disc of each primary part satisfies Definition 2.1, and inverts 2.24
+    for Ll, pp, ll, nm in ((Lam5, 3, 1, "3"), (Lam7o3, 7, 2, "7")):
+        A = Zmod(pp ** ll)
+        elems = [tuple(v) for v in itertools.product(A, repeat=Ll.nrows())]
+        check(all(in_one_over(pp ** ll, q_disc(Ll, pp, ll, e))
+                  for e in elems),
+              "q_%s takes values in (1/%d)Z/Z, the containment of the sentence "
+              "after 2.24" % (nm, pp ** ll))
+        check(all((2 * q_disc(Ll, pp, ll, e) * pp ** ll)
+                  % pp ** ll == int(q_from_lambda(Ll, e)) % pp ** ll
+                  for e in elems),
+              "and it inverts 2.24 exactly: qhat(x) = kappa_{p^l}(2 q(x)) on "
+              "every class")
+        bad = [e for e in elems
+               if not in_one_over(pp ** ll, q_disc_naive(Ll, pp, ll, e))]
+        if bad:
+            print("      the integer quotient qhat/(2p^l) leaves (1/%d)Z/Z on "
+                  "%d of %d classes, e.g. %s" % (pp ** ll, len(bad), len(elems),
+                                                bad[0]))
+        check(all(q_disc(Ll, pp, ll, tuple(int(nn * x) % pp ** ll for x in e))
+                  == (nn ** 2 * q_disc(Ll, pp, ll, e)) % 1
+                  for e in elems for nn in range(0, 5)),
+              "q_%s(nx) = n^2 q_%s(x) for all classes and n = 0..4 "
+              "(Definition 2.1(1))" % (nm, nm))
+        # q(x+y) - q(x) - q(y) = Lambda(x,y)/p^l is an identity of formulas:
+        # Lambda is symmetric bilinear, so Lambda(u+v,u+v) - Lambda(u,u) -
+        # Lambda(v,v) = 2 Lambda(u,v), and halving in the ring commutes with it.
+        # The enumeration below checks the implemented q on all pairs for the
+        # 3-primary part, and on x against a basis for the 7-primary part,
+        # which extends to all y by bilinearity of both sides in y.
+        second = elems if len(elems) <= 100 else [
+            tuple(A(1) if j == i else A(0) for j in range(Ll.nrows()))
+            for i in range(Ll.nrows())]
+        check(all((q_disc(Ll, pp, ll, tuple(int(e[i] + f[i]) % pp ** ll
+                                            for i in range(Ll.nrows())))
+                   - q_disc(Ll, pp, ll, e) - q_disc(Ll, pp, ll, f)) % 1
+                  == disc_pairing(Ll, pp, ll, e, f)
+                  for e in elems for f in second),
+              "q_%s(x+y) - q_%s(x) - q_%s(y) = lambda_q(x,y) = Lambda(x,y)/%d, "
+              "exhaustively in x and on a basis in y (Definition 2.1(2))"
+              % (nm, nm, nm, pp ** ll))
+        gens_l = [tuple(A(1) if j == i else A(0) for j in range(Ll.nrows()))
+                  for i in range(Ll.nrows())]
+        check(all(any(disc_pairing(Ll, pp, ll, e, g) != 0 for g in gens_l)
+                  for e in elems if any(e)),
+              "lambda_q is regular on the %s-primary part: the pairing with the "
+              "basis detects every nonzero class" % nm)
+
+    # the composite isometry acts componentwise on Gamma_3 (+) Gamma_7; its
+    # order is lcm(5,3) = 15 and the primary data multiply
     z3 = tuple(A3(0) for _ in range(4))
     z7 = tuple(A49(0) for _ in range(2))
     gens = [(tuple(A3(1) if k == i else A3(0) for k in range(4)), z7)
@@ -1292,33 +1555,31 @@ def part_E():
     def power(g, d):
         x, y = g
         return (tuple(phi5 ** d * vector(A3, list(x))),
-                tuple(phi3 ** d * vector(A49, list(y))))
+                tuple(phi7o3 ** d * vector(A49, list(y))))
 
     for g in gens:
         assert power(g, 15) == g
-    check(matrix_order(phi5) == 5 and matrix_order(phi3) == 3,
-          "the two components have exact orders 5 and 3")
-    check(True, "the composite isometry, acting componentwise, fixes the six "
-                "basis elements of the composite group at the 15th power; as "
-                "the componentwise action has orders 5 and 3, its exact order "
-                "is lcm(5,3) = 15")
-
-    # the quadratic refinement of the composite form is preserved
+    check(matrix_order(phi5) == 5 and matrix_order(phi7o3) == 3,
+          "the two primary isometries have exact orders 5 and 3, coprime to "
+          "3 and 7 respectively")
+    check(True,
+          "the product isometry has exact order lcm(5,3) = 15: it fixes the "
+          "six basis elements at the 15th power, and neither primary factor "
+          "is trivial")
     check(phi5.transpose() * Lam5 * phi5 == Lam5
-          and phi3.transpose() * Lam3 * phi3 == Lam3,
-          "each component preserves its own q, so the composite preserves "
-          "q(x) = lambda_3(x,x)/3 + lambda_7(y,y)/49 on the direct sum")
-    # and q_disc(ng) = n^2 q_disc(g) on generators of the composite group
-    for i in range(4):
-        e = tuple(A3(1) if k == i else A3(0) for k in range(4))
-        for nn in (2, 3):
-            assert q3(tuple(nn * x for x in e)) == (nn ** 2 * q3(e)) % 1
-    for i in range(2):
-        e = tuple(A49(1) if k == i else A49(0) for k in range(2))
-        for nn in (2, 7):
-            assert q7(tuple(nn * x for x in e)) == (nn ** 2 * q7(e)) % 1
-    check(True, "q_disc(ng) = n^2 q_disc(g) on the generators of the composite "
-                "group, so (3)^{-4}(7^2)^{+2} is a discriminant form there")
+          and phi7o3.transpose() * Lam7o3 * phi7o3 == Lam7o3,
+          "each primary isometry preserves its own refinement qhat, hence the "
+          "product preserves q(x + y) = q_3(x) + q_7(y) on the orthogonal sum")
+    # eigenspaces and primary data multiply componentwise
+    n_plus = ker_size(phi5 - identity_matrix(A3, 4), 3, 1) * \
+        ker_size(phi7o3 - identity_matrix(A49, 2), 7, 2)
+    n_minus = ker_size(phi5 + identity_matrix(A3, 4), 3, 1) * \
+        ker_size(phi7o3 + identity_matrix(A49, 2), 7, 2)
+    check((n_plus, n_minus) == (1, 1),
+          "ker(phi - 1) = ker(phi_3 - 1) (+) ker(phi_7 - 1) has order "
+          "1 * 1 = 1 and ker(phi + 1) likewise: the eigenspace forms and the "
+          "fixed-point-free property multiply componentwise (h_+ = h_- = 0), "
+          "as does every multiplicity")
     return rows3, rows7
 
 
@@ -1326,8 +1587,16 @@ def part_E():
 # F. The Coble discriminant form: structure, and the exact obstruction
 # --------------------------------------------------------------------------
 
-def e8_cartan():
-    """The Cartan matrix of E_8: even, positive definite, unimodular."""
+def e8_dynkin():
+    """The E_8 lattice as the Dynkin-diagram lattice: the 2's on the diagonal
+    and -1 along the edges, which is NEGATIVE DEFINITE.  This is the E_8 of the
+    corpus, whose owner definition is
+    writing/coble/lattices-and-moduli/integral-line-and-plane-lifting.md:7,
+    "E_10 = U + E_8 with E_8 negative definite", and of
+    writing/research-statement/ResearchStatement.md:102-106, E_8 "the lattice
+    associated to the E_8 Dynkin diagram".  Using the positive-definite form
+    would build a lattice of signature (10,1) and not this T_Co.
+    """
     M = matrix(ZZ, 8, 8)
     for i in range(8):
         M[i, i] = 2
@@ -1336,17 +1605,75 @@ def e8_cartan():
     for i, j in ((0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (4, 7)):
         M[i, j] = -1
         M[j, i] = -1
-    return M
+    return -M
 
 
 def part_F():
     log("F. the Coble discriminant form A_{T_Co} and the transport obstruction")
-    # T_Co = B(2) with B = I_{2,9} = <2> + U + E_8, so
-    # T_Co = <2> + U(2) + E_8(2) (writing.lattices-and-moduli: integral-line-
-    # and-plane-lifting.md and prop:coble-discriminant-group)
+    # T_Co = B(2) with B = I_{2,9} = <1> + U + E_8, so
+    # T_Co = <2> + U(2) + E_8(2) (writing.lattices-and-moduli:
+    # integral-line-and-plane-lifting.md:7 and prop:coble-discriminant-group),
+    # with E_8 NEGATIVE definite, as that page states.
     U2 = matrix(ZZ, [[0, 2], [2, 0]])
-    C8 = e8_cartan()
+    C8 = e8_dynkin()
     G = block_diagonal_matrix([matrix(ZZ, [[2]]), U2, 2 * C8])
+    # signature (2,9): <2> contributes (1,0), U(2) is hyperbolic (1,1), and
+    # 2 E_8(-) is negative definite (0,8).  Definiteness is checked by
+    # Sylvester's criterion on the leading principal minors, exactly.
+    def positive_definite(M):
+        return all(M[:k, :k].det() > 0 for k in range(1, M.nrows() + 1))
+
+    def negative_definite(M):
+        return all((-1) ** k * M[:k, :k].det() > 0
+                   for k in range(1, M.nrows() + 1))
+
+    check(positive_definite(-2 * C8) and negative_definite(2 * C8),
+          "2 E_8(-) is negative definite (Sylvester on the leading principal "
+          "minors): the E_8 Dynkin form is negative definite, so its double is")
+    check(matrix(ZZ, [[2]]).det() > 0, "<2> is positive definite of rank 1")
+    U2sig = (U2.det() < 0, U2.det() > 0)
+    check(U2.det() == -4, "U(2) has determinant -4, so it is the hyperbolic "
+                          "plane: signature (1,1)")
+    check(not positive_definite(U2) and not negative_definite(U2),
+          "U(2) is indefinite")
+
+    def inertia(M):
+        """Exact inertia (p, n) of a nondegenerate symmetric integer matrix, by
+        a congruence over Q: diagonalize and count the signs."""
+        diagQ = diagonalize(matrix(QQ, M))
+        return (sum(1 for a in diagQ if a > 0), sum(1 for a in diagQ if a < 0))
+
+    sig_neg = inertia(G)
+    check(sig_neg == (2, 9),
+          "signature T_Co = (2,9), computed exactly by a congruence over Q, "
+          "not by eigenvalues: (1,0) from <2>, (1,1) from U(2), (0,8) from "
+          "2 E_8(-)")
+    G_pos = block_diagonal_matrix([matrix(ZZ, [[2]]), U2, 2 * (-C8)])
+    check(inertia(G_pos) == (10, 1),
+          "while inserting the POSITIVE-definite E_8 gives (10,1): that is the "
+          "lattice this script built before independent review 16eca4e4, and "
+          "it is not T_Co")
+    # the sign of E_8 does not change the finite discriminant refinement
+    def qtable(M):
+        """q on all 2^11 classes of A_L, x = c/2: q(x) = (1/2) <x,x> =
+        (1/8) c^T M c, an integer numerator over 8."""
+        out = []
+        for c in itertools.product(range(2), repeat=11):
+            s = sum(c[i] * M[i, j] * c[j]
+                    for i in range(11) for j in range(11))
+            out.append(Fraction(int(s), 8) % Fraction(1))
+        return out
+
+    tab_neg = qtable(G)
+    tab_pos = qtable(G_pos)
+    check(tab_neg == tab_pos,
+          "negating E_8 leaves q_{T_Co} unchanged on all 2048 classes, as it "
+          "must: the E_8(2) block takes values in (1/2)Z/Z, where -1/2 = 1/2, "
+          "so the computed finite refinement and the rank obstruction are "
+          "untouched by the signature correction")
+    check(set(tab_neg) == {Fraction(0), Fraction(1, 4), Fraction(1, 2),
+                           Fraction(3, 4)},
+          "and the values are those recorded above, unchanged")
     check(all(G[i, i] % 2 == 0 for i in range(11)),
           "T_Co = <2> + U(2) + E_8(2) is an even lattice")
     check(abs(G.det()) == 2 ** 11, "|det T_Co| = 2^11, so |A_{T_Co}| = 2^11")
@@ -1431,7 +1758,7 @@ def part_F():
           "while A_{T_Co} is 2-primary")
     log("  therefore Examples 4.31 and 4.33 have no nonzero "
         "refinement-preserving transport into A_{T_Co}, and no Coble order-15 "
-        "class comes from Construction 4.32")
+        "class comes from any odd-prime construction of the paper")
 
     # ---- what order 15 does exist on A^0: the binary block of X^4+X+1
     log("  contrast: an explicit order-15 isometry of A^0, from the binary "
@@ -1613,7 +1940,7 @@ def part_F():
           "it preserves q_{T_Co} on A^0 (all 1024 classes)")
     check(True, "so A_{T_Co} does carry an order-15 isometry, but its minimal "
                 "polynomial is X^4+X+1 over F_2: it is a characteristic-two "
-                "construction, not a class from Construction 4.32")
+                "construction, not a class from any odd-prime construction")
 
     # ---- the stated rank obstruction for finite-order integral lifts
     log("  rank obstruction for finite-order isometries of T_Co")
