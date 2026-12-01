@@ -1,0 +1,22 @@
+data: AEGS25 Figure 5, cusp (18,0,0)_1; relation (3.3) is the kernel; rank 18
+
+1. the primed Type III point
+   ell_2 = ell_3 = ell_17 = ell_18 = 1: lambda^2 = 8, G = [1, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 19]
+
+2. the path, its middle vertex, and the neighbours of alpha_10
+   path order [1, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 19]
+   alpha_10 is the 8th of 15; its only G-neighbours are alpha_9, alpha_11, with
+   (alpha_10,alpha_9) = (alpha_10,alpha_11) = 1 and (alpha_10,alpha_i) = 0 otherwise in G
+
+3. the folding J
+   J: alpha_k -> alpha_(20-k) fixes alpha_10 and swaps the two halves of the path
+
+4. charge bookkeeping (AE22 Table 'Types of ADE surfaces')
+   Example 4.15: 2 + 2 + 10 + 10 = 24, with the two D_8 components of charge 8 + 2 = 10
+   primed point: 2 + 1 + 18 + 1 + 2 = 24, with the A'_15 component of charge 15 + 3 = 18,
+   split by J as 9 + 9 at the two ends of the collapsed alpha_10 path
+
+conclusion: the combinatorial identification is exact.  The geometric identification
+(alpha_10 = the class of the visible surface over the alpha_10 edge, hence of the middle
+(-2)-curve) is the visible-surface construction of AET23 plus the dictionary of AE22;
+the pointwise fixation by iota_Co is not asserted here.
