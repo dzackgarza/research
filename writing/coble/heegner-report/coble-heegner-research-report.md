@@ -1812,6 +1812,23 @@ If $\alpha$ is represented by a visible path in the chosen integral-affine model
 The corresponding pair of parallel $I_1$ singularities coalesces to an $I_2$ singularity.
 This is the same local operation used by AEGS for crossed nodes, but in the Coble problem it records the persistent $A_1$ singularity of the K3 cover.
 
+::: {.proposition #prop:cusp2-root-wall-stable-type title="The stable type at the cusp-$2$ root wall"}
+Specialize AEGS Example 4.15 from $\ell_{10}=2$ to $\ell_{10}=0$, retaining its other coordinates. The relevant elliptic diagram is ${}^{\prime}A'_{15}$, and the folded Enriques stable label is
+\[
+{}^{\prime}A'_{15}:2={}_2'B'_8 .
+\]
+This is a Type III configuration. It is neither the $D_8$ component surviving in Example 4.15 nor a Type II limit.
+:::
+
+::: {.proof}
+- **<1>1.** The top visible path in Figure 15 is the $\alpha_{10}$-path joining two charge-$10$ vertices, not two $I_1$ endpoints. Thus the general $I_2$ specialization above does not describe this example. [@AEGS25, Example 4.15 and Figures 7 and 15.]
+- **<1>2.** The exterior roots are $\alpha_2,\ldots,\alpha_{18}$, and a folded root is irrelevant exactly when it comes from a non-boundary root. Hence the surviving folded root $\alpha_2+\alpha_{18}$ is relevant. [@AEGS25, Figure 5, §5.2 and Definition 5.4.] After setting $\ell_{10}=0$, the retained coordinates $\ell_2=\ell_{18}=1$ therefore give the primed ${}^{\prime}A'_{15}$ configuration in Figure 18, where §7.1 constructs stable components from the relevant elliptic diagrams and §7.3 gives the folded label ${}_2'B'_8$. [@AEGS25, Example 4.15, §7.1, §7.3 and Figure 18.]
+- **<1>3.** Type II requires a maximal parabolic subdiagram [@AEGS25, §7.2], whereas ${}^{\prime}A'_{15}$ is finite elliptic. Example 4.15 instead has $\ell_{10}=2$ and obtains its $D_8$ survivor from that different root configuration. [@AEGS25, Example 4.15.]
+- **<1>4.** Q.E.D. [Steps <1>1–<1>3 determine the relevant diagram, its folded stable label, and the Type III/Type II distinction.]
+:::
+
+This proposition determines the AEGS Enriques quotient at the wall, not the direct Coble normalization in @prob:component-classification. The latter still requires the fixed $(-2)$-curve in an explicit ${}^{\prime}A'_{15}$ configuration, the induced involution on that configuration, and the double-curve identifications giving the conductor.
+
 ### Required realization theorem {#sec-affine-realization}
 
 ::: {.problem #prob:affine-realization title="Which marked integral-affine spheres occur as actual Coble degenerations?"}

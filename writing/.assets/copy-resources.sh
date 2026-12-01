@@ -2,6 +2,7 @@
 set -euo pipefail
 
 out="${QUARTO_PROJECT_OUTPUT_DIR:?post-render step run outside Quarto}"
+mkdir -p "${out}/category-theory"
 
 for file in category-theory/lean/category-graph.html category-theory/lean/category-graph.dot; do
     [ -f "${file}" ] || { echo "copy-resources: ${file} is missing" >&2; exit 1; }
