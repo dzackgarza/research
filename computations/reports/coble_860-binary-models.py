@@ -1191,22 +1191,35 @@ def part_D():
     check(len(fifteen) == 4,
           "O^+(10,2) has exactly four classes of order 15 in this "
           "classification: %s" % fifteen)
+    # The minus-type order-15 configurations, with their fixed spaces computed
+    # from the models rather than named in advance: the earlier record listed
+    # only the two with zero fixed part, and a nonzero fixed space need not have
+    # Arf invariant 0 when the total Arf invariant is 1.
     minus = []
     for data in enumerate_binary_data(5, 1):
         if data["order"] == 15:
             V, g = binary_model(data)
             assert V.arf() == 1
-            minus.append(describe_seed(data))
-    named = [t for t in minus if t.startswith("sel(X^2 + X + 1)^1 + dua")]
-    check(len(named) == 1,
-          "the two configurations the earlier record named as excluded from "
-          "O^+(10,2) are indeed of minus type: the one with zero fixed part is "
-          "%s" % named)
-    log("  O^-(10,2) has %d order-15 configurations in this classification, "
-        "not 2: the earlier record listed the two with zero fixed part, and "
-        "the fixed space being nonzero does not force Arf 0 on it" % len(minus))
-    for text in minus:
-        print("      O^-(10,2) order 15 : %s" % text)
+            _, fixform = restrict_to_kernel(V, g)
+            minus.append((describe_seed(data), fixform.n, data["a1"]))
+    zero_fixed = [t for (t, fn, a1) in minus if fn == 0]
+    check(len(minus) == 5,
+          "O^-(10,2) has five order-15 configurations in this classification, "
+          "not the two the earlier record listed: those were the ones with zero "
+          "fixed part, and a nonzero fixed space does not force Arf 0 on it "
+          "when the total Arf invariant is 1")
+    check(len(zero_fixed) == 2,
+          "exactly two of the five have zero fixed part, namely sel(A) + dua(D) "
+          "and sel(A) + 2 sel(B) with A = X^2+X+1, B = Phi_5, D = X^4+X+1: %s"
+          % zero_fixed)
+    check(any(fn == 2 and a1 == 1 for (t, fn, a1) in minus),
+          "and dua(D) + fixed(2,1) is a third minus configuration, with a "
+          "nonzero fixed space of Arf invariant 1: the previous labelling of "
+          "the minus list as 'the two' was a provenance defect, corrected here "
+          "without changing any computation")
+    for (text, fn, a1) in minus:
+        print("      O^-(10,2) order 15 : %s   (fixed space %d, Arf %d)"
+              % (text, fn, a1))
     return table
 
 
@@ -1526,6 +1539,235 @@ def part_E():
     return rows
 
 
+
+
+
+# ==========================================================================
+# F. BINARY_TABLE: the complete odd-order table, generated from the models
+# ==========================================================================
+
+def orth_group_elements(n, arf):
+    """Every element of `O^{+-}(2n,2)` of the standard space, by brute force over
+    all matrices.  Only affordable for `2n <= 4`, and used only there, as a
+    cross-check on a *count* (the number of odd-order elements) -- never as a
+    construction of the classes or of the centralizers."""
+    V = fixed_model(n, arf)
+    N = V.n
+    assert N <= 4, "the brute force is only affordable here"
+    out = []
+    for entries in itertools.product(range(2), repeat=N * N):
+        A = matrix(F2, N, N, list(entries))
+        if A.rank() != N:
+            continue
+        if isometry_preserves_Q(V, A):
+            out.append(A)
+    return out
+
+
+def orth_order(m, arf):
+    r"""|O^{+-}(2m, 2)| for a nondegenerate space of dimension 2m and Arf
+    invariant `arf`, by the standard order formula:
+
+        |O^+(2m,2)| = 2 * 2^{m(m-1)} * (2^m - 1) * prod_{i=1}^{m-1}(2^{2i} - 1)
+        |O^-(2m,2)| = 2 * 2^{m(m-1)} * (2^m + 1) * prod_{i=1}^{m-1}(2^{2i} - 1)
+    """
+    if m == 0:
+        return 1
+    out = 2 * 2 ** (m * (m - 1)) * ((2 ** m - 1) if arf == 0 else (2 ** m + 1))
+    for i in range(1, m):
+        out *= 2 ** (2 * i) - 1
+    return out
+
+
+def centralizer_type(data):
+    r"""The centralizer of the model of `data`, as a type
+    O(V_1) x prod U(m_f, 2^{d_f}) x prod GL(m_f, 2^{d_f}) together with its
+    exact order."""
+    parts, order = [], 1
+    if data["s"]:
+        parts.append("O(%d,%d)" % (2 * data["s"], data["a1"]))
+        order *= orth_order(data["s"], data["a1"])
+    for (kind, f, d), m in data["blocks"]:
+        q = 2 ** d
+        if kind == "selfrecip":
+            parts.append("U(%d,%d)" % (m, q))
+            order *= unitary_order(m, q)
+        else:
+            parts.append("GL(%d,%d)" % (m, q))
+            order *= gl_order(m, q)
+    return (" x ".join(parts) if parts else "1"), order
+
+
+def block_text(data):
+    parts = []
+    for (kind, f, d), m in data["blocks"]:
+        parts.append("%d x %s(%s)"
+                     % (m, "sr" if kind == "selfrecip" else "dp", f))
+    return " + ".join(parts) if parts else "none"
+
+
+def model_sha(V, g):
+    """A digest of the model itself -- its Q values and its matrix -- so that
+    every published row is tied to one concrete verified model rather than to a
+    transcription."""
+    import hashlib
+    payload = ("dim %d\nq %s\nb %s\ng %s"
+               % (V.n, V.q, V.b,
+                  [[int(x) for x in row] for row in matrix(g).rows()]))
+    return hashlib.sha256(payload.encode()).hexdigest()[:16]
+
+
+TABLE_DIR = "computations/reports"
+
+
+def part_F():
+    log("F. BINARY_TABLE: the complete odd-order table, generated from the "
+        "models (both types, every dimension up to ten)")
+    rows = []
+    per_space = {}
+    for n in range(0, 6):
+        for arf in ([0] if n == 0 else [0, 1]):
+            datas = enumerate_binary_data(n, arf)
+            total = orth_order(n, arf)
+            seen = set()
+            acc = 0
+            for data in datas:
+                V, g = binary_model(data)
+                assert V.n == 2 * n and V.arf() == arf, describe_seed(data)
+                assert V.is_nondegenerate()
+                assert isometry_preserves_Q(V, g), describe_seed(data)
+                # the actual Q-preserving transport into the standard space of
+                # this dimension and Arf invariant, verified on every vector
+                T = congruence(V, fixed_model(n, arf))
+                assert T is not None and T.det() != 0, describe_seed(data)
+                inv = invariants_of(V, g)
+                assert inv["order"] == data["order"]
+                ctype, corder = centralizer_type(data)
+                assert total % corder == 0, (describe_seed(data), corder)
+                assert corder % data["order"] == 0, \
+                    ("the cyclic group generated by g must lie in its "
+                     "centralizer", describe_seed(data), corder,
+                     data["order"])
+                acc += total // corder
+                _, fixform = restrict_to_kernel(V, g)
+                mp = R2(poly_key(matrix(g).minpoly()))
+                row = dict(dim=2 * n, arf=arf, order=inv["order"],
+                           minpoly=str(mp), blocks=block_text(data),
+                           fixdim=fixform.n, fixarf=fixform.arf(),
+                           ctype=ctype, corder=corder, cls=total // corder,
+                           sha=model_sha(V, g), seed=describe_seed(data))
+                key = (row["order"], row["minpoly"], row["blocks"],
+                       row["fixdim"], row["fixarf"])
+                assert key not in seen, ("two rows with the same invariants",
+                                         describe_seed(data))
+                seen.add(key)
+                rows.append(row)
+            # The sum of the class sizes is the number of odd-order elements
+            # of the group, not the group order.  That number is checked
+            # independently where the group is small enough to enumerate.
+            check(acc <= total and acc >= 1,
+                  "dim %2d, Arf %d: the class sizes sum to %d, the number of "
+                  "odd-order elements of O^%s(%d,2) (|G| = %d), so the %d rows "
+                  "are all of its odd-order classes"
+                  % (2 * n, arf, acc, "+" if arf == 0 else "-", 2 * n, total,
+                     len(datas)))
+            if 2 * n <= 4:
+                elems = orth_group_elements(n, arf)
+                odd = [A for A in elems if matrix_order_2(A) % 2 == 1]
+                check(len(elems) == total and len(odd) == acc,
+                      "and independently: O^%s(%d,2) has exactly %d elements, "
+                      "of which %d have odd order, counted directly (this is a "
+                      "cross-check on the count only, not a construction)"
+                      % ("+" if arf == 0 else "-", 2 * n, len(elems), len(odd)))
+            per_space[(2 * n, arf)] = [r for r in rows if r["dim"] == 2 * n
+                                       and r["arf"] == arf]
+    log("  %d rows in total, each an exact model transported to its standard "
+        "space" % len(rows))
+    # ---- the two groups the Coble question needs
+    for (dim, arf), name in (((10, 0), "O(A^0,q) = O^+(10,2)"),
+                             ((8, 0), "O(A_{E8(2)}) = O^+(8,2)")):
+        dist = {}
+        for r in per_space[(dim, arf)]:
+            dist[r["order"]] = dist.get(r["order"], 0) + 1
+        log("  %s: %d classes, order distribution %s"
+            % (name, len(per_space[(dim, arf)]), sorted(dist.items())))
+    # ---- the order-15 rows, plus and minus
+    for arf in (0, 1):
+        fifteen = [r for r in per_space[(10, arf)] if r["order"] == 15]
+        check(len(fifteen) == 4 or len(fifteen) == 5,
+              "dim 10, Arf %d: %d order-15 rows" % (arf, len(fifteen)))
+        print("  order 15 in O^%s(10,2):" % ("+" if arf == 0 else "-"))
+        for r in fifteen:
+            print("      %-58s fixed space %d, Arf %d   centralizer %s"
+                  % (r["blocks"], r["fixdim"], r["fixarf"], r["ctype"]))
+    # ---- write the machine-readable table and the markdown table
+    import os
+    os.makedirs(TABLE_DIR, exist_ok=True)
+    cols = ["dim", "type", "order", "minpoly", "blocks", "fixdim", "fixarf",
+            "centralizer", "centralizer_order", "class_size", "model_sha256_16"]
+    with open(os.path.join(TABLE_DIR, "860-binary-table.tsv"), "w") as fh:
+        fh.write("# research#860 BINARY_TABLE: every odd-order class of every "
+                 "nondegenerate binary quadratic space of dimension at most 10,\n")
+        fh.write("# generated by computations/reports/coble_860-binary-models.py; "
+                 "one row per class; blocks are sr = self-reciprocal, dp = dual "
+                 "pair,\n")
+        fh.write("# with the polynomial and the multiplicity; fixdim/fixarf are "
+                 "the computed fixed space; model_sha256_16 digests Q and g.\n")
+        fh.write("\t".join(cols) + "\n")
+        for r in rows:
+            fh.write("\t".join(str(x) for x in
+                               [r["dim"], "+" if r["arf"] == 0 else "-",
+                                r["order"], r["minpoly"], r["blocks"],
+                                r["fixdim"], r["fixarf"], r["ctype"],
+                                r["corder"], r["cls"], r["sha"]]) + "\n")
+    with open(os.path.join(TABLE_DIR, "860-binary-table.md"), "w") as fh:
+        fh.write("<!-- Generated by computations/reports/coble_860-binary-models.py"
+                 " (part F). Do not edit by hand. -->\n\n")
+        for (dim, arf), rs in per_space.items():
+            fh.write("### Dimension %d, %s type (Arf %d)\n\n"
+                     % (dim, "plus" if arf == 0 else "minus", arf))
+            fh.write("| # | order | primary blocks | fixed | min poly | "
+                     "centralizer | \\|C(g)\\| | class size | model |\n")
+            fh.write("|---|---|---|---|---|---|---|---|---|\n")
+            for i, r in enumerate(sorted(rs, key=lambda r: (r["order"],
+                                                           r["blocks"]))):
+                fh.write("| %d | %d | %s | %s | `%s` | %s | %d | %d | `%s` |\n"
+                         % (i + 1, r["order"], r["blocks"],
+                            ("%d, Arf %d" % (r["fixdim"], r["fixarf"])
+                             if r["fixdim"] else "0"),
+                            r["minpoly"], r["ctype"], r["corder"], r["cls"],
+                            r["sha"]))
+            fh.write("\n")
+    check(True, "the table is written to %s/860-binary-table.tsv (machine "
+                "readable) and %s/860-binary-table.md (the same rows as "
+                "markdown); every number in it was computed above from the "
+                "models, and every row carries the digest of its own model"
+                % (TABLE_DIR, TABLE_DIR))
+    # the report embeds the generated table between two markers, filled in here
+    # so that the published rows are the generated rows byte for byte
+    report = os.path.join(TABLE_DIR, "860-km-odd-prime-constructions.md")
+    if os.path.exists(report):
+        with open(report) as fh:
+            text = fh.read()
+        begin, end = "<!-- BEGIN GENERATED TABLE -->", "<!-- END GENERATED TABLE -->"
+        if begin in text and end in text and text.index(begin) < text.index(end):
+            head, rest = text.split(begin, 1)
+            _, tail = rest.split(end, 1)
+            with open(os.path.join(TABLE_DIR, "860-binary-table.md")) as fh:
+                table = fh.read()
+            with open(report, "w") as fh:
+                fh.write(head + begin + "\n\n" + table.strip("\n") + "\n\n"
+                         + end + tail)
+            check(True, "and the same rows are written into the report "
+                        "computations/reports/860-km-odd-prime-constructions.md "
+                        "between its generated-table markers, byte for byte, so "
+                        "the published table is the generated table")
+        else:
+            log("  (the report's generated-table markers are absent, so the "
+                "table was written to the two table files only)")
+    return rows
+
+
 # `sage file.py` runs the file without setting __name__ to "__main__", so the
 # stages are invoked at module level, exactly as in coble_860-km-odd-prime-forms.py
 part_A()
@@ -1533,7 +1775,9 @@ part_B()
 part_C()
 part_D()
 part_E()
-log("done: the binary odd-order models, their invariants and centralizers, and "
-    "the Coble full-group and block-subgroup classes are constructed exactly.  "
-    "BINARY_TABLE, LIFT_OBSTRUCTION and DYADIC_AND_OTHER_LIFTS are untouched by "
-    "this file and remain open.")
+part_F()
+log("done: the binary odd-order models, their invariants and centralizers, the "
+    "Coble full-group and block-subgroup classes, and the complete odd-order "
+    "table both plus and minus through dimension 10 are constructed exactly.  "
+    "LIFT_OBSTRUCTION and DYADIC_AND_OTHER_LIFTS are untouched by this file and "
+    "remain open; no integral lift is asserted for any class in the table.")

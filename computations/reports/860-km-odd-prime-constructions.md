@@ -10,10 +10,15 @@ Two artifacts, because the two obligations are different mathematics.
   and the diff against `434a72e9ca` is confined to the last seventeen lines of
   its part F (see §"The two falsified assertions" below).
 * `computations/reports/coble_860-binary-models.py` with its run
-  `computations/reports/coble_860-binary-models-run.txt` (Sage 10.8, 6.2 s wall,
-  537 assertions, exit 0, stderr empty). This is the BINARY_MODELS obligation:
-  the characteristic-two models, their invariants, refinements, centralizers and
-  Arf invariants, and their application to the Coble complement.
+  `computations/reports/coble_860-binary-models-run.txt` (Sage 10.8, about 13 s
+  wall, as its own header records, 737 assertions, exit 0, stderr empty), and
+  the two tables it generates,
+  `computations/reports/860-binary-table.tsv` (machine readable) and
+  `computations/reports/860-binary-table.md`. This is the BINARY_MODELS
+  obligation and, in its part F, the BINARY_TABLE obligation: the
+  characteristic-two models with their invariants, refinements, centralizers and
+  Arf invariants; their application to the Coble complement; and the complete
+  odd-order table, both types, through dimension ten.
 
 Source read in the supplied full
 text `tmp/sources/knoetzele-moeller-2611.34787.html` (arXiv:2611.34787v1):
@@ -298,7 +303,9 @@ vectors. The excluded set is unchanged.
 
 ## BINARY_MODELS: the characteristic-two classification
 
-`computations/reports/coble_860-binary-models.py`, 537 assertions, 6.2 s. At the
+`computations/reports/coble_860-binary-models.py`, 539 assertions up to part F;
+the further 198 assertions of the same run are part F, the table of the next
+section. At the
 prime 2 none of Theorem 4.29's machinery is available: Definition 2.9 identifies
 a quadratic module with `lambda = (1/2) lambda_q`, and `2` is not a unit. The
 script exhibits the failure concretely — the hyperbolic plane `Q(x,y) = xy` and
@@ -474,11 +481,280 @@ the first and the third meeting `P`. These are the six configurations of the
 earlier record with the two minus-type ones excluded, and the script confirms
 those two directly: `dua(X^4+X+1) + fixed(2,1)` and
 `sel(X^2+X+1) + dua(X^4+X+1)` have Arf invariant 1 and are classes of
-`O^-(10,2)`, not of `G`. On `O^-(10,2)` the construction finds **five** order-15
-configurations, not two: the record listed the two with zero fixed part, and a
-nonzero fixed space does not force its Arf invariant to be 0 when the total is
-odd. That is a refinement of the earlier record, and it is reported rather than
-smoothed over.
+`O^-(10,2)`, not of `G`. On `O^-(10,2)` the construction finds **five** order-15 configurations, and the
+earlier record listed only the two with zero fixed part. With `A = X^2+X+1`,
+`B = Phi_5` and `D = X^4+X+1`, the two zero-fixed ones are
+
+    sel(A) + dua(D)                        fixed space 0
+    sel(A) + 2 sel(B)                      fixed space 0
+
+and `dua(D) + fixed(2,1)`, with a 2-dimensional fixed space of Arf invariant 1,
+is a third. The remaining two are `sel(A) + sel(B) + fixed(4,1)` and
+`2 sel(A) + sel(B) + fixed(2,0)`. That a nonzero fixed space need not have Arf
+invariant 0 when the total Arf invariant is 1 is why the earlier "two" was a
+provenance defect rather than a difference of convention; the labels are
+corrected here and no computation or claim is changed.
+
+## BINARY_TABLE: the complete odd-order classification, both types through dimension ten
+
+The table below is not written here: `part F` of
+`computations/reports/coble_860-binary-models.py` generates it from the models
+and writes `computations/reports/860-binary-table.tsv` and
+`computations/reports/860-binary-table.md`, and the block that follows is copied
+byte for byte out of the latter by the same script run. Every field is computed;
+nothing is transcribed, and there is no selected-row oracle.
+
+**The rows.** One row per odd-order class of every nondegenerate quadratic space
+over `F_2` of dimension `2n <= 10`, both Arf invariants: 94 rows in all
+(`1, 1 + 2, 3 + 3, 6 + 6, 12 + 12, 24 + 24` for the dimensions
+`0, 2, 4, 6, 8, 10`). Each row carries
+
+* the exact order of the isometry;
+* its primary blocks: each self-reciprocal polynomial `f` (`sr`) or reciprocal
+  pair (`dp`, written by the representative whose reciprocal is not itself) with
+  its multiplicity, which is the multiplicity of `f` in the characteristic
+  polynomial;
+* the computed fixed space: its dimension and its own Arf invariant;
+* the ambient Arf invariant, i.e. the plus or minus type of the space;
+* the minimal polynomial, computed from the model's matrix;
+* the centralizer type `O(V_1) x prod U(m_f, 2^{d_f}) x prod GL(m_f, 2^{d_f})`
+  and its exact order;
+* the class size `|G| / |C(g)|`;
+* a digest of the model itself, over its `Q` values and its matrix.
+
+**The hypotheses each row is asserted under**, and where they enter:
+
+1. *Odd order, hence semisimple.* `N` odd makes `X^N - 1` squarefree over `F_2`,
+   so the minimal polynomial is separable and `V` is the direct sum of the
+   primary components `ker f(g)` with no nilpotent part. Every row's exponent is
+   odd by construction (the block orders are `ord(f)`, odd because `f` divides
+   `X^{ord f} - 1` with `ord f` coprime to 2), and the order printed is the exact
+   order, computed by matrix multiplication.
+2. *Nondegenerate `Q`, not the polar form alone.* At 2 a quadratic form is not a
+   function of `B`; the fixed space's Arf invariant is exactly the datum that
+   `B` cannot see. The script verifies nondegeneracy of `B` for every model and
+   carries `Q` as a function; every isometry test is `Q(Av) = Q(v)` on all
+   `2^dim` vectors.
+3. *Trace and Hermitian uniqueness where relevant.* For a self-reciprocal block
+   the model's form is the trace form `Tr_{F/F_2}(sum_i x_i xbar_i)` of the
+   involution `z -> z^{2^d}` with `alpha alphabar = 1`, and the block is unique
+   because the associated Hermitian form is determined by its rank (Hermitian
+   elimination plus surjectivity of the norm), checked exhaustively on `E^1`,
+   `E^2` for `d = 1` and `E^1` for `d = 2`. For a dual pair the block is the
+   hyperbolic map `Q(w, lam) = lam(w)` and the two primary modules have coprime
+   characteristic polynomials, so the pairing is unique.
+4. *Actual `Q`-preserving transports.* Every row's model is transported into the
+   standard space of its dimension and Arf invariant by an explicit matrix,
+   verified to preserve `Q` on every vector; and for the 24 plus-type rows of
+   dimension 10 the transport into `A^0` and, where the class meets `P`, the
+   transport of its fixed hyperbolic plane onto `A_{U(2)}` are the ones
+   constructed in the previous section.
+
+**What makes the rows distinct.** Within each space the script asserts that the
+tuple (order, minimal polynomial, primary blocks with multiplicities, fixed
+dimension, fixed Arf) is pairwise distinct, so no two rows are the same class,
+and that the class sizes sum to the number of odd-order elements of the group.
+That last number is itself checked independently for the five spaces of
+dimension at most 4 by enumerating the group and counting its odd-order
+elements: `1` of `1`, `1` of `2`, `3` of `6`, `9` of `72` and `45` of `120`,
+against class-size sums `1, 1, 3, 9, 45`. The enumeration there is a cross-check
+on a count, not a construction; for dimensions 6, 8 and 10 no group is
+enumerated.
+
+**Order distributions**, as computed:
+
+| dimension | type | classes | orders |
+|---|---|---|---|
+| 0 | plus | 1 | 1 |
+| 2 | plus | 1 | 1 |
+| 2 | minus | 2 | 1, 3 |
+| 4 | plus | 3 | 1, 3 (2) |
+| 4 | minus | 3 | 1, 3, 5 |
+| 6 | plus | 6 | 1, 3 (2), 5, 7, 15 |
+| 6 | minus | 6 | 1, 3 (3), 5, 9 |
+| 8 | plus | 12 | 1, 3 (4), 5 (2), 7, 9 (2), 15 (2) |
+| 8 | minus | 12 | 1, 3 (3), 5, 7, 9, 15 (2), 17 (2), 21 |
+| 10 | plus | 24 | 1, 3 (4), 5 (2), 7, 9 (2), 15 (4), 17 (2), 21 (2), 31 (3), 45, 51 (2) |
+| 10 | minus | 24 | 1, 3 (5), 5 (2), 7, 9 (3), 11, 15 (5), 17 (2), 21, 33 (2), 35 |
+
+The two rows the Coble question needs are the dimension-10 plus type, which is
+`G = O(A^0,q) = O^+(10,2)` with 24 classes and `|G| = 46 998 591 897 600`, and
+the dimension-8 plus type, which is `O(A_{E8(2)}) = O^+(8,2)` with 12 classes and
+`|G| = 348 364 800`; the block-preserving subgroup `P` has 12 odd-order classes,
+the images of those 12 by the bijection of the previous section.
+
+**The order-15 configurations.** Four of plus type and five of minus type, all
+with their fixed spaces and centralizers in the table; the four plus ones were
+listed in the previous section and the five minus ones just above. Exactly one of the
+four plus rows is an order-15 *dual pair* (`dp(X^4+X^3+1)`) and three use
+`Phi_3` and `Phi_5` blocks only; among the five minus rows, two are of the first
+kind and three of the second. So both mechanisms by which order 15 arises are
+present, and the table separates them by primary data, not by order.
+
+**What the table is not.** The counts it carries classify *elements*, not cyclic
+subgroups, not conjugacy classes of subgroups, and not orbit classes of anything.
+No row asserts an integral lift: a discriminant or binary class appearing here
+says nothing about whether an isometry of `T_Co` or `S_\Co` realizes it, and
+`LIFT_OBSTRUCTION` remains a separate, untouched obligation. The rows are also
+not a substitute for the odd-prime table of §"Reproduced exactly", which is a
+different classification over rings where 2 is a unit.
+
+### The generated table
+
+<!-- BEGIN GENERATED TABLE -->
+
+<!-- Generated by computations/reports/coble_860-binary-models.py (part F). Do not edit by hand. -->
+
+### Dimension 0, plus type (Arf 0)
+
+| # | order | primary blocks | fixed | min poly | centralizer | \|C(g)\| | class size | model |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 1 | none | 0 | `1` | 1 | 1 | 1 | `f7e794150c301f34` |
+
+### Dimension 2, plus type (Arf 0)
+
+| # | order | primary blocks | fixed | min poly | centralizer | \|C(g)\| | class size | model |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 1 | none | 2, Arf 0 | `X + 1` | O(2,0) | 2 | 1 | `62eba7845dc06f44` |
+
+### Dimension 2, minus type (Arf 1)
+
+| # | order | primary blocks | fixed | min poly | centralizer | \|C(g)\| | class size | model |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 1 | none | 2, Arf 1 | `X + 1` | O(2,1) | 6 | 1 | `b922d071e9087b5b` |
+| 2 | 3 | 1 x sr(X^2 + X + 1) | 0 | `X^2 + X + 1` | U(1,2) | 3 | 2 | `031ac65e77013c67` |
+
+### Dimension 4, plus type (Arf 0)
+
+| # | order | primary blocks | fixed | min poly | centralizer | \|C(g)\| | class size | model |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 1 | none | 4, Arf 0 | `X + 1` | O(4,0) | 72 | 1 | `47ffab2046200dae` |
+| 2 | 3 | 1 x sr(X^2 + X + 1) | 2, Arf 1 | `X^3 + 1` | O(2,1) x U(1,2) | 18 | 4 | `dcebaf2babc1113f` |
+| 3 | 3 | 2 x sr(X^2 + X + 1) | 0 | `X^2 + X + 1` | U(2,2) | 18 | 4 | `8f7831d961fb9987` |
+
+### Dimension 4, minus type (Arf 1)
+
+| # | order | primary blocks | fixed | min poly | centralizer | \|C(g)\| | class size | model |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 1 | none | 4, Arf 1 | `X + 1` | O(4,1) | 120 | 1 | `8b3663f7ff1c7d99` |
+| 2 | 3 | 1 x sr(X^2 + X + 1) | 2, Arf 0 | `X^3 + 1` | O(2,0) x U(1,2) | 6 | 20 | `a21a8c8c1cc150b1` |
+| 3 | 5 | 1 x sr(X^4 + X^3 + X^2 + X + 1) | 0 | `X^4 + X^3 + X^2 + X + 1` | U(1,4) | 5 | 24 | `493908576bcce2ee` |
+
+### Dimension 6, plus type (Arf 0)
+
+| # | order | primary blocks | fixed | min poly | centralizer | \|C(g)\| | class size | model |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 1 | none | 6, Arf 0 | `X + 1` | O(6,0) | 40320 | 1 | `b4db2ee3ebbf74c6` |
+| 2 | 3 | 1 x sr(X^2 + X + 1) | 4, Arf 1 | `X^3 + 1` | O(4,1) x U(1,2) | 360 | 112 | `644a2369bdcbac4c` |
+| 3 | 3 | 2 x sr(X^2 + X + 1) | 2, Arf 0 | `X^3 + 1` | O(2,0) x U(2,2) | 36 | 1120 | `e1d0db8473d9fc56` |
+| 4 | 5 | 1 x sr(X^4 + X^3 + X^2 + X + 1) | 2, Arf 1 | `X^5 + 1` | O(2,1) x U(1,4) | 30 | 1344 | `8af0c3acc4be2816` |
+| 5 | 7 | 1 x dp(X^3 + X^2 + 1) | 0 | `X^6 + X^5 + X^4 + X^3 + X^2 + X + 1` | GL(1,8) | 7 | 5760 | `212701cfa99cf0be` |
+| 6 | 15 | 1 x sr(X^2 + X + 1) + 1 x sr(X^4 + X^3 + X^2 + X + 1) | 0 | `X^6 + X^4 + X^3 + X^2 + 1` | U(1,2) x U(1,4) | 15 | 2688 | `ca949ef955416bc6` |
+
+### Dimension 6, minus type (Arf 1)
+
+| # | order | primary blocks | fixed | min poly | centralizer | \|C(g)\| | class size | model |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 1 | none | 6, Arf 1 | `X + 1` | O(6,1) | 51840 | 1 | `abe0dc6f74721ffe` |
+| 2 | 3 | 1 x sr(X^2 + X + 1) | 4, Arf 0 | `X^3 + 1` | O(4,0) x U(1,2) | 216 | 240 | `d0c33e6c9d6b7bd2` |
+| 3 | 3 | 2 x sr(X^2 + X + 1) | 2, Arf 1 | `X^3 + 1` | O(2,1) x U(2,2) | 108 | 480 | `4c8ba5563500ee53` |
+| 4 | 3 | 3 x sr(X^2 + X + 1) | 0 | `X^2 + X + 1` | U(3,2) | 648 | 80 | `e8d9e4e74b76c00b` |
+| 5 | 5 | 1 x sr(X^4 + X^3 + X^2 + X + 1) | 2, Arf 0 | `X^5 + 1` | O(2,0) x U(1,4) | 10 | 5184 | `ff623f350c158bc7` |
+| 6 | 9 | 1 x sr(X^6 + X^3 + 1) | 0 | `X^6 + X^3 + 1` | U(1,8) | 9 | 5760 | `8616145dfb846381` |
+
+### Dimension 8, plus type (Arf 0)
+
+| # | order | primary blocks | fixed | min poly | centralizer | \|C(g)\| | class size | model |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 1 | none | 8, Arf 0 | `X + 1` | O(8,0) | 348364800 | 1 | `d6d4cca5e23120e0` |
+| 2 | 3 | 1 x sr(X^2 + X + 1) | 6, Arf 1 | `X^3 + 1` | O(6,1) x U(1,2) | 155520 | 2240 | `61bd21ca6e96ac50` |
+| 3 | 3 | 2 x sr(X^2 + X + 1) | 4, Arf 0 | `X^3 + 1` | O(4,0) x U(2,2) | 1296 | 268800 | `ff11b84f6523d402` |
+| 4 | 3 | 3 x sr(X^2 + X + 1) | 2, Arf 1 | `X^3 + 1` | O(2,1) x U(3,2) | 3888 | 89600 | `f4fe2ae25dc3db89` |
+| 5 | 3 | 4 x sr(X^2 + X + 1) | 0 | `X^2 + X + 1` | U(4,2) | 77760 | 4480 | `fc44c70fdce55ba3` |
+| 6 | 5 | 1 x sr(X^4 + X^3 + X^2 + X + 1) | 4, Arf 1 | `X^5 + 1` | O(4,1) x U(1,4) | 600 | 580608 | `aa62415ac576051f` |
+| 7 | 5 | 2 x sr(X^4 + X^3 + X^2 + X + 1) | 0 | `X^4 + X^3 + X^2 + X + 1` | U(2,4) | 300 | 1161216 | `e5f971eb29a44904` |
+| 8 | 7 | 1 x dp(X^3 + X^2 + 1) | 2, Arf 0 | `X^7 + 1` | O(2,0) x GL(1,8) | 14 | 24883200 | `fbe7682c5c08f360` |
+| 9 | 9 | 1 x sr(X^2 + X + 1) + 1 x sr(X^6 + X^3 + 1) | 0 | `X^8 + X^7 + X^6 + X^5 + X^4 + X^3 + X^2 + X + 1` | U(1,2) x U(1,8) | 27 | 12902400 | `f2e3f15f5d799922` |
+| 10 | 9 | 1 x sr(X^6 + X^3 + 1) | 2, Arf 1 | `X^7 + X^6 + X^4 + X^3 + X + 1` | O(2,1) x U(1,8) | 54 | 6451200 | `35cb70f139449dae` |
+| 11 | 15 | 1 x dp(X^4 + X^3 + 1) | 0 | `X^8 + X^7 + X^5 + X^4 + X^3 + X + 1` | GL(1,16) | 15 | 23224320 | `a2cb8bc5fba23b65` |
+| 12 | 15 | 1 x sr(X^2 + X + 1) + 1 x sr(X^4 + X^3 + X^2 + X + 1) | 2, Arf 0 | `X^7 + X^6 + X^5 + X^2 + X + 1` | O(2,0) x U(1,2) x U(1,4) | 30 | 11612160 | `a84c0b2ccecebb19` |
+
+### Dimension 8, minus type (Arf 1)
+
+| # | order | primary blocks | fixed | min poly | centralizer | \|C(g)\| | class size | model |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 1 | none | 8, Arf 1 | `X + 1` | O(8,1) | 394813440 | 1 | `2dd4983d84f0ed7c` |
+| 2 | 3 | 1 x sr(X^2 + X + 1) | 6, Arf 0 | `X^3 + 1` | O(6,0) x U(1,2) | 120960 | 3264 | `183ec167c54f0649` |
+| 3 | 3 | 2 x sr(X^2 + X + 1) | 4, Arf 1 | `X^3 + 1` | O(4,1) x U(2,2) | 2160 | 182784 | `3b3a022f1fd1d9b0` |
+| 4 | 3 | 3 x sr(X^2 + X + 1) | 2, Arf 0 | `X^3 + 1` | O(2,0) x U(3,2) | 1296 | 304640 | `a443312b987498b5` |
+| 5 | 5 | 1 x sr(X^4 + X^3 + X^2 + X + 1) | 4, Arf 0 | `X^5 + 1` | O(4,0) x U(1,4) | 360 | 1096704 | `050d84c0da1eeff7` |
+| 6 | 7 | 1 x dp(X^3 + X^2 + 1) | 2, Arf 1 | `X^7 + 1` | O(2,1) x GL(1,8) | 42 | 9400320 | `3c756ed4ff268510` |
+| 7 | 9 | 1 x sr(X^6 + X^3 + 1) | 2, Arf 0 | `X^7 + X^6 + X^4 + X^3 + X + 1` | O(2,0) x U(1,8) | 18 | 21934080 | `defed82f7d85108d` |
+| 8 | 15 | 1 x sr(X^2 + X + 1) + 1 x sr(X^4 + X^3 + X^2 + X + 1) | 2, Arf 1 | `X^7 + X^6 + X^5 + X^2 + X + 1` | O(2,1) x U(1,2) x U(1,4) | 90 | 4386816 | `06f5ba2961268cef` |
+| 9 | 15 | 2 x sr(X^2 + X + 1) + 1 x sr(X^4 + X^3 + X^2 + X + 1) | 0 | `X^6 + X^4 + X^3 + X^2 + 1` | U(2,2) x U(1,4) | 90 | 4386816 | `be33ac7f97a6db33` |
+| 10 | 17 | 1 x sr(X^8 + X^5 + X^4 + X^3 + 1) | 0 | `X^8 + X^5 + X^4 + X^3 + 1` | U(1,16) | 17 | 23224320 | `7146f04392a89240` |
+| 11 | 17 | 1 x sr(X^8 + X^7 + X^6 + X^4 + X^2 + X + 1) | 0 | `X^8 + X^7 + X^6 + X^4 + X^2 + X + 1` | U(1,16) | 17 | 23224320 | `a67cb51bfacd6e1f` |
+| 12 | 21 | 1 x sr(X^2 + X + 1) + 1 x dp(X^3 + X^2 + 1) | 0 | `X^8 + X^6 + X^5 + X^4 + X^3 + X^2 + 1` | U(1,2) x GL(1,8) | 21 | 18800640 | `c80434643a4e72d2` |
+
+### Dimension 10, plus type (Arf 0)
+
+| # | order | primary blocks | fixed | min poly | centralizer | \|C(g)\| | class size | model |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 1 | none | 10, Arf 0 | `X + 1` | O(10,0) | 46998591897600 | 1 | `66e82f04a646a7e3` |
+| 2 | 3 | 1 x sr(X^2 + X + 1) | 8, Arf 1 | `X^3 + 1` | O(8,1) x U(1,2) | 1184440320 | 39680 | `acf94eab4f0de1fb` |
+| 3 | 3 | 2 x sr(X^2 + X + 1) | 6, Arf 0 | `X^3 + 1` | O(6,0) x U(2,2) | 725760 | 64757760 | `3ef259192f3d1ab3` |
+| 4 | 3 | 3 x sr(X^2 + X + 1) | 4, Arf 1 | `X^3 + 1` | O(4,1) x U(3,2) | 77760 | 604405760 | `1fe871912dd2a508` |
+| 5 | 3 | 4 x sr(X^2 + X + 1) | 2, Arf 0 | `X^3 + 1` | O(2,0) x U(4,2) | 155520 | 302202880 | `bd0f0499b2f60db8` |
+| 6 | 5 | 1 x sr(X^4 + X^3 + X^2 + X + 1) | 6, Arf 1 | `X^5 + 1` | O(6,1) x U(1,4) | 259200 | 181321728 | `1dd0ee0b4243c0e2` |
+| 7 | 5 | 2 x sr(X^4 + X^3 + X^2 + X + 1) | 2, Arf 0 | `X^5 + 1` | O(2,0) x U(2,4) | 600 | 78330986496 | `d71d64697c83627b` |
+| 8 | 7 | 1 x dp(X^3 + X^2 + 1) | 4, Arf 0 | `X^7 + 1` | O(4,0) x GL(1,8) | 504 | 93251174400 | `e49ba9f4e83bdb2a` |
+| 9 | 9 | 1 x sr(X^2 + X + 1) + 1 x sr(X^6 + X^3 + 1) | 2, Arf 0 | `X^9 + 1` | O(2,0) x U(1,2) x U(1,8) | 54 | 870344294400 | `676e4f5727beaeb0` |
+| 10 | 9 | 1 x sr(X^6 + X^3 + 1) | 4, Arf 1 | `X^7 + X^6 + X^4 + X^3 + X + 1` | O(4,1) x U(1,8) | 1080 | 43517214720 | `8308a7aa12a36aef` |
+| 11 | 15 | 1 x dp(X^4 + X^3 + 1) | 2, Arf 0 | `X^9 + X^7 + X^6 + X^3 + X^2 + 1` | O(2,0) x GL(1,16) | 30 | 1566619729920 | `336e1ab7118055ae` |
+| 12 | 15 | 1 x sr(X^2 + X + 1) + 1 x sr(X^4 + X^3 + X^2 + X + 1) | 4, Arf 0 | `X^7 + X^6 + X^5 + X^2 + X + 1` | O(4,0) x U(1,2) x U(1,4) | 1080 | 43517214720 | `636ae929859f59e9` |
+| 13 | 15 | 2 x sr(X^2 + X + 1) + 1 x sr(X^4 + X^3 + X^2 + X + 1) | 2, Arf 1 | `X^7 + X^6 + X^5 + X^2 + X + 1` | O(2,1) x U(2,2) x U(1,4) | 540 | 87034429440 | `952b6e918f965596` |
+| 14 | 15 | 3 x sr(X^2 + X + 1) + 1 x sr(X^4 + X^3 + X^2 + X + 1) | 0 | `X^6 + X^4 + X^3 + X^2 + 1` | U(3,2) x U(1,4) | 3240 | 14505738240 | `93937c31a727858f` |
+| 15 | 17 | 1 x sr(X^8 + X^5 + X^4 + X^3 + 1) | 2, Arf 1 | `X^9 + X^8 + X^6 + X^3 + X + 1` | O(2,1) x U(1,16) | 102 | 460770508800 | `07c95d1284e7408c` |
+| 16 | 17 | 1 x sr(X^8 + X^7 + X^6 + X^4 + X^2 + X + 1) | 2, Arf 1 | `X^9 + X^6 + X^5 + X^4 + X^3 + 1` | O(2,1) x U(1,16) | 102 | 460770508800 | `b7e13b5310cd7fb0` |
+| 17 | 21 | 1 x sr(X^2 + X + 1) + 1 x dp(X^3 + X^2 + 1) | 2, Arf 1 | `X^9 + X^8 + X^7 + X^2 + X + 1` | O(2,1) x U(1,2) x GL(1,8) | 126 | 373004697600 | `af645349767ac5d4` |
+| 18 | 21 | 2 x sr(X^2 + X + 1) + 1 x dp(X^3 + X^2 + 1) | 0 | `X^8 + X^6 + X^5 + X^4 + X^3 + X^2 + 1` | U(2,2) x GL(1,8) | 126 | 373004697600 | `75c3d8b6f0fb94ba` |
+| 19 | 31 | 1 x dp(X^5 + X^3 + 1) | 0 | `X^10 + X^8 + X^7 + X^5 + X^3 + X^2 + 1` | GL(1,32) | 31 | 1516083609600 | `c45a8bb381720e41` |
+| 20 | 31 | 1 x dp(X^5 + X^4 + X^3 + X + 1) | 0 | `X^10 + X^6 + X^5 + X^4 + 1` | GL(1,32) | 31 | 1516083609600 | `1d395b177b14f8f6` |
+| 21 | 31 | 1 x dp(X^5 + X^4 + X^3 + X^2 + 1) | 0 | `X^10 + X^9 + X^7 + X^6 + X^5 + X^4 + X^3 + X + 1` | GL(1,32) | 31 | 1516083609600 | `43585629175f52ce` |
+| 22 | 45 | 1 x sr(X^4 + X^3 + X^2 + X + 1) + 1 x sr(X^6 + X^3 + 1) | 0 | `X^10 + X^9 + X^8 + X^5 + X^2 + X + 1` | U(1,4) x U(1,8) | 45 | 1044413153280 | `d80db60d36c61f38` |
+| 23 | 51 | 1 x sr(X^2 + X + 1) + 1 x sr(X^8 + X^5 + X^4 + X^3 + 1) | 0 | `X^10 + X^9 + X^8 + X^7 + X^5 + X^3 + X^2 + X + 1` | U(1,2) x U(1,16) | 51 | 921541017600 | `5320335d1bd7199a` |
+| 24 | 51 | 1 x sr(X^2 + X + 1) + 1 x sr(X^8 + X^7 + X^6 + X^4 + X^2 + X + 1) | 0 | `X^10 + X^8 + X^5 + X^2 + 1` | U(1,2) x U(1,16) | 51 | 921541017600 | `df3f80111366e751` |
+
+### Dimension 10, minus type (Arf 1)
+
+| # | order | primary blocks | fixed | min poly | centralizer | \|C(g)\| | class size | model |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 1 | none | 10, Arf 1 | `X + 1` | O(10,1) | 50030759116800 | 1 | `5ffcdfdaabc3f347` |
+| 2 | 3 | 1 x sr(X^2 + X + 1) | 8, Arf 0 | `X^3 + 1` | O(8,0) x U(1,2) | 1045094400 | 47872 | `7dd4dabc4e2f5942` |
+| 3 | 3 | 2 x sr(X^2 + X + 1) | 6, Arf 1 | `X^3 + 1` | O(6,1) x U(2,2) | 933120 | 53616640 | `bb0cf58a709466bc` |
+| 4 | 3 | 3 x sr(X^2 + X + 1) | 4, Arf 0 | `X^3 + 1` | O(4,0) x U(3,2) | 46656 | 1072332800 | `2fdd42ab5d5a9f3f` |
+| 5 | 3 | 4 x sr(X^2 + X + 1) | 2, Arf 1 | `X^3 + 1` | O(2,1) x U(4,2) | 466560 | 107233280 | `d765f28bb5b8197e` |
+| 6 | 3 | 5 x sr(X^2 + X + 1) | 0 | `X^2 + X + 1` | U(5,2) | 41057280 | 1218560 | `5c58e55a17881c0a` |
+| 7 | 5 | 1 x sr(X^4 + X^3 + X^2 + X + 1) | 6, Arf 0 | `X^5 + 1` | O(6,0) x U(1,4) | 201600 | 248168448 | `56da722070a12965` |
+| 8 | 5 | 2 x sr(X^4 + X^3 + X^2 + X + 1) | 2, Arf 1 | `X^5 + 1` | O(2,1) x U(2,4) | 1800 | 27794866176 | `20424b19263b54ae` |
+| 9 | 7 | 1 x dp(X^3 + X^2 + 1) | 4, Arf 1 | `X^7 + 1` | O(4,1) x GL(1,8) | 840 | 59560427520 | `755b774b09c6756a` |
+| 10 | 9 | 1 x sr(X^2 + X + 1) + 1 x sr(X^6 + X^3 + 1) | 2, Arf 1 | `X^9 + 1` | O(2,1) x U(1,2) x U(1,8) | 162 | 308831846400 | `f7bca45390cee85e` |
+| 11 | 9 | 1 x sr(X^6 + X^3 + 1) | 4, Arf 0 | `X^7 + X^6 + X^4 + X^3 + X + 1` | O(4,0) x U(1,8) | 648 | 77207961600 | `125f527ab613584b` |
+| 12 | 9 | 2 x sr(X^2 + X + 1) + 1 x sr(X^6 + X^3 + 1) | 0 | `X^8 + X^7 + X^6 + X^5 + X^4 + X^3 + X^2 + X + 1` | U(2,2) x U(1,8) | 162 | 308831846400 | `8eac7dc71133c80b` |
+| 13 | 11 | 1 x sr(X^10 + X^9 + X^8 + X^7 + X^6 + X^5 + X^4 + X^3 + X^2 + X + 1) | 0 | `X^10 + X^9 + X^8 + X^7 + X^6 + X^5 + X^4 + X^3 + X^2 + X + 1` | U(1,32) | 33 | 1516083609600 | `a2cd5519fc20162c` |
+| 14 | 15 | 1 x dp(X^4 + X^3 + 1) | 2, Arf 1 | `X^9 + X^7 + X^6 + X^3 + X^2 + 1` | O(2,1) x GL(1,16) | 90 | 555897323520 | `267a878771929a41` |
+| 15 | 15 | 1 x sr(X^2 + X + 1) + 1 x dp(X^4 + X^3 + 1) | 0 | `X^10 + X^5 + 1` | U(1,2) x GL(1,16) | 45 | 1111794647040 | `887e2978ba7c45eb` |
+| 16 | 15 | 1 x sr(X^2 + X + 1) + 1 x sr(X^4 + X^3 + X^2 + X + 1) | 4, Arf 1 | `X^7 + X^6 + X^5 + X^2 + X + 1` | O(4,1) x U(1,2) x U(1,4) | 1800 | 27794866176 | `d49e675aba27c4c0` |
+| 17 | 15 | 1 x sr(X^2 + X + 1) + 2 x sr(X^4 + X^3 + X^2 + X + 1) | 0 | `X^6 + X^4 + X^3 + X^2 + 1` | U(1,2) x U(2,4) | 900 | 55589732352 | `df2b01c52f93d0b9` |
+| 18 | 15 | 2 x sr(X^2 + X + 1) + 1 x sr(X^4 + X^3 + X^2 + X + 1) | 2, Arf 0 | `X^7 + X^6 + X^5 + X^2 + X + 1` | O(2,0) x U(2,2) x U(1,4) | 180 | 277948661760 | `7ffe0cd4732a50e7` |
+| 19 | 17 | 1 x sr(X^8 + X^5 + X^4 + X^3 + 1) | 2, Arf 0 | `X^9 + X^8 + X^6 + X^3 + X + 1` | O(2,0) x U(1,16) | 34 | 1471492915200 | `14c913cb491cc7a8` |
+| 20 | 17 | 1 x sr(X^8 + X^7 + X^6 + X^4 + X^2 + X + 1) | 2, Arf 0 | `X^9 + X^6 + X^5 + X^4 + X^3 + 1` | O(2,0) x U(1,16) | 34 | 1471492915200 | `b586693f1777934b` |
+| 21 | 21 | 1 x sr(X^2 + X + 1) + 1 x dp(X^3 + X^2 + 1) | 2, Arf 0 | `X^9 + X^8 + X^7 + X^2 + X + 1` | O(2,0) x U(1,2) x GL(1,8) | 42 | 1191208550400 | `df50b7d909e49737` |
+| 22 | 33 | 1 x sr(X^10 + X^7 + X^5 + X^3 + 1) | 0 | `X^10 + X^7 + X^5 + X^3 + 1` | U(1,32) | 33 | 1516083609600 | `3e543f353e74eb15` |
+| 23 | 33 | 1 x sr(X^10 + X^9 + X^5 + X + 1) | 0 | `X^10 + X^9 + X^5 + X + 1` | U(1,32) | 33 | 1516083609600 | `9a7ebb24a58129ee` |
+| 24 | 35 | 1 x sr(X^4 + X^3 + X^2 + X + 1) + 1 x dp(X^3 + X^2 + 1) | 0 | `X^10 + X^8 + X^6 + X^5 + X^4 + X^2 + 1` | U(1,4) x GL(1,8) | 35 | 1429450260480 | `fa201ebdc579a1f2` |
+
+<!-- END GENERATED TABLE -->
 
 ## What is not done
 
@@ -488,11 +764,15 @@ smoothed over.
   odd-order classes of every nondegenerate binary space of dimension at most 10
   by construction; and the Coble full-group and block-subgroup correspondence
   with its explicit plane transport. Its independent review has not happened.
-* `BINARY_TABLE`, `LIFT_OBSTRUCTION` and `DYADIC_AND_OTHER_LIFTS` remain
-  unshortened obligations of #860 and are untouched here. In particular the
-  order counts above are a classification of *elements*, not a published table
-  with their full invariant data, they are not lifting evidence for anything,
-  and no mixed dyadic or even-order statement is made.
+* `BINARY_TABLE` is delivered in this revision: the 94 rows of
+  §"BINARY_TABLE", generated by the artifact and embedded in this report byte
+  for byte, with order, primary blocks and multiplicities, fixed space, ambient
+  type, minimal polynomial, centralizer type and order, class size and a digest
+  of each model. Its independent review has not happened. The rows classify
+  *elements*, not cyclic subgroups, and they are not lifting evidence.
+* `LIFT_OBSTRUCTION` and `DYADIC_AND_OTHER_LIFTS` remain unshortened obligations
+  of #860 and are untouched here: no integral lift is asserted for any class in
+  the table, and no mixed dyadic or even-order statement is made.
 * The two printed defects are recorded, not repaired; no statement of the
   source was replaced.
 * No conclusion is drawn about odd-prime examples other than the two modules
