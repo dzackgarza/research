@@ -169,6 +169,36 @@ Its order is $348\,364\,800$, by a full group construction from the Gram matrix 
 So the image, of order $\tfrac12\abs{W(E_8)} = 348\,364\,800$, is all of $\operatorname{GO}^+_8(2)$.
 :::
 
+::: {.proposition #prop:coble-odd-block-integral-lifts title="Odd block actions lift with their exact order"}
+
+Write $T_\Co = \generators{2}\perp U(2)\perp E_8(2)$ and let
+$$
+P = \Orth(A_{U(2)},q)\times\Orth(A_{E_8(2)},q)
+$$
+be the block-preserving subgroup of the orthogonal complement of the characteristic class, as in `computations/reports/coble_860-binary-models.py` (part E).
+Every $P$-class $C$ of odd order $n$ contains $\bar g\in C$ having a representative $\widehat g\in \Orth(T_\Co)$ such that $\widehat g^n = 1$ and $\rho_{T_\Co}(\widehat g) = \bar g$.
+For $G = \Orth(A^0,q)$, each of the twelve $G$-conjugacy classes meeting $P$ likewise contains an element of $P$ having a same-order integral lift.
+:::
+
+::: {.proof}
+
+In the two-dimensional hyperbolic plane $A_{U(2)}$, let $u,v$ be the two nonzero classes of $q$-value zero; then $u+v$ has $q$-value one.
+A nonidentity isometry must exchange $u$ and $v$ and fix $u+v$, so it has order two.
+Hence an odd block action is $\id_{A_{U(2)}}\perp\bar w$ for some $\bar w$ of odd order $n$ in $\operatorname{GO}^+_8(2)$.
+
+By @lem:weyl-E8-mod-two, choose $w\in W(E_8)$ reducing to $\bar w$.
+Then $w^n = \pm\id_{E_8}$. Put $\widetilde w = w^{n+1}$.
+Because $n$ is odd, $n+1$ is even and
+$$
+\widetilde w^n = (w^n)^{n+1} = \id_{E_8},
+\qquad
+\overline{\widetilde w} = \bar w^{n+1} = \bar w.
+$$
+The order of $\widetilde w$ is exactly $n$: its reduction already has order $n$.
+Finally, $\widehat g = \id_{\generators{2}}\perp\id_{U(2)}\perp\widetilde w$ is an integral Gram-preserving action with $q$-refined reduction $\id_{A_{U(2)}}\perp\bar w$, hence with reduction the given block class.
+Part E of `computations/reports/coble_860-binary-models.py` proves that these reductions represent the twelve classes meeting $P$, so the conclusion applies to all of them, not just to selected examples.
+:::
+
 ::: {.proposition #prop:coble-q-fibers title="The fibers of $Q$"}
 
 The four fibers (@def:fiber-cofiber) of $Q$ on the $2^{11} = 2048$ classes of $B/2B$ have cardinalities
