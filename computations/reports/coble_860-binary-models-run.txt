@@ -1,8 +1,3 @@
-# run of computations/reports/coble_860-binary-models.py
-# interpreter: sage 10.8
-# host: ubuntu; nproc 4; date 2026-12-01T05:59:49Z
-# base revision: 7db4f1c8fe (BINARY_MODELS accepted) + part F of this file
-
 [  0.01s] A. exact binary quadratic spaces; Q is not a function of its polar form
   OK  the hyperbolic plane Q(x,y) = xy and the anisotropic plane Q(x,y) = x + y + xy have the SAME polar form but different Q: in characteristic two a quadratic refinement is extra data, so Definition 2.9's identification lambda = (1/2) lambda_q, on which the whole of 4.29 rests, has no analogue at 2
   OK  and they are distinguished exactly by the Arf invariant, 0 and 1: no linear-algebra data accounts for the difference
@@ -41,7 +36,7 @@
   OK  its Arf invariant is 1, from a symplectic basis and independently from the zero count 496
   OK  and it is isometric, by an explicit Q-preserving matrix, to the standard space of its invariants
   OK  while dimension and Arf both matching is necessary: the script refuses the pair (10,0),(10,1), so the transport test is not vacuous
-[  0.17s] B. the primary block models: exact order, minimal polynomial, Arf invariant, and the uniqueness of the refinement
+[  0.16s] B. the primary block models: exact order, minimal polynomial, Arf invariant, and the uniqueness of the refinement
 [  0.18s]   15 block models to build, each of dimension at most 10
   OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
   OK  multiplication by alpha has order ord(f) = 3 on E
@@ -210,7 +205,7 @@
   OK  exact check: among all 2^10 refinements of the polar form, exactly one is g-invariant, and it is this model's Q -- the refinement is not free data on a block with no fixed vector
   OK  the two computations of the Arf invariant agree (0)
   OK  the Arf invariant of the block is 0 = 0, the block being hyperbolic
-[  1.67s]   the block table, as computed:
+[  1.61s]   the block table, as computed:
       selfrecip mask    7 m=1 dim  2 order  3 Arf 1   minpoly x^2 + x + 1
       selfrecip mask    7 m=2 dim  4 order  3 Arf 0   minpoly x^2 + x + 1
       selfrecip mask   31 m=1 dim  4 order  5 Arf 1   minpoly x^4 + x^3 + x^2 + x + 1
@@ -226,7 +221,7 @@
       dualp     mask   41 m=1 dim 10 order 31 Arf 0   minpoly x^10 + x^8 + x^7 + x^5 + x^3 + x^2 + 1
       dualp     mask   61 m=1 dim 10 order 31 Arf 0   minpoly x^10 + x^9 + x^7 + x^6 + x^5 + x^4 + x^3 + x + 1
       dualp     mask   59 m=1 dim 10 order 31 Arf 0   minpoly x^10 + x^6 + x^5 + x^4 + 1
-[  1.67s] C. the centralizers of the block isometries
+[  1.61s] C. the centralizers of the block isometries
   OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
   OK  multiplication by alpha has order ord(f) = 3 on E
   OK  selfrecip block f = X^2 + X + 1, m = 1: the commutant of g has dimension 2 = m^2 deg f
@@ -258,22 +253,22 @@
   OK  the composite of a block of order 3 and one of order 5 has order 15
   OK  the commutant of the composite is the sum of the commutants of the blocks (6 = 2 + 4): the primary components are the kernels of the coprime irreducible factors, so a commuting endomorphism preserves each and the centralizer is the product
   OK  in particular the commutant has no cross terms between two distinct primary components
-[  1.85s] D. the odd-order classes of every nondegenerate binary quadratic space of dimension at most 10, from the models
-[  1.86s]   dim  0, Arf 0: 1 classes of odd order, invariants pairwise distinct
-[  1.86s]   dim  2, Arf 0: 1 classes of odd order, invariants pairwise distinct
+[  1.78s] D. the odd-order classes of every nondegenerate binary quadratic space of dimension at most 10, from the models
+[  1.78s]   dim  0, Arf 0: 1 classes of odd order, invariants pairwise distinct
+[  1.78s]   dim  2, Arf 0: 1 classes of odd order, invariants pairwise distinct
   OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
   OK  multiplication by alpha has order ord(f) = 3 on E
-[  1.86s]   dim  2, Arf 1: 2 classes of odd order, invariants pairwise distinct
+[  1.79s]   dim  2, Arf 1: 2 classes of odd order, invariants pairwise distinct
   OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
   OK  multiplication by alpha has order ord(f) = 3 on E
   OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
   OK  multiplication by alpha has order ord(f) = 3 on E
-[  1.86s]   dim  4, Arf 0: 3 classes of odd order, invariants pairwise distinct
+[  1.79s]   dim  4, Arf 0: 3 classes of odd order, invariants pairwise distinct
   OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^4 + X^3 + X^2 + X + 1 (degree 4, d = 2), so z -> z^{2^d} is the inversion involution
   OK  multiplication by alpha has order ord(f) = 5 on E
   OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
   OK  multiplication by alpha has order ord(f) = 3 on E
-[  1.87s]   dim  4, Arf 1: 3 classes of odd order, invariants pairwise distinct
+[  1.80s]   dim  4, Arf 1: 3 classes of odd order, invariants pairwise distinct
   OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^4 + X^3 + X^2 + X + 1 (degree 4, d = 2), so z -> z^{2^d} is the inversion involution
   OK  multiplication by alpha has order ord(f) = 5 on E
   OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
@@ -284,7 +279,7 @@
   OK  multiplication by alpha has order ord(f) = 5 on E
   OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
   OK  multiplication by alpha has order ord(f) = 3 on E
-[  1.89s]   dim  6, Arf 0: 6 classes of odd order, invariants pairwise distinct
+[  1.81s]   dim  6, Arf 0: 6 classes of odd order, invariants pairwise distinct
   OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^6 + X^3 + 1 (degree 6, d = 3), so z -> z^{2^d} is the inversion involution
   OK  multiplication by alpha has order ord(f) = 9 on E
   OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^4 + X^3 + X^2 + X + 1 (degree 4, d = 2), so z -> z^{2^d} is the inversion involution
@@ -295,7 +290,7 @@
   OK  multiplication by alpha has order ord(f) = 3 on E
   OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
   OK  multiplication by alpha has order ord(f) = 3 on E
-[  1.90s]   dim  6, Arf 1: 6 classes of odd order, invariants pairwise distinct
+[  1.83s]   dim  6, Arf 1: 6 classes of odd order, invariants pairwise distinct
   OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^6 + X^3 + 1 (degree 6, d = 3), so z -> z^{2^d} is the inversion involution
   OK  multiplication by alpha has order ord(f) = 9 on E
   OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^4 + X^3 + X^2 + X + 1 (degree 4, d = 2), so z -> z^{2^d} is the inversion involution
@@ -318,7 +313,7 @@
   OK  multiplication by alpha has order ord(f) = 3 on E
   OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
   OK  multiplication by alpha has order ord(f) = 3 on E
-[  1.96s]   dim  8, Arf 0: 12 classes of odd order, invariants pairwise distinct
+[  1.88s]   dim  8, Arf 0: 12 classes of odd order, invariants pairwise distinct
   OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^8 + X^7 + X^6 + X^4 + X^2 + X + 1 (degree 8, d = 4), so z -> z^{2^d} is the inversion involution
   OK  multiplication by alpha has order ord(f) = 17 on E
   OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^8 + X^5 + X^4 + X^3 + 1 (degree 8, d = 4), so z -> z^{2^d} is the inversion involution
@@ -343,7 +338,7 @@
   OK  multiplication by alpha has order ord(f) = 5 on E
   OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
   OK  multiplication by alpha has order ord(f) = 3 on E
-[  2.01s]   dim  8, Arf 1: 12 classes of odd order, invariants pairwise distinct
+[  1.94s]   dim  8, Arf 1: 12 classes of odd order, invariants pairwise distinct
   OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^8 + X^7 + X^6 + X^4 + X^2 + X + 1 (degree 8, d = 4), so z -> z^{2^d} is the inversion involution
   OK  multiplication by alpha has order ord(f) = 17 on E
   OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^8 + X^5 + X^4 + X^3 + 1 (degree 8, d = 4), so z -> z^{2^d} is the inversion involution
@@ -394,7 +389,7 @@
   OK  multiplication by alpha has order ord(f) = 5 on E
   OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
   OK  multiplication by alpha has order ord(f) = 3 on E
-[  2.25s]   dim 10, Arf 0: 24 classes of odd order, invariants pairwise distinct
+[  2.16s]   dim 10, Arf 0: 24 classes of odd order, invariants pairwise distinct
   OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^10 + X^9 + X^8 + X^7 + X^6 + X^5 + X^4 + X^3 + X^2 + X + 1 (degree 10, d = 5), so z -> z^{2^d} is the inversion involution
   OK  multiplication by alpha has order ord(f) = 11 on E
   OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^10 + X^9 + X^5 + X + 1 (degree 10, d = 5), so z -> z^{2^d} is the inversion involution
@@ -447,8 +442,8 @@
   OK  multiplication by alpha has order ord(f) = 3 on E
   OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
   OK  multiplication by alpha has order ord(f) = 3 on E
-[  2.48s]   dim 10, Arf 1: 24 classes of odd order, invariants pairwise distinct
-[  2.48s]   O(A^0,q) = O^+(10,2): classes by exact order [(1, 1), (3, 4), (5, 2), (7, 1), (9, 2), (15, 4), (17, 2), (21, 2), (31, 3), (45, 1), (51, 2)], total 24
+[  2.39s]   dim 10, Arf 1: 24 classes of odd order, invariants pairwise distinct
+[  2.39s]   O(A^0,q) = O^+(10,2): classes by exact order [(1, 1), (3, 4), (5, 2), (7, 1), (9, 2), (15, 4), (17, 2), (21, 2), (31, 3), (45, 1), (51, 2)], total 24
       order  1 : fixed(10,0)
       order  3 : sel(X^2 + X + 1)^1 + fixed(8,1)
       order  3 : sel(X^2 + X + 1)^2 + fixed(6,0)
@@ -473,7 +468,7 @@
       order 45 : sel(X^4 + X^3 + X^2 + X + 1)^1 + sel(X^6 + X^3 + 1)^1
       order 51 : sel(X^2 + X + 1)^1 + sel(X^8 + X^5 + X^4 + X^3 + 1)^1
       order 51 : sel(X^2 + X + 1)^1 + sel(X^8 + X^7 + X^6 + X^4 + X^2 + X + 1)^1
-[  2.48s]   O^+(8,2) (the block A_{E8(2)}): classes by exact order [(1, 1), (3, 4), (5, 2), (7, 1), (9, 2), (15, 2)], total 12
+[  2.39s]   O^+(8,2) (the block A_{E8(2)}): classes by exact order [(1, 1), (3, 4), (5, 2), (7, 1), (9, 2), (15, 2)], total 12
   OK  O^+(10,2) has exactly four classes of order 15 in this classification: ['dua(X^4 + X^3 + 1)^1 + fixed(2,0)', 'sel(X^2 + X + 1)^1 + sel(X^4 + X^3 + X^2 + X + 1)^1 + fixed(4,0)', 'sel(X^2 + X + 1)^2 + sel(X^4 + X^3 + X^2 + X + 1)^1 + fixed(2,1)', 'sel(X^2 + X + 1)^3 + sel(X^4 + X^3 + X^2 + X + 1)^1']
   OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
   OK  multiplication by alpha has order ord(f) = 3 on E
@@ -497,7 +492,7 @@
       O^-(10,2) order 15 : sel(X^2 + X + 1)^1 + sel(X^4 + X^3 + X^2 + X + 1)^1 + fixed(4,1)   (fixed space 4, Arf 1)
       O^-(10,2) order 15 : sel(X^2 + X + 1)^1 + sel(X^4 + X^3 + X^2 + X + 1)^2   (fixed space 0, Arf 0)
       O^-(10,2) order 15 : sel(X^2 + X + 1)^2 + sel(X^4 + X^3 + X^2 + X + 1)^1 + fixed(2,0)   (fixed space 2, Arf 0)
-[  2.52s] E. the Coble complement: full group versus block-preserving subgroup
+[  2.42s] E. the Coble complement: full group versus block-preserving subgroup
   OK  A^0 = Z k^perp inside A_{T_Co} is a nondegenerate 10-dimensional binary quadratic space
   OK  its Arf invariant is 0, from a symplectic basis and from the zero count 528 = 2^9 + 2^4
   OK  so O(A^0,q) = O^+(10,2), by an explicit Q-preserving isometry to the standard plus space
@@ -569,7 +564,7 @@
   OK  the class of order 15 does not meet P: its fixed space is zero
   OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
   OK  multiplication by alpha has order ord(f) = 3 on E
-[  5.33s]   12 of the 24 classes meet the block-preserving subgroup, 12 do not
+[  5.17s]   12 of the 24 classes meet the block-preserving subgroup, 12 do not
       order  1 meets P : fixed(10,0)
       order 15 meets P : dua(X^4 + X^3 + 1)^1 + fixed(2,0)
       order  7 meets P : dua(X^3 + X^2 + 1)^1 + fixed(4,0)
@@ -627,11 +622,14 @@
   OK  the two sides have 12 classes each and the map is a bijection
   OK  with the 12 that do not meet P that accounts for all 24 classes
   OK  the pair block X^4+X+1 with a fixed hyperbolic plane
+  OK  the first four coordinates form the primal W of the reciprocal-dual block: every one of its four basis vectors has image again in W, so W is g-invariant (although Q|W = 0, hence W is not a nondegenerate orthogonal summand)
   OK  the full order-15 model on 10 dimensions has minimal polynomial X^9 + X^7 + X^6 + X^3 + X^2 + 1 = (X+1)(X^4+X+1)(X^4+X^3+1), NOT X^4+X+1
   OK  and characteristic polynomial (X+1)^2 (X^4+X+1)(X^4+X^3+1): the fixed hyperbolic plane contributes the factor X+1 with multiplicity 2 in the characteristic polynomial and 1 in the minimal polynomial
   OK  negative check: X^4+X+1 does NOT annihilate the full model, so the earlier assertion that its minimal polynomial is X^4+X+1 was false
   OK  nor does (X^4+X+1)(X^4+X^3+1): the fixed plane is not killed by the reciprocal-dual block's minimal polynomial
-[  5.94s] F. BINARY_TABLE: the complete odd-order table, generated from the models (both types, every dimension up to ten)
+  OK  the P-meeting order-15 configurations, identified by block data and not by row position, are exactly dua(D)+fixed(2,0) and sel(A)+sel(B)+fixed(4,0): their actual Q-preserving conjugates preserve both Coble blocks and fix the hyperbolic plane pointwise; thus these are the first and second listed configurations
+  OK  the other two order-15 configurations, again by block data, are 2sel(A)+sel(B)+fixed(2,1) and 3sel(A)+sel(B): their transported fixed spaces are respectively anisotropic and zero, so neither contains a hyperbolic plane and neither meets P
+[  5.80s] F. BINARY_TABLE: the complete odd-order table, generated from the models (both types, every dimension up to ten)
   OK  dim  0, Arf 0: the class sizes sum to 1, the number of odd-order elements of O^+(0,2) (|G| = 1), so the 1 rows are all of its odd-order classes
   OK  and independently: O^+(0,2) has exactly 1 elements, of which 1 have odd order, counted directly (this is a cross-check on the count only, not a construction)
   OK  dim  2, Arf 0: the class sizes sum to 1, the number of odd-order elements of O^+(2,2) (|G| = 2), so the 1 rows are all of its odd-order classes
@@ -826,9 +824,9 @@
   OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
   OK  multiplication by alpha has order ord(f) = 3 on E
   OK  dim 10, Arf 1: the class sizes sum to 12924630266625, the number of odd-order elements of O^-(10,2) (|G| = 50030759116800), so the 24 rows are all of its odd-order classes
-[ 12.64s]   94 rows in total, each an exact model transported to its standard space
-[ 12.64s]   O(A^0,q) = O^+(10,2): 24 classes, order distribution [(1, 1), (3, 4), (5, 2), (7, 1), (9, 2), (15, 4), (17, 2), (21, 2), (31, 3), (45, 1), (51, 2)]
-[ 12.64s]   O(A_{E8(2)}) = O^+(8,2): 12 classes, order distribution [(1, 1), (3, 4), (5, 2), (7, 1), (9, 2), (15, 2)]
+[ 12.33s]   94 rows in total, each an exact model transported to its standard space
+[ 12.33s]   O(A^0,q) = O^+(10,2): 24 classes, order distribution [(1, 1), (3, 4), (5, 2), (7, 1), (9, 2), (15, 4), (17, 2), (21, 2), (31, 3), (45, 1), (51, 2)]
+[ 12.33s]   O(A_{E8(2)}) = O^+(8,2): 12 classes, order distribution [(1, 1), (3, 4), (5, 2), (7, 1), (9, 2), (15, 2)]
   OK  dim 10, Arf 0: 4 order-15 rows
   order 15 in O^+(10,2):
       1 x dp(X^4 + X^3 + 1)                                      fixed space 2, Arf 0   centralizer O(2,0) x GL(1,16)
@@ -844,5 +842,4 @@
       2 x sr(X^2 + X + 1) + 1 x sr(X^4 + X^3 + X^2 + X + 1)      fixed space 2, Arf 0   centralizer O(2,0) x U(2,2) x U(1,4)
   OK  the table is written to computations/reports/860-binary-table.tsv (machine readable) and computations/reports/860-binary-table.md (the same rows as markdown); every number in it was computed above from the models, and every row carries the digest of its own model
   OK  and the same rows are written into the report computations/reports/860-km-odd-prime-constructions.md between its generated-table markers, byte for byte, so the published table is the generated table
-[ 12.64s] done: the binary odd-order models, their invariants and centralizers, the Coble full-group and block-subgroup classes, and the complete odd-order table both plus and minus through dimension 10 are constructed exactly.  LIFT_OBSTRUCTION and DYADIC_AND_OTHER_LIFTS are untouched by this file and remain open; no integral lift is asserted for any class in the table.
-# wall 13.19 s, max rss 227892 KiB
+[ 12.33s] done: the binary odd-order models, their invariants and centralizers, the Coble full-group and block-subgroup classes, and the complete odd-order table both plus and minus through dimension 10 are constructed exactly.  LIFT_OBSTRUCTION and DYADIC_AND_OTHER_LIFTS are untouched by this file and remain open; no integral lift is asserted for any class in the table.

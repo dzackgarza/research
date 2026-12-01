@@ -1509,6 +1509,14 @@ def part_E():
            and describe_seed(d).startswith("dua(X^4 + X^3 + 1)")]
     check(len(c15) == 1, "the pair block X^4+X+1 with a fixed hyperbolic plane")
     V, g = binary_model(c15[0])
+    primal_basis = [vector(F2, [1 if j == i else 0 for j in range(10)])
+                    for i in range(4)]
+    check(all(tuple(int(c) for c in (matrix(g) * w)[4:]) == (0,) * 6
+              for w in primal_basis),
+          "the first four coordinates form the primal W of the reciprocal-dual "
+          "block: every one of its four basis vectors has image again in W, so "
+          "W is g-invariant (although Q|W = 0, hence W is not a nondegenerate "
+          "orthogonal summand)")
     mp = R2(poly_key(matrix(g).minpoly()))
     cp = R2(poly_key(matrix(g).charpoly()))
     want_mp = (XPOLY + 1) * (XPOLY ** 4 + XPOLY + 1) * (XPOLY ** 4 + XPOLY ** 3 + 1)
@@ -1536,6 +1544,43 @@ def part_E():
     check(prod != zero_matrix(F2, 10, 10),
           "nor does (X^4+X+1)(X^4+X^3+1): the fixed plane is not killed by the "
           "reciprocal-dual block's minimal polynomial")
+
+    def order15_key(data):
+        blocks = []
+        for (kind, f, d), m in data["blocks"]:
+            mask = (int_of_mask(f) if kind == "selfrecip" else
+                    tuple(sorted((int_of_mask(f),
+                                  int_of_mask(reciprocal_poly2(f))))))
+            blocks.append((kind, mask, m))
+        return (tuple(sorted(blocks)), data["s"], data["a1"])
+
+    expected_meeting = {
+        ((("dualp", (19, 25), 1),), 1, 0),
+        ((("selfrecip", 7, 1), ("selfrecip", 31, 1)), 2, 0),
+    }
+    meeting15 = {order15_key(data): (text, gP)
+                 for (data, text, winv, gP) in meeting if data["order"] == 15}
+    check(set(meeting15) == expected_meeting and
+          all(isometry_preserves_Q(A0, gP) and
+              matrix_on_subspace(gP, Hbasis) == identity_matrix(F2, 2) and
+              isometry_preserves_Q(Wsub, matrix_on_subspace(gP, Wbasis))
+              for (text, gP) in meeting15.values()),
+          "the P-meeting order-15 configurations, identified by block data and "
+          "not by row position, are exactly dua(D)+fixed(2,0) and "
+          "sel(A)+sel(B)+fixed(4,0): their actual Q-preserving conjugates "
+          "preserve both Coble blocks and fix the hyperbolic plane pointwise; "
+          "thus these are the first and second listed configurations")
+    expected_apart = {
+        ((("selfrecip", 7, 2), ("selfrecip", 31, 1)), 1, 1),
+        ((("selfrecip", 7, 3), ("selfrecip", 31, 1)), 0, 0),
+    }
+    apart15 = {order15_key(data) for (data, text) in apart
+               if data["order"] == 15}
+    check(apart15 == expected_apart,
+          "the other two order-15 configurations, again by block data, are "
+          "2sel(A)+sel(B)+fixed(2,1) and 3sel(A)+sel(B): their transported "
+          "fixed spaces are respectively anisotropic and zero, so neither "
+          "contains a hyperbolic plane and neither meets P")
     return rows
 
 
