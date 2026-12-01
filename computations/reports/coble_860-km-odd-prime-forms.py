@@ -1938,20 +1938,75 @@ def part_F():
     check(all(qA(tuple(int(z) for z in gA * vector(GF(2), v))) == qA(v)
               for v in itertools.product(range(2), repeat=10)),
           "it preserves q_{T_Co} on A^0 (all 1024 classes)")
-    check(True, "so A_{T_Co} does carry an order-15 isometry, but its minimal "
-                "polynomial is X^4+X+1 over F_2: it is a characteristic-two "
-                "construction, not a class from any odd-prime construction")
+    # The minimal polynomial of THIS model, computed from the matrix and not
+    # asserted: the reciprocal-dual block contributes (X^4+X+1)(X^4+X^3+1) and
+    # the fixed hyperbolic plane contributes the factor X+1.  An earlier
+    # revision claimed the minimal polynomial was X^4+X+1; independent review
+    # 84db6f38 found that false, and the computation below replaces it.
+    mp = matrix(g).minpoly()
+    cp = matrix(g).charpoly()
+    want_mp = (X + 1) * (X ** 4 + X + 1) * (X ** 4 + X ** 3 + 1)
+    want_cp = (X + 1) ** 2 * (X ** 4 + X + 1) * (X ** 4 + X ** 3 + 1)
+    check([int(c) for c in mp.list()] == [int(c) for c in want_mp.list()],
+          "the minimal polynomial of this order-15 model is %s = "
+          "(X+1)(X^4+X+1)(X^4+X^3+1): the dual block contributes both quartics "
+          "and the fixed hyperbolic plane the factor X+1" % mp)
+    check([int(c) for c in cp.list()] == [int(c) for c in want_cp.list()],
+          "its characteristic polynomial is (X+1)^2 (X^4+X+1)(X^4+X^3+1), so "
+          "the plane has multiplicity 2 there and 1 in the minimal polynomial")
+    I10 = identity_matrix(F2, 10)
+    check(g ** 4 + g + I10 != zero_matrix(F2, 10, 10),
+          "negative check: X^4+X+1 does NOT annihilate the full model, so the "
+          "claim that its minimal polynomial was X^4+X+1 is false")
+    check((g ** 4 + g + I10) * ((g ** 4 + g ** 3 + I10)) !=
+          zero_matrix(F2, 10, 10),
+          "nor does (X^4+X+1)(X^4+X^3+1): the fixed plane is not killed by the "
+          "block's minimal polynomial either")
+    check(True,
+          "so A_{T_Co} does carry an order-15 isometry whose minimal polynomial "
+          "is (X+1)(X^4+X+1)(X^4+X^3+1), a characteristic-two construction and "
+          "not a class from any odd-prime construction")
 
     # ---- the stated rank obstruction for finite-order integral lifts
     log("  rank obstruction for finite-order isometries of T_Co")
+    # If a finite-order isometry h of T_Co had order N divisible by a prime p,
+    # then h^(N/p) would have order exactly p, so its minimal polynomial mu
+    # would divide T^p - 1 = (T-1) Phi_p over Z, would not be 1 or T-1, and
+    # (Phi_p being irreducible over Q) would be either Phi_p or (T-1)Phi_p.
+    # Divisibility by Phi_p is therefore all that is forced, and the extra
+    # factor T-1 is exactly what a nonzero fixed space allows: deg mu is p-1 or
+    # p.  An earlier revision asserted that mu IS Phi_p; independent review
+    # 84db6f38 found that too strong.  The conclusion is unaffected because
+    # (T-1)Phi_p has the larger degree, so it cannot rescue any prime.
+    RZ = PolynomialRing(ZZ, "T")
+    T = RZ.gen()
+
+    def Phi(p):
+        return sum(T ** i for i in range(p))
+
     rank = 11
-    excluded = [pr for pr in [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31]
-                if pr - 1 > rank]
+    primes = [2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31]
+    check(all(T ** p - 1 == (T - 1) * Phi(p) for p in primes),
+          "over Z, T^p - 1 = (T-1) Phi_p for every prime p listed")
+    check(all(RZ(Phi(p)).is_irreducible() for p in primes if p > 2),
+          "and Phi_p is irreducible over Q for p > 2, so the only monic "
+          "divisors of T^p - 1 are 1, T-1, Phi_p and (T-1)Phi_p: the minimal "
+          "polynomial of an element of order p is divisible by Phi_p")
+    degs = {p: (Phi(p).degree(), ((T - 1) * Phi(p)).degree()) for p in primes}
+    check(degs[13] == (12, 13) and min(degs[13]) > rank,
+          "for p = 13 both admissible minimal polynomials, Phi_13 of degree 12 "
+          "and (T-1)Phi_13 of degree 13, exceed rank T_Co = 11")
+    excluded = [p for p in primes if min(degs[p]) > rank]
     check(excluded == [13, 17, 19, 23, 29, 31],
-          "if a finite-order isometry of T_Co had order N divisible by a prime "
-          "p, its (N/p)-th power would have order p, hence minimal polynomial "
-          "Phi_p of degree p-1 at most rank T_Co = 11; so no such isometry has "
-          "order divisible by 13, 17, 19, 23, 29 or 31 %s" % (excluded,))
+          "so no finite-order isometry of T_Co has order divisible by 13, 17, "
+          "19, 23, 29 or 31: %s" % (excluded,))
+    check(degs[11] == (10, 11),
+          "for p = 11 both Phi_11 (degree 10) and (T-1)Phi_11 (degree 11) fit "
+          "inside rank 11, so this argument does not exclude 11 and no claim is "
+          "made about it")
+    check(excluded == [p for p in primes if p - 1 > rank],
+          "the correct criterion is p - 1 > rank, the same set as before: the "
+          "falsified part was the reasoning, not the conclusion")
     check(True, "no lifting conclusion is drawn for the primes that survive "
                 "this test: ranks and characters do not decide the order-15, "
                 "order-5 or order-3 cases, and none is claimed")

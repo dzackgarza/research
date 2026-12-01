@@ -1,0 +1,634 @@
+# run of computations/reports/coble_860-binary-models.py
+# interpreter: sage 10.8
+# host: ubuntu; nproc 4; date 2026-12-01T05:10:04Z
+# base revision: 434a72e9ca (the accepted odd-prime artifact) + this file
+
+[  0.01s] A. exact binary quadratic spaces; Q is not a function of its polar form
+  OK  the hyperbolic plane Q(x,y) = xy and the anisotropic plane Q(x,y) = x + y + xy have the SAME polar form but different Q: in characteristic two a quadratic refinement is extra data, so Definition 2.9's identification lambda = (1/2) lambda_q, on which the whole of 4.29 rests, has no analogue at 2
+  OK  and they are distinguished exactly by the Arf invariant, 0 and 1: no linear-algebra data accounts for the difference
+  OK  so the identity, which preserves B, does not preserve Q: an isometry here must preserve Q, not only its polar form
+  OK  fixed(0, 0) is a nondegenerate space of dimension 0
+  OK  its Arf invariant is 0, from a symplectic basis and independently from the zero count 1
+  OK  and it is isometric, by an explicit Q-preserving matrix, to the standard space of its invariants
+  OK  fixed(2, 0) is a nondegenerate space of dimension 2
+  OK  its Arf invariant is 0, from a symplectic basis and independently from the zero count 3
+  OK  and it is isometric, by an explicit Q-preserving matrix, to the standard space of its invariants
+  OK  fixed(2, 1) is a nondegenerate space of dimension 2
+  OK  its Arf invariant is 1, from a symplectic basis and independently from the zero count 1
+  OK  and it is isometric, by an explicit Q-preserving matrix, to the standard space of its invariants
+  OK  fixed(4, 0) is a nondegenerate space of dimension 4
+  OK  its Arf invariant is 0, from a symplectic basis and independently from the zero count 10
+  OK  and it is isometric, by an explicit Q-preserving matrix, to the standard space of its invariants
+  OK  fixed(4, 1) is a nondegenerate space of dimension 4
+  OK  its Arf invariant is 1, from a symplectic basis and independently from the zero count 6
+  OK  and it is isometric, by an explicit Q-preserving matrix, to the standard space of its invariants
+  OK  fixed(6, 0) is a nondegenerate space of dimension 6
+  OK  its Arf invariant is 0, from a symplectic basis and independently from the zero count 36
+  OK  and it is isometric, by an explicit Q-preserving matrix, to the standard space of its invariants
+  OK  fixed(6, 1) is a nondegenerate space of dimension 6
+  OK  its Arf invariant is 1, from a symplectic basis and independently from the zero count 28
+  OK  and it is isometric, by an explicit Q-preserving matrix, to the standard space of its invariants
+  OK  fixed(8, 0) is a nondegenerate space of dimension 8
+  OK  its Arf invariant is 0, from a symplectic basis and independently from the zero count 136
+  OK  and it is isometric, by an explicit Q-preserving matrix, to the standard space of its invariants
+  OK  fixed(8, 1) is a nondegenerate space of dimension 8
+  OK  its Arf invariant is 1, from a symplectic basis and independently from the zero count 120
+  OK  and it is isometric, by an explicit Q-preserving matrix, to the standard space of its invariants
+  OK  fixed(10, 0) is a nondegenerate space of dimension 10
+  OK  its Arf invariant is 0, from a symplectic basis and independently from the zero count 528
+  OK  and it is isometric, by an explicit Q-preserving matrix, to the standard space of its invariants
+  OK  fixed(10, 1) is a nondegenerate space of dimension 10
+  OK  its Arf invariant is 1, from a symplectic basis and independently from the zero count 496
+  OK  and it is isometric, by an explicit Q-preserving matrix, to the standard space of its invariants
+  OK  while dimension and Arf both matching is necessary: the script refuses the pair (10,0),(10,1), so the transport test is not vacuous
+[  0.17s] B. the primary block models: exact order, minimal polynomial, Arf invariant, and the uniqueness of the refinement
+[  0.18s]   15 block models to build, each of dimension at most 10
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  selfrecip block f = X^2 + X + 1, m = 1: g preserves Q on every one of the 4 vectors, not only the polar form
+  OK  its exact order is ord(f) = 3 (the reduced order of the block, equal to the order of the isometry)
+  OK  its minimal polynomial is x^2 + x + 1
+  OK  its characteristic polynomial is x^2 + x + 1, so the multiplicity of the irreducible is read off the characteristic polynomial
+  OK  the minimal polynomial is self-reciprocal, as an odd-order isometry of a quadratic space forces
+  OK  g has no nonzero fixed vector on the block (dim ker(g-1) = 0), so the quadratic refinement of its polar form is unique
+  OK  exact check: among all 2^2 refinements of the polar form, exactly one is g-invariant, and it is this model's Q -- the refinement is not free data on a block with no fixed vector
+  OK  the two computations of the Arf invariant agree (1)
+  OK  the Arf invariant of the block is 1 = m mod 2
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  and among all 1 g-invariant nondegenerate quadratic forms on the same underlying space E^1 (E of degree 2 over F_2), exactly ONE class modulo the 3 invertible g-equivariant maps, which are GL(1, 4) over E: the block model is unique, the Hermitian-forms-classified-by-rank statement, and this is the orbit-stabilizer count 1 = |GL(1,4)| / |U(1,2)| = 3 / 3
+  OK  the group acting is GL(1, 4) over E = F_{4}, of order 3
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  selfrecip block f = X^2 + X + 1, m = 2: g preserves Q on every one of the 16 vectors, not only the polar form
+  OK  its exact order is ord(f) = 3 (the reduced order of the block, equal to the order of the isometry)
+  OK  its minimal polynomial is x^2 + x + 1
+  OK  its characteristic polynomial is x^4 + x^2 + 1, so the multiplicity of the irreducible is read off the characteristic polynomial
+  OK  the minimal polynomial is self-reciprocal, as an odd-order isometry of a quadratic space forces
+  OK  g has no nonzero fixed vector on the block (dim ker(g-1) = 0), so the quadratic refinement of its polar form is unique
+  OK  exact check: among all 2^4 refinements of the polar form, exactly one is g-invariant, and it is this model's Q -- the refinement is not free data on a block with no fixed vector
+  OK  the two computations of the Arf invariant agree (0)
+  OK  the Arf invariant of the block is 0 = m mod 2
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  and among all 10 g-invariant nondegenerate quadratic forms on the same underlying space E^2 (E of degree 2 over F_2), exactly ONE class modulo the 180 invertible g-equivariant maps, which are GL(2, 4) over E: the block model is unique, the Hermitian-forms-classified-by-rank statement, and this is the orbit-stabilizer count 10 = |GL(2,4)| / |U(2,2)| = 180 / 18
+  OK  the group acting is GL(2, 4) over E = F_{4}, of order 180
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^4 + X^3 + X^2 + X + 1 (degree 4, d = 2), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 5 on E
+  OK  selfrecip block f = X^4 + X^3 + X^2 + X + 1, m = 1: g preserves Q on every one of the 16 vectors, not only the polar form
+  OK  its exact order is ord(f) = 5 (the reduced order of the block, equal to the order of the isometry)
+  OK  its minimal polynomial is x^4 + x^3 + x^2 + x + 1
+  OK  its characteristic polynomial is x^4 + x^3 + x^2 + x + 1, so the multiplicity of the irreducible is read off the characteristic polynomial
+  OK  the minimal polynomial is self-reciprocal, as an odd-order isometry of a quadratic space forces
+  OK  g has no nonzero fixed vector on the block (dim ker(g-1) = 0), so the quadratic refinement of its polar form is unique
+  OK  exact check: among all 2^4 refinements of the polar form, exactly one is g-invariant, and it is this model's Q -- the refinement is not free data on a block with no fixed vector
+  OK  the two computations of the Arf invariant agree (1)
+  OK  the Arf invariant of the block is 1 = m mod 2
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^4 + X^3 + X^2 + X + 1 (degree 4, d = 2), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 5 on E
+  OK  and among all 3 g-invariant nondegenerate quadratic forms on the same underlying space E^1 (E of degree 4 over F_2), exactly ONE class modulo the 15 invertible g-equivariant maps, which are GL(1, 16) over E: the block model is unique, the Hermitian-forms-classified-by-rank statement, and this is the orbit-stabilizer count 3 = |GL(1,16)| / |U(1,4)| = 15 / 5
+  OK  the group acting is GL(1, 16) over E = F_{16}, of order 15
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^4 + X^3 + X^2 + X + 1 (degree 4, d = 2), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 5 on E
+  OK  selfrecip block f = X^4 + X^3 + X^2 + X + 1, m = 2: g preserves Q on every one of the 256 vectors, not only the polar form
+  OK  its exact order is ord(f) = 5 (the reduced order of the block, equal to the order of the isometry)
+  OK  its minimal polynomial is x^4 + x^3 + x^2 + x + 1
+  OK  its characteristic polynomial is x^8 + x^6 + x^4 + x^2 + 1, so the multiplicity of the irreducible is read off the characteristic polynomial
+  OK  the minimal polynomial is self-reciprocal, as an odd-order isometry of a quadratic space forces
+  OK  g has no nonzero fixed vector on the block (dim ker(g-1) = 0), so the quadratic refinement of its polar form is unique
+  OK  exact check: among all 2^8 refinements of the polar form, exactly one is g-invariant, and it is this model's Q -- the refinement is not free data on a block with no fixed vector
+  OK  the two computations of the Arf invariant agree (0)
+  OK  the Arf invariant of the block is 0 = m mod 2
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^6 + X^3 + 1 (degree 6, d = 3), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 9 on E
+  OK  selfrecip block f = X^6 + X^3 + 1, m = 1: g preserves Q on every one of the 64 vectors, not only the polar form
+  OK  its exact order is ord(f) = 9 (the reduced order of the block, equal to the order of the isometry)
+  OK  its minimal polynomial is x^6 + x^3 + 1
+  OK  its characteristic polynomial is x^6 + x^3 + 1, so the multiplicity of the irreducible is read off the characteristic polynomial
+  OK  the minimal polynomial is self-reciprocal, as an odd-order isometry of a quadratic space forces
+  OK  g has no nonzero fixed vector on the block (dim ker(g-1) = 0), so the quadratic refinement of its polar form is unique
+  OK  exact check: among all 2^6 refinements of the polar form, exactly one is g-invariant, and it is this model's Q -- the refinement is not free data on a block with no fixed vector
+  OK  the two computations of the Arf invariant agree (1)
+  OK  the Arf invariant of the block is 1 = m mod 2
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^8 + X^5 + X^4 + X^3 + 1 (degree 8, d = 4), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 17 on E
+  OK  selfrecip block f = X^8 + X^5 + X^4 + X^3 + 1, m = 1: g preserves Q on every one of the 256 vectors, not only the polar form
+  OK  its exact order is ord(f) = 17 (the reduced order of the block, equal to the order of the isometry)
+  OK  its minimal polynomial is x^8 + x^5 + x^4 + x^3 + 1
+  OK  its characteristic polynomial is x^8 + x^5 + x^4 + x^3 + 1, so the multiplicity of the irreducible is read off the characteristic polynomial
+  OK  the minimal polynomial is self-reciprocal, as an odd-order isometry of a quadratic space forces
+  OK  g has no nonzero fixed vector on the block (dim ker(g-1) = 0), so the quadratic refinement of its polar form is unique
+  OK  exact check: among all 2^8 refinements of the polar form, exactly one is g-invariant, and it is this model's Q -- the refinement is not free data on a block with no fixed vector
+  OK  the two computations of the Arf invariant agree (1)
+  OK  the Arf invariant of the block is 1 = m mod 2
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^8 + X^7 + X^6 + X^4 + X^2 + X + 1 (degree 8, d = 4), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 17 on E
+  OK  selfrecip block f = X^8 + X^7 + X^6 + X^4 + X^2 + X + 1, m = 1: g preserves Q on every one of the 256 vectors, not only the polar form
+  OK  its exact order is ord(f) = 17 (the reduced order of the block, equal to the order of the isometry)
+  OK  its minimal polynomial is x^8 + x^7 + x^6 + x^4 + x^2 + x + 1
+  OK  its characteristic polynomial is x^8 + x^7 + x^6 + x^4 + x^2 + x + 1, so the multiplicity of the irreducible is read off the characteristic polynomial
+  OK  the minimal polynomial is self-reciprocal, as an odd-order isometry of a quadratic space forces
+  OK  g has no nonzero fixed vector on the block (dim ker(g-1) = 0), so the quadratic refinement of its polar form is unique
+  OK  exact check: among all 2^8 refinements of the polar form, exactly one is g-invariant, and it is this model's Q -- the refinement is not free data on a block with no fixed vector
+  OK  the two computations of the Arf invariant agree (1)
+  OK  the Arf invariant of the block is 1 = m mod 2
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^10 + X^7 + X^5 + X^3 + 1 (degree 10, d = 5), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 33 on E
+  OK  selfrecip block f = X^10 + X^7 + X^5 + X^3 + 1, m = 1: g preserves Q on every one of the 1024 vectors, not only the polar form
+  OK  its exact order is ord(f) = 33 (the reduced order of the block, equal to the order of the isometry)
+  OK  its minimal polynomial is x^10 + x^7 + x^5 + x^3 + 1
+  OK  its characteristic polynomial is x^10 + x^7 + x^5 + x^3 + 1, so the multiplicity of the irreducible is read off the characteristic polynomial
+  OK  the minimal polynomial is self-reciprocal, as an odd-order isometry of a quadratic space forces
+  OK  g has no nonzero fixed vector on the block (dim ker(g-1) = 0), so the quadratic refinement of its polar form is unique
+  OK  exact check: among all 2^10 refinements of the polar form, exactly one is g-invariant, and it is this model's Q -- the refinement is not free data on a block with no fixed vector
+  OK  the two computations of the Arf invariant agree (1)
+  OK  the Arf invariant of the block is 1 = m mod 2
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^10 + X^9 + X^5 + X + 1 (degree 10, d = 5), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 33 on E
+  OK  selfrecip block f = X^10 + X^9 + X^5 + X + 1, m = 1: g preserves Q on every one of the 1024 vectors, not only the polar form
+  OK  its exact order is ord(f) = 33 (the reduced order of the block, equal to the order of the isometry)
+  OK  its minimal polynomial is x^10 + x^9 + x^5 + x + 1
+  OK  its characteristic polynomial is x^10 + x^9 + x^5 + x + 1, so the multiplicity of the irreducible is read off the characteristic polynomial
+  OK  the minimal polynomial is self-reciprocal, as an odd-order isometry of a quadratic space forces
+  OK  g has no nonzero fixed vector on the block (dim ker(g-1) = 0), so the quadratic refinement of its polar form is unique
+  OK  exact check: among all 2^10 refinements of the polar form, exactly one is g-invariant, and it is this model's Q -- the refinement is not free data on a block with no fixed vector
+  OK  the two computations of the Arf invariant agree (1)
+  OK  the Arf invariant of the block is 1 = m mod 2
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^10 + X^9 + X^8 + X^7 + X^6 + X^5 + X^4 + X^3 + X^2 + X + 1 (degree 10, d = 5), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 11 on E
+  OK  selfrecip block f = X^10 + X^9 + X^8 + X^7 + X^6 + X^5 + X^4 + X^3 + X^2 + X + 1, m = 1: g preserves Q on every one of the 1024 vectors, not only the polar form
+  OK  its exact order is ord(f) = 11 (the reduced order of the block, equal to the order of the isometry)
+  OK  its minimal polynomial is x^10 + x^9 + x^8 + x^7 + x^6 + x^5 + x^4 + x^3 + x^2 + x + 1
+  OK  its characteristic polynomial is x^10 + x^9 + x^8 + x^7 + x^6 + x^5 + x^4 + x^3 + x^2 + x + 1, so the multiplicity of the irreducible is read off the characteristic polynomial
+  OK  the minimal polynomial is self-reciprocal, as an odd-order isometry of a quadratic space forces
+  OK  g has no nonzero fixed vector on the block (dim ker(g-1) = 0), so the quadratic refinement of its polar form is unique
+  OK  exact check: among all 2^10 refinements of the polar form, exactly one is g-invariant, and it is this model's Q -- the refinement is not free data on a block with no fixed vector
+  OK  the two computations of the Arf invariant agree (1)
+  OK  the Arf invariant of the block is 1 = m mod 2
+  OK  dualp block f = X^3 + X^2 + 1, m = 1: g preserves Q on every one of the 64 vectors, not only the polar form
+  OK  its exact order is ord(f) = 7 (the reduced order of the block, equal to the order of the isometry)
+  OK  its minimal polynomial is x^6 + x^5 + x^4 + x^3 + x^2 + x + 1
+  OK  its characteristic polynomial is x^6 + x^5 + x^4 + x^3 + x^2 + x + 1, so the multiplicity of the irreducible is read off the characteristic polynomial
+  OK  the product f f* is self-reciprocal even though f is not
+  OK  g has no nonzero fixed vector on the block (dim ker(g-1) = 0), so the quadratic refinement of its polar form is unique
+  OK  exact check: among all 2^6 refinements of the polar form, exactly one is g-invariant, and it is this model's Q -- the refinement is not free data on a block with no fixed vector
+  OK  the two computations of the Arf invariant agree (0)
+  OK  the Arf invariant of the block is 0 = 0, the block being hyperbolic
+  OK  dualp block f = X^4 + X^3 + 1, m = 1: g preserves Q on every one of the 256 vectors, not only the polar form
+  OK  its exact order is ord(f) = 15 (the reduced order of the block, equal to the order of the isometry)
+  OK  its minimal polynomial is x^8 + x^7 + x^5 + x^4 + x^3 + x + 1
+  OK  its characteristic polynomial is x^8 + x^7 + x^5 + x^4 + x^3 + x + 1, so the multiplicity of the irreducible is read off the characteristic polynomial
+  OK  the product f f* is self-reciprocal even though f is not
+  OK  g has no nonzero fixed vector on the block (dim ker(g-1) = 0), so the quadratic refinement of its polar form is unique
+  OK  exact check: among all 2^8 refinements of the polar form, exactly one is g-invariant, and it is this model's Q -- the refinement is not free data on a block with no fixed vector
+  OK  the two computations of the Arf invariant agree (0)
+  OK  the Arf invariant of the block is 0 = 0, the block being hyperbolic
+  OK  dualp block f = X^5 + X^3 + 1, m = 1: g preserves Q on every one of the 1024 vectors, not only the polar form
+  OK  its exact order is ord(f) = 31 (the reduced order of the block, equal to the order of the isometry)
+  OK  its minimal polynomial is x^10 + x^8 + x^7 + x^5 + x^3 + x^2 + 1
+  OK  its characteristic polynomial is x^10 + x^8 + x^7 + x^5 + x^3 + x^2 + 1, so the multiplicity of the irreducible is read off the characteristic polynomial
+  OK  the product f f* is self-reciprocal even though f is not
+  OK  g has no nonzero fixed vector on the block (dim ker(g-1) = 0), so the quadratic refinement of its polar form is unique
+  OK  exact check: among all 2^10 refinements of the polar form, exactly one is g-invariant, and it is this model's Q -- the refinement is not free data on a block with no fixed vector
+  OK  the two computations of the Arf invariant agree (0)
+  OK  the Arf invariant of the block is 0 = 0, the block being hyperbolic
+  OK  dualp block f = X^5 + X^4 + X^3 + X^2 + 1, m = 1: g preserves Q on every one of the 1024 vectors, not only the polar form
+  OK  its exact order is ord(f) = 31 (the reduced order of the block, equal to the order of the isometry)
+  OK  its minimal polynomial is x^10 + x^9 + x^7 + x^6 + x^5 + x^4 + x^3 + x + 1
+  OK  its characteristic polynomial is x^10 + x^9 + x^7 + x^6 + x^5 + x^4 + x^3 + x + 1, so the multiplicity of the irreducible is read off the characteristic polynomial
+  OK  the product f f* is self-reciprocal even though f is not
+  OK  g has no nonzero fixed vector on the block (dim ker(g-1) = 0), so the quadratic refinement of its polar form is unique
+  OK  exact check: among all 2^10 refinements of the polar form, exactly one is g-invariant, and it is this model's Q -- the refinement is not free data on a block with no fixed vector
+  OK  the two computations of the Arf invariant agree (0)
+  OK  the Arf invariant of the block is 0 = 0, the block being hyperbolic
+  OK  dualp block f = X^5 + X^4 + X^3 + X + 1, m = 1: g preserves Q on every one of the 1024 vectors, not only the polar form
+  OK  its exact order is ord(f) = 31 (the reduced order of the block, equal to the order of the isometry)
+  OK  its minimal polynomial is x^10 + x^6 + x^5 + x^4 + 1
+  OK  its characteristic polynomial is x^10 + x^6 + x^5 + x^4 + 1, so the multiplicity of the irreducible is read off the characteristic polynomial
+  OK  the product f f* is self-reciprocal even though f is not
+  OK  g has no nonzero fixed vector on the block (dim ker(g-1) = 0), so the quadratic refinement of its polar form is unique
+  OK  exact check: among all 2^10 refinements of the polar form, exactly one is g-invariant, and it is this model's Q -- the refinement is not free data on a block with no fixed vector
+  OK  the two computations of the Arf invariant agree (0)
+  OK  the Arf invariant of the block is 0 = 0, the block being hyperbolic
+[  1.61s]   the block table, as computed:
+      selfrecip mask    7 m=1 dim  2 order  3 Arf 1   minpoly x^2 + x + 1
+      selfrecip mask    7 m=2 dim  4 order  3 Arf 0   minpoly x^2 + x + 1
+      selfrecip mask   31 m=1 dim  4 order  5 Arf 1   minpoly x^4 + x^3 + x^2 + x + 1
+      selfrecip mask   31 m=2 dim  8 order  5 Arf 0   minpoly x^4 + x^3 + x^2 + x + 1
+      selfrecip mask   73 m=1 dim  6 order  9 Arf 1   minpoly x^6 + x^3 + 1
+      selfrecip mask  313 m=1 dim  8 order 17 Arf 1   minpoly x^8 + x^5 + x^4 + x^3 + 1
+      selfrecip mask  471 m=1 dim  8 order 17 Arf 1   minpoly x^8 + x^7 + x^6 + x^4 + x^2 + x + 1
+      selfrecip mask 1193 m=1 dim 10 order 33 Arf 1   minpoly x^10 + x^7 + x^5 + x^3 + 1
+      selfrecip mask 1571 m=1 dim 10 order 33 Arf 1   minpoly x^10 + x^9 + x^5 + x + 1
+      selfrecip mask 2047 m=1 dim 10 order 11 Arf 1   minpoly x^10 + x^9 + x^8 + x^7 + x^6 + x^5 + x^4 + x^3 + x^2 + x + 1
+      dualp     mask   13 m=1 dim  6 order  7 Arf 0   minpoly x^6 + x^5 + x^4 + x^3 + x^2 + x + 1
+      dualp     mask   25 m=1 dim  8 order 15 Arf 0   minpoly x^8 + x^7 + x^5 + x^4 + x^3 + x + 1
+      dualp     mask   41 m=1 dim 10 order 31 Arf 0   minpoly x^10 + x^8 + x^7 + x^5 + x^3 + x^2 + 1
+      dualp     mask   61 m=1 dim 10 order 31 Arf 0   minpoly x^10 + x^9 + x^7 + x^6 + x^5 + x^4 + x^3 + x + 1
+      dualp     mask   59 m=1 dim 10 order 31 Arf 0   minpoly x^10 + x^6 + x^5 + x^4 + 1
+[  1.61s] C. the centralizers of the block isometries
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  selfrecip block f = X^2 + X + 1, m = 1: the commutant of g has dimension 2 = m^2 deg f
+  OK  the part of the commutant preserving Q has order 3 = |U(1, 2)|, checked by enumeration of the 3 units of the commutant (not of any orthogonal group): the centralizer of g on the block is U(1, 2)
+  OK  among them the maps acting on each slot by one F_2-linear map of E form a group of order 2^d + 1 = 3, the norm-one subgroup of E^*, which is U(1, 2^d) inside U(m, 2^d) -- the Hermitian condition is z zbar = 1
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  selfrecip block f = X^2 + X + 1, m = 2: the commutant of g has dimension 8 = m^2 deg f
+  OK  the part of the commutant preserving Q has order 18 = |U(2, 2)|, checked by enumeration of the 180 units of the commutant (not of any orthogonal group): the centralizer of g on the block is U(2, 2)
+  OK  among them the maps acting on each slot by one F_2-linear map of E form a group of order 2^d + 1 = 3, the norm-one subgroup of E^*, which is U(1, 2^d) inside U(m, 2^d) -- the Hermitian condition is z zbar = 1
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^4 + X^3 + X^2 + X + 1 (degree 4, d = 2), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 5 on E
+  OK  selfrecip block f = X^4 + X^3 + X^2 + X + 1, m = 1: the commutant of g has dimension 4 = m^2 deg f
+  OK  the part of the commutant preserving Q has order 5 = |U(1, 4)|, checked by enumeration of the 15 units of the commutant (not of any orthogonal group): the centralizer of g on the block is U(1, 4)
+  OK  among them the maps acting on each slot by one F_2-linear map of E form a group of order 2^d + 1 = 5, the norm-one subgroup of E^*, which is U(1, 2^d) inside U(m, 2^d) -- the Hermitian condition is z zbar = 1
+  OK  dualp block f = X^3 + X + 1, m = 1: the commutant of g has dimension 6 = 2 m^2 deg f
+  OK  the part of the commutant preserving Q has order 7 = |GL(1, 8)|, checked by enumeration of the 49 units of the commutant (not of any orthogonal group): the centralizer of g on the block is GL(1, 8)
+  OK  every commuting endomorphism of the dual pair block is block diagonal for W (+) W^dual: f != f*, so there is no nontrivial intertwiner between the two primary modules
+  OK  and on each commuting isometry the W^dual part is exactly the transpose-inverse of the W part, which is the matrix form of the graph A -> (A^{-1})^dual of GL(m, 2^d): the centralizer is GL(m, 2^d), not merely the scalars
+  OK  dualp block f = X^4 + X + 1, m = 1: the commutant of g has dimension 8 = 2 m^2 deg f
+  OK  the part of the commutant preserving Q has order 15 = |GL(1, 16)|, checked by enumeration of the 225 units of the commutant (not of any orthogonal group): the centralizer of g on the block is GL(1, 16)
+  OK  every commuting endomorphism of the dual pair block is block diagonal for W (+) W^dual: f != f*, so there is no nontrivial intertwiner between the two primary modules
+  OK  and on each commuting isometry the W^dual part is exactly the transpose-inverse of the W part, which is the matrix form of the graph A -> (A^{-1})^dual of GL(m, 2^d): the centralizer is GL(m, 2^d), not merely the scalars
+  OK  on the fixed block g = id, so the centralizer is the whole O(V_1, Q_1): both isometries of the anisotropic plane commute with the identity
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^4 + X^3 + X^2 + X + 1 (degree 4, d = 2), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 5 on E
+  OK  the composite of a block of order 3 and one of order 5 has order 15
+  OK  the commutant of the composite is the sum of the commutants of the blocks (6 = 2 + 4): the primary components are the kernels of the coprime irreducible factors, so a commuting endomorphism preserves each and the centralizer is the product
+  OK  in particular the commutant has no cross terms between two distinct primary components
+[  1.79s] D. the odd-order classes of every nondegenerate binary quadratic space of dimension at most 10, from the models
+[  1.79s]   dim  0, Arf 0: 1 classes of odd order, invariants pairwise distinct
+[  1.80s]   dim  2, Arf 0: 1 classes of odd order, invariants pairwise distinct
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+[  1.80s]   dim  2, Arf 1: 2 classes of odd order, invariants pairwise distinct
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+[  1.80s]   dim  4, Arf 0: 3 classes of odd order, invariants pairwise distinct
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^4 + X^3 + X^2 + X + 1 (degree 4, d = 2), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 5 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+[  1.81s]   dim  4, Arf 1: 3 classes of odd order, invariants pairwise distinct
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^4 + X^3 + X^2 + X + 1 (degree 4, d = 2), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 5 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^4 + X^3 + X^2 + X + 1 (degree 4, d = 2), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 5 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+[  1.83s]   dim  6, Arf 0: 6 classes of odd order, invariants pairwise distinct
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^6 + X^3 + 1 (degree 6, d = 3), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 9 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^4 + X^3 + X^2 + X + 1 (degree 4, d = 2), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 5 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+[  1.84s]   dim  6, Arf 1: 6 classes of odd order, invariants pairwise distinct
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^6 + X^3 + 1 (degree 6, d = 3), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 9 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^4 + X^3 + X^2 + X + 1 (degree 4, d = 2), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 5 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^4 + X^3 + X^2 + X + 1 (degree 4, d = 2), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 5 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^6 + X^3 + 1 (degree 6, d = 3), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 9 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^4 + X^3 + X^2 + X + 1 (degree 4, d = 2), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 5 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+[  1.90s]   dim  8, Arf 0: 12 classes of odd order, invariants pairwise distinct
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^8 + X^7 + X^6 + X^4 + X^2 + X + 1 (degree 8, d = 4), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 17 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^8 + X^5 + X^4 + X^3 + 1 (degree 8, d = 4), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 17 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^6 + X^3 + 1 (degree 6, d = 3), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 9 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^4 + X^3 + X^2 + X + 1 (degree 4, d = 2), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 5 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^4 + X^3 + X^2 + X + 1 (degree 4, d = 2), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 5 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^4 + X^3 + X^2 + X + 1 (degree 4, d = 2), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 5 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+[  1.95s]   dim  8, Arf 1: 12 classes of odd order, invariants pairwise distinct
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^8 + X^7 + X^6 + X^4 + X^2 + X + 1 (degree 8, d = 4), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 17 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^8 + X^5 + X^4 + X^3 + 1 (degree 8, d = 4), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 17 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^6 + X^3 + 1 (degree 6, d = 3), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 9 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^4 + X^3 + X^2 + X + 1 (degree 4, d = 2), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 5 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^4 + X^3 + X^2 + X + 1 (degree 4, d = 2), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 5 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^6 + X^3 + 1 (degree 6, d = 3), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 9 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^4 + X^3 + X^2 + X + 1 (degree 4, d = 2), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 5 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^8 + X^7 + X^6 + X^4 + X^2 + X + 1 (degree 8, d = 4), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 17 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^8 + X^5 + X^4 + X^3 + 1 (degree 8, d = 4), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 17 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^6 + X^3 + 1 (degree 6, d = 3), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 9 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^4 + X^3 + X^2 + X + 1 (degree 4, d = 2), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 5 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^4 + X^3 + X^2 + X + 1 (degree 4, d = 2), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 5 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^4 + X^3 + X^2 + X + 1 (degree 4, d = 2), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 5 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+[  2.18s]   dim 10, Arf 0: 24 classes of odd order, invariants pairwise distinct
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^10 + X^9 + X^8 + X^7 + X^6 + X^5 + X^4 + X^3 + X^2 + X + 1 (degree 10, d = 5), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 11 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^10 + X^9 + X^5 + X + 1 (degree 10, d = 5), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 33 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^10 + X^7 + X^5 + X^3 + 1 (degree 10, d = 5), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 33 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^8 + X^7 + X^6 + X^4 + X^2 + X + 1 (degree 8, d = 4), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 17 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^8 + X^5 + X^4 + X^3 + 1 (degree 8, d = 4), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 17 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^6 + X^3 + 1 (degree 6, d = 3), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 9 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^4 + X^3 + X^2 + X + 1 (degree 4, d = 2), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 5 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^4 + X^3 + X^2 + X + 1 (degree 4, d = 2), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 5 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^4 + X^3 + X^2 + X + 1 (degree 4, d = 2), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 5 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^6 + X^3 + 1 (degree 6, d = 3), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 9 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^4 + X^3 + X^2 + X + 1 (degree 4, d = 2), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 5 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^4 + X^3 + X^2 + X + 1 (degree 4, d = 2), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 5 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^6 + X^3 + 1 (degree 6, d = 3), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 9 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^4 + X^3 + X^2 + X + 1 (degree 4, d = 2), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 5 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+[  2.41s]   dim 10, Arf 1: 24 classes of odd order, invariants pairwise distinct
+[  2.41s]   O(A^0,q) = O^+(10,2): classes by exact order [(1, 1), (3, 4), (5, 2), (7, 1), (9, 2), (15, 4), (17, 2), (21, 2), (31, 3), (45, 1), (51, 2)], total 24
+      order  1 : fixed(10,0)
+      order  3 : sel(X^2 + X + 1)^1 + fixed(8,1)
+      order  3 : sel(X^2 + X + 1)^2 + fixed(6,0)
+      order  3 : sel(X^2 + X + 1)^3 + fixed(4,1)
+      order  3 : sel(X^2 + X + 1)^4 + fixed(2,0)
+      order  5 : sel(X^4 + X^3 + X^2 + X + 1)^1 + fixed(6,1)
+      order  5 : sel(X^4 + X^3 + X^2 + X + 1)^2 + fixed(2,0)
+      order  7 : dua(X^3 + X^2 + 1)^1 + fixed(4,0)
+      order  9 : sel(X^2 + X + 1)^1 + sel(X^6 + X^3 + 1)^1 + fixed(2,0)
+      order  9 : sel(X^6 + X^3 + 1)^1 + fixed(4,1)
+      order 15 : dua(X^4 + X^3 + 1)^1 + fixed(2,0)
+      order 15 : sel(X^2 + X + 1)^1 + sel(X^4 + X^3 + X^2 + X + 1)^1 + fixed(4,0)
+      order 15 : sel(X^2 + X + 1)^2 + sel(X^4 + X^3 + X^2 + X + 1)^1 + fixed(2,1)
+      order 15 : sel(X^2 + X + 1)^3 + sel(X^4 + X^3 + X^2 + X + 1)^1
+      order 17 : sel(X^8 + X^5 + X^4 + X^3 + 1)^1 + fixed(2,1)
+      order 17 : sel(X^8 + X^7 + X^6 + X^4 + X^2 + X + 1)^1 + fixed(2,1)
+      order 21 : sel(X^2 + X + 1)^1 + dua(X^3 + X^2 + 1)^1 + fixed(2,1)
+      order 21 : sel(X^2 + X + 1)^2 + dua(X^3 + X^2 + 1)^1
+      order 31 : dua(X^5 + X^3 + 1)^1
+      order 31 : dua(X^5 + X^4 + X^3 + X + 1)^1
+      order 31 : dua(X^5 + X^4 + X^3 + X^2 + 1)^1
+      order 45 : sel(X^4 + X^3 + X^2 + X + 1)^1 + sel(X^6 + X^3 + 1)^1
+      order 51 : sel(X^2 + X + 1)^1 + sel(X^8 + X^5 + X^4 + X^3 + 1)^1
+      order 51 : sel(X^2 + X + 1)^1 + sel(X^8 + X^7 + X^6 + X^4 + X^2 + X + 1)^1
+[  2.41s]   O^+(8,2) (the block A_{E8(2)}): classes by exact order [(1, 1), (3, 4), (5, 2), (7, 1), (9, 2), (15, 2)], total 12
+  OK  O^+(10,2) has exactly four classes of order 15 in this classification: ['dua(X^4 + X^3 + 1)^1 + fixed(2,0)', 'sel(X^2 + X + 1)^1 + sel(X^4 + X^3 + X^2 + X + 1)^1 + fixed(4,0)', 'sel(X^2 + X + 1)^2 + sel(X^4 + X^3 + X^2 + X + 1)^1 + fixed(2,1)', 'sel(X^2 + X + 1)^3 + sel(X^4 + X^3 + X^2 + X + 1)^1']
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^4 + X^3 + X^2 + X + 1 (degree 4, d = 2), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 5 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^4 + X^3 + X^2 + X + 1 (degree 4, d = 2), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 5 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^4 + X^3 + X^2 + X + 1 (degree 4, d = 2), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 5 on E
+  OK  the two configurations the earlier record named as excluded from O^+(10,2) are indeed of minus type: the one with zero fixed part is ['sel(X^2 + X + 1)^1 + dua(X^4 + X^3 + 1)^1']
+[  2.45s]   O^-(10,2) has 5 order-15 configurations in this classification, not 2: the earlier record listed the two with zero fixed part, and the fixed space being nonzero does not force Arf 0 on it
+      O^-(10,2) order 15 : dua(X^4 + X^3 + 1)^1 + fixed(2,1)
+      O^-(10,2) order 15 : sel(X^2 + X + 1)^1 + dua(X^4 + X^3 + 1)^1
+      O^-(10,2) order 15 : sel(X^2 + X + 1)^1 + sel(X^4 + X^3 + X^2 + X + 1)^1 + fixed(4,1)
+      O^-(10,2) order 15 : sel(X^2 + X + 1)^1 + sel(X^4 + X^3 + X^2 + X + 1)^2
+      O^-(10,2) order 15 : sel(X^2 + X + 1)^2 + sel(X^4 + X^3 + X^2 + X + 1)^1 + fixed(2,0)
+[  2.45s] E. the Coble complement: full group versus block-preserving subgroup
+  OK  A^0 = Z k^perp inside A_{T_Co} is a nondegenerate 10-dimensional binary quadratic space
+  OK  its Arf invariant is 0, from a symplectic basis and from the zero count 528 = 2^9 + 2^4
+  OK  so O(A^0,q) = O^+(10,2), by an explicit Q-preserving isometry to the standard plus space
+  OK  A_{U(2)} = span of the two U(2) coordinates is a hyperbolic plane (2-dimensional, Arf 0, nondegenerate)
+  OK  A_{E8(2)} = span of the eight E_8(2) coordinates is an 8-dimensional nondegenerate space of Arf invariant 0, so its group is O^+(8,2)
+  OK  the two blocks are orthogonal, so A^0 = A_{U(2)} perp A_{E8(2)}
+  OK  the hyperbolic plane has exactly two nonzero singular vectors, so every isometry of it permutes them: O(A_{U(2)}) has order 2 and consists of the identity and the swap
+  OK  both of those candidates are isometries, the swap of order 2, so the odd-order elements of O(A_{U(2)}) are exactly the identity
+  OK  the classification of part D gives 24 classes of odd order for a 10-dimensional plus space, and each is now transported into A^0
+  OK  the class of order 31 does not meet P: its fixed space is zero
+  OK  the class of order 31 does not meet P: its fixed space is zero
+  OK  the class of order 31 does not meet P: its fixed space is zero
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^8 + X^7 + X^6 + X^4 + X^2 + X + 1 (degree 8, d = 4), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 17 on E
+  OK  the class of order 17 does not meet P: its fixed space is a 2-dimensional anisotropic plane
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^8 + X^5 + X^4 + X^3 + 1 (degree 8, d = 4), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 17 on E
+  OK  the class of order 17 does not meet P: its fixed space is a 2-dimensional anisotropic plane
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^6 + X^3 + 1 (degree 6, d = 3), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 9 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^4 + X^3 + X^2 + X + 1 (degree 4, d = 2), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 5 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^4 + X^3 + X^2 + X + 1 (degree 4, d = 2), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 5 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^6 + X^3 + 1 (degree 6, d = 3), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 9 on E
+  OK  the class of order 45 does not meet P: its fixed space is zero
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^4 + X^3 + X^2 + X + 1 (degree 4, d = 2), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 5 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  the class of order 21 does not meet P: its fixed space is a 2-dimensional anisotropic plane
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^8 + X^7 + X^6 + X^4 + X^2 + X + 1 (degree 8, d = 4), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 17 on E
+  OK  the class of order 51 does not meet P: its fixed space is zero
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^8 + X^5 + X^4 + X^3 + 1 (degree 8, d = 4), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 17 on E
+  OK  the class of order 51 does not meet P: its fixed space is zero
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^6 + X^3 + 1 (degree 6, d = 3), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 9 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^4 + X^3 + X^2 + X + 1 (degree 4, d = 2), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 5 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  the class of order 21 does not meet P: its fixed space is zero
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^4 + X^3 + X^2 + X + 1 (degree 4, d = 2), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 5 on E
+  OK  the class of order 15 does not meet P: its fixed space is a 2-dimensional anisotropic plane
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^4 + X^3 + X^2 + X + 1 (degree 4, d = 2), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 5 on E
+  OK  the class of order 15 does not meet P: its fixed space is zero
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+[  5.23s]   12 of the 24 classes meet the block-preserving subgroup, 12 do not
+      order  1 meets P : fixed(10,0)
+      order 15 meets P : dua(X^4 + X^3 + 1)^1 + fixed(2,0)
+      order  7 meets P : dua(X^3 + X^2 + 1)^1 + fixed(4,0)
+      order  9 meets P : sel(X^6 + X^3 + 1)^1 + fixed(4,1)
+      order  5 meets P : sel(X^4 + X^3 + X^2 + X + 1)^1 + fixed(6,1)
+      order  5 meets P : sel(X^4 + X^3 + X^2 + X + 1)^2 + fixed(2,0)
+      order  3 meets P : sel(X^2 + X + 1)^1 + fixed(8,1)
+      order  9 meets P : sel(X^2 + X + 1)^1 + sel(X^6 + X^3 + 1)^1 + fixed(2,0)
+      order 15 meets P : sel(X^2 + X + 1)^1 + sel(X^4 + X^3 + X^2 + X + 1)^1 + fixed(4,0)
+      order  3 meets P : sel(X^2 + X + 1)^2 + fixed(6,0)
+      order  3 meets P : sel(X^2 + X + 1)^3 + fixed(4,1)
+      order  3 meets P : sel(X^2 + X + 1)^4 + fixed(2,0)
+      order 31 not in P : dua(X^5 + X^4 + X^3 + X + 1)^1
+      order 31 not in P : dua(X^5 + X^4 + X^3 + X^2 + 1)^1
+      order 31 not in P : dua(X^5 + X^3 + 1)^1
+      order 17 not in P : sel(X^8 + X^7 + X^6 + X^4 + X^2 + X + 1)^1 + fixed(2,1)
+      order 17 not in P : sel(X^8 + X^5 + X^4 + X^3 + 1)^1 + fixed(2,1)
+      order 45 not in P : sel(X^4 + X^3 + X^2 + X + 1)^1 + sel(X^6 + X^3 + 1)^1
+      order 21 not in P : sel(X^2 + X + 1)^1 + dua(X^3 + X^2 + 1)^1 + fixed(2,1)
+      order 51 not in P : sel(X^2 + X + 1)^1 + sel(X^8 + X^7 + X^6 + X^4 + X^2 + X + 1)^1
+      order 51 not in P : sel(X^2 + X + 1)^1 + sel(X^8 + X^5 + X^4 + X^3 + 1)^1
+      order 21 not in P : sel(X^2 + X + 1)^2 + dua(X^3 + X^2 + 1)^1
+      order 15 not in P : sel(X^2 + X + 1)^2 + sel(X^4 + X^3 + X^2 + X + 1)^1 + fixed(2,1)
+      order 15 not in P : sel(X^2 + X + 1)^3 + sel(X^4 + X^3 + X^2 + X + 1)^1
+  OK  exactly 12 classes meet P, through an actual hyperbolic plane whose transport preserves Q -- the same number as the 12 classes of O(A_{E8(2)}) = O^+(8,2) computed independently in part D
+  OK  and on each of them the fixed space of the element of P is the fixed space of its A_{E8(2)} part perp the plane: s = s_W + 1 and the Arf invariant is a_1 = a_1^W, since the plane has Arf 0
+  OK  for the 12 classes that do not meet P the fixed space is zero or a 2-dimensional anisotropic plane, so it contains no hyperbolic plane
+  OK  criterion, necessity: an odd-order element of P acts trivially on A_{U(2)} (O of a hyperbolic plane is {id, swap} and the swap has order 2), so its fixed space contains that plane; a Q-preserving conjugacy carries it to a hyperbolic plane inside the fixed space of the conjugate. Hence a class whose fixed space has none cannot meet P.
+  OK  criterion, sufficiency: the transports above are explicit -- a hyperbolic plane of ker(g-1) is mapped onto A_{U(2)} by a matrix verified to preserve Q on all 1024 classes, and the conjugate preserves both blocks and acts trivially on the plane, so it lies in P.
+  OK  O(A_{E8(2)}) = O^+(8,2) has 12 classes of odd order
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^6 + X^3 + 1 (degree 6, d = 3), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 9 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^4 + X^3 + X^2 + X + 1 (degree 4, d = 2), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 5 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^4 + X^3 + X^2 + X + 1 (degree 4, d = 2), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 5 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^6 + X^3 + 1 (degree 6, d = 3), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 9 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^4 + X^3 + X^2 + X + 1 (degree 4, d = 2), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 5 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  alpha^{2^d} = alpha^{-1} for the root alpha of the self-reciprocal polynomial X^2 + X + 1 (degree 2, d = 1), so z -> z^{2^d} is the inversion involution
+  OK  multiplication by alpha has order ord(f) = 3 on E
+  OK  the 12 classes of O^+(8,2) give 12 pairwise distinct classes of G, so the map is injective
+  OK  and surjective: the invariants of the 12 classes that meet P are exactly the invariants of the 12 O^+(8,2)-classes with s and a_1 shifted by the plane, so odd-order G-classes meeting P correspond bijectively to odd-order O(A_{E8(2)})-classes
+  OK  the two sides have 12 classes each and the map is a bijection
+  OK  with the 12 that do not meet P that accounts for all 24 classes
+  OK  the pair block X^4+X+1 with a fixed hyperbolic plane
+  OK  the full order-15 model on 10 dimensions has minimal polynomial X^9 + X^7 + X^6 + X^3 + X^2 + 1 = (X+1)(X^4+X+1)(X^4+X^3+1), NOT X^4+X+1
+  OK  and characteristic polynomial (X+1)^2 (X^4+X+1)(X^4+X^3+1): the fixed hyperbolic plane contributes the factor X+1 with multiplicity 2 in the characteristic polynomial and 1 in the minimal polynomial
+  OK  negative check: X^4+X+1 does NOT annihilate the full model, so the earlier assertion that its minimal polynomial is X^4+X+1 was false
+  OK  nor does (X^4+X+1)(X^4+X^3+1): the fixed plane is not killed by the reciprocal-dual block's minimal polynomial
+[  5.81s] done: the binary odd-order models, their invariants and centralizers, and the Coble full-group and block-subgroup classes are constructed exactly.  BINARY_TABLE, LIFT_OBSTRUCTION and DYADIC_AND_OTHER_LIFTS are untouched by this file and remain open.
+# wall 6.36 s, max rss 227080 KiB
