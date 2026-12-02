@@ -36,6 +36,9 @@ The double cover is smooth because its branch divisor is smooth. The double-cove
 
 ::: {.question #conj:coble-degenerations-flower-pot title="Flower-pot models, nodal Enriques specializations, and degenerations of Coble pairs"}
 
+
+Research: [research#669](https://github.com/dzackgarza/research/issues/669), [research#740](https://github.com/dzackgarza/research/issues/740).
+
 Compare the given nodal Enriques specialization above with the weakly projective flower-pot models of @def:flower-pot-degeneration and [@Mor81, Example 1.6 and Corollary 6.2]. Determine the precise correspondence, including finite base changes, equivariant birational modifications, the resolved pot $S$, attached flowers/stalks, their double curves, and the contraction to $Z$. Prove the necessary and sufficient hypotheses and the converse realization statement for the intended Coble family functor.
 
 Keep this interior Enriques-to-Coble specialization distinct from a Type II or Type III degeneration of the Coble family itself. In the published comparison [@AEGS25, Remark 4.12], Morrison's flower-pot case (i b) is Type I with a klt singularity. It is not the statement that a Type III K3 Kulikov model has a disc as its dual complex. The dual complex of a Type III K3 Kulikov model is a sphere (@def:kulikov-types); the disc and $\mathbb{RP}^2$ in [@AEGS25, Remarks 4.10--4.12] are quotient dual complexes, determined by the specified involution.

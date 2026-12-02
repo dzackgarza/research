@@ -15,17 +15,16 @@ from __future__ import annotations
 import pathlib
 import re
 
+from book_pages import chapters, page_text
+
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 WRITING = ROOT / "writing"
-PAGE = WRITING / "coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group.md"
+PAGE = WRITING / "coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group"
 
-# `Gamma_{Co,2} = <the arithmetic group>`, in the spellings the corpus uses.  The
-# lookahead lets through `Gamma_{Co,2} = R_gent cap O^+`, which is the question's object.
 IDENTITY = re.compile(
     r"\\Gamma_\{\\Co,2\}\s*=\s*"
     r"(?:\\bar\\rho\^\{-1\}\(P\)|R_\{\\gent\}(?!\\intersect))")
 
-# A line that states the equality in order to refute it or to ask it is allowed.
 REFUTING = ("is false", "qst:coble-monodromy-equality", r"\neq", "refut")
 
 
@@ -51,7 +50,7 @@ def test_no_page_identifies_the_monodromy_group_with_the_arithmetic_one():
 
 def test_the_page_keeps_the_containment_and_the_question():
     """The corrected form the pages owe: the containment of item (4), and the question."""
-    text = PAGE.read_text()
+    text = page_text(PAGE)
     assert "\\Gamma_{\\Co,2}\\subseteq R_{\\gent}\\intersect\\Orth^+(T_\\Co)" in text
     assert "@qst:coble-monodromy-equality" in text
 
@@ -61,11 +60,11 @@ KSBA = WRITING / "coble/stable-limits/ksba.md"
 
 def test_no_prose_says_the_monodromy_group_is_the_restricted_stabilizer():
     """`Gamma_{Co,2} is the restricted stabilizer R_gent` is the refuted identity in prose."""
-    for path in (PAGE, KSBA):
+    for path in (*chapters(PAGE), KSBA):
         text = path.read_text()
         assert "$\\Gamma_{\\Co,2}$ is the restricted stabilizer" not in text, path.name
         assert "\\Gamma_{\\Co,2} is the restricted stabilizer" not in text, path.name
-    assert "$R_{\\gent} = \\bar\\rho^{-1}(P)$ is the restricted stabilizer" in PAGE.read_text()
+    assert "$R_{\\gent} = \\bar\\rho^{-1}(P)$ is the restricted stabilizer" in page_text(PAGE)
 
 
 def test_no_page_infers_membership_in_the_monodromy_group():
@@ -121,7 +120,6 @@ def test_no_page_infers_r_gent_from_the_full_stabilizer():
                    "that is in $R_{\\gent}$",
                    "and preserving both summands, so its restriction"):
         assert phrase not in text, phrase
-    # the replacement names the criterion that decides it
     assert "\\ker\\rho_{T_\\En}\\subseteq\\gent" in text or "\\ker\\rho\\subseteq\\gent" in text
 
 
@@ -148,7 +146,7 @@ def test_the_shear_is_placed_in_the_arithmetic_group_corpus_wide():
             if "\\Gamma_{\\Co,2}" not in line:
                 continue
             if "not in $\\Gamma_{\\Co,2}$" in line:
-                continue  # a sentence that denies the membership is the corrected form
+                continue
             if re.search(r"(shear|reflection in a vector|trivially on .?A_|ker\\bar\\rho)"
                          r"[^.;]{0,160}\\Gamma_{\\Co,2}", line):
                 sites.append(f"{path.relative_to(ROOT)}:{n}")
@@ -176,7 +174,7 @@ def test_no_page_asserts_non_membership_that_is_the_open_question():
 
 
 REGISTER = WRITING / "open-questions.md"
-RS = WRITING / "research-statement/ResearchStatement.md"
+RS_SECTIONS = WRITING / "research-statement/sections"
 
 
 def test_the_register_row_names_the_arithmetic_group_for_the_cusp_five_orbits():
@@ -204,7 +202,7 @@ def test_the_volume_sends_each_group_to_its_own_question():
     Gamma_Co is not the degree-two question.  A summary page that sends both to one question
     misstates Gamma_Co's status, and the register row may not call the orbit question closed.
     """
-    rs = RS.read_text()
+    rs = "\n".join(path.read_text() for path in RS_SECTIONS.glob("*.md"))
     assert ("the passage to \\( \\Gamma_{\\Co} \\) and \\( \\Gamma_{\\Co,2} \\) is "
             "@qst:coble-monodromy-equality") not in rs
     assert "@conj:gamma-co-stable" in rs

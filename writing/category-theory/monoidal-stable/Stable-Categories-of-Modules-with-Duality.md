@@ -1,5 +1,7 @@
 # Stable categories of modules with duality {#sec-stable-duality}
 
+The precise source hypotheses and the proved replacements used here are compared in @sec-cited-input-comparison-mechanisms.
+
 The [comparison of hypotheses](#sec-lattice-comparison-hypotheses) relates this chapter’s integral, categorical and geometric comparison problems to their exact source theorems.
 
 ## Rings with involution and duality {#sec-ring-with-involution}
@@ -309,7 +311,7 @@ Here $\operatorname{Pic}_{\otimes}$ means tensor-invertible isometry classes. Th
 Tensoring by a perfect line acts multiplicatively on the Witt ring; over $\ZZ$, tensoring by $\langle-1\rangle$ negates the signature. It sends zero to zero and is not additive translation by a nonzero Witt class. Thus it answers the second original question without identifying tensoring with hyperbolic stabilization.
 
 ::: {#qst:discriminant-through-poincare-complexes .remark title="The settled domain of the discriminant-boundary factorization"}
-On even symmetric integral lattices and their isometries, the full discriminant quadratic-form functor factors through the ordinary quadratic Poincare homotopy groupoid by @prop:even-discriminant-algebraic-boundary, with the coefficients and morphisms specified there. On odd symmetric lattices the canonical invariant is the bilinear linking form; @prop:odd-discriminant-refinement-obstruction disproves an isometry-natural choice of nonsingular quadratic refinement. A characteristic-enriched domain has additional data. The nonsymmetric descent obstruction is separate: a self-pairing on one dual quotient cannot be assumed to exist on arbitrary nonsymmetric forms. These statements answer the original factorization question on its actual domains; a further lift retaining higher quadratic morphism coherences is not asserted.
+On even symmetric integral lattices and their isometries, the full discriminant quadratic-form functor factors through the ordinary quadratic Poincare homotopy groupoid by @prop:even-discriminant-algebraic-boundary, with the coefficients and morphisms specified there. On odd symmetric lattices the canonical invariant is the bilinear linking form; @prop:odd-discriminant-refinement-obstruction disproves an isometry-natural choice of nonsingular quadratic refinement. A lattice with a chosen characteristic class includes additional data. The nonsymmetric descent obstruction is separate: a self-pairing on one dual quotient cannot be assumed to exist on arbitrary nonsymmetric forms. These statements answer the original factorization question on its actual domains; a further lift retaining higher quadratic morphism coherences is not asserted.
 :::
 
 ::: {.proposition #prop:even-discriminant-algebraic-boundary title="The discriminant of an even lattice is its algebraic boundary"}
@@ -337,7 +339,7 @@ Put $K=(L\xrightarrow{B}L^*)$ in degrees $0,-1$. In the quadratic chain model $W
 
 Replacing $\psi$ by $\psi+\chi-\chi^*$ changes this quadratic cycle by a boundary: take the degree-zero quadratic chain whose only nonzero component is the index-two map $-\chi:L\to L^*$. In the displayed quadratic chain model the differential on that component is $-\chi+\chi^*$, because interchange of the two degree-$(-1)$ factors has a minus sign. Thus the class $\eta_B=[\Psi]\in Q_{-1}(K,+1)$ is independent of every triangular or basis choice. For an integral isometry $f:L\to L'$, the canonical chain isomorphism is $(f,(f^{-1})^*)$. It preserves $\Psi_0$, and its transported representative of $\psi$ differs from $\psi'$ by $\chi-\chi^*$; the same calculation gives $f_\%\eta_B=\eta_{B'}$. These chain maps compose strictly. Consequently $B\mapsto(K,\eta_B)$ and $f\mapsto[(f,(f^{-1})^*)]$ define the asserted functor to the explicitly specified groupoid, without selecting any morphism coherence $\chi$.
 
-This is the algebraic boundary construction in [@Ran98, Proposition 20.21 and Definition 20.22, printed pp. 219--220](https://webhomes.maths.ed.ac.uk/~v1ranick/books/knot.pdf#page=252). Its linking identification is given by [Conway--Orson--Powell, Definitions 7.24--7.25, 7.29 and 7.38, Proposition 7.41](https://www.maths.gla.ac.uk/~mpowell/Z2-Uniqueness.pdf#page=38).
+This is the algebraic boundary construction in [@Ran98, Proposition 20.21 and Definition 20.22, printed pp. 219--220](https://webhomes.maths.ed.ac.uk/~v1ranick/books/knot.pdf#page=252). Its linking identification is given by [@COP25, Definitions 7.24--7.25, 7.29 and 7.38, Proposition 7.41](https://www.maths.gla.ac.uk/~mpowell/Z2-Uniqueness.pdf#page=38).
 
 Identify $\operatorname{coker}B$ with $L^\#/L$ by $[x]\mapsto[B^{-1}x]$. In dual coordinates the output is
 $$
@@ -364,7 +366,7 @@ $$
 C(L)=\{w\in L^\#:(w,z)\equiv z^2\pmod{2\ZZ}\ \text{for all }z\in L\},
 $$
 put $Q_w([x])=(x^2-(w,x))/2\bmod\ZZ$. The characteristic condition makes this independent of the representative of $[x]$; its polar form is $b_L$. The difference for $w$ and $w+2v$ is $-b_L([v],-)$. Since the pairing is perfect,
-$C(L)/2L\to\operatorname{Quad}(b_L)$ is an affine bijection, equivariant for isometries. This is [Deloup--Massuyeau, Theorem 2.10 and Corollary 2.11](https://arxiv.org/pdf/math/0301040#page=7). A chosen characteristic class is additional data; the proof above rules out forgetting that choice while retaining a single refinement functorially.
+$C(L)/2L\to\operatorname{Quad}(b_L)$ is an affine bijection, equivariant for isometries. This is [@DM05, Theorem 2.10 and Corollary 2.11](https://arxiv.org/pdf/math/0301040#page=7). A chosen characteristic class is additional data; the proof above rules out forgetting that choice while retaining a single refinement functorially.
 :::
 
 The following stronger realization question was added separately from the original three. Its negative answer does not replace their obligations.

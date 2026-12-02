@@ -24,6 +24,9 @@ Such a polyhedron is computed by Vinberg's algorithm [@Vin75, §1.4].
 :::
 
 ::: {.conjecture #conj:coble-ksba-semitoroidal-morphism title="The unpolarized Coble compactification and its semifan"}
+
+Research: [research#650](https://github.com/dzackgarza/research/issues/650), [research#671](https://github.com/dzackgarza/research/issues/671).
+
 The original unpolarized goal is to construct a geometric compactification of the intrinsic Coble surface moduli, with its actual objects, isomorphisms and stable limits, and to compare it with the arithmetic period quotient $F_\Co$. A KSBA realization must specify the relative pair functor, divisor and coefficients and prove the independence or descent of any auxiliary polarization; the notation $\overline F_\Co^{\mathrm{KSBA}}$ does not define that missing datum. This is @qst:coble-unpolarized-compactification and research#671.
 
 For that specified geometric compactification, the conjectural comparison is a morphism from its normalization to a semitoroidal compactification $\overline F_\Co^{\{\mathcal F_I\}}$, for a compatible collection of semifans at the zero-dimensional cusps. At a cusp represented by $v_1$, the relevant Coxeter fan is the fan in the hyperbolic cusp lattice $v_1^\perp/\ZZ v_1\cong I_{1,8}(2)$, not a hyperbolic fan of the signature-$(2,9)$ lattice $T_\Co$. The proposed refinement/coarsening and wall relevance must be established for the actual geometric stable divisor. The intended boundary description is by explicit stable component pairs, their conductor and gluing, constructed from the corresponding integral-affine and sub-Dynkin data.

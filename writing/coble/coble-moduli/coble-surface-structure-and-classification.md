@@ -63,6 +63,9 @@ The hypothesis cannot be dropped: [@DZ99, Example 6.10] constructs a minimal Cob
 
 ::: {.question #qst:coble-negative-curves-finite title="Rational surfaces with finitely many negative curves modulo automorphisms"}
 
+
+Research: [research#677](https://github.com/dzackgarza/research/issues/677).
+
 Which rational surfaces have only finitely many smooth rational curves of negative self-intersection modulo their automorphism group?
 In particular, does every Coble surface of rational type in the sense of @def:coble-elliptic-rational-type contain only finitely many smooth rational curves of negative self-intersection [@DZ99, Introduction]?
 :::
@@ -132,7 +135,7 @@ and the sole binary relation among the generators of $Q/P$ is $\sum_i d_i=-K_S$.
 The group $Q$ here is precisely the span of $\Pic(S)$ and the individual half-boundary classes in [@DK25, §9.2, (9.2.1), printed p. 288]; it is not a different saturation. That source states the general isometry as Conjecture 9.2.13 and proves it over $\CC$ in Theorem 9.2.14. The preceding dual-and-projection argument proves the characteristic-independent assertion for exactly this disjoint $(-4)$-boundary definition. It does not supply a smoothing or compare monodromy representations.
 :::
 
-### The boundary code and the Picard extension group
+### The boundary isotropic subgroup and the Picard extension group
 
 Use the notation of @prop:coble-mukai-lattice and put
 $$
@@ -142,7 +145,7 @@ B=\mathbf1^\perp\subset F.
 $$
 The lattice $D$ has Gram matrix $-I_n$, so $R$ is unimodular. On $V$ use $q_V(\bar x)=x^2/2\bmod2$ and its polar form $b_V(\bar x,\bar y)=(x,y)\bmod2$. The symbol $T_0$ below denotes a subspace of $V$, never the anti-invariant K3 lattice.
 
-::: {.proposition #prop:coble-boundary-code title="The exact half-boundary code"}
+::: {.proposition #prop:coble-boundary-code title="The isotropic subgroup determined by the boundary classes"}
 
 One has
 $$
@@ -437,6 +440,9 @@ For an unnodal Coble surface, $G_S$ contains the infinite level-two subgroup $W_
 :::
 
 ::: {.question #qst:coble-mukai-naturality title="Geometric Coble--Mukai images and comparison of the actual family representations"}
+
+
+Research: [research#673](https://github.com/dzackgarza/research/issues/673).
 
 For a terminal K3-type Coble surface use the exact lattices $P=\Pic(S)$, $Q=P+\sum_i\ZZ\,\beta_i/2$ and $M=\CM(S)$ of @def:coble-mukai-lattice. The abstract lattice is $E_{10}$ in every characteristic by @prop:coble-mukai-lattice, so its discriminant is zero.
 

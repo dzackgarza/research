@@ -8,18 +8,21 @@ The main objectives remain the autonomous compactification of Coble surfaces and
 
 | Required result | Mathematical input and question | Owning issues |
 |:---|:---|:---|
-| Relative moduli and comparisons | The specified stacks, their local deformation comparison and the corrected singular-model characterization are proved inputs (@rmk:coble-moduli-functor-five-clauses; @lem:coble-deformations-are-not-all-of-Def-S). Determine the global all-base branch locus and the remaining contraction/simultaneous-resolution comparisons. | research#797, #666; proved inputs #820, #841 |
+| Relative moduli and comparisons | The specified surface and cover stacks are algebraic, Deligne--Mumford, smooth of dimension nine and of finite type over $\CC$ (@rmk:coble-moduli-functor-five-clauses). The local smooth-branch germ, its codimension-three embedding, and the corrected singular-model characterization are proved inputs (@lem:coble-deformations-are-not-all-of-Def-S; @prop:coble-one-boundary-deformation-germ). The global essential image is the canonical Fitting closed immersion of @thm:coble-relative-branch-fitting-locus. The remaining comparisons concern ample and quasi-polarized families, contractions, simultaneous resolutions and the specified arithmetic-base models. | research#797, #666; proved inputs #820, #841 |
 | Geometric meaning of the period quotients | Compare the actual direct, resolved, contracted and polarized functors, their inertia and period images. Universal cover monodromy and the exact intermediate restriction images are proved for their specified groups; the particular resultant-family sign and projective essential image remain separate questions. | research#665, #666, #663; proved group corrections #842, #693 |
 | Integral cusps and their chambers | The integral line, plane and flag correspondence, root-pair restriction kernel, actual cusp images and four complete arithmetic chambers are proved. Use these specified groups and representatives as input to the geometric realization; the stable positive marking variant has its own group. | established research#658, #781; geometric residual #789 |
 | Integral-affine realization | Use those cusp lattices and the chosen divisor to construct the decorated sphere, its singularities, Symington surgeries, collisions, involution and compatible triangulation. | research#785, #655 |
 | Equivariant degenerations and stable limits | Realize the affine data by Kulikov and divisor models; extend the action, form the dlt quotient, determine the stable contraction, and classify and realize all component pairs. Repair the quotient and boundary hypotheses of @qst:abcde-two-covers before using that component classification. | research#875, #669, #740 |
 | Geometric regions and compactification | Stable-limit construction (#669) and component classification (#740) precede the relevance/constancy/separation theorem (#768) and the geometric cusp comparison (#789). Then determine the direct KSBA boundary identifications and unnormalized comparison. The arithmetic normalized closure is an established input. | research#768, #789, #650, #671 |
 
-The order records mathematical prerequisites. The known arithmetic Heegner normalization (@thm:coble-semitoroidal-normalized-closure), the universal cover-monodromy calculation (@thm:gamma-co-is-the-stack-monodromy), and the cover gerbe below are inputs. They do not supply the missing family equivalences or the direct stable-limit theorem. The decorated-root separation questions (@qst:cusp-five-stable-pairs; research#759, #760) require actual stable limits; they are not prerequisites of the already proved arithmetic normalization. The unrestricted common-cusp equivalence of #760 and the comparison with the other data fixed in #759 are separate obligations. The additional resolved-versus-contracted closure comparison (@qst:coble-resolved-contracted-ksba-comparison; research#650, #671) includes its boundary morphisms, common stable reductions, graph, exceptional loci and conductor. Finite-order discriminant lifting (@qst:coble-exact-order-discriminant-lifts; research#860) has its own finite-action objective and supplies no prerequisite to this chain without a further theorem.
+The order records mathematical prerequisites. The known arithmetic Heegner normalization (@thm:coble-semitoroidal-normalized-closure), the universal cover-monodromy calculation (@thm:gamma-co-is-the-stack-monodromy), and the cover gerbe below are inputs. They do not supply the missing family equivalences or the direct stable-limit theorem. The decorated-root separation questions (@qst:cusp-five-stable-pairs; research#759, #760) require actual stable limits; they are not prerequisites of the already proved arithmetic normalization. The unrestricted common-cusp equivalence of #760 and the comparison with the other data fixed in #759 are separate obligations. For the resolved-versus-contracted closure comparison, the two stable reductions on a common trait, a common weighted compactification, and the normalized-graph fibre criterion are proved (@thm:coble-two-pair-arcwise-models; @thm:coble-weighted-model-over-graph; @prop:coble-normalized-graph-fibre-criterion). The remaining boundary calculation determines the fibres and exceptional loci of these maps, the component and conductor gluing, and whether either dense-locus correspondence extends to a morphism (@qst:coble-resolved-contracted-ksba-comparison; research#650, #671). Finite-order discriminant lifting (@qst:coble-exact-order-discriminant-lifts; research#860) has its own finite-action objective and supplies no prerequisite to this chain without a further theorem.
 
 The [literature tree](#sec-coble-annotated-bibliography) starts at AEGS and follows the inputs used at each step. The geometric construction is the integral-affine, Kulikov, dlt and stable-contraction construction of [@AEGS25, §§4--7], with its upstream hypotheses checked for the Coble data.
 
 ::: {.question #qst:coble-unpolarized-compactification title="A compactification of the unpolarized Coble moduli problem"}
+
+
+Research: [research#671](https://github.com/dzackgarza/research/issues/671).
 
 For the coarse moduli space of $\mathcal C$, construct a compactification with a precise moduli interpretation and determine all Type II and Type III boundary strata. If the construction uses stable pairs, specify a functorial divisor or other intrinsic stability datum, its behaviour in families, and the relation to the degree-two and plane-presentation compactifications. If it proceeds by forgetting added data from one of those compactifications, construct the forgetting morphism, determine its fibres and boundary identifications, and prove that its target compactifies the original unpolarized space.
 
@@ -27,6 +30,9 @@ The obstruction to a canonical big divisor in @sec-coble-polarizing-divisors doe
 :::
 
 ::: {.question #qst:inverse-period-realization title="Inverse period realization"}
+
+
+Research: [research#661](https://github.com/dzackgarza/research/issues/661).
 
 Given an orthogonal period domain $\bD(L)$ and an arithmetic subgroup
 $\Gamma\leq\Orth(L)$, when is an open subset of $\bD(L)/\Gamma$ the
@@ -56,20 +62,21 @@ The line bundle $\omega_{S/B}^{\otimes2}(C)$ is trivial on every geometric fibre
 A double cover branched at $C$ is specified by a line bundle $L$ with an isomorphism $L^{\otimes2}\cong\OO_S(C)$: its algebra is $\OO_S\oplus L^{-1}$ with multiplication given by the canonical section of $\OO_S(C)$. On the geometric fibres of the Coble family $L_b\cong\omega_{S_b}^{-1}$, by torsion-freeness of the Picard group of the rational surface. Applying the same evaluation argument to $L\otimes\omega_{S/B}$ gives $L=\omega_{S/B}^{-1}\otimes f^*M$ for an invertible sheaf $M$ on $B$. The square-root isomorphism is equivalent to $M^{\otimes2}\cong J$, since pullback is fully faithful on line bundles by $f_*\OO_S=\OO_B$. The equivalence respects arrows and arbitrary base change in the stated category. Square roots exist locally in the étale topology and their relative automorphisms are precisely multiplication by $\mu_2$; these are the deck automorphisms. Every isomorphism of branch pairs lifts étale locally because the corresponding square roots are locally isomorphic, and any two such lifts differ by a unique deck transformation. Thus after quotienting the isomorphism sheaves by the central deck subgroup, the resulting functor is fully faithful and locally essentially surjective. Stackification gives the branch-pair stack; this is the rigidification by that subgroup.
 :::
 
-::: {.question #qst:coble-relative-branch-locus title="The global fibrewise surface functor and the relative branch locus"}
+::: {.remark #qst:coble-relative-branch-locus title="The global fibrewise essential image is determined"}
 
-Let $\mathcal C^{\mathrm{fib}}(B)$ be the groupoid of smooth proper finitely presented families of algebraic spaces over a locally Noetherian complex scheme $B$ whose projective rational geometric fibres satisfy the same one-boundary conditions as @def:coble-surface-family: $\abs{-K_{S_b}}=\emptyset$ and $\abs{-2K_{S_b}}=\{C_b\}$ for a smooth connected curve $C_b$. Impose no relative anti-bicanonical base-change condition; arrows are isomorphisms of families and pullback is Cartesian base change.
+The fibrewise functor $\mathcal C^{\mathrm{fib}}$ is fixed in @def:coble-fibrewise-family. For every such family $f:S\to B$, @thm:coble-relative-branch-fitting-locus proves that the intrinsic relative branch condition is represented by the canonical closed subscheme locally defined by a nilpotent ideal
+$$
+B_f=V\!\left(\operatorname{Fitt}_2(R^1f_*\omega_{S/B}^{-2})\right)\subseteq B.
+$$
+Its formation commutes with arbitrary base change, and $f_T\in\mathcal C(T)$ exactly when $T\to B$ factors through $B_f$. Thus the global essential-image question, including nonreduced bases and the descent of the local section-persistence equations, is settled. The two functors agree on reduced bases. A nonzero normal first-order deformation has ideal $(\epsilon)$ and lies in $\mathcal C^{\mathrm{fib}}$ but not in $\mathcal C$; the nine-dimensional branch-pair germ has three transverse directions in the twelve-dimensional surface germ.
 
-The first-order and local scheme-theoretic comparison is decided by @lem:coble-deformations-are-not-all-of-Def-S. The condition on a first-order surface deformation is membership in the kernel
-\[
-H^1(\Theta_S)\longrightarrow H^1(\mathcal O_C(C)),
-\]
-which is $H^1(\Theta_S(-\log C))$; the dimensions are $12\to3$ with kernel of dimension nine. The relative anti-bicanonical section-persistence locus is a smooth codimension-three closed germ in the smooth surface deformation germ. In particular $\mathcal C\to\mathcal C^{\mathrm{fib}}$ is not an equivalence: a tangent vector outside that kernel defines a deformation over $\operatorname{Spec}\CC[\epsilon]/(\epsilon^2)$ with the required unique geometric fibre but without a lift of its anti-bicanonical section. Such an object belongs to $\mathcal C^{\mathrm{fib}}$ and cannot belong to $\mathcal C$.
-
-Determine the global essential image over all specified bases and its algebraic description, with the local section-persistence equations and their base-change compatibility made explicit. The equivalence $\mathcal C^{\mathrm{br}}\simeq\mathcal C$ is already @prop:coble-relative-branch-equivalence. The separate cover-descent obstruction @prop:coble-fppf-original-cover-descent-fails concerns the canonical-line cover prestack, not this proved local deformation calculation. The remaining global comparison is owned by research#797 and supplies the relevant foundation of @prob:cover-singular-equivalence; research#820 is the proved local input.
+The equivalence $\mathcal C^{\mathrm{br}}\simeq\mathcal C$ and the cover root-gerbe are separate proved statements. The canonical-line cover-prestack descent obstruction @prop:coble-fppf-original-cover-descent-fails also remains a distinct negative result. This theorem discharges the global relative-branch comparison within research#797; that issue retains its ample, contracted, neighbouring-functor and arithmetic-base obligations. Research#820 supplies the proved local logarithmic and scheme-theoretic germ inputs.
 :::
 
 ::: {.question #qst:coble-ample-quasipolarized-comparison title="Ample polarizations, degree-two quasi-polarizations, and forgetting the class"}
+
+
+Research: [research#797](https://github.com/dzackgarza/research/issues/797).
 
 For each $d>0$, determine the essential images and fibres of
 $$
@@ -85,6 +92,9 @@ which retains both classes. Determine the images and fibres of its projections a
 :::
 
 ::: {.question #qst:coble-relative-degree-two-polarization title="Which contracted families admit a simultaneous degree-two Coble resolution?"}
+
+Research: [research#666](https://github.com/dzackgarza/research/issues/666), [research#797](https://github.com/dzackgarza/research/issues/797).
+
 Use the independently defined $\mathcal C_2$, $\mathcal V_2$ and correspondence $\mathfrak{Res}_2$. The canonical line representative and Picard-gerbe splitting are @thm:coble-branch-normalized-picard. Relative semiampleness, contraction of exactly the branch and additional null ADE trees, actual Cartier descent and the equivalence $\mathfrak{Res}_2\to\mathcal C_2$ are @thm:coble-relative-degree-two-contraction.
 
 Determine the essential image and fibres of $\mathfrak{Res}_2\to\mathcal V_2$ over arbitrary locally Noetherian complex bases. Specify the simultaneous-resolution obstruction, the required base changes and Weyl data, and the comparison on isomorphism sheaves. The unique minimal resolution on geometric fibres does not supply a simultaneous resolution. The line-representative obstruction is zero on the image of the correspondence; do not substitute a merely reflexive or $\QQ$-Cartier polarization for the Cartier relative-Picard target.
@@ -112,6 +122,9 @@ The entry that stood here, whose wording this note quotes, conjectured two thing
 ## Isotropic orbits, cusps, and reflection groups
 
 ::: {#qst:coble-stable-limit-cusps .question title="Open problem: the 0-cusps that carry the Coble stable limits"}
+
+
+Research: [research#789](https://github.com/dzackgarza/research/issues/789), [research#669](https://github.com/dzackgarza/research/issues/669).
 
 Which of the $527$ $0$-cusps of the stable quotient $\bD(T_\Co)/\widetilde\Orth^+(T_\Co)$ (@thm:coble-zero-cusp-count(2), the cusps being the classes themselves by @thm:coble-integral-lifting-fibre(1)) carry the Coble stable limits?
 :::
@@ -173,6 +186,9 @@ A word in the lifted $h_i^{\pm1}$ can be chosen with the same reduction as any e
 
 This is the independent Enriques lattice problem of research#782. It is different from the constructive $\widetilde\Orth^+(T_\Co)$ problem in @qst:gamma-co-generators, and is not an additional prerequisite of the established Coble cusp classification unless a specified theorem consumes it.
 ::: {.question #qst:distinguished-elliptic-fibration title="Open problem: the elliptic fibration distinguished by the Coble structure"}
+
+
+Research: [research#789](https://github.com/dzackgarza/research/issues/789).
 
 The Coxeter diagram of $S_\Co$ has exactly two maximal parabolic subdiagrams, $\wE_8(2)\wA_1$ and $\wB_9(2)$ (@thm:coble-picard-parabolics). They correspond to the two $\Orth^+(S_\Co)$-orbits of primitive isotropic vectors of $S_\Co$ in the closure of the positive cone (@thm:parabolic-isotropic-correspondence (3)), and so to two classes of elliptic fibrations of the K3 cover (@thm:elliptic-fibrations-isotropic).
 Which of the two classes does the Coble structure distinguish, and how does the pair of subdiagrams match the boundary data of the degree-$2$ polarized moduli space?
@@ -271,6 +287,9 @@ For $m$ walls there are at most $2^m$ subsets. In finite volume each maximal par
 Sharper bounds in the number of walls and dimension, or under additional restrictions on a specified integral lattice and reflection group, require those parameters to be stated. They do not restore the disproved Gram-rank-only bound.
 ::: {.question #qst:exact-covolume title="Open problem: exact covolumes of hyperbolic Coxeter polytopes"}
 
+
+Research: [research#660](https://github.com/dzackgarza/research/issues/660).
+
 Compute $\vol(P)$ exactly for a hyperbolic Coxeter polytope $P$ given by its diagram, with $\vol(P)$ as in @def:covolume.
 
 In even dimension the volume is a rational multiple of the Euler characteristic and is computable from the diagram; in odd dimension the Euler characteristic vanishes and supplies no information.
@@ -285,12 +304,18 @@ Find:
 
 ::: {.question #qst:cusp-volume-moduli-invariant title="What does a cusp chamber’s hyperbolic volume measure about the moduli problem?"}
 
+
+Research: [research#660](https://github.com/dzackgarza/research/issues/660).
+
 Let $\ZZ e$ be an isotropic line at a zero-dimensional cusp. Projectivizing a component of the positive cone of $e^\perp/\ZZ e$ gives hyperbolic space. Specify the image of the line stabilizer there and the reflection subgroup bounding a chosen chamber. For finite-covolume groups $W'\leq W$ of finite index acting on the same space with the same metric, the ratio of covolumes is $[W:W']$. This gives one precise use of a chamber volume (@qst:exact-covolume).
 
 Does the volume or orbifold Euler characteristic of a specified cusp quotient contribute to a global invariant of the moduli stack? What measure, stabilizer weights and sum or integral over strata would give that invariant? In particular, a comparison with a Weil--Petersson volume needs a relation between the two measures and their domains.
 :::
 
 ::: {.question #qst:regularized-theta title="What should an indefinite theta coefficient count?"}
+
+
+Research: [research#660](https://github.com/dzackgarza/research/issues/660).
 
 For a positive-definite lattice the theta series $\theta_L(q) = \Sum_{v\in L} q^{v^2/2}$ converges and is a modular form.
 For an indefinite lattice the set of vectors of square $k$ can be infinite, the series does not converge, and a regularization is required before any modular statement can be made.
@@ -347,6 +372,9 @@ is smooth because its defining quadratic form is nondegenerate. Density of $U$ a
 :::
 
 ::: {.question #qst:semifan-poset-position title="Where does the KSBA semifan sit relative to the Coxeter and Looijenga semifans for the specified Coble moduli space?"}
+
+
+Research: [research#768](https://github.com/dzackgarza/research/issues/768), [research#740](https://github.com/dzackgarza/research/issues/740), [research#679](https://github.com/dzackgarza/research/issues/679).
 
 The Coxeter, KSBA, and Looijenga semifans of the Coble period domain arise from distinct inputs; @def:looijenga-compactification and the following remark record the Looijenga input. By @thm:coble-arrangement-nonempty the arrangement is nonempty and the compactification is a proper Looijenga model. The orbit decomposition and the Coxeter comparison are settled by @thm:coble-looijenga-coxeter.
 
@@ -423,18 +451,21 @@ d(wx_0,x_0)\leq d(wx_0,wc)+d(wc,x_0)=d(x_0,c)+d(wc,x_0),
 $$
 bounded in terms of $C$ and $C'$ alone; so $\{w\in W_{c,\eta}: w(C)\intersect C'\neq\varnothing\}$ is a discrete subset of a compact set, and is finite. Since $\HH(K)$ is locally compact, this is (D2) in the equivalent form (D'2) recorded on the same page, and since the closed balls of $\HH(K)$ are compact, $\mathscr H$ is locally finite — Lemma 1, with its proof unchanged.
 
-**Simple transitivity.** Let the chambers of $\mathscr H$ be the connected components of $\HH(K)\setminus\bigcup\mathscr H$; by the stability just proved, $W_{c,\eta}$ permutes them. The chamber calculus of [@Bou08, Ch. V §1 no. 3, Def. 2 and Prop. 7, and no. 4, Props. 8 and 9] holds for the locally finite family $\mathscr H$ of hyperbolic hyperplanes with the same proofs, because it rests only on the local finiteness of the family, the convexity of its half-spaces, geodesic (@def:calculus-geodesic) segments, and the restriction of the family to one of its hyperplanes, all of which hyperbolic space shares. I use four of its statements: a chamber is open and convex and is a component of the complement of the union (Ch. V §1 no. 3, Def. 2 and the discussion following it, printed p. 64); the closure of a chamber is the intersection of the closed half-spaces (@def:closed-half-space) bounded by its walls (Ch. V §1 no. 4, Prop. 9, printed p. 66); every member of the arrangement is the wall of some chamber (Ch. V §1 no. 4, Prop. 8, printed p. 66); and a hyperplane that is not a member of the arrangement meets some chamber (Ch. V §1 no. 3, Prop. 7 (ii), printed p. 65). I claim that $W_{c,\eta}$ permutes the chambers simply transitively: for a fixed chamber $C$ and every chamber $C'$ there is a unique $w\in W_{c,\eta}$ with $w(C)=C'$. That is Theorem 1 (iii) of [@Bou08, Ch. V §3 no. 3, printed pp. 78--79], whose hypotheses (D1) and (D2) hold by the two preceding paragraphs. Bourbaki proves the theorem over a Euclidean affine space; within §3 the Euclidean structure enters exactly once, in the inequality of the proof of Lemma 2 (i), [@Bou08, Ch. V §3 no. 2, printed p. 77], and the rest is the chamber calculus of §1 and the Coxeter relations. Here is that step for hyperbolic reflections. Let $a\in C$ and let $J$ be the orbit of a point $x\in\HH(K)$ under the group generated by the reflections in the walls of $C$. A closed ball about $a$ meeting $J$ meets it in finitely many points, by (D'2), so some $y\in J$ minimizes $d(a,y')$ over $y'\in J$; I show that $y\in\bar C$. Let $m_{\bar r}$ be a wall of $C$, its root labeled so that $(a,\bar r)>0$; the label exists because $(x,\bar r)$ has constant sign on the connected chamber $C$ and vanishes only on the mirror. Since $s_{\bar r}$ belongs to the group of which $J$ is an orbit, the point $s_{\bar r}(y)$ lies in $J$, so $d(a,s_{\bar r}y)\geq d(a,y)$, that is, $\operatorname{arccosh}$ being increasing, $(a,s_{\bar r}y)\geq(a,y)$. For a hyperbolic reflection,
+**Simple transitivity.** Let the chambers of $\mathscr H$ be the connected components of $\HH(K)\setminus\bigcup\mathscr H$; by the stability just proved, $W_{c,\eta}$ permutes them. The chamber calculus of [@Bou08, Ch. V §1 no. 3, Def. 2 and Prop. 7, and no. 4, Props. 8 and 9] holds for the locally finite family $\mathscr H$ of hyperbolic hyperplanes with the same proofs, because it rests only on the local finiteness of the family, the convexity of its half-spaces, geodesic [@Car92, Chapter 3, Definition 2.1] segments, and the restriction of the family to one of its hyperplanes, all of which hyperbolic space shares. I use four of its statements: a chamber is open and convex and is a component of the complement of the union (Ch. V §1 no. 3, Def. 2 and the discussion following it, printed p. 64); the closure of a chamber is the intersection of the closed half-spaces (@def:closed-half-space) bounded by its walls (Ch. V §1 no. 4, Prop. 9, printed p. 66); every member of the arrangement is the wall of some chamber (Ch. V §1 no. 4, Prop. 8, printed p. 66); and a hyperplane that is not a member of the arrangement meets some chamber (Ch. V §1 no. 3, Prop. 7 (ii), printed p. 65). I claim that $W_{c,\eta}$ permutes the chambers simply transitively: for a fixed chamber $C$ and every chamber $C'$ there is a unique $w\in W_{c,\eta}$ with $w(C)=C'$. That is Theorem 1 (iii) of [@Bou08, Ch. V §3 no. 3, printed pp. 78--79], whose hypotheses (D1) and (D2) hold by the two preceding paragraphs. Bourbaki proves the theorem over a Euclidean affine space; within §3 the Euclidean structure enters exactly once, in the inequality of the proof of Lemma 2 (i), [@Bou08, Ch. V §3 no. 2, printed p. 77], and the rest is the chamber calculus of §1 and the Coxeter relations. Here is that step for hyperbolic reflections. Let $a\in C$ and let $J$ be the orbit of a point $x\in\HH(K)$ under the group generated by the reflections in the walls of $C$. A closed ball about $a$ meeting $J$ meets it in finitely many points, by (D'2), so some $y\in J$ minimizes $d(a,y')$ over $y'\in J$; I show that $y\in\bar C$. Let $m_{\bar r}$ be a wall of $C$, its root labeled so that $(a,\bar r)>0$; the label exists because $(x,\bar r)$ has constant sign on the connected chamber $C$ and vanishes only on the mirror. Since $s_{\bar r}$ belongs to the group of which $J$ is an orbit, the point $s_{\bar r}(y)$ lies in $J$, so $d(a,s_{\bar r}y)\geq d(a,y)$, that is, $\operatorname{arccosh}$ being increasing, $(a,s_{\bar r}y)\geq(a,y)$. For a hyperbolic reflection,
 $$
 (a,s_{\bar r}y)=\bigl(a,\;y+(y,\bar r)\bar r\bigr)=(a,y)+(a,\bar r)(y,\bar r),
 $$
 so $(a,\bar r)(y,\bar r)\geq0$, and $(a,\bar r)>0$ gives $(y,\bar r)\geq0$: the point $y$ lies in the closed half-space of the wall $m_{\bar r}$ that contains $C$. Bourbaki's Euclidean proof of the same step reduces the inequality to $(t|u)\geq0$ for the components $t$ and $u$ of $a$ and $y$ orthogonal to the wall; the display above is its hyperbolic form (@def:hyperbolic-form), with $(a,\bar r)$ and $(y,\bar r)$ the signed normal components. The closed chamber being the intersection of the closed half-spaces of its walls, $y\in\bar C$. This proves Lemma 2 (i) of [@Bou08, Ch. V §3 no. 2, printed pp. 77--78] for $\HH(K)$; parts (ii) and (iii) of that lemma, every chamber being a $W_{c,\eta}$-translate of $C$ and $W_{c,\eta}$ being generated by the reflections in the walls of $C$, follow from (i) by the combinatorial arguments of the same number, and Theorem 1 (iii) then gives the simple transitivity, its uniqueness argument being the relation (3) of that proof, a consequence of the Coxeter relations among the wall reflections in which no geometry enters.
 
-**The conclusion.** Let $t\in W_{c,\eta}$ be a reflection: $t\ne1$, $t^2=1$, and the fixed set of $t$ in $\HH(K)$ is a hyperbolic hyperplane $M$, which $t$ fixes pointwise. Suppose $M\notin\mathscr H$. By Prop. 7 (ii) of §1, cited above, some chamber $C'$ of $\mathscr H$ meets $M$. Every point of $M\intersect C'$ is fixed by $t$, so the chambers $C'$ and $t(C')$, the latter a chamber because $t$ permutes the chambers, meet; two components of one complement are equal or disjoint, so $t(C')=C'$, and simple transitivity gives $t=1$, contradicting $t\ne1$. Every reflection of $W_{c,\eta}$ therefore has its mirror in $\mathscr H$: the trace arrangement is exactly the complete mirror arrangement (@def:complete-mirror-arrangement) of $W_{c,\eta}$, which is Theorem 1 (iv) of [@Bou08, Ch. V §3 no. 3, printed p. 79] read for $\HH(K)$. By [@Vin85, Introduction, no. 1, printed pp. 31--32], a discrete group of motions of a space of constant curvature (@def:calculus-curvature) that is generated by reflections in hyperplanes is the group generated by the reflections in the walls of any of the convex polytopes into which the space is partitioned by the mirrors of all its reflections, those polytopes being fundamental domains (@def:fundamental-domain); the hypotheses hold here, $W_{c,\eta}$ being discrete by the preceding paragraphs and the mirrors of all its reflections being the members of $\mathscr H$ by what was just proved. The chambers of $\mathscr H$ therefore give the stated Coxeter semifan in the sense of [@AEGS25, Definition 5.1, printed p. 609]. [@Dav08, Thm. 6.4.3] gives the properness and the fundamental domain from the hypothesis that the chamber be a simple convex polytope with finitely many faces and dihedral angles of the form $\pi/m$; that hypothesis is not available here, the chambers of $\mathscr H$ being known only to be locally finite polyhedra, so the Bourbaki route above is taken instead. All these mirrors have normal square $-2$; the full $W^{(2,4)}$-Coxeter semifan additionally has $(-4)$-mirrors.
+**The conclusion.** Let $t\in W_{c,\eta}$ be a reflection: $t\ne1$, $t^2=1$, and the fixed set of $t$ in $\HH(K)$ is a hyperbolic hyperplane $M$, which $t$ fixes pointwise. Suppose $M\notin\mathscr H$. By Prop. 7 (ii) of §1, cited above, some chamber $C'$ of $\mathscr H$ meets $M$. Every point of $M\intersect C'$ is fixed by $t$, so the chambers $C'$ and $t(C')$, the latter a chamber because $t$ permutes the chambers, meet; two components of one complement are equal or disjoint, so $t(C')=C'$, and simple transitivity gives $t=1$, contradicting $t\ne1$. Every reflection of $W_{c,\eta}$ therefore has its mirror in $\mathscr H$: the trace arrangement is exactly the complete mirror arrangement (@def:complete-mirror-arrangement) of $W_{c,\eta}$, which is Theorem 1 (iv) of [@Bou08, Ch. V §3 no. 3, printed p. 79] read for $\HH(K)$. By [@Vin85, Introduction, no. 1, printed pp. 31--32], a discrete group of motions of a space of constant curvature [@Car92, Chapter 8] that is generated by reflections in hyperplanes is the group generated by the reflections in the walls of any of the convex polytopes into which the space is partitioned by the mirrors of all its reflections, those polytopes being fundamental domains (@def:fundamental-domain); the hypotheses hold here, $W_{c,\eta}$ being discrete by the preceding paragraphs and the mirrors of all its reflections being the members of $\mathscr H$ by what was just proved. The chambers of $\mathscr H$ therefore give the stated Coxeter semifan in the sense of [@AEGS25, Definition 5.1, printed p. 609]. [@Dav08, Thm. 6.4.3] gives the properness and the fundamental domain from the hypothesis that the chamber be a simple convex polytope with finitely many faces and dihedral angles of the form $\pi/m$; that hypothesis is not available here, the chambers of $\mathscr H$ being known only to be locally finite polyhedra, so the Bourbaki route above is taken instead. All these mirrors have normal square $-2$; the full $W^{(2,4)}$-Coxeter semifan additionally has $(-4)$-mirrors.
 :::
 
 ## dlt and KSBA stable models
 
 ::: {#qst:coble-dlt-models-pot-geometry .question title="Open problem: Coble-specific dlt models and pot geometry"}
+
+
+Research: [research#669](https://github.com/dzackgarza/research/issues/669).
 
 Fix the intended direct Coble stable-pair problem, including its relative divisor, and construct its pot components and stalk assemblies through the divisor models of @def:coble-divisor-model and the quotient construction of @prob:dlt-quotient.
 
@@ -444,6 +475,9 @@ Fix the intended direct Coble stable-pair problem, including its relative diviso
 :::
 
 ::: {#qst:coble-monodromy-stable-models .question title="Open problem: monodromy invariants, polarization data and stable models"}
+
+
+Research: [research#735](https://github.com/dzackgarza/research/issues/735), [research#785](https://github.com/dzackgarza/research/issues/785), [research#655](https://github.com/dzackgarza/research/issues/655), [research#669](https://github.com/dzackgarza/research/issues/669), [research#740](https://github.com/dzackgarza/research/issues/740), [research#768](https://github.com/dzackgarza/research/issues/768).
 
 Fix the intended Coble family functor, its relative Picard class $h_S$, and the divisor defining its stable-pair problem. For a degeneration in that functor, distinguish $h_S$ and its pullback to the K3 cover from the marked cusp monodromy invariant $\lambda$. The latter belongs to the cusp lattice and varies with the degeneration. Component periods and gluing data are further inputs, as in @sec-ias-monodromy-volume and @thm:ia-data-verdict.
 
@@ -494,3 +528,4 @@ Every value below is in `computations/reports/coble_explicit-sextic-run.txt`.
 
 **The double plane.** At an ordinary node a linear change of coordinates makes $F = xy + (\text{terms of degree}\geq3)$, so the surface $w^2 = F$ has the quadratic part $w^2-xy$ there, whose matrix $\begin{pmatrix}1&0&0\\0&0&-\frac12\\0&-\frac12&0\end{pmatrix}$ has determinant $-\frac14$: a nondegenerate quadric cone (@def:closed-cone), that is an ordinary double point. The double plane has $K = \pi^*(K_{\PP^2}+3H) = 0$, the branch curve being $6H$, and resolving an ordinary double point is crepant, so the minimal resolution has $K = 0$; its exceptional curve over the $i$-th node is $f^{-1}(E_i)$, a $\PP^1$ as computed above, and adjunction $2g-2 = E^2+E\cdot K$ gives it square $-2$, in agreement with $2E_i^2 = -2$. The pullback of a line has square $2\cdot1 = 2$ by the projection formula. These eleven classes are mutually orthogonal, and they are the ones @prop:coble-cover-marking names.
 :::
+

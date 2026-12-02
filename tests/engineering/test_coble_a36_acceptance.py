@@ -6,7 +6,8 @@ the question is settled in `writing/` with a proof, a disproof, or a computation
 every page that cites the open form is updated."
 
 What is settled, and lives on
-writing/coble/compactifications/toroidal-and-semitoroidal.md:
+writing/coble/compactifications/toroidal-and-semitoroidal.md and
+writing/coble/compactifications/recognizable-divisors.md:
 
     thm:semifan-stratum            the stratum description, for every recognizable divisor
     thm:semifan-recognizable-divisor  the closed form, conditional on (W)
@@ -43,13 +44,14 @@ import pytest
 
 REPO = pathlib.Path(__file__).resolve().parents[2]
 PAGE = REPO / "writing/coble/compactifications/toroidal-and-semitoroidal.md"
+DIVISORS = REPO / "writing/coble/compactifications/recognizable-divisors.md"
 REGISTER = REPO / "writing/open-questions.md"
 DISSERTATION = REPO / "writing/dissertation/sections/2-part-moduli/4-chapter-cpt/300-semitoroidal.md"
 REPORTS = REPO / "computations/reports"
 
 
 def page_text():
-    return PAGE.read_text(encoding="utf-8")
+    return PAGE.read_text(encoding="utf-8") + "\n" + DIVISORS.read_text(encoding="utf-8")
 
 
 def writing_texts():
@@ -80,7 +82,7 @@ def test_the_question_is_cited_only_by_the_page_and_the_register():
         if "@qst:recognizable-semifan" in text
     )
     assert citing == [
-        "writing/coble/compactifications/toroidal-and-semitoroidal.md",
+        "writing/coble/compactifications/recognizable-divisors.md",
         "writing/open-questions.md",
     ]
 
@@ -123,7 +125,6 @@ def test_the_proportionality_probe_reproduces_its_record():
         [sys.executable, str(script)], capture_output=True, text=True, check=True
     ).stdout
     assert produced == record.read_text(encoding="utf-8"), "the transcript no longer matches the script"
-    # the decision the probe delivers, restated so a change of the script cannot slip past
     page = page_text()
     assert "24s+48f" in page and "not proportional" in page, "the page no longer carries the probe's numbers"
     assert "which is the polarization $L$ itself" in page, "the page no longer records the second reading"
@@ -219,7 +220,6 @@ def test_the_semifan_is_determined_on_one_chamber_whatever_the_half():
     assert "#lem:semifan-determined-on-one-chamber" in page
     assert "determined by its restriction to the closure of a fundamental chamber" in page
     assert "holds for either half of the dichotomy" in page
-    # research#777: the refinement half is realised, so the coarsening-only reading is refuted
     assert "the reading in which every Coble semifan coarsens" in page
     assert "is refuted at that cusp" in page
 
@@ -227,7 +227,7 @@ def test_the_semifan_is_determined_on_one_chamber_whatever_the_half():
 def test_the_page_says_w_is_the_coarsening_half_of_the_dichotomy():
     """The owner's wording is "refinements or coarsenings"; (W) is the second half only.
 
-    ResearchStatement.md:215 states the dichotomy, and research#777 records that the
+    future-work.md:35 states the dichotomy, and research#777 records that the
     refinement half is unsettled.  Every page result proved under (W) is conditional on
     the coarsening half, and the remark has to say which results are not.
     """
@@ -235,7 +235,7 @@ def test_the_page_says_w_is_the_coarsening_half_of_the_dichotomy():
     assert "#rmk:coarsening-is-one-half" in page
     assert "either refinements or coarsenings of the canonical Coxeter fans" in page
     assert "conditional on the coarsening half" in page
-    statement = (REPO / "writing/research-statement/ResearchStatement.md").read_text(encoding="utf-8")
+    statement = (REPO / "writing/research-statement/sections/future-work.md").read_text(encoding="utf-8")
     assert "either refinements or coarsenings of the canonical Coxeter fans" in statement
 
 
@@ -248,7 +248,7 @@ def test_the_pages_that_discuss_the_semifan_state_the_hypothesis_as_one():
     itself was restored to the owner's own text (4aa693b1b0), which states the conjecture and
     does not name (W); the page carries the naming, so only the page is asserted here.
     """
-    statement = (REPO / "writing/research-statement/ResearchStatement.md").read_text(encoding="utf-8")
+    statement = (REPO / "writing/research-statement/sections/future-work.md").read_text(encoding="utf-8")
     assert "either refinements or coarsenings of the canonical Coxeter fans" in statement
     page = page_text()
     assert "#thm:semifan-stratum" in page and "hypothesis" in page
@@ -439,11 +439,7 @@ def test_the_wall_criterion_is_on_the_page():
     assert "#lem:wall-criterion" in page
     assert "If $H$ is not the mirror of a vector of $\\bar T$ of square $-2$ or $-4$" in page
     assert "spans one of those $24$ root mirrors" in page
-    # The root list is the printed one: (-2)-vectors everywhere, (-4)-vectors of
-    # divisibility 2 only where the boundary lattice is 2-elementary (AE22, 3A, p. 10).
     assert "the $(-2)$-vectors in every diagram read here" in page
-    # Gamma is the group of changes of marking, not a discriminant kernel
-    # (AE23, Cor. 2.9, printed p. 5).
     assert "Cor. 2.9, printed p. 5" in page
 
 
@@ -545,9 +541,7 @@ def test_the_coble_pair_semifan_table_merges_no_walls():
     )
     assert "| distinct walls | $9$ | $11$ | $10$ | $13$ |" in page
     assert "no two walls coincide" in page
-    # the degeneracy claim is stated for the record's pairs, not in general
     assert "for the pairs the record lists $q(x)=q(y)=-2$" in page
-    # with no walls coinciding, the cusp-5 irrelevant Gram is owed, not the old four-wall one
     assert "$5$, on $5$ walls" in page
     assert "are owed for the five" in page
     assert "$x+y$ is isotropic there while" not in page
@@ -578,7 +572,6 @@ def test_the_cusp_census_record_reproduces_its_table():
     assert "PASS: k = d_0 h^2" in produced
     assert "PASS: k in {1,2} exactly for h = 1 and d_0 in {1,2}" in produced
     assert "PASS: floor((N+2)/2) classes" in produced
-    # The survivors are listed one by one, so the open classes are named, not counted.
     assert "the survivors -- cusps with p_* > 1 and k in {1,2}" in produced
     assert "d =  4, N = 2, class {+-1} of Z/2, k = 1" in produced
     assert "d = 50, N = 5, class {+-2} of Z/5, k = 2" in produced

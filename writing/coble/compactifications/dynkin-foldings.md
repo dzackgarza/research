@@ -22,7 +22,7 @@ This is [@Kac90, Prop. 7.9(b), (e), (f)].
 
 ## Orbit sums, root systems, and fixed-lattice reflections
 
-::: {.definition #def:folded-root title="Orbit sums and folded root candidates" defines="$[\alpha]$; orbit-sum vector; folded root candidate; $\beta_{[\alpha]}$; $\Phi_{\mathrm{sum}}^G$"}
+::: {.definition #def:folded-root title="Orbit sums in the fixed lattice" defines="$[\alpha]$; orbit-sum vector; $\beta_{[\alpha]}$; $\Phi_{\mathrm{sum}}^G$"}
 
 Let $L$ be a nondegenerate integral lattice, let $\Phi\subset L$ be a specified $G$-stable set of roots, and let $G\subset\Orth(L)$ be finite. For a distinct-element orbit $O=[\alpha]\subset\Phi$, set
 $$
@@ -31,7 +31,7 @@ $$
 $$
 These are orbit-sum vectors. For an involution $I$, the sum is $\alpha$ when $I\alpha=\alpha$ and $\alpha+I\alpha$ otherwise.
 
-For a nonzero negative orbit sum, let $r_O$ be the primitive vector of $L^G$ on the ray $\mathbb R_{>0}\beta_O$. The vector is an integral-reflection root precisely when
+For a nonzero negative orbit sum, let $r_O$ be the primitive vector of $L^G$ on the ray $\mathbb R_{>0}\beta_O$. Reflection in this vector preserves the integral lattice precisely when
 $$
 s_{r_O}(x)=x-\frac{2(x,r_O)}{(r_O,r_O)}r_O
 $$

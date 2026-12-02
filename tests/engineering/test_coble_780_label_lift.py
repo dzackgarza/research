@@ -19,8 +19,10 @@ from __future__ import annotations
 
 import pathlib
 
+from book_pages import page_text
+
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-MC = ROOT / "writing/coble/lattices-and-moduli/moduli-construction.md"
+MC = ROOT / "writing/coble/lattices-and-moduli/moduli-construction"
 
 LEMMA = "lem:d2-label-lift"
 
@@ -32,7 +34,7 @@ def _block(text: str, label: str) -> str:
 
 
 def test_the_lift_lemma_exists_with_the_two_clauses():
-    text = MC.read_text(encoding="utf-8")
+    text = page_text(MC)
     assert "#" + LEMMA in text, "item 4 is not a lemma of its own"
     body = _block(text, LEMMA)
     assert "S_{10}" in body
@@ -40,7 +42,7 @@ def test_the_lift_lemma_exists_with_the_two_clauses():
 
 
 def test_the_lift_uses_connectivity_and_not_a_constant_path():
-    text = MC.read_text(encoding="utf-8")
+    text = page_text(MC)
     assert "#" + LEMMA in text, "the lift lemma is not on the page"
     start = text.index("#" + LEMMA)
     proof = text[start:]
@@ -50,9 +52,8 @@ def test_the_lift_uses_connectivity_and_not_a_constant_path():
 
 
 def test_no_constant_path_represents_a_nontrivial_label():
-    text = MC.read_text(encoding="utf-8")
+    text = page_text(MC)
     assert "the constant path at $s$ representing" not in text
-    # and the labelling lemma hands the path question to the lift lemma
     head = text.index("::: {.lemma #lem:d2-labelling-cover")
     after = text.index("\n::: ", head)
     cover_proof = text[after:]

@@ -1,5 +1,7 @@
 ### Enumerating Cusps
 
+The precise source hypotheses and the proved replacements used here are compared in @sec-cited-input-comparison-mechanisms.
+
 As a starting point to any compactification procedure of lattice polarized K3 surfaces $F_S$, we must first find the cusps of $\bbcpt{F}_S$.
 We give an overview here of various methods in the literature for similar moduli spaces, and how their cusps can be found and studied.
 

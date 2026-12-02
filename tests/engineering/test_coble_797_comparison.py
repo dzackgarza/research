@@ -10,8 +10,10 @@ from __future__ import annotations
 
 import pathlib
 
+from book_pages import page_text
+
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-MC = ROOT / "writing/coble/lattices-and-moduli/moduli-construction.md"
+MC = ROOT / "writing/coble/lattices-and-moduli/moduli-construction"
 
 LEMMA = "lem:d0-coble-stack-in-involution-stack"
 
@@ -24,26 +26,22 @@ def _block(text: str, label: str) -> str:
 
 
 def test_the_comparison_lemma_exists_and_cites_both_sides():
-    text = MC.read_text(encoding="utf-8")
+    text = page_text(MC)
     body = _block(text, LEMMA)
-    # the functor side is kof5's, cited by label
     assert "@def:coble-moduli-functor" in body
-    # the involution side is AE22, by section
     assert "@AE22, §2A" in body or "@AE22, §2C" in body
 
 
 def test_the_functor_is_fully_faithful_with_the_stated_image():
-    text = MC.read_text(encoding="utf-8")
+    text = page_text(MC)
     body = _block(text, LEMMA)
     assert "fully faithful" in body
     assert "\\abs{-K_{X/\\iota}}=\\emptyset" in body or "abs{-K}" in body
 
 
 def test_openness_is_not_claimed_without_a_citation():
-    text = MC.read_text(encoding="utf-8")
+    text = page_text(MC)
     body = _block(text, LEMMA)
-    # the lemma may call the image a substack, but if it says "open" it must say
-    # what is missing; the honest form names the semicontinuity input
     if "open" in body:
         assert "semicontinuity" in body or "not proved" in body
 

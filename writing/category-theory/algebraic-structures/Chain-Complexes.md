@@ -1,5 +1,7 @@
 # Chain complexes, forms, and derived functors {#sec-chain-complexes}
 
+The precise source hypotheses and the proved replacements used here are compared in @sec-cited-input-comparison-mechanisms.
+
 Let $\mca$ be an additive category, let $R$ be a commutative ring, and let $W$ be an $R$-module.
 Chain complexes in $\mca$, chain maps, and the additive category $\mathbf{Ch}(\mca)$ are @def:chain-complexes; abelian categories are @def:abelian-category.
 Write $d^C_n\colon C_n\to C_{n-1}$ for the differentials of $C$.

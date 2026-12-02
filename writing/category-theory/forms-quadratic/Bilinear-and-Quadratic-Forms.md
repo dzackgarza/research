@@ -1,5 +1,7 @@
 # Bilinear and quadratic forms {#sec-form-theory}
 
+The precise source hypotheses and the proved replacements used here are compared in @sec-cited-input-comparison-mechanisms.
+
 Fix a commutative ring $R$ and an $R$-module $W$, the *value module* of the forms below.
 
 ::: {.definition #def:form-presheaves title="Bilinear and quadratic form presheaves" defines="$T_R(M)_2$; $\Bil_{R,W}$; $\Gamma_R^2(M)$; $\operatorname{Quad}_{R,W}$"}

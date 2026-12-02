@@ -14,8 +14,10 @@ from __future__ import annotations
 
 import pathlib
 
+from book_pages import page_text
+
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-LA = ROOT / "writing/coble/lattices-and-moduli/lattices.md"
+LA = ROOT / "writing/coble/lattices-and-moduli/lattices"
 
 LEMMA = "lem:d2-vanishing-reflections"
 
@@ -28,41 +30,35 @@ def _block(text: str, label: str) -> str:
 
 
 def test_the_square_minus_two_vectors_are_described_correctly():
-    body = _block(LA.read_text(encoding="utf-8"), LEMMA)
-    # the correct parametrisation: a odd, v^2 = -2(a^2+1)
+    body = _block(page_text(LA), LEMMA)
     assert "odd" in body
     assert "a^2+1" in body
     assert "E_{10}(2)" in body
-    # the false one must be gone
     assert "of square $-4$" not in body
 
 
 def test_the_arrangement_is_computed_not_asserted():
-    text = LA.read_text(encoding="utf-8")
+    text = page_text(LA)
     body = _block(text, LEMMA)
-    # the lattice reduction: r = t + s, gamma = 2s in Q, gamma^2 = 4(-2-t^2)
     assert "2s" in body or "\\gamma" in body
     assert "@YZZ25, §3.3" in body or "§3.3" in body
-    # and the containment, not the equality
     assert "W(T_\\Co)\\subseteq\\Gamma_\\Co" in body
 
 
 def test_the_withdrawn_equality_cannot_return():
-    text = LA.read_text(encoding="utf-8")
+    text = page_text(LA)
     assert "\\Gamma_\\Co=W(T_\\Co)" not in text, "the withdrawn equality is back"
     body = _block(text, LEMMA)
     assert "no identification" in body or "not asserted" in body
 
 
 def test_the_meridian_step_is_not_overstated():
-    text = LA.read_text(encoding="utf-8")
+    text = page_text(LA)
     start = text.index("#" + LEMMA)
     proof = text[start:]
     proof = proof[proof.index("::: {.proof}"):]
     proof = proof[:proof.index("\n:::", 10)]
-    # the meridian identification lives in the Dolgachev lemma now
     assert "@lem:d2-monodromy-in-discriminant-kernel" in proof
-    # the local-monodromy input is cited on the page by number
     assert "@Voi07, Thm. 3.16" in text
 
 
@@ -73,7 +69,7 @@ def test_the_arrangement_is_strictly_larger_with_an_explicit_root():
     and is not in L, so it is one of the roots defining H_T; its hyperplane is e-perp, and
     e is isotropic.  So H_T is strictly larger than the square-(-2) arrangement, and no
     description of the monodromy by the s_delta alone can be complete."""
-    text = LA.read_text(encoding="utf-8")
+    text = page_text(LA)
     body = _block(text, LEMMA)
     assert "strict" in body
     assert "isotropic" in body

@@ -9,6 +9,8 @@ tags:
 
 # The nodal Enriques moduli program {#sec-nodal-enriques-moduli-program}
 
+The precise source hypotheses and the proved replacements used here are compared in @sec-cited-input-comparison-mechanisms.
+
 The [comparison of hypotheses](#sec-lattice-comparison-hypotheses) relates this chapter’s integral, categorical and geometric comparison problems to their exact source theorems.
 
 ## Setting
@@ -90,6 +92,9 @@ Determine the Baily--Borel boundary, all cusp incidences, dlt models, polarized 
 
 ::: {.question #qst:nodal-family-period-comparison title="The nodal stack and its period presentation"}
 
+
+Research: [research#873](https://github.com/dzackgarza/research/issues/873), [research#871](https://github.com/dzackgarza/research/issues/871).
+
 Compare the family stacks above with families of K3 covers with Enriques involution and with Cayley-lattice-polarized K3 families. Determine the fibres and inertia of the forgetful morphisms, the descent of the cover and its cohomology, and the role of choosing a curve or only its class. Relate these stacks to the period locus of @prop:nodal-enriques-period-locus and its normalization, including points with several nodal curves. A nodal Enriques surface here is smooth and contains a $(-2)$-curve; a surface with an ordinary double point is a different object.
 
 For a chosen hyperplane $v^\perp$, compare the actual universal monodromy with the restriction image
@@ -103,10 +108,16 @@ and, for numerical type $h$, with the corresponding image from $\operatorname{St
 
 ::: {.question #qst:nodal-cusp-incidence title="Integral cusp classification for the correct nodal groups"}
 
+
+Research: [research#873](https://github.com/dzackgarza/research/issues/873), [research#871](https://github.com/dzackgarza/research/issues/871).
+
 For the groups obtained in @qst:nodal-family-period-comparison, classify primitive isotropic lines, planes, and incident flags in $T_{\Nod}$, with integral representatives and stabilizers. Compute every $I^{\perp T_{\Nod}}/I$ and the induced maps to the Enriques boundary. Account for the order-four discriminant summand in @prop:nodal-transcendental-not-two-elementary; the two-elementary Coble calculations do not automatically apply. Distinguish the normalized hyperplane quotient from the image of its boundary in the ambient compactification.
 :::
 
 ::: {.question #qst:nodal-ksba-comparison title="Stable pairs, integral-affine limits, and the nodal closure"}
+
+
+Research: [research#873](https://github.com/dzackgarza/research/issues/873), [research#871](https://github.com/dzackgarza/research/issues/871).
 
 For the degree-two numerical problem, specify the actual nodal locus inside the AEGS family of Enriques stable pairs and construct its reduced closure and normalization. Determine how smooth quasipolarized nodal surfaces, their ADE contractions, and the ample models in [@AEGS25, §2] compare on families. State which data the stable pair remembers and whether its normalization is the compactification of the same moduli problem identified above.
 

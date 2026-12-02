@@ -80,10 +80,5 @@ writing/**/*_files/
 # tracked file that the deck's own `just clean` removes.
 writing/talks/**/*.xdv
 
-# The research statement's build output. `make` writes it beside the source, and
-# the source is the record; the dated PDFs the repository does keep, the
-# dissertation's submitted copy and the Coble paper's builds, are named by date
-# and are not reproduced by any recipe.
-writing/research-statement/ResearchStatement.pdf
 /tmp/
 writing/.book/.releases/

@@ -22,7 +22,7 @@ linked in. Edit the real file under `writing/`; the symlink is only how Quarto r
 
 - **Local preview** — `just docs-preview` serves `writing/.book` at http://localhost:7654/
   with live reload, for the annotation loop below and for tight edit-and-look work. Run
-  it when you want it and stop it when you are done: it is not a service, and `docs-check`
+  it when the owner asks for it and stop it when that work is done: it is not a service, and `docs-check`
   refuses to start while it is running, because the two renders write the same
   intermediate paths and corrupt each other.
 

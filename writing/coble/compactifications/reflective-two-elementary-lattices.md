@@ -465,6 +465,9 @@ The discriminant groups follow from $A_{E_8}=0$, $A_{D_{2m}}\simeq(\ZZ/2)^2$ and
 
 ::: {.question #qst:coble-nonreflective-semifans title="Stable-pair semifans for the families with non-reflective generic Picard lattice"}
 
+
+Research: [research#675](https://github.com/dzackgarza/research/issues/675).
+
 For $n=7$, $n=8$ with $\delta=1$, and $n=9$, the generic invariant/Picard lattice $M$ is respectively $(17,5,1)$, $(18,4,1)$, and $(19,3,1)$ and is non-reflective (@thm:nonreflective-r-plus-a-22). Its reflection chamber still exists; non-reflectivity concerns the index/covolume of its reflection group, not the existence of a chamber.
 
 The cusp lattice is a different object. Put $N=M^{\perp\lkt}$ and, for a primitive isotropic vector $\eta\in N$, put $K_\eta=\eta^{\perp N}/\ZZ\eta$. By @prop:coble-table-cusp-boundary-lattices the actual cusp lattices are $(3,3,1)$; $(2,2,1)$ and $(2,2,0)$; and $\langle2\rangle$, respectively. They are reflective, with finite Coxeter data; $\langle2\rangle$ is rootless and its positive ray gives the cusp fan. Thus the arithmetic replacement for the missing finite diagram of $M$ is already established. Non-reflectivity of $M$ does not imply non-reflectivity of $K_\eta$ or refute a compactification theorem for the period space.

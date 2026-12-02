@@ -13,6 +13,8 @@ notes: |-
 
 # Explicit root vectors and the folded Sterk diagrams {#sec-root-vectors-and-folded-sterk-diagrams}
 
+The precise source hypotheses and the proved replacements used here are compared in @sec-cited-input-comparison-mechanisms.
+
 ## Coordinates
 
 ::: {#not:coordinates-on-l-20-2-0 .notation title="Coordinates on $L_{20,2,0}$" defines="$L_{20,2,0}$; $e,f$; $e',f'$; $\alpha_i$; $\tilde\alpha_i$; $w_i$; $\tilde w_i$"}

@@ -1,0 +1,131 @@
+# Terminology, notation, and standard background {#sec-terminology}
+
+## General conventions {#sec-general-conventions}
+
+The ground field is $\bC$.
+All lattices are free abelian groups of finite rank equipped with a nondegenerate symmetric bilinear form.
+The K3 lattice is $L_{K3}=II_{3,19}\cong U^3\oplus E_8^2$, where $E_8$ is negative definite.
+If $M$ is a lattice, then $M(n)$ denotes the same abelian group with its bilinear form multiplied by $n$.
+The orthogonal group preserving a chosen component of the positive cone is denoted $O^+(M)$.
+
+For an even lattice $M$, its discriminant group and discriminant quadratic form are $A_M=M^*/M$ and $q_M:A_M\too \bQ/2\bZ$.
+
+A primitive embedding is an embedding whose cokernel is torsion free.
+The classification and gluing theory of even $2$-elementary lattices are used in the sense of Nikulin [@Nik80].
+
+## Surface singularities and covers {#sec-surface-terminology}
+
+A **rational double point** or **ADE singularity** is a Du Val surface singularity.
+An **$A_1$-singularity** is analytically $\{xy-z^2=0\}\subset\bA^3$.
+
+The cyclic quotient singularity
+
+\[
+\frac{1}{4}(1,1)
+  =\bA^2_{u,v}/\mu_4,
+\qquad
+\zeta\cdot(u,v)=(\zeta u,\zeta v),
+\]
+
+has quotient group of order $4$ and canonical index $2$.
+Its canonical index-one cover is the $A_1$-singularity $\bA^2/\{\pm1\}$, not the smooth plane.
+The smooth plane is the canonical degree-$4$ quasi-\'etale cover.
+
+A normal surface is $R_1$ and $S_2$.
+In particular, the $\frac{1}{4}(1,1)$-singularity is normal.
+Nonnormal surfaces can nevertheless occur at the KSBA boundary through conductor self-gluings; this phenomenon is logically separate from the local quotient singularity.
+
+The terms **index-one cover**, **reflexive power**, **deminormal**, **semi-log-canonical**, and **divisorially log terminal** are used in the standard MMP sense [@KM98; @Kol23a; @Stacks].
+In particular, an slc pair is tested by requiring the normalized pair with conductor to be log canonical, not klt.
+
+## K3, Enriques, and Coble terminology {#sec-surface-classes}
+
+A K3 surface is a smooth projective surface $X$ with $K_X\sim0$ and $H^1(X,\mathcal O_X)=0$.
+An Enriques surface is a smooth projective surface $Z$ with $2K_Z\sim0$, $K_Z\not\sim0$, and $q(Z)=0$; see [@CD89; @CDL25].
+
+The word **Coble surface** is used in two closely related senses in the literature.
+To remove ambiguity, this report uses the following notation.
+
+::: {.definition #def:singular-coble title="singular Coble quotient" defines="singular Coble quotient"}
+A *singular Coble quotient* is a normal rational surface $V^\sharp$ obtained as the quotient of a K3 surface $X^\sharp$ with one $A_1$-singularity by a nonsymplectic involution that fixes the singular point and is otherwise free in codimension one.
+The quotient has one singularity of type $\frac{1}{4}(1,1)$.
+:::
+
+::: {.definition #def:resolved-coble title="resolved Coble surface" defines="resolved Coble surface; $\wV$"}
+The *resolved Coble surface* (@def:coble-surface) $\wV$ is the minimal resolution (@def:minimal-resolution-of-surface-singularity) of $V^\sharp$.
+It is a smooth rational surface satisfying
+
+\[
+|-K_{\wV}|=\varnothing,
+\qquad
+|-2K_{\wV}|\ne\varnothing
+\]
+
+on the classical one-node locus.
+:::
+
+The smooth one-boundary Coble class and the classical locus are distinct: in the terminology of @rmk:coble-class-smooth-antinbicanonical, the latter consists of those surfaces admitting a plane presentation by ten distinct nodes. That additional condition is not part of the preceding singular-quotient definition.
+The singular quotient is the natural $K$-trivial object for the small-coefficient KSBA problem.
+
+## Polarizations {#sec-polarization-terminology}
+
+A **quasipolarization** is a nef and big line bundle.
+A polarization is ample.
+In the Coble setting, the natural class on $\wV$ is orthogonal to the anti-bicanonical $(-4)$-curve and is therefore not ample.
+It becomes ample after contracting the complete null locus.
+
+## Period domains and Heegner divisors {#sec-period-terminology}
+
+For a lattice $T$ of signature $(2,n)$, a connected type-IV domain is
+
+\[
+\bD(T)
+ =\left\{
+ [\omega]\in\bP(T\otimes_\ZZ\bC)
+ : (\omega,\omega)=0,
+   (\omega,\overline\omega)>0
+ \right\}^{+}.
+\]
+
+If $\Gamma\subset O^+(T)$ is arithmetic, the quotient $\Gamma\backslash\bD(T)$ is a quasi-projective orthogonal modular variety.
+For a negative vector $r\in T$, the image of $\bD(T)\intersect r^\perp$ is a **Heegner divisor** or arrangement divisor.
+See [@BB66; @Loo02] for the compactification theory and [@Nik80; @Nam85] for the relevant Enriques lattice geometry.
+
+A primitive isotropic line in $T$ determines a zero-dimensional Baily--Borel boundary component, called a **$0$-cusp**. A primitive isotropic plane determines a one-dimensional boundary component, called a **$1$-cusp**. The arithmetic orbit, not merely the rational isotropic subspace, is part of the cusp datum.
+
+## Reflection theory {#sec-reflection-terminology}
+
+Let $M$ be hyperbolic.
+For a negative vector $r\in M$, the reflection is
+
+\[
+w_r(x)=x-\frac{2(x,r)}{r^2}r.
+\]
+
+The vector $r$ is a **root** if $w_r\in O(M)$; equivalently, $2\divisibility(r)\in r^2\bZ$.
+
+A **Coxeter chamber** is a fundamental chamber for a reflection group acting on the positive cone.
+Its codimension-one walls are perpendicular to simple roots.
+A maximal parabolic subdiagram determines an isotropic ray and hence a Type II direction.
+An elliptic subdiagram determines a Type III cone.
+The terminology and algorithms are those of Vinberg [@Vin72; @Vin75].
+
+## Degenerations and integral-affine structures {#sec-degeneration-terminology}
+
+A **Kulikov model** is a semistable $K$-trivial model of a degeneration of K3 surfaces [@Kul77; @PP81].
+Type II degenerations have dual complex a segment; Type III degenerations have dual complex a $2$-sphere.
+Type III dual complexes carry canonical integral-affine structures with singularities [@Eng18; @EF21; @GHK15a].
+
+A **divisor model** is a Kulikov or dlt model carrying a nef extension of the distinguished divisor.
+Its integral-affine polarization is a weighted balanced graph on the dual complex [@ABE22; @AE22].
+A **visible curve** is a curve class represented by a path joining affine singularities with parallel monodromy.
+Collapsing such a path can merge two $I_1$ affine singularities into an $I_2$ singularity.
+
+## KSBA and semitoroidal compactifications {#sec-compactification-terminology}
+
+A KSBA stable pair $(X,B)$ is a projective deminormal pair such that $(X,B)$ is slc and $K_X+B$ is ample and $\bQ$-Cartier [@Kol23a].
+For small-coefficient polarized Calabi--Yau pairs, boundedness and independence of sufficiently small $\epsilon$ are used in the form of [@KX20; @Bir23].
+
+A toroidal compactification is defined by compatible rational polyhedral fans at the rational boundary components.
+A semitoroidal compactification is defined by compatible semifans; cones may have infinitely many rational generators [@Loo02; @AE23].
+A generalized Coxeter semifan is obtained from a Coxeter fan by removing the walls generated entirely by roots that do not occur in the stable-pair combinatorics [@AET23; @AEGS25].

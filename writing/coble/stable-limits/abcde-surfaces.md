@@ -113,6 +113,9 @@ involution cannot have a boundary component in its ramification locus
 
 ::: {.question #qst:abcde-two-covers title="Hypotheses and boundary data for the index-one and index-two quotients"}
 
+
+Research: [research#875](https://github.com/dzackgarza/research/issues/875).
+
 Let $(X,D,\sigma)$ be an anticanonical ADE involution pair
 (@def:dlt-involution-pair), with ramification divisor $R$, and let
 $\eta$ be a distinct commuting involution preserving $D$ and acting

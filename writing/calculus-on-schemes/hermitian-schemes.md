@@ -1,0 +1,205 @@
+# Hermitian schemes {#sec-calculus-hermitian-schemes}
+
+The scheme $X$, its complexification $X_{\mathbb C}$ and the maps $\pi$, $\tau$ are as in @conv:calculus-complex-setting.
+
+## Sesquilinear pairings {#sec-calculus-sesquilinear}
+
+::: {.definition #def:calculus-sesquilinear title="Sesquilinear pairings" defines="sesquilinear pairing"}
+Let $(X,J)$ be an almost complex scheme (@def:calculus-module-complex-structure) and let $H$ be an $\mathcal O_X$-module. A *sesquilinear pairing* on $H$ is a morphism
+$$
+h\in\operatorname{Hom}_{\mathcal O_X}(H\otimes_{\mathcal O_X}\overline H,\mathcal O_X).
+$$
+Here $\overline H$ is the conjugate of @def:calculus-conjugate, for $H$ a complex $\mathcal O_X$-module or an $\mathcal O_{X_{\mathbb C}}$-module. The Hermitian metrics of @def:calculus-hermitian-metric are the pairings of this form on an $\mathcal O_{X_{\mathbb C}}$-module that are linear over $\mathcal O_{X_{\mathbb C}}$ with values in $\mathcal O_{X_{\mathbb C}}$.
+:::
+
+::: {.definition #def:calculus-flat-sesquilinear title="Flat sesquilinear pairings" defines="flat sesquilinear pairing"}
+Let $(X,J)$ be an almost complex scheme and $(H,\nabla)$ a flat $\mathcal O_X$-module (@def:calculus-flat). A sesquilinear pairing $h$ (@def:calculus-sesquilinear) is *flat* if
+$$
+d(h(a,\overline b))=h(\nabla a,\overline b)+h(a,\overline{\nabla b}).
+$$
+Let $h$ be linear over $\mathcal O_{X_{\mathbb C}}$ with values in $\mathcal O_{X_{\mathbb C}}$, and extend it to forms by $h(\alpha\otimes a,\overline b):=\alpha.h(a,\overline b)$ and $h(a,\overline{\beta\otimes b}):=\overline\beta.h(a,\overline b)$. Then the condition is equivalent to
+
+\begin{align*}
+\partial(h(a,\overline b))&=h(\partial^Ha,\overline b)+h(a,\overline{\bar\partial^Hb}),\\
+\bar\partial(h(a,\overline b))&=h(\bar\partial^Ha,\overline b)+h(a,\overline{\partial^Hb}),
+\end{align*}
+
+where $\partial^H=\nabla^{1,0}$ and $\bar\partial^H=\nabla^{0,1}$ (@rmk:calculus-compatible-holomorphic). The two lines are the components of the first equation in $\Omega^{1,0}_{X_{\mathbb C}}$ and $\Omega^{0,1}_{X_{\mathbb C}}$, because conjugation exchanges the two types (@rmk:calculus-types).
+:::
+
+## Hermitian modules and Hermitian metrics {#sec-calculus-hermitian-modules}
+
+::: {.definition #def:calculus-hermitian-module title="Hermitian modules" defines="Hermitian pairing on a complex $\mathcal O_X$-module; Hermitian $\mathcal O_X$-module"}
+Let $(X,J)$ be an almost complex scheme and $(E,J^E)$ a complex $\mathcal O_X$-module (@def:calculus-module-complex-structure). A pairing
+$$
+h\in\operatorname{Hom}_{\mathcal O_X}(E\otimes_{\mathcal O_X}E,\mathcal O_X)
+$$
+is *Hermitian* if $h$ is a positive-definite symmetric bilinear form (@def:calculus-real-positivity) and is compatible with $J^E$ in the following sense:
+$$
+h(s,t)=h(J^E(s),J^E(t))\qquad\forall s,t\in E.
+$$
+We call the tuple $(E,J^E,h)$ a *Hermitian $\mathcal O_X$-module*.
+:::
+
+::: {.definition #def:calculus-hermitian-metric title="Hermitian metrics" defines="Hermitian metric on an $\mathcal O_{X_{\mathbb C}}$-module; Hermitian $\mathcal O_{X_{\mathbb C}}$-module"}
+Let $E$ be an $\mathcal O_{X_{\mathbb C}}$-module. A pairing
+$$
+h\in\operatorname{Hom}_{\mathcal O_{X_{\mathbb C}}}(E\otimes_{\mathcal O_{X_{\mathbb C}}}\overline E,\mathcal O_{X_{\mathbb C}})
+$$
+is *Hermitian* if it is positive definite and $h_1\colon E\to\operatorname{Hom}_{\mathcal O_{X_{\mathbb C}}}(\overline E,\mathcal O_{X_{\mathbb C}})$ agrees with the pullback of $h_2\colon\overline E\to\operatorname{Hom}_{\mathcal O_{X_{\mathbb C}}}(E,\mathcal O_{X_{\mathbb C}})$ along $\tau$ [@HK24, Definitions 7.2 and 7.3]. Here $h_1$ and $h_2$ are as in @def:calculus-real-positivity, and $h$ is *positive definite* if, at each $\mathbb R$-point $p$ of $X$, regarded as a point of $X_{\mathbb C}$ fixed by $\tau$, the Hermitian form $p^*h$ on the $\mathbb C$-module $p^*E$ is positive definite.
+
+We call $h$ a *Hermitian metric on $E$*, and call the tuple $(E,h)$ a *Hermitian $\mathcal O_{X_{\mathbb C}}$-module*.
+:::
+
+::: {.remark #rmk:calculus-hermitian-three title="Three ways to specify a Hermitian metric"}
+There are three equivalent ways to specify a Hermitian metric on an almost complex scheme $(X,J)$:
+
+- A positive definite Hermitian structure, satisfying
+    - $h(u,v)=\overline{h(v,u)}$,
+    - $h(J(u),v)=i\,h(u,v)$,
+    - $h(v,v)>0$ for $v\neq0$.
+- A Riemannian metric compatible with $J$:
+    - $g(u,v)=g(v,u)$,
+    - $g(J(u),J(v))=g(u,v)$,
+    - $g(v,v)>0$ for $v\neq0$.
+- A symplectic form compatible with $J$ which is positive-definite with respect to $J$:
+    - $\omega(u,v)=-\omega(v,u)$,
+    - $\omega(J(u),J(v))=\omega(u,v)$,
+    - $\omega(v,J(v))>0$ for $v\neq0$.
+
+The three are related by $h=g-i\omega$, as in @rmk:calculus-hermitian-riemannian-symplectic.
+:::
+
+::: {.proposition #prop:calculus-hermitian-complexification title="The complexified form of a Hermitian $\mathcal O_X$-module"}
+Let $(E,J^E,h)$ be a Hermitian $\mathcal O_X$-module (@def:calculus-hermitian-module). The complexified form
+
+\begin{align*}
+\pi^*h\colon\pi^*E\otimes_{\mathcal O_{X_{\mathbb C}}}\pi^*E&\to\mathcal O_{X_{\mathbb C}}\\
+s\otimes t&\mapsto\pi^*h(s^{1,0},t^{0,1}),
+\end{align*}
+
+which for $s,t\in E$ has the value $\tfrac12(h(s,t)+i.h(s,J(t)))$, defines a Hermitian $\mathcal O_{X_{\mathbb C}}$-module (@def:calculus-hermitian-metric): the pairing
+$$
+h_{\mathbb C}\colon E^{1,0}\otimes_{\mathcal O_{X_{\mathbb C}}}\overline{E^{1,0}}\to\mathcal O_{X_{\mathbb C}},\qquad a\otimes\overline b\mapsto\pi^*h(a,\tau^*b),
+$$
+is a Hermitian metric on $E^{1,0}$ (@rmk:calculus-eigensheaves). Under $\eta\colon E_J\to E^{1,0}$ it is the Hermitian metric $s\otimes\overline t\mapsto\tfrac12(h(s,t)+i.h(s,J(t)))$ on $E_J$.
+:::
+
+::: {.proof}
+For $s,t\in E$, $s^{1,0}=\tfrac12(s-i.J(s))$ and $t^{0,1}=\tfrac12(t+i.J(t))$, so
+$$
+\pi^*h(s^{1,0},t^{0,1})=\tfrac14\bigl(h(s,t)+h(J(s),J(t))+i.h(s,J(t))-i.h(J(s),t)\bigr).
+$$
+Compatibility gives $h(J(s),J(t))=h(s,t)$ and $h(J(s),t)=h(J^2(s),J(t))=-h(s,J(t))$, which is the stated value.
+
+The map $\overline b\mapsto\tau^*b$ is an isomorphism (@def:isomorphism-of-objects) of $\mathcal O_{X_{\mathbb C}}$-modules $\overline{E^{1,0}}\to E^{0,1}$, so $h_{\mathbb C}$ is linear over $\mathcal O_{X_{\mathbb C}}$. Since $\pi^*h$ is the $\mathbb C$-bilinear extension of the symmetric form $h$, $\overline{\pi^*h(b,\tau^*a)}=\pi^*h(\tau^*b,a)=\pi^*h(a,\tau^*b)$, which is the condition $h_1=\tau^*h_2$ (@rmk:calculus-hermitian-pullback). For $s\in E$, $h(s,J(s))=h(J(s),J^2(s))=-h(s,J(s))$, so $h_{\mathbb C}(\eta(s)\otimes\overline{\eta(s)})=\tfrac12h(s,s)$, which is positive at each point where $s$ is not zero in the fiber. $\square$
+:::
+
+::: {.remark #rmk:calculus-hermitian-pullback title="The pullback of $h_2$ along $\tau$"}
+The pullback of $h_2$ along $\tau$ (@def:calculus-hermitian-metric) is given by
+
+\begin{align*}
+\tau^*h_2
+&\in\tau^*\operatorname{Hom}_{\mathcal O_{X_{\mathbb C}}}(\overline E,\operatorname{Hom}_{\mathcal O_{X_{\mathbb C}}}(E,\mathcal O_{X_{\mathbb C}}))\\
+&\cong\operatorname{Hom}_{\mathcal O_{X_{\mathbb C}}}(\tau^*\overline E,\tau^*\operatorname{Hom}_{\mathcal O_{X_{\mathbb C}}}(E,\mathcal O_{X_{\mathbb C}}))\\
+&\cong\operatorname{Hom}_{\tau^*\mathcal O_{X_{\mathbb C}}}(E,\operatorname{Hom}_{\mathcal O_{X_{\mathbb C}}}(\tau^*E,\tau^*\mathcal O_{X_{\mathbb C}}))\\
+&\cong\operatorname{Hom}_{\mathcal O_{X_{\mathbb C}}}(E,\operatorname{Hom}_{\mathcal O_{X_{\mathbb C}}}(\overline E,\mathcal O_{X_{\mathbb C}})),
+\end{align*}
+
+where we've used that $\tau^*\mathcal O_{X_{\mathbb C}}=\tau^*\pi^*\mathcal O_X=\pi^*\mathcal O_X=\mathcal O_{X_{\mathbb C}}$, since $\pi\circ\tau=\pi$, and for any $\mathcal O_{X_{\mathbb C}}$-modules $A,B$, we have $\tau^*\operatorname{Hom}_{\mathcal O_{X_{\mathbb C}}}(A,B)\cong\operatorname{Hom}_{\mathcal O_{X_{\mathbb C}}}(\tau^*A,\tau^*B)$.
+
+Concretely, the condition $h_1=\tau^*h_2$ enforces
+$$
+h(s\otimes t)=\tau_{\mathcal O_{X_{\mathbb C}}}(h(\tau_E^{-1}(t)\otimes\tau_E(s)))\qquad\forall s\in E_J,\ t\in\overline{E_J},
+$$
+with $\tau_E$ as in @def:calculus-conjugate, which on fibers reduces to the well-known identity for Hermitian forms
+$$
+h(s,\overline t)=\overline{h(t,\overline s)}\qquad\forall s\in E,\ \overline t\in\overline E.
+$$
+Similarly, the positive definite condition enforces $h(s,\overline s)>0$ for all nonzero $s$ in a fiber of $E_J$. Thus $h$ induces a Hermitian form on each fiber
+$$
+h_x\colon E(x)\otimes_{\kappa(x)}\overline{E(x)}\to\kappa(x)
+$$
+for all closed points $x\in X_{\mathbb C}$.
+:::
+
+## Hermitian connections {#sec-calculus-hermitian-connections}
+
+::: {.definition #def:calculus-hermitian-connection title="Hermitian connections" defines="Hermitian connection"}
+Let $(E,J^E,h)$ be a Hermitian $\mathcal O_X$-module (@def:calculus-hermitian-module) over an almost complex scheme $(X,J)$. A connection (@def:calculus-connection) $\nabla$ on $E$ is a *Hermitian connection* if it is compatible with $h$ (@def:calculus-metric-connection), i.e. if
+$$
+\tilde\nabla(h)=0.
+$$
+:::
+
+::: {.remark #rmk:calculus-chern-connection title="The Chern connection" defines="Chern connection; $\nabla_{Ch}$"}
+Let $(E,\bar\partial_E)$ be a holomorphic vector bundle with Hermitian metric $h$. Then there is a unique connection $\nabla_{Ch}$ on $E$, the *Chern connection*, which is a Hermitian connection (@def:calculus-hermitian-connection), so $\tilde\nabla_{Ch}(h)=0$, and is compatible with the holomorphic structure on $E$ (@rmk:calculus-compatible-holomorphic), i.e. $\nabla_{Ch}^{0,1}=\bar\partial_E$ [@Huy05, Proposition 4.2.14].
+:::
+
+## Hermitian schemes {#sec-calculus-hermitian-metrics-on-schemes}
+
+::: {.definition #def:calculus-almost-hermitian title="Hermitian schemes" defines="Hermitian metric on a scheme; almost Hermitian scheme; Hermitian scheme"}
+Let $(X,J)$ be an almost complex scheme (@def:calculus-module-complex-structure). A *Hermitian metric on $X$* is a Hermitian metric $h$ (@def:calculus-hermitian-metric) on the $\mathcal O_{X_{\mathbb C}}$-module $E=\mathcal T^{1,0}_{X_{\mathbb C}}$ (@rmk:calculus-types). The triple $(X,h,J)$ is an *almost Hermitian scheme*, and if $J$ is integrable (@def:calculus-integrable), we say $X$ is a *Hermitian scheme*.
+:::
+
+::: {.definition #def:calculus-symplectic title="Symplectic forms and symplectic schemes" defines="symplectic form on an $\mathcal O_X$-module; closed $2$-form on a scheme; underlying $2$-form; symplectic form on a scheme; symplectic scheme"}
+Let $E$ be an $\mathcal O_X$-module. A *symplectic form* on $E$ is a skew-symmetric bilinear form
+$$
+\omega\in\operatorname{Hom}_{\mathcal O_X}(E\wedge E,\mathcal O_X)
+$$
+which induces a nondegenerate form on the fiber $E(x)$ for all closed points $x\in X$, as in @def:calculus-metric-module.
+
+A *closed $2$-form on $X$* is a class
+$$
+\omega\in H^2(X,\sigma_{\geq2}\Omega^\bullet_X),
+$$
+where $\sigma_{\geq2}\Omega^\bullet_X$ is the truncation $\Omega^2_X\xrightarrow{d}\Omega^3_X\xrightarrow{d}\cdots$ of the de Rham complex (@def:calculus-de-rham), with $\Omega^2_X$ in degree $2$ [@stacks-0118, Section 12.15; @stacks-0FM8, Definition 50.7.1]. The *underlying $2$-form* of $\omega$ is its image under the map
+$$
+H^2(X,\sigma_{\geq2}\Omega^\bullet_X)\to H^0(X,\Omega^2_X)
+$$
+induced by the quotient $\sigma_{\geq2}\Omega^\bullet_X\to\Omega^2_X[-2]$ by $\sigma_{\geq3}\Omega^\bullet_X$.
+
+A *symplectic form on $X$* is a closed $2$-form $\omega$ on $X$ whose underlying $2$-form is nondegenerate: the map $\omega_1\colon\mathcal T_X\to\Omega_X$, $v\mapsto\omega(v,-)$, is an isomorphism (@def:isomorphism-of-objects). Then $(X,\omega)$ is a *symplectic scheme*. This is the case $n=0$ of an $n$-shifted symplectic structure [@PTVV11, Definition 1.18]; the classical form of the definition is in @rmk:calculus-symplectic-classical.
+:::
+
+::: {.remark #rmk:calculus-symplectic-classical title="Closed $2$-forms, the condition $d\omega=0$, and shifted symplectic structures"}
+The complex $\sigma_{\geq2}\Omega^\bullet_X$ is zero in degrees less than $2$, and its cohomology sheaf in degree $2$ is $\Omega^{2,cl}_X:=\ker(d\colon\Omega^2_X\to\Omega^3_X)$. Hence
+$$
+H^2(X,\sigma_{\geq2}\Omega^\bullet_X)=H^0(X,\Omega^{2,cl}_X),
+$$
+and the map to the underlying $2$-form is the inclusion of the $2$-forms $\omega\in\Omega^2_X$ with $d\omega=0$. A symplectic form on $X$ (@def:calculus-symplectic) is thus a $2$-form $\omega$ such that
+
+1. $d\omega=0$, and
+2. $\omega_1\colon\mathcal T_X\to\Omega_X$ is an isomorphism.
+
+Condition (2) holds if and only if $\omega$ is a symplectic form on the $\mathcal O_X$-module $\mathcal T_X$ (@prop:calculus-metric-perfect). For a smooth scheme this is the symplectic form of [@PTVV11, Introduction], and for a smooth manifold it is the symplectic form of [@Huy05, Exercise 3.1.13].
+
+The definition is stated with $\sigma_{\geq2}\Omega^\bullet_X$ because this is the form that generalizes. Let $k$ be a noetherian ring of residual characteristic zero, let $F$ be a derived Artin stack that is locally of finite presentation over $k$, and let $n\in\mathbb Z$. There is a space $\mathcal A^{2,cl}(F,n)$ of closed $2$-forms of degree $n$ on $F$, with a map to the space $\mathcal A^2(F,n)$ of $2$-forms of degree $n$ [@PTVV11, Definitions 1.8 and 1.12]. For $F=\operatorname{Spec}A$ affine, the homotopy fiber of this map at a $2$-form is its space of keys [@PTVV11, Definition 1.10]. The map is in general not the inclusion of a union of connected components, so a closed $2$-form is a $2$-form together with a key, and "closed" is not a property of a $2$-form. An *$n$-shifted symplectic structure* on $F$ is a closed $2$-form of degree $n$ whose underlying $2$-form induces an isomorphism $T_F\to L_F[n]$ from the dual of the cotangent complex $L_F$ to its shift [@PTVV11, Definition 1.18]. For a smooth scheme $X$ over $k$,
+$$
+\mathcal A^{2,cl}(X,n)\simeq|R\Gamma(X,\Omega^{\geq2}_{X/k})[n]|,
+$$
+with $\Omega^2_{X/k}$ in degree $0$. So $\mathcal A^{2,cl}(X,0)$ is the discrete set $H^0(X,\Omega^{2,cl}_{X/k})$, and the key of a $2$-form with $d\omega=0$ is unique [@PTVV11, §1.2, "Smooth schemes"]. For this $X$, $L_X=\Omega_{X/k}$ and $T_X=\mathcal T_{X/k}$ are finite locally free sheaves in degree $0$, so an isomorphism $T_X\to L_X[n]$ with $n\neq0$ exists only where both are zero. Hence a smooth scheme of positive dimension at each point has no $n$-shifted symplectic structure for $n\neq0$ [@PTVV11, Introduction].
+:::
+
+::: {.remark #rmk:calculus-hermitian-riemannian-symplectic title="The Riemannian metric and the Kähler form of an almost Hermitian scheme" defines="Kähler form; $\omega$ of an almost Hermitian scheme"}
+Suppose $(X,g,J)$ is a Riemannian scheme (@def:calculus-metric-module) with an almost complex structure. If $g$ is compatible with $J$ (@rmk:calculus-hermitian-three), then one can define a symplectic form on $\mathcal T_X$ (@def:calculus-symplectic), the associated *Kähler form*,
+$$
+\omega(u,v):=g(J(u),v),
+$$
+which recovers $g(u,v)=\omega(u,J(v))$. This induces a Hermitian form on $\mathcal T_X$
+$$
+h(u,v):=g(u,v)-i\omega(u,v)=g(u,v)-i\,g(J(u),v)=g(u,v)+i\,g(u,J(v)),
+$$
+which are related by
+$$
+g=\operatorname{Re}(h)=\tfrac12(h+\overline h),\qquad\omega=-\operatorname{Im}(h)=\tfrac i2(h-\overline h),
+$$
+and all of $g,\omega,h$ are compatible with $J$. Thus this determines an almost Hermitian scheme $(X,h,J)$ (@def:calculus-almost-hermitian): under $\eta\colon(\mathcal T_X,J)\to\mathcal T^{1,0}_{X_{\mathbb C}}$ (@rmk:calculus-eigensheaves), $h$ is a Hermitian metric on $\mathcal T^{1,0}_{X_{\mathbb C}}$, twice the metric of @prop:calculus-hermitian-complexification.
+
+Conversely, given an almost Hermitian scheme $(X,h,J)$, write $h(u,v):=h(\eta(u)\otimes\overline{\eta(v)})$ for $u,v\in\mathcal T_X$. One can define a compatible Riemannian metric $g=\operatorname{Re}(h)$ and a compatible nondegenerate $(1,1)$-form $\omega=-\operatorname{Im}(h)$. Thus $(X,h,J)$ gives rise to a Riemannian scheme $(X,g)$ with Levi-Civita connection $\nabla_{LC}$ (@thm:calculus-levi-civita), as well as a symplectic form $\omega$ on $\mathcal T_X$. The pair $(X,\omega)$ is a symplectic scheme (@def:calculus-symplectic) if and only if $d\omega=0$ (@rmk:calculus-symplectic-classical), that is, if and only if $(X,h,J)$ is almost Kähler (@def:calculus-kahler).
+
+Finally, any almost complex scheme $(X,J)$ with a positive definite symmetric Riemannian metric $g$ admits a metric $\tilde g$ which is compatible with $J$ by averaging:
+$$
+\tilde g(u,v):=\tfrac12(g(u,v)+g(J(u),J(v))).
+$$
+:::

@@ -91,6 +91,7 @@ if (
 
 LINKED_PARTS = (
     "index.md",
+    "calculus-on-schemes",
     "category-theory",
     "coble",
     "data",

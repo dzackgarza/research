@@ -49,8 +49,22 @@ book:
     - part: Reference
       chapters:
         - category-theory/references/Mathematical-Sources.md
-    - calculus-on-schemes.md
-    - symmetric-spaces-and-period-domains.md
+    - preliminary-notions.md
+    - part: calculus-on-schemes/index.md
+      chapters:
+        - calculus-on-schemes/differentials-and-connections.md
+        - calculus-on-schemes/metrics.md
+        - calculus-on-schemes/complex-schemes.md
+        - calculus-on-schemes/holomorphic-modules.md
+        - calculus-on-schemes/hermitian-schemes.md
+        - calculus-on-schemes/kahler-schemes.md
+        - calculus-on-schemes/manifolds.md
+    - part: symmetric-spaces-and-period-domains/index.md
+      chapters:
+        - symmetric-spaces-and-period-domains/classical-groups-and-symmetric-spaces.md
+        - symmetric-spaces-and-period-domains/hermitian-symmetric-domains.md
+        - symmetric-spaces-and-period-domains/hodge-structures-and-orthogonal-period-domains.md
+        - symmetric-spaces-and-period-domains/arithmetic-quotients-and-boundary-components.md
     - modular-forms-and-hecke-operators.md
     - part: coble/index.md
       chapters:
@@ -73,7 +87,8 @@ book:
         - lattice-theory/local/two-adic-lattices.md
         - lattice-theory/arithmetic/levels-and-characters.md
         - lattice-theory/embeddings-and-overlattices.md
-        - lattice-theory/comparison-hypotheses.md
+      - lattice-theory/comparison-hypotheses.md
+        - lattice-theory/unimodular-splittings-and-isotropic-orbits.md
         - lattice-theory/embeddings/orthogonal-complements.md
         - lattice-theory/Isometries-and-Arithmetic-Invariants.md
         - lattice-theory/reflections.md
@@ -106,7 +121,14 @@ book:
       chapters:
         - coble/lattices-and-moduli/special-lattices.md
         - coble/lattices-and-moduli/discriminant-orbits-of-the-coble-lattice.md
-        - coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group.md
+        - coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group/the-heegner-line.md
+        - coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group/the-sign-involution.md
+        - coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group/the-one-node-direct-projective-construction.md
+        - coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group/comparison-of-the-arithmetic-groups.md
+        - coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group/integral-cusp-lifting.md
+        - coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group/generators-of-the-level-two-kernel.md
+        - coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group/cusps-and-flag-incidence-of-the-stable-quotient.md
+        - coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group/the-reflective-set-of-the-stable-group.md
         - coble/lattices-and-moduli/integral-line-and-plane-lifting.md
         - coble/lattices-and-moduli/coble-lattice-table.md
         - coble/lattices-and-moduli/nodal-enriques-lattices.md
@@ -115,8 +137,18 @@ book:
         - coble/lattices-and-moduli/local-systems-of-lattices-and-monodromy.md
         - coble/lattices-and-moduli/k3-periods-and-monodromy.md
         - coble/lattices-and-moduli/coble-moduli-basics.md
-        - coble/lattices-and-moduli/moduli-construction.md
-        - coble/lattices-and-moduli/lattices.md
+        - coble/lattices-and-moduli/moduli-construction/constructions-of-the-moduli-space.md
+        - coble/lattices-and-moduli/moduli-construction/the-two-coble-families.md
+        - coble/lattices-and-moduli/moduli-construction/the-moduli-functor.md
+        - coble/lattices-and-moduli/moduli-construction/the-classical-substack.md
+        - coble/lattices-and-moduli/moduli-construction/the-family-of-unpolarized-coble-surfaces.md
+        - coble/lattices-and-moduli/moduli-construction/the-family-of-degree-two-polarized-coble-surfaces.md
+        - coble/lattices-and-moduli/moduli-construction/quotient-stack-presentations-and-monodromy.md
+        - coble/lattices-and-moduli/lattices/period-domain-embeddings.md
+        - coble/lattices-and-moduli/lattices/local-systems-on-quotient-stacks.md
+        - coble/lattices-and-moduli/lattices/monodromy-groups.md
+        - coble/lattices-and-moduli/lattices/restricted-stabilizers-and-normalization.md
+        - coble/lattices-and-moduli/lattices/cusps-of-the-degree-two-enriques-quotient.md
         - coble/lattices-and-moduli/marked-coble-covers-and-the-period-map.md
     - part: Reflection groups and compactifications
       chapters:
@@ -126,6 +158,7 @@ book:
         - coble/compactifications/hyperbolic-coxeter-polytopes.md
         - coble/compactifications/reflective-two-elementary-lattices.md
         - coble/compactifications/toroidal-and-semitoroidal.md
+        - coble/compactifications/recognizable-divisors.md
         - coble/compactifications/scattone-cusp-method.md
         - coble/compactifications/reflection-data-and-replacements.md
     - part: Degenerations
@@ -178,6 +211,19 @@ book:
         - coble/adjacent-programs/nodal-enriques-moduli-program.md
         - coble/adjacent-programs/halphen-index-2-moduli-program.md
         - coble/heegner-report/coble-heegner-research-report.md
+        - coble/heegner-report/coble-heegner-research-report/terminology-notation-and-standard-background.md
+        - coble/heegner-report/coble-heegner-research-report/the-aegs-framework.md
+        - coble/heegner-report/coble-heegner-research-report/direct-coble-geometry.md
+        - coble/heegner-report/coble-heegner-research-report/coble-lattice-conventions.md
+        - coble/heegner-report/coble-heegner-research-report/the-resolved-surface-and-the-stable-divisor.md
+        - coble/heegner-report/coble-heegner-research-report/direct-moduli-functors-arithmetic-groups-and-period-spaces.md
+        - coble/heegner-report/coble-heegner-research-report/baily-borel-boundary-and-integral-cusp-problems.md
+        - coble/heegner-report/coble-heegner-research-report/reflection-theory-and-coxeter-data.md
+        - coble/heegner-report/coble-heegner-research-report/integral-affine-structures-dlt-quotients-and-stable-models.md
+        - coble/heegner-report/coble-heegner-research-report/fans-semifans-and-semitoroidal-compactifications.md
+        - coble/heegner-report/coble-heegner-research-report/the-ksba-moduli-space-and-the-two-target-theorems.md
+        - coble/heegner-report/coble-heegner-research-report/proof-strategies-and-research-programs.md
+        - coble/heegner-report/coble-heegner-research-report/restriction-of-a-generalized-coxeter-semifan.md
     - part: Reference
       chapters:
         - coble/appendix-reference/adjunction-and-ramification-formulae.md

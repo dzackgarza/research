@@ -44,6 +44,9 @@ Let $T,L$ be nondegenerate integral lattices. Write $E(T,L)$ for the primitive i
 
 ::: {.question #qst:relative-embedding-class-number title="How many global embedding classes lie in one local genus?"}
 
+
+Research: [research#660](https://github.com/dzackgarza/research/issues/660).
+
 Take $T=\langle n\rangle$ with its specified generator, $n\ne0$, and let $L$ be indefinite. For a realizable tuple $\xi$ of local orbits in @def:primitive-representation-genus, what formula computes $h_L(\xi)$?
 $$
 h_L(\xi)=\#\lambda^{-1}(\xi),\qquad
@@ -68,6 +71,9 @@ For a tuple $\xi$ in its image put $h_{L,\Gamma}(\xi)=\#\lambda_\Gamma^{-1}(\xi)
 
 ::: {.question #qst:embedding-orbits-arithmetic-subgroup title="How many embedding classes have the same local orbits under the closures of the chosen group?"}
 
+
+Research: [research#660](https://github.com/dzackgarza/research/issues/660).
+
 For $T=\langle n\rangle$ with a specified generator and $n\ne0$, how does one compute the fibre cardinality $h_{L,\Gamma}(\xi)$ of @def:localization-embedding-orbits? Which primes and congruence conditions suffice to recognize $\xi$? Within a full-group orbit $G j$, the $\Gamma$-orbits are indexed by
 $$
 \Gamma\backslash G/G_j,\qquad G_j=\{g\in G:gj=j\}.
@@ -78,6 +84,9 @@ Indeed $\Gamma g j=\Gamma g'j$ precisely when $g'\in\Gamma gG_j$. Which of these
 ## Mass and the enumeration of primitive vectors
 
 ::: {.question #qst:primitive-orbit-mass title="When does a mass formula certify that a list of primitive vectors represents every orbit?"}
+
+
+Research: [research#660](https://github.com/dzackgarza/research/issues/660).
 
 For $n\ne0$, let $X_n^{\rm prim}(L)$ consist of the primitive $x\in L$ with $(x,x)=n$. Suppose $\Gamma\leq\Orth(L)$ has finitely many orbits on this set and each stabilizer $\Gamma_x$ is finite. The action groupoid has cardinality (@def:groupoid-cardinality)
 $$

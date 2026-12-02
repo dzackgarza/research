@@ -20,12 +20,14 @@ from __future__ import annotations
 import pathlib
 import re
 
-ROOT = pathlib.Path(__file__).resolve().parents[2]
-LATTICES = ROOT / "writing/coble/lattices-and-moduli/lattices.md"
+from book_pages import page_text
 
-OQ = 46998591897600              # |O(q_{T_Co})| = 2^21 3^5 5^2 7 17 31
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+LATTICES = ROOT / "writing/coble/lattices-and-moduli/lattices"
+
+OQ = 46998591897600
 TEN_FACTORIAL = 3628800
-INDEX_SEXTIC = 12951552          # 2^13 3 17 31
+INDEX_SEXTIC = 12951552
 
 
 def test_the_arithmetic_of_the_two_indices():
@@ -44,19 +46,16 @@ def _blocks(text: str) -> dict[str, str]:
 
 
 def test_the_sextic_identification_is_a_proved_statement():
-    text = LATTICES.read_text(encoding="utf-8")
+    text = page_text(LATTICES)
     blocks = _blocks(text)
     assert "thm:gamma-co-sextic-group" in blocks, sorted(k for k in blocks if "sextic" in k)
     body = blocks["thm:gamma-co-sextic-group"]
     assert "\\Gamma_{10A_1}" in body
     assert "\\bar\\rho^{-1}(\\Theta)" in body
     assert "\\widetilde\\Orth^+(T_\\Co)" in body
-    # the two indices, as displays
     assert "10!" in body
     assert "12\\,951\\,552" in body or "12951552" in body
-    # strictness in both directions
     assert "\\subsetneq" in body
-    # the proof cites the numbered statements of the two sources
     proof_start = text.index("#thm:gamma-co-sextic-group")
     proof = text[proof_start:proof_start + 9000]
     for key in ("YZZ25, Prop. 6.5", "YZZ25, Lemma 6.7",
@@ -65,7 +64,7 @@ def test_the_sextic_identification_is_a_proved_statement():
 
 
 def test_the_corollary_points_at_the_proved_identification():
-    text = LATTICES.read_text(encoding="utf-8")
+    text = page_text(LATTICES)
     start = text.index("#cor:gamma-co-inclusions")
     body = text[start:text.index("\n:::", start)]
     assert "@thm:gamma-co-sextic-group" in body

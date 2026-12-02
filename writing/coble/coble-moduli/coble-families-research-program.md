@@ -50,6 +50,9 @@ In the notation of [@CDL25, §5.4], the ample lattice-polarized K3 functor $\mat
 
 ::: {.question #qst:coble-n-moduli-comparison title="Surface families, K3 covers, and period quotients for every row"}
 
+
+Research: [research#675](https://github.com/dzackgarza/research/issues/675), [research#870](https://github.com/dzackgarza/research/issues/870).
+
 For every $n$, compare $\mcM_{\Co,n}^{\mathrm{bdry}}$ with the moduli problems retaining the K3 cover and involution, an ordering of the boundary components, an invariant-lattice marking, or a chosen polarization. Construct the forgetful morphisms on families and determine their inertia and geometric fibres. In particular, establish formation of the relative anti-bicanonical divisor and its double cover under base change, and identify the descent obstruction rather than replacing a surface family by a cover as part of its definition.
 
 For each resulting connected component, determine the open period locus, the universal integral or projective monodromy representation on the object on which it is defined, and its relation to the arithmetic group of @prop:coble-families-in-enriques-moduli. State separately any stack equivalence, rigidification, coarse-space identification, or normalization. At $n=8$, retain both coparities $(18,4,0)$ and $(18,4,1)$ and determine their geometric components. These comparisons are prerequisites for assigning cusp counts or a compactification to the surface-family problem.
@@ -167,6 +170,9 @@ An isometry of $T$ is an isometry of $B$, because the two forms differ by the sc
 
 ::: {.question #qst:coble-n-boundary-classification title="Complete cusp orbits and incidence for all Coble rows"}
 
+
+Research: [research#675](https://github.com/dzackgarza/research/issues/675), [research#870](https://github.com/dzackgarza/research/issues/870).
+
 For each group determined in @qst:coble-n-moduli-comparison, classify its primitive isotropic lines, planes, and incident flags in $N$, with integral representatives, stabilizers, and the resulting Baily--Borel incidence. Prove the required transitivity and stabilizer-image statements for each $B_n$; the $\latI_{2,9}$ statements @lem:I29-plus-line-transitivity and @lem:cusp-vector-stabilizer-image do not supply them for every row. Include both $n=8$ rows and the endpoint conclusions of @thm:coble-n-boundaries-verdict.
 
 At each isotropic line $I$, compute the hyperbolic lattice $I^{\perp N}/I$ and the chamber or semifan needed for its degeneration geometry. The invariant lattice $M$ and this cusp lattice are different inputs. In particular, non-reflectivity of $M$ does not by itself identify the reflection group of $I^{\perp N}/I$. Compare with the mirror-move boundary lattices in @prop:coble-table-cusp-boundary-lattices and determine the additional orbit data required for each moduli group.
@@ -209,6 +215,9 @@ The identification of the \KSBA compactification of a family of K3 surfaces with
 
 ::: {.question #qst:coble-n-polarizing-divisor title="A polarizing divisor for the $g = 0$ rows"}
 
+
+Research: [research#675](https://github.com/dzackgarza/research/issues/675).
+
 For each row, construct a moduli problem of polarized pairs and an effective relative divisor whose K3 pullback is a recognizable polarizing divisor in the sense of @def:recognizable-divisor. Specify whether the polarization is a line bundle on the total space, a relative Picard class, or a numerical class, its degree and positivity, and whether the stable pair is formed on the smooth surface or a contraction. Prove the comparison with $\mcM_{\Co,n}^{\mathrm{bdry}}$ after forgetting these data; a chosen polarization need not be invariant under every automorphism of the surface without that polarization.
 
 For a proposed divisor $R+a f^*H$, the projection formula gives
@@ -235,6 +244,9 @@ Each generalized cone is the indicated union of reflection chambers [@AE22, Defi
 :::
 
 ::: {.question #qst:coble-n-semifan-identification title="The full stable-pair and semitoroidal comparison"}
+
+
+Research: [research#675](https://github.com/dzackgarza/research/issues/675).
 
 After the family and group comparisons, cusp classification, and polarizing-divisor construction above, identify the normalized KSBA closure for each row with a semitoroidal compactification of its specified period quotient. For each cusp and monodromy invariant $\lambda$, construct the polarized integral-affine sphere or quotient, its Kulikov or dlt model, and the stable pair. Determine the regions on which the combinatorial type is constant and verify compatibility at isotropic planes and under the arithmetic group.
 

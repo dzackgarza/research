@@ -21,6 +21,8 @@ from __future__ import annotations
 
 import pathlib
 
+from book_pages import page_text
+
 try:
     import pytest
 except ImportError:                         # pragma: no cover
@@ -28,7 +30,7 @@ except ImportError:                         # pragma: no cover
 
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-PAGE = ROOT / "writing/coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group.md"
+PAGE = ROOT / "writing/coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group"
 RED_NAME = "test_the_dichotomy_is_on_a_page"
 
 
@@ -45,7 +47,7 @@ def _red(fn):
 
 
 def test_the_book_s_orbit_computation_is_as_quoted():
-    text = PAGE.read_text(encoding="utf-8")
+    text = page_text(PAGE)
     assert "[\\,1,\\ 2,\\ 120,\\ 135,\\ 270\\,]" in text
     assert "has order $\\abs{W(E_8)} = 696\\,729\\,600$" in text
 

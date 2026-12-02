@@ -18,8 +18,10 @@ from __future__ import annotations
 
 import pathlib
 
+from book_pages import page_text
+
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-LA = ROOT / "writing/coble/lattices-and-moduli/lattices.md"
+LA = ROOT / "writing/coble/lattices-and-moduli/lattices"
 
 LEMMA = "lem:d2-monodromy-in-discriminant-kernel"
 
@@ -31,7 +33,7 @@ def _block(text: str, label: str) -> str:
 
 
 def test_the_lemma_cites_two_numbered_statements():
-    text = LA.read_text(encoding="utf-8")
+    text = page_text(LA)
     assert "#" + LEMMA in text, "the second source for the forward inclusion is not on the page"
     body = _block(text, LEMMA)
     assert "@Dol96, Prop. 3.3" in body or "@Dol96, Proposition 3.3" in body
@@ -40,7 +42,7 @@ def test_the_lemma_cites_two_numbered_statements():
 
 
 def test_the_lemma_says_why_the_reverse_is_out_of_reach():
-    text = LA.read_text(encoding="utf-8")
+    text = page_text(LA)
     assert "#" + LEMMA in text, "the lemma is not on the page"
     body = _block(text, LEMMA)
     assert "-\\id" in body
@@ -48,7 +50,7 @@ def test_the_lemma_says_why_the_reverse_is_out_of_reach():
 
 
 def test_the_forward_inclusion_cites_it():
-    text = LA.read_text(encoding="utf-8")
+    text = page_text(LA)
     proof = text[text.index("#thm:gamma-co-is-stable"):]
     proof = proof[proof.index("::: {.proof}"):]
     proof = proof[:proof.index("\n:::", 10)]

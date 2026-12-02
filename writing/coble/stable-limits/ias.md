@@ -295,6 +295,9 @@ the asserted eigenspace construction.
 :::
 
 ::: {.question #qst:ias-sterk-symmetry-realization title="Realizing the symmetric IAS assignments"}
+
+Research: [research#785](https://github.com/dzackgarza/research/issues/785).
+
 Which closure and integrality conditions turn these formal assignments
 into integral affine spheres with an Enriques involution? For cusp $5$,
 which marked vertices survive in the positive eigenspace of the ambient
@@ -302,6 +305,9 @@ lattice involution?
 :::
 
 ::: {.question #qst:ias-model-correspondence title="Recovering equivariant Kulikov models"}
+
+Research: [research#740](https://github.com/dzackgarza/research/issues/740).
+
 Given a Vinberg chamber at an Enriques zero-cusp and an invariant
 monodromy vector, which additional affine, triangulation, and gluing data
 recover its Type III Kulikov models with both commuting involutions?
@@ -392,6 +398,9 @@ the half-twist to preserve the marking; replacing $L$ by $2L$ achieves
 this condition [@AE22, §8E].
 
 ::: {.question #qst:mirror-comparisons title="Comparing mirror constructions"}
+
+Research: [research#885](https://github.com/dzackgarza/research/issues/885).
+
 How does the lattice-polarized K3 mirror construction above compare with
 SYZ dual torus fibrations, homological mirror symmetry, Batyrev's toric
 hypersurface construction, and Landau–Ginzburg mirrors? In explicit toric
@@ -403,9 +412,10 @@ superpotential or categorical equivalence forms part of the answer?
 
 ::: {.question #qst:equivariant_triangulation}
 
-Let $r$ be a root of the K3 lattice, and let the period lie on the Heegner divisor $r^{\perp}$, so that the monodromy invariant satisfies
-$$
-\lambda \cdot r = 0.
-$$
-Does there exist an equivariant triangulation of the integral affine sphere $B(\lambda)$ compatible with the marked root $r$?
+
+Research: [research#655](https://github.com/dzackgarza/research/issues/655).
+
+Use the Coble integral-affine model sought in @qst:ias-sterk-symmetry-realization. Specify its integral-affine singularity charts, the finite affine action, an embedded piecewise integral-linear graph representing the marked root $r$, and the component line-bundle data for the divisor. The necessary numerical relation $\lambda\cdot r=0$ does not specify these data.
+
+For each model in the stated Coble family, construct an invariant unimodular triangulation after the allowed integral dilation, finite base change and compatible refinements. Require the graph representing $r$ to be a subcomplex, retain the divisor data, and describe the action and triangulation at every singular vertex, including nonsimple singularities. Prove that the resulting local and global data satisfy the hypotheses of the specific Kulikov/divisor-model realization theorem used in @qst:ias-model-correspondence. The construction of the affine action and root representative is part of research#785; this question retains the entire compatible triangulation and realization-hypothesis obligation of research#655.
 :::

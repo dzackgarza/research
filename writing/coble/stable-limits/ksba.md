@@ -293,6 +293,9 @@ For Type III fibres the boundary of the folded Coxeter diagram represents this d
 
 ::: {.question #qst:coble-stable-pair title="Stability and divisor comparison for direct Coble quotients"}
 
+
+Research: [research#669](https://github.com/dzackgarza/research/issues/669), [research#650](https://github.com/dzackgarza/research/issues/650).
+
 Start with a punctured degree-two Coble cover family of @def:coble-family-degree-two and its contracted generic pairs $(Z,\eps\bar W)$ of @prop:coble-nodal-ksba-specialization. Construct the quotient and stable contraction from a Kulikov or dlt model as required in @prob:stable-proj. Let $(\bar S,\eps R)$ be the resulting candidate, with $R$ obtained by specializing the assigned generic divisor through that construction.
 
 Prove that $K_{\bar S}+\eps R$ is $\QQ$-Cartier and ample, that $(\bar S,\eps R)$ is semi-log canonical, and that the relative log pluricanonical sheaves satisfy the base-change condition for a KSBA family. Compare this family, including its divisor, with the Enriques specialization of @def:coble-descended-ramification.
@@ -342,6 +345,9 @@ The former additional rule that a restricted Coble wall is irrelevant exactly wh
 ## Comparison with the KSBA compactification
 
 ::: {.question #prob:ksba_semitoroidal_comparison_residual title="Geometric comparison after normalized arithmetic restriction"}
+
+
+Research: [research#650](https://github.com/dzackgarza/research/issues/650), [research#671](https://github.com/dzackgarza/research/issues/671).
 
 Let $Y_{\mathrm{con}}$ be the normalization of the reduced coarse KSBA closure $\bar\Delta$ of the contracted degree-two Coble pairs $(Z,\eps\bar W)$, and let $n\colon Y_{\mathrm{con}}\to\bar\Delta$ be its normalization morphism (@prop:coble-nodal-ksba-specialization; @cor:coble-degree-two-ksba-normalization). The isomorphism of $Y_{\mathrm{con}}$ with the restricted semitoroidal compactification is @cor:coble-polarized-semitoroidal-closures.
 
@@ -666,6 +672,9 @@ The enumerated admissible roots are @prop:marking-line-no-coble-lift and @thm:fa
 :::
 
 ::: {.question #qst:cusp-five-stable-pairs title="Geometric realization and separation of the cusp-five root orbits"}
+
+
+Research: [research#760](https://github.com/dzackgarza/research/issues/760), [research#759](https://github.com/dzackgarza/research/issues/759).
 
 At the marked cusp $I=\ZZ\eta_5$, construct actual Coble degenerations realizing the additional root orbits $\{12\}$ and $\{13,14\}$ of @thm:no-moduli-loss in the geometric subcategory sought by @conj:no_moduli_loss. The family-level datum and its equivalence are @def:coble-additional-root-marking. Compute their stable contractions and decide both directions of the original common-cusp equivalence, without imposing the extra fixed-data hypotheses: whether different root orbits can give isomorphic stable pairs, and whether the same root orbit can give nonisomorphic stable pairs. Retain separately research#759's "differ only in their marked root" recovery question and the explicit fixed-data variant. In the case of separation, identify the divisor, component, conductor or gluing invariant that distinguishes the pairs. In the case of coincidence, construct the stable-pair isomorphism and determine whether it induces the required root transport under the precise cusp group.
 

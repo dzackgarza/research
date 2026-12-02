@@ -33,6 +33,9 @@ The Coble $0$-cusp maps to the $0$-cusp $(18,0,0)_1$ of $\fttz$ (@lem:cusp_map_d
 
 ::: {#qst:rank-of-projected-root-vectors .question title="Root coefficient spaces, fixed lattices, and polygon parameters"}
 
+
+Research: [research#785](https://github.com/dzackgarza/research/issues/785).
+
 Let $R=(r_i)_{i\in I}$ be the specified ordered ambient root family and let
 $c:\QQ^I\to V$ send the $i$th basis vector to $r_i$, where $V$ is the actual rational cusp lattice. For an involution $\sigma$ of $V$ and an action $P$ on the coefficient space, first prove $cP=\sigma c$. An involution which is composed with a root reflection need not act as a permutation of the displayed simple roots.
 

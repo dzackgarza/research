@@ -167,6 +167,9 @@ $$
 
 ::: {.question #qst:isotropic-reduction-fibres title="When does reduction to the discriminant group compute integral isotropic orbits?"}
 
+
+Research: [research#667](https://github.com/dzackgarza/research/issues/667), [research#836](https://github.com/dzackgarza/research/issues/836).
+
 Let $L$ be an even nondegenerate integral lattice of signature $(2,n)$, and let $\Gamma\leq\Orth^+(L)$ be an arithmetic subgroup. For a primitive totally isotropic sublattice $I\subset L$, put
 $$
 H_I=\big((I\otimes\QQ)\cap L^\#\big)/I\ \hookrightarrow\ A_L=L^\#/L .

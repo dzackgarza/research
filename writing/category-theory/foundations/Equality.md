@@ -90,7 +90,7 @@ The identity over $W$ gives reflexivity. Taking an inverse in the slice gives sy
 
 Requiring $E_W(C,D)$ itself to be contractible expresses uniqueness with all coherences; it fails on $C=D$ whenever $C$ has nontrivial automorphisms over $W$. This is why the existence predicate and unique-identification condition cannot be interchanged.
 
-## Over an equality-bearing universe {#sec-equality-universe}
+## Objects over a fixed base {#sec-equality-universe}
 
 A map to $W$ is retained structure. The allowed equivalences and automorphisms must preserve it, including the specified homotopy to the base. Forgetting $W$ can enlarge both the equivalence space and its automorphisms.
 
