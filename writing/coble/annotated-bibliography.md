@@ -233,7 +233,7 @@ Philip Engel, Robert Friedman. *Smoothings and rational double point adjacencies
 
 - [Def. 2.1, PDF p. 15](<file:///home/dzack/Zotero/storage/GDDUCP98/%5BEngel%202021%5D%20Smoothings%20and%20rational%20double%20point%20adjacencies%20for%20cusp%20singularities.pdf#page=15>) — In a Type III degeneration of anticanonical pairs, the component $V_0$ is a Hirzebruch–Inoue surface. One cycle is the limit of the locally trivial boundary, and the dual cycle is the double locus on $V_0$.
 - [§3.1, PDF p. 30](<file:///home/dzack/Zotero/storage/GDDUCP98/%5BEngel%202021%5D%20Smoothings%20and%20rational%20double%20point%20adjacencies%20for%20cusp%20singularities.pdf#page=30>) — Triple-point tori give a common homology class used to compute Type-III monodromy.
-- [§5.1, PDF p. 47](<file:///home/dzack/Zotero/storage/GDDUCP98/%5BEngel%202021%5D%20Smoothings%20and%20rational%20double%20point%20adjacencies%20for%20cusp%20singularities.pdf#page=47>) — Integral points in the generic monodromy cone are realized by Type-III degenerations.
+- [Thm. 5.9, PDF p. 53](<file:///home/dzack/Zotero/storage/GDDUCP98/%5BEngel%202021%5D%20Smoothings%20and%20rational%20double%20point%20adjacencies%20for%20cusp%20singularities.pdf#page=53>) — Realizes every $\lambda\in B_{\mathrm{gen}}\cap\Lambda$ as the monodromy invariant of a Type III degeneration of anticanonical pairs.
 - Constructs a smoothing component of a cusp singularity for each deformation type of anticanonical pair carrying its dual cycle. Thm. 0.2 gives the resulting lower bound on the number of components.
 
 ## Eng18
@@ -283,7 +283,7 @@ Valery Gritsenko, Klaus Hulek. *Moduli of polarized Enriques surfaces* (2015). [
 
 V. Gritsenko, K. Hulek, G. K. Sankaran. *Abelianisation of Orthogonal groups and the fundamental group of modular varieties* (2008). [@GHS08] [Open in Zotero](zotero://select/library/items/54HAA4WC).
 
-- [§3.1, eqs. (4)–(8), PDF pp. 8–9](<file:///home/dzack/Zotero/storage/MPUIXKPU/%5BGritsenko%202008%5D%20Abelianisation%20of%20orthogonal%20groups%20and%20the%20fundamental%20group%20of%20modular%20varieties.pdf#page=8>) — Gives the integral isometry attached to a primitive isotropic vector $e$ and a vector $a\in e^\perp$, and derives the composition identities for these transvections.
+- [§3.1, eqs. (4)–(8) and (10), PDF pp. 8–9](<file:///home/dzack/Zotero/storage/MPUIXKPU/%5BGritsenko%202008%5D%20Abelianisation%20of%20orthogonal%20groups%20and%20the%20fundamental%20group%20of%20modular%20varieties.pdf#page=8>) — Defines the Eichler transvection $t(e,a)$ for isotropic $e$ and $a\in e^\perp$, derives the composition identities, and proves integrality when $e,a\in L$ in eq. (10).
 - [§3.2, eqs. (11)–(12), PDF p. 10](<file:///home/dzack/Zotero/storage/MPUIXKPU/%5BGritsenko%202008%5D%20Abelianisation%20of%20orthogonal%20groups%20and%20the%20fundamental%20group%20of%20modular%20varieties.pdf#page=10>) — Generates the Jacobi group by Eichler transvections and identifies $t(e,e_1)=[0,0;1]$ as a generator of the center of its Heisenberg group.
 - For $L=2U\oplus L_0$, takes primitive vectors of the same norm and discriminant class to one another by Eichler transvections. Prop. 3.3(i).
 
@@ -291,7 +291,7 @@ V. Gritsenko, K. Hulek, G. K. Sankaran. *Abelianisation of Orthogonal groups and
 
 Peter Kiernan, Shoshichi Kobayashi. *Satake compactification and Extension of Holomorphic Mappings* (1972). [@KK72] [Open in Zotero](zotero://select/library/items/TCZ83KBC).
 
-- [Thm. 1, PDF p. 9](<file:///home/dzack/Zotero/storage/RJTDSW4G/%5BKiernan%201972%5D%20Satake%20compactification%20and%20extension%20of%20holomorphic%20mappings.pdf#page=9>) — Extends maps $D/\Gamma\to M$ over the Satake compactification with values in $Y$ when $M$ is hyperbolically embedded in $Y$.
+- [Thm. 1, PDF p. 9](<file:///home/dzack/Zotero/storage/RJTDSW4G/%5BKiernan%201972%5D%20Satake%20compactification%20and%20extension%20of%20holomorphic%20mappings.pdf#page=9>) — For a bounded symmetric domain $D$ and an arithmetic subgroup $\Gamma\subset\operatorname{Aut}(D)^0$, extends every holomorphic map $D/\Gamma\to M$ over the Satake compactification with values in $Y$ when $M$ is hyperbolically embedded in $Y$.
 - Bounds the Kobayashi distance between nested cylindrical sets approaching a boundary component of a Siegel domain. §4, Lem. 4.5, used in the extension argument in §5.
 
 ## KM98
@@ -306,7 +306,7 @@ János Kollár, Shigefumi Mori. *Birational Geometry of Algebraic Varieties* (19
 
 János Kollár. *Families of varieties of general Type* (2023). [@Kol23a] [Open in Zotero](zotero://select/library/items/MP8BN2QR).
 
-- [§2.1, PDF p. 67](<file:///home/dzack/Zotero/storage/SIYEIMZQ/Families%20of%20Varieties%20of%20General%20Type%20-%20Kollar.pdf#page=67>) — Two definitions of locally stable families agree in characteristic zero.
+- [Thm. 2.4, PDF pp. 68–69](<file:///home/dzack/Zotero/storage/SIYEIMZQ/Families%20of%20Varieties%20of%20General%20Type%20-%20Kollar.pdf#page=68>) — For a family of pairs over a smooth characteristic-zero curve with effective $\Delta$, tests local stability at $p\in X_c$ by requiring $K_{X/C}+\Delta$ to be $\mathbf R$-Cartier at $p$ and $(X_c,\Delta_c)$ to be slc near $p$. The third criterion uses the normalization of the fiber and the different.
 - [Ex. 2.43, PDF p. 92](<file:///home/dzack/Zotero/storage/SIYEIMZQ/Families%20of%20Varieties%20of%20General%20Type%20-%20Kollar.pdf#page=92>) — Constructs a flat family of normal varieties whose special fiber has locally free dualizing sheaf even though the relative dualizing sheaf fails to be locally free along that fiber.
 - Formulates stable reduction and singles out the resulting fibers by semi-log-canonical singularities and ample dualizing class. §1.15, especially (1.15.1) and Principle 1.15.3.
 
@@ -324,7 +324,7 @@ Eduard Looijenga. *Compactifications Defined by Arrangements II: Locally symmetr
 - [§1A, PDF p. 7](<file:///home/dzack/Zotero/storage/BC55UPDX/%5BLooijenga%202002%5D%20Compactifications%20defined%20by%20arrangements%20II%20-%20locally%20symmetric%20varieties%20of%20type%20IV.pdf#page=7>) — Homogeneous functions on the type-IV period cone give sections of automorphic line bundles.
 - [§1B, PDF p. 8](<file:///home/dzack/Zotero/storage/BC55UPDX/%5BLooijenga%202002%5D%20Compactifications%20defined%20by%20arrangements%20II%20-%20locally%20symmetric%20varieties%20of%20type%20IV.pdf#page=8>) — The stabilizer of an isotropic plane has a Heisenberg unipotent radical.
 - [End of §3, PDF p. 16](<file:///home/dzack/Zotero/storage/BC55UPDX/%5BLooijenga%202002%5D%20Compactifications%20defined%20by%20arrangements%20II%20-%20locally%20symmetric%20varieties%20of%20type%20IV.pdf#page=16>) — A primitive degree-$2g-2$ vector has orthogonal lattice $E_8(-1)^2\oplus U^2\oplus\langle 2-2g\rangle$.
-- [Prop. 5.11, PDF p. 28](<file:///home/dzack/Zotero/storage/BC55UPDX/%5BLooijenga%202002%5D%20Compactifications%20defined%20by%20arrangements%20II%20-%20locally%20symmetric%20varieties%20of%20type%20IV.pdf#page=28>) — Cartier divisor iff equivariant rational chamber vectors exist.
+- [Prop. 5.11, PDF p. 28](<file:///home/dzack/Zotero/storage/BC55UPDX/%5BLooijenga%202002%5D%20Compactifications%20defined%20by%20arrangements%20II%20-%20locally%20symmetric%20varieties%20of%20type%20IV.pdf#page=28>) — For a reflective arrangement, the closure of $D$ in $Z^{\mathrm{bb}}$ supports an effective Cartier divisor precisely when each chamber $\sigma$ admits a nonzero rational vector $v_\sigma\in\sigma$ off all arrangement hyperplanes, chosen $\Gamma$-equivariantly.
 - [§9, PDF p. 40](<file:///home/dzack/Zotero/storage/BC55UPDX/%5BLooijenga%202002%5D%20Compactifications%20defined%20by%20arrangements%20II%20-%20locally%20symmetric%20varieties%20of%20type%20IV.pdf#page=40>) — Application to moduli of general Enriques surfaces.
 - Identifies the refined Enriques period map with an isomorphism from a projective GIT quotient onto the arrangement compactification, together with the corresponding isomorphism of graded rings. Thm. 9.3.
 
@@ -448,7 +448,7 @@ Chenglong Yu, Zhiwei Zheng, Yiming Zhong. *Moduli spaces of sextic curves with s
 Aline Zanardini. *Explicit constructions of Halphen Pencils* (2020). [@Zan20] [Open in Zotero](zotero://select/library/items/ITQLJ6QL).
 
 - [§3.1, PDF p. 7](<file:///home/dzack/Zotero/storage/SMAI4P9V/%5BZanardini%202020%5D%20Explicit%20constructions%20of%20Halphen%20pencils.pdf#page=7>) — Describes an index-$m$ pencil by degree-$3m$ plane curves and the nine base points of multiplicity $m$, allowing infinitely near points.
-- [Theorem 5.17, PDF p. 25](<file:///home/dzack/Zotero/storage/SMAI4P9V/%5BZanardini%202020%5D%20Explicit%20constructions%20of%20Halphen%20pencils.pdf#page=25>) — A type-$\mathrm{IV}^*$ fiber admits twelve listed branch-curve configurations in an index-two Halphen pencil.
+- [Theorem 5.17, PDF p. 25](<file:///home/dzack/Zotero/storage/SMAI4P9V/%5BZanardini%202020%5D%20Explicit%20constructions%20of%20Halphen%20pencils.pdf#page=25>) — Lists twelve possibilities for the plane sextic $B$ in an index-two Halphen pencil when its corresponding nonmultiple fiber has type $\mathrm{IV}^*$.
 - Constructs examples realizing the twelve plane configurations for an $\mathrm{IV}^*$ fiber in an index-two pencil; they range from a double conic plus a conic to a triple line plus a cubic. §7, Exs. 7.33–7.44.
 
 ## Zan23
@@ -456,5 +456,5 @@ Aline Zanardini. *Explicit constructions of Halphen Pencils* (2020). [@Zan20] [O
 Aline Zanardini. *Stability of Pencils of plane Sextics and Halphen Pencils of Index two* (2023). [@Zan23] [Open in Zotero](zotero://select/library/items/TQLWSKLG).
 
 - [§2, PDF p. 3](<file:///home/dzack/Zotero/storage/5ERJNJUQ/%5BZanardini%202023%5D%20Stability%20of%20pencils%20of%20plane%20sextics%20and%20Halphen%20pencils%20of%20index%20two.pdf#page=3>) — Applies the numerical criterion to a pencil via the Plücker coordinates of its two sextic generators.
-- [§4, PDF p. 12](<file:///home/dzack/Zotero/storage/5ERJNJUQ/%5BZanardini%202023%5D%20Stability%20of%20pencils%20of%20plane%20sextics%20and%20Halphen%20pencils%20of%20index%20two.pdf#page=12>) — Prop. 4.9 proves that if the index-two Halphen pencil fails to be GIT stable, its rational elliptic surface has a nonreduced fiber. From $\operatorname{lct}(\mathbf P^2,2C)=1/2$, Lem. 4.5 gives a member $B$ with $\operatorname{lct}(\mathbf P^2,B)\le1/2$. Lem. 4.1(i) then gives a nonreduced fiber.
+- [Prop. 4.9, PDF p. 14](<file:///home/dzack/Zotero/storage/5ERJNJUQ/%5BZanardini%202023%5D%20Stability%20of%20pencils%20of%20plane%20sextics%20and%20Halphen%20pencils%20of%20index%20two.pdf#page=14>) — Prop. 4.9 proves that if the index-two Halphen pencil fails to be GIT stable, its rational elliptic surface has a nonreduced fiber. From $\operatorname{lct}(\mathbf P^2,2C)=1/2$, Lem. 4.5 gives a member $B$ with $\operatorname{lct}(\mathbf P^2,B)\le1/2$. Lem. 4.1(i) then gives a nonreduced fiber.
 - Gives separate GIT stability criteria for index-two pencils according as the cubic of the double member is smooth or singular. Thms. 1.4–1.5 express the criteria in terms of the fiber types and simultaneous destabilization of the plane members.
