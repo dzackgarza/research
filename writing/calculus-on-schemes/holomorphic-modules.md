@@ -3,7 +3,7 @@
 The scheme $X$, its complexification $X_{\mathbb C}$ and the sheaves $\mathcal O_{X_{\mathbb C}}$, $\mathcal O^h_{X_{\mathbb C}}$ are as in @conv:calculus-complex-setting.
 
 ::: {.definition #def:calculus-holomorphic-module title="Holomorphic modules and sections" defines="holomorphic structure on a complex $\mathcal O_X$-module; holomorphic $\mathcal O_X$-module; holomorphic section; $E^h$; $\bar\partial_E$"}
-This can be found in [@NR69]. Let $(X,J_X)$ be an almost complex scheme and let $(E,J_E)$ be a complex $\mathcal O_X$-module (@def:calculus-module-complex-structure). A *holomorphic structure on $E$* is a $\mathbb C$-linear morphism of sheaves between $\mathcal O_{X_{\mathbb C}}$-modules
+For a complex vector bundle on a complex manifold, a holomorphic structure is determined by such an operator [@Huy05, Theorem 2.6.26]. Let $(X,J_X)$ be an almost complex scheme and let $(E,J_E)$ be a complex $\mathcal O_X$-module (@def:calculus-module-complex-structure). A *holomorphic structure on $E$* is a $\mathbb C$-linear morphism of sheaves between $\mathcal O_{X_{\mathbb C}}$-modules
 $$
 \bar\partial_E\colon E_J\to\Omega^{0,1}_{X_{\mathbb C}}(E_J):=\Omega^{0,1}_{X_{\mathbb C}}\otimes_{\mathcal O_{X_{\mathbb C}}}E_J
 $$
