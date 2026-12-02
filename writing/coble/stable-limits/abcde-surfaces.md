@@ -7,7 +7,7 @@ $$
 \pi\colon (X,D+\eps R)\longrightarrow
 \left(Y,C+\frac{1+\eps}{2}B\right).
 $$
-Here $(Y,C)$ is a log del Pezzo pair of index $2$ with reduced boundary and nonempty non-klt locus, $B\in\abs{-2(K_Y+C)}$ is ample Cartier, and
+Here $(Y,C)$ is a log del Pezzo pair of index at most $2$ with reduced boundary and nonempty non-klt locus, $B\in\abs{-2(K_Y+C)}$ is ample Cartier, and
 $$
 X=\operatorname{Spec}_Y\bigl(\mathcal O_Y\oplus\mathcal O_Y(K_Y+C)\bigr),
 \qquad R=\tfrac12\pi^*B,\quad D=\pi^*C.
@@ -21,7 +21,7 @@ The two kinds of pair correspond bijectively [@AT17, Lem. 2.3; @AEGS25, (6.1)]. 
 
 ## Type III equations and priming
 
-For the toric examples, let $Q\subset\ZZ^2$ be the polygon of the del Pezzo pair $(Y,C)$ and $L_Q$ its ample line bundle. Two sides at a distinguished vertex give $C=C_1+C_2$. A section $f$ of $L_Q$ has coefficient $1$ at the three distinguished vertices, coefficients $a_i$ at the Dynkin nodes, and zero at the other lattice points. In the examples of [@AEGS25, §6.1], the equations are
+For the toric examples, let $Q\subset\RR^2$ be the lattice polygon with vertices in $\ZZ^2$ of the del Pezzo pair $(Y,C)$ and $L_Q$ its ample line bundle. The torus-invariant prime divisors $C_1,C_2$ corresponding to the two sides at a distinguished vertex give $C=C_1+C_2$. A section $f$ of $L_Q$ has coefficient $1$ at the three distinguished vertices, coefficients $a_i$ at the Dynkin nodes, and zero at the other lattice points. In the examples of [@AEGS25, §6.1], the equations are
 
 | Type | Section $f$ |
 | --- | --- |
@@ -33,14 +33,14 @@ For the toric examples, let $Q\subset\ZZ^2$ be the polygon of the del Pezzo pair
 | $D'_8$ | $y^2+x^2y^2+x^4y+a_1xy+a_2y+\sum_{i=0}^{4}a_{i+3}x^i+a_8x^3y$ |
 | ${}^-E_7$ | $y^3+x^2y^2+x^4+a_1xy+a_2y^2+a_3y+a_4+a_5x+a_6x^2+a_7x^3$ |
 
-The remaining sides of $Q$ have lattice distance $2$ from the distinguished vertex, the polygonal form of $B\sim-2(K_Y+C)$. Put $Q$ in $\ZZ^2\times\{0\}$ and add the vertex $p_0+(0,0,2)$ over the distinguished vertex $p_0$. The pyramid $P$ gives the toric variety $V_P$; the anticanonical ADE surface is the hypersurface
+The remaining sides of $Q$ have lattice distance $2$ from the distinguished vertex, the polygonal form of $B\sim-2(K_Y+C)$. Embed $Q$ as $Q\times\{0\}\subset\RR^3$ and add the vertex $(p_0,2)$ over the distinguished vertex $p_0\in\ZZ^2$. The pyramid $P$ gives the toric variety $V_P$; the anticanonical ADE surface is the hypersurface
 $$
 X=\{z^2+f(x,y)=0\}\subset V_P,
 \qquad \iota_{\mathrm{dP}}(x,y,z)=(x,y,-z).
 $$
 Its quotient is $Y=V_Q$. Varying the Dynkin coefficients gives $\CC^n$, the Weyl quotient of $\operatorname{Hom}(\Lambda^*,\CC^*)$ for the ADE root lattice $\Lambda$ of rank $n$ [@AEGS25, §6.1].
 
-The sublattice $2\ZZ^2$ marks even vertices. A blue boundary edge ending at an even vertex has length $2$ and is undecorated; an edge ending at an odd vertex has length $1$ and receives a minus or prime decoration. Priming blows up $D\cap R$ on $X$, or makes the corresponding weighted blowup at $C\cap B$ on $Y$ (@def:priming). A long side meets $R$ twice and a short side once. Once every such point on a side has been blown up, the strict transforms satisfy $D_i'\cdot R'=0$, and $\abs{mR'}$, for sufficiently large $m$, contracts $D_i'$. This explains the loss of one or both boundary components in the primed shapes [@AT17, §3C; @AEGS25, §6.2].
+The sublattice $2\ZZ^2$ marks even vertices. A blue boundary edge ending at an even vertex has length $2$ and is undecorated; an edge ending at an odd vertex has length $1$ and receives a minus or prime decoration. Priming blows up $D\cap R$ on $X$, or makes the corresponding weighted blowup at $C\cap B$ on $Y$ (@def:priming). The boundary component $D_i$ of $X$ over a long side has $D_i\cdot R=2$, and the component over a short side has $D_i\cdot R=1$. Once the prescribed primings remove these intersections on that component, the strict transforms satisfy $D_i'\cdot R'=0$, and $\abs{mR'}$, for sufficiently large $m$, contracts $D_i'$. This explains the loss of one or both boundary components in the primed shapes [@AT17, §3C; @AEGS25, §6.2].
 
 For example, priming a long side of $A_n$ once gives $A_n'$ and twice gives $A_n''$; priming a short side of $A_n^-$ gives $A_n^+$. The shapes $A_n''$ and $A_n^+$ have one boundary component. Priming both sides gives the zero-boundary shapes ${}''A_n''$, ${}''A_n^+$, and ${}^{+}A_n^+$ [@AEGS25, §6.2]. The decorations on the left and right record which sides were primed; they are distinct from the minus decoration on a short side.
 
@@ -72,40 +72,139 @@ The $\theta_i$ are sections of $L^2$. For a nonzero coefficient tuple, $f$ desce
 
 ## Two commuting involutions
 
-For a log canonical pair $(X,D)$ with $K_X+D\sim0$, call an involution symplectic or nonsymplectic according as it acts by $+1$ or $-1$ on $H^0(X,\mathcal O_X(K_X+D))$. The local form $dx\wedge dy/y$ shows that a nonsymplectic quotient cannot ramify along an irreducible component of $D$ [@AEGS25, §6.4].
+For a normal projective log canonical pair $(X,D)$ with reduced $D$
+and $K_X+D\sim0$, call an involution preserving $D$ symplectic or
+nonsymplectic according as it acts by $+1$ or $-1$ on
+$H^0(X,\mathcal O_X(K_X+D))$. At a general smooth point of $D$, an
+involution fixing $D$ pointwise has local action $(x,y)\mapsto(-x,y)$
+with $D=(x=0)$. It preserves $dx/x\wedge dy$, so a nonsymplectic
+involution cannot have a boundary component in its ramification locus
+[@AEGS25, §6.4]. A symplectic involution can have such ramification.
 
-::: {.proposition #prop:abcde-two-covers title="The index-one and index-two quotient surfaces"}
+[]{#prop:abcde-two-covers}
 
-Let $\pi\colon(X,D+\eps R)\to(Y,C+\tfrac{1+\eps}{2}B)$ be an anticanonical ADE cover with involution $\iota_{\mathrm{dP}}$. Let $\iota_{\mathrm{En}}$ be a second, commuting, nonsymplectic involution. Assume its induced involution $\tau$ on $Y$ and $\iota_{\mathrm{dP}}$ have finite fixed loci. Put $\iota_{\mathrm{Nik}}=\iota_{\mathrm{dP}}\iota_{\mathrm{En}}$ and form the quotients
+::: {.question #qst:abcde-two-covers title="Hypotheses and boundary data for the index-one and index-two quotients"}
+
+Let $(X,D,\sigma)$ be an anticanonical ADE involution pair
+(@def:dlt-involution-pair), with ramification divisor $R$, and let
+$\eta$ be a distinct commuting involution preserving $D$ and acting
+by $-1$ on $H^0(X,\mathcal O_X(K_X+D))$. Write
 $$
-Z=X/\iota_{\mathrm{En}},\qquad Z'=X/\iota_{\mathrm{Nik}},
-\qquad W=Y/\tau.
+\sigma=\iota_{\mathrm{dP}},\qquad
+\eta=\iota_{\mathrm{En}},\qquad
+\nu=\sigma\eta=\iota_{\mathrm{Nik}},
 $$
-Write $\psi\colon X\to Z$, $\psi'\colon X\to Z'$, $\varphi\colon Y\to W$, $\rho\colon Z\to W$, and $\rho'\colon Z'\to W$. Let $D_Z,R_Z,D_{Z'},R_{Z'},C_W,B_W$ be the descended divisors. Then $R=\psi^*R_Z=\psi'^*R_{Z'}$, $D=\psi^*D_Z=\psi'^*D_{Z'}$, and
+and form
 $$
-R_Z=\tfrac12\rho^*B_W,\quad R_{Z'}=\tfrac12\rho'^*B_W,
-\qquad D_Z=\rho^*C_W,\quad D_{Z'}=\rho'^*C_W.
+Y=X/\sigma,\quad Z=X/\eta,\quad Z'=X/\nu,
+\quad W=X/\langle\sigma,\eta\rangle=Y/\tau.
 $$
-The pair $(W,C_W+\tfrac{1+\eps}{2}B_W)$ is del Pezzo ADE and $Z'$ is its index-one anticanonical cover. The quotient $Z$ has index $2$:
-$$
-2(K_Z+D_Z)\sim0,\qquad K_Z+D_Z\not\sim0.
-$$
-For $T=Z,Z'$, with its corresponding divisor pair $(D_T,R_T)$ and map $\rho_T\colon T\to W$,
-$$
-K_X+D+\eps R=\psi_T^*(K_T+D_T+\eps R_T),\qquad
-K_T+D_T+\eps R_T=\rho_T^*(K_W+C_W+\tfrac{1+\eps}{2}B_W).
-$$
-The map $\rho'$ branches along $C_W$ and some isolated branch points of $\varphi$. The map $\rho$ branches along these loci and along components of $C_W$ that branch in $Y\to W$. At a point $p\in\operatorname{Branch}(\varphi)\setminus C_W$, exactly one of $\rho$ and $\rho'$ branches [@AEGS25, Prop. 6.1].
+Denote the quotient maps by $\pi,\psi,\psi',\varphi,\rho,\rho'$ as
+in [@AEGS25, Diagram (6.2)], and use $D_Z,D_{Z'},C_W$ for the reduced
+images of the boundary and $R_Z,R_{Z'},B_W$ for the reduced images
+of the ramification divisor.
+
+Determine and prove the precise hypotheses and divisor conventions
+under which the full quotient classification of
+[@AEGS25, Proposition 6.1 and Lemmas 6.2 and 6.5] holds. The required
+conclusions are:
+
+1. $(W,C_W+\tfrac{1+\eps}{2}B_W)$ is a del Pezzo ADE pair, $Z'$ is
+   its index-one anticanonical cover, and
+   $2(K_Z+D_Z)\sim0$ while $K_Z+D_Z\not\sim0$.
+2. The maps $\psi,\psi',\rho,\rho'$ satisfy the logarithmic
+   Hurwitz identities of Proposition 6.1(5), with the ramification multiplicities in the
+   pullbacks of $D_Z,D_{Z'},C_W$ recorded explicitly. The Cartier or
+   reflexive status of every descended polarization and boundary
+   class must be determined.
+3. The branch loci over $B_W$, over the boundary $C_W$, and over
+   isolated quotient points give the ADE and folded shapes in the
+   cited lemmas, including the boundary-ramified triangle of
+   Example 6.4. The complementary-branching argument at an isolated
+   point must specify when the intermediate anticanonical cover is
+   étale there and therefore has two distinct points in its fiber.
+
+In particular, the hypotheses must admit the boundary fixed curves
+in the example below. Requiring both the Enriques involution and
+$\tau$ to have finite fixed loci would exclude that example.
 :::
 
-::: {.proof}
+The published Proposition 6.1, on pp. 615--616, requires
+$\iota_{\mathrm{dP}}$ to have finite fixed locus, although its fixed
+locus contains the nonzero ample divisor $R$. This is incompatible
+with the definition of the anticanonical cover
+[@AT17, Definition 2.1]. Merely replacing that symbol by
+$\iota_{\mathrm{En}}$ does not reconcile the statement with Example
+6.4: the latter has a fixed boundary curve for $\tau$, and the
+symplectic quotient ramifies on the boundary. Also, the common branch
+divisor in the published items (7)--(8) is written as $C_W$, whereas
+Examples 6.3--6.4 specify $B_W$ and distinguish additional boundary
+branching [@AEGS25, pp. 616--618]. The question retains the full
+classification target while these hypotheses and identities are
+reconciled.
 
-The quotient diagram gives the divisor pullbacks (@def:pullback-square). Hurwitz gives the canonical identities. The involution $\iota_{\mathrm{Nik}}$ is symplectic, so its invariant canonical eigensheaf satisfies $\mathcal O_{Z'}(K_{Z'}+D_{Z'})\simeq\mathcal O_{Z'}$; the index-one assertion follows from the ADE double-cover correspondence [@AT17, Lem. 2.3].
+**The boundary-ramified quadric.** A concrete instance of
+[@AEGS25, Example 6.4] is
+$$
+X=\{Z^2=U^2+V^2+W^2\}\subset\PP^3,\qquad
+\pi\colon X\to\PP^2_{[U:V:W]},
+$$
+with $C=(U=0)+(V=0)$, $D=\pi^{-1}C=D_U+D_V$, and $R=(Z=0)$.
+The conic $B=(U^2+V^2+W^2=0)$ is smooth, meets $C$ transversely, and
+avoids its node. The quadric is smooth, $D\sim2H=-K_X$, and $R\sim H$
+is ample Cartier. The three curves have normal crossings and no
+triple intersection, so $(X,D+\eps R)$ is log canonical for
+$0<\eps\leq1$.
 
-For either quotient $T$, the norm (@not:lattice-basic-invariants) of $K_X+D$ is $2(K_T+D_T)$, so $2(K_T+D_T)\sim0$. The eigensheaf decomposition is $\psi_{T*}\mathcal O_X=\mathcal O_T\oplus\mathcal A_T$, with $\mathcal A_T\not\simeq\mathcal O_T$ because $X$ is connected. The canonical eigensheaf is invariant for $Z'$ and anti-invariant for $Z$, hence $\mathcal O_Z(K_Z+D_Z)\simeq\mathcal A_Z$ is nontrivial.
+Take
+$$
+\begin{aligned}
+\sigma[U:V:W:Z]&=[U:V:W:-Z],\\
+\eta[U:V:W:Z]&=[U:-V:W:-Z],\\
+\nu[U:V:W:Z]&=[U:-V:W:Z].
+\end{aligned}
+$$
+On $W=1$, the logarithmic residue form
+$\omega=du\wedge dv/(2zuv)$ generates $K_X+D$. Substitution gives
+$\sigma^*\omega=\eta^*\omega=-\omega$ and $\nu^*\omega=\omega$.
+The two projective eigenspaces of $\eta$ each meet the quadric in
+two points, so $\eta$ has four fixed points. The fixed locus of
+$\nu$ is the conic $D_V$; its other projective eigenspace is a point
+outside $X$. The induced involution
+$\tau[U:V:W]=[U:-V:W]$ fixes the boundary line $(V=0)$ and one
+isolated point.
 
-Finally, let $p\in\operatorname{Branch}(\varphi)\setminus C_W$ and let the two points over it in the anticanonical cover be $r_1,r_2$, interchanged by $\iota_{\mathrm{dP}}$. They coalesce in $Z$ exactly when $\iota_{\mathrm{En}}(r_1)=r_2$; as $\iota_{\mathrm{Nik}}=\iota_{\mathrm{dP}}\iota_{\mathrm{En}}$, this is exactly when they do not coalesce in $Z'$. This proves the complementary branching statement [@AEGS25, proof of Prop. 6.1].
-:::
+The invariant homogeneous ring gives
+$$
+Z'=X/\nu\simeq\PP^2_{[U:W:Z]},\qquad
+W=Y/\tau\simeq\PP(1,1,2)_{[U:W:V^2]}.
+$$
+Indeed, in the first invariant ring the equation eliminates
+$V^2=Z^2-U^2-W^2$. The reduced image of $D$ in $Z'$ is
+$$
+D_{Z'}=(U=0)+Q,\qquad Q=(Z^2-U^2-W^2=0).
+$$
+The quotient is ramified along $D_V$, whence
+$$
+\psi'^*D_{Z'}=D_U+2D_V\neq D_U+D_V=D.
+$$
+Thus the boundary pullback in the printed Proposition 6.1(3) fails in
+this example. The logarithmic identity nevertheless holds: Hurwitz
+and the displayed pullback give
+$$
+K_X=\psi'^*K_{Z'}+D_V,\qquad
+K_X+D=\psi'^*(K_{Z'}+D_{Z'}).
+$$
+Here $K_{Z'}+D_{Z'}\sim0$ since the reduced boundary in $\PP^2$ is a
+line plus a conic. More generally, for a double quotient $f$ of normal surfaces in
+characteristic zero, suppose the reduced ramification divisor $F$ is
+contained in an invariant reduced boundary $D$. The codimension-one
+ramification indices give
+$f^*D_T=D+F$ for the reduced image $D_T$. Interpreting pullbacks of Weil divisors in codimension one and choosing
+compatible canonical divisors, $K_X=f^*K_T+F$ gives the same logarithmic
+Hurwitz identity.
+This calculation supplies the boundary multiplicities that a
+corrected quotient statement must retain.
 
 ## Quotients on the torus and by polytope symmetries
 
@@ -113,9 +212,9 @@ Suppose $X$ has equation $z^2+f(x,y)=0$ and $\iota_{\mathrm{En}}(x,y,z)=(-x,-y,-
 $$
 \ZZ^2_{\mathrm{even}}=\{(a,b)\in\ZZ^2:a+b\in2\ZZ\},
 $$
-then $Y$ and $W$ are toric for the same polygon $Q$, with lattices $\ZZ^2$ and $\ZZ^2_{\mathrm{even}}$, respectively. Likewise $X$ and $Z$ use the same pyramid $P$ with lattices $\ZZ^3$ and $\{(a,b,c):a+b+c\in2\ZZ\}$. The quotient map $Y\to W$ branches at the torus-fixed vertices, and on the long boundary sides adjacent to the distinguished vertex. The index-two cover $Z\to W$ branches at that vertex and on those boundary sides; at isolated branch points away from $C_W$, the index-one cover $Z'\to W$ branches at the complementary subset (@prop:abcde-two-covers). In the square example $Q=[0,2]^2$, $Y=\PP^1\times\PP^1$ and $W$ has four $A_1$ torus-fixed points. In the triangle with vertices $(0,0),(2,0),(2,2)$, $Y=\PP^2$ and $W=\PP(1,1,2)$ [@AEGS25, §6B].
+then $Y$ and $W$ are toric for the same polygon $Q$, with lattices $\ZZ^2$ and $\ZZ^2_{\mathrm{even}}$, respectively. Likewise $X$ and $Z$ use the same pyramid $P$ with lattices $\ZZ^3$ and $\{(a,b,c):a+b+c\in2\ZZ\}$. The quotient map $Y\to W$ branches at torus-fixed points corresponding to the polygon vertices, and along the boundary divisors corresponding to the sides adjacent to the distinguished vertex that are long in $\ZZ^2_{\mathrm{even}}$ [@AEGS25, §6.5]. The boundary and isolated branch loci of the further covers $Z\to W$ and $Z'\to W$ must be distinguished from their common branch divisor $B_W$; their precise comparison is part of @qst:abcde-two-covers. In the square example $Q=[0,2]^2$, $Y=\PP^1\times\PP^1$ and $W$ has four torus-fixed points of type $A_1$. In the triangle with vertices $(0,0),(2,0),(2,2)$, $Y=\PP^2$ and $W=\PP(1,1,2)$; this is the boundary-ramified case computed above [@AEGS25, Examples 6.3--6.4].
 
-Write $\alpha:2={}_2\beta\subset\gamma$ when $\alpha$ is the ADE type of $X\to Y$, ${}_2\beta$ is the type of the index-two cover $Z\to W$, and $\gamma$ is the ADE type of the index-one cover $Z'\to W$; omit $\gamma$ when $\beta=\gamma$. The torus involution gives the following families [@AEGS25, §6B]:
+Write $\alpha:2={}_2\beta\subset\gamma$ when $\alpha$ is the ADE type of $X\to Y$, ${}_2\beta$ is the type of the index-two cover $Z\to W$, and $\gamma$ is the ADE type of the index-one cover $Z'\to W$; omit $\gamma$ when $\beta=\gamma$. The torus involution gives the following families [@AEGS25, §6.5]:
 
 | ADE cover | Index-two type | Index-one type when distinct |
 | --- | --- | --- |
@@ -127,19 +226,19 @@ Write $\alpha:2={}_2\beta\subset\gamma$ when $\alpha$ is the ADE type of $X\to Y
 | $\widetilde E_7$ | ${}_2\widetilde B_3$ | $\widetilde D_4$ |
 | $\widetilde A_{4n-1}$ | ${}_2\widetilde A_{2n-1}$ | |
 
-The toric quotient $(W,C_W)$ has the same polygon $Q$ in the even lattice. Its ADE label is read from this polygon, with the decorated cases determined by the non-klt singularities [@AT17, Fig. 9, Tables 2–3]. If $c$ is the distinguished vertex and $v_i$ the adjacent vertices, the sides $(c,v_i)$ that are long in the even lattice can be indexed by $i\equiv0\pmod4$. The map $Z\to W$ branches along their boundary divisors and at $c$, has two $A_1$ points over each intersection of such a divisor with $B_W$, and is unramified over the vertices $v_i$ indexed by $i\equiv2\pmod4$ [@AEGS25, §6B].
+The toric quotient $(W,C_W)$ has the same polygon $Q$ in the even lattice. Its ADE label is read from this polygon, with the decorated cases determined by the non-klt singularities [@AT17, Fig. 9, Tables 2–3]. If $c$ is the distinguished vertex and $v_i$ the adjacent vertices, the sides $(c,v_i)$ that are long in the even lattice can be indexed by $i\equiv0\pmod4$. The map $Z\to W$ branches along $B_W$, along the boundary divisors corresponding to these sides, and at the torus-fixed point of $W$ corresponding to $c$, has two $A_1$ points over each intersection of such a divisor with $B_W$, and is unramified over the torus-fixed points of $W$ corresponding to the vertices $v_i$ indexed by $i\equiv2\pmod4$ [@AEGS25, §6.5].
 
-For $Q=[0,2]^2$, take the two boundary fibers through $(2,2)$ and $B\in|\mathcal O(2,2)|$. The del Pezzo ADE type of $(Y,C+B/2)$ is $D_4$, that of $(W,C_W)$ is ${}'D_3^{-}$, and the index-two type is ${}_2{}'B_2^{-}$. The two anticanonical double covers of $W$ branch over complementary pairs of its four torus-fixed $A_1$ points, as well as over $B_W$. For the triangular $Q$, take the two sides through $(2,2)$ and $B\in|\mathcal O_{\PP^2}(2)|$. The quotient $W$ is the quadratic cone; $(Y,C)$ has type $A_1$ and $(W,C_W)$ type $A_0^-$. The index-two cover branches over $B_W$ and the long boundary side, with two $A_1$ points over that side's intersection with $B_W$ and two over the apex. The index-one cover branches over $B_W$ and the apex and is isomorphic to $\PP^2$ [@AEGS25, §6B].
+For $Q=[0,2]^2$, take the two boundary fibers on $Y$ corresponding to the sides meeting at $(2,2)$ and $B\in|\mathcal O(2,2)|$. The del Pezzo ADE type of $(Y,C+B/2)$ is $D_4$, that of $(W,C_W)$ is ${}'D_3^{-}$, and the index-two type is ${}_2{}'B_2^{-}$. The two anticanonical double covers of $W$ branch over complementary pairs of its four torus-fixed $A_1$ points, as well as over $B_W$. For the triangular $Q$, take $C$ to be the sum of the boundary curves on $Y$ corresponding to the two sides meeting at $(2,2)$ and $B\in|\mathcal O_{\PP^2}(2)|$. The quotient $W$ is the quadratic cone; $(Y,C)$ has type $A_1$ and $(W,C_W)$ type $A_0^-$. The index-two cover branches over $B_W$ and the boundary divisor corresponding to the long side, with two $A_1$ points over that divisor's intersection with $B_W$ and two over the apex. The index-one cover branches over $B_W$ and the apex and is isomorphic to $\PP^2$ [@AEGS25, §6.5].
 
-For a polytope involution $\tau(x,y)=(x^{-1},-y)$, take $\iota_{\mathrm{En}}(x,y,z)=(x^{-1},-y,-z)$. In the affine $\widetilde A_{2n-1}$ case, the involution is $(x,y,z)\mapsto(qx^{-1},-y,-z)$ and sends $\theta_i$ to $\theta_{4n-i}$; the defining equation is invariant exactly when $c_i=c_{-i}$ [@AEGS25, §6C]. In the finite $A_{4n-1}$ example, the symmetric equation has
+For a polytope involution $\tau(x,y)=(x^{-1},-y)$, take $\iota_{\mathrm{En}}(x,y,z)=(x^{-1},-y,-z)$. In the affine $\widetilde A_{2n-1}$ case, the involution is $(x,y,z)\mapsto(qx^{-1},-y,-z)$ and sends $\theta_i$ to $\theta_{4n-i}$; the defining equation is invariant exactly when $c_i=c_{-i}$ [@AEGS25, §6.6]. In the finite $A_{4n-1}$ example, the symmetric equation has
 $$
 f=y^2+x^{-2n}+\sum_{i=1}^{2n-1}a_ix^{-2n+i}+a_{2n}
 +\sum_{i=1}^{2n-1}a_{4n-i}x^{2n-i},
 \qquad a_i=a_{4n-i},
 $$
-giving $2n$ free parameters. With $u=y+\sqrt{-1}z$ and $v=y-\sqrt{-1}z$, the equation becomes $uv+f=0$ and the involution on the eliminated-coordinate chart is $(x,u)\mapsto(x^{-1},-u)$ [@AEGS25, §6C].
+giving $2n$ free parameters. With $u=y+\sqrt{-1}z$ and $v=y-\sqrt{-1}z$, the equation becomes $uv+f=0$ and the involution on the eliminated-coordinate chart is $(x,u)\mapsto(x^{-1},-u)$ [@AEGS25, §6.6].
 
-The polytope involution gives these further families [@AEGS25, §6C]:
+The polytope involution gives these further families [@AEGS25, §6.6]:
 
 | ADE cover | Index-two type | Index-one type |
 | --- | --- | --- |
@@ -149,11 +248,11 @@ The polytope involution gives these further families [@AEGS25, §6C]:
 | $\widetilde D_{4n}$ | ${}_2\widetilde B_{2n}$ | $\widetilde D_{2n+2}^{\prime\prime}$ |
 | $\widetilde A_{4n-1}$ | ${}_2\widetilde C_{2n}$ | $\widetilde D_{2n+4}^{\prime\prime\prime\prime}$ |
 
-In the first row $Y=\PP(1,1,2n)$ and its minimal resolution is $\mathbb F_{2n}$. The lifted involution fixes four points: two on the negative section and two on a positive section. Their images give four $A_1$ points in the quotient of $\mathbb F_{2n}$; after the contraction to $W$, three singularities remain. The one on $C_W$ has resolution chain with negatives of self-intersections $(2,n+1,2)$. The symmetry condition $a_i=a_{4n-i}$ yields the $2n$ parameters above. The corresponding formula for $A_{4n-3}$ has a fixed curve, so it does not define an Enriques-type involution [@AEGS25, §6C].
+In the first row $Y=\PP(1,1,2n)$ and its minimal resolution is $\mathbb F_{2n}$. The lifted involution fixes four points: two on the negative section and two on a positive section. Their images give four $A_1$ points in the quotient of $\mathbb F_{2n}$; after the contraction to $W$, three singularities remain. The one on $C_W$ has resolution chain with negatives of self-intersections $(2,n+1,2)$. The symmetry condition $a_i=a_{4n-i}$ yields the $2n$ parameters above. The corresponding formula for $A_{4n-3}$ has a fixed curve, so it does not define an Enriques-type involution [@AEGS25, §6.6].
 
 ## Components in stable Enriques degenerations
 
-For the $(18,2,0)_1$ cusp of the degree-four hyperelliptic K3 moduli space, the maximal Type III degeneration has sixteen $A_0^-$ components; the other degenerations arise by smoothing double curves according to relevant elliptic subdiagrams. The $C_3$ drawing in the third row of [@AEGS25, Fig. 19] must be read as a primed $A_3$ diagram when passing from the full reflection diagram, with both $(-2)$- and $(-4)$-roots, to the $(-2)$ reflection diagram that labels components [@AE22, Fig. 15]. For the $(18,0,0)_1$ cusp, the maximal model starts with eighteen $A_0^-$ components. The blowup at $R\cap D_1$ on adjacent components, followed by contraction of the resulting fiber classes, produces the partially collapsed “smashed pumpkin” model. This edge contracts in every non-maximal degeneration; its adjacent components contract only when their $A_0^-$ conic sides have not been smoothed. Relevant maximal parabolic subdiagrams determine Type II components of affine ADE type [@AEGS25, §7A–B].
+For the $(18,2,0)_1$ cusp of the degree-four hyperelliptic K3 moduli space, the maximal Type III degeneration has sixteen $A_0^-$ components; the other degenerations arise by smoothing double curves according to relevant elliptic subdiagrams. The $C_3$ drawing in the third row of [@AEGS25, Fig. 19] must be read as a primed $A_3$ diagram when passing from the full reflection diagram, with both $(-2)$- and $(-4)$-roots, to the $(-2)$ reflection diagram that labels components [@AE22, Fig. 15]. For the $(18,0,0)_1$ cusp, the maximal model starts with eighteen $A_0^-$ components. The blowup at $R\cap D_1$ on adjacent components, followed by contraction of the resulting fiber classes, produces the partially collapsed “smashed pumpkin” model. This edge contracts in every non-maximal degeneration; its adjacent components contract only when their $A_0^-$ conic sides have not been smoothed. Relevant maximal parabolic subdiagrams determine Type II components of affine ADE type [@AEGS25, §§7.1–7.2].
 
 The Enriques quotient of a Type III K3 stable model is determined by the folding involution $J$ at each of the five cusps (@cons:fen2-cusp-involutions). At cusp $1$ the action on the spherical dual complex is antipodal, and the quotient has dual complex $\RP^2$; its components occur in exchanged pairs. At cusps $2$, $3$, and $4$ the action is a reflection, giving both exchanged components and fixed components of B type. At cusp $5$ the action agrees on the dual complex with the del Pezzo involution: every component is fixed and its quotient belongs to the torus-involution family above. The ramification divisor forms a cycle at cusps $1$ and $5$ and a chain at cusps $2$, $3$, and $4$. Type II components correspond to relevant connected parts of maximal parabolic subdiagrams, with the same folding rule [@AEGS25, §7C–D].
 

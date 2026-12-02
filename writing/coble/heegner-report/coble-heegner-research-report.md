@@ -968,70 +968,38 @@ If the descent of $L$ is ample, then $K_{V^\sharp}+\epsilon R^\sharp$ is ample.
 
 ### The resolved-cover moduli problem {#sec-cover-moduli}
 
-The autonomous strategy should begin with a stack of labeled K3-cover data.
-The following definition is a mathematical specification; representability and equivalence with the singular pair moduli are required theorems.
+The surface target is the functor of @def:coble-surface-family, with the chosen degree-two variant of @def:coble-family-degree-two where stated. The auxiliary direct construction retains further cover and involution data. The next two definitions fix those data on the one-node open locus over locally Noetherian complex schemes; they do not define all smooth Coble surfaces, and their relationship is @prob:cover-singular-equivalence.
 
-::: {.definition #def:resolved-coble-cover-tuple title="The tuple $(\widetilde{\mcx}/S,\mce,\iota_{\Co},\iota_{\mathrm{dP}},\mch,\mcc)$" defines="$\widetilde{\mcx}/S$; $\mce$; $\iota_{\Co}$; $\iota_{\mathrm{dP}}$; $\mch$; $\mcc$"}
-Over a scheme (@def:scheme-as-lrs) $S$, consider the tuple
+::: {.definition #def:resolved-coble-cover-tuple title="Coble K3 covers with a second involution and a contraction" defines="$\mathfrak R_2$"}
+Consider the groupoid over $B$ whose objects consist of an object $(q:X\to S,h_S)$ of $\mathcal K_2(B)$, a second involution $j\in\operatorname{Aut}_B(X)$, and a projective contraction $c:X\to X^\sharp$ over $B$ with the following properties. Write $\iota=\iota_{\Co}$ for the cover involution, $E$ for its ramification divisor and $h=q^*h_S$.
 
-\[
-(\widetilde{\mcx}/S,
- \mce,
- \iota_{\Co},
- \iota_{\mathrm{dP}},
- \mch,
- \mcc)
-\]
+1. $X\to B$ is a smooth proper K3 family. The involutions $j$ and $\iota$ commute, $j^*$ is $-1$ on each fibre's holomorphic two-form, and $j^*h=h$. The divisorial fixed locus $R_X$ of $j$ is a relative effective Cartier divisor flat over $B$.
+2. $X^\sharp\to B$ is flat and projective. On every geometric fibre, $c$ is the contraction of $E$ to one $A_1$ point and is an isomorphism elsewhere; no other ADE singularities are included in this definition.
+3. The morphism $c$ is equivariant for both involutions, and $h$ is the pullback of a relatively ample class in $\operatorname{Pic}_{X^\sharp/B}(B)$. Thus the prescribed contraction exists in the family, rather than being inferred from fibrewise intersection numbers.
+4. The induced involution on $S=X/\langle\iota\rangle$ preserves $h_S$ and its branch divisor.
 
-with the following properties.
-
-1. $\widetilde{\mcx}/S$ is a family of K3 surfaces, or a family with the controlled ADE singularities allowed by the period problem.
-
-2. $\mce$ is a relative Cartier divisor whose geometric fibers (@def:fiber-cofiber) are smooth $(-2)$-curves.
-
-3. $\iota_{\Co}$ is a nonsymplectic involution whose divisorial fixed locus is $\mce$.
-
-4. $\iota_{\mathrm{dP}}$ is a commuting nonsymplectic involution whose divisorial fixed locus is the ramification divisor $\mcr$; this is a requirement on the tuples of the moduli problem, and the representative that the polarization $U(2)$ supplies on a classical Coble cover is not an automorphism but a lattice isometry (@cor:no-del-pezzo-involution-coble-cover), so the requirement is part of what the problem imposes and not a property read off those covers.
-
-5. $\mch$ is a relatively nef and big line bundle with $\mch_s^2=4$ and $\mch_s\cdot\mce_s=0$.
-
-6. $\mcc$ specifies the positive/nef chamber in which $\mce$ is effective and $\mch$ gives the desired contraction.
-
-7. Fiberwise contraction of $\mce$ gives an $A_1$-surface on which the Coble involution descends and fixes the node.
+Arrows are Cartesian isomorphisms of the families commuting with $q$, $c$, $\iota$ and $j$ and carrying $h_S$ and the indicated divisors to their counterparts. Pullback gives the functor on bases. A relative Picard class is the chosen polarization datum; a representing line bundle is additional data. Let $\mathfrak R_2$ denote the fppf stackification of this groupoid.
 :::
 
-The chamber and the effective root are part of the data because an abstract lattice marking does not determine which root is represented by the exceptional curve or which degree-$4$ class gives the projective model.
+The symbols $\iota_{\mathrm{dP}}$ and $\mch$ in the calculations below refer to $j$ and $h$. A marked object's chamber $\mcc$ is the image of its actual ample cone under that marking; its closure is the marked nef cone. This chamber is determined by the surface and the marking. Extra markings are defined in @def:coble-marking-change-group. Forgetting $j$, $c$ and a marking gives maps to the corresponding cover problem, whose essential images must be determined. In particular, an integral lattice involution need not be induced by an automorphism of a given surface (@cor:no-del-pezzo-involution-coble-cover).
 
 ### The singular-pair moduli problem {#sec-singular-moduli}
 
-::: {.definition #def:singular-coble-pair-tuple title="The tuple $(\mcv^\sharp/S,\mcl^\sharp,\tau_{\mathrm{dP}},\mcr^\sharp)$" defines="$\mcv^\sharp/S$; $\mcl^\sharp$; $\tau_{\mathrm{dP}}$; $\mcr^\sharp$"}
-Over $S$, consider the tuple
+::: {.definition #def:singular-coble-pair-tuple title="Polarized log Enriques pairs with an involution" defines="$\mathfrak S_2$"}
+Consider the groupoid over $B$ whose objects are $(g:V^\sharp\to B,h^\sharp,\tau,R^\sharp)$ with the following properties.
 
-\[
-(\mcv^\sharp/S,
- \mcl^\sharp,
- \tau_{\mathrm{dP}},
- \mcr^\sharp)
-\]
+1. The morphism $g$ is flat and projective with normal rational geometric fibres, each smooth away from exactly one singularity of type $\frac14(1,1)$. The relative reflexive canonical powers commute with base change, $\omega_{V^\sharp/B}^{[2]}$ is invertible, and $\omega_{V_b^\sharp}^{[2]}\simeq\mathcal O_{V_b^\sharp}$ for every geometric $b$. The last condition is global on the fibre; the local singularity type does not imply it (research#841).
+2. The section $h^\sharp\in\operatorname{Pic}_{V^\sharp/B}(B)$ is relatively ample and has square two on each geometric fibre. It need not have a chosen representative on the total space.
+3. The element $\tau\in\operatorname{Aut}_B(V^\sharp)$ is an involution preserving $h^\sharp$. Its divisorial fixed locus $R^\sharp$ is a relative effective $\mathbb Q$-Cartier divisor, flat over $B$, relatively ample, with $(R_b^\sharp)^2=8$.
+4. For a fixed sufficiently small rational $\epsilon>0$, the pair $(V^\sharp,\epsilon R^\sharp)$ is a family of KSBA stable pairs: the geometric fibres are klt and $K_{V^\sharp/B}+\epsilon R^\sharp$ is relatively ample, with the reflexive log-canonical powers satisfying the Kollár base-change condition.
 
-such that each geometric fiber (@def:fiber-cofiber) has the following properties.
-
-1. $V^\sharp$ is a normal rational surface with one $\frac{1}{4}(1,1)$ singularity.
-
-2. $K_{V^\sharp}\sim_{\bQ}0$.
-
-3. $L^\sharp$ is an ample degree-$2$ class.
-
-4. $\tau_{\mathrm{dP}}$ is an involution whose divisorial fixed locus is $R^\sharp$.
-
-5. $R^\sharp$ is ample, $\bQ$-Cartier, and $(R^\sharp)^2=8$.
-
-6. The canonical index-one cover is a K3 surface with one $A_1$ singularity.
+Arrows are Cartesian isomorphisms preserving the class, involution and divisor. Let $\mathfrak S_2$ denote the fppf stackification. A global canonical cover, its deck automorphism, a simultaneous resolution, a marking and a trivialization of $\omega^{[2]}$ are not part of this datum.
 :::
 
-::: {.problem #prob:cover-singular-equivalence title="Required theorem (equivalence of the two open moduli problems)"}
-After accounting for the Weyl ambiguity of the exceptional root, contraction, canonical cover, and quotient define inverse equivalences between the direct resolved-cover stack and the direct singular-pair stack.
-The equivalence is compatible with base change and automorphisms.
+::: {.problem #prob:cover-singular-equivalence title="The resolved-cover and contracted-pair comparison in families"}
+Construct the contraction-and-quotient map on the locus of $\mathfrak R_2$ whose quotient has the properties of $\mathfrak S_2$. Determine its essential image, prove the required relative contraction and canonical-cover statements, and identify the inverse construction with its precise gerbe and simultaneous-resolution data. In particular, determine whether deck rigidification of this locus is equivalent to $\mathfrak S_2$, or what additional data and locus restrictions are necessary. The comparison must respect arbitrary base change and isomorphism sheaves, including stabilizers.
+
+Then compare these functors with $\mathcal C_2$ and $\mathcal K_2$: characterize exactly when the auxiliary involution and contraction exist, and determine their forgetting maps. The fibrewise local $\frac14(1,1)$ calculation supplies none of these family assertions. A raw equivalence that forgets the cover's deck subgroup cannot be fully faithful, since that nontrivial automorphism maps to the identity; @prop:coble-cover-root-gerbe gives the corresponding rigidification for the smooth branch-pair problem. These are the original geometric comparison obligations of research#666, with the necessary inertia correction made explicit.
 :::
 
 ### Four arithmetic groups that must not be conflated {#sec-four-groups}
@@ -2109,28 +2077,24 @@ is relatively big and nef.
 The local analysis differs from the Enriques case because the Coble involution has a divisorial fixed locus on the resolved K3 model.
 One must analyze fixed components, fixed double curves, triple points, and the interaction between $\mcc$ and the conductor.
 
-## Relative Proj and the stable model {#sec-relative-proj}
+## The stable contraction from the dlt model {#sec-relative-proj}
 
-The dlt model is not the KSBA stable model.
-The stable model is the relative log canonical model
-
+For an actual dlt family $f:\widetilde{\mathcal V}\to B$ constructed in @sec-coble-dlt, put
 \[
-\Proj_C
-\bigoplus_{m\ge0}
-H^0\!\left(
-\widetilde{\mcv},
- m\left(
- K_{\widetilde{\mcv}}
- +\frac{1+\epsilon}{2}\mcc
- +\epsilon\mcr_{\wV}
- \right)
-\right).
+D=K_{\widetilde{\mathcal V}/B}
+  +\frac{1+\epsilon}{2}\mathcal C
+  +\epsilon\mathcal R_{\widetilde{\mathcal V}}.
 \]
+For a positive integer $\ell$ clearing the Cartier indices, its relative log canonical algebra is
+\[
+\bigoplus_{m\ge0}f_*\mathcal O_{\widetilde{\mathcal V}}(m\ell D).
+\]
+Where finite generation, base change and the stable-pair hypotheses have been established, its relative Proj is the candidate stable contraction. This formula is not a construction of the central fibre or a classification of its components.
 
-After contracting $\mcc$ to the singular Coble family, its agreement with the relative Proj for a sufficiently divisible multiple of $\mcr^\sharp$ is @prob:stable-proj.
+The geometric input is the decorated integral-affine sphere, its surgery and collision data, the associated divisor model, and the dlt quotient. Apply the construction and stable-contraction steps of [@AEGS25, §4.4, §4.6, Definition 4.7, Proposition 4.8 and Corollary 4.9], with the Coble hypotheses proved, and compare the resulting component types and gluing with [@AEGS25, §§6--7]. The regions in which stable combinatorial type is constant must then be related to the proposed semifan using [@AE23, Theorem 9.3] and the geometric argument of [@AEGS25, Theorem 5.9]. The [literature tree](#sec-coble-annotated-bibliography) identifies the upstream realization, surgery and divisor theorems.
 
-::: {.problem #prob:stable-proj title="Required theorem (stable contraction)"}
-Determine exactly which curves, components, and conductor strata are contracted by the above relative Proj, and prove that the resulting family is the KSBA stable family of pairs $(V^\sharp,\epsilon R^\sharp)$.
+::: {.problem #prob:stable-proj title="The stable contraction and its geometric classification"}
+For every admissible Type II and Type III Coble degeneration constructed from the specified affine data, determine which curves, components and conductor strata the above log canonical model contracts. Prove the required relative generation and base change, identify the surviving component pairs and their gluing, and prove that the output is the stable family with the prescribed generic pair. Compare this family with $(V^\sharp,\epsilon R^\sharp)$ only after proving the resolved-to-contracted comparison of @qst:coble-resolved-contracted-ksba-comparison. Show that the construction realizes all the boundary types claimed in @prob:component-classification. These are the geometric obligations of research#669 and #740.
 :::
 
 ## Component classification problem {#sec-component-classification}
@@ -2268,27 +2232,19 @@ The normalized arithmetic restriction above does not settle the second assertion
 
 ### The open KSBA moduli functor {#sec-open-ksba}
 
-Let $\mathfrak M_{\Co,2}^{\circ}$ denote the direct open moduli stack of singular Coble data for which the pair $(V^\sharp,\epsilon R^\sharp)$ is klt and $K_{V^\sharp}+\epsilon R^\sharp$ is ample.
-Define $\overline{\mathfrak M}_{\Co,2}\uksba$ to be its closure in the appropriate KSBA stack with fixed coefficient and volume.
+Let $\mathfrak M_{\Co,2}^{\circ}$ denote the image of $\mathfrak S_2$ in the KSBA stack of pairs after forgetting the auxiliary involution and polarization class, on the component under consideration. Determine this image as part of @prob:cover-singular-equivalence; it is not asserted to retain all the original data. Define $\overline{\mathfrak M}_{\Co,2}\uksba$ as its reduced closure with the fixed coefficient, volume and other numerical invariants of those pairs. Distinguish this stable-pair image from both $\mathfrak S_2$ and its cover presentation.
 
 The divisor $R^\sharp$ must be defined universally as the divisorial fixed locus of the descended del Pezzo involution.
 Choosing a divisor separately on each fiber does not define a moduli problem.
 
 ### Autonomous target theorem {#sec-autonomous-target}
 
-::: {.problem #prob:autonomous-theorem title="Target theorem A (autonomous Coble compactification)"}
-The direct open period map identifies
+::: {.problem #prob:autonomous-theorem title="Target theorem A: autonomous Coble compactification"}
+For the specified direct degree-two functor, determine its open period image and prove a coarse period isomorphism with the quotient of that image by its universal geometric monodromy group. Determine the corresponding stack presentation separately, retaining or rigidifying the stated inertia and resolving the chamber ambiguity. The group cannot be defined as the denominator that makes the desired comparison work.
 
-\[
-\mathfrak M_{\Co,2}^{\circ}
-\homotopic
-\Gamma_{\Co,2}^{\mathrm{dir}}
-\backslash\bD_{\Co}^{\circ},
-\]
+Construct the direct KSBA compactification and prove that its normalization is the semitoroidal compactification for the explicit direct Coble semifans. Determine all cusps, stabilizer chambers, Type II and Type III stable component pairs and their gluing, and the fan-versus-semifan loci. Prove the geometric realization and completeness of the boundary classification.
 
-for an explicit hyperplane complement.
-The normalization of $\overline{\mathfrak M}_{\Co,2}\uksba$ is the semitoroidal compactification defined by the explicit direct Coble semifans.
-All cusps, Coxeter diagrams, Type II and Type III strata, and fan-versus-semifan loci are explicitly determined.
+Complete the original unpolarized objective as well: construct the compactification and moduli interpretation of @qst:coble-unpolarized-compactification and prove its relationship to the degree-two and plane-presentation constructions. A theorem for one chosen polarization does not by itself supply this last assertion. Research#671 owns these complete targets.
 :::
 
 This theorem is logically independent of the Enriques Heegner comparison.
@@ -2411,25 +2367,18 @@ Clause two, the semitoroidal identification of the normalized KSBA closure, wait
 
 Let $\discriminant_\alpha$ be the $(-2)$-Heegner divisor in the degree-$2$ Enriques period quotient, defined using a fixed embedded root.
 
-::: {.problem #prob:comparison-theorem title="Target theorem B (comparison with the Enriques Heegner divisor)"}
-The direct Coble period quotient is canonically isomorphic to the normalization of $\discriminant_\alpha$.
-Under this isomorphism:
+::: {.problem #prob:comparison-theorem title="Target theorem B: the Enriques Heegner comparison"}
+Identify the actual direct degree-two period image with the corresponding geometric open locus in the normalization of the Enriques Heegner divisor $\discriminant_\alpha$. The full arithmetic normalization and the smooth geometric open are distinct (@lem:d2-degree-two-base). Prove all of the following comparisons on their specified domains.
 
-1. the direct and Heegner arithmetic groups agree;
+1. Identify the universal geometric monodromy group of the direct functor and compare it with the restricted Enriques stabilizer. The chamber-free arithmetic equality is @cor:four-groups-decided; the memberwise chamber-inclusive equality fails at the member of @thm:chamber-subscript-image. Determine the actual geometric consequence without changing either definition.
+2. Construct the maps to $\mathcal F_{\mathrm{En}}$, $\mathcal F_{\mathrm{En},2}$, $\mathcal F_{(2,2,0)}$ and $\mathcal F_4$ with their necessary added structure, and prove that the period diagram commutes.
+3. Prove that the direct projective construction and the Heegner specialization yield the compared geometric objects in families, on exactly the loci where this holds.
+4. Identify the direct integral cusps, their stabilizers and chambers with the corresponding Enriques and K3 data.
+5. Compare the actual relative stable divisor with the AEGS ramification divisor $R_Z$, including its extension and contraction in degeneration.
+6. Identify the normalization of the direct KSBA closure with the normalized Heegner closure in the AEGS compactification. Determine separately any stronger claim about the closure before normalization, boundary identifications or decorated-root separation.
 
-2. the period maps to $\mcf_{\mathrm{En}}$, $\mcf_{\mathrm{En},2}$, $\mcf_{(2,2,0)}$, and $\mcf_4$ commute;
-
-3. the direct projective construction agrees with the Heegner specialization;
-
-4. the direct cusps and Coxeter diagrams map to the corresponding Enriques and K3 data;
-
-5. the direct stable divisor agrees with the restriction of the AEGS ramification divisor $R_Z$; and
-
-6. the direct semitoroidal compactification is the normalization of the KSBA closure of the Heegner divisor inside the AEGS compactification.
+The arithmetic restriction theorem @thm:coble-semitoroidal-normalized-closure is an input to the sixth assertion. It is not a replacement for the family, divisor and stable-limit comparisons. Research#650 and #671 own this comparison with Target A.
 :::
-
-Target theorem B is the comparison theorem of @sec-central-problem.
-**Status, clause by clause, and it is a target theorem.** The first clause at its stated memberwise chamber reading is false: @thm:chamber-subscript-image gives an explicit obstruction at $b_\star$. The integral reflected label comparison is affirmative (@thm:reflected-pair-integral-gluing); the generic direct group and the chamber-free four-label image equal $\Gamma^{\mathrm{Hdg}}_{\Co,2}=\Gamma^{\mathrm{cong}}_{\Co,2}\intersect\Orth^+(T_\Co)$, but this does not establish the original chamber-inclusive equality.
 
 ## Proof strategies and research programs {#sec-strategies}
 
@@ -3142,72 +3091,14 @@ In Case B, (B3) is used to make each induced wall reflection integral on $\bar S
 
 ## Dependency graph for further work {#sec-dependency-graph}
 
-The following diagram records the logical order of the autonomous strategy.
-An arrow means that the lower statement uses the upper statement.
+The [goal and dependency table](#sec-coble-goals-and-dependencies) is the common order for this chapter and the GitHub tree. Its first input is the actual surface, cover, polarization and contracted-pair functors. Two branches then supply the stable-model construction:
 
-\[
-\begin{tikzcd}[row sep=large,column sep=large]
-\text{projective coverage}
- \arrow[d]
-& \text{labeled lattice rigidity}
- \arrow[d]
-\\
-\text{direct period theorem}
- \arrow[r]
-& \text{geometric monodromy group}
- \arrow[d]
-\\
-\text{integral cusp classification}
- \arrow[d]
-& \text{full-lattice cusp lifts}
- \arrow[dl]
-\\
-\text{Vinberg chambers and parabolics}
- \arrow[d]
-\\
-\text{integral-affine realization}
- \arrow[d]
-\\
-\text{algebraic involutions and dlt quotients}
- \arrow[d]
-\\
-\text{component classification and relative Proj}
- \arrow[d]
-\\
-\text{geometric relevance and direct semifans}
- \arrow[d]
-\\
-\text{direct KSBA normalization theorem}.
-\end{tikzcd}
-\]
+- Geometric comparison supplies the relative divisor, involutions, contractions and the relation to the intended Coble objects (@prob:projective-coverage, @prob:cover-singular-equivalence, @prob:period-diagram).
+- Integral cusp classification supplies the acting group, cusp stabilizer images and complete chambers; those supply the affine data, surgeries and compatible triangulations (@prob:coxeter-completeness, @prob:affine-realization).
 
-The later comparison with the Heegner divisor requires, in addition,
+The branches meet at equivariant Kulikov and divisor models, the dlt quotient and the stable contraction (@prob:algebraic-extension, @prob:dlt-quotient, @prob:stable-proj). Their component classification and geometric constancy statements then supply the direct semifan and KSBA comparison (@prob:component-classification, @prob:direct-semifan, @prob:autonomous-theorem, @prob:comparison-theorem). The final comparison cannot be a prerequisite of the degeneration construction that it uses.
 
-\[
-\begin{tikzcd}[row sep=large,column sep=large]
-\text{embedded-chain comparison}
- \arrow[d]
-& \text{group equality}
- \arrow[d]
-\\
-\text{commuting open-period diagram}
- \arrow[d]
-& \text{universal divisor comparison}
- \arrow[dl]
-\\
-\text{cusp and Coxeter comparison}
- \arrow[d]
-\\
-\text{semifan comparison}
- \arrow[d]
-\\
-\text{identification of KSBA closures}.
-\end{tikzcd}
-\]
-
-The arithmetic cusp classification precedes the Coxeter theorem because the lattice and group acting at a cusp must be known before a chamber is computed.
-The stable-model analysis precedes the relevance marking because relevance is defined by the relative Proj.
-Any proof order that reverses either dependency risks classifying the wrong objects.
+The normalized arithmetic Heegner restriction is already proved. Decorated-root boundary Torelli and normality before normalization are additional geometric questions, with their own specified targets. Alternative strategies in @sec-strategies are alternatives: using one does not make every lemma of every other strategy necessary. Independent finite-order lifting computations require their own consumer and do not enter this chain merely because they involve the same lattice.
 
 ## Summary of results {#sec-status-ledger}
 
@@ -3220,11 +3111,11 @@ The table lists each statement, whether it is proved, and the section that prove
 | Explicit equivariant smoothing | established for the projective family | @sec-equivariant-smoothing |
 | Coverage of the complete Coble locus | required theorem | @sec-projective-coverage |
 | The direct period image misses every $(-2)$-Heegner divisor of $T_\Co$ | proved | @thm:direct-period-misses-root-walls |
-| Target theorem A, first clause | published in the unpolarized form [@DK13, Prop. 3.2]; no root divisor is met (@thm:direct-period-misses-root-walls) and one $(-4)$-divisor is (@thm:direct-period-meets-minus-four), so the complement is a proper nonempty subarrangement; which $(-4)$-divisors are met is the record of @thm:B24, part 2, its level set computed at @rmk:coble-discriminant-levels; the polarized refinement is decided: the sign is in $\Gamma^{\mathrm{geom}}_{\Co,2}$ through the isotropy $I_\Co$ (@thm:sign-is-isotropy) and in no loop (@thm:no-loop-carries-the-sign), and it is a word in the reflection group (@thm:coble-block-sign-in-w) | @sec-autonomous-target |
+| Target theorem A, first clause | the cover-stack universal monodromy and smooth period loci are established in @thm:gamma-co-is-the-stack-monodromy and @lem:d2-degree-two-base; the auxiliary direct functor, its coarse image and stack comparison remain @prob:cover-singular-equivalence and @prob:period-diagram | @sec-autonomous-target |
 | Target theorem A, clause three, the cusps | the cusp lattice is one lattice at every cusp (@thm:one-cusp-lattice), computed at the four public representatives: rank $9$, determinant $512$, signature $(1,8)$, $2$-elementary with $a=9$, $\delta=1$, that is $I_{1,8}(2)$ (`computations/reports/coble_671-four-cusps-run.txt`); the cusps themselves are four $0$-cusps and seven $1$-cusps (@prop:coble-cong-point-stabilizer(3), @cor:coble-heegner-integral-plane-descent), and the semifans at the four $0$-cusps are @thm:coble-pair-semifan | @sec-autonomous-target |
 | Target theorem A, clause three, the diagrams | the four folded Coxeter diagrams, and with them the Type II and Type III strata at the labelled cusps, are not established: what each cusp owes is the image $\Gamma_e\le\Orth(I_{1,8}(2))$ of its stabilizer, which is a congruence subgroup fixed by a finite discriminant datum (@lem:cusp-image-is-finite), and two inputs are missing — that finite computation on $O(A_{T_\Co})$, with $P$ transported to the cusp, and the relevance marking for the fan-versus-semifan reading (@prob:coxeter-completeness, @warn:coble-marking); the basis of the public row is no longer among them, the artifact's `standard_gram` supplying it; at a labelled cusp the image is $\rho_K^{-1}(\Stab_{\Orth(q_K)}(e_0))$, one class $e_0=[h/2]$ of $A_K$, and it contains **every** reflection of the cusp lattice, so the labelled chamber is the unpolarized chamber and the labelled diagram is the nine-node Coble diagram with no node deleted (@lem:cusp-image-is-the-stabilizer-of-a-class, @thm:labelled-chamber-is-the-unpolarized-chamber); what the four published representatives still need is the transport of that one class along each, and the relevance marking decides the fan-versus-semifan reading | @sec-coxeter |
 | Target theorem A, clause two | not established; it waits on @sec-coble-dlt and on the diagrams above | @sec-autonomous-target |
-| The sign $\iota$: loops versus isotropy | the loop monodromy is $\Gamma^{\mathrm{dir}}_{\Co,2}/\{\pm\id\}$ and no loop carries $\iota$ (@thm:no-loop-carries-the-sign); the orbifold group of @def:geometric-monodromy is $\Gamma^{\mathrm{dir}}_{\Co,2}$, supplied by the isotropy $I_\Co$ (@thm:sign-is-isotropy) | @thm:sign-is-isotropy |
+| The sign $\iota$: the specified projective presentation versus its stack | @thm:no-loop-carries-the-sign concerns the stated presentation; @thm:sign-is-isotropy supplies its stack inertia. Universal cover monodromy is the independently defined image of @def:gamma-co-groups, not the monodromy of an arbitrary chosen parameter space | @thm:sign-is-isotropy |
 | The level sets of the discriminant forms of $S_\Co$ and $T_\Co$ | computed exactly: $528$, $496$, $496$, $528$ and $528$, $528$, $496$, $496$ over the $2048$ classes | @rmk:coble-discriminant-levels |
 | A primitive $(-4)$-class in $T_{\Co,b}\intersect\Pic$ at the member $b_\star$ | proved, with the class $D_{1,+}-\widehat\iota_{\Co,b_\star}(D_{1,+})$ of two components of split ruling fibres | @thm:direct-period-meets-minus-four |
 | $T_{\Co}\cong\langle2\rangle\oplus U(2)\oplus E_8(2)$ | established | @sec-orthogonal-complement |
@@ -3235,7 +3126,7 @@ The table lists each statement, whether it is proved, and the section that prove
 | Stable divisor $R^\sharp$ and numerical formulas | established on the projective one-node locus | @sec-ramification-divisor |
 | Open KSBA pair $(V^\sharp,\epsilon R^\sharp)$ | established fiberwise on the general locus | @sec-canonical-contraction |
 | Direct moduli equivalence in families | required theorem | @sec-singular-moduli |
-| Equality of four arithmetic groups | required theorem | @sec-four-groups |
+| Equality of four arithmetic groups | established for the chamber-free labelled groups by @cor:four-groups-decided; the memberwise chamber condition differs at @thm:chamber-subscript-image. No equivalence of geometric functors follows from this equality alone | @sec-four-groups |
 | Full orthogonal stabilizer exact sequence | established lattice lemma | @sec-stabilizer-sequence |
 | Unpolarized cusp count | established with standard lattice input | @sec-unpolarized-cusps |
 | Stable cusp count: $527$ $0$-cusps and $189\,720$ $1$-cusps | established; the $0$-cusp count is @thm:coble-zero-cusp-count(2) | @sec-finite-orbits |
@@ -3246,8 +3137,8 @@ The table lists each statement, whether it is proved, and the section that prove
 | The tuple of integral-affine data | defined; realization open | @sec-coble-integral-affine-tuple |
 | Direct dlt and stable-model theorem | open | @sec-coble-dlt |
 | Exact Coble semifans | established at the four $0$-cusps of $\bD(T_\Co)/R_{\gent}$ by restriction, with the effective marking given by @thm:semifan-restriction (the actual group is determined by @thm:gamma-co-is-the-stack-monodromy, and @thm:o2-positive-parabolic-families proves that no line orbit splits); no marking at the one $0$-cusp of $F^{\mathrm{un}}_\Co$ | @sec-direct-semifans, @sec-coble-pair-semifan |
-| Normalization of the Heegner KSBA closure | target theorem | @sec-heegner-target |
-| Target theorem B, clause by clause | clause 1 refuted for the memberwise chamber datum (@thm:chamber-subscript-image); clauses 2 to 6 and the canonical isomorphism at the head of the statement are separate questions | @sec-heegner-target |
+| Normalized arithmetic Heegner restriction | proved by @thm:coble-semitoroidal-normalized-closure and @cor:coble-polarized-semitoroidal-closures; direct stable-family identification and any comparison before normalization remain separate | @sec-heegner-target |
+| Target theorem B | its arithmetic group and normalization inputs are stated above; the geometric family, divisor, stable-limit and boundary comparisons remain the precisely scoped assertions of @prob:comparison-theorem | @sec-heegner-target |
 
 : Statements of the report and the sections that prove or state them. {#tbl-status-ledger}
 

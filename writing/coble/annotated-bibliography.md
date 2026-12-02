@@ -1,6 +1,315 @@
 # Coble surfaces moduli: annotated bibliography {#sec-coble-annotated-bibliography}
 
-## Coble geometry and moduli
+## The literature tree behind AEGS {#sec-coble-literature-tree}
+
+The root of this tree is the identification of the normalized
+stable-pair compactification of numerically degree-two polarized
+Enriques surfaces in [@AEGS25, Theorem 5.9]. Its construction joins
+periods, integral-affine geometry, equivariant degenerations, and
+recognizable divisors. The branches below record those dependencies;
+the subsequent annotations give the hypotheses and the corresponding
+locations in this book.
+
+- **[Objects, markings, and period quotients](#sec-coble-literature-objects).**
+  AEGS §2 uses the Enriques period and polarization framework of
+  [@Ste91; @GH15]. The later [@AE25] supplies the corrected
+  lattice-quasipolarized and ADE stack constructions needed when
+  interpreting quotient presentations.
+- **[Integral-affine and equivariant models](#sec-coble-literature-affine).**
+  AEGS §4 uses the mirror and involution construction of [@AE22, §§6--8]
+  and the degree-two construction of [@AET23, §6].
+  - The singularity and divisor data are developed in [@ABE22, §5];
+    Symington surgery comes from [@Sym03], with algebraic realization
+    and monodromy comparisons in [@Eng18; @EF21].
+  - The underlying Kulikov and divisor models use [@Kul77; @PP81;
+    @She83; @FS86], through [@AE23, §§3--4] and
+    [@AET23, §3]. Their Enriques quotients are the
+    [dlt and half-divisor models](#sec-divisor-dlt-models).
+- **[Stable combinatorial types and semifans](#sec-coble-literature-semifans).**
+  AEGS §4.1 invokes recognizability from [@AEH24] and the
+  compactification and combinatorial-type theorems of [@AE23].
+  - The arithmetic compactification is the type-IV construction of
+    [@Loo02]. The explicit coarsening of Coxeter chambers uses
+    [@AE22, §9] and AEGS §5.
+  - The [local component models](#sec-coble-literature-components)
+    in AEGS §§6--7 use [@AT17], building on the index-two surface
+    geometry of [@AN06].
+- **[Periods, gluings, and geometric monodromy](#sec-coble-literature-pairs).**
+  The anticanonical component pairs are governed by [@GHK12; @Fri15];
+  their toric models also enter [@GHK15]. These sources separate
+  lattice-admissible isometries, geometric monodromy, marked moduli,
+  and family isomorphisms.
+- **[Foundations and adjacent Alexeev developments](#sec-coble-literature-foundations).**
+  Stable-pair foundations run through [@Ale94; @Ale96; @Ale08].
+  The related semiabelian, cover, polarizing-divisor, higher-order
+  automorphism, and log Calabi--Yau constructions are recorded below
+  with their own hypotheses [@Ale02; @AP12; @AP13; @AE23a; @ADH24;
+  @AAB24a]. They provide additional methods and comparisons, rather
+  than unnamed replacements for the AEGS construction.
+
+### Source versions and theorem numbers
+
+The annotations use the published AEGS numbering. For the following
+papers, the numbered statements were checked in the indicated arXiv
+versions. A citation number inside an older paper need not agree with
+the current source.
+
+| Source | Version used for locators | Relevant distinction |
+|---|---|---|
+| [@AEGS25] | Published Nagoya Mathematical Journal article, 2025 | The proof of Theorem 5.9 includes recovery of the Type II elliptic $j$-invariant; this paragraph is absent from 2312.03638v2. |
+| [@AE23] | 2101.12186v3 | The intermediate-compactification theorem is Theorem 5.14; older references to Theorem 7.18 refer to an earlier numbering. |
+| [@AET23] | 1903.09742v3 | Extension to divisor and stable models is Theorem 3.14; AEGS cites an earlier Theorem 3.12. |
+| [@AE22] | 2208.10383v2 | Construction 6.16 is the Symington construction; Theorems 7.4 and 8.3 supply the equivariant mirror and Kulikov constructions. |
+| [@EF21] | 1609.08031v2 | The almost-toric existence statement is Theorem 5.4, cited with the earlier number 5.3 in AE22. |
+| [@ABE22] | 2002.07127v5 | Definitions 5.9--5.11 retain local singularity data; Definitions 5.17--5.21 specify divisors and compatible triangulations. |
+| [@AE25] | 2505.22557v4 | Remark 5.11 corrects the stack assertion of AE23, Theorem 2.11. |
+
+In this bibliography, `Loo02` is *Compactifications defined by
+arrangements II*, the type-IV paper. `Loo03` is the different first
+paper on ball quotients. The keys `AT17`, `Ale22`, and `AAB24a` retain
+their preprint-year form; the annotations identify the work by title
+and mathematical content.
+
+## Objects and period presentations {#sec-coble-literature-objects}
+
+**Enriques polarizations and periods.** Gritsenko--Hulek,
+*Moduli of polarized Enriques surfaces*, distinguishes polarizations
+from numerical polarizations and constructs the corresponding
+arithmetic quotients [@GH15, §§2--3]. Sterk supplies the boundary
+components and arithmetic cusp analysis [@Ste91, §§3--4]. Together
+with AEGS §2, these feed the
+[moduli construction](#sec-moduli-construction),
+[quotient presentations](#sec-quotient-stack-presentations), and
+[Enriques--Coble correspondence](#sec-enriques-coble-correspondence).
+
+**Lattice-polarized K3 stacks.** Alexeev--Engel,
+*On lattice-polarized K3 surfaces*, treats the small-cone dependence
+of quasipolarized families, the marked and unmarked moduli stacks,
+and the ADE contraction [@AE25, Propositions 4.17--4.18, Definition
+4.21, and Theorem 4.22]. The separated ADE stack uses the modified
+Weyl-group quotient of Theorem 5.5; wall polarizations require the
+partial-resolution data of Definition 5.8 and Theorem 5.9. Remark
+5.11 expressly corrects the earlier stack claim in *Compact moduli of
+K3 surfaces*. This is the source for distinguishing a coarse domain
+quotient from the stack that carries the universal family; see
+[K3 periods and monodromy](#sec-k3-periods-monodromy) and
+[marked Coble covers](#sec-marked-coble-period).
+
+## Integral-affine geometry and equivariant degeneration {#sec-coble-literature-affine}
+
+**Symplectic surgery.** Symington, *Four dimensions from two in
+symplectic topology*, develops almost-toric fibrations, affine and
+topological monodromy, and nodal slides and trades [@Sym03, §§2, 4--6].
+These operations construct a @term:def:symington_polytope from a
+toric model. The book's
+[affine atlases](#sec-affine-atlases) and
+[surgeries](#sec-integral-affine-surgeries) precede the
+[chosen toric-model construction](#sec-symington-polytopes).
+
+**Passage to algebraic degenerations.** Engel,
+*Looijenga's conjecture via integral-affine geometry*, identifies the
+pseudofan and dual-complex structures and translates internal
+blow-ups and node smoothings into affine surgeries
+[@Eng18, Proposition 3.10 and Propositions 3.12--3.13].
+Engel--Friedman, *Smoothings and rational double point adjacencies for
+cusp singularities*, compares the symplectic class with the monodromy
+invariant and proves realization results under the generic-ample-cone
+hypotheses [@EF21, Proposition 3.14 and Theorems 5.4 and 5.9]. These
+are the algebraic inputs to the
+[Type III construction](#sec-type-iii-ias) and
+[monodromy comparison](#sec-ias-monodromy-volume).
+
+**The local data carried by the sphere.** Alexeev--Brunyate--Engel,
+*Compactifications of moduli of elliptic K3 surfaces: stable pair and
+toroidal*, defines the refined singularity datum, the polarized
+integral-affine sphere, and its realization up to topologically
+trivial deformation [@ABE22, Definitions 5.9--5.11 and Theorem 5.16].
+An integral-affine divisor includes line bundles on local component
+models; the weighted-graph description simplifies only in the
+specified generic situation [@ABE22, Definitions 5.17--5.21 and
+Remark 5.20]. The corresponding definitions are in
+[Singularities and divisor data](#sec-ias-singularities-divisors).
+
+**The degree-two construction.** Alexeev--Engel--Thompson,
+*Stable pair compactification of moduli of K3 surfaces of degree 2*,
+constructs the spheres, singularity collisions, polarizations, and
+Type II limits in §§6A--6G. Theorem 2.43 compares visible classes and
+monodromy, Theorems 6.27 and 6.29 control the monodromy calculation
+and nongeneric collisions, and Theorem 6.35 supplies the realization
+of degenerations after base change [@AET23]. These results connect
+[monodromy](#sec-ias-monodromy-volume) to the
+[stable models](#sec-ksba).
+
+**Involutions and pumpkin models.** Alexeev--Engel,
+*Compactifications of moduli spaces of K3 surfaces with a
+nonsymplectic involution*, constructs the mirror spheres from
+Symington polytopes, relates nodal slides to modifications, and
+builds equivariant Kulikov models [@AE22, Construction 6.16, Theorem
+7.4, and Theorem 8.3]. Definition 9.8, Figure 15, and Theorem 9.9
+organize the pumpkin and smashed-pumpkin stable models. The book
+uses this branch in the
+[mirror-lattice and half-twist discussion](#sec-mirror-lattices-half-twist)
+and [nonsymplectic K3 stable models](#sec-nonsymplectic-k3-models).
+
+**The Enriques quotient.** AEGS Theorem 4.6 extends the second
+involution on the general divisor model; Definition 4.7 forms the
+dlt and half-divisor quotients. Proposition 4.8 proves the required
+singularity and positivity properties, and Corollary 4.9 takes the
+stable contraction [@AEGS25]. The regularity issue on nongeneric
+models is treated in Remark 4.11. This is the construction used in
+[Divisor models and dlt degenerations](#sec-divisor-dlt-models).
+
+## Recognizability, hyperbolic regions, and KSBA strata {#sec-coble-literature-semifans}
+
+**The general compactification theorem.** Alexeev--Engel,
+*Compact moduli of K3 surfaces*, defines a canonical choice of polarizing divisor on a
+polarized moduli problem and its recognizability under degeneration
+[@AE23, Definitions 6.1--6.2]. Theorem 8.11 and Corollary 8.13 connect
+recognizability to stable combinatorial type; Theorem 9.3 recovers
+semifan regions from that type. Definition 8.12 specifies the type in
+terms of resolved component pairs and singular-strata incidence.
+Theorem 9.12 describes the period quotients of polarized ADE component
+triples, and Remark 9.15 records the remaining component and gluing
+data. Thus the regions of
+monodromy space index geometric strata while gluing and period
+parameters describe points within them; see
+@thm:ia-data-verdict and
+[Toroidal and semitoroidal compactifications](#sec-toroidal-and-semitoroidal).
+
+**The recognizable divisor used for involutions.**
+Alexeev--Engel--Han, *Compact moduli of K3 surfaces with a
+nonsymplectic automorphism*, proves recognizability for the fixed
+curve of genus at least two [@AEH24, Theorem 3.24]. Its quotient-pair
+construction appears in §4. The genus hypothesis is part of the
+result; applying it to a rational fixed curve would require a
+separate argument. This is a specific input to AEGS §4.1 and to the
+[Coble polarizing-divisor problem](#sec-coble-polarizing-divisors).
+
+**Arithmetic and the final comparison.** Looijenga,
+*Compactifications defined by arrangements II*, develops the
+semitoric type-IV construction [@Loo02, §6, Lemma 6.6, and Theorem
+6.7]. AEGS §5 determines the relevant coarsening of the folded
+Coxeter decomposition. The proof of its Theorem 5.9 uses recovery of
+the Type II elliptic parameter and the stable component geometry to
+exclude an additional coarsening [@AEGS25]. The
+[KSBA discussion](#sec-ksba) uses this comparison after the models
+have been constructed.
+
+## Component surfaces and reflection data {#sec-coble-literature-components}
+
+**Index-two surface geometry.** Alexeev--Nikulin,
+*Del Pezzo and K3 surfaces*, develops the index-at-most-two log del
+Pezzo classification through K3 covers, involution lattices, and
+reflection data [@AN06]. Alexeev's *Reflective hyperbolic
+2-elementary lattices, K3 surfaces and hyperkähler varieties*
+provides the reflective-lattice and Coxeter-diagram classification
+[@Ale22]. These feed
+[reflective two-elementary lattices](#sec-reflective-two-elementary)
+and [K3 covers and involutions](#sec-k3-covers-involutions).
+
+**Local stable pairs.** Alexeev--Thompson, *ADE surfaces and their
+moduli*, classifies the specified log canonical, non-klt index-at-most-two
+log del Pezzo pairs and develops their stable-pair moduli
+[@AT17, Theorem A and §6]. The named ADE shapes carry boundary and
+branch data; the name does not designate every surface with ADE
+singularities. AEGS §6 uses these pairs and their quotients to give
+its component dictionary. This branch is developed in
+[ADE and folded components](#sec-abcde-surfaces), then assembled in
+[nonsymplectic K3 stable models](#sec-nonsymplectic-k3-models).
+
+## Anticanonical pairs, families, and monodromy {#sec-coble-literature-pairs}
+
+**Toric models and mirrors.** Gross--Hacking--Keel,
+*Mirror symmetry for log Calabi--Yau surfaces I*, supplies toric
+models of anticanonical pairs after corner blow-ups
+[@GHK15, Proposition 1.3]. Their *Moduli of surfaces with an
+anti-canonical cycle* treats periods, Torelli, and marked moduli
+[@GHK12, Theorems 1.8 and 6.1]. These explain the component and
+gluing parameters that remain after an affine sphere has been
+chosen; see [Gluing and triangulation](#sec-ias-gluing).
+
+**Lattice admissibility versus geometric monodromy.** In [@GHK12],
+Definition 4.2 defines the admissible group using lattice and cone
+data. Theorem 5.15 proves both the containment of family monodromy
+in that group and its realization as the monodromy of an analytic
+family with smooth base. Theorem 6.1 separately describes marked,
+unmarked, and rigidified moduli presentations. These are distinct
+statements with geometric hypotheses. Their role here is a model
+for the comparisons required in
+[global monodromy constraints](#sec-global-monodromy-constraints);
+they do not identify a Coble monodromy group without a Coble-specific
+argument.
+
+**Fiberwise and relative Torelli.** Friedman, *On the geometry of
+anticanonical pairs*, develops periods, ample cones, roots, and
+Torelli in §§3--8 [@Fri15]. Theorem 8.13 describes the nonseparated
+marked moduli space. The discussion preceding Corollary 8.16
+explains how twists by principal automorphism-kernel bundles can
+obstruct a family isomorphism even when the fiberwise Torelli data
+agree; Corollary 8.16 gives the rigidified family statement under
+its hypotheses. These distinctions enter
+[cohomology of families](#sec-cohomology-of-families-monodromy) and
+[quotient-stack presentations](#sec-quotient-stack-presentations).
+
+## Stable-pair foundations and related Alexeev constructions {#sec-coble-literature-foundations}
+
+The following works are related branches of the construction. Their
+scope records which additional input a proposed application would
+need.
+
+| Work | Mathematical content and relation to this project |
+|---|---|
+| Alexeev, *Boundedness and $K^2$ for log surfaces* [@Ale94] | Boundedness results for log surfaces; part of the foundation for algebraic stable-pair moduli. |
+| Alexeev, *Log canonical singularities and complete moduli of stable pairs* [@Ale96], and *Limits of stable pairs* [@Ale08] | Stable-pair moduli and limiting-pair constructions, underlying the [KSBA setup](#sec-ksba). |
+| Alexeev, *Complete moduli in the presence of semiabelian group action* [@Ale02] | Complete moduli of varieties with semiabelian action; a related toric and semiabelic compactification framework. |
+| Alexeev--Pardini, *Non-normal abelian covers* [@AP12] | Cover data and singularities for nonnormal covers; relevant to extending [cover constructions](#sec-k3-covers-involutions) across the boundary. |
+| Alexeev--Pardini, *On the existence of ramified abelian covers* [@AP13] | Existence conditions for prescribed ramification data; use the corrected version 1210.6174v3. This supplies a cover-existence input, with family descent still a separate comparison. |
+| Alexeev--Engel, *The flex divisor of a K3 surface* [@AE23a] | A geometric construction of a canonically chosen polarizing divisor on K3 surfaces, relevant to the [choice of polarizing divisor](#sec-coble-polarizing-divisors). |
+| Alexeev--Deopurkar--Han, *Compactifications of moduli spaces of K3 surfaces with a higher-order nonsymplectic automorphism* [@ADH24] | An extension to higher-order automorphisms, alongside the involution branch developed here. |
+| Alexeev--Argüz--Bousseau, *The KSBA moduli space of stable log Calabi--Yau surfaces* [@AAB24a] | Symington polytopes, open Kulikov models, mirror families, and the secondary-fan construction; Theorem 8.13 gives the toric finite-cover result in the setting of the paper. |
+
+For the last row, §1.1 of version 2402.15117v3 assumes a maximal
+log Calabi--Yau pair with **reduced**, nonempty singular
+anticanonical boundary $D$ and an ample line bundle $L$; its stable
+pairs have boundary $D+\epsilon C$ with $C\in|L|$. A proposed Coble
+pair with fractional boundary $\tfrac12 C$ does not satisfy that
+stated hypothesis. Using this construction requires an explicit
+comparison of pair types, rather than changing the boundary
+coefficient in the theorem [@AAB24a, §1.1 and Theorem 8.13].
+
+## Application to the Coble comparisons {#sec-coble-literature-coble-comparisons}
+
+The [research goals](#sec-coble-goals-and-dependencies) begin with the
+objects and their morphisms: the family-theoretic Coble stack, the
+cover-with-involution stack, the contracted quotient surfaces, and
+their polarization data. The literature branches above supply inputs
+to these comparisons in the following order.
+
+1. The [moduli functor](#sec-coble-moduli-functor) and
+   [marked-cover period construction](#sec-marked-coble-period)
+   specify the objects before a quotient denominator is identified.
+   The AE25 and GHK distinctions above separate the stack, its coarse
+   quotient, the arithmetic candidate, and geometric monodromy.
+2. A [polarizing divisor](#sec-coble-polarizing-divisors) is chosen on
+   that fixed moduli problem. A canonical choice of polarizing divisor in the sense of
+   [@AE23, Definition 6.1] is attached to polarized objects; this
+   does not impose invariance under every automorphism of an
+   unpolarized surface.
+3. The [integral-affine construction](#sec-ias-degenerations)
+   uses the resulting mirror lattice, chamber, and divisor data to
+   build components and gluings. Equivariance and the period condition
+   enter the [dlt quotient](#sec-divisor-dlt-models), before its stable
+   contraction.
+4. The [compactification comparison](#sec-toroidal-and-semitoroidal)
+   identifies which regions of monodromy space have constant stable
+   type and then compares their moduli strata. A lattice calculation
+   contributes to this argument through a specified group, chamber,
+   realization, or stratum comparison.
+
+The detailed source index below preserves page-level references for
+these branches.
+
+## Coble geometry and moduli {#sec-coble-bibliography-geometry}
 
 ### Coble surfaces, covers, and boundary
 
@@ -51,7 +360,7 @@
 - [Proposition 9.1.3, p. 294: Plane-sextic models of Coble surfaces](<file:///home/dzack/Zotero/storage/V3WS4ENC/%5BDolgachev%202024%5D%20Enriques%20Surfaces%20II.pdf#page=294>) [@DK25] [Open in Zotero](zotero://select/library/items/8ER9XSAF).
 - [Theorem 4.1, p. 5: Rationality of the cuspidal-quintic parameter spaces](<file:///home/dzack/Zotero/storage/SQFRQXB8/%5BDolgachev%202013%5D%20The%20rationality%20of%20the%20moduli%20spaces%20of%20Coble%20surfaces%20and%20of%20nodal%20Enriques%20surfaces.pdf#page=5>) [@DK13] [Open in Zotero](zotero://select/library/items/I6FFLGJU).
 
-## Lattices, periods, and involutions
+## Lattices, periods, and involutions {#sec-coble-bibliography-lattices}
 
 ### Discriminant forms and lattice embeddings
 
@@ -88,7 +397,7 @@
 - [§3.1, p. 8: Eichler transvections](<file:///home/dzack/Zotero/storage/MPUIXKPU/%5BGritsenko%202008%5D%20Abelianisation%20of%20orthogonal%20groups%20and%20the%20fundamental%20group%20of%20modular%20varieties.pdf#page=8>) [@GHS08] [Open in Zotero](zotero://select/library/items/54HAA4WC).
 - [§3.3, p. 10: Jacobi generators and the central transvection](<file:///home/dzack/Zotero/storage/MPUIXKPU/%5BGritsenko%202008%5D%20Abelianisation%20of%20orthogonal%20groups%20and%20the%20fundamental%20group%20of%20modular%20varieties.pdf#page=10>) [@GHS08] [Open in Zotero](zotero://select/library/items/54HAA4WC).
 
-## Cusps, arithmetic groups, and reflection diagrams
+## Cusps, arithmetic groups, and reflection diagrams {#sec-coble-bibliography-cusps}
 
 ### Isotropic vectors, planes, and cusp lattices
 
@@ -135,7 +444,7 @@
 - [§3.2, p. 13: Generators and cosets](<file:///home/dzack/Zotero/storage/JVD9AUQ5/%5BDawes%202022%5D%20Orbits%20in%20lattices.pdf#page=13>) [@Daw22] [Open in Zotero](zotero://select/library/items/VBE8HB99).
 - [§2, p. 5: Vector orbits via primitive sublattices and discriminant gluing](<file:///home/dzack/Zotero/storage/JVD9AUQ5/%5BDawes%202022%5D%20Orbits%20in%20lattices.pdf#page=5>) [@Daw22] [Open in Zotero](zotero://select/library/items/VBE8HB99).
 
-## Compactifications and stable pairs
+## Compactifications and stable pairs {#sec-coble-bibliography-compactifications}
 
 ### Arithmetic and semitoric compactifications
 
@@ -144,7 +453,7 @@
 - [§9, p. 40: Application to moduli of general Enriques surfaces](<file:///home/dzack/Zotero/storage/BC55UPDX/%5BLooijenga%202002%5D%20Compactifications%20defined%20by%20arrangements%20II%20-%20locally%20symmetric%20varieties%20of%20type%20IV.pdf#page=40>) [@Loo02] [Open in Zotero](zotero://select/library/items/YEMF8DMJ).
 - [Def. 4.14, p. 12: Type III: one-ray toric fan; Type II: disk bundle](<file:///home/dzack/Zotero/storage/WW77H8QS/%5BAlexeev%202023%5D%20Compact%20moduli%20of%20K3%20surfaces.pdf#page=12>) [@AE23] [Open in Zotero](zotero://select/library/items/Y7U29DDU).
 - [p. 109: Chapter III, §1, Tube domains and compactification of their cusps](<file:///home/dzack/Zotero/storage/4EKT3T4B/local-write-api-1781947941203-zotero_attach_AB3STGX5.pdf#page=109>) [@AMRT10] [Open in Zotero](zotero://select/library/items/HLAKVB4J).
-- [§9, p. 53: Contracting the positive-genus fixed curve gives a stable KSBA pair on the K3 surface](<file:///home/dzack/Zotero/storage/94VRWP8H/%5BAlexeev%202022%5D%20Compactifications%20of%20moduli%20spaces%20of%20K3%20surfaces%20with%20a%20nonsymplectic%20involution.pdf#page=53>) [@AE22] [Open in Zotero](zotero://select/library/items/NJUBQSDQ).
+- [§9, p. 53: The ample model defined by the positive-genus fixed curve gives a stable KSBA pair](<file:///home/dzack/Zotero/storage/94VRWP8H/%5BAlexeev%202022%5D%20Compactifications%20of%20moduli%20spaces%20of%20K3%20surfaces%20with%20a%20nonsymplectic%20involution.pdf#page=53>) [@AE22] [Open in Zotero](zotero://select/library/items/NJUBQSDQ).
 - [Thm. 1, p. 9: Holomorphic-map extension across Satake boundary](<file:///home/dzack/Zotero/storage/RJTDSW4G/%5BKiernan%201972%5D%20Satake%20compactification%20and%20extension%20of%20holomorphic%20mappings.pdf#page=9>) [@KK72] [Open in Zotero](zotero://select/library/items/TCZ83KBC).
 - [§1A, p. 7: Homogeneous functions on the type-IV period cone give sections of automorphic line bundles](<file:///home/dzack/Zotero/storage/BC55UPDX/%5BLooijenga%202002%5D%20Compactifications%20defined%20by%20arrangements%20II%20-%20locally%20symmetric%20varieties%20of%20type%20IV.pdf#page=7>) [@Loo02] [Open in Zotero](zotero://select/library/items/YEMF8DMJ).
 - [§1B, p. 8: The stabilizer of an isotropic plane has a Heisenberg unipotent radical](<file:///home/dzack/Zotero/storage/BC55UPDX/%5BLooijenga%202002%5D%20Compactifications%20defined%20by%20arrangements%20II%20-%20locally%20symmetric%20varieties%20of%20type%20IV.pdf#page=8>) [@Loo02] [Open in Zotero](zotero://select/library/items/YEMF8DMJ).
@@ -206,7 +515,7 @@
 - [Cor. 4.9, p. 25: Stable limit = $\operatorname{Proj}_C\bigoplus_n H^0(Z,nR_Z)$](<file:///home/dzack/Zotero/storage/JB2YRBN3/Alexeev%20et%20al.%20-%202025%20-%20Compact%20moduli%20of%20Enriques%20surfaces%20of%20degree%202.pdf#page=25>) [@AEGS25] [Open in Zotero](zotero://select/library/items/HZHBPI5W).
 - [Def. 3.1, p. 6: Stable K3 pair requires $\omega_S\cong\mathcal O_S$, ample $D$, and no log centers in $D$](<file:///home/dzack/Zotero/storage/URNR4MW8/local-write-api-1782660018609-78ZHA45V-2110.13834.pdf#page=6>) [@AEH24] [Open in Zotero](zotero://select/library/items/JMUYJJ7Q).
 
-## Degenerations and integral-affine geometry
+## Degenerations and integral-affine geometry {#sec-coble-bibliography-degenerations}
 
 ### Type III, Kulikov, and mixed Hodge structures
 
@@ -250,7 +559,7 @@
 - [Proposition 9.1.8, p. 297: Tangent-sheaf cohomology and deformations of Coble surfaces](<file:///home/dzack/Zotero/storage/V3WS4ENC/%5BDolgachev%202024%5D%20Enriques%20Surfaces%20II.pdf#page=297>) [@DK25] [Open in Zotero](zotero://select/library/items/8ER9XSAF).
 - [Prop. 4.2, p. 26: Negative-definite curve sets are exposed by nef and big divisors](<file:///home/dzack/Zotero/storage/JWKCB2V5/%5BFriedman%202015%5D%20On%20the%20geometry%20of%20anticanonical%20pairs.pdf#page=26>) [@Fri15] [Open in Zotero](zotero://select/library/items/D96WVF2E).
 
-## Sextics, Halphen pencils, and adjacent moduli problems
+## Sextics, Halphen pencils, and adjacent moduli problems {#sec-coble-bibliography-sextics}
 
 ### Plane sextics and K3 periods
 

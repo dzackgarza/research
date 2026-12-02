@@ -2,14 +2,14 @@
 
 A KSBA compactification of a moduli space of K-trivial surfaces is the closure of a space of pairs $(X,\eps R)$, so it needs a polarizing divisor $R$ on each surface (@def:ksba-compactification).
 In the sources the divisor is a *canonical choice*: a rational section of the projective bundle of a relatively big and nef line bundle over the moduli stack, equivalently an ample divisor on the generic surface [@AE23, Def. 6.1, arXiv v3 p. 16], or an algebraically varying big and nef divisor defined over a Zariski dense subset of the moduli space [@AEH24, Def. 3.3, arXiv v2 p. 8].
-This page decides which polarizing divisors exist for the Coble surfaces with one boundary component.
+This page treats the existence of such canonically chosen polarizing divisors and the compactifications obtained after adding specified polarizing data. An ordinary polarized moduli problem retains a chosen ample line bundle or class: it does not require that every automorphism of the underlying unpolarized surface preserve that choice. The automorphism obstruction below applies to a divisor assigned canonically to the unpolarized object.
 
 The results of this page that are not attributed to a source are original to this volume, and each is proved here.
 A statement that rests on another page of this volume, or on a published statement whose hypotheses are only checked here, says so in its text.
 
 The results are these.
 
-1. On $F^{\mathrm{un}}_\Co = \bD(T_\Co)/\Orth(T_\Co)$ no polarizing divisor exists. The classes that are invariant under the automorphisms of a general surface are the multiples of the canonical class (@thm:coble-invariant-classes), no line bundle among them is big (@cor:coble-no-canonical-polarization), and the period map of a family that has a polarization factors through a cover of $F^{\mathrm{un}}_\Co$ of degree divisible by $527$ (@thm:coble-polarized-family).
+1. On $F^{\mathrm{un}}_\Co = \bD(T_\Co)/\Orth(T_\Co)$ no canonical polarizing divisor of the above kind exists. The classes that are invariant under the automorphisms of a general surface are the multiples of the canonical class (@thm:coble-invariant-classes), no line bundle among them is big (@cor:coble-no-canonical-polarization), and the period map of a family that has a polarization factors through a cover of $F^{\mathrm{un}}_\Co$ of degree divisible by $527$ (@thm:coble-polarized-family).
 2. A polarization is an added structure. Its arithmetic period quotient $\bD(T_\Co)/\Gamma_\lambda$ is a finite cover of $F^{\mathrm{un}}_\Co$ (@prop:coble-polarized-moduli); the actual polarized geometric locus is a separate matter (@prop:coble-polarized-actual-period-loci). No finite representable cover of the actual unmarked stack supplies a big and nef class (@thm:coble-finite-stack-cover-obstruction).
 3. Two such structures occur in the sources: the plane model (@prop:coble-plane-model-space, @thm:coble-plane-model-compactification) and the numerical polarization of degree $2$ (@prop:coble-degree-two-space, @thm:coble-degree-two-compactification). Their actual stable-pair loci have projective closures with the normalized compactifications of @cor:coble-polarized-semitoroidal-closures.
 4. For $F^{\mathrm{un}}_\Co$ itself each cover gives the finite map to the Baily--Borel compactification (@prop:coble-bb-finite). The semifans of the degree-$2$ structure computed in @thm:coble-pair-semifan are not $\Orth(T_\Co)$-invariant (@prop:coble-degree-two-semifan-not-invariant). For the plane model the same question is not decided (@rmk:coble-plane-model-invariance-open). Nonetheless @thm:coble-symmetrized-compactification constructs a normal projective semitoroidal compactification of the unpolarized coarse arithmetic quotient by taking all conjugate polarized limits and their common refinement.
@@ -206,10 +206,10 @@ By induction, $\abs{-mK_S}=\theset{\tfrac m2C}$ for even $m$, and $\abs{-mK_S}$ 
 A canonical choice of polarizing divisor is a section of a bundle over the moduli stack [@AE23, Def. 6.1, arXiv v3 p. 16], and where the stack has generic inertia the divisor "must be preserved" by it [@AE23, Rem. 6.10, arXiv v3 p. 17]; in [@AEH24, Def. 3.3 and Def. 3.4, arXiv v2 p. 8] it is a divisor in every flat family of K3 surfaces with automorphism.
 For the K3 surfaces with an involution of type $(11,11,1)$ the coarse space of that stack is an open subset of $\bD(T_\Co)/\Orth(T_\Co)$ [@AE22, §2C, arXiv v2 p. 7], and the inertia group of the surface $(X,\sigma)$ is $\Aut(X,\sigma)$, which is $\Aut(X)$ for a Picard-general surface (@prop:coble-automorphisms(3)).
 So a canonical choice on an open subset of that moduli space gives, on every Picard-general surface in it, an $\Aut(X)$-invariant big and nef divisor. By @cor:coble-no-canonical-polarization(3) there is none.
-The fixed curve $\bar C$ is the one canonical effective divisor, and it fails the ampleness condition, which is @thm:coble-n-recognizable-verdict.
+The fixed curve $\bar C$ is the specified functorially chosen effective divisor, and it fails the ampleness condition, which is @thm:coble-n-recognizable-verdict.
 
 The following shorter argument reaches the same conclusion from three statements, and each of the three holds.
-A canonical divisor is invariant under $\Aut(X,\sigma)$.
+A functorially chosen polarizing divisor is invariant under $\Aut(X,\sigma)$.
 The automorphisms of a K3 surface that preserve a big and nef line bundle form a finite group; this is the step used in [@AEH24, Prop. 2.12 and its proof, arXiv v2 p. 6].
 The general K3 surface of type $(11,11,1)$ has an infinite automorphism group: of the $75$ families, $51$ satisfy the genus assumption, and the only other family with $\abs{\Aut(X)}<\infty$ is $(g,k,\delta)=(1,9,1)$ [@AEH24, §1, arXiv v2 p. 2], while $(11,11,1)$ has $g=k=0$ (@prop:nikulin-fixed-locus); here it is @prop:coble-automorphisms(4).
 @thm:coble-invariant-classes is sharper: it names the invariant classes, and it excludes a finite set of big classes that the automorphisms permute.
@@ -335,7 +335,7 @@ The class with coordinates $a_k$ has $q$-value $\tfrac12\bigl(a_0-\sum_{i\ge1}a_
 
 ::: {.proposition #prop:coble-degree-two-space title="The numerical polarization of degree $2$"}
 
-Let $h = F_1+F_2\in\mathcal C_\Lambda$ with $F_1,F_2\in\Lambda$, $F_i^2=0$ and $F_1\cdot F_2=1$, a degree-$2$ numerical polarization (@def:coble-polarization-classes(2)), and $\lambda=\tilde h=f^*h$, of square $4$.
+Let $h = F_1+F_2\in\mathcal C_\Lambda$ with $F_1,F_2\in\Lambda$, $F_i^2=0$ and $F_1\cdot F_2=1$, a degree-$2$ numerical quasi-polarization (@def:coble-polarization-classes), and $\lambda=\tilde h=f^*h$, of square $4$.
 Take the embedding $S_\Co\iscontainedin\lkt$ and the vector $\delta$ of @def:gamma-co-groups, so that $\delta$ is the class of $\bar C$, $S_\En = \delta^{\perp}\intersect S_\Co = f^*\Lambda$ and $T_\Co=\delta^{\perp}\intersect T_\En$, with $\tilde h$ the polarization vector (@def:polarization-vector) of [@AEGS25, Def. 2.5, arXiv v2 p. 6].
 
 1. On a Picard-general (@def:picard-general-coble) surface $h$ is nef and big, and $C$ is the only irreducible curve on which it is zero.
@@ -613,7 +613,7 @@ To determine the cones, use the proof of Theorem 5.14 on $X_N^{\mathcal T}\to Z_
 
 When $H\subseteq G$ and the original semifan already is $G$-invariant, the result is the compactified finite forgetful map for that same semifan. Otherwise the construction is a common refinement, not a quotient of the original polarized compactification by a group acting on that compactification. It yields a finite cover $Z_N\to Z_G$ and maps $Z_N\to Y_H$ recording the individual polarized limits.
 
-The resulting compactification is a coarse construction recording all these polarized limits. It is not a KSBA moduli space of pairs with a single canonical divisor on the unpolarized surface: even a finite orbit of big classes under its automorphism group is excluded by @thm:coble-invariant-classes. Neither the normalization nor the finite quotient proves existence of a descended universal stable pair. This is the distinction between a compactification constructed from polarized KSBA spaces and a KSBA compactification of the unpolarized moduli stack itself.
+The resulting compactification is a coarse construction recording all these polarized limits. It is not a KSBA moduli space of pairs with a single functorially chosen polarizing divisor on the unpolarized surface: even a finite orbit of big classes under its automorphism group is excluded by @thm:coble-invariant-classes. Neither the normalization nor the finite quotient proves existence of a descended universal stable pair. This is the distinction between a compactification constructed from polarized KSBA spaces and a KSBA compactification of the unpolarized moduli stack itself.
 
 :::
 

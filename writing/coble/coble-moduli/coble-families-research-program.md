@@ -16,11 +16,18 @@ notes: |-
 
 ## Setting
 
-::: {#cons:coble-set-lattices .construction title="The lattices from a Coble set" defines="$M$; $N$; $F_{\Co,n}$"}
+::: {.definition #def:coble-boundary-family title="Families with $n$ Coble boundary components" defines="Coble family with $n$ boundary components; $\mcM_{\Co,n}^{\mathrm{bdry}}$"}
+
+Over a complex scheme $B$, a @term:def:coble-boundary-family is a smooth proper family of algebraic spaces $S\to B$ whose geometric fibres are terminal Coble surfaces of K3 type (@def:terminal-coble-k3-type) with exactly $n$ boundary components (@def:coble-boundary-component). These families, with cartesian isomorphisms, define $\mcM_{\Co,n}^{\mathrm{bdry}}$ on the fppf site. An ordering of the boundary components, a double cover, and a polarization are separate extra data.
+:::
+
+Here $n$ in the source programme's notation $F_{\Co,n}$ counts boundary components; the subscript $2$ in the degree-two polarized space $F_{\Co,2}$ elsewhere in the book counts the degree of a polarization. We use $\mcM_{\Co,n}^{\mathrm{bdry}}$ for the surface-family problem and display the group in each arithmetic period quotient.
+
+::: {#cons:coble-set-lattices .construction title="The lattices from a Coble set" defines="$M$; $N$"}
 
 Let $S$ be a terminal (@def:terminal-coble-surface) Coble surface of K3 type (@def:terminal-coble-k3-type) with $n$ boundary components, and let $X$ be its K3 double cover (@not:coble-ten-point-blowup), branched along $C = C_1 + \cdots + C_n$.
 For a general such $S$, $\Pic(X)$ is the $2$-elementary lattice $M$ of @tbl-coble-lattices with invariants $(r,a,\delta) = (10+n,\, 12-n,\, \delta)$.
-The period domain construction of @sec-moduli-construction, applied to $M$ and its orthogonal complement $N = M^{\perp\lkt}$, gives the moduli spaces $F_{\Co,n}$.
+The period-domain construction of @sec-moduli-construction applies to $N = M^{\perp\lkt}$. Its comparison with $\mcM_{\Co,n}^{\mathrm{bdry}}$ is @qst:coble-n-moduli-comparison; the lattice table alone does not specify the denominator group or a moduli functor.
 :::
 
 ::: {.corollary #cor:coble-lattices-genus-zero title="The Coble lattices have $g = 0$"}
@@ -35,12 +42,17 @@ By @prop:coble-table-invariants, $r = 10+n$ and $a = 12-n$, so $22-r-a = 0$ and 
 
 :::
 
-::: {.proposition #prop:coble-families-in-enriques-moduli title="Each Coble family lies in the Coble divisor of Enriques moduli"}
+::: {.proposition #prop:coble-families-in-enriques-moduli title="The lattice-polarized Coble loci in Enriques period space"}
 
-For each lattice $M$ of rank $10+n$ in @tbl-coble-lattices, the moduli functor of $M$-polarized K3 surfaces of [@CDL25, §5.4] embeds into the moduli functor of $E_{10}(2)$-polarized K3 surfaces.
-Its image is an open subset of an irreducible closed subset (@def:irreducible-closed-subset) (@def:closed-subset) of codimension $n-1$ of the quotient $\Gamma^\sharp_{\mathrm{Enr}}\backslash\mch(-2)$ of the $(-2)$-Heegner divisor of the Enriques period domain, and it is a coarse moduli space of Coble surfaces (@def:coble-surface) with $n$ boundary components [@CDL25, §5.4, Prop. 5.4.6 and the paragraph after it].
-For $n = 1$, the image under the period map (@def:period-map) is an open subset of $\mcm_{\mathrm{Coble}}$, and the coarse moduli space is the coarse moduli space of marked Coble surfaces with $n = 1$ [@CDL25, Prop. 5.4.6].
+In the notation of [@CDL25, §5.4], the ample lattice-polarized K3 functor $\mathrm{K3}_{M_1}^{a}$ for $M_1=E_{10}(2)\oplus A_1$ embeds into $\mathrm{K3}_{E_{10}(2)}$; its period image is open in $\mcm_{\mathrm{Coble}}$, and its coarse space parametrizes marked Coble surfaces with $n=1$ [@CDL25, Proposition 5.4.6]. The following paragraph records the analogous period loci for every row $M$ of rank $10+n$: they are open in irreducible closed subsets of codimension $n-1$ in $\Gamma^\sharp_{\mathrm{Enr}}\backslash\mch(-2)$.
 
+:::
+
+::: {.question #qst:coble-n-moduli-comparison title="Surface families, K3 covers, and period quotients for every row"}
+
+For every $n$, compare $\mcM_{\Co,n}^{\mathrm{bdry}}$ with the moduli problems retaining the K3 cover and involution, an ordering of the boundary components, an invariant-lattice marking, or a chosen polarization. Construct the forgetful morphisms on families and determine their inertia and geometric fibres. In particular, establish formation of the relative anti-bicanonical divisor and its double cover under base change, and identify the descent obstruction rather than replacing a surface family by a cover as part of its definition.
+
+For each resulting connected component, determine the open period locus, the universal integral or projective monodromy representation on the object on which it is defined, and its relation to the arithmetic group of @prop:coble-families-in-enriques-moduli. State separately any stack equivalence, rigidification, coarse-space identification, or normalization. At $n=8$, retain both coparities $(18,4,0)$ and $(18,4,1)$ and determine their geometric components. These comparisons are prerequisites for assigning cusp counts or a compactification to the surface-family problem.
 :::
 
 ## The row of Nikulin's triangle {#sec-coble-row}
@@ -84,7 +96,7 @@ For $\delta = 0$ the condition $t_+ - t_- \equiv 0 \pmod 4$ reads $a - 20 \equiv
 The condition attached to $a = t_+ + t_-$ therefore holds identically on $N$, and for $\delta = 0$ the two conditions read $2 - (a-2) = 4 - a \equiv 0 \pmod 8$, that one, and $4 - a \equiv 0 \pmod 4$.
 Since $N$ is a lattice of signature $(2, a-2)$, one has $a \geq 2$, which excludes $a = 0$ and $a = 1$ a second time.
 
-So $\delta = 1$ gives $2 \leq a \leq 11$, that is the ten triples $(12-a,\, a,\, 1)$; and $\delta = 0$ gives $a \equiv 0 \pmod 4$ from $M$ and $a \equiv 4 \pmod 8$ from $N$, hence $a = 4$ and $r = 18$, the single triple $(18,4,0)$.
+So $\delta = 1$ gives $2 \leq a \leq 11$, that is the ten triples $(22-a,\, a,\, 1)$; and $\delta = 0$ gives $a \equiv 0 \pmod 4$ from $M$ and $a \equiv 4 \pmod 8$ from $N$, hence $a = 4$ and $r = 18$, the single triple $(18,4,0)$.
 Uniqueness is the uniqueness clause of @thm:two-elementary-classification, applicable to $M$ because $t_- = 21 - a \geq 10 > 0$.
 Each triple is a row of @tbl-coble-lattices by @prop:coble-table-invariants.
 :::
@@ -99,7 +111,7 @@ The triple $(14,8,0)$ lies on the edge and is a lattice, but it is not one of th
 
 ::: {.proof}
 
-The substitution $n = 12 - a$ bijects $\{2, \dots, 11\}$ with $\{10, \dots, 1\}$ and carries $(12-a, a, 1)$ to $(10+n, 12-n, 1)$; $a = 4$ is $n = 8$.
+The substitution $n = 12 - a$ bijects $\{2, \dots, 11\}$ with $\{10, \dots, 1\}$ and carries $(22-a, a, 1)$ to $(10+n, 12-n, 1)$; $a = 4$ is $n = 8$.
 The exclusion of $(14,8,0)$ is the computation of the proof of @thm:coble-row-is-g-zero read at its complement.
 :::
 
@@ -108,9 +120,9 @@ The exclusion of $(14,8,0)$ is the computation of the proof of @thm:coble-row-is
 The two entries of [@CDL25, Table 5.1, p. 553] that @prop:coble-table-cdl-corrections corrects are forced by @thm:coble-row-is-g-zero rather than independent repairs: at $n = 2$ the row carries $a = 10$, so the lattice $\mathrm{E}_{10}(2)\oplus \mathrm{A}_1^{\oplus 2}$ of generator length $12$ that the proposition rules out cannot be its entry, and at $n = 10$ the row carries $a = 2$ and hence $r = 20$, so the number of blown-up points is $19$ and not the $20$ that the table prints.
 :::
 
-## The three conjectures of the programme, and their verdicts
+## Boundary classification, polarizing divisors, and compactifications
 
-The programme stated three conjectures for the families $F_{\Co,n}$.  Each is settled below, two of them negatively as stated, and the residue of each is named.
+The programme seeks the Baily--Borel boundary and its incidence relations, recognizable polarizing divisors, and the semitoroidal description of the resulting stable-pair compactifications for all eleven lattice rows. The calculations below supply inputs and exclude particular constructions. The remaining theorem targets are @qst:coble-n-boundary-classification, @qst:coble-n-polarizing-divisor, and @qst:coble-n-semifan-identification, after @qst:coble-n-moduli-comparison.
 
 ### The Baily--Borel boundaries {#sec-coble-n-boundaries}
 
@@ -120,7 +132,7 @@ For each row of @tbl-coble-lattices let $M_n$ be the lattice $M$ and $N_n = M_n^
 Then $N_n = B_n(2)$ with $B_n$ unimodular of signature $(2,\, 10-n)$: $B_n = \latI_{2,10-n}$ in the ten rows with $\delta = 1$ and $B_n = U^{\oplus 2}$ in the row $(18,4,0)$.
 Consequently:
 
-1. $A_{N_n} \cong B_n/2B_n$, and under this identification the discriminant quadratic form (@def:discquad) is $q_{N_n}([x/2]) = b_{B_n}(x,x) \bmod 2$ and the discriminant representation (@def:discriminant-rep) is reduction modulo $2$;
+1. $A_{N_n} \cong B_n/2B_n$, and under this identification the discriminant quadratic form (@def:discquad), in the square-norm convention with values in $\QQ/2\ZZ$, is $q_{N_n}([x/2]) = \tfrac12 b_{B_n}(x,x) \bmod 2\ZZ$ and the discriminant representation (@def:discriminant-rep) is reduction modulo $2$;
 2. every primitive vector $v\in N_n$ has divisibility (@def:lattice-divisibility) exactly $2$ in $N_n$, so the class $[v/2]\in A_{N_n}$ is defined and nonzero;
 3. $\bD(N_n)$ has complex dimension $10 - n$.
 :::
@@ -134,38 +146,30 @@ The lattice $\latI_{2,10-n}$ is odd unimodular of signature $(2, 10-n)$ and $U^{
 $$
 A_T = (\tfrac12 B)/B \cong B/2B .
 $$
-For $x\in B$ one has $(x,x)_T = 2\,b_B(x,x)$, so $q_T([x/2]) = \tfrac12(x,x)_T = b_B(x,x) \bmod 2$.
+For $x\in B$ one has $(x/2,x/2)_T = \tfrac14\cdot 2b_B(x,x) = \tfrac12 b_B(x,x)$, which gives the stated quadratic form modulo $2\ZZ$.
 An isometry of $T$ is an isometry of $B$, because the two forms differ by the scalar $2$, and it carries $\tfrac12 v$ to $\tfrac12 gv$; so its action on $A_T$ is its own reduction modulo $2$.
 (2) A primitive $v\in T$ is primitive in $B$, the two lattices having the same underlying abelian group; so $(v,B) = \ZZ$ and $(v,T) = 2\,(v,B) = 2\ZZ$, that is $\divisibility_T(v) = 2$, and $[v/2]\neq 0$ because $v\notin 2B$.
 (3) $\rank N_n = 12-n$ and the signature of $N_n$ is $(2,\,10-n) = (2,\,(12-n)-2)$, so @prop:type-iv-dimension gives $\dim_\CC\bD(N_n) = (12-n)-2 = 10-n$.
 :::
 
-::: {.theorem #thm:coble-n-boundaries-verdict title="Verdict on the boundary conjecture"}
+::: {.theorem #thm:coble-n-boundaries-verdict title="Arithmetic input and the low-dimensional endpoints"}
 
-The conjecture was that the Baily--Borel boundaries of all ten families are computable by the techniques used at $n = 1$, which were three: the reduction of the cusp orbits (@def:group-orbit) through the discriminant kernel, a computation on the finite group $A_N$ (@thm:coble-zero-cusp-count); Vinberg's algorithm at each cusp, which produces the chamber and its diagram (@cor:vinberg-terminates-reflective); and the Tits incidence between the orbits of lines and of planes (@prop:coble-arithmetic-flag-incidence).
-
-1. The structural input of the first step transfers to every row: by @prop:coble-n-twist-form the period lattice $N_n$ is a twist $B_n(2)$ of a unimodular lattice, so its discriminant group, its quadratic form and its discriminant representation (@def:discriminant-rep) have the same description as at $n = 1$.
-   What does not transfer with it is the pair of statements that the $n = 1$ computation uses to identify the fibres over the classes, and those are stated only for $B = \latI_{2,9}$ (@lem:I29-plus-line-transitivity, @lem:cusp-vector-stabilizer-image); for another row they must be proved again, and no row of this chapter proves them.
-2. The second step fails in three rows: for $M = (17,5,1)$, $(18,4,1)$ and $(19,3,1)$ the group $W_r(M)$ has infinite index (@thm:nonreflective-r-plus-a-22), Vinberg's algorithm does not terminate (@cor:vinberg-terminates-reflective), and the reflection semifan (@def:semitoroidal-compactification) of $W_r(M)$ is not a fan (@def:coxeter-semifan, from [@AE22, Def. 3.5, printed p. 10]).
-   These three families have no chamber at any cusp, so no boundary diagram of them is computed by the $n = 1$ technique; what replaces it is the mirror-move classification of their $0$-cusps and boundary lattices (@prop:coble-table-cusp-boundary-lattices), which is an application of [@AE22, Def. 5.6 and Thm. 5.8, printed p. 23] and not of the $n = 1$ technique.
-3. Two rows have no boundary of the shape the comparison needs: for $n = 9$ the lattice $N_9 = \latI_{2,1}(2)$ has negative index (@def:negative-index) one, so it has primitive isotropic vectors (@def:isotropic-subspace) and no primitive isotropic plane, and $F_{\Co,9}$ has no $1$-cusp and no Tits edge; for $n = 10$ the lattice $N_{10} = \latI_{2,0}(2)$ is positive definite, $\bD(N_{10})$ is one point, the family is zero-dimensional and it has no $0$-cusp (@prop:coble-table-cusp-boundary-lattices, with @prop:type-iv-dimension).
-
-So the conjecture is false as stated.
-The ten families, which are the ten values of $n$, fall into four classes, each named by its values of $n$:
-
-- $n = 1$: established for the distinct problems separately --- the stable group's $0$-cusps and $1$-cusps are @thm:coble-zero-cusp-count and @thm:plane-fibre, each a count of lattice orbits through @thm:coble-integral-lifting-fibre, and belong to the moduli problem of @cor:coble-invariant-marking-monodromy, not to the unmarked stack. By @thm:gamma-co-is-the-stack-monodromy the actual unmarked monodromy group is $\Orth^+(T_\Co)$, whose arithmetic quotient has one $0$-cusp and one $1$-cusp by @thm:unpolarized-cusps and @thm:plane-transitivity-tco.
-- $n = 2, 3, 4, 5, 6$: unproved, because @lem:I29-plus-line-transitivity and @lem:cusp-vector-stabilizer-image are stated for $B = \latI_{2,9}$ alone, and no row of this chapter proves them for another $B_n$.
-- $n = 7$, $n = 8$ with $\delta = 1$, and $n = 9$: non-reflective (@thm:nonreflective-r-plus-a-22), so the $n = 1$ chamber technique does not apply to them.
-- $n = 9$ and $n = 10$: no boundary of the shape the comparison needs, by (3).
-
-A family that fails for two reasons is named under both reasons and counted once in the total: the count is $1 + 5 + 3 + 2 - 1 = 10$, the subtracted family being $n = 9$, the only one that lies in two of the four classes.
+1. Every row has the discriminant description and period-domain dimension of @prop:coble-n-twist-form.
+2. For $n=9$, $N_9=\latI_{2,1}(2)$ contains primitive isotropic lines and no totally isotropic plane. Its arithmetic period quotients therefore have only zero-dimensional Baily--Borel boundary components.
+3. For $n=10$, $N_{10}=\latI_{2,0}(2)$ is positive definite. A chosen component of its period domain is a point and has no Baily--Borel boundary.
+4. For the invariant lattices $M=(17,5,1),(18,4,1),(19,3,1)$, $W_r(M)$ has infinite index in $\Orth(M)$. Its fundamental chamber and reflection semifan still exist; this semifan is not a fan.
 :::
 
 ::: {.proof}
 
-(1) is @prop:coble-n-twist-form(1) and the observation that @lem:I29-plus-line-transitivity and @lem:cusp-vector-stabilizer-image are statements about $\latI_{2,9}$.
-(2) is the cited non-reflectivity together with @cor:vinberg-terminates-reflective and @def:coxeter-semifan, from [@AE22, Def. 3.5, printed p. 10]; a Coxeter chamber is the fundamental domain (@def:fundamental-domain) of $W_r$, which does not exist when $W_r$ has infinite index.
-(3) the negative index of $N_9$ is one by @prop:coble-table-invariants, so a totally isotropic subspace (@def:isotropic-subspace) has dimension at most one; the statement about $n = 10$ is the last sentence of @prop:coble-table-cusp-boundary-lattices.
+(1) is @prop:coble-n-twist-form. For (2), the vector $(1,0,1)$ is primitive and isotropic in the diagonal form $\operatorname{diag}(2,2,-2)$; the negative index bounds the dimension of a totally isotropic subspace by one. The boundary interpretation is the isotropic-subspace description of Baily--Borel boundary components. For (3), a positive definite lattice has no nonzero isotropic vector; its two oriented positive-plane components are points. For (4), use @thm:nonreflective-r-plus-a-22 and the fundamental-chamber and reflection-semifan definitions [@AE22, §3A and Definition 3.5]. Infinite covolume excludes the fan property, not the chamber.
+:::
+
+::: {.question #qst:coble-n-boundary-classification title="Complete cusp orbits and incidence for all Coble rows"}
+
+For each group determined in @qst:coble-n-moduli-comparison, classify its primitive isotropic lines, planes, and incident flags in $N$, with integral representatives, stabilizers, and the resulting Baily--Borel incidence. Prove the required transitivity and stabilizer-image statements for each $B_n$; the $\latI_{2,9}$ statements @lem:I29-plus-line-transitivity and @lem:cusp-vector-stabilizer-image do not supply them for every row. Include both $n=8$ rows and the endpoint conclusions of @thm:coble-n-boundaries-verdict.
+
+At each isotropic line $I$, compute the hyperbolic lattice $I^{\perp N}/I$ and the chamber or semifan needed for its degeneration geometry. The invariant lattice $M$ and this cusp lattice are different inputs. In particular, non-reflectivity of $M$ does not by itself identify the reflection group of $I^{\perp N}/I$. Compare with the mirror-move boundary lattices in @prop:coble-table-cusp-boundary-lattices and determine the additional orbit data required for each moduli group.
 :::
 
 ### The ramification divisor {#sec-coble-n-recognizable}
@@ -181,23 +185,22 @@ At a smooth point of the branch divisor $C_i\subset S$ the map $f$ is, in suitab
 The form $\dd u\wedge\dd w$ is a local generator of $\omega_X = \OO_X$, so $\sigma$ acts as $-1$ on $H^{0}(X,\Omega^2_X)$.
 :::
 
-::: {.theorem #thm:coble-n-recognizable-verdict title="Verdict on the recognizable-divisor conjecture"}
+::: {.theorem #thm:coble-n-recognizable-verdict title="The fixed divisor alone does not polarize the $g=0$ rows"}
 
-The conjecture was that a divisor constructed from the ramification locus of the K3 cover is recognizable in the sense of @def:recognizable-divisor, in a way that gives a semitoroidal compactification by @thm:recognizable-semitoroidal.
-
-1. The ramification divisor $R = X^\sigma$ is, in every row, a disjoint union of $n$ smooth rational curves of square $-2$: the involution is non-symplectic (@lem:coble-cover-involution-nonsymplectic), so @prop:nikulin-fixed-locus applies, with $g = 0$ and $k = n-1$ by @cor:coble-lattices-genus-zero, and the fixed components are the $\bar C_i$ of @prop:coble-k3-cover(3).
-2. Since $K_X = 0$, one has $(K_X + \eps R)\cdot \bar C_i = \eps\,\bar C_i^2 = -2\eps < 0$ for every component, so $K_X + \eps R$ is not nef and the pair $(X, \eps R)$ fails the ampleness condition of @def:ksba-compactification for every $\eps \in (0,1]$.
-   The ramification locus therefore cannot be the polarizing divisor of the \KSBA compactification whose normalization @thm:recognizable-semitoroidal identifies with a semitoroidal compactification.
-The disproof is item (2), and item (2) alone carries it: it uses only $K_X = 0$ and $\bar C_i^2 = -2$. The verdict makes no claim about recognizability, for which no printed page covering the $g = 0$ fixed locus is recorded here; what is recorded for this corner of the literature is @rmk:coble-g-zero-outside-ae22.
-
-So the conjecture is false as stated, and its content moves to the choice of a divisor that is positive on the fixed components: see @qst:coble-n-polarizing-divisor.
+The ramification divisor $R=X^\sigma=\sum_{i=1}^n\bar C_i$ is a disjoint union of smooth rational $(-2)$-curves. For every $\eps>0$,
+$$
+(K_X+\eps R)\cdot\bar C_i=-2\eps<0.
+$$
+Moreover, $\abs{mR}=\{mR\}$ for every positive integer $m$, so $R$ is not big. Thus the fixed divisor alone does not give the polarizing divisor required for the stable-pair construction. This conclusion does not decide uniqueness of its limits in Kulikov families, nor the existence of another recognizable polarizing divisor.
 :::
 
 ::: {.proof}
 
-(1) is @prop:coble-k3-cover(3), which gives the $\bar C_i$ as disjoint $(-2)$-curves, together with @prop:nikulin-fixed-locus at the invariants of @tbl-coble-lattices, for which @cor:coble-lattices-genus-zero gives $g = 0$ and $k = n-1$.
-(2) is the computation $R\cdot\bar C_i = \bar C_i^2 = -2$ from the disjointness in (1), and the ampleness condition of @def:ksba-compactification, which for $K_X = 0$ is the ampleness of $R$.
-The verdict stops at (2): $K_X = 0$ and $\bar C_i^2 = -2$ give $(K_X + \eps R)\cdot\bar C_i < 0$, and nothing about recognizability is needed for it.
+The description of $R$ is @prop:coble-k3-cover(3); disjointness and $K_X=0$ give the intersection formula. If $D\sim mR$ is effective and $a_i$ is its multiplicity along $\bar C_i$, then
+$$
+-2m=D\cdot\bar C_i=-2a_i+(D-a_i\bar C_i)\cdot\bar C_i\geq-2a_i.
+$$
+Hence $a_i\geq m$ for every $i$. The effective divisor $D-mR$ is linearly trivial, so intersecting it with an ample divisor shows it is zero. Thus $h^0(X,\mathcal O_X(mR))=1$ for all $m>0$, proving that $R$ is not big. The KSBA ampleness condition is @def:ksba-compactification.
 :::
 
 ::: {.remark #rmk:coble-g-zero-outside-ae22 title="Why the literature's identification does not cover these rows"}
@@ -206,28 +209,36 @@ The identification of the \KSBA compactification of a family of K3 surfaces with
 
 ::: {.question #qst:coble-n-polarizing-divisor title="A polarizing divisor for the $g = 0$ rows"}
 
-Which divisor on the K3 covers of the Coble families is recognizable in the sense of @def:recognizable-divisor and positive on the components $\bar C_i$ of the ramification divisor, so that @thm:recognizable-semitoroidal applies to the pairs $(X, \eps(R + a f^*H))$?
-For an ample $H$ on $S$ one has $(f^*H)\cdot \bar C_i = 2\,H\cdot C_i > 0$, so the positivity in @thm:coble-n-recognizable-verdict(2) is met by a combination of $R$ and $f^*H$; recognizability of such a combination is not covered by @ex:recognizable-divisors.
+For each row, construct a moduli problem of polarized pairs and an effective relative divisor whose K3 pullback is a recognizable polarizing divisor in the sense of @def:recognizable-divisor. Specify whether the polarization is a line bundle on the total space, a relative Picard class, or a numerical class, its degree and positivity, and whether the stable pair is formed on the smooth surface or a contraction. Prove the comparison with $\mcM_{\Co,n}^{\mathrm{bdry}}$ after forgetting these data; a chosen polarization need not be invariant under every automorphism of the surface without that polarization.
+
+For a proposed divisor $R+a f^*H$, the projection formula gives
+$$
+(R+a f^*H)\cdot\bar C_i=-2+a(H\cdot C_i),
+$$
+because $f_*\bar C_i=C_i$. Choosing $a$ to make these intersections positive addresses these curves only. The construction must also establish the required global positivity, relative effective divisor, and recognizability. Then determine its stable limits through the integral-affine and dlt constructions, including the relevant hypotheses of @rmk:coble-g-zero-outside-ae22.
 :::
 
 ### The semifans and the Coxeter fans {#sec-coble-n-semifans}
 
-::: {.theorem #thm:coble-n-semifan-verdict title="Verdict on the semifan conjecture"}
+::: {.theorem #thm:coble-n-semifan-verdict title="The generalized Coxeter construction is a coarsening"}
 
-The conjecture was that the semifans are either refinements or coarsenings of the canonical Coxeter fans at the Baily--Borel cusps.
-
-1. Where a Coxeter chamber exists and a marking into relevant and irrelevant roots is given, the semifan compared with the fan is a coarsening and never a refinement: the generalized Coxeter semifan is $C_{\mathrm{gen}} = \bigcup_{h\in W_{\mathrm{irr}}} hC$, obtained from the fan $\mathcal F^{\mathrm{cox}}$ by deleting the faces spanned by irrelevant roots [@AEGS25, p. 610].
-   This is a construction from the chamber and the marking, and not a statement that the semifan of the semitoroidal compactification of a Coble family equals it.
-2. In the three non-reflective rows $n = 7$, $8$ with $\delta = 1$ and $9$ there is no Coxeter fan: $W_r(M)$ has infinite index (@thm:nonreflective-r-plus-a-22), Vinberg's algorithm does not terminate (@cor:vinberg-terminates-reflective), and the reflection semifan of $W_r(M)$ is not a fan (@def:coxeter-semifan, from [@AE22, Def. 3.5, printed p. 10]).
-   The comparison has no left-hand side there, and the replacement that the chapter records for those rows is the mirror-move classification of @prop:coble-table-cusp-boundary-lattices.
-
-So the conjecture is false as stated for three of the ten families, and where it is not, its first alternative does not occur and its second is the definition of the semifan rather than an identification of it: which semifan the semitoroidal compactification of a Coble family uses is @qst:semifan-poset-position and @qst:coble-nonreflective-semifans.
+For a reflection chamber $C$ and a relevant/irrelevant-root partition satisfying the generalized Coxeter construction of @def:generalized-coxeter-semifan, the cone
+$$
+C_{\mathrm{gen}}=\bigcup_{w\in W_{\mathrm{irr}}}wC
+$$
+and its translates coarsen the reflection chamber decomposition. If $W_{\mathrm{irr}}=\{1\}$, the two decompositions coincide. This construction does not identify the decomposition defined by stable limits for any of the Coble moduli problems.
 :::
 
 ::: {.proof}
 
-(1) is the definition of the generalized Coxeter semifan as recorded on [@AEGS25, p. 610]: the faces it deletes are the ones spanned by irrelevant roots, so its faces are faces of $\mathcal F^{\mathrm{cox}}$.
-(2) is the non-reflectivity of @thm:nonreflective-r-plus-a-22, the termination criterion of @cor:vinberg-terminates-reflective, and @def:coxeter-semifan, from [@AE22, Def. 3.5, printed p. 10].
+Each generalized cone is the indicated union of reflection chambers [@AE22, Definition 9.1; @AEGS25, §5.2, p. 610]. For the trivial subgroup this union is $C$ itself.
+:::
+
+::: {.question #qst:coble-n-semifan-identification title="The full stable-pair and semitoroidal comparison"}
+
+After the family and group comparisons, cusp classification, and polarizing-divisor construction above, identify the normalized KSBA closure for each row with a semitoroidal compactification of its specified period quotient. For each cusp and monodromy invariant $\lambda$, construct the polarized integral-affine sphere or quotient, its Kulikov or dlt model, and the stable pair. Determine the regions on which the combinatorial type is constant and verify compatibility at isotropic planes and under the arithmetic group.
+
+Compare this geometrically determined semifan with the Coxeter decomposition of the actual cusp lattice: determine its relevant roots and every refinement, coarsening, or equality. Treat non-reflective cases with their reflection semifans; @thm:coble-n-boundaries-verdict(4) supplies no obstruction to the existence of a different polarized compactification. The targets include all eleven rows, with the zero-dimensional endpoint interpreted separately, and remain the full compactification and boundary-classification questions of the original programme. See also @qst:semifan-poset-position and @qst:coble-nonreflective-semifans.
 :::
 
 Related: [The Coble cusp correspondence and the morphism chain](#sec-cusp-correspondence-morphism-chain), [Moduli of index 2 Halphen and rational elliptic surfaces](#sec-halphen-index-2-moduli-program), [The nodal Enriques moduli program](#sec-nodal-enriques-moduli-program).

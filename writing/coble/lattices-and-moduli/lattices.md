@@ -114,31 +114,86 @@ Let an isometric lattice inclusion induce a holomorphic map of connected type IV
 The map on quotients has a holomorphic lift, namely the given inclusion of domains. Apply [@KK72, §5, Thm. 2] on the identity components of the transformation groups. For a finite extension of the arithmetic groups preserving the chosen domains, pass first to compatible normal subgroups in the identity components. Uniqueness on the dense interior makes the extension equivariant under the finite quotient, so it descends. The compactifications are projective, hence the holomorphic extension is algebraic.
 :::
 
-::: {.definition #def:gamma-co-groups title="The groups of the Coble lattice" defines="$\delta$; $\Gamma_\En$; $\Gamma^K_\En$; $\gent$; $\Gamma_\Co$; $\fco$; $\Gamma^{\mathrm{un}}_\Co$; $F^{\mathrm{un}}_\Co$; $\widetilde\Orth^+(T_\Co)$; $R_\Gamma$; $\Gamma_{\Co,2}$; $F_{\Co,2}$"}
-$T_\Co$ is the lattice $N$ of [@DK13, (3.6)], $N = \generators{2}\oplus E(2)$ with $E(2) = U(2)\oplus E_8(2)$; in the notation of @lem:primitive_embedding_eta it is $\generators{h}\oplus E_{10}(2)$. Let $\delta\definedas\tilde e-\tilde f$, a $(-2)$-vector of $T_\En$ with $\delta^{\perp T_\En} = \eta(T_\Co)$; then $T_\En = (T_\Co\perp\ZZ\delta)_H$ is the overlattice glued along $H = \generators{(h/2,\,\delta/2)}$ (@lem:primitive_embedding_eta, @def:gluing-datum-of-a-pair).
+::: {.definition #def:gamma-co-groups title="Arithmetic and universal monodromy groups" defines="$\delta$; $\Gamma_\En$; $\Gamma^K_\En$; $\gent$; $\Gamma_\Co$; $\fco$; $\Gamma^{\mathrm{un}}_\Co$; $F^{\mathrm{un}}_\Co$; $\widetilde\Orth^+(T_\Co)$; $R_\Gamma$; $\Gamma_{\Co,2}$; $F_{\Co,2}$"}
 
-Three groups act on $\bD(T_\En)$: the stable group $\Gamma_\En\definedas\widetilde\Orth^+(T_\En) = \Orth^+(T_\En)\intersect\discriminantkernel{T_\En}$; the group $\Gamma^K_\En\definedas\Orth(T_\En)$, which is the group that [@AEGS25, Def. 2.6] writes $\Gamma_\En$; and $\gent = \rho^{-1}(M)$, with $M$ the summand-preserving subgroup of $\Orth(A_{T_\En},q)$ [@AEGS25, Def. 2.6; @Ste91, Prop. 2.7].
+Use $T_\Co=\generators{h}\perp E_{10}(2)$ and $T_\En=U\perp E_{10}(2)$ from @lem:primitive_embedding_eta. Put $\delta=\tilde e-\tilde f$, so $\delta^{\perp T_\En}=\eta(T_\Co)$ and
+$T_\En=(T_\Co\perp\ZZ\delta)_H$ with
+$H=\generators{(h/2,\delta/2)}$.
+For either lattice $T$, let $\Omega_T$ be the full type-IV domain and $D_T^+=\bD(T)$ the chosen component. The group $\Orth^+(T)$ is its stabilizer in $\Orth(T)$; $\widetilde\Orth(T)=\ker(\Orth(T)\to\Orth(q_T))$, and
+$\widetilde\Orth^+(T)=\widetilde\Orth(T)\cap\Orth^+(T)$.
 
-1. $\Gamma_\Co\leq\Orth(T_\Co)$ is the monodromy group of the variation of Hodge structure on the universal family over the moduli stack $\mcM_\Co$ of Coble surfaces (@def:coble-moduli-functor, @lem:coble-moduli-functor-stack): the image of the monodromy representation (@def:transport-and-monodromy) of the local system of lattices with fibre $T_\Co$ (@def:local-system-of-lattices) of that variation under $\pi_1(\mcM_\Co)$. A monodromy group is a property of the VHS on the universal family over the stack; it is not the monodromy of a chosen family, and no chosen family replaces it. A parameter space $B'$ carrying a family, with its map to $\mcM_\Co$, pulls the system back, and the monodromy of the pulled-back system is the image of $\pi_1(B')$ under the composite (@lem:coble-family-base-change); that image equals $\Gamma_\Co$ precisely when the composite has full image; surjectivity on the fundamental group is sufficient but not necessary. The presentation used for the computations of this section is @def:coble-family-unpolarized: its labelled base $B$ carries the family and the local system of @lem:d2-unpolarised-family and @lem:d2-local-system, over which the eleven classes are global sections (@lem:d2-local-system(2)); write
-$$\Gamma_\Co(B)\definedas\rho\qty{\pi_1(B,s)}$$
-for the monodromy of that presentation, and $\Gamma_\Co(\bar B)$ for that of the unlabelled base, which carries the same family and a larger group, base 1. being a coarse space with no family (@lem:d2-local-system(4), @rmk:d2-what-is-open(1)). The two groups are compared by the map $\pi_1(B)\to\pi_1(\mcM_\Co)$ induced by the presentation, and they have distinct images by @thm:gamma-co-is-the-stack-monodromy and @thm:gamma-co-is-stable. Put $\fco\definedas\bD(T_\Co)/\Gamma_\Co$.
-2. $\Gamma^{\mathrm{un}}_\Co\definedas\Orth(T_\Co)$, with $F^{\mathrm{un}}_\Co\definedas\bD(T_\Co)/\Orth(T_\Co)$: the moduli space $M_\Co$ of Coble surfaces is isomorphic to an open subset of $\bD(N)/\Orth(N)$ [@DK13, Prop. 3.2].
-3. The stable group
+The Enriques arithmetic groups used here are
 $$
-\widetilde\Orth^+(T_\Co) = \Orth^+(T_\Co)\intersect\ker\bar\rho,
+\Gamma_\En=\widetilde\Orth^+(T_\En),\qquad
+\Gamma^K_\En=\Orth(T_\En),\qquad
+\gent=\rho_{T_\En}^{-1}\bigl(\Orth(q_{U(2)})\times\Orth(q_{E_8(2)})\bigr),
 $$
-$\bar\rho$ being the discriminant representation (@def:discriminant-rep) of $T_\Co$ and $\ker\bar\rho$ the group $\ker\bigl(\Orth(L)\to\Orth(A_L)\bigr)$ of [@DK13, (2.1)].
-4. For $\Gamma$ one of $\Gamma_\En$, $\Gamma^K_\En$, $\gent$, the restricted stabilizer (@def:group-orbit)
-$$
-R_\Gamma\definedas \text{the image of } \Stab_{\Gamma}(\delta) \text{ in } \Orth(\delta^{\perp T_\En}) = \Orth(T_\Co).
-$$
-5. $\Gamma_{\Co,2}\leq\Orth(T_\Co)$ is the monodromy group of the VHS of the universal classical numerical degree-$2$ Coble stack $\mcM_{\Co,2}$ of @thm:coble-chamber-stack-presentations(2): the image of the monodromy representation (@def:transport-and-monodromy) of the local system of lattices with fibre $T_\Co$ (@def:local-system-of-lattices) of the family of Coble surfaces carrying a degree-$2$ numerical polarization (@def:coble-polarization-classes); the family, with its objects, its base and its period map, is @def:coble-family-degree-two. It is defined from the universal stack and equals $R_{\gent}\cap\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy; this does not identify the stack with the period quotient stack. Put $F_{\Co,2}\definedas\bD(T_\Co)/\Gamma_{\Co,2}$.
+where the two factors preserve the displayed discriminant summands of $T_\En$. The first notation is the book's stable-group convention. The second is the group denoted $\Gamma_\En$ in [@AEGS25, Definition 2.6]; the third is that source's degree-two group, with its description in [@Ste91, Proposition 2.7]. On a single period component their acting groups are $\Gamma_\En$, $\Orth^+(T_\En)$ and $\gent^+=\gent\cap\Orth^+(T_\En)$, respectively.
 
-A statement about a quotient of $\bD(T_\Co)$ names the group it uses; in particular every count of cusps names its group.
+1. Let $p:\mathcal X\to\mathcal K^{\mathrm{an}}$ be the universal K3 family of @def:coble-moduli-functor, with its universal deck involution $\iota$. Set
+   $$
+   \bT=\ker\bigl(\iota^*+\id:R^2p_*\underline{\ZZ}\to R^2p_*\underline{\ZZ}\bigr).
+   $$
+   Choose a base object and an isometry of its stalk with $T_\Co$ carrying its period into $D_{T_\Co}^+$. The universal geometric group is
+   $$
+   \Gamma_\Co=\operatorname{im}\bigl(\pi_1(\mathcal K^{\mathrm{an}})
+   \longrightarrow\Orth(T_\Co)\bigr).
+   $$
+   A change of base marking conjugates this subgroup. For a specified family $B\to\mathcal K^{\mathrm{an}}$, $\Gamma_\Co(B)$ is the image of $\pi_1(B)$ under the induced representation. The symbols $B,\bar B$ in the plane-model computations refer to the presentations of @def:coble-family-unpolarized. Put $F_\Co=\fco=D_{T_\Co}^+/\Gamma_\Co$.
+2. Put $\Gamma_\Co^{\mathrm{un}}=\Orth(T_\Co)$ and
+   $$
+   F_\Co^{\mathrm{un}}=\Omega_{T_\Co}/\Orth(T_\Co).
+   $$
+   These symbols specify an arithmetic quotient; they do not define a surface or cover stack.
+3. The stable positive Coble group is
+   $$
+   \widetilde\Orth^+(T_\Co)=\Orth^+(T_\Co)\cap\ker\bar\rho,
+   \qquad \bar\rho:\Orth(T_\Co)\to\Orth(q_{T_\Co}).
+   $$
+4. For a subgroup $\Gamma\leq\Orth(T_\En)$, restriction to $\delta^\perp$ defines the image
+   $$
+   R_\Gamma=\operatorname{im}\bigl(
+   \operatorname{Stab}_\Gamma(\delta)
+   \xrightarrow{\ \mathrm{res}_{\delta^\perp}\ }\Orth(T_\Co)\bigr).
+   $$
+   This is an arithmetic restriction group when $\Gamma$ is one of the three Enriques groups above; it is not a definition of geometric Coble monodromy.
+5. On the classical degree-two cover stack
+   $\mathcal K_2^{\mathrm{an},\mathrm{cl}}=\mcM_{\Co,2}$
+   of @def:coble-family-degree-two, pull back $\bT$ and define
+   $$
+   \Gamma_{\Co,2}=\operatorname{im}\bigl(
+   \pi_1(\mathcal K_2^{\mathrm{an},\mathrm{cl}})
+   \longrightarrow\Orth(T_\Co)\bigr),\qquad
+   F_{\Co,2}=D_{T_\Co}^+/\Gamma_{\Co,2}.
+   $$
+
+For any of these groups acting on the chosen component, its projective image is
+$\operatorname P\Gamma=\operatorname{im}(\Gamma\to\operatorname{PO}(T))$.
+The image, rather than the integral group, acts effectively on period lines.
 :::
 
-::: {.remark #rmk:gamma-co-groups-comparisons title="How the arithmetic restrictions and the actual VHS groups compare"}
-The Enriques root embedding induces the arithmetic mirror restriction of @prop:coble-enriques-maps-and-the-vhs. It does not restrict the universal smooth Enriques family to a boundary of smooth Coble covers. The actual universal Coble VHS pulls back K3 cohomology from the K3 stack and takes the integral anti-invariant subsystem. Its unmarked image is $\Orth^+(T_\Co)$, and its numerical degree-two image is $R_{\gent}\cap\Orth^+(T_\Co)$, by @thm:gamma-co-is-the-stack-monodromy. The stable positive group is the invariant-marked image in the stated component of @cor:coble-invariant-marking-monodromy. The projective images of the chosen plane-model families and the independent integral sign question are @thm:gamma-co-is-stable. None of these images identifies the actual stack with a separated period quotient stack, by @thm:coble-chamber-stack-presentations.
+::: {.definition #def:coble-marking-change-group title="Changes of a K3 involution marking" defines="Coble marking-change group; $\Gamma_\rho$; $\Gamma_\rho^+$"}
+
+Fix the primitive eigensublattices $M=S_\Co$ and $T=T_\Co$ in the unimodular K3 lattice $\Lambda$, and the involution $\rho$ restricting to $\id_M$ and $-\id_T$. The @term:def:coble-marking-change-group is
+$$
+\Gamma_\rho=\operatorname{Cent}_{\Orth(\Lambda)}(\rho),\qquad
+\Gamma_\rho^+=\{g\in\Gamma_\rho:g|_T(D_T^+)=D_T^+\}.
+$$
+For fixed ramification and quasi-polarization labels $\alpha,h_M\in M$ of @thm:gamma-co-is-the-stack-monodromy, the corresponding marking-change group is
+$\operatorname{Stab}_{\Gamma_\rho^+}(\alpha,h_M)$.
+Fixing an invariant marking instead means requiring $g|_M=\id_M$. These are groups of changes of markings on the fine marked family of @thm:coble-atlas; their restriction images on $T$ and their actual monodromy images are compared in @thm:gamma-co-is-the-stack-monodromy and @cor:coble-invariant-marking-monodromy.
+:::
+
+::: {.remark #rmk:gamma-co-groups-comparisons title="How arithmetic restrictions and universal VHS groups compare"}
+
+The Enriques root embedding induces the arithmetic mirror restriction of @prop:coble-enriques-maps-and-the-vhs. It does not restrict the universal smooth Enriques family to a boundary of smooth Coble covers. The universal integral anti-invariant VHS is defined on the cover stack $\mathcal K^{\mathrm{an}}$, and its unmarked image is $\Orth^+(T_\Co)$; the relative-Picard degree-two cover stack has image $R_{\gent}\cap\Orth^+(T_\Co)$ (@thm:gamma-co-is-the-stack-monodromy). Only the projective period data descend to the bare surface stacks, since the deck involution acts as $-\id$ on this integral local system (@prop:coble-cover-vhs-rigidification). The stable positive group is the image with an invariant-lattice marking in the stated component of @cor:coble-invariant-marking-monodromy. The projective images of the chosen plane-model families and their independent integral sign question are @thm:gamma-co-is-stable.
+
+Full and component-preserving arithmetic groups are related by their domain actions:
+$$
+\Omega_{T_\Co}/\Orth(T_\Co)\cong
+D_{T_\Co}^+/\Orth^+(T_\Co)
+$$
+(@lem:period-quotient-full-domain). This does not assert an isomorphism $\Orth(T_\Co)\cong\Orth^+(T_\Co)$; the latter is the index-two subgroup preserving the chosen component. A tilde imposes the separate condition of trivial discriminant action. The unmarked polarized denominators of [@GH15, §3, (5) and Theorem 3.2] are inverse images of the allowed action on the polarization lattice under discriminant gluing, followed by intersection with the positive group; they need not be the stable group. The same distinction is essential here. No equality of the groups above identifies an actual Coble stack with its separated arithmetic period quotient (@thm:coble-chamber-stack-presentations).
 :::
 
 ::: {.remark #rmk:gamma-co-stable title="The stable-group conjecture for the unmarked stack is false"}
@@ -314,7 +369,7 @@ The complement of the locally finite root arrangement is path connected by the r
 
 ::: {.lemma #lem:gamma-co-labelled-index title="The principal $S_{10}$-bundle $B\to\bar B$ and the index $10!$"}
 
-Let $B=V/\PGL_3$ and $\bar B=[V/(\SL_3\times S_{10})]$ be the labelled and unlabelled bases of @not:d2-plane-sextic-base, with the local system $\bT$ of @lem:d2-local-system and the monodromy groups
+Let $B=V/\PGL_3$ and $\bar B=[V/(\PGL_3\times S_{10})]$ be the labelled and unlabelled bases of @not:d2-plane-sextic-base, with the local system $\bT$ of @lem:d2-local-system and the monodromy groups
 $$\Gamma_\Co(B)=\rho\qty{\pi_1(B,s)},\qquad \Gamma_\Co(\bar B)=\rho\qty{\pi_1(\bar B,s)}$$
 of @lem:d2-labelled-base-monodromy and @lem:d2-local-system(4), the base point of $B$ lying over that of $\bar B$. Then
 1. $\Gamma_\Co(B)=\Gamma_\Co(\bar B)\cap\ker\bar\rho$.
@@ -448,9 +503,9 @@ Let $\Gamma_\Co(B)$ and $\Gamma_\Co(\bar B)$ be the monodromy groups of the labe
 (1) is @thm:gamma-co-is-stable. For (2), a point of $\bar B$ is a sextic together with its ten nodes as a set (@not:d2-plane-sextic-base), so the class $e_0=f^*H$ of the pullback of a line is the value of a global section of $\bV|_{\bar B}$, while the ten classes $e_1,\dots,e_{10}$ are permuted. A monodromy operator therefore fixes $e_0$ and acts on $M$ by an element of $\mathfrak S_{10}$, and @lem:coble-discriminant-actions-conjugate gives $\bar\rho(\Gamma_\Co(\bar B))\subseteq\gamma\bar\rho_M(\mathfrak S_{10})\gamma^{-1}$. That $\Theta\cong\mathfrak S_{10}$, and its index, is the computation of the same paragraph: the classes $[e_i/2]$, $i\ge1$, are permuted among themselves and $[e_0/2]$ is fixed, so $\mathfrak S_{10}\to\Orth(q_M)$ is injective (@def:injective-map), $|\Theta|=10!$, and $[\Orth(q_{T_\Co}):\Theta]=\abs{\Orth(q_{T_\Co})}/10!=2^{13}\cdot3\cdot17\cdot31$ by @prop:coble-discriminant-group.
 :::
 
-::: {.remark #rmk:gamma-co-coarse-space title="The coarse space carries no family"}
+::: {.remark #rmk:gamma-co-coarse-space title="The universal cover family does not descend to the coarse variety"}
 
-On the coarse space $M_\Co$ there is no family (@rmk:d2-what-is-open(1)); @thm:gamma-co-is-full computes the tautological monodromy on the arithmetic stack and its pullback to the actual stack. Both images equal $\Orth^+(T_\Co)$, and neither is $\Gamma_\Co(B)$.
+The universal K3 cover family does not descend to the intrinsic period variety $M_\Co$, whereas the presentation space $B\cong B_{\mathrm{pts}}$ carries its specified family (@rmk:d2-what-is-open(1)); @thm:gamma-co-is-full computes the tautological monodromy on the arithmetic stack and its pullback to the actual stack. Both images equal $\Orth^+(T_\Co)$, and neither is $\Gamma_\Co(B)$.
 :::
 
 ::: {.lemma #lem:d2a-family-is-yzz title="The D2a family is the family $X_F$ of Yu--Zheng--Zhong"}
@@ -784,34 +839,41 @@ The actual group is $\Gamma_\Co=\Orth^+(T_\Co)$ (@thm:gamma-co-is-the-stack-mono
 
 ::: {.theorem #thm:normalization}
 
-Let $\Gamma$ be one of $\Gamma_\En = \widetilde\Orth^+(T_\En)$, $\Gamma^K_\En = \Orth(T_\En)$, $\gent$, and let $R_\Gamma$ be the restricted stabilizer (@def:group-orbit) of @def:gamma-co-groups, identified in @prop:gamma-co-images. Write $F^{\Gamma}_\Co\definedas\bD(T_\Co)/R_\Gamma$. Then the map induced by the embedding $\eta$ of @lem:primitive_embedding_eta,
+Let $\Gamma$ be one of $\Gamma_\En=\widetilde\Orth^+(T_\En)$, $\Gamma_\En^K=\Orth(T_\En)$ and $\gent$. Let $R_\Gamma$ be the restriction image of @def:gamma-co-groups, identified in @prop:gamma-co-images, and put
 $$
-f^{\Gamma}\colon F^{\Gamma}_\Co = \bD(T_\Co)/R_\Gamma \too \bD(\ten)/\Gamma,
+\Gamma^+=\Gamma\cap\Orth^+(T_\En),\qquad
+R_\Gamma^+=R_\Gamma\cap\Orth^+(T_\Co),\qquad
+F_\Co^\Gamma=D_{T_\Co}^+/R_\Gamma^+.
 $$
-is defined and finite, its image is the Heegner divisor $\mch_{-2}/\Gamma$, and $f^{\Gamma}$ is birational; hence $F^{\Gamma}_\Co$ is the normalization of that divisor.
+The embedding $\eta$ of @lem:primitive_embedding_eta induces a finite map
+$$
+f^\Gamma:F_\Co^\Gamma\longrightarrow D_{T_\En}^+/\Gamma^+.
+$$
+Its image is the Heegner divisor $(\mch_{-2}\cap D_{T_\En}^+)/\Gamma^+$, and it is birational onto that image. Hence $F_\Co^\Gamma$ is the normalization of that divisor.
+
 :::
 
 ::: {.proof}
 
-That $f^{\Gamma}$ is defined is @prop:gamma-co-images: restriction carries $\Stab_{\Gamma}(\delta)$ onto $R_\Gamma$, so the descent criterion (@rmk:descent-of-an-equivariant-inclusion) holds. The setwise stabilizer of $T_\Co$ is $\Stab_{\Gamma}(\ZZ\delta)$. Its restriction has exactly the same image: the reflection $s_\delta$ is integral, acts trivially on the discriminant group, and is spinor-positive because $\delta^2=-2$; hence it belongs to each of the three groups. If $g\delta=-\delta$, then $s_\delta g$ fixes $\delta$ and has the same restriction to $T_\Co$. The target is the period quotient $\bD(\ten)/\Gamma$ and not the complement $(\bD(\ten)\sm\mch_{-2})/\Gamma$ of @sec-moduli-construction. The full orthogonal group of $T_\En$ has one orbit of square-$-2$ vectors by the paragraph following [@AEGS25, Definition 2.7, p. 587], which cites Nikulin’s Theorem 2.13 in reference [37]. The vector stabilizer of $\delta$ maps onto $\Orth(q_{T_\En})$: @prop:gamma-co-images(2) and its Step 2 identify its restrictions with all of $\Orth(T_\Co)$ and identify the discriminant action through the characteristic complement $A^0\cong A_{T_\En}$; surjectivity follows from [@Nik80, Theorem 3.6.3] for the even indefinite $2$-elementary $T_\Co$. Given a full-group transporter of $\delta$ to another root, multiply on the right by a vector-stabilizing lift of the inverse discriminant action. Then correct its component, if necessary, by minus the identity on the orthogonal summand $U(2)$ and identity elsewhere in $T_\En$. This fixes $\delta$, is trivial on the discriminant group and reverses the component. Thus the positive discriminant kernel already acts transitively on these roots, and is contained in each $\Gamma$. Consequently the image of the one mirror quotient is the entire Heegner divisor $\mch_{-2}/\Gamma$, not its complement. Nothing below uses more about $R_\Gamma$ than that it is this image, so the argument runs for each $\Gamma$. It has three steps: finiteness of the fibres, properness, and generic injectivity.
+Restriction carries $\Stab_{\Gamma^+}(\delta)$ onto $R_\Gamma^+$: a lift fixing the negative vector $\delta$ preserves the chosen component precisely when its restriction to $\delta^\perp$ does, because the positive two-plane has the same orientation in both lattices. Hence @prop:gamma-co-images and the descent criterion (@rmk:descent-of-an-equivariant-inclusion) define $f^\Gamma$. The setwise stabilizer of $T_\Co$ is $\Stab_{\Gamma^+}(\ZZ\delta)$. Its restriction has exactly the same image: the reflection $s_\delta$ is integral, acts trivially on the discriminant group, and is spinor-positive because $\delta^2=-2$; hence it belongs to each of the three positive groups. If $g\delta=-\delta$, then $s_\delta g$ fixes $\delta$ and has the same restriction to $T_\Co$. The target is the period quotient $D_{T_\En}^+/\Gamma^+$ and not the complement $(D_{T_\En}^+\sm\mch_{-2})/\Gamma^+$ of @sec-moduli-construction. The full orthogonal group of $T_\En$ has one orbit of square-$-2$ vectors by the paragraph following [@AEGS25, Definition 2.7, p. 587], which cites Nikulin’s Theorem 2.13 in reference [37]. The vector stabilizer of $\delta$ maps onto $\Orth(q_{T_\En})$: @prop:gamma-co-images(2) and its Step 2 identify its restrictions with all of $\Orth(T_\Co)$ and identify the discriminant action through the characteristic complement $A^0\cong A_{T_\En}$; surjectivity follows from [@Nik80, Theorem 3.6.3] for the even indefinite $2$-elementary $T_\Co$. Given a full-group transporter of $\delta$ to another root, multiply on the right by a vector-stabilizing lift of the inverse discriminant action. Then correct its component, if necessary, by minus the identity on the orthogonal summand $U(2)$ and identity elsewhere in $T_\En$. This fixes $\delta$, is trivial on the discriminant group and reverses the component. Thus the positive discriminant kernel already acts transitively on these roots, and is contained in each $\Gamma^+$. Consequently the image of the one mirror quotient is the entire Heegner divisor $(\mch_{-2}\cap D_{T_\En}^+)/\Gamma^+$, not its complement. Nothing below uses more about $R_\Gamma^+$ than that it is this image, so the argument runs for each $\Gamma$. It has three steps: finiteness of the fibres, properness, and generic injectivity.
 
 Fibres.
 For $x = [\omega]\in\bD(T_\En)$ let $T(x)$ be the smallest primitive sublattice of $T_\En$ whose complexification contains $\omega$, namely $T(x)\definedas\bigl(T_\En\intersect\omega^{\perp_{T_\En\tensor_\ZZ\CC}}\bigr)^{\perp T_\En}$.
 For a primitive sublattice $M\leq T_\En$ of signature $(2,\ast)$ one has $x\in\bD(M)$ if and only if $T(x)\iscontainedin M$.
 
-Fix $y\in\bD(\ten)/\Gamma$ and a lift $\tilde y\in\bD(T_\En)$.
-A point of $\inverseof{f^{\Gamma}}(y)$ is a $R_\Gamma$-orbit of a point $x = g\tilde y$ with $g\in\Gamma$ and $x\in\bD(T_\Co)$.
+Fix $y\in D_{T_\En}^+/\Gamma^+$ and a lift $\tilde y\in\bD(T_\En)$.
+A point of $\inverseof{f^{\Gamma}}(y)$ is an $R_\Gamma^+$-orbit of a point $x = g\tilde y$ with $g\in\Gamma^+$ and $x\in\bD(T_\Co)$.
 Writing $M'\definedas \inverseof{g}(T_\Co)$, that last condition says $T(\tilde y)\iscontainedin M'$.
 Now $M'^{\perp T_\En} = \inverseof{g}(\ZZ\delta) = \ZZ v$ with $v^2 = -2$, and $v\perp T(\tilde y)$.
 The space $T(\tilde y)\tensor_\ZZ\RR$ contains a positive definite plane and $T_\En$ has signature $(2,10)$, so $T(\tilde y)^{\perp T_\En}$ is negative definite and contains only finitely many vectors of square $-2$.
 Each such $v$ determines $M' = v^{\perp T_\En}$, so only finitely many $M'$ occur.
-For a fixed $M'$ the elements $g$ with $\inverseof{g}(T_\Co) = M'$ form one left orbit under $\Stab_{\Gamma}(\ZZ\delta)$: for two such $g,g'$ the element $g'g^{-1}$ preserves $T_\Co$, hence preserves its perpendicular line. The restriction of this stabilizer is $R_\Gamma$ by the sign correction above; the corresponding points $x$ therefore form a single $R_\Gamma$-orbit.
+For a fixed $M'$ the elements $g$ with $\inverseof{g}(T_\Co) = M'$ form one left orbit under $\Stab_{\Gamma^+}(\ZZ\delta)$: for two such $g,g'$ the element $g'g^{-1}$ preserves $T_\Co$, hence preserves its perpendicular line. The restriction of this stabilizer is $R_\Gamma^+$ by the sign correction above; the corresponding points $x$ therefore form a single $R_\Gamma^+$-orbit.
 Hence $\inverseof{f^{\Gamma}}(y)$ is finite, of cardinality at most half the number of $(-2)$-vectors of $T(\tilde y)^{\perp T_\En}$.
 
 Properness and finiteness.
-By @lem:locally_closed_embedding_BB, the map $f^{\Gamma}$ extends to a morphism $\bar f^{\Gamma}\colon\overline{F^{\Gamma}_\Co}^{\operatorname{BB}}\to \overline{\bD(\ten)/\Gamma}^{\operatorname{BB}}$ of projective varieties, which is therefore proper.
+By @lem:locally_closed_embedding_BB, the map $f^{\Gamma}$ extends to a morphism $\bar f^{\Gamma}\colon\overline{F^{\Gamma}_\Co}^{\operatorname{BB}}\to \overline{D_{T_\En}^+/\Gamma^+}^{\operatorname{BB}}$ of projective varieties, which is therefore proper.
 A boundary component of $\overline{F^{\Gamma}_\Co}^{\operatorname{BB}}$ is indexed by a primitive isotropic sublattice $I\leq T_\Co$ of rank $1$ or $2$, and the saturation of $I$ in $T_\En$ is again primitive isotropic of the same rank.
-So $\bar f^{\Gamma}$ carries boundary to boundary, giving $\inverseof{\bar f^{\Gamma}}(\bD(\ten)/\Gamma) = F^{\Gamma}_\Co$, and $f^{\Gamma}$ is proper because properness is stable under base change.
+So $\bar f^{\Gamma}$ carries boundary to boundary, giving $\inverseof{\bar f^{\Gamma}}(D_{T_\En}^+/\Gamma^+) = F^{\Gamma}_\Co$, and $f^{\Gamma}$ is proper because properness is stable under base change.
 A proper morphism with finite fibres is finite ([@stacks-02LS]), so $f^{\Gamma}$ is finite.
 Let $Z\definedas f^{\Gamma}(F^{\Gamma}_\Co)$, which is closed because a finite morphism is closed.
 
@@ -820,7 +882,7 @@ A proper primitive sublattice $S\subsetneq T_\Co$ of signature $(2,\ast)$ cuts o
 So the set of $x\in\bD(T_\Co)$ with $T(x) = T_\Co$ is the complement of countably many proper closed analytic subsets, hence dense.
 For such an $x$ the fibre computation allows only $M' = T_\Co$: one has $T_\Co = T(x)\iscontainedin M'$ with both primitive of rank $11$.
 The fibre through $x$ is therefore a single point.
-Over $\CC$ the finite dominant map onto the reduced irreducible image $Z$ has separable generic field extension. On a nonempty Zariski open subset of $Z$ it is finite étale of degree equal to that field degree (generic flatness and removal of the branch locus). The inverse image of this open is nonempty and open in the irreducible source, so it meets the analytically dense locus above. Its fibre has exactly one point there, whence the degree is one. The equality of function fields proves birationality. Here one can use a connected component of the period domain: the full groups containing a component-reversing element identify the two components, whereas the positive groups act on the chosen component.
+Over $\CC$ the finite dominant map onto the reduced irreducible image $Z$ has separable generic field extension. On a nonempty Zariski open subset of $Z$ it is finite étale of degree equal to that field degree (generic flatness and removal of the branch locus). The inverse image of this open is nonempty and open in the irreducible source, so it meets the analytically dense locus above. Its fibre has exactly one point there, whence the degree is one. The equality of function fields proves birationality. The displayed quotients use the chosen components and their positive acting groups throughout.
 
 Finally $F^{\Gamma}_\Co$ is normal, being the quotient of a bounded symmetric domain by a properly discontinuous group of automorphisms.
 A finite birational morphism from a normal variety onto a reduced irreducible variety is its normalization, so $F^{\Gamma}_\Co$ is the normalization of $Z$.

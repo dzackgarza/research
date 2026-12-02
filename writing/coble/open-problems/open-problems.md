@@ -1,5 +1,31 @@
 # Open problems and technical gaps {#sec-open-problems}
 
+## The objects and the main goals {#sec-coble-goals-and-dependencies}
+
+The surface family $\mathcal C$ of @def:coble-surface-family, the branch-pair family $\mathcal C^{\mathrm{br}}$ of @def:coble-branch-pair, and the double-cover family $\mathcal K$ of @def:coble-moduli-functor are the starting objects. The first two are equivalent by @prop:coble-relative-branch-equivalence. The third maps to them by a $\mu_2$-gerbe (@prop:coble-cover-root-gerbe). Thus a theorem about $\mathcal K$ is not, without a descent or rigidification argument, a theorem about the surface stack. Degree-two relative Picard classes define the variants $\mathcal C_2$ and $\mathcal K_2$ of @def:coble-family-degree-two. An actual line bundle, a plane presentation, a lattice marking, and a contracted stable pair are further data with their own forgetful or contraction maps.
+
+The main objectives remain the autonomous compactification of Coble surfaces and its comparison with the Enriques Heegner construction (@prob:autonomous-theorem, @prob:comparison-theorem). The numerical degree-two, plane-presentation, and unpolarized objectives must each retain their specified objects. In particular, @qst:coble-unpolarized-compactification is not answered by a compactification after choosing a polarization.
+
+| Required result | Mathematical input and question | Owning issues |
+|:---|:---|:---|
+| Relative moduli and comparisons | Fix objects and arrows first; compare the intrinsic branch locus with the fibrewise surface condition; prove algebraicity, deformation statements and the required forgetful maps. | research#797, #820, #841 |
+| Geometric meaning of the period quotients | Compare the actual direct, resolved, contracted and polarized functors, their inertia and period maps. Universal cover monodromy, arithmetic stabilizers and automorphisms of one fibre have distinct definitions. | research#665, #666, #663, #842, #693 |
+| Integral cusps and their chambers | For the specified arithmetic group, determine line, plane and flag orbits; then determine the image of each integral cusp stabilizer and prove completeness of its chamber. | research#789, #658, #781, #768 |
+| Integral-affine realization | Use those cusp lattices and the chosen divisor to construct the decorated sphere, its singularities, Symington surgeries, collisions, involution and compatible triangulation. | research#785, #655 |
+| Equivariant degenerations and stable limits | Realize the affine data by Kulikov and divisor models; extend the action, form the dlt quotient, determine the stable contraction, and classify and realize all component pairs. Repair the quotient and boundary hypotheses of @qst:abcde-two-covers before using that component classification. | research#875, #669, #740 |
+| Compactification and boundary comparison | Use the geometric limits to prove constancy on the proposed regions, the required boundary identifications, and the direct KSBA comparison. State normalization and descent separately. | research#650, #671 |
+
+The order records mathematical prerequisites. The known arithmetic Heegner normalization (@thm:coble-semitoroidal-normalized-closure), the universal cover-monodromy calculation (@thm:gamma-co-is-the-stack-monodromy), and the cover gerbe below are inputs. They do not supply the missing family equivalences or the direct stable-limit theorem. The decorated-root separation questions (@qst:cusp-five-stable-pairs; research#759, #760) require actual stable limits; they are not prerequisites of the already proved arithmetic normalization. Finite-order discriminant lifting (@qst:coble-exact-order-discriminant-lifts; research#860) has its own finite-action objective and supplies no prerequisite to this chain without a further theorem.
+
+The [literature tree](#sec-coble-annotated-bibliography) starts at AEGS and follows the inputs used at each step. The geometric construction is the integral-affine, Kulikov, dlt and stable-contraction construction of [@AEGS25, §§4--7], with its upstream hypotheses checked for the Coble data.
+
+::: {.question #qst:coble-unpolarized-compactification title="A compactification of the unpolarized Coble moduli problem"}
+
+For the coarse moduli space of $\mathcal C$, construct a compactification with a precise moduli interpretation and determine all Type II and Type III boundary strata. If the construction uses stable pairs, specify a functorial divisor or other intrinsic stability datum, its behaviour in families, and the relation to the degree-two and plane-presentation compactifications. If it proceeds by forgetting added data from one of those compactifications, construct the forgetting morphism, determine its fibres and boundary identifications, and prove that its target compactifies the original unpolarized space.
+
+The obstruction to a canonical big divisor in @sec-coble-polarizing-divisors does not prohibit moduli of polarized surfaces: such an object retains a chosen polarization, and its automorphisms are those preserving it. It obstructs the particular attempt to assign that divisor canonically to every unpolarized surface. A coarse semitoroidal compactification alone does not answer the stable-moduli part of this question. This is the unpolarized objective of research#671.
+:::
+
 ::: {.question #qst:inverse-period-realization title="Inverse period realization"}
 
 Given an orthogonal period domain $\bD(L)$ and an arithmetic subgroup
@@ -16,7 +42,7 @@ this inverse question from the archived Enriques meeting notes.
 
 ::: {.proposition #prop:coble-cover-root-gerbe title="The Coble-cover gerbe over families of branch pairs"}
 
-Work over locally Noetherian complex schemes. Let $f:S\to B$ be a smooth proper family of rational surfaces admitting a relative effective Cartier divisor $C$ smooth over $B$, such that on every geometric fibre $C_b$ is the unique smooth connected anti-bicanonical divisor. Consider the stack of these pairs $(S,C)$ and the cover-retaining groupoid of @prop:coble-cover-fppf-stackification restricted to them. Over a fixed pair $(S,C)$ the category of double covers with this branch divisor and the deck involution is the category of square roots of the line bundle
+Work over locally Noetherian complex schemes. Let $(f:S\to B,C)$ be a branch-pair family of @def:coble-branch-pair. Consider the cover groupoid of @def:coble-moduli-functor over this pair. Over $(S,C)$ the category of double covers with this branch divisor and the deck involution is the category of square roots of the line bundle
 $$
 J=f_*(\omega_{S/B}^{\otimes2}(C))
 $$
@@ -32,12 +58,14 @@ A double cover branched at $C$ is specified by a line bundle $L$ with an isomorp
 
 ::: {.question #qst:coble-relative-branch-locus title="The moduli of surfaces underlying the cover gerbe"}
 
-Determine the precise subfunctor of smooth proper families of rational surfaces for which the relative smooth anti-bicanonical divisor of @prop:coble-cover-root-gerbe exists, including on nonreduced bases, and whether forgetting that divisor gives an equivalence onto the intended Coble surface moduli stack. The fibrewise condition alone must not be substituted for this assertion on families: first-order deformations of a surface may fail to preserve its branch curve. The logarithmic tangent and deformation calculation in research#820 and the descent obstruction @prop:coble-fppf-original-cover-descent-fails are relevant inputs. Determine the actual relative branch locus and classifying morphism, not just the set of geometric points. This is part of the family comparison needed in @prob:cover-singular-equivalence and research#797.
+Let $\mathcal C^{\mathrm{fib}}(B)$ be the groupoid of smooth proper rational-surface families over a locally Noetherian complex scheme $B$ whose geometric fibres are smooth Coble surfaces, imposing no relative anti-bicanonical base-change condition. Determine the essential image of $\mathcal C\to\mathcal C^{\mathrm{fib}}$, including over nonreduced bases, and give its deformation-theoretic and algebraic description. The equivalence $\mathcal C^{\mathrm{br}}\simeq\mathcal C$ is already @prop:coble-relative-branch-equivalence; the unresolved comparison concerns the larger fibrewise functor, not that equivalence. In particular, compute the condition that a first-order deformation preserve the anti-bicanonical section. The logarithmic tangent calculation in research#820 and the separate cover-descent obstruction @prop:coble-fppf-original-cover-descent-fails must be interpreted on their specified functors. This comparison supplies part of the actual surface-moduli foundation of research#797 and @prob:cover-singular-equivalence.
 :::
 
 ::: {.question #qst:coble-relative-degree-two-polarization title="Relative numerical polarizations, line bundles, and the contraction"}
 
-For the branch-pair families above, use a section of the relative Picard sheaf whose geometric-fibre classes are nef of square two and perpendicular to $C_b$. Determine when this section is represented by a line bundle on the total space, when it descends to the relative contraction of $C$, and how the stack retaining a line bundle compares to the one retaining only its relative Picard class. Specify the obstruction and any rigidification or base change needed. The numerical condition is motivated by the intended contraction: the projection formula makes every pulled-back Cartier class perpendicular to $C_b$, and such a class cannot be ample on $S_b$ since $C_b$ is a curve. On a rational surface the fibre Picard and numerical groups agree, but this does not assert a global line bundle representing a relative class. The pullback to the K3 cover has square four by the degree-two projection formula, unlike the square-two plane-model polarization. Compare the existing relative Picard construction for the singular-or-smooth cover boundary in @thm:coble-equivariant-one-node-boundary and the degree-two family of @def:coble-family-degree-two. The question concerns the relative geometric moduli and contraction in research#797 and #666, not the already established analytic monodromy image.
+For $\mathcal C_2$ of @def:coble-family-degree-two, determine when the given relative Picard class is represented by a line bundle on the total space and when that class descends to a Cartier or $\mathbb Q$-Cartier class on the relative contraction of the branch curve. The scalar gerbe and its obstruction are specified in @prop:coble-relative-picard-cohomology; compute their vanishing and the required base changes on the actual loci used by the projective and stable-pair constructions. Prove relative semiampleness where needed, characterize the additional contracted curves, and compare the line-bundle, relative-class and contracted-polarization moduli functors with their inertia.
+
+The orthogonality condition is a choice of this contraction-oriented degree-two problem, not a definition of polarization for all rational surfaces. The projection formula forces a pulled-back Cartier class to have degree zero on the contracted branch curve. The square-two class on the surface pulls back to square four on its K3 cover (@prop:coble-polarization-degrees); the plane presentation gives a different polarization. These family and contraction questions belong to research#797 and #666. They do not re-open the cover-monodromy calculation.
 :::
 
 ## Lattice-theoretic gaps

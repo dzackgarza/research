@@ -1,4 +1,4 @@
-# The Heegner line and the stable orthogonal group {#sec-heegner-line}
+# The Heegner line and its arithmetic restriction group {#sec-heegner-line}
 
 ## The Heegner vector inside $\ten$
 
@@ -134,22 +134,39 @@ That element is $\sigma_U = -\id_U\oplus\id_{U(2)}\oplus\id_{E_8(2)}$, which act
 The orbit statement is about the action on the lattice, so it is unaffected by which of the two quotients of the period domain one forms.
 :::
 
-## The stable orthogonal group induced from the Enriques side
+## Restriction from the degree-two Enriques group
 
-::: {.definition #def:gamma-co-en title="The induced Coble subgroup" defines="induced Coble subgroup; $\widetilde\Orth^+(T_\Co)^\En(\delta)$"}
+::: {.definition #def:gamma-co-en title="The Enriques restriction and its positive subgroup" defines="$R_{\gent}^{+}$"}
 
-For the Heegner vector $\delta$ of @lem:coble-heegner-vector, define
+For the Heegner vector $\delta$ of @lem:coble-heegner-vector, use the restriction image $R_{\gent}\leq\Orth(T_\Co)$ of @def:gamma-co-groups(4). Its subgroup acting on the chosen period component is
 $$
-\widetilde\Orth^+(T_\Co)^\En(\delta)
-\definedas \im\Bigl(
-\Stab_{\gent}(\ZZ\delta)
-\too
-\Orth\bigl(\delta^{\perp \ten}\bigr) = \Orth(T_\Co)
-\Bigr)
-,
+R_{\gent}^{+}=R_{\gent}\cap\Orth^+(T_\Co).
 $$
-the group (@def:group) of restrictions to $\delta^{\perp\ten}$ of those elements of $\gent$ that preserve the line $\ZZ\delta$.
 :::
+
+::: {.proposition #prop:coble-root-line-restriction title="Vector and line stabilizers have the same restriction image"}
+
+Restriction to $\delta^\perp=T_\Co$ gives
+$$
+\operatorname{im}\bigl(\operatorname{Stab}_{\gent}(\ZZ\delta)\to\Orth(T_\Co)\bigr)
+=R_{\gent}.
+$$
+The group $R_{\gent}$ is not contained in $\Orth^+(T_\Co)$, and $R_{\gent}^{+}$ is not the stable group $\widetilde\Orth^+(T_\Co)$.
+:::
+
+::: {.proof}
+
+The reflection $s_\delta$ belongs to $\gent$: it acts trivially on the discriminant of $T_\En$, since $\delta$ lies in its unimodular $U$ summand. It restricts to the identity on $\delta^\perp$. If $g\delta=-\delta$, then $s_\delta g$ fixes $\delta$ and has the same restriction as $g$. This proves equality with the vector-stabilizer image defining $R_{\gent}$.
+
+The reflection $s_\zeta$ in the square-two vector $\zeta=u+w$ fixes $\delta$, acts trivially on the discriminant, and reverses the period component. Thus $s_\zeta|_{T_\Co}\in R_{\gent}\setminus\Orth^+(T_\Co)$. For a root $r$ of the $E_8(2)$ summand, $r^2=-4$ and $s_r$ is integral, preserves the component and the discriminant summands, and fixes $\delta$; hence $s_r|_{T_\Co}\in R_{\gent}^{+}$. Choose an adjacent root $r'$ with $(r,r')=-2$. Then $r'/2\in T_\Co^\vee$ and
+$$
+s_r(r'/2)-r'/2=-r/2\notin T_\Co.
+$$
+Its discriminant action is nontrivial, so it is outside the stable group. These are the reflection criteria of @prop:gamma-co-reflective-set.
+:::
+
+The former notation $\widetilde\Orth^+(T_\Co)^\En(\delta)$ denoted the full restriction image $R_{\gent}$. It is retired: its tilde and plus did not impose either the discriminant-kernel condition or the period-component condition. The geometric equality is
+$\Gamma_{\Co,2}=R_{\gent}^{+}$ by @thm:gamma-co-is-the-stack-monodromy.
 
 ::: {.proposition #prop:gamma-en-two-gluing title="Discriminant description of $\gent$"}
 
@@ -1759,7 +1776,7 @@ Nothing else enters: the indices computed there ($\abs{P} = \abs{W(E_8)}$, $[\Ga
 
 Let $\delta$ and $\zeta$ be the vectors of @lem:coble-heegner-vector, $\gent$ the degree-$2$ Enriques group of @prop:gamma-en-two-gluing, $R_{\gent}$ the image of $\Stab_{\gent}(\ZZ\delta)$ in $\Orth(\delta^{\perp\ten}) = \Orth(T_\Co)$ (@def:gamma-co-groups, @def:gamma-co-en), and $\Gamma^{\mathrm{cong}}_{\Co,2} = \rho_{T_\Co}^{-1}(P)$ the congruence group of @def:congruence-group. Then:
 
-1. $R_{\gent} = \Gamma^{\En}_\Co(\delta) = \Gamma^{\mathrm{cong}}_{\Co,2}$: the Enriques description at $\delta$ and the congruence description give the same subgroup of $\Orth(T_\Co)$. The image of the $\theta$-centralizer $Z_{\Orth(\lkt)}(\theta_\Co)\intersect\Stab_{\Orth(\lkt)}(\tilde h_\Co)$ in $\Orth(T_\Co)$ is the same group again, so the $\theta$-description and the Enriques description differ in nothing but the condition $\varphi\in\Orth^+(T_\Co)$ with which @prop:gamma-co-in-theta-centralizer states the $\theta$ one; with that condition the three descriptions give $\Gamma^{\mathrm{Hdg}}_\Co = \Gamma^\theta_\Co = \Gamma^{\mathrm{cong}}_{\Co,2}\intersect\Orth^+(T_\Co)$ (@cor:gamma-hdg-is-congruence).
+1. $R_{\gent} = \Gamma^{\mathrm{cong}}_{\Co,2}$: the Enriques description at $\delta$ and the congruence description give the same subgroup of $\Orth(T_\Co)$. The image of the $\theta$-centralizer $Z_{\Orth(\lkt)}(\theta_\Co)\intersect\Stab_{\Orth(\lkt)}(\tilde h_\Co)$ in $\Orth(T_\Co)$ is the same group again, so the $\theta$-description and the Enriques description differ in nothing but the condition $\varphi\in\Orth^+(T_\Co)$ with which @prop:gamma-co-in-theta-centralizer states the $\theta$ one; with that condition the three descriptions give $\Gamma^{\mathrm{Hdg}}_\Co = \Gamma^\theta_\Co = \Gamma^{\mathrm{cong}}_{\Co,2}\intersect\Orth^+(T_\Co)$ (@cor:gamma-hdg-is-congruence).
 
 2. The two descriptions differ by one coset: $[R_{\gent}:\Gamma^\theta_\Co] = 2$, that is $R_{\gent} = \Gamma^\theta_\Co\sqcup s_\zeta\Gamma^\theta_\Co$, and the nontrivial class is that of the reflection $s_\zeta$, whose $\zeta^2 = 2$ gives it trivial discriminant action and spinor norm $-1$ (@prop:gamma-cong-eq-heegner(3), @prop:gamma-co-reflective-set(2)). So the $\theta$-description of @prop:gamma-co-in-theta-centralizer and the Enriques description agree up to that single isometry and no further.
 
@@ -1778,7 +1795,7 @@ $$
 $$
 it is the number of decompositions of $A^0 = [\overline{\zeta/2}]^{\perp}$ into a two-dimensional summand isometric to $A_{U(2)}$ and an eight-dimensional one isometric to $A_{E_8(2)}$.
 
-4. For the actual stack groups of @def:coble-family-unpolarized(3) and @def:coble-family-degree-two, @thm:gamma-co-is-the-stack-monodromy gives $\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T_\Co)\subset\Gamma_\Co=\Orth^+(T_\Co)$. The arithmetic forgetful map $F_{\Co,2}\to\fco$ is finite of generic degree $67\,456$. The map from the stable positive quotient to $F_{\Co,2}$ has degree $\abs{W(E_8)}=696\,729\,600$; by @cor:coble-invariant-marking-monodromy that stable group is the image of the moduli stack with an isometry of its invariant integral cohomology local system to the constant $M_0$, not the unmarked one.
+4. For the universal groups of the cover stacks $\mathcal K^{\mathrm{an}}$ and $\mathcal K_2^{\mathrm{an},\mathrm{cl}}$ (@def:gamma-co-groups(1), (5)), @thm:gamma-co-is-the-stack-monodromy gives $\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T_\Co)\subset\Gamma_\Co=\Orth^+(T_\Co)$. The arithmetic forgetful map $F_{\Co,2}\to\fco$ is finite of generic degree $67\,456$. The map from the stable positive quotient to $F_{\Co,2}$ has degree $\abs{W(E_8)}=696\,729\,600$; by @cor:coble-invariant-marking-monodromy that stable group is the image of the moduli stack with an isometry of its invariant integral cohomology local system to the constant $M_0$, not the unmarked one.
 
 5. In the marking of @thm:theta-co-coordinates, $\delta = e_0-e_1$ and $\zeta = e_0+e_1$; the span $\generators{\delta,\zeta}$ has index $2$ in $U_1$, and $\delta^{\perp\ten} = T_\Co$; $s_\zeta$ is the reflection in $e_0+e_1$, an integral isometry of $\lkt$ fixing $S_\Co$ pointwise, hence lying in $Z_{\Orth(\lkt)}(\theta_\Co)\intersect\Stab(\tilde h_\Co)$, and it acts trivially on $A_{T_\Co}$ and on $A_{T_\En}$, so it lies in $\ker\rho_{T_\En}\subseteq\gent$ and fixes the line $\ZZ\delta$.
 :::

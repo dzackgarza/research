@@ -1,12 +1,75 @@
 # Integral affine structures {#sec-ias-degenerations}
 
-::: {.definition #def:singular_ias defines="singular integral affine structure"}
+## Singularities and divisor data {#sec-ias-singularities-divisors}
 
-The dual complex $\Gamma(\mcx_0)$ of a Type III Kulikov model (@def:kulikov-model) has a canonical *singular integral affine structure*: away from a finite singular set its charts map to $\RR^2$ with transition functions in $\operatorname{GL}_2(\bZ) \ltimes \RR^2$, and its singularities correspond to the components of positive charge (@def:charge), the non-toric anticanonical pairs (@def:anticanonical-pair).
-The total charge is $24$, which constrains the number and type of singularities; for instance one may have $24$ singularities of type $I_1$.
+The underlying atlas and singular surface are defined in
+[Integral affine geometry](#sec-integral-affine-geometry). Here the
+spheres are oriented: transition functions away from the singularities
+belong to $\operatorname{SL}_2(\bZ)\ltimes\RR^2$
+[@ABE22, Definition 5.1]. The additional local data below are part of
+the integral-affine sphere used in the degeneration construction.
+
+::: {.definition #def:singular_ias title="Integral-affine singularity" defines="integral-affine singularity"}
+
+An *integral-affine singularity* is an integral-affine cone germ modeled
+by the pseudofan $\mathcal F(V,D)$ of an anticanonical pair
+(@def:ias-pseudofan), together with the following ray data. Choose a
+representative after corner blow-ups and a sequence of successively
+contractible $(-1)$-curves outside its boundary whose contraction gives
+a toric pair. Record, with multiplicity, the rays corresponding to the
+boundary components meeting those exceptional curves. An isomorphism
+of two such singularities is an affine isomorphism of the cone germs
+for which the transported and target multisets of rays determine the
+same deformation type of anticanonical pair after corner blow-ups
+[@ABE22, Definitions 5.8--5.10].
 :::
 
-## Monodromy, fiber class, and affine volume
+Thus an integral-affine sphere in this chapter has both the underlying
+structure of @def:singular-integral-affine-surface and the local
+singularity data of @def:singular_ias [@ABE22, Definition 5.11]. A Type
+III Kulikov central fiber supplies these data through its component
+anticanonical pairs. Conversely, a unit-lattice-triangulated sphere
+determines the central fiber only up to topologically trivial
+deformations; the gluing parameters remain to be specified
+[@ABE22, Theorem 5.16; @AE22, Construction 6.15]. The total singularity
+charge is $24$, independently of the number of singular points
+[@AE23, Proposition 3.8]; see [Type III spheres](#sec-type-iii-ias).
+
+::: {.definition #def:integral-affine-divisor title="Integral-affine divisor" defines="integral-affine divisor; integral affine divisor; $R_{\IA}$"}
+
+Let $B$ be an integral-affine sphere with the singularity data above.
+An *integral-affine divisor* $R_{\IA}$ consists of:
+
+1. A finite graph in $B$ with rational-slope line segments as edges
+   $v_{ij}$ and an integer weight $n_{ij}$ on each edge.
+2. At each vertex $v_i$, an anticanonical pair $(V_i,D_i)$ whose
+   pseudofan models the local singularity and contains all incident
+   edge rays, and a line bundle $L_i\in\operatorname{Pic}(V_i)$.
+   If $D_{ij}$ corresponds to the edge $v_{ij}$, then
+   $\deg(L_i|_{D_{ij}})=n_{ij}$; the degree is zero on every other
+   component of $D_i$.
+
+This is the divisor datum of [@ABE22, Definition 5.17]. Compatibility
+with a chosen triangulation means that each graph edge is a union of
+edges of that triangulation [@ABE22, Definition 5.21].
+:::
+
+::: {.definition #def:polarizing-integral-affine-divisor title="Polarizing integral-affine divisor" defines="polarizing integral-affine divisor"}
+
+An @term:def:integral-affine-divisor is *polarizing* if every $L_i$ is
+nef and at least one $L_i$ is big [@ABE22, Definition 5.18].
+:::
+
+The weighted graph alone describes the divisor when $B$ is generic,
+meaning that its singularities are $24$ distinct $I_1$ points. The
+conditions on its primitive incident vectors $e_{ij}$ are
+$\sum_j n_{ij}e_{ij}=0$ at a smooth vertex and
+$\sum_j n_{ij}e_{ij}\in\bZ e$ at an $I_1$ vertex whose monodromy-invariant
+direction is $e$. In that case the weights determine the line bundles;
+at general singularities the definition retains the $L_i$
+[@ABE22, Definition 5.15 and Remark 5.20].
+
+## Monodromy, fiber class, and affine volume {#sec-ias-monodromy-volume}
 
 Let $B$ be a generic integral affine sphere triangulated into lattice
 triangles of normalized volume $1$, and let
@@ -32,9 +95,9 @@ normalized volumes of the triangles in the chosen integral affine
 triangulation. It varies with the degeneration and polarization; the
 fixed total singularity charge $24$ is a different quantity.
 
-An integral affine divisor $R_{\mathrm{IA}}$ is a balanced graph in $B$.
-Its weighted edges lift to Lagrangian cylinders in the torus fibration;
-the balancing condition closes them to a Lagrangian visible surface
+For an @term:def:integral-affine-divisor on this generic $B$, the
+weighted edges lift to Lagrangian cylinders in the torus fibration.
+The local closing construction gives a Lagrangian visible surface
 $\Sigma_{R_{\mathrm{IA}}}$. The choice of closing chains changes its
 homology class only by a multiple of $f$, so it defines a class in
 $f^\perp/\bZ f$. If a line bundle $\mathcal L$ on the Kulikov family
@@ -53,15 +116,64 @@ $\lambda$ records the monodromy direction.
 
 At Sterk cusp $1$, the Enriques involution acts freely on the Type III integral affine sphere by the antipodal map [@AEGS25, Prop. 4.8]. Its quotient is an integral affine $\RP^2$. Each singularity downstairs has two lifts of the same charge upstairs, so the quotient has total charge $12$. This gives the charge-$12$ model sought by viewing an Enriques degeneration as the quotient of its charge-$24$ K3 cover. The equivariant divisor-model construction and smoothing, including its period condition, are given in [@AEGS25, Thm. 4.6]; the stable pair follows by the descended ramification contraction [@AEGS25, Cor. 4.9].
 
-::: {.definition #def:symington_polytope defines="Symington polytope; $P(\lambda)$; $B(\lambda)$"}
+## Symington polytopes and the mirror construction {#sec-symington-polytopes}
 
-Given a monodromy invariant $\lambda$ with barycentric coordinates $\ell_i = \lambda \cdot \alpha_i$, the *Symington polytope* $P(\lambda)$ is the integral affine polygon determined by these coordinates [@Sym02].
-Gluing two copies along their boundary,
-$$
-B(\lambda) = P(\lambda) \union P(\lambda)^{\opop},
-$$
-produces the integral affine sphere (@def:singular-integral-affine-surface) realizing the dual complex $\Gamma(\mcx_0)$; the equator along which the two copies are glued supports the integral affine polarization $R_{\mathrm{IA}}$ [@AE23].
+::: {.definition #def:symington_polytope title="Symington polytope" defines="Symington polytope"}
+
+Fix an anticanonical pair $(\widehat V,\widehat D)$, a
+@term:def:toric-model-anticanonical
+$\widehat V\xleftarrow{f}\widehat V'\xrightarrow{g}\overline V$,
+and a big and nef line bundle $L$ on $\widehat V$. Here $f$ is a
+sequence of corner blow-ups and $g$ contracts an exceptional collection
+outside the boundary to the toric pair $(\overline V,\overline D)$.
+Put $L'=f^*L$. In additive Picard-group notation write
+$L'=g^*\overline L-\sum_{j,k}a_{jk}E_{jk}$, where
+$\overline L\in\operatorname{Pic}(\overline V)$ and the $E_{jk}$ are
+the total-transform exceptional classes; then $a_{jk}=L'\cdot E_{jk}$.
+Let $\overline P$ be the moment polygon of
+$(\overline V,\overline L)$.
+
+Choose nonintersecting surgery triangles, with the charts and shears
+of the [internal-blowup surgery](#sec-integral-affine-surgeries), on
+the edges corresponding to the internal blow-ups of $g$. Their sizes
+are the exceptional coefficients $a_{jk}$.
+Remove each triangle and identify its remaining two sides by the unit
+integral shear. The resulting integral-affine disc, with its surgery
+singularities, is a *Symington polytope* for these choices
+[@AE22, Construction 6.16; @Sym03, §6].
 :::
+
+The existence of suitable toric models and surgeries is addressed in
+[@EF21, Theorem 5.4]. The definition records the toric model, line
+bundle, and surgery choices; the scalar lengths alone do not supply
+these data. When the anticanonical boundary is smooth, the extension
+of the construction uses a degeneration to a nodal boundary followed
+by node-smoothing surgery [@AE22, Construction 6.16].
+
+For the degree-two and involution constructions, zero-length boundary
+parameters are treated by the singularity-collision constructions of
+[@AET23, §§6B--6D, especially Theorem 6.29; @AE22, §8D]. The local
+data at a collision are the resulting integral-affine singularity
+of @def:singular_ias, rather than a list of distinct $I_1$ points.
+
+In the specific mirror construction of [@AEGS25, §4.2], the chosen
+mirror lattice and roots $\alpha_i$ give intersection coordinates
+$\ell_i=\lambda\cdot\alpha_i$. The notation $P(\lambda)$ refers to
+the Symington polytope made from that mirror surface and its chosen
+toric model. The associated sphere is obtained by the prescribed
+boundary gluing
+$$
+B(\lambda)=P(\lambda)\union_{\varphi}P(\lambda)^{\opop}.
+$$
+Here $\varphi$ is the boundary identification in the construction;
+both it and the divisor data $R_{\IA}$ must be specified. In the
+ramification construction the equator supports the divisor, with
+weights supplied by the polarization [@AE22, §7; @AEGS25, §4.2].
+The equivariant Kulikov and divisor models realizing these spheres
+use the realization and period arguments of [@AE22, Theorem 8.3] and
+[@AEGS25, Theorems 4.4 and 4.6]. The
+[mirror-lattice comparison](#sec-mirror-lattices-half-twist) below
+records the additional half-twist in the Enriques construction.
 
 ::: {#fig-moduli-degeneration .figure}
 \input{tikz/moduli_space_degeneration.tikz}
