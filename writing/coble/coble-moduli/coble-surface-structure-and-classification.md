@@ -155,9 +155,9 @@ For a Coble surface (@def:coble-surface) $X$ the following are equivalent:
 
 ## Rational log Enriques surfaces of index 2
 
-::: {.definition #def:rational-log-enriques title="Rational log Enriques surface of index 2" defines="rational log Enriques surface of index $2$"}
+::: {.definition #def:rational-log-enriques title="Rational log Enriques surface of exact global index two" defines="rational log Enriques surface of exact global index $2$"}
 
-A *rational log Enriques surface (@def:enriques-surface) of index (@def:index) $2$* is a normal rational surface $\bar X$ with at worst quotient singularities such that $\OO(-2K_{\bar X}) \cong \OO_{\bar X}$ [@DZ99, §6, paragraph before Prop. 6.4].
+A *rational log Enriques surface of exact global index (@def:index) $2$* is a normal projective rational surface $\bar X$ with at worst quotient singularities such that $\OO(-2K_{\bar X}) \cong \OO_{\bar X}$ [@DZ99, §6, paragraph before Prop. 6.4]. The word *global* distinguishes this two-torsion condition from the local Cartier index; additional Du Val singularities are permitted unless explicitly excluded.
 :::
 
 ::: {.theorem #thm:coble-log-enriques-resolution title="The log Enriques resolution criterion"}
@@ -178,7 +178,7 @@ The first three assertions are the corrected form of [@DZ99, Prop. 6.4], retaini
 
 ::: {.proof}
 
-*Negative definiteness is the path criterion.* By [@DZ99, Lem. 1.4], $D$ is simple normal crossing with smooth rational components and forest dual graph. If $C_i$ has valency $d_i$, then $D\cdot C_i=C_i^2+d_i$. Adjunction and $D\sim-2K_X$ give
+*Negative definiteness is the path criterion.* By [@DZ99, Lem. 1.4], $D$ is simple normal crossing with smooth rational components; the proof of that lemma excludes cycles, so the dual graph is a forest. If $C_i$ has valency $d_i$, then $D\cdot C_i=C_i^2+d_i$. Adjunction and $D\sim-2K_X$ give
 $$
 C_i^2+d_i=D\cdot C_i=-2K_X\cdot C_i=4+2C_i^2,
 \qquad\text{hence } C_i^2=d_i-4.
@@ -189,7 +189,7 @@ Q(x)
  =-\!\!\sum_{i-j\text{ an edge}}\!\!(x_i-x_j)^2
   -\sum_i(4-2d_i)x_i^2 .
 $$
-On a path, vanishing forces all coefficients to agree and the endpoint coefficients to vanish, so $Q$ is negative definite. If a vertex has valency at least three, put coefficient $3$ there, coefficient $1$ on three distinct neighbours, and zero elsewhere. Since $C_i^2=d_i-4$, the three diagonal contributions are at least $-9$, the three chosen edge contributions total $18$, and every remaining contribution is nonnegative. Hence $Q(x)\ge0$, so negative definiteness excludes a fork. This proves the equivalence of the two descriptions in (1), and also uniqueness: if $E\sim D$ is effective, remove the common part of $D$ and $E$, leaving effective $A,B$ with no common component and $A\sim B$. If $A\ne0$, then $A^2<0$ by negative definiteness while $A^2=A\cdot B\ge0$; hence $A=0$, after which $B\sim0$ and projectivity gives $B=0$. Therefore $E=D$.
+On a path, vanishing forces all coefficients to agree and the endpoint coefficients to vanish, so $Q$ is negative definite. On a cycle all valencies are two, and $Q(1,\ldots,1)=-2n+2n=0$, so it is not negative definite. If a vertex has valency at least three, put coefficient $3$ there, coefficient $1$ on three distinct neighbours, and zero elsewhere. Since $C_i^2=d_i-4$, the three diagonal contributions are at least $-9$, the three chosen edge contributions total $18$, and every remaining contribution is nonnegative. Hence $Q(x)\ge0$, so negative definiteness excludes a fork. This proves the equivalence of the two descriptions in (1), and also uniqueness: if $E\sim D$ is effective, remove the common part of $D$ and $E$, leaving effective $A,B$ with no common component and $A\sim B$. If $A\ne0$, then $A^2<0$ by negative definiteness while $A^2=A\cdot B\ge0$; hence $A=0$, after which $B\sim0$ and projectivity gives $B=0$. Therefore $E=D$.
 
 *Projectivity.* Let $H$ be ample and solve $Ma=-(H\cdot C_i)_i$. Split $a$ into positive and negative parts. If $a_-<0$, then
 $$

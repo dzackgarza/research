@@ -30,7 +30,7 @@ The cyclic quotient singularity
 has quotient group of order $4$ and canonical index $2$.
 Its canonical index-one cover is the $A_1$-singularity $\bA^2/\{\pm1\}$, not the smooth plane.
 The index-one map $\bA^2/\{\pm1\}\to\bA^2/\mu_4$ has residual involution $(u,v)\mapsto(iu,iv)$; on $A_1=\{ac-b^2=0\}$ with $(a,b,c)=(u^2,uv,v^2)$ this is $(a,b,c)\mapsto(-a,-b,-c)$, fixing the vertex and acting freely elsewhere. It is quasi-étale, not étale, despite having no divisorial branch locus.
-The smooth plane is the canonical degree-$4$ quasi-\'etale cover.
+The smooth plane is instead the total space of the degree-$4$ quotient $\bA^2\to\bA^2/\mu_4$. That quotient is likewise quasi-\'etale, with fixed locus only the origin, but is not the index-one cover.
 
 A normal surface is $R_1$ and $S_2$.
 In particular, the $\frac{1}{4}(1,1)$-singularity is normal.

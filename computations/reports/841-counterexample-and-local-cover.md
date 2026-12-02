@@ -1,8 +1,8 @@
 # Research #841: red counterexample and local-cover calculation
 
-**Status: RED against `636df34ecb4db8953e09126538369bb541bb9680`.** This report checks the unfixed statement in `thm:coble-log-enriques-resolution(3)` and does not amend it. Independent mathematical review remains required.
+**Status: consumer-review correction at reviewed revision `82f1fb50ef9db4d094da85968cd6dd1bddc7b8da`, rebased on `6e19d3ab46d8b37acc7c3fe03a3d7254c5b39d03`.** The historical red checkpoint below was verified against unfixed `636df34ecb4db8953e09126538369bb541bb9680`. The subsequent repair `82f1fb50ef9d` has been independently reviewed; this revision corrects its residual dissertation/evidence defects. Mathematical acceptance is still pending the remaining independent directions and a review of this correction.
 
-Owner-sdd run: `9d7534f3`, work unit `dzackgarza/research#841`. The worktree is `.scratch/issue841`; the shared root checkout was left untouched because it is behind remote `main` and contains other workers' edits. No source file carrying the theorem has been changed in this checkpoint.
+Owner-sdd run: `9d7534f3`, work unit `dzackgarza/research#841`. The worktree is `.scratch/issue841`; the shared root checkout was left untouched because it is behind remote `main` and contains other workers' edits. The red evidence was published as `a44c429a3feb7716d51ddc9ba17bcd4ea71e4ba0`, and the first complete theorem/consumer repair as `82f1fb50ef9d`.
 
 ## The defect and the primary-source scope
 
@@ -77,14 +77,14 @@ It fixes the singular origin and acts freely at every other point. The canonical
 
 ## Checkpoint boundary
 
-This checkpoint establishes only:
+The historical red checkpoint `a44c429a3feb` established only:
 
 1. the literal local-only implication is false;
 2. the exact discrepancy and local canonical-cover type used to expose it;
 3. the need for the global relation $2K_Y\sim0$ in the repaired implication;
 4. the need to distinguish global canonical torsion from local Cartier index and quasi-étale from étale.
 
-It does not establish any stronger negative-definite/path criterion, any projective contraction claim, any $n+a\le10$ assertion, or any moduli/stable-limit classification. Those require separate proofs and review.
+It established none of the stronger negative-definite/path, projective-contraction, or $n+a\le10$ results and no moduli/stable-limit classification. Those results were subsequently proved in `thm:coble-log-enriques-resolution` at `82f1fb50ef9d`; they are not inferred from this counterexample.
 
 ## Focused repair and acceptance plan
 
@@ -97,3 +97,33 @@ It does not establish any stronger negative-definite/path criterion, any project
 7. Publish the theorem-and-consumer repair as a substantive checkpoint, then obtain an independent mathematical review tied to its exact revision. Acceptance requires that review to check the counterexample, all contraction and cover implications, every affected consumer, and the unresolved family question. A counterexample alone is not acceptance, and #669's higher-stratum construction is not part of this work.
 
 No software test, document render, or corpus-wide source audit is authorized by this writing-only assignment; exact algebraic computations and direct source readings are the verification route. Any unproved original statement remains identified rather than silently deleted.
+
+## Source and proof-dependency ledger
+
+| Obligation | Direct evidence actually read or computed | Status in this revision |
+| --- | --- | --- |
+| Local-only failure | The $\mathbb P(1,1,4)$ charts, $\mathbb F_4$ basis $(s,f)$, and $K=-2s-6f$ above. A separate review computed $h^0(\mathcal O_Y(12))=28$, while $h^0(\mathcal O_Y)=1$, so the Cartier line bundle $\mathcal O_Y(2K_Y)$ is nontrivial without using the local $\mathbb Z/4$ class group. | Checked against the unfixed statement and rechecked independently. |
+| DZ hypotheses | DZ Lemma 1.4 and its proof (forest by excluding loops), Lemma 6.2, Proposition 6.4(1)–(4) and its proof, especially the use of (1) in (3) and the unique-divisor converse. | Read from the arXiv primary text. The repaired statement does not quote the false displayed implication. |
+| Graph equivalence and uniqueness | The adjunction identity $C_i^2=d_i-4$, the quadratic form $Q$, the path endpoint argument, cycle value $Q(1,\ldots,1)=0$, and the fork vector $(3,1,1,1)$. | Re-derived; no graph-classification citation is needed. |
+| Projective contraction | Nonnegativity of the solved coefficients, $L=H+\sum a_iC_i$ nef and big, klt of $(X,D/2)$, generic finiteness from bigness, and one-point general Stein fibres in characteristic zero. | Re-derived; this supplies the actual birational map, not merely an analytic or numerical contraction. |
+| Global two-torsion and ADE split | $2K_X+D$ pushed to $2K_Y$, nonintegral discrepancies forcing local non-Cartier index, and $b_i\in\{0,-1/2\}$ from klt and negative definiteness. | Re-derived; additional crepant ADE graphs are disjoint from the noncrepant boundary. |
+| Quotient type and canonical cover | The negative-continued-fraction rule read in Reid, *Surface cyclic quotient singularities and Hirzebruch–Jung resolutions*, Theorem 3.2 and Remark 3.3; direct evaluation $[3,2^{r-2},3]=4r/(2r-1)$ and direct determinant-kernel invariants $A=u^{2r}$, $B=v^{2r}$, $C=uv$ with $AB=C^{2r}$. | The Hirzebruch–Jung convention was read from the author's text. The $A_{2r-1}$ type and residual quasi-étale action were computed independently. |
+| Rank bound | Terminalization by blowing up all nodes, $D'\sim-2K_{X'}$, $K_{X'}^2=-n$, $\rho(X')=10+n$, then the invariant pullback and anti-invariant ADE-difference sublattices in the K3 cover. | Re-derived. $20\ge\rho(S)\ge10+n+a$ is necessary only, with no realizability or moduli converse. |
+| Numerically trivial versus two-torsion canonical class | Minimal partial resolutions of Du Val points and global canonical covers in Oguiso–Zhang, *On the complete classification of extremal log Enriques surfaces*, Introduction and Notation, and its index-two canonical-cover analysis. | Used only as a cross-check. Zhang's 1991 *Logarithmic Enriques surfaces* itself was not read: Project Euclid returned bot protection and ResearchGate a CAPTCHA. No statement is attributed to that unread text. |
+
+The klt basepoint-free and klt-surface-quotient inputs are cited as [@KM98, Thm. 3.3 and Prop. 4.18]. KM98 itself was not readable through the available library route in this session; its hypotheses and numbering were checked only through corroborating literature. That source-access limitation remains open for final review and is not converted into a claim of direct primary-source verification.
+
+## Consumer coverage after independent review
+
+- `thm:coble-log-enriques-resolution` retains the global exact-index definition, the full negative-definite/path criterion, the full terminal boundary, and a separate necessary rank bound. Cycle exclusion is now stated explicitly and attributed to DZ Lemma 1.4's proof.
+- `900-ade-surfaces.md` preserves the genuinely étale Enriques/K3 example while separating it from the quasi-étale $A_1$ cover. It no longer asserts uniqueness from $(Y,C)$ or classifies KSBA/toroidal stable strata from local configurations.
+- `terminology-notation-and-standard-background.md` distinguishes the degree-four smooth-plane cover from the degree-two index-one $A_1$ cover, and records $2K_{V^\sharp}\sim0$ only on the specified one-node locus.
+- `the-resolved-surface-and-the-stable-divisor.md` retains the singular pair $(V^\sharp,\epsilon R^\sharp)$ separately from its resolved cover, with the full-curve contraction and $\mu^*(2K_{V^\sharp})=2K_{\wV}+C\sim0$.
+- `direct-moduli-functors-arithmetic-groups-and-period-spaces.md` keeps the global reflexive-family and base-change hypotheses explicit, separates the noncrepant boundary from crepant ADE curves, and leaves the essential images and family inverse construction open.
+- `quotient-stack-presentations-and-monodromy.md` states the corrected contraction comparison and explicitly disclaims a stable/moduli classification from local quotient type.
+- `stable-limits/ksba.md` uses $2K_{\wV}+C=\mu^*(2K_{\bar S})$ to obtain $2K_{\bar S}\sim0$ for the singular pair only.
+- The same search found no additional consumer of item (3), and no site-by-item-number dependence that the added item could break. #666 remains open and #669 was not taken over.
+
+## Independent-review status
+
+The consumer reviewer returned correction-needed and identified all of these residuals; the corresponding text is corrected here. The global-proof and local-singularity review directions have not yet reported, and the corrected revision has not yet been re-reviewed. Mathematical acceptance remains open despite publication of this checkpoint.
