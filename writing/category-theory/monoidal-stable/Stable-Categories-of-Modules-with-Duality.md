@@ -260,6 +260,15 @@ Let $R$ be a Dedekind domain with $4\cdot1_R\neq0$ and let $S=F_{H(R)}$ be the h
 Is there a pointed $\infty$-category $\mcc$, a functor $\iota\colon\mathbf{Lat}_R^{\simeq}\to\mcc^{\simeq}$, and an equivalence $\iota\circ S\simeq\Sigma\circ\iota$ with $\Sigma$ the suspension of @def:loops-suspension?
 :::
 
+The literal existence question has a trivial affirmative answer: choose the zero object in any stable category and send every lattice and isometry to it and its identity, respectively. The suspension of zero is zero. Thus the equation alone expresses no nontrivial stabilization of lattices.
+
+Requiring this particular functor to be fully faithful would instead be impossible in a stable target. Indeed, suspension is an equivalence there, so the displayed equivalence would force $S$ to be fully faithful on the core of lattices: full faithfulness of $\iota$ identifies the mapping spaces between $L,L'$ and between $S(L),S(L')$ with those between their images, which suspension identifies. But $S$ is not full, since the zero lattice has trivial automorphism group, and $S(0)=H(R)$ has the nonidentity isometry $-\id$ (the assumption $4\cdot1_R\ne0$ implies $2\cdot1_R\ne0$).
+
+::: {.question #qst:stable-realization-of-hyperbolic-localization title="Nontrivial stable realization of hyperbolic localization"}
+
+Form the sequential homotopy colimit of cores of lattices under $S$ in the category of spaces. The shift induced by $S$ on this colimit is invertible: deleting the first term gives a cofinal subsequence. Can this stabilized groupoid be identified with a full replete sub-groupoid of the core of a stable infinity-category, closed under suspension and desuspension, with the shift corresponding to suspension? Determine which lattice isometries and which Witt invariants survive the passage to the colimit and the proposed realization. The question is about a specified stabilization retaining morphism information, not existence of an arbitrary functor satisfying a shift identity. It is a separate strengthened formulation of the preceding question, and no dependence of the Coble stable-limit theorem on it is asserted.
+:::
+
 ::: {#qst:invertible-lattice-nonzero-witt-class .question}
 Is there a symmetric monoidal structure on a category built from $\mathbf{Lat}_R$, other than the orthogonal sum of @def:orthogonal-sum, with an invertible object $M$ whose class in $W(R)$ is nonzero?
 @thm:invertible-summand answers this for $(\mathbf{Lat}_R,\perp,0)$ itself.

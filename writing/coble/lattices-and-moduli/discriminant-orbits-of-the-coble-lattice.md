@@ -276,6 +276,30 @@ Witt's extension theorem for nondegenerate quadratic forms over a field states t
 The zero class is fixed, and by @prop:coble-q-fibers there are $528 - 1 = 527$ nonzero singular vectors.
 :::
 
+## Finite-order integral lifting and finite automorphisms
+
+::: {.question #qst:coble-exact-order-discriminant-lifts title="Which finite discriminant actions lift with their exact order?"}
+
+Let $T=T_\Co$ and $\rho=\rho_{T_\Co}\colon\Orth(T)\to\Orth(q_T)$, with the finite target identified in @prop:coble-discriminant-group. For $G=\Orth(T)$ or $\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T)$, write $Q_G=\rho(G)$. For each conjugacy class $C$ in $Q_G$, determine
+$
+m_G(C)=\min\{\operatorname{ord}(u):u\in G,\ \operatorname{ord}(u)<\infty,\ \rho(u)\in C\},
+$
+with the minimum of the empty set defined as infinity. In particular, determine when $m_G(C)=\operatorname{ord}(c)$ for $c\in C$, and give integral witnesses or impossibility proofs for the remaining cases. Conjugacy in $Q_G$ makes the minimum independent of the representative, since every conjugating element of $Q_G$ has a lift in $G$. For the degree-$2$ group, distinguish conjugacy in the block subgroup from conjugacy in the full finite orthogonal group. Component preservation is an additional condition on even-order lifts.
+
+The odd-order block classes are covered by @prop:coble-odd-block-integral-lifts. The dimension-ten plus-type table in [the odd-order computation](https://github.com/dzackgarza/research/blob/ce4e620171f974bc373a79effd92a3c9819ac1c5/computations/reports/860-binary-table.md) has 24 rows; [the integral gluing report](https://github.com/dzackgarza/research/blob/ce4e620171f974bc373a79effd92a3c9819ac1c5/computations/reports/860-coble-nonblock-integral-lifts.md) records 17 exact-order constructions and seven exclusions, the latter by the following rank obstruction. If a prime $p$ divides the order $N$ of a finite-order rational linear automorphism, its $(N/p)$-th power has order $p$, so its minimal polynomial is divisible by the irreducible cyclotomic polynomial $\Phi_p$ of degree $p-1$. Here $\rank T=11$, which rules out orders divisible by $17$ or $31$ and in particular the seven indicated rows, even if a larger finite lifting order is allowed. The report supplies the explicit matrices and quadratic-refinement checks for the five non-block lifts; the remaining mixed and even orders in research#860 must be classified rather than inferred from the odd-order table.
+
+This is a problem about torsion in an integral orthogonal group and equivariant discriminant gluing. It is not the problem of computing orbits of isotropic lines, planes or flags (@qst:isotropic-reduction-fibres). Surjectivity of $\rho$ neither ensures a finite-order preimage nor ensures one of the same order.
+:::
+
+::: {.question #qst:coble-finite-automorphism-realization title="Which finite actions on the Coble period lattice occur geometrically?"}
+
+For the actual cover-retaining degree-$2$ family of @thm:coble-chamber-stack-presentations, let $H$ be a finite group with a specified representation $a:H\to\Orth(T_\Co)$. Determine whether there exist a member $(S,\pi:X\to S,\iota,h)$, a compatible marking, and a homomorphism $H\to\operatorname{Aut}(X,\iota,\pi^*h)$ inducing $a$ on $T_\Co$. For faithful geometric actions, determine the possible kernel of the action on $T_\Co$ as well. Specify whether the action is on the cover or on the quotient surface.
+
+The integral gluing must extend the action to the full K3 lattice compatibly with the invariant-lattice action, the involution and the polarization. The period line must be invariant under the extended action and lie in the actual period image, and the extensions must preserve an actual Kähler chamber. These are separate requirements of the strong Torelli theorem used in @thm:gamma-co-is-the-stack-monodromy. A lift of an individual discriminant action of exact order is an arithmetic input to this question, not sufficient for a Hodge-theoretic realization, and a faithful action on $X$ need not be faithful on $T_\Co$. Even a collection of individual lifts need not define a homomorphism for a prescribed noncyclic group.
+
+This gives a possible geometric application of the finite-order lifting question without asserting a dependency of the KSBA boundary classification. No reduction of @prob:component-classification or @prob:comparison-theorem to this finite-action classification is known here.
+:::
+
 ## From discriminant classes to lattice vectors
 
 ::: {.proposition #prop:coble-primitive-isotropic-classes title="Primitive isotropic vectors and their discriminant classes"}
