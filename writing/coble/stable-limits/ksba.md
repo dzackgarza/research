@@ -328,6 +328,7 @@ Hence $\mu(C) = q(r(E))$, which is the image of the $A_1$ point, and by (2) this
 The curve $E$ is the ramification curve over $C$, so $(\psi^{-1}C)_{\mathrm{red}}=E$ and $\psi^*C=2E$.
 Over the complement of the $A_1$ point, $r$ restricts to an equivariant isomorphism $\wX \setminus E \to X^\sharp \setminus r(E)$.
 So $\mu$ restricts to an isomorphism $\wV \setminus C \to \bar S \setminus \mu(C)$.
+Since $\mu$ contracts the entire unique anti-bicanonical divisor $C$, the discrepancy formula gives $2K_{\wV}+C=\mu^*(2K_{\bar S})$, and therefore $2K_{\bar S}\sim0$ by @thm:coble-log-enriques-resolution. This is a global conclusion about the singular pair, not a consequence of the local singularity alone.
 :::
 
 ## The restricted ramification semifan

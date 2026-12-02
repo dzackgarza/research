@@ -51,7 +51,7 @@ $$
 a=-\frac12.
 $$
 
-So the singularity is not canonical. Also, scalar $\mu_4$ multiplies a holomorphic two-form by $\zeta^2$, so $2K_Y$ is locally Cartier. In the weighted-projective notation it is $\mathcal O_Y(-12)$, not $\mathcal O_Y$: the local Cartier-index condition holds, but the global two-torsion condition does not. This is the missing global hypothesis, not a defect in the local singularity calculation.
+So the singularity is not canonical. Also, scalar $\mu_4$ multiplies a holomorphic two-form by $\zeta^2$, so $2K_Y$ is locally Cartier. In the weighted-projective notation $\mathcal O_Y(2K_Y)\simeq\mathcal O_Y(-12)\not\simeq\mathcal O_Y$: the local Cartier-index condition holds, but the global two-torsion condition does not. This is the missing global hypothesis, not a defect in the local singularity calculation.
 
 ## The index-one canonical cover is quasi-étale, not étale
 
@@ -85,3 +85,15 @@ This checkpoint establishes only:
 4. the need to distinguish global canonical torsion from local Cartier index and quasi-étale from étale.
 
 It does not establish any stronger negative-definite/path criterion, any projective contraction claim, any $n+a\le10$ assertion, or any moduli/stable-limit classification. Those require separate proofs and review.
+
+## Focused repair and acceptance plan
+
+1. Repair `thm:coble-log-enriques-resolution` without weakening its original general statement. Prove the negative-definite/path equivalence and uniqueness directly; construct the projective contraction through the klt basepoint-free theorem and Zariski connectedness; separate the noncrepant boundary from additional crepant ADE configurations. Retain the global relation $2K_Y\sim0$ throughout and specialize to the full anti-bicanonical boundary in the terminal case.
+2. Check the length-$r$ Hirzebruch–Jung chain from its negative continued fraction. Compute its determinant-kernel invariants to identify the index-one $A_{2r-1}$ cover and the residual fixed-point locus. Do not call this cover étale.
+3. Include $n+a\le10$ only after constructing the terminalization, its K3 cover, the orthogonal invariant/anti-invariant sublattices, and the rank inequality. Record that this is a necessary condition, not existence or a moduli classification.
+4. In the dissertation preserve the valid étale special case but reject the unrestricted empty-boundary inference. Use the explicit quasi-étale $A_1$ example and remove any implication that local cover type alone determines a stable stratum or moduli functor.
+5. In the moduli pages preserve the separate resolved-cover and singular-pair objects. Replace qualitative canonical statements by the exact relation $2K_{V^\sharp}\sim0$ and the full-boundary pullback formulas. Keep the already explicit global family hypotheses, distinguish additional Du Val contractions from the noncrepant boundary, and leave `prob:cover-singular-equivalence` open in families.
+6. Verify every implication against DZ Lemmas 1.4 and 6.2 and Proposition 6.4, an accessible Zhang cover-classification source, Reid's Hirzebruch–Jung theorem, and the quoted klt/basepoint-free hypotheses. Read each edited page back and record source/citation and consumer coverage in this report.
+7. Publish the theorem-and-consumer repair as a substantive checkpoint, then obtain an independent mathematical review tied to its exact revision. Acceptance requires that review to check the counterexample, all contraction and cover implications, every affected consumer, and the unresolved family question. A counterexample alone is not acceptance, and #669's higher-stratum construction is not part of this work.
+
+No software test, document render, or corpus-wide source audit is authorized by this writing-only assignment; exact algebraic computations and direct source readings are the verification route. Any unproved original statement remains identified rather than silently deleted.
