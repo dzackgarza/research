@@ -547,26 +547,26 @@ Conversely suppose $\phi_1$ is constant on every such fibre. Zariski's main theo
 :::
 
 ::: {.proposition #prop:cusp2-two-a7-cover-model title="Conditional two-$A_7$ normal form at the primed cusp-two wall"}
-On a primed cusp-two Type III $A_{15}$ trait, suppose that the two stable reductions have a common root-effective minimal resolution $\pi_i:\widetilde V\to V_i$ of the marked component, and that the exceptional correction for the $c_0$ coefficient is supported in the $A_{15}$ chain. Then the normalized cover component is forced as follows: two outer $A_7$ chains contract, and the middle curve survives with square $-1/4$. Its contraction recovers the $c_1$ component. The conductor boundary and its gluing are unchanged by these contractions.
+On a trait whose primed central model has the cusp-two Type III $A_{15}$ configuration, suppose that the two stable reductions have a common minimal resolution $\pi_i:\widetilde V\to V_i$ on which the prescribed roots are represented by effective irreducible $(-2)$-curves **disjoint from the conductor**. Also assume that the exceptional correction for the $c_0$ coefficient is supported in that chain, and let $L_0,L_1$ be their ample stable log polarizations. Then the normalized cover component is forced as follows: two outer $A_7$ chains contract, and the middle curve survives with square $-1/4$. Its contraction recovers the $c_1$ component. The conductor boundary and its gluing are unchanged by these contractions.
 
 Explicitly, let $\psi:X\to S$ be the generic K3 double cover, $E$ the reduced inverse image of $C$, and $R_0=\psi^*W$. Put $A=R_0+E$. Then the two cover divisors are $K_X+\eps(A-E)$ at $c_0$ and $K_X+\eps A$ at $c_1$. On the ordered chain $E_1,\ldots,E_{15}$ with $E=E_8$,
 $$
-(A-E)\cdot E_i=(0,0,0,0,0,0,-1,2,-1,0,0,0,0,0,0,0),
+(A-E)\cdot E_i=(0,0,0,0,0,0,-1,2,-1,0,0,0,0,0,0),
 $$
-so $A-E$ is **not** nef on the unchanged smooth chain: in particular, the outer neighbouring curves have negative degree, although their sum with the middle curve and the affine null vector have degree zero. Thus the root-corrected divisor cannot be used with the big-and-nef section-ring argument of the unmodified cusp-$245$ half-divisor model. Two outer contractions are mandatory, not merely one.
+so $A-E$ is **not** nef on the unchanged smooth chain: in particular, the outer neighbouring curves have negative degree, although their sum with the middle curve and the affine null vector have degree zero. Thus $A-E$ cannot be used with the big-and-nef section-ring argument of the unmodified cusp-$245$ half-divisor model. Two outer contractions are mandatory, not merely one.
 
 Write $\pi_0^*L_0=A-E-F$ for the polarization of the normalized $c_0$ candidate, with $F\ge0$ chain-supported. Contracted chain curves have intersection zero, while every uncontracted chain curve has positive intersection. There is exactly one such effective $F$, namely
 $$F_i=\frac{\min(i,16-i)}8\qquad(i\ne8).$$
 Consequently, with $\pi_0^*\bar E=E+F$ and $P=A-(E+F)$, one has
 $$P=A-\bar E,\qquad \bar E^2=-\frac14,\qquad
 P\cdot\bar E=\frac14,\qquad P^2=A^2-\frac14,\qquad A\cdot\bar E=0.$$
-This fixes the normalized component and the special curve, but not a direct involution, a quotient involution, or section-ring base change over a trait. Existence of the assumed root-effective minimal resolution is not asserted here.
+This fixes the normalized component and the special curve, but not a direct involution, a quotient involution, or section-ring base change over a trait. Existence of the assumed minimal resolution with the prescribed effective root curves is not asserted here.
 :::
 
 ::: {.proof}
-The pullback identities on the double cover follow from $K_X=\psi^*K_S+E$ and $\psi^*C=2E$. If $A$ is the pullback of the ample class after the $c_1$ contraction, it is orthogonal to every chain curve, while $E_i^2=-2$. Since $K_{\widetilde V}+\widetilde D\sim0$ on the anticanonical pair and the resolution is crepant, $\widetilde D\cdot E_i=0$. Therefore the displayed intersections and conductor statements hold literally under the root-effective hypotheses.
+The pullback identities on the double cover follow from $K_X=\psi^*K_S+E$ and $\psi^*C=2E$. If $A$ is the pullback of the stable ample class $L_1$ after the $c_1$ contraction, it is orthogonal to every chain curve, while $E_i^2=-2$. Crepancy gives $K_{\widetilde V}\cdot E_i=0$, and $K_{\widetilde V}+\widetilde D\sim0$ on the anticanonical pair gives $\widetilde D\cdot E_i=0$. The omitted interior hypothesis is essential here: it says that **no chain curve is a component of $\widetilde D$**, not merely that their intersections vanish. Effective-curve intersections can cancel even when a curve belongs to the support of $\widetilde D$. Only under that explicit disjointness premise are the displayed intersections and conductor-gluing invariance assertions valid.
 
-For a subset $S$ of the $A_{15}$ chain with negative Cartan matrix $Q$, contract it exactly when $P\cdot E_i=0$ on $S$ and $P\cdot E_i>0$ off $S$. Writing $r=-Q_{*,8}$, these reduce to
+For a subset $S$ of the $A_{15}$ chain with negative Cartan matrix $Q$, contract it exactly when $P\cdot E_i=0$ on $S$ and $P\cdot E_i>0$ off $S$. The last condition uses **ampleness of $L_0$**: an uncontracted chain curve must have strictly positive degree, not merely nonnegative degree. Writing $r=-Q_{*,8}$, these reduce to
 $$Q_{SS}f_S=r_S.$$
 The full Cartesian-product computation `computations/reports/coble_650-cusp2-two-a7.py` tests **all** $2^{15}$ subsets exactly, rejecting negative $F$ coefficients and every failure of outside positivity. The unique solution is the two outer chains with the coefficients in the statement. Outside them it gives intersection $1/4$. Pullback along contractions gives the displayed identities. The unchanged model and the full-$A_{15}$ contraction both fail: the first has negative degree on the neighbours, and the second would require $F=-E_8$, violating $F\ge0$. The $A_3$ configuration is likewise excluded by the equations. The remaining output is thereby a componentwise numerical normal form, independent of any sampled or capped search.
 
@@ -575,7 +575,7 @@ The separate cusp-$245$ Type II component at the null point is not supplied by t
 
 
 ::: {.remark #rmk:cusp2-two-a7-action-obstruction title="The root action does not preserve the two-$A_7$ contraction"}
-Even under the common root-effective resolution hypothesis of @prop:cusp2-two-a7-cover-model, that numerical candidate is not a component-preserving equivariant model for the prescribed root action. Reflection in the middle root sends the outer class $E_7$ to $E_7+E_8$. Its image modulo the span of the discarded side chains is the nonzero class of $\bar E$. The standard prescribed composite sends the same outer class to $-(E_8+E_9)$, whose image is likewise nonzero. Under the alternative sign convention it would negate the retained effective $\bar E$, impossible against its positive polarization degree. Thus the contraction kernel is not preserved.
+Even under the common-resolution and effective-root hypotheses of @prop:cusp2-two-a7-cover-model, that numerical candidate is not a component-preserving equivariant model for the prescribed root action. Reflection in the middle root sends the outer class $E_7$ to $E_7+E_8$. Its image modulo the span of the discarded side chains is the nonzero class of $\bar E$. The standard prescribed composite sends the same outer class to $-(E_8+E_9)$, whose image is likewise nonzero. Under the alternative sign convention it would negate the retained effective $\bar E$, impossible against its positive polarization degree. Thus the contraction kernel is not preserved.
 
 Consequently any actual model with a regular prescribed involution must either permute components or contain additional effective components receiving those classes, followed by its direct quotient and conductor pushout. This is an obstruction to reusing the numerical two-$A_7$ formula as a direct group-action theorem, not an assertion that no other modified central model exists and not a global graph-fibre conclusion. The exact check is `computations/reports/coble_650-root-mmp.py`, whose output is byte-identical to `coble_650-root-mmp-run.txt`.
 :::
