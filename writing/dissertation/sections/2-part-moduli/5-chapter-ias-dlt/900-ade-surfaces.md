@@ -45,13 +45,13 @@ Let $f: X \to Y$ be a double cover of a normal surface $Y$, branched over a redu
 The classification of such double covers can be organized according to the possible configurations of the boundary divisor $D$:
 
 - **Case I:** $D = \varnothing$ (empty boundary).
-  If the double cover is explicitly assumed to be étale, then it has $C = \varnothing$ and no fixed points. If $Y$ is canonical, then $X$ is canonical as well. In particular, an Enriques surface $Y$ has its canonical K3 cover $X$, whose covering involution is fixed-point free.
+  If the double cover is explicitly assumed to be étale, then it has $C = \varnothing$ and no fixed points. If $Y$ is canonical, then $X$ is canonical as well. In particular, an Enriques surface $Y$ has its canonical K3 cover $X$, whose covering involution is fixed-point free. In this flat branched-double-cover setting, an empty $C$ indeed gives the étale case.
 
-  Empty $D$ alone does **not** imply that a finite double cover is étale. At a $1/4(1,1)$ point $Y=\mathbb A^2_{u,v}/\mu_4$, the index-one canonical cover is
+  There is a distinct, wider class of finite generically $2:1$ covers that may be quasi-étale without being flat or étale. At a $1/4(1,1)$ point $Y=\mathbb A^2_{u,v}/\mu_4$, the index-one canonical cover is
   $$
   \mathbb A^2/\mu_2\longrightarrow\mathbb A^2/\mu_4,
   $$
-  with invariant ring $\mathbb C[u^2,uv,v^2]\cong\mathbb C[a,b,c]/(ac-b^2)$. The cover is an $A_1$ point. The residual involution $(a,b,c)\mapsto(-a,-b,-c)$ fixes its vertex and acts freely elsewhere. Thus this cover has no divisorial branch locus and $D=\varnothing$, yet it is quasi-étale rather than étale, and its singularity is again $A_1$.
+  with invariant ring $\mathbb C[u^2,uv,v^2]\cong\mathbb C[a,b,c]/(ac-b^2)$. The total space is an $A_1$ point. The residual involution $(a,b,c)\mapsto(-a,-b,-c)$ fixes its vertex and acts freely elsewhere, so the map is quasi-étale, not étale. Its vertex fibre has coordinate ring $\mathbb C[a,b,c]/(a,b,c)^2$, of length $4$, rather than the length $2$ of a finite flat double cover, while the generic fibre has length $2$. Thus an empty divisorial branch locus alone does not imply that a finite generically $2:1$ cover is étale, and no identification with the flat branched-double-cover setting is made.
 
 - **Case II:** $D = f^{-1}(C)_{\text{red}}$ is a union of one or two smooth (not necessarily connected) elliptic curves.
   Here, $C \subset Y$ is a union of smooth elliptic curves, and the ramification is transverse and reduced.
