@@ -14,9 +14,6 @@
 # LaTeX step stops at the first undefined macro. The previous recipe worked around
 # that by rewriting the source through a local `pandoc_stripmacros.sh`, which is no
 # longer in the tree -- build against a pandoc-config clone instead.
-#
-# The figures under svg-inkscape/ are the SVG sources' rendered PDFs. They are
-# build inputs for the PDF, staged by hand from Inkscape, not outputs of this file.
 
 FILENAME := ResearchStatement
 PANDOC_DIR ?= $(HOME)/.pandoc
