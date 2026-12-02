@@ -178,7 +178,7 @@ The definition is stated with $\sigma_{\geq2}\Omega^\bullet_X$ because this is t
 $$
 \mathcal A^{2,cl}(X,n)\simeq|R\Gamma(X,\Omega^{\geq2}_{X/k})[n]|,
 $$
-with $\Omega^2_{X/k}$ in degree $0$. So $\mathcal A^{2,cl}(X,0)$ is the discrete set $H^0(X,\Omega^{2,cl}_{X/k})$, the key of a $2$-form with $d\omega=0$ is unique, and $X$ has no $n$-shifted symplectic structure for $n\neq0$ [@PTVV11, §1.2, "Smooth schemes", and Introduction].
+with $\Omega^2_{X/k}$ in degree $0$. So $\mathcal A^{2,cl}(X,0)$ is the discrete set $H^0(X,\Omega^{2,cl}_{X/k})$, and the key of a $2$-form with $d\omega=0$ is unique [@PTVV11, §1.2, "Smooth schemes"]. For this $X$, $L_X=\Omega_{X/k}$ and $T_X=\mathcal T_{X/k}$ are finite locally free sheaves in degree $0$, so an isomorphism $T_X\to L_X[n]$ with $n\neq0$ exists only where both are zero. Hence a smooth scheme of positive dimension at each point has no $n$-shifted symplectic structure for $n\neq0$ [@PTVV11, Introduction].
 :::
 
 ::: {.remark #rmk:calculus-hermitian-riemannian-symplectic title="The Riemannian metric and the Kähler form of an almost Hermitian scheme" defines="Kähler form; $\omega$ of an almost Hermitian scheme"}

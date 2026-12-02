@@ -1340,8 +1340,8 @@ source for each of the two. This extends `DEF-38` of the mathematical
 writing policy from the largest generality that an older treatment gives
 to the form that current work uses.
 
-Read the source of the general form before you write it (`CITE-1`), and
-state it only at the level that the book's own objects support. Specimen:
+Read the source of the general form before you write it (`CITE-1`).
+Specimen:
 `def:calculus-symplectic` defines a closed $2$-form on a scheme $X$ as a
 class in $H^2(X,\sigma_{\geq2}\Omega^\bullet_X)$, which is the form
 that [@PTVV11] generalizes to shifted symplectic structures on derived
