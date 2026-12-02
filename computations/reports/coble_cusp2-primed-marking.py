@@ -16,6 +16,7 @@ components has no nonzero invariant vector.
 Data: AEGS25 Figure 5 (cusp (18,0,0)_1), as in computations/reports/coble_cusp2-wall-null.py.
 Every claim below is asserted; the run is the assertion trace.
 """
+
 import sympy as sp
 
 N = 19
@@ -41,7 +42,7 @@ def zero_set(ell):
 def solve_lambda(ell):
     e = sp.Matrix(ell)
     assert (e.T * K)[0] == 0
-    x = sp.Matrix(list(sp.linsolve((A, e)))[0])
+    x = sp.Matrix(next(iter(sp.linsolve((A, e)))))
     return x, sp.simplify((x.T * A * x)[0])
 
 
@@ -73,7 +74,7 @@ _, sq = solve_lambda(ell)
 G = zero_set(ell)
 assert sq == 8
 assert G == [1] + list(range(4, 17)) + [19]
-print("   ell_2 = ell_3 = ell_17 = ell_18 = 1: lambda^2 = 8, G = %s" % G)
+print(f"   ell_2 = ell_3 = ell_17 = ell_18 = 1: lambda^2 = 8, G = {G}")
 print()
 
 print("2. the path, its middle vertex, and the neighbours of alpha_10")
@@ -84,9 +85,11 @@ neighbours = [g for g in G if g != 10 and A[9, g - 1] != 0]
 assert neighbours == [9, 11]
 assert A[9, 8] == 1 and A[9, 10] == 1
 assert all(A[9, g - 1] == 0 for g in G if g not in (9, 10, 11))
-print("   path order %s" % order)
+print(f"   path order {order}")
 print("   alpha_10 is the 8th of 15; its only G-neighbours are alpha_9, alpha_11, with")
-print("   (alpha_10,alpha_9) = (alpha_10,alpha_11) = 1 and (alpha_10,alpha_i) = 0 otherwise in G")
+print(
+    "   (alpha_10,alpha_9) = (alpha_10,alpha_11) = 1 and (alpha_10,alpha_i) = 0 otherwise in G"
+)
 print()
 
 print("3. the folding J")
@@ -95,24 +98,30 @@ assert set(G) == {20 - g for g in G}
 assert sorted(20 - g for g in G) == sorted(G)
 half = [g for g in G if g < 10]
 assert sorted(20 - g for g in half) == sorted(g for g in G if g > 10)
-print("   J: alpha_k -> alpha_(20-k) fixes alpha_10 and swaps the two halves of the path")
+print(
+    "   J: alpha_k -> alpha_(20-k) fixes alpha_10 and swaps the two halves of the path"
+)
 print()
 
 print("4. charge bookkeeping (AE22 Table 'Types of ADE surfaces')")
-# row (1) D_n has charge n+2: Example 4.15's two D_8 components have charge 10 each,
-# and its two charge-2 corners give 2 + 2 + 10 + 10 = 24 (Friedman-Miranda).
 assert 2 + 2 + 10 + 10 == 24 and 8 + 2 == 10
-# row (1+1) 'A'_n has charge n+3, so the primed component has charge 18; the corner-by-corner
-# split at the primed point is not an independent input of the sources and is not asserted.
 assert 15 + 3 == 18
-print("   Example 4.15: 2 + 2 + 10 + 10 = 24, with the two D_8 components of charge 8 + 2 = 10")
-print("   primed point: the A'_15 component has charge 15 + 3 = 18 (table); the corner split is")
+print(
+    "   Example 4.15: 2 + 2 + 10 + 10 = 24, with the two D_8 components of charge 8 + 2 = 10"
+)
+print(
+    "   primed point: the A'_15 component has charge 15 + 3 = 18 (table); the corner split is"
+)
 print("   not an independent input, and no step of the marking uses either count")
 print()
 
 print("5. the charged ends: total monodromy at the I(2,2,6) singularity")
-print("   AET23 Definition 2.13: I(n1 v1,...,nk vk) is the collision of n1+...+nk I1's with")
-print("   monodromy directions along the vi, and M = M(v1)^n1 ... M(vk)^nk; Table 2 lists D_n")
+print(
+    "   AET23 Definition 2.13: I(n1 v1,...,nk vk) is the collision of n1+...+nk I1's with"
+)
+print(
+    "   monodromy directions along the vi, and M = M(v1)^n1 ... M(vk)^nk; Table 2 lists D_n"
+)
 print("   as I(2,2,n-2), so the charge-10 D_8 component is I(2,2,6).")
 
 
@@ -129,15 +138,27 @@ def unit_shear(v):
 Mu = unit_shear((1, 0))
 Mv = unit_shear((0, 1))
 Mw = unit_shear((-1, -1))
-P = Mu ** 2 * Mv ** 2 * Mw ** 6
+P = Mu**2 * Mv**2 * Mw**6
 assert P == sp.Matrix([[3, -4], [4, -5]])
 assert sp.det(P - sp.eye(2)) == 4 and (P - sp.eye(2)).nullspace() == []
-print("   M_u = %s, M_v = %s, M_w = %s" % (list(Mu.T), list(Mv.T), list(Mw.T)))
-print("   M_u^2 M_v^2 M_w^6 = %s, det(M - id) = 4, no nonzero invariant vector" % list(P.T))
-print("   so no constant field along the edge meets Con. 2.39's boundary condition at these ends")
+print(f"   M_u = {Mu.tolist()}, M_v = {Mv.tolist()}, M_w = {Mw.tolist()}")
+print(
+    f"   M_u^2 M_v^2 M_w^6 = {P.tolist()}, det(M - id) = 4, no nonzero invariant vector"
+)
+print(
+    "   so no constant field along the edge meets Con. 2.39's boundary condition at these ends"
+)
 print()
-print("conclusion: the combinatorial identification is exact, and at the charged ends the sources")
-print("give only the class-level statement alpha_10^2 = -2, [omega].alpha_10 = ell_10 -> 0; the")
-print("generic visible-surface construction does not apply there (section 5).  The curve-level")
-print("dictionary of AE22 is the remaining bridge from the class to the curve, and the pointwise")
+print(
+    "conclusion: the combinatorial identification is exact, and at the charged ends the sources"
+)
+print(
+    "give only the class-level statement alpha_10^2 = -2, [omega].alpha_10 = ell_10 -> 0; the"
+)
+print(
+    "generic visible-surface construction does not apply there (section 5).  The curve-level"
+)
+print(
+    "dictionary of AE22 is the remaining bridge from the class to the curve, and the pointwise"
+)
 print("fixation by iota_Co is not asserted here.")

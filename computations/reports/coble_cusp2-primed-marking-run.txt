@@ -20,8 +20,8 @@ data: AEGS25 Figure 5, cusp (18,0,0)_1; relation (3.3) is the kernel; rank 18
    AET23 Definition 2.13: I(n1 v1,...,nk vk) is the collision of n1+...+nk I1's with
    monodromy directions along the vi, and M = M(v1)^n1 ... M(vk)^nk; Table 2 lists D_n
    as I(2,2,n-2), so the charge-10 D_8 component is I(2,2,6).
-   M_u = [1, 0, 1, 1], M_v = [1, -1, 0, 1], M_w = [0, -1, 1, 2]
-   M_u^2 M_v^2 M_w^6 = [3, 4, -4, -5], det(M - id) = 4, no nonzero invariant vector
+   M_u = [[1, 1], [0, 1]], M_v = [[1, 0], [-1, 1]], M_w = [[0, 1], [-1, 2]]
+   M_u^2 M_v^2 M_w^6 = [[3, -4], [4, -5]], det(M - id) = 4, no nonzero invariant vector
    so no constant field along the edge meets Con. 2.39's boundary condition at these ends
 
 conclusion: the combinatorial identification is exact, and at the charged ends the sources
