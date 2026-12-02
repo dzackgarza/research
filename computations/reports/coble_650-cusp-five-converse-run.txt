@@ -1,0 +1,11 @@
+cusp-five roots: r_11 = -delta; r_12 is the retained extra decoration
+Type II parabolic labels: (1, 2, 3, 4, 6, 7, 10, 11, 12)
+Type II connected components: [[1, 2, 3, 4, 10, 11, 12], [6], [7]]
+Type II radical coefficients: (1, 1, 1, 1, 0, 0, 1, 1, 1)
+lambda_II = [2, 2, 7, 7, -4, 4, 6, 8, 6, 4, 2, 1] square 0
+lambda_II pairings with r_1,...,r_14: [0, 0, 0, 0, 2, 0, 0, 2, 4, 0, 0, 0, 0, 2]
+lambda_III = [24, 24, 45, 47, -48, -6, 0, -10, -12, -12, -10, -6] square 172
+lambda_III pairings with r_1,...,r_14: [4, 4, 4, 4, 4, 4, 4, 4, 28, 4, 0, 0, 6, 6]
+common wall conditions: delta-perp and r_12-perp; eta_5-perp
+mutual pairing (lambda_II, lambda_III) = 20
+the Type II parabolic survives the irrelevant-component deletion rule
