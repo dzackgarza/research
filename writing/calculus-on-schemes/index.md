@@ -2,7 +2,7 @@
 
 This part defines connections, curvature, metrics, complex structures, holomorphic structures, Hermitian metrics and Kähler structures on a scheme $X$, as morphisms of sheaves of $\mathcal O_X$-modules. Much of the material can be found in [@Kat70] or [@Ram04], and the material on complex structures can be generalized from [@Hel01, Ch. 8].
 
-A smooth manifold $X$ is the scheme $(X,C^\infty(X,\mathbb R))$ over $\mathbb R$ (@conv:calculus-manifold-as-scheme). On this scheme the definitions give the notions of the same names on the manifold (@sec-calculus-manifold-case).
+A scheme is a locally ringed space with an atlas by local models (@conv:calculus-manifold-as-scheme). Affine schemes are the local models of the schemes of algebraic geometry, and the spaces $(\mathbb R^n,C^\infty_{\mathbb R^n})$ are the local models of smooth manifolds. A smooth manifold $X$ is the scheme $(X,C^\infty(X,\mathbb R))$ over $\mathbb R$. On this scheme the definitions give the notions of the same names on the manifold (@sec-calculus-manifold-case).
 
 - @sec-calculus-differentials: derivations, the tangent sheaf, differentials, connections on $\mathcal O_X$-modules, curvature, flatness, the bracket and torsion.
 - @sec-calculus-metrics: metrics on $\mathcal O_X$-modules, Riemannian schemes, and the Levi-Civita connection.
