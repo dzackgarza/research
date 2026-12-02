@@ -1,0 +1,3 @@
+# Research issue #820
+
+On current `main`, repair `lem:coble-deformations-are-not-all-of-Def-S` and every affected use. Remove the false identification of the pullback of `Omega^1_S tensor K_S` with `Omega^1_X`; replace it by the invariant logarithmic-tangent sequence. Prove `h^1(S,Theta_S)=12`, `H^2(S,Theta_S)=0`, injectivity of the pair-to-surface tangent map, and the three-dimensional normal obstruction. Identify the embedded smooth nine-dimensional local one-smooth-boundary germ scheme-theoretically inside the smooth twelve-dimensional versal surface germ, checking derived base change, section lifting, relative Cartier and smoothness. Keep the local germ distinct from any global Coble moduli claim. Preserve the full acceptance of research issue #820 and its comment.
