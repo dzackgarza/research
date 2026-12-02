@@ -7,12 +7,12 @@ WRITING = pathlib.Path(__file__).resolve().parents[2] / "writing"
 
 
 def chapters(page: pathlib.Path) -> list[pathlib.Path]:
-    """The files of a page: the page itself, or the chapter files the book lists under its directory, in book order."""
+    """The files of a page: the page itself, or the files the book lists under its directory, in book order."""
     if page.is_file():
         return [page]
     prefix = re.escape(page.relative_to(WRITING).as_posix())
     listing = (WRITING / ".book/_quarto.yml").read_text(encoding="utf-8")
-    names = re.findall(rf"^ +- ({prefix}/[^/\s]+\.md)$", listing, re.M)
+    names = re.findall(rf"^ +- ({prefix}/\S+\.md)$", listing, re.M)
     assert names, f"the book lists no chapter under {page}"
     return [WRITING / name for name in names]
 

@@ -207,19 +207,19 @@ book:
         - coble/adjacent-programs/nodal-enriques-moduli-program.md
         - coble/adjacent-programs/halphen-index-2-moduli-program.md
         - coble/heegner-report/coble-heegner-research-report.md
-        - coble/heegner-report/terminology-notation-and-standard-background.md
-        - coble/heegner-report/the-aegs-framework.md
-        - coble/heegner-report/direct-coble-geometry.md
-        - coble/heegner-report/coble-lattice-conventions.md
-        - coble/heegner-report/the-resolved-surface-and-the-stable-divisor.md
-        - coble/heegner-report/direct-moduli-functors-arithmetic-groups-and-period-spaces.md
-        - coble/heegner-report/baily-borel-boundary-and-integral-cusp-problems.md
-        - coble/heegner-report/reflection-theory-and-coxeter-data.md
-        - coble/heegner-report/integral-affine-structures-dlt-quotients-and-stable-models.md
-        - coble/heegner-report/fans-semifans-and-semitoroidal-compactifications.md
-        - coble/heegner-report/the-ksba-moduli-space-and-the-two-target-theorems.md
-        - coble/heegner-report/proof-strategies-and-research-programs.md
-        - coble/heegner-report/restriction-of-a-generalized-coxeter-semifan.md
+        - coble/heegner-report/coble-heegner-research-report/terminology-notation-and-standard-background.md
+        - coble/heegner-report/coble-heegner-research-report/the-aegs-framework.md
+        - coble/heegner-report/coble-heegner-research-report/direct-coble-geometry.md
+        - coble/heegner-report/coble-heegner-research-report/coble-lattice-conventions.md
+        - coble/heegner-report/coble-heegner-research-report/the-resolved-surface-and-the-stable-divisor.md
+        - coble/heegner-report/coble-heegner-research-report/direct-moduli-functors-arithmetic-groups-and-period-spaces.md
+        - coble/heegner-report/coble-heegner-research-report/baily-borel-boundary-and-integral-cusp-problems.md
+        - coble/heegner-report/coble-heegner-research-report/reflection-theory-and-coxeter-data.md
+        - coble/heegner-report/coble-heegner-research-report/integral-affine-structures-dlt-quotients-and-stable-models.md
+        - coble/heegner-report/coble-heegner-research-report/fans-semifans-and-semitoroidal-compactifications.md
+        - coble/heegner-report/coble-heegner-research-report/the-ksba-moduli-space-and-the-two-target-theorems.md
+        - coble/heegner-report/coble-heegner-research-report/proof-strategies-and-research-programs.md
+        - coble/heegner-report/coble-heegner-research-report/restriction-of-a-generalized-coxeter-semifan.md
     - part: Reference
       chapters:
         - coble/appendix-reference/adjunction-and-ramification-formulae.md
