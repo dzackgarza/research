@@ -2,4 +2,4 @@
 
 This part is the Coble--Enriques program: the moduli spaces it compactifies, the lattices whose arithmetic classifies their boundary strata, and its results.
 
-[Annotated bibliography and literature map](#sec-coble-annotated-bibliography): references by project topic, with direct links to PDF sections in Zotero.
+The [annotated bibliography](#sec-coble-annotated-bibliography) indexes constructions, results, and tables by source, with links to the cited PDF pages.
