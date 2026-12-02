@@ -335,7 +335,7 @@ So $\mu$ restricts to an isomorphism $\wV \setminus C \to \bar S \setminus \mu(C
 
 The normalized arithmetic restriction is proved by @thm:coble-semitoroidal-normalized-closure and @cor:coble-polarized-semitoroidal-closures: the normalized closure of the degree-two Heegner locus is the semitoroidal compactification whose maximal cones are the full-dimensional intersections $\mathcal F^k\cap\delta^\perp$, $k=2,3,4,5$, with the induced faces and rank-two compatibility data. @thm:coble-pair-semifan computes those restricted generalized Coxeter semifans and their effective markings. The full setwise stabilizer and normalization hypotheses of @rmk:coble-arithmetic-restriction-normalization are part of the statement, and the actual degree-two group is handled by @thm:gamma-co-is-the-stack-monodromy and @thm:o2-positive-parabolic-families.
 
-The former additional rule that a restricted Coble wall is irrelevant exactly when every Enriques wall restricting to it is irrelevant is false at cusp $3$ node $11$. The replacement is @thm:semifan-restriction(3): intersect the semifan rather than the raw chamber walls and compute the effective marks dihedrally. The arithmetic conclusions are fans at cusps $2,3,4$ and a nonfan at cusp $5$, with two infinite Type II contraction directions at the last. No equal-cone assertion is a statement about stable-pair separation.
+The former additional rule that a restricted Coble wall is irrelevant exactly when every Enriques wall restricting to it is irrelevant is false at cusp $3$ node $11$. The replacement is @thm:semifan-restriction(3): intersect the semifan rather than the raw chamber walls and compute the effective marks dihedrally. The arithmetic conclusions are fans at cusps $2,3,4$ and a nonfan at cusp $5$, with two raw ideal-ray incidences in the displayed cusp-$5$ chamber having infinite effective irrelevant parabolic subgroup before arithmetic orbit identification. No equal-cone assertion is a statement about stable-pair separation.
 :::
 
 ## Comparison with the KSBA compactification
@@ -347,14 +347,14 @@ The normalized polarized arithmetic closure is already identified by @cor:coble-
 The remaining assertion is the marked-root boundary Torelli problem @conj:no_moduli_loss: determine whether an isomorphism of stable pairs over a cusp induces an element of $\Gamma_{\Co,2}$ carrying one marked root to the other, and conversely. That belongs to #650 and is not a hypothesis of the normalized arithmetic restriction in research#739. It is also weaker than #671's Target B, which further requires the direct projective comparison and all four period-map compatibilities.
 :::
 
-::: {.proposition #prop:ksba-period-extension-conditional title="Period extension under the compactification comparison"}
+::: {.proposition #prop:ksba-period-extension-normalized-closure title="Period extension from normalized arithmetic restriction"}
 
-If @prob:ksba_semitoroidal_comparison_residual holds, then the period map of the polarized Coble locus extends from the normalization of its KSBA compactification (@def:ksba-compactification) to the Baily--Borel compactification of its period quotient.
+The period map of the polarized Coble locus extends from the normalization of its KSBA compactification (@def:ksba-compactification) to the Baily--Borel compactification of its period quotient. No marked-root boundary Torelli assertion is needed.
 :::
 
 ::: {.proof}
 
-Under the residual comparison, the normalized KSBA space is semitoroidal. Compose this identification with the semitoroidal morphism to the Baily--Borel compactification in @cor:toroidal-to-baily-borel. On the interior, the composite is the original period map.
+@cor:coble-polarized-semitoroidal-closures identifies the normalized closure with the semitoroidal compactification for the restricted semifans. Compose this existing identification with the semitoroidal morphism to the Baily--Borel compactification in @cor:toroidal-to-baily-borel. On the interior, the composite is the original period map.
 :::
 
 
@@ -456,7 +456,7 @@ The two readings of the preceding remark are two conventions for what a marking 
 
 **The Enriques convention.** The marking is taken on the ambient Enriques lattice, so markings are considered modulo $\gent$; the marked root is then $[h\delta]$ for the marking $h$, and by @thm:coble-cusp-admissibility(1) the values at a marked cusp are exactly its admissible roots. On this convention the marked root is data of the marking, so the separation statement is a statement about the forgetful map from markings to stable pairs and not about curves on $\bar S$.
 
-**Where the content is.** On the Coble convention the statement is a corollary of @prop:coble-marking-class-is-heegner and is settled. On the Enriques convention the semitoroidal compactification of $\bD(T_\Co)/\Gamma_{\Co,2}$ has boundary data determined by its semifan, so it does not follow merely from inequivalence of decorated roots that their images are distinct; what such a statement can carry is then the transport to the KSBA boundary, which is the identification of @prob:ksba_semitoroidal_comparison_residual, A7 of research#650, whose own question is when a semitoroidal compactification restricted to a Heegner divisor is semitoroidal.
+**Where the content is.** On the Coble convention the statement is a corollary of @prop:coble-marking-class-is-heegner and is settled. On the Enriques convention the semitoroidal compactification of $\bD(T_\Co)/\Gamma_{\Co,2}$ has boundary data determined by its semifan, so it does not follow merely from inequivalence of decorated roots that their images are distinct; what such a statement can carry is then the transport to the KSBA boundary, which is the additional stable-pair comparison of research#650, not the normalized arithmetic restriction of research#739.
 So the KSBA-boundary form of the marked-root statement is not a statement that research#759 proves on the second convention: what this page carries of it is the definition of the root (@def:coble-marked-root), the proof that it is $[\pm\delta]$ in the Coble convention (@prop:coble-marking-class-is-heegner), the form of what the comparison would transport (this remark), and the complete decision of the orbit question at cusp $5$ by the invariant and positive witness of @prop:coble-root-orbits-cusp-five.
 
 :::
