@@ -486,7 +486,7 @@ The transport lemma @lem:coble-root-separation-transport is conditional. Its hyp
 
 ::: {.remark #rmk:coble-transport-failure title="The unpolarized arithmetic quotient forgets the additional polarization data"}
 
-The actual groups satisfy $\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T)\subset\Gamma_\Co=\Orth^+(T)$ by @thm:gamma-co-is-the-stack-monodromy. Their arithmetic forgetful map has generic degree $67\,456$, and the four polarized zero-cusps map to the single unpolarized zero-cusp. This follows from the integral orbit theorems, not a claim about stable pairs. The transposition of the two roots in the full orthogonal group recorded in `computations/reports/coble_760-witness-12-13-run.txt` does not preserve the required marked discriminant blocks; it cannot be used to identify the polarized markings. No assertion that a particular KSBA compactification separates the two decorated root orbits is justified by either group identification.
+The actual groups of @def:coble-family-unpolarized(3) and @def:coble-family-degree-two satisfy $\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T)\subset\Gamma_\Co=\Orth^+(T)$ by @thm:gamma-co-is-the-stack-monodromy. Their arithmetic forgetful map has generic degree $67\,456$, and the four polarized zero-cusps map to the single unpolarized zero-cusp. This follows from the integral orbit theorems, not a claim about stable pairs. The transposition of the two roots in the full orthogonal group recorded in `computations/reports/coble_760-witness-12-13-run.txt` does not preserve the required marked discriminant blocks; it cannot be used to identify the polarized markings. No assertion that a particular KSBA compactification separates the two decorated root orbits is justified by either group identification.
 :::
 
 

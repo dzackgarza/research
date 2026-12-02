@@ -169,3 +169,14 @@ The exact source-diagnostic count is 48 findings in each of the baseline and cur
 outputs, not 43. The two outputs are byte-identical; all 48 are pre-existing, and none is
 a new finding from this repair. The final independent review should check this revision,
 not mistake the corrected numerical count for a new defect.
+
+FINAL INDEPENDENT REVIEW: PER-SYMBOL CITATION CHECK CORRECTED
+
+The final independent review confirmed the D2 mathematics and the previous residual fixes
+but found that the supplied citation checker tested D2a OR D2b rather than requiring the
+relevant definition for each symbol. Two pages used Gamma_Co without directly citing
+def:coble-family-unpolarized: stable-limits/polarizing-divisors-for-coble-moduli.md and
+stable-limits/ksba.md. The strengthened checker reproduced both mismatches at the unfixed
+revision (exit 1). Direct D2a anchors have now been added at :565 and :489, and the same
+checker exits 0: 21 pages, 0 per-symbol mismatches. Original item 5 is therefore checked
+at full strength rather than by the earlier disjunction.
