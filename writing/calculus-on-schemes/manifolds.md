@@ -17,7 +17,7 @@ Let $X$ be a smooth manifold, regarded as a scheme $(X,\mathcal O_X):=(X,C^\inft
 | Hermitian $\mathcal O_X$-module (@def:calculus-hermitian-module) | Hermitian vector bundle, with the Hermitian metric on $E_J$ of @prop:calculus-hermitian-complexification | [@Huy05, Definition 4.1.1] |
 | Hermitian connection (@def:calculus-hermitian-connection) and Chern connection (@rmk:calculus-chern-connection) | Hermitian connection and Chern connection | [@Huy05, Definition 4.2.9 and Proposition 4.2.14] |
 | almost Hermitian scheme $(X,h,J)$ (@def:calculus-almost-hermitian) with its Kähler form | Hermitian structure $g=\operatorname{Re}(h)$ with its fundamental form (@rmk:calculus-hermitian-riemannian-symplectic) | [@Huy05, Definition 3.1.1] |
-| symplectic scheme (@def:calculus-symplectic) | symplectic manifold | [@Huy05, Exercise 3.1.13] |
+| symplectic scheme (@def:calculus-symplectic) | symplectic manifold: a closed $2$-form is a $2$-form with $d\omega=0$ (@rmk:calculus-symplectic-classical) | [@Huy05, Exercise 3.1.13] |
 | Kähler scheme (@def:calculus-kahler) | Kähler manifold | [@Huy05, Definition 3.1.6] |
 
 The curvature of [@Car92, Chapter 4, Definition 2.1] is $-R_\nabla$.

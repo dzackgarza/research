@@ -35,7 +35,7 @@ and $g_1\colon E\to E^\vee$ is injective (@prop:calculus-metric-perfect).
 ## Kähler schemes {#sec-calculus-kahler-definition}
 
 ::: {.definition #def:calculus-kahler title="Kähler schemes" defines="almost Kähler scheme; Kähler scheme"}
-An almost Hermitian scheme $(X,h,J)$ (@def:calculus-almost-hermitian) is an *almost Kähler scheme* if the associated Kähler form $\omega$ (@rmk:calculus-hermitian-riemannian-symplectic) is closed, i.e. $d\omega=0$, and thus $\omega$ is a symplectic form on $X$ (@def:calculus-symplectic).
+An almost Hermitian scheme $(X,h,J)$ (@def:calculus-almost-hermitian) is an *almost Kähler scheme* if the associated Kähler form $\omega$ (@rmk:calculus-hermitian-riemannian-symplectic) is closed, i.e. $d\omega=0$, and thus $\omega$ is a symplectic form on $X$ (@def:calculus-symplectic, @rmk:calculus-symplectic-classical).
 
 An almost Hermitian scheme is a *Kähler scheme* if any of the following equivalent conditions hold:
 

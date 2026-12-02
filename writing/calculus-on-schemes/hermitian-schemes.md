@@ -142,19 +142,43 @@ Let $(E,\bar\partial_E)$ be a holomorphic vector bundle with Hermitian metric $h
 Let $(X,J)$ be an almost complex scheme (@def:calculus-module-complex-structure). A *Hermitian metric on $X$* is a Hermitian metric $h$ (@def:calculus-hermitian-metric) on the $\mathcal O_{X_{\mathbb C}}$-module $E=\mathcal T^{1,0}_{X_{\mathbb C}}$ (@rmk:calculus-types). The triple $(X,h,J)$ is an *almost Hermitian scheme*, and if $J$ is integrable (@def:calculus-integrable), we say $X$ is a *Hermitian scheme*.
 :::
 
-::: {.definition #def:calculus-symplectic title="Symplectic forms and symplectic schemes" defines="symplectic form on an $\mathcal O_X$-module; symplectic form on a scheme; symplectic scheme"}
+::: {.definition #def:calculus-symplectic title="Symplectic forms and symplectic schemes" defines="symplectic form on an $\mathcal O_X$-module; closed $2$-form on a scheme; underlying $2$-form; symplectic form on a scheme; symplectic scheme"}
 Let $E$ be an $\mathcal O_X$-module. A *symplectic form* on $E$ is a skew-symmetric bilinear form
 $$
 \omega\in\operatorname{Hom}_{\mathcal O_X}(E\wedge E,\mathcal O_X)
 $$
 which induces a nondegenerate form on the fiber $E(x)$ for all closed points $x\in X$, as in @def:calculus-metric-module.
 
-A *symplectic form on $X$* is a $2$-form $\omega\in\Omega^2_X$ (@def:calculus-de-rham) such that
+A *closed $2$-form on $X$* is a class
+$$
+\omega\in H^2(X,\sigma_{\geq2}\Omega^\bullet_X),
+$$
+where $\sigma_{\geq2}\Omega^\bullet_X$ is the truncation $\Omega^2_X\xrightarrow{d}\Omega^3_X\xrightarrow{d}\cdots$ of the de Rham complex (@def:calculus-de-rham), with $\Omega^2_X$ in degree $2$ [@stacks-0FM8, Definition 50.7.1]. The *underlying $2$-form* of $\omega$ is its image under the map
+$$
+H^2(X,\sigma_{\geq2}\Omega^\bullet_X)\to H^0(X,\Omega^2_X)
+$$
+induced by the quotient $\sigma_{\geq2}\Omega^\bullet_X\to\Omega^2_X[-2]$ by $\sigma_{\geq3}\Omega^\bullet_X$.
 
-1. $\omega$ is closed, i.e. $d\omega=0$, and
-2. $\omega$ is nondegenerate, i.e. the map $\omega_1\colon\mathcal T_X\to\Omega_X$, $v\mapsto\omega(v,-)$, is an isomorphism (@def:isomorphism-of-objects).
+A *symplectic form on $X$* is a closed $2$-form $\omega$ on $X$ whose underlying $2$-form is nondegenerate: the map $\omega_1\colon\mathcal T_X\to\Omega_X$, $v\mapsto\omega(v,-)$, is an isomorphism (@def:isomorphism-of-objects). Then $(X,\omega)$ is a *symplectic scheme*. This is the case $n=0$ of an $n$-shifted symplectic structure [@PTVV11, Definition 1.18]; the classical form of the definition is in @rmk:calculus-symplectic-classical.
+:::
 
-Then $(X,\omega)$ is a *symplectic scheme*. Condition (2) holds if and only if $\omega$ is a symplectic form on $\mathcal T_X$ (@prop:calculus-metric-perfect). On a smooth manifold this is the symplectic form of [@Huy05, Exercise 3.1.13].
+::: {.remark #rmk:calculus-symplectic-classical title="Closed $2$-forms, the condition $d\omega=0$, and shifted symplectic structures"}
+The complex $\sigma_{\geq2}\Omega^\bullet_X$ is zero in degrees less than $2$, and its cohomology sheaf in degree $2$ is $\Omega^{2,cl}_X:=\ker(d\colon\Omega^2_X\to\Omega^3_X)$. Hence
+$$
+H^2(X,\sigma_{\geq2}\Omega^\bullet_X)=H^0(X,\Omega^{2,cl}_X),
+$$
+and the map to the underlying $2$-form is the inclusion of the $2$-forms $\omega\in\Omega^2_X$ with $d\omega=0$. A symplectic form on $X$ (@def:calculus-symplectic) is thus a $2$-form $\omega$ such that
+
+1. $d\omega=0$, and
+2. $\omega_1\colon\mathcal T_X\to\Omega_X$ is an isomorphism.
+
+Condition (2) holds if and only if $\omega$ is a symplectic form on the $\mathcal O_X$-module $\mathcal T_X$ (@prop:calculus-metric-perfect). For a smooth scheme this is the symplectic form of [@PTVV11, Introduction], and for a smooth manifold it is the symplectic form of [@Huy05, Exercise 3.1.13].
+
+The definition is stated with $\sigma_{\geq2}\Omega^\bullet_X$ because this is the form that generalizes. Let $k$ be a noetherian ring of residual characteristic zero, let $F$ be a derived Artin stack that is locally of finite presentation over $k$, and let $n\in\mathbb Z$. There is a space $\mathcal A^{2,cl}(F,n)$ of closed $2$-forms of degree $n$ on $F$, with a map to the space $\mathcal A^2(F,n)$ of $2$-forms of degree $n$ [@PTVV11, Definitions 1.8 and 1.12]. For $F=\operatorname{Spec}A$ affine, the homotopy fiber of this map at a $2$-form is its space of keys [@PTVV11, Definition 1.10]. The map is in general not the inclusion of a union of connected components, so a closed $2$-form is a $2$-form together with a key, and "closed" is not a property of a $2$-form. An *$n$-shifted symplectic structure* on $F$ is a closed $2$-form of degree $n$ whose underlying $2$-form induces an isomorphism $T_F\to L_F[n]$ from the dual of the cotangent complex $L_F$ to its shift [@PTVV11, Definition 1.18]. For a smooth scheme $X$ over $k$,
+$$
+\mathcal A^{2,cl}(X,n)\simeq|R\Gamma(X,\Omega^{\geq2}_{X/k})[n]|,
+$$
+with $\Omega^2_{X/k}$ in degree $0$. So $\mathcal A^{2,cl}(X,0)$ is the discrete set $H^0(X,\Omega^{2,cl}_{X/k})$, the key of a $2$-form with $d\omega=0$ is unique, and $X$ has no $n$-shifted symplectic structure for $n\neq0$ [@PTVV11, §1.2, "Smooth schemes", and Introduction].
 :::
 
 ::: {.remark #rmk:calculus-hermitian-riemannian-symplectic title="The Riemannian metric and the Kähler form of an almost Hermitian scheme" defines="Kähler form; $\omega$ of an almost Hermitian scheme"}
@@ -172,7 +196,7 @@ g=\operatorname{Re}(h)=\tfrac12(h+\overline h),\qquad\omega=-\operatorname{Im}(h
 $$
 and all of $g,\omega,h$ are compatible with $J$. Thus this determines an almost Hermitian scheme $(X,h,J)$ (@def:calculus-almost-hermitian): under $\eta\colon(\mathcal T_X,J)\to\mathcal T^{1,0}_{X_{\mathbb C}}$ (@rmk:calculus-eigensheaves), $h$ is a Hermitian metric on $\mathcal T^{1,0}_{X_{\mathbb C}}$, twice the metric of @prop:calculus-hermitian-complexification.
 
-Conversely, given an almost Hermitian scheme $(X,h,J)$, write $h(u,v):=h(\eta(u)\otimes\overline{\eta(v)})$ for $u,v\in\mathcal T_X$. One can define a compatible Riemannian metric $g=\operatorname{Re}(h)$ and a compatible nondegenerate $(1,1)$-form $\omega=-\operatorname{Im}(h)$. Thus $(X,h,J)$ gives rise to a Riemannian scheme $(X,g)$ with Levi-Civita connection $\nabla_{LC}$ (@thm:calculus-levi-civita), as well as a symplectic form $\omega$ on $\mathcal T_X$. The pair $(X,\omega)$ is a symplectic scheme (@def:calculus-symplectic) if and only if $d\omega=0$, that is, if and only if $(X,h,J)$ is almost Kähler (@def:calculus-kahler).
+Conversely, given an almost Hermitian scheme $(X,h,J)$, write $h(u,v):=h(\eta(u)\otimes\overline{\eta(v)})$ for $u,v\in\mathcal T_X$. One can define a compatible Riemannian metric $g=\operatorname{Re}(h)$ and a compatible nondegenerate $(1,1)$-form $\omega=-\operatorname{Im}(h)$. Thus $(X,h,J)$ gives rise to a Riemannian scheme $(X,g)$ with Levi-Civita connection $\nabla_{LC}$ (@thm:calculus-levi-civita), as well as a symplectic form $\omega$ on $\mathcal T_X$. The pair $(X,\omega)$ is a symplectic scheme (@def:calculus-symplectic) if and only if $d\omega=0$ (@rmk:calculus-symplectic-classical), that is, if and only if $(X,h,J)$ is almost Kähler (@def:calculus-kahler).
 
 Finally, any almost complex scheme $(X,J)$ with a positive definite symmetric Riemannian metric $g$ admits a metric $\tilde g$ which is compatible with $J$ by averaging:
 $$
