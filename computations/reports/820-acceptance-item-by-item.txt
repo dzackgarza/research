@@ -44,3 +44,5 @@ Remaining original mathematical acceptance items: NONE.
 Scope boundaries, not residual acceptance items: the larger fibrewise essential-image problem and all separate global Coble moduli questions remain open. They are not claimed as consequences of this local result. No issue comment is being used as a replacement for proof.
 
 Checks not run: no executable test, documentation checker, or render, because this mathematical-prose assignment did not authorize them. Direct arithmetic recomputation and two independent model checks were completed and recorded.
+
+Separate review limitation: the two terminology-only Ultramath runs smx6j5txb and smx6j8n7x ended without submissions, so no independent terminology verdict is claimed. The priming file's symlink target was absent in this VM. This is disclosed as a verification limitation, not converted into a finding or a pass.

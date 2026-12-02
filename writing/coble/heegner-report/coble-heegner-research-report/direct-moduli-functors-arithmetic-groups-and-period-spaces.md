@@ -49,7 +49,7 @@ Let $\mathfrak{Res}_2$ be the fppf stackification of the groupoid whose objects 
 $$
 \mathcal C_2\longleftarrow\mathfrak{Res}_2\longrightarrow\mathcal V_2.
 $$
-Existence of an object above either prescribed endpoint is not built into the endpoint's definition. It is the relative semiampleness, descent and simultaneous-resolution question of @qst:coble-relative-degree-two-polarization and @prob:cover-singular-equivalence.
+Here $\mu$ contracts the entire noncrepant anti-bicanonical boundary; any other components it contracts are crepant ADE configurations, retained separately by @thm:coble-log-enriques-resolution. Existence of an object above either prescribed endpoint is not built into the endpoint's definition. It is the relative semiampleness, descent and simultaneous-resolution question of @qst:coble-relative-degree-two-polarization and @prob:cover-singular-equivalence. The global relation $\omega_{Z_b}^{[2]}\simeq\mathcal O_{Z_b}$ remains essential even after the local singularity types are imposed.
 :::
 
 ::: {.problem #prob:cover-singular-equivalence title="The resolved-cover and contracted-pair comparison in families"}

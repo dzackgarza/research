@@ -45,9 +45,13 @@ Let $f: X \to Y$ be a double cover of a normal surface $Y$, branched over a redu
 The classification of such double covers can be organized according to the possible configurations of the boundary divisor $D$:
 
 - **Case I:** $D = \varnothing$ (empty boundary).
-  Here $C = \varnothing$, so $f$ is étale and $X$ is an étale double cover of $Y$.
-  If $Y$ is canonical (e.g., a log Enriques surface or a K3 surface with isolated singularities), then $X$ is canonical as well.
-  In particular, when the étale cover is nontrivial (i.e., $Y$ is an Enriques surface and $X$ is its K3 canonical cover), the involution on $X$ acts freely outside finitely many points; the fixed locus is empty, and the singularities of $Y$ lift to corresponding canonical singularities on $X$.
+  If the double cover is explicitly assumed to be étale, then it has $C = \varnothing$ and no fixed points. If $Y$ is canonical, then $X$ is canonical as well. In particular, an Enriques surface $Y$ has its canonical K3 cover $X$, whose covering involution is fixed-point free.
+
+  Empty $D$ alone does **not** imply that a finite double cover is étale. At a $1/4(1,1)$ point $Y=\mathbb A^2_{u,v}/\mu_4$, the index-one canonical cover is
+  $$
+  \mathbb A^2/\mu_2\longrightarrow\mathbb A^2/\mu_4,
+  $$
+  with invariant ring $\mathbb C[u^2,uv,v^2]\cong\mathbb C[a,b,c]/(ac-b^2)$. The cover is an $A_1$ point. The residual involution $(a,b,c)\mapsto(-a,-b,-c)$ fixes its vertex and acts freely elsewhere. Thus this cover has no divisorial branch locus and $D=\varnothing$, yet it is quasi-étale rather than étale, and its singularity is again $A_1$.
 
 - **Case II:** $D = f^{-1}(C)_{\text{red}}$ is a union of one or two smooth (not necessarily connected) elliptic curves.
   Here, $C \subset Y$ is a union of smooth elliptic curves, and the ramification is transverse and reduced.
@@ -60,8 +64,7 @@ The classification of such double covers can be organized according to the possi
   The pair $(X, D)$ is strictly log canonical: the discrepancies at components of $D$ are zero and at singularities of $D$ (nodes), the log canonical threshold is one.
   Such arrangements correspond to semi-stable or boundary components in KSBA moduli, and the dual graphs of $D$ reflect the intersection types classified in stable limits.
 
-In all cases, the log canonical pair $(X, D)$ is uniquely determined (up to isomorphism) by the branch data $(Y, C)$, and the configuration of $D$ (empty, elliptic, or rational cycle/fork) determines both the geometric and singularity-theoretic type of the double cover and its place in the compactified moduli space.
-These are boundary strata in the KSBA or generalized stable pair compactification, determined by admissibility of $(Y, C, B)$ by @AT17. At a general point of $B$, if $Y$ is smooth, the covering $\pi$ yields ordinary double points (type $A_1$) on the ramified locus of $X$.
+The log canonical pair $(X, D)$ is determined up to isomorphism by the branch data $(Y, C)$ in the ADE setting above. Its local configuration describes only the double cover: it does not, by itself, identify a stable limit or a stratum of a moduli space. The boundary strata of the KSBA or generalized stable pair compactification require the additional admissibility, polarization, ramification, and gluing data of the stable-pair problem. At a general point of $B$, if $Y$ is smooth, the covering $\pi$ yields ordinary double points (type $A_1$) on the ramified locus of $X$.
 More generally, at points of transverse intersection $p \in B \cap C$, the local equation near $p$ can be written as $u^2 = f(x, y)$ where $f$ defines the local analytic germ of $B$, and the preimage in $X$ typically acquires a singularity of type $A_n$, reflecting the connection with the minimal resolution data of Du Val singularities.
 
 Along the boundary, the intersection behavior is controlled by the combinatorics of the dual graph.

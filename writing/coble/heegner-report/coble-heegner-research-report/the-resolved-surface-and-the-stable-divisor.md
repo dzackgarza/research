@@ -141,7 +141,7 @@ K_{\wV}
  =\mu^*K_{V^\sharp}-\frac12C.
 \]
 
-Consequently $K_{V^\sharp}\sim_{\bQ}0$.
+Consequently $2K_{V^\sharp}\sim0$, with exact global canonical index two. This uses contraction of the entire anti-bicanonical curve $C$, not merely the local $1/4(1,1)$ type. In particular $\wV$ is a terminal Coble surface whose full boundary is $\mu$-exceptional; contracting only part of a boundary in general gives a different canonical class relation.
 
 Let $R^\sharp=\mu_*R_{\wV}$.
 Then

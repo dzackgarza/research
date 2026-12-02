@@ -29,6 +29,7 @@ The cyclic quotient singularity
 
 has quotient group of order $4$ and canonical index $2$.
 Its canonical index-one cover is the $A_1$-singularity $\bA^2/\{\pm1\}$, not the smooth plane.
+The index-one map $\bA^2/\{\pm1\}\to\bA^2/\mu_4$ has residual involution $(u,v)\mapsto(iu,iv)$; on $A_1=\{ac-b^2=0\}$ with $(a,b,c)=(u^2,uv,v^2)$ this is $(a,b,c)\mapsto(-a,-b,-c)$, fixing the vertex and acting freely elsewhere. It is quasi-étale, not étale, despite having no divisorial branch locus.
 The smooth plane is the canonical degree-$4$ quasi-\'etale cover.
 
 A normal surface is $R_1$ and $S_2$.
@@ -65,7 +66,7 @@ on the classical one-node locus.
 :::
 
 The smooth one-boundary Coble class and the classical locus are distinct: in the terminology of @rmk:coble-class-smooth-antinbicanonical, the latter consists of those surfaces admitting a plane presentation by ten distinct nodes. That additional condition is not part of the preceding singular-quotient definition.
-The singular quotient is the natural $K$-trivial object for the small-coefficient KSBA problem.
+On the specified one-node locus, the curve $C$ of @sec-anti-bicanonical is the entire unique anti-bicanonical divisor of $\wV$, so $\mu^*(2K_{V^\sharp})=2K_{\wV}+C\sim0$. The singular quotient is therefore numerically $K$-trivial, with $2K_{V^\sharp}\sim0$ by @thm:coble-log-enriques-resolution; it is not asserted that every surface with this local singularity satisfies that global relation. The singular quotient and its resolved cover are distinct objects.
 
 ## Polarizations {#sec-polarization-terminology}
 
