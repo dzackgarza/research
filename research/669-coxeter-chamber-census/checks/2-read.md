@@ -1,0 +1,13 @@
+# Reading of the m3 chamber proof (kind: model)
+
+Scope: the exact report in `checks/claim.md`, not its summary. Objects, quantifiers and exclusions agree with `problem.md`: the unpolarized 9-wall chamber, not stable pairs, not four degree-two cusp representatives, and not the generalized marked semifan.
+
+- The source input is checked. AN06 `an06/pics/c-p83-10.eps` draws seven black chain vertices, a black spur at the third, and a double bond to a white final vertex. The source text's Theorem 3.1.1 and Table 1 row N=10 specify elliptic type and $(r,a,\delta)=(9,9,1)$. AEGS Definition 5.1, as quoted in the current book, distinguishes isotropic Type II rays from elliptic-subdiagram Type III cones. No stronger literature inference is used.
+- The integral model has Gram form $\operatorname{diag}(2,-2,\ldots,-2)$. Direct substitution gives $v_j.r_i=0$ for $i\ne j$ and $v_j.r_j=2$ for all nine $j$, with the stated squares. These vectors genuinely lie in the integral lattice.
+- The affine deletion is explicitly $r_0+r_2+2(r_3+\cdots+r_8)=v_1$; it is positive, null, and orthogonal to its eight constituent roots. Its exact Gram inertia is independently checked below. The other eight deletions are negative definite. The simplex/finite-covolume argument then checks every ideal vertex rather than sampling it.
+- All proper subsets other than the affine one sit inside a negative-definite eight-subset: with at most seven elements, of the at least two omitted roots at most one extends the subset to the unique affine set. This covers every subdiagram, including the empty one.
+- The adjacent boundary lattice proof is integral: if $v_1=H_0-E_1$, orthogonality is precisely $a=b_1$, hence $v_1^\perp=\mathbb Zv_1\oplus\mathbb Z E_2\oplus\cdots\oplus\mathbb Z E_8$ and the quotient has Gram $-2I_7$.
+- The asserted diagram has no nontrivial automorphism: the unique white vertex, its double-bond neighbour, the remaining chain, and the spur successively pin every node. The inference to one incident one-cusp uses the current volume's independent `ex:coble-cusp-parabolic`/one-cusp assertion, not a stable-pair classification.
+- The Type III number is $2^9-2=510$: remove only the full hyperbolic diagram and the unique affine subset; the cardinality distribution follows binomially. The Type II conclusion is one, not nine, and explicitly contradicts `thm:coble-cusp-chamber`'s phrase "the nine one-node deletions".
+
+No logical gap was found in the claimed Coxeter-cone theorem. It is a counterexample to the nine-Type-II assertion, not to stable-pair classification, which the report expressly leaves unresolved.
