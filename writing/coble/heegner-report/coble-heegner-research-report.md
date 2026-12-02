@@ -2445,9 +2445,10 @@ Over the stack-theoretic normalization of the Heegner component, there is a univ
 The restriction of the AEGS stable pair to the generic Heegner point is precisely $(V^\sharp,\epsilon R^\sharp)$ of @sec-canonical-contraction, with the same universal divisor.
 :::
 
-::: {.problem #prob:A4 title="A4. Generic reconstruction lemma"}
-A general stable Coble pair recovers its canonical K3 cover, the distinguished $A_1$ point, the degree-$4$ class, the del Pezzo lattice isometry, and the Heegner period point; the del Pezzo slot is recovered as a lattice isometry, at least for the representative carried by the two isotropic summands, which no automorphism realizes (@cor:no-del-pezzo-involution-coble-cover); whether another admissible choice is geometric is open.
-Consequently the restricted finite map is generically injective.
+::: {.problem #prob:A4 title="A4. Generic reconstruction and its family-level extension"}
+On the common dense locus of contracted degree-two pairs $(Z,\eps\bar W)$, the pair recovers its minimal resolution $S$, exceptional curve $C$, strict transform $W$, and numerical class $h$ from $2h=W-K_S$; this is @cor:coble-degree-two-ksba-normalization. The canonical-cover root gerbe must be retained when comparing groupoids, rather than declaring a unique cover object over an arbitrary base.
+
+For the independently specified auxiliary direct functors, prove that the cover, auxiliary involution, divisor and contraction data are recovered on the asserted locus, and determine their isomorphism sheaves and exact essential images (@prob:projective-coverage and @prob:cover-singular-equivalence). The reflected three-label comparison supplies the geometric auxiliary involution on its stated domain; the unreflected cohomological representative excluded in @cor:no-del-pezzo-involution-coble-cover is a different choice and is not a general obstruction. Prove the resulting generic reconstruction and its compatibility in families with the fixed functors. The finite birational coarse comparison already proved for the contracted closure is an input, not the stack-level reconstruction theorem.
 :::
 
 ::: {.problem #prob:A5 title="A5. Arithmetic cusp-lifting theorem"}

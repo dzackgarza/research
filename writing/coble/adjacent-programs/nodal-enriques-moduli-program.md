@@ -129,6 +129,27 @@ The lattice $E_8$ is unimodular, so the dual lattice of $E_8(2)$ is $\tfrac12 E_
 The class of $h/4$ has order $4$, so $A^\sharp_{T_{\Nod}}$ is not isomorphic to $(\ZZ/2\ZZ)^a$ for any $a$.
 :::
 
+::: {.proposition #prop:nodal-two-elementary-arithmetic-model title="A two-elementary model of the full nodal arithmetic quotient"}
+
+Put
+$$
+N=\langle4\rangle\perp U\perp E_8(2),\qquad
+N'=\langle2\rangle\perp U(2)\perp E_8.
+$$
+After the rational identification and positive rescaling in [@DK13, Theorem 6.2], their full orthogonal groups have the same action on the period domain. Consequently their full arithmetic quotients, and the orbits of rational isotropic lines, planes and incidence flags, are identified. Here $A_N\cong\ZZ/4\oplus(\ZZ/2)^8$, whereas $A_{N'}\cong(\ZZ/2)^3$; the lattices are not integrally isometric.
+:::
+
+::: {.proof}
+In the common rational space write
+$$
+K=N'(1/2)=\langle1\rangle\perp U\perp E_8(1/2).
+$$
+Then $K^\vee=\langle1\rangle\perp U\perp E_8(2)$ and its even-norm sublattice is $N$. Thus every isometry of $K$ preserves $N$. Conversely $N^\vee=\langle1/4\rangle\perp U\perp E_8(1/2)$, and $K/N$ consists exactly of the classes of integral discriminant norm: the $\ZZ/4$ generator has norm $1/4$, while the $E_8(2)$ discriminant norms are integral. This characterizes $K$ intrinsically inside $N^\vee$, so every isometry of $N$ preserves $K$. Therefore $\Orth(N)=\Orth(K)$ in the common rational space. Scaling $K$ by two gives $N'$ and changes neither its isometries nor its isotropic subspaces or period domain. The same group therefore has the same orbits and incidence on the common rational isotropic subspaces. Primitive integral representatives are recovered separately by intersecting those subspaces with $N$ and $N'$.
+:::
+
+This supplies an arithmetic method for the full-group nodal quotient. For a smaller monodromy or marking subgroup, transport that specified subgroup and its stabilizers through the rational identification; full-group orbit counts cannot replace them. The arithmetic isomorphism is not a comparison of nodal family stacks, polarization chambers, hyperplane arrangements or KSBA compactifications. Those are the remaining questions @qst:nodal-family-period-comparison, @qst:nodal-cusp-incidence and @qst:nodal-ksba-comparison.
+
+
 ## Known results on nodal Enriques surfaces
 
 ::: {.proposition #prop:nodal-enriques-known-results title="Automorphisms, Reye congruences, derived categories and rationality"}

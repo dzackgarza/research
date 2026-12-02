@@ -41,12 +41,23 @@ Then $\Aut(S)$ is isomorphic to a subgroup of finite index (@def:index) in $\Ort
 For a general such sextic, this subgroup is isomorphic to the congruence subgroup of level $2$ of $\Orth(M_S)/\theset{\pm1}$, and $\Orth(M_S)/\theset{\pm1}$ is isomorphic to the Weyl group (@def:weyl-group) $W(E_{10})$ [@DZ99, Introduction].
 :::
 
-::: {.proposition #prop:coble-negative-curves-finite title="Finiteness of negative curves modulo automorphisms"}
+::: {.proposition #prop:coble-negative-curves-finite title="Negative-curve orbits on complex Coble surfaces of K3 type"}
 
-Let $S$ be the blowup of $\PP^2$ at the ten nodes of an irreducible plane sextic.
-Then the set of smooth rational curves on $S$ with negative self-intersection is finite modulo $\Aut(S)$.
-This finiteness fails for a general blowup of $\PP^2$ at $9$ or more points [@DZ99, Introduction].
+Let $S$ be a smooth projective complex Coble surface and let $D\in|-2K_S|$ be reduced. There are finitely many $\Aut(S,D)$-orbits of irreducible curves of negative self-intersection, hence finitely many $\Aut(S)$-orbits. This includes nonterminal K3-type Coble surfaces and the classical ten-nodal-sextic surfaces.
 :::
+
+::: {.proof}
+By [@DZ99, Lemmas 1.4 and 6.2], $D$ has simple normal crossings and existence of a reduced such $D$ is the K3-type condition. Thus $(S,D/2)$ is a projective klt Calabi--Yau pair. Totaro's [Theorem 4.1](https://www.math.ucla.edu/~totaro/papers/public_html/cone.pdf#page=8) gives finitely many $\Aut(S,D)$-orbits of faces of its effective nef cone corresponding to birational contractions.
+
+Every negative irreducible curve $C$ determines such a face and is recoverable from it. Indeed, choose an effective very ample divisor $H$ and put
+$$
+L=H+\frac{H\cdot C}{-C^2}C.
+$$
+Then $L\cdot C=0$, $L\cdot C'>0$ for every other irreducible curve $C'$, and
+$L^2=H^2+(H\cdot C)^2/(-C^2)>0$. Hence $L$ is a nef effective rational divisor. Totaro's Lemma 3.2 makes it semiample. After clearing denominators and Stein factorization it defines a birational contraction whose unique contracted curve is $C$. The face is $\operatorname{Nef}^e(S)\cap C^\perp$. An automorphism taking this face to the analogous face for $C'$ takes its unique contracted curve to $C'$. The assignment is consequently injective on orbits. Totaro's finiteness proves the claim.
+:::
+
+The hypothesis cannot be dropped: [@DZ99, Example 6.10] constructs a minimal Coble surface of Halphen type with infinitely many automorphism orbits of $(-1)$-curves. The rational-type question below concerns finiteness of the curves themselves, a different property from finiteness of their orbits.
 
 ::: {.question #qst:coble-negative-curves-finite title="Rational surfaces with finitely many negative curves modulo automorphisms"}
 
@@ -102,9 +113,19 @@ So its orthogonal complement has rank $10$ and signature $(1,9)$.
 
 :::
 
-::: {.question #qst:coble-mukai-naturality title="Is the Coble--Mukai lattice the natural home for the group action?"}
+::: {.question #qst:coble-mukai-naturality title="Coble--Mukai representations and the boundary embedding"}
 
-On the one-boundary locus, compare transport on the Coble--Mukai lattices $\CM(S)$ of the universal quotient-surface family over $\mathcal K^{\mathrm{an}}$ with transport on the invariant K3 lattices $S_{\Co}$. How are these representations related to the integral anti-invariant representation on $T_{\Co}$, whose image is $\Gamma_{\Co}$ (@def:gamma-co-groups(1))? Determine whether either representation factors through $\Gamma_{\Co}$, and which lattice gives the natural action for the Coble geometry.
+For a complex terminal K3-type Coble surface $S$ with boundary classes $\beta_1,\ldots,\beta_n$, fix
+$$
+P=\Pic(S),\qquad
+\widetilde P=P+\sum_i\ZZ\,\beta_i/2,\qquad
+M=\CM(S)=\widetilde P\cap\langle\beta_1,\ldots,\beta_n\rangle_{\QQ}^{\perp}.
+$$
+By @prop:coble-mukai-lattice, $M\cong E_{10}$ for every $n$; its rank is ten and its discriminant group is zero. The former proposed rank $11-n$ and an odd-primary discriminant of $M$ are therefore not obstructions for this problem.
+
+Define $G_{\rm lab}(P,\beta)$ to be the image in $\Orth(M)$ of the isometries of $P$ fixing every $\beta_i$, and define $G_{\rm perm}(P,\beta)$ using isometries permuting the set of boundary classes. Determine these images from the actual embedding of $P$ in $\widetilde P_{\QQ}$ and its finite gluing data. Compare them with $\Orth(M)$ and with the image of $\Aut(S)$; for labelled boundaries use the corresponding boundary-preserving automorphism group. In particular, an abstract isometry of $M$ need not extend to $P$ preserving its boundary data, and an extendable lattice isometry need not be induced by a surface automorphism.
+
+For every connected family problem fixed in @qst:coble-n-moduli-comparison, construct the Coble--Mukai local system and its transport representation. On a common cover retaining the K3 cover and its involution, compare the coupled representations on $M$, the invariant K3 lattice, and its orthogonal complement. For two representations of the same stack fundamental group, a proposed factorization through the image of the other must establish the corresponding containment of kernels. Determine these kernels, images and forgetting maps separately for labelled and unlabelled boundaries and for each polarized enhancement. This retains both the one-boundary comparison with @def:gamma-co-groups and the original higher-boundary comparison; it does not identify automorphisms of one surface with universal monodromy.
 :::
 
 The Coble surfaces with finite automorphism group are classified, in nine isomorphism classes in characteristic $p\neq2$, by their dual graph of effective irreducible roots: [Coble surfaces with finite automorphism group](#sec-coble-finite-automorphism).

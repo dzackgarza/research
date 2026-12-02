@@ -2800,18 +2800,49 @@ Use the full marked spaces of @thm:coble-atlas and the corrected ample invariant
 For (1), use @thm:coble-torelli-for-pairs and the universal property of the finite quotient; the cited DK13 proposition has precisely the classical hypothesis. For (2), restrict local Torelli to the period preimage and then to the open $\rho$-marked locus, as in @rmk:marked-coble-covers-after-huybrechts; the ample identification is @prop:coble-quotient-presentation(2). For (3), the arithmetic mirror description is the paragraph after [@DK13, Proposition 3.2], while the two stated boundary theorems give the actual geometric comparison. For (4), the two cited image theorems prove necessity and realization on their exact loci. Strong Torelli [@AEH24, Theorem 2.1] identifies cone-preserving Hodge isometries with unique isomorphisms. Commutation on cohomology implies commutation with the involution by faithfulness of the K3 cohomology action, so these isomorphisms descend to the quotient surfaces. Preserving $\tilde h$ is equivalent to preserving the chosen quotient class by @prop:coble-relative-picard-cohomology(1). The arithmetic stabilizer can differ from this actual automorphism group: @thm:coble-chamber-stack-presentations exhibits infinite unpolarized inertia and a nontrivial degree-two inertia kernel.
 :::
 
-::: {.lemma #lem:coble-deformations-are-not-all-of-Def-S title="The equivariant deformations are the Coble directions, and not all of them"}
-Let $\iota\colon X\to S=X/\iota$ be the Coble cover, with $X$ a $\mathrm{K3}$ surface and $S=\Bl_{10}\PP^2$. Then:
-
-1. $h^1(X,\Theta_X)=20$ and its $\iota$-invariant part is $9$-dimensional. Under the identification $\Theta_X\iso\Omega^1_X$ by contraction with the holomorphic $2$-form, which anti-commutes with $\iota$ because $\iota^*\omega=-\omega$, the eigenspaces are exchanged, so $H^1(X,\Theta_X)^{\iota}\iso H^{1,1}(X)^{-}=\Pi^{\perp}\intersect\qty(T_\Co\otimes\RR)$, of dimension $\rank T_\Co-2=9$.
-2. $h^1(S,\Theta_S)=12$. Riemann--Roch for the tangent bundle of a surface gives $\chi(\Theta_S)=(7K_S^2-5e(S))/6$, and $K_S^2=-1$, $e(S)=13$ give $\chi(\Theta_S)=-12$; $h^0(\Theta_S)=0$ and $h^2(\Theta_S)=h^0(\Omega^1_S\otimes K_S)^*=0$, the latter because $\Omega^1_S\otimes K_S$ pulls back to $\Omega^1_X$ under the cover, so $h^1(\Theta_S)=12$.
-3. Hence the map $H^1(X,\Theta_X)^{\iota}\to H^1(S,\Theta_S)$ induced by passing to the quotient is neither surjective nor an isomorphism (@def:isomorphism-of-objects): $9\neq12$, and the Coble locus has codimension $3$ in $\mathrm{Def}(S)=\Ext^1(\Omega^1_S,\OO_S)$.
+::: {.lemma #lem:coble-deformations-are-not-all-of-Def-S title="The smooth-boundary Coble deformation germ has codimension three"}
+Let $\pi:X\to S$ be a complex Coble K3 cover with involution $\iota$, where $S=\Bl_{10}\PP^2$ and the unique branch curve $C\in|-2K_S|$ is smooth and rational. Then
+$$
+(\pi_*\Theta_X)^\iota=\Theta_S(-\log C),\qquad
+0\to\Theta_S(-\log C)\to\Theta_S\to N_{C/S}\to0,
+\qquad N_{C/S}\simeq\OO_{\PP^1}(-4).
+$$
+The resulting cohomology sequence is
+$$
+0\to H^1(X,\Theta_X)^\iota
+ \to H^1(S,\Theta_S)
+ \to H^1(C,N_{C/S})\to0.
+$$
+Its dimensions are $9,12,3$, respectively, and both $H^2(S,\Theta_S(-\log C))$ and $H^2(S,\Theta_S)$ vanish. The forgetful map from local smooth-branch pair deformations to surface deformations has injective differential. Its image is the smooth codimension-three local locus on which the anti-bicanonical section persists; after shrinking, its zero divisor remains a smooth connected branch and $|-K|$ remains empty.
 :::
 
 ::: {.proof}
-1. $h^1(\Theta_X)=20$ for a $\mathrm{K3}$ surface; $H^2(X,\CC)=M_\CC\oplus(T_\Co)_\CC$ with $\rank M=11$, and the period plane $\Pi$ is a positive $2$-plane inside $(T_\Co)_\RR$, so $H^{1,1}(X)$ has dimension $20$ and splits as $M_\CC$ of dimension $11$ and $\Pi^{\perp}\intersect(T_\Co)_\RR$ of dimension $11-2=9$; since $\iota$ acts as $-1$ on $T_\Co$, the anti-invariant part is the second summand. The contraction $\Theta_X\iso\Omega^1_X$ sends $w$ to $\iota_w\omega$, and $\alpha_{\iota_*w}=\iota^*\iota_w\omega=-\iota_w\iota^*\omega=-\iota^*\alpha_w$ because $\iota^*\omega=-\omega$; so the invariant part of $H^1(\Theta_X)$ is the anti-invariant part of $H^{1,1}$.
-2. $\chi(\Theta_S)=(7K_S^2-5e(S))/6$ is Riemann--Roch: with $c_1(\Theta_S)=-K_S$ and $c_2(\Theta_S)=e(S)$, the Chern character and Todd class give $\chi=(K_S^2-2e(S))/2+K_S^2/2+(K_S^2+e(S))/6$, which is that expression; for $\PP^2$ it gives $8=h^0(\Theta_{\PP^2})$, so the form is right. Then $K_S^2=9-10=-1$ and $e(S)=3+10=13$ give $-12$, and the two vanishing cohomology groups (@def:group) give $h^1=12$.
-3. Passing to the quotient is compatible with base change (@def:module-base-change) for a finite group, so a family of $\mathrm{K3}$ surfaces with a fibrewise involution has a quotient family and the map exists; the dimensions of 1. and 2. give the rest, and $\mathrm{Def}(S)$ is that $\Ext^1$ by the deformation--obstruction sequence, unobstructed because $h^2(\Theta_S)=0$.
+The logarithmic tangent identity and exact sequence are [Cynk--van Straten, *Infinitesimal deformations of double covers of smooth algebraic varieties*, Math. Nachr. 279 (2006), §2, equation (2.1) and Propositions 2.1--2.2](https://arxiv.org/abs/math/0303329). The hypotheses are a smooth double cover and a smooth branch divisor, as here. In local coordinates $z^2=f$, an invariant vector field descends exactly to a derivation preserving $(f)$; such a derivation lifts equivariantly. This proves the identity without a cotangent-pullback assertion.
+
+The contraction $\Theta_X\simeq\Omega_X^1$ with the holomorphic two-form reverses the involution eigenspaces. Thus
+$$
+H^1(X,\Theta_X)^\iota\simeq H^{1,1}(X)^-
+$$
+has complex dimension $\operatorname{rank}T_\Co-2=9$. The invariant rank is eleven. Serre duality and $H^0(X,\Omega_X^1)=0$ give $H^2(X,\Theta_X)=0$. Finite pushforward and exactness of invariants in characteristic zero therefore give
+$$
+H^2(S,\Theta_S(-\log C))=0.
+$$
+Since $C^2=-4$, its normal bundle is $\OO_{\PP^1}(-4)$, with $h^0=0$, $h^1=3$ and $h^2=0$. The logarithmic long exact sequence gives the stated short exact sequence and $H^2(S,\Theta_S)=0$. It also gives $H^0(S,\Theta_S)=0$, since $H^0(\Theta_S(-\log C))=H^0(X,\Theta_X)^\iota=0$. Thus the local deformation germs of the pair and surface are unobstructed of dimensions nine and twelve. These tangent-space conclusions alone do not identify a scheme-theoretic image; we do that next.
+
+Take a smooth versal surface-deformation chart $f:\mathcal S\to B$ at $S$ and put $L=\omega_f^{-2}$. Such projective charts exist locally: $H^2(\OO_S)=0$ lifts a chosen ample line, and sufficiently positive powers and their bases of sections lift by vanishing. At the central fibre,
+$$
+h^0(L)=1,\qquad h^2(L)=h^0(3K_S)=0,\qquad
+\chi(L)=1+3K_S^2=-2,
+$$
+so $h^1(L)=3$. The perfect complex $Rf_*L$ commutes with derived base change by [Stacks Project, Tag 0B91](https://stacks.math.columbia.edu/tag/0B91). Cancel differential blocks invertible at the central point. On a neighborhood it is represented by $E^0\to E^1$ of ranks one and three, with zero central differential. Let $Z$ be the zero scheme of this differential. A section lifting the central generator is locally a generating section of $E^0$ killed by the differential, so it exists exactly on test bases factoring through $Z$.
+
+The differential of these three equations is the obstruction to lifting the branch section. The sequence
+$$
+0\to\OO_S\to\OO_S(C)\to N_{C/S}\to0
+$$
+identifies $H^1(\OO_S(C))$ with $H^1(N_{C/S})$ because $H^1(\OO_S)=H^2(\OO_S)=0$. Under this identification, the section obstruction is the normal obstruction from the logarithmic tangent sequence: restricting differences of local lifts of the section gives the Čech cocycle for lifting its local defining equations. That map is surjective by the cohomology sequence above and versality. Hence $Z$ is smooth of codimension three.
+
+On $Z$, evaluation supplies a relative effective Cartier divisor near the central fibre. The fibrewise Cartier criterion, properness and openness of smoothness retain a smooth connected branch after shrinking, while upper semicontinuity retains $h^0(-K)=0$. Conversely, in a local deformation of $(S,C)$, the line $\OO(C)\otimes\omega_f^2$ is trivial near the central fibre up to a base line: its central fibre is trivial and has no higher cohomology, so evaluation of its pushforward is an isomorphism after shrinking. Thus the local pair deformation is exactly the section-persistence locus $Z$. This is a local smooth-boundary statement; it does not identify a wider fibrewise Coble functor over arbitrary bases.
 :::
 
 ### The transfer at the level of the stacks

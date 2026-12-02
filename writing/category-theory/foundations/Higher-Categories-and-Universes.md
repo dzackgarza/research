@@ -485,7 +485,7 @@ $$
 \varnothing\amalg C\simeq C.
 $$
 For hom-objects, $[\varnothing,C]\simeq*$ for every $C$, since $\varnothing$ is initial; $[C,\varnothing]\simeq\varnothing$ whenever $C$ has a point, since evaluating a point of $[C,\varnothing]$ at a point of $C$ would give a point of $\varnothing$, and a higher category with no points is $\varnothing$; and $[\varnothing,\varnothing]\simeq*$.
-The coproduct $*\amalg*$ is neither initial nor terminal, so $\mathbf{Cat}_{\infty,\infty}$ has no zero object.
+The initial category is the empty category $\varnothing$, and the terminal category is the one-object category $*$. They are not equivalent: there is no functor $*\to\varnothing$. A zero object would be equivalent to both the initial and terminal objects, which would give such a functor. Hence $\mathbf{Cat}_{\infty,\infty}$ has no zero object.
 :::
 
 ::: {.definition #def:B01-construction title="The $B_{01}$ construction" defines="bipointed higher category; endpoint hom functor; $\Omega_{01}$; $B_{01}$"}

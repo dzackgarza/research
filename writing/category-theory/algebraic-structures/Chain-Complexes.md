@@ -97,8 +97,35 @@ Z_{n-1}(B) \arrow[r] &
 Z_{n-1}(C) & {}
 \end{tikzcd}
 
-whose rows are exact by @thm:chain-complexes-abelian and whose two ends the snake lemma of @thm:diagram-lemmas identifies as $H_n(C)$ and $H_{n-1}(A)$.
-Applying it to the translate $[n]$ gives the sequence in every degree (@def:graded-object) at once, and naturality is functoriality of the snake lemma.
+The top row is right exact, and the bottom row becomes left exact after inserting $0\to Z_{n-1}(A)$; neither is asserted short exact. To check the top middle term for modules, if $b$ maps to a boundary $d_Cc'$, lift $c'$ to $b'$ and replace $b$ by $b-d_Bb'$; it then lies in the image of $A_n$. Surjectivity at the final top term follows from degreewise surjectivity. The bottom assertion follows from left exactness of kernels applied to the degreewise exact sequence. These statements and the snake-lemma diagram hold in any abelian category, as in [@Wei94, proof of Thm. 1.3.1, pp. 13–14].
+
+The vertical kernels are $H_n(A),H_n(B),H_n(C)$ and their cokernels are $H_{n-1}(A),H_{n-1}(B),H_{n-1}(C)$. The snake lemma in its right-exact-top/left-exact-bottom form gives those six terms. For modules the connecting map sends a cycle $c$ to the class of $a$ with $f(a)=d_Bb$, where $g(b)=c$; different choices change $a$ by a boundary. Applying the construction in each degree gives the full long exact sequence, with naturality inherited from the snake lemma.
+:::
+
+::: {.definition #def:chain-homotopy-equivalence title="Chain homotopies and chain equivalences" defines="chain homotopy; chain homotopy equivalence; chain equivalence; contractible complex"}
+
+For chain maps $f,g:C\to D$, a chain homotopy from $g$ to $f$ is a family $h_n:C_n\to D_{n+1}$ with
+$$ f_n-g_n=d^D_{n+1}h_n+h_{n-1}d^C_n. $$
+A *chain equivalence* means a chain homotopy equivalence: a chain map $f$ admitting a chain map $g$ in the reverse direction for which $gf$ and $fg$ are chain homotopic to the respective identities. A complex is *contractible* if its identity is chain homotopic to zero [@Wei94, §1.4].
+:::
+
+::: {.proposition #prop:projective-quasi-isomorphism-homotopy title="When a quasi-isomorphism is a chain equivalence"}
+Every chain homotopy equivalence is a quasi-isomorphism. Conversely, a quasi-isomorphism between bounded-below complexes of projective modules is a chain homotopy equivalence.
+:::
+
+::: {.proof}
+Homotopic maps induce the same map on homology, proving the first assertion. For the converse, the mapping cone of a quasi-isomorphism is acyclic by @def:mapping-cone and remains bounded below and degreewise projective. Every such acyclic complex $E$ is contractible: starting at its lowest degree, split
+$$0\to Z_n(E)\to E_n\to Z_{n-1}(E)\to0$$
+inductively. The first cycle module is projective; each succeeding one is a direct summand of a projective module. In the resulting coordinates $E_n=Z_n(E)\oplus Z_{n-1}(E)$ the differential is $(x,y)\mapsto(y,0)$, and $(x,y)\mapsto(0,x)$ is a contracting homotopy. For the sign convention of @def:mapping-cone, the negative of the upper-right block of a contracting homotopy of $\cone(f)$ is a chain map $g:D\to C$; the two diagonal equations in $dh+hd=1$ say $gf\simeq1_C$ and $fg\simeq1_D$. Thus $f$ is a chain equivalence.
+:::
+
+::: {.example #ex:acyclic-noncontractible-complex title="A quasi-isomorphism without a chain homotopy inverse"}
+The complex
+$$
+0\to\ZZ/2\xrightarrow{\,1\mapsto2\,}\ZZ/4
+ \xrightarrow{\ \mathrm{mod}\,2\ }\ZZ/2\to0
+$$
+is acyclic. A contracting homotopy would give a section of its final quotient map, but every homomorphism $\ZZ/2\to\ZZ/4$ has image in $\{0,2\}$ and composes with that quotient to zero. Therefore its map to the zero complex is a quasi-isomorphism but not a chain equivalence. The two-term complex $\ZZ/4\xrightarrow{2}\ZZ/4$ is not acyclic: it has $\ZZ/2$ homology at both ends.
 :::
 
 ## Translation, truncation, and the mapping cone {#sec-translation-cone}
@@ -212,7 +239,7 @@ $$
 $$
 Then $\beta\mapsto\beta^{\sharp}$ is a bijection from the bilinear forms of degree $n$ on $C$ to the chain maps (@def:chain-complexes) $C\to C^{n-*}$.
 
-The condition that $\beta^{\sharp}$ be a chain equivalence (@def:equivalence-of-objects) is the Poincaré condition of @def:poincare-complex.
+The nondegeneracy condition for this strict form is that $\beta^\sharp$ be a chain homotopy equivalence (@def:chain-homotopy-equivalence). A Poincaré complex in @def:poincare-complex additionally includes its specified symmetric or quadratic structure; the leading equivalence alone does not supply those coherence data.
 :::
 
 ::: {.proof}
@@ -233,7 +260,7 @@ $$
 $$
 that is, multiplying by $(-1)^{r-1}$, exactly when $\beta_{r-1,n-r+1}(d^Cx,y)+(-1)^{r}\beta_{r,n-r}(x,d^Cy)=0$ for all $r$, which is the condition of @def:complex-form with $p=r$ and $q=n+1-r$.
 
-A chain map $\beta^{\sharp}$ is a chain equivalence exactly when it is a quasi-isomorphism (@def:quasi-isomorphism), and under the bijection that is the condition of @def:poincare-complex.
+If $C$ is bounded and degreewise finitely generated projective, then so is $C^{n-*}$; @prop:projective-quasi-isomorphism-homotopy makes quasi-isomorphism and chain equivalence equivalent for $\beta^\sharp$. No such implication is asserted for the arbitrary module complexes in the first part of the proposition; @ex:acyclic-noncontractible-complex shows why that restriction is necessary.
 :::
 
 ::: {.proposition #prop:form-on-homology title="The induced pairing on homology"}

@@ -239,7 +239,7 @@ For $k=2$, the complement $N$ of a primitive vector of square $-4$ in $E_8$ has 
 | $D_9\oplus A_{15}$ | $A_1^2\oplus A_{15}$ |
 | $E_6\oplus D_7\oplus A_{11}$ | $E_6\oplus A_{11}$ |
 
-The direct Vinberg calculation starts from $\langle-4\rangle\oplus U\oplus E_8^2$. Its first $24$ wall diagram, redrawn in the native notes from [@Sca87, Fig. 6.3.1], is the diagram below. This *preliminary* reflection group has infinite index; Scattone adds six further roots to obtain a finite-volume chamber. The degree-four diagram is therefore not the degree-two $(19,1,1)$ diagram of @fig-k3-coxeter-19-1-1 [@Sca87, §6.3].
+The direct Vinberg calculation here concerns $\langle-4\rangle\oplus U\oplus E_8^2$. The retained native drawing below is attributed to [@Sca87, Fig. 6.3.1]; it is not a certified complete chamber. The assertion that six further roots produce a finite-volume reflection chamber cannot be used: [@AEGS25, Remark 3.15, p. 598] explicitly states that this quartic cusp lattice is nonreflective. The degree-four lattice is also distinct from both the degree-two $(19,1,1)$ cusp and the hyperelliptic $(18,2,0)$ cusp, as the rank and discriminant comparison following @prop:eighteen-two-zero-vinberg-diagram shows. The drawing records a source to reconcile; it supplies no finite-volume or completeness theorem.
 
 ::: {#fig-scattone-degree-four-preliminary .figure}
 \begin{tikzpicture}[scale=0.65,every node/.style={transform shape}]
