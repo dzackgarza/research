@@ -834,7 +834,7 @@ These are the coincidences of [@Viv14, Table 7]. The disc uses the single-node d
 
 ## Sources
 
-The homogeneous-space lists, Grassmannians, matrix models, and period-domain calculations come from the archived *Hermitian Symmetric Domains* notes formerly at `~/notes/Class_Notes/2024/Dissertation/archive/unused_sections/140_HSD.md` and `~/notes/diss/archive/unused_sections/140_HSD.md`. Their differential-geometric sections are in @sec-calculus-on-schemes. The illustrated notes at `~/notes/diss/old-notes/Ch.1 Basics/Symmetric Spaces/Hermitian symmetric domains.md`, their identical copy under `~/notes/dissertation/`, and `~/notes/diss/GROUND_TRUTH/my_enriques_notes/140_HSD.tex` supply the further period, bundle, arithmetic, and compactification constructions.
+The homogeneous-space lists, Grassmannians, matrix models, and period-domain calculations come from the archived *Hermitian Symmetric Domains* notes formerly at `~/notes/Class_Notes/2024/Dissertation/archive/unused_sections/140_HSD.md` and `~/notes/diss/archive/unused_sections/140_HSD.md`. Their differential-geometric sections are in the part that starts at @sec-calculus-differentials. The illustrated notes at `~/notes/diss/old-notes/Ch.1 Basics/Symmetric Spaces/Hermitian symmetric domains.md`, their identical copy under `~/notes/dissertation/`, and `~/notes/diss/GROUND_TRUTH/my_enriques_notes/140_HSD.tex` supply the further period, bundle, arithmetic, and compactification constructions.
 
 - [@Hel01, Chapters IV, VIII and X]: symmetric spaces, classical real forms, and classification.
 - [@Viv14, §§2–3 and Corollary 4.45]: Hermitian symmetric domains, compact duals, and tube types.
