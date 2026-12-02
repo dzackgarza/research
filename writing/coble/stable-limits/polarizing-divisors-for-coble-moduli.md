@@ -458,6 +458,32 @@ The stable pair family gives a classifying map to the proper separated KSBA spac
 
 :::
 
+::: {.proposition #prop:coble-two-pair-log-volumes title="Log divisors and volumes of the two degree-two Coble pairs"}
+
+In the setting of @prop:coble-nodal-ksba-specialization, use the same sufficiently small positive rational $\eps$ for the stable resolved pair $(S,\frac12C+\eps W)$ and the contracted stable pair $(Z,\eps\bar W)$. Then
+$$
+\mu^*(K_Z+\eps\bar W)=K_S+\frac{1+\eps}{2}C+\eps W,
+$$
+whereas $K_S+\frac12C+\eps W\sim_\QQ\eps W$. Their log canonical volumes are respectively $8\eps^2$ for the contracted pair and $7\eps^2$ for the resolved pair.
+:::
+
+::: {.proof}
+
+By @prop:coble-pair-class, $C^2=-4$, $W^2=7$ and $W\cdot C=2$. The relation $C\sim-2K_S$ gives $K_S\cdot C=2$. Both $\mu^*\bar W-W$ and $\mu^*K_Z-K_S$ are rational multiples of $C$. Intersection with $C$, using the projection formula, gives coefficient $1/2$ in each case. This proves the log-divisor formula. The log divisors are ample on their respective stable surfaces, and the square of a rational Cartier divisor is preserved by birational pullback. The two volumes are therefore
+$$
+\eps^2(W+C/2)^2=\eps^2(7+2-1)=8\eps^2,\qquad \eps^2 W^2=7\eps^2.
+$$
+:::
+
+::: {.question #qst:coble-resolved-contracted-ksba-comparison title="Compare the resolved-pair and contracted-pair KSBA compactifications"}
+
+Fix $\eps$ as in @prop:coble-two-pair-log-volumes. Let $U$ be the common dense locus of numerical degree-$2$ Coble data on which both stable-pair constructions above are defined. Let $Y_{\mathrm{res}}$ and $Y_{\mathrm{con}}$ be the normalizations of the respective reduced coarse KSBA closures of these pairs, in their own stable-pair moduli spaces (in particular with their different log volumes). Over $U$ the contraction and the minimal resolution identify the general isomorphism classes, recovering $h$ from $W\sim K_S+2h$ as in @cor:coble-degree-two-ksba-normalization. Thus there is a birational correspondence on these dense loci.
+
+Does this correspondence extend to a morphism in either direction between $Y_{\mathrm{res}}$ and $Y_{\mathrm{con}}$? Is it an isomorphism? If not, determine the exceptional loci and the normalization of its graph. For each one-parameter degeneration in $U$, compare the two stable reductions after a common finite base change: determine whether the contracted stable pair is the relative log canonical model obtained using the increased coefficient $(1+\eps)/2$ on the horizontal branch divisor of a suitable common model, and identify the effects on the normalization components and conductor. Prove that the comparison is independent of the chosen extension and modification, or give an actual counterexample. The generic pullback identity does not imply such a family statement.
+
+The normalized Heegner closure in @cor:coble-polarized-semitoroidal-closures concerns $Y_{\mathrm{con}}$. It does not identify $Y_{\mathrm{res}}$ or its semifan. This is an additional geometric comparison, distinct from the comparison of the direct singular-pair construction with the Enriques specialization in @prob:comparison-theorem. It is needed if one intends the resolved stable pairs themselves to give the modular compactification of Coble surfaces rather than only the contracted models.
+:::
+
 ::: {.corollary #cor:coble-degree-two-ksba-normalization title="Normalization of the degree-two Coble stable-pair closure"}
 
 The finite morphism in @thm:coble-degree-two-compactification(3) is birational, so the normalization of $W_\Delta$ is the normalization of $\bar\Delta$.

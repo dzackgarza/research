@@ -13,7 +13,7 @@ tags:
 
 | Unknown | Stated in |
 |:---|:---|
-| **Inverting the hyperbolic stabilization** | @sec-open-statements; sharpened by @thm:invertible-summand |
+| **Inverting the hyperbolic stabilization** | @sec-open-statements: the literal functor-existence assertion is trivial, and full faithfulness before stabilization is impossible for a stable target. The strengthened question is @qst:stable-realization-of-hyperbolic-localization. |
 | **Monoidal structures with an invertible object of nonzero Witt class** | @sec-open-statements; sharpened by @thm:invertible-summand |
 | **The discriminant construction as a functor on Poincaré complexes** | @sec-open-statements |
 | **A canonical universe for the equality predicate** | @qst:canonical-equality-universe |
@@ -26,6 +26,7 @@ tags:
 
 | Unknown | Stated in |
 |:---|:---|
+| **Exact-order finite discriminant lifts and geometric finite actions** | @qst:coble-exact-order-discriminant-lifts, @qst:coble-finite-automorphism-realization; independent of integral cusp-orbit lifting. |
 | **Isotropic lines and flags for modules with free and torsion parts** | @qst:mixed-isotropic-lines |
 | **Scissors relations for integral lattices with finite glue** | @qst:lattice-scissors-squares |
 | **The orbit count or stabilizer weight in an indefinite theta coefficient** | @qst:regularized-theta |
@@ -44,6 +45,8 @@ tags:
 
 | Unknown | Stated in |
 |:---|:---|
+| **Explicit generators of the Enriques cusp level-two kernel** | @qst:enriques-level-two-generators |
+| **Underlying Coble branch-pair moduli and relative polarization** | @prop:coble-cover-root-gerbe; @qst:coble-relative-branch-locus, @qst:coble-relative-degree-two-polarization. |
 | **A generating set of the group $\widetilde\Orth^+(T_\Co)$** | @qst:gamma-co-generators, @prob:coxeter-completeness |
 | **The forgetful degree from the sextic presentation** | The actual stack images of @def:coble-family-unpolarized(3) and @def:coble-family-degree-two are $\Gamma_\Co=\Orth^+(T_\Co)$ and $\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy. Their arithmetic forgetful map has degree $67\,456$. The particular labelled presentation has group $\Gamma_\Co(B)\subseteq\widetilde\Orth^+(T_\Co)$; its equality with the latter remains @qst:gamma-co-sign-is-realised. The moduli stack of @cor:coble-invariant-marking-monodromy has exactly the stable positive monodromy. No universal-family equivalence with the plane presentation or degree for its coarse map follows from these image statements. |
 | **Projective coverage and the moduli equivalence** | @prob:projective-coverage, @prob:cover-singular-equivalence, @prob:period-diagram |
@@ -61,6 +64,7 @@ tags:
 | Unknown | Stated in |
 |:---|:---|
 | **KSBA versus semitoroidal** | @conj:coble-ksba-semitoroidal-morphism, @rmk:ksba_semitoroidal_comparison_residual, @ex:coble-no-moduli-loss-counterexample, @ex:coble-reverse-marked-root-fails. Both marked-root boundary Torelli implications are **refuted**. The forward example has one AEGS cusp-five stable pair with permitted markings whose additional $T_\Co$-roots are $12$ and $13$, in different $\Gamma_{\Co,2}$-orbits, and $h_1^{-1}(r_{13})=h_0^{-1}(r_{12})$ proves that it is the same actual vanishing class. The reverse example has two actual Type II degenerations with the same literal $r_{12}$ decoration but different stable component types, $\widetilde C_6+\widetilde C_2$ and $\widetilde C_4+\widetilde C_4$, so identity transport in $\Gamma_{\Co,2}$ still does not imply pair isomorphism. The exact decorated orbit partition remains $\{12\},\{13,14\}$ (@prop:coble-root-orbits-cusp-five), and the three roots cut the same restricted cone (@thm:face-irrelevant-marking). The normalized arithmetic restriction and normalized stable-pair closure are unchanged (@cor:coble-polarized-semitoroidal-closures). The separate direct root-marked resolution and quotient-normal-form comparison in @prob:restricted-semifan, and #671 Target B with its direct projective construction, stable-divisor agreement and all four period-map compatibilities, remain open. |
+| **Comparison of resolved and contracted degree-two stable-pair closures** | @prop:coble-two-pair-log-volumes distinguishes the volumes; @qst:coble-resolved-contracted-ksba-comparison asks for comparison of the two actual KSBA limits. |
 | **What the local monodromy recovers about a Kulikov dual complex** | @qst:monodromy-recovery-dual-complex recovers the Type III face count and exhibits the change of a double curve’s self-intersection under a small resolution. |
 | **Attaching maps and affine structures in cellular diagrams** | @qst:cellular-attaching-diagrams |
 | **A period interpretation of the genus-two specialization poset** | @qst:genus-two-boundary-chamber |
@@ -78,6 +82,8 @@ tags:
 
 | Unknown | Stated in |
 |:---|:---|
+| **Local normality and conductor of the Enriques NL closure before normalization** | [qst:enriques-nl-closure-normality](https://github.com/dzackgarza/research/blob/main/writing/dissertation/sections/3-part-main-theorem/6-chapter/500-descent-semitor.md#qst:enriques-nl-closure-normality), with the [finite quotient criterion](https://github.com/dzackgarza/research/blob/main/writing/dissertation/sections/3-part-main-theorem/6-chapter/500-descent-semitor.md#prop:500-descent-semitor-2). |
+| **Classifying-family descent on the Enriques NL closure** | [qst:enriques-nl-classifying-descent](https://github.com/dzackgarza/research/blob/main/writing/dissertation/sections/3-part-main-theorem/6-chapter/500-descent-semitor.md#qst:enriques-nl-classifying-descent); distinguish the coarse classifying morphism from a universal family. |
 | **Descent of the semitoroidal data** | @conj:descent_semitoroidal_data_En2, @prob:restricted-semifan. The normalized arithmetic Heegner restriction itself is proved by @thm:coble-semitoroidal-normalized-closure and @cor:coble-polarized-semitoroidal-closures; the residual stable-pair constancy is separate. |
 
 : {tbl-colwidths="[35,65]"}
