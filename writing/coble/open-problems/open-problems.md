@@ -69,21 +69,21 @@ $$
 \qquad
 \mathcal C_d^{\mathrm{amp}}\longrightarrow(\mathcal C^{\mathrm{fib}})_d^{\mathrm{amp}},
 $$
-and the obstruction to a global line-bundle representative on the loci used in the constructions. Use the fixed functors of @def:coble-ample-family, including their isomorphism sheaves. The relation with the contraction-oriented degree-two problem is the correspondence
+using the fixed functors of @def:coble-ample-family, including their isomorphism sheaves. On $\mathcal C_d^{\mathrm{amp}}$ the global representative and its scalar-gerbe splitting are supplied by @thm:coble-branch-normalized-picard. Whether a class belongs to the image of an ample forgetting map is a different question; for the wider fibrewise functor a relative branch is not assumed. The relation with the contraction-oriented degree-two problem is the correspondence
 $$
 \mathcal C_d^{\mathrm{amp}}\times_{\mathcal C}\mathcal C_2,
 $$
 which retains both classes. Determine the images and fibres of its projections and their effect on automorphisms. The quasi-polarization itself cannot be the ample class by @prop:coble-relative-picard-cohomology(3); no canonical conversion between them is assumed. Establish any passage between the associated compactifications used in @qst:coble-unpolarized-compactification, including the forgetting morphisms and their boundary fibres. These are comparison obligations of research#797, not a new requirement that all automorphisms of the unpolarized surface preserve a chosen ample class.
 :::
 
-::: {.question #qst:coble-relative-degree-two-polarization title="Relative Picard classes, line bundles, and the contraction"}
+::: {.question #qst:coble-relative-degree-two-polarization title="Which contracted families admit a simultaneous degree-two Coble resolution?"}
+Use the independently defined $\mathcal C_2$, $\mathcal V_2$ and correspondence $\mathfrak{Res}_2$. The canonical line representative and Picard-gerbe splitting are @thm:coble-branch-normalized-picard. Relative semiampleness, contraction of exactly the branch and additional null ADE trees, actual Cartier descent and the equivalence $\mathfrak{Res}_2\to\mathcal C_2$ are @thm:coble-relative-degree-two-contraction.
 
-For $\mathcal C_2$ of @def:coble-family-degree-two, determine when the given relative Picard class is represented by a line bundle on the total space and when that class descends to a Cartier or $\mathbb Q$-Cartier class on the relative contraction of the branch curve. The scalar gerbe and its obstruction are specified in @prop:coble-relative-picard-cohomology; compute their vanishing and the required base changes on the actual loci used by the projective and stable-pair constructions. Prove relative semiampleness where needed, characterize the additional contracted curves, and compare the line-bundle, relative-class and contracted-polarization moduli functors with their inertia.
+Determine the essential image and fibres of $\mathfrak{Res}_2\to\mathcal V_2$ over arbitrary locally Noetherian complex bases. Specify the simultaneous-resolution obstruction, the required base changes and Weyl data, and the comparison on isomorphism sheaves. The unique minimal resolution on geometric fibres does not supply a simultaneous resolution. The line-representative obstruction is zero on the image of the correspondence; do not substitute a merely reflexive or $\QQ$-Cartier polarization for the Cartier relative-Picard target.
 
-The Cartier-class target is the independently defined $\mathcal V_2$ of @def:coble-contracted-polarized-family, compared by $\mathfrak{Res}_2$ of @def:coble-resolution-correspondence. Determine which classes and families occur in that correspondence, including additional Du Val contractions, rather than assuming the one-node locus exhausts the target. If a construction supplies only a $\mathbb Q$-Cartier divisor or a reflexive sheaf instead of a relative Picard section, specify that distinct datum, its Cartier multiple and its family/base-change conditions before asserting a map to $\mathcal V_2$. The auxiliary involution and stable boundary are separately compared in @prob:cover-singular-equivalence (research#666).
-
-The orthogonality condition is a choice of this contraction-oriented degree-two problem, not a definition of polarization for all rational surfaces. The projection formula forces a pulled-back Cartier class to have degree zero on the contracted branch curve. The square-two class on the surface pulls back to square four on its K3 cover (@prop:coble-polarization-degrees); the plane presentation gives a different polarization. These family and contraction questions belong to research#797 and #666. They do not re-open the cover-monodromy calculation.
+The auxiliary involution, fixed divisor and stable boundary are separate comparisons in @prob:cover-singular-equivalence and @qst:coble-resolved-contracted-ksba-comparison. Orthogonality to $K_S$ specifies this contraction-oriented degree-two problem, not all polarizations on rational surfaces. These remaining relative comparisons belong to research#797 and #666 and do not reopen the universal-cover monodromy theorem.
 :::
+
 
 ## Lattice-theoretic gaps
 
@@ -111,7 +111,7 @@ Which of the $527$ $0$-cusps of the stable quotient $\bD(T_\Co)/\widetilde\Orth^
 ::: {.question #qst:gamma-co-generators title="Open problem: the stable group $\widetilde\Orth^+(T_\Co)$"}
 
 1. Give a finite set of matrices that generates $\widetilde\Orth^+(T_\Co)$.
-2. Let $W(T_\Co)$ be the group generated by the reflections in the vectors of square $-2$ of $T_\Co$; these are the reflections in $\widetilde\Orth^+(T_\Co)$ (@prop:gamma-co-reflective-set). What is the index $[\widetilde\Orth^+(T_\Co) : W(T_\Co)]$? The unrestricted form, $\ker\rho_{T_\Co} = W(T_\Co)$, is false, by the reflection in the $\langle 2\rangle$ summand (@prop:kernel-exceeds-short-roots), which lies in the kernel and outside $\Orth^+$; so what remains is the index inside $\widetilde\Orth^+(T_\Co)$, and @qst:gamma-co-reflection-index names what would settle it: a finite presentation of $W(T_\Co)$ with its chamber.
+2. Let $W(T_\Co)$ be the group generated by the reflections in the vectors of square $-2$ of $T_\Co$; these are the reflections in $\widetilde\Orth^+(T_\Co)$ (@prop:gamma-co-reflective-set). What is the index $[\widetilde\Orth^+(T_\Co) : W(T_\Co)]$? The unrestricted form, $\ker\rho_{T_\Co} = W(T_\Co)$, is false, by the reflection in the $\langle 2\rangle$ summand (@prop:kernel-exceeds-short-roots), which lies in the kernel and outside $\Orth^+$; so what remains is the index inside $\widetilde\Orth^+(T_\Co)$, and @qst:gamma-co-reflection-index asks for the finite quotient together with a proof of its kernel and exact coset representatives. The type-IV domain has no hyperbolic reflection chamber of the kind that the earlier wording assumed.
 3. **Met, as a sufficient condition satisfied.** Does $\rho_{T_\Co}$ admit a section $\sigma\colon P\too\Gamma^{\mathrm{cong}}_{\Co,2}$ whose image normalizes $W(T_\Co)$ and is a homomorphism modulo $W(T_\Co)$, that is, with $\sigma(p)w\sigma(p)^{-1}\in W(T_\Co)$ and $\sigma(p)\sigma(q)\sigma(pq)^{-1}\in W(T_\Co)$ for all $p,q\in P$ and $w\in W(T_\Co)$? The candidate of this item works. $H_0=\langle\tau\rangle\times W(E_8)\subseteq\Orth(T_\Co)$ — $\tau$ the swap of the two isotropic generators of the $U(2)$ summand and $W(E_8)$ acting on $E_8(2)$ — maps onto $P$: the mod-$2$ image of $W(E_8)$ on $E_8/2E_8$ has order $348\,364\,800=\abs{\Orth(q_{E_8(2)})}$ with kernel of order $2$, so $\abs{\rho(H_0)} = 2\cdot 348\,364\,800 = \abs P$ (`computations/reports/coble_rel_block_diagonal_section-run.txt`). Its kernel is $H_0\intersect\ker\rho_{T_\Co} = \langle-1\rangle$, the block-diagonal $-1$ on $E_8(2)$, and that element is $\delta_{E_8}$, which lies in $W(T_\Co)$ (@thm:coble-block-sign-in-w). Hence $H_0\subseteq\Gamma^{\mathrm{cong}}_{\Co,2}$, and any section $\sigma\colon P\to H_0$ of $\rho_{T_\Co}|_{H_0}$ satisfies $\sigma(p)\sigma(q)\sigma(pq)^{-1}\in H_0\intersect\ker\rho_{T_\Co}\subseteq W(T_\Co)$ (@cor:coble-rel-section); the normalization clause costs nothing, $W(T_\Co)$ being normal in $\Orth(T_\Co)$ because $gs_rg^{-1}=s_{gr}$. This is a sufficient condition and not an equivalence, a section outside $H_0$ not being covered by the argument. It is a strengthening of the item as this page carried it: the membership query that the item named as missing is answered by @thm:coble-block-sign-in-w, and the level-two shadow that was computed for it (@prop:level-two-shadow-consistent-with-both-answers, `computations/reports/coble_663-rel-level2-shadow-run.txt`) is consistent with the now-proved answer. What the item does not answer is item 2, the index of $W(T_\Co)$ in $\widetilde\Orth^+(T_\Co)$: its finiteness is proved and its value is open (@qst:gamma-co-reflection-index).
 
 What this question asked about the two gluings — whether $\gamma$ or $\gamma_\Co$ is block-compatible — is decided affirmatively for both, on the marked embeddings: @prop:coble-block-compatibility, and with it @cor:gamma-hdg-is-congruence.
@@ -137,32 +137,88 @@ What the diagram does not supply is the index: @thm:sterk-reflection-subgroup-in
 
 ### General questions on hyperbolic reflection groups
 
-::: {.question #qst:maximal-parabolic-complexity title="Open problem: the cost of enumerating maximal parabolic subdiagrams"}
+::: {.proposition #qst:maximal-parabolic-complexity title="Exact bounds and algorithms for parabolic enumeration"}
 
-Given a Coxeter--Vinberg diagram $\Sigma$ on $n$ vertices, what is the cost of determining its maximal parabolic subdiagrams, equivalently the ideal vertices of the chamber (@cor:ideal-vertices-are-parabolic)?
+Use $m$ for the number of walls and $d\ge2$ for hyperbolic dimension. Suppose the input is a genuine full-dimensional Coxeter polytope in the minimal Lorentzian span of its walls, supplied by its exact Gram matrix including dotted-edge weights. Then:
 
-Enumerating the $2^{n}$ subsets is an upper bound, and @cor:subdiagram-inheritance prunes it: a subset that fails to be elliptic can be discarded together with every subset containing it, so the search runs over the order ideal of elliptic subsets.
-No lower bound is known, and no polynomial-time algorithm is known even for the decision problem asked of the whole diagram:
+1. There are at most $\sum_{k=0}^d\binom mk$ elliptic subsets and at most that many connected parabolic subsets.
+2. Maximal parabolic subdiagrams can be enumerated using these connected subsets, with a number of exact field operations and sign tests polynomial in $m$ for fixed $d$.
+3. Finite covolume can be decided without first enumerating maximal parabolic subdiagrams. This is polynomial in $m$ in the exact ordered-field arithmetic model uniformly over genuine Coxeter-polytopal inputs; for rational Gram entries it also has polynomial bit complexity.
 
-- decide whether a given hyperbolic Coxeter diagram has finite covolume by @thm:coxeter-polytope-volume without enumerating its maximal parabolic subdiagrams;
-
-- exhibit a family of diagrams on which the elliptic order ideal is of exponential size, or show that it is polynomial for the diagrams of finite-covolume groups.
-
-An instance is the uniqueness of $\wB_7(2)$ as a maximal parabolic subdiagram of the Coxeter diagram of $(9,9,1)_1$ (@fig-coble-cusp-9-9-1-parabolics): does such a uniqueness statement admit an argument short of the subdiagram search?
+The universal polynomial bound uses the published dimension bound $d\le995$ for finite-volume reflection polytopes: [Khovanskii, *Combinatorics of sections of polytopes and Coxeter groups in Lobachevsky spaces*, Theorem 0.1, first page](https://www.math.toronto.edu/askold/2006%20Coxeter%20Legacy.pdf), combining his and Prokhorov's results. No complexity statement is made for an unspecified representation of arbitrary real weights.
 :::
 
-::: {.conjecture #conj:galois-invariance-parabolics title="Open problem: Galois invariance of the maximal parabolic count"}
+::: {.proof}
 
-Let $\Sigma$ be a Coxeter--Vinberg diagram (@def:coxeter-vinberg-diagram) whose Gram form $G$ is defined over a totally real number field $K$, and let $\sigma\in\gal(K/\QQ)$ be such that $\sigma(G)$ is again hyperbolic; the signature of $\sigma(G)$ is not determined by that of $G$ (@ex:galois-conjugate-gram-form).
-Then $\Sigma$ and $\sigma(\Sigma)$ have the same number of maximal parabolic subdiagrams (@def:parabolic-subdiagram).
+An elliptic subset is linearly independent in a negative-definite subspace of a space of signature $(1,d)$, so has at most $d$ vertices. This proves the first bound for elliptic subsets.
+
+For a connected parabolic subset $I$, write $A=-G[I,I]$. It is positive semidefinite with nonpositive off-diagonal entries and one-dimensional kernel. If $x$ is a nonzero kernel vector, $|x|^{\mathsf T}A|x|\le x^{\mathsf T}Ax=0$. Thus $|x|$ is in the kernel; the row equations and connectedness show that none of its coordinates vanishes. Let $c$ be this strictly positive kernel vector. Every proper principal submatrix is positive definite, since otherwise a null vector supported on a proper subset would give a kernel vector with a zero coordinate.
+
+Put $u_I=\sum_{i\in I}c_i\alpha_i$. It is nonzero by pairing with an interior point of the chamber, and is future null. Its root span lies in $u_I^\perp$, whose quotient by $\RR u_I$ is negative definite of dimension $d-1$. Hence $|I|-1\le d-1$ and $|I|\le d$.
+
+Enumerate the connected parabolic seeds of size at most $d$. For each seed compute
+$$
+N(I)=I\cup\{j\notin I:G_{ij}=0\text{ for every }i\in I\}.
+$$
+This is exactly the set of walls orthogonal to $u_I$, because outside $I$ the pairings are nonnegative and all $c_i$ are positive. Two seeds have the same $N(I)$ exactly when their future null rays coincide. Indeed equality makes their null vectors orthogonal, and two future null vectors in a Lorentzian space are orthogonal only if proportional. Seeds with that same ray are either identical or disjoint and mutually orthogonal: outside walls in $N(I)$ have no edges to $I$, and a proper subset of $I$ is not parabolic. Their union is therefore parabolic. Conversely every parabolic subdiagram is a union of connected seeds with the same null ray, and a parabolic extension must add further seeds on that ray. Grouping by $N(I)$ and taking these unions gives exactly the maximal parabolic subdiagrams. The seed bound and elementary matrix tests prove the stated fixed-dimensional arithmetic bound.
+
+For finite covolume, first reject $d>995$. Otherwise choose $d+1$ independent normals from the Gram matrix and reconstruct all wall inequalities in their Lorentzian span. The cone
+$$
+C=\{x:(x,\alpha_i)\ge0\text{ for all }i\}
+$$
+is full dimensional and pointed. Enumerate its extreme rays by solving the common kernel of each $d$-tuple of independent wall functionals and testing both signs against all inequalities. Every retained ray is extreme; conversely the active functionals on an extreme ray have rank $d$, since a smaller rank would permit perturbations in both directions. There are at most $2\binom md$ candidates.
+
+Test whether every ray is causal and all have one time orientation. The future causal cone is convex, so this holds exactly when the projective continuation of the chamber is contained in the closed hyperbolic ball. That is the finite-volume criterion of [@Vin85, Ch. I, §4.1, printed pp. 50--51]; see also @prop:maximal-parabolic-ideal-vertices. Orientation can be checked by pairings of causal rays. The full-dimensional cone contains a timelike interior point, and pointedness excludes opposite proportional null rays. The enumeration uses polynomially many ordered-field operations for each $d\le995$, and rational linear algebra and sign tests give the rational bit bound.
+
+This argument uses the specified minimal Lorentzian realization. If a larger ambient hyperbolic space is specified, unused negative directions give a null vector satisfying all inequalities strictly, hence an open patch of ideal boundary and infinite volume. The Gram matrix by itself must not be treated as specifying a larger ambient dimension.
 :::
 
-::: {.question #qst:parabolic-count-growth title="Open problem: growth of the maximal parabolic count with the rank"}
+The earlier instruction to discard every nonelliptic subset and every superset would discard connected parabolic seeds as well. Elliptic pruning alone is not a parabolic algorithm; the seed-and-union argument supplies the missing step. For finite volume, maximal parabolics correspond to ideal vertices by @prop:maximal-parabolic-ideal-vertices; that full-rank assertion is not assumed for arbitrary infinite-volume diagrams. Sharp complexity and short proofs of particular chamber counts remain separate questions; the existence of a polynomial bound on the stated inputs is proved above.
+::: {.proposition #conj:galois-invariance-parabolics title="Galois invariance for two admissible normalized Coxeter diagrams"}
 
-How does the number of maximal parabolic subdiagrams of a hyperbolic Coxeter diagram grow with its rank $n$?
-Is there a bound, exponential or otherwise, valid for all diagrams of rank $n$, and does the finite-covolume condition of @thm:coxeter-polytope-volume improve it?
+Let $G$ be a normalized wall Gram matrix, with diagonal entries $-2$, of a Coxeter--Vinberg diagram over a totally real number field $K$. Suppose $\sigma(G)$ is also an admissible normalized Coxeter--Vinberg wall matrix. Then $G$ and $\sigma(G)$ have exactly the same elliptic and parabolic subsets, and hence the same maximal parabolic subdiagrams.
 :::
 
+::: {.proof}
+
+A finite-edge entry is $2\cos(\pi/m)$ for $m\ge3$, and a zero entry or parallel entry $2$ is rational. Under an embedding, $2\cos(\pi/m)$ is $\zeta+\zeta^{-1}$ for a primitive $2m$th root of unity $\zeta$. If the conjugate is an admissible finite-edge value $2\cos(\pi/m')$, the two roots of $t^2-\sigma(g)t+1$ show that $2m'=2m$; hence the value is unchanged. Such a conjugate has absolute value less than two, so cannot be dotted or parallel.
+
+Conversely a dotted entry greater than two cannot acquire a finite-edge or parallel value under an embedding: all conjugates of a finite-edge value lie in $[-2,2]$, and the rational parallel value is fixed. Thus the positions of dotted edges are unchanged. A subset containing a dotted edge has a principal $2\times2$ block with one positive eigenvalue, and is neither elliptic nor parabolic. Every other principal block is identical in the two matrices. This proves the claim.
+:::
+
+::: {.example #ex:galois-hyperbolic-not-coxeter title="Hyperbolicity alone does not define a conjugate Coxeter diagram"}
+
+The earlier conjecture assumed only that $\sigma(G)$ remained hyperbolic. This does not ensure admissible Coxeter entries. Even if one interprets its conclusion as a statement about connected negative-semidefinite principal blocks of a signed matrix, it is false when the full Gram matrix has a radical.
+
+Put $b=\sqrt2$, $a=2+b$, and
+$$
+G=\begin{pmatrix}
+-2&a&b&0&3\\
+a&-2&0&b&3\\
+b&0&-2&a&3\\
+0&b&a&-2&3\\
+3&3&3&3&-2
+\end{pmatrix}.
+$$
+Both $G$ and its conjugate $b\mapsto-b$ have inertia $(1,3,1)$. Indeed the first four coordinates split into eigenvectors with eigenvalues $0,-4,-4-2b$ and their all-ones direction; the latter and the fifth coordinate have matrix $\begin{pmatrix}2b&6\\6&-2\end{pmatrix}$, of negative determinant for both embeddings.
+
+The original matrix is admissible: its entries are finite-edge weights $\sqrt2$, dotted weights $2+\sqrt2$ or $3$, and zero. Its Lorentzian realization has a timelike vector pairing positively with all walls, obtained from a positive Perron eigenvector. Orthogonal projection to any wall preserves strict inequalities at the other walls because their pairings are nonnegative, so these are actual facets. It has no parabolic subset: there are no parallel pairs, and every subset of at least three vertices contains a dotted pair.
+
+In the conjugate, the first four vertices form a connected negative-semidefinite block with one-dimensional kernel; its three nonzero eigenvalues are $-2\sqrt2,-4,-4+2\sqrt2$. All proper principal blocks are negative definite, and adjoining vertex five introduces a dotted pair. It is therefore the unique maximal parabolic block in the signed-matrix interpretation. But the conjugate has negative off-diagonal entries and a nonzero entry $2-\sqrt2<1$, so it is not an admissible Coxeter diagram. The proven proposition requires both admissible diagrams and cannot be cited with the old hyperbolicity-only hypothesis.
+:::
+::: {.proposition #qst:parabolic-count-growth title="The number of walls and Gram rank give different counting problems"}
+
+There is no bound on the number of maximal parabolic subdiagrams depending only on Gram rank, even for finite-volume Coxeter polytopes. For $m$ walls the trivial bound is $2^m$, and for a finite-volume chamber in dimension $d$ the stronger bound $\binom md$ holds. Consequently the count on all finite-volume Coxeter-polytopal inputs is polynomially bounded in $m$.
+:::
+
+::: {.proof}
+
+An ideal convex $m$-gon in $\HH^2$, for any $m\ge3$, is a Coxeter polygon. Its wall normals span a Lorentzian space of dimension three, while its $m$ ideal vertices give exactly $m$ maximal parabolic pairs. Its area is $(m-2)\pi$, by triangulation into ideal triangles. Thus the count is unbounded at Gram rank three.
+
+For $m$ walls there are at most $2^m$ subsets. In finite volume each maximal parabolic subset is the wall set of an ideal vertex by @prop:maximal-parabolic-ideal-vertices. Choose $d$ independent active wall functionals at each such extreme ray; a $d$-tuple cuts at most one feasible ray of the pointed chamber cone. Hence there are at most $\binom md$ vertices. The dimension bound in @qst:maximal-parabolic-complexity gives the final assertion.
+:::
+
+Sharper bounds in the number of walls and dimension, or under additional restrictions on a specified integral lattice and reflection group, require those parameters to be stated. They do not restore the disproved Gram-rank-only bound.
 ::: {.question #qst:exact-covolume title="Open problem: exact covolumes of hyperbolic Coxeter polytopes"}
 
 Compute $\vol(P)$ exactly for a hyperbolic Coxeter polytope $P$ given by its diagram, with $\vol(P)$ as in @def:covolume.

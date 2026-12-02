@@ -265,30 +265,127 @@ The simplicial construction of $THH^{B}(A)$ is cyclic, and $THH^{B}(A)$ is an $S
 
 Algebraic $K$-theory of a ring and of an exact category, and the groups $K_n(A)=\pi_nK(A)$, are those of [@Wei13].
 
-## Open statements {#sec-open-statements}
+## Stabilization, tensor-invertible forms, and algebraic boundaries {#sec-open-statements}
 
-A stabilization of $\mathbf{Lat}_R$ by an endofunctor $F_M$ of @def:hyperbolic-stabilization is asked to do two things at once: to become invertible, so that it presents a stable category, and to move the Witt class, so that it shifts an invariant.
-@thm:invertible-summand shows that on $\mathbf{Lat}_R$ these two demands are incompatible: an $M$ with $[M]\neq0$ has $b_M\neq0$ and so $F_M$ is not an equivalence, while an $M$ for which $F_M$ is an equivalence has $[M]=0$ and induces the identity on $W(R)$.
+The three original questions concern different constructions: hyperbolic stabilization of the isometry groupoid, invertibility for a second monoidal product, and the algebraic boundary of an integral form. Their answers must be interpreted on the categories and morphisms specified below.
 
-::: {#qst:stable-infinity-category-of-lattices .question}
-Let $R$ be a Dedekind domain with $4\cdot1_R\neq0$ and let $S=F_{H(R)}$ be the hyperbolic stabilization of $\mathbf{Lat}_R$ (@def:hyperbolic-stabilization).
-Is there a pointed $\infty$-category $\mcc$, a functor $\iota\colon\mathbf{Lat}_R^{\simeq}\to\mcc^{\simeq}$, and an equivalence $\iota\circ S\simeq\Sigma\circ\iota$ with $\Sigma$ the suspension of @def:loops-suspension?
+::: {#qst:stable-infinity-category-of-lattices .proposition title="The literal stabilization equation"}
+Let $R$ be a Dedekind domain with $4\cdot1_R\ne0$ and let $S=F_{H(R)}$ on $\mathbf{Lat}_R^\simeq$. There exists a functor $\iota$ to the core of a stable infinity-category with $\iota S\simeq\Sigma\iota$. This equation alone requires no retention of lattices or isometries. Such a functor cannot be fully faithful on the unstabilized lattice groupoid.
 :::
 
-The literal existence question has a trivial affirmative answer: choose the zero object in any stable category and send every lattice and isometry to it and its identity, respectively. The suspension of zero is zero. Thus the equation alone expresses no nontrivial stabilization of lattices.
-
-Requiring this particular functor to be fully faithful would instead be impossible in a stable target. Indeed, suspension is an equivalence there, so the displayed equivalence would force $S$ to be fully faithful on the core of lattices: full faithfulness of $\iota$ identifies the mapping spaces between $L,L'$ and between $S(L),S(L')$ with those between their images, which suspension identifies. But $S$ is not full, since the zero lattice has trivial automorphism group, and $S(0)=H(R)$ has the nonidentity isometry $-\id$ (the assumption $4\cdot1_R\ne0$ implies $2\cdot1_R\ne0$).
-
-::: {.question #qst:stable-realization-of-hyperbolic-localization title="Nontrivial stable realization of hyperbolic localization"}
-
-Form the sequential homotopy colimit of cores of lattices under $S$ in the category of spaces. The shift induced by $S$ on this colimit is invertible: deleting the first term gives a cofinal subsequence. Can this stabilized groupoid be identified with a full replete sub-groupoid of the core of a stable infinity-category, closed under suspension and desuspension, with the shift corresponding to suspension? Determine which lattice isometries and which Witt invariants survive the passage to the colimit and the proposed realization. The question is about a specified stabilization retaining morphism information, not existence of an arbitrary functor satisfying a shift identity. It is a separate strengthened formulation of the preceding question, and no dependence of the Coble stable-limit theorem on it is asserted.
+::: {.proof}
+The constant functor at a zero object satisfies the equation, since suspension preserves zero. If $\iota$ were fully faithful, invertibility of suspension would make $S$ fully faithful: identify the mapping spaces using $\iota$, suspension, and $\iota S\simeq\Sigma\iota$. But $S$ sends the zero lattice, whose automorphism group is trivial, to $H(R)$, which has the nonidentity isometry $-\id$. The assumption on $R$ ensures $2\cdot1_R\ne0$.
 :::
 
-::: {#qst:invertible-lattice-nonzero-witt-class .question}
-Is there a symmetric monoidal structure on a category built from $\mathbf{Lat}_R$, other than the orthogonal sum of @def:orthogonal-sum, with an invertible object $M$ whose class in $W(R)$ is nonzero?
-@thm:invertible-summand answers this for $(\mathbf{Lat}_R,\perp,0)$ itself.
+::: {#qst:invertible-lattice-nonzero-witt-class .proposition title="Tensor-invertible lattices with nonzero Witt class"}
+Tensor product of symmetric forms gives a symmetric monoidal structure on symmetric integral lattices over a Dedekind domain $R$, with unit $\langle1\rangle$. Its invertible objects are exactly the rank-one projective modules $P$ with a perfect pairing $P\otimes_RP\xrightarrow{\sim}R$. Every such form has nonzero Witt class and is its own tensor inverse. Over $\ZZ$, $\langle-1\rangle$ is an invertible object not isometric to the unit.
 :::
 
-::: {#qst:discriminant-through-poincare-complexes .question}
-Does the discriminant construction of @sec-lattices-discriminant factor through the $\epsilon$-quadratic Poincaré complexes of @def:poincare-complex over $\bZ$, and through which functor?
+::: {.proof}
+Tensor product of forms is @def:form-tensor; the module associator, unitors and symmetry preserve its product pairing. If $(P,b)\otimes(Q,c)\cong\langle1\rangle$, extension to the fraction field forces both ranks to equal one. At each maximal ideal the two Gram entries multiply to a unit, so each pairing is perfect. Conversely a perfect line pairing $\alpha:P^{\otimes2}\simeq R$ is an isometry from its tensor square to $\langle1\rangle$: in a local generator with Gram entry $a$, the tensor-square Gram entry is $a^2$ and $\alpha(e\otimes e)=a$. This equality is local and hence global.
+
+Rank modulo two descends to the Witt quotient, since a metabolic perfect form has twice the rank of its lagrangian after passage to the fraction field. A rank-one form therefore has nonzero Witt class. Over $\ZZ$, the form $\langle-1\rangle$ squares to $\langle1\rangle$ and is not isometric to it because changing an integral generator changes the Gram entry by a unit square.
+
+Equivalently, the perfect lines are pairs $(P,\alpha:P^{\otimes2}\simeq R)$, classified by $H^1_{\mathrm{fppf}}(\operatorname{Spec}R,\mu_2)$; the fppf Kummer sequence gives
+$$
+1\longrightarrow R^\times/(R^\times)^2
+\longrightarrow\operatorname{Pic}_{\otimes}(\mathbf{Lat}_R)
+\longrightarrow\operatorname{Pic}(R)[2]\longrightarrow1.
+$$
+Here $\operatorname{Pic}_{\otimes}$ means tensor-invertible isometry classes. This is the classification in the [Stacks Project, Lemmas 59.28.3 and 59.28.5](https://stacks.math.columbia.edu/tag/03PK), and does not require $2$ invertible in $R$.
+:::
+
+Tensoring by a perfect line acts multiplicatively on the Witt ring; over $\ZZ$, tensoring by $\langle-1\rangle$ negates the signature. It sends zero to zero and is not additive translation by a nonzero Witt class. Thus it answers the second original question without identifying tensoring with hyperbolic stabilization.
+
+::: {#qst:discriminant-through-poincare-complexes .question title="The domain of the discriminant-boundary factorization"}
+Does the discriminant construction factor through quadratic Poincare objects, with which coefficient normalization and morphisms? The even symmetric integral domain is answered by the algebraic boundary below. On an odd symmetric lattice the canonical invariant is its bilinear linking form; there is no isometry-natural choice of a nonsingular quadratic refinement on its discriminant group. A characteristic-enriched domain is a different functor. The nonsymmetric descent obstruction is separate: a self-pairing on one dual quotient cannot be assumed to exist on arbitrary nonsymmetric forms.
+:::
+
+::: {.proposition #prop:even-discriminant-algebraic-boundary title="The discriminant of an even lattice is its algebraic boundary"}
+Let $\mathcal E$ be the groupoid of finite-rank free abelian groups $L$ with even symmetric integral Gram form $B$ of nonzero determinant, and integral isometries. Its full discriminant-form functor factors as
+$$
+\mathcal E\xrightarrow{\partial}
+\mathcal P_{\QQ\text{-acyclic}}^{-1,+}(\ZZ)
+\xrightarrow{\mathrm{link}}\mathcal Q_{\mathrm{fin}}^\simeq.
+$$
+Here $\mathcal P$ is the following ordinary homotopy groupoid. Its objects are rationally acyclic two-term boundary complexes $K$ of finite free abelian groups in degrees $0,-1$, equipped with a Poincare quadratic class $\eta\in Q_{-1}(K,+1)$. A morphism is a chain-homotopy class $[f]$ of chain equivalences for which $f_\%\eta=\eta'$. The maps on $Q$-groups are invariant under chain homotopy [@Ran98, Definition 20.2 and the following discussion, printed pp. 209--211], so composition is well defined; a chain-homotopy inverse also preserves the class. Thus these are actual invertible morphisms.
+
+The full quadratic class, represented by a cycle with all its quadratic components as in @def:poincare-complex, is retained. Morphism cochains witnessing equality of two such classes are not additional morphism data in this groupoid. In particular this statement does not assert a lift to the full infinity-core retaining those cochains and their higher homotopies, or to the groupoid of homotopy classes of Ranicki's pairs $(f,\chi)$ from Definition 20.4. The specified ordinary factorization retains the full finite quadratic linking form and all its isometries, rather than passing to Witt classes.
+:::
+
+::: {.proof}
+The intrinsic quadratic function is $x\mapsto B(x,x)/2\in\ZZ$. In Ranicki's form convention it determines the unique class
+$
+[\psi]\in\operatorname{Hom}(L,L^*)/
+\{\chi-\chi^*:\chi\in\operatorname{Hom}(L,L^*)\},
+\qquad \psi+\psi^*=B.
+$
+Existence follows by writing half the diagonal and one triangular half of the off-diagonal of $B$; uniqueness follows because every skew-symmetric integral matrix is $\chi-\chi^*$. The class, unlike such a triangular representative, is basis independent. See [@Ran98, Definition 20.1, printed p. 208](https://webhomes.maths.ed.ac.uk/~v1ranick/books/knot.pdf#page=241).
+
+Put $K=(L\xrightarrow{B}L^*)$ in degrees $0,-1$. In the quadratic chain model $W\otimes_{\ZZ[C_2]}(K\otimes K)$ of [@Ran98, Definition 20.2], a representative of its boundary class has $\Psi_0:L=K^{-1}\to K_0=L$ equal to the identity, its other component of index zero equal to zero, and $\Psi_1:L\to L^*$ equal to $-\psi$; the higher components vanish. The cycle equation is $B-\psi-\psi^*=0$. Its symmetrized index-zero duality is the identity on both terms, so it is Poincare. Since $B$ is rationally invertible, $K$ is rationally acyclic, and its only homology is the finite group $\operatorname{coker}B$.
+
+Replacing $\psi$ by $\psi+\chi-\chi^*$ changes this quadratic cycle by a boundary: take the degree-zero quadratic chain whose only nonzero component is the index-two map $-\chi:L\to L^*$. In the displayed quadratic chain model the differential on that component is $-\chi+\chi^*$, because interchange of the two degree-$(-1)$ factors has a minus sign. Thus the class $\eta_B=[\Psi]\in Q_{-1}(K,+1)$ is independent of every triangular or basis choice. For an integral isometry $f:L\to L'$, the canonical chain isomorphism is $(f,(f^{-1})^*)$. It preserves $\Psi_0$, and its transported representative of $\psi$ differs from $\psi'$ by $\chi-\chi^*$; the same calculation gives $f_\%\eta_B=\eta_{B'}$. These chain maps compose strictly. Consequently $B\mapsto(K,\eta_B)$ and $f\mapsto[(f,(f^{-1})^*)]$ define the asserted functor to the explicitly specified groupoid, without selecting any morphism coherence $\chi$.
+
+This is the algebraic boundary construction in [@Ran98, Proposition 20.21 and Definition 20.22, printed pp. 219--220](https://webhomes.maths.ed.ac.uk/~v1ranick/books/knot.pdf#page=252). Its linking identification is given by [Conway--Orson--Powell, Definitions 7.24--7.25, 7.29 and 7.38, Proposition 7.41](https://www.maths.gla.ac.uk/~mpowell/Z2-Uniqueness.pdf#page=38).
+
+Identify $\operatorname{coker}B$ with $L^\#/L$ by $[x]\mapsto[B^{-1}x]$. In dual coordinates the output is
+$$
+b([x],[y])=x^{\mathsf T}B^{-1}y\bmod\ZZ,\qquad
+\nu([x])=\tfrac12x^{\mathsf T}B^{-1}x\bmod\ZZ .
+$$
+The quadratic refinement in the lattice convention is $q=2\nu\in\QQ/2\ZZ$, where doubling is the isomorphism $\QQ/\ZZ\to\QQ/2\ZZ$. Replacing $x$ by $x+Bz$ changes $q$ by $2z^{\mathsf T}x+z^{\mathsf T}Bz\in2\ZZ$. If $b([x],-)=0$, then $B^{-1}x\in L$, so the finite pairing is perfect. For an isometry $f:L\to L'$, the maps on the two terms are $f$ and $(f^{-1})^*$; the identity $B'f=(f^{-1})^*B$ proves that the induced linking isometry is the usual discriminant action. These maps preserve composition and orthogonal sum.
+
+The boundary object is essential. Rationalization already identifies $\langle2\rangle$ and $\langle8\rangle$, whereas their discriminant groups have orders two and eight. Nor is the functor defined on arbitrary isometric embeddings: the primitive inclusion $\langle2\rangle\to U$, $v\mapsto e+f$, sends $v/2$ outside $U^\#=U$.
+:::
+
+::: {.proposition #prop:odd-discriminant-refinement-obstruction title="No natural quadratic refinement on the odd domain"}
+There is no assignment to every odd nondegenerate symmetric integral lattice $L$ of a function $Q_L:A_L\to\QQ/\ZZ$ with polar form $b_L$ which is preserved by every lattice isometry.
+:::
+
+::: {.proof}
+Take $L=\langle1\rangle\perp U(2)\perp U(2)$, with unit vector $e_0$, hyperbolic bases $e_i,f_i$, and $(e_i,f_i)=2$. The discriminant is $(\ZZ/2)^4$. Put $a=[e_1/2]$, $c=[e_2/2]$; they are independent and $b(a,c)=0$.
+
+For $u=e_1,e_2,e_1+e_2$ the vector $r=2e_0+u$ has square four and pairs evenly with $L$. Thus $s_r(v)=v-(v,r)r/2$ is an integral reflection. Its discriminant action is $x\mapsto x+B(x,t)t$, where $t=[u/2]$ and $B$ identifies the values $0,1/2$ of $b$ with $\mathbf F_2$. Choose $x$ with $B(x,t)=1$. Invariance under this reflection forces $Q_L(t)=1/2$. Applied to $a,c,a+c$, this contradicts
+$Q_L(a+c)=Q_L(a)+Q_L(c)+b(a,c)=0$.
+
+The canonical replacement is the entire characteristic-refinement torsor. For
+$$
+C(L)=\{w\in L^\#:(w,z)\equiv z^2\pmod{2\ZZ}\ \text{for all }z\in L\},
+$$
+put $Q_w([x])=(x^2-(w,x))/2\bmod\ZZ$. The characteristic condition makes this independent of the representative of $[x]$; its polar form is $b_L$. The difference for $w$ and $w+2v$ is $-b_L([v],-)$. Since the pairing is perfect,
+$C(L)/2L\to\operatorname{Quad}(b_L)$ is an affine bijection, equivariant for isometries. This is [Deloup--Massuyeau, Theorem 2.10 and Corollary 2.11](https://arxiv.org/pdf/math/0301040#page=7). A chosen characteristic class is additional data; the proof above rules out forgetting that choice while retaining a single refinement functorially.
+:::
+
+The following stronger realization question was added separately from the original three. Its negative answer does not replace their obligations.
+
+::: {.proposition #qst:stable-realization-of-hyperbolic-localization title="The stabilized lattice core is not a full stable core"}
+For $R=\ZZ$, the sequential homotopy colimit of lattice isometry groupoids under $L\mapsto L\perp U$ does not embed as a full sub-groupoid of the core of any stable infinity-category. This already fails on even nondegenerate lattices and does not require compatibility with suspension.
+:::
+
+::: {.proof}
+The homotopy category of a stable infinity-category is additive [@Lur09, Lemma 3.6]. Hence the components of the self-equivalence space of an object are $E^\times$ for the ring $E$ of its endomorphisms in the homotopy category. A nontrivial centerless such group forces $\operatorname{char}E=2$, because the central unit $-1$ must be $1$. For any subset $T\subset E^\times$, its group centralizer is the unit group of the unital subring $E_T$ commuting with $T$.
+
+A characteristic-two unital ring containing a unit $c$ of order five must have a unit of order three: its unital subring $\mathbf F_2[c]$ is a quotient of
+$\mathbf F_2[t]/(t^5-1)=\mathbf F_2\times\mathbf F_{16}$, and $c\ne1$ forces the $\mathbf F_{16}$ factor to survive. Its multiplicative group contains an element of order fifteen.
+
+Now take the positive even root lattice
+$A_4=\{(x_0,\ldots,x_4)\in\ZZ^5:\sum x_i=0\}$.
+Its automorphism group in the sequential colimit is
+$$
+G=\varinjlim_n\Orth(A_4\perp U^{\perp n}),\qquad g\longmapsto g\perp1.
+$$
+Filtered colimits of spaces commute with finite limits, hence with based loop spaces ([Kerodon, Theorem 9.1.5.1](https://kerodon.net/tag/05XR)); the inclusions here are injective. Realize $G$ on $A_4\perp\bigperp_{i\ge1}U_i$, with each element fixing a tail. Let $K$ be the analogous stabilized orthogonal group of the hyperbolic complement, acting trivially on $A_4$.
+
+Both $G$ and $K$ are centerless. For a central element, exchange the finitely many planes on which it is supported with disjoint tail planes. Centrality forces it to fix the entire hyperbolic complement. For $G$, its remaining restriction to $A_4$ must commute with every integral transvection
+$$
+t_a(e)=e,\qquad t_a(f)=f+a-\frac{a^2}{2}e,\qquad
+t_a(x)=x-(a,x)e\quad(x,a\in A_4).
+$$
+These preserve pairings and have inverse $t_{-a}$. Evaluating commutation at $f$ forces it to fix every $a\in A_4$. For $K$ the disjoint-support argument already gives identity.
+
+The sublattice fixed by $K$ is precisely $A_4$, since sign change on each individual $U_i$ belongs to $K$. Thus an element centralizing $K$ preserves $A_4$ and its complement, and on the latter lies in $Z(K)=1$. Therefore $C_G(K)=\Orth(A_4)$.
+
+Let $c$ cyclically permute the five coordinates of $A_4$. The group $C_{\Orth(A_4)}(c)$ contains an element of order five and no element of order three. Indeed it acts freely on the twenty roots $e_i-e_j$: the five translates of any one root under $c$ span $A_4\otimes\QQ$, as they are the edges of a connected five-cycle. An element centralizing $c$ and fixing one root therefore fixes a rational basis. Its centralizer order consequently divides twenty.
+
+If $G=E^\times$ for an object in a stable category, $E$ has characteristic two, and the subring centralizing $K\cup\{c\}$ would have unit group $C_{\Orth(A_4)}(c)$. That group contains an element of order five and none of order three, contradicting the ring calculation. A full core embedding is therefore impossible.
 :::

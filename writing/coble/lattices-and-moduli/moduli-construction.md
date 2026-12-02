@@ -2498,7 +2498,7 @@ Let $f:S\to B$ be a family in $\mathcal C$.
    \xrightarrow{o}H^2_{\mathrm{fppf}}(B,\mathbb G_m)
    \xrightarrow{f^*}H^2_{\mathrm{fppf}}(S,\mathbb G_m).
    $$
-   The analogous statement holds analytically. Retaining a line bundle and its isomorphisms adds scalar inertia $\mathbb G_m$; rigidifying this inertia gives the relative-Picard-class moduli problem.
+   The analogous statement holds analytically. For the specified intrinsic one-boundary family every $o(h)$ vanishes: @thm:coble-branch-normalized-picard supplies a canonical representative rigidified along the intrinsic branch. The unrigidified line-bundle stack still has scalar inertia $\mathbb G_m$ and is the product of the relative-class stack with $B\mathbb G_m$; its branch-rigidified version is equivalent to the relative-class problem.
 3. Every class in @def:coble-family-degree-two is big and nef, satisfies $h_b\cdot C_b=0$, and is not ample on the smooth surface. The map $q_2$ is a $\mu_2$-gerbe defined by square roots of the same line bundle $A_f^{-1}$ as $q$.
 :::
 
@@ -2513,6 +2513,33 @@ For (2), the relative Picard sheaf is the fppf sheafification of the relative li
 For (3), $C_b=-2K_{S_b}$ gives $h_b\cdot C_b=0$. An ample divisor has positive intersection with every curve, so $h_b$ is not ample. It is big: for $m\gg0$, $H^0(S_b,K_{S_b}-mh_b)=0$ by intersection with an ample divisor, while Riemann--Roch gives
 $\chi(S_b,mh_b)=1+m^2$; hence $h^0(S_b,mh_b)\geq1+m^2$.
 The condition $h_b\cdot K_{S_b}=0$ is the one used by the degree-two construction of [@DK13, §8]; it is also necessary for a class pulled back from a contraction of $C_b$, by the projection formula. No invariance under every automorphism of $S_b$ is imposed: an isomorphism is an arrow of the quasi-polarized stack exactly when it preserves the chosen $h$. Finally fixing $h$ changes neither the covers of $f$ nor their deck automorphisms, so the root-gerbe description of @lem:coble-moduli-functor-stack applies to $q_2$.
+:::
+
+::: {.theorem #thm:coble-branch-normalized-picard title="The intrinsic branch canonically rigidifies every relative Picard class"}
+Let $f:S\to B$ be an object of $\mathcal C(B)$, with intrinsic branch $i:C\hookrightarrow S$ and $p=f\circ i$. For every $a\in\operatorname{Pic}_{S/B}(B)$ there is a representative $L_a$ equipped with
+$$
+i^*L_a\xrightarrow{\sim}\omega_{C/B}^{\otimes k},
+\qquad k_b=K_{S_b}\cdot a_b.
+$$
+The exponent is locally constant; interpret it on each connected component. The pair is unique up to a unique isomorphism preserving this rigidification, commutes with arbitrary base change and isomorphisms of families, and is multiplicative in $a$. Thus every relative Picard obstruction in @prop:coble-relative-picard-cohomology(2) is zero, and
+$$
+\Pic(S)\simeq\Pic(B)\oplus\operatorname{Pic}_{S/B}(B)
+$$
+functorially. For $a=h$ in $\mathcal C_2$ the branch rigidification is a trivialization. For an ordinary ample class the representative is relatively ample. The unrigidified line-bundle refinements are the corresponding relative-class stacks times $B\mathbb G_m$. This statement does not rigidify the deck subgroup of a K3 cover.
+:::
+
+::: {.proof}
+The intrinsic branch is a smooth proper genus-zero curve over $B$ and $C_b\sim-2K_{S_b}$. Therefore $\deg(i_b^*a_b)=-2K_{S_b}a_b=-2k_b$, equal to the degree of $\omega_{C_b}^{k_b}$. Local constancy follows from Euler characteristic on a proper flat curve, using local line representatives. No section or splitting of the genus-zero curve is required.
+
+Choose an fppf-local representative $L$ of $a$ and put
+$$
+M=i^*L\otimes\omega_{C/B}^{-k},\qquad N=p_*M.
+$$
+Every geometric fibre of $M$ is trivial on $\PP^1$. Proper flat perfect cohomology and base change ([Stacks Project, Lemma 75.25.4, Tag 0CTM](https://stacks.math.columbia.edu/tag/0CTM)) make $Rp_*M$ perfect and compatible with derived base change. Its geometric derived fibres are one-dimensional in degree zero and zero otherwise; cancellation of invertible differential blocks makes it a line in degree zero locally. Hence $N$ is invertible and evaluation $p^*N\to M$ is an isomorphism, including after arbitrary base change. The same reasoning gives $p_*\OO_C=\OO_B$ and $f_*\OO_S=\OO_B$ universally, the latter using rational surface fibres.
+
+Replace $L$ by $L\otimes f^*N^{-1}$. Evaluation gives its canonical branch rigidification. On overlaps, two normalized representatives are locally isomorphic because they represent the same fppf Picard section ([Stacks Project, Section 108.9, Tag 0DMD](https://stacks.math.columbia.edu/tag/0DMD)). A local isomorphism can be uniquely corrected to preserve the branch rigidifications: its discrepancy is a unit on $C$, hence a unique base unit and therefore a unique unit on $S$. These unique corrected arrows satisfy the cocycle. Effective fppf descent of invertible sheaves gives the global normalized representative. Uniqueness gives base-change compatibility and all tensor coherence.
+
+Every other representative is uniquely the normalized one tensored by a base line; recover that line as $p_*(i^*L\otimes\omega_{C/B}^{-k})$. This proves the direct sum and product-stack assertions, including arrows. Relative ampleness is unchanged by a base twist and is fppf local. The proof uses the intrinsic relative branch of $\mathcal C$, not merely fibrewise conditions on an object of $\mathcal C^{\mathrm{fib}}$. It also works for the arithmetic branch-pair functor wherever the same smooth genus-zero branch, anti-bicanonical relation and rational-fibre hypotheses hold.
 :::
 
 ::: {.lemma #lem:d2-degree-two-base title="The precise polarized period image and the arithmetic normalization of the Heegner divisor"}

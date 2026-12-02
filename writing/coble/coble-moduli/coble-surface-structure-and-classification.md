@@ -190,11 +190,24 @@ $$
 $$
 Conversely, a Coble surface with these properties is the minimal resolution (@def:minimal-resolution-of-surface-singularity) of a rational log Enriques surface of index $2$.
 2. A Coble surface is terminal (@def:terminal-coble-surface) if and only if it has exactly one anti-bicanonical divisor $D$, and $D$ is reduced and a disjoint union of $(-4)$-curves.
-3. The minimal resolution of a rational normal surface with at worst singularities of type $\tfrac14(1,1)$ is a terminal Coble surface, and conversely.
+3. Let $Y$ be a normal projective rational surface with a nonempty singular set consisting of points of type $\tfrac14(1,1)$. Its minimal resolution is a terminal Coble surface if $\omega_Y^{[2]}\simeq\OO_Y$. Conversely, contracting the whole anti-bicanonical boundary of a terminal Coble surface gives such a $Y$. The global condition $2K_Y\sim0$ is essential; local canonical index two alone is insufficient.
 
 [@DZ99, Prop. 6.4]
 A terminal Coble surface is the minimal resolution of a maximum rational log Enriques surface of index $2$ [@DZ99, Introduction].
 :::
+
+::: {.proof title="The global canonical condition in part (3)"}
+Write $\pi:X\to Y$ for the minimal resolution and $E=\sum E_i$ for the disjoint exceptional curves. A quarter singularity has resolution $E_i^2=-4$. Adjunction gives $K_XE_i=2$; therefore its discrepancy is $-1/2$, and
+$$
+2K_X+E=\pi^*(2K_Y)\sim0.
+$$
+The rational surface $X$ has torsion-free Picard group. If $D\sim E$ is effective, $D E_i=-4$ forces every $E_i$ to be a component of $D$; the effective divisor $D-E\sim0$ is zero on a projective connected variety. Thus $|-2K_X|=\{E\}$. If $A\in|-K_X|$, then $2A=E$ by this uniqueness, impossible because $E$ is nonempty and reduced. Hence $X$ is Coble and terminal by part (2). If the target also has Du Val points, their exceptional trees are crepant and the same calculation gives this conclusion; they are not components of $E$.
+
+Conversely, contraction of the disjoint boundary is the contraction in [@DZ99, Prop. 6.4], with precisely quarter singularities. The discrepancy identity and $2K_X+E\sim0$ show $\pi^*\omega_Y^{[2]}\simeq\OO_X$. The second reflexive power is invertible because each local index is two. Projection formula and $\pi_*\OO_X=\OO_Y$ give $\omega_Y^{[2]}\simeq\OO_Y$.
+
+For the necessity of the global hypothesis, $Y=\PP(1,1,4)$ has just a $\tfrac14(1,1)$ point, whereas its minimal resolution is $\mathbb F_4$, with $K_{\mathbb F_4}=-2s-6f$ and effective $-K$. It is not Coble. Here $2K_Y$ is Cartier but is not linearly trivial. This example separates local index from the global log Enriques condition.
+:::
+
 
 ## Dolgachev-Kondo geometry of the degree 2 polarization
 

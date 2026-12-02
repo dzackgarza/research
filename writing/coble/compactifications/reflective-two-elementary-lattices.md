@@ -399,15 +399,13 @@ This is [@Ale22, §3, paragraph "(11,11,1)"], the case $(11,11,1)$ of @thm:maxim
 
 ::: {.corollary #cor:coble-picard-cusp-quotients title="The two quotient lattices of $S_\Co$"}
 
-Let $v_1,v_2\in S_\Co$ represent the two orbits (@def:group-orbit) of @thm:coble-picard-parabolics.
-Then $\qty{v_1^{\perp}}^{\mathrm{nd}}$ and $\qty{v_2^{\perp}}^{\mathrm{nd}}$ are negative definite (@def:definiteness) even $2$-elementary lattices with invariants $(9,9,1)$, and they are not isometric.
+The two primitive isotropic-vector orbits of @thm:coble-picard-parabolics have negative-definite reductions
+$$K_1=E_8(2)\oplus A_1,\qquad K_2=A_1^{\oplus9}.$$
+Both have invariants $(9,9,1)$ and both isotropic vectors have even ordinary type, but the reductions are nonisometric.
 :::
 
 ::: {.proof}
-
-Both vectors are even ordinary (@def:two-elementary-isotropic-types), so by @thm:isotropic-trichotomy (2) each reduction is negative definite with invariants $(11-2,11-2,1)=(9,9,1)$.
-The isometry $-1$ exchanges the two components of the positive cone (@not:reflection-groups-sign-convention), so $\Orth(S_\Co)=\Orth^+(S_\Co)\times\{\pm1\}$, and an element of $\Orth(S_\Co)$ that maps $v_1$ to a vector in the closure of the positive cone lies in $\Orth^+(S_\Co)$.
-So $v_1$ and $v_2$ lie in distinct $\Orth(S_\Co)$-orbits, and by @thm:isotropic-trichotomy their reductions are not isometric.
+Each lattice $U(2)\oplus K_i$ has signature $(1,10)$ and invariants $(11,11,1)$, hence is isometric to $S_\Co$ by the indefinite $2$-elementary uniqueness theorem [@Nik80, Thm. 3.6.2]. The first basis vector of $U(2)$ is primitive of divisibility two and has reduction $K_i$; its discriminant class is noncharacteristic, so its type is even ordinary. In $K_1$ there are exactly two vectors of square $-2$, the roots in its $A_1$ summand, while $K_2$ has 18. Indeed $E_8(2)$ has minimal nonzero negative norm $-4$, and norms add in these negative orthogonal sums. Thus the two reductions and isotropic-vector orbits are distinct. The preceding two-orbit theorem makes this list exhaustive. The trichotomy records their common type and discriminant invariants; its uniqueness clause for indefinite reductions does not identify these definite lattices.
 :::
 
 ## The $0$-cusps of the Coble families without a finite diagram
@@ -454,8 +452,15 @@ Every boundary lattice of the table is therefore two-reflective by [@Nik79b, Thm
 
 ::: {.remark #rmk:coble-isotropic-types title="The fibration classes without the diagram"}
 
-For the three non-reflective rows, the $\Orth(M)$-orbits of primitive isotropic vectors of $M$ --- the classes that the maximal parabolic subdiagrams of $\Gamma_r(M)$ would classify by @thm:parabolic-isotropic-correspondence --- are classified instead by the three isotropic types: a primitive isotropic vector of a $2$-elementary lattice is odd, even ordinary or even characteristic, the type is decided by the divisibility and the discriminant class, and each type realizes at most one $\Orth(M)$-orbit [@AE22, Prop. 5.5, printed p. 22].
-By @thm:elliptic-fibrations-isotropic these orbits are the classes of elliptic fibrations of the K3 cover, so the fibration classes of the three families are available without any Coxeter diagram.
+The trichotomy gives divisibility and discriminant type; it does not classify primitive isotropic-vector orbits when the reductions are negative definite. Here is an explicit failure for each of the three non-reflective rows. With negative-definite root-lattice conventions, the following pairs $K,K'$ have the same $2$-elementary invariants, and $U\oplus K\simeq U\oplus K'\simeq M$ by indefinite uniqueness [@Nik80, Thm. 3.6.2]:
+
+| $(r(M),a(M),\delta(M))$ | $K$ | $K'$ | Numbers of square-$-2$ vectors |
+|---|---|---|---|
+| $(17,5,1)$ | $E_8\oplus D_4\oplus A_1^{\oplus3}$ | $D_{10}\oplus D_4\oplus A_1$ | $270$, $206$ |
+| $(18,4,1)$ | $E_8\oplus D_6\oplus A_1^{\oplus2}$ | $D_{14}\oplus A_1^{\oplus2}$ | $304$, $368$ |
+| $(19,3,1)$ | $E_8\oplus D_8\oplus A_1$ | $D_{16}\oplus A_1$ | $354$, $482$ |
+
+The discriminant groups follow from $A_{E_8}=0$, $A_{D_{2m}}\simeq(\ZZ/2)^2$ and $A_{A_1}\simeq\ZZ/2$; the $A_1$ factors give $\delta=1$. The root counts are $240$ for $E_8$, $2n(n-1)$ for $D_n$, and $2$ for $A_1$, and add under negative orthogonal sum. Hence each pair is nonisometric. In each displayed decomposition the first basis vector of $U$ is primitive of divisibility one, so all six examples have the same odd type within their row. An isometry taking one vector to another induces an isometry of the reductions, which the root counts exclude. Thus even the odd type already contains multiple $\Orth(M)$-orbits in each row. A complete fibration classification requires definite reductions and embedding/orbit data, beyond these examples; it is distinct from the cusp classification for the signature-$(2,\ast)$ period complement $N$ in @prop:coble-table-cusp-boundary-lattices.
 :::
 
 ::: {.question #qst:coble-nonreflective-semifans title="The semifans of the three non-reflective Coble families"}

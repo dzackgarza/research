@@ -352,7 +352,7 @@ These are the geometric comparisons of research#650, #759 and #760. The further 
 
 ::: {.proposition #prop:ksba-period-extension-normalized-closure title="Period extension from normalized arithmetic restriction"}
 
-The period map of the polarized Coble locus extends from the normalization of its KSBA compactification (@def:ksba-compactification) to the Baily--Borel compactification of its period quotient. No marked-root boundary Torelli assertion is needed.
+The period map of the contracted degree-two pairs $(Z,\eps\bar W)$ extends from their normalized coarse KSBA closure $Y_{\mathrm{con}}$ of @prob:ksba_semitoroidal_comparison_residual to the Baily--Borel compactification of their fixed period quotient. This conclusion uses the contracted closure identified by @cor:coble-polarized-semitoroidal-closures. Extension from $Y_{\mathrm{res}}$ requires its comparison in @qst:coble-resolved-contracted-ksba-comparison; no marked-root boundary Torelli assertion is needed for the contracted result.
 :::
 
 ::: {.proof}

@@ -153,7 +153,7 @@ Letting $\Gamma$ be the graph of $\gamma$ in $A_{L} \oplus A_{S}(-1)$, one has $
 $$
 |\disc{T}|=\frac{|\disc{L}| \cdot|\disc{S}|}{(\sharp H)^{2}}
 .$$
-Now let $\iota: S \injects L$ be an embedding of even lattices where $L$ is unimodular, and define $H_{L}\definedas L / \iota(S)$.
+Now let $\iota:S\hookrightarrow L$ be a full-rank inclusion of even integral lattices; identify them in their common rational quadratic space and set $H_L=L/S$. Then $S\subset L\subset L^\vee\subset S^\vee$ and $H_L$ is a finite subgroup of $A_S$. Unimodularity of $L$ is a separate possible condition and is not needed for the overlattice correspondence.
 Using the chain of embeddings $S \injects L \injects L^{\vee} \injects S^{\vee}$ to produce embeddings $H_{L} \injects L^{\vee} / S \injects A_{S}$, one can regard $H_L$ as a subgroup of $A_S$.
 Conversely, for a subgroup $H \leq A_{S}$, write $\eta: S^{\vee} \to A_{S}$ and define a lattice $S_{H}\definedas \inverseof{\eta}(H) \iscontainedin S^{\vee}$.
 We note that $S_{H} \supseteq S$, so $S_{H}$ is an overlattice of $S$.
@@ -168,7 +168,7 @@ L\definedas S_{H} & \leftarrow H
 We apply this to the following:
 
 ::: {.proposition #prop:500-nikulin-theory-2}
-Let $L$ be a unimodular lattice and $\iota: S \injects L$ be a primitively embedded sublattice.
+Let $L$ be an even unimodular lattice, let $\iota:S\hookrightarrow L$ be a primitive nondegenerate sublattice, and put $T=S^{\perp L}$.
 Then $|\disc{S}|=|\disc{T}|$, and if $S$ is unimodular, then $L \cong$ $S \oplus T$.
 :::
 
@@ -188,6 +188,8 @@ In particular, $f$ stabilizes both $S$ and $T$, and thus defines isometries in t
 
 #### Applications to $\fentwo$ {#sec:applications-fent}
 
+In this application $E_8$ denotes the negative-definite root lattice, namely $E_8(-1)$ relative to the positive Euclidean convention of @sec:root-lattices. Thus the K3 lattice is $L=U^{\oplus3}\oplus E_8^{\oplus2}$ with signature $(3,19)$.
+
 To see some of this theory applied to the moduli problem at hand, we take a small detour to prove that $\fentwo$ is the normalization of a closed subvariety of $\fttz$ -- an essential ingredient in the main theorem.
 The strategy is as follows:
 
@@ -197,9 +199,9 @@ The strategy is as follows:
 
 3. Restrict $\Psi$ to its scheme-theoretic image, i.e. the smallest closed subscheme of $\fttz$ through which $\Psi$ factors, to obtain $\Psi: \fentwo \to X$
 
-4. Since $\fentwo$ is known to be normal by the general theory of @BB66, we then appeal to Zariski's main theorem: since $X$ is a closed subscheme of a normal variety, if $\Psi$ is finite and birational, it satisfies the universal property of normalization.
+4. Use normality of the arithmetic quotient source and the finite generically injective morphism of [@AEGS25, Lem. 2.8]. A finite birational morphism from a normal variety is the normalization of its reduced image; this does not require, or imply, normality of that image.
 
-We first claim there is a holomorphic, algebraic morphism of period domains \begin{align*}
+First the lattice embedding gives a holomorphic map of connected type IV domains \begin{align*}
 \tilde \Psi: \halfpd{\ten} \to \halfpd{\tdp} \\
 \end{align*}
 
@@ -208,7 +210,7 @@ This follows from defining an embedding of lattices by \begin{align*}
 (u_1, u_2, v) &\mapsto (u_1, u_2, v, v)
 \end{align*} which in block form is $(\id, \id, \delta)$ where $\delta$ is the canonical doubling embedding.
 To see that this induces a well-defined morphism after passing from lattices to period domains, note that its construction is functorial: it involves tensoring to $\CC$, projectivizing, restricting to a quadric, and then further restricting to a semialgebraic subset in both the source and the target, cut out by precisely the same conditions.
-The map $\tilde \Psi$ is holomorphic because it is the restriction of a linear map to an open set, and algebraic (and hence a morphism) because both varieties are quasiprojective and $\tilde \Psi$ is linear.
+The map $\tilde\Psi$ is holomorphic as the restriction of the projectivized linear map to the type IV domains. These domains are analytic open subsets of projective quadrics; quasiprojectivity and algebraicity are statements about their arithmetic quotients. For the arithmetic subgroup verified below, algebraicity of the induced quotient map is [@AEGS25, Lem. 2.8], using [@BB66].
 
 We now claim this morphism is well-defined and canonical in the following sense: let $A_i\to B_i \to C_i$ for $i=1,2$ be two sequences of primitive embeddings.
 We say two such sequences are **equivalent** if there exist isometries making the following diagram commute:
@@ -220,7 +222,7 @@ A_2 \arrow[r, "f_2"] & B_2 \arrow[r, "g_2"] & C_2
 
 In particular, if $C_1 = C_2 = L$ is a fixed lattice, then $\phi_C\in\Orth(L)$ and we say the sequences are *equivalent up to $\Orth(L)$*. If $A_1 = A_2 = A$ and $B_1=B_2 = B$ are also fixed and any two such sequences $A \to B \to L$ are equivalent, we say the sequence is **unique up to isometry** or **unique up to $\Orth(L)$**. We observe several useful facts:
 
-- $A\injects B\injects L$ is unique up to $\Orth(L)$ if and only if $A^{\perp L} \injects B^{\perp L}\injects L$ is,
+- $A\injects B\injects L$ is unique up to $\Orth(L)$ if and only if $B^{\perp L}\injects A^{\perp L}\injects L$ is,
 
 - $A\injects B\injects L$ is unique if $B\injects L$ is unique and $A\injects B$ is unique,
 
@@ -238,7 +240,7 @@ The following sequence of primitive embeddings is unique up to isometry: \begin{
 Passing to orthogonal complements in $\lkt$ yields the sequence
 $$
 \qty{
-  \sen \injects \sdp \injects L
+  \sdp\injects\sen\injects L
 } =
 \qty{
   U(2) \injects U(2) \oplus E_8(2) \injects L
@@ -254,7 +256,7 @@ So there exist isometries $\phi_S: S_1\to S_2$ and $\phi_T: T_1\to T_2$, and thu
 Since $S_i, T_i$ are unimodular, $\phi_S$ and $\phi_T$ trivially act identically on the discriminant groups, and thus lift to an isometry $\phi\in \Orth(L)$.
 So $j_1$ is equivalent to $j_2$ as an embedding.
 
-We now claim that the second embedding $U(2)\oplus E_8(2)\injects \lkt = U^2 \oplus E_8^3$ is unique.
+We now claim that the second embedding $U(2)\oplus E_8(2)\injects\lkt=U^{\oplus3}\oplus E_8^{\oplus2}$ is unique.
 This follows from Nikulin's version of Witt's @thm:nik79-1-14-4:
 
 1. $\signature(\lkt) = (3, 19) > \signature(U(2) \oplus E_8(2)) = (1, 9)$,
@@ -264,23 +266,55 @@ This follows from Nikulin's version of Witt's @thm:nik79-1-14-4:
 We conclude by the observations above.
 :::
 
-::: {.proposition #prop:500-nikulin-theory-4}
-The map $\tilde \Psi$ descends to a well-defined algebraic morphism on arithmetic quotients:
-$$
-\Psi: \fentwo = \halfpd{\ten}/\gent \to \fttz = \halfpd{\tdp}/\Orth(\tdp)
-.$$
+::: {.proposition #prop:500-nikulin-theory-4 title="The degree-two group is precisely the extension image"}
+For the specified primitive inclusion $T_{\mathrm{En}}\subset T_{\mathrm{dP}}$, one has
+$$\operatorname{im}\bigl(\operatorname{Stab}_{O(T_{\mathrm{dP}})}(T_{\mathrm{En}})\to O(T_{\mathrm{En}})\bigr)=\Gamma_{\mathrm{En},2}.$$
+Consequently the period embedding descends to the algebraic morphism
+$$\Psi:\fentwo\longrightarrow\fttz$$
+of [@AEGS25, Lem. 2.8]. On connected domains use the component-preserving subgroups. The extension image is not all of $O^+(T_{\mathrm{En}})$, and this statement does not choose a homomorphic section of the restriction map.
 :::
 
 ::: {.proof}
-It suffices to show that every isometry of $\ten$ extends to an isometry of $\tdp$ preserving $\ten$.
-This follows from a standard lattice-theoretic argument involving discriminant groups: let $S = \ten = U \oplus U(2) \oplus E_8(2)$ and $T = \sen = U(2) \oplus E_8(2) = S^{\perp L}$ where $L = \lkt$.
-We note that
-$$
-A_S = A_{U(2)} \oplus A_{E_8(@)} = C_2^2 \oplus C_2^{8} \cong C_2^{10} \cong A_T
-,$$
-and that $S$ and $T$ are both even indefinite 2-elementary lattices.
-By [@Nik80, Thm. 3.6.3], the restrictions $\Orth(S)\to\Orth(A_S)$ and $\Orth(T) \to\Orth(A_T)$ are surjective, and thus of $f\in \Orth(S)$, using the fact that $A_S\cong A_T$, the restricted isometry $f_{A_S}$ induces an isometry $f_{A_T}$ on $A_T$, which can be be lifted to an isometry $f_T$ on $T$.
-By construction, $f_{T}$ and $f_{S}$ act identically on $A_S$ and $A_T$, and so lift to an isometry $f\in \Orth(L)$ preserving both $S$ and $T$.
+Let \(L\) denote the full unimodular K3 lattice, let \(S_{\mathrm{En}}=U(2)\perp E(2)\) and \(S_{\mathrm{dP}}=U(2)\subset S_{\mathrm{En}}\) be the invariant lattices, and write \(a,b\) for the isotropic basis of \(S_{\mathrm{dP}}\), with polarization \(H=a+b\). These are the invariant lattices and polarization of [@AEGS25, Defs. 2.3, 2.5–2.6]. Put $S=T_{\mathrm{En}}$ and $M=T_{\mathrm{dP}}$. The required group is exactly
+\[
+ \operatorname{im}\big(\operatorname{Stab}_{O(M)}(S)\to O(S)\big)=\Gamma_{\mathrm{En},2},
+\]
+not \(O(S)\). Here is an independent proof of both inclusions.
+
+* If \(f\in\Gamma_{\mathrm{En},2}\), Definition 2.6 realizes it by an isometry of \(L\) commuting with \(I_{\mathrm{En}}\) and fixing \(H\), hence preserving \(S_{\mathrm{En}}\). The only isotropic vectors \(z\in S_{\mathrm{En}}\) with \((z,H)=2\) are \(a,b\): writing \(z=ma+nb+u\) gives \(m+n=1\) and \(4mn+u^2=0\), with \(mn=m(1-m)\le0\) and \(u^2\le0\), equality in both forcing \(u=0\) and \(m=0\) or \(1\). Thus the realizing isometry permutes \(a,b\), preserves their span \(S_{\mathrm{dP}}\), and hence preserves its orthogonal complement \(M\). Restriction gives the desired integral extension of \(f\).
+* Conversely, for an isometry \(g\in O(M)\) preserving \(S\), its discriminant action transfers across the anti-isometry \(A_M\simeq A_{S_{\mathrm{dP}}}\) supplied by unimodular gluing in \(L\). The discriminant form of \(S_{\mathrm{dP}}=U(2)\) has precisely two nonzero isotropic classes \([a/2],[b/2]\) and one nonsingular class \([(a+b)/2]\). Every discriminant isometry is therefore induced either by the identity or by \(a\leftrightarrow b\), both fixing \(H\). Nikulin Proposition 1.6.1 and Corollary 1.5.2 lift this compatible pair to \(L\). The lift preserves \(S\) and its orthogonal complement, so commutes with \(I_{\mathrm{En}}\), and fixes \(H\). Its restriction belongs to \(\Gamma_{\mathrm{En},2}\).
+
+Equivalently, gluing \(S\perp K\) into \(M\) uses the graph of the identification between the full \(A_{E(2)}\) summand of \(A_S=A_{U(2)}\perp A_{E(2)}\) and \(A_K\). Indeed the additional representatives are \((z,0)=((z,z)+(z,-z))/2\), for \(z\in E\). Thus preservation of this discriminant summand is a necessary condition for extension. The reflection in the following counterexample violates it by sending \([(t,t)/2]\) to a class with nonzero \(B\)-component \([p/2]\).
+
+Restrict to the component-preserving subgroup when working on the connected type IV domain; an extension has the same action on an oriented positive two-plane in \(S\).
+
+
+The denominator of the source is therefore the degree-two stabilizer, so all its representatives extend. This is the required equivariance, and algebraicity is the arithmetic quotient assertion in [@AEGS25, Lem. 2.8].
+:::
+
+::: {.example #ex:enriques-isometry-no-del-pezzo-extension title="A component-preserving Enriques isometry that does not extend"}
+Write \(E=E_8(-1)\), \(B=U(2)\) with isotropic basis \(p,q\), \((p,q)=2\), and use the displayed primitive inclusion:
+\[
+ S=T_{\mathrm{En}}=U\perp B\perp\Delta E
+ \subset M=T_{\mathrm{dP}}=U\perp B\perp(E\perp E).
+\]
+Here \(\Delta E=\{(z,z):z\in E\}\cong E(2)\). Choose adjacent simple roots \(r,t\in E\) with \(r^2=t^2=-2\), \((r,t)=1\). Put \(w=p+(r,r)\in S\). Then \(w^2=-4\), and \((w,S)\subseteq2\mathbb Z\). Consequently the reflection
+\[
+ s_w(x)=x+\frac{(x,w)}2w
+\]
+is an integral involutive isometry of \(S\). It preserves a positive-plane component because \(w^\perp\) has signature \((2,9)\) and it fixes every vector there.
+
+Suppose \(g\in O(M)\) extends \(s_w\). It must preserve \(K=S^{\perp M}=\{(z,-z):z\in E\}\). In the rational orthogonal decomposition \(M_{\mathbb Q}=S_{\mathbb Q}\perp K_{\mathbb Q}\), take the integral vector \(x=(t,0)\) of the two \(E\) summands. Then
+\[
+ x=\tfrac12(t,t)+\tfrac12(t,-t),
+ \qquad
+ s_w\big(\tfrac12(t,t)\big)=\tfrac12(t,t)+\tfrac12 w.
+\]
+The second equality follows from \(((t,t)/2,w)=1\). Since \(g(K_{\mathbb Q})=K_{\mathbb Q}\) and \(K_{\mathbb Q}\) has zero \(B\)-component, the \(B\)-component of \(g(x)\) is \(p/2\). This is not in \(B\), contradicting the displayed direct-sum decomposition of \(M\) over \(\mathbb Z\). Thus there is **no** integral extension to \(M\).
+
+This is an exact calculation, independent of any computational provider or completeness assumption.
+
+
 :::
 
 ::: {.lemma
@@ -291,12 +325,7 @@ There exists a closed subscheme $X \subset \fttz$ such that $\fentwo$ is canonic
 :::
 
 ::: {.proof}
-The result follows by restricting the period morphism $\Psi$ to its scheme-theoretic image $X$ and replacing it by $\Psi: \fentwo \to X$.
-The morphism $\Psi$ is finite and birational.
-Birationality is established by the fact that $\Psi$ is an open immersion over the locus of smooth, generic Enriques surfaces, and thus is birational onto its image.
-Finiteness holds since $\Psi$ is proper and quasi-finite.
-Both $\fentwo$ and $\fttz$ are normal since they are complex analytic manifolds, following @BB66. The closed subscheme $X$ inherits normality as a subscheme of a normal variety.
+By [@AEGS25, Lem. 2.8], with the degree-two extension image of @prop:500-nikulin-theory-4, $\Psi$ is finite and generically injective onto a reduced closed subvariety $X$. In characteristic zero this makes it birational onto $X$. The source arithmetic quotient is normal: locally its analytic ring is the invariant ring of a normal domain under a finite stabilizer, and such invariants are normal. An arithmetic quotient may have quotient singularities, so it need not be a complex manifold.
 
-By Zariski's Main Theorem, a finite birational morphism from a normal variety to an integral variety identifies the source with the normalization of the target.
-Therefore, $\Psi\colon \fentwo \to X$ exhibits $\fentwo$ as the normalization of $X$.
+On an affine open $\Spec A$ of $X$, its finite inverse image has ring $D$ with $A\subset D\subset\Frac A$ and $D$ normal. Every element of the integral closure of $A$ is integral over $D$ and hence lies in $D$, while $D$ is integral over $A$. Thus $D$ is the integral closure of $A$, proving that the source is the normalization. The image need not be normal: $\CC[t^2,t^3]\subset\CC[t]$ is the elementary finite birational counterexample to inheriting normality from an ambient normal variety. Actual nonnormal points of this Enriques image are given in @thm:enriques-nl-interior-multibranch.
 :::

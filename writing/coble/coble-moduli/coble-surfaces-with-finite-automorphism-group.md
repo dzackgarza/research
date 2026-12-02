@@ -124,7 +124,52 @@ $$
 Since $k(X)$ is a field, $\tau(z)=z$ for every $z$, whence $\tau=\id$. Thus **there is no nontrivial geometric deck involution** in characteristic $2$; the infinitesimal group scheme $\mu_2$ is not an order-two automorphism on geometric points, since $\mu_2(k)=\{1\}$. The source [@Kon21, §3], which assumes characteristic different from $2$, therefore does **not** define the displayed $R$-invariant through a covering involution on an arbitrary characteristic-two Coble surface. A characteristic-two analogue would require a separate definition and proof involving the $\mu_2$ action and the potentially singular cover. This does not change @def:strong-coble-surface or the characteristic-two canonical-cover theorem of @prop:strong-coble-is-terminal-coble.
 
 Under the hypotheses of @def:coble-r-invariant, a $(-2)$-curve $C$ contributes $\delta^\pm=\tilde C^+\pm\tilde C^-$, and a $(-1)$-root $2e+\tfrac12\beta_i+\tfrac12\beta_j$ contributes $\delta^+=2\tilde E+\tilde B_i+\tilde B_j$ and $\delta^-=\tilde B_i\pm\tilde B_j$, so both kinds of effective irreducible root are visible in $h^\pm$ [@Kon21, §3].
-Two differences from the Enriques case are recorded in [@Kon21, §3] and matter below: the overlattice $K_H$ may contain $(-1)$-vectors, and it does as soon as $n\ge2$, the $(-1)$-vectors being $\tfrac12(\tilde B_i+\tilde B_j)$; and $\CM(S)$ need not be $E_{10}$, so the $R$-invariant is not a refinement of a single lattice statement (@lem:kondo-possible-characteristics(1)).
+The boundary vectors of [@Kon21, §3] are the individual $\tilde B_i$ under the embedding $K_H(2)\hookrightarrow L^-$: they have square $-2$ there and square $-1$ with the unscaled form on $K_H$. The half-sum $(\tilde B_i+\tilde B_j)/2$ has square $-1$ in the K3 rational Picard space, so cannot belong to the even K3 Picard lattice; its square after dividing the pairing by two would instead be $-1/2$. For complex Coble surfaces, $\CM(S)\simeq E_{10}$ for every number of boundary components by @prop:kondo-coble-mukai-is-e10. This does not identify the different lattice $K_H$ or make its unscaled pairing integral. The three geometric examples below are in characteristic three [@Kon21, Table 2].
+
+::: {.proposition #prop:coble-r-invariant-scaling title="The scale and boundary vectors in the geometric R-invariant"}
+For the actual Coble types V, MI and MII of [@Kon21, Table 2, Props. 4.8, 4.19, 4.22], the unscaled $K_H$ is nonintegral, with absolute determinant $3/2$, $9/4$, and $9/4$, respectively. In type MII it is $D_8^\vee\oplus A_2^{\oplus2}$ with its rational unscaled pairing. For every strong Coble surface in characteristic different from two with $n\ge2$, each ramification class $\tilde B_i$ lies in $K_H(2)$ and yields a norm-$-1$ vector of the unscaled $K_H$. Discriminant-form calculations must use the integral scaled lattice and must not treat the three unscaled rational forms as integral lattices.
+:::
+
+::: {.proof}
+**The classified rational extensions.**
+
+Use the existing definition \(K_H=\{x\in\frac12K:[2x]\in H\}\). As proved on the page, \(K_H/K\cong H\). Consequently, by changing an integral basis of the free abelian groups, \(|\det K_H|=|\det K|/|H|^2\), with the **unscaled** rational pairing. The classified examples give:
+
+| Type | \(K\) | \(|H|\) | \(|\det K_H|\) |
+|---|---|---:|---:|
+| V | \(E_7\oplus A_2\oplus A_1^2\) | 4 | \(24/16=3/2\) |
+| MI | \(A_5^2\oplus A_1^2\) | 8 | \(144/64=9/4\) |
+| MII | \(D_8\oplus A_2^2\) | 4 | \(36/16=9/4\) |
+
+An integral Gram matrix has integer determinant. Thus **none of these three \(K_H\) is an integral lattice with its unscaled pairing**. The arithmetic is independent of any implementation: the \(A_m\) tridiagonal Cartan determinant is \(m+1\) by the recurrence \(d_m=2d_{m-1}-d_{m-2}\) with \(d_0=1,d_1=2\); \(D_8\) has index two in the standard Euclidean integer lattice, hence determinant 4; the \(E_7\) diagram with arms of lengths 1, 2, 3 has determinant \(2\cdot3\cdot4(2-\frac12-\frac23-\frac34)=2\) by taking the Schur complement of its central vertex. Changing signs does not affect absolute determinants.
+
+In particular there is no integral discriminant form of these unscaled \(K_H\) in the usual sense. This does not refute Kondō's classification or the page's proof of the scaled embedding. It proves that the scale factor cannot be dropped even for actual Coble surfaces, and that one must not treat every \(K_H\) as an integral overlattice of \(K\).
+
+**The MII pairing.**
+
+Write the root lattice \(D_8=\{z\in\mathbb Z^8:\sum z_i\equiv0\bmod 2\}\) with negative Euclidean form. The gluing condition in the definition shows that \(\gamma:K/2K\to\mathrm{CM}(S)/2\mathrm{CM}(S)\) preserves the quadratic functions \(q([x])=x^2/2\bmod2\): for a representative \(k\in K\), take \(c\in\mathrm{CM}(S)\) representing \(\gamma([k])\) and the corresponding vectors \(\delta^-\in K(2)\), \(\delta^+=\pi^*c\). The sum of the defining half-sum relations gives \((\delta^-+\delta^+)/2\in\operatorname{Pic}(X)\). Its norm is \((k^2+c^2)/2\), which is even. Thus the two quadratic values agree modulo 2. Polarizing implies \(H=\ker\gamma\) lies in the radical of the bilinear form \((x,y)\bmod2\) on \(K/2K\).
+
+For MII, \(K=D_8\oplus A_2^2\). The \(A_2\) summands are nondegenerate modulo 2. Directly, \(D_8^\vee=\mathbb Z^8\cup((\frac12,\ldots,\frac12)+\mathbb Z^8)\): pair with \(e_i-e_j,e_i+e_j\) to obtain this description. Hence \(2D_8^\vee\subset D_8\), and the radical of the bilinear form on \(D_8/2D_8\) is \(2D_8^\vee/2D_8\), of order 4. Since the actual \(H\) has order 4 by Proposition 4.22, it is precisely that radical (zero on the \(A_2\) factors). In particular
+\[
+K_H=D_8^\vee\oplus A_2^{\oplus2}
+\]
+as a rational lattice with the unscaled pairing. The vectors \(e_1\) and \(\frac12(e_1+\cdots+e_8)\) lie in \(K_H\), and their pairing is \(-1/2\). This is an explicit counterexample in the actual geometric type, not just a determinant obstruction.
+
+**The boundary vectors.**
+
+Let \(b_i=\widetilde B_i\in\operatorname{Pic}(X)\), so \(b_i^2=-2\), \((b_i,b_j)=0\) for \(i\ne j\). The isometric embedding of \(K_H(2)\) into \(L^-\) in @def:coble-r-invariant uses the scaled pairing. The vector \((b_i+b_j)/2\) in the rational Picard space has square \(-1\), so it cannot lie in the even K3 Picard lattice. As an element of the rational space with pairing divided by two, it would have square \(-1/2\), not \(-1\). Rather, it is **each individual \(b_i\)** that corresponds to a norm-\(-1\) vector in the unscaled \(K_H\), as Kondō actually states on p. 13.
+
+Here is a derivation including existence for arbitrary boundary count. In the unimodular rational-surface Picard lattice \(\operatorname{Pic}(S)\), the only relation among \([B_i]\) modulo 2 is the all-ones relation. To see this, suppose \(\sum \epsilon_iB_i=2D\) in the Picard group, \(\epsilon_i\in\{0,1\}\). Pullback gives \(\sum\epsilon_i b_i=\pi^*D\) in \(\operatorname{Pic}(X)\) (cancel 2, since K3 Picard groups are torsion-free). For an actual divisor representative \(D\), the difference of the two invariant divisors is \(\operatorname{div}(u)\). Therefore \(\sigma(u)/u=\pm1\). If \(+1\), \(u\) is a rational function from \(S\) and its valuations at the ramification curves are all even. If \(-1\), \(u=t h\) for \(h\in k(S)^\times\) and a square-root generator \(t\) of the canonical cover. Its square has odd valuation along every branch component, so \(v_{b_i}(t)\) is odd for every \(i\); multiplying by \(h\) changes these valuations by even numbers. The pullback divisor \(\pi^*D\) has even coefficients at all \(b_i\). Thus the \(\epsilon_i\) are all equal, proving the assertion. The all-ones relation holds since \(\sum B_i=-2K_S\).
+
+By unimodularity and linear duality over \(\mathbb F_2\), choose \(D\in\operatorname{Pic}(S)\) with \((D,B_k)\) odd exactly at \(k=i,j\). Put
+\[
+d^+=2\pi^*D+\sum_k(D,B_k)b_k.
+\]
+This is in \(L^+=\pi^*\mathrm{CM}(S)\), since it is the pullback of \(2D+\frac12\sum_k(D,B_k)B_k\) and pairs to zero with each \(b_k\). Let \(r_\pm=b_i\pm b_j\). Both have square \(-4\), lie in \(L^-\), and \((d^++r_\pm)/2\in\operatorname{Pic}(X)\) by the chosen parities. Consequently both \(r_\pm\) belong to \(h^-\), and their mod-two classes have the same \(\gamma\)-image. Their sum and difference \(2b_i,2b_j\) represent elements of \(H\) in \(K(2)/2K(2)\), so \(b_i,b_j\in K_H(2)\). Each has square \(-2\) in that scaled lattice and square \(-1\) with the unscaled form. This proves the actual assertion for all \(n\ge2\), without assuming existence of a \((-1)\)-curve joining the chosen pair.
+
+
+:::
+
 
 ::: {.corollary #cor:one-boundary-coble-roots-are-curves title="With one boundary component every effective irreducible root is a curve"}
 

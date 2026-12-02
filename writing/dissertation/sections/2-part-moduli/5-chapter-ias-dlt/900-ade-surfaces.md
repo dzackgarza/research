@@ -44,11 +44,11 @@ This determines the singularities of $X$ and the positivity of canonical bundles
 Let $f: X \to Y$ be a double cover of a normal surface $Y$, branched over a reduced effective divisor $C \subset Y$, with $D \subset X$ the reduced branch divisor, i.e., the reduced preimage $D = f^{-1}(C)_{\text{red}}$.
 The classification of such double covers can be organized according to the possible configurations of the boundary divisor $D$:
 
-- **Case I:** $D = \varnothing$ (empty boundary).
-  Here $C = \varnothing$, so $f$ is étale and $X$ is an étale double cover of $Y$.
-  If $Y$ is canonical (e.g., a log Enriques surface or a K3 surface with isolated singularities), then $X$ is canonical as well.
-  In particular, when the étale cover is nontrivial (i.e., $Y$ is an Enriques surface and $X$ is its K3 canonical cover), the involution on $X$ acts freely outside finitely many points; the fixed locus is empty, and the singularities of $Y$ lift to corresponding canonical singularities on $X$.
-
+- **Case I:** $D=\varnothing$ (empty divisorial ramification). A finite separable double cover with no branch divisor is **quasi-étale**: it is étale outside a subset of codimension at least two. It need not be étale at the singular points. For a smooth complex Enriques surface its canonical K3 cover is étale and the covering involution is free. For a singular log Enriques surface of index two the canonical cover can have isolated fixed points. Locally at a quarter point the index-one cover is
+  $$
+  \AA^2/\mu_2\longrightarrow\AA^2/\mu_4,
+  $$
+  where $\mu_4$ acts with weights $(1,1)$. The source has an $A_1$ singularity, the map is étale away from the origin and is not étale at the origin. The target $\tfrac14(1,1)$ is klt and noncanonical: its minimal-resolution discrepancy is $-1/2$, as computed in @thm:coble-log-enriques-resolution. Empty divisorial branch therefore implies neither freeness at singular points nor canonical singularities of the quotient.
 - **Case II:** $D = f^{-1}(C)_{\text{red}}$ is a union of one or two smooth (not necessarily connected) elliptic curves.
   Here, $C \subset Y$ is a union of smooth elliptic curves, and the ramification is transverse and reduced.
   The pair $(X, D)$ is strictly log canonical: at generic points of $D$, the pair is log smooth, and at intersection points, at worst strictly log canonical but not log terminal.
