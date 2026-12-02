@@ -1,0 +1,131 @@
+research#787 -- INTEGRATED INDEPENDENT REVIEW
+
+Reviewed source revision: 0af254fac89a239ce71036f79b1533a6c506cb9c
+Comparison base: omm/main = aeae4bcba91bb35bdbdd98fda8022d9570223bf8
+Reviewed scope: the complete omm/main..HEAD diff (27 files), not only the last commit.
+Source worktree was clean before and after the checks. This review makes no source edit, commit, push, issue comment/closure, or owner-acceptance decision.
+
+VERDICT
+
+The original question is ANSWERED at 0af254fac89a239ce71036f79b1533a6c506cb9c. D2a, D2b, the correctly scoped DK13 Proposition 3.2 comparison, and universal per-symbol D2 citations are MET. The original assertion that the smooth D2b base is all of Delta_2 is ANSWERED--REFUTED by an explicit point with no smooth lift on any normalization branch. This is an openly recorded departure, not a reclassification as MET and not an added generic-multi-root-stratification requirement.
+
+The integrated contribution is aligned with the applicable original requirements and repository governance and has no remaining blocker under the focused review scope. The all-Delta_2 expectation remains false as stated; the exact arithmetic normalization, classical image, and wider smooth image are kept distinct.
+
+ORIGINAL CONTRACT AND EVIDENCE USED
+
+I read issue #787's original body, including its separate D2a/D2b base/fibre/local-system requirements, DK13 Proposition 3.2, the all-Delta_2 clause, and the universal citation clause. I also read owner comment 7336902965: the bounded defects are whole-Delta_2/normalization contradictions, actual/stable-monodromy contradictions, and omitted residual intersections in nefness. Generic multi-root stratification is not required.
+
+The three bounded defects are addressed in the actual source, not merely in review reports:
+* Normalization and images: writing/coble/lattices-and-moduli/moduli-construction.md:2351-2386.
+* Actual/stable monodromy and positive/full orbit comparison: the same file:2884-2948 and writing/coble/lattices-and-moduli/integral-line-and-plane-lifting.md:559-582.
+* Halphen nefness, including residual intersections: moduli-construction.md:2432-2444.
+
+The embedded acceptance and independent-delivery reports name mathematical revision 9aaefa8a63 (their lines 3), and the terminology audit names 88f5adc5 (its line 3). I treated those as historical pointers only. This report is the revision-bound check of 0af254fac8 itself; all focused checks were rerun there. The last local commit changes terminology and report prose but no theorem identifier or proof block.
+
+ACCEPTANCE ITEMS (EACH AT 0af254fac89a239ce71036f79b1533a6c506cb9c)
+
+1. D2a base, fibres, and T_Co local system -- MET.
+
+writing/coble/lattices-and-moduli/moduli-construction.md:1766-1783 defines classical unpolarized objects and distinguishes three bases: the coarse M_Co (no family), the unlabelled presentation stack, and B=V/PGL_3. Lines 1786-1832 construct the genuine relative blow-up, specified square root J of J_0 with J^2=J_0, smooth projective K3 cover, and descent. Lines 1847-1854 identify the fibres as the ten-node sextic blow-ups, smooth anti-bicanonical branch curves, and K3 double covers. Lines 1871-1884 construct the rank-22 integral cohomology system, invariant local system M, and its orthogonal complement T_Co, of rank 11 and signature (2,9), with fibre <2>+E(2). No coarse universal family is invented.
+
+2. D2b base, fibres, and T_Co local system; explicit labelled family -- MET.
+
+moduli-construction.md:2292-2328 treats the degree-two class, including the degenerate alternative, without imposing an F_1+F_2 decomposition as a definition. Lines 2336-2347 define the actual moduli objects over arbitrary complex bases: the D2a K3-cover family plus a global section that is fibrewise the pullback of a nef square-two class in K_S^perp. The fibres carry the stated numerical polarization, and the anti-invariant local system is the same T_Co.
+
+Lines 2419-2450 retain the explicit family over B and its flat sections and descent. The revised nefness proof at 2432-2444 is valid without irreducibility of C_i. On Y_i=Bl_{p_j:j neq i}P2, f_i=3H-sum_{j neq i}E_j has square zero. Since Z is irreducible, its intersection with C_i is proper; equality in the Bezout bound 18 >= 18 forces simple multiplicity at each of the nine blown-up nodes, p_i notin C_i, and no residual intersection or excess tangency. Thus Z'_i and 2C'_i have no common component, lie in |2f_i|, have intersection 4f_i^2=0, and therefore have disjoint supports. Their sections span a base-point-free pencil, whose pullback proves F_i nef. This directly closes the omitted-residual-intersection defect rather than deleting the construction or weakening its conclusion.
+
+3. D2a period map is DK13 Proposition 3.2 in its actual scope -- MET.
+
+moduli-construction.md:2280-2289 compares only the classical K3-cover assignment with DK13, keeps the coarse DK13 space distinct from the actual stack, and does not claim a universal family over M_Co or identify inertia. The published author PDF of Dolgachev--Kondo confirms equation (3.6) for N=<2>+E(2) and Proposition 3.2 as an isomorphism of the classical Coble moduli space with an open subset of D(N)/O(N). The deposited arXiv extraction has earlier-draft equation numbering (3.7); that does not make the printed-publication citation (3.6) incorrect. Lines 91-109 of the deposited extraction also confirm the classical-section hypothesis and open-subset scope. The period map is not extended to the full type-(11,11,1) problem by this citation.
+
+4. The smooth D2b base is all of Delta_2 -- ANSWERED--REFUTED.
+
+moduli-construction.md:2351-2362 states three different loci: D^+/H is the arithmetic period quotient representing the normalization of full Delta_2; D_cl/H is the exact classical image; and (D^+\setminus Z_T)/H is the wider smooth image. The normalization proof relied on is writing/coble/lattices-and-moduli/lattices.md:785-827, including restricted stabilizers, finite fibres, properness, birationality, and normality. The realization arguments are at moduli-construction.md:2368-2376. Neither smaller image is silently replaced by the full normalization.
+
+The counterexample at moduli-construction.md:2378-2386 is complete. In U+U(2)+E_8(2), delta=e-f and r=e+f+e'-f' have Gram matrix -2I_2. Their span is primitive: the (e,f)-coordinate minor is 2, while the complementary (f,e')-minor is -1, giving an integral splitting. A general perpendicular period has integral algebraic lattice exactly their span. On every normalization preimage branch, one of +/-delta,+/-r is the transported branch root and the other remains an integral square-minus-two vector on the excluded intrinsic root arrangement. Hence no smooth polarized Coble lift exists on any branch. This refutes the original all-points expectation itself; no generic multi-root stratification is needed.
+
+5. Every page using Gamma_Co or Gamma_{Co,2} cites the corresponding D2 definition -- MET.
+
+computations/reports/787-gamma-citation-check.py:6-32 separately detects the two symbols and separately requires def:coble-family-unpolarized for Gamma_Co and def:coble-family-degree-two for Gamma_{Co,2}. At HEAD it examines 21 pages and finds zero mismatches. The hidden tracked path writing/.book/open-questions.md is a symlink to the same compliant writing/open-questions.md, not an omitted distinct article.
+
+Neighbouring monodromy/count statements use the proved equalities rather than row labels. In particular:
+* writing/coble/lattices-and-moduli/moduli-construction.md:2884-2937 proves Gamma_Co=O^+(T_Co) and Gamma_{Co,2}=R_gent cap O^+(T_Co) using genuine marked families.
+* integral-line-and-plane-lifting.md:559-582 proves no line/plane/flag splitting on intersection with the positive group and gives counts (1,1,1) and (4,7,13).
+* writing/research-statement/ResearchStatement.md:154-155, writing/coble/lattices-and-moduli/discriminant-orbits-of-the-coble-lattice.md:301-306, and writing/coble/lattices-and-moduli/lattices.md:686-689,777-783 no longer assign stable counts to the actual unmarked stack.
+* The formerly open splitting statements in writing/coble/heegner-report/coble-heegner-research-report.md:2208,3224, writing/open-questions.md:73, and writing/coble/open-problems/open-problems.md:185 now cite the same actual-group and orbit-comparison evidence.
+
+PROOF SOURCES AND OPEN DEPENDENCIES
+
+The acceptance route uses the constructed D2a/D2b objects above; DK13 section 3, equation (3.6) and Proposition 3.2 (printed publication p. 513); AEGS25 sections 2.1 and 2.3, especially Definitions 2.5-2.7; DZ99 section 5.1 for the index-two Halphen pencil; AEH24 Definition 2.2 and Lemmas 2.7-2.8 for actual full-rho-marked K3 families and root/chamber hypotheses; YZZ25 Theorem 3.4 and Propositions 6.5-6.6 for the effective classical marked locus; Nikulin Theorem 3.6.3 and unimodular discriminant gluing; the norm-two orbit theorem cited from Cossec--Dolgachev--Liedtke, Enriques Surfaces I, Corollary 1.5.4; and the book's proved thm:coble-period-surjectivity, thm:coble-torelli-for-pairs, prop:gamma-co-images, thm:coble-monodromy-versus-enriques, and thm:o2-positive-parabolic-families. The two-label ambient computation is explicit at moduli-construction.md:2914-2934.
+
+I reopened the published DK13 author PDF, the AEH manuscript, and DZ99 section 5.1. AEH indeed defines a full rho-marking as an isomorphism of the whole R^2f_*Z intertwining the automorphism, and Lemma 2.7 excludes the anti-invariant roots while Lemma 2.8 supplies the fine marked space. DZ99 indeed identifies the classical Coble sextic as a member of an index-two Halphen pencil. AEGS25's deposited section 2.3 supplies the stated period groups and discriminant divisor.
+
+No UNPROVED dependency remains on this acceptance route. The conditional (L) at moduli-construction.md:2270-2277 is not used by thm:gamma-co-is-the-stack-monodromy. The still-open sign equality for a particular chosen plane presentation (@qst:gamma-co-sign-is-realised), the comparison with the coarse AEGS stack, and generic multi-root stratification are not prerequisites. A period-map bijection on objects is not misrepresented as an equivalence of moduli and arithmetic stacks.
+
+TERMINOLOGY FINDINGS
+
+The final local commit (the rebased counterpart of 5537191e17) preserves theorem identifiers and proof blocks. I scanned all 672 added lines of omm/main..HEAD for the eight audited compounds: cover-retaining, invariant-marked, arithmetic normalization, invariant lattice/plane frame, positive-parabolic, Halphen-labelled-family, disjoint-Halphen-pencil, and square-root base line. Apart from verbatim quotations inside the newly included audit and occurrences of the unchanged identifier thm:o2-positive-parabolic-families, none remains in added contribution prose.
+
+Degree-two and unpolarized moduli are not conflated. The object definitions remain separate at moduli-construction.md:1766-1783 and 2336-2347. The stable positive group belongs to the moduli problem of cor:coble-invariant-marking-monodromy at 2942-2948: an isometry of the invariant integral cohomology local system to constant M_0, not a full rho-marking. D^+/H is explicitly the arithmetic period quotient representing the normalization at 2359, distinct from D_cl/H and (D^+\setminus Z_T)/H at 2360; the same distinction survives in the degree-two remarks at 2513-2528.
+
+The copied computations/reports/787-terminology-audit.txt is byte-identical to .ultramath/smx5umikz/m1/computations/reports/787-terminology-audit.txt. Both have SHA-256 37d06d84ba5588d077552b537912ce8ecc5c33f2c2594f31231cdcb584a3f5ef (cmp exit 0).
+
+As requested, I record rather than resolve a convention conflict: audit line 254 retains the original-issue printed-page locator for DZ99 section 5.1, whereas the newer drafting convention used in the earlier acceptance round prohibited new printed-page locators. The retained locator is bibliographic context, not mathematical evidence. The actual mathematical evidence is the verified pencil and the residual-intersection argument; I did not rewrite the audit.
+
+TEST QUALITY, RED/GREEN EVIDENCE, AND COMMAND OUTPUTS
+
+The numerical scripts use exact integer/SymPy arithmetic. Independently from the intersection form, F_i^2=9-9=0, F_i.K_S=0, F_i.F_j=9-8=1 for i neq j, and h_ij^2=2; a coordinate +/-1 proves primitivity, and the degree-two K3 pullback has square 2*h_ij^2=4. The revised explicit-family script deliberately does not assert irreducibility or nefness. Its unchanged geometric burden is discharged by the page proof, not by NUMERICAL ASSERTIONS HOLD. The degenerate script checks the independent equations F_1.R'=1, h^2=4(F_1.R')-2=2, and h.R'=2(F_1.R')-2=0. Its hard-coded node list is independently supported by the exact rational verification cited at moduli-construction.md:520-523, not by the collinearity assertion alone.
+
+At 0af254fac89a239ce71036f79b1533a6c506cb9c, from the source root:
+
+$ python3 computations/reports/787-gamma-citation-check.py
+pages using either symbol: 21; per-symbol citation mismatches: 0
+exit 0
+
+$ python3 computations/reports/coble_787-explicit-d2b-family.py
+ordered pairs of distinct labels: 90
+h_ij = F_i + F_j: 90 classes, each primitive, of square 2, in K_S^perp
+nefness is proved separately by the base-point-free index-two Halphen pencil
+K3 pullback h-tilde_ij = f^*h_ij has square 4
+NUMERICAL ASSERTIONS HOLD
+exit 0
+
+Its output agrees with the checked-in transcript and contains no elliptic/irreducible-cubic or script-proved-nefness claim.
+
+$ python3 computations/reports/coble_787-degenerate-polarization.py
+K_S^2 = -1; R^2 = -2 and R.K_S = 0; F_1.R' = 1;
+h = 2F_1+R' has h^2 = 2, h.K_S = 0, and h.R' = 0;
+nodes with z=0: [(1,2,0),(-2,-1,0),(1,-1,0)]
+ALL ASSERTIONS HOLD
+exit 0
+
+$ git diff --check omm/main..HEAD
+(no output)
+exit 0
+
+$ python3 scripts/docs_check.py --source
+docs-check FAILED with exactly 48 pre-existing missing-bibliography findings; exit 1 as expected.
+The captured output is byte-identical to .scratch/docs-source-baseline.txt, with SHA-256
+254890db304fe18135c0cbd0198f73c300f7aa6fe213c1f8fdb01ede651bc29d.
+No new finding is introduced on a touched page; this is not represented as a zero-finding gate.
+
+For red/green sensitivity, I replayed the actual strengthened checker against files read from Git objects (not its own final report):
+* omm/main: 21 symbol-using pages, 17 per-symbol mismatches, exit 1. These are per-symbol failures, not the earlier different any-D2-citation count.
+* 0535b91186: the two remaining mismatches in writing/coble/stable-limits/ksba.md and polarizing-divisors-for-coble-moduli.md, exit 1.
+* HEAD: 21 pages, zero mismatches, exit 0.
+
+No full repository gate, full pytest/Sage suite, rendered book, or external CI was run, as explicitly restricted.
+
+INTEGRATION, SCOPE, AND GOVERNANCE
+
+The upstream change to coble-heegner-research-report.md around old line 1864 concerns cusp 245: the central section ring, null-curve alternatives, and remaining effective datum. The contribution's four edits in that file are at current lines 1055,1278,2208,3224 and concern D2 definitions, actual monodromy, and positive/full cusp-orbit transfer. They add no cusp-245 assumption and do not alter the upstream identifiers or effective-datum problem. The hunks are therefore semantically compatible, not merely textually disjoint.
+
+The 27-file scope is confined to the bounded D2 repair, its required downstream citations/monodromy corrections, and its evidence. It does not add a generic stratification programme or unrelated cusp-245 work. No original acceptance item is weakened; all-Delta_2 is explicitly refuted. No unsupported whole-normalization, whole-Delta_2, full-two-component-monodromy, full-rho-marking, or script-proved-nefness assertion was found.
+
+Applicable governance read: .specify/memory/constitution.md, AGENTS.md (evidence, acceptance, documentation and review rules), INTENT.md (research consumer and trust boundaries), README.md, docs/edit-reading-index.md, CONTRIBUTING.md (delivery, test/oracle and writing policies), and computations/AGENTS.md (exact arithmetic and epistemic status). All eight local commits contain policy code c2291c7ab917bf86978a564337f00d5f. The work is not accepted on the owner's behalf.
+
+No current frontier-* or test-guidelines skills were installed or exposed in this environment (checked the available tool surface and repository/native skill locations). I therefore did not invent additional skill requirements. The MathNet translation download endpoint returned HTTP 403, so I did not work around it; the published DK13 content was instead checked directly from the author's public PDF.
+
+FINAL DISPOSITION
+
+At 0af254fac89a239ce71036f79b1533a6c506cb9c the bounded integrated contribution satisfies all applicable D2 requirements except the original all-Delta_2 expectation, which is explicitly and correctly ANSWERED--REFUTED. The source supplies the required bases, fibres, T_Co systems, actual-scope period comparison, normalization/image distinctions, actual/stable groups, residual-intersection proof, and universal per-symbol citations. The focused checks, red/green sensitivity, terminology audit, copied-audit identity, and upstream integration support the verdict. There is no remaining blocker and no smallest concrete correction to request within this review's assigned scope.

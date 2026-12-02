@@ -1,9 +1,10 @@
 research#787 (D2) -- acceptance review record
 
-Reviewed mathematical revision: 9aaefa8a63c81df02adebb36614b5c65bc356866
+Reviewed mathematical revision: 0af254fac89a239ce71036f79b1533a6c506cb9c
 Independent closure verdict: the original question is ANSWERED. This is not an issue
-closing action or a claim of owner acceptance. The independent verification is at
-computations/reports/787-independent-delivery-review.txt.
+closing action or a claim of owner acceptance. The final integrated verification is at
+computations/reports/787-integrated-independent-review.txt; the earlier verification
+remains at computations/reports/787-independent-delivery-review.txt.
 
 MATHEMATICAL STATEMENTS ASSERTED OR USED, WITH PROOF SOURCES
 
@@ -60,29 +61,29 @@ stratification is needed.
 ACCEPTANCE ITEMS
 
 1. D2a: definition of the unpolarized family with base, fibres and T_Co local system.
-VERDICT: MET at 9aaefa8a63. See the D2a proof sources above, including the explicit
+VERDICT: MET at 0af254fac8. See the D2a proof sources above, including the explicit
 cover family, the square root J of the line bundle J_0 on V with J^2=J_0, and descent.
 
 2. D2b: definition of the numerical degree-two family with base, fibres and T_Co local
 system, and the explicit labelled-family construction and its nefness proof using a Halphen pencil of index 2.
-VERDICT: MET at 9aaefa8a63. The definition and explicit family are retained, and the
+VERDICT: MET at 0af254fac8. The definition and explicit family are retained, and the
 residual-intersection defect is eliminated by the argument using disjoint effective members of |2f_i| and the resulting base-point-free pencil.
 The degenerate alternative remains included, without requiring an F_1+F_2 split.
 
 3. The D2a period map is DK13 Proposition 3.2 with its hypotheses checked.
-VERDICT: MET at 9aaefa8a63. lem:d2a-period-map uses DK13's classical hypotheses and
+VERDICT: MET at 0af254fac8. lem:d2a-period-map uses DK13's classical hypotheses and
 open coarse identification only; it asserts neither a universal family over the coarse
 space nor an identification of inertia.
 
 4. The base of D2b is all of Delta_2.
-VERDICT: ANSWERED--REFUTED at 9aaefa8a63. This is a departure from the original
+VERDICT: ANSWERED--REFUTED at 0af254fac8. This is a departure from the original
 expectation, not unfinished work: no smooth preimage exists on any normalization branch
 at the explicit point. The normalization, exact classical image and wider
 smooth image remain separate exactly as required. No stratification requirement is added.
 
 5. Every page using Gamma_Co or Gamma_Co,2 cites the corresponding D2 definitions, and
 neighboring monodromy/count statements agree with them.
-VERDICT: MET at 9aaefa8a63. The checker independently requires D2a for Gamma_Co and
+VERDICT: MET at 0af254fac8. The checker independently requires D2a for Gamma_Co and
 D2b for Gamma_Co,2. It reports 21 pages and zero mismatches. The four formerly open
 cusp-splitting records now use the actual equality plus the comparison of full- and positive-group orbits.
 The stable n=1 counts belong to the moduli problem of cor:coble-invariant-marking-monodromy; the actual unmarked quotient has one
@@ -96,10 +97,10 @@ counterexample, but it incorrectly narrowed original item 5. That scope error is
 corrected in the appendices of this report: the strengthened per-symbol checker first
 reproduced the two D2a omissions, and now exits 0. Successive independent rounds verified
 all three named defects, all 14 earlier direct-citation omissions, all four stale
-splitting records and the three residual notes. The final independent report at
-computations/reports/787-independent-delivery-review.txt finds no remaining blocker.
+splitting records and the three residual notes. The final integrated independent report at
+computations/reports/787-integrated-independent-review.txt finds no remaining blocker.
 
-Checks at 9aaefa8a63:
+Checks at 0af254fac8:
   python3 computations/reports/787-gamma-citation-check.py
     pages using either symbol: 21; per-symbol citation mismatches: 0; exit 0.
   python3 computations/reports/coble_787-explicit-d2b-family.py
