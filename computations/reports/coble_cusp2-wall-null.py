@@ -283,6 +283,25 @@ print()
 print("8. ranks asserted above: wall 17 nodes rank 16 (enlargements 18 nodes rank 18);")
 print("   the two single-path Type III zero sets 15 nodes rank 15; regression 17 nodes rank 17.")
 print()
+print("9. the quotient index of the root lattice in the unimodular cusp lattice")
+for drop in (2, 18):
+    idx = [i for i in range(1, N + 1) if i != drop]
+    B = A.extract([i - 1 for i in idx], [i - 1 for i in idx])
+    det = sp.Integer(B.det())
+    assert det == -4, (drop, det)
+assert sp.Matrix([A.extract([i - 1 for i in range(1, N + 1) if i != 10],
+                            [i - 1 for i in range(1, N + 1) if i != 10]).det()])[0] == 0
+lam = vec({1: 1, 3: 1, 17: 1, 19: 1, **{k: 2 for k in range(4, 17)}})
+coords = [int(lam[i - 1]) for i in range(1, N + 1) if i != 2]
+assert sp.gcd(coords) == 1
+print("   dropping alpha_2 (or alpha_18) gives an 18x18 Gram of determinant -4, so the 19-root")
+print("   span V has index sqrt(4) = 2 in the unimodular lattice U + E_8^2")
+print("   lambda has coordinates %s in that basis, gcd 1: primitive in V" % (coords,))
+print("   primitivity in the unimodular lattice therefore reduces to the single mod-2 test")
+print("   lambda in 2(U + E_8^2), which needs an explicit unimodular realization; the")
+print("   quotient imprimitivity at the null point is 1 or 2 accordingly, and is not decided here")
+print()
+
 print("conclusion: the named point is Type II (lambda = delta, delta^2 = 0).  The named Type III")
 print("A'15 component does not exist there; the fixed-curve and quotient data at that point remain")
 print("undetermined.  Two Type III points of the wall have zero sets consisting solely of a 15-node")

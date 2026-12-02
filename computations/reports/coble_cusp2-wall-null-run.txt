@@ -32,6 +32,14 @@ provenance
 8. ranks asserted above: wall 17 nodes rank 16 (enlargements 18 nodes rank 18);
    the two single-path Type III zero sets 15 nodes rank 15; regression 17 nodes rank 17.
 
+9. the quotient index of the root lattice in the unimodular cusp lattice
+   dropping alpha_2 (or alpha_18) gives an 18x18 Gram of determinant -4, so the 19-root
+   span V has index sqrt(4) = 2 in the unimodular lattice U + E_8^2
+   lambda has coordinates [1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 0, 1] in that basis, gcd 1: primitive in V
+   primitivity in the unimodular lattice therefore reduces to the single mod-2 test
+   lambda in 2(U + E_8^2), which needs an explicit unimodular realization; the
+   quotient imprimitivity at the null point is 1 or 2 accordingly, and is not decided here
+
 conclusion: the named point is Type II (lambda = delta, delta^2 = 0).  The named Type III
 A'15 component does not exist there; the fixed-curve and quotient data at that point remain
 undetermined.  Two Type III points of the wall have zero sets consisting solely of a 15-node
