@@ -1,15 +1,15 @@
 # Status
 
-REFUTED. The forward marked-root boundary Torelli implication is false at cusp $5$: two permitted degree-two markings of one AEGS cusp-five degeneration have exactly the same KSBA stable pair, while their additional $T_{\mathrm{Co}}$-roots lie in different actual $\Gamma_{\mathrm{Co},2}$-orbits.
+REFUTED. Both marked-root boundary Torelli implications fail at cusp $5$. The forward implication is false: two permitted degree-two markings of one AEGS cusp-five degeneration have exactly the same KSBA stable pair, while their additional $T_{\mathrm{Co}}$-roots lie in different actual $\Gamma_{\mathrm{Co},2}$-orbits. The reverse implication is also false: two actual Type II degenerations have the same additional $T_{\mathrm{Co}}$-root $r_{12}$, hence identity transport in $\Gamma_{\mathrm{Co},2}$, but nonisomorphic KSBA stable pairs.
 
-The gate reports:
+The goals report:
 
 ```
-REFUTED #2. The argument was checked by: model.
-  self: PASS: statement, allowed-group hypotheses, folded lengths, vanishing-class identity, distinct root invariant, normalized-versus-unnormalized scope and all base consumers checked.
-  compute: PASS: exact Sage run verifies discriminant-summand controls, q_W projections, folded lengths and all square/orthogonality relations; no capped search is used for the invariant.
-  model: PASS: two independent mathematical reviews accept the allowed-group counterexample and its scope, with no non-Gent matrix or #671 claim.
+REFUTED #2: forward marked-root implication. The argument was checked by compute and model.
+#7 REFUTED: reverse marked-root implication, with component types C6+C2 versus C4+C4. Checks: compute, model.
 ```
+
+The full ledger additionally records the original `self` and `compute` checks on the forward example. No normalized-closure, direct-semifan, or #671 claim follows from either counterexample.
 
 ## The counterexample and its proof
 
@@ -26,8 +26,12 @@ The B2 pair theorem and `thm:cusp-diagram-tco(1)` put $(\eta_5,\delta)$, $(\eta_
 - Documentation source checker: `python3 scripts/docs_check.py --source`, which fails on pre-existing missing-bibliography-key findings, none on the three edited pages. The log is `checks/docs-source.txt`.
 - The one-page render was attempted directly. Pandoc starts, then fails with `withBinaryFile: does not exist`; see `checks/render-ksba.txt`. No render pass is claimed. The `docs-lint` wrapper cannot reach source checks because the shared `~/.pandoc/bib/references.bib` is absent; see `checks/docs-lint-ksba.txt`.
 
+## Reverse implication
+
+See `work/reverse-proof.md` and `checks/6-proof.md`, accepted by the independent `smx624lfv/m2` review. Two actual Type II stable degenerations are built by explicit type-IV tube arcs and stable reduction. Both have the same permitted extra-root decoration $r_{12}$, so the identity is an actual $\Gamma_{\mathrm{Co},2}$ transporter. Their central stable pairs have component types $\widetilde C_6+\widetilde C_2$ and $\widetilde C_4+\widetilde C_4$, respectively, and are therefore nonisomorphic. The exact finite replay is recorded in `checks/6-compute.md`, the independent acceptance in `checks/6-model.md`.
+
 ## Scope and remaining obligations
 
-The normalized arithmetic restriction and normalized stable-pair closure are unchanged. The decorated orbit partition $\{12\},\{13,14\}$ remains a theorem, not a stable-pair separation. The conditional transport lemma is also unchanged; this example supplies no decorated semitoroidal identification. The direct projective construction, stable-divisor agreement with Heegner specialization and all four period-map compatibilities required by #671 Target B remain open, as do the direct degeneration obligations of #669.
+The normalized arithmetic restriction and normalized stable-pair closure are unchanged. The decorated orbit partition $\{12\},\{13,14\}$ remains a theorem, not a stable-pair separation. The conditional transport lemma is unchanged; these examples supply no decorated semitoroidal identification. Independent review `smx624lfv/m4/F2-report.md` confirms that `prob:restricted-semifan` still lacks the root-marked simultaneous ADE/dlt resolution and the direct component/conductor/gluing normal forms; this is a separate obligation, not discharged by either counterexample. The direct projective construction, stable-divisor agreement with Heegner specialization and all four period-map compatibilities required by #671 Target B also remain open.
 
-A Lean declaration was not produced because the accepted result is a counterexample with exact computation, not a contested proof of the conjecture. No Sage stabilizer-completeness assumption, bounded orbit decision or #860 finite-class theorem is used. The old non-$\Gamma_{\mathrm{En},2}$ matrix is retained only as a negative audit and is not a premise of the final result.
+A Lean declaration was not produced because the accepted results are counterexamples with exact computation, not a contested proof of the conjecture. No Sage stabilizer-completeness assumption, bounded orbit decision or #860 finite-class theorem is used. The old non-$\Gamma_{\mathrm{En},2}$ matrix is retained only as a negative audit and is not a premise of either result.

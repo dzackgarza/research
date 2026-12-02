@@ -344,7 +344,7 @@ The former additional rule that a restricted Coble wall is irrelevant exactly wh
 
 The normalized polarized arithmetic closure is already identified by @cor:coble-polarized-semitoroidal-closures with the restricted semitoroidal compactification, through the normalization and stable-pair birationality inputs of @cor:coble-degree-two-ksba-normalization. This concerns the normalized closure, not the unnormalized boundary and not a universal stable-pair moduli space for the unpolarized stack.
 
-The remaining marked-root boundary Torelli assertion is decided negatively by @ex:coble-no-moduli-loss-counterexample: one actual cusp-five stable pair has two permitted Enriques markings whose additional $T_\Co$-roots lie in different $\Gamma_{\Co,2}$-orbits. An isomorphism of stable pairs therefore need not induce an element of $\Gamma_{\Co,2}$ carrying one marked root to the other. This was not a hypothesis of the normalized arithmetic restriction in research#739. It does not address #671's Target B, which further requires the direct projective comparison and all four period-map compatibilities.
+Both directions of the marked-root boundary Torelli assertion are refuted. By @ex:coble-no-moduli-loss-counterexample, an isomorphism of stable pairs need not induce an element of $\Gamma_{\Co,2}$ carrying one marked root to the other. Conversely, @ex:coble-reverse-marked-root-fails gives two actual Type II degenerations with the same additional root $r_{12}$ but nonisomorphic stable pairs: identity transport of that root still need not give stable-pair isomorphism. Neither implication is a hypothesis of the normalized arithmetic restriction in research#739. The direct root-marked contraction and quotient-normal-form comparison in @prob:restricted-semifan, and #671's Target B with its direct projective comparison and all four period-map compatibilities, are separate unproved obligations.
 :::
 
 ::: {.proposition #prop:ksba-period-extension-normalized-closure title="Period extension from normalized arithmetic restriction"}
@@ -515,6 +515,51 @@ Consequently the identity isomorphism of stable pairs does not induce an element
 - **<1>4. Q.E.D.** Steps <1>1 and <1>2 give two permitted decorations with exactly the same stable pair, and <1>3 distinguishes their root orbits. The common cone @thm:face-irrelevant-marking(3) is not used as a substitute for the actual stable pair: it is unchanged along with the fibre itself.
 :::
 
+::: {.example #ex:coble-reverse-marked-root-fails title="Root transport does not imply stable-pair isomorphism"}
+There are two actual Type II degenerations $\xi_A,\xi_B$ of degree-two Coble pairs in the marked cusp-five chart with the same additional $T_\Co$-root decoration $r_{12}$ -- literally, not merely in one $\Gamma_{\Co,2}$-orbit -- but with nonisomorphic stable pairs. Their stable component types are respectively $\widetilde C_6+\widetilde C_2$ and $\widetilde C_4+\widetilde C_4$. The identity of $\Gamma_{\Co,2}$ therefore transports the first marked root to the second without giving an isomorphism of the stable pairs. Thus the converse of the failed forward marked-root implication is also false at cusp $5$.
+:::
+
+::: {.proof}
+- **<1>1. The two Type II directions.** Set $\eta=\eta_5$ and use the cusp-five roots of @prop:coble-root-orbits-cusp-five, with $r_{11}=-\delta$. The two primitive vectors
+  $$
+  \begin{aligned}
+  \lambda_A&=r_1+r_2+r_3+r_4+r_{10}+r_{11}+r_{12},\\
+  \lambda_B&=r_1+r_2+r_{10}+r_{11}+r_{14}
+  \end{aligned}
+  $$
+  are the isotropic radicals of two maximal parabolic configurations. Their ordered pairings with $r_1,\ldots,r_{14}$ are respectively
+  $$
+  (0,0,0,0,2,0,0,2,4,0,0,0,0,2),\qquad
+  (0,0,2,0,0,0,2,2,2,0,0,0,0,0).
+  $$
+  Hence each vector lies in $\delta^\perp\cap r_{12}^\perp$. The corresponding relevant affine components are
+  $$
+  \widetilde C_6[1,2,3,4,10,11,12]+\widetilde C_2[6,7,13],
+  \qquad
+  \widetilde C_4[1,2,10,11,14]+\widetilde C_4[4,5,6,12,13].
+  $$
+  Each component contains a relevant vertex, so both rays survive the coarsening determined by @prop:fen2-stable-limit-strata(1). All thirteen maximal parabolic subdiagrams and their survival counts are checked exactly in `computations/reports/coble_650-cusp-five-typeii-rays.py` and its committed run file.
+
+- **<1>2. Actual stable degenerations.** Put
+  $$
+  f_0=\frac{e+f}{4}-\frac{\eta}{16},\qquad
+  f_0^2=0,\quad (f_0,\eta)=1,\quad f_0\cdot\delta=0.
+  $$
+  For $*\in\{A,B\}$, choose a positive integer $m_*$ such that $m_*\lambda_*$ represents a class in the unipotent translation lattice at $\eta$, and take the tube period arc
+  $$
+  z_*(t)=z_*^0+\frac{\log t}{2\pi i}m_*\lambda_*,\qquad
+  \Omega_*(t)=f_0+z_*(t)-\tfrac12(z_*(t),z_*(t))\eta .
+  $$
+  Choose $z_*^0$ generically with imaginary part in the open positive cone. Then $\Omega_*(t)^2=0$, $(\Omega_*(t),\eta)=1$, and $(\Omega_*(t),\overline{\Omega_*(t)})>0$ for all sufficiently small $t\ne0$, so this is a genuine period point. Its leading nilpotent direction is isotropic, and its limiting isotropic plane is $\langle\eta,\lambda_*\rangle$, not merely the original cusp line. A toroidal refinement therefore gives a limit in the open stratum of the corresponding Type II ray.
+
+  The actual degree-two Coble period locus contains a dense algebraic open of the full Heegner quotient (@prop:coble-polarized-actual-period-loci), and its normalized closure is the restricted semitoroidal compactification (@cor:coble-polarized-semitoroidal-closures). The open choice of $z_*^0$ keeps the punctured arc in that actual locus and away from lower boundary strata. Stable reduction after a finite base change, or equivalently pullback of the AEGS stable family through this arc and separatedness, produces an actual degeneration $\xi_*$ with the central pair classified by that normalized boundary arc [@AEGS25, Thm. 5.9, printed pp. 611--612]. No direct regular Coble action or a normal form on a direct Coble Kulikov model is asserted.
+
+- **<1>3. The same permitted decoration and the nonisomorphism.** The permitted marking $h_0$ with $h_0\delta=r_{12}$ of @ex:coble-no-moduli-loss-counterexample may be used unchanged on both degenerations, without altering either family or central pair. Both additional root decorations are the same class $r_{12}$, and both monodromy directions satisfy $\lambda_*\cdot r_{12}=0$. Thus $\operatorname{id}_{T_\Co}\in\Gamma_{\Co,2}$ transports one decoration to the other. This is boundary decoration and wall incidence, not a second persistent nodal class on a smooth Coble K3 cover.
+
+  On the other hand, Type II divisor models carry the Enriques involution, their KSBA limits are computed by the relative Proj of the half-divisor model, and their actual component types are the relevant components of the maximal parabolic subdiagram [@AEGS25, Cor. 4.9 and §7.4, printed p. 622]. Hence $\xi_A$ has component types $\widetilde C_6,\widetilde C_2$, whereas $\xi_B$ has two components of type $\widetilde C_4$. The ABCDE surfaces distinguish these by their normalized components, their non-klt loci and their boundary and ramification configurations [@AEGS25, §7.4 and §6.5, printed pp. 617--618, 622]. Consequently the two actual central pairs are nonisomorphic.
+
+- **<1>4. Q.E.D.** The identity transports the common $r_{12}$ decoration, but no isomorphism of stable pairs exists because the stable component types differ. Neither cone equality nor inequality of normalized coarse points substitutes for the componentwise comparison. This settles the reverse marked-root implication negatively; it does not affect the normalized restriction or supply the direct normal forms required by @prob:restricted-semifan.
+:::
 
 ::: {.theorem #thm:no-moduli-loss title="The arithmetic marked-root quotient at the marked cusps"}
 
@@ -530,7 +575,7 @@ The arithmetic quotient theorem does not imply separation of stable pairs, and @
 
 
 ::: {.remark #rmk:cusp-five-stable-pairs title="The decorated root orbits are not separated by the KSBA stable pair"}
-The decorations $12$ and $13$ are realized by the two permitted markings of the AEGS cusp-five degeneration in @ex:coble-no-moduli-loss-counterexample. Their KSBA stable pairs are not merely isomorphic: they are exactly the same. The independence of the two arithmetic orbits in @prop:coble-root-orbits-cusp-five is therefore a distinction of decorations, not of KSBA points.
+The decorations $12$ and $13$ are realized by the two permitted markings of the AEGS cusp-five degeneration in @ex:coble-no-moduli-loss-counterexample. Their KSBA stable pairs are not merely isomorphic: they are exactly the same. The independence of the two arithmetic orbits in @prop:coble-root-orbits-cusp-five is therefore a distinction of decorations, not of KSBA points. Conversely, @ex:coble-reverse-marked-root-fails realizes the same $r_{12}$ decoration on two Type II pairs with different stable component types; even identity transport of the decoration does not recover stable-pair isomorphism. These are statements about actual stable pairs, not about the combinatorial instructions that may determine a common stratum.
 :::
 
 ::: {.proposition #prop:coble-root-orbits-cusp-five title="The two marked cusp-five root orbits, by an invariant of the entire arithmetic group"}

@@ -1,0 +1,428 @@
+docs-terms: 1450 term forms; 10 references verified
+
+[1mpandoc [22m
+  to: html
+  output-file: open-questions.html
+  standalone: true
+  toc: true
+  number-sections: true
+  title-prefix: Coble and Enriques surfaces
+  section-divs: true
+  html-math-method: mathjax
+  wrap: none
+  default-image-extension: png
+  toc-depth: 3
+  css:
+    - tikz-diagrams.css
+  number-offset:
+    - 135
+  
+[1mmetadata[22m
+  crossref:
+    chapters: true
+  document-css: false
+  link-citations: true
+  date-format: long
+  lang: en
+  bibliography:
+    - .assets/references.bib
+    - .assets/refs-web.bib
+    - coble/coble_supplement.bib
+    - coble/heegner-report/coble_references.bib
+  tikz:
+    cache: true
+    svg-engine: pdftocairo
+  custom-numbered-blocks:
+    appearances:
+      thmlike:
+        container: quartothmlike
+    groups:
+      blocks:
+        appearance: thmlike
+    classes:
+      theorem:
+        group: blocks
+        label: Theorem
+        listin:
+          - results
+      lemma:
+        group: blocks
+        label: Lemma
+        listin:
+          - results
+      corollary:
+        group: blocks
+        label: Corollary
+        listin:
+          - results
+      proposition:
+        group: blocks
+        label: Proposition
+        listin:
+          - results
+      conjecture:
+        group: blocks
+        label: Conjecture
+        listin:
+          - results
+          - outstanding-work
+      definition:
+        group: blocks
+        label: Definition
+        listin:
+          - definitions
+      example:
+        group: blocks
+        label: Example
+      construction:
+        group: blocks
+        label: Construction
+        listin:
+          - definitions
+      notation:
+        group: blocks
+        label: Notation
+        listin:
+          - definitions
+      convention:
+        group: blocks
+        label: Convention
+        listin:
+          - definitions
+      exercise:
+        group: blocks
+        label: Exercise
+      problem:
+        group: blocks
+        label: Problem
+      question:
+        group: blocks
+        label: Question
+        listin:
+          - outstanding-work
+      remark:
+        group: blocks
+        label: Remark
+      warning:
+        group: blocks
+        label: Warning
+      observation:
+        group: blocks
+        label: Observation
+      note:
+        group: blocks
+        label: Note
+      claim:
+        group: blocks
+        label: Claim
+      assumption:
+        group: blocks
+        label: Assumption
+  theme:
+    light: cosmo
+    dark: darkly
+  code-copy: true
+  smooth-scroll: true
+  unit: reference
+  status: open
+  tags:
+    - open-problems
+    - conjectures
+    - register
+  hide-description: true
+  title: "[[135]{.chapter-number}\_ [Open questions and conjectures]{.chapter-title}]{#sec-open-questions .quarto-section-identifier}"
+  
+[33mWARN: open-questions.html: Unable to resolve crossref @sec-open-statements[39m
+[33mWARN: open-questions.html: Unable to resolve crossref @sec-open-statements[39m
+[33mWARN: open-questions.html: Unable to resolve crossref @sec-open-statements[39m
+[33mWARN: open-questions.html: Unable to resolve crossref @sec-status-ledger[39m
+[33mWARN: open-questions.html: Unable to resolve crossref @sec-coble-dlt[39m
+[33mWARN: open-questions.html: Unable to resolve crossref @sec-nodal-enriques-moduli-program[39m
+[33mWARN: open-questions.html: Unable to resolve crossref @sec-halphen-index-2-moduli-program[39m
+[33mWARN: open-questions.html: Unable to resolve crossref @sec-nodal-enriques-moduli-program[39m
+docs-terms: 1450 term forms; 10 references verified
+
+[1mpandoc [22m
+  to: html
+  output-file: coble-heegner-research-report.html
+  standalone: true
+  toc: true
+  number-sections: true
+  title-prefix: Coble and Enriques surfaces
+  section-divs: true
+  html-math-method: mathjax
+  wrap: none
+  default-image-extension: png
+  toc-depth: 4
+  css:
+    - ../../tikz-diagrams.css
+  number-offset:
+    - 130
+  
+[1mmetadata[22m
+  crossref:
+    chapters: true
+  document-css: false
+  link-citations: true
+  date-format: long
+  lang: en
+  bibliography:
+    - ../../.assets/references.bib
+    - ../../.assets/refs-web.bib
+    - ../../coble/coble_supplement.bib
+    - ../../coble/heegner-report/coble_references.bib
+  tikz:
+    cache: true
+    svg-engine: pdftocairo
+  custom-numbered-blocks:
+    appearances:
+      thmlike:
+        container: quartothmlike
+    groups:
+      blocks:
+        appearance: thmlike
+    classes:
+      theorem:
+        group: blocks
+        label: Theorem
+        listin:
+          - results
+      lemma:
+        group: blocks
+        label: Lemma
+        listin:
+          - results
+      corollary:
+        group: blocks
+        label: Corollary
+        listin:
+          - results
+      proposition:
+        group: blocks
+        label: Proposition
+        listin:
+          - results
+      conjecture:
+        group: blocks
+        label: Conjecture
+        listin:
+          - results
+          - outstanding-work
+      definition:
+        group: blocks
+        label: Definition
+        listin:
+          - definitions
+      example:
+        group: blocks
+        label: Example
+      construction:
+        group: blocks
+        label: Construction
+        listin:
+          - definitions
+      notation:
+        group: blocks
+        label: Notation
+        listin:
+          - definitions
+      convention:
+        group: blocks
+        label: Convention
+        listin:
+          - definitions
+      exercise:
+        group: blocks
+        label: Exercise
+      problem:
+        group: blocks
+        label: Problem
+      question:
+        group: blocks
+        label: Question
+        listin:
+          - outstanding-work
+      remark:
+        group: blocks
+        label: Remark
+      warning:
+        group: blocks
+        label: Warning
+      observation:
+        group: blocks
+        label: Observation
+      note:
+        group: blocks
+        label: Note
+      claim:
+        group: blocks
+        label: Claim
+      assumption:
+        group: blocks
+        label: Assumption
+  theme:
+    light: cosmo
+    dark: darkly
+  code-copy: true
+  smooth-scroll: true
+  title: "[130]{.chapter-number}\_ [Degree-2 Coble Surfaces and the Coble Heegner Divisor]{.chapter-title}"
+  subtitle: A mathematical research report on the established framework, precise constructions, open comparison problems, and proof strategies
+  author: Working research report
+  date: '2026-07-23'
+  crossrefYaml: pandoc-crossref.yaml
+  header-includes:
+    - |
+      \usepackage{amsmath,amssymb,amsthm,mathtools}
+      \usepackage{tikz-cd}
+      \usepackage{booktabs,longtable}
+      \newtheorem{theorem}{Theorem}[section]
+      \newtheorem{proposition}[theorem]{Proposition}
+      \newtheorem{lemma}[theorem]{Lemma}
+      \newtheorem{corollary}[theorem]{Corollary}
+      \theoremstyle{definition}
+      \newtheorem{definition}[theorem]{Definition}
+      \newtheorem{construction}[theorem]{Construction}
+      \newtheorem{problem}[theorem]{Problem}
+      \theoremstyle{remark}
+      \newtheorem{remark}[theorem]{Remark}
+      \newtheorem{warning}[theorem]{Warning}
+  hide-description: true
+  
+[WARNING] Citeproc: citation cor:four-groups-decided not found
+[WARNING] Citeproc: citation def:labeled-centralizer-image not found
+[WARNING] Citeproc: citation prob:coxeter-completeness not found
+[WARNING] Citeproc: citation thm:B25 not found
+[33mWARN: coble/heegner-report/coble-heegner-research-report.html: Unable to resolve crossref @sec-unimodular-lattice-classification[39m
+[33mWARN: coble/heegner-report/coble-heegner-research-report.html: Unable to resolve crossref @sec-coble-pair-semifan[39m
+docs-terms: 1450 term forms; 10 references verified
+
+[1mpandoc [22m
+  to: html
+  output-file: polarizing-divisors-for-coble-moduli.html
+  standalone: true
+  toc: true
+  number-sections: true
+  title-prefix: Coble and Enriques surfaces
+  section-divs: true
+  html-math-method: mathjax
+  wrap: none
+  default-image-extension: png
+  toc-depth: 3
+  css:
+    - ../../tikz-diagrams.css
+  number-offset:
+    - 110
+  
+[1mmetadata[22m
+  crossref:
+    chapters: true
+  document-css: false
+  link-citations: true
+  date-format: long
+  lang: en
+  bibliography:
+    - ../../.assets/references.bib
+    - ../../.assets/refs-web.bib
+    - ../../coble/coble_supplement.bib
+    - ../../coble/heegner-report/coble_references.bib
+  tikz:
+    cache: true
+    svg-engine: pdftocairo
+  custom-numbered-blocks:
+    appearances:
+      thmlike:
+        container: quartothmlike
+    groups:
+      blocks:
+        appearance: thmlike
+    classes:
+      theorem:
+        group: blocks
+        label: Theorem
+        listin:
+          - results
+      lemma:
+        group: blocks
+        label: Lemma
+        listin:
+          - results
+      corollary:
+        group: blocks
+        label: Corollary
+        listin:
+          - results
+      proposition:
+        group: blocks
+        label: Proposition
+        listin:
+          - results
+      conjecture:
+        group: blocks
+        label: Conjecture
+        listin:
+          - results
+          - outstanding-work
+      definition:
+        group: blocks
+        label: Definition
+        listin:
+          - definitions
+      example:
+        group: blocks
+        label: Example
+      construction:
+        group: blocks
+        label: Construction
+        listin:
+          - definitions
+      notation:
+        group: blocks
+        label: Notation
+        listin:
+          - definitions
+      convention:
+        group: blocks
+        label: Convention
+        listin:
+          - definitions
+      exercise:
+        group: blocks
+        label: Exercise
+      problem:
+        group: blocks
+        label: Problem
+      question:
+        group: blocks
+        label: Question
+        listin:
+          - outstanding-work
+      remark:
+        group: blocks
+        label: Remark
+      warning:
+        group: blocks
+        label: Warning
+      observation:
+        group: blocks
+        label: Observation
+      note:
+        group: blocks
+        label: Note
+      claim:
+        group: blocks
+        label: Claim
+      assumption:
+        group: blocks
+        label: Assumption
+  theme:
+    light: cosmo
+    dark: darkly
+  code-copy: true
+  smooth-scroll: true
+  hide-description: true
+  title: "[[110]{.chapter-number}\_ [Polarizing divisors for the moduli of Coble surfaces]{.chapter-title}]{#sec-coble-polarizing-divisors .quarto-section-identifier}"
+  
+Output created: ../../_site/coble/stable-limits/polarizing-divisors-for-coble-moduli.html
+
+
+EXIT_STATUS=0

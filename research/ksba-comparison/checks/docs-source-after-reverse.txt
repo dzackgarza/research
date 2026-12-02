@@ -1,0 +1,2 @@
+docs-check --source: OK (142 chapters, 2288 bibliography keys; the render, links to generated ids, and external links are checked by the full gate)
+EXIT_STATUS=0
