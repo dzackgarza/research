@@ -1,0 +1,8 @@
+# Notes
+
+1. The primary PDF used here is the same tracked object as at published `main` (blob `79e501695ebd59b67526fe9378864964e484eb2a`). Its Figure 4 draws 245 with one rectangular border; 12, 13, 14 and 15 have two. Figure 3 distinguishes the fixed Type II segment at `(8,6,0)_0` from the flipped segment at `(8,8,0)_0`.
+2. AEGS Proposition 4.8 states that in the single-rectangle Type II case every component is preserved, each elliptic double curve has an elliptic involution with four fixed points, and there are no other fixed points on the central fibre.
+3. The current `@prop:possible-cusp-images(2)` falsely includes 245 among double rectangles and excludes it from the necessary candidate set. The correction gives {34, 35, 45, 55, 245}; this is only a necessary restriction on possible images, not realization.
+4. For the primitive length-one model, each end is preserved. Its normalized quotient therefore has two components. Riemann--Hurwitz applied to `E -> E/<elliptic involution>` gives a rational conductor with four distinguished points. Rework the incorrect self-glued elliptic normalization and all dependent claims instead of preserving them by citation.
+5. Total-space vanishing may be reusable independently of the rectangle case, but its central normalization, conductor, positivity and null-curve corollaries need rederivation. The alternate exchanged-end branch examples are explicitly not cusp-245 smoothings and cannot answer the corrected problem.
+6. Scope: repair the source-level falsity and derive the corrected local quotient. Keep the full #669 dlt quotient, general stable-Proj/component classification and direct regular Coble construction open. No Lean task is introduced.
