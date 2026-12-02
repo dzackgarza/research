@@ -1,0 +1,17 @@
+pandoc_dir := env("PANDOC_DIR", home_dir() / ".pandoc")
+export TEXINPUTS := ".:" + pandoc_dir + "/styles//:" + pandoc_dir + "/figures:" + pandoc_dir + "/config//:"
+
+[doc("Show available recipes")]
+default:
+    @just --list
+
+[doc("Assemble the sections and compile ResearchStatement.pdf")]
+build:
+    pandoc ResearchStatement.md --from=markdown+tex_math_single_backslash \
+        --lua-filter="{{pandoc_dir}}/filters/include.lua" \
+        --filter=pandoc-crossref \
+        --lua-filter="{{pandoc_dir}}/filters/convert_amsthm_envs.lua" \
+        --template="{{pandoc_dir}}/templates/research_paper.tex" \
+        --biblatex --bibliography="{{pandoc_dir}}/bib/references.bib" \
+        --pdf-engine=latexmk --pdf-engine-opt=-pdf \
+        -V date="$(date '+%B %e, %Y')" -o ResearchStatement.pdf

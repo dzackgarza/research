@@ -227,7 +227,7 @@ def test_the_semifan_is_determined_on_one_chamber_whatever_the_half():
 def test_the_page_says_w_is_the_coarsening_half_of_the_dichotomy():
     """The owner's wording is "refinements or coarsenings"; (W) is the second half only.
 
-    ResearchStatement.md:215 states the dichotomy, and research#777 records that the
+    future-work.md:35 states the dichotomy, and research#777 records that the
     refinement half is unsettled.  Every page result proved under (W) is conditional on
     the coarsening half, and the remark has to say which results are not.
     """
@@ -235,7 +235,7 @@ def test_the_page_says_w_is_the_coarsening_half_of_the_dichotomy():
     assert "#rmk:coarsening-is-one-half" in page
     assert "either refinements or coarsenings of the canonical Coxeter fans" in page
     assert "conditional on the coarsening half" in page
-    statement = (REPO / "writing/research-statement/ResearchStatement.md").read_text(encoding="utf-8")
+    statement = (REPO / "writing/research-statement/sections/future-work.md").read_text(encoding="utf-8")
     assert "either refinements or coarsenings of the canonical Coxeter fans" in statement
 
 
@@ -248,7 +248,7 @@ def test_the_pages_that_discuss_the_semifan_state_the_hypothesis_as_one():
     itself was restored to the owner's own text (4aa693b1b0), which states the conjecture and
     does not name (W); the page carries the naming, so only the page is asserted here.
     """
-    statement = (REPO / "writing/research-statement/ResearchStatement.md").read_text(encoding="utf-8")
+    statement = (REPO / "writing/research-statement/sections/future-work.md").read_text(encoding="utf-8")
     assert "either refinements or coarsenings of the canonical Coxeter fans" in statement
     page = page_text()
     assert "#thm:semifan-stratum" in page and "hypothesis" in page

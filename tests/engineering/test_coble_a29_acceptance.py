@@ -369,7 +369,7 @@ def test_a2_the_restricted_semifan_page_says_cusp_2_is_where_the_chamber_occurs(
 
 
 def test_a2_the_research_statement_no_longer_asserts_the_unique_correspondence():
-    text = (ROOT / "writing/research-statement/ResearchStatement.md").read_text(encoding="utf-8")
+    text = "\n".join(path.read_text(encoding="utf-8") for path in (ROOT / "writing/research-statement/sections").glob("*.md"))
     assert "I have computed that the Coble 0-cusp corresponds with cusp 2" not in text
     assert "does not sit over a single one of Sterk's cusps" in text
 
@@ -456,6 +456,7 @@ PAGES_THIS_ISSUE_OWNS = (
     "writing/coble/cusp-correspondence/cusp-diagrams-by-moduli-space.md",
     "writing/coble/extracted-references/extracted-references.md",
     "writing/research-statement/ResearchStatement.md",
+    *(str(path.relative_to(ROOT)) for path in (ROOT / "writing/research-statement/sections").glob("*.md")),
     "writing/open-questions.md",
 )
 

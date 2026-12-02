@@ -176,7 +176,7 @@ def test_no_page_asserts_non_membership_that_is_the_open_question():
 
 
 REGISTER = WRITING / "open-questions.md"
-RS = WRITING / "research-statement/ResearchStatement.md"
+RS_SECTIONS = WRITING / "research-statement/sections"
 
 
 def test_the_register_row_names_the_arithmetic_group_for_the_cusp_five_orbits():
@@ -204,7 +204,7 @@ def test_the_volume_sends_each_group_to_its_own_question():
     Gamma_Co is not the degree-two question.  A summary page that sends both to one question
     misstates Gamma_Co's status, and the register row may not call the orbit question closed.
     """
-    rs = RS.read_text()
+    rs = "\n".join(path.read_text() for path in RS_SECTIONS.glob("*.md"))
     assert ("the passage to \\( \\Gamma_{\\Co} \\) and \\( \\Gamma_{\\Co,2} \\) is "
             "@qst:coble-monodromy-equality") not in rs
     assert "@conj:gamma-co-stable" in rs
