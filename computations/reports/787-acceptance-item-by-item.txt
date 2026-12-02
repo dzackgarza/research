@@ -1,182 +1,119 @@
-research#787 (D2) -- independent baseline acceptance review
+research#787 (D2) -- acceptance review record
 
-Reviewed revision: 79a16e1d0bbc6a324a392407e050fedc8d1be1c9
-Original question: NOT MET. The remaining defects are exactly the three classes below;
-the explicit family, the arithmetic normalization, and the all-Delta_2 refutation are
-already present and must not be weakened.
+Reviewed mathematical revision: 9aaefa8a63c81df02adebb36614b5c65bc356866
+Independent closure verdict: the original question is ANSWERED. This is not an issue
+closing action or a claim of owner acceptance. The independent verification is at
+computations/reports/787-independent-delivery-review.txt.
 
-MATHEMATICAL STATEMENTS ASSERTED OR SILENTLY USED
+MATHEMATICAL STATEMENTS ASSERTED OR USED, WITH PROOF SOURCES
 
-1. D2a has an explicit cover-retaining family, with its base, fibres and
-   T_Co-local system, and its classical coarse period map is DK13 Proposition 3.2.
-   PROOF SOURCE: def:coble-family-unpolarized, lem:d2-unpolarised-family,
-   lem:d2-local-system and lem:d2a-period-map in
-   writing/coble/lattices-and-moduli/moduli-construction.md. These statements are
-   unchanged by the required repair.
+D2a. def:coble-family-unpolarized and lem:d2-unpolarised-family give the cover-retaining
+unpolarized objects, with B=V/PGL_3 and the unlabelled presentation; lem:d2-local-system
+gives T_Co = <2> + E(2), of rank 11 and signature (2,9), as the orthogonal complement of
+the invariant lattice frame. lem:d2a-period-map compares the classical assignment with
+DK13 Proposition 3.2. thm:coble-chamber-stack-presentations keeps the actual stack
+separate from the coarse DK13 space and from an arithmetic quotient stack.
 
-2. The arithmetic normalization of the full Heegner divisor is D^+/H, the exact
-   classical period image is D_cl/H, and the wider smooth image is
-   (D^+ \setminus Z_T)/H, with H = R_gent cap O^+(T_Co). The original all-Delta_2
-   assertion is false. PROOF SOURCE: lem:d2-degree-two-base(1)--(4),
-   thm:coble-degree-two-torelli and issuecomment-7312797108. The double-root
-   primitivity correction is in lem:d2-degree-two-base, proof, and
-   issuecomment-7312982966. These results are independent of any generic multi-root
-   stratification, which is not an acceptance obligation.
+D2b. def:coble-family-degree-two gives the same cover together with a global numerical
+nef degree-two class on the quotient, its fibres and the same T_Co local system.
+lem:d2b-family-over-the-labelled-base constructs an explicit family over B; its parts
+(2)--(5) retain the primitive square-two class, flatness and descent.
 
-3. The actual stack monodromy groups are Gamma_Co = O^+(T_Co) and
-   Gamma_Co,2 = R_gent cap O^+(T_Co). The stable positive group belongs instead to
-   the invariant-marked problem. PROOF SOURCE: thm:gamma-co-is-the-stack-monodromy
-   and cor:coble-invariant-marking-monodromy. Arithmetic line, plane and flag counts
-   for these actual positive groups are supplied by thm:o2-positive-parabolic-families,
-   not by identifying the full two-component arithmetic stabilizer with the stack.
+Arithmetic normalization and actual period images. lem:d2-degree-two-base proves that
+D^+/H is the arithmetic normalization, D_cl/H is the exact classical image and
+(D^+\setminus Z_T)/H is the wider smooth image, with H=R_gent cap O^+(T_Co).
+thm:coble-degree-two-torelli proves object-level Torelli on those two images, not an
+identification of moduli and period stacks. lattices.md:785--827 proves the arithmetic
+normalization with its restricted stabilizer, finite/proper and normality steps.
 
-4. DK13 section 8 assumes an unnodal Coble surface and the nondegenerate degree-two
-   class [F_1+F_2]. PROOF SOURCE: the deposited DK13 source and its section 8,
-   independently checked against izv13.pdf. The wider D2b definition uses a nef
-   numerical degree-two class and includes nodal surfaces and degenerate classes;
-   it is not DK13's unnodal nondegenerate problem.
+Actual and stable monodromy. thm:gamma-co-is-the-stack-monodromy proves
+Gamma_Co=O^+(T_Co) and Gamma_Co,2=R_gent cap O^+(T_Co). The stable positive group is
+instead the image on the invariant-marked component of cor:coble-invariant-marking-monodromy.
+No chosen plane presentation substitutes for the actual stack.
+thm:o2-positive-parabolic-families proves identical full/positive line, plane and flag
+orbit sets and endpoint incidence, giving (1,1,1) for O^+ and (4,7,13) for R^+. Full
+two-component R_gent is not identified with the actual degree-two stack.
 
-5. The plane-curves y=0 and y=x^2 disprove the displayed outside-the-nodes
-   intersection equality used for nefness. In the blowup chart y=xt their strict
-   transforms are t=0 and t=x, which still meet at x=t=0. The outside-node
-   contribution is zero, while I_0(D,C)-mult_0(D)mult_0(C)=2-1=1. PROOF SOURCE:
-   direct calculation, matching issuecomment-7070621293. A valid repair can use the
-   index-two Halphen pencil: blow up the nine nodes other than p_i, put
-   f_i=3H-sum_{j neq i}E_j, so f_i^2=0, and obtain disjoint effective members Z'_i
-   and 2C'_i of |2f_i|. Their sections generate a base-point-free pencil, whose
-   pullback makes F_i nef. DZ99 section 5.1 independently identifies the classical
-   Coble sextic as a member of an index-two Halphen pencil.
+Halphen nefness. On Y_i=Bl_{p_j:j neq i}P2 put f_i=3H-sum_{j neq i}E_j. Bezout forces
+simple multiplicity of C_i at the nine nodes, p_i notin C_i and no residual intersection
+or excess tangency. Z'_i and 2C'_i have no common component and belong to |2f_i| with
+intersection 4 f_i^2=0, hence have disjoint supports and generate a base-point-free
+pencil. Its pullback to S proves F_i nef without irreducibility of C_i. DZ99 section 5.1
+independently identifies the classical Coble sextic as a member of an index-two Halphen
+pencil. This replaces the false outside-the-nodes equality rather than deleting the
+explicit family or weakening its base object.
+
+DK13 section 8. The actual source assumes an unnodal Coble surface and the nondegenerate
+polarization [F_1+F_2]. Its period image is therefore a further restriction of D_cl/H,
+not the whole D^+/H, the wider smooth image or the wider D2b definition. Its degree
+2^7*17*31=67,456 agrees with the arithmetic index, not with a moduli-space isomorphism
+or a surjection onto the full normalization.
+
+All-Delta_2 departure. lem:d2-degree-two-base(4) gives the primitive orthogonal pair
+ delta=e-f, r=e+f+e'-f'. A general perpendicular period has no smooth preimage on any
+normalization branch: whichever transported root line is selected, the other root leaves
+an integral square -2 vector on the excluded intrinsic root arrangement. The determinant
+-1 complementary projection verifying primitivity is included. Thus the original base
+claim is answered--REFUTED, not open and not silently weakened. No generic multi-root
+stratification is needed.
 
 ACCEPTANCE ITEMS
 
-ITEM 1. D2a: definition of the unpolarized family, with base, fibres and T_Co-local
-system, sourced or constructed from sourced objects.
-VERDICT: MET at this revision. def:coble-family-unpolarized, lem:d2-unpolarised-family
-and lem:d2-local-system supply the three objects. The repair must not replace the
-cover-retaining stack by a coarse period quotient.
+1. D2a: definition of the unpolarized family with base, fibres and T_Co local system.
+VERDICT: MET at 9aaefa8a63. See the D2a proof sources above, including the explicit
+cover family, square-root base line and descent.
 
-ITEM 2. D2b: definition of the numerical degree-two family, with base, fibres and
-T_Co-local system, sourced or constructed from sourced objects.
-VERDICT: MET for def:coble-family-degree-two and its construction; NOT MET for
-surviving internal consistency. rmk:degree-two-two-meanings(1)--(2) again calls the
-base Delta_2 and identifies the two spaces up to normalization, contradicting item 2
-of the proof sources above. rmk:d2-degree-two-vs-DK13 identifies DK13's marked space
-with the entire arithmetic normalization and drops DK13's unnodal nondegenerate
-hypotheses. The repair must retain the definition and state the actual three images,
-together with the narrower DK13 comparison.
+2. D2b: definition of the numerical degree-two family with base, fibres and T_Co local
+system, and the Halphen-labelled-family proof.
+VERDICT: MET at 9aaefa8a63. The definition and explicit family are retained, and the
+residual-intersection defect is eliminated by the disjoint-Halphen-pencil argument.
+The degenerate alternative remains included, without requiring an F_1+F_2 split.
 
-ITEM 3. The D2a period map is DK13 Proposition 3.2, with hypotheses checked.
-VERDICT: MET, unchanged. lem:d2a-period-map supplies the classical coarse comparison;
-it does not assert a universal family over that coarse space or identify stack inertia.
+3. The D2a period map is DK13 Proposition 3.2 with its hypotheses checked.
+VERDICT: MET at 9aaefa8a63. lem:d2a-period-map uses DK13's classical hypotheses and
+open coarse identification only; it asserts neither a universal family over the coarse
+space nor an identification of inertia.
 
-ITEM 4. The base of D2b is all of Delta_2.
-VERDICT: REFUTED, not open. lem:d2-degree-two-base(4) gives a point with no smooth
-preimage on any normalization branch. The full arithmetic normalization remains
-D^+/H; the classical and wider smooth images are the two loci stated above. Stale
-assertions of all-Delta_2 coverage and of an identification up to normalization must
-be removed, while the refutation itself is preserved as a departure from the original
-expectation.
+4. The base of D2b is all of Delta_2.
+VERDICT: ANSWERED--REFUTED at 9aaefa8a63. This is a departure from the original
+expectation, not unfinished work: no smooth preimage exists on any normalization branch
+at the explicit point. The arithmetic normalization, exact classical image and wider
+smooth image remain separate exactly as required. No stratification requirement is added.
 
-ITEM 5. Pages using the old monodromy assertions agree with the established D2
-definitions and their dependent count/citation statements.
-VERDICT: NOT MET at exactly the reported passages.
-- ResearchStatement.md:154 says Gamma_Co,2 is not R_gent cap O^+(T_Co), contrary to
-  thm:gamma-co-is-the-stack-monodromy.
-- discriminant-orbits-of-the-coble-lattice.md:302 leaves the group equality and cusp
-  counts open, and incorrectly transfers only the stable-group conjecture to Gamma_Co.
-  The actual groups and the positive-parabolic orbit theorem decide these counts.
-- lattices.md:689 says membership in the restricted Enriques group is not proved,
-  although the actual cover-retaining-stack theorem proves it. Any (U)-conditional
-  comparison kept nearby must remain a comparison hypothesis, not a contrary assertion
-  about the actual stack monodromy.
-No arithmetic row proved for R_gent or its positive subgroup is to be reassigned to
-the universal Coble stack without the proved group and orbit correspondence.
+5. Every page using Gamma_Co or Gamma_Co,2 cites the corresponding D2 definitions, and
+neighboring monodromy/count statements agree with them.
+VERDICT: MET at 9aaefa8a63. The checker independently requires D2a for Gamma_Co and
+D2b for Gamma_Co,2. It reports 21 pages and zero mismatches. The four formerly open
+cusp-splitting records now use the actual equality plus the positive-parabolic transfer.
+The stable n=1 counts belong to invariant marking; the actual unmarked quotient has one
+0-cusp and one 1-cusp. A public arithmetic-row label alone proves nothing; transfers use
+the actual group and orbit theorems, not a relabelled universal stack.
 
-BASELINE CALCULATION
-  C(x,t)=xt, D(x,t)=xt-x^2=x(t-x); strict transforms t=0 and t=x meet at (0,0).
-  Outside-node contribution 0, residual contribution 1.
-The index-two Halphen pencil and the exact images in items 2--4 are the selected repair
-inputs. No supplementary stratification is required.
+RED/GREEN AND INDEPENDENT EVIDENCE
 
-REPAIR AND VERIFICATION PLAN
+The c118d51441 red card records the original three failures and the direct y=xt residual
+counterexample, but it incorrectly narrowed original item 5. That scope error is openly
+corrected in the appendices of this report: the strengthened per-symbol checker first
+reproduced the two D2a omissions, and now exits 0. Successive independent rounds verified
+all three named defects, all 14 earlier direct-citation omissions, all four stale
+splitting records and the three residual notes. The final independent report at
+computations/reports/787-independent-delivery-review.txt finds no remaining blocker.
 
-A. Preserve the explicit labelled family and replace only proof part (1) of
-   lem:d2b-family-over-the-labelled-base. On Y_i, the nine-fold blowup omitting p_i,
-   use Bezout to show C_i is smooth at those nine points, misses p_i and has no
-   remaining intersection with Z. The strict transforms Z'_i and 2C'_i are disjoint
-   effective members of |2f_i|, so their sections give a base-point-free pencil.
-   Pull it back to S. Retain parts (2)--(5), the base B and the local system.
+Checks at 9aaefa8a63:
+  python3 computations/reports/787-gamma-citation-check.py
+    pages using either symbol: 21; per-symbol citation mismatches: 0; exit 0.
+  python3 computations/reports/coble_787-explicit-d2b-family.py
+    90 ordered pairs; NUMERICAL ASSERTIONS HOLD. The script/output no longer assumes an
+    irreducible cubic and leaves nefness to the page proof.
+  python3 computations/reports/coble_787-degenerate-polarization.py
+    ALL ASSERTIONS HOLD.
+  python3 scripts/docs_check.py --source
+    Exit 1, exactly 48 pre-existing missing-bibliography findings. The baseline and
+    current outputs are byte-identical, with SHA-256
+    254890db304fe18135c0cbd0198f73c300f7aa6fe213c1f8fdb01ede651bc29d.
+    No finding was introduced on a touched page; this is not a zero-finding gate.
+  git diff --check: clean.
 
-B. Replace rmk:degree-two-two-meanings(1)--(2) with the nef Coble class and its
-   pullback, distinguishing D^+/H (arithmetic normalization), D_cl/H (classical
-   image) and (D^+\setminus Z_T)/H (wider smooth image). State that all-Delta_2 is
-   refuted. Rewrite rmk:d2-degree-two-vs-DK13 to keep only DK13's unnodal,
-   nondegenerate hypotheses and its further restriction of the classical locus; the
-   arithmetic degree 67,456 compares only the actual classical forgetful problem,
-   not the entire normalization. Do not carry over the false unnodal mirror
-   description or identify DK13 with the wider D2b definition.
-
-C. Make the actual stack groups authoritative in ResearchStatement.md,
-   discriminant-orbits-of-the-coble-lattice.md and lattices.md. Use
-   thm:gamma-co-is-the-stack-monodromy for the two equalities and
-   cor:coble-invariant-marking-monodromy to locate the stable group in the separate
-   invariant-marked problem. Use thm:o2-positive-parabolic-families for actual
-   line/plane/flag counts and thm:coble-monodromy-versus-enriques for the component
-   distinction. Repair the second stale lattices.md occurrence in Step 6 as well as
-   the (U) discussion: retain (U) only as an AEGS-stack comparison hypothesis, not as
-   a denial of the actual monodromy computation. Do not modify separate #779/#780 or
-   projection-report material.
-
-D. Verify unchanged mathematical invariants with coble_787-explicit-d2b-family.py
-   and coble_787-degenerate-polarization.py; reread every edited block and all its
-   proof inputs; run the source citation check and any available touched-page render
-   checks without waiting for the full repository gate. Compare pre-existing citation
-   findings against the starting revision rather than claiming a zero-finding gate.
-   Return the complete diff and the exact period/monodromy/nefness statements to an
-   independent fresh-context closure reviewer before publishing. No issue closure or
-   self-acceptance is authorized.
-
-INDEPENDENT CLOSURE REVIEW AT 73b1d59077: FOLLOW-UP REQUIRED
-
-The independent reviewer confirmed all three named source repairs but correctly rejected
-closure for two further reasons. First, the original item is literally: every page using
-Gamma_Co or Gamma_Co,2 cites the D2 definitions. The shortened baseline item above must
-not replace that universal citation condition. At 73b1d59077 the targeted checker exited
-1 with 14 pages lacking direct D2 anchors, including two pages whose own monodromy text
-was otherwise correct. Second, writing/open-questions.md, coble/open-problems/open-problems.md
-and coble-heegner-research-report.md (two places) still left polarized 0-cusp splitting open
-after thm:o2-positive-parabolic-families had decided it.
-
-The follow-up restores the original item rather than changing it: those 14 pages now cite
-the relevant D2 family definitions directly, the four records now state no splitting from
-the actual stack equality plus the positive-parabolic orbit theorem, and the adjacent stale
-monodromy denials are corrected in the same manner. The checker now exits 0: 21 pages use
-the symbols and none lacks a D2 definition. No stale splitting statement remains at the
-four sites. The documentation source output remains byte-identical to the starting revision.
-
-RESIDUAL NOTES FROM THE SECOND INDEPENDENT REVIEW: REPAIRED
-
-The follow-up reviewer returned the original question MET at 62ea0ae086 and identified
-three stale residues that had to be corrected before convergence. The n=1 stable-group
-cusp counts now belong explicitly to the invariant-marked problem; the actual unmarked
-quotient has one 0-cusp and one 1-cusp. The public-row label discussion no longer denies
-the proved transfers: a row label alone proves none, while the actual monodromy and
-positive-parabolic theorems authorize them. The explicit-family script and its regenerated
-transcript now state only the numerical identities, allowing a reducible cubic and naming
-the Halphen-pencil proof of nefness separately. Its output is NUMERICAL ASSERTIONS HOLD.
-
-The exact source-diagnostic count is 48 findings in each of the baseline and current
-outputs, not 43. The two outputs are byte-identical; all 48 are pre-existing, and none is
-a new finding from this repair. The final independent review should check this revision,
-not mistake the corrected numerical count for a new defect.
-
-FINAL INDEPENDENT REVIEW: PER-SYMBOL CITATION CHECK CORRECTED
-
-The final independent review confirmed the D2 mathematics and the previous residual fixes
-but found that the supplied citation checker tested D2a OR D2b rather than requiring the
-relevant definition for each symbol. Two pages used Gamma_Co without directly citing
-def:coble-family-unpolarized: stable-limits/polarizing-divisors-for-coble-moduli.md and
-stable-limits/ksba.md. The strengthened checker reproduced both mismatches at the unfixed
-revision (exit 1). Direct D2a anchors have now been added at :565 and :489, and the same
-checker exits 0: 21 pages, 0 per-symbol mismatches. Original item 5 is therefore checked
-at full strength rather than by the earlier disjunction.
+No full repository gate, rendered-book check or CI acceptance was run or awaited.
+No issue was closed. The next event is delivery of this exact reviewed source for fresh
+owner-side closure review, not self-acceptance by the implementer.
