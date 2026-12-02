@@ -2,17 +2,19 @@
 
 ## Published local consequence and open boundary
 
-The False exchanged-end premise at published `aeae4bcba9` is corrected below.
+The false exchanged-end premise at published `aeae4bcba9` is corrected below.
 The retained stable Enriques component type is now supplied, and the local
 rational conductor and exact local indices are computed. This does not complete
-research #669: the total retained gluing, Enriques Baily--Borel comparison,
-regular direct Coble action, general dlt quotient and general stable Proj and
-component classification remain open. The primitive length-one invariant still
+research #669: the explicit total retained gluing and four branch-point
+coordinates, regular direct Coble action, general dlt quotient and general
+stable Proj and component classification remain open. The retained normalized
+log index and the general recovery of the Enriques Baily--Borel modulus are
+supplied by Proposition 6.1(6) and Theorem 5.9, respectively. The primitive length-one invariant still
 needs the stated regular half-divisor hypothesis for its local quotient
 computation; it is not an existence theorem for every smooth Kulikov model.
 
 Citations use author and numbered statement (AEGS Figure 4, Proposition 4.8,
-Proposition 6.1, Lemma 6.5(3), Corollary 4.9 and section 7.4; AE Proposition 3.3
+Proposition 6.1, Lemma 6.5(3), Corollary 4.9, Theorem 5.9 and section 7.4; AE Proposition 3.3
 and Theorem 3.13). Issue #669's generic acceptance text also requests printed
 page locators, while the current citation policy used for this work requests
 author and numbered statement without printed-page locators. That conflict is
@@ -98,3 +100,24 @@ Finally, AE Proposition 3.3(2) at an elliptic double curve only gives
 reason for their two summands to be equal. Hence no individual normal degree,
 K^2, Betti/Picard rank, or null-curve classification from the exchanged-end
 case survives on this basis.
+
+
+# Retained normalized index and Enriques modulus
+
+For the normalized index-two-cover pair (Z,D_Z) in this same classification,
+Proposition 6.1(6) states 2(K_Z+D_Z)~0 and K_Z+D_Z not~0. The log class
+therefore has exact order two; this is neither the discarded index-one claim
+nor an inference from an arbitrary precontraction normalized end.
+
+The proof of Theorem 5.9's finiteness statement requires recovery of the
+Type II j-invariant from the stable pair. It gives two alternatives: an
+elliptic double curve, or a P^1 double curve with four distinguished A1
+points on a component containing it. In the latter case, the corresponding
+j-invariant is that of the double cover of P^1 branched over those points.
+The single-rectangle action selects the latter alternative here. Thus the
+Enriques Baily--Borel modulus is recovered from the stable four-point
+conductor in exactly the published way. No isogeny is involved. A chosen
+specialization still requires the actual gluing and the coordinate of its
+fourth branch point; neither the bare fan nor this recovery theorem supplies
+that coordinate, and the direct Coble stable limit remains a separate
+question.

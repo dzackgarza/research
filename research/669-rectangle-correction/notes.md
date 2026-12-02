@@ -32,3 +32,11 @@
    source check reaches the book after restoring its untracked bibliography
    but reports pre-existing missing-key findings only on untouched pages; it is
    not reported as globally passing.
+
+12. AEGS Theorem 5.9 explicitly recovers the Type II j-invariant from either an
+   elliptic double curve or P^1 with four distinguished A1 points, in the latter
+   case through the branched double cover. Proposition 4.8 selects the latter
+   at 245. Proposition 6.1(6) gives exact order two for the corresponding
+   normalized log class. These are additional conclusions, `checks/6-proof.md`.
+   What remains specialized is the actual total gluing and fourth coordinate;
+   source-based recovery must not be restated as an unproved possibility.

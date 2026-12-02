@@ -52,6 +52,12 @@ def main() -> None:
         errors.append("the end model still applies the wrong rectangle case")
     if "E^2=K_V^2=0" in end_model or "b_2(V)=\\rho(V)=10" in end_model:
         errors.append("the end model reintroduces the discarded normal-degree inference")
+    if "$2(K_Z+D_Z)\\sim0$ and $K_Z+D_Z\\not\\sim0$" not in normalization:
+        errors.append("the retained normalized log order is missing")
+    if "Theorem 5.9] recovers the Enriques Baily--Borel modulus from the stable pair itself" not in normalization:
+        errors.append("Theorem 5.9's modulus recovery is missing")
+    if "{.proof}:::" in text:
+        errors.append("a statement-block splice is malformed")
 
     if errors:
         raise SystemExit("RED: " + "\nRED: ".join(errors))

@@ -28,12 +28,15 @@ The exact bounded result sought here is: AEGS Figure 4 makes 245 single-rectangl
    AEGS §7.4 sends cusp-245 folded Type II components to §6.6; Lemma 6.5(3)
    at n=4 gives `D16:2 = _2B8 subset D10''`. State the index-two component
    type and distinguish `D10''` as the index-one-cover type. This is not a
-   direct Coble construction and does not compute Baily--Borel descent.
+   direct Coble construction. Proposition 6.1(6) supplies the exact
+   order-two retained normalized log class, and Theorem 5.9 supplies the
+   general recovery of the Enriques Baily--Borel modulus from four points.
 6. Remove the obsolete effective-null-configuration problem and its
    exchanged-end branch artifacts. Replace it with the genuinely remaining
-   comparison: identify the induced retained boundary/gluing and any Enriques
-   Baily--Borel modulus after contraction, then separately construct the
-   direct regular Coble action.
+   comparison: for a chosen realization, identify the explicit retained
+   boundary/gluing and four branch-point coordinates. Theorem 5.9 already
+   recovers the modulus from those points; it does not choose these coordinates
+   from the fan. The direct regular Coble action remains separate.
 
 Acceptance: the red regression passes unchanged; no affected claim uses a
 free exchanged-end action or infers equal normal degrees at 245; the rendered
