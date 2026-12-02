@@ -475,13 +475,82 @@ $$
 $$
 :::
 
-::: {.question #qst:coble-resolved-contracted-ksba-comparison title="Compare the resolved-pair and contracted-pair KSBA compactifications"}
+::: {.theorem #thm:coble-two-pair-arcwise-models title="The two stable reductions on one trait"}
+Fix $\eps$ as in @prop:coble-two-pair-log-volumes. Let $U$ be the common dense locus of numerical degree-two Coble data on which both stable-pair constructions above are defined. Let $Y_{\mathrm{res}}$ and $Y_{\mathrm{con}}$ be the normalizations of the respective reduced coarse KSBA closures of $(S,\frac12C+\eps W)$ and $(Z,\eps\bar W)$, in their own stable-pair moduli spaces, in particular with their different log volumes. Over $U$, contraction and minimal resolution identify the general isomorphism classes, recovering $h$ from $W\sim K_S+2h$ as in @cor:coble-degree-two-ksba-normalization.
 
-Fix $\eps$ as in @prop:coble-two-pair-log-volumes. Let $U$ be the common dense locus of numerical degree-$2$ Coble data on which both stable-pair constructions above are defined. Let $Y_{\mathrm{res}}$ and $Y_{\mathrm{con}}$ be the normalizations of the respective reduced coarse KSBA closures of these pairs, in their own stable-pair moduli spaces (in particular with their different log volumes). Over $U$ the contraction and the minimal resolution identify the general isomorphism classes, recovering $h$ from $W\sim K_S+2h$ as in @cor:coble-degree-two-ksba-normalization. Thus there is a birational correspondence on these dense loci.
+Put $c_0=1/2$ and $c_1=(1+\eps)/2$. Let $(T,0)$ be a trait over $\CC$ whose generic point lies in $U$. After one common finite base extension, choose the stable reduction $f_0:(X_0,\Delta_0)\to T$ of $(S,c_0C+\eps W)$, and the stable reduction $f_1:(X_1,\Delta_1)\to T$ of the canonical model of $(S,c_1C+\eps W)$. Thus the generic family of $f_1$ is $(Z,\eps\bar W)$; the first marked divisor is zero, since $K_S+c_1C+\eps W$ is big and nef but not ample. Write $F_i$ for the reduced special fibre of $X_i$.
 
-Does this correspondence extend to a morphism in either direction between $Y_{\mathrm{res}}$ and $Y_{\mathrm{con}}$? Is it an isomorphism? If not, determine the exceptional loci and the normalization of its graph. For each one-parameter degeneration in $U$, compare the two stable reductions after a common finite base change: determine whether the contracted stable pair is the relative log canonical model obtained using the increased coefficient $(1+\eps)/2$ on the horizontal branch divisor of a suitable common model, and identify the effects on the normalization components and conductor. Prove that the comparison is independent of the chosen extension and modification, or give an actual counterexample. The generic pullback identity does not imply such a family statement.
+There is a regular projective common log resolution $M\to T$ with birational morphisms $p_i:M\to X_i$ such that, for each $i$,
+$$X_i\simeq\operatorname{Proj}_T\bigoplus_m f_{M*}\OO_M(mD_i),$$
+where, in the same divisible Veronese indexing,
+$$D_i=K_{M/T}+V+H+c_iC_M+\eps W_M.$$
+Here $V$ is the reduced special fibre, $H$ is the **reduced sum of all** horizontal primes exceptional over $S_\eta$, and $C_M,W_M$ are the closures of the generic divisors. The output and its divisor are independent of the common log resolution and of the generic modification. In the second model the first marked divisor is zero, so it is the contracted stable reduction.
 
-The normalized Heegner closure in @cor:coble-polarized-semitoroidal-closures concerns $Y_{\mathrm{con}}$. It does not identify $Y_{\mathrm{res}}$ or its semifan. This is an additional geometric comparison, distinct from the comparison of the direct singular-pair construction with the Enriques specialization in @prob:comparison-theorem. It is needed if one intends the resolved stable pairs themselves to give the modular compactification of Coble surfaces rather than only the contracted models.
+If $V_j$ maps birationally onto a component $F_{ij}$ of $F_i$, write $g:V_j\to B_{ij}$ for the induced map to its normalization, $G_{ij}$ for its reduced preimage of the conductor, and $\Delta_{ij}^{\nu}$ for the pulled-back stable boundary. Thus $K_{B_{ij}}+G_{ij}+\Delta_{ij}^{\nu}$ is the different of $(X_i,\Delta_i+F_i)$ along $F_{ij}$; the total space $X_i$ is normal, so no total-space double locus contributes along $F_{ij}$. Write $\Phi=f_M^*(0)=\sum_km_kV_k$ for the full special fibre. Then $m_j=1$, and the exact normalization-conductor comparison is
+$$K_{V_j}+\sum_{k\ne j}V_k|_{V_j}+H|_{V_j}+c_iC_M|_{V_j}+\eps W_M|_{V_j}
+\sim_{\QQ}g^*(K_{B_{ij}}+G_{ij}+\Delta_{ij}^{\nu})+E_i|_{V_j},$$
+with $E_i|_{V_j}\ge0$. The actual normalized component types and conductor gluing are not inferred from this numerical formula alone.
+:::
+
+::: {.proof}
+Flatness and the reduced $S_2$ fibres make the total spaces normal. Indeed, the total space satisfies $S_2$: over the special point flatness adds the uniformizer to a regular sequence, while the generic surface is already normal. At a codimension-one point of $X_i$ over $0$, the total local ring is one-dimensional and the uniformizer generates its maximal ideal because the quotient by it is the reduced local ring of the special fibre. At a codimension-one point over the generic point, normality of the generic surface gives regularity. Serre's criterion applies. Consequently $(X_i,\Delta_i+F_i)$ is log canonical by the stable-family condition, equivalently inversion of adjunction over the trait.
+
+A common regular log resolution exists with all the stated supports in simple normal crossings. Put $L_i=K_{X_i/T}+\Delta_i+F_i$. Write $E_i=D_i-p_i^*L_i$. At a prime divisor not exceptional for $p_i$, the two local rings at its generic point are the same discrete valuation ring, so the coefficient in $E_i$ vanishes. At a vertical exceptional prime it is discrepancy plus one, hence nonnegative by log canonicity, even if the full special fibre pulls back with multiplicity greater than one. For $P\subseteq H$, restrict to the generic fibre: the discrepancy-plus-one coefficient is again nonnegative for either endpoint. The remaining possibility is $P=C_M$. At $i=1$, @prop:coble-two-pair-log-volumes gives the exact coefficient zero there; at $i=0$, $C_M$ is not exceptional. These cases cover every prime, so $E_i$ is effective and $p_i$-exceptional.
+
+For every sufficiently divisible $m$, normality gives $(p_i)_*\OO_M(mE_i)=\OO_{X_i}$: a pullback with a pole along a prime divisor of $X_i$ cannot have that pole cancelled by the exceptional divisor $mE_i$. Thus
+$$ (p_i)_*\OO_M(mD_i)=\OO_{X_i}(mL_i).$$
+After applying $f_{i*}$, the equalities are exactly the section rings in the statement. Relative ampleness of $K_{X_i/T}+\Delta_i$ recovers $X_i$ as their relative Proj after the same Veronese reindexing; finite generation follows because the target is already a stable reduction. Since $F_i=f_i^*(0)$, the twist by the pulled-back special fibre does not alter relative Proj. For independence on a fixed arc, dominate two common models by $q:N\to M$. The same four-case calculation gives $D_{N,i}=q^*D_{M,i}+E$ with $E\ge0$ exceptional, and normality gives $q_*\OO_N(mE)=\OO_M$. Common domination makes the resulting section-ring identifications transitive. This proves independence for the fixed arc and its fixed stable reductions, not a comparison between different arcs.
+
+Since $p_i^*F_i=\Phi$ is the full special fibre and $F_i$ is reduced, the component $V_j$ dominating a component of $F_i$ has $m_j=1$; no multiplicity is claimed for other components. By absolute adjunction and $K_{M/T}=K_M-\Phi$,
+$$
+(K_{M/T}+V)|_{V_j}
+= K_{V_j}+(V-V_j)|_{V_j}-\Phi|_{V_j}
+\sim_{\QQ} K_{V_j}+\sum_{k\ne j}V_k|_{V_j},
+$$
+because $\Phi|_{V_j}$ is the pullback of a point divisor on $T$ and hence trivial in divisor class, whatever the $m_k$ are. On the other hand, normalization adjunction for the special slc component gives $(K_{X_i/T}+\Delta_i+F_i)|_{F_{ij}}$ as $K_{B_{ij}}+G_{ij}+\Delta_{ij}^{\nu}$. Restricting $D_i=p_i^*L_i+E_i$ therefore gives the displayed formula. No restriction of $E_i$ contains $V_j$, so it is effective. The pullback of each special fibre is trivial in divisor class. This is a formula on each surviving component; it neither computes the singularities lost by the other components nor identifies an actual gluing involution. In particular, multiplicity in $V$ itself is not what makes the left side zero.
+:::
+
+::: {.theorem #thm:coble-weighted-model-over-graph title="The normal coarse closure over the normalized graph"}
+Keep $Y_{\mathrm{res}}$ and $Y_{\mathrm{con}}$ as in @qst:coble-resolved-contracted-ksba-comparison, and let $G$ be the reduced closure of the graph over $U$ in $Y_{\mathrm{res}}\times Y_{\mathrm{con}}$, with normalization $\nu:G^{\nu}\to G$. Choose a rational $\eps'$ with $\eps<\eps'\le1/2$, and put $a=(c_1,\eps')$, $b_i=(c_i,\eps)$. After shrinking the dense locus to the log-terminal simple-normal-crossing pairs, there are a proper normal variety $Y_a$ and proper birational morphisms
+$$\phi_0:Y_a\longrightarrow Y_{\mathrm{res}},\qquad
+\phi_1:Y_a\longrightarrow Y_{\mathrm{con}}.$$
+Their product lifts uniquely to a proper birational surjection $q:Y_a\to G^{\nu}$ with $\phi_i=\pi_i\circ q$, where $\pi_i:G^{\nu}\to Y_i$ are the two graph projections. Neither $\phi_i$ nor $q$ is asserted to be finite.
+:::
+
+::: {.proof}
+The affine formula
+$$K_S+c_1C+\eps'W=\mu^*(K_Z+\eps\bar W)+(\eps'-\eps)W$$
+shows that the $a$-pair is stable: the pullback is big and nef and the added divisor is ample. After shrinking to transverse simple-normal-crossing boundaries, the boundary coefficients are less than one, so the pair is log terminal. At $b_0$ the original resolved pair is ample; at $b_1$ the identity of @prop:coble-two-pair-log-volumes makes it big and nef, with canonical model $(Z,\eps\bar W)$. The first divisor in this canonical model is zero. This is compatible with the marked-family definition: coefficient $c_1$ stays positive while the zero divisor occupies the first label. Every prime divisor in a marked family must dominate the base, so that label stays empty on the irreducible contracted closure.
+
+Apply the normalized wall-crossing construction of Ascher--Bejleri--Inchiostro--Patakfalvi, *Wall crossing for moduli of stable log pairs* (2023), to a quasicompact locally closed log-terminal $a$-stable substack having the generic locus as a dense open. Definitions 1.3 and 1.6 formalize the three normalized closures, and Definition 7.3 applied independently to $a\mapsto b_0$ and $a\mapsto b_1$ supplies two reductions. Theorem 1.8 gives the marked normalized families and Theorem 1.9 the quasi-finite normalized $\beta$-steps. Compatibility off a straight line of weights is not asserted. Tame finite group quotients make the coarse space of a normal stack normal; normalizing a reduced proper stack then has the corresponding normalization on coarse spaces.
+
+ABIP Definitions 2.7, 2.11, and 2.12 provide the relative-divisor and marked-family conditions; Remark 2.8 gives their pullback operation with a common denominator. The forgetful map has finite geometric fibres: the labels' supports lie inside a fixed weighted sum and their positive weights bound the finitely many nonnegative integral multiplicities at each prime. Over a normal trait, a generic marking extends by divisorial closure with no vertical components. Each special generic point of a component of a label lies under the same horizontal support as before, so the smoothness, generic dominance and Cartier-flatness conditions follow from those for the containing weighted family; components are not added there by taking a support of the closure. The same argument identifies two markings with a common generic restriction, and the valuative criterion then gives properness.
+
+The refined point is that the set-theoretic map $\varphi_t$ in ABIP Definition 1.6 takes a marked generic object to the canonical model of its prescribed marked divisors. The labels on each reduction's source-normalized family are therefore exactly those prescribed by the source family on its dense open, not arbitrary alternate decompositions of the underlying effective rational divisor. On this dense open, forgetting labels is the identity on each of the two original manuscript closures. Consequently the restriction to the normalized image closure is proper and birational, and is a finite birational isomorphism of the normal coarse closures, without any claim that a differently assembled marking is unique at every boundary point.
+
+On the generic locus the reduction at $b_0$ leaves both $S,C,W$ unchanged. At $b_1$, minimal resolution of the unique quarter singularity recovers $S,C$ and the strict transform of $W$, and $W\sim K_S+2h$ recovers $h$ as in @cor:coble-degree-two-ksba-normalization. Hence the reductions are generically one-to-one on coarse points and birational, independently of Corollary 7.10, whose generic-stability hypothesis is not used here. The generic identifications of the graph show that the product lands in $G$; density and properness give surjectivity there, and normality gives the unique lift $q$ to $G^{\nu}$.
+:::
+
+::: {.proposition #prop:coble-normalized-graph-fibre-criterion title="Fibre criterion for the normalized graph"}
+Use the notation of @thm:coble-weighted-model-over-graph. For $e\in\{0,1\}$, the following are equivalent.
+1. $\pi_e$ is an isomorphism.
+2. $\pi_e$ has finite fibres.
+3. $\phi_{1-e}$ is constant on every fibre of $\phi_e$.
+4. There is a morphism $\psi:Y_e\to Y_{1-e}$ with $\phi_{1-e}=\psi\circ\phi_e$.
+Nonfiniteness of $\pi_e$ is therefore equivalent to the existence of an integral projective curve $L\subset Y_a$ for which $\phi_e(L)$ is a point but $\phi_{1-e}(L)$ is a curve. A curve contracted by both reductions is inconclusive, because it disappears in $q$. In particular, the fibres of $\phi_0,\phi_1$ are **not** equivalent to the graph fibres $\pi_0,\pi_1$.
+:::
+
+::: {.proof}
+Fix $e=0$; reversing the indices proves the other case. Surjectivity of $q$ gives $q(\phi_0^{-1}(y))=\pi_0^{-1}(y)$ for every $y\in Y_0$. Properness makes a quasi-finite $\pi_0$ finite, and normality of $Y_0$ then makes a finite birational map an isomorphism. If it is an isomorphism, $\psi=\pi_1\circ\pi_0^{-1}$ supplies the last property, which plainly makes $\phi_1$ constant on every fibre of $\phi_0$.
+
+Conversely suppose $\phi_1$ is constant on every such fibre. Zariski's main theorem makes the fibre $F=\phi_0^{-1}(y)$ connected. It therefore maps to one point of $G$, and finiteness of $\nu$ makes $q(F)$ a point because $q(F)$ is also connected. If constancy fails on some fibre, choose a curve $L$ there on which $\phi_1$ is nonconstant; then $q(L)$ is a curve over $y$. This proves the displayed equivalences and the curve criterion. It does not identify a fibre of $\phi_0$ with a fibre of $\pi_0$: curves killed by $\phi_1$ as well can remain visible in the former and disappear in $q$.
+:::
+
+::: {.question #qst:coble-resolved-contracted-ksba-comparison title="The remaining fibre question for the resolved and contracted KSBA compactifications"}
+
+By @prop:coble-normalized-graph-fibre-criterion, determine whether one of $\phi_0,\phi_1$ factors through the other, or construct an integral curve in a fibre of one reduction which the other reduction does not contract. At the trait level this asks for actual traits with equal normalized resolved limits and unequal normalized contracted limits, or vice versa. The relevant components, conductors, and gluing must come from the two stable relative Proj models of @thm:coble-two-pair-arcwise-models, not from arithmetic cone labels. Equalities of normalized coarse-closure points are required; normalization of a special fibre alone does not determine these maps.
+
+The normalized Heegner closure in @cor:coble-polarized-semitoroidal-closures concerns only $Y_{\mathrm{con}}$. Neither the common weighted model nor the section-ring comparison identifies $Y_{\mathrm{res}}$, gives either original compactification as an isomorphism, or proves a semitoroidal comparison for $Y_{\mathrm{res}}$. Full A7, the direct root-marked ADE/dlt realization, its regular prescribed actions and normal forms, and #671's unpolarized Target B remain separate open obligations. In particular this construction does not replace the missing higher-stratum direct modification or prove a morphism between the original two closures.
 :::
 
 ::: {.corollary #cor:coble-degree-two-ksba-normalization title="Normalization of the degree-two Coble stable-pair closure"}
