@@ -295,7 +295,7 @@ S\subseteq T^\perp
 \quad\Longleftrightarrow\quad
 T\subseteq S^\perp .
 $$
-Thus $(-)^\perp$ is an antitone Galois connection (@def:calculus-connection) of $\operatorname{Sub}(M)$ with itself, and
+Thus $(-)^\perp$ is an antitone Galois connection of $\operatorname{Sub}(M)$ with itself, and
 $$
 S\subseteq S^{\perp\perp},
 \qquad

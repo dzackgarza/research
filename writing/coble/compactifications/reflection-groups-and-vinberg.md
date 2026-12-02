@@ -141,7 +141,7 @@ The intersection pairing induces a hyperbolic (@def:definiteness) metric on $L_\
   $$
   the image of the positive cone in projective space (@def:projective-morphism-of-schemes).
 
-In the projective model the boundary $\partial\HH^n_L$ is the image $\PP(\theset{v\in L_\RR \mid v^2 = 0})$ of the isotropic (@def:orthogonal-complement) cone (@def:closed-cone), and geodesics (@def:calculus-geodesic) are straight line segments.
+In the projective model the boundary $\partial\HH^n_L$ is the image $\PP(\theset{v\in L_\RR \mid v^2 = 0})$ of the isotropic (@def:orthogonal-complement) cone (@def:closed-cone), and geodesics [@Car92, Chapter 3, Definition 2.1] are straight line segments.
 
 The hyperbolic distance between points is recovered from the form: for $v, w\in C_L^+$,
 $$

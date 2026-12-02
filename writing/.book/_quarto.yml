@@ -47,7 +47,16 @@ book:
     - part: Reference
       chapters:
         - category-theory/references/Mathematical-Sources.md
-    - calculus-on-schemes.md
+    - preliminary-notions.md
+    - part: calculus-on-schemes/index.md
+      chapters:
+        - calculus-on-schemes/differentials-and-connections.md
+        - calculus-on-schemes/metrics.md
+        - calculus-on-schemes/complex-schemes.md
+        - calculus-on-schemes/holomorphic-modules.md
+        - calculus-on-schemes/hermitian-schemes.md
+        - calculus-on-schemes/kahler-schemes.md
+        - calculus-on-schemes/manifolds.md
     - symmetric-spaces-and-period-domains.md
     - modular-forms-and-hecke-operators.md
     - part: coble/index.md

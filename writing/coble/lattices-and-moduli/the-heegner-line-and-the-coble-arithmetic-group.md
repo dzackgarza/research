@@ -974,7 +974,7 @@ By @prop:one-node-connected both parameter points lie in one connected $B$, so t
 
 ::: {.theorem #thm:one-node-transport title="Parallel transport preserves the lattice labels"}
 
-In the situation of @prop:one-node-family let $\theta$ be a path (@def:path-connectedness) in $B$ from $b$ to $b'$, and let $\psi_\theta\colon H^2(\widehat X_b,\ZZ)\iso H^2(\widehat X_{b'},\ZZ)$ be the Gauss–Manin parallel transport (@cons:calculus-transport). Then $\psi_\theta H_b = H_{b'}$, $\psi_\theta\alpha_b = \alpha_{b'}$, and $\psi_\theta$ intertwines $\widehat\iota_{\Co,b},\widehat\iota_{\mathrm{dP},b}$ with $\widehat\iota_{\Co,b'},\widehat\iota_{\mathrm{dP},b'}$; hence, after markings, there is $\gamma\in\Orth(\lkt)$ with
+In the situation of @prop:one-node-family let $\theta$ be a path (@def:path-connectedness) in $B$ from $b$ to $b'$, and let $\psi_\theta\colon H^2(\widehat X_b,\ZZ)\iso H^2(\widehat X_{b'},\ZZ)$ be the Gauss–Manin parallel transport (@rmk:calculus-flat-analytic). Then $\psi_\theta H_b = H_{b'}$, $\psi_\theta\alpha_b = \alpha_{b'}$, and $\psi_\theta$ intertwines $\widehat\iota_{\Co,b},\widehat\iota_{\mathrm{dP},b}$ with $\widehat\iota_{\Co,b'},\widehat\iota_{\mathrm{dP},b'}$; hence, after markings, there is $\gamma\in\Orth(\lkt)$ with
 $$\gamma S_{\Co,b} = S_{\Co,b'},\qquad \gamma S_{\mathrm{dP},b} = S_{\mathrm{dP},b'},\qquad \gamma H_b = H_{b'},\qquad \gamma\alpha_b = \alpha_{b'}.$$
 :::
 
@@ -1160,7 +1160,7 @@ In the situation of @prop:one-node-family the monodromy representation (@def:tra
 
 ::: {.proof}
 
-Monodromy is parallel transport (@cons:calculus-transport) along loops (@def:loops-suspension), which by @thm:one-node-transport preserves each of the four pieces.
+Monodromy is parallel transport (@rmk:calculus-flat-analytic) along loops (@def:loops-suspension), which by @thm:one-node-transport preserves each of the four pieces.
 :::
 
 ::: {.corollary #cor:d1-minus-two-half title="(D1) for the walls of square $-2$, from the period image alone"}

@@ -1,0 +1,99 @@
+# Kähler schemes {#sec-calculus-kahler-schemes}
+
+The scheme $X$ and its complexification are as in @conv:calculus-complex-setting. For an $\mathcal O_X$-module $E$ with connection $\nabla$, the induced connections $\tilde\nabla$ on $\operatorname{End}_{\mathcal O_X}(E)$ and on $(E\otimes_{\mathcal O_X}E)^\vee$ are as in @cons:calculus-induced-connections:
+$$
+(\tilde\nabla_vF)(s)=\nabla_v(F(s))-F(\nabla_v(s)),\qquad(\tilde\nabla_v\omega)(s,t)=\partial_v(\omega(s,t))-\omega(\nabla_v(s),t)-\omega(s,\nabla_v(t)).
+$$
+
+## Kähler structures on modules {#sec-calculus-kahler-structures}
+
+::: {.definition #def:calculus-kahler-structure title="Kähler structures" defines="Kähler structure on an $\mathcal O_X$-module with connection; almost complex Riemannian scheme"}
+Let $(X,J,g)$ be an *almost complex Riemannian scheme*, an almost complex scheme (@def:calculus-module-complex-structure) with a Riemannian metric $g$ (@def:calculus-metric-module), and let $(E,\nabla^E,J^E)$ be an $\mathcal O_X$-module with connection (@def:calculus-connection) and a complex structure. We say $E$ admits a *Kähler structure* if
+$$
+\tilde\nabla^E(J^E)=0,\qquad\text{that is,}\qquad\nabla^E\circ J^E=(1\otimes J^E)\circ\nabla^E,
+$$
+i.e. $J^E$ is invariant under parallel transport.
+:::
+
+::: {.remark #rmk:calculus-kahler-skew-form title="Kähler structures and skew-symmetric forms"}
+A complex $\mathcal O_X$-module $(E,J^E)$ can admit a skew-symmetric bilinear form
+$$
+\omega\in\operatorname{Hom}_{\mathcal O_X}(E\wedge E,\mathcal O_X)
+$$
+which is compatible with $J^E$, so $\omega(J^E(s),J^E(t))=\omega(s,t)$ for all $s,t\in E$, and such that $g(s,t):=\omega(s,J^E(t))$ defines a Riemannian metric on $E$. Note that $h:=g-i\omega$ thus defines a Hermitian form on $E$ compatible with $J^E$.
+
+Let $E$ be finite locally free (@def:finite-locally-free-module) and let $\nabla^E$ be compatible with $g$ (@def:calculus-metric-connection). Then $E$ admits a Kähler structure (@def:calculus-kahler-structure) if and only if $\tilde\nabla^E(\omega)=0$. Indeed $\omega(s,t)=g(J^E(s),t)$, so
+$$
+(\tilde\nabla^E_v\omega)(s,t)=g((\tilde\nabla^E_vJ^E)(s),t),
+$$
+and $g_1\colon E\to E^\vee$ is injective (@prop:calculus-metric-perfect).
+:::
+
+## Kähler schemes {#sec-calculus-kahler-definition}
+
+::: {.definition #def:calculus-kahler title="Kähler schemes" defines="almost Kähler scheme; Kähler scheme"}
+An almost Hermitian scheme $(X,h,J)$ (@def:calculus-almost-hermitian) is an *almost Kähler scheme* if the associated Kähler form $\omega$ (@rmk:calculus-hermitian-riemannian-symplectic) is closed, i.e. $d\omega=0$, and thus $\omega$ is a symplectic form on $X$ (@def:calculus-symplectic).
+
+An almost Hermitian scheme is a *Kähler scheme* if any of the following equivalent conditions hold:
+
+1. $X$ is Hermitian and almost Kähler, i.e. $J$ is integrable (@def:calculus-integrable) and $d\omega=0$,
+2. $(\mathcal T_X,\nabla_{LC})$ admits a Kähler structure (@def:calculus-kahler-structure), i.e. $\tilde\nabla_{LC}(J)=0$,
+3. $\tilde\nabla_{LC}(\omega)=0$,
+4. $\nabla_{LC}\circ J=J\circ\nabla_{LC}$.
+
+Here $\nabla_{LC}$ is the Levi-Civita connection (@thm:calculus-levi-civita) of the Riemannian scheme $(X,g)$, $g=\operatorname{Re}(h)$. We write a Kähler scheme as a tuple $(X,h,J)$.
+:::
+
+The four conditions are equivalent by @thm:calculus-kahler-equivalences.
+
+::: {.lemma #lem:calculus-closed-form-torsion-free title="The exterior derivative of a 2-form and a torsion-free connection"}
+Let $\nabla$ be a torsion-free connection on $X$ (@def:calculus-torsion) and let $\omega\in\Omega^2_X$. Then
+$$
+d\omega(u,v,w)=(\tilde\nabla_u\omega)(v,w)+(\tilde\nabla_v\omega)(w,u)+(\tilde\nabla_w\omega)(u,v)
+$$
+for vector fields $u,v,w$, where a $3$-form is evaluated by $(\gamma\wedge\beta)(u,v,w)=\gamma(u,v)\beta(w)+\gamma(v,w)\beta(u)+\gamma(w,u)\beta(v)$ for $\gamma\in\Omega^2_X$ and $\beta\in\Omega_X$.
+:::
+
+::: {.proof}
+Both sides are additive in $\omega$, and $\omega$ is locally a sum of forms $\alpha\wedge\beta$ with $\alpha,\beta\in\Omega_X$. For a one-form $\alpha$, the formula of @lem:calculus-bracket-lie and $[u,v]=\nabla_u(v)-\nabla_v(u)$ give $d\alpha(u,v)=(\tilde\nabla_u\alpha)(v)-(\tilde\nabla_v\alpha)(u)$. The left side for $\alpha\wedge\beta$ is $(d\alpha\wedge\beta-\alpha\wedge d\beta)(u,v,w)$ (@def:calculus-de-rham), and $\tilde\nabla_u(\alpha\wedge\beta)=\tilde\nabla_u\alpha\wedge\beta+\alpha\wedge\tilde\nabla_u\beta$ (@cons:calculus-induced-connections). Expanding both sides gives the same twelve terms. $\square$
+:::
+
+::: {.theorem #thm:calculus-kahler-equivalences title="The conditions that define a Kähler scheme are equivalent"}
+Let $(X,h,J)$ be an almost Hermitian scheme (@def:calculus-almost-hermitian), with $g=\operatorname{Re}(h)$, $\omega=-\operatorname{Im}(h)$ and $\nabla:=\nabla_{LC}$ as in @rmk:calculus-hermitian-riemannian-symplectic. For vector fields $u,v,w\in\mathcal T_X$,
+$$
+2g((\tilde\nabla_uJ)(v),w)=d\omega(u,v,w)-d\omega(u,J(v),J(w))+g(N_J(v,w),J(u)),
+$$
+with $N_J$ as in @lem:calculus-nijenhuis. The four conditions of @def:calculus-kahler are equivalent.
+:::
+
+::: {.proof}
+Set $A(u,v,w):=g((\tilde\nabla_uJ)(v),w)$. Since $\nabla$ is compatible with $g$ and $\omega(v,w)=g(J(v),w)$,
+$$
+(\tilde\nabla_u\omega)(v,w)=A(u,v,w).
+$$
+The map $g_1\colon\mathcal T_X\to\mathcal T_X^\vee$ is injective (@prop:calculus-metric-perfect), so (2) and (3) are equivalent, and (2) and (4) are equivalent by the formula for $\tilde\nabla$ on $\operatorname{End}_{\mathcal O_X}(\mathcal T_X)$.
+
+The form $\tilde\nabla_u\omega$ is skew-symmetric, so $A(u,v,w)=-A(u,w,v)$. Applying $\tilde\nabla_u$ to $J^2=-\operatorname{id}$ gives $(\tilde\nabla_uJ)\circ J=-J\circ(\tilde\nabla_uJ)$, and $g(J(x),J(y))=g(x,y)$, so $A(u,J(v),J(w))=-A(u,v,w)$ and $A(u,v,J(w))=A(u,J(v),w)$. By @lem:calculus-closed-form-torsion-free,
+$$
+d\omega(u,v,w)=A(u,v,w)+A(v,w,u)+A(w,u,v).
+$$
+Since $\nabla$ is torsion-free, each bracket in $N_J(v,w)$ is a difference of covariant derivatives, and with $\nabla_x(J(y))=(\tilde\nabla_xJ)(y)+J(\nabla_x(y))$ the terms without $\tilde\nabla J$ cancel:
+$$
+N_J(v,w)=(\tilde\nabla_{J(v)}J)(w)-(\tilde\nabla_{J(w)}J)(v)+J((\tilde\nabla_wJ)(v))-J((\tilde\nabla_vJ)(w)).
+$$
+With $g(J(x),J(u))=g(x,u)$ and the three symmetries of $A$,
+$$
+g(N_J(v,w),J(u))=A(J(v),J(w),u)+A(J(w),u,J(v))-A(w,u,v)-A(v,w,u).
+$$
+On the other side,
+$$
+d\omega(u,v,w)-d\omega(u,J(v),J(w))=2A(u,v,w)+A(v,w,u)+A(w,u,v)-A(J(v),J(w),u)-A(J(w),u,J(v)).
+$$
+The sum of the last two displays is $2A(u,v,w)$, which is the stated identity.
+
+If (2) holds, then $A=0$, so $d\omega=0$ and $N_J=0$; then $J$ is integrable (@lem:calculus-nijenhuis), which is (1). If (1) holds, then $d\omega=0$ and $N_J=0$, so $2A=0$ by the identity. Since $2$ is invertible in $\mathcal O_X$ and $g_1$ is injective, $\tilde\nabla_uJ=0$, which is (2). $\square$
+:::
+
+::: {.remark #rmk:calculus-kahler-scope title="The setting of the equivalence"}
+The proof of @thm:calculus-kahler-equivalences does not use that $g$ is positive definite. For a Kähler manifold, the equivalence of (1), (2) and (3) is [@Huy05, Proposition 4.A.8 and the four conditions after Proposition 4.A.9].
+:::

@@ -148,7 +148,7 @@ The Jordan type of the monodromy in any basis of $H^1(X_t,\CC)$ is one Jordan bl
 
 ::: {.proof}
 
-The monodromy is induced by parallel transport (@cons:calculus-transport) along a loop (@def:based-loop) in the base, which is a homeomorphism of the fiber (@def:fiber-cofiber).
+The monodromy is induced by parallel transport (@rmk:calculus-flat-analytic) along a loop (@def:based-loop) in the base, which is a homeomorphism of the fiber (@def:fiber-cofiber).
 It therefore preserves $H_1(X_t,\ZZ)\cong\ZZ^2$ and $H^1(X_t,\ZZ)$, and its matrix in a $\ZZ$-basis of either lies in $\GL_2(\ZZ)$.
 The matrix $T$ of @ex:legendre-monodromy has the entry $2\pi i\notin\ZZ$.
 The second statement is @cor:pf-unipotent-monodromy(3) applied to the single Jordan block of $T$.
