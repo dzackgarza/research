@@ -985,7 +985,6 @@ No full #650 comparison, Type II/III period realization, or isomorphism of norma
 claimed. The proved input is an actual extra-node stratum and a finite fibre, not completion of A7.
 
 
-::: {.question #qst:coble-resolved-contracted-ksba-comparison title="The remaining fibre question for the resolved and contracted KSBA compactifications"}
 ::: {.question #qst:coble-resolved-contracted-ksba-comparison title="Boundary comparison of the resolved and contracted KSBA compactifications"}
 
 
