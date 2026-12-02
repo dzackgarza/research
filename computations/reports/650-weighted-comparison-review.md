@@ -32,6 +32,19 @@ without any `(2-m_k)` correction. Ordinary absolute adjunction and `K_{M/T}` mus
 - ABIP theorems are cited by authors and exact numbered statements, directly read in the preprint. No new key was fabricated and no Zotero import was made; the named `zotero` platform service is unavailable.
 - The projection question and full A7 remain explicitly open. ABIP's terminal map to the contracted model is alpha, not quasi-finite beta; alpha can have positive-dimensional fibres; raw and normalized graph fibres differ.
 
+## Conditional cusp-specific normal forms
+
+- On the generic K3 cover, $R_0=R-\bar C$. In a root-effective realization of the $A_3$ chain with $R\cdot C_i=0$ and the root curve actually represented by $C_{10}$, $R_0$ has degrees $(-1,2,-1)$ on $C_9,C_{10},C_{11}$. This is a proved obstruction to using the unchanged big-nef cusp-245 half-divisor section-ring construction. Its whole $A_3$-chain and affine null directions nevertheless have degree zero, so contracting only the root is not the required model.
+- Under the common root-effective minimal-resolution and chain-supported-correction hypotheses, the exhaustive integer check over all $2^{15}$ subsets of an $A_{15}$ chain has exactly one admissible contraction: the two outer $A_7$ chains. The retained middle curve has square $-1/4$ and contracts back to the $c_1$ model. The coefficients are $\min(i,16-i)/8$, and the conductor and gluing are unchanged because that chain is conductor-disjoint.
+- The normalized models are explicitly conditional: actual traits, regular direct involution, quotient conductor pushouts and traitwise section-ring base change remain open. They are not global normalized graph-fibre decisions and do not close direct ADE/dlt realization or A7.
+
+Exact replays, all with exit status zero and byte-identical stdout to the committed transcripts:
+
+- `python3 computations/reports/coble_650-root-wall.py`; replay SHA-256 `2da7c6ad04940413627230895a38c4e2636623640ea9ffcb0a9b5a51fc20b26f`.
+- `python3 computations/reports/coble_650-cusp2-two-a7.py`; replay SHA-256 `24c331254e35b4f915e66a35c510dec1f2729f9d0362aaf9254bbd32204e54f3`.
+
+The second computation explicitly enumerates all $32768$ subsets; it is not sampled or capped. It creates no trait, quotient, action or base-change theorem.
+
 ## Final independent review outcomes
 
 - The narrow ABIP/marking review returned VERIFIED. It checked Kollár Temporary Definition 4.2.4 and Theorem 4.4 alongside ABIP Definitions 1.3, 1.6, 2.7, 2.11, 2.12 and Remark 2.8. The page explicitly localizes to the smooth support locus before applying Theorem 4.4; it does not assert relative Cartierness globally.
@@ -43,5 +56,5 @@ without any `(2-m_k)` correction. Ordinary absolute adjunction and `K_{M/T}` mus
 ## What is not accepted here
 
 - No actual decision of either graph projection, no distinguishing Coble trait and no factorization has been found yet.
-- No code, tests, or render was run, following current `AGENTS.md` "Writing work is writing only" because those actions were not separately requested by name in this prose assignment.
+- No general test suite or render was run, following current `AGENTS.md` "Writing work is writing only" because those actions were not separately requested by name in this prose assignment. Only the scoped exact certificate scripts and their independent replays were run.
 - No attempted special-fibre `(2-m_k)` correction is being published. The first round of the reviewed arcwise report is not being reused as mathematical authority after its multiplicity error.
