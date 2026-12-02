@@ -1,0 +1,8 @@
+P^2,E^2,R^2,R.E,C^2,W^2,W.C,K.C = 16 -2 14 2 -4 7 2 2
+Wahl discrepancy coefficients = 1/2 1/2
+resolved volume 7/16 ; contracted volume 1/2
+resolved volume 28 ; contracted volume 32
+shared D+Ram downstairs coefficient = 1 (not 3/2)
+scalar A^3 extraction discrepancy = 1/2
+all fresh exact assertions passed
+exit=0

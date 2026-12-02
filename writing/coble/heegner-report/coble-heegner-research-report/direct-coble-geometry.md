@@ -112,6 +112,54 @@ The finite symmetry group permutes the four fixed points.
 Given a generic degree-two Coble pair, how can one reconstruct the quadric, its involution $\tau$, and the branch curve from the pair? Do the resulting presentations, with isomorphisms in the full centralizer of $\tau$, give an equivalence from the quotient of the open nodal invariant $(4,4)$ locus to the direct moduli stack? The direct one-node construction misses every root divisor of $T_\Co$ (@thm:direct-period-misses-root-walls). Which points of the classical polarized period image $D_{\mathrm{cl}}/H$ of @lem:d2-degree-two-base admit this presentation?
 :::
 
+::: {.theorem #thm:one-node-44-wider-coverage-fails title="The one-node $(4,4)$ presentation does not cover the wider smooth locus"}
+Work over $\bC$. Let
+$$
+Z_T=\bigcup_{\substack{\delta\in T_\Co\\\delta^2=-2}}
+  (\delta^\perp\cap D^+),\qquad
+\Gamma=R_{\mathrm{gent}}\cap\Orth^+(T_\Co),
+$$
+and let $\mathcal P_{\mathrm{dir}}\subset D^+$ be the periods of full integral markings of resolved one-node invariant $(4,4)$ tuples that carry the four labels to the standard model. Write $F$ for the forgetful construction from these tuples to their objects in the wider smooth nef-degree-two cover stack $\mathcal K_2^{\mathrm{an}}$ of @lem:d2-degree-two-base. There is a primitive vector $t\in T_\Co$ with $t^2=-4$ such that $W_t=t^\perp\cap D^+$ has the following properties.
+
+1. $\mathcal P_{\mathrm{dir}}\cap W_t=\varnothing$.
+2. $W_t\setminus Z_T$ is dense and open in $W_t$. Every $\Gamma$-orbit in it is the period of an actual object of $\mathcal K_2^{\mathrm{an}}$, and none of those objects is isomorphic, as a polarized Coble cover, to the underlying object of a one-node $(4,4)$ tuple.
+3. Consequently $F$ is not essentially surjective, and the direct one-node period map is not onto $(D^+\setminus Z_T)/\Gamma$. In particular, the forgetful comparison cannot be an equivalence with the whole wider smooth stack or use its whole smooth period open.
+4. The obstruction is special rather than generic. There is a nonempty Zariski-open subset $U$ of the relevant arithmetic period component such that every intrinsic smooth polarized object with period in $U$ is isomorphic to the underlying object of a one-node $(4,4)$ tuple. This pointwise assertion is compatible with (3) and asserts no equivalence of stacks or universal family over $U$.
+:::
+
+::: {.proof}
+- **<1>1.** Construct an integral mixed root. Use the standard marked gluing of @prop:coble-enriques-ambient-isometry and @prop:coble-block-compatibility. In the $U(2)$ summand of $S_\Co$, let $e,f$ be isotropic with $e\cdot f=2$, and let $e',f'$ be such a basis in the $U(2)$ summand of $T_\Co$. Put
+  $$
+  H=e+f,\qquad s=e-f,\qquad t=e'-f',\qquad A=2H-\alpha.
+  $$
+  Here $\alpha$ is the additional $(-2)$-summand of $S_\Co$, orthogonal to the displayed $U(2)$. Thus $H^2=4$, $s^2=t^2=-4$, $t$ is primitive, and $H\cdot s=H\cdot t=\alpha\cdot s=\alpha\cdot t=0$. Each $U(2)$ discriminant block has exactly one class of quadratic value $1$ in $\bQ/2\bZ$: on the source it is $[s/2]=[H/2]$, and on the anti-invariant side it is $[t/2]=[(e'+f')/2]$. The block-compatible anti-isometry therefore identifies these two classes, so
+  $$
+  r:=\frac{s+t}{2}\in L_{K3},\qquad r^2=-2,\qquad
+  H\cdot r=\alpha\cdot r=A\cdot r=0.
+  $$
+  Since $s$ is orthogonal to every anti-invariant period, $r^\perp\cap D^+=W_t$. The exact block computation is `research/669-coble-projective-coverage/checks/d7_compute.py`, with its transcript `d7_compute.out`; the displayed orthogonality to the additional $(-2)$-summand then gives $A\cdot r=0$.
+
+- **<1>2.** Exclude every direct period from $W_t$. On a one-node model @prop:one-node-period-image identifies
+  $$
+  A=2H-\alpha=\widehat\pi^*(-K_{\widehat Y}),
+  $$
+  where $\widehat\pi$ is finite and $\widehat Y$ is the degree-seven del Pezzo obtained by blowing up $\bP^1\times\bP^1$ at the node. Hence $A$ is genuinely ample, not merely numerically nef. If $x\in\mathcal P_{\mathrm{dir}}\cap W_t$, then $r$ is orthogonal to $x$ and is algebraic on the corresponding marked K3 surface. Riemann--Roch gives
+  $$
+  h^0(r)+h^0(-r)=h^1(r)+\frac{r^2}{2}+2\ge1,
+  $$
+  so one of $r,-r$ is effective. Its intersection with the ample class $A$ would be positive, contradicting $A\cdot r=0$.
+
+- **<1>3.** Realize the missing wider smooth objects. For any $(-2)$-root $\delta\in T_\Co$, equality $\delta^\perp\cap W_t=W_t$ would imply $\delta\in\bQ t\cap T_\Co=\bZ t$, impossible because $\delta^2=-2$ while $t^2=-4$. Thus every intersection $\delta^\perp\cap W_t$ is a proper closed analytic subset of $W_t$. Local finiteness and the Baire theorem make $W_t\setminus Z_T$ dense and open. @lem:d2-degree-two-base(2) realizes every $\Gamma$-orbit in it by an actual wider smooth polarized Coble cover with the prescribed integral ramification and numerical-polarization labels. Its proof applies Alexeev--Engel--Han Lemma 2.7(1) with both required inputs: avoidance of $Z_T$ and an invariant ample class.
+
+  The common group is not a chamber-preserving subgroup. @prop:coble-cong-point-stabilizer(1) identifies $R_{\mathrm{gent}}$ with $\Gamma^{\mathrm{cong}}_{\Co,2}$; @thm:B25 then identifies $\Gamma$ with the restriction image of the ambient isometries preserving the four labels, so re-marking a direct tuple by such an isometry leaves its period in $\mathcal P_{\mathrm{dir}}$. This is precisely the $\Gamma$-invariance of $\mathcal P_{\mathrm{dir}}$, not an assertion that $W_t$ is $\Gamma$-invariant. If an object realized over $x\in W_t\setminus Z_T$ were isomorphic to $F(b)$, its period orbit would belong to $\mathcal P_{\mathrm{dir}}/\Gamma$. Choosing the representative of that same orbit over $x$ would then put $x$ in $\mathcal P_{\mathrm{dir}}\cap W_t$, contrary to <1>2. This proves (2), and (3) follows immediately.
+
+- **<1>4.** Retain general-point coverage. @prop:one-node-period-image(2) supplies a nonempty Zariski-open subset of the direct period component. Every direct period avoids $Z_T$ by the same effective-root argument used in @thm:coble-period-surjectivity. If an intrinsic smooth polarized object has period in that open subset, choose a direct tuple with the same period after the common-group identification. @thm:coble-degree-two-torelli applies to these two actual nef-degree-two covers and gives the stated isomorphism respecting the covers and numerical classes. This proves (4), without making a claim about isomorphism sheaves or a universal family.
+:::
+
+::: {.remark #rmk:one-node-44-wider-coverage-scope title="Scope of the coverage obstruction"}
+@thm:one-node-44-wider-coverage-fails leaves the smaller classical locus and the essential fibres of @prob:projective-coverage open: it does not assert that $W_t$ meets $D_{\mathrm{cl}}$. It does not refute the arithmetic normalization map $D^+/\Gamma\to\Delta_2$, a direct comparison on its actual image, or the normalized arithmetic Heegner restriction theorem. Neither does it concern a KSBA boundary point or supply a cusp-245 degeneration, a regular modified Enriques action, conductor or discrepancy data, stable contractions, Type II/III realization, or a resolved/contracted comparison.
+:::
+
 ## Computations {#sec-computational-record}
 
 ### Explicit invariant branch curve {#sec-explicit-curve}

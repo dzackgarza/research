@@ -45,13 +45,13 @@ Let $f: X \to Y$ be a double cover of a normal surface $Y$, branched over a redu
 The classification of such double covers can be organized according to the possible configurations of the boundary divisor $D$:
 
 - **Case I:** $D = \varnothing$ (empty boundary).
-  If the double cover is explicitly assumed to be étale, then it has $C = \varnothing$ and no fixed points. If $Y$ is canonical, then $X$ is canonical as well. In particular, an Enriques surface $Y$ has its canonical K3 cover $X$, whose covering involution is fixed-point free.
+  If the double cover is explicitly assumed to be étale, then it has $C = \varnothing$ and no fixed points. If $Y$ is canonical, then $X$ is canonical as well. In particular, an Enriques surface $Y$ has its canonical K3 cover $X$, whose covering involution is fixed-point free. In this flat branched-double-cover setting, an empty $C$ indeed gives the étale case.
 
-  Empty $D$ alone does **not** imply that a finite double cover is étale. At a $1/4(1,1)$ point $Y=\mathbb A^2_{u,v}/\mu_4$, the index-one canonical cover is
+  There is a distinct, wider class of finite generically $2:1$ covers that may be quasi-étale without being flat or étale. At a $1/4(1,1)$ point $Y=\mathbb A^2_{u,v}/\mu_4$, the index-one canonical cover is
   $$
   \mathbb A^2/\mu_2\longrightarrow\mathbb A^2/\mu_4,
   $$
-  with invariant ring $\mathbb C[u^2,uv,v^2]\cong\mathbb C[a,b,c]/(ac-b^2)$. The cover is an $A_1$ point. The residual involution $(a,b,c)\mapsto(-a,-b,-c)$ fixes its vertex and acts freely elsewhere. Thus this cover has no divisorial branch locus and $D=\varnothing$, yet it is quasi-étale rather than étale, and its singularity is again $A_1$.
+  with invariant ring $\mathbb C[u^2,uv,v^2]\cong\mathbb C[a,b,c]/(ac-b^2)$. The total space is an $A_1$ point. The residual involution $(a,b,c)\mapsto(-a,-b,-c)$ fixes its vertex and acts freely elsewhere, so the map is quasi-étale, not étale. Its vertex fibre has coordinate ring $\mathbb C[a,b,c]/(a,b,c)^2$, of length $4$, rather than the length $2$ of a finite flat double cover, while the generic fibre has length $2$. Thus an empty divisorial branch locus alone does not imply that a finite generically $2:1$ cover is étale, and no identification with the flat branched-double-cover setting is made.
 
 - **Case II:** $D = f^{-1}(C)_{\text{red}}$ is a union of one or two smooth (not necessarily connected) elliptic curves.
   Here, $C \subset Y$ is a union of smooth elliptic curves, and the ramification is transverse and reduced.
@@ -62,9 +62,9 @@ The classification of such double covers can be organized according to the possi
 - **Case III:** $D = f^{-1}(C)_{\text{red}}$ is a cycle of smooth rational curves, i.e., $D = \cup_{i=1}^r D_i$ with $D_i \simeq \PP^1$, and the dual graph of $D$ is a cycle or a fork (a configuration star-shaped at a node with three branches).
   These configurations arise from branch curves $C$ with normal crossings whose preimages under $f$ arrange as such.
   The pair $(X, D)$ is strictly log canonical: the discrepancies at components of $D$ are zero and at singularities of $D$ (nodes), the log canonical threshold is one.
-  Such arrangements correspond to semi-stable or boundary components in KSBA moduli, and the dual graphs of $D$ reflect the intersection types classified in stable limits.
+  These local configurations describe only the pair $(X,D)$ and the intersections on its resolution. The additional admissibility and gluing conditions that construct a stable limit are separate inputs.
 
-The log canonical pair $(X, D)$ is determined up to isomorphism by the branch data $(Y, C)$ in the ADE setting above. Its local configuration describes only the double cover: it does not, by itself, identify a stable limit or a stratum of a moduli space. The boundary strata of the KSBA or generalized stable pair compactification require the additional admissibility, polarization, ramification, and gluing data of the stable-pair problem. At a general point of $B$, if $Y$ is smooth, the covering $\pi$ yields ordinary double points (type $A_1$) on the ramified locus of $X$.
+The local configuration of $(X,D)$ describes only the double cover: it does not, by itself, identify a stable limit or a stratum of a moduli space. In particular, $(Y,C)$ alone does not determine a unique cover; with $C=\varnothing$, a split cover and the quasi-étale $A_1$ cover just described are different. The boundary strata of the KSBA or generalized stable pair compactification require the additional admissibility, polarization, ramification, and gluing data of the stable-pair problem. At a general point of $B$, if $Y$ is smooth, the covering $\pi$ yields ordinary double points (type $A_1$) on the ramified locus of $X$.
 More generally, at points of transverse intersection $p \in B \cap C$, the local equation near $p$ can be written as $u^2 = f(x, y)$ where $f$ defines the local analytic germ of $B$, and the preimage in $X$ typically acquires a singularity of type $A_n$, reflecting the connection with the minimal resolution data of Du Val singularities.
 
 Along the boundary, the intersection behavior is controlled by the combinatorics of the dual graph.
@@ -72,8 +72,7 @@ Each component of $C$ meets its neighbors transversely; self-intersection number
 Ramification along $C$ is precluded by requiring that $B$ does not contain any component of $C$, so the preimage in $X$ is unramified away from the finite set of intersection points $B \cap C$.
 
 Singularities on $Y$ (and correspondingly on $X$ after normalization) for quadruples $(Y, C, B, X)$ are restricted to ADE (Du Val) types, as local analytic models near the branch locus must yield rational double points.
-At each singularity of $Y$ on $B$, the pair $(Y, C + {1\over 2}B)$ is log canonical if and only if the singularity of $Y$ is Du Val and the point does not lie on $C$ by @AT17. All stable limit surfaces in the boundary strata of the KSBA or toroidal compactifications admit uniform description via double cover and divisor data, with explicit local models and combinatorial invariants from the arrangement of $(Y, C, B)$.
-These exhaust all arrangements under log canonicity and the positivity constraints on divisors.
+At each singularity of $Y$ on $B$, the pair $(Y, C + {1\over 2}B)$ is log canonical if and only if the singularity of $Y$ is Du Val and the point does not lie on $C$ by @AT17. This local criterion concerns the pair $(Y,C+\tfrac12B)$. The log-canonical and positivity conditions here do not supply a classification of KSBA or toroidal stable limits, whose construction also requires the global and relative gluing data.
 
 If $\Phi$ is a simply-laced root system of ADE type, then *folding* passes from $\Phi$ to a (typically non-simply-laced) root system by quotienting the Dynkin diagram by a nontrivial automorphism.
 When the diagram admits a symmetry of order two, the invariants of the automorphism define a new root system: for example, the outer automorphism of $A_{2n-1}$ induces the root system $C_n$, and a similar involution on $D_{n+1}$ yields $B_n$.

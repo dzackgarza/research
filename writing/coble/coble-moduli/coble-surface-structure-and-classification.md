@@ -155,9 +155,9 @@ For a Coble surface (@def:coble-surface) $X$ the following are equivalent:
 
 ## Rational log Enriques surfaces of index 2
 
-::: {.definition #def:rational-log-enriques title="Rational log Enriques surface of index 2" defines="rational log Enriques surface of index $2$"}
+::: {.definition #def:rational-log-enriques title="Rational log Enriques surface of exact global index two" defines="rational log Enriques surface of exact global index $2$"}
 
-A *rational log Enriques surface (@def:enriques-surface) of index (@def:index) $2$* is a normal rational surface $\bar X$ with at worst quotient singularities such that $\OO(-2K_{\bar X}) \cong \OO_{\bar X}$ [@DZ99, §6, paragraph before Prop. 6.4].
+A *rational log Enriques surface of exact global index (@def:index) $2$* is a normal projective rational surface $\bar X$ with at worst quotient singularities such that $\OO(-2K_{\bar X}) \cong \OO_{\bar X}$ [@DZ99, §6, paragraph before Prop. 6.4]. In the terminology used here, *exact global index two* additionally means that $K_{\bar X}$ is not globally Cartier. The word *global* distinguishes this two-torsion condition and exact global canonical index from the local Cartier index; additional Du Val singularities are permitted unless explicitly excluded.
 :::
 
 ::: {.theorem #thm:coble-log-enriques-resolution title="The log Enriques resolution criterion"}
@@ -168,7 +168,7 @@ Work over $\CC$, and let $X$ be a Coble surface with a nonzero reduced divisor $
    * $X$ is the minimal resolution (@def:minimal-resolution-of-surface-singularity) of a rational projective log Enriques surface (@def:rational-log-enriques) of exact global index $2$ (additional Du Val singularities permitted);
    * the intersection matrix of the components of $D$ is negative definite (@def:definiteness);
    * every connected component of $D$ is either one $(-4)$-curve or a chain with two $(-3)$-ends and only $(-2)$-curves between them.
-When these conditions hold, $D$ is the unique member of $\abs{-2K_X}$, and a projective birational contraction $\pi:X\to Y$ of exactly its components exists. The exceptional configurations disjoint from $D$ that have discrepancy zero are ordinary Du Val ADE configurations.
+When these conditions hold, $D$ is the unique member of $\abs{-2K_X}$, and a projective birational contraction $\pi:X\to Y$ of exactly its components exists. When $X$ is the given minimal resolution, every exceptional graph outside $D$ is an ordinary crepant Du Val ADE configuration; contracting those additional graphs is optional, not part of the anti-bicanonical contraction.
 2. The singularity obtained by contracting a connected component of length $r$ is $\frac1{4r}(1,2r-1)$, and its local index-one canonical cover is an $A_{2r-1}$ point. The residual involution on that cover is quasi-étale, fixing its vertex and acting freely elsewhere.
 3. A Coble surface is terminal (@def:terminal-coble-surface) exactly when its unique anti-bicanonical divisor $D$ is reduced and a disjoint union of $(-4)$-curves. In that case, contracting **all** of $D$ produces a rational log Enriques surface with only $1/4(1,1)$ singularities. Conversely, a rational normal projective surface $Y$ with $2K_Y\sim0$ and only $1/4(1,1)$ singularities has a terminal Coble minimal resolution whose entire anti-bicanonical divisor is exceptional. A partial contraction that leaves some component of $D$ uncontracted does **not** satisfy $2K_Y\sim0$.
 4. Let $n$ be the total number of components of $D$, and let $a$ be the sum of the ranks of the additional crepant ADE configurations in a minimal resolution as in (1). Then $n+a\le10$, necessarily; this inequality is not an existence or moduli classification.
@@ -178,7 +178,7 @@ The first three assertions are the corrected form of [@DZ99, Prop. 6.4], retaini
 
 ::: {.proof}
 
-*Negative definiteness is the path criterion.* By [@DZ99, Lem. 1.4], $D$ is simple normal crossing with smooth rational components and forest dual graph. If $C_i$ has valency $d_i$, then $D\cdot C_i=C_i^2+d_i$. Adjunction and $D\sim-2K_X$ give
+*Negative definiteness is the path criterion.* By [@DZ99, Lem. 1.4], $D$ is simple normal crossing with smooth rational components; the proof of that lemma excludes cycles, so the dual graph is a forest. If $C_i$ has valency $d_i$, then $D\cdot C_i=C_i^2+d_i$. Adjunction and $D\sim-2K_X$ give
 $$
 C_i^2+d_i=D\cdot C_i=-2K_X\cdot C_i=4+2C_i^2,
 \qquad\text{hence } C_i^2=d_i-4.
@@ -189,7 +189,7 @@ Q(x)
  =-\!\!\sum_{i-j\text{ an edge}}\!\!(x_i-x_j)^2
   -\sum_i(4-2d_i)x_i^2 .
 $$
-On a path, vanishing forces all coefficients to agree and the endpoint coefficients to vanish, so $Q$ is negative definite. If a vertex has valency at least three, put coefficient $3$ there, coefficient $1$ on three distinct neighbours, and zero elsewhere. Since $C_i^2=d_i-4$, the three diagonal contributions are at least $-9$, the three chosen edge contributions total $18$, and every remaining contribution is nonnegative. Hence $Q(x)\ge0$, so negative definiteness excludes a fork. This proves the equivalence of the two descriptions in (1), and also uniqueness: if $E\sim D$ is effective, remove the common part of $D$ and $E$, leaving effective $A,B$ with no common component and $A\sim B$. If $A\ne0$, then $A^2<0$ by negative definiteness while $A^2=A\cdot B\ge0$; hence $A=0$, after which $B\sim0$ and projectivity gives $B=0$. Therefore $E=D$.
+On a path, vanishing forces all coefficients to agree and the endpoint coefficients to vanish, so $Q$ is negative definite. On a cycle all valencies are two, and $Q(1,\ldots,1)=-2n+2n=0$, so it is not negative definite. If a vertex has valency at least three, put coefficient $3$ there, coefficient $1$ on three distinct neighbours, and zero elsewhere. Since $C_i^2=d_i-4$, the central diagonal contribution is at least $-9$ and those of the three neighbours total at least $-9$, while the three chosen edge contributions total $18$ and every remaining contribution is nonnegative. Hence $Q(x)\ge-9-9+18=0$, so negative definiteness excludes a fork. This proves the equivalence of the two descriptions in (1), and also uniqueness: if $F$ is the componentwise common part of $D$ and an effective $E\sim D$, put $A=D-F$ and $B=E-F$. Then $A$ is supported on $D$, and $A\sim B$ with no common component between $A$ and $B$. If $A\ne0$, then $A^2<0$ by negative definiteness, whereas $A^2=A\cdot B\ge0$; hence $A=0$. Then $B\sim0$, and projectivity forces $B=0$, so $E=D$.
 
 *Projectivity.* Let $H$ be ample and solve $Ma=-(H\cdot C_i)_i$. Split $a$ into positive and negative parts. If $a_-<0$, then
 $$
@@ -199,19 +199,19 @@ using $(Ma)_i=-H\cdot C_i<0$, off-diagonal nonnegativity, and negative definiten
 $$
 L^2=L\cdot H>0,
 $$
-so $L$ is nef and big. Also $(X,D/2)$ is klt and $K_X+D/2\sim_{\QQ}0$. The basepoint-free theorem [@KM98, Thm. 3.3] therefore makes $|mL|$ basepoint-free for some $m>0$. Its map is generically finite because $L$ is big. In characteristic zero, the general fibre of its Stein factorization is a reduced finite connected set, hence one point; the factor $X\to Y$ is consequently birational and contracts precisely $D$. No component is a $(-1)$-curve, so it is the minimal resolution.
+so $L$ is nef and big. Also $(X,D/2)$ is klt and $K_X+D/2\sim_{\QQ}0$. Now $M$ is integral and invertible, so the coefficients $a_i$ are rational; take $m_0$ for which $m_0L$ is Cartier. Since $mL-(K_X+D/2)\sim_{\QQ}mL$ is nef and big for every positive $m$, the basepoint-free theorem [@KM98, Thm. 3.3] gives a further multiple $m=km_0$ for which $|mL|$ is basepoint-free. Its map is generically finite because $L$ is big. In characteristic zero, the general fibre of its Stein factorization is a reduced finite connected set, hence one point; the factor $X\to Y$ is consequently birational and contracts precisely $D$. No component is a $(-1)$-curve, so it is the minimal resolution.
 
 *The global relation.* With compatible canonical divisors, $2K_X+D=\operatorname{div}(f)$ pushes forward to $2K_Y=\operatorname{div}(f)$. Thus $2K_Y$ is Cartier and linearly trivial, and pulling back gives
 $$
 K_X=\pi^*K_Y-\tfrac12D.
 $$
-Every discrepancy is $-1/2>-1$, so $Y$ has klt, hence quotient, surface singularities [@KM98, Prop. 4.18]. At the image of each component of $D$, the nonintegral discrepancy means that $K_Y$ is not Cartier; together with $2K_Y\sim0$, this gives exact global index two. This proves sufficiency in (1) and, in particular, that the global relation $2K_Y\sim0$ is not inferred from the local quotient type alone.
+The Hirzebruch–Jung calculation in (2) identifies the image of a length-$r$ component of $D$ as $\frac1{4r}(1,2r-1)$, and $Y$ is smooth elsewhere; hence $Y$ has quotient surface singularities. At the image of each component of $D$, the nonintegral discrepancy means that $K_Y$ is not Cartier; together with $2K_Y\sim0$, this gives exact global index two. This proves sufficiency in (1) and, in particular, that the global relation $2K_Y\sim0$ is not inferred from the local quotient type alone.
 
 *Necessity and the crepant distinction.* Conversely let $\pi:X\to Y$ be the minimal resolution in (1), with full exceptional set $\{E_i\}$, where $K_X=\pi^*K_Y+\sum b_iE_i$. The matrix $N=(E_i\cdot E_j)$ is negative definite, $E_i^2\le-2$, and $b_i\in\frac12\ZZ$ because $2K_Y$ is Cartier. Klt gives $b_i>-1$, while adjunction gives $K_X\cdot E_i\ge0$, equivalently $Nb\ge0$. If the positive part $b_+$ were nonzero, then
 $$
 0\le b_+^{T}Nb=b_+^{T}Nb_++b_+^{T}Nb_-<0.
 $$
-Thus every $b_i$ is either $0$ or $-1/2$. Let $D_0$ be the reduced sum for which $b_i=-1/2$; then $2K_X+D_0\sim0$ and $D_0\ne0$. Its intersection matrix is a negative-definite principal submatrix of $N$, so the uniqueness argument above gives $D=D_0$. If $E_i$ is crepant, then $0=K_X\cdot E_i=-D\cdot E_i/2$, hence $D\cdot E_i=0$ and $E_i^2=-2$. The additional exceptional graphs therefore form ordinary Du Val ADE configurations disjoint from $D$, rather than components of it.
+Thus every $b_i$ is either $0$ or $-1/2$. Let $D_0$ be the reduced sum for which $b_i=-1/2$; then $2K_X+D_0\sim0$. If $D_0=0$, the canonical class of the smooth rational surface $X$ would be torsion in $\operatorname{Pic}(X)$, which is impossible. Hence $D_0\ne0$. Apply the preceding uniqueness argument **with $D_0$ in the role of $D$ and the given $D$ in the role of $E$**: the negative-definite matrix is the principal submatrix of $N$, and it gives $D=D_0$. If $E_i$ is crepant, so that $b_i=0$, the same equation $Nb\ge0$ gives $K_X\cdot E_i=\sum_{j\ne i}b_jN_{ij}\le0$. Adjunction gives $K_X\cdot E_i\ge0$, hence $K_X\cdot E_i=0$. Therefore $E_i^2=-2$ and $D\cdot E_i=0$, so the additional exceptional graphs form ordinary Du Val ADE configurations disjoint from $D$, rather than components of it.
 
 *The local cover.* For $r=1$ the quotient is $1/4(1,1)$. For $r\ge2$, the negative continued fraction satisfies, inductively,
 $$
@@ -224,13 +224,13 @@ $$
 $$
 so are generated by $A=u^{2r}$, $B=v^{2r}$, $C=uv$, subject to $AB=C^{2r}$. This is the $A_{2r-1}$ singularity. The residual involution sends $(A,B,C)$ to $(-A,-B,-C)$, fixes only $(0,0,0)$ on this hypersurface, and is free away from it. Therefore the canonical cover is quasi-étale, not étale; the $A_1$ case is included at $r=1$.
 
-*Terminal specialization and partial contractions.* Assertions (1) and (2) give the terminal characterization. Let a terminal Coble surface undergo a contraction $\rho$ of only part of $D$. Since $2K_X+D\sim0$, pushforward gives $2K_{\rho(X)}\sim-\rho_*D$. If any component remains, $\rho_*D$ is a nonzero effective divisor, so this class is not trivial. The global relation arises precisely when the entire anti-bicanonical divisor is contracted.
+*Terminal specialization and partial contractions.* The forward implication of [@DZ99, Prop. 6.4(2)] gives the unique reduced disjoint $(-4)$ configuration. Conversely, that configuration rules out a nontrivial blowdown of a Coble surface: if $X'\to X$ were a composition of blowups with $X'$ Coble, any nonzero anti-bicanonical $D'$ on $X'$ would push forward to a singular member of $\abs{-2K_X}$ by [@DZ99, Lem. 1.9(1)], contradicting uniqueness of the smooth $D$. For the converse in (3), let $\pi:X\to Y$ be the minimal resolution, with reduced exceptional divisor $E=\sum_iE_i$. Each local model has one disjoint smooth rational $(-4)$-curve, so adjunction gives $K_X\cdot E_i=2$. Write $K_X=\pi^*K_Y+\sum_i a_iE_i$. Then $-4a_i=2$, hence $a_i=-1/2$ and $2K_X+E=\pi^*(2K_Y)\sim0$. If $A\in\abs{-2K_X}$, each intersection $A\cdot E_i=-4$ is negative, so $A-E$ is effective and linearly equivalent to zero; projectivity gives $A=E$. If $A\in\abs{-K_X}$, then $2A=E$ because $\abs{-2K_X}=\{E\}$; this contradicts reducedness of $E$. Thus $X$ is a smooth projective rational Coble surface, with unique reduced disjoint $(-4)$-anti-bicanonical divisor $E$, and is terminal by the blowdown argument just given; the whole of $E$ is exceptional. Finally, let a terminal Coble surface undergo a contraction $\rho$ of only part of $D$. Since $2K_X+D\sim0$, pushforward gives $2K_{\rho(X)}\sim-\rho_*D$. If any component remains, $\rho_*D$ is a nonzero effective divisor, so this class is not trivial. The global relation arises precisely when the entire anti-bicanonical divisor is contracted.
 
 *Numerical bound.* Blow up every node of $D$ to obtain $\tau:X'\to X$. Then $D'=\tau^*D-\sum_j2F_j\sim-2K_{X'}$, where $F_j$ ranges over the new exceptional curves. Every component of $D'$ has square $-4$, and the components are disjoint, so $X'$ is terminal [@DZ99, Prop. 6.4(4)] and
 $$
-K_{X'}^2=-n,\qquad \rho(X')=10+n.
+K_{X'}^2=-n,\qquad \rho(X')=10-K_{X'}^2=10+n
 $$
-Its double cover $S\to X'$ branched over $D'$ is a smooth K3 surface [@DZ99, Lem. 6.2]. Pullback of $\operatorname{Pic}(X')$ contributes rank $10+n$ to $\operatorname{Pic}(S)$. Each additional crepant ADE tree is disjoint from the branch divisor and lifts to two disjoint copies; differences of corresponding components span an anti-invariant negative-definite rank-$a$ sublattice orthogonal to that pullback lattice. Consequently $20\ge\rho(S)\ge10+n+a$. No converse realizability assertion is made.
+by Noether's formula for the smooth rational surface $X'$. The divisor $D'$ is smooth because its components are disjoint smooth rational curves, so the double cover $S\to X'$ branched over $D'$ is smooth; it is K3 by [@DZ99, Lem. 6.2]. Pullback of $\operatorname{Pic}(X')$ contributes rank $10+n$ to $\operatorname{Pic}(S)$, because $\pi_*\pi^*=2$ on divisor classes. Each additional crepant ADE tree is disjoint from the branch divisor and lifts to two disjoint copies; differences of corresponding components span an anti-invariant negative-definite rank-$a$ sublattice orthogonal to that pullback lattice. Consequently $20\ge\rho(S)\ge10+n+a$. No converse realizability assertion is made.
 :::
 
 ::: {.example #ex:coble-local-index-is-not-global-log-enriques title="Local index two does not imply global log Enriques"}
