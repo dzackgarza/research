@@ -153,3 +153,19 @@ the actual stack equality plus the positive-parabolic orbit theorem, and the adj
 monodromy denials are corrected in the same manner. The checker now exits 0: 21 pages use
 the symbols and none lacks a D2 definition. No stale splitting statement remains at the
 four sites. The documentation source output remains byte-identical to the starting revision.
+
+RESIDUAL NOTES FROM THE SECOND INDEPENDENT REVIEW: REPAIRED
+
+The follow-up reviewer returned the original question MET at 62ea0ae086 and identified
+three stale residues that had to be corrected before convergence. The n=1 stable-group
+cusp counts now belong explicitly to the invariant-marked problem; the actual unmarked
+quotient has one 0-cusp and one 1-cusp. The public-row label discussion no longer denies
+the proved transfers: a row label alone proves none, while the actual monodromy and
+positive-parabolic theorems authorize them. The explicit-family script and its regenerated
+transcript now state only the numerical identities, allowing a reducible cubic and naming
+the Halphen-pencil proof of nefness separately. Its output is NUMERICAL ASSERTIONS HOLD.
+
+The exact source-diagnostic count is 48 findings in each of the baseline and current
+outputs, not 43. The two outputs are byte-identical; all 48 are pre-existing, and none is
+a new finding from this repair. The final independent review should check this revision,
+not mistake the corrected numerical count for a new defect.

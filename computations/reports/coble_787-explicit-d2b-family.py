@@ -1,15 +1,4 @@
 #!/usr/bin/env python3
-"""research#787: an explicit family of degree-2 polarized Coble surfaces over the
-labelled D2a base B.
-
-Run from the repository root:
-    python3 computations/reports/coble_787-explicit-d2b-family.py
-
-For labels i != j put F_i = 3H - sum_{k != i} E_k, the class of the cubic through the
-nine nodes other than p_i, and h_{ij} = F_i + F_j.  The assertions below check that
-h_{ij} is a primitive nef class of square 2 in K_S^perp, so (S, h_{ij}) is an object of
-def:coble-family-degree-two, and that its K3 pullback has square 4.
-"""
 import itertools
 
 import sympy as sp
@@ -40,7 +29,6 @@ def K():
 
 
 def F(i):
-    """Class of the cubic through the nine nodes other than p_i."""
     return 3 * H + sum((Em(k) for k in range(1, N) if k != i), sp.Matrix(ZERO))
 
 
@@ -53,7 +41,7 @@ def main():
         Fi = F(i)
         assert dot(Fi, Fi) == 0, ("F_i^2 != 0", i)
         assert dot(Fi, Ks) == 0, ("F_i not in K_S^perp", i)
-    print("every F_i is a curve class of square 0 lying in K_S^perp (an elliptic cubic)")
+    print("every F_i is a curve class of square 0 lying in K_S^perp (the cubic may be reducible)")
 
     count = 0
     for (i, j) in pairs:
@@ -67,14 +55,12 @@ def main():
         for c in coeffs:
             g = sp.gcd(g, abs(int(c)))
         assert g == 1, ("h is not primitive", i, j)
-        # the K3 pullback doubles the form
         assert 2 * dot(h, h) == 4
         count += 1
-    print("h_ij = F_i + F_j: %d classes, each primitive, of square 2, in K_S^perp," % count)
-    print("  and each is nef as a sum of two nef classes (F_i is the class of an")
-    print("  irreducible elliptic cubic, so F_i^2 = 0 forces F_i nef)")
+    print("h_ij = F_i + F_j: %d classes, each primitive, of square 2, in K_S^perp" % count)
+    print("nefness is proved separately by the base-point-free index-two Halphen pencil")
     print("K3 pullback h-tilde_ij = f^*h_ij has square 4")
-    print("ALL ASSERTIONS HOLD")
+    print("NUMERICAL ASSERTIONS HOLD")
 
 
 if __name__ == "__main__":
