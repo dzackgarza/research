@@ -1,5 +1,5 @@
 research#650 (A7), acceptance against the original question
-Reviewed contribution: 230129a19c (base ce4e620171f974bc373a79effd92a3c9819ac1c5)
+Reviewed contribution: a4b55b3d44 (base ce4e620171f974bc373a79effd92a3c9819ac1c5)
 
 Original question (read directly from issue #650): prove the normalized KSBA/semitoroidal comparison for the specified polarized Coble pairs with the explicit semifan and all retained geometric obligations. A7 lists A5, the ramification-semifan restriction identity, injection that the stable quotient determines its marked root, and an explicit cusp computation. Acceptance requires a proof or refutation on `writing/`, with a computation only together with the theorem reducing the question to it, and every open-form consumer updated.
 

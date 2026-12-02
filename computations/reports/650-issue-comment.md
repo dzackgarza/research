@@ -4,7 +4,7 @@ The remaining A7 marked-root injection is false. In the AEGS cusp-five degenerat
 
 The vanishing representative is unchanged: $h_1^{-1}(r_{13})=h_0^{-1}(r_{12})$. The underlying K3 family, Enriques dlt quotient and stable pair are unchanged. Folded labels $12$ and $13$ both have zero monodromy coordinate, confirming compatibility with this actual model. Nonetheless $q_W(r_{12}/2)=1$ and $q_W(r_{13}/2)=0$ on $W=A_{U(2)}$, with $\eta_5/2$ projecting to zero. Every element of the actual $\Gamma_{\mathrm{Co},2}$ preserves this invariant, so no root transporter exists, even modulo signs and cusp translations. Hence the identity stable-pair isomorphism does not induce $\Gamma_{\mathrm{Co},2}$ transport. The explicit cusp comparison is answered by coincidence, not separation.
 
-Changes on main candidate `230129a19c`:
+Changes on main candidate `a4b55b3d44`:
 - `writing/coble/stable-limits/ksba.md`: the residual marked-root problem is replaced by `ex:coble-no-moduli-loss-counterexample` and its proof; the cusp-five question is answered by `rmk:cusp-five-stable-pairs`.
 - `writing/open-questions.md`: the marked-root injection is marked refuted; Target B is kept open separately.
 - `writing/coble/heegner-report/coble-heegner-research-report.md`: normalized closure stays independent of root separation, and direct comparison/Target B stay open.
