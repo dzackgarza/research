@@ -281,9 +281,9 @@ The zero class is fixed, and by @prop:coble-q-fibers there are $528 - 1 = 527$ n
 ::: {.question #qst:coble-exact-order-discriminant-lifts title="Which finite discriminant actions lift with their exact order?"}
 
 Let $T=T_\Co$ and $\rho=\rho_{T_\Co}\colon\Orth(T)\to\Orth(q_T)$, with the finite target identified in @prop:coble-discriminant-group. For $G=\Orth(T)$ or $\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T)$, write $Q_G=\rho(G)$. For each conjugacy class $C$ in $Q_G$, determine
-$
+$$
 m_G(C)=\min\{\operatorname{ord}(u):u\in G,\ \operatorname{ord}(u)<\infty,\ \rho(u)\in C\},
-$
+$$
 with the minimum of the empty set defined as infinity. In particular, determine when $m_G(C)=\operatorname{ord}(c)$ for $c\in C$, and give integral witnesses or impossibility proofs for the remaining cases. Conjugacy in $Q_G$ makes the minimum independent of the representative, since every conjugating element of $Q_G$ has a lift in $G$. For the degree-$2$ group, distinguish conjugacy in the block subgroup from conjugacy in the full finite orthogonal group. Component preservation is an additional condition on even-order lifts.
 
 The odd-order block classes are covered by @prop:coble-odd-block-integral-lifts. The dimension-ten plus-type table in [the odd-order computation](https://github.com/dzackgarza/research/blob/ce4e620171f974bc373a79effd92a3c9819ac1c5/computations/reports/860-binary-table.md) has 24 rows; [the integral gluing report](https://github.com/dzackgarza/research/blob/ce4e620171f974bc373a79effd92a3c9819ac1c5/computations/reports/860-coble-nonblock-integral-lifts.md) records 17 exact-order constructions and seven exclusions, the latter by the following rank obstruction. If a prime $p$ divides the order $N$ of a finite-order rational linear automorphism, its $(N/p)$-th power has order $p$, so its minimal polynomial is divisible by the irreducible cyclotomic polynomial $\Phi_p$ of degree $p-1$. Here $\rank T=11$, which rules out orders divisible by $17$ or $31$ and in particular the seven indicated rows, even if a larger finite lifting order is allowed. The report supplies the explicit matrices and quadratic-refinement checks for the five non-block lifts; the remaining mixed and even orders in research#860 must be classified rather than inferred from the odd-order table.

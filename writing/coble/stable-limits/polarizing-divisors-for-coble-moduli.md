@@ -461,18 +461,18 @@ The stable pair family gives a classifying map to the proper separated KSBA spac
 ::: {.proposition #prop:coble-two-pair-log-volumes title="Log divisors and volumes of the two degree-two Coble pairs"}
 
 In the setting of @prop:coble-nodal-ksba-specialization, use the same sufficiently small positive rational $\eps$ for the stable resolved pair $(S,\frac12C+\eps W)$ and the contracted stable pair $(Z,\eps\bar W)$. Then
-$
+$$
 \mu^*(K_Z+\eps\bar W)=K_S+\frac{1+\eps}{2}C+\eps W,
-$
+$$
 whereas $K_S+\frac12C+\eps W\sim_\QQ\eps W$. Their log canonical volumes are respectively $8\eps^2$ for the contracted pair and $7\eps^2$ for the resolved pair.
 :::
 
 ::: {.proof}
 
 By @prop:coble-pair-class, $C^2=-4$, $W^2=7$ and $W\cdot C=2$. The relation $C\sim-2K_S$ gives $K_S\cdot C=2$. Both $\mu^*\bar W-W$ and $\mu^*K_Z-K_S$ are rational multiples of $C$. Intersection with $C$, using the projection formula, gives coefficient $1/2$ in each case. This proves the log-divisor formula. The log divisors are ample on their respective stable surfaces, and the square of a rational Cartier divisor is preserved by birational pullback. The two volumes are therefore
-$
+$$
 \eps^2(W+C/2)^2=\eps^2(7+2-1)=8\eps^2,\qquad \eps^2 W^2=7\eps^2.
-$
+$$
 :::
 
 ::: {.question #qst:coble-resolved-contracted-ksba-comparison title="Compare the resolved-pair and contracted-pair KSBA compactifications"}

@@ -17,9 +17,9 @@ this inverse question from the archived Enriques meeting notes.
 ::: {.proposition #prop:coble-cover-root-gerbe title="The Coble-cover gerbe over families of branch pairs"}
 
 Work over locally Noetherian complex schemes. Let $f:S\to B$ be a smooth proper family of rational surfaces admitting a relative effective Cartier divisor $C$ smooth over $B$, such that on every geometric fibre $C_b$ is the unique smooth connected anti-bicanonical divisor. Consider the stack of these pairs $(S,C)$ and the cover-retaining groupoid of @prop:coble-cover-fppf-stackification restricted to them. Over a fixed pair $(S,C)$ the category of double covers with this branch divisor and the deck involution is the category of square roots of the line bundle
-$
+$$
 J=f_*(\omega_{S/B}^{\otimes2}(C))
-$
+$$
 on $B$. In particular the forgetful map to the pair stack is a $\mu_2$-gerbe, not an equivalence of stacks. Its rigidification by the deck subgroup is the pair stack.
 :::
 
@@ -27,7 +27,7 @@ on $B$. In particular the forgetful map to the pair stack is a $\mu_2$-gerbe, no
 
 The line bundle $\omega_{S/B}^{\otimes2}(C)$ is trivial on every geometric fibre. For a rational surface the higher cohomology of the structure sheaf vanishes. Proper flat cohomology and base change consequently make $J$ an invertible sheaf compatible with base change, and evaluation $f^*J\to\omega_{S/B}^{\otimes2}(C)$ is an isomorphism, checked on fibres. The same argument gives $f_*\OO_S=\OO_B$ universally. These are the fibrewise-trivial line bundle and base-change arguments used in @lem:enriques-partial-compactification-stack and @prop:coble-cover-fppf-stackification.
 
-A double cover branched at $C$ is specified by a line bundle $L$ with an isomorphism $L^{\otimes2}\cong\OO_S(C)$: its algebra is $\OO_S\oplus L^{-1}$ with multiplication given by the canonical section of $\OO_S(C)$. On the geometric fibres of the Coble family $L_b\cong\omega_{S_b}^{-1}$, by torsion-freeness of the Picard group of the rational surface. Applying the same evaluation argument to $L\otimes\omega_{S/B}$ gives $L=\omega_{S/B}^{-1}\otimes f^*M$ for an invertible sheaf $M$ on $B$. The square-root isomorphism is equivalent to $M^{\otimes2}\cong J$, since pullback is fully faithful on line bundles by $f_*\OO_S=\OO_B$. The equivalence respects arrows and arbitrary base change in the stated category. Square roots exist locally in the étale topology and their relative automorphisms are precisely multiplication by $\mu_2$; these are the deck automorphisms. Removing this inertia by rigidification (Abramovich--Corti--Vistoli, [Stacks Project, Tag 04V2](https://stacks.math.columbia.edu/tag/04V2)) gives the stack of branch pairs.
+A double cover branched at $C$ is specified by a line bundle $L$ with an isomorphism $L^{\otimes2}\cong\OO_S(C)$: its algebra is $\OO_S\oplus L^{-1}$ with multiplication given by the canonical section of $\OO_S(C)$. On the geometric fibres of the Coble family $L_b\cong\omega_{S_b}^{-1}$, by torsion-freeness of the Picard group of the rational surface. Applying the same evaluation argument to $L\otimes\omega_{S/B}$ gives $L=\omega_{S/B}^{-1}\otimes f^*M$ for an invertible sheaf $M$ on $B$. The square-root isomorphism is equivalent to $M^{\otimes2}\cong J$, since pullback is fully faithful on line bundles by $f_*\OO_S=\OO_B$. The equivalence respects arrows and arbitrary base change in the stated category. Square roots exist locally in the étale topology and their relative automorphisms are precisely multiplication by $\mu_2$; these are the deck automorphisms. Every isomorphism of branch pairs lifts étale locally because the corresponding square roots are locally isomorphic, and any two such lifts differ by a unique deck transformation. Thus after quotienting the isomorphism sheaves by the central deck subgroup, the resulting functor is fully faithful and locally essentially surjective. Stackification gives the branch-pair stack; this is the rigidification by that subgroup.
 :::
 
 ::: {.question #qst:coble-relative-branch-locus title="The moduli of surfaces underlying the cover gerbe"}
