@@ -229,7 +229,7 @@ $$
 \;\containing\; \Stab_{\Orth(\ten)}(\delta) ,
 $$
 and the inclusion has index $2$.
-The group $\Gamma_{\Co,2}$ itself is not this stabilizer (@def:group-orbit): it is the monodromy group of the family of @def:coble-family-degree-two (@def:gamma-co-groups(5)), and what relates the two is the inclusion $\Gamma_{\Co,2}\leq R_{\gent}$ of @lem:d2-degree-two-base(3), not an identity.
+The group $\Gamma_{\Co,2}$ is not this full stabilizer (@def:group-orbit): it is the monodromy group of the family of @def:coble-family-degree-two (@def:gamma-co-groups(5)), and @thm:gamma-co-is-the-stack-monodromy identifies it exactly with the positive part $R_{\gent}\cap\Orth^+(T_\Co)$. The full two-component stabilizer is not the monodromy group.
 :::
 
 ::: {.proof}

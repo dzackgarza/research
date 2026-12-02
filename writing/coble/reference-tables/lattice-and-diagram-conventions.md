@@ -139,7 +139,7 @@ Four groups act on the period domain of the Coble lattice, and every statement a
 | group | what defines it | source |
 | --- | --- | --- |
 | $\Gamma^{\mathrm{un}}_\Co = \Orth(T_\Co)$ | the moduli space of Coble surfaces is an open subset of $\bD(N)/\Orth(N)$, $N = \generators{2}\oplus E(2) = T_\Co$ | [@DK13, (3.6), Prop. 3.2, p. 513] |
-| $\Gamma_\Co=\Orth^+(T_\Co)$ | monodromy of the actual unmarked cover-retaining stack; not the chosen labelled presentation's group | @thm:gamma-co-is-the-stack-monodromy |
+| $\Gamma_\Co=\Orth^+(T_\Co)$ | monodromy of the actual unmarked cover-retaining stack; not the chosen labelled presentation's group | @thm:gamma-co-is-the-stack-monodromy, @def:coble-family-unpolarized(3), @def:coble-family-degree-two |
 | $\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T_\Co)$ | monodromy of the actual degree-two numerical polarization stack | @thm:gamma-co-is-the-stack-monodromy, @prop:gamma-co-images(3) |
 | $\widetilde\Orth^+(T_\Co)$ | the stable subgroup $\Orth^+(T_\Co)\intersect\ker\bar\rho$, equal to the image of $\Stab_{\Gamma_\En}(\delta)$ (@prop:gamma-co-images(1)) | [@DK13, (2.1)] |
 

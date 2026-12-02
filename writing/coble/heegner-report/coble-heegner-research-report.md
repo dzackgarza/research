@@ -1052,7 +1052,7 @@ Dropping the degree-$4$ polarization (@def:numerical-polarization) and the del P
 
 The corresponding geometric monodromy group is defined from the direct unpolarized Coble moduli stack.
 The expected equality $\Gamma_{\Co}^{\mathrm{dir}}=O^+(T_{\Co})$ is compatible with the full stabilizer (@def:group-orbit) lemma below, but it remains a geometric monodromy statement until the direct period theorem is proved.
-The group $\Gamma_\Co$ of @def:gamma-co-groups, the monodromy group of the VHS on the universal family over the moduli stack of Coble surfaces, has $\Gamma_\Co(B)\subseteq\widetilde\Orth^+(T_\Co)$ on the labelled presentation (@thm:gamma-co-is-stable(1)), the reverse inclusion and the equality being @qst:gamma-co-sign-is-realised; no relation between $\Gamma_{\Co}^{\mathrm{dir}}$ and $\Gamma_\Co$ is established.
+The group $\Gamma_\Co$ of @def:gamma-co-groups and @def:coble-family-unpolarized(3), the monodromy group of the VHS on the universal family over the moduli stack of Coble surfaces, has $\Gamma_\Co(B)\subseteq\widetilde\Orth^+(T_\Co)$ on the labelled presentation (@thm:gamma-co-is-stable(1)), the reverse inclusion and the equality being @qst:gamma-co-sign-is-realised; no relation between $\Gamma_{\Co}^{\mathrm{dir}}$ and $\Gamma_\Co$ is established.
 :::
 
 ::: {.definition #def:heegner-stabilizer-image title="The image of the Heegner stabilizer in $O^+(T_{\Co})$" defines="$\Gamma_{\Co,2}^{\mathrm{Hdg}}$"}
@@ -1275,7 +1275,7 @@ planes it is @thm:plane-transitivity-tco. The quotients are given by @cor:tco-is
 ### Reduction to the discriminant form {#sec-finite-shadow}
 
 For a $2$-elementary lattice, a primitive isotropic vector of divisibility $2$ determines a nonzero isotropic class in the discriminant group.
-Write $R_{\gent}$ for the image of $\Stab_{\gent}(\delta)$ in $\Orth(T_\Co)$ (@prop:gamma-co-images(3)), the arithmetic group that the computations of this section use; it is not the monodromy group $\Gamma_{\Co,2}$ of @def:gamma-co-groups (@thm:coble-monodromy-versus-enriques).
+Write $R_{\gent}$ for the image of $\Stab_{\gent}(\delta)$ in $\Orth(T_\Co)$ (@prop:gamma-co-images(3)), the arithmetic group that the computations of this section use; the actual monodromy group of @def:coble-family-degree-two is its positive subgroup $\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy, not the whole two-component group $R_{\gent}$ (@thm:coble-monodromy-versus-enriques).
 Thus reduction modulo the lattice gives maps
 
 \[
@@ -2205,7 +2205,7 @@ For each direct Coble $0$-cusp, define a root to be relevant if a general crossi
 The maximal regions of combinatorial constancy of direct Coble stable pairs are exactly the cones of the generalized Coxeter semifan obtained from the direct Coble Coxeter diagram of @prob:coxeter-completeness and the intrinsic relevance marking.
 :::
 
-At the four $0$-cusps of $\bD(T_\Co)/R_{\gent}$ the generalized semifan is a theorem, with the effective marking obtained from the dihedral restriction rule of @thm:semifan-restriction: @thm:coble-pair-semifan answers the three questions of this unit at each of them. The $0$-cusps of $F_{\Co,2}$ sit over these four, and whether one of them splits is open (@lem:d2-degree-two-base(3)). At the one $0$-cusp of $F^{\mathrm{un}}_\Co$ there is no Enriques cusp above it to restrict from, and there the Coxeter part is @thm:coble-coxeter-semifan, a fan with one Type II ray; what is missing at that cusp is the marking, the dictionary from its nine simple roots to curves of the Coble surface, which @warn:coble-marking records.
+At the four $0$-cusps of $\bD(T_\Co)/R_{\gent}$ the generalized semifan is a theorem, with the effective marking obtained from the dihedral restriction rule of @thm:semifan-restriction: @thm:coble-pair-semifan answers the three questions of this unit at each of them. The $0$-cusps of $F_{\Co,2}$ are exactly these four: @thm:gamma-co-is-the-stack-monodromy identifies the actual group, and @thm:o2-positive-parabolic-families proves that its intersection with the full restricted arithmetic group does not split any line orbit. At the one $0$-cusp of $F^{\mathrm{un}}_\Co$ there is no Enriques cusp above it to restrict from, and there the Coxeter part is @thm:coble-coxeter-semifan, a fan with one Type II ray; what is missing at that cusp is the marking, the dictionary from its nine simple roots to curves of the Coble surface, which @warn:coble-marking records.
 
 The theorem must determine cusp by cusp whether the irrelevant reflection group is finite, whether the semifan is an actual fan, and whether any Type II parabolic component consists entirely of irrelevant roots.
 
@@ -3221,7 +3221,7 @@ The table lists each statement, whether it is proved, and the section that prove
 | Polarized Coble Coxeter diagrams | the lattice is one, $I_{1,8}(2)$, at every cusp (@thm:one-cusp-lattice); the folded diagrams at the four stabilizer images are not established | @sec-coxeter |
 | The tuple of integral-affine data | defined; realization open | @sec-coble-integral-affine-tuple |
 | Direct dlt and stable-model theorem | open | @sec-coble-dlt |
-| Exact Coble semifans | established at the four $0$-cusps of $\bD(T_\Co)/R_{\gent}$ by restriction, with the effective marking given by @thm:semifan-restriction (the $0$-cusps of $F_{\Co,2}$ sit over them, splitting open); no marking at the one $0$-cusp of $F^{\mathrm{un}}_\Co$ | @sec-direct-semifans, @sec-coble-pair-semifan |
+| Exact Coble semifans | established at the four $0$-cusps of $\bD(T_\Co)/R_{\gent}$ by restriction, with the effective marking given by @thm:semifan-restriction (the actual group is determined by @thm:gamma-co-is-the-stack-monodromy, and @thm:o2-positive-parabolic-families proves that no line orbit splits); no marking at the one $0$-cusp of $F^{\mathrm{un}}_\Co$ | @sec-direct-semifans, @sec-coble-pair-semifan |
 | Normalization of the Heegner KSBA closure | target theorem | @sec-heegner-target |
 | Target theorem B, clause by clause | clause 1 refuted for the memberwise chamber datum (@thm:chamber-subscript-image); clauses 2 to 6 and the canonical isomorphism at the head of the statement are separate questions | @sec-heegner-target |
 

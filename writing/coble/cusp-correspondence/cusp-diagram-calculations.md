@@ -232,7 +232,7 @@ By @thm:unpolarized-cusps the $0$-cusp $v_0$ is incident to exactly one $\Orth^+
 
 ## The generalized Coxeter semifan at the four $0$-cusps of $\bD(T_\Co)/R_{\gent}$ {#sec-coble-pair-semifan}
 
-The degree-$2$ numerical polarization in @thm:coble-pair-ksba determines the actual classical open locus of the degree-$2$ Coble arithmetic quotient (@lem:d2-degree-two-base). Its period group is
+The degree-$2$ numerical polarization in @thm:coble-pair-ksba determines the actual classical open locus of the degree-$2$ Coble arithmetic quotient of @def:coble-family-degree-two (@lem:d2-degree-two-base). Its period group is
 $$
 \Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T_\Co),\qquad
 R_{\gent}=\text{the image of }\Stab_{\gent}(\delta)\text{ in }\Orth(T_\Co),

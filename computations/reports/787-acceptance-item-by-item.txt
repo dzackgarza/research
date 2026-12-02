@@ -135,3 +135,21 @@ D. Verify unchanged mathematical invariants with coble_787-explicit-d2b-family.p
    Return the complete diff and the exact period/monodromy/nefness statements to an
    independent fresh-context closure reviewer before publishing. No issue closure or
    self-acceptance is authorized.
+
+INDEPENDENT CLOSURE REVIEW AT 73b1d59077: FOLLOW-UP REQUIRED
+
+The independent reviewer confirmed all three named source repairs but correctly rejected
+closure for two further reasons. First, the original item is literally: every page using
+Gamma_Co or Gamma_Co,2 cites the D2 definitions. The shortened baseline item above must
+not replace that universal citation condition. At 73b1d59077 the targeted checker exited
+1 with 14 pages lacking direct D2 anchors, including two pages whose own monodromy text
+was otherwise correct. Second, writing/open-questions.md, coble/open-problems/open-problems.md
+and coble-heegner-research-report.md (two places) still left polarized 0-cusp splitting open
+after thm:o2-positive-parabolic-families had decided it.
+
+The follow-up restores the original item rather than changing it: those 14 pages now cite
+the relevant D2 family definitions directly, the four records now state no splitting from
+the actual stack equality plus the positive-parabolic orbit theorem, and the adjacent stale
+monodromy denials are corrected in the same manner. The checker now exits 0: 21 pages use
+the symbols and none lacks a D2 definition. No stale splitting statement remains at the
+four sites. The documentation source output remains byte-identical to the starting revision.
