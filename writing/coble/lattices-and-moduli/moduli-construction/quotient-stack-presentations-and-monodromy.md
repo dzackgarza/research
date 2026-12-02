@@ -84,7 +84,7 @@ For (1), use @thm:coble-torelli-for-pairs and the universal property of the fini
 ::: {.lemma #lem:coble-deformations-are-not-all-of-Def-S title="The logarithmic tangent sequence and the three normal obstruction directions"}
 Let $p\colon X\to S$ be the Coble double cover, with $X$ a $\mathrm{K3}$ surface, $S=\Bl_{10}\PP^2$, and branch $C\in\abs{-2K_S}$. Let $\iota$ be its deck involution and let $\Theta_S(-\log C)$ be the sheaf of derivations preserving the ideal of $C$. Then:
 
-1. $h^1(X,\Theta_X)=20$ and its $\iota$-invariant part is $9$-dimensional. Under the identification $\Theta_X\iso\Omega^1_X$ by contraction with the holomorphic $2$-form, which anti-commutes with $\iota$ because $\iota^*\omega=-\omega$, the eigenspaces are exchanged, so $H^1(X,\Theta_X)^{\iota}\iso H^{1,1}(X)^{-}=\Pi^{\perp}\intersect\qty(T_\Co\otimes\RR)$, of dimension $\rank T_\Co-2=9$.
+1. $h^1(X,\Theta_X)=20$ and its $\iota$-invariant part has complex dimension $9$. Under the identification $\Theta_X\iso\Omega^1_X$ by contraction with the holomorphic $2$-form, which anti-commutes with $\iota$ because $\iota^*\omega=-\omega$, the eigenspaces are exchanged, so $H^1(X,\Theta_X)^{\iota}\iso H^{1,1}(X,\CC)^{-}=\qty(\Pi^{\perp}\intersect\qty(T_\Co\otimes\RR))_\CC$, of complex dimension $\rank T_\Co-2=9$.
 2. There are canonical isomorphisms
    $$
    (p_*\Theta_X)^{\iota}\cong\Theta_S(-\log C),\qquad
@@ -103,7 +103,7 @@ Let $p\colon X\to S$ be the Coble double cover, with $X$ a $\mathrm{K3}$ surface
 :::
 
 ::: {.proof}
-1. $h^1(\Theta_X)=20$ for a $\mathrm{K3}$ surface; $H^2(X,\CC)=M_\CC\oplus(T_\Co)_\CC$ with $\rank M=11$, and the period plane $\Pi$ is a positive $2$-plane inside $(T_\Co)_\RR$, so $H^{1,1}(X)$ has dimension $20$ and splits as $M_\CC$ of dimension $11$ and $\Pi^{\perp}\intersect(T_\Co)_\RR$ of dimension $11-2=9$; since $\iota$ acts as $-1$ on $T_\Co$, the anti-invariant part is the second summand. The contraction $\Theta_X\iso\Omega^1_X$ sends $w$ to $\iota_w\omega$, and $\alpha_{\iota_*w}=\iota^*\iota_w\omega=-\iota_w\iota^*\omega=-\iota^*\alpha_w$ because $\iota^*\omega=-\omega$; so the invariant part of $H^1(\Theta_X)$ is the anti-invariant part of $H^{1,1}$. Serre duality also gives $H^2(X,\Theta_X)=H^0(X,\Omega^1_X)^*=0$, and $H^0(X,\Theta_X)=0$.
+1. $h^1(\Theta_X)=20$ for a $\mathrm{K3}$ surface; $H^2(X,\CC)=M_\CC\oplus(T_\Co)_\CC$ with $\rank M=11$, and the period plane $\Pi$ is a positive $2$-plane inside $(T_\Co)_\RR$, so $H^{1,1}(X,\CC)$ has complex dimension $20$ and splits as $M_\CC$ of complex dimension $11$ and $\qty(\Pi^{\perp}\intersect(T_\Co)_\RR)_\CC$ of complex dimension $11-2=9$; since $\iota$ acts as $-1$ on $T_\Co$, the anti-invariant part is the complexification of the second real summand. The contraction $\Theta_X\iso\Omega^1_X$ sends $w$ to $\iota_w\omega$, and $\alpha_{\iota_*w}=\iota^*\iota_w\omega=-\iota_w\iota^*\omega=-\iota^*\alpha_w$ because $\iota^*\omega=-\omega$; so the invariant part of $H^1(X,\Theta_X)$ is the anti-invariant part of $H^{1,1}(X,\CC)$. Serre duality also gives $H^2(X,\Theta_X)=H^0(X,\Omega^1_X)^*=0$, and $H^0(X,\Theta_X)=0$.
 
 2. The cover data satisfy the hypotheses of [@CvS06, §2]: $S$ and $C$ are smooth, $p$ is a double cover, and, with $\mathcal L=\omega_S^{-1}$,
    $$
@@ -135,7 +135,7 @@ Let $(S,C)$ be as in @lem:coble-deformations-are-not-all-of-Def-S, and let $f:\m
    \abs{-2K_{S_z}}=\{\mathcal C_z\}.
    $$
    This neighbourhood is the local one-smooth-boundary deformation germ of $(S,C)$: every deformation of the central smooth branch pair factors through $Z$, and those satisfying the one-boundary conditions lie in this neighbourhood.
-4. Conversely, the same construction identifies the section-preserving germ with the smooth-branch pair deformation germ of [@CvS06, Proposition 2.2(b)]. In particular the map from that pair germ to the versal surface germ is an embedded nine-dimensional germ, not merely an injection on tangent spaces.
+4. Conversely, the same construction identifies the section-preserving germ with the smooth-branch pair deformation problem whose first-order tangent space is computed by [@CvS06, Proposition 2.2(b)]. The construction gives the local isomorphism of germs independently of that citation. In particular the map from that pair germ to the versal surface germ is an embedded nine-dimensional germ, not merely an injection on tangent spaces.
 
 These are local identifications at $(S,b)$, not an equivalence of global Coble moduli functors.
 :::
@@ -147,13 +147,13 @@ These are local identifications at $(S,b)$, not an equivalence of global Coble m
 $$
 \chi(S,L_b)=1+\frac{(-2K_S)(-3K_S)}2=1+3K_S^2=-2,
 $$
-so $h^1(S,L_b)=3$. Tensoring the branch-section sequence by $L_b$ yields
+so $h^1(S,L_b)=3$. Write $i:C\hookrightarrow S$ for the inclusion. Tensoring the branch-section sequence by $L_b$ yields
 $$
-0\to\OO_S\to L_b|_C\to N_{C/S}\to0,
+0\to\OO_S\xrightarrow{c_b}L_b\to i_*N_{C/S}\to0,
 $$
-and $H^1(S,\OO_S)=H^2(S,\OO_S)=0$ identifies
+where $L_b=\OO_S(C)$. Since $H^1(S,\OO_S)=H^2(S,\OO_S)=0$, its cohomology sequence identifies
 $$
-H^1(C,L_b|_C)\cong H^1(C,N_{C/S}).
+H^1(S,L_b)\xrightarrow{\sim}H^1(C,N_{C/S}).
 $$
 
 *The section zero scheme.* The morphism $f$ is proper and of finite presentation, and $L$ is of finite presentation and flat over $B$. Consequently $Rf_*L$ is perfect and commutes with arbitrary derived base change [@stacks-0B91]. Locally at $b$, represent it by a bounded complex of finite free modules. Whenever an entry of a differential becomes an isomorphism at $b$, choose complements, invert the entry after shrinking, and contract that two-term isomorphism. The remaining minimal complex has zero differentials at $b$. The central cohomology computed above therefore leaves only a two-term complex in degrees $0$ and $1$,
@@ -163,7 +163,7 @@ E^\bullet:\qquad E^0\xrightarrow{d}E^1,\qquad
 $$
 Let $Z=V(d:E^0\to E^1)$ be its zero scheme. For a test base $T\to B$, use $LT^*E^\bullet$: a lift of $c_b$ to a section of the pulled-back $L_T$ amounts locally to a generator of $T^*E^0$ annihilated by $T^*d$, so the map factors through $Z$. This argument uses the differential after base change; it does not assume that $\ker d$ commutes with base change.
 
-*The three equations and their Jacobian.* Given a tangent vector $v\in T_bB$, take its first-order versal family and choose local equations for $c_b$, with its transition functions. Lift those equations and functions. After twisting back by the central transition functions, the first-order differences of local lifts restrict to a Čech cocycle in $L_b|_C$; its class is precisely $d(v)(c_b)$. On quotienting by the branch section, the same cocycle is the obstruction to lifting the local equations of $C$, and is the normal obstruction of [@CvS06, Proposition 2.2(a)]. The restriction identification above identifies the two targets up to sign. Versality and the surjectivity in @lem:coble-deformations-are-not-all-of-Def-S therefore make the derivative of $d$ at $b$ a surjection from $T_bB$ to $\operatorname{Hom}(E^0_b,E^1_b)$. After trivializing the rank-one and rank-three bundles, the three components of $d$ consequently have linearly independent linear terms. Since $B$ is smooth of dimension $12$, these components extend to a regular system of local parameters at $b$, so $Z$ is smooth of codimension $3$ and dimension $9$ at $b$, with the stated tangent and normal spaces.
+*The three equations and their Jacobian.* Given a tangent vector $v\in T_bB$, take its first-order versal family and choose local equations for $c_b$, with its transition functions. Lift those equations and functions. After twisting back by the central transition functions, the first-order differences of local lifts form a Čech cocycle with coefficients in $L_b$; its class in $H^1(S,L_b)$ is precisely $d(v)(c_b)$. Its image under the isomorphism $H^1(S,L_b)\xrightarrow{\sim}H^1(C,N_{C/S})$ is the obstruction to lifting the local equations of $C$, and is the normal obstruction described in the proof of [@CvS06, Proposition 2.2(a)]. These two identifications agree up to sign. Versality and the surjectivity in @lem:coble-deformations-are-not-all-of-Def-S therefore make the derivative of $d$ at $b$ a surjection from $T_bB$ to $\operatorname{Hom}(E^0_b,E^1_b)$. After trivializing the rank-one and rank-three bundles, the three components of $d$ consequently have linearly independent linear terms. Since $B$ is smooth of dimension $12$, these components extend to a regular system of local parameters at $b$, so $Z$ is smooth of codimension $3$ and dimension $9$ at $b$, with the stated tangent and normal spaces.
 
 *Cartier and smoothness of the universal divisor.* The zero-differential section on $Z$ and derived base change give a section $\sigma$ of $L_Z$ lifting $c_b$. Let $\mathcal C=V(\sigma)$. This is locally principal, and its central fibre is $C$, a smooth effective Cartier divisor. Because $\mathcal S_Z\to Z$ is flat and locally of finite presentation, the fibrewise Cartier criterion [@stacks-062Y] makes $\mathcal C$ a relative effective Cartier divisor after shrinking.
 

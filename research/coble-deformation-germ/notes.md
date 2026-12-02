@@ -43,3 +43,11 @@ Notation: `p:X -> S` and deck `iota`; smooth rational `C`; logarithmic tangent s
 ## Scope check
 
 The theorem identifies the local one-smooth-boundary deformation germ only. The larger essential image of `C -> C^fib` over arbitrary bases remains an open problem and is explicitly retained on both open-question pages.
+
+## Reproduction record
+
+The old pullback claim fails by determinants: `det(Omega^1_S tensor K_S) = 3K_S`, so pullback would give `p^*(3K_S) = K_X = O_X`; their self-intersections are `-18` and `0`. See `checks/false-pullback-reproduction.md`. The issue already carried this red evidence before correction. The historical false premise and its replacement were checked at the starting and pushed revisions.
+
+## Independent-review corrections
+
+The independent reports found the displayed-sequence error, a real-versus-complex confusion in the period-plane summand, and an over-broad germ-level reading of CvS Proposition 2.2(b). Their exact findings are retained in `checks/3-model.md`. The corrected clean argument is `checks/4-proof.md`. No independent acceptance is claimed for the old checkpoint.
