@@ -524,7 +524,7 @@ shows that the $a$-pair is stable: the pullback is big and nef and the added div
 
 Apply the normalized wall-crossing construction of Ascher--Bejleri--Inchiostro--Patakfalvi, *Wall crossing for moduli of stable log pairs* (2023), to a quasicompact locally closed log-terminal $a$-stable substack having the generic locus as a dense open. Definitions 1.3 and 1.6 formalize the three normalized closures, and Definition 7.3 applied independently to $a\mapsto b_0$ and $a\mapsto b_1$ supplies two reductions. Theorem 1.8 gives the marked normalized families and Theorem 1.9 the quasi-finite normalized $\beta$-steps. Compatibility off a straight line of weights is not asserted. Tame finite group quotients make the coarse space of a normal stack normal; normalizing a reduced proper stack then has the corresponding normalization on coarse spaces.
 
-ABIP Definitions 2.7, 2.11, and 2.12 provide the relative-divisor and marked-family conditions; Remark 2.8 gives their pullback operation with a common denominator. The forgetful map has finite geometric fibres: the labels' supports lie inside a fixed weighted sum and their positive weights bound the finitely many nonnegative integral multiplicities at each prime. Over a normal trait, extend a generic marking by divisorial closure, with no added vertical divisors. Its new supports stay inside those of the slc stable boundary, so Kollár's Mumford condition in *Families of varieties of general type*, Temporary Definition 4.2.4, is inherited: an slc pair is smooth at the generic support points. Flatness, pure dimension and dominance follow from the horizontal closure and properness over the one-dimensional base. At each such generic support point the morphism is smooth; after localizing to that smooth locus, Kollár's Theorem 4.4 gives the required relative Cartier property there, rather than asserting Cartierness globally. With those four conditions, ABIP's cited pullback operation applies to every further base change and two closures with a common generic marking coincide. Hence the valuative criterion gives properness.
+ABIP Definitions 2.7, 2.11, and 2.12 provide the relative-divisor and marked-family conditions; Remarks 2.8--2.9 and the paragraph following Remark 2.9 give the generic Cartier condition and the divisorial pullback operation with a common denominator. The forgetful map has finite geometric fibres: the labels' supports lie inside a fixed weighted sum and their positive weights bound the finitely many nonnegative integral multiplicities at each prime. Over a normal trait, extend a generic marking by divisorial closure, with no added vertical divisors. Its new supports stay inside those of the slc stable boundary, so Kollár's Mumford condition in *Families of varieties of general type*, Temporary Definition 4.2.4, is inherited: an slc pair is smooth at the generic support points. Flatness of the horizontal closure follows from the absence of base-parameter torsion; its support has pure one-dimensional fibres by the principal ideal theorem, and properness gives nonempty specialization of every horizontal component. This support statement does not assert that the scheme fibre has no embedded points. At each such generic support point the morphism is smooth; after localizing to that smooth locus, Kollár's Theorem 4.4 gives the required relative Cartier property there, rather than asserting Cartierness globally. With those four conditions, ABIP's cited pullback operation applies to every further base change and two closures with a common generic marking coincide. Hence the valuative criterion gives properness.
 
 The refined point is that the set-theoretic map $\varphi_t$ in ABIP Definition 1.6 takes a marked generic object to the canonical model of its prescribed marked divisors. The labels on each reduction's source-normalized family are therefore exactly those prescribed by the source family on its dense open, not arbitrary alternate decompositions of the underlying effective rational divisor. On this dense open, forgetting labels is the identity on each of the two original manuscript closures. Consequently the restriction to the normalized image closure is proper and birational, and is a finite birational isomorphism of the normal coarse closures, without any claim that a differently assembled marking is unique at every boundary point.
 
@@ -548,10 +548,163 @@ Fix $e=0$; reversing the indices proves the other case. Surjectivity of $q$ give
 Conversely suppose $\phi_1$ is constant on every such fibre. Zariski's main theorem makes the fibre $F=\phi_0^{-1}(y)$ connected. It therefore maps to one point of $G$, and finiteness of $\nu$ makes $q(F)$ a point because $q(F)$ is also connected. If constancy fails on some fibre, choose a curve $L$ there on which $\phi_1$ is nonconstant; then $q(L)$ is a curve over $y$. This proves the displayed equivalences and the curve criterion. It does not identify a fibre of $\phi_0$ with a fibre of $\pi_0$: curves killed by $\phi_1$ as well can remain visible in the former and disappear in $q$.
 :::
 
+::: {.proposition #prop:cusp2-two-a7-cover-model title="Conditional two-$A_7$ normal form at the primed cusp-two wall"}
+On a trait whose primed central model has the cusp-two Type III $A_{15}$ configuration, suppose that the two normalized stable cover components have a common minimal resolution $\pi_i:\widetilde V\to V_i$ on which the prescribed roots are represented by effective irreducible $(-2)$-curves **disjoint from the conductor**. Write $L_0,L_1$ for the ample stable log polarizations divided by the common positive coefficient $\eps$, and suppose that $A=\pi_1^*L_1$ is orthogonal to the whole chain, which $\pi_1$ contracts. Also assume that the exceptional correction for the $c_0$ coefficient is supported in that chain. Then the contraction on this fixed common resolution is forced as follows: two outer $A_7$ chains contract, and the middle curve survives with square $-1/4$. Its contraction recovers the $c_1$ component. The conductor boundary and its gluing are unchanged by these contractions.
+
+Explicitly, let $\psi:X\to S$ be the generic K3 double cover, $E$ the reduced inverse image of $C$, and $R_0=\psi^*W$. Put $A=R_0+E$. Then the two cover divisors are $K_X+\eps(A-E)$ at $c_0$ and $K_X+\eps A$ at $c_1$. On the ordered chain $E_1,\ldots,E_{15}$ with $E=E_8$,
+$$
+(A-E)\cdot E_i=(0,0,0,0,0,0,-1,2,-1,0,0,0,0,0,0),
+$$
+so $A-E$ is **not** nef on the unchanged smooth chain: in particular, the outer neighbouring curves have negative degree, although their sum with the middle curve and the affine null vector have degree zero. Thus $A-E$ cannot be used with the big-and-nef section-ring argument of the unmodified cusp-$245$ half-divisor model. Two outer contractions are mandatory, not merely one.
+
+Write $\pi_0^*L_0=A-E-F$ for the polarization of the normalized $c_0$ candidate, with $F\ge0$ chain-supported. Contracted chain curves have intersection zero, while every uncontracted chain curve has positive intersection. There is exactly one such effective $F$, namely
+$F_8=0,\qquad F_i=\frac{\min(i,16-i)}8\qquad(i\ne8).$
+Consequently, with $\widetilde E=E+F=\pi_0^*\bar E$ and $P=A-\widetilde E$, one has
+$\bar E^2=\widetilde E^2=-\frac14,\qquad
+P\cdot\widetilde E=\frac14,\qquad P^2=A^2-\frac14,\qquad A\cdot\widetilde E=0.$
+These are intersection numbers on $\widetilde V$, equivalently the rational intersection numbers on $V_0$ computed by pullback.
+This fixes the normalized component and the special curve, but not a direct involution, a quotient involution, or section-ring base change over a trait. Existence of the assumed minimal resolution with the prescribed effective root curves is not asserted here.
+:::
+
+::: {.proof}
+The pullback identities on the double cover follow from $K_X=\psi^*K_S+E$ and $\psi^*C=2E$. By hypothesis, $A$ is the pullback of the rescaled stable ample class $L_1$ after the $c_1$ contraction, so it is orthogonal to every chain curve, while $E_i^2=-2$. Crepancy gives $K_{\widetilde V}\cdot E_i=0$, and $K_{\widetilde V}+\widetilde D\sim0$ on the anticanonical pair gives $\widetilde D\cdot E_i=0$. The omitted interior hypothesis is essential here: it says that **no chain curve is a component of $\widetilde D$**, not merely that their intersections vanish. Effective-curve intersections can cancel even when a curve belongs to the support of $\widetilde D$. Only under that explicit disjointness premise are the displayed intersections and conductor-gluing invariance assertions valid.
+
+Let $Q$ be the negative Cartan matrix of the $A_{15}$ chain, put $M=-Q$, and let $e_8$ denote its eighth coordinate vector. Thus $M$ is positive definite. Write $f=(F_i)$ and $r=-Qe_8$. The intersections of $P=A-E-F$ with the chain form the vector
+$
+p=r-Qf=r+Mf.
+$
+Effectivity of the exceptional correction, nefness of the pullback, and its vanishing on the support of that correction give
+$
+f\ge0,\qquad p\ge0,\qquad f^Tp=0.
+$
+Every chain curve that is not contracted has strictly positive degree, because $L_0$ is ample.
+
+The coefficients displayed in the statement satisfy these conditions: taking $F_0=F_{16}=0$, the consecutive second-difference equations give $p_i=0$ for $i\ne8$ and $p_8=1/4$. They are the unique solution. Indeed, if $g\ge0$ and $q=r+Mg\ge0$ are another solution with $g^Tq=0$, then
+$
+(f-g)^TM(f-g)
+ =(f-g)^T(p-q)
+ =-f^Tq-g^Tp\le0.
+$
+Positive definiteness forces $f=g$. Since $p$ vanishes exactly on the two outer chains and is positive at the middle curve, ampleness identifies exactly those outer chains as the exceptional set of $\pi_0$.
+
+The divisor $E+F$ has degree zero on both contracted chains and pushes forward to the middle curve $\bar E$, so it is its rational pullback. Directly,
+$
+E\cdot F=\frac74,\qquad F^2=-\frac74,\qquad
+(E+F)^2=-2+2\frac74-\frac74=-\frac14.
+$
+Orthogonality of $A$ gives all the remaining displayed intersection identities. Contracting $\bar E$ then contracts the entire $A_{15}$ chain and recovers the prescribed $c_1$ contraction. Because the chain is disjoint from the conductor, both contractions are isomorphisms near the conductor and preserve its marked gluing. This proves the conditional normal form without relying on an enumeration; the exhaustive calculation in `computations/reports/coble_650-cusp2-two-a7.py` records the same solution.
+
+The separate cusp-$245$ Type II component at the null point is not supplied by this primed $A_{15}$ Type III model. Any coarse-closure fibre comparison still needs the actual traits, regular direct action and its quotients, the conductor pushout, and traitwise base change of section rings. The whole $A_7$ chain's zero numerical degree does not supply that input.
+:::
+
+
+::: {.remark #rmk:cusp2-two-a7-action-obstruction title="The root action does not preserve the two-$A_7$ contraction"}
+Even under the common-resolution and effective-root hypotheses of @prop:cusp2-two-a7-cover-model, that numerical candidate is not a component-preserving equivariant model for the prescribed root action. Reflection in the middle root sends the outer class $E_7$ to $E_7+E_8$. Its image modulo the span of the discarded side chains is the nonzero class of $\bar E$. The standard prescribed composite sends the same outer class to $-(E_8+E_9)$, whose image is likewise nonzero. Under the alternative sign convention it would negate the retained effective $\bar E$, impossible against its positive polarization degree. Thus the contraction kernel is not preserved.
+
+Consequently any actual model with a regular prescribed involution must either permute components or contain additional effective components receiving those classes, followed by its direct quotient and conductor pushout. This is an obstruction to reusing the numerical two-$A_7$ formula as a direct group-action theorem, not an assertion that no other modified central model exists and not a global graph-fibre conclusion. The exact check is `computations/reports/coble_650-root-mmp.py`, whose output is byte-identical to `coble_650-root-mmp-run.txt`.
+:::
+
+::: {.proposition #prop:coble-reduced-curve-gluing-rigidity title="Finite reduced-curve gluing over fixed normalized components"}
+Fix the normalized polarized components of an slc stable surface pair, including their ample boundaries, differents, marked conductor curves and incidence graph. Assume that all identification gluings take place on reduced conductor curves with marked point data, not on arbitrary nonreduced gluing schemes. Then there are only finitely many stable pairs obtainable from these data. There are also only finitely many prescribed boundary-preserving involutions on each fixed normalized component. In particular, a positive-dimensional normalized-graph fibre on this locus cannot come solely from continuous conductor self-gluing or from varying a prescribed involution; it must come from genuinely varying normalized polarized component data.
+:::
+
+::: {.proof}
+Start with one marked normal conductor curve $(\Gamma,D)$. Ampleness and adjunction give positive degree of $K_\Gamma+D$, with coefficients at most one. If $\Gamma$ has genus at least two, its automorphisms are finite. If $\Gamma$ is elliptic, positivity makes the marking support a nonempty finite set. After choosing an origin and a point of that support, a translation preserving the support is determined by the image of the chosen point, so there are only finitely many such translations. The origin-preserving automorphism group of an elliptic curve is finite, and the full marked automorphism group is therefore finite as well; nonzero torsion translations are allowed by this argument. If $\Gamma\cong\PP^1$, positivity and coefficients at most one force at least three marked points, and an automorphism in the identity component fixes each of them. The marked automorphism group is therefore finite; the same holds on all components of a reducible marked conductor and on their finite incidence graph.
+
+Each gluing isomorphism between two marked components is a torsor under one of these finite groups, so all individual gluing-isomorphism schemes are finite. Taking the product over the finite graph, and then taking the conductor pushout, leaves finitely many isomorphism classes of full stable pairs: the specified conductor identifications determine at most one such pushout. Separately, a normalized polarized component has ample log-canonical divisor and therefore finite automorphism group, so it admits only finitely many prescribed involutions. No claim about continuous automorphisms of an unpolarized surface or about a nonreduced gluing scheme is being made here. See the independent check `computations/reports/coble_650-gluing-rigidity.py` for the small cusp-41 self-gluing example: a Type II flip has precisely three fixed-point-free two-torsion translations.
+:::
+
+
+::: {.proposition #prop:coble-typeii-stable-four-point-conductor title="Stable positive-degree single-rectangle conductors"}
+Let $V$ be a smooth anticanonical surface with an integral smooth elliptic curve $E\in|-K_V|$, a big nef $\QQ$-Cartier divisor $H$, and an involution preserving both with finite fixed locus and four fixed points on $E$. Contract the $H$-null curves, and then form the Enriques quotient, or perform these operations in the opposite order. If $H\cdot E>0$, the contraction is an isomorphism around each of the four points: their $A_1$ singularities on the normalized stable quotient, the rational conductor, its four branch points, and its elliptic double-cover modulus survive unchanged. In a two-end single rectangle the two $H\!\mid_E$ degrees have the same sign, so exactly one end cannot collapse while the other survives.
+:::
+
+::: {.proof}
+For an integral $H$-null curve $\Gamma\ne E$, adjunction gives $\Gamma^2-E\cdot\Gamma=2p_a(\Gamma)-2$, while effectivity and Hodge index leave only $(\Gamma^2,E\cdot\Gamma)=(-1,1)$ or $(-2,0)$. A $(-1,1)$ null curve through a fixed point is preserved by the involution: otherwise, at that common point its intersection with its image is $a\ge1$ and their Gram determinant $1-a^2$ is nonpositive, whereas a negative-definite two-curve Gram matrix has positive determinant. Contracting that $(-1)$-curve descends the involution. At the smooth isolated fixed image point its tangent action must then be $-\id$, whose exceptional lift fixes every point of the exceptional curve, contrary to the finite fixed locus. Thus none of the four points meets a null curve. When $E$ is not null, contraction restricts to an isomorphism around each of them, in either order of contraction and quotient, by the equivariant stable construction.
+
+The rest is a direct quotient calculation. Riemann--Hurwitz for $E\to E/\sigma$ gives a projective line with four distinguished branch points. At each, local linearization gives the invariants $(x^2,xy,y^2)$ with $x^2y^2-(xy)^2=0$, an ordinary $A_1$ germ, and conductor $(x^2,xy)$; blowing up no branch point is therefore hidden by the stable contraction. Normalizing three branch points to $0,1,\infty$ and writing the fourth as $\lambda$ gives the double cover
+$$y^2=x(x-1)(x-\lambda),\qquad
+j(\lambda)=256\frac{(\lambda^2-\lambda+1)^3}{\lambda^2(\lambda-1)^2}.$$
+The exact symbolic checks are in `computations/reports/coble_650-four-point-transfer.py`.
+
+Under a single global $H$, identify the two copies of the elliptic double curve with $E$ and put $H_i=H|_{V_i}$. The two restrictions agree on $E$, so
+$
+H_1\cdot E=\deg(H|_E)=H_2\cdot E.
+$
+For a $\QQ$-Cartier divisor this identity is computed after taking a common Cartier multiple and dividing its degree by that multiple. The two degrees therefore have the same sign. At positive degree the above argument applies on both ends, matching their marked normalized gluing. At zero degree both original conductors collapse and a total pushout must instead be computed. Entire component collapse still requires its own nonnormal pushout and is not concealed by the present local formula.
+:::
+
+::: {.lemma #lem:coble-finite-admissible-stable-covers title="Finitely many admissible double covers of a fixed stable pair"}
+Fix a projective slc stable surface pair $F=(S,\tfrac12 C+\eps W)$ over $\CC$, including its marked branch divisor $C$. Let $\nu:S^\nu\to S$ be the normalization, let $D_S$ be its reduced conductor, and let $C^\nu$ be the strict transform of $C$. Set
+$$
+U=S^\nu\setminus
+ \bigl(\operatorname{Supp}(C^\nu+D_S)\cup\operatorname{Sing}(S^\nu)\bigr).
+$$
+Identify $U$ with its image in $S$. There are only finitely many isomorphism classes over $S$ of finite covers $f:X\to S$ such that $X$ is demi-normal, the generic degree over each component of $S$ is at most two, every component of $X$ dominates a component of $S$, and $f^{-1}(U)\to U$ is étale. The conclusion includes slc cover pairs with boundary prescribed by pullback of the fixed marked divisor $W$. No flatness of $f$ along the excluded locus is assumed.
+:::
+
+::: {.proof}
+On each connected component of $U$, an étale cover of degree one is unique, and an étale double cover is a $\ZZ/2$-torsor, including the split torsor. Such torsors are classified by
+$$
+H^1_{\mathrm{\acute et}}(U,\ZZ/2).
+$$
+This group is finite by [Milne, *Lectures on Étale Cohomology*, v2.21, Theorem 19.1(b), printed p. 123](https://www.jmilne.org/math/CourseNotes/LEC.pdf): $U$ is a variety over the separably closed field $\CC$, and $\ZZ/2$ is a constructible torsion sheaf of invertible order. There are finitely many connected components, so finitely many possible restrictions of the cover to $U$.
+
+For each restriction, its finite function algebra determines the normalization $X^\nu$ uniquely: on each component it is the integral closure of $S^\nu$ in that function algebra. These normalizations are finite because schemes of finite type over $\CC$ are excellent. Thus there are finitely many possible finite maps $X^\nu\to S^\nu\to S$.
+
+The conductor $D_X\subset X^\nu$ of a demi-normal $X$ is a reduced divisor. It is disjoint from the inverse image of $U$, since that part of $X$ is étale over a smooth surface and hence normal. A finite map cannot send a divisor to an isolated point. Consequently $D_X$ is a union of components of the fixed reduced inverse image of $C^\nu+D_S$. This gives only finitely many possibilities for $D_X$. Its normalization $D_X^n$ is finite over $S$. An automorphism of $D_X^n$ over $S$ is determined on its generic points: it permutes finitely many components and gives embeddings between finite separable extensions of the function fields of their image curves. There are finitely many such embeddings, and a morphism between reduced curves and a separated target is determined by its restriction to a dense open subset. Hence there are finitely many possible conductor involutions over $S$.
+
+Finally, a demi-normal surface is uniquely determined by its normalization, conductor and normalized-conductor involution [@Kol23a, §11.36, printed p. 423 in the author-final version]. In the stable-pair case this is the uniqueness direction of the gluing correspondence [@Kol23a, Theorem 11.38, printed p. 424 in the author-final version]. Only involutions for which the gluing exists and has the required slc pair structure are retained; this can only decrease the finite set. The map to $S$ descends uniquely when the involution is over $S$, and the prescribed pulled-back markings introduce no continuous choices. This proves the lemma.
+:::
+
+::: {.remark #rmk:coble-finite-cover-lemma-applies title="The branch condition in the stable-cover application"}
+The admissible covers used in the following proposition are the actual stable K3 double covers of the branch-marked resolved limit, not arbitrary degree-two maps to its underlying surface. Their quotient structure retains the Hurwitz equality. On normalizations, with $D_X,D_S$ the conductors and $R^\nu=(f^\nu)^*W^\nu$, it is
+$$
+K_{X^\nu}+D_X+\eps R^\nu
+ =(f^\nu)^*
+   \bigl(K_{S^\nu}+D_S+\tfrac12 C^\nu+\eps W^\nu\bigr).
+$$
+Here compatible canonical divisors are chosen; this is a divisor identity from the finite quotient construction, not merely a numerical equivalence. Indeed, the involution extends to the actual stable cover by uniqueness of stable reduction. Its quotient with the ramification boundary is the stable reduction of the generic resolved pair, and thus is the fixed resolved limit by separatedness. The coefficient $1/2$ is the ramification coefficient in this quotient, with the branch marking retained.
+
+Over the smooth open $U$ in @lem:coble-finite-admissible-stable-covers, the ordinary Hurwitz formula is
+$K_{X^\nu}=(f^\nu)^*K_U+\operatorname{Ram}(f^\nu)$.
+Subtracting it from the preceding equality gives
+$\operatorname{Ram}(f^\nu)+D_X=0$ there. Both divisors are effective, so neither a ramification divisor nor a conductor component occurs above $U$. Purity of the branch locus ([Stacks Project, Lemma 58.21.4, Tag 0BMB](https://stacks.math.columbia.edu/tag/0BMB)) then makes the finite normal cover étale over $U$: the target is regular and the map is unramified in codimension one. The source is already normal over $U$, since the reduced conductor is absent. This checks the lemma's étaleness hypothesis without assuming a finite-flat cover algebra or a fixed reflexive square-root module at the excluded singularities.
+:::
+
+
+::: {.proposition #prop:coble-fixed-j-resolved-constant-family title="The elliptic modulus is constant on a resolved-constant Type II family"}
+Use the common weighted model of @thm:coble-weighted-model-over-graph. Let $B$ be an irreducible graph family whose contracted special fibres lie in the Type II retained-conductor stratum, and suppose that the resolved reduction $\phi_0$ is constant on $B$, with normalized central resolved pair $F_0$. Then:
+1. the contracted Baily--Borel elliptic modulus is constant;
+2. on every generic-$U$ Type II trait, the endpoint Coble VHS has the same elliptic modulus on its anti-invariant part as its resolved cover;
+3. after further shrinking $B$, its Baily--Borel image lies in one Type II boundary component, represented by a fixed rational isotropic plane $J$, and the normalized component/conductor combinatorics are fixed. This fixes the cusp class; it does not assert a global marking of the local system on $B$.
+In particular, a positive-dimensional fibre of this orientation cannot be found merely by varying $j$, changing the cusp Type II plane, or contrasting $\widetilde C_6+\widetilde C_2$ with $\widetilde C_4+\widetilde C_4$. Its remaining computation must use the actual normalized relative Proj models inside one fixed $(J,j)$ Type II stratum. This says nothing about wholly Type III fibres, nonreduced gluing, or the opposite orientation with cover-unrelated special pairs.
+:::
+
+::: {.proof}
+Consider one generic-$U$ trait through the common weighted model, taking a finite extension carrying the stable families when necessary. Its punctured contracted singular arc lies in the singular one-node boundary of @thm:coble-equivariant-one-node-boundary, since its $A_1$ fixed node is a section. By @thm:coble-boundary-integral-vhs, the integral Coble local system and Hodge filtration are the anti-invariant subsystem of the resolved cover's local system and filtration. The simultaneous resolution extends that filtration on the exceptional-root orthogonal complement. Thus these endpoint constructions have the same monodromy logarithm and limiting mixed Hodge structure on that subsystem.
+
+We also need its relation to the full K3 degeneration. Write $L=H^2(X_t,\ZZ)$, $S_\Co=L^{\iota_\Co}$ and $T_\Co=S_\Co^\perp$. The generic resolved cover has the invariant divisor $R_0=\psi^*W$ with $R_0^2=14$ by @prop:coble-two-pair-log-volumes. Monodromy fixes this class and preserves $S_\Co$. Its action on $S_\Co$ therefore lies in the stabilizer of a positive vector. The perpendicular lattice $R_0^\perp\cap S_\Co$ is negative definite, so its integral isometry group is finite; restriction to that lattice is injective on this stabilizer, since $R_0$ and its perpendicular span $S_\Co\otimes\QQ$. After a finite base change the monodromy logarithm $N$ vanishes on $S_\Co$. Since $N$ is skew-adjoint, $\operatorname{im}N_\QQ\subset T_\Co\otimes\QQ$. In Type II the saturated monodromy plane is therefore
+$$
+J=L\cap\operatorname{im}N_\QQ
+ =T_\Co\cap\operatorname{im}N_\QQ.
+$$
+The induced limiting Hodge filtration agrees integrally. Consequently the elliptic modulus of the full cover and of the Coble anti-invariant subsystem agrees, by [@AEH24, Proposition 3.16, printed p. 11 in the author manuscript]. On the contracted retained-conductor locus the published proof of [@AEGS25, Theorem 5.9] recovers this same modulus from the elliptic double curve or the four marked points of its rational quotient.
+
+On the fixed branch-marked resolved pair $F_0$, @lem:coble-finite-admissible-stable-covers and @rmk:coble-finite-cover-lemma-applies give finitely many admissible stable cover pairs, including reflexive or nonflat covers along the excluded locus. A further argument is required to bound the limiting moduli of smoothings of each fixed cover pair; finiteness of covers alone does not do so.
+
+Here $R_0$ is the genus-eight fixed curve of the resolved del Pezzo involution: the one-nodal $(4,4)$ cover has type $(3,3,1)$ [@AE22, Lemma 4.10, arXiv v2 p. 19]. It is the fixed curve of genus at least two required by [@AEH24, Theorem 3.26, printed p. 15]. That theorem makes $R_0$ recognizable and its normalized stable-pair compactification semitoroidal, with a morphism to Baily--Borel. This compactification is the normalization of the reduced stable-pair closure [@AEH24, Definition 3.7, printed p. 9]. Normalization is finite, so each fixed stable cover pair has finitely many lifts to it and hence finitely many Baily--Borel images. This uses finiteness, not uniqueness of the limiting mixed Hodge structure. The full-cover and anti-invariant comparison above makes the resulting elliptic $j$-values exactly the possible contracted moduli.
+
+For each $b\in B$, a local branch of a hyperplane section through a point above $b$ on the common weighted model supplies a generic-$U$ trait. Its resolved central pair is $F_0$, so the contracted Baily--Borel modulus belongs to the finite set just obtained. The Baily--Borel map followed by the elliptic $j$-map is algebraic on the Type II boundary; its image on irreducible $B$ is irreducible and finite, hence one point. This proves constancy. Constructibility of the Type II and component/conductor strata allows a further shrink to one cusp class and fixed combinatorics. Choose a representative rational isotropic plane $J$ for that class; no global marking of the local system is asserted. This proves neither finiteness of the normalized graph fibres nor either global comparison map.
+:::
+
+
 ::: {.question #qst:coble-resolved-contracted-ksba-comparison title="Boundary comparison of the resolved and contracted KSBA compactifications"}
 
 
 Research: [research#650](https://github.com/dzackgarza/research/issues/650), [research#671](https://github.com/dzackgarza/research/issues/671).
+
+The conditional two-$A_7$ contraction and its root-action obstruction are established in @prop:cusp2-two-a7-cover-model and @rmk:cusp2-two-a7-action-obstruction. The finite reduced-conductor gluing result @prop:coble-reduced-curve-gluing-rigidity, positive-degree four-point transfer @prop:coble-typeii-stable-four-point-conductor, and resolved-constant Type II modulus result @prop:coble-fixed-j-resolved-constant-family further constrain possible fibres. Use these as proved inputs with their stated hypotheses. They do not supply the prescribed effective-root realization and regular action, the normalized component variation inside a fixed Type II $(J,j)$ stratum, the zero-degree or wholly Type III pushouts, or either global graph projection. Those constructions remain part of this full boundary comparison.
 
 Determine the fibres and exceptional loci of both reductions $\phi_i$ and of both normalized-graph projections $\pi_i$. By @prop:coble-normalized-graph-fibre-criterion, determine whether one of $\phi_0,\phi_1$ factors through the other, or construct an integral curve in a fibre of one reduction which the other reduction does not contract. At the trait level this asks for actual traits with equal normalized resolved limits and unequal normalized contracted limits, or vice versa. Construct the relevant components, conductors and gluing involutions using the integral-affine, Kulikov and dlt models, and identify their two stable contractions with the relative log canonical models of @thm:coble-two-pair-arcwise-models. The traitwise section-ring identity compares these constructed models; arithmetic cone labels alone do not determine their fibres. Equalities of normalized coarse-closure points are required; normalization of a special fibre alone does not determine these maps.
 
@@ -725,4 +878,3 @@ Applying @thm:coble-symmetrized-compactification with this $G$ to either normali
 
 The question of @qst:coble-n-polarizing-divisor has, for $n=1$, the following answer: a divisor $R+a\,f^*H$ with $H$ ample depends on the class $H$, no class $H$ is invariant (@thm:coble-invariant-classes), and for the hyperplane class of a plane model the divisor $\bar C+\sum_if^*E_i$ is the ramification divisor of the double plane (@thm:coble-plane-model-compactification(1)).
 :::
-

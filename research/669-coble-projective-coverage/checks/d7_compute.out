@@ -1,0 +1,7 @@
+H^2,s^2,t^2,H.s,r^2,H.r = 4 -4 -4 0 -2 0
+q(s/2),q(t/2) modulo 2Z = 1 1
+alpha.r = 0 (the additional (-2)-summand is orthogonal)
+(2H-alpha).r = 0
+t is a primitive basis-supported class; every pure (-2)-hyperplane differs from t^perp
+Gluing witness and all exact assertions passed
+exit=0

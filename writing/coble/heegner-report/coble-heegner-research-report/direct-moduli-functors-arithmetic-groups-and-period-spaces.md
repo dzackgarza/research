@@ -49,6 +49,8 @@ Let $\mathfrak{Res}_2$ be the fppf stackification of the groupoid whose objects 
 $$
 \mathcal C_2\longleftarrow\mathfrak{Res}_2\longrightarrow\mathcal V_2.
 $$
+Here $\mu$ contracts the entire noncrepant anti-bicanonical boundary; any other contracted configurations are crepant ADE configurations, retained separately by @thm:coble-log-enriques-resolution. The global relation $\omega_{Z_b}^{[2]}\simeq\mathcal O_{Z_b}$ remains essential even after the local singularity types are imposed.
+
 The endpoint definitions do not impose existence of a correspondence object. @thm:coble-relative-degree-two-contraction proves that the projection to $\mathcal C_2$ is an equivalence and that the projection to $\mathcal V_2$ is an equivalence on geometric-point groupoids. The relative simultaneous-resolution question for the latter remains @qst:coble-relative-degree-two-polarization and @prob:cover-singular-equivalence.
 :::
 

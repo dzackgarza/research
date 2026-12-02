@@ -223,6 +223,106 @@ The component classification does not require the former exchanged-end branch-fa
 @prop:cusp2-245-null-curves-on-positive-ends separates the arithmetic restriction from the missing geometric input. To apply it, one must provide all of the following for a **genuine realization** of the marked family: actual component effective polarization classes and the positive restriction; the complete effective null configurations and their boundary intersections; the normalized contraction and the induced conductor pushout; and the explicit gluing parameters and four-point coordinates of the chosen realization. The sources read here do not supply that realization by merely giving a $\widetilde D_{16}$ diagram, its central section ring, a Baily--Borel curve, or a different central-fibre example.
 If regular Coble compatibility is used, the realization must additionally furnish a regular $\iota_{\mathrm{Co}}$ with prescribed lattice action, effective fixed curve and preserved ramification. A reflection of the transcendental lattice does not by itself establish this. On a smooth model carrying actual curves $C_9,C_{10},C_{11}$ of @thm:cusp2-no-regular-coble-involution, $w_{\alpha_{10}}$ negates the effective class of $C_{10}$, so one must construct the appropriate contracted/dlt model before claiming the third regular action. The missing construction is consequently the root-effective marked divisor model with explicit component periods, gluing and any contraction on which all required regular involutions commute, not another theorem of rectangle-independent cohomology or of abstract $\widetilde D_{16}$ component types.
 ::::
+::: {.definition #def:coble-root-specialization-objects title="The root closure, central scheme, divisorial cycle, and component curves"}
+Assume an actual marked degeneration over a complex DVR $A$ with uniformizer $t$ has been constructed. Fix $\kappa\in\QQ$ with $0<\kappa<1$ and the generic smooth rational root $E_\eta$ of the resolved K3 cover, with $B_\kappa=R+\kappa E$ and $B_\kappa E_\eta=2(1-\kappa)>0$. Let
+$$
+f:\mathcal X^{\mathrm{ad}}\longrightarrow\mathcal X^{\mathrm{st}}
+$$
+be its actual stable contraction from a regular adapted divisor model for a Cartier multiple of $B_\kappa$, an isomorphism on the generic stable pair. These are hypotheses on actual models, not an assertion that the prescribed cusp-$245$ marked arc has already been constructed.
+
+Write $\mathcal E^{\mathrm{ad}}$ and $\mathcal E^{\mathrm{st}}$ for the scheme-theoretic closures of $E_\eta$ in these two total spaces. Distinguish the following objects.
+
+1. $F^{\mathrm{ad}}=\mathcal E^{\mathrm{ad}}\times_A k$ and $F=\mathcal E^{\mathrm{st}}\times_A k$ are the ordinary scheme fibres.
+2. $Z=[F]_1$ is the one-dimensional fundamental cycle, with multiplicities given by lengths at the generic points of its curve components. It forgets all zero-dimensional embedded structure.
+3. Let $T_0\subset\mathcal O_F$ be its largest subsheaf supported in dimension zero, and define the pure curve $F^{\mathrm{pur}}$ by $\mathcal O_{F^{\mathrm{pur}}}=\mathcal O_F/T_0$. This is a specified scheme structure, not a construction from the cycle $Z$ alone.
+4. The central relative-Mumford marking has its own divisorial pullback and associated cycle. Its generic Cartier data agree with the closure's data; this does not identify its chosen scheme extension with the ordinary fibre $F$.
+5. The scheme-theoretic image of $F^{\mathrm{ad}}\to X^{\mathrm{st}}_0$ is a further object. Formation of a scheme-theoretic image is not being assumed to commute with passage to the central fibre.
+6. On the normalized stable components $\nu:\coprod V_i\to X^{\mathrm{st}}_0$, the root's strict-transform divisorial data are obtained from its restriction away from the conductor. The component curves, their scheme structures and their conductor identifications must be specified separately. They are not interchangeable with the single cycle $Z$.
+:::
+
+::: {.proposition #prop:coble-root-specialization-scheme-facts title="What flatness and the adapted model prove about the root"}
+Under @def:coble-root-specialization-objects, both total root closures are integral and flat over $A$, and
+$$
+\chi(\mathcal O_{F^{\mathrm{ad}}})=\chi(\mathcal O_F)=1.
+$$
+The adapted fibre $F^{\mathrm{ad}}$ is a pure one-dimensional Cohen--Macaulay complete intersection, with arithmetic genus zero and
+$$
+\deg\bigl(\mathcal O_{\mathcal X^{\mathrm{ad}}}
+  (\mathcal E^{\mathrm{ad}})|_{F^{\mathrm{ad}}}\bigr)=-2.
+$$
+For the stable fibre, put $\ell=\operatorname{length}(T_0)$. Then
+$$
+[F^{\mathrm{pur}}]_1=Z,\qquad
+\chi(\mathcal O_{F^{\mathrm{pur}}})=1-\ell,\qquad
+p_a(F^{\mathrm{pur}})=\ell.
+$$
+In particular, flatness proves $p_a(F)=0$ for the possibly embedded-point scheme $F$; it proves genus zero for the pure curve $F^{\mathrm{pur}}$ precisely when $\ell=0$.
+
+The proper cycle pushforward satisfies
+$$
+f_{0,*}[F^{\mathrm{ad}}]_1=Z.
+$$
+For the actual semiample extension of $B_\kappa$ on the adapted model, its total degree on $F^{\mathrm{ad}}$ is $2(1-\kappa)>0$. Hence the stable contraction cannot contract every component of this cycle. If the Coble involution extends regularly on the stable family and fixes $E_\eta$ pointwise, then $F$ is contained in its central fixed scheme. None of these conclusions proves purity of $F$, equality with the central scheme-theoretic image, or genus assertions for the separate normalized component curves.
+:::
+
+::: {.proof}
+The closure of the integral generic root is integral and dominates the trait. Thus multiplication by $t$ on each closure is injective, and torsion-freeness over a DVR proves flatness. Proper flat Euler-characteristic invariance gives the two equalities $\chi=1$, since $E_\eta$ is a smooth rational curve ([Stacks Project, Lemma 36.32.2, Tag 0B9T](https://stacks.math.columbia.edu/tag/0B9T)).
+
+On the regular adapted threefold the horizontal prime $\mathcal E^{\mathrm{ad}}$ is Cartier. If $s$ is its local equation, then $s,t$ is a regular sequence: $s$ is a nonzerodivisor in the regular ambient local ring and $t$ is a nonzerodivisor on the integral closure surface. Therefore $F^{\mathrm{ad}}$ is a Cohen--Macaulay complete intersection of pure dimension one ([Stacks Project, Lemma 10.104.2, Tag 02JN](https://stacks.math.columbia.edu/tag/02JN)). Its arithmetic genus is consequently zero as an actual pure curve. Constancy of the Euler characteristics after tensoring by the invertible sheaf $\mathcal O(\mathcal E^{\mathrm{ad}})$ proves constancy of its degree, which is $E_\eta^2=-2$. The same argument for a Cartier multiple of $B_\kappa$ gives the stated positive degree.
+
+For $F$, the exact sequence
+$$
+0\longrightarrow T_0\longrightarrow\mathcal O_F
+ \longrightarrow\mathcal O_{F^{\mathrm{pur}}}\longrightarrow0
+$$
+gives the displayed Euler characteristic and genus formulas. Removing $T_0$ changes neither generic multiplicities nor the one-dimensional cycle. The quotient has no zero-dimensional associated point, so it is Cohen--Macaulay as a pure one-dimensional scheme. There is no corresponding proof here that $T_0$ vanishes: generic Cartierness of a relative Mumford divisor does not supply depth two for its closure surface at every central point.
+
+The map $\mathcal E^{\mathrm{ad}}\to\mathcal E^{\mathrm{st}}$ is proper and birational. Apply the pushforward identity for the principal divisor of $t$; its field norm is $t$ because the degree is one. This gives the equality of central cycles, with their generic lengths ([Stacks Project, Lemma 42.18.1](https://stacks.math.columbia.edu/tag/02RS)). It does not identify central structure sheaves. Relative nefness makes every component degree nonnegative, and the positive sum forces a component of positive degree, which a semiample contraction does not contract. Finally the total fixed scheme is closed, so the scheme-theoretic closure of its generic root lies in it; base change gives the stated fixed-scheme inclusion.
+:::
+
+::: {.question #qst:coble-stable-root-purity-and-genus title="Purity and scheme comparison for the retained marked root"}
+
+Research: [research#669](https://github.com/dzackgarza/research/issues/669).
+
+For the actual prescribed marked degenerations and the original two-labeled stable completion at every stated rational $0<\kappa<1$, prove that the stable root closure is Cohen--Macaulay along its central fibre, equivalently that $T_0=0$ in @def:coble-root-specialization-objects, or determine the exact failure in an actual family satisfying those hypotheses. Prove the corresponding comparison with the relative-Mumford marking and determine the scheme-theoretic image of the adapted central root, the divisorial cycle with its multiplicities, and the component curves and their gluing on the normalized stable surfaces. Establish the intended pure-curve genus-zero assertion on the correct scheme, with its marked specialization and fixed-locus inclusion.
+
+The adapted complete-intersection theorem and the stable closure's Euler characteristic are proved in @prop:coble-root-specialization-scheme-facts; they do not prove this stable-image assertion. In particular the equality $p_a(F^{\mathrm{pur}})=\operatorname{length}(T_0)$ isolates the missing condition. The ABIP generic-Cartier marking and the positive total root degree do not establish it. A construction in which the whole generic root is contracted concerns $\kappa=1$ and cannot refute or resolve this positive-degree problem. No counterexample under the actual marked Kulikov hypotheses is asserted here. The original purity and genus target remains part of #669's acceptance.
+:::
+
+::: {.question #qst:coble-global-dlt-realization title="The global dlt quotient under the original Kulikov hypotheses"}
+
+Research: [research#669](https://github.com/dzackgarza/research/issues/669).
+
+Let $\mathcal X\to\operatorname{Spec}A$ be a proper marked Kulikov family of K3 surfaces over a complex DVR: $\mathcal X$ is smooth, $X_0$ is reduced simple normal crossing, and $K_{\mathcal X/A}\sim0$. Let $\iota_{\mathrm{Co}}$ be a regular involution over $A$ which negates a generator of the relative canonical bundle, and assume that every fixed point belongs to its reduced divisorial fixed locus $\mathcal E$. Let $\mathcal P\ge\mathcal E$ be an invariant effective Cartier divisor, flat over $A$, containing no central stratum and relatively big and nef. Retain the prescribed root, period and monodromy markings. Put
+$$
+q:\mathcal X\longrightarrow\mathcal V=\mathcal X/\iota_{\mathrm{Co}},
+\qquad
+\mathcal C=q(\mathcal E)_{\mathrm{red}},\qquad
+\mathcal R=\mathcal P-\mathcal E,\qquad
+\mathcal W=\tfrac12q_*\mathcal R.
+$$
+Here $\mathcal W$ is the invariant-divisor norm, with all multiplicities retained, so that $q^*\mathcal W=\mathcal R$.
+
+Under these hypotheses, is the actual, unmodified quotient pair
+$$
+\left(\mathcal V,\,
+V_0+\frac{1+\eps}{2}\mathcal C+\eps\mathcal W\right)
+$$
+globally dlt for sufficiently small rational $\eps>0$? Choose $\eps$ so that $\eps\operatorname{mult}_A\mathcal P<1$ for every horizontal prime $A$. Prove the asserted global dlt conclusion or disprove it in a proper marked K3 family satisfying all the stated hypotheses. The additional condition
+$$
+X_i\cap\iota_{\mathrm{Co}}(X_i)\ne\varnothing
+\quad\Longrightarrow\quad
+\iota_{\mathrm{Co}}(X_i)=X_i
+\tag{A}
+$$
+on the irreducible components of $X_0$ is sufficient by the existing quotient calculation; it is not assumed in this question. Determine whether the stated global hypotheses force it, or give another proof of the original unmodified assertion. Identification of distinct meeting central components must be tracked.
+
+Separately, the full construction in @prob:dlt-quotient must produce the required marked equivariant model, its global dlt quotient, full Hurwitz boundary, conductor and stable-model comparison. If a modification is needed, construct it and prove preservation of the prescribed generic pair and markings. A theorem about that modified model does not by itself decide the preceding assertion about the original quotient.
+
+The free elliptic-translation model $xy=t$ with $(x,y,z)\mapsto(y,x,z+\tau)$, for a nonzero two-torsion point $\tau$, disproves the proposed local-to-global inference; it has not been realized as a counterexample within the required proper K3 family. Neither that local example nor the sufficient condition (A) discharges the original global dlt target.
+:::
+
+
 ::: {.proposition #prop:cusp2-typeii-coble-root title="The Coble root at the null point is the hyperbolic-plane root $\alpha_{10}$"}
 At the null point of @prop:cusp2-root-wall-stable-type the class $\alpha_{10}$ is a $(-2)$-vector of $\overline T_{\mathrm{En}}$ and a root of a hyperbolic plane. Let $v$ be the left side of the printed relation of [@AEGS25, (3.3)] and $K$ the right side minus the left side, so that $K$ generates the kernel of the Gram matrix of [@AEGS25, Figure 5]. Then
 \[

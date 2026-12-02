@@ -1,0 +1,8 @@
+lambda coordinates, nullity, primitive witness ell_2=1, ell_10=0, 17-zero/rank 16: PASS
+D16 root Gram determinant has magnitude 4; its spinor half-coset gives the D16+ unimodular extension at index 2: PASS
+alpha10 pairs to zero with lambda; prescribed N alpha10=0 follows from the two displayed orthogonality conditions.
+B_kappa^2=(1-kappa)*14+kappa*16=14+4kappa-2kappa^2 ; B_kappa.E=2(1-kappa)>0
+R+E=2H implies R^2+2R.E+E^2=16 and R.E+E^2=0; quotient C^2=-4, W^2=7
+m=1: one double curve, two components; later m no longer required primitive.
+All fresh exact assertions passed
+exit=0

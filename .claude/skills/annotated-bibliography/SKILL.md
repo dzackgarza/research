@@ -5,11 +5,22 @@ description: Use when writing or revising an annotated bibliography for the auth
 
 # Annotated bibliography
 
-Start each entry with the source's citation key and bibliographic citation. Under it, index the mathematical work a reader can find there. Write for the researcher who knows the paper and wants to reopen it at the right place. Apply the same treatment to the researcher's own papers.
+## Policy index
 
-Read across the source, including constructions in proofs, computations, figures, tables, and appendices. Give distinct contributions separate lines under the same citation, even when the research statement cites the paper for just one of them. Use the paper's order when it makes a long entry easier to navigate.
+This page applies the existing shared writing policies; it introduces no new policy IDs.
 
-On each line, name the object, say exactly what the authors do with it, and give the smallest locator that recovers it in the cited edition. Use notation when it distinguishes the object or the range of a result. Preserve verbs of attribution: constructing a model, conjecturing its existence, reproducing a table, and independently checking its entries are different acts. Verify each line at its locator.
+| Policy IDs | Owner | Application here |
+| --- | --- | --- |
+| `CITE-1`, `CITE-4`, `CITE-10` | [Citations](https://github.com/dzackgarza/ai/blob/main/opencode/skills/mathematics/writing/policy/references/citations.md) | Bibliographic identity, exact locators and attribution |
+| `SOURCE005`, `SOURCE011` | [Source fidelity](https://github.com/dzackgarza/ai/blob/main/opencode/skills/writing/source-fidelity/source-fidelity.md) | Expert readership and coverage of the source's distinct contributions |
+
+## Applying the policies to bibliography entries
+
+**`CITE-1`, `CITE-4`, `SOURCE005`.** Start each entry with the source's citation key and bibliographic citation. Under it, index the mathematical work a reader can find there. Write for the researcher who knows the paper and wants to reopen it at the right place. Apply the same treatment to the researcher's own papers.
+
+**`SOURCE011`.** Read across the source, including constructions in proofs, computations, figures, tables, and appendices. Give distinct contributions separate lines under the same citation, even when the research statement cites the paper for just one of them. Use the paper's order when it makes a long entry easier to navigate.
+
+**`CITE-4`, `CITE-10`.** On each line, name the object, say exactly what the authors do with it, and give the smallest locator that recovers it in the cited edition. Use notation when it distinguishes the object or the range of a result. Preserve verbs of attribution: constructing a model, conjecturing its existence, reproducing a table, and independently checking its entries are different acts. Verify each line at its locator.
 
 ## Worked replacements
 

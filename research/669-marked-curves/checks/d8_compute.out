@@ -1,0 +1,7 @@
+Four chart singular ideals: node at (0,0) on the original chart, empty elsewhere
+Node discriminant: -7*x**2
+W genus 4; W+C arithmetic genus 5; stabilization arithmetic genus 5; normalization genus 4
+Etale double-cover genus input: 16 = 16
+c4 = 16*lambda**2 - 16*lambda + 16 ; Delta = 16*lambda**2*(lambda - 1)**2 ; j(lambda) = (256*lambda**6 - 768*lambda**5 + 1536*lambda**4 - 1792*lambda**3 + 1536*lambda**2 - 768*lambda + 256)/(lambda**4 - 2*lambda**3 + lambda**2) ; j(2) = 1728
+All fresh assertions passed
+exit=0

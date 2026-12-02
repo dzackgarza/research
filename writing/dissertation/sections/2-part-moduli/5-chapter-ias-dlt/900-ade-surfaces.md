@@ -166,7 +166,11 @@ The source has invariant ring
 $$
 \CC[a,b,c]/(ac-b^2),\qquad (a,b,c)=(u^2,uv,v^2),
 $$
-and hence an $A_1$ singularity. The residual involution sends $(a,b,c)$ to $(-a,-b,-c)$ and fixes only the origin. The cover is étale away from that point, but not at it.
+and hence an $A_1$ singularity. The residual involution sends $(a,b,c)$ to $(-a,-b,-c)$ and fixes only the origin. The cover is étale away from that point, but not at it. It is also not flat: the maximal ideal of the quotient vertex pulls back to the degree-two invariant monomials, so its fibre has coordinate ring
+$$
+\CC[a,b,c]/(a,b,c)^2
+$$
+of length four, whereas the generic fibre has length two. Thus this quasi-étale canonical cover is distinct from a finite flat double cover with an invertible trace-zero module; absence of divisorial branch does not identify the two constructions.
 
 The target is the cone over the rational normal quartic, whose minimal resolution has one exceptional curve $E$ with $E^2=-4$. Writing $K_{\widetilde S}=f^*K_S+aE$, adjunction gives
 $$

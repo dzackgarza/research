@@ -1,0 +1,7 @@
+deletion norms: [2, 0, 4, 12, 10, 8, 6, 4, 2]
+deleted-root-pairing convention: all zero off the deletion, exactly 2 on it
+affine rank/inertia: 7 {2*CRootOf(x**6 + 13*x**5 + 65*x**4 + 156*x**3 + 182*x**2 + 91*x + 13, 0): 1, 2*CRootOf(x**6 + 13*x**5 + 65*x**4 + 156*x**3 + 182*x**2 + 91*x + 13, 1): 1, 2*CRootOf(x**6 + 13*x**5 + 65*x**4 + 156*x**3 + 182*x**2 + 91*x + 13, 2): 1, -4: 1, 2*CRootOf(x**6 + 13*x**5 + 65*x**4 + 156*x**3 + 182*x**2 + 91*x + 13, 3): 1, 2*CRootOf(x**6 + 13*x**5 + 65*x**4 + 156*x**3 + 182*x**2 + 91*x + 13, 4): 1, 2*CRootOf(x**6 + 13*x**5 + 65*x**4 + 156*x**3 + 182*x**2 + 91*x + 13, 5): 1, 0: 1}
+elliptic counts by cardinality: [1, 9, 36, 84, 126, 126, 84, 36, 8, 0] total 510
+boundary quotient basis/gram: primitive integral basis, [[-2, 0, 0, 0, 0, 0, 0], [0, -2, 0, 0, 0, 0, 0], [0, 0, -2, 0, 0, 0, 0], [0, 0, 0, -2, 0, 0, 0], [0, 0, 0, 0, -2, 0, 0], [0, 0, 0, 0, 0, -2, 0], [0, 0, 0, 0, 0, 0, -2]]
+all independent assertions passed
+exit=0

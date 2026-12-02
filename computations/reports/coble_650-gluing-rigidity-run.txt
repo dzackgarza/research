@@ -1,0 +1,6 @@
+A3 Gram matrix: [[-2, 1, 0], [1, -2, 1], [0, 1, -2]]
+(R0.C9,R0.C10,R0.C11) = [-1, 2, -1]
+R0.(C9+C10+C11) = 0
+E[2] representatives in (1/2 Lambda)/Lambda: [(Fraction(0, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(1, 2)), (Fraction(1, 2), Fraction(0, 1)), (Fraction(1, 2), Fraction(1, 2))]
+nonzero translations available for the Type-II flip: [(Fraction(0, 1), Fraction(1, 2)), (Fraction(1, 2), Fraction(0, 1)), (Fraction(1, 2), Fraction(1, 2))]
+number of nonzero two-torsion translations = 3
