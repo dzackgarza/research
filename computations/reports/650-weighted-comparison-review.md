@@ -32,10 +32,16 @@ without any `(2-m_k)` correction. Ordinary absolute adjunction and `K_{M/T}` mus
 - ABIP theorems are cited by authors and exact numbered statements, directly read in the preprint. No new key was fabricated and no Zotero import was made; the named `zotero` platform service is unavailable.
 - The projection question and full A7 remain explicitly open. ABIP's terminal map to the contracted model is alpha, not quasi-finite beta; alpha can have positive-dimensional fibres; raw and normalized graph fibres differ.
 
+## Final independent review outcomes
+
+- The narrow ABIP/marking review returned VERIFIED. It checked Kollár Temporary Definition 4.2.4 and Theorem 4.4 alongside ABIP Definitions 1.3, 1.6, 2.7, 2.11, 2.12 and Remark 2.8. The page explicitly localizes to the smooth support locus before applying Theorem 4.4; it does not assert relative Cartierness globally.
+- A separate whole-block review found no inference error and applied the fresh mathematical-auditor priming. It singled out only the shorthand "quarter singularity". The new text now says "cyclic quotient singularity of type $1/4(1,1)$", matching `prop:local-quarter`.
+- Two DeepSeek attempts returned no accepted solution and no final mathematical report. They are not counted as independent passes. The successful final checks are the above Kimi reports plus independent source readings and the exhaustive exact replay records.
+- The relative-marking review verifies that prescribed marked closures forget to the original manuscript closures. It does not claim that arbitrary alternate boundary decompositions are unique.
+- The ABIP coarse-normalization statements were checked against the named numbered statements and direct quotient reasoning but no full independent Keel–Mori source review was performed.
+
 ## What is not accepted here
 
 - No actual decision of either graph projection, no distinguishing Coble trait and no factorization has been found yet.
-- The relative-marking extension and its final formulation is being checked by a new independent referee; in particular, Definition 2.7's special generic support conditions and Definition 1.6's prescribed-marking map are not yet being claimed as independently fully reviewed.
-- The ABIP coarse-normalization statements were checked against the named numbered statements and direct quotient reasoning but no full independent Keel–Mori source review was performed.
 - No code, tests, or render was run, following current `AGENTS.md` "Writing work is writing only" because those actions were not separately requested by name in this prose assignment.
 - No attempted special-fibre `(2-m_k)` correction is being published. The first round of the reviewed arcwise report is not being reused as mathematical authority after its multiplicity error.
