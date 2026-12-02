@@ -744,6 +744,28 @@ Never write these terms in code, issues, docs, comments, memories, or doctrine; 
 Diagnose new drift by principle first (generative failure model P1–P6); this index is only for proven repeat offenders.
 Full catalogue: `.agents/references/terminology-dictionary.md`; code-shape patterns: `.agents/references/slop-pattern-index.md`.
 
+# Writing work is writing only (always-on)
+
+An assignment to write, edit, restructure, move or split prose is done by reading sources and editing text. This applies to the book under `writing/` and to every other prose document in this repository. When the assignment is only writing, do none of these actions until a message from the owner asks for that action by name:
+
+- **Tests:** run a test; write or change a test file.
+- **Renders:** render, preview, compile, build or deploy the book, a paper or one page (`just docs-lint`, `just docs-check`, `just docs-preview`, `just docs-deploy`, `just compile`, `just preview`, `quarto render`).
+- **Gates and checkers:** run a QC gate, a linter or a checker script (`scripts/docs_check.py`).
+
+Only the owner's own words start one of these actions: "render the page", "run the tests". None of these is that request:
+
+- a rule, a skill or a workflow stage that describes a check;
+- an edit that appears to need a check or a change outside the text;
+- a request that the owner made for a different action or in a different task.
+
+When an edit appears to need one of these actions, finish the writing and name the action and its reason in the report. Examples: a test reads a moved page by its path; nobody has rendered a new diagram. The owner then asks for the action or does not.
+
+Reading is part of writing. Read the text that you wrote, compare it with its source, and read `writing/.book/_quarto.yml` to confirm that it lists the pages.
+
+The commands and checks that this file, `CONTRIBUTING.md` and `docs/agents/` give for the book say how to do an action that the owner asked for. They never start one. An assignment that the owner gives as code or test work follows its own rules.
+
+On 2026-12-02 an agent split seven pages of the book into chapter pages. It then rewrote 28 test files to read the new paths, wrote a helper module for them, and started `pytest` runs. The owner had asked for none of these.
+
 # Docs prose policy (always-on)
 
 Use MathJax as the sole renderer for all mathematics. This includes inline and display math in prose, headings, captions, diagrams, labels, and interactive controls.
@@ -784,7 +806,7 @@ An unverified definition or citation is worse than a TODO placeholder, so leave 
 Documentation work — the docs book under `writing/` — is not externalized to GitHub issues or PRs. It is developed directly: interactive work with the user and/or autonomous research, iterative refinement committed as each unit settles, and pushes are typically held until the user approves. That approval normally follows an interactive pass rather than a PR review lifecycle — organization and coherence audits, re-readings, reviews, and reorganization of the accreted material, plus basic intelligent coherence checks.
 Do not open an issue or PR to plan, track, or hand off docs work, and do not treat the PR completion gate as applying to it; the issue-tree and milestone policy below governs implementation and research work, not the book.
 
-Before you build, preview, or deploy the docs book, or act on browser annotations, read [docs hosting and annotation](docs/agents/docs-hosting-and-annotation.md). It covers the local site, the live preview, GitHub Pages, the two bibliographies, and the `annotate` feedback cycle.
+When the owner asks for a build, a preview or a deploy of the docs book, or for work on browser annotations, first read [docs hosting and annotation](docs/agents/docs-hosting-and-annotation.md). It covers the local site, the live preview, GitHub Pages, the two bibliographies, and the `annotate` feedback cycle.
 
 # Work-selection discipline (always-on)
 

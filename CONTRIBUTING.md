@@ -1166,7 +1166,9 @@ open-problems part are grouped on these fields.
 Each page has one level-1 heading; later headings are `##` sections. Do not
 number headings by hand: sections number automatically.
 
-The book builds from the repository root:
+When the owner asks for a render or a check
+([writing work is writing only](AGENTS.md#writing-work-is-writing-only-always-on)),
+the book builds from the repository root:
 
 ```bash
 just docs-preview                # serve the site locally with live reload
@@ -1451,7 +1453,8 @@ K \arrow[r] & \mathbb A_{K,f}
 is a pullback of commutative rings.
 ```
 
-After adding a diagram, render its page and look at it. A correct diagram is
+When the owner asks for a render check of a diagram, render its page and look
+at it. A correct diagram is
 an inline SVG in a `span.tikzcd` or `span.tikzpic` element. A
 `pre.tikzcd` element, or TikZ source in a `code` element, is a failed
 diagram. A diagram that the filter does not recognise can also disappear and
