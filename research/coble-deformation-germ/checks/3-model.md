@@ -24,3 +24,12 @@ The review additionally required the complexification in lemma (1): `H^{1,1}(X,C
 - CvS Proposition 2.2(b) now supplies only the first-order pair deformation problem; the explicit construction carries the germ-level conclusion.
 
 These reports found defects. They are not acceptance certificates. `checks/4-proof.md` is the repaired clean argument for the next reading.
+
+## Final independent outcomes
+
+- Direction 1 (m1) retracted its proposed derived-base-change/section-splitting gap and reported `NO GAP FOUND` after checking the complete chain. Its detailed retraction is in `.ultramath/smx6hsqq0/m1/review.md`; our assessment is in `checks/m1-rebuttal.md`.
+- Direction 2 (m2) accepted the citation audit after the first-order scope correction.
+- Direction 3 (m3) supplied the branch-sequence correction already applied above.
+- The writer separately replaced the indirect justification of `h^0(2K_S)=0` with the direct argument `2K_S ~ -C`, where `C` is nonzero effective.
+
+The accepted audit concerns the repaired proof. The defective original entry remains retracted.

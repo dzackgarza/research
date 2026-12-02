@@ -51,3 +51,17 @@ The old pullback claim fails by determinants: `det(Omega^1_S tensor K_S) = 3K_S`
 ## Independent-review corrections
 
 The independent reports found the displayed-sequence error, a real-versus-complex confusion in the period-plane summand, and an over-broad germ-level reading of CvS Proposition 2.2(b). Their exact findings are retained in `checks/3-model.md`. The corrected clean argument is `checks/4-proof.md`. No independent acceptance is claimed for the old checkpoint.
+
+## Checks of the repaired argument
+
+- `checks/4-read.md`: complete first reading of the corrected clean argument, with each use traced to its actual input.
+- `checks/4-recompute.md`: direct arithmetic recomputation of the dimensions and the original contradiction. No executable program was run, in accordance with the writing-only restriction.
+- Independent citation audit m2 accepted under d3; the remaining independent logic report is awaited before the result is called proved.
+
+## Direction-1 proposed gap and its assessment
+
+The last reviewer asserted that every first-order section lifts and that the derived base change is different. This was rejected for two precise reasons: finite free complex terms make derived pullback termwise, and the Picard isomorphism does not split global sections. See `checks/m1-rebuttal.md`. The report is under reassessment; there is no completion claim based solely on this rebuttal.
+
+## Independent outcomes
+
+Both m1 and m2 accepted the repaired argument after re-evaluation. m1 explicitly retracted its earlier splitting error; m2 confirmed the citation repair. The original proposed defects and the retraction remain documented. The last secondary note was repaired by proving `h^0(2K_S)=0` directly from `2K_S ~ -C` with `C` nonzero effective. The final clean argument is regenerated in `checks/4-proof.md`.
