@@ -1888,7 +1888,11 @@ Then:
 
 ::: {.proof}
 - **<1>1.** The normalization pair is $(V,E)$ with $K_V+E\sim0$, so $(Z,0)$ is slc and its slc strata are $Z$ and $D$.
-  The componentwise statement of [@AEGS25, Corollary 4.9] gives $H$ nef and big.
+  By [@AEGS25, Proposition 4.8 and its proof], $K_{\mathcal Z}$ is numerically trivial and $K_{\mathcal Z}+\epsilon\mathcal R_{\mathcal Z}$ is relatively big and nef.
+  Hence $\mathcal R_{\mathcal Z}$ is relatively big and nef.
+  Its positive self-intersection is constant over the flat family: the effective relative Cartier divisor is flat since it contains no vertical component over the DVR.
+  In particular the central self-intersection equals the positive generic one.
+  Since $p$ is finite, $H=p^*L$ is nef and $H^2=r^2R_{Z_0}^2>0$, hence big.
   Also $E$ is nef because $E^2=0$ and it meets every other integral curve nonnegatively.
   Since $E$ is numerically nonzero, Hodge index gives $H\cdot E>0$: otherwise $E$ would be a nonzero isotropic class in the negative-definite space $H^\perp$.
   Since $K_Z$ is numerically trivial, $mL-K_Z$ is nef and is big on $Z$ and positive on $D$ for every $m>0$.
@@ -1922,7 +1926,9 @@ Their images are precisely the curves that the central Proj can contract on $Z$.
   The left side is at most $-1$ and the right side is at least $-2$, so $p_a(C)=0$ and the two displayed integer solutions are the only possibilities.
   An integral curve of arithmetic genus zero is a smooth rational curve.
 - **<1>2.** The conductor-positivity calculation of @prop:cusp2-245-central-section-ring shows that $E$ is not null.
-  Any numerical combination of distinct null curves lies in $H^\perp$, which is negative definite by Hodge index.
+  Their numerical classes are independent: in a nontrivial relation split the positive and negative parts into effective divisors $D_+$ and $D_-$ with no common components.
+  Pairing the relation with $D_+$ gives $D_+^2=D_+\cdot D_-\ge0$, contradicting Hodge index if $D_+\ne0$; if one part vanishes, pairing the other with an ample divisor contradicts the relation.
+  Thus the intersection pairing on their numerical span is a definite form, and every combination lies in $H^\perp$, so it is negative definite.
   Semiampleness from @prop:cusp2-245-central-section-ring makes the central section-ring map a contraction exactly of their images.
 - **<1>3.** Q.E.D. [<1>1 classifies the null curves and <1>2 identifies the contraction locus.]
 ::::
@@ -1934,10 +1940,11 @@ Equivalently, determine the complete set
 \mathcal N_H=\{C\subset V:\ H\cdot C=0\}
 \]
 and its intersection matrix.
-This is the remaining local input: @prop:cusp2-245-central-section-ring identifies the central relative Proj, and the requested matrix determines which components of the configuration are contracted and what their images are.
+This is the remaining input for the $R_i\cdot C=0$ contraction: @prop:cusp2-245-central-section-ring identifies the central relative Proj, and the requested matrix determines which components of the configuration are contracted and what their images are.
 It also determines whether the normalized contraction is an isomorphism, a nontrivial ADE contraction, or a contraction changing $K^2$: if $\mathcal N_H=\varnothing$, the first holds; if every null curve is of type (2), $K^2$ remains zero; if a null curve of type (1) occurs, every smooth blowdown factorization raises $K^2$, so $K^2>0$.
-Consequently this datum is essential to identify the retained normalized component, its boundary and induced self-gluing, the induced involution and the log-canonical index.
-The present sources determine none of those retained objects, and neither $\widetilde D''_{10}$ nor an Enriques Baily--Borel modulus may be assigned.
+Consequently this datum is essential to identify the retained normalized component and its boundary.
+The independent choice of $\tau$ is still needed for the induced self-gluing, involution and conductor; no retained log-canonical index is assigned.
+Thus no retained Enriques component is named in the present sources, and neither $\widetilde D''_{10}$ nor an Enriques Baily--Borel modulus may be assigned.
 The direct Coble construction remains separate at @prob:cusp2-equivariant-contraction.
 ::::
 
