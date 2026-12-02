@@ -145,7 +145,7 @@ So there is an isometry $g$ of $T_\Co$ with $g(e)=e_0$ for the representative $e
 The cusp lattice therefore depends on no orbit (@def:group-orbit), and in particular on no arithmetic group (@def:arithmetic-group).
 :::
 
-::: {.remark title="what this fixes in @prob:coxeter-completeness, and what it leaves"}
+::: {.remark #rmk:what-this-fixes-in-prob-coxeter-completeness-and-what-it-leaves title="The cusp-stabilizer criterion and the remaining chamber question"}
 Item 1 of @prob:coxeter-completeness asks for the arithmetic cusp lattice and the image of its stabilizer.
 The lattice half is one computation and is done, for every cusp at once, at @thm:one-cusp-lattice; what that item still owes is the second half, the subgroups $\Gamma_e\le\Orth(I_{1,8}(2))$, which do depend on the cusp.
 Items 2 to 5 are therefore four problems on one diagram rather than one problem on four lattices, the candidates $G^2_{\mathrm{slice}},\dots,G^5_{\mathrm{slice}}$ above being read as the folded charts of that diagram at the four stabilizer images.
@@ -218,7 +218,7 @@ Every reflection in $\Gamma_e$ is the reflection in a root of $K$, so $W_e\subse
 A fundamental chamber of $W_e$ is then a fundamental chamber of $W(K)$, and $C$ is one (@thm:unpolarized-coxeter); the chamber of $W_e$ containing $C$ is $C$, its simple system is $\{r_0,\dots,r_8\}$, and its diagram is the nine-node Coble diagram of @thm:unpolarized-coxeter.
 :::
 
-::: {.remark title="what this withdraws, and why the earlier census differed"}
+::: {.remark #rmk:what-this-withdraws-and-why-the-earlier-census-differed title="what this withdraws, and why the earlier census differed"}
 Two statements stood in this place and are withdrawn: `thm:unpolarized-root-outside-labelled`, that $s_{r_0}\notin\Gamma_e$ at a labelled cusp, and `cor:labelled-simple-system-census`, that exactly $r_0$ of the nine simple roots is outside, on the ground that the class of $r_0/2$ "mixes $A_{\langle h\rangle}$ with $A_{E_8(2)}$".
 That computation was made against the class $[H_0/2]$ of the model $I_{1,8}(2)=\langle2\rangle_{H_0}\oplus\langle-2\rangle^{E_1,\dots,E_8}$ and read as though it were the class $[h/2]$ of $A_{\langle h\rangle}$; the two are different classes.
 $H_0^{\perp}$ is $\langle-2\rangle^{8}$ and $h^{\perp}$ is $E_8(2)$, and these are not isometric: their discriminant forms have $(a,\delta)=(8,1)$ and $(8,0)$, and their smallest vectors are $16$ of square $-2$ against none of square $-2$ and $240$ of square $-4$.
@@ -228,7 +228,7 @@ The earlier record `computations/reports/coble_671-unpolarized-root-not-in-label
 The theorem `thm:labelled-chamber-extra-wall` and the parity criterion quoted in it are withdrawn with them.
 :::
 
-::: {.remark title="the lifting theory the earlier form of this section said was needed"}
+::: {.remark #rmk:the-lifting-theory-the-earlier-form-of-this-section-said-was-needed title="the lifting theory the earlier form of this section said was needed"}
 An earlier form of this page said that deciding the labelled image needed the $\bZ_2$-orthogonal-group theory of [@Wal62], because it asked for a lift "with a prescribed action on the other block".
 It does not: $P$ contains all of $O(q_{U(2)})$, so only *some* action on the $U(2)$ block is required and the identity will do, and the only coordinate the condition pins is that of $\langle h\rangle$.
 That is @lem:cusp-image-is-the-stabilizer-of-a-class, which uses nothing beyond the two facts @lem:cusp-image-is-finite already records, and it is the reason the first of the two inputs this section used to name is no longer missing.

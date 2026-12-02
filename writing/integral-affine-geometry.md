@@ -89,7 +89,7 @@ triangles, the reverse construction interprets the star of each vertex as
 an anticanonical pair and glues its boundary curves. For fixed combinatorial
 data, the gluing periods form the torus
 $\operatorname{Hom}(\Lambda,\CC^*)\cong(\CC^*)^{19}$
-[@AE22, Construction 6.12]. Thus the affine sphere does not specify a
+[@AE22, Construction 6.15, arXiv v2]. Thus the affine sphere does not specify a
 single algebraic central fiber; the gluing periods remain part of the data.
 
 The conservation of charge reads

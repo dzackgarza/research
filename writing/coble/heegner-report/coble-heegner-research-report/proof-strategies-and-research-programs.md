@@ -116,7 +116,7 @@ The singular Coble pair recovers the quartic del Pezzo quotient, the two double-
 Compute the simultaneous eigenspaces of the Klein-four action, their primitive closures and discriminant forms, and prove the labeled rigidity theorem of @sec-labeled-lattice-data.
 :::
 
-::: {.theorem #prob:B24 title="B2.4. Direct global Torelli theorem — the period image, decided"}
+::: {.theorem #thm:B24 title="B2.4. Direct global Torelli theorem — the period image, decided"}
 Let $p$ be the period map of the direct one-node construction into the component of $\bD(T_\Co)$ modulo $\Gamma_{\mathrm{lab}}$, the image in $\Orth(T_\Co)$ of the stabilizer (@def:group-orbit) in $\Orth(\lkt)$ of the labels $(I_\Co,I_{\mathrm{dP}},H,\alpha)$. Then the complement of $\mathrm{im}(p)$ is a union of Heegner divisors of $T_\Co$:
 1. no period of the construction lies on a wall (@not:coxeter-polytope-faces) $\delta^\perp$ with $\delta\in T_\Co$ of square $-2$;
 2. each of the $121$ classes whose glued image is the level $\set{q_{T_\Co} = 1}$ carries a wall that the image misses, and the single class $\eta_0$ of the other level $\set{q_{T_\Co} = 1/2}$ that the pinned gluing $\gamma_\Co$ could charge (@def:charge) carries no vector of norm $-2$, $-4$, $-6$ or $-8$, so no divisor of that level is excluded.
@@ -175,7 +175,7 @@ The criterion by cone (@def:closed-cone) components must not be transported here
 For signature $(2,9)$ the set $\set{v: v^2>0}$ is connected — $t\mapsto(\cos t,\sin t,0,\dots,0)$ joins a vector of square $1$ to its negative inside it — so there are no two halves for $-\id$ to exchange, and the cone reading has no content here.
 :::
 
-::: {.warning #warn:labeled-centralizer-orth-plus title="withdrawn: the group of @def:labeled-centralizer-image is inside $\Orth^+$, and the coset recorded at @cor:four-groups-decided stands"}
+::: {.warning #warn:labeled-centralizer-orth-plus title="Withdrawn orientation warning: the labelled group lies in $\Orth^+$"}
 This warning recorded three landed statements as unable to stand, on the ground that $-\id_{T_\Co}$ lies outside $\Orth^+(T_\Co)$. It does not, and the ground is a definition read outside its hypothesis.
 
 $\Orth^+(L)$ is $\Theta_\bR(L)$, the kernel of the real spinor norm (@def:lattice-spinor-kernels), and $\spinornorm_\bR(-\id_L) = [(-1)^p]$ on a lattice of signature $(p,q)$, so $-\id_L\in\Orth^+(L)$ exactly when $p$ is even (@lem:minus-identity-spinor-norm). Here $p = 2$. The reading the warning used is [@AEGS25, §5.1], which defines $O^+(\Lambda)$ for a hyperbolic lattice of signature $(1,r-1)$, where the positive cone is one of the two halves of $\set{v: v^2>0}$; for signature $(2,9)$ that set is connected, and the corpus's identification of the two readings is @prop:spinor-plus-cone-components, stated for signature $(1,n)$. The element $s_\zeta$, on the other hand, is outside $\Orth^+(T_\Co)$ under the corpus's definition, $\spinornorm_\bR(s_\zeta) = [-\tfrac12\cdot 2] = [-1]$, which is what carries the $s_\zeta$-coset of @cor:four-groups-decided.
@@ -184,104 +184,105 @@ So the three statements stand as written:
 
 1. The target of @def:labeled-centralizer-image, $O^+(T_\Co)$, is the correct one, and the image of the centralizer lies in it (@lem:minus-id-in-labeled-centralizer(2)).
 
-2. @prop:direct-eq-heegner, the paragraph resolving @prob:group-identification, and @cor:four-groups-decided: $\Gamma^{\mathrm{dir}}_{\Co,2} = \Gamma^{\mathrm{cong}}_{\Co,2}\intersect\Orth^+(T_\Co)$ holds at a generic member with $\Pic=S_\Co$, and not memberwise (@qst:chamber-subscript-image).
+2. @prop:direct-eq-heegner, the paragraph resolving @prob:group-identification, and @cor:four-groups-decided: $\Gamma^{\mathrm{dir}}_{\Co,2} = \Gamma^{\mathrm{cong}}_{\Co,2}\intersect\Orth^+(T_\Co)$ holds at a generic member with $\Pic=S_\Co$, and not memberwise (@thm:chamber-subscript-image).
 
-3. $-\id_{T_\Co}$ lies in $\Gamma^{\mathrm{cong}}_{\Co,2}$ and in its $\Orth^+$-half, so it forces no identification of the two halves and no equality $\Gamma^{\mathrm{dir}}_{\Co,2} = \Gamma^{\mathrm{cong}}_{\Co,2}$; the excess is the $s_\zeta$-coset, and whether $s_\zeta$ equals $-\id$ modulo $\Gamma^{\mathrm{cong}}_{\Co,2}\intersect\Orth^+(T_\Co)$ remains the joint spinor computation of research#751.
+3. $-\id_{T_\Co}$ lies in $\Gamma^{\mathrm{cong}}_{\Co,2}$ and in its $\Orth^+$-half, so it forces no identification of the two halves and no equality $\Gamma^{\mathrm{dir}}_{\Co,2} = \Gamma^{\mathrm{cong}}_{\Co,2}$; the excess is the $s_\zeta$-coset. Since $s_\zeta$ has negative orientation character and $-\id_T$ has positive character, they are not equal modulo $\Gamma^{\mathrm{cong}}_{\Co,2}\cap\Orth^+(T_\Co)$.
 
 What that unit owed was @qst:b25-sign-holonomy, since answered by @thm:no-loop-carries-the-sign and @thm:sign-is-isotropy; the three statements above are not repaired by that answer.
 :::
 
 ::: {.lemma #lem:b25-O-connected title="The arrangement complement is connected"}
 
-The arrangement complement $O$ of @prob:B24 is connected, dense in its component of $\bD(T_\Co)$, and $\Gamma_{\mathrm{lab}}$-invariant.
+The arrangement complement $O$ of @thm:B24 is connected, dense in its component of $\bD(T_\Co)$, and $\Gamma_{\mathrm{lab}}$-invariant.
 :::
 
 ::: {.proof}
 
-By @prob:B24 the complement of $\mathrm{im}(p)$ is a union of Heegner divisors, so $O$ is the complement in the component of $\bD(T_\Co)$ of a union of walls (@not:coxeter-polytope-faces); that union is locally finite, each compact subset of the domain meeting only the walls of the classes whose periods satisfy a bound, and the complement of a locally finite union of proper closed analytic subsets (@def:closed-analytic-subset) of a connected complex manifold is connected and dense. It is $\Gamma_{\mathrm{lab}}$-invariant as a preimage.
+By @thm:B24 the complement of $\mathrm{im}(p)$ is a union of Heegner divisors, so $O$ is the complement in the component of $\bD(T_\Co)$ of a union of walls (@not:coxeter-polytope-faces); that union is locally finite, each compact subset of the domain meeting only the walls of the classes whose periods satisfy a bound, and the complement of a locally finite union of proper closed analytic subsets (@def:closed-analytic-subset) of a connected complex manifold is connected and dense. It is $\Gamma_{\mathrm{lab}}$-invariant as a preimage.
 :::
 
-::: {.theorem #prob:B25 title="B2.5. Direct monodromy theorem — proved"}
+::: {.theorem #thm:B25 title="B2.5. Universal monodromy of the one-node cover-tuple stack"}
 
-The deck group of the cover by markings and the geometric monodromy group of @def:geometric-monodromy differ by the isotropy of the moduli stack: the deck group is $\Gamma^{\mathrm{dir}}_{\Co,2}/\{\pm1\}$, the monodromy of loops over the coarse moduli space (@thm:no-loop-carries-the-sign), and the orbifold monodromy group is $\Gamma^{\mathrm{dir}}_{\Co,2}$ (@thm:sign-is-isotropy). The dichotomy an earlier form of this statement carried — $\Gamma^{\mathrm{dir}}_{\Co,2}$ if the $\{\pm1\}$-cover of the period image is nontrivial and $\Gamma^{\mathrm{dir}}_{\Co,2}/\{\pm1\}$ if it splits — is that difference, and both branches are computed. $\Gamma^{\mathrm{dir}}_{\Co,2} = \Gamma^{\mathrm{Hdg}}_{\Co,2} = \Gamma^{\mathrm{cong}}_{\Co,2}\intersect\Orth^+(T_\Co)$ in either case. The chamber datum is the member's own (@def:coble-polarization-classes, part 3), and by @lem:chamber-from-marked-period it is a function of the marked period, so no hypothesis on the labels beyond @sec-labeled-lattice-data enters.
+Let $\mathfrak R_2^{\mathrm{node}}$ be the analytic stack in @def:geometric-monodromy, and let $\Gamma_{\mathrm{lab}}\subset\Orth^+(T_\Co)$ be the restriction image of the ambient isometries preserving $(I_\Co,I_{\mathrm{dP}},H,\alpha)$ and the chosen period component. Then its universal anti-invariant integral local system has monodromy
+$$
+\Gamma^{\mathrm{geom}}_{\Co,2}
+=\Gamma_{\mathrm{lab}}
+=\Gamma^{\mathrm{Hdg}}_{\Co,2}
+=\Gamma^{\mathrm{cong}}_{\Co,2}\cap\Orth^+(T_\Co).
+$$
+At a member with $\Pic=S_\Co$, this group also equals $\Gamma^{\mathrm{dir}}_{\Co,2}$; the memberwise equality fails at the special member of @thm:chamber-subscript-image. The integral local system belongs to the cover-tuple stack. Projectivizing it gives the image $P\Gamma_{\mathrm{lab}}=\Gamma_{\mathrm{lab}}/\{\pm\id_T\}$. These are not two monodromy representations of an integral local system on the coarse surface space.
+:::
+
+::: {.proof}
+
+Let $N_{\mathrm{lab}}$ be the fine analytic space of the tuples in $\mathfrak R_2^{\mathrm{node}}$ with a full integral K3 marking carrying their labels to the fixed ones. Full markings remove automorphisms because the action of K3 automorphisms on $H^2$ is faithful. The required local families with both involutions are supplied by the finite-group version of the marked moduli theorem [@AEH24, arXiv:2110.13834v2, Theorem 5.5(1), manuscript pp. 16--17], together with marked local Torelli [@AE25, Theorems 3.9 and 3.11]. Here the group is $\langle I_\Co,I_{\mathrm{dP}}\rangle\cong(\ZZ/2)^2$, and its Hodge character sends each indicated generator to $-1$. The simultaneous eigenspace is $T_\Co\otimes\CC$, since $T_\Co\subset T_{\mathrm{dP}}$ in the labelled construction. The class $A=2H-\alpha$ is invariant under both involutions and ample on every one-node member, so the actual chamber meets the invariant lattice. Restrict the resulting fine local families to the open locus where $A$ remains ample and the one-node Horikawa model is defined. The prescribed relative contraction and quotient there are those of @prop:tuple-of-the-construction; the labels and the action are retained in the family. This uses the fine-space and étale-period assertion of the cited theorem, not a separated arithmetic-quotient assertion.
+
+The period map from $N_{\mathrm{lab}}$ is injective by @lem:chamber-from-marked-period: $A$ is ample on every member, so a period-preserving label isometry preserves an ample class and is induced by a unique isomorphism of tuples. Its image is the arrangement complement $O$ of @thm:B24. The local period charts therefore identify $N_{\mathrm{lab}}$ with $O$ as a fine marked analytic space. In particular genuine local families cover paths in $O$. This assertion concerns the full marked objects; it does not identify the unmarked cover stack with a quotient by a restriction image on $T$.
+
+Every loop in the cover-tuple stack preserves the four labels and the period component, so its anti-invariant transport lies in $\Gamma_{\mathrm{lab}}$. Conversely choose $g\in\Gamma_{\mathrm{lab}}$ and an ambient label-preserving lift $\gamma$. Starting from a marked tuple with period $x\in O$, re-marking by $\gamma$ gives another marked tuple with period $gx\in O$. Since $O$ is connected and open in a complex manifold (@lem:b25-O-connected), choose a path from $x$ to $gx$. Lift it through the marked local families. Its endpoint is the re-marked starting tuple by the injectivity just proved. Forgetting the marking and using that endpoint identification closes the path in the actual stack. Its anti-invariant transport is $g$ or $g^{-1}$, according to the endpoint convention. This proves the reverse inclusion. In particular the argument also applies to an element acting trivially on projective periods: the endpoint isomorphism, not a nontrivial path in the period domain, records its action on the integral fibre.
+
+The equality of $\Gamma_{\mathrm{lab}}$ with the Heegner group is the four-label calculation @thm:reflected-pair-integral-gluing; its identification with the positive half of the congruence group is @cor:gamma-hdg-is-congruence. The comparison with the generic and special chamber-preserving images is @prop:direct-eq-heegner and @thm:chamber-subscript-image. Projectivization composes the integral representation with $\Orth(T)\to P\Orth(T)$. Its scalar kernel is $\{\pm\id_T\}$, and the deck involution realizes $-\id_T$ (@thm:sign-is-isotropy), which gives the stated projective image.
+:::
+
+::: {.question #qst:b25-sign-holonomy title="Sign holonomy for the cover stack and for a chosen presentation"}
+
+For the actual one-node cover-tuple stack, the sign $\iota=\id_{S_\Co}\oplus(-\id_{T_\Co})$ is both deck inertia and transport around an actual family over $\CC^*$ (@thm:sign-is-isotropy; @thm:no-loop-carries-the-sign). The universal question is therefore decided affirmatively. The earlier assertion that no loop realizes it was false.
+
+For the particular effective labelled plane-presentation family $B$ with its specified integral lift, the distinct question is @qst:gamma-co-sign-is-realised. Its projective image does not determine whether that lift contains $-\id_T$. The scalar-twist family need not factor through this specified presentation family.
+
+The reflection-word calculation is also distinct. The Picard--Lefschetz reflections of the walls actually met by a chosen family belong to its monodromy, but this does not place every lattice reflection in that family's image. The nodal-pair transformations of square $-4$ can act nontrivially on the discriminant group, whereas $\iota$ acts trivially. Any expression for $\iota$ using them must therefore have trivial total discriminant action. The lattice-word problem is answered by @thm:coble-block-sign-in-w and @cor:coble-rel-section; using such a word to answer the presentation-family question additionally requires every factor to be realized in that family's specified integral representation.
+
+The square obstruction recorded in the earlier argument remains valid, but is irrelevant to existence of that loop. If $u^2=\iota$ in $\Orth(\lkt)$, then $u$ commutes with $\iota$ and preserves its anti-invariant lattice $T_\Co$. Since $\rank T_\Co=11$,
+$$
+\det(u|_{T_\Co})^2=\det(-\id_{T_\Co})=-1,
+$$
+which is impossible over $\RR$. Thus $\iota$ is not the square of an ambient real isometry; it can nevertheless occur directly as order-two inertia and as family monodromy.
+
+For an actual Enriques K3 cover, the analogous deck involution acts by $-\id$ on its anti-invariant lattice $T_\En$, by definition of that eigensublattice. This is a statement on the separate Enriques cover stack. It neither constructs an Enriques involution on the Coble K3 cover nor supplies an integral local system on a coarse Enriques space.
+
+:::
+
+::: {.theorem #thm:no-loop-carries-the-sign title="The deck sign in integral and projective monodromy"}
+
+On $\mathfrak R_2^{\mathrm{node}}$, the universal anti-invariant integral local system has a loop with transport $-\id_T$, represented by an actual family over $\CC^*$ whose underlying Coble surface family is constant. This integral local system does not descend to the stack obtained by forgetting the cover's deck subgroup, or to the coarse moduli space. Its projective frame system does descend through deck rigidification. Descent of that projective system to a coarse space requires the remaining inertia to act trivially and is not asserted here.
 :::
 
 ::: {.proof}
 
-*The two groups.* $\Gamma_{\mathrm{lab}} = \Gamma^{\mathrm{dir}}_{\Co,2}$: a label-preserving isometry of $\lkt$ preserves $S_\Co$, $S_{\mathrm{dP}}$, $H$ and $\alpha$, so its image in $\Orth(T_\Co)$ acts on $A_{T_\Co}$ through the conjugating block structure, that is within $P$; conversely $\rho_{T_\Co}^{-1}(P)\intersect\Orth^+(T_\Co)\subseteq\Gamma^{\mathrm{dir}}_{\Co,2}$ because $\widetilde\Orth^+(T_\Co)\subseteq\Gamma^{\mathrm{dir}}_{\Co,2}$ and the image is $P$ — these are the two inclusions of @prop:direct-eq-heegner. The chamber cuts nothing out of either, by @thm:chamber-pinned-by-labels.
+Fix a tuple $(X\to S,h_S,j,c)$ in $\mathfrak R_2^{\mathrm{node}}$. Pull it back to the double cover $\CC^*\to\CC^*$ given by $z\mapsto t=z^2$, and descend by the action
+$$
+(x,z)\longmapsto(\iota_\Co x,-z).
+$$
+All tuple data descend: $j$ commutes with $\iota_\Co$, the polarization is invariant, and the contraction is equivariant. This is finite étale descent in the defined stack. On the quotient surface $S$ the deck involution is the identity, so its descended family is $S\times\CC^*$. Lifting a loop of winding number one in the $t$-line interchanges $z$ and $-z$; the descent isomorphism is $\iota_\Co$, whose action on $T$ is $-\id_T$. This is also the scalar-branch twist of @rmk:d2b-sign-is-a-loop-of-a-family.
 
-*The marked period space.* By @lem:chamber-from-marked-period the marked moduli injects into $\bD(T_\Co)$, with the chamber included, and by @prob:B24 its image is exactly the set $O = \pi^{-1}\bigl(\mathrm{im}(p)\bigr)$ of realized periods, $\pi\colon\bD(T_\Co)\to\bD(T_\Co)/\Gamma_{\mathrm{lab}}$ the quotient.
-
-*$O$ is connected* by @lem:b25-O-connected.
-
-*The two covers.* Two markings with the same period differ by a label-preserving isometry acting trivially on $\bD(T_\Co)$. Since $I_\Co$ acts by $-1$ on $T_\Co$, the element $-\id_{T_\Co}$ lies in $\Gamma_{\mathrm{lab}}$ — it pairs with $\id_{S_\Co}$ through the glue, $-\id = \id$ on the $2$-torsion of $A_{T_\Co}$ — and it acts trivially on the period domain, so the quotient map $O\to O/\Gamma_{\mathrm{lab}} = \mathfrak M$, a covering of stacks in the sense of [@Noo05, Definition 18.10], has deck group $\Gamma_{\mathrm{lab}}/\{\pm1\}$ and not $\Gamma_{\mathrm{lab}}$. The cover by markings is the $\{\pm1\}$-cover of $O$ above it, of degree (@def:graded-object) $\abs{\Gamma_{\mathrm{lab}}}$ over $\mathfrak M$; it trivializes $T_\Co$, since a marking is an isometry of $H^2$ carrying the labels, and the monodromy is the deck group of *that* cover.
-
-*What that leaves, and what answers it.* Over the coarse moduli space the monodromy is $\Gamma_{\mathrm{lab}}/\{\pm1\}$ and no loop carries $-\id_{T_\Co}$ (@thm:no-loop-carries-the-sign), while the orbifold monodromy of @def:geometric-monodromy is $\Gamma_{\mathrm{lab}}$ itself, the sign being the isotropy $I_\Co$ that every member carries (@thm:sign-is-isotropy):
-$$\Gamma^{\mathrm{geom}}_{\Co,2} = \Gamma^{\mathrm{dir}}_{\Co,2},$$
-and the quotient branch is the same statement read over the coarse space. The two branches an earlier form of this paragraph carried are that distinction, not two unknowns. What @prob:B24 does not supply is the word itself: it identifies which walls the image meets (@def:replete-full-meet), hence which reflections are carried by the loops around the Heegner divisors. The word is supplied by the arithmetic of @thm:coble-block-sign-in-w, which puts $\iota$ in $W(T_\Co)$; what it does not supply is the loop. Three facts about the ambiguity are established, and they are what the question starts from. First, it is genuine and internal to the label group, not a defect of the notation: $\iota\definedas\id_{S_\Co}\oplus(-\id_{T_\Co})$ is the involution $I_\Co$, it lies in $\Gamma^{\mathrm{dir}}_{\Co,2} = \rho_{T_\Co}^{-1}(P)\intersect\Orth^+(T_\Co)$ (@lem:minus-id-in-labeled-centralizer, part 1, and @prop:direct-eq-heegner), and it lies in $\Orth^+(T_\Co)$ because $\spinornorm_\bR(-\id_L) = [(-1)^p]$ with $p = 2$ (@lem:minus-identity-spinor-norm), equivalently because $\det(-1|_W) = (-1)^2 = 1$ on a positive $2$-plane (@prop:spinor-norm-orientation-classes(4)); so it is an element of the group the monodromy is asserted to equal, and the dichotomy asks which subgroup of that group is realized. Second, $\iota$ is not the square of any isometry of $\lkt$: from $g^2 = \iota$ one gets $g\iota = g\,g^2 = g^3 = g^2g = \iota g$, so $g$ preserves the two eigenspaces $S_\Co$ and $T_\Co$, and $g|_{T_\Co}$ is then an orthogonal complex structure (@def:calculus-module-complex-structure) on a space of signature $(2,9)$, which pairs positive vectors with positive and negative with negative and so forces both ranks even, against $9$. The sign therefore cannot arise as the square of an orbifold stabiliser, which is how $-1$ does enter the monodromy of the elliptic curves, where the local monodromy (@def:transport-and-monodromy) at $j=i$ has order $4$. Third, the branch "no loop carries it" is false one level up, where it can be checked: under the identification of the monodromy group of the degree-$2$ numerically polarized Enriques space with $\Gamma_{\En,2}$ that the corpus records (`writing/dissertation/sections/1-part-combinatorial/3-chapter-enriques-k3/475-our-cusps.md`:126, [@Ste91]) and uses in @def:gamma-co-groups, that group contains $I_\En$ itself — it commutes (@def:commutative-diagram) with $I_\En$ and fixes $h\in S_\En$ — and its image in $\Orth(T_\En)$ is $-\id_{T_\En}$; and that containment is of the group and not of the loop monodromy: the inference from the one to the other is what @thm:no-loop-carries-the-sign blocks in the Coble case, and it blocks it one level up for the same reason, where $I_\En$ is the isotropy of that moduli stack and $\delta^{\perp T_\En} = \eta(T_\Co)$ is the sublattice on which it acts by $-1$. That isotropy is not a loop of $\mathfrak M$, and the Coble statement does not follow from it, the group of the labelled base being only $\Gamma_\Co(B)\subseteq\widetilde\Orth^+(T_\Co)$ (@thm:gamma-co-is-stable(1)), with the equality itself open (@qst:gamma-co-sign-is-realised) and its transfer to $\Gamma_\Co$ the comparison of research#797, item 6. So the two-element question that @qst:b25-sign-holonomy posed is answered on both readings it can be read in: the sign is in the orbifold group through the isotropy and in no loop, and $\epsilon$ is a word too (@thm:coble-block-sign-in-w).
+A local system pulled back along a morphism of stacks has trivial action by an automorphism mapped to the identity. Here the deck involution maps to the identity after forgetting its subgroup and on the coarse space, but acts by $-\id_T\ne\id_T$. Thus the integral system cannot descend. Projectivizing kills this scalar action, and the descent argument of @prop:coble-cover-vhs-rigidification applies with the retained auxiliary labels. Other inertia can still act projectively, so this proves descent through deck rigidification, not through an arbitrary coarse-space morphism.
 :::
 
-::: {.question #qst:b25-sign-holonomy title="The sign holonomy of the direct Coble stack"}
+::: {.theorem #thm:sign-is-isotropy title="Deck inertia and the integral monodromy image"}
 
-The one binary question left by @prob:B25: is $\iota = \id_{S_\Co}\oplus(-\id_{T_\Co})$, the involution $I_\Co$ of the label group, the holonomy of a loop of $\mathfrak M$?
-
-The monodromy elements of this family that are computed are of two kinds, and both are reflections: the Picard--Lefschetz reflections $w_\delta$ in the classes $\delta\in T_\Co$ of square $-2$, which are the local monodromy of the second $\tau$-fixed-point wall and act as the identity on $S_\Co$, and the products $w_\delta w_{\delta'}$ of a nodal pair, which act on $T_\Co$ as the reflection $\tau_e$ in the class $e = \delta-\delta'$ of square $-4$ (`computations/reports/smwo_direct-period.md`:833-846, whose source is `.ultramath/smw0o7jbf/m5/A20-direct-period-theorem.md`:306-322). So on $T_\Co$ the question is a word problem in those reflections, and the two directions of that problem are not symmetric. A word certifies membership *unconditionally* once its letters are known to lie in the monodromy; what is proved is that $G_1$ contains the $w_\delta$ for the classes of square $-2$ of $T_\Co$ that are monodromies of the construction (`computations/reports/smwo_direct-period.md`:833-838, item 3 of Theorem E), not that it contains all of $W(T_\Co)$, and (D1) is decided false (@thm:d1-minus-four-half, @cor:d1-minus-two-half). Either way $\iota\equiv\id\pmod 2$, exactly as every $w_\delta$ is; but the products $\tau_e$ are not, since $\tau_e$ moves $A_{T_\Co}$ (`prop:gamma-co-reflective-set(3)`, and the computation in `computations/reports/coble_658-nodal-pair-refutation-probe-run.txt`), and so a computation of $\rho_{T_\Co}$ does bear on the word problem through them: in any word equal to $\iota$ the $\tau_e$-letters must multiply to the identity of $\Orth(A_{T_\Co})$.
-
-What would decide it, and what is missing: a loop of $\mathfrak M$ together with the divisor or degeneration it goes around, with $\iota$ computed on the loop, or a word in the reflections above, verified exactly on $T_\Co$; or in the other direction a finite quotient of $\Orth(T_\Co)$ on which the group generated by the reflections in the classes of square $-2$ and $-4$ has an image missing $\iota$, which — if those reflections generate the monodromy, the content of (D1) of research#720 — would prove that no loop carries it. The query had the shape of the one @qst:gamma-co-generators(3) carried for (REL), and wanted the same operation: a membership test in a group generated by an infinite set of reflections, which the provider does not offer (`computations/reports/coble_rel-reflection-group-capability-run.txt`). (REL) itself is now met (@thm:coble-block-sign-in-w, @cor:coble-rel-section), by an arithmetic argument and not by that operation.
-
-**Answer, and it needs neither a loop nor that operation.** No loop carries $\iota$, and $\iota$ is in the geometric monodromy group anyway: the two are different group functors, and @def:geometric-monodromy names the second. See @thm:no-loop-carries-the-sign for the loop and @thm:sign-is-isotropy for the isotropy that supplies the sign.
-:::
-
-::: {.theorem #thm:no-loop-carries-the-sign title="the sign is not the holonomy of a loop"}
-Let $\mathfrak M$ be the coarse moduli space of labelled Coble data, with its local system $T_\Co$ of anti-invariant lattices.
-Then the monodromy of $T_\Co$ over $\mathfrak M$ is $\Gamma^{\mathrm{dir}}_{\Co,2}/\{\pm\id\}$: the class of $\iota=\id_{S_\Co}\oplus(-\id_{T_\Co})$ in that group is the identity, so no loop of $\mathfrak M$ carries $\iota$.
+Every one-node cover tuple has the automorphisms
+$$
+\{\id,I_\Co,I_{\mathrm{dP}},I_\Co I_{\mathrm{dP}}\}\cong(\ZZ/2)^2.
+$$
+Its deck element $I_\Co$ acts by $-\id_T$ on the universal anti-invariant integral local system. The monodromy representation therefore contains that sign. The full image is $\Gamma_{\mathrm{lab}}$ by the marked-family argument in @thm:B25; containment of the sign alone would not prove that equality.
 :::
 
 ::: {.proof}
-*The marked moduli is the period image.*
-Let $\widetilde{\mathfrak M}$ be the set of isomorphism classes of marked tuples — tuples $(X_b,\iota_{\Co,b},H_b,\alpha_b;\psi)$ with $\psi\colon H^2(\widehat X_b,\ZZ)\to\lkt$ carrying the labels to the standard ones.
-Its period map to $\bD(T_\Co)$ is injective (@def:injective-map): two marked tuples with the same period differ by a Hodge isometry $g$ carrying the ample class $A=2H-\alpha$, which is a label, to the ample class, hence carrying the fundamental chamber to the fundamental chamber, and the Global Torelli theorem [@AN06] — in the form that a period isomorphism preserving $H^{2,0}$ and the fundamental chamber is induced by a unique isomorphism of the surfaces — makes $g=\varphi^*$ for an isomorphism $\varphi$ intertwining the markings.
-This is @lem:chamber-from-marked-period, and it holds at every member of the construction, the ample class being a label and not a datum of a general member.
 
-*The image and its connectedness.*
-By @prob:B24 the image of the period map is the arrangement complement $O$, and $O$ is connected (@lem:b25-O-connected).
-
-*The deck group.*
-So $\widetilde{\mathfrak M}=O$, and the monodromy of $T_\Co$ over $\mathfrak M=O/\Gamma^{\mathrm{dir}}_{\Co,2}$ is the deck group of $O\to\mathfrak M$.
-An element of $\Gamma^{\mathrm{dir}}_{\Co,2}$ acting trivially on $O$ acts trivially on the type IV domain $\bD(T_\Co)$, hence is $\pm\id$; and $-\id$ acts trivially on it because $[\omega]=[-\omega]$ in $\bP(T_\Co\tensor\bC)$.
-So the deck group is $\Gamma^{\mathrm{dir}}_{\Co,2}/\{\pm\id\}$, and $\iota$ is its identity element: no loop carries it.
+The two involutions are the commuting automorphisms of @prop:tuple-of-the-construction. They preserve the class, the exceptional curve, the prescribed contraction, and each other's labels. Their distinct cohomological actions make the four displayed automorphisms distinct. By the definition of the anti-invariant lattice, $I_\Co$ restricts to $-\id_T$. A local system on the analytic stack assigns an automorphism of its fibre to each isotropy arrow, so this action is in its fundamental-group monodromy. The full-image statement uses @thm:B25, not a supposed integral local system on the coarse space.
 :::
 
-::: {.theorem #thm:sign-is-isotropy title="the sign is the isotropy of the moduli stack"}
-The connected direct moduli stack of labelled Coble data has at every object the automorphisms $\{\id, I_\Co, I_{\mathrm{dP}}, I_\Co I_{\mathrm{dP}}\}\cong(\bZ/2)^2$, and $I_\Co$ acts on $T_\Co$ by $\iota=-\id_{T_\Co}$.
-Hence the orbifold monodromy representation of @def:geometric-monodromy assigns $\iota$ to the isotropy at every object, and
-$$\Gamma^{\mathrm{geom}}_{\Co,2}=\Gamma^{\mathrm{dir}}_{\Co,2},$$
-not $\Gamma^{\mathrm{dir}}_{\Co,2}/\{\pm\id\}$.
-:::
+::: {.remark #rmk:the-dichotomy-of-prob-b25-is-the-coarse-versus-stacky-distinction-and-both-branches-are-compute title="Integral and projective monodromy have different coefficient objects"}
 
-::: {.proof}
-*The automorphisms.*
-$I_\Co$ and $I_{\mathrm{dP}}$ are automorphisms of every member of the construction (@prop:tuple-of-the-construction).
-They commute with each other and fix $H$ and $\alpha$ (@sec-labeled-lattice-data), and each commutes (@def:commutative-diagram) with both label involutions, so each is an automorphism of the labelled object; with the identity and the product they form $(\bZ/2)^2$.
+For the one-node cover-tuple stack, the integral image is $\Gamma_{\mathrm{lab}}$ and the projective image is $P\Gamma_{\mathrm{lab}}$. The latter kills deck inertia. It is not the monodromy of a descended integral lattice local system on the coarse moduli space, and the quotient map from a period domain to its coarse arithmetic quotient need not be an ordinary covering when stabilizers remain.
 
-*Their action on $T_\Co$.*
-$T_\Co=\alpha^{\perp}_{T_\En}$ and $I_\Co=w_\alpha I_\En$ acts there as $I_\En$, which is $-1$ on $T_\En$; so $I_\Co$ acts on $T_\Co$ by $-1$ (@cons:coble-involution, @prop:coble-transcendental).
-
-*Why the isotropy is in the representation.*
-A local system on a Deligne--Mumford stack is a functor on its fundamental groupoid, so it assigns to every automorphism of every object an automorphism of the fibre at that object; the orbifold monodromy representation of @def:geometric-monodromy is therefore defined on the isotropy groups as well as on the loops.
-So $\iota$ is in the image, and with @thm:no-loop-carries-the-sign the image is $\Gamma^{\mathrm{dir}}_{\Co,2}$.
-:::
-
-::: {.remark title="the dichotomy of @prob:B25 is the coarse-versus-stacky distinction, and both branches are computed"}
-The two branches of the dichotomy are not two unknowns but two group functors, and both are now computed: $\Gamma^{\mathrm{dir}}_{\Co,2}/\{\pm\id\}$ is the monodromy over the coarse moduli space, by loops (@thm:no-loop-carries-the-sign), and $\Gamma^{\mathrm{dir}}_{\Co,2}$ is the orbifold monodromy over the stack (@thm:sign-is-isotropy), the two differing by the isotropy $\{\pm\id\}$ that every member carries.
-@def:geometric-monodromy names the orbifold one, so the geometric entry of @cor:four-groups-decided is $\Gamma^{\mathrm{dir}}_{\Co,2}$.
-The first clause of @prob:B25, which asserts that the deck group of the cover by markings and the geometric monodromy group coincide, is therefore false as it stands and is corrected at its line; the arithmetic identifications it records are unaffected.
+For the intrinsic cover stacks, the independently defined universal images are @thm:gamma-co-is-the-stack-monodromy. Comparing the auxiliary functor $\mathfrak R_2$ with those intrinsic stacks or with the contracted-pair functor still requires @prob:cover-singular-equivalence; equality of restriction images on $T$ does not prove an equivalence of stacks.
 :::
 
 ::: {.warning #warn:no-word-for-the-sign title="withdrawn: no word in the reflection group gives the sign"}
 This corollary is false and is withdrawn. It concluded $\epsilon\notin W(T_\Co)$ from $W(T_\Co)\subseteq H$, where $H$ was a subgroup of the holonomies of loops over the coarse moduli space with $H\cap\{\pm\id\}=\{\id\}$ and $H\{\pm\id\}=\Gamma^{\mathrm{dir}}_{\Co,2}$.
 
-That premise has no source. @thm:no-loop-carries-the-sign identifies the monodromy over the coarse space with the quotient $\Gamma^{\mathrm{dir}}_{\Co,2}/\{\pm\id\}$; it produces no subgroup $H\subseteq\Gamma^{\mathrm{dir}}_{\Co,2}$ splitting the quotient, and $W(T_\Co)\subseteq H$ is therefore a statement about an unconstructed choice. `computations/reports/smwo_direct-period.md`, Theorem E, item 3, gives only the Picard--Lefschetz reflections of the walls the discriminant meets, and (D1) is decided false (@thm:d1-minus-four-half, @cor:d1-minus-two-half).
+That premise has no source. @thm:no-loop-carries-the-sign proves that the integral system does not descend to the coarse space and that an actual cover family realizes $-\id_T$. Projectivization gives a quotient of an integral image, not a subgroup splitting it. Thus no subgroup $H\subseteq\Gamma_{\mathrm{lab}}$ with the stated properties is produced, and $W(T_\Co)\subseteq H$ was a statement about an unconstructed choice. `computations/reports/smwo_direct-period.md`, Theorem E, item 3, gives only the Picard--Lefschetz reflections of the walls the discriminant meets, and (D1) is decided false (@thm:d1-minus-four-half, @cor:d1-minus-two-half).
 
 The conclusion is also false: $-\id_{T_\Co}$, $\delta_{E_8}$ and $\epsilon$ all lie in $W(T_\Co)$ (@thm:coble-block-sign-in-w).
 :::
@@ -302,7 +303,7 @@ $$\iota = -\id_{T_\Co} = \epsilon\cdot s_{c_1}\cdots s_{c_9},\qquad
 \epsilon\definedas -\id_{\langle u_1,u_2\rangle}\oplus\id_{\langle c_1,\dots,c_9\rangle}.$$
 So $\iota\in W(T_\Co)$ if and only if $\epsilon\in W(T_\Co)$.
 
-Consequently the question of @qst:b25-sign-holonomy is not about the odd rank of $T_\Co$ and not about its $E_8(2)$ summand: it is the single question whether the reflection group contains the element that negates one positive definite $2$-plane and nothing else, and a certificate for $\iota$ needs only a word for that element.
+Consequently the lattice reflection-word question reduces to membership of the element negating this positive definite $2$-plane. This reduction does not identify a reflection group with the monodromy of a chosen family: the separate presentation question in @qst:b25-sign-holonomy still requires its reflection factors to occur in that specified integral representation.
 :::
 
 ::: {.proof}
@@ -314,12 +315,17 @@ Multiplication by an element of $W(T_\Co)$ is a bijection of $\Orth(T_\Co)$, so 
 
 ::: {.remark #rmk:sign-plane-answered title="The positive-plane question is answered"}
 
-The question of @lem:sign-reduces-to-positive-plane is answered, in the positive: $\epsilon$ and $\iota$ are words in the reflections (@thm:coble-block-sign-in-w), while no loop gives $\iota$ (@thm:no-loop-carries-the-sign).
+The question of @lem:sign-reduces-to-positive-plane is answered affirmatively: $\epsilon$ and $\iota$ are words in the lattice reflections (@thm:coble-block-sign-in-w). Independently, the scalar-twist family realizes $\iota$ as integral monodromy on the cover-tuple stack (@thm:no-loop-carries-the-sign). Neither assertion decides the integral lift of the particular effective plane-presentation family.
 :::
 
 ::: {.corollary #cor:four-groups-decided title="The four arithmetic groups and the memberwise chamber obstruction"}
 
-The Heegner group equals $\Gamma^\theta_\Co=\Gamma^{\mathrm{cong}}_{\Co,2}\intersect\Orth^+(T_\Co)$, and the congruence group is the union of this half with its $s_\zeta$-coset. The actual chamber-preserving $\Gamma^{\mathrm{dir}}_{\Co,2}$ equals the Heegner group at a member with $\Pic=S_\Co$, but is strictly smaller at $b_\star$ (@qst:chamber-subscript-image). The arithmetic group used in the orbifold/coarse monodromy comparison of @prob:B25 is the four-label group (the generic chamber group); the original memberwise comparison is false.
+The Heegner group equals $\Gamma^\theta_\Co=\Gamma^{\mathrm{cong}}_{\Co,2}\intersect\Orth^+(T_\Co)$, and the congruence group is the union of this half with its $s_\zeta$-coset. The actual chamber-preserving $\Gamma^{\mathrm{dir}}_{\Co,2}$ equals the Heegner group at a member with $\Pic=S_\Co$, but is strictly smaller at $b_\star$ (@thm:chamber-subscript-image). The universal cover-tuple monodromy of @thm:B25 is the four-label group (the generic chamber group); the original memberwise comparison is false.
+:::
+
+::: {.proof}
+
+The block-compatible identification and the equality of the four-label and generic chamber-preserving group with the Heegner group are @prop:direct-eq-heegner and @thm:reflected-pair-integral-gluing. The real spinor character is a homomorphism to $\{\pm1\}$; the reflection $s_\zeta$ lies in the congruence group and has negative real spinor character. Its kernel is the Heegner group, so the congruence group is the disjoint union of that subgroup and its $s_\zeta$-coset. The strict inclusion at $b_\star$ is @thm:chamber-subscript-image. The monodromy comparison concerns the four-label group rather than the smaller memberwise group, so equality of those groups at every member is ruled out by that strict inclusion.
 :::
 
 ::: {.corollary #cor:g3-g4-decided title="The Heegner and congruence entries versus the member's direct entry"}
@@ -329,7 +335,7 @@ With the notation $G_1=\Gamma^{\mathrm{geom}}_{\Co,2}$, $G_2=\Gamma^{\mathrm{dir
 
 ::: {.proof}
 
-The first assertions are @thm:reflected-pair-integral-gluing and @qst:chamber-subscript-image. The index-two assertion follows from @cor:gamma-hdg-is-congruence and the positive-root reflection $s_\zeta\in G_4\setminus\Orth^+(T_\Co)$. These conclusions do not require asserting a new monodromy theorem.
+The first assertions are @thm:reflected-pair-integral-gluing and @thm:chamber-subscript-image. The index-two assertion follows from @cor:gamma-hdg-is-congruence and the positive-root reflection $s_\zeta\in G_4\setminus\Orth^+(T_\Co)$. These conclusions do not require asserting a new monodromy theorem.
 :::
 
 ::: {.problem #prob:B26 title="B2.6. Direct stable-pair theorem"}

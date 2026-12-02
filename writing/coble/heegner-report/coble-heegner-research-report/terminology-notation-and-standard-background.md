@@ -64,7 +64,7 @@ It is a smooth rational surface satisfying
 on the classical one-node locus.
 :::
 
-The resolved surface is the object traditionally called a classical Coble surface.
+The smooth one-boundary Coble class and the classical locus are distinct: in the terminology of @rmk:coble-class-smooth-antinbicanonical, the latter consists of those surfaces admitting a plane presentation by ten distinct nodes. That additional condition is not part of the preceding singular-quotient definition.
 The singular quotient is the natural $K$-trivial object for the small-coefficient KSBA problem.
 
 ## Polarizations {#sec-polarization-terminology}

@@ -13,7 +13,7 @@ $$
 read as $-2$ when $s=t$ and as $2$ when $m(s,t)=\infty$.
 Its Gram matrix in the basis (@def:based-module) $\{\alpha_s\}$ is $G$ with $G_{st}=2\cos(\pi/m(s,t))$, so the diagonal entries are $-2$ and the off-diagonal entries are nonnegative.
 
-The source (@def:globular-boundary) [@Hum90, §5.3] uses $B(\alpha_s,\alpha_t)=-\cos(\pi/m(s,t))$, so $B(\alpha_s,\alpha_s)=1$ and $b=-2B$.
+The source [@Hum90, §5.3] uses $B(\alpha_s,\alpha_t)=-\cos(\pi/m(s,t))$, so $B(\alpha_s,\alpha_s)=1$ and $b=-2B$.
 Every definiteness statement quoted from that source is therefore read here with the sign reversed, in the convention of @def:definiteness.
 
 The data are those of a *Coxeter graph*: a finite undirected graph on $S$ whose edges are labelled by integers at least $3$ or by $\infty$, with $m(s,t)=2$ for distinct vertices joined by no edge and $m(s,s)=1$ [@Hum90, §2.3].
@@ -42,13 +42,13 @@ So $A_{ij}=-b(\alpha_i,\alpha_j)=-G_{ij}$, which is the displayed identity, and 
 
 ::: {.theorem #thm:coxeter-signature-type title="Signature type of a connected diagram"}
 
-Let $(W,S)$ be irreducible, so that its Coxeter graph (@def:coxeter-form) is connected, and write $n=|S|$.
+Let $(W,S)$ be irreducible, so that its Coxeter graph (@def:coxeter-diagram) is connected, and write $n=|S|$.
 
 $W$ is finite if and only if $b$ is negative definite, and in that case $W$ is a finite reflection group (@def:reflection-group) [@Hum90, §6.4].
-Call such a system *elliptic*.
+Such a system is spherical (elliptic), in the sense of @def:coxeter-system-type.
 
 If $b$ is negative semidefinite and degenerate, its radical (@def:two-witnesses) has rank exactly $1$ [@Hum90, §2.6], so the signature (@def:signature) is $(0,n-1,1)$ and $b$ is parabolic in the sense of @def:definiteness.
-Call such a system *parabolic*, or euclidean.
+Such a system is euclidean (parabolic), in the sense of @def:euclidean-coxeter-system.
 
 Otherwise $b$ takes both signs.
 For $n=3$ the remaining possibility is signature $(1,2,0)$ [@Hum90, §6.7].
@@ -56,12 +56,12 @@ For $n=3$ the remaining possibility is signature $(1,2,0)$ [@Hum90, §6.7].
 
 ::: {.proof}
 
-The three clauses are [@Hum90, §6.4] (finite exactly when positive definite for the source (@def:globular-boundary)'s $B$, hence negative definite for $b=-2B$), [@Hum90, §2.6] (positive semidefinite (@def:calculus-real-positivity) and degenerate forces a one-dimensional radical, so the signature is $(0,n-1,1)$), and [@Hum90, §6.7] for the rank-three statement.
+The finiteness criterion is [@Hum90, §6.4], with the sign reversed since $b=-2B$. For the semidefinite assertion, write $G=-2I+A$, with $A$ symmetric, entrywise nonnegative and zero on the diagonal. The connected Coxeter graph makes $A$ irreducible. If $G$ is negative semidefinite and degenerate, the largest eigenvalue of $A$ is $2$; its eigenspace is one-dimensional by the Perron--Frobenius theorem, so $G$ has signature $(0,n-1,1)$. If $G$ is not negative semidefinite, it has a positive eigenvalue and a negative eigenvalue, the latter since each diagonal entry is negative. For $n=3$, whenever some $m(s,t)$ is finite, the corresponding principal two-by-two matrix is negative definite, so $G$ has at least two negative eigenvalues. Together with its positive eigenvalue this gives signature $(1,2,0)$. If every off-diagonal exponent is infinite, $G=2J-4I$ with $J$ the all-ones matrix, and its eigenvalues are $2,-4,-4$.
 :::
 
 ::: {.theorem #thm:parabolic-radical title="The radical of a parabolic system"}
 
-Let $(W,S)$ be irreducible and parabolic (@def:definiteness) and let $n=|S|$.
+Let $(W,S)$ be irreducible and parabolic (@def:euclidean-coxeter-system) and let $n=|S|$.
 Then $\radic(V)$ is spanned by a vector
 $$
 \delta=\sum_{s\in S}c_s\alpha_s
@@ -77,7 +77,7 @@ This is [@Hum90, §2.6] for the radical and [@Hum90, §6.5] for the affine reali
 
 Two of the clauses follow from @def:polarization and @def:signature rather than from the citation.
 Since $b$ is negative semidefinite with radical of rank $1$, the quotient $V/\radic(V)$ carries a well-defined form, which is nondegenerate and still negative semidefinite, hence negative definite, of dimension $n-1$.
-And $W$ fixes $\radic(V)$ pointwise because it preserves $b$ and $\delta$ spans the radical: for $w\in W$, $b(w\delta-\delta,\text{-})=b(w\delta,w\text{-})-b(\delta,\text{-})=0$, so $w\delta-\delta\in\radic(V)$, and the action of $W$ on the line $\radic(V)$ is trivial because the only orthogonal maps of a one-dimensional space over $\RR$ with $b(\delta,\delta)=0$ are the identity.
+Every simple reflection $\sigma_s$ fixes every $x\in\radic(V)$ because $b(x,\alpha_s)=0$ in the reflection formula of @def:coxeter-form. Since the simple reflections generate the action of $W$, the entire radical is fixed pointwise.
 :::
 
 ::: {.definition #def:hyperbolic-coxeter title="Hyperbolic Coxeter systems" defines="$C$; Lorentzian; hyperbolic Coxeter system; compact hyperbolic"}
@@ -89,11 +89,11 @@ $$
 
 Two conditions on $(W,S)$ are used below, and they cut out different classes.
 
-- **The signature (@def:signature) condition.** The form $b$ is hyperbolic, equivalently of Lorentzian signature, when its signature is $(1,n-1,0)$; this is @def:definiteness, and it is the condition under which a lattice is called hyperbolic.
+- *The signature (@def:signature) condition.* The form $b$ is hyperbolic, equivalently of Lorentzian signature, when its signature is $(1,n-1,0)$; this is @def:definiteness, and it is the condition under which a lattice is called hyperbolic.
   The term *Lorentzian* for a form with exactly one positive square is the usage of [@CS10, Ch. 27].
 
-- **The condition of [@Hum90, §6.8].** The system $(W,S)$ is a *hyperbolic Coxeter system* (@def:coxeter-system-type) when $b$ has signature $(1,n-1,0)$ and, in addition, $b(\lambda,\lambda)>0$ for every $\lambda\in C$.
-  Equivalently: $b$ is nondegenerate and not negative definite, and for each $s\in S$ the Coxeter graph (@def:coxeter-form) obtained by deleting $s$ has negative semidefinite form.
+- *The condition of [@Hum90, §6.8].* The system $(W,S)$ is a *hyperbolic Coxeter system* when $b$ has signature $(1,n-1,0)$ and, in addition, $b(\lambda,\lambda)>0$ for every $\lambda\in C$.
+  Equivalently: $b$ is nondegenerate and not negative definite, and for each $s\in S$ the Coxeter graph (@def:coxeter-diagram) obtained by deleting $s$ has negative semidefinite form.
 
 The system is *compact hyperbolic* when $b$ is nondegenerate and not negative definite and for each $s$ the graph obtained by deleting $s$ has negative definite form; these are the systems classified by Lannér [@Hum90, §6.8].
 

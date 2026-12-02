@@ -2,27 +2,19 @@
 
 ## The open KSBA moduli functor {#sec-open-ksba}
 
-Let $\mathfrak M_{\Co,2}^{\circ}$ denote the direct open moduli stack of singular Coble data for which the pair $(V^\sharp,\epsilon R^\sharp)$ is klt and $K_{V^\sharp}+\epsilon R^\sharp$ is ample.
-Define $\overline{\mathfrak M}_{\Co,2}\uksba$ to be its closure in the appropriate KSBA stack with fixed coefficient and volume.
+Let $\mathfrak M_{\Co,2}^{\circ}$ denote the image of $\mathfrak S_2$ in the KSBA stack of pairs after forgetting the auxiliary involution and polarization class, on the component under consideration. Determine this image as part of @prob:cover-singular-equivalence; it is not asserted to retain all the original data. Define $\overline{\mathfrak M}_{\Co,2}\uksba$ as its reduced closure with the fixed coefficient, volume and other numerical invariants of those pairs. Distinguish this stable-pair image from both $\mathfrak S_2$ and its cover presentation.
 
 The divisor $R^\sharp$ must be defined universally as the divisorial fixed locus of the descended del Pezzo involution.
 Choosing a divisor separately on each fiber does not define a moduli problem.
 
 ## Autonomous target theorem {#sec-autonomous-target}
 
-::: {.problem #prob:autonomous-theorem title="Target theorem A (autonomous Coble compactification)"}
-The direct open period map identifies
+::: {.problem #prob:autonomous-theorem title="Target theorem A: autonomous Coble compactification"}
+For the specified direct degree-two functor, determine its open period image and prove a coarse period isomorphism with the quotient of that image by its universal geometric monodromy group. Determine the corresponding stack presentation separately, retaining or rigidifying the stated inertia and resolving the chamber ambiguity. The group cannot be defined as the denominator that makes the desired comparison work.
 
-\[
-\mathfrak M_{\Co,2}^{\circ}
-\homotopic
-\Gamma_{\Co,2}^{\mathrm{dir}}
-\backslash\bD_{\Co}^{\circ},
-\]
+Construct the direct KSBA compactification and prove that its normalization is the semitoroidal compactification for the explicit direct Coble semifans. Determine all cusps, stabilizer chambers, Type II and Type III stable component pairs and their gluing, and the fan-versus-semifan loci. Prove the geometric realization and completeness of the boundary classification.
 
-for an explicit hyperplane complement.
-The normalization of $\overline{\mathfrak M}_{\Co,2}\uksba$ is the semitoroidal compactification defined by the explicit direct Coble semifans.
-All cusps, Coxeter diagrams, Type II and Type III strata, and fan-versus-semifan loci are explicitly determined.
+Complete the original unpolarized objective as well: construct the compactification and moduli interpretation of @qst:coble-unpolarized-compactification and prove its relationship to the degree-two and plane-presentation constructions. A theorem for one chosen polarization does not by itself supply this last assertion. Research#671 owns these complete targets.
 :::
 
 This theorem is logically independent of the Enriques Heegner comparison.
@@ -63,10 +55,10 @@ A class of $T_{\Co,b}$ is orthogonal to the period $\omega_b$ exactly when it li
 So no $(-2)$-vector of $T_{\Co,b}$ is orthogonal to $\omega_b$.
 :::
 
-::: {.remark title="where the argument stops, and what it leaves to the discriminant form"}
+::: {.remark #rmk:where-the-argument-stops-and-what-it-leaves-to-the-discriminant-form title="where the argument stops, and what it leaves to the discriminant form"}
 The positivity in the effectivity step is exactly the hypothesis $\delta^2\ge-2$: for a class of square $-4$ the same display reads $l(\delta)+l(-\delta)=h^1(\delta)$, which is not positive, and $\delta$ and $-\delta$ may both be ineffective.
 So the argument excludes the root divisors of $T_\Co$ and no others.
-The divisors of the classes of square $-4$ and below are not reached by Riemann--Roch; the ones the image misses are those of the level set $\set{q_{T_\Co}=1}$ recorded in @prob:B24, part 2.
+The divisors of the classes of square $-4$ and below are not reached by Riemann--Roch; the ones the image misses are those of the level set $\set{q_{T_\Co}=1}$ recorded in @thm:B24, part 2.
 :::
 
 **What this fixes in @prob:autonomous-theorem.**
@@ -75,12 +67,12 @@ What is settled below is the shape of that complement and the published status o
 
 The unpolarized form of the open identification is published: [@DK13, Prop. 3.2] identifies the moduli space $\mcm_\Co$ of classical Coble surfaces with an open subset of $\bD(N)/\Orth(N)$, where $N=\langle2\rangle\oplus E(2)$ with $E=U\oplus E_8$ [@DK13, (3.6)], and that $N$ is $T_\Co$ by @prop:coble-transcendental.
 Two qualifications belong with it.
-The group is the whole orthogonal group, so the quotient is $F^{\mathrm{un}}_\Co=\bD(T_\Co)/\Orth(T_\Co)$ and not the $\Gamma_{\Co,2}^{\mathrm{dir}}\backslash\bD_\Co$ of the clause: the passage from $\Orth(T_\Co)$ to the finite-index subgroup $\Gamma^{\mathrm{dir}}_{\Co,2}$ of @def:labeled-centralizer-image, which lies inside $\Orth^+(T_\Co)$ (@lem:minus-id-in-labeled-centralizer(2)), is @prob:B25, and the two-element ambiguity its proof recorded is decided: the sign is in the orbifold group of @def:geometric-monodromy (@thm:sign-is-isotropy) and in no loop (@thm:no-loop-carries-the-sign).
+The unpolarized arithmetic quotient is $F^{\mathrm{un}}_\Co=\bD(T_\Co)/\Orth(T_\Co)$, using the chosen-component convention of @def:type-iv-period-domain. The actual unpolarized cover-stack monodromy is $\Orth^+(T_\Co)$ (@thm:gamma-co-is-the-stack-monodromy). For the separate one-node cover-tuple stack, @thm:B25 gives the four-label positive subgroup. Its sign occurs both as deck inertia and as transport in the scalar-twist family (@thm:sign-is-isotropy; @thm:no-loop-carries-the-sign). Passing between these geometric moduli problems requires their specified forgetting and comparison maps.
 And the Coble surfaces of [@DK13, §3] are the blowups of ten nodes of an irreducible plane sextic, so the proposition covers the unpolarized Coble moduli space and not the labeled tuple of @sec-labeled-lattice-data.
 
 The complement is not empty and contains the whole root arrangement: @thm:direct-period-misses-root-walls.
 So the clause cannot be read with an empty complement, and every $(-2)$-Heegner divisor of $T_\Co$ lies in the excluded locus.
-The excluded divisors beyond the root arrangement are decided in one direction and not in the other: at least one $(-4)$-Heegner divisor is met, at the member $b_\star$ of @thm:direct-period-meets-minus-four, so the excluded locus is a proper subarrangement of the negative arrangement and not the whole of it; and the record of @prob:B24, part 2, is that the $121$ classes it counts on the invariant side are carried by the gluing into the level set $\set{q_{T_\Co}=1}$ and carry divisors the image misses, at the exploratory tier that record declares.
+The excluded divisors beyond the root arrangement are decided in one direction and not in the other: at least one $(-4)$-Heegner divisor is met, at the member $b_\star$ of @thm:direct-period-meets-minus-four, so the excluded locus is a proper subarrangement of the negative arrangement and not the whole of it; and the record of @thm:B24, part 2, is that the $121$ classes it counts on the invariant side are carried by the gluing into the level set $\set{q_{T_\Co}=1}$ and carry divisors the image misses, at the exploratory tier that record declares.
 That level set is not the record's: it has $496$ classes, computed exactly (@rmk:coble-discriminant-levels), so $121$ is a subset of it and not the set.
 
 ::: {.remark #rmk:coble-discriminant-levels title="the level sets of the discriminant forms of $S_\Co$ and $T_\Co$, exactly"}
@@ -96,7 +88,7 @@ The level-$0$ entry of $T_\Co$ is $528=527+1$: the $527$ nonzero singular classe
 
 Two readings follow.
 First, a class containing a vector of square $n$ satisfies $q_L(z)\equiv n\pmod{2\bZ}$, because $q_L$ is $v^2$ on a lift: classes containing vectors of square $-2$ and of square $-4$ both sit at level $0$, and a class at level $1$ contains lifts of odd square only.
-Second, the level set $\set{q_{T_\Co}=1}$ therefore has $496$ classes, and the $121$ of @prob:B24, part 2 is a count on the invariant side singled out by that record's own condition; in the normalization above the record's two clauses for it, that its classes carry a $(-4)$-vector and that they sit at $q_S=-1$, cannot both hold, since an even square is level $0$. So the $121$ is quoted as a number in the record's convention, at the tier the record declares, and not as the level set.
+Second, the level set $\set{q_{T_\Co}=1}$ therefore has $496$ classes, and the $121$ of @thm:B24, part 2 is a count on the invariant side singled out by that record's own condition; in the normalization above the record's two clauses for it, that its classes carry a $(-4)$-vector and that they sit at $q_S=-1$, cannot both hold, since an even square is level $0$. So the $121$ is quoted as a number in the record's convention, at the tier the record declares, and not as the level set.
 :::
 
 ::: {.theorem #thm:direct-period-meets-minus-four title="the direct period image meets a $(-4)$-Heegner divisor"}
@@ -128,39 +120,32 @@ It is primitive: $v=2w$ with $w\in T_{\Co,b_\star}$ would give $w^2=-1$, and $T_
 So the period of $b_\star$ is orthogonal to a primitive class of square $-4$ of $T_{\Co,b_\star}$, that is, it lies on the corresponding $(-4)$-Heegner divisor of $T_\Co$; that divisor is not one of the root divisors of @thm:direct-period-misses-root-walls, which are the divisors of classes of square $-2$.
 :::
 
-::: {.remark title="what this fixes in the complement, and what it leaves"}
+::: {.remark #rmk:what-this-fixes-in-the-complement-and-what-it-leaves title="what this fixes in the complement, and what it leaves"}
 The image meets this $(-4)$-divisor, and by @thm:direct-period-misses-root-walls it meets no $(-2)$-divisor.
 So two readings of the first clause of @prob:autonomous-theorem are excluded: the complement being empty, and the complement being the whole negative arrangement.
 What stays open is which $(-4)$-divisors are met.
-This one is, its class being the trivial class of $A_{T_\Co}$, and the $121$ classes of @prob:B24, part 2 are recorded there as met by none; the two statements concern different classes and are compatible.
+This one is, its class being the trivial class of $A_{T_\Co}$, and the $121$ classes of @thm:B24, part 2 are recorded there as met by none; the two statements concern different classes and are compatible.
 Separating them class by class is the content of that record, and no part of it is decided here.
 :::
 
 **Clauses two and three are not established, so this problem is not settled, and this page claims no more than @tbl-status-ledger records.**
 What clause three has is a computation of the cusps and of one cusp lattice at all four of them — $I_{1,8}(2)$, at the four public representatives (`computations/reports/coble_671-four-cusps-run.txt`, which also states that the identification rests on the computed invariants and [@Nik80, Thm. 3.6.2] and not on a library call).
-What it owes is the four folded Coxeter diagrams, and with them the Type II and Type III strata at the labelled cusps, and that owes two inputs: the images $\Gamma_e\le\Orth(I_{1,8}(2))$ of the four stabilizers, which are a stabilizer computation in $R_{\gent}$ over the four representatives — the provider's own stabilizer families being labelled untrusted engine output, and the discriminant criterion being blocked by the lifting theory of [@Wal62], which is not among the sources at hand — and the relevance marking, without which "fan versus semifan" is not readable at a Coble cusp at all (@warn:coble-marking).
+The remaining cusp work is to transport the discriminant-class stabilizer criterion to the four published representatives and to determine the geometric relevance marking. The criterion itself is proved in @lem:cusp-image-is-the-stabilizer-of-a-class: the required lift can act as the identity on the $U(2)$ discriminant block, so no additional lifting theorem from [@Wal62] is needed (@rmk:the-lifting-theory-the-earlier-form-of-this-section-said-was-needed). The resulting integral stabilizer images and full chambers must be matched with the curves and stable contractions; the relevance marking is needed to read the fan-versus-semifan behavior at a Coble cusp (@warn:coble-marking).
 Clause two, the semitoroidal identification of the normalized KSBA closure, waits on the direct dlt and stable-model theorem of @sec-coble-dlt, marked open, and on those diagrams.
 
 ## Heegner comparison target {#sec-heegner-target}
 
 Let $\discriminant_\alpha$ be the $(-2)$-Heegner divisor in the degree-$2$ Enriques period quotient, defined using a fixed embedded root.
 
-::: {.problem #prob:comparison-theorem title="Target theorem B (comparison with the Enriques Heegner divisor)"}
-The direct Coble period quotient is canonically isomorphic to the normalization of $\discriminant_\alpha$.
-Under this isomorphism:
+::: {.problem #prob:comparison-theorem title="Target theorem B: the Enriques Heegner comparison"}
+Identify the actual direct degree-two period image with the corresponding geometric open locus in the normalization of the Enriques Heegner divisor $\discriminant_\alpha$. The full arithmetic normalization and the smooth geometric open are distinct (@lem:d2-degree-two-base). Prove all of the following comparisons on their specified domains.
 
-1. the direct and Heegner arithmetic groups agree;
+1. Identify the universal geometric monodromy group of the direct functor and compare it with the restricted Enriques stabilizer. The chamber-free arithmetic equality is @cor:four-groups-decided; the memberwise chamber-inclusive equality fails at the member of @thm:chamber-subscript-image. Determine the actual geometric consequence without changing either definition.
+2. Construct the maps to $\mathcal F_{\mathrm{En}}$, $\mathcal F_{\mathrm{En},2}$, $\mathcal F_{(2,2,0)}$ and $\mathcal F_4$ with their necessary added structure, and prove that the period diagram commutes.
+3. Prove that the direct projective construction and the Heegner specialization yield the compared geometric objects in families, on exactly the loci where this holds.
+4. Identify the direct integral cusps, their stabilizers and chambers with the corresponding Enriques and K3 data.
+5. Compare the actual relative stable divisor with the AEGS ramification divisor $R_Z$, including its extension and contraction in degeneration.
+6. Identify the normalization of the direct KSBA closure with the normalized Heegner closure in the AEGS compactification. Determine separately any stronger claim about the closure before normalization, boundary identifications or decorated-root separation.
 
-2. the period maps to $\mcf_{\mathrm{En}}$, $\mcf_{\mathrm{En},2}$, $\mcf_{(2,2,0)}$, and $\mcf_4$ commute;
-
-3. the direct projective construction agrees with the Heegner specialization;
-
-4. the direct cusps and Coxeter diagrams map to the corresponding Enriques and K3 data;
-
-5. the direct stable divisor agrees with the restriction of the AEGS ramification divisor $R_Z$; and
-
-6. the direct semitoroidal compactification is the normalization of the KSBA closure of the Heegner divisor inside the AEGS compactification.
+The arithmetic restriction theorem @thm:coble-semitoroidal-normalized-closure is an input to the sixth assertion. It is not a replacement for the family, divisor and stable-limit comparisons. Research#650 and #671 own this comparison with Target A.
 :::
-
-Target theorem B is the comparison theorem of @sec-central-problem.
-**Status, clause by clause, and it is a target theorem.** The first clause at its stated memberwise chamber reading is false: @qst:chamber-subscript-image gives an explicit obstruction at $b_\star$. The integral reflected label comparison is affirmative (@thm:reflected-pair-integral-gluing); the generic direct group and the chamber-free four-label image equal $\Gamma^{\mathrm{Hdg}}_{\Co,2}=\Gamma^{\mathrm{cong}}_{\Co,2}\intersect\Orth^+(T_\Co)$, but this does not establish the original chamber-inclusive equality.

@@ -7,100 +7,78 @@ This normalization process allows the descent of the ramification semifans from 
     title="{Normalization and Pullback Family}"
     #prop:normalization-pullback-family
 }
-Let $\nu: \normalize{B} \to B$ be the normalization of $B$.
-Then:
+Let $\nu: \normalize{B} \to B$ be the normalization of a reduced irreducible closed subvariety $B$ of the projective coarse stable-pair space. Then:
 
 - $\normalize{B}$ is a normal projective variety,
 
 - The morphism $\nu$ is finite, surjective, birational, and proper,
 
-- The pullback family $\nu^*(\mcz, \epsilon \mcr_Z)$ is a family of KSBA-stable Enriques pairs of degree two over the normal base $\normalize{B}$.
+- If an actual stable family $(\mcz,\epsilon\mcr_Z)$ has been constructed over $B$ as a morphism to the KSBA stack, its pullback along $\nu$ is a stable family over $\normalize{B}$.
 :::
 
 ::: {.proof}
-By construction, $B$ is a closed subvariety of the projective stack $\cpt{\fttz}$; thus, the integral closure is finite, and normality follows.
-The KSBA stability of fibers is preserved under finite base change, giving the desired family.
+Finiteness and birationality follow from Stacks Project, [Tag 0BXR](https://stacks.math.columbia.edu/tag/0BXR); a finite morphism to a projective variety is projective. The last assertion follows from base change of an actual object of the stable-pair stack. Neither the existence of such an object on the coarse base nor its universality follows from normalization.
 :::
 
-::: {.remark
-    title="{Mechanisms by which the Noether–Lefschetz locus can fail to be normal}"
-    #rmk:non-normality-nl-locus
-}
-Let $B \subset \mcm$ be a Noether–Lefschetz locus with compactification $\cpt{B} \subset \cpt{\mcm}$, and let $\Delta = \cpt{\mcm} \sm \mcm$ denote the boundary divisor.
-The examples exhibit the following three mechanisms:
+::: {.remark #rmk:non-normality-nl-locus title="What does not imply nonnormality of the Noether--Lefschetz locus"}
 
-- (1) There exist boundary divisors $D \subset \Delta$ such that the period map $\mathsf{P}: \mathcal{X} \to \mcm$ is not unramified over generic points of $D$; precisely, there exist points $x \in D$ for which the fiber $\mathsf{P}^{-1}(\mathsf{P}(x))$ contains multiple distinct analytic branches, so the local ring of $\cpt{B}$ at $x$ is not integrally closed.
-      For example, if $D$ corresponds to a boundary component where the monodromy is not trivial, analytic local neighborhoods of $\cpt{B}$ near $x$ may be modeled by $\Spec \CC[u,v]/(uv)$ modulo a nontrivial group action.
+Noninjectivity, ramification, nontransverse intersections of boundary divisors, and fixed points of a finite group do not imply nonnormality of the image. The finite map $\AA^1\to\AA^1$, $t\mapsto t^2$, has normal image. The curves $y=0$ and $y=x^2$ meet tangentially in the smooth affine plane, whose local ring is regular. The quotient of $\AA^2$ by simultaneous sign change has normal invariant ring $\CC[x^2,xy,y^2]$ despite its fixed point and quotient singularity.
 
-- (2) If irreducible components $D_i, D_j \subset \Delta$ meet in a locus that is not a normal crossing, the normalization separates the branches over it, so the fiber of $\normalize{\cpt{B}} \to \cpt{B}$ is nontrivial there. Normality of $\cpt B$ is not by itself contradicted by a non-snc intersection of divisors, so this mechanism produces non-normality only together with a branch count, as in (1).
-
-- (3) For monodromy representations $\rho: \pi_1(\mcm) \rightarrow \mathrm{Aut}(H^2_{\mathrm{prim}})$ with nontrivial global monodromy group $\Gamma$ acting on the vanishing cohomology parametrized by $B$, nontrivial identifications occur in the image $\cpt{\mathrm{Im}(B)} \subset \cpt{\mcm}$ along boundary strata, so that the normalization of $\cpt{B}$ is a finite ramified cover branched along these loci, and the structure sheaf is not normal at points over such identifications.
-
-Normalization addresses exactly these three: it separates the branches of (1), separates the crossing of (2), and quotients the identifications of (3).
+For the normalization $\nu$ of a reduced variety the question is whether $\OO_B\to\nu_*\OO_{B^\nu}$ is an isomorphism. In particular, distinct points over a point under a finite birational morphism with normal source do imply nonnormality there (Stacks Project, [Tag 035E, Lemma 29.55.8](https://stacks.math.columbia.edu/tag/035E)). An arbitrary period-map fibre with two points does not establish the hypotheses of that criterion.
 :::
 
-Let $\mathsf{P}: \fentwo \to \fttz$ denote the period map between the moduli stack of lattice-polarized K3 (or Enriques) surfaces and its image in the period domain, extended to suitable toroidal or semi-toric compactifications $\cpt{\fentwo} \to \cpt{\fttz}$ as established in @AEGS25. Both source and target are Deligne–Mumford stacks, locally of finite type over $\CC$.
+::: {.proposition #prop:500-descent-semitor-2 title="Normalization of a finite quotient and the branch-gluing obstruction"}
 
-::: {.proposition}
-The non-normality of the scheme-theoretic image of $\cpt{\fentwo} \to \cpt{\fttz}$ (and in particular for the closures of Noether–Lefschetz loci) along the boundary $\Delta = \cpt{\fttz} \sm \fttz$ is a consequence of failures of separatedness and unramifiedness of the period map at points of $\Delta$, due to three mechanisms: (1) failure of injectivity of the period map at the boundary, (2) non-transversality of the intersection of irreducible components of $\Delta$, and (3) identifications arising from monodromy action.
-:::
-
-::: {.proof}
-1. **Failure of injectivity over boundary divisors.**
-   
-   Let $x \in D \subset \Delta$ be a point lying on a boundary divisor.
-   Consider the local behavior of $\cpt{\fentwo}$ and the period map over a small analytic neighborhood $U$ of $x$.
-   The period map may send distinct limit points in $\cpt{\fentwo}$ (corresponding to non-isomorphic degenerations with the same mixed Hodge structure or period data) to the same point in $\cpt{\fttz}$, particularly when the monodromy representation around $D$ is nontrivial.
-   Formally, there exist $y_1, y_2 \in \cpt{\fentwo}$ with $\mathsf{P}(y_1) = \mathsf{P}(y_2) = x$ but which are not identified scheme-theoretically in $\cpt{\fentwo}$.
-   The completed local ring $\widehat{\mathcal{O}}_{\cpt{\fentwo},y_1} \times \widehat{\mathcal{O}}_{\cpt{\fentwo},y_2}$ then maps finitely (and possibly not surjectively) into $\widehat{\mathcal{O}}_{\cpt{\fttz},x}$, so the scheme-theoretic image is not normal at $x$: it has multiple analytic branches glued via the period map, and integral closure introduces a normalization that separates these branches.
-
-2. **Non-transversality of boundary divisor intersections.**
-   
-   Suppose $x \in D_1 \intersect D_2$, where $D_1, D_2 \subset \Delta$ are distinct irreducible components and their intersection is non-transverse.
-   Locally, the structure of $\cpt{\fttz}$ near $x$ is modeled as $\operatorname{Spec} \CC[[u,v]]/(uv)$ or, for higher codimension intersections, as the vanishing locus of a product of local coordinates.
-   If $\cpt{\fentwo}$ maps into $\cpt{\fttz}$ so that the scheme-theoretic fiber above $x$ is reducible or singular, then the local ring at $x$ fails Serre's condition $(R_1)$ or $(S_2)$ for normality, as integral closure may add missing functions or resolve multiple components.
-   The normalization then corresponds to separating these intersection branches, producing a cover ramified along $D_1 \intersect D_2$.
-
-3. **Monodromy identifications and stack-theoretic quotients.**
-   
-   The global monodromy group $\Gamma \leq \mathrm{O}(L)$ acts on the boundary components and may have nontrivial stabilizer orbits in the boundary.
-   This manifests locally as a finite group action (coming from automorphisms in the degenerating family or stacky structure in the moduli) on the germ $U$ of $\cpt{\fttz}$: the scheme-theoretic image is modeled by the quotient $U/G$, where $G$ is a subgroup of $\Gamma$.
-   The resulting singularities are quotient singularities, and the local ring of invariants is not integrally closed unless the action is free.
-   Thus, normalization corresponds to passing to the cover $U$ before forming the quotient, and non-normality reflects the presence of ramification or fixed points for the group action.
-
-Each of these three mechanisms can be realized concretely in families of degenerating lattice-polarized K3 or Enriques surfaces (see [@AEGS25, §6], for explicit models).
-In each case, non-normality of the scheme-theoretic image of the period map along the boundary is a direct consequence of the existence of multiple branches, nontransverse intersections, or stacky (ramified) structure resulting from monodromy.
-The normalization resolves the non-normal behavior, yielding a finite (possibly ramified) cover of the image.
-:::
-
-::: {.theorem
-    title="{Universal Family and Moduli Classification}"
-    #thm:universal-family-moduli
-}
-The pulled-back family
-
-\begin{align*}
-(\mcz^\nu, \epsilon \mcr_Z^\nu) := \nu^*(\mcz, \epsilon \mcr_Z) \to \normalize{B}
-.\end{align*}
-
-has the following properties:
-
-- Every fiber is a KSBA-stable Enriques pair of degree two,
-
-- The family is universal among stable families over normal bases mapping to $\cpt{\fentwo}$,
-
-- There exists a canonical classifying morphism $\phi: \normalize{B} \to \cpt{\fentwo}$ compatible with the moduli functor.
+Let $R$ be a reduced finitely generated $\CC$-algebra on which a finite group $G$ acts, and let $\widetilde R$ be its normalization in its total quotient ring. Then
+$$
+\operatorname{Nor}(R^G)=\widetilde R^G.
+$$
+If an affine finite quotient chart has finitely generated complex ambient ring $A$ with $G$-action and the inverse image of the locus is the reduced union of distinct translates $Y_i=V(I_i)$ of a normal irreducible branch $Y_0$, put $H=\operatorname{Stab}_G(Y_0)$ and $R=A/\bigcap_i I_i$. The image has ring $R^G$ and its normalization has ring
+$$
+\left(\prod_i A/I_i\right)^G\cong(A/I_0)^H.
+$$
+The image is normal if and only if
+$$
+\left(\left(\prod_i A/I_i\right)/R\right)^G=0.
+$$
 :::
 
 ::: {.proof}
-Stability is preserved by finite base change.
-The normalization $\normalize{B}$ is initial among all normalizations, so universality follows for any family over a normal base mapping to $B$.
-Existence of the classifying morphism is a consequence of functoriality and the representability of KSBA moduli stacks.
+
+Normalization of a reduced finite-type algebra over a field is finite (Stacks Project, [Tag 0BXR](https://stacks.math.columbia.edu/tag/0BXR)). The action of $G$ extends to $\widetilde R$. The inclusion $R^G\subset R$ is finite: adjoin the coefficients of the orbit polynomials of a finite set of algebra generators to obtain a Noetherian subalgebra of $R^G$ over which $R$ is finite. In particular $R^G$ is Noetherian, and $\widetilde R^G$ is finite over $R^G$. It is normal: $\widetilde R$ is a product of normal domains, $G$ permutes the factors, and the invariants on an orbit of factors identify with invariants of one normal domain under its stabilizer. For a normal domain $D$, an element of the fraction field of $D^G$ integral over $D^G$ belongs to $D$ by integrality and is invariant, hence lies in $D^G$.
+
+Choose a nonzerodivisor $c\in R$ clearing denominators of a finite set of generators of $\widetilde R$ over $R$ and put $d=\prod_{g\in G}g(c)$. Then $d$ is an invariant nonzerodivisor and $R[1/d]=\widetilde R[1/d]$. Localization at $d$ commutes with taking invariants. These opens are dense on every component, so the finite map with normal source is birational and is the normalization.
+
+For the branch model, the contraction of $I_0$ to $A^G$ equals that of $\bigcap_i I_i$, since invariant elements belong to all the translates if they belong to one. Taking invariants commutes with the quotient by the invariant ideal by averaging in characteristic zero. The distinct translates are the irreducible components and their rings are normal, so $\widetilde R=\prod_i A/I_i$. The preceding normalization theorem and the exactness of invariants prove the formula and criterion.
+:::
+
+::: {.question #qst:enriques-nl-closure-normality title="The local rings and conductor of the unnormalized Enriques Noether--Lefschetz closure"}
+
+For the actual reduced closure $B$ of the degree-two Enriques image in the coarse compactified K3 pair space in [@AEGS25, Lem. 2.8 and proof of Thm. 5.9, printed pp. 587, 611--612], determine the nonnormal locus and conductor of its finite normalization map. At each boundary stratum identify its local rings, and, where a finite quotient chart as in @prop:500-descent-semitor-2 exists, identify the normal branches, their scheme-theoretic intersections and the action of the stabilizers on their gluing module. Establish that the proposed charts apply to the actual locus, or compute the conductor by another method.
+
+For two normal branches exchanged by an involution, the cokernel of $A/(I_1\cap I_2)\to A/I_1\oplus A/I_2$ is $A/(I_1+I_2)$, by the difference map. The induced action on that cokernel is minus the action of the involution on the intersection ring. Thus the obstruction is the anti-invariant part of the intersection ring. Exchanging $x,y$ in $\CC[x,y]/(xy)$ gives normal invariants $\CC[x+y]$; exchanging $x,y$ and negating $z$ in $\CC[x,y,z]/(xy)$ gives nonnormal invariants because the intersection ring $\CC[z]$ has nonzero anti-invariants. These are tests of the criterion, not charts asserted for $B$.
+
+This question (research#869) is stronger than the normalized compactification theorem. It identifies possible losses of branch information before normalization. The published normalized theorem does not require the assertion that $B$ is nonnormal at any particular point. The distinct Coble Heegner closure is addressed in @cor:coble-polarized-semitoroidal-closures.
+:::
+
+::: {.theorem #thm:universal-family-moduli title="Classifying map from an actual stable family"}
+
+If an actual family of stable Enriques pairs has been constructed over $B^\nu$ as a morphism to the KSBA stack, it induces the corresponding classifying morphism $\phi:B^\nu\to\cpt{\fentwo}$ to the coarse stable-pair closure, provided its general member is in $\fentwo$ and $B^\nu$ is reduced and irreducible.
+:::
+
+::: {.proof}
+
+Compose the morphism to the stable-pair stack with the coarse moduli map. Its image lies in the closure of $\fentwo$ since the generic image lies there; on a reduced source the morphism factors through the reduced closed locus. This does not establish a universal family over a coarse moduli space.
+:::
+
+::: {.question #qst:enriques-nl-classifying-descent title="Descent of the classifying family from the stack to the normalized coarse closure"}
+
+Make the family construction of [@AEGS25, proof of Thm. 5.9, printed p. 612] precise on the normalization of the relevant stack closure, retaining the involution and its extension, and identify the induced classifying morphism on the coarse normalization $B^\nu$. Determine separately whether a family actually descends to $B^\nu$, with which inertia and descent data; a coarse-space family is not required merely to have the induced coarse morphism. The normalization universal property concerns dominant morphisms from normal schemes, not arbitrary moduli families over normal bases, and cannot imply the original universal-family assertion. This is the unresolved stack/descent question of research#710 and the input to the finiteness argument in research#709; it is not the normality question in @qst:enriques-nl-closure-normality.
 :::
 
 @thm:semifan-restriction gives the cone statement. At cusp $2$ of $\fentwo$, @thm:coble-restricted-semifan checks all its mirror hypotheses and identifies the restricted generalized Coxeter semifan, including the inherited marking. The restricted facet is a fundamental chamber of the full group $W^{(2,4)}(\bar S)$.
 
-The identification of $\normalize{B}$ with the associated semitoroidal compactification is a separate statement; it is @prob:restricted-semifan.
+For this $B$, @prop:normalized-nl-closure-semitoroidal supplies the semitoroidal compactification induced by the ramification semifan, and @thm:classifying-map-isomorphism identifies the resulting space with the normalization of the Enriques KSBA compactification. The Coble restriction @cor:coble-polarized-semitoroidal-closures instead concerns $W_\Delta$ and $\bar\Delta$, not this Noether--Lefschetz closure $B$, and is not substituted for it. The separate residual stable-pair constancy at a Coble Heegner divisor is @prob:restricted-semifan.
 
 ::: {.construction
     title="{Folded Semifans and Complete Boundary Stratification}"

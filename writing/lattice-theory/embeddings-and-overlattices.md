@@ -10,7 +10,7 @@ Throughout, $S$, $T$, and $L$ denote nondegenerate integral lattices. The notati
 Let $\iota\colon S\injects L$ be a morphism of lattices, let
 $\iota_\QQ\colon S_\QQ\injects L_\QQ$ be its base change (@def:module-base-change) along $\ZZ\to\QQ$, and let
 $j_L\colon L\to L_\QQ$ be the canonical map.
-The **saturation** of $\iota$ is the pullback (@def:pullback-square) in $\ZZ\text{-}\mathbf{Mod}$
+The *saturation* of $\iota$ is the pullback (@def:pullback-square) in $\ZZ\text{-}\mathbf{Mod}$
 
 \begin{tikzcd}
 \Sat_L(\iota) \arrow[r] \arrow[d] & S_\QQ \arrow[d,"\iota_\QQ"] \\
@@ -19,7 +19,7 @@ L \arrow[r,"j_L"'] & L_\QQ
 
 The maps $S\to S_\QQ$ and $\iota\colon S\to L$ induce a canonical morphism
 $S\to\Sat_L(\iota)$.
-The embedding $\iota$ is **saturated** when this morphism is an isomorphism (@def:isomorphism-of-objects).
+The embedding $\iota$ is *saturated* when this morphism is an isomorphism (@def:isomorphism-of-objects).
 :::
 
 ::: {.proposition #prop:primitive-characterization title="Characterization of primitive embeddings"}
@@ -31,7 +31,7 @@ $$
 be its cokernel (@def:kernel-cokernel) sequence.
 The following conditions are equivalent.
 
-1. $Q_\iota$ is torsion-free (@def:module-subcategories).
+1. $Q_\iota$ is torsion-free (@def:free-module).
 
 2. The canonical comparison $S\to\Sat_L(\iota)$ of @def:saturation is an isomorphism (@def:isomorphism-of-objects).
 
@@ -95,7 +95,7 @@ M_1 \arrow[rr,"\varphi"'] && M_2
 
 commutes.
 
-For a fixed target (@def:globular-boundary) $L$, write
+For a fixed target (@def:codomain-of-a-map) $L$, write
 $\Emb(S,L)\definedas\operatorname{PrimEmb}(S,L)$ for the set of primitive embedding morphisms.
 Postcomposition by $\Orth(L)$ gives the fixed-target isomorphism (@def:isomorphism-of-objects) classes
 $\Orth(L)\backslash\Emb(S,L)$.
@@ -112,7 +112,7 @@ $\Orth(S)$-action.
 
 ::: {.definition #def:overlattice title="Overlattices and their discriminant subobjects" defines="overlattice; $H_\iota$"}
 
-An **overlattice** of a lattice $S$ is a lattice morphism
+An *overlattice* of a lattice $S$ is a lattice morphism
 $\iota\colon S\injects L$ whose cokernel (@def:kernel-cokernel) $H_\iota$ is finite length, with exact (@def:exact-complex) sequence
 $$
 0\too S\xrightarrow{\iota}L\xrightarrow{c_\iota}H_\iota\too0.
@@ -121,13 +121,13 @@ Since $\iota_\QQ\colon S_\QQ\isoto L_\QQ$, its inverse induces
 $\lambda_\iota\colon L\injects S^\#$ with $\lambda_\iota\circ\iota=\iota_S$.
 Functoriality of the bilinear cokernel gives
 $\bar{\lambda}_\iota\colon(H_\iota,0)\injects A_S$.
-If $S$ is even (@def:form-axioms), $L$ is even exactly when this refines to
+If $S$ is even (@def:even-bilinear-form), $L$ is even exactly when this refines to
 $\bar{\lambda}_{\iota,q}\colon(H_\iota,0)\injects A_{S,q}$.
 :::
 
 ::: {.theorem #thm:nikulin-gluing title="Nikulin's gluing correspondence"}
 
-Let $S$ be an even (@def:form-axioms) lattice.
+Let $S$ be an even (@def:even-lattice) lattice.
 Let $\operatorname{Over}^{\mathrm{ev}}(S)$ be the poset (@def:preorder-category) of even overlattice (@def:overlattice) morphisms $S\injects L$, ordered by morphisms over $S$.
 Let $\operatorname{IsoSub}(A_{S,q})$ be the poset of isotropic (@def:orthogonal-complement) quadratic subobjects (@def:subobject-relation)
 $h_q\colon(H,0)\injects A_{S,q}$, ordered by factorization.
@@ -219,7 +219,7 @@ Equivariance under $\Orth(S)$ follows from functoriality of $S\mapsto(S^\#,A_S,q
 
 ::: {.construction #cons:embedding-gluing-data title="Gluing data of a primitive embedding" defines="gluing data; $h_{S,q}$; $h_{T,q}$; $\gamma_q$"}
 
-Let $\iota_S\colon S\injects L$ be a primitive embedding (@def:primitive-embedding) of even (@def:form-axioms) lattices with $L$ even, and let
+Let $\iota_S\colon S\injects L$ be a primitive embedding (@def:primitive-embedding) of even (@def:even-bilinear-form) lattices with $L$ even, and let
 $\iota_T\colon T\injects L$ represent its orthogonal complement.
 Then $j\definedas\iota_S\perp\iota_T\colon S\perp T\injects L$ is an even overlattice (@def:overlattice), with cokernel (@def:kernel-cokernel) sequence
 $$
@@ -282,12 +282,27 @@ In a scissors construction based on squares, which squares are admissible, what 
 
 ## Jordan constituents and higher Grothendieck–Witt groups {#sec-jordan-higher-gw}
 
-::: {.notation #not:jordan-scales title="Scales in a Jordan decomposition"}
+::: {.notation #not:jordan-scales defines="Jordan scale; J(L)" title="Scales in a Jordan decomposition"}
 Write a Jordan decomposition of a nondegenerate integral symmetric lattice over $\ZZ_3$ as
 $$
 L\simeq\mathop{\perp}_{a\geq0} U_a(3^a).
 $$
 Here $U_a$ is unimodular (@def:unimodular), its pairing is multiplied by $3^a$, and only finitely many constituents have positive rank [@OM00, §91C]. Write $J(L)=\sum_a[U_a]t^a$ in the polynomial semiring over the isometry classes of unimodular $\ZZ_3$-lattices, with orthogonal sum and tensor product as the coefficient operations. The non-dyadic isometry criterion identifies the summands up to isometry at each scale [@OM00, Thm. 92:2].
+:::
+
+::: {.example #ex:dyadic-jordan-symbol-isometry title="Local isometry and noncanonical Jordan constituents at $2$"}
+The integral Gram matrices $A=\operatorname{diag}(1,2)$ and
+$B=\operatorname{diag}(3,6)$ define isometric lattices over $\ZZ_2$,
+although their displayed diagonal Jordan constituents have different unit
+coefficients. The explicit change of basis is
+$$
+M=\begin{pmatrix}1&-2\\1&1\end{pmatrix},
+\qquad M^{\mathsf T}AM=B,
+\qquad \det(M)=3\in\ZZ_2^\times.
+$$
+Thus equality of the raw constituent coefficient lists is not a necessary
+condition for dyadic local isometry. This witness comes from the original
+[local-isometry canonicalization specification](https://github.com/dzackgarza/research/blob/889f214f54198fb4e46fce69be1d80a84b062230/computations/scripts/lattice-research/specs/tests/test_local_isometry_canonicalization.py).
 :::
 
 ::: {.question #qst:jordan-higher-gw title="What does Jordan decomposition over $\ZZ_3$ give in higher Grothendieck–Witt theory for non-unimodular forms?"}
@@ -296,7 +311,7 @@ Which spectrum for nondegenerate integral symmetric forms realizes the constitue
 
 ## Gluing integral forms over the finite adèles
 
-::: {.construction #cons:adelic-gluing-genus title="Adelic gluing in a fixed genus"}
+::: {.construction #cons:adelic-gluing-genus defines="adelic gluing" title="Adelic gluing in a fixed genus"}
 
 Let $R=\mathcal O_K$ be the ring of integers of a number field. Write $\widehat R=\prod_{v\nmid\infty}R_v$ for the product of its completed local rings, and $\mathbb A_{K,f}=\prod'_{v\nmid\infty}K_v$ for the restricted product with respect to $R_v$. The square of inclusions
 
@@ -317,7 +332,7 @@ G(K)\backslash G(\mathbb A_{K,f})/\Orth(\widehat L),
 \qquad
 \Orth(L_g)=G(K)\cap g\Orth(\widehat L)g^{-1}.
 $$
-Their number is the class number. When the stabilizers are finite, their reciprocal orders sum to the mass (@def:mass). For instance $E_8^{\perp2}$ and $D_{16}^+$ are different global classes with the same local isometry types (@ex:rank16-genus-spinor-partition).
+These double cosets describe precisely the classes of @def:genus whose fraction-field pairing is isometric to $V$: the converse follows by identifying the rational spaces, using the local integral isometries at the finitely many places where the lattices differ, and using the identity elsewhere. For nonsingular symmetric pairings the local isometries at all places imply the rational isometry by Hasse--Minkowski, as in @def:spinor-genus-partition, so in that case their number is the class number. When this class set is finite and its stabilizers are finite, their reciprocal orders sum to the mass (@def:mass). For instance $E_8^{\perp2}$ and $D_{16}^+$ are different global classes with the same local isometry types (@ex:rank16-genus-spinor-partition).
 :::
 
 ::: {.question #qst:adelic-descent-nonunimodular-forms title="Does adelic gluing extend to a spectrum for non-unimodular forms?"}
@@ -347,9 +362,53 @@ Unimodularity of $L$ gives an isometry $A_{S,q}\isoto A_{T,q}(-1)$.
 The signature (@def:signature) of $T$ together with $A_{T,q}$ is therefore fixed, so $T$ belongs to a fixed genus; that genus contains finitely many integral isometry classes.
 
 For each such $T$, the set $\operatorname{Iso}\qty{A_{S,q},A_{T,q}(-1)}$ is finite because the discriminant modules $A_S^\sharp$ and $A_T^\sharp$ have finite cardinality.
-Nikulin's equivalence relation (@def:equivalence-relation) on these gluing data (@cons:embedding-gluing-data) is induced by isometries of the target (@def:globular-boundary) and complement [@Nik80, Prop. 1.15.1].
+Nikulin's equivalence relation (@def:equivalence-relation) on these gluing data (@cons:embedding-gluing-data) is induced by isometries of the target (@def:codomain-of-a-map) and complement [@Nik80, Prop. 1.15.1].
 Hence only finitely many $\Orth(L)$-orbits of primitive embeddings (@def:primitive-embedding) occur.
 :::
+
+::: {.proposition #prop:fixed-norm-orbit-finiteness title="Finiteness of fixed-square vector orbits"}
+
+Let $L$ be a nondegenerate integral lattice and let $n\in\bZ$.
+There are finitely many $\Orth(L)$-orbits of primitive vectors of square $n$.
+If $n\ne0$, there are also finitely many orbits of all vectors of square $n$.
+If $L$ contains a nonzero isotropic vector, the set of all vectors of square zero has infinitely many orbits.
+:::
+
+::: {.proof}
+
+Use the classical finiteness of integral isometry classes of nondegenerate forms of fixed rank and determinant (for example, *Quantitative Reduction Theory and Unlikely Intersections*, IMRN 2022, [Lemma 2.4](https://academic.oup.com/imrn/article/2022/20/16138/6322312)). The determinant of a rank-zero lattice is taken to be one.
+
+First suppose $v$ is primitive and $v^2=n\ne0$. Write $d>0$ for the positive generator of $(v,L)$ and set $K=v^{\perp_L}$. The homomorphism $(v,-)/d\colon L\to\bZ$ is onto, has kernel $K$, and maps $\bZ v$ onto $(n/d)\bZ$. Therefore
+$$
+[L:\bZ v\perp K]=|n|/d,\qquad
+|\det K|=\frac{|n|}{d^2}|\det L|.
+$$
+The number of possible $d$ is finite since $d\mid n$. For each $d$ the rank and absolute determinant of $K$ are fixed, so there are finitely many possibilities for its isometry class. Fix one representative $K$ and a generator $e$ of the rank-one lattice $[n]$ of square $n$. Every such marked pair $(L,v)$ arises from an integral overlattice of $M=\bZ e\perp K$ inside $M^\vee$, with $v$ identified with $e$. There are finitely many intermediate lattices since $M^\vee/M$ is finite. Equal intermediate lattices give isometric marked pairs, hence one $\Orth(L)$-orbit when the underlying lattice is $L$.
+
+Now suppose $v$ is primitive and isotropic. The class of $v/d$ in $L^\vee/L$ has order $d$, by primitivity, so $d\mid|\det L|$. Choose $w\in L$ with $(v,w)=d$. The map $(v,-)/d$ exhibits $L=v^\perp\oplus\bZ w$ as abelian groups. The quotient $K=v^\perp/\bZ v$ is free (because $v$ is primitive) and nondegenerate: over $\bQ$, the radical of $v^\perp$ is precisely $\bQ v$. Lifting a basis of $K$ gives an integral basis of $L$ together with $v,w$. In this ordered basis the Gram matrix is
+$$
+\begin{pmatrix}
+0&0&d\\
+0&G_K&b\\
+d&b^\mathsf{T}&c
+\end{pmatrix},
+\qquad
+\det L=-d^2\det K.
+$$
+Again there are finitely many $d$ and possible isometry classes of $K$. Choose one basis for each class. Adding multiples of $v$ to its lifted basis vectors changes the entries of $b$ by arbitrary multiples of $d$ without changing $G_K$; replacing $w$ by $w+kv$ changes $c$ by $2kd$ and leaves $b$ unchanged. Thus all marked Gram matrices have representatives with $0\le b_i<d$ and $0\le c<2d$. There are only finitely many such matrices. Equality of two marked Gram matrices gives an integral isometry mapping their first basis vector to the other, proving the primitive assertion.
+
+For nonzero square $n$, each nonprimitive vector is $m v$ with $v$ primitive and $m>0$ satisfying $m^2\mid n$. This is a finite union of images of finite primitive orbit sets. For square zero, choose any nonzero primitive isotropic $v$; the multiples $mv$ for positive integers $m$ have distinct contents in the underlying free abelian group, which are invariant under every integral automorphism. They are therefore in distinct orbits.
+:::
+
+The last assertion is essential when interpreting representation-counting
+results. Ratcliffe–Tschantz, [@RT97],
+counts nonzero-square representations in a Euclidean ball. Lauret,
+[@Lau13], treats a fixed negative
+value for forms of signature $(n,1)$. Gorodnik–Nevo,
+[@GN09], concerns
+quantitative counting in lattice orbits under stated regularity and
+ergodic hypotheses. None of these assertions, as stated, removes the
+primitive restriction at square zero.
 
 ::: {.proposition #prop:scaled-discriminant-ses title="Bilinear discriminant form of a scaled lattice"}
 

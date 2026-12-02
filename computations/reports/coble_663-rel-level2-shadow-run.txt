@@ -1,3 +1,26 @@
+CURRENT CORRECTION — the transcript below is historical output.
+
+The valid recorded calculation uses 1024 necessary parity candidates and obtains
+a 56-dimensional candidate span. It does not compute the actual root-shadow span.
+Actual roots give 496 residues and a 55-dimensional span, proved in
+prop:level-two-shadow-consistent-with-both-answers.
+
+The historical "eps" is sigma_U, minus identity on U(2), not the book's
+positive-plane epsilon. sigma_U is outside W by positive-plane orientation and
+its shadow is outside the actual 55-dimensional span. Its inclusion in the
+larger candidate span does not show that the actual shadow contains it.
+
+The historical iota-not-in-W assertion and coarse-space splitting argument are
+false. Integral membership of iota=-id_T, delta_E8, epsilon_prime and the book's
+positive-plane epsilon is proved by thm:coble-block-sign-in-w; (REL) is settled
+by cor:coble-rel-section. The historical claim that this query still requires a
+higher-level computation is superseded. The script's declarations now state
+these distinctions. The numerical transcript is preserved, not represented as
+a new execution.
+
+HISTORICAL OUTPUT — the superseded assertions below are not current conclusions
+=============================================================================
+
 T_Co det: -2048  B det: -1
 classes whose beta-square is -2 mod 4: 1024
 dimension of the span of the h(s_v): 56

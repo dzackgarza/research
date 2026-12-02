@@ -17,6 +17,8 @@ $$
 
 :::
 
+The geometric lattice $S_\Co$ and its complement $T_\Co$ occur on the explicit double plane of @ex:explicit-ten-nodal-sextic, with a basis of $S_\Co$ supplied by the eleven geometric pullbacks.
+
 ::: {.lemma #lem:primitive_embedding_eta}
 
 Writing
@@ -114,40 +116,95 @@ The map on quotients has a holomorphic lift, namely the given inclusion of domai
 
 ## The groups of the Coble lattice
 
-::: {.definition #def:gamma-co-groups title="The groups of the Coble lattice" defines="$\delta$; $\Gamma_\En$; $\Gamma^K_\En$; $\gent$; $\Gamma_\Co$; $\fco$; $\Gamma^{\mathrm{un}}_\Co$; $F^{\mathrm{un}}_\Co$; $\widetilde\Orth^+(T_\Co)$; $R_\Gamma$; $\Gamma_{\Co,2}$; $F_{\Co,2}$"}
-$T_\Co$ is the lattice $N$ of [@DK13, (3.6)], $N = \generators{2}\oplus E(2)$ with $E(2) = U(2)\oplus E_8(2)$; in the notation of @lem:primitive_embedding_eta it is $\generators{h}\oplus E_{10}(2)$. Let $\delta\definedas\tilde e-\tilde f$, a $(-2)$-vector of $T_\En$ with $\delta^{\perp T_\En} = \eta(T_\Co)$; then $T_\En = (T_\Co\perp\ZZ\delta)_H$ is the overlattice glued along $H = \generators{(h/2,\,\delta/2)}$ (@lem:primitive_embedding_eta, @def:gluing-datum-of-a-pair).
+::: {.definition #def:gamma-co-groups title="Arithmetic and universal monodromy groups" defines="$\delta$; $\Gamma_\En$; $\Gamma^K_\En$; $\gent$; $\Gamma_\Co$; $\fco$; $\Gamma^{\mathrm{un}}_\Co$; $F^{\mathrm{un}}_\Co$; $\widetilde\Orth^+(T_\Co)$; $R_\Gamma$; $\Gamma_{\Co,2}$; $F_{\Co,2}$"}
 
-Three groups act on $\bD(T_\En)$: the stable group $\Gamma_\En\definedas\widetilde\Orth^+(T_\En) = \Orth^+(T_\En)\intersect\discriminantkernel{T_\En}$; the group $\Gamma^K_\En\definedas\Orth(T_\En)$, which is the group that [@AEGS25, Def. 2.6] writes $\Gamma_\En$; and $\gent = \rho^{-1}(M)$, with $M$ the summand-preserving subgroup of $\Orth(A_{T_\En},q)$ [@AEGS25, Def. 2.6; @Ste91, Prop. 2.7].
+Use $T_\Co=\generators{h}\perp E_{10}(2)$ and $T_\En=U\perp E_{10}(2)$ from @lem:primitive_embedding_eta. Put $\delta=\tilde e-\tilde f$, so $\delta^{\perp T_\En}=\eta(T_\Co)$ and
+$T_\En=(T_\Co\perp\ZZ\delta)_H$ with
+$H=\generators{(h/2,\delta/2)}$.
+For either lattice $T$, let $\Omega_T$ be the full type-IV domain and $D_T^+=\bD(T)$ the chosen component. The group $\Orth^+(T)$ is its stabilizer in $\Orth(T)$; $\widetilde\Orth(T)=\ker(\Orth(T)\to\Orth(q_T))$, and
+$\widetilde\Orth^+(T)=\widetilde\Orth(T)\cap\Orth^+(T)$.
 
-1. $\Gamma_\Co\leq\Orth(T_\Co)$ is the monodromy group of the variation of Hodge structure on the universal family over the moduli stack $\mcM_\Co$ of Coble surfaces (@def:coble-moduli-functor, @lem:coble-moduli-functor-stack): the image of the monodromy representation (@def:transport-and-monodromy) of the local system of lattices with fibre $T_\Co$ (@def:local-system-of-lattices) of that variation under $\pi_1(\mcM_\Co)$. A monodromy group is a property of the VHS on the universal family over the stack; it is not the monodromy of a chosen family, and no chosen family replaces it. A parameter space $B'$ carrying a family, with its map to $\mcM_\Co$, pulls the system back, and the monodromy of the pulled-back system is the image of $\pi_1(B')$ under the composite (@lem:coble-family-base-change); that image equals $\Gamma_\Co$ precisely when the composite has full image; surjectivity on the fundamental group is sufficient but not necessary. The presentation used for the computations of this section is @def:coble-family-unpolarized: its labelled base $B$ carries the family and the local system of @lem:d2-unpolarised-family and @lem:d2-local-system, over which the eleven classes are global sections (@lem:d2-local-system(2)); write
-$$\Gamma_\Co(B)\definedas\rho\qty{\pi_1(B,s)}$$
-for the monodromy of that presentation, and $\Gamma_\Co(\bar B)$ for that of the unlabelled base, which carries the same family and a larger group, base 1. being a coarse space with no family (@lem:d2-local-system(4), @rmk:d2-what-is-open(1)). The two groups are compared by the map $\pi_1(B)\to\pi_1(\mcM_\Co)$ induced by the presentation, and they have distinct images by @thm:gamma-co-is-the-stack-monodromy and @thm:gamma-co-is-stable. Put $\fco\definedas\bD(T_\Co)/\Gamma_\Co$.
-2. $\Gamma^{\mathrm{un}}_\Co\definedas\Orth(T_\Co)$, with $F^{\mathrm{un}}_\Co\definedas\bD(T_\Co)/\Orth(T_\Co)$: the moduli space $M_\Co$ of Coble surfaces is isomorphic to an open subset of $\bD(N)/\Orth(N)$ [@DK13, Prop. 3.2].
-3. The stable group
+The Enriques arithmetic groups used here are
 $$
-\widetilde\Orth^+(T_\Co) = \Orth^+(T_\Co)\intersect\ker\bar\rho,
+\Gamma_\En=\widetilde\Orth^+(T_\En),\qquad
+\Gamma^K_\En=\Orth(T_\En),\qquad
+\gent=\rho_{T_\En}^{-1}\bigl(\Orth(q_{U(2)})\times\Orth(q_{E_8(2)})\bigr),
 $$
-$\bar\rho$ being the discriminant representation (@def:discriminant-rep) of $T_\Co$ and $\ker\bar\rho$ the group $\ker\bigl(\Orth(L)\to\Orth(A_L)\bigr)$ of [@DK13, (2.1)].
-4. For $\Gamma$ one of $\Gamma_\En$, $\Gamma^K_\En$, $\gent$, the restricted stabilizer (@def:group-orbit)
-$$
-R_\Gamma\definedas \text{the image of } \Stab_{\Gamma}(\delta) \text{ in } \Orth(\delta^{\perp T_\En}) = \Orth(T_\Co).
-$$
-5. $\Gamma_{\Co,2}\leq\Orth(T_\Co)$ is the monodromy group of the VHS of the universal classical numerical degree-$2$ Coble stack $\mcM_{\Co,2}$ of @thm:coble-chamber-stack-presentations(2): the image of the monodromy representation (@def:transport-and-monodromy) of the local system of lattices with fibre $T_\Co$ (@def:local-system-of-lattices) of the family of Coble surfaces carrying a degree-$2$ numerical polarization (@def:coble-polarization-classes); the family, with its objects, its base and its period map, is @def:coble-family-degree-two. It is defined from the universal stack and equals $R_{\gent}\cap\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy; this does not identify the stack with the period quotient stack. Put $F_{\Co,2}\definedas\bD(T_\Co)/\Gamma_{\Co,2}$.
+where the two factors preserve the displayed discriminant summands of $T_\En$. The first notation is the book's stable-group convention. The second is the group denoted $\Gamma_\En$ in [@AEGS25, Definition 2.6]; the third is that source's degree-two group, with its description in [@Ste91, Proposition 2.7]. On a single period component their acting groups are $\Gamma_\En$, $\Orth^+(T_\En)$ and $\gent^+=\gent\cap\Orth^+(T_\En)$, respectively.
 
-A statement about a quotient of $\bD(T_\Co)$ names the group it uses; in particular every count of cusps names its group.
+1. Let $p:\mathcal X\to\mathcal K^{\mathrm{an}}$ be the universal K3 family of @def:coble-moduli-functor, with its universal deck involution $\iota$. Set
+   $$
+   \bT=\ker\bigl(\iota^*+\id:R^2p_*\underline{\ZZ}\to R^2p_*\underline{\ZZ}\bigr).
+   $$
+   Choose a base object and an isometry of its stalk with $T_\Co$ carrying its period into $D_{T_\Co}^+$. The universal geometric group is
+   $$
+   \Gamma_\Co=\operatorname{im}\bigl(\pi_1(\mathcal K^{\mathrm{an}})
+   \longrightarrow\Orth(T_\Co)\bigr).
+   $$
+   A change of base marking conjugates this subgroup. For a specified family $B\to\mathcal K^{\mathrm{an}}$, $\Gamma_\Co(B)$ is the image of $\pi_1(B)$ under the induced representation. The symbols $B,\bar B$ in the plane-model computations refer to the presentations of @def:coble-family-unpolarized. Put $F_\Co=\fco=D_{T_\Co}^+/\Gamma_\Co$.
+2. Put $\Gamma_\Co^{\mathrm{un}}=\Orth(T_\Co)$ and
+   $$
+   F_\Co^{\mathrm{un}}=\Omega_{T_\Co}/\Orth(T_\Co).
+   $$
+   These symbols specify an arithmetic quotient; they do not define a surface or cover stack.
+3. The stable positive Coble group is
+   $$
+   \widetilde\Orth^+(T_\Co)=\Orth^+(T_\Co)\cap\ker\bar\rho,
+   \qquad \bar\rho:\Orth(T_\Co)\to\Orth(q_{T_\Co}).
+   $$
+4. For a subgroup $\Gamma\leq\Orth(T_\En)$, restriction to $\delta^\perp$ defines the image
+   $$
+   R_\Gamma=\operatorname{im}\bigl(
+   \operatorname{Stab}_\Gamma(\delta)
+   \xrightarrow{\ \mathrm{res}_{\delta^\perp}\ }\Orth(T_\Co)\bigr).
+   $$
+   This is an arithmetic restriction group when $\Gamma$ is one of the three Enriques groups above; it is not a definition of geometric Coble monodromy.
+5. On the classical degree-two cover stack
+   $\mathcal K_2^{\mathrm{an},\mathrm{cl}}=\mcM_{\Co,2}$
+   of @def:coble-family-degree-two, pull back $\bT$ and define
+   $$
+   \Gamma_{\Co,2}=\operatorname{im}\bigl(
+   \pi_1(\mathcal K_2^{\mathrm{an},\mathrm{cl}})
+   \longrightarrow\Orth(T_\Co)\bigr),\qquad
+   F_{\Co,2}=D_{T_\Co}^+/\Gamma_{\Co,2}.
+   $$
+
+For any of these groups acting on the chosen component, its projective image is
+$\operatorname P\Gamma=\operatorname{im}(\Gamma\to\operatorname{PO}(T))$.
+The image, rather than the integral group, acts effectively on period lines.
 :::
 
-::: {.remark #rmk:gamma-co-groups-comparisons title="How the arithmetic restrictions and the actual VHS groups compare"}
-The Enriques root embedding induces the arithmetic mirror restriction of @prop:coble-enriques-maps-and-the-vhs. It does not restrict the universal smooth Enriques family to a boundary of smooth Coble covers. The actual universal Coble VHS pulls back K3 cohomology from the K3 stack and takes the integral anti-invariant subsystem. Its unmarked image is $\Orth^+(T_\Co)$, and its numerical degree-two image is $R_{\gent}\cap\Orth^+(T_\Co)$, by @thm:gamma-co-is-the-stack-monodromy. The stable positive group is the invariant-marked image in the stated component of @cor:coble-invariant-marking-monodromy. The projective images of the chosen plane-model families and the independent integral sign question are @thm:gamma-co-is-stable. None of these images identifies the actual stack with a separated period quotient stack, by @thm:coble-chamber-stack-presentations.
+::: {.definition #def:coble-marking-change-group title="Changes of a K3 involution marking" defines="Coble marking-change group; $\Gamma_\rho$; $\Gamma_\rho^+$"}
+
+Fix the primitive eigensublattices $M=S_\Co$ and $T=T_\Co$ in the unimodular K3 lattice $\Lambda$, and the involution $\rho$ restricting to $\id_M$ and $-\id_T$. The @term:def:coble-marking-change-group is
+$$
+\Gamma_\rho=\operatorname{Cent}_{\Orth(\Lambda)}(\rho),\qquad
+\Gamma_\rho^+=\{g\in\Gamma_\rho:g|_T(D_T^+)=D_T^+\}.
+$$
+For fixed ramification and quasi-polarization labels $\alpha,h_M\in M$ of @thm:gamma-co-is-the-stack-monodromy, the corresponding marking-change group is
+$\operatorname{Stab}_{\Gamma_\rho^+}(\alpha,h_M)$.
+Fixing an invariant marking instead means requiring $g|_M=\id_M$. These are groups of changes of markings on the fine marked family of @thm:coble-atlas; their restriction images on $T$ and their actual monodromy images are compared in @thm:gamma-co-is-the-stack-monodromy and @cor:coble-invariant-marking-monodromy.
 :::
 
-::: {.remark #conj:gamma-co-stable title="The stable-group conjecture for the unmarked stack is false"}
+::: {.remark #rmk:gamma-co-groups-comparisons title="How arithmetic restrictions and universal VHS groups compare"}
+
+The Enriques root embedding induces the arithmetic mirror restriction of @prop:coble-enriques-maps-and-the-vhs. It does not restrict the universal smooth Enriques family to a boundary of smooth Coble covers. The universal integral anti-invariant VHS is defined on the cover stack $\mathcal K^{\mathrm{an}}$, and its unmarked image is $\Orth^+(T_\Co)$; the relative-Picard degree-two cover stack has image $R_{\gent}\cap\Orth^+(T_\Co)$ (@thm:gamma-co-is-the-stack-monodromy). Only the projective period data descend to the bare surface stacks, since the deck involution acts as $-\id$ on this integral local system (@prop:coble-cover-vhs-rigidification). The stable positive group is the image with an invariant-lattice marking in the stated component of @cor:coble-invariant-marking-monodromy. The projective images of the chosen plane-model families and their independent integral sign question are @thm:gamma-co-is-stable.
+
+Full and component-preserving arithmetic groups are related by their domain actions:
+$$
+\Omega_{T_\Co}/\Orth(T_\Co)\cong
+D_{T_\Co}^+/\Orth^+(T_\Co)
+$$
+(@lem:period-quotient-full-domain). This does not assert an isomorphism $\Orth(T_\Co)\cong\Orth^+(T_\Co)$; the latter is the index-two subgroup preserving the chosen component. A tilde imposes the separate condition of trivial discriminant action. The unmarked polarized denominators of [@GH15, §3, (5) and Theorem 3.2] are inverse images of the allowed action on the polarization lattice under discriminant gluing, followed by intersection with the positive group; they need not be the stable group. The same distinction is essential here. No equality of the groups above identifies an actual Coble stack with its separated arithmetic period quotient (@thm:coble-chamber-stack-presentations).
+:::
+
+::: {.remark #rmk:gamma-co-stable title="The stable-group conjecture for the unmarked stack is false"}
 The conjecture was $\Gamma_\Co=\widetilde\Orth^+(T_\Co)$ (research#780). The monodromy of the universal anti-invariant local system over the actual cover-retaining stack is instead $\Gamma_\Co=\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy, proved by fixed-chamber paths in the genuine marked moduli. The positive group maps onto the discriminant group (@thm:two-elementary-surjectivity and the component-reversing reflection in the discriminant kernel of @prop:gamma-co-reflective-set(2)), whose order is $46\,998\,591\,897\,600$ (@prop:coble-discriminant-group). In particular the two groups are unequal. The separate question $\Gamma_\Co(B)=\widetilde\Orth^+(T_\Co)$ for a chosen labelled plane-model presentation is not settled by this result.
 :::
 
 ::: {.remark #rmk:gamma-co-nodal-pair-proposal title="The $(-4)$-reflection: what is computed, and the three inputs that are missing"}
 
-The lattice half of a refutation of @conj:gamma-co-stable is computed and stands, and by @thm:gamma-co-is-stable its hypothesis does not hold on the labelled base: if the nodal-pair element $w_\delta w_{\delta'}$ were a monodromy element of the family, then its action on $T_\Co$ would be the reflection $s_e$ in the class $e=\delta-\delta'$ of square $-4$ (`computations/reports/smwo_direct-period.md`, Theorem E, and the re-derivation in `computations/reports/coble_658-nodal-pair-refutation-probe-run.txt`), and every such reflection is an integral isometry of $T_\Co$ lying in $\Orth^+(T_\Co)$ and outside $\discriminantkernel{T_\Co}$ (@prop:gamma-co-reflective-set(3)). If that element is in $\Gamma_\Co$, then $\Gamma_\Co\not\subseteq\widetilde\Orth^+(T_\Co)$, the $\Gamma_\Co$ form of @prop:gamma-co-strong-lifting fails, and the cusp counts of $\fco$ are not those of the stable quotient.
+The lattice half of a refutation of @rmk:gamma-co-stable is computed and stands, and by @thm:gamma-co-is-stable its hypothesis does not hold on the labelled base: if the nodal-pair element $w_\delta w_{\delta'}$ were a monodromy element of the family, then its action on $T_\Co$ would be the reflection $s_e$ in the class $e=\delta-\delta'$ of square $-4$ (`computations/reports/smwo_direct-period.md`, Theorem E, and the re-derivation in `computations/reports/coble_658-nodal-pair-refutation-probe-run.txt`), and every such reflection is an integral isometry of $T_\Co$ lying in $\Orth^+(T_\Co)$ and outside $\discriminantkernel{T_\Co}$ (@prop:gamma-co-reflective-set(3)). If that element is in $\Gamma_\Co$, then $\Gamma_\Co\not\subseteq\widetilde\Orth^+(T_\Co)$, the $\Gamma_\Co$ form of @prop:gamma-co-strong-lifting fails, and the cusp counts of $\fco$ are not those of the stable quotient.
 
 Three inputs are missing, and none of them is a proved statement of this book:
 
@@ -157,14 +214,5 @@ Three inputs are missing, and none of them is a proved statement of this book:
 
 There is a reason, not only a gap, behind the second of these, and it points at where a witness would have to live. In the classical model of [@DK13, §3] the Coble surface is the blow-up of $\PP^2$ at the ten nodes of a sextic, the double cover $X$ carries the divisors $E_0,\dots,E_{10}$, and their classes $e_0,\dots,e_{10}$ generate $M_X\cong\generators{2}\oplus\generators{-2}^{\oplus10}$, with $T_\Co = M_X^\perp$ (@prop:coble-transcendental). A class of $M_X$ is orthogonal to $T_\Co$, so its reflection acts as the identity on $T_\Co$. That does not settle the question, and the reason is worth stating, because the first reading of it is wrong: the classes $e_0,\dots,e_{10}$ are algebraic on every member, so they are not vanishing classes. A vanishing class must be orthogonal to $\Pic(\widehat X_b)$, hence lies in $T_\Co$ --- which is why the discriminant of the period map is described by classes of $T_\Co$ (@prop:monodromy-contains-root-reflections), not by the $e_i$. What the computation above says is therefore only that the $M_X$-part of the monodromy is invisible on $T_\Co$; it does not say that a $(-4)$-class of $T_\Co$ fails to arise, and a witness for $\Gamma_\Co\not\subseteq\widetilde\Orth^+(T_\Co)$ is neither produced nor excluded by it.
 
-On the reading using the descended local system of base 1 the conclusion of this paragraph follows from @thm:gamma-co-is-full, given the two inputs that theorem names, because $\Gamma^{\mathrm{desc}}_\Co=\Orth^+(T_\Co)$ contains $s_e$ for every primitive $e$ of square $-4$; the three inputs below are what a proof needs for a base whose monodromy is not already the full group. What would settle that case is a loop of the Coble moduli, or a degeneration of it, whose monodromy is computed to be $s_e$; no such computation exists in this repository on main.
-
-The question can be put without either model, and then it is a question about divisors. The period domain is $\bD(T_\Co)$ and the Picard rank of a member jumps exactly on the Heegner divisors $\delta^\perp$ of $T_\Co$. The local monodromy of a loop around such a divisor is the reflection $s_\delta$, and that identification is an input, not a result of this book: @prop:monodromy-contains-root-reflections takes it as its hypothesis ("suppose that for every class $\delta$ of square $-2$ the meridian of $\delta^\perp$ [is $s_\delta$]"), and the only statement of the phenomenon here is @cons:lefschetz-periods, a construction with no printed source. Everything below is conditional on it. By @prop:gamma-co-reflective-set, $s_\delta$ lies in $\widetilde\Orth^+(T_\Co)$ exactly when $\delta^2 = -2$: for $\delta^2 = -4$ it lies in $\Orth^+$ and outside the discriminant kernel, and for $\delta^2 = 2$ or $4$ it lies outside $\Orth^+$ altogether. Two hypotheses make that an equivalence, and neither is proved here; where each stands is worth stating, because they are not equally close.
-
-*(PL)* is cited, not assumed: [@Voi07, Thm. 3.16] states the Picard--Lefschetz formula $T(\alpha)=\alpha+\epsilon_n\langle\alpha,\delta\rangle\delta$, which for a surface is the reflection in the vanishing class $\delta$. The unipotent Kulikov transform $T=\exp(N)$ of a semistable degeneration (Alexeev--Engel, arXiv:2208.10383v2, §6) is a different statement and is not what this step uses.
-
-*(MG)* is where the work is, and it splits cleanly into a part that follows from the published statement and a part that does not. [@DK13, Prop. 3.2] gives exactly one thing about the image: $\mathcal M_{Co}$ is isomorphic to an open subset of $\bD(N)/\Orth(N)$ with $N=T_\Co$, the isomorphism being the period map, hence open and injective (Torelli). It says nothing about the complement.
-
-
-The argument using the descended local system of @thm:gamma-co-is-full below uses neither (PL) nor (MG), but has its own two inputs. What remains of the two-way form is the one direction that route does not cover --- a met divisor of square $-4$ would give an element outside $\widetilde\Orth^+(T_\Co)$ even if the moduli identification failed. Neither model decides this from what is printed. [@DK13, Prop. 3.2] says that the moduli space is an open subset of $\bD(N)/\Orth(N)$ with $N=T_\Co$, which constrains no Heegner divisor; the sentence after it says that the quotient of the $(-2)$-Heegner divisor of the Enriques period domain is birationally the same moduli space, which places it inside one. The two are consistent because both are birational statements about a $9$-dimensional space; what they do not say is which Heegner divisors of $T_\Co$ its boundary meets. That is the question item 1e reduces to.
+The actual universal group is now computed by @thm:gamma-co-is-the-stack-monodromy: in particular each integral negative-norm reflection of $T_\Co$ is realized by a stack loop because it preserves the positive period component. This does not identify that loop with a local meridian of a chosen one- or two-node degeneration. Such an identification requires an actual family, its smoothing parameters and its integral transport; [@Voi07, Theorem 3.16] computes transport for a specified ordinary-double-point smoothing. The meridian question for a specified effective presentation, including its central sign, remains distinct (@lem:d2-vanishing-reflections and @qst:gamma-co-sign-is-realised). In particular a $(-4)$ reflection with nontrivial discriminant action cannot occur in the labelled plane-family image, independently of the existence of such a degeneration. [@DK13, Prop. 3.2] supplies the classical coarse period assignment, not this integral transport. The stable-group conjecture for the unmarked stack is refuted without requiring any of these meridian hypotheses.
 :::

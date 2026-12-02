@@ -87,8 +87,8 @@ Fixing a primitive isotropic vector $\eta \in \ten$, we write $\bdlattice{\ten}{
 Under the primitive embedding $\ten\injects \tdp$, we can construct two distinct boundary lattices associated to $\eta$,
 
 \begin{align*}
-\bdlattice{\ten}{\eta} \definedas \eta^{\perp \ten}/\generators{\eta}, 
-\qquad 
+\bdlattice{\ten}{\eta} \definedas \eta^{\perp \ten}/\generators{\eta},
+\qquad
 \bdlattice{\tdp}{\eta} \definedas \eta^{\perp \tdp}/\generators{\eta}
 ,
 .\end{align*}
@@ -258,7 +258,7 @@ Mappings of boundary cusps under $\fen \from \fentwo \to \fttz$.
 
 We briefly describe the methods that go into finding these cusps, due to @Ste91. The following result generalizes the Eichler transvection method:
 
-::: {.theorem 
+::: {.theorem
   title="Orbit Classification"
   #thm:orbit-classification-sterk
   }
@@ -284,7 +284,7 @@ After these changes write $\eta_1-\eta_2=pc$ with $c\in T$. Then $(c,f)=0$, and 
 
 We then find that all divisibility one vectors are in the same orbit:
 
-::: {.proposition
+::: {.proposition #prop:ste91-lem-4-2-1
   title="[@Ste91, Lem. 4.2.1]"
 }
 If $\divisibility_{\ten}(v)=1$, then $v \sim_{\gent } v_{1} \definedas e \in U$.

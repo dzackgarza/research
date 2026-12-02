@@ -4,7 +4,7 @@ Let $R$ be a Dedekind domain with fraction field $K$; the main case is $R=\bZ$ a
 
 ::: {.definition #def:lattice title="Lattices" defines="$R$-lattice; $\mathbf{Lat}_R$; $\mathbf{Lat}_R^{\mathrm{nd}}$"}
 
-An $R$-**lattice** is a bilinear module $(L,R,\beta_L)$ whose underlying $R$-module is finitely generated projective (@def:module-subcategories).
+An $R$-*lattice* is a bilinear module $(L,R,\beta_L)$ whose underlying $R$-module is finitely generated projective (@def:finitely-generated-projective-module).
 Write $\mathbf{Lat}_R\hookrightarrow\mathcal B_{R,R}$ for the replete full subcategory (@def:property-structure-stuff) of @def:form-categories on these objects, and $\mathbf{Lat}_R^{\mathrm{nd}}\hookrightarrow\mathbf{Lat}_R$ for the replete full subcategory cut out by nondegeneracy in @def:polarization.
 :::
 
@@ -41,9 +41,9 @@ since $\bR$ is flat over $\bZ$.
 
 
 
-::: {.definition #def:even-lattice title="Even lattices" defines="even lattice; $\mathbf{EvenLat}_R$"}
+::: {.definition #def:even-lattice title="Even lattices" defines="even lattice; plural|even lattices; initial|Even lattice; symbol|$\mathbf{EvenLat}_R$"}
 
-An $R$-lattice $L$ is **even** when $\beta_L$ is even in the sense of @def:form-axioms.
+An $R$-lattice $L$ is an @term:def:even-lattice when $\beta_L$ is even in the sense of @def:even-bilinear-form.
 Write $\mathbf{EvenLat}_R\hookrightarrow\mathbf{Lat}_R$ for the corresponding replete full subcategory (@def:property-structure-stuff).
 :::
 
@@ -123,7 +123,7 @@ L_K
 \isoto
 \Hom_R(L,K).
 $$
-The **metric $I$-dual** $L^{\# I}$ is the pullback
+The *metric $I$-dual* $L^{\# I}$ is the pullback
 
 \begin{tikzcd}
 L^{\# I} \arrow[r] \arrow[d] &
@@ -132,14 +132,14 @@ L_K \arrow[d,"\beta_{L_K}^{\sharp}"] \\
 \Hom_R(L,K)
 \end{tikzcd}
 
-An **$I$-integral structure** on $L$ is the unique morphism $\eta_{L,I}\colon L\too L^{\# I}$ in $R\text{-}\mathbf{Mod}$ making
+An *$I$-integral structure* on $L$ is the unique morphism $\eta_{L,I}\colon L\too L^{\# I}$ in $R\text{-}\mathbf{Mod}$ making
 
 \begin{tikzcd}
 & L^{\# I} \arrow[d] \\
 L \arrow[ur,"\eta_{L,I}"] \arrow[r] & L_K
 \end{tikzcd}
 
-commute; $L$ is **$I$-integral** when this lift exists.
+commute; $L$ is *$I$-integral* when this lift exists.
 For an $I$-integral lattice define $A_L^{\# I}$ by the exact sequence
 $$
 0
@@ -164,7 +164,7 @@ $$
 
 ::: {.definition #def:unimodular title="$I$-modular and unimodular lattices" defines="$I$-modular lattice; $\mathbf{ModLat}_{R,I}$; unimodular lattice; $\mathbf{Unimod}_R$"}
 
-An $I$-integral lattice $L$ is **$I$-modular** when $A_L^{\# I}=0$.
+An $I$-integral lattice $L$ is *$I$-modular* when $A_L^{\# I}=0$.
 Equivalently, its defining exact (@def:exact-complex) sequence is
 $$
 0\too L\xrightarrow{\eta_{L,I}}L^{\# I}\too0.
@@ -193,7 +193,7 @@ $$
 \definedas
 (\iota_L,j_{b,L})
 $$
-is a morphism in $\mathbf{BilMod}_{\bZ}$, and the **bilinear discriminant form** is its cokernel (@def:kernel-cokernel) in that abelian category (@def:abelian-category):
+is a morphism in $\mathbf{BilMod}_{\bZ}$, and the *bilinear discriminant form* is its cokernel (@def:kernel-cokernel) in that abelian category (@def:abelian-category):
 $$
 (L,\bZ,\beta_L)
 \xrightarrow{\boldsymbol\iota_L}
@@ -241,19 +241,19 @@ q_L\circ\pi_L(x)
 =
 \beta_{L_\bQ}(x,x)+J_L.
 $$
-The **quadratic discriminant form** is
+The *quadratic discriminant form* is
 $$
 A_{L,q}
 \definedas
 \qty{A_L^\sharp,\tfrac2{N_q(L)}\bZ/J_L,q_L}.
 $$
-If $L$ is even (@def:form-axioms), then $J_L=2\bZ$, so this recovers the usual
+If $L$ is even (@def:even-bilinear-form), then $J_L=2\bZ$, so this recovers the usual
 $\tfrac2{N_q(L)}\bZ/2\bZ$-valued refinement [@Nik80, §1.1].
 :::
 
 ::: {.definition #def:discbil title="Discriminant bilinear forms" defines="discriminant bilinear form; $\mathbf{DiscBil}_{\bZ}^{\simeq}$"}
 
-The **discriminant bilinear forms** are the objects of
+The *discriminant bilinear forms* are the objects of
 $\mathbf{BilMod}_{\bZ}$ isomorphic to $A_L$ for some
 $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$.
 Write
@@ -267,7 +267,7 @@ for the full subgroupoid spanned by these cokernels (@def:kernel-cokernel).
 
 ::: {.definition #def:discquad title="Discriminant quadratic forms" defines="discriminant quadratic form; $\mathbf{DiscQuad}_{\bZ}^{\simeq}$"}
 
-The **discriminant quadratic forms** are the objects isomorphic to
+The *discriminant quadratic forms* are the objects isomorphic to
 $A_{L,q}$ for some $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$.
 Their bilinearizations are $\operatorname{polar}(A_{L,q})$ in the sense of @def:polarization-functors.
 Write $\mathbf{DiscQuad}_{\bZ}^{\simeq}$ for their full subgroupoid in the groupoid of quadratic modules fibred over their value modules.
@@ -294,10 +294,10 @@ $$
 
 ## Elementary lattices {#sec-elementary-lattices}
 
-::: {.definition #def:p-elementary title="$p$-elementary lattices" defines="$p$-elementary lattice; $a$; coparity; $\delta_S$"}
+::: {.definition #def:p-elementary title="$p$-elementary lattices" defines="$p$-elementary lattice; $a$"}
 
 Let $p$ be a prime and let $S\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$.
-The lattice $S$ is **$p$-elementary** when the $\bZ$-module $A_S^\sharp$ is $p$-elementary.
+The lattice $S$ is *$p$-elementary* when the $\bZ$-module $A_S^\sharp$ is $p$-elementary.
 Writing $a\definedas\ell\qty{A_S^\sharp}$, one has
 $$
 A_S^\sharp\isoto(\bZ/p\bZ)^a,
@@ -309,9 +309,12 @@ $$
 For $p=2$ this is Nikulin's $2$-elementary condition [@Nik80, §3.6.1].
 The condition defines a replete full subcategory (@def:property-structure-stuff) of $\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$.
 
-For an even (@def:form-axioms) $2$-elementary lattice $S$, the coparity $\delta_S$ is the invariant of $A_{S,q}$ from [@Nik80, §3.6].
-Let the signature (@def:signature) of $S$ be $(t_{(+)},t_{(-)},0)$.
-The genus is determined by $(\delta_S;t_{(+)},t_{(-)},a)$, and when $t_{(+)}>0$ and $t_{(-)}>0$ these invariants determine the integral isometry class [@Nik80, Thm. 3.6.2].
+:::
+
+::: {.definition #def:lattice-coparity title="Coparity of an even 2-elementary lattice" defines="coparity; $\delta(L)$"}
+Let $L$ be an even $2$-elementary lattice (@def:p-elementary).
+Let $j_{q,L}\colon W_q(L)\injects\bQ/2\bZ$ be the coefficient inclusion of @def:discriminant. The *coparity* is $\delta(L)=0$ when the image of the composite $j_{q,L}\circ q_L$ lies in the canonical submodule $\bZ/2\bZ\injects\bQ/2\bZ$, and define $\delta(L)=1$ otherwise.
+Equivalently, $\delta(L)=0$ when the submodule generated by the values of $j_{q,L}\circ q_L$ is contained in $\bZ/2\bZ$: containment of the generators is equivalent to containment of their span.
 :::
 
 ::: {.example #ex:a3-not-two-elementary title="Determinant order does not imply 2-elementarity"}
@@ -336,7 +339,7 @@ Hence $A_{A_3}^\sharp$ has exponent $4$, whereas a $2$-elementary $\bZ$-module h
 
 ::: {.definition #def:two-witnesses title="Radical and coradical" defines="radical; $\radic(M)$; coradical; $\operatorname{corad}_b(M)$"}
 
-For a symmetric bilinear form $b$ on a finitely generated projective (@def:module-subcategories) $R$-module $M$, define its radical and coradical by the exact (@def:exact-complex) sequence
+For a symmetric bilinear form $b$ on a finitely generated projective (@def:finitely-generated-projective-module) $R$-module $M$, define its radical and coradical by the exact (@def:exact-complex) sequence
 $$
 0
 \too
@@ -360,7 +363,7 @@ By @def:polarization, $b$ is nondegenerate exactly when $\radic(M)=0$, and perfe
 
 ::: {.theorem #thm:radical-splits title="The radical splits off"}
 
-Let $R$ be a Dedekind domain, let $M$ be a finitely generated projective (@def:module-subcategories) $R$-module, and let $b$ be a symmetric $R$-valued bilinear form on $M$.
+Let $R$ be a Dedekind domain, let $M$ be a finitely generated projective (@def:finitely-generated-projective-module) $R$-module, and let $b$ be a symmetric $R$-valued bilinear form on $M$.
 Let
 $$
 \rho_M\colon\radic(M)\injects M,
@@ -403,7 +406,7 @@ M^{\mathrm{nd}}
 \Hom_R(M,R)
 $$
 is exact (@def:exact-complex).
-Thus the underlying $R$-module of $M^{\mathrm{nd}}$ is finitely generated (@def:module-subcategories) and torsion-free, hence projective (@def:module-subcategories) over the Dedekind domain $R$.
+Thus the underlying $R$-module of $M^{\mathrm{nd}}$ is finitely generated (@def:module-subcategories) and torsion-free, hence projective (@def:projective-module) over the Dedekind domain $R$.
 The underlying short exact sequence (@def:exact-complex) of $R$-modules therefore splits; choose
 $$
 s_M\colon M^{\mathrm{nd}}\too M,
@@ -476,7 +479,7 @@ L^*
 \too
 0,
 $$ {#eq:dual-localization}
-again because $L$ is projective (@def:module-subcategories).
+again because $L$ is projective (@def:projective-module).
 :::
 
 ::: {.proof}

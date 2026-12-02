@@ -1,4 +1,4 @@
-# The Heegner line and the stable orthogonal group {#sec-heegner-line}
+# The Heegner line and its arithmetic restriction group {#sec-heegner-line}
 
 ## The Heegner vector inside $\ten$
 
@@ -54,7 +54,7 @@ By @lem:coble-heegner-vector, the line $\ZZ\delta\subset\ten$ represents the uni
 
 ::: {.proof}
 
-There is a single $\Orth(\ten)$-orbit of $(-2)$ vectors in $\ten$ [@Nam85, Thm. 2.13], so it suffices to show that this orbit (@def:group-orbit) does not split (@def:hyperbolic-plane) under the subgroup $\gent\leq\Orth(\ten)$.
+There is a single $\Orth(\ten)$-orbit of $(-2)$ vectors in $\ten$ [@Nam85, Thm. 2.13], so it suffices to show that this orbit (@def:group-orbit) does not [split]{.other-sense} under the subgroup $\gent\leq\Orth(\ten)$.
 
 Write $\mathcal A\definedas\im\bigl(\gent\to\Orth(A_{\ten}, q_{\ten})\bigr)$, so that $\gent\iscontainedin\Orth_{\mathcal A}(\ten)\definedas \theset{\, g\in\Orth(\ten) \mid \bar g\in\mathcal A \,}$.
 By @prop:sterk-group-identification(2) the image $\rho(\gent)$ is $M = \Orth(q_{U(2)})\times\Orth(q_{E_8(2)})$ and $\gent = \rho^{-1}(M)$, so $\Orth_{\mathcal A}(\ten) = \rho^{-1}(\mathcal A) = \gent$: the preimage subgroup and the polarized group coincide.
@@ -116,20 +116,10 @@ where $e+f\in L_+ = M(2)$ has square $4$ [@Ste91, §2], and [@Ste91, Prop. 2.7] 
 Read on $\ten$ these are the definition of $\gent$ [@AEGS25, Def. 2.6] and its description by the summands $A_{U(2)}$ and $A_{E_8(2)}$ of $A_{\ten}$, which is @prop:sterk-group-identification(1), (2).
 In particular no statement below is for $\Orth(\ten)$, of which $\Gamma$ has index $2^7\cdot17\cdot31 = 67\,456$ [@Ste91, Rem. 2.12] (@prop:gamma-en-two-index).
 
-**(iii) The class of vectors.** A $(-2)$ vector is primitive: if $\alpha = k\beta$ with $\abs{k}\geq 2$, then $\alpha^2 = k^2\beta^2$ is divisible by $4$, the lattice being even (@def:form-axioms).
+**(iii) The class of vectors.** A $(-2)$ vector is primitive: if $\alpha = k\beta$ with $\abs{k}\geq 2$, then $\alpha^2 = k^2\beta^2$ is divisible by $4$, the lattice being even (@def:even-bilinear-form).
 Hence the set in (2) is a subset of $R_-$ that contains $\delta$ (@lem:coble-heegner-vector) and is $\gent$-invariant, since an isometry carries $\alpha^{\perp\ten}$ to an isometric lattice; so it equals $R_-$ as soon as $R_-$ is one orbit, and (2) follows from (1).
 
-**Sterk's argument, and the step he leaves to the reader.** [@Ste91, 3.6] reduces the statement to [@Ste91, 3.3] and leaves the last step of the reduction unstated; that step is what makes the hypotheses of 3.3 match, so it is supplied here.
-For $x\in R_-$ write $x = a+b$ with $a\in\mathbf H$ and $b\in\mathbf H(2)\oplus E_8(-2)$ --- the printed line gives the second summand as $\mathbf H(-2)\oplus E_8(-2)$, and the argument below uses only that it is twice an even lattice.
-Then $a\neq 0$, since $b\in 2L'$ for the even lattice $L' = \mathbf H\oplus E_8(-1)$ would give $b^2\equiv 0\bmod 4$ and hence $x^2 = b^2\neq -2$.
-Write $a = k\alpha$ with $\alpha$ primitive in $\mathbf H$; then $k$ is odd, since $k$ even gives $k^2\alpha^2\equiv 0\bmod 4$ and again $x^2\equiv 0\bmod 4$.
-A primitive $\alpha\in\mathbf H$ has $(\alpha,\mathbf H) = \ZZ$, so
-$$
-(x, L_-) = k\,(\alpha,\mathbf H) + (b, \mathbf H(2)\oplus E_8(-2)) \subseteq k\ZZ + 2\ZZ = \ZZ
-$$
-with $k$ odd, and $(x,L_-)\subseteq\ZZ$ because the form is integral; hence $(x, L_-) = \ZZ$ for every $x\in R_-$.
-Let now $v, w\in R_-$. They are primitive by (iii), of equal square $-2$, with $(v, L_-) = (w, L_-) = p\ZZ$ for $p = 1$, and $v\equiv w\bmod 1\cdot L_-$; so [@Ste91, 3.3] applies with $\Lambda = \mathbf H\oplus\mathbf H(2)$, with $P = E_8(-2)$ even and nondegenerate, and with $N = L_-$, and gives $v\sim_{O^*(L_-)} w$.
-The subgroup $O^*(L_-)$ of isometries acting trivially on $L_-^*/L_-$ lies in $\Gamma$ [@Ste91, 3.4], hence in $\gent$, so $R_-$ is one $\gent$-orbit.
+**Integral discriminant-kernel transitivity.** Apply @thm:stable-roots-of-doubled-unimodular-summand to $L_-=U\perp E(2)$ with $E=U\perp E_8$ even unimodular of signature $(1,9)$. This gives $\delta^{\perp L_-}\cong I_{2,9}(2)$, and transitivity on the actual vectors of square $-2$ under $\ker\rho_{L_-}$. Since $\gent$ is the discriminant preimage of the block stabilizer, it contains this kernel. This proves (1) and hence (2). Sterk's conclusion thus follows also from Allcock's Lemma 1 (arXiv:math/9905166, manuscript p. 2) and Nikulin's Theorem 3.6.3 (printed pp. 144--145), without the additional hypothesis verification for [@Ste91, 3.3].
 :::
 
 ::: {.remark #rmk:coble-root-orbit-uniqueness-conventions title="What could have differed from Sterk's setting, and does not"}
@@ -144,22 +134,39 @@ That element is $\sigma_U = -\id_U\oplus\id_{U(2)}\oplus\id_{E_8(2)}$, which act
 The orbit statement is about the action on the lattice, so it is unaffected by which of the two quotients of the period domain one forms.
 :::
 
-## The stable orthogonal group induced from the Enriques side
+## Restriction from the degree-two Enriques group
 
-::: {.definition #def:gamma-co-en title="The induced Coble subgroup" defines="induced Coble subgroup; $\widetilde\Orth^+(T_\Co)^\En(\delta)$"}
+::: {.definition #def:gamma-co-en title="The Enriques restriction and its positive subgroup" defines="$R_{\gent}^{+}$"}
 
-For the Heegner vector $\delta$ of @lem:coble-heegner-vector, define
+For the Heegner vector $\delta$ of @lem:coble-heegner-vector, use the restriction image $R_{\gent}\leq\Orth(T_\Co)$ of @def:gamma-co-groups(4). Its subgroup acting on the chosen period component is
 $$
-\widetilde\Orth^+(T_\Co)^\En(\delta)
-\definedas \im\Bigl(
-\Stab_{\gent}(\ZZ\delta)
-\too
-\Orth\bigl(\delta^{\perp \ten}\bigr) = \Orth(T_\Co)
-\Bigr)
-,
+R_{\gent}^{+}=R_{\gent}\cap\Orth^+(T_\Co).
 $$
-the group (@def:group) of restrictions to $\delta^{\perp\ten}$ of those elements of $\gent$ that preserve the line $\ZZ\delta$.
 :::
+
+::: {.proposition #prop:coble-root-line-restriction title="Vector and line stabilizers have the same restriction image"}
+
+Restriction to $\delta^\perp=T_\Co$ gives
+$$
+\operatorname{im}\bigl(\operatorname{Stab}_{\gent}(\ZZ\delta)\to\Orth(T_\Co)\bigr)
+=R_{\gent}.
+$$
+The group $R_{\gent}$ is not contained in $\Orth^+(T_\Co)$, and $R_{\gent}^{+}$ is not the stable group $\widetilde\Orth^+(T_\Co)$.
+:::
+
+::: {.proof}
+
+The reflection $s_\delta$ belongs to $\gent$: it acts trivially on the discriminant of $T_\En$, since $\delta$ lies in its unimodular $U$ summand. It restricts to the identity on $\delta^\perp$. If $g\delta=-\delta$, then $s_\delta g$ fixes $\delta$ and has the same restriction as $g$. This proves equality with the vector-stabilizer image defining $R_{\gent}$.
+
+The reflection $s_\zeta$ in the square-two vector $\zeta=u+w$ fixes $\delta$, acts trivially on the discriminant, and reverses the period component. Thus $s_\zeta|_{T_\Co}\in R_{\gent}\setminus\Orth^+(T_\Co)$. For a root $r$ of the $E_8(2)$ summand, $r^2=-4$ and $s_r$ is integral, preserves the component and the discriminant summands, and fixes $\delta$; hence $s_r|_{T_\Co}\in R_{\gent}^{+}$. Choose an adjacent root $r'$ with $(r,r')=-2$. Then $r'/2\in T_\Co^\vee$ and
+$$
+s_r(r'/2)-r'/2=-r/2\notin T_\Co.
+$$
+Its discriminant action is nontrivial, so it is outside the stable group. These are the reflection criteria of @prop:gamma-co-reflective-set.
+:::
+
+The former notation $\widetilde\Orth^+(T_\Co)^\En(\delta)$ denoted the full restriction image $R_{\gent}$. It is retired: its tilde and plus did not impose either the discriminant-kernel condition or the period-component condition. The geometric equality is
+$\Gamma_{\Co,2}=R_{\gent}^{+}$ by @thm:gamma-co-is-the-stack-monodromy.
 
 ::: {.proposition #prop:gamma-en-two-gluing title="Discriminant description of $\gent$"}
 

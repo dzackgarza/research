@@ -5,9 +5,9 @@
 
 ::: {.construction #cons:degree-two-k3-affine-sphere title="The degree-two K3 affine sphere" defines="integral affine disc $P(\lambda)$; $B(\lambda)$; integral affine ramification divisor $R_{\mathrm{IA}}$; $a_i$; $b_i$"}
 
-For the degree-two K3 moduli space $F_2$, let $K$ be a fundamental chamber (@def:coble-polarization-classes) of the Coxeter fan in $N=U\oplus E_8(-1)^2\oplus A_1(-1)$. A class $\lambda\in K$ determines a nef class (@def:nef-cone) $L$ on the rational surface $T$ used in [@AET23, §§5–6]. First take $\lambda$ in the open chamber, with all length parameters positive. Start with the moment polygon of a toric model (@def:toric-model-anticanonical) of $(T,L)$. It has eighteen sides, indexed $0,\ldots,17$. Perform Symington surgeries of positive sizes $b_{18},b_{19},b_{20}$ on sides $0,6,12$. The resulting integral affine disc $P(\lambda)$ has three interior $I_1$ singularities [@AET23, Construction 6.1].
+For the degree-two K3 moduli space $F_2$, put $N=U\oplus E_8(-1)^2\oplus A_1(-1)$ and let $K$ be a fundamental chamber (@not:coxeter-polytope-faces) of the Coxeter fan in $N\otimes\RR$. An integral class $\lambda\in K\cap N$ determines a nef class (@def:nef-cone) $L$ on the rational surface $T$ used in [@AET23, §§5–6]. First take $\lambda$ in the open chamber, with all length parameters positive. Start with the moment polygon of a toric model (@def:toric-model-anticanonical) of $(T,L)$. It has eighteen sides, indexed $0,\ldots,17$. Perform Symington surgeries of positive sizes $b_{18},b_{19},b_{20}$ on sides $0,6,12$. The resulting integral affine disc $P(\lambda)$ has three interior $I_1$ singularities [@AET23, Construction 6.1].
 
-The construction uses twenty-four nonnegative root pairings $a_i=\lambda\cdot r_i$, indexed $0,\ldots,23$. In the normalization of [@AET23, §6A], their associated length parameters $b_i$ satisfy $a_i=b_i$ for even (@def:form-axioms) $0\leq i<18$ and $a_i=2b_i$ for the other indices. The roots span the rank-$19$ cusp lattice, so these numbers satisfy linear relations; arbitrary twenty-four positive parameters do not define a closed polygon. In particular, if $u_0,\ldots,u_{17}$ are the oriented primitive (@def:primitive-embedding) tangent vectors of its sides and $\ell_i$ their affine lengths, closure requires $\sum_{i=0}^{17}\ell_i u_i=0$. The first eighteen parameters control the equator. The three surgery sizes $b_{18},b_{19},b_{20}$ measure the distances of the interior singularities from sides $0,6,12$; $b_{21},b_{22},b_{23}$ measure the distances of those same singularities to the opposite sides $9,15,3$. Doubling copies the three singularities into the other hemisphere. Thus the six latter parameters describe three singularities from both sides of the same disc, subject to the rank-$19$ relations, rather than six independent surgery sizes [@AET23, Construction 6.1 and Remark 6.4].
+The construction uses twenty-four nonnegative root pairings $a_i=\lambda\cdot r_i$, indexed $0,\ldots,23$. In the normalization of [@AET23, §6A], their associated length parameters $b_i$ satisfy $a_i=b_i$ for even $0\leq i<18$ and $a_i=2b_i$ for the other indices. The roots span the rank-$19$ cusp lattice, so these numbers satisfy linear relations; arbitrary twenty-four positive parameters do not define a closed polygon. In particular, if $u_0,\ldots,u_{17}$ are the oriented primitive (@def:primitive-embedding) tangent vectors of its sides and $\ell_i$ their affine lengths, closure requires $\sum_{i=0}^{17}\ell_i u_i=0$. The first eighteen parameters control the equator. The three surgery sizes $b_{18},b_{19},b_{20}$ measure the distances of the interior singularities from sides $0,6,12$; $b_{21},b_{22},b_{23}$ measure the distances of those same singularities to the opposite sides $9,15,3$. Doubling copies the three singularities into the other hemisphere. Thus the six latter parameters describe three singularities from both sides of the same disc, subject to the rank-$19$ relations, rather than six independent surgery sizes [@AET23, Construction 6.1 and Remark 6.4].
 
 ::: {#fig-k3-coxeter-19-1-1 .figure}
 \begin{tikzpicture}[scale=0.56]
@@ -29,7 +29,7 @@ Glue $P(\lambda)$ to an oppositely oriented copy along the boundary. The gluing 
 $$
 B(\lambda)=P(\lambda)\cup_{\partial P(\lambda)}P(\lambda)^{\mathrm{op}}
 $$
-is an integral affine sphere (@def:singular-integral-affine-surface) with twenty-four $I_1$ singularities when all length coordinates are positive. The involution exchanges its hemispheres. Its integral affine ramification divisor $R_{\mathrm{IA}}$ lies on the equator, with weight $2$ on even indexed sides and weight $1$ on odd (@def:two-elementary-isotropic-types) indexed sides [@AET23, Construction 6.1 and Def. 6.2]. A triangulation by unit lattice triangles, invariant under the involution and containing the equator, prescribes anticanonical components and their double-curve incidences through @prop:kulikov-ias-gluing [@AE22, §8.4].
+is an integral affine sphere (@def:singular-integral-affine-surface) with twenty-four $I_1$ singularities when all length coordinates are positive. The involution exchanges its hemispheres. Its integral affine ramification divisor $R_{\mathrm{IA}}$ lies on the equator, with weight $2$ on even indexed sides and weight $1$ on odd indexed sides [@AET23, Construction 6.1 and Def. 6.2]. A triangulation by unit lattice triangles, invariant under the involution and containing the equator, prescribes anticanonical components and their double-curve incidences through @prop:kulikov-ias-gluing [@AE22, §8.4].
 
 ![The doubled disc with its equator and the hemispherical singularities.](/rendered/IASPuPop.jpg){#fig-k3-doubled-disc}
 
@@ -52,7 +52,7 @@ For Enriques degenerations the quotient complexes are $\RP^2$ and a disc in Type
 
 For a K3 quotient $\pi\colon X\to Y$ by a nonsymplectic involution, the exceptional curves on $Y$ (irreducible curves of negative self-intersection) have square $-4$, $-2$, or $-1$. A $(-4)$-curve is the image of a pointwise fixed $(-2)$-curve on $X$ and lies in the branch divisor. A $(-2)$-curve lifts to two disjoint $(-2)$-curves exchanged by the involution and misses the branch divisor. A $(-1)$-curve has two possible lifts: one invariant curve meeting the ramification divisor twice, or two exchanged curves meeting once [@AE22, Lemma 4.2]. This distinction matters when a wall of the K3 nef cone descends to a wall of a quotient stable model.
 
-The degree-two K3 model also gives concrete boundary questions for the Enriques and Coble loci. At each Enriques cusp, which folded Coxeter walls survive the quotient by the Enriques involution? Can the K3 integral affine sphere be quotiented to an integral affine $\RP^2$ while keeping the divisor that determines its stable pair? For the Coble locus, how do the commuting Enriques and covering involutions act on the affine complex, and how does the intersection of their ramification data mark the Coble root? Which collisions of affine singularities and equator edges change the stable surface, and which are changes of Kulikov model by flops? The folded Coxeter strata below answer the component question for degree-two Enriques surfaces, and @thm:coble-cusp-admissibility supplies the arithmetic marking test. The geometric contraction question remains part of @conj:restricted_ramification_semifan. A triangulated affine complex alone does not determine a unique smoothing or stable contraction, by @def:d-semistability and [@AET23, §§6–7].
+The degree-two K3 model also gives concrete boundary questions for the Enriques and Coble loci. At each Enriques cusp, which folded Coxeter walls survive the quotient by the Enriques involution? Can the K3 integral affine sphere be quotiented to an integral affine $\RP^2$ while keeping the divisor that determines its stable pair? For the Coble locus, how do the commuting Enriques and covering involutions act on the affine complex, and how does the intersection of their ramification data mark the Coble root? Which collisions of affine singularities and equator edges change the stable surface, and which are changes of Kulikov model by flops? The folded Coxeter strata below answer the component question for degree-two Enriques surfaces, and @thm:coble-cusp-admissibility supplies the arithmetic marking test. The geometric contraction question for a specified stable-pair family remains part of @prob:restricted-semifan, rather than of the now-proved normalized arithmetic restriction. A triangulated affine complex alone does not determine a unique smoothing or stable contraction, by @def:d-semistability and [@AET23, §§6–7].
 
 ::: {.proposition #prop:fen2-limits-are-k3-quotients title="Enriques stable limits are quotients of K3 stable limits"}
 
@@ -68,7 +68,7 @@ For $k = 1, \dots, 5$ let $G_k$ be the folded Coxeter--Vinberg diagram (@def:cox
 
 2. The faces of the Coxeter fan of $G_k$ are of two types: Type II rays, in bijection with the maximal parabolic subdiagrams (@def:parabolic-subdiagram) of $G_k$, and Type III cones (@def:closed-cone), in bijection with the elliptic subdiagrams (@def:elliptic-subdiagram) of $G_k$ [@AEGS25, §5.1].
 
-3. For a Type III stable limit $Z = X/\ien$ at the $0$-cusp $k$, the largest irreducible components of $X$ and of $Z$ are described by the maximal (@def:maximal-lattice) connected elliptic subdiagrams of the Coxeter--Vinberg diagram at that cusp. Every other irreducible component corresponds to a subdiagram (@def:coxeter-subdiagram) of one of these that is preserved by the folding symmetry, and the components are glued according to the Coxeter--Vinberg diagram [@AEGS25, §7.3].
+3. For a Type III stable limit $Z = X/\ien$ at the $0$-cusp $k$, the largest irreducible components of $X$ and of $Z$ are described by the maximal connected elliptic subdiagrams of the Coxeter--Vinberg diagram at that cusp. Every other irreducible component corresponds to a subdiagram (@def:coxeter-subdiagram) of one of these that is preserved by the folding symmetry, and the components are glued according to the Coxeter--Vinberg diagram [@AEGS25, §7.3].
 
 4. The irreducible components of a Type II stable limit are described by the relevant connected components of the maximal parabolic subdiagrams of $G_k$ [@AEGS25, §7.4].
 :::
@@ -108,7 +108,7 @@ $(\widetilde V_7,\widetilde D_7)$ are twofold corner blowups of
 $\FF_6$; $(\widetilde V_1,\widetilde D_1)$ is the four-corner blowup
 of the anticanonical square in $\PP^1\times\PP^1$.
 The pairs $(\widetilde V_4,\widetilde D_4)$ and
-$(\widetilde V_5,\widetilde D_5)$ are $\FF_2$.
+$(\widetilde V_5,\widetilde D_5)$ are $\bF_2$.
 The pair $(\widetilde V_8,\widetilde D_8)$ resolves an $A_{15}$
 surface: it is the sixteenfold internal blowup of $\FF_8$ at
 involution-symmetric points of a section of square $8$.
@@ -149,7 +149,7 @@ $(\widetilde V_4,\widetilde D_4)$ are corner blowups of $D_4$
 involution pairs; $(\widetilde V_2,\widetilde D_2)$ is a corner
 blowup of a $D_8$ pair. The pair
 $(\widetilde V_1,\widetilde D_1)$ is an internal blowup of
-opposite fibers of an anticanonical square in $\FF_2$, with
+opposite fibers of an anticanonical square in $\bF_2$, with
 the blowup points exchanged by the involution.
 The K3 ramification squares are
 $$
@@ -229,7 +229,7 @@ $$
 \;\containing\; \Stab_{\Orth(\ten)}(\delta) ,
 $$
 and the inclusion has index $2$.
-The group $\Gamma_{\Co,2}$ itself is not this stabilizer (@def:group-orbit): it is the monodromy group of the family of @def:coble-family-degree-two (@def:gamma-co-groups(5)), and what relates the two is the inclusion $\Gamma_{\Co,2}\leq R_{\gent}$ of @lem:d2-degree-two-base(3), not an identity.
+The group $\Gamma_{\Co,2}$ is not this full stabilizer (@def:group-orbit): it is the monodromy group of the family of @def:coble-family-degree-two (@def:gamma-co-groups(5)), and @thm:gamma-co-is-the-stack-monodromy identifies it exactly with the positive part $R_{\gent}\cap\Orth^+(T_\Co)$. The full two-component stabilizer is not the monodromy group.
 :::
 
 ::: {.proof}
@@ -262,7 +262,7 @@ Let $\delta \in \ten$ be the $(-2)$ vector of @lem:coble-heegner-vector.
 
 (1) Let $\alpha \in \ten$ have $\alpha^2 = -2$.
 By @thm:coble-heegner-line-unique there is $g \in \gent$ with $g(\ZZ\delta) = \ZZ\alpha$, so $g(\delta) = \pm\alpha$.
-The isometry $-\id$ of $\lkt$ preserves $\ten$ and $\tdp$, so it lies in $\gent = \Orth(\ten) \intersect \Orth(\tdp)$ (@sec-moduli-construction), and it acts on $\ten$ as $-\id_{\ten}$.
+The isometry $-\id$ of $\lkt$ preserves $\ten$ and $\tdp$. Its restriction $-\id_{\ten}$ lies in $\gent$ as defined in @def:gamma-co-groups: the discriminant group of $\ten$ has exponent $2$, so the induced discriminant action is the identity.
 Replacing $g$ by $-g$ when $g(\delta) = -\alpha$ gives an element of $\gent$ that sends $\delta$ to $\alpha$.
 
 (2) By (1), for each $\alpha$ there is $g \in \gent$ with $g(\bD(\delta^{\perp})) = \bD(\alpha^{\perp})$, so the two hyperplane sections have the same image in the quotient by $\gent$.
@@ -274,29 +274,30 @@ So the map factors through the quotient by $\Stab_{\gent}(\ZZ\delta)$.
 
 ::: {.theorem #thm:fen2-ksba-pair title="The degree-$2$ Enriques stable pair"}
 
-Let $Z$ be an Enriques surface (@def:enriques-surface) with ADE singularities and $[\mcl_Z] \in \Pic Z/\ZZ_2$ an ample numerical polarization (@def:numerical-polarization) of degree (@def:graded-object) $2$, and put $M = \mcl_Z^{\tensor 2}$.
+Let $Z$ be an Enriques surface (@def:enriques-surface) with ADE singularities and $[\mcl_Z] \in \Pic Z/\ZZ_2$ an ample numerical polarization (@def:numerical-polarization) of degree $2$, and put $M = \mcl_Z^{\tensor 2}$.
 The linear system $\abs{M}$ is base-point-free (@def:complete-linear-system) and defines a double cover $\rho \colon Z \to W$ of a quartic del Pezzo surface (@def:degree-of-del-pezzo-surface) with $4A_1$ or $A_3 + 2A_1$ singularities.
 The ramification divisor $R_Z \in \abs{M}$ of $\rho$ is ample, and the pair $(Z, \eps R_Z)$ is log canonical for $0 < \eps \ll 1$.
 Hence $\fentwo$ has a compactification $\ksbacpt{\fentwo}$ in the KSBA moduli space of pairs $(Z, \eps R_Z)$ with semi log canonical singularities, $K_Z \equiv 0$ and $R_Z$ an ample $\QQ$-Cartier divisor [@AEGS25, Def. 2.10].
 :::
 
-::: {.definition #def:coble-descended-ramification title="The descended ramification divisor $R_{\bar S}$ of a stable limit" defines="descended ramification divisor; $R_{\bar S}$"}
+::: {.definition #def:coble-descended-ramification title="The boundary divisor in a specified stable-pair family" defines="$R_{\bar S}$"}
 
-Let $(\bar S, \eps R_{\bar S})$, $0 < \eps \ll 1$, be a KSBA stable limit of the pairs $(Z, \eps R_Z)$ of @thm:fen2-ksba-pair, and let $\rho \colon \bar S \to W$ be the morphism to the quotient by the descended del Pezzo involution, so that $\bar S$ is the quotient of a K3 stable limit by the Enriques involution (@prop:fen2-limits-are-k3-quotients).
-Then $R_{\bar S}$ is the divisorial part of the ramification divisor of $\rho$ that is not contained in the double locus of $\bar S$ [@AEGS25, §2.4, printed p. 588].
-For the dlt models (@def:dlt-model) of @prop:fen2-stable-limit-strata(3), $R_{\bar S} = \tfrac{1}{2}\rho^*(B_W)$ is a reduced divisor and equals the image of the invariant ramification divisor of the K3 cover [@AEGS25, Prop. 6.1(2), printed p. 616].
-On a Type III stable limit the boundary of the Coxeter diagram (@def:coxeter-matrix) of the cusp represents $R_{\bar S}$: a cycle at cusps $1$ and $5$, and a chain at cusps $2$, $3$ and $4$ [@AEGS25, §7.3, printed p. 622].
+Let $(\overline{\mathcal S},\eps\mathcal R)\to B$ be a family in the KSBA stack of degree-two Enriques pairs and their stable limits [@AEGS25, Def. 2.10 and §5.3]. Its boundary on the Enriques locus is the ramification divisor of @thm:fen2-ksba-pair. For a fibre $\bar S$ over $b\in B$, write
+$$
+R_{\bar S}=\mathcal R|_{\bar S}
+$$
+for the specialization of this relative boundary, in the sense of the stable-pair family.
 :::
 
-::: {.question #qst:coble-stable-pair title="Is the descended Coble pair KSBA stable?"}
+For Type III fibres the boundary of the folded Coxeter diagram represents this divisor: a cycle at cusps $1$ and $5$, and a chain at cusps $2$, $3$ and $4$ [@AEGS25, §7.3]. A comparison with a divisor constructed directly on a Coble quotient is part of the following question.
 
-Let $\bar S$ be the stable quotient surface and $R_{\bar S}$ the divisor of @def:coble-descended-ramification, and consider the pair
-$$
-(\bar S, \eps R_{\bar S}), \qquad 0 < \eps \ll 1 .
-$$
-Is $R_{\bar S}$ $\QQ$-Cartier and ample, and is $(\bar S, \eps R_{\bar S})$ slc?
-For ampleness, one route descends the ample ramification divisor from the K3 cover: $K_{\bar S} + \eps R_{\bar S}$ pulls back to $\eps R_X$, with $R_X$ coming from the $(2,2)$-divisor on $Y = \PP^1 \times \PP^1$.
-For the slc condition, one route runs through the du Val singularities on the K3 cover and a finite quotient that is quasi-étale in codimension one.
+::: {.question #qst:coble-stable-pair title="Stability and divisor comparison for direct Coble quotients"}
+
+Start with a punctured degree-two Coble cover family of @def:coble-family-degree-two and its contracted generic pairs $(Z,\eps\bar W)$ of @prop:coble-nodal-ksba-specialization. Construct the quotient and stable contraction from a Kulikov or dlt model as required in @prob:stable-proj. Let $(\bar S,\eps R)$ be the resulting candidate, with $R$ obtained by specializing the assigned generic divisor through that construction.
+
+Prove that $K_{\bar S}+\eps R$ is $\QQ$-Cartier and ample, that $(\bar S,\eps R)$ is semi-log canonical, and that the relative log pluricanonical sheaves satisfy the base-change condition for a KSBA family. Compare this family, including its divisor, with the Enriques specialization of @def:coble-descended-ramification.
+
+A finite-cover argument must identify the pulled-back log canonical divisor and all ramification coefficients. For a normal degree-two quotient, the formula $R=\frac12\rho^*B$ with reduced $R$ requires $B$ to be the reduced codimension-one branch divisor, with ramification index two over each component; it cannot be inferred from reducedness on the generic fibre. The unresolved uniform ABCDE quotient comparison is @qst:abcde-two-covers. For pairs on the smooth Coble resolution, the separate target and its different log volume are @qst:coble-resolved-contracted-ksba-comparison and @prop:coble-two-pair-log-volumes.
 :::
 
 ::: {.proposition #prop:coble-quarter-singularity title="The node fixed by the involution descends to a $\frac{1}{4}(1,1)$ point"}
@@ -305,7 +306,7 @@ Let $Y = \PP^1 \times \PP^1$ with $\tau(x,y) = (-x,-y)$, let $B = (f = 0)$ be a 
 Suppose that $B$ passes through exactly one $\tau$-fixed point $p$, that the quadratic term of $f$ at $p$ is nondegenerate (@def:polarization), and that $B$ is smooth away from $p$.
 Let $\iota_{\Co}(x,y,z) = (-x,-y,-z)$; this is the formula of the Enriques involution $\ien$ (@def:enriques-surface) of @sec-aegs-projective.
 
-1. The curve $B$ has an ordinary (@def:two-elementary-isotropic-types) node at $p$, and $X^\sharp$ has an $A_1$ singularity over $p$ that $\iota_{\Co}$ fixes.
+1. The curve $B$ has an ordinary node at $p$, and $X^\sharp$ has an $A_1$ singularity over $p$ that $\iota_{\Co}$ fixes.
 
 2. The quotient $\bar S = X^\sharp/\iota_{\Co}$ has a cyclic quotient singularity of type $\frac{1}{4}(1,1)$ at the image of this $A_1$ point.
 
@@ -324,56 +325,60 @@ This point is $(p, 0)$, because $f(p) = 0$, and $\iota_{\Co}(p, 0) = (\tau(p), 0
 Let $q \colon X^\sharp \to \bar S$ be the quotient map.
 The resolution $r$ commutes (@def:commutative-diagram) with the two involutions, so it induces $\mu$ with $\mu \circ \psi = q \circ r$.
 Hence $\mu(C) = q(r(E))$, which is the image of the $A_1$ point, and by (2) this is the $\frac{1}{4}(1,1)$ point.
-The curve $E$ is $\iota_{\Co}$-invariant, so $\psi^{-1}(C) = E$.
+The curve $E$ is the ramification curve over $C$, so $(\psi^{-1}C)_{\mathrm{red}}=E$ and $\psi^*C=2E$.
 Over the complement of the $A_1$ point, $r$ restricts to an equivariant isomorphism $\wX \setminus E \to X^\sharp \setminus r(E)$.
 So $\mu$ restricts to an isomorphism $\wV \setminus C \to \bar S \setminus \mu(C)$.
 :::
 
 ## The restricted ramification semifan
 
-::: {.conjecture #conj:restricted_ramification_semifan}
+::: {.remark #rmk:restricted_ramification_semifan-status title="Normalized arithmetic restriction and the failed literal marking rule"}
 
-The semitoroidal model of the polarized Coble locus is obtained by restricting the Enriques ramification semifan (@def:semitoroidal-compactification) of the degree-$2$ compactification problem to the hyperplane cut out by the Coble root, and keeping exactly those walls (@not:coxeter-polytope-faces) whose relative interiors meet the Coble positive cone (@not:reflection-groups-sign-convention).
-Under this restriction, a Coble wall is irrelevant precisely when every Enriques wall restricting to it is already irrelevant.
+The normalized arithmetic restriction is proved by @thm:coble-semitoroidal-normalized-closure and @cor:coble-polarized-semitoroidal-closures: the normalized closure of the degree-two Heegner locus is the semitoroidal compactification whose maximal cones are the full-dimensional intersections $\mathcal F^k\cap\delta^\perp$, $k=2,3,4,5$, with the induced faces and rank-two compatibility data. @thm:coble-pair-semifan computes those restricted generalized Coxeter semifans and their effective markings. The full setwise stabilizer and normalization hypotheses of @rmk:coble-arithmetic-restriction-normalization are part of the statement, and the actual degree-two group is handled by @thm:gamma-co-is-the-stack-monodromy and @thm:o2-positive-parabolic-families.
+
+The former additional rule that a restricted Coble wall is irrelevant exactly when every Enriques wall restricting to it is irrelevant is false at cusp $3$ node $11$. The replacement is @thm:semifan-restriction(3): intersect the semifan rather than the raw chamber walls and compute the effective marks dihedrally. The arithmetic conclusions are fans at cusps $2,3,4$ and a nonfan at cusp $5$, with two raw ideal-ray incidences in the displayed cusp-$5$ chamber having infinite effective irrelevant parabolic subgroup before arithmetic orbit identification. No equal-cone assertion is a statement about stable-pair separation.
 :::
 
 ## Comparison with the KSBA compactification
 
-::: {.conjecture #conj:ksba_semitoroidal_comparison}
+::: {.question #prob:ksba_semitoroidal_comparison_residual title="Geometric comparison after normalized arithmetic restriction"}
 
-After normalization, the KSBA compactification (@def:ksba-compactification) of the polarized Coble locus agrees with the semitoroidal compactification (@def:semitoroidal-compactification) induced by the restricted ramification semifan.
-Degenerations at a marked cusp whose marked roots lie in different $\Gamma_{\Co,2}$-orbits are then not identified in the KSBA boundary.
-That marked-root statement is @conj:no_moduli_loss, and as a statement it is the boundary Torelli statement that an isomorphism of stable pairs over the cusp induces an element of $\Gamma_{\Co,2}$ carrying one marked root to the other, with the converse.
-It is one of the four inputs this identification records (A7, research#650), so the identification cannot be used to establish it.
+Let $Y_{\mathrm{con}}$ be the normalization of the reduced coarse KSBA closure $\bar\Delta$ of the contracted degree-two Coble pairs $(Z,\eps\bar W)$, and let $n\colon Y_{\mathrm{con}}\to\bar\Delta$ be its normalization morphism (@prop:coble-nodal-ksba-specialization; @cor:coble-degree-two-ksba-normalization). The isomorphism of $Y_{\mathrm{con}}$ with the restricted semitoroidal compactification is @cor:coble-polarized-semitoroidal-closures.
+
+Construct the direct Coble degenerations, their quotient and stable contraction from the integral affine and dlt models in @prob:restricted-semifan, and compare their classifying morphism with $n$. Determine the boundary fibres of $n$, including any identifications of branches and their conductor data. For a geometrically defined additional boundary root, prove or refute the original common-cusp equivalence of research#760 in @conj:no_moduli_loss, including its converse without fixing the remaining degeneration data. Retain separately research#759's comparison of degenerations that differ only in their marked root and the explicitly constrained variant in that question. The case of cusp $5$ is @qst:cusp-five-stable-pairs.
+
+These are the geometric comparisons of research#650, #759 and #760. The further direct projective comparison and four period-map compatibilities of research#671 remain required. If the intended compactification parameterizes the resolved pairs $(S,\frac12 C+\eps W)$, its comparison with $Y_{\mathrm{con}}$ is the additional question @qst:coble-resolved-contracted-ksba-comparison; their log volumes differ by @prop:coble-two-pair-log-volumes.
 :::
 
-::: {.proposition #prop:ksba-period-extension-conditional title="Period extension under the compactification comparison"}
+::: {.proposition #prop:ksba-period-extension-normalized-closure title="Period extension from normalized arithmetic restriction"}
 
-If @conj:ksba_semitoroidal_comparison holds, then the period map of the polarized Coble locus extends from the normalization of its KSBA compactification (@def:ksba-compactification) to the Baily--Borel compactification of its period quotient.
+The period map of the polarized Coble locus extends from the normalization of its KSBA compactification (@def:ksba-compactification) to the Baily--Borel compactification of its period quotient. No marked-root boundary Torelli assertion is needed.
+:::
+
+::: {.proof}
+
+@cor:coble-polarized-semitoroidal-closures identifies the normalized closure with the semitoroidal compactification for the restricted semifans. Compose this existing identification with the semitoroidal morphism to the Baily--Borel compactification in @cor:toroidal-to-baily-borel. On the interior, the composite is the original period map.
+:::
+
+
+::: {.proposition #prop:marking-line-no-coble-lift title="The transported node class has no lift in $T_\Co$"}
+
+Let $I=\ZZ\eta_I\subset T_\Co=\delta^\perp\subset T_\En$ be an isotropic line. Every lift of the transported node class $[\pm\delta]\in K_I/\{\pm1\}$ has the form $\pm\delta+k\eta_I$ and satisfies
+$$
+(\pm\delta+k\eta_I,\delta)=\mp2.
+$$
+Thus this class has no lift in $T_\Co$ and cannot be an additional $T_\Co$-root.
 :::
 
 ::: {.proof}
 
-Under the conjectured identification, the normalized KSBA space is semitoroidal. Compose this identification with the semitoroidal morphism to the Baily--Borel compactification in @cor:toroidal-to-baily-borel. On the interior, the composite is the original period map.
-:::
-
-
-::: {.proposition #prop:marking-line-no-coble-lift title="The marking-line root of a marked cusp lies in no $\Gamma_{\Co,2}$-orbit"}
-
-At each marked cusp $[I]$ among Sterk's cusps $3$, $4$ and $5$, with representative $\eta_I \in T_\Co = \delta^{\perp\ten}$ and boundary lattice $K_I = \eta_I^{\perp\ten}/\ZZ\eta_I$, the marking-line root $[\pm\delta] \in K_I$ has $\delta$-pairing $-\delta^2 = 2 \neq 0$.
-Every lift $\pm\delta + k\eta_I$ with $k \in \ZZ$ pairs with $\delta$ as $\pm\delta^2 = \mp 2 \neq 0$, so no lift lies in $T_\Co = \delta^{\perp\ten}$, and the marking-line root lies in no $\Gamma_{\Co,2}$-orbit.
-:::
-
-::: {.proof}
-At the marked cusps the representative is orthogonal to the Coble root, $\eta_I \cdot \delta = 0$ (`computations/reports/coble_cusp-admissibility-run.txt`), and every lift therefore pairs with $\delta$ as $\pm\delta^2 + k(\eta_I \cdot \delta) = \mp 2 + 0 \neq 0$.
-A vector of $T_\Co = \delta^{\perp\ten}$ pairs trivially with $\delta$, so no lift lies in $T_\Co$, and $R_{\gent}$ is a subgroup of $\Orth(T_\Co)$ by @prop:gamma-co-images(3): the marking-line root is outside the domain of the group.
-The white nodes certify which root is the marking line: at cusps $3$ and $4$ it is Sterk's label $8$, at cusp $5$ his label $11$, each certified ``is $\pm\delta$: True'', and the root vectors carry $U$-coordinates $(-1, 1)$, of $\delta$-pairing $2$, while the remaining admissible roots carry $U$-coordinates $(1, 1)$, of $\delta$-pairing $0$ (`computations/reports/coble_cusp-admissibility-run.txt`, `computations/reports/coble_enriques-white-root-facets-run.txt`).
+Use $(\eta_I,\delta)=0$ and $\delta^2=-2$. At the printed marked cusps, the node class is label $8$ at cusps $3$ and $4$, and label $11$ at cusp $5$ (@thm:coble-cusp-admissibility). Its nonzero pairing with $\delta$ distinguishes it from the additional roots in each case.
 :::
 
 ::: {.theorem #thm:face-irrelevant-marking title="Every admissible $T_\Co$-root at a marked cusp cuts the same cone of the restricted semifan"}
 
 Let $[I]$ be a marked $0$-cusp among Sterk's cusps $3$, $4$ and $5$, with boundary lattice $K_I = \eta_I^{\perp\ten}/\ZZ\eta_I$, fundamental chamber $\mathfrak{C}_I$ of the reflection group (@def:reflection-group) of $K_I$, and restricted Enriques semifan $\semifan{F}_I$ whose irrelevant roots are the foldings (@def:folding-bc) of the irrelevant roots of the K3 diagram (@prop:fen2-stable-limit-strata(1)).
-For a simple root $r$ of $K_I$, that is a vertex of the Coxeter diagram (@def:coxeter-matrix) $G_I$ of the cusp, let $\mathfrak{f}(r)$ be the cone (@def:closed-cone) of $\semifan{F}_I$ whose relative interior contains the relative interior of $r^{\perp}\intersect\mathfrak{C}_I$; it is unique, and one exists, because the relative interiors of the cones of $\semifan{F}_I$ partition its support. Of the two objects the question offers this is the smallest cone, and not the restricted fan: the fan $r^{\perp}\intersect\semifan{F}_I$ lies in a hyperplane that depends on $r$, so two of them are compared only after an identification is chosen, whereas $\mathfrak{f}(r)$ is a cone of the one semifan $\semifan{F}_I$ and is comparable without one. The restricted fan is not computed here.
+For a simple root $r$ of $K_I$, that is a vertex of the Coxeter diagram (@def:coxeter-diagram) $G_I$ of the cusp, let $\mathfrak{f}(r)$ be the cone (@def:closed-cone) of $\semifan{F}_I$ whose relative interior contains the relative interior of $r^{\perp}\intersect\mathfrak{C}_I$; it is unique, and one exists, because the relative interiors of the cones of $\semifan{F}_I$ partition its support. Of the two objects the question offers this is the smallest cone, and not the restricted fan: the fan $r^{\perp}\intersect\semifan{F}_I$ lies in a hyperplane that depends on $r$, so two of them are compared only after an identification is chosen, whereas $\mathfrak{f}(r)$ is a cone of the one semifan $\semifan{F}_I$ and is comparable without one. The restricted fan is not computed here.
 
 1. If $r$ is relevant then $\mathfrak{f}(r)$ is the wall (@not:coxeter-polytope-faces) $r^{\perp}\intersect\overline{\mathfrak{C}_I}$, of codimension one in $\mathfrak{C}_I$. If $r$ is irrelevant then $\mathfrak{f}(r)$ is the maximal cone (@def:maximal-cone-of-fan) $\mathfrak{C}_I^{\mathrm{gen}} = \bigcup_{h\in W^{\mathrm{irr}}_I} h(\mathfrak{C}_I)$ of $\semifan{F}_I$, and that value does not depend on which irrelevant root $r$ is.
 
@@ -382,7 +387,7 @@ For a simple root $r$ of $K_I$, that is a vertex of the Coxeter diagram (@def:co
 3. At cusp $5$ the three admissible $T_\Co$-roots lie in pairwise distinct classes of $K_5$ (`computations/reports/coble_coble-root-orbits-run.txt`), and
 $$\mathfrak{f}(r_{12}) = \mathfrak{f}(r_{13}) = \mathfrak{f}(r_{14}) = \mathfrak{C}_5^{\mathrm{gen}} .$$
 
-So a face of the restricted semifan cannot separate the three marked roots (@def:coble-marked-root) at cusp $5$: they cut one and the same cone. What a face could separate is a pair of roots of different $\Gamma_{\Co,2}$-orbits, and at the marked cusps every admissible $T_\Co$-root is irrelevant, so it is no face that separates them.
+So a face of the restricted semifan cannot separate the three additional $T_\Co$-roots at cusp $5$: they cut one and the same cone. What a face could separate is a pair of roots of different $\Gamma_{\Co,2}$-orbits, and at the marked cusps every admissible $T_\Co$-root is irrelevant, so it is no face that separates them.
 :::
 
 ::: {.proof}
@@ -395,114 +400,259 @@ That no admissible root at cusp $5$ is relevant is consistent with the count of 
 
 **(3).** For two of the three root vectors $r_a$, $r_b$ the record computes the rank over $\QQ$ of the pair $(\eta_5, r_a - r_b)$ and obtains $2$ in all three cases. A difference in $\eta_5^{\perp\ten}$ that is not a rational multiple of $\eta_5$ is not a class difference in $K_5$, so the three classes are distinct. With (2) each of the three is irrelevant, so (1) gives the common value $\mathfrak{C}_5^{\mathrm{gen}}$; the fold data of `computations/reports/coble_irrelevant-marking-face-run.txt` print that value, and the same one at cusps $3$ and $4$, where the single admissible root leaves no pair to compare.
 
-Distinct classes are not necessarily inequivalent. For the three indicated roots the orbit problem, including the reading in the cusp quotient, is decided by @rmk:coble-root-orbits-cusp-five. That argument uses a discriminant-block invariant under the **whole** group $R_{\gent}$, not a negative search through a supplied stabilizer family. It also exhibits an integral orientation-preserving symmetry fixing the cusp and interchanging labels $13$ and $14$. Thus the orbit partition is $\{12\},\{13,14\}$ both for $R_{\gent}$ and, by @thm:gamma-co-is-the-stack-monodromy, for $\Gamma_{\Co,2}$. The assertion about the common cone does not identify these roots with curves of the KSBA stable pair.
+Distinct classes are not necessarily inequivalent. For the three indicated roots the orbit problem, including the reading in the cusp quotient, is decided by @prop:coble-root-orbits-cusp-five. That argument uses a discriminant-block invariant under the **whole** group $R_{\gent}$, not a negative search through a supplied stabilizer family. It also exhibits an integral orientation-preserving symmetry fixing the cusp and interchanging labels $13$ and $14$. Thus the orbit partition is $\{12\},\{13,14\}$ both for $R_{\gent}$ and, by @thm:gamma-co-is-the-stack-monodromy, for $\Gamma_{\Co,2}$. The assertion about the common cone does not identify these roots with curves of the KSBA stable pair.
 
 :::
 
-## The class of the contracted curve in the boundary lattice
+## The node class and additional boundary roots
 
-::: {.definition #def:coble-marked-root title="The marked root of a degeneration at a marked cusp" defines="$K_I$; vanishing class; $\nu_\xi$; marked root; $\kappa_{[I]}(\xi)$"}
+::: {.definition #def:coble-marked-root title="The node class and its image at a marked cusp" defines="$K_I$; vanishing class; $\nu_\xi$; marked root; $\kappa_{[I]}(\xi)$"}
 
-Let $[I]$ be a marked $0$-cusp, $\eta_I$ a representative of its isotropic line, and $K_I = \eta_I^{\perp\ten}/\ZZ\eta_I$; let $\delta$ be the Heegner vector of @lem:coble-heegner-vector, so that $\delta^{\perp\ten} = T_\Co$.
-Let $\xi$ be a degeneration at $[I]$ whose general member is a smooth degree-two Enriques pair, whose K3 cover is $X$, whose KSBA limit is $(\bar S,\eps R_{\bar S})$, and which meets the Coble locus transversally at the parameter $0$, where the K3 cover acquires its ordinary (@def:two-elementary-isotropic-types) double point.
-Let $\nu_\xi$ be the **vanishing class** of that double point: the class, up to sign, of the cycle that vanishes at the parameter, that is, the class of the local system $R^2$ of the family that is algebraic at $0$.
-The **marked root** of $\xi$ is
+Let $\xi$ be a transverse smoothing of the nodal K3 cover $X^\sharp$ in @prop:coble-quarter-singularity, with smooth Enriques K3 covers over the punctured smoothing disc, as constructed in @prop:coble-nodal-ksba-specialization. Choose a marking of its nearby anti-invariant integral cohomology by $T_\En$. Write $\nu_\xi\in T_\En/\{\pm1\}$ for the vanishing class of the node.
+
+For a degeneration of such nodal covers towards a marked cusp $I=\ZZ\eta_I$, also specify a compatible transverse smoothing and parallel transport of this class. When $\nu_\xi\perp\eta_I$, put
 $$
-\kappa_{[I]}(\xi) \definedas [\,\nu_\xi\,] \;\in\; K_I ,
+K_I=\eta_I^{\perp T_\En}/\ZZ\eta_I,\qquad
+\kappa_{[I]}(\xi)=[\nu_\xi]\in K_I/\{\pm1\}.
 $$
-the image in the boundary lattice of the vanishing class of the node.
+The term *marked root* in this definition denotes this transported node class.
 :::
 
-::: {.proposition #prop:coble-marking-class-is-heegner title="The vanishing class of the node is the Heegner vector"}
+::: {.proposition #prop:coble-marking-class-is-heegner title="The node class defines the Coble Heegner branch"}
 
-Let $(\bar S,\eps R_{\bar S})$ be a KSBA stable limit at a marked $0$-cusp $[I]$, let $C\subset\wV$ and $E\subset\wX$ be the curves of @prop:coble-quarter-singularity(3), and let $\xi$ be a degeneration to it as in @def:coble-marked-root.
+For the transverse smoothing in @def:coble-marked-root:
 
-1. The curves are functions of the limit: $|-2K_{\wV}| = \theset{C}$ is a single curve, $E = \psi^{-1}(C)$ is a single curve, and $E$ is the exceptional curve of the resolution of the unique node of the K3 cover, the node that the involution fixes.
-2. The vanishing class is primitive of square $-2$ and satisfies $\iota^*\nu_\xi = -\nu_\xi$; hence $\nu_\xi\in T_\En$.
-3. $\nu_\xi$ is orthogonal to $T_\Co$, and therefore $\nu_\xi = \pm\delta$; hence $\kappa_{[I]}(\xi) = [\pm\delta]$, which is a class of $K_I$, and it does not depend on the degeneration, the smoothing, the Kulikov model (@def:kulikov-model), or the marking of the Coble lattice, that is, on $\Gamma_{\Co,2}$. It does depend on a marking taken one level up: the markings modulo $\gent$ carry $\delta$ to the whole $\gent$-orbit of $\delta$, and by @thm:coble-cusp-admissibility(1) the classes so obtained are exactly the admissible roots of the cusp, so at cusp $5$ the four classes $11$, $12$, $13$, $14$ (@thm:coble-cusp-admissibility(2)). @rmk:coble-marking-conventions names the two conventions.
+1. The central resolved quotient has the unique curve $C\in|-2K_S|$ of @prop:coble-quarter-singularity. The exceptional curve of the resolved K3 cover is $E=(\psi^{-1}C)_{\mathrm{red}}$, and $\psi^*C=2E$.
+2. The nearby vanishing class is primitive, has square $-2$, and is anti-invariant under the nearby Enriques involution.
+3. Its Hodge locus is the local Coble Heegner branch. In a marking identifying that branch with $\delta^\perp$ for the vector of @lem:coble-heegner-vector, $\nu_\xi=\pm\delta$. Along a degeneration within this fixed marked branch, $\kappa_{[I]}(\xi)=[\pm\delta]$ whenever $I\subset\delta^\perp$.
+
 :::
 
 ::: {.proof}
 
-**(1).** @prop:coble-quarter-singularity(1) and (3): the branch curve has exactly one node, at the $\tau$-fixed point, $X^\sharp$ has one $A_1$ singularity fixed by $\iota_\Co$, and the resolution contracts exactly $C$; @prop:coble-from-nodal-enriques-cover identifies the quotient of the nodal K3 cover with the Coble surface and $C$ with the proper transform (@def:strict-transform) of the sextic, the single curve of $\abs{-2K_{\wV}}$. The curve $E$ is the exceptional curve of that node, unique because the node is.
+The first assertion is @prop:coble-quarter-singularity(3), with the ramification multiplicity of the double cover written explicitly. After the quadratic base change of the transverse $A_1$ smoothing, simultaneous resolution identifies the vanishing class with the class of $E$ (@prop:coble-nodal-ksba-specialization). Adjunction on the resolved K3 surface gives $E^2=-2$, and an integral class of square $-2$ is primitive.
 
-**(2).** The resolution of the node is smooth at $E$ and $E$ is a smooth rational curve with $E\cdot K = 0$ on a K3 surface, so $2g-2 = E^2+E\cdot K$ gives $\nu_\xi^2 = -2$; a $(-2)$-class is primitive.
-For the sign of the involution: in the model of @prop:coble-quarter-singularity, $X^\sharp = \theset{z^2 = f(x,y)}$ and $\iota_\Co(x,y,z) = (-x,-y,-z)$, so on a smoothing $\theset{z^2 = f+\eps}$ of the node a fixed point of $\iota_\Co$ would need $x = y = z = 0$ and $\eps = 0$. So $\iota_\Co$ acts on the vanishing cycle (@cons:lefschetz-periods), a $2$-sphere, without fixed points; an involution of $S^2$ with no fixed point is the antipodal map, of degree (@def:graded-object) $-1$ on $H^2$, so $\iota^*\nu_\xi = -\nu_\xi$.
-The anti-invariant lattice of the K3 cover of a degree-two Enriques surface is the orthogonal complement of $\pi^*H^2(Y)\cong S_\En = U(2)\oplus E_8(2)$ in $L = H^2(X_t)$; it is even and $2$-elementary of signature $(2,10)$, with $a = 10$ because $\det\pi^*H^2(Y) = 2^{10}$ and coparity $0$ because its discriminant form is the negative of that of $\pi^*H^2(Y)$ (@thm:nikulin-gluing), and an indefinite even $2$-elementary lattice is determined by those invariants [@AEGS25, §2.3, printed p. 586]; $T_\En = U\oplus U(2)\oplus E_8(2) = (12,10,0)_2$ is that lattice [@AEGS25, Lemma 2.4 and Definitions 2.5--2.7, printed pp. 586--587]. So $\nu_\xi\in T_\En$.
+On the nearby Milnor fibre the involution $(x,y,z)\mapsto(-x,-y,-z)$ has no fixed point: its only possible fixed point is the origin, which lies only on the singular fibre. The Milnor fibre has the cohomology of $S^2$. Its equivariant Lefschetz number is zero, since a free involution admits a triangulation with simplices in exchanged pairs. Thus $1+\operatorname{tr}(\iota^*|H^2)=0$, and the vanishing class is anti-invariant. The nearby anti-invariant lattice is $T_\En$ [@AEGS25, Lemma 2.4 and Defs. 2.5--2.7].
 
-**(3).** At the parameter the class $\nu_\xi$ is that of the curve $E$, hence algebraic; and $T_\Co$ is the period lattice of the resolved K3 cover, namely $N = \generators{2}\oplus U(2)\oplus E_8(2)$ [@DK13, (3.6) and Prop. 3.2, printed p. 513], which is $\delta^{\perp\ten}$ [@lem:coble-heegner-vector]. Hence $\nu_\xi\perp\delta^{\perp\ten}$.
-Since $\delta^2 = -2\ne0$, one has $\ten\otimes\QQ = \QQ\delta\perp(\delta^{\perp\ten}\otimes\QQ)$, so $\nu_\xi = a\delta$ with $a\in\QQ$; $\delta$ primitive and $\nu_\xi\in\ten$ give $a\in\ZZ$, and $\nu_\xi^2 = -2a^2 = -2$ gives $a = \pm1$, that is $\nu_\xi = \pm\delta$.
-At a marked cusp $\delta\perp\eta_I$ (@thm:coble-cusp-admissibility(2)), so $[\pm\delta]\in K_I$ is defined; and nothing in (2) and (3) refers to the member, to the smoothing family, to a Kulikov model or to the marking.
-
-**(The hyperplane of [@AEGS25].)** The two statements above do not use the vector $\alpha$ of [@AEGS25], and they identify it: $\Delta = \alpha^{\perp}$ parameterizes the quotients of nodal K3 surfaces (@def:nodal-k3-surface) by an involution fixing a node [@AEGS25, printed p. 587], and a member has that node only if the vanishing class is algebraic at it, so $\Delta\subseteq\nu_\xi^{\perp}$; both are hyperplanes in the same period domain, so $\alpha^{\perp} = \nu_\xi^{\perp}$ and, both vectors primitive of square $-2$, $\alpha = \pm\nu_\xi = \pm\delta$.
+In the simultaneous resolution, the exceptional class becomes algebraic precisely on the local nodal discriminant. Hence the period equation of that branch is $(\omega,\nu_\xi)=0$. The Coble divisor is this nodal discriminant [@AEGS25, Def. 2.7 and the following discussion; @DK13, §8]. Identifying the branch with $\delta^\perp$ identifies its rational normal line with $\QQ\delta$. Two primitive integral normals of square $-2$ differ by sign, so $\nu_\xi=\pm\delta$. Parallel transport within this marked branch preserves the normal line. If $\eta_I\perp\delta$, its image in $K_I/\{\pm1\}$ is defined and equals $[\pm\delta]$.
 :::
 
-::: {.remark #rmk:coble-marked-root-scope title="What this identification gives, and what it does not"}
+::: {.remark #rmk:coble-marked-root-scope title="The node class and a root in $T_\Co$"}
 
-Two readings, and it settles one of them.
+The proposition concerns the nodal cover at an interior Coble period and its transported class. It does not assert that a reducible Type II or Type III KSBA limit has a smooth anti-bicanonical curve $C$, or that the final stable pair recovers the transported class.
 
-**The contracted-curve reading is settled.** By @prop:coble-marking-class-is-heegner the class of the contracted anti-bicanonical curve at a marked cusp is $\pm\delta$ at every degeneration and every marking: it is one class, and a statement phrased as "two degenerations at $[I]$ whose marked roots are inequivalent are not identified in the KSBA boundary" has no instance when "marked root" means that class.
-This is not the argument withdrawn in @warn:no-moduli-loss-vacuity: that one compared the three $T_\Co$-roots at cusp $5$ through two isometries of $\ten$ and turned on $\gent$-membership, while this one never mentions those roots.
-
-**The $T_\Co$-root reading is not touched by it, and it is what @conj:no_moduli_loss carries.** A $T_\Co$-root is a class of $K_I$ with a lift $w\in T_\Co$ of square $-2$ (@thm:coble-cusp-admissibility(1), @thm:face-irrelevant-marking(2)); the contracted curve's class is $[\pm\delta]$ and $\delta\notin T_\Co = \delta^{\perp\ten}$, so the two sets of classes are disjoint and no identity between a $T_\Co$-root and the curve's class can be proved or refuted by this identification. At cusp $5$ the curve's class is Sterk's label $11$, which @prop:marking-line-no-coble-lift certifies to be $[\pm\delta]$, and the three $T_\Co$-roots are his labels $12$, $13$ and $14$; at cusps $3$ and $4$ the curve's class is label $8$ and the $T_\Co$-root is label $12$, respectively $10$ (@thm:coble-cusp-admissibility(2), @thm:face-irrelevant-marking(2)).
-So a $T_\Co$-root is a class attached to the degeneration and its marking and not to the contracted curve, and the two-orbit computation of @rmk:coble-root-orbits-cusp-five decides the $T_\Co$-root question, which is @conj:no_moduli_loss's and research#760's, not the contracted-curve question, which is @prop:coble-marking-class-is-heegner's and is closed.
+The node class lies on $\ZZ\delta$, whereas $T_\Co=\delta^\perp$. At a cusp $I\subset T_\Co$, every lift $\pm\delta+k\eta_I$ has nonzero pairing with $\delta$ (@prop:marking-line-no-coble-lift). Consequently no additional root with a lift in $T_\Co$ is this node class. In the printed cusp-five diagram the node class is label $11$, while the additional $T_\Co$-roots are labels $12,13,14$ (@thm:coble-cusp-admissibility). Their arithmetic orbit partition is @prop:coble-root-orbits-cusp-five. A geometric assignment of one of these additional roots to an actual degeneration is required in @conj:no_moduli_loss.
 :::
 
-::: {.remark #rmk:coble-marking-conventions title="Two marking conventions, and where the marked-root statement has content"}
+::: {.remark #rmk:coble-marking-conventions title="Ambient markings and a fixed Coble Heegner branch"}
 
-The two readings of the preceding remark are two conventions for what a marking is, and each one leaves a different statement.
+The Coble marking identifies the anti-invariant lattice of a resolved cover with the fixed lattice $T_\Co$; this lattice need not equal the surface's transcendental lattice at a special period (@def:coble-moduli-functor). Its degree-two marking changes are governed by $\Gamma_{\Co,2}$ (@def:gamma-co-groups).
 
-**The Coble convention.** A marking identifies the transcendental lattice of the resolved K3 cover with $T_\Co = \delta^{\perp\ten}$, and markings are considered modulo $R_{\gent}$: this is the full restricted stabilizer of @def:gamma-co-groups(4); its component-preserving subgroup is the actual degree-two monodromy by @thm:gamma-co-is-the-stack-monodromy. There the marked root is the single class $[\pm\delta]$ (@prop:coble-marking-class-is-heegner(3)), so the hypothesis of the marked-root statement is not met and the statement holds.
-
-**The Enriques convention.** The marking is taken on the ambient Enriques lattice, so markings are considered modulo $\gent$; the marked root is then $[h\delta]$ for the marking $h$, and by @thm:coble-cusp-admissibility(1) the values at a marked cusp are exactly its admissible roots. On this convention the marked root is data of the marking, so the separation statement is a statement about the forgetful map from markings to stable pairs and not about curves on $\bar S$.
-
-**Where the content is.** On the Coble convention the statement is a corollary of @prop:coble-marking-class-is-heegner and is settled. On the Enriques convention the semitoroidal compactification of $\bD(T_\Co)/\Gamma_{\Co,2}$ has boundary data determined by its semifan, so it does not follow merely from inequivalence of decorated roots that their images are distinct; what such a statement can carry is then the transport to the KSBA boundary, which is the identification of @conj:ksba_semitoroidal_comparison, A7 of research#650, whose own question is when a semitoroidal compactification restricted to a Heegner divisor is semitoroidal.
-So the KSBA-boundary form of the marked-root statement is not a statement that research#759 proves on the second convention: what this page carries of it is the definition of the root (@def:coble-marked-root), the proof that it is $[\pm\delta]$ in the Coble convention (@prop:coble-marking-class-is-heegner), the form of what the comparison would transport (this remark), and the complete decision of the orbit question at cusp $5$ by the invariant and positive witness of @rmk:coble-root-orbits-cusp-five.
-
+An ambient Enriques marking identifies the nearby Enriques anti-invariant lattice with $T_\En$. Changing it by $g\in\gent$ changes both the period and the Heegner normal:
+$$
+(\omega,\ZZ\delta)\longmapsto(g\omega,\ZZ g\delta),\qquad
+g(T_\Co)=(g\delta)^\perp.
+$$
+The simultaneous quotient and its stabilizers are computed in @prop:coble-ambient-marking-comparison. A geometric additional root in a fixed $T_\Co$ is the separate datum sought in @conj:no_moduli_loss.
 :::
 
-::: {.lemma #lem:coble-root-separation-transport title="Root separation transports along an identification that preserves the marked side"}
+::: {.lemma #lem:coble-root-separation-transport title="Root separation and the normalization morphism"}
 
-Let $\Gamma\definedas\Gamma_{\Co,2}$, $F\definedas\bD(T_\Co)/\Gamma$ (@def:gamma-co-groups(5)), and let $\semitorcpt{F}$ be a semitoroidal compactification of $F$ (@def:semitoroidal-compactification).
-Let $\pi$ send a marked degeneration at a marked cusp to its boundary point in $\semitorcpt{F}$, and let $\pi^{K}$ send it to its point of the KSBA boundary.
-Suppose:
+Let $n\colon Y_{\mathrm{con}}\to\bar\Delta$ be the normalization morphism in @prob:ksba_semitoroidal_comparison_residual. Let $\mathscr S$ be a collection of actual geometrically root-marked degenerations at a fixed cusp $I$, with maps
+$$
+\pi\colon\mathscr S\to Y_{\mathrm{con}}(\CC),\qquad
+q=n\circ\pi\colon\mathscr S\to\bar\Delta(\CC),\qquad
+\kappa\colon\mathscr S\to\mathscr R_I,
+$$
+where $q$ assigns the isomorphism class of the stable limit and $\mathscr R_I$ is the set of additional root classes modulo $\Stab_{\Gamma_{\Co,2}}(I)$. Assume that $\kappa$ is constant on the fibres of $\pi$.
 
-1. $\pi$ is well defined, and two marked degenerations have the same image in $\semitorcpt{F}$ exactly when their markings differ by an element of $\Gamma$;
-2. the marked root of a marked degeneration is a function of the marking modulo $\Gamma$ (@def:coble-marked-root);
-3. after normalization of $\ksbacpt{\fco}$ there is an isomorphism $\varphi\colon\ksbacpt{\fco}\to\semitorcpt{F}$ with $\varphi\circ\pi^{K} = \pi$.
-
-Then two marked degenerations at a marked cusp whose marked roots lie in different $\Gamma$-orbits are not identified in the KSBA boundary.
+1. Different $\kappa$-values imply different points of $Y_{\mathrm{con}}$.
+2. They imply nonisomorphic stable limits if $n$ is injective on $\pi(\mathscr S)$.
+3. Without this injectivity hypothesis, separation of stable limits is equivalent to constancy of $\kappa$ on the fibres of $q$.
 :::
 
 ::: {.proof}
 
-By (2) the marked root is constant on the fibres of $\pi$, so marked roots in different $\Gamma$-orbits put the two degenerations in different fibres of $\pi$; by (1) their images in $\semitorcpt{F}$ differ; by (3), an isomorphism commuting with the forgetful maps, their images in $\ksbacpt{\fco}$ differ.
+The first assertion is the contrapositive of the fibre-constancy hypothesis. For the second, compose the resulting inequality with the injective restriction of $n$. The third states exactly that $q(\xi_1)=q(\xi_2)$ implies $\kappa(\xi_1)=\kappa(\xi_2)$; its contrapositive is the desired separation.
 :::
 
-::: {.remark #rmk:coble-transport-hypotheses title="The transport lemma's actual hypotheses"}
+::: {.remark #rmk:coble-transport-hypotheses title="The geometric hypotheses of root separation"}
 
-The transport lemma @lem:coble-root-separation-transport is conditional. Its hypothesis (1) is **not** a consequence of the construction of a semitoroidal compactification: the latter quotients boundary data determined by its semifan and does not a priori retain an independently chosen root decoration. In particular the Baily--Borel quotient has a single point for each isotropic-line orbit, and at the fixed cusp $\eta_5$ the two distinct marked-root orbits of @rmk:coble-root-orbits-cusp-five map to the same unmarked zero-cusp. Distinct root orbits do not by themselves imply different points of a finer compactification either. The cone equality of @thm:face-irrelevant-marking(3) further shows why one cannot infer such separation from a face of the restricted semifan. One needs a construction of the decorated boundary map and a proof that its root datum is determined by its image. Hypothesis (2) holds for the root as a decoration on its own quotient; it does not assert that the unmarked KSBA object determines that decoration. Hypothesis (3) is the comparison of compactifications compatible with the actual families, not just an abstract isomorphism of spaces (research#650). Neither (1) nor (3) is supplied by the arithmetic monodromy theorem.
+The normalized-closure theorem supplies $Y_{\mathrm{con}}$ and $n$, but neither the additional root assignment $\kappa$ nor its constancy on stable-pair fibres. These are the construction and recovery questions in @conj:no_moduli_loss. At cusp $5$, the two arithmetic root orbits map to one Baily--Borel zero-cusp, and their walls cut the same restricted semifan cone (@prop:coble-root-orbits-cusp-five; @thm:face-irrelevant-marking). Neither calculation determines the fibres of $n$ or identifies an additional root on a stable surface.
 :::
 
 ::: {.remark #rmk:coble-transport-failure title="The unpolarized arithmetic quotient forgets the additional polarization data"}
 
-The actual groups satisfy $\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T)\subset\Gamma_\Co=\Orth^+(T)$ by @thm:gamma-co-is-the-stack-monodromy. Their arithmetic forgetful map has generic degree $67\,456$, and the four polarized zero-cusps map to the single unpolarized zero-cusp. This follows from the integral orbit theorems, not a claim about stable pairs. The transposition of the two roots in the full orthogonal group recorded in `computations/reports/coble_760-witness-12-13-run.txt` does not preserve the required marked discriminant blocks; it cannot be used to identify the polarized markings. No assertion that a particular KSBA compactification separates the two decorated root orbits is justified by either group identification.
+The universal cover-stack monodromy groups of @def:gamma-co-groups(1) and @def:gamma-co-groups(5) satisfy $\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T)\subset\Gamma_\Co=\Orth^+(T)$ by @thm:gamma-co-is-the-stack-monodromy. Their arithmetic forgetful map has generic degree $67\,456$, and the four polarized zero-cusps map to the single unpolarized zero-cusp. This follows from the integral orbit theorems, not a claim about stable pairs. The transposition of the two roots in the full orthogonal group recorded in `computations/reports/coble_760-witness-12-13-run.txt` does not preserve the required marked discriminant blocks; it cannot be used to identify the polarized markings. No assertion that a particular KSBA compactification separates the two decorated root orbits is justified by either group identification.
 :::
 
 
-::: {.conjecture #conj:no_moduli_loss title="The stable Coble quotient determines its marked Coble root"}
+::: {.definition #def:coble-additional-root-marking title="Additional root data on a Coble degeneration" defines="additional root marking"}
 
-The stable quotient is $\bD(T_\Co)/\Gamma_{\Co,2}$ (@def:gamma-co-groups(5)).
-Let $[I]$ be a marked cusp with boundary lattice $K_I = \eta_I^{\perp\ten}/\ZZ\eta_I$, and let a degeneration at $[I]$ carry a marking and a $T_\Co$-root $r\in K_I$: a class with a lift $w\in T_\Co$ of square $-2$ (@thm:coble-cusp-admissibility(1), @thm:face-irrelevant-marking(2)).
-The class of the contracted anti-bicanonical curve is not one of these: it is $[\pm\delta]$ at every degeneration and every marking (@prop:coble-marking-class-is-heegner), so the present statement is about the $T_\Co$-roots.
-Two degenerations at $[I]$ whose $T_\Co$-roots lie in different $\Gamma_{\Co,2}$-orbits are not identified in the KSBA boundary.
+Let $\xi$ consist of a family in the classical cover locus $\mathcal K_2^{\mathrm{an},\mathrm{cl}}$ of @def:coble-family-degree-two over a punctured disc, together with a KSBA extension of its contracted pairs. After a finite base change assume unipotent monodromy, and choose a marking of the nearby anti-invariant local system on the universal cover of the punctured disc. Let $N$ be its logarithm of monodromy and $I=\ZZ\eta_I$ its chosen marked zero-cusp: in Type III, $I_{\QQ}=\operatorname{im}N^2$; in Type II, choose $I_{\QQ}\subset\operatorname{im}N$.
 
-**Which arithmetic statement is proved.** The theorem that follows decides the decorated cusp-root orbit partition, without assuming a stabilizer family. It does not assert that an unmarked period quotient or its compactification carries the root decoration.
-On the KSBA boundary it is a statement about stable pairs: the boundary of the moduli problem is the moduli of stable pairs, so two degenerations at $[I]$ are identified there exactly when their stable limits are isomorphic, and the claim is the contrapositive of the first half of the boundary Torelli statement of research#760, that an isomorphism of stable pairs over $[I]$ induces an element of $\Gamma_{\Co,2}$ carrying one root to the other; the second half of that statement is the converse.
-@def:coble-marked-root does not decide it and does not need to: by @prop:coble-marking-class-is-heegner the contracted curve's class is $\pm\delta\notin T_\Co$, so no $T_\Co$-root is the class of a curve of $\bar S$ at the cusp, and what a $T_\Co$-root classifies is the degeneration together with its marking (@rmk:coble-marked-root-scope).
-The two root orbits at cusp $5$ are decided exactly by @rmk:coble-root-orbits-cusp-five, with the distinguishing invariant under all of $R_{\gent}$ and a positive integral transporter for $13,14$. Thus the arithmetic distinction is real, independent of sage-extensions#603. What remains to show is that both kinds of decorated data occur on actual degenerations satisfying the geometric hypotheses, and whether the resulting KSBA stable pairs are identified. Neither existence of such a pair of degenerations nor boundary Torelli follows from the orbit partition.
-Open is the identification step, and a comparison of two stable pairs needs a limit-pair operation that the library does not have (`computations/reports/coble_759-limit-pair-call-probe-run.txt`); a counterexample would be a pair of degenerations at one marked cusp, with $T_\Co$-roots in different $\Gamma_{\Co,2}$-orbits, whose stable limits are isomorphic.
+An *additional root marking* is a class
+$$
+r=[w]\in\bigl((I^\perp\cap T_\Co)/I\bigr)/\{\pm1\},
+\qquad w^2=-2,\quad (\exp N-1)w\in I.
+$$
+A monodromy-invariant lift $w$ in the nearby lattice additionally satisfies $Nw=0$; its existence is imposed only when required by the geometric construction. An isomorphism of these data is an isomorphism of the punctured cover and polarization and of the extended stable-pair families, compatible with contraction, whose induced marking change $g\in\Gamma_{\Co,2}$ carries $I$, $N$ and $r$ to the corresponding target data. Comparisons after finite base change use a common base change for both families.
+:::
 
+::: {.question #conj:no_moduli_loss title="Geometric realization and recovery of an additional boundary root"}
+
+Fix the degree-two contracted-pair moduli problem and the family data of @def:coble-additional-root-marking. Which additional root markings are realized by the vanishing cycles, component, conductor or branch constructions in the integral affine, Kulikov and dlt models of @prob:restricted-semifan? Construct this geometric subcategory and its forgetful morphism to the KSBA stack. The monodromy condition is a lattice condition; realization requires the specified class to be identified in that geometric construction.
+
+**Original common-cusp equivalence (research#760).** For two such geometrically realized degenerations $\xi_1,\xi_2$ at the same marked cusp $I$, does
+$$
+(\bar S_1,\eps R_1)\cong(\bar S_2,\eps R_2)
+\quad\Longleftrightarrow\quad
+r_2\in\Stab_{\Gamma_{\Co,2}}(I)\cdot r_1
+$$
+hold? In the forward direction, determine how an isomorphism of the actual stable pairs induces the specified root transport; in the converse direction, determine whether root transport induces an isomorphism of the stable pairs. The original statement in [research#760](https://github.com/dzackgarza/research/issues/760) includes both directions. It does not require equality of the monodromy cones or rays, polarized integral affine models, limiting mixed Hodge structures or their extensions, or component and conductor gluing. The isomorphism on the left is an isomorphism of the central stable pairs; it is not an isomorphism of the complete degeneration data of @def:coble-additional-root-marking.
+
+**Original restricted recovery question (research#759).** Retain separately the assertion that two degenerations that "differ only in their marked root", with those roots in different acting-group orbits, have nonisomorphic stable pairs. This is the wording of [research#759](https://github.com/dzackgarza/research/issues/759). Its condition on the other data must be made precise in the geometric construction; it is not a restriction on the broader equivalence above.
+
+**Explicit fixed-data variant.** One may also ask the converse after fixing the monodromy cone or ray, polarized integral affine model, limiting mixed Hodge structure including extension data, and component and conductor gluing. This is a separately constrained variant. Neither its equivalence with research#759's "differ only" condition nor its equivalence with the broader research#760 statement has been proved; it does not replace either original question.
+
+A proof must show how the actual stable pair determines the geometric root orbit, or how the specified root transport produces an isomorphism. A counterexample must give actual degenerations with the required geometric additional roots and compare their stable limits. For the broader research#760 converse, varying the ray or elliptic modulus is allowed; such variation alone does not invalidate a candidate. For the fixed-data variant, the enumerated data must remain fixed. Changing an ambient marking is governed by @prop:coble-ambient-marking-comparison. The Type II construction in @prop:coble-type-ii-root-does-not-determine-pair realizes the contracted node class $[\pm\delta]$, which is excluded from the additional-root problem by @prop:marking-line-no-coble-lift; the missing additional-root realization, rather than variation of its elliptic modulus, prevents that construction from deciding research#760.
+:::
+
+::: {.proposition #prop:coble-ambient-marking-comparison title="Changing the Heegner normal also changes its perpendicular lattice"}
+
+Put $\Gamma=\gent$, and for a root $\alpha\in\Gamma\delta$ let
+$$
+D_\alpha=\Omega(T_\En)\cap\PP(\alpha^\perp\otimes\CC),\qquad
+G_\alpha=\Stab_\Gamma(\ZZ\alpha),
+$$
+where $\Omega(T_\En)$ is the two-component type IV period domain. There is an equivalence of arithmetic quotient groupoids
+$$
+[D_\delta/G_\delta]\ \simeq\
+\left[\coprod_{\ZZ\alpha\in\Gamma\cdot\ZZ\delta}D_\alpha\ \big/\ \Gamma\right],
+$$
+where the components on the right are labelled by the normal line. For $g\in\Gamma$,
+$$
+g(\delta^\perp)=(g\delta)^\perp,\qquad
+G_{g\delta}=gG_\delta g^{-1}.
+$$
+
+In particular, if $h_0\delta=r_{12}$, $a r_{12}=r_{13}$ and $h_1=a h_0$ with $a,h_0\in\Gamma$, the simultaneous pairs
+$$
+(h_0\omega,\ZZ r_{12}),\qquad (h_1\omega,\ZZ r_{13})
+$$
+represent isomorphic objects of the groupoid on the right. They do not give two distinct root-marked points of the fixed-branch quotient on the left.
+:::
+
+::: {.proof}
+
+The disjoint union is the induced $\Gamma$-space $\Gamma\times^{G_\delta}D_\delta$: the map sends $[g,\omega]$ to the point $g\omega$ in the component labelled $\ZZ g\delta$. If $g_1\delta$ and $g_2\delta$ span the same line, then $g_2^{-1}g_1\in G_\delta$, which gives both injectivity and the stated equivalence after quotienting by $\Gamma$. The formulas for perpendicular lattices and stabilizers follow by applying the isometry $g$.
+
+The element $a$ carries the first simultaneous pair to the second. Returning each pair to the fixed branch by $h_0^{-1}$ and $h_1^{-1}$ gives $(\omega,\ZZ\delta)$ in both cases. The arithmetic group acting on the fixed Coble lattice is the restriction of $G_\delta$ to $\delta^\perp$, namely $R_\gent$; on a chosen component it is $\Gamma_{\Co,2}$ (@prop:coble-root-line-restriction; @thm:gamma-co-is-the-stack-monodromy). By contrast, $a$ acts from $r_{12}^\perp$ to $r_{13}^\perp$. Comparing $r_{12}$ and $r_{13}$ inside the original $\delta^\perp$ under $R_\gent$ concerns a different action.
+
+Thus the valid orbit inequality of @prop:coble-root-orbits-cusp-five does not convert this change of ambient marking into a counterexample to @conj:no_moduli_loss. The identity
+$$
+h_1^{-1}r_{13}=h_0^{-1}r_{12}=\delta
+$$
+is an equality of coordinates of one class; it proves no geometric realization of an additional root. Moreover, the zero monodromy coordinates in @ex:ias-cusp-five-stable-limit impose orthogonality to the monodromy invariant, not the period equation $(\omega,r)=0$. That Enriques example alone therefore does not identify its punctured family with a prescribed Coble Heegner family.
+:::
+
+::: {.example #ex:coble-cusp-five-type-ii-rays title="Two cusp-five Type II rays orthogonal to the same root"}
+
+Use the roots and Gram matrix of @prop:coble-root-orbits-cusp-five, with $\eta=\eta_5$ and $r_{11}=-\delta$. The two vectors
+$$
+\begin{aligned}
+\lambda_A&=r_1+r_2+r_3+r_4+r_{10}+r_{11}+r_{12}\\
+ &=(2,2,7,7,-4,4,6,8,6,4,2,1)^t,\\
+\lambda_B&=r_1+r_2+r_{10}+r_{11}+r_{14}\\
+ &=(2,2,6,7,-4,3,5,6,4,3,2,1)^t
+\end{aligned}
+$$
+are primitive isotropic vectors in $\eta^\perp\cap\delta^\perp\cap r_{12}^\perp$. They define the Type II rays $\RR_{\geq0}[\lambda_A]$ and $\RR_{\geq0}[\lambda_B]$ in the real cusp space
+$$
+\left(((\ZZ\eta)^\perp\cap T_\Co)/\ZZ\eta\right)\otimes\RR.
+$$
+Their pairings with $r_1,\ldots,r_{14}$ are
+$$
+(0,0,0,0,2,0,0,2,4,0,0,0,0,2),\qquad
+(0,0,2,0,0,0,2,2,2,0,0,0,0,0).
+$$
+The zero-pairing diagrams are
+$$
+\widetilde C_6[1,2,3,4,10,11,12]+\widetilde C_2[6,7,13],
+\qquad
+\widetilde C_4[1,2,10,11,14]+\widetilde C_4[4,5,6,12,13].
+$$
+Every connected component contains a relevant vertex, so both rays survive the AEGS coarsening [@AEGS25, Lemma 5.8 and Fig. 10]. These are two arithmetic Type II directions; their common orthogonality to $r_{12}$ does not define a geometric additional root on a stable pair.
+:::
+
+::: {.proof}
+
+Multiplication by the Gram matrix $U\perp2U\perp(-2C_{E_8})$ gives the displayed pairings and the equalities $\lambda_*^2=(\lambda_*,\eta)=(\lambda_*,\delta)=(\lambda_*,r_{12})=0$. The last coordinate is $1$, so the vectors are primitive. The Gram matrices on the two zero-pairing sets give the displayed affine diagrams in the convention of [@AEGS25, §6.4 and Fig. 10]. Their relevant vertices include $1,2,3,4,10$ and $6$ in the first case, and $1,2,10$ and $4,5,6$ in the second. This proves survival by the criterion of @prop:fen2-stable-limit-strata. The coordinate calculation is reproduced in the committed computation report for the cusp-five Type II rays.
+
+The corresponding arithmetic period arcs require the projection to the tube-coordinate space. Put
+$$
+f_0=\frac{e+f}{4}-\frac{\eta}{16},\qquad
+V=(\QQ\eta+\QQ f_0)^\perp\cap\delta^\perp.
+$$
+Direct pairing gives $f_0^2=0$, $(f_0,\eta)=1$, $(f_0,\delta)=0$ and $(f_0,\lambda_A)=(f_0,\lambda_B)=1$. Hence
+$$
+\widehat\lambda_*=\lambda_*-(f_0,\lambda_*)\eta=\lambda_*-\eta\in V,\qquad
+\widehat\lambda_*^2=0.
+$$
+Choose $z_*^0\in V\otimes\CC$ whose imaginary part lies in the positive cone containing $\widehat\lambda_*$ in its closure. Define the rational endomorphism $N_*$ by
+$$
+N_*\eta=0,\qquad N_*f_0=\widehat\lambda_*,
+\qquad N_*v=-(v,\widehat\lambda_*)\eta\quad(v\in V).
+$$
+It is skew-adjoint and $N_*^2=0$. Choose $m_*>0$ clearing its denominators and then take a further multiple so that $\exp(m_*N_*)=1+m_*N_*$ acts trivially on the finite discriminant group. The path $\exp(tN_*)$, $0\leq t\leq m_*$, joins it to the identity in the real orthogonal group, so it preserves the period component. Thus it belongs to the stable positive subgroup, hence to $\Gamma_{\Co,2}$. Set
+$$
+z_*(t)=z_*^0+\frac{\log t}{2\pi i}m_*\widehat\lambda_*,
+\qquad
+\Omega_*(t)=f_0+z_*(t)-\tfrac12(z_*(t),z_*(t))\eta.
+$$
+These expressions satisfy
+$$
+\Omega_*^2=0,\qquad
+(\Omega_*,\eta)=1,\qquad
+(\Omega_*,\delta)=0,\qquad
+(\Omega_*,\overline{\Omega_*})=2(\operatorname{Im}z_*,\operatorname{Im}z_*)>0
+$$
+for sufficiently small $|t|>0$. Indeed, $V$ has signature $(1,8)$, and, writing $y_0=\operatorname{Im}z_*^0$ and $T=-\log|t|/(2\pi)$, the last square is
+$$
+(y_0+Tm_*\widehat\lambda_*)^2
+=y_0^2+2Tm_*(y_0,\widehat\lambda_*)>0.
+$$
+The logarithm of monodromy has image $\QQ\eta+\QQ\widehat\lambda_*$ and square zero. Its limiting isotropic plane is therefore
+$$
+J_*=\QQ\eta+\QQ\lambda_*\subset T_\Co\otimes\QQ.
+$$
+
+The projection is necessary. Substituting $\lambda_*$ itself for $\widehat\lambda_*$, while keeping $z_*^0\perp f_0$, would give
+$$
+\Omega_*(t)^2=2(f_0,z_*(t))
+=\frac{m_*\log t}{\pi i},
+$$
+so those unprojected expressions are not periods. The corrected arcs establish the arithmetic Heegner incidence. The exact component types on its intersection with the Type II stable-pair strata are part of @qst:cusp-five-stable-pairs.
+:::
+
+::: {.proposition #prop:coble-type-ii-root-does-not-determine-pair title="The fixed Heegner root does not determine a Type II stable pair"}
+
+Fix $0<\eps\ll1$ and the contracted-pair closure $Y_{\mathrm{con}}$ of @prob:ksba_semitoroidal_comparison_residual. Let $I=\ZZ\eta_5$, and let $J=T_\Co\cap J_*$ be the primitive isotropic plane associated with either rational plane $J_*$ of @ex:coble-cusp-five-type-ii-rays. There are two actual degenerations of degree-two contracted Coble pairs to Type II stable limits above this boundary curve with different elliptic $j$-invariants. Their stable pairs are nonisomorphic, while the transported node class in the fixed Heegner branch is $[\pm\delta]$ for both.
+:::
+
+::: {.proof}
+
+The Baily--Borel boundary component associated with $J$ is an arithmetic quotient of one half-plane in $\PP(J_\CC)\setminus\PP(J_\RR)$ (@prop:coble-boundary-modular-cover-degrees). Its map to the Enriques boundary component uses the same rational isotropic plane and the identity on the upper half-plane. The resulting elliptic $j$-function is nonconstant. The morphism from $Y_{\mathrm{con}}$ to the Baily--Borel compactification is proper and surjective: it extends the interior period map by @prop:ksba-period-extension-normalized-closure, and its closed image contains the dense arithmetic interior. Choose points $p_1,p_2\in Y_{\mathrm{con}}$ over two points of the open $J$-boundary curve with different $j$-values.
+
+By @prop:coble-polarized-actual-period-loci, there is a dense algebraic open $U\subset Y_{\mathrm{con}}$ whose points are the actual contracted pairs of @prop:coble-nodal-ksba-specialization. Through each $p_i$ choose an integral curve with generic point in $U$, and normalize the curve. Such a curve is obtained by suitable hyperplane sections through $p_i$ in a projective embedding, choosing a component not contained in the closed complement of $U$. A local branch gives a discrete valuation ring and a map to the KSBA coarse moduli space.
+
+Shrink $U$ to the classical non-unigonal locus parameterized by the Horikawa construction in @prop:coble-nodal-ksba-specialization and [@DK13, §8]. Use the open subset of the vector space of $\tau$-invariant $(4,4)$ sections on $\PP^1\times\PP^1$ vanishing at a chosen $\tau$-fixed point on which the branch curve has an ordinary node there and no other singularities. Their double covers, resolved involutions, quotient resolutions and ruling classes give actual degree-two Coble cover and polarization data, with contracted pairs $(Z,\eps\bar W)$. This finite-type parameter family dominates $U$ by the cited non-unigonal construction. In particular its fibre over the generic point of either curve has a closed point over a finite extension of the fraction field. Choosing that point supplies the cover and polarization as well as the contracted pair. After shrinking the punctured curve, these data spread out there.
+
+Stable reduction, after a further finite base change, extends the contracted generic pair to a family in the proper KSBA stack. Its coarse specialization is $n(p_i)$ by separatedness. This uses the specified parameter family, the moduli stack and stable reduction; it does not require a universal family over the coarse normalization. The compact stable-pair moduli problem is that of [@AEGS25, §2.4 and Thm. 5.9].
+
+The proof of [@AEGS25, Thm. 5.9, printed p. 612] recovers the Type II $j$-invariant from the stable pair: it is the invariant of an elliptic double curve, or of the double cover of a rational double curve branched at its four distinguished $A_1$ points. Consequently the two stable pairs cannot be isomorphic. Their transported node lines are both $\ZZ\delta$ in the fixed Coble branch, by @prop:coble-marking-class-is-heegner; since $I\perp\delta$, the corresponding cusp classes are $[\pm\delta]$.
+
+This construction disproves classification of all stable limits by the contracted root alone. It does not supply a geometric additional $T_\Co$-root, so it does not decide the original common-cusp equivalence of research#760 or the separate recovery question of research#759 in @conj:no_moduli_loss. Variation of the elliptic period is allowed in the original research#760 converse; it violates only the additional hypotheses of the explicit fixed-data variant.
 :::
 
 ::: {.theorem #thm:no-moduli-loss title="The arithmetic marked-root quotient at the marked cusps"}
@@ -512,17 +662,19 @@ For the marked cusp $[I]$ use the admissible $T_\Co$-roots of @thm:face-irreleva
 :::
 
 ::: {.proof}
-The enumerated admissible roots are @prop:marking-line-no-coble-lift and @thm:face-irrelevant-marking(2). For the three at cusp $5$, @rmk:coble-root-orbits-cusp-five proves the invariant and transporter even modulo cusp translations, and @thm:gamma-co-is-the-stack-monodromy identifies the acting group. The construction of the decorated orbit set is precisely the equivalence relation just calculated. Forgetting the root maps both classes to the fixed isotropic-line orbit, which is one Baily--Borel zero-cusp; a root decoration is not a coordinate on that zero-cusp.
+The enumerated admissible roots are @prop:marking-line-no-coble-lift and @thm:face-irrelevant-marking(2). For the three at cusp $5$, @prop:coble-root-orbits-cusp-five proves the invariant and transporter even modulo cusp translations, and @thm:gamma-co-is-the-stack-monodromy identifies the acting group. The construction of the decorated orbit set is precisely the equivalence relation just calculated. Forgetting the root maps both classes to the fixed isotropic-line orbit, which is one Baily--Borel zero-cusp; a root decoration is not a coordinate on that zero-cusp.
 :::
 
-The previous assertion that inequivalent decorations automatically give distinct points of the stable period quotient is withdrawn. The period quotient of the open domain does not contain these boundary points at all; its Baily--Borel compactification identifies the two decorations at that cusp, and the corresponding statement for a semitoroidal compactification requires an independent theorem on its actual boundary data. The original KSBA conjecture @conj:no_moduli_loss is not replaced by this arithmetic theorem. Its geometric step is still to construct the relevant degenerations and prove or refute the asserted distinction of stable pairs. The contracted curve alone recovers $[\pm\delta]$, not either of the other root classes, by @prop:coble-marking-class-is-heegner. The identical cone in @thm:face-irrelevant-marking(3) is not an isomorphism of stable pairs.
+::: {.question #qst:cusp-five-stable-pairs title="Geometric realization and separation of the cusp-five root orbits"}
 
+At the marked cusp $I=\ZZ\eta_5$, construct actual Coble degenerations realizing the additional root orbits $\{12\}$ and $\{13,14\}$ of @thm:no-moduli-loss in the geometric subcategory sought by @conj:no_moduli_loss. The family-level datum and its equivalence are @def:coble-additional-root-marking. Compute their stable contractions and decide both directions of the original common-cusp equivalence, without imposing the extra fixed-data hypotheses: whether different root orbits can give isomorphic stable pairs, and whether the same root orbit can give nonisomorphic stable pairs. Retain separately research#759's "differ only in their marked root" recovery question and the explicit fixed-data variant. In the case of separation, identify the divisor, component, conductor or gluing invariant that distinguishes the pairs. In the case of coincidence, construct the stable-pair isomorphism and determine whether it induces the required root transport under the precise cusp group.
 
-::: {.question #qst:cusp-five-stable-pairs title="At cusp $5$, do different root decorations give different stable pairs?"}
-Which degenerations at this cusp realize the root orbit $\{12\}$ and which realize $\{13,14\}$ of @thm:no-moduli-loss? For one degeneration of each kind, are the resulting KSBA stable pairs isomorphic? In the case of separation, which divisor, component, or gluing datum of the stable pair distinguishes them? In the case of coincidence, how does an isomorphism identify the two limits?
+The two ambient markings in @prop:coble-ambient-marking-comparison are one simultaneous marking orbit. The same-cone calculation of @thm:face-irrelevant-marking and the two arithmetic rays in @ex:coble-cusp-five-type-ii-rays do not construct the required geometric roots.
+
+For the two Type II rays, determine the intersection of the Coble Heegner closure with the AEGS stable-pair strata. In particular, establish whether it meets the loci with component types $\widetilde C_6+\widetilde C_2$ and $\widetilde C_4+\widetilde C_4$ without further component contraction, using the component period and branch equations of [@AEGS25, §§6.5, 7.4]. A construction realizing the same geometric additional-root orbit on those two rays, together with nonisomorphic stable limits, would refute the broader research#760 converse. Their different monodromy rays do not exclude that possibility; they exclude the candidates only from the explicit fixed-data variant. The additional-root realization and the required component-stratum intersection remain unproved.
 :::
 
-::: {.proposition #rmk:coble-root-orbits-cusp-five title="The two marked cusp-five root orbits, by an invariant of the entire arithmetic group"}
+::: {.proposition #prop:coble-root-orbits-cusp-five title="The two marked cusp-five root orbits, by an invariant of the entire arithmetic group"}
 
 Use the marked lattice of @prop:gamma-co-images(3), $T_\En=U\perp U(2)\perp E_8(2)$, with bases $e,f$, $e',f'$ and the numbered negative $E_8$ simple roots, in the Cartan convention of the root-vector calculation `computations/reports/coble_759-lift-1314.py` for [@Ste91, (4.3.9), printed p. 24, Fig. 12]. Set $\delta=e-f$, $T=T_\Co=\delta^\perp$, and let $\eta=\eta_5$ be the primitive cusp representative. On the three printed admissible $T$-roots $r_{12},r_{13},r_{14}$, the orbits for $R_{\gent}$ are $\{12\}$ and $\{13,14\}$, for exact vector transport as well as transport of their classes up to sign in $\eta^\perp/\ZZ\eta$ by the stabilizer of the cusp line. The same partition holds for $R_{\gent}\cap\Orth^+(T)$, hence for the actual $\Gamma_{\Co,2}$ by @thm:gamma-co-is-the-stack-monodromy.
 
@@ -574,7 +726,7 @@ An earlier version of this page carried, until `bdb78a77ce`, a theorem `thm:no-m
 That argument is withdrawn.
 It rested on two integral isometries of $\ten$ fixing $\delta$ and $\eta_5$, and being an isometry of $\ten$ is not the same as lying in $\gent$: $R_{\gent}$ is the image of $\Stab_{\gent}(\delta)$, and $\gent$ is the summand-preserving subgroup of $O(\ten)$ ([@AEGS25, Def. 2.6], [@Ste91, Prop. 2.7]), which the proof of @prop:gamma-co-images on this page states.
 Of the two witnesses only the $13\leftrightarrow14$ one preserves the two summands of $A_{\ten}$; the $12\leftrightarrow13$ one does not, so it proves an $O(\ten)$-orbit and neither an $R_{\gent}$-orbit nor a $\Gamma_{\Co,2}$-orbit (`computations/reports/coble_760-gent-membership-run.txt`).
-The pair $(12,13)$ is decided in the other direction: no element of $\Gamma_{\Co,2}$ carries $r_{12}$ to $r_{13}$ (@rmk:coble-root-orbits-cusp-five), so the three roots are two $R_{\gent}$-orbits, and $12$ and $13$ are separated under $\Gamma_{\Co,2}$ as well (@rmk:coble-root-orbits-cusp-five). The premise the withdrawn argument needed is therefore not merely unproved but false, and the hypothesis of @thm:no-moduli-loss is met at cusp $5$.
+The pair $(12,13)$ is decided in the other direction: no element of $\Gamma_{\Co,2}$ carries $r_{12}$ to $r_{13}$ (@prop:coble-root-orbits-cusp-five), so the three roots are two $R_{\gent}$-orbits, and $12$ and $13$ are separated under $\Gamma_{\Co,2}$ as well (@prop:coble-root-orbits-cusp-five). The pairwise-equivalence premise of the withdrawn argument is false. The arithmetic orbit partition is @thm:no-moduli-loss; its geometric realization and recovery remain @qst:cusp-five-stable-pairs.
 :::
 
 ## Boundary cusp data
@@ -661,4 +813,3 @@ For the admissible roots it does not: by @thm:coble-cusp-admissibility(1) the re
 What fails at cusps $3$ and $5$ --- as at cusps $2$ and $4$ --- is the cusp-level extension along the incidence to the $1$-cusp of type $\{1,3\}$, respectively $\{1,5\}$, which carries no marking at all.
 The transcript `computations/reports/coble_cusp-admissibility-run.txt` also records, for every printed parabolic subdiagram, which white nodes descend along it; that datum is a datum of Sterk's frame rather than of the $\gent$-class, since it says only that the printed root is orthogonal to the printed radical.
 :::
-

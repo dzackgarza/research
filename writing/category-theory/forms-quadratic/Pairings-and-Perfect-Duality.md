@@ -5,7 +5,7 @@ Fix a commutative ring $R$. The tensor product, internal Hom, and duality of $R\
 ## Pairings of two modules {#sec-general-pairings}
 
 ::: {.definition #def:module-pairing title="Bilinear pairings with general source and value modules" defines="$R$-bilinear pairing; $\operatorname{Pair}_{R,W}(A,B)$; category of pairings; $\mathbf{Pair}_{R,W}$"}
-For $A,B,W\in R\text{-}\mathbf{Mod}$, an **$R$-bilinear pairing** of $A$ and $B$ with values in $W$ is a morphism
+For $A,B,W\in R\text{-}\mathbf{Mod}$, an *$R$-bilinear pairing* of $A$ and $B$ with values in $W$ is a morphism
 $$
 b\colon A\tensor_R B\longrightarrow W
 $$
@@ -17,7 +17,7 @@ $$
 $$
 Precomposition with $f\tensor_Rg$ for $f\colon A'\too A$ and $g\colon B'\too B$ makes $\operatorname{Pair}_{R,W}$ a contravariant functor on $R\text{-}\mathbf{Mod}\times R\text{-}\mathbf{Mod}$.
 
-The fixed-value **category of pairings** $\mathbf{Pair}_{R,W}$ has objects $(A,B,b)$ and morphisms
+The fixed-value *category of pairings* $\mathbf{Pair}_{R,W}$ has objects $(A,B,b)$ and morphisms
 $$
 (f,g)\colon(A,B,b)\too(A',B',b')
 $$
@@ -25,7 +25,7 @@ satisfying $b=b'\circ(f\tensor_Rg)$. Pullback along the diagonal (@def:polarizat
 :::
 
 ::: {.definition #def:pairing-adjoints title="The adjoints and their exact sequences" defines="left adjoint; right adjoint; $b^\ell$; $b^r$; left radical; right radical; $\radic_\ell(b)$; $\radic_r(b)$; left coradical; right coradical; $\operatorname{corad}_\ell(b)$; $\operatorname{corad}_r(b)$; left nondegenerate pairing; right nondegenerate pairing; nondegenerate pairing; perfect pairing"}
-For $b\colon A\tensor_RB\too W$, the tensor–Hom adjunction gives the **left adjoint** $b^\ell$ and the **right adjoint** $b^r$
+For $b\colon A\tensor_RB\too W$, the tensor–Hom adjunction gives the *left adjoint* $b^\ell$ and the *right adjoint* $b^r$
 $$
 \begin{aligned}
 b^\ell\colon A&\longrightarrow\Hom_R(B,W),
@@ -36,7 +36,7 @@ b^r\colon B&\longrightarrow\Hom_R(A,W),
 $$
 Here the symbols in parentheses designate evaluation (@def:dualizable-object) of the original pairing; these two curried morphisms are morphisms in $R\text{-}\mathbf{Mod}$.
 
-The **left radical (@def:two-witnesses)**, **right radical**, **left coradical**, and **right coradical** are the kernels (@def:kernel-cokernel) and cokernels (@def:kernel-cokernel) in the complete exact (@def:exact-complex) sequences
+The *left radical (@def:two-witnesses)*, *right radical*, *left coradical*, and *right coradical* are the kernels (@def:kernel-cokernel) and cokernels (@def:kernel-cokernel) in the complete exact (@def:exact-complex) sequences
 $$
 \begin{aligned}
 0&\too\radic_\ell(b)\too A\xrightarrow{b^\ell}\Hom_R(B,W)
@@ -45,11 +45,11 @@ $$
 \twoheadrightarrow\operatorname{corad}_r(b)\too0.
 \end{aligned}
 $$
-The pairing is a **left nondegenerate pairing** when $\radic_\ell(b)=0$, a **right nondegenerate pairing** when $\radic_r(b)=0$, and a **nondegenerate pairing** when both radicals vanish. It is a **perfect pairing** when $b^\ell$ and $b^r$ are isomorphisms (@def:isomorphism-of-objects), equivalently when all four kernel and cokernel obstructions vanish.
+The pairing is a *left nondegenerate pairing* when $\radic_\ell(b)=0$, a *right nondegenerate pairing* when $\radic_r(b)=0$, and a *nondegenerate pairing* when both radicals vanish. It is a *perfect pairing* when $b^\ell$ and $b^r$ are isomorphisms (@def:isomorphism-of-objects), equivalently when all four kernel and cokernel obstructions vanish.
 :::
 
 ::: {.proposition #prop:perfect-pairing-projective title="Perfectness on finitely generated projective modules"}
-Suppose $A$ and $B$ are finitely generated projective (@def:module-subcategories) and $W=R$. Then $b^\ell$ is an isomorphism (@def:isomorphism-of-objects) if and only if $b^r$ is an isomorphism; either condition is equivalent to perfectness.
+Suppose $A$ and $B$ are finitely generated projective (@def:finitely-generated-projective-module) and $W=R$. Then $b^\ell$ is an isomorphism (@def:isomorphism-of-objects) if and only if $b^r$ is an isomorphism; either condition is equivalent to perfectness.
 
 The evaluation pairing
 $$
@@ -71,17 +71,17 @@ Thus $b^\ell$ is invertible precisely when $b^r$ is. For $b=\operatorname{ev}_A$
 ## Orthogonality for pairings {#sec-pairing-orthogonality}
 
 ::: {.definition #def:general-pairing-orthogonals title="The two orthogonal-complement functors" defines="right orthogonal complement of a pairing; left orthogonal complement of a pairing"}
-Fix $b\colon A\tensor_RB\too W$. For a monomorphism $i\colon S\injects A$, the **right orthogonal complement** is the kernel (@def:kernel-cokernel) of
+Fix $b\colon A\tensor_RB\too W$. For a monomorphism $i\colon S\injects A$, the *right orthogonal complement* is the kernel (@def:kernel-cokernel) of
 $$
 B\xrightarrow{b^r}\Hom_R(A,W)
 \xrightarrow{\Hom_R(i,W)}\Hom_R(S,W).
 $$
-For a monomorphism $j\colon T\injects B$, the **left orthogonal complement** is the kernel of
+For a monomorphism $j\colon T\injects B$, the *left orthogonal complement* is the kernel of
 $$
 A\xrightarrow{b^\ell}\Hom_R(B,W)
 \xrightarrow{\Hom_R(j,W)}\Hom_R(T,W).
 $$
-These yield order-reversing functors between the two module-subobject posets (@def:preorder-category) of @def:subobject-relation. They satisfy the Galois connection
+These yield order-reversing functors between the two module-subobject posets (@def:preorder-category) of @def:subobject-relation. They satisfy the Galois connection (@def:galois-connection)
 $$
 S\subseteq{}^{\perp_A}T
 \quad\Longleftrightarrow\quad
@@ -91,7 +91,7 @@ For $A=B=M$ and $b$ symmetric, the two constructions agree with the orthogonal-c
 :::
 
 ::: {.proposition #prop:pairing-duality-base-change title="Flat base change of adjoints and radicals"}
-Let $\varphi\colon R\too S$ be a homomorphism of commutative (@def:operation-axioms) rings and suppose $A,B$ are finitely generated projective (@def:module-subcategories) $R$-modules. The base-changed pairing
+Let $\varphi\colon R\too S$ be a homomorphism of commutative (@def:operation-axioms) rings and suppose $A,B$ are finitely generated projective (@def:finitely-generated-projective-module) $R$-modules. The base-changed pairing
 $$
 b_S\colon(S\tensor_RA)\tensor_S(S\tensor_RB)
 \longrightarrow S\tensor_RW

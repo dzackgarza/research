@@ -2,7 +2,7 @@
 
 ::: {.definition #def:two-elementary-isotropic-types title="Primitive isotropic-vector types" defines="$j_L$; $r_L$; characteristic isotropic vector; ordinary isotropic vector; odd isotropic vector; even ordinary; even characteristic"}
 
-Let $L$ be an even (@def:form-axioms) $2$-elementary lattice.
+Let $L$ be an even (@def:even-lattice) $2$-elementary lattice.
 For every primitive (@def:primitive-embedding) vector, $\divisibility_L(v)\in\theset{1,2}$.
 Since multiplication by $2$ annihilates $A_L^\sharp$, one has $N_b(L)\mid2$.
 Hence the bilinear value module admits the canonical monomorphism
@@ -21,7 +21,7 @@ r_L\colon
 $$
 be the restriction of the canonical quotient $\bQ/2\bZ\to\bQ/\bZ$.
 
-For $v$ with $\divisibility_L(v)=2$, its discriminant class $[v^*]\in A_L^\sharp$ from @def:lattice-discriminant-class is **characteristic** when
+For $v$ with $\divisibility_L(v)=2$, its discriminant class $[v^*]\in A_L^\sharp$ from @def:lattice-discriminant-class is *characteristic* when
 $$
 r_L\qty{q_L(x)}
 =
@@ -29,25 +29,32 @@ j_L\qty{\bar{\beta}_L([v^*],x)}
 \qquad
 \text{for every }x\in A_L^\sharp.
 $$
-Otherwise $v^*$ is **ordinary**.
+Otherwise $v^*$ is *ordinary*.
 
 For $e\in L^{\mathrm{prim}}[0]$, define its type by
 
-1. **odd** when $\divisibility_L(e)=1$;
+1. *odd* when $\divisibility_L(e)=1$;
 
-2. **even ordinary** when $\divisibility_L(e)=2$ and $e^*$ is ordinary;
+2. *even ordinary* when $\divisibility_L(e)=2$ and $e^*$ is ordinary;
 
-3. **even characteristic** when $\divisibility_L(e)=2$ and $e^*$ is characteristic.
+3. *even characteristic* when $\divisibility_L(e)=2$ and $e^*$ is characteristic.
+:::
+
+::: {.theorem #thm:two-elementary-genus title="Genus of an even 2-elementary lattice"}
+Let $L$ be an even $2$-elementary lattice (@def:p-elementary, @def:even-lattice). Its genus is determined by its signature $(p,q)$, the generator length $a$ of its discriminant group, and its coparity $\delta(L)$ (@def:lattice-coparity).
+:::
+
+::: {.proof}
+The four invariants agree with those in [@Nik80, Thm. 3.6.2, p. 144]. In particular, Nikulin's even discriminant form is precisely the condition that the discriminant quadratic form takes integral values modulo $2\ZZ$. This is the genus assertion of that theorem, which does not require indefiniteness.
 :::
 
 ::: {.theorem #thm:two-elementary-classification title="Nikulin's classification of indefinite even $2$-elementary lattices"}
 
 Let $L$ be an indefinite (@def:definiteness) even $2$-elementary lattice.
 Set $r\definedas\rank_\bZ L$ and $a\definedas\dim_{\bF_2}(A_L^\sharp)$.
-Let $j_{q,L}\colon W_q(L)\injects\bQ/2\bZ$ be the coefficient inclusion of @def:discriminant. Define $\delta(L)=0$ when the image of the composite $j_{q,L}\circ q_L$ lies in the canonical submodule $\bZ/2\bZ\injects\bQ/2\bZ$, and define $\delta(L)=1$ otherwise.
-Equivalently, $\delta(L)=0$ when the value submodule $\operatorname{Val}(q_L)$ of @def:form-axioms factors through $\bZ/2\bZ\injects\bQ/2\bZ$.
+Write $\delta(L)$ for the coparity (@def:lattice-coparity).
 
-The integral isometry class of $L$ is determined by its signature (@def:signature) $(p,q)$, generator length (@def:p-elementary) $a$, and coparity (@def:p-elementary) $\delta(L)$. Conversely, for integers $p,q\ge1$, $a\ge0$, and $\delta\in\{0,1\}$, an indefinite even $2$-elementary lattice with these invariants exists exactly when
+The integral isometry class of $L$ is determined by its signature (@def:signature) $(p,q)$, generator length (@def:p-elementary) $a$, and coparity (@def:lattice-coparity) $\delta(L)$. Conversely, for integers $p,q\ge1$, $a\ge0$, and $\delta\in\{0,1\}$, an indefinite even $2$-elementary lattice with these invariants exists exactly when
 $$
 \begin{aligned}
 &a\le p+q,\qquad p+q+a\equiv0\pmod2,\\
@@ -67,7 +74,7 @@ This is [@Nik80, Thm. 3.6.2].
 :::
 
 ::: {.theorem #thm:two-elementary-surjectivity title="Nikulin's surjectivity theorem"}
-Let $L$ be an even (@def:form-axioms) indefinite (@def:definiteness) nondegenerate (@def:polarization) $2$-elementary lattice. Its quadratic discriminant representation (@def:discriminant-rep) is surjective; thus its discriminant kernel (@def:mm-integral-spinor-data) fits into the exact (@def:exact-complex) sequence of groups (@def:group)
+Let $L$ be an even (@def:even-bilinear-form) indefinite (@def:definiteness) nondegenerate (@def:polarization) $2$-elementary lattice. Its quadratic discriminant representation (@def:discriminant-rep) is surjective; thus its discriminant kernel (@def:mm-integral-spinor-data) fits into the exact (@def:exact-complex) sequence of groups (@def:group)
 $$
 1\too\widetilde\Orth(L)\too\Orth(L)
 \xrightarrow{\rho_{L,q}}\Orth(A_{L,q})\too1.

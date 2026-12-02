@@ -2,7 +2,7 @@
 
 ### Coble surfaces with \( 1\leq n\leq 10 \) boundary components {#coble-surfaces-with-1leq-nleq-10-boundary-components}
 
-::: {.remark}
+::: {.remark #rmk:researchstatement-4}
 For $S$ a Coble surface of *K3 type*, one can write $\abs{-2K_S}=\{C\}$ where $C = C_1 + \cdots + C_n$, with each $C_i$ an irreducible curve on $S$. The $C_i$ are referred to as *boundary components*, and it is known that $1\leq n \leq 10$. The moduli spaces $F_{\Co, n}$ for $n\geq 2$ have not yet appeared in the literature, but are amenable to a similar study as the $n=1$ case. Let $\Sigma$ be a general *Coble set* of points in ${\PP^2}$, so that the blowup $S$ of ${\PP^2}$ along the points of $\Sigma$ is a Coble surface double covered by a K3 surface $X$ branched along $C$. Following a similar construction as that described in @rmk:divisors-for-coble-compactification yields a collection of primitively embedded sublattices $L_1,\cdots, L_{10}$ in $\Pic(X)$. These are 2-elementary lattices with invariants $(r=10+n, a=12-n,\delta)$, described in [@CDL25, Table 5.1, p. 553] and reproduced in @fig:coble-boundary-components-table.
 
 | $n$ | $\abs{\Sigma}$ | $K_{\mathrm{V}}^{2}$ | $M = (r, a, \delta)$ | 2-elementary lattice $M$ | $N=M^{\perp}$ |
@@ -22,14 +22,14 @@ For $S$ a Coble surface of *K3 type*, one can write $\abs{-2K_S}=\{C\}$ where $C
 : 10 irreducible families of K3 surfaces corresponding to Coble surfaces with $1\leq n\leq 10$ boundary components. {#fig:coble-boundary-components-table}
 :::
 
-::: {.remark}
+::: {.remark #rmk:researchstatement-5}
 This collection coincides precisely with the \( g=0 \) line of Nikulin's triangular table of 2-elementary lattices [@AE22, Fig. 1], and applying the period domain construction to these lattices yields ten moduli spaces \( F_{\Co, n} \) for \( 1\leq n \leq 10 \). The \( n=1 \) case is the subject of my current work.
 
 I conjecture that the moduli spaces and the boundaries of their compactifications for the cases \( 2\leq n \leq 10 \) can be described using similar techniques, which would be the first explicit study of their boundaries in the literature.
 Most immediately, I have computed several of the boundary incidence diagrams of their Baily-Borel compactifications using algorithms described in [@AE22], and the remaining ones are similarly computable.
 :::
 
-::: {.remark}
+::: {.remark #rmk:researchstatement-6}
 The ramification locus of the K3 cover of \( S \) is described in [@CDL25, Eqn. 5.3.1] -- I conjecture that the corresponding involutions are nonsymplectic and that a component of the ramification locus forms a **recognizable divisor** c.f. [@AE23; @AEH24].
 Under this assumption, [@AEH24, Thm. 3.24] can be applied to identify the KSBA compactification with a semitoroidal compactification for a specific choice of semifans.
 I conjecture that these semifans are either refinements or coarsenings of the canonical Coxeter fans at the Baily-Borel cusps, and can be described in an explicit way, using an extension of the theory of ADE surfaces developed in [@AT17].
@@ -93,7 +93,7 @@ In particular, [@DZ99] shows that blowing down any \( (-1) \)-curve on an unnoda
 
 Open subsets of these moduli spaces are referenced in the literature, e.g. in [@DLPU20, Rmk. 5.4] and [@Gri18, §3.3.3].
 [@Mir81] constructs a projective compactification of \( M_{H, 1} \) via GIT applied to the Weierstrass models of such surfaces.
-[@MZ21] constructs \( M_{H, 2} \), showing it is a toric variety of dimension 9, and [@Zan23] studies the GIT stability of index 2 Halphen pencils in \( {\PP}^2 \), toward a GIT compactification of \( M_{H, 2} \).
+[@MZ21, Theorem 1.1] constructs a nine-dimensional toric moduli space of smooth marked pairs \( (Y,\theta) \), where \( \theta \) is a chosen rational bisection (@def:halphen-marked-res). Its comparison with the unmarked Halphen problem \( M_{H,2} \) must account for forgetting \( \theta \), as in @qst:halphen-family-period-comparison. [@Zan23] studies the separate GIT problem of index-two plane Halphen pencils, whose comparison with the surface moduli problem also forgets presentation data.
 
 Halphen surfaces of index 2 are special classes of elliptic surfaces without a global section, and are double-covered by K3 surfaces cf. [@Kim18].
 [@ABE22] and [@AT17] introduce stable pair compactifications for special classes of elliptic fibrations.

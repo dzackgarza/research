@@ -6,7 +6,7 @@ Fix a commutative ring $R$.
 
 ::: {.definition #def:generating-frame title="Generating frames" defines="$\operatorname{GenFrame}_I(R)$; generating frame; generating family"}
 
-Fix a set $I$ and write $R^{(I)}$ for the free (@def:module-subcategories) $R$-module on $I$.
+Fix a set $I$ and write $R^{(I)}$ for the free (@def:free-module) $R$-module on $I$.
 The comma category (@def:comma-category) $\bigl(R^{(I)}\downarrow R\text{-}\mathbf{Mod}\bigr)$ has objects the pairs $(M,s)$ with $s\colon R^{(I)}\to M$ an $R$-linear map, and a morphism $(M,s)\to(N,t)$ is an $R$-linear map $f\colon M\to N$ satisfying $fs=t$.
 Let
 $$
@@ -100,7 +100,7 @@ N \arrow[r] &
 0
 \end{tikzcd}
 
-so the datum of a morphism includes the pair $(A_1,A_0)$ of maps of free (@def:module-subcategories) modules.
+so the datum of a morphism includes the pair $(A_1,A_0)$ of maps of free (@def:free-module) modules.
 Relative to the standard bases (@def:based-module), $A_1$ and $A_0$ are matrices over $R$, and $f$ is the $R$-linear map they present.
 The projection $\operatorname{FinPres}(R)\to R\text{-}\mathbf{Mod}$ sends the diagram to $f$.
 :::
@@ -111,7 +111,7 @@ Every $R$-linear map $f\colon M\to N$ is the image of a morphism of $\operatorna
 :::
 
 ::: {.proof}
-Since $R^{n}$ is projective (@def:module-subcategories) and $q_N$ is surjective, $fq_M\colon R^{n}\to N$ factors as $q_NA_0$ for some $A_0\colon R^{n}\to R^{n'}$.
+Since $R^{n}$ is projective (@def:projective-module) and $q_N$ is surjective, $fq_M\colon R^{n}\to N$ factors as $q_NA_0$ for some $A_0\colon R^{n}\to R^{n'}$.
 Then $q_NA_0d_M=fq_Md_M=0$, so $A_0d_M$ lands in $\ker q_N=\im d_N$; since $R^{m}$ is projective and $R^{m'}\to\im d_N$ is surjective, $A_0d_M$ factors as $d_NA_1$ for some $A_1\colon R^{m}\to R^{m'}$.
 :::
 
@@ -138,7 +138,7 @@ In particular $A_0-A_0'=d_Nh_0$ for some $R$-linear map $h_0\colon R^{n}\to R^{m
 The extensions exist: by @def:resolution the modules $\ker d_M$ and $\ker d_N$ have projective resolutions, and splicing them onto the presentations gives $P$ and $Q$.
 The pair $(A_1,A_0)$ is a chain map $P\to Q$ in degrees (@def:graded-object) (@def:chain-complexes) $0$ and $1$ over $f$, because the two squares of @def:presentation-category commute.
 For degree $2$, the composite $A_1d^P_2$ satisfies $d_NA_1d^P_2=A_0d_Md^P_2=0$, so it lands in $\ker d_N=\im d^Q_2$, by exactness of $Q$.
-Since $P_2$ is projective (@def:module-subcategories), it lifts along $Q_2\twoheadrightarrow\im d^Q_2$ to $f_2$ with $d^Q_2f_2=A_1d^P_2$.
+Since $P_2$ is projective (@def:projective-module), it lifts along $Q_2\twoheadrightarrow\im d^Q_2$ to $f_2$ with $d^Q_2f_2=A_1d^P_2$.
 The higher degrees follow by the same induction as in the proof of @thm:resolution-comparison.
 The same argument extends $(A_1',A_0')$.
 Both chain maps lift $f$, so they are chain homotopic by @thm:resolution-comparison.
@@ -154,6 +154,41 @@ $$
 in which $P_i$ is finitely generated (@def:module-subcategories) for $0\le i\le n$.
 Type $FP_0$ is finite generation and type $FP_1$ is finite presentation (@def:finite-presentation).
 A chosen partial resolution finitely generated through degree (@def:graded-object) (@def:resolution) $n$ is structure on $M$; type $FP_n$ is the property asserting that one exists.
+:::
+
+## Finite presentations over the integers: mixed modules and selected maps {#sec-integral-presentation-examples}
+
+The historical lattice-research [module expectations](https://github.com/dzackgarza/research/blob/889f214f54198fb4e46fce69be1d80a84b062230/computations/scripts/lattice-research/specs/sage_spec/module_methods.sage) contain several incompatible assertions. The following calculations give the mathematical expectations independently of a particular representation or software interface.
+
+::: {.example #ex:mixed-integral-presentation title="A mixed free and torsion module"}
+Let $F=\bZ^3$, $T=\bZ/2\bZ$, and $M=F\oplus T$, presented by the single relation $2e_4$ in $\bZ^4$. The torsion submodule is the kernel of the projection $M\to F$, and has two elements. The free rank of $M$ is three. The nonunit, nonzero torsion invariant factor is $2$; a Smith presentation padded to four diagonal entries has one $2$ and three zeros, not three units. Indeed a unit diagonal relation kills its generator and a zero relation leaves it free.
+
+The quotient $M/T$ is canonically identified with $F$ using the displayed projection. The choice of a section of the quotient is additional data: in general sections of $M\to M/T$ form a torsor under $\operatorname{Hom}_{\bZ}(M/T,T)$ when nonempty. In this example both $(x_1,x_2,x_3)\mapsto(x_1,x_2,x_3,0)$ and $(x_1,x_2,x_3)\mapsto(x_1,x_2,x_3,\bar x_1)$ are sections, since both are linear and compose with the quotient to the identity. Their images differ. A free summand should therefore not be identified with a canonical submodule independently of the selected splitting.
+
+Writing $k=\bZ/2\bZ$, the actual derived objects (with the displayed splitting) are
+$$
+ M\otimes_{\bZ} k\simeq k^4,\qquad
+ M\otimes_{\bZ}M\simeq\bZ^9\oplus k^7,\qquad
+ \operatorname{Hom}_{\bZ}(M,\bZ)\simeq\bZ^3.
+$$
+For the first identity, tensor the displayed direct sum with $k$ and use $k\otimes_{\bZ}k\simeq k$ by multiplication, whose inverse sends $\bar a$ to $\bar a\otimes1$. For the second, distribute tensor over both direct sums: the four terms have ranks or $k$-dimensions $9,3,3,1$. For the last, a map from $T$ to $\bZ$ vanishes since the image of every element is annihilated by $2$. Evaluation of the three dual coordinate maps on the four generators consequently has matrix $[I_3\mid0]$.
+:::
+
+::: {.example #ex:integral-morphism-two-choices title="Two distinct integral maps and their subquotients"}
+Let $A=\bZ a_1\oplus\bZ a_2$ and $B=\bZ b_1\oplus\bZ b_2$ be separately specified based modules. The assignment $f(a_1)=b_1$, $f(a_2)=2b_1$ has matrix $\left(\begin{smallmatrix}1&2\\0&0\end{smallmatrix}\right)$ in these bases. Direct evaluation gives
+$$
+ \ker f=\bZ(a_2-2a_1),\qquad \im f=\bZ b_1,\qquad
+ \operatorname{coker} f\simeq\bZ b_2.
+$$
+In contrast $g(a_1)=b_1$, $g(a_2)=2b_2$ has matrix $\operatorname{diag}(1,2)$, is injective, and has image $\bZ b_1\oplus2\bZ b_2$. This image is free of rank two (not $\bZ\oplus\bZ/2\bZ$). Its inclusion in $B$ has index two, and its cokernel is $\bZ/2\bZ$, with quotient map $u b_1+v b_2\mapsto\bar v$. These statements follow from the coordinate formulas, which also supply the kernel inclusion, image inclusion, and quotient maps. The index and torsion cokernel of $g$ do not transfer to $f$.
+
+A formula on coordinates does not alone specify its domain and codomain: a map $A\to B$ between separately specified modules is not an endomorphism of $A$ until an identification has been selected. Even when $A=B=\bZ$, multiplication by $2$ is an endomorphism but not an automorphism: its image omits $1$.
+:::
+
+::: {.example #ex:integral-submodules-invariants title="Submodule inclusions and invariants versus coinvariants"}
+Inside $N=\bZ^2$, the subset $E=\{(x,y):x+y\in2\bZ\}$ contains $(1,-1)$ and $(1,1)$; its basis $(1,1),(0,2)$ follows from $(x,y)=x(1,1)+\frac{y-x}{2}(0,2)$. Its quotient is $\bZ/2\bZ$ under $(x,y)\mapsto\overline{x+y}$, so its index is two and its saturation is $N$. For the element-swap involution $s(a)=b$, $s(b)=a$ on $N=\bZ a\oplus\bZ b$, the invariant submodule is $\bZ(a+b)$, while the coinvariant quotient is $N/\bZ(a-b)$, with $a,b$ mapping to the same generator. The map from invariants to coinvariants sends $a+b$ to twice that generator and is not an isomorphism over $\bZ$. Indeed the equal-coordinate equations give the invariants, and $(s-1)N=\bZ(a-b)$ gives the coinvariants.
+
+For submodules $2\bZ,3\bZ\subset\bZ$, their intersection is $6\bZ$ and their sum inside the ambient module is $\bZ$ by $3-2=1$. The abstract direct sum is instead a free module of rank two; the addition map from it has nonzero kernel generated by $(6,-6)$. Thus an ambient sum, an intersection, and an external direct sum must not be conflated.
 :::
 
 ## Automorphisms acting on frames {#sec-frames-and-automorphisms}

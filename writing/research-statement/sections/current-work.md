@@ -2,7 +2,7 @@
 
 ### Compact moduli spaces of Coble surfaces
 
-::: {.remark}
+::: {.remark #rmk:researchstatement}
 A Coble surface is a smooth projective rational surface \( S \) with \( {\left\lvert {-K_S} \right\rvert} = \emptyset \) but \( {\left\lvert {-2K_X} \right\rvert}\neq \emptyset \). Such surfaces arise from the work of [@Cob19] and [@Cob29] on Cremona transformations of \( {\PP}^2 \) preserving an irreducible rational sextic \( C \) with ten nodal singularities.
 The blowup \( S \) of these nodes yields a Coble surface.
 Coble surfaces occur as degenerations of Enriques surfaces and were ultimately classified in [@DZ99].
@@ -32,7 +32,7 @@ I construct the period domain
 which is birational to the moduli space of Coble surfaces with \( n=1 \) boundary component constructed as a GIT quotient \( ({\PP}^2)^{10}{ \mathbin{/\mkern-6mu/}}\PGL_3 \). The moduli space \( \fco \) is an arithmetic quotient of a Hermitian symmetric domain of Type IV, and thus admits semitoroidal compactifications, including the canonically defined Baily-Borel compactification \( \overline{ F_{\Co} }^{\operatorname{BB}} \).
 :::
 
-::: {.remark}
+::: {.remark #rmk:researchstatement-2}
 In my current single-author project, I have studied the boundary \( \del \overline{ F_{\Co} }^{\operatorname{BB}} \) of the Baily-Borel compactification of the moduli space of Coble surfaces and constructed an embedding \( \fco\hookrightarrow F_{\En} \) into the moduli space of unpolarized Enriques surfaces.
 Furthermore, I extend this to a morphism
 \[
@@ -68,12 +68,12 @@ Dotted arrows indicate the boundary correspondence under $\eta$.
 :::
 
 
-::: {.remark}
+::: {.remark #rmk:researchstatement-3}
 I have extended \( \eta \) to a morphism \( \tilde \eta: \overline{  F_{\Co} }^{\operatorname{BB}} \to \overline{  F_{(2,2,0)}  }^{\operatorname{BB}} \), a moduli space of quartic hyperelliptic K3 surfaces used in [@AEGS25].
 I determined that under \( \tilde \eta \) the Coble cusps map to the \( 0 \)-cusp whose boundary lattice is \( U\oplus E_8^2 \), of invariants \( (18, 0, 0)_1 \), in @fig:220-cusps-diagram [@lem:cusp-map-dP].
 Using our previous work in [@AEGS25], I am working on a correspondence between \( \fco \) and \( F_{\En, 2} \) in order to construct KSBA degenerations.
-The cusp diagram for \( F_{\En, 2} \) was first given by [@Ste91], and I have computed the diagram over it: for the lattice group \( R_{\gent} = \bar\rho^{-1}(P) \) there are four 0-cusps of \( D(T_{\Co})/R_{\gent} \), one over each of Sterk's cusps 2, 3, 4 and 5, so that a Coble \( 0 \)-cusp does not sit over a single one of Sterk's cusps, seven 1-cusps in all, none over the four types containing cusp 1 and respectively one, one, two, one and two over his 1-cusp types \( \{2,4,5\} \), \( \{4,5\} \), \( \{3,5\} \), \( \{3,4\} \), \( \{5,5\} \), with thirteen incidence edges and incidence \( 0_k \rightsquigarrow T \) exactly when \( k \in T \) [@thm:cusp-diagram-tco]; of these groups, \( \Gamma_{\Co} \) is the monodromy group of the unpolarized family, whose relation to \( \widetilde\Orth^+(T_{\Co}) \) is @conj:gamma-co-stable, and \( \Gamma_{\Co,2} \) is the monodromy group of the degree-two family, which does not equal \( R_{\gent}\intersect\Orth^+(T_{\Co}) \): @qst:coble-monodromy-equality is false (@prop:coble-monodromy-equality-false), so the preceding diagram is asserted only for \( R_{\gent} \).
-This correspondence requires studying a separate period domain \( D_{\Co}/\Gamma \) for the subgroup \( \Gamma_{\Co} \leq {\Orth}(T_{\Co}) \) of @def:coble-family-unpolarized(3), the monodromy group of the family of unpolarized Coble surfaces, and classifying orbits of isotropic vectors under it.
+The cusp diagram for \( F_{\En, 2} \) was first given by [@Ste91], and I have computed the diagram over it: for the lattice group \( R_{\gent} = \bar\rho^{-1}(P) \) there are four 0-cusps of \( D(T_{\Co})/R_{\gent} \), one over each of Sterk's cusps 2, 3, 4 and 5, so that a Coble \( 0 \)-cusp does not sit over a single one of Sterk's cusps, seven 1-cusps in all, none over the four types containing cusp 1 and respectively one, one, two, one and two over his 1-cusp types \( \{2,4,5\} \), \( \{4,5\} \), \( \{3,5\} \), \( \{3,4\} \), \( \{5,5\} \), with thirteen incidence edges and incidence \( 0_k \rightsquigarrow T \) exactly when \( k \in T \) [@thm:cusp-diagram-tco]; these are first arithmetic counts for \( R_{\gent} \), which is not itself the actual degree-two monodromy group. By @thm:gamma-co-is-the-stack-monodromy the universal monodromy groups of the unpolarized and classical degree-two cover stacks (@def:gamma-co-groups(1), @def:gamma-co-groups(5)) are \( \Gamma_{\Co}=\Orth^+(T_{\Co}) \) and \( \Gamma_{\Co,2}=R_{\gent}\intersect\Orth^+(T_{\Co}) \). By @thm:o2-positive-parabolic-families the latter and \( R_{\gent} \) have identical line, plane and flag orbit sets, with the same endpoint incidence, so the preceding diagram also applies to the arithmetic quotient for the actual \( \Gamma_{\Co,2} \). The stable positive group belongs to the separate moduli problem of @cor:coble-invariant-marking-monodromy and is not used for the unmarked stack.
+The corresponding unpolarized period quotient is \(D^+_{T_{\Co}}/\Gamma_{\Co}\), where \(\Gamma_{\Co}\) is the monodromy of the integral anti-invariant VHS of the universal K3 family over the cover stack \(\mathcal K^{\mathrm{an}}\) (@def:gamma-co-groups(1)). Its single orbit of primitive isotropic lines and single orbit of primitive isotropic planes are established in @thm:unpolarized-cusps and @thm:plane-transitivity-tco.
 
 Toward this end, I have been working on adapting the techniques of [@Ste91] and [@Sca87] to new lattices.
 This has involved a careful study of the discriminant groups \( A_{T_{\Co}} \) and \( A_{T_{\En}} \) of the Coble and Enriques lattices, and finding techniques to reduce classification of orbits of isotropic vectors in \( T_{\Co} \) to finite, computable problems in \( A_{T_{\Co}} \). This has also involved explicit constructions of *Eichler transformations* which prove that vectors satisfying certain numerical properties are in the same \( \Gamma_{\Co} \)-orbit.
@@ -95,6 +95,6 @@ The boundary cusp diagram of $\fttz$, the moduli space of quartic hyperelliptic 
 \begin{tikzpicture}
 \pic {object=bb-cusps/fen2};
 \end{tikzpicture}
- 
+
 The boundary cusp diagram of $F_{\En, 2}$, the moduli space of degree 2 numerically polarized Enriques surfaces.
 :::

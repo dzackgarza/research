@@ -1,0 +1,25 @@
+N before checks: [ 0  0  0  0  0  0  0  0  1]
+[ 1  0  0  0  0  0  0  0 -2]
+[ 0  1  0  0  0  0  0  0 -3]
+[ 0  0  1  0  0  0  0  0 -4]
+[ 0  0  0  1  0  0  0  0 -6]
+[ 0  0  0  0  1  0  0  0 -5]
+[ 0  0  0  0  0  1  0  0 -4]
+[ 0  0  0  0  0  0  1  0 -3]
+[ 0  0  0  0  0  0  0  1 -2]
+C: [ 2  0 -1  0  0  0  0  0]
+[ 0  2  0 -1  0  0  0  0]
+[-1  0  2 -1  0  0  0  0]
+[ 0 -1 -1  2 -1  0  0  0]
+[ 0  0  0 -1  2 -1  0  0]
+[ 0  0  0  0 -1  2 -1  0]
+[ 0  0  0  0  0 -1  2 -1]
+[ 0  0  0  0  0  0 -1  2]
+abar8: (-2, -3, -4, -6, -5, -4, -3, -2)
+counts before assertion: Counter({0: 136, 2: 136, 4: 120, 6: 120})
+cusp2: Lambda has the direct saturated basis (e+f, e', alpha_1..alpha_8); quotient basis (e+f, alpha_1..alpha_8)
+G elementary divisors: [2, 2, 2, 2, 2, 2, 2, 2, 2]
+G determinant: 512 dual determinant: 1/512
+N determinant: 1 N inverse integral: True
+N^T G N equals independently entered N=10 chamber Gram: True
+dual q numerator counts mod 8: {0: 136, 2: 136, 4: 120, 6: 120}

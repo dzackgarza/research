@@ -1,0 +1,34 @@
+grep: warning: ? at start of expression
+== frontier-simplify-audit: measured at ce4e620171 ==
+ceremony ratio : 0 machinery LOC : 4244 product LOC
+candidate loop commits : 342 of 13238 (2.6%) — subject-line heuristic; confirm with diffs before claiming they shipped nothing
+self-refusal   : 32 commit subjects mention refusing/blocking
+
+== churn top 20 (what the project spends its life editing) ==
+warning: exhaustive rename detection was skipped due to too many files.
+warning: you may want to set your diff.renameLimit variable to at least 10000 and retry the command.
+   2431 TODO.md
+    487 src/dzack_research/preamble/all.py
+    418 src/dzack_research/preamble/categories/group/groups.py
+    415 writing/coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group.md
+    413 COMPLAINTS.md
+    407 src/dzack_research/preamble/categories/sets/set_categories.py
+    399 src/dzack_research/preamble/categories/lattices.py
+    393 src/dzack_research/preamble/categories/rings/ring_foundation.py
+    384 HANDOFF.md
+    376 src/dzack_research/preamble/categories/modules/pure/modules.py
+    316 writing/coble/lattices-and-moduli/moduli-construction.md
+    300 src/dzack_research/preamble/categories/schemes/schemes.py
+    298 src/dzack_research/preamble/categories/algebras/algebras.py
+    273 writing/coble/heegner-report/coble-heegner-research-report.md
+    245 src/dzack_research/preamble/categories/lattice_morphisms.py
+    240 writing/coble/lattices-and-moduli/lattices.md
+    233 src/dzack_research/preamble/categories/modules/module_morphisms/module_morphisms.py
+    230 src/dzack_research/preamble/categories/rings/commutative_algebra.py
+    228 AGENTS.md
+    214 src/dzack_research/preamble/categories/modules/framed/formed/form_modules.py
+
+== worst loop day ==
+     61 2026-09-12
+     60 2026-09-11
+     47 2026-09-08

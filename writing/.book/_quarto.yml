@@ -1,6 +1,8 @@
 project:
   type: book
   output-dir: _site
+  pre-render:
+    - .assets/term-registry.sh
   post-render:
     - .assets/copy-resources.sh
     - .assets/dependency-graph.sh
@@ -68,6 +70,7 @@ book:
       chapters:
         - coble/annotated-bibliography.md
         - coble/introduction/000-introduction.md
+        - coble/open-problems/open-problems.md
         - coble/surfaces-and-moduli/surface-types.md
         - coble/surfaces-and-moduli/k3-covers-and-involutions.md
         - coble/surfaces-and-moduli/k3-automorphisms.md
@@ -92,6 +95,7 @@ book:
         - lattice-theory/arithmetic/eichler-transvections.md
         - lattice-theory/arithmetic/clifford-lifting-and-spinor-obstructions.md
         - lattice-theory/automorphism-lifting-through-a-gluing.md
+        - lattice-theory/arithmetic/primitive-vector-stabilizer-generators.md
         - lattice-theory/root-systems.md
         - lattice-theory/discriminant-forms-and-genus.md
         - lattice-theory/examples/standard-lattices.md
@@ -201,7 +205,6 @@ book:
         - coble/computations/coble-lattice-isotropic-candidates.md
     - part: Open problems and research programs
       chapters:
-        - coble/open-problems/open-problems.md
         - coble/coble-moduli/coble-families-research-program.md
         - coble/coble-moduli/cusp-correspondence-morphism-chain.md
         - coble/adjacent-programs/nodal-enriques-moduli-program.md

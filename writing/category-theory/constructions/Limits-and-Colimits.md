@@ -119,12 +119,21 @@ Writing $p\leq p'$ when such a morphism exists gives a reflexive transitive rela
 A preorder is a *poset* when the relation is antisymmetric, so that $p\leq p'$ and $p'\leq p$ imply $p=p'$ [@Mac98, §I.2].
 :::
 
+
+::: {.definition #def:galois-connection title="Antitone Galois connections" defines="antitone Galois connection; Galois connection"}
+For posets (@def:preorder-category) $P,Q$, an *antitone Galois connection* consists of order-reversing maps $F\colon P\to Q$ and $G\colon Q\to P$ such that, for every $p\in P$ and $q\in Q$,
+$$
+q\leq F(p)\quad\Longleftrightarrow\quad p\leq G(q).
+$$
+Equivalently $F\colon P\to Q^{\opop}$ is left adjoint to $G\colon Q^{\opop}\to P$ [@Mac98, §IV.5, Thm. 1].
+:::
+
 The shapes for products, pullbacks, pushouts, and towers are posets.
 The parallel pair is not a preorder, since it has two distinct morphisms between the same pair of objects; it is obtained instead by the following construction.
 
 ::: {.definition #def:free-category title="Free categories on graphs" defines="directed graph; underlying graph; free category; insertion"}
 
-A *directed graph* $G$ consists of a set $O$ of vertices, a set $A$ of edges, and functions $\del_0,\del_1\colon A\to O$ assigning to each edge its source (@def:globular-boundary) and target (@def:globular-boundary); a morphism of graphs is a pair of functions commuting with $\del_0$ and $\del_1$.
+A *directed graph* $G$ consists of a set $O$ of vertices, a set $A$ of edges, and functions $\del_0,\del_1\colon A\to O$ assigning to each edge its source and target; a morphism of graphs is a pair of functions commuting with $\del_0$ and $\del_1$.
 Every category $\mcc$ has an underlying graph $U\mcc$ with the same objects and morphisms, and this defines $U\colon\mathbf{Cat}\to\mathbf{Grph}$.
 
 The *free category* $F(G)$ on a graph $G$ has the vertices of $G$ as objects and the finite paths (@def:path-connectedness) of $G$ as morphisms, with composition given by concatenation and the empty path at a vertex as its identity.

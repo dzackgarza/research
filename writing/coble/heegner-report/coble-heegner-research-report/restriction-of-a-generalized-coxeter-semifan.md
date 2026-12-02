@@ -117,7 +117,7 @@ Let $\eta\in T_{\En}$ be primitive (@def:primitive-embedding) isotropic (@def:or
 :::
 
 ::: {.proof}
-Choose $a\in\eta^\perp$ with $(a,\delta)=1$. In the version actually read, arXiv:0810.1614v1, §3.1, Lemma 3.1 and formula (4) give precisely the Eichler transvection displayed next, and the integrality assertion following equation (10) of that version, applies because $\eta$ and $a$ are integral vectors with $a^2$ even (@def:form-axioms). The *J. Algebra* record cited by the bibliography supplies publication data only. Explicitly,
+Choose $a\in\eta^\perp$ with $(a,\delta)=1$. In the version actually read, arXiv:0810.1614v1, §3.1, Lemma 3.1 and formula (4) give precisely the Eichler transvection displayed next, and the integrality assertion following equation (10) of that version, applies because $\eta$ and $a$ are integral vectors with $a^2$ even (@def:even-bilinear-form). The *J. Algebra* record cited by the bibliography supplies publication data only. Explicitly,
 $$
 E_{\eta,a}(x)=x+(x,\eta)a-(x,a)\eta-\frac{a^2}{2}(x,\eta)\eta
 $$

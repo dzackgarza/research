@@ -162,7 +162,7 @@ def test_catalogue_separates_cycles_from_independent_work(tmp_path):
 def test_proof_needs_its_own_explicit_prerequisite(tmp_path):
     chapter = """
 ::: {.theorem #thm:c}
-Fix a round fruit (@def:a).
+Fix a @term:def:a/round-fruit.
 :::
 
 ::: {.proof}
@@ -174,7 +174,7 @@ Every round fruit has the stated property by @lem:b.
     assert "def:a" not in target["uses"]["proof"]
     assert any(task["part"] == "proof" and task["term"] == "round fruit"
                for task in target.get("book_tasks", []))
-    repaired = chapter.replace("Every round fruit has", "Every round fruit (@def:a) has")
+    repaired = chapter.replace("Every round fruit has", "Every @term:def:a/round-fruit has")
     rows = json.loads(query(tmp_path, "catalogue", "thm:c", "--json", two=repaired))
     target = next(row for row in rows if row["id"] == "thm:c")
     assert "def:a" in target["uses"]["proof"]
@@ -184,7 +184,7 @@ Every round fruit has the stated property by @lem:b.
 def test_book_edits_locate_separate_definitions_and_narrative_uses(tmp_path):
     definitions = ONE.replace('apple; round fruit', 'apple; orchard').replace(
         'An **apple** is a **round fruit**.', 'An **apple** is a fruit.\n\nAn **orchard** is a grove.')
-    chapter = TWO + '\nAn orchard needs water.\n\nThis orchard (@def:a) has water.\n'
+    chapter = TWO + '\nAn orchard needs water.\n\nThis @term:def:a/orchard has water.\n'
     tasks = json.loads(query(tmp_path, "catalogue", "--book-tasks", "--json", one=definitions, two=chapter))
     assert any(task["block"] == "def:a" and task.get("introductions") == ["apple", "orchard"]
                for task in tasks)

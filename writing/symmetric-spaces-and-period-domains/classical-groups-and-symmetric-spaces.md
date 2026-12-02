@@ -147,7 +147,7 @@ An orientation on the graph is specified by an orientation of its projection ont
 ### Isotropic Grassmannians and complex structures
 
 :::{.definition #def:hsd-isotropic-grassmannians title="Isotropic Grassmannians" defines="$\operatorname{OGr}_k(V,b)$; $\operatorname{SGr}_k(V,\omega)$; Lagrangian Grassmannian; $\operatorname{LGr}(V,\omega)$"}
-For a nondegenerate (@def:polarization) symmetric form (@def:form-axioms) $b$ on $V$, write $\operatorname{OGr}_k(V,b)=\{W\in\operatorname{Gr}_k(V):b|_{W\times W}=0\}$. For an alternating (@def:form-axioms) form $\omega$, use $\operatorname{SGr}_k(V,\omega)$ for the same condition. In symplectic dimension $2n$, $\operatorname{LGr}(V,\omega)=\operatorname{SGr}_n(V,\omega)$ is the *Lagrangian Grassmannian*.
+For a nondegenerate (@def:polarization) symmetric form (@def:form-axioms) $b$ on $V$, write $\operatorname{OGr}_k(V,b)=\{W\in\operatorname{Gr}_k(V):b|_{W\times W}=0\}$. For an alternating (@def:alternating-form) form $\omega$, use $\operatorname{SGr}_k(V,\omega)$ for the same condition. In symplectic dimension $2n$, $\operatorname{LGr}(V,\omega)=\operatorname{SGr}_n(V,\omega)$ is the *Lagrangian Grassmannian*.
 :::
 
 :::{.example #ex:hsd-isotropic-models title="Compact models for isotropic Grassmannians"}

@@ -52,6 +52,11 @@ $$
 If $X$ is a nonsingular projective surface (@def:smooth-projective-surface) and $V$ is a point, then $K_Y = f^*K_X + E$ and $K_Y^2 = K_X^2 - 1$ [@Har77, V.3.3].
 :::
 
+::: {.proof}
+
+Work locally in smooth coordinates $x_1,\ldots,x_n$ with $V$ defined by $x_1=\cdots=x_r=0$. On the blowup chart $x_i=x_1t_i$ for $2\le i\le r$, the pullback of $dx_1\wedge\cdots\wedge dx_n$ is $x_1^{r-1}\,dx_1\wedge dt_2\wedge\cdots\wedge dt_r\wedge dx_{r+1}\wedge\cdots\wedge dx_n$. The charts with the other distinguished coordinates give the same order $r-1$ along $E$; off $E$ the blowup is an isomorphism. Thus the relative canonical divisor is $(r-1)E$. For a surface blown up at a point, $E\simeq\mathbf P^1$, its normal bundle is $\mathcal O_{\mathbf P^1}(-1)$ from the blowup charts, and the restriction of any pulled-back line bundle to $E$ is trivial. Consequently $E^2=-1$ and $f^*K_X\cdot E=0$, giving $(f^*K_X+E)^2=K_X^2-1$.
+:::
+
 ::: {.proposition #prop:ramification-formula-curves title="Canonical divisors under a finite separable morphism of curves"}
 
 Let $k$ be an algebraically closed field (@def:algebraically-closed-field), and let $f\colon Y\to X$ be a finite separable morphism of complete nonsingular curves over $k$.
@@ -61,4 +66,13 @@ R \definedas \Sum_{p\in Y} \mathrm{len}\qty{\Omega_{Y/X, p}}\, p
 .
 $$
 Then $K_Y \sim f^* K_X + R$ [@Har77, IV.2.3 and the definition before it].
+:::
+
+::: {.proof}
+
+The exact sequence of differentials is
+$$
+f^*\Omega^1_{X/k}\longrightarrow\Omega^1_{Y/k}\longrightarrow\Omega^1_{Y/X}\longrightarrow0.
+$$
+The first map is a nonzero map of line bundles because $f$ is separable, hence injective. At a point $p$, the local ring is a discrete valuation ring; in local generators the map is multiplication by a nonzero element with order equal to the length of its cokernel. Thus its vanishing divisor is precisely $R$, so $\Omega^1_{Y/k}\simeq f^*\Omega^1_{X/k}\otimes\mathcal O_Y(R)$. Taking divisor classes proves the formula. This argument includes wild ramification, since it uses the length of relative differentials rather than $e_p-1$.
 :::

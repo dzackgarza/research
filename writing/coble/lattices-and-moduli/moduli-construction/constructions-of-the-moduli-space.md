@@ -14,22 +14,24 @@ where
 
 $$
 \begin{aligned}
-\gent &= \Orth(\ten) \intersect \Orth(\tdp) \iscontainedin \Orth(\lkt) \\
+\gent &= \rho_{\ten}^{-1}\bigl(\Orth(q_{U(2)})\times\Orth(q_{E_8(2)})\bigr) \iscontainedin \Orth(\ten) \\
 \Gamma_\En &= \widetilde\Orth^+(\ten) = \Orth^+(\ten)^* = \Orth^+(\ten)\intersect\discriminantkernel{\ten}, \qquad \Gamma^K_{\En} = \Orth(\ten) \\
 \Gamma_\Co &= \text{the monodromy group of the VHS on the universal family over } \mcM_\Co \\
-\Gamma_{\Co, 2} &= \text{the monodromy group of the VHS of the degree-$2$ Coble family} \\
+\Gamma_{\Co, 2} &= \text{the monodromy group of the universal degree-$2$ Coble cover family} \\
 R_{\gent} &= \text{the image of } \Stab_{\gent}(\delta) \text{ in } \Orth(\delta^{\perp\ten}) = \Orth(T_\Co), \quad \delta^2 = -2 \\
 F_{\Nod} &= \bD(T_\Nod)/\Orth^+(T_\Nod)^*
 \end{aligned}
 $$
 
-Here $\tdp$ is the $(-1)$-eigenlattice of $I_\dP$ [@AEGS25, Def. 2.3], and $\eta\colon T_\Co\injects\ten$ is the embedding of @lem:primitive_embedding_eta.
+These $F$'s are arithmetic period quotients. The notation $\mcM_\Co$ in their monodromy definitions means the analytic cover stack $\mathcal K^{\mathrm{an}}$ of @def:coble-moduli-functor; the degree-two group uses $\mathcal K_2^{\mathrm{an},\mathrm{cl}}$ of @def:coble-family-degree-two. Their objects retain the double cover and its deck involution, and the superscript $\mathrm{cl}$ requires a classical plane presentation without choosing one. The forgetful maps to the intrinsic surface stacks $\mathcal C^{\mathrm{an}}$ and $\mathcal C_2^{\mathrm{an},\mathrm{cl}}$ are the deck $\mu_2$-gerbes of @lem:coble-moduli-functor-stack and @prop:coble-relative-picard-cohomology.
+
+Here $\rho_{\ten}$ is the discriminant representation; the displayed factors preserve the two indicated discriminant summands (@def:gamma-co-groups; @prop:sterk-group-identification). The notation $\tdp$ means the $(-1)$-eigenlattice of $I_\dP$ [@AEGS25, Def. 2.3], and $\eta\colon T_\Co\injects\ten$ is the embedding of @lem:primitive_embedding_eta. The intersection notation $\Orth(\ten)\cap\Orth(\tdp)$ in the cited period construction denotes the common ambient K3 isometries through their restriction image; the two abstract orthogonal groups are not being embedded canonically in $\Orth(\lkt)$.
 The quotient $F^K_{\En} = \bD(\ten)/\Gamma^K_{\En}$, with $\Gamma^K_{\En} = \Orth(\ten)$ the group $\Gamma_{\mathrm{Enr}}$ of [@AEGS25, Def. 2.6], has two $0$-cusps $(10,10,0)_1$, $(10,8,0)_1$ and two $1$-cusps $(8,8,0)_0$, $(8,6,0)_0$ [@AEGS25, §3.2, Fig. 3]. The quotient $\fentwo = \bD(\ten)/\gent$, with $\gent = \Gamma^K_{\En}\intersect\Gamma_{\dP}$, has five $0$-cusps [@AEGS25, §3]. Throughout, $\Gamma_\En$ denotes the stable group $\widetilde\Orth^+(\ten)$, also written $\Orth^+(\ten)^*$ (@def:gamma-co-groups, @sec-heegner-line, @thm:normalization, @def:gamma-co-en).
 The group $\Gamma_\Co$ is the monodromy group of the VHS on the universal family over the moduli stack $\mcM_\Co$ (@def:coble-moduli-functor, @def:gamma-co-groups(1)), and $\fco = \bD(T_\Co)/\Gamma_\Co$; the base $B=V/\PGL_3$ of @def:coble-family-unpolarized carries a family whose monodromy group is $\Gamma_\Co(B)$ (@def:gamma-co-groups(1)), and the morphism $B\to\mcM_\Co$ it induces carries $B$ into the open classical substack, is not full and is not injective on isomorphism classes, so it is not an equivalence (@prop:coble-plane-model-comparison(1)--(3)); by @prop:d2a-family-is-universal-nowhere it is universal over no open substack of $\mcM_\Co$.
 
 The objects and actual local systems are those of @sec-coble-families-d2. The arithmetic period quotient for the polarized group is the normalization of the corresponding Heegner divisor, not the base of every degree-two family (@lem:d2-degree-two-base).
-The actual unmarked stack monodromy is $\Gamma_\Co=\Orth^+(T_\Co)$, by @thm:gamma-co-is-the-stack-monodromy. The labelled presentation has group $\Gamma_\Co(B)\subseteq\widetilde\Orth^+(T_\Co)$, and the unlabelled presentation has group $\Gamma_\Co(\bar B)\subseteq\Gamma_{10A_1}$, with relative index $10!$ (@thm:gamma-co-sextic-group). Neither presentation realizes the whole universal image. The equality of the labelled group with the stable positive group remains a separate question (@qst:gamma-co-sign-is-realised).
-The group $\Gamma_{\Co,2}$ of the actual numerical degree-two Coble stack is $R_{\gent}\cap\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy. The full restricted Enriques group $R_{\gent}=\bar\rho^{-1}(P)$ also contains a component-reversing reflection (@thm:coble-monodromy-versus-enriques(2)), so it is twice as large.
+The universal cover-stack monodromy is $\Gamma_\Co=\Orth^+(T_\Co)$, by @thm:gamma-co-is-the-stack-monodromy. The labelled presentation has group $\Gamma_\Co(B)\subseteq\widetilde\Orth^+(T_\Co)$, and the unlabelled presentation has group $\Gamma_\Co(\bar B)\subseteq\Gamma_{10A_1}$, with relative index $10!$ (@thm:gamma-co-sextic-group). Neither presentation realizes the whole universal image. The equality of the labelled group with the stable positive group remains a separate question (@qst:gamma-co-sign-is-realised).
+The group $\Gamma_{\Co,2}$ of the classical degree-two cover stack $\mathcal K_2^{\mathrm{an},\mathrm{cl}}$ is $R_{\gent}\cap\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy. The full restricted Enriques group $R_{\gent}=\bar\rho^{-1}(P)$ also contains a component-reversing reflection (@thm:coble-monodromy-versus-enriques(2)), so it is twice as large.
 The stable subgroup $\widetilde\Orth^+(T_\Co)$ is the kernel of the action on $A_{T_\Co}$ of each of the groups $\Gamma^{\mathrm{Hdg}}_\Co$ and $\Gamma^\theta_\Co$ of @sec-gamma-co-comparison, and both inclusions are strict, of index $\abs{W(E_8)} = 696\,729\,600$ (@prop:gamma-co-heegner-strict, @prop:theta-co-index).
 
 ::: {#rmk:coble-arithmetic-group-description .remark title="The group $\Gamma_{\Co,2}$, explicitly"}
@@ -48,17 +50,17 @@ F_{(2,2,0)}
 F_4 \\
 F_{\mathrm{Co}}
   \arrow[r] &
-F_{\mathrm{En}}
+F^K_{\mathrm{En}}
 \end{tikzcd}
 
-The tower relates the degree-$2$ numerically polarized Coble and Enriques moduli $F_{\Co,2}$, $\fentwo$, their unpolarized quotients $\fco$, $\fen$, and the degree-$(2,2,0)$ K3 moduli space $\fttz\injects F_4$.
+The tower relates the degree-two arithmetic quotients $F_{\Co,2}$ and $\fentwo$, the full Coble and Enriques arithmetic quotients $\fco$ and $F^K_\En$, and the degree-$(2,2,0)$ K3 quotient $\fttz\injects F_4$. The lower-right term is $F^K_\En=\bD(\ten)/\Orth^+(\ten)$, using @def:type-iv-period-domain. The inclusion $\gent\cap\Orth^+(\ten)\subseteq\Orth^+(\ten)$ gives the displayed Enriques forgetful map. The stable-group quotient $\fen$ instead maps to $\fentwo$, because $\widetilde\Orth^+(\ten)\subseteq\gent\cap\Orth^+(\ten)$ by @prop:sterk-group-identification(2); it is not the target of this forgetful map.
 The Coble forgetful arithmetic map is $F_{\Co,2}\to F_\Co$, in this direction: the actual group inclusion is $R_{\gent}\cap\Orth^+(T_\Co)\subset\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy. Its finite generic degree is $67\,456$, since the common central projective kernel $\{\pm\id\}$ belongs to both groups. The inverse-direction quotient map induced by the identity of the domain does not exist. This is a statement about arithmetic quotients; the forgetful morphism of the actual smooth moduli stacks need not be identified with the whole finite map.
 
 ## The GIT construction
 
-::: {.proposition #prop:coble-moduli-git title="The GIT construction of the Coble moduli space"}
+::: {.proposition #prop:coble-moduli-git title="The GIT space of labelled plane presentations"}
 
-1. The moduli space $\mcm_\Co$ of blowups of $\PP^2$ at the ten nodes of an irreducible plane sextic is a locally closed (@def:locally-closed-subset) subvariety (@def:closed-subvariety) of the GIT quotient of the variety $(\PP^2)^{10}$ of $10$-tuples of points in $\PP^2$ by $\PGL_3$ [@DK13, §3].
+1. Let $U\subset(\PP^2)^{10}$ be the locus of ordered ten-tuples that are the ordinary nodes of an irreducible sextic, as in @not:d2-plane-sextic-base. Its geometric quotient $B_{\mathrm{pts}}=U/\PGL_3$ is a locally closed subvariety of the equal-weight GIT quotient. It classifies labelled plane presentations. The map forgetting the plane presentation to the intrinsic classical moduli space of @not:coble-classical-moduli-space is a different quotient.
 2. A general point of $(\PP^2)^{10}$ has trivial stabilizer (@def:group-orbit) in $\PGL_3$, so its $\PGL_3$-orbit has dimension $\dim\PGL_3 = 3^2-1 = 8$ and codimension
 $$
 \dim (\PP^2)^{10} - \dim \PGL_3 = 2\cdot 10 - 8 = 12
@@ -69,6 +71,8 @@ $$
 :::
 
 ::: {.proof}
+
+For (1), a line contains at most three of the nodes: each node contributes at least two to its intersection with the irreducible sextic. No two nodes coincide. The point-configuration stability criterion [@DO88, Chapter II, Theorem 1] therefore holds strictly: a point contains fewer than $10/3$ entries and a line fewer than $20/3$. On the stable locus the GIT quotient is geometric [@DO88, Chapter II, Proposition 1]. The invariant locally closed locus $U$ descends to a locally closed locus of this quotient; this can be checked on the principal $\PGL_3$-bundle of ordered frames used in @lem:d2-plane-sextic-freeness. Its points retain the plane presentation. The additional forgetful map and its failure of injectivity are @prop:coble-plane-model-comparison.
 
 For (2), a general $10$-tuple contains four points $q_1, \ldots, q_4$, no three of them on a line.
 Choose coordinates with $q_1 = [1:0:0]$, $q_2 = [0:1:0]$, $q_3 = [0:0:1]$ and $q_4 = [1:1:1]$.
@@ -112,10 +116,9 @@ $$
 ::: {.lemma #lem:period-quotient-full-domain title="Quotients of the full period domain"}
 
 In the notation of @def:type-iv-period-domain, let $\Gamma\iscontainedin\Orth(T)$ contain an element that exchanges the two components of $\Omega_T$.
-Then the inclusion $\bD(T)\injects\Omega_T$ induces a bijection
+Put $\Gamma^+=\Gamma\cap\Orth^+(T)$. The inclusion $\bD(T)\injects\Omega_T$ induces the quotient identification
 $$
-\bD(T)/\Gamma\iso\Omega_T/\Gamma
-.
+\bD(T)/\Gamma^+\iso\Omega_T/\Gamma.
 $$
 In particular $\Orth^+(T)$ has index (@def:index) two in $\Orth(T)$.
 :::
@@ -126,7 +129,7 @@ Let $g\in\Gamma$ exchange the two components.
 Every $\Gamma$-orbit in $\Omega_T$ meets $\bD(T)$: a point of the other component is mapped into $\bD(T)$ by $g$.
 Let $x,y\in\bD(T)$ and $\gamma\in\Gamma$ with $\gamma x=y$.
 The isometry $\gamma$ is a homeomorphism of $\Omega_T$, so it maps the component $\bD(T)$ of $x$ onto the component of $y$, which is $\bD(T)$.
-Hence $\gamma\in\Gamma\intersect\Orth^+(T)$, and the map of orbit (@def:group-orbit) sets is injective (@def:injective-map).
+Hence $\gamma\in\Gamma^+$, and the map of orbit (@def:group-orbit) sets is injective (@def:injective-map). More precisely the action groupoid of $\Gamma^+$ on $\bD(T)$ is the full subgroupoid of the $\Gamma$-action groupoid on $\Omega_T$ meeting every orbit, so it induces the same quotient and an equivalence of quotient stacks.
 The last statement is the case $\Gamma=\Orth(T)$: the component character $\Orth(T)\to\theset{\pm1}$ of @def:period-component-character is surjective, and its kernel (@def:kernel-cokernel) is $\Orth^+(T)$.
 :::
 
@@ -176,7 +179,7 @@ For $M=S_\Co$ of rank $11$ the complement has signature $(2,9)$, giving $\dim_\C
 ::: {.definition #def:heegner-divisor title="Heegner divisor" defines="$(-2d)$-Heegner divisor; $\mch_{-2d}$"}
 
 Let $N$ be an even lattice (@def:even-lattice) of signature (@def:signature) $(2, m)$, and let $\bD(N)$ be its period domain (@def:type-iv-period-domain).
-For $d\in\ZZ$, the **$(-2d)$-Heegner divisor** of $\bD(N)$ is
+For $d\in\ZZ$, the *$(-2d)$-Heegner divisor* of $\bD(N)$ is
 $$
 \mch_{-2d} \definedas \Union_{\delta\in N,\ \delta^2 = -2d} \theset{[\omega]\in\bD(N) \suchthat \omega\cdot\delta = 0}
 $$
@@ -225,23 +228,38 @@ $$
 
 :::
 
-::: {.lemma #lem:d2a-coble-moduli-quotient title="The Coble moduli space is an open subset of the orthogonal quotient"}
+::: {.notation #not:coble-classical-moduli-space title="The intrinsic classical Coble period space" defines="$M_\Co$; $\mcm_\Co$; $D_{\mathrm{cl}}^{\mathrm{un}}$"}
 
-Let $T_\Co = \generators{2}\oplus E_{10}(2)$ be the lattice of [@DK13, (3.6)] and @prop:coble-period-domain(2), and let $\mcm_\Co$ be the moduli space of Coble surfaces of @prop:coble-moduli-git. Then $\mcm_\Co$ is isomorphic to an open subset of $\bD(T_\Co)/\Orth(T_\Co)$ [@DK13, Prop. 3.2], and that open subset is the image of the period map (@def:period-map).
+Let $D_{\mathrm{cl}}^{\mathrm{un}}\subset D_{T_\Co}^+$ be the periods of K3 covers whose quotient surface admits a plane model with ten distinct ordinary nodes. Write
+$$
+M_\Co=\mcm_\Co=D_{\mathrm{cl}}^{\mathrm{un}}/\Orth^+(T_\Co).
+$$
+This is the classical Coble moduli variety of [@DK13, Proposition 3.2], with its identification of geometric points with surface isomorphism classes supplied by the following lemma. A plane presentation and a labelling of its exceptional curves are not retained. The notation does not assert a universal surface or cover family over this variety.
+:::
+
+::: {.lemma #lem:d2a-coble-moduli-quotient title="The classical Coble moduli space as a period quotient"}
+
+The locus $D_{\mathrm{cl}}^{\mathrm{un}}$ is open, and the classical surface isomorphism classes are parametrized by
+$$
+M_\Co=D_{\mathrm{cl}}^{\mathrm{un}}/\Orth^+(T_\Co)
+\subset D_{T_\Co}^+/\Orth^+(T_\Co)
+\cong\Omega_{T_\Co}/\Orth(T_\Co).
+$$
+This is the intrinsic period-space assertion of [@DK13, Proposition 3.2]. It does not identify $M_\Co$ with the ordered-configuration quotient $B_{\mathrm{pts}}$ of @prop:coble-moduli-git.
 :::
 
 ::: {.proof}
 
-This is [@DK13, Prop. 3.2], whose statement is that for $N=\generators{2}\oplus E(2)$ the moduli space $\mathcal M_{\mathrm{Co}}$ of Coble surfaces is isomorphic to an open subset of $\mathcal D(N)/\Orth(N)$; $\mathcal D(N)$ is the period domain of (3.1) there and $N$ is the lattice of (3.6) there, which is $T_\Co=\generators{2}\oplus E_{10}(2)$ by @prop:coble-period-domain(2).
+Apply [@DK13, Proposition 3.2] to $N=\generators{2}\oplus E(2)=T_\Co$, with the source's classical restriction immediately preceding the proposition. The passage from its full type-IV domain to a chosen component is @lem:period-quotient-full-domain. Openness also follows from the openness of the classical substack (@thm:coble-classical-substack-is-open-dense-and-proper(2)) and the local period charts of @thm:coble-atlas.
 
-Its hypotheses are the ones this book already checks on the fibres. The period domain is attached to an algebraic K3 surface: the double cover of @lem:d2-unpolarised-family(1) is a K3 surface $X_b$, and $h^{2,0}(X_b)=1$, so a point of $\bD(T_\Co)$ is the $2$-dimensional positive subspace $H^{2,0}(X_b)\subset T_\Co\otimes\CC$ of @prop:coble-period-domain(1). The lattice $N$ is the transcendental lattice (@not:k3-automorphism-data) of $X_b$: the classes $e_0,\dots,e_{10}$ of @prop:coble-period-domain(1) span $M$ primitively in $\lkt$, and $T_\Co=M^{\perp\lkt}$ (@prop:coble-transcendental). So the pair $(X_b,M\subset H^2(X_b,\ZZ))$ is an $M$-polarized K3 surface in the sense of the source, and the identity of periods it uses is the identity of the Hodge structures on $T_\Co$.
+The fixed lattice in this statement is the orthogonal complement $N=M^\perp$ of the invariant lattice $M$ in K3 cohomology. The Hodge space $H^{2,0}(X)$ is a complex line in $N_\CC$; its real and imaginary parts span the oriented positive real two-plane defining the period. The actual transcendental lattice is $\Pic(X)^\perp\subseteq N$, with equality on the locus $\Pic(X)=M$. Extra algebraic classes can make this inclusion strict. The period-space statement concerns the fixed lattice $N$ throughout.
 
-[@DK13, Prop. 3.2] obtains the statement from the Torelli-type theorem for algebraic K3 surfaces of Pyatetskii--Shapiro and Shafarevich, which the source cites in its proof; that theorem is therefore not an independent input of this book, and no numbered statement of it is cited here.
+The GIT sentence at the beginning of [@DK13, §3] and its later intrinsic period statement require this distinction: ordered configurations modulo projectivities retain a plane presentation. The comparison with surface isomorphism classes forgets that presentation and has additional identifications (@prop:coble-plane-model-comparison).
 :::
 
 ::: {.remark #rmk:coble-orthogonal-quotient title="The orthogonal quotient of the Coble period domain"}
 
-The quotient $\bD(T_\Co)/\Orth(T_\Co)$ is a normal quasi-projective variety (@def:projective-variety) of dimension $9$, and the moduli space $\mcm_\Co$ of @prop:coble-moduli-git is isomorphic to an open subset of it (@lem:d2a-coble-moduli-quotient).
+The quotient $D_{T_\Co}^+/\Orth^+(T_\Co)$ is a normal quasi-projective variety (@def:projective-variety) of dimension $9$, and the intrinsic classical moduli space $\mcm_\Co$ of @not:coble-classical-moduli-space is isomorphic to an open subset of it (@lem:d2a-coble-moduli-quotient).
 :::
 
 ::: {.proposition #prop:coble-moduli-heegner-divisor title="The Coble moduli space as a Heegner divisor"}
@@ -379,20 +397,20 @@ Let $g\in\Gamma_W$ be such an element, with $\psi\definedas\restrictionof{g}{P}$
 
 ::: {.remark #rmk:coble-moduli-functor title="Two quotients in the source, and which one $\Gamma_\Co$ is the monodromy of"}
 
-The source gives both quotients, in the same section. For lattice polarized K3 surfaces --- isomorphism classes of pairs $(X,j)$ with $j\colon M\injects\operatorname{Pic}(X)$ a primitive embedding --- the moduli space is
+The source gives both quotients, in the same section. For lattice polarized K3 surfaces --- isomorphism classes of pairs $(X,j)$ with $j\colon M\injects\operatorname{Pic}(X)$ a primitive embedding --- the arithmetic period quotient described by the source is
 $$\mcm_{\mathrm{K3},M} = \mathcal D(N)/\Orth(N)^*, \qquad \Orth(N)^* = \ker\bigl(\Orth(N)\too\Orth(A_N)\bigr),$$
 with $N = M^{\perp L_{\mathrm{K3}}}$ [@DK13, §3]; for the pair $M = \generators{2}\oplus\generators{-2}^{\oplus 10}$, $N = T_\Co$ of [@DK13, (3.6)] this is $\bD(T_\Co)/\discriminantkernel{T_\Co}$, the quotient by the discriminant kernel. For *unpolarized* Coble surfaces the same source gives $\mcm_\Co$ as an open subset of $\bD(N)/\Orth(N)$ [@DK13, Prop. 3.2], the quotient by the full orthogonal group.
 
-The two differ by exactly the group whose action on $A_{T_\Co}$ decides @conj:gamma-co-stable and the $\Gamma_\Co$ form of @thm:coble-strong-lifting (@cor:gamma-co-lifting-criterion). @def:gamma-co-groups fixes which group $\Gamma_\Co$ is: the monodromy of the *unpolarized* family, that is, the second display. So the first display is not a statement about $\Gamma_\Co$ --- it is one about the monodromy of the lattice polarized family, a different group, and what it supplies is the containment of $\widetilde\Orth^+(T_\Co)$ in that other group, not in $\Gamma_\Co$ [@DK13]. For $\Gamma_\Co$ the containment in the discriminant kernel is exactly what @conj:gamma-co-stable asserts, so the $\Gamma_\Co$ form of the lifting is @prop:gamma-co-strong-lifting, which restates it under that conjecture; its sign half is unconditional (@lem:monodromy-is-spinor-positive) and its discriminant half is decided, when it can be decided at all, by the action on the ten exceptional classes (@cor:gamma-co-lifting-criterion).
+The displayed quotients concern different moduli data, and neither computes transport merely by describing isomorphism classes. The corrected marked ample theory is [@AE25, Theorem 4.7 and Corollary 4.8], with a fixed very irrational ample class in the invariant lattice; for the unpolarized involution problem the actual marked space and its quotient are [@AEH24, Definition 2.2, Lemmas 2.7--2.8 and Theorem 2.10]. The discriminant condition for an ambient K3 isometry preserving $M$ is equality of the two discriminant actions under the gluing anti-isometry, not triviality of either action separately. Triviality follows when $M$ is fixed pointwise. Accordingly @cor:coble-invariant-marking-monodromy gives the stable positive group for the invariant-marked stack on the specified component, whereas @thm:gamma-co-is-the-stack-monodromy gives $\Gamma_\Co=\Orth^+(T_\Co)$ for the actual unmarked stack. The restriction to the *stable* Enriques arithmetic group in @prop:gamma-co-images(1) does not lift the full unmarked Coble monodromy. The actual comparison of lattice systems on stacks is @thm:coble-vhs-marking-cover.
 :::
 
 ::: {.question #qst:sextic-group-comparison title="The comparison of the three bases"}
 
-$\fco$ is the quotient of $D(T_\Co)$ by the monodromy group $\Gamma_\Co$ (@def:gamma-co-groups), and on the base $B=V/\PGL_3$ $\Gamma_\Co(B)\subseteq\widetilde\Orth^+(T_\Co)$ (@thm:gamma-co-is-stable(1)), the equality being @qst:gamma-co-sign-is-realised and the identification $\Gamma_\Co=\Gamma_\Co(B)$ being research#797, item 6 (@def:gamma-co-groups(1)); accordingly, only under both is the coarse space that of $D(T_\Co)/\widetilde\Orth^+(T_\Co)$ and are the cusp counts those of the stable quotient.
+$\fco$ is the arithmetic quotient of $D(T_\Co)$ by $\Gamma_\Co=\Orth^+(T_\Co)$ (@def:gamma-co-groups and @thm:gamma-co-is-the-stack-monodromy). On the effective labelled plane base $B=V/\PGL_3$ the specified family's image $\Gamma_\Co(B)$ is contained in the stable positive group, a proper subgroup of $\Gamma_\Co$. By @thm:gamma-co-is-stable(2), its index in the stable group is one or two; the remaining question is the central sign for this particular integral lift (@qst:gamma-co-sign-is-realised). The cusp counts for the stable quotient are therefore not counts for the universal unmarked group.
 The unlabelled base $\bar B$ has $\Gamma_\Co(\bar B)\subseteq\Gamma_{10A_1}$, and
 $$\widetilde\Orth^+(T_\Co)\;\iscontainedin\;\Gamma_{10A_1}\;\iscontainedin\;\Orth^+(T_\Co)$$
 with both inclusions strict (@lem:ten-a1-permutation-forces-strictness and the index $12\,951\,552>1$ of @thm:gamma-co-sextic-group(3)); the index of $\Gamma_\Co(B)$ in $\Gamma_\Co(\bar B)$ is $10!$ (@lem:gamma-co-labelled-index), the index of $\Gamma_{10A_1}$ in $\Orth^+(T_\Co)$ is $12\,951\,552$ (@thm:gamma-co-sextic-group(3)), and that of $\Gamma_\Co(B)$ in $\Gamma_{10A_1}$ is $10!$ times the open index $[\widetilde\Orth^+(T_\Co):\Gamma_\Co(B)]$, which is @qst:gamma-co-sign-is-realised.
-What is not settled here is the map $\bar B\to M_\Co$ that forgets the sextic: whether a ten-nodal sextic is determined by its ten nodes, that is whether that map is birational, is @rmk:d2-what-is-open(2). The arithmetic model $\Gamma^{\mathrm{cong}}_{\Co,2}\intersect\Orth^+(T_\Co)$ of $\Gamma_{\Co,2}$ is a different group (@thm:coble-monodromy-versus-enriques).
+The ten nodes determine the sextic in a fixed plane by Bézout, but this does not show that the map $\bar B\to M_\Co$ forgetting the plane model is birational: different plane models of one surface can occur (@prop:coble-plane-model-comparison and @rmk:d2-what-is-open(2)). The arithmetic model $\Gamma^{\mathrm{cong}}_{\Co,2}\intersect\Orth^+(T_\Co)$ of $\Gamma_{\Co,2}$ is a different group (@thm:coble-monodromy-versus-enriques).
 The actual polarized group contains the stable positive group and equals $R_{\gent}\cap\Orth^+(T_\Co)$, by @thm:gamma-co-is-the-stack-monodromy. It is not contained in the plane-presentation bound $\Gamma_{10A_1}$ (@prop:coble-monodromy-equality-false). The particular labelled polarized family has monodromy $\Gamma_\Co(B)$ and maps to the actual stack, so its image is contained in the actual group.
 :::
 

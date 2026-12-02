@@ -38,7 +38,7 @@ Then, for a primitive $v$, $s_v$ is an isometry of $T_\Co$ exactly for $v^2\in\{
 2. if $v^2 = 2$ or $v^2 = 4$ then $s_v\notin\Orth^+(T_\Co)$, hence $s_v\notin\widetilde\Orth^+(T_\Co)$; for $v^2 = 2$ one has in addition $s_v\in\ker\rho_{T_\Co}$, and for $v^2 = 4$ never;
 3. if $v^2 = -4$ then $s_v\in\Orth^+(T_\Co)$ and $s_v\notin\ker\rho_{T_\Co}$.
 
-Consequently the reflective set (@def:reflective-set) of $\widetilde\Orth^+(T_\Co)$ is exactly the set of primitive short roots, which is every vector of square $-2$, and no long root (@def:2elementary-roots) lies in it.
+Consequently the reflective set (@def:reflective-set) of $\widetilde\Orth^+(T_\Co)$ is exactly the set of primitive short roots, which is every vector of square $-2$, and no long root (@def:2elementary-long-root) lies in it.
 :::
 
 ::: {.proof}
@@ -114,7 +114,7 @@ That transport is invalid, and @lem:minus-two-vectors-use-the-two-summand is why
 
 ::: {.lemma #lem:block-sign-reduces-to-gamma-four title="The block sign is a word in the reflections times an explicit element of $\Gamma(4)$"}
 
-Let $T_\Co = \langle2\rangle\perp U(2)\perp E_8(2)$, let $h(g) = (g-\id)/2$ be the level-two shadow of @prop:level-two-shadow-consistent-with-both-answers, and let $\delta_{E_8}=\id_{\langle2\rangle\perp U(2)}\oplus(-\id_{E_8(2)})$ be the block sign of @warn:block-signs-not-both-in-w. Then the $\F_2$-span of the $h(s_v)$ over the classes of $T_\Co$ that carry a vector of square $-2$ has dimension $55$, it contains $h(\delta_{E_8})$, and consequently there are
+Let $T_\Co = \langle2\rangle\perp U(2)\perp E_8(2)$, let $h(g) = (g-\id)/2$ be the level-two shadow of @prop:level-two-shadow-consistent-with-both-answers, and let $\delta_{E_8}=\id_{\langle2\rangle\perp U(2)}\oplus(-\id_{E_8(2)})$ be the block sign of @warn:block-signs-not-both-in-w. Then the $\bF_2$-span of the $h(s_v)$ over the classes of $T_\Co$ that carry a vector of square $-2$ has dimension $55$, it contains $h(\delta_{E_8})$, and consequently there are
 
 1. a product $w$ of $14$ reflections in classes of square $-2$ — hence $w\in W(T_\Co)$, verified as an exact isometry of $T_\Co$ — with $w\equiv\delta_{E_8}\pmod 4$, listed in `computations/reports/coble_663-rel-gamma4-reduction-run.txt`;
 2. an element $k\definedas w^{-1}\delta_{E_8}$ with $k\equiv\id\pmod 4$, so $k\in\Gamma(4)$, integral and an exact isometry, and $k\neq\id$.
@@ -126,29 +126,51 @@ so the membership query of research#720 (REL) is a question about one explicit e
 
 ::: {.proof}
 
-$h(s_v)$ depends only on $v\bmod 2$: it is $x\mapsto b_B(x,v)v$ with $T_\Co = B(2)$. So the span is computed over the finitely many classes that carry a vector of square $-2$; the enumeration of `computations/reports/coble_663-rel-gamma4-reduction.py` collects $50\,732$ such vectors realising $494$ classes, and elimination over $\F_2$ gives dimension $55$ and a certificate of $14$ classes for $h(\delta_{E_8})$.
+$h(s_v)$ depends only on $v\bmod 2$: it is $x\mapsto b_B(x,v)v$ with $T_\Co = B(2)$. The complete residue set and the upper bound $55$ are proved in @prop:level-two-shadow-consistent-with-both-answers(1)--(2), independently of the certificate here. The enumeration of `computations/reports/coble_663-rel-gamma4-reduction.py` collects $50\,732$ such vectors realising $494$ classes, and elimination over $\bF_2$ gives dimension $55$ and a certificate of $14$ classes for $h(\delta_{E_8})$.
 
 The corresponding product $w = \prod s_{v_i}$ satisfies $h(w)\equiv\sum h(s_{v_i})\equiv h(\delta_{E_8})\pmod 2$, because $h(g_1g_2)\equiv h(g_1)+h(g_2)$ on the congruence subgroup (@prop:level-two-shadow-consistent-with-both-answers, part 1); hence $w\equiv\id+2h(\delta_{E_8}) = \delta_{E_8}\pmod 4$. The script verifies both steps exactly, on integer matrices: every factor satisfies $R^{\mathsf T}GR = G$, the product satisfies $(w-\delta_{E_8})\equiv0\pmod 4$, and $k = w^{-1}\delta_{E_8}$ is integral, is an isometry, satisfies $k\equiv\id\pmod4$, and is not the identity.
 :::
 
-::: {.proposition #prop:level-two-shadow-consistent-with-both-answers title="The level-two shadow is consistent with both answers to the block-sign query"}
+::: {.proposition #prop:level-two-shadow-consistent-with-both-answers title="The candidate residue span and the actual root shadow"}
 
-Let $T_\Co = B(2)$ and let $h(g)\in\End_{\F_2}(B/2B)$ be defined by $g = \id + 2h$ for $g\in\Orth(T_\Co)$ congruent to the identity modulo $2$. Then
+Write $T_\Co=B(2)$ with $B=\langle1\rangle\perp E$ and $E=U\perp E_8(-1)$. For $g\in\Orth(T_\Co)$ congruent to the identity modulo $2$, put $h(g)=(g-\id)/2\bmod2$. Define $q(\bar x)=x^2_E/2\bmod2$ on $E/2E$. Then:
 
-1. $W(T_\Co)$ lies in that congruence subgroup, and $h(s_v)\neq0$ for every $v$ of square $-2$;
-2. $h(\delta_{E_8})$ is the projection onto the eight $E_8(2)$-coordinates, so it is nonzero, and it lies in the $\F_2$-span of the $h(s_v)$, which has dimension $56$;
-3. hence no linear functional $\lambda$ of $h$ takes the value $0$ on $W(T_\Co)$ and a nonzero value at $\delta_{E_8}$: the shadow separates neither $\delta_{E_8}$ from $W(T_\Co)$ nor its negation. That limitation is now immaterial: $\delta_{E_8}\in W(T_\Co)$ and so do $\iota$ and $\epsilon$ (@thm:coble-block-sign-in-w), and the span of the $h(s_v)$, which contains all three, was never going to distinguish them.
+1. The residues of the $(-2)$-vectors of $T_\Co$ are exactly $(1,\bar x)$ with $q(\bar x)=1$. There are $496$ such residues, and every one has an integral root representative.
+2. The image $h(W(T_\Co))$ is the span of the actual root shadows and has dimension $55$. The weaker test $v^2_{T_\Co}\equiv-2\pmod4$ admits $1024$ candidate residues; their shadow matrices span a larger space of dimension $56$.
+3. The shadow of $\delta_{E_8}$ lies in the actual root span, as witnessed by the $14$-reflection product of @lem:block-sign-reduces-to-gamma-four. Consequently no linear functional of $h$ vanishing on $W(T_\Co)$ is nonzero at $\delta_{E_8}$. Its integral membership, together with that of $\iota=-\id_T$, $\epsilon'$ and the positive-plane $\epsilon$, is established by @thm:coble-block-sign-in-w.
+4. The distinct hyperbolic-block sign
+   $$\sigma_U=\id_{\langle2\rangle}\oplus(-\id_{U(2)})\oplus\id_{E_8(2)}$$
+   is outside $W(T_\Co)$, and its shadow is outside the actual $55$-dimensional span, although it belongs to the $56$-dimensional candidate span. It is the element formerly printed as "eps" in the candidate calculation; it is not the positive-plane $\epsilon$ of @lem:sign-reduces-to-positive-plane.
 
-So the level-two information was consistent with both answers to (REL)'s query and could decide neither; the query is now decided by an arithmetic argument of a different kind (@thm:coble-block-sign-in-w). That rules out the level-two family of arguments; the other natural attempt, through the longest element of $W(E_8)$, is closed in @rmk:longest-element-route-closed, and a level-four reduction is no longer needed for the answer. The orientation (@def:free-module-orientation) test is exhausted as well: on the positive definite plane $\langle\zeta, e'+f'\rangle$ the quantity $\det(\pi_W g|_W)$ of @prop:spinor-norm-orientation-classes(4) is positive for the word $w$, for $\delta_{E_8}$ and for the residual $k$ alike ($1\,485\,620\,920\,945$, $1$ and $1\,485\,620\,920\,945$), so $\Orth^+$ separates none of them.
+The numerical $1024/56$ record in computations/reports/coble_663-rel-level2-shadow-run.txt concerns the weaker candidate test. The earlier use of its $56$ as the dimension of the actual root span, and of its hyperbolic-block sign as the book's positive-plane sign, was incorrect.
 :::
 
 ::: {.proof}
 
-(1) Every pairing in $T_\Co$ is even, so $(x\cdot v)\in2\ZZ$ and $s_v(x)-x = (x\cdot v)v\in2T_\Co$; hence $s_v\equiv\id\pmod2$ and $h(s_v)$ is defined. It is nonzero: in the coordinates of $B$, $h(s_v)(\bar x) = \overline{(x\cdot v)/2}\cdot\bar v$, and $x$ with $(x\cdot v)/2$ odd exists because $v$ is primitive in the unimodular $B$, giving $\bar v\neq0$.
+For a root $v=(a,x)$, $v_B^2=-1$ gives $a$ odd and
+$$-1\equiv1+2q(\bar x)\pmod4.$$
+Thus $q(\bar x)=1$. The weaker congruence modulo $4$ on $T=B(2)$ only forces $a$ odd.
 
-(2) $\delta_{E_8}$ acts by $-1$ on $E_8(2)$ and by $+1$ elsewhere, so $\delta_{E_8} = \id + 2h$ with $h = -1$ on the eight $E_8(2)$-coordinates and $0$ elsewhere, that is the projection onto those coordinates after reduction modulo $2$; it is nonzero. That it lies in the span is computed: over the $1024$ classes whose $\beta$-square is $-2$ modulo $4$ the span of the $h(s_v)$ has dimension $56$ and contains the projection onto every block, this one included (`computations/reports/coble_663-rel-level2-shadow-run.txt`, whose controls are the two elements quoted in (3)).
+For the count and realization, use a simple-root basis of $E_8$ whose edges are
+$$(0,1),(0,2),(2,3),(0,4),(4,5),(5,6),(6,7).$$
+Its quadratic form modulo $2$ is
+$$q_8(w)=\sum_{i=0}^7w_i+\sum_{(i,j)\text{ an edge}}w_iw_j.$$
+The Gauss sum is $16$: summing successively over $w_1,w_2,w_4,w_7$ forces $w_0=1,w_3=0,w_5=0,w_6=1$ and gives four factors of $2$ with positive final sign. Hence $q_8$ has $136$ zeros and $120$ ones. In the coordinate model $E_8=D_8^+$, the $240$ roots are the $112$ vectors with two entries $\pm1$ and the $128$ vectors with entries $\pm1/2$ and an even number of minus signs. Two roots congruent modulo $2E_8$ differ by a vector of square divisible by $8$; Cauchy--Schwarz then forces them to be equal or opposite. They therefore realize all $120$ classes of value one.
 
-(3) If $\lambda\circ h$ vanishes on $W$ then it annihilates the span of the $h(s_v)$, so by (2) it vanishes at $h(\delta_{E_8})$: no such functional separates $\delta_{E_8}$ from $W$. For the other direction, $h(\iota)$ and $h(\epsilon)$ are in the span, and $\iota,\epsilon\in W$ (@thm:coble-block-sign-in-w), so membership in the span is a statement about the abelian shadow and not about $W$.
+The hyperbolic factor has three classes of value zero and one of value one, so $q$ has $3\cdot120+136=496$ classes of value one. Write such a class as $(b,c,\bar w)$, choose $w\in E_8$ and put $n=w^2_{E_8}$. If $b=1$, the vector $(1,1,n/2-1,w)$ has the required parity and $B$-square $-1$. If $b=0,c=1$, use $(1,n/2-1,1,w)$. If $b=c=0$, then $q_8(\bar w)=1$; choose its square-two root representative and use $(1,0,0,w)$. This proves (1).
+
+The identity $h(g_1g_2)=h(g_1)+h(g_2)$ follows by multiplying $\id+2h_1$ and $\id+2h_2$ modulo $4$. If $\bar G_B$ is the Gram matrix modulo $2$, then
+$$h(s_v)=\bar v\bar v^{\,t}\bar G_B.$$
+Right multiplication by $\bar G_B^{-1}$ preserves dimensions. For all candidates $\bar v=(1,x)$, the independent coordinates of $(1,x)(1,x)^t$ are $1,x_i,x_ix_j$ for $i<j$. They are linearly independent as functions on $\bF_2^{10}$, by evaluation at zero, coordinate vectors and sums of two coordinate vectors. Their span has dimension $1+10+\binom{10}{2}=56$.
+
+The nondegenerate quadratic space $(E/2E,q)$ is split: its positive Gauss sum gives Arf invariant zero. Explicitly, a nonzero isotropic vector and a vector pairing to one split a hyperbolic plane after replacing the latter by $v+q(v)u$; iteration and the Gauss-sum sign give five hyperbolic planes. In such coordinates write $q=\sum_{i=1}^5u_iv_i$. A Boolean polynomial $f$ of degree at most two vanishing on $q=1$ is a multiple of $1+q$. Indeed, toggle one variable from each of two different hyperbolic pairs while setting both coordinates in a third pair to one. The four evaluations remain on $q=1$, so their second difference kills every cross-pair coefficient. Toggling a single variable then kills every linear coefficient. Thus $f=c+\sum d_i u_iv_i$, and evaluation on each individual pair gives $d_i=c$. There is exactly one relation. The actual root-shadow span therefore has dimension $56-1=55$, proving (2).
+
+The exact product in @lem:block-sign-reduces-to-gamma-four satisfies $w\equiv\delta_{E_8}\pmod4$, so $h(\delta_{E_8})=h(w)$ lies in the actual root span. This proves the linear-functional assertion in (3); the stated integral memberships have the separate proof @thm:coble-block-sign-in-w.
+
+For (4), in coordinates $G_B=\operatorname{diag}(1,U,-C_{E_8})$, put $S=M\bar G_B^{-1}$ and define the linear functional
+$$\Lambda(M)=S_{00}+S_{12}+\sum_{i=3}^{10}S_{ii}
++\sum_{(i,j)\text{ an }E_8\text{ edge}}S_{3+i,3+j}.$$
+For every root shadow it is $1+q(x)=0$. For the projection $h(\sigma_U)$ onto the $U$-coordinates, the only nonzero entries of $S$ are $S_{12}=S_{21}=1$, so $\Lambda(h(\sigma_U))=1$. Thus the actual shadow already separates $\sigma_U$ from $W$. Independently, $\sigma_U$ acts with determinant $-1$ on the positive plane $\langle\zeta,e+f\rangle$, whereas a negative-root reflection fixes a positive plane in its perpendicular space and preserves the type-IV component. This proves its nonmembership without the withdrawn coarse-space splitting argument.
 :::
 
 ::: {.proposition #prop:kernel-exceeds-short-roots title="The congruence kernel is strictly larger than the short-root reflection group"}
@@ -185,7 +207,7 @@ An independent finite certificate is `computations/reports/coble_766_rel_mod16_i
 
 The record is `computations/reports/coble_663-rel-lemma-c.py`, whose output is `computations/reports/coble_663-rel-lemma-c-run.txt` and whose assertions are also stored in `coble_663-rel-lemma-c.json`. It builds $B$ as `Lattices(ZZ).IPQ(2,9)` and $T_\Co$ as `NamedLattices.Tco`, verifies $T_\Co=B(2)$ through a library isometry of the halved Gram matrix to $B$, transports the block sign $\id_{\langle2\rangle\perp U(2)}\oplus(-\id_{E_8(2)})$ to the diagonal model of $B$, and checks that its $(-1)$-eigenspace is $E_8(-1)$. The image of $W_0$ in $\Gamma(2)/\Gamma(2^k)$ is computed by subgroup collection, the algorithm of `test_coble_fifty_five_positive_elements_span_kernel_modulo_sixteen`: generators are admitted through a pivot set recording the leading matrix at each level, and the admitted set is closed under squares and commutators. As a control, the same code reproduces the ranks $(55,54,55)$ that @prop:coble-positive-fifty-five-congruence-basis records for the certified $55$-element family; a second control shows that $\epsilon$ of @lem:sign-reduces-to-positive-plane lies in the subgroup modulo $16$ while the reflection in the norm $+1$ basis vector $e_0$ does not, so the test is not vacuous.
 
-The layers are $(55,54)$ modulo $8$ and $(55,54,55)$ modulo $16$, against $\dim\mathfrak{so}_{11}(\F_2)=55$. Only the third layer's rank is needed. The dimension bound there is for the actual local integral orthogonal group: if $g=1+2^j A$ for $j\ge2$, the orthogonality equation in the diagonal unimodular basis gives $A_{ij}=A_{ji}\bmod2$ and, by dividing its diagonal equations by $2^{j+1}$, $A_{ii}=0\bmod2$. Thus each such layer embeds in the space of alternating $11$ by $11$ matrices of dimension $55$. In particular the trace condition is automatic and does not explain the rank $54$ in the second layer. $\delta_{E_8}$, $\epsilon'$ and $-\id$ all reduce to the identity against the pivot set of the level-sixteen image.
+The layers are $(55,54)$ modulo $8$ and $(55,54,55)$ modulo $16$, against $\dim\mathfrak{so}_{11}(\bF_2)=55$. Only the third layer's rank is needed. The dimension bound there is for the actual local integral orthogonal group: if $g=1+2^j A$ for $j\ge2$, the orthogonality equation in the diagonal unimodular basis gives $A_{ij}=A_{ji}\bmod2$ and, by dividing its diagonal equations by $2^{j+1}$, $A_{ii}=0\bmod2$. Thus each such layer embeds in the space of alternating $11$ by $11$ matrices of dimension $55$. In particular the trace condition is automatic and does not explain the rank $54$ in the second layer. $\delta_{E_8}$, $\epsilon'$ and $-\id$ all reduce to the identity against the pivot set of the level-sixteen image.
 
 For the closure, the third layer being full is enough. For $j\ge2$ the squaring map
 $$

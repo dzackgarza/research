@@ -14,12 +14,12 @@ $$
 \Gamma_{p,0}\definedas\theset{\pm1}\times
 \qty{\bZ_p^\times/(\bZ_p^\times)^2}.
 $$
-The **adelic determinant–spinor group** is the restricted product
+The *adelic determinant–spinor group* is the restricted product
 $$
 \Gamma_{\mathbb A_f}\definedas
 \prod_p^{\prime}(\Gamma_p,\Gamma_{p,0}).
 $$
-The determinant and the spinor norm (@def:lattice-basic-invariants) (@def:spinor-norm) of @def:spinor-norm give
+The determinant and the spinor norm (@not:lattice-basic-invariants) (@def:spinor-norm) of @def:spinor-norm give
 $$
 \sigma_{\mathbb A_f}\colon\Orth(V_{\mathbb A_f})
 \longrightarrow\Gamma_{\mathbb A_f}.
@@ -61,7 +61,7 @@ In particular, $K_L=\Gamma_\bQ\cap\Sigma(L)$ inside $\Gamma_{\mathbb A_f}$ [@MM0
 
 ::: {.definition #def:mm-obstruction-group title="Miranda–Morrison group" defines="Miranda–Morrison obstruction group; $\operatorname{MM}(L)$"}
 
-Define the **Miranda–Morrison obstruction group** $\operatorname{MM}(L)$ by the cokernel (@def:kernel-cokernel) sequence in $\mathbf{Ab}$
+Define the *Miranda–Morrison obstruction group* $\operatorname{MM}(L)$ by the cokernel (@def:kernel-cokernel) sequence in $\mathbf{Ab}$
 $$
 \Gamma_\bQ\times\Sigma^\sharp(L)
 \xrightarrow{(q,s)\mapsto qs}
@@ -74,7 +74,7 @@ Thus $\operatorname{MM}(L)$ retains the adelic determinant–spinor obstruction 
 
 ::: {.definition #def:mm-genus-group title="Genus group" defines="genus group; $g(L)$"}
 
-Define the **genus group** $g(L)$ by the cokernel (@def:kernel-cokernel) sequence in $\mathbf{Ab}$
+Define the *genus group* $g(L)$ by the cokernel (@def:kernel-cokernel) sequence in $\mathbf{Ab}$
 $$
 \Gamma_\bQ\times\Sigma(L)
 \xrightarrow{(q,s)\mapsto qs}
@@ -136,7 +136,7 @@ $$
 
 ::: {.corollary #cor:nikulin-mm-vanishing title="Nikulin's criterion for vanishing obstructions"}
 
-Let $L$ be an even (@def:form-axioms) indefinite (@def:definiteness) integral lattice of rank at least $3$. Write $\ell_p(A_L)$ for the length (@def:coble-discriminant-forms) of its $p$-primary discriminant module and $q_{L,2}$ for its $2$-primary quadratic discriminant form (@def:discriminant). Assume
+Let $L$ be an even (@def:even-lattice) indefinite (@def:definiteness) integral lattice of rank at least $3$. Write $\ell_p(A_L)$ for the length (@def:coble-discriminant-forms) of its $p$-primary discriminant module and $q_{L,2}$ for its $2$-primary quadratic discriminant form (@def:discriminant). Assume
 1. $\rank L\geq\ell_p(A_L)+2$ for every odd prime $p$;
 2. if $\rank L=\ell_2(A_L)$, then $q_{L,2}$ has an orthogonal summand isometric to the rank-two form $u$ or $v$ of @thm:2elementary-decomposition.
 

@@ -13,7 +13,7 @@ tags:
 
 | Unknown | Stated in |
 |:---|:---|
-| **Inverting the hyperbolic stabilization** | @sec-open-statements; sharpened by @thm:invertible-summand |
+| **Inverting the hyperbolic stabilization** | @sec-open-statements: the literal functor-existence assertion is trivial, and full faithfulness before stabilization is impossible for a stable target. The strengthened question is @qst:stable-realization-of-hyperbolic-localization. |
 | **Monoidal structures with an invertible object of nonzero Witt class** | @sec-open-statements; sharpened by @thm:invertible-summand |
 | **The discriminant construction as a functor on Poincaré complexes** | @sec-open-statements |
 | **A canonical universe for the equality predicate** | @qst:canonical-equality-universe |
@@ -34,6 +34,7 @@ tags:
 
 | Unknown | Stated in |
 |:---|:---|
+| **Exact-order finite discriminant lifts and geometric finite actions** | @qst:coble-exact-order-discriminant-lifts, @qst:coble-finite-automorphism-realization; independent of integral cusp-orbit lifting. |
 | **Isotropic lines and flags for modules with free and torsion parts** | @qst:mixed-isotropic-lines |
 | **Scissors relations for integral lattices with finite glue** | @qst:lattice-scissors-squares |
 | **The orbit count or stabilizer weight in an indefinite theta coefficient** | @qst:regularized-theta |
@@ -48,37 +49,62 @@ tags:
 
 : {tbl-colwidths="[35,65]"}
 
-## The Coble arithmetic group and its cusps
+## Coble definitions and comparison maps
 
-| Unknown | Stated in |
+The [main goal table](#sec-coble-goals-and-dependencies) gives the mathematical order. The following questions refer to the fixed functors $\mathcal C$, $\mathcal C^{\mathrm{br}}$, $\mathcal K$, $\mathcal C_2$ and $\mathcal K_2$ of @def:coble-surface-family, @def:coble-branch-pair, @def:coble-moduli-functor and @def:coble-family-degree-two.
+
+| Unknown | Precise question and owner |
 |:---|:---|
-| **A generating set of the group $\widetilde\Orth^+(T_\Co)$** | @qst:gamma-co-generators, @prob:coxeter-completeness |
-| **The forgetful degree from the sextic presentation** | The actual stack images are $\Gamma_\Co=\Orth^+(T_\Co)$ and $\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy. Their arithmetic forgetful map has degree $67\,456$. The particular labelled presentation has group $\Gamma_\Co(B)\subseteq\widetilde\Orth^+(T_\Co)$; its equality with the latter remains @qst:gamma-co-sign-is-realised. The invariant-marked stack has exactly the stable positive monodromy by @cor:coble-invariant-marking-monodromy. No universal-family equivalence with the plane presentation or degree for its coarse map follows from these image statements. |
-| **Projective coverage and the moduli equivalence** | @prob:projective-coverage, @prob:cover-singular-equivalence, @prob:period-diagram |
-| **Actual Coble monodromy against the stable group (research#780)** | The stable-group equality for the unmarked stack is refuted by @thm:gamma-co-is-the-stack-monodromy: its image is $\Orth^+(T_\Co)$, whose nontrivial discriminant quotient has order $46\,998\,591\,897\,600$. The stable positive image is instead the invariant-marked stack's group (@cor:coble-invariant-marking-monodromy); the chosen labelled presentation is not that stack. The degree-two group equals the positive restricted Enriques stabilizer. The separate reflection-generation and labelled-parameter-space questions remain. |
-| **Recovering a plane sextic from its abstract nodal curve or pointed normalization** | @qst:sextic-moduli-maps |
-| **Singularities of invariant branch curves and the exceptional curves of a plane model** | @qst:fixed-incidence-branch-singularities, @qst:quadric-sextic-exceptional-curves |
-| **The distinguished elliptic fibration of the K3 cover** | @qst:distinguished-elliptic-fibration |
-| **The home of the group action** | @qst:coble-mukai-naturality |
-| **A20. The four arithmetic groups, and what is left of them** | The four-label arithmetic group equals $\Gamma^{\mathrm{Hdg}}_{\Co,2}=\Gamma^\theta_\Co=\Gamma^{\mathrm{cong}}_{\Co,2}\intersect\Orth^+(T_\Co)$ (@thm:reflected-pair-integral-gluing, @prop:direct-eq-heegner, @cor:four-groups-decided); the congruence group is the union of the positive subgroup with its $s_\zeta$-coset. The actual reflected labelled datum, including the polarization, both involutions and the effective root, is integrally conjugate to the reflected AEGS marking (@thm:reflected-pair-integral-gluing); the unreflected pair has the wrong invariant ranks. The memberwise chamber-preserving direct group equals the four-label group when $\Pic=S_\Co$, and is strictly smaller at $b_\star$ (@qst:chamber-subscript-image): preservation of the actual chamber is equivalent to preservation of the Picard lattice, and the root reflection exhibited there sends an algebraic class outside it. Thus both the labelled extension and the memberwise comparison have been decided, without assuming the Picard rank of $b_\star$. Of the absorbed research#720 entries, (RI) and (INV) are decided false (@prop:kernel-exceeds-short-roots, @thm:chamber-subscript-is-a-condition), (D1) is decided false (@thm:d1-minus-four-half), and (REL) holds (@cor:coble-rel-section): the block sign and $-\id_{T_\Co}$ lie in $W(T_\Co)$ (@thm:coble-block-sign-in-w). The actual degree-two family monodromy equals the positive restricted Enriques stabilizer by @thm:gamma-co-is-the-stack-monodromy. The proof uses the actual two-label ambient stabilizer and paths of polarized objects, not memberwise chamber preservation of a special reflected direct-construction object. This determines the arithmetic group of the degree-two quotient; it does not identify the two moduli functors or prove a KSBA comparison. |
+| The relative Coble locus, including infinitesimal families | @qst:coble-relative-branch-locus compares the intrinsic relative branch condition with the same one-boundary condition imposed only on geometric fibres. The essential image and its deformation-theoretic description belong to research#797 and #820. The algebraic models of $\mathcal C$ and $\mathcal K$ are already supplied by @lem:coble-moduli-functor-stack and @thm:coble-stackification-smooth-finite-type. |
+| Relative quasi-polarization and contraction | @qst:coble-relative-degree-two-polarization asks when a relative Picard class has a global line-bundle representative and descends to the required contraction, and compares the resulting stacks; research#797, #666. |
+| The direct projective presentation | @prob:projective-coverage asks which specified degree-two objects admit the presentation; research#665. |
+| Resolved covers and singular pairs in families | @prob:cover-singular-equivalence asks for the actual maps, their essential images, gerbes and simultaneous-resolution data; research#666, with the singular-surface conditions in #841. |
+| The period diagram and geometric group comparison | @prob:period-diagram and research#663, #693, #842 compare fixed moduli functors and their period maps. Equality of arithmetic stabilizers alone does not identify these functors. |
+| Forgetting a plane presentation | @qst:gamma-co-sign-is-realised concerns the chosen labelled family. Determine its map and degree over the surface or cover moduli problem before using its monodromy as a universal one. |
+| Recovering a plane sextic from its abstract nodal curve or pointed normalization | @qst:sextic-moduli-maps. |
+| Singular branch curves and exceptional curves of a plane model | @qst:fixed-incidence-branch-singularities, @qst:quadric-sextic-exceptional-curves. |
+| The distinguished elliptic fibration of the K3 cover | @qst:distinguished-elliptic-fibration. |
+| The natural lattice for the geometric action | @qst:coble-mukai-naturality. |
 
 : {tbl-colwidths="[35,65]"}
 
+## Coble groups, cusps and chambers
+
+| Unknown | Precise question and owner |
+|:---|:---|
+| Explicit generators of the Enriques cusp level-two kernel | @qst:enriques-level-two-generators; research#782. This is a constructive group problem, not an additional premise of the proved integral cusp classification. |
+| Generators and reflection index for the stable positive Coble group | @qst:gamma-co-generators, @qst:gamma-co-reflection-index. |
+| The integral cusp correspondence over Sterk's cusps | @prob:coxeter-completeness and research#789, #658: fix the arithmetic group, integral cusp representatives and joint stabilizers before choosing chambers. |
+| Complete cusp chambers and the relevant walls | research#781, #768: determine the actual stabilizer images and distinguish a full reflection chamber, its subgroup chamber, and the geometric wall marking. |
+| Realization of stable limits at arithmetic cusps | @qst:coble-stable-limit-cusps. The stable quotient is a specified marked arithmetic cover; its cusp count is not itself a count for unpolarized surfaces. |
+
+: {tbl-colwidths="[35,65]"}
+
+The established foundations must remain distinct from those unknowns:
+
+- The intrinsic surface and branch-pair functors are equivalent (@prop:coble-relative-branch-equivalence). The cover stack is a $\mu_2$-gerbe over them (@prop:coble-cover-root-gerbe). The complex algebraic models are Deligne--Mumford, smooth of dimension nine and of finite type, with non-quasi-compact diagonals (@lem:coble-moduli-functor-stack; @prop:coble-cover-stackification-dm; @thm:coble-stackification-smooth-finite-type; @rmk:coble-moduli-functor-five-clauses). The cover's integral anti-invariant VHS does not descend across deck rigidification (@prop:coble-cover-vhs-rigidification).
+- @thm:gamma-co-is-the-stack-monodromy determines the integral universal monodromy for the specified cover stacks. @cor:coble-invariant-marking-monodromy gives the stable positive group for the stack retaining the indicated invariant marking. Neither identifies an arbitrary chosen parameter space with that stack.
+- The four-label arithmetic comparison is @cor:four-groups-decided, with integral reflected-label compatibility in @thm:reflected-pair-integral-gluing. The actual memberwise chamber condition is different at the special member of @thm:chamber-subscript-image. The remaining geometric comparisons therefore retain their fixed functors.
+- @lem:d2-degree-two-base gives the classical and wider smooth period images, and @thm:coble-degree-two-torelli proves the stated isomorphism-class Torelli theorem there. The full arithmetic Heegner divisor contains periods outside those smooth images. A coarse period description does not assert an equivalence with an arithmetic quotient stack.
+- The effective labelled plane family is constructed in @lem:d2-unpolarised-family. @thm:gamma-co-is-stable determines its monodromy up to the stated central-sign question. The cover stack retaining a plane presentation and the nonzero-equation parameter space have their separately stated integral images.
+
 ## Stable limits and the compactification of $\fco$
 
-| Unknown | Stated in |
+| Unknown | Precise question and owner |
 |:---|:---|
-| **KSBA versus semitoroidal** | @conj:coble-ksba-semitoroidal-morphism, @conj:ksba_semitoroidal_comparison, @conj:no_moduli_loss. The exact decorated cusp-five orbit partition is now $\{12\},\{13,14\}$ for the actual polarized monodromy, by @rmk:coble-root-orbits-cusp-five: the projected discriminant quadratic invariant separates $12$ from either other root even after cusp translations, and an explicit integral isometry fixing an oriented positive plane interchanges $13,14$. No provider stabilizer completeness assumption is needed. This decides the decorated orbit calculation (@thm:no-moduli-loss), not separation of stable pairs. The three roots cut the same restricted semifan cone (@thm:face-irrelevant-marking); the contracted anti-bicanonical curve recovers the Heegner root $[\pm\delta]$, not these $T_\Co$-roots (@prop:coble-marking-class-is-heegner). The original geometric question remains whether actual degenerations with distinct root decorations give distinct stable pairs, with the existence and identification of the relevant stable limits and comparison of their period maps proved. The transport lemma @lem:coble-root-separation-transport is conditional, including its decorated-boundary hypothesis (1); an identification of unmarked compactifications alone does not prove it. @conj:restricted_ramification_semifan. |
-| **What the local monodromy recovers about a Kulikov dual complex** | @qst:monodromy-recovery-dual-complex recovers the Type III face count and exhibits the change of a double curve’s self-intersection under a small resolution. |
-| **Attaching maps and affine structures in cellular diagrams** | @qst:cellular-attaching-diagrams |
-| **A period interpretation of the genus-two specialization poset** | @qst:genus-two-boundary-chamber |
-| **An equivariant triangulation compatible with the marked root** | @qst:equivariant_triangulation |
-| **Realization of marked integral-affine spheres and extension of their involutions** | @prob:affine-realization, @prob:algebraic-extension |
-| **Component pairs on the direct Coble KSBA boundary** | @prob:component-classification |
-| **Realization and separation of the two decorated root orbits at cusp $5$** | @qst:cusp-five-stable-pairs |
-| **The position of the three Coble semifans** | @qst:semifan-poset-position |
-| **The cones of the rational-curve divisor at the $0$-cusps of $F_{2d}$, $d\ge2$** | @qst:recognizable-semifan; the question whether a *recognizable* divisor can fail (W) is answered affirmatively by @lem:rcop-refinement-criterion at the unique $0$-cusp of $F_2$ --- $R_{\rcop}$ is recognizable ([@AE23, Thm. 10.11]) and the universal family of $(X,\eps R_{\rcop})$ does not extend over the Coxeter toroidal compactification (@prop:semifan-coarsening-extension), the restriction of the semifan to the unigonal hyperplane being the fan of [@ABE22, §4C] ([@AE23, Thm. 10.16]) whose cutting hyperplanes are not mirror traces --- and what remains is the same question at the $0$-cusps of $F_{2d}$ for $d\ge2$, where the explicit description is open in the literature: [@AE23, Intro.] states that "we have no explicit description, because the structure of a hypothetical 'tropical K3-rational curves pair' $(B,R^{\mathrm{rc}}_{\mathrm{trop}})$ is unknown", and calls such a description "an interesting open question"; no cone of $\mcf_{R_\rcop}$ is recorded in any source read there, and the computation needs the stable limit of the pair over a cone, not an operation of `sage-extensions` (@rmk:missing-stable-limit); the Coxeter fan the comparison needs is printed at the $F_2$ cusp, which is also the fan at every cusp with $d=p^2$ ($k=1$); the unigonal locus meets only the cusp with $p_*=1$ (@lem:unigonal-locus-cusp-support), so the ABE22 identification is unavailable at the others; the boundary lattice at every cusp with $p_*>1$ is $\langle-2d/p_*^2\rangle\oplus U\oplus E_8(-1)^{\oplus2}$ (@lem:cusp-lattice-p-greater-one), not the $\langle-2d/p_*\rangle$ printed in [@AE23, §10C]; for $k=d/p_*^2\ge2$ it is the unigonal cusp lattice of $F_{2k}$, whose diagram is not printed, whose fan is not the product of the printed $F_2$ fan with a line (@lem:k-greater-one-fan-not-prism), and whose reflection group is not a lattice, so that the comparison there is a semifan and not a fan; the boundary lattice is two-reflective exactly at $k=1$, i.e. at $p_*=\sqrt d$ (@lem:k-not-two-reflective), so the unigonal cusp of $F_{2d}$ for $d\ge2$ also has non-reflective boundary lattice; every $p_*>1$ cusp shares a $1$-cusp with the unigonal cusp (@lem:p-cusp-meets-unigonal), whose lattice is $\langle-2k\rangle\oplus E_8(-1)^{\oplus2}$ (@lem:shared-one-cusp-lattice), so the two semifans satisfy the compatibility clause of [@AE23, Def. 5.11] there; an inventory of the cones such a computation would label is printed only at the $F_2$ cusp (@thm:cone-inventory-printed, [@AET23, Def. 4.2, Thm. 4.3, Lemmas 4.4--4.5]); what is decided beyond $d=1$ is the constraint @lem:generalized-unigonal-constraint, which by @lem:cusp-census and @lem:k-one-two-sharp forces $(\mathrm H_p)$ to fail at every $p_*>1$ cusp except the unit classes of $F_{N^2}$ and $F_{2N^2}$, $N\ge2$, those being the cusps with $k=d/p_*^2\in\{1,2\}$ where the generalized-unigonal hyperplane is itself a root mirror and neither criterion fires, so that $(W)$ is decided at every other $p_*>1$ cusp (conditionally, through $(\mathrm H_p)$) and open exactly at those classes, on the stable limit of $(X,\eps R_{\rcop})$ over a cone there (@rmk:missing-stable-limit) |
-| **The direct Coble theory** | @sec-status-ledger; @prob:coxeter-completeness, @prob:affine-realization, @prob:algebraic-extension, @prob:dlt-quotient, @prob:stable-proj, @prob:component-classification, @prob:direct-semifan (answered at the four $0$-cusps of $\bD(T_\Co)/R_{\gent}$: @thm:coble-pair-semifan; the $0$-cusps of $F_{\Co,2}$ map onto these four, and whether one of them splits is open, @lem:d2-degree-two-base(3)), @prob:restricted-semifan, @prob:autonomous-theorem (**open in clauses two and three and in the last piece of clause one**; decided there: the unpolarized open identification is published [@DK13, Prop. 3.2]; no $(-2)$-Heegner divisor of $T_\Co$ is met (@thm:direct-period-misses-root-walls) and one $(-4)$-divisor is (@thm:direct-period-meets-minus-four); the level sets of both discriminant forms are computed (@rmk:coble-discriminant-levels); the polarized refinement is decided, $-\id_{T_\Co}$ being in the group and in its $\Orth^+$-half (@lem:minus-id-in-labeled-centralizer(2)), in no loop (@thm:no-loop-carries-the-sign) and in the orbifold group through the isotropy (@thm:sign-is-isotropy), so that @qst:b25-sign-holonomy asked the coarse-versus-stacky distinction; clause three has the cusps and one cusp lattice $I_{1,8}(2)$, computed at the four public representatives (`computations/reports/coble_671-four-cusps-run.txt`), and owes the four folded Coxeter diagrams, which need the stabilizer images $\Gamma_e\le\Orth(I_{1,8}(2))$ (@prob:coxeter-completeness) and the relevance marking (@warn:coble-marking); at a labelled cusp the image is the stabilizer of one class of $A_K$ and contains every reflection of the cusp lattice, so the labelled chamber there is the unpolarized chamber and the diagram is the nine-node one (@thm:labelled-chamber-is-the-unpolarized-chamber), while the transport of that class to each of the four published representatives is still to be made; clause two owes the semitoroidal identification and waits on the direct dlt and stable-model theorem (@sec-coble-dlt); still open in clause one: which $(-4)$-divisors the image meets), @prob:comparison-theorem (**open**: the canonical isomorphism at the head of its statement and clauses 2 to 6; clause 1 is @cor:four-groups-decided, clause 4 waits on the folded diagrams, clause 5 on the discerned ramification divisor and the marking (@def:coble-descended-ramification, @warn:coble-marking), clause 6 on clause two of Target A) |
+| The unpolarized compactification with a geometric moduli interpretation | @qst:coble-unpolarized-compactification; research#671. Preserve this objective alongside the chosen degree-two and plane-presentation problems. |
+| Integral-affine realization, surgery and the involution | @prob:affine-realization, @qst:equivariant_triangulation; research#785, #655. Specify the singularity data, divisor, collision moves and compatible triangulation. |
+| Equivariant Kulikov models and dlt quotients | @prob:algebraic-extension, @prob:dlt-quotient; research#669. Apply the relevant AEGS, Alexeev–Engel and realization theorems to the actual Coble involution and branch data. |
+| The ADE double-quotient theorem with boundary ramification | @qst:abcde-two-covers; research#875. Prove the full intended classification with correct fixed-locus, logarithmic Hurwitz, branch-divisor and descent hypotheses. The explicit quadric calculation disproves the literal reduced-boundary pullback formula. |
+| Stable contraction and complete component classification | @prob:stable-proj, @prob:component-classification; research#669, #740. Determine curves, components, conductor and branch data, gluing, and realizability of every listed limit. |
+| The geometric regions of the proposed semifan | @prob:direct-semifan, @prob:restricted-semifan, @qst:semifan-poset-position; research#768, #740. An arithmetic restriction does not supply constancy and separation of the direct stable pairs. |
+| Autonomous compactification and comparison with AEGS | @prob:autonomous-theorem, @prob:comparison-theorem, @prob:ksba_semitoroidal_comparison_residual; research#650, #671. The normalized arithmetic restriction is proved by @thm:coble-semitoroidal-normalized-closure and @cor:coble-polarized-semitoroidal-closures. The direct family interpretation, boundary classification, and any unnormalized comparison are separate assertions. |
+| Resolved and contracted degree-two KSBA closures | @qst:coble-resolved-contracted-ksba-comparison; research#650, #671. Determine extension of the birational correspondence, isomorphism or exceptional loci and graph normalization, common stable reductions with horizontal branch coefficient $(1+\eps)/2$, normalization components and conductor, and independence from extension or modification. Their different log volumes are @prop:coble-two-pair-log-volumes. |
+| Realization and separation of decorated root orbits at cusp five | @qst:cusp-five-stable-pairs, @conj:no_moduli_loss; research#760, #759. @prop:coble-root-orbits-cusp-five determines the decorated arithmetic orbits, whereas @thm:face-irrelevant-marking shows that the three roots cut the same restricted cone. The conditional transport in @lem:coble-root-separation-transport requires actual decorated stable limits. Preserve #760's unrestricted common-cusp equivalence, #759's distinct comparison with the other data fixed, and the explicitly constrained variant separately. |
+| What monodromy determines about a Kulikov dual complex | @qst:monodromy-recovery-dual-complex. |
+| Attaching maps and affine structures in cellular diagrams | @qst:cellular-attaching-diagrams. |
+| A period interpretation of the genus-two specialization poset | @qst:genus-two-boundary-chamber. |
+| Rational-curve-divisor semifans for $F_{2d}$, $d\ge2$ | @qst:recognizable-semifan, @rmk:missing-stable-limit. Retain the distinction between recognizability and the extra coarsening property (W). The known $F_2$ counterexample to that implication is @lem:rcop-refinement-criterion. For higher degree, @lem:generalized-unigonal-constraint states the conditional constraint, including the exceptional $p_*>1$ cusp classes with $d/p_*^2\in\{1,2\}$; it does not replace the missing geometric stable-limit calculation. |
 
 : {tbl-colwidths="[35,65]"}
 
@@ -86,7 +112,9 @@ tags:
 
 | Unknown | Stated in |
 |:---|:---|
-| **Descent of the semitoroidal data** | @conj:descent_semitoroidal_data_En2, @prob:restricted-semifan |
+| Local normality and conductor of the Enriques NL closure before normalization | [qst:enriques-nl-closure-normality](https://github.com/dzackgarza/research/blob/main/writing/dissertation/sections/3-part-main-theorem/6-chapter/500-descent-semitor.md#qst:enriques-nl-closure-normality), with the [finite quotient criterion](https://github.com/dzackgarza/research/blob/main/writing/dissertation/sections/3-part-main-theorem/6-chapter/500-descent-semitor.md#prop:500-descent-semitor-2); research#869. |
+| Classifying-family descent on the Enriques NL closure | [qst:enriques-nl-classifying-descent](https://github.com/dzackgarza/research/blob/main/writing/dissertation/sections/3-part-main-theorem/6-chapter/500-descent-semitor.md#qst:enriques-nl-classifying-descent); distinguish a coarse classifying morphism from a universal family. |
+| Descent of semitoroidal and geometric family data | @conj:descent_semitoroidal_data_En2, @prob:restricted-semifan. The normalized arithmetic restriction is an established input; the residual stable-pair constancy and family descent require their own proofs. |
 
 : {tbl-colwidths="[35,65]"}
 
@@ -94,9 +122,10 @@ tags:
 
 | Unknown | Stated in |
 |:---|:---|
-| **A polarizing divisor positive on the fixed locus, for the $g = 0$ rows** | @qst:coble-n-polarizing-divisor |
-| **Nodal Enriques surfaces** | @sec-nodal-enriques-moduli-program |
-| **Halphen surfaces of index $2$** | @sec-halphen-index-2-moduli-program |
+| **Multiple-boundary Coble families, their periods and integral cusps** | @qst:coble-n-moduli-comparison, @qst:coble-n-boundary-classification; research#675, grouped under #870. |
+| **Polarizing divisors and stable compactifications for the $g=0$ rows** | @qst:coble-n-polarizing-divisor, @qst:coble-n-semifan-identification; research#675. The fixed-divisor obstruction does not settle the full programme. |
+| **Nodal Enriques surfaces** | @qst:nodal-family-period-comparison, @qst:nodal-cusp-incidence, @qst:nodal-ksba-comparison; the complete goal is research#873, grouped under #871. |
+| **Halphen surfaces of index $2$** | @qst:halphen-family-period-comparison, @qst:halphen-cusps-and-stable-models, @qst:halphen-multiple-fiber-divisor; the complete goal is research#874, grouped under #872. |
 | **The Dolgachev--Zhang classification** | beside @qst:coble-mukai-naturality |
 
 : {tbl-colwidths="[35,65]"}
@@ -122,9 +151,3 @@ Functoriality of a chosen colimit follows from its universal cocone (@qst:colimi
 | **Two forms of the embedding $S_\En\hookrightarrow S_\Nod$** | @sec-nodal-enriques-moduli-program |
 
 : {tbl-colwidths="[35,65]"}
-
-
-The effective plane-presentation family is now constructed with its resultant square-root line (@lem:d2-unpolarised-family). Its integral monodromy has index at most two in the stable positive group, and the remaining question for this specified lift is the central sign (@thm:gamma-co-is-stable). The cover-retaining plane-presentation stack and the nonzero-equation labelled base have full stable integral image; neither is the unmarked universal stack.
-
-
-**D2b period image (research#787).** @lem:d2-degree-two-base gives the exact classical locus $D_{\mathrm{cl}}/H$ (the finite union of translates of the nodal-sextic locus, modulo the actual polarized monodromy), and the wider smooth image $(D^+\setminus Z_T)/H$. @qst:coble-degree-two-torelli proves Torelli on isomorphism classes at every period of those loci. The original all-$\Delta_2$ assertion is false: a general period orthogonal to the primitive orthogonal pair $\delta=e-f$, $r=e+f+e\prime-f\prime$ in $T_{\En}$ has no smooth lift, for either possible root-line branch. The arithmetic normalization of the full divisor is unchanged. This does not assert an equivalence of the actual stack with an arithmetic quotient stack.

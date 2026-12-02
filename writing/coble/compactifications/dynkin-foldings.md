@@ -27,7 +27,7 @@ This is [@Kac90, Prop. 7.9(b), (e), (f)].
 Let $L$ be a lattice containing a root system $\Phi$ (@def:root-system-base) and $G \subset \Orth(L)$ a finite group (@def:group) preserving $\Phi$.
 Given a simple root $\alpha_i \in \Phi$, let $[\alpha_i] \subset \Phi$ denote its $G$-orbit.
 
-The associated **folded root** and **folded root system** are defined by
+The associated *folded root* and *folded root system* are defined by
 $$
 \beta_{[\alpha_i]} \definedas \Sum_{\alpha_j \in [\alpha_i]} \alpha_j \in L^G,
 \qquad
@@ -62,7 +62,7 @@ In each case the type is the Langlands dual of the type of the fixed point subal
 
 ::: {#not:short-and-long-roots-tdp .notation title="Short and long roots of $\tdp$" defines="$\Phi^2$; $\Phi^4$"}
 
-$\Phi^2$ denotes the **short roots** (@def:2elementary-roots) ($(-2)$-roots) and $\Phi^4$ the **long roots** (@def:2elementary-roots) ($(-4)$-roots, of divisibility (@def:lattice-divisibility) $2$) of @def:k-root.
+$\Phi^2$ denotes the short roots (@def:2elementary-roots) ($(-2)$-roots) and $\Phi^4$ the long roots (@def:2elementary-long-root) ($(-4)$-roots, of divisibility (@def:lattice-divisibility) $2$) of @def:k-root.
 :::
 
 ::: {.lemma #lem:root-folding-tdp title="Root folding criterion"}
@@ -77,7 +77,7 @@ Then $\beta_{[v]}\in\Phi(\ten)$ if and only if exactly one of the following hold
 
 3. $v\in\Phi^2(\tdp)$ and $v\cdot I(v) = 0$, in which case $\beta_{[v]} = v + I(v)\in\Phi^4(\ten)$ is the sum of two orthogonal roots in $\Phi^2(\tdp)$.
 
-In particular, a long root (@def:2elementary-roots) $v\in\Phi^4(\tdp)$ with $I(v)\neq v$ never folds to a root of $\ten$.
+In particular, a long root (@def:2elementary-long-root) $v\in\Phi^4(\tdp)$ with $I(v)\neq v$ never folds to a root of $\ten$.
 Moreover, if $\beta_{[v]}^2<0$, then $\beta_{[v]}\in\Phi(\ten)$.
 :::
 
@@ -139,15 +139,15 @@ The last statement and the list (1)--(3) together are the forward direction of [
 
 ::: {.definition #def:mirror-move title="Mirror moves" defines="mirror move; $\overline{T}_\eta$"}
 
-A **mirror move** is a lattice-theoretic operation governed by the existence of a primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) vector $\eta \in T$ of a specified type and splitting [@AE22, Def. 5.6, printed p. 23]:
+A *mirror move* is a lattice-theoretic operation governed by the existence of a primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) vector $\eta \in T$ of a specified type and splitting [@AE22, Def. 5.6, printed p. 23]:
 
-- **Odd/simple:** $\divisibility_T(\eta) = 1$, splitting as $T \cong U \oplus K$.
-  The new invariants are $(r-2, a, \delta)$: the odd move preserves the coparity (@def:p-elementary).
+- *Odd/simple:* $\divisibility_T(\eta) = 1$, splitting as $T \cong U \oplus K$.
+  The new invariants are $(r-2, a, \delta)$: the odd move preserves the coparity (@def:lattice-coparity).
 
-- **Even (@def:form-axioms), ordinary:** $\divisibility_T(\eta) = 2$ and $\eta^*$ is ordinary, splitting as $T \cong U(2) \oplus K$.
+- *Even (@def:even-bilinear-form), ordinary:* $\divisibility_T(\eta) = 2$ and $\eta^*$ is ordinary, splitting as $T \cong U(2) \oplus K$.
   The new invariants are $(r-2, a-2, \delta)$: the even ordinary (@def:two-elementary-isotropic-types) move preserves the coparity and lowers the generator length (@def:anticanonical-pair) by two.
 
-- **Even, characteristic:** $\divisibility_T(\eta) = 2$ and $\eta^*$ is characteristic, splitting as $T \cong I_{1,1}(2) \oplus K$.
+- *Even, characteristic:* $\divisibility_T(\eta) = 2$ and $\eta^*$ is characteristic, splitting as $T \cong I_{1,1}(2) \oplus K$.
   The move is possible only from a lattice of coparity $\delta = 1$, and the new invariants are $(r-2, a-2, 0)$.
 
 The move replaces $T$ with $\overline{T}_\eta = \eta^{\perp T}/\eta$.

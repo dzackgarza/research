@@ -12,7 +12,7 @@ $$
 M^{*}=\Hom_A(M,A),
 $$
 where $M^{*}$ is an $A$-module by $(a\cdot f)(x)=f(x)\,\bar a$, and where the dual of $f\colon M\to N$ is $f^{*}\colon N^{*}\to M^{*}$, $g\mapsto g\circ f$.
-For a finitely generated projective (@def:module-subcategories) $A$-module $M$ the map
+For a finitely generated projective (@def:finitely-generated-projective-module) $A$-module $M$ the map
 $$
 \operatorname{can}_M\colon M\too M^{**},
 \qquad
@@ -24,7 +24,7 @@ is an isomorphism [@Ran98, §20A, paragraph before Def. 20.1].
 ::: {.definition #def:epsilon-symmetric-form title="$\epsilon$-symmetric and $\epsilon$-quadratic forms" defines="$\epsilon$-symmetric form; nonsingular $\epsilon$-symmetric form; $\epsilon$-quadratic form; $\epsilon$-symmetrization"}
 
 Let $\epsilon\in A$ be a central unit with $\bar\epsilon=\epsilon^{-1}$.
-An *$\epsilon$-symmetric form* $(M,\phi)$ is a finitely generated projective (@def:module-subcategories) $A$-module $M$ together with an $A$-module morphism $\phi\colon M\to M^{*}$ making the triangle
+An *$\epsilon$-symmetric form* $(M,\phi)$ is a finitely generated projective (@def:finitely-generated-projective-module) $A$-module $M$ together with an $A$-module morphism $\phi\colon M\to M^{*}$ making the triangle
 
 \begin{tikzcd}
 M
@@ -78,13 +78,13 @@ Enough projectives (@def:module-subcategories) is not used; the statement is for
 Let $F\colon\mcc\to\mca$ be left adjoint (@def:pairing-adjoints) to $U\colon\mca\to\mcc$.
 The composite $\bot=FU$, with counit $\eps\colon\bot\Rightarrow\id_{\mca}$ and comultiplication built from the unit, is a comonad on $\mca$ [@Wei94, Def. 8.6.1, Main Application 8.6.2].
 For an object $X$ of $\mca$, the associated augmented simplicial object has $\bot^{\,n+1}X$ in degree (@def:graded-object) $n$, with faces and degeneracies induced by $\eps$ and the unit [@Wei94, 8.6.4].
-If $\mca$ is abelian, its alternating-face chain complex (@def:chain-complexes) is defined, but **need not be an exact resolution of $X$**.
-The general result is that the augmented simplicial object becomes left contractible **after applying $U$** [@Wei94, Prop. 8.6.10]; exactness of the augmented chain complex in $\mca$ follows, for example, when $X$ is $\bot$-projective [@Wei94, Prop. 8.6.8].
+If $\mca$ is abelian, its alternating-face chain complex (@def:chain-complexes) is defined, but *need not be an exact resolution of $X$*.
+The general result is that the augmented simplicial object becomes left contractible *after applying $U$* [@Wei94, Prop. 8.6.10]; exactness of the augmented chain complex in $\mca$ follows, for example, when $X$ is $\bot$-projective [@Wei94, Prop. 8.6.8].
 For a counterexample to unconditional exactness, take $\mcc=\mca=\mathbf{Ab}$, $F(V)=(\bZ/2)\tensor_{\bZ}V$, $U(M)=\Hom_{\bZ}(\bZ/2,M)$, and $X=\bZ$. The tensor–Hom adjunction gives $\bot X=0$, so the augmented complex $0\to X\to0$ is not exact.
 
 There are two distinct module specializations.
-For a ring homomorphism $k\to R$, the forgetful functor $U:R\text{-}\mathbf{Mod}\to k\text{-}\mathbf{Mod}$ with left adjoint $F(V)=R\tensor_kV$ yields the **relative bar resolution**: its degree-$n$ term is $R^{\tensor_k(n+1)}\tensor_kM$, and the augmented complex is exact over $R$ and split exact over $k$; its terms need not be projective $R$-modules [@Wei94, 8.6.12].
-In contrast, for $U:R\text{-}\mathbf{Mod}\to\mathbf{Sets}$ and its free-module left adjoint $F(S)=R^{(S)}$, the cotriple yields an **ordinary free resolution** of every $R$-module, suitable for computing ordinary left-derived functors of additive functors [@Wei94, 8.6.14].
+For a ring homomorphism $k\to R$, the forgetful functor $U:R\text{-}\mathbf{Mod}\to k\text{-}\mathbf{Mod}$ with left adjoint $F(V)=R\tensor_kV$ yields the *relative bar resolution*: its degree-$n$ term is $R^{\tensor_k(n+1)}\tensor_kM$, and the augmented complex is exact over $R$ and split exact over $k$; its terms need not be projective $R$-modules [@Wei94, 8.6.12].
+In contrast, for $U:R\text{-}\mathbf{Mod}\to\mathbf{Sets}$ and its free-module left adjoint $F(S)=R^{(S)}$, the cotriple yields an *ordinary free resolution* of every $R$-module, suitable for computing ordinary left-derived functors of additive functors [@Wei94, 8.6.14].
 The two cotriples must not be identified.
 :::
 
@@ -212,7 +212,7 @@ The $\infty$-category of spectra is $\mathrm{Sp}=\mathrm{Sp}(\mcs_{*})=\mathrm{S
 $\mathrm{Stab}(\mcc)=\mathrm{Sp}(\mcc_{*})$ is [@Lur09, Def. 8.4].
 $\mathrm{Sp}=\mathrm{Sp}(\mcs_*)=\mathrm{Stab}(\mcs)$ follows directly by applying [@Lur09, Def. 8.4] to $\mcs$ and using [@Lur09, Def. 9.1]. **No equivalence $\mcs_*\simeq\mcs$ is used:** $\mcs_*$ has a zero object, while $\mcs$ has distinct initial and terminal objects $\varnothing$ and $*$. The trivial-fibration statement of [@Lur09, Rem. 8.5] applies only when its input $\infty$-category is already pointed.
 The displayed equivalence of excisive-functor $\infty$-categories is exactly [@Lur09, Prop. 10.12], with its hypotheses: the source $\mathcal A$ is pointed with finite colimits, and the target $\mcc$ has finite limits.
-Free (@def:module-subcategories) generation by the sphere spectrum is [@Lur09, Cor. 15.6]: evaluation (@def:dualizable-object) on the sphere spectrum induces $\operatorname{Pr}^{\mathrm L}(\mathrm{Sp},\mathcal{D})\simeq\mathcal{D}$ for stable presentable $\mathcal{D}$.
+Free (@def:free-module) generation by the sphere spectrum is [@Lur09, Cor. 15.6]: evaluation (@def:dualizable-object) on the sphere spectrum induces $\operatorname{Pr}^{\mathrm L}(\mathrm{Sp},\mathcal{D})\simeq\mathcal{D}$ for stable presentable $\mathcal{D}$.
 :::
 
 ::: {.theorem #thm:derived-category-heart title="The derived $\infty$-category"}
@@ -258,6 +258,15 @@ A stabilization of $\mathbf{Lat}_R$ by an endofunctor $F_M$ of @def:hyperbolic-s
 ::: {#qst:stable-infinity-category-of-lattices .question}
 Let $R$ be a Dedekind domain with $4\cdot1_R\neq0$ and let $S=F_{H(R)}$ be the hyperbolic stabilization of $\mathbf{Lat}_R$ (@def:hyperbolic-stabilization).
 Is there a pointed $\infty$-category $\mcc$, a functor $\iota\colon\mathbf{Lat}_R^{\simeq}\to\mcc^{\simeq}$, and an equivalence $\iota\circ S\simeq\Sigma\circ\iota$ with $\Sigma$ the suspension of @def:loops-suspension?
+:::
+
+The literal existence question has a trivial affirmative answer: choose the zero object in any stable category and send every lattice and isometry to it and its identity, respectively. The suspension of zero is zero. Thus the equation alone expresses no nontrivial stabilization of lattices.
+
+Requiring this particular functor to be fully faithful would instead be impossible in a stable target. Indeed, suspension is an equivalence there, so the displayed equivalence would force $S$ to be fully faithful on the core of lattices: full faithfulness of $\iota$ identifies the mapping spaces between $L,L'$ and between $S(L),S(L')$ with those between their images, which suspension identifies. But $S$ is not full, since the zero lattice has trivial automorphism group, and $S(0)=H(R)$ has the nonidentity isometry $-\id$ (the assumption $4\cdot1_R\ne0$ implies $2\cdot1_R\ne0$).
+
+::: {.question #qst:stable-realization-of-hyperbolic-localization title="Nontrivial stable realization of hyperbolic localization"}
+
+Form the sequential homotopy colimit of cores of lattices under $S$ in the category of spaces. The shift induced by $S$ on this colimit is invertible: deleting the first term gives a cofinal subsequence. Can this stabilized groupoid be identified with a full replete sub-groupoid of the core of a stable infinity-category, closed under suspension and desuspension, with the shift corresponding to suspension? Determine which lattice isometries and which Witt invariants survive the passage to the colimit and the proposed realization. The question is about a specified stabilization retaining morphism information, not existence of an arbitrary functor satisfying a shift identity. It is a separate strengthened formulation of the preceding question, and no dependence of the Coble stable-limit theorem on it is asserted.
 :::
 
 ::: {#qst:invertible-lattice-nonzero-witt-class .question}

@@ -44,13 +44,13 @@ By @def:polarization, nondegeneracy of $h_M$ is vanishing of $\ker h_M^{\sharp}$
 
 ::: {.lemma #lem:double-dual-fg-projective title="The double dual of a finitely generated projective module"}
 
-For a finitely generated projective (@def:module-subcategories) $R$-module $M$, the evaluation (@def:dualizable-object) map $\operatorname{can}_M\colon M\to M^{**}$ is an isomorphism (@def:isomorphism-of-objects).
+For a finitely generated projective (@def:finitely-generated-projective-module) $R$-module $M$, the evaluation (@def:dualizable-object) map $\operatorname{can}_M\colon M\to M^{**}$ is an isomorphism (@def:isomorphism-of-objects).
 :::
 
 ::: {.proof}
 
 Evaluation commutes (@def:commutative-diagram) with finite biproducts (@def:preadditive): $\operatorname{can}_{M\oplus M'}=\operatorname{can}_M\oplus\operatorname{can}_{M'}$, since a functional on a biproduct is a pair of functionals and evaluation is componentwise.
-For a free (@def:module-subcategories) module of finite rank, $\operatorname{can}_{R^{n}}\colon R^{n}\to(R^{n})^{**}\cong R^{n}$ is the identity, because a functional is determined by its values on a basis (@def:based-module) and evaluation against the dual basis returns those values.
+For a free (@def:free-module) module of finite rank, $\operatorname{can}_{R^{n}}\colon R^{n}\to(R^{n})^{**}\cong R^{n}$ is the identity, because a functional is determined by its values on a basis (@def:based-module) and evaluation against the dual basis returns those values.
 
 A finitely generated projective module is a summand of a finitely generated (@def:module-subcategories) free module, $M\oplus M'\cong R^{n}$.
 Then $\operatorname{can}_M\oplus\operatorname{can}_{M'}\cong\operatorname{can}_{R^{n}}\cong\id$, and a summand of an isomorphism is an isomorphism: if $f\oplus g$ is invertible, its inverse has components $f^{-1}$ and $g^{-1}$ under the same biproduct decomposition.
@@ -59,7 +59,7 @@ Hence $\operatorname{can}_M$ is an isomorphism.
 
 ::: {.proposition #prop:hyperbolic-lattice title="Hyperbolic lattices"}
 
-Let $R$ be a Dedekind domain and let $M$ be a finitely generated projective (@def:module-subcategories) $R$-module.
+Let $R$ be a Dedekind domain and let $M$ be a finitely generated projective (@def:finitely-generated-projective-module) $R$-module.
 Then $H(M)$ is a unimodular $R$-lattice in the sense of @def:lattice and @def:unimodular, and its discriminant module (@def:discriminant) is $A_{H(M)}=0$.
 :::
 
@@ -120,7 +120,7 @@ The form $(M,b)$ is *metabolic* if it admits a lagrangian [@MH73, §I.6; @Ran98,
 :::
 
 ::: {#not:split-and-metabolic .notation title="Split and metabolic" defines="split form"}
-[@MH73, Def. I.6.1] calls a metabolic form (@def:lagrangian) *split (@def:hyperbolic-plane)*; the term *metabolic* is due to Knebusch [@MH73, §I.6].
+[@MH73, Def. I.6.1] calls a metabolic form (@def:lagrangian) *split (@def:split-form)*; the term *metabolic* is due to Knebusch [@MH73, §I.6].
 :::
 
 ::: {.proposition #prop:hyperbolic-metabolic title="Hyperbolic forms are metabolic"}
@@ -164,7 +164,7 @@ is a lagrangian (@def:lagrangian).
 
 ::: {.proof}
 
-This is the standard construction of the additive inverse in $W(R)$: the diagonal (@def:polarization-functors) $N=\theset{(x,x)}$ is a direct summand split (@def:hyperbolic-plane) by $(x,y)\mapsto x$, it is isotropic (@def:orthogonal-complement) because the two summands carry opposite forms, and an element of its orthogonal complement satisfies $b_X(x,z)=b_X(y,z)$ for all $z$, so $x=y$ by perfection.
+This is the standard construction of the additive inverse in $W(R)$: the diagonal (@def:polarization-functors) $N=\theset{(x,x)}$ is a direct summand split (@def:split-form) by $(x,y)\mapsto x$, it is isotropic (@def:orthogonal-complement) because the two summands carry opposite forms, and an element of its orthogonal complement satisfies $b_X(x,z)=b_X(y,z)$ for all $z$, so $x=y$ by perfection.
 :::
 
 ## Hyperbolic stabilization {#sec-hyperbolic-stabilization}
@@ -193,7 +193,7 @@ For $R$ a Dedekind domain and $M$ an $R$-lattice, $F_M$ restricts to an endofunc
 
 ::: {.proposition #prop:orthogonal-sum-unimodular title="Nondegeneracy and unimodularity of orthogonal sums"}
 
-Let $R$ be a ring and let $(L,b_L)$ and $(L',b_{L'})$ be forms over $R$ with finitely generated projective (@def:module-subcategories) underlying modules.
+Let $R$ be a ring and let $(L,b_L)$ and $(L',b_{L'})$ be forms over $R$ with finitely generated projective (@def:finitely-generated-projective-module) underlying modules.
 If both are nondegenerate then $L\perp L'$ is nondegenerate, and if both are unimodular $R$-lattices then $L\perp L'$ is a unimodular $R$-lattice.
 :::
 
@@ -238,7 +238,7 @@ So the identification is an isometry of discriminant forms, in $\mathbf{DiscBil}
 
 Let $R$ be a Dedekind domain and let $L$ be an $R$-lattice with $A_L\neq0$.
 Then $A_{S^{n}(L)}\cong A_L$ for every $n\geq0$.
-Consequently $S^{n}(L)$ is not unimodular, and $S^{n}(L)$ is not isometric to $H(P)$ for any finitely generated projective (@def:module-subcategories) $R$-module $P$ and any $n\geq0$.
+Consequently $S^{n}(L)$ is not unimodular, and $S^{n}(L)$ is not isometric to $H(P)$ for any finitely generated projective (@def:finitely-generated-projective-module) $R$-module $P$ and any $n\geq0$.
 :::
 
 ::: {.proof}
@@ -310,7 +310,7 @@ The additive inverse of $[X]$ is $[X(-1)]$, by @prop:negation-is-metabolic.
 
 Let $X$ be a metabolic unimodular $R$-lattice.
 Then $[X]=0$ in $W(R)$.
-In particular $[H(P)]=0$ for every finitely generated projective (@def:module-subcategories) $R$-module $P$.
+In particular $[H(P)]=0$ for every finitely generated projective (@def:finitely-generated-projective-module) $R$-module $P$.
 :::
 
 ::: {.proof}
@@ -373,7 +373,7 @@ By @thm:witt-shift-by-summand, $F_{\langle1\rangle}$ translates $W(\bZ)$ by $1$ 
 
 ::: {.theorem #thm:metabolic-is-hyperbolic title="Metabolic forms when $2$ is a unit"}
 
-Let $R$ be a ring over which every finitely generated projective (@def:module-subcategories) module is free (@def:module-subcategories) and in which $2$ is a unit.
+Let $R$ be a ring over which every finitely generated projective (@def:finitely-generated-projective-module) module is free (@def:free-module) and in which $2$ is a unit.
 Then every metabolic unimodular form over $R$ is isometric to an orthogonal sum (@def:orthogonal-sum) of copies of $H(R)$ [@MH73, Lem. I.6.3].
 Conversely such an orthogonal sum is metabolic over any $R$, by @prop:hyperbolic-metabolic and the closure of metabolic forms under orthogonal sum (@prop:metabolic-closure) [@MH73, Lem. I.6.2].
 :::

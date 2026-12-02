@@ -62,7 +62,7 @@ If $D\in|-2K_{\wV}|$, then $\psi^*D\in|2E|$.
 Since $E^2=-2$, every effective divisor linearly equivalent to $2E$ contains $E$; iterating gives $|2E|=\{2E\}$.
 Thus $D=C$.
 If $D\in|-K_{\wV}|$, then $\psi^*D\in|E|=\{E\}$.
-The pullback of a divisor (@def:pullback-of-divisor) from the quotient has even (@def:form-axioms) multiplicity along a branch component, so this is impossible.
+The pullback of a divisor (@def:pullback-of-divisor) from the quotient has even (@def:even-bilinear-form) multiplicity along a branch component, so this is impossible.
 
 If the invariant branch curve has ordinary nodes at $k$ distinct fixed points, the same argument gives $|-2K_{\wV}| =\{C_1+\cdots+C_k\}$, where the $C_i$ are disjoint rational $(-4)$-curves.
 Thus $n=1$ on the generic Heegner divisor but not on its higher-codimension multiple-node loci.

@@ -1,0 +1,11 @@
+1. the 19 ambient roots: squares -2, off-diagonals the Figure 5 adjacency, rank 18
+2. the left side of (3.3) is (1,0,...,0) in this basis and is the kernel generator
+3. lambda is null and has coordinates [2, 2, -4, -5, -7, -10, -8, -6, -4, -2, 4, 5, 7, 10, 8, 6, 4, 2]
+   four coordinates are odd, at positions [3, 4, 11, 12] so lambda is not in 2(U + E_8^2);
+   their gcd is 1 -- odd entries alone would not exclude odd divisors
+   direct argument: (lambda, alpha_2) = 1, so lambda = k v forces 1 = k (v, alpha_2) and k = 1
+
+conclusion: lambda is primitive in the unimodular lattice, so its imprimitivity in
+delta^perp/delta is 1; by AE v3 Theorem 3.13 the null-point Type II fibre has one
+double curve and two components. No stable contraction or retained component is
+asserted here.

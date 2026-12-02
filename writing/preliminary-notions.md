@@ -57,7 +57,7 @@ For a scheme (@def:scheme-as-lrs) $Y$, *projective $n$-space over $Y$* is $\math
 :::
 
 ::: {.definition #def:degree-of-finite-morphism title="Degree of a finite morphism of curves" defines="degree of a finite morphism; degree of a finite morphism of curves"}
-For a finite morphism $f\colon X\to Y$ of curves, the *degree (@def:graded-object)* of $f$ is the degree $[K(X):K(Y)]$ of the field extension of function fields [@Har77, Chapter II, §6].
+Let $f\colon X\to Y$ be a finite dominant morphism of integral curves and $K(X),K(Y)$ their function fields. The *degree* of $f$ is the field-extension degree $[K(X):K(Y)]$ (@def:degree-of-field-extension) [@Har77, Chapter II, §6].
 :::
 
 ::: {.definition #def:regular-singular-point title="Linear ordinary differential equation and regular singular point" defines="ordinary differential equation; linear ordinary differential equation; regular singular point; regular singularity"}
@@ -77,7 +77,7 @@ Let $\pi\colon X\to Y$ be a continuous map and $\mathcal F$ a sheaf on $Y$. The 
 ::: {.definition #def:primitive-cohomology title="Primitive cohomology" defines="primitive cohomology; primitive cohomology of a Kähler manifold"}
 Let $X$ be a compact Kähler manifold (@def:calculus-kahler) of complex dimension $n$, and let $L\colon H^k(X,\mathbb R)\to H^{k+2}(X,\mathbb R)$ be the Lefschetz operator, cup product with the class of the Kähler form. For $k\le n$ the *primitive cohomology* is
 $$H^k(X,\mathbb R)_{\mathrm{prim}}=\operatorname{Ker}\bigl(L^{n-k+1}\colon H^k(X,\mathbb R)\to H^{2n-k+2}(X,\mathbb R)\bigr)$$
-[@Voi07a, §6.2.3]. For a smooth projective variety (@def:projective-variety) $X$ the Kähler class is the class of a hyperplane section, and for $n=2$, $k=2$ the primitive cohomology is the orthogonal complement of the hyperplane class (@def:coble-polarization-classes) for the intersection form.
+[@Voi07a, §6.2.3]. For a smooth complex projective variety (@def:projective-variety) with a chosen embedding $j:X\hookrightarrow\PP^N$, one may take the Kähler class to be the hyperplane class $h=c_1(j^*\mathcal O_{\PP^N}(1))$. With this choice, for $n=2$ and $k=2$, primitive cohomology is the orthogonal complement of $h$ for the intersection form.
 :::
 
 ::: {.definition #def:split-torus title="Split torus" defines="split torus; $F$-split torus; torus"}

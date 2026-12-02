@@ -2,13 +2,13 @@
 
 ::: {.definition #def:flower-pot-degeneration title="Flowers, stalks, pots and flower pot degenerations" defines="marked surface; flower of a flower pot degeneration; stalk of a flower pot degeneration; stalk assembly; pot of a flower pot degeneration; flower pot degeneration"}
 
-A **marked surface** $(V, D)$ is an algebraic surface $V$ with a reduced effective divisor $D\subset V$ with local normal crossings.
+A *marked surface* $(V, D)$ is an algebraic surface $V$ with a reduced effective divisor $D\subset V$ with local normal crossings.
 
-- A **flower** is a marked surface $(\PP^2, C)$ with $C\subset\PP^2$ a conic.
-- A **stalk (@def:stalk)** is a marked surface $(\FF_4, \sigma_0 + \sigma_\infty)$, where $\sigma_0$ and $\sigma_\infty$ are the $0$- and $\infty$-sections of the Hirzebruch surface $\FF_4$, of self-intersection $4$ and $-4$.
-- A **stalk assembly** of length (@def:anticanonical-pair) $k$ is a flower joined to $k - 1$ stalks.
-- A **pot** is a rational surface $V$ marked by $D = \Sum C_\alpha$, with each $C_\alpha$ rational and $C_\alpha\cdot C_\beta = -4\delta_{\alpha\beta}$.
-- A **flower pot degeneration** is a semistable (@def:kulikov-model) degeneration $X\to\Delta$ such that $X_0$ consists of a pot meeting stalk assemblies along its double curves.
+- A *flower* is a marked surface $(\PP^2, C)$ with $C\subset\PP^2$ a conic.
+- A *stalk (@def:stalk)* is a marked surface $(\FF_4, \sigma_0 + \sigma_\infty)$, where $\sigma_0$ and $\sigma_\infty$ are the $0$- and $\infty$-sections of the Hirzebruch surface $\FF_4$, of self-intersection $4$ and $-4$.
+- A *stalk assembly* of length (@def:anticanonical-pair) $k$ is a flower joined to $k - 1$ stalks.
+- A *pot* is a rational surface $V$ marked by $D = \Sum C_\alpha$, with each $C_\alpha$ rational and $C_\alpha\cdot C_\beta = -4\delta_{\alpha\beta}$.
+- A *flower pot degeneration* is a semistable (@def:kulikov-model) degeneration $X\to\Delta$ such that $X_0$ consists of a pot meeting stalk assemblies along its double curves.
 
 [@Mor81, Ex. 1.6; @Sha81a, Appendix].
 :::

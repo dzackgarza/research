@@ -4,14 +4,20 @@
 
 ::: {.definition #def:numerical-polarization title="Numerical polarization" defines="numerical polarization; degree of a numerical polarization"}
 
-A **numerical polarization** $[h]$ on an algebraic surface $Z$ --- for instance an Enriques surface (@def:enriques-surface) --- is the numerical class of $h \definedas c_1(\mcl)$ for an ample line bundle $\mcl\in\Pic(Z)$, often written $[\mcl]$.
-The **degree (@def:graded-object)** of $[h]$ is its self-intersection $h^2$, computed in $\Num(Z)$.
+A *numerical polarization* $[h]$ on an algebraic surface $Z$ --- for instance an Enriques surface (@def:enriques-surface) --- is the numerical class of $h \definedas c_1(\mcl)$ for an ample line bundle $\mcl\in\Pic(Z)$, often written $[\mcl]$.
+The *degree of the numerical polarization* is its self-intersection $h^2$, computed in $\Num(Z)$.
 :::
 
 An ample numerical polarization differs from a *numerical
 quasi-polarization*, for which the representative is big and nef.
-The latter permits curves orthogonal to the class; contracting them
-gives the corresponding ample ADE model. On a smooth complex Enriques
+The latter permits curves orthogonal to the class. For K3 surfaces the
+semiample contraction gives a polarized ADE surface; its behavior in
+families is part of the distinction between smooth quasipolarized and
+ADE polarized moduli [@AE25, §2 and Theorem 5.5]. A contraction of a
+general rational surface need not have ADE singularities. In the Coble
+problem the anti-bicanonical curve instead leads to the
+$\frac14(1,1)$ singularity of @prop:coble-quarter-singularity.
+On a smooth complex Enriques
 surface, the two line bundles with a given numerical class differ by
 $K_Z$. Numerical polarization forgets this choice. For comparison,
 on an abelian variety $A$ an ample line bundle $L$ induces
@@ -35,7 +41,7 @@ $$
 \longrightarrow \bD(\ten)/\Gamma_h^+
 \longrightarrow \bD(\ten)/\Orth^+(\ten).
 $$
-For degree two, this middle group is $\gent$, described explicitly in
+For degree two, this middle group is $\gent^{+}$, described explicitly in
 @prop:gamma-en-two-gluing. The possible middle groups are controlled
 by subgroups of the finite orthogonal group of the discriminant form;
 their inclusions form a finite partially ordered set. Gritsenko and
@@ -58,7 +64,7 @@ is irreducible: the numerical degree-two component is irreducible,
 and a class of square $2$ cannot be twice an integral class, so
 [@Knu20, Theorem 1.1] applies.
 
-The stabilizer of a polarized pair $(Z,L)$ is finite. For sufficiently large $m$, $L^m$ embeds $Z$ in projective space, so $\Aut(Z,L)$ is an algebraic group of finite type. Its tangent space is $H^0(Z,T_Z)=0$: a vector field would lift to the étale K3 cover, where contraction with a nonzero holomorphic two-form identifies it with a holomorphic one-form, and $h^{1,0}=0$. Thus the group is zero-dimensional and finite in characteristic zero. An automorphism preserving the numerical class $[L]$ permutes $L$ and $L\otimes\omega_Z$, so $\Aut(Z,[L])$ is finite as well. This distinguishes both polarized moduli problems from the unpolarized one, whose surfaces can have infinite automorphism groups [@Ste91, §2]. The unpolarized arithmetic period quotient parametrizes isomorphism classes set-theoretically [@AEH24, Thm. 2.9]; a claim that an associated stack is Deligne–Mumford requires a specified stack and its diagonal, not merely a count of automorphisms.
+The group $\Aut(Z,[L]_{\operatorname{Pic}})$ of surface automorphisms $g$ with $g^*L\simeq L$ is finite. For sufficiently large $m$, $L^m$ embeds $Z$ in projective space, so this group is an algebraic group of finite type. Its tangent space is $H^0(Z,T_Z)=0$: a vector field would lift to the étale K3 cover, where contraction with a nonzero holomorphic two-form identifies it with a holomorphic one-form, and $h^{1,0}=0$. Thus the group is zero-dimensional and finite in characteristic zero. An automorphism preserving the numerical class $[L]$ permutes $L$ and $L\otimes\omega_Z$, so $\Aut(Z,[L])$ is finite as well. If the moduli object instead retains a line bundle and the arrows include a chosen line-bundle isomorphism, its stabilizer also contains the scalar $\mathbb G_m$: every nonzero scalar acts on $L$ over the identity of $Z$. The finite group just proved is the group after removing those scalar automorphisms. This distinguishes both polarized moduli problems from the unpolarized one, whose surfaces can have infinite automorphism groups [@Ste91, §2]. The unpolarized arithmetic period quotient parametrizes isomorphism classes set-theoretically [@AEH24, Thm. 2.9]; a claim that an associated stack is Deligne–Mumford requires a specified stack and its diagonal, not merely a count of automorphisms.
 
 For a normal compactification $\overline F^{\mathrm{num}}_{\En,2}$,
 the polarized compactification is its normalization in the finite
@@ -105,13 +111,13 @@ The surface $X$ and both involutions are determined by the pair $(Z,[\mcl_Z])$ [
 
 ::: {.definition #def:nl-locus-enriques title="Noether–Lefschetz locus \\mathrm{NL}_{S_{\\mathrm{En}}}" defines="Noether–Lefschetz locus; $\mathrm{NL}_{S_{\mathrm{En}}}$; $\sen$; Noether–Lefschetz closure; $B$"}
 
-The moduli space $\fentwo$ of degree-$2$ numerically polarized Enriques surfaces (@def:enriques-surface) maps to the K3 moduli space $\fttz$ via the canonical morphism $j$ of @lem:fen2_normalization. Its map to the scheme-theoretic image is the normalization; an embedding is not asserted. The image lies in the **Noether–Lefschetz locus** $\mathrm{NL}_{S_{\mathrm{En}}}$ defined by the primitive embedding (@def:primitive-embedding) of the **invariant** (algebraic) lattice of $\ien$,
+The moduli space $\fentwo$ of degree-$2$ numerically polarized Enriques surfaces (@def:enriques-surface) maps to the K3 moduli space $\fttz$ via the canonical morphism $j$ of @lem:fen2_normalization. Its map to the scheme-theoretic image is the normalization; an embedding is not asserted. The image lies in the *Noether–Lefschetz locus* $\mathrm{NL}_{S_{\mathrm{En}}}$ defined by the primitive embedding (@def:primitive-embedding) of the *invariant* (algebraic) lattice of $\ien$,
 $$
 \sen = E_{10}(2) = U(2)\oplus E_8(2)
 ,
 $$
 the rank-$10$, $2$-elementary, signature-$(1,9)$ lattice of type $(10,10,0)$ (see the Enriques-lattice definition (@def:enriques-lattice) and the Special Lattices section).
-The **Noether–Lefschetz closure** is the Zariski closure
+The *Noether–Lefschetz closure* is the Zariski closure
 $$
 B \definedas \overline{j(\fentwo)}\iscontainedin \ksbacpt{\fttz}
 .
@@ -132,7 +138,7 @@ $$
 \Sum_{i=1}^{10} b_i = 3a
 .
 $$
-The sublattice $K_S^{\perp}$ is even (@def:form-axioms) and unimodular of signature $(1, 9)$, hence
+The sublattice $K_S^{\perp}$ is even (@def:even-bilinear-form) and unimodular of signature $(1, 9)$, hence
 $$
 K_S^{\perp} \cong E_{10} = U\oplus E_8
 ,
@@ -160,15 +166,72 @@ An even unimodular lattice of signature $(1,9)$ is isometric to $E_{10}$ by the 
 Finally $C = -2K_S = 6H - 2\Sum_i E_i$ by the description of $K_S$.
 :::
 
-::: {.definition #def:coble-polarization-classes title="The hyperplane class and the degree-2 numerical polarization" defines="hyperplane class; $H$; $e_0$; degree-$2$ numerical polarization; $h_\Co$; $\tilde h_\Co$; $\mathcal C_X$; $\Delta_X$; chamber of a Coble polarization; $\mathfrak c$"}
+::: {.definition #def:coble-plane-hyperplane-class title="The class of a chosen plane model" defines="plane hyperplane class; $H$; $e_0$"}
 
-Let $f\colon X\to S$ be the K3 double cover (@not:coble-ten-point-blowup).
+For the chosen blowdown $b:S\to\PP^2$ in @not:coble-ten-point-blowup,
+the @term:def:coble-plane-hyperplane-class is
+$H=b^*c_1(\OO_{\PP^2}(1))$. Write $e_0=f^*H$ on its K3 cover.
+:::
 
-1. The **hyperplane class** is $H\in\Pic(S)$, the pullback of $c_1(\OO_{\PP^2}(1))$, with $H^2 = 1$; its K3 pullback $e_0\definedas f^{*}H\in S_\Co$ has $e_0^2 = 2$ by the K3 double-cover proposition (@prop:double-cover-is-k3).
+::: {.definition #def:coble-polarization-classes title="Degree-two numerical quasi-polarizations of smooth Coble surfaces" defines="degree-two numerical quasi-polarization; $h_\Co$; $\tilde h_\Co$"}
 
-2. The **degree-$2$ numerical polarization** is a class $h_\Co\in K_S^{\perp}\iscontainedin\Pic(S)$ of Enriques type: in the non-degenerate case $h_\Co = F_1 + F_2$ with $F_1,F_2\in K_S^{\perp}$, $F_i^2 = 0$ and $F_1\cdot F_2 = 1$, so that $h_\Co^2 = 2$; its K3 pullback $\tilde h_\Co\definedas f^{*}h_\Co$ lies in $f^{*}(K_S^{\perp})\iscontainedin S_\Co$ and has $\tilde h_\Co^2 = 4$. Thus $\tilde h_\Co = f^*F_1 + f^*F_2$ is the sum of the standard basis (@def:based-module) of $\generators{f^*F_1, f^*F_2}\cong U(2)$, as for the vector $h = e + f$ of [@AEGS25, Def. 2.5].
+Let $S$ be a smooth one-boundary Coble surface with
+$C\sim-2K_S$. A @term:def:coble-polarization-classes on $S$ is a
+class $h_\Co\in\Pic(S)=\Num(S)$ satisfying
+$$
+h_\Co\ \text{nef},\qquad h_\Co^2=2,\qquad h_\Co\cdot K_S=0.
+$$
+Write $\tilde h_\Co=f^*h_\Co$ when a K3 double cover $f:X\to S$
+has been chosen. In a family the datum is the relative Picard section
+of @def:coble-family-degree-two; a line bundle representing that
+section is additional data.
+:::
 
-3. Let $\mathcal C_X\iscontainedin\NS(X)\tensor\RR$ be the component of the positive cone (@not:reflection-groups-sign-convention) that contains the ample cone $\Amp(X)$ (@lem:k3-positive-cone-component), and let $\Delta_X$ be the set of classes of square $-2$ that are effective on $X$. The **chamber** $\mathfrak c$ of $X$ is the component of $\mathcal C_X\setminus\bigcup_{\delta\in\Delta_X}\delta^{\perp}$ that contains $\Amp(X)$; it exists because $\Amp(X)$ is convex and every ample class is positive on every $\delta\in\Delta_X$.
+The orthogonality condition is the degree-two Coble construction of
+[@DK13, §8, p. 522], where on an unnodal surface
+$h_\Co=F_1+F_2$ for nef isotropic classes with $F_1\cdot F_2=1$.
+It selects the quasi-polarizations used in the contraction and
+Enriques comparison. An ordinary ample polarization on $S$ is the
+different family datum of @def:coble-ample-family. The correspondence
+retaining both classes, and its comparison questions, are
+@qst:coble-ample-quasipolarized-comparison.
+
+::: {.proposition #prop:coble-polarization-degrees title="The degrees and null curve of the Coble quasi-polarization"}
+
+For the classes above,
+$$
+H^2=1,\quad e_0^2=2,\quad
+h_\Co^2=2,\quad \tilde h_\Co^2=4,\quad h_\Co\cdot C=0.
+$$
+The class $h_\Co$ is big and nef and is not ample. Semiampleness
+and descent to a specified relative contraction are separate
+assertions; they are not included in the definition.
+:::
+
+::: {.proof}
+
+The blowdown has degree one and the cover has degree two, so the
+projection formula gives the four self-intersections.
+The equality $C\sim-2K_S$ gives $h_\Co\cdot C=0$, whereas an ample
+class has positive degree on the effective curve $C$.
+For a line bundle $L$ with class $h_\Co$, Riemann--Roch on the
+rational surface gives
+$\chi(L^m)=1+\frac12(m^2h_\Co^2-mh_\Co K_S)=1+m^2$.
+For an ample class $A$ one has $h_\Co A>0$, since $h_\Co$ is
+nef of positive square. Thus $(K_S-mh_\Co)A<0$ for large $m$,
+so Serre duality gives $H^2(S,L^m)=0$ and
+$h^0(S,L^m)\geq 1+m^2$. Hence $h_\Co$ is big.
+:::
+
+::: {.definition #def:coble-kahler-chamber title="The chamber of a Coble K3 cover" defines="chamber of a Coble K3 cover; $\mathfrak c$"}
+
+Let $\mathcal C_X\subset\NS(X)\otimes\RR$ be the positive-cone
+component containing $\Amp(X)$, and let $\Delta_X$ be the effective
+classes of square $-2$ on $X$. The
+@term:def:coble-kahler-chamber is the connected component
+$\mathfrak c$ of
+$\mathcal C_X\setminus\bigcup_{\delta\in\Delta_X}\delta^\perp$
+containing $\Amp(X)$.
 :::
 
 ::: {.example #ex:coble-polarization-small-degree title="$h_\Co$ against $(-2)$-classes of $H$-degree at most $3$"}
@@ -194,4 +257,3 @@ $H\cdot K_S = -3$ and $h_\Co\cdot K_S = 0$. So $H\notin K_S^{\perp}$ and $H\neq 
 By @prop:canonical-perp-is-e10, $K_S = -3H+\Sum_iE_i$, so $H\cdot K_S = -3$.
 By @def:coble-polarization-classes, $h_\Co\in K_S^{\perp}$.
 :::
-

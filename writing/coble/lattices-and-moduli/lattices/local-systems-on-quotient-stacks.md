@@ -42,10 +42,10 @@ is a homeomorphism, carrying $(g,u)\mapsto gu$ to the first projection and $(g,u
 
 ::: {.theorem #thm:quotient-local-system-descent title="Descent and monodromy of local systems along an atlas"}
 Let $p\colon U\to X$ be an atlas of a topological stack, and let $A$ be an abelian group. A *local system of $A$-modules on $X$* means a covering of stacks in the sense of [@Noo05, Definition 18.10], with an $A$-module structure on its fibres; equivalently, it is a locally constant sheaf of $A$-modules with its comparisons along all $2$-morphisms and their cocycle conditions. Let $R$ be the fibre product shown by the square
-$$\begin{tikzcd}
+\begin{tikzcd}
 R \ar[r,"t"] \ar[d,"s"'] \ar[dr,phantom,"\lrcorner",very near start] & U \ar[d,"p"]\\
 U \ar[r,"p"'] & X ,
-\end{tikzcd}$$
+\end{tikzcd}
 so that $R=U\times_XU\rightrightarrows U$. Then:
 
 1. Pullback along $p$ is an equivalence from local systems of $A$-modules on $X$ to $R$-equivariant local systems of $A$-modules on $U$. The $R$-action is precisely the comparison along $2$-morphisms and its cocycle condition. If $X=[U/G]$ for a topological group $G$ and $p$ is the quotient atlas, then $R\cong G\times U$, so this is an equivalence between local systems on $[U/G]$ and $G$-equivariant local systems on $U$, with pullback inverse to descent. The equivalence is natural in the coefficients and in base: for every map $f\colon Y\to X$, the pullback $f^*[E/R]$ is canonically the descended system of $f^{-1}E$ along the pullback groupoid $R_f=Y\times_XR\rightrightarrows Y\times_XU$. It preserves lattice forms preserved by the action.

@@ -28,6 +28,8 @@ header-includes:
     \newtheorem{warning}[theorem]{Warning}
 ---
 
+# Degree-2 Coble surfaces and the Coble Heegner divisor {#sec-coble-heegner-report}
+
 ## Introduction {#sec-introduction}
 
 ### Central compactification problem {#sec-central-problem}
@@ -57,72 +59,14 @@ The first strategy uses more existing geometry, but it requires careful normaliz
 
 ## Dependency graph for further work {#sec-dependency-graph}
 
-The following diagram records the logical order of the autonomous strategy.
-An arrow means that the lower statement uses the upper statement.
+The [goal and dependency table](#sec-coble-goals-and-dependencies) is the common order for this chapter and the GitHub tree. Its first input is the actual surface, cover, polarization and contracted-pair functors. Two branches then supply the stable-model construction:
 
-\[
-\begin{tikzcd}[row sep=large,column sep=large]
-\text{projective coverage}
- \arrow[d]
-& \text{labeled lattice rigidity}
- \arrow[d]
-\\
-\text{direct period theorem}
- \arrow[r]
-& \text{geometric monodromy group}
- \arrow[d]
-\\
-\text{integral cusp classification}
- \arrow[d]
-& \text{full-lattice cusp lifts}
- \arrow[dl]
-\\
-\text{Vinberg chambers and parabolics}
- \arrow[d]
-\\
-\text{integral-affine realization}
- \arrow[d]
-\\
-\text{algebraic involutions and dlt quotients}
- \arrow[d]
-\\
-\text{component classification and relative Proj}
- \arrow[d]
-\\
-\text{geometric relevance and direct semifans}
- \arrow[d]
-\\
-\text{direct KSBA normalization theorem}.
-\end{tikzcd}
-\]
+- Geometric comparison supplies the relative divisor, involutions, contractions and the relation to the intended Coble objects (@prob:projective-coverage, @prob:cover-singular-equivalence, @prob:period-diagram).
+- Integral cusp classification supplies the acting group, cusp stabilizer images and complete chambers; those supply the affine data, surgeries and compatible triangulations (@prob:coxeter-completeness, @prob:affine-realization).
 
-The later comparison with the Heegner divisor requires, in addition,
+The branches meet at equivariant Kulikov and divisor models, the dlt quotient and the stable contraction (@prob:algebraic-extension, @prob:dlt-quotient, @prob:stable-proj). Their component classification and geometric constancy statements then supply the direct semifan and KSBA comparison (@prob:component-classification, @prob:direct-semifan, @prob:autonomous-theorem, @prob:comparison-theorem). The final comparison cannot be a prerequisite of the degeneration construction that it uses.
 
-\[
-\begin{tikzcd}[row sep=large,column sep=large]
-\text{embedded-chain comparison}
- \arrow[d]
-& \text{group equality}
- \arrow[d]
-\\
-\text{commuting open-period diagram}
- \arrow[d]
-& \text{universal divisor comparison}
- \arrow[dl]
-\\
-\text{cusp and Coxeter comparison}
- \arrow[d]
-\\
-\text{semifan comparison}
- \arrow[d]
-\\
-\text{identification of KSBA closures}.
-\end{tikzcd}
-\]
-
-The arithmetic cusp classification precedes the Coxeter theorem because the lattice and group acting at a cusp must be known before a chamber is computed.
-The stable-model analysis precedes the relevance marking because relevance is defined by the relative Proj.
-Any proof order that reverses either dependency risks classifying the wrong objects.
+The normalized arithmetic Heegner restriction is already proved. Decorated-root boundary Torelli and normality before normalization are additional geometric questions, with their own specified targets. Alternative strategies in @sec-strategies are alternatives: using one does not make every lemma of every other strategy necessary. Independent finite-order lifting computations require their own consumer and do not enter this chain merely because they involve the same lattice.
 
 ## Summary of results {#sec-status-ledger}
 
@@ -135,11 +79,11 @@ The table lists each statement, whether it is proved, and the section that prove
 | Explicit equivariant smoothing | established for the projective family | @sec-equivariant-smoothing |
 | Coverage of the complete Coble locus | required theorem | @sec-projective-coverage |
 | The direct period image misses every $(-2)$-Heegner divisor of $T_\Co$ | proved | @thm:direct-period-misses-root-walls |
-| Target theorem A, first clause | published in the unpolarized form [@DK13, Prop. 3.2]; no root divisor is met (@thm:direct-period-misses-root-walls) and one $(-4)$-divisor is (@thm:direct-period-meets-minus-four), so the complement is a proper nonempty subarrangement; which $(-4)$-divisors are met is the record of @prob:B24, part 2, its level set computed at @rmk:coble-discriminant-levels; the polarized refinement is decided: the sign is in $\Gamma^{\mathrm{geom}}_{\Co,2}$ through the isotropy $I_\Co$ (@thm:sign-is-isotropy) and in no loop (@thm:no-loop-carries-the-sign), and it is a word in the reflection group (@thm:coble-block-sign-in-w) | @sec-autonomous-target |
+| Target theorem A, first clause | the cover-stack universal monodromy and smooth period loci are established in @thm:gamma-co-is-the-stack-monodromy and @lem:d2-degree-two-base; the auxiliary direct functor, its coarse image and stack comparison remain @prob:cover-singular-equivalence and @prob:period-diagram | @sec-autonomous-target |
 | Target theorem A, clause three, the cusps | the cusp lattice is one lattice at every cusp (@thm:one-cusp-lattice), computed at the four public representatives: rank $9$, determinant $512$, signature $(1,8)$, $2$-elementary with $a=9$, $\delta=1$, that is $I_{1,8}(2)$ (`computations/reports/coble_671-four-cusps-run.txt`); the cusps themselves are four $0$-cusps and seven $1$-cusps (@prop:coble-cong-point-stabilizer(3), @cor:coble-heegner-integral-plane-descent), and the semifans at the four $0$-cusps are @thm:coble-pair-semifan | @sec-autonomous-target |
 | Target theorem A, clause three, the diagrams | the four folded Coxeter diagrams, and with them the Type II and Type III strata at the labelled cusps, are not established: what each cusp owes is the image $\Gamma_e\le\Orth(I_{1,8}(2))$ of its stabilizer, which is a congruence subgroup fixed by a finite discriminant datum (@lem:cusp-image-is-finite), and two inputs are missing — that finite computation on $O(A_{T_\Co})$, with $P$ transported to the cusp, and the relevance marking for the fan-versus-semifan reading (@prob:coxeter-completeness, @warn:coble-marking); the basis of the public row is no longer among them, the artifact's `standard_gram` supplying it; at a labelled cusp the image is $\rho_K^{-1}(\Stab_{\Orth(q_K)}(e_0))$, one class $e_0=[h/2]$ of $A_K$, and it contains **every** reflection of the cusp lattice, so the labelled chamber is the unpolarized chamber and the labelled diagram is the nine-node Coble diagram with no node deleted (@lem:cusp-image-is-the-stabilizer-of-a-class, @thm:labelled-chamber-is-the-unpolarized-chamber); what the four published representatives still need is the transport of that one class along each, and the relevance marking decides the fan-versus-semifan reading | @sec-coxeter |
 | Target theorem A, clause two | not established; it waits on @sec-coble-dlt and on the diagrams above | @sec-autonomous-target |
-| The sign $\iota$: loops versus isotropy | the loop monodromy is $\Gamma^{\mathrm{dir}}_{\Co,2}/\{\pm\id\}$ and no loop carries $\iota$ (@thm:no-loop-carries-the-sign); the orbifold group of @def:geometric-monodromy is $\Gamma^{\mathrm{dir}}_{\Co,2}$, supplied by the isotropy $I_\Co$ (@thm:sign-is-isotropy) | @thm:sign-is-isotropy |
+| Integral and projective sign holonomy | The scalar-twist family realizes $-\id_T$ on the cover stack; deck inertia prevents integral descent to the surface or coarse space. Projective data descend through deck rigidification. The specified effective plane-presentation lift retains its separate sign question. | @thm:no-loop-carries-the-sign; @qst:gamma-co-sign-is-realised |
 | The level sets of the discriminant forms of $S_\Co$ and $T_\Co$ | computed exactly: $528$, $496$, $496$, $528$ and $528$, $528$, $496$, $496$ over the $2048$ classes | @rmk:coble-discriminant-levels |
 | A primitive $(-4)$-class in $T_{\Co,b}\intersect\Pic$ at the member $b_\star$ | proved, with the class $D_{1,+}-\widehat\iota_{\Co,b_\star}(D_{1,+})$ of two components of split ruling fibres | @thm:direct-period-meets-minus-four |
 | $T_{\Co}\cong\langle2\rangle\oplus U(2)\oplus E_8(2)$ | established | @sec-orthogonal-complement |
@@ -150,7 +94,7 @@ The table lists each statement, whether it is proved, and the section that prove
 | Stable divisor $R^\sharp$ and numerical formulas | established on the projective one-node locus | @sec-ramification-divisor |
 | Open KSBA pair $(V^\sharp,\epsilon R^\sharp)$ | established fiberwise on the general locus | @sec-canonical-contraction |
 | Direct moduli equivalence in families | required theorem | @sec-singular-moduli |
-| Equality of four arithmetic groups | required theorem | @sec-four-groups |
+| Comparison of the four groups | the four-label image equals the Heegner group and the positive half of the congruence group; the latter inclusion has index two. The member's chamber group equals that positive half generically and is strictly smaller at the stated special member (@cor:four-groups-decided; @cor:g3-g4-decided); the memberwise chamber condition differs at @thm:chamber-subscript-image. No equivalence of geometric functors follows from this equality alone | @sec-four-groups |
 | Full orthogonal stabilizer exact sequence | established lattice lemma | @sec-stabilizer-sequence |
 | Unpolarized cusp count | established with standard lattice input | @sec-unpolarized-cusps |
 | Stable cusp count: $527$ $0$-cusps and $189\,720$ $1$-cusps | established; the $0$-cusp count is @thm:coble-zero-cusp-count(2) | @sec-finite-orbits |
@@ -160,9 +104,9 @@ The table lists each statement, whether it is proved, and the section that prove
 | Polarized Coble Coxeter diagrams | the lattice is one, $I_{1,8}(2)$, at every cusp (@thm:one-cusp-lattice); the folded diagrams at the four stabilizer images are not established | @sec-coxeter |
 | The tuple of integral-affine data | defined; realization open | @sec-coble-integral-affine-tuple |
 | Direct dlt and stable-model theorem | open | @sec-coble-dlt |
-| Exact Coble semifans | established at the four $0$-cusps of $\bD(T_\Co)/R_{\gent}$ by restriction, with the effective marking given by @thm:semifan-restriction (the $0$-cusps of $F_{\Co,2}$ sit over them, splitting open); no marking at the one $0$-cusp of $F^{\mathrm{un}}_\Co$ | @sec-direct-semifans, @sec-coble-pair-semifan |
-| Normalization of the Heegner KSBA closure | target theorem | @sec-heegner-target |
-| Target theorem B, clause by clause | clause 1 refuted for the memberwise chamber datum (@qst:chamber-subscript-image); clauses 2 to 6 and the canonical isomorphism at the head of the statement are separate questions | @sec-heegner-target |
+| Exact Coble semifans | established at the four $0$-cusps of $\bD(T_\Co)/R_{\gent}$ by restriction, with the effective marking given by @thm:semifan-restriction (the actual group is determined by @thm:gamma-co-is-the-stack-monodromy, and @thm:o2-positive-parabolic-families proves that no line orbit splits); no marking at the one $0$-cusp of $F^{\mathrm{un}}_\Co$ | @sec-direct-semifans, @sec-coble-pair-semifan |
+| Normalized arithmetic Heegner restriction | proved by @thm:coble-semitoroidal-normalized-closure and @cor:coble-polarized-semitoroidal-closures; direct stable-family identification and any comparison before normalization remain separate | @sec-heegner-target |
+| Target theorem B | its arithmetic group and normalization inputs are stated above; the geometric family, divisor, stable-limit and boundary comparisons remain the precisely scoped assertions of @prob:comparison-theorem | @sec-heegner-target |
 
 : Statements of the report and the sections that prove or state them. {#tbl-status-ledger}
 
@@ -204,16 +148,16 @@ The issue's acceptance is a list, and this section holds it in one place: each e
 | A20 1(a) | met | `computations/reports/coble_a20-owner-capabilities-run.txt`, lines 7 and 23: $T_\Co$ of determinant $-2048$ and signature $(2,9)$, and `discriminant_representation_is_surjective()` returning `True` |
 | A20 1(b) | met | the same transcript, lines 15 and 17--18: the typed isometry to $A_{T_\En}(-1)$, the twisted identity on all $1024$ classes, $1024$ distinct images |
 | A20 1 | decided at the Heegner/congruence reading; direct memberwise equality refuted | $\Gamma^{\mathrm{Hdg}}_{\Co,2}=\Gamma^\theta_\Co=\Gamma^{\mathrm{cong}}_{\Co,2}\intersect\Orth^+(T_\Co)$; generic direct equality and special-member strictness are @cor:four-groups-decided |
-| A20 2 | decided: reflected labels conjugate, chamber-inclusive equality refuted | @thm:reflected-pair-integral-gluing for the actual integral reflected pair and @qst:chamber-subscript-image for the missing restriction at $b_\star$; the exact Picard rank is irrelevant to this counterexample |
+| A20 2 | decided: reflected labels conjugate, chamber-inclusive equality refuted | @thm:reflected-pair-integral-gluing for the actual integral reflected pair and @thm:chamber-subscript-image for the missing restriction at $b_\star$; the exact Picard rank is irrelevant to this counterexample |
 | A20 3 | met | @thm:no-loop-carries-the-sign and @thm:sign-is-isotropy, with @thm:coble-block-sign-in-w for the word; the reduction to the block sign is @lem:sign-reduces-to-positive-plane |
 | #720 (D1) | met, decided false | @cor:d1-minus-two-half for the $(-2)$ half, @thm:d1-minus-four-half for the $(-4)$ half with @cor:d1-concrete-witness, and the record `computations/reports/coble_663-d1-level-orbits-run.txt` |
 | #720 (RI) | met, decided false | @prop:kernel-exceeds-short-roots; the surviving index is @qst:gamma-co-reflection-index |
 | #720 (REL) | met | the block sign and $-\id_{T_\Co}$ lie in $W(T_\Co)$ (@thm:coble-block-sign-in-w, with the $2$-adic computation @lem:coble-2adic-closure-short-roots the odd-local coinvariant record `computations/reports/coble_663-rel-odd-local-perfection-run.txt`, and the spin-lift record `computations/reports/coble_663-rel-spin-lifts-run.txt`), so the block-diagonal section exists (@cor:coble-rel-section); the reduction to the explicit $k\in\Gamma(4)$ (@lem:block-sign-reduces-to-gamma-four) is no longer needed |
 | #720 (INV) | met, decided false | @thm:chamber-subscript-is-a-condition; the part that holds is @lem:chamber-preserved-on-period |
-| #720 $G_3$ | generic direct equality; memberwise identification refuted | @cor:g3-g4-decided; the chamber obstruction is @qst:chamber-subscript-image |
+| #720 $G_3$ | generic direct equality; memberwise identification refuted | @cor:g3-g4-decided; the chamber obstruction is @thm:chamber-subscript-image |
 | #720 $G_4$ | strictly larger than $G_3$ | @cor:g3-g4-decided |
 
-The precise labelled extension question is decided by @thm:reflected-pair-integral-gluing and the full memberwise equality is refuted by @qst:chamber-subscript-image. Neither conclusion depends on the Picard rank of $b_\star$. (REL) holds by @thm:coble-block-sign-in-w and @cor:coble-rel-section.
+The precise labelled extension question is decided by @thm:reflected-pair-integral-gluing and the full memberwise equality is refuted by @thm:chamber-subscript-image. Neither conclusion depends on the Picard rank of $b_\star$. (REL) holds by @thm:coble-block-sign-in-w and @cor:coble-rel-section.
 
 ## Conclusion {#sec-conclusion}
 
@@ -225,7 +169,7 @@ On the resolution, the degree-$2$ class is a quasipolarization, $|-2K|$ consists
 \frac{1+\epsilon}{2}C+\epsilon R_{\wV}.
 \]
 
-The open problems are the labeled embedding rigidity, complete Vinberg chambers, algebraic realization of this tuple of integral-affine data, intrinsic relevance of walls, and the comparison between the autonomous compactification and the normalized Enriques Heegner closure; the equality of the labelled group with the geometric monodromy is no longer one of them, being @thm:sign-is-isotropy over the moduli stack and @thm:no-loop-carries-the-sign over the coarse space.
+The open problems are the labeled embedding rigidity, complete Vinberg chambers, algebraic realization of this tuple of integral-affine data, intrinsic relevance of walls, and the comparison between the autonomous compactification and the normalized Enriques Heegner closure; the universal integral monodromy of the specified one-node cover-tuple stack is the four-label group by the marked-family proof of @thm:B25. Its sign is realized by the scalar-twist family, and the integral system does not descend to the coarse space (@thm:no-loop-carries-the-sign). The auxiliary-to-intrinsic functor comparison remains @prob:cover-singular-equivalence.
 
 The autonomous strategy organizes these issues into direct Coble analogues of the AEGS theorem chain.
 The Heegner strategy organizes them into arithmetic normalization, universal-family, and no-further-coarsening statements.

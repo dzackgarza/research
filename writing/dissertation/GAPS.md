@@ -967,7 +967,13 @@ The book writes $\Gamma_{\mathrm{Co}}$ for the anti-invariant monodromy group of
   cusp group, i.e. the $\Gamma_k$ of the next paragraph, and differs from $\Gamma_{\En,2}$ only by
   the $e$.  $\Gamma_{2d}$ is the degree-$2d$ K3 group of the Scattone chapter, settled in an earlier
   entry as the stable orthogonal group $\widetilde O^+(T_{2d})$.  $\Gamma_\Co$ is the Heegner
-  chapter's monodromy group of the VHS on the universal family over the moduli stack of Coble surfaces, a subgroup of $\Orth(T_\Co)$, whose value on the labelled presentation is $\Gamma_\Co(B)$ (@def:gamma-co-groups(1), @def:coble-family-unpolarized); the subgroup of $\Orth(A_{T_\Co}, q)$ is where its discriminant image lies (@cor:gamma-co-lifting-criterion).  A bare $\Gamma$ belongs to the hypotheses of the cusp
+  chapter's monodromy group of the integral anti-invariant VHS of the universal K3 family over
+  the cover stack $\mathcal K^{\mathrm{an}}$ (@def:gamma-co-groups(1)); it equals
+  $\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy. The integral local system does not
+  descend to the surface stack $\mathcal C^{\mathrm{an}}$ (@prop:coble-cover-vhs-rigidification).
+  The chosen labelled presentation instead has the monodromy group $\Gamma_\Co(B)$ of its
+  pulled-back cover family (@def:coble-family-unpolarized(3)); its discriminant image is measured
+  in $\Orth(A_{T_\Co},q)$ by @def:discriminant-rep. A bare $\Gamma$ belongs to the hypotheses of the cusp
   correspondence and should not be read as any one of the four.
   The lemma numbers, reconciled against the version of record.  The retained e-print's source order
   and the published numbering disagree by one in Section 3: assembling the e-print's numbered

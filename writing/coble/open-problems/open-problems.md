@@ -1,5 +1,31 @@
 # Open problems and technical gaps {#sec-open-problems}
 
+## The objects and the main goals {#sec-coble-goals-and-dependencies}
+
+The surface family $\mathcal C$ of @def:coble-surface-family, the branch-pair family $\mathcal C^{\mathrm{br}}$ of @def:coble-branch-pair, and the double-cover family $\mathcal K$ of @def:coble-moduli-functor are the starting objects. The first two are equivalent by @prop:coble-relative-branch-equivalence. The third maps to them by a $\mu_2$-gerbe (@prop:coble-cover-root-gerbe). Thus a theorem about $\mathcal K$ is not, without a descent or rigidification argument, a theorem about the surface stack. Degree-two relative Picard classes define the variants $\mathcal C_2$ and $\mathcal K_2$ of @def:coble-family-degree-two. Ordinary ample polarized families $\mathcal C_d^{\mathrm{amp}}$ have the separate definition @def:coble-ample-family. Bare contracted polarized surfaces $\mathcal V_2$ and the resolution correspondence $\mathfrak{Res}_2$ are @def:coble-contracted-polarized-family and @def:coble-resolution-correspondence. An actual line bundle, a plane presentation, a lattice marking, and a contracted stable pair are further data with their own forgetful or contraction maps.
+
+The main objectives remain the autonomous compactification of Coble surfaces and its comparison with the Enriques Heegner construction (@prob:autonomous-theorem, @prob:comparison-theorem). The numerical degree-two, plane-presentation, and unpolarized objectives must each retain their specified objects. In particular, @qst:coble-unpolarized-compactification is not answered by a compactification after choosing a polarization.
+
+| Required result | Mathematical input and question | Owning issues |
+|:---|:---|:---|
+| Relative moduli and comparisons | The specified surface and cover stacks are algebraic, Deligne--Mumford, smooth of dimension nine and of finite type over $\CC$ (@rmk:coble-moduli-functor-five-clauses). Determine the relative branch condition inside the functor with the same geometric fibres, its deformation description and the remaining comparison maps. | research#797, #820, #841 |
+| Geometric meaning of the period quotients | Compare the actual direct, resolved, contracted and polarized functors, their inertia and period maps. Universal cover monodromy, arithmetic stabilizers and automorphisms of one fibre have distinct definitions. | research#665, #666, #663, #842, #693 |
+| Integral cusps and their chambers | For the specified arithmetic group, determine line, plane and flag orbits; then determine the image of each integral cusp stabilizer and prove completeness of its chamber. | research#789, #658, #781, #768 |
+| Integral-affine realization | Use those cusp lattices and the chosen divisor to construct the decorated sphere, its singularities, Symington surgeries, collisions, involution and compatible triangulation. | research#785, #655 |
+| Equivariant degenerations and stable limits | Realize the affine data by Kulikov and divisor models; extend the action, form the dlt quotient, determine the stable contraction, and classify and realize all component pairs. Repair the quotient and boundary hypotheses of @qst:abcde-two-covers before using that component classification. | research#875, #669, #740 |
+| Compactification and boundary comparison | Use the geometric limits to prove constancy on the proposed regions, the required boundary identifications, and the direct KSBA comparison. State normalization and descent separately. | research#650, #671 |
+
+The order records mathematical prerequisites. The known arithmetic Heegner normalization (@thm:coble-semitoroidal-normalized-closure), the universal cover-monodromy calculation (@thm:gamma-co-is-the-stack-monodromy), and the cover gerbe below are inputs. They do not supply the missing family equivalences or the direct stable-limit theorem. The decorated-root separation questions (@qst:cusp-five-stable-pairs; research#759, #760) require actual stable limits; they are not prerequisites of the already proved arithmetic normalization. The unrestricted common-cusp equivalence of #760 and the comparison with the other data fixed in #759 are separate obligations. The additional resolved-versus-contracted closure comparison (@qst:coble-resolved-contracted-ksba-comparison; research#650, #671) includes its boundary morphisms, common stable reductions, graph, exceptional loci and conductor. Finite-order discriminant lifting (@qst:coble-exact-order-discriminant-lifts; research#860) has its own finite-action objective and supplies no prerequisite to this chain without a further theorem.
+
+The [literature tree](#sec-coble-annotated-bibliography) starts at AEGS and follows the inputs used at each step. The geometric construction is the integral-affine, Kulikov, dlt and stable-contraction construction of [@AEGS25, §§4--7], with its upstream hypotheses checked for the Coble data.
+
+::: {.question #qst:coble-unpolarized-compactification title="A compactification of the unpolarized Coble moduli problem"}
+
+For the coarse moduli space of $\mathcal C$, construct a compactification with a precise moduli interpretation and determine all Type II and Type III boundary strata. If the construction uses stable pairs, specify a functorial divisor or other intrinsic stability datum, its behaviour in families, and the relation to the degree-two and plane-presentation compactifications. If it proceeds by forgetting added data from one of those compactifications, construct the forgetting morphism, determine its fibres and boundary identifications, and prove that its target compactifies the original unpolarized space.
+
+The obstruction to a canonical big divisor in @sec-coble-polarizing-divisors does not prohibit moduli of polarized surfaces: such an object retains a chosen polarization, and its automorphisms are those preserving it. It obstructs the particular attempt to assign that divisor canonically to every unpolarized surface. A coarse semitoroidal compactification alone does not answer the stable-moduli part of this question. This is the unpolarized objective of research#671.
+:::
+
 ::: {.question #qst:inverse-period-realization title="Inverse period realization"}
 
 Given an orthogonal period domain $\bD(L)$ and an arithmetic subgroup
@@ -14,14 +40,59 @@ K3 period space (@lem:fen2_normalization) give a concrete instance of
 this inverse question from the archived Enriques meeting notes.
 :::
 
+::: {.proposition #prop:coble-cover-root-gerbe title="The Coble-cover gerbe over families of branch pairs"}
+
+Work over locally Noetherian complex schemes. Let $(f:S\to B,C)$ be a branch-pair family of @def:coble-branch-pair. Consider the cover groupoid of @def:coble-moduli-functor over this pair. Over $(S,C)$ the category of double covers with this branch divisor and the deck involution is the category of square roots of the line bundle
+$$
+J=f_*(\omega_{S/B}^{\otimes2}(C))
+$$
+on $B$. In particular the forgetful map to the pair stack is a $\mu_2$-gerbe, not an equivalence of stacks. Its rigidification by the deck subgroup is the pair stack.
+:::
+
+::: {.proof}
+
+The line bundle $\omega_{S/B}^{\otimes2}(C)$ is trivial on every geometric fibre. For a rational surface the higher cohomology of the structure sheaf vanishes. Proper flat cohomology and base change consequently make $J$ an invertible sheaf compatible with base change, and evaluation $f^*J\to\omega_{S/B}^{\otimes2}(C)$ is an isomorphism, checked on fibres. The same argument gives $f_*\OO_S=\OO_B$ universally. These are the fibrewise-trivial line bundle and base-change arguments used in @lem:enriques-partial-compactification-stack and @prop:coble-cover-fppf-stackification.
+
+A double cover branched at $C$ is specified by a line bundle $L$ with an isomorphism $L^{\otimes2}\cong\OO_S(C)$: its algebra is $\OO_S\oplus L^{-1}$ with multiplication given by the canonical section of $\OO_S(C)$. On the geometric fibres of the Coble family $L_b\cong\omega_{S_b}^{-1}$, by torsion-freeness of the Picard group of the rational surface. Applying the same evaluation argument to $L\otimes\omega_{S/B}$ gives $L=\omega_{S/B}^{-1}\otimes f^*M$ for an invertible sheaf $M$ on $B$. The square-root isomorphism is equivalent to $M^{\otimes2}\cong J$, since pullback is fully faithful on line bundles by $f_*\OO_S=\OO_B$. The equivalence respects arrows and arbitrary base change in the stated category. Square roots exist locally in the étale topology and their relative automorphisms are precisely multiplication by $\mu_2$; these are the deck automorphisms. Every isomorphism of branch pairs lifts étale locally because the corresponding square roots are locally isomorphic, and any two such lifts differ by a unique deck transformation. Thus after quotienting the isomorphism sheaves by the central deck subgroup, the resulting functor is fully faithful and locally essentially surjective. Stackification gives the branch-pair stack; this is the rigidification by that subgroup.
+:::
+
+::: {.question #qst:coble-relative-branch-locus title="The moduli of surfaces underlying the cover gerbe"}
+
+Let $\mathcal C^{\mathrm{fib}}(B)$ be the groupoid of smooth proper finitely presented families of algebraic spaces over a locally Noetherian complex scheme $B$ whose projective rational geometric fibres satisfy the same one-boundary conditions as @def:coble-surface-family: $\abs{-K_{S_b}}=\emptyset$ and $\abs{-2K_{S_b}}=\{C_b\}$ for a smooth connected curve $C_b$. Impose no relative anti-bicanonical base-change condition; arrows are isomorphisms of families and pullback is Cartesian base change. Determine the essential image of $\mathcal C\to\mathcal C^{\mathrm{fib}}$, including over nonreduced bases, and give its deformation-theoretic and algebraic description. The equivalence $\mathcal C^{\mathrm{br}}\simeq\mathcal C$ is already @prop:coble-relative-branch-equivalence; the unresolved comparison concerns the larger fibrewise functor, not that equivalence. In particular, compute the condition that a first-order deformation preserve the anti-bicanonical section. The logarithmic tangent calculation in research#820 and the separate cover-descent obstruction @prop:coble-fppf-original-cover-descent-fails must be interpreted on their specified functors. This comparison supplies part of the actual surface-moduli foundation of research#797 and @prob:cover-singular-equivalence.
+:::
+
+::: {.question #qst:coble-ample-quasipolarized-comparison title="Ample polarizations, degree-two quasi-polarizations, and forgetting the class"}
+
+For each $d>0$, determine the essential images and fibres of
+$$
+\mathcal C_d^{\mathrm{amp}}\longrightarrow\mathcal C,
+\qquad
+\mathcal C_d^{\mathrm{amp}}\longrightarrow(\mathcal C^{\mathrm{fib}})_d^{\mathrm{amp}},
+$$
+and the obstruction to a global line-bundle representative on the loci used in the constructions. Use the fixed functors of @def:coble-ample-family, including their isomorphism sheaves. The relation with the contraction-oriented degree-two problem is the correspondence
+$$
+\mathcal C_d^{\mathrm{amp}}\times_{\mathcal C}\mathcal C_2,
+$$
+which retains both classes. Determine the images and fibres of its projections and their effect on automorphisms. The quasi-polarization itself cannot be the ample class by @prop:coble-relative-picard-cohomology(3); no canonical conversion between them is assumed. Establish any passage between the associated compactifications used in @qst:coble-unpolarized-compactification, including the forgetting morphisms and their boundary fibres. These are comparison obligations of research#797, not a new requirement that all automorphisms of the unpolarized surface preserve a chosen ample class.
+:::
+
+::: {.question #qst:coble-relative-degree-two-polarization title="Relative Picard classes, line bundles, and the contraction"}
+
+For $\mathcal C_2$ of @def:coble-family-degree-two, determine when the given relative Picard class is represented by a line bundle on the total space and when that class descends to a Cartier or $\mathbb Q$-Cartier class on the relative contraction of the branch curve. The scalar gerbe and its obstruction are specified in @prop:coble-relative-picard-cohomology; compute their vanishing and the required base changes on the actual loci used by the projective and stable-pair constructions. Prove relative semiampleness where needed, characterize the additional contracted curves, and compare the line-bundle, relative-class and contracted-polarization moduli functors with their inertia.
+
+The Cartier-class target is the independently defined $\mathcal V_2$ of @def:coble-contracted-polarized-family, compared by $\mathfrak{Res}_2$ of @def:coble-resolution-correspondence. Determine which classes and families occur in that correspondence, including additional Du Val contractions, rather than assuming the one-node locus exhausts the target. If a construction supplies only a $\mathbb Q$-Cartier divisor or a reflexive sheaf instead of a relative Picard section, specify that distinct datum, its Cartier multiple and its family/base-change conditions before asserting a map to $\mathcal V_2$. The auxiliary involution and stable boundary are separately compared in @prob:cover-singular-equivalence (research#666).
+
+The orthogonality condition is a choice of this contraction-oriented degree-two problem, not a definition of polarization for all rational surfaces. The projection formula forces a pulled-back Cartier class to have degree zero on the contracted branch curve. The square-two class on the surface pulls back to square four on its K3 cover (@prop:coble-polarization-degrees); the plane presentation gives a different polarization. These family and contraction questions belong to research#797 and #666. They do not re-open the cover-monodromy calculation.
+:::
+
 ## Lattice-theoretic gaps
 
-::: {.remark title="The embedding matrices of the chain"}
+::: {.remark #rmk:the-embedding-matrices-of-the-chain title="The embedding matrices of the chain"}
 
 The matrices of the chain $T_\Co\injects\ten\injects\tdp\injects\lkt$, in the standard basis of the marking of @thm:theta-co-coordinates, are @thm:chain-matrices: the four bases, the three block inclusion matrices, their primitivity, and the identification of the first step with $\eta$ and of the composite with the display of @lem:sequence_of_embeddings. What that theorem does not give is the equations of the sextic $C$ and of its double plane, which is @thm:coble-explicit-sextic; a basis of $H^2$ determines no equation, so the two questions were never one.
 :::
 
-::: {.remark title="The folding conjecture for $\theta_\Co$, resolved"}
+::: {.remark #rmk:the-folding-conjecture-for-theta-co-resolved title="The folding conjecture for $\theta_\Co$, resolved"}
 
 The entry that stood here, whose wording this note quotes, conjectured two things about $\theta_\Co$: that it induces the "horizontal folding" of the $(18,0,0)_1$ Coxeter--Vinberg diagram (@def:coxeter-vinberg-diagram) in the sense of @def:folded-root, and that it exchanges the polarization classes $h_\En$ and $h_\Co$. The first phrase is no standard term -- a folding of a Coxeter diagram is folding by a diagram automorphism, whose folded roots are the orbit sums of @def:folded-root [@Bou08, Ch. 6 §4] -- and the second has no content, the two classes being one. Both are decided by @thm:diagram-roots-coordinates, and this note stays here because the second cannot be stated that way.
 
@@ -44,6 +115,11 @@ Which of the $527$ $0$-cusps of the stable quotient $\bD(T_\Co)/\widetilde\Orth^
 3. **Met, as a sufficient condition satisfied.** Does $\rho_{T_\Co}$ admit a section $\sigma\colon P\too\Gamma^{\mathrm{cong}}_{\Co,2}$ whose image normalizes $W(T_\Co)$ and is a homomorphism modulo $W(T_\Co)$, that is, with $\sigma(p)w\sigma(p)^{-1}\in W(T_\Co)$ and $\sigma(p)\sigma(q)\sigma(pq)^{-1}\in W(T_\Co)$ for all $p,q\in P$ and $w\in W(T_\Co)$? The candidate of this item works. $H_0=\langle\tau\rangle\times W(E_8)\subseteq\Orth(T_\Co)$ — $\tau$ the swap of the two isotropic generators of the $U(2)$ summand and $W(E_8)$ acting on $E_8(2)$ — maps onto $P$: the mod-$2$ image of $W(E_8)$ on $E_8/2E_8$ has order $348\,364\,800=\abs{\Orth(q_{E_8(2)})}$ with kernel of order $2$, so $\abs{\rho(H_0)} = 2\cdot 348\,364\,800 = \abs P$ (`computations/reports/coble_rel_block_diagonal_section-run.txt`). Its kernel is $H_0\intersect\ker\rho_{T_\Co} = \langle-1\rangle$, the block-diagonal $-1$ on $E_8(2)$, and that element is $\delta_{E_8}$, which lies in $W(T_\Co)$ (@thm:coble-block-sign-in-w). Hence $H_0\subseteq\Gamma^{\mathrm{cong}}_{\Co,2}$, and any section $\sigma\colon P\to H_0$ of $\rho_{T_\Co}|_{H_0}$ satisfies $\sigma(p)\sigma(q)\sigma(pq)^{-1}\in H_0\intersect\ker\rho_{T_\Co}\subseteq W(T_\Co)$ (@cor:coble-rel-section); the normalization clause costs nothing, $W(T_\Co)$ being normal in $\Orth(T_\Co)$ because $gs_rg^{-1}=s_{gr}$. This is a sufficient condition and not an equivalence, a section outside $H_0$ not being covered by the argument. It is a strengthening of the item as this page carried it: the membership query that the item named as missing is answered by @thm:coble-block-sign-in-w, and the level-two shadow that was computed for it (@prop:level-two-shadow-consistent-with-both-answers, `computations/reports/coble_663-rel-level2-shadow-run.txt`) is consistent with the now-proved answer. What the item does not answer is item 2, the index of $W(T_\Co)$ in $\widetilde\Orth^+(T_\Co)$: its finiteness is proved and its value is open (@qst:gamma-co-reflection-index).
 
 What this question asked about the two gluings — whether $\gamma$ or $\gamma_\Co$ is block-compatible — is decided affirmatively for both, on the marked embeddings: @prop:coble-block-compatibility, and with it @cor:gamma-hdg-is-congruence.
+:::
+
+::: {.question #qst:enriques-level-two-generators title="Explicit generators of the Enriques cusp congruence kernel"}
+
+For $M=U\perp E_8$ with $E_8$ negative definite, determine an explicit, small generating family of $\ker(\Orth(M)\to\Orth(q_{M(2)}))$. Scaling the pairing by two leaves the integral isometry group unchanged and the finite discriminant action of $M(2)$ is its reduction on $M/2M$ with the quadratic form $x\mapsto x^2/2\pmod{2\ZZ}$. A finite generating family of the ambient group together with coset representatives for the finite image supplies a generating family of the kernel by the Reidemeister--Schreier theorem; the problem is to find an explicit useful family and prove generation for this particular lattice, rather than merely produce some elements of the kernel. This can be used in constructive Enriques parabolic and orbit algorithms (research#782). The integral Coble cusp classification does not require this separate generating-set result unless a further theorem identifies such a use.
 :::
 
 ::: {.question #qst:distinguished-elliptic-fibration title="Open problem: the elliptic fibration distinguished by the Coble structure"}
@@ -147,7 +223,7 @@ and, in his coordinates $(x,y,z)=(A_1,A_2,A_0)$, parametrizes it by
 $$
 [u:v]\longmapsto[-v^6+3u^5v:\;u^6+3uv^5:\;-5u^3v^3]
 $$
-[@zotero-item-31353, §7, pp. 13--14]. The three forms have no common zero. The ten nodes already account for the total defect $\delta=10$ in the genus formula used to prove @lem:rational_sextic_ten_nodes, so they are the curve's only singularities. The Winger curve therefore belongs to $U$ and to $\Sigma_{10A_1}$. Every other member of $U$ likewise has exactly ten nodes by the same genus count. Since $\mathbb G$ is irreducible, the nonempty open set $U$ is dense in $B$.
+[@Dol17a, §7, pp. 13--14]. The three forms have no common zero. The ten nodes already account for the total defect $\delta=10$ in the genus formula used to prove @lem:rational_sextic_ten_nodes, so they are the curve's only singularities. The Winger curve therefore belongs to $U$ and to $\Sigma_{10A_1}$. Every other member of $U$ likewise has exactly ten nodes by the same genus count. Since $\mathbb G$ is irreducible, the nonempty open set $U$ is dense in $B$.
 
 **Step 3: a triple smooth conic is in the closure.** The base-point-free net
 $$
@@ -182,13 +258,13 @@ In particular the **double smooth cubic is excluded**, rather than assigned to e
 
 **(2) Is the Looijenga semifan the Coxeter semifan of a reflection group? Yes.** @thm:coble-looijenga-coxeter identifies every hyperplane as a pure root. At each $0$-cusp, only roots orthogonal to the cusp line contribute; their boundary traces are primitive $(-2)$-roots and are exactly the mirrors of the reflection group they generate. The induced semifan is therefore Coxeter. This reflection group has only $(-2)$-mirrors; the full $W^{(2,4)}$-Coxeter semifan of @thm:coble-coxeter-semifan additionally has $(-4)$-mirrors.
 
-**(3) Does the Looijenga semifan refine or coarsen the KSBA semifan, or are they incomparable? Open.** The Coble KSBA semifan to which this comparison applies has not been formed: it is a theorem at the four $0$-cusps of $\bD(T_\Co)/R_{\gent}$, with the effective marking under restriction (@thm:coble-pair-semifan) --- the $0$-cusps of $F_{\Co,2}$ sit over them, and whether one of the four splits is open --- and it is not formed at the one $0$-cusp of $F^{\mathrm{un}}_\Co$, where @thm:coble-coxeter-semifan leaves the generalized semifan unformed and @warn:coble-marking records the missing dictionary from the nine simple roots to curves on the Coble surface; the quotient $\Gamma_{10A_1}\backslash\bD(T_\Co)$ of this question is neither of the two. A comparison requires the universal stable pair, the relevance marking of the roots, and the resulting cones of combinatorial constancy; the nonemptiness of $\mch^{*}_{10A_1}$ supplies none of these data. The arithmetic layer of the relevance marking is supplied by @thm:coble-cusp-admissibility: it decides, at every cusp of $\fentwo$, which roots of the folded diagrams are traces of the Coble root, and which cusps and incidences carry that marking. No refinement, coarsening, or incomparability is asserted.
+**(3) Does the Looijenga semifan refine or coarsen the KSBA semifan, or are they incomparable? Open.** The Coble KSBA semifan to which this comparison applies has not been formed: it is a theorem at the four $0$-cusps of $\bD(T_\Co)/R_{\gent}$, with the effective marking under restriction (@thm:coble-pair-semifan) --- the actual monodromy group is determined by @thm:gamma-co-is-the-stack-monodromy, and @thm:o2-positive-parabolic-families proves that these four $0$-cusps do not split --- and it is not formed at the one $0$-cusp of $F^{\mathrm{un}}_\Co$, where @thm:coble-coxeter-semifan leaves the generalized semifan unformed and @warn:coble-marking records the missing dictionary from the nine simple roots to curves on the Coble surface; the quotient $\Gamma_{10A_1}\backslash\bD(T_\Co)$ of this question is neither of the two. A comparison requires the universal stable pair, the relevance marking of the roots, and the resulting cones of combinatorial constancy; the nonemptiness of $\mch^{*}_{10A_1}$ supplies none of these data. The arithmetic layer of the relevance marking is supplied by @thm:coble-cusp-admissibility: it decides, at every cusp of $\fentwo$, which roots of the folded diagrams are traces of the Coble root, and which cusps and incidences carry that marking. No refinement, coarsening, or incomparability is asserted.
 :::
 
 ::: {.proof}
 **The image-cycle criterion.** Put $M=\overline M_{0,0}(\PP^2,6)$ and write $\Phi(\mu)=\mu_*[D]$ for the image cycle of a stable map $\mu:D\to\PP^2$, with multiplicities retained. Chen--Coskun's theorem [@CC11, Thm. 1.4, p. 4; proof pp. 9--10] makes this a morphism to $\operatorname{Chow}_{6,0,2}$. Fulton--Pandharipande [@FulPan97, §0.4, Thms. 1, 2 and 3, pp. 6--7, 11--12] show that $M$ is irreducible and that its smooth-domain locus is dense.
 
-Let $U\subset M$ consist of birational maps from $\PP^1$ whose images have only ordinary nodes. Transversality makes this condition open: a node has two regular identification equations at its preimage pair, compactness excludes new identifications away from those pairs and the diagonal, and the immersion condition is open. Dolgachev's Winger parametrization ([@zotero-item-31353, §7, pp. 13--14]) supplies a point of $U$, so $U$ is dense in $M$. Normalization gives $\Phi(U)=\Sigma_{10A_1}$: the image is an irreducible rational sextic, whose total $\delta$-invariant is $10$, and therefore has exactly ten $A_1$ singularities. Hence continuity and properness of $M$ give
+Let $U\subset M$ consist of birational maps from $\PP^1$ whose images have only ordinary nodes. Transversality makes this condition open: a node has two regular identification equations at its preimage pair, compactness excludes new identifications away from those pairs and the diagonal, and the immersion condition is open. Dolgachev's Winger parametrization ([@Dol17a, §7, pp. 13--14]) supplies a point of $U$, so $U$ is dense in $M$. Normalization gives $\Phi(U)=\Sigma_{10A_1}$: the image is an irreducible rational sextic, whose total $\delta$-invariant is $10$, and therefore has exactly ten $A_1$ singularities. Hence continuity and properness of $M$ give
 $$
 \Phi(M)=\overline{\Sigma}_{10A_1}.
 $$
@@ -250,18 +326,24 @@ so $(a,\bar r)(y,\bar r)\geq0$, and $(a,\bar r)>0$ gives $(y,\bar r)\geq0$: the 
 
 ::: {#qst:coble-dlt-models-pot-geometry .question title="Open problem: Coble-specific dlt models and pot geometry"}
 
-- **Coble pot geometry.** Construct the stable pair $(\mcv, \mcd)$ whose pot component is a rational Coble surface carrying a $\tfrac14(1,1)$ cyclic quotient singularity corresponding to the nodes of the rational sextic $C$, the singularity of @prop:coble-quarter-singularity (cf. @def:dlt-involution-pair and @def:coble-divisor-model).
+Fix the intended direct Coble stable-pair problem, including its relative divisor, and construct its pot components and stalk assemblies through the divisor models of @def:coble-divisor-model and the quotient construction of @prob:dlt-quotient.
 
-- **Stalk assembly.** Describe the transition of the stalk assembly and the integral-affine configuration as the Enriques surface log-collapses onto the discriminant divisor $\Delta$, where the K3 cover becomes nodal.
+- **Pot component and its contraction.** Specify the resolved component pair, its boundary and conductor, the regular involution on its covering component, and the contracted quotient pair. When a component is proposed to be a singular Coble quotient (@def:singular-coble), identify its resolved Coble surface (@def:resolved-coble), the curve contracted, and the resulting $\frac14(1,1)$ singularity by the local model of @prop:coble-quarter-singularity. Determine the induced polarization and stable boundary, and prove that the proposed component occurs in the actual degeneration. The resolved surface and its singular contraction are separate objects.
+
+- **Stalk assembly and Heegner specialization.** Construct the comparison between the Enriques degeneration specializing to the specified Heegner locus and the direct Coble degeneration. Track the integral-affine configuration, component pairs, double curves, conductor gluing, fixed divisors and exceptional root through the specialization, equivariant modification and stable contraction. Prove the required compatibility in @prob:algebraic-extension, @prob:dlt-quotient and @prob:stable-proj, and identify every resulting component and gluing in @prob:component-classification.
 :::
 
-::: {#qst:coble-monodromy-stable-models .question title="Open problem: monodromy invariants and stable models $B(\lambda)$"}
+::: {#qst:coble-monodromy-stable-models .question title="Open problem: monodromy invariants, polarization data and stable models"}
 
-Stable limits of Coble surfaces arise as $S_2$-quotients of nodal K3 surfaces, parameterized by a monodromy invariant $\ell \in \check{\mch}$ through the construction $B(\lambda)$ of [@AEGS25, Thm. 4.4].
+Fix the intended Coble family functor, its relative Picard class $h_S$, and the divisor defining its stable-pair problem. For a degeneration in that functor, distinguish $h_S$ and its pullback to the K3 cover from the marked cusp monodromy invariant $\lambda$. The latter belongs to the cusp lattice and varies with the degeneration. Component periods and gluing data are further inputs, as in @sec-ias-monodromy-volume and @thm:ia-data-verdict.
 
-- Determine the map from the Coble polarization to the discretization $\ell$ on the dual complex. The surgery sizes are the pairings $\ell_i = h\cdot\alpha_i$ against the roots $\alpha_i$ of the Coxeter diagram of the chosen cusp; which of the classes $h_\Co\in K_S^{\perp\Pic(S)}$ and $\tilde h_\Co\in S_\Co$ of @def:coble-polarization-classes is $h$?
+- For each direct Coble cusp, determine the admissible monodromy invariants and the mirror-lattice identification used to construct the corresponding toric model and Symington polytope. In the specified AEGS normalization, the root-pairing coordinates are $\ell_i=\lambda\cdot\alpha_i$ [@AEGS25, §4.2]. Derive the actual polygon lengths, surgery sizes, divisibility conditions and collision data from that construction; do not identify $\lambda$ with $h_S$ or its pullback without a specified lattice comparison.
 
-- Verify the slc stability of the resulting stable pair $(Z, \eps C)$ for specific surgery vectors $\ell$.
+- Determine how the chosen polarization and stable divisor are represented by the integral-affine divisor $R_{\mathrm{IA}}$ of @def:integral-affine-divisor, including its component line bundles $L_i$ and edge weights. Specify the additional toric, triangulation, period and gluing choices required to realize these data in a divisor model.
+
+- Realize the admissible data by actual equivariant Kulikov and divisor models, form the Coble dlt quotient, and determine the stable contraction. Prove slc stability, identify its component pairs and conductor gluings, and prove completeness of the claimed stable-limit classification (@prob:affine-realization, @prob:algebraic-extension, @prob:dlt-quotient, @prob:stable-proj).
+
+- Identify the regions of constant stable combinatorial type with the proposed semifan and compare the corresponding KSBA strata (@prob:direct-semifan, @prob:restricted-semifan). Retain the component and gluing moduli within each stratum; a monodromy invariant or a combinatorial type alone does not specify the isomorphism class of the stable pair (@thm:ia-data-verdict).
 :::
 
 ## Foundational equations and computational verification
@@ -276,7 +358,7 @@ is the irreducible plane sextic
 $$
 F = 27x^5z+5x^3y^3+150x^2y^2z^2-120xyz^4+27y^5z+32z^6,
 $$
-which is the member at $(\lambda:\mu)=(27:5)$ of the pencil $\mu(xy+z^2)^3+\lambda z(x^5+y^5+z^5+5x^2y^2z-5xyz^3)$ of [@zotero-item-31353, §7, pp. 13--14], read with $z^5$ appearing once in the quintic factor; $\varphi$ is birational onto it.
+which is the member at $(\lambda:\mu)=(27:5)$ of the pencil $\mu(xy+z^2)^3+\lambda z(x^5+y^5+z^5+5x^2y^2z-5xyz^3)$ of [@Dol17a, §7, pp. 13--14], read with $z^5$ appearing once in the quintic factor; $\varphi$ is birational onto it.
 
 The sextic has exactly ten singular points, all ordinary nodes. They lie in the chart $z = 1$; their $y$-coordinates are the roots of
 $$

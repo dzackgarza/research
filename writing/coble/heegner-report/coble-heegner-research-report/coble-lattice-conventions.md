@@ -111,7 +111,7 @@ so $y = I_\Co y$ forces $2y_T = -(y_T\cdot\alpha)\alpha$. Writing $y_T = q\alpha
 $$L_{K3}^{I_\Co = 1} = S_\En\oplus\bZ\alpha,$$
 and the $(-1)$-eigenspace is $T_\Co$ by the same computation with the sign reversed.
 
-*The type.* The summands $S_\En\cong U(2)\oplus E_8(2)$ and $\bZ\alpha\cong\langle-2\rangle$ are orthogonal, so the invariant lattice is $U(2)\oplus E_8(2)\oplus\langle-2\rangle$, of signature (@def:signature) $(1,\ 1+8+1) = (1,10)$ (summing to the rank $11$), determinant $(-2)\det S_\En = 2048$ and discriminant group $(\bZ/2)^{11}$: the even (@def:form-axioms) $2$-elementary lattice $I_{1,10}(2)$. The invariant lattice and $T_\Co$ are mutually orthogonal complements in $\lkt$ of ranks $11+11 = 22$, and $S_\Co\oplus T_\Co$ has index $2^{11}$ there.
+*The type.* The summands $S_\En\cong U(2)\oplus E_8(2)$ and $\bZ\alpha\cong\langle-2\rangle$ are orthogonal, so the invariant lattice is $U(2)\oplus E_8(2)\oplus\langle-2\rangle$, of signature (@def:signature) $(1,\ 1+8+1) = (1,10)$ (summing to the rank $11$), determinant $(-2)\det S_\En = 2048$ and discriminant group $(\bZ/2)^{11}$: the even (@def:even-lattice) $2$-elementary lattice $I_{1,10}(2)$. The invariant lattice and $T_\Co$ are mutually orthogonal complements in $\lkt$ of ranks $11+11 = 22$, and $S_\Co\oplus T_\Co$ has index $2^{11}$ there.
 
 :::
 
@@ -178,7 +178,7 @@ The problem above is **false as stated**, and it fails in two independent ways, 
 On the one-node locus the labels, the degree-$4$ class and the root are conjugate (@thm:a21-labels), and the chamber clause nevertheless fails: @thm:chamber-clause-fails exhibits two one-node members whose tuples satisfy all five conditions above and whose labels are conjugate, but which no isometry carrying the labels carries one chamber onto the other.
 Independently of any chamber, @prop:node-count-invariant shows that one-node and two-node members of the construction both occur and that no isometry of $\lkt$ carries the tuple of one to the tuple of the other, since the invariant lattice of $I_{\mathrm{dP}}$ has rank $k+2$; so the blanket quantifier over tuples of the construction fails at the one-node/two-node boundary before the chamber is reached.
 
-For the Coble-to-Enriques instance of A20 item 2, @prop:coble-enriques-ambient-isometry constructs the isometry in the abstract AEGS marking. @thm:reflected-pair-integral-gluing additionally proves that the actual one-node geometric involutions, specified polarization and effective root match the reflected AEGS labels in the entire integral K3 lattice. The uniform chamber-inclusive comparison is nevertheless false: at the explicit split-fibre member the restriction image of its chamber stabilizer is strictly smaller than the Heegner image (@qst:chamber-subscript-image), not merely a smaller ambient centralizer.
+For the Coble-to-Enriques instance of A20 item 2, @prop:coble-enriques-ambient-isometry constructs the isometry in the abstract AEGS marking. @thm:reflected-pair-integral-gluing additionally proves that the actual one-node geometric involutions, specified polarization and effective root match the reflected AEGS labels in the entire integral K3 lattice. The uniform chamber-inclusive comparison is nevertheless false: at the explicit split-fibre member the restriction image of its chamber stabilizer is strictly smaller than the Heegner image (@thm:chamber-subscript-image), not merely a smaller ambient centralizer.
 
 ::: {.lemma #lem:one-node-picard-rank title="the invariant lattices of a one-node member"}
 Let $b$ be a one-node member of @prop:one-node-family.
@@ -267,7 +267,7 @@ Hence the chamber clause of @prob:coble-rigidity is false, and that problem with
 
 ::: {.proof}
 *The chamber, in the corpus's definition.*
-By @def:coble-polarization-classes, part 3, the chamber of a member is the component of $\mathcal C_b\setminus\bigcup_{\delta\in\Delta_b}\delta^\perp$ containing the ample cone, inside $\Pic(\widehat X_b)\tensor\RR$, where $\Delta_b$ is the set of effective classes of square $-2$.
+By @def:coble-kahler-chamber, the chamber of a member is the component of $\mathcal C_b\setminus\bigcup_{\delta\in\Delta_b}\delta^\perp$ containing the ample cone, inside $\Pic(\widehat X_b)\tensor\RR$, where $\Delta_b$ is the set of effective classes of square $-2$.
 So $\mathfrak c_b$ is open in $\Pic(\widehat X_b)\tensor\RR$ and every facet (@def:facet-maximal-face) of it lies in $\delta^\perp$ for some $\delta\in\Delta_b$, with normal $\pm\delta$: two primitive classes defining the same hyperplane are proportional.
 An isometry $\gamma$ with $\gamma\mathfrak c_{b_0}=\mathfrak c_{b_\star}$ therefore has $\gamma(\Pic(\widehat X_{b_0})\tensor\RR)=\Pic(\widehat X_{b_\star})\tensor\RR$, a chamber being open in its own linear span.
 
@@ -302,9 +302,9 @@ Thus $\nu(b_0)=0\ne4=\nu(b_\star)$, and no isometry with the stated properties e
 The two members and the two counts are checked by `computations/reports/coble_a21_chamber_fails.py`, whose transcript `computations/reports/coble_a21_chamber_fails-run.txt` prints the Gröbner bases, the two discriminants with the degrees and squarefreeness of their squarefree parts, the restrictions $f_\star(\pm1,y)$, the fibre at infinity and the within-fibre class count on both fibre types.
 :::
 
-::: {.remark title="the reading under which the fourth bullet is a theorem, and why it is not the one in force"}
+::: {.remark #rmk:the-reading-under-which-the-fourth-bullet-is-a-theorem-and-why-it-is-not-the-one-in-force title="the reading under which the fourth bullet is a theorem, and why it is not the one in force"}
 If the fourth bullet is read as asking only for a chamber of the arrangement cut by the labels' *own* lattice $\generators{e_b,f_b,\alpha_b}$, then the chamber is a function of $H$ and $\alpha$ and is transported by every label-preserving isometry, so the clause holds — and constrains no member beyond what the second and third bullets already say.
-That is not the reading of @def:coble-polarization-classes, part 3, which cuts the chamber by the member's own effective classes and is what "the chamber in which $\alpha$ is effective and $H$ is nef and big" refers to; under it the clause is false, by the theorem above.
+That is not the reading of @def:coble-kahler-chamber, which cuts the chamber by the member's own effective classes and is what "the chamber in which $\alpha$ is effective and $H$ is nef and big" refers to; under it the clause is false, by the theorem above.
 The theorem is therefore a refutation of @prob:coble-rigidity and not a weakening of it: the labels are conjugate, and what fails is the chamber.
 :::
 
@@ -334,7 +334,7 @@ $$\bigl(r_{++},r_{+-},r_{-+},r_{--}\bigr)(I_{\Co,b},I_{\mathrm{dP},b}) = (3,8,0,
 The multisets $\{10,1,0,11\}$ and $\{3,8,0,11\}$ differ.
 :::
 
-::: {.proposition #qst:reflected-pair-conjugacy title="The reflected pair is integrally conjugate, including the effective root"}
+::: {.proposition #prop:reflected-pair-conjugacy title="The reflected pair is integrally conjugate, including the effective root"}
 Let $I_{\mathrm{dP}}$ and $I_\En$ be the AEGS involutions [@AEGS25, Def. 2.3, p. 586]. For every one-node member $b$ there is $g\in\Orth(\lkt)$ with
 $$g\,(w_\alpha I_\En)\,g^{-1} = I_{\Co,b},\qquad g\,(w_\alpha I_{\mathrm{dP}})\,g^{-1} = I_{\mathrm{dP},b},\qquad g(H) = H_b,\qquad g(\alpha) = \alpha_b.$$
 The two reflected involutions commute. This is @thm:reflected-pair-integral-gluing, applied in the inverse direction. Its proof uses the actual invariant lattice, its characteristic ramification root, the specified ruling classes and the full graph of the gluing anti-isometry. It is not an assertion of conjugacy with the unreflected AEGS pair (which has different invariant ranks), nor of chamber conjugacy.

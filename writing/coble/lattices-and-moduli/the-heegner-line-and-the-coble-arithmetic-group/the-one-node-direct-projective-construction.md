@@ -8,7 +8,7 @@ Then:
 1. the two commute, and $\iota_\Co\iota_{\mathrm{dP}}(x,y,z) = (-x,-y,z)$;
 2. all three act on the holomorphic $2$-form $\omega = \frac{dx\wedge dy}{2z}$ by $\iota_{\mathrm{dP}}^*\omega = -\omega$, $\iota_\Co^*\omega = -\omega$ and $(\iota_\Co\iota_{\mathrm{dP}})^*\omega = +\omega$: both involutions are nonsymplectic and their product is symplectic;
 3. $\mathrm{Fix}(\iota_{\mathrm{dP}}) = \set{z = 0}\cap X^\sharp$, the branch curve, nodal (@def:nodal-enriques-surface) at $p$;
-4. $\mathrm{Fix}(\iota_\Co)$ is contained in the singular points of $X^\sharp$: if $\iota_\Co(x,y,z) = (x,y,z)$ then $x = y = 0$ and $z = -z$, so $z = 0$ and $f(0,0) = 0$; and $f$ is $\tau$-invariant, so its terms of odd (@def:two-elementary-isotropic-types) order at the $\tau$-fixed point $p$ vanish and the vanishing order there is even (@def:form-axioms) — the point is singular, of type $A_1$ when the quadratic part is nondegenerate. So $\iota_\Co$ has no isolated fixed point, which is what its nonsymplecticity requires: at an isolated fixed point the differential would be $-\id$ on the tangent space and $\omega$ would be preserved.
+4. $\mathrm{Fix}(\iota_\Co)$ is contained in the singular points of $X^\sharp$: if $\iota_\Co(x,y,z) = (x,y,z)$ then $x = y = 0$ and $z = -z$, so $z = 0$ and $f(0,0) = 0$; and $f$ is $\tau$-invariant, so its terms of odd (@def:two-elementary-isotropic-types) order at the $\tau$-fixed point $p$ vanish and the vanishing order there is even (@def:even-bilinear-form) — the point is singular, of type $A_1$ when the quadratic part is nondegenerate. So $\iota_\Co$ has no isolated fixed point, which is what its nonsymplecticity requires: at an isolated fixed point the differential would be $-\id$ on the tangent space and $\omega$ would be preserved.
 :::
 
 ::: {.proof}
@@ -132,7 +132,7 @@ Parallel transport is an isometry of the fibres of $R^2\widehat\pi_*\ZZ$ and is 
 
 ::: {.lemma #lem:face-at-H title="The curves contracted by $\pi$ are the ray in the cone of curves, and its annihilator is the smallest face of the nef cone through $H$"}
 
-In the situation of @prop:one-node-family, on every fibre, with $\Delta_b$ and the chamber $\mathfrak c_b$ as in @def:coble-polarization-classes, part 3:
+In the situation of @prop:one-node-family, on every fibre, with $\Delta_b$ and the chamber $\mathfrak c_b$ as in @def:coble-kahler-chamber, the following hold:
 1. $\alpha_b = \pi_b^*e$, where $e\subset\widehat Y = \Bl_pY$ is the exceptional curve;
 2. $\overline{\mathrm{NE}}(\widehat X_b)\cap H_b^\perp = \RR_{\ge0}\alpha_b$, and the classes of the irreducible curves contracted by $\pi_b$ are exactly the positive multiples of $\alpha_b$;
 3. the nef cone (@def:nef-cone) $\mathcal N_b = \overline{\mathrm{NE}}(\widehat X_b)^\vee$ has a unique face $F_b$ whose relative interior contains $H_b$, namely
@@ -152,7 +152,7 @@ $H_b$ is nef, so it lies in the closure of $\Amp(\widehat X_b)$, and every ample
 
 ::: {.proposition #prop:chamber-pinned title="When the walls do not accumulate at $H$, the labels determine the chamber"}
 
-In the situation of @lem:face-at-H, suppose that there is a convex open neighbourhood $U$ of $H_b$ in the cone (@def:closed-cone) $\mathcal C_b\definedas\mathcal C_{\widehat X_b}$ of @def:coble-polarization-classes, part 3, that meets no wall (@not:coxeter-polytope-faces) $\delta^\perp$ with $\delta\in\Delta_b\setminus\set{\alpha_b}$. Then $\mathfrak c_b$ is the only component of $\mathcal C_b\setminus\bigcup_{\delta\in\Delta_b}\delta^\perp$ whose closure contains $H_b$ and which lies on the side $x\cdot\alpha_b>0$.
+In the situation of @lem:face-at-H, suppose that there is a convex open neighbourhood $U$ of $H_b$ in the cone (@def:closed-cone) $\mathcal C_b\definedas\mathcal C_{\widehat X_b}$ of @def:coble-kahler-chamber, that meets no wall (@not:coxeter-polytope-faces) $\delta^\perp$ with $\delta\in\Delta_b\setminus\set{\alpha_b}$. Then $\mathfrak c_b$ is the only component of $\mathcal C_b\setminus\bigcup_{\delta\in\Delta_b}\delta^\perp$ whose closure contains $H_b$ and which lies on the side $x\cdot\alpha_b>0$.
 :::
 
 ::: {.proof}
@@ -164,7 +164,7 @@ By @lem:face-at-H, part 4, $\mathfrak c_b$ is such a component, so $\mathfrak c 
 
 ::: {.theorem #thm:chamber-pinned-by-labels title="At a member whose Picard lattice is the invariant lattice the chamber is a function of the labels"}
 
-Let $b$ be a one-node member of @prop:one-node-family with $\Pic(\widehat X_b) = S_{\Co,b}$, let $\Delta_b$ and $\mcc_b$ be as in @def:coble-polarization-classes, part 3, and put $\mathcal C_b\definedas\mathcal C_{\widehat X_b}$ as in @prop:chamber-pinned. Then
+Let $b$ be a one-node member of @prop:one-node-family with $\Pic(\widehat X_b) = S_{\Co,b}$, let $\Delta_b$ and $\mcc_b$ be as in @def:coble-kahler-chamber, and put $\mathcal C_b\definedas\mathcal C_{\widehat X_b}$ as in @prop:chamber-pinned. Then
 
 1. $\Delta_b = \set{\delta\in S_{\Co,b} : \delta^2 = -2,\ H_b\cdot\delta>0}\cup\set{\alpha_b}$, and $\alpha_b$ is the only class of $\Delta_b$ orthogonal to $H_b$;
 2. $\mcc_b = \set{x\in\mathcal C_b : x\cdot\delta>0 \ \text{for every}\ \delta\in\Delta_b}$;
@@ -185,7 +185,7 @@ If now $\delta\in\Delta_b$ has $H_b\cdot\delta = 0$, write $\delta = \sum_ia_iC_
 This proves (1).
 
 *The chamber.*
-By @def:coble-polarization-classes, part 3, $\mcc_b$ is the component of $\mathcal C_b\setminus\bigcup_{\delta\in\Delta_b}\delta^\perp$ that contains $\Amp(\widehat X_b)$; a class of it pairs with a fixed $\delta\in\Delta_b$ with a sign that is constant on the connected set $\mcc_b$, and that sign is positive because $\Amp(\widehat X_b)\subseteq\mcc_b$ and an ample class is positive on an effective class.
+By @def:coble-kahler-chamber, $\mcc_b$ is the component of $\mathcal C_b\setminus\bigcup_{\delta\in\Delta_b}\delta^\perp$ that contains $\Amp(\widehat X_b)$; a class of it pairs with a fixed $\delta\in\Delta_b$ with a sign that is constant on the connected set $\mcc_b$, and that sign is positive because $\Amp(\widehat X_b)\subseteq\mcc_b$ and an ample class is positive on an effective class.
 The set displayed in (2) is convex, contains an ample class and meets no wall (@not:coxeter-polytope-faces), so it lies in a single component, which is then $\mcc_b$.
 This proves (2).
 
@@ -204,9 +204,9 @@ For the last assertion: an isometry of $\lkt$ commuting with $I_\Co$ preserves t
 
 The hypothesis is used in (1) and nowhere else: with it $\Delta_b$ is a set of classes of $S_{\Co,b}$, and (1) then says that it is the set of classes of square $-2$ pairing positively with $H_b$, together with $\alpha_b$ — a set determined by the two labels and the lattice, not by the member.
 
-The hypothesis is not redundant in the direction that matters, but the witness that would show it has to exist at a member of the construction, and there it does not. At a member whose Picard lattice is larger than $S_{\Co,b}$ the extra classes are not functions of the labels, and they cut the chamber. For $\delta\in\Pic(\widehat X_b)\cap T_\Co$ effective of square $-2$ the reflection $s_\delta$ fixes $H_b$ and $\alpha_b$ and commutes with both involutions, since $I_\Co$ and $I_{\mathrm{dP}}$ both act on $\delta\in T_\Co$ by $-1$; it acts trivially on $A_{T_\Co}$, so the pair $(\id_{S_\Co},s_\delta)$ is an element of $Z_{\Orth(\lkt)}(I_\Co,I_{\mathrm{dP}})_{H,\alpha}$ (@thm:automorphism-lifting-criterion); and it negates the effective class $\delta$, whose sign is constant and positive on $\mcc_b$, so it preserves neither $\Delta_b$ nor $\mcc_b$. But no such $\delta$ exists at a member of the construction: by @prob:B24, no period of the construction lies on a wall $\delta^\perp$ of a class of square $-2$ in $T_\Co$, that is $\Pic(\widehat X_b)\cap T_\Co$ contains no class of square $-2$ at any member. The extra classes of the members with larger Picard lattice are therefore not of that shape — at the member of @thm:chamber-clause-fails they are the two $H_b$-degree-one components $C_\pm$ of a ruling fibre, of square $-2$ but with $C_++C_-$ the fibre class in $S_{\Co,b}$, and $C_+-C_-$ of square $-8$ — and whether a label centralizer element moves the chamber there is answered, in the affirmative, by @thm:chamber-subscript-is-a-condition: the witness is a reflection in a class of $T_\Co$ that is *not* algebraic at the member, applied to a class of the member's own Picard lattice.
+The hypothesis is not redundant in the direction that matters, but the witness that would show it has to exist at a member of the construction, and there it does not. At a member whose Picard lattice is larger than $S_{\Co,b}$ the extra classes are not functions of the labels, and they cut the chamber. For $\delta\in\Pic(\widehat X_b)\cap T_\Co$ effective of square $-2$ the reflection $s_\delta$ fixes $H_b$ and $\alpha_b$ and commutes with both involutions, since $I_\Co$ and $I_{\mathrm{dP}}$ both act on $\delta\in T_\Co$ by $-1$; it acts trivially on $A_{T_\Co}$, so the pair $(\id_{S_\Co},s_\delta)$ is an element of $Z_{\Orth(\lkt)}(I_\Co,I_{\mathrm{dP}})_{H,\alpha}$ (@thm:automorphism-lifting-criterion); and it negates the effective class $\delta$, whose sign is constant and positive on $\mcc_b$, so it preserves neither $\Delta_b$ nor $\mcc_b$. But no such $\delta$ exists at a member of the construction: by @thm:B24, no period of the construction lies on a wall $\delta^\perp$ of a class of square $-2$ in $T_\Co$, that is $\Pic(\widehat X_b)\cap T_\Co$ contains no class of square $-2$ at any member. The extra classes of the members with larger Picard lattice are therefore not of that shape — at the member of @thm:chamber-clause-fails they are the two $H_b$-degree-one components $C_\pm$ of a ruling fibre, of square $-2$ but with $C_++C_-$ the fibre class in $S_{\Co,b}$, and $C_+-C_-$ of square $-8$ — and whether a label centralizer element moves the chamber there is answered, in the affirmative, by @thm:chamber-subscript-is-a-condition: the witness is a reflection in a class of $T_\Co$ that is *not* algebraic at the member, applied to a class of the member's own Picard lattice.
 The equality of centralizers in @thm:chamber-pinned-by-labels is therefore a statement about the members whose Picard lattice is exactly the invariant lattice, which exist by @prop:one-node-period-image, part 3; at a member with a larger one the chamber subscript is a genuine condition, and @thm:chamber-subscript-is-a-condition is the element that witnesses it.
-So the two readings of the fourth bullet of @sec-labeled-lattice-data — a chamber cut by the classes the labels themselves generate, and a chamber cut by the member's own effective classes — part company at a member with more classes: the $(-2)$-witness above is excluded by @prob:B24, and the witness of @thm:chamber-subscript-is-a-condition is of another shape.
+So the two readings of the fourth bullet of @sec-labeled-lattice-data — a chamber cut by the classes the labels themselves generate, and a chamber cut by the member's own effective classes — part company at a member with more classes: the $(-2)$-witness above is excluded by @thm:B24, and the witness of @thm:chamber-subscript-is-a-condition is of another shape.
 :::
 
 ::: {.theorem #thm:effective-roots-are-the-h-positive-ones title="At every member the effective classes of square $-2$ are the member's $H$-positive ones, with $\alpha_b$"}
@@ -230,7 +230,7 @@ Conversely, let $h\definedas H_b\cdot\gamma>0$. Riemann--Roch gives $h^0(\gamma)
 Let $b$ be the member of @thm:chamber-clause-fails, with the two $H_b$-degree-one components $C_+,C_-$ of its ruling fibre, of square $-2$, of sum $C_++C_-\in S_{\Co,b}$, and let $v\definedas C_+-\widehat\iota_{\Co,b}C_+$ be the class of square $-4$ in $T_{\Co,b}\intersect\Pic(\widehat X_b)$ of @thm:direct-period-meets-minus-four (@rmk:chamber-pinned-scope). Then there is a class $\delta\in T_\Co$ of square $-2$ with $v\cdot\delta\neq0$, and for such a class
 $$g\definedas s_\delta\;\in\;Z_{\Orth(\lkt)}(I_\Co,I_{\mathrm{dP}})_{H,\alpha},\qquad
 g\;\notin\;Z_{\Orth(\lkt)}(I_\Co,I_{\mathrm{dP}})_{H,\alpha,\mcc}.$$
-The element is the identity modulo $2$, so it lies in $\ker\rho_{T_\Co}$: the subscript cuts into the kernel, and nothing here is asserted about the image of the centralizer in $P$, which is @qst:chamber-subscript-image.
+The element is the identity modulo $2$, so it lies in $\ker\rho_{T_\Co}$: the subscript cuts into the kernel, and nothing here is asserted about the image of the centralizer in $P$, which is @thm:chamber-subscript-image.
 So the chamber subscript of @def:labeled-centralizer-image is a genuine condition at a member of the construction, and the implication (INV) of research#720 — every $g\in Z_{\Orth(\lkt)}(I_\Co,I_{\mathrm{dP}})_{H,\alpha}$ preserves the tuple's model-effective arrangement — is false.
 :::
 
@@ -246,9 +246,9 @@ So the chamber subscript of @def:labeled-centralizer-image is a genuine conditio
 
 *$g$ moves the arrangement.* Write $m\definedas C_+\cdot\delta = \tfrac12 v\cdot\delta$, which is nonzero because $C_++\widehat\iota_{\Co,b}C_+$ lies in $S_{\Co,b}$ and $\delta\perp S_\Co$. Then
 $$g(C_+) = C_+ + (C_+\cdot\delta)\,\delta = C_+ + m\delta,$$
-again of square $-2$; and it is not a class of $\widehat X_b$: if $C_+ + m\delta$ were integral for the member, then $m\delta\in\Pic(\widehat X_b)$ with $m\neq0$, and $\Pic(\widehat X_b)$ being primitive in $\lkt$ this would put $\delta$ in it, whereas no period of the construction lies on a wall (@not:coxeter-polytope-faces) of a class of square $-2$ in $T_\Co$ (@prob:B24, part 1, @thm:direct-period-misses-root-walls). So $g(C_+)$ is not algebraic at $b$, hence not effective, and $g\Delta_b\neq\Delta_b$.
+again of square $-2$; and it is not a class of $\widehat X_b$: if $C_+ + m\delta$ were integral for the member, then $m\delta\in\Pic(\widehat X_b)$ with $m\neq0$, and $\Pic(\widehat X_b)$ being primitive in $\lkt$ this would put $\delta$ in it, whereas no period of the construction lies on a wall (@not:coxeter-polytope-faces) of a class of square $-2$ in $T_\Co$ (@thm:B24, part 1, @thm:direct-period-misses-root-walls). So $g(C_+)$ is not algebraic at $b$, hence not effective, and $g\Delta_b\neq\Delta_b$.
 
-*$g$ moves the chamber.* Both $\mathfrak c_b$ and $g\mathfrak c_b$ contain $A_b$, since $A = 2H-\alpha$ lies in $S_\Co$, is fixed by $g$ and is ample. If the two chambers were equal, $g$ would carry each facet (@def:facet-maximal-face) of $\mathfrak c_b$ to a facet, and the facets lie in the walls $\gamma^\perp$ for $\gamma\in\Delta_b$ with the sign fixed by $A$-positivity (@def:coble-polarization-classes, part 3); so $g$ would permute the classes of $\Delta_b$, contradicting the previous paragraph. Hence $g\mathfrak c_b\neq\mathfrak c_b$, that is $g\notin Z_{\Orth(\lkt)}(I_\Co,I_{\mathrm{dP}})_{H,\alpha,\mcc}$.
+*$g$ moves the chamber.* Both $\mathfrak c_b$ and $g\mathfrak c_b$ contain $A_b$, since $A = 2H-\alpha$ lies in $S_\Co$, is fixed by $g$ and is ample. If the two chambers were equal, $g$ would carry each facet (@def:facet-maximal-face) of $\mathfrak c_b$ to a facet, and the facets lie in the walls $\gamma^\perp$ for $\gamma\in\Delta_b$ with the sign fixed by $A$-positivity (@def:coble-kahler-chamber); so $g$ would permute the classes of $\Delta_b$, contradicting the previous paragraph. Hence $g\mathfrak c_b\neq\mathfrak c_b$, that is $g\notin Z_{\Orth(\lkt)}(I_\Co,I_{\mathrm{dP}})_{H,\alpha,\mcc}$.
 :::
 
 ::: {.lemma #lem:known-part-of-the-picard-lattice-at-the-test-member title="The part of $\Pic(\widehat X_{b_\star})$ the record determines"}
@@ -293,7 +293,7 @@ The chamber is nonempty and open in the real Picard space, so an isometry preser
 
 ::: {.corollary #cor:chamber-preserved-by-picard-stabilizer title="The chamber stabilizer is exactly the Picard stabilizer"}
 
-In the situation of @lem:chamber-condition-is-period-condition, the chamber stabilizer in the four-label centralizer is exactly the stabilizer of the member's Picard lattice. The finite discriminant image in $P$ and the full restriction image in $\Orth^+(T_\Co)$ are different questions: @qst:chamber-subscript-image gives a missing restriction even in the discriminant kernel.
+In the situation of @lem:chamber-condition-is-period-condition, the chamber stabilizer in the four-label centralizer is exactly the stabilizer of the member's Picard lattice. The finite discriminant image in $P$ and the full restriction image in $\Orth^+(T_\Co)$ are different questions: @thm:chamber-subscript-image gives a missing restriction even in the discriminant kernel.
 :::
 
 ::: {.proof}
@@ -319,7 +319,7 @@ In the situation of @prop:one-node-family, every Heegner divisor $\delta^\perp$ 
 
 ::: {.proof}
 
-That the image meets no such wall is @prob:B24, part 1, whose statement is exactly that no period of the construction lies on $\delta^\perp$ for $\delta$ of square $-2$.
+That the image meets no such wall is @thm:B24, part 1, whose statement is exactly that no period of the construction lies on $\delta^\perp$ for $\delta$ of square $-2$.
 A wall disjoint from the image is a subset of the complement, which is the discriminant; and since this holds for every class of square $-2$, for every orbit of walls at least one member — in fact every member — lies in the discriminant.
 :::
 
@@ -338,18 +338,18 @@ Since $\delta$ was arbitrary and $W(T_\Co)$ is by definition the group generated
 
 ::: {.theorem #thm:d1-minus-four-half title="The $(-4)$ half of (D1) fails, and (D1) with it"}
 
-Let $L\definedas\set{c\in A_{T_\Co} : q_{T_\Co}(c) = 1}$, the level set of @rmk:coble-discriminant-levels, which has $496$ classes, and let $B\subseteq L$ be the $121$ classes that @prob:B24, part 2 carries there and whose walls (@not:coxeter-polytope-faces) the image misses.
+Let $L\definedas\set{c\in A_{T_\Co} : q_{T_\Co}(c) = 1}$, the level set of @rmk:coble-discriminant-levels, which has $496$ classes, and let $B\subseteq L$ be the $121$ classes that @thm:B24, part 2 carries there and whose walls (@not:coxeter-polytope-faces) the image misses.
 Then $B\neq L$ and $B$ is stable under $\Gamma^{\mathrm{dir}}_{\Co,2}$; consequently $L\setminus B$ is a nonempty stable set, it is a union of orbits (@def:group-orbit), and for every class of such an orbit the wall is met by the image. So the family's discriminant meets every orbit of walls if and only if $B = L$, which it is not: the $(-4)$ half of (D1) of research#720 fails, and with it (D1) as the register states it.
 :::
 
 ::: {.proof}
 
 *The size.* $|L| = 496$ is the level count of @rmk:coble-discriminant-levels, reproduced from the Gram matrix of $T_\Co = \langle 2\rangle\perp U(2)\perp E_8(2)$ by the record `computations/reports/coble_663-d1-level-orbits.py` and its transcript.
-$|B| = 121$ is @prob:B24, part 2.
+$|B| = 121$ is @thm:B24, part 2.
 
 *The stability.* $\mathrm{BAD}_S\subseteq A_{S_\Co}$ is the level set of $q_{S_\Co}$ whose classes carry a vector of square $-4$, so every isometry of $(A_{S_\Co}, q_{S_\Co})$ preserves it; $B = \gamma_\Co(\mathrm{BAD}_S)$, and $\Gamma^{\mathrm{dir}}_{\Co,2}$ acts on $A_{T_\Co}$ through $\rho_{T_\Co}$, whose image is $P = \gamma_\Co P_{S_\En}\gamma_\Co^{-1}$ (@prop:direct-eq-heegner). Hence $P\cdot B = \gamma_\Co(P_{S_\En}\cdot\mathrm{BAD}_S) = B$.
 
-*The consequence.* $121 < 496$ makes $L\setminus B$ a nonempty $P$-stable subset of a finite set, hence a union of $P$-orbits; pick one. By part 2 of @prob:B24 the walls the image misses are exactly those of the classes of $B$ — that is the excluded set the register states — so every class of this orbit has its wall met by the image, and the discriminant misses the orbit.
+*The consequence.* $121 < 496$ makes $L\setminus B$ a nonempty $P$-stable subset of a finite set, hence a union of $P$-orbits; pick one. By part 2 of @thm:B24 the walls the image misses are exactly those of the classes of $B$ — that is the excluded set the register states — so every class of this orbit has its wall met by the image, and the discriminant misses the orbit.
 :::
 
 ::: {.corollary #cor:d1-concrete-witness title="An exhibited class of the level set whose wall the image meets"}
@@ -367,7 +367,7 @@ So the failure of the $(-4)$ half is exhibited by a class and not only by a coun
 
 (1) $v^2 = -4$ gives $q_{T_\Co}([v/2]) = v^2/4 = -1\equiv1\pmod 2$, so $[v/2]$ lies at the level $1$ (@prop:coble-transcendental for the normalization of $q$).
 
-(2) The period of $b_\star$ lies on $v^\perp$ (@thm:direct-period-meets-minus-four), so $v^\perp$ is met by the image; but the walls the image misses are exactly the walls of the classes of $B$ (@prob:B24, part 2, as @thm:d1-minus-four-half uses it). So $[v/2]\notin B$, and $B$ being stable under $P$ (@thm:d1-minus-four-half), the orbit of $[v/2]$ misses $B$ too.
+(2) The period of $b_\star$ lies on $v^\perp$ (@thm:direct-period-meets-minus-four), so $v^\perp$ is met by the image; but the walls the image misses are exactly the walls of the classes of $B$ (@thm:B24, part 2, as @thm:d1-minus-four-half uses it). So $[v/2]\notin B$, and $B$ being stable under $P$ (@thm:d1-minus-four-half), the orbit of $[v/2]$ misses $B$ too.
 
 (3) is the argument of @thm:d1-minus-four-half: a class of $L\setminus B$ has a wall the image meets.
 :::
@@ -391,7 +391,7 @@ and the index-$2$ overlattice (@def:overlattice) $U\perp\langle-2\rangle$ (deter
 
 Write $L\definedas H^2(\widehat X_b,\ZZ)$ and $S\definedas S_{\mathrm{dP},b}$, and prove (1); the proof of (2) is the same with $\widehat Y$ replaced by $Y$ and $D_b$ omitted.
 
-*Step 1 (index (@def:index) bound).* $S$ is even (@def:form-axioms) and primitive (@def:primitive-embedding) in $L$. Since $\widehat\pi$ is finite flat of degree (@def:graded-object) $2$, the transfer formula $\widehat\pi^*\widehat\pi_* = 1+\widehat\iota_{\mathrm{dP}}^*$ sends $x\in S$ to $2x = \widehat\pi^*\widehat\pi_*x\in\widehat\pi^*H^2(\widehat Y,\ZZ) = \Lambda$. So $2S\subseteq\Lambda\subseteq S$, the two lattices have equal rank, and $[S:\Lambda]^2$ divides $\det\Lambda = 8$; hence $[S:\Lambda]\in\set{1,2}$.
+*Step 1 (index (@def:index) bound).* $S$ is even (@def:even-bilinear-form) and primitive (@def:primitive-embedding) in $L$. Since $\widehat\pi$ is finite flat of degree (@def:graded-object) $2$, the transfer formula $\widehat\pi^*\widehat\pi_* = 1+\widehat\iota_{\mathrm{dP}}^*$ sends $x\in S$ to $2x = \widehat\pi^*\widehat\pi_*x\in\widehat\pi^*H^2(\widehat Y,\ZZ) = \Lambda$. So $2S\subseteq\Lambda\subseteq S$, the two lattices have equal rank, and $[S:\Lambda]^2$ divides $\det\Lambda = 8$; hence $[S:\Lambda]\in\set{1,2}$.
 
 *Step 2 (what index $2$ would impose).* Suppose $[S:\Lambda]=2$. Pick $z\in S\setminus\Lambda$ and write $2z=ae_b+bf_b+cD_b$ with $a,b,c\in\ZZ$. Then $z^2=ab-\tfrac{c^2}2$. Integrality of $z^2$ forces $c$ even, and evenness of $S$ forces $ab$ even. If $a$ and $b$ are both even then $z\in\Lambda$, contrary to the choice. Hence exactly one of $a,b$ is odd (@def:two-elementary-isotropic-types), and exactly one of $e_b/2,f_b/2$ lies in $S$; in particular $e_b\in2L$ or $f_b\in2L$.
 

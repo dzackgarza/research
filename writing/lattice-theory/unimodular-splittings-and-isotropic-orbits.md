@@ -12,7 +12,7 @@ j_{\iota_S}\colon S\oplus T\too L,
 \qquad
 (s,t)\longmapsto\iota_S(s)+\iota_T(t).
 $$
-The embedding $\iota$ **splits (@def:lattice-split)** when $j_\iota$ is an isomorphism (@def:isomorphism-of-objects).
+The embedding $\iota$ *splits (@def:lattice-split)* when $j_\iota$ is an isomorphism (@def:isomorphism-of-objects).
 :::
 
 ::: {.proposition #prop:unimodular-splits title="Unimodular sublattices split"}
@@ -89,11 +89,11 @@ The sublattice $P\definedas\generators{e, w}$ has Gram matrix $\begin{bmatrix}0 
 The isometry type of $P$ is governed by the parity of $k = w^2$: the Gram matrix $\begin{bmatrix}0 & 1\\ 1 & k\end{bmatrix}$ gives $P\cong U$ when $k$ is even and $P\cong\latI_{1, 1}$ (the odd rank-$2$ unimodular hyperbolic lattice (@not:reflection-groups-sign-convention)) when $k$ is odd.
 We adjust $w$ within its coset to realize the parity dictated by $L$; note that adding to $w$ any vector of $\generators{e}^{\perp L}$ preserves $\beta_L(e, w) = 1$.
 
-If $L$ is even (@def:form-axioms) then $k = w^2$ is even; replacing $w$ by $w - \tfrac{k}{2}e$ (and $e\in\generators{e}^{\perp L}$ since $e^2 = 0$) leaves $\beta_L(e, w) = 1$ unchanged and makes $w^2 = 0$, so $P\cong U$.
+If $L$ is even (@def:even-bilinear-form) then $k = w^2$ is even; replacing $w$ by $w - \tfrac{k}{2}e$ (and $e\in\generators{e}^{\perp L}$ since $e^2 = 0$) leaves $\beta_L(e, w) = 1$ unchanged and makes $w^2 = 0$, so $P\cong U$.
 
 If $L$ is odd we arrange $w^2$ to be odd, so that $P\cong\latI_{1, 1}$.
 Every $x\in L$ satisfies $x - \beta_L(e, x)\,w\in\generators{e}^{\perp L}$, so $L = \generators{e}^{\perp L} + \ZZ w$.
-Were $\generators{e}^{\perp L}$ to consist entirely of even-norm (@def:lattice-basic-invariants) vectors and $w^2$ even, every $x = y + mw$ ($y\in\generators{e}^{\perp L}$) would have $x^2 = y^2 + 2m\,\beta_L(y, w) + m^2 w^2$ even, forcing $L$ even --- contrary to hypothesis.
+Were $\generators{e}^{\perp L}$ to consist entirely of even-norm (@not:lattice-basic-invariants) vectors and $w^2$ even, every $x = y + mw$ ($y\in\generators{e}^{\perp L}$) would have $x^2 = y^2 + 2m\,\beta_L(y, w) + m^2 w^2$ even, forcing $L$ even --- contrary to hypothesis.
 Hence either $w^2$ is already odd, or $\generators{e}^{\perp L}$ contains a vector $u$ of odd norm; in the latter case replace $w$ by $w + u$, which preserves $\beta_L(e, w) = 1$ and gives $(w + u)^2 = w^2 + 2\beta_L(w, u) + u^2$ odd.
 Either way $k = w^2$ is odd and $P\cong\latI_{1, 1}$.
 
@@ -104,15 +104,15 @@ Since $P$ is unimodular, @prop:unimodular-splits gives $L\cong P\oplus P^{\perp 
 
 ::: {.definition #def:maximal-lattice title="Maximal lattices" defines="maximal lattice; maximal overlattice"}
 
-An even (@def:form-axioms) lattice $L'$ is **maximal** if $A_{L',q}$ has no nonzero isotropic (@def:orthogonal-complement) quadratic subobject (@def:subobject-relation)
+An even (@def:even-lattice) lattice $L'$ is *maximal* if $A_{L',q}$ has no nonzero isotropic (@def:orthogonal-complement) quadratic subobject (@def:subobject-relation)
 $(H,0)\injects A_{L',q}$.
 A maximal overlattice (@def:overlattice) of $L$ is an even overlattice morphism
-$\iota\colon L\injects L'$ whose target (@def:globular-boundary) is maximal.
+$\iota\colon L\injects L'$ whose target (@def:codomain-of-a-map) is maximal.
 :::
 
 ::: {.lemma #lem:maximal-overlattice-exists}
 
-Every even (@def:form-axioms) lattice admits a maximal (@def:maximal-lattice) overlattice (@def:overlattice).
+Every even (@def:even-lattice) lattice admits a maximal (@def:maximal-lattice) overlattice (@def:overlattice).
 A unimodular lattice (@def:unimodular) is maximal.
 :::
 
@@ -132,7 +132,7 @@ For a unimodular lattice $A_{L,q}=0$, so the zero subobject is maximal.
 
 ::: {.definition #def:split-maximal title="Maximal lattices with two hyperbolic summands" defines="split maximal; $U^{\oplus2}$-decomposable"}
 
-A maximal (@def:maximal-lattice) lattice $L'$ of signature (@def:signature) $(2,n)$ is **$U^{\oplus2}$-decomposable** if
+A maximal (@def:maximal-lattice) lattice $L'$ of signature (@def:signature) $(2,n)$ is *$U^{\oplus2}$-decomposable* if
 $U^{\oplus2}\oplus L_0\isoto L'$ for some lattice $L_0$.
 Dawes uses the term *split maximal* for this decomposition hypothesis [@Daw22 §3.1].
 :::
@@ -172,7 +172,7 @@ orbit (@def:group-orbit) statement.
 
 ::: {.definition #def:characteristic-vector title="Characteristic vectors" defines="characteristic vector"}
 
-A vector $c$ of a unimodular lattice (@def:unimodular) $L$ is **characteristic** if $c\cdot x\equiv x^2\pmod 2$ for every
+A vector $c$ of a unimodular lattice (@def:unimodular) $L$ is *characteristic* if $c\cdot x\equiv x^2\pmod 2$ for every
 $x\in L$.
 :::
 
@@ -218,6 +218,40 @@ and $e_2^2=1$. An isometry preserves the characteristic condition, so no isometr
 $\Orth(\latI_{2,2})$ is not transitive on primitive isotropic vectors.
 :::
 
+::: {.theorem #thm:stable-roots-of-doubled-unimodular-summand title="Root stabilizers and stable transitivity in $U\perp E(2)$"}
+
+Let $E$ be even unimodular of signature $(p,q)$ with $q>0$, and let $L=U\perp E(2)$. Write $\widetilde\Orth$ for the kernel of the quadratic discriminant representation. For every $r\in L$ with $r^2=-2$, put $N_r=r^{\perp L}$. Then
+$$
+\begin{gathered}
+N_r\cong\langle2\rangle\perp E(2)\cong I_{p+1,q}(2),\\
+\Stab_{\Orth(L)}(r)\xrightarrow[\sim]{\ \mathrm{res}\ }\Orth(N_r),\qquad
+\Stab_{\widetilde\Orth(L)}(r)\xrightarrow[\sim]{\ \mathrm{res}\ }\widetilde\Orth(N_r).
+\end{gathered}
+$$
+The group $\widetilde\Orth(L)$ is transitive on the vectors of square $-2$.
+
+:::
+
+::: {.proof}
+
+Give $L_\QQ$ half its form, and write $e,f$ for the hyperbolic basis of $U$. In the rescaled space put
+$$
+B=\ZZ(e+f)\perp\ZZ(e-f)\perp E\cong I_{1,1}\perp E.
+$$
+This is the odd unimodular realization of [Allcock, *The period lattice for Enriques surfaces*, Lemma 1, arXiv:math/9905166, manuscript p. 2]. In fact the even sublattice of $B$ is $B_{\mathrm{ev}}=2\ZZ e+2\ZZ f+E$, whose dual for the half-form is $L$. In the other direction the dual of $L$ for this half-form is $B_{\mathrm{ev}}$; its three index-two unimodular extensions are $B$ and the two even extensions obtained by adjoining $e$ or $f$. The three exhaust the possibilities because $B_{\mathrm{ev}}^\vee/B_{\mathrm{ev}}\cong(\ZZ/2)^2$. Thus $B$ is intrinsic, and $\Orth(B)=\Orth(L)$ in the common rational space.
+
+Writing a root as $r=ae+bf+y$ gives $2ab+2y^2_E=-2$. Since $E$ is even, $a,b$ are odd, so $r\in B$ and its half-norm is $-1$. Conversely every vector of half-norm $-1$ in $B$ lies in $L$ and is a root. Each splits off a unimodular summand of $B$, leaving an odd-rank unimodular lattice of signature $(p+1,q)$. It is odd, since an even unimodular lattice has even rank, and indefinite by hypothesis. By the indefinite unimodular classification [@Ser73, Ch. V, Thm. 6; @MH73, Ch. II, Thm. 5.3] all these complements are isometric. Pairing an isometry of complements with the isometry of the distinguished negative unit vectors gives a transporter in $\Orth(B)=\Orth(L)$. This is Allcock's argument for Corollary 3 (loc. cit., p. 2), applied to the stated general signature.
+
+It suffices therefore to compute the root stabilizer at $r_0=e-f$. Its perpendicular in $L$ is $N=\ZZ h\perp E(2)$, where $h=e+f$, $h^2=2$. The even lattice $L$ is obtained from $\ZZ r_0\perp N$ by adjoining $(h+r_0)/2=e$, so the gluing subgroup of the discriminant form is generated by $([r_0/2],k)$ with $k=[h/2]\in A_N$. Write $b_N$ for the discriminant bilinear form, valued in $\QQ/\ZZ$, and $q_N$ for the quadratic form, valued in $\QQ/2\ZZ$. The class $k$ is intrinsic:
+$$
+b_N(x,k)=q_N(x)\pmod{\ZZ}\quad (x\in A_N).
+$$
+Indeed $A_N=\langle k\rangle\perp A_{E(2)}$, $b_N(k,k)=q_N(k)=1/2$ modulo $\ZZ$, and $q_{E(2)}$ takes integral values by evenness and unimodularity of $E$. Nondegeneracy makes $k$ unique. Therefore every isometry of $N$ fixes $k$ on the discriminant group, and the gluing criterion [@Nik80, Prop. 1.4.1, Cor. 1.5.2] extends it, with the identity on $r_0$, uniquely to $L$. This gives the first restriction isomorphism.
+
+The isotropic gluing subgroup has perpendicular quotient canonically isometric to $k^\perp=A_{E(2)}$ in $A_N$: each class of the perpendicular modulo the gluing subgroup has a unique representative of the form $(0,x)$ with $x\in k^\perp$. Thus its discriminant action is precisely the restriction of the action on $A_N$ to $k^\perp$. Every isometry of $A_N$ fixes $k$, so restriction induces $\Orth(A_N)\cong\Orth(A_L)$, with inverse extension by the identity on $\langle k\rangle$. Since $N$ is even, indefinite and $2$-elementary, Nikulin's Theorem 3.6.3 [@Nik80, printed pp. 144--145] gives surjectivity of $\Orth(N)\to\Orth(A_N)$. Consequently the root stabilizer surjects onto $\Orth(A_L)$, and its discriminant kernel is exactly the inverse image of $\widetilde\Orth(N)$ under restriction. Given a transporter $g$ with $gr_0=r$, choose $h_0\in\Stab_{\Orth(L)}(r_0)$ of the same discriminant action; then $gh_0^{-1}\in\widetilde\Orth(L)$ sends $r_0$ to $r$. Conjugating the two stabilizer isomorphisms by a transporter gives the result at every root.
+
+:::
+
 ::: {.lemma #lem:odd-unimodular-isotropic-splitting title="Splitting an odd unimodular lattice at a primitive isotropic line"}
 
 Let $L$ be an odd unimodular lattice (@def:unimodular) of signature $(p,q)$ and let $l$ be a primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) line of $L$.
@@ -236,7 +270,7 @@ orthogonal basis (@def:based-module) of $P$ with $e^2=1$, $f^2=-1$. The primitiv
 so after replacing $f$ by $-f$ one has $l=\ZZ(e+f)$. An element $ae+bf+m$ with $m\in M$ is orthogonal to
 $l$ exactly when $a=b$, so $l^{\perp L}=l\perp M$.
 
-(1) An even (@def:form-axioms) unimodular lattice has signature $\equiv0\pmod 8$, and $1-8\not\equiv0\pmod 8$, so $M$ is odd
+(1) An even (@def:even-lattice) unimodular lattice has signature $\equiv0\pmod 8$, and $1-8\not\equiv0\pmod 8$, so $M$ is odd
 and indefinite (@def:definiteness) of signature $(1,8)$, and $M\cong\latI_{1,8}$ by @thm:indefinite-unimodular-classification.
 
 (2) An even unimodular definite (@def:definiteness) lattice has rank divisible by $8$, so $M$, of rank $7$, is odd. The odd
@@ -327,7 +361,7 @@ when $\varphi\in\Orth^+(M)$.
 By the Cartan--Dieudonné theorem write $\varphi\otimes\bR=s_{u_1}\cdots s_{u_k}$ with anisotropic
 $u_i\in M\otimes\bR$. Each reflection $s_{u_i}$ of $B\otimes\bR$ fixes $P\otimes\bR$ pointwise and restricts
 to the reflection $s_{u_i}$ of $M\otimes\bR$, so $\id_P\perp\varphi=s_{u_1}\cdots s_{u_k}$ in
-$\Orth(B\otimes\bR)$, and the two spinor norms (@def:lattice-basic-invariants) agree by @def:spinor-norm. The group (@def:group) $\Orth^+$ is the kernel (@def:kernel-cokernel)
+$\Orth(B\otimes\bR)$, and the two spinor norms (@not:lattice-basic-invariants) agree by @def:spinor-norm. The group (@def:group) $\Orth^+$ is the kernel (@def:kernel-cokernel)
 of the real spinor norm.
 :::
 
@@ -365,7 +399,7 @@ isotropic planes of the two lattices are the same set.
 
 Let $J,J'$ be primitive isotropic planes of $B$, and choose primitive isotropic lines $l\subset J$ and
 $l'\subset J'$; a primitive vector of a primitive sublattice is primitive in $B$. By
-@lem:I29-plus-line-transitivity some $g\in\Orth^+(B)$ carries $l$ to $l'$. Split (@def:hyperbolic-plane) $B=P'\perp M'$ at $l'$ by
+@lem:I29-plus-line-transitivity some $g\in\Orth^+(B)$ carries $l$ to $l'$. Split $B=P'\perp M'$ at $l'$ by
 @lem:odd-unimodular-isotropic-splitting(1), so $l'^{\perp B}=l'\perp M'$ with $M'\cong\latI_{1,8}$. An
 isotropic plane $K\supset l'$ lies in $l'^{\perp B}$, and $K=l'\oplus(K\cap M')$ with $K\cap M'$ a primitive
 isotropic line of $M'$, because the $M'$-component of an element of $K$ lies in $K$. Apply this to $K=g(J)$
@@ -390,7 +424,7 @@ By @prop:tco-as-twist, $T_\Co=B(2)$ with $B=\latI_{2,9}$. Twisting by $2$ preser
 orthogonality and isotropy, so it suffices to prove the untwisted statements for $B$ and twist the result.
 The splitting and $l^{\perp B}/l\cong\latI_{1,8}$ are @lem:odd-unimodular-isotropic-splitting(1).
 
-For $J$, choose a primitive isotropic line $l\subset J$ and split (@def:hyperbolic-plane) $B=P\perp M$ at $l$. As in the proof of
+For $J$, choose a primitive isotropic line $l\subset J$ and split (@def:split-form) $B=P\perp M$ at $l$. As in the proof of
 @thm:plane-transitivity-tco, $J=l\oplus\ZZ m$ with $\ZZ m$ a primitive isotropic line of
 $M\cong\latI_{1,8}$. Then $J^{\perp B}=\theset{x\in l\perp M\st x\cdot m=0}=l\perp m^{\perp M}$, and
 $m^{\perp M}=\ZZ m\perp N$ with $N\cong\latI_{0,7}$ by @lem:odd-unimodular-isotropic-splitting(2). Hence
