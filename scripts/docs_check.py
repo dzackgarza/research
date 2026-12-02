@@ -249,11 +249,18 @@ def key_kind(key: str) -> str:
     return "citation"
 
 
-if not SOURCE_ONLY:
-    missing = sorted(
+missing = (
+    sorted(
         key
         for key in set(re.findall(r"citation (\S+) not found", log))
         if key_kind(key) == "citation"
+    )
+    if not SOURCE_ONLY
+    else []
+)
+if not SOURCE_ONLY and missing:
+    failures.append(
+        "undefined citations (not in any bibliography): " + ", ".join(missing)
     )
     if missing:
         failures.append(
@@ -484,10 +491,10 @@ def check_url(u: str):
                     if e2.code == 404
                     else None
                 )
-            except Exception:
+            except (TimeoutError, OSError, urllib.error.URLError):
                 return None
         return None
-    except Exception:
+    except (TimeoutError, OSError, urllib.error.URLError):
         return None
 
 
