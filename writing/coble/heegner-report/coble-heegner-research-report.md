@@ -1944,12 +1944,33 @@ No single normalization, an elliptic conductor, or a formula for $\deg(L|_D)$ is
 - **<1>4.** Q.E.D. [<1>1 gives total vanishing, <1>2 gives central vanishing and the total-to-central comparison, and <1>3 gives semiampleness. No conclusion about a particular effective null curve or the conductor degree follows.]
 ::::
 
+::: {.proposition #prop:cusp2-245-null-curves-on-positive-ends title="Null curves on a positive smooth rational end"}
+Let $V$ be a smooth projective rational surface with $K_V=-E$ for an integral elliptic curve $E$, and let $H$ be a big, nef divisor class on $V$. Every integral curve $C\subset V$ with $C\ne E$ and $H\cdot C=0$ is smooth rational and has exactly one of
+\[
+(C^2,E\cdot C)=(-1,1)\qquad\text{or}\qquad(-2,0).
+\]
+Their full intersection matrix is negative definite. If $\sigma\in\operatorname{Aut}(V)$ preserves $H$ and $E$, it preserves this null-curve set and its intersections.
+In particular, this applies to a smooth preserved end of a Kulikov model only after its positive big nef restriction has been identified; it does not produce that restriction or say which end is retained. It says nothing about whether $E$ itself is null, which must be decided from $E^2$ and $H\cdot E$ in the realized model.
+:::
+
+::: {.proof}
+- **<1>1.** Since $H$ is big, Hodge index gives $C^2<0$. Since $C\ne E$ and $E$ is integral, $E\cdot C\ge0$. Adjunction with $K_V=-E$ reads
+  \[
+  C^2-E\cdot C=2p_a(C)-2.
+  \]
+  The left side is at most $-1$, while the right side is at least $-2$. Hence the two displayed solutions are the only integer possibilities, and in either case $p_a(C)=0$. An integral curve of arithmetic genus zero is a smooth rational curve.
+- **<1>2.** Every numerical linear combination of these null classes lies in $H^\perp$. Hodge index for a big line bundle makes the intersection form on that orthogonal complement negative definite, so the full intersection matrix is negative definite. No claim is made here about finiteness of a family of numerical classes until an actual configuration is supplied. The invariance under $\sigma$ follows from $\sigma(H)=H$ and $\sigma(E)=E$, together with functoriality of intersections under automorphisms.
+- **<1>3.** For $C=E$, the comparison $E\cdot C\ge0$ becomes the potentially negative number $E^2$, so <1>1 supplies no null-curve alternative. Knowledge of $E^2$ and of $H\cdot E$ in the actual model is therefore indispensable for deciding whether the conductor contracts. This is why neither positivity nor non-contraction of the conductor is asserted without that geometric input, and no formula $E^2=0$ is assumed.
+- **<1>4.** Q.E.D. [Steps <1>1--<1>2 give the two alternatives and negative definiteness; <1>3 separates the boundary curve and excludes the positivity inference used in the withdrawn exchanged-end model.]
+:::
+
 ::: {.problem #prob:cusp2-245-stable-conductor-comparison title="Required explicit retained conductor at 245"}
 For a chosen realization of the Type II degeneration, identify the normalized map from the nonnormal central quotient $Z_0$ of @prop:cusp2-typeii-normalization to the central stable fibre of @prop:cusp2-245-central-section-ring. State which curves and conductor strata are contracted, how the resulting normalized component is identified with the index-two ${}_2\widetilde B_8$ surface of [@AEGS25, §7.4 and Lemma 6.5(3)], and give the retained total double boundary, the gluing parameters and the four branch-point coordinates explicitly.
 The component type, exact order-two retained normalized log class, and recovery of the Enriques Baily--Borel modulus through [@AEGS25, Theorem 5.9] are already supplied by @prop:cusp2-typeii-normalization. The remaining modulus datum for this specialized degeneration is the explicit marked four-point set, not another proof that its branched double cover recovers $j(E)$. Do not infer that marked set from the bare Type II ray, or use the hypothetical exchanged-end branch family as if it were a cusp-$245$ smoothing. The type $\widetilde D_{10}''$ belongs to the index-one cover $Z'$.
 The component classification does not require the former exchanged-end branch-family calculation. Those alternate end models were not cusp-$245$ smoothings and are withdrawn as evidence about this problem. No regular model with $\iota_{\mathrm{Co}}=w_{\alpha_{10}}\iota_{\mathrm{En}}$, fixed curve, conductor or direct Coble stable pair follows from this Enriques stable-component type; @prob:cusp2-equivariant-contraction, @prob:algebraic-extension, @prob:dlt-quotient, @prob:stable-proj and @prob:component-classification remain separately open in full generality.
+@prop:cusp2-245-null-curves-on-positive-ends separates the arithmetic restriction from the missing geometric input. To apply it, one must provide all of the following for a **genuine realization** of the marked family: actual component effective polarization classes and the positive restriction; the complete effective null configurations and their boundary intersections; the normalized contraction and the induced conductor pushout; and the explicit gluing parameters and four-point coordinates of the chosen realization. The sources read here do not supply that realization by merely giving a $\widetilde D_{16}$ diagram, its central section ring, a Baily--Borel curve, or a different central-fibre example.
+If regular Coble compatibility is used, the realization must additionally furnish a regular $\iota_{\mathrm{Co}}$ with prescribed lattice action, effective fixed curve and preserved ramification. A reflection of the transcendental lattice does not by itself establish this. On a smooth model carrying actual curves $C_9,C_{10},C_{11}$ of @thm:cusp2-no-regular-coble-involution, $w_{\alpha_{10}}$ sends an effective component to a class with negative intersection with $C_9$, so one must construct the appropriate contracted/dlt model before claiming the third regular action. The missing construction is consequently the root-effective marked divisor model with explicit component periods, gluing and any contraction on which all required regular involutions commute, not another theorem of rectangle-independent cohomology or of abstract $\widetilde D_{16}$ component types.
 ::::
-
 ::: {.proposition #prop:cusp2-typeii-coble-root title="The Coble root at the null point is the hyperbolic-plane root $\alpha_{10}$"}
 At the null point of @prop:cusp2-root-wall-stable-type the class $\alpha_{10}$ is a $(-2)$-vector of $\overline T_{\mathrm{En}}$ and a root of a hyperbolic plane. Let $v$ be the left side of the printed relation of [@AEGS25, (3.3)] and $K$ the right side minus the left side, so that $K$ generates the kernel of the Gram matrix of [@AEGS25, Figure 5]. Then
 \[
