@@ -1887,29 +1887,34 @@ Then:
 ::::
 
 ::: {.proof}
-- **<1>1.** The normalization pair is $(V,E)$ with $K_V+E\sim0$, so $(Z,0)$ is slc and its slc strata are $Z$ and $D$.
-  By [@AEGS25, Proposition 4.8 and its proof], $K_{\mathcal Z}$ is numerically trivial and $K_{\mathcal Z}+\epsilon\mathcal R_{\mathcal Z}$ is relatively big and nef.
+- **<1>1.** The finite quotient of the smooth total space $\mathcal X$ by $\iota_{\mathrm{En}}$ is klt by the finite-cover criterion [@KM98, Proposition 5.20].
+  Work with the pair $(\mathcal Z,0)$, whose only slc stratum is $\mathcal Z$.
+  By [@AEGS25, Proposition 4.8 and its proof], $K_{\mathcal Z}$ is numerically trivial and $K_{\mathcal Z}+\epsilon\mathcal R_{\mathcal Z}$ is relatively big and nef over $C$.
   Hence $\mathcal R_{\mathcal Z}$ is relatively big and nef.
-  Its positive self-intersection is constant over the flat family: every positive Cartier multiple of the effective divisor is flat since it contains no vertical component over the DVR.
-  In particular the central self-intersection equals the positive generic one.
-  Since $p$ is finite, $H=p^*L$ is nef and $H^2=r^2R_{Z_0}^2>0$, hence big.
-  Also $E$ is nef because $E^2=0$ and it meets every other integral curve nonnegatively.
-  Since $E$ is numerically nonzero, Hodge index gives $H\cdot E>0$: otherwise $E$ would be a nonzero isotropic class in the negative-definite space $H^\perp$.
-  Since $K_Z$ is numerically trivial, $mL-K_Z$ is nef and is big on $Z$ and positive on $D$ for every $m>0$.
-  Fujino's vanishing theorem for an slc pair therefore gives the first assertion [@Fuj14, Theorem 1.10].
-  The degree-two finite-étale cover $E\to D$ also gives $H\cdot E=2\deg(L|_D)$.
+  For every $m>0$, $m\mathcal L-K_{\mathcal Z}$ is relatively nef and log big over $C$.
+  Fujino's relative vanishing theorem therefore gives
+  \[
+  R^if_*\mathcal O_{\mathcal Z}(m\mathcal L)=0,\qquad i>0,
+  \]
+  and hence $H^i(\mathcal Z,\mathcal L^{\otimes m})=0$ over the affine local base [@Fuj14, Theorem 1.10].
+  No assertion of numerical triviality for the central $K_Z$ is used: its numerically trivial log class is $K_Z+D$, not $K_Z$ itself.
+  Fujino's Definition 2.3 also excludes a boundary containing a conductor component, so the conductor pair is not substituted into this theorem.
 - **<1>2.** For $m>0$, flatness gives the exact sequence
   \[
   0\to\mathcal L^{\otimes m}\xrightarrow{t}\mathcal L^{\otimes m}\to L^{\otimes m}\to0.
   \]
-  By <1>1, multiplication by $t$ is surjective on the finite $A$-module $H^1(\mathcal Z,\mathcal L^{\otimes m})$.
-  Nakayama makes this module zero and yields the required restriction isomorphism in degree $m$.
+  Its long exact sequence, together with <1>1, gives both $H^i(Z,L^{\otimes m})=0$ for $i>0$ and the required restriction isomorphism in degree $m$.
   In degree zero, proper flatness and the connected integral generic fibre give $H^0(\mathcal Z,\mathcal O_{\mathcal Z})=A$, while connectedness, reducedness and projectivity of $Z$ give $H^0(Z,\mathcal O_Z)=\bC$.
   Restriction identifies these unit components and preserves multiplication.
   Taking a Veronese does not change relative Proj, and relative Proj commutes with this base change, proving the second assertion.
-- **<1>3.** The same nef-and-log-big calculation, now with Cartier divisor $L$ and real coefficient $a=1$, satisfies Fujino's basepoint-free hypothesis, so $L$ is semiample [@Fuj14, Theorem 1.16].
-  The positivity in <1>1 proves the conductor assertion.
-- **<1>4.** Q.E.D. [<1>1 gives vanishing and conductor positivity, <1>2 gives the total-to-central comparison, and <1>3 gives semiampleness.]
+- **<1>3.** Apply Fujino's relative basepoint-free theorem to $(\mathcal Z,0)$ with $\mathcal L$ and real coefficient $a=1$: $\mathcal L$ is relatively nef and $\mathcal L-K_{\mathcal Z}$ is relatively nef and log big over $C$.
+  Consequently $\mathcal O_{\mathcal Z}(m\mathcal L)$ is relatively generated for $m\gg0$ [@Fuj14, Theorem 1.16], so its central restriction $L$ is semiample.
+  Independently, every positive Cartier multiple of the effective divisor is flat since it contains no vertical component over the DVR, so its self-intersection is constant over the flat family.
+  The central self-intersection therefore equals the positive generic one, and $H=p^*L$ is nef and $H^2=r^2R_{Z_0}^2>0$, hence big.
+  Also $E$ is nef because $E^2=0$ and it meets every other integral curve nonnegatively.
+  Since $E$ is numerically nonzero, Hodge index gives $H\cdot E>0$: otherwise $E$ would be a nonzero isotropic class in the negative-definite space $H^\perp$.
+  The degree-two finite-étale cover $E\to D$ gives $H\cdot E=2\deg(L|_D)$.
+- **<1>4.** Q.E.D. [<1>1 gives total vanishing, <1>2 gives central vanishing and the total-to-central comparison, and <1>3 gives semiampleness and conductor positivity.]
 ::::
 
 ::: {.proposition #prop:cusp2-245-null-curve-alternatives title="The possible null curves on the normalization at 245"}
