@@ -52,10 +52,8 @@ axioms:
       exit 1
     fi
     cd catdsl_poc
-    cat > /tmp/catdsl-axioms.lean <<'LEAN'
-    import CatDSL.Example.F2Semantic
-    open CatDSL.Example
-    LEAN
+    printf '%s\n' 'import CatDSL.Example.F2Semantic' 'open CatDSL.Example' \
+      '#print axioms card_L' '#print axioms number_table' '#print axioms nth_table' '#print axioms nth_number_L' >/tmp/catdsl-axioms.lean
     lake env lean /tmp/catdsl-axioms.lean
     echo "expect only: propext, Classical.choice, Quot.sound"
 
