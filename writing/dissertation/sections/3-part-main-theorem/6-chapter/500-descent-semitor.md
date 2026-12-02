@@ -100,7 +100,7 @@ Existence of the classifying morphism is a consequence of functoriality and the 
 
 @thm:semifan-restriction gives the cone statement. At cusp $2$ of $\fentwo$, @thm:coble-restricted-semifan checks all its mirror hypotheses and identifies the restricted generalized Coxeter semifan, including the inherited marking. The restricted facet is a fundamental chamber of the full group $W^{(2,4)}(\bar S)$.
 
-The identification of $\normalize{B}$ with the associated semitoroidal compactification is a separate statement; it is @prob:restricted-semifan.
+The identification of $\normalize{B}$ with the associated semitoroidal compactification is supplied by @thm:coble-semitoroidal-normalized-closure and @cor:coble-polarized-semitoroidal-closures, under the full-stabilizer and normalization hypotheses of @rmk:coble-arithmetic-restriction-normalization. The remaining @prob:restricted-semifan concerns only stable-pair combinatorial constancy, not this arithmetic identity.
 
 ::: {.construction
     title="{Folded Semifans and Complete Boundary Stratification}"

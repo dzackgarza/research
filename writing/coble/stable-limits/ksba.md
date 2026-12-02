@@ -52,7 +52,7 @@ For Enriques degenerations the quotient complexes are $\RP^2$ and a disc in Type
 
 For a K3 quotient $\pi\colon X\to Y$ by a nonsymplectic involution, the exceptional curves on $Y$ (irreducible curves of negative self-intersection) have square $-4$, $-2$, or $-1$. A $(-4)$-curve is the image of a pointwise fixed $(-2)$-curve on $X$ and lies in the branch divisor. A $(-2)$-curve lifts to two disjoint $(-2)$-curves exchanged by the involution and misses the branch divisor. A $(-1)$-curve has two possible lifts: one invariant curve meeting the ramification divisor twice, or two exchanged curves meeting once [@AE22, Lemma 4.2]. This distinction matters when a wall of the K3 nef cone descends to a wall of a quotient stable model.
 
-The degree-two K3 model also gives concrete boundary questions for the Enriques and Coble loci. At each Enriques cusp, which folded Coxeter walls survive the quotient by the Enriques involution? Can the K3 integral affine sphere be quotiented to an integral affine $\RP^2$ while keeping the divisor that determines its stable pair? For the Coble locus, how do the commuting Enriques and covering involutions act on the affine complex, and how does the intersection of their ramification data mark the Coble root? Which collisions of affine singularities and equator edges change the stable surface, and which are changes of Kulikov model by flops? The folded Coxeter strata below answer the component question for degree-two Enriques surfaces, and @thm:coble-cusp-admissibility supplies the arithmetic marking test. The geometric contraction question remains part of @conj:restricted_ramification_semifan. A triangulated affine complex alone does not determine a unique smoothing or stable contraction, by @def:d-semistability and [@AET23, §§6–7].
+The degree-two K3 model also gives concrete boundary questions for the Enriques and Coble loci. At each Enriques cusp, which folded Coxeter walls survive the quotient by the Enriques involution? Can the K3 integral affine sphere be quotiented to an integral affine $\RP^2$ while keeping the divisor that determines its stable pair? For the Coble locus, how do the commuting Enriques and covering involutions act on the affine complex, and how does the intersection of their ramification data mark the Coble root? Which collisions of affine singularities and equator edges change the stable surface, and which are changes of Kulikov model by flops? The folded Coxeter strata below answer the component question for degree-two Enriques surfaces, and @thm:coble-cusp-admissibility supplies the arithmetic marking test. The geometric contraction question for a specified stable-pair family remains part of @prob:restricted-semifan, rather than of the now-proved normalized arithmetic restriction. A triangulated affine complex alone does not determine a unique smoothing or stable contraction, by @def:d-semistability and [@AET23, §§6–7].
 
 ::: {.proposition #prop:fen2-limits-are-k3-quotients title="Enriques stable limits are quotients of K3 stable limits"}
 
@@ -331,30 +331,30 @@ So $\mu$ restricts to an isomorphism $\wV \setminus C \to \bar S \setminus \mu(C
 
 ## The restricted ramification semifan
 
-::: {.conjecture #conj:restricted_ramification_semifan}
+::: {.remark #rmk:restricted_ramification_semifan-status title="Normalized arithmetic restriction and the failed literal marking rule"}
 
-The semitoroidal model of the polarized Coble locus is obtained by restricting the Enriques ramification semifan (@def:semitoroidal-compactification) of the degree-$2$ compactification problem to the hyperplane cut out by the Coble root, and keeping exactly those walls (@not:coxeter-polytope-faces) whose relative interiors meet the Coble positive cone (@not:reflection-groups-sign-convention).
-Under this restriction, a Coble wall is irrelevant precisely when every Enriques wall restricting to it is already irrelevant.
+The normalized arithmetic restriction is proved by @thm:coble-semitoroidal-normalized-closure and @cor:coble-polarized-semitoroidal-closures: the normalized closure of the degree-two Heegner locus is the semitoroidal compactification whose maximal cones are the full-dimensional intersections $\mathcal F^k\cap\delta^\perp$, $k=2,3,4,5$, with the induced faces and rank-two compatibility data. @thm:coble-pair-semifan computes those restricted generalized Coxeter semifans and their effective markings. The full setwise stabilizer and normalization hypotheses of @rmk:coble-arithmetic-restriction-normalization are part of the statement, and the actual degree-two group is handled by @thm:gamma-co-is-the-stack-monodromy and @thm:o2-positive-parabolic-families.
+
+The former additional rule that a restricted Coble wall is irrelevant exactly when every Enriques wall restricting to it is irrelevant is false at cusp $3$ node $11$. The replacement is @thm:semifan-restriction(3): intersect the semifan rather than the raw chamber walls and compute the effective marks dihedrally. The arithmetic conclusions are fans at cusps $2,3,4$ and a nonfan at cusp $5$, with two infinite Type II contraction directions at the last. No equal-cone assertion is a statement about stable-pair separation.
 :::
 
 ## Comparison with the KSBA compactification
 
-::: {.conjecture #conj:ksba_semitoroidal_comparison}
+::: {.problem #prob:ksba_semitoroidal_comparison_residual title="Residual geometric comparison after normalized arithmetic restriction"}
 
-After normalization, the KSBA compactification (@def:ksba-compactification) of the polarized Coble locus agrees with the semitoroidal compactification (@def:semitoroidal-compactification) induced by the restricted ramification semifan.
-Degenerations at a marked cusp whose marked roots lie in different $\Gamma_{\Co,2}$-orbits are then not identified in the KSBA boundary.
-That marked-root statement is @conj:no_moduli_loss, and as a statement it is the boundary Torelli statement that an isomorphism of stable pairs over the cusp induces an element of $\Gamma_{\Co,2}$ carrying one marked root to the other, with the converse.
-It is one of the four inputs this identification records (A7, research#650), so the identification cannot be used to establish it.
+The normalized polarized arithmetic closure is already identified by @cor:coble-polarized-semitoroidal-closures with the restricted semitoroidal compactification, through the normalization and stable-pair birationality inputs of @cor:coble-degree-two-ksba-normalization. This concerns the normalized closure, not the unnormalized boundary and not a universal stable-pair moduli space for the unpolarized stack.
+
+The remaining assertion is the marked-root boundary Torelli problem @conj:no_moduli_loss: determine whether an isomorphism of stable pairs over a cusp induces an element of $\Gamma_{\Co,2}$ carrying one marked root to the other, and conversely. That belongs to #650 and is not a hypothesis of the normalized arithmetic restriction in research#739. It is also weaker than #671's Target B, which further requires the direct projective comparison and all four period-map compatibilities.
 :::
 
 ::: {.proposition #prop:ksba-period-extension-conditional title="Period extension under the compactification comparison"}
 
-If @conj:ksba_semitoroidal_comparison holds, then the period map of the polarized Coble locus extends from the normalization of its KSBA compactification (@def:ksba-compactification) to the Baily--Borel compactification of its period quotient.
+If @prob:ksba_semitoroidal_comparison_residual holds, then the period map of the polarized Coble locus extends from the normalization of its KSBA compactification (@def:ksba-compactification) to the Baily--Borel compactification of its period quotient.
 :::
 
 ::: {.proof}
 
-Under the conjectured identification, the normalized KSBA space is semitoroidal. Compose this identification with the semitoroidal morphism to the Baily--Borel compactification in @cor:toroidal-to-baily-borel. On the interior, the composite is the original period map.
+Under the residual comparison, the normalized KSBA space is semitoroidal. Compose this identification with the semitoroidal morphism to the Baily--Borel compactification in @cor:toroidal-to-baily-borel. On the interior, the composite is the original period map.
 :::
 
 
@@ -456,7 +456,7 @@ The two readings of the preceding remark are two conventions for what a marking 
 
 **The Enriques convention.** The marking is taken on the ambient Enriques lattice, so markings are considered modulo $\gent$; the marked root is then $[h\delta]$ for the marking $h$, and by @thm:coble-cusp-admissibility(1) the values at a marked cusp are exactly its admissible roots. On this convention the marked root is data of the marking, so the separation statement is a statement about the forgetful map from markings to stable pairs and not about curves on $\bar S$.
 
-**Where the content is.** On the Coble convention the statement is a corollary of @prop:coble-marking-class-is-heegner and is settled. On the Enriques convention the semitoroidal compactification of $\bD(T_\Co)/\Gamma_{\Co,2}$ has boundary data determined by its semifan, so it does not follow merely from inequivalence of decorated roots that their images are distinct; what such a statement can carry is then the transport to the KSBA boundary, which is the identification of @conj:ksba_semitoroidal_comparison, A7 of research#650, whose own question is when a semitoroidal compactification restricted to a Heegner divisor is semitoroidal.
+**Where the content is.** On the Coble convention the statement is a corollary of @prop:coble-marking-class-is-heegner and is settled. On the Enriques convention the semitoroidal compactification of $\bD(T_\Co)/\Gamma_{\Co,2}$ has boundary data determined by its semifan, so it does not follow merely from inequivalence of decorated roots that their images are distinct; what such a statement can carry is then the transport to the KSBA boundary, which is the identification of @prob:ksba_semitoroidal_comparison_residual, A7 of research#650, whose own question is when a semitoroidal compactification restricted to a Heegner divisor is semitoroidal.
 So the KSBA-boundary form of the marked-root statement is not a statement that research#759 proves on the second convention: what this page carries of it is the definition of the root (@def:coble-marked-root), the proof that it is $[\pm\delta]$ in the Coble convention (@prop:coble-marking-class-is-heegner), the form of what the comparison would transport (this remark), and the complete decision of the orbit question at cusp $5$ by the invariant and positive witness of @prop:coble-root-orbits-cusp-five.
 
 :::
