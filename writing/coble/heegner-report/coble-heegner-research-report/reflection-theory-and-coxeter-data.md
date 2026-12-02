@@ -260,7 +260,7 @@ For the four embeddings and root lists used in @thm:coble-pair-semifan, the dist
 :::
 
 ::: {.proof}
-Use $p=\alpha+(\alpha,\delta)\delta/2$ for each non-cut root. The integral vectors are those in \texttt{computations/reports/coble\_enriques-white-root-facets.py}; the complete square, integrality and proportional-hyperplane tests are also the inputs to @thm:coble-pair-semifan. There are $9,11,10,13$ distinct primitive normals, all integral in $K_v$, with squares $-2$ or $-4$.
+Use $p=\alpha+(\alpha,\delta)\delta/2$ for each listed wall root $\alpha$ other than $\delta$. The integral vectors are those in \texttt{computations/reports/coble\_enriques-white-root-facets.py}; the complete square, integrality and proportional-hyperplane tests are also the inputs to @thm:coble-pair-semifan. There are $9,11,10,13$ distinct primitive normals, all integral in $K_v$, with squares $-2$ or $-4$.
 
 Here is the finite discriminant membership check for all the long normals. Number the input roots by the one-based \texttt{ROOTS} lists in that file, not by a different figure convention. Let $i$ denote the $i$th simple-root class in $V$, and put $I=2+5+7$ in the binary space. In every row the $h$ coordinate of $p$ is even.
 

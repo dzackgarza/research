@@ -64,7 +64,9 @@ The Riemann--Roch argument above excludes all roots of $T_\Co$ and says nothing 
 
 **What this proves for @prob:autonomous-theorem.** The exact period image of the actual auxiliary one-node cover-tuple stack is now @thm:B24, and its universal denominator is the chamber-free $\Gamma_{\mathrm{lab}}$ of @thm:B25. The memberwise chamber subgroup is a different, varying group. The unpolarized classical Coble period description is [@DK13, Proposition 3.2], with its independently proved universal cover monodromy @thm:gamma-co-is-the-stack-monodromy. Comparing these actual functors, their precise essential images and their relative divisors remains @prob:projective-coverage and @prob:cover-singular-equivalence; the one-node period theorem does not identify them by definition.
 
-The whole root arrangement is excluded, while the actual split-fibre member in @thm:direct-period-meets-minus-four realizes a square-$-4$ hyperplane outside the excluded $121$-class set. Thus the excluded arrangement is a proper, nonempty part of the negative Heegner arrangement. The remaining autonomous compactification and stable-boundary assertions retain their full scope in research#661 and research#671.::: {.remark #rmk:coble-discriminant-levels title="Discriminant values, divided vectors and the 121 excluded classes"}
+The whole root arrangement is excluded, while the actual split-fibre member in @thm:direct-period-meets-minus-four realizes a square-$-4$ hyperplane outside the excluded $121$-class set. Thus the excluded arrangement is a proper, nonempty part of the negative Heegner arrangement. The remaining autonomous compactification and stable-boundary assertions retain their full scope in research#661 and research#671.
+
+::: {.remark #rmk:coble-discriminant-levels title="Discriminant values, divided vectors and the 121 excluded classes"}
 For $q_L([x])=x^2\bmod2\ZZ$, the numbers of classes at the four possible values are
 
 | lattice | $q=0$ | $q=\frac12$ | $q=1$ | $q=\frac32$ |

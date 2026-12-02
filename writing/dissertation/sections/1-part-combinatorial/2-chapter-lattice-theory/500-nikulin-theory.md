@@ -1,114 +1,76 @@
 ### Nikulin's Embedding Theorems {#section-2-5}
 
-Throughout this section, we adopt some simplifying notational conventions: for any lattice $L$, writing $\signature(L) = (p, q)$, we define $\tau(L) = p+q$, $\min \signature(L) = \min\theset{p, q}$, and $\max\signature(L)$ similarly.
-Let $S \injects L$ be an embedding of lattices.
-We say $L$ is an **overlattice** of $S$ if $\iota(S)$ is a finite index sublattice.
-We will be primarily interested in the case where $S\injects L$ is a primitive embedding with $T\definedas S^{\perp L} \injects L$ its (primitively embedded) orthogonal complement.
-In this situation, $L$ is an overlattice of $S\oplus T$, and we would like to know when it is of index 1. When this happens, we will say that $S$ **splits** $L$.
-We first note a basic tool: for any lattice $L$, there is a canonical primitive embedding \begin{align*}
-\delta: L(2) &\to L \oplus L \\
-v &\mapsto (v, v)
-\end{align*}
+Throughout this section the lattices are nondegenerate symmetric integral $\ZZ$-lattices, and $E_8$ denotes the negative-definite root lattice. For $\signature(L)=(p,q)$ write $\tau(L)=p+q$. Primitive embeddings, overlattices and orthogonal splittings are those of @def:primitive-embedding, @def:overlattice and @def:lattice-split; these are different conditions. If $S\hookrightarrow L$ is primitive and $T=S^{\perp L}$, then $S\perp T\hookrightarrow L$ has finite index, and it is an orthogonal splitting exactly when that index is one.
+
+The diagonal map $\delta:L(2)\to L\perp L$, $v\mapsto(v,v)$, is an isometric primitive embedding. Its cokernel as an abelian group is $L$, via $(x,y)\mapsto y-x$; its pairing is doubled because $(v,v)\cdot(w,w)=2(v,w)$.
 
 #### Scattone's Methods
 
-::: {.remark
-    title="Scattone's Method: Enumerating Boundary Components via Niemeier Lattices"
-    #rmk:scattone-method-niemeier
-}
-To motivate the detailed study of primitive embeddings, we note that the method of @Sca87 provides a concrete arithmetic approach to enumerating $0$-cusps in the Baily–Borel compactification $\bbcpt{\ftd}$ of the moduli space of degree-$2d$ polarized K3 surfaces.
-
-By the classification of boundary components for arithmetic quotients of Hermitian symmetric domains [@BB66], $0$-cusps correspond to $\Gamma_{2d}$-orbits of primitive isotropic lines $I \subset L_{2d}$, where
+::: {.remark #rmk:scattone-method-niemeier title="Isotropic boundary lattices and Niemeier complements"}
+For the degree-$2d$ period lattice
 $$
-\lkttd \definedas  \generators{-2d} \oplus U^{ 2} \oplus E_8^{ 2}
+L_{2d}=\langle-2d\rangle\perp U^{\perp2}\perp E_8^{\perp2}
 $$
-is the rank-$21$ lattice of signature $(2,19)$ associated to degree-$2d$ polarized K3 surfaces.
+of signature $(2,19)$, zero-cusps correspond to orbits of primitive isotropic lines, and one-cusps to orbits of primitive totally isotropic planes, under the chosen arithmetic period group (@thm:baily-borel-isotropic-boundary). Their quotients have signatures $(1,18)$ and $(0,17)$ respectively. A quotient lattice does not retain all limiting mixed Hodge or gluing data.
 
-Each such cusp corresponds to a degeneration of K3 surfaces with associated lattice $I^\perp / I$, an even lattice of signature $(1,18)$, which encodes the limiting Hodge structure for degenerations to that cusp.
-@Sca87 classified boundary components by studying primitive embeddings $U\injects L$ where $L$ is one of the $24$ **Niemeier lattices** -- the even, negative-definite, unimodular lattices of rank $24$.
-For each such embedding $U \injects L$, the orthogonal complement $T \definedas  U^{\perp_L}$ is an even, negative-definite, unimodular lattice of rank $22$.
-These are the possible isometry classes of lattices of the form $I^{\perp}/I$ at $0$-cusps of $\bbcpt{\ftd}$.
-The enumeration of $0$-cusps is thus reduced to counting the orbits of primitive embeddings $U \injects L$ for each Niemeier lattice $L$ up to $\Orth(L)$, where @Sca87 establishes that each such orbit corresponds to a *distinct* $0$-cusp, allowing for an explicit enumeration and thus an understanding of the entire cusp diagram for $\ftd$ for a wide range of values of $d$.
-From this, we find that the class number $\cl(T)$ directly influences the number of 0-cusps, and representatives of isometry classes can be used to provide an explicit indexing set.
+The Niemeier construction in [@Sca87, Proposition 6.1.2] concerns the negative-definite rank-$17$ plane quotients in the genus of $\langle-2d\rangle\perp E_8^{\perp2}$, with the precise divisibility restriction in @prop:scattone-niemeier-complements. Choose a primitive vector $v\in E_8$ with $v^2=-2d$ and put $N=v^\perp$, of rank seven. The relevant lattices arise as complements of primitive embeddings of $N$ into the negative-definite rank-$24$ Niemeier lattices. The residual integral gluing and the chosen period-group orbits still determine the actual cusp classification.
+
+There is no isometric embedding of $U$ into a negative-definite lattice: a nonzero isotropic vector of $U$ would remain isotropic. In particular the earlier rank-$22$ complements of purported $U$ embeddings cannot model the hyperbolic rank-$19$ zero-cusp quotients. The degree-two example and its four plane-quotient classes are @ex:scattone-f2-diagram.
 :::
 
 #### Existence and Uniqueness
 
-::: {.theorem
-    title="Nikulin's Analog of Witt's Theorem [@Nik80, Thm. 1.14.4]"
-    #thm:nik79-1-14-4
-}
-Let $S$ be an even lattice and $L$ an even unimodular lattice.
-Then
+::: {.theorem #thm:nik79-1-14-4 title="A primitive-embedding existence and uniqueness criterion"}
+Let $S$ be even of signature $(s_+,s_-)$ and $L$ even unimodular of signature $(l_+,l_-)$. Put $c=\rank L-\rank S$ and $A_{S,p}=(A_S)_p$. Assume all of the following:
 
-1. **The weak case:**  
-  If $\signature(L) > \signature(S)$ and
-  $\rank(L) - \rank(S) \geq 2 + \ell(A_S)$,
-  then there exists a primitive embedding $S \injects L$ that is unique up to isometry.
+1. $l_+>s_+$ and $l_->s_-$.
+2. $c\geq\ell(A_{S,p})+2$ for every odd prime $p$.
+3. Either $c\geq\ell(A_{S,2})+2$, or $c=\ell(A_{S,2})$ and the quadratic form on $A_{S,2}$ contains $u_2^+(2)$ or $v_2^+(2)$ as an orthogonal summand.
 
-1. **The generic case:**  
-  If $\signature(L) > \signature(S)$ and
-  $\rank(L) - \rank(S) \geq 2 + \max_{p \neq 2} \ell(A_{S_p})$,
-  then there exists a primitive embedding $S \injects L$ that is unique up to isometry.
+Here $u_2^+(2)$ and $v_2^+(2)$ are the forms on $(\ZZ/2)^2$ with respective values
+$$
+q_u(x,y)=xy\pmod{2\ZZ},\qquad
+q_v(x,y)=x^2+xy+y^2\pmod{2\ZZ}
+$$
+for $x,y\in\{0,1\}$, as in [@Nik80, §1.8]. Then there exists a primitive embedding $S\hookrightarrow L$, and any two such embeddings differ by postcomposition with an element of $\Orth(L)$ [@Nik80, Theorem 1.14.4].
 
-1. **The exceptional 2-adic case:**  
-  If $\signature(L) > \signature(S)$ and
-  $\rank(L) - \rank(S) = \ell(A_{S_2})$,
-  then a primitive embedding exists **if and only if** there exists some $q'$ such that $q_S$ satisfies
-  $$
-  q_S \cong u_{+}^{(2)}(2) \oplus q' \quad \textor \quad q_S \cong v_{+}^{(2)}(2) \oplus q'
-  .$$
+In particular the two strict signature inequalities and the all-prime bound
+$$c\geq\ell(A_S)+2$$
+suffice. These are sufficient criteria; none of the three numbered requirements is a separate alternative theorem.
 :::
 
 ::: {.proof}
-
-This is [@Nik80, Thm. 1.14.4], in its three cases: the weak case under the discriminant-length bound, the generic case where only the odd part of the discriminant counts, and the exceptional 2-adic case, in which existence is not automatic but is equivalent to the displayed decomposition of $q_S$.
+The conjunction of (1)--(3) is [@Nik80, Theorem 1.14.4]. For the final assertion use
+$\ell(A_S)=\max_p\ell(A_{S,p})$: the all-prime bound implies (2) and the first alternative of (3).
 :::
 
+For completeness, the equality $\ell(A)=\max_p\ell(A_p)$ holds for every finite abelian group. A generating set projects to generators of each primary part, giving the lower bound. For the upper bound put $m=\max_p\ell(A_p)$, choose $m$ generators in every primary part, padding by zeros, and add their corresponding entries to obtain $m$ elements of $A$. Chinese-remainder idempotents isolate each primary component from these elements, so they generate $A$. Thus $\ZZ/2\oplus\ZZ/3$ is cyclic, generated by $(1,1)$, and has length one; it is the same group as $\ZZ/6$. The group $(\ZZ/2)^2$ has length two. The sharper clause of the theorem concerns the actual quadratic form at two, not a failure of this generator-length equality.
 
-We note that this is not how @Nik80 originally states the theorem, but rather extracts the case that is more commonly used in applications for clarity.
-The generic case is both necessary and sufficient for the existence and uniqueness of a primitive embedding, The weak case, which uses the global invariant $\ell(A_S)$ is easier to check in practice, but only gives a sufficient condition and is thus strictly weaker than the generic case.
-This is because if $A$ is any finite abelian group, one can consider the primary decomposition $A = \bigoplus_p A_p$, and there is an inequality $\max_p \ell(A_p) \leq \ell(A) \leq \Sum_p \ell(A_p)$.
-Thus, using $\ell(A_S)$ in place of $\max_{p \neq 2} \ell(A_{S_p})$ can exclude embeddings that the generic case would allow.
-
-The weak and generic embedding criteria for Nikulin's theorem coincide if and only if the minimal number of generators of the group equals the maximum of the minimal numbers of generators of its $p$-primary parts, i.e., $\ell(A) = \max_p \ell(A_p)$.
-When $\ell(A) > \max_p \ell(A_p)$, the weak criterion requires a larger difference in ranks than the generic criterion, and thus gives only a sufficient (not necessary) condition for embedding.
-This is best illustrated through concrete examples:
-
-Let $A = \ZZ_6 \cong \ZZ_2 \times \ZZ_3$.
-Then $A_2 = \ZZ_2$ with $\ell(A_2) = 1$, and $A_3 = \ZZ_3$ with $\ell(A_3) = 1$.
-Since $A$ is cyclic, we have $\ell(A) = 1$, and $\max\{\ell(A_2), \ell(A_3)\} = 1$.
-The weak and generic criteria coincide, since $\ell(A) = \max\{\ell(A_2), \ell(A_3)\}$.
-
-Let $A = \ZZ_2 \oplus \ZZ_3$.
-Then $A_2 = \ZZ_2$ with $\ell(A_2) = 1$, $A_3 = \ZZ_3$ with $\ell(A_3) = 1$, and $\ell(A) = 2$, since both factors are needed to generate $A$.
-We have $\max\{\ell(A_2), \ell(A_3)\} = 1$, and the weak criterion now requires rank difference $d$ to satisfy $d\geq 2 + 2$, while the generic criterion only requires $d \geq 2 + 1$.
-Thus, the weak case is strictly weaker and more restrictive: it may exclude embeddings allowed by the generic criterion.
-Similarly, let $A = \ZZ_2 \oplus \ZZ_2$ Then $A_2 = \ZZ_2 \oplus \ZZ_2$ with $\ell(A_2) = 2$, and $\ell(A) = 2$ with $\max\{\ell(A_2)\} = 2$.
-Here, the weak and generic criteria again coincide.
-Thus the weak criterion is **always** sufficient, but only necessary when $\ell(A) = \max_p \ell(A_p)$, and the actual difference between the two cases depends highly on the structure of the group in question.
-When $\ell(A) > \max_p \ell(A_p)$, the weak criterion is strictly more restrictive and does not capture all cases allowed by the generic condition.
+::: {.example #ex:nikulin-odd-primes-insufficient title="The odd-primary inequalities do not suffice"}
+Take $S=A_1^{\perp16}$ and $L=U\perp E_8^{\perp2}$. Their signatures are $(0,16)$ and $(1,17)$, so both strict inequalities hold, and $c=2$ satisfies every odd-primary bound because $A_S=(\ZZ/2)^{16}$. A primitive embedding would have a rank-two complement $T$ with $A_T\simeq A_S$ by unimodular gluing. But the discriminant group of a rank-two integral lattice is the cokernel of a two-by-two Gram matrix and has at most two generators. This contradicts $\ell(A_S)=16$. Thus omitting condition (3) makes the stated embedding conclusion false.
+:::
 
 #### Finiteness
 
-::: {.proposition #prop:finiteness-of-embeddings-for-even-unimodular-lattices
-  title="Finiteness of embeddings for even, unimodular lattices"
-}
-If $S$ and $L$ are even lattices and $L$ is unimodular, then $\Emb(S, L)$ is a finite set.
+::: {.proposition #prop:finiteness-of-embeddings-for-even-unimodular-lattices title="Finiteness of primitive-embedding classes"}
+For even nondegenerate lattices $S,L$ with $L$ unimodular, the orbit set
+$$
+\Orth(L)\backslash\Emb(S,L)
+$$
+of @def:coble-embedding-equivalence is finite. Consequently its further quotient by $\Orth(S)$ is finite. The set of embedding morphisms $\Emb(S,L)$ need not be finite.
 :::
 
 ::: {.proof}
-By [@Nik79a, Prop. 1.6.1], such a primitive embedding $\iota: S \injects L$ is determined by an isometry $\gamma: A_{S} \iso A_{T}(-1)$, two such primitive embeddings are equivalent if and only if $\gamma_{1}$ is conjugate to $\gamma_{2}$ under $\Orth\left(A_{T}\right)$, and $\iota_{1}\left(S_{1}\right) \iso \iota_{2}\left(S_{2}\right)$ are equivalent primitive sublattices if $\exists(\phi, \psi) \in \Orth(S) \oplus \Orth(T)$ such that $\left.\gamma_{1} \circ \phi\right|_{A_{S}}=\left.\psi\right|_{A_{T}} \circ \gamma_{2}$.
-Since $A_{S}, A_{T}$ are finite abelian groups, $\Isom\left(A_{S}, A_{T}\right)$ is a finite set, as is $\Orth\left(A_{T}\right)$.
-Moreover, noting that if $S_{1} \iso S_{2}$ then $A_{S_{1}} \iso A_{S_{2}}$ and thus $\Emb\left(S_{1}, L\right) \cong \Emb\left(S_{2}, L\right)$, so $\Emb(S, L)$ only depends on the isometry class of $S$.
-Since gen $(S)$ is a finite set, there are only finitely many isometry classes of $S$, so the class group $\cl(S)$ is finite and thus $\Emb(S, L)$ a finite set.
+For a primitive embedding the complement $T$ has the fixed complementary signature and discriminant quadratic form $-q_S$. These determine its genus [@Nik80, Corollary 1.9.4], which has finitely many integral isometry classes [@Sca87, §3.4]. For each possible $T$, the finite set of anti-isometries $A_{S,q}\simeq A_{T,q}(-1)$ supplies all unimodular gluings. Quotienting these finite sets by the complement isometries gives the embedding classes [@Nik80, Proposition 1.6.1]; restricting to gluings isometric to the prescribed $L$ preserves finiteness. This is also @prop:embedding-finiteness.
+
+To see the distinction from morphisms, take $S=\langle2\rangle$ and $L=U\perp U$, with hyperbolic bases $e_i,f_i$. For every $n\in\ZZ$ the vector $e_1+f_1+ne_2$ is primitive and has square two. These give infinitely many distinct primitive maps $S\to L$.
 :::
 
 #### Splitting
 
 ::: {.remark #rmk:discriminant-form-and-anti-isometry title="Discriminant form and anti-isometry"}
 The discriminant group $A_S = S^\vee/S$ of $S$ carries a finite quadratic form $q_S$.
-The structure of the orthogonal complement $T$ and the existence of an overlattice are governed by the existence of an **anti-isometry** between $(A_S, q_S)$ and $(A_T, -q_T)$.
+The structure of the orthogonal complement $T$ and the existence of an overlattice are governed by the existence of an **isometry** $(A_S,q_S)\simeq(A_T,-q_T)$, equivalently an anti-isometry $(A_S,q_S)\to(A_T,q_T)$.
 This anti-isometry encodes the gluing data for constructing $L$ as an overlattice of $S \oplus T$.
 The following results collect the relevant facts for this aspect of the theory:
 :::
@@ -117,7 +79,7 @@ The following results collect the relevant facts for this aspect of the theory:
     title="Primitive Embedding Theorem [@PS24, Prop. 15.1.1]"
     #thm:primitive-embedding-corrected
 }
-Let $S$ be a primitive non-degenerate sublattice of a unimodular lattice $L$, and let $T = S^{\perp L}$ be its orthogonal complement.
+Let $S$ be a primitive nondegenerate sublattice of an even unimodular lattice $L$, and let $T = S^{\perp L}$ be its orthogonal complement.
 Then:
 
 1. $S \oplus T$ is a sublattice of $L$ of finite index.
@@ -143,16 +105,20 @@ For (3), an element of $L$ that is not in $S\oplus T$ pairs integrally with $S$ 
 
 Throughout this section, for a discriminant group $(G, q)$, we write $G(n)$ for the group $G$ with quadratic form $\tilde q \definedas n q$.
 In particular, $G_1\iso G_2(-1)$ are isometric by a map $f$ if and only if $G_1\cong G_2$ as groups and $q_1(v) = -q_2(f(v))$ for all $v\in G_1$.
-Let $L$ be as above; a primitive embedding $S \injects L$ with $T\definedas S^{\perp L}$ is uniquely determined by the choice of
-
-1. A subgroup $H \leq A_{L}$, the *embedding subgroup*, and
-
-2. An isometry $\gamma: H \iso H^{\prime} \iscontainedin A_{S}$, the *embedding isometry*, where $H'$ is the image of $H$.
-
-Letting $\Gamma$ be the graph of $\gamma$ in $A_{L} \oplus A_{S}(-1)$, one has $A_{T}=\Gamma^{\perp} / \Gamma$ and we note that there is a discriminant formula
+For a primitive embedding $S\hookrightarrow L$, the finite subgroup data alone do not determine its integral complement. With a candidate complement $T$, the construction @cons:embedding-gluing-data retains subgroups $H_S\subseteq A_{S,q}$ and $H_T\subseteq A_{T,q}$ and an anti-isometry $\gamma:H_S\to H_T$. Its graph $H\subseteq A_{S,q}\perp A_{T,q}$ is isotropic. The inverse image of $H$ in $S^\vee\perp T^\vee$ is an even lattice $M_\gamma$ containing both $S$ and $T$ primitively. To obtain an embedding into the prescribed target one must also require an isometry $M_\gamma\simeq L$. The discriminant and index formulas are
 $$
-|\disc{T}|=\frac{|\disc{L}| \cdot|\disc{S}|}{(\sharp H)^{2}}
-.$$
+A_{M_\gamma,q}\simeq H^\perp/H,\qquad
+|\disc T|=\frac{|\disc L|\,|H|^2}{|\disc S|}.
+$$
+The equivalence relation uses the actual images of $\Orth(S)$ and $\Orth(T)$ on their discriminant forms; retaining the source marking omits the $\Orth(S)$ quotient (@def:coble-embedding-equivalence). It does not replace these images by full finite orthogonal groups.
+
+An equivalent necessary description from the fixed $S,L$ side uses subgroups $H_L\subseteq A_{L,q}$ and $H'_S\subseteq A_{S,q}$ with an isometry $\gamma':H_L\to H'_S$. For its graph $\Gamma\subseteq A_{L,q}\perp A_{S,q}(-1)$ one has
+$$
+A_{T,q}\simeq\Gamma^\perp/\Gamma,\qquad
+|\disc T|=\frac{|\disc L|\,|\disc S|}{|H_L|^2}
+$$
+[@Nik80, Proposition 1.15.1]. The integral isometry class of $T$, the displayed discriminant identification and the target-isometry condition remain necessary data. Knowing this finite quadratic form alone fixes a genus, not an embedding or a particular integral complement.
+
 Now let $\iota:S\hookrightarrow L$ be a full-rank inclusion of even integral lattices; identify them in their common rational quadratic space and set $H_L=L/S$. Then $S\subset L\subset L^\vee\subset S^\vee$ and $H_L$ is a finite subgroup of $A_S$. Unimodularity of $L$ is a separate possible condition and is not needed for the overlattice correspondence.
 Using the chain of embeddings $S \injects L \injects L^{\vee} \injects S^{\vee}$ to produce embeddings $H_{L} \injects L^{\vee} / S \injects A_{S}$, one can regard $H_L$ as a subgroup of $A_S$.
 Conversely, for a subgroup $H \leq A_{S}$, write $\eta: S^{\vee} \to A_{S}$ and define a lattice $S_{H}\definedas \inverseof{\eta}(H) \iscontainedin S^{\vee}$.
@@ -182,7 +148,7 @@ $$
 [L: S \oplus T]^{2}=\frac{\disc{S \oplus T}}{\disc{L}}=\frac{\disc{S} \cdot \disc{T}}{\disc{L}}=1 .
 $$
 Finally, a pair of isometries of $S$ and $T$ lifts to an isometry of $L$ if and only if they preserve $H_{L}$, or equivalently commute with the glue map.
-Thus given $S\injects L$ as above with $T\definedas S^{\perp L}$, even if $S$ does not split $L$, we still have a way to construct isometries on $L$: one first constructs isometries $f_S\in \Orth(S)$ and $f_T \in \Orth(T)$ such that the restricted action of $f_S$ to $A_S$ and that of $f_T$ to $A_T$ agree, using the anti-isometry $A_S\iso A_T(-1)$, then produces a lift of $f_S \oplus f_T$ to an element of $f\in \Orth(L)$ that restricts to both $f_S$ and $f_T$.
+Thus given $S\injects L$ as above with $T\definedas S^{\perp L}$, even if $S$ does not split $L$, we still have a way to construct isometries on $L$: one first constructs isometries $f_S\in \Orth(S)$ and $f_T \in \Orth(T)$ such that the restricted action of $f_S$ to $A_S$ and that of $f_T$ to $A_T$ agree, using the isometry $(A_S,q_S)\iso(A_T,-q_T)$, then produces a lift of $f_S \oplus f_T$ to an element of $f\in \Orth(L)$ that restricts to both $f_S$ and $f_T$.
 In particular, $f$ stabilizes both $S$ and $T$, and thus defines isometries in the stabilizers $\Stab_{\Orth(L)}(S)$ and $\Stab_{\Orth(L)}(T)$.
 :::
 

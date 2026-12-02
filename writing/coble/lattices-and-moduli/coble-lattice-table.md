@@ -331,7 +331,7 @@ For very general members of (a) and (b), respectively, the Picard lattices in @t
 $$
 U\perp D_8^{\perp2},\qquad U\perp E_7^{\perp2}\perp A_1^{\perp2}.
 $$
-In (a) the table presents the same lattice as $\mathrm{II}_{1,1}(2)\oplus D_8\oplus E_8$. The root lattice of each singular fibre of either ruling is $D_4$.
+In (a) the table presents the same lattice as $\mathrm{II}_{1,1}(2)\oplus D_8\oplus E_8$, and the root lattice of each singular fibre of either ruling is $D_4$. The fibre types of (b) are the distinct configurations in @lem:coble-ruling-fibres.
 
 :::
 

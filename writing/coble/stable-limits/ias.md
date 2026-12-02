@@ -410,12 +410,29 @@ superpotential or categorical equivalence forms part of the answer?
 
 ## Marked-root structures for the Coble locus
 
-::: {.question #qst:equivariant_triangulation}
-
+::: {.question #qst:equivariant_triangulation title="Triangulation equivariant for the full stabilizer of the cusp data"}
 
 Research: [research#655](https://github.com/dzackgarza/research/issues/655).
 
-Use the Coble integral-affine model sought in @qst:ias-sterk-symmetry-realization. Specify its integral-affine singularity charts, the finite affine action, an embedded piecewise integral-linear graph representing the marked root $r$, and the component line-bundle data for the divisor. The necessary numerical relation $\lambda\cdot r=0$ does not specify these data.
+Fix the polarized moduli functor and the group $\Gamma\leq\Orth^+(T)$ used for its period problem. A geometric assertion uses its universal monodromy group; replacing that group by an arithmetic candidate requires the comparison in @prob:group-identification. For a primitive isotropic vector $e\in T$, put
+$$
+L_e=e^\perp/\ZZ e,\qquad
+G_e=\operatorname{im}\bigl(\operatorname{Stab}_\Gamma(e)\to\Orth(L_e)\bigr).
+$$
+The polarization and level conditions are already part of $\Gamma$. Fix the integral monodromy invariant $\lambda\in L_e$ and the additional marked root $r\in L_e$, with $\lambda\cdot r=0$, and define the full stabilizer of these marked cusp data by
+$$
+G_{e,\lambda,r}=\{g\in G_e:g\lambda=\lambda,\ gr=r\}.
+$$
+These are vector stabilizers. If a moduli problem forgets either sign or retains only a ray, state and compare its larger setwise stabilizer explicitly.
 
-For each model in the stated Coble family, construct an invariant unimodular triangulation after the allowed integral dilation, finite base change and compatible refinements. Require the graph representing $r$ to be a subcomplex, retain the divisor data, and describe the action and triangulation at every singular vertex, including nonsimple singularities. Prove that the resulting local and global data satisfy the hypotheses of the specific Kulikov/divisor-model realization theorem used in @qst:ias-model-correspondence. The construction of the affine action and root representative is part of research#785; this question retains the entire compatible triangulation and realization-hypothesis obligation of research#655.
+For the Coble integral-affine model $B$ sought in @qst:ias-sterk-symmetry-realization, construct the action
+$$
+G_{e,\lambda,r}\longrightarrow
+\operatorname{Aut}_{\mathrm{IA}}(B,R_{\mathrm{IA}},\mathcal G_r),
+$$
+where $R_{\mathrm{IA}}$ is the full divisor of @def:integral-affine-divisor, including its component line bundles, and $\mathcal G_r$ is the embedded piecewise integral-linear graph realizing $r$. The automorphisms preserve the singularity charts and these decorations. Prove that this action induces the prescribed stabilizer action under the mirror and specialization comparisons; an arbitrary chosen finite group is not the required action. Determine its kernel and whether its image is finite.
+
+For every model in the stated Coble family, construct a unimodular triangulation invariant under this full action after the allowed integral dilation, finite base change and compatible refinements. Require $\mathcal G_r$ and the weighted divisor graph to be subcomplexes; retain the component line bundles and describe the action and triangulation at every singular vertex, including nonsimple singularities. Prove the hypotheses of the particular Kulikov/divisor-model realization theorem used in @qst:ias-model-correspondence.
+
+Finiteness of the effective action is a necessary step, not an extra assumption that weakens the target. An action preserving a finite triangulation permutes its finitely many vertices; an integral-affine automorphism in the kernel fixes each regular triangle pointwise, hence fixes $B$ by continuity. Thus such an action has finite image. If the proposed stabilizer action has infinite image, identify the obstruction and determine the appropriate model or precise equivariant replacement; restricting to an arbitrary finite subgroup does not answer this question. The realization of $B$, its root and its action belongs to research#785, and this issue retains the full stabilizer comparison, compatible triangulation and realization-hypothesis obligations.
 :::

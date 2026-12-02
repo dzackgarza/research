@@ -4,67 +4,76 @@
 
 ::: {.definition #def:lattice-split title="Orthogonal splitting" defines="orthogonal splitting"}
 
-Let $\iota_S\colon S\injects L$ be a primitive embedding (@def:primitive-embedding), and let
-$\iota_T\colon T\injects L$ represent its orthogonal-complement subobject (@def:subobject-relation).
-The pair induces the orthogonal-sum morphism
+Let $\iota_S:S\hookrightarrow L$ and $\iota_T:T\hookrightarrow L$ be embeddings of bilinear lattices. They give an $R$-linear map
 $$
-j_{\iota_S}\colon S\oplus T\too L,
-\qquad
-(s,t)\longmapsto\iota_S(s)+\iota_T(t).
+j:S\oplus T\longrightarrow L,\qquad (s,t)\longmapsto\iota_S(s)+\iota_T(t).
 $$
-The embedding $\iota$ *splits (@def:lattice-split)* when $j_\iota$ is an isomorphism (@def:isomorphism-of-objects).
+They give an **orthogonal splitting** when this map is an isometry $S\perp T\simeq L$. Equivalently, $j$ is an isomorphism of modules and both mixed pairings $\beta_L(\iota_S S,\iota_T T)$ and $\beta_L(\iota_T T,\iota_S S)$ vanish.
 :::
 
-::: {.proposition #prop:unimodular-splits title="Unimodular sublattices split"}
+::: {.proposition #prop:unimodular-splits title="Unimodular sublattices and their two orthogonal complements"}
 
-Let $\iota\colon S\injects L$ be a primitive embedding (@def:primitive-embedding) with $S$ unimodular and $L$ nondegenerate (@def:polarization).
-Then the orthogonal-sum morphism of @def:lattice-split is an isometry
-$j_\iota\colon S\oplus S^{\perp L}\isoto L$.
-If $L$ is unimodular, then $S^{\perp L}$ is unimodular.
+Let $R$ be a Dedekind domain and $\iota:S\hookrightarrow L$ an isometric embedding of $R$-lattices with $S$ unimodular. With the two adjoints and restriction maps of @def:polarization and @def:orthogonal-complement, put
+$$
+r_{\mathrm L}=(\beta_S^\sharp)^{-1}\lambda_\iota^{\mathrm L},
+\qquad
+r_{\mathrm R}=({}^\sharp\beta_S)^{-1}\lambda_\iota^{\mathrm R}.
+$$
+Both are retractions of $\iota$. Their kernels are respectively \({}^{\perp_{\beta_L}}S\) and $S^{\perp_{\beta_L}}$, and each gives a direct-sum decomposition of the underlying module of $L$. In particular $\iota$ is primitive.
+
+The following conditions are equivalent:
+$$
+r_{\mathrm L}=r_{\mathrm R}
+\quad\Longleftrightarrow\quad
+{}^{\perp_{\beta_L}}S=S^{\perp_{\beta_L}}
+\quad\Longleftrightarrow\quad
+S\perp{}^{\perp_{\beta_L}}S\xrightarrow{\ \iota+\mathrm{incl}\ }L
+\text{ is an isometry}.
+$$
+They hold whenever $\beta_L$ is symmetric. If $L$ is nondegenerate, the restricted forms on both kernels are nondegenerate. If $L$ is unimodular, both kernels are unimodular, including in the nonsymmetric case.
 :::
 
 ::: {.proof}
+The two adjoints of the finite projective unimodular module $S$ are isomorphisms: locally they are represented by an invertible matrix and its transpose. Preservation of the restricted form gives
+$r_{\mathrm L}\iota=r_{\mathrm R}\iota=\mathrm{id}_S$.
+Their kernels are the stated annihilators by definition, so each sequence
+$$
+0\longrightarrow\ker r_\bullet\longrightarrow L
+\xrightarrow{r_\bullet}S\longrightarrow0
+$$
+splits by $\iota$. The kernels are finite projective; hence $L/\iota S$ is torsion-free.
 
-Let $\beta_S^\sharp\colon S\isoto S^\vee$ be the adjoint (@def:adjoint-morphism) isomorphism (@def:isomorphism-of-objects) of the unimodular lattice (@def:unimodular) $S$, and let
-$\iota^\vee\colon L^\vee\to S^\vee$ be restriction along $\iota$.
-Define
-$$
-r\definedas
-(\beta_S^\sharp)^{-1}
-\circ\iota^\vee
-\circ\beta_L^\sharp
-\colon L\too S.
-$$
-Since $\iota$ preserves the bilinear forms, $r\circ\iota=\id_S$.
-Moreover, $\ker r$ is exactly the orthogonal-complement subobject (@def:subobject-relation) $S^{\perp L}\injects L$.
-Hence
-$$
-0\too S^{\perp L}\too L\xrightarrow{r}S\too0
-$$
-is split by $\iota$, and
-$j_\iota\colon S\oplus S^{\perp L}\isoto L$ is an isometry.
+Two retractions with this common section are equal exactly when their kernels agree. If they agree, both mixed pairings between $\iota S$ and their common kernel vanish, so the module decomposition is orthogonal. Conversely, an orthogonal decomposition with the left kernel makes every vector of that kernel right-orthogonal too. If $x=\iota s+k$ is right-orthogonal, with $k$ in the left kernel, then $\beta_S(S,s)=0$ and unimodularity gives $s=0$. Thus the two kernels agree. Symmetry identifies the two adjoints and restriction maps, proving that special case.
 
-If $L$ is unimodular, additivity of the discriminant functor gives
-$A_L\isoto A_S\perp A_{S^{\perp L}}$.
-Since $A_L=0=A_S$, one has $A_{S^{\perp L}}=0$.
-Thus $S^{\perp L}$ is unimodular.
+Locally on $\operatorname{Spec}R$, the module decomposition by the left kernel writes the Gram matrix as
+$$
+\begin{pmatrix}A&B\\0&C\end{pmatrix},
+$$
+where $A$ is invertible over $R$. Its determinant is $\det A\det C$. Nondegeneracy over the fraction field, or unimodularity over $R$, therefore passes from $L$ to the restricted form $C$. The right kernel gives the transposed block pattern and the same conclusion.
+:::
+
+::: {.example #ex:nonsymmetric-unimodular-splitting title="Unimodularity does not force a two-sided splitting"}
+Take $R=\ZZ$, $L=\ZZ^2$ with Gram matrix
+$$
+\begin{pmatrix}1&1\\0&1\end{pmatrix},
+\qquad S=\ZZ e_1.
+$$
+Both $L$ and $S$ are unimodular. Here $r_{\mathrm L}(a,b)=a$ and $r_{\mathrm R}(a,b)=a+b$, so the two complements are $\ZZ e_2$ and $\ZZ(e_2-e_1)$. Since $\beta_L(e_1,e_2)=1$, the module splitting by the left complement is not orthogonal. This is the obstruction to the formerly unrestricted splitting assertion; the symmetric conclusion is the case proved above.
 :::
 
 ::: {.lemma #lem:unimodular-divisibility title="Divisibility of isotropic vectors in unimodular lattices"}
 
-Let $L$ be a nondegenerate (@def:polarization) unimodular lattice (@def:unimodular) and let $v\in L$ be a primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) vector.
+Let $L$ be a nondegenerate unimodular $\ZZ$-lattice and let $v\in L$ be a primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) vector.
 Then there exists $w\in L$ with $\beta_L(v, w) = 1$.
 In particular $\divisibility_L(v) = 1$ for every primitive vector $v\in L$.
 :::
 
 ::: {.proof}
 
-Since $L$ is unimodular, the canonical map $L\to \dualof{L}$ is an isomorphism (@def:isomorphism-of-objects), so every functional in $\dualof{L} = \Hom_\ZZ(L, \ZZ)$ has the form $\beta_L(u,\,\cdot\,)$ for a unique $u\in L$.
-Because $v$ is primitive, by the primitive-sublattice characterization (@prop:primitive-characterization) it extends to a $\ZZ$-basis $e_1 = v, e_2,\ldots,e_n$ of $L$.
-Let $\varphi\colon L\to\ZZ$ be the dual-basis functional with $\varphi(v) = 1$ and $\varphi(e_j) = 0$ for $j > 1$.
-Writing $\varphi = \beta_L(w,\,\cdot\,)$ for the corresponding $w\in L$ and using symmetry gives $\beta_L(v, w) = \beta_L(w, v) = \varphi(v) = 1$.
-For the divisibility (@def:lattice-divisibility) statement, the image $\beta_L(v, L) = \divisibility_L(v)\ZZ$ contains $\beta_L(v, w) = 1$, so $\divisibility_L(v) = 1$.
+The isomorphism $\beta_L^\sharp:L\simeq L^\vee$ sends the primitive vector $v$ to a primitive integral functional. In a $\ZZ$-basis, primitivity of a functional means that its coefficients have greatest common divisor one, equivalently that its image is $\ZZ$. Therefore some $w\in L$ satisfies $\beta_L(v,w)=1$, and $\beta_L(v,L)=\ZZ$. This argument uses no symmetry and does not require $v$ to be isotropic.
 :::
+
+The remaining results of this chapter concern symmetric integral lattices. The nonsymmetric splitting criterion and its counterexample are stated above.
 
 ::: {.corollary #cor:hyperbolic-splitting title="Hyperbolic splitting of unimodular lattices"}
 

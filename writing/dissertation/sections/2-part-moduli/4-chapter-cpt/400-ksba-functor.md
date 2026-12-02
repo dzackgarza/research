@@ -80,18 +80,52 @@ A rational Cartier divisor $L$ on a projective variety is nef if $L\cdot C\ge0$ 
 A polarization is an ample Cartier class; a quasipolarization is big and nef. Primitivity means indivisibility in the specified Picard or numerical lattice, which must be stated. An effective polarizing divisor is additional data to its class. Nefness does not imply smoothness, primitivity does not eliminate automorphisms, and ampleness of a class alone does not compactify its moduli functor.
 :::
 
-::: {.definition #def:hdm-nefmodel title="Nef model of a K3 degeneration"}
-For a quasipolarized K3 family $(\mathcal X^*,\mathcal L^*)\to C^*$, a nef model is a Kulikov extension $\mathcal X\to C$ equipped with a relatively nef extension $\mathcal L$ of $\mathcal L^*$ [@AE23, Def. 3.10]. The polarization is relatively big because its square on the general fibre is positive.
+::: {.definition #def:hdm-nefmodel title="Nef model"}
+Let $(C,0)$ be a pointed smooth curve, let $C^*=C\setminus\{0\}$, and let $f^*:\mathcal X^*\to C^*$ be a flat proper family of pure-dimensional varieties, equipped with a relatively nef and big line bundle $\mathcal L^*$. A nef model is a flat proper extension $f:\mathcal X\to C$, an identification $\mathcal X|_{C^*}\simeq\mathcal X^*$, and a line bundle $\mathcal L$ extending $\mathcal L^*$ such that $\mathcal L$ is relatively nef and big.
+
+Here relative nefness means nonnegative degree on every complete curve contracted by $f$. Relative bigness means bigness on the geometric generic fibre, on each irreducible component if that fibre is reducible. It does not require bigness on every component of the special fibre: components may be contracted by a subsequent ample model. The same definition applies over an analytic disk in the proper analytic category. Semistability, the dlt condition, and the Kulikov condition are additional requirements on a model, not restrictions on the varieties to which this definition applies.
 :::
 
-::: {.definition #def:hdm-divmodel title="Divisor model"}
-Suppose additionally that $R^*$ is the divisor of a section of $\mathcal L^*$, with no vertical components. A divisor model is a nef model carrying an effective Cartier extension $\mathcal R\in|\mathcal L|$ such that $\mathcal R_0$ contains no stratum of the normal-crossing central fibre [@AE23, Def. 3.11]. This is a K3 degeneration construction, not a definition of an arbitrary stable pair.
+::: {.definition #def:hdm-divmodel title="Divisor model relative to central strata"}
+Let $f^*:\mathcal X^*\to C^*$ be as above and let $\mathcal R^*$ be an effective relative Cartier divisor. A divisor model consists of a flat proper extension $f:\mathcal X\to C$, an effective relative Cartier divisor $\mathcal R$ restricting to $\mathcal R^*$, and a specified collection $\mathscr S_0$ of strata of the central fibre, such that $\mathcal R$ is relatively nef and
+$$
+S\not\subseteq\operatorname{Supp}(\mathcal R_0)
+\qquad\text{for every }S\in\mathscr S_0.
+$$
+If the input is a divisor in a relatively big and nef line bundle, one also requires $\mathcal O_{\mathcal X}(\mathcal R)$ to define a nef model of that line bundle. Bigness is otherwise an additional hypothesis, not part of the divisor-only definition.
+
+For a normal-crossing central fibre, $\mathscr S_0$ consists of its components and the connected intersection strata of its local branches; the strata of the normalization are used when there are self-identifications. For a specified dlt pair $(\mathcal X,\mathcal X_0+\Delta)$, use the log canonical strata contained in $\mathcal X_0$. For another singularity class, $\mathscr S_0$ must be specified before the condition is used. Avoiding a stratum means not containing it, rather than being disjoint from every positive-dimensional stratum.
+
+An effective $\QQ$-Cartier input is treated by specifying a positive integral multiple that is a relative effective Cartier divisor and imposing the same extension, nefness and support conditions on that multiple. The Cartier index and the permitted changes of multiple are then part of the model problem.
 :::
 
-::: {.proposition #prop:hdm-exuniq-prop title="Stable model of a K3 divisor model"}
-After finite base change, the polarized K3 degeneration with divisor in the preceding definition admits a divisor model. Its stable model is
-$$\overline{\mathcal X}=\operatorname{Proj}_C\bigoplus_{m\ge0}f_*\OO_{\mathcal X}(m\mathcal R),$$
-with the image divisor, and gives the unique KSBA limit for sufficiently small positive coefficient. This is [@AET23, Thm. 3.12] and [@AE23, Def. 3.12 and the discussion following it]. The relative section algebra is the contraction of the constructed divisor model; its existence does not replace the integral-affine and dlt construction needed to determine its components and gluing.
+These are definitions of extension data in arbitrary dimension. The line bundle, the effective divisor, and the chosen central strata are retained separately. In the K3 case, requiring the extension to be Kulikov gives the nef and divisor models of [@AE23, Definitions 3.10--3.11].
+
+::: {.proposition #prop:hdm-exuniq-prop title="K3 specialization: divisor models and stable contraction"}
+Let $(\mathcal X^*,\mathcal L^*)\to C^*$ be a family of smooth quasipolarized K3 surfaces and let $\mathcal R^*\in|\mathcal L^*|$ be an effective relative Cartier divisor with no vertical components. After finite base change, there is a Kulikov extension on which $\mathcal L^*$ extends to a relatively nef line bundle and $\mathcal R^*$ extends to an effective divisor containing no central stratum. The stable contraction is
+$$
+\overline{\mathcal X}
+=\operatorname{Proj}_C\bigoplus_{m\ge0}
+f_*\mathcal O_{\mathcal X}(m\mathcal R),
+$$
+with its image divisor $\overline{\mathcal R}$, and gives a family of stable pairs $(\overline{\mathcal X},\varepsilon\overline{\mathcal R})$ for sufficiently small positive $\varepsilon$. It is independent of the divisor model, up to the unique isomorphism extending a fixed generic isomorphism. If $\mathcal L^*$ is ample, it extends the original stable-pair family; for a quasipolarization it extends its stable contraction over $C^*$.
+
+This is the nef/divisor-model existence and canonical-model statement of [@AE23, §3B, Definitions 3.10--3.12 and the following existence discussion; @AET23, §3]. A family of K3 surfaces with Du Val singularities is handled by simultaneous resolution after finite base change, as explained there. The section algebra is the final contraction of the divisor model; determining the components and gluing still uses the integral-affine and dlt geometry.
+:::
+
+No existence or stable-contraction theorem in arbitrary dimension is included in the two definitions. Even a constant divisor model need not be KSBA stable: for $(\mathcal X,\mathcal R)=(\mathbf P^1\times C,\{p\}\times C)$, the divisor is relatively ample and contains no central component, but
+$$
+\deg(K_{\mathbf P^1}+\varepsilon p)=-2+\varepsilon<0
+\qquad(0<\varepsilon\le1).
+$$
+Thus positivity of $\mathcal R$ cannot replace positivity of the log canonical divisor.
+
+::: {.question #qst:general-nef-divisor-models title="General existence and comparison of nef, divisor and stable models"}
+Research: [research#886](https://github.com/dzackgarza/research/issues/886).
+
+For flat proper punctured-curve families in arbitrary dimension, determine the hypotheses under which the prescribed line bundle or effective divisor admits a nef or divisor model after finite base change, with the requested semistable or dlt central-stratum structure. Determine the necessary birational modifications, Cartier indices, and extension data, and characterize the obstructions when such a model does not exist.
+
+For families whose generic pairs are KSBA stable, stable reduction is already supplied by @thm:moduli-properness. The comparison problem is to prove when the relative line-bundle or divisor section algebra is finitely generated and its relative Proj equals that KSBA stable model. In general the relevant stable-model algebra is the relative log canonical algebra, using sufficiently divisible powers of $K_{\mathcal X/C}+\varepsilon\mathcal R$; identify the hypotheses under which it gives the same contraction as powers of $\mathcal R$. Prove independence of the intermediate models and compatibility with base change on the specified family functors. The target includes Calabi--Yau threefolds and higher-dimensional varieties, and is part of the full boundary-classification problem in @qst:higher-dimensional-ksba-boundaries.
 :::
 
 ::: {.definition #def:hdm-halfdivisor title="Enriques half-divisor model"}
@@ -122,23 +156,44 @@ Write $\mathscr M^{\mathrm{KSBA}}_{d,\vec a,v}$ for this stack and $M^{\mathrm{K
 In characteristic zero the fixed-data stack above is proper and Deligne--Mumford, and its coarse space is projective [@Kol23a, Thm. 8.1 and Thm. 8.9]. Over a punctured trait stable reduction may require a finite extension of the trait. After that extension a stable model exists, and a specified isomorphism of generic fibres extends uniquely. The closure of a chosen interior is its compactification; the entire ambient stack need not be the closure of smooth objects, and neither it nor that closure is automatically normal.
 :::
 
-#### The exact $K$-trivial surface functor
+#### The exact $K$-trivial pair functor in arbitrary dimension
 
-Distinguish $\omega_X\simeq\OO_X$, $K_X\sim_\QQ0$, and $K_X\equiv0$. A complex Enriques surface has nontrivial two-torsion canonical bundle and so does not satisfy the first condition. Numerical triviality makes $K_X+\varepsilon R$ ample when $R$ is ample, but does not by itself imply that $(X,\varepsilon R)$ is slc. Coefficient one is not intrinsically unstable: a smooth K3 surface with a smooth ample divisor $R$ gives a log smooth pair $(X,R)$ with ample $K_X+R$.
+For a $\QQ$-Cartier canonical divisor, distinguish the conditions
+$$
+\omega_X\simeq\mathcal O_X,\qquad K_X\sim_{\QQ}0,\qquad K_X\equiv0.
+$$
+The first requires an invertible, trivial dualizing sheaf. The second means that a positive Cartier multiple of $K_X$ is linearly trivial; the third means that its intersection with every complete curve is zero. A complex Enriques surface has a nontrivial two-torsion canonical bundle, so belongs to the latter two classes and not the first. Changing among these conditions changes the stated moduli problem unless an applicable comparison theorem is supplied. An additional trivialization of $\omega_X$ would also change the objects and their automorphisms.
 
-::: {.definition #def:stable-k-trivial-pair title="Stable $K$-trivial surface pair"}
-For fixed $e>0$ and rational $0<\varepsilon\le1$, use [@AE23, Def. 6.4]: $X$ is a projective Gorenstein surface with $\omega_X\simeq\OO_X$, $R$ is an effective ample Cartier divisor with $R^2=e$, and $(X,\varepsilon R)$ is slc.
+Numerical triviality makes $K_X+\varepsilon R$ ample when $R$ is ample, but slc singularities remain a separate condition. Coefficient one is allowed: a smooth K3 surface and a smooth ample divisor $R$ give a log smooth stable pair $(X,R)$.
+
+::: {.definition #def:stable-k-trivial-pair title="Stable exact $K$-trivial pair"}
+Fix a dimension $d\ge1$, an integer $e>0$, and a rational coefficient $0<\varepsilon\le1$. A stable exact $K$-trivial pair of type $(d,e,\varepsilon)$ is a pair $(X,\varepsilon R)$ such that:
+
+- $X$ is a projective, connected, reduced Gorenstein variety of pure dimension $d$ with $\omega_X\simeq\mathcal O_X$;
+- $R$ is an effective ample Cartier divisor with top self-intersection $R^d=e$;
+- $(X,\varepsilon R)$ is semi-log-canonical.
+
+The divisor $R$, including its scheme structure and multiplicities, is part of the pair. The integer $e$ specifies its degree, not a primitive Picard or numerical class. Since $K_X+\varepsilon R\sim_{\QQ}\varepsilon R$ is ample, these conditions define a KSBA stable pair in the sense of @def:ksba-stable-pair; finiteness of its automorphism group follows from that theory. For $d=2$ this is the connected surface functor of [@AE23, Definition 6.4]. The definition itself has no surface restriction.
 :::
 
 ::: {.definition #def:ktriv-moduli-functor title="Families of exact $K$-trivial pairs"}
-A family is a flat projective morphism $f:(\mathcal X,\varepsilon\mathcal R)\to S$ with $\omega_{\mathcal X/S}\simeq\OO_{\mathcal X}$ locally on the base, a relative effective Cartier divisor $\mathcal R$, and fibres as in the preceding definition. Morphisms are $S$-isomorphisms preserving the divisor; no choice of trivialization of the relative canonical bundle is added. This is [@AE23, Def. 6.5], not merely a fibrewise definition. The Gorenstein and relative Cartier hypotheses make the relevant powers invertible and compatible with base change.
+For a locally Noetherian $\CC$-scheme $S$, an object of $\mathscr K^{\mathrm{ex}}_{d,e,\varepsilon}(S)$ consists of a flat projective Gorenstein morphism $f:\mathcal X\to S$ of pure relative dimension $d$, and a relative effective Cartier divisor $\mathcal R$ that is relatively ample, such that:
+
+- every geometric fibre is a stable exact $K$-trivial pair of type $(d,e,\varepsilon)$;
+- $\omega_{\mathcal X/S}$ is trivial locally on the base: there is an open cover $S=\bigcup S_i$ with $\omega_{\mathcal X/S}|_{\mathcal X_{S_i}}\simeq\mathcal O_{\mathcal X_{S_i}}$.
+
+No trivialization is chosen as part of an object. Morphisms are $S$-isomorphisms preserving $\mathcal R$, and pullback gives a category fibred in groupoids. In the Gorenstein setting $\omega_{\mathcal X/S}$ is invertible and commutes with base change; the relative Cartier divisor also pulls back to a relative Cartier divisor. Consequently the divisible log canonical powers in @def:moduli-functor are line bundles with the required base-change property. These relative requirements apply to nonreduced bases as well; they are additional to the conditions on geometric fibres. In dimension two they recover [@AE23, Definition 6.5].
+
+Forgetting the exact-triviality condition gives a morphism to the KSBA family stack with one marked divisor, coefficient $\varepsilon$, dimension $d$, and volume $v=\varepsilon^d e$. The functors with only $\QQ$-linear or numerical triviality must specify their own relative canonical/index conditions; they are not denoted by $\mathscr K^{\mathrm{ex}}_{d,e,\varepsilon}$.
 :::
 
-::: {.lemma #lem:ktriv-eps-independence title="Small coefficient for this precise surface functor"}
-For fixed $e$ there is $\varepsilon_0(e)>0$ for which these functors agree for $0<\varepsilon\le\varepsilon_0$ [@AET23, Lem. 3.6; @AE23, Def. 6.6]. The resulting stack is Deligne--Mumford [@AE23, Prop. 6.7].
+::: {.lemma #lem:ktriv-eps-independence title="The cited small-coefficient theorem for surfaces"}
+For $d=2$ and fixed $e$ there is $\varepsilon_0(e)>0$ such that the surface functors above agree for $0<\varepsilon\le\varepsilon_0(e)$ [@AE23, Definitions 6.4--6.6 and the intervening small-coefficient statement]. Their moduli stack is Deligne--Mumford [@AE23, Proposition 6.7]. These citations concern surfaces.
 :::
 
-For a polarized K3 surface and $R\in|NL|$, with $L$ primitive of square $2d$, the degree is $e=2dN^2$. The relevant compactification is the closure of this specified locus, as in [@AE23, Definitions 6.8--6.11]; its projectivity is Theorem 6.13 there. A canonical choice of $R$ gives a different locus from allowing every divisor in $|NL|$. We do not deduce that the condition $\omega_X\simeq\OO_X$ alone cuts out a proper closed substack of every stable-pair moduli problem. The Enriques functor and its ramification divisor are defined separately in @def:fent and @def:cpt-fent.
+Higher-dimensional threshold and boundedness results are available separately. Apply [@Bir20, Theorem 1.7] with boundary zero and $N=R$. For the pairs in @def:stable-k-trivial-pair, the restriction of $R$ to each irreducible component is ample, and its degree is positive and at most the total degree $e$. The theorem therefore supplies a uniform positive coefficient depending on $(d,e)$ whenever $(X,uR)$ is slc for some $u>0$. Corollary 1.8 gives boundedness of the corresponding supports under its fixed-volume hypotheses. These are inputs to the higher-dimensional problem. The moduli discussion of that version of @Bir20, pp. 6--7, explicitly leaves the precise projective-moduli statement and proof to subsequent work; it is not a proof that the exact Gorenstein family locus defined here is closed or proper.
+
+For polarized K3 surfaces, write $L^2=2h$ with $L$ primitive and $R\in|NL|$, so $e=2hN^2$. The compactification in [@AE23, Definitions 6.8--6.11] is the closure of this specified locus; its projectivity is Theorem 6.13 there. A canonical choice of $R$ gives a different locus from allowing all divisors in $|NL|$. This K3 theorem is kept separate from the arbitrary-dimensional definition and from the question whether a stable closure preserves its exact canonical and Gorenstein conditions. The Enriques functor and its ramification divisor are defined separately in @def:fent and @def:cpt-fent.
 
 #### Combinatorial types and the semitoroidal theorem
 
@@ -163,3 +218,33 @@ For the same recognizable divisor $R$, a unique semifan $\mathfrak F_R$ gives a 
 :::
 
 The geometric route in this dissertation uses integral-affine surfaces, their Kulikov or dlt realizations, the nef ramification divisor, and the contraction to the stable pair. The section algebra in @prop:hdm-exuniq-prop is the final contraction in that route. To apply the semitoroidal theorem to a different Coble functor one must establish its recognizable divisor, actual monodromy group, stable components and gluing, and the comparison with the K3 or Enriques construction. The existing comparison questions retain those obligations.
+
+#### Higher-dimensional boundary and comparison problems
+
+The three directions below extend the geometric programme beyond the K3 and Enriques cases. Their inputs are specified families and moduli functors, so a comparison must identify the underlying varieties, boundary divisors, polarizations and relative canonical conditions before identifying compactifications. General KSBA properness is the established input in @thm:moduli-properness; the additional task is to construct and classify the actual stable limits and the maps relating them.
+
+::: {.question #qst:higher-dimensional-ksba-boundaries title="Explicit boundaries for Calabi--Yau threefolds and higher-dimensional Fanos"}
+Research: [research#886](https://github.com/dzackgarza/research/issues/886).
+
+For polarized Calabi--Yau threefolds and higher-dimensional Fano varieties, develop explicit boundary classifications of the corresponding stable-pair compactifications as the fixed numerical and deformation data vary. Specify the interior family functor, the exact or torsion canonical condition in the Calabi--Yau case, and the added boundary and coefficient range that make $K_X+\Delta$ ample in the Fano case. If a Calabi--Yau threefold component is required to satisfy $H^1(X,\mathcal O_X)=H^2(X,\mathcal O_X)=0$, retain this as an additional interior condition rather than folding it into the general $K$-trivial definition.
+
+Use @qst:general-nef-divisor-models to determine the models realizing stable reduction. Classify the normalized components, their singularities and polarizations, conductor and gluing data, smoothing conditions, boundary strata and incidence relations. Prove which listed objects occur as limits of the stated interior, and establish completeness of the classification for the declared moduli classes. Determine when a stable closure preserves the Gorenstein and exact-triviality conditions of $\mathscr K^{\mathrm{ex}}_{d,e,\varepsilon}$ and when a larger indexed or $\QQ$-Gorenstein functor is required. Apply the established boundedness and threshold results with their hypotheses, including [@Bir20, Theorem 1.7 and Corollary 1.8]. The target is a theory and classifications for these higher-dimensional classes, not the treatment of a single degeneration.
+:::
+
+::: {.question #qst:higher-dimensional-period-compactifications title="Higher-dimensional period compactifications and stable models"}
+Research: [research#887](https://github.com/dzackgarza/research/issues/887).
+
+For the polarized higher-dimensional families in the preceding question, determine the variation of Hodge structure, period map, its actual monodromy group, and its fibres. Construct suitable compactifications of the period image and compare them with the stable-pair closures by defined maps. At the boundary, determine which limiting mixed Hodge structures, nilpotent cones and integral monodromy data are realized, what geometric components and gluing they recover, and what additional data are needed when periods do not distinguish stable models.
+
+Prove the extension and descent properties of the comparison maps, identify their fibres and exceptional loci, and distinguish a stack comparison, a coarse-space comparison, and a normalization. Toroidal or semitoroidal models must be justified for the actual period target; a general Calabi--Yau period image is not assumed to have the locally symmetric form used in the K3 theorem. Use [@AE23, §§8--9] for the proved surface comparison and [@Oda22, §§1 and 3] for the relevant locally symmetric/log-minimal-model framework, then determine the hypotheses and constructions needed in higher dimensions. The problem includes Calabi--Yau threefolds and the higher-dimensional Fano classes with relevant Hodge-theoretic period maps, rather than only another surface example.
+:::
+
+::: {.question #qst:ksba-k-stability-comparison title="KSBA, $K$-stability and effective higher-dimensional compactifications"}
+Research: [research#888](https://github.com/dzackgarza/research/issues/888).
+
+For higher-dimensional Fano and Calabi--Yau moduli problems, determine the precise relation between the KSBA family functor, the relevant $K$-semistable and $K$-polystable functors, and their compactifications. Specify the polarization, boundary coefficients, allowed test configurations and equivalence relation in each problem. Construct the comparison or wall-crossing morphisms, with their domains, fibres, stabilizers and boundary effects, and determine the conditions under which they exist.
+
+One comparison setting starts from a boundary-polarized Calabi--Yau pair $(X,\Delta)$, meaning an slc pair with $\Delta$ ample and $K_X+\Delta\sim_{\QQ}0$, and studies the coefficient variations $(X,(1-\delta)\Delta)$ and $(X,(1+\delta)\Delta)$. The Calabi--Yau wall in this construction concerns the pair $K_X+\Delta$, whereas @def:stable-k-trivial-pair concerns $K_X$ itself. Establish which coefficient ranges and singularities put these variations in the intended $K$-moduli and KSBA functors.
+
+Develop effective criteria and algorithms for stability, the necessary birational modifications, boundary models and wall crossing, together with proofs of termination and completeness for their stated classes. Identify when dual complexes, polyhedral data or other finite combinatorial descriptions determine the result. The existing general valuative results for boundary-polarized Calabi--Yau pairs [@ABB+23, Theorem 1.1] and the projective wall-crossing construction for degenerations of plane-curve pairs [@ABB+23, Theorem 1.3] have different scopes; determine the additional boundedness, moduli and geometric inputs for the higher-dimensional targets. The goal includes the full comparison and effective construction, not merely a common terminology or isolated stability examples.
+:::

@@ -162,7 +162,9 @@ The three source comparisons concern different cusp lattices:
 | Degree-two polarized K3 surfaces, AET | $U\oplus E_8^2\oplus\langle-2\rangle$ | $19$, $\mathbb Z/2$ |
 | Quartic K3 surfaces, Scattone | $U\oplus E_8^2\oplus\langle-4\rangle$ | $19$, $\mathbb Z/4$ |
 
-The first chamber has the $22$ walls above. The AET chamber has $24$ walls [@AET23, §4A and Figure 2, pp. 22–23]. The quartic cusp is nonreflective [@AEGS25, Remark 3.15, p. 598]. Thus the latter two diagrams are not alternative Gram diagrams for $(18,2,0)$; rank and discriminant already distinguish the lattices. This resolves the comparison in research#657 without identifying any of their arithmetic cusp stabilizers or folded groups by definition.
+The first chamber has the $22$ walls above. The degree-two AET chamber has $24$ walls [@AET23, arXiv:1903.09742v3, §4A, Figure 1, p. 22]. Scattone Figure 6.3.1 instead concerns the quartic lattice and its square-$-2$ reflection group. Thus the latter two diagrams are not alternative Gram diagrams for $(18,2,0)$: rank and discriminant already distinguish the lattices. Scattone then asserts a finite-volume six-root completion for all integral reflections, whereas [@AEGS25, Remark 3.15, p. 598] calls that quartic lattice nonreflective. The actual group meant by the latter remark and the six-root completion must be reconciled at @qst:scattone-quartic-reflection-comparison, owned by research#657. The stable and full reflection subgroups are different by @lem:quartic-stable-reflections; their effective projective cusp actions must also be specified. The proved rank-$18$ chamber does not depend on choosing between those quartic assertions.
+
+The source graphs themselves also differ. The AET figure has an outer $18$-cycle, six internal vertices and a dotted triangle on vertices $21,22,23$ whose root pairings are $6$ (§4A). Scattone Figure 6.3.1 has an outer $16$-cycle, eight internal vertices and no dotted edges. Their equal total of $24$ vertices does not identify the decorated diagrams.
 
 ::: {.proposition #prop:aegs-toroidal-cusps title="Toroidal cusps of the stable-pair compactification"}
 
