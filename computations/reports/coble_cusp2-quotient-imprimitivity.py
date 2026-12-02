@@ -95,8 +95,14 @@ coords = [int(x) for x in lam]
 assert coords == [2, 2, -4, -5, -7, -10, -8, -6, -4, -2, 4, 5, 7, 10, 8, 6, 4, 2]
 odd = [i for i, x in enumerate(coords) if x % 2]
 assert len(odd) == 4
+assert sp.gcd(coords) == 1
 print("3. lambda is null and has coordinates", coords)
-print("   four coordinates are odd, at positions", odd, "so lambda is not in 2(U + E_8^2)")
+print("   four coordinates are odd, at positions", odd, "so lambda is not in 2(U + E_8^2);")
+print("   their gcd is", sp.gcd(coords), "-- odd entries alone would not exclude odd divisors")
+# the direct primitive argument: ell_2 = (lambda, alpha_2) = 1 in the cusp lattice
+a2 = roots[1]
+assert (lam.T * G * a2)[0] == 1
+print("   direct argument: (lambda, alpha_2) = 1, so lambda = k v forces 1 = k (v, alpha_2) and k = 1")
 print()
 print("conclusion: lambda is primitive in the unimodular lattice, so its imprimitivity in")
 print("delta^perp/delta is 1; by AE v3 Theorem 3.13 the null-point Type II fibre has one")
