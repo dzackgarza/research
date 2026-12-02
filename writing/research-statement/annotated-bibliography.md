@@ -123,7 +123,7 @@ François Cossec, Igor Dolgachev, Christian Liedtke. [*Enriques Surfaces I*](zot
 
 - Rem. 4.9.4. Resolving the nine base points of a Halphen pencil, including infinitely near points, identifies Cremona classes of pencils with relatively minimal genus-one fibrations on rational surfaces.
 - Eq. (5.3.1), Def. 5.4.3 and Table 5.1. For a terminal Coble surface of K3 type with $n$ boundary components, tabulates the invariant lattice and its orthogonal complement. The invariants are $(r,a)=(10+n,12-n)$, with both values of $\delta$ at $n=8$. In (5.3.1) the fixed locus has $g=0$ and $k=n-1$, hence $n$ rational curves.
-- Prop. 5.4.6. Constructs an open embedding of the ample $M_1$-polarized K3 locus into the $E_{10}(2)$-polarized locus, with period image open in Coble moduli. The proposition specifies $M_1$, the **first** lattice in Table 5.1.
+- Prop. 5.4.6. Constructs an open embedding of the ample $M_1$-polarized K3 locus into the $E_{10}(2)$-polarized locus, with period image open in Coble moduli. The paragraph after the proposition states the extension to the other lattices in Table 5.1: the image for $n$ boundary components is open in a closed irreducible subset of codimension $n-1$ in $\Gamma_{\mathrm{Enr}}^\sharp\backslash\mathcal H(-2)$.
 - Def. 5.6.3 defines the Cayley lattice $\mathsf{Ca}=U\oplus E_8(-2)\oplus\langle-4\rangle$ (here $E_8$ is positive definite). The embedding $E_{10}(2)\hookrightarrow\mathsf{Ca}$ following the definition realizes the marked nodal locus. Cor. 7.9.9 identifies $\mathsf{Ca}$ with the Picard lattice of the K3 cover of a general nodal Enriques surface.
 - Thm. 5.11.6. Represents the fixed-degree polarized Enriques moduli functors by quasi-separated Artin stacks of finite type. Over a base on which $2$ is invertible, the stacks for smooth polarized Enriques surfaces are smooth Deligne–Mumford stacks.
 
@@ -244,7 +244,7 @@ Andreas Leopold Knutsen. [*On moduli spaces of polarized Enriques surfaces*](zot
 János Kollár. [*Arthur Byron Coble, 1878–1966*](zotero://open-pdf/library/items/AMDGWJQS) (2023).
 
 - p. 2, discussion of the plane Cremona group. Interprets Coble’s transformations through the Weyl-group action on the Picard lattice of the blow-up of the plane. The ten-point example is the blow-up at the nodes of a rational sextic.
-- The overview’s stable-pair reference resolves to this biographical memoir. For Kollár’s local stability criterion for a family over a smooth curve, see [*Families of Varieties of General Type*](zotero://open-pdf/library/items/SIYEIMZQ), Thm. 2.4 (library key `Kol23a`).
+- The overview’s stable-pair reference resolves to this biographical memoir. For the local stability criterion over a regular curve in characteristic zero, see [*Families of Varieties of General Type*](zotero://open-pdf/library/items/2NILZZPY), Def.–Thm. 2.3 in the published book (library key `Kol23a`), or [Thm. 2.4 in the draft](zotero://open-pdf/library/items/SIYEIMZQ).
 
 ## Kon94
 
@@ -257,7 +257,7 @@ Shigeyuki Kondō. [*The rationality of the moduli space of Enriques surfaces*](z
 
 J. Kollár, N. I. Shepherd-Barron. [*Threefolds and deformations of surface singularities*](zotero://open-pdf/library/items/7R93MPJI) (1988).
 
-- Thm. 3.9. For a quotient surface singularity, sends the $\mathbf Q$-Gorenstein deformation locus of a $P$-resolution to a component of the deformation space. Distinct $P$-resolutions give distinct components.
+- Thm. 3.9. For a quotient surface singularity, sends the $\mathbf Q$-Gorenstein deformation locus of a $P$-resolution to a component of the deformation space. Every component occurs, and the correspondence is bijective on isomorphism classes of $P$-resolutions over the singularity.
 - Thm. 5.1(a). For a one-parameter $\mathbf Q$-Gorenstein deformation admitting a semistable resolution, characterizes canonical singularities of the threefold total space by slc singularities of the central surface and at worst rational double points on the other fibers.
 
 ## Lan83
@@ -283,10 +283,10 @@ Eduard Looijenga. [*Compactifications defined by arrangements I. The ball quotie
 
 ## MFK94
 
-David Mumford, John Fogarty, Frances Kirwan. [*Geometric invariant theory*](https://link.springer.com/book/9783540569633) (3rd ed., 1994).
+David Mumford, John Fogarty, Frances Kirwan. [*Geometric invariant theory*](https://link.springer.com/book/9783540569633) (3rd ed., 1994). The theorem numbers below follow the second edition.
 
-- Ch. 1, §4, pp. 36–43. Constructs the reductive quotient on the semistable locus for a linearized action. For a projective variety and an ample linearization it is the Proj of the graded invariant section ring.
-- Ch. 2, §1, pp. 48–54. Tests semistability by the weights of one-parameter subgroups on the limiting fibers of the linearized line bundle. This is the criterion used in the Weierstrass and pencil calculations.
+- Ch. 1, §4 (pp. 36–43 in the third edition), Thm. 1.10 and the discussion following its proof. Constructs the reductive quotient on the semistable locus for a linearized action. For a projective variety and an ample linearization it is the Proj of the graded invariant section ring.
+- Ch. 2, §1 (pp. 48–54 in the third edition), Thm. 2.1. Tests semistability by the weights of one-parameter subgroups on the limiting fibers of the linearized line bundle. Mir81, Prop. (5.1), applies the criterion to Weierstrass coefficients.
 
 ## Mir81
 
@@ -325,7 +325,7 @@ V. V. Nikulin. [*Finite groups of automorphisms of Kählerian K3 surfaces*](zote
 
 ## Sca87
 
-Francesco Scattone. [*On the compactification of moduli spaces for algebraic K3 surfaces*](zotero://open-pdf/library/items/D7P5WW7M) (1987).
+Francesco Scattone. [*On the compactification of moduli spaces for algebraic K3 surfaces*](zotero://open-pdf/library/items/D7P5WW7M) (1987 memoir). The locators below follow the linked 1985 Columbia thesis.
 
 - Lems. 4.1.1–4.1.2 and Prop. 4.1.3. Sends a primitive isotropic $v$ to $v/\operatorname{div}(v)+L\in A_L$. One hyperbolic plane suffices for surjectivity onto isotropic classes. With two hyperbolic planes and $\Gamma$ containing the elementary isometries, the $\Gamma$-orbits of isotropic lines are the discriminant-form orbits modulo the image of $\Gamma$ and sign.
 - Lem. 5.1.3 and Prop. 5.5.3. For a plane $E$ of type $e$ in the degree-$2k$ polarized K3 lattice, computes the discriminant form of $E^\perp/E$ as that of $\langle-2k/e^2\rangle$. When $\gcd(e,2k/e^2)=1$, identifies the boundary curve for the stable orthogonal group as $Y_1(e)$.
