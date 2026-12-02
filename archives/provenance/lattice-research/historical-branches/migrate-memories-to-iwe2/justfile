@@ -1,24 +1,18 @@
-# Coble Moduli Project - Computational Verification
-# Requires: sage, gap, z3 (via uv)
 
 export PYTHONPATH := "."
 export SAGE_PYTEST := "1"
 test_timing_dir := env_var_or_default("COBLE_RESEARCH_TEST_TIMING_DIR", justfile_directory() / ".cache/test_timings")
 
-# Show available recipes
+[private]
 default: _clean
     @just --list
 
+[private]
 uv-setup: _clean
     @echo "Setting up uv environment..."
     uv sync
 
-# Fetch external research tools (carat, VinbergsAlgorithmNF, vinal, polyhedral_common)
-# to their upstream LATEST. These are intentionally NOT git submodules: a submodule
-# pins a SHA, which rots (carat's pin was orphaned by an upstream history rewrite,
-# breaking recursive clones). Run after cloning the repo, and any time to refresh.
-# Set FRESH=1 to discard a local checkout (to trash) and re-clone — needed when a
-# checkout has diverged from upstream and cannot fast-forward.
+[private]
 fetch-externals:
     #!/usr/bin/env bash
     set -euo pipefail
@@ -107,10 +101,8 @@ _record-test-timing timing_dir label started_at finished_at duration_seconds exi
 
     print(f"{label} timing: {duration_seconds:.6f}s -> {history_path}")
 
-# ==============================================================================
-# Foundation Library
-# ==============================================================================
 
+[private]
 test: _clean
     #!/usr/bin/env bash
     set -euo pipefail
@@ -137,12 +129,14 @@ test: _clean
     just -f /home/dzack/ai/quality-control/justfile -d {{justfile_directory()}} test
     just _clean
 
+[private]
 test-ci: _clean
     #!/usr/bin/env bash
     set -euo pipefail
     cd {{justfile_directory()}}
     just test
 
+[private]
 plan-validate:
     #!/usr/bin/env bash
     set -euo pipefail
@@ -152,12 +146,14 @@ plan-validate:
         {{justfile_directory()}}/.nimbalyst/trackers \
         {{justfile_directory()}}/.agents/plans/plan-dag.md
 
+[private]
 plan-progress-report:
     #!/usr/bin/env bash
     set -euo pipefail
     cd {{justfile_directory()}}
     uv run .agents/scripts/generate_card_progress_report.py --output .agents/plans/card-progress-report.md
 
+[private]
 next-tasks n="1":
     #!/usr/bin/env bash
     set -euo pipefail
@@ -165,12 +161,14 @@ next-tasks n="1":
     just --justfile {{justfile()}} plan-validate >/dev/null
     uv run .agents/scripts/generate_card_progress_report.py --next-outstanding-tasks "{{n}}"
 
+[private]
 paper-build:
     #!/usr/bin/env bash
     set -euo pipefail
     cd {{justfile_directory()}}/paper
     latexmk -xelatex -bibtex -interaction=nonstopmode -halt-on-error -file-line-error main.tex
 
+[private]
 paper-clean:
     #!/usr/bin/env bash
     set -euo pipefail
