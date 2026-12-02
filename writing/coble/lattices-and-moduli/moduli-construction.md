@@ -2468,6 +2468,19 @@ $$
 The K3 class used in the period calculation is $\tilde h=\pi^*h$. It is a relative Picard class, not a marking or a chosen line bundle on the total space. Write $\Delta_2$ for the arithmetic Heegner divisor of @lem:d2-degree-two-base(1), with its full arithmetic period locus.
 :::
 
+::: {.definition #def:coble-ample-family title="Ample polarized Coble families" defines="ample polarized Coble family; $\mathcal C_d^{\mathrm{amp}}$"}
+
+Fix an integer $d>0$ and use the bases of @def:coble-surface-family. The groupoid $\mathcal C_d^{\mathrm{amp}}(B)$ has objects $(f:S\to B,a)$ with $f\in\mathcal C(B)$ and
+$$
+a\in\operatorname{Pic}_{S/B}(B),\qquad a_b^2=d
+$$
+on every geometric fibre, such that $a$ is relatively ample: fppf locally on $B$ it has a relatively ample line-bundle representative. Arrows are isomorphisms of surface families pulling back the target class to the source class, and pullback is Cartesian base change. This uses the relative Picard sheaf of [@stacks-0D24] and the relative ampleness condition of [@stacks-0D3D]. No orthogonality to $K_{S_b}$ is imposed.
+
+The line-bundle version $\mathcal C_d^{\mathrm{amp},\mathrm{lb}}$ retains a relatively ample line bundle $A$ on $S$; an arrow includes a chosen isomorphism between the source line bundle and the pullback of the target line bundle. Forgetting $A$ to its relative class gives a morphism to $\mathcal C_d^{\mathrm{amp}}$. The corresponding cover problem is the fibre product $\mathcal C_d^{\mathrm{amp}}\times_{\mathcal C}\mathcal K$. Define $(\mathcal C^{\mathrm{fib}})_d^{\mathrm{amp}}$ by the same class and arrow conditions over the wider fibrewise functor of @qst:coble-relative-branch-locus.
+
+These are ordinary ample polarized problems on the stated one-boundary surface locus. They are distinct from $\mathcal C_2$: its class is not ample by @prop:coble-relative-picard-cohomology(3). Their comparison, with both classes retained where needed, is @qst:coble-ample-quasipolarized-comparison.
+:::
+
 ::: {.proposition #prop:coble-relative-picard-cohomology title="Relative classes, integral transport, and line-bundle descent"}
 
 Let $f:S\to B$ be a family in $\mathcal C$.

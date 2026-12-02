@@ -191,8 +191,10 @@ The orthogonality condition is the degree-two Coble construction of
 [@DK13, §8, p. 522], where on an unnodal surface
 $h_\Co=F_1+F_2$ for nef isotropic classes with $F_1\cdot F_2=1$.
 It selects the quasi-polarizations used in the contraction and
-Enriques comparison. An ordinary ample polarization on $S$ is a
-different moduli datum.
+Enriques comparison. An ordinary ample polarization on $S$ is the
+different family datum of @def:coble-ample-family. The correspondence
+retaining both classes, and its comparison questions, are
+@qst:coble-ample-quasipolarized-comparison.
 
 ::: {.proposition #prop:coble-polarization-degrees title="The degrees and null curve of the Coble quasi-polarization"}
 

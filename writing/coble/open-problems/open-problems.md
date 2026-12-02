@@ -2,7 +2,7 @@
 
 ## The objects and the main goals {#sec-coble-goals-and-dependencies}
 
-The surface family $\mathcal C$ of @def:coble-surface-family, the branch-pair family $\mathcal C^{\mathrm{br}}$ of @def:coble-branch-pair, and the double-cover family $\mathcal K$ of @def:coble-moduli-functor are the starting objects. The first two are equivalent by @prop:coble-relative-branch-equivalence. The third maps to them by a $\mu_2$-gerbe (@prop:coble-cover-root-gerbe). Thus a theorem about $\mathcal K$ is not, without a descent or rigidification argument, a theorem about the surface stack. Degree-two relative Picard classes define the variants $\mathcal C_2$ and $\mathcal K_2$ of @def:coble-family-degree-two. An actual line bundle, a plane presentation, a lattice marking, and a contracted stable pair are further data with their own forgetful or contraction maps.
+The surface family $\mathcal C$ of @def:coble-surface-family, the branch-pair family $\mathcal C^{\mathrm{br}}$ of @def:coble-branch-pair, and the double-cover family $\mathcal K$ of @def:coble-moduli-functor are the starting objects. The first two are equivalent by @prop:coble-relative-branch-equivalence. The third maps to them by a $\mu_2$-gerbe (@prop:coble-cover-root-gerbe). Thus a theorem about $\mathcal K$ is not, without a descent or rigidification argument, a theorem about the surface stack. Degree-two relative Picard classes define the variants $\mathcal C_2$ and $\mathcal K_2$ of @def:coble-family-degree-two. Ordinary ample polarized families $\mathcal C_d^{\mathrm{amp}}$ have the separate definition @def:coble-ample-family. Bare contracted polarized surfaces $\mathcal V_2$ and the resolution correspondence $\mathfrak{Res}_2$ are @def:coble-contracted-polarized-family and @def:coble-resolution-correspondence. An actual line bundle, a plane presentation, a lattice marking, and a contracted stable pair are further data with their own forgetful or contraction maps.
 
 The main objectives remain the autonomous compactification of Coble surfaces and its comparison with the Enriques Heegner construction (@prob:autonomous-theorem, @prob:comparison-theorem). The numerical degree-two, plane-presentation, and unpolarized objectives must each retain their specified objects. In particular, @qst:coble-unpolarized-compactification is not answered by a compactification after choosing a polarization.
 
@@ -61,9 +61,26 @@ A double cover branched at $C$ is specified by a line bundle $L$ with an isomorp
 Let $\mathcal C^{\mathrm{fib}}(B)$ be the groupoid of smooth proper finitely presented families of algebraic spaces over a locally Noetherian complex scheme $B$ whose projective rational geometric fibres satisfy the same one-boundary conditions as @def:coble-surface-family: $\abs{-K_{S_b}}=\emptyset$ and $\abs{-2K_{S_b}}=\{C_b\}$ for a smooth connected curve $C_b$. Impose no relative anti-bicanonical base-change condition; arrows are isomorphisms of families and pullback is Cartesian base change. Determine the essential image of $\mathcal C\to\mathcal C^{\mathrm{fib}}$, including over nonreduced bases, and give its deformation-theoretic and algebraic description. The equivalence $\mathcal C^{\mathrm{br}}\simeq\mathcal C$ is already @prop:coble-relative-branch-equivalence; the unresolved comparison concerns the larger fibrewise functor, not that equivalence. In particular, compute the condition that a first-order deformation preserve the anti-bicanonical section. The logarithmic tangent calculation in research#820 and the separate cover-descent obstruction @prop:coble-fppf-original-cover-descent-fails must be interpreted on their specified functors. This comparison supplies part of the actual surface-moduli foundation of research#797 and @prob:cover-singular-equivalence.
 :::
 
-::: {.question #qst:coble-relative-degree-two-polarization title="Relative numerical polarizations, line bundles, and the contraction"}
+::: {.question #qst:coble-ample-quasipolarized-comparison title="Ample polarizations, degree-two quasi-polarizations, and forgetting the class"}
+
+For each $d>0$, determine the essential images and fibres of
+$$
+\mathcal C_d^{\mathrm{amp}}\longrightarrow\mathcal C,
+\qquad
+\mathcal C_d^{\mathrm{amp}}\longrightarrow(\mathcal C^{\mathrm{fib}})_d^{\mathrm{amp}},
+$$
+and the obstruction to a global line-bundle representative on the loci used in the constructions. Use the fixed functors of @def:coble-ample-family, including their isomorphism sheaves. The relation with the contraction-oriented degree-two problem is the correspondence
+$$
+\mathcal C_d^{\mathrm{amp}}\times_{\mathcal C}\mathcal C_2,
+$$
+which retains both classes. Determine the images and fibres of its projections and their effect on automorphisms. The quasi-polarization itself cannot be the ample class by @prop:coble-relative-picard-cohomology(3); no canonical conversion between them is assumed. Establish any passage between the associated compactifications used in @qst:coble-unpolarized-compactification, including the forgetting morphisms and their boundary fibres. These are comparison obligations of research#797, not a new requirement that all automorphisms of the unpolarized surface preserve a chosen ample class.
+:::
+
+::: {.question #qst:coble-relative-degree-two-polarization title="Relative Picard classes, line bundles, and the contraction"}
 
 For $\mathcal C_2$ of @def:coble-family-degree-two, determine when the given relative Picard class is represented by a line bundle on the total space and when that class descends to a Cartier or $\mathbb Q$-Cartier class on the relative contraction of the branch curve. The scalar gerbe and its obstruction are specified in @prop:coble-relative-picard-cohomology; compute their vanishing and the required base changes on the actual loci used by the projective and stable-pair constructions. Prove relative semiampleness where needed, characterize the additional contracted curves, and compare the line-bundle, relative-class and contracted-polarization moduli functors with their inertia.
+
+The Cartier-class target is the independently defined $\mathcal V_2$ of @def:coble-contracted-polarized-family, compared by $\mathfrak{Res}_2$ of @def:coble-resolution-correspondence. Determine which classes and families occur in that correspondence, including additional Du Val contractions, rather than assuming the one-node locus exhausts the target. If a construction supplies only a $\mathbb Q$-Cartier divisor or a reflexive sheaf instead of a relative Picard section, specify that distinct datum, its Cartier multiple and its family/base-change conditions before asserting a map to $\mathcal V_2$. The auxiliary involution and stable boundary are separately compared in @prob:cover-singular-equivalence (research#666).
 
 The orthogonality condition is a choice of this contraction-oriented degree-two problem, not a definition of polarization for all rational surfaces. The projection formula forces a pulled-back Cartier class to have degree zero on the contracted branch curve. The square-two class on the surface pulls back to square four on its K3 cover (@prop:coble-polarization-degrees); the plane presentation gives a different polarization. These family and contraction questions belong to research#797 and #666. They do not re-open the cover-monodromy calculation.
 :::
@@ -309,18 +326,24 @@ so $(a,\bar r)(y,\bar r)\geq0$, and $(a,\bar r)>0$ gives $(y,\bar r)\geq0$: the 
 
 ::: {#qst:coble-dlt-models-pot-geometry .question title="Open problem: Coble-specific dlt models and pot geometry"}
 
-- **Coble pot geometry.** Construct the stable pair $(\mcv, \mcd)$ whose pot component is a rational Coble surface carrying a $\tfrac14(1,1)$ cyclic quotient singularity corresponding to the nodes of the rational sextic $C$, the singularity of @prop:coble-quarter-singularity (cf. @def:dlt-involution-pair and @def:coble-divisor-model).
+Fix the intended direct Coble stable-pair problem, including its relative divisor, and construct its pot components and stalk assemblies through the divisor models of @def:coble-divisor-model and the quotient construction of @prob:dlt-quotient.
 
-- **Stalk assembly.** Describe the transition of the stalk assembly and the integral-affine configuration as the Enriques surface log-collapses onto the discriminant divisor $\Delta$, where the K3 cover becomes nodal.
+- **Pot component and its contraction.** Specify the resolved component pair, its boundary and conductor, the regular involution on its covering component, and the contracted quotient pair. When a component is proposed to be a singular Coble quotient (@def:singular-coble), identify its resolved Coble surface (@def:resolved-coble), the curve contracted, and the resulting $\frac14(1,1)$ singularity by the local model of @prop:coble-quarter-singularity. Determine the induced polarization and stable boundary, and prove that the proposed component occurs in the actual degeneration. The resolved surface and its singular contraction are separate objects.
+
+- **Stalk assembly and Heegner specialization.** Construct the comparison between the Enriques degeneration specializing to the specified Heegner locus and the direct Coble degeneration. Track the integral-affine configuration, component pairs, double curves, conductor gluing, fixed divisors and exceptional root through the specialization, equivariant modification and stable contraction. Prove the required compatibility in @prob:algebraic-extension, @prob:dlt-quotient and @prob:stable-proj, and identify every resulting component and gluing in @prob:component-classification.
 :::
 
-::: {#qst:coble-monodromy-stable-models .question title="Open problem: monodromy invariants and stable models $B(\lambda)$"}
+::: {#qst:coble-monodromy-stable-models .question title="Open problem: monodromy invariants, polarization data and stable models"}
 
-Stable limits of Coble surfaces arise as $S_2$-quotients of nodal K3 surfaces, parameterized by a monodromy invariant $\ell \in \check{\mch}$ through the construction $B(\lambda)$ of [@AEGS25, Thm. 4.4].
+Fix the intended Coble family functor, its relative Picard class $h_S$, and the divisor defining its stable-pair problem. For a degeneration in that functor, distinguish $h_S$ and its pullback to the K3 cover from the marked cusp monodromy invariant $\lambda$. The latter belongs to the cusp lattice and varies with the degeneration. Component periods and gluing data are further inputs, as in @sec-ias-monodromy-volume and @thm:ia-data-verdict.
 
-- Determine the map from the Coble polarization to the discretization $\ell$ on the dual complex. The surgery sizes are the pairings $\ell_i = h\cdot\alpha_i$ against the roots $\alpha_i$ of the Coxeter diagram of the chosen cusp; which of the classes $h_\Co\in K_S^{\perp\Pic(S)}$ and $\tilde h_\Co\in S_\Co$ of @def:coble-polarization-classes is $h$?
+- For each direct Coble cusp, determine the admissible monodromy invariants and the mirror-lattice identification used to construct the corresponding toric model and Symington polytope. In the specified AEGS normalization, the root-pairing coordinates are $\ell_i=\lambda\cdot\alpha_i$ [@AEGS25, §4.2]. Derive the actual polygon lengths, surgery sizes, divisibility conditions and collision data from that construction; do not identify $\lambda$ with $h_S$ or its pullback without a specified lattice comparison.
 
-- Verify the slc stability of the resulting stable pair $(Z, \eps C)$ for specific surgery vectors $\ell$.
+- Determine how the chosen polarization and stable divisor are represented by the integral-affine divisor $R_{\mathrm{IA}}$ of @def:integral-affine-divisor, including its component line bundles $L_i$ and edge weights. Specify the additional toric, triangulation, period and gluing choices required to realize these data in a divisor model.
+
+- Realize the admissible data by actual equivariant Kulikov and divisor models, form the Coble dlt quotient, and determine the stable contraction. Prove slc stability, identify its component pairs and conductor gluings, and prove completeness of the claimed stable-limit classification (@prob:affine-realization, @prob:algebraic-extension, @prob:dlt-quotient, @prob:stable-proj).
+
+- Identify the regions of constant stable combinatorial type with the proposed semifan and compare the corresponding KSBA strata (@prob:direct-semifan, @prob:restricted-semifan). Retain the component and gluing moduli within each stratum; a monodromy invariant or a combinatorial type alone does not specify the isomorphism class of the stable pair (@thm:ia-data-verdict).
 :::
 
 ## Foundational equations and computational verification
