@@ -1945,9 +1945,24 @@ Equivalently, determine the complete set
 \mathcal N_H=\{C\subset V:\ H\cdot C=0\}
 \]
 and its intersection matrix.
+The effective form of this datum is a branch presentation: a contraction $q:V\to S$, a smooth rational base $(Y,C)$ with $M=-(K_Y+C)$ ample, and an explicit reduced $B\in|2M|$ transverse to $C$ for which $S\to Y$ is its double cover, $E=q^*\pi^{-1}C$, and $R=q^*\pi^*M$. Include the centres of $q$ and the effective singularities of $B$, and prove that this is the specialization occurring in the AEGS stable contraction.
+If the stronger pure $\widetilde D_8$ reading applies, it suffices to determine $\operatorname{Sing}(B_{245})$ away from $C$ for the actual $(4,2)$-branch, equivalently $\operatorname{Exc}(\nu)$.
 This is the remaining input for the $R_i\cdot C=0$ contraction: @prop:cusp2-245-central-section-ring identifies the central relative Proj, and the requested matrix determines which components of the configuration are contracted and what their images are.
 It also determines whether the normalized contraction is an isomorphism, a nontrivial ADE contraction, or a contraction changing $K^2$: if $\mathcal N_H=\varnothing$, the first holds; if every null curve is of type (2), $K^2$ remains zero; if a null curve of type (1) occurs, every smooth blowdown factorization raises $K^2$, so $K^2>0$.
 Consequently this datum is essential to identify the retained normalized component and its boundary.
+It is not supplied by semiampleness alone. Let $Y=\mathbb P^1\times\mathbb P^1$, fix the ruling $C=s$, and take $B_t=(F_t)$ with
+\[
+F_t=x^2u^2v^2+(u^4+x^4)y^2+t(u^4+x^4)v^2.
+\]
+This is a $(4,2)$-branch whose restriction to $C$ is $(u^4+x^4)y^2$.
+The corresponding double cover and its crepant resolutions have the same Type II numerical data: $K_V=-E$, $E^2=K_V^2=0$, $b_2=\rho=10$, ramification square $8$, $R.E=4$, semiample $H=rR$, and conductor degree $2r>0$. Their normal bundles along $E$ are trivial, so the two-copy unions satisfy the normal-bundle criterion used in [@AE22, Lemma 7.1]. At $t=1$ the branch is smooth and $\mathcal N_H=\varnothing$; at $t=0$ the branch has exactly two $A_1$ nodes away from $C$, so $\mathcal N_H=\{C_1,C_2\}$ with matrix
+\[
+\operatorname{Gram}(C_1,C_2,E)=
+\begin{pmatrix}-2&0&0\\0&-2&0\\0&0&0\end{pmatrix},
+\qquad (H.C_1,H.C_2,H.E)=(0,0,4r).
+\]
+These alternate end models are not asserted to be alternative cusp-245 smoothings; they show why an actual branch specialization is indispensable.
+The full effective divisors, singularity computations and replay are recorded in `computations/reports/669-cusp245-effective-null-alternatives.md`, with exact checks in `computations/reports/coble_cusp245_null_alternatives.py` and its `computations/reports/coble_cusp245_null_alternatives-run.txt` output.
 The independent choice of $\tau$ is still needed for the induced self-gluing, involution and conductor; no retained log-canonical index is assigned.
 Thus no retained Enriques component is named in the present sources, and neither $\widetilde D''_{10}$ nor an Enriques Baily--Borel modulus may be assigned.
 The direct Coble construction remains separate at @prob:cusp2-equivariant-contraction.
