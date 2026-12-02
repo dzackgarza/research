@@ -102,3 +102,40 @@ print("lambda_III pairings with r_1,...,r_14:", lambda_III_pairings)
 print("common wall conditions: delta-perp and r_12-perp; eta_5-perp")
 print("mutual pairing (lambda_II, lambda_III) =", ip(lambda_II, lambda_III))
 print("the Type II parabolic survives the irrelevant-component deletion rule")
+
+# A second marked Type II configuration, used to apply the modular-j count.
+# The five coefficient-one roots below occur in the radical of the type {4,5}
+# configuration printed by the exact cusp-admissibility audit.
+marked_labels = (1, 2, 4, 5, 6, 10, 11, 12, 13, 14)
+marked_coefficients = (1, 1, 0, 0, 0, 1, 1, 0, 0, 1)
+marked_roots = tuple(R[i - 1] for i in marked_labels)
+marked_v = R[0] + R[1] + R[9] + R[10] + R[13]
+assert marked_v == vector(ZZ, [2, 2, 6, 7, -4, 3, 5, 6, 4, 3, 2, 1])
+assert marked_v == sum((c * r for c, r in zip(marked_coefficients, marked_roots)), vector(ZZ, 12))
+Hmarked = matrix(ZZ, [[ip(r, s) for s in marked_roots] for r in marked_roots])
+assert Hmarked.rank() == 8
+marked_kernel = Hmarked.right_kernel_matrix(ZZ)
+assert marked_kernel.nrows() == 2
+assert vector(ZZ, marked_coefficients) in Hmarked.right_kernel()
+radical_images = matrix(ZZ, [
+    sum((int(x) * marked_roots[a] for a, x in enumerate(row)), vector(ZZ, 12)).list()
+    for row in marked_kernel.rows()
+])
+assert radical_images.rank() == 1
+marked_rest = tuple(i for i in marked_labels if i not in (1, 4))
+Hmarked_def = matrix(ZZ, [[ip(R[i - 1], R[j - 1]) for j in marked_rest] for i in marked_rest])
+assert all((-Hmarked_def).submatrix(0, 0, k, k).det() > 0 for k in range(1, 9))
+marked_plane = matrix(ZZ, [list(eta), list(marked_v)])
+assert marked_plane.rank() == 2
+assert marked_plane.smith_form()[0].diagonal() == [1, 1]
+assert ip(eta, eta) == ip(eta, marked_v) == ip(marked_v, marked_v) == 0
+assert ip(marked_v, delta) == ip(marked_v, eta) == ip(marked_v, R[11]) == 0
+marked_pairings = [ip(marked_v, r) for r in R]
+assert marked_pairings == [0, 0, 2, 0, 0, 0, 2, 2, 2, 0, 0, 0, 0, 0]
+assert all(ip(marked_v, r) >= 0 for r in R)
+print("marked Type II configuration labels:", marked_labels)
+print("radical coefficients:", marked_coefficients)
+print("v =", list(marked_v), "; generator-row Smith invariants:", marked_plane.smith_form()[0].diagonal())
+print("J = Z eta_5 + Z v is a primitive totally isotropic plane in delta-perp and r_12-perp")
+print("v pairings with r_1,...,r_14:", marked_pairings)
+print("v has all chamber pairings nonnegative")

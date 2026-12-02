@@ -1,0 +1,147 @@
+docs-terms: 1450 term forms; 10 references verified
+
+[1mpandoc [22m
+  to: html
+  output-file: ksba.html
+  standalone: true
+  toc: true
+  number-sections: true
+  title-prefix: Coble and Enriques surfaces
+  section-divs: true
+  html-math-method: mathjax
+  wrap: none
+  default-image-extension: png
+  toc-depth: 3
+  css:
+    - ../../tikz-diagrams.css
+  number-offset:
+    - 109
+  
+[1mmetadata[22m
+  crossref:
+    chapters: true
+  document-css: false
+  link-citations: true
+  date-format: long
+  lang: en
+  bibliography:
+    - ../../.assets/references.bib
+    - ../../.assets/refs-web.bib
+    - ../../coble/coble_supplement.bib
+    - ../../coble/heegner-report/coble_references.bib
+  tikz:
+    cache: true
+    svg-engine: pdftocairo
+  custom-numbered-blocks:
+    appearances:
+      thmlike:
+        container: quartothmlike
+    groups:
+      blocks:
+        appearance: thmlike
+    classes:
+      theorem:
+        group: blocks
+        label: Theorem
+        listin:
+          - results
+      lemma:
+        group: blocks
+        label: Lemma
+        listin:
+          - results
+      corollary:
+        group: blocks
+        label: Corollary
+        listin:
+          - results
+      proposition:
+        group: blocks
+        label: Proposition
+        listin:
+          - results
+      conjecture:
+        group: blocks
+        label: Conjecture
+        listin:
+          - results
+          - outstanding-work
+      definition:
+        group: blocks
+        label: Definition
+        listin:
+          - definitions
+      example:
+        group: blocks
+        label: Example
+      construction:
+        group: blocks
+        label: Construction
+        listin:
+          - definitions
+      notation:
+        group: blocks
+        label: Notation
+        listin:
+          - definitions
+      convention:
+        group: blocks
+        label: Convention
+        listin:
+          - definitions
+      exercise:
+        group: blocks
+        label: Exercise
+      problem:
+        group: blocks
+        label: Problem
+      question:
+        group: blocks
+        label: Question
+        listin:
+          - outstanding-work
+      remark:
+        group: blocks
+        label: Remark
+      warning:
+        group: blocks
+        label: Warning
+      observation:
+        group: blocks
+        label: Observation
+      note:
+        group: blocks
+        label: Note
+      claim:
+        group: blocks
+        label: Claim
+      assumption:
+        group: blocks
+        label: Assumption
+  theme:
+    light: cosmo
+    dark: darkly
+  code-copy: true
+  smooth-scroll: true
+  hide-description: true
+  title: "[[109]{.chapter-number}\_ [KSBA stable limits]{.chapter-title}]{#sec-ksba .quarto-section-identifier}"
+  
+../../.scratch/runtime/quarto-sessiondea62e47f928e930/df7890a1db64de3e/quarto-defaultse2645f7a731a4107.yml: withBinaryFile: does not exist (No such file or directory)
+[91mERROR: Pandoc conversion failed (exit code 1)
+
+Stack trace:
+    at runPandoc (file:///workspace/nucleus/work/projects/p-9fcb4ed7f4b64e008de2ee29a7197bf4/.cache/uv/archive-v0/rXFDCS9OUttbQMKZ/lib/python3.12/site-packages/quarto_cli/bin/quarto.js:121141:11)
+    at async renderPandoc (file:///workspace/nucleus/work/projects/p-9fcb4ed7f4b64e008de2ee29a7197bf4/.cache/uv/archive-v0/rXFDCS9OUttbQMKZ/lib/python3.12/site-packages/quarto_cli/bin/quarto.js:122325:24)
+    at async Object.onRender (file:///workspace/nucleus/work/projects/p-9fcb4ed7f4b64e008de2ee29a7197bf4/.cache/uv/archive-v0/rXFDCS9OUttbQMKZ/lib/python3.12/site-packages/quarto_cli/bin/quarto.js:149530:34)
+    at async renderFileInternal (file:///workspace/nucleus/work/projects/p-9fcb4ed7f4b64e008de2ee29a7197bf4/.cache/uv/archive-v0/rXFDCS9OUttbQMKZ/lib/python3.12/site-packages/quarto_cli/bin/quarto.js:132088:9)
+    at async renderFiles (file:///workspace/nucleus/work/projects/p-9fcb4ed7f4b64e008de2ee29a7197bf4/.cache/uv/archive-v0/rXFDCS9OUttbQMKZ/lib/python3.12/site-packages/quarto_cli/bin/quarto.js:131804:9)
+    at async renderProject (file:///workspace/nucleus/work/projects/p-9fcb4ed7f4b64e008de2ee29a7197bf4/.cache/uv/archive-v0/rXFDCS9OUttbQMKZ/lib/python3.12/site-packages/quarto_cli/bin/quarto.js:132375:23)
+    at async file:///workspace/nucleus/work/projects/p-9fcb4ed7f4b64e008de2ee29a7197bf4/.cache/uv/archive-v0/rXFDCS9OUttbQMKZ/lib/python3.12/site-packages/quarto_cli/bin/quarto.js:137620:24
+    at async _Command.actionHandler (file:///workspace/nucleus/work/projects/p-9fcb4ed7f4b64e008de2ee29a7197bf4/.cache/uv/archive-v0/rXFDCS9OUttbQMKZ/lib/python3.12/site-packages/quarto_cli/bin/quarto.js:137448:7)
+    at async _Command.execute (file:///workspace/nucleus/work/projects/p-9fcb4ed7f4b64e008de2ee29a7197bf4/.cache/uv/archive-v0/rXFDCS9OUttbQMKZ/lib/python3.12/site-packages/quarto_cli/bin/quarto.js:16906:7)
+    at async _Command.parseCommand (file:///workspace/nucleus/work/projects/p-9fcb4ed7f4b64e008de2ee29a7197bf4/.cache/uv/archive-v0/rXFDCS9OUttbQMKZ/lib/python3.12/site-packages/quarto_cli/bin/quarto.js:16783:14)
+    at async quarto4 (file:///workspace/nucleus/work/projects/p-9fcb4ed7f4b64e008de2ee29a7197bf4/.cache/uv/archive-v0/rXFDCS9OUttbQMKZ/lib/python3.12/site-packages/quarto_cli/bin/quarto.js:183993:5)
+    at async file:///workspace/nucleus/work/projects/p-9fcb4ed7f4b64e008de2ee29a7197bf4/.cache/uv/archive-v0/rXFDCS9OUttbQMKZ/lib/python3.12/site-packages/quarto_cli/bin/quarto.js:184022:5
+    at async file:///workspace/nucleus/work/projects/p-9fcb4ed7f4b64e008de2ee29a7197bf4/.cache/uv/archive-v0/rXFDCS9OUttbQMKZ/lib/python3.12/site-packages/quarto_cli/bin/quarto.js:183876:14
+    at async mainRunner (file:///workspace/nucleus/work/projects/p-9fcb4ed7f4b64e008de2ee29a7197bf4/.cache/uv/archive-v0/rXFDCS9OUttbQMKZ/lib/python3.12/site-packages/quarto_cli/bin/quarto.js:183878:5)
+    at async file:///workspace/nucleus/work/projects/p-9fcb4ed7f4b64e008de2ee29a7197bf4/.cache/uv/archive-v0/rXFDCS9OUttbQMKZ/lib/python3.12/site-packages/quarto_cli/bin/quarto.js:184015:3[39m

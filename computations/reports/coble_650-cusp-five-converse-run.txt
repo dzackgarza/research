@@ -9,3 +9,9 @@ lambda_III pairings with r_1,...,r_14: [4, 4, 4, 4, 4, 4, 4, 4, 28, 4, 0, 0, 6, 
 common wall conditions: delta-perp and r_12-perp; eta_5-perp
 mutual pairing (lambda_II, lambda_III) = 20
 the Type II parabolic survives the irrelevant-component deletion rule
+marked Type II configuration labels: (1, 2, 4, 5, 6, 10, 11, 12, 13, 14)
+radical coefficients: (1, 1, 0, 0, 0, 1, 1, 0, 0, 1)
+v = [2, 2, 6, 7, -4, 3, 5, 6, 4, 3, 2, 1] ; generator-row Smith invariants: [1, 1]
+J = Z eta_5 + Z v is a primitive totally isotropic plane in delta-perp and r_12-perp
+v pairings with r_1,...,r_14: [0, 0, 2, 0, 0, 0, 2, 2, 2, 0, 0, 0, 0, 0]
+v has all chamber pairings nonnegative
