@@ -249,15 +249,16 @@ def key_kind(key: str) -> str:
     return "citation"
 
 
-missing = sorted(
-    key
-    for key in set(re.findall(r"citation (\S+) not found", log))
-    if key_kind(key) == "citation"
-)
-if not SOURCE_ONLY and missing:
-    failures.append(
-        "undefined citations (not in any bibliography): " + ", ".join(missing)
+if not SOURCE_ONLY:
+    missing = sorted(
+        key
+        for key in set(re.findall(r"citation (\S+) not found", log))
+        if key_kind(key) == "citation"
     )
+    if missing:
+        failures.append(
+            "undefined citations (not in any bibliography): " + ", ".join(missing)
+        )
 
 
 if SOURCE_ONLY and any("@term:" in text for text in sources.values()):
