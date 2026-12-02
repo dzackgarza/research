@@ -7,10 +7,10 @@ computations/reports/787-independent-delivery-review.txt.
 
 MATHEMATICAL STATEMENTS ASSERTED OR USED, WITH PROOF SOURCES
 
-D2a. def:coble-family-unpolarized and lem:d2-unpolarised-family give the cover-retaining
-unpolarized objects, with B=V/PGL_3 and the unlabelled presentation; lem:d2-local-system
+D2a. def:coble-family-unpolarized and lem:d2-unpolarised-family give the unpolarized objects of the actual unmarked
+stack, with B=V/PGL_3 and the unlabelled presentation; lem:d2-local-system
 gives T_Co = <2> + E(2), of rank 11 and signature (2,9), as the orthogonal complement of
-the invariant lattice frame. lem:d2a-period-map compares the classical assignment with
+the invariant local system M. lem:d2a-period-map compares the classical assignment with
 DK13 Proposition 3.2. thm:coble-chamber-stack-presentations keeps the actual stack
 separate from the coarse DK13 space and from an arithmetic quotient stack.
 
@@ -19,16 +19,16 @@ nef degree-two class on the quotient, its fibres and the same T_Co local system.
 lem:d2b-family-over-the-labelled-base constructs an explicit family over B; its parts
 (2)--(5) retain the primitive square-two class, flatness and descent.
 
-Arithmetic normalization and actual period images. lem:d2-degree-two-base proves that
-D^+/H is the arithmetic normalization, D_cl/H is the exact classical image and
+Normalization and actual period images. lem:d2-degree-two-base proves that
+D^+/H is the normalization of Delta_2, D_cl/H is the exact classical image and
 (D^+\setminus Z_T)/H is the wider smooth image, with H=R_gent cap O^+(T_Co).
 thm:coble-degree-two-torelli proves object-level Torelli on those two images, not an
-identification of moduli and period stacks. lattices.md:785--827 proves the arithmetic
+identification of moduli and period stacks. lattices.md:785--827 proves the
 normalization with its restricted stabilizer, finite/proper and normality steps.
 
 Actual and stable monodromy. thm:gamma-co-is-the-stack-monodromy proves
 Gamma_Co=O^+(T_Co) and Gamma_Co,2=R_gent cap O^+(T_Co). The stable positive group is
-instead the image on the invariant-marked component of cor:coble-invariant-marking-monodromy.
+instead the image on the moduli component of cor:coble-invariant-marking-monodromy.
 No chosen plane presentation substitutes for the actual stack.
 thm:o2-positive-parabolic-families proves identical full/positive line, plane and flag
 orbit sets and endpoint incidence, giving (1,1,1) for O^+ and (4,7,13) for R^+. Full
@@ -61,12 +61,12 @@ ACCEPTANCE ITEMS
 
 1. D2a: definition of the unpolarized family with base, fibres and T_Co local system.
 VERDICT: MET at 9aaefa8a63. See the D2a proof sources above, including the explicit
-cover family, square-root base line and descent.
+cover family, the square root J of the line bundle J_0 on V with J^2=J_0, and descent.
 
 2. D2b: definition of the numerical degree-two family with base, fibres and T_Co local
-system, and the Halphen-labelled-family proof.
+system, and the explicit labelled-family construction and its nefness proof using a Halphen pencil of index 2.
 VERDICT: MET at 9aaefa8a63. The definition and explicit family are retained, and the
-residual-intersection defect is eliminated by the disjoint-Halphen-pencil argument.
+residual-intersection defect is eliminated by the argument using disjoint effective members of |2f_i| and the resulting base-point-free pencil.
 The degenerate alternative remains included, without requiring an F_1+F_2 split.
 
 3. The D2a period map is DK13 Proposition 3.2 with its hypotheses checked.
@@ -77,15 +77,15 @@ space nor an identification of inertia.
 4. The base of D2b is all of Delta_2.
 VERDICT: ANSWERED--REFUTED at 9aaefa8a63. This is a departure from the original
 expectation, not unfinished work: no smooth preimage exists on any normalization branch
-at the explicit point. The arithmetic normalization, exact classical image and wider
+at the explicit point. The normalization, exact classical image and wider
 smooth image remain separate exactly as required. No stratification requirement is added.
 
 5. Every page using Gamma_Co or Gamma_Co,2 cites the corresponding D2 definitions, and
 neighboring monodromy/count statements agree with them.
 VERDICT: MET at 9aaefa8a63. The checker independently requires D2a for Gamma_Co and
 D2b for Gamma_Co,2. It reports 21 pages and zero mismatches. The four formerly open
-cusp-splitting records now use the actual equality plus the positive-parabolic transfer.
-The stable n=1 counts belong to invariant marking; the actual unmarked quotient has one
+cusp-splitting records now use the actual equality plus the comparison of full- and positive-group orbits.
+The stable n=1 counts belong to the moduli problem of cor:coble-invariant-marking-monodromy; the actual unmarked quotient has one
 0-cusp and one 1-cusp. A public arithmetic-row label alone proves nothing; transfers use
 the actual group and orbit theorems, not a relabelled universal stack.
 

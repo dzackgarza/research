@@ -23,13 +23,13 @@ returned successfully.
 1. D2a: BASE, FIBRES, LOCAL SYSTEM, AND DK13 PROPOSITION 3.2
 
 Verified. writing/coble/lattices-and-moduli/moduli-construction.md:1766-1783
-defines the cover-retaining unpolarized family, explicitly distinguishes the coarse
+defines the unpolarized family of the actual unmarked stack, explicitly distinguishes the coarse
 space M_Co (no family), the unlabelled stack, and B=V/PGL_3, and defines the
 anti-invariant local system with fibre T_Co, rank 11 and signature (2,9). The plane
 base V and its quotients are constructed at :412-425. The genuine relative blow-up,
 branch divisor, square-root twist, smooth projective K3 cover, and descent to B and
 the unlabelled stack are constructed at :1786-1832; the explicit fibres are restated
-at :1847-1854. The rank-22 cohomology system, its invariant plane frame, and its
+at :1847-1854. The rank-22 cohomology system, its invariant local system M, and its
 orthogonal complement T_Co are proved at :1871-1884. Thus the base/fibre/local-system
 requirement is not inferred merely from an arithmetic quotient.
 
@@ -48,7 +48,7 @@ by the internal comparison agree with that scope.
 
 Verified with the all-Delta_2 expectation refuted.
 writing/coble/lattices-and-moduli/moduli-construction.md:2336-2348 defines the
-objects over arbitrary complex bases: the same cover-retaining Coble family plus a
+objects over arbitrary complex bases: the same family of K3 covers of Coble surfaces, with the covering involution, plus a
 global flat section given fibrewise by the pullback of a nef numerical class
 h_Co in K_S^perp with square 2. It specifies the fibres and the identical T_Co
 local system at :2343-2347. The polarization/lattice comparison and the published
@@ -60,11 +60,11 @@ an arithmetic quotient, is stated at :2415-2416.
 
 The three different loci are stated without conflation at
 writing/coble/lattices-and-moduli/moduli-construction.md:2351-2363:
-  arithmetic normalization of the full Heegner divisor: D^+/H;
+  normalization of the full Heegner divisor: the arithmetic period quotient D^+/H;
   exact classical image: D_cl/H;
   wider smooth image: (D^+ \setminus Z_T)/H,
 where H=R_gent cap O^+(T_Co). Their realization arguments and the classical union
-of translates are at :2370-2376. The arithmetic normalization itself is supported
+of translates are at :2370-2376. The normalization itself is supported
 by writing/coble/lattices-and-moduli/lattices.md:785-827, not merely asserted.
 
 The counterexample is complete at
@@ -81,14 +81,14 @@ images at :2389-2398, and the corrected DK13/nef-degree-two summaries at
 
 No generic multi-root stratification is needed for this proof or this review.
 
-3. ACTUAL/STABLE GROUP SCOPES AND POSITIVE-PARABOLIC TRANSFERS
+3. ACTUAL/STABLE GROUP SCOPES AND FULL/POSITIVE ORBIT COMPARISONS
 
-Verified. The actual cover-retaining stack equalities
+Verified. The equalities for the actual moduli stacks
   Gamma_Co = O^+(T_Co),
   Gamma_Co,2 = R_gent cap O^+(T_Co)
 are stated and proved with genuine marked families at
 writing/coble/lattices-and-moduli/moduli-construction.md:2884-2936. The separate
-stable positive group is assigned to the invariant-marked problem at :2942-2948,
+stable positive group is assigned to the moduli problem of cor:coble-invariant-marking-monodromy at :2942-2948,
 not to the universal unmarked stack.
 
 The three originally defective group/count passages are now consistent:
@@ -98,7 +98,7 @@ writing/coble/lattices-and-moduli/lattices.md:686-689 and :717-742.
 In particular, (U) remains only a stack-comparison hypothesis, and the actual
 monodromy computation is not denied or replaced by the stable-group conjecture.
 
-The positive-parabolic theorem at
+The orbit comparison in thm:o2-positive-parabolic-families at
 writing/coble/lattices-and-moduli/integral-line-and-plane-lifting.md:559-582
 supplies the spinor-negative stabilizer witnesses, identical full/positive orbit
 sets and incidences, and the actual counts (1,1,1) for Gamma_Co and (4,7,13) for
@@ -157,12 +157,12 @@ current sweep, and no page using either symbol lacks its corresponding anchor.
 6. EARLIER RESIDUAL NOTES
 
 All three are clear:
-  * stable n=1 counts belong to the invariant-marked problem, while the actual
+  * stable n=1 counts belong to the moduli problem of cor:coble-invariant-marking-monodromy, while the actual
     unmarked quotient has one 0-cusp and one 1-cusp:
     writing/coble/coble-moduli/coble-families-research-program.md:156 and
     writing/coble/lattices-and-moduli/discriminant-orbits-of-the-coble-lattice.md:302;
   * a public row label alone proves no transfer, but the actual-group theorem plus
-    the positive-parabolic theorem proves the asserted transfers:
+    the comparison of full- and positive-group orbits proves the asserted transfers:
     writing/coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group.md:3215;
   * the cubic may be reducible and nefness comes separately from the Halphen
     pencil: computations/reports/coble_787-explicit-d2b-family.py:53-63 and
