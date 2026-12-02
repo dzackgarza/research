@@ -35,7 +35,7 @@ The independent reports are in `.ultramath/smx6hsqq0/m1/review.md` and `m2/revie
 
 ## Checks deliberately not made
 
-No executable computation, test suite, documentation checker, or render was run: this is a mathematical-prose assignment that did not authorize those actions. `checks/4-recompute.md` instead gives direct arithmetic verification of the load-bearing dimensions. Lean was not used; no Lean statement was supplied. No global Coble moduli equivalence is asserted, and the larger fibrewise essential-image problem remains open deliberately.
+No executable computation, test suite, documentation checker, or render was run: this is a mathematical-prose assignment that did not authorize those actions. `checks/4-recompute.md` instead gives direct arithmetic verification of the load-bearing dimensions. Lean was not used; no Lean statement was supplied. Two terminology-only Ultramath runs (`smx6j5txb`, `smx6j8n7x`) ended without submissions, and the priming file's symlink target was absent, so no independent terminology verdict is claimed; the general source/scope review is documented separately instead. No global Coble moduli equivalence is asserted, and the larger fibrewise essential-image problem remains open deliberately.
 
 ## Artifact
 
