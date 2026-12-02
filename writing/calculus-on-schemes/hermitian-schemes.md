@@ -153,7 +153,7 @@ A *closed $2$-form on $X$* is a class
 $$
 \omega\in H^2(X,\sigma_{\geq2}\Omega^\bullet_X),
 $$
-where $\sigma_{\geq2}\Omega^\bullet_X$ is the truncation $\Omega^2_X\xrightarrow{d}\Omega^3_X\xrightarrow{d}\cdots$ of the de Rham complex (@def:calculus-de-rham), with $\Omega^2_X$ in degree $2$ [@stacks-0FM8, Definition 50.7.1]. The *underlying $2$-form* of $\omega$ is its image under the map
+where $\sigma_{\geq2}\Omega^\bullet_X$ is the truncation $\Omega^2_X\xrightarrow{d}\Omega^3_X\xrightarrow{d}\cdots$ of the de Rham complex (@def:calculus-de-rham), with $\Omega^2_X$ in degree $2$ [@stacks-0118, Section 12.15; @stacks-0FM8, Definition 50.7.1]. The *underlying $2$-form* of $\omega$ is its image under the map
 $$
 H^2(X,\sigma_{\geq2}\Omega^\bullet_X)\to H^0(X,\Omega^2_X)
 $$
