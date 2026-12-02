@@ -1,6 +1,6 @@
 # Research #841: red counterexample and local-cover calculation
 
-**Status: consumer-review correction at reviewed revision `82f1fb50ef9db4d094da85968cd6dd1bddc7b8da`, rebased on `6e19d3ab46d8b37acc7c3fe03a3d7254c5b39d03`.** The historical red checkpoint below was verified against unfixed `636df34ecb4db8953e09126538369bb541bb9680`. The subsequent repair `82f1fb50ef9d` has been independently reviewed; this revision corrects its residual dissertation/evidence defects. Mathematical acceptance is still pending the remaining independent directions and a review of this correction.
+**Status: full independent-review correction at reviewed revision `82f1fb50ef9db4d094da85968cd6dd1bddc7b8da`, rebased on `6e19d3ab46d8b37acc7c3fe03a3d7254c5b39d03`.** The historical red checkpoint below was verified against unfixed `636df34ecb4db8953e09126538369bb541bb9680`. The subsequent repair `82f1fb50ef9d` has been independently reviewed in all three directions; this revision corrects its residual proof, dissertation, and evidence defects. Mathematical acceptance is now pending re-review of the corrected revision.
 
 Owner-sdd run: `9d7534f3`, work unit `dzackgarza/research#841`. The worktree is `.scratch/issue841`; the shared root checkout was left untouched because it is behind remote `main` and contains other workers' edits. The red evidence was published as `a44c429a3feb7716d51ddc9ba17bcd4ea71e4ba0`, and the first complete theorem/consumer repair as `82f1fb50ef9d`.
 
@@ -126,4 +126,8 @@ The klt basepoint-free and klt-surface-quotient inputs are cited as [@KM98, Thm.
 
 ## Independent-review status
 
-The consumer reviewer returned correction-needed and identified all of these residuals; the corresponding text is corrected here. The global-proof and local-singularity review directions have not yet reported, and the corrected revision has not yet been re-reviewed. Mathematical acceptance remains open despite publication of this checkpoint.
+The consumer reviewer returned correction-needed for the retained uniqueness and KSBA overreach and for the earlier evidence wording; the corresponding text is corrected here. The global reviewer independently confirmed the contraction, canonical-index, crepant, and partial-contraction arguments and required the full terminal forward proof, now supplied. It also required an explicit Cartier multiple and Noether's formula, now present. The local reviewer independently recomputed the weighted-projective/canonical-cover identifications, chain classes, and rank bound and noted the fork and $D_0$ justifications, now supplied.
+
+Both reviewers questioned whether negative definiteness applies to the remainder in the uniqueness argument. The proof now states that, for the common part $F$, the remainder is $A=D-F$, not $E-F$, so support inside the negative-definite span is explicit. The published proposition $D=D_0$ follows by exactly that argument; no numerical count substitutes for it. The local reviewer did not independently settle DZ Proposition 6.4(2) in the two-component case, so the terminal criterion is used as the directly read numbered statement it is, not as an independently re-proved two-component lemma.
+
+The corrected revision has not yet been re-reviewed. Kollár–Mori and Zhang 1991 remain unread in their original form in this session, and KM98's numbered hypotheses are therefore not claimed as directly primary-verified. Mathematical acceptance remains open despite publication of this checkpoint.
