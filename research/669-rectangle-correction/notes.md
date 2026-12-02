@@ -40,3 +40,12 @@
    normalized log class. These are additional conclusions, `checks/6-proof.md`.
    What remains specialized is the actual total gluing and fourth coordinate;
    source-based recovery must not be restated as an unproved possibility.
+
+13. Independent checking was blocked procedurally, not disproved. `smx5v5ktu`
+   (three DeepSeek members) and `smx5vjtpd` (one Kimi member) returned no
+   finding or verdict. `smx5vpqav` was given a self-contained proof with no
+   repository access required, reached its five-minute deadline after one
+   recorded usage call and ended in deadline state with no submission. No model
+   reading is recorded as PASS or imputed from these runs. Native run a98601df
+   is blocked_dependency at convergence. The retained Status is `NOT YET`;
+   no main push is claimed. Full details are in `proof.md`.

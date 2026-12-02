@@ -5,3 +5,4 @@
 5. CHECK #3 [compute]: PASS: recomputed the A1 Jacobian singularity, invariant-variable substitution, Riemann-Hurwitz value g(D)=0, and n=4 label substitution; exact output recorded after correcting two checker API/mistaken-zero errors. — checks/3-compute.md
 6. PROVED: The retained normalized pair has exact log-class order two by Proposition 6.1(6), and the actual stable pair recovers its Enriques Baily--Borel modulus from four marked A1 points through the proof of Theorem 5.9. — checks/6-proof.md
 7. CHECK #6 [self]: PASS: Theorem 5.9 and Proposition 6.1(6) were read at their stated scope. Order two and four-point modulus recovery are distinguished from the uncomputed fourth coordinate and direct Coble action. — checks/6-read.md
+- checkpoint after #7: progress

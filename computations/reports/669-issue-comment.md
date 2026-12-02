@@ -60,8 +60,11 @@ the edited report; this is not a global docs pass. No full render, Lean run,
 lattice enumeration or engineering suite was run.
 
 Review status: smx5v5ktu (three DeepSeek members) and smx5vjtpd (one Kimi
-member) both ended without submitting a finding or verdict, so neither run is
-evidence. A last self-contained review request, smx5vpqav, has a short deadline.
-Its actual outcome will be recorded separately rather than counting an
-unfinished review as approval. No issue comment is posted by this read-only
-connector; this file is the intended record.
+member) both ended without submitting a finding or verdict. The final
+self-contained request smx5vpqav reached its five-minute deadline after one
+recorded usage call and produced no submission. These are procedural failures,
+not mathematical approval or refutation. No independent check is claimed.
+Native Spec Kit run a98601df is blocked_dependency at convergence, and this
+correction has not been pushed as independently reviewed. The complete status
+is preserved in research/669-rectangle-correction/proof.md. No issue comment
+is posted by this read-only connector; this file is the intended record.
