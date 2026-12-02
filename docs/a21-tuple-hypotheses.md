@@ -1,7 +1,7 @@
 # The A21 tuple: hypotheses as authored, and as they stand
 
 The obligation of A21 is defined by the bullet list in
-`writing/coble/heegner-report/coble-heegner-research-report.md`, section "Labeled lattice
+`writing/coble/heegner-report/coble-lattice-conventions.md`, section "Labeled lattice
 data" (`#sec-labeled-lattice-data`). That list has been rewritten more than once in recent
 rounds. This note records the authored text, the text as it stands, and what was changed in
 between — so that a later round cannot mistake a rewritten condition for an authored one.
@@ -282,7 +282,7 @@ $\iota_{\mathrm{dP}}(x,y,z) = (x,y,-z)$ and $\iota_\Co(x,y,z) = (-x,-y,-z)$, and
 resolving a node of the branch curve the lift of $\iota_{\mathrm{dP}}$ fixes the normalization
 of that branch curve, of Euler characteristic $2k-16$ for $k$ nodes, whence its invariant rank is
 $k+2$ — see `@prop:local-operators` and `@prop:del-pezzo-type-on-the-resolution` in
-`writing/coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group.md`. Since
+`writing/coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group/the-one-node-direct-projective-construction.md`. Since
 $k = 0$ makes $\mathrm{Fix}(I_\Co)$ empty and the quotient Enriques, every Coble member of the
 construction has $k\ge1$ and invariant rank $\ge3$; and the authored root is the exceptional
 curve over a singular $\tau$-fixed point, which both involutions preserve. Two things follow for
@@ -296,7 +296,7 @@ are:
   withdrawn — the tuples of the construction exist and satisfy the five authored bullets; and
   **A21 is false for them**, decided in the negative in this round rather than left open. The
   chamber obligation is refuted by `@thm:chamber-clause-fails` in
-  `writing/coble/heegner-report/coble-heegner-research-report.md`: two one-node members
+  `writing/coble/heegner-report/coble-lattice-conventions.md`: two one-node members
   (`computations/reports/coble_a21_chamber_fails.py`, transcript `-run.txt`) whose labels are
   conjugate and whose chambers no label-preserving isometry matches, the invariant being the
   number of `$(-2)$`-classes of `$H$`-degree `$1$`, which is `$0$` for one member and `$4$` for

@@ -32,17 +32,14 @@ import re
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 WRITING = ROOT / "writing"
 QUARTO = WRITING / ".book" / "_quarto.yml"
-OWNER_PAGE = "coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group.md"
+OWNER_PAGE = "coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group"
 MORPHISM_CHAIN = WRITING / "coble/coble-moduli/cusp-correspondence-morphism-chain.md"
 COMPARISON = WRITING / "coble/cusp-correspondence/enriques-to-coble-cusp-correspondence.md"
 
 THEOREM = "@thm:coble-integral-lifting-fibre"
 
-# The stable quotient's cusp counts, in each spelling the corpus uses for them.
 COUNT = re.compile(r"527|189\\,720|569\\,160|23\\,715|189720|569160|23715")
 STABLE_CUSPS = re.compile(r"cusps? of the stable quotient|stable quotient[^.]{0,40}cusps?")
-# The statements a stable-quotient cusp count may come from: the count itself, or the theorem
-# that carries the subgroup and fibre hypotheses under which it is a count of lattice orbits.
 COUNT_OWNERS = ("thm:coble-zero-cusp-count", "thm:coble-integral-lifting-fibre")
 
 
@@ -63,7 +60,6 @@ def sentences(text: str):
             yield number, sentence
 
 
-# ------------------------------------------------------- item 1: the two pages, at the count
 def test_item1_the_morphism_chain_page_cites_the_theorem_at_the_count():
     """The reviewer's witness: the 527-cusp count is not applied bare."""
     text = MORPHISM_CHAIN.read_text(encoding="utf-8")
@@ -92,7 +88,6 @@ def test_item1_the_comparison_page_cites_the_theorem_at_its_count():
         assert "orbit" in line, "the fibre hypothesis -- one orbit per class -- is not stated"
 
 
-# ------------------------------------------ item 2: no book chapter applies such a count bare
 def test_item2_no_book_chapter_applies_a_stable_quotient_count_without_a_reference():
     """A count of cusps of a stable quotient names the statement it comes from.
 
@@ -105,7 +100,7 @@ def test_item2_no_book_chapter_applies_a_stable_quotient_count_without_a_referen
     """
     offenders = []
     for chapter in chapters():
-        if chapter == OWNER_PAGE:
+        if chapter.startswith(OWNER_PAGE + "/"):
             continue
         path = WRITING / chapter
         if not path.exists():

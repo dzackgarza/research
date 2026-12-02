@@ -21,15 +21,15 @@ import pathlib
 
 try:
     ROOT = pathlib.Path(__file__).resolve().parents[2]
-except NameError:                           # exec'd without __file__ (the test re-derives this output)
+except NameError:
     ROOT = pathlib.Path.cwd()
 
-LATTICES = ROOT / "writing/coble/lattices-and-moduli/lattices.md"
+LATTICES = ROOT / "writing/coble/lattices-and-moduli/lattices"
 CUSP = ROOT / "writing/coble/cusp-correspondence/enriques-to-coble-cusp-correspondence.md"
 
 
 def main():
-    lattices = LATTICES.read_text(encoding="utf-8")
+    lattices = "\n".join(path.read_text(encoding="utf-8") for path in sorted(LATTICES.glob("*.md")))
     cusp = CUSP.read_text(encoding="utf-8")
 
     has_conj = "\\Gamma_\\Co = \\widetilde\\Orth^+(T_\\Co)." in lattices

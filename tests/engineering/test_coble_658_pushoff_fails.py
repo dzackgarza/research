@@ -7,7 +7,7 @@ O(T_Co); in particular Gamma_Co is not O(T_Co) by default.
 PROOF.
   (a) There are infinitely many distinct lines spanned by vectors of square -2 in T_Co: the book's family
       x_a = a h + e' - ((a^2+1)/2) f', for odd a, has x_a^2 = 2a^2 - 2(a^2+1) = -2
-      (the-heegner-line-and-the-coble-arithmetic-group.md, the display at the line proving W(T_Co)
+      (the-heegner-line-and-the-coble-arithmetic-group/, the display at the line proving W(T_Co)
       infinite), and the lines are distinct because the e'-coordinate is 1 and the f'-coordinate is
       -(a^2+1)/2, which is strictly monotone in |a|.
   (b) Each such line cuts a Heegner divisor in D(T_Co)/O(T_Co), the locus of periods orthogonal to a

@@ -25,10 +25,10 @@ import re
 
 try:
     ROOT = pathlib.Path(__file__).resolve().parents[2]
-except NameError:                           # exec'd without __file__ (the test re-derives this output)
+except NameError:
     ROOT = pathlib.Path.cwd()
 
-PAGE = ROOT / "writing/coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group.md"
+PAGE = ROOT / "writing/coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group"
 ORDER_W_E8 = 696_729_600
 ORBITS = [1, 2, 120, 135, 270]
 ORDER_OQ = 46_998_591_897_600
@@ -36,7 +36,7 @@ INDEX_R = 67_456
 
 
 def main():
-    text = PAGE.read_text(encoding="utf-8")
+    text = "\n".join(path.read_text(encoding="utf-8") for path in sorted(PAGE.glob("*.md")))
     has_orbits = any("120," in ln and "135," in ln and "270" in ln
                      for ln in text.splitlines())
     has_order = "has order $\\abs{W(E_8)} = 696\\,729\\,600$" in text
