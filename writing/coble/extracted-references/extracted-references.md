@@ -2,7 +2,7 @@
 
 ## ABE22 {#sec-coble-extracted-abe22}
 
-Valery Alexeev, Adrian Brunyate, Philip Engel. *Compactifications of moduli of elliptic K3 surfaces: Stable Pair and toroidal* (2022). [@ABE22] [Source](../papers/ABE22/EllipticKulikov.pdf).
+Valery Alexeev, Adrian Brunyate, Philip Engel. *Compactifications of moduli of elliptic K3 surfaces: Stable Pair and toroidal* (2022). [@ABE22] [Source](<file:///home/dzack/Zotero/storage/ZUT7F5F3/%5BAlexeev%202022%5D%20Compactifications%20of%20moduli%20of%20elliptic%20K3%20surfaces%20-%20Stable%20pair%20and%20toroidal.pdf>).
 
 - Cuts the Coxeter chamber of elliptic K3 periods into nine maximal cones for the rational-curve fan, three choices at each end. Interchanging the ends leaves six orbits. §4C, “The rational curve fan.”
 - Lists the allowed end and interior symbols of the integral-affine sphere in §7A, table “All allowable combinatorial types.” For the resulting divisor model, §7B, table “Divisors on each anticanonical pair,” gives the actual curve on each component: an outer $Y_2$ carries $2f_1+2f_2$.
@@ -174,4 +174,4 @@ Jayant Shah. *Projective degenerations of Enriques’ surfaces* (1981). [@Sha81a
 Hans Sterk. *Compactifications of the Period space of Enriques surfaces. I* (1991). [@Ste91] [Source](<file:///home/dzack/Zotero/storage/USRNMNIP/%5BSterk%201991%5D%20Compactifications%20of%20the%20period%20space%20of%20Enriques%20surfaces.%20I.pdf>).
 
 - Classifies primitive isotropic vectors for the arithmetic group of the degree-two Enriques period space. Prop. 4.2.3 gives representatives; Rem. 4.2.4 counts five zero-dimensional boundary components.
-- Classifies the one-dimensional components by primitive isotropic planes and gives their incidence with the zero-cusps. §4.3, in particular (4.3.16)–(4.3.17). The later comparison with Coble cusps is @thm:coble-zero-cusp-sterk-two.
+- Classifies the one-dimensional boundary components by primitive isotropic planes. Equations (4.3.16)–(4.3.17) describe the components, and diagram (4.4) gives their incidence with the zero-cusps. The later comparison with Coble cusps is @thm:coble-zero-cusp-sterk-two.
