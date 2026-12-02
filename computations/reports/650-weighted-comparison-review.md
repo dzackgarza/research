@@ -45,6 +45,12 @@ Exact replays, all with exit status zero and byte-identical stdout to the commit
 
 The second computation explicitly enumerates all $32768$ subsets; it is not sampled or capped. It creates no trait, quotient, action or base-change theorem.
 
+## Equivariance and normalized-gluing limitations
+
+- The unique numerical two-$A_7$ contraction does **not** preserve the prescribed root reflection or its componentwise Coble composite: the discarded side-root span is not stable, and the retained middle curve is sent to a nonzero class or its negative. An actual direct model must permute components or contain additional effective components receiving those classes. This is `rmk:cusp2-two-a7-action-obstruction`; `python3 computations/reports/coble_650-root-mmp.py` replayed byte-identically, including the analytic recursive proof of the same two-$A_7$ candidate.
+- A fixed normalized polarized component system permits only finitely many reduced-curve marked gluing isomorphisms and prescribed involutions, proved using the positive different and positive marked-curve degree. Therefore a graph fibre moving only reduced conductor/gluing data is impossible; normalized component moduli must vary. Nonreduced pinch-point gluing is excluded explicitly and has not been computed. This is `prop:coble-reduced-curve-gluing-rigidity`; `python3 computations/reports/coble_650-gluing-rigidity.py` replayed byte-identically. The small cusp-41 example has exactly three fixed-point-free two-torsion self-gluings.
+- These are actual normalized component/conductor complement computations, not global graph-fibre decisions. They neither construct direct traits nor discharge traitwise section-ring base change, A7, direct root realization or #671 Target B.
+
 ## Final independent review outcomes
 
 - The narrow ABIP/marking review returned VERIFIED. It checked Kollár Temporary Definition 4.2.4 and Theorem 4.4 alongside ABIP Definitions 1.3, 1.6, 2.7, 2.11, 2.12 and Remark 2.8. The page explicitly localizes to the smooth support locus before applying Theorem 4.4; it does not assert relative Cartierness globally.

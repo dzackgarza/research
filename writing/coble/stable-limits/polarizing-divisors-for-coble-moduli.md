@@ -574,6 +574,23 @@ The separate cusp-$245$ Type II component at the null point is not supplied by t
 :::
 
 
+::: {.remark #rmk:cusp2-two-a7-action-obstruction title="The root action does not preserve the two-$A_7$ contraction"}
+Even under the common root-effective resolution hypothesis of @prop:cusp2-two-a7-cover-model, that numerical candidate is not a component-preserving equivariant model for the prescribed root action. Reflection in the middle root sends the outer class $E_7$ to $E_7+E_8$. Its image modulo the span of the discarded side chains is the nonzero class of $\bar E$. The standard prescribed composite sends the same outer class to $-(E_8+E_9)$, whose image is likewise nonzero. Under the alternative sign convention it would negate the retained effective $\bar E$, impossible against its positive polarization degree. Thus the contraction kernel is not preserved.
+
+Consequently any actual model with a regular prescribed involution must either permute components or contain additional effective components receiving those classes, followed by its direct quotient and conductor pushout. This is an obstruction to reusing the numerical two-$A_7$ formula as a direct group-action theorem, not an assertion that no other modified central model exists and not a global graph-fibre conclusion. The exact check is `computations/reports/coble_650-root-mmp.py`, whose output is byte-identical to `coble_650-root-mmp-run.txt`.
+:::
+
+::: {.proposition #prop:coble-reduced-curve-gluing-rigidity title="Finite reduced-curve gluing over fixed normalized components"}
+Fix the normalized polarized components of an slc stable surface pair, including their ample boundaries, differents, marked conductor curves and incidence graph. Assume that all identification gluings take place on reduced conductor curves with marked point data, not on arbitrary nonreduced gluing schemes. Then there are only finitely many stable pairs obtainable from these data. There are also only finitely many prescribed boundary-preserving involutions on each fixed normalized component. In particular, a positive-dimensional normalized-graph fibre on this locus cannot come solely from continuous conductor self-gluing or from varying a prescribed involution; it must come from genuinely varying normalized polarized component data.
+:::
+
+::: {.proof}
+Start with one marked normal conductor curve $(\Gamma,D)$. Ampleness and adjunction give positive degree of $K_\Gamma+D$, with coefficients at most one. If $\Gamma$ has genus at least two, its automorphisms are finite. If $\Gamma$ is elliptic, a nontrivial translation has infinite orbits and cannot preserve a nonempty finite marking. If $\Gamma\cong\PP^1$, positivity and coefficients at most one force at least three marked points, and an automorphism in the identity component fixes each of them. The marked automorphism group is therefore finite; the same holds on all components of a reducible marked conductor and on their finite incidence graph.
+
+Each gluing isomorphism between two marked components is a torsor under one of these finite groups, so all individual gluing-isomorphism schemes are finite. Taking the product over the finite graph, and then applying the universal property of normalization, leaves finitely many isomorphism classes of full stable pairs. Separately, a normalized polarized component has ample log-canonical divisor and therefore finite automorphism group, so it admits only finitely many prescribed involutions. No claim about continuous automorphisms of an unpolarized surface or about a nonreduced gluing scheme is being made here. See the independent check `computations/reports/coble_650-gluing-rigidity.py` for the small cusp-41 self-gluing example: a Type II flip has precisely three fixed-point-free two-torsion translations.
+:::
+
+
 ::: {.question #qst:coble-resolved-contracted-ksba-comparison title="The remaining fibre question for the resolved and contracted KSBA compactifications"}
 
 By @prop:coble-normalized-graph-fibre-criterion, determine whether one of $\phi_0,\phi_1$ factors through the other, or construct an integral curve in a fibre of one reduction which the other reduction does not contract. At the trait level this asks for actual traits with equal normalized resolved limits and unequal normalized contracted limits, or vice versa. The relevant components, conductors, and gluing must come from the two stable relative Proj models of @thm:coble-two-pair-arcwise-models, not from arithmetic cone labels. Equalities of normalized coarse-closure points are required; normalization of a special fibre alone does not determine these maps.
