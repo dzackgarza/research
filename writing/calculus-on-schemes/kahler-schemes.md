@@ -1,9 +1,12 @@
 # Kähler schemes {#sec-calculus-kahler-schemes}
 
 The scheme $X$ and its complexification are as in @conv:calculus-complex-setting. For an $\mathcal O_X$-module $E$ with connection $\nabla$, the induced connections $\tilde\nabla$ on $\operatorname{End}_{\mathcal O_X}(E)$ and on $(E\otimes_{\mathcal O_X}E)^\vee$ are as in @cons:calculus-induced-connections:
-$$
-(\tilde\nabla_vF)(s)=\nabla_v(F(s))-F(\nabla_v(s)),\qquad(\tilde\nabla_v\omega)(s,t)=\partial_v(\omega(s,t))-\omega(\nabla_v(s),t)-\omega(s,\nabla_v(t)).
-$$
+
+\begin{align*}
+(\tilde\nabla_vF)(s)&=\nabla_v(F(s))-F(\nabla_v(s)),\\
+(\tilde\nabla_v\omega)(s,t)&=\partial_v(\omega(s,t))-\omega(\nabla_v(s),t)-\omega(s,\nabla_v(t)).
+\end{align*}
+
 
 ## Kähler structures on modules {#sec-calculus-kahler-structures}
 

@@ -1,6 +1,6 @@
 # Symmetric Spaces and Period Domains {#sec-symmetric-spaces-period-domains}
 
-We collect the homogeneous-space descriptions associated with the metrics and complex structures of @sec-calculus-on-schemes. The classical groups and their symmetric spaces are as in [@Hel01, Chapters VIII and X]; the bounded domains and their compact duals are as in [@Viv14, §§2–3]. Complex Hermitian pairings are linear in the first argument, as in that chapter. For right quaternionic vector spaces, we explicitly use conjugate-linearity in the first argument.
+We collect the homogeneous-space descriptions associated with the metrics (@sec-calculus-metrics) and complex structures (@sec-calculus-complex-schemes) on schemes. The classical groups and their symmetric spaces are as in [@Hel01, Chapters VIII and X]; the bounded domains and their compact duals are as in [@Viv14, §§2–3]. Complex Hermitian pairings are linear in the first argument, as in that chapter. For right quaternionic vector spaces, we explicitly use conjugate-linearity in the first argument.
 
 ## Classical groups {#sec-hsd-groups}
 
