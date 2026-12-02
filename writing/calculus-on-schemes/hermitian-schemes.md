@@ -147,7 +147,14 @@ Let $E$ be an $\mathcal O_X$-module. A *symplectic form* on $E$ is a skew-symmet
 $$
 \omega\in\operatorname{Hom}_{\mathcal O_X}(E\wedge E,\mathcal O_X)
 $$
-which induces a nondegenerate form on the fiber $E(x)$ for all closed points $x\in X$, as in @def:calculus-metric-module. A *symplectic form on $X$* is a symplectic form $\omega$ on $\mathcal T_X$ which is closed, i.e. $d\omega=0$ (@def:calculus-de-rham), and $(X,\omega)$ is then a *symplectic scheme*. On a smooth manifold this is the symplectic form of [@Huy05, Exercise 3.1.13].
+which induces a nondegenerate form on the fiber $E(x)$ for all closed points $x\in X$, as in @def:calculus-metric-module.
+
+A *symplectic form on $X$* is a $2$-form $\omega\in\Omega^2_X$ (@def:calculus-de-rham) such that
+
+1. $\omega$ is closed, i.e. $d\omega=0$, and
+2. $\omega$ is nondegenerate, i.e. the map $\omega_1\colon\mathcal T_X\to\Omega_X$, $v\mapsto\omega(v,-)$, is an isomorphism (@def:isomorphism-of-objects).
+
+Then $(X,\omega)$ is a *symplectic scheme*. Condition (2) holds if and only if $\omega$ is a symplectic form on $\mathcal T_X$ (@prop:calculus-metric-perfect). On a smooth manifold this is the symplectic form of [@Huy05, Exercise 3.1.13].
 :::
 
 ::: {.remark #rmk:calculus-hermitian-riemannian-symplectic title="The Riemannian metric and the Kähler form of an almost Hermitian scheme" defines="Kähler form; $\omega$ of an almost Hermitian scheme"}
@@ -165,7 +172,7 @@ g=\operatorname{Re}(h)=\tfrac12(h+\overline h),\qquad\omega=-\operatorname{Im}(h
 $$
 and all of $g,\omega,h$ are compatible with $J$. Thus this determines an almost Hermitian scheme $(X,h,J)$ (@def:calculus-almost-hermitian): under $\eta\colon(\mathcal T_X,J)\to\mathcal T^{1,0}_{X_{\mathbb C}}$ (@rmk:calculus-eigensheaves), $h$ is a Hermitian metric on $\mathcal T^{1,0}_{X_{\mathbb C}}$, twice the metric of @prop:calculus-hermitian-complexification.
 
-Conversely, given an almost Hermitian scheme $(X,h,J)$, write $h(u,v):=h(\eta(u)\otimes\overline{\eta(v)})$ for $u,v\in\mathcal T_X$. One can define a compatible Riemannian metric $g=\operatorname{Re}(h)$ and a compatible nondegenerate $(1,1)$-form $\omega=-\operatorname{Im}(h)$. Thus $(X,h,J)$ gives rise to a Riemannian scheme $(X,g)$ with Levi-Civita connection $\nabla_{LC}$ (@thm:calculus-levi-civita), as well as a symplectic form $\omega$ on $\mathcal T_X$, and a symplectic scheme $(X,\omega)$ when $d\omega=0$ (@def:calculus-kahler).
+Conversely, given an almost Hermitian scheme $(X,h,J)$, write $h(u,v):=h(\eta(u)\otimes\overline{\eta(v)})$ for $u,v\in\mathcal T_X$. One can define a compatible Riemannian metric $g=\operatorname{Re}(h)$ and a compatible nondegenerate $(1,1)$-form $\omega=-\operatorname{Im}(h)$. Thus $(X,h,J)$ gives rise to a Riemannian scheme $(X,g)$ with Levi-Civita connection $\nabla_{LC}$ (@thm:calculus-levi-civita), as well as a symplectic form $\omega$ on $\mathcal T_X$. The pair $(X,\omega)$ is a symplectic scheme (@def:calculus-symplectic) if and only if $d\omega=0$, that is, if and only if $(X,h,J)$ is almost Kähler (@def:calculus-kahler).
 
 Finally, any almost complex scheme $(X,J)$ with a positive definite symmetric Riemannian metric $g$ admits a metric $\tilde g$ which is compatible with $J$ by averaging:
 $$
