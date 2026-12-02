@@ -249,10 +249,14 @@ def key_kind(key: str) -> str:
     return "citation"
 
 
-missing = sorted(
-    key
-    for key in set(re.findall(r"citation (\S+) not found", log))
-    if key_kind(key) == "citation"
+missing = (
+    sorted(
+        key
+        for key in set(re.findall(r"citation (\S+) not found", log))
+        if key_kind(key) == "citation"
+    )
+    if not SOURCE_ONLY
+    else []
 )
 if not SOURCE_ONLY and missing:
     failures.append(
