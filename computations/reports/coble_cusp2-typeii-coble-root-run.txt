@@ -23,7 +23,14 @@
    Gram on (a_9,a_10,a_11) is the A_3 Cartan matrix; w negates a_10, so contracting C_10
    alone is not w-stable; the minimal w- and J-stable span is <a_9,a_10,a_11>
 
+7. the del Pezzo involution on T_dP
+   I_En = -I with T_dP^{I=1} = T_En, and I_dP := I o I_En; on T_En, I_dP = (+1)(-1) = -1,
+   on the (-1)-eigenspace of I, I_dP = (-1)(+1) = -1: so I_dP = -id on T_dP
+   hence I_dP negates every root class, and by the effectivity argument of thm:cusp2-no-regular-
+   coble-involution the del Pezzo involution is not regular where those classes are effective
+
 conclusion: alpha_10 is the Coble root as a U-root e-f; the Enriques involution acts by -J and
 negates it, so I_Co fixes it and +-alpha_10 are the only (-2)-classes it fixes; no automorphism
 of a smooth model carrying the configuration acts as w_{alpha_10} or as w_{alpha_10}I_En; the
-minimal w-stable contractible locus is the interior A_3.
+del Pezzo involution negates every root class as well; the minimal w-stable contractible set of
+*classes* is the interior A_3, whose curves the involutions do not preserve.

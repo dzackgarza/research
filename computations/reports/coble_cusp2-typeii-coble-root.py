@@ -150,7 +150,26 @@ assert [g for g in G if g != 10 and gram(vec({g: 1}), a10) != 0] == [9, 11]
 print("   Gram on (a_9,a_10,a_11) is the A_3 Cartan matrix; w negates a_10, so contracting C_10")
 print("   alone is not w-stable; the minimal w- and J-stable span is <a_9,a_10,a_11>")
 print()
+print("7. the del Pezzo involution on T_dP")
+def I(x):
+    return -IEn(x)                     # I := -I_En (AEGS25 Lemma 3.11: T_dP^{I=1} = T_En)
+def IdP(x):
+    return I(IEn(x))                   # I_dP := I o I_En
+assert all(list(I(I(x)) - x) == [0] * N for x in [vec({k: 1}) for k in range(1, N + 1)])
+assert all(list(IEn(IEn(x)) - x) == [0] * N for x in [vec({k: 1}) for k in range(1, N + 1)])
+assert all(list(IdP(vec({k: 1})) + vec({k: 1})) == [0] * N for k in range(1, N + 1))
+assert all(list(IdP(vec({20 - k: 1})) + vec({20 - k: 1})) == [0] * N for k in range(1, 10))
+assert list(IdP(a10) + a10) == [0] * N
+assert all(list(IdP(vec({g: 1})) + vec({g: 1})) == [0] * N for g in G)
+assert list(I(IdP(vec({9: 1})))) == list(IEn(vec({9: 1})))     # I = I_dP I_En
+assert list(I(IdP(vec({9: 1})))) == list(IEn(vec({9: 1})))     # I = I_dP o I_En
+print("   I_En = -I with T_dP^{I=1} = T_En, and I_dP := I o I_En; on T_En, I_dP = (+1)(-1) = -1,")
+print("   on the (-1)-eigenspace of I, I_dP = (-1)(+1) = -1: so I_dP = -id on T_dP")
+print("   hence I_dP negates every root class, and by the effectivity argument of thm:cusp2-no-regular-")
+print("   coble-involution the del Pezzo involution is not regular where those classes are effective")
+print()
 print("conclusion: alpha_10 is the Coble root as a U-root e-f; the Enriques involution acts by -J and")
 print("negates it, so I_Co fixes it and +-alpha_10 are the only (-2)-classes it fixes; no automorphism")
 print("of a smooth model carrying the configuration acts as w_{alpha_10} or as w_{alpha_10}I_En; the")
-print("minimal w-stable contractible locus is the interior A_3.")
+print("del Pezzo involution negates every root class as well; the minimal w-stable contractible set of")
+print("*classes* is the interior A_3, whose curves the involutions do not preserve.")
