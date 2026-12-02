@@ -35,7 +35,7 @@ The $U(2)$ discriminant block has four elements. Its unique class of quadratic v
 \[
 [(e'+f')/2]=[(e'-f')/2]=[t/2],
 \]
-the equality holding modulo $2U(2)$. Since $[s/2]$ has value $1$ on the source and the gluing is a block-compatible anti-isometry, $(s+t)/2$ belongs to the unimodular overlattice $L_{K3}$. Define
+the equality holding in $A_{U(2)}=U(2)^\vee/U(2)$: the two half-vectors differ by $f^{\prime}\in U(2)$. Since $[s/2]$ has value $1$ on the source and the gluing is a block-compatible anti-isometry, $(s+t)/2$ belongs to the unimodular overlattice $L_{K3}$. Define
 \[
 r:=\frac{s+t}{2}\in L_{K3},\qquad W_t:=t^\perp\cap D^+.
 \]

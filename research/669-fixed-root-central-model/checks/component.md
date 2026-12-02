@@ -1,6 +1,6 @@
 # An explicit fixed-root component and its resolved/contracted stable pairs
 
-Throughout, the base field is $\mathbf C$, $0<\varepsilon<1$, and $\Delta$ is a sufficiently small
+Throughout, the base field is $\mathbf C$, the weight $\varepsilon$ is rational with $0<\varepsilon<1$, and $\Delta$ is a sufficiently small
 neighbourhood of $0\in\mathbf A^1_t$. This note constructs actual equations and proves their singularity,
 involution, quotient and polarization statements. The companion file `two-end-glued-pair.md` constructs an
 explicit second end and scheme-theoretic conductor, but neither file asserts that the object is the central

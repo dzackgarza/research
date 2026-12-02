@@ -145,107 +145,185 @@ So there is an isometry $g$ of $T_\Co$ with $g(e)=e_0$ for the representative $e
 The cusp lattice therefore depends on no orbit (@def:group-orbit), and in particular on no arithmetic group (@def:arithmetic-group).
 :::
 
-::: {.remark #rmk:what-this-fixes-in-prob-coxeter-completeness-and-what-it-leaves title="The cusp-stabilizer criterion and the remaining chamber question"}
-Item 1 of @prob:coxeter-completeness asks for the arithmetic cusp lattice and the image of its stabilizer.
-The lattice half is one computation and is done, for every cusp at once, at @thm:one-cusp-lattice; what that item still owes is the second half, the subgroups $\Gamma_e\le\Orth(I_{1,8}(2))$, which do depend on the cusp.
-Items 2 to 5 are therefore four problems on one diagram rather than one problem on four lattices, the candidates $G^2_{\mathrm{slice}},\dots,G^5_{\mathrm{slice}}$ above being read as the folded charts of that diagram at the four stabilizer images.
-At the one $0$-cusp of $F^{\mathrm{un}}_\Co$, whose group is $\Orth(T_\Co)$, the full reflection group's chamber is @thm:unpolarized-coxeter and its rank-$8$ elliptic subdiagrams are @tbl-unpolarized-elliptic, so the Type III cones are determined there and the comparison with the labelled cusps is a comparison of subgroups.
+::: {.remark #rmk:what-this-fixes-in-prob-coxeter-completeness-and-what-it-leaves title="The lattice, parabolic image and chamber are different inputs"}
+All four arithmetic cusps have the lattice $K_v=v^\perp/\bZ v\cong I_{1,8}(2)$ by @thm:one-cusp-lattice. Their stabilizer images need not coincide. The finite datum to reduce is the entire decomposition $A_{T_\Co}=\langle c\rangle\perp H\perp V$ preserved by $P=O(H)\times O(V)$, where $c=[h/2]$, $H=A_{U(2)}$ and $V=A_{E_8(-2)}$. The characteristic class $c$ alone cannot distinguish the four images: every discriminant isometry fixes it.
 
-::: {.lemma #lem:cusp-image-is-finite title="the cusp stabilizer image is a congruence subgroup, fixed by a finite datum"}
-Let $\eta$ be a primitive isotropic vector (@def:isotropic-subspace) of $T_\Co$ of divisibility $2$ and let $K=\eta^{\perp}/\bZ\eta$.
-The image $\Gamma_e$ of $\Stab_{R_{\gent}}(\eta)$ in $\Orth(K)$ is a congruence subgroup: it is the set of $\bar g\in\Orth(K)$ having a lift $\tilde g\in\Orth(T_\Co)$ that fixes $\eta$ and satisfies $\rho_{T_\Co}(\tilde g)\in P$, and the lifts of a fixed $\bar g$ have discriminant actions forming one coset of the finite group $\rho_{T_\Co}(\ker(\Orth(T_\Co)\to\Orth(K)))$.
-Consequently $\Gamma_e$ is determined by a finite computation on $O(A_{T_\Co})$, not by a stabilizer (@def:group-orbit) computation in the infinite group $R_{\gent}$.
+Use $R=\rho_{T_\Co}^{-1}(P)$ for the full congruence group in the following arithmetic statements. For the connected type-IV domain the fixed group is $\Gamma^{\mathrm{lab}}_{\Co,2}=R\cap O^+(T_\Co)$ of @thm:B25; this concerns that theorem's cover-tuple stack, with the comparison to other surface functors stated separately. It is not the member-dependent chamber group $\Gamma^{\mathrm{dir}}_{\Co,2,b}$.
+:::
+
+::: {.lemma #lem:cusp-image-is-finite title="Exact integral parabolic image from the finite quadratic datum"}
+Fix a primitive isotropic vector $v\in T_\Co$, put $x=[v/2]\in A_{T_\Co}$, $K_v=v^\perp/\bZ v$, and $P_x=\Stab_P(x)$. The identification
+\[
+A_{K_v}\cong x^\perp/\langle x\rangle
+\]
+uses orthogonality for the discriminant bilinear form. Then
+\[
+G_v:=\operatorname{im}\bigl(\Stab_R(v)\longrightarrow O(K_v)\bigr)
+ =\rho_{K_v}^{-1}\!\left(\operatorname{im}\bigl(P_x\longrightarrow O(x^\perp/\langle x\rangle)\bigr)\right).
+\]
+The integral parabolic kernel is infinite. Its image on the finite discriminant group is the finite kernel needed to correct a block lift; finiteness of the discriminant datum is not finiteness of that integral kernel.
+
+Choose a positive-cone sheet of $K_v\otimes\bR$ compatible with the domain component and the oriented ray $\bR_{>0}v$. The image of $\Stab_{\Gamma^{\mathrm{lab}}_{\Co,2}}(v)$ is $G_v^+=G_v\cap O^+(K_v)$. An unoriented line stabilizer and its projective action must retain the central sign separately.
 :::
 
 ::: {.proof}
-$R_{\gent}=\rho_{T_\Co}^{-1}(P)$ (@prop:gamma-co-images(3)), so every element of $\Stab_{R_{\gent}}(\eta)$ has discriminant action in $P$; conversely an isometry of $T_\Co$ fixing $\eta$ whose discriminant action lies in $P$ lies in $R_{\gent}$. Hence the image is exactly the set of $\bar g\in\Orth(K)$ admitting such a lift.
-Lifts exist: the section $g\mapsto\id_{U(2)}\oplus g$ of @prop:cusp-stabilizer-orthogonal-coble(2) inverts the restriction on $\Orth(K_I)$, so the image of $\Stab_{\Orth(T_\Co)}(\eta)$ is all of $\Orth(K)$.
-Two lifts of one $\bar g$ differ by an element of the kernel of $\Orth(T_\Co)\to\Orth(K)$; such an element fixes $K\otimes\bQ$ and therefore acts on its orthogonal complement, the $U(2)$ summand of $T_\Co=\langle h\rangle\oplus U(2)\oplus E_8(2)$, preserving its integral structure, and that group is finite: a unipotent $f\mapsto f+ke$ or $e\mapsto e+kf$ moves a basis vector to one of square $4k$, so it is integral only for $k=0$, and what remains is the finite group of signed permutations of the two isotropic basis (@def:isotropic-basis-hyperbolic-plane) vectors.
-Since $\rho_{T_\Co}$ is a homomorphism, the discriminant actions of the lifts of $\bar g$ are one coset of the image of that kernel, which is finite.
+Split $T_\Co=U(2)\perp K_v$ with $U(2)=\langle v,w\rangle$, $(v,w)=2$, as in @thm:one-cusp-lattice and @prop:cusp-stabilizer-orthogonal-coble. The kernel of $\Stab_{O(T_\Co)}(v)\to O(K_v)$ consists exactly of the isometries
+\[
+u_t(v)=v,\qquad u_t(z)=z-\frac{(z,t)}2v,\qquad
+u_t(w)=w+t-\frac{t^2}{4}v,
+\quad z\in K_v,\quad t\in K_v,\quad t^2\in4\bZ.
+\]
+Indeed, the $K_v$ component of the image of $w$ determines $t$, and preservation of its square and all pairings determines the remaining coefficients. The displayed formula is integral, preserves the form and has inverse $u_{-t}$. Taking nonzero $t$ in $2K_v$ proves that this kernel is infinite.
+
+Write $y=[w/2]$ and $a=[t/2]$. Its discriminant action is
+\[
+x\mapsto x,\qquad y\mapsto y+a-q(a)x,\qquad
+z\mapsto z-2b(z,a)x\quad(z\in A_{K_v}),
+\]
+where $q(a)$ is integral modulo $2$. Every such $a$ has a representative $t/2$ with $t^2\in4\bZ$. Conversely, a discriminant isometry fixing $x$ and acting trivially on $x^\perp/\langle x\rangle$ must send $y$ to $y+a+\lambda x$; its square forces $\lambda=q(a)$ and integral $q(a)$, and its pairings with $y$ force the displayed action on $A_{K_v}$. Thus the integral unipotents surject onto this finite parabolic kernel.
+
+For $g\in O(K_v)$, the block lift $1_{U(2)}\perp g$ can therefore be corrected by an integral $u_t$ to have discriminant action $p\in P_x$ exactly when $\rho_{K_v}(g)$ is the action induced by $p$. This proves both inclusions in the formula. The block lift preserves the type-IV component exactly when $g$ preserves the chosen positive-cone sheet, and the unipotents preserve that component, proving the assertion for $G_v^+$.
 :::
 
-::: {.lemma #lem:root-reflections-in-the-labelled-cusp title="the $(-2)$-reflections of the cusp lattice lie in the image at every labelled cusp"}
-Let $\eta$ be a primitive isotropic vector (@def:isotropic-subspace) of $T_\Co$ of divisibility $2$, put $K=\eta^{\perp}/\bZ\eta$, and let $r\in K$ have $r^2=-2$.
-Then the reflection $s_r$ is an integral isometry of $K$, it acts trivially on the discriminant group $A_K$, and it lies in $\Gamma_e$ for every subgroup $\Gamma=\rho_{T_\Co}^{-1}(Q)$ with $\id\in Q\le O(A_{T_\Co})$ — in particular for $R_{\gent}$.
-Hence the image at a labelled $0$-cusp contains the group $W^{(-2)}(K)$ generated by the reflections in the $(-2)$-vectors of the cusp lattice, and what the $P$-condition can still exclude is the $(-4)$-reflections alone.
-:::
-
-::: {.proof}
-Integrality and membership in $O^+(K)$ are Part C of `computations/reports/coble_cusp-stabilizer-orthogonal-run.txt`, which also prints that such an $s_r$ is trivial on $A_{K}$; and @prop:cusp-stabilizer-orthogonal-coble(3) records that every root of $K_I$ has divisibility $2$, so the reflection is an integral isometry of the lattice.
-By @lem:cusp-image-is-finite it suffices to exhibit one lift fixing $\eta$ whose discriminant action lies in $Q$: take the section lift $\id_{U(2)}\oplus s_r$ of @prop:cusp-stabilizer-orthogonal-coble(2).
-On $A_{T_\Co}=A_{\langle h\rangle}\perp A_{U(2)}\perp A_{E_8(2)}$ its action is trivial on the first two summands and $\rho_K(s_r)=\id$ on the third, so its discriminant action is the identity, which lies in every such $Q$.
-Since $\ker\rho_{T_\Co}\subseteq\Gamma$, the lift lies in $\Gamma$, and $s_r$ lies in the image.
-:::
-
-::: {.lemma #lem:cusp-image-is-the-stabilizer-of-a-class title="the image of the labelled cusp stabilizer is the stabilizer of one class of $A_K$"}
-Let $\eta$ be the primitive isotropic vector (@def:isotropic-subspace) $e$ of the $U(2)$ summand of $T_\Co=\langle h\rangle\oplus U(2)\oplus E_8(2)$, so that $K=\eta^{\perp}/\bZ\eta=\langle h\rangle\oplus E_8(2)$ (@prop:cusp-stabilizer-orthogonal-coble(1)), and let $\Gamma_e$ be the image of $\Stab_{R_{\gent}}(\eta)$ in $\Orth(K)$.
-Then
-$$
-\Gamma_e=\rho_K^{-1}\bigl(\Stab_{\Orth(q_K)}(e_0)\bigr),\qquad e_0\definedas[h/2]\in A_K,
-$$
-so that a root $r$ of $K$ has $s_r\in\Gamma_e$ exactly when $\rho_K(s_r)$ fixes $e_0$; for $r^2=-4$ that is exactly when $4\mid(r,h)$.
+::: {.lemma #lem:root-reflections-in-the-labelled-cusp title="Short reflections belong to every congruence cusp image"}
+Every $(-2)$-reflection of $K_v$ belongs to $G_v^+$.
 :::
 
 ::: {.proof}
-A lift of $\bar g\in\Orth(K)$ is $\sigma(\bar g)=\id_{U(2)}\oplus\bar g$ of @prop:cusp-stabilizer-orthogonal-coble(2), and its discriminant action on $A_{T_\Co}=A_{\langle h\rangle}\perp A_{U(2)}\perp A_{E_8(2)}$ is the identity on $A_{U(2)}$ and $\rho_K(\bar g)$ on the rest.
-Every lift differs from $\sigma(\bar g)$ by an element of $\ker(\Orth(T_\Co)\to\Orth(K))$, which is trivial on $K\otimes\bQ$ and hence on $A_K=K^*/K$, so all lifts of one $\bar g$ act alike there (@lem:cusp-image-is-finite).
-Since $R_{\gent}=\rho_{T_\Co}^{-1}(P)$ and $P=O(q_{U(2)})\times O(q_{E_8(2)})$ acts on the last two summands and trivially on $A_{\langle h\rangle}$, the condition that some lift have discriminant action in $P$ is exactly that $\rho_K(\bar g)$ be the identity on $A_{\langle h\rangle}$, that is that it fix $e_0$: the class $e_0$ spans that summand.
-No action on the $U(2)$ block is prescribed.
-For $r^2=-4$ one has $s_r(v)=v+\tfrac12(v,r)r$ on $K$, so $s_r(h/2)=h/2+\tfrac14(r,h)r$, which is $h/2$ modulo $K$ exactly when $4\mid(r,h)$; and $b_K([r/2],e_0)=\tfrac14(r,h)\bmod1$ (`computations/reports/coble_671-cusp-image-and-the-labelled-chamber-run.txt`, Part A, which computes the action on all $512$ classes rather than paraphrasing it).
+For $r^2=-2$, $s_r(z)=z+(z,r)r$. For $z\in K_v^*$ the coefficient $(z,r)$ is integral, so $s_r$ is trivial on $A_{K_v}$. The inverse-image formula of @lem:cusp-image-is-finite places it in $G_v$, and reflection in a negative vector preserves the positive-cone sheet. This proof applies to every finite subgroup of the discriminant isometry group containing the identity.
 :::
 
-::: {.theorem #thm:labelled-chamber-is-the-unpolarized-chamber title="at a labelled cusp the reflection group is the full one, so the labelled chamber is the unpolarized chamber"}
-In the notation of @lem:cusp-image-is-the-stabilizer-of-a-class, $\Gamma_e$ contains $s_r$ for **every** root $r$ of $K$.
-Hence $W_e=W(K)$, and the chamber of $W_e$ containing the unpolarized chamber $C$ of @thm:unpolarized-coxeter is $C$ itself: the labelled diagram at a $0$-cusp is the nine-node Coble diagram, and no node is deleted.
-In particular all nine simple roots $r_0,\dots,r_8$ of the unpolarized chamber are walls (@not:coxeter-polytope-faces) of the labelled chamber.
+::: {.lemma #lem:cusp-image-is-the-stabilizer-of-a-class title="The characteristic-class description at the pure hyperbolic cusp"}
+For the representative $v=e$ of the displayed $U(2)$ summand, corresponding to cusp $2$, the quotient is $K=\langle h\rangle\perp E_8(-2)$ and
+\[
+G_v=\rho_K^{-1}\bigl(O(A_K)\bigr)=O(K)
+ =\rho_K^{-1}\bigl(\Stab_{O(A_K)}([h/2])\bigr).
+\]
+This single-class formula is special to this representative; it is not the formula for the other three cusps.
 :::
 
 ::: {.proof}
-*Which class $e_0$ is.*
-$h$ is primitive, so $K=\bZ h\oplus h^{\perp}$ is a direct sum and $A_K=\langle e_0\rangle\perp e_0^{\perp}$ with $q(e_0)=\tfrac12$ and $e_0^{\perp}$ the discriminant form of $h^{\perp}=E_8(2)$, which is the $(a,\delta)=(8,0)$ form.
-Over the $512$ classes of $A_K$ exactly one class of square $\tfrac12$ has that orthogonal complement, and in the model $\langle2\rangle_{H_0}\oplus\langle-2\rangle^{E_1,\dots,E_8}$ it is the all-ones class (`computations/reports/coble_671-cusp-image-and-the-labelled-chamber-run.txt`, Part B); that is the class of $[h/2]$ for every $h$ of square $2$ with $h^{\perp}\cong E_8(2)$ (same transcript, Part A, where $h=3H_0-E_1-\cdots-E_8$ is taken).
-So $e_0$ is pinned by the lattice and not by a choice of model.
-
-*Every root fixes it.*
-A $(-2)$-root acts trivially on $A_K$ (@lem:root-reflections-in-the-labelled-cusp) and so fixes $e_0$.
-Let $r=aH_0-\sum b_iE_i$ be a $(-4)$-root in the model; it is primitive, so $a^2-\sum b_i^2=-2$.
-If $a$ is even then $\sum b_i^2\equiv2\pmod4$, so the number of odd $b_i$ is $2$ or $6$; if $a$ is odd then $a^2\equiv1\pmod8$ and $\sum b_i^2\equiv3\pmod4$, so that number is $3$ or $7$.
-Either way the number of odd coordinates of $r$ is even, and $(r,h)=2(3a-\sum b_i)$ is therefore divisible by $4$, so $s_r$ fixes $e_0$ by @lem:cusp-image-is-the-stabilizer-of-a-class (transcript, Part C, which verifies the parity over every $(-4)$-root pattern with $|a|,|b_i|\le4$).
-Hence every reflection of $W(K)$ lies in $\Gamma_e$.
-
-*The group and its chamber.*
-Every reflection in $\Gamma_e$ is the reflection in a root of $K$, so $W_e\subseteq W(K)$, and with the previous paragraph $W_e=W(K)$.
-A fundamental chamber of $W_e$ is then a fundamental chamber of $W(K)$, and $C$ is one (@thm:unpolarized-coxeter); the chamber of $W_e$ containing $C$ is $C$, its simple system is $\{r_0,\dots,r_8\}$, and its diagram is the nine-node Coble diagram of @thm:unpolarized-coxeter.
+Here $x=[e/2]\in H$ is nonzero singular and $x^\perp/\langle x\rangle=\langle c\rangle\perp V$. Reduction of $P_x$ gives all of $O(V)$. Every isometry of $A_K$ fixes its characteristic class $c=[h/2]$ and restricts to an arbitrary isometry of $V=c^\perp$, so this is all of $O(A_K)$. Apply @lem:cusp-image-is-finite.
 :::
 
-::: {.remark #rmk:what-this-withdraws-and-why-the-earlier-census-differed title="what this withdraws, and why the earlier census differed"}
-Two statements stood in this place and are withdrawn: `thm:unpolarized-root-outside-labelled`, that $s_{r_0}\notin\Gamma_e$ at a labelled cusp, and `cor:labelled-simple-system-census`, that exactly $r_0$ of the nine simple roots is outside, on the ground that the class of $r_0/2$ "mixes $A_{\langle h\rangle}$ with $A_{E_8(2)}$".
-That computation was made against the class $[H_0/2]$ of the model $I_{1,8}(2)=\langle2\rangle_{H_0}\oplus\langle-2\rangle^{E_1,\dots,E_8}$ and read as though it were the class $[h/2]$ of $A_{\langle h\rangle}$; the two are different classes.
-$H_0^{\perp}$ is $\langle-2\rangle^{8}$ and $h^{\perp}$ is $E_8(2)$, and these are not isometric: their discriminant forms have $(a,\delta)=(8,1)$ and $(8,0)$, and their smallest vectors are $16$ of square $-2$ against none of square $-2$ and $240$ of square $-4$.
-So no isometry of $K$ carries $H_0$ to $h$, and a criterion computed against $[H_0/2]$ is a criterion for a class that is not the cusp's.
-Against $[H_0/2]$ the test reads $b([r/2],[H_0/2])=0$, which is "$a$ is even", and that is where the earlier verdicts came from; against the cusp's $[h/2]$ every root passes (`computations/reports/coble_671-cusp-image-and-the-labelled-chamber-run.txt`, Part E, prints both tables side by side).
-The earlier record `computations/reports/coble_671-unpolarized-root-not-in-labelled-run.txt` stays as the record of what was run; its criterion is the $[H_0/2]$ one.
-The theorem `thm:labelled-chamber-extra-wall` and the parity criterion quoted in it are withdrawn with them.
+::: {.theorem #thm:labelled-chamber-is-the-unpolarized-chamber title="The cusp-2 chamber is the full nine-wall chamber"}
+At the representative of @lem:cusp-image-is-the-stabilizer-of-a-class, $G_v^+=O^+(K)$ and its reflection subgroup is $W^{(2,4)}(K)$. Its chamber is the nine-wall chamber of @thm:unpolarized-coxeter. The other three degree-two cusps have the different groups and chambers of @thm:coble-four-arithmetic-cusp-groups.
 :::
 
-::: {.remark #rmk:the-lifting-theory-the-earlier-form-of-this-section-said-was-needed title="the lifting theory the earlier form of this section said was needed"}
-An earlier form of this page said that deciding the labelled image needed the $\bZ_2$-orthogonal-group theory of [@Wal62], because it asked for a lift "with a prescribed action on the other block".
-It does not: $P$ contains all of $O(q_{U(2)})$, so only *some* action on the $U(2)$ block is required and the identity will do, and the only coordinate the condition pins is that of $\langle h\rangle$.
-That is @lem:cusp-image-is-the-stabilizer-of-a-class, which uses nothing beyond the two facts @lem:cusp-image-is-finite already records, and it is the reason the first of the two inputs this section used to name is no longer missing.
+::: {.proof}
+The equality of groups is the preceding lemma. The full reflection chamber for the lattice with invariants $(r,a,\delta)=(9,9,1)$ is [@AN06, §7.1, Table 1 and §9.4.5, case 10a], also recorded in @thm:unpolarized-coxeter.
 :::
 
-**What item 1 still waits on, at the four cusps of $\bD(T_\Co)/R_{\gent}$.** One input, and the other is supplied.
-Supplied at a labelled cusp in the shape of @prop:cusp-stabilizer-orthogonal-coble, that is for the representative $\eta=e$ of the $U(2)$ summand: the image is $\rho_K^{-1}(\Stab_{\Orth(q_K)}(e_0))$ with $e_0=[h/2]$, it contains every reflection of $K$, and the labelled chamber is the unpolarized chamber (@lem:cusp-image-is-the-stabilizer-of-a-class, @thm:labelled-chamber-is-the-unpolarized-chamber).
-What the four published representatives still need is the transport of that one class to each of them: for $\eta_i$ carried to $e$ by $g_i\in\Orth(T_\Co)$ the group $R_{\gent}$ is carried to $\rho^{-1}(\rho(g_i)P\rho(g_i)^{-1})$, so the class whose stabilizer is the image at the $i$-th cusp is $\rho(g_i)(e_0)$ and not $e_0$ unless $g_i$ normalizes $P$.
-So the image at a labelled cusp is now a single class of $A_K$ per cusp, and the four classes are computable from the four recorded representatives.
-Run 43556671111, archived as `computations/reports/coble_gco_public_incidence_source-run.log`, prints four lines `[Gamma_{Co,2}] line cusp 0` to `line cusp 3` with integral coordinate vectors, but it prints no stabilizer.
-What those images are is not an infinite stabilizer computation, and an earlier form of this remark said it was; the corrected reason is @lem:cusp-image-is-finite.
-The basis of that row is archived after all, in an object rather than in a transcript: the artifact `computations/reports/coble_proper_plane_stabilizer_image.json` carries the key `standard_gram`, the Gram matrix of $B=\langle1\rangle\oplus U\oplus E_8(-1)$ in the provider's standard basis, and the four printed vectors are isotropic in it (`computations/reports/coble_671-four-cusps.py`, transcript `-run.txt`; the model $\langle2\rangle\oplus U(2)\oplus E_8(-2)$ of @prop:tco-as-twist is $B(2)$, and the four are isotropic in $B$ and hence in $B(2)$).
-An earlier form of this remark said that Gram was archived nowhere in the repository; that was wrong, its ground was a search of the text records and not of the artifacts, and it is withdrawn here.
+::: {.theorem #thm:coble-four-arithmetic-cusp-groups title="The four arithmetic cusp images and their full reflection chambers"}
+Let $Q=(x^\perp\cap c^\perp)/\langle x\rangle$, an eight-dimensional plus-type binary quadratic space. Write $x=(a,b)\in H\perp V$, let $D_x$ be the image of $P_x$ on $Q$, and let $\widetilde D_x$ be its inverse image in $W(E_8)\to O(Q)$. Put $N=W^{(-2)}(K)$, and let $W_v$ be generated by all integral hyperplane reflections belonging to $G_v^+$. Then
+\[
+G_v^+=N\rtimes\widetilde D_x,\qquad W_v=N\rtimes W(R_x),
+\qquad G_v^+=W_v\rtimes S_v^+,
+\]
+where $S_v^+$ is the stabilizer of a chosen chamber and the data are as follows.
 
-**The four cusps' lattice data, computed.** With that Gram the four representatives check out and their cusp lattices follow: each is primitive, isotropic and of divisibility $2$, the four classes $[v/2]$ of $A_{T_\Co}$ are pairwise distinct singular classes, and every one of the four cusp lattices $v^{\perp}/\bZ v$ has rank $9$, determinant $512$, signature $(1,8)$, is $2$-elementary with $a=9$ and $\delta=1$, and has level profile $\set{0:136,\ \tfrac12:136,\ 1:120,\ \tfrac32:120}$.
-By [@Nik80, Thm. 3.6.2] that is $\langle2\rangle\oplus E_8(-2)=I_{1,8}(2)$, so @thm:one-cusp-lattice is instantiated at the four public representatives, and the four Gram matrices are on record as the input a folding computation needs.
-The input that remains is the relevance marking: "fan versus semifan" at a cusp is a statement about the walls the retained roots generate, and the dictionary from a simple root of the chamber to a curve of the Coble surface is what @warn:coble-marking records as missing, so the phrase is not yet readable at a Coble cusp at all.
+| Cusp | Type of $(a,b)$ | $D_x\le O(Q)$ | $R_x$ | AN chamber | Walls | $[O(Q):D_x]$ | $|S_v^+|$ |
+|---|---|---|---|---|---:|---:|---:|
+| $2$ | nonzero singular, $0$ | $O(Q)$ | $E_8$ | $10a$ | $9$ | $1$ | $1$ |
+| $3$ | both anisotropic | stabilizer of the anisotropic class $[a]=[b]$ | $E_7+A_1$ | $10i$ | $11$ | $120$ | $1$ |
+| $4$ | both nonzero singular | stabilizer of the nonzero singular class $[a]=[b]$ | $D_8$ | $10f$ | $10$ | $135$ | $1$ |
+| $5$ | $0$, nonzero singular | $O(H)\times O^+(6,2)$ | $A_7+A_1$ | $10c$ | $13$ | $4320$ | $2$ |
+
+All four chambers have finite hyperbolic volume. For the full group defined using $R$ one has
+\[
+G_v=\{\pm1_K\}\times G_v^+.
+\]
+The finite faithful action on inward facet normals is an action of $S_v^+$; the central sign must be removed before making the corresponding projective statement.
+:::
+
+::: {.proof}
+For cusp $2$, parabolic reduction retains $V$. At cusps $3$ and $4$, it fixes $[a]=[b]$. An element of $P_x$ acting trivially on $Q$ fixes $b^\perp\subset V$ pointwise, because its $H$ component is zero there, whereas a nonzero multiple of $x$ has nonzero $H$ component. Such an isometry is the identity, or the transvection in $b$ when $b$ is anisotropic. In case $3$ the kernel is the order-two pair of transvections in $a,b$; in case $4$ it is trivial. Comparing stabilizer orders in the isometric plus spaces $V,Q$ gives the full stabilizers stated. In case $5$, splitting a hyperbolic plane through $b$ realizes every isometry of $b^\perp/\langle b\rangle$, giving the displayed product. The first three indices count the appropriate vector orbits. The last counts hyperbolic planes: $135$ nonzero singular vectors, $64$ singular partners pairing to $1$, and two ordered hyperbolic bases per plane give $135\cdot64/2=4320$.
+
+The lattice result used next is [@AN06, §7.1 and the proof of Lemma 7.12, case $N=10$]:
+\[
+O^+(K)=W^{(2,4)}(K)=N\rtimes W(E_8),\qquad
+W(E_8)\twoheadrightarrow O(Q),\quad\ker=\{\pm1_{E_8}\}.
+\]
+Short reflections act trivially on the discriminant, so the inverse-image formula gives $G_v^+=N\rtimes\widetilde D_x$. The long reflections are the $N$-conjugates of finite $E_8$ root reflections. Those lying in $G_v^+$ are exactly the ones whose anisotropic transvections belong to $D_x$.
+
+These finite root subsystems can be checked in the unscaled positive $E_8$. Opposite root pairs represent the $120$ anisotropic classes bijectively: two distinct nonopposite congruent roots would have a half-difference of positive even norm less than $2$. Fixing an anisotropic class gives its perpendicular $E_7$ and its own $A_1$. For the singular class represented by $2e_1$, exactly the integral roots $\pm e_i\pm e_j$ pair evenly, giving $D_8$. For a hyperbolic plane choose the singular classes represented by
+\[
+X=2e_1,\qquad Y=(3/2,-1/2,1/2,\ldots,1/2).
+\]
+Their norms are $4$ and their mutual pairing is odd. The plane's anisotropic root is $X-Y$; the roots in its orthogonal complement modulo $2$ form $A_7$, orthogonal to that root. This gives $A_7+A_1$. Hence $W_v=N\rtimes W(R_x)$.
+
+The chamber construction and its wall vectors are [@AN06, Theorem 6.4 and §9.4.5, cases $10a,10i,10f,10c$]. The normal reflection subgroup acts simply transitively on its chambers, so every element of $G_v^+$ has a unique product of an element of $W_v$ and a chamber stabilizer. The walls span $K_\bR$, so a stabilizer fixing their primitive inward normals is the identity. The orders follow from $|W(E_8)|=696729600$, $|W(E_7+A_1)|=5806080$, $|W(D_8)|=2^7\,8!$, $|W(A_7+A_1)|=2\,8!$ and the finite indices above. Each $W_v$ has finite index in $O^+(K)$, proving finite volume. Finally $1_{U(2)}\perp(-1_K)$ has trivial discriminant action and reverses the positive-cone sheet, proving the central-sign decomposition.
+:::
+
+::: {.proposition #prop:coble-recorded-facets-are-arithmetic-chambers title="The recorded Sterk facets give the actual four chambers"}
+For the four embeddings and root lists used in @thm:coble-pair-semifan, the distinct projected walls are the walls of a fundamental chamber of the actual group $W_v$ of @thm:coble-four-arithmetic-cusp-groups. Equality of diagrams alone is not the assertion: the inclusion of the recorded reflection group in that specific subgroup is part of the proof.
+:::
+
+::: {.proof}
+Use $p=\alpha+(\alpha,\delta)\delta/2$ for each listed wall root $\alpha$ other than $\delta$. The integral vectors are those in \texttt{computations/reports/coble\_enriques-white-root-facets.py}; the complete square, integrality and proportional-hyperplane tests are also the inputs to @thm:coble-pair-semifan. There are $9,11,10,13$ distinct primitive normals, all integral in $K_v$, with squares $-2$ or $-4$.
+
+Here is the finite discriminant membership check for all the long normals. Number the input roots by the one-based \texttt{ROOTS} lists in that file, not by a different figure convention. Let $i$ denote the $i$th simple-root class in $V$, and put $I=2+5+7$ in the binary space. In every row the $h$ coordinate of $p$ is even.
+
+| Cusp | Long-normal indices | Classes of $p/2$ |
+|---|---|---|
+| $2$ | $1,\ldots,8$ | $1,\ldots,8$ in $V$ |
+| $3$ | $1,\ldots,7,9$ | $1,\ldots,7,I$ in $V$ |
+| $4$ | $1,\ldots,7,9$ | $2,\ldots,8,I$ in $V$ |
+| $5$ | $1,\ldots,8$ | $2,3,4,5,6,7$ in $V$, $[(e'+f')/2]$ in $H$, $I$ in $V$ |
+
+The formula for a long reflection induces the orthogonal transvection in $[p/2]$. Each displayed class lies entirely in $H$ or $V$, so that transvection preserves the decomposition and belongs to $P$. Short reflections have trivial discriminant action. The integral reflections therefore belong to $R$, fix $v$ and preserve the positive sheet. This proves $W_{\mathrm{facet}}\subseteq W_v$.
+
+For the exact Gram comparison, the AN normal order in [@AN06, §9.4.5] maps to these original facet-node labels:
+
+| Cusp | AN order mapped to the facet labels | AN basis indices of Gram determinant absolute value $512$ |
+|---|---|---|
+| $2$ | $3,4,2,1,5,6,7,8,9$ | $1,2,3,4,5,6,7,8,9$ |
+| $3$ | $3,12,2,1,6,7,8,10,9,4,11$ | $1,2,3,4,5,6,7,9,10$ |
+| $4$ | $10,6,1,2,3,4,5,11,8,7$ | $1,2,3,4,5,6,7,9,10$ |
+| $5$ | $14,2,1,8,7,6,5,4,9,3,13,12,10$ | $1,2,3,4,5,6,7,9,11$ |
+
+The entries are obtained by $(p_i,p_j)=(\alpha_i,\alpha_j)+(\alpha_i,\delta)(\alpha_j,\delta)/2$ and the published AN coordinate vectors; thus this is an equality of Gram matrices including norms and all pairings. Each indicated subset is an integral basis, because its determinant equals $|\det K_v|=512$. The resulting integral isometry carries the entire AN inward-wall set to the facet normals. The facet reflection group and $W_v$ consequently have equal finite covolume. Together with the proved inclusion, the index/covolume formula gives $W_{\mathrm{facet}}=W_v$.
+
+The numerical equality of these Gram entries is finite substitution in the displayed coordinate lists, not a search conjectured to be exhaustive. Completeness comes from the published fundamental chamber and the inclusion-plus-covolume argument. This certifies the specified integral transcription; a different transcription must pass the same membership and Gram comparison.
+:::
+
+::: {.proposition #prop:coble-cusp-root-orbits title="Root-line orbits for the four actual cusp images"}
+For either length, the orbits of all root lines under $G_v^+$ are the $D_x$-orbits on the $120$ anisotropic classes of $Q$. The two lengths are not identified with each other.
+
+| Cusp | Short-root-line orbits | All long-root-line orbits | Finite class-orbit sizes | Long-root orbits whose reflections belong to $G_v$ |
+|---|---:|---:|---|---|
+| $2$ | $1$ | $1$ | $120$ | $120$ |
+| $3$ | $3$ | $3$ | $1,63,56$ | $1,63$ |
+| $4$ | $2$ | $2$ | $56,64$ | $56$ |
+| $5$ | $4$ | $4$ | $1,28,35,56$ | $1,28$ |
+
+The sizes count finite discriminant classes, not lattice vectors. For signed roots the same counts hold under the full group $G_v$, which contains $-1_K$.
+:::
+
+::: {.proof}
+The short-root chamber of $N$ is the union of the full chambers under $W(E_8)$; its $240$ inward wall normals are $h+\beta$, with $\beta$ a root of $E_8(-2)$ [@AN06, §9.4.5]. Distinct such walls have nonnegative even pairings, so their Coxeter graph has no odd finite edge. Each gives a different conjugacy class of simple reflections in $N$: odd-edge components classify such classes, since odd dihedral relations give conjugacy while the Coxeter abelianization distinguishes the components. As $G_v^+=N\rtimes\widetilde D_x$ and $-1_{E_8}\in\widetilde D_x$, its orbits correspond exactly to $D_x$-orbits on the $120$ opposite root pairs.
+
+Every long reflection is an $N$-conjugate of a finite $E_8$ root reflection. This follows from the full chamber and $O^+(K)=N\rtimes W(E_8)$. Distinct finite reflections have different projections to $W(E_8)$, which conjugation by $N$ cannot change. Their $G_v^+$-orbits therefore give the same finite $D_x$-orbits, including the long reflections excluded from $G_v$.
+
+At cusp $3$, the invariants are equality with the distinguished anisotropic class, orthogonality without equality, and nonorthogonality. At cusp $4$, they are orthogonality or nonorthogonality to the distinguished nonzero singular class. Witt extension gives transitivity on each of these sets. At cusp $5$, write $Q=H\perp Q_6$; the four types are
+\[
+(\text{anisotropic},0),\quad(0,\text{anisotropic}),\quad
+(\text{anisotropic},\text{nonzero singular}),\quad
+(\text{nonzero singular},\text{anisotropic}).
+\]
+Their sizes are $1,28,35,2\cdot28$. The sizes in the other rows are obtained from the plus-type binary quadratic forms, or directly by substituting the $256$ vectors into $q(z)=z_1z_2+z_3z_4+z_5z_6+z_7z_8$ and the stated equality/orthogonality tests. The transitivity proof is what turns that finite count into an orbit count. Finally the admitted transvections are exactly those in the finite reflection subsystems of @thm:coble-four-arithmetic-cusp-groups, giving the last column.
+:::
+
+::: {.remark #rmk:what-this-withdraws-and-why-the-earlier-census-differed title="Two distinct errors in the earlier single-class criterion"}
+The coordinate classes $[H_0/2]$ and $[h/2]$ in $I_{1,8}(2)$ are different: the former has perpendicular lattice $\langle-2\rangle^8$, the latter $E_8(-2)$. Correcting that confusion establishes the full chamber at cusp $2$. It does not establish the same chamber at cusps $3,4,5$. Transport to another cusp must conjugate the whole subgroup $P$ and reduce its stabilizer of $[v/2]$, as in @lem:cusp-image-is-finite. Transporting only the characteristic class loses exactly the data distinguishing the other three rows.
+:::
+
+::: {.remark #rmk:the-lifting-theory-the-earlier-form-of-this-section-said-was-needed title="What the parabolic computation supplies to the geometric programme"}
+The integral lift correction is supplied explicitly by the unipotents in @lem:cusp-image-is-finite; it is not an assertion that the integral parabolic kernel is finite. The four arithmetic reflection groups are supplied by @thm:coble-four-arithmetic-cusp-groups. Their actual recorded Sterk facets, including the integral membership of each projected reflection and the exact chamber comparison, are recorded with the corrected wall and vertex calculations in @thm:coble-pair-semifan and [research#781, comments 7151596522 and 7151621337](https://github.com/dzackgarza/research/issues/781#issuecomment-7151621337). The facet inclusion and equality of finite covolumes prove that these are chambers of the actual reflection subgroups, not merely isometric diagrams.
+
+Neither that arithmetic theorem nor finite volume identifies a root with an effective component curve, chooses its relevance marking, constructs a Coble degeneration, or identifies its KSBA contraction. Those are the geometric comparisons in @warn:coble-marking, @prob:affine-realization, @prob:algebraic-extension and @prob:component-classification. The chamber theorem is their arithmetic input.
+
+For root-orbit computations, first take connected components of the graph of odd finite Coxeter edges and then chamber-stabilizer orbits of those components. Individual wall orbits under $S_v^+$ alone are not root orbits: generators on an odd Coxeter edge are conjugate, while Coxeter abelianization distinguishes different odd-edge components. This describes roots whose reflections belong to $G_v$; roots whose reflections are excluded require their own $D_x$-orbit calculation.
 :::
 
 ::: {.problem #prob:coxeter-completeness title="Required theorem (Coble Vinberg and root completeness)"}

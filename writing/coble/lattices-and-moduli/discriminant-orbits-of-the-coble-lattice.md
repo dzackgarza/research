@@ -280,6 +280,9 @@ The zero class is fixed, and by @prop:coble-q-fibers there are $528 - 1 = 527$ n
 
 ::: {.question #qst:coble-exact-order-discriminant-lifts title="Which finite discriminant actions lift with their exact order?"}
 
+
+Research: [research#860](https://github.com/dzackgarza/research/issues/860).
+
 Let $T=T_\Co$ and $\rho=\rho_{T_\Co}\colon\Orth(T)\to\Orth(q_T)$, with the finite target identified in @prop:coble-discriminant-group. For $G=\Orth(T)$ or $\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T)$, write $Q_G=\rho(G)$. For each conjugacy class $C$ in $Q_G$, determine
 $$
 m_G(C)=\min\{\operatorname{ord}(u):u\in G,\ \operatorname{ord}(u)<\infty,\ \rho(u)\in C\},
@@ -292,6 +295,9 @@ This is a problem about torsion in an integral orthogonal group and equivariant 
 :::
 
 ::: {.question #qst:coble-finite-automorphism-realization title="Which finite actions on the Coble period lattice occur geometrically?"}
+
+
+Research: [research#860](https://github.com/dzackgarza/research/issues/860).
 
 For the actual cover-retaining degree-$2$ family of @thm:coble-chamber-stack-presentations, let $H$ be a finite group with a specified representation $a:H\to\Orth(T_\Co)$. Determine whether there exist a member $(S,\pi:X\to S,\iota,h)$, a compatible marking, and a homomorphism $H\to\operatorname{Aut}(X,\iota,\pi^*h)$ inducing $a$ on $T_\Co$. For faithful geometric actions, determine the possible kernel of the action on $T_\Co$ as well. Specify whether the action is on the cover or on the quotient surface.
 

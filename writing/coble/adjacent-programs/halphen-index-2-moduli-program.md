@@ -93,6 +93,9 @@ Construct the moduli spaces $M_{H,2,k}$ of the Halphen surface problem $\mathcal
 
 ::: {.question #qst:halphen-family-period-comparison title="Halphen surfaces, branch fibres, K3 covers, and Coble quotients"}
 
+
+Research: [research#874](https://github.com/dzackgarza/research/issues/874), [research#872](https://github.com/dzackgarza/research/issues/872).
+
 Construct and compare the morphisms
 $$
 \mathcal K_{H,2,k}\longrightarrow\mathcal H_{2,k}^{\mathrm{fib}}
@@ -106,12 +109,18 @@ For each selected lattice-polarized component of $\mathcal K_{H,2,k}$, determine
 
 ::: {.question #qst:halphen-cusps-and-stable-models title="Cusp incidence and the geometric compactification theorem"}
 
+
+Research: [research#874](https://github.com/dzackgarza/research/issues/874), [research#872](https://github.com/dzackgarza/research/issues/872).
+
 After @qst:halphen-family-period-comparison fixes the moduli problem and its group, classify primitive isotropic lines, planes, and flags in its period lattice, with integral representatives, stabilizers, and all boundary incidences. For every line $I$, compute $I^\perp/I$ and the appropriate reflection chamber or semifan.
 
 Construct an effective relative pair divisor on the specified polarized or marked family, establish the hypotheses for recognizability on its K3 cover, and determine its descent to the Halphen model. Use the integral-affine, Symington-surgery, Kulikov, and dlt constructions of [@AE22, §§6--8] to compute stable limits and the regions of monodromy invariants with constant stable combinatorial type. Prove the claimed normalized KSBA/semitoroidal comparison, including compatibility at one-dimensional cusps, and compare it with the existing toric and plane-pencil compactifications. A cusp enumeration or the translation obstruction alone is not the compactification theorem.
 :::
 
 ::: {#qst:halphen-multiple-fiber-divisor .question title="A divisor constructed from the multiple fiber"}
+
+
+Research: [research#874](https://github.com/dzackgarza/research/issues/874), [research#872](https://github.com/dzackgarza/research/issues/872).
 
 A Halphen surface of index $m\geq 2$ has a unique multiple fiber of multiplicity $m$ [@MZ21, §1].
 Can that fiber, together with a suitable canonical horizontal divisor,

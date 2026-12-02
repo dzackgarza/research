@@ -3,7 +3,7 @@
 My research is in algebraic geometry, particularly in explicit combinatorial techniques for compactifying moduli spaces of algebraic surfaces over \( {\mathbf{C}} \) and classifying their boundaries.
 For a given moduli space, there are often many choices of compactifications, leading to a need to study comparisons between them and their relative advantages and disadvantages.
 In particular, a natural question to ask is whether or not the boundaries have geometric and modular meanings, exhibited as degenerating limits of smooth surfaces.
-Toward this end, we turn to the **stable pair compactifications** of [@KS88; @Ale96; @Kol23].
+Toward this end, we turn to the **stable pair compactifications** of [@KS88; @Ale96; @Kol23a].
 
 The KSBA compactification generalizes the Deligne-Mumford compactification \( \overline{{ \mathcal{M}_{g, n} }} \) [@DM69] of \( { \mathcal{M}_{g, n} } \), the moduli space of genus \( g \) curves with \( n \) marked points, to higher-dimensional varieties.
 By [@MFK94; @Nam76; @AN99; @Ale02], a similarly modular compactification \( \overline{{\Ag}} \) of the moduli space \( {\Ag} \) of principally polarized abelian varieties via stable pairs exists.

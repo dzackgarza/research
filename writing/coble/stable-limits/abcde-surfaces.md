@@ -62,13 +62,41 @@ $$
 $$
 The section on the distinguished segment defines a double cover of $\PP^1$ by an elliptic curve. Varying $\lambda$ gives a family of weighted projective spaces over the $j$-line; its fiber over $j(E)$ is the Weyl quotient of $\operatorname{Hom}(\Lambda,E)$ [@AEGS25, §6.3].
 
-The affine $\widetilde A_{2n-1}$ case is instead a double cover of a cone over an elliptic curve. For $E_q=\CC^*/q^{\ZZ}$, $0<|q|<1$, and a line bundle $L$ of degree $n$, set
-$$
-\theta_i(x)=\sum_{k\equiv i\pmod{2n}}q^{k(k-1)/2}x^k,
-\qquad g(x)=\sum_{i\in\ZZ/(2n)}c_i\theta_i(x),
-\qquad f(x,y)=y^2+g(x).
-$$
-The $\theta_i$ are sections of $L^2$. For a nonzero coefficient tuple, $f$ descends from the square of the tautological line bundle on $\PP(\mathcal O_E\oplus L)$ to the cone obtained by contracting its exceptional section. The equation $z^2+f=0$ defines the anticanonical double cover, with $\iota_{\mathrm{dP}}(x,y,z)=(x,y,-z)$ [@AEGS25, §6.3].
+The affine $\widetilde A_{2d-1}$ case uses a cone over an elliptic curve. The analytic formulas require a specified line bundle and automorphy factor; a degree alone does not fix the equivariant construction.
+
+::: {.proposition #prop:affine-a-theta-automorphy title="A corrected equivariant theta basis on the stated Tate curve"}
+Fix $E_q=\CC^*/q^\ZZ$, $0<|q|<1$, a logarithm of $q$, $d>0$ and $m=2d$. Let $L$ be the degree-$d$ bundle defined by $(x,y)\sim(qx,x^{-d}y)$. Then
+\[
+T_i(x)=\sum_{k\equiv i\pmod m}q^{k(k-m)/(2m)}x^k,\qquad i\in\ZZ/m,
+\]
+is a basis of $H^0(E_q,L^2)$ satisfying
+\[
+T_i(qx)=x^{-m}T_i(x),\qquad
+T_i(q/x)=T_{-i}(x),\qquad
+T_i(-x)=(-1)^iT_i(x).
+\]
+For $g=\sum c_iT_i$, the chart
+\[
+X^\circ=\{z^2+y^2+g(x)=0\}\subset\operatorname{Tot}(L\oplus L)
+\]
+has the del Pezzo involution $(x,y,z)\mapsto(x,y,-z)$. The lift $(x,y,z)\mapsto(-x,-y,-z)$ is well-defined for this factor exactly when $d$ is even, and preserves the equation exactly when $c_i=0$ for odd $i$. The lift $(x,y,z)\mapsto(q/x,-y,-z)$ is well-defined and preserves the equation exactly when $c_i=c_{-i}$.
+:::
+
+::: {.proof}
+The positive quadratic term in $k$ gives normal convergence on compact annuli. For $a(k)=q^{k(k-m)/(2m)}$, the identities $a(k+m)=q^ka(k)$ and $q^ka(k)=a(-k)$ give the three transformations by reindexing. The transition factor $x^{-r}$ has winding number giving degree $r$; equivalently, the argument principle on a fundamental annulus counts $r$ zeros of a nonzero section. Thus $\deg L=d$. Laurent expansion of a section with factor $x^{-m}$ forces its coefficients to satisfy $a_{k+m}=q^ka_k$, and they are determined by one coefficient per residue class, proving the basis assertion.
+
+For the translation lift, comparison with $(x,y,z)\sim(qx,x^{-d}y,x^{-d}z)$ gives the condition $(-1)^d=1$; the displayed parity formula then gives exactly the odd-coefficient condition. For inversion, applying the lift after the $q$ identification differs by the inverse identification at $q/x$, so it descends. Its action on the basis gives exactly $c_i=c_{-i}$.
+:::
+
+The series $\sum_{k\equiv i\pmod m}q^{k(k-1)/2}x^k$ printed in [@AEGS25, §6.3] do not have the claimed common factor on $E_q$: their transformation is $F_i(qx)=x^{-1}F_{i+1}(x)$, which permutes the residue classes. They instead have common factor $q^{-m(m-1)/2}x^{-m}$ under $x\mapsto q^m x$. The preceding proposition corrects the family on the stated $E_q$.
+
+For the $\widetilde A_{4n-1}$ rows below, take $d=2n$ and $m=4n$. The two invariant coefficient spaces have dimensions $2n$ and $2n+1$ respectively, before projectivization and further isomorphism identifications. In the translation case $u=x^2$, $Y=xy$, $Z=xz$ give the quotient chart
+\[
+Z^2+Y^2+h(u)=0,\qquad h(x^2)=x^2g(x)
+\]
+over $E_{q^2}$, where the descended degree-$n$ line bundle has factor $q\,u^{-n}$. This follows directly by applying $x\mapsto qx$ to $xy$ and $xz$; changing the chosen square root of $u$ is precisely the translation involution. The other lift $(x,y,z)\mapsto(-x,-y,z)$ instead gives the factor $u^{-n}$ for the $z$ coordinate, differing by the nontrivial order-two bundle of constant factor $q$. Their formed quotient families cannot be identified solely from a shared Dynkin label.
+
+The cone compactification, extension of these lifts across its boundary and vertex, all branch multiplicities, and the decorated shapes in the two affine rows remain part of @qst:abcde-two-covers. A correct open chart is an input to that full projective classification, not a substitute for it.
 
 ## Two commuting involutions
 
@@ -84,6 +112,9 @@ involution cannot have a boundary component in its ramification locus
 []{#prop:abcde-two-covers}
 
 ::: {.question #qst:abcde-two-covers title="Hypotheses and boundary data for the index-one and index-two quotients"}
+
+
+Research: [research#875](https://github.com/dzackgarza/research/issues/875).
 
 Let $(X,D,\sigma)$ be an anticanonical ADE involution pair
 (@def:dlt-involution-pair), with ramification divisor $R$, and let
@@ -230,13 +261,13 @@ The toric quotient $(W,C_W)$ has the same polygon $Q$ in the even lattice. Its A
 
 For $Q=[0,2]^2$, take the two boundary fibers on $Y$ corresponding to the sides meeting at $(2,2)$ and $B\in|\mathcal O(2,2)|$. The del Pezzo ADE type of $(Y,C+B/2)$ is $D_4$, that of $(W,C_W)$ is ${}'D_3^{-}$, and the index-two type is ${}_2{}'B_2^{-}$. The two anticanonical double covers of $W$ branch over complementary pairs of its four torus-fixed $A_1$ points, as well as over $B_W$. For the triangular $Q$, take $C$ to be the sum of the boundary curves on $Y$ corresponding to the two sides meeting at $(2,2)$ and $B\in|\mathcal O_{\PP^2}(2)|$. The quotient $W$ is the quadratic cone; $(Y,C)$ has type $A_1$ and $(W,C_W)$ type $A_0^-$. The index-two cover branches over $B_W$ and the boundary divisor corresponding to the long side, with two $A_1$ points over that divisor's intersection with $B_W$ and two over the apex. The index-one cover branches over $B_W$ and the apex and is isomorphic to $\PP^2$ [@AEGS25, §6.5].
 
-For a polytope involution $\tau(x,y)=(x^{-1},-y)$, take $\iota_{\mathrm{En}}(x,y,z)=(x^{-1},-y,-z)$. In the affine $\widetilde A_{2n-1}$ case, the involution is $(x,y,z)\mapsto(qx^{-1},-y,-z)$ and sends $\theta_i$ to $\theta_{4n-i}$; the defining equation is invariant exactly when $c_i=c_{-i}$ [@AEGS25, §6.6]. In the finite $A_{4n-1}$ example, the symmetric equation has
+For a polytope involution $\tau(x,y)=(x^{-1},-y)$, take $\iota_{\mathrm{En}}(x,y,z)=(x^{-1},-y,-z)$. In the affine $\widetilde A_{4n-1}$ row, use $d=2n$, $m=4n$ and the corrected basis of @prop:affine-a-theta-automorphy. The involution $(x,y,z)\mapsto(qx^{-1},-y,-z)$ sends $T_i$ to $T_{-i}$, so the defining equation is invariant exactly when $c_i=c_{-i}$. In the finite $A_{4n-1}$ example, the symmetric equation has
 $$
 f=y^2+x^{-2n}+\sum_{i=1}^{2n-1}a_ix^{-2n+i}+a_{2n}
-+\sum_{i=1}^{2n-1}a_{4n-i}x^{2n-i},
++\sum_{i=1}^{2n-1}a_{4n-i}x^{2n-i}+x^{2n},
 \qquad a_i=a_{4n-i},
 $$
-giving $2n$ free parameters. With $u=y+\sqrt{-1}z$ and $v=y-\sqrt{-1}z$, the equation becomes $uv+f=0$ and the involution on the eliminated-coordinate chart is $(x,u)\mapsto(x^{-1},-u)$ [@AEGS25, §6.6].
+giving $2n$ free parameters. Write $f=y^2+G(x)$, with $G(x)=G(x^{-1})$ as displayed. Since $u=y+\sqrt{-1}z$ and $v=y-\sqrt{-1}z$ satisfy $uv=y^2+z^2$, the equation is $uv+G(x)=0$, not $uv+f=0$. On the chart where elimination is defined the involution acts by $(x,u)\mapsto(x^{-1},-u)$ [@AEGS25, §6.6].
 
 The polytope involution gives these further families [@AEGS25, §6.6]:
 

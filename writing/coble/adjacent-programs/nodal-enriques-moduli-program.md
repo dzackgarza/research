@@ -9,6 +9,10 @@ tags:
 
 # The nodal Enriques moduli program {#sec-nodal-enriques-moduli-program}
 
+The precise source hypotheses and the proved replacements used here are compared in @sec-cited-input-comparison-mechanisms.
+
+The [comparison of hypotheses](#sec-lattice-comparison-hypotheses) relates this chapter’s integral, categorical and geometric comparison problems to their exact source theorems.
+
 ## Setting
 
 ::: {#def:nodal-enriques-surface .definition title="Nodal and unnodal" defines="nodal Enriques surface; unnodal Enriques surface"}
@@ -88,6 +92,9 @@ Determine the Baily--Borel boundary, all cusp incidences, dlt models, polarized 
 
 ::: {.question #qst:nodal-family-period-comparison title="The nodal stack and its period presentation"}
 
+
+Research: [research#873](https://github.com/dzackgarza/research/issues/873), [research#871](https://github.com/dzackgarza/research/issues/871).
+
 Compare the family stacks above with families of K3 covers with Enriques involution and with Cayley-lattice-polarized K3 families. Determine the fibres and inertia of the forgetful morphisms, the descent of the cover and its cohomology, and the role of choosing a curve or only its class. Relate these stacks to the period locus of @prop:nodal-enriques-period-locus and its normalization, including points with several nodal curves. A nodal Enriques surface here is smooth and contains a $(-2)$-curve; a surface with an ordinary double point is a different object.
 
 For a chosen hyperplane $v^\perp$, compare the actual universal monodromy with the restriction image
@@ -101,10 +108,16 @@ and, for numerical type $h$, with the corresponding image from $\operatorname{St
 
 ::: {.question #qst:nodal-cusp-incidence title="Integral cusp classification for the correct nodal groups"}
 
+
+Research: [research#873](https://github.com/dzackgarza/research/issues/873), [research#871](https://github.com/dzackgarza/research/issues/871).
+
 For the groups obtained in @qst:nodal-family-period-comparison, classify primitive isotropic lines, planes, and incident flags in $T_{\Nod}$, with integral representatives and stabilizers. Compute every $I^{\perp T_{\Nod}}/I$ and the induced maps to the Enriques boundary. Account for the order-four discriminant summand in @prop:nodal-transcendental-not-two-elementary; the two-elementary Coble calculations do not automatically apply. Distinguish the normalized hyperplane quotient from the image of its boundary in the ambient compactification.
 :::
 
 ::: {.question #qst:nodal-ksba-comparison title="Stable pairs, integral-affine limits, and the nodal closure"}
+
+
+Research: [research#873](https://github.com/dzackgarza/research/issues/873), [research#871](https://github.com/dzackgarza/research/issues/871).
 
 For the degree-two numerical problem, specify the actual nodal locus inside the AEGS family of Enriques stable pairs and construct its reduced closure and normalization. Determine how smooth quasipolarized nodal surfaces, their ADE contractions, and the ample models in [@AEGS25, §2] compare on families. State which data the stable pair remembers and whether its normalization is the compactification of the same moduli problem identified above.
 
@@ -128,6 +141,27 @@ The lattice $U$ is unimodular, so $A^\sharp_U = 0$.
 The lattice $E_8$ is unimodular, so the dual lattice of $E_8(2)$ is $\tfrac12 E_8$ and $A^\sharp_{E_8(2)} = \tfrac12E_8/E_8\cong(\ZZ/2\ZZ)^8$.
 The class of $h/4$ has order $4$, so $A^\sharp_{T_{\Nod}}$ is not isomorphic to $(\ZZ/2\ZZ)^a$ for any $a$.
 :::
+
+::: {.proposition #prop:nodal-two-elementary-arithmetic-model title="A two-elementary model of the full nodal arithmetic quotient"}
+
+Put
+$$
+N=\langle4\rangle\perp U\perp E_8(2),\qquad
+N'=\langle2\rangle\perp U(2)\perp E_8.
+$$
+After the rational identification and positive rescaling in [@DK13, Theorem 6.2], their full orthogonal groups have the same action on the period domain. Consequently their full arithmetic quotients, and the orbits of rational isotropic lines, planes and incidence flags, are identified. Here $A_N\cong\ZZ/4\oplus(\ZZ/2)^8$, whereas $A_{N'}\cong(\ZZ/2)^3$; the lattices are not integrally isometric.
+:::
+
+::: {.proof}
+In the common rational space write
+$$
+K=N'(1/2)=\langle1\rangle\perp U\perp E_8(1/2).
+$$
+Then $K^\vee=\langle1\rangle\perp U\perp E_8(2)$ and its even-norm sublattice is $N$. Thus every isometry of $K$ preserves $N$. Conversely $N^\vee=\langle1/4\rangle\perp U\perp E_8(1/2)$, and $K/N$ consists exactly of the classes of integral discriminant norm: the $\ZZ/4$ generator has norm $1/4$, while the $E_8(2)$ discriminant norms are integral. This characterizes $K$ intrinsically inside $N^\vee$, so every isometry of $N$ preserves $K$. Therefore $\Orth(N)=\Orth(K)$ in the common rational space. Scaling $K$ by two gives $N'$ and changes neither its isometries nor its isotropic subspaces or period domain. The same group therefore has the same orbits and incidence on the common rational isotropic subspaces. Primitive integral representatives are recovered separately by intersecting those subspaces with $N$ and $N'$.
+:::
+
+This supplies an arithmetic method for the full-group nodal quotient. For a smaller monodromy or marking subgroup, transport that specified subgroup and its stabilizers through the rational identification; full-group orbit counts cannot replace them. The arithmetic isomorphism is not a comparison of nodal family stacks, polarization chambers, hyperplane arrangements or KSBA compactifications. Those are the remaining questions @qst:nodal-family-period-comparison, @qst:nodal-cusp-incidence and @qst:nodal-ksba-comparison.
+
 
 ## Known results on nodal Enriques surfaces
 

@@ -34,10 +34,15 @@ For each direct Coble $0$-cusp, define a root to be relevant if a general crossi
 5. the isomorphism class of the relative Proj.
 
 ::: {.problem #prob:direct-semifan title="Required theorem (direct Coble semifan)"}
+
+Research: [research#768](https://github.com/dzackgarza/research/issues/768), [research#740](https://github.com/dzackgarza/research/issues/740), [research#679](https://github.com/dzackgarza/research/issues/679).
+
 The maximal regions of combinatorial constancy of direct Coble stable pairs are exactly the cones of the generalized Coxeter semifan obtained from the direct Coble Coxeter diagram of @prob:coxeter-completeness and the intrinsic relevance marking.
 :::
 
-At the four $0$-cusps of $\bD(T_\Co)/R_{\gent}$ the generalized semifan is a theorem, with the effective marking obtained from the dihedral restriction rule of @thm:semifan-restriction: @thm:coble-pair-semifan answers the three questions of this unit at each of them. The $0$-cusps of $F_{\Co,2}$ are exactly these four: @thm:gamma-co-is-the-stack-monodromy identifies the actual group, and @thm:o2-positive-parabolic-families proves that its intersection with the full restricted arithmetic group does not split any line orbit. At the one $0$-cusp of $F^{\mathrm{un}}_\Co$ there is no Enriques cusp above it to restrict from, and there the Coxeter part is @thm:coble-coxeter-semifan, a fan with one Type II ray; what is missing at that cusp is the marking, the dictionary from its nine simple roots to curves of the Coble surface, which @warn:coble-marking records.
+At the four arithmetic $0$-cusps of $\bD(T_\Co)/R_{\gent}$, @thm:coble-pair-semifan determines the **restricted Enriques semifans**, with the effective marking supplied by @thm:semifan-restriction. The group and non-splitting theorems identify these four arithmetic cusp orbits. This proves the cone calculation and the normalized arithmetic Heegner restriction; it does not prove @prob:direct-semifan for the independently defined direct Coble stable pairs.
+
+For the direct problem, construct the actual degenerations and recover their divisor, component, branch and conductor data (@prob:algebraic-extension and @prob:component-classification; research#669/#740). Then prove constancy and separation on the claimed maximal convex cones (research#768). At the unpolarized arithmetic cusp, @thm:coble-coxeter-semifan supplies the Coxeter fan with one Type II ray, while @warn:coble-marking asks for the intrinsic root-to-curve dictionary. Neither quotient choice eliminates these geometric requirements.
 
 The theorem must determine cusp by cusp whether the irrelevant reflection group is finite, whether the semifan is an actual fan, and whether any Type II parabolic component consists entirely of irrelevant roots.
 
@@ -90,5 +95,8 @@ The failures and the replacements actually used are as follows.
 | Infer a regular direct Coble action on special models from AEGS Remark 4.11, or from @prop:cusp2-245-central-section-ring. | AEGS Remark 4.11 is a generic-model statement, and the section-ring result is only base change under a regular half-divisor model. Neither is required by the normalized arithmetic restriction. The Type II Enriques component/index/modulus recovery is separate; @prob:algebraic-extension, @prob:dlt-quotient, @prob:stable-proj and the full dlt/classification obligations of research#669 remain open in their original scope. #784's C1--C5 are a different folding problem and #860's class/lifting counts are not evidence for this mechanism. |
 
 ::: {.problem #prob:restricted-semifan title="Residual stable-pair constancy after arithmetic restriction"}
+
+Research: [research#768](https://github.com/dzackgarza/research/issues/768), [research#740](https://github.com/dzackgarza/research/issues/740), [research#679](https://github.com/dzackgarza/research/issues/679).
+
 The normalized arithmetic restriction above does not settle the second assertion that used to be bundled here: identify the induced semitoroidal contractions with combinatorial constancy for a **specified direct Coble stable-pair family**. To state that comparison, one must name the regular action and stable divisor of that family and prove the required Heegner-specialization and normal-form identities. The marked-root comparison is @qst:cusp-five-stable-pairs: the arithmetic root must be realized as a defined decoration of actual Coble stable limits, with the same ambient marking convention and the same remaining degeneration data. A re-marking of one Enriques pair does not establish this comparison, and vanishing monodromy lengths do not by themselves impose the Coble Heegner equation on the punctured family. The direct comparison and #671's Target B remain open; neither follows from equality of arithmetic groups, nor from the section-ring base-change lemma.
 :::

@@ -1,5 +1,7 @@
 # Orthogonal complements of lattice embeddings {#sec-lattice-orthogonal-complements}
 
+All lattices in this section have symmetric pairing. Exact sequences of underlying modules and categorical cokernels with variable value modules are distinguished as in @prop:bilmod-cokernels.
+
 For $\iota_v\colon\generators{v}_{\bZ}\injects L$, write $\kappa_v\colon v^{\perp_L}\injects L$ for its right orthogonal-complement kernel.
 When $v$ is isotropic, $v^{\perp_L}$ is degenerate with nondegenerate reduction $\qty{v^{\perp_L}}^{\mathrm{nd}}$.
 
@@ -21,7 +23,7 @@ v^{\perp_L}
 \too
 0
 $$
-is exact (@def:exact-complex) in $\mathbf{BilMod}_{\bZ}$.
+is exact in $\mathbb Z$-modules and its quotient carries the induced integral bilinear form. In $\mathbf{BilMod}_{\mathbb Z}$ the corresponding kernel–cokernel sequence uses $(\mathbb Z v,0,0)$ as its first object and the identity on the value module $\mathbb Z$ for the quotient map; a zero-pairing lattice with value module $\mathbb Z$ is a different object.
 :::
 
 ::: {.proof}
@@ -37,12 +39,12 @@ L_\bQ .
 \end{tikzcd}
 
 Hence $\radic(v^{\perp_L})$ is the pullback (@def:pullback-square) of $\bQ v\injects v^{\perp_{L_\bQ}}$ along $v^{\perp_L}\injects v^{\perp_{L_\bQ}}$, so $\bar{\lambda}_v$ is an isomorphism.
-The displayed sequence is the defining cokernel (@def:kernel-cokernel) sequence of the nondegenerate reduction.
+The form descends because $\mathbb Z v$ pairs to zero in both arguments. With value module $\mathbb Z$ retained, @prop:bilmod-cokernels gives its categorical quotient by $(\mathbb Z v,0,0)$, whose module is the displayed nondegenerate reduction. Its kernel is that same zero-value object. This proves the stated universal properties without an abelian-category assumption.
 :::
 
 ::: {.proposition #prop:isotropic-complement-embedding title="Splitting an isotropic orthogonal complement"}
 
-Under the hypotheses of @prop:primitive-isotropic-complement, applying $U\colon\mathbf{BilMod}_{\bZ}\too\bZ\text{-}\mathbf{Mod}$ to its exact (@def:exact-complex) sequence gives a split exact sequence (@def:split-short-exact-sequence), and $\qty{v^{\perp_L}}^{\mathrm{nd}}$ admits an embedding into $L$ in $\mathbf{Lat}_{\bZ}$.
+Under the hypotheses of @prop:primitive-isotropic-complement, the underlying module sequence in that proposition is a split exact sequence (@def:split-short-exact-sequence), and $\qty{v^{\perp_L}}^{\mathrm{nd}}$ admits an embedding into $L$ in $\mathbf{Lat}_{\bZ}$.
 :::
 
 ::: {.proof}

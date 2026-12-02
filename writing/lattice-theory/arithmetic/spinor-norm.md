@@ -50,46 +50,70 @@ $$
 $$
 :::
 
-::: {.definition #def:lattice-spinor-kernels title="Spinor kernels of an integral lattice" defines="spinor kernel of an integral lattice; $\SO_F(L)$; $\Theta_F(L)$; $\Orth^+(L)$"}
+::: {.definition #def:lattice-spinor-kernels title="Spinor kernels of an integral symmetric lattice" defines="spinor kernel of an integral lattice; $\SO_F(L)$; $\Theta_F(L)$; $\Orth^+(L)$"}
 
-Let $L$ be an integral lattice and let $F$ be a field equipped with a ring morphism
-$$
-\bZ\too F.
-$$
-Scalar extension induces
-$$
-\Orth(L)\too\Orth(L_F).
-$$
-Composing with determinant and spinor norm (@not:lattice-basic-invariants) (@def:spinor-norm) defines short exact sequences (@def:exact-complex)
-$$
-1
-\too
-\SO_F(L)
-\too
-\Orth(L)
-\too
-\operatorname{im}(\det_F|_{\Orth(L)})
-\too
-1
-$$
-and
-$$
-1
-\too
-\Theta_F(L)
-\too
-\Orth(L)
-\too
-\operatorname{im}(\spinornorm_F|_{\Orth(L)})
-\too
-1.
-$$
+Let $L$ be a finite-rank free integral module with a symmetric pairing nonsingular over $\QQ$. For a field $F$ with a ring map $\ZZ\to F$, scalar extension gives $\Orth(L)\to\operatorname{GL}(L_F)$. Its determinant character defines $\SO_F(L)$ without a nondegeneracy assumption on the reduced form.
 
-Define
+The spinor character is defined here only if $\operatorname{char}F\ne2$ and the scalar-extended symmetric form on $L_F$ is nondegenerate, as required by @def:spinor-norm. Under these hypotheses, put
 $$
-\Orth^+(L)\definedas\Theta_\bR(L).
+\Theta_F(L)=\ker\bigl(\Orth(L)\longrightarrow
+\Orth(L_F)\xrightarrow{\spinornorm_F}F^\times/(F^\times)^2\bigr).
+$$
+Each character gives the short exact sequence from its kernel to $\Orth(L)$ to its image. For an integral Gram matrix $B$, the spinor hypotheses hold in characteristic zero and at an odd prime $p$ exactly when $p\nmid\det B$.
+
+Define $\Orth^+(L)=\Theta_{\RR}(L)$. At a bad odd prime the local character on $\Orth(L\otimes\ZZ_p)$ is evaluated after extension to $\QQ_p$, as below; it is not the ordinary field spinor norm of the degenerate reduction. Characteristic two requires a separate construction.
+:::
+
+::: {.proposition #prop:odd-prime-graded-spinor-character title="Intrinsic odd-prime determinant and spinor characters"}
+
+Let $p$ be odd, $R=\ZZ_p$, $k=\mathbf F_p$, and let $(L,b)$ be finite free over $R$ with an integral symmetric pairing nonsingular over $\QQ_p$. Set
+$$
+L(i)=\{x\in L:b(x,L)\subset p^iR\},\qquad
+F_i=(L(i)+pL)/pL,\qquad
+V_i=F_i/F_{i+1}.
+$$
+For representatives in $L(i)$ the formula $b_i=p^{-i}b\bmod p$ induces a nondegenerate symmetric form on $V_i$. Every $g\in\Orth(L)$ induces $g_i\in\Orth(V_i,b_i)$. Write $\epsilon_i=0$ or $1$ according as $\det g_i=1$ or $-1$, and let $\iota:k^\times/k^{\times2}\to R^\times/R^{\times2}$ be the map given by any unit lift. With the normalized spinor norms of @def:spinor-norm,
+$$
+\det g=\prod_i\det g_i,\qquad
+\spinornorm_{\QQ_p}(g)
+=[p]^{\sum_i i\epsilon_i}\prod_i\iota(\spinornorm_k(g_i)).
 $$
 :::
+
+::: {.proof}
+Orthogonal elimination gives a Jordan decomposition
+$L=\perp_jU_j(p^j)$ with $U_j$ unimodular: choose a vector of minimum norm valuation; if the minimum pairing valuation occurs off the diagonal, a sum of the two vectors realizes it because $2$ is a unit. Split off its rank-one summand and iterate. In this decomposition,
+$$
+L(i)=\bigoplus_jp^{\max(i-j,0)}U_j,\qquad
+F_i=\bigoplus_{j\ge i}U_j/pU_j,\qquad
+(V_i,b_i)\cong(U_i/pU_i,\overline b_{U_i}).
+$$
+These formulas also prove that changes of representatives by $L(i+1)$ or $pL\cap L(i)$ do not affect the scaled pairing. The filtration itself is defined by $b$, so every isometry preserves it.
+
+By Cartan--Dieudonne, each $g_i$ is a product of anisotropic reflections. Lift the reflecting vectors to $U_i$; they have unit norm. Their reflections extend integrally by the identity on the other Jordan constituents. Thus $\Orth(L)\to\prod_i\Orth(V_i)$ is onto. A reflection lifted at scale $i$ has local spinor class $[p]^i$ times the lift of its normalized residue spinor class. Unit lifts define the same square class because $1+pR$ consists of squares by Hensel's lemma. Reflection parity is $\epsilon_i$.
+
+The kernel $N$ of the graded action is pro-$p$. Its reduction modulo $p$ is block-unitriangular for the filtration, and successive congruence kernels are subgroups of additive matrix groups over $k$. Every element of $N$ has a square root in $N$: in the closure of its cyclic subgroup, the compatible cyclic finite $p$-group quotients have unique square roots. Both the determinant and spinor characters have exponent-two targets, so they vanish on $N$. Comparing $g$ with a product of the lifted reflections gives both formulas.
+:::
+
+::: {.corollary #cor:odd-prime-discriminant-kernel-character title="Character image of the local discriminant kernel"}
+
+Let $A=L^\#/L$ and $\widetilde\Orth(L)=\ker(\Orth(L)\to\Aut(A))$. Its determinant--spinor image is exactly
+$$
+\{(\det u,\iota(\spinornorm_k(u))):u\in\Orth(V_0,b_0)\}.
+$$
+It is trivial when $\dim V_0=0$, is generated by $(-1,\iota([-a/2]))$ for $\dim V_0=1$ with Gram entry $a$, and equals
+$\{\pm1\}\times R^\times/R^{\times2}$ when $\dim V_0\ge2$.
+:::
+
+::: {.proof}
+If $g$ acts trivially on $A$ and $x\in L(i)$, then $p^{-i}x\in L^\#$ and $g(x)-x\in p^iL$. Therefore $g_i=1$ for $i>0$. The graded formula gives the indicated containment. Conversely any $u\in\Orth(V_0)$ lifts to an isometry of $U_0$, extended by identity on all other constituents; the unimodular constituent contributes no discriminant, so the lift is discriminant-trivial. This proves equality.
+
+In dimension at least two a nondegenerate binary diagonal subform $ax^2+by^2$ over $k$ represents every nonzero value $t$: the two sets of values $ax^2$ and $t-by^2$ have size $(p+1)/2$ and intersect. Reflections therefore realize both unit square classes at determinant $-1$, and products realize the determinant-$1$ classes. Dimensions zero and one follow directly.
+:::
+
+The bad-reduction distinction is visible in
+$L=\langle2\rangle\perp\langle6\rangle\perp\langle12\rangle$ at $p=3$. The sign changes on the last two coordinate lines both act trivially on the radical quotient and both have determinant $-1$, while their local normalized spinor classes are $[-3]$ and $[-6]$. Their ratio is the nonsquare unit $2$ in $\QQ_3$. The radical quotient and full determinant therefore do not recover the local character. The graded formula supplies the odd-prime data of @def:mm-integral-spinor-data; no dyadic analogue follows from this pro-$p$ argument.
+
 
 ::: {.convention #conv:spinor-positive-subgroup title="Spinor-positive subgroups" defines="spinor-positive subgroup; $G^+$; $\SO^+(L)$; $\widetilde\Orth^+(L)$"}
 

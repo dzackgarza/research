@@ -140,8 +140,7 @@ $$(ab=0)/(a,b,s)\sim(-a,-b,-s),$$
 the local model of AEGS Proposition 4.8, equation (6). Its normalization has two $A_1$'s. The residue
 character is $-1$, while its square descends, so its dualizing class has exact local index two. The four
 points map to two such quotient crossings after identifying by $h$.
-* **The root point on $\bar Z_0$.** In addition to the preceding conductor singularities, $\bar Z_0=Z_0$
-has the unique interior $\tfrac14(1,1)$ point constructed in `fixed-root-component.md`. There is no such
+* **The root point on $\bar Z_0$.** In addition to the preceding conductor singularities, $\bar Z_0$ has the unique interior $\tfrac14(1,1)$ point constructed on $Z_0$ in `component.md`. The conductor pushout is an isomorphism off $D$, so it preserves a neighborhood of this root point; $\bar Z_0$ is not globally equal to its normalization $Z_0$. There is no such
 point for $t\neq0$.
 
 There are no other non-Gorenstein or non-SNC points: off $E$ and off the central root each component is

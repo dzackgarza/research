@@ -150,6 +150,61 @@ has a zero divisor smooth with geometrically connected fibres over $B$. An objec
 The complex analytic functor $\mathcal C^{\mathrm{an}}$ is defined by the same conditions for proper smooth maps of complex spaces and holomorphic line bundles. The general Coble-surface condition of [@DZ99, Introduction] does not require a unique smooth connected anti-bicanonical curve; the one-boundary condition here specifies the locus used for the lattice of type $(11,11,1)$.
 :::
 
+::: {.definition #def:coble-fibrewise-family title="The fibrewise one-boundary surface functor" defines="$\mathcal C^{\mathrm{fib}}$"}
+
+On locally Noetherian complex schemes, let $\mathcal C^{\mathrm{fib}}(B)$ be the groupoid of smooth proper finitely presented families of algebraic spaces $f:S\to B$ whose projective rational geometric fibres satisfy $\abs{-K_{S_b}}=\emptyset$ and $\abs{-2K_{S_b}}=\{C_b\}$ for a smooth connected curve $C_b$. Arrows are isomorphisms of families and pullback is Cartesian base change. This definition imposes only geometric-fibre conditions. The relative direct-image and evaluation conditions of @def:coble-surface-family define a full subfunctor $\mathcal C\subseteq\mathcal C^{\mathrm{fib}}$.
+:::
+
+::: {.theorem #thm:coble-relative-branch-fitting-locus title="The global relative branch locus is defined by a canonical Fitting ideal"}
+
+Let $f:S\to B$ belong to $\mathcal C^{\mathrm{fib}}(B)$, and put
+$$
+L=\omega_{S/B}^{-2},\qquad
+\mathcal I_f=\operatorname{Fitt}_2(R^1f_*L),\qquad
+B_f=V(\mathcal I_f)\subseteq B.
+$$
+Then $\mathcal I_f$ is a locally finitely generated and locally nilpotent ideal and $B_f$ has the same underlying topological space as $B$. Its formation commutes with arbitrary base change in the specified category. For every $g:T\to B$,
+$$
+f_T\in\mathcal C(T)
+\quad\Longleftrightarrow\quad
+\mathcal I_f\mathcal O_T=0
+\quad\Longleftrightarrow\quad
+g\text{ factors through }B_f.
+$$
+Here $\mathcal I_f\mathcal O_T$ is the image ideal of the pulled-back inclusion, not the abstract tensor product of the ideal module. Equivalently $f\in\mathcal C(B)$ exactly when $R^1f_*L$ is locally free of rank three. Thus $\mathcal C\hookrightarrow\mathcal C^{\mathrm{fib}}$ is fully faithful and representable by locally finitely presented closed immersions locally defined by nilpotent ideals. The two functors agree on every reduced base. They do not agree on all nonreduced bases.
+:::
+
+::: {.proof}
+
+**Fibre cohomology.** On a geometric fibre $F$, rationality gives $\chi(\OO_F)=1$. Since $-2K_F$ is nonzero effective, $K_F$ has negative degree against an ample class, so $H^0(F,2K_F)=H^0(F,3K_F)=0$. Riemann--Roch for $-K_F$, Serre duality and $H^0(F,-K_F)=0$ give $1+K_F^2=-h^1(F,-K_F)\le0$. Adjunction on the smooth connected curve $C_F\sim-2K_F$ gives $g(C_F)=1+K_F^2\ge0$. Hence $K_F^2=-1$, $C_F\cong\PP^1$, $C_F^2=-4$, and
+$$
+\bigl(h^0(F,L_F),h^1(F,L_F),h^2(F,L_F)\bigr)=(1,3,0),
+\qquad \chi(F,L_F)=1+3K_F^2=-2.
+$$
+
+**An intrinsic ideal.** The morphism $f$ is proper, flat and finitely presented and $L$ is invertible. The algebraic-space form of derived cohomology and base change, [@stacks-0CTM, Lemma 75.25.4(1)], therefore makes $Rf_*L$ perfect and compatible with arbitrary derived base change. Around any point of $B$, represent it by a bounded finite-free complex and split off each differential block invertible at that point. The remaining differential vanishes on its residue field. The computed fibre cohomology determines its remaining terms, so after shrinking the complex has the form
+$$
+E^0\xrightarrow{d}E^1,\qquad \rank E^0=1,\quad\rank E^1=3
+$$
+in degrees zero and one. Its specialization has zero differential at every geometric point because the fibre cohomology dimensions are constant. The entries of $d$ are therefore nilpotent, although they need not be zero.
+
+The sheaf $R^1f_*L=\operatorname{coker}d$ commutes with arbitrary base change: tensoring this presentation computes the top cohomology of the derived pullback. By [@stacks-07Z8, Lemma 15.8.2], its second Fitting ideal is the ideal of the one-by-one minors of the three-by-one column $d$. This description proves independence of the presentation, gluing and the equality $\mathcal I_{f_T}=\mathcal I_f\mathcal O_T$. A finitely generated ideal of nilpotent elements is nilpotent. If $d=0$, the cokernel is locally free of rank three. Conversely, if that cokernel is locally free of rank three, its surjection from the rank-three bundle $E^1$ is locally an isomorphism, forcing $d=0$.
+
+**The relative branch and the converse.** If $\mathcal I_f\mathcal O_T=0$, the pulled-back complex has zero differential. Its degree-zero cohomology $A_{f_T}=f_{T,*}L_T$ is a line bundle and commutes with every further base change. Its evaluation is a map of line bundles whose geometric-fibre zero schemes are exactly $C_F$. Étale locally on the algebraic space $S_T$, the fibrewise Cartier criterion [@stacks-062Y, Lemma 31.19.9(3)] makes this locally principal zero scheme a relative effective Cartier divisor. It is flat and finitely presented with smooth geometric fibres, hence smooth by [@stacks-01V8, Lemma 29.35.3], applied on the same étale charts. Its fibres are geometrically connected by hypothesis. This verifies every relative condition of $\mathcal C$ without a choice of a global section or a trivialization of $A_{f_T}$.
+
+Conversely, suppose $f_T\in\mathcal C(T)$. In a local presentation of the pulled-back complex, $A_{f_T}=\ker d_T$ is a line bundle and its base-change map to the one-dimensional fibre cohomology is an isomorphism. Its local generator consequently maps to a unit times the generator of the rank-one source $E^0_T$. The differential annihilates this generator, so $d_T=0$, and thus $\mathcal I_f\mathcal O_T=0$. The inclusion of the two groupoids is full, with identical arrows. For a test family $B\to\mathcal C^{\mathrm{fib}}$, its two-fibre product with $\mathcal C$ is consequently represented by $B_f$, including its isomorphisms. This proves the global essential-image and representability assertions. If $B$ is reduced then its nilpotent ideal $\mathcal I_f$ is zero, proving equality on reduced bases.
+
+**The exact infinitesimal distinction.** The logarithmic calculation of @lem:coble-deformations-are-not-all-of-Def-S and the germ identification of @prop:coble-one-boundary-deformation-germ identify the differential on a first-order deformation over $A=\CC[\epsilon]/(\epsilon^2)$ with $d=\epsilon v$, where $v$ is the image of its Kodaira--Spencer class under
+$$
+H^1(F,\Theta_F)\longrightarrow H^1(C_F,N_{C_F/F})
+\cong H^1(F,L_F).
+$$
+The last isomorphism comes from $0\to\OO_F\to L_F\to i_*N_{C_F/F}\to0$ and the rational-surface vanishings $H^1(\OO_F)=H^2(\OO_F)=0$. This normal map is onto a three-dimensional space. Choose $v\ne0$; the smooth versal chart supplies an actual smooth projective first-order family with this tangent direction. It belongs to $\mathcal C^{\mathrm{fib}}(A)$ because its sole geometric fibre is $F$. Yet $\mathcal I_f=(\epsilon)$, and $\ker d=(\epsilon)\subset A$ has zero restriction map to $H^0(F,L_F)$. It therefore does not belong to $\mathcal C(A)$. Faithfully flat base change cannot annihilate this nonzero ideal.
+
+In the smooth twelve-dimensional versal chart, the entries of $d$ are three transverse parameters $t_1,t_2,t_3$. The branch-pair germ is the closed locus where all three vanish; the fibrewise functor permits their images to generate a locally nilpotent ideal. It is locally the functor of the formal completion along that locus on the specified test bases. Transverse arcs pulled back to $\operatorname{Spec}\CC[t]/(t^m)$ give obstruction ideal $(t)$ of arbitrarily large nilpotence order. Thus no fixed finite thickening supplies the fibrewise functor. This identifies the global algebraic essential image without identifying $\mathcal C^{\mathrm{fib}}$ with the smooth algebraic stack $\mathcal C$, and does not identify any of the distinct polarized or contracted functors.
+:::
+
+
 ::: {.definition #def:coble-branch-pair title="Families of smooth Coble branch pairs" defines="Coble branch pair; plural|Coble branch pairs; $\mathcal C^{\mathrm{br}}$"}
 
 Over the same bases, $\mathcal C^{\mathrm{br}}(B)$ is the groupoid of pairs $(f:S\to B,C)$ in which $f$ is smooth, proper and finitely presented with projective rational geometric fibres, and $C\subset S$ is a relative effective Cartier divisor smooth with geometrically connected fibres over $B$, such that
@@ -570,6 +625,9 @@ By @thm:coble-smooth-antibicanonical-is-a-plane-blowup(1), $K_S^2=-1$ and $C^2=-
 :::
 
 ::: {.question #qst:coble-projective-return title="Projectivity of the descended surface family, independent of the cover-descent obstruction"}
+
+Research: [research#665](https://github.com/dzackgarza/research/issues/665), [research#797](https://github.com/dzackgarza/research/issues/797).
+
 Let $Y$ be a scheme of finite presentation over $\ZZ[1/2]$, let $Y'\to Y$ be an fppf cover, and let $\xi'=(S'\xrightarrow{f'}Y',\pi',\iota')$ be an object of the **original flat projective Coble-cover functor** @def:coble-moduli-functor-z over $Y'$, equipped with a descent datum for $Y'\to Y$. Let $S\to Y$ be the descended flat, proper, finite-presentation algebraic space supplied by Stacks Lemma 99.13.3 [@stacks-0D1G], with its descended structure morphism and descent cocycle.
 
 The exact hypotheses are these: $Y,Y'$ and the fppf morphism are arbitrary within @def:coble-moduli-functor-z; the object $\xi'$ is flat projective over $Y'$ with every geometric fibre a Coble surface whose $|-2K|$ is one connected smooth curve; and the descent datum is in the original groupoid, including $\pi'$ and $\iota'$. The statement concerns only the underlying surface:

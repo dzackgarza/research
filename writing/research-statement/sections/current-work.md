@@ -29,16 +29,19 @@ I construct the period domain
 \[
 \fco \definedas D_{T_\Co}/{\Orth}(T_\Co),\qquad D_{T_\Co} \iscontainedin \left\{{ [\sigma] \in {\mathbf{P}}\qty{T_{\Co}\otimes_{{\mathbf{Z}}} {\mathbf{C}}} {~\mathrel{\Big\vert}~}\sigma^2 = 0,\, \sigma\overline{\sigma }>0 }\right\}
 ,\]
-which is birational to the moduli space of Coble surfaces with \( n=1 \) boundary component constructed as a GIT quotient \( ({\PP}^2)^{10}{ \mathbin{/\mkern-6mu/}}\PGL_3 \). The moduli space \( \fco \) is an arithmetic quotient of a Hermitian symmetric domain of Type IV, and thus admits semitoroidal compactifications, including the canonically defined Baily-Borel compactification \( \overline{ F_{\Co} }^{\operatorname{BB}} \).
+which is birational to the moduli space of Coble surfaces with \(n=1\) boundary component. Plane models instead give the nine-dimensional locus of ten-point configurations arising as the nodes of an integral rational plane sextic, modulo \(\PGL_3\); this is a proper sublocus of the twelve-dimensional unrestricted quotient \((\PP^2)^{10}//\PGL_3\). Forgetting the plane model is a separate generically finite map, of degree \(12{,}951{,}552\) for the unlabelled generic plane model by the plane-model stabilizer calculation, and is not a birational presentation of \(\fco\). See the plane-model distinction in [the Coble moduli construction](../coble/lattices-and-moduli/moduli-construction.md) and [the degree and stabilizer calculation](../coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group.md). The moduli space \( \fco \) is an arithmetic quotient of a Hermitian symmetric domain of Type IV, and thus admits semitoroidal compactifications, including the canonically defined Baily-Borel compactification \( \overline{ F_{\Co} }^{\operatorname{BB}} \).
 :::
 
 ::: {.remark #rmk:researchstatement-2}
-In my current single-author project, I have studied the boundary \( \del \overline{ F_{\Co} }^{\operatorname{BB}} \) of the Baily-Borel compactification of the moduli space of Coble surfaces and constructed an embedding \( \fco\hookrightarrow F_{\En} \) into the moduli space of unpolarized Enriques surfaces.
-Furthermore, I extend this to a morphism
+In my current single-author project, I have studied the boundary \( \del \overline{ F_{\Co} }^{\operatorname{BB}} \) of the Baily--Borel compactification of the Coble arithmetic period quotient. The orthogonal inclusion \(T_{\Co}=\delta^\perp\subset T_{\En}\), for \(\delta^2=-2\), induces a morphism to the ambient unpolarized Enriques arithmetic quotient
 \[
-\eta: \overline{ F_{\Co} }^{\operatorname{BB}} \to \overline{ F_{\En} }^{\operatorname{BB}}
+F^K_{\En}:=\bD(T_{\En})/\Orth(T_{\En}).
 \]
-on their Baily-Borel compactifications.
+Its image is the \((-2)\)-Heegner divisor. The smooth Enriques moduli space is the complement \((\bD(T_{\En})\setminus\mathcal H_{-2})/\Orth(T_{\En})\), so this is not a morphism to that smooth-surface moduli space [@DK13, §3] (@prop:enriques-nodal-coble-heegner). The group restriction is \(R_{\Gamma^K_{\En}}=\Orth(T_{\Co})\) by @prop:gamma-co-images(2); on connected domains use the positive-component subgroups. The induced finite arithmetic morphism extends to
+\[
+\eta:\overline{F_{\Co}}^{\operatorname{BB}}\longrightarrow\overline{F^K_{\En}}^{\operatorname{BB}}
+\]
+by @cons:coble-embedding-extensions and the minimal-extension argument in @thm:coble-semitoroidal-normalized-closure. This specifies the arithmetic target without asserting that the Heegner image is embedded or normal before normalization.
 To determine the stratification of \( \overline{ F_{\Co} }^{\operatorname{BB}} \), I apply the *mirror moves* of [@AE22], which are encoded in @fig:mirror-moves-coble-simplified-tikz.
 
 :::
@@ -69,8 +72,11 @@ Dotted arrows indicate the boundary correspondence under $\eta$.
 
 
 ::: {.remark #rmk:researchstatement-3}
-I have extended \( \eta \) to a morphism \( \tilde \eta: \overline{  F_{\Co} }^{\operatorname{BB}} \to \overline{  F_{(2,2,0)}  }^{\operatorname{BB}} \), a moduli space of quartic hyperelliptic K3 surfaces used in [@AEGS25].
-I determined that under \( \tilde \eta \) the Coble cusps map to the \( 0 \)-cusp whose boundary lattice is \( U\oplus E_8^2 \), of invariants \( (18, 0, 0)_1 \), in @fig:220-cusps-diagram [@lem:cusp-map-dP].
+For the degree-two Coble arithmetic quotient \(F_{\Co,2}\), the root-stabilizer inclusion and the degree-two Enriques-to-del-Pezzo map give
+\[
+\tilde\eta:\overline{F_{\Co,2}}^{\operatorname{BB}}\longrightarrow\overline{F_{(2,2,0)}}^{\operatorname{BB}},
+\]
+with the component-preserving groups of @def:gamma-co-groups and [prop:500-nikulin-theory-4](https://github.com/dzackgarza/research/blob/main/writing/dissertation/sections/1-part-combinatorial/2-chapter-lattice-theory/500-nikulin-theory.md#prop:500-nikulin-theory-4). The latter proposition proves that the intermediate extension image is exactly the degree-two Enriques group, not the full unpolarized group. Thus this arrow belongs to the degree-two cover of the unpolarized Coble period quotient, rather than being an extension from all of \(F_{\Co}\). Its target is the ambient arithmetic compactification used in [@AEGS25], whose geometric K3 locus has its own period exclusions. Of its four zero-dimensional Coble cusps, the one over Sterk’s cusp $2$ maps to the cusp with boundary lattice $U\oplus E_8^2=(18,0,0)_1$, while those over cusps $3,4,5$ map to the $(18,2,0)_1$ cusp (@thm:coble-k3-cusp-target-images). The failure of this assignment to descend to the unpolarized quotient is proved in @prop:unpolarized-coble-k3-cusp-nondescend, and @prop:coble-k3-cusp-descent-group identifies the largest allowed arithmetic group.
 Using our previous work in [@AEGS25], I am working on a correspondence between \( \fco \) and \( F_{\En, 2} \) in order to construct KSBA degenerations.
 The cusp diagram for \( F_{\En, 2} \) was first given by [@Ste91], and I have computed the diagram over it: for the lattice group \( R_{\gent} = \bar\rho^{-1}(P) \) there are four 0-cusps of \( D(T_{\Co})/R_{\gent} \), one over each of Sterk's cusps 2, 3, 4 and 5, so that a Coble \( 0 \)-cusp does not sit over a single one of Sterk's cusps, seven 1-cusps in all, none over the four types containing cusp 1 and respectively one, one, two, one and two over his 1-cusp types \( \{2,4,5\} \), \( \{4,5\} \), \( \{3,5\} \), \( \{3,4\} \), \( \{5,5\} \), with thirteen incidence edges and incidence \( 0_k \rightsquigarrow T \) exactly when \( k \in T \) [@thm:cusp-diagram-tco]; these are first arithmetic counts for \( R_{\gent} \), which is not itself the actual degree-two monodromy group. By @thm:gamma-co-is-the-stack-monodromy the universal monodromy groups of the unpolarized and classical degree-two cover stacks (@def:gamma-co-groups(1), @def:gamma-co-groups(5)) are \( \Gamma_{\Co}=\Orth^+(T_{\Co}) \) and \( \Gamma_{\Co,2}=R_{\gent}\intersect\Orth^+(T_{\Co}) \). By @thm:o2-positive-parabolic-families the latter and \( R_{\gent} \) have identical line, plane and flag orbit sets, with the same endpoint incidence, so the preceding diagram also applies to the arithmetic quotient for the actual \( \Gamma_{\Co,2} \). The stable positive group belongs to the separate moduli problem of @cor:coble-invariant-marking-monodromy and is not used for the unmarked stack.
 The corresponding unpolarized period quotient is \(D^+_{T_{\Co}}/\Gamma_{\Co}\), where \(\Gamma_{\Co}\) is the monodromy of the integral anti-invariant VHS of the universal K3 family over the cover stack \(\mathcal K^{\mathrm{an}}\) (@def:gamma-co-groups(1)). Its single orbit of primitive isotropic lines and single orbit of primitive isotropic planes are established in @thm:unpolarized-cusps and @thm:plane-transitivity-tco.

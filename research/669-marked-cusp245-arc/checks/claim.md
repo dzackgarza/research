@@ -1,5 +1,7 @@
 # A root-retaining marked degeneration at cusp 245
 
+**Historical claim; not an accepted marked degeneration theorem.** The original Theorem A is retained below as the object reviewed. Its specified initial monodromy/contact order is not proved ([corrected period review](5-period-review-corrected.md)); dominance does not supply the claimed generic family lift ([lifting gap](7-lifting-gap.md)); the unconditional central quotient formula omits possible new ramification; and stable-image purity/genus zero does not follow from the given marking or flatness argument ([central quotient and stable-image gap](9-stable-quotient-gap.md), especially §3). The current disposition is the retraction recorded in [the ledger](../ledger.md). No fixed-N, unconditional stable-quotient, or stable-image purity/genus conclusion below is current acceptance.
+
 ## Result
 
 Fix a rational number $0<\kappa<1$ and a sufficiently small rational $\epsilon>0$.

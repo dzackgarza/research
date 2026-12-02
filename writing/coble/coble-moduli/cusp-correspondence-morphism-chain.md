@@ -59,12 +59,12 @@ Let $e\in\ten$ be a primitive (@def:primitive-embedding) isotropic (@def:orthogo
 
 ::: {.corollary #cor:coble-zero-cusp-over-sterk-two-to-five title="The $0$-cusps of $\fentwo$ over the $0$-cusp $(9,9,1)_1$ of $F^{\mathrm{un}}_\Co$"}
 
-Every $0$-cusp of $\fentwo$ over the image in $F^K_\En$ of the $0$-cusp $(9,9,1)_1$ of $F^{\mathrm{un}}_\Co$ is one of cusps $2$ to $5$. The reduced dual complex $\Gamma(\mcz_0)$ of each of these cusps is the disc $\Dc^2$.
+Every $0$-cusp of $\fentwo$ over the image in $F^K_\En$ of the $0$-cusp $(9,9,1)_1$ of $F^{\mathrm{un}}_\Co$ is one of cusps $2$ to $5$. The Enriques dlt quotient constructed by AEGS at each of these image cusps has reduced dual complex $\Gamma(\mcz_0)\cong\Dc^2$. Identifying that quotient with the specified direct Coble degeneration additionally requires the compatible family, root, involution and divisor construction of @qst:coble-stable-pair and @qst:ias-model-correspondence.
 :::
 
 ::: {.proof}
 
-The morphism $\fentwo\to F^K_\En$ of @prop:fen2-forgetful-maps sends the $0$-cusp of a primitive (@def:primitive-embedding) isotropic vector (@def:isotropic-subspace) $e\in\ten$ to the $0$-cusp of the same vector $e$, so it preserves the lattice $e^{\perp}/e$. By @lem:w1_perp_calculation the image of $(9,9,1)_1$ is the $0$-cusp $(10,8,0)_1$ of $F^K_\En$. By @prop:fen2-zero-cusp-lattices the cusps of $\fentwo$ with $e^{\perp}/e=(10,8,0)_1$ are cusps $2$ to $5$. Their dual complexes are listed in @ex:fen2_five_cusps.
+The morphism $\fentwo\to F^K_\En$ of @prop:fen2-forgetful-maps sends the $0$-cusp of a primitive (@def:primitive-embedding) isotropic vector (@def:isotropic-subspace) $e\in\ten$ to the $0$-cusp of the same vector $e$, so it preserves the lattice $e^{\perp}/e$. By @lem:w1_perp_calculation the image of $(9,9,1)_1$ is the $0$-cusp $(10,8,0)_1$ of $F^K_\En$. By @prop:fen2-zero-cusp-lattices the cusps of $\fentwo$ with $e^{\perp}/e=(10,8,0)_1$ are cusps $2$ to $5$. The dual complexes of the corresponding AEGS Enriques dlt quotients are listed in @ex:fen2_five_cusps [@AEGS25, Proposition 4.8(1)--(2), pp. 603--604]. This proves the asserted topology for those quotients, while the direct Coble-family identification is the additional geometric comparison stated above.
 :::
 
 ::: {.lemma #lem:cusp-map-of-a-period-lattice-embedding title="The $0$-cusp of an isotropic line is the point that line names, and it is functorial"}
@@ -298,7 +298,7 @@ Then:
    At cusps $3$, $4$ and $5$ the traces have $11$, $10$ and $13$ facets, so none of those three cones is isometric to the nine-facet cone at cusp $2$, and no two of them are isometric to one another. Hence cusp $2$ is the unique one of the four cusps of $\fentwo$ that carry a Coble $0$-cusp whose local reflection chamber at the Coble wall is the Coble chamber. That is a statement about the printed chambers and the wall $\delta^\perp$: it fixes no map out of the full Coble quotient, it does not identify the subgroup of the owner's remark with a geometric monodromy group, and it is not a correspondence on all primitive isotropic lines.
 4. **Cusp $2$ is also the unique one of divisibility $2$ in $\tdp$.** $\divisibility_{\tdp}(\eta_2) = 2$ while $\divisibility_{\tdp}(\eta_k) = 1$ for $k = 3,4,5$, so cusp $2$ alone maps to the $(18,0,0)_1$ cusp of $\bbcpt{\fttz}$ and cusps $3$, $4$, $5$ to $(18,2,0)_1$ ([@AEGS25, §3.1, printed p. 589; Lem. 3.2, printed p. 590; §3.8 with Lems. 3.9--3.10, printed pp. 594--595]).
    Its vector is $\eta_2 = e' = v_1$ of @lem:divisibilityTcoOne, the $U(2)$ generator of $T_\Co$. That vector is a chosen representative: $\ZZ e'$ is one line of the $H$-orbit of (3) over the two-element class type $\theset{u_1,u_2}$, and $\Orth(T_\Co)$ is transitive on the primitive isotropic lines (@thm:unpolarized-cusps), so neither $e'$ nor its line is determined by an orbit.
-5. **The check proposed for the old form of the claim tests nothing.** All of cusps $2$ to $5$ have $\Gamma(\mcz_0) = \Dc^2$ (@ex:fen2_five_cusps, from [@AEGS25, Prop. 4.8(1)--(2), printed pp. 603--604]), so every Coble $0$-cusp is of $\Dc^2$-type; cusp $1$, the only $\RP^2$-type cusp, carries none by (1). The $\Dc^2$-type consistency check is a consequence of divisibility $2$ in $\ten$ and of (1), and it cannot distinguish cusp $2$ from cusps $3$, $4$, $5$.
+5. **The quotient-topology check does not distinguish the four image cusps.** At each of cusps $2$ to $5$, the AEGS Enriques dlt quotient has $\Gamma(\mcz_0)\cong\Dc^2$; at cusp $1$ it has $\RP^2$ (@ex:fen2_five_cusps; [@AEGS25, Proposition 4.8(1)--(2), pp. 603--604]). The arithmetic image of a Coble cusp excludes cusp $1$ by (1), but the disc topology cannot distinguish cusps $2$, $3$, $4$, $5$. This is a theorem about the indicated AEGS quotient models. Its transfer to the specified direct Coble degeneration requires the actual compatible geometric construction, including the retained root, involution and divisor, in research#738/#666/#669; the lattice map alone does not make that identification.
 :::
 
 ::: {.proof}
@@ -334,7 +334,7 @@ The bridge from the printed data to that chamber is three numbered statements an
 For (4), the divisibility in $\tdp$ is that of the image under the library's $\ten\injects\tdp$ embedding, and its ideal is $2\ZZ$ for cusp $2$ and $\ZZ$ for cusps $1,3,4,5$; the record also reduces the image at each cusp and confirms by isometry that cusp $2$'s is $U\oplus E_8^{\oplus2}=(18,0,0)_1$ and cusps $1,3,4,5$'s are $U(2)\oplus E_8^{\oplus2}=(18,2,0)_1$.
 The two $0$-cusps of $\bbcpt{\fttz}$ are distinguished by $\divisibility_{\tdp}\in\theset{1,2}$ [@AEGS25, §3.1, printed p. 589], and the map on $0$-cusps of $\fentwo\to\fttz$ reads off those divisibilities [@AEGS25, Lem. 3.2 and its proof, printed p. 590].
 
-For (5), $\Gamma(\mcz_0)$ at each of cusps $2$ to $5$ is $\Dc^2$ and at cusp $1$ is $\RP^2$ (@ex:fen2_five_cusps, from [@AEGS25, Prop. 4.8(1)--(2), printed pp. 603--604]), and by (1) and (2) the Coble $0$-cusps are exactly those over cusps $2$ to $5$.
+For (5), [@AEGS25, Proposition 4.8(1)--(2), pp. 603--604] gives the stated dual complexes for its Enriques dlt quotients. Items (1)--(2) identify the four arithmetic image cusps and exclude cusp $1$. They do not construct the direct Coble family or identify its quotient model, which is precisely the further geometric comparison specified in (5).
 :::
 
 ::: {.remark #rmk:coble-zero-cusp-sterk-two title="What the earlier form of this page asserted, and what settles it"}

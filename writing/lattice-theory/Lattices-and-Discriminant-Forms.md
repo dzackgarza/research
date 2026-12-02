@@ -162,6 +162,37 @@ A_L^\sharp\definedas A_L^{\# R}.
 $$
 :::
 
+::: {.proposition #prop:metric-mixed-biduality title="Left and right metric duals and their perfect linking pairing"}
+Let $(V,b)$ be a finite-dimensional nondegenerate bilinear space over $K$, and $P\subset V$ a full finite projective $R$-lattice, without an integrality assumption on the restriction. Define
+\[
+D_\ell(P)=\{x:b(x,P)\subset R\},\qquad
+D_r(P)=\{y:b(P,y)\subset R\}.
+\]
+The metric dual of @def:metric-dual is $D_\ell$. One has
+\[
+D_rD_\ell(P)=P=D_\ell D_r(P).
+\]
+If $L$ is integral, there is a canonical perfect pairing
+\[
+(D_\ell(L)/L)\times(D_r(L)/L)\longrightarrow K/R,\qquad
+(\bar x,\bar y)\longmapsto b(x,y)+R.
+\]
+For symmetric $b$, the two duals agree, so $(L^\#)^\#=L$ and this is the usual discriminant self-pairing.
+:::
+
+::: {.proof}
+The left adjoint identifies $D_\ell(P)$ with $P^*=\operatorname{Hom}_R(P,R)$. An element of $D_rD_\ell(P)$ gives an integral functional on $P^*$ by $f\mapsto f_K(x)$. Finite projectivity identifies $P^{**}$ with $P$ (prove this first for finite free modules and then take direct summands); these functionals separate points in $V$. This proves the first identity, and exchanging arguments proves the other. Both mixed terms in the proposed pairing are integral by definition, so it descends. The two radicals vanish by these identities. Each quotient is finite length, and torsion duality preserves its local lengths by @prop:torsion-duality-exact. The two injections into the opposite dual therefore force equal lengths and are isomorphisms. Symmetry identifies the two constructions. These are identities in the fixed rational space, not just abstract module isomorphisms.
+:::
+
+::: {.example #ex:nonsymmetric-discriminant-descent title="Evenness does not supply a discriminant self-pairing"}
+For $L=\mathbb Z^2$ and $b(x,y)=x^{\mathsf T}Gy$ with
+$G=\left(\begin{smallmatrix}2&2\\0&4\end{smallmatrix}\right)$, the form is nondegenerate and has even diagonal on $L$. But
+\[
+D_\ell(L)=\mathbb Z(1/2,-1/4)+\mathbb Z(0,1/4).
+\]
+Put $c=(0,1/4)$. Then $b(c,L)\subset\mathbb Z$ while $b(e_1,c)=1/2$. Thus the self-pairing on $D_\ell(L)/L$ does not descend modulo $\mathbb Z$. Its diagonal changes by $b(c+e_1,c+e_1)-b(c,c)=5/2$, so it does not descend modulo $2\mathbb Z$ either. The mixed pairing in @prop:metric-mixed-biduality remains perfect; the symmetric construction below has a different domain.
+:::
+
 ::: {.definition #def:unimodular title="$I$-modular and unimodular lattices" defines="$I$-modular lattice; $\mathbf{ModLat}_{R,I}$; unimodular lattice; $\mathbf{Unimod}_R$"}
 
 An $I$-integral lattice $L$ is *$I$-modular* when $A_L^{\# I}=0$.
@@ -176,7 +207,7 @@ For $I=R$ set $\mathbf{Unimod}_R\definedas\mathbf{ModLat}_{R,R}$.
 
 ::: {.definition #def:discriminant title="Bilinear and quadratic discriminant forms" defines="$j_{b,L}$; $\boldsymbol\iota_L$; bilinear discriminant form; $A_L$; $\bar{\beta}_L$; $J_L$; $q_L$; quadratic discriminant form; $A_{L,q}$"}
 
-Let $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$ be integral.
+Let $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$ be integral and symmetric. This is the classical domain of [@Huy16, Chapter 14, §0.1]; the general bilinear domain uses @prop:metric-mixed-biduality.
 Let $N_b(L)=\exp\qty{A_L^\sharp}$ be the bilinear denominator of @def:lattice-level.
 The restricted pairing has value module $\tfrac1{N_b(L)}\bZ$:
 $$
@@ -193,7 +224,7 @@ $$
 \definedas
 (\iota_L,j_{b,L})
 $$
-is a morphism in $\mathbf{BilMod}_{\bZ}$, and the *bilinear discriminant form* is its cokernel (@def:kernel-cokernel) in that abelian category (@def:abelian-category):
+is a morphism in $\mathbf{BilMod}_{\bZ}$, and the *bilinear discriminant form* is its categorical cokernel. Indeed symmetry and the metric-dual definition give both mixed containments $\beta(L,L^\#),\beta(L^\#,L)\subset\mathbb Z$, so @prop:bilmod-cokernels gives exactly the stated value quotient:
 $$
 (L,\bZ,\beta_L)
 \xrightarrow{\boldsymbol\iota_L}
@@ -247,15 +278,14 @@ A_{L,q}
 \definedas
 \qty{A_L^\sharp,\tfrac2{N_q(L)}\bZ/J_L,q_L}.
 $$
-If $L$ is even (@def:even-bilinear-form), then $J_L=2\bZ$, so this recovers the usual
-$\tfrac2{N_q(L)}\bZ/2\bZ$-valued refinement [@Nik80, §1.1].
+Descent follows from $b(x+z,x+z)-b(x,x)=2b(x,z)+b(z,z)\in J_L$ for $z\in L$. If $L$ is even, $J_L=2\mathbb Z$, giving the usual even quadratic discriminant form [@Nik80, §1.1]. If $L$ is odd, $J_L=\mathbb Z$ and this diagonal modulo $\mathbb Z$ has polarization $2\bar b$, not $\bar b$. It is not a choice of quadratic refinement with polar form $\bar b$, and need not be nondegenerate as a quadratic object. The natural-refinement obstruction is @prop:odd-discriminant-refinement-obstruction.
 :::
 
 ::: {.definition #def:discbil title="Discriminant bilinear forms" defines="discriminant bilinear form; $\mathbf{DiscBil}_{\bZ}^{\simeq}$"}
 
 The *discriminant bilinear forms* are the objects of
 $\mathbf{BilMod}_{\bZ}$ isomorphic to $A_L$ for some
-$L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$.
+symmetric integral $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$.
 Write
 $$
 \mathbf{DiscBil}_{\bZ}^{\simeq}
@@ -268,21 +298,21 @@ for the full subgroupoid spanned by these cokernels (@def:kernel-cokernel).
 ::: {.definition #def:discquad title="Discriminant quadratic forms" defines="discriminant quadratic form; $\mathbf{DiscQuad}_{\bZ}^{\simeq}$"}
 
 The *discriminant quadratic forms* are the objects isomorphic to
-$A_{L,q}$ for some $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$.
+$A_{L,q}$ for some symmetric integral $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$, with the even/odd coefficient and polarization conventions in @def:discriminant.
 Their bilinearizations are $\operatorname{polar}(A_{L,q})$ in the sense of @def:polarization-functors.
 Write $\mathbf{DiscQuad}_{\bZ}^{\simeq}$ for their full subgroupoid in the groupoid of quadratic modules fibred over their value modules.
 :::
 
-The two constructions are functors on cores:
+Write $\mathbf{Lat}_{\bZ,\mathrm{sym}}^{\mathrm{nd}}$ for the full subcategory of symmetric integral nondegenerate lattices. The two constructions are functors on its core: an integral isometry transports the metric dual, the two denominator ideals and the descended forms, and this transport respects composition.
 $$
 \begin{aligned}
-\qty{\mathbf{Lat}_{\bZ}^{\mathrm{nd}}}^{\simeq}
+\qty{\mathbf{Lat}_{\bZ,\mathrm{sym}}^{\mathrm{nd}}}^{\simeq}
 &\too
 \mathbf{DiscBil}_{\bZ}^{\simeq},
 &
 L&\longmapsto A_L,
 \\
-\qty{\mathbf{Lat}_{\bZ}^{\mathrm{nd}}}^{\simeq}
+\qty{\mathbf{Lat}_{\bZ,\mathrm{sym}}^{\mathrm{nd}}}^{\simeq}
 &\too
 \mathbf{DiscQuad}_{\bZ}^{\simeq},
 &
@@ -312,7 +342,7 @@ The condition defines a replete full subcategory (@def:property-structure-stuff)
 :::
 
 ::: {.definition #def:lattice-coparity title="Coparity of an even 2-elementary lattice" defines="coparity; $\delta(L)$"}
-Let $L$ be an even $2$-elementary lattice (@def:p-elementary).
+Let $L$ be a symmetric even $2$-elementary lattice (@def:p-elementary).
 Let $j_{q,L}\colon W_q(L)\injects\bQ/2\bZ$ be the coefficient inclusion of @def:discriminant. The *coparity* is $\delta(L)=0$ when the image of the composite $j_{q,L}\circ q_L$ lies in the canonical submodule $\bZ/2\bZ\injects\bQ/2\bZ$, and define $\delta(L)=1$ otherwise.
 Equivalently, $\delta(L)=0$ when the submodule generated by the values of $j_{q,L}\circ q_L$ is contained in $\bZ/2\bZ$: containment of the generators is equivalent to containment of their span.
 :::

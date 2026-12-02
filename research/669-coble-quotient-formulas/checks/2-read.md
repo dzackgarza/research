@@ -1,3 +1,9 @@
+# Superseded source-reading verdict
+
+This historical reading was not correct in items2–4 and in its final no-gap conclusion. In particular it missed fixed branch swaps, the resulting folded boundary and branch-specialization multiplicity, the dependence of fixed charts on preservation of the branch ideals, and the global component-identification issue. Its assertion that epsilon<1 alone controls all marked multiplicities was also insufficient. The replacement proof is now in `claim.md`, Sections1–3, with the exact shared-prime norm correction, normalized boundary D_Z+F+B/2, the lc argument excluding F, the eigenparameter chart proof and condition(A) for global dlt. This notice does not assert a fresh independent verification. The original reading is retained below as superseded evidence.
+
+---
+
 # Reading of m1's quotient formulas (kind: model)
 
 I read the entire report, including its final limitations. This is a conditional finite-quotient theorem and a check on the actual one-node model, not the missing marked Coble construction.

@@ -8,18 +8,21 @@ The main objectives remain the autonomous compactification of Coble surfaces and
 
 | Required result | Mathematical input and question | Owning issues |
 |:---|:---|:---|
-| Relative moduli and comparisons | The specified surface and cover stacks are algebraic, Deligne--Mumford, smooth of dimension nine and of finite type over $\CC$ (@rmk:coble-moduli-functor-five-clauses). The local smooth-branch germ and its codimension-three embedding are @lem:coble-deformations-are-not-all-of-Def-S and @prop:coble-one-boundary-deformation-germ. The remaining problem is the larger fibrewise essential image and the comparison maps. | research#797, #841; local germ: #820 |
-| Geometric meaning of the period quotients | Compare the actual direct, resolved, contracted and polarized functors, their inertia and period maps. Universal cover monodromy, arithmetic stabilizers and automorphisms of one fibre have distinct definitions. | research#665, #666, #663, #842, #693 |
-| Integral cusps and their chambers | For the specified arithmetic group, determine line, plane and flag orbits; then determine the image of each integral cusp stabilizer and prove completeness of its chamber. | research#789, #658, #781, #768 |
+| Relative moduli and comparisons | The specified surface and cover stacks are algebraic, Deligne--Mumford, smooth of dimension nine and of finite type over $\CC$ (@rmk:coble-moduli-functor-five-clauses). The local smooth-branch germ, its codimension-three embedding, and the corrected singular-model characterization are proved inputs (@lem:coble-deformations-are-not-all-of-Def-S; @prop:coble-one-boundary-deformation-germ). The global essential image is the canonical Fitting closed immersion of @thm:coble-relative-branch-fitting-locus. The remaining comparisons concern ample and quasi-polarized families, contractions, simultaneous resolutions and the specified arithmetic-base models. | research#797, #666; proved inputs #820, #841 |
+| Geometric meaning of the period quotients | Compare the actual direct, resolved, contracted and polarized functors, their inertia and period images. Universal cover monodromy and the exact intermediate restriction images are proved for their specified groups; the particular resultant-family sign and projective essential image remain separate questions. | research#665, #666, #663; proved group corrections #842, #693 |
+| Integral cusps and their chambers | The integral line, plane and flag correspondence, root-pair restriction kernel, actual cusp images and four complete arithmetic chambers are proved. Use these specified groups and representatives as input to the geometric realization; the stable positive marking variant has its own group. | established research#658, #781; geometric residual #789 |
 | Integral-affine realization | Use those cusp lattices and the chosen divisor to construct the decorated sphere, its singularities, Symington surgeries, collisions, involution and compatible triangulation. | research#785, #655 |
-| Equivariant degenerations and stable limits | Realize the affine data by Kulikov and divisor models; extend the action, form the dlt quotient, determine the stable contraction, and classify and realize all component pairs. Repair the quotient and boundary hypotheses of @qst:abcde-two-covers before using that component classification. | research#875, #669, #740 |
-| Compactification and boundary comparison | Use the geometric limits to prove constancy on the proposed regions, the required boundary identifications, and the direct KSBA comparison. State normalization and descent separately. | research#650, #671 |
+| Equivariant degenerations and stable limits | Realize the affine data by Kulikov and divisor models; extend the action, form the dlt quotient, determine the stable contraction, and classify and realize all component pairs. Repair the quotient and boundary hypotheses of @qst:abcde-two-covers before using that component classification. The adapted root's complete-intersection purity and genus are proved in @prop:coble-root-specialization-scheme-facts; its stable-image purity and scheme/cycle comparison remain @qst:coble-stable-root-purity-and-genus. The original global dlt construction, beyond the sufficient no-identification condition, remains @qst:coble-global-dlt-realization. | research#875, #669, #740 |
+| Geometric regions and compactification | Stable-limit construction (#669) and component classification (#740) precede the relevance/constancy/separation theorem (#768) and the geometric cusp comparison (#789). Then determine the direct KSBA boundary identifications and unnormalized comparison. The arithmetic normalized closure is an established input. | research#768, #789, #650, #671 |
 
-The order records mathematical prerequisites. The known arithmetic Heegner normalization (@thm:coble-semitoroidal-normalized-closure), the universal cover-monodromy calculation (@thm:gamma-co-is-the-stack-monodromy), and the cover gerbe below are inputs. They do not supply the missing family equivalences or the direct stable-limit theorem. The decorated-root separation questions (@qst:cusp-five-stable-pairs; research#759, #760) require actual stable limits; they are not prerequisites of the already proved arithmetic normalization. The unrestricted common-cusp equivalence of #760 and the comparison with the other data fixed in #759 are separate obligations. The additional resolved-versus-contracted closure comparison (@qst:coble-resolved-contracted-ksba-comparison; research#650, #671) includes its boundary morphisms, common stable reductions, graph, exceptional loci and conductor. Finite-order discriminant lifting (@qst:coble-exact-order-discriminant-lifts; research#860) has its own finite-action objective and supplies no prerequisite to this chain without a further theorem.
+The order records mathematical prerequisites. The known arithmetic Heegner normalization (@thm:coble-semitoroidal-normalized-closure), the universal cover-monodromy calculation (@thm:gamma-co-is-the-stack-monodromy), and the cover gerbe below are inputs. They do not supply the missing family equivalences or the direct stable-limit theorem. The decorated-root separation questions (@qst:cusp-five-stable-pairs; research#759, #760) require actual stable limits; they are not prerequisites of the already proved arithmetic normalization. The unrestricted common-cusp equivalence of #760 and the comparison with the other data fixed in #759 are separate obligations. For the resolved-versus-contracted closure comparison, the two stable reductions on a common trait, a common weighted compactification, and the normalized-graph fibre criterion are proved (@thm:coble-two-pair-arcwise-models; @thm:coble-weighted-model-over-graph; @prop:coble-normalized-graph-fibre-criterion). The remaining boundary calculation determines the fibres and exceptional loci of these maps, the component and conductor gluing, and whether either dense-locus correspondence extends to a morphism (@qst:coble-resolved-contracted-ksba-comparison; research#650, #671). Finite-order discriminant lifting (@qst:coble-exact-order-discriminant-lifts; research#860) has its own finite-action objective and supplies no prerequisite to this chain without a further theorem.
 
 The [literature tree](#sec-coble-annotated-bibliography) starts at AEGS and follows the inputs used at each step. The geometric construction is the integral-affine, Kulikov, dlt and stable-contraction construction of [@AEGS25, §§4--7], with its upstream hypotheses checked for the Coble data.
 
 ::: {.question #qst:coble-unpolarized-compactification title="A compactification of the unpolarized Coble moduli problem"}
+
+
+Research: [research#671](https://github.com/dzackgarza/research/issues/671).
 
 For the coarse moduli space of $\mathcal C$, construct a compactification with a precise moduli interpretation and determine all Type II and Type III boundary strata. If the construction uses stable pairs, specify a functorial divisor or other intrinsic stability datum, its behaviour in families, and the relation to the degree-two and plane-presentation compactifications. If it proceeds by forgetting added data from one of those compactifications, construct the forgetting morphism, determine its fibres and boundary identifications, and prove that its target compactifies the original unpolarized space.
 
@@ -27,6 +30,9 @@ The obstruction to a canonical big divisor in @sec-coble-polarizing-divisors doe
 :::
 
 ::: {.question #qst:inverse-period-realization title="Inverse period realization"}
+
+
+Research: [research#661](https://github.com/dzackgarza/research/issues/661).
 
 Given an orthogonal period domain $\bD(L)$ and an arithmetic subgroup
 $\Gamma\leq\Orth(L)$, when is an open subset of $\bD(L)/\Gamma$ the
@@ -56,12 +62,21 @@ The line bundle $\omega_{S/B}^{\otimes2}(C)$ is trivial on every geometric fibre
 A double cover branched at $C$ is specified by a line bundle $L$ with an isomorphism $L^{\otimes2}\cong\OO_S(C)$: its algebra is $\OO_S\oplus L^{-1}$ with multiplication given by the canonical section of $\OO_S(C)$. On the geometric fibres of the Coble family $L_b\cong\omega_{S_b}^{-1}$, by torsion-freeness of the Picard group of the rational surface. Applying the same evaluation argument to $L\otimes\omega_{S/B}$ gives $L=\omega_{S/B}^{-1}\otimes f^*M$ for an invertible sheaf $M$ on $B$. The square-root isomorphism is equivalent to $M^{\otimes2}\cong J$, since pullback is fully faithful on line bundles by $f_*\OO_S=\OO_B$. The equivalence respects arrows and arbitrary base change in the stated category. Square roots exist locally in the étale topology and their relative automorphisms are precisely multiplication by $\mu_2$; these are the deck automorphisms. Every isomorphism of branch pairs lifts étale locally because the corresponding square roots are locally isomorphic, and any two such lifts differ by a unique deck transformation. Thus after quotienting the isomorphism sheaves by the central deck subgroup, the resulting functor is fully faithful and locally essentially surjective. Stackification gives the branch-pair stack; this is the rigidification by that subgroup.
 :::
 
-::: {.question #qst:coble-relative-branch-locus title="The moduli of surfaces underlying the cover gerbe"}
+::: {.remark #qst:coble-relative-branch-locus title="The global fibrewise essential image is determined"}
 
-Let $\mathcal C^{\mathrm{fib}}(B)$ be the groupoid of smooth proper finitely presented families of algebraic spaces over a locally Noetherian complex scheme $B$ whose projective rational geometric fibres satisfy the same one-boundary conditions as @def:coble-surface-family: $\abs{-K_{S_b}}=\emptyset$ and $\abs{-2K_{S_b}}=\{C_b\}$ for a smooth connected curve $C_b$. Impose no relative anti-bicanonical base-change condition; arrows are isomorphisms of families and pullback is Cartesian base change. Determine the essential image of $\mathcal C\to\mathcal C^{\mathrm{fib}}$, including over nonreduced bases, and give its deformation-theoretic and algebraic description. The equivalence $\mathcal C^{\mathrm{br}}\simeq\mathcal C$ is already @prop:coble-relative-branch-equivalence; the unresolved comparison concerns the larger fibrewise functor, not that equivalence. In particular, compute the condition that a first-order deformation preserve the anti-bicanonical section. The logarithmic calculation of @lem:coble-deformations-are-not-all-of-Def-S and the local identification of @prop:coble-one-boundary-deformation-germ prove the embedded smooth nine-dimensional germ, but do not determine this larger global essential image. The cover-descent obstruction @prop:coble-fppf-original-cover-descent-fails is a separate issue and must be interpreted on its own specified functor. This comparison supplies part of the actual surface-moduli foundation of research#797 and @prob:cover-singular-equivalence.
+The fibrewise functor $\mathcal C^{\mathrm{fib}}$ is fixed in @def:coble-fibrewise-family. For every such family $f:S\to B$, @thm:coble-relative-branch-fitting-locus proves that the intrinsic relative branch condition is represented by the canonical closed subscheme locally defined by a nilpotent ideal
+$$
+B_f=V\!\left(\operatorname{Fitt}_2(R^1f_*\omega_{S/B}^{-2})\right)\subseteq B.
+$$
+Its formation commutes with arbitrary base change, and $f_T\in\mathcal C(T)$ exactly when $T\to B$ factors through $B_f$. Thus the global essential-image question, including nonreduced bases and the descent of the local section-persistence equations, is settled. The two functors agree on reduced bases. A nonzero normal first-order deformation has ideal $(\epsilon)$ and lies in $\mathcal C^{\mathrm{fib}}$ but not in $\mathcal C$; the nine-dimensional branch-pair germ has three transverse directions in the twelve-dimensional surface germ.
+
+The equivalence $\mathcal C^{\mathrm{br}}\simeq\mathcal C$ and the cover root-gerbe are separate proved statements. The canonical-line cover-prestack descent obstruction @prop:coble-fppf-original-cover-descent-fails also remains a distinct negative result. This theorem discharges the global relative-branch comparison within research#797; that issue retains its ample, contracted, neighbouring-functor and arithmetic-base obligations. Research#820 supplies the proved local logarithmic and scheme-theoretic germ inputs.
 :::
 
 ::: {.question #qst:coble-ample-quasipolarized-comparison title="Ample polarizations, degree-two quasi-polarizations, and forgetting the class"}
+
+
+Research: [research#797](https://github.com/dzackgarza/research/issues/797).
 
 For each $d>0$, determine the essential images and fibres of
 $$
@@ -69,21 +84,24 @@ $$
 \qquad
 \mathcal C_d^{\mathrm{amp}}\longrightarrow(\mathcal C^{\mathrm{fib}})_d^{\mathrm{amp}},
 $$
-and the obstruction to a global line-bundle representative on the loci used in the constructions. Use the fixed functors of @def:coble-ample-family, including their isomorphism sheaves. The relation with the contraction-oriented degree-two problem is the correspondence
+using the fixed functors of @def:coble-ample-family, including their isomorphism sheaves. On $\mathcal C_d^{\mathrm{amp}}$ the global representative and its scalar-gerbe splitting are supplied by @thm:coble-branch-normalized-picard. Whether a class belongs to the image of an ample forgetting map is a different question; for the wider fibrewise functor a relative branch is not assumed. The relation with the contraction-oriented degree-two problem is the correspondence
 $$
 \mathcal C_d^{\mathrm{amp}}\times_{\mathcal C}\mathcal C_2,
 $$
 which retains both classes. Determine the images and fibres of its projections and their effect on automorphisms. The quasi-polarization itself cannot be the ample class by @prop:coble-relative-picard-cohomology(3); no canonical conversion between them is assumed. Establish any passage between the associated compactifications used in @qst:coble-unpolarized-compactification, including the forgetting morphisms and their boundary fibres. These are comparison obligations of research#797, not a new requirement that all automorphisms of the unpolarized surface preserve a chosen ample class.
 :::
 
-::: {.question #qst:coble-relative-degree-two-polarization title="Relative Picard classes, line bundles, and the contraction"}
+::: {.question #qst:coble-relative-degree-two-polarization title="Which contracted families admit a simultaneous degree-two Coble resolution?"}
 
-For $\mathcal C_2$ of @def:coble-family-degree-two, determine when the given relative Picard class is represented by a line bundle on the total space and when that class descends to a Cartier or $\mathbb Q$-Cartier class on the relative contraction of the branch curve. The scalar gerbe and its obstruction are specified in @prop:coble-relative-picard-cohomology; compute their vanishing and the required base changes on the actual loci used by the projective and stable-pair constructions. Prove relative semiampleness where needed, characterize the additional contracted curves, and compare the line-bundle, relative-class and contracted-polarization moduli functors with their inertia.
+Research: [research#666](https://github.com/dzackgarza/research/issues/666), [research#797](https://github.com/dzackgarza/research/issues/797).
 
-The Cartier-class target is the independently defined $\mathcal V_2$ of @def:coble-contracted-polarized-family, compared by $\mathfrak{Res}_2$ of @def:coble-resolution-correspondence. Determine which classes and families occur in that correspondence, including additional Du Val contractions, rather than assuming the one-node locus exhausts the target. If a construction supplies only a $\mathbb Q$-Cartier divisor or a reflexive sheaf instead of a relative Picard section, specify that distinct datum, its Cartier multiple and its family/base-change conditions before asserting a map to $\mathcal V_2$. The auxiliary involution and stable boundary are separately compared in @prob:cover-singular-equivalence (research#666).
+Use the independently defined $\mathcal C_2$, $\mathcal V_2$ and correspondence $\mathfrak{Res}_2$. The canonical line representative and Picard-gerbe splitting are @thm:coble-branch-normalized-picard. Relative semiampleness, contraction of exactly the branch and additional null ADE trees, actual Cartier descent and the equivalence $\mathfrak{Res}_2\to\mathcal C_2$ are @thm:coble-relative-degree-two-contraction.
 
-The orthogonality condition is a choice of this contraction-oriented degree-two problem, not a definition of polarization for all rational surfaces. The projection formula forces a pulled-back Cartier class to have degree zero on the contracted branch curve. The square-two class on the surface pulls back to square four on its K3 cover (@prop:coble-polarization-degrees); the plane presentation gives a different polarization. These family and contraction questions belong to research#797 and #666. They do not re-open the cover-monodromy calculation.
+Determine the essential image and fibres of $\mathfrak{Res}_2\to\mathcal V_2$ over arbitrary locally Noetherian complex bases. Specify the simultaneous-resolution obstruction, the required base changes and Weyl data, and the comparison on isomorphism sheaves. The unique minimal resolution on geometric fibres does not supply a simultaneous resolution. The line-representative obstruction is zero on the image of the correspondence; do not substitute a merely reflexive or $\QQ$-Cartier polarization for the Cartier relative-Picard target.
+
+The auxiliary involution, fixed divisor and stable boundary are separate comparisons in @prob:cover-singular-equivalence and @qst:coble-resolved-contracted-ksba-comparison. Orthogonality to $K_S$ specifies this contraction-oriented degree-two problem, not all polarizations on rational surfaces. These remaining relative comparisons belong to research#797 and #666 and do not reopen the universal-cover monodromy theorem.
 :::
+
 
 ## Lattice-theoretic gaps
 
@@ -105,24 +123,72 @@ The entry that stood here, whose wording this note quotes, conjectured two thing
 
 ::: {#qst:coble-stable-limit-cusps .question title="Open problem: the 0-cusps that carry the Coble stable limits"}
 
+
+Research: [research#789](https://github.com/dzackgarza/research/issues/789), [research#669](https://github.com/dzackgarza/research/issues/669).
+
 Which of the $527$ $0$-cusps of the stable quotient $\bD(T_\Co)/\widetilde\Orth^+(T_\Co)$ (@thm:coble-zero-cusp-count(2), the cusps being the classes themselves by @thm:coble-integral-lifting-fibre(1)) carry the Coble stable limits?
 :::
 
 ::: {.question #qst:gamma-co-generators title="Open problem: the stable group $\widetilde\Orth^+(T_\Co)$"}
 
 1. Give a finite set of matrices that generates $\widetilde\Orth^+(T_\Co)$.
-2. Let $W(T_\Co)$ be the group generated by the reflections in the vectors of square $-2$ of $T_\Co$; these are the reflections in $\widetilde\Orth^+(T_\Co)$ (@prop:gamma-co-reflective-set). What is the index $[\widetilde\Orth^+(T_\Co) : W(T_\Co)]$? The unrestricted form, $\ker\rho_{T_\Co} = W(T_\Co)$, is false, by the reflection in the $\langle 2\rangle$ summand (@prop:kernel-exceeds-short-roots), which lies in the kernel and outside $\Orth^+$; so what remains is the index inside $\widetilde\Orth^+(T_\Co)$, and @qst:gamma-co-reflection-index names what would settle it: a finite presentation of $W(T_\Co)$ with its chamber.
+2. Let $W(T_\Co)$ be the group generated by the reflections in the vectors of square $-2$ of $T_\Co$; these are the reflections in $\widetilde\Orth^+(T_\Co)$ (@prop:gamma-co-reflective-set). What is the index $[\widetilde\Orth^+(T_\Co) : W(T_\Co)]$? The unrestricted form, $\ker\rho_{T_\Co} = W(T_\Co)$, is false, by the reflection in the $\langle 2\rangle$ summand (@prop:kernel-exceeds-short-roots), which lies in the kernel and outside $\Orth^+$; so what remains is the index inside $\widetilde\Orth^+(T_\Co)$, and @qst:gamma-co-reflection-index asks for the finite quotient together with a proof of its kernel and exact coset representatives. The type-IV domain has no hyperbolic reflection chamber of the kind that the earlier wording assumed.
 3. **Met, as a sufficient condition satisfied.** Does $\rho_{T_\Co}$ admit a section $\sigma\colon P\too\Gamma^{\mathrm{cong}}_{\Co,2}$ whose image normalizes $W(T_\Co)$ and is a homomorphism modulo $W(T_\Co)$, that is, with $\sigma(p)w\sigma(p)^{-1}\in W(T_\Co)$ and $\sigma(p)\sigma(q)\sigma(pq)^{-1}\in W(T_\Co)$ for all $p,q\in P$ and $w\in W(T_\Co)$? The candidate of this item works. $H_0=\langle\tau\rangle\times W(E_8)\subseteq\Orth(T_\Co)$ — $\tau$ the swap of the two isotropic generators of the $U(2)$ summand and $W(E_8)$ acting on $E_8(2)$ — maps onto $P$: the mod-$2$ image of $W(E_8)$ on $E_8/2E_8$ has order $348\,364\,800=\abs{\Orth(q_{E_8(2)})}$ with kernel of order $2$, so $\abs{\rho(H_0)} = 2\cdot 348\,364\,800 = \abs P$ (`computations/reports/coble_rel_block_diagonal_section-run.txt`). Its kernel is $H_0\intersect\ker\rho_{T_\Co} = \langle-1\rangle$, the block-diagonal $-1$ on $E_8(2)$, and that element is $\delta_{E_8}$, which lies in $W(T_\Co)$ (@thm:coble-block-sign-in-w). Hence $H_0\subseteq\Gamma^{\mathrm{cong}}_{\Co,2}$, and any section $\sigma\colon P\to H_0$ of $\rho_{T_\Co}|_{H_0}$ satisfies $\sigma(p)\sigma(q)\sigma(pq)^{-1}\in H_0\intersect\ker\rho_{T_\Co}\subseteq W(T_\Co)$ (@cor:coble-rel-section); the normalization clause costs nothing, $W(T_\Co)$ being normal in $\Orth(T_\Co)$ because $gs_rg^{-1}=s_{gr}$. This is a sufficient condition and not an equivalence, a section outside $H_0$ not being covered by the argument. It is a strengthening of the item as this page carried it: the membership query that the item named as missing is answered by @thm:coble-block-sign-in-w, and the level-two shadow that was computed for it (@prop:level-two-shadow-consistent-with-both-answers, `computations/reports/coble_663-rel-level2-shadow-run.txt`) is consistent with the now-proved answer. What the item does not answer is item 2, the index of $W(T_\Co)$ in $\widetilde\Orth^+(T_\Co)$: its finiteness is proved and its value is open (@qst:gamma-co-reflection-index).
 
 What this question asked about the two gluings — whether $\gamma$ or $\gamma_\Co$ is block-compatible — is decided affirmatively for both, on the marked embeddings: @prop:coble-block-compatibility, and with it @cor:gamma-hdg-is-congruence.
+:
+
+Research question: [research#876](https://github.com/dzackgarza/research/issues/876).
+:::
+::: {.proposition #qst:enriques-level-two-generators title="A published finite generating family for the Enriques congruence kernel"}
+
+In this proposition and its corollary, $E_8(-1)$ denotes the negative definite $E_8$ lattice. Put $M=U\perp E_8(-1)$, $L=M(2)$,
+$$
+K=\ker\bigl(\Orth(M)\longrightarrow\Orth(M/2M)\bigr),
+\qquad K^+=K\cap\Orth^+(M).
+$$
+There is an explicit finite generating family for $K$ from the twenty matrices of [@Shi19, Theorem 7.17 and §8, pp. 242--244]. Let $S=(s_1,\ldots,s_{20})$ consist of his ten projection involutions $\bar g_\alpha$ and ten root reflections $\bar\sigma_\alpha$, in a fixed order. Let $Q$ be their matrix group modulo two. For $q\in Q$, let $t_q$ be the first breadth-first word in $S$ reducing to $q$, with $t_1=1$. Then
+$$
+\{-I\}\ \cup\
+\{t_q s\,t_{q\rho(s)}^{-1}:q\in Q,\ s\in S\}
+$$
+generates the full $K$, while omitting $-I$ generates $K^+$. Here $|Q|=51\,840$. This is an effective finite-family specification, not merely a normal-generation assertion.
 :::
 
-::: {.question #qst:enriques-level-two-generators title="Explicit generators of the Enriques cusp congruence kernel"}
+::: {.proof}
 
-For $M=U\perp E_8$ with $E_8$ negative definite, determine an explicit, small generating family of $\ker(\Orth(M)\to\Orth(q_{M(2)}))$. Scaling the pairing by two leaves the integral isometry group unchanged and the finite discriminant action of $M(2)$ is its reduction on $M/2M$ with the quadratic form $x\mapsto x^2/2\pmod{2\ZZ}$. A finite generating family of the ambient group together with coset representatives for the finite image supplies a generating family of the kernel by the Reidemeister--Schreier theorem; the problem is to find an explicit useful family and prove generation for this particular lattice, rather than merely produce some elements of the kernel. This can be used in constructive Enriques parabolic and orbit algorithms (research#782). The integral Coble cusp classification does not require this separate generating-set result unless a further theorem identifies such a use.
+Unimodularity of $M$ identifies $L^*=\tfrac12M$ and
+$$
+M/2M\xrightarrow{\sim} A_L,\qquad x\bmod2M\longmapsto x/2+M,
+$$
+with quadratic value $x_M^2/2\bmod2\ZZ$. Scaling does not change integral isometries, so $K$ is exactly $\widetilde\Orth(L)$.
+
+Shimada's lattice $L_{10}$ is the same even unimodular lattice of signature $(1,9)$. His Theorem 7.17 proves that the group $H$ generated by these twenty involutions contains $K^+$ normally, with quotient $W(E_6)$ of order $51\,840$; the identification of the kernel is explicit in its proof and §8. The complex Hessian surface is used to prove this arithmetic theorem, and is not an additional hypothesis on the lattice $M$. In particular this argument requires only the one hyperbolic plane present here.
+
+Every displayed Schreier element reduces to the identity. Conversely, for a word $s_1\cdots s_r\in K^+$ set $q_i=\rho(s_1\cdots s_i)$, so $q_0=q_r=1$. The product of $t_{q_{i-1}}s_i t_{q_i}^{-1}$ telescopes to that word. All the input generators are involutions, so inverse letters are covered as well. The family therefore generates $K^+$. Finally $-I$ is central, reduces to the identity modulo two, and interchanges the positive-cone components. Hence $K=K^+\times\langle-I\rangle$.
+
+The input is effective in an integral basis: the [author's data documentation, §§2.1 and 2.3](https://home.hiroshima-u.ac.jp/ichiro-shimada/preprints/EnriquesQH/compdataexplanation.pdf) specifies the Gram matrix `GramL10`=`GramSY` and the lists `OuterReflectsDY` and `InvolsAutY`, available from his [computational data page](https://home.hiroshima-u.ac.jp/ichiro-shimada/ComputationData.html). The input uses row-vector matrices; transposing consistently gives the column convention. For another fixed Gram basis of $M$, conjugate by an integral isometry. Such an isometry can be found effectively by enumerating integer matrices, testing determinant $\pm1$ and the Gram identity; existence follows from the identification of the two copies of $U\perp E_8(-1)$. Finite-group breadth-first search then terminates after $51\,840$ quotient elements. The bound $20\cdot51\,840+1$ counts an unpruned family; no minimality or small materialized list is claimed.
 :::
 
+::: {.corollary #cor:enriques-kernel-stabilizer-generators title="Using the kernel family in a prescribed cusp stabilizer"}
+
+Let $P$ be the specified subgroup of the discriminant image, and let $p_1,\ldots,p_a$ generate $P$. Choose integral lifts $h_i$ of these generators in the specified ambient orthogonal group. Then
+$$
+\rho^{-1}(P)=\langle K,h_1,\ldots,h_a\rangle.
+$$
+For a subgroup of $\Orth^+(M)$, use $K^+$ and positive-cone-preserving lifts instead. This supplies the kernel part of the constructive cusp stabilizer $G_e=\rho^{-1}(P)$; identifying that $P$ remains the separate geometric/arithmetic comparison required by Sterk's construction.
+:::
+
+::: {.proof}
+
+A word in the lifted $h_i^{\pm1}$ can be chosen with the same reduction as any element of $\rho^{-1}(P)$. The quotient of the two elements lies in $K$. The reverse inclusion follows by reduction. Lifts can be found by finite-quotient breadth-first search in a specified generating family of the ambient group; the surjectivity and Vinberg generators for $\Orth^+(M)$ are recorded in the cited Shimada paper. Thus the proved kernel family can be used in sage-extensions#369 without assuming that any numerically found subgroup equals the kernel. A compact implementation or generation-preserving reduction of the unpruned list must retain this proof; the theorem does not claim that the repository's public API has already implemented it.
+:::
+
+This is the independent Enriques lattice problem of research#782. It is different from the constructive $\widetilde\Orth^+(T_\Co)$ problem in @qst:gamma-co-generators, and is not an additional prerequisite of the established Coble cusp classification unless a specified theorem consumes it.
 ::: {.question #qst:distinguished-elliptic-fibration title="Open problem: the elliptic fibration distinguished by the Coble structure"}
+
+
+Research: [research#789](https://github.com/dzackgarza/research/issues/789).
 
 The Coxeter diagram of $S_\Co$ has exactly two maximal parabolic subdiagrams, $\wE_8(2)\wA_1$ and $\wB_9(2)$ (@thm:coble-picard-parabolics). They correspond to the two $\Orth^+(S_\Co)$-orbits of primitive isotropic vectors of $S_\Co$ in the closure of the positive cone (@thm:parabolic-isotropic-correspondence (3)), and so to two classes of elliptic fibrations of the K3 cover (@thm:elliptic-fibrations-isotropic).
 Which of the two classes does the Coble structure distinguish, and how does the pair of subdiagrams match the boundary data of the degree-$2$ polarized moduli space?
@@ -137,33 +203,115 @@ What the diagram does not supply is the index: @thm:sterk-reflection-subgroup-in
 
 ### General questions on hyperbolic reflection groups
 
-::: {.question #qst:maximal-parabolic-complexity title="Open problem: the cost of enumerating maximal parabolic subdiagrams"}
+::: {.proposition #qst:maximal-parabolic-complexity title="Exact bounds and algorithms for parabolic enumeration"}
 
-Given a Coxeter--Vinberg diagram $\Sigma$ on $n$ vertices, what is the cost of determining its maximal parabolic subdiagrams, equivalently the ideal vertices of the chamber (@cor:ideal-vertices-are-parabolic)?
+Use $m$ for the number of walls and $d\ge2$ for hyperbolic dimension. Suppose the input is a genuine full-dimensional Coxeter polytope in the minimal Lorentzian span of its walls, supplied by its exact Gram matrix including dotted-edge weights. Then:
 
-Enumerating the $2^{n}$ subsets is an upper bound, and @cor:subdiagram-inheritance prunes it: a subset that fails to be elliptic can be discarded together with every subset containing it, so the search runs over the order ideal of elliptic subsets.
-No lower bound is known, and no polynomial-time algorithm is known even for the decision problem asked of the whole diagram:
+1. There are at most $\sum_{k=0}^d\binom mk$ elliptic subsets and at most that many connected parabolic subsets.
+2. Maximal parabolic subdiagrams can be enumerated using these connected subsets, with a number of exact field operations and sign tests polynomial in $m$ for fixed $d$.
+3. Finite covolume can be decided without first enumerating maximal parabolic subdiagrams. This is polynomial in $m$ in the exact ordered-field arithmetic model uniformly over genuine Coxeter-polytopal inputs; for rational Gram entries it also has polynomial bit complexity.
 
-- decide whether a given hyperbolic Coxeter diagram has finite covolume by @thm:coxeter-polytope-volume without enumerating its maximal parabolic subdiagrams;
-
-- exhibit a family of diagrams on which the elliptic order ideal is of exponential size, or show that it is polynomial for the diagrams of finite-covolume groups.
-
-An instance is the uniqueness of $\wB_7(2)$ as a maximal parabolic subdiagram of the Coxeter diagram of $(9,9,1)_1$ (@fig-coble-cusp-9-9-1-parabolics): does such a uniqueness statement admit an argument short of the subdiagram search?
+The universal polynomial bound uses the published dimension bound $d\le995$ for finite-volume reflection polytopes: [Khovanskii, *Combinatorics of sections of polytopes and Coxeter groups in Lobachevsky spaces*, Theorem 0.1, first page](https://www.math.toronto.edu/askold/2006%20Coxeter%20Legacy.pdf), combining his and Prokhorov's results. No complexity statement is made for an unspecified representation of arbitrary real weights.
 :::
 
-::: {.conjecture #conj:galois-invariance-parabolics title="Open problem: Galois invariance of the maximal parabolic count"}
+::: {.proof}
 
-Let $\Sigma$ be a Coxeter--Vinberg diagram (@def:coxeter-vinberg-diagram) whose Gram form $G$ is defined over a totally real number field $K$, and let $\sigma\in\gal(K/\QQ)$ be such that $\sigma(G)$ is again hyperbolic; the signature of $\sigma(G)$ is not determined by that of $G$ (@ex:galois-conjugate-gram-form).
-Then $\Sigma$ and $\sigma(\Sigma)$ have the same number of maximal parabolic subdiagrams (@def:parabolic-subdiagram).
+An elliptic subset is linearly independent in a negative-definite subspace of a space of signature $(1,d)$, so has at most $d$ vertices. This proves the first bound for elliptic subsets.
+
+For a connected parabolic subset $I$, write $A=-G[I,I]$. It is positive semidefinite with nonpositive off-diagonal entries and one-dimensional kernel. If $x$ is a nonzero kernel vector, $|x|^{\mathsf T}A|x|\le x^{\mathsf T}Ax=0$. Thus $|x|$ is in the kernel; the row equations and connectedness show that none of its coordinates vanishes. Let $c$ be this strictly positive kernel vector. Every proper principal submatrix is positive definite, since otherwise a null vector supported on a proper subset would give a kernel vector with a zero coordinate.
+
+Put $u_I=\sum_{i\in I}c_i\alpha_i$. It is nonzero by pairing with an interior point of the chamber, and is future null. Its root span lies in $u_I^\perp$, whose quotient by $\RR u_I$ is negative definite of dimension $d-1$. Hence $|I|-1\le d-1$ and $|I|\le d$.
+
+Enumerate the connected parabolic seeds of size at most $d$. For each seed compute
+$$
+N(I)=I\cup\{j\notin I:G_{ij}=0\text{ for every }i\in I\}.
+$$
+This is exactly the set of walls orthogonal to $u_I$, because outside $I$ the pairings are nonnegative and all $c_i$ are positive. Two seeds have the same $N(I)$ exactly when their future null rays coincide. Indeed equality makes their null vectors orthogonal, and two future null vectors in a Lorentzian space are orthogonal only if proportional. Seeds with that same ray are either identical or disjoint and mutually orthogonal: outside walls in $N(I)$ have no edges to $I$, and a proper subset of $I$ is not parabolic. Their union is therefore parabolic. Conversely every parabolic subdiagram is a union of connected seeds with the same null ray, and a parabolic extension must add further seeds on that ray. Grouping by $N(I)$ and taking these unions gives exactly the maximal parabolic subdiagrams. The seed bound and elementary matrix tests prove the stated fixed-dimensional arithmetic bound.
+
+For finite covolume, first reject $d>995$. Otherwise choose $d+1$ independent normals from the Gram matrix and reconstruct all wall inequalities in their Lorentzian span. The cone
+$$
+C=\{x:(x,\alpha_i)\ge0\text{ for all }i\}
+$$
+is full dimensional and pointed. Enumerate its extreme rays by solving the common kernel of each $d$-tuple of independent wall functionals and testing both signs against all inequalities. Every retained ray is extreme; conversely the active functionals on an extreme ray have rank $d$, since a smaller rank would permit perturbations in both directions. There are at most $2\binom md$ candidates.
+
+Test whether every ray is causal and all have one time orientation. The future causal cone is convex, so this holds exactly when the projective continuation of the chamber is contained in the closed hyperbolic ball. That is the finite-volume criterion of [@Vin85, Ch. I, §4.1, printed pp. 50--51]; see also @prop:maximal-parabolic-ideal-vertices. Orientation can be checked by pairings of causal rays. The full-dimensional cone contains a timelike interior point, and pointedness excludes opposite proportional null rays. The enumeration uses polynomially many ordered-field operations for each $d\le995$, and rational linear algebra and sign tests give the rational bit bound.
+
+This argument uses the specified minimal Lorentzian realization. If a larger ambient hyperbolic space is specified, unused negative directions give a null vector satisfying all inequalities strictly, hence an open patch of ideal boundary and infinite volume. The Gram matrix by itself must not be treated as specifying a larger ambient dimension.
 :::
 
-::: {.question #qst:parabolic-count-growth title="Open problem: growth of the maximal parabolic count with the rank"}
+The earlier instruction to discard every nonelliptic subset and every superset would discard connected parabolic seeds as well. Elliptic pruning alone is not a parabolic algorithm; the seed-and-union argument supplies the missing step. For finite volume, maximal parabolics correspond to ideal vertices by @prop:maximal-parabolic-ideal-vertices; that full-rank assertion is not assumed for arbitrary infinite-volume diagrams. Sharp complexity and short proofs of particular chamber counts remain separate questions; the existence of a polynomial bound on the stated inputs is proved above.
+::: {.proposition #conj:galois-invariance-parabolics title="Galois invariance for two admissible normalized Coxeter diagrams"}
 
-How does the number of maximal parabolic subdiagrams of a hyperbolic Coxeter diagram grow with its rank $n$?
-Is there a bound, exponential or otherwise, valid for all diagrams of rank $n$, and does the finite-covolume condition of @thm:coxeter-polytope-volume improve it?
+Let $G$ be a normalized wall Gram matrix, with diagonal entries $-2$, of a Coxeter--Vinberg diagram over a totally real number field $K$. Suppose $\sigma(G)$ is also an admissible normalized Coxeter--Vinberg wall matrix. Then $G$ and $\sigma(G)$ have exactly the same elliptic and parabolic subsets, and hence the same maximal parabolic subdiagrams.
+:::
+
+::: {.proof}
+
+A finite-edge entry is $2\cos(\pi/m)$ for $m\ge3$, and a zero entry or parallel entry $2$ is rational. Under an embedding, $2\cos(\pi/m)$ is $\zeta+\zeta^{-1}$ for a primitive $2m$th root of unity $\zeta$. If the conjugate is an admissible finite-edge value $2\cos(\pi/m')$, the two roots of $t^2-\sigma(g)t+1$ show that $2m'=2m$; hence the value is unchanged. Such a conjugate has absolute value less than two, so cannot be dotted or parallel.
+
+Conversely a dotted entry greater than two cannot acquire a finite-edge or parallel value under an embedding: all conjugates of a finite-edge value lie in $[-2,2]$, and the rational parallel value is fixed. Thus the positions of dotted edges are unchanged. A subset containing a dotted edge has a principal $2\times2$ block with one positive eigenvalue, and is neither elliptic nor parabolic. Every other principal block is identical in the two matrices. This proves the claim.
+:::
+
+::: {.example #ex:galois-hyperbolic-not-coxeter title="Hyperbolicity alone does not define a conjugate Coxeter diagram"}
+
+The earlier conjecture assumed only that $\sigma(G)$ remained hyperbolic. This does not ensure admissible Coxeter entries. Even if one interprets its conclusion as a statement about connected negative-semidefinite principal blocks of a signed matrix, it is false when the full Gram matrix has a radical.
+
+Put $b=\sqrt2$, $a=2+b$, and
+$$
+G=\begin{pmatrix}
+-2&a&b&0&3\\
+a&-2&0&b&3\\
+b&0&-2&a&3\\
+0&b&a&-2&3\\
+3&3&3&3&-2
+\end{pmatrix}.
+$$
+Both $G$ and its conjugate $b\mapsto-b$ have inertia $(1,3,1)$. Indeed the first four coordinates split into eigenvectors with eigenvalues $0,-4,-4-2b$ and their all-ones direction; the latter and the fifth coordinate have matrix $\begin{pmatrix}2b&6\\6&-2\end{pmatrix}$, of negative determinant for both embeddings.
+
+The original matrix is admissible: its entries are finite-edge weights $\sqrt2$, dotted weights $2+\sqrt2$ or $3$, and zero. Its Lorentzian realization has a timelike vector pairing positively with all walls, obtained from a positive Perron eigenvector. Orthogonal projection to any wall preserves strict inequalities at the other walls because their pairings are nonnegative, so these are actual facets. It has no parabolic subset: there are no parallel pairs, and every subset of at least three vertices contains a dotted pair.
+
+In the conjugate, the first four vertices form a connected negative-semidefinite block with one-dimensional kernel; its three nonzero eigenvalues are $-2\sqrt2,-4,-4+2\sqrt2$. All proper principal blocks are negative definite, and adjoining vertex five introduces a dotted pair. It is therefore the unique maximal parabolic block in the signed-matrix interpretation. But the conjugate has negative off-diagonal entries and a nonzero entry $2-\sqrt2<1$, so it is not an admissible Coxeter diagram. The proven proposition requires both admissible diagrams and cannot be cited with the old hyperbolicity-only hypothesis.
+:::
+::: {.proposition #qst:parabolic-count-growth title="The number of walls and Gram rank give different counting problems"}
+
+There is no bound on the number of maximal parabolic subdiagrams depending only on Gram rank, even for finite-volume Coxeter polytopes. For $m$ walls the trivial bound is $2^m$, and for a finite-volume chamber in dimension $d$ the stronger bound $\binom md$ holds. Consequently the count on all finite-volume Coxeter-polytopal inputs is polynomially bounded in $m$.
+:::
+
+::: {.proof}
+
+An ideal convex $m$-gon in $\HH^2$, for any $m\ge3$, is a Coxeter polygon. Its wall normals span a Lorentzian space of dimension three, while its $m$ ideal vertices give exactly $m$ maximal parabolic pairs. Its area is $(m-2)\pi$, by triangulation into ideal triangles. Thus the count is unbounded at Gram rank three.
+
+For $m$ walls there are at most $2^m$ subsets. In finite volume each maximal parabolic subset is the wall set of an ideal vertex by @prop:maximal-parabolic-ideal-vertices. Choose $d$ independent active wall functionals at each such extreme ray; a $d$-tuple cuts at most one feasible ray of the pointed chamber cone. Hence there are at most $\binom md$ vertices. The dimension bound in @qst:maximal-parabolic-complexity gives the final assertion.
+:::
+
+Sharper bounds in the number of walls and dimension, or under additional restrictions on a specified integral lattice and reflection group, require those parameters to be stated. They do not restore the disproved Gram-rank-only bound.
+::: {.theorem #qst:arithmeticity title="Arithmeticity from a complete weighted Coxeter diagram"}
+Let $P\subset\mathbb H^d$, $d\geq2$, be a finite-volume hyperbolic Coxeter polytope, and let $\Gamma_P$ be generated by its facet reflections. Choose inward wall normals of square $-2$ and let $G=(g_{ij})$ be their full Gram matrix, including the actual weights of ultraparallel walls. Thus the normalized matrix with diagonal $1$ is $A=-G/2$. Set
+$$
+K=\QQ(g_{ij}:1\leq i,j\leq m),\qquad
+k=\QQ\bigl(g_{i_1i_2}g_{i_2i_3}\cdots g_{i_si_1}:s\geq1\bigr).
+$$
+Here arithmeticity means commensurability, up to real conjugacy and the finite central kernel of the orthogonal action, with the integral points of an admissible quadratic form over a totally real number field: the form has signature $(1,d)$ at the distinguished real place and is definite at all other real places.
+
+Then $\Gamma_P$ is arithmetic if and only if:
+
+1. $K$ is a totally real number field;
+2. every displayed cyclic product is an algebraic integer;
+3. for every embedding $\sigma:K\hookrightarrow\RR$ whose restriction to $k$ is not the identity, the conjugate matrix $\sigma(G)$ is negative semidefinite.
+
+This is Vinberg's arithmeticity criterion [@Vin67, Theorem 2, printed p. 440]. The criterion concerns the finite-volume reflection group with this full weighted Gram matrix. A diagram with unspecified dotted-edge weights is not an input to the numerical criterion, and the theorem does not identify that reflection group with a separately specified geometric monodromy group.
+:::
+
+::: {.proof}
+Apply [@Vin67, Theorem 2, printed p. 440] to $A=-G/2$. Its Gram field is $K$, and the field generated by the cyclic products of $2A$ is $k$, since those products differ from the displayed ones only by signs. Positive semidefiniteness of $\sigma(A)$ is equivalent to negative semidefiniteness of $\sigma(G)$. The integral-entry formulation and cyclic-product formulation agree here: a cyclic product of length two gives $g_{ij}^2$, so its integrality implies integrality of $g_{ij}$ by transitivity of integral extensions; conversely products of algebraic integers are integral.
+
+For Gram entries supplied as exact algebraic numbers, these are finite tests. Every closed walk with a repeated vertex splits into shorter closed walks, so the cyclic products are generated multiplicatively by the finitely many simple cycles, including loops and two-edge returns. They generate $k$ as a field. A number field has finitely many embeddings, and semidefiniteness of each conjugate matrix can be decided from its principal minors. This supplies the arithmeticity decision requested by the original question; finite volume and the given geometric realization remain hypotheses.
 :::
 
 ::: {.question #qst:exact-covolume title="Open problem: exact covolumes of hyperbolic Coxeter polytopes"}
+
+
+Research: [research#660](https://github.com/dzackgarza/research/issues/660).
 
 Compute $\vol(P)$ exactly for a hyperbolic Coxeter polytope $P$ given by its diagram, with $\vol(P)$ as in @def:covolume.
 
@@ -179,12 +327,18 @@ Find:
 
 ::: {.question #qst:cusp-volume-moduli-invariant title="What does a cusp chamber’s hyperbolic volume measure about the moduli problem?"}
 
+
+Research: [research#660](https://github.com/dzackgarza/research/issues/660).
+
 Let $\ZZ e$ be an isotropic line at a zero-dimensional cusp. Projectivizing a component of the positive cone of $e^\perp/\ZZ e$ gives hyperbolic space. Specify the image of the line stabilizer there and the reflection subgroup bounding a chosen chamber. For finite-covolume groups $W'\leq W$ of finite index acting on the same space with the same metric, the ratio of covolumes is $[W:W']$. This gives one precise use of a chamber volume (@qst:exact-covolume).
 
 Does the volume or orbifold Euler characteristic of a specified cusp quotient contribute to a global invariant of the moduli stack? What measure, stabilizer weights and sum or integral over strata would give that invariant? In particular, a comparison with a Weil--Petersson volume needs a relation between the two measures and their domains.
 :::
 
 ::: {.question #qst:regularized-theta title="What should an indefinite theta coefficient count?"}
+
+
+Research: [research#660](https://github.com/dzackgarza/research/issues/660).
 
 For a positive-definite lattice the theta series $\theta_L(q) = \Sum_{v\in L} q^{v^2/2}$ converges and is a modular form.
 For an indefinite lattice the set of vectors of square $k$ can be infinite, the series does not converge, and a regularization is required before any modular statement can be made.
@@ -198,10 +352,12 @@ For primitive vectors of norm $m\ne0$ and specified divisibility, how much of th
 
 ## The GIT and Looijenga models of the Coble moduli space
 
+Here $T=T_{\mathrm{irr}}$ is the integral ten-nodal sextic component of @not:sextic-singular-type. The historical subscripts $10A_1$ on $\Gamma$, $\Sigma$ and the arrangements denote this component throughout this section. The five-component stratum is not a single singular type; its other marked primitive hulls are @prop:ten-nodal-sextic-marked-glue.
+
 ::: {.theorem #thm:coble-arrangement-nonempty title="The Coble arrangement is nonempty, and the GIT compactification is not Baily--Borel"}
 For a singular type $T$, write $\overline{\Sigma}_T$ for the Zariski closure of the nodal stratum in $\PP(\operatorname{Sym}^6 V^\vee)$. The arrangement $\mch_T^*$ is empty if and only if $\overline{\Sigma}_T$ contains no cube $Q^3$ of a **smooth** conic $Q$. This is Yu--Zheng's proposition [@YZ23, Prop. 3.7, p. 10], read together with [@YZ23, Rem. 2.2, p. 5] and diagram [@YZ23, (8), p. 9].
 
-For $T=10A_1$, the closure contains such a cube, and hence
+For $T=T_{\mathrm{irr}}$, the closure contains such a cube, and hence
 $$
 \mch^{*}_{10A_1} = \mch_\infty \intersect D(T_\Co) \neq \varnothing
 .
@@ -210,7 +366,7 @@ Consequently the GIT compactification is the proper Looijenga model for this non
 :::
 
 ::: {.proof}
-**Step 1: the type, its lattices, and its group agree with the period setting in this section.** A singular type $T$ in Yu--Zheng is an irreducible component of $\Sigma_n$, whose members are plane sextics with $n$ distinct nodes ([@YZ23, beginning of §3, p. 5]), and the GIT construction uses its Zariski closure and normalization ([@YZ23, §3.1, p. 6]). For $T=10A_1$, @prop:coble-is-the-ten-nodal-sextic-type gives $P=S_\Co$ and $Q=T_\Co$, with $Q=P^{\perp\lkt}$. Yu--Zheng's period lattice $\Lambda_T$ is the same orthogonal complement, so the arrangement in Proposition 3.7 is the arrangement denoted $\mch^*_{10A_1}$ here. The normalizer description of the arithmetic group (@def:arithmetic-group) agrees with $\Gamma_{10A_1}$: [@YZZ25, Lemma 4.5, p. 13] identifies $\Gamma_W|_Q$ with $\Gamma_T$, and the Weyl group (@def:weyl-group) is $\{\pm1\}^{10}$, as recorded after @not:sextic-singular-type. Moreover, [@YZZ25, Lemma 4.8, p. 14] proves that every root of $L$ has divisibility $1$, whereas the roots in $\mch^*_{10A_1}$ have divisibility $2$, so no sextic-node root lies in this arrangement.
+**Step 1: the type, its lattices, and its group agree with the period setting in this section.** A singular type $T$ in Yu--Zheng is an irreducible component of $\Sigma_n$, whose members are plane sextics with $n$ distinct nodes ([@YZ23, beginning of §3, p. 5]), and the GIT construction uses its Zariski closure and normalization ([@YZ23, §3.1, p. 6]). For $T=T_{\mathrm{irr}}$, @prop:coble-is-the-ten-nodal-sextic-type gives $P=S_\Co$ and $Q=T_\Co$, with $Q=P^{\perp\lkt}$. Yu--Zheng's period lattice $\Lambda_T$ is the same orthogonal complement, so the arrangement in Proposition 3.7 is the arrangement denoted $\mch^*_{10A_1}$ here. The normalizer description of the arithmetic group (@def:arithmetic-group) agrees with $\Gamma_{10A_1}$: [@YZZ25, Lemma 4.5, p. 13] identifies $\Gamma_W|_Q$ with $\Gamma_T$, and the Weyl group (@def:weyl-group) is $\{\pm1\}^{10}$, as recorded after @not:sextic-singular-type. Moreover, [@YZZ25, Lemma 4.8, p. 14] proves that every root of $L$ has divisibility $1$, whereas the roots in $\mch^*_{10A_1}$ have divisibility $2$, so no sextic-node root lies in this arrangement.
 
 **Step 2: the good parametrizations are dense in the space of degree-six nets.** Let $\mathbb G=\operatorname{Gr}(3,H^0(\PP^1,\OO(6)))$, let $B\subset\mathbb G$ be the open subset of base-point-free nets, and let $c\colon B\to\PP(\operatorname{Sym}^6 V^\vee)$ take a net to its image cycle. Let $U\subset B$ consist of the nets for which $\phi_N\colon\PP^1\to\PP^2$ is birational onto its image and that image has only ordinary nodes. This condition is open: at a node with preimage points $p\neq q$, transversality of the two branches makes the two equations $\phi_N(p)=\phi_N(q)$ regular at $(p,q)$, so the node and its two preimage points persist under a small perturbation; properness and compactness exclude new identifications away from these pairs and the diagonal (@def:polarization-functors).
 
@@ -240,6 +396,9 @@ is smooth because its defining quadratic form is nondegenerate. Density of $U$ a
 
 ::: {.question #qst:semifan-poset-position title="Where does the KSBA semifan sit relative to the Coxeter and Looijenga semifans for the specified Coble moduli space?"}
 
+
+Research: [research#768](https://github.com/dzackgarza/research/issues/768), [research#740](https://github.com/dzackgarza/research/issues/740), [research#679](https://github.com/dzackgarza/research/issues/679).
+
 The Coxeter, KSBA, and Looijenga semifans of the Coble period domain arise from distinct inputs; @def:looijenga-compactification and the following remark record the Looijenga input. By @thm:coble-arrangement-nonempty the arrangement is nonempty and the compactification is a proper Looijenga model. The orbit decomposition and the Coxeter comparison are settled by @thm:coble-looijenga-coxeter.
 
 **(1) Closure and cusps of Shah's semistable degenerations.** Shah's theorem [@Sha80, Thm. 2.4, pp. 491--492] lists the minimal-orbit curves, and his theorem [@Sha80, Thm. 3.2, p. 493] supplies the nilpotence exponents; the first theorem does not itself assign a cusp. The double smooth cubic in Group II(4) is **not** in $\overline{\Sigma}_{10A_1}$, so it receives no Coble cusp. The remaining rows have the following proved assignments. Only the orbit information shown is claimed.
@@ -258,7 +417,9 @@ In particular the **double smooth cubic is excluded**, rather than assigned to e
 
 **(2) Is the Looijenga semifan the Coxeter semifan of a reflection group? Yes.** @thm:coble-looijenga-coxeter identifies every hyperplane as a pure root. At each $0$-cusp, only roots orthogonal to the cusp line contribute; their boundary traces are primitive $(-2)$-roots and are exactly the mirrors of the reflection group they generate. The induced semifan is therefore Coxeter. This reflection group has only $(-2)$-mirrors; the full $W^{(2,4)}$-Coxeter semifan of @thm:coble-coxeter-semifan additionally has $(-4)$-mirrors.
 
-**(3) Does the Looijenga semifan refine or coarsen the KSBA semifan, or are they incomparable? Open.** The Coble KSBA semifan to which this comparison applies has not been formed: it is a theorem at the four $0$-cusps of $\bD(T_\Co)/R_{\gent}$, with the effective marking under restriction (@thm:coble-pair-semifan) --- the actual monodromy group is determined by @thm:gamma-co-is-the-stack-monodromy, and @thm:o2-positive-parabolic-families proves that these four $0$-cusps do not split --- and it is not formed at the one $0$-cusp of $F^{\mathrm{un}}_\Co$, where @thm:coble-coxeter-semifan leaves the generalized semifan unformed and @warn:coble-marking records the missing dictionary from the nine simple roots to curves on the Coble surface; the quotient $\Gamma_{10A_1}\backslash\bD(T_\Co)$ of this question is neither of the two. A comparison requires the universal stable pair, the relevance marking of the roots, and the resulting cones of combinatorial constancy; the nonemptiness of $\mch^{*}_{10A_1}$ supplies none of these data. The arithmetic layer of the relevance marking is supplied by @thm:coble-cusp-admissibility: it decides, at every cusp of $\fentwo$, which roots of the folded diagrams are traces of the Coble root, and which cusps and incidences carry that marking. No refinement, coarsening, or incomparability is asserted.
+**(3) Does the Looijenga semifan refine or coarsen the KSBA semifan, or are they incomparable? Open.** The comparison must first specify the same moduli problem, period group and divisor on both sides. The four restricted Enriques semifans are computed by @thm:coble-pair-semifan, and their normalized arithmetic closure is established by @thm:coble-semitoroidal-normalized-closure. They are not yet identified with the cones of constancy for the direct Coble stable pairs of @prob:direct-semifan. That identification requires the actual limits and component/branch/conductor reconstruction in research#669/#740, followed by the constancy and separation theorem in #768.
+
+At the unpolarized arithmetic cusp, @thm:coble-coxeter-semifan gives the Coxeter fan but @warn:coble-marking leaves the intrinsic root-to-curve dictionary open. The quotient $\Gamma_{T_{\mathrm{irr}}}\backslash\bD(T_\Co)$ used for the plane-sextic GIT model has its own specified marking data. A comparison of models for different quotient problems requires a proved comparison map first. The nonempty arrangement $\mch^*_{10A_1}$ and the arithmetic trace classification of @thm:coble-cusp-admissibility do not supply this geometric map or a direct stable-pair relevance theorem. No refinement, coarsening, or incomparability is asserted.
 :::
 
 ::: {.proof}
@@ -326,14 +487,23 @@ so $(a,\bar r)(y,\bar r)\geq0$, and $(a,\bar r)>0$ gives $(y,\bar r)\geq0$: the 
 
 ::: {#qst:coble-dlt-models-pot-geometry .question title="Open problem: Coble-specific dlt models and pot geometry"}
 
+
+Research: [research#669](https://github.com/dzackgarza/research/issues/669).
+
 Fix the intended direct Coble stable-pair problem, including its relative divisor, and construct its pot components and stalk assemblies through the divisor models of @def:coble-divisor-model and the quotient construction of @prob:dlt-quotient.
 
 - **Pot component and its contraction.** Specify the resolved component pair, its boundary and conductor, the regular involution on its covering component, and the contracted quotient pair. When a component is proposed to be a singular Coble quotient (@def:singular-coble), identify its resolved Coble surface (@def:resolved-coble), the curve contracted, and the resulting $\frac14(1,1)$ singularity by the local model of @prop:coble-quarter-singularity. Determine the induced polarization and stable boundary, and prove that the proposed component occurs in the actual degeneration. The resolved surface and its singular contraction are separate objects.
 
 - **Stalk assembly and Heegner specialization.** Construct the comparison between the Enriques degeneration specializing to the specified Heegner locus and the direct Coble degeneration. Track the integral-affine configuration, component pairs, double curves, conductor gluing, fixed divisors and exceptional root through the specialization, equivariant modification and stable contraction. Prove the required compatibility in @prob:algebraic-extension, @prob:dlt-quotient and @prob:stable-proj, and identify every resulting component and gluing in @prob:component-classification.
+
+- **The marked root as a scheme.** Resolve @qst:coble-stable-root-purity-and-genus for the actual positive-degree $0<\kappa<1$ family. The stable closure's flat scheme fibre, its one-dimensional cycle, its pure curve, its central scheme-theoretic image and its curves on normalized components are distinct objects. Prove the required scheme comparison and pure-curve genus zero; the adapted Cartier complete-intersection proof does not transfer this through the stable contraction.
+- **Global dlt realization.** Resolve @qst:coble-global-dlt-realization for the explicitly stated proper marked Kulikov family, divisorial fixed locus and invariant flat Cartier polarizer. Decide the original assertion that its unmodified quotient pair is globally dlt; condition (A) is sufficient but is not assumed. Separately construct any equivariant modification required by the full programme, with the prescribed markings and stable-model comparison. Neither the sufficient-condition theorem nor the free-translation local example settles the original quotient assertion.
 :::
 
 ::: {#qst:coble-monodromy-stable-models .question title="Open problem: monodromy invariants, polarization data and stable models"}
+
+
+Research: [research#735](https://github.com/dzackgarza/research/issues/735), [research#785](https://github.com/dzackgarza/research/issues/785), [research#655](https://github.com/dzackgarza/research/issues/655), [research#669](https://github.com/dzackgarza/research/issues/669), [research#740](https://github.com/dzackgarza/research/issues/740), [research#768](https://github.com/dzackgarza/research/issues/768).
 
 Fix the intended Coble family functor, its relative Picard class $h_S$, and the divisor defining its stable-pair problem. For a degeneration in that functor, distinguish $h_S$ and its pullback to the K3 cover from the marked cusp monodromy invariant $\lambda$. The latter belongs to the cusp lattice and varies with the degeneration. Component periods and gluing data are further inputs, as in @sec-ias-monodromy-volume and @thm:ia-data-verdict.
 

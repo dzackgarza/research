@@ -60,16 +60,17 @@ A stratum of the Deligne--Mumford boundary of $\overline{\mathcal M}_2$ has a st
 For an unmarked stable graph of genus two, the vertex contributions $2g_v-2+\operatorname{val}(v)$ are positive integers with sum $2$. Hence there are at most two vertices. With one vertex, its genus and its number of loops sum to two. With two, each contribution is one, so each vertex is elliptic of valence one or rational of valence three. Connectedness now gives the following list. Order the strata by specialization from the smooth stratum. Label the smooth graph by $24$, the irreducible one-node graph by $12$, and the two elliptic vertices joined by a bridge by $8$. In codimension two, label the rational vertex with two loops by $6$, and the rational vertex with a loop joined to an elliptic vertex by $4$. The trivalent graphs have two rational vertices. Label the graph with three parallel edges by $3$ and the graph with a loop at each end of a bridge by $2$. Contracting an edge gives precisely the covers for divisibility on these labels, with $24$ at the smooth end. For instance the bridge in the last graph contracts to give $6$, and either loop contracts to give $4$. The graph labelled $3$ contracts only to $6$. Thus the comparison with the divisors of $24$ other than $1$ includes the smooth stratum; the proper boundary omits $24$.
 
 Does a period model induce this correspondence? What lattice, cusp and reflection group would produce the proposed $D_4$-shaped diagram, with which edge labels? Which graph contraction corresponds to each face specialization, and how do the respective stabilizers act? The abstract poset calculation leaves open whether a morphism of compactifications induces it.
-:::
+:
 
+Research question: [research#883](https://github.com/dzackgarza/research/issues/883).
+:::
 ## Semitoroidal compactifications
 
 ::: {.definition #def:semitoroidal-compactification defines="semitoroidal compactification; $\semitorcpt{\FG}$; semifan"}
 
-A *semitoroidal compactification* $\semitorcpt{\FG}$ replaces the fans of a toroidal compactification (@def:toroidal-compactification) with $\Gamma$-admissible *semifans* $\mcf_I$ [@Loo02, Def. 6.1; @AE23, Def. 5.11].
+Fix an even lattice $T$ of signature $(2,n)$, a Type IV domain component, and an arithmetic group $\Gamma\leq O^+(T)$. At a primitive isotropic line $\ZZ\delta$, let $K_\delta=\delta^\perp/\ZZ\delta$, with the chosen positive cone $C_\delta$ and rational closure $C_\delta^+$. A semifan decomposes $C_\delta^+$ into rational convex cones, is closed under faces and intersections, and is locally finite and locally polyhedral inside $C_\delta$. Individual cones may have infinitely many walls.
 
-A semifan $\mcf_I$ consists of the same data as a fan, except that its cones (@def:closed-cone) need only be locally polyhedral in $C_I$ rather than rational polyhedral, together with a compatibility condition at each $1$-cusp: for $I = \ZZ\delta \oplus \ZZ\lambda$ a primitive (@def:primitive-embedding) rank two isotropic (@def:orthogonal-complement) lattice, the tiles of the periodic tiling of $I^{\perp}/I$ induced by the cones of $\mcf_I$ containing $\ZZ\lambda$ are of the form $B \times (H_I \otimes \RR)$ for bounded polytopes $B$, and the primitive sublattice $H_I$ is required not to depend on the choice of $\delta\in I$ [@AE23, Def. 5.11; @Loo02, Def. 6.1].
-As for a fan, the cones of $\mcf_I$ are locally finite in $C_I$.
+An admissible system is $\Gamma$-equivariant with finitely many arithmetic orbits and satisfies the isotropic-plane compatibility condition. For an isotropic plane $I\supset\ZZ\delta$, the induced horospherical tiling in $(I^\perp/I)_\RR$ has cells $B\times(H_I\otimes\RR)$ with $B$ bounded and $H_I\subset I^\perp/I$ primitive; $H_I$ is independent of the choice of $\delta\in I$. The corresponding normal compactification is the semitoroidal compactification. These are [@AE23, Definitions 5.9 and 5.11; @Loo02, Definition 6.1 and Theorem 6.7]. Rational polyhedral systems give the toroidal case. General nonpolyhedral cones require the semitoroidal construction, not an ordinary toric embedding of each cone.
 :::
 
 ::: {.proposition #prop:semifan-refinement-morphism title="Morphisms from refinements"}
@@ -132,27 +133,33 @@ The *Coxeter semifan* $\mathcal F^{\mathrm{cox}}$ of the chamber has, modulo $W$
 
 ::: {.definition #def:generalized-coxeter-semifan defines="relevant root; irrelevant root; $\Phi^{\relevant}$; $\Phi^{\irrelevant}$; $W^{\irrelevant}$; generalized Coxeter semifan; $\mcf_{\mathrm{gen}}$"}
 
-Let $\eta$ be a $0$-cusp with Coxeter--Vinberg diagram $G(\Gamma_\eta)$ (@def:coxeter-vinberg-diagram), reflection group (@def:reflection-group) (@def:group) $W$ and fundamental chamber $\mathfrak{C}$.
-Partition the vertices of $G(\Gamma_\eta)$, that is the simple roots, into $\Phi = \Phi^{\relevant} \sqcup \Phi^{\irrelevant}$, the *relevant* and the *irrelevant roots*.
-Let $W^{\irrelevant} \subseteq W$ be the subgroup generated by the reflections in the irrelevant roots.
+Fix a discrete integral reflection group $W$ on a hyperbolic lattice $K$, a positive-cone component $C$, and a closed fundamental chamber $\mathfrak C$ in the rational closure $C^+$. Assume the $W$-translates of $\mathfrak C$ and their faces form the specified Coxeter semifan with support $C^+$. Partition its simple roots into a relevant set $I$ and an irrelevant set $J$, and put
+$$
+W_J=\langle s_j:j\in J\rangle,
+\qquad L_J=\bigcup_{h\in W_J}h\mathfrak C.
+$$
+In the generalized Coxeter construction of [@AET23, Definition 4.16 and Proposition 4.17(1)--(3), pp. 26--27], the maximal cones are $wL_J$, $w\in W$. The remaining cones are their **actual faces**, with equal faces identified. Arithmetic equivariance and the compatibility at isotropic planes must additionally be checked to obtain a semitoroidal compactification for a specified period quotient.
 
-The *generalized Coxeter semifan* $\mcf_{\mathrm{gen}}$ has, modulo $W$, the unique maximal cone (@def:maximal-cone-of-fan) $\Union_{h \in W^{\irrelevant}} h(\mathfrak{C})$; its other cones (@def:closed-cone) are the faces of $\mathfrak{C}$ and their $W$-translates [@AE22, Def. 9.1, printed p. 53].
-Its maximal cones are the unions of Weyl chambers (@def:weyl-chamber) $g\big(\Union_{h \in W^{\irrelevant}} h(\mathfrak{C})\big)$ for $g \in W$.
+For a Coxeter cone $F$, its image under coarsening is the smallest generalized cone $\tau(F)$ whose relative interior contains $\operatorname{relint}F$. Equivalently, it is the intersection of the generalized cones containing $F$. Thus $F\subseteq\tau(F)$; equality need not hold. Deleting an irrelevant wall can enlarge neighbouring lower-dimensional faces as well as merge maximal chambers. The instruction to retain every other original face unchanged is therefore incorrect.
+
+For example, in the cone $t>\sqrt{x^2+y^2}$ let the two commuting reflections change the signs of $x$ and $y$, and choose the chamber $x,y\ge0$. Declaring the $x$-wall irrelevant gives the half-cone $y\ge0$. Its $y$-facet contains both signs of $x$, while the original chamber's $y$-facet contained only $x\ge0$. This proves directly why the lower face must be enlarged.
+
+For the published elliptic/parabolic diagram descriptions, the *relevant content* of a subdiagram is obtained by deleting each connected component consisting entirely of irrelevant vertices, not by deleting every irrelevant vertex from a mixed component [@AE22, Definition 9.3, p. 53]. This is a description of the coarsening map on diagram types; actual cones still carry their embeddings and group action.
 :::
 
-::: {.proposition #prop:generalized-coxeter-semifan-is-fan title="When a generalized Coxeter semifan is a fan"}
+::: {.proposition #prop:generalized-coxeter-semifan-is-fan title="A sufficient fan criterion and the published ramification criterion"}
 
-The generalized Coxeter semifan $\mcf_{\mathrm{gen}}$ of @def:generalized-coxeter-semifan is a fan if and only if $W$ has finite covolume (@def:covolume) and $W^{\irrelevant}$ is finite, that is, the irrelevant roots span an elliptic subdiagram (@def:elliptic-subdiagram) [@AE22, Rem. 9.11, printed p. 57].
+If the Coxeter cones are rational polyhedral and $W_J$ is finite, the generalized Coxeter cones are rational polyhedral. Consequently an admissible generalized system with these properties is a fan. For the ramification systems $\mathfrak F_{\mathrm{ram}}(T)$ studied in [@AE22], the exact criterion is that $W_r$ have finite covolume and $W_J$ be finite, equivalently that the irrelevant subdiagram be elliptic [@AE22, Remark 9.11, p. 57].
 :::
 
 ::: {.proof}
 
-This is [@AE22, Rem. 9.11].
+The cone $L_J$ is convex by the half-space formula in @thm:semifan-recognizable-divisor. If $W_J$ is finite, it is a finite union of rational polyhedral cones; convexity makes it the cone generated by their finitely many rational generators. Its faces and translates are therefore rational polyhedral. Admissibility supplies the global compatibility. The final, more specific equivalence is the cited criterion for the ramification systems. Infinite $W_J$ does not mean failure of local finiteness inside $C$; that local finiteness remains part of the semifan definition.
 :::
 
 ::: {.theorem #thm:degree-two-k3-semifan title="The ramification semifan for degree-two K3 surfaces"}
 
-Let $F_2$ be the moduli space of degree-two polarized K3 surfaces $(X,L)$. The covering involution of $X\to\PP^2$ has ramification divisor $R\in|3L|$. The normalization of the KSBA compactification (@def:ksba-compactification) of pairs $(X,\eps R)$ is a semitoroidal compactification (@def:semitoroidal-compactification) of $F_2$. Its semifan is coarsened by the Coxeter fan of the hyperbolic lattice (@not:reflection-groups-sign-convention) $N=U\oplus E_8(-1)^2\oplus A_1(-1)$: equivalently, the Coxeter fan refines the ramification semifan [@AET23, Thm. 1.2].
+Let $F_2$ be the moduli space of degree-two polarized K3 surfaces $(X,L)$. The covering involution of $X\to\PP^2$ has ramification divisor $R\in|3L|$. The normalization of the KSBA compactification (@def:ksba-compactification) of pairs $(X,\eps R)$ is a semitoroidal compactification (@def:semitoroidal-compactification) of $F_2$. Its semifan is a coarsening of the Coxeter fan of the hyperbolic lattice (@not:reflection-groups-sign-convention) $N=U\oplus E_8(-1)^2\oplus A_1(-1)$: equivalently, the Coxeter fan refines the ramification semifan [@AET23, Thm. 1.2].
 :::
 
 ::: {.proof}

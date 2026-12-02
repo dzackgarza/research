@@ -14,7 +14,7 @@ Our primary choices of compactifications include the following:
   However, there are infinitely many choices of such data, and it is often unclear which choices (if any) lead to modular compactifications.
   Again in favorable cases, these fans can be described explicitly.
 
-- The semitoroidal compactifications of [@Loo03] which simultaneously generalize both of the above.
+- The semitoroidal compactifications of [@Loo02] which simultaneously generalize both of the above.
   They are similarly specified by a collection of infinite-type "semifans", of which there is not an *a priori* distinguished choice.
   However, the boundary strata can be studied using tools from Hodge theory, Picard-Lefschetz theory, lattice-theoretic techniques, and the rich combinatorial structures of Coxeter groups and integral affine geometry.
 

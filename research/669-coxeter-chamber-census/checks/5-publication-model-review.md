@@ -24,7 +24,7 @@ cones, the empty one included.
 
 ## 2. The primary source, read exactly
 
-**(a) The diagram is the right one.** `alnik6.tex`, `thm3.1.1` + Table 1,
+**(a) The diagram is the right one.** `alnik6.tex`, `thm3.1.1` (printed Theorem 7.1, arXiv v6 p. 50) + Table 1,
 row `N = 10`: `r = 9, a = 9, δ = 1, k = 0, g = 2, l(H) = 0`, figure
 `pics/c-p83-10.eps`. Decoding the EPS (its `Q` draws a segment, `K` draws
 three parallel segments = the thick/double bond, `B` a filled and `U` an
@@ -60,7 +60,7 @@ honest integral lattice, not merely in its real form.
 discharged, not hidden.** AN06, section 3.1 (tex 2958–2990): for elliptic
 type, `W^(2)(S)` has finite index, "since `W^(2)(S) ⊂ W^(2,4)(S) ⊂ O(S)`
 the same is valid for `W^(2,4)(S)`", giving a chamber "of finite volume
-and with a finite number of faces"; `thm3.1.1` places row `N = 10` in that
+and with a finite number of faces"; printed Theorem 7.1 (TeX label `thm3.1.1`) places row `N = 10` in that
 list and states that `W^(2,4)(S) = W(S)` is the *full* reflection group.
 This is what AEGS Definition 5.1 requires.
 
