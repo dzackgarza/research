@@ -1,0 +1,17 @@
+Adjunction: 2*pa(C)-2 = C^2-E.C.
+H-big and H.C=0 imply C^2<0; C != E implies E.C>=0.
+Thus C^2-E.C <= -1.  It is even and >= -2, so it equals -2 and pa(C)=0.
+With E.C=C^2+2, the exact inequalities are -2 <= C^2 < 0.
+Integral rows (C^2,E.C): [(-1, 1), (-2, 0)]
+row (-1, 1) adjunction value -2 pa 0.0
+row (-2, 0) adjunction value -2 pa 0.0
+Two distinct invariant-swapped (-1)-curves meeting at p have intersection a>=1.
+Gram determinant: -(a - 1)*(a + 1) ; 1-a^2<=0, so not negative definite.
+At an isolated fixed smooth point of an involution, the tangent action is -Id.
+Blow-up chart (u,v) -> (u,uv), with exceptional u=0:
+(-u,-uv) in base coordinates lifts to (u,v) -> (-u,v); exceptional v is fixed.
+Riemann--Hurwitz genus(D): 0
+Legendre modulus j(lambda) = 256*(lambda**2 - lambda + 1)**3/(lambda**2*(lambda - 1)**2)
+Coefficient-wall restriction: H1.Gamma=0 implies H0.Gamma=-Xi.Gamma.
+A neighboring null curve has Xi.Gamma>0 and is H0-negative; Gamma=Xi has degree -Xi^2>0.
+These are sign/intersection calculations, not a stable b0 model or a base-change claim.
