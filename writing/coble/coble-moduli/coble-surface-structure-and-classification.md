@@ -157,7 +157,7 @@ For a Coble surface (@def:coble-surface) $X$ the following are equivalent:
 
 ::: {.definition #def:rational-log-enriques title="Rational log Enriques surface of exact global index two" defines="rational log Enriques surface of exact global index $2$"}
 
-A *rational log Enriques surface of exact global index (@def:index) $2$* is a normal projective rational surface $\bar X$ with at worst quotient singularities such that $\OO(-2K_{\bar X}) \cong \OO_{\bar X}$ and $K_{\bar X}$ is not globally Cartier [@DZ99, §6, paragraph before Prop. 6.4]. The word *global* distinguishes this two-torsion condition and exact global canonical index from the local Cartier index; additional Du Val singularities are permitted unless explicitly excluded.
+A *rational log Enriques surface of exact global index (@def:index) $2$* is a normal projective rational surface $\bar X$ with at worst quotient singularities such that $\OO(-2K_{\bar X}) \cong \OO_{\bar X}$ [@DZ99, §6, paragraph before Prop. 6.4]. In the terminology used here, *exact global index two* additionally means that $K_{\bar X}$ is not globally Cartier. The word *global* distinguishes this two-torsion condition and exact global canonical index from the local Cartier index; additional Du Val singularities are permitted unless explicitly excluded.
 :::
 
 ::: {.theorem #thm:coble-log-enriques-resolution title="The log Enriques resolution criterion"}
@@ -205,7 +205,7 @@ so $L$ is nef and big. Also $(X,D/2)$ is klt and $K_X+D/2\sim_{\QQ}0$. Now $M$ i
 $$
 K_X=\pi^*K_Y-\tfrac12D.
 $$
-Every discrepancy is $-1/2>-1$, so $Y$ has klt, hence quotient, surface singularities [@KM98, Prop. 4.18]. At the image of each component of $D$, the nonintegral discrepancy means that $K_Y$ is not Cartier; together with $2K_Y\sim0$, this gives exact global index two. This proves sufficiency in (1) and, in particular, that the global relation $2K_Y\sim0$ is not inferred from the local quotient type alone.
+The Hirzebruch–Jung calculation in (2) identifies the image of a length-$r$ component of $D$ as $\frac1{4r}(1,2r-1)$, and $Y$ is smooth elsewhere; hence $Y$ has quotient surface singularities. At the image of each component of $D$, the nonintegral discrepancy means that $K_Y$ is not Cartier; together with $2K_Y\sim0$, this gives exact global index two. This proves sufficiency in (1) and, in particular, that the global relation $2K_Y\sim0$ is not inferred from the local quotient type alone.
 
 *Necessity and the crepant distinction.* Conversely let $\pi:X\to Y$ be the minimal resolution in (1), with full exceptional set $\{E_i\}$, where $K_X=\pi^*K_Y+\sum b_iE_i$. The matrix $N=(E_i\cdot E_j)$ is negative definite, $E_i^2\le-2$, and $b_i\in\frac12\ZZ$ because $2K_Y$ is Cartier. Klt gives $b_i>-1$, while adjunction gives $K_X\cdot E_i\ge0$, equivalently $Nb\ge0$. If the positive part $b_+$ were nonzero, then
 $$
