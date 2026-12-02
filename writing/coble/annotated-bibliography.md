@@ -258,7 +258,7 @@ Robert Friedman, Francesco Scattone. *Type III degenerations of K3 surfaces* (19
 
 - [§1, PDF p. 15](<file:///home/dzack/Zotero/storage/2C5KR524/Friedman%20and%20Scattone%20-%201986%20-%20Type%20Iii%20Degenerations%20Of%20K3%20Surfaces.pdf#page=15>) — Type-III monodromy: $W_0=\operatorname{im}N^2$, $W_2=\ker N^2$.
 - [Prop. 3.1, PDF p. 25](<file:///home/dzack/Zotero/storage/2C5KR524/Friedman%20and%20Scattone%20-%201986%20-%20Type%20Iii%20Degenerations%20Of%20K3%20Surfaces.pdf#page=25>) — For $h\in L$ with $\psi(h)=1$, proves there is a unique Cartier divisor class $H\in\operatorname{Pic}(X_0)$ inducing $h$.
-- [§5, PDF p. 35](<file:///home/dzack/Zotero/storage/2C5KR524/Friedman%20and%20Scattone%20-%201986%20-%20Type%20Iii%20Degenerations%20Of%20K3%20Surfaces.pdf#page=35>) — Restricts Type III monodromy to the primitive lattice $h^\perp$. Lem. (5.1) tests $N(h)=0$ by $h\in W_2$ and $h\cdot\delta=0$. Lem. (5.2) identifies the filtrations giving mixed Hodge structures with the $\exp(\mathbf C N)$-saturation of the period domain.
+- [Lems. (5.1)–(5.2), PDF pp. 35–36](<file:///home/dzack/Zotero/storage/2C5KR524/Friedman%20and%20Scattone%20-%201986%20-%20Type%20Iii%20Degenerations%20Of%20K3%20Surfaces.pdf#page=35>) — Restricts Type III monodromy to the primitive lattice $h^\perp$. Lem. (5.1) tests $N(h)=0$ by $h\in W_2$ and $h\cdot\delta=0$. Lem. (5.2) identifies the filtrations giving mixed Hodge structures with the $\exp(\mathbf C N)$-saturation of the period domain.
 - Realizes every positive even triple-point count $t$ by a primitive Type III degeneration. For primitive $d$-semistable K3 surfaces with the same $t$, relates the central fibers by a locally trivial deformation and abstract Type I and II modifications. Thm. (0.6).
 
 ## Gar24
