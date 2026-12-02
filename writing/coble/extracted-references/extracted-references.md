@@ -68,8 +68,8 @@ Arthur B. Coble. *The Ten Nodes of the rational Sextic and of the Cayley Symmetr
 
 Arthur Coble. *Algebraic geometry and Theta functions* (1929). [@Cob29] [Source](<file:///home/dzack/Zotero/storage/C3NPGDPZ/%5BCoble%201929%5D%20Algebraic%20Geometry%20and%20Theta%20Functions.pdf>).
 
-- Treats the ten nodes first as a special configuration in the plane on a rational sextic (§52, p. 220), then as a configuration in space on a symmetroid (§53, p. 228).
-- Relates both configurations to the Jacobian of a web of quadrics and follows their associated Cremona transforms. §§54–55, pp. 235 and 250.
+- Counts the projectively distinct sextics obtained from a general ten-nodal rational plane sextic by Cremona transformations (§52, result (5)). For a Cayley symmetroid, projection from one node sends the other nine to the base points of a pencil of plane cubics (§53, cases (c)–(d)).
+- Given two general space cubics and eight of their ten common bisecants, constructs the unique quartic Jacobian through the cubics and these lines. Shows that the parameter pairs of eight nodes determine a rational plane sextic up to projectivity. §55(a)–(b), following the web construction in §54.
 
 ## DK25 {#sec-coble-extracted-dk25}
 

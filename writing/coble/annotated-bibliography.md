@@ -325,7 +325,7 @@ Eduard Looijenga. *Compactifications Defined by Arrangements II: Locally symmetr
 - [§1B, PDF p. 8](<file:///home/dzack/Zotero/storage/BC55UPDX/%5BLooijenga%202002%5D%20Compactifications%20defined%20by%20arrangements%20II%20-%20locally%20symmetric%20varieties%20of%20type%20IV.pdf#page=8>) — The stabilizer of an isotropic plane has a Heisenberg unipotent radical.
 - [End of §3, PDF p. 16](<file:///home/dzack/Zotero/storage/BC55UPDX/%5BLooijenga%202002%5D%20Compactifications%20defined%20by%20arrangements%20II%20-%20locally%20symmetric%20varieties%20of%20type%20IV.pdf#page=16>) — A primitive degree-$2g-2$ vector has orthogonal lattice $E_8(-1)^2\oplus U^2\oplus\langle 2-2g\rangle$.
 - [Prop. 5.11, PDF p. 28](<file:///home/dzack/Zotero/storage/BC55UPDX/%5BLooijenga%202002%5D%20Compactifications%20defined%20by%20arrangements%20II%20-%20locally%20symmetric%20varieties%20of%20type%20IV.pdf#page=28>) — For a reflective arrangement, the closure of $D$ in $Z^{\mathrm{bb}}$ supports an effective Cartier divisor precisely when each chamber $\sigma$ admits a nonzero rational vector $v_\sigma\in\sigma$ off all arrangement hyperplanes, chosen $\Gamma$-equivariantly.
-- [§9, PDF p. 40](<file:///home/dzack/Zotero/storage/BC55UPDX/%5BLooijenga%202002%5D%20Compactifications%20defined%20by%20arrangements%20II%20-%20locally%20symmetric%20varieties%20of%20type%20IV.pdf#page=40>) — Application to moduli of general Enriques surfaces.
+- [Thm. 9.3, PDF p. 42](<file:///home/dzack/Zotero/storage/BC55UPDX/%5BLooijenga%202002%5D%20Compactifications%20defined%20by%20arrangements%20II%20-%20locally%20symmetric%20varieties%20of%20type%20IV.pdf#page=42>) — Identifies the GIT quotient for the Enriques model with the compactified arrangement complement by the refined period map. Pullback identifies its graded ring of invariants with the ring of automorphic forms on the complement.
 - Identifies the refined Enriques period map with an isomorphism from a projective GIT quotient onto the arrangement compactification, together with the corresponding isomorphism of graded rings. Thm. 9.3.
 
 ## Loo85
@@ -362,9 +362,8 @@ V. V. Nikulin. *Integral symmetric Bilinear forms and some of Their applications
 
 Martin C Olsson. *Semistable degenerations and Period spaces for polarized K3 surfaces* (2004). [@Ols04] [Open in Zotero](zotero://select/library/items/B99KVK3J).
 
-- [§2, PDF p. 8](<file:///home/dzack/Zotero/storage/J4UA3DYD/local-write-api-1782469131861-B99KVK3J.pdf#page=8>) — Canonical log structures on semistable schemes.
+- [Thm. 2.5 and Rem. 2.6, PDF p. 9](<file:///home/dzack/Zotero/storage/J4UA3DYD/local-write-api-1782469131861-B99KVK3J.pdf#page=9>) — Represents the functor of semistable log structures on a given family by a log scheme whose underlying map to the base is a finite-type monomorphism. Over an algebraically closed field it is nonempty precisely when the fiber is $d$-semistable.
 - [§4, PDF p. 18](<file:///home/dzack/Zotero/storage/J4UA3DYD/local-write-api-1782469131861-B99KVK3J.pdf#page=18>) — Def. 4.5 and Cor. 4.6 give the log Picard functor and its algebraic-space representability under logarithmic cohomological flatness in dimension zero.
-- Represents the functor of semistable log structures on a given family by a log scheme over its base; over an algebraically closed point, existence is equivalent to $d$-semistability. Thm. 2.5 and Rem. 2.6.
 
 ## PP81
 
@@ -378,7 +377,7 @@ Ulf Persson, Henry Pinkham. *Degeneration of surfaces with trivial canonical bun
 
 Chris Peters, Hans Sterk. *On K3 Double Planes Covering Enriques Surfaces* (2020). [@PS20] [Open in Zotero](zotero://select/library/items/R7C9C75I).
 
-- [§2.2, PDF p. 5](<file:///home/dzack/Zotero/storage/JUN7Z2SD/local-write-api-1781873239211-R7C9C75I.pdf#page=5>) — Involutions on K3 surfaces and on the K3 lattice.
+- [§2.2, PDF p. 6](<file:///home/dzack/Zotero/storage/JUN7Z2SD/local-write-api-1781873239211-R7C9C75I.pdf#page=6>) — Computes the integral involution invariants $(t_+,t_-,t_{\rm sw})$ on the K3 lattice for the Enriques, Nikulin and del Pezzo involutions. The triples are $(0,2,10)$, $(6,0,8)$ and $(0,14,4)$, respectively.
 - [§2.4, PDF p. 7](<file:///home/dzack/Zotero/storage/JUN7Z2SD/local-write-api-1781873239211-R7C9C75I.pdf#page=7>) — A nodal curve on an Enriques surface lifts to two disjoint nodal curves on its K3 cover.
 - [Cor. 3.7, PDF p. 14](<file:///home/dzack/Zotero/storage/JUN7Z2SD/local-write-api-1781873239211-R7C9C75I.pdf#page=14>) — Three surface involutions and their lattice isometries.
 - Lifts the standard Cremona involution to a fixed-point-free involution of the resolved double plane for the invariant sextics in Thm. 1. The resulting nine-parameter family has general member a general nodal Enriques surface.
