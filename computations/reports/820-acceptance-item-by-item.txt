@@ -1,0 +1,46 @@
+research#820 acceptance item-by-item
+Mathematical checkpoint reviewed: 554fc7a40313424be2be153ae35d440481bf4a5e
+Original issue: False cotangent pullback in Coble deformation lemma; logarithmic tangent sequence gives the correct codimension-three calculation
+Original plain-mathematics question: replace the false cotangent pullback with a complete logarithmic-tangent proof of the deformation dimensions and the exact codimension-three local Coble germ, preserving every obligation in the body and its sole comment.
+
+1. Complete proof of the required deformation vanishing/codimension calculation — MET.
+   The invariant identification (p_*Theta_X)^iota = Theta_S(-log C) is proved in local double-cover coordinates. Finite pushforward and exact involution averaging give its cohomology. The resulting exact sequence has dimensions 9 -> 12 -> 3 and gives H^2(S,Theta_S)=0, h^1(S,Theta_S)=12, and the three-dimensional normal obstruction. No use is made of p^*(Omega^1_S tensor K_S) = Omega^1_X.
+
+2. Unobstructed twelve-dimensional Def(S), embedded nine-dimensional pair germ, and codimension-three normal obstruction — MET.
+   Versality plus H^2(Theta_S)=0 gives the smooth 12-dimensional base. The minimal perfect complex E^0 -> E^1 has ranks 1 and 3 with zero central differential. Its derivative is the normal obstruction, surjective by the logarithmic long exact sequence, so its zero scheme Z is smooth of codimension 3. Its tangent is the nine-dimensional logarithmic tangent space, and its normal quotient is H^1(C,N_{C/S}).
+
+3. Scheme-theoretic section-lifting and derived-base-change argument — MET.
+   Stacks 0B91 is used with a proper finitely presented family and an invertible (therefore finitely presented and base-flat) sheaf. The complex has finite free terms, so derived pullback is termwise and its degree-zero kernel is the section-lifting condition. No commutation of the ordinary kernel with base change is assumed. The initial Jacobian obstruction is in H^1(S,L_b) and maps to H^1(C,N_{C/S}).
+
+4. Relative effective Cartier smooth-branch family and open one-boundary conditions — MET.
+   Stacks 062Y gives relative effective Cartier; 01V4 gives pointwise smoothness and universal openness; properness gives closed images. Nonempty smooth proper fibres with h^0(O)=1 are geometrically connected. Stacks 0BDI gives upper semicontinuity and retains h^0(-K)=0. Castelnuovo--Zariski retains rationality and gives the unique smooth connected anti-bicanonical branch.
+
+5. Local one-smooth-boundary germ identified, with converse factorization — MET.
+   On Z the zero-differential section yields the universal divisor. Conversely a based deformation gives M=O(C_T) tensor omega^2 with M_b=O_S and no higher central cohomology, so Rf_*M is invertible in degree zero and O(C_T)=omega^{-2} tensor f^*N. After trivializing N, the classifying map factors through Z. This proves the local identification, not just tangent dimensions.
+
+6. Local germ distinguished from any global Coble moduli assertion — MET.
+   The proposition explicitly restricts itself to the chosen local chart. writing/open-questions.md and writing/coble/open-problems/open-problems.md retain the larger fibrewise essential-image question instead of claiming a global equivalence.
+
+7. Precisely applicable published propositions and Stacks lemmas, with hypotheses checked — MET.
+   CvS equation (2.1) and Proposition 2.2(a)--(b) were read against the actual smooth double cover. Proposition 2.2(b) is restricted to the first-order pair problem; the germ conclusion comes from the explicit construction. Stacks 0B91, 062Y, 01V4, 0BDI and 0D4X were read at their primary pages and each used only in its stated scope.
+
+8. Branch-section sequence and Jacobian target corrected — MET.
+   With i:C -> S, the sequence is 0 -> O_S --c_b--> L_b -> i_*N_{C/S} -> 0. Rationality gives H^1(S,L_b) = H^1(C,N_{C/S}); these are also the obstruction targets used in the Jacobian paragraph.
+
+9. Real/complex period-plane dimensions corrected — MET.
+   Lemma (1) now uses H^{1,1}(X,C)^- = (Pi^perp intersect T_{Co,R})_C, of complex dimension nine, in both statement and proof. The monodromy lattice is unchanged.
+
+10. Independent mathematical review and every confirmed defect repaired — MET.
+    m3's sequence correction is included. m2's citation-scope correction is included. m1's initial derived-base-change diagnosis was rejected for a precise reason and then retracted by m1 itself; its final NO GAP FOUND report checks the full chain. The adverse reports and the retraction of the defective original proof entry remain in research/coble-deformation-germ/checks/3-model.md and m1-rebuttal.md. The final proof-check gate is PROVED.
+
+11. Every affected consumer updated without weakening original acceptance — MET.
+    The lemma is repaired at writing/coble/lattices-and-moduli/moduli-construction/quotient-stack-presentations-and-monodromy.md. A separate proposition proves the local embedded germ. writing/open-questions.md and writing/coble/open-problems/open-problems.md now cite those results while preserving the larger unresolved functor question. The established monodromy lattice and unrelated statements were not altered.
+
+12. Substantial mathematical checkpoints committed to main and exact revision reported — MET.
+    Checkpoint 2ad0b114 was followed by the independently required repair commits 58517e211b and 554fc7a403, all pushed to main. The mathematical proof and independent checks are in research/coble-deformation-germ/proof.md and checks/4-proof.md.
+
+Remaining original mathematical acceptance items: NONE.
+
+Scope boundaries, not residual acceptance items: the larger fibrewise essential-image problem and all separate global Coble moduli questions remain open. They are not claimed as consequences of this local result. No issue comment is being used as a replacement for proof.
+
+Checks not run: no executable test, documentation checker, or render, because this mathematical-prose assignment did not authorize them. Direct arithmetic recomputation and two independent model checks were completed and recorded.
