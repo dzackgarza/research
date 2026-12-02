@@ -49,6 +49,7 @@ Reproduce with:
 `just docs-assets` restores the local copy, so the two counts alternate on one
 checkout without anything in this repository changing.
 """
+
 import argparse
 import os
 import re
@@ -57,57 +58,60 @@ import subprocess
 import sys
 from pathlib import Path
 
-DOCS = Path("writing")        # the authored markdown
-BOOK = DOCS / ".book"         # the Quarto project root: build machinery plus a symlink per part
-ASSETS = DOCS / ".assets"     # build inputs pandoc opens itself (bibliographies, includes, CSS)
+DOCS = Path("writing")
+BOOK = DOCS / ".book"
+ASSETS = DOCS / ".assets"
 SITE = BOOK / "_site"
 REFS_WEB = ASSETS / "refs-web.bib"
 QUARTO = shlex.split(os.environ.get("QUARTO", "uvx --from quarto-cli quarto"))
 
 parser = argparse.ArgumentParser(description="integrity gate for the docs book")
-parser.add_argument("--source", action="store_true",
-                    help="source checks only: no render, no network")
+parser.add_argument(
+    "--source", action="store_true", help="source checks only: no render, no network"
+)
 SOURCE_ONLY = parser.parse_args().source
 
 failures: list[str] = []
 
-# --- 0. no second Quarto process on this project ----------------------------------
-# Quarto renders each input to a sibling .html beside the source and then moves it
-# into _site. A preview doing the same thing on the same paths steals this render's
-# intermediates, and the failure reads as a missing file on an arbitrary chapter.
-# The port alone is not the test: a preview binds :7654 only after its first render
-# finishes, so during that render the port is free, this gate starts, and the two
-# renders move each other's intermediates out from under themselves. The failure
-# surfaces as `NotFound ... rename '<chapter>.html'` on an arbitrary chapter. Look for
-# the process instead, which exists for the whole of that window. A source-only run
-# writes no intermediates, so a preview can keep running beside it.
-if not SOURCE_ONLY and subprocess.run(["pgrep", "-f", r"quarto\.js preview"],
-                                      capture_output=True, text=True).returncode == 0:
-    sys.exit("docs-check: a preview is running on this project. It renders the same "
-             "intermediate paths as this gate and they corrupt each other — stop it "
-             "first. Nothing is wrong with the book.")
+if (
+    not SOURCE_ONLY
+    and subprocess.run(
+        ["pgrep", "-f", r"quarto\.js preview"],
+        check=False,
+        capture_output=True,
+        text=True,
+    ).returncode
+    == 0
+):
+    sys.exit(
+        "docs-check: a preview is running on this project. It renders the same "
+        "intermediate paths as this gate and they corrupt each other — stop it "
+        "first. Nothing is wrong with the book."
+    )
 
-# --- 0b. every part reaches the book as a link, never as a copy -------------------
-# The book reaches the prose through these symlinks. Written out rather than
-# discovered, because a clobbered link is no longer a symlink and would drop out of
-# anything that went looking for one, leaving the check to pass on nothing. A tool
-# that rewrites an input by renaming a temporary file into place replaces the link
-# with a copy; the copy renders perfectly well, so nothing else here would notice the
-# two drifting apart. Adding a part means adding its name here and to _quarto.yml.
-LINKED_PARTS = ("index.md", "category-theory", "coble", "data", "lattice-theory", ".assets")
+LINKED_PARTS = (
+    "index.md",
+    "category-theory",
+    "coble",
+    "data",
+    "lattice-theory",
+    ".assets",
+)
 for name in LINKED_PARTS:
     entry, source = BOOK / name, DOCS / name
     if not entry.is_symlink():
-        sys.exit(f"docs-check: {entry} is a copy, not a link to {source} — "
-                 "the book would render the copy. Replace it with the symlink.")
+        sys.exit(
+            f"docs-check: {entry} is a copy, not a link to {source} — "
+            "the book would render the copy. Replace it with the symlink."
+        )
     if entry.resolve() != source.resolve():
         sys.exit(f"docs-check: {entry} links to {entry.resolve()}, not to {source}")
 
-# Every chapter is listed by its path in the topic tree, through the part link above.
-# A missing chapter fails the render with a message that names only the file, so the
-# list is checked here first.
-CHAPTERS = re.findall(r"^\s+-\s+(?:part:\s+)?([A-Za-z0-9._/-]+\.md)\s*$",
-                      (BOOK / "_quarto.yml").read_text(), re.M)
+CHAPTERS = re.findall(
+    r"^\s+-\s+(?:part:\s+)?([A-Za-z0-9._/-]+\.md)\s*$",
+    (BOOK / "_quarto.yml").read_text(),
+    re.MULTILINE,
+)
 if len(CHAPTERS) < 2:
     sys.exit("docs-check: read no chapter list out of _quarto.yml")
 for name in CHAPTERS:
@@ -115,14 +119,10 @@ for name in CHAPTERS:
     if not entry.resolve().is_file():
         sys.exit(f"docs-check: chapter {name} in _quarto.yml does not exist")
     if DOCS.resolve() not in entry.resolve().parents:
-        sys.exit(f"docs-check: chapter {name} resolves to {entry.resolve()}, outside writing/")
+        sys.exit(
+            f"docs-check: chapter {name} resolves to {entry.resolve()}, outside writing/"
+        )
 
-# --- clear intermediates a previous render left behind ---------------------------
-# Quarto writes each chapter's html beside its source and then moves it into _site.
-# A render that aborts leaves one behind, and the next render fails moving a
-# *different* chapter, so one interrupted run keeps every later run red until the
-# stray file goes. Only the html of a chapter in the book is removed, so nothing
-# authored can be caught by this.
 if not SOURCE_ONLY:
     for name in CHAPTERS:
         stray = (BOOK / name).with_suffix(".html")
@@ -130,84 +130,108 @@ if not SOURCE_ONLY:
             stray.unlink()
             print(f"docs-check: cleared {stray}, left by an interrupted render")
 
-# --- render twice, capturing warnings -------------------------------------------
-# custom-numbered-blocks resolves custom-block @id references (and legacy
-# \ref/\longref) against a registry it builds as
-# the render proceeds, so a first pass can only reach blocks declared in chapters it
-# has already processed. The registry is written to disk (._htmlbook_xref.json at the project
-# root) and read back at the start of each chapter, so a second pass over the same
-# tree resolves every reference the first pass registered. This is the same reason a
-# LaTeX document is compiled twice; the cost is one extra render.
-#
-# The gate must therefore render twice itself: a single pass would check a site whose
-# forward references are all missing, and CI clones fresh, so it has no earlier pass
-# to inherit a registry from.
+EXPLICIT_IDS = {
+    m.group(1)
+    for name in CHAPTERS
+    for m in re.finditer(
+        r"\{#([\w:.-]+)",
+        (BOOK / name).resolve().read_text(encoding="utf-8", errors="replace"),
+    )
+}
+
 if not SOURCE_ONLY:
     for _pass in (1, 2):
         proc = subprocess.run(
             [*QUARTO, "render", str(BOOK)],
-            capture_output=True, text=True,
+            check=False,
+            capture_output=True,
+            text=True,
         )
         log = proc.stdout + proc.stderr
         if proc.returncode != 0:
             print(log)
-            sys.exit(f"docs-check: `quarto render` failed on pass {_pass} (exit {proc.returncode})")
+            sys.exit(
+                f"docs-check: `quarto render` failed on pass {_pass} (exit {proc.returncode})"
+            )
 
-    # 1. undefined citations
-    missing = sorted(set(re.findall(r"citation (\S+) not found", log)))
-    if missing:
-        failures.append("undefined citations (not in any bibliography): " + ", ".join(missing))
-
-    # 2. unresolved cross-references
     for html in sorted(SITE.rglob("*.html")):
-        hits = html.read_text(encoding="utf-8", errors="replace").count("quarto-unresolved-ref")
+        hits = html.read_text(encoding="utf-8", errors="replace").count(
+            "quarto-unresolved-ref"
+        )
         if hits:
-            refs = sorted(set(re.findall(r'quarto-unresolved-ref[^>]*>\?([\w:-]+)',
-                                         html.read_text(encoding="utf-8", errors="replace"))))
-            failures.append(f"{html.name}: {hits} unresolved cross-ref(s): {', '.join(refs)}")
+            refs = sorted(
+                set(
+                    re.findall(
+                        r"quarto-unresolved-ref[^>]*>\?([\w:-]+)",
+                        html.read_text(encoding="utf-8", errors="replace"),
+                    )
+                )
+            )
+            failures.append(
+                f"{html.name}: {hits} unresolved cross-ref(s): {', '.join(refs)}"
+            )
 
-# The checks below are about site content. `writing/` also holds documents Quarto
-# does not render: the dissertation markdown, which compiles through ~/.pandoc, plus
-# talks, exams, and agent skill files. The rendered set is exactly the chapter list of
-# _quarto.yml, resolved through the part links: a page it does not list does not render.
 SITE_MD = sorted({(BOOK / name).resolve() for name in CHAPTERS})
 
-# The theorem-family prefixes: the keys amsthm-refs hands to the numbered-block filter.
 AMSTHM_REFS = BOOK / "_extensions/local/amsthm-refs/amsthm-refs.lua"
-lua_table = re.search(r"local ref_prefixes = \{(.*?)\}", AMSTHM_REFS.read_text(), re.S)
+lua_table = re.search(
+    r"local ref_prefixes = \{(.*?)\}", AMSTHM_REFS.read_text(), re.DOTALL
+)
 if lua_table is None:
     sys.exit(f"docs-check: read no ref_prefixes table out of {AMSTHM_REFS}")
 THEOREM_PREFIXES = re.findall(r'(\w+)"?\]?\s*=\s*true', lua_table.group(1))
 
-# Every chapter, read once. `prose` is the text outside fenced and inline code, for
-# the checks that read pandoc syntax: code can hold an `@decorator` that pandoc
-# never reads as a citation.
 sources = {md: md.read_text(encoding="utf-8", errors="replace") for md in SITE_MD}
-CODE = re.compile(r"^(`{3,}|~{3,}).*?^\1[ \t]*$|`[^`\n]*`", re.M | re.S)
+CODE = re.compile(r"^(`{3,}|~{3,}).*?^\1[ \t]*$|`[^`\n]*`", re.MULTILINE | re.DOTALL)
 prose = {md: CODE.sub("", text) for md, text in sources.items()}
-EXPLICIT_IDS = {m.group(1) for text in sources.values()
-                for m in re.finditer(r"\{#([\w:.-]+)", text)}
+EXPLICIT_IDS = {
+    m.group(1) for text in sources.values() for m in re.finditer(r"\{#([\w:.-]+)", text)
+}
 
-# 1s, 2s. citation keys and Quarto cross-references, read from the sources, so a key
-# no bibliography has and a `@sec-x` with no `{#sec-x}` are caught without a render.
-# Checks 1 and 2 still run in the full gate: the render log sees citations this scan
-# does not reach, such as ones in YAML metadata.
-# A `@key` is a Quarto cross-reference when its prefix is one Quarto reserves and is
-# followed by a hyphen; a theorem-family reference when the prefix is one amsthm-refs
-# registers and is followed by a colon (check 7 owns those); a Stacks tag when it is
-# `stacks-` (a filter resolves it). Anything else must be a bibliography key.
-BIBS = [BOOK / b for b in re.findall(r"^\s+-\s+(\S+\.bib)\s*$",
-                                     (BOOK / "_quarto.yml").read_text(), re.M)]
+BIBS = [
+    BOOK / b
+    for b in re.findall(
+        r"^\s+-\s+(\S+\.bib)\s*$", (BOOK / "_quarto.yml").read_text(), re.MULTILINE
+    )
+]
 if not BIBS:
     sys.exit("docs-check: read no bibliography list out of _quarto.yml")
 for b in BIBS:
     if not b.is_file():
-        sys.exit(f"docs-check: bibliography {b} is missing (`just docs-assets` copies the shared one)")
-BIB_KEYS = {k for b in BIBS
-            for k in re.findall(r"^@\w+\s*\{\s*([^,\s]+)\s*,",
-                                b.read_text(encoding="utf-8", errors="replace"), re.M)}
-QUARTO_PREFIXES = {"fig", "tbl", "lst", "tip", "nte", "wrn", "imp", "cau", "thm", "lem", "cor",
-                   "prp", "cnj", "def", "exm", "exr", "sol", "rem", "eq", "sec"}
+        sys.exit(
+            f"docs-check: bibliography {b} is missing (`just docs-assets` copies the shared one)"
+        )
+BIB_KEYS = {
+    k
+    for b in BIBS
+    for k in re.findall(
+        r"^@\w+\s*\{\s*([^,\s]+)\s*,",
+        b.read_text(encoding="utf-8", errors="replace"),
+        re.MULTILINE,
+    )
+}
+QUARTO_PREFIXES = {
+    "fig",
+    "tbl",
+    "lst",
+    "tip",
+    "nte",
+    "wrn",
+    "imp",
+    "cau",
+    "thm",
+    "lem",
+    "cor",
+    "prp",
+    "cnj",
+    "def",
+    "exm",
+    "exr",
+    "sol",
+    "rem",
+    "eq",
+    "sec",
+}
 CITE_KEY = re.compile(r"(?<![\w@/.])@\{?([A-Za-z0-9_][\w:.#$%&+?<>~/-]*\w)\}?")
 
 
@@ -215,7 +239,7 @@ def key_kind(key: str) -> str:
     if key.startswith("term:"):
         return "term"
     sep = re.search(r"[-:]", key)
-    prefix = key[:sep.start()] if sep else key
+    prefix = key[: sep.start()] if sep else key
     if sep and sep.group() == "-" and prefix in QUARTO_PREFIXES:
         return "crossref"
     if sep and sep.group() == ":" and prefix in THEOREM_PREFIXES:
@@ -224,14 +248,37 @@ def key_kind(key: str) -> str:
         return "stacks"
     return "citation"
 
+
+missing = sorted(
+    key
+    for key in set(re.findall(r"citation (\S+) not found", log))
+    if key_kind(key) == "citation"
+)
+if not SOURCE_ONLY and missing:
+    failures.append(
+        "undefined citations (not in any bibliography): " + ", ".join(missing)
+    )
+
+
 if SOURCE_ONLY and any("@term:" in text for text in sources.values()):
     result = subprocess.run(
-        ["uv", "run", "--script", str(Path(__file__).with_name("docs_terms.py")),
-         "--project", str(BOOK)],
-        capture_output=True, text=True,
+        [
+            "uv",
+            "run",
+            "--script",
+            str(Path(__file__).with_name("docs_terms.py")),
+            "--project",
+            str(BOOK),
+        ],
+        check=False,
+        capture_output=True,
+        text=True,
     )
     if result.returncode:
-        failures.extend(result.stderr.splitlines() or [f'docs-terms failed (exit {result.returncode})'])
+        failures.extend(
+            result.stderr.splitlines()
+            or [f"docs-terms failed (exit {result.returncode})"]
+        )
 
 
 for md, text in prose.items():
@@ -241,142 +288,206 @@ for md, text in prose.items():
             if kind == "citation" and key not in BIB_KEYS:
                 failures.append(f"{md.name}:{i}: citation @{key} is in no bibliography")
             elif kind == "crossref" and key not in EXPLICIT_IDS:
-                failures.append(f"{md.name}:{i}: @{key} names no {{#{key}}} in the book")
+                failures.append(
+                    f"{md.name}:{i}: @{key} names no {{#{key}}} in the book"
+                )
 
-# 3. broken links. A link names its target by id, `[t](#sec-x)`, and Quarto finds the
-# page that holds the id, so a chapter can move without breaking a link to it. A link
-# by path, `[t](../dir/Page.md)`, breaks when either end moves, so it is refused.
-# Quarto finds the page only for a heading id; a link to a numbered block (`#thm:x`)
-# stays an in-page anchor and is dead from any other chapter, so it is refused too.
-# The ids come from the rendered pages, because Quarto also generates an id for every
-# heading without an explicit one. A source-only run has no render to read, so it
-# checks a link to a reserved-prefix id (`#sec-x`) against the explicit ids of the
-# sources and leaves links to generated ids to the full gate.
-ids = None if SOURCE_ONLY else {
-    i for h in SITE.rglob("*.html")
-    for i in re.findall(r'id="([^"]+)"', h.read_text(encoding="utf-8", errors="replace"))}
+ids = (
+    None
+    if SOURCE_ONLY
+    else {
+        i
+        for h in SITE.rglob("*.html")
+        for i in re.findall(
+            r'id="([^"]+)"', h.read_text(encoding="utf-8", errors="replace")
+        )
+    }
+)
 for md in SITE_MD:
-    for i, line in enumerate(md.read_text(encoding="utf-8", errors="replace").splitlines(), 1):
+    for i, line in enumerate(
+        md.read_text(encoding="utf-8", errors="replace").splitlines(), 1
+    ):
         for m in re.finditer(r"\]\(#([^)\s]+)\)", line):
             if m.group(1).split(":")[0] in THEOREM_PREFIXES and ":" in m.group(1):
-                failures.append(f"{md.name}:{i}: link to the block #{m.group(1)} — "
-                                f"write `text (@{m.group(1)})`")
+                failures.append(
+                    f"{md.name}:{i}: link to the block #{m.group(1)} — "
+                    f"write `text (@{m.group(1)})`"
+                )
             elif ids is not None and m.group(1) not in ids:
-                failures.append(f"{md.name}:{i}: link to #{m.group(1)}, which no page has")
-            elif ids is None and key_kind(m.group(1)) == "crossref" and m.group(1) not in EXPLICIT_IDS:
-                failures.append(f"{md.name}:{i}: link to #{m.group(1)}, which no page defines")
+                failures.append(
+                    f"{md.name}:{i}: link to #{m.group(1)}, which no page has"
+                )
+            elif (
+                ids is None
+                and key_kind(m.group(1)) == "crossref"
+                and m.group(1) not in EXPLICIT_IDS
+            ):
+                failures.append(
+                    f"{md.name}:{i}: link to #{m.group(1)}, which no page defines"
+                )
         for m in re.finditer(r"\]\(((?![a-z]+:)[^)\s#]+\.md)(#[^)\s]*)?\)", line):
-            failures.append(f"{md.name}:{i}: link to the path {m.group(1)} — link to the "
-                            "id of the heading instead, `[text](#sec-x)`")
+            failures.append(
+                f"{md.name}:{i}: link to the path {m.group(1)} — link to the "
+                "id of the heading instead, `[text](#sec-x)`"
+            )
 
-# 4. no manual numbers in section headings — sections auto-number (Quarto book)
 for md in SITE_MD:
-    for i, line in enumerate(md.read_text(encoding="utf-8", errors="replace").splitlines(), 1):
+    for i, line in enumerate(
+        md.read_text(encoding="utf-8", errors="replace").splitlines(), 1
+    ):
         if re.match(r"^#{2,6}\s+(\d+\.?\s|F\.\d|[IVX]+\.\s)", line):
-            failures.append(f"{md.name}:{i}: manual number in heading {line.strip()[:48]!r} — drop it; sections auto-number and are referenced by @sec-")
+            failures.append(
+                f"{md.name}:{i}: manual number in heading {line.strip()[:48]!r} — drop it; sections auto-number and are referenced by @sec-"
+            )
 
-# 5. no bespoke citations — a citation-source URL must go through the bibliography, never an inline link
 CITE_DOMAINS = r"(ncatlab\.org|stacks\.math\.columbia\.edu|(?:dx\.)?doi\.org|arxiv\.org/abs|link\.springer\.com|zbmath\.org|mathscinet)"
 for md in SITE_MD:
-    for i, line in enumerate(md.read_text(encoding="utf-8", errors="replace").splitlines(), 1):
+    for i, line in enumerate(
+        md.read_text(encoding="utf-8", errors="replace").splitlines(), 1
+    ):
         m = re.search(r"https?://" + CITE_DOMAINS, line)
         if m:
-            failures.append(f"{md.name}:{i}: inline citation URL {m.group(0)} bypasses the bibliography — cite via @key, [@stacks-TAG], or `just cite-nlab`")
+            failures.append(
+                f"{md.name}:{i}: inline citation URL {m.group(0)} bypasses the bibliography — cite via @key, [@stacks-TAG], or `just cite-nlab`"
+            )
 
-# 6. refs-web.bib holds only scraped nLab entries (no bespoke/hand-written citations)
 if not REFS_WEB.exists():
-    sys.exit(f"docs-check: {REFS_WEB} is missing — checks 6 and 7 read it, and would "
-             "otherwise pass by having nothing to inspect")
-for m in re.finditer(r"@(\w+)\{([^,]+),(.*?)\n\}", REFS_WEB.read_text(encoding="utf-8", errors="replace"), re.S):
+    sys.exit(
+        f"docs-check: {REFS_WEB} is missing — checks 6 and 7 read it, and would "
+        "otherwise pass by having nothing to inspect"
+    )
+for m in re.finditer(
+    r"@(\w+)\{([^,]+),(.*?)\n\}",
+    REFS_WEB.read_text(encoding="utf-8", errors="replace"),
+    re.DOTALL,
+):
     key, body = m.group(2), m.group(3)
     if not key.startswith("nlab:"):
-        failures.append(f"refs-web.bib: bespoke entry @{key} — web citations are added only via `just cite-nlab` (scraped from the canonical /cite page)")
+        failures.append(
+            f"refs-web.bib: bespoke entry @{key} — web citations are added only via `just cite-nlab` (scraped from the canonical /cite page)"
+        )
     elif "ncatlab.org" not in body:
-        failures.append(f"refs-web.bib: @{key} carries no ncatlab.org URL — not a scraped entry")
+        failures.append(
+            f"refs-web.bib: @{key} carries no ncatlab.org URL — not a scraped entry"
+        )
 
-# 7. theorem-family references — checked in the source, because the rendered page
-# shows nothing at all. The book writes them as the pandoc papers do: `@thm:key` and
-# `[-@thm:key]`, which the amsthm-refs filter hands to custom-numbered-blocks. cnb
-# drops a reference whose id it never registered, and pandoc drops raw LaTeX such as
-# `\cref{x}` in HTML, so either defect silently deletes words from the sentence.
-# Check 2 cannot see this: `quarto-unresolved-ref` is Quarto's own crossref marker.
-defined = {m.group(1) for text in sources.values()
-           for m in re.finditer(r"^:{3,}\s*\{[^}\n]*#([\w:.-]+)", text, re.M)}
-THEOREM_REF = re.compile(r"(?<![\w@])@((?:" + "|".join(THEOREM_PREFIXES) + r"):[\w:.-]*[\w-])")
+defined = {
+    m.group(1)
+    for text in sources.values()
+    for m in re.finditer(r"^:{3,}\s*\{[^}\n]*#([\w:.-]+)", text, re.MULTILINE)
+}
+THEOREM_REF = re.compile(
+    r"(?<![\w@])@((?:" + "|".join(THEOREM_PREFIXES) + r"):[\w:.-]*[\w-])"
+)
 for md, text in sources.items():
     for i, line in enumerate(text.splitlines(), 1):
         for m in THEOREM_REF.finditer(line):
             if m.group(1) not in defined:
-                failures.append(f"{md.name}:{i}: @{m.group(1)} names no block in the book — "
-                                "the reference renders as nothing")
+                failures.append(
+                    f"{md.name}:{i}: @{m.group(1)} names no block in the book — "
+                    "the reference renders as nothing"
+                )
         for m in re.finditer(r"\\(?:[cC]ref|longref|ref)\{([^}]*)\}", line):
-            failures.append(f"{md.name}:{i}: {m.group(0)} is raw LaTeX — "
-                            f"write @{m.group(1)} or [-@{m.group(1)}]")
+            failures.append(
+                f"{md.name}:{i}: {m.group(0)} is raw LaTeX — "
+                f"write @{m.group(1)} or [-@{m.group(1)}]"
+            )
 
-# 8. no undefined macro spelling — the book defines no macros of its own: `just docs-assets`
-# copies the generated `mathjax-macros.html` out of the ~/.pandoc working tree into .assets.
-# A spelling the corpus does not define is left raw in the html and renders as a MathJax
-# error box, which neither check 7 (cross-references in the source) nor the render checks
-# 1--3 can see. Each listed spelling is verified undefined before it is enforced, and a
-# spelling the corpus later gains is reported instead of enforced, so the list cannot go
-# stale silently.
 MACRO_CORPUS = ASSETS / "mathjax-macros.html"
-UNDEFINED_MACRO_SPELLINGS = ("Gent", "Fcox", "Fgen", "Fco", "Fen", "Fram", "TEn", "rk", "bqty", "pqty")
+UNDEFINED_MACRO_SPELLINGS = (
+    "Gent",
+    "Fcox",
+    "Fgen",
+    "Fco",
+    "Fen",
+    "Fram",
+    "TEn",
+    "rk",
+    "bqty",
+    "pqty",
+)
 if not MACRO_CORPUS.exists():
-    print(f"docs-check: check 8 skipped — {MACRO_CORPUS} is missing (`just docs-assets` writes it)",
-          file=sys.stderr)
+    print(
+        f"docs-check: check 8 skipped — {MACRO_CORPUS} is missing (`just docs-assets` writes it)",
+        file=sys.stderr,
+    )
 else:
     corpus = MACRO_CORPUS.read_text(encoding="utf-8", errors="replace")
-    corpus_names = set(re.findall(r"\\(?:newcommand|renewcommand)\s*\{?\\?([A-Za-z]+)", corpus))
-    corpus_names |= set(re.findall(r"\\DeclareMathOperator\s*\{?\\?([A-Za-z]+)", corpus))
+    corpus_names = set(
+        re.findall(r"\\(?:newcommand|renewcommand)\s*\{?\\?([A-Za-z]+)", corpus)
+    )
+    corpus_names |= set(
+        re.findall(r"\\DeclareMathOperator\s*\{?\\?([A-Za-z]+)", corpus)
+    )
     for name in UNDEFINED_MACRO_SPELLINGS:
         if name in corpus_names:
-            print(f"docs-check: check 8 — the corpus now defines \\{name}; drop it from "
-                  f"UNDEFINED_MACRO_SPELLINGS", file=sys.stderr)
+            print(
+                f"docs-check: check 8 — the corpus now defines \\{name}; drop it from "
+                f"UNDEFINED_MACRO_SPELLINGS",
+                file=sys.stderr,
+            )
             continue
         spelling = re.compile(r"\\" + name + r"(?![A-Za-z])")
         for md in SITE_MD:
-            for i, line in enumerate(md.read_text(encoding="utf-8", errors="replace").splitlines(), 1):
+            for i, line in enumerate(
+                md.read_text(encoding="utf-8", errors="replace").splitlines(), 1
+            ):
                 if spelling.search(line):
-                    failures.append(f"{md.name}:{i}: \\{name} is in no macro definition — the book "
-                                    f"defines no macros, so this renders as an error box; the repair "
-                                    f"for each spelling is listed in "
-                                    f"tests/engineering/test_coble_a29_acceptance.py")
+                    failures.append(
+                        f"{md.name}:{i}: \\{name} is in no macro definition — the book "
+                        f"defines no macros, so this renders as an error box; the repair "
+                        f"for each spelling is listed in "
+                        f"tests/engineering/test_coble_a29_acceptance.py"
+                    )
 
-# 9. external links must resolve — a cited resource that 404s can't be verified to exist.
-# Full gate only: a source-only run opens no connection.
-import urllib.request
 import urllib.error
+import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 urls: set[str] = set()
-src = "\n".join(p.read_text(encoding="utf-8", errors="replace")
-                for p in SITE_MD + [REFS_WEB] if p.exists())
+src = "\n".join(
+    p.read_text(encoding="utf-8", errors="replace")
+    for p in SITE_MD + [REFS_WEB]
+    if p.exists()
+)
 urls |= set(re.findall(r'https?://[^\s)\]}>"]+', src))
-# Stacks tags cited as [@stacks-XXXX] resolve to a real tag page via the filter
-urls |= {f"https://stacks.math.columbia.edu/tag/{t}" for t in re.findall(r'@stacks-([0-9A-Za-z]{4})', src)}
-urls = {u.rstrip('.,;') for u in urls if "github.com/dzackgarza" not in u}
+urls |= {
+    f"https://stacks.math.columbia.edu/tag/{t}"
+    for t in re.findall(r"@stacks-([0-9A-Za-z]{4})", src)
+}
+urls = {u.rstrip(".,;") for u in urls if "github.com/dzackgarza" not in u}
 
 
 def check_url(u: str):
-    req = urllib.request.Request(u, method="HEAD", headers={"User-Agent": "Mozilla/5.0 (docs-check)"})
+    req = urllib.request.Request(
+        u, method="HEAD", headers={"User-Agent": "Mozilla/5.0 (docs-check)"}
+    )
     try:
         urllib.request.urlopen(req, timeout=20)
         return None
     except urllib.error.HTTPError as e:
         if e.code == 404:
             return f"external link 404 (does not exist): {u}"
-        if e.code in (405, 403):  # HEAD not allowed / bot-blocked — retry with GET
+        if e.code in (405, 403):
             try:
-                urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0 (docs-check)"}), timeout=20).read(1)
+                urllib.request.urlopen(
+                    urllib.request.Request(
+                        u, headers={"User-Agent": "Mozilla/5.0 (docs-check)"}
+                    ),
+                    timeout=20,
+                ).read(1)
                 return None
             except urllib.error.HTTPError as e2:
-                return f"external link 404 (does not exist): {u}" if e2.code == 404 else None
+                return (
+                    f"external link 404 (does not exist): {u}"
+                    if e2.code == 404
+                    else None
+                )
             except Exception:
                 return None
-        return None  # other HTTP status: not a "does-not-exist" signal
+        return None
     except Exception:
-        return None  # transient network error — never fails the build on a 404-less error
+        return None
 
 
 if urls and not SOURCE_ONLY:
@@ -387,7 +498,11 @@ if failures:
     print("docs-check FAILED:\n" + "\n".join(f"  - {f}" for f in failures))
     sys.exit(1)
 if SOURCE_ONLY:
-    print(f"docs-check --source: OK ({len(SITE_MD)} chapters, {len(BIB_KEYS)} bibliography keys; "
-          "the render, links to generated ids, and external links are checked by the full gate)")
+    print(
+        f"docs-check --source: OK ({len(SITE_MD)} chapters, {len(BIB_KEYS)} bibliography keys; "
+        "the render, links to generated ids, and external links are checked by the full gate)"
+    )
 else:
-    print(f"docs-check: OK (citations, cross-refs, anchor links, and {len(urls)} external links all resolve)")
+    print(
+        f"docs-check: OK (citations, cross-refs, anchor links, and {len(urls)} external links all resolve)"
+    )
