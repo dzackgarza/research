@@ -1862,13 +1862,84 @@ The number of components is determined for the Kulikov central fibre, not for a 
 
 Neither @thm:cusp2-no-regular-coble-involution nor @cons:coble-involution produces a model on which $\iota_{\mathrm{Co}}$ is regular: the first is a conditional on a smooth model carrying three curve classes, and the second asserts an isometry of the K3 lattice. In particular the dlt model of [@AEGS25, Remark 4.11] is a dlt model for a birational Enriques involution and is not by itself a regular Coble action, a conductor identification or a stable Coble contraction. That model is @prob:cusp2-equivariant-contraction. The conductor $E/\langle\tau\rangle$ is not the boundary $E$: a quotient by a nonzero $2$-torsion point is a degree-two isogeny, so $j(E/\langle\tau\rangle)$ is in general different from $j(E)$ and must not be conflated with the Baily--Borel modulus that $E$ supplies. On the normalized pair $(Z_0^\nu,D_{Z_0^\nu})$ the class $K+D$ is trivial, because every component has $K=-D_V$; that pair has index $1$. Let $X_0$ be the Kulikov central fibre and $Z_0=X_0/\iota_{\mathrm{En}}$ its [@AEGS25, Proposition 4.8] quotient, with $D$ the total log-double-locus boundary. The nonnormal $Z_0$ is settled by descent, not by [@AEGS25, Proposition 6.1(6)]. The action of [@AEGS25, Proposition 4.8] is fixed-point-free, so $X_0\to Z_0$ is a finite étale double cover, hence étale over the conductor as well; with trivial dualizing sheaf, étale pullback gives $\pi^*\omega_{Z_0}=\omega_{X_0}=\mathcal O_{X_0}$ in the log-double-locus convention for $K+D$. A global two-form is anti-invariant by non-symplecticness, so its square is invariant and descends, and $2(K_{Z_0}+D_{Z_0})$ is trivial. Were $K_{Z_0}+D_{Z_0}$ itself trivial, a nowhere-zero generator would pull back to an invariant nonzero two-form, contradicting anti-invariance. So the class is nontrivial of order $2$: the nonnormal index is $2$, by descent at the conductor. This proves index $2$ for that half-divisor quotient and index $1$ for the normalized local pairs, and it is not transferred to a retained KSBA object before the contraction comparison.
 
-::: {.remark #rmk:cusp2-245-three-objects title="Three objects at 245 and where the comparison stops"}
+::: {.remark #rmk:cusp2-245-three-objects title="Three objects at 245"}
 Three objects have to be kept apart here.
 (i) The *Kulikov half-divisor central fibre* $X_0=V_1\cup_E V_2$ of @prop:cusp2-245-typeii-model: one elliptic double curve, the flip of [@AEGS25, Proposition 4.8], and the nontrivial $2$-torsion translation $\tau\in E[2]$.
-(ii) Its *nonnormal Enriques quotient* $Z_0=X_0/\iota_{\mathrm{En}}$, with normalization $V$ self-glued along $E$ by $\tau$, slc fibres, $K_{Z_0}+D_{Z_0}$ of order $2$ by the descent above, and conductor $D_{Z_0}=E/\langle\tau\rangle$. [@AEGS25, Proposition 4.8] states for it that $K_Z+\epsilon R_Z$ is relatively big and nef over $C$ and that $R_Z$ contains no log canonical centre, which is what a stable limit needs apart from ampleness; the $\tau$ action is fixed-point-free and no invariance of $j$ under the quotient by $\tau$ is claimed.
-(iii) The *retained stable component*, which is by [@AEGS25, Corollary 4.9] the image of (ii) under $\operatorname{Proj}_C\bigoplus_{n\ge0}H^0(\mathcal Z,nR_{\mathcal Z})$.
-The comparison (ii)$\to$(iii) is *not* made here. [@AEGS25, Corollary 4.9] computes the stable limit as the relative $\operatorname{Proj}_C\bigoplus_{n\ge0}H^0(\mathcal Z,nR_{\mathcal Z})$; identifying its central fibre with $Z_0$ or with a contraction of it needs two statements, neither of which is available at $245$. (a) The $R_{Z_0}$-degree computation: which curves $C\subset Z_0$ satisfy $R_{Z_0}\cdot C=0$ and are therefore contracted. The sources give this only componentwise, as $R_i\cdot C=0$ criteria, and it needs effective geometric curve data on the divisor model; a root label, a fan count or a $b_2$ argument does not decide it. (b) The total-to-central comparison: that the relative Proj restricts, or satisfies base change, to the section ring of the central fibre. The divisor $R_{Z_0}$ itself has no construction here. [@AEGS25, Proposition 6.1] and §6.1 identify it as $\tfrac12\rho^*(B_W)$ only under their one-surface, commuting $(\iota_{\mathrm{dP}},\iota_{\mathrm{En}})$ hypotheses, which the double rectangle at $245$ does not satisfy, so neither a finite $\rho$ nor a pullback divisor on the nonnormal quotient is supplied; no ample $R_{Z_0}$ and no absence of degree-zero curves is asserted. Until (a) and (b) are settled no retained Enriques component may be named, and $Z_0$ is not named as one: [@AEGS25, §7.2] identifies retained K3 component *types* only, and the index-two single-rectangle case of [@AEGS25, Lemma 6.5(3)] does not transfer to the double rectangle. The label $\widetilde D''_{10}$, the index of any retained component, its boundary, involution and conductor, and the Enriques Baily--Borel modulus through [@AEGS25, Theorem 5.9] are all open; the conductor $E/\langle\tau\rangle$ of the local quotient stays a separate elliptic curve from the K3 boundary $E$. Until that computation is done no retained Enriques component may be named: [@AEGS25, §7.2] identifies retained K3 component *types* only, and the index-two single-rectangle case of [@AEGS25, Lemma 6.5(3)] does not transfer to the double rectangle. In particular the label $\widetilde D''_{10}$, the index of the retained component, its conductor and the Enriques Baily--Borel modulus through [@AEGS25, Theorem 5.9] are all left open, and the conductor $E/\langle\tau\rangle$ stays a separate elliptic curve from the K3 boundary $E$.
+(ii) Its *nonnormal Enriques quotient* $Z_0=X_0/\iota_{\mathrm{En}}$, with normalization $V$ self-glued along $E$ by $\tau$, slc fibres, $K_{Z_0}+D_{Z_0}$ of order $2$ by the descent above, and conductor $D_{Z_0}=E/\langle\tau\rangle$. [@AEGS25, Proposition 4.8] states for it that $K_Z+\epsilon R_Z$ is relatively big and nef over $C$ and that $R_Z$ contains no log canonical centre.
+(iii) The *retained stable output* of [@AEGS25, Corollary 4.9], namely the central fibre of $\operatorname{Proj}_C\bigoplus_{n\ge0}H^0(\mathcal Z,nR_{\mathcal Z})$.
+The next two propositions compare (ii) and (iii) without using [@AEGS25, Proposition 6.1], whose one-surface hypotheses are false for this double rectangle.
 :::
+
+::: {.proposition #prop:cusp2-245-central-section-ring title="The central section ring at 245"}
+Let $A=\mathcal O_{C,0}$, and let $(\mathcal Z,\mathcal R_{\mathcal Z})$ be the half-divisor model above, after shrinking $C$ if necessary.
+Put $Z=Z_0$, let $p:V\to Z$ be its normalization, and let $\mathcal L=\mathcal O_{\mathcal Z}(r\mathcal R_{\mathcal Z})$ and $L=\mathcal O_Z(rR_{Z_0})$ for a positive Cartier multiple $r$.
+Write $H=p^*L$ and denote the conductor by $D=E/\langle\tau\rangle$.
+Then:
+1. $H^i(Z,L^{\otimes m})=0$ for every $i>0$ and $m>0$;
+2. if $t$ is a uniformizer of $A$, restriction gives a graded isomorphism
+   \[
+   \left(\bigoplus_{m\ge0}H^0(\mathcal Z,\mathcal L^{\otimes m})\right)\otimes_A A/(t)
+   \xrightarrow{\sim}
+   \bigoplus_{m\ge0}H^0(Z,L^{\otimes m});
+   \]
+   consequently the central fibre of the output of [@AEGS25, Corollary 4.9] is $\operatorname{Proj}\bigoplus_{m\ge0}H^0(Z,L^{\otimes m})$;
+3. $L$ is semiample and $\deg(L|_D)=H\cdot E/2>0$.
+::::
+
+::: {.proof}
+- **<1>1.** The normalization pair is $(V,E)$ with $K_V+E\sim0$, so $(Z,0)$ is slc and its slc strata are $Z$ and $D$.
+  The componentwise statement of [@AEGS25, Corollary 4.9] gives $H$ nef and big.
+  Also $E$ is nef because $E^2=0$ and it meets every other integral curve nonnegatively.
+  Since $E$ is numerically nonzero, Hodge index gives $H\cdot E>0$: otherwise $E$ would be a nonzero isotropic class in the negative-definite space $H^\perp$.
+  Since $K_Z$ is numerically trivial, $mL-K_Z$ is nef and is big on $Z$ and positive on $D$ for every $m>0$.
+  Fujino's vanishing theorem for an slc pair therefore gives the first assertion [@Fuj14, Theorem 1.10].
+  The degree-two finite-étale cover $E\to D$ also gives $H\cdot E=2\deg(L|_D)$.
+- **<1>2.** For $m>0$, flatness gives the exact sequence
+  \[
+  0\to\mathcal L^{\otimes m}\xrightarrow{t}\mathcal L^{\otimes m}\to L^{\otimes m}\to0.
+  \]
+  By <1>1, multiplication by $t$ is surjective on the finite $A$-module $H^1(\mathcal Z,\mathcal L^{\otimes m})$.
+  Nakayama makes this module zero and yields the required restriction isomorphism in degree $m$.
+  In degree zero both sides are $A$ and $A/(t)$: the source has no nilpotents and has connected proper generic fibre, while $Z$ is connected and projective.
+  Multiplication is preserved.
+  Taking a Veronese does not change relative Proj, and relative Proj commutes with this base change, proving the second assertion.
+- **<1>3.** The same nef-and-log-big calculation, now with Cartier divisor $L$ and real coefficient $a=1$, satisfies Fujino's basepoint-free hypothesis, so $L$ is semiample [@Fuj14, Theorem 1.16].
+  The positivity in <1>1 proves the conductor assertion.
+- **<1>4.** Q.E.D. [<1>1 gives vanishing and conductor positivity, <1>2 gives the total-to-central comparison, and <1>3 gives semiampleness.]
+::::
+
+::: {.proposition #prop:cusp2-245-null-curve-alternatives title="The possible null curves on the normalization at 245"}
+With $V,E,H$ as in @prop:cusp2-245-central-section-ring, every integral curve $C\subset V$ with $H\cdot C=0$ is one of the following:
+1. a smooth rational curve with $C^2=-1$ and $E\cdot C=1$;
+2. a smooth rational curve with $C^2=-2$ and $E\cdot C=0$.
+The elliptic curve $E$ is not null, and the full intersection matrix of the null curves is negative definite.
+Their images are precisely the curves that the central Proj can contract on $Z$.
+::::
+
+::: {.proof}
+- **<1>1.** Hodge index gives $C^2<0$, while nefness of $E$ gives $E\cdot C\ge0$.
+  Adjunction with $K_V=-E$ reads $C^2-E\cdot C=2p_a(C)-2$.
+  The left side is at most $-1$ and the right side is at least $-2$, so $p_a(C)=0$ and the two displayed integer solutions are the only possibilities.
+  An integral curve of arithmetic genus zero is a smooth rational curve.
+- **<1>2.** The conductor-positivity calculation of @prop:cusp2-245-central-section-ring shows that $E$ is not null.
+  Any numerical combination of distinct null curves lies in $H^\perp$, which is negative definite by Hodge index.
+  Semiampleness from @prop:cusp2-245-central-section-ring makes the central section-ring map a contraction exactly of their images.
+- **<1>3.** Q.E.D. [<1>1 classifies the null curves and <1>2 identifies the contraction locus.]
+::::
+
+::: {.problem #prob:cusp2-245-effective-null-configuration title="Required effective-curve datum at 245"}
+For the actual end pair $(V,E)$ and $H=p^*(rR_{Z_0})$, give an effective divisor $D\in|mH|$ whose irreducible decomposition contains every $H$-null curve, together with the degrees $H\cdot C$ and the full intersection matrix, including intersections with $E$.
+Equivalently, determine the complete set
+\[
+\mathcal N_H=\{C\subset V:\ H\cdot C=0\}
+\]
+and its intersection matrix.
+This is the remaining local input: @prop:cusp2-245-central-section-ring identifies the central relative Proj, and the requested matrix determines which components of the configuration are contracted and what their images are.
+It also determines whether the normalized contraction is an isomorphism, a nontrivial ADE contraction, or a contraction changing $K^2$: if $\mathcal N_H=\varnothing$, the first holds; if every null curve is of type (2), $K^2$ remains zero; if a null curve of type (1) occurs, every smooth blowdown factorization raises $K^2$, so $K^2>0$.
+Consequently this datum is essential to identify the retained normalized component, its boundary and induced self-gluing, the induced involution and the log-canonical index.
+The present sources determine none of those retained objects, and neither $\widetilde D''_{10}$ nor an Enriques Baily--Borel modulus may be assigned.
+The direct Coble construction remains separate at @prob:cusp2-equivariant-contraction.
+::::
 
 ::: {.proposition #prop:cusp2-typeii-coble-root title="The Coble root at the null point is the hyperbolic-plane root $\alpha_{10}$"}
 At the null point of @prop:cusp2-root-wall-stable-type the class $\alpha_{10}$ is a $(-2)$-vector of $\overline T_{\mathrm{En}}$ and a root of a hyperbolic plane. Let $v$ be the left side of the printed relation of [@AEGS25, (3.3)] and $K$ the right side minus the left side, so that $K$ generates the kernel of the Gram matrix of [@AEGS25, Figure 5]. Then
