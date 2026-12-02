@@ -35,3 +35,18 @@ The initial argument replaced a fixed-node family by the smoothing A1 model and 
 The divisor W_D is the specialization of the degree-two deck transformation's actual ramification marking, not a freely chosen subsidiary branch divisor. Its complete pullback has each D_i exactly once and satisfies What=K+2h, square 7, and What+C/2=2h, square 8. Central positivity is proved separately by the curve-class computation, not inferred from nullity or merely from square 7. Relative log-ring base change uses the actual normalized family and positive log-class hypothesis, not just coarse separatedness or normality of a central fibre.
 
 The normalized graph statement is restricted to finiteness of the specified resolved-point fibre, with the normalized universal-marked-family construction and base-changing (-4)-contraction. It does not assert a global morphism, unibranching, one-point fibres, Type II/III finiteness, opposite-projection finiteness, or completion of A7.
+
+## Opposite projection on the extra-node specimen
+
+The forward result `thm:coble-extra-node-normalized-limits` concerns the first projection $\pi_0$. The added `prop:extra-node-reverse-finite-fibre` concerns $\pi_1$ on the same graph, so it is not a re-use of the earlier fibre statement.
+
+The contracted model has exactly one $1/4(1,1)$ point among its singularities (the others are $A_1$).
+Resolving that point recovers the normalized resolved surface. Its marking is recovered by the full Cartier formula
+\[
+\mu_C^*\bar W=W_D+C/2,\qquad W_D=\mu_C^*\bar W-C/2.
+\]
+The Wahl discrepancy is $-1/2$, and $K_{F_0}+C/2=0$, so torsion-free Pic recovers $h=(W_D+C/2)/2$. This
+identifies a unique normalized resolved class. Every normalized graph point over the contracted point
+comes from an actual generic-$U$ stable degeneration through the normalized marked stack; its resolved
+class is therefore that same class. Normalization fibres are finite, hence $\pi_1^{-1}(z)$ is finite.
+No unibranching is asserted. No new programor numerical search was used.

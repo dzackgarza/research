@@ -973,6 +973,36 @@ The exact scripts and output are `computations/reports/coble_650-fixed-pencil-fi
 :::
 
 
+::: {.proposition #prop:extra-node-reverse-finite-fibre title="The reverse normalized fibre of the extra-node model is also finite"}
+Use $F_{\rm con}=(Z_c,\varepsilon\bar W)$ from @thm:coble-extra-node-normalized-limits, with its actual normalized coarse class. Let $z\in Y_{\rm con}$ be the point it determines and let $\pi_1:\Gamma^\nu\to Y_{\rm con}$ be the projection to the contracted compactification. Then $\pi_1^{-1}(z)$ is finite.
+:::
+
+::: {.proof}
+Resolve exactly the unique $1/4(1,1)$ point of $Z_c$; the other four singular points have the distinct
+$A_1$ type. The resolution is unique, with a single $(-4)$-curve $C$, and recovers $F_0$. Take the
+ramification marking pulled back from the contracted model rather than merely its strict pushforward:
+$$\mu_C^*\bar W=W_D+\frac12C,$$
+where $W_D$ is the flat specialization of the resolved marking. Thus $W_D=\mu_C^*\bar W-C/2$, and the
+coefficient $1/2$ is the actual Wahl discrepancy, not a free parameter. With $K_{F_0}+C/2=0$, the marked
+pair also recovers $h=(W_D+C/2)/2$; torsion-freeness of the Picard group on this rational surface makes that
+class unique. Consequently there is exactly one normalized resolved coarse-pair class $F_{\rm res}$ up to isomorphism.
+
+Now use the actual normalized marked family and its endpoint reductions as in the proof of
+@thm:coble-extra-node-normalized-limits. Any normalized graph point above $z$ has a genuine generic-$U$
+stable degeneration obtained from the moduli stack, whose contracted coarse class is $F_{\rm con}$.
+Resolving its unique $1/4(1,1)$ point and pulling back its measured ramification as above recovers the
+same $F_{\rm res}$. Separatedness of the stable-pair moduli identifies its resolved coarse class with
+that fixed class. Hence every such graph point maps to a single coarse resolved class.
+
+The normalization of $Y_{\rm res}$ over the reduced coarse closure has finite fibres over that class,
+and the graph normalization has finite fibres as well. This proves finiteness of $\pi_1^{-1}(z)$.
+It does not claim a unique branch, does not infer unibranching from having a normal central surface,
+and does not identify the two compactifications. The curve-selection problem for the opposite
+projection is answered here by the intrinsic minimal resolution, not by republishing the same pair
+or by a fan label.
+:::
+
+
 This specimen gives a genuine normalized stable-limit input, explicit component/log-dualizing calculations,
 and a finite normalized graph fibre. The proposed unavoidable $F_0\cup C$ decomposition is false for the actual
 fixed-node pencil used here: Section 2 constructs a different, explicit normal central quotient, Section 3
@@ -992,7 +1022,7 @@ Research: [research#650](https://github.com/dzackgarza/research/issues/650), [re
 
 The conditional two-$A_7$ contraction and its root-action obstruction are established in @prop:cusp2-two-a7-cover-model and @rmk:cusp2-two-a7-action-obstruction. The finite reduced-conductor gluing result @prop:coble-reduced-curve-gluing-rigidity, positive-degree four-point transfer @prop:coble-typeii-stable-four-point-conductor, and resolved-constant Type II modulus result @prop:coble-fixed-j-resolved-constant-family further constrain possible fibres. Use these as proved inputs with their stated hypotheses. They do not supply the prescribed effective-root realization and regular action, the normalized component variation inside a fixed Type II $(J,j)$ stratum, the zero-degree or wholly Type III pushouts, or either global graph projection. Those constructions remain part of this full boundary comparison.
 
-@thm:coble-extra-node-normalized-limits gives an actual fixed-node normalized stable family and proves relative-Proj base change, with a finite normalized fibre over its endpoint. It does not claim unibranching, a unique branch, or a global isomorphism. Its normalized model and relative contractions are supplied by explicit equations, not by a fan label.
+@thm:coble-extra-node-normalized-limits gives an actual fixed-node normalized stable family and proves relative-Proj base change, with a finite normalized fibre over its endpoint. The reverse direction @prop:extra-node-reverse-finite-fibre uses the unique $1/4(1,1)$ point to recover the normalized resolved limit intrinsically. Both normalized projections therefore have finite fibres over their respective endpoints of this specimen. Neither result claims unibranching, a unique branch, or a global isomorphism. The normalized model and relative contractions are supplied by explicit equations, not by a fan label.
 
 Determine the fibres and exceptional loci of both reductions $\phi_i$ and of both normalized-graph projections $\pi_i$. By @prop:coble-normalized-graph-fibre-criterion, determine whether one of $\phi_0,\phi_1$ factors through the other, or construct an integral curve in a fibre of one reduction which the other reduction does not contract. At the trait level this asks for actual traits with equal normalized resolved limits and unequal normalized contracted limits, or vice versa. Construct the relevant components, conductors and gluing involutions using the integral-affine, Kulikov and dlt models, and identify their two stable contractions with the relative log canonical models of @thm:coble-two-pair-arcwise-models. The traitwise section-ring identity compares these constructed models; arithmetic cone labels alone do not determine their fibres. Equalities of normalized coarse-closure points are required; normalization of a special fibre alone does not determine these maps.
 
