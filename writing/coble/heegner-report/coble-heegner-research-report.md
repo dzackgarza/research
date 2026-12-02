@@ -1830,7 +1830,7 @@ whose root coordinates are $\ell$. The point is a Type II ray of the cusp-$2$ Co
 :::
 
 ::: {.proposition #prop:cusp2-typeii-normalization title="The normalized Type II boundary at the null point"}
-At the null point $\ell_{10}=0$, the normalized K3 stable component is the retained $\widetilde D_{16}$ component, namely the 1-cusp $245$ of AEGS Figure 9. Its normalized Enriques component is of index-two anticanonical type ${}_2\widetilde B_8$, with del Pezzo quotient $\widetilde D_{10}''$.
+At the null point $\ell_{10}=0$, the normalized K3 stable component is the retained $\widetilde D_{16}$ component, namely the 1-cusp $245$ of AEGS Figure 9. Its normalized Enriques component is of index-two anticanonical type ${}_2\widetilde B_8$. In the notation of [@AEGS25, §6.5], under which $\alpha:2={}_2\beta\subset\gamma$ records the type $\alpha$ of $X\to Y$, the type ${}_2\beta$ of the index-two cover $Z\to W$ and the type $\gamma$ of the index-one cover $Z'\to W$, the third entry $\widetilde D_{10}''$ is the type of $Z'$ and not a del Pezzo quotient: the del Pezzo quotient of $X$ is $Y=X/\iota_{\mathrm{dP}}$, a different surface.
 The elliptic anticanonical boundary $E$ of the $\widetilde D_{16}$ component supplies $j(E)$. At 245, the Enriques involution flips the Type II segment and acts on every preserved double curve by nontrivial $2$-torsion translation. The normalized Baily--Borel boundary therefore recovers $j(E)$, without introducing a quotient of $E$ by negation or four distinguished $A_1$ points.
 No global self-gluing, segment length, or direct Coble marking follows.
 :::
