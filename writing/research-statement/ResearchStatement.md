@@ -8,7 +8,7 @@ abstract: "The search for geometrically meaningful compactifications of moduli s
 My research is in algebraic geometry, particularly in explicit combinatorial techniques for compactifying moduli spaces of algebraic surfaces over \( {\mathbf{C}} \) and classifying their boundaries.
 For a given moduli space, there are often many choices of compactifications, leading to a need to study comparisons between them and their relative advantages and disadvantages.
 In particular, a natural question to ask is whether or not the boundaries have geometric and modular meanings, exhibited as degenerating limits of smooth surfaces.
-Toward this end, we turn to the **stable pair compactifications** of [@KS88; @Ale96; @Kol23].
+Toward this end, we turn to the **stable pair compactifications** of [@KS88; @Ale96; @Kol23a].
 
 The KSBA compactification generalizes the Deligne-Mumford compactification \( \overline{{ \mathcal{M}_{g, n} }} \) [@DM69] of \( { \mathcal{M}_{g, n} } \), the moduli space of genus \( g \) curves with \( n \) marked points, to higher-dimensional varieties.
 By [@MFK94; @Nam76; @AN99; @Ale02], a similarly modular compactification \( \overline{{\Ag}} \) of the moduli space \( {\Ag} \) of principally polarized abelian varieties via stable pairs exists.
@@ -37,7 +37,7 @@ Our primary choices of compactifications include the following:
   However, there are infinitely many choices of such data, and it is often unclear which choices (if any) lead to modular compactifications.
   Again in favorable cases, these fans can be described explicitly.
 
-- The semitoroidal compactifications of [@Loo03] which simultaneously generalize both of the above.
+- The semitoroidal compactifications of [@Loo02] which simultaneously generalize both of the above.
   They are similarly specified by a collection of infinite-type "semifans", of which there is not an *a priori* distinguished choice.
   However, the boundary strata can be studied using tools from Hodge theory, Picard-Lefschetz theory, lattice-theoretic techniques, and the rich combinatorial structures of Coxeter groups and integral affine geometry.
 
@@ -108,16 +108,19 @@ I construct the period domain
 \[
 \fco \definedas D_{T_\Co}/{\Orth}(T_\Co),\qquad D_{T_\Co} \iscontainedin \left\{{ [\sigma] \in {\mathbf{P}}\qty{T_{\Co}\otimes_{{\mathbf{Z}}} {\mathbf{C}}} {~\mathrel{\Big\vert}~}\sigma^2 = 0,\, \sigma\overline{\sigma }>0 }\right\}
 ,\]
-which is birational to the moduli space of Coble surfaces with \( n=1 \) boundary component constructed as a GIT quotient \( ({\PP}^2)^{10}{ \mathbin{/\mkern-6mu/}}\PGL_3 \). The moduli space \( \fco \) is an arithmetic quotient of a Hermitian symmetric domain of Type IV, and thus admits semitoroidal compactifications, including the canonically defined Baily-Borel compactification \( \overline{ F_{\Co} }^{\operatorname{BB}} \).
+which is birational to the moduli space of Coble surfaces with \(n=1\) boundary component. Plane models instead give the nine-dimensional locus of ten-point configurations arising as the nodes of an integral rational plane sextic, modulo \(\PGL_3\); this is a proper sublocus of the twelve-dimensional unrestricted quotient \((\PP^2)^{10}//\PGL_3\). Forgetting the plane model is a separate generically finite map, of degree \(12{,}951{,}552\) for the unlabelled generic plane model by the plane-model stabilizer calculation, and is not a birational presentation of \(\fco\). See the plane-model distinction in [the Coble moduli construction](../coble/lattices-and-moduli/moduli-construction.md) and [the degree and stabilizer calculation](../coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group.md). The moduli space \( \fco \) is an arithmetic quotient of a Hermitian symmetric domain of Type IV, and thus admits semitoroidal compactifications, including the canonically defined Baily-Borel compactification \( \overline{ F_{\Co} }^{\operatorname{BB}} \).
 :::
 
 ::: {.remark #rmk:researchstatement-2}
-In my current single-author project, I have studied the boundary \( \del \overline{ F_{\Co} }^{\operatorname{BB}} \) of the Baily-Borel compactification of the moduli space of Coble surfaces and constructed an embedding \( \fco\hookrightarrow F_{\En} \) into the moduli space of unpolarized Enriques surfaces.
-Furthermore, I extend this to a morphism
+In my current single-author project, I have studied the boundary \( \del \overline{ F_{\Co} }^{\operatorname{BB}} \) of the Baily--Borel compactification of the Coble arithmetic period quotient. The orthogonal inclusion \(T_{\Co}=\delta^\perp\subset T_{\En}\), for \(\delta^2=-2\), induces a morphism to the ambient unpolarized Enriques arithmetic quotient
 \[
-\eta: \overline{ F_{\Co} }^{\operatorname{BB}} \to \overline{ F_{\En} }^{\operatorname{BB}}
+F^K_{\En}:=\bD(T_{\En})/\Orth(T_{\En}).
 \]
-on their Baily-Borel compactifications.
+Its image is the \((-2)\)-Heegner divisor. The smooth Enriques moduli space is the complement \((\bD(T_{\En})\setminus\mathcal H_{-2})/\Orth(T_{\En})\), so this is not a morphism to that smooth-surface moduli space [@DK13, §3] (@prop:enriques-nodal-coble-heegner). The group restriction is \(R_{\Gamma^K_{\En}}=\Orth(T_{\Co})\) by @prop:gamma-co-images(2); on connected domains use the positive-component subgroups. The induced finite arithmetic morphism extends to
+\[
+\eta:\overline{F_{\Co}}^{\operatorname{BB}}\longrightarrow\overline{F^K_{\En}}^{\operatorname{BB}}
+\]
+by @cons:coble-embedding-extensions and the minimal-extension argument in @thm:coble-semitoroidal-normalized-closure. This specifies the arithmetic target without asserting that the Heegner image is embedded or normal before normalization.
 To determine the stratification of \( \overline{ F_{\Co} }^{\operatorname{BB}} \), I apply the *mirror moves* of [@AE22], which are encoded in @fig:mirror-moves-coble-simplified-tikz.
 
 :::
@@ -148,8 +151,11 @@ Dotted arrows indicate the boundary correspondence under $\eta$.
 
 
 ::: {.remark #rmk:researchstatement-3}
-I have extended \( \eta \) to a morphism \( \tilde \eta: \overline{  F_{\Co} }^{\operatorname{BB}} \to \overline{  F_{(2,2,0)}  }^{\operatorname{BB}} \), a moduli space of quartic hyperelliptic K3 surfaces used in [@AEGS25].
-I determined that under \( \tilde \eta \) the Coble cusps map to the \( 0 \)-cusp whose boundary lattice is \( U\oplus E_8^2 \), of invariants \( (18, 0, 0)_1 \), in @fig:220-cusps-diagram [@lem:cusp-map-dP].
+For the degree-two Coble arithmetic quotient \(F_{\Co,2}\), the root-stabilizer inclusion and the degree-two Enriques-to-del-Pezzo map give
+\[
+\tilde\eta:\overline{F_{\Co,2}}^{\operatorname{BB}}\longrightarrow\overline{F_{(2,2,0)}}^{\operatorname{BB}},
+\]
+with the component-preserving groups of @def:gamma-co-groups and [prop:500-nikulin-theory-4](https://github.com/dzackgarza/research/blob/main/writing/dissertation/sections/1-part-combinatorial/2-chapter-lattice-theory/500-nikulin-theory.md#prop:500-nikulin-theory-4). The latter proposition proves that the intermediate extension image is exactly the degree-two Enriques group, not the full unpolarized group. Thus this arrow belongs to the degree-two cover of the unpolarized Coble period quotient, rather than being an extension from all of \(F_{\Co}\). Its target is the ambient arithmetic compactification used in [@AEGS25], whose geometric K3 locus has its own period exclusions. Of its four zero-dimensional Coble cusps, the one over Sterk’s cusp $2$ maps to the cusp with boundary lattice $U\oplus E_8^2=(18,0,0)_1$, while those over cusps $3,4,5$ map to the $(18,2,0)_1$ cusp (@thm:coble-k3-cusp-target-images). The failure of this assignment to descend to the unpolarized quotient is proved in @prop:unpolarized-coble-k3-cusp-nondescend, and @prop:coble-k3-cusp-descent-group identifies the largest allowed arithmetic group.
 Using our previous work in [@AEGS25], I am working on a correspondence between \( \fco \) and \( F_{\En, 2} \) in order to construct KSBA degenerations.
 The cusp diagram for \( F_{\En, 2} \) was first given by [@Ste91], and I have computed the diagram over it: for the lattice group \( R_{\gent} = \bar\rho^{-1}(P) \) there are four 0-cusps of \( D(T_{\Co})/R_{\gent} \), one over each of Sterk's cusps 2, 3, 4 and 5, so that a Coble \( 0 \)-cusp does not sit over a single one of Sterk's cusps, seven 1-cusps in all, none over the four types containing cusp 1 and respectively one, one, two, one and two over his 1-cusp types \( \{2,4,5\} \), \( \{4,5\} \), \( \{3,5\} \), \( \{3,4\} \), \( \{5,5\} \), with thirteen incidence edges and incidence \( 0_k \rightsquigarrow T \) exactly when \( k \in T \) [@thm:cusp-diagram-tco]; these are first arithmetic counts for \( R_{\gent} \), which is not itself the actual degree-two monodromy group. By @thm:gamma-co-is-the-stack-monodromy the universal monodromy groups of the unpolarized and classical degree-two cover stacks (@def:gamma-co-groups(1), @def:gamma-co-groups(5)) are \( \Gamma_{\Co}=\Orth^+(T_{\Co}) \) and \( \Gamma_{\Co,2}=R_{\gent}\intersect\Orth^+(T_{\Co}) \). By @thm:o2-positive-parabolic-families the latter and \( R_{\gent} \) have identical line, plane and flag orbit sets, with the same endpoint incidence, so the preceding diagram also applies to the arithmetic quotient for the actual \( \Gamma_{\Co,2} \). The stable positive group belongs to the separate moduli problem of @cor:coble-invariant-marking-monodromy and is not used for the unmarked stack.
 The corresponding unpolarized period quotient is \(D^+_{T_{\Co}}/\Gamma_{\Co}\), where \(\Gamma_{\Co}\) is the monodromy of the integral anti-invariant VHS of the universal K3 family over the cover stack \(\mathcal K^{\mathrm{an}}\) (@def:gamma-co-groups(1)). Its single orbit of primitive isotropic lines and single orbit of primitive isotropic planes are established in @thm:unpolarized-cusps and @thm:plane-transitivity-tco.
@@ -183,7 +189,7 @@ The boundary cusp diagram of $F_{\En, 2}$, the moduli space of degree 2 numerica
 ### Coble surfaces with \( 1\leq n\leq 10 \) boundary components {#coble-surfaces-with-1leq-nleq-10-boundary-components}
 
 ::: {.remark #rmk:researchstatement-4}
-For $S$ a Coble surface of *K3 type*, one can write $\abs{-2K_S}=\{C\}$ where $C = C_1 + \cdots + C_n$, with each $C_i$ an irreducible curve on $S$. The $C_i$ are referred to as *boundary components*, and it is known that $1\leq n \leq 10$. The moduli spaces $F_{\Co, n}$ for $n\geq 2$ have not yet appeared in the literature, but are amenable to a similar study as the $n=1$ case. Let $\Sigma$ be a general *Coble set* of points in ${\PP^2}$, so that the blowup $S$ of ${\PP^2}$ along the points of $\Sigma$ is a Coble surface double covered by a K3 surface $X$ branched along $C$. Following a similar construction as that described in @rmk:divisors-for-coble-compactification yields a collection of primitively embedded sublattices $L_1,\cdots, L_{10}$ in $\Pic(X)$. These are 2-elementary lattices with invariants $(r=10+n, a=12-n,\delta)$, described in [@CDL25, Table 5.1, p. 553] and reproduced in @fig:coble-boundary-components-table.
+For $S$ a Coble surface of *K3 type*, one can write $\abs{-2K_S}=\{C\}$ where $C = C_1 + \cdots + C_n$, with each $C_i$ an irreducible curve on $S$. The $C_i$ are referred to as *boundary components*, and it is known that $1\leq n \leq 10$. The moduli spaces $F_{\Co, n}$ for $n\geq 2$ have not yet appeared in the literature, but are amenable to a similar study as the $n=1$ case. Let $\Sigma$ be a general *Coble set* of points in ${\PP^2}$, so that the blowup $S$ of ${\PP^2}$ along the points of $\Sigma$ is a Coble surface double covered by a K3 surface $X$ branched along $C$. Following a similar construction as that described in @rmk:divisors-for-coble-compactification yields eleven invariant-lattice types $L_{n,\delta}$, primitively embedded in $\Pic(X)$: one for each $1\le n\le10$ except for the two types $(n,\delta)=(8,0),(8,1)$. These are 2-elementary lattices with invariants $(r=10+n, a=12-n,\delta)$, described in [@CDL25, Table 5.1, p. 553] and reproduced in @fig:coble-boundary-components-table.
 
 | $n$ | $\abs{\Sigma}$ | $K_{\mathrm{V}}^{2}$ | $M = (r, a, \delta)$ | 2-elementary lattice $M$ | $N=M^{\perp}$ |
 |---:|---:|---:|:---:|:---|:---|
@@ -199,11 +205,11 @@ For $S$ a Coble surface of *K3 type*, one can write $\abs{-2K_S}=\{C\}$ where $C
 | 9 | 18 | -9 | $(19,3,1)$ | $\left\langle{-2}\right\rangle \oplus \mathrm{II}_{1,1}(2) \oplus \mathrm{E}_{8}^{\oplus 2}$ | $\mathrm{I}_{2,1}(2)$ |
 | 10 | 19 | -10 | $(20,2,1)$ | $\left\langle{-2}\right\rangle^{\oplus 2} \oplus \mathrm{II}_{1,17}$ | $\langle 2\rangle^{\oplus 2}$ |
 
-: 10 irreducible families of K3 surfaces corresponding to Coble surfaces with $1\leq n\leq 10$ boundary components. {#fig:coble-boundary-components-table}
+: Eleven irreducible families of K3 surfaces corresponding to Coble surfaces with $1\leq n\leq 10$ boundary components, with two components for $n=8$. {#fig:coble-boundary-components-table}
 :::
 
 ::: {.remark #rmk:researchstatement-5}
-This collection coincides precisely with the \( g=0 \) line of Nikulin's triangular table of 2-elementary lattices [@AE22, Fig. 1], and applying the period domain construction to these lattices yields ten moduli spaces \( F_{\Co, n} \) for \( 1\leq n \leq 10 \). The \( n=1 \) case is the subject of my current work.
+This collection coincides precisely with the \( g=0 \) line of Nikulin's triangular table of 2-elementary lattices [@AE22, Fig. 1], and applying the period-domain construction to these lattices yields eleven componentwise period quotients \(F_{\Co,n,\delta}\), with two types at \(n=8\). The notation \(F_{\Co,n}\) retains both types when \(n=8\). The \( n=1 \) case is the subject of my current work.
 
 I conjecture that the moduli spaces and the boundaries of their compactifications for the cases \( 2\leq n \leq 10 \) can be described using similar techniques, which would be the first explicit study of their boundaries in the literature.
 Most immediately, I have computed several of the boundary incidence diagrams of their Baily-Borel compactifications using algorithms described in [@AE22], and the remaining ones are similarly computable.
@@ -215,8 +221,7 @@ Under this assumption, [@AEH24, Thm. 3.24] can be applied to identify the KSBA c
 I conjecture that these semifans are either refinements or coarsenings of the canonical Coxeter fans at the Baily-Borel cusps, and can be described in an explicit way, using an extension of the theory of ADE surfaces developed in [@AT17].
 
 Moreover, from this data one can extract a classification of dlt models for KSBA stable limits of such surfaces, giving a first description of \( \del \overline{F_{\Co, n}} \), as our previous paper [@AEGS25] did for numerically polarized Enriques surfaces.
-Finally, by [@CDL25, Prop. 5.4.6], for each lattice of rank \( 10+n \) in @fig:coble-boundary-components-table, there is an embedding \( F_{\Co, n}\hookrightarrow F_{\En} \) the moduli space of Enriques surfaces as constructed from \( E_{10}(2) \)-polarized K3 surfaces.
-Thus the data of integral affine structures, and hence dlt and stable models, can be understood by studying restrictions of the K3 boundary data described in [@AE22].
+Finally, the lattice comparison of [@CDL25, Prop. 5.4.6] motivates the componentwise period correspondence with \(E_{10}(2)\)-polarized K3 surfaces. Any resulting map for \(F_{\Co,n,\delta}\) must use its actual integral stabilizer and distinguish the ambient Enriques arithmetic quotient \(F^K_{\En}\) from its smooth Enriques moduli open. Establishing the componentwise family maps, their exact images and the induced group restrictions is @qst:coble-n-moduli-comparison. The intended integral-affine, dlt and stable-model comparison is the restriction programme of @qst:coble-n-semifan-identification using the K3 boundary data of [@AE22].
 :::
 
 ### Nodal Enriques surfaces

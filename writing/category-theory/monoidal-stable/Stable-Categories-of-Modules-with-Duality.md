@@ -1,5 +1,7 @@
 # Stable categories of modules with duality {#sec-stable-duality}
 
+The [comparison of hypotheses](#sec-lattice-comparison-hypotheses) relates this chapter’s integral, categorical and geometric comparison problems to their exact source theorems.
+
 ## Rings with involution and duality {#sec-ring-with-involution}
 
 ::: {.definition #def:ring-with-involution title="Involutions and the duality functor" defines="ring with involution; $\bar a$; duality functor; $(-)^{*}$; $f^{*}$; $\operatorname{can}_M$"}
@@ -260,7 +262,16 @@ THH^{B}(A;M)=M\wedge_{A^{e}}A
 $$
 [@EKMM07, Def. IX.1.1].
 When $B$ is a discrete commutative (@def:operation-axioms) ring and $A$ is a $B$-algebra that is flat as a $B$-module, $\pi_n THH^{B}(A;M)\cong HH^{B}_n(A;M)$ [@EKMM07, Thm. IX.1.7].
-The simplicial construction of $THH^{B}(A)$ is cyclic, and $THH^{B}(A)$ is an $S^{1}$-equivariant $B$-module [@EKMM07, Rem. IX.3.9].
+For the regular coefficient write $THH^B(A)=THH^B(A;A)$. Its cyclic bar construction gives the usual $S^1$-action [@EKMM07, §IX.2 and Remark IX.3.9]. Arbitrary bimodule coefficients give a simplicial bar construction, without a coefficient-natural extension of this cyclic action. Additional cyclic coefficient structure, if supplied, is part of a different functor.
+
+::: {.proposition #prop:thh-coefficients-no-natural-circle title="The usual circle action is not natural in all coefficient maps"}
+There is no circle action on $M\mapsto THH^{Hk}(HD;HM)$, natural in all $D$-bimodule maps, agreeing with the usual action at $M=D$, for $k=\mathbb Q$ and $D=k[t]$.
+:::
+
+::: {.proof}
+The flat discrete comparison [@EKMM07, Theorem IX.1.7] identifies the homotopy groups with $HH_*^k(D;M)$. The circle's degree-one operator at the regular coefficient is Connes' operator
+$B:HH_0(D)=D\to HH_1(D)=\Omega^1_{D/k}$, $a\mapsto da$, up to orientation sign (Loday, *Cyclic Homology*, second edition, Propositions 2.3.3–2.3.4). In normalized Hochschild chains this is represented by $1\otimes a$, which maps to $da$; in particular $B(1)=0$ and $B(t)=\pm dt\ne0$. Multiplication by $t$ is a bimodule endomorphism of the regular coefficient. On $HH_0$ and $HH_1$ its induced map multiplies by $t$, since it acts on the coefficient factor of the chain complex. Naturality would imply $B(t)=tB(1)=0$, a contradiction. The usual action is functorial in algebra maps, not in arbitrary endomorphisms of the coefficient bimodule. This does not rule out an action on separately enriched cyclic coefficients.
+:::
 :::
 
 Algebraic $K$-theory of a ring and of an exact category, and the groups $K_n(A)=\pi_nK(A)$, are those of [@Wei13].
@@ -292,13 +303,13 @@ $$
 \longrightarrow\operatorname{Pic}_{\otimes}(\mathbf{Lat}_R)
 \longrightarrow\operatorname{Pic}(R)[2]\longrightarrow1.
 $$
-Here $\operatorname{Pic}_{\otimes}$ means tensor-invertible isometry classes. This is the classification in the [Stacks Project, Lemmas 59.28.3 and 59.28.5](https://stacks.math.columbia.edu/tag/03PK), and does not require $2$ invertible in $R$.
+Here $\operatorname{Pic}_{\otimes}$ means tensor-invertible isometry classes. This is the classification in the Stacks Project, Lemmas 59.28.3 and 59.28.5 [@stacks-03PK], and does not require $2$ invertible in $R$.
 :::
 
 Tensoring by a perfect line acts multiplicatively on the Witt ring; over $\ZZ$, tensoring by $\langle-1\rangle$ negates the signature. It sends zero to zero and is not additive translation by a nonzero Witt class. Thus it answers the second original question without identifying tensoring with hyperbolic stabilization.
 
-::: {#qst:discriminant-through-poincare-complexes .question title="The domain of the discriminant-boundary factorization"}
-Does the discriminant construction factor through quadratic Poincare objects, with which coefficient normalization and morphisms? The even symmetric integral domain is answered by the algebraic boundary below. On an odd symmetric lattice the canonical invariant is its bilinear linking form; there is no isometry-natural choice of a nonsingular quadratic refinement on its discriminant group. A characteristic-enriched domain is a different functor. The nonsymmetric descent obstruction is separate: a self-pairing on one dual quotient cannot be assumed to exist on arbitrary nonsymmetric forms.
+::: {#qst:discriminant-through-poincare-complexes .remark title="The settled domain of the discriminant-boundary factorization"}
+On even symmetric integral lattices and their isometries, the full discriminant quadratic-form functor factors through the ordinary quadratic Poincare homotopy groupoid by @prop:even-discriminant-algebraic-boundary, with the coefficients and morphisms specified there. On odd symmetric lattices the canonical invariant is the bilinear linking form; @prop:odd-discriminant-refinement-obstruction disproves an isometry-natural choice of nonsingular quadratic refinement. A characteristic-enriched domain has additional data. The nonsymmetric descent obstruction is separate: a self-pairing on one dual quotient cannot be assumed to exist on arbitrary nonsymmetric forms. These statements answer the original factorization question on its actual domains; a further lift retaining higher quadratic morphism coherences is not asserted.
 :::
 
 ::: {.proposition #prop:even-discriminant-algebraic-boundary title="The discriminant of an even lattice is its algebraic boundary"}

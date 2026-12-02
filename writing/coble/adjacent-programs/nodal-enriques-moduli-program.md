@@ -9,6 +9,8 @@ tags:
 
 # The nodal Enriques moduli program {#sec-nodal-enriques-moduli-program}
 
+The [comparison of hypotheses](#sec-lattice-comparison-hypotheses) relates this chapter’s integral, categorical and geometric comparison problems to their exact source theorems.
+
 ## Setting
 
 ::: {#def:nodal-enriques-surface .definition title="Nodal and unnodal" defines="nodal Enriques surface; unnodal Enriques surface"}

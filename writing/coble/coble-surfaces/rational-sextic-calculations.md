@@ -95,6 +95,12 @@ The equation for each was recovered independently by finding the one-dimensional
 :::
 
 
+::: {.remark #rmk:thas-desargues-source title="The precise Thas construction and attribution"}
+The primary source is **C. (Charles) Thas**, *A rational sextic associated with a Desargues configuration*, Geometriae Dedicata 51 (1994), 163--180, [@Tha94], §3, pp. 167--170. Its configuration consists of ten distinct points and ten distinct lines arising from perspective triangles, with exactly three configuration points on each configuration line and three configuration lines through each point. The projectivity-locus construction yields the configuration conic and a rational sextic with the ten prescribed nodes. Uniqueness among integral sextics follows separately from Bézout, since ten shared singular points would contribute at least forty intersections to two sextics, exceeding thirty-six.
+
+Thas's §5 treats degenerate incidences with four points on a line and lower-degree components. Such a case cannot give an integral sextic with all four as nodes: its intersection with that line would be at least eight, exceeding six. The verified source is C. Thas; a secondary attribution to J. Thas does not establish a different primary theorem. The following specialization is a concrete comparison with the three earlier examples, and is not a replacement for the general construction.
+:::
+
 ::: {.example #ex:thas-desargues-sextic title="A ten-nodal sextic with a Desargues configuration"}
 
 Specialize Charles Thas's parametrization in [@Tha94, §3, pp. 167–170] to $(a,b,c)=(2,2,3)$. Homogenize the three affine polynomials
@@ -180,7 +186,82 @@ A singular integral fibre of the pencil has arithmetic genus one and rational no
 
 The classical source is [G. Halphen, *Sur les courbes planes du sixième degré à neuf points doubles*, Bull. Soc. Math. France **10** (1882), 162–172, §5 and §7](https://www.numdam.org/item/10.24033/bsmf.243.pdf). In §7 Halphen also gives a special pencil with four reducible members each containing three conics; the generic count of twelve distinct integral rational members is not universal. Compare [M. H. Gizatullin, *Rational G-surfaces*, Math. USSR Izv. **16** (1981), pp. 132–133 before Proposition 10](https://www.mathnet.ru/links/a7899a47f74a771cdf3e747ab009360a/im1634_eng.pdf).
 
-Coolidge, [*A Treatise on Algebraic Plane Curves* (1931), Book IV, Ch. I, §5, Theorems 27–28, pp. 391–392](https://djvu.online/file/Ys5R0JnJqxogX), concerns a condition on every nine-element subset of a specified ten-point configuration. It does not assert uniqueness of a tenth point given nine. In the nonreduced interpretation the unrestricted implication is false: any nine points lie on a cubic and hence on its square, whereas ten general points do not admit a sextic singular at all ten. On the other hand, two different integral sextics cannot share ten distinct nodes, since Bézout gives total intersection number $36$ and each shared node contributes at least four. The exact extension of Coolidge's all-nine-subsets implication to exceptional integral configurations is an open question in [research #851](https://github.com/dzackgarza/research/issues/851).
+Coolidge, [*A Treatise on Algebraic Plane Curves* (1931), Book IV, Ch. I, §5, Theorems 27–28, pp. 391–392](https://djvu.online/file/Ys5R0JnJqxogX), concerns a condition on every nine-element subset of a specified ten-point configuration. It does not assert uniqueness of a tenth point given nine. In the nonreduced interpretation the unrestricted implication is false: any nine points lie on a cubic and hence on its square, whereas ten general points do not admit a sextic singular at all ten. On the other hand, two different integral sextics cannot share ten distinct nodes, since Bézout gives total intersection number $36$ and each shared node contributes at least four. The exact integral all-nine-subsets formulation, including exceptional configurations, is the following theorem. Coolidge's Theorem 28 reads:
+
+> A necessary and sufficient condition that 10 points should be singular points of a sextic is that each set of 9 should be so.
+
+The surrounding discussion excludes the square of a cubic; the precise integral and ordinary-node meanings are separated below. The generic twelve-completion theorem above concerns one nine-point set and is compatible with this all-subsets criterion.
+
+::: {.theorem #thm:sextic-all-nine-subsets title="The integral all-nine-subsets criterion"}
+Let $Z=\{p_1,\ldots,p_{10}\}$ be ten distinct points of $\mathbb P^2_{\mathbb C}$. The following conditions are equivalent:
+
+1. For each $i$, there is an integral plane sextic singular at every point of $Z\setminus\{p_i\}$.
+2. There is an integral plane sextic singular at every point of $Z$.
+
+In (2) the sextic is unique, rational, and its singularities are precisely the ten specified points, each an ordinary node or ordinary cusp. Condition (1) can equivalently require the nine prescribed singularities on its respective sextic to be ordinary nodes. But requiring ten ordinary nodes in (2) is false.
+:::
+
+::: {.proof}
+**Proof of (1) implies (2).**
+
+Write $F_i$ for an equation of the integral sextic in (1).
+
+**Step 1: cubic interpolation is nonsingular.** No four points of $Z$ are collinear and no seven lie on a conic: choose an omitted point outside a subset of four or seven offending points and apply Bézout to $F_i$ and the line or conic. The local intersection bound is at least twice the multiplicity of that line or conic at each prescribed point, exceeding the total intersection number 6 or 12. In particular a reducible or nonreduced cubic cannot contain all ten: a line contains at most three and an integral conic at most six.
+
+Suppose an integral cubic $E$ contains $Z$. For every $i$, Bézout gives $18=E\cdot F_i$, all consumed by intersection multiplicity at least two at the nine prescribed points. Any singular point of $E$ in $Z$ would contribute at least four for some $i$, a contradiction. Thus all $p_j$ are smooth points of $E$, and the divisor of the restricted sextic is exactly $2\sum_{j\ne i}p_j$. Comparing the restrictions gives $2p_i\sim 2p_j$ on $E$ for all $i,j$.
+
+This is impossible even for a singular integral cubic. Its arithmetic genus is one and it is Gorenstein. For $M=\mathcal O_E(2p_1)$, Riemann–Roch and duality give $h^0(M)=2$ because $\deg\omega_E=0$ and the dual term has negative degree (Stacks Project, Lemma 53.5.2, Tag 0BS6 [@stacks-0BS6]). The sections with divisors $2p_1,2p_2$ have disjoint supports, so $|M|$ is base-point free and defines a degree-two morphism to $\mathbb P^1$. On the normalization, of genus at most one, every $p_i$ gives a distinct ramification point since $2p_i$ is a fibre. Riemann–Hurwitz in characteristic zero bounds the number of such points by four (Stacks Project, §53.12, Tag 0C1B [@stacks-0C1B]). Contradiction.
+
+Consequently evaluation on $Z$ is an isomorphism from the ten-dimensional space of cubics to the ten values (trivialize in a common affine chart). Let $f_j$ be the resulting Lagrange cubics, $f_j(p_i)=\delta_{ij}$.
+
+**Step 2: first-jet linear algebra forces a common sextic.** Work in that affine chart, viewing forms as polynomials of total degree at most their degree. Let $W=I_Z(6)$ be the vector space of sextic equations vanishing at all ten points (not yet required to be singular there). Since the $f_i^2$ independently interpolate the ten values, $\dim W=28-10=18$. Consider
+
+$$
+J:W\longrightarrow\bigoplus_{i=1}^{10}T^*_{p_i}\mathbb A^2,\qquad H\longmapsto(dH(p_i))_i.
+$$
+
+Suppose $\ker J=0$. The annihilator $R=J(W)^\perp\subset\bigoplus_i T_{p_i}\mathbb A^2$ then has dimension two.
+
+For each $i$, the polynomial $H_i=F_i-F_i(p_i)f_i^2$ belongs to $W$ and has zero differential at every $p_j$ except possibly $p_i$. It is nonzero since $F_i$ is integral and is not a multiple of a cubic square. By injectivity, $dH_i(p_i)\ne0$. Therefore the projection of $R$ to each tangent space has rank at most one, as every projected vector annihilates $dH_i(p_i)$.
+
+Choose independent $v,w\in R$, taking $v_i\ne0$ at every active index $i$ (one at which the projection is nonzero). Such a choice avoids finitely many proper linear subspaces of $R$. Write $w_i=\lambda_i v_i$ at the active indices. The scalars $\lambda_i$ are not all equal, since $v,w$ are independent. Partition the active indices into their equal-$\lambda$ classes.
+
+For $i\ne j$, $f_i f_j\in W$; the annihilator equations for $v,w$ are
+
+$$
+df_j(p_i)(v_i)+df_i(p_j)(v_j)=0,\qquad
+df_j(p_i)(w_i)+df_i(p_j)(w_j)=0.
+$$
+
+If $i,j$ are in different active classes, elimination gives $df_j(p_i)(v_i)=0$. The same vanishing holds for active $i$ and inactive $j$, directly from the first equation.
+
+Choose a smallest active class $A$, so $1\le |A|\le5$, and $i\in A$. The cubics vanishing at all $p_j$ with $j\in A$ are exactly the span of $f_j$ with $j\notin A$. The preceding equations therefore imply that the differential at $p_i$ of every such cubic annihilates $v_i$.
+
+But a product of three lines contradicts this. Choose one line through $p_i$ whose differential does not annihilate $v_i$. Cover the at most four other points of $A$ by two lines **not through $p_i$**. This is possible: each direction from $p_i$ contains at most two of the other points because no four of $Z$ are collinear; for four points, pair them across distinct directions; for three choose one cross-direction pair and a separate line through the singleton; for two in the same direction use two singleton lines; unused factors can be any lines avoiding $p_i$. The product vanishes at every point of $A$, but its differential at $p_i$ is the differential of the first line multiplied by the two nonzero remaining line values. It does not annihilate $v_i$. Contradiction.
+
+Thus $\ker J\ne0$, yielding a sextic $F$ singular at all ten points.
+
+**Step 3: integrality is forced, not assumed.** Suppose $F$ is not integral. Every integral sextic $F_i$ is then coprime to $F$. Write $F=\prod_\alpha C_\alpha^{n_\alpha}$, with distinct irreducible plane forms of degrees $d_\alpha$. Put $m_{\alpha j}=\operatorname{mult}_{p_j}C_\alpha$. For every $i,\alpha$, Bézout gives
+
+$$
+6d_\alpha\ge 2\sum_{j\ne i}m_{\alpha j}.
+$$
+
+Multiply by $n_\alpha$ and sum in $\alpha$. The left is 36 and the right is at least 36, since $F$ is singular at all nine points. Therefore every individual inequality is an equality, for every $i,\alpha$. Varying $i$ shows all ten $m_{\alpha j}$ are equal to an integer $m_\alpha$, and $6d_\alpha=18m_\alpha$. Since $1\le d_\alpha<6$, necessarily $d_\alpha=3$ and $m_\alpha=1$. Such a component is a cubic through all ten points, excluded by Step 1. Thus $F$ is integral.
+
+Two distinct integral sextics cannot share ten singular points by Bézout (at least 40 intersections, exceeding 36), proving uniqueness. The normalization genus formula gives $10-\sum_p\delta_p\ge0$; each of the ten points contributes at least one. Hence the genus is zero, no further singularities occur, and all ten have $\delta=1$, i.e. nodes or ordinary cusps over $\mathbb C$.
+
+**The converse, with prescribed ordinary nodes.**
+
+Let $F$ be the integral sextic singular at all ten. For a specified subset of nine choose any nonzero cubic $G$ through them (dimension count). By Bézout with $F$, all 18 intersections occur at those nine with multiplicity exactly two. Thus $G$ is smooth at each of the nine and its tangent is not a tangent of $F$ there. The pencil $F+tG^2$ is singular at the nine for every $t$. At an ordinary cusp of $F$ the quadratic term is the square of a linear form, and adding a nonzero multiple of the square of a transverse linear form makes that quadratic term nondegenerate. At an ordinary node nondegeneracy is already true for $t=0$ and hence for general $t$. Integrality is an open condition on degree-six equations and holds at $t=0$. For general $t$ all nine prescribed points are ordinary nodes of an integral member. This proves the stated equivalence, with no assumption that the nine chosen sextics themselves are rational.
+
+**The stronger ordinary-node conclusion fails.**
+
+E. Shustin, [*Enumeration of non-nodal real plane rational curves*, Math. Z. 307 (2024), art. 80, Lemma 12(1) and its proof](https://arxiv.org/pdf/2209.05932), proves nonemptiness of the integral rational nodal-cuspidal locus with $k+l=(d-1)(d-2)/2$ and $l\le 3d/2-3$. In particular $d=6,k=9,l=1$ satisfies these hypotheses. Take the ten distinct singular points of such a sextic. By the converse just proved, every nine are ordinary nodes of some integral sextic. Yet the unique integral sextic singular at all ten has a cusp, not ten ordinary nodes. This is a counterexample over $\mathbb C$ to precisely the stronger modern reading of “node”; it does not contradict Coolidge's statement about singular points.
+
+
+:::
+
 
 ::: {.proposition #prop:rational-sextic-severi title="The Severi variety of rational sextics"}
 
@@ -189,7 +270,7 @@ Coolidge, [*A Treatise on Algebraic Plane Curves* (1931), Book IV, Ch. I, §5, T
 
 :::
 
-::: {.question #qst:sextic-moduli-maps title="Can one recover a nodal plane sextic from its abstract curve or its pointed normalization?"}
+::: {.remark #qst:sextic-moduli-maps title="The reconstruction question and its proved answer"}
 
 Fix an irreducible plane sextic with $n$ ordinary nodes and no other singularities, and put $g=10-n$. Forgetting the plane gives a stable curve in $\overline{\mathcal M}_{10}$. Normalizing gives a smooth curve of genus $g$ with $n$ unordered pairs of distinct branch points. On the equinodal locus, label the nodes and order their branches étale locally. Changing these choices gives the action of $G_n=(\mathfrak S_2)^n\rtimes\mathfrak S_n$ on the markings. The two constructions fit into
 $$
@@ -197,7 +278,7 @@ $$
 [\mathcal M_{g,2n}/G_n]\xrightarrow{\ \mathrm{glue\ the\ pairs}\ }
 \overline{\mathcal M}_{10}.
 $$
-Gluing recovers the original abstract nodal curve. What are the fibres of these maps from the plane-curve stack? For a given pointed normalization, which base-point-free plane linear series of degree six identify just the prescribed pairs and give ordinary nodes? On which locus, if any, can the plane series be recovered up to projectivity from the abstract curve? This recovery is the issue in asking for an embedding into curve moduli.
+Gluing recovers the original abstract nodal curve. The reconstruction question is answered on the whole integral nodal sextic locus by @prop:sextic-plane-recovery: every abstract isomorphism extends uniquely to the plane, including on families over nonreduced bases, so the map is fully faithful and each geometric fibre is empty or a single plane presentation up to unique compatible isomorphism. The existence locus is the locally closed substack constructed scheme-theoretically in @prop:sextic-plane-locus-immersion. This is plane-presentation recovery; forgetting a blowdown presentation of an abstract Coble surface remains the different map of @prop:coble-plane-model-comparison.
 :::
 
 ::: {.proposition #prop:sextic-plane-recovery title="Recovery of the plane of a nodal sextic from its canonical curve"}
@@ -244,7 +325,7 @@ E\otimes I_2\longrightarrow A_3.
 $
 On it the kernel $K$ is a vector bundle of rank $280-175=105$. Take in turn the scheme-theoretic rank-$27$ stratum of the contraction $E^\vee\otimes K\to I_2$. On this stratum its image $W$ is a rank-$27$ subbundle of $A_2$. Here exact rank $r$ means the closed condition of vanishing $(r+1)$-minors intersected with the open locus where the $r$-minors generate the unit ideal; it implies local split image and kernel, not just constant rank on geometric points.
 
-Trivialize $E$ locally. Then $W$ defines a map to $\operatorname{Gr}(27,\operatorname{Sym}^2\CC^{10})$. Require this map to factor through the reduced $\operatorname{GL}_{10}$-orbit $\mathcal O$ of the quadratic ideal space of the cubic Veronese surface. This is a locally closed condition: the orbit is locally closed and its orbit map from $\operatorname{GL}_{10}$ is faithfully flat and of finite presentation by [Milne, *Algebraic Groups* (2017), Propositions 1.65 and 7.4, §7c](https://www.jmilne.org/math/Books/iAG2017.pdf). In particular the condition descends under changes of frame and is imposed as a subscheme, not merely on geometric points. The successive open and locally closed conditions thus define a locally closed substack.
+Trivialize $E$ locally. Then $W$ defines a map to $\operatorname{Gr}(27,\operatorname{Sym}^2\CC^{10})$. Require this map to factor through the reduced $\operatorname{GL}_{10}$-orbit $\mathcal O$ of the quadratic ideal space of the cubic Veronese surface. This is a locally closed condition: the orbit is locally closed and its orbit map from $\operatorname{GL}_{10}$ is faithfully flat and of finite presentation by [@Mil17, Propositions 1.65 and 7.4, §7c]. In particular the condition descends under changes of frame and is imposed as a subscheme, not merely on geometric points. The successive open and locally closed conditions thus define a locally closed substack.
 
 Every integral nodal plane sextic family factors through it. Indeed in the notation of @prop:sextic-plane-recovery, the canonical ring in degrees two and three is obtained by taking plane polynomials of degrees six and nine modulo the multiples of $F$. Both multiplication maps onto $\pi_*\omega_\pi^j$, $j=2,3$, are surjective by monomial factorization and restriction. Their kernels have ranks $55-27=28$ and $220-45=175$. Moreover the whole canonical ideal is generated by the Veronese quadrics and the lift $Q$ of $F$: in degree $j$ the additional equations modulo the Veronese ideal are exactly $F$ times plane forms of degree $3j-6$, and those forms are images of $A_{j-2}$. Consequently $E\otimes I_2$ surjects onto the degree-three ideal bundle. This verifies the first rank condition as a bundle map, also over nonreduced bases. The contraction has split image equal to the base extension of the Veronese quadratic ideal by @prop:sextic-plane-recovery, so the second rank condition and the orbit condition hold scheme-theoretically as well.
 
@@ -362,7 +443,7 @@ and its points are stable for the action of $\SL_3$ on $\bigl(\PP H^0(\PP^2, \OO
 ::: {.corollary #cor:ten-nodal-sextic-dimension title="Dimension of the space of ten-nodal sextics"}
 
 For a singular type $T$ with root lattice $A_1^{\oplus 10}$, $\dim\PP\mcv_T = 17$.
-This is the dimension of the Severi variety $S_{6,0}$ of @prop:rational-sextic-severi.
+All five singular types in @thm:five-ten-nodal-sextic-types have this dimension. Only the component $T_{\mathrm{irr}}$ with integral sextic is the rational nodal Severi locus of @prop:rational-sextic-severi; equal dimensions do not identify the other four components with it.
 
 :::
 
@@ -402,4 +483,3 @@ that is $\Sum_i x_i\,\del_i\del_j F = (n-1)\,\del_j F$.
 Evaluating at $p$, where every first partial vanishes, gives $H(F)(p)\cdot p = 0$.
 Since $p\neq 0$ the kernel (@def:kernel-cokernel) of $H(F)(p)$ is nonzero, so by rank-nullity in dimension $3$ the rank is at most $2$.
 :::
-

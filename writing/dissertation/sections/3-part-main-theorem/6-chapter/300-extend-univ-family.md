@@ -1,85 +1,33 @@
-### Extension of $\ien$ to the Universal Family over $B$ {#section-7-3}
+### The universal family and the Enriques involution {#section-7-3}
 
-In this section, we construct and analyze the global extension of the Enriques involution $\ien$ to the universal KSBA family of K3 surfaces over the Noether–Lefschetz locus $B \subset \cpt{\fttz}$. Unless stated otherwise, all notation, functors, and structures are as established in the preceding sections.
+The family lives on a moduli stack. Write $\mathfrak K$ for the proper separated Deligne--Mumford stack of stable K3 ramification pairs containing the smooth double-quadric locus, and write $\overline F_{(2,2,0)}$ for its corresponding reduced coarse closure. Use the actual KSBA family conditions, including flatness and base change for reflexive log-canonical powers, as in [@AEGS25, §2.4]. A coarse point specifies an isomorphism class; a coarse morphism alone does not specify a family.
 
-#### The Universal Family in the KSBA Context
-
-Let $\cpt{\fttz}$ be the KSBA compactification of the moduli space of degree-4 polarized K3 surfaces with a specified nonsymplectic involution $\idp$. There exists a universal family of stable pairs
-
-\begin{align*}
-\pi: (\mcx, \epsilon\mcr) \to \cpt{\fttz}
-.\end{align*}
-
-with the following properties:
-
-- The total space $\mcx$ is flat and proper over $\cpt{\fttz}$, specializing to smooth K3 surfaces over a dense open locus and possibly degenerating to semi-log-canonical surfaces in the boundary.
-- The divisor $\mcr \subset \mcx$ is the ramification locus of $\idp$, defined as the fixed locus of the involution.
-- The pair structure is preserved globally, including at all singular fibers.
-
-::: {.proposition
-    title="{Existence and Uniqueness of the Universal Family with Involution}"
-    #prop:existence-uniqueness-universal-family
-}
-The existence, functoriality, and separatedness of the universal family $(\mcx, \epsilon\mcr)$, including a prescribed pair of commuting involutions, are standard consequences of the general theory of KSBA moduli of stable surface pairs with finite automorphism group action acting fiberwise and preserving the pair. Explicitly, the automorphism scheme is proper and separated, and such an involution preserving the pair extends uniquely to the stable limit in families.
+::: {.proposition #prop:existence-uniqueness-universal-family title="The stack retaining the two involutions"}
+Inside $I_{\mathfrak K}\times_{\mathfrak K}I_{\mathfrak K}$ take the substack of pairs $(\iota_{\mathrm{dP}},\iota_{\mathrm{En}})$ which are distinct nonidentity involutions and commute. Let $\mathfrak E$ be the normalization of the reduced closure of the actual smooth degree-two Enriques covering locus in this stack. Then $\mathfrak E$ is proper Deligne--Mumford and has the pulled-back universal stable K3 pair with both labelled involutions. Its coarse space is $B^\nu$, the normalization of the reduced Enriques image closure $B\subset\overline F_{(2,2,0)}$.
 :::
 
-#### Restriction to the Noether–Lefschetz Locus
+::: {.proof}
+The diagonal of the proper separated DM stable-pair stack is proper and unramified, hence finite; its inertia is therefore finite. The order and commutation equations cut out a closed substack of the finite product of inertia stacks. Since a section of a separated unramified morphism is open and closed, exclusion of the identity and equality of the two involutions gives an open-and-closed substack. Its closed locus and normalization are finite over $\mathfrak K$, and the latter is proper and DM. The universal pair and the two automorphisms are pulled back from these defining stacks, including on nonreduced test bases.
 
-Let $B \subset \cpt{\fttz}$ be the Zariski closure of the Noether–Lefschetz locus parameterizing degree 2 polarized Enriques surfaces constructed in the previous step. Consider the base change
-
-\begin{align*}
-\pi_B: (\mcx_B, \epsilon \mcr_B) \to B
-.\end{align*}
-
-where $\mcx_B = \mcx \times_{\cpt{\fttz}} B$ and $\mcr_B = \mcr|_{\mcx_B}$.
-This family retains the following structure:
-
-- Each geometric point $b \in B$ parametrizes a (possibly degenerate) K3 surface equipped with a degree-4 polarization and a prescribed involution $(\idp)_b$.
-
-- Over the open locus $\open{B}$ parameterizing smooth K3 surfaces, each fiber $\mcx_b$ admits a del Pezzo involution $(\idp)_b$ with ramification divisor $\mcr_b$, as well as a fixed-point-free Enriques involution $(\ien)_b$.
-
-For all $b \in \open{B}$, the involutions $(\idp)_b$ and $(\ien)_b$ commute and both preserve the polarized pair $(\mcx_b, \mcr_b)$. These involutions are compatible with the moduli-theoretic structure and cover the appropriate automorphism data underlying the Enriques construction.
-We now globalize the involution $\ien$ over the entire family $(\mcx_B, \mcr_B)$, including all degenerate fibers.
-
-::: {.theorem
-    title="{Global Extension of the Enriques Involution}"
-    #thm:global-extension-enriques-involution
-}
-There exists a unique global involution
-
-\begin{align*}
-\ien : \mcx_B \to \mcx_B
-.\end{align*}
-
-with the following properties:
-
-- $\ien$ restricts over $\open{B}$ to the fixed-point-free Enriques involution on each smooth fiber.
-- $\ien \circ \idp = \idp \circ \ien$ fiberwise on all of $\mcx_B$.
-- $\ien(\mcr_B) = \mcr_B$.
-- For every $b \in B$, the restriction $(\ien)_b$ is fixed-point-free on the smooth locus of the fiber $\mcx_b$.
+The coarse space of $\mathfrak E$ is normal: in characteristic zero the tame local quotient description gives normal invariant rings of normal charts (Abramovich--Olsson--Vistoli, *Tame stacks in positive characteristic*, Theorem 3.2 and Corollary 3.3, [DOI](https://doi.org/10.5802/aif.2378)). Its map to $B$ is proper with finite geometric fibres, since the stable pair has only finitely many automorphisms; it is thus finite. On the smooth interior the finite map is generically injective by [@AEGS25, Lem. 2.8], for the degree-two group, so in characteristic zero it is birational. A finite birational map from a normal variety is the normalization. This proves the coarse-space identification without identifying the stack with its coarse space.
 :::
 
-:::{.proof}
-Over $\open{B}$ the involution $\ien$ is part of the moduli data. Since the universal family in the KSBA moduli problem is separated and proper for automorphism group actions preserving the pair structure, any automorphism defined on the $\mcx_t$ extends uniquely to the $\mcx_0$s, as in the valuative criterion for the separatedness of the moduli functor. The extension respects all divisor and commutativity data because these are closed conditions on the moduli stack of stable pairs with automorphism. Functoriality and the rigidity of automorphism schemes in the KSBA theory propagate these compatibilities to all fibers.
+::: {.theorem #thm:global-extension-enriques-involution title="The retained Enriques action is global on the normalized stack closure"}
+On the universal K3 family over $\mathfrak E$, $\iota_{\mathrm{En}}$ is a global order-two automorphism preserving the stable pair and commuting with $\iota_{\mathrm{dP}}$. Its restriction over the smooth Enriques covering locus is free. Any two extensions over a reduced irreducible test family agreeing on a dense open agree everywhere. The finite quotient family by $\iota_{\mathrm{En}}$ is flat and commutes with base change. Its identification as an actual KSBA family, with the prescribed boundary and all relative canonical powers, is the relative comparison in @qst:enriques-nl-classifying-descent; flatness alone does not establish that condition.
 :::
 
-Once constructed, this global involution $\ien$ satisfies all required compatibilities:
+::: {.proof}
+The global action and identities are tautological on the stack which retains them, not inferred from independent traitwise extensions on $B$. On a reduced irreducible base, two sections of the separated finite automorphism space agreeing densely agree globally, which gives the uniqueness assertion in its stated scope. The finite quotient exists projectively, using a sufficiently high tensor power of the relatively ample log-canonical line with its group linearization. Affine quotient charts have invariant rings, and averaging by $(1+\iota_{\mathrm{En}})/2$ is a base-linear idempotent. Thus invariants of a flat module are flat and commute with arbitrary base change. This proves exactly the quotient-family assertions.
 
-- Commutativity $\ien \circ \idp = \idp \circ \ien$ holds everywhere. This is checked on $\open{B}$ and then globalized via the uniqueness of the extension.
+No assertion of freeness at the boundary is made: the actual fixed loci and conductor behaviour are those of the equivariant integral-affine/divisor models in [@AEGS25, Props. 4.5, 4.8, Thm. 4.6 and Cor. 4.9]. These explicit models, followed by their stable contractions, are the geometric input to the quotient comparison; a valuation argument is not a replacement for their relative family conditions.
+:::
 
-- Preservation of the ramification divisor: $\ien(\mcr_B) = \mcr_B$. Again, this is a closed condition propagated by the structure of the moduli functor.
+::: {.proposition #prop:enriques-tautological-coarse-nondescent title="The tautological surface families do not descend to the coarse space"}
+The tautological K3 family on $\mathfrak E$ does not descend to its coarse space $B^\nu$. Neither does its smooth Enriques quotient family on the interior, as a tautological family compatible with all arrows of the moduli problem.
+:::
 
-- On any smooth fiber, $(\ien)_b$ is fixed-point-free, as dictated by the monodromy and period data of the Enriques surface. In degenerate fibers, fixed points may occur in higher codimension, but the geometric meaning of the involution is unambiguous due to the rigidity of the automorphism structure and the stability properties of the KSBA compactification.
+::: {.proof}
+Every automorphism in the inertia of a stack acts trivially on the fibre of a family pulled back from an algebraic-space base. On $\mathfrak E$, the inertia element $\iota_{\mathrm{En}}$ acts nontrivially on the K3 surface, so that family cannot be such a pullback. On the smooth Enriques quotient, the commuting $\iota_{\mathrm{dP}}$ induces a nonidentity automorphism: if its induced action were identity, the automorphism of the connected degree-two cover would be identity or $\iota_{\mathrm{En}}$, contrary to their being distinct nonidentity elements. Hence the quotient family's inertia action is also nontrivial. This rules out descent with the tautological isomorphism data, irrespective of normalization. It does not prohibit families on suitable charts or a separately specified base cover.
+:::
 
-
-For clarity in all subsequent arguments, we adopt the following consistent notation:
-
-- $(\mcx, \mcr)$ is the universal KSBA family over $\cpt{\fttz}$;
-
-- $(\mcx_B, \mcr_B)$ is the restriction of the family to the Noether–Lefschetz locus $B$;
-
-- $\idp$ is the global del Pezzo involution acting on each fiber;
-
-- $\ien$ is the global Enriques involution, commuting with $\idp$ and preserving the pair;
-
-- For each geometric point $b \in B$, the fiber $\mcx_b$ is equipped with involutions $(\idp)_b, (\ien)_b$, and the ramification divisor is $\mcr_b$.
+The published coarse classifying morphism $\phi:B^\nu\to\overline F_{\mathrm{En},2}^{\mathrm{KSBA}}$ is the morphism in [@AEGS25, proof of Thm. 5.9]. Its finite-birational normalization conclusion is stated in @thm:classifying-map-finite and @thm:classifying-map-isomorphism. It does not depend on the false assertion of a universal surface over $B^\nu$.

@@ -73,6 +73,7 @@ book:
         - lattice-theory/local/two-adic-lattices.md
         - lattice-theory/arithmetic/levels-and-characters.md
         - lattice-theory/embeddings-and-overlattices.md
+        - lattice-theory/comparison-hypotheses.md
         - lattice-theory/embeddings/orthogonal-complements.md
         - lattice-theory/Isometries-and-Arithmetic-Invariants.md
         - lattice-theory/reflections.md

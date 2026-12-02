@@ -182,7 +182,7 @@ For every $n$ the covering involution $\sigma$ of the K3 cover $f\colon X\to S$ 
 ::: {.proof}
 
 At a smooth point of the branch divisor $C_i\subset S$ the map $f$ is, in suitable coordinates, $(u,v)\mapsto (u,v^2)$, so $\sigma(u,w) = (u,-w)$ and $\sigma^*(\dd u\wedge \dd w) = -\dd u\wedge \dd w$.
-The form $\dd u\wedge\dd w$ is a local generator of $\omega_X = \OO_X$, so $\sigma$ acts as $-1$ on $H^{0}(X,\Omega^2_X)$.
+Over $\CC$, a nonzero global holomorphic two-form on the K3 surface is nowhere vanishing and spans $H^0(X,\Omega_X^2)$. Its pullback by $\sigma$ is therefore a scalar multiple. At a point of the branch curve the induced action on the cotangent determinant sends $\dd u\wedge\dd w$ to its negative; evaluating the global form at that fixed point forces the scalar to be $-1$. Thus the covering involution is nonsymplectic.
 :::
 
 ::: {.theorem #thm:coble-n-recognizable-verdict title="The fixed divisor alone does not polarize the $g=0$ rows"}

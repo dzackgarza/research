@@ -280,7 +280,7 @@ Then $\mcm_\Co$ is birationally isomorphic to $\mcm'_{5,\cusp}$ [@DK13, §4, Thm
 
 ::: {.notation #not:sextic-singular-type title="Moduli of sextics of a fixed singular type" defines="$\mcv_T$; $\mcm_T$; $\wh X$; $X$; $H$; $L$; $\Delta$; $P$; $Q$"}
 
-For a singular type $T$ with root lattice $R$, write $\mcv_T$ for the space of sextic curves $Z\subset\PP^2$ with singularities exactly of type $T$, and
+For an ADE root lattice $R$, a **singular type** $T$ is a chosen irreducible component of the stratum of reduced sextics whose singularities have root lattice $R$, as in [@YZZ25, Introduction and §2.1]. Write $\mcv_T$ for the corresponding sextic forms, so $\PP\mcv_T$ is that component, and
 $$
 \mcm_T \definedas \PP\mcv_T \modmod \SL_3
 $$
@@ -289,11 +289,13 @@ Let $\wh X$ be the double cover of $\PP^2$ branched along $Z$, let $X$ be its mi
 The exceptional curves of $X\to\wh X$ span a copy $L\iscontainedin\Pic(X)$ of the root lattice $R$, with the exceptional classes as a base (@def:root-system-base) $\Delta$.
 Write $P$ for the primitive (@def:primitive-embedding) hull of $\generators H\oplus L$ in $H^2(X;\ZZ)$ and $Q \definedas P^{\perp H^2(X;\ZZ)}$, of signatures (@def:signature) $(1,\rank R)$ and $(2, 19 - \rank R)$ [@YZZ25 §2.3].
 For a general member of $\mcv_T$ one has $\Pic(X) = P$ [@YZZ25 §3.3].
+
+For $R=A_1^{\oplus10}$ there are five distinct types (@thm:five-ten-nodal-sextic-types). Let $T_{\mathrm{irr}}$ denote the type with integral rational branch sextic. Throughout the one-boundary Coble period and GIT constructions the older symbols $\Gamma_{10A_1}$, $\Sigma_{10A_1}$ and $\mathcal H_{10A_1}^*$ mean the group, stratum and arrangement for this specified $T_{\mathrm{irr}}$, not for the union of all five types. The other four have the distinct marked primitive hulls of @prop:ten-nodal-sextic-marked-glue.
 :::
 
-::: {.proposition #prop:coble-is-the-ten-nodal-sextic-type title="The Coble lattices are the lattices of the type $10A_1$"}
+::: {.proposition #prop:coble-is-the-ten-nodal-sextic-type title="The Coble lattices belong to the integral ten-nodal sextic component"}
 
-Let $Z$ be an irreducible sextic of type $T = 10A_1$, so that $Z$ is rational by @lem:rational_sextic_ten_nodes, and $X$ is the K3 cover of the Coble surface (@def:coble-surface) $S = X/\iota$.
+Let $Z$ have singular type $T_{\mathrm{irr}}$ with root lattice $10A_1$, so that $Z$ is rational by @lem:rational_sextic_ten_nodes, and $X$ is the K3 cover of the Coble surface (@def:coble-surface) $S = X/\iota$.
 Then
 $$
 P = \generators{H}\oplus A_1^{\oplus 10} \cong \latI_{1,10}(2) = S_\Co,
@@ -306,9 +308,87 @@ In particular $\dim D(Q) = 9$.
 
 ::: {.proof}
 
-The saturation (@def:saturation) of $\generators H\oplus L$ inside $H^2(X;\ZZ)$ is $(\ZZ/2)^{l'-1}$, where $l'$ is the number of irreducible components of $Z$ [@YZZ25 §5.3]; for an irreducible sextic $l' = 1$, so no saturation occurs and $P = \generators H\oplus L$.
+The quotient of the primitive hull $P$ by $\generators H\oplus L$ is $(\ZZ/2)^{l'-1}$, where $l'$ is the number of irreducible components of $Z$ [@YZZ25 §5.3]; for an irreducible sextic $l' = 1$, so no saturation occurs and $P = \generators H\oplus L$.
 With $H^2 = 2$ and $L = A_1^{\oplus 10} = \generators{-2}^{\oplus 10}$ this is $\generators 2\oplus\generators{-2}^{\oplus 10} = \latI_{1,10}(2)$, which is $S_\Co$ by @prop:coble-invariant-lattice.
 Taking orthogonal complements in $\lkt$ gives $Q = T_\Co$, and the polarized-K3 dimension corollary (@cor:m-polarized-k3-dimension) gives the dimension.
+:::
+
+::: {.theorem #thm:five-ten-nodal-sextic-types title="The five components of the ten-node sextic stratum"}
+Over $\CC$, the reduced sextics with exactly ten ordinary nodes and no other singularities have exactly five singular types. They are distinguished by component-degree partitions $6$, $5+1$, $4+2$, $3+3$, and $4+1+1$, with the internal node counts and genera below. Each component has dimension seventeen. Only the first is $T_{\mathrm{irr}}$.
+:::
+
+::: {.proof}
+Let \(\Sigma_{10}\subset\mathbb P^{27}\) be the locus of reduced plane sextics with exactly ten ordinary nodes and no other singularities. Write \(Z=\bigcup_{i=1}^l Z_i\) for the distinct irreducible components, \(d_i=\deg Z_i\), and \(\delta_i\) for their self-nodes. Every intersection between distinct components is transverse, no three components meet at a point, and no intersection is a self-node of a component (otherwise the total curve would not have an ordinary node). Bézout and the genus formula therefore give
+
+\[
+\sum_i d_i=6,\qquad
+\sum_i\delta_i+\sum_{i<j}d_i d_j=10,\qquad
+0\le\delta_i\le(d_i-1)(d_i-2)/2.
+\]
+
+The only partitions of 6 with \(\sum_{i<j}d_id_j\le10\) are \(6,5+1,4+2,3+3,4+1+1\). Indeed a largest part at most 3 gives at least 11 crossings except for \(3+3\); the partitions with largest part 4 or greater are precisely those listed. The node equation determines the internal counts uniquely, up to exchanging the two cubics.
+
+| Component degrees | Self-node counts | Intersection nodes | Genera of normalized components |
+| --- | --- | ---: | --- |
+| \(6\) | \(10\) | 0 | \(0\) |
+| \(5+1\) | \(5,0\) | 5 | \(1,0\) |
+| \(4+2\) | \(2,0\) | 8 | \(1,0\) |
+| \(3+3\) | \(1,0\) | 9 | \(0,1\) |
+| \(4+1+1\) | \(1,0,0\) | 9 | \(2,0,0\) |
+
+Each row is realized and gives exactly one irreducible component, as follows. For every \(d_i,\delta_i\) in the table, the irreducible nodal Severi variety is nonempty, irreducible, and has dimension \(\binom{d_i+2}{2}-1-\delta_i\). For an independent modern reference with the full nonemptiness bound, see Christ–He–Tyomkin, [*On the Severi problem in arbitrary characteristic*, Publ. Math. IHÉS 137 (2023), Proposition 6.3, pp. 36–37, and Theorem 7.1, p. 40](https://www.numdam.org/item/10.1007/s10240-022-00135-x.pdf#page=40). Their decorated irreducible loci are nonempty for \(0\le\delta_i\le p_a(d_i)\), and the general curve is nodal; the exactly-nodal locus is open in the decorated locus and its finite-fiber image is the stated Severi variety. Lines and smooth conics are simply the corresponding open linear systems.
+
+Take the product of these varieties and restrict to the nonempty open locus of transverse pairwise intersections, avoiding the finitely many self-nodes and all triple intersections. Such general position exists by general projective translates: the action on \(\mathbb P^2\) is transitive, so general translates meet transversely along smooth loci and avoid the specified finite sets; then the next component can avoid all previous intersection points. Multiplication of the component equations maps this product to the indicated row of \(\Sigma_{10}\). Its fibers are finite by unique factorization, including when degrees repeat. The image is constructible and irreducible, and its dimension is
+
+\[
+\sum_i\left(\frac{d_i(d_i+3)}2-\delta_i\right)
+=\frac{6^2+3\cdot6}{2}-10=17.
+\]
+
+By YZZ, Introduction and §2.1, every component of \(\Sigma_{10}\) has dimension 17. The closure within \(\Sigma_{10}\) of each row is consequently a component. Different rows cannot be dense in the same irreducible component: disjoint dense constructible subsets of an irreducible Noetherian space would contain intersecting nonempty opens. The finite union of the five rows exhausts \(\Sigma_{10}\), so there are exactly five components. In fact equisingular deformation preserves the component degrees and internal genera, by simultaneous normalization of a nodal equisingular family; the dimension argument already establishes the component count without needing that additional fact.
+
+Only the first row is the rational irreducible nodal Severi locus. The numerical equality in @cor:ten-nodal-sextic-dimension is valid for every row, but equality of the loci, primitive lattices, or period groups does not follow from that equality.
+
+
+:::
+
+::: {.proposition #prop:ten-nodal-sextic-marked-glue title="Primitive hull and node-permutation stabilizer for each ten-nodal type"}
+For the five types of @thm:five-ten-nodal-sextic-types the primitive hull $P$ of $B=\ZZ H\oplus A_1^{\oplus10}$ has $P/B\simeq(\ZZ/2)^{l-1}$ generated by the ramification words specified below. Its discriminant length is respectively $11,9,9,9,7$, with $\delta=1$ in all five cases. Its exact group fixing $H$ and preserving the set of ten effective node roots is respectively
+$$\mathfrak S_{10},\quad\mathfrak S_5\times\mathfrak S_5,\quad\mathfrak S_8\times\mathfrak S_2,\quad\mathfrak S_9,\quad(\mathfrak S_4\times\mathfrak S_4)\rtimes C_2.$$
+These are marked lattice stabilizers, not a new geometric monodromy assertion. Only the first type has $P=S_\Co$ and $P^\perp=T_\Co$.
+:::
+
+::: {.proof}
+Let \(H\) be the pullback of the line class on the resolved double sextic, and \(r_j\), \(1\le j\le10\), the effective exceptional roots above the nodes. Put
+
+\[
+B=\mathbb ZH\perp\bigoplus_{j=1}^{10}\mathbb Zr_j
+ \simeq I_{1,10}(2),\qquad P=\operatorname{Sat}_{H^2(X,\mathbb Z)}B.
+\]
+
+Here \(H^2=2,\ r_j^2=-2\). In the nodal case the covering involution fixes \(B\) pointwise; by [@YZZ25, v2, Corollary 5.4, Lemmas 5.6--5.7 and Proposition 5.9], \(P/B\cong(\mathbb Z/2)^{l-1}\), generated by the classes of the ramification components. See also the original nodal result [@YZ23, Proposition 3.4]. This is a statement about the primitive hull, not an assumption that every surface has generic Picard rank.
+
+Here is the explicit embedded glue. Blow up the ten nodes of \(\mathbb P^2\); the branch components are their disjoint smooth proper transforms. For \(Z_i\), the pullback of its proper transform is twice its ramification component class. Its class in \(A_B=B^\vee/B\cong\mathbb F_2^{11}\), in the coordinates \(H/2,r_1/2,\ldots,r_{10}/2\), is
+
+\[
+w_i=(d_i\bmod2,\ {\bf1}_{I_i}),
+\]
+
+where \(I_i\) consists of the intersection nodes of \(Z_i\) with the other components. The self-node multiplicity two drops out modulo \(B\); the intersection-node multiplicity one contributes its coordinate. Signs likewise do not matter modulo \(B\). Thus \(G=P/B=\langle w_i\rangle\), and their sum is zero. The finite quadratic form on \(A_B\) is \((a-\operatorname{wt}(x))/2\bmod2\mathbb Z\) for binary coordinates \((a,x)\). Directly, \(A_P=G^\perp/G\) (pairing with \(P\) is equivalent to annihilating \(G\) in \(A_B\)). Each row has at least one self-node, which is outside every glue-word support; its class \(r_j/2\) belongs to \(G^\perp\) and has square \(-1/2\bmod2\mathbb Z\). Hence the discriminant parity is 1 in every row, and the length is \(11-2(l-1)\). The orthogonal complement \(Q=P^\perp\) has the opposite finite quadratic form by unimodular primitive gluing.
+
+More precisely, writing \(\Delta=\{r_1,\dots,r_{10}\}\), the finite group \(O(P,H,\Delta)\) of isometries fixing \(H\) and preserving \(\Delta\) as a set is **exactly the stabilizer of \(G\) under the node permutations \(S_{10}\)**. An isometry in this group is determined on \(P_\mathbb Q=B_\mathbb Q\); conversely a permutation extends to \(P\) iff it preserves \(G\), because \(P\) is its full inverse image in \(B^\vee\).
+
+| Degrees | \([P:B]\) | \(|A_P|=|A_Q|\) | \(O(P,H,\Delta)\) |
+| --- | ---: | ---: | --- |
+| \(6\) | 1 | \(2^{11}\) | \(S_{10}\) |
+| \(5+1\) | 2 | \(2^9\) | \(S_5\times S_5\) |
+| \(4+2\) | 2 | \(2^9\) | \(S_8\times S_2\) |
+| \(3+3\) | 2 | \(2^9\) | \(S_9\) |
+| \(4+1+1\) | 4 | \(2^7\) | \((S_4\times S_4)\rtimes C_2\) |
+
+In each two-component case there is a single nonzero glue word, with intersection support of size 5, 8, or 9. Its stabilizer is precisely the product of symmetric groups on the support and its complement. In the last case, the two line words have \(H\)-coordinate one, each with five node coordinates; their supports share the unique line–line node and otherwise are disjoint four-element sets (the two line–quartic intersections). Their sum is the even \(H\)-coordinate quartic word. An allowed permutation fixes or interchanges the two line words, so it fixes the line–line node and the sole quartic self-node, and independently permutes the two four-element sets with the option of exchanging them. This proves the final group. These are exact marked arithmetic stabilizers on \(P\), not an assertion about geometric monodromy or about surjectivity of arbitrary restriction maps from the whole K3 lattice.
+
+
 :::
 
 ::: {.proposition #prop:sextic-cover-involution-on-root-lattice title="The covering involution on the root lattice"}
@@ -370,7 +450,7 @@ This is [@YZZ25, Thm. 4.1, Lem. 4.8 and Thm. 4.11].
 
 Let $\Gamma_W$ be the normalizer of the Weyl group (@def:weyl-group) (@def:group) $W = W(L)$ in the group $\Gamma_1$ of @thm:git-equals-looijenga, transported to $H^2(X;\ZZ)$ by a marking.
 Then $\Gamma_T$ is the restriction $\Gamma_W|_Q$ of $\Gamma_W$ to $Q$ [@YZZ25, §4.2].
-For $T = 10A_1$, $L = \bigoplus_{i=1}^{10}\ZZ\alpha_i$ with $\alpha_i^2 = -2$, and $W(L)$ is generated by the reflections $s_{\alpha_i}$, each of which acts by $-1$ on $\ZZ\alpha_i$ and fixes the other summands, so
+For $T=T_{\mathrm{irr}}$, $L=\bigoplus_{i=1}^{10}\ZZ\alpha_i$ with $\alpha_i^2 = -2$, and $W(L)$ is generated by the reflections $s_{\alpha_i}$, each of which acts by $-1$ on $\ZZ\alpha_i$ and fixes the other summands, so
 $$
 W(L) = \theset{\pm 1}^{10},
 \qquad
@@ -404,14 +484,16 @@ with $N = M^{\perp L_{\mathrm{K3}}}$ [@DK13, §3]; for the pair $M = \generators
 The displayed quotients concern different moduli data, and neither computes transport merely by describing isomorphism classes. The corrected marked ample theory is [@AE25, Theorem 4.7 and Corollary 4.8], with a fixed very irrational ample class in the invariant lattice; for the unpolarized involution problem the actual marked space and its quotient are [@AEH24, Definition 2.2, Lemmas 2.7--2.8 and Theorem 2.10]. The discriminant condition for an ambient K3 isometry preserving $M$ is equality of the two discriminant actions under the gluing anti-isometry, not triviality of either action separately. Triviality follows when $M$ is fixed pointwise. Accordingly @cor:coble-invariant-marking-monodromy gives the stable positive group for the invariant-marked stack on the specified component, whereas @thm:gamma-co-is-the-stack-monodromy gives $\Gamma_\Co=\Orth^+(T_\Co)$ for the actual unmarked stack. The restriction to the *stable* Enriques arithmetic group in @prop:gamma-co-images(1) does not lift the full unmarked Coble monodromy. The actual comparison of lattice systems on stacks is @thm:coble-vhs-marking-cover.
 :::
 
-::: {.question #qst:sextic-group-comparison title="The comparison of the three bases"}
+::: {.question #qst:sextic-group-comparison title="The presentation bases and the remaining resultant-family sign"}
 
 $\fco$ is the arithmetic quotient of $D(T_\Co)$ by $\Gamma_\Co=\Orth^+(T_\Co)$ (@def:gamma-co-groups and @thm:gamma-co-is-the-stack-monodromy). On the effective labelled plane base $B=V/\PGL_3$ the specified family's image $\Gamma_\Co(B)$ is contained in the stable positive group, a proper subgroup of $\Gamma_\Co$. By @thm:gamma-co-is-stable(2), its index in the stable group is one or two; the remaining question is the central sign for this particular integral lift (@qst:gamma-co-sign-is-realised). The cusp counts for the stable quotient are therefore not counts for the universal unmarked group.
 The unlabelled base $\bar B$ has $\Gamma_\Co(\bar B)\subseteq\Gamma_{10A_1}$, and
 $$\widetilde\Orth^+(T_\Co)\;\iscontainedin\;\Gamma_{10A_1}\;\iscontainedin\;\Orth^+(T_\Co)$$
 with both inclusions strict (@lem:ten-a1-permutation-forces-strictness and the index $12\,951\,552>1$ of @thm:gamma-co-sextic-group(3)); the index of $\Gamma_\Co(B)$ in $\Gamma_\Co(\bar B)$ is $10!$ (@lem:gamma-co-labelled-index), the index of $\Gamma_{10A_1}$ in $\Orth^+(T_\Co)$ is $12\,951\,552$ (@thm:gamma-co-sextic-group(3)), and that of $\Gamma_\Co(B)$ in $\Gamma_{10A_1}$ is $10!$ times the open index $[\widetilde\Orth^+(T_\Co):\Gamma_\Co(B)]$, which is @qst:gamma-co-sign-is-realised.
-The ten nodes determine the sextic in a fixed plane by Bézout, but this does not show that the map $\bar B\to M_\Co$ forgetting the plane model is birational: different plane models of one surface can occur (@prop:coble-plane-model-comparison and @rmk:d2-what-is-open(2)). The arithmetic model $\Gamma^{\mathrm{cong}}_{\Co,2}\intersect\Orth^+(T_\Co)$ of $\Gamma_{\Co,2}$ is a different group (@thm:coble-monodromy-versus-enriques).
+The ten nodes determine the sextic in a fixed plane by Bézout. The actual plane-model forgetful functor is not full and is not injective on isomorphism classes, by the explicit Bertini and Cremona comparisons in @prop:coble-plane-model-comparison. Thus plane presentations and intrinsic surfaces are already proved to be different moduli objects. The arithmetic model $\Gamma^{\mathrm{cong}}_{\Co,2}\intersect\Orth^+(T_\Co)$ of $\Gamma_{\Co,2}$ is a different group (@thm:coble-monodromy-versus-enriques).
 The actual polarized group contains the stable positive group and equals $R_{\gent}\cap\Orth^+(T_\Co)$, by @thm:gamma-co-is-the-stack-monodromy. It is not contained in the plane-presentation bound $\Gamma_{10A_1}$ (@prop:coble-monodromy-equality-false). The particular labelled polarized family has monodromy $\Gamma_\Co(B)$ and maps to the actual stack, so its image is contained in the actual group.
+
+The remaining unknown in this question is exactly the index-one-or-two central-sign question for the specified resultant-square-root family $B$, owned by research#663. The equation-marked family and the universal cover stacks have their separately proved images; replacing $B$ by either of them changes the question.
 :::
 
 ::: {.proposition #prop:sextic-root-lattice-counts title="Root lattices of plane sextics"}
@@ -2535,9 +2617,9 @@ Choose an fppf-local representative $L$ of $a$ and put
 $$
 M=i^*L\otimes\omega_{C/B}^{-k},\qquad N=p_*M.
 $$
-Every geometric fibre of $M$ is trivial on $\PP^1$. Proper flat perfect cohomology and base change ([Stacks Project, Lemma 75.25.4, Tag 0CTM](https://stacks.math.columbia.edu/tag/0CTM)) make $Rp_*M$ perfect and compatible with derived base change. Its geometric derived fibres are one-dimensional in degree zero and zero otherwise; cancellation of invertible differential blocks makes it a line in degree zero locally. Hence $N$ is invertible and evaluation $p^*N\to M$ is an isomorphism, including after arbitrary base change. The same reasoning gives $p_*\OO_C=\OO_B$ and $f_*\OO_S=\OO_B$ universally, the latter using rational surface fibres.
+Every geometric fibre of $M$ is trivial on $\PP^1$. Proper flat perfect cohomology and base change (Stacks Project, Lemma 75.25.4, Tag 0CTM [@stacks-0CTM]) make $Rp_*M$ perfect and compatible with derived base change. Its geometric derived fibres are one-dimensional in degree zero and zero otherwise; cancellation of invertible differential blocks makes it a line in degree zero locally. Hence $N$ is invertible and evaluation $p^*N\to M$ is an isomorphism, including after arbitrary base change. The same reasoning gives $p_*\OO_C=\OO_B$ and $f_*\OO_S=\OO_B$ universally, the latter using rational surface fibres.
 
-Replace $L$ by $L\otimes f^*N^{-1}$. Evaluation gives its canonical branch rigidification. On overlaps, two normalized representatives are locally isomorphic because they represent the same fppf Picard section ([Stacks Project, Section 108.9, Tag 0DMD](https://stacks.math.columbia.edu/tag/0DMD)). A local isomorphism can be uniquely corrected to preserve the branch rigidifications: its discrepancy is a unit on $C$, hence a unique base unit and therefore a unique unit on $S$. These unique corrected arrows satisfy the cocycle. Effective fppf descent of invertible sheaves gives the global normalized representative. Uniqueness gives base-change compatibility and all tensor coherence.
+Replace $L$ by $L\otimes f^*N^{-1}$. Evaluation gives its canonical branch rigidification. On overlaps, two normalized representatives are locally isomorphic because they represent the same fppf Picard section (Stacks Project, Section 108.9, Tag 0DMD [@stacks-0DMD]). A local isomorphism can be uniquely corrected to preserve the branch rigidifications: its discrepancy is a unit on $C$, hence a unique base unit and therefore a unique unit on $S$. These unique corrected arrows satisfy the cocycle. Effective fppf descent of invertible sheaves gives the global normalized representative. Uniqueness gives base-change compatibility and all tensor coherence.
 
 Every other representative is uniquely the normalized one tensored by a base line; recover that line as $p_*(i^*L\otimes\omega_{C/B}^{-k})$. This proves the direct sum and product-stack assertions, including arrows. Relative ampleness is unchanged by a base twist and is fppf local. The proof uses the intrinsic relative branch of $\mathcal C$, not merely fibrewise conditions on an object of $\mathcal C^{\mathrm{fib}}$. It also works for the arithmetic branch-pair functor wherever the same smooth genus-zero branch, anti-bicanonical relation and rational-fibre hypotheses hold.
 :::
@@ -2844,7 +2926,7 @@ Its dimensions are $9,12,3$, respectively, and both $H^2(S,\Theta_S(-\log C))$ a
 :::
 
 ::: {.proof}
-The logarithmic tangent identity and exact sequence are [Cynk--van Straten, *Infinitesimal deformations of double covers of smooth algebraic varieties*, Math. Nachr. 279 (2006), §2, equation (2.1) and Propositions 2.1--2.2](https://arxiv.org/abs/math/0303329). The hypotheses are a smooth double cover and a smooth branch divisor, as here. In local coordinates $z^2=f$, an invariant vector field descends exactly to a derivation preserving $(f)$; such a derivation lifts equivariantly. This proves the identity without a cotangent-pullback assertion.
+The logarithmic tangent identity and exact sequence are [@CS06a, §2, equation (2.1) and Propositions 2.1--2.2]. The hypotheses are a smooth double cover and a smooth branch divisor, as here. In local coordinates $z^2=f$, an invariant vector field descends exactly to a derivation preserving $(f)$; such a derivation lifts equivariantly. This proves the identity without a cotangent-pullback assertion.
 
 The contraction $\Theta_X\simeq\Omega_X^1$ with the holomorphic two-form reverses the involution eigenspaces. Thus
 $$
@@ -2861,7 +2943,7 @@ $$
 h^0(L)=1,\qquad h^2(L)=h^0(3K_S)=0,\qquad
 \chi(L)=1+3K_S^2=-2,
 $$
-so $h^1(L)=3$. The perfect complex $Rf_*L$ commutes with derived base change by [Stacks Project, Tag 0B91](https://stacks.math.columbia.edu/tag/0B91). Cancel differential blocks invertible at the central point. On a neighborhood it is represented by $E^0\to E^1$ of ranks one and three, with zero central differential. Let $Z$ be the zero scheme of this differential. A section lifting the central generator is locally a generating section of $E^0$ killed by the differential, so it exists exactly on test bases factoring through $Z$.
+so $h^1(L)=3$. The perfect complex $Rf_*L$ commutes with derived base change by Stacks Project, Tag 0B91 [@stacks-0B91]. Cancel differential blocks invertible at the central point. On a neighborhood it is represented by $E^0\to E^1$ of ranks one and three, with zero central differential. Let $Z$ be the zero scheme of this differential. A section lifting the central generator is locally a generating section of $E^0$ killed by the differential, so it exists exactly on test bases factoring through $Z$.
 
 The differential of these three equations is the obstruction to lifting the branch section. The sequence
 $$

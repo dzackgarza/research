@@ -105,7 +105,7 @@ The *discriminant generator length* of a lattice $L$ is $\ell(L)\definedas\ell(A
 
 ::: {.proposition #prop:discriminant-nondegenerate title="Nondegeneracy and polarization of discriminant forms"}
 
-The bilinear discriminant form (@def:discriminant) $A_L$ is nondegenerate (@def:polarization).
+For a symmetric nondegenerate integral lattice $L$, the bilinear discriminant form (@def:discriminant) $A_L$ is nondegenerate (@def:polarization), by @prop:metric-mixed-biduality and @thm:metric-discriminant-perfect-linking.
 For even (@def:even-bilinear-form) $L$, the quadratic refinement $A_{L,q}$ has bilinearization given by postcomposition of $\bar{\beta}_L$ with
 $$
 d_L\colon

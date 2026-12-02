@@ -23,15 +23,12 @@ A fundamental polyhedron $P$ for the Weyl group of a hyperbolic lattice acting o
 Such a polyhedron is computed by Vinberg's algorithm [@Vin75, §1.4].
 :::
 
-::: {.conjecture #conj:coble-ksba-semitoroidal-morphism title="The KSBA compactification of $\fco$ maps to a semitoroidal one"}
+::: {.conjecture #conj:coble-ksba-semitoroidal-morphism title="The unpolarized Coble compactification and its semifan"}
+The original unpolarized goal is to construct a geometric compactification of the intrinsic Coble surface moduli, with its actual objects, isomorphisms and stable limits, and to compare it with the arithmetic period quotient $F_\Co$. A KSBA realization must specify the relative pair functor, divisor and coefficients and prove the independence or descent of any auxiliary polarization; the notation $\overline F_\Co^{\mathrm{KSBA}}$ does not define that missing datum. This is @qst:coble-unpolarized-compactification and research#671.
 
-There is a collection of semifans $\theset{\mcf_I}$, one at each $0$-cusp of $\fco$, such that there exists a morphism
-$$
-\Psi: (\overline{F_\Co})^{\nu} \to \overline{F_\Co}^{\theset{\mcf_I}}
-$$
-from the normalization of the KSBA compactification (@def:ksba-compactification) to the semitoroidal compactification (@def:semitoroidal-compactification) associated with them.
-At the cusp represented by $v_1$, whose boundary lattice is $\latI_{1,8}(2) = (9,9,1)_1$, the Coxeter fan of $T_{\Co}$ refines the semifan $\mcf_{v_1}$.
-Stable Coble surfaces (@def:coble-surface) in the boundary of $\overline{F_\Co}$ admit explicit descriptions in terms of surfaces associated to sub-Dynkin diagrams of Coxeter--Vinberg diagrams (@def:coxeter-vinberg-diagram).
+For that specified geometric compactification, the conjectural comparison is a morphism from its normalization to a semitoroidal compactification $\overline F_\Co^{\{\mathcal F_I\}}$, for a compatible collection of semifans at the zero-dimensional cusps. At a cusp represented by $v_1$, the relevant Coxeter fan is the fan in the hyperbolic cusp lattice $v_1^\perp/\ZZ v_1\cong I_{1,8}(2)$, not a hyperbolic fan of the signature-$(2,9)$ lattice $T_\Co$. The proposed refinement/coarsening and wall relevance must be established for the actual geometric stable divisor. The intended boundary description is by explicit stable component pairs, their conductor and gluing, constructed from the corresponding integral-affine and sub-Dynkin data.
+
+The chosen degree-two and plane-presentation KSBA closures and their normalized arithmetic semitoroidal comparisons are already @cor:coble-polarized-semitoroidal-closures. They are inputs to the full comparison, not replacements for the unpolarized geometric goal. Research#650 owns the comparison, research#679 the actual divisor semifan, and research#669/#740 the stable constructions and constancy/reconstruction.
 :::
 
 ## Acknowledgements
