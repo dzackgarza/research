@@ -47,7 +47,7 @@ The statements are local. Let $U\subseteq X$ be open with a frame $e_1,\ldots,e_
 Assume (1), and let $Z\subseteq U$ be the closed subset where $\det G(x)=0$. On a manifold each point is closed, so $Z=\emptyset$. Let $X$ be a smooth scheme over $k$. It is locally of finite type over a field, so its underlying space is Jacobson [@stacks-02J6, Lemma 29.16.10]. Then $U$ is Jacobson, and a closed point of $U$ is closed in $X$ [@stacks-005X, Lemma 5.18.5]. If $Z\neq\emptyset$, then $Z$ contains a closed point of $U$ [@stacks-005U, Definition 5.18.1]. At this closed point of $X$ the form $g_x$ is degenerate, which contradicts (1). Hence $Z=\emptyset$, which is (4). $\square$
 :::
 
-::: {.definition #def:calculus-isometric-endomorphism title="Endomorphisms compatible with metrics" defines="endomorphism compatible with a metric; isometric endomorphism"}
+::: {.definition #def:calculus-isometric-endomorphism title="Endomorphisms compatible with metrics" defines="endomorphism compatible with a metric"}
 Let $X$ be a scheme and $F\in\operatorname{End}_{\mathcal O_X}(E)$ for $(E,g)$ a metric $\mathcal O_X$-module (@def:calculus-metric-module). We say $F$ is *compatible with $g$* if
 $$
 g(F(s),F(t))=g(s,t)\qquad\forall s,t\in E,
