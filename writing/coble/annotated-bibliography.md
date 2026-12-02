@@ -134,6 +134,8 @@ Valery Alexeev, Philip Engel, D. Zack Garza, Luca Schaffler. *Compact moduli of 
 
 Valery Alexeev, Philip Engel, Changho Han. *Compact moduli of K3 surfaces with a nonsymplectic automorphism* (2024). [@AEH24] [Open in Zotero](zotero://select/library/items/JMUYJJ7Q).
 
+**Version note.** The numbered PDF locators below follow [arXiv:2110.13834v1](https://arxiv.org/pdf/2110.13834v1) (26 October 2021). The fixed-$j$ proof uses the [author manuscript dated 13 September 2022](https://hanchangho.github.io/Papers/nonsympK3.pdf): v1 Theorem 3.24, p. 12, corresponds to Theorem 3.26, p. 15; v1 Theorem 3.23, p. 11, corresponds to Theorem 3.24, p. 13. Definition 3.7, p. 9, in the author manuscript defines the normalized stable-pair compactification.
+
 - [Def. 3.1, PDF p. 6](<file:///home/dzack/Zotero/storage/URNR4MW8/local-write-api-1782660018609-78ZHA45V-2110.13834.pdf#page=6>) — Stable K3 pair requires $\omega_S\cong\mathcal O_S$, ample $D$, and no log centers in $D$.
 - [Definitions 3.17–3.18, PDF p. 9](<file:///home/dzack/Zotero/storage/URNR4MW8/local-write-api-1782660018609-78ZHA45V-2110.13834.pdf#page=9>) — For involutions, tests compatibility at an isotropic plane $J'$ by checking that the sublattice cut out in $(J')^\perp/J'$ is independent of the isotropic line $J\subset J'$ used to compute it.
 - [Definition 3.22 and Theorem 3.23, PDF p. 11](<file:///home/dzack/Zotero/storage/URNR4MW8/local-write-api-1782660018609-78ZHA45V-2110.13834.pdf#page=11>) — If $R$ is recognizable, identifies the stable-pair compactification of $F_\rho$ with the semitoroidal compactification for a unique semifan $\mathfrak F_R$.
@@ -558,7 +560,7 @@ locations in this book.
 ### Source versions and theorem numbers
 
 The annotations use the published AEGS numbering. For the following
-papers, the numbered statements were checked in the indicated arXiv
+papers, the numbered statements were checked in the indicated
 versions. A citation number inside an older paper need not agree with
 the current source.
 
@@ -568,6 +570,7 @@ the current source.
 | [@AE23] | 2101.12186v3 | The intermediate-compactification theorem is Theorem 5.14; older references to Theorem 7.18 refer to an earlier numbering. |
 | [@AET23] | 1903.09742v3 | Extension to divisor and stable models is Theorem 3.14; AEGS cites an earlier Theorem 3.12. |
 | [@AE22] | 2208.10383v2 | Construction 6.16 is the Symington construction; Theorems 7.4 and 8.3 supply the equivariant mirror and Kulikov constructions. |
+| [@AEH24] | arXiv:2110.13834v1 for the bibliography's PDF locators; author manuscript dated 13 September 2022 for the fixed-$j$ proof | Fixed-curve recognizability is v1 Theorem 3.24, p. 12, and author-manuscript Theorem 3.26, p. 15. The general semitoroidal theorem is respectively Theorem 3.23, p. 11, and Theorem 3.24, p. 13. The fixed-$j$ proof also uses author-manuscript Definition 3.7, p. 9. |
 | [@EF21] | 1609.08031v2 | The almost-toric existence statement is Theorem 5.4, cited with the earlier number 5.3 in AE22. |
 | [@ABE22] | 2002.07127v5 | Definitions 5.9--5.11 retain local singularity data; Definitions 5.17--5.21 specify divisors and compatible triangulations. |
 | [@AE25] | 2505.22557v4 | Remark 5.11 corrects the stack assertion of AE23, Theorem 2.11. |
@@ -687,7 +690,7 @@ parameters describe points within them; see
 **The recognizable divisor used for involutions.**
 Alexeev--Engel--Han, *Compact moduli of K3 surfaces with a
 nonsymplectic automorphism*, proves recognizability for the fixed
-curve of genus at least two [@AEH24, Theorem 3.24]. Its quotient-pair
+curve of genus at least two [@AEH24, Theorem 3.24, arXiv:2110.13834v1, p. 12; Theorem 3.26, author manuscript dated 13 September 2022, p. 15]. Its quotient-pair
 construction appears in §4. The genus hypothesis is part of the
 result; applying it to a rational fixed curve would require a
 separate argument. This is a specific input to AEGS §4.1 and to the
