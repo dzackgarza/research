@@ -1,0 +1,45 @@
+research#650 (A7), acceptance against the original question
+Reviewed contribution: 230129a19c (base ce4e620171f974bc373a79effd92a3c9819ac1c5)
+
+Original question (read directly from issue #650): prove the normalized KSBA/semitoroidal comparison for the specified polarized Coble pairs with the explicit semifan and all retained geometric obligations. A7 lists A5, the ramification-semifan restriction identity, injection that the stable quotient determines its marked root, and an explicit cusp computation. Acceptance requires a proof or refutation on `writing/`, with a computation only together with the theorem reducing the question to it, and every open-form consumer updated.
+
+1. A5 / root-orbit input: MET as an input, not reproved or re-credited.
+   Use the existing root-orbit theorem `cor:coble-root-orbit-unique(1)` and the B2/cusp theorems. No claim about #739's normalized arithmetic restriction is assigned to this contribution.
+
+2. Ramification-semifan restriction identity and normalized closure: MET by existing input, unchanged.
+   `cor:coble-polarized-semitoroidal-closures` and its normalization/stable-pair birationality inputs remain in force. The normalized theorem was not used as if it were an unpolarized KSBA stack or as proof of marked-root Torelli.
+   Source scope: writing/coble/stable-limits/ksba.md:343-349 and writing/coble/heegner-report/coble-heegner-research-report.md:2257.
+
+3. Marked-root injection (stable pair induces Gamma_Co,2 transport): REFUTED.
+   `ex:coble-no-moduli-loss-counterexample`, writing/coble/stable-limits/ksba.md:493-520, gives one AEGS cusp-five degeneration with two permitted degree-two markings. The stable pair and literal cusp are identical, while the marked T_Co-roots are r12 and r13 in different actual Gamma_Co,2-orbits.
+   Allowing the transporter inside Gamma_En,2 satisfies AEGS Definition 2.6. B2 and `thm:cusp-diagram-tco(1)` preserve the literal cusp line. The inverse identity h_1^{-1}(r13)=h_0^{-1}(r12) preserves the actual vanishing representative. Hence this is a legitimate counterexample, not an invalid non-Gent relabelling.
+   The projected invariant q_W equals 1 for r12 and 0 for r13, with eta_5 projecting to zero. Signs and cusp translations do not alter it, so no actual Gamma_Co,2 transporter exists. The counterexample is the reducing theorem for accepting the exact computation.
+   This refutes the forward implication of the marked-root boundary Torelli assertion. It does not refute the arithmetic orbit partition or normalized comparison and does not address the converse as a separate necessary implication because the claimed equivalence has already failed.
+
+4. Explicit cusp comparison: REFUTED in the coincidence direction.
+   AEGS Example 4.14 supplies an actual Kulikov model, Enriques dlt quotient and stable contraction. Folded labels 12 and 13 have zero monodromy coordinate and therefore both root conditions are compatible with that same model. Their KSBA stable pairs are identical, not merely cone-equal. This answers `qst:cusp-five-stable-pairs`: root decorations 12 and 13 are not separated.
+   Correct scope: writing/coble/stable-limits/ksba.md:501-520 and :529-536. Folded map (11,12,13,14) -> (16,17,18,19) has lengths (0,0,0,2). The erroneous direct-index tuple (1,0,0,0) is not used.
+
+5. Conditional decorated transport: not supplied, but not contradicted.
+   The counterexample does not construct a decorated semitoroidal comparison satisfying the decorated-boundary and compatible-comparison hypotheses of `lem:coble-root-separation-transport`. Those hypotheses remain conditional. No decorated semitoroidal injection or identification is asserted.
+   Source scope: writing/coble/stable-limits/ksba.md:464-484 and writing/open-questions.md:63.
+
+6. Every page citing the open form: MET.
+   - writing/coble/stable-limits/ksba.md:343-349 (residual marked-root assertion false); 447-460 (two conventions and decided content); 493-520 (counterexample and proof); 529-536 (arithmetic quotient distinguished from KSBA pair and cusp-five answer).
+   - writing/open-questions.md:63 (marked-root injection refuted and Target B residual); 70 (cusp-five separation answered negatively).
+   - writing/coble/heegner-report/coble-heegner-research-report.md:2257 (normalized closure independent of marked-root injection); 2264-2265 (marked-root injection refuted, direct comparison and Target B remain open).
+   No `conj:no_moduli_loss`, `qst:cusp-five-stable-pairs` or `prob:ksba_semitoroidal_comparison_residual` open form remains; the old conjecture identifier is mentioned only inside the counterexample's historical explanation.
+
+7. Independent mathematical review and computation: MET.
+   - smx60a6uy/m1, `gent-counterexample.md`, and smx60a6uy/m2, `REPORT-v2.md`, independently accept the allowed-group counterexample after rejecting the non-Gent shortcut.
+   - `/opt/math/bin/python computations/reports/coble_650-cusp-five-marking-audit.py`: exit 0, output in `computations/reports/coble_650-cusp-five-marking-audit-run.txt`.
+   - `/opt/math/bin/python computations/reports/coble_759-cusp5-discriminant-and-orientation.py`: independent replay exit 0, output in `research/ksba-comparison/checks/cusp5-certificate-replay.txt`.
+   - Ledger gate: `REFUTED #2`, with compute and model checks, in `research/ksba-comparison/proof.md`.
+
+8. Explicitly separate obligations: not claimed.
+   #671 Target B (direct projective construction, stable divisor agreement with Heegner specialization and all four period-map compatibilities) and #669's direct degeneration chain remain open. #784 C1-C5 folding and #860 finite-class classification are not used. Cusp-245 conditional section-ring/base-change results are not used as regular realization. #739 and #796 inputs are not reassigned, reproved or re-credited.
+
+9. Documentation verification limits: not a render or CI acceptance.
+   `python3 scripts/docs_check.py --source` fails on pre-existing missing-bibliography-key findings, none on the three edited pages (see research/ksba-comparison/checks/docs-source.txt). The `docs-lint` wrapper is blocked by absent shared ~/.pandoc bibliography. The direct Pandoc render begins and fails with `withBinaryFile: does not exist` (see research/ksba-comparison/checks/render-ksba.txt). No full render, engineering suite or CI gate is claimed.
+
+Conclusion: the remaining assigned A7 obligation—the marked-root injection and its explicit cusp comparison—is decided negatively by an actual permitted marked cusp-five degeneration and exact arithmetic invariant. All its consumers are updated. No normalized-closure or #671 Target B claim is made.
