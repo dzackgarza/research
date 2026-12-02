@@ -1,2 +1,5 @@
 1. OPEN [goal]: Correct the AEGS rectangle classification at cusp 245 and all affected local quotient and cusp-image statements. — problem.md
 2. REFUTED: The claim that cusp 245 is a double rectangle, and hence the exchanged-end quotient premise, is false by the rendered AEGS Figure 4 and Proposition 4.8. — notes.md
+3. PROVED: The single-rectangle correction, the normalized two-component quotient with exact local indices, and the retained index-two and index-one stable-component types are established under their explicitly separated hypotheses. — checks/3-proof.md
+4. CHECK #3 [self]: PASS: complete statement/hypothesis reading against AEGS Figures 3 and 4, Proposition 4.8, Corollary 4.9, Proposition 6.1, Lemma 6.5(3) and §7.4 and AE Proposition 3.3; separated conditional local quotient from stable classification and open direct Coble obligations. — checks/3-read.md
+5. CHECK #3 [compute]: PASS: recomputed the A1 Jacobian singularity, invariant-variable substitution, Riemann-Hurwitz value g(D)=0, and n=4 label substitution; exact output recorded after correcting two checker API/mistaken-zero errors. — checks/3-compute.md

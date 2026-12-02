@@ -6,3 +6,29 @@
 4. For the primitive length-one model, each end is preserved. Its normalized quotient therefore has two components. Riemann--Hurwitz applied to `E -> E/<elliptic involution>` gives a rational conductor with four distinguished points. Rework the incorrect self-glued elliptic normalization and all dependent claims instead of preserving them by citation.
 5. Total-space vanishing may be reusable independently of the rectangle case, but its central normalization, conductor, positivity and null-curve corollaries need rederivation. The alternate exchanged-end branch examples are explicitly not cusp-245 smoothings and cannot answer the corrected problem.
 6. Scope: repair the source-level falsity and derive the corrected local quotient. Keep the full #669 dlt quotient, general stable-Proj/component classification and direct regular Coble construction open. No Lean task is introduced.
+
+7. The local normalization is `W_1 disjoint_union W_2`, not V self-glued by a
+   translation. Its conductor is `P^1` with four marked points. Local invariants
+   `a=x^2`, `b=xy`, `c=y^2` give an A1 surface on which the smooth conductor is
+   non-Cartier but twice it is Cartier, so the normalized log Cartier index is
+   exactly two. The same sign calculation on equation (6) gives the nonnormal
+   dualizing index exactly two. The complete argument is in
+   `checks/3-proof.md` and the artefact `computations/reports/669-rectangle-classification.md`.
+8. The published stable-type answer is `_2B~_8` on the index-two cover and
+   `D~_10''` on the index-one cover Z'. Section 7.4 sends cusp 245 into section
+   6.6; there is no one-surface-versus-ends incompatibility at the retained
+   component. This does not identify precontraction W_i with that stable
+   component or compute Baily--Borel descent.
+9. AE Proposition 3.3 gives E on an end as an anticanonical class and the sum of
+   the two normal degrees as zero. The rejected equal-normal-degree step is not
+   replaced by a new numerical value. All K^2, b_2, rho and null-curve formulas
+   dependent on it are deleted, not made conditional under the old model.
+10. The total-space vanishing, restriction and semiampleness argument was
+   rectangle-independent. It survives with no normalization or conductor-degree
+   formula. Its central section-ring result is not a proof of a particular
+   effective contraction or stable gluing.
+11. The obsolete exchanged-end branch-family evidence and its replay files are
+   deleted. The focused red text regression now passes unchanged. The docs
+   source check reaches the book after restoring its untracked bibliography
+   but reports pre-existing missing-key findings only on untouched pages; it is
+   not reported as globally passing.

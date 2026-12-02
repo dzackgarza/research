@@ -1474,13 +1474,13 @@ The double-quotient form of parts 1--3, with the spinor hypothesis of part 4 sep
 Let $e$ be a primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) line and $J$ a primitive isotropic plane of $T_\Co = \alpha^{\perp}_{T_\En}$, viewed in $T_\En$.
 
 1. The lattice $e^{\perp T_\En}/e$ has a vector of square $-2$. So in the AEGS numbering the Enriques $0$-cusp of $e$ is not cusp $1$, and it is one of $2,3,4,5$.
-2. The lattice $J^{\perp T_\En}/J$ has a vector of square $-2$. So the Enriques $1$-cusp of $J$ is not one of the double-rectangle cusps $12,\ 13,\ 14,\ 15,\ 245$, and it is one of $34,\ 35,\ 45,\ 55$.
+2. The lattice $J^{\perp T_\En}/J$ has a vector of square $-2$. So the Enriques $1$-cusp of $J$ is not one of the double-rectangle cusps $12,\ 13,\ 14,\ 15$, and it is one of $34,\ 35,\ 45,\ 55,\ 245$.
 :::
 
 ::: {.proof}
 The sublattice $T_\Co$ is primitive in $T_\En$, being an orthogonal complement, so $e$ and $J$ are primitive and isotropic in $T_\En$. Since $e, J\subset\alpha^{\perp}$, the root $\alpha$ lies in $e^{\perp T_\En}$ and in $J^{\perp T_\En}$. Adding an isotropic vector (@def:isotropic-subspace) orthogonal to $\alpha$ does not change $\alpha^2$, so the class of $\alpha$ in each quotient has square $-2$.
 The hyperbolic lattice (@not:reflection-groups-sign-convention) of the Enriques $0$-cusp $1$ has all norms (@not:lattice-basic-invariants) divisible by $4$, so it has no vector of square $-2$.
-The double-rectangle cusps $12,\ 13,\ 14,\ 15,\ 245$ lie over the segment-flipping $1$-cusp, whose negative quotient is $E_8(2)$ [@AEGS25, Fig. 4], and $E_8(2)$ has all norms divisible by $4$.
+The double-rectangle cusps $12,\ 13,\ 14,\ 15$ lie over the segment-flipping $1$-cusp, whose negative quotient is $E_8(2)$ [@AEGS25, Fig. 4], and $E_8(2)$ has all norms divisible by $4$. Figure 4 draws $245$ with a single rectangle, so the root-square obstruction does not exclude it. This proves only the displayed necessary candidate set, not that every candidate is realized.
 :::
 
 ## Reflection theory and Coxeter data {#sec-coxeter}
@@ -1830,50 +1830,80 @@ whose root coordinates are $\ell$. The point is a Type II ray of the cusp-$2$ Co
 :::
 
 ::: {.proposition #prop:cusp2-typeii-normalization title="The normalized Type II boundary at the null point"}
-At the null point $\ell_{10}=0$, the normalized K3 stable component is the retained $\widetilde D_{16}$ component, namely the 1-cusp $245$ of AEGS Figure 9. Because $245$ is a double rectangle, the Enriques involution of [@AEGS25, Proposition 4.8] flips the dual segment of the half-divisor central fibre and fixes no point of it, so on that fibre it exchanges components instead of acting on one; [@AEGS25, Proposition 6.1], whose hypothesis is an involution acting on one anticanonical surface, therefore does not apply to it. On the normalized *local* quotient pair each component $V$ has $K_V=-D_V$ for its total double boundary $D_V$ by [@AE23, Proposition 3.3(1)], so $K_V+D_V\sim0$ and the local pair has index $1$; $D_V$ is the elliptic curve $E$ at an end and $E_L+E_R$ at an internal component. The index-two type ${}_2\widetilde B_8$ of [@AEGS25, Lemma 6.5(3)] is a single-rectangle label. Which retained Enriques KSBA stable component, if any, this local pair becomes, its boundary-curve count and its stable index all remain conditional on the equivariant contraction and stable-model comparison that the sources do not supply, and [@AEGS25, §7.2] identifies retained K3 stable component types only. In the notation of [@AEGS25, §6.5], under which $\alpha:2={}_2\beta\subset\gamma$ records the type $\alpha$ of $X\to Y$, the type ${}_2\beta$ of the index-two cover $Z\to W$ and the type $\gamma$ of the index-one cover $Z'\to W$, the third entry $\widetilde D_{10}''$ is the type of $Z'$ and not a del Pezzo quotient: the del Pezzo quotient of $X$ is $Y=X/\iota_{\mathrm{dP}}$, a different surface.
-The elliptic anticanonical boundary $E$ of the $\widetilde D_{16}$ component supplies $j(E)$. At 245, the Enriques involution flips the Type II segment and acts on every preserved double curve by nontrivial $2$-torsion translation. The normalized K3 Baily--Borel boundary therefore recovers $j(E)$; Enriques Baily--Borel recovery through [@AEGS25, Theorem 5.9] is a separate statement and cannot use invariance under the two-isogeny, and no quotient of $E$ by negation or four distinguished $A_1$ points is introduced here.
-For an exchanged pair $V,V'$ along a preserved double curve $E$, [@AEGS25, Proposition 4.8] acts there by a nontrivial $2$-torsion translation $\tau\in E[2]\setminus\{0\}$, so the quotient piece has normalization $(V,E)$, self-gluing by $\tau$ and reduced conductor $E/\langle\tau\rangle$. Other double curves of a longer segment are exchanged in pairs and need not give self-gluing, and identifying this local piece with the retained KSBA stable component requires the equivariant contraction and stable-model comparison that the sources do not supply. What the sources do not determine is the segment length, that is the total number of components, which retained stable component if any inherits this local self-gluing, the element $\tau$ itself, and the direct Coble marking.
+At the null point $\ell_{10}=0$, the normalized K3 stable component is the retained $\widetilde D_{16}$ component, namely the $1$-cusp $245$ of AEGS Figure 9. Because $245$ is a single rectangle, [@AEGS25, Proposition 4.8] preserves every component of the Type II half-divisor central fibre. On every elliptic double curve the involution has exactly four fixed points, and there are no other fixed points on that fibre.
+
+Suppose that a regular half-divisor model in the scope of Proposition 4.8 realizes the primitive length-one invariant of @prop:cusp2-245-typeii-model, so that $X_0=V_1\cup_E V_2$. This is a hypothesis for the local computation, not a new assertion that every regular Kulikov model at this ray admits such a globally regular involution. Write $\sigma_i=\iota_{\mathrm{En}}|_{V_i}$, $W_i=V_i/\langle\sigma_i\rangle$, and $D_i=E/\langle\sigma_i|_E\rangle$. Then:
+1. the nonnormal quotient $Z_0=X_0/\iota_{\mathrm{En}}$ has normalization $W_1\sqcup W_2$, with the two boundary curves $D_1,D_2$ identified to its reduced conductor $D\cong\mathbb P^1$;
+2. each $W_i$ has four $A_1$ singularities on $D_i$, at the images of the four fixed points on $E$, and $D_i$ is a smooth Weil divisor which is not Cartier at those points;
+3. $K_{W_i}+D_i$ has local Cartier index exactly $2$ at each of those points, and the dualizing sheaf of $Z_0$ has local Cartier index exactly $2$ at each image of a fixed point;
+4. the four distinguished branch points on $D$ recover the isomorphism class of $E$, hence $j(E)$, before any subsequent stable contraction. There is no quotient by a nonzero $2$-torsion translation, no isogeny and no elliptic self-gluing here.
+
+Separately, the retained stable Enriques component has index-two type ${}_2\widetilde B_8$ in the classification of [@AEGS25, §7.4 and Lemma 6.5(3)]. With $n=4$, that lemma gives
+\[
+\widetilde D_{16}:2={}_2\widetilde B_8\subset\widetilde D_{10}''.
+\]
+This is the actual retained-component classification, not just a fan label. Proposition 6.1 is applied on one anticanonical component, so an objection based on exchanging the ends has no scope there. In the notation of [@AEGS25, §6.5], under which $\alpha:2={}_2\beta\subset\gamma$ records the type $\alpha$ of $X\to Y$, the type ${}_2\beta$ of the index-two cover $Z\to W$ and the type $\gamma$ of the index-one cover $Z'\to W$, the third entry $\widetilde D_{10}''$ is the type of $Z'$ and is not a del Pezzo quotient or a direct Coble quotient: the del Pezzo quotient of $X$ is the different surface $Y=X/\iota_{\mathrm{dP}}$.
+
+The classification does not identify which $W_i$ becomes the retained component without the actual contraction comparison. It also does not by itself compute the total retained gluing, the Enriques Baily--Borel fibre of [@AEGS25, Theorem 5.9], or a regular direct Coble action. Those are separate obligations.
+:::
+
+::: {.proof}::: {.proof}
+- **<1>1.** The zero diagram is $\widetilde D_{16}$, with its positive null monodromy vector. Figure 9 identifies this maximal-parabolic diagram as $1$-cusp $245$. [@AEGS25, §7.2] says to discard the irrelevant connected components of the maximal-parabolic diagram; this leaves the $\widetilde D_{16}$ normalized K3 component and says nothing about component counts in an arbitrary precontraction divisor model. [@AEGS25, Figure 9 and §7.2.]
+- **<1>2.** Figure 4 draws $245$ with one rectangular border; the double rectangles in that figure are $12,13,14,15$. Figure 3 and the paragraph following it associate the single rectangle with $(8,6,0)_0$, whose Type II segment is fixed, and distinguish it from the segment-flipping case $(8,8,0)_0$. Proposition 4.8 then gives component preservation, four fixed points on every elliptic double curve, and no other fixed points on $X_0$. [@AEGS25, Figures 3--4 and Proposition 4.8.]
+- **<1>3.** Apply <1>2 to the assumed length-one half-divisor model. Each $V_i$ is preserved, not exchanged. The quotient map $E\to D_i$ has degree two, with exactly four simple branch points, and Riemann--Hurwitz reads
+  \[
+  0=2g(E)-2=2(2g(D_i)-2)+4,
+  \]
+  so $g(D_i)=0$. The two $D_i$ are identified by the same quotient of the original gluing involution on $E$, giving the common reduced conductor $D\cong\mathbb P^1$. Equation (6) of Proposition 4.8 describes the local quotient at a fixed point; restricting it to either branch of $xz=0$ gives $\mathbb A^2/(x,y)\mapsto(-x,-y)$, an $A_1$ singularity. Thus each $W_i$ has exactly four such singularities on $D_i$, and the normalization of the fibre product is $W_1\sqcup W_2$ as claimed. [@AEGS25, Proposition 4.8 and the proof of its equation (6).]
+- **<1>4.** On one branch, put $a=x^2$, $b=xy$, and $c=y^2$. The completed invariant ring is
+  \[
+  \mathbb C[[a,b,c]]/(ac-b^2).
+  \]
+  This is an $A_1$ surface. The conductor on it is $(a,b)$, parametrized by $c$, whereas $(a)=2D_i$ as divisors. The ideal $(a,b)$ needs two generators modulo the maximal ideal, so $D_i$ is not Cartier there, while $2D_i$ is Cartier. The $A_1$ surface is Gorenstein; consequently $K_{W_i}+D_i$ has exact local Cartier index $2$.
+  For the nonnormal central quotient, the dualizing generator obtained from equation (6) is the residue of $dx\wedge dy\wedge dz$ divided by $d(xz)$. Simultaneous negation of $x,y,z$ sends $dx\wedge dy\wedge dz$ to its negative and preserves $xz$, so this residue is anti-invariant. Its square descends. A locally Cartier canonical generator would pull back to an invariant unit multiple of an anti-invariant generator on the covering side, where the dualizing sheaf is trivial. That unit would take a nonzero value at the fixed point and hence could not change sign. The central dualizing class therefore has exact local Cartier index $2$ as well. This conductor calculation does not add $D$ a second time to $K_{Z_0}$.
+- **<1>5.** Send three of the four branch points on $D\cong\mathbb P^1$ to $0,1,\infty$ by a Möbius transformation, and let $\lambda$ be the fourth. The smooth projective model of
+  \[
+  y^2=x(x-1)(x-\lambda)
+  \]
+  is the double cover of $D$ branched at precisely those four points. Hence $E$ is recovered up to isomorphism from the marked conductor, and no claim of invariance under an isogeny is used. This is a computation before stable contraction, not yet the Baily--Borel comparison of @prob:cusp2-245-stable-conductor-comparison.
+- **<1>6.** [@AEGS25, §7.4] says that the folded Type II surfaces are described in §6.5 for cusp $5$ and in §6.6 for cusps $2,3,4$. Therefore the relevant Type II surface at cusp $245$ is in the scope of [@AEGS25, Lemma 6.5 and Proposition 6.1]. Lemma 6.5(3) at $n=4$ supplies the displayed formula. Proposition 6.1(6) places ${}_2\widetilde B_8$ on the index-two cover and Proposition 6.1(4) places $\widetilde D_{10}''$ on the index-one cover $Z'$. Corollary 4.9 permits taking the stable model of the anticanonical component before quotienting, so this is a stable-component classification rather than an assertion about the index of either precontraction pair $(W_i,D_i)$. None of these statements supplies a direct Coble involution or its fixed curve.
+- **<1>7.** Q.E.D. [Steps <1>1--<1>6 identify the single-rectangle action, the normalization and conductor, their local singularities and indices, the precontraction elliptic modulus, and the published retained stable-component types.]
+:::
+
+::: {.proposition #prop:cusp2-245-typeii-model title="The end components and primitive monodromy of the Type II fibre at 245"}
+Let $X\to(C,0)$ be a Kulikov model of the cusp-$2$ Type II degeneration at $\ell=(0,1,0^7,0,0^7,1,0)$, so that $X$ is smooth, $K_X\sim0$ and $X_0$ has reduced normal crossings. Then:
+
+1. $X_0=V_1\cup_E V_2$ has exactly one elliptic double curve and two end components. On each end $K_{V_i}=-E$ by [@AE23, Proposition 3.3(1)], and the two normal degrees satisfy
+   \[
+   E^2|_{V_1}+E^2|_{V_2}=0.
+   \]
+   No equality of those two individual degrees, and consequently no common value of $E^2|_{V_i}$ or $K_{V_i}^2$, follows from component preservation.
+2. The monodromy invariant $\lambda$ is primitive in $\delta^\perp/\delta$. This arithmetic conclusion is the one used in <1>3 below; it is not obtained from the former incorrect rectangle case.
+3. If the model is moreover a regular half-divisor model in the scope of [@AEGS25, Proposition 4.8], each $V_i$ is preserved by the Enriques involution.
+
+The $17$-node $\widetilde D_{16}$ of [@AEGS25, Figure 9] remains the maximal parabolic subdiagram of the cusp fan, with roots realized as visible curves on the mirror K3 of [@AEGS25, §4.3], not as a claimed configuration on one end $V_i$. The two-component Kulikov central fibre and the retained KSBA stable fibre are different objects.
 :::
 
 ::: {.proof}
-- **<1>1.** The zero diagram is $\widetilde D_{16}$, with its positive null monodromy vector. Figure 9 identifies this maximal-parabolic diagram as 1-cusp $245$, with $\widetilde D_{16}:2=\widetilde B_8$. Section 7.2 says to discard the irrelevant connected components of the maximal-parabolic diagram. This leaves one normalized K3 component, of $\widetilde D_{16}$ type; it says nothing about component counts or segment lengths in arbitrary divisor models. [@AEGS25, Figure 9 and §7.2.]
-- **<1>2.** Section 6.3 describes the anticanonical boundary of an affine ADE surface as an elliptic curve with a $j$-parameter. At 245, a 1-cusp with a double rectangle, Proposition 4.8 flips the Type II segment and gives a nontrivial $2$-torsion translation on every preserved elliptic double curve. This is not negation, and it supplies the $j$-invariant used for normalized Baily--Borel comparison from an elliptic double curve; it does not supply the four-point double-cover description used for the other kind of double curve in the proof of Theorem 5.9. The 2-torsion self-gluing of Example 4.16 belongs to cusp 41 and does not by itself determine the global gluing for 245. [@AEGS25, Proposition 4.8, §6.3, Example 4.16 and the proof of Theorem 5.9.]
-- **<1>3.** Lemma 6.5(3), at $n=4$, gives $\widetilde D_{16}:2={}_2\widetilde B_8\subset\widetilde D_{10}''$ for the folding of Proposition 6.1, and its index-two conclusion comes from Proposition 6.1(6), which needs the involution to act on one anticanonical surface. At $245$ the involution exchanges the two sides of the double rectangle (<1>2), so the normalization of the quotient consists of components of $X_0$ on each of which $K_V=-D_V$ for its total double boundary $D_V$ by [@AE23, Proposition 3.3(1)], with $D_V=E$ only at an end and $D_V=E_L+E_R$ at an internal component (<1>3 of @prop:cusp2-245-typeii-model); then $K_V+D_V\sim0$ and the normalized local quotient pair has index $1$; the nonnormal quotient is a separate descent question, settled in @prop:cusp2-245-typeii-model. The label ${}_2\widetilde B_8$ is the folded diagram of the fan, not the geometric anticanonical index or type of the normalized pair; the direct Coble marking and a regular geometric $w_{\alpha_{10}}\iota_{\mathrm{En}}$ action are absent from these statements. [@AEGS25, Lemma 6.5(3), Proposition 6.1(6) and Proposition 4.8.] The source requires one of those additional data before identifying the normalized direct Coble stable pair. [@AEGS25, Lemma 6.5(3) and Proposition 6.1(6).]
-- **<1>4.** Q.E.D. [Steps <1>1–<1>3 identify the normalized K3 component and the index of the Enriques quotient, record the gluing along the double curve, and isolate the segment length and the direct Coble marking.]
+- **<1>1.** At $\lambda^2=0$ the number of double curves is the imprimitivity of $\lambda\in\delta^\perp/\delta$, with $\delta$ primitive isotropic, by [@AE23, Theorem 3.13] and its notation. These two objects are the same under the marked cusp identification $e\leftrightarrow\delta$: [@AEGS25, Definition 3.5 and §3.1] identify $\overline T_{\mathrm{dP}}=e^\perp/e$ with $U\oplus E_8^2$, and [@AEGS25, §4.1 and Theorem 4.4] use $\lambda$ in that lattice as the monodromy invariant of the Kulikov divisor model. Thus primitivity in the AEGS model transfers through the identification rather than by a match of notation.
+  The primitive argument is a single pairing: $\ell_2=(\lambda,\alpha_2)=1$ by [@AEGS25, Definition 4.1], so if $\lambda=kv$ in the cusp lattice then $1=k(v,\alpha_2)$ and $k=1$. Independently, in the explicit unimodular basis of the cusp coordinate model, the recorded coordinates include odd entries, again showing $\lambda\notin2(U\oplus E_8^2)$ (`computations/reports/coble_cusp2-quotient-imprimitivity.py`). [@AE23, Theorem 3.13] therefore gives the stated two ends. [@AEGS25, Example 4.16] is a different degeneration at cusp $41$.
+- **<1>2.** [@AE23, Proposition 3.3(2)] gives $E^2|_{V_1}+E^2|_{V_2}=2g(E)-2=0$. Proposition 3.3(1) gives $K_{V_i}=-E$ at an end. Component preservation gives no isomorphism between $(V_1,E)$ and $(V_2,E)$, so their two normal degrees need not be equal. The statement therefore retains only the displayed sum, not a numerical value of $E^2|_{V_i}$ or $K_{V_i}^2$ and no derived Picard rank.
+- **<1>3.** Because $245$ is single-rectangled, [@AEGS25, Proposition 4.8] preserves every component under the regular half-divisor hypothesis. This supplies no identification of the quotient with a retained stable component; that comparison is addressed separately.
+- **<1>4.** Q.E.D. [Steps <1>1--<1>3 preserve the primitive/two-component arithmetic, retain the d-semistability sum, and delete the false equal-normal-degrees inference and its consequences.]
 :::
 
-::: {.proposition #prop:cusp2-245-typeii-model title="The end component of the Type II fibre at 245"}
-Let $X\to(C,0)$ be a Kulikov model of the cusp-$2$ Type II degeneration at $\ell=(0,1,0^7,0,0^7,1,0)$, so that $X$ is smooth, $K_X\sim0$ and $X_0$ has reduced normal crossings, and let $V\subset X_0$ be a component meeting the rest of $X_0$ in a single double curve $E$, which is elliptic. Then
-1. $E^2=K_V^2=0$ and $b_2(V)=\rho(V)=10$;
-2. every $(-2)$-curve of $V$ is $E$-orthogonal, so the classes of the $(-2)$-curves of $V$ span a subspace of $E^\perp$ of dimension at most $10$, and of $E^\perp/\langle E\rangle$ of dimension at most $9$; a configuration of $17$ curves with the affine $\widetilde D_{16}$ intersection graph, whose Gram matrix has rank $16$, does not exist on $V$;
-3. the $17$-node $\widetilde D_{16}$ of [@AEGS25, Figure 9] is the maximal parabolic subdiagram of the cusp fan, and its roots are visible curves on the mirror K3 of [@AEGS25, §4.3], not curves of $V$.
-
-The number of components is determined for the Kulikov central fibre, not for a retained KSBA stable model. At $\lambda^2=0$ the number of double curves is the imprimitivity of $\lambda\in\delta^\perp/\delta$, with $\delta$ primitive isotropic, by [@AE23, Theorem 3.13] and its notation. The two objects are the same one under the marked cusp identification $e\leftrightarrow\delta$: [@AEGS25, Definition 3.5 and §3.1] identify $\overline T_{\mathrm{dP}}=e^\perp/e$ with $U\oplus E_8^2$, and [@AEGS25, §4.1 and Theorem 4.4] use $\lambda$ in that lattice as the monodromy invariant of the Kulikov divisor model, so primitivity in the AEGS model transfers to the AE quotient through that identification rather than by a match of notation. The imprimitivity is $1$, and the primitive argument is a single pairing: $\ell_2=(\lambda,\alpha_2)=1$ by [@AEGS25, Definition 4.1], so if $\lambda=kv$ in the cusp lattice then $1=k(v,\alpha_2)$ and $k=1$. Independently, in the explicit unimodular basis of the cusp coordinate model, with Gram $U\oplus E_8^2$, the $19$ ambient roots have square $-2$ and exactly the Figure 5 adjacency, the left side of the printed relation is $(1,0,\ldots,0)$, and $\lambda$ has coordinates $(2,2,-4,-5,-7,-10,-8,-6,-4,-2,4,5,7,10,8,6,4,2)$, four of which are odd; so $\lambda\notin2(U\oplus E_8^2)$ and $\lambda$ is primitive (`computations/reports/coble_cusp2-quotient-imprimitivity.py`). By [@AE23, Theorem 3.13] the fibre has **one** double curve and therefore **two** components, $X_0=V_1\cup_E V_2$, both of them ends; [@AEGS25, Example 4.16] is a different degeneration at cusp $41$. The local self-gluing then covers the whole fibre, since its single double curve is the preserved one. What the sources still do not determine is the element $\tau$ itself and the direct Coble marking, and the identification of this quotient with a retained stable component remains conditional on the equivariant contraction and stable-model comparison.
-:::
-
-::: {.proof}
-- **<1>1.** [@AE23, Proposition 3.3(2)] applies to a Kulikov model, whose hypothesis is that of [@AE23, Definition 3.1]: $X$ smooth, $K_X\sim_{\mathbb C}0$, and $X_0$ reduced normal crossings with all components Kähler. It gives $E^2|_V+E^2|_{V'}=2g(E)-2$ for the two sides of a double curve, with $g$ its arithmetic genus. Here $E$ is elliptic, so $g(E)=1$ and the sum vanishes. The constant is genus-dependent: the $-2$ displayed in [@AEGS25, Example 4.13] is the rational case $g=0$.
-- **<1>2.** At $245$ the involution is in the double-rectangle case of [@AEGS25, Proposition 4.8], so it acts as an isomorphism of pairs $(V,E)\to(V',E)$ and the two sides carry the same self-intersection, $E^2|_V=E^2|_{V'}$. With <1>1 this gives $E^2=0$.
-- **<1>3.** [@AE23, Proposition 3.3(1)] gives the total anticanonical double locus of an end component, so $K_V=-D_V$ for its total double boundary $D_V$; the Type II component description following [@AE23, Theorem 3.5] supplies the rationality used in <1>4. For an end $D_V=E$, hence $K_V^2=E^2=0$; an internal component has $D_V=E_L+E_R$ and its own index computation.
-- **<1>4.** Noether gives $\chi_{\mathrm{top}}(V)=12\chi(\mathcal O_V)-K_V^2$; $\chi(\mathcal O_V)=1$ because $V$ is rational and $b_1(V)=0$ gives $\chi_{\mathrm{top}}(V)=2+b_2(V)$, hence $b_2(V)=10-K_V^2=10$, and $b_2=\rho$ because $p_g(V)=0$. No relative minimality, no section and no Shioda--Tate input is used.
-- **<1>5.** For a $(-2)$-curve $C\subset V$ adjunction gives $C^2+C\cdot K_V=2g(C)-2=-2$; with $C^2=-2$ this reads $C\cdot K_V=0$, so $C\cdot E=-C\cdot K_V=0$ and $[C]\in E^\perp$, of dimension $10$. Ten independent $E$-orthogonal $(-2)$-classes do occur — the ten components of an $I_{10}$ fibre on a rational elliptic surface, with $E$ their fibre sum — so the bound is nine only modulo $E$, where $E^\perp/\langle E\rangle$ is negative definite of dimension $9$. If $17$ curves of $V$ carried the affine $\widetilde D_{16}$ graph, their classes would lie in $E^\perp$ and the pairing restricted to their real span would be that diagram's Gram matrix, of rank $16$; a pairing of rank $16$ cannot live on a space of dimension $10$. So no such configuration of curves lies on $V$.
-- **<1>6.** Q.E.D. [Steps <1>1--<1>5 give $E^2=K_V^2=0$, $b_2=\rho=10$ and the rank bound that rules out a literal affine configuration on $V$.]
-:::
-
-Neither @thm:cusp2-no-regular-coble-involution nor @cons:coble-involution produces a model on which $\iota_{\mathrm{Co}}$ is regular: the first is a conditional on a smooth model carrying three curve classes, and the second asserts an isometry of the K3 lattice. In particular the dlt model of [@AEGS25, Remark 4.11] is a dlt model for a birational Enriques involution and is not by itself a regular Coble action, a conductor identification or a stable Coble contraction. That model is @prob:cusp2-equivariant-contraction. The conductor $E/\langle\tau\rangle$ is not the boundary $E$: a quotient by a nonzero $2$-torsion point is a degree-two isogeny, so $j(E/\langle\tau\rangle)$ is in general different from $j(E)$ and must not be conflated with the Baily--Borel modulus that $E$ supplies. On the normalized pair $(Z_0^\nu,D_{Z_0^\nu})$ the class $K+D$ is trivial, because every component has $K=-D_V$; that pair has index $1$. Let $X_0$ be the Kulikov central fibre and $Z_0=X_0/\iota_{\mathrm{En}}$ its [@AEGS25, Proposition 4.8] quotient, with $D$ the total log-double-locus boundary. The nonnormal $Z_0$ is settled by descent, not by [@AEGS25, Proposition 6.1(6)]. The action of [@AEGS25, Proposition 4.8] is fixed-point-free, so $X_0\to Z_0$ is a finite étale double cover, hence étale over the conductor as well; with trivial dualizing sheaf, étale pullback gives $\pi^*\omega_{Z_0}=\omega_{X_0}=\mathcal O_{X_0}$ in the log-double-locus convention for $K+D$. A global two-form is anti-invariant by non-symplecticness, so its square is invariant and descends, and $2(K_{Z_0}+D_{Z_0})$ is trivial. Were $K_{Z_0}+D_{Z_0}$ itself trivial, a nowhere-zero generator would pull back to an invariant nonzero two-form, contradicting anti-invariance. So the class is nontrivial of order $2$: the nonnormal index is $2$, by descent at the conductor. This proves index $2$ for that half-divisor quotient and index $1$ for the normalized local pairs, and it is not transferred to a retained KSBA object before the contraction comparison.
+Neither @thm:cusp2-no-regular-coble-involution nor @cons:coble-involution produces a model on which $\iota_{\mathrm{Co}}$ is regular: the first is a conditional on a smooth model carrying three curve classes, and the second asserts an isometry of the K3 lattice. In particular the dlt model of [@AEGS25, Remark 4.11] is a dlt model for a birational Enriques involution and is not by itself a regular Coble action, a conductor identification or a stable Coble contraction. That model is @prob:cusp2-equivariant-contraction.
 
 ::: {.remark #rmk:cusp2-245-three-objects title="Three objects at 245"}
 Three objects have to be kept apart here.
-(i) The *Kulikov half-divisor central fibre* $X_0=V_1\cup_E V_2$ of @prop:cusp2-245-typeii-model: one elliptic double curve, the flip of [@AEGS25, Proposition 4.8], and the nontrivial $2$-torsion translation $\tau\in E[2]$.
-(ii) Its *nonnormal Enriques quotient* $Z_0=X_0/\iota_{\mathrm{En}}$, with normalization $V$ self-glued along $E$ by $\tau$, slc fibres, $K_{Z_0}+D_{Z_0}$ of order $2$ by the descent above, and conductor $D_{Z_0}=E/\langle\tau\rangle$. [@AEGS25, Proposition 4.8] states for it that $K_Z+\epsilon R_Z$ is relatively big and nef over $C$ and that $R_Z$ contains no log canonical centre.
-(iii) The *retained stable output* of [@AEGS25, Corollary 4.9], namely the central fibre of $\operatorname{Proj}_C\bigoplus_{n\ge0}H^0(\mathcal Z,nR_{\mathcal Z})$.
-The next two propositions compare (ii) and (iii) without using [@AEGS25, Proposition 6.1], whose one-surface hypotheses are false for this double rectangle.
+(i) The *Kulikov half-divisor central fibre* $X_0=V_1\cup_E V_2$ of @prop:cusp2-245-typeii-model, under the regular-model hypothesis: one elliptic double curve and two preserved end components.
+(ii) Its *nonnormal Enriques quotient* $Z_0=X_0/\iota_{\mathrm{En}}$, with normalization $W_1\sqcup W_2$, rational conductor $D$, four $A_1$ points on each normalized end, and the local indices proved in @prop:cusp2-typeii-normalization. [@AEGS25, Proposition 4.8] states for the total family that $K_{\mathcal Z}+\epsilon\mathcal R_{\mathcal Z}$ is relatively big and nef over $C$ and that $\mathcal R_{\mathcal Z}$ contains no log canonical centre.
+(iii) The *retained stable output* of [@AEGS25, Corollary 4.9], namely the central fibre of $\operatorname{Proj}_C\bigoplus_{n\ge0}H^0(\mathcal Z,n\mathcal R_{\mathcal Z})$, whose normalized Enriques stable-component type is supplied by @prop:cusp2-typeii-normalization from §7.4 and Lemma 6.5(3), not by identifying it with an end of (ii).
 :::
 
 ::: {.proposition #prop:cusp2-245-central-section-ring title="The central section ring at 245"}
-Let $A=\mathcal O_{C,0}$, and let $(\mathcal Z,\mathcal R_{\mathcal Z})$ be the half-divisor model above, after shrinking $C$ if necessary.
-Put $Z=Z_0$, let $p:V\to Z$ be its normalization, and let $\mathcal L=\mathcal O_{\mathcal Z}(r\mathcal R_{\mathcal Z})$ and $L=\mathcal O_Z(rR_{Z_0})$ for a positive Cartier multiple $r$.
-Write $H=p^*L$ and denote the conductor by $D=E/\langle\tau\rangle$.
+Let $A=\mathcal O_{C,0}$, and let $(\mathcal Z,\mathcal R_{\mathcal Z})$ be a regular half-divisor model as above, after shrinking $C$ if necessary.
+Put $Z=Z_0$, and let $\mathcal L=\mathcal O_{\mathcal Z}(r\mathcal R_{\mathcal Z})$ and $L=\mathcal O_Z(rR_{Z_0})$ for a positive Cartier multiple $r$.
 Then:
 1. $H^i(Z,L^{\otimes m})=0$ for every $i>0$ and $m>0$;
 2. if $t$ is a uniformizer of $A$, restriction gives a graded isomorphism
@@ -1883,91 +1913,38 @@ Then:
    \bigoplus_{m\ge0}H^0(Z,L^{\otimes m});
    \]
    consequently the central fibre of the output of [@AEGS25, Corollary 4.9] is $\operatorname{Proj}\bigoplus_{m\ge0}H^0(Z,L^{\otimes m})$;
-3. $L$ is semiample and $\deg(L|_D)=H\cdot E/2>0$.
+3. $L$ is semiample.
+No single normalization, an elliptic conductor, or a formula for $\deg(L|_D)$ is used in these assertions.
 ::::
 
 ::: {.proof}
 - **<1>1.** The finite quotient of the smooth total space $\mathcal X$ by $\iota_{\mathrm{En}}$ is klt by the finite-cover criterion [@KM98, Proposition 5.20].
-  Work with the pair $(\mathcal Z,0)$, whose only slc stratum is $\mathcal Z$.
-  By [@AEGS25, Proposition 4.8 and its proof], $K_{\mathcal Z}$ is numerically trivial and $K_{\mathcal Z}+\epsilon\mathcal R_{\mathcal Z}$ is relatively big and nef over $C$.
-  Hence $\mathcal R_{\mathcal Z}$ is relatively big and nef.
-  For every $m>0$, $m\mathcal L-K_{\mathcal Z}$ is relatively nef and log big over $C$.
-  Fujino's relative vanishing theorem therefore gives
+  Work with the pair $(\mathcal Z,0)$. By [@AEGS25, Proposition 4.8 and its proof], $K_{\mathcal Z}$ is numerically trivial and $K_{\mathcal Z}+\epsilon\mathcal R_{\mathcal Z}$ is relatively big and nef over $C$.
+  Hence $\mathcal R_{\mathcal Z}$ is relatively big and nef. For every $m>0$, $m\mathcal L-K_{\mathcal Z}$ is relatively nef and log big over $C$.
+  Fujino's relative vanishing theorem gives
   \[
   R^if_*\mathcal O_{\mathcal Z}(m\mathcal L)=0,\qquad i>0,
   \]
   and hence $H^i(\mathcal Z,\mathcal L^{\otimes m})=0$ over the affine local base [@Fuj14, Theorem 1.10].
-  No assertion of numerical triviality for the central $K_Z$ is used: its numerically trivial log class is $K_Z+D$, not $K_Z$ itself.
-  Fujino's Definition 2.3 also excludes a boundary containing a conductor component, so the conductor pair is not substituted into this theorem.
+  This argument uses the total zero boundary. It does not assert numerical triviality for the central $K_Z$ and does not substitute a pair whose boundary contains the conductor into Fujino's Definition 2.3.
 - **<1>2.** For $m>0$, flatness gives the exact sequence
   \[
   0\to\mathcal L^{\otimes m}\xrightarrow{t}\mathcal L^{\otimes m}\to L^{\otimes m}\to0.
   \]
   Its long exact sequence, together with <1>1, gives both $H^i(Z,L^{\otimes m})=0$ for $i>0$ and the required restriction isomorphism in degree $m$.
   In degree zero, proper flatness and the connected integral generic fibre give $H^0(\mathcal Z,\mathcal O_{\mathcal Z})=A$, while connectedness, reducedness and projectivity of $Z$ give $H^0(Z,\mathcal O_Z)=\bC$.
-  Restriction identifies these unit components and preserves multiplication.
-  Taking a Veronese does not change relative Proj, and relative Proj commutes with this base change, proving the second assertion.
+  Restriction identifies these unit components and preserves multiplication. Taking a Veronese does not change relative Proj, and relative Proj commutes with this base change, proving the second assertion.
 - **<1>3.** Apply Fujino's relative basepoint-free theorem to $(\mathcal Z,0)$ with $\mathcal L$ and real coefficient $a=1$: $\mathcal L$ is relatively nef and $\mathcal L-K_{\mathcal Z}$ is relatively nef and log big over $C$.
   Consequently $\mathcal O_{\mathcal Z}(m\mathcal L)$ is relatively generated for $m\gg0$ [@Fuj14, Theorem 1.16], so its central restriction $L$ is semiample.
-  Independently, every positive Cartier multiple of the effective divisor is flat since it contains no vertical component over the DVR, so its self-intersection is constant over the flat family.
-  The central self-intersection therefore equals the positive generic one, and $H=p^*L$ is nef and $H^2=r^2R_{Z_0}^2>0$, hence big.
-  Also $E$ is nef because $E^2=0$ and it meets every other integral curve nonnegatively.
-  Since $E$ is numerically nonzero, Hodge index gives $H\cdot E>0$: otherwise $E$ would be a nonzero isotropic class in the negative-definite space $H^\perp$.
-  The degree-two finite-étale cover $E\to D$ gives $H\cdot E=2\deg(L|_D)$.
-- **<1>4.** Q.E.D. [<1>1 gives total vanishing, <1>2 gives central vanishing and the total-to-central comparison, and <1>3 gives semiampleness and conductor positivity.]
+  The computation is entirely on the total family and is independent of whether the rectangle case fixes or flips the Type II segment.
+- **<1>4.** Q.E.D. [<1>1 gives total vanishing, <1>2 gives central vanishing and the total-to-central comparison, and <1>3 gives semiampleness. No conclusion about a particular effective null curve or the conductor degree follows.]
 ::::
 
-::: {.proposition #prop:cusp2-245-null-curve-alternatives title="The possible null curves on the normalization at 245"}
-With $V,E,H$ as in @prop:cusp2-245-central-section-ring, every integral curve $C\subset V$ with $H\cdot C=0$ is one of the following:
-1. a smooth rational curve with $C^2=-1$ and $E\cdot C=1$;
-2. a smooth rational curve with $C^2=-2$ and $E\cdot C=0$.
-The elliptic curve $E$ is not null, and the full intersection matrix of the null curves is negative definite.
-Their images are precisely the curves that the central Proj can contract on $Z$.
+::: {.problem #prob:cusp2-245-stable-conductor-comparison title="Required stable conductor and modulus comparison at 245"}
+Identify the normalized map from the nonnormal central quotient $Z_0$ of @prop:cusp2-typeii-normalization to the central stable fibre of @prop:cusp2-245-central-section-ring. State which curves and conductor strata are contracted, how the resulting normalized component is identified with the index-two ${}_2\widetilde B_8$ surface of [@AEGS25, §7.4 and Lemma 6.5(3)], and what retained total double boundary and gluing it has.
+Before this map is known, @prop:cusp2-typeii-normalization gives the precontraction rational conductor with four branch points and the stable classification gives the index-two component type, but neither identifies their induced data. Determine whether the distinguished four-point locus and the other gluing parameters descend through [@AEGS25, Theorem 5.9], and compute the Enriques Baily--Borel modulus only from that actual comparison. The local identification of $E$ from four branch points is not itself a Baily--Borel theorem, and the type $\widetilde D_{10}''$ belongs to the index-one cover $Z'$.
+The component classification now settled does not require the former exchanged-end branch-family calculation. Those alternate end models were not cusp-$245$ smoothings and are withdrawn as evidence about this problem. No regular model with $\iota_{\mathrm{Co}}=w_{\alpha_{10}}\iota_{\mathrm{En}}$, fixed curve, conductor or direct Coble stable pair follows from this Enriques stable-component type; @prob:cusp2-equivariant-contraction, @prob:algebraic-extension, @prob:dlt-quotient, @prob:stable-proj and @prob:component-classification remain separately open in full generality.
 ::::
-
-::: {.proof}
-- **<1>1.** Hodge index gives $C^2<0$, while nefness of $E$ gives $E\cdot C\ge0$.
-  Adjunction with $K_V=-E$ reads $C^2-E\cdot C=2p_a(C)-2$.
-  The left side is at most $-1$ and the right side is at least $-2$, so $p_a(C)=0$ and the two displayed integer solutions are the only possibilities.
-  An integral curve of arithmetic genus zero is a smooth rational curve.
-- **<1>2.** The conductor-positivity calculation of @prop:cusp2-245-central-section-ring shows that $E$ is not null.
-  Their numerical classes are independent: in a nontrivial relation split the positive and negative parts into effective divisors $D_+$ and $D_-$ with no common components.
-  Pairing the relation with $D_+$ gives $D_+^2=D_+\cdot D_-\ge0$, contradicting Hodge index if $D_+\ne0$; if one part vanishes, pairing the other with an ample divisor contradicts the relation.
-  Thus the intersection pairing on their numerical span is a definite form, and every combination lies in $H^\perp$, so it is negative definite.
-  Semiampleness from @prop:cusp2-245-central-section-ring makes the central section-ring map a contraction exactly of their images.
-- **<1>3.** Q.E.D. [<1>1 classifies the null curves and <1>2 identifies the contraction locus.]
-::::
-
-::: {.problem #prob:cusp2-245-effective-null-configuration title="Required effective-curve datum at 245"}
-For the actual end pair $(V,E)$ and $H=p^*(rR_{Z_0})$, give an effective divisor $D\in|mH|$ whose irreducible decomposition contains every $H$-null curve, together with the degrees $H\cdot C$ and the full intersection matrix, including intersections with $E$.
-Equivalently, determine the complete set
-\[
-\mathcal N_H=\{C\subset V:\ H\cdot C=0\}
-\]
-and its intersection matrix.
-The effective form of this datum is a branch presentation: a contraction $q:V\to S$, a smooth rational base $(Y,C)$ with $M=-(K_Y+C)$ ample, and an explicit reduced $B\in|2M|$ transverse to $C$ for which $S\to Y$ is its double cover, $E=q^*\pi^{-1}C$, and $R=q^*\pi^*M$. Include the centres of $q$ and the effective singularities of $B$, and prove that this is the specialization occurring in the AEGS stable contraction.
-If the stronger pure $\widetilde D_8$ reading applies, it suffices to determine $\operatorname{Sing}(B_{245})$ away from $C$ for the actual $(4,2)$-branch, equivalently $\operatorname{Exc}(\nu)$.
-This is the remaining input for the $R_i\cdot C=0$ contraction: @prop:cusp2-245-central-section-ring identifies the central relative Proj, and the requested matrix determines which components of the configuration are contracted and what their images are.
-It also determines whether the normalized contraction is an isomorphism, a nontrivial ADE contraction, or a contraction changing $K^2$: if $\mathcal N_H=\varnothing$, the first holds; if every null curve is of type (2), $K^2$ remains zero; if a null curve of type (1) occurs, every smooth blowdown factorization raises $K^2$, so $K^2>0$.
-Consequently this datum is essential to identify the retained normalized component and its boundary.
-It is not supplied by semiampleness alone. Let $Y=\mathbb P^1\times\mathbb P^1$, fix the ruling $C=s$, and take $B_t=(F_t)$ with
-\[
-F_t=x^2u^2v^2+(u^4+x^4)y^2+t(u^4+x^4)v^2.
-\]
-This is a $(4,2)$-branch whose restriction to $C$ is $(u^4+x^4)y^2$.
-The corresponding double cover and its crepant resolutions have the same Type II numerical data: $K_V=-E$, $E^2=K_V^2=0$, $b_2=\rho=10$, ramification square $8$, $R.E=4$, semiample $H=rR$, and conductor degree $2r>0$. Their normal bundles along $E$ are trivial, so the two-copy unions satisfy the normal-bundle criterion used in [@AE22, Lemma 7.1]. At $t=1$ the branch is smooth and $\mathcal N_H=\varnothing$; at $t=0$ the branch has exactly two $A_1$ nodes away from $C$, so $\mathcal N_H=\{C_1,C_2\}$ with matrix
-\[
-\operatorname{Gram}(C_1,C_2,E)=
-\begin{pmatrix}-2&0&0\\0&-2&0\\0&0&0\end{pmatrix},
-\qquad (H.C_1,H.C_2,H.E)=(0,0,4r).
-\]
-These alternate end models are not asserted to be alternative cusp-245 smoothings; they show why an actual branch specialization is indispensable.
-The full effective divisors, singularity computations and replay are recorded in `computations/reports/669-cusp245-effective-null-alternatives.md`, with exact checks in `computations/reports/coble_cusp245_null_alternatives.py` and its `computations/reports/coble_cusp245_null_alternatives-run.txt` output.
-The independent choice of $\tau$ is still needed for the induced self-gluing, involution and conductor; no retained log-canonical index is assigned.
-Thus no retained Enriques component is named in the present sources, and neither $\widetilde D''_{10}$ nor an Enriques Baily--Borel modulus may be assigned.
-The direct Coble construction remains separate at @prob:cusp2-equivariant-contraction.
-::::
-
 ::: {.proposition #prop:cusp2-typeii-coble-root title="The Coble root at the null point is the hyperbolic-plane root $\alpha_{10}$"}
 At the null point of @prop:cusp2-root-wall-stable-type the class $\alpha_{10}$ is a $(-2)$-vector of $\overline T_{\mathrm{En}}$ and a root of a hyperbolic plane. Let $v$ be the left side of the printed relation of [@AEGS25, (3.3)] and $K$ the right side minus the left side, so that $K$ generates the kernel of the Gram matrix of [@AEGS25, Figure 5]. Then
 \[

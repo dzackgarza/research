@@ -44,8 +44,14 @@ def main() -> None:
         errors.append("the quotient proposition lacks component preservation")
     if "D\\cong\\mathbb P^1" not in normalization:
         errors.append("the quotient proposition lacks the rational conductor")
+    if "K_{W_i}+D_i$ has local Cartier index exactly $2$" not in normalization:
+        errors.append("the normalized local log-Cartier index is missing")
+    if "${}_2\\widetilde B_8$" not in normalization or "\\widetilde D_{10}''" not in normalization:
+        errors.append("the retained stable-component types are missing")
     if "double-rectangle case" in end_model:
         errors.append("the end model still applies the wrong rectangle case")
+    if "E^2=K_V^2=0" in end_model or "b_2(V)=\\rho(V)=10" in end_model:
+        errors.append("the end model reintroduces the discarded normal-degree inference")
 
     if errors:
         raise SystemExit("RED: " + "\nRED: ".join(errors))

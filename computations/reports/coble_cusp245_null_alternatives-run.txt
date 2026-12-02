@@ -1,6 +1,0 @@
-B_t: B_1 is smooth on the displayed affine chart; B_0 has one displayed A_1 node on each of the two symmetric charts.
-Class checks: A^2=4, B^2=16, B.C=4; ramification R^2=8, R.E=4, E^2=0.
-2A1 matrix (hat R,C1,C2,E):
-Matrix([[4, 2, 2, 4], [2, -2, 0, 0], [2, 0, -2, 0], [4, 0, 0, 0]])
-A-degrees = (8, 0, 0, 4)
-All exact finite assertions passed.
