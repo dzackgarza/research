@@ -1,3 +1,7 @@
+> **Correction (2026-12-02).** The review text below is preserved verbatim as a historical record. Its acceptance of the ambient-remarking counterexample is superseded by **prop:coble-ambient-marking-comparison** in [ksba.md](../../../writing/coble/stable-limits/ksba.md): transporting the Heegner normal also transports its perpendicular lattice and conjugates the stabilizer; the simultaneous pairs form one ambient marking orbit. The discriminant orbit calculation remains valid, but zero monodromy lengths do not supply geometric root realization. The open goals retain original #760's common-cusp equivalence and converse without fixing the other degeneration data, and #759's separate "differ only in their marked root" recovery assertion. The explicit fixed monodromy/IAS/limiting-Hodge/gluing formulation is a constrained variant. See [proof.md](../proof.md).
+
+---
+
 # Reading of the clean counterexample
 
 Result: no gap found in the allowed-group formulation.

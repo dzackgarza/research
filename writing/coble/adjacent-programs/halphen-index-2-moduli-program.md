@@ -38,21 +38,21 @@ For $0\leq k\leq9$, a @term:def:halphen-chosen-fibre-family is $(Y\xrightarrow{\
 Fix a Hilbert polynomial $P_L$. A @term:def:halphen-polarized-family is an object of one of the preceding family problems with a relatively ample line bundle $L$ on $Y$ of Hilbert polynomial $P_L$ on every geometric fibre; an isomorphism includes an isomorphism of $L$. Its relative-Picard-class version instead retains a section $\ell\in\operatorname{Pic}_{Y/B}(B)$ whose geometric values are ample of the specified type. Forgetting $L$, or $\ell$, recovers the indicated unpolarized problem. Numerical and Picard classes on individual rational fibres agree as in @prop:coble-relative-picard-cohomology, while a relative class need not have a global line-bundle representative.
 :::
 
-::: {.definition #def:halphen-marked-res title="The marking in Miranda--Zanardini's moduli space" defines="marked rational elliptic surface of index two"}
+::: {.definition #def:halphen-marked-res title="The marking in Miranda--Zanardini's moduli space" defines="marked rational elliptic surface of index two; marked rational elliptic surface"}
 
-A @term:def:halphen-marked-res in [@MZ21, §1] is a pair $(\overline Y,\theta)$ obtained from a Halphen surface $Y$ with a chosen rational bisection $\theta$ by contracting the fibre components disjoint from $\theta$. The surface $\overline Y$ has only rational double points. This marking is the bisection, not a marking of $\operatorname{Pic}(Y)$ or an ordering of the components of one fibre.
+A @term:def:halphen-marked-res in [@MZ21, §1] is a pair $(Y,\theta)$, where $Y$ is a smooth projective rational surface with a relatively minimal genus-one fibration of index two (@def:halphen-surface-index), and $\theta\subset Y$ is a chosen rational bisection. More generally, their marked rational elliptic surface of index $m$ is the smooth surface $Y$ together with a chosen rational $m$-section. The marking is this curve; a Picard-lattice marking and an ordering of fibre components are different data. Theorem 1.1 of that source concerns the index-two smooth marked pairs.
 :::
 
 ::: {.proposition #prop:known-halphen-moduli title="Moduli of rational elliptic surfaces of index $1$ and $2$"}
 
-1. Marked rational elliptic surfaces (@def:halphen-surface-index) of index (@def:index) (@def:halphen-surface-index) $1$ depend on $8$ parameters and are parametrized by an open subset of the Grassmannian $\Gr(2,10)$ of pencils of plane cubics.
+1. Marked rational elliptic surfaces (@def:halphen-marked-res) of index (@def:index) (@def:halphen-surface-index) $1$ depend on $8$ parameters and are parametrized by an open subset of the Grassmannian $\Gr(2,10)$ of pencils of plane cubics.
    Marked rational elliptic surfaces of index at least $2$ depend on $9$ parameters; the additional parameter is the choice of the multiple fiber (@def:fiber-cofiber) [@MZ21, §1].
 
 2. A rational Weierstrass fibration $X\to\PP^1$ is defined by a pair of forms $(A,B)$, up to the action of $k^*\times\SL(V_1)$.
    The point of the GIT quotient of [@Mir81, §4] represented by $(A,B)$ is stable if and only if $X$ has a smooth generic fibre and the associated elliptic surface has only reduced fibres [@Mir81, Thm. 6.2].
    The stable locus $W_1$ is a coarse moduli space for stable rational Weierstrass fibrations, and the GIT quotient of [@Mir81, §4] is a compactification $\overline W_1$ of it [@Mir81, Thm. 7.2 and §7].
 
-3. A moduli space for marked rational elliptic surfaces of index $2$ exists as a noncomplete toric variety of dimension $9$, the quotient of an affine toric variety by an action of $\mathbb G_m$.
+3. A moduli space for the smooth marked pairs $(Y,\theta)$ of index $2$ in @def:halphen-marked-res exists as a noncomplete toric variety of dimension $9$, the quotient of an affine toric variety by an action of $\mathbb G_m$.
    It has compactifications that are complete toric varieties, the quotients of $\mathbb A^{12}$ by actions of $\mathbb G_m^3$ [@MZ21, Thm. 1.1].
 
 4. Let $V = H^0(\PP^2,\mathcal O_{\PP^2}(1))$.
@@ -101,7 +101,7 @@ $$
 $$
 and the quotient-and-contraction correspondence with terminal Coble families. Determine the extra choices, inertia, and geometric fibres of each map, including multiple eligible fibres, bisections, contractions, square-root data, and simultaneous resolutions. Establish the branch construction in families and its behavior under base change. For $k=8$, determine which objects yield each of the two coparities in @tbl-coble-lattices; do not identify the two loci by their common $I_8$ notation.
 
-For each selected lattice-polarized component of $\mathcal K_{H,2,k}$, determine the open period domain, universal monodromy, arithmetic group, and exact Torelli statement, distinguishing the cover from its Halphen quotient. Compare the image and any normalization with the coarse space $M_{H,2,k}$ when it exists. Compare also the marked-bisection space of @prop:known-halphen-moduli(3) and the plane-pencil GIT space of item (4), whose retained data differ from those of $\mathcal H_{2,k}$.
+For each selected lattice-polarized component of $\mathcal K_{H,2,k}$, determine the open period domain, universal monodromy, arithmetic group, and exact Torelli statement, distinguishing the cover from its Halphen quotient. Compare the image and any normalization with the coarse space $M_{H,2,k}$ when it exists. Compare also the space of smooth bisection-marked pairs $(Y,\theta)$ of @prop:known-halphen-moduli(3) and the plane-pencil GIT space of item (4), whose retained data differ from those of $\mathcal H_{2,k}$.
 :::
 
 ::: {.question #qst:halphen-cusps-and-stable-models title="Cusp incidence and the geometric compactification theorem"}
@@ -266,10 +266,10 @@ $T=S^{\perp\lkt}$ for a chosen primitive embedding.
 
 ::: {.remark #rmk:halphen-smooth-branch-dimension title="The smooth branch fibre is additional moduli data"}
 
-Here $\rank S=10$, so the K3 period domain has dimension $20-\rank S=10$ by @prop:type-iv-dimension. The marked index-two rational elliptic surface space in @prop:known-halphen-moduli(3) has dimension nine. The cover construction of @prop:halphen-k3-lattices(1) retains a smooth branch fibre; the period space cannot be identified with that nine-dimensional space merely from the lattice name. Its forgetful comparison is part of @qst:halphen-family-period-comparison, with $k=0$ on the cover side.
+Here $\rank S=10$, so the K3 period domain has dimension $20-\rank S=10$ by @prop:type-iv-dimension. The space of smooth marked pairs $(Y,\theta)$ in @prop:known-halphen-moduli(3) has dimension nine. The cover construction of @prop:halphen-k3-lattices(1) retains a smooth branch fibre; the period space cannot be identified with that nine-dimensional space merely from the lattice name. Its forgetful comparison is part of @qst:halphen-family-period-comparison, with $k=0$ on the cover side.
 :::
 
-1. Identify the family problem parametrized by the chosen component of $\mathcal K_{H,2,0}$ and its relation to $\mathcal H_2$, including the branch fibre and the comparison with the marked-bisection space.
+1. Identify the family problem parametrized by the chosen component of $\mathcal K_{H,2,0}$ and its relation to $\mathcal H_2$, including the branch fibre and the comparison with the smooth marked pairs of @def:halphen-marked-res.
 2. Determine its universal monodromy and period open set. Only then specify $F_S=\bD(T)/\Gamma$ and distinguish the arithmetic quotient from that open moduli space.
 3. Classify $\Gamma$-orbits of primitive isotropic lines, planes, and flags, determine every stabilizer and incidence, and compute $I^\perp/I$ and its reflection decomposition at each zero-cusp.
 4. Construct the polarizing pair data on the chosen family problem and resolve @qst:halphen-multiple-fiber-divisor with the scope of the translation obstruction stated above.

@@ -40,7 +40,7 @@ Depending on the nilpotency index (@def:nilpotency-index) of $N$, Kulikov models
   The dual complex is an interval.
 
 - *Type $\mathrm{III}$* ($N^3 = 0$, $N^2 \neq 0$): $\mcx_0$ is a union of rational surfaces glued along rational curves, forming an anticanonical cycle on each component.
-  The dual complex is a triangulation of the sphere (@def:spheres) $S^2$; with the integral affine structure of @def:singular_ias it is an $\ias$.
+  The dual complex is a triangulation of the sphere (@def:spheres) $S^2$; the component intersection data give it the structure of an integral affine sphere (@def:singular-integral-affine-surface) [@Eng18, Proposition 3.10; @AEGS25, Theorem 4.4].
 :::
 
 ## Anticanonical components and the dual complex

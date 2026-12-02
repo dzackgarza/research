@@ -1,28 +1,31 @@
-"""#760, item 7: roots 12 and 13 are Gamma_Co,2-equivalent, and with 13 and 14 all three are one orbit.
+"""Integral transposition in the full orthogonal stabilizer, outside Gamma_En,2.
 
-The pair (12,13) was the last undecided one.  It does not need a permutation of the printed diagram:
-the transposition of 12 and 13 that fixes the Coble root is not a symmetry of the printed Gram, but
-it does not have to be.  What is needed is an isometry of T_En fixing delta and eta_5 and swapping
-the two vectors, and that can be built on the rank-3 lattice they span with delta.
+This historical witness interchanges roots 12 and 13 while fixing delta and eta_5.
+Its group is Stab_{O(T_En)}(Z delta), not the degree-two Enriques group Gamma_En,2
+or its restriction Gamma_Co,2.  The independent discriminant audit is
+computations/reports/coble_650-cusp-five-marking-audit.py, with its saved -run.txt.
+That audit finds defects in A_U(2) at index 4 and in A_E8(2) at indices 6, 7, 11;
+the identity passes the same test.  Thus this g is outside Gamma_En,2 and is not
+a permitted relative degree-two marking.  These membership results are cited
+from that audit, not recomputed by this script.
 
 P = saturation of <delta, r12, r13> has rank 3 and determinant -8; it is not a direct summand (the
 parallel record coble_759-swap-1213-run.txt records the same index-2 gluing), so the identity on the
 rank-9 complement need not be the extension that works.  Here it is: the transposition of the two
 square-(-2) generators of P, extended by the identity on P^perp, comes out integral.
 
-The record builds that extension as a 12 x 12 integer matrix and checks it rather than asserting it:
-g is integral, det g = -1, g^T G g = G, g(delta) = delta, g(eta_5) = eta_5, g(r12) = r13 and
-g(r13) = r12.  So g lies in Gamma_Co,2, fixes eta_5, and carries the class of root 12 to the class
-of root 13.  Together with coble_760-witness-13-14-run.txt --- which gives an isometry fixing delta
-and eta_5 and exchanging 13 with 14 --- all three admissible roots at cusp 5 lie in ONE
-Gamma_Co,2-orbit.
+The output records the unchanged numerical checks: g is integral, det g = -1,
+g^T G g = G, g(delta) = delta, g(eta_5) = eta_5, g(r12) = r13 and g(r13) = r12.
+They give a full-orthogonal-stabilizer orbit, not a Gamma_Co,2 orbit.  The actual
+degree-two partition is {12}, {13,14}, by prop:coble-root-orbits-cusp-five in
+writing/coble/stable-limits/ksba.md.  No vacuity, geometric root realization or
+KSBA stable-pair comparison follows from this witness.
 
-What that means for the conjecture is stated on the page: with one orbit there is no pair of
-inequivalent admissible roots at cusp 5, and cusps 3 and 4 carry one each, so the conjecture's
-hypothesis is never met at a marked cusp and its conclusion holds vacuously.  Nothing is lost in the
-KSBA boundary because there is nothing to lose: the marking is unique up to Gamma_Co,2.
+Original #760's common-cusp equivalence, including its unrestricted converse,
+and #759's separate "differ only in their marked root" assertion remain open;
+the fixed-data variant in conj:no_moduli_loss does not replace them.
 
-    usage: python3 computations/reports/coble_760-witness-12-13.py
+    historical witness: research/ksba-comparison/work/remarking_witness.py
 """
 import sys
 sys.stdout.reconfigure(line_buffering=True)
@@ -52,8 +55,9 @@ print("g(r12) == r13:", g*vector(ZZ,r12)==vector(ZZ,r13), " g(r13) == r12:", g*v
 print("g fixes every irrelevant free direction? (r14):", g*vector(ZZ,R5[13])==vector(ZZ,R5[13]))
 print()
 print("delta is the root of printed label 11:", R5[10]==delta or R5[10]==-delta)
-print("so g is in Gamma_Co,2 = Stab_O(T_En)(Z delta) and fixes eta_5: it is in the acting group")
-print("and it carries the class of root 12 to the class of root 13.")
+print("g lies in the full Stab_O(T_En)(Z delta), fixes eta_5 and swaps root classes 12 and 13.")
+print("The independent coble_650-cusp-five-marking-audit finds g outside Gamma_En,2.")
+print("This is not a Gamma_Co,2 transporter and proves no KSBA stable-pair comparison.")
 
 print("PYEXIT=0")
 print("g =")

@@ -1,3 +1,7 @@
+> **Correction (2026-12-02).** The review text below is preserved verbatim as a historical record. Its acceptance of a refutation of the original #760 additional-root converse is superseded by **ex:coble-cusp-five-type-ii-rays** and **qst:cusp-five-stable-pairs** in [ksba.md](../../../writing/coble/stable-limits/ksba.md). The arithmetic rays are retained; the required Heegner/component-stratum intersection and geometric additional-root realization were not proved. Original #760's common-cusp equivalence does not fix the ray, integral affine model, limiting mixed Hodge structure or gluing, so ray or elliptic-modulus variation does not invalidate a candidate for that question. Original #759's "differ only in their marked root" recovery assertion remains separate, as does the explicit fixed-data variant. The actual-family $j$-variation result supplies the contracted root $\delta$, not the missing geometric additional root. Current conclusions: [proof.md](../proof.md).
+
+---
+
 # Independent mathematical review of the reverse counterexample
 
 Reviewer: `smx624lfv/m2`, `moonshotai/kimi-k3.1-pro`, direction d3, working independently of the initial Type II candidate.

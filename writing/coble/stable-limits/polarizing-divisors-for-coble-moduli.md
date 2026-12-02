@@ -588,7 +588,7 @@ Use one connected component $D$ of the Coble period domain and let $\Gamma$ be t
 $
 \{g\mathcal F_H:g\in G/(G\cap H)\}.
 $
-The faces and rank-two compatibility data are those of this common refinement. This applies in particular to $D/\Gamma_\Co$ with $\Gamma_\Co=\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy, the actual unpolarized monodromy of @def:coble-family-unpolarized(3), which is the full unpolarized arithmetic quotient on one component. It does not require that either original polarized semifan be invariant under $G$.
+The faces and rank-two compatibility data are those of this common refinement. This applies in particular to $D/\Gamma_\Co$ with $\Gamma_\Co=\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy, the universal monodromy of the unpolarized cover stack $\mathcal K^{\mathrm{an}}$ (@def:gamma-co-groups(1)), which is the full unpolarized arithmetic quotient on one component. It does not require that either original polarized semifan be invariant under $G$.
 
 :::
 

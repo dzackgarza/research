@@ -1,37 +1,27 @@
-# Status
+# Current mathematical status
 
-REFUTED. Both marked-root boundary Torelli implications fail at cusp $5$. The forward implication is false: two permitted degree-two markings of one AEGS cusp-five degeneration have exactly the same KSBA stable pair, while their additional $T_{\mathrm{Co}}$-roots lie in different actual $\Gamma_{\mathrm{Co},2}$-orbits. The reverse implication is also false: two actual Type II degenerations have the same additional $T_{\mathrm{Co}}$-root $r_{12}$, hence identity transport in $\Gamma_{\mathrm{Co},2}$, but nonisomorphic KSBA stable pairs.
+The original #760 equivalence between stable-pair isomorphism and geometric additional-root transport at a common marked cusp, including its converse without fixing the remaining degeneration data, is open. Original #759 separately retains recovery for degenerations that "differ only in their marked root". The explicit variant fixing the monodromy cone or ray, polarized integral affine model, limiting mixed Hodge structure with extensions, and component/conductor gluing is a constrained variant, not a replacement for either original question. The two arguments previously called counterexamples do not establish their refutation. The corrected statements and proofs are owned by [ksba.md](../../writing/coble/stable-limits/ksba.md), **conj:no_moduli_loss**; this directory records the calculations and the disposition of those arguments.
 
-The goals report:
+## Forward argument: the marking comparison
 
-```
-REFUTED #2: forward marked-root implication. The argument was checked by compute and model.
-#7 REFUTED: reverse marked-root implication, with component types C6+C2 versus C4+C4. Checks: compute, model.
-```
+Use **prop:coble-ambient-marking-comparison**. An ambient marking with $h_0\delta=r_{12}$ sends the fixed Coble lattice $\delta^\perp$ to $r_{12}^\perp$. A transporter $a\in\Gamma_{\mathrm{En},2}$ taking $r_{12}$ to $r_{13}$ acts between those perpendicular lattices. The two simultaneous period/normal pairs are isomorphic in the ambient arithmetic quotient. Returning both to the fixed $\delta$-branch returns the same pair.
 
-The full ledger additionally records the original `self` and `compute` checks on the forward example. No normalized-closure, direct-semifan, or #671 claim follows from either counterexample.
+The distinct orbits of $r_{12},r_{13}$ under the original fixed $R_{\mathrm{gent}}$ are a valid arithmetic statement, proved in **prop:coble-root-orbits-cusp-five**. They do not turn a change of ambient marking into two geometrically distinct additional-root data. The inverse-coordinate identity and zero monodromy lengths supply no missing geometric realization.
 
-## The counterexample and its proof
+The precise nearby cover-family, cusp, monodromy and class-level root data are **def:coble-additional-root-marking**. Their geometric realization and recovery are **conj:no_moduli_loss** and **qst:cusp-five-stable-pairs**.
 
-Use `checks/2-proof.md` and `writing/coble/stable-limits/ksba.md`, `ex:coble-no-moduli-loss-counterexample`.
+## Reverse argument: arithmetic rays and the remaining geometry
 
-The B2 pair theorem and `thm:cusp-diagram-tco(1)` put $(\eta_5,\delta)$, $(\eta_5,r_{12})$ and $(\eta_5,r_{13})$ in one $\Gamma_{\mathrm{En},2}$-orbit, with a cusp-preserving transporter. AEGS Definition 2.6 makes this transporter degree-two compatible. The inverse identity $h_1^{-1}(r_{13})=h_0^{-1}(r_{12})$ preserves the actual vanishing class. The underlying AEGS Kulikov/dlt/stable fibre is unchanged. Meanwhile projection to $W=A_{U(2)}$ gives $q_W=1$ for $r_{12}$ and $q_W=0$ for $r_{13}$, with zero projection for $\eta_5$. Every element of the actual smaller monodromy group preserves this invariant, so no root transporter exists, including after sign or cusp translation changes. Folded labels $12$ and $13$ have zero monodromy coordinate on the AEGS fibre.
+The two primitive isotropic vectors and their root pairings are retained in [work/reverse-proof.md](work/reverse-proof.md). Their affine diagrams and survival in the AEGS coarsening are the arithmetic calculation **ex:coble-cusp-five-type-ii-rays**.
 
-## What was checked
+That example also supplies the corrected tube construction. Since $(f_0,\lambda_*)=1$, use $\widehat\lambda_*=\lambda_*-\eta$ in the orthogonal tube splitting. The published formula using $\lambda_*$ itself had $\Omega_*^2=m_*\log(t)/(\pi i)$ and was not a period. The longer draft had used projected classes; its remaining inference of the specified stable component types on the Coble Heegner intersection still required proof.
 
-- Exact computation: `/opt/math/bin/python computations/reports/coble_650-cusp-five-marking-audit.py`, exit 0, output in `computations/reports/coble_650-cusp-five-marking-audit-run.txt`.
-- Independent replay: `computations/reports/coble_759-cusp5-discriminant-and-orientation.py`, exit 0, output in `checks/cusp5-certificate-replay.txt`.
-- Independent reviews: `.ultramath/smx60a6uy/m1/gent-counterexample.md` and `.ultramath/smx60a6uy/m2/REPORT-v2.md`, both accepted by the coordinating referee. Their directions are A and C; an earlier non-$\Gamma_{\mathrm{En},2}$ shortcut was correctly rejected before the allowed transporter was used.
-- Source statement review: `checks/2-read.md`.
-- Documentation source checker: `python3 scripts/docs_check.py --source`, which fails on pre-existing missing-bibliography-key findings, none on the three edited pages. The log is `checks/docs-source.txt`.
-- The one-page render was attempted directly. Pandoc starts, then fails with `withBinaryFile: does not exist`; see `checks/render-ksba.txt`. No render pass is claimed. The `docs-lint` wrapper cannot reach source checks because the shared `~/.pandoc/bib/references.bib` is absent; see `checks/docs-lint-ksba.txt`.
+The exact intersection with the ambient component-type loci, the geometric meaning of the additional root, and the stable-pair comparison remain in **qst:cusp-five-stable-pairs**. The two rays have different monodromy data, which is allowed in the original #760 converse. Realizing the same geometric additional-root orbit on them and proving nonisomorphism of their stable pairs would refute that broader converse. Their different rays exclude them only from the explicit fixed-data variant; they are not a reason to dismiss them as candidates for #760.
 
-## Reverse implication
+The separate **prop:coble-type-ii-root-does-not-determine-pair** proves that the contracted Heegner root $\delta$ alone does not classify all stable limits: varying the Type II elliptic $j$-invariant gives nonisomorphic contracted stable pairs. Its proof supplies actual classical cover and polarization data from a finite-type Horikawa parameter family and applies stable reduction in the KSBA stack. It does not recover or geometrically realize an additional $T_{\mathrm{Co}}$-root. This missing root realization, rather than variation of $j$, prevents it from deciding the original #760 converse.
 
-See `work/reverse-proof.md` and `checks/6-proof.md`, accepted by the independent `smx624lfv/m2` review. Two actual Type II stable degenerations are built by explicit type-IV tube arcs and stable reduction. Both have the same permitted extra-root decoration $r_{12}$, so the identity is an actual $\Gamma_{\mathrm{Co},2}$ transporter. Their central stable pairs have component types $\widetilde C_6+\widetilde C_2$ and $\widetilde C_4+\widetilde C_4$, respectively, and are therefore nonisomorphic. The exact finite replay is recorded in `checks/6-compute.md`, the independent acceptance in `checks/6-model.md`.
+## Existing results and full remaining objective
 
-## Scope and remaining obligations
+The arithmetic root partition, cone calculation, and normalized contracted stable-pair closure theorem remain in force. The direct quotient, contraction, component/conductor/gluing classification, branch identifications before normalization, and comparison of the assigned divisors remain required by **prob:ksba_semitoroidal_comparison_residual** and **prob:restricted-semifan**. The direct projective comparison and all four period-map compatibilities of research#671 Target B remain separate requirements. The resolved-pair closure is a different moduli problem, as stated in **qst:coble-resolved-contracted-ksba-comparison**.
 
-The normalized arithmetic restriction and normalized stable-pair closure are unchanged. The decorated orbit partition $\{12\},\{13,14\}$ remains a theorem, not a stable-pair separation. The conditional transport lemma is unchanged; these examples supply no decorated semitoroidal identification. Independent review `smx624lfv/m4/F2-report.md` confirms that `prob:restricted-semifan` still lacks the root-marked simultaneous ADE/dlt resolution and the direct component/conductor/gluing normal forms; this is a separate obligation, not discharged by either counterexample. The direct projective construction, stable-divisor agreement with Heegner specialization and all four period-map compatibilities required by #671 Target B also remain open.
-
-A Lean declaration was not produced because the accepted results are counterexamples with exact computation, not a contested proof of the conjecture. No Sage stabilizer-completeness assumption, bounded orbit decision or #860 finite-class theorem is used. The old non-$\Gamma_{\mathrm{En},2}$ matrix is retained only as a negative audit and is not a premise of either result.
+The run records in checks/ retain their original computational output and review verdicts. Correction notices distinguish those historical verdicts from the current mathematical conclusions. A computation or accepted review of either withdrawn argument does not discharge the original geometric assertion in [problem.md](problem.md).

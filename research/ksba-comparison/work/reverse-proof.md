@@ -1,14 +1,12 @@
-# The reverse marked-root implication is false: a Type II--Type II counterexample
+# Type II candidate calculations and the geometric comparison
 
-## 1. Statement and conclusion
+## 1. Current conclusion and source owners
 
-Let $\Gamma=\Gamma_{\mathrm{Co},2}$ and use the Enriques-marking convention for the extra $T_{\mathrm{Co}}$-root decoration. The reverse implication at cusp five is **false**. There are two actual degenerations $\xi_A,\xi_B$ of the generic degree-two Coble stable-pair locus, over the cusp-five chart, with the following properties.
+The two vectors below give arithmetic Type II rays orthogonal to $\eta_5,\delta,r_{12}$. They do not establish the former claim that the original #760 additional-root converse is false: the geometric additional-root realization and the required Coble component-stratum intersection are unproved. The original converse requires a common marked cusp, without fixing the other degeneration data; their different rays do not invalidate these candidates by themselves.
 
-1. Both have a permitted marking carrying the Coble root to the same vector $r_{12}$; in particular the identity of $\Gamma$ transports one decoration to the other.
-2. Their monodromy directions lie on the $\delta$- and $r_{12}$-walls and generate two different surviving Type II rays.
-3. Their central KSBA stable pairs are not isomorphic. One has the folded Type II component types $\widetilde C_6+\widetilde C_2$; the other has $\widetilde C_4+\widetilde C_4$.
+The canonical calculation and corrected tube proof are **ex:coble-cusp-five-type-ii-rays** in [ksba.md](../../../writing/coble/stable-limits/ksba.md). The geometric realization and comparison problems are **conj:no_moduli_loss**, with the actual-family data of **def:coble-additional-root-marking**: original #760's broader equivalence, original #759's separate "differ only in their marked root" recovery assertion, and the explicit constrained variant fixing the monodromy, polarized integral affine model, limiting mixed Hodge structure with extensions, and gluing. The Coble Heegner intersection with the asserted stable component-type loci remains **qst:cusp-five-stable-pairs**.
 
-Thus root transport does not imply stable-pair isomorphism, even with the same literal root and with two Type II degenerations. The argument does not use equality of cones or distinctness of normalized boundary points as a substitute for (3), and it does not use the invalid non-Gent remarking.
+The ordered-root and ray calculation is retained here because it specifies the inputs of the computation reports. It supplies no independent replacement for the book's geometric definitions or proofs.
 
 ## 2. Coordinates and two explicit isotropic rays
 
@@ -19,7 +17,7 @@ $$\delta=e-f,\qquad \eta=2e+2f+\bar a_1,\qquad T_{\mathrm{Co}}=\delta^\perp,$$
 where $\bar A=-AC^{-1}$, as in Sterk (4.3.9). Thus, explicitly,
 $$\eta=(2,2,0,0,-4,-5,-7,-10,-8,-6,-4,-2),$$
 $$r_{12}=(1,1,3,3,-2,1,2,2,1,0,0,0).$$
-The accepted cusp-five marking theorem supplies a permitted degree-two Enriques marking $h_0$ fixing $\mathbb Z\eta$ and satisfying $h_0\delta=r_{12}$. I use that same $h_0$ below; no $12\leftrightarrow13$ transporter is needed.
+The ambient remarking does not define an additional root on the fixed Coble family; see prop:coble-ambient-marking-comparison in the canonical book source.
 
 For completeness, the ordered cusp-five roots used here are exactly those of the deposited AEGS/Sterk calculation. With
 $$\widetilde e=e+e'+f'-a_1,\quad \widetilde f=f+e'+f'-a_1,$$
@@ -42,7 +40,11 @@ $$\lambda_A^2=\lambda_B^2=0,\qquad
 and both vectors are primitive. Their ordered pairings with $(r_1,\ldots,r_{14})$ are
 $$\lambda_A:\ (0,0,0,0,2,0,0,2,4,0,0,0,0,2),$$
 $$\lambda_B:\ (0,0,2,0,0,0,2,2,2,0,0,0,0,0).$$
-Consequently each lies in the rational closure of the chosen positive chamber and in the relative interior of its Type II ray. Its vanishing simple roots form a maximal parabolic subdiagram as follows:
+The classes $[\lambda_A]$ and $[\lambda_B]$ lie in the rational closure of the chosen positive chamber in
+$$
+\left((\eta^\perp\cap T_{\mathrm{Co}})/\mathbb Z\eta\right)\otimes\mathbb R.
+$$
+They lie in the relative interiors of the Type II rays $\mathbb R_{\geq0}[\lambda_A]$ and $\mathbb R_{\geq0}[\lambda_B]$, respectively. Their vanishing simple roots form the following maximal parabolic subdiagrams:
 $$\begin{array}{c|c|l}
  &\text{vanishing labels}&\text{connected affine components (labels in brackets)}\\ \hline
 A&1,2,3,4,6,7,10,11,12,13&
@@ -54,51 +56,35 @@ These statements use AEGS Definition 5.1: Type II rays are precisely the isotrop
 
 The printed irrelevant vertices at cusp five are
 $$J=\{7,9,11,12,13,14\}.$$
-Every displayed component contains a vertex outside $J$: use $1$ and $6$ for $A$, and $1$ and $4$ for $B$. Hence no component is discarded by AEGS Lemma 5.8, and both Type II rays survive in the semitoroidal compactification. The exact audit `typeii_rays.py` independently enumerates all 13 maximal parabolic subdiagrams, obtains five signed-Gram orbits, and checks the totals of ten surviving subdiagrams in three orbits. It performs complete subset enumeration, not a sampled or coefficient-capped orbit search.
+Every displayed component contains a vertex outside $J$: use $1$ and $6$ for $A$, and $1$ and $4$ for $B$. Hence no component is discarded by AEGS Lemma 5.8, and both Type II rays survive in the semitoroidal compactification. The retained finite audit enumerates all 13 maximal parabolic subdiagrams, obtains five signed-Gram orbits, and records ten surviving subdiagrams in three orbits. Its command and output provenance are preserved in checks/6-compute.md and the permanent computation reports. This arithmetic enumeration does not identify components of a Coble stable limit.
 
-## 3. Actual Coble degenerations, not merely arithmetic rays
+## 3. Projected tube coordinates
 
-The preceding vectors give the correct Type II combinatorial instruction. The following construction puts it on actual stable-pair degenerations inside the Coble Heegner closure.
+The longer original draft used the images of $\lambda_A,\lambda_B$ in a quotient by $\mathbb Q\eta$. In the orthogonal tube splitting those images are represented by
+$$
+f_0=\frac{e+f}{4}-\frac{\eta}{16},\qquad
+\widehat\lambda_*=\lambda_*-(f_0,\lambda_*)\eta=\lambda_*-\eta,
+$$
+because $(f_0,\lambda_*)=1$. The tube-coordinate space is
+$$
+V=(\mathbb Q\eta+\mathbb Q f_0)^\perp\cap\delta^\perp.
+$$
+Thus both the constant coordinate and the translation direction must lie in $V_\mathbb C$. The full proof of isotropy, positivity, integral unipotent monodromy, component preservation and the limiting plane is **ex:coble-cusp-five-type-ii-rays**.
 
-Choose the rational vector
-$$f_0=\frac{e+f}{4}-\frac1{16}\eta.$$
-Directly from $G$ one checks
-$$f_0^2=0,\qquad(f_0,\eta)=1,\qquad(f_0,\delta)=0.$$
-This gives the standard tube splitting for $T_{\mathrm{Co}}$. Let
-$$V=(\eta^\perp\cap\delta^\perp)_{\mathbb Q}/\mathbb Q\eta,$$
-and identify $V$ with $(\mathbb Q\eta+\mathbb Q f_0)^\perp$ in the period formula below. Write $u_A,u_B$ for the images of $\lambda_A,\lambda_B$. The space of unipotent translations at $\eta$ is a full lattice $N\subset V$; choose positive integers $m_A,m_B$ with $m_Au_A,m_Bu_B\in N$. For $*\in\{A,B\}$, take
-$$z_*(t)=z_*^0+\frac{\log t}{2\pi i}\,m_*u_*,\qquad
-\Omega_*(t)=f_0+z_*(t)-\tfrac12(z_*(t),z_*(t))\eta.$$
-Choose $z_*^0$ with imaginary part in the open positive cone. Since $u_*$ is in its rational isotropic closure, $\Omega_*(t)$ is a period point for all sufficiently small $t\ne0$. A loop in $t$ produces translation by $m_*u_*$. As $t\to0$, the leading isotropic direction is
-$$u_*-(u_*,z_*^0)\eta,$$
-so the limiting Baily--Borel flag is the isotropic plane $\langle\eta,\lambda_*\rangle$, not merely the original zero-cusp. In a toroidal refinement the arc has limit in the open stratum of the Type II ray generated by $u_*$; genericity of the residual constant $z_*^0$ avoids every lower torus-orbit closure.
+The previous book expression using $\lambda_*$ itself had nonzero square $m_*\log(t)/(\pi i)$. Correcting this expression establishes arithmetic Heegner arcs; it does not supply the geometric realization of an additional root.
 
-The actual degree-two Coble period locus is a dense algebraic open of the Heegner quotient (`prop:coble-polarized-actual-period-loci`), and the normalized closure is the restricted ambient semitoroidal compactification (`cor:coble-polarized-semitoroidal-closures`). Choose $z_*^0$ generically so the punctured arc stays in that actual open and avoids the lower Type II boundary strata. The arc extends to the normalized Coble closure.
+## 4. What the component calculation still requires
 
-AEGS Theorem 5.9 and its proof supply the family of KSBA stable pairs over the ambient semitoroidal normalization, and the classifying morphism to the actual KSBA compactification. Pulling back this family, or equivalently applying stable reduction after a finite base change to the lifted coarse arc, gives an actual degeneration $\xi_*$ of Coble stable pairs. Separatedness identifies its central fibre with the pair classified by the normalized boundary arc. This uses the actual proper stable-pair moduli problem, not an assertion that a point of a modular curve is a bare isotropic ray. Residual extension/modulus data are retained by $z_*^0$; no direct regular action on a Coble Kulikov model is asserted.
+AEGS Section 7.4 describes the ambient Type II components through the relevant parabolic subdiagrams, with cusp-five folded surfaces in Section 6.5. Applying that description to these Coble candidates requires a proof that the Coble Heegner intersection meets the loci with unchanged component configurations $\widetilde C_6+\widetilde C_2$ and $\widetilde C_4+\widetilde C_4$, including any further contractions on the discriminant. This is retained explicitly in **qst:cusp-five-stable-pairs**.
 
-Attach the same permitted marking $h_0$ to both degenerations. Since $h_0$ fixes $\mathbb Z\eta$, this is compatible with the common marked cusp. Both extra decorations equal $r_{12}$, and both monodromy directions satisfy $(\lambda_*,r_{12})=0$. The marking-line root $\delta$ is also orthogonal to both directions, as required for the Coble Heegner arcs. Identity in $\Gamma$ transports the two decorations. This is boundary decoration and wall incidence only; the arcs are **not** claimed to lie in a persistent extra $r_{12}$-Heegner hyperplane on the smooth Coble covers.
+The former proof inferred that intersection from generic tube constants and then reused $h_0\delta=r_{12}$ as an additional-root realization. Those steps are not justified by the arithmetic calculation. **prop:coble-ambient-marking-comparison** proves the marking-category mismatch.
 
-AEGS Proposition 4.8 gives the matching geometric interpretation on divisor models: Type II models arise when the polarized integral-affine sphere collapses to a segment as the monodromy invariant approaches a rational isotropic ray, and general degenerations to the Type II divisor carry the Enriques involution. Corollary 4.9 then computes the stable limit from the half-divisor model by relative Proj. Theorem 4.4 and Proposition 4.5 concern the Type III spheres before this limit and are not being mistaken for a direct construction of a regular Coble action.
+A completed construction of pairs with those different component configurations, together with geometric realization of the same additional-root orbit, would refute the original #760 converse. Their different monodromy rays are allowed in that question. They exclude the candidates only from the explicit fixed-data variant in **conj:no_moduli_loss**.
 
-## 4. Nonisomorphism of the actual central pairs
+## 5. Actual-family result and retained evidence
 
-AEGS Section 7.4 states that the irreducible components of a Type II Enriques stable limit are described by the **relevant connected components** of its maximal parabolic subdiagram, with the cusp-five folded surfaces given by Section 6.5. Section 7.2 gives the corresponding statement upstairs for K3 stable limits, and Corollary 4.9 identifies the downstairs stable limits with the Enriques quotients.
+**prop:coble-type-ii-root-does-not-determine-pair** proves a separate statement by varying the elliptic $j$-invariant while retaining the contracted Heegner root $\delta$. Its proof obtains actual classical cover and polarization data from the Horikawa parameter family, then applies stable reduction in the proper KSBA stack. It does not construct the additional root required above; that missing datum, rather than its change of period data, prevents it from deciding the original #760 converse.
 
-As checked in Section 2, none of the four components at $A$ or $B$ is irrelevant. Hence the stable pair of $\xi_A$ has component types
-$$\widetilde C_6\quad\text{and}\quad\widetilde C_2,$$
-whereas the stable pair of $\xi_B$ has two components of type
-$$\widetilde C_4.$$
-These are different AEGS stable-surface types, not merely different Coxeter labels: Sections 6.1--6.3 construct the ADE surfaces with these singularity/non-klt-locus and boundary configurations. Their extended-Dynkin rank multisets are $\{6,2\}$ and $\{4,4\}$, respectively. An isomorphism of KSBA pairs would induce an isomorphism of their normalized components, respecting their double loci, non-klt loci and ramification divisors; the Section 6 ABCDE classification distinguishes these types. Therefore the two central KSBA pairs are not isomorphic. No comparison of normalized boundary points is needed for this conclusion, and no possibility of identification under the unnormalized finite classifying map can repair it.
+The permanent arithmetic script and its recorded output are [coble_650-cusp-five-typeii-rays.py](../../../computations/reports/coble_650-cusp-five-typeii-rays.py) and [coble_650-cusp-five-typeii-rays-run.txt](../../../computations/reports/coble_650-cusp-five-typeii-rays-run.txt). The original finite replay description remains [checks/6-compute.md](../checks/6-compute.md). Historical model reviews remain verbatim beneath correction pointers in [checks/6-model.md](../checks/6-model.md).
 
-Together with Section 3, this proves that identity transport of the same $r_{12}$ decoration coexists with nonisomorphic actual KSBA stable pairs. The reverse implication in F1 is false.
-
-## 5. Validation and scope
-
-Run, in this member directory,
-```text
-/opt/math/bin/python typeii_rays.py
-```
-It exits successfully and writes the transcript `typeii_rays.out`. It checks all root/ray pairings, primitivity and isotropy, the affine component classification, all 13 subdiagrams and five orbits, and the exact irrelevant-component survival count. The reconstruction helper prints some intermediate types in the normalization used at the other cusps; the published cusp-five names above follow the explicit cross-cusp dictionary and the actual component graphs, not a blind substitution of those strings. The theorems by which this computation decides the geometric assertions are AEGS Definition 5.1 and Lemma 5.8 (Type II rays and their survival), Proposition 4.8/Corollary 4.9 (Type II stable-limit construction), Theorem 5.9 (the stable family and KSBA classifying map), and Section 7.4 (the actual stable component types).
-
-This decides only the reverse decorated-boundary implication. It is independent of the accepted forward counterexample obtained by remarking one unchanged Type III fibre. It does not construct a direct regular Coble action or identify componentwise contractions for the direct family in `prob:restricted-semifan`; it does not address F2 or #671 Target B.
+The normalized contracted closure theorem remains an input. The original direct quotient, contraction, component/conductor/gluing comparisons and research#671 Target B are not discharged by these arithmetic calculations.

@@ -1,3 +1,7 @@
+> **Scope correction (2026-12-02).** The arithmetic run description below is retained verbatim. Its discriminant projections, folded lengths and pairings do not establish the withdrawn geometric remarking conclusion. The current deduction is **prop:coble-root-orbits-cusp-five**, together with the marking comparison **prop:coble-ambient-marking-comparison** in [ksba.md](../../../writing/coble/stable-limits/ksba.md). The current goals retain original #760's common-cusp equivalence, including its converse without fixing the other degeneration data, and #759's separate "differ only in their marked root" recovery assertion. The explicit fixed monodromy/IAS/limiting-Hodge/gluing formulation is a constrained variant. See [proof.md](../proof.md).
+
+---
+
 # Recomputation of the finite witness
 
 Command:

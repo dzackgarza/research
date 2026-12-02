@@ -1,3 +1,7 @@
+> **Correction (2026-12-02).** The disposition table below is preserved verbatim as the historical review record. Its acceptance of the two cusp-five geometric refutations is withdrawn. The corrected marking comparison is **prop:coble-ambient-marking-comparison**; the retained ray calculation and its scope are **ex:coble-cusp-five-type-ii-rays**. The open goals in **conj:no_moduli_loss** and **qst:cusp-five-stable-pairs**, [ksba.md](../../../writing/coble/stable-limits/ksba.md), retain original #760's common-cusp equivalence and converse without fixing the other degeneration data, and #759's separate "differ only in their marked root" recovery assertion. The explicit fixed monodromy/IAS/limiting-Hodge/gluing formulation is a constrained variant. Variation of rays or $j$ is allowed in the broader #760 converse; the missing geometric additional root and component-stratum comparison prevent the proposed refutation. The numerical and render records do not supply those implications. Current conclusions: [proof.md](../proof.md).
+
+---
+
 # Review-feedback dispositions
 
 | Finding | Disposition and evidence |

@@ -1,3 +1,14 @@
+HISTORICAL OUTPUT; GROUP LABEL CORRECTED (2026-12-02).
+The original output below is retained verbatim, including its withdrawn group
+declaration. Its matrix is in the full Stab_O(T_En)(Z delta), fixing eta_5;
+it is outside Gamma_En,2 by coble_650-cusp-five-marking-audit-run.txt.
+The audit records discriminant defects A_U(2): [4], A_E8(2): [6, 7, 11].
+Consequently the line identifying this full stabilizer with Gamma_Co,2 is false.
+The valid matrix, determinant, form and root-swap values are preserved. They
+give no Gamma_Co,2 transporter, vacuity result or KSBA geometric refutation.
+The current script labels these deductions correctly; this file is not a new run.
+
+--- Original output, unchanged ---
 g integral: True
 det g: -1
 g^T G g == G: True

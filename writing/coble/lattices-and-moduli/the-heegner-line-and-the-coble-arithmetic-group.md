@@ -992,7 +992,7 @@ Parallel transport is an isometry of the fibres of $R^2\widehat\pi_*\ZZ$ and is 
 
 ::: {.lemma #lem:face-at-H title="The curves contracted by $\pi$ are the ray in the cone of curves, and its annihilator is the smallest face of the nef cone through $H$"}
 
-In the situation of @prop:one-node-family, on every fibre, with $\Delta_b$ and the chamber $\mathfrak c_b$ as in @def:coble-polarization-classes, part 3:
+In the situation of @prop:one-node-family, on every fibre, with $\Delta_b$ and the chamber $\mathfrak c_b$ as in @def:coble-kahler-chamber, the following hold:
 1. $\alpha_b = \pi_b^*e$, where $e\subset\widehat Y = \Bl_pY$ is the exceptional curve;
 2. $\overline{\mathrm{NE}}(\widehat X_b)\cap H_b^\perp = \RR_{\ge0}\alpha_b$, and the classes of the irreducible curves contracted by $\pi_b$ are exactly the positive multiples of $\alpha_b$;
 3. the nef cone (@def:nef-cone) $\mathcal N_b = \overline{\mathrm{NE}}(\widehat X_b)^\vee$ has a unique face $F_b$ whose relative interior contains $H_b$, namely
@@ -1012,7 +1012,7 @@ $H_b$ is nef, so it lies in the closure of $\Amp(\widehat X_b)$, and every ample
 
 ::: {.proposition #prop:chamber-pinned title="When the walls do not accumulate at $H$, the labels determine the chamber"}
 
-In the situation of @lem:face-at-H, suppose that there is a convex open neighbourhood $U$ of $H_b$ in the cone (@def:closed-cone) $\mathcal C_b\definedas\mathcal C_{\widehat X_b}$ of @def:coble-polarization-classes, part 3, that meets no wall (@not:coxeter-polytope-faces) $\delta^\perp$ with $\delta\in\Delta_b\setminus\set{\alpha_b}$. Then $\mathfrak c_b$ is the only component of $\mathcal C_b\setminus\bigcup_{\delta\in\Delta_b}\delta^\perp$ whose closure contains $H_b$ and which lies on the side $x\cdot\alpha_b>0$.
+In the situation of @lem:face-at-H, suppose that there is a convex open neighbourhood $U$ of $H_b$ in the cone (@def:closed-cone) $\mathcal C_b\definedas\mathcal C_{\widehat X_b}$ of @def:coble-kahler-chamber, that meets no wall (@not:coxeter-polytope-faces) $\delta^\perp$ with $\delta\in\Delta_b\setminus\set{\alpha_b}$. Then $\mathfrak c_b$ is the only component of $\mathcal C_b\setminus\bigcup_{\delta\in\Delta_b}\delta^\perp$ whose closure contains $H_b$ and which lies on the side $x\cdot\alpha_b>0$.
 :::
 
 ::: {.proof}
@@ -1024,7 +1024,7 @@ By @lem:face-at-H, part 4, $\mathfrak c_b$ is such a component, so $\mathfrak c 
 
 ::: {.theorem #thm:chamber-pinned-by-labels title="At a member whose Picard lattice is the invariant lattice the chamber is a function of the labels"}
 
-Let $b$ be a one-node member of @prop:one-node-family with $\Pic(\widehat X_b) = S_{\Co,b}$, let $\Delta_b$ and $\mcc_b$ be as in @def:coble-polarization-classes, part 3, and put $\mathcal C_b\definedas\mathcal C_{\widehat X_b}$ as in @prop:chamber-pinned. Then
+Let $b$ be a one-node member of @prop:one-node-family with $\Pic(\widehat X_b) = S_{\Co,b}$, let $\Delta_b$ and $\mcc_b$ be as in @def:coble-kahler-chamber, and put $\mathcal C_b\definedas\mathcal C_{\widehat X_b}$ as in @prop:chamber-pinned. Then
 
 1. $\Delta_b = \set{\delta\in S_{\Co,b} : \delta^2 = -2,\ H_b\cdot\delta>0}\cup\set{\alpha_b}$, and $\alpha_b$ is the only class of $\Delta_b$ orthogonal to $H_b$;
 2. $\mcc_b = \set{x\in\mathcal C_b : x\cdot\delta>0 \ \text{for every}\ \delta\in\Delta_b}$;
@@ -1045,7 +1045,7 @@ If now $\delta\in\Delta_b$ has $H_b\cdot\delta = 0$, write $\delta = \sum_ia_iC_
 This proves (1).
 
 *The chamber.*
-By @def:coble-polarization-classes, part 3, $\mcc_b$ is the component of $\mathcal C_b\setminus\bigcup_{\delta\in\Delta_b}\delta^\perp$ that contains $\Amp(\widehat X_b)$; a class of it pairs with a fixed $\delta\in\Delta_b$ with a sign that is constant on the connected set $\mcc_b$, and that sign is positive because $\Amp(\widehat X_b)\subseteq\mcc_b$ and an ample class is positive on an effective class.
+By @def:coble-kahler-chamber, $\mcc_b$ is the component of $\mathcal C_b\setminus\bigcup_{\delta\in\Delta_b}\delta^\perp$ that contains $\Amp(\widehat X_b)$; a class of it pairs with a fixed $\delta\in\Delta_b$ with a sign that is constant on the connected set $\mcc_b$, and that sign is positive because $\Amp(\widehat X_b)\subseteq\mcc_b$ and an ample class is positive on an effective class.
 The set displayed in (2) is convex, contains an ample class and meets no wall (@not:coxeter-polytope-faces), so it lies in a single component, which is then $\mcc_b$.
 This proves (2).
 
@@ -1108,7 +1108,7 @@ So the chamber subscript of @def:labeled-centralizer-image is a genuine conditio
 $$g(C_+) = C_+ + (C_+\cdot\delta)\,\delta = C_+ + m\delta,$$
 again of square $-2$; and it is not a class of $\widehat X_b$: if $C_+ + m\delta$ were integral for the member, then $m\delta\in\Pic(\widehat X_b)$ with $m\neq0$, and $\Pic(\widehat X_b)$ being primitive in $\lkt$ this would put $\delta$ in it, whereas no period of the construction lies on a wall (@not:coxeter-polytope-faces) of a class of square $-2$ in $T_\Co$ (@thm:B24, part 1, @thm:direct-period-misses-root-walls). So $g(C_+)$ is not algebraic at $b$, hence not effective, and $g\Delta_b\neq\Delta_b$.
 
-*$g$ moves the chamber.* Both $\mathfrak c_b$ and $g\mathfrak c_b$ contain $A_b$, since $A = 2H-\alpha$ lies in $S_\Co$, is fixed by $g$ and is ample. If the two chambers were equal, $g$ would carry each facet (@def:facet-maximal-face) of $\mathfrak c_b$ to a facet, and the facets lie in the walls $\gamma^\perp$ for $\gamma\in\Delta_b$ with the sign fixed by $A$-positivity (@def:coble-polarization-classes, part 3); so $g$ would permute the classes of $\Delta_b$, contradicting the previous paragraph. Hence $g\mathfrak c_b\neq\mathfrak c_b$, that is $g\notin Z_{\Orth(\lkt)}(I_\Co,I_{\mathrm{dP}})_{H,\alpha,\mcc}$.
+*$g$ moves the chamber.* Both $\mathfrak c_b$ and $g\mathfrak c_b$ contain $A_b$, since $A = 2H-\alpha$ lies in $S_\Co$, is fixed by $g$ and is ample. If the two chambers were equal, $g$ would carry each facet (@def:facet-maximal-face) of $\mathfrak c_b$ to a facet, and the facets lie in the walls $\gamma^\perp$ for $\gamma\in\Delta_b$ with the sign fixed by $A$-positivity (@def:coble-kahler-chamber); so $g$ would permute the classes of $\Delta_b$, contradicting the previous paragraph. Hence $g\mathfrak c_b\neq\mathfrak c_b$, that is $g\notin Z_{\Orth(\lkt)}(I_\Co,I_{\mathrm{dP}})_{H,\alpha,\mcc}$.
 :::
 
 ::: {.lemma #lem:known-part-of-the-picard-lattice-at-the-test-member title="The part of $\Pic(\widehat X_{b_\star})$ the record determines"}
@@ -1999,7 +1999,7 @@ What the argument does not reach is the member with a larger Picard lattice, whe
 ::: {.lemma #lem:chamber-preserved-on-period title="The chamber is preserved by the part of the centralizer that preserves the member's period"}
 
 In the situation of @prop:one-node-family, let $b$ be a member, let $\psi\colon H^2(\widehat X_b,\ZZ)\iso\lkt$ be a marking, and let $g\in Z_{\Orth(\lkt)}(I_\Co,I_{\mathrm{dP}})_{H,\alpha}$ satisfy $g\psi(\omega_b)\in\CC\psi(\omega_b)$ for a holomorphic $2$-form $\omega_b$ on $\widehat X_b$.
-Then $\psi^{-1}g\psi$ preserves the chamber $\mathfrak c_b$ and the arrangement $\Delta_b$ of @def:coble-polarization-classes, part 3.
+Then $\psi^{-1}g\psi$ preserves the chamber $\mathfrak c_b$ and the arrangement $\Delta_b$ of @def:coble-kahler-chamber.
 
 Consequently the chamber in the datum of @def:labeled-centralizer-image costs nothing on that part of the centralizer at every member of the construction, the members whose Picard lattice is larger than $S_{\Co,b}$ included, where @thm:chamber-pinned-by-labels does not apply.
 :::
@@ -3421,29 +3421,51 @@ so the membership query of research#720 (REL) is a question about one explicit e
 
 ::: {.proof}
 
-$h(s_v)$ depends only on $v\bmod 2$: it is $x\mapsto b_B(x,v)v$ with $T_\Co = B(2)$. So the span is computed over the finitely many classes that carry a vector of square $-2$; the enumeration of `computations/reports/coble_663-rel-gamma4-reduction.py` collects $50\,732$ such vectors realising $494$ classes, and elimination over $\bF_2$ gives dimension $55$ and a certificate of $14$ classes for $h(\delta_{E_8})$.
+$h(s_v)$ depends only on $v\bmod 2$: it is $x\mapsto b_B(x,v)v$ with $T_\Co = B(2)$. The complete residue set and the upper bound $55$ are proved in @prop:level-two-shadow-consistent-with-both-answers(1)--(2), independently of the certificate here. The enumeration of `computations/reports/coble_663-rel-gamma4-reduction.py` collects $50\,732$ such vectors realising $494$ classes, and elimination over $\bF_2$ gives dimension $55$ and a certificate of $14$ classes for $h(\delta_{E_8})$.
 
 The corresponding product $w = \prod s_{v_i}$ satisfies $h(w)\equiv\sum h(s_{v_i})\equiv h(\delta_{E_8})\pmod 2$, because $h(g_1g_2)\equiv h(g_1)+h(g_2)$ on the congruence subgroup (@prop:level-two-shadow-consistent-with-both-answers, part 1); hence $w\equiv\id+2h(\delta_{E_8}) = \delta_{E_8}\pmod 4$. The script verifies both steps exactly, on integer matrices: every factor satisfies $R^{\mathsf T}GR = G$, the product satisfies $(w-\delta_{E_8})\equiv0\pmod 4$, and $k = w^{-1}\delta_{E_8}$ is integral, is an isometry, satisfies $k\equiv\id\pmod4$, and is not the identity.
 :::
 
-::: {.proposition #prop:level-two-shadow-consistent-with-both-answers title="The level-two shadow is consistent with both answers to the block-sign query"}
+::: {.proposition #prop:level-two-shadow-consistent-with-both-answers title="The candidate residue span and the actual root shadow"}
 
-Let $T_\Co = B(2)$ and let $h(g)\in\End_{\bF_2}(B/2B)$ be defined by $g = \id + 2h$ for $g\in\Orth(T_\Co)$ congruent to the identity modulo $2$. Then
+Write $T_\Co=B(2)$ with $B=\langle1\rangle\perp E$ and $E=U\perp E_8(-1)$. For $g\in\Orth(T_\Co)$ congruent to the identity modulo $2$, put $h(g)=(g-\id)/2\bmod2$. Define $q(\bar x)=x^2_E/2\bmod2$ on $E/2E$. Then:
 
-1. $W(T_\Co)$ lies in that congruence subgroup, and $h(s_v)\neq0$ for every $v$ of square $-2$;
-2. $h(\delta_{E_8})$ is the projection onto the eight $E_8(2)$-coordinates, so it is nonzero, and it lies in the $\bF_2$-span of the $h(s_v)$, which has dimension $56$;
-3. hence no linear functional $\lambda$ of $h$ takes the value $0$ on $W(T_\Co)$ and a nonzero value at $\delta_{E_8}$: the shadow separates neither $\delta_{E_8}$ from $W(T_\Co)$ nor its negation. That limitation is now immaterial: $\delta_{E_8}\in W(T_\Co)$ and so do $\iota$ and $\epsilon$ (@thm:coble-block-sign-in-w), and the span of the $h(s_v)$, which contains all three, was never going to distinguish them.
+1. The residues of the $(-2)$-vectors of $T_\Co$ are exactly $(1,\bar x)$ with $q(\bar x)=1$. There are $496$ such residues, and every one has an integral root representative.
+2. The image $h(W(T_\Co))$ is the span of the actual root shadows and has dimension $55$. The weaker test $v^2_{T_\Co}\equiv-2\pmod4$ admits $1024$ candidate residues; their shadow matrices span a larger space of dimension $56$.
+3. The shadow of $\delta_{E_8}$ lies in the actual root span, as witnessed by the $14$-reflection product of @lem:block-sign-reduces-to-gamma-four. Consequently no linear functional of $h$ vanishing on $W(T_\Co)$ is nonzero at $\delta_{E_8}$. Its integral membership, together with that of $\iota=-\id_T$, $\epsilon'$ and the positive-plane $\epsilon$, is established by @thm:coble-block-sign-in-w.
+4. The distinct hyperbolic-block sign
+   $$\sigma_U=\id_{\langle2\rangle}\oplus(-\id_{U(2)})\oplus\id_{E_8(2)}$$
+   is outside $W(T_\Co)$, and its shadow is outside the actual $55$-dimensional span, although it belongs to the $56$-dimensional candidate span. It is the element formerly printed as "eps" in the candidate calculation; it is not the positive-plane $\epsilon$ of @lem:sign-reduces-to-positive-plane.
 
-So the level-two information was consistent with both answers to (REL)'s query and could decide neither; the query is now decided by an arithmetic argument of a different kind (@thm:coble-block-sign-in-w). That rules out the level-two family of arguments; the other natural attempt, through the longest element of $W(E_8)$, is closed in @rmk:longest-element-route-closed, and a level-four reduction is no longer needed for the answer. The orientation (@def:free-module-orientation) test is exhausted as well: on the positive definite plane $\langle\zeta, e'+f'\rangle$ the quantity $\det(\pi_W g|_W)$ of @prop:spinor-norm-orientation-classes(4) is positive for the word $w$, for $\delta_{E_8}$ and for the residual $k$ alike ($1\,485\,620\,920\,945$, $1$ and $1\,485\,620\,920\,945$), so $\Orth^+$ separates none of them.
+The numerical $1024/56$ record in computations/reports/coble_663-rel-level2-shadow-run.txt concerns the weaker candidate test. The earlier use of its $56$ as the dimension of the actual root span, and of its hyperbolic-block sign as the book's positive-plane sign, was incorrect.
 :::
 
 ::: {.proof}
 
-(1) Every pairing in $T_\Co$ is even, so $(x\cdot v)\in2\ZZ$ and $s_v(x)-x = (x\cdot v)v\in2T_\Co$; hence $s_v\equiv\id\pmod2$ and $h(s_v)$ is defined. It is nonzero: in the coordinates of $B$, $h(s_v)(\bar x) = \overline{(x\cdot v)/2}\cdot\bar v$, and $x$ with $(x\cdot v)/2$ odd exists because $v$ is primitive in the unimodular $B$, giving $\bar v\neq0$.
+For a root $v=(a,x)$, $v_B^2=-1$ gives $a$ odd and
+$$-1\equiv1+2q(\bar x)\pmod4.$$
+Thus $q(\bar x)=1$. The weaker congruence modulo $4$ on $T=B(2)$ only forces $a$ odd.
 
-(2) $\delta_{E_8}$ acts by $-1$ on $E_8(2)$ and by $+1$ elsewhere, so $\delta_{E_8} = \id + 2h$ with $h = -1$ on the eight $E_8(2)$-coordinates and $0$ elsewhere, that is the projection onto those coordinates after reduction modulo $2$; it is nonzero. That it lies in the span is computed: over the $1024$ classes whose $\beta$-square is $-2$ modulo $4$ the span of the $h(s_v)$ has dimension $56$ and contains the projection onto every block, this one included (`computations/reports/coble_663-rel-level2-shadow-run.txt`, whose controls are the two elements quoted in (3)).
+For the count and realization, use a simple-root basis of $E_8$ whose edges are
+$$(0,1),(0,2),(2,3),(0,4),(4,5),(5,6),(6,7).$$
+Its quadratic form modulo $2$ is
+$$q_8(w)=\sum_{i=0}^7w_i+\sum_{(i,j)\text{ an edge}}w_iw_j.$$
+The Gauss sum is $16$: summing successively over $w_1,w_2,w_4,w_7$ forces $w_0=1,w_3=0,w_5=0,w_6=1$ and gives four factors of $2$ with positive final sign. Hence $q_8$ has $136$ zeros and $120$ ones. In the coordinate model $E_8=D_8^+$, the $240$ roots are the $112$ vectors with two entries $\pm1$ and the $128$ vectors with entries $\pm1/2$ and an even number of minus signs. Two roots congruent modulo $2E_8$ differ by a vector of square divisible by $8$; Cauchy--Schwarz then forces them to be equal or opposite. They therefore realize all $120$ classes of value one.
 
-(3) If $\lambda\circ h$ vanishes on $W$ then it annihilates the span of the $h(s_v)$, so by (2) it vanishes at $h(\delta_{E_8})$: no such functional separates $\delta_{E_8}$ from $W$. For the other direction, $h(\iota)$ and $h(\epsilon)$ are in the span, and $\iota,\epsilon\in W$ (@thm:coble-block-sign-in-w), so membership in the span is a statement about the abelian shadow and not about $W$.
+The hyperbolic factor has three classes of value zero and one of value one, so $q$ has $3\cdot120+136=496$ classes of value one. Write such a class as $(b,c,\bar w)$, choose $w\in E_8$ and put $n=w^2_{E_8}$. If $b=1$, the vector $(1,1,n/2-1,w)$ has the required parity and $B$-square $-1$. If $b=0,c=1$, use $(1,n/2-1,1,w)$. If $b=c=0$, then $q_8(\bar w)=1$; choose its square-two root representative and use $(1,0,0,w)$. This proves (1).
+
+The identity $h(g_1g_2)=h(g_1)+h(g_2)$ follows by multiplying $\id+2h_1$ and $\id+2h_2$ modulo $4$. If $\bar G_B$ is the Gram matrix modulo $2$, then
+$$h(s_v)=\bar v\bar v^{\,t}\bar G_B.$$
+Right multiplication by $\bar G_B^{-1}$ preserves dimensions. For all candidates $\bar v=(1,x)$, the independent coordinates of $(1,x)(1,x)^t$ are $1,x_i,x_ix_j$ for $i<j$. They are linearly independent as functions on $\bF_2^{10}$, by evaluation at zero, coordinate vectors and sums of two coordinate vectors. Their span has dimension $1+10+\binom{10}{2}=56$.
+
+The nondegenerate quadratic space $(E/2E,q)$ is split: its positive Gauss sum gives Arf invariant zero. Explicitly, a nonzero isotropic vector and a vector pairing to one split a hyperbolic plane after replacing the latter by $v+q(v)u$; iteration and the Gauss-sum sign give five hyperbolic planes. In such coordinates write $q=\sum_{i=1}^5u_iv_i$. A Boolean polynomial $f$ of degree at most two vanishing on $q=1$ is a multiple of $1+q$. Indeed, toggle one variable from each of two different hyperbolic pairs while setting both coordinates in a third pair to one. The four evaluations remain on $q=1$, so their second difference kills every cross-pair coefficient. Toggling a single variable then kills every linear coefficient. Thus $f=c+\sum d_i u_iv_i$, and evaluation on each individual pair gives $d_i=c$. There is exactly one relation. The actual root-shadow span therefore has dimension $56-1=55$, proving (2).
+
+The exact product in @lem:block-sign-reduces-to-gamma-four satisfies $w\equiv\delta_{E_8}\pmod4$, so $h(\delta_{E_8})=h(w)$ lies in the actual root span. This proves the linear-functional assertion in (3); the stated integral memberships have the separate proof @thm:coble-block-sign-in-w.
+
+For (4), in coordinates $G_B=\operatorname{diag}(1,U,-C_{E_8})$, put $S=M\bar G_B^{-1}$ and define the linear functional
+$$\Lambda(M)=S_{00}+S_{12}+\sum_{i=3}^{10}S_{ii}
++\sum_{(i,j)\text{ an }E_8\text{ edge}}S_{3+i,3+j}.$$
+For every root shadow it is $1+q(x)=0$. For the projection $h(\sigma_U)$ onto the $U$-coordinates, the only nonzero entries of $S$ are $S_{12}=S_{21}=1$, so $\Lambda(h(\sigma_U))=1$. Thus the actual shadow already separates $\sigma_U$ from $W$. Independently, $\sigma_U$ acts with determinant $-1$ on the positive plane $\langle\zeta,e+f\rangle$, whereas a negative-root reflection fixes a positive plane in its perpendicular space and preserves the type-IV component. This proves its nonmembership without the withdrawn coarse-space splitting argument.
 :::
 
 ::: {.proposition #prop:kernel-exceeds-short-roots title="The congruence kernel is strictly larger than the short-root reflection group"}

@@ -104,7 +104,7 @@ So its orthogonal complement has rank $10$ and signature $(1,9)$.
 
 ::: {.question #qst:coble-mukai-naturality title="Is the Coble--Mukai lattice the natural home for the group action?"}
 
-Is $\CM(S)$ rather than $S_{\Co}$ the natural home for the action of $\Gamma_{\Co}$, the monodromy group of the VHS on the universal family over the moduli stack of Coble surfaces (@def:gamma-co-groups(1), @def:coble-family-unpolarized(3)), and how are the two related?
+On the one-boundary locus, compare transport on the Coble--Mukai lattices $\CM(S)$ of the universal quotient-surface family over $\mathcal K^{\mathrm{an}}$ with transport on the invariant K3 lattices $S_{\Co}$. How are these representations related to the integral anti-invariant representation on $T_{\Co}$, whose image is $\Gamma_{\Co}$ (@def:gamma-co-groups(1))? Determine whether either representation factors through $\Gamma_{\Co}$, and which lattice gives the natural action for the Coble geometry.
 :::
 
 The Coble surfaces with finite automorphism group are classified, in nine isomorphism classes in characteristic $p\neq2$, by their dual graph of effective irreducible roots: [Coble surfaces with finite automorphism group](#sec-coble-finite-automorphism).

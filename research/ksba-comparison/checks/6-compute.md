@@ -1,3 +1,7 @@
+> **Scope correction (2026-12-02).** The arithmetic replay description below is retained verbatim. The two rays, pairings and parabolic diagrams are the inputs of **ex:coble-cusp-five-type-ii-rays** in [ksba.md](../../../writing/coble/stable-limits/ksba.md). The tube-coordinate representatives are $\widehat\lambda_*=\lambda_*-\eta$. Neither the recorded output nor its cited ambient classification proves the required Coble Heegner/component-stratum intersection or a geometrically realized additional root; those remain **qst:cusp-five-stable-pairs**. Different rays or elliptic moduli are allowed in original #760's common-cusp converse. They exclude a candidate only from the explicit fixed monodromy/IAS/limiting-Hodge/gluing variant, which is separate from both original #760 and #759's "differ only in their marked root" recovery assertion. See [proof.md](../proof.md).
+
+---
+
 # Recomputation of the reverse marked-root certificate
 
 Coordinating referee's command:
