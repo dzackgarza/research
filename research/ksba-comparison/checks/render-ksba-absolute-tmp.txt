@@ -34,7 +34,7 @@ docs-terms: 1450 term forms; 10 references verified
     - ../../tikz-diagrams.css
   number-offset:
     - 109
-  
+
 [1mmetadata[22m
   crossref:
     chapters: true
@@ -143,7 +143,7 @@ docs-terms: 1450 term forms; 10 references verified
   smooth-scroll: true
   hide-description: true
   title: "[[109]{.chapter-number}\_ [KSBA stable limits]{.chapter-title}]{#sec-ksba .quarto-section-identifier}"
-  
+
 Error running filter '/workspace/nucleus/work/projects/p-9fcb4ed7f4b64e008de2ee29a7197bf4/repo/.scratch/issue650-243cb86f/.scratch/uv-cache/uv/archive-v0/8cv-dsiO6GOT86kY/lib/python3.12/site-packages/quarto_cli/share/filters/main.lua':
 .../.book/_extensions/local/pandoc-tikzcd/pandoc-tikzcd.lua:7: cannot open /workspace/nucleus/work/projects/p-9fcb4ed7f4b64e008de2ee29a7197bf4/.pandoc/filters/tikzcd.lua: No such file or directory
 stack traceback:

@@ -16,7 +16,7 @@ docs-terms: 1450 term forms; 10 references verified
     - tikz-diagrams.css
   number-offset:
     - 135
-  
+
 [1mmetadata[22m
   crossref:
     chapters: true
@@ -131,7 +131,7 @@ docs-terms: 1450 term forms; 10 references verified
     - register
   hide-description: true
   title: "[[135]{.chapter-number}\_ [Open questions and conjectures]{.chapter-title}]{#sec-open-questions .quarto-section-identifier}"
-  
+
 [33mWARN: open-questions.html: Unable to resolve crossref @sec-open-statements[39m
 [33mWARN: open-questions.html: Unable to resolve crossref @sec-open-statements[39m
 [33mWARN: open-questions.html: Unable to resolve crossref @sec-open-statements[39m
@@ -158,7 +158,7 @@ docs-terms: 1450 term forms; 10 references verified
     - ../../tikz-diagrams.css
   number-offset:
     - 130
-  
+
 [1mmetadata[22m
   crossref:
     chapters: true
@@ -287,7 +287,7 @@ docs-terms: 1450 term forms; 10 references verified
       \newtheorem{remark}[theorem]{Remark}
       \newtheorem{warning}[theorem]{Warning}
   hide-description: true
-  
+
 [WARNING] Citeproc: citation cor:four-groups-decided not found
 [WARNING] Citeproc: citation def:labeled-centralizer-image not found
 [WARNING] Citeproc: citation prob:coxeter-completeness not found
@@ -312,7 +312,7 @@ docs-terms: 1450 term forms; 10 references verified
     - ../../tikz-diagrams.css
   number-offset:
     - 110
-  
+
 [1mmetadata[22m
   crossref:
     chapters: true
@@ -421,7 +421,7 @@ docs-terms: 1450 term forms; 10 references verified
   smooth-scroll: true
   hide-description: true
   title: "[[110]{.chapter-number}\_ [Polarizing divisors for the moduli of Coble surfaces]{.chapter-title}]{#sec-coble-polarizing-divisors .quarto-section-identifier}"
-  
+
 Output created: ../../_site/coble/stable-limits/polarizing-divisors-for-coble-moduli.html
 
 

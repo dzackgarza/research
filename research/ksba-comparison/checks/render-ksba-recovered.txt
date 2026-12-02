@@ -34,7 +34,7 @@ docs-terms: 1450 term forms; 10 references verified
     - ../../tikz-diagrams.css
   number-offset:
     - 109
-  
+
 [1mmetadata[22m
   crossref:
     chapters: true
@@ -143,7 +143,7 @@ docs-terms: 1450 term forms; 10 references verified
   smooth-scroll: true
   hide-description: true
   title: "[[109]{.chapter-number}\_ [KSBA stable limits]{.chapter-title}]{#sec-ksba .quarto-section-identifier}"
-  
+
 [tikzcd-latex-log-begin]
 This is LuaHBTeX, Version 1.22.0 (TeX Live 2025/Debian)  (format=lualatex 2026.10.2)  2 DEC 2026 11:54
  system commands enabled.
@@ -158,7 +158,7 @@ LaTeX2e <2025-11-01>
 L3 programming layer <2026-01-19>
 Lua module: luaotfload 2024-12-03 v3.29 Lua based OpenType font support
 Lua module: lualibs 2023-07-13 v2.76 ConTeXt Lua standard libraries.
-Lua module: lualibs-extended 2023-07-13 v2.76 ConTeXt Lua libraries -- extended 
+Lua module: lualibs-extended 2023-07-13 v2.76 ConTeXt Lua libraries -- extended
 collection.
 luaotfload | conf : Root cache directory is "/workspace/nucleus/work/projects/p-
 9fcb4ed7f4b64e008de2ee29a7197bf4/.texlive2025/texmf-var/luatex-cache/generic/nam
@@ -715,7 +715,7 @@ Package bm Info: No bold for \U/rsfs/m/n, using \pmb.
 LaTeX Font Info:    Redeclaring math alphabet \mathbf on input line 149.
 )
 (/usr/share/texlive/texmf-dist/tex/latex/esint/esint.sty
-Package: esint 
+Package: esint
 \symlargesymbolsA=\mathgroup10
 )
 (/usr/share/texlive/texmf-dist/tex/latex/stmaryrd/stmaryrd.sty
@@ -730,10 +730,10 @@ LaTeX Font Info:    Overwriting symbol font `stmry' in version `bold'
 Type X to quit or <RETURN> to proceed,
 or enter new name. (Default extension: sty)
 
-Enter file name: 
+Enter file name:
 ! Emergency stop.
-<read *> 
-         
+<read *>
+
 l.15 \RequirePackage
                     {upgreek}      % Upright Greek
 *** (cannot \read from terminal in nonstop modes)

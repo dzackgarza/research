@@ -16,7 +16,7 @@ docs-terms: 1450 term forms; 10 references verified
     - ../../tikz-diagrams.css
   number-offset:
     - 109
-  
+
 [1mmetadata[22m
   crossref:
     chapters: true
@@ -125,7 +125,7 @@ docs-terms: 1450 term forms; 10 references verified
   smooth-scroll: true
   hide-description: true
   title: "[[109]{.chapter-number}\_ [KSBA stable limits]{.chapter-title}]{#sec-ksba .quarto-section-identifier}"
-  
+
 [33mWARN: coble/stable-limits/ksba.html: Unable to resolve crossref @fig-sterk3-ias[39m
 [33mWARN: coble/stable-limits/ksba.html: Unable to resolve crossref @sec-moduli-construction[39m
 [33mWARN: coble/stable-limits/ksba.html: Unable to resolve crossref @sec-moduli-construction[39m

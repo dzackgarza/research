@@ -16,7 +16,7 @@ docs-terms: 1450 term forms; 10 references verified
     - ../../tikz-diagrams.css
   number-offset:
     - 109
-  
+
 [1mmetadata[22m
   crossref:
     chapters: true
@@ -125,7 +125,7 @@ docs-terms: 1450 term forms; 10 references verified
   smooth-scroll: true
   hide-description: true
   title: "[[109]{.chapter-number}\_ [KSBA stable limits]{.chapter-title}]{#sec-ksba .quarto-section-identifier}"
-  
+
 ../../.scratch/runtime/quarto-sessiondea62e47f928e930/df7890a1db64de3e/quarto-defaultse2645f7a731a4107.yml: withBinaryFile: does not exist (No such file or directory)
 [91mERROR: Pandoc conversion failed (exit code 1)
 
