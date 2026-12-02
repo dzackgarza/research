@@ -1,0 +1,5 @@
+1. OPEN [goal]: Decide the marked-cusp stable-pair/root-transport equivalence and the explicit cusp-five comparison in the Enriques-marking convention. — problem.md
+2. REFUTED #1: Two permitted degree-two markings of one actual cusp-five degeneration have identical KSBA stable pairs but root decorations in distinct actual Gamma_Co,2 orbits, refuting the forward marked-root boundary Torelli assertion and answering the cusp-five comparison by coincidence. — checks/2-proof.md
+3. CHECK #2 [self]: PASS: statement, allowed-group hypotheses, folded lengths, vanishing-class identity, distinct root invariant, normalized-versus-unnormalized scope and all base consumers checked. — checks/2-read.md
+4. CHECK #2 [compute]: PASS: exact Sage run verifies discriminant-summand controls, q_W projections, folded lengths and all square/orthogonality relations; no capped search is used for the invariant. — checks/2-compute.md
+5. CHECK #2 [model]: PASS: two independent mathematical reviews accept the allowed-group counterexample and its scope, with no non-Gent matrix or #671 claim. — checks/2-model.md

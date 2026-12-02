@@ -1,0 +1,22 @@
+g: integral isometry, det=-1, fixes delta and eta_5, swaps r12 and r13, fixes r14
+[ 1  0  0  0  0  0  0  0  0  0  0  0]
+[ 0  1  0  0  0  0  0  0  0  0  0  0]
+[ 0  0  1  0  0  0  0  0  0  0  0  0]
+[ 0  0  1  1  1  0  0  0  0 -1  0  1]
+[ 0  0  0  0  1  0  0  0  0  0  0  0]
+[ 0  0  1  0  1  1  0  0  0 -1  0  1]
+[ 0  0  1  0  1  0  1  0  0 -1  0  1]
+[ 0  0  2  0  2  0  0  1  0 -2  0  2]
+[ 0  0  2  0  2  0  0  0  1 -2  0  2]
+[ 0  0  2  0  2  0  0  0  0 -1  0  2]
+[ 0  0  1  0  1  0  0  0  0 -1  1  1]
+[ 0  0  0  0  0  0  0  0  0  0  0  1]
+Positive control: identity preserves both discriminant summands
+g discriminant-summand defects: {'A_U(2)': [4], 'A_E8(2)': [6, 7, 11]}
+g is outside Gent and is NOT a permitted relative map of degree-two markings
+W-projections and q_W: {'r12': ((1, 1), 1), 'r13': ((1, 0), 0), 'r14': ((0, 1), 0)}
+q_W separates r12 from r13 and r14, even modulo signs and cusp translations
+Raw K3-node lengths at 16, 17, 18, 19: [0, 0, 0, 2]
+Folded labels 11, 12, 13, 14 map to K3 nodes 16, 17, 18, 19 with lengths [0, 0, 0, 2]
+Only labels 12 and 13 vanish; this is a negative audit of the withdrawn non-Gent shortcut
+All numerical and membership checks passed

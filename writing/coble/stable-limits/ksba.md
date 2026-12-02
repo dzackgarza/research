@@ -340,11 +340,11 @@ The former additional rule that a restricted Coble wall is irrelevant exactly wh
 
 ## Comparison with the KSBA compactification
 
-::: {.problem #prob:ksba_semitoroidal_comparison_residual title="Residual geometric comparison after normalized arithmetic restriction"}
+::: {.remark #rmk:ksba_semitoroidal_comparison_residual title="The residual marked-root assertion is false"}
 
 The normalized polarized arithmetic closure is already identified by @cor:coble-polarized-semitoroidal-closures with the restricted semitoroidal compactification, through the normalization and stable-pair birationality inputs of @cor:coble-degree-two-ksba-normalization. This concerns the normalized closure, not the unnormalized boundary and not a universal stable-pair moduli space for the unpolarized stack.
 
-The remaining assertion is the marked-root boundary Torelli problem @conj:no_moduli_loss: determine whether an isomorphism of stable pairs over a cusp induces an element of $\Gamma_{\Co,2}$ carrying one marked root to the other, and conversely. That belongs to #650 and is not a hypothesis of the normalized arithmetic restriction in research#739. It is also weaker than #671's Target B, which further requires the direct projective comparison and all four period-map compatibilities.
+The remaining marked-root boundary Torelli assertion is decided negatively by @ex:coble-no-moduli-loss-counterexample: one actual cusp-five stable pair has two permitted Enriques markings whose additional $T_\Co$-roots lie in different $\Gamma_{\Co,2}$-orbits. An isomorphism of stable pairs therefore need not induce an element of $\Gamma_{\Co,2}$ carrying one marked root to the other. This was not a hypothesis of the normalized arithmetic restriction in research#739. It does not address #671's Target B, which further requires the direct projective comparison and all four period-map compatibilities.
 :::
 
 ::: {.proposition #prop:ksba-period-extension-normalized-closure title="Period extension from normalized arithmetic restriction"}
@@ -444,8 +444,8 @@ Two readings, and it settles one of them.
 **The contracted-curve reading is settled.** By @prop:coble-marking-class-is-heegner the class of the contracted anti-bicanonical curve at a marked cusp is $\pm\delta$ at every degeneration and every marking: it is one class, and a statement phrased as "two degenerations at $[I]$ whose marked roots are inequivalent are not identified in the KSBA boundary" has no instance when "marked root" means that class.
 This is not the argument withdrawn in @warn:no-moduli-loss-vacuity: that one compared the three $T_\Co$-roots at cusp $5$ through two isometries of $\ten$ and turned on $\gent$-membership, while this one never mentions those roots.
 
-**The $T_\Co$-root reading is not touched by it, and it is what @conj:no_moduli_loss carries.** A $T_\Co$-root is a class of $K_I$ with a lift $w\in T_\Co$ of square $-2$ (@thm:coble-cusp-admissibility(1), @thm:face-irrelevant-marking(2)); the contracted curve's class is $[\pm\delta]$ and $\delta\notin T_\Co = \delta^{\perp\ten}$, so the two sets of classes are disjoint and no identity between a $T_\Co$-root and the curve's class can be proved or refuted by this identification. At cusp $5$ the curve's class is Sterk's label $11$, which @prop:marking-line-no-coble-lift certifies to be $[\pm\delta]$, and the three $T_\Co$-roots are his labels $12$, $13$ and $14$; at cusps $3$ and $4$ the curve's class is label $8$ and the $T_\Co$-root is label $12$, respectively $10$ (@thm:coble-cusp-admissibility(2), @thm:face-irrelevant-marking(2)).
-So a $T_\Co$-root is a class attached to the degeneration and its marking and not to the contracted curve, and the two-orbit computation of @prop:coble-root-orbits-cusp-five decides the $T_\Co$-root question, which is @conj:no_moduli_loss's and research#760's, not the contracted-curve question, which is @prop:coble-marking-class-is-heegner's and is closed.
+**The $T_\Co$-root reading is not touched by it, and it is the decoration distinguished by the two permitted markings below.** A $T_\Co$-root is a class of $K_I$ with a lift $w\in T_\Co$ of square $-2$ (@thm:coble-cusp-admissibility(1), @thm:face-irrelevant-marking(2)); the contracted curve's class is $[\pm\delta]$ and $\delta\notin T_\Co = \delta^{\perp\ten}$, so the two sets of classes are disjoint and no identity between a $T_\Co$-root and the curve's class can be proved or refuted by this identification. At cusp $5$ the curve's class is Sterk's label $11$, which @prop:marking-line-no-coble-lift certifies to be $[\pm\delta]$, and the three $T_\Co$-roots are his labels $12$, $13$ and $14$; at cusps $3$ and $4$ the curve's class is label $8$ and the $T_\Co$-root is label $12$, respectively $10$ (@thm:coble-cusp-admissibility(2), @thm:face-irrelevant-marking(2)).
+So a $T_\Co$-root is a class attached to the degeneration and its marking and not to the contracted curve, and the two-orbit computation of @prop:coble-root-orbits-cusp-five decides the $T_\Co$-root orbit question. The marked-root boundary Torelli assertion is refuted by @ex:coble-no-moduli-loss-counterexample, but this does not alter the settled contracted-curve question of @prop:coble-marking-class-is-heegner.
 :::
 
 ::: {.remark #rmk:coble-marking-conventions title="Two marking conventions, and where the marked-root statement has content"}
@@ -456,8 +456,8 @@ The two readings of the preceding remark are two conventions for what a marking 
 
 **The Enriques convention.** The marking is taken on the ambient Enriques lattice, so markings are considered modulo $\gent$; the marked root is then $[h\delta]$ for the marking $h$, and by @thm:coble-cusp-admissibility(1) the values at a marked cusp are exactly its admissible roots. On this convention the marked root is data of the marking, so the separation statement is a statement about the forgetful map from markings to stable pairs and not about curves on $\bar S$.
 
-**Where the content is.** On the Coble convention the statement is a corollary of @prop:coble-marking-class-is-heegner and is settled. On the Enriques convention the semitoroidal compactification of $\bD(T_\Co)/\Gamma_{\Co,2}$ has boundary data determined by its semifan, so it does not follow merely from inequivalence of decorated roots that their images are distinct; what such a statement can carry is then the transport to the KSBA boundary, which is the additional stable-pair comparison of research#650, not the normalized arithmetic restriction of research#739.
-So the KSBA-boundary form of the marked-root statement is not a statement that research#759 proves on the second convention: what this page carries of it is the definition of the root (@def:coble-marked-root), the proof that it is $[\pm\delta]$ in the Coble convention (@prop:coble-marking-class-is-heegner), the form of what the comparison would transport (this remark), and the complete decision of the orbit question at cusp $5$ by the invariant and positive witness of @prop:coble-root-orbits-cusp-five.
+**Where the content is decided.** On the Coble convention the statement is a corollary of @prop:coble-marking-class-is-heegner and is settled. On the Enriques convention the semitoroidal compactification of $\bD(T_\Co)/\Gamma_{\Co,2}$ has boundary data determined by its semifan, so it does not follow merely from inequivalence of decorated roots that their images are distinct. The explicit @ex:coble-no-moduli-loss-counterexample now shows that the forgetful map from markings to stable pairs is not injective and that the marked-root boundary Torelli assertion is false. The normalized arithmetic restriction of research#739 is independent of that assertion.
+What this page carries of the root comparison is the definition of the root (@def:coble-marked-root), the proof that it is $[\pm\delta]$ in the Coble convention (@prop:coble-marking-class-is-heegner), the exact orbit calculation of @prop:coble-root-orbits-cusp-five, and the stable-pair counterexample below.
 
 :::
 
@@ -490,20 +490,31 @@ The actual groups of @def:coble-family-unpolarized(3) and @def:coble-family-degr
 :::
 
 
-::: {.conjecture #conj:no_moduli_loss title="The stable Coble quotient determines its marked Coble root"}
+::: {.example #ex:coble-no-moduli-loss-counterexample title="One cusp-five stable pair has marked roots in different arithmetic orbits"}
 
-The stable quotient is $\bD(T_\Co)/\Gamma_{\Co,2}$ (@def:gamma-co-groups(5)).
-Let $[I]$ be a marked cusp with boundary lattice $K_I = \eta_I^{\perp\ten}/\ZZ\eta_I$, and let a degeneration at $[I]$ carry a marking and a $T_\Co$-root $r\in K_I$: a class with a lift $w\in T_\Co$ of square $-2$ (@thm:coble-cusp-admissibility(1), @thm:face-irrelevant-marking(2)).
-The class of the contracted anti-bicanonical curve is not one of these: it is $[\pm\delta]$ at every degeneration and every marking (@prop:coble-marking-class-is-heegner), so the present statement is about the $T_\Co$-roots.
-Two degenerations at $[I]$ whose $T_\Co$-roots lie in different $\Gamma_{\Co,2}$-orbits are not identified in the KSBA boundary.
+Let $\xi$ be the AEGS cusp-five degeneration of @ex:ias-cusp-five-stable-limit, and choose an Enriques marking $h_0$ with $h_0\delta=r_{12}$. By @thm:b2-zero-cusps and @thm:cusp-diagram-tco(1), there is $a\in\Gamma_{\En,2}$ with $a r_{12}=r_{13}$, and both this transporter and $h_0$ may be chosen to preserve $\ZZ\eta_5$. Put $h_1=a\circ h_0$. The marked degenerations $(\xi,h_0)$ and $(\xi,h_1)$ have the same cusp and exactly the same KSBA stable pair, but their marked $T_\Co$-roots are $r_{12}$ and $r_{13}$, which lie in different $\Gamma_{\Co,2}$-orbits.
 
-**Which arithmetic statement is proved.** The theorem that follows decides the decorated cusp-root orbit partition, without assuming a stabilizer family. It does not assert that an unmarked period quotient or its compactification carries the root decoration.
-On the KSBA boundary it is a statement about stable pairs: the boundary of the moduli problem is the moduli of stable pairs, so two degenerations at $[I]$ are identified there exactly when their stable limits are isomorphic, and the claim is the contrapositive of the first half of the boundary Torelli statement of research#760, that an isomorphism of stable pairs over $[I]$ induces an element of $\Gamma_{\Co,2}$ carrying one root to the other; the second half of that statement is the converse.
-@def:coble-marked-root does not decide it and does not need to: by @prop:coble-marking-class-is-heegner the contracted curve's class is $\pm\delta\notin T_\Co$, so no $T_\Co$-root is the class of a curve of $\bar S$ at the cusp, and what a $T_\Co$-root classifies is the degeneration together with its marking (@rmk:coble-marked-root-scope).
-The two root orbits at cusp $5$ are decided exactly by @prop:coble-root-orbits-cusp-five, with the distinguishing invariant under all of $R_{\gent}$ and a positive integral transporter for $13,14$. Thus the arithmetic distinction is real, independent of sage-extensions#603. What remains to show is that both kinds of decorated data occur on actual degenerations satisfying the geometric hypotheses, and whether the resulting KSBA stable pairs are identified. Neither existence of such a pair of degenerations nor boundary Torelli follows from the orbit partition.
-Open is the identification step, and a comparison of two stable pairs needs a limit-pair operation that the library does not have (`computations/reports/coble_759-limit-pair-call-probe-run.txt`); a counterexample would be a pair of degenerations at one marked cusp, with $T_\Co$-roots in different $\Gamma_{\Co,2}$-orbits, whose stable limits are isomorphic.
-
+Consequently the identity isomorphism of stable pairs does not induce an element of $\Gamma_{\Co,2}$ carrying one marked root to the other. The stable-pair injection formerly asserted by `conj:no_moduli_loss` and the forward implication of its boundary Torelli formulation are false. A decorated comparison retaining these as distinct boundary data therefore cannot be identified with the unnormalized KSBA moduli boundary of stable pairs. This does not affect the normalized-closure theorem @cor:coble-polarized-semitoroidal-closures or address #671 Target B.
 :::
+
+::: {.proof}
+- **<1>1. Both markings are legitimate.** The pair-normalization of @thm:b2-zero-cusps and the unique Coble $0$-cusp over Sterk's cusp five in @thm:cusp-diagram-tco(1) put $(\eta_5,\delta)$, $(\eta_5,r_{12})$ and $(\eta_5,r_{13})$ in one $\Gamma_{\En,2}$-orbit. Hence $h_0$ and $a$ can be chosen with the stated root actions and with both preserving $\ZZ\eta_5$. AEGS Definition 2.6 defines $\Gamma_{\En,2}$ precisely as the restrictions of K3 isometries commuting with the Enriques involution and fixing the degree-two polarization, so composition by $a$ preserves every degree-two marking compatibility condition. No isometry outside $\Gamma_{\En,2}$ is used, and no normalized-closure theorem is invoked.
+
+- **<1>2. The underlying stable pair and vanishing class are unchanged.** AEGS Example 4.14 supplies the K3 Kulikov model, the Enriques dlt quotient and the stable contraction, as summarized by @ex:ias-cusp-five-stable-limit. The folded labels $12$ and $13$ both have zero monodromy coordinate, so both root conditions are compatible with that model. The second marked root is $h_1\delta=a(h_0\delta)=r_{13}$, and
+  $$
+  h_1^{-1}(r_{13})=(a\circ h_0)^{-1}(r_{13})=h_0^{-1}(r_{12}).
+  $$
+  Thus both markings represent the same actual vanishing class. The K3 family, Enriques dlt quotient and KSBA stable pair are unchanged; only the permitted target marking has changed.
+
+- **<1>3. No element of the actual $\Gamma_{\Co,2}$ carries $r_{12}$ to $r_{13}$.** Projection to $W=A_{U(2)}$ gives
+  $$
+  q_W(r_{12}/2)=1,\qquad q_W(r_{13}/2)=0,\qquad (\eta_5/2)|_W=0.
+  $$
+  Here $q_W(x,y)=xy$ over $\mathbb F_2$. Every element of $R_{\gent}$ preserves $W$ and $q_W$, so the same is true for the actual $\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T_\Co)$. Signs vanish in the exponent-two discriminant group, and cusp translations do not change the last displayed zero projection. Thus $r_{12}$ and $r_{13}$ have different $\Gamma_{\Co,2}$-orbits, as independently certified by exact computation in `computations/reports/coble_650-cusp-five-marking-audit.py` and by @prop:coble-root-orbits-cusp-five.
+
+- **<1>4. Q.E.D.** Steps <1>1 and <1>2 give two permitted decorations with exactly the same stable pair, and <1>3 distinguishes their root orbits. The common cone @thm:face-irrelevant-marking(3) is not used as a substitute for the actual stable pair: it is unchanged along with the fibre itself.
+:::
+
 
 ::: {.theorem #thm:no-moduli-loss title="The arithmetic marked-root quotient at the marked cusps"}
 
@@ -515,11 +526,11 @@ For the marked cusp $[I]$ use the admissible $T_\Co$-roots of @thm:face-irreleva
 The enumerated admissible roots are @prop:marking-line-no-coble-lift and @thm:face-irrelevant-marking(2). For the three at cusp $5$, @prop:coble-root-orbits-cusp-five proves the invariant and transporter even modulo cusp translations, and @thm:gamma-co-is-the-stack-monodromy identifies the acting group. The construction of the decorated orbit set is precisely the equivalence relation just calculated. Forgetting the root maps both classes to the fixed isotropic-line orbit, which is one Baily--Borel zero-cusp; a root decoration is not a coordinate on that zero-cusp.
 :::
 
-The previous assertion that inequivalent decorations automatically give distinct points of the stable period quotient is withdrawn. The period quotient of the open domain does not contain these boundary points at all; its Baily--Borel compactification identifies the two decorations at that cusp, and the corresponding statement for a semitoroidal compactification requires an independent theorem on its actual boundary data. The original KSBA conjecture @conj:no_moduli_loss is not replaced by this arithmetic theorem. Its geometric step is still to construct the relevant degenerations and prove or refute the asserted distinction of stable pairs. The contracted curve alone recovers $[\pm\delta]$, not either of the other root classes, by @prop:coble-marking-class-is-heegner. The identical cone in @thm:face-irrelevant-marking(3) is not an isomorphism of stable pairs.
+The arithmetic quotient theorem does not imply separation of stable pairs, and @ex:coble-no-moduli-loss-counterexample proves that the geometric conjecture is false. The contracted curve alone recovers $[\pm\delta]$, not either of the other root classes, by @prop:coble-marking-class-is-heegner. The identical cone in @thm:face-irrelevant-marking(3) is not an isomorphism of stable pairs; instead, the counterexample keeps one actual fibre and changes only its permitted marking.
 
 
-::: {.question #qst:cusp-five-stable-pairs title="At cusp $5$, do different root decorations give different stable pairs?"}
-Which degenerations at this cusp realize the root orbit $\{12\}$ and which realize $\{13,14\}$ of @thm:no-moduli-loss? For one degeneration of each kind, are the resulting KSBA stable pairs isomorphic? In the case of separation, which divisor, component, or gluing datum of the stable pair distinguishes them? In the case of coincidence, how does an isomorphism identify the two limits?
+::: {.remark #rmk:cusp-five-stable-pairs title="The decorated root orbits are not separated by the KSBA stable pair"}
+The decorations $12$ and $13$ are realized by the two permitted markings of the AEGS cusp-five degeneration in @ex:coble-no-moduli-loss-counterexample. Their KSBA stable pairs are not merely isomorphic: they are exactly the same. The independence of the two arithmetic orbits in @prop:coble-root-orbits-cusp-five is therefore a distinction of decorations, not of KSBA points.
 :::
 
 ::: {.proposition #prop:coble-root-orbits-cusp-five title="The two marked cusp-five root orbits, by an invariant of the entire arithmetic group"}

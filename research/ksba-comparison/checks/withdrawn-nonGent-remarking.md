@@ -1,0 +1,22 @@
+# Counterexample to marked-root boundary Torelli at cusp $5$
+
+**Claim.** Let $\xi$ be the AEGS cusp-five degeneration of `ex:ias-cusp-five-stable-limit`, with an Enriques marking $h_0$ for which $h_0\delta=r_{12}$. Put $h_1=g\circ h_0$, where $g$ is the integral isometry displayed in `computations/reports/coble_650-remarking-counterexample.py`. The marked degenerations $(\xi,h_0)$ and $(\xi,h_1)$ have the same cusp and the same KSBA stable pair, but their marked roots are $r_{12}$ and $r_{13}$, which lie in different orbits of the actual degree-two monodromy group $\Gamma_{\mathrm{Co},2}$. The markings are distinct modulo $\Gamma_{\mathrm{En},2}$. Therefore `conj:no_moduli_loss` and the forward implication of its boundary Torelli formulation are false. This does not alter the normalized-closure theorem `cor:coble-polarized-semitoroidal-closures`.
+
+- **Assume:** the Enriques-marking convention of `rmk:coble-marking-conventions` and the cusp-five degeneration of `ex:ias-cusp-five-stable-limit`.
+- **Prove:** the displayed counterexample.
+
+- **<1>1.** The two marked objects are genuine decorated degenerations at the same cusp, and their stable pairs are literally identical.
+  - Proof: AEGS Example 4.14 supplies the K3 Kulikov model, the Enriques dlt quotient and the stable contraction used by $\xi$. Its monodromy coordinates satisfy $\ell_{12}=\ell_{13}=\ell_{14}=0$, while $\ell_{11}=1$; the computation record prints these entries. By `thm:coble-cusp-admissibility(1)`, each admissible root labels a permitted Enriques marking. Therefore $h_0$ exists, and $h_1$ is another Enriques marking. Moreover, $h_1^{-1}(r_{13})=(g\circ h_0)^{-1}(r_{13})=h_0^{-1}(r_{12})$, so the two markings represent the same actual nodal vanishing class; no different degeneration is being substituted. Both root coordinates vanish on this very fibre at the same cusp, so no additional realization or cone argument is needed. The underlying K3 family, Enriques dlt quotient and KSBA stable pair have not changed; only the marking has changed. The two marked objects are not the same marking modulo $\Gamma_{\mathrm{En},2}$, because `prop:coble-root-orbits-cusp-five` does not identify their roots and the next step checks $g\notin\Gamma_{\mathrm{En},2}$ directly.
+
+- **<1>2.** The second marking is not $\Gamma_{\mathrm{En},2}$-equivalent to the first, and it sends the marked root $r_{12}$ to $r_{13}$ without moving the cusp.
+  - Proof: The displayed $12\times12$ integer matrix satisfies
+    $$g^TGg=G,\qquad \det g=-1,\qquad g\delta=\delta,\qquad g\eta_5=\eta_5,\qquad g r_{12}=r_{13},\qquad g r_{13}=r_{12}.$$
+    The computation independently verifies these identities. It also verifies $g r_{14}=r_{14}$. Hence $h_1\delta=g(h_0\delta)=r_{13}$ and $g$ fixes the chosen cusp representative. The discriminant-submodule calculation rejects $g$: the classes $d_4$, $d_6$, $d_7$ and $d_{11}$ leave their respective prescribed summands. The identity passes the same test, so the negative result is not a dead-membership test. Composition by $g$ is therefore a nontrivial change of $\Gamma_{\mathrm{En},2}$-marking coset.
+
+- **<1>3.** No element of the actual $\Gamma_{\mathrm{Co},2}$ carries $r_{12}$ to $r_{13}$, even after changing signs or translating by the cusp vector.
+  - Proof: Project divided classes to $W=A_{U(2)}$. The projected quadratic form is $q_W(x,y)=xy$ over $\mathbb F_2$. The computation gives
+    $$q_W(r_{12}/2)=1,\qquad q_W(r_{13}/2)=0,\qquad q_W(r_{14}/2)=0,\qquad (\eta_5/2)|_W=0.$$
+    Every element of $R_{\mathrm{gent}}$ preserves $W$ and $q_W$, so this also holds for the actual $\Gamma_{\mathrm{Co},2}=R_{\mathrm{gent}}\cap O^+(T_{\mathrm{Co}})$. Signs vanish in the exponent-two discriminant group. Thus $r_{12}$ and $r_{13}$ lie in distinct actual $\Gamma_{\mathrm{Co},2}$-orbits, as stated independently by `prop:coble-root-orbits-cusp-five`.
+
+- **<1>4.** Q.E.D.
+  - Proof: Steps <1>1 and <1>2 give two distinct marked degenerations with exactly the same stable pair. Step <1>3 proves that their marked roots cannot be transported by the acting group. Consequently the identity isomorphism of stable pairs does not induce a root transporter. A decorated semitoroidal comparison retaining these as distinct boundary data therefore cannot be identified, as a moduli space of stable pairs, with the unnormalized KSBA boundary. The counterexample makes no assertion against the normalized arithmetic restriction or against #671 Target B.
