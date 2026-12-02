@@ -97,3 +97,41 @@ BASELINE CALCULATION
   Outside-node contribution 0, residual contribution 1.
 The index-two Halphen pencil and the exact images in items 2--4 are the selected repair
 inputs. No supplementary stratification is required.
+
+REPAIR AND VERIFICATION PLAN
+
+A. Preserve the explicit labelled family and replace only proof part (1) of
+   lem:d2b-family-over-the-labelled-base. On Y_i, the nine-fold blowup omitting p_i,
+   use Bezout to show C_i is smooth at those nine points, misses p_i and has no
+   remaining intersection with Z. The strict transforms Z'_i and 2C'_i are disjoint
+   effective members of |2f_i|, so their sections give a base-point-free pencil.
+   Pull it back to S. Retain parts (2)--(5), the base B and the local system.
+
+B. Replace rmk:degree-two-two-meanings(1)--(2) with the nef Coble class and its
+   pullback, distinguishing D^+/H (arithmetic normalization), D_cl/H (classical
+   image) and (D^+\setminus Z_T)/H (wider smooth image). State that all-Delta_2 is
+   refuted. Rewrite rmk:d2-degree-two-vs-DK13 to keep only DK13's unnodal,
+   nondegenerate hypotheses and its further restriction of the classical locus; the
+   arithmetic degree 67,456 compares only the actual classical forgetful problem,
+   not the entire normalization. Do not carry over the false unnodal mirror
+   description or identify DK13 with the wider D2b definition.
+
+C. Make the actual stack groups authoritative in ResearchStatement.md,
+   discriminant-orbits-of-the-coble-lattice.md and lattices.md. Use
+   thm:gamma-co-is-the-stack-monodromy for the two equalities and
+   cor:coble-invariant-marking-monodromy to locate the stable group in the separate
+   invariant-marked problem. Use thm:o2-positive-parabolic-families for actual
+   line/plane/flag counts and thm:coble-monodromy-versus-enriques for the component
+   distinction. Repair the second stale lattices.md occurrence in Step 6 as well as
+   the (U) discussion: retain (U) only as an AEGS-stack comparison hypothesis, not as
+   a denial of the actual monodromy computation. Do not modify separate #779/#780 or
+   projection-report material.
+
+D. Verify unchanged mathematical invariants with coble_787-explicit-d2b-family.py
+   and coble_787-degenerate-polarization.py; reread every edited block and all its
+   proof inputs; run the source citation check and any available touched-page render
+   checks without waiting for the full repository gate. Compare pre-existing citation
+   findings against the starting revision rather than claiming a zero-finding gate.
+   Return the complete diff and the exact period/monodromy/nefness statements to an
+   independent fresh-context closure reviewer before publishing. No issue closure or
+   self-acceptance is authorized.
