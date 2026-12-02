@@ -45,9 +45,7 @@ On the chart $u=v=1$,
 $$F_1=x^2+(1+x^4)(y^2+1).$$
 
 If $y\ne0$, the $y$-derivative forces $1+x^4=0$, and $F_1$ reduces to $x^2$,
-so $x=0$, incompatible with $1+x^4=0$. If $y=0$, then
-$F_1=(x^2+1/2)^2+3/4\ne0$. The diagram in the other symmetric chart is
-identical. Thus $B_1$ is smooth, as is the cover. Put $V=S$ and $E=D$. Then
+so $x=0$, incompatible with $1+x^4=0$. If $y=0$, the $x$-derivative $2x(1+2x^2)$ forces either $x=0$ or $x^2=-1/2$. In the first case $F_1=1$; in the second it is $3/4$. Hence the chart has no simultaneous zero and critical point. The other symmetric chart has the same form, so $B_1$ is smooth, as is the cover. Put $V=S$ and $E=D$. Then
 $R$ is ample, so $\mathcal N_H=\varnothing$ for every positive $r$ and
 $H=rR$. The requested effective divisor is simply $rR\in|rR|$. In the basis
 $(R,E)$, the complete display is
