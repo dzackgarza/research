@@ -1303,12 +1303,50 @@ class there before using it.
   `zotero` skill. Cite the selected work through its exported key even when
   its author is named in the sentence. An author name, title, year, or URL
   in prose cannot stand in for that citation.
+- Add a work to Zotero from a canonical identifier (`ZOT-1`): an arXiv
+  identifier, a DOI, an ISBN or a PMID, through `import_by_identifier` in the
+  `zotero` skill. Zotero then takes the record from the registry that owns
+  the identifier. Take the identifier from the source itself: the paper, its
+  arXiv page, or the publisher's page. Do not import BibTeX or type fields
+  that an agent wrote or recalled. Such a record can be wrong in ways that
+  nobody sees until it is printed, and the Zotero record is what the
+  bibliography of a paper and of the online book prints. When no identifier
+  resolves, stop and report the work and what failed. Raw BibTeX goes into
+  Zotero only when the author approves it for that work.
+- Cite related literature freely (`LIT-1`). When a definition, construction,
+  statement or argument in the book is clearly related to published work,
+  cite that work at its locator. This holds even when the book does not
+  depend on it: the citation records where the reader can find more detail,
+  a full treatment, or a version that differs in a subtle way. When you are
+  not sure that a citation is relevant, add it. The author removes the
+  citations that are not wanted.
 - `writing/coble/coble_supplement.bib` holds only entries with no global
   counterpart yet; the work still belongs in Zotero.
 - The docs gate rejects an inline URL to arXiv, a DOI, or nLab (`CITE-2`).
 - Cite the Stacks Project as `[@stacks-02LS]` (`CITE-3`). The `stacks-tags`
   filter rewrites the key to the one global Stacks entry and appends a linked
   `[Tag 02LS]`.
+
+### Definitions take the modern general form (`GEN-1`)
+
+When a notion has a clear direction of generalization in current
+mathematics, the definition in the book is the general form. Such a
+direction comes from derived geometry, $\infty$-categories, modern homotopy
+theory, higher topos theory, synthetic geometry, the nLab, or a recent
+paper with wide effect. Do not define the classical special case and
+mention the generalization afterwards. Where the classical notion is well
+known, add a remark that shows how the definition recovers it, and cite a
+source for each of the two. This extends `DEF-38` of the mathematical
+writing policy from the largest generality that an older treatment gives
+to the form that current work uses.
+
+Read the source of the general form before you write it (`CITE-1`), and
+state it only at the level that the book's own objects support. Specimen:
+`def:calculus-symplectic` defines a closed $2$-form on a scheme $X$ as a
+class in $H^2(X,\sigma_{\geq2}\Omega^\bullet_X)$, which is the form
+that [@PTVV11] generalizes to shifted symplectic structures on derived
+stacks, and `rmk:calculus-symplectic-classical` shows that this is a
+$2$-form with $d\omega=0$.
 
 ### Source-grounded mathematics and original work
 
