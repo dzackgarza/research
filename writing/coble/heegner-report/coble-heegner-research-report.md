@@ -1890,7 +1890,7 @@ Then:
 - **<1>1.** The normalization pair is $(V,E)$ with $K_V+E\sim0$, so $(Z,0)$ is slc and its slc strata are $Z$ and $D$.
   By [@AEGS25, Proposition 4.8 and its proof], $K_{\mathcal Z}$ is numerically trivial and $K_{\mathcal Z}+\epsilon\mathcal R_{\mathcal Z}$ is relatively big and nef.
   Hence $\mathcal R_{\mathcal Z}$ is relatively big and nef.
-  Its positive self-intersection is constant over the flat family: the effective relative Cartier divisor is flat since it contains no vertical component over the DVR.
+  Its positive self-intersection is constant over the flat family: every positive Cartier multiple of the effective divisor is flat since it contains no vertical component over the DVR.
   In particular the central self-intersection equals the positive generic one.
   Since $p$ is finite, $H=p^*L$ is nef and $H^2=r^2R_{Z_0}^2>0$, hence big.
   Also $E$ is nef because $E^2=0$ and it meets every other integral curve nonnegatively.
@@ -1904,8 +1904,8 @@ Then:
   \]
   By <1>1, multiplication by $t$ is surjective on the finite $A$-module $H^1(\mathcal Z,\mathcal L^{\otimes m})$.
   Nakayama makes this module zero and yields the required restriction isomorphism in degree $m$.
-  In degree zero both sides are $A$ and $A/(t)$: the source has no nilpotents and has connected proper generic fibre, while $Z$ is connected and projective.
-  Multiplication is preserved.
+  In degree zero, proper flatness and the connected integral generic fibre give $H^0(\mathcal Z,\mathcal O_{\mathcal Z})=A$, while connectedness, reducedness and projectivity of $Z$ give $H^0(Z,\mathcal O_Z)=\bC$.
+  Restriction identifies these unit components and preserves multiplication.
   Taking a Veronese does not change relative Proj, and relative Proj commutes with this base change, proving the second assertion.
 - **<1>3.** The same nef-and-log-big calculation, now with Cartier divisor $L$ and real coefficient $a=1$, satisfies Fujino's basepoint-free hypothesis, so $L$ is semiample [@Fuj14, Theorem 1.16].
   The positivity in <1>1 proves the conductor assertion.
