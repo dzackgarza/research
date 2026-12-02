@@ -1,12 +1,17 @@
-"""Combinatorial side of the Coble marking at the primed Type III point.
+"""Combinatorial and monodromy checks for the Coble marking at the primed Type III point.
 
-The geometric content of the marking is the visible-surface construction of [@AET23] together with
-the visible-curve dictionary of [@AE22]; it is not a computation.  What a computation can and must
-check is the combinatorial identification it lands on: at ell_2 = ell_3 = ell_17 = ell_18 = 1 the
-zero set is the fifteen-node path alpha_1 - alpha_4 - ... - alpha_16 - alpha_19, alpha_10 is its
-eighth (middle) vertex, its only neighbours in the path are alpha_9 and alpha_11 with root pairing
-1, J fixes alpha_10 and swaps the two halves, and the charge bookkeeping of the two configurations
-is consistent with [@AE22, Table "Types of ADE surfaces"].
+What the sources give at the alpha_10 edge is class-level: alpha_10 is a root of the cusp lattice
+(square -2) and [omega].alpha_10 = ell_10 (AEGS25 Definition 4.1 together with the mirror
+identification of AET23 Theorem 2.43), and the curve-level visible-curve dictionary of [@AE22] is
+what turns the class into the middle curve.  The generic visible-surface construction of AET23 does
+not apply at the charged ends of this edge, and section 5 records the countercheck.
+
+What a computation can and must check: at ell_2 = ell_3 = ell_17 = ell_18 = 1 the zero set is the
+fifteen-node path alpha_1 - alpha_4 - ... - alpha_16 - alpha_19, alpha_10 is its eighth (middle)
+vertex, its only neighbours in the path are alpha_9 and alpha_11 with root pairing 1, J fixes
+alpha_10 and swaps the two halves, the charge bookkeeping is consistent with [@AE22, Table "Types
+of ADE surfaces"], and the total monodromy at the I(2,2,6) singularity of the charge-10 D_8
+components has no nonzero invariant vector.
 
 Data: AEGS25 Figure 5 (cusp (18,0,0)_1), as in computations/reports/coble_cusp2-wall-null.py.
 Every claim below is asserted; the run is the assertion trace.
@@ -97,14 +102,42 @@ print("4. charge bookkeeping (AE22 Table 'Types of ADE surfaces')")
 # row (1) D_n has charge n+2: Example 4.15's two D_8 components have charge 10 each,
 # and its two charge-2 corners give 2 + 2 + 10 + 10 = 24 (Friedman-Miranda).
 assert 2 + 2 + 10 + 10 == 24 and 8 + 2 == 10
-# row (1+1) 'A'_n has charge n+3: the A'_15 component has charge 18; J splits its vertex 9 + 9,
-# and the two charge-2 corners and the two charge-1 corners give 2 + 1 + 18 + 1 + 2 = 24.
-assert 15 + 3 == 18 and 2 + 1 + 18 + 1 + 2 == 24 and 18 == 9 + 9
+# row (1+1) 'A'_n has charge n+3, so the primed component has charge 18; the corner-by-corner
+# split at the primed point is not an independent input of the sources and is not asserted.
+assert 15 + 3 == 18
 print("   Example 4.15: 2 + 2 + 10 + 10 = 24, with the two D_8 components of charge 8 + 2 = 10")
-print("   primed point: 2 + 1 + 18 + 1 + 2 = 24, with the A'_15 component of charge 15 + 3 = 18,")
-print("   split by J as 9 + 9 at the two ends of the collapsed alpha_10 path")
+print("   primed point: the A'_15 component has charge 15 + 3 = 18 (table); the corner split is")
+print("   not an independent input, and no step of the marking uses either count")
 print()
-print("conclusion: the combinatorial identification is exact.  The geometric identification")
-print("(alpha_10 = the class of the visible surface over the alpha_10 edge, hence of the middle")
-print("(-2)-curve) is the visible-surface construction of AET23 plus the dictionary of AE22;")
-print("the pointwise fixation by iota_Co is not asserted here.")
+
+print("5. the charged ends: total monodromy at the I(2,2,6) singularity")
+print("   AET23 Definition 2.13: I(n1 v1,...,nk vk) is the collision of n1+...+nk I1's with")
+print("   monodromy directions along the vi, and M = M(v1)^n1 ... M(vk)^nk; Table 2 lists D_n")
+print("   as I(2,2,n-2), so the charge-10 D_8 component is I(2,2,6).")
+
+
+def unit_shear(v):
+    """The unit shear fixing v as a column vector: M v = v, M = I + v u^T with u . v = 0."""
+    vx, vy = v
+    u = (-vy, vx)
+    M = sp.eye(2) + sp.Matrix([vx, vy]) * sp.Matrix([list(u)])
+    assert M * sp.Matrix(list(v)) == sp.Matrix(list(v)) and M.det() == 1
+    assert (M - sp.eye(2)) ** 2 == sp.zeros(2, 2)
+    return M
+
+
+Mu = unit_shear((1, 0))
+Mv = unit_shear((0, 1))
+Mw = unit_shear((-1, -1))
+P = Mu ** 2 * Mv ** 2 * Mw ** 6
+assert P == sp.Matrix([[3, -4], [4, -5]])
+assert sp.det(P - sp.eye(2)) == 4 and (P - sp.eye(2)).nullspace() == []
+print("   M_u = %s, M_v = %s, M_w = %s" % (list(Mu.T), list(Mv.T), list(Mw.T)))
+print("   M_u^2 M_v^2 M_w^6 = %s, det(M - id) = 4, no nonzero invariant vector" % list(P.T))
+print("   so no constant field along the edge meets Con. 2.39's boundary condition at these ends")
+print()
+print("conclusion: the combinatorial identification is exact, and at the charged ends the sources")
+print("give only the class-level statement alpha_10^2 = -2, [omega].alpha_10 = ell_10 -> 0; the")
+print("generic visible-surface construction does not apply there (section 5).  The curve-level")
+print("dictionary of AE22 is the remaining bridge from the class to the curve, and the pointwise")
+print("fixation by iota_Co is not asserted here.")
