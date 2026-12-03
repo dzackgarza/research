@@ -1,6 +1,6 @@
 # Clifford lifting and spinor obstructions {#sec-clifford-lifting}
 
-The occurrence of arithmetic orthogonal groups as monodromy groups motivates their intrinsic study. An identification
+An identification
 $$
 \operatorname{Mon}(\mathcal L)=\widetilde O^+(L)
 $$
@@ -35,7 +35,7 @@ Locally homogeneous means homogeneous on an open cover of $\operatorname{Spec}A$
 
 ## Lifting torsors
 
-The following construction applies to sheaves of groups on the fppf site of $S=\operatorname{Spec}R$. Here *fppf locally* means after a faithfully flat cover locally of finite presentation. A torsor under a group sheaf $K$ is a sheaf with a $K$-action which is locally isomorphic to $K$ acting on itself. Its class lies in the pointed set $H^1_{\mathrm{fppf}}(S,K)$; the distinguished class is the trivial torsor.
+Let $S=\operatorname{Spec}R$. The phrase *fppf locally* means after a faithfully flat cover locally of finite presentation. A torsor under a group sheaf $K$ is a sheaf with a $K$-action which is locally isomorphic to $K$ acting on itself. Its class lies in the pointed set $H^1_{\mathrm{fppf}}(S,K)$; the distinguished class is the trivial torsor.
 
 ::: {.proposition #prop:clifford-lift-obstruction title="Local existence and global lifting"}
 
@@ -54,12 +54,9 @@ Thus $g$ lifts globally if and only if $\delta(g)$ is trivial. Membership in $I(
 
 ::: {.proof}
 
-Assume the stated sheaf data. We prove the assertions by describing the fibers.
-
 1. **Local trivialization.** Membership in the sheaf image means that a cover admits lifts $u_i$ of $g$. On each member of this cover, $k\mapsto u_i k$ identifies $K$ with $P_g$: two lifts differ by a unique element of $\ker p$.
 2. **Exactness.** The fiber has a global section precisely when $g\in p(G(S))$. A torsor has a global section precisely when it is trivial. This proves exactness at $I(S)$; the preceding terms follow from $K=\ker p$.
 3. **Central case.** For local lifts $u_i$ of $g$ and $v_i$ of $h$, write $u_j=u_i k_{ij}$ and $v_j=v_i\ell_{ij}$. Centrality gives $u_jv_j=u_iv_i k_{ij}\ell_{ij}$. The cocycle of the product is therefore the product of the cocycles.
-4. **Conclusion.** Steps 1–2 give the torsor and its vanishing criterion. Step 3 gives the homomorphism assertion.
 :::
 
 For the Clifford map $p\colon G\to O(q)$, the sheaf $I$ consists of isometries with fppf-local norm-one lifts, and $K$ consists of norm-one units acting trivially on $M$. The obstruction of $g\in I(R)$ is the torsor $p^{-1}(g)$.
@@ -207,11 +204,8 @@ $\operatorname{im}(\theta_R)\cap\ker(c)=\{1\}$.
 
 ::: {.proof}
 
-Assume the stated base change (@def:module-base-change). We prove the exact sequence.
-
 1. **Image.** The identity $\theta_A(j(g))=c(\theta_R(g))$ says that $j(g)\in K_A(M_A)$ exactly when $\theta_R(g)\in\ker c$. Thus the indicated restriction of $\theta_R$ maps onto $\operatorname{im}(\theta_R)\cap\ker c$.
 2. **Kernel.** The kernel of that restriction is $\ker\theta_R=K_R(M)$.
-3. **Conclusion.** Steps 1–2 give exactness and the equality criterion.
 :::
 
 For a nondegenerate integral lattice $L$, set
@@ -287,11 +281,11 @@ For the reflection normalization and component interpretation, see [@Daw22, §§
 
 ::: {.proof}
 
-Assume signature (@def:signature) $(2,n)$. We compare the two real characters before restricting to $O(L)$.
+Assume signature (@def:signature) $(2,n)$.
 
 1. **Negative reflection vector.** If $q(v)<0$, then $v^\perp$ contains a positive two-plane. The reflection fixes that plane pointwise and hence fixes its oriented point in $\Omega_L$. It preserves both components, so its component character is $+1=\operatorname{sgn}(-q(v))$.
 2. **Positive reflection vector.** If $q(v)>0$, choose a positive vector $w\in v^\perp$. On the positive plane $\langle v,w\rangle$, the reflection reverses orientation (@def:free-module-orientation). The two orientations lie in opposite components, so its component character is $-1=\operatorname{sgn}(-q(v))$.
-3. **Conclusion.** Real orthogonal transformations are products of anisotropic reflections by Cartan–Dieudonné. Steps 1–2 identify the characters on generators; restriction to $O(L)$ and base change (@def:module-base-change) identify the asserted maps and kernels (@def:kernel-cokernel).
+3. Real orthogonal transformations are products of anisotropic reflections by Cartan–Dieudonné. Steps 1–2 identify the characters on generators; restriction to $O(L)$ and base change (@def:module-base-change) identify the asserted maps and kernels (@def:kernel-cokernel).
 :::
 
 For signature $(1,n)$ the analogous geometric character is the action on the two components of $\{x:b(x,x)>0\}$. The same reflection argument identifies it with $\chi_{\mathrm{sp}}$. The geometric spaces are the positive-cone components in signature $(1,n)$ and the oriented-positive-two-plane components in signature $(2,n)$.
@@ -392,7 +386,7 @@ Assume the Kneser conditions and choose a root $a\in L$.
 2. **Even parts (@def:even-odd-part-reflection-group).** The determinant-one parts of $K_{\mathbb Q}(L)$ and $\widetilde O_{\mathrm{sp}}^+(L)$ coincide and are generated by pairs of root reflections, by @thm:kneser-spinor-comparison.
 3. **Odd parts (@def:even-odd-part-reflection-group).** Multiplication by $s_a$ identifies the determinant-minus-one part of each of these two groups (@def:group) with its determinant-one part, by step 1.
 4. **Integral lifts.** The Clifford vector $a$ has $a^2=q(a)=-1$ and $a\bar a=1$. It is an integral norm-one lift of $s_a$. Products of these vectors lift the group generated by the root reflections; products of pairs lie in $\operatorname{Spin}(L)(\mathbb Z)$.
-5. **Conclusion.** Steps 2–3 identify $K_{\mathbb Q}(L)$ with $\widetilde O_{\mathrm{sp}}^+(L)$ and give the stated generators. Step 4 and $K_{\mathrm{lift},\mathbb Z}(L)\subseteq K_{\mathbb Q}(L)$ identify the integral lifting subgroup (@def:integral-clifford-lifting-subgroup). For the even subgroup, step 4 gives surjectivity onto $O'(L)$; scalar extension places the image of $\operatorname{Spin}(L)(\mathbb Z)$ in $O'(L)$.
+5. Steps 2–3 identify $K_{\mathbb Q}(L)$ with $\widetilde O_{\mathrm{sp}}^+(L)$ and give the stated generators. Step 4 and $K_{\mathrm{lift},\mathbb Z}(L)\subseteq K_{\mathbb Q}(L)$ identify the integral lifting subgroup (@def:integral-clifford-lifting-subgroup). For the even subgroup, step 4 gives surjectivity onto $O'(L)$; scalar extension places the image of $\operatorname{Spin}(L)(\mathbb Z)$ in $O'(L)$.
 :::
 
 ::: {.example #ex:polarized-k3-spinor-kernel title="The polarized K3 period lattice"}
@@ -432,11 +426,11 @@ Let $M=\mathbb Z^2$ with $q(x,y)=x^2-2y^2$. Its polar Gram matrix is $\operatorn
 
 1. **Generic obstruction.** The reflection formula gives $\theta_{\mathbb Q}(g)=[-q(v)]=[2]$.
 2. **Integral discriminant classes.** Since $\operatorname{Pic}(\mathbb Z)=0$, the image of $\operatorname{Disc}(\mathbb Z)$ in $\operatorname{Disc}(\mathbb Q)$ consists of $[1]$ and $[-1]$. Each has even $2$-adic valuation, whereas $[2]$ has odd valuation.
-3. **Conclusion.** No element of $\operatorname{Disc}(\mathbb Z)$ specializes to this generic spinor obstruction. In particular, a $\operatorname{Disc}(\mathbb Z)$-valued invariant on all integral isometries, compatible with the stated generic spinor norm, cannot exist for this quadratic module.
+3. No element of $\operatorname{Disc}(\mathbb Z)$ specializes to this generic spinor obstruction. In particular, a $\operatorname{Disc}(\mathbb Z)$-valued invariant on all integral isometries, compatible with the stated generic spinor norm, cannot exist for this quadratic module.
 
 After passage to $\mathbb Z[1/2]$, the polar form is perfect and $2$ is a unit. The class is then represented by the discriminant line with pairing $2$, or equivalently by the $\mu_2$-torsor $t^2=2$.
 
-To obtain a type-IV example, take $L=M\oplus\langle2\rangle$, where the last summand has bilinear Gram matrix $(2)$, and extend $g$ by the identity. Then $L$ has signature $(2,1)$ and $\theta_{\mathbb Q}^L(g)=[2]$. Thus $g\in O_{\mathrm{sp}}^+(L)\setminus K_{\mathbb Q}(L)$.
+For $L=M\oplus\langle2\rangle$, where the last summand has bilinear Gram matrix $(2)$, extend $g$ by the identity. Then $L$ has signature $(2,1)$ and $\theta_{\mathbb Q}^L(g)=[2]$. Thus $g\in O_{\mathrm{sp}}^+(L)\setminus K_{\mathbb Q}(L)$.
 :::
 
 ## Period groups and monodromy applications

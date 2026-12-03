@@ -1,7 +1,7 @@
 # Smooth manifolds as schemes {#sec-calculus-manifold-case}
 
 ::: {.remark #rmk:calculus-manifold-recovery title="The definitions on a smooth manifold"}
-Let $X$ be a smooth manifold, regarded as a scheme $(X,\mathcal O_X):=(X,C^\infty(X,\mathbb R))$ over $k=\mathbb R$ (@conv:calculus-manifold-as-scheme). On this scheme, $\mathcal T_X$ is the sheaf of vector fields and $\Omega_X$ is the sheaf of $1$-forms (@prop:calculus-universal-differentials). Each definition of this part, read on this scheme, unfolds to the notion on the manifold in the table. Where the two are related by a theorem or by a construction of this part, the row names it:
+Let $X$ be a smooth manifold, regarded as a scheme $(X,\mathcal O_X):=(X,C^\infty(X,\mathbb R))$ over $k=\mathbb R$ (@conv:calculus-manifold-as-scheme). On this scheme, $\mathcal T_X$ is the sheaf of vector fields and $\Omega_X$ is the sheaf of $1$-forms (@prop:calculus-universal-differentials).
 
 | Definition on the scheme $(X,C^\infty(X,\mathbb R))$ | Notion on the manifold $X$ | Reference |
 | --- | --- | --- |
@@ -22,5 +22,5 @@ Let $X$ be a smooth manifold, regarded as a scheme $(X,\mathcal O_X):=(X,C^\inft
 
 The curvature of [@Car92, Chapter 4, Definition 2.1] is $-R_\nabla$.
 
-The notions of Riemannian geometry that are stated with curves and points are used in this volume as in the literature: sections parallel along a curve and parallel transport [@Car92, Chapter 2, Proposition 2.6], geodesics [@Car92, Chapter 3, Definition 2.1], sectional curvature [@Car92, Chapter 4, Definition 3.2], and the universal covers of the complete manifolds of constant sectional curvature [@Car92, Chapter 8, Theorem 4.1].
+Parallel transport along curves is defined in [@Car92, Chapter 2, Proposition 2.6], geodesics in [@Car92, Chapter 3, Definition 2.1], and sectional curvature in [@Car92, Chapter 4, Definition 3.2]. The universal covers of complete manifolds of constant sectional curvature are classified in [@Car92, Chapter 8, Theorem 4.1].
 :::

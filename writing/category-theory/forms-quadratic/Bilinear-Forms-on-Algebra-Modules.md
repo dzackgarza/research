@@ -126,7 +126,7 @@ $$
 G_{ij}=B(e_i,e_j)=\eps\qty{\Sum_k\mu^k_{ij}e_k}=\Sum_k\mu^k_{ij}\eps(e_k),
 $$
 a finite sum by the support condition on $\mu$.
-So the Gram matrix is over-determined by the single family $\eps(e_k)_{k\in I}$, and $\eps$ is determined by that family because $E$ is a basis (@def:based-module).
+So the Gram matrix is determined by the family $\eps(e_k)_{k\in I}$, and $\eps$ is determined by that family because $E$ is a basis (@def:based-module).
 
 The displayed identity is associativity evaluated on a triple of basis vectors: with $z=e_l$,
 $$
@@ -141,9 +141,9 @@ and $B(xy,z)=B(x,yz)$ for all $x,y,z$ is equivalent to its holding on the basis,
 
 ::: {.example #ex:polynomial-forms title="Forms on $R[x]$"}
 
-Let $A=R[x]$, generated as a unital $R$-algebra by $\{x\}$ and free as an $R$-module on $\{x^n:n\ge 0\}$.
-Let $B_1$ be the zero module bilinear form, and let $B_2$ be the module bilinear form with $B_2(x^i,x^j)=5$ if $(i,j)=(2,2)$ and $B_2(x^i,x^j)=0$ otherwise.
-Then $B_1$ and $B_2$ agree on $\operatorname{Span}_R\{1,x\}$, while $B_2(x^2,x^2)=5\neq 0$.
+Let $R\ne0$ and $A=R[x]$, generated as a unital $R$-algebra by $\{x\}$ and free as an $R$-module on $\{x^n:n\ge 0\}$.
+Let $B_1$ be the zero module bilinear form, and let $B_2$ be the module bilinear form with $B_2(x^i,x^j)=1$ if $(i,j)=(2,2)$ and $B_2(x^i,x^j)=0$ otherwise.
+Then $B_1$ and $B_2$ agree on $\operatorname{Span}_R\{1,x\}$, while $B_2(x^2,x^2)=1\neq 0$.
 
 If $B$ is associative, @thm:associative-is-trace gives $B(x,y)=\eps(xy)$.
 The values of $B$ on $\operatorname{Span}_R\{1,x\}$ determine $\eps$ on $\{1,x,x^2\}$, and leave $\eps(x^n)$ for $n\ge 3$ free, so $B(x^2,x^2)=\eps(x^4)$ is not determined by those values.
@@ -152,13 +152,13 @@ The values of $B$ on $\operatorname{Span}_R\{1,x\}$ determine $\eps$ on $\{1,x,x
 ::: {.proposition #prop:generators-insufficient title="Algebra generators do not determine module bilinear forms"}
 
 Suppose $U(A)$ is free (@def:free-module) on a basis (@def:based-module) $E$ that is not finite, and let $M\subseteq U(A)$ be a finitely generated (@def:module-subcategories) submodule.
-Then there are distinct module bilinear forms (@def:module-bilinear-form) on $U(A)$ that agree on $M\times M$.
-In particular the values of $B$ on pairs drawn from a finite algebra generating set (@def:algebra-generating-set) do not determine $B$.
+There are distinct module bilinear forms (@def:module-bilinear-form) on $U(A)$ that agree on $M\times M$ if and only if $R\ne0$.
+For $R\ne0$, the values of $B$ on pairs drawn from a finite algebra generating set (@def:algebra-generating-set) do not determine $B$.
 :::
 
 ::: {.proof}
 
-A finitely generated submodule of a free module is contained in the span of a finite subset $E_0\subseteq E$, since each of finitely many generators involves finitely many basis vectors; so it suffices to treat $M\subseteq\operatorname{Span}_R E_0$.
+If $R=0$, there is only the zero bilinear form. Assume $R\ne0$. A finitely generated submodule of a free module is contained in the span of a finite subset $E_0\subseteq E$, since each of finitely many generators involves finitely many basis vectors; so it suffices to treat $M\subseteq\operatorname{Span}_R E_0$.
 Choose $e\in E\setminus E_0$.
 The forms
 $$
@@ -258,7 +258,7 @@ For $a\in A$, $\chi_R(a)=\phi(1_A\tensor_Ra)=\phi\bigl(\tau(a\tensor_R1_A)\bigr)
 
 ::: {.example #ex:two-characters-polynomials title="Evaluation at two points"}
 
-Let $A=R[x]$ and define $\phi(f\tensor_R g)=f(0)\,g(1)$.
+Let $R\ne0$, let $A=R[x]$, and define $\phi(f\tensor_R g)=f(0)\,g(1)$.
 Multiplicativity is $\phi(fh\tensor_R gk)=f(0)h(0)\,g(1)k(1)=\phi(f\tensor_R g)\phi(h\tensor_R k)$, so $\phi$ is an algebra bilinear form on $A$.
 Here $\chi_L(f)=f(0)$ and $\chi_R(g)=g(1)$.
 These characters are distinct: $\chi_L(x)=0$ and $\chi_R(x)=1$.

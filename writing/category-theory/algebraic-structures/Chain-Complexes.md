@@ -1,7 +1,5 @@
 # Chain complexes, forms, and derived functors {#sec-chain-complexes}
 
-The precise source hypotheses and the proved replacements used here are compared in @sec-cited-input-comparison-mechanisms.
-
 Let $\mca$ be an additive category, let $R$ be a commutative ring, and let $W$ be an $R$-module.
 Chain complexes in $\mca$, chain maps, and the additive category $\mathbf{Ch}(\mca)$ are @def:chain-complexes; abelian categories are @def:abelian-category.
 Write $d^C_n\colon C_n\to C_{n-1}$ for the differentials of $C$.
@@ -29,7 +27,7 @@ is exact in $\mca$ [@Wei94, Thm. 1.2.3, Ex. 1.2.4].
 ::: {.proof}
 
 This is [@Wei94, Thm. 1.2.3 and Ex. 1.2.4].
-The reason it transfers is that every construction involved is degreewise: kernels (@def:kernel-cokernel) and cokernels (@def:kernel-cokernel) of a chain map (@def:chain-complexes) are taken in each degree (@def:graded-object) with the restricted differentials, which are well defined because $f$ intertwines them, and $\operatorname{Coim}\to\operatorname{Im}$ is degreewise the isomorphism (@def:isomorphism-of-objects) of the abelian base (@def:abelian-category) and hence, by the degreewise criterion for a chain map to be an isomorphism, one of complexes.
+Kernels (@def:kernel-cokernel) and cokernels (@def:kernel-cokernel) of a chain map (@def:chain-complexes) are taken in each degree (@def:graded-object) with the restricted differentials, which are well defined because $f$ intertwines them, and $\operatorname{Coim}\to\operatorname{Im}$ is degreewise the isomorphism (@def:isomorphism-of-objects) of the abelian base (@def:abelian-category) and hence, by the degreewise criterion for a chain map to be an isomorphism, one of complexes.
 Since kernels and cokernels are degreewise, monic, epic and exactness are checked in each degree, which is the second assertion.
 :::
 
@@ -248,7 +246,6 @@ The nondegeneracy condition for this strict form is that $\beta^\sharp$ be a cha
 
 For each $r$, an $R$-bilinear map $C_r\times C_{n-r}\to R$ is the same as an $R$-linear map $C_r\to\Hom_R(C_{n-r},R)$, by the universal property of the hom module, and the sign $(-1)^r$ is a bijection of each such set with itself, so the two families correspond.
 
-It remains to match the two conditions.
 For $x\in C_r$ and $y\in C_{n-r+1}$,
 $$
 \beta^{\sharp}_{r-1}(d^Cx)(y)=(-1)^{r-1}\beta_{r-1,n-r+1}(d^Cx,y),
@@ -390,7 +387,6 @@ With those, the bound is $\Tor^R_i(M,k)\cong F_i\tensor_Rk$ for the minimal reso
 
 Let $(R,\mathfrak m)$ be a commutative local ring, or a nonnegatively graded commutative algebra over a field $k$ with $R_0=k$ and $\mathfrak m=R_{>0}$ (in the latter case all modules and maps in the resolution are graded).
 A free resolution (@def:resolution) $F$ of $M$ is *minimal* if $\im\varphi_n\iscontainedin\mathfrak mF_{n-1}$ for every $n\geq1$, equivalently if every differential of the unaugmented complex $F\tensor_R R/\mathfrak m$ is zero [@Eis95, §19.1, Definition before Lem. 19.4, pp. 472–473].
-This definition does not assert existence over arbitrary local rings.
 
 :::
 
@@ -410,7 +406,7 @@ Write $K_0=M$. In the local case, choose lifts of a basis of the finite-dimensio
 
 For splitting, use @thm:resolution-comparison to choose chain maps $a:F\to G$ and $b:G\to F$ lifting the identity of $M$, in the indicated category. Their composite $ba$ is chain homotopic to $\id_F$. Minimality implies $(ba)_i\equiv\id_{F_i}\pmod{\mathfrak m}$, since both terms of the homotopy formula contain a differential of $F$. In the local case the determinant of $(ba)_i$ is a unit (finite freeness is essential here). In the graded case its cokernel is a bounded-below graded module and is zero by graded Nakayama, so $(ba)_i$ is surjective; since $F_i$ is finite free, a right inverse gives a unit determinant and hence invertibility. Its inverse is graded since the map is graded and bijective. Thus $ba$ is a chain automorphism, and replacing $b$ by $(ba)^{-1}b$ makes $ba=\id_F$. In particular $a$ identifies $F$ with a direct summand complex of $G$, with complementary complex $C=\ker b$.
 
-Here is why the complementary terms are free, even for infinite-rank $G_i$. A split injection $F_i\to G_i$ remains injective modulo $\mathfrak m$. The images of a finite basis of $F_i$ have finite support in a basis of $G_i$, and some square minor of size $\operatorname{rank}F_i$ is invertible modulo $\mathfrak m$. In the local case this minor has unit determinant. In the graded case choose the minor separately for each residue-space degree, with homogeneous coordinates of the same degrees as the source generators; the selected free summand then has the same multiset of generator degrees as $F_i$. Its projection matrix has determinant of degree zero, nonzero modulo $R_{>0}$, so its determinant is a unit in $k$. The projection of $a(F_i)$ to that selected free summand is therefore an isomorphism. In the decomposition of $G_i$ into the selected summand and the span of the remaining basis vectors, $a(F_i)$ is the graph of a linear map out of the selected summand. The quotient $G_i/a(F_i)$ is isomorphic to the span of the remaining basis vectors, so is free (graded free in the graded case). Since $C_i\simeq G_i/a(F_i)$, this proves freeness without a finite-rank assumption on $G_i$.
+A split injection $F_i\to G_i$ remains injective modulo $\mathfrak m$. The images of a finite basis of $F_i$ have finite support in a basis of $G_i$, and some square minor of size $\operatorname{rank}F_i$ is invertible modulo $\mathfrak m$. In the local case this minor has unit determinant. In the graded case choose the minor separately for each residue-space degree, with homogeneous coordinates of the same degrees as the source generators; the selected free summand then has the same multiset of generator degrees as $F_i$. Its projection matrix has determinant of degree zero, nonzero modulo $R_{>0}$, so its determinant is a unit in $k$. The projection of $a(F_i)$ to that selected free summand is therefore an isomorphism. In the decomposition of $G_i$ into the selected summand and the span of the remaining basis vectors, $a(F_i)$ is the graph of a linear map out of the selected summand. The quotient $G_i/a(F_i)$ is isomorphic to the span of the remaining basis vectors, so is free (graded free in the graded case). Since $C_i\simeq G_i/a(F_i)$, this proves freeness without a finite-rank assumption on $G_i$.
 
 The augmentations of $F$ and $G$ agree under $a$, hence $C$ is exact, with zero augmentation. A bounded-below exact complex of projective modules is contractible: writing $Z_i=\ker(d_i:C_i\to C_{i-1})$ with $C_{-1}=0$, the exact sequences $0\to Z_i\to C_i\to Z_{i-1}\to0$ split inductively starting at $Z_0=C_0$, since each previous $Z_{i-1}$ is projective and then $Z_i$ is a direct summand of $C_i$. The splittings provide the contracting homotopy; this argument also works in graded modules. Finally if $G$ is minimal, its direct summand $C$ is minimal. Exactness and minimality give $C_0=\mathfrak m C_0$, which forces $C_0=0$ because a nonzero free module, of any rank, has nonzero residue vector space. Inductively $C_{i-1}=0$ gives $C_i=\im d_{i+1}\subseteq\mathfrak m C_i$, so $C_i=0$. Thus $C=0$ and the minimal resolution is unique up to isomorphism.
 
@@ -431,7 +427,7 @@ $$
 $$
 so $F_0/\mathfrak m F_0\cong k$. Since $F_0$ is free it has rank one, and under a basis whose image in $k$ is $1$, $\epsilon:R\to k$ is the residue map. Now $d_1(F_1)=\mathfrak m$, and
 $$ d_1(\mathfrak m F_1)=\mathfrak m d_1(F_1)=\mathfrak m^2=\mathfrak m. $$
-Given $x\in F_1$, choose $y\in\mathfrak m F_1$ with $d_1(y)=d_1(x)$. Then $x-y\in\ker d_1=\im d_2\subseteq\mathfrak m F_1$, so $F_1=\mathfrak m F_1$. A free module of arbitrary rank reduces to a direct sum of copies of the residue field, one per basis element; thus $F_1=0$, contrary to $d_1(F_1)=\mathfrak m\ne0$. No application of Nakayama's lemma to an infinitely generated module is involved.
+Given $x\in F_1$, choose $y\in\mathfrak m F_1$ with $d_1(y)=d_1(x)$. Then $x-y\in\ker d_1=\im d_2\subseteq\mathfrak m F_1$, so $F_1=\mathfrak m F_1$. A free module of arbitrary rank reduces to a direct sum of copies of the residue field, one per basis element; thus $F_1=0$, contrary to $d_1(F_1)=\mathfrak m\ne0$.
 
 :::
 

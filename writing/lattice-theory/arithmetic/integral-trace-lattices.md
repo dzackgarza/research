@@ -30,54 +30,36 @@ $$
 The theorem permits wild ramification. For finite abelian extensions, the paper
 also gives a sufficient condition: an isomorphism between their Dirichlet
 character groups that preserves the conductor and parity of each character
-induces an integral trace-lattice isometry. Parity means the value at $-1$.
+induces an integral trace-lattice isometry [@Zha26, abelian character criterion; version 1]. Parity means the value at $-1$.
 
-The classification and the character-group criterion are proved in [@Zha26, Theorem 1.1 and the abelian character criterion; version 1].
+## Real signature
 
-## Why the real signature matters
-
-The distinction between field signature and bilinear-form signature is useful
-for implementation. At a complex place, multiplication followed by trace gives
+At a complex place, multiplication followed by trace gives
 $2\operatorname{Re}(zw)$. In real coordinates this has matrix
 $\operatorname{diag}(2,-2)$. Each real place contributes a positive square.
 Consequently the trace pairing has signature $(r_1+r_2,r_2)$.
 
 Thus the trace lattice is indefinite when $r_2>0$. The sign of its determinant
 only records the parity of the negative index; the full signature records the
-negative index itself. Retaining the field signature in the invariant tuple
-retains precisely the corresponding real information.
+negative index itself.
 
-## Exact computation in SageMath
+## Integral bases and isometries
 
-The input must identify the maximal order and establish the cyclic-extension
-hypothesis. A power basis of a defining polynomial need not be an integral
+A power basis of a defining polynomial need not be an integral
 basis of the maximal order. Its trace determinant can therefore describe a
 different lattice. If $\mathbb Z[\alpha]\subseteq\mathcal O_K$ has index $m$,
 the two trace determinants differ by the factor $m^2$, from the determinant
 rule for a change of lattice basis.
 
-A decision procedure for the stated family compares degree, signature, and
-field discriminant. These are exact arithmetic invariants. The
-[Sage number-field reference](https://doc.sagemath.org/html/en/reference/number_fields/sage/rings/number_field/number_field.html)
-documents the number-field objects and arithmetic operations from which such
-a computation can be built.
+For cyclic extensions, degree, signature and field discriminant therefore decide integral trace-lattice isometry.
 
-An explicit isometry has a stronger output contract. For integral bases giving
-matrices $A$ and $B$, it must return an integral matrix $P$ with
+In integral bases with Gram matrices $A$ and $B$, an isometry is an integral matrix $P$ with
 
 $$
 \det(P)\in\{-1,1\},\qquad P^{\mathsf T}BP=A.
 $$
 
 Agreement of the invariant tuples answers existence under the theorem's
-hypotheses; it does not itself specify $P$. An implementation that returns an
-isometry must construct this map as well. For general abelian fields, preserving
+hypotheses; it does not itself specify $P$. For general abelian fields, preserving
 the group law and the conductor and parity functions is stronger than matching
 an unordered list of conductor values.
-
-The theorem concerns trace lattices with their number-field origin established.
-Applying the invariant tuple to arbitrary indefinite Gram matrices would
-discard its essential hypothesis.
-
-See [Computational integral lattices](#sec-computational-integral-lattices) for the
-relation to orbit enumeration and mathematical acceptance.

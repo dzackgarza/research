@@ -30,19 +30,11 @@ not a single positive-definite lattice. For the special orthogonal group,
 one retains proper isometry classes and the corresponding orientation data;
 this is the distinction represented by the oriented class space in the source.
 
-Thus positive-definite lattice classes index the boundary components on which
-an orthogonal modular form restricts to elliptic modular forms. The map $\Phi$
-collects those restrictions. This explains why its target combines elliptic
-modular forms with a vector space of lattice classes, and why Kneser-neighbor
-operators enter the boundary-value calculation.
-
-See [@MS26, §§1 and 5].
+The cusp-restriction map $\Phi$ takes values in the tensor product of elliptic modular forms with the vector space of positive-definite lattice classes indexing the boundary components [@MS26, §§1 and 5].
 
 ## Genus classes and enumeration
 
-Distinguish the genus of the indefinite ambient lattice from the
-positive-definite genus that indexes its one-dimensional cusps. For
-$n>2$ and $n\equiv2\pmod8$, uniqueness of the indefinite even unimodular
+For $n>2$ and $n\equiv2\pmod8$, uniqueness of the indefinite even unimodular
 lattice gives
 
 $$
@@ -57,37 +49,11 @@ It does not imply that the positive-definite genus $II_{n-2,0}$ has one class.
 Distinct positive-definite complements can give the same indefinite lattice
 after adjoining two hyperbolic planes.
 
-The computational notes describe a preamble interface in which `L.genus()`
-denotes the finite set of isometry classes, that is, $\operatorname{Cl}(L)$.
-The recorded interface separates this set from its enumeration:
-
-| Mathematical datum | Preamble expression | Computation in the source |
-| --- | --- | --- |
-| Class set in the genus | `G = L.genus()` | Stores the representative lattice; enumeration is deferred |
-| A lattice from each class | `G.representatives()` | Calls `_genus_classes` |
-| Class number | `G.class_number()` or `L.genus_class_number()` | Counts the computed representatives |
-| Cardinality of the class set | `G.cardinality()` | Uses the same enumeration |
-
-For indefinite lattices of rank at least three, the recorded `_genus_classes` route constructs
-one representative per improper spinor genus, using the equality of spinor
-genus and isometry class in this setting. Thus an indefinite computation route
-exists in the source; the class number is not implemented as a separate
-constant-time use of unimodular classification.
-
-For a positive-definite representative $D$ of $II_{n-2,0}$, the recorded route
-uses neighbor enumeration and checks that the accumulated reciprocal
-automorphism orders equal the genus mass. The source imposes
-`max_classes=10**6` on each neighbor iteration and asserts mass equality before
-returning. This is an implemented enumeration route, not a claim of practical
-completion in every rank. Computing the class number follows that enumeration;
-the mass alone is a weighted sum, not the number of classes.
-
-These are historical implementation observations from the computational
-notes, whose source path was `sage_extensions/categories/lattices.py`.
-They do not establish the behavior of a current checkout, and no runtime
-computation of these expressions accompanies them. The class number one
-for the indefinite family is a mathematical conclusion independent of that
-runtime status.
+For an indefinite lattice of rank at least three, each improper spinor genus consists of one isometry class by @prop:eichler-spinor-class. For a positive-definite lattice $D$, the genus mass is the weighted sum
+$$
+m(D)=\sum_{[D']\in\operatorname{Cl}(D)}\frac1{|O(D')|}
+$$
+of @def:mass. It need not equal the class number.
 
 ## The eigenvalue identity
 
@@ -108,7 +74,7 @@ T_{\mathbb Z/p\mathbb Z}v
 $$
 
 The determinant-character space retains differences of the two orientations
-of chiral lattice classes. Its operator must retain that information.
+of chiral lattice classes.
 
 The paper's broader existence and classification results invoke hypothesis
 (H1), a weighted fundamental lemma, where stated. The displayed theorem has
@@ -116,7 +82,7 @@ no such assumption.
 
 Source: [@MS26, §§2 and 5; version 1].
 
-## What a neighbor matrix computes
+## Neighbor matrices
 
 For lattices in a common rational quadratic space, a $p$-neighbor has an
 intersection of index $p$ in each lattice. Passing to isometry classes converts
@@ -132,31 +98,15 @@ Nv=c_f(p)(1+p+\cdots+p^{k-1})v.
 $$
 
 The finite geometric sum makes the scalar factor exact. If the coefficients
-lie in a number field, both sides can be compared in that exact field. A
-floating-point residual would weaken an equality that is algebraic.
-
-The vector $v$ must be known in the same basis as $N$. Deriving an eigenvector
-from a candidate matrix and observing that the matrix has that eigenvector
-does not test the source's prediction. The independent data are the identified
-cusp restriction and its coefficients.
+lie in a number field, both sides can be compared in that exact field.
 
 ## Strength and limits of the assertion
 
 The equation constrains the action on the span of $v$. If an error matrix $E$
 satisfies $Ev=0$, then $N+E$ satisfies the same equation. Therefore this relation
-alone cannot determine the whole neighbor matrix. Further independently known
-vectors or entrywise mathematical assertions can impose further constraints.
+alone cannot determine the whole neighbor matrix.
 
-Orientation is equally important. Replacing a signed action on orientation
-differences by unsigned neighbor counts changes the operator. A SageMath
-implementation must match the basis, multiplicities, character, and action
-convention before this theorem gives an applicable exact assertion.
-
-The cusp restriction connects indefinite orthogonal geometry to
-positive-definite lattices of rank $n-2$. Using that connection for isotropic
-plane orbits would additionally require representatives and a proof of
-exhaustion under the chosen arithmetic group. Those computational obligations
-are separate from the eigenvalue equation.
+The signed action on orientation differences differs from the unsigned neighbor-counting operator.
 
 See also [Modular forms, Hecke operators and L-functions](#sec-modular-forms-hecke)
 and the [integral-lattice overview](#sec-computational-integral-lattices).

@@ -119,7 +119,7 @@ Indeed, reflection in a positive vector has $(\det,\theta,\varepsilon_+)=(-1,+1,
 \Omega_L^+&\cong\operatorname O^+(2,n)/(\operatorname{SO}(2)\times\operatorname O(n)).
 \end{align*}
 
-Some references normalize the spinor norm by $\theta'(r_v)=-\operatorname{sign}(v^2)$; then $\theta'=\det\cdot\theta$, and $\operatorname O^+$ is its kernel. With the first convention, the sheet-preserving group in signature $(1,n)$ satisfies $\theta(g)=\det(g)$. These formulas fix the convention in each description.
+Some references normalize the spinor norm by $\theta'(r_v)=-\operatorname{sign}(v^2)$; then $\theta'=\det\cdot\theta$, and $\operatorname O^+$ is its kernel. With the first convention, the sheet-preserving group in signature $(1,n)$ satisfies $\theta(g)=\det(g)$.
 :::
 
 :::{.construction #cons:hsd-tube-coordinates title="Tube coordinates for the orthogonal domain" defines="tube coordinates; $V$; $w(z)$"}
@@ -147,7 +147,7 @@ Take coordinates $(a,b,c)$ with quadratic form $a^2+2bc$, of signature $(2,1)$. 
 z&\longmapsto[z:-z^2/2:1].
 \end{align*}
 
-The Hermitian square of this representative is $|z|^2-\operatorname{Re}(z^2)=2(\operatorname{Im}z)^2$. Positivity therefore selects the upper and lower half-planes; choose the component $\operatorname{Im}z>0$. Projection from the isotropic point $[0:1:0]$ gives the inverse $[a:b:c]\mapsto a/c$. The denominator cannot vanish at a positive period: the conic equation would then force $a=0$, leaving that isotropic point, whose Hermitian square is zero. Thus the conic, tube, and oriented-plane models agree explicitly.
+The Hermitian square of this representative is $|z|^2-\operatorname{Re}(z^2)=2(\operatorname{Im}z)^2$. Positivity therefore selects the upper and lower half-planes; choose the component $\operatorname{Im}z>0$. Projection from the isotropic point $[0:1:0]$ gives the inverse $[a:b:c]\mapsto a/c$. The denominator cannot vanish at a positive period: the conic equation would then force $a=0$, leaving that isotropic point, whose Hermitian square is zero.
 :::
 
 :::{.remark #rmk:hsd-discriminant-arrangements title="Discriminant arrangements"}
@@ -160,7 +160,7 @@ R_{-2}(L)&=\{\delta\in L:(\delta,\delta)=-2\},&
 
 This is the root hyperplane arrangement, or *discriminant arrangement*. For polarized K3 surfaces the ample periods form its complement in the appropriate domain; the quasi-polarized periods permit these hyperplanes [@GHS13, Thm. 2.9]. In other period problems the excluded arrangement depends on the moduli problem and its Torelli theorem.
 
-The signatures that occur in the archived examples are as follows [@GHS13, Proposition 3.2 and §5.1]:
+The orthogonal period lattices have the following signatures [@GHS13, Proposition 3.2 and §5.1]:
 
 | Period problem | Signature of the orthogonal period lattice |
 | --- | --- |

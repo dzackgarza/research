@@ -14,7 +14,7 @@ Here $Q^n=\{[z]:\sum_{j=0}^{n+1}z_j^2=0\}$. The correspondence $[x+iy]\mapsto\la
 
 The Helgason labels are respectively AIII, DIII, CI, and BDI with a signature index two. The exceptional domains $V$ and $VI$ have labels EIII and EVII. Their explicit models use complexified octonionic constructions [@Viv14, §§3.5–3.6]. Low-rank coincidences are listed in [@Viv14, Table 7]; in particular $IV_2$ is a product of discs rather than an irreducible domain.
 
-On each irreducible non-Euclidean symmetric factor, the invariant complex structure compatible with its symmetric metric has two choices, $J$ and $-J$. The corresponding Hermitian metrics have the same Riemannian part and conjugate complex structures. In a product, the sign can be chosen independently on each factor. This is the choice implicit in the classification of Hermitian symmetric manifolds [@Viv14, Theorem 2.16 and Definition 2.15; @Hel01, §VIII.4].
+On each irreducible non-Euclidean symmetric factor, the invariant complex structure compatible with its symmetric metric has two choices, $J$ and $-J$. The corresponding Hermitian metrics have the same Riemannian part and conjugate complex structures. In a product, the sign can be chosen independently on each factor [@Viv14, Theorem 2.16 and Definition 2.15; @Hel01, §VIII.4].
 
 For $q=1$, $I_{p,1}$ is the unit ball in $\mathbb C^p$. For type IV, the real graph domain in @rmk:hsd-positive-graphs is a real-analytic model of a component. Its real matrix entries are not the holomorphic Harish-Chandra coordinates $z$ in the table.
 :::
@@ -78,7 +78,7 @@ J^2&=-1,&\omega(Ju,Jv)&=\omega(u,v),&g_J(u,v)&=\omega(u,Jv)>0\quad(u=v\ne0).
 
 The symplectic group acts transitively by conjugation: a $g_J$-orthonormal complex basis is a symplectic basis. The stabilizer preserves both $\omega$ and $J$, hence is $\operatorname U(n)$. This gives the quotient above and the positive Hermitian form $h_J=g_J-i\omega$, linear in the first argument: $h_J(Ju,v)=ih_J(u,v)$.
 
-The space $\operatorname{Sp}(2n,\mathbb R)/(\operatorname U(k)\times\operatorname{Sp}(2n-2k,\mathbb R))$ has a related interpretation: a symplectic $2k$-subspace together with a positive compatible complex structure on it. This additional structure accounts for the unitary stabilizer.
+The space $\operatorname{Sp}(2n,\mathbb R)/(\operatorname U(k)\times\operatorname{Sp}(2n-2k,\mathbb R))$ has a related interpretation: a symplectic $2k$-subspace together with a positive compatible complex structure on it.
 :::
 
 :::{.remark #rmk:hsd-ppav title="Marked principally polarized abelian varieties"}
@@ -135,13 +135,13 @@ For an irreducible Hermitian symmetric domain $D$ and a point $o\in D$, let $H$ 
 u_o:U(1)&\longrightarrow H(\mathbb R),&u_o(z)(o)&=o,&(du_o(z))_o&=z\,\operatorname{id}_{T_oD}.
 \end{align*}
 
-The stabilizer $K_o$ is the centralizer of $u_o(U(1))$ in $H(\mathbb R)^+$, and $D\cong H(\mathbb R)^+/K_o$. The pair $(H,u_o)$ describes the pointed domain. Conjugating $u_o$ by $H(\mathbb R)^+$ moves the base point. This is the group-theoretic passage from a symmetric-space quotient to its complex structure [@Mil05, Theorem 1.9].
+The stabilizer $K_o$ is the centralizer of $u_o(U(1))$ in $H(\mathbb R)^+$, and $D\cong H(\mathbb R)^+/K_o$. The pair $(H,u_o)$ describes the pointed domain. Conjugating $u_o$ by $H(\mathbb R)^+$ moves the base point [@Mil05, Theorem 1.9].
 
 To pass from this real pair to a Shimura datum, one requires a reductive group over $\mathbb Q$ and a conjugacy class of homomorphisms from the Deligne torus $\mathbb S=\operatorname{Res}_{\mathbb C/\mathbb R}\mathbb G_m$ satisfying the Shimura axioms. The circle $U(1)$ is a real subgroup of $\mathbb S(\mathbb R)=\mathbb C^\times$. In Milne's normalization the restriction of the Shimura homomorphism acts on $T_oD$ by $z^2$, whereas $u_o(z)$ above acts by $z$. The rational group and the remaining axioms are additional arithmetic data [@Mil05, §§1.5–1.7 and 5].
 
 ## Symmetric cones and tube domains {#sec-hsd-jordan-tubes}
 
-The tube-domain description in @def:hsd-tube-type has a more precise algebraic form. A finite-dimensional real *Jordan algebra* is a commutative algebra $(J,\circ)$ satisfying $x^2\circ(x\circ y)=x\circ(x^2\circ y)$. It is *Euclidean* if its trace pairing $\operatorname{tr}(L_{x\circ y})$, where $L_x(y)=x\circ y$, is positive definite. For a unital Euclidean Jordan algebra, the cone
+A finite-dimensional real *Jordan algebra* is a commutative algebra $(J,\circ)$ satisfying $x^2\circ(x\circ y)=x\circ(x^2\circ y)$. It is *Euclidean* if its trace pairing $\operatorname{tr}(L_{x\circ y})$, where $L_x(y)=x\circ y$, is positive definite. For a unital Euclidean Jordan algebra, the cone
 
 \begin{align*}
 C_J&=\{x^2:x\in J\text{ invertible}\}\subset J,

@@ -16,7 +16,7 @@ where $L_K$ is the scalar extension of @def:module-base-change.
 
 ::: {.proposition #prop:reflection-rational-isometry title="The reflection is an involutive isometry"}
 
-The reflection $s_v$ is an involution in $\Orth(L_K)$, sends $v$ to $-v$, and restricts to the identity on the orthogonal-complement kernel (@def:kernel-cokernel) $v^{\perp L_K}\hookrightarrow L_K$ of @def:orthogonal-complement.
+Suppose that $\beta_L$ is symmetric. The reflection $s_v$ is an involution in $\Orth(L_K)$, sends $v$ to $-v$, and restricts to the identity on the orthogonal-complement kernel (@def:kernel-cokernel) $v^{\perp L_K}\hookrightarrow L_K$ of @def:orthogonal-complement.
 :::
 
 ::: {.proof}
@@ -41,7 +41,7 @@ Thus $s_v\in\Orth(L_K)$.
 
 ::: {.proposition #prop:reflection-integrality title="Integral reflections and their obstruction"}
 
-Let $L\in\mathbf{Lat}_R$ and let $v\in L$ be anisotropic. Write the exact (@def:exact-complex) sequence in $R\text{-}\mathbf{Mod}$
+Let $L\in\mathbf{Lat}_R$ have symmetric pairing, and let $v\in L$ be anisotropic. Write the exact (@def:exact-complex) sequence in $R\text{-}\mathbf{Mod}$
 $$
 0\too U(L)\xrightarrow{\iota_L}L_K
 \longrightarrow\operatorname{coker}(\iota_L)\too0.

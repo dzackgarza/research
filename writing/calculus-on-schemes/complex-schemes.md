@@ -1,12 +1,8 @@
 # (Almost) complex schemes {#sec-calculus-complex-schemes}
 
-Much of the material for this page and the following ones can be generalized from [@Hel01, Ch. 8].
-
 ## The complexification {#sec-calculus-complex-setting}
 
 ::: {.convention #conv:calculus-complex-setting title="The complexification $X_{\mathbb C}$" defines="$X_{\mathbb C}$; $\mathcal O_{X_{\mathbb C}}$; complexification of a scheme over $\mathbb R$"}
-In this page and the following ones, we define
-
 - $c\colon\operatorname{Spec}\mathbb C\to\operatorname{Spec}\mathbb R$ is the étale double cover induced by the inclusion $\mathbb R\hookrightarrow\mathbb C\cong\mathbb R[x]/(x^2+1)$ of $\mathbb R$-algebras,
 - $(X,\mathcal O_X)$ is a scheme over $\operatorname{Spec}(\mathbb R)$ where $\mathcal O_X:=C^\infty_X:=C^\infty(X,\mathbb R)$ is the sheaf of smooth real-valued functions on $X$ (@conv:calculus-manifold-as-scheme),
 - $X_{\mathbb C}:=X\times_{\operatorname{Spec}\mathbb R}\operatorname{Spec}\mathbb C$,
@@ -41,7 +37,7 @@ This induces an $\mathcal O_{X_{\mathbb C}}$-module structure defined by
 $$
 (u+iv).s:=u.s+v.J_E(s)\qquad\forall s\in E,\ \forall u,v\in\mathcal O_X.
 $$
-We call this a *complex $\mathcal O_X$-module* and write it as a pair $(E,J_E)$. It has the same underlying sections as $E$, and when we wish to emphasize the $\mathcal O_{X_{\mathbb C}}$-module structure, we denote it $E_J$.
+We call this a *complex $\mathcal O_X$-module* and write it as a pair $(E,J_E)$ [@Hel01, Ch. 8]. It has the same underlying sections as $E$, and when we wish to emphasize the $\mathcal O_{X_{\mathbb C}}$-module structure, we denote it $E_J$.
 
 An *almost complex scheme $X_{\mathbb C}$* is a scheme $(X,\mathcal O_X)$ with a complex structure $J$ on its tangent sheaf $\mathcal T_X$ over $(X,\mathcal O_X)$, and we write this as a pair $(X,J)$. We call $J$ an *almost complex structure* on $X$.
 :::
@@ -129,7 +125,7 @@ d\colon\Omega^{p,q}_{X_{\mathbb C}}\to\textstyle\bigwedge^{p+q+1}\Omega_{X_{\mat
 $$
 has projections to $\Omega^{p+1,q}_{X_{\mathbb C}}$ and $\Omega^{p,q+1}_{X_{\mathbb C}}$, which we call $\partial$ and $\bar\partial$ respectively [@Huy05, Definition 2.6.9]. When $J$ is integrable, $d$ has no other component (@prop:calculus-integrable-criteria).
 
-We define a subsheaf $\mathcal O^h_{X_{\mathbb C}}:=\ker(\bar\partial)$, the sheaf of *holomorphic functions on $X$*, and refer to the $\mathbb C$-scheme $(X_{\mathbb C},\mathcal O^h_{X_{\mathbb C}})$ as an *almost complex manifold*. Later we will see that if $(E,\bar\partial_E)$ is a *holomorphic* $\mathcal O_X$-module, the above splitting induces a splitting $\nabla=\nabla^{1,0}+\nabla^{0,1}$ (@rmk:calculus-compatible-holomorphic).
+We define a subsheaf $\mathcal O^h_{X_{\mathbb C}}:=\ker(\bar\partial)$, the sheaf of *holomorphic functions on $X$*, and refer to the $\mathbb C$-scheme $(X_{\mathbb C},\mathcal O^h_{X_{\mathbb C}})$ as an *almost complex manifold*. For a holomorphic $\mathcal O_X$-module $(E,\bar\partial_E)$, the splitting into types induces $\nabla=\nabla^{1,0}+\nabla^{0,1}$ on a connection (@rmk:calculus-compatible-holomorphic).
 :::
 
 ::: {.proposition #prop:calculus-holomorphic-functions-local title="The holomorphic functions form a locally ringed space"}
@@ -196,15 +192,13 @@ with $a,b\in\mathcal T_X$, and $a+i.b$ is in $\mathcal T^{0,1}_{X_{\mathbb C}}$ 
 ## Conjugate modules {#sec-calculus-conjugate}
 
 ::: {.definition #def:calculus-conjugate title="Conjugate modules" defines="conjugate structure sheaf; conjugate complex scheme; conjugate $\mathcal O_{X_{\mathbb C}}$-module; conjugate complex $\mathcal O_X$-module; $\tau_E$"}
-The following comes from [@HK24].
-
 Let $(X,J)$ be a complex scheme (@def:calculus-integrable) and let $\tau\colon X_{\mathbb C}\to X_{\mathbb C}$ be the morphism induced by conjugation. We define the *conjugate structure sheaf* $\overline{\mathcal O_{X_{\mathbb C}}}:=\mathcal O_{\overline{X_{\mathbb C}}}:=\tau^*\mathcal O_{X_{\mathbb C}}$ and the *conjugate complex scheme* $\overline X:=(X,\mathcal O_{\overline{X_{\mathbb C}}})$. Note that $\mathcal O_{\overline{X_{\mathbb C}}}$ is an $\mathcal O_{X_{\mathbb C}}$-module by the action $f.\overline g:=\overline{fg}$, and similarly $\mathcal O_{X_{\mathbb C}}$ is an $\overline{\mathcal O_{X_{\mathbb C}}}$-module with action $\overline f.g:=fg$.
 
 More generally, given an $\mathcal O_{X_{\mathbb C}}$-module $E$, the *conjugate $\mathcal O_{X_{\mathbb C}}$-module* is defined as $\overline E:=\tau^*E=E\otimes_{\mathcal O_{X_{\mathbb C}}}\overline{\mathcal O_{X_{\mathbb C}}}$. Similarly, given an $\overline{\mathcal O_{X_{\mathbb C}}}$-module $F$, we define the $\mathcal O_{X_{\mathbb C}}$-module $\overline F:=\tau^*F=F\otimes_{\overline{\mathcal O_{X_{\mathbb C}}}}\mathcal O_{X_{\mathbb C}}$.
 
 Conjugating is an involution in the sense that $\overline{\overline E}=\tau^*\tau^*E=E$, and there is an $\mathcal O_{X_{\mathbb C}}$-linear isomorphism $\tau_E\colon E\to\overline E$, $s\mapsto s\otimes\overline1$, for the action of $\mathcal O_{X_{\mathbb C}}$ on the factor $E$. For the action of $\mathcal O_{X_{\mathbb C}}=\tau^*\mathcal O_{X_{\mathbb C}}$ on the other factor, $\tau_E(f.s)=\bar f.\tau_E(s)$. Given a section $s\in E$, we write its image in $\overline E$ as $\overline s:=\tau_E(s)$.
 
-If $(E,J^E)$ is a complex $\mathcal O_X$-module (@def:calculus-module-complex-structure), we define the *conjugate complex $\mathcal O_X$-module* as $(E,-J^E)$ and denote it by $\overline E$ as a complex $\mathcal O_X$-module and $\overline{E_J}$ as an $\mathcal O_{X_{\mathbb C}}$-module. Note that there is again an $\mathcal O_X$-linear isomorphism $\tau_E\colon E_J\to\overline{E_J}$.
+If $(E,J^E)$ is a complex $\mathcal O_X$-module (@def:calculus-module-complex-structure), we define the *conjugate complex $\mathcal O_X$-module* as $(E,-J^E)$ [@HK24] and denote it by $\overline E$ as a complex $\mathcal O_X$-module and $\overline{E_J}$ as an $\mathcal O_{X_{\mathbb C}}$-module. Note that there is again an $\mathcal O_X$-linear isomorphism $\tau_E\colon E_J\to\overline{E_J}$.
 :::
 
 ::: {.remark #rmk:calculus-conjugation-types title="The conjugation $\tau_E$ in terms of types"}

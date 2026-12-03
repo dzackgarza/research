@@ -100,7 +100,7 @@ More generally, suppose a power of the automorphic line descends to a line bundl
 \phi_{\mathcal L}:x&\longmapsto[f_0(x):\cdots:f_N(x)].
 \end{align*}
 
-A change of local trivialization multiplies all coordinates by the same nonzero scalar, so the projective point is well-defined; basepoint-freeness ensures that the coordinates do not vanish simultaneously. A very ample complete linear system gives a closed embedding. Baily–Borel theory supplies such embeddings from sufficiently high powers of its ample automorphic line [@BB66, Thm. 10.11]. This is the general construction realized by the weight-$12$ pair above.
+A change of local trivialization multiplies all coordinates by the same nonzero scalar, so the projective point is well-defined; basepoint-freeness ensures that the coordinates do not vanish simultaneously. A very ample complete linear system gives a closed embedding. Baily–Borel theory supplies such embeddings from sufficiently high powers of its ample automorphic line [@BB66, Thm. 10.11].
 :::
 
 :::{.remark #rmk:hsd-siegel-boundary title="The Siegel boundary"}
@@ -111,7 +111,7 @@ For a unimodular symplectic lattice $\Lambda$ of rank $2g$, the Satake–Baily�
 \partial\mathcal A_g^*&=\bigsqcup_{k=0}^{g-1}\mathcal A_k,
 \end{align*}
 
-where $\mathcal A_0$ is one point [@Mum64, §2]. Rational boundary components correspond to totally isotropic rational subspaces $I\subset\Lambda_{\mathbb Q}$; for the full symplectic group their orbits are indexed by $r=\dim I$, and the component for $r$ has Siegel degree $g-r$. This places the modular curve $X(1)=\mathcal A_1^*$ at the first nontrivial level of the same boundary pattern.
+where $\mathcal A_0$ is one point [@Mum64, §2]. Rational boundary components correspond to totally isotropic rational subspaces $I\subset\Lambda_{\mathbb Q}$; for the full symplectic group their orbits are indexed by $r=\dim I$, and the component for $r$ has Siegel degree $g-r$. In particular, $X(1)=\mathcal A_1^*$.
 
 For $g\geq2$, every finite-index subgroup of $\operatorname{Sp}(\Lambda)$ contains the kernel of reduction modulo some positive integer $N$. Thus every such subgroup is a congruence subgroup [@BMS67, Theorem 14.1].
 

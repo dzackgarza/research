@@ -29,7 +29,7 @@ Here $*$ on quaternionic matrices is quaternionic conjugate transpose. Under the
 \operatorname{Sp}(2(p+q),\mathbb C)\cap\operatorname U(2p,2q),
 \end{align*}
 
-with the Hermitian form represented by $\operatorname{diag}(I_{p,q},I_{p,q})$ in the corresponding basis. The compact group $\operatorname{Sp}(n)$ is also denoted $\operatorname{USp}(2n)$; the archived notation $\operatorname{USp}_n$ counts quaternionic dimension.
+with the Hermitian form represented by $\operatorname{diag}(I_{p,q},I_{p,q})$ in the corresponding basis. The compact group $\operatorname{Sp}(n)$ is also denoted $\operatorname{USp}(2n)$; the notation $\operatorname{USp}_n$ counts quaternionic dimension.
 
 :::{.definition #def:hsd-quaternionic-real-forms title="Quaternionic real forms" defines="$\operatorname{SU}^*(2n)$; $\operatorname{SO}^*(2n)$"}
 Let $\jmath(z)=J_n\bar z$ on $\mathbb C^{2n}$. Set
@@ -141,7 +141,7 @@ Every maximal positive subspace of $\mathbb R^p\oplus\mathbb R^q$ is the graph o
 &\cong\{A\in\operatorname{Mat}_{q\times p}(\mathbb R):I_p-A^{\mathsf t}A>0\}.
 \end{align*}
 
-An orientation on the graph is specified by an orientation of its projection onto $\mathbb R^p$. This explains both components in the oriented case. For $p=2$, transposing $A$ gives the model $\{B\in\operatorname{Mat}_{2\times q}(\mathbb R):I_2-BB^{\mathsf t}>0\}$ for either component.
+An orientation on the graph is specified by an orientation of its projection onto $\mathbb R^p$. For $p=2$, transposing $A$ gives the model $\{B\in\operatorname{Mat}_{2\times q}(\mathbb R):I_2-BB^{\mathsf t}>0\}$ for either component.
 :::
 
 ### Isotropic Grassmannians and complex structures
@@ -182,8 +182,6 @@ Indeed, a complex isotropic $k$-plane determines an orthogonal complex structure
 :::
 
 :::{.remark #rmk:hsd-structures-versus-subspaces title="Spaces of compatible structures"}
-These descriptions give several different spaces:
-
 - Orthogonal complex structures on $\mathbb R^{2n}$ form $\operatorname O(2n)/\operatorname U(n)$.
 - Quaternionic-linear orthogonal complex structures on $\mathbb H^n$ form $\operatorname{Sp}(n)/\operatorname U(n)$: conjugate left multiplication by $i$, whose centralizer is $\operatorname U(n)$.
 - Conjugate-linear isometric involutions on $\mathbb C^n$ form $\operatorname U(n)/\operatorname O(n)$. Their fixed real subspaces are Lagrangian for the imaginary part of the Hermitian form.

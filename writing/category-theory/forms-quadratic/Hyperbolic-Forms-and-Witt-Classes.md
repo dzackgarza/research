@@ -292,7 +292,6 @@ $$
 X\perp Y\;\cong\;X'\perp Y'
 $$
 [@MH73, Def. I.7.1].
-That $\sim$ is an equivalence relation (@def:equivalence-relation), and that it is compatible with orthogonal sum (@def:orthogonal-sum) and with tensor product, is proved below.
 :::
 
 ::: {.lemma #lem:witt-equivalence title="Witt equivalence is a congruence"}
@@ -473,7 +472,7 @@ p_n(t)=\det(tI-T_{G_n})=t^2+(n^2-2)t+1.
 $$
 The discriminant $n^2(n^2-4)$ is not a rational square, since $(n-1)^2<n^2-4<n^2$. Hence the $p_n$ are distinct monic irreducible self-reciprocal polynomials. The homomorphism $[G]\mapsto(\nu_{p_n}(G))_{n\ge3}$ has finite support for each finite-rank form, and $[G_n]$ maps to the $n$th standard basis vector. This proves surjectivity. For a symmetric form $G$, $T_G=I$, so every displayed invariant vanishes.
 
-The asymmetry and reciprocal-primary decomposition are also the starting point of [Corbas--Williams, *Bilinear forms over an algebraically closed field*, §1](https://doi.org/10.1016/S0022-4049(01)00123-2). The argument above proves only the displayed integral quotient; it does not claim that a field classification classifies $W_{\mathrm{bil}}(\ZZ)$.
+The asymmetry and reciprocal-primary decomposition are also the starting point of [Corbas--Williams, *Bilinear forms over an algebraically closed field*, §1](https://doi.org/10.1016/S0022-4049(01)00123-2).
 :::
 
 ::: {.example #ex:bilinear-metabolic-signature-obstruction title="A metabolic nonsymmetric form has no signature class"}
@@ -484,5 +483,5 @@ J=\begin{pmatrix}0&1\\-1&1\end{pmatrix}
 $$
 on $\ZZ^2$ is metabolic: $N=\ZZ e_1$ is a direct summand, and $b((x,y),e_1)=-y$ gives $N^\perp=N$. Its class in $W_{\mathrm{bil}}(\ZZ)$ is zero. But its symmetrization $(J+J^{\mathsf T})/2=\operatorname{diag}(0,1)$ has signature difference one, even if a radical is allowed. Signature after symmetrization therefore does not descend to this metabolic quotient.
 
-The same form is metabolic over $\QQ$, where $2$ is a unit, but is not isometric to a symmetric hyperbolic form: symmetry is preserved by congruence. Thus the symmetry hypothesis in @thm:metabolic-is-hyperbolic is necessary. This example does not change the valid symmetric theorem or the intentionally broader bilinear category.
+The same form is metabolic over $\QQ$, where $2$ is a unit, but is not isometric to a symmetric hyperbolic form: symmetry is preserved by congruence. Thus the symmetry hypothesis in @thm:metabolic-is-hyperbolic is necessary.
 :::

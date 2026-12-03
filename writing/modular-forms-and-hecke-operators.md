@@ -1,12 +1,5 @@
 # Modular forms, Hecke operators and L-functions {#sec-modular-forms-hecke}
 
-Modular forms connect the geometry of modular curves with arithmetic data such
-as point counts over finite fields. Hecke operators act on their finite-dimensional
-spaces, and normalized eigenforms turn those operators into Fourier coefficients.
-The same coefficients occur in Euler products. The boundary restrictions of
-orthogonal modular forms provide a further connection with lattice classes;
-see @sec-kneser-neighbors.
-
 ## Congruence subgroups and modular curves
 
 For a positive integer $N$, the *principal congruence subgroup* is
@@ -89,8 +82,7 @@ and holomorphic at every cusp. Its space is denoted $M_k(\Gamma)$.
 A *cusp form* vanishes at every cusp; these form $S_k(\Gamma)$.
 Holomorphy and vanishing at cusps are conditions on Fourier expansions after
 moving the cusp to infinity. If translation by $h$ lies in the resulting
-stabilizer, the local parameter is $q_h=e^{2\pi i\tau/h}$; a cusp width cannot
-be discarded by writing $q=e^{2\pi i\tau}$ at every cusp. At infinity for
+stabilizer, the local parameter is $q_h=e^{2\pi i\tau/h}$; this parameter depends on the cusp width $h$. At infinity for
 $\Gamma_0(N)$ and $\Gamma_1(N)$ the usual parameter is $q=e^{2\pi i\tau}$.
 These spaces are finite dimensional, with dimension formulas obtained from
 the geometry of the compact curve [@DS05, §§1.2, 3.5–3.6].
@@ -187,8 +179,7 @@ kernel. A finite subgroup determines a quotient $E\to E/K$; for a separable
 kernel, Vélu's formulas give explicit equations for this quotient. An isogeny
 $\phi:E\to E'$ of degree $d$ has a dual $\widehat\phi:E'\to E$ with
 $\widehat\phi\phi=[d]$ and $\phi\widehat\phi=[d]$. Curves isogenous over
-$\mathbb Q$ have equal $a_p$ at their good primes. The field of definition
-matters in this assertion [@Sil09, Prop. III.4.12, Thm. III.6.1 and Ex. V.5.4].
+$\mathbb Q$ have equal $a_p$ at their good primes [@Sil09, Prop. III.4.12, Thm. III.6.1 and Ex. V.5.4].
 
 For the complex torus $E(\mathbb C)=\mathbb C/\Lambda$, with
 $\Lambda=\mathbb Z+\mathbb Z\tau$, multiplication by $n$ gives
@@ -205,25 +196,17 @@ $(\mathbb Z/n\mathbb Z)^{2g}$ and $n^{2g}$ points. This is complex torsion;
 the rational torsion subgroup over a number field need not contain these
 points [@Sil09, Prop. VI.5.4; @DS05, §1.4].
 
-## Automorphic and computational directions
+## Automorphic forms
 
 The adelic formulation places classical modular forms in the automorphic
 theory of $\operatorname{GL}_2$ over $\mathbb Q$. It makes the local Hecke
 operators and Euler factors part of the same representation-theoretic
-description. The reading directions in the original notes are Serre's
+description. References are Serre's
 *A Course in Arithmetic*, Chapter VII; Shimura's *Introduction to the
 Arithmetic Theory of Automorphic Functions*; Bump's *Automorphic Forms and
 Representations*; and Stein's *Modular Forms, a Computational Approach*.
-Diamond–Shurman supplies the classical route used above, and Silverman
-supplies the arithmetic of elliptic curves.
+The classical theory of modular forms is [@DS05], and the arithmetic of elliptic curves is [@Sil09].
 
-For computation, the original entry points are SageMath's `Gamma0`, `Gamma1`,
-`ModularForms`, `CuspForms`, and `ModularSymbols`; elliptic-curve operations
-`ap`, `lseries`, `isogeny`, and `torsion_subgroup`; PARI's modular-form
-functions `mf*`, together with `ellap` and `lfun`; and the LMFDB for examples.
-Modular symbols provide a finite linear-algebra route to Hecke actions.
-These are library entry points, not executed computations in this chapter.
-The construction problem named in the original notes is to combine this
-modular-form and Hecke-algebra structure with finite-index subgroup
-generators, retaining the level, character, coefficient ring, and cusp
-parameters in every operation.
+Modular symbols give a finite linear-algebra construction of Hecke actions [@DS05, Chapter 5].
+
+How can one combine finite-index subgroup generators with modular-form and Hecke-algebra computations while retaining the level, character, coefficient ring, and cusp parameters?

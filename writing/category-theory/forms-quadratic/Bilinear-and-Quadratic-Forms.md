@@ -1,8 +1,6 @@
 # Bilinear and quadratic forms {#sec-form-theory}
 
-The precise source hypotheses and the proved replacements used here are compared in @sec-cited-input-comparison-mechanisms.
-
-Fix a commutative ring $R$ and an $R$-module $W$, the *value module* of the forms below.
+Fix a commutative ring $R$ and an $R$-module $W$, the *value module*.
 
 ::: {.definition #def:form-presheaves title="Bilinear and quadratic form presheaves" defines="$T_R(M)_2$; $\Bil_{R,W}$; $\Gamma_R^2(M)$; $\operatorname{Quad}_{R,W}$"}
 
@@ -78,9 +76,6 @@ p_{\mathrm{Bil}}\colon\mathbf{BilMod}_R\too R\text{-}\mathbf{Mod},
 $$
 has fibre $p_{\mathrm{Bil}}^{-1}(W)=\mathcal B_{R,W}$.
 Define $\mathbf{QuadMod}_R$ and $p_{\mathrm{Quad}}$ analogously using $\Gamma_R^2(M)$; its fibre over $W$ is $\mcq_{R,W}$.
-
-The category-of-elements presentations of $\mathcal B_{R,W}$ and $\mcq_{R,W}$ are the fixed-value fibres of these projections, not additional form categories.
-Kernel (@def:kernel-cokernel), cokernel (@def:kernel-cokernel), image, and exact-sequence notation below is always taken in the explicitly named form category.
 :::
 
 ::: {.proposition #prop:bilmod-cokernels title="Cokernels in the variable-value form category"}
@@ -393,7 +388,7 @@ is an isomorphism (@def:isomorphism-of-objects) [@MH73, I §3.1].
 ::: {.proof}
 
 This is [@MH73, I §3.1].
-The argument needs nothing of $M$: for $m\in M$ the functional $t\mapsto b(m,\iota(t))$ equals $b(t_0,\iota(t))$ for a unique $t_0\in T$ by perfectness of $b|_T$, and then $m-\iota(t_0)\in T^{\perp}$; injectivity is that $T\cap T^{\perp}$ is the kernel (@def:kernel-cokernel) of the perfect form $b_T$.
+For $m\in M$ the functional $t\mapsto b(m,\iota(t))$ equals $b(t_0,\iota(t))$ for a unique $t_0\in T$ by perfectness of $b|_T$, and then $m-\iota(t_0)\in T^{\perp}$; injectivity is that $T\cap T^{\perp}$ is the kernel (@def:kernel-cokernel) of the perfect form $b_T$.
 :::
 
 ## Gram matrices and the determinant {#sec-gram-determinant}
@@ -703,7 +698,7 @@ Here $\dim S=2\,i(V)$ and $\dim A=\dim V-2\,i(V)$.
 
 This is [@MH73, III §1.1 and §1.7].
 
-Existence does not need $2$ to be a unit: if $v$ is isotropic (@def:orthogonal-complement) and $b(v,w)=\lambda\neq0$, then $P=\langle v,w\rangle$ has Gram matrix with determinant $-1$, a unit in every ring, so $P$ splits off by @thm:orthogonal-decomposition, and the line $\langle v\rangle$ is a lagrangian (@def:lagrangian) of $P$ because $b(v,\alpha v+\beta w)=\beta\lambda$ vanishes exactly on $\langle v\rangle$ — whatever $b(w,w)$ is.
+Existence does not need $2$ to be a unit: if $v$ is isotropic (@def:orthogonal-complement) and $b(v,w)=\lambda\neq0$, then $P=\langle v,w\rangle$ has Gram matrix with determinant $-\lambda^2$, nonzero in the field, so $P$ splits off by @thm:orthogonal-decomposition, and the line $\langle v\rangle$ is a lagrangian (@def:lagrangian) of $P$ because $b(v,\alpha v+\beta w)=\beta\lambda$ vanishes exactly on $\langle v\rangle$ — whatever $b(w,w)$ is.
 So the induction produces $S\perp A$ with $A$ anisotropic over any field.
 
 The proof uses (i) that $i(V)=i(S)$ when $A$ is anisotropic, which is Witt's extension theorem applied to a maximal totally isotropic subspace (@def:isotropic-subspace) [@MH73, III §1.2], and (ii) the uniqueness of the anisotropic representative of a Witt class, which [@MH73, III Thm. 1.7] proves for every field, characteristic $2$ included.

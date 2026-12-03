@@ -69,7 +69,6 @@ $$
 \twoheadrightarrow\operatorname{MM}(L)
 \too0.
 $$
-Thus $\operatorname{MM}(L)$ retains the adelic determinant–spinor obstruction after rational and discriminant-trivial integral isometries are accounted for.
 :::
 
 ::: {.definition #def:mm-genus-group title="Genus group" defines="genus group; $g(L)$"}

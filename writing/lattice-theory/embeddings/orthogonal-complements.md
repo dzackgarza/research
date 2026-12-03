@@ -1,6 +1,6 @@
 # Orthogonal complements of lattice embeddings {#sec-lattice-orthogonal-complements}
 
-All lattices in this section have symmetric pairing. Exact sequences of underlying modules and categorical cokernels with variable value modules are distinguished as in @prop:bilmod-cokernels.
+All lattices in this section have symmetric pairing.
 
 For $\iota_v\colon\generators{v}_{\bZ}\injects L$, write $\kappa_v\colon v^{\perp_L}\injects L$ for its right orthogonal-complement kernel.
 When $v$ is isotropic, $v^{\perp_L}$ is degenerate with nondegenerate reduction $\qty{v^{\perp_L}}^{\mathrm{nd}}$.
@@ -39,7 +39,7 @@ L_\bQ .
 \end{tikzcd}
 
 Hence $\radic(v^{\perp_L})$ is the pullback (@def:pullback-square) of $\bQ v\injects v^{\perp_{L_\bQ}}$ along $v^{\perp_L}\injects v^{\perp_{L_\bQ}}$, so $\bar{\lambda}_v$ is an isomorphism.
-The form descends because $\mathbb Z v$ pairs to zero in both arguments. With value module $\mathbb Z$ retained, @prop:bilmod-cokernels gives its categorical quotient by $(\mathbb Z v,0,0)$, whose module is the displayed nondegenerate reduction. Its kernel is that same zero-value object. This proves the stated universal properties without an abelian-category assumption.
+The form descends because $\mathbb Z v$ pairs to zero in both arguments. With value module $\mathbb Z$ retained, @prop:bilmod-cokernels gives its categorical quotient by $(\mathbb Z v,0,0)$, whose module is the displayed nondegenerate reduction. Its kernel is that same zero-value object.
 :::
 
 ::: {.proposition #prop:isotropic-complement-embedding title="Splitting an isotropic orthogonal complement"}

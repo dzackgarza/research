@@ -68,7 +68,7 @@ Finite generation is the property of @def:module-subcategories that asserts that
 ::: {.definition #def:finite-module title="Finiteness of the underlying set" defines="finite underlying set"}
 
 Finiteness of the underlying set (@def:concrete-category) is a property of objects (@def:property-structure-stuff) of $\mathbf{Set}$; the modules with finite underlying set are its pullback (@def:pullback-square) along the underlying-set functor $R\text{-}\mathbf{Mod}\to\mathbf{Set}$ in the sense of @def:axiom-through-functor.
-This property and finite generation are independent.
+A module with finite underlying set is finitely generated: its entire underlying set is a finite generating set. The converse fails.
 Over $R=\bZ$: the module $\bZ$ is finitely generated (@def:module-subcategories) and has infinite underlying set, $\bQ/\bZ$ has infinite underlying set and admits no finite generating frame (@def:generating-frame), and $\bZ/n\bZ$ has both properties.
 :::
 
@@ -158,14 +158,12 @@ A chosen partial resolution finitely generated through degree (@def:graded-objec
 
 ## Finite presentations over the integers: mixed modules and selected maps {#sec-integral-presentation-examples}
 
-The historical lattice-research [module expectations](https://github.com/dzackgarza/research/blob/889f214f54198fb4e46fce69be1d80a84b062230/computations/scripts/lattice-research/specs/sage_spec/module_methods.sage) contain several incompatible assertions. The following calculations give the mathematical expectations independently of a particular representation or software interface.
-
 ::: {.example #ex:mixed-integral-presentation title="A mixed free and torsion module"}
 Let $F=\bZ^3$, $T=\bZ/2\bZ$, and $M=F\oplus T$, presented by the single relation $2e_4$ in $\bZ^4$. The torsion submodule is the kernel of the projection $M\to F$, and has two elements. The free rank of $M$ is three. The nonunit, nonzero torsion invariant factor is $2$; a Smith presentation padded to four diagonal entries has one $2$ and three zeros, not three units. Indeed a unit diagonal relation kills its generator and a zero relation leaves it free.
 
-The quotient $M/T$ is canonically identified with $F$ using the displayed projection. The choice of a section of the quotient is additional data: in general sections of $M\to M/T$ form a torsor under $\operatorname{Hom}_{\bZ}(M/T,T)$ when nonempty. In this example both $(x_1,x_2,x_3)\mapsto(x_1,x_2,x_3,0)$ and $(x_1,x_2,x_3)\mapsto(x_1,x_2,x_3,\bar x_1)$ are sections, since both are linear and compose with the quotient to the identity. Their images differ. A free summand should therefore not be identified with a canonical submodule independently of the selected splitting.
+The quotient $M/T$ is canonically identified with $F$ using the displayed projection. The choice of a section of the quotient is additional data: in general sections of $M\to M/T$ form a torsor under $\operatorname{Hom}_{\bZ}(M/T,T)$ when nonempty. In this example both $(x_1,x_2,x_3)\mapsto(x_1,x_2,x_3,0)$ and $(x_1,x_2,x_3)\mapsto(x_1,x_2,x_3,\bar x_1)$ are sections, since both are linear and compose with the quotient to the identity. Their images differ.
 
-Writing $k=\bZ/2\bZ$, the actual derived objects (with the displayed splitting) are
+Writing $k=\bZ/2\bZ$, the tensor products and dual with respect to the displayed splitting are
 $$
  M\otimes_{\bZ} k\simeq k^4,\qquad
  M\otimes_{\bZ}M\simeq\bZ^9\oplus k^7,\qquad
@@ -180,15 +178,15 @@ $$
  \ker f=\bZ(a_2-2a_1),\qquad \im f=\bZ b_1,\qquad
  \operatorname{coker} f\simeq\bZ b_2.
 $$
-In contrast $g(a_1)=b_1$, $g(a_2)=2b_2$ has matrix $\operatorname{diag}(1,2)$, is injective, and has image $\bZ b_1\oplus2\bZ b_2$. This image is free of rank two (not $\bZ\oplus\bZ/2\bZ$). Its inclusion in $B$ has index two, and its cokernel is $\bZ/2\bZ$, with quotient map $u b_1+v b_2\mapsto\bar v$. These statements follow from the coordinate formulas, which also supply the kernel inclusion, image inclusion, and quotient maps. The index and torsion cokernel of $g$ do not transfer to $f$.
+In contrast $g(a_1)=b_1$, $g(a_2)=2b_2$ has matrix $\operatorname{diag}(1,2)$, is injective, and has image $\bZ b_1\oplus2\bZ b_2$. This image is free of rank two. Its inclusion in $B$ has index two, and its cokernel is $\bZ/2\bZ$, with quotient map $u b_1+v b_2\mapsto\bar v$. These statements follow from the coordinate formulas, which also supply the kernel inclusion, image inclusion, and quotient maps.
 
-A formula on coordinates does not alone specify its domain and codomain: a map $A\to B$ between separately specified modules is not an endomorphism of $A$ until an identification has been selected. Even when $A=B=\bZ$, multiplication by $2$ is an endomorphism but not an automorphism: its image omits $1$.
+For $A=B=\bZ$, multiplication by $2$ is an endomorphism but not an automorphism: its image omits $1$.
 :::
 
 ::: {.example #ex:integral-submodules-invariants title="Submodule inclusions and invariants versus coinvariants"}
 Inside $N=\bZ^2$, the subset $E=\{(x,y):x+y\in2\bZ\}$ contains $(1,-1)$ and $(1,1)$; its basis $(1,1),(0,2)$ follows from $(x,y)=x(1,1)+\frac{y-x}{2}(0,2)$. Its quotient is $\bZ/2\bZ$ under $(x,y)\mapsto\overline{x+y}$, so its index is two and its saturation is $N$. For the element-swap involution $s(a)=b$, $s(b)=a$ on $N=\bZ a\oplus\bZ b$, the invariant submodule is $\bZ(a+b)$, while the coinvariant quotient is $N/\bZ(a-b)$, with $a,b$ mapping to the same generator. The map from invariants to coinvariants sends $a+b$ to twice that generator and is not an isomorphism over $\bZ$. Indeed the equal-coordinate equations give the invariants, and $(s-1)N=\bZ(a-b)$ gives the coinvariants.
 
-For submodules $2\bZ,3\bZ\subset\bZ$, their intersection is $6\bZ$ and their sum inside the ambient module is $\bZ$ by $3-2=1$. The abstract direct sum is instead a free module of rank two; the addition map from it has nonzero kernel generated by $(6,-6)$. Thus an ambient sum, an intersection, and an external direct sum must not be conflated.
+For submodules $2\bZ,3\bZ\subset\bZ$, their intersection is $6\bZ$ and their sum inside the ambient module is $\bZ$ by $3-2=1$. The abstract direct sum is instead a free module of rank two; the addition map from it has nonzero kernel generated by $(6,-6)$.
 :::
 
 ## Automorphisms acting on frames {#sec-frames-and-automorphisms}

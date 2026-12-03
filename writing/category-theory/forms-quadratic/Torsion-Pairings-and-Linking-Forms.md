@@ -75,8 +75,6 @@ $$
 \end{aligned}
 $$
 This is a perfect symmetric torsion linking pairing (@def:torsion-pairing). For $R=\bZ$, it is the composite of the bilinear discriminant form $A_L$ of @def:discriminant with the canonical value-module inclusion $W_b(L)\injects\bQ/\bZ$.
-
-The adjective **discriminant** refers to the bilinear form arising from this metric-dual cokernel (and, for quadratic refinements, to the corresponding quadratic discriminant cokernel). It is not a synonym for an arbitrary torsion linking pairing.
 :::
 
 ::: {.proof}

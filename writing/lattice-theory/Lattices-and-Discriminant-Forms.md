@@ -181,7 +181,7 @@ For symmetric $b$, the two duals agree, so $(L^\#)^\#=L$ and this is the usual d
 :::
 
 ::: {.proof}
-The left adjoint identifies $D_\ell(P)$ with $P^*=\operatorname{Hom}_R(P,R)$. An element of $D_rD_\ell(P)$ gives an integral functional on $P^*$ by $f\mapsto f_K(x)$. Finite projectivity identifies $P^{**}$ with $P$ (prove this first for finite free modules and then take direct summands); these functionals separate points in $V$. This proves the first identity, and exchanging arguments proves the other. Both mixed terms in the proposed pairing are integral by definition, so it descends. The two radicals vanish by these identities. Each quotient is finite length, and torsion duality preserves its local lengths by @prop:torsion-duality-exact. The two injections into the opposite dual therefore force equal lengths and are isomorphisms. Symmetry identifies the two constructions. These are identities in the fixed rational space, not just abstract module isomorphisms.
+The left adjoint identifies $D_\ell(P)$ with $P^*=\operatorname{Hom}_R(P,R)$. An element of $D_rD_\ell(P)$ gives an integral functional on $P^*$ by $f\mapsto f_K(x)$. Finite projectivity identifies $P^{**}$ with $P$ (prove this first for finite free modules and then take direct summands); these functionals separate points in $V$. This proves the first identity, and exchanging arguments proves the other. Both mixed terms in the pairing are integral by definition, so it descends. The two radicals vanish by these identities. Each quotient is finite length, and torsion duality preserves its local lengths by @prop:torsion-duality-exact. The two injections into the opposite dual therefore force equal lengths and are isomorphisms. Symmetry identifies the two constructions. These are identities in the fixed rational space, not just abstract module isomorphisms.
 :::
 
 ::: {.example #ex:nonsymmetric-discriminant-descent title="Evenness does not supply a discriminant self-pairing"}
@@ -514,12 +514,11 @@ again because $L$ is projective (@def:projective-module).
 
 ::: {.proof}
 
-The long exact sequence is the snake lemma of @thm:diagram-lemmas applied to the coefficient sequence 0 -> R -> K -> K/R -> 0, with the Tor vanishing of @def:ext-tor killing the left term because the lattice is projective. Those vanishings are what the sequence requires.
+Apply the long exact Tor sequence to $0\to R\to K\to K/R\to0$. Localization is flat, so $\Tor_1^R(M,K)=0$; the resulting segment is @eq:module-localization. If $M=L$ is projective, then $\Tor_1^R(L,K/R)=0$ by @def:ext-tor, giving @eq:lattice-localization. Projectivity also makes $\Hom_R(L,-)$ exact, which gives @eq:dual-localization.
 :::
 
 ::: {.theorem #thm:double-complex title="Discriminant comparison via localization"}
-Let $L\in\mathbf{Lat}_R^{\mathrm{nd}}$.
-The adjoint (@def:adjoint-morphism) of the scalar-extended form gives the commutative (@def:operation-axioms) diagram
+Let $L\in\mathbf{Lat}_R^{\mathrm{nd}}$ and put $C_L:=\operatorname{coker}(b^\sharp\colon L\to L^*)$. The left adjoint $b^\sharp$ of @def:polarization and its scalar extension give the commutative (@def:commutative-diagram) diagram
 
 \begin{tikzcd}
 0 \arrow[r] &
@@ -538,7 +537,7 @@ The snake lemma gives
 $$
 0
 \too
-\operatorname{corad}_{b}(L)
+C_L
 \too
 L\tensor_R(K/R)
 \too
@@ -548,14 +547,14 @@ L\tensor_R(K/R)
 $$
 and the canonical isomorphism (@def:isomorphism-of-objects)
 $$
-\operatorname{corad}_{b}(L)
+C_L
 \isoto
 A_L^\sharp.
 $$
-For $R=\bZ$, this gives $U(A_L)=A_L^\sharp\isoto\operatorname{corad}_{b}(L)$.
+When $b$ is symmetric, $C_L=\operatorname{corad}_b(L)$ by @def:two-witnesses. For $R=\bZ$ and symmetric $b$, this gives $U(A_L)=A_L^\sharp\isoto\operatorname{corad}_b(L)$.
 :::
 
 ::: {.proof}
 
-The double complex is the one associated with a resolution of each term, and its total complex computes the same homology (@def:homology) by the standard spectral sequence argument, and the total complex is exact (@def:exact-complex) when the columns are exact (@thm:chain-complexes-abelian).
+Both rows are exact by @thm:localization-les. Nondegeneracy makes $b^\sharp$ injective and $b_K^\sharp$ an isomorphism. The snake lemma (@thm:diagram-lemmas) therefore identifies $\ker\bar b$ with $C_L$ and gives $\operatorname{coker}\bar b=0$, yielding the displayed exact sequence. By the pullback definition of $L^\#$ (@def:metric-dual), $b_K^\sharp$ restricts to an isomorphism $L^\#\to L^*$ carrying $L$ to $b^\sharp(L)$. It induces $A_L^\sharp=L^\#/L\cong L^*/b^\sharp(L)=C_L$. The inverse sends the class of $\varphi\in L^*$ to the class of $(b_K^\sharp)^{-1}(\varphi)$ modulo $L$.
 :::

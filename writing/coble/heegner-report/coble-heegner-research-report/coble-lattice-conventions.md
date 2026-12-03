@@ -31,7 +31,7 @@ $$
 $$
 and $e=\tfrac12(\eta+\alpha)$, $f=\tfrac12(\eta-\alpha)$, so $\bZ\alpha\oplus\bZ\eta$ is the sublattice of $U$ of index (@def:index) $2$ with Gram matrix $\operatorname{diag}(-2,2)$.
 An element $x=ae+bf$ satisfies $x\cdot\alpha=(ae+bf)\cdot(e-f)=-a+b$, so $x\in\alpha^{\perp}$ exactly when $a=b$, that is $\alpha^{\perp}\cap U=\bZ\eta=\langle2\rangle$.
-Since $U=(\bZ\alpha\oplus\bZ\eta)\otimes$ nothing else in the summand, and $E(2)$ is orthogonal to $U$, the complement is
+Since $E(2)$ is orthogonal to $U$, the complement is
 $$
 T_{\Co}=\alpha^{\perp}_{T_{\mathrm{En}}}=\bZ\eta\oplus E(2)\cong\langle2\rangle\oplus U(2)\oplus E_8(2).
 $$
@@ -44,7 +44,7 @@ Each summand has determinant a power of $2$, so $T_{\Co}$ is integral and its di
 $$
 \abs{A_{\langle2\rangle}}=2,\qquad \abs{A_{U(2)}}=4=2^2,\qquad \abs{A_{E_8(2)}}=2^8,
 $$
-the first because $\langle2\rangle$ is rank one with Gram $(2)$, the second because $\det U(2)=(-2)^2=4$, the third because $\det E_8=1$ makes $\det E_8(2)=2^8$.
+the first because $\langle2\rangle$ is rank one with Gram $(2)$, the second because $\det U(2)=-4$, the third because $\det E_8=1$ makes $\det E_8(2)=2^8$.
 So $\abs{A_{T_{\Co}}}=2^{1+2+8}=2^{11}$, and since $2T_{\Co}^{\#}\subseteq T_{\Co}$ the group is $(\bZ/2)^{11}$.
 
 *The invariant $\delta$.*
@@ -53,9 +53,9 @@ For the $\langle2\rangle$ summand with generator $\eta$ of square $2$, the dual 
 $$
 q(\eta/2)=\tfrac{1}{4}\,\eta^2=\tfrac12.
 $$
-For $\delta$ one has $\delta(T_{\Co}) = 0$ exactly when the image of $q$ lies in $\bZ/2\bZ\subseteq\bQ/2\bZ$, and in that quotient the canonical $\bZ/2\bZ$ is $\set{[0], [1]}$. The $\langle2\rangle$ summand gives $q(\eta/2) = [\tfrac12]$, and $[\tfrac12]\ne[0]$ and $[\tfrac12]\ne[1]$ in $\bQ/2\bZ$, so it alone gives $\delta = 1$. The $U(2)$ summand gives $q\bigl((e+f)/2\bigr) = \tfrac14(e+f)^2 = 1$, i.e. the class $[1]$, which lies in $\bZ/2\bZ$ and so does not change the verdict. Hence $\delta(T_{\Co})=1$.
+The class $[\tfrac12]$ lies outside $\bZ/2\bZ$, so $\delta(T_{\Co})=1$. In the $U(2)$ summand, by contrast, $q((e+f)/2)=1$ lies in $\bZ/2\bZ$.
 
-Finally $T_{\Co}$ is even: every vector of $\langle2\rangle\perp U(2)\perp E_8(2)$ has even square, $\eta^2 = 2$ being even in $\bZ$. An even $2$-elementary lattice of rank $11$ with $A=(\bZ/2)^{11}$ and $\delta=1$ is unique, and this one is $I_{2,9}(2)$ in the notation of @sec-unimodular-lattice-classification.
+Finally $T_{\Co}$ is even: every vector of $\langle2\rangle\perp U(2)\perp E_8(2)$ has even square, $\eta^2 = 2$ being even in $\bZ$. An even $2$-elementary lattice of signature $(2,9)$ with $A=(\bZ/2)^{11}$ and $\delta=1$ is unique by @thm:two-elementary-classification, and this one is $I_{2,9}(2)$ in the notation of @sec-unimodular-lattice-classification.
 :::
 
 ## The invariant lattice and the composite involution $I_{\Co}=w_\alpha I_{\mathrm{En}}$ {#sec-coble-involution}
@@ -168,20 +168,11 @@ where
 
 - the product $I_{\Co}I_{\mathrm{dP}}$ has the required symplectic character.
 
-::: {.remark #prob:coble-rigidity title="The original labelled rigidity assertion and its counterexamples"}
-The assertion that any two tuples $\mathfrak L_{\Co,2}$ arising from the direct projective construction are conjugate by an element of $O(L_{K3})$ preserving the labels, the degree-$4$ class, the effective root, and the chosen chamber is false. On the one-node locus the chamber-free labels are conjugate by @thm:a21-labels, but @thm:chamber-clause-fails gives two actual one-node members for which no label-preserving isometry identifies their chambers. Independently, @prop:node-count-invariant proves that the invariant rank of $I_{\mathrm{dP}}$ is $k+2$, and exhibits both one-node and two-node members, so their tuples cannot be conjugate even after omitting the chamber. These decide the original quantifiers; the uniform group used in @thm:B25 is the chamber-free labelled group, not the varying memberwise chamber subgroup of @thm:chamber-subscript-image.
+::: {.remark #prob:coble-rigidity title="Labelled lattice data and chambers"}
+The assertion that any two tuples $\mathfrak L_{\Co,2}$ arising from the direct projective construction are conjugate by an element of $O(L_{K3})$ preserving the labels, the degree-$4$ class, the effective root, and the chosen chamber is false. On the one-node locus the chamber-free labels are conjugate by @thm:a21-labels, but @thm:chamber-clause-fails gives two one-node members for which no label-preserving isometry identifies their chambers. Independently, @prop:node-count-invariant proves that the invariant rank of $I_{\mathrm{dP}}$ is $k+2$, and exhibits both one-node and two-node members, so their tuples cannot be conjugate even after omitting the chamber. The uniform group of @thm:B25 is the chamber-free labelled group, not the varying memberwise chamber subgroup of @thm:chamber-subscript-image.
 :::
 
-This is stronger than uniqueness of a primitive embedding of $S_{\Co}$ into $L_{K3}$.
-It is the Coble analogue of the AEGS embedding-rigidity lemma and is needed before any direct period quotient can be declared coordinate independent.
-
-The tuple of the direct projective construction is @prop:tuple-of-the-construction.
-
-The problem above is **false as stated**, and it fails in two independent ways, both decided here rather than deferred.
-On the one-node locus the labels, the degree-$4$ class and the root are conjugate (@thm:a21-labels), and the chamber clause nevertheless fails: @thm:chamber-clause-fails exhibits two one-node members whose tuples satisfy all five conditions above and whose labels are conjugate, but which no isometry carrying the labels carries one chamber onto the other.
-Independently of any chamber, @prop:node-count-invariant shows that one-node and two-node members of the construction both occur and that no isometry of $\lkt$ carries the tuple of one to the tuple of the other, since the invariant lattice of $I_{\mathrm{dP}}$ has rank $k+2$; so the blanket quantifier over tuples of the construction fails at the one-node/two-node boundary before the chamber is reached.
-
-For the Coble-to-Enriques instance of A20 item 2, @prop:coble-enriques-ambient-isometry constructs the isometry in the abstract AEGS marking. @thm:reflected-pair-integral-gluing additionally proves that the actual one-node geometric involutions, specified polarization and effective root match the reflected AEGS labels in the entire integral K3 lattice. The uniform chamber-inclusive comparison is nevertheless false: at the explicit split-fibre member the restriction image of its chamber stabilizer is strictly smaller than the Heegner image (@thm:chamber-subscript-image), not merely a smaller ambient centralizer.
+The direct projective construction gives the tuple of @prop:tuple-of-the-construction. The ambient isometry of @prop:coble-enriques-ambient-isometry compares the Coble-to-Enriques labels in the AEGS marking. For one-node members, @thm:reflected-pair-integral-gluing identifies the geometric involutions, polarization and effective root with the reflected AEGS labels in the integral K3 lattice. At the split-fibre member, however, the restriction image of the chamber stabilizer is strictly smaller than the Heegner image by @thm:chamber-subscript-image.
 
 ::: {.lemma #lem:one-node-picard-rank title="the invariant lattices of a one-node member"}
 Let $b$ be a one-node member of @prop:one-node-family.
@@ -238,13 +229,12 @@ Each involution acts by $+1$ on its invariant lattice and by $-1$ on the orthogo
 Let $\sigma\colon\widehat Y=\Bl_{p_0}Y\to Y$ be the blow-up and $e$ its exceptional curve.
 By part (1) of @lem:face-at-H, $\alpha_b = \widehat\pi_b^*e$, and $H_b = \widehat\pi_b^*\sigma^*\OO_Y(1,1)$, so
 $$2H_b-\alpha_b = \widehat\pi_b^*\bigl(\sigma^*\OO_Y(2,2)-e\bigr) = \widehat\pi_b^*(-K_{\widehat Y}).$$
-The surface $\widehat Y$ is a del Pezzo surface (@def:degree-of-del-pezzo-surface) of degree (@def:graded-object) $7$, so $-K_{\widehat Y}$ is ample, and $\widehat\pi_b$ is finite, so $2H_b-\alpha_b$ is ample.
+The surface $\widehat Y$ is a del Pezzo surface (@def:degree-of-del-pezzo-surface) of degree $7$, so $-K_{\widehat Y}$ is ample, and $\widehat\pi_b$ is finite, so $2H_b-\alpha_b$ is ample.
 The isometry $g$ carries $2H_b-\alpha_b$ to the ample class $2H_{b'}-\alpha_{b'}$, so by the strong Torelli theorem [@BHPV04, Ch. VIII, Thm. 11.1] $g = \varphi^*$ for an isomorphism $\varphi\colon\widehat X_{b'}\to\widehat X_b$.
 The action of the automorphism group (@def:endomorphism-monoid) of a K3 surface on its second cohomology is faithful, so $\varphi$ conjugates $\widehat\iota_{\mathrm{dP},b'}$ to $\widehat\iota_{\mathrm{dP},b}$ and $\widehat\iota_{\Co,b'}$ to $\widehat\iota_{\Co,b}$.
 So $\varphi$ descends to an automorphism of $\widehat X_b/\widehat\iota_{\mathrm{dP},b} = \widehat Y$ that commutes (@def:commutative-diagram) with $\tau$, carries the branch curve of $b'$ to the branch curve of $b$, and preserves $e$ because $g(\alpha_b)=\alpha_{b'}$.
 It therefore descends to an element of $G$ that carries $b'$ to $b$.
 Conversely, an element of $G$ that carries $b'$ to $b$ lifts to an isomorphism $\widehat X_{b'}\to\widehat X_b$ that commutes with both involutions and preserves $H$ and $\alpha$, so $\mathcal P(b) = \mathcal P(b')$.
-This proves (1).
 
 *The image.* The identity component of the centralizer of $\tau$ in $\Aut(Y)$ is the product of the diagonal tori of the two factors $\mathrm{PGL}_2$, which fixes each $\tau$-fixed point.
 So $\dim G = 2$, and by (1) every fibre of $\mathcal P$ has dimension at most $2$.
@@ -252,24 +242,21 @@ By @prop:one-node-connected, $B$ is a nonempty open subset of a projective space
 The target has dimension $\rank T_\Co-2 = 9$, so the closure of the image is a component of the target.
 By Chevalley's theorem the image is constructible, so it contains a nonempty Zariski-open subset of that component.
 By generic smoothness in characteristic $0$, the differential of $\mathcal P$ has rank $9$ on a dense open subset of $B$.
-This proves (2).
 
 *The very general member.* Let $v\in T_\Co$ be nonzero.
-The set $\bD(T_\Co)\cap v^\perp$ has dimension $8$, so by (2) the set of $b\in B$ whose period is orthogonal to a $\Gamma_{\mathrm{lab}}$-translate of $v$ is a proper closed analytic subset (@def:closed-analytic-subset) of the irreducible variety $B$.
+The set $\bD(T_\Co)\cap v^\perp$ is empty if $v^2\ge0$ and has dimension $8$ if $v^2<0$, so by (2) the set of $b\in B$ whose period is orthogonal to a $\Gamma_{\mathrm{lab}}$-translate of $v$ is a proper closed analytic subset (@def:closed-analytic-subset) of the irreducible variety $B$.
 There are countably many $v$, so a very general $b$ lies in none of these subsets, and for such $b$ no nonzero class of $T_{\Co,b}$ is orthogonal to $H^{2,0}(\widehat X_b)$, that is, $T_{\Co,b}\cap\Pic(\widehat X_b) = 0$.
 Let $x\in\Pic(\widehat X_b)$.
 The automorphism $\widehat\iota_{\Co,b}$ preserves $\Pic(\widehat X_b)$, so $x-I_{\Co,b}x$ lies in $T_{\Co,b}\cap\Pic(\widehat X_b) = 0$, and $x\in S_{\Co,b}$.
 With @lem:one-node-picard-rank this gives $\Pic(\widehat X_b) = S_{\Co,b}$.
-This proves (3).
 :::
 
 ::: {.theorem #thm:chamber-clause-fails title="the chamber clause of labeled Coble rigidity fails on the one-node locus"}
 There are one-node members $b_0$ and $b_\star$ of the direct projective construction whose tuples satisfy all five conditions of @sec-labeled-lattice-data, whose labels, degree-$4$ class and root are conjugate (@thm:a21-labels), and for which no isometry $\gamma\in\Orth(\lkt)$ with $\gamma H_{b_0}=H_{b_\star}$ and $\gamma\alpha_{b_0}=\alpha_{b_\star}$ that conjugates the two pairs of involutions carries the chamber of the tuple at $b_0$ to the chamber of the tuple at $b_\star$.
-Hence the chamber clause of @prob:coble-rigidity is false, and that problem with it.
 :::
 
 ::: {.proof}
-*The chamber, in the corpus's definition.*
+*The chamber.*
 By @def:coble-kahler-chamber, the chamber of a member is the component of $\mathcal C_b\setminus\bigcup_{\delta\in\Delta_b}\delta^\perp$ containing the ample cone, inside $\Pic(\widehat X_b)\tensor\RR$, where $\Delta_b$ is the set of effective classes of square $-2$.
 So $\mathfrak c_b$ is open in $\Pic(\widehat X_b)\tensor\RR$ and every facet (@def:facet-maximal-face) of it lies in $\delta^\perp$ for some $\delta\in\Delta_b$, with normal $\pm\delta$: two primitive classes defining the same hyperplane are proportional.
 An isometry $\gamma$ with $\gamma\mathfrak c_{b_0}=\mathfrak c_{b_\star}$ therefore has $\gamma(\Pic(\widehat X_{b_0})\tensor\RR)=\Pic(\widehat X_{b_\star})\tensor\RR$, a chamber being open in its own linear span.
@@ -291,7 +278,7 @@ $$f_\star=8x^4y^4+7x^4y^2+6x^4+5x^3y^3+4x^3y+3x^2y^4+2x^2y^2+3x^2-13xy^3-28xy-10
 Both are $\tau$-invariant, both vanish at $p$ with nondegenerate (@def:polarization) quadratic part, $2x^2+7xy-5y^2$ and $3x^2-28xy+13y^2$, and both branch curves are smooth away from $p$: the Jacobian ideal (@cons:pf-from-jacobian) is $\generators{x,y}$ in the chart at $p$ and the unit ideal in each of the other three charts of $\PP^1\times\PP^1$.
 So both are members of @prop:one-node-family and the tuples attached to them by @prop:tuple-of-the-construction satisfy the five conditions.
 
-For $b_0$ the $y$-discriminant of $f_0$ is $x^2$ times a squarefree polynomial of degree (@def:graded-object) $22$ coprime to $x^2-1$, the $x$-discriminant is $y^2$ times a squarefree polynomial of degree $22$, and the leading $x$-coefficient is the squarefree $5y^4-2y^2+3$.
+For $b_0$ the $y$-discriminant of $f_0$ is $x^2$ times a squarefree polynomial of degree $22$ coprime to $x^2-1$, the $x$-discriminant is $y^2$ times a squarefree polynomial of degree $22$, and the leading $x$-coefficient is the squarefree $5y^4-2y^2+3$.
 A ruling whose fibre is not reduced gives a multiple root of the relevant discriminant, and a simple root of a discriminant which is otherwise squarefree means exactly one double point, that is a nodal fibre; so every ruling of either fibration away from the node's has an irreducible nodal fibre.
 The ruling through $p$ is $F_1=\set{x=0}$, and its strict transform (@def:strict-transform) $\widetilde F_1$ in $\Bl_pY$ satisfies $h_1=[\widetilde F_1]+[e]$; applying $\widehat\pi_b^*$ and using $\widehat\pi_b^*e=D_b$ (@lem:face-at-H, part 1) gives $L_1=\widehat\pi_b^*\widetilde F_1+D_b$, so that fibre is $\widehat\pi_b^*F_1=(L_1-D_b)+D_b$, with $H_b$-degrees $2$ and $0$, and the fibres at $x=\infty$ and at $y=\infty$ are smooth elliptic.
 None of those fibres contributes a component of $H_b$-degree $1$, so $\nu(b_0)=0$.
@@ -302,13 +289,11 @@ On such a fibre a class $aC_++bC_-$ has square $-2(a-b)^2$ and $H_{b_\star}$-deg
 So $\nu(b_\star)=2+2=4$.
 
 Thus $\nu(b_0)=0\ne4=\nu(b_\star)$, and no isometry with the stated properties exists.
-The two members and the two counts are checked by `computations/reports/coble_a21_chamber_fails.py`, whose transcript `computations/reports/coble_a21_chamber_fails-run.txt` prints the Gröbner bases, the two discriminants with the degrees and squarefreeness of their squarefree parts, the restrictions $f_\star(\pm1,y)$, the fibre at infinity and the within-fibre class count on both fibre types.
+The polynomial calculations are recorded in `computations/reports/coble_a21_chamber_fails.py` and `computations/reports/coble_a21_chamber_fails-run.txt`.
 :::
 
-::: {.remark #rmk:the-reading-under-which-the-fourth-bullet-is-a-theorem-and-why-it-is-not-the-one-in-force title="the reading under which the fourth bullet is a theorem, and why it is not the one in force"}
-If the fourth bullet is read as asking only for a chamber of the arrangement cut by the labels' *own* lattice $\generators{e_b,f_b,\alpha_b}$, then the chamber is a function of $H$ and $\alpha$ and is transported by every label-preserving isometry, so the clause holds — and constrains no member beyond what the second and third bullets already say.
-That is not the reading of @def:coble-kahler-chamber, which cuts the chamber by the member's own effective classes and is what "the chamber in which $\alpha$ is effective and $H$ is nef and big" refers to; under it the clause is false, by the theorem above.
-The theorem is therefore a refutation of @prob:coble-rigidity and not a weakening of it: the labels are conjugate, and what fails is the chamber.
+::: {.remark #rmk:the-reading-under-which-the-fourth-bullet-is-a-theorem-and-why-it-is-not-the-one-in-force title="Chambers in the labelled sublattice"}
+The chamber cut out by the root arrangement of the labelled sublattice $\generators{e_b,f_b,\alpha_b}$ is determined by $H$ and $\alpha$ and is transported by every label-preserving isometry. The chamber of @def:coble-kahler-chamber instead uses the effective roots in the full Picard lattice of the member. These chambers need not be conjugate even when the labels are conjugate, by @thm:chamber-clause-fails.
 :::
 
 ::: {.proposition #qst:del-pezzo-saturation-higher-k title="The del Pezzo invariant lattice for several fixed nodes"}
@@ -325,7 +310,7 @@ There are four fixed corners, so $k\le4$. If $B$ were reducible, choose a nonemp
 
 Blow up the $k$ nodes of $Y$. The smooth branch strict transform is anti-bicanonical on the blown-up surface, so its double cover is the minimal K3 resolution $X$. The exceptional curve of each blowup meets the branch in two distinct points; its inverse image $D_i$ is a smooth rational double cover branched at those two points. The deck involution preserves $D_i$ but does not fix it pointwise. Its entire fixed locus is therefore the genus-$(9-k)$ ramification curve. The fixed-locus formula @prop:nikulin-fixed-locus gives $r-a=0$ and $r+a=22-2(9-k)$, hence $r=a=k+2$ and $|\det S_{\mathrm{dP}}|=2^{k+2}$.
 
-The two pullback ruling classes have intersection matrix $U(2)$, each $D_i$ has square $-2$, and they are mutually orthogonal because the $D_i$ are contracted to distinct points of $Y$. All these classes are invariant. Their direct sum has full rank $k+2$ and determinant of absolute value $4\cdot2^k=2^{k+2}$. The square of its index in $S_{\mathrm{dP}}$ is the ratio of the two determinants, namely one. This proves the claimed integral equality, not just an equality of rational eigenspaces. The broader multiple-boundary family and quotient comparisons remain research#675; this saturation statement is a proved input.
+The two pullback ruling classes have intersection matrix $U(2)$, each $D_i$ has square $-2$, and they are mutually orthogonal because the $D_i$ are contracted to distinct points of $Y$. All these classes are invariant. Their direct sum has full rank $k+2$ and determinant of absolute value $4\cdot2^k=2^{k+2}$. The square of its index in $S_{\mathrm{dP}}$ is the ratio of the two determinants, namely one.
 :::
 
 ::: {.proposition #prop:twist-pair-not-construction-pair title="the pair $\{I_\En,I_\Co\}$ is not the pair of a one-node member"}
@@ -352,12 +337,12 @@ The multisets $\{10,1,0,11\}$ and $\{3,8,0,11\}$ differ.
 ::: {.proposition #prop:reflected-pair-conjugacy title="The reflected pair is integrally conjugate, including the effective root"}
 Let $I_{\mathrm{dP}}$ and $I_\En$ be the AEGS involutions [@AEGS25, Def. 2.3, p. 586]. For every one-node member $b$ there is $g\in\Orth(\lkt)$ with
 $$g\,(w_\alpha I_\En)\,g^{-1} = I_{\Co,b},\qquad g\,(w_\alpha I_{\mathrm{dP}})\,g^{-1} = I_{\mathrm{dP},b},\qquad g(H) = H_b,\qquad g(\alpha) = \alpha_b.$$
-The two reflected involutions commute. This is @thm:reflected-pair-integral-gluing, applied in the inverse direction. Its proof uses the actual invariant lattice, its characteristic ramification root, the specified ruling classes and the full graph of the gluing anti-isometry. It is not an assertion of conjugacy with the unreflected AEGS pair (which has different invariant ranks), nor of chamber conjugacy.
+The two reflected involutions commute. This is @thm:reflected-pair-integral-gluing, applied in the inverse direction. The unreflected pair has different invariant ranks by @prop:twist-pair-not-construction-pair, and the chamber comparison fails by @thm:chamber-clause-fails.
 :::
 
 ## The embedded comparison chain {#sec-embedded-chain}
 
-The Heegner strategy uses the chain
+The root $\alpha$ determines the embedded chain
 
 \[
 T_{\Co}
@@ -367,6 +352,4 @@ T_{\Co}
   \embeds L_{K3}.
 \]
 
-The autonomous strategy begins with the leftmost lattice as the anti-invariant lattice of $I_{\Co}$ and must later construct and identify the two larger lattices.
-The comparison theorem must show that the two chains are conjugate as **labeled embedded chains**, not merely termwise isometric.
-For the Coble-to-Enriques pair of chains that comparison is now an object rather than a requirement: @prop:coble-enriques-ambient-isometry exhibits the isometry of $L_{K3}$ and its action on the labels.
+The geometric construction gives $T_\Co$ as the anti-invariant lattice of $I_\Co$. Comparison with the displayed chain requires conjugacy of the labelled embeddings in $L_{K3}$. For the Coble-to-Enriques chains, @prop:coble-enriques-ambient-isometry gives this ambient isometry and its action on the labels.

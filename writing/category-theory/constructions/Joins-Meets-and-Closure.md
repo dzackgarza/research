@@ -42,7 +42,6 @@ A partition of a set $X$ is a family of nonempty, pairwise disjoint subsets whos
 
 A total order on $X$ supplies additional data. An arc connects consecutive elements of a block in its induced order. Arcs $(a,c),(b,d)$ cross when $a<b<c<d$; arcs $(a,d),(b,c)$ nest under the same inequalities. These predicates depend on the chosen total order, whereas refinement does not. Another operation is the closure of a partition under merges of separated blocks $B,C$ with $\max B<\min C$; the closure includes the original partition. This is the operation called `strict_coarsenings` in the [Sage set-partition reference](https://doc.sagemath.org/html/en/reference/combinat/sage/combinat/set_partition.html), not the set of all proper coarsenings.
 
-The original [partition adapter](https://github.com/dzackgarza/lattice-research/blob/67c244a011c24c8870a9d84c7f1210add1457e92/category_specs/sets/subcategories/partitioned.py) recovered the refinement, coarsening and ordered-merge closure sets by delegating to Sage. The corresponding mathematical operations, with the fixed base and any selected order retained, are required by [lean-categories #228](https://github.com/dzackgarza/lean-categories/issues/228).
 
 ## Categories of structured objects
 

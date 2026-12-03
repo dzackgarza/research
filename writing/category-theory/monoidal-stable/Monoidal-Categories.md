@@ -1,7 +1,5 @@
 # Monoidal structure and internal algebraic objects {#sec-monoidal}
 
-A tensor product on a category is chosen structure on it (@def:chosen-structure).
-
 ## Monoidal, braided, and symmetric structures {#sec-monoidal-categories}
 
 ::: {.definition #def:monoidal-category title="Monoidal categories" defines="monoidal category; strict monoidal category"}
@@ -34,14 +32,13 @@ In a monoidal category (@def:monoidal-category), every diagram built from instan
 This is [@Mac98, §VII.2].
 :::
 
-Coherence is what licenses the notation $a_1\tensor\cdots\tensor a_n$ without parentheses.
-A construction that transports data along $\alpha$, $\lambda$, or $\varrho$ names the comparison it uses, in the sense of @sec-canonical-identification.
+By @thm:coherence, write $a_1\tensor\cdots\tensor a_n$ without parentheses.
 
 ::: {.example #ex:cartesian-monoidal title="Cartesian and cocartesian structures"}
 
 A category with finite products is monoidal with $a\tensor b$ a chosen product $a\times b$ and $e$ a terminal object, the three isomorphisms being the unique ones commuting with the projections; this is the *cartesian* monoidal structure.
 Dually, finite coproducts and an initial object give the *cocartesian* structure [@Mac98, §VII.1].
-For a commutative ring $R$, the tensor product and the direct sum give two different monoidal structures on $R\text{-}\mathbf{Mod}$, namely $(R\text{-}\mathbf{Mod},\tensor_R,R)$ and $(R\text{-}\mathbf{Mod},\oplus,0)$, and a statement about "the" monoidal structure names which one it uses.
+For a commutative ring $R$, the tensor product and the direct sum give two different monoidal structures on $R\text{-}\mathbf{Mod}$, namely $(R\text{-}\mathbf{Mod},\tensor_R,R)$ and $(R\text{-}\mathbf{Mod},\oplus,0)$.
 :::
 
 ::: {.definition #def:braided-symmetric title="Braided and symmetric structures" defines="braiding; symmetric monoidal category"}
@@ -72,7 +69,7 @@ $$
 $$
 natural in $a$ and $c$.
 The value $[b,c]$ is the *internal hom*. For a commutative (@def:operation-axioms) ring $R$, $(R\text{-}\mathbf{Mod},\tensor_R,R)$ is closed with $[B,A]=\Hom_R(B,A)$, and $\mathbf{Set}$ and $\mathbf{Cat}$ are closed for their cartesian structures [@Mac98, §VII.7].
-The *dual object* of $a$ in a closed monoidal category is $[a,e]$; that the canonical morphism $a\to[[a,e],e]$ is an isomorphism (@def:isomorphism-of-objects) is a hypothesis on $a$, stated where it is used.
+The *dual object* of $a$ in a closed monoidal category is $[a,e]$. The canonical morphism $a\to[[a,e],e]$ need not be an isomorphism (@def:isomorphism-of-objects).
 :::
 
 ::: {.definition #def:dualizable-object title="Dualizable objects" defines="dualizable; coevaluation; evaluation"}
@@ -176,7 +173,7 @@ $$
 \qquad\text{and}\qquad
 \mu\circ(\zeta\times 1)\circ\delta=\eta\circ{!}_c,
 $$
-where $\delta\colon c\to c\times c$ is the diagonal (@def:polarization-functors) and $!_c\colon c\to 1$ [@Mac98, §III.6].
+where $\delta\colon c\to c\times c$ is the diagonal (@def:diagonal-morphism) and $!_c\colon c\to 1$ [@Mac98, §III.6].
 :::
 
 ::: {.remark #rmk:group-objects-of-set-top-man title="Classical, topological and Lie groups"}

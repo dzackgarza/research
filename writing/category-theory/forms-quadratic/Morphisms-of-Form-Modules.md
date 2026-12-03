@@ -28,7 +28,6 @@ so $b_M^{\sharp}(x)=0$ and $\ker f\iscontainedin\ker b_M^{\sharp}$.
 By @def:polarization, nondegeneracy of $b_M$ is the vanishing of $\ker b_M^{\sharp}$, so a nondegenerate source has $\ker f=0$.
 
 The restriction to nondegenerate sources is necessary, and a lattice of @def:lattice need not be one: on $(\bZ,0)$, the lattice with zero form, the zero map to itself satisfies $0^{*}0=0$ and is a morphism, and it is not injective.
-The lattice category of @def:lattice is $\mathbf{Lat}_R$, with $\mathbf{Lat}_R^{\mathrm{nd}}$ the full subcategory cut out by nondegeneracy, which is where the assertion applies.
 A morphism of $\mathbf{Lat}_R^{\mathrm{nd}}$ is monic in it because its underlying map is injective and the forgetful functor to $R\text{-}\mathbf{Mod}$ is faithful.
 :::
 
@@ -167,7 +166,6 @@ An abelian category is additive by @def:abelian-category, so neither category is
 
 ## Hypotheses of the homological constructions {#sec-additive-hypotheses}
 
-The constructions of @sec-stable-duality each state a hypothesis on their base category.
 A chain complex is a family $C_n$ with $d_{n-1}d_n=0$, an equation naming the zero morphism; the category $\mathbf{Ch}(\mca)$ and its homology functors are built for $\mca$ additive (@def:preadditive).
 Normalization is an intersection of kernels and the Dold–Kan correspondence is stated for $\mca$ abelian (@thm:dold-kan).
 The bar resolution is the augmented simplicial object of the comonad of an adjunction, in a module category, and it computes the derived functors of an additive functor out of that category (@def:comonad-resolution).

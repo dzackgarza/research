@@ -186,22 +186,19 @@ $$
 G_M\definedas[b_M]_{B_M},\qquad G_N\definedas[b_N]_{B_N},\qquad
 A\definedas[f]_{B_N\leftarrow B_M}.
 $$
-If $b_M$ is perfect (@def:polarization), then $[f^*]_{B_M\leftarrow B_N}=G_M^{-1}A^{\mathsf T}G_N$.
-When $M=N$, $B_M=B_N=B$, and $f\in\operatorname{End}_{R\text{-}\mathbf{Mod}}(M)$, one has $f\in O(M)$ exactly when $A^{\mathsf T}G_MA=G_M$; in that case $A^{-1}=G_M^{-1}A^{\mathsf T}G_M$.
+If $b_M$ is perfect (@def:polarization), then $[f^*]_{B_M\leftarrow B_N}=(G_M^{\mathsf T})^{-1}A^{\mathsf T}G_N^{\mathsf T}$. For symmetric forms this is $G_M^{-1}A^{\mathsf T}G_N$.
+When $M=N$, $B_M=B_N=B$, and $f\in\operatorname{End}_{R\text{-}\mathbf{Mod}}(M)$, one has $f\in O(M)$ exactly when $A\in\GL_n(R)$ and $A^{\mathsf T}G_MA=G_M$. If $b_M$ is perfect, the matrix equation alone implies invertibility, with $A^{-1}=G_M^{-1}A^{\mathsf T}G_M$.
 :::
 
 ::: {.proof}
 
-Let $x\in M$ have coordinate column $u$ and $f(x)$ have column $Au$.
-The adjoint of @def:adjoint-morphism is characterized by $b_N(fx,y)=b_M(x,f^{*}y)$, so writing $v$ for the column of $y$ and $B$ for the matrix of $f^{*}$,
+Let $x\in M$ and $y\in N$ have coordinate columns $u,v$, and let $B$ be the matrix of $f^*$. By @def:polarization, $b_M^\sharp(x)=b_M(x,-)$, so its matrix in the dual basis is $G_M^{\mathsf T}$. The square in @def:adjoint-morphism is therefore
 $$
-(Au)^{\mathsf T}G_Nv=u^{\mathsf T}G_M(Bv)\quad\text{for all }u,v,
+G_M^{\mathsf T}B=A^{\mathsf T}G_N^{\mathsf T}.
 $$
-since $G_M,G_N$ are symmetric and so the pairing is their transpose taken either way.
-As $u,v$ range over the standard columns this gives $A^{\mathsf T}G_N=G_MB$, and $G_M$ is invertible because $b_M$ is perfect and $M$ is free, so $B=G_M^{-1}A^{\mathsf T}G_N$.
+Equivalently, $b_M(f^*y,x)=b_N(y,fx)$. Perfectness makes $G_M^{\mathsf T}$ invertible and gives the stated formula.
 
-For the isometry criterion: $f\in O(M)$ means $f^{*}=f^{-1}$, which in coordinates is $G_M^{-1}A^{\mathsf T}G_M=A^{-1}$, equivalent to $A^{\mathsf T}G_MA=G_M$ after multiplying by $G_M$ on the left.
-The displayed inverse is the same identity solved for $A^{-1}$.
+An invertible $f$ preserves the form exactly when $(Au)^{\mathsf T}G_M(Av)=u^{\mathsf T}G_Mv$ for all $u,v$, which is $A^{\mathsf T}G_MA=G_M$. If $G_M$ is invertible, this equation gives $(G_M^{-1}A^{\mathsf T}G_M)A=I$. Taking determinants shows that $\det A$ is a unit, so $A$ is invertible and its inverse is the displayed left inverse.
 :::
 
 ::: {.definition #def:similarity title="Similarity morphisms" defines="$\operatorname{Sim}_\lambda(M,N)$; similarity morphism of multiplier $\lambda$"}
@@ -219,7 +216,7 @@ If $M$ and $N$ have equal rank $n$, then $\det(A)^2\det(G_N)=\lambda^n\det(G_M)$
 
 ::: {.proposition #prop:embedding-index title="The index of an embedding"}
 
-Let $f\colon L\to M$ be a morphism of $\mathbf{Lat}_{\bZ}$ between lattices of the same rank $n$.
+Let $f\colon L\to M$ be a morphism of $\mathbf{Lat}_{\bZ}$ with injective underlying module map, between lattices of the same rank $n$.
 Then its cokernel (@def:kernel-cokernel) sequence
 $$
 0\too L\xrightarrow{f}M\too Q_f\too0
@@ -233,13 +230,13 @@ Index $1$ holds exactly for the isometries.
 
 ::: {.proof}
 
-$Q_f$ is finitely generated because $L$ is, and torsion because $f$ is injective (@def:injective-map) with $L,M$ of equal rank, so $\rank Q_f=0$ over the domain $\bZ$.
+$Q_f$ is finitely generated because $M$ is, and torsion because $f$ is injective (@def:injective-map) with $L,M$ of equal rank, so $\rank Q_f=0$ over the domain $\bZ$.
 
-For the matrix identity, apply the adjoint formula of @prop:adjoint-matrix: the identity $G_L=A^{\mathsf T}G_MA$ is the coordinate statement of $f^{*}b_M=b_L$, the condition for $f$ to be a morphism of $\mathbf{Lat}_\bZ$.
+The identity $G_L=A^{\mathsf T}G_MA$ is the coordinate form of $b_M(fx,fy)=b_L(x,y)$, the condition for $f$ to be a morphism of $\mathbf{Lat}_\bZ$.
 Then $\det G_L=\det(A)^{2}\det G_M$, and by @def:determinant-class $\det b_L$ and $\det b_M$ are the classes of these determinants up to squares of units, so $\det(b_L)=\det(b_M)[M:f(L)]^{2}$ once $\abs{\det A}=[M:f(L)]$ is known.
 That last equality is the index formula for a map of free (@def:free-module) $\bZ$-modules of equal rank: $Q_f\cong\bZ^{n}/A\bZ^{n}$, of order $\abs{\det A}$.
 
-Index $1$ is $\abs{\det A}=1$, that is $A\in\GL_n(\bZ)$, that is $A$ invertible over $\bZ$; and $G_L=A^{\mathsf T}G_MA$ with $A$ invertible is exactly $f\in O(L)$ by @prop:adjoint-matrix.
+Index $1$ is $\abs{\det A}=1$, that is $A\in\GL_n(\bZ)$, that is $A$ invertible over $\bZ$; and $G_L=A^{\mathsf T}G_MA$ with $A$ invertible is exactly the condition that $f$ be an isometry $L\to M$.
 :::
 
 ## Matrix realizations
@@ -264,10 +261,9 @@ $$
 ::: {.proof}
 
 Conjugation by the coordinate isomorphism is an isomorphism of groups (@def:group), and it carries $f$ to a matrix $A$; $f$ preserves $b_L$ exactly when $A^{\mathsf T}G_LA=G_L$ by @prop:adjoint-matrix, and $f$ invertible exactly when $A\in\GL_n(R)$.
-The determinant of $G_L$ is a unit, since $L$ is nondegenerate (@def:polarization) and free, so the condition forces $\det(A)^{2}=1$, and $A$ is invertible.
 Changing the basis replaces $G_L$ by $P^{\mathsf T}G_LP$ for $P$ the change-of-basis matrix, by @prop:gram-congruence, so the subgroup is carried to a conjugate one.
 
-For the endomorphism ring, $\Hom_\bZ(\bZ/d_j\bZ,\bZ/d_i\bZ)\cong\bZ/d_i\bZ$ with the morphism determined by the image of $1$, which must be killed by $d_j$; that is the condition $d_j a_{ij}=0$ in $\bZ/d_i\bZ$, and composition is matrix multiplication under it.
+For the endomorphism ring, $\Hom_\bZ(\bZ/d_j\bZ,\bZ/d_i\bZ)\cong\{a\in\bZ/d_i\bZ:d_ja=0\}$ with the morphism determined by the image of $1$, which must be killed by $d_j$; that is the condition $d_j a_{ij}=0$ in $\bZ/d_i\bZ$, and composition is matrix multiplication under it.
 The automorphisms of a finite module are the units of its endomorphism ring, and for a product of copies of one $\bZ/d\bZ$ the endomorphism ring is $M_n(\bZ/d\bZ)$, whose units are by definition $\GL_n(\bZ/d\bZ)$.
 :::
 
@@ -302,7 +298,7 @@ An isometry $g$ preserves the radical: if $x\in\radic(M)$ then $b(gx,y)=b(x,g^{-
 In the decomposition its matrix is therefore block upper triangular with entries $a=g|_{\radic(M)}$, $d$ the induced map on $M^{\mathrm{nd}}$ and $\varphi$ the remaining block, and $a$ is invertible because $g$ is.
 
 Conversely a block $\begin{pmatrix}a&\varphi\\0&d\end{pmatrix}$ with $a,d$ invertible preserves the form: on a pair of vectors in $\radic(M)\perp M^{\mathrm{nd}}$ the cross terms vanish and the radical component is isotropic (@def:orthogonal-complement), so only $d$ is tested, and $d\in\Orth(M^{\mathrm{nd}})$ is the hypothesis.
-The multiplication law of block upper triangular matrices is $(\varphi,a,d)(\varphi',a',d')=(\varphi a'+d\varphi',\,aa',\,dd')$, which exhibits the semidirect product with the normal subgroup of those with $a=\id$ and $d=\id$, isomorphic to $\Hom_R(M^{\mathrm{nd}},\radic(M))$ additively.
+The multiplication law of block upper triangular matrices is $(\varphi,a,d)(\varphi',a',d')=(a\varphi'+\varphi d',\,aa',\,dd')$, which exhibits the semidirect product with the normal subgroup of those with $a=\id$ and $d=\id$, isomorphic to $\Hom_R(M^{\mathrm{nd}},\radic(M))$ additively.
 
 Fixing $\radic(M)$ pointwise is $a=\id$, and fixing it also as a set is what the block form already encodes; so the subgroup in question is the inverse image stated, which is $\Hom(M^{\mathrm{nd}},\radic(M))\rtimes\Orth(M^{\mathrm{nd}})$.
 :::
@@ -312,7 +308,6 @@ Fixing $\radic(M)$ pointwise is $a=\id$, and fixing it also as a set is what the
 ::: {.definition #def:index title="Index of a subgroup" defines="index; $[G:H]$"}
 For a subgroup $H\le G$, the *index* $[G:H]$ is the cardinality of the set of left cosets $G/H$.
 If $G$ is finite, $[G:H]=\cardinality{G}/\cardinality{H}$.
-In an abelian category (@def:abelian-category), the analogous cardinality of a cokernel (@def:kernel-cokernel) is used only after the relevant monomorphism and finiteness hypotheses have been stated.
 :::
 
 ## The genus

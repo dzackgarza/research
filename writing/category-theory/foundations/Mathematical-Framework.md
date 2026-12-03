@@ -41,7 +41,6 @@ for every $x\in X$.
 A monoid homomorphism preserves both $\mu$ and $e$.
 
 The functor $\mathbf{Mon}\to\mathbf{Semigrp}$ is faithful and is not full: a semigroup homomorphism between monoids need not preserve the unit.
-Thus the unit is a chosen datum, while the unit laws are conditions on the pointed semigroup.
 :::
 
 ::: {.definition #def:group title="Classical groups" defines="classical group; group"}
@@ -82,7 +81,6 @@ $$
 \too\mathbf{Set}.
 $$
 The additive and multiplicative functors from rings are distinct.
-Comparisons or factorizations involving them use the named functor, as specified in @sec-distinguished-functors.
 :::
 
 Combining two categories of structures over the same underlying category uses the pseudo-pullback of their forgetful functors.

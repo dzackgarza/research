@@ -58,7 +58,7 @@ $$
 \begin{pmatrix}1&1\\0&1\end{pmatrix},
 \qquad S=\ZZ e_1.
 $$
-Both $L$ and $S$ are unimodular. Here $r_{\mathrm L}(a,b)=a$ and $r_{\mathrm R}(a,b)=a+b$, so the two complements are $\ZZ e_2$ and $\ZZ(e_2-e_1)$. Since $\beta_L(e_1,e_2)=1$, the module splitting by the left complement is not orthogonal. This is the obstruction to the formerly unrestricted splitting assertion; the symmetric conclusion is the case proved above.
+Both $L$ and $S$ are unimodular. Here $r_{\mathrm L}(a,b)=a$ and $r_{\mathrm R}(a,b)=a+b$, so the two complements are $\ZZ e_2$ and $\ZZ(e_2-e_1)$. Since $\beta_L(e_1,e_2)=1$, the module splitting by the left complement is not orthogonal.
 :::
 
 ::: {.lemma #lem:unimodular-divisibility title="Divisibility of isotropic vectors in unimodular lattices"}
@@ -73,7 +73,7 @@ In particular $\divisibility_L(v) = 1$ for every primitive vector $v\in L$.
 The isomorphism $\beta_L^\sharp:L\simeq L^\vee$ sends the primitive vector $v$ to a primitive integral functional. In a $\ZZ$-basis, primitivity of a functional means that its coefficients have greatest common divisor one, equivalently that its image is $\ZZ$. Therefore some $w\in L$ satisfies $\beta_L(v,w)=1$, and $\beta_L(v,L)=\ZZ$. This argument uses no symmetry and does not require $v$ to be isotropic.
 :::
 
-The remaining results of this chapter concern symmetric integral lattices. The nonsymmetric splitting criterion and its counterexample are stated above.
+Assume henceforth that the integral lattices have symmetric pairing.
 
 ::: {.corollary #cor:hyperbolic-splitting title="Hyperbolic splitting of unimodular lattices"}
 
@@ -300,7 +300,7 @@ The form of $B$ is odd because an even unimodular integral lattice has even rank
 
 For an arbitrary primitive isotropic $v$, choose $w$ with $(v,w)=1$ using unimodularity. If $w^2$ is odd, there is an element $z\in v^\perp$ of odd square: otherwise, writing every $x\in B$ as $(v,x)w+z_x$ with $z_x\in v^\perp$ gives $x^2\equiv (v,x)\pmod 2$ and makes $v$ characteristic. Replace $w$ by $w+z$ in this case, so in either case $w$ has even square and $(v,w)=1$. Then $f=w-(w^2/2)v$ satisfies $f^2=0$, $(v,f)=1$. The span $\ZZ v+\ZZ f$ is unimodular, hence splits off orthogonally. Its complement is unimodular of signature $(p-1,q-1)$, of odd rank, hence odd and indefinite. Again the indefinite unimodular classification identifies the complement with $\latI_{p-1,q-1}$. For two primitive isotropic vectors choose these splittings; mapping the marked hyperbolic bases and any isometry between the two complements gives an integral isometry carrying the first vector to the second.
 
-Scaling the form by $d$ does not change its integral orthogonal group, primitive vectors, or isotropic vectors, so the result follows for $L$. This argument does not classify characteristic isotropic vectors in even rank, or definite complements when one signature index is one. It proves the ambient orbit assertion independently of any discriminant-image or stabilizer-image computation.
+Scaling the form by $d$ does not change its integral orthogonal group, primitive vectors, or isotropic vectors, so the result follows for $L$.
 
 :::
 
