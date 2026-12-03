@@ -8,15 +8,15 @@ For $S$ a Coble surface of *K3 type*, one can write $\abs{-2K_S}=\{C\}$ where $C
 | $n$ | $\abs{\Sigma}$ | $K_{\mathrm{V}}^{2}$ | $(r, a, \delta)$ | $S$ | $T=S^{\perp}$ |
 |---:|---:|---:|:---:|:---|:---|
 | 1 | 10 | -1 | $(11,11,1)$ | $\mathrm{A}_{1} \oplus \mathrm{II}_{1,9}(2)$ | $\mathrm{I}_{2,9}(2)$ |
-| 2 | 11 | -2 | $(12,10,1)$ | $\mathrm{A}_{1}^{\oplus 2} \oplus \mathrm{II}_{1,1} \oplus \mathrm{E}_{8}(2)$ | $\mathrm{I}_{2,8}(2)$ |
-| 3 | 12 | -3 | $(13,9,1)$ | $\mathrm{A}_{1}^{\oplus 7} \oplus \mathrm{II}_{1,1} \oplus \mathrm{D}_{4}$ | $\mathrm{I}_{2,7}(2)$ |
-| 4 | 13 | -4 | $(14,8,1)$ | $\mathrm{A}_{1}^{\oplus 5} \oplus \mathrm{II}_{1,1}(2) \oplus \mathrm{E}_{7}$ | $\mathrm{I}_{2,6}(2)$ |
-| 5 | 14 | -5 | $(15,7,1)$ | $\mathrm{A}_{1}^{\oplus 5} \oplus \mathrm{II}_{1,1}(2) \oplus \mathrm{E}_{8}$ | $\mathrm{I}_{2,5}(2)$ |
+| 2 | 11 | -2 | $(12,10,1)$ | $\mathrm{A}_{1}^{\oplus 2} \oplus \mathrm{E}_{8}(2) \oplus \mathrm{II}_{1,1}$ | $\mathrm{I}_{2,8}(2)$ |
+| 3 | 12 | -3 | $(13,9,1)$ | $\mathrm{A}_{1}^{\oplus 7} \oplus \mathrm{D}_{4} \oplus \mathrm{II}_{1,1}$ | $\mathrm{I}_{2,7}(2)$ |
+| 4 | 13 | -4 | $(14,8,1)$ | $\mathrm{A}_{1}^{\oplus 5} \oplus \mathrm{E}_{7} \oplus \mathrm{II}_{1,1}(2)$ | $\mathrm{I}_{2,6}(2)$ |
+| 5 | 14 | -5 | $(15,7,1)$ | $\mathrm{A}_{1}^{\oplus 5} \oplus \mathrm{E}_{8} \oplus \mathrm{II}_{1,1}(2)$ | $\mathrm{I}_{2,5}(2)$ |
 | 6 | 15 | -6 | $(16,6,1)$ | $\mathrm{A}_{1}^{\oplus 6} \oplus \mathrm{II}_{1,9}$ | $\mathrm{I}_{2,4}(2)$ |
-| 7 | 16 | -7 | $(17,5,1)$ | $\mathrm{A}_{1} \oplus \mathrm{II}_{1,1}(2) \oplus \mathrm{E}_{7}^{\oplus 2}$ | $\mathrm{I}_{2,3}(2)$ |
-| 8 | 17 | -8 | $(18,4,0)$ | $\mathrm{II}_{1,1}(2) \oplus \mathrm{D}_{8} \oplus \mathrm{E}_{8}$ | $\mathrm{II}_{1,1}(2)^{\oplus 2}$ |
-| 8 | 17 | -8 | $(18,4,1)$ | $\mathrm{A}_{1} \oplus \mathrm{II}_{1,1}(2) \oplus \mathrm{E}_{7} \oplus \mathrm{E}_{8}$ | $\mathrm{I}_{2,2}(2)$ |
-| 9 | 18 | -9 | $(19,3,1)$ | $\mathrm{A}_{1} \oplus \mathrm{II}_{1,1}(2) \oplus \mathrm{E}_{8}^{\oplus 2}$ | $\mathrm{I}_{2,1}(2)$ |
+| 7 | 16 | -7 | $(17,5,1)$ | $\mathrm{A}_{1} \oplus \mathrm{E}_{7}^{\oplus 2} \oplus \mathrm{II}_{1,1}(2)$ | $\mathrm{I}_{2,3}(2)$ |
+| 8 | 17 | -8 | $(18,4,0)$ | $\mathrm{D}_{8} \oplus \mathrm{E}_{8} \oplus \mathrm{II}_{1,1}(2)$ | $\mathrm{II}_{1,1}(2)^{\oplus 2}$ |
+| 8 | 17 | -8 | $(18,4,1)$ | $\mathrm{A}_{1} \oplus \mathrm{E}_{7} \oplus \mathrm{E}_{8} \oplus \mathrm{II}_{1,1}(2)$ | $\mathrm{I}_{2,2}(2)$ |
+| 9 | 18 | -9 | $(19,3,1)$ | $\mathrm{A}_{1} \oplus \mathrm{E}_{8}^{\oplus 2} \oplus \mathrm{II}_{1,1}(2)$ | $\mathrm{I}_{2,1}(2)$ |
 | 10 | 19 | -10 | $(20,2,1)$ | $\mathrm{A}_{1}^{\oplus 2} \oplus \mathrm{II}_{1,17}$ | $\langle 2\rangle^{\oplus 2}$ |
 
 : Eleven irreducible families of K3 surfaces corresponding to Coble surfaces with $1\leq n\leq 10$ boundary components, with two components for $n=8$. Here $S$ is the algebraic lattice and $T$ is the transcendental lattice. {#fig:coble-boundary-components-table}
