@@ -20,23 +20,58 @@ So the orbit (@def:group-orbit) sums of the simple roots of $X_N$ are the simple
 This is [@Kac90, Prop. 7.9(b), (e), (f)].
 :::
 
-## Folded roots and folded root systems
+## Orbit sums, root systems, and fixed-lattice reflections
 
-::: {.definition #def:folded-root title="Folded root systems" defines="$[\alpha_i]$; folded root; folded root system; $\beta_{[\alpha_i]}$; $\Phi^G$"}
+::: {.definition #def:folded-root title="Orbit sums in the fixed lattice" defines="$[\alpha]$; orbit-sum vector; $\beta_{[\alpha]}$; $\Phi_{\mathrm{sum}}^G$"}
 
-Let $L$ be a lattice containing a root system $\Phi$ (@def:root-system-base) and $G \subset \Orth(L)$ a finite group (@def:group) preserving $\Phi$.
-Given a simple root $\alpha_i \in \Phi$, let $[\alpha_i] \subset \Phi$ denote its $G$-orbit.
-
-The associated *folded root* and *folded root system* are defined by
+Let $L$ be a nondegenerate integral lattice, let $\Phi\subset L$ be a specified $G$-stable set of roots, and let $G\subset\Orth(L)$ be finite. For a distinct-element orbit $O=[\alpha]\subset\Phi$, set
 $$
-\beta_{[\alpha_i]} \definedas \Sum_{\alpha_j \in [\alpha_i]} \alpha_j \in L^G,
-\qquad
-\Phi^G \definedas \theset{ \beta_{[\alpha_i]} \in L^G \mid [\alpha_i] \in \Phi/G }
-.
+\beta_O=\sum_{\alpha'\in O}\alpha'\in L^G,\qquad
+\Phi_{\mathrm{sum}}^G=\{\beta_O:O\in\Phi/G\}.
 $$
+These are orbit-sum vectors. For an involution $I$, the sum is $\alpha$ when $I\alpha=\alpha$ and $\alpha+I\alpha$ otherwise.
 
-Each folded root corresponds to a folded node in the Dynkin diagram.
-For an involution $I$, the orbit (@def:group-orbit) $[\alpha_i]$ is $\theset{\alpha_i}$ or $\theset{\alpha_i, I(\alpha_i)}$, so $\beta_{[\alpha_i]} = \alpha_i$ if $I(\alpha_i) = \alpha_i$ and $\beta_{[\alpha_i]} = \alpha_i + I(\alpha_i)$ otherwise.
+For a nonzero negative orbit sum, let $r_O$ be the primitive vector of $L^G$ on the ray $\mathbb R_{>0}\beta_O$. Reflection in this vector preserves the integral lattice precisely when
+$$
+s_{r_O}(x)=x-\frac{2(x,r_O)}{(r_O,r_O)}r_O
+$$
+preserves $L^G$. This integrality condition, its membership in a specified target arithmetic group, and any additional norm/divisibility convention must be checked. The orbit sum, its average $|O|^{-1}\beta_O$, and its primitive representative have the same nonzero perpendicular hyperplane but need not have the same integral normalization.
+
+For a diagram folding, specify a simple system $\Pi\subset\Phi$ and require $G\Pi=\Pi$; the candidate simple vectors are indexed by $\Pi/G$, not by all of $\Phi/G$. A folded root system means a root system established from those candidates by an applicable theorem. It is not defined to be the full root system, the norm-$-2$ vectors, or all integral-reflection roots of $L^G$.
+:::
+
+For the finite simply-laced examples below, the diagram action preserves the specified simple system and the simple roots in each orbit are pairwise orthogonal. These are the admissible folding hypotheses of Stembridge, *Folding by Automorphisms*, condition (1) and Claims 1, 3–4, pp. 1–3 ([author's text](https://dept.math.lsa.umich.edu/~jrs/papers/folding.pdf)); @prop:classical-foldings gives the associated root/coroot convention. The hyperbolic problem requires its own chamber and arithmetic-group comparison.
+
+::: {.example #ex:orbit-sums-need-root-hypotheses title="A root-set involution need not give integral folded reflections"}
+
+In $A_3=\{x\in\mathbb Z^4:\sum x_i=0\}$ with the negative Euclidean pairing, let $I$ exchange coordinates $1,2$. It preserves the root set, but not the usual simple system. The orbit sum of $e_2-e_3$ is $u=e_1+e_2-2e_3$, while $v=e_3-e_4$ is fixed. Thus $u^2=-6$, $v^2=-2$, $(u,v)=2$, and
+$$
+s_u(v)=v+\frac23u\notin A_3^I.
+$$
+The nonzero orbit sums therefore do not form an integral root system under the hypotheses of a root-set action alone. Also, the involution $-\id$ of $A_1$ has zero as its only root-orbit sum.
+:::
+
+::: {.definition #def:fixed-lattice-chamber-groups title="The groups in a chamber-folding comparison"}
+
+Let $L$ be an even hyperbolic lattice with a chosen positive cone, $W\leq\Orth^+(L)$ a reflection group with chamber $C$ and specified primitive inward wall normals $\Pi$, and $\sigma\in\Orth(L)$ an involution. Put $M=L^\sigma$ and assume its real fixed subspace meets the positive cone. There are distinct objects:
+
+1. The restricted wall arrangement consists of the proper hyperplanes $\alpha^\perp\cap M_\mathbb R$ for ambient mirrors under consideration. Its facet normals are projections of ambient roots, with duplicate hyperplanes removed.
+2. If $\sigma C=C$, conjugation preserves the Coxeter generators of $W$. Its fixed subgroup is $C_W(\sigma)=\{w\in W:w\sigma=\sigma w\}$, with restriction image in $\Orth(M)$ and restriction kernel recorded separately.
+3. Given those primitive facet normals whose reflections preserve $M$, their reflections generate a subgroup $W_{\mathrm{fold}}\leq\Orth^+(M)$.
+4. For an independently specified arithmetic group $G_M\leq\Orth^+(M)$, put $W(G_M)=\langle s_r:s_r\in G_M,\ r\in M\text{ primitive},\ r^2<0\rangle$. The full integral-root reflection group is the special case $G_M=\Orth^+(M)$.
+
+None of the equalities between these groups is part of the definition.
+:::
+
+::: {.question #qst:fixed-lattice-chamber-comparison title="When does a folded chamber give the arithmetic fixed-lattice chamber?"}
+
+Determine and prove the exact hypotheses under which $C\cap M_\mathbb R$ is a fundamental chamber for $W_{\mathrm{fold}}$, identify the restriction of $C_W(\sigma)$ and its kernel, and prove the criterion for equality with the independently specified $W(G_M)$. Include nonorthogonal simple-root orbits, primitive integral normalization and any redundant restricted walls. The root converse must account for every mirror of $W(G_M)$; a negative orbit sum alone does not supply it.
+
+For a chamber-preserving diagram action, Geck–Iancu, *Coxeter groups and automorphisms*, Theorem 1 ([arXiv:1412.5428](https://arxiv.org/abs/1412.5428)), supplies the abstract Coxeter fixed subgroup: its generators are longest elements of the finite orbit-parabolic subgroups. Determine their actual geometric restriction and integral reflection roots before comparing with $W(G_M)$.
+
+Treat separately an involution which does not preserve the chosen chamber, including the reflection-composed involutions at Enriques cusps $3,5$ in [@AEGS25, Lemma 3.10, pp. 594–595]. In that case the diagram fixed-subgroup theorem is not a substitute for the restricted-mirror argument and full-lattice extension in [@AEGS25, Lemmas 3.4, 3.8 and 3.11]. Recover all five published Enriques cases and establish the new Coble root converse, chamber equality and labelled lifts in @prob:C1–@prob:C5.
+
+This is the general theorem of research#784 and the mechanism of research#742/#729; lean-categories#116 and sage-extensions#255 are its formal and computational consumers. The proved Enriques specimen lean-categories#244 does not settle the general theorem or its Coble specialization.
 :::
 
 ## Examples

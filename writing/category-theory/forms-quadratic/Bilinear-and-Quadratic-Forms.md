@@ -1,5 +1,7 @@
 # Bilinear and quadratic forms {#sec-form-theory}
 
+The precise source hypotheses and the proved replacements used here are compared in @sec-cited-input-comparison-mechanisms.
+
 Fix a commutative ring $R$ and an $R$-module $W$, the *value module* of the forms below.
 
 ::: {.definition #def:form-presheaves title="Bilinear and quadratic form presheaves" defines="$T_R(M)_2$; $\Bil_{R,W}$; $\Gamma_R^2(M)$; $\operatorname{Quad}_{R,W}$"}
@@ -79,6 +81,24 @@ Define $\mathbf{QuadMod}_R$ and $p_{\mathrm{Quad}}$ analogously using $\Gamma_R^
 
 The category-of-elements presentations of $\mathcal B_{R,W}$ and $\mcq_{R,W}$ are the fixed-value fibres of these projections, not additional form categories.
 Kernel (@def:kernel-cokernel), cokernel (@def:kernel-cokernel), image, and exact-sequence notation below is always taken in the explicitly named form category.
+:::
+
+::: {.proposition #prop:bilmod-cokernels title="Cokernels in the variable-value form category"}
+The category $\mathbf{BilMod}_R$ has zero object $(0,0,0)$. For a morphism
+$(f,u):(M,W,b)\to(N,V,c)$, put
+\[
+J=\operatorname{im}u+
+ \langle c(f(M),N),\,c(N,f(M))\rangle_R\subseteq V.
+\]
+Its cokernel is $(N/f(M),V/J,\bar c)$ with the quotient maps. Its kernel is
+$(\ker f,\ker u,b|_{\ker f})$. These constructions do not make this category abelian: $\mathbf{BilMod}_{\mathbb Z}$ is not additive.
+:::
+
+::: {.proof}
+Bilinearity makes the form descend to $V/J$ in both arguments. If a form morphism $(g,v)$ kills $(f,u)$, then $g f=0$ and $v u=0$, and
+$v c(fm,n)=c'(gfm,gn)=0$, with the analogous equality in the other argument. Thus both components factor uniquely through the displayed quotients, and the factored maps still preserve the form. This is the cokernel universal property. The kernel follows because $u b(x,y)=c(fx,fy)=0$ on $\ker f$; every morphism killed by $(f,u)$ factors through both module kernels.
+
+For nonadditivity, let $A=(\mathbb Z,0,0)$ and $P=(\mathbb Z^2,0,0)$. Maps from any object to $A$ are arbitrary maps of its module to $\mathbb Z$, so $P=A\times A$. Let $H=(\mathbb Z^2,\mathbb Z,c)$, with $c(x,y)=x_1y_2+x_2y_1$. The two coordinate inclusions $A\to H$ are form morphisms, but no map $P\to H$ restricts to both: its module map would be identity and its value map zero, contradicting $c(e_1,e_2)=1$. The product with its canonical inclusions is therefore not a biproduct. In particular the cokernel of $A\to H$, $1\mapsto e_1$, has value module zero, not $\mathbb Z$. Componentwise quotients are valid only when the mixed pairings already lie in $\operatorname{im}u$.
 :::
 
 ::: {.notation #not:form-diagonal title="Diagonal and switch of a bilinear form" defines="$U$; $\Delta_M$; $q_b$; $\tau$"}

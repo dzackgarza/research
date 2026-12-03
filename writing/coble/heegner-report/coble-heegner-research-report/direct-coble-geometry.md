@@ -109,6 +109,9 @@ Thus the expected moduli dimension is $12-1-2=9$.
 The finite symmetry group permutes the four fixed points.
 
 ::: {.problem #prob:projective-coverage title="Which degree-two Coble data admit the direct invariant $(4,4)$ presentation?"}
+
+Research: [research#665](https://github.com/dzackgarza/research/issues/665).
+
 Given a generic degree-two Coble pair, how can one reconstruct the quadric, its involution $\tau$, and the branch curve from the pair? Do the resulting presentations, with isomorphisms in the full centralizer of $\tau$, give an equivalence from the quotient of the open nodal invariant $(4,4)$ locus to the direct moduli stack? The direct one-node construction misses every root divisor of $T_\Co$ (@thm:direct-period-misses-root-walls). Which points of the classical polarized period image $D_{\mathrm{cl}}/H$ of @lem:d2-degree-two-base admit this presentation?
 :::
 

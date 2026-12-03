@@ -1,5 +1,7 @@
 # Publication review, direction 3: weighted stable completion and section rings
 
+**Historical review superseded on the central quotient and stable-image purity/genus assertions.** The initial positive conclusions below were withdrawn in the [central quotient and stable-image gap report](9-stable-quotient-gap.md), including §3. They establish neither absence of extra central ramification nor purity and genus zero of the stable image. The correcting report distinguishes the proved adapted-model and cycle statements from the exact remaining stable-scheme question. The marked arc itself remains subject to the [period](5-period-review-corrected.md) and [generic lifting](7-lifting-gap.md) gaps.
+
 ## Verdict and scope
 
 **No gap found in the assigned portion.** More precisely, conditional on the arc, its two marked divisors and involutions, and the AE23 divisor model asserted earlier in `marked-cusp245.md`, I find that the arguments beginning with “The elementary stability calculation” and continuing through Theorem A(4)–(5) and “Central section-ring comparison and retention of the root” prove the stated bounded conclusions. This is **not** a judgment on period selection, production of the displayed initial monodromy, or the separately reviewed existence and component count of the Kulikov model.

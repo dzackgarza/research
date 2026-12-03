@@ -113,6 +113,9 @@ The effective nodal-sextic orbifold theorem of [@YZZ25, Proposition 6.5 and Prop
 :::
 ::: {.question #qst:gamma-co-sign-is-realised title="The remaining sign for the particular resultant cover on the effective presentation"}
 
+
+Research: [research#663](https://github.com/dzackgarza/research/issues/663).
+
 By @thm:gamma-co-is-stable, the only remaining integral-image question on $B$ is whether the specified resultant-square-root family of @lem:d2-unpolarised-family realizes $-\id$ on a loop. Its index in $\widetilde\Orth^+(T_\Co)$ is one if so, two otherwise. The effective period theorem does not decide it. The cover-retaining presentation stack and the equation-marked base both have full stable integral image, proved independently below. The unmarked universal stack has the full positive group, not the stable group, by @thm:gamma-co-is-the-stack-monodromy.
 :::
 

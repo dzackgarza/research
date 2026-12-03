@@ -121,7 +121,7 @@ Let $p\colon X\to S$ be the Coble double cover, with $X$ a $\mathrm{K3}$ surface
 :::
 
 ::: {.proposition #prop:coble-one-boundary-deformation-germ title="The one-smooth-boundary germ is a smooth codimension-three subgerm of the surface deformation germ"}
-Let $(S,C)$ be as in @lem:coble-deformations-are-not-all-of-Def-S, and let $f:\mathcal S\to B$ be a smooth versal algebraic deformation chart of $S$ at a point $b$. Put $L=\omega_{f}^{-2}$ and let $c_b\in H^0(S,L_b)$ be the anti-bicanonical section defining $C$. After shrinking $B$ about $b$:
+Let $(S,C)$ be as in @lem:coble-deformations-are-not-all-of-Def-S, and let $f:\mathcal S\to B$ be a miniversal algebraic deformation chart of $S$ at a point $b$: it is versal and its Kodaira--Spencer map $T_bB\to H^1(S,\Theta_S)$ is an isomorphism. Put $L=\omega_{f}^{-2}$ and let $c_b\in H^0(S,L_b)$ be the anti-bicanonical section defining $C$. After shrinking $B$ about $b$:
 
 1. $B$ is smooth of dimension $12$.
 2. There is a closed smooth subscheme $Z\subset B$ of dimension $9$ and codimension $3$ at $b$ such that, for every based local test family over $T\to B$, the map to $B$ factors through $Z$ exactly when $c_b$ extends to a section of $L_T$ lifting it. Its tangent and normal spaces at $b$ are
@@ -141,7 +141,7 @@ These are local identifications at $(S,b)$, not an equivalence of global Coble m
 :::
 
 ::: {.proof}
-*A smooth embedded versal chart.* Choose a sufficiently positive projective embedding of $S$. For a square-zero lifting, $H^2(S,\OO_S)=0$ removes the line-bundle obstruction in the units sequence. After replacing the embedding bundle by a sufficiently positive power, higher cohomology vanishing lets a basis of its sections lift; Nakayama's lemma then preserves the projective embedding. Thus the embedded Hilbert deformation chart is formally smooth over the abstract deformation functor. Algebraicity of the polarized-proper stack [@stacks-0D4X] supplies the algebraic chart, and a slice transverse to the auxiliary embedding data gives $B$. By @lem:coble-deformations-are-not-all-of-Def-S, $B$ is smooth with $\dim T_bB=h^1(S,\Theta_S)=12$.
+*A smooth miniversal chart.* Choose a sufficiently positive projective embedding of $S$. For a square-zero lifting, $H^2(S,\OO_S)=0$ removes the line-bundle obstruction in the units sequence. After replacing the embedding bundle by a sufficiently positive power, higher cohomology vanishing lets a basis of its sections lift; Nakayama's lemma then preserves the projective embedding. Thus the embedded Hilbert deformation chart is formally smooth over the abstract deformation functor. Algebraicity of the polarized-proper stack [@stacks-0D4X] supplies an algebraic chart. Taking a slice transverse to the auxiliary embedding directions makes its Kodaira--Spencer map an isomorphism and gives the stipulated miniversal $B$. By @lem:coble-deformations-are-not-all-of-Def-S, this $B$ is smooth with $\dim T_bB=h^1(S,\Theta_S)=12$. An arbitrary versal chart can contain additional smooth parameters; the absolute dimensions in the statement refer to the miniversal chart.
 
 *Cohomology of the anti-bicanonical line.* By assumption $h^0(S,L_b)=1$. Serre duality gives $h^2(S,L_b)=h^0(S,3K_S)$. The latter group is zero: on the blow-down $S\to\PP^2$, a section restricts to a section on the complement of the centres, extends across their finite union, and $3K_{\PP^2}=\OO_{\PP^2}(-9)$ has no sections. Riemann--Roch now gives
 $$

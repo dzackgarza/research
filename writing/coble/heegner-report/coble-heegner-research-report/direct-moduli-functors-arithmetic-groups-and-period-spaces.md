@@ -49,15 +49,70 @@ Let $\mathfrak{Res}_2$ be the fppf stackification of the groupoid whose objects 
 $$
 \mathcal C_2\longleftarrow\mathfrak{Res}_2\longrightarrow\mathcal V_2.
 $$
-Here $\mu$ contracts the entire noncrepant anti-bicanonical boundary; any other components it contracts are crepant ADE configurations, retained separately by @thm:coble-log-enriques-resolution. Existence of an object above either prescribed endpoint is not built into the endpoint's definition. It is the relative semiampleness, descent and simultaneous-resolution question of @qst:coble-relative-degree-two-polarization and @prob:cover-singular-equivalence. The global relation $\omega_{Z_b}^{[2]}\simeq\mathcal O_{Z_b}$ remains essential even after the local singularity types are imposed.
+Here $\mu$ contracts the entire noncrepant anti-bicanonical boundary; any other contracted configurations are crepant ADE configurations, retained separately by @thm:coble-log-enriques-resolution. The global relation $\omega_{Z_b}^{[2]}\simeq\mathcal O_{Z_b}$ remains essential even after the local singularity types are imposed.
+
+The endpoint definitions do not impose existence of a correspondence object. @thm:coble-relative-degree-two-contraction proves that the projection to $\mathcal C_2$ is an equivalence and that the projection to $\mathcal V_2$ is an equivalence on geometric-point groupoids. The relative simultaneous-resolution question for the latter remains @qst:coble-relative-degree-two-polarization and @prob:cover-singular-equivalence.
+:::
+
+::: {.theorem #thm:coble-relative-degree-two-contraction title="The degree-two contraction and the resolution correspondence"}
+Over locally Noetherian complex schemes the left projection
+$$
+\mathfrak{Res}_2\longrightarrow\mathcal C_2
+$$
+of @def:coble-resolution-correspondence is an equivalence, compatible with arbitrary base change and isomorphism sheaves. The contraction is
+$$
+S\longrightarrow Z=\operatorname{Proj}_B\bigoplus_{m\ge0}f_*L_h^m,
+$$
+using the representative of @thm:coble-branch-normalized-picard; its descended $\OO_Z(1)$ is an actual relatively ample line of square two, with pullback $L_h$. It contracts the entire branch and exactly the additional $h$-null ADE configurations. The target satisfies the relative reflexive-canonical-power conditions of $\mathcal V_2$.
+
+The right projection $\mathfrak{Res}_2\to\mathcal V_2$ is an equivalence on groupoids over algebraically closed complex fields. Over general bases its essential image is the polarized families admitting the specified simultaneous minimal resolution, and its fibres retain that resolution data. This theorem does not assert existence or uniqueness of a simultaneous resolution over an arbitrary target base, nor the auxiliary involution and fixed divisor of $\mathfrak S_2$.
+:::
+
+::: {.proof}
+
+**1. Relative section ring and descent of the actual degree-one line.** Use the branch-normalized representative of @thm:coble-branch-normalized-picard; the following construction and verification may be made fppf locally on the locally Noetherian complex base \(B\), with a smooth K3 double cover \(p:X\to S\). Write \(f:S\to B\). The geometric fibres of \(S\) are rational, and \(p_b^*L_b\) is nef and big on the smooth K3. Kawamata–Viehweg vanishing for \(m p_b^*L_b\), \(m>0\), and the trace summand \(\mathcal O_{S_b}\subset (p_b)_*\mathcal O_{X_b}\) give \(H^i(S_b,L_b^m)=0\) for \(i>0\); rationality gives the same for \(m=0\). Thus \(f_*L^m\) is locally free and commutes with arbitrary base change, including nonreduced bases, by perfect cohomology and base change (Stacks Lemma 36.32.4 [@stacks-0D4E], together with the derived fibre test for the vanishing of the positive cohomology). Riemann–Roch gives its rank \(1+m^2\).
+
+On a geometric fibre the pair \((S_b,C_b/2)\) is klt (smooth surface and smooth boundary of coefficient \(1/2\)), and \(K_{S_b}+C_b/2\sim_{\mathbb Q}0\). Since \(L_b\) is nef and big, the actual basepoint-free theorem applies to this pair: [Kollár–Mori, *Birational Geometry of Algebraic Varieties*, Theorem 3.3, p. 75](https://www.cambridge.org/core/books/abs/birational-geometry-of-algebraic-varieties/cone-theorems/709F6311379EA9A5E6EAF73AD4B7FB09) asserts generation for **every sufficiently large integer**, not just sufficiently divisible integers. In particular choose consecutive \(n,n+1>0\) generated on a given fibre. By the preceding base change, Nakayama and properness (the image of each evaluation cokernel's support is closed), both powers are relatively generated near that base point. This argument uses only fibrewise characteristic-zero vanishing and BPF; it does not apply a relative MMP to a nonreduced total space.
+
+Set
+\[
+A=\bigoplus_{m\ge0}f_*L^m,\qquad Z=\operatorname{Proj}_B A,\qquad \mu:S\to Z.
+\]
+The algebra is locally finitely generated: a generated power \(L^n\) defines a proper morphism to a projective space, and the residue-class graded modules \(\bigoplus_{k\ge0}f_*L^{kn+j}\) for \(0\le j<n\) are finite over its polynomial coordinate algebra by the coherent direct images of \(L^j\) and Serre's theorem for projective space. The standard section-ring morphism is Stacks §27.14 [@stacks-01NJ]. Formation of Proj commutes with base change; each degree-zero localization is a filtered colimit of flat graded pieces, so \(Z\to B\) is flat. On each geometric fibre this is the normal birational Stein contraction: the ring of a semiample line is the section ring of the ample line on its Stein target by projection formula, and bigness gives birationality. Hence \(\mu\) is surjective, also after base change.
+
+There is a small but important integral descent argument. The opens \(D_+(s)\) for sections \(s\) of degree \(n\) cover \(Z\) by surjectivity and generation; the analogous degree-\(n+1\) opens cover it as well. On their common refinements both \(s\) and \(t\) (of degree \(n+1\)) are invertible homogeneous elements, so \(t/s\) is a unit of degree one in the graded localization. Consequently \(\mathcal O_Z(1)\) is an invertible sheaf, and the natural comparison identifies \(\mu^*\mathcal O_Z(1)\simeq L\), not just a power thereof. A sufficiently divisible positive power is relatively ample by Proj, so the line itself is relatively ample. Its square on every fibre is two.
+
+Moreover \(\mu_*\mathcal O_S=\mathcal O_Z\) universally: on each standard open this is precisely the localization identity of Stacks Lemma 28.18.2 [@stacks-01PW], applied to the section ring after the specified base change. It follows by projection formula that pullback of line bundles from \(Z\) is fully faithful. Twisting \(L\) by a line from \(B\) twists each graded piece by its corresponding power, leaves Proj unchanged canonically, and twists \(\mathcal O_Z(1)\) by that base line. Thus the construction is intrinsic to the relative Picard section. On the actual one-boundary source the representative exists canonically by @thm:coble-branch-normalized-picard. The two \(\mathbb G_m\)-gerbes of actual representatives of \(h\) and \(a^\sharp\) are equivalent: locally the constructed line is a preimage and any two representatives differ fppf locally by base pullbacks, while the Hom comparison follows from universal \(\mu_*\mathcal O_S=\mathcal O_Z\). In particular the obstruction to a global line-bundle representative is exactly the same on the two sides; both obstructions vanish on this image, and contraction introduces no new Cartier-index or Brauer obstruction.
+
+**2. Exact exceptional configurations.** Fix a geometric fibre and an irreducible null curve \(D\ne C\). The Hodge index theorem gives \(D^2<0\). As \(K_S=-C/2\) numerically, \(K_SD\le0\), and adjunction forces either \(D^2=-2,\ K_SD=0\), or \(D^2=-1,\ K_SD=-1\), with \(D\) smooth rational in either case. The latter is impossible: \((D-K_S)^2=0\), \(h(D-K_S)=0\) and \(K_S^2=-1\), so Hodge index forces \(D-K_S=0\) numerically, contradicting the negative ample pairing of \(K_S\). All the other null curves are thus disjoint from \(C\) and are \((-2)\)-curves. The negative-definite exceptional matrix (for the birational surface contraction) makes their connected configurations ADE: two vertices cannot intersect twice, and the graph has positive-definite simply-laced Cartan matrix. The lone boundary \(C\) has square \(-4\), so its contraction is \(1/4(1,1)\); the additional trees contract to rational double points. These conclusions follow from the minimal resolution classification, or from the K3 cover construction below. No \((-1)\)-curve is contracted, hence \(\mu_b\) is the minimal resolution. This is exactly the singularity allowance in \(\mathcal V_2\), not only \(\mathcal V_2^{\rm one}\).
+
+**3. The relative canonical-power condition, including at moving ADE walls.** Locally take the actual smooth double cover \(p:X\to S\). Repeat the section-ring construction with \(p^*L\), using K3 vanishing in positive degrees (and universal \(H^0(\mathcal O_X)=\mathcal O_B\) in degree zero). The resulting flat projective \(W\to B\) has normal K3 fibres with only rational double points: the null curves upstairs are the ramification \((-2)\)-curve and two disjoint copies of each downstairs ADE tree, because the cover is étale along those trees and an étale double cover of a tree of projective lines is split. Its fibre contractions are crepant. The degree-one descent argument applies here too, using BPF for the smooth K3. The invariant section ring is exactly \(A\) by projection formula and the degree-two Reynolds projector. The finite graded invariant-ring quotient therefore gives \(q:W\to Z\), commuting with arbitrary base change. For instance on invariant principal Proj charts the map is the finite affine invariant-ring quotient, and such charts cover by taking products of translates of nonvanishing sections (after a common degree and choosing a section nonzero at each point of the finite orbit).
+
+Here is a way of checking the Kollár powers without requiring the singular locus to be a disjoint union of sections. \(W/B\) is Gorenstein, \(Z/B\) is Cohen–Macaulay (all geometric fibres have the indicated singularities); use relative duality, Stacks Lemmas 48.23.3 [@stacks-0C0Z] and 48.25.10 [@stacks-0C08]. The invertible relative dualizing sheaf of \(W/B\) is \(w^*\lambda\), where \(w:W\to B\) and \(\lambda=w_*\omega_{W/B}\) is a line: each fibre has trivial dualizing line and \(H^1(\omega)=0\), so cohomology and base change plus fibrewise evaluation give this assertion even on nilpotents. Deck acts on \(\lambda\) by \(-1\) (on the dense smooth cover it negates the two-form); the identity holds over nonreduced bases since an involution on a line is a unit squaring to one and 2 is invertible.
+
+Write \(q_*\mathcal O_W=\mathcal O_Z\oplus M\), the positive and negative summands. Both summands are \(B\)-flat and commute with base change. Put \(j:U\hookrightarrow Z\) for the relative smooth locus. Over \(U\) the cover is an étale double torsor and \(M|_U\) is its order-two associated line. The canonical descent of the negative two-form gives \(\omega_{U/B}\simeq M|_U\otimes g^*\lambda\). Both sides extend uniquely across the relative finite singular set. In detail, \(M\) has depth two on the geometric fibres at the omitted points: a local system of parameters on the downstairs normal surface is also a system of parameters in the finite upstairs Cohen–Macaulay semilocal algebra; it is a regular sequence there and hence on the direct summands. The relative dualizing module is also fibrewise maximal Cohen–Macaulay. For a base-flat module, the depth formula Stacks Lemma 10.163.1 [@stacks-0338] gives depth at least two on the total space at these points, also after each locally Noetherian base change. The depth-two Hartogs criterion identifies each module with the pushforward of its restriction to \(U\). The same applies to \(\mathcal O_Z\). Therefore double duals of tensor powers are the unique extensions of the corresponding line powers on \(U\): indeed \(\mathcal O_Z=j_*\mathcal O_U\) implies by Hom adjunction that double duals of any sheaf locally invertible on \(U\) are \(j_*\) of that line. We obtain
+\[
+\omega_{Z/B}^{[m]}\ \simeq\
+g^*\lambda^{\otimes m}\otimes
+\begin{cases}\mathcal O_Z&m\text{ even},\\ M&m\text{ odd}.\end{cases}
+\]
+This proves flatness and the required base-change identities for all the reflexive powers in the stated category, not just fibrewise numerical triviality of \(2K\). In particular \(\omega_{Z/B}^{[2]}\simeq g^*\lambda^2\) is invertible and its geometric restrictions are trivial. The local index at the singularity of type \(1/4(1,1)\) is exactly two. No trivialization of the base line is asserted. Since these properties are local in the fppf topology, the verification is independent of the chosen cover and line representative.
+
+**4. Uniqueness on families and the image on geometric objects.** For any object of the stipulated \(\mathfrak{Res}_2\) above \((S,h)\), write its morphism as \(\nu:S\to Z'\). The fibre morphisms are minimal resolutions of quotient (hence rational) singularities, so \(R\nu_{b*}\mathcal O_{S_b}=\mathcal O_{Z'_b}\). This gives the same assertion relatively and after base change: both families are flat over \(B\), so the derived base change to a fibre for this square is Tor-independent (or compute with a finite affine Čech complex on the inverse image of an affine in \(Z'\), with terms flat over \(B\)). The cone of the unit is bounded coherent by properness; derived Nakayama on its highest nonzero cohomology shows it vanishes. The same proof applies after base change. Choose local representatives of the classes with \(L=\nu^*L'\), absorbing a base twist if necessary. Projection formula identifies their section rings, and relative ampleness recovers \(Z'\) as the Proj of its full section ring. This identifies \(\nu\) uniquely with the constructed contraction, functorially on isomorphism sheaves. Thus the left projection \(\mathfrak{Res}_2\to\mathcal C_2\) is an equivalence, including on automorphisms, not simply surjective on closed points.
+
+Conversely over an algebraically closed complex field, every object of \(\mathcal V_2\) has a unique minimal resolution. The singularity of type \(1/4(1,1)\) contributes the unique exceptional \((-4)\)-curve \(C\); the ADE part is crepant. Adjunction gives discrepancy \(-1/2\) at \(C\), and the imposed global second-canonical triviality gives \(2K_S+C\sim0\). Negativity and reducedness give \(|-2K_S|=\{C\}\) and \(|-K_S|=\varnothing\), as in @thm:coble-log-enriques-resolution. The resolution is rational. The pullback of its ample line is nef, square two, and perpendicular to \(K_S\). Uniqueness of minimal resolution lifts every geometric isomorphism, so the right projection is an equivalence on geometric-point groupoids, with the same statement on the sole-null-curve locus for \(\mathcal V_2^{\rm one}\). This does **not** imply an equivalence over bases: the simultaneous-resolution problem and its Weyl ambiguity remain, and the bare target must not be confused with a choice of simultaneous resolution. Nor does this prove existence/descent of the auxiliary involution or the actual ramification divisor in \(\mathfrak S_2\), or the KSBA boundary comparison.
+
 :::
 
 ::: {.problem #prob:cover-singular-equivalence title="The resolved-cover and contracted-pair comparison in families"}
+
+Research: [research#797](https://github.com/dzackgarza/research/issues/797), [research#666](https://github.com/dzackgarza/research/issues/666).
+
 Construct the contraction-and-quotient map on the locus of $\mathfrak R_2$ whose quotient has the properties of $\mathfrak S_2$. Determine its essential image, prove the required relative contraction and canonical-cover statements, and identify the inverse construction with its precise gerbe and simultaneous-resolution data. In particular, determine whether deck rigidification of this locus is equivalent to $\mathfrak S_2$, or what additional data and locus restrictions are necessary. The comparison must respect arbitrary base change and isomorphism sheaves, including stabilizers.
 
 Then compare these functors with $\mathcal C_2$ and $\mathcal K_2$: characterize exactly when the auxiliary involution and contraction exist, and determine their forgetting maps. The fibrewise local $\frac14(1,1)$ calculation supplies none of these family assertions. A raw equivalence that forgets the cover's deck subgroup cannot be fully faithful, since that nontrivial automorphism maps to the identity; @prop:coble-cover-root-gerbe gives the corresponding rigidification for the smooth branch-pair problem. These are the original geometric comparison obligations of research#666, with the necessary inertia correction made explicit.
 
-For the bare contracted target, determine the images and fibres of both projections of $\mathfrak{Res}_2$, including the existence and uniqueness of the relative contraction and simultaneous resolution, the necessary base changes, and the maps on isomorphism sheaves. Determine separately the image and fibres of $\mathfrak S_2\to\mathcal V_2^{\mathrm{one}}$: when do the extra involution and fixed divisor exist, and when can they be recovered from $(Z,a^\sharp)$? Compare the one-node locus with the wider $\mathcal V_2$ admitting additional Du Val points, and determine their actual geometric period images. Neither the direct one-node construction nor its arithmetic group may be used to redefine the full contraction target.
+For the bare target, use the relative contraction and Cartier descent of @thm:coble-relative-degree-two-contraction. Determine the essential image and fibres of $\mathfrak{Res}_2\to\mathcal V_2$ over arbitrary bases: characterize simultaneous resolutions, the necessary base changes and Weyl data, and their isomorphism sheaves. The geometric-point equivalence does not answer this relative question. Determine separately the image and fibres of $\mathfrak S_2\to\mathcal V_2^{\mathrm{one}}$: when do the auxiliary involution and fixed divisor exist, and when can they be recovered from $(Z,a^\sharp)$? Compare the one-node locus with the wider $\mathcal V_2$ admitting additional Du Val points, and determine their actual geometric period images. Neither the direct one-node construction nor its arithmetic group may redefine the full target.
 :::
 
 ## Four arithmetic groups that must not be conflated {#sec-four-groups}
@@ -129,6 +184,9 @@ Using the characteristic class $\eta/2$ to identify the remaining finite quadrat
 
 ::: {.problem #prob:group-identification title="Arithmetic comparisons and their geometric consequences"}
 
+
+Research: [research#663](https://github.com/dzackgarza/research/issues/663), [research#665](https://github.com/dzackgarza/research/issues/665), [research#666](https://github.com/dzackgarza/research/issues/666).
+
 The universal image of @def:geometric-monodromy, the chamber-preserving image of @def:labeled-centralizer-image, the Heegner image of @def:heegner-stabilizer-image and the preceding congruence group have different definitions. Their established comparison on the one-node cover-tuple stack is
 \[
 \Gamma_{\Co,2}^{\mathrm{geom}}
@@ -174,7 +232,7 @@ O^+(T_{\Co})
 
 ::: {.proof}
 
-The exact sequence is the one relating the two orthogonal groups through the index-$2$ overlattice: $T_{\En}$ contains $T_{\Co}=\alpha^{\perp}_{T_{\En}}$ as a sublattice of index $2$, so restriction of an isometry of $T_{\En}$ preserving $\bZ\alpha$ gives one of $T_{\Co}$.
+The exact sequence is the one relating the two orthogonal groups through the index-$2$ overlattice: $T_{\En}$ contains $\bZ\alpha\oplus T_{\Co}$ as an overlattice of index $2$, with $T_{\Co}=\alpha^{\perp}_{T_{\En}}$, so restriction of an isometry of $T_{\En}$ preserving $\bZ\alpha$ gives one of $T_{\Co}$.
 
 *Surjectivity.*
 An isometry $g\in O^+(T_{\Co})$ preserves the discriminant form $q_{T_{\Co}}$, since $A_{T_{\Co}}$ is computed from $T_{\Co}$ alone.
@@ -201,24 +259,18 @@ The unpolarized Hodge quotient is naturally
  :=O^+(T_{\Co})\backslash\bD_{\Co}.
 \]
 
-The direct and polarized quotients are, provisionally,
-
+For the fixed one-node cover-tuple stack of @thm:B25, write
 \[
-\mcf_{\Co,2}^{\mathrm{dir}}
- :=\Gamma_{\Co,2}^{\mathrm{dir}}
-   \backslash\bD_{\Co},
+\Gamma_{\mathrm{lab}}=\Gamma^{\mathrm{lab}}_{\Co,2}
+ :=\Gamma^{\mathrm{geom}}_{\Co,2}
+ =\Gamma^{\mathrm{Hdg}}_{\Co,2}
+ =\Gamma^{\mathrm{cong}}_{\Co,2}\cap O^+(T_\Co),
+\qquad
+F^{\mathrm{lab,arith}}_{\Co,2}:=\Gamma_{\mathrm{lab}}\backslash\bD_\Co.
 \]
+This arithmetic quotient uses a single group. The chamber-preserving group $\Gamma^{\mathrm{dir}}_{\Co,2}(b)$ of @def:labeled-centralizer-image depends on a member and cannot serve as its global denominator. A period statement for another functor must name that functor's universal local system and its monodromy, and construct the comparison map to this quotient.
 
-and
-
-\[
-\mcf_{\Co,2}^{\mathrm{Hdg}}
- :=\Gamma_{\Co,2}^{\mathrm{Hdg}}
-   \backslash\bD_{\Co}.
-\]
-
-The period theorem for classical Coble surfaces identifies an open subset of an orthogonal modular variety of this lattice type [@DK13, Prop. 3.2].
-The direct polarized period theorem and the equality of the two polarized quotients are required results, not consequences of the abstract lattice isomorphism.
+The classical Coble period theorem [@DK13, Proposition 3.2] and the degree-two cover-tuple image concern specified open loci. The comparisons with the intrinsic surface, added-structure, ample, coarse and contracted moduli functors are @prob:cover-singular-equivalence and @prob:period-diagram. Equality of the fixed arithmetic groups does not identify all these moduli problems.
 
 ## The required diagram of period quotients {#sec-period-diagram}
 
@@ -254,5 +306,8 @@ To construct each arrow, one must prove that the relevant group acts through a c
 The direct arrow to $\mcf_{(2,2,0)}$ must later be shown to factor through the Enriques Heegner component.
 
 ::: {.problem #prob:period-diagram title="Required theorem (commuting period diagram)"}
+
+Research: [research#663](https://github.com/dzackgarza/research/issues/663), [research#665](https://github.com/dzackgarza/research/issues/665), [research#666](https://github.com/dzackgarza/research/issues/666).
+
 The direct and Heegner arithmetic groups are compatible with the common labeled embedding chain; all arrows in the displayed diagram are well defined on quotients; and the direct Coble construction factors through the normalized $(-2)$-Heegner divisor in $\mcf_{\mathrm{En},2}$.
 :::

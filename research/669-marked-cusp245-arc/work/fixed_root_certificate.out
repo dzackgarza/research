@@ -1,0 +1,41 @@
+PASS AEGS v is the first U vector and v.alpha10=1
+PASS ell=(0,1,0^7,0,0^7,1,0)
+PASS lambda null and orthogonal to alpha10
+PASS lambda=2(v+alpha10+v)+z with z^2=-8 in U-perp
+PASS psi is an isometric embedding
+PASS psi(alpha10)=e0-e1 is the actual fixed exceptional class
+PASS psi(lambda) lies in <2h>+Delta^-(E8)
+PASS root/polarization data
+PASS cusp-245 plane data
+PASS I_Co fixes R and negates the plane
+PASS N^2=0 and N nonzero rank 2
+PASS N integral skew
+PASS [N,I_Co]=0
+PASS N kills R,H
+PASS base period Omega^2=0, Omega.barOmega=4
+PASS nilpotent orbit isotropic
+PASS nilpotent orbit positivity 4+32 Im(z)
+PASS N lowers the Hodge filtration
+PASS B is unimodular and T=B(2)
+PASS exp N trivial on discriminant generator 0
+PASS exp N trivial on discriminant generator 1
+PASS exp N trivial on discriminant generator 2
+PASS exp N trivial on discriminant generator 3
+PASS exp N trivial on discriminant generator 4
+PASS exp N trivial on discriminant generator 5
+PASS exp N trivial on discriminant generator 6
+PASS exp N trivial on discriminant generator 7
+PASS exp N trivial on discriminant generator 8
+PASS exp N trivial on discriminant generator 9
+PASS exp N trivial on discriminant generator 10
+PASS half-N correction is -mu/2
+PASS half-N leakage odd E8 coefficient 0
+PASS half-N leakage odd E8 coefficient 1
+PASS half-N leakage odd E8 coefficient 2
+PASS half-N leakage odd E8 coefficient 3
+PASS half-N leakage odd E8 coefficient 4
+PASS half-N leakage odd E8 coefficient 5
+PASS half-N leakage odd E8 coefficient 6
+PASS half-N leakage odd E8 coefficient 7
+PASS half-N has nonzero E8 leakage into discriminant
+TOTAL 40 PASS

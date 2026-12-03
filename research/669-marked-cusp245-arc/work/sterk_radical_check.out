@@ -1,0 +1,9 @@
+Cusp-2 Sterk roots: alpha_10=delta=e-f; parabolic nodes 2..10 rank 8.
+Radical lambda = [2,2,0,0,-4,-5,-7,-10,-8,-6,-4,-2] in T_En basis.
+PASS lambda^2=eta^2=eta.lambda=delta.lambda=0; lambda,delta orthogonal.
+The three nonzero plane lines have Enriques labels [2, 5, 4] (sorted {2,4,5}); plane maximal minors gcd 1.
+N0 has rank 2, is skew, N0^2=0; N0(zeta)=4eta, N0(fp)=-2lambda, N0(a1)=2eta, all others zero.
+PASS nonzero N0 matrix entries have gcd 2: a smaller integral scalar can only be N0/2.
+PASS N0(T_Co) subset 2T_Co, so exp(N0) acts trivially on T_Co^#/T_Co.
+FAIL-P exp(N0/2): on [a1/2] it adds nonzero [eta/2], moving E8 into U(2).
+ALL STERK RADICAL AND NORMAL-GENERATOR CHECKS PASSED

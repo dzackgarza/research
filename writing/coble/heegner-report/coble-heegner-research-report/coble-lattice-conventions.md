@@ -122,9 +122,12 @@ For each such $v$ the vector $\beta = (e+f)+v$ has $\beta^2 = 2-4 = -2$, and $\b
 So $T_\En$ has vectors of square $-2$ outside $U$, and @cons:coble-involution depends on the choice of $\alpha$.
 :::
 
-::: {.question #qst:coble-involution-conjugacy title="Conjugacy of the composite involutions"}
-Let $\beta\in T_\En$ be a vector of square $-2$.
-Is the pair $(I_\En, w_\beta I_\En)$ conjugate to the pair $(I_\En, w_\alpha I_\En)$ by an isometry of $\lkt$?
+::: {.proposition #qst:coble-involution-conjugacy title="Conjugacy of the composite involutions"}
+For every $\beta\in T_\En$ with $\beta^2=-2$, the pair $(I_\En,w_\beta I_\En)$ is conjugate to $(I_\En,w_\alpha I_\En)$ by an integral isometry of $\lkt$ commuting with $I_\En$.
+:::
+
+::: {.proof}
+By @thm:coble-root-orbit-uniqueness-published, there is $g\in\gent$ carrying $\beta$ to $\alpha$. By the definition of $\gent$ as the restriction image of the degree-two K3-lattice centralizer, verified in @prop:sterk-group-identification, lift $g$ to $\widetilde g\in\Orth(\lkt)$ commuting with $I_\En$. Reflections commute with transport by an isometry: $\widetilde g w_\beta\widetilde g^{-1}=w_{\widetilde g\beta}=w_\alpha$. Consequently $\widetilde g(w_\beta I_\En)\widetilde g^{-1}=w_\alpha I_\En$, while $\widetilde gI_\En\widetilde g^{-1}=I_\En$. This is an integral conjugacy of the specified pair, not an assertion that either involution is geometrically realized on every K3 surface with that cohomology marking.
 :::
 
 ## The local geometric meaning of the root {#sec-root-geometry}
@@ -165,8 +168,8 @@ where
 
 - the product $I_{\Co}I_{\mathrm{dP}}$ has the required symplectic character.
 
-::: {.problem #prob:coble-rigidity title="Labeled Coble rigidity"}
-Any two tuples $\mathfrak L_{\Co,2}$ arising from the direct projective construction are conjugate by an element of $O(L_{K3})$ preserving the labels, the degree-$4$ class, the effective root, and the chosen chamber.
+::: {.remark #prob:coble-rigidity title="The original labelled rigidity assertion and its counterexamples"}
+The assertion that any two tuples $\mathfrak L_{\Co,2}$ arising from the direct projective construction are conjugate by an element of $O(L_{K3})$ preserving the labels, the degree-$4$ class, the effective root, and the chosen chamber is false. On the one-node locus the chamber-free labels are conjugate by @thm:a21-labels, but @thm:chamber-clause-fails gives two actual one-node members for which no label-preserving isometry identifies their chambers. Independently, @prop:node-count-invariant proves that the invariant rank of $I_{\mathrm{dP}}$ is $k+2$, and exhibits both one-node and two-node members, so their tuples cannot be conjugate even after omitting the chamber. These decide the original quantifiers; the uniform group used in @thm:B25 is the chamber-free labelled group, not the varying memberwise chamber subgroup of @thm:chamber-subscript-image.
 :::
 
 This is stronger than uniqueness of a primitive embedding of $S_{\Co}$ into $L_{K3}$.
@@ -308,9 +311,21 @@ That is not the reading of @def:coble-kahler-chamber, which cuts the chamber by 
 The theorem is therefore a refutation of @prob:coble-rigidity and not a weakening of it: the labels are conjugate, and what fails is the chamber.
 :::
 
-::: {.question #qst:del-pezzo-saturation-higher-k title="the del Pezzo invariant lattice for several nodes"}
-Let the branch curve have $k\ge2$ ordinary nodes at $\tau$-fixed points and be otherwise smooth.
-Is $S_{\mathrm{dP}} = \pi^*\Pic(Y)\perp\ZZ D_1\perp\cdots\perp\ZZ D_k$?
+::: {.proposition #qst:del-pezzo-saturation-higher-k title="The del Pezzo invariant lattice for several fixed nodes"}
+Let a reduced $\tau$-invariant curve $B\subset Y=\PP^1\times\PP^1$ of bidegree $(4,4)$ have $k\ge2$ ordinary nodes at distinct $\tau$-fixed corners and be smooth elsewhere. Then $2\le k\le4$, $B$ is integral, and on the minimal resolution $X$ of its double cover the deck-invariant lattice is exactly
+\[
+S_{\mathrm{dP}}=\pi^*\Pic(Y)\perp\bigoplus_{i=1}^k\ZZ D_i
+\cong U(2)\perp A_1^{\oplus k},
+\]
+where the $D_i$ are the exceptional $(-2)$-curves. In particular this displayed lattice is already saturated in the full integral invariant lattice, for every member satisfying these hypotheses.
+:::
+
+::: {.proof}
+There are four fixed corners, so $k\le4$. If $B$ were reducible, choose a nonempty proper union of components of bidegree $(a,b)$; its complementary union has bidegree $(4-a,4-b)$. Their total intersection is $4a+4b-2ab$. Every such intersection is one of the ordinary nodes, with multiplicity one and no triple branch. For integral $0\le a,b\le4$, excluding $(0,0),(4,4)$, the intersection is at least four, with equality only at $(1,0),(0,1),(3,4),(4,3)$. This follows by minimizing the linear expression in $a$ for each $b=0,1,2,3,4$. Reducibility would therefore force $k=4$ and a ruling component meeting the complement at four distinct fixed corners. A ruling contains at most two fixed corners, a contradiction. Thus $B$ is integral and its normalization has genus $(4-1)(4-1)-k=9-k$.
+
+Blow up the $k$ nodes of $Y$. The smooth branch strict transform is anti-bicanonical on the blown-up surface, so its double cover is the minimal K3 resolution $X$. The exceptional curve of each blowup meets the branch in two distinct points; its inverse image $D_i$ is a smooth rational double cover branched at those two points. The deck involution preserves $D_i$ but does not fix it pointwise. Its entire fixed locus is therefore the genus-$(9-k)$ ramification curve. The fixed-locus formula @prop:nikulin-fixed-locus gives $r-a=0$ and $r+a=22-2(9-k)$, hence $r=a=k+2$ and $|\det S_{\mathrm{dP}}|=2^{k+2}$.
+
+The two pullback ruling classes have intersection matrix $U(2)$, each $D_i$ has square $-2$, and they are mutually orthogonal because the $D_i$ are contracted to distinct points of $Y$. All these classes are invariant. Their direct sum has full rank $k+2$ and determinant of absolute value $4\cdot2^k=2^{k+2}$. The square of its index in $S_{\mathrm{dP}}$ is the ratio of the two determinants, namely one. This proves the claimed integral equality, not just an equality of rational eigenspaces. The broader multiple-boundary family and quotient comparisons remain research#675; this saturation statement is a proved input.
 :::
 
 ::: {.proposition #prop:twist-pair-not-construction-pair title="the pair $\{I_\En,I_\Co\}$ is not the pair of a one-node member"}

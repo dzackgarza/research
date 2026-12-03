@@ -214,57 +214,167 @@ In particular, this applies to a smooth preserved end of a Kulikov model only af
 :::
 
 ::: {.problem #prob:cusp2-245-stable-conductor-comparison title="Required explicit retained conductor at 245"}
+
+Research: [research#669](https://github.com/dzackgarza/research/issues/669).
+
 For a chosen realization of the Type II degeneration, identify the normalized map from the nonnormal central quotient $Z_0$ of @prop:cusp2-typeii-normalization to the central stable fibre of @prop:cusp2-245-central-section-ring. State which curves and conductor strata are contracted, how the resulting normalized component is identified with the index-two ${}_2\widetilde B_8$ surface of [@AEGS25, §7.4 and Lemma 6.5(3)], and give the retained total double boundary, the gluing parameters and the four branch-point coordinates explicitly.
 The component type, exact order-two retained normalized log class, and recovery of the Enriques Baily--Borel modulus through [@AEGS25, Theorem 5.9] are already supplied by @prop:cusp2-typeii-normalization. The remaining modulus datum for this specialized degeneration is the explicit marked four-point set, not another proof that its branched double cover recovers $j(E)$. Do not infer that marked set from the bare Type II ray, or use the hypothetical exchanged-end branch family as if it were a cusp-$245$ smoothing. The type $\widetilde D_{10}''$ belongs to the index-one cover $Z'$.
 The component classification does not require the former exchanged-end branch-family calculation. Those alternate end models were not cusp-$245$ smoothings and are withdrawn as evidence about this problem. No regular model with $\iota_{\mathrm{Co}}=w_{\alpha_{10}}\iota_{\mathrm{En}}$, fixed curve, conductor or direct Coble stable pair follows from this Enriques stable-component type; @prob:cusp2-equivariant-contraction, @prob:algebraic-extension, @prob:dlt-quotient, @prob:stable-proj and @prob:component-classification remain separately open in full generality.
 @prop:cusp2-245-null-curves-on-positive-ends separates the arithmetic restriction from the missing geometric input. To apply it, one must provide all of the following for a **genuine realization** of the marked family: actual component effective polarization classes and the positive restriction; the complete effective null configurations and their boundary intersections; the normalized contraction and the induced conductor pushout; and the explicit gluing parameters and four-point coordinates of the chosen realization. The sources read here do not supply that realization by merely giving a $\widetilde D_{16}$ diagram, its central section ring, a Baily--Borel curve, or a different central-fibre example.
-If regular Coble compatibility is used, the realization must additionally furnish a regular $\iota_{\mathrm{Co}}$ with prescribed lattice action, effective fixed curve and preserved ramification. A reflection of the transcendental lattice does not by itself establish this. On a smooth model carrying actual curves $C_9,C_{10},C_{11}$ of @thm:cusp2-no-regular-coble-involution, $w_{\alpha_{10}}$ sends an effective component to a class with negative intersection with $C_9$, so one must construct the appropriate contracted/dlt model before claiming the third regular action. The missing construction is consequently the root-effective marked divisor model with explicit component periods, gluing and any contraction on which all required regular involutions commute, not another theorem of rectangle-independent cohomology or of abstract $\widetilde D_{16}$ component types.
+If regular Coble compatibility is used, the realization must additionally furnish a regular $\iota_{\mathrm{Co}}$ with prescribed lattice action, effective fixed curve and preserved ramification. A reflection of the transcendental lattice does not by itself establish this. On a smooth model carrying actual curves $C_9,C_{10},C_{11}$ of @thm:cusp2-no-regular-coble-involution, $w_{\alpha_{10}}$ negates the effective class of $C_{10}$, so one must construct the appropriate contracted/dlt model before claiming the third regular action. The missing construction is consequently the root-effective marked divisor model with explicit component periods, gluing and any contraction on which all required regular involutions commute, not another theorem of rectangle-independent cohomology or of abstract $\widetilde D_{16}$ component types.
 ::::
+::: {.definition #def:coble-root-specialization-objects title="The root closure, central scheme, divisorial cycle, and component curves"}
+Assume an actual marked degeneration over a complex DVR $A$ with uniformizer $t$ has been constructed. Fix $\kappa\in\QQ$ with $0<\kappa<1$ and the generic smooth rational root $E_\eta$ of the resolved K3 cover, with $B_\kappa=R+\kappa E$ and $B_\kappa E_\eta=2(1-\kappa)>0$. Let
+$$
+f:\mathcal X^{\mathrm{ad}}\longrightarrow\mathcal X^{\mathrm{st}}
+$$
+be its actual stable contraction from a regular adapted divisor model for a Cartier multiple of $B_\kappa$, an isomorphism on the generic stable pair. These are hypotheses on actual models, not an assertion that the prescribed cusp-$245$ marked arc has already been constructed.
+
+Write $\mathcal E^{\mathrm{ad}}$ and $\mathcal E^{\mathrm{st}}$ for the scheme-theoretic closures of $E_\eta$ in these two total spaces. Distinguish the following objects.
+
+1. $F^{\mathrm{ad}}=\mathcal E^{\mathrm{ad}}\times_A k$ and $F=\mathcal E^{\mathrm{st}}\times_A k$ are the ordinary scheme fibres.
+2. $Z=[F]_1$ is the one-dimensional fundamental cycle, with multiplicities given by lengths at the generic points of its curve components. It forgets all zero-dimensional embedded structure.
+3. Let $T_0\subset\mathcal O_F$ be its largest subsheaf supported in dimension zero, and define the pure curve $F^{\mathrm{pur}}$ by $\mathcal O_{F^{\mathrm{pur}}}=\mathcal O_F/T_0$. This is a specified scheme structure, not a construction from the cycle $Z$ alone.
+4. The central relative-Mumford marking has its own divisorial pullback and associated cycle. Its generic Cartier data agree with the closure's data; this does not identify its chosen scheme extension with the ordinary fibre $F$.
+5. The scheme-theoretic image of $F^{\mathrm{ad}}\to X^{\mathrm{st}}_0$ is a further object. Formation of a scheme-theoretic image is not being assumed to commute with passage to the central fibre.
+6. On the normalized stable components $\nu:\coprod V_i\to X^{\mathrm{st}}_0$, the root's strict-transform divisorial data are obtained from its restriction away from the conductor. The component curves, their scheme structures and their conductor identifications must be specified separately. They are not interchangeable with the single cycle $Z$.
+:::
+
+::: {.proposition #prop:coble-root-specialization-scheme-facts title="What flatness and the adapted model prove about the root"}
+Under @def:coble-root-specialization-objects, both total root closures are integral and flat over $A$, and
+$$
+\chi(\mathcal O_{F^{\mathrm{ad}}})=\chi(\mathcal O_F)=1.
+$$
+The adapted fibre $F^{\mathrm{ad}}$ is a pure one-dimensional Cohen--Macaulay complete intersection, with arithmetic genus zero and
+$$
+\deg\bigl(\mathcal O_{\mathcal X^{\mathrm{ad}}}
+  (\mathcal E^{\mathrm{ad}})|_{F^{\mathrm{ad}}}\bigr)=-2.
+$$
+For the stable fibre, put $\ell=\operatorname{length}(T_0)$. Then
+$$
+[F^{\mathrm{pur}}]_1=Z,\qquad
+\chi(\mathcal O_{F^{\mathrm{pur}}})=1-\ell,\qquad
+p_a(F^{\mathrm{pur}})=\ell.
+$$
+In particular, flatness proves $p_a(F)=0$ for the possibly embedded-point scheme $F$; it proves genus zero for the pure curve $F^{\mathrm{pur}}$ precisely when $\ell=0$.
+
+The proper cycle pushforward satisfies
+$$
+f_{0,*}[F^{\mathrm{ad}}]_1=Z.
+$$
+For the actual semiample extension of $B_\kappa$ on the adapted model, its total degree on $F^{\mathrm{ad}}$ is $2(1-\kappa)>0$. Hence the stable contraction cannot contract every component of this cycle. If the Coble involution extends regularly on the stable family and fixes $E_\eta$ pointwise, then $F$ is contained in its central fixed scheme. None of these conclusions proves purity of $F$, equality with the central scheme-theoretic image, or genus assertions for the separate normalized component curves.
+:::
+
+::: {.proof}
+The closure of the integral generic root is integral and dominates the trait. Thus multiplication by $t$ on each closure is injective, and torsion-freeness over a DVR proves flatness. Proper flat Euler-characteristic invariance gives the two equalities $\chi=1$, since $E_\eta$ is a smooth rational curve ([Stacks Project, Lemma 36.32.2, Tag 0B9T](https://stacks.math.columbia.edu/tag/0B9T)).
+
+On the regular adapted threefold the horizontal prime $\mathcal E^{\mathrm{ad}}$ is Cartier. If $s$ is its local equation, then $s,t$ is a regular sequence: $s$ is a nonzerodivisor in the regular ambient local ring and $t$ is a nonzerodivisor on the integral closure surface. Therefore $F^{\mathrm{ad}}$ is a Cohen--Macaulay complete intersection of pure dimension one ([Stacks Project, Lemma 10.104.2, Tag 02JN](https://stacks.math.columbia.edu/tag/02JN)). Its arithmetic genus is consequently zero as an actual pure curve. Constancy of the Euler characteristics after tensoring by the invertible sheaf $\mathcal O(\mathcal E^{\mathrm{ad}})$ proves constancy of its degree, which is $E_\eta^2=-2$. The same argument for a Cartier multiple of $B_\kappa$ gives the stated positive degree.
+
+For $F$, the exact sequence
+$$
+0\longrightarrow T_0\longrightarrow\mathcal O_F
+ \longrightarrow\mathcal O_{F^{\mathrm{pur}}}\longrightarrow0
+$$
+gives the displayed Euler characteristic and genus formulas. Removing $T_0$ changes neither generic multiplicities nor the one-dimensional cycle. The quotient has no zero-dimensional associated point, so it is Cohen--Macaulay as a pure one-dimensional scheme. There is no corresponding proof here that $T_0$ vanishes: generic Cartierness of a relative Mumford divisor does not supply depth two for its closure surface at every central point.
+
+The map $\mathcal E^{\mathrm{ad}}\to\mathcal E^{\mathrm{st}}$ is proper and birational. Apply the pushforward identity for the principal divisor of $t$; its field norm is $t$ because the degree is one. This gives the equality of central cycles, with their generic lengths ([Stacks Project, Lemma 42.18.1](https://stacks.math.columbia.edu/tag/02RS)). It does not identify central structure sheaves. Relative nefness makes every component degree nonnegative, and the positive sum forces a component of positive degree, which a semiample contraction does not contract. Finally the total fixed scheme is closed, so the scheme-theoretic closure of its generic root lies in it; base change gives the stated fixed-scheme inclusion.
+:::
+
+::: {.question #qst:coble-stable-root-purity-and-genus title="Purity and scheme comparison for the retained marked root"}
+
+Research: [research#669](https://github.com/dzackgarza/research/issues/669).
+
+For the actual prescribed marked degenerations and the original two-labeled stable completion at every stated rational $0<\kappa<1$, prove that the stable root closure is Cohen--Macaulay along its central fibre, equivalently that $T_0=0$ in @def:coble-root-specialization-objects, or determine the exact failure in an actual family satisfying those hypotheses. Prove the corresponding comparison with the relative-Mumford marking and determine the scheme-theoretic image of the adapted central root, the divisorial cycle with its multiplicities, and the component curves and their gluing on the normalized stable surfaces. Establish the intended pure-curve genus-zero assertion on the correct scheme, with its marked specialization and fixed-locus inclusion.
+
+The adapted complete-intersection theorem and the stable closure's Euler characteristic are proved in @prop:coble-root-specialization-scheme-facts; they do not prove this stable-image assertion. In particular the equality $p_a(F^{\mathrm{pur}})=\operatorname{length}(T_0)$ isolates the missing condition. The ABIP generic-Cartier marking and the positive total root degree do not establish it. A construction in which the whole generic root is contracted concerns $\kappa=1$ and cannot refute or resolve this positive-degree problem. No counterexample under the actual marked Kulikov hypotheses is asserted here. A scoped flat projective quartic-K3 countermodel nevertheless shows exactly why flatness, positive degree and a canonical central K3 surface are insufficient. Its generic root is a smooth rational twisted cubic of square $-2$ and projective degree $3$, while its central surface is an irreducible normal quartic with two $A_1$ singularities. The ordinary central root fibre has an embedded point of length one, and its pure curve is a plane nodal cubic of arithmetic genus one. This model lacks the prescribed Coble action, cusp marking and exact KSBA labels, so it does not decide existence in the full marked family. Its equations, independent primary decomposition and exact checks are in `research/669-central-dlt/checks/root-purity-k3-countermodel.md`. The original purity and genus target remains part of #669's acceptance.
+:::
+
+::: {.question #qst:coble-global-dlt-realization title="The global dlt quotient under the original Kulikov hypotheses"}
+
+Research: [research#669](https://github.com/dzackgarza/research/issues/669).
+
+Let $\mathcal X\to\operatorname{Spec}A$ be a proper marked Kulikov family of K3 surfaces over a complex DVR: $\mathcal X$ is smooth, $X_0$ is reduced simple normal crossing, and $K_{\mathcal X/A}\sim0$. Let $\iota_{\mathrm{Co}}$ be a regular involution over $A$ which negates a generator of the relative canonical bundle, and assume that every fixed point belongs to its reduced divisorial fixed locus $\mathcal E$. Let $\mathcal P\ge\mathcal E$ be an invariant effective Cartier divisor, flat over $A$, containing no central stratum and relatively big and nef. Retain the prescribed root, period and monodromy markings. Put
+$$
+q:\mathcal X\longrightarrow\mathcal V=\mathcal X/\iota_{\mathrm{Co}},
+\qquad
+\mathcal C=q(\mathcal E)_{\mathrm{red}},\qquad
+\mathcal R=\mathcal P-\mathcal E,\qquad
+\mathcal W=\tfrac12q_*\mathcal R.
+$$
+Here $\mathcal W$ is the invariant-divisor norm, with all multiplicities retained, so that $q^*\mathcal W=\mathcal R$.
+
+Under these hypotheses, is the actual, unmodified quotient pair
+$$
+\left(\mathcal V,\,
+V_0+\frac{1+\eps}{2}\mathcal C+\eps\mathcal W\right)
+$$
+globally dlt for sufficiently small rational $\eps>0$? Choose $\eps$ so that $\eps\operatorname{mult}_A\mathcal P<1$ for every horizontal prime $A$. Prove the asserted global dlt conclusion or disprove it in a proper marked K3 family satisfying all the stated hypotheses. The additional condition
+$$
+X_i\cap\iota_{\mathrm{Co}}(X_i)\ne\varnothing
+\quad\Longrightarrow\quad
+\iota_{\mathrm{Co}}(X_i)=X_i
+\tag{A}
+$$
+on the irreducible components of $X_0$ is sufficient by the existing quotient calculation; it is not assumed in this question. Determine whether the stated global hypotheses force it, or give another proof of the original unmodified assertion. Identification of distinct meeting central components must be tracked.
+
+Separately, the full construction in @prob:dlt-quotient must produce the required marked equivariant model, its global dlt quotient, full Hurwitz boundary, conductor and stable-model comparison. If a modification is needed, construct it and prove preservation of the prescribed generic pair and markings. A theorem about that modified model does not by itself decide the preceding assertion about the original quotient.
+
+The free elliptic-translation model $xy=t$ with $(x,y,z)\mapsto(y,x,z+\tau)$, for a nonzero two-torsion point $\tau$, disproves the proposed local-to-global inference; it has not been realized as a counterexample within the required proper K3 family.
+
+**Outcome.** Without an assumption that $\mathcal E$ is nonempty, the literal unmodified global-dlt assertion is false. AEGS Example 4.16 has exchanged central components and nonnormal coefficient-one part of its boundary, obtained by gluing the normalized elliptic conductor to itself by a nonzero two-torsion translation. It satisfies the divisor-model hypotheses with $\mathcal E=\varnothing$, and slc and relative big-and-nefness remain valid. Normality of the coefficient-one components is necessary for dlt (de Fernex--Kollár--Xu, Definition 8(1), [@dFKX17]).
+
+If $\mathcal E_\eta\neq\varnothing$, condition (A) instead follows automatically. Type III forces a fixed point on an exchanged rational double curve. Type II forces reversal of the segment, with no preserved component and a preserved middle elliptic double curve. At an exchanged branch point, the smooth fixed surface meets that double curve; irreducibility puts the whole compact curve into the fixed divisor and hence into $\mathcal P$, contrary to adaptedness. Therefore failure of condition (A) forces $\mathcal E=\varnothing$, while $\mathcal E_\eta\neq\varnothing$ gives (A) and global dlt through the existing quotient calculation. The actual smooth fixed divisor is proper and flat, so it remains nonempty on the central fibre. The complete proof and primary-source check are in `research/669-central-dlt/checks/global-dlt-resolution.md` and `checks/source-review.md`. This answers the global assertion by fixed-locus type; it does not construct the adapted cusp-245 family or its stable component classification.
+:::
+
+
 ::: {.proposition #prop:cusp2-typeii-coble-root title="The Coble root at the null point is the hyperbolic-plane root $\alpha_{10}$"}
 At the null point of @prop:cusp2-root-wall-stable-type the class $\alpha_{10}$ is a $(-2)$-vector of $\overline T_{\mathrm{En}}$ and a root of a hyperbolic plane. Let $v$ be the left side of the printed relation of [@AEGS25, (3.3)] and $K$ the right side minus the left side, so that $K$ generates the kernel of the Gram matrix of [@AEGS25, Figure 5]. Then
 \[
 v^2=0,\qquad (v,\alpha_{10})=1,\qquad J(v)-v=-K,
 \]
 so $v$ is $J$-invariant modulo (3.3); with $e=\alpha_{10}+v$ and $f=v$ one has $e^2=f^2=0$, $e\cdot f=1$ and $\alpha_{10}=e-f$. The class $\alpha_{10}$ is therefore the Coble root of @prop:coble-and-unigonal-heegner-divisors(1).
-The Enriques involution acts on $T_{\mathrm{dP}}$ as $-I$, where $I$ is the lift of the folding $J$ to an involution of $T_{\mathrm{dP}}$ with $T_{\mathrm{dP}}^{I=1}=T_{\mathrm{En}}$ [@AEGS25, Lemma 3.11], and $\overline I_{\mathrm{En}}=-J$ is the same relation on the quotient $\overline T_{\mathrm{dP}}$ [@AEGS25, Lemma 3.4 and Definition 3.5]. Since $\alpha_{10}\in T_{\mathrm{dP}}$ is $I$-fixed, $I_{\mathrm{En}}(\alpha_{10})=-\alpha_{10}$: the sign is forced by $T_{\mathrm{dP}}^{I=1}=T_{\mathrm{En}}$ on one lattice, not compared across the quotient. Hence the composite $I_{\mathrm{Co}}=w_{\alpha_{10}}I_{\mathrm{En}}$ fixes $\alpha_{10}$, and modulo (3.3) the classes $\pm\alpha_{10}$ are the only $(-2)$-classes it fixes. A Coble fixed curve at this point therefore has class $\pm\alpha_{10}$.
+The Enriques involution acts on $T_{\mathrm{dP}}$ as $-I$, where $I$ is the lift of the folding $J$ to an involution of $T_{\mathrm{dP}}$ with $T_{\mathrm{dP}}^{I=1}=T_{\mathrm{En}}$ [@AEGS25, Lemma 3.11], and $\overline I_{\mathrm{En}}=-J$ is the same relation on the quotient $\overline T_{\mathrm{dP}}$ [@AEGS25, Lemma 3.4 and Definition 3.5]. Since $\alpha_{10}\in T_{\mathrm{dP}}$ is $I$-fixed, $I_{\mathrm{En}}(\alpha_{10})=-\alpha_{10}$: the sign is forced by $T_{\mathrm{dP}}^{I=1}=T_{\mathrm{En}}$ on one lattice, not compared across the quotient. Hence the cusp-lattice operator $A_{\alpha_{10}}\definedas w_{\alpha_{10}}I_{\mathrm{En}}$ fixes $\alpha_{10}$, and modulo (3.3) the classes $\pm\alpha_{10}$ are the only $(-2)$-classes it fixes. This identifies fixed $(-2)$-vectors of $A_{\alpha_{10}}$ in this cusp-lattice representation.
+
+The operator $A_{\alpha_{10}}$ must not be identified with the actual K3 covering involution of @prop:coble-cover-marking. In the standard marking the latter is $I_\Co=-\theta_\Co=w_{e_0-e_1}I_\En$ (@thm:theta-co-coordinates). If the cusp root is transported to $w_9=e_3-e_2$ as in @thm:diagram-roots-coordinates, the corresponding composite $w_{w_9}I_\En$ satisfies $w_{w_9}I_\En(e_0)=-e_0$, whereas $I_\Co(e_0)=-e_1$, so these are different operators. Moreover both send $w_9$ to $w'_9=e_5-e_4$, not to $w_9$. Thus “$A_{\alpha_{10}}$ fixes $\alpha_{10}$” is not the assertion that the covering involution fixes the vector $w_9$, and it does not define an endomorphism of $T_\Co$ evaluated at $w_9$. Identifying a cusp class with a fixed effective curve on a component of a degeneration requires the specialization and action comparison of @prob:cusp2-primed-marking-dictionary; it does not follow from this lattice calculation.
 :::
 
 ::: {.proof}
 - **<1>1.** The three identities hold for $v=3\alpha_1+2\alpha_2+4\alpha_3+6\alpha_4+5\alpha_5+4\alpha_6+3\alpha_7+2\alpha_8+\alpha_9$ and $K$ the difference of the two sides of [@AEGS25, (3.3)]; $K$ generates the kernel because the Gram matrix of the $19$ roots has rank $18$. Expanding then gives $e^2=f^2=0$, $e\cdot f=(v,\alpha_{10})+v^2=1$ and $e-f=\alpha_{10}$, and $\alpha_{10}\in\overline T_{\mathrm{En}}$ because $J$ fixes it. [Computation `computations/reports/coble_cusp2-typeii-coble-root.py`, run recorded beside it; @prop:coble-and-unigonal-heegner-divisors(1) identifies the Coble root with the $(-2)$-vector of $T_{\mathrm{En}}$.]
-- **<1>2.** $I_{\mathrm{En}}=-I$ with $T_{\mathrm{dP}}^{I=1}=T_{\mathrm{En}}$ is [@AEGS25, Lemma 3.11], and its quotient form $\overline I_{\mathrm{En}}=-J$ is [@AEGS25, Lemma 3.4 and Definition 3.5]; since $\alpha_{10}\in T_{\mathrm{En}}$ is $I$-fixed, $I_{\mathrm{En}}(\alpha_{10})=-\alpha_{10}$ and $I_{\mathrm{Co}}(\alpha_{10})=\alpha_{10}$, and $I_{\mathrm{Co}}$ commutes with $I_{\mathrm{Nik}}=J$ (@cons:coble-involution). On the span of the $19$ roots its $(+1)$-eigenspace is spanned by $\alpha_{10}$ and the nine differences $\alpha_{20-k}-\alpha_k$, which are orthogonal to $\alpha_{10}$ and of square $-4$, with radical generated by $K$; a fixed vector is therefore $x=a\alpha_{10}+y$ with $y$ in the difference lattice, so $x^2=-2a^2+y^2$ with $y^2\le0$ and $y^2=0$ only for $y\in\bZ K$. Then $x^2=-2$ forces $a=\pm1$ and $x=\pm\alpha_{10}$ modulo (3.3).
-- **<1>3.** Q.E.D. [Steps <1>1–<1>2 identify the Coble root, the sign of the Enriques action, and the fixed curve class.]
+- **<1>2.** $I_{\mathrm{En}}=-I$ with $T_{\mathrm{dP}}^{I=1}=T_{\mathrm{En}}$ is [@AEGS25, Lemma 3.11], and its quotient form $\overline I_{\mathrm{En}}=-J$ is [@AEGS25, Lemma 3.4 and Definition 3.5]; since $\alpha_{10}\in T_{\mathrm{En}}$ is $I$-fixed, $I_{\mathrm{En}}(\alpha_{10})=-\alpha_{10}$ and $A_{\alpha_{10}}(\alpha_{10})=\alpha_{10}$, and $A_{\alpha_{10}}$ commutes with $I_{\mathrm{Nik}}=J$ (@cons:coble-involution). On the span of the $19$ roots its $(+1)$-eigenspace is spanned by $\alpha_{10}$ and the nine differences $\alpha_{20-k}-\alpha_k$, which are orthogonal to $\alpha_{10}$ and of square $-4$, with radical generated by $K$; a fixed vector is therefore $x=a\alpha_{10}+y$ with $y$ in the difference lattice, so $x^2=-2a^2+y^2$ with $y^2\le0$ and $y^2=0$ only for $y\in\bZ K$. Then $x^2=-2$ forces $a=\pm1$ and $x=\pm\alpha_{10}$ modulo (3.3). The fixed-vector calculation is for $A_{\alpha_{10}}$ on this cusp representation, not for the distinct standard covering involution $I_\Co=-\theta_\Co$ identified in the proposition.
+- **<1>3.** Q.E.D. [Steps <1>1–<1>2 identify the Coble root and the signs and fixed vectors of the specified lattice actions; they do not identify a component Picard action.]
 :::
 
-::: {.theorem #thm:cusp2-no-regular-coble-involution title="No regular Coble involution at the null point"}
-Let $X$ be a smooth projective surface carrying irreducible curves $C_9,C_{10},C_{11}$ with classes $\alpha_9,\alpha_{10},\alpha_{11}$ such that $\alpha_{10}^2=-2$, $(\alpha_{10},\alpha_9)=(\alpha_{10},\alpha_{11})=1$ and $(\alpha_9,\alpha_{11})=0$. Then:
-1. no automorphism of $X$ acts on $\mathrm{NS}(X)$ as $w_{\alpha_{10}}$;
-2. no automorphism of $X$ acts as $w_{\alpha_{10}}I_{\mathrm{En}}$, so the composite $\iota_{\mathrm{Co}}=w_{\alpha_{10}}\iota_{\mathrm{En}}$ is not regular on $X$ under either convention for the sign of $I_{\mathrm{En}}$;
-3. if an involution with fixed curve of class $\alpha_{10}$ is regular on $X$, then $\iota_{\mathrm{En}}=w_{\alpha_{10}}\iota_{\mathrm{Co}}$ is not; in particular the regular Enriques involution of [@AEGS25, Theorem 4.6] and a regular Coble involution cannot both act on one model.
+::: {.theorem #thm:cusp2-no-regular-coble-involution title="Conditional effectivity obstruction on one smooth surface"}
+Let $X$ be a smooth projective surface with irreducible curves $C_9,C_{10},C_{11}$ and classes $\alpha_9,\alpha_{10},\alpha_{11}\in\mathrm{NS}(X)$ satisfying $\alpha_{10}^2=-2$, $(\alpha_{10},\alpha_9)=(\alpha_{10},\alpha_{11})=1$, and $(\alpha_9,\alpha_{11})=0$. Suppose $J$ is a specified lattice isometry on their span fixing $\alpha_{10}$ and exchanging $\alpha_9,\alpha_{11}$. Then no automorphism of $X$ acts on these classes as $w_{\alpha_{10}}$, $w_{\alpha_{10}}J$ or $-w_{\alpha_{10}}J$. In particular, two regular automorphisms of this one surface cannot have quotient action $w_{\alpha_{10}}$ on these classes.
+
+The hypotheses concern actual effective classes in $\mathrm{NS}(X)$. A period-lattice action, a cusp-quotient action or a mirror visible-cycle action satisfies them only after an explicit comparison with this Néron–Severi representation.
 :::
 
 ::: {.proof}
-- **<1>1.** $w_{\alpha_{10}}(\alpha_9)=\alpha_9+\alpha_{10}$ and $(\alpha_9+\alpha_{10},\alpha_9)=-1$. An automorphism $g$ with $g^*=w_{\alpha_{10}}$ carries $C_9$ to an irreducible curve of class $\alpha_9+\alpha_{10}$, which is distinct from $C_9$ because the classes differ, and two distinct irreducible curves on a smooth surface meet nonnegatively, so the intersection cannot be $-1$. Independently, an automorphism permutes the classes of effective divisors, while $w_{\alpha_{10}}(\alpha_{10})=-\alpha_{10}$ is not effective because $(H,-\alpha_{10})<0$ for an ample class $H$.
-- **<1>2.** Under $I_{\mathrm{En}}=-J$ of @prop:cusp2-typeii-coble-root the composite sends $\alpha_9$ to $-(\alpha_{10}+\alpha_{11})$, whose degree against an ample class is negative, so it is not effective; an automorphism would carry $C_9$ to an effective curve of that class. Under the other convention $I_{\mathrm{En}}=+J$ the composite sends $\alpha_{10}$ to $-\alpha_{10}$, and the same effectivity argument applies. [Both conventions are checked in `computations/reports/coble_cusp2-typeii-coble-root.py`.]
-- **<1>3.** If both were automorphisms then $w_{\alpha_{10}}=I_{\mathrm{Co}}I_{\mathrm{En}}^{-1}$ would be one, contradicting <1>1.
-- **<1>4.** Q.E.D. [Steps <1>1–<1>3 give the obstruction, its independence of the sign convention, and the incompatibility with a regular Enriques involution.]
+The first and second proposed actions send $\alpha_{10}$ to $-\alpha_{10}$. The third sends $\alpha_9$ to $-(\alpha_{11}+\alpha_{10})$. Each target has negative degree against an ample divisor on $X$, whereas an automorphism takes a nonzero effective divisor to a nonzero effective divisor. Thus none is induced by an automorphism. If two regular automorphisms had quotient action $w_{\alpha_{10}}$, their composition would contradict the first assertion.
 :::
 
-The obstruction of @thm:cusp2-no-regular-coble-involution is carried by the classes of the configuration and by effectivity, not by a chamber: the polarization is orthogonal to $\alpha_{10}$, so no Kähler-cone argument is available, and the curve-intersection argument does not see it. It is therefore not repaired by resolving, blowing up, or changing the divisor model, and the closing remark of @prob:algebraic-extension — that the prescribed action may be birational and may require the contraction of $ADE$ configurations before it becomes regular — is not an option at the null point but the only route.
+This theorem tests a proposed identification of the lattice action with a geometric action on a fixed smooth model. It does not prove that no genuine cusp-$245$ Coble model exists, or that resolving, blowing up, flopping or contracting cannot change the relevant effective classes and their specialization. Those operations must be followed through the comparison maps; preservation of the displayed hypotheses cannot be assumed.
 
-::: {.problem #prob:cusp2-equivariant-contraction title="Required theorem (regular Coble involution at the null point)"}
-There is a divisor model of the cusp-$2$ Type II degeneration at $\ell=(0,1,0^7,0,0^7,1,0)$ on which the direct Coble involution $\iota_{\mathrm{Co}}$ is regular, and a projective contraction of that model which
-1. is $\iota_{\mathrm{Co}}$-equivariant and contracts a locus containing the $\alpha_{10}$-curve, stable for $\iota_{\mathrm{Co}}$;
-2. is crepant for $K_X+E$;
-3. has quotient by $\iota_{\mathrm{Co}}$ with a $\frac14(1,1)$ point at the image of that curve, locally as in @prop:local-quarter, and is compatible with the KSBA limit as the Heegner parameter tends to $0$;
-4. identifies the fixed curve of $\iota_{\mathrm{Co}}$ with the class $\pm\alpha_{10}$ of @prop:cusp2-typeii-coble-root, and the conductor with the image of that curve.
+::: {.problem #prob:cusp2-equivariant-contraction title="Realize the Coble involution and its stable quotient at the Type II null point"}
+
+Research: [research#669](https://github.com/dzackgarza/research/issues/669).
+
+Construct the genuine marked cusp-$2$ Type II degeneration at $\ell=(0,1,0^7,0,0^7,1,0)$ with its direct Coble involution. After the permitted base change and modifications, prove regularity on the chosen model and construct the projective equivariant contraction, crepant for the specified log pair, whose quotient has the required $\frac14(1,1)$ local model and agrees with the KSBA limit as the Heegner parameter tends to zero.
+
+Determine the actual contracted configuration, the fixed divisor and the conductor on the normalized stable quotient. In particular establish the proposed identification of the fixed curve with the period/cusp class $\pm\alpha_{10}$ through the maps of @prob:cusp2-primed-marking-dictionary, and decide whether its image is the conductor, branch divisor, or a distinct locus in the relevant model. These are distinct geometric assertions, not consequences of the same diagram label. A negative answer to a proposed identification must concern this actual family and comparison, and must lead to the corrected construction of its stable limit.
+
+Retain the $\frac14(1,1)$ point, but do not insert a branch divisor through that contracted point: every nonidentity element of the local $\mu_4(1,1)$ action fixes only a codimension-two locus. Instead, on the crepant resolution identify the transported fixed curve $E_0$ and its quotient branch $C_0$, with $\psi^*C_0=2E_0$ and $C_0^2=-4$, and prove that $C_0$ is the curve contracted over the quarter point. After contraction, compute the global conductor and log pair separately from this resolved branch calculation. In particular, the quarter point itself is not a one-dimensional conductor and carries no new divisorial branch coefficient.
+
+The full target includes compatibility of both involutions, the exceptional-root data and the limiting polarization with the contraction. The local quotient formula @prop:local-quarter and the Enriques component type @prop:cusp2-typeii-normalization are inputs; they do not supply the required global realization.
 :::
 
-The locus in (1) is part of what the theorem must determine, and $C_9\cup C_{10}\cup C_{11}$ is not it. Although the Gram matrix on $(\alpha_9,\alpha_{10},\alpha_{11})$ is the $A_3$ Cartan matrix, neither involution preserves that configuration as a set of curves: $w_{\alpha_{10}}(\alpha_9)=\alpha_9+\alpha_{10}$ and $I_{\mathrm{Co}}(\alpha_9)=-(\alpha_{10}+\alpha_{11})$ are not classes of curves of the configuration, and $w_{\alpha_{10}}$ negates $\alpha_{10}$ so it does not preserve the class of $C_{10}$ either. A contraction of $C_9\cup C_{10}\cup C_{11}$ alone therefore cannot be equivariant for either involution, and the $A_3$ is only the linear span of the curves whose existence @prob:cusp2-primed-marking-dictionary would give.
+The displayed pairings of $\alpha_9,\alpha_{10},\alpha_{11}$ do not by themselves supply a contractible equivariant curve configuration. If these are identified with the actual effective classes and actions of @thm:cusp2-no-regular-coble-involution, the effectivity obstruction must be resolved in the choice of model or the action comparison. A calculation in the period or cusp lattice alone neither constructs that configuration nor rules out all genuine models.
 
-What (1)–(4) must decide is whether $\iota_{\mathrm{En}}$ is regular, birational, or only a class action at the limit; no part of it is supplied by [@AEGS25, Theorem 4.6 or Proposition 6.1], which give commuting pairs $(\iota_{\mathrm{dP}},\iota_{\mathrm{En}})$ and no pair involving $\iota_{\mathrm{Co}}$, and by @thm:cusp2-no-regular-coble-involution, on a smooth model carrying irreducible curves of the classes $\alpha_9,\alpha_{10},\alpha_{11}$ with the pairings displayed there, the two involutions cannot both be regular. A dlt model for the birational Enriques involution, such as the one of [@AEGS25, Remark 4.11], is not by itself such a model. @prob:algebraic-extension, @prob:dlt-quotient and @prob:component-classification remain the obligations of research#669; this local Type II model neither supplies nor replaces them.
+::: {.remark #rmk:cusp2-delpezzo-negates title="Period anti-invariance is not an action on effective component curves"}
+On the period lattice $T_{\mathrm{dP}}$, [@AEGS25, Lemmas 3.4 and 3.11] give $I_{\mathrm{dP}}=-\mathrm{id}$ and $I_{\mathrm{En}}=-I$, with $T_{\mathrm{dP}}^{I=1}=T_{\mathrm{En}}$. These are statements about that representation and its induced cusp quotient. They do not say that the del Pezzo involution negates effective curve classes on the components of a divisor model. Identifying a cusp root with a mirror visible cycle or an actual component curve requires specifying the different lattices, specialization maps and equivariance; the signs need not be transferred by using the same symbol $\alpha_i$.
 
-::: {.remark #rmk:cusp2-delpezzo-negates title="The del Pezzo involution negates every root class"}
-[@AEGS25, Lemma 3.4] writes $I:=-I_{\mathrm{En}}=I_{\mathrm{dP}}I_{\mathrm{En}}=I_{\mathrm{Nik}}$ and [@AEGS25, Lemma 3.11] lifts $J$ to $I$ with $T_{\mathrm{dP}}^{I=1}=T_{\mathrm{En}}$. On $T_{\mathrm{En}}$ one has $I=+1$ and $I_{\mathrm{En}}=-1$, and on the $(-1)$-eigenspace of $I$ the signs are reversed; both cases give $I_{\mathrm{dP}}=I\cdot I_{\mathrm{En}}=-1$. So the chain in [@AEGS25, Lemma 3.4] is an operator identity because $I_{\mathrm{dP}}$ restricts to $-\mathrm{id}$ on $T_{\mathrm{dP}}$, and the del Pezzo involution negates every one of the $19$ root classes. By the effectivity argument of @thm:cusp2-no-regular-coble-involution<1>1, $\iota_{\mathrm{dP}}$ is therefore not regular on a model carrying those classes either: at the null point both the Enriques and the del Pezzo involutions are birational on the central fibre, which is what [@AEGS25, Theorem 4.6] already allows by producing them on the threefold.
+In [@AEGS25, Theorem 4.6] the regular involutions of the general divisor model act on the threefold over the base. Their restrictions to its invariant central fibre are regular: base change of an automorphism and of its inverse again gives inverse morphisms. Thus a regular threefold involution cannot become only birational upon restriction to that central fibre. The birational actions on more general models discussed in [@AEGS25, Remark 4.11] concern a different model and require the stated modifications. Neither assertion constructs the additional Coble involution sought here.
 :::
 
 ::: {.warning #warn:cusp2-wall-typeII title="The earlier Type III ${}^{\prime}A'_{15}$ reading of this wall is a departure"}
@@ -275,14 +385,14 @@ This proposition places the named point on the Type II boundary of the cusp-$2$ 
 
 ### The Coble marking at the primed Type III point {#sec-primed-marking}
 
-::: {.proposition #prop:cusp2-primed-coble-marking title="The Coble root is the middle curve of the primed ${}^{\prime}A'_{15}$ configuration"}
+::: {.proposition #prop:cusp2-primed-coble-marking title="Conditional curve location in the primed ${}^{\prime}A'_{15}$ configuration"}
 Let $\ell_2=\ell_3=\ell_{17}=\ell_{18}=1$ and all other $\ell_i=0$, so that $G=\{\alpha_1,\alpha_4,\ldots,\alpha_{16},\alpha_{19}\}$ is the fifteen-node path $\alpha_1-\alpha_4-\cdots-\alpha_{16}-\alpha_{19}$. Then, modulo the curve-level visible-curve dictionary of @prob:cusp2-primed-marking-dictionary, the class $\alpha_{10}$ is the class of the middle $(-2)$-curve $C_{10}$ of the ${}^{\prime}A'_{15}$ configuration of the central fibre: $C_{10}$ is an interior curve of that component, it meets the curves $C_9$ and $C_{11}$ once each and no other curve of the configuration, and it is the unique curve of the configuration with class $\alpha_{10}$.
 :::
 
 ::: {.proof}
 - **<1>1.** $G$ is the path above and $\alpha_{10}$ is its eighth vertex; its only neighbours in $G$ are $\alpha_9$ and $\alpha_{11}$, with $(\alpha_{10},\alpha_9)=(\alpha_{10},\alpha_{11})=1$ and $(\alpha_{10},\alpha_i)=0$ for the remaining $i\in G$; $J$ fixes $\alpha_{10}$ and swaps the two halves. [Computation `computations/reports/coble_cusp2-primed-marking.py`.]
 - **<1>2.** Perturb $\ell_{10}=\varepsilon>0$ with the other coordinates fixed. What the sources give is the *class-level* statement, not a surface: $\alpha_{10}$ is a root of the cusp lattice, so $\alpha_{10}^2=-2$ [@AEGS25, Figure 5]; $\ell_{10}=\lambda\cdot\alpha_{10}$ [@AEGS25, Definition 4.1]; and under the mirror identification $\varphi_*[\omega]=\lambda$ [@AET23, Theorem 2.43], $[\omega]\cdot\alpha_{10}=\ell_{10}=\varepsilon$, so the symplectic area tends to $0$ as $\varepsilon\to0$. The generic visible-surface construction is not available at this edge: [@AET23, Construction 2.39] starts from a generic $IAS^2$ and [@AET23, Example 2.41] computes the square $-2$ from two nodal fibres, whereas the two ends of the $\alpha_{10}$ edge at Example 4.15 are the charge-$10$ $D_8$ components, of type $I(2,2,6)$ [@AET23, Table 2]. Their total monodromy is a product $M_u^2M_v^2M_w^6$ of unit shears along the three rays: for $u=(1,0)$, $v=(0,1)$, $w=(-1,-1)$ the unit shears $M_u=\begin{pmatrix}1&1\\0&1\end{pmatrix}$, $M_v=\begin{pmatrix}1&0\\-1&1\end{pmatrix}$, $M_w=\begin{pmatrix}0&1\\-1&2\end{pmatrix}$ give $M_u^2M_v^2M_w^6=\begin{pmatrix}3&-4\\4&-5\end{pmatrix}$ with $\det(M-\mathrm{id})=4\ne0$, so there is no nonzero invariant vector and no constant field along the edge satisfies the boundary condition of Construction 2.39. The class-level statement is therefore the whole of what the sources supply here; realizing it as a curve is the dictionary of @prob:cusp2-primed-marking-dictionary.
-- **<1>3.** The visible curves of the roots in $G$ are the curves of the $ADE$ configuration of the component: [@AE22, §"Colliding singularities and non-generic type III models"] states that for $\lambda^2>0$ "these $ADE$ diagrams correspond to collections of visible curves connecting the $I_1$ singularities", and [@AE22, §"Visible curves on IAS"] that the visible curves "are in a bijection with some of the simple roots $\alpha_i$". Hence $\alpha_{10}$ names a curve $C_{10}$ of the configuration, and the class of $C_{10}$ is $\alpha_{10}$.
+- **<1>3.** Assume the curve-level dictionary stipulated in the proposition: the selected root lattice maps isometrically to the classes of the actual exceptional curves in the specified component, with the decorations and boundary intersections stated in @prob:cusp2-primed-marking-dictionary. Under this hypothesis $\alpha_{10}$ maps to the middle curve $C_{10}$. The diagram-level descriptions in [@AE22, §§"Colliding singularities and non-generic type III models", "Visible curves on IAS"] motivate that comparison; they do not supply the missing specialization map or its compatibility with the Coble involution in this collision.
 - **<1>4.** Two distinct irreducible curves cannot share a $(-2)$-class: their intersection would equal $-2$. The classes of the configuration's curves are the root basis of the $A_{15}$ lattice, so the curve of class $\alpha_{10}$ is the vertex $\alpha_{10}$ of the path.
 - **<1>5.** That curve is interior to the component and meets only $C_9$ and $C_{11}$: the chain curves are the exceptional curves of the resolution of the component's canonical model, and adjunction with $K_V=-D$ gives $-2=E_i^2+K_V\cdot E_i=E_i^2-D\cdot E_i$, that is $E_i\cdot D=2+E_i^2=0$, for each of them, so the chain is disjoint from the anticanonical cycle $D$; and $(E_i,E_j)$ is the $A_{15}$ Cartan pairing, so $C_{10}$ meets exactly its two neighbours, once each.
 - **<1>6.** Q.E.D.
@@ -294,13 +404,28 @@ One labelling the sources do not fix: the two ends of the chain are labelled by 
 
 The charge bookkeeping is consistent with this and does not enter the proof. At Example 4.15 the two ends of the $\alpha_{10}$ path are the two charge-$10$ components; that is not read off the figure but follows from [@AE22, `def:charge` and `thm:friedman-miranda`] together with the component list of [@AEGS25, §4.4]: $(V_1,D_1)$ and $(V_4,D_4)$ are toric, so $Q=0$; $(V_2,D_2)\cong(\mathbb F_1,\hat L+C)$ has $\hat L^2=1$, $C^2=3$ and $Q=12+(-1-3)+(-3-3)=2$, and its two copies contribute $4$; the two copies of $V_3$ are isomorphic and share $24-4=20$, so each has charge $10$. At the primed point no component list is given, so the analogous corner-by-corner split is not an independent input; what the sources give is the component's charge, $n+3=18$ for the $(1+1)$ shape ${}^{\prime}A'_n$ [@AE22, Table "Types of $ADE$ surfaces"], together with the total $24$, and $J$ would split whatever charge sits at the vertex evenly between the two ends of the collapsed path. No step of the marking uses either count.
 
-::: {.problem #prob:cusp2-primed-marking-dictionary title="The curve-level visible-curve dictionary"}
-At $\ell_i=0$, the visible curve of the root $\alpha_i$ is the $(-2)$-curve of the $ADE$ configuration indexed by $\alpha_i$: a bijection between the visible curves indexed by $G$ and the $(-2)$-curves of the cbec of the corresponding anticanonical pair which is an isomorphism of intersection graphs, is compatible with the decorations of the embedded subgraph, and is canonical up to the automorphisms of the decorated diagram. [@AE22] states this correspondence at the level of diagrams and calls its visible-curve section a sketch; [@AET23] constructs the visible surfaces together with their classes, squares and areas and identifies the classes with the roots, but does not state the curve-level limit at a collision. The marking of @prop:cusp2-primed-coble-marking rests on this dictionary; expanding it is the one statement that would make the marking unconditional.
+::: {.problem #prob:cusp2-primed-marking-dictionary title="Specialization, visible cycles and effective component curves"}
+
+Research: [research#669](https://github.com/dzackgarza/research/issues/669).
+
+For the actual null Type II and primed Type III realizations, construct and compare all maps needed to pass from a period root to the proposed effective curve and involution action. Keep distinct:
+
+1. the full K3 cohomology/period-lattice representation and its isotropic cusp quotient;
+2. the mirror homology class and visible-cycle realization on the integral-affine model, including the singularity collision;
+3. the root lattice of the actual $ADE$ configuration in $\mathrm{NS}(V^\nu)$ of a specified normalized central component;
+4. the restrictions of the regular or birational algebraic involutions on the chosen divisor model, its contractions and its normalized quotient.
+
+Specify the domain on which each specialization or mirror map is defined, its kernel and any saturation, its pairing and sign convention, and its compatibility with the relevant involution. In particular, do not posit a map from every period class to an effective component divisor. For the selected vanishing roots, prove the required bijection with actual $(-2)$-curves, preservation of intersection numbers, boundary/disjointness and priming decorations, and the uniqueness up to the stated decorated-diagram automorphisms. Determine which curves are fixed pointwise, exchanged or contracted, and identify their branch and conductor images separately.
+
+The area identity $\lambda\cdot\alpha_i=\ell_i$, a collision graph and a cusp-lattice fixed-vector calculation do not supply those comparisons. The full dictionary is needed for the unconditional marking in @prop:cusp2-primed-coble-marking and for the actual contraction in @prob:cusp2-equivariant-contraction. Its general Coble realization is part of @prob:affine-realization and @prob:algebraic-extension, with the actual affine construction and compatible triangulation as inputs.
 :::
 
 ## Required realization theorem {#sec-affine-realization}
 
 ::: {.problem #prob:affine-realization title="Which marked integral-affine spheres occur as actual Coble degenerations?"}
+
+Research: [research#785](https://github.com/dzackgarza/research/issues/785), [research#655](https://github.com/dzackgarza/research/issues/655).
+
 For every sufficiently divisible monodromy invariant in each direct Coble cusp chamber, is there a K3 divisor model $(\mcx,\mcr,\mce)\too(C,0)$ realizing the prescribed marked sphere as its dual complex? Which choices of component periods and gluing parameters realize its markings and extend its affine symmetries to the algebraic involutions of @prob:algebraic-extension? Conversely, does every direct Coble degeneration admit such a model after finite base change and an allowed dlt modification?
 :::
 
@@ -313,6 +438,9 @@ AEGS use limiting-period conditions and invariant component/gluing parameters to
 The Coble version must also retain the exceptional root.
 
 ::: {.problem #prob:algebraic-extension title="Required theorem (algebraic extension of the tuple of integral-affine data)"}
+
+Research: [research#669](https://github.com/dzackgarza/research/issues/669).
+
 A general divisor model with direct Coble monodromy admits commuting regular involutions $\iota_{\Co}$ and $\iota_{\mathrm{dP}}$ such that
 
 \[
@@ -344,6 +472,9 @@ The natural crepant pair is
 \]
 
 ::: {.problem #prob:dlt-quotient title="Required theorem (direct dlt quotient)"}
+
+Research: [research#669](https://github.com/dzackgarza/research/issues/669).
+
 After the prescribed dlt modification, the above pair is dlt over the base; its fibers are slc; the boundary contains no prohibited log canonical center; and
 
 \[
@@ -375,6 +506,9 @@ Where finite generation, base change and the stable-pair hypotheses have been es
 The geometric input is the decorated integral-affine sphere, its surgery and collision data, the associated divisor model, and the dlt quotient. Apply the construction and stable-contraction steps of [@AEGS25, §4.4, §4.6, Definition 4.7, Proposition 4.8 and Corollary 4.9], with the Coble hypotheses proved, and compare the resulting component types and gluing with [@AEGS25, §§6--7]. The regions in which stable combinatorial type is constant must then be related to the proposed semifan using [@AE23, Theorem 9.3] and the geometric argument of [@AEGS25, Theorem 5.9]. The [literature tree](#sec-coble-annotated-bibliography) identifies the upstream realization, surgery and divisor theorems.
 
 ::: {.problem #prob:stable-proj title="The stable contraction and its geometric classification"}
+
+Research: [research#669](https://github.com/dzackgarza/research/issues/669), [research#740](https://github.com/dzackgarza/research/issues/740).
+
 For every admissible Type II and Type III Coble degeneration constructed from the specified affine data, determine which curves, components and conductor strata the above log canonical model contracts. Prove the required relative generation and base change, identify the surviving component pairs and their gluing, and prove that the output is the stable family with the prescribed generic pair. Compare this family with $(V^\sharp,\epsilon R^\sharp)$ only after proving the resolved-to-contracted comparison of @qst:coble-resolved-contracted-ksba-comparison. Show that the construction realizes all the boundary types claimed in @prob:component-classification. These are the geometric obligations of research#669 and #740.
 :::
 
@@ -391,6 +525,9 @@ D+\frac{1+\epsilon}{2}C+\epsilon R
 \]
 
 ::: {.problem #prob:component-classification title="Which component pairs actually occur on the KSBA boundary?"}
+
+Research: [research#669](https://github.com/dzackgarza/research/issues/669), [research#740](https://github.com/dzackgarza/research/issues/740).
+
 Which finite Type III and affine Type II component pairs arise in direct Coble stable limits? For each type, what are its equations or toric model, involution, quotient singularities, branch divisors, decorations, and stable contraction? Which degeneration realizes each type, and why does every component of a direct stable limit occur in the classification?
 :::
 

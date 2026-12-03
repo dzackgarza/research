@@ -1,0 +1,110 @@
+# Independent mathematical review of the adapted-model reduction
+
+The bounded proofs were written by members `m3`, `m4`, `m6`, `m7` and `m8` of
+`smx738il0`, not by the orchestrator. The orchestrator read them independently,
+including the final copied statement of the residue lemma, before accepting them.
+The final Type II note differs from its submitted form only by removing a
+printed-page parenthetical from a citation; no mathematical wording was changed.
+
+## Direct family and ampleness
+
+The source page `prop:local-operators`,
+`prop:del-pezzo-type-on-the-resolution`, `prop:tuple-of-the-construction`,
+`prop:det-saturation-del-pezzo`, and `lem:face-at-H` establish the fixed loci,
+the minimal $A_1$ resolution, the genus-eight normalized ramification curve,
+the two transverse intersections with $E$, and the unique $H$-null effective
+class $E$. Pulling back the ramification class changes it by one copy of $E$:
+$(R+mE).E=2-2m$ and $2H.E=0$, hence $m=1$. Thus $R=2H-E$ and the stated
+positivity and $(3,3,1)$ invariants follow. This verifies genuine geometry on
+the accepted arc, not the discarded $F_4$ family. AE22's $g=0$ ramification
+choice is the covering fixed divisor, whereas the genus-eight divisor belongs
+to the separate dP problem. A simultaneous common-family recognizability step
+is not inferred.
+
+## Type II and the arc chamber
+
+For the limit lattice, $S_{Co}$ is orthogonal to the Type II summand inside
+$T_{Co}$. On each actual involution, $T_{Co}$ is negated. Thus the two plus/minus
+rank pairs are $(11,7)$ and $(3,15)$. Restricting a period to $S_{dP}\subset
+S_{Co}$ makes dP anti-invariance necessary from covering anti-invariance, but
+only as a map to $E[2]$, not identically zero. The $S$-kernel component gives
+both vanishing conditions. This is only a necessary period constraint.
+
+Theorem B24 gives the exact $A$-ample complement through the root hyperplanes
+$d^2=-2$ and $d.A=0$. Riemann--Roch makes one sign of $d$ effective there, and
+$A$ consequently cannot be ample. No arbitrary AE22 $F_S$ smoothing can evoke
+the accepted marked arc without factorizing through this locus. AET19 Theorem
+6.35 confirms that non-general central fibres can carry only a birational
+extension of the wanted action.
+
+## Full-lattice primitivity and residue
+
+If the null class were $k\mu+c\eta$ with $k\ge2$, the corresponding transvection
+gives $N_0=kM$. Integrality of $M$ on the full K3 lattice forces $k=2$ from
+the content-two restriction to $T_{Co}$. Then $M$ is trivial on $S_{Co}$ and
+its discriminant; unimodular gluing would force the half-transvection to be
+trivial on $A_{T_{Co}}$, contrary to the explicit $E_8(2)$ leakage. AE23
+Theorem 3.13 consequently gives one elliptic double curve and two components.
+
+The relative canonical character remains $-1$ when an involution extends
+regularly. Using $dt/t\wedge\sigma$, component exchange would preserve the
+elliptic $1$-form and induce $+1$ on $H^1(D)$, whereas specialization identifies
+that group with the rank-two plane negated by the involution. The action
+therefore preserves each component and is $z\mapsto-z+b$ on the elliptic curve.
+Its four fixed points exclude the whole curve from either central fixed divisor.
+Pure dimension from the relative Cartier closures excludes any central
+component, and Type II has no triple points. AEGS Proposition 4.8 is used for
+the residue mechanism only, without applying its model hypotheses here.
+
+## Generic product section
+
+The section argument requires the finite $G$-orbit of chosen stratum points.
+Relative basepoint-freeness makes all central evaluations surjective. A general
+central section avoids the finitely many proper evaluation hyperplanes and
+lifts globally. At every orbit point each translated section is nonzero, so
+their product misses every component, double curve and triple point. The
+permuted tensor action makes the product invariant. Positive multiples of the
+punctured class, flat closures and the exact-$N_0$ statement retain their stated
+scopes. AET Theorem 3.14/Claim 3.15's ramified Newton-fan repair is neither used
+nor silently specialized to base index one.
+
+## Crepant choices and independent exact check
+
+On $xy=uv$, $(x,u)$ and $(x,v)$ define the distinct small resolutions and are
+interchanged by $(x,y,u,v)\mapsto(x,y,v,u)$. Neither ideal is principal in the
+regular local ring at the vertex: each has two-dimensional image modulo the cube
+of the maximal ideal. This establishes precisely why stable regularity does not
+supply a regular crepant lift; no occurrence on the accepted arc is inferred.
+
+`verify_adapted_reduction.py` was run with `python3 -u`. It finally exited 0
+and printed the discriminant leakage check successfully. The earlier coordinate,
+sign and rectangular-solve mistakes were in the new checker and were corrected;
+none was promoted to a mathematical counterexample.
+
+## Boundary of the review
+
+No simultaneous regular nef Kulikov chamber was constructed or proved to be
+$G$-fixed. No divisor/Kulikov completion, global dlt quotient, normalized
+conductor, stable contraction or component gluing was accepted on that basis.
+The unramified transport certificate and split-square rejection do not supply it.
+The spec-kit run remains paused, the total ledger remains NOT YET, and no broad
+suite, engineering test suite, book render, compilation or QC gate was run.
+
+## Actual normalized formal cover (after bounded technical review)
+
+The oldest split-square test is not used as an input for this conclusion. On
+the accepted generic Horikawa fibre, $F$ is the invariant branch section of the
+actual $(4,4)$ double cover. Taking $v$ to be its least coefficient valuation,
+$f=t^{-v}F$ is integral with at least one unit coefficient. If $v$ has parity
+$\delta$, then $\lambda=t^{(\delta-v)/2}$ gives
+$(\lambda z)^2=t^{\delta-v}F=t^\delta f$, exactly the normalization in the
+accepted report. The involutions use the same cover-coordinate negation and
+act regularly after the rescaling; the chosen Linearized $(2,2)$ root permits
+their integral extension. The finite-cover dualizing formula has trivial
+$\omega_{Y_R/R}\otimes\mathcal O_Y(2,2)$ and is valid before any resolution.
+
+No coefficient data or SNC central fibre is inferred from this construction.
+Odd $\delta$ has $w^2=0$ centrally and is nonreduced; even $\delta$ still
+requires the birational reduced-SNC $K$-trivial modification and the same
+simultaneous regularity/adaptedness checks. The earlier broad adaptation review
+does not turn this into a Kulikov model.

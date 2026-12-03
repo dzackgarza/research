@@ -3,7 +3,7 @@
 ### Coble surfaces with \( 1\leq n\leq 10 \) boundary components {#coble-surfaces-with-1leq-nleq-10-boundary-components}
 
 ::: {.remark #rmk:researchstatement-4}
-For $S$ a Coble surface of *K3 type*, one can write $\abs{-2K_S}=\{C\}$ where $C = C_1 + \cdots + C_n$, with each $C_i$ an irreducible curve on $S$. The $C_i$ are referred to as *boundary components*, and it is known that $1\leq n \leq 10$. The moduli spaces $F_{\Co, n}$ for $n\geq 2$ have not yet appeared in the literature, but are amenable to a similar study as the $n=1$ case. Let $\Sigma$ be a general *Coble set* of points in ${\PP^2}$, so that the blowup $S$ of ${\PP^2}$ along the points of $\Sigma$ is a Coble surface double covered by a K3 surface $X$ branched along $C$. Following a similar construction as that described in @rmk:divisors-for-coble-compactification yields a collection of primitively embedded sublattices $L_1,\cdots, L_{10}$ in $\Pic(X)$. These are 2-elementary lattices with invariants $(r=10+n, a=12-n,\delta)$, described in [@CDL25, Table 5.1, p. 553] and reproduced in @fig:coble-boundary-components-table.
+For $S$ a Coble surface of *K3 type*, one can write $\abs{-2K_S}=\{C\}$ where $C = C_1 + \cdots + C_n$, with each $C_i$ an irreducible curve on $S$. The $C_i$ are referred to as *boundary components*, and it is known that $1\leq n \leq 10$. The moduli spaces $F_{\Co, n}$ for $n\geq 2$ have not yet appeared in the literature, but are amenable to a similar study as the $n=1$ case. Let $\Sigma$ be a general *Coble set* of points in ${\PP^2}$, so that the blowup $S$ of ${\PP^2}$ along the points of $\Sigma$ is a Coble surface double covered by a K3 surface $X$ branched along $C$. Following a similar construction as that described in @rmk:divisors-for-coble-compactification yields eleven invariant-lattice types $L_{n,\delta}$, primitively embedded in $\Pic(X)$: one for each $1\le n\le10$ except for the two types $(n,\delta)=(8,0),(8,1)$. These are 2-elementary lattices with invariants $(r=10+n, a=12-n,\delta)$, described in [@CDL25, Table 5.1, p. 553] and reproduced in @fig:coble-boundary-components-table.
 
 | $n$ | $\abs{\Sigma}$ | $K_{\mathrm{V}}^{2}$ | $(r, a, \delta)$ | $S$ | $T=S^{\perp}$ |
 |---:|---:|---:|:---:|:---|:---|
@@ -19,11 +19,11 @@ For $S$ a Coble surface of *K3 type*, one can write $\abs{-2K_S}=\{C\}$ where $C
 | 9 | 18 | -9 | $(19,3,1)$ | $\mathrm{A}_{1} \oplus \mathrm{II}_{1,1}(2) \oplus \mathrm{E}_{8}^{\oplus 2}$ | $\mathrm{I}_{2,1}(2)$ |
 | 10 | 19 | -10 | $(20,2,1)$ | $\mathrm{A}_{1}^{\oplus 2} \oplus \mathrm{II}_{1,17}$ | $\langle 2\rangle^{\oplus 2}$ |
 
-: 10 irreducible families of K3 surfaces corresponding to Coble surfaces with $1\leq n\leq 10$ boundary components. Here $S$ is the algebraic lattice and $T$ is the transcendental lattice. {#fig:coble-boundary-components-table}
+: Eleven irreducible families of K3 surfaces corresponding to Coble surfaces with $1\leq n\leq 10$ boundary components, with two components for $n=8$. Here $S$ is the algebraic lattice and $T$ is the transcendental lattice. {#fig:coble-boundary-components-table}
 :::
 
 ::: {.remark #rmk:researchstatement-5}
-This collection coincides precisely with the \( g=0 \) line of Nikulin's triangular table of 2-elementary lattices [@AE22, Fig. 1], and applying the period domain construction to these lattices yields ten moduli spaces \( F_{\Co, n} \) for \( 1\leq n \leq 10 \). The \( n=1 \) case is the subject of my current work.
+This collection coincides precisely with the \( g=0 \) line of Nikulin's triangular table of 2-elementary lattices [@AE22, Fig. 1], and applying the period-domain construction to these lattices yields eleven componentwise period quotients \(F_{\Co,n,\delta}\), with two types at \(n=8\). The notation \(F_{\Co,n}\) retains both types when \(n=8\). The \( n=1 \) case is the subject of my current work.
 
 I conjecture that the moduli spaces and the boundaries of their compactifications for the cases \( 2\leq n \leq 10 \) can be described using similar techniques, which would be the first explicit study of their boundaries in the literature.
 Most immediately, I have computed several of the boundary incidence diagrams of their Baily-Borel compactifications using algorithms described in [@AE22], and the remaining ones are similarly computable.
@@ -35,8 +35,7 @@ Under this assumption, [@AEH24, Thm. 3.24] can be applied to identify the KSBA c
 I conjecture that these semifans are either refinements or coarsenings of the canonical Coxeter fans at the Baily-Borel cusps, and can be described in an explicit way, using an extension of the theory of ADE surfaces developed in [@AT17].
 
 Moreover, from this data one can extract a classification of dlt models for KSBA stable limits of such surfaces, giving a first description of \( \del \overline{F_{\Co, n}} \), as our previous paper [@AEGS25] did for numerically polarized Enriques surfaces.
-Finally, by [@CDL25, Prop. 5.4.6], for each lattice of rank \( 10+n \) in @fig:coble-boundary-components-table, there is an embedding \( F_{\Co, n}\hookrightarrow F_{\En} \) the moduli space of Enriques surfaces as constructed from \( E_{10}(2) \)-polarized K3 surfaces.
-Thus the data of integral affine structures, and hence dlt and stable models, can be understood by studying restrictions of the K3 boundary data described in [@AE22].
+Finally, the lattice comparison of [@CDL25, Prop. 5.4.6] motivates the componentwise period correspondence with \(E_{10}(2)\)-polarized K3 surfaces. Any resulting map for \(F_{\Co,n,\delta}\) must use its actual integral stabilizer and distinguish the ambient Enriques arithmetic quotient \(F^K_{\En}\) from its smooth Enriques moduli open. Establishing the componentwise family maps, their exact images and the induced group restrictions is @qst:coble-n-moduli-comparison. The intended integral-affine, dlt and stable-model comparison is the restriction programme of @qst:coble-n-semifan-identification using the K3 boundary data of [@AE22].
 :::
 
 ### Nodal Enriques surfaces

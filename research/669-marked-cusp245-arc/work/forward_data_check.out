@@ -1,0 +1,34 @@
+--- X^sharp / X^ side (prop:one-node-family, prop:tuple-of-the-construction) ---
+OK  H^2: got 4, want 4
+OK  D^2: got -2, want -2
+OK  H.D: got 0, want 0
+OK  R^2 = (pi^*O(2,2))^2: got 16, want 16
+OK  2g(R)-2 = R^2  => g(R): got 9, want 9
+OK  Rhat^2 (strict transform) = 14: got 14, want 14
+OK  Rhat.D = 2: got 2, want 2
+OK  Rhat + D = 2H: got (Fraction(2, 1), Fraction(0, 1)), want (Fraction(2, 1), Fraction(0, 1))
+OK  2g(Rhat)-2 = Rhat^2 => g(Rhat) (geometric genus, 1 node): got 8, want 8
+--- quotient by iota_Co: S = X^/iota_Co, C = q(D) ---
+OK  h^sharp^2 = H^2/2: got 2, want 2
+OK  C^2 = (2D)^2/2: got -4, want -4
+OK  Wbar^2 = R^2/2: got 8, want 8
+OK  Wbar.C = (R.2D)/2: got 0, want 0
+--- contraction mu : S -> Z, mu^* Wbar = W + C/2 (prop:coble-two-pair-log-volumes) ---
+OK  coefficient a in mu^*Wbar = W + aC (from W.C=2, C^2=-4): got 1/2, want 1/2
+OK  W^2 = (mu^*Wbar)^2 + C^2/4: got 7, want 7
+OK  W.C = -C^2/2: got 2, want 2
+OK  (W + C/2)^2 = W^2 + W.C + C^2/4: got 8, want 8
+OK  (mu^*Wbar)^2 = Wbar^2 (mu birational): got 8, want 8
+--- Lefschetz / lattice ranks (prop:tuple-of-the-construction (5), prop:one-node-period-image) ---
+OK  rank S_Co = (chi(Fix)+20)/2, Fix = k rational curves: got 11, want 11
+OK  rank S_dP = (chi(Fix)+20)/2, Fix = normalization of branch curve: got 3, want 3
+OK  rank T_Co = 22 - rank S_Co: got 11, want 11
+OK  dim D(T_Co) = rank T_Co - 2: got 9, want 9
+OK  dim B - fibre dim = 11 - 2: got 9, want 9
+--- dimension of the one-node base B (prop:one-node-family) ---
+OK  dim H^0(O(4,4))^tau (tau-invariant (4,4) monomials): got 13, want 13
+OK  projective dim |O(4,4)^tau|: got 12, want 12
+OK  dim H_p = {f(p)=0}: kills the corner monomial x^4y^4: got 11, want 11
+OK  dim B (node at p is an open condition): got 11, want 11
+
+27 checks, 0 failures

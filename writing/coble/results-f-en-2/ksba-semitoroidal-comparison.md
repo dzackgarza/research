@@ -51,10 +51,13 @@ Let $B$ be the closure of the image of $\fentwo$ in $\ksbacpt{\fttz}$ (@prop:enr
 
 3. The semifans $\semifan{F}_k$ are the generalized Coxeter semifans (@def:generalized-coxeter-semifan) of the folded Coxeter--Vinberg diagrams (@def:coxeter-vinberg-diagram) of @prop:fen2-folded-coxeter, in which the irrelevant roots are the foldings (@def:folding-bc) of the irrelevant roots of $\semifan{F}_{\ram}$ [@AEGS25, Sec. 5.2, Def. 5.4, Lem. 5.5].
 
-4. The family of KSBA-stable pairs (@def:ksba-compactification) over $\normalize{B}$ gives a family over the induced compactification of $\fentwo$, and the normalization of this compactification is $\semifancpt{\fentwo}{\semitorfan}$ for the collection $\semitorfan = \theset{\semifan{F}_k}_{k=1}^5$ [@AEGS25, proof of Thm. 5.9].
+4. The published coarse classifying morphism from $\normalize{B}$ identifies it with the normalization of the Enriques KSBA closure, namely $\semifancpt{\fentwo}{\semitorfan}$ for $\semitorfan=\{\semifan{F}_k\}_{k=1}^5$ [@AEGS25, proof of Thm. 5.9]. The actual tautological families are on the corresponding stacks; their comparison and inertia are [qst:enriques-nl-classifying-descent](https://github.com/dzackgarza/research/blob/main/writing/dissertation/sections/3-part-main-theorem/6-chapter/500-descent-semitor.md#qst:enriques-nl-classifying-descent).
 :::
 
-::: {.conjecture #conj:descent_semitoroidal_data_En2 title="Projectivity of $\normalize{B}$"}
+::: {.corollary #conj:descent_semitoroidal_data_En2 title="Projectivity of the normalized Noether--Lefschetz closure"}
+The normalization $B^\nu$ of the reduced Noether--Lefschetz closure $B$ is projective.
+:::
 
-The normalization $\normalize{B}$ of the Noether--Lefschetz closure (@def:nl-locus-enriques) $B$ is a projective variety (@def:projective-variety).
+::: {.proof}
+The coarse KSBA space is projective [@AEGS25, §2.4], and $B$ is closed in it, hence projective. Normalization of a variety over $\CC$ is finite, and the normalization of a projective variety is projective (Stacks Project, Lemma 33.27.2, Tag 0GK4 [@stacks-0GK4]). This is the first assertion of [prop:normalization-pullback-family](https://github.com/dzackgarza/research/blob/main/writing/dissertation/sections/3-part-main-theorem/6-chapter/500-descent-semitor.md#prop:normalization-pullback-family) and is not an open conjecture about family descent.
 :::

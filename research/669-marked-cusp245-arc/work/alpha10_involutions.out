@@ -1,0 +1,35 @@
+== 1. the two candidate operators ==
+  I_Co := -theta_Co
+PASS I_Co = w_alpha . I_En, alpha = e_0-e_1
+PASS w_alpha . I_En  !=  w_{w_9} . I_En  (different operators)
+  (w_alpha.I_En)(e_0) = [Fraction(0, 1), Fraction(-1, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)]
+  (w_w9.I_En)(e_0)   = [Fraction(-1, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)]
+PASS both send w_9 to w_9' (they agree on the cusp root)
+PASS so even w_{w_9}.I_En does NOT fix the vector w_9 in the standard marking
+  they differ exactly by the reflection: w_alpha.I_En = w_{w_9}.(w_{w_9}.w_alpha).I_En, and
+  w_{w_9}.w_alpha is a product of two disjoint reflections (on U_1 and on U_2).
+== 2. the cusp root plane is not I_Co-stable ==
+PASS I_Co(e_2) = e_4 in W' and I_Co(e_3) = e_5 in W', so I_Co(W) = W'
+PASS I_Co does not preserve W (e_4 is not in W)
+PASS I_Co preserves W cap W' = E8_1 + E8_2 pointwise on each E8 summand only after the swap
+PASS S_dP = <e_2+e_4, e_3+e_5> is pointwise I_Co-fixed
+PASS no lift w_9 + s (s in S_dP) is I_Co-fixed
+== 3. the Heegner cusp vector lambda (claim.md), transported to the standard marking ==
+  lambda^2 = 0   lambda.w_9 = 0
+  I_Co(lambda) - lambda = [(2, -2), (3, -2), (4, 2), (5, 2)]
+PASS lambda is not an I_Co-eigenvector
+PASS lambda is not in T_Co (its U_2 part is 2(e_2+e_3), not a combination of e_2-e_4,e_3-e_5)
+  lambda . (e_2-e_4) = 2   lambda . (e_3-e_5) = 2
+== 4. what a Type-II monodromy logarithm must satisfy ==
+  both in T_Co                 N in so=True, la^2=0, de^2=0, la.de=2, [N,I_Co]=0: True, N=0: False
+  beta in T_Co, u2 in T_Co     N in so=True, la^2=2, de^2=0, la.de=0, [N,I_Co]=0: True, N=0: False
+  alpha in S_Co, S_dP vector   N in so=True, la^2=-2, de^2=0, la.de=0, [N,I_Co]=0: True, N=0: False
+  both in S_dP                 N in so=True, la^2=0, de^2=0, la.de=2, [N,I_Co]=0: True, N=0: False
+  one in T_Co, one in S_dP     N in so=True, la^2=0, de^2=0, la.de=0, [N,I_Co]=0: False, N=0: False
+  claim lambda with w_9        N in so=True, la^2=0, de^2=-2, la.de=0, [N,I_Co]=0: False, N=0: False
+PASS N in so(Lambda) for anti-invariant isotropic data
+PASS claim.md's lambda with the cusp isotropic candidate w_9: N does not commute with I_Co
+  dimension of {delta : [N_delta, I_Co] = 0} for the displayed lambda = 1
+  the unique (up to scale) such delta = ['0', '0', '-1', '-1', '0', '0', '2', '5/2', '7/2', '5', '4', '3', '2', '1', '2', '5/2', '7/2', '5', '4', '3', '2', '1']
+  is it parallel to lambda?  True
+  (so the only delta making the displayed N commute with I_Co gives N = 0)

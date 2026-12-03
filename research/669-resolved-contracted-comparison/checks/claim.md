@@ -54,15 +54,15 @@ For $c\in[b,a]$, write $\lambda=(c-b)/(a-b)$, so that
 $$L_c=(1-\lambda)L_b+\lambda L_a.$$
 Since $L_b$ is ample and $L_a$ is nef, $L_c$ is ample for every $c<a$. Thus the original generic marked pair on $S$ is stable throughout $[b,a)$ and has log canonical model $Z$ at $a$.
 
-Apply Meng–Zhuang Theorem 6.2 to the one-parameter coefficient polytope $b\le c\le a$. Its chamber decomposition has a top cell whose closure contains $a$. Choose $c<a$ in the interior of that cell, and let $N_c$ be the normalization of the closure of the chart's image in the $(c,\varepsilon)$-weighted KSBA space. Then:
+Apply Meng–Zhuang Theorem 6.2 to the one-parameter coefficient polytope $b\le c\le a$. Its chamber decomposition has a top cell whose closure contains $a$. Choose $c<a$ in the interior of that cell. Let $\mathcal N_c$ be the normalization of the reduced closure of the chart's image in the $(c,\varepsilon)$-weighted KSBA Deligne--Mumford stack, and let $N_c$ be its coarse space. The coarse space is the normalization of the corresponding reduced coarse closure: normalization is finite and birational here, and in characteristic zero a coarse chart of a normal Deligne--Mumford stack has a normal invariant ring. Apply the stable-family constructions on $\mathcal N_c$ (or its étale charts), where the universal marked family exists, and descend the resulting morphisms to coarse spaces. Meng--Zhuang Theorem 2.19 supplies the stack framework; no universal family on $N_c$ is asserted. Then:
 
 1. Theorem 6.2(1) gives a canonical proper birational **reduction**
    $$r_{c,b}:N_c\longrightarrow Y_{\rm res}.$$
-   It is obtained by taking the relative log canonical model at $b$ of the universal $c$-stable family, compatibly with the chart. Its generic fibre is the original resolved pair on $S$.
+   It is induced on coarse spaces by taking the relative log canonical model at $b$ of the universal $c$-stable family on $\mathcal N_c$, compatibly with every étale chart. Uniqueness of the relative model makes the constructions commute with the chart identifications. The resulting stack morphism induces the displayed coarse morphism by the coarse universal property. Its generic value is the original resolved pair on $S$.
 
 2. Theorem 6.2(3), applied to the top chamber and its face $a$, gives a canonical proper birational **log-model map**
    $$\alpha_{c,a}:N_c\longrightarrow Y_{\rm con}.$$
-   On the original chart it takes the log canonical model at $a$; hence its generic value is the contracted pair on $Z$.
+   On the original chart it takes the log canonical model at $a$; uniqueness again glues the stack morphism, whose induced coarse morphism is the displayed map. Its generic value is the contracted pair on $Z$.
 
 3. Consequently $N_c$ dominates the normalized diagonal graph $\Gamma$. It is a normal projective compactification of the same Coble locus with two modular projections, not an identification of the two target functors. Another choice in the same open top chamber gives a canonically isomorphic $N_c$, and the diagrams commute by Theorem 6.2(2)–(3).
 
@@ -74,13 +74,13 @@ At $\delta=a-b=\varepsilon/2$ this becomes $8\varepsilon^2$. The intermediate $N
 
 ## 4. The obstruction to invoking a direct global reduction morphism
 
-One might try to obtain $Y_{\rm con}\to Y_{\rm res}$ by applying the reduction theorem directly to the universal high-weight family. **That argument is invalid.**
+One might try to obtain $Y_{\rm con}\to Y_{\rm res}$ by applying the reduction theorem directly to the universal high-weight family on the normalized high-weight KSBA stack (or a chart carrying that family). **That argument is invalid.**
 
 At a generic high-weight point, the stable pair is $(Z,\varepsilon\bar W)$ with zero divisorial pushforward of $C$. Lowering the coefficient on that zero divisor and keeping the coefficient on $\bar W$ equal to $\varepsilon$ leaves the log divisor
 $$K_Z+\varepsilon\bar W$$
 unchanged. It is already ample, so the lower-coefficient log canonical model of the high-weight generic stable pair is again $Z$, not $S$.
 
-The chart-specific reduction statement Meng–Zhuang Theorem 6.2(1) avoids this contradiction by requiring the *original* generic marked pair $(X,\mathbf aD)$ itself to be stable. Only then is its pullback from the normalized high-weight closure isomorphic to $X$. Our original pair on $S$ at $(a,\varepsilon)$ is not stable: $L_a\cdot C=0$. Thus that theorem cannot be used to identify the high-weight universal family with the original resolved marked family or to infer a morphism between $Y_{\rm con}$ and $Y_{\rm res}$. Theorem 1.1 proves relative log canonical models on the original chart, which is what §2 uses; it does not by itself supply the compactification morphism.
+The chart-specific reduction statement Meng–Zhuang Theorem 6.2(1) avoids this contradiction by requiring the *original* generic marked pair $(X,\mathbf aD)$ itself to be stable. Only then is its pullback from the normalized high-weight closure isomorphic to $X$. Our original pair on $S$ at $(a,\varepsilon)$ is not stable: $L_a\cdot C=0$. Thus that theorem cannot be used to identify the high-weight universal family on that stack with the original resolved marked family or to infer a morphism between $Y_{\rm con}$ and $Y_{\rm res}$. Theorem 1.1 proves relative log canonical models on the original chart, which is what §2 uses; it does not by itself supply the compactification morphism.
 
 This is an obstruction to the proposed method, not a proof that no morphism exists.
 
@@ -95,3 +95,8 @@ The log volumes obstruct a naive common KSBA functor, but they do not prove non-
 * Current `polarizing-divisors-for-coble-moduli.md`, `prop:coble-two-pair-log-volumes` and `qst:coble-resolved-contracted-ksba-comparison`; current `the-resolved-surface-and-the-stable-divisor.md` for the generic Wahl and intersection formulas.
 * Fanjun Meng and Ziquan Zhuang, arXiv:2311.01319v1: Theorem 4.10 and Remark 4.12 (relative models and uniqueness), Definitions 2.13–2.18 (marked and locally stable families), Theorem 6.2 and its proof (weak semistable compactification and the stability hypothesis for reduction morphisms), and §6.1. Downloaded source: `sources/meng-zhuang.html`.
 * Alexeev–Engel, *Compact moduli of K3 surfaces*, arXiv v3, Definitions 3.10–3.12 and 6.4–6.11, for the distinct stable-pair functors.
+
+
+## Merge-review clarification of the moduli objects
+
+The earlier phrase "the universal c-stable family" immediately after defining a coarse normalized closure assigned a universal family to the wrong object. The corrected construction uses the normalized KSBA stack and then its induced coarse morphisms. Families on a coarse base require a suitable cover; the two coarse projections stated above do not require a universal family on either coarse compactification.

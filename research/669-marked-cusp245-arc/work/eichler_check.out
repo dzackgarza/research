@@ -1,0 +1,8 @@
+exp(N/2) = [[1, 0, 0, 1], [0, 1, 0, 0], [0, -1, 1, 0], [0, 0, 0, 1]]
+E(v,-lambda) = [[1, 0, 0, 1], [0, 1, 0, 0], [0, -1, 1, 0], [0, 0, 0, 1]]
+equal: True
+exp(N) = E(v,-2 lambda): True
+lambda in K_ev (lambda^2 = 0 , even): True
+lambda is primitive in K, hence primitive in K_ev (index 2 in K)
+So exp(N/2) = E(v,-lambda) is the PRIMITIVE element of the unipotent radical U_v ~ K_ev,
+and exp(N) = E(v,-2 lambda) is its square.  The report's N is not primitive in O(T_Co).

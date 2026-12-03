@@ -2,9 +2,9 @@
 
 ## Verdict and scope
 
-**First gap found in the assigned portion: Theorem A(5), the unconditional boxed central Coble quotient formula and the stability conclusion drawn from it.** The proof establishes the formula on the smooth generic fibres, but it does not prove that ramification of the central restricted double cover consists only of the specialization of the generic branch divisor. A central restricted involution can acquire a new fixed curve; fixed loci and ramification divisors do not in general commute with base change. In that case the displayed quotient coefficients need an additional central branch correction. The tangent argument in my previous draft excluded only ramification along a whole vertical divisor of the total space and did not address this central-fibre possibility.
+**Theorem A(4) has an independent stable-root purity/genus gap, before the quotient assertion in Theorem A(5).** Flatness of the scheme-theoretic root closure preserves its Hilbert polynomial, including any embedded-point contribution; it does not prove purity of the central curve or identify that scheme with the divisorial marking. Section 3 now separates the adapted complete-intersection fibre, the stable closure's ordinary fibre, its pure curve and one-dimensional cycle, and the curves on normalized stable components. The central quotient issue in Section 4 remains separate; its formulas are not changed by this correction.
 
-Theorem A(4), including effectivity, fixed-locus inclusion, arithmetic genus zero without irreducibility, adapted normal degree, and noncontraction as a whole, is separately checked below and does not repair or depend on that omitted central ramification assertion. The Fujino total-to-central section-ring comparison is also independently valid when AE23's divisor-model construction is applied to the actual $B_\kappa$ extension, as detailed below. This report is **not** a judgment on period selection, production of the displayed initial monodromy, or the separately reviewed existence and component count of the Kulikov model.
+Given an actual marked arc and the stated adapted divisor model, the effective cycle, fixed-locus inclusion, adapted normal degree and noncontraction of the cycle as a whole survive. The adapted central curve is Cohen--Macaulay and has arithmetic genus zero. The corresponding purity and pure-curve genus assertion on the stable model is not proved. The Fujino total-to-central section-ring comparison is independently valid when AE23's divisor-model construction is applied to the actual $B_\kappa$ extension, as detailed below. None of these statements supplies the missing prescribed arc, its initial monodromy or its Kulikov component count.
 
 I reviewed the actual files in `.ultramath/smx6h9o3i/m6/`, the current definitions at worktree revision `57a72ee5a6d73d35393b5d82e6a048d4e0caf9e7`, ABI(P) arXiv:2108.07402v2 Definitions 2.11–2.12 and Theorem 2.13, AE23 Definitions 3.10–3.12, and Fujino’s primary text for *Fundamental theorems for semi log canonical pairs*, Theorem 1.10. No repository or worktree file was changed.
 
@@ -32,19 +32,41 @@ Here $a=(\epsilon,\kappa\epsilon)$ lies in $(0,1]^2$ for small $\epsilon$, and t
 
 Separatedness applies because both generic involutions preserve the labeled weighted object. The Coble involution preserves $R$ and fixes $E$; the del Pezzo involution preserves $R$ and, by the commuting one-node geometry, preserves the exceptional fixed curve $E$. Comparing a stable filling with its pullback by either involution therefore gives an extension as a regular automorphism of the whole stable family. This argument does not require the excluded Enriques involution.
 
-## 3. Effective root, fixed locus, genus, marking, and degree
+## 3. The root scheme, its cycle, and the remaining stable-image purity problem
 
-Effectivity of $E_0$ is part of the labeled divisor datum, not an inference from a cohomology class. Since the extended total stable family over the DVR is normal and the marked divisor is the divisorial closure of the punctured divisor, $\mathcal O_{\mathcal E}$ has no $t$-torsion; $\mathcal E\to\operatorname{Spec}A$ is flat and proper. Flat specialization therefore gives a pure effective one-dimensional central cycle. The closed inclusion of the generic root in $\operatorname{Fix}(\iota_{\rm Co})$ yields the corresponding central support inclusion. Neither assertion requires irreducibility, reducedness, or an identification of the whole central fixed locus.
+Use an actual marked arc over the DVR $A$, and write $\mathcal E^{\mathrm{ad}}$ and $\mathcal E^{\mathrm{st}}$ for the scheme-theoretic closures of its generic smooth rational root on the regular adapted model and on the stable model. Denote their ordinary central scheme fibres by $F^{\mathrm{ad}}$ and $F$. The central divisorial label, the fundamental cycle $[F]_1$, the scheme-theoretic image of $F^{\mathrm{ad}}$ and the root curves on the normalized stable components are separate objects. They are defined in `def:coble-root-specialization-objects` and compared in `prop:coble-root-specialization-scheme-facts`, in `writing/coble/heegner-report/coble-heegner-research-report/integral-affine-structures-dlt-quotients-and-stable-models.md`.
 
-Arithmetic genus is constant in this flat proper family of curves, including for a nonreduced or reducible central fibre. Thus the generic smooth rational root specializes to a cycle of arithmetic genus zero. This is not a claim that every component is a smooth rational curve.
+Each total closure is integral and dominates the trait, so multiplication by $t$ is injective and its structure sheaf is flat over $A$. Proper flatness proves
+\[
+\chi(\mathcal O_{F^{\mathrm{ad}}})=\chi(\mathcal O_F)=1.
+\]
+This is a statement about the entire fibre schemes, including embedded structure, by Stacks Project, Lemma 36.32.2, Tag 0B9T. It does not prove that $F$ is pure or Cohen--Macaulay.
 
-For the normal-degree assertion on the **adapted** model, apply AE23 Definitions 3.10–3.12 to the line bundle associated with a positive Cartier multiple of $B_\kappa$ and to the section whose divisor is that multiple of $R+\kappa E$. The adapted divisor has no central component, double curve, or triple point in its support. The same is consequently true for every horizontal constituent of $R+\kappa E$, including the root closure. On this smooth total space $\mathcal O(\mathcal E)$ is invertible, so the degree of $\mathcal O(\mathcal E)|_{\mathcal E}$ is constant in the flat family and equals the generic $E^2=-2$. The proof states this degree on the adapted model, not on the singular stable model. This distinction is sufficient; no normal bundle on the singular stable central fibre is needed.
+On the **regular adapted model**, the root closure is Cartier. If $s$ is its local equation, $(s,t)$ is a regular sequence: $s$ is a nonzerodivisor in a regular local ring and $t$ remains a nonzerodivisor on the integral horizontal divisor. Thus $F^{\mathrm{ad}}$ is a pure one-dimensional Cohen--Macaulay complete intersection, and its arithmetic genus is zero. See Stacks Project, Lemma 10.104.2, Tag 02JN. Applying AE23 to the actual Cartier multiple of $R+\kappa E$ ensures that its adapted effective divisor, and hence the root constituent, contains no central component, double curve or triple point. The invertible sheaf $\mathcal O(\mathcal E^{\mathrm{ad}})$ has degree $-2$ on $F^{\mathrm{ad}}$ by flat Euler-characteristic invariance. This adapted-model degree is not a normal-bundle statement on the singular stable fibre.
 
-The generic marked class is transported by the actual family, and $N\alpha_{10}=0$ makes it compatible with the local degeneration. The central marking is understood through flat/adapted specialization, not through an unjustified constancy assertion for $H^2$ of singular stable fibres.
+For the **stable closure fibre** $F$, let $T_0\subset\mathcal O_F$ be the maximal zero-dimensional subsheaf, let $\ell=\operatorname{length}T_0$, and put $\mathcal O_{F^{\mathrm{pur}}}=\mathcal O_F/T_0$. Then
+\[
+[F^{\mathrm{pur}}]_1=[F]_1,\qquad
+\chi(\mathcal O_{F^{\mathrm{pur}}})=1-\ell,\qquad
+p_a(F^{\mathrm{pur}})=\ell.
+\]
+The pure curve is Cohen--Macaulay, but proving that it is the ordinary fibre, with genus zero, requires $\ell=0$. ABI(P)'s relative-Mumford marking is Cartier and flat near the relevant generic support points; that does not provide the missing depth condition everywhere on the closure surface. Nor is arithmetic genus an invariant of a bare one-dimensional cycle without its scheme structure. The earlier assertion of a pure stable genus-zero root from flatness alone is withdrawn.
 
-Finally, $B_\kappa$ is relatively nef on the adapted model. Flatness gives the same total degree $B_\kappa E_0=2(1-\kappa)>0$ centrally. Hence not all root components have degree zero, so the central section-ring morphism cannot collapse the whole labeled cycle to a point. The source asks only for noncontraction of the cycle as a whole and explicitly disclaims irreducibility; positivity need not imply that every component survives.
+The stable involution still fixes the ordinary closure fibre scheme: the fixed scheme is closed and contains the generic root, hence its scheme-theoretic closure and its base change. This is an inclusion, not exhaustion of the fixed locus. The transported generic class remains $\alpha_{10}$ with $N\alpha_{10}=0$; no constancy of $H^2$ of singular stable fibres is inferred.
 
-## 4. First gap: the central Coble quotient coefficient and slc/stable inference
+For the actual contraction $f$, proper pushforward of the principal divisor of $t$ on $\mathcal E^{\mathrm{ad}}$ gives
+\[
+f_{0,*}[F^{\mathrm{ad}}]_1=[F]_1
+\]
+because the map of total root closures is birational (Stacks Project, Lemma 42.18.1). This cycle equality does not identify central scheme-theoretic images or structure sheaves. The actual semiample extension has total degree
+\[
+B_\kappa\cdot[F^{\mathrm{ad}}]_1=2(1-\kappa)>0.
+\]
+Every component degree is nonnegative, so some component survives the contraction. This proves noncontraction of the cycle as a whole, not purity of its stable image or survival of each component.
+
+The full stable-image purity, relative-Mumford/scheme comparison, component gluing and intended genus-zero target is now the explicit question `qst:coble-stable-root-purity-and-genus`, owned by #669. No counterexample under the actual marked Kulikov hypotheses is claimed. An all-root-contracted example at $\kappa=1$ would not address the stated $0<\kappa<1$ problem.
+
+## 4. Independent gap: the central Coble quotient coefficient and slc/stable inference
 
 ### Exact locations
 
@@ -102,7 +124,7 @@ Neither the boxed coefficient nor the equivalent assertion $\Xi_0=0$ follows fro
 
 This also blocks the stated slc/stable deduction. With the uncorrected quotient boundary, its pullback differs from the known upstairs log canonical divisor by the ramification correction. Thus the finite-cover criterion is not being applied to the actual ramification formula, and ampleness of the known upstairs log divisor does not establish ampleness of the uncorrected downstairs divisor. Separatedness may identify a quotient stable limit once the correct quotient boundary has been selected, but cannot prove that the uncorrected boundary is that limit.
 
-The root-retention statement itself does not require exhaustion: the already established inclusion of $E_0$ in the central fixed locus still makes its labeled image actual branch geometry. What fails is the stronger claim that the original two coefficients give the complete central branch formula. Theorem A(5) therefore needs an independent proof that $\Xi_0=0$, or must be stated conditionally with every extra central branch/conductor correction retained. This is the first genuine gap in direction (3).
+The root-retention statement itself does not require exhaustion: the already established inclusion of $E_0$ in the central fixed locus still makes its labeled image actual branch geometry. What fails is the stronger claim that the original two coefficients give the complete central branch formula. Theorem A(5) therefore needs an independent proof that $\Xi_0=0$, or must be stated conditionally with every extra central branch/conductor correction retained. This is independent of the stable-root purity gap in Section 3.
 
 ## 5. Fujino 1.10 and the total-to-central ring
 
@@ -126,7 +148,7 @@ because $\mathcal O(-\mathcal X_0)=(t)$ is principal. Total higher vanishing the
 
 ## 6. Effect of ramified degree $m$
 
-The flat-label and adapted-line-bundle arguments do not divide by $m$, assume $m=1$, or infer primitivity after base change. Effectivity, genus, normal degree, noncontraction, and the section-ring argument are therefore independent of the separately tracked change $\lambda\mapsto m\lambda$ and of the $m$-fold double-curve/component counts. The **generic** quotient coefficient is likewise unchanged. By contrast, the central absence-of-new-ramification hypothesis in Theorem A(5) must also be proved after each such base change; ramified base change cannot be invoked to eliminate the missing central correction.
+The flat-label and adapted-line-bundle arguments do not divide by $m$, assume $m=1$, or infer primitivity after base change. The flat scheme Euler characteristic, adapted-model genus and normal degree, effective cycle, fixed-locus inclusion, noncontraction and section-ring argument are therefore independent of the separately tracked change $\lambda\mapsto m\lambda$ and of the $m$-fold double-curve/component counts. The stable-image condition $T_0=0$ and its scheme comparison remain to be proved after the required base changes; flatness does not establish them. The **generic** quotient coefficient is likewise unchanged. By contrast, the central absence-of-new-ramification hypothesis in Theorem A(5) must also be proved after each such base change; ramified base change cannot be invoked to eliminate the missing central correction.
 
 ## 7. Computational verification
 
@@ -134,6 +156,6 @@ I reran `verify_cusp245.py`. Its output reproduces `verify_cusp245.out` byte-for
 
 ## Checked conclusion
 
-Before the gap, I checked generic ampleness; SNC/klt and the stable input; fixed dimension, coefficients, and volume; ABI(P) multiple labels, properness, representability over the relevant bases, and marked base change; both involution extensions; effectivity and fixed-locus **inclusion**; arithmetic genus without irreducibility; the adapted normal degree and marking; and noncontraction of the root cycle as a whole. The generic quotient coefficient and verifier identity are correct, but their extension to the central quotient is unproved for the reason in Section 4.
+Conditional on an actual marked arc and the stated adapted model, the checked conclusions are generic ampleness, the labeled stable input, regular involution extensions, the effective one-dimensional cycle and fixed-locus inclusion, the adapted complete-intersection genus and normal degree, and noncontraction of the cycle as a whole. The stable closure's ordinary fibre has Euler characteristic one, but its purity and its identification with the marked pure curve or central scheme-theoretic image have not been proved. Section 3 identifies the exact finite-length obstruction. The generic quotient coefficient is correct; its central extension is the independent question in Section 4.
 
-Independently of the quotient gap, the section-ring conclusion survives: I checked the application of AE23 to the actual $\mathcal M^*=\mathcal O(rB_\kappa^*)$ extension, all hypotheses of Fujino 1.10, the $t$-restriction sequence, degree zero, Proj and Veronese, and independence of these arguments from ramified degree $m$. Earlier period-selection and Kulikov-existence assertions remain outside this verdict. The bounded item (4) and section-ring conclusions are not being rejected here; the unsupported unconditional quotient claim in item (5) is the reported first gap in this direction.
+Independently of the quotient gap, the section-ring conclusion survives: I checked the application of AE23 to the actual $\mathcal M^*=\mathcal O(rB_\kappa^*)$ extension, all hypotheses of Fujino 1.10, the $t$-restriction sequence, degree zero, Proj and Veronese, and independence of these arguments from ramified degree $m$. Earlier period-selection and Kulikov-existence assertions remain outside this verdict. The section-ring theorem and the explicitly separated adapted-model and cycle conclusions remain available. The full stable-root purity/genus assertion in item (4) and the unconditional quotient claim in item (5) both remain unresolved. This correction does not supply an actual marked arc or weaken either original target.

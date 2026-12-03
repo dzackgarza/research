@@ -1,0 +1,35 @@
+T_En Gram = U + U(2) + E8(2)
+delta = [1, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]  eta = [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+lambda = [2, 2, 0, 0, -4, -5, -7, -10, -8, -6, -4, -2]
+PASS lambda has the displayed closed form
+PASS delta^2=-2 and all other folded representatives have square -4
+PASS the only incidence with r10 is the double bond r9--r10
+PASS eta^2=lambda^2=0
+PASS eta.lambda=0
+PASS delta is orthogonal to eta and lambda
+pairings (lambda.r_i), i=1..10: [0, 0, 2, 0, 0, 0, 0, 0, 0, 0]
+PASS folded null pairings are (0,0,2,0,0,0,0,0,0,0)
+PASS lambda is primitive in T_En/T_Co (gcd of coordinates is one)
+PASS N(delta)=0
+PASS N has rank two
+PASS the isotropic plane (eta,lambda) is primitive
+PASS N(lambda)=N(eta)=N^2(delta+lambda)=0
+PASS N^2 vanishes on every basis vector
+PASS N is skew on every basis pair
+PASS N is integral on T_En
+N(e) = [0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0] (integral on the extra T_En gluing vector)
+PASS N on the extra T_En gluing vector e
+PASS T_Co has rank 11 and is delta^perp in T_En
+PASS delta+T_Co index-two gluing: 2e=delta+h
+PASS the reflected rank-three del Pezzo Gram has rank three and determinant eight
+PASS J_Co(delta)=delta and J_Co=-id on T_Co
+PASS J_dP(delta)=delta and J_dP=-id on T_Co
+PASS N commutes with J_Co on T_En
+PASS N commutes with J_dP on T_En
+det Gram(B) = -1
+PASS B is unimodular
+c(a1) = [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0] ; beta(a1,lambda) = 1
+PASS half-generator discriminant action moves the U(2) block
+PASS half-generator therefore does not preserve the P block decomposition
+PASS exp(N) is discriminant-trivial on all B/2B generators
+ALL EXACT CHECKS PASSED

@@ -1,5 +1,7 @@
 # Reading of m6's actual marked arc (kind: model)
 
+**Historical initial reading; the marked theorem is retracted.** Its initial acceptance is superseded by the [corrected period review](5-period-review-corrected.md), [generic lifting gap](7-lifting-gap.md), and [central quotient and stable-image gap](9-stable-quotient-gap.md). In particular, the latter report §3 withdraws the claimed stable-image purity/genus conclusion as well as correcting the quotient inference. The original text remains below as evidence; use [the ledger](../ledger.md) for the current mathematical disposition.
+
 I read the entire period construction and separated the actual K3 family from the auxiliary stable functor and all excluded residuals.
 
 1. **Arithmetic datum.** The Figure-5 Gram chain has $\lambda=\alpha_1+\alpha_3+2(\alpha_4+\cdots+\alpha_{16})+\alpha_{17}+\alpha_{19}$, null, with $(\lambda,\alpha_2)=1$ and the stated $\ell$. It lies in $\delta^\perp/\delta$ where its class is the known even unimodular $D_{16}^{+}$ datum attached to 245. In particular its imprimitivity is one, so FS/AE Theorem 3.13 gives one double curve before any further ramified base change. $\delta$ and $\lambda$ are orthogonal to $\alpha_{10}$, hence $N\alpha_{10}=0$, while $N^2=0$ and $N\ne0$. Flat family transport commutes with the covering and dP actions.
