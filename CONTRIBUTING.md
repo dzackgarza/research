@@ -38,6 +38,7 @@ and [run it](#dev-58-run-it).
 | Family | Governs |
 | --- | --- |
 | `DEV-*` | development, verification, migrations, and policy promotion |
+| `STMT-01`–`STMT-04` | [annotation provenance](#comments-annotations-and-working-notes), [lattice notation](#diagonal-lattice-factors), [public text and proof links](#research-statement-audience-pr-18), [working and public PDFs](#research-statement-pdf) |
 
 ### 12. Development Discipline & Verification (`DEV-*`)
 
@@ -1175,12 +1176,24 @@ handoff notes, lead with the fact, discrepancy, or open question. Attach
 it to the relevant passage. Include a hypothesis, source locator, or
 pending decision when the recipient needs it. Stop there.
 
-Beside the Halphen citation, write “The toric moduli space parametrizes
-marked pairs $(Y,\theta)$ [@MZ21, Thm. 1.1]. The draft uses unmarked
-$M_{H,2}$.” Beside the cusp
-map, “Computed on $F_{\mathrm{Co},2}$. The display uses $F_{\mathrm{Co}}$.”
+Beside the claim about toricity of the unmarked Halphen space, write
+“The toric space parametrizes pairs $(Y,\theta)$ with a chosen bisection
+[@MZ21, Thm. 1.1].” Beside the cusp map with the wrong source, write
+“The computation uses $F_{\mathrm{Co},2}$.”
 Cut background already on the page, the sequence of sources consulted,
 and explanations of results the recipient proved.
+
+**`STMT-01`.** When asked why wording or notation appeared, use Git blame to
+locate the change. Follow moved lines and later edits to the introducing
+diff. Read the author's sentence, its replacement, and the commit's reason.
+If the record gives no reason for a symbol, say so.
+
+When moving an edit into a comment, preserve what it challenged, the
+evidence, and what it left open. Compare the finished comment with that
+diff. If the sentence makes a false claim, state the error directly and
+give the reason. If the cited result supports the sentence and only the
+locator needs refinement, supply the precise citation. Give the author
+the finding and leave the editorial decision to them.
 
 ### Moduli functors and coarse spaces
 
@@ -1198,6 +1211,15 @@ F_T := \mathrm{O}(T) \backslash \mathcal{D}_T,
 \qquad
 F_{\Gamma_T} := \Gamma \backslash \mathcal{D}_T.
 $$
+
+### Diagonal lattice factors
+
+**`STMT-02`.** In lattice decompositions in the research statement, group
+orthogonal rank-one factors of the same sign and scale. For $d>0$, write
+$k$ copies of $\langle d\rangle$ as $\mathrm{I}_{k,0}(d)$ and $k$ copies
+of $\langle-d\rangle$ as $\mathrm{I}_{0,k}(d)$. This includes the
+negative root lattice $A_1=\mathrm{I}_{0,1}(2)$ and factors of norm
+$4$ or $-4$. Apply the convention in the text as well as in tables.
 
 ### The book
 
@@ -1608,6 +1630,30 @@ Adding a collaborator note authorizes no change to the surrounding prose.
 Preserve the author's voice, emphasis, and judgment about what matters.
 With comments hidden, the passage should read as the author wrote it,
 including any revisions the author requested.
+
+**`STMT-03`.** Changes to results in the book can occasion a note on the
+statement. The author decides whether to revise a first-person claim, a
+conjecture, or the account of future work. For a cross-document proof
+link, use the published book page and its result anchor. Keep a reference
+within the statement local. Check the destination from the link embedded
+in the PDF, including the fragment.
+
+### Research statement PDF
+
+**`STMT-04`.** A statement edit includes rebuilding the working
+`ResearchStatement.pdf` with `just build` in
+`writing/research-statement/`. Use `just public` when the author asks
+for the committee copy. Both recipes write the same file. The recipe
+runs Pandoc and latexmk together in the Sage container. Repair a broken
+build at the recipe so the next edit uses the same command.
+
+Place the template's `\todoinline` macro at the exact sentence or
+formula. Its placement identifies the subject and its formatting identifies
+the comment. The shared Pandoc research template owns note placement and
+margin geometry. Check the changed passage in the built PDF. For a
+layout change, check the outer gutters on both left- and right-hand pages
+and the public view with notes hidden. Deliver the requested view on
+`origin/main` with its source.
 
 ### Sentence-by-sentence audience review (`PR-18`)
 
