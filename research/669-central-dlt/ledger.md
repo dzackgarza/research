@@ -60,3 +60,5 @@
 58. CHECK #52 [compute]: PASS: independent strict-cover square factors, component action signs and chi=1 computations match the submitted exact output — checks/verify_root_scheme.out
 59. CHECK #53 [compute]: PASS: period jet, diagonal valuation, strict action and central product checks agree byte-for-byte with the independent output — checks/verify_period_jets.out
 60. CHECK #54 [compute]: PASS: independent diagonal inequality, split-cover, intersection, canonical cancellation and root degree outputs agree exactly — checks/verify_diagonal_crosscheck.out
+61. RETRACT #58: Replace erroneous compute-check locator: the shared filename overwrote the distinct K3 root-purity record, now restored byte-for-byte from HEAD parent. Re-add correct locator for the accepted explicit-root-scheme verifier — checks/adapted-reduction-review.md
+62. CHECK #52 [compute]: PASS: independent strict-cover square factors, component action signs and chi=1 computations match the exact explicit-root-scheme output; the older K3 root-purity verifier is separately preserved and its incorrectly collided locator is retracted — checks/verify_explicit_root_scheme.out
