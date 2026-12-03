@@ -40,4 +40,6 @@ The earlier `checks/2-proof.md` had a false D-positive-on-ADE assertion and an u
 
 `python3 scripts/docs_check.py --source` exited 1; its only finding on the touched polarizing page is the same pre-existing inline URL at line 672, with no new finding on the repaired block. See `13-source.out`.
 
-`git diff --check` passed. No general render, engineering suite, Lean build, or CI was run. The general Type II/III question remains open.
+`git diff --check` passed. No general render, engineering suite, Lean build, or CI was run. The separate `prop:coble-normal-klt-contracted-typei` now identifies the period-monodromy scope of normal klt contracted limits: potential good reduction and Type I only. A genuine geometrically integral normal Type II/III endpoint must be strictly lc somewhere off the effective branch support. This is a necessary search restriction, with no endpoint construction and no change to the global or zero-degree objectives.
+
+The general Type II/III question remains open.

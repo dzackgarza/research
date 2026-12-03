@@ -1,0 +1,17 @@
+PASS  persistent node: h(t) = f(t,0,0) = 0
+PASS  persistent node: f_t = 0 on N (so dG = 0 there)
+PASS  persistent node: dG = (0,-f_t,-f_x,-f_y) = 0 at w=x=y=0
+PASS  chain rule: h' = f_t + f_x x' + f_y y' (concrete instance)
+PASS  m=2: w^2 - x^2 = u v under w=(u+v)/2, x=(u-v)/2
+PASS  m=2: A_1 has 1 exceptional (-2)-curves
+PASS  m=3: w^2 - x^2 = u v under w=(u+v)/2, x=(u-v)/2
+PASS  m=3: A_2 has 2 exceptional (-2)-curves
+PASS  m=4: w^2 - x^2 = u v under w=(u+v)/2, x=(u-v)/2
+PASS  m=4: A_3 has 3 exceptional (-2)-curves
+PASS  R^2 = id on the lattice
+PASS  R^k = R for odd k, = id for even k
+PASS  delta=1: (s v2)^2 = s^2 f(s^2) = t f(t) with t=s^2
+PASS  R=2H-E: R^2=14, R.E=2
+PASS  B_kappa = 2H-(1-kappa)E: B^2 = 14+4k-2k^2, B.E = 2(1-k)
+
+ALL CHECKS PASS
