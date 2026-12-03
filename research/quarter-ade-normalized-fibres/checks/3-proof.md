@@ -1,3 +1,7 @@
+# Superseded historical candidate — defective high-weight argument
+
+The high-weight Veronese step below is withdrawn and must not be cited as a proof. The repaired argument is `checks/4-proof.md`; numerical-Cartier and index-cover formulations there supersede this draft as well.
+
 # Revised candidate proof on the normal quarter-singularity + Du Val locus
 
 ## Statement and endpoint notation
