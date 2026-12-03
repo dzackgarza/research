@@ -1,0 +1,7 @@
+13-dimensional invariant monomial source: PASS (12 nonzero plus node=0)
+diagonal clearing with n=1, M=7: PASS
+central factorization w^2-g^2=(w-g)(w+g): PASS
+base-blowup chart multiplicities 6 and 3: PASS
+central divisor classes and K+M=0: PASS
+A.E=2, H.E=0, B_kappa.E=2(1-kappa): PASS
+ALL EXACT CHECKS PASSED
