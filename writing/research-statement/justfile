@@ -13,7 +13,9 @@ public: (_statement '--pdf-engine-opt="-usepretex=\PassOptionsToPackage{disable}
 
 [private]
 _statement engine_option:
-    pandoc ResearchStatement.md --columns=200 --from=markdown+tex_math_single_backslash \
+    docker --context rootless exec --workdir /repos/research/writing/research-statement \
+        --env TEXINPUTS --env TMPDIR=/repos/research/.tmp sage-research \
+        pandoc ResearchStatement.md --columns=200 --from=markdown+tex_math_single_backslash \
         --lua-filter="{{pandoc_dir}}/filters/include.lua" \
         --filter=pandoc-crossref \
         --lua-filter="{{pandoc_dir}}/filters/convert_amsthm_envs.lua" \
