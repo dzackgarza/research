@@ -1177,9 +1177,10 @@ it to the relevant passage. Include a hypothesis, source locator, or
 pending decision when the recipient needs it. Stop there.
 
 Beside the claim about toricity of the unmarked Halphen space, write
-“The toric space parametrizes pairs $(Y,\theta)$ with a chosen bisection
-[@MZ21, Thm. 1.1].” Beside the cusp map with the wrong source, write
-“The computation uses $F_{\mathrm{Co},2}$.”
+“Toricity is proved for pairs $(Y,\theta)$ with a chosen bisection
+[@MZ21, Thm. 1.1]. Toricity of the unmarked space does not follow.”
+Beside the cusp map, write “The displayed source $F_{\mathrm{Co}}$ omits
+the degree-two polarization required by the calculation on $F_{\mathrm{Co},2}$.”
 Cut background already on the page, the sequence of sources consulted,
 and explanations of results the recipient proved.
 
