@@ -41,9 +41,17 @@ one-node loci at the four $\tau$-fixed points $p_i$:
    $h=c^*h_{\mathcal X}$ identically because $q\circ c=g$, and $h_{\mathcal X}$ is relatively
    ample because $q$ is finite. Numerically $h^2=4$, $\alpha^2=-2$, $h\cdot\alpha=0$,
    $A=2h-\alpha=R=\pi^*(-K_{\widetilde Y})$ relatively ample.
-5. **Base change** of exactly the constructed objects: the centre is a relative regular
-   immersion, and its Rees algebra, the blow-up, the strict transform, the cover algebra,
-   the contraction, $R$, $E$ and the classes are compatible with base change.
+5. **Base change over an arbitrary base** $T\to V^\circ$, by a direct computation rather
+   than a flat Stein-base-change lemma: $\Sigma$ is a relative regular immersion with ideal
+   generated locally by the two coordinates at $p_i$, so the blow-up is the Proj of the
+   pulled-back Rees algebra and its degree-zero part gives $\sigma_{T*}\OO=\OO_{W_T}$; the
+   exact sequence $0\to\OO\to\OO(\mathcal E_T)\to\OO_{\mathcal E_T}(\mathcal E_T)\to0$ with
+   $\OO_{\mathcal E_T}(\mathcal E_T)=\OO_{\PP^1}(-1)$ and its vanishing direct image gives
+   $\sigma_{T*}\OO(\mathcal E_T)=\OO_{W_T}$; finite-flat base change for the double cover
+   identifies its odd summand as $\sigma_T^*L_T^{-1}(\mathcal E_T)$, so the projection formula
+   gives $g_{T*}\OO=\OO_{W_T}\oplus L_T^{-1}$ as algebras, and the pulled-back relative
+   spectrum is the Stein factorisation of $g_T$. No flatness, reducedness or normality of $T$
+   is used, and no reflexive-sheaf comparison is made over $T$.
 6. **Equivariance** for $\widetilde G=G\times\GG_m$: $g$ permutes the four pieces,
    $g(V^\circ_i)=V^\circ_{g(i)}$, and the eigensheaf assignment $s\mapsto t^{-1}(g^{-1})^*s$
    is an algebra isomorphism onto the cover of $t^2(g\cdot f)$, composing on the nose. Where

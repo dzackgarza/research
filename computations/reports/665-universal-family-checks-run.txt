@@ -1,8 +1,9 @@
 research#665 -- verification record for thm:presented-universal-family
 
-Revision checked: the follow-up that removes the last general contraction-pullback
-assertion from the proof of item 4, so that h = c^*h_X is the displayed identity
-q o c = g and nothing else.
+Revision checked: the commit that proves g_{T*}O = O_{W_T} + L_T^{-1} over an arbitrary
+base T -> V^circ by the Rees-algebra route (degree-zero part, the exceptional Cartier
+divisor and its vanishing direct image, finite-flat base change for the double cover),
+and moves the definition of h before its first use.
 Work unit: research-665-presented-universal-family, native run dfdf1a10, paused and
 blocked at audit-contribution (owner): no independent non-author reviewer is available
 to this agent.
@@ -65,9 +66,9 @@ Summary: 45 findings, all pre-existing at the base; none on a touched page.
 =====================================================================
 $ cd writing/.book && DOCS_LINT=1 uvx --from quarto-cli quarto render \
     coble/heegner-report/coble-heegner-research-report/direct-coble-geometry.md \
-    --to html --output-dir .tmp/lintE
+    --to html --output-dir .tmp/lintF
 ---------------------------------------------------------------------
-Output created: ../../../.tmp/lintE/coble/heegner-report/coble-heegner-research-report/direct-coble-geometry.html
+Output created: ../../../.tmp/lintF/coble/heegner-report/coble-heegner-research-report/direct-coble-geometry.html
 ---------------------------------------------------------------------
 Exit status 0; no Pandoc diagnostic.
 
@@ -77,5 +78,5 @@ Structural checks on the page
 fence depth: 0
 duplicate block ids: none
 blocks in page: 13
-page length: 387 lines
+page length: 391 lines
 =====================================================================
