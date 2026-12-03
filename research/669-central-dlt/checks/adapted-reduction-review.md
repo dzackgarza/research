@@ -221,3 +221,71 @@ ARC-COEFFICIENTS: a specified primitive $g$ with its central $g_0$, and $c$
 (or $\operatorname{ord}g_q$) proving generic identification with the actual
 marked Horikawa descent. Nothing beyond this information gap is termed an
 obstruction to a Kulikov modification, and no Kulikov filling is asserted.
+
+## Explicit integral representative and residual quotient gauge (d3, d5, d6)
+
+The new reports do not merely declare that arbitrary data are missing. On the
+accepted generic one-node quotient, $a_{00}=1$ is the value-one normalization
+at a second fixed corner $q$. Comparing normalized marked cover tuples, the
+cover coordinate is determined up to sign at $q$ and the normalized generic
+branch section is preserved by the descent. Fixing $p,q$ and the four corners
+reduces the $\tau$-centralizer to ordinary diagonal scaling; inversions or the
+factor exchange only permute corners, not an additional normalized subgroup.
+
+Let $G_{a,b}([X_0:X_1],[Y_0:Y_1])=([X_0:t^aX_1],[Y_0:t^bY_1])$ on $Y_K$.
+Pullback is a genuine $K$-isomorphism of the accepted double cover,
+intertwining the two actual involutions. It preserves $\mathcal O(1,1)$,
+the persistent node, the minimal-resolution conic and hence $(R,E)$ as
+divisors, with the constant parameter $t$. Transport through this explicit
+map identifies the integral local systems and leaves the given monodromy
+exactly $N_0$, without a base change or odd scalar twist. This is separate
+from the cover-coordinate rescaling of the normalized representatives.
+
+Choose $M$ with $M(i+j)>-\operatorname{ord}a_{ij}$ for every nonzero
+coefficient other than $a_{00}=1$. Then all those non-$q$ coefficients have
+positive order after $G_{M,M}^*F$ while the $q$-coefficient stays one. It is
+primitive, with $v=\delta=0$ and $F_M(0)=X_0^4Y_0^4$, and is a finite flat
+projective $K$-trivial $R$-model of the same generic marked family. Without
+normalizing $a_{00}=1$, the off-corner value instead leaves
+$v=\operatorname{ord}F(q)$, explaining rather than contradicting the different
+primitive-$g$ notation: if $F=g/g_q$, then $\operatorname{ord}g_q\ge0$.
+These computations do not evaluate an original arbitrary ungauged frame.
+
+The central branch is $4L_X+4L_Y$, with order eight at $p$. The central cover
+splits as $(w-s)(w+s)$, $s=X_0^2Y_0^2$, into two smooth copies of $Y$ with
+intersection $2L_X+2L_Y$. It is reduced but not SNC. The actions exchange $S_+$
+and $S_-$, in agreement with the report's explicit formulae and therefore
+excluding any direct identification with the expected regular two-component
+Kulikov action. A further modification is still required.
+
+At $y=xY$, $z=xu$ the strict branch is $x^6Y^4$; at $x=Xy$, $z=yu$ it is
+$X^4y^6$. After $\varepsilon^2$ is removed from order eight, the strict branch
+is $4\widetilde L_X+4\widetilde L_Y+6\varepsilon_0$, exactly as stated, not a
+smooth or unit-multiplicity exceptional stratum. The earlier flat root and
+central positivity arguments apply to this same actual model; its cubic-class
+class $B_\kappa=(1-\kappa)A+2\kappa H$ retains positive degree. This checks
+the report's genuine coefficient and positivity advance, not the nonexistent
+reduced-SNC completion.
+
+## Complementary cofinal and residual-gauge results
+
+For a raw Laurent branch section indexed by even total degree, putting
+$h=\min(v(c_{20}),v(c_{11}),v(c_{02}))$ and scaling by $(t^N x,t^N y)$ with
+$2N+h<dN+a_d$ for finite $d\ge4$ gives $v_{N,N}=2N+h$ and central branch
+$Ax^2+Bxy+Cy^2$. Homogeneously this is $x_0^2y_0^2R$ with a $(2,2)$ residual
+curve $R$; $R=L_1L_2$ and $B^2-4AC=(\alpha_1\beta_2-\alpha_2\beta_1)^2$.
+Thus the representative contains explicit nonreduced branch parts even when
+the node quadratic jet is nondegenerate. Other coefficient profiles move
+$(v,\delta)$ from $(0,0)$ to $(1,1)$ after $(x,y)\mapsto(tx,y)$ while the
+actual isomorphism identifies the same marked fibre. No parity is computed
+from $N_0$ itself: the twist pair still satisfies
+$G_\delta=I_{dP}^{\delta}G_g$.
+
+For the indexed $q$-normalized basis, diagonal pullback by
+$g_{-N,-N}$ instead gives $v_N=h-6N$, using that $i+j=6$ is the only degree
+occurring among $(i,j)=(2,4),(3,3),(4,2)$, and $a_{44}=0$ is the unique degree
+eight coefficient. Its minimum-order triangle is computable explicitly.
+All three checkers exited 0 and reproduced the independent transcripts
+byte-for-byte. They check strict split factors, the residual-gauge basis and
+corners, cofinal valuations, Hessian discriminants and the deck-sign relation.
+No new SNC model or a numerical parity for the original ungauged frame is asserted.
