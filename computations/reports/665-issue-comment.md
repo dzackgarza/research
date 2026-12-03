@@ -1,37 +1,37 @@
 Intended comment for research#665 (the issue connector here is read-only; the orchestrator posts it).
 
-## Round three: the six proof corrections of the second review
+## Round four: the two residual proof defects of the third review
 
-Base revision `a69bab930d9138db8ae2edd908f0cc3eb8fd84f5`; new isolated worktree of the shared checkout; earlier runs `814b13bf` and `0b477f2e` are both completed and neither was advanced. This round runs as `e6979147` on the same objective and issue (run name `research-665-projective-coverage-repair2`, because `speckit-flow start` for the exact identity returns the completed `814b13bf`).
+Base `a8d7250636162714941ee007ab96d5990c069bb6`; new isolated worktree of the shared checkout; runs `814b13bf`, `0b477f2e` and `e6979147` are all completed and none was advanced. This round runs as `a3e0e67e` on the same objective and issue.
 
-**1. Marked-period action direction.** Fixed. With $x'=h\cdot x$ the proof now chooses the isometry with $\gamma|_{T_{\mathrm{Co}}}=h^{-1}$, which exists because $h^{-1}\in H$; re-marking gives $h^{-1}$ acting on $h\cdot x$, that is $x$, and the label preservation is justified from the definition of $\Gamma_{\mathrm{lab}}$. The previous display was wrong as printed.
+**1. The false Stein assertion is removed; the Proj proof is the one used.**
+The sentence claiming that $c$ is the Stein factorisation of its own restriction to $X\setminus E$ is deleted. The proof now runs as follows. Item 3 of `def:resolved-coble-cover-tuple` gives $h=c^*A$ with $A$ relatively ample on $X^\sharp$ — that is the only hypothesis. Take the canonical branch-normalized representative $L$ of $h$ (`thm:coble-branch-normalized-picard`) and a representative $\mathfrak a$ of $A$. Since $X^\sharp$ is smooth off its single $\frac14(1,1)$-type point and normal there and $c$ is proper birational, $c_*\mathcal O_X=\mathcal O_{X^\sharp}$, so the projection formula gives $c_*L^m\cong\mathfrak a^m$ for every $m\ge0$, and
+$$
+\operatorname{Proj}\bigoplus_{m\ge0}c_*L^m\;\cong\;\operatorname{Proj}\bigoplus_{m\ge0}\mathfrak a^m\;\cong\;X^\sharp
+$$
+with $c$ recovered as the section-ring morphism. The text says explicitly that this is the section-ring and uniqueness argument of `thm:coble-relative-degree-two-contraction` applied in the form in which its hypotheses hold here, with $c$ and $L$ in place of the surface morphism and $L_h$, and that the displayed $S\to Z$ formula of that theorem is not literally this morphism and is not quoted as such. An automorphism of the object acts on $c_*L^m$ up to scalars in each graded degree, Proj is unchanged by that, so $\sigma^\sharp$ exists with $c\,\sigma_X=\sigma^\sharp c$ and $(\sigma\tau)^\sharp=\sigma^\sharp\tau^\sharp$; the transported pair is checked against the four items, including that $h$ is the pullback of $(\sigma^\sharp{}^{-1})^*A$ through $\sigma^\sharp c\,\sigma_X^{-1}$. Transport, stabiliser and the index formula are retained with this source.
 
-**2. Transport of the contraction.** Constructed. The contracted model is canonical rather than extra data: $c$ is proper and birational with $c_*\mathcal O_X=\mathcal O_{X^\sharp}$ — the contraction of the single $(-2)$-curve $E$ and an isomorphism off it — so it is the Stein factorisation of its restriction to $X\setminus E$, unique up to unique isomorphism; equivalently $X^\sharp=\operatorname{Proj}\bigoplus_{m\ge0}f_*h^m$ for the relative class $h=q^*h_S$ that the object carries (`thm:coble-relative-degree-two-contraction`, with the canonical representative of `thm:coble-branch-normalized-picard`). An automorphism $\sigma=(\sigma_S,\sigma_X)$ of $Y$ has $\sigma_X^*h=h$, acts on each $f_*h^m$, and functoriality of Proj gives $\sigma^\sharp$ with $c\,\sigma_X=\sigma^\sharp c$. The transport is then $\sigma\cdot(j,c)=(\sigma_Xj\sigma_X^{-1},\ \sigma^\sharp c\,\sigma_X^{-1})$, and the four items of `def:resolved-coble-cover-tuple` are checked for the result. With that, transitivity, the stabiliser identification and the index formula follow; the Klein-four inclusion and the $A$-invariance are unchanged.
+**2. The fppf statement is sheaf-valued, and the quotient claim is scoped.**
+- The arrows over $S$ are now written $\widetilde G(S)=G(S)\times\mathcal O_S^\times(S)$ with $G$ the group scheme $C_{\operatorname{Aut}(Y)}(\tau)$. The text notes that this is not $G(\mathbb C)$ times base units and gives the review's own example: over $\mathbb C[u,u^{-1}]$ the family $(x,y)\mapsto(ux,y)$ is an element of $G(S)$ carrying the family of equations $f$ to $g_u\cdot f$.
+- A new item (3) states the definition: the presented locus over $\mathbb C$-schemes has objects the sections $f\in V^\circ(S)$ of the fixed $L_S^2$ with one node per fibre, together with the double cover $\operatorname{Spec}(\mathcal O\oplus L_S^{-1})$ and its deck involution, and arrows $\widetilde G(S)$ — which item (2) identifies with the isomorphisms of those covers, over an arbitrary base.
+- The item then says what is *not* asserted: that every double cover of $Y\times S$ carrying a $\tau$-lift is presented. Such a cover has eigensheaf $\mathcal M$ with $\mathcal M^{\otimes2}\cong\mathcal O(C)$, and nothing forces $\mathcal M$ to be $L_S^{-1}$ up to a pullback from $S$; when it is not, $C$ is not a section of $L_S^2$. Over a geometric point $\operatorname{Pic}(S)=0$ and there is no gap, which is why the pointwise results stand.
+- The gerbe item and the deck-rigidification item are now stated about the presented locus of (3), and `rmk:direct-coverage-scope` gains a bullet recording the open comparison: the fppf-local transitions, their cocycle, and the effective descent of the cover, deck data and covering line for the larger moduli problem. `writing/open-questions.md` and the historical-refutation remark are scoped the same way. No place now claims the complete presented quotient for arbitrary fppf forms.
+- The example $z^2=f$ versus $z^2=uf$ over $\mathbb C[u,u^{-1}]$ remains, and is compatible with the sheaf-valued statement: the two agree fibrewise and need a unit with square $u$ that the base does not have.
 
-**3. Relative fppf arrows.** Proved over a base. An isomorphism of the two algebras over $Y\times S$ is $g^*$ on $\mathcal O$ and, on the eigensheaf, a torsor under $\Gamma(Y\times S,\mathcal O^\times)$; flat base change from $H^0(\mathcal O_Y)=\mathbb C$, $H^1(\mathcal O_Y)=0$ gives $\Gamma(Y\times S,\mathcal O)=\Gamma(S,\mathcal O_S)$ as rings, so the scalar is a *unit of the base*, and the arrows over $S$ are $\widetilde G(S)=G\times\mathcal O_S^\times(S)$. The example over $\mathbb C[u,u^{-1}]$ is now part of the proof: $z^2=f$ and $z^2=uf$ agree fibrewise, are not isomorphic over the base, and become isomorphic after adjoining $\sqrt u$. The gerbe step is also stated: $\ker\pi=\mu_2$ is normal and acts trivially, $\widetilde G/\ker\pi=G\times\mathbb G_m$, and $V^\circ\to U$ is a $\mathbb G_m$-torsor.
+**Also corrected (wording).** $U$ is now defined as the union over the four fixed points of an open subset of the hyperplane of sections through that point, rather than as an open subset of the whole projective space; the inertia computation is unchanged.
 
-**4. Generic stabilizer.** Re-proved by the unique-node geometry rather than by an exponent count, which was wrong: under inversion a monomial of $\mathcal O_Y(4,4)$ has exponent $4-i$, so "negative exponent" is not the obstruction. A component $z\mapsto s/z$ sends $p=(0,0)$ to a point at infinity, while the branch curve has exactly one node, at $p$, and a stabiliser preserves the singular locus, so it fixes $p$; hence no inversion occurs. The linear part is then excluded by the coefficient comparison as before.
-
-**5. Scope of the 45 bound.** Restricted to what is true. The lemma now bounds the set of discriminant classes, $\abs{\mathcal C_{10A_1}}\le45$, and states explicitly that this does not bound the number of mirrors, with the reviewer's example: $v=e_3+e_4$ and $v'=e_3-e_4$ are primitive of square $-4$, have $[v/2]=[v'/2]$ since $v-v'=2e_4$, and cut distinct hyperplanes. The $121>45$ comparison uses only the class bound, and the corollary's use of a square-$(-4)$ mirror now cites the *definition* of $\mathcal C_{10A_1}$, not a converse.
-
-**6. The $\mathcal C_2$ aside.** Corrected. The proof now says that uniqueness of the cover algebra determines the K3 surface and its covering involution only, and that the auxiliary involution $j$ is not part of an object of $\mathcal K_2$ or $\mathcal C_2$ and is not determined by $S$; its possibilities are `prop:second-involution-fibre`.
-
-## Preserved
-
-Geometric-point essential image and its $\mathcal C_2$ consequence, the classical counterexample and the 45-class bound, the single denominator and the nesting, the Klein-four inclusion, the corrected kernels, the split-cover arrow calculation, and the intrinsic $A\cdot v=0$ obstruction. The historical complete-centralizer and full-period assertions remain refuted.
+The four repaired findings and every previously accepted pointwise result are untouched: marked-period injectivity with the $h^{-1}$ action, generic inertia, the 45 discriminant-class scope, the deck-only $\mathcal C_2$ clause, the geometric-point essential image and its $\mathcal C_2$ consequence, the classical counterexample, the denominator and nesting, the Klein-four inclusion, the corrected kernels, the split arrow computation and the intrinsic $A\cdot v=0$ obstruction.
 
 ## Checks
 
-- `python3 scripts/docs_check.py --source`: the same 45 pre-existing findings as at the base, none on a touched page, none of the new references flagged.
-- One-page render through the isolated `docs-lint` path (`DOCS_LINT=1 … --output-dir .tmp/lint3`): `Output created`, no Pandoc error.
-- No whole-suite gate and no long computation.
+`docs_check --source`: the same 45 pre-existing findings as at the base, none on a touched page. One-page render through the isolated `docs-lint` path (`DOCS_LINT=1`, `--output-dir .tmp/lint4`) printed `Output created: ../../../.tmp/lint4/coble/heegner-report/coble-heegner-research-report/direct-coble-geometry.html` with no Pandoc error. No whole-suite gate, no long computation.
 
 ## Still open in research#665
 
-1. The forgetful maps to $\mathcal C_2/\mathcal K_2$ over arbitrary bases, descent of $j$ and $c$, the essential image as a substack, and the induced 2-fibres.
-2. The full source and target automorphism groups, the map between them, and their automorphism sheaves.
-3. Whether $\operatorname{Aut}(Y)=\operatorname{im}(\operatorname{Aut}(b)\to\operatorname{Aut}(Y))$, hence whether $T(Y)$ is a singleton.
-4. The universal family over the direct locus with its relative divisors.
-5. An actual geometric construction for the excluded square-$(-4)$ walls, with involutions, polarization, branch and contraction data, essential image and fibres.
+1. Arbitrary-base families and 2-fibres.
+2. Full automorphism groups and sheaves, and whether $\operatorname{Aut}(Y)=\operatorname{im}(\operatorname{Aut}(b)\to\operatorname{Aut}(Y))$.
+3. The universal direct family with its relative divisors.
+4. The actual excluded-wall replacement construction.
+5. The comparison of the presented locus with the moduli of all double covers of $Y\times S$ carrying a $\tau$-lift, including the descent argument.
 
 Independent acceptance is a fresh review; nothing here certifies it and the issue is not closed.
