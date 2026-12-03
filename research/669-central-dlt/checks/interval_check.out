@@ -1,0 +1,10 @@
+n=1  swapped-adjacent=True   fixed-vertices=[]  fixed-edges=[0]
+n=2  swapped-adjacent=False  fixed-vertices=[1]  fixed-edges=[]
+n=3  swapped-adjacent=True   fixed-vertices=[]  fixed-edges=[1]
+n=4  swapped-adjacent=False  fixed-vertices=[2]  fixed-edges=[]
+n=5  swapped-adjacent=True   fixed-vertices=[]  fixed-edges=[2]
+n=6  swapped-adjacent=False  fixed-vertices=[3]  fixed-edges=[]
+n=7  swapped-adjacent=True   fixed-vertices=[]  fixed-edges=[3]
+n=8  swapped-adjacent=False  fixed-vertices=[4]  fixed-edges=[]
+n=9  swapped-adjacent=True   fixed-vertices=[]  fixed-edges=[4]
+all finite interval assertions passed
