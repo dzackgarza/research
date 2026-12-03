@@ -1571,6 +1571,38 @@ Preserve the author's voice, emphasis, and judgment about what matters.
 With comments hidden, the passage should read as the author wrote it,
 including any revisions the author requested.
 
+### Sentence-by-sentence audience review (`PR-18`)
+
+For every sentence under review, including a source comment, answer these
+questions silently in words:
+
+1. Who will read this sentence, and what do they already know from their
+   role, their own work, and the passage so far?
+2. What does that reader need to understand or decide at this point?
+3. What does this sentence contribute to that need? Is its point already
+   obvious to this reader? Is it irrelevant to their purpose here?
+
+Count either an obvious point or an irrelevant one as a policy violation.
+Judge the sentence in context: a familiar fact can have a new consequence
+that the reader needs. In that case, state the consequence. Keep the
+reviewer's answers out of the prose.
+
+**Projection** occurs when an agent attributes its own misunderstanding to
+the reader. Signs include rebutting an inference the reader never made,
+warning the author about a distinction on which their own proof depends,
+and explaining an abandoned approach that only someone who saw the drafts
+would recognize. Read the author's argument before inferring what they need
+explained. Correcting the author for an agent's mistake insults the author's
+intelligence even when the correction is mathematically true.
+
+For example, the author computes cusp orbits for a specified subgroup and
+determines their images. A hiring committee needs to know what that
+calculation establishes. If the author is choosing the source of a displayed
+map, a useful comment identifies the cusps with different images and links
+the calculation. A warning that changing the group can identify cusps
+teaches the author the premise of their own computation. Moving that
+warning into a collaborator comment leaves the projection intact.
+
 ### Disclaiming
 
 Disclaiming is the habit of interrupting an exposition to rebut a claim
