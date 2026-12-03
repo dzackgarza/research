@@ -289,3 +289,37 @@ All three checkers exited 0 and reproduced the independent transcripts
 byte-for-byte. They check strict split factors, the residual-gauge basis and
 corners, cofinal valuations, Hessian discriminants and the deck-sign relation.
 No new SNC model or a numerical parity for the original ungauged frame is asserted.
+
+## Explicit strict root, normalized descent and period jets (d4, d7, d8)
+
+The strict branch satisfies $\overline f_0=s_0^2$ and
+$(s_0)=2A'+2B'+3e$. Thus the cover has two graph components whose scheme
+intersection on either component is $2A'+2B'+3e$, not SNC. The literal
+central ramification is $4A'+4B'+6e$ and includes those double strata;
+there is no accidental adaptedness despite numerical positivity.
+
+The root restriction uses $M|_e=\mathcal O(1)$, as
+$\mathcal O(-e)|_e=\mathcal O(1)$ and the remaining $(2,2)$ class is
+trivial on $e$. Hence
+$$\mathcal E_0=\underline{\operatorname{Spec}}_{\mathbf P^1}
+(\mathcal O\oplus\mathcal O(-1)w),\qquad w^2=0,$$
+with $\chi=1$. Its nonzero nilpotent ideal is $\mathcal O(-1)w$. The Co
+action preserves the cover coordinate and fixes the whole scheme; the deck
+action negates that coordinate and fixes only reduced $\mathbf P^1$. This
+explicitly preserves effective root transport with nonzero degree, without
+calling the root smooth, pure beyond the explicit scheme or adapted.
+
+The normalized tuple comparison gives $F_1=b^2F_2$ downstairs, and both normalized
+sections evaluate to one at the common $q$, so $b^2=1$ and $F_1=F_2$ even if
+the cover coordinate changes sign. This validates the actual normalized
+descent rather than assuming it from a period map. Gauss--Manin isomorphisms
+then preserve literal integral full markings and $N_0$, not just period shape.
+
+On the actual normal/tube periods, $\Omega(t)=A+(2\pi i)^{-1}(\log t)B$, so
+$(2\pi i\mathcal L)\Omega=B$ and $\mathcal L^2\Omega=0$. Yet accepted arcs
+$(t,a_i t+b_i t^2)$ retain unit contact and $N_0$ with free higher jets, since
+they share the same transverse tangent selection. There is accordingly no
+branch-Laurent inversion hiding in the nilpotent orbit computation. The third
+independent diagonal-clearing report was checked to agree with these same
+representative equations and the still-ungauged scalar datum. All three
+supplementary exact checkers have byte-identical transcripts to the members'.
