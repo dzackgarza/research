@@ -1,34 +1,87 @@
 Intended comment for research#665 (the issue connector here is read-only; the orchestrator posts it).
 
-## `research-665-presented-universal-family`: the universal direct family over the presented locus
+## Work unit `research-665-presented-universal-family`: the universal direct family over the presented locus
 
-Base `b8d88c56dcd9c7a5672033c53ca062f2006b60b8`; new isolated worktree; runs `814b13bf`, `0b477f2e`, `e6979147`, `a3e0e67e`, `a6584377`, `a2e89406` are completed and none was advanced. Run `dfdef1a10` (work unit `research-665-presented-universal-family`, route `research`).
+Native run `dfdf1a10`, paused and blocked at `audit-contribution` (owner): this agent holds
+no tool that starts an independent non-author reviewer, and self-alignment is not
+accepted. The six earlier runs are completed and were not advanced.
 
-### The construction (`thm:presented-universal-family`)
+### What `thm:presented-universal-family` proves
 
-Over $V^\circ$, the cone over the one-node locus of `lem:direct-presented-quotient`:
+Over $V^\circ=\coprod_{i=1}^{4}V^\circ_i$, the disjoint union of the four cones over the
+one-node loci at the four $\tau$-fixed points $p_i$:
 
-1. **Universal branch divisor.** The evaluation section $f^{\mathrm{univ}}(y,s)=s(y)$ of $L^2\boxtimes\OO_{V^\circ}$ is $\tau$-invariant; its zero locus $\mathcal B$ is a relative effective Cartier divisor, flat over $V^\circ$, whose fibre over $s$ is the branch curve of $s$ — smooth off the section $\Sigma=\{p\}\times V^\circ$, with an ordinary node there.
-2. **Universal singular model and contraction.** $\mathcal X=\Spec_{Y\times V^\circ}(\OO\oplus L^{-1}\boxtimes\OO_{V^\circ})$ with multiplication by $f^{\mathrm{univ}}$ is flat projective with exactly one $A_1$ point per fibre, along the section over $\Sigma$. Blowing up $\sigma:\widetilde{Y\times V^\circ}\to Y\times V^\circ$ along $\Sigma$ and taking $\widetilde{\mathcal B}=\sigma^*\mathcal B-2\mathcal E$ (smooth, relative genus $8$), the branched double cover $\widehat{\mathcal X}\to\widetilde{Y\times V^\circ}$ is a smooth proper family of K3 surfaces. The contraction $c:\widehat{\mathcal X}\to\mathcal X$ is constructed as $\Proj\bigoplus_m\pi_*h^m$: base change gives flatness and the fibre is the section-ring contraction; and $\Proj\cong\mathcal X$ because the two rank-two reflexive algebras $\OO\oplus L^{-1}$ and $\OO\oplus\mathcal M$, $\mathcal M=\sigma_*(\OO(-\mathcal E)\otimes\sigma^*L^{-1})$, agree off the codimension-two $\Sigma$, hence are equal, so the canonical map is an isomorphism (fibrewise iso between flat projective families). $E\to V^\circ$ is a $\PP^1$-bundle, $E^2=-2$ fibrewise, $c_*\OO=\OO$.
-3. **Involutions and divisors.** $\iota_{\mathrm{dP}}$ (deck) and $\iota_\Co$ (lift of $\tau$, which fixes $p$ and so preserves $\Sigma,\mathcal E,\widetilde{\mathcal B}$) commute and both act by $-1$ on the relative two-form. $\Fix(\iota_{\mathrm{dP}})=R$ is the preimage of $\widetilde{\mathcal B}$: smooth, proper, flat, relative genus $8$, $R^2=14$; $\Fix(\iota_\Co)=E$; $R\cdot E=2$.
-4. **Polarization.** $h^2=4$, $\alpha^2=-2$, $h\cdot\alpha=0$, and $A=2h-\alpha=R=\widehat\pi^*(-K_{\widetilde Y})$ is relatively ample; $h$ descends to $\mathcal X$ (relatively ample there) and further to $S=\widehat{\mathcal X}/\langle\iota_\Co\rangle$, where $h_S^2=2$ and every fibre has one $\frac14(1,1)$ point.
-5. **Base change and comparison.** Everything is built from evaluation, relative spectrum, blow-up, branched cover and Proj, hence commutes with arbitrary base change; over a complex point the fibre is the tuple of `prop:tuple-of-the-construction` with the same involutions, contraction and classes, so the pointwise essential image is the image of the period map of this family.
-6. **Equivariance.** For $(g,t)\in\widetilde G$, the assignment $s\mapsto t^{-1}(g^{-1})^*s$ on the eigensheaf is an algebra isomorphism onto the cover of $t^2(g\cdot f)$, since $\langle t^2(g\cdot f),t^{-2}(g^{-1})^*(ss')\rangle=\langle f,ss'\rangle$; it is natural in $s$, so the family is $\widetilde G$-equivariant and descends to a relatively representable morphism to the presented stack $[V^\circ/\widetilde G]$ of `lem:direct-presented-quotient(3)`. Its relative automorphism sheaf contains the Klein four group.
-7. **Not given here:** the comparison with the moduli of all double covers of $Y\times S$ carrying a $\tau$-lift, the full relative automorphism sheaf, descent to $\mathcal C_2$ or $\mathcal K_2$ over a general base, and the enriched 2-fibres.
+1. **Universal branch divisor.** The evaluation section $f^{\mathrm{univ}}(y,s)=s(y)$ of
+   $L^2\boxtimes\OO_{V^\circ}$ is $\tau$-invariant; its zero locus $\mathcal B$ is a
+   relative effective Cartier divisor, flat over $V^\circ$, with fibre over $s\in V^\circ_i$
+   the branch curve of $s$ — smooth off $p_i$, ordinary node there.
+2. **Doubling locus, resolution, contraction.** $\Sigma=\coprod_i(\{p_i\}\times V^\circ_i)$
+   is a smooth closed subvariety of codimension two, the constant-corner section of the
+   relative family $Y\times V^\circ\to V^\circ$, with ideal generated locally by the two
+   coordinates of $Y$ at $p_i$; $\Sigma\to V^\circ$ is an isomorphism. The section
+   $f^{\mathrm{univ}}$ vanishes to order exactly two along it. Blowing up along $\Sigma$
+   and taking the strict transform $\widetilde{\mathcal B}=\sigma^*\mathcal B-2\mathcal E$,
+   the double cover $\widehat{\mathcal X}\to\widetilde{Y\times V^\circ}$ is smooth and
+   proper with K3 fibres: trivial canonical class by adjunction, and $h^1(\OO)=0$ because
+   $\pi_*\OO=\OO\oplus\mathcal N'$ with $\mathcal N'^{\otimes2}=\OO(-\widetilde{\mathcal B})=\OO(2K_{\widetilde Y})$,
+   so $\mathcal N'=K_{\widetilde Y}$ and $H^1(\OO)\oplus H^1(K_{\widetilde Y})=0$ by
+   rationality and Serre duality. The pushforward algebra
+   $g_*\OO=\OO\oplus L^{-1}$ for $g=\sigma\circ\pi$ gives the global Stein factorisation
+   $\widehat{\mathcal X}\to\mathcal X\to Y\times V^\circ$, whose first map $c$ is the
+   contraction, with $c_*\OO=\OO_{\mathcal X}$ and positive-dimensional fibres exactly the
+   curves $E_s$ (the minimal-resolution curves of the nodes). $E=\pi^{-1}(\mathcal E)$ is a
+   conic bundle over $V^\circ$, nonempty over every parameter, each fibre a smooth rational
+   curve of self-intersection $-2$.
+3. **Involutions and divisors.** $\iota_{\mathrm{dP}}$ (deck) and $\iota_\Co$ (lift of
+   $\tau$) commute and both act by $-1$ on the relative two-form; $\pi^{-1}(\widetilde{\mathcal B})=2R$
+   with the reduced ramification divisor $R=\Fix(\iota_{\mathrm{dP}})$ mapping isomorphically
+   to $\widetilde{\mathcal B}$, smooth proper flat of relative genus $8$ and $R^2=14$;
+   $\Fix(\iota_\Co)=E$; $R\cdot E=2$.
+4. **Polarization.** $h:=g^*[\OO_Y(1,1)]$ and $h_{\mathcal X}:=q^*[\OO_Y(1,1)]$, so
+   $h=c^*h_{\mathcal X}$ identically because $q\circ c=g$, and $h_{\mathcal X}$ is relatively
+   ample because $q$ is finite. Numerically $h^2=4$, $\alpha^2=-2$, $h\cdot\alpha=0$,
+   $A=2h-\alpha=R=\pi^*(-K_{\widetilde Y})$ relatively ample.
+5. **Base change** of exactly the constructed objects: the centre is a relative regular
+   immersion, and its Rees algebra, the blow-up, the strict transform, the cover algebra,
+   the contraction, $R$, $E$ and the classes are compatible with base change.
+6. **Equivariance** for $\widetilde G=G\times\GG_m$: $g$ permutes the four pieces,
+   $g(V^\circ_i)=V^\circ_{g(i)}$, and the eigensheaf assignment $s\mapsto t^{-1}(g^{-1})^*s$
+   is an algebra isomorphism onto the cover of $t^2(g\cdot f)$, composing on the nose. Where
+   a statement singles out one fixed point it belongs to the stabilizer of that point; the
+   full centralizer only permutes the pieces.
 
-`prob:B21`, `rmk:direct-coverage-scope`, `writing/open-questions.md` and the report's status row are updated to record the family as delivered and to name exactly what remains.
+### What it does not prove
+
+The Isom sheaves of the family; representability of the induced morphism to
+$[V^\circ/\widetilde G]$ beyond the action-groupoid description; the descent of $h$ to the
+Coble quotient $S=\widehat{\mathcal X}/\langle\iota_\Co\rangle$ — invariance of the
+numerical class is necessary but not sufficient, a linearization with trivial stabilizer
+action is needed, so neither $h_S$ nor $h_S^2=2$ is asserted; flatness and projectivity of
+$S\to V^\circ$; the comparison with the moduli of all double covers of $Y\times S$ carrying
+a $\tau$-lift; descent to $\mathcal C_2$ or $\mathcal K_2$ over an arbitrary base; and the
+2-fibres of the enriched forgetful maps. These are recorded in `prob:B21` and
+`rmk:direct-coverage-scope`, and the affected-status rows in `writing/open-questions.md` and
+the report say the same.
 
 ### Checks
 
-`docs_check --source`: the same 45 pre-existing findings as at the base, none on a touched page, none of the new references flagged. One-page render through the isolated `docs-lint` path (`--output-dir .tmp/lint8`) printed `Output created` with no Pandoc error. Both transcripts, re-run against the published revision, are recorded in `computations/reports/665-universal-family-checks-run.txt`.
-
-### Independent review
-
-This unit was **not** self-aligned at `audit-contribution`: the agent holds no tool that starts an independent non-author subagent, so the stage was blocked as an owner dependency rather than advanced `aligned`. A fresh independent review is required before any delivery or closure.
+`docs_check --source`: 45 findings, all pre-existing, none on a touched page. One-page
+render through the isolated `docs-lint` path: `Output created`, no Pandoc diagnostic. Both
+transcripts are in `computations/reports/665-universal-family-checks-run.txt`.
 
 ### Still open in research#665
 
-1. Arbitrary-base enriched essential images and induced 2-fibres, with descent of $j$ and $c$ and the essential image as a substack of $\mathcal K_2^{\mathrm{an}}$ (partly addressed by the equivariant family, not proved as a stack statement).
-2. Full source and target automorphism groups and their sheaves, and whether $\operatorname{Aut}(Y)=\operatorname{im}(\operatorname{Aut}(b)\to\operatorname{Aut}(Y))$, i.e. whether $T(Y)$ is a singleton.
-3. The larger fppf comparison: local transitions, cocycles, effective descent for all double covers of $Y\times S$ with a $\tau$-lift.
-4. The excluded-wall replacement construction.
+1. The intrinsic essential image and the 2-fibres of the enriched forgetful maps over
+   arbitrary bases, with descent of $j$ and $c$, and the essential image as a substack of
+   $\mathcal K_2^{\mathrm{an}}$.
+2. Full source and target automorphism groups and their sheaves, and whether
+   $\operatorname{Aut}(Y)=\operatorname{im}(\operatorname{Aut}(b)\to\operatorname{Aut}(Y))$,
+   i.e. whether $T(Y)$ is a singleton.
+3. The descent of the polarization to the Coble quotient, and the quotient family.
+4. The larger fppf comparison with all double covers of $Y\times S$ admitting a $\tau$-lift:
+   local transitions, cocycles, effective descent.
+5. The excluded-wall replacement construction.
+
+The historical complete-centralizer and full-period formulations remain refuted; that
+refutation discharges none of these. Independent acceptance is a fresh review; nothing here
+certifies it and the issue is not closed.

@@ -1,10 +1,9 @@
 research#665 -- verification record for thm:presented-universal-family
 
-Revision checked: the commit that corrects the doubling locus to the cone V^circ_i (so
-that it is codimension two), rebuilds the contraction through the pushforward algebra
-O + L^{-1} instead of an ideal sheaf, makes the exceptional family a conic bundle over
-every parameter, replaces simple connectivity by K = 0 and H^1 = 0 with Kodaira
-vanishing, and scopes the base-change and representability claims.
+Revision checked: the commit that fixes the eigensheaf square root sign and the H^1
+computation, separates the reduced ramification divisor from the branch preimage,
+defines the two polarizations before using them, and describes Sigma as a relative
+regular immersion rather than as the zero locus of s(p_i).
 Work unit: research-665-presented-universal-family, native run dfdf1a10, paused and
 blocked at audit-contribution (owner): no independent non-author reviewer is available
 to this agent.
@@ -67,9 +66,9 @@ Summary: 45 findings, all pre-existing at the base; none on a touched page.
 =====================================================================
 $ cd writing/.book && DOCS_LINT=1 uvx --from quarto-cli quarto render \
     coble/heegner-report/coble-heegner-research-report/direct-coble-geometry.md \
-    --to html --output-dir .tmp/lintC
+    --to html --output-dir .tmp/lintD
 ---------------------------------------------------------------------
-Output created: ../../../.tmp/lintC/coble/heegner-report/coble-heegner-research-report/direct-coble-geometry.html
+Output created: ../../../.tmp/lintD/coble/heegner-report/coble-heegner-research-report/direct-coble-geometry.html
 ---------------------------------------------------------------------
 Exit status 0; no Pandoc diagnostic.
 
