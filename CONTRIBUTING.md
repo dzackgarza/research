@@ -1544,6 +1544,19 @@ the first `[tikzcd-figure-error]` line of the render log.
   the bibliography pages, such as
   `writing/category-theory/framework/Mathematical-Sources.md`.
 
+### Write for the reader
+
+Before correcting a misconception, identify the claim in the text, the cited
+literature, or the question under discussion that calls for the correction.
+When none does, omit the disclaimer. Correct an earlier draft by replacing
+its error. A reader who has only the revised text has no reason to defend
+an assumption the writer once made.
+
+For example, after introducing the plane models and the Coble surfaces, write
+“Forgetting the unlabelled plane model gives a map of generic degree
+$12{,}951{,}552$.” Appending “and is not a birational presentation” makes
+the reader look for a birationality claim the passage never made.
+
 ## Detailed Documentation References
 
 - **Writing guidelines**: [mathematical writing policy](https://github.com/dzackgarza/ai/blob/main/opencode/skills/mathematics/writing/policy/policy.md), with the [writing house conventions](#writing-house-conventions) above
