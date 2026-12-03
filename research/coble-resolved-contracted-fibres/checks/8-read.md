@@ -1,0 +1,5 @@
+# Reading of fixed-curve specialization on regular Horikawa models
+
+PASS for the generic presentation and dimension-lower-bound conclusion. The one-node source f(p)=0 is not the free source case f(p) nonzero. The base-changing resolution has the required fixed rational curve. Closure in the fixed scheme has transcendence degree at least two and proper nonempty central support. Since the target is a trait, any fibre of this irreducible proper scheme of dimension at least two has dimension at least one. This does not assume flatness of the closure over the trait. AEGS Proposition 4.8 supplies the contrasting finite central fixed locus, so an unmodified Type II action cannot carry this specialization.
+
+Not established: existence of the common regular Coble model, the exact c0/c1 normalized component, its Theta restriction, direct quotient conductor pushout or central Proj base change. No non-equivariant change of stable pair or graph-fibre distinction follows from this fixed-locus obstruction alone.

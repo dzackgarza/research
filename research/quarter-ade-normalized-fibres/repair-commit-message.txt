@@ -1,0 +1,9 @@
+research(#650): repair quarter-ADE high-weight comparison
+
+Replace invalid ample-source Serre vanishing on the null increased class with fibrewise rational-contraction semiampleness. Use ample-target Serre vanishing, Stacks 0B91 and degree-zero perfectness, per-degree Nakayama, flat relative Proj and arbitrary base change. Prove Rg_*O=O at the quarter germ by the exact exceptional-thickening sequence and theorem on formal functions, then construct and identify the high-weight relative Proj with the actual stable reductions in both directions.
+
+Construct H_0 as integral Weil hence Cartier on the smooth minimal resolution, with no line-bundle descent, Picard division or integral-pairing assertion for every rational class. State the index-one cover as flat over the trait. After both finite-fibre conclusions, prove the common open-isomorphism consequence using normality and 0BFP(3). Preserve Type II/III, unnormalized-branch, other-singularity and global #650 limitations; no normal-klt/Type I extension and no new zero-degree attempt.
+
+Independent review smx74se42 accepted all three directions after complete reports and my independent checking (14-model.md and 14-read.md). The previous gate is retracted and repaired gate #14 passed model, compute and self checks. coble_650-quarter-ade-repair.py passed twice byte-identically; docs source-check has only the pre-existing line-672 URL on this page; git diff --check passed. No broad suite, render, Lean build or CI.
+
+policy c2291c7ab917bf86978a564337f00d5f

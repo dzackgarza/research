@@ -1,0 +1,9 @@
+research(#650): record zero-degree Type II input gap
+
+Establish only the unconditional invariant quotient and the explicitly conditional normalized slc statement. The actual zero-degree normalized pushout and both normalized graph projections remain undetermined. Record the five missing geometric inputs separately, beginning with demi-normality, and retain nonreduced branch and marked-support obstructions.
+
+Independent review smx73w1jz accepted all three directions after my source reading: internal logic, hypotheses/base change/branches/markings, and adversarial graph scope. The exact coefficient/nonreduced-specialization check passed. No broad suite or render was run; the Siege gate remains NOT YET and full #650, wholly Type III, other graph fibres, and the unpolarized comparison remain open.
+
+Also preserve the previously accepted untracked extra-node and quarter-ADE research evidence and ledgers. Their narrow graph-fibre claims are not reviewed again or expanded, and no local-isomorphism or unibranching claim is added.
+
+policy c2291c7ab917bf86978a564337f00d5f

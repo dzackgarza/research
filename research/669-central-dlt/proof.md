@@ -38,6 +38,42 @@ owning notes, rather than inferred from the retained arithmetic outputs.
 - The Singular verifier reproduced ideal generation, quotient flatness, primary decomposition, torsion annihilation and central singularity computation; the independent Python verifier checked parametrization, generic determinants, adjunction, quadratic determinants and the embedded/genus arithmetic. Both exited 0 with byte-identical outputs.
 - No suite, render, compilation or QC gate was run.
 
+## Fixed divisors and simultaneous Kulikov realization
+
+1. `checks/canonical-fixed-divisors.md` proves \(R=2H-E\), \(R^2=14\), \(R\cdot E=2\), \(g(R)=8\), and \(B_\kappa=(1-\kappa)R+\kappa(2H)\) ample for \(0<\kappa<1\). The two fixed divisors belong to the separate invariant types \((3,3,1)\) and \((11,11,1)\). Realizing their ordered pair in one divisor-\(\lambda\) family is the simultaneous recognizability problem.
+2. The integral period condition is \(\psi((1+g)\Lambda)=0\). The reflected marking gives \((1+j)\Lambda\subseteq(1+\iota)\Lambda\), so covering anti-invariance implies del Pezzo anti-invariance on all finite components. The proof in `checks/arc-chamber-compatibility.md` constructs an integral preimage for every norm vector; rational eigenspaces and restriction to two-torsion alone do not suffice. The marked ample chamber, complete period map, limiting marking and descent cocycle still have to agree with the chosen arc.
+3. Full-lattice primitivity of \(N_0\) gives \(m\) elliptic double curves for a Kulikov model with logarithm \(mN_0\) [@AE23, Theorem 3.13]. In `checks/typeii-central-constraint.md`, the component-exchange sign in Mayer–Vietoris is included. The actual genus-zero and genus-eight fixed curves exclude exchange of adjacent components: the horizontal fixed surface would otherwise have entire central fibre \(2D\), forcing genus one by proper flatness. Residues then give four fixed points on each preserved double curve. Thus the literal \(R_0+\kappa E_0\) avoids all strata on a supplied common regular model. Existence of that model with the literal divisor relatively big and nef remains required.
+4. On a supplied \(G\)-regular Kulikov model with a relatively basepoint-free nef/big multiple, `checks/invariant-adapted-sections.md` constructs an invariant adapted product section. Its generic divisor is linearly equivalent to a positive multiple of \(R+\kappa E\); it need not equal that effective divisor. The marked surface and separate \(R,E\) labels are retained, but identification of its stable contraction with the prescribed labelled stable pair remains a comparison problem.
+5. In `checks/crepant-chamber-obstruction.md`, the involution of \(xy=uv\) interchanges the two small crepant resolutions and has no regular lift to either. This is a counterexample to automatic lifting of a stable action, not an equation asserted on the chosen family. The full simultaneous regular nef Kulikov realization remains required.
+
+The retained `checks/verify_adapted_reduction.py` output records its earlier
+final zero exit and its arithmetic checks of divisor classes, integral
+\(N_0\), and discriminant action. It was not rerun during the source
+corrections. `checks/adapted-reduction-review.md` distinguishes that
+recorded review from the corrected specialization and norm-image arguments.
+
+## Integral representative of the actual algebraic cover
+
+For the algebraic generic Horikawa fibre,
+`checks/actual-arc-formal-double-cover.md` gives
+\[
+ F=t^vf,\quad f(0)\ne0,\quad
+ \delta\equiv v\pmod2,\quad
+ w=t^{(\delta-v)/2}z,\qquad w^2=t^\delta f.
+\]
+This is a projective flat model over the given trait, finite flat of degree
+two over \(Y_A\), with both regular involutions and trivial relative
+dualizing sheaf. The scalar change uses the same field \(K\) and preserves
+the supplied logarithm \(mN_0\). Odd \(\delta\) gives a nonreduced central
+fibre; for even \(\delta\), the central singularities depend on \(f(0)\).
+
+ARC-SEMISTABLE requires the actual same-trait reduced-SNC \(K\)-trivial
+model with both regular actions and the required adapted polarizer.
+For the separate analytic contact-one arc, an exact-\(N_0\) formal or
+algebraic realization is also required. Neither the scalar normalization
+nor the existence of a projective analytic family removes the recorded
+multiplier in the algebraic construction.
+
 ## Exact remaining obligations
 
 Supply an actual adapted/dlt model on an accepted marked degeneration, including full fixed loci and acquired ramification, normalized conductor and discrepancies, klt/slc, relative log positivity, stable relative Proj and genuine component-period/gluing data. Prove the generic-pair and base-change comparisons and give the four marked coordinates when asserted. The global-dlt theorem applies after the actual adapted family, regular action and nonempty fixed root are supplied; it does not construct that family. The F4 counterexamples do not decide another candidate or the special modulus 1728. The pure genus-zero root on the required stable model, its comparison with the regular or adapted root, the full quotient/conductor formula, and full Type II/III realization/exhaustion remain requirements of the original problem. The generic-invariance argument does not establish regularity on an arbitrary $A$-section model; separate $\mathbf Q$-Cartier extensions of $R,H$ on the stable model also require proof.
