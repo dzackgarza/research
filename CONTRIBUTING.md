@@ -1559,6 +1559,18 @@ that calculation. Read the paragraph with every link left unopened. A
 committee member should still be able to say what the author proved or
 proposes and why it matters.
 
+The research statement also has a working audience: the author and the
+agent collaborating on the draft. Keep notes to self as structured source
+comments that the author can show while working and hide when producing
+the committee's copy. For example, a note beside a degree formula can
+point the author to the book argument and identify which case still needs
+checking. Keep that note attached to the formula as its status changes.
+
+Adding a collaborator note authorizes no change to the surrounding prose.
+Preserve the author's voice, emphasis, and judgment about what matters.
+With comments hidden, the passage should read as the author wrote it,
+including any revisions the author requested.
+
 ### Disclaiming
 
 Disclaiming is the habit of interrupting an exposition to rebut a claim
