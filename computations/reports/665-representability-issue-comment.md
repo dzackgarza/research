@@ -1,54 +1,49 @@
 Intended comment for research#665 (the issue connector here is read-only; the orchestrator posts it).
 
-## `research-665-presented-family-representability`: the five defects of the fifth review repaired
+## `research-665-presented-family-representability`: the two residuals of the sixth review repaired
 
-Native run `2533d663`. The review of `158aef6dab6021546aac3add716948d75050daa9` returned NOT MET on
-five precise defects. This revision answers each one and keeps what that review accepted.
+Native run `2533d663`. The review of `d3a390b6e32b7e3c9277bc526c37c20377b7a163` returned NOT MET on
+two residuals. Both are repaired below; what that review accepted is kept: the diagonal-self-product
+correction, the fppf proof of faithfulness over an arbitrary base, positive representability by
+algebraic spaces, and every larger intrinsic, geometric-automorphism, fppf and excluded-wall
+obligation.
 
-**Kept as accepted.** Faithfulness of the covering arrows on fibre categories over an arbitrary base;
-the fppf presentation $V^\circ\times_{\mathcal P}V^\circ\cong\widetilde G\times V^\circ$ and the
-descent of the universal family; the presented-stack Isom sheaves
-$\underline{\mathrm{Isom}}_{\mathcal P}(f,f')(T')=\{(g,t)\in\widetilde G(T'):f'=t^2(g\cdot f)\}$
-with $\underline{\mathrm{Aut}}_{\mathcal P}(f)=\mathrm{Stab}_{\widetilde G}(f)$; and the vanishing of
-the fibre-product kernel over $\Spec\mathbb C$.
+**1. Positive representability now has the target the construction actually needs.**
+$\mathfrak F_{\mathrm{cov}}$ is defined as the stackification of exactly the presented covers with
+their covering-$g$ arrows: objects are the presented covers of `lem:direct-presented-quotient(3)`
+with the tuple of items 1–4 of `thm:presented-universal-family`, arrows are the pairs
+$(g,t)\in\widetilde G(T)$ with $f'=t^2(g\cdot f)$ acting by the map of that theorem's item 6. By
+`lem:direct-presented-quotient(2)–(3)` that is the action groupoid of $\widetilde G$ on $V^\circ$,
+whose stackification is $\mathcal P$, so $\mathfrak F_{\mathrm{cov}}=\mathcal P$ — the requested
+identification, stated explicitly. That quotient's algebraicity is applied as established, by
+`stacks-06FI` for the groupoid $(V^\circ,\widetilde G\times V^\circ)$; the algebraicity of
+$\mathcal P$ is not transferred to any other target. Hence $\Phi:\mathcal P\to\mathfrak F_{\mathrm{cov}}$
+is an equivalence, and representability by algebraic spaces follows positively and unconditionally:
+no moduli problem is assumed algebraic, and the previous conditional clause is deleted rather than
+restated.
 
-**1. Self-product inertia.** The false triviality assertion is deleted. In
-$\mathcal P\times_{\mathfrak F}\mathcal P$ an automorphism of $(f,\mathrm{id})$ is a pair $(u_1,u_2)$
-with $\Phi(u_1)=\Phi(u_2)$, and faithfulness yields only $u_1=u_2$: that group is the diagonal copy
-of $\mathrm{Stab}_{\widetilde G}(f)$, which is $\langle\tau,(1,-1)\rangle\cong(\mathbb Z/2)^2$ at the
-points of `lem:direct-presented-quotient(5)` and is not trivial. The triviality statement is now
-confined to $\Spec\mathbb C\times_{\Phi(f),\mathfrak F,\Phi}\mathcal P$.
+The all-isomorphisms tuple stack is now a separate open obligation (item 8): the Isom comparison with
+the covering arrows, and that stack's own fppf descent, representable diagonal and atlas. Nothing
+about it is claimed in the theorem.
 
-**2. Algebraic-stack status proved, not invoked.** The Artin/bounded-moduli sentence is gone. Item
-(4) identifies the stackification of the presented covers with their covering-$g$ arrows with
-$\mathcal P$ by `lem:direct-presented-quotient(2)-(3)` and proves $\mathcal P$ algebraic by
-`stacks-06FI` applied to the groupoid $(V^\circ,\widetilde G\times V^\circ)$: $s$ is the projection,
-$\widetilde G$ is smooth over $\mathbb C$ by Cartier, and $t$ differs from $s$ by the automorphism
-$(g,x)\mapsto(g,g\cdot x)$. No deformation theory is used, and no unproved larger enriched stack is
-substituted. For the all-isomorphisms tuple stack only the conditional of item (5) is kept, stated
-as a conditional, with its missing algebraicity — fppf descent, representable Isom sheaves or
-diagonal, an atlas — named.
+**2. The equivariant relatively ample lines are not denied.** The sentence saying that nothing of the
+kind is available is gone. The theorem now names them: $q^*L$ on the singular family, with $q$ finite
+and $L=\mathcal O_Y(2,2)$ ample, and the line underlying $A=[R]=\widehat\pi^*(-K_{\widetilde Y})$ on
+the resolved family, both linearized by the equivariance of `thm:presented-universal-family(6)`. The
+conclusion stays at the algebraic-space level through `stacks-04ZP`; neither representability by
+schemes nor its failure is claimed, and effective polarized descent of those lines is left as a
+separate obligation — distinct from the non-descent of $h$ to the Coble quotient, which is not
+contradicted by them.
 
-**3. Algebraic spaces, not schemes.** The descended total families are representable by algebraic
-spaces, by `stacks-04ZP` with $W=V^\circ\to\mathcal P$; the scheme level is explicitly not proved,
-and what it would need is named: a $\widetilde G$-equivariant relatively ample invertible sheaf with
-a compatible linearization, that is effective polarized descent, for the singular and for the
-resolved family. Item 4 of `thm:presented-universal-family` does not descend $h$, so no numerical
-class stands in for it.
+Scope documents (`prob:B21`, `rmk:direct-coverage-scope`, `writing/open-questions.md`, the report
+status row) name the identification of the covering-arrow stack with the presented quotient, and the
+"not by schemes" phrase is removed.
 
-**4. Finite-flat cancellation.** Faithfulness now cites the accepted finite locally free rank-two
-presentation $q_T$ as the faithfully flat/fppf cover, and states that equality of arrows is checked
-fppf-locally and descends, both sides being fppf sheaves.
+Still open in research#665: the geometric automorphism sheaves and the all-isomorphisms tuple stack
+with its Isom comparison; the intrinsic enriched images and 2-fibres over arbitrary bases with descent
+of $j$ and $c$; the descent of $h$ to the Coble quotient and the quotient family; the larger fppf
+comparison; the excluded-wall replacement construction.
 
-**5. Full-Isom comparison at the correct target.** $\mathfrak F$ is now defined with *all*
-isomorphisms of tuples as arrows, so the open question — whether every isomorphism of tuples is a
-covering arrow — is a statement about that target and not about a covering-arrow stack.
-
-Still open in research#665, untouched: the geometric automorphism sheaves; the algebraicity of the
-all-isomorphisms tuple stack and the intrinsic enriched images and 2-fibres over arbitrary bases with
-descent of $j$ and $c$; the descent of $h$ to the Coble quotient and the quotient family; the larger
-fppf comparison; the excluded-wall replacement construction.
-
-Checks: `docs_check --source` reports the same 45 findings as at the base, none on the edited pages;
-one-page render of `direct-coble-geometry.md`: `Output created`, no Pandoc diagnostic; fence depth 0,
-14 blocks, no duplicate block ids.
+Checks: `docs_check --source` reports 45 findings, a set identical to the one at the base after
+sorting, none on a line this commit touches; one-page render of `direct-coble-geometry.md`:
+`Output created`, no Pandoc diagnostic; fence depth 0, 14 blocks, no duplicate ids.
