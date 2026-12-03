@@ -1154,6 +1154,20 @@ importance, and conclusions that merely restate the display. These rules
 govern agent contributions. The author chooses and writes any narrative
 framing. Preserve it when editing the author's text.
 
+### Structured citations
+
+In all agent-written text, including comments, state the mathematical fact
+and cite the source parenthetically. Put every reference to another work
+inside the literal citation syntax. This includes author names, titles,
+editions, chapters, sections, pages, numbered results, tables, figures,
+and relative locators such as “the paragraph following Proposition 5.4.6.”
+Use the bibliography key and put the entire locator in the citation's
+postnote. Use `[@key, locator]` in Markdown and `\autocite[locator]{key}`
+in raw LaTeX. Narrative citations such as `\textcite` also violate this
+rule: they insert bibliographic information into the sentence. On review,
+read the sentence with the citation removed. It must still state the
+mathematical claim, with no bibliographic information left in the prose.
+
 ### Comments, annotations, and working notes
 
 In margin comments, review findings, collaborator notes, and issue or
@@ -1161,8 +1175,9 @@ handoff notes, lead with the fact, discrepancy, or open question. Attach
 it to the relevant passage. Include a hypothesis, source locator, or
 pending decision when the recipient needs it. Stop there.
 
-Beside the Halphen citation, write “MZ21, Thm. 1.1 treats pairs
-$(Y,\theta)$. The draft cites it for unmarked $M_{H,2}$.” Beside the cusp
+Beside the Halphen citation, write “The toric moduli space parametrizes
+marked pairs $(Y,\theta)$ [@MZ21, Thm. 1.1]. The draft uses unmarked
+$M_{H,2}$.” Beside the cusp
 map, “Computed on $F_{\mathrm{Co},2}$. The display uses $F_{\mathrm{Co}}$.”
 Cut background already on the page, the sequence of sources consulted,
 and explanations of results the recipient proved.

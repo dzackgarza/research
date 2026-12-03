@@ -83,7 +83,7 @@ I have extended \( \eta \) to a morphism \( \tilde \eta: \overline{  F_{\Co} }^{
 I determined that that the Coble cusps correspond to \( U\oplus E_8^2 \), the lattice with invariants \( (18, 0, 0)_1 \) in @fig:220-cusps-diagram.
 
 ```{=latex}
-\todoinline{The display uses \(F_{\Co}\). The \href{https://dzackgarza.github.io/research/coble/coble-moduli/cusp-correspondence-morphism-chain.html\#thm:coble-k3-cusp-target-images}{cusp calculation} uses \(F_{\Co,2}\): Sterk cusp \(2\) maps to \((18,0,0)_1\); cusps \(3,4,5\) map to \((18,2,0)_1\).}
+\todoinline{The display uses \(F_{\Co}\). The \href{https://dzackgarza.github.io/research/coble/coble-moduli/cusp-correspondence-morphism-chain.html\#thm:coble-k3-cusp-target-images}{cusp calculation} uses \(F_{\Co,2}\): cusp \(2\) \autocite{Ste91} maps to \((18,0,0)_1\); cusps \(3,4,5\) map to \((18,2,0)_1\).}
 ```
 
 Using our previous work in [@AEGS25], I am working on a correspondence between \( \fco \) and \( F_{\En, 2} \) in order to construct KSBA degenerations.
@@ -91,7 +91,7 @@ The cusp diagram for \( F_{\En, 2} \) was first given by [@Ste91], and I have co
 This correspondence requires studying a separate period domain \( D_{\Co}/\Gamma \) for a certain subgroup \( \Gamma_{\Co} \leq {\Orth}(T_{\Co}) \) and classifying orbits of isotropic vectors under this subgroup.
 
 ```{=latex}
-\todoinline{\href{https://dzackgarza.github.io/research/coble/cusp-correspondence/cusps-over-sterk-cusps.html\#thm:cusp-diagram-tco}{Degree-two diagram}: four \(0\)-cusps over Sterk's cusps \(2,3,4,5\), seven \(1\)-cusps, thirteen incidences. Unpolarized: \href{https://dzackgarza.github.io/research/coble/heegner-report/coble-heegner-research-report/baily-borel-boundary-and-integral-cusp-problems.html\#thm:unpolarized-cusps}{one line orbit} and \href{https://dzackgarza.github.io/research/lattice-theory/unimodular-splittings-and-isotropic-orbits.html\#thm:plane-transitivity-tco}{one plane orbit}.}
+\todoinline{\href{https://dzackgarza.github.io/research/coble/cusp-correspondence/cusps-over-sterk-cusps.html\#thm:cusp-diagram-tco}{Degree-two diagram}: four \(0\)-cusps over cusps \(2,3,4,5\) \autocite{Ste91}, seven \(1\)-cusps, thirteen incidences. Unpolarized: \href{https://dzackgarza.github.io/research/coble/heegner-report/coble-heegner-research-report/baily-borel-boundary-and-integral-cusp-problems.html\#thm:unpolarized-cusps}{one line orbit} and \href{https://dzackgarza.github.io/research/lattice-theory/unimodular-splittings-and-isotropic-orbits.html\#thm:plane-transitivity-tco}{one plane orbit}.}
 ```
 
 
