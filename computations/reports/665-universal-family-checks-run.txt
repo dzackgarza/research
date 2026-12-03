@@ -1,12 +1,13 @@
 research#665 -- verification record for thm:presented-universal-family
 
-Revision checked: the commit that replaces the first version of the family by the
-corrected one (codimension-two doubling locus, Stein-factorisation contraction with a
-reflexive-algebra comparison, conic-bundle exceptional family, no descent claim for the
-Coble quotient polarization, stabilizer where a single fixed point is used).
+Revision checked: the commit that corrects the doubling locus to the cone V^circ_i (so
+that it is codimension two), rebuilds the contraction through the pushforward algebra
+O + L^{-1} instead of an ideal sheaf, makes the exceptional family a conic bundle over
+every parameter, replaces simple connectivity by K = 0 and H^1 = 0 with Kodaira
+vanishing, and scopes the base-change and representability claims.
 Work unit: research-665-presented-universal-family, native run dfdf1a10, paused and
-blocked at audit-contribution (owner) because no independent non-author reviewer is
-available to this agent.
+blocked at audit-contribution (owner): no independent non-author reviewer is available
+to this agent.
 Git author configured for this worktree before the commit:
   user.name  = OpenmathOS <deepseek/deepseek-v4.1-flash>
   user.email = noreply@openmathmodel.org
@@ -61,14 +62,14 @@ docs-check FAILED:
   - open-questions.md:105: @qst:higher-dimensional-period-compactifications names no block in the book — the reference renders as nothing
   - open-questions.md:106: @qst:ksba-k-stability-comparison names no block in the book — the reference renders as nothing
 ---------------------------------------------------------------------
-Summary: 45 findings, all pre-existing at the base revision; none on a touched page.
+Summary: 45 findings, all pre-existing at the base; none on a touched page.
 
 =====================================================================
 $ cd writing/.book && DOCS_LINT=1 uvx --from quarto-cli quarto render \
     coble/heegner-report/coble-heegner-research-report/direct-coble-geometry.md \
-    --to html --output-dir .tmp/lintB
+    --to html --output-dir .tmp/lintC
 ---------------------------------------------------------------------
-Output created: ../../../.tmp/lintB/coble/heegner-report/coble-heegner-research-report/direct-coble-geometry.html
+Output created: ../../../.tmp/lintC/coble/heegner-report/coble-heegner-research-report/direct-coble-geometry.html
 ---------------------------------------------------------------------
 Exit status 0; no Pandoc diagnostic.
 
@@ -77,5 +78,6 @@ Structural checks on the page
 ---------------------------------------------------------------------
 fence depth: 0
 duplicate block ids: none
+blocks in page: 13
 page length: 387 lines
 =====================================================================
