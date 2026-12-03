@@ -70,8 +70,6 @@ $$
 has multiplication determined by the section cutting out $F$ and $\varphi$. Require $X\to B$ to be a smooth K3 family and retain the lifted deck involution. The stack of these data is denoted $\mathcal K_{H,2,k}$. Isomorphisms preserve the diagram, the root data, the resolution, and the involution. The induced map $X\to Y$ is not required to be finite: the finite double cover is $X_0\to Y$.
 :::
 
-This is the family comparison problem suggested by the branched-cover constructions of [@Kim20, §3.1] and the quotient-and-contraction description of [@AE22, §4C]. Existence of the simultaneous resolution over a given base, and the precise locus on which its period is of the proposed lattice type, are part of @qst:halphen-family-period-comparison.
-
 ::: {.proposition #prop:halphen-k3-lattices title="The $2$-elementary lattices of Halphen K3 surfaces"}
 
 Let $X$ be a K3 surface with a nonsymplectic involution $\iota$ and $2$-elementary Picard lattice $S$, and let $Y \definedas X/\iota$.
@@ -102,7 +100,7 @@ $$
 \longrightarrow\mathcal H_{2,k}
 \longrightarrow\mathcal H_2
 $$
-and the quotient-and-contraction correspondence with terminal Coble families. Determine the extra choices, inertia, and geometric fibres of each map, including multiple eligible fibres, bisections, contractions, square-root data, and simultaneous resolutions. Establish the branch construction in families and its behavior under base change. For $k=8$, determine which objects yield each of the two coparities in @tbl-coble-lattices and compare the two loci.
+and the quotient-and-contraction correspondence with terminal Coble families. Compare these family constructions with the branched covers of [@Kim20, §3.1] and the quotients and contractions of [@AE22, §4C]. Determine the extra choices, inertia, and geometric fibres of each map, including multiple eligible fibres, bisections, contractions, square-root data, and simultaneous resolutions. Establish the branch construction and existence of simultaneous resolutions over a given base, and their behavior under base change. Determine the locus on which the period has each proposed lattice type. For $k=8$, determine which objects yield each of the two coparities in @tbl-coble-lattices and compare the two loci.
 
 For each selected lattice-polarized component of $\mathcal K_{H,2,k}$, determine the open period domain, universal monodromy, arithmetic group, and exact Torelli statement, distinguishing the cover from its Halphen quotient. Compare the image and any normalization with the coarse space $M_{H,2,k}$ when it exists. Compare also the space of smooth bisection-marked pairs $(Y,\theta)$ of @prop:known-halphen-moduli(3) and the plane-pencil GIT space of item (4), whose retained data differ from those of $\mathcal H_{2,k}$.
 :::
