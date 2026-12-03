@@ -1,0 +1,3 @@
+# Goal
+
+Within research#650's resolved/contracted normalized graph, prove that both projection fibres are finite at every endpoint of Type I normal irreducible form whose underlying contracted normal surface has exactly one $1/4(1,1)$ singularity and only Du Val singularities elsewhere. Prove both forward and reverse endpoint identification on every generic-$U$ trait, including actual normalized stable families, integral degree-two polarization specialization, markings, and coefficient-changing section-ring base change. Do not infer Type II/III, nonnormal or reducible consequences, unibranching, or a global comparison.

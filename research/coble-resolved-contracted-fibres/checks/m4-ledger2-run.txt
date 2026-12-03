@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/workspace/nucleus/work/projects/p-9fcb4ed7f4b64e008de2ee29a7197bf4/repo/.scratch/issue650-weighted-comparison/../../.ultramath/smx6mcmeb/m4/ledger2.py", line 43, in <module>
+    pts = sing_set(pol,lab)
+          ^^^^^^^^^^^^^^^^^
+  File "/workspace/nucleus/work/projects/p-9fcb4ed7f4b64e008de2ee29a7197bf4/repo/.scratch/issue650-weighted-comparison/../../.ultramath/smx6mcmeb/m4/ledger2.py", line 19, in sing_set
+    for (X0,X1,Y0,Y1) in [((s,t),(u,v)),((s,t),(v,u)),((t,s),(u,v)),((t,s),(v,u))]:
+        ^^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 4, got 2)
