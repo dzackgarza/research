@@ -51,3 +51,29 @@ No candidate is counterexampled as being an adapted/dlt family unless it
 actually satisfies the acceptance hypotheses. In particular, the F4 equations
 are not asserted to be Kulikov families of the accepted arc, and a different
 candidate or the special modulus 1728 is not refuted.
+
+## Conductor and stable-Proj qualifications
+
+The exchanged $t=yz$ chart was read directly from its normalizing maps. Downstairs
+the central quotient is the smooth plane with coordinates $(x,y+z)$; upstairs the
+two planes map isomorphically. Hence no branch divisor occurs on the normalized
+central cover, but the upstairs normalization has two conductor lines while $D_Z$
+is empty. The flat limit of $(a^2-4b)$ is $2L$ with $L=(a=0)$, giving the exact
+identity $K_X+D_X=q^*(K_Z+L)$. The older unconditional conductor formula was
+therefore restricted to adapted/no-swapped-stratum hypotheses; its ramification
+support conclusion is not removed. `checks/verify_local.py` exited 0 with 34
+checks, including the quarter-cover discrepancy and the null unresolved quarter
+class.
+
+The stable-Proj argument was checked against ABIP's Definition 2.7 directly at
+<https://arxiv.org/html/2108.07402v2>. Every component of a marked divisor's
+support must dominate an irreducible component of the base. A newly supported
+central branch prime outside the generic marked closures cannot be the
+restriction of a new total marked prime without changing the generic pair.
+Reynolds and GIT supply a candidate quotient and base-change algebra, but the
+marked-family clause requires one further complete branch/conductor calculation.
+`checks/stable_proj_checks.py` exited 0 with byte-identical output.
+
+The monodromy counterexample is used only to exclude confusing necessary Euler
+and Type II compatibility with actual smoothing. `checks/verify_scoped_counterexample.py`
+exited 0 with all 16 checks and byte-identical output.

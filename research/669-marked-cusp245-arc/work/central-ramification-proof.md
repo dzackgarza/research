@@ -216,10 +216,26 @@ be retained when computing the full fixed locus of an unadapted action.
 
 ## 4. Exact normalized quotient coefficients and the no-jump test
 
-Let $D_X$ and $D_Z$ be the reduced conductors on the normalizations.  Lemma 2.3
-and the preceding charts give, with multiplicities as Weil divisors in
+In the adapted case excluding exchanged meeting central components, Lemma 2.3
+and the remaining preserved charts give, with multiplicities as Weil divisors in
 codimension one,
 $$\widetilde q^*D_Z=D_X.$$
+
+**Warning: this conductor identity is not unconditional.** In the exchanged
+chart of D2, $t=yz$ and $\sigma(x,y,z)=(x,z,y)$, the normalized central cover
+maps two components isomorphically downstairs and has no divisorial ramification.
+The normalized downstairs fibre is however already smooth, so $D_Z=\varnothing$,
+while the upstairs normalization has two conductor lines. The smooth fixed plane
+$y=z$ has total quotient branch $(a^2-4b=0)$, and its flat central restriction is
+$2L$ with $L=(a=0)$. In this chart the exact relation is
+$$K_{\widetilde X}+D_X=\widetilde q^*(K_Z+L),$$
+not the displayed formula with $C_0=D_Z=0$. The chart violates both adaptedness
+of $\mathcal P$ and condition (A), so it does not supply a counterexample to the
+fixed-root global-dlt theorem. It proves that any proposed application of (4.1)
+or (4.2) outside that adapted setting must either eliminate this chart or retain
+its full nonreduced flat-limit correction $2L$. Corollary 2.4's support result is
+unaffected: this chart has no normalized-cover ramification divisor. The complete
+independent chart proof is `research/669-central-dlt/checks/conductor-local.md`.
 Let $E_0=\operatorname{Ram}(\widetilde q)$ be the reduced divisorial
 ramification and $C_0=\widetilde q(E_0)_{\rm red}$.  Then componentwise
 $$\widetilde q^*C_0=2E_0,\qquad
@@ -232,8 +248,9 @@ with $R_0$ effective and invariant, $0<\varepsilon$ sufficiently small, and
 $0<\kappa\le1$.  Put
 $W_0=\tfrac12\widetilde q_*R_0$.  The orbit calculation, including an unramified
 two-component orbit, gives $\widetilde q^*W_0=R_0$.  Adding
-$\varepsilon R_0+\varepsilon\kappa E_0$ to (4.1) yields the unconditional
-formula for the **actual** central ramification:
+$\varepsilon R_0+\varepsilon\kappa E_0$ to (4.1), after verifying the
+adapted/conductor hypotheses above, yields the formula for the **actual** central
+ramification:
 $$\boxed{\begin{aligned}
 \widetilde q^*\Bigl(K_{\widetilde Z}+D_Z
  &+\frac{1+\varepsilon\kappa}{2}C_0+\varepsilon W_0\Bigr)\\
