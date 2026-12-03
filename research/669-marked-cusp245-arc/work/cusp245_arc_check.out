@@ -1,0 +1,15 @@
+lambda [0, 2, 1, 1, 1, 0, 0, 0, 0, 0, 0] B-square 0 T-square 0 gcd 1
+delta [-2, 2, -1, 0, 0, 0, 0, 0, 0, 0, 0] B-square 0 T-square 0 gcd 1
+delta-lambda [-2, 0, -2, -1, -1, 0, 0, 0, 0, 0, 0] B-square 0 T-square 0 gcd 1
+pairings (B): lam.delta= 0 lam.w= 0 delta.w= 0
+gcd of all 2x2 plane-coordinate minors = 1 (primitive plane)
+N matrix on T_Co basis = [[0, -4, -8, 8, 8, -4, -4, 0, 0, 0, 0], [8, 8, 0, -8, -8, 4, 4, 0, 0, 0, 0], [4, 0, -8, 4, 4, -2, -2, 0, 0, 0, 0], [4, 2, -4, 0, 0, 0, 0, 0, 0, 0, 0], [4, 2, -4, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]]
+N discriminant moved classes 0 discriminant-block preservation True
+N/2 discriminant moved classes 1536 discriminant-block preservation False
+delta/2 parity coordinates (0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0) nonzero support is U(2) block: (0, 1)
+N(w9) = [-2, -2, -4, -4, 4, 4, -3, -3, 0, 0, 0, 0, 0, 0, 3, 3, 0, 0, 0, 0, 0, 0] (integral; exp(N)-1=N on all checked gluing input)
+N/2 is not integral on the full K3 lattice
+full K3: N^2=0, skew, [N,I_Co]=0, N(D)=0; D^2= -2 H.D= 0 H^2= 4
+four branch points {0,1,infinity,3}: j = 21952/9
+restricted tube: Ntilde(f0)=hat, Ntilde(v)=-(v,hat)delta on V; period positivity = 16*s + 4
+ALL EXACT CHECKS PASSED

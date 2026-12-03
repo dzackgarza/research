@@ -1,0 +1,33 @@
+det(G) = -1
+eta=e2-e4; nu=2(e0+e1)+(e6-e14)+(e7-e15)
+PASS K3 Gram is unimodular
+PASS eta,nu integral isotropic orthogonal :: (0, 0, 0)
+PASS both primitive by coordinate gcd
+PASS r1,r3 orthogonal E8(2) roots and y^2=-8
+PASS N integral
+PASS N skew
+PASS N^2=0
+PASS rank N=2 :: 2
+PASS exp(N) integral and nontrivial
+PASS [N,I_Co]=0
+PASS [N,I_En]=0
+PASS both involutions negate eta,nu
+PASS N alpha=N H=0, alpha fixed root of H-degree zero
+PASS N does not kill obsolete w9 :: [-2, -2, 0, 0, 0, 0, -1, -1, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0]
+PASS im(N) contains eta,nu and N(eta)=N(nu)=0
+PASS kernel(N) is eta,nu orthogonal on all basis vectors
+PASS alpha not in W1 since nonisotropic
+PASS N/2 not full-K3 integral
+PASS rank T_Co=11
+det Gram(T_Co) = -2048
+PASS N/2 integral on the T_Co basis
+PASS N(f'/2)=-nu/2
+PASS nu-y=2h is integral, so nu/2=y/2 modulo T
+PASS exp(N) trivial on all 11 dual generators
+PASS half action moves pure U class to mixed U+E8 class
+PASS three nonzero plane classes isotropic
+PASS nu/2 modulo T is pure E8(2)
+Discriminant orbit labels: eta/2 -> 2 (size 2); nu/2 -> 5 (size 135);
+(eta+nu)/2 -> 4 (size 270). Thus the primitive plane has type 245.
+For a basis change A on P, N_{A eta,A nu}=det(A) N_{eta,nu}.
+TOTAL 26 checks; failures = 0
