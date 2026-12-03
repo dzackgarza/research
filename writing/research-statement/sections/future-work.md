@@ -39,13 +39,7 @@ Finally, by [@CDL25, Prop. 5.4.6], for each lattice of rank \( 10+n \) in @fig:c
 Thus the data of integral affine structures, and hence dlt and stable models, can be understood by studying restrictions of the K3 boundary data described in [@AE22].
 
 ```{=latex}
-\begin{collaboratornote}
-```
-
-**Collaborator note — Boundary components.** [@CDL25, Prop. 5.4.6] supplies the lattice comparison. For each component, the family map, its image and its integral stabilizer still need to be identified. The book distinguishes the ambient arithmetic quotient from the smooth Enriques locus. The comparison of integral affine structures, dlt models and stable models depends on the restriction of the boundary data. See [the family comparison question](https://dzackgarza.github.io/research/coble/coble-moduli/coble-families-research-program.html#qst:coble-n-moduli-comparison) and [the stable-pair comparison question](https://dzackgarza.github.io/research/coble/coble-moduli/coble-families-research-program.html#qst:coble-n-semifan-identification).
-
-```{=latex}
-\end{collaboratornote}
+\todoinline{\textbf{Collaborator note --- Boundary components.} \autocite[Prop. 5.4.6]{CDL25} supplies the lattice comparison. For each component, the family map, its image and its integral stabilizer still need to be identified. The book distinguishes the ambient arithmetic quotient from the smooth Enriques locus. The comparison of integral affine structures, dlt models and stable models depends on the restriction of the boundary data. See \href{https://dzackgarza.github.io/research/coble/coble-moduli/coble-families-research-program.html\#qst:coble-n-moduli-comparison}{the family comparison question} and \href{https://dzackgarza.github.io/research/coble/coble-moduli/coble-families-research-program.html\#qst:coble-n-semifan-identification}{the stable-pair comparison question}.}
 ```
 
 :::
@@ -107,13 +101,7 @@ Open subsets of these moduli spaces are referenced in the literature, e.g. in [@
 [@MZ21] constructs \( M_{H, 2} \), showing it is a toric variety of dimension 9, and [@Zan23] studies the GIT stability of index 2 Halphen pencils in \( {\PP}^2 \), toward a GIT compactification of \( M_{H, 2} \).
 
 ```{=latex}
-\begin{collaboratornote}
-```
-
-**Collaborator note — Halphen pencils.** The toric space in [@MZ21, Theorem 1.1] parametrizes smooth marked pairs \((Y,\theta)\), with \(\theta\) a rational bisection. Comparison with the unmarked surface problem requires forgetting the bisection. [@Zan23] treats plane pencils, so that comparison also forgets the plane presentation. See [the definition of the marking](https://dzackgarza.github.io/research/coble/adjacent-programs/halphen-index-2-moduli-program.html#def:halphen-marked-res) and [the Halphen period comparison question](https://dzackgarza.github.io/research/coble/adjacent-programs/halphen-index-2-moduli-program.html#qst:halphen-family-period-comparison).
-
-```{=latex}
-\end{collaboratornote}
+\todoinline{\textbf{Collaborator note --- Halphen pencils.} The toric space in \autocite[Theorem 1.1]{MZ21} parametrizes smooth marked pairs \((Y,\theta)\), with \(\theta\) a rational bisection. Comparison with the unmarked surface problem requires forgetting the bisection. \autocite{Zan23} treats plane pencils, so that comparison also forgets the plane presentation. See \href{https://dzackgarza.github.io/research/coble/adjacent-programs/halphen-index-2-moduli-program.html\#def:halphen-marked-res}{the definition of the marking} and \href{https://dzackgarza.github.io/research/coble/adjacent-programs/halphen-index-2-moduli-program.html\#qst:halphen-family-period-comparison}{the Halphen period comparison question}.}
 ```
 
 

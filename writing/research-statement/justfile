@@ -6,10 +6,10 @@ default:
     @just --list
 
 [doc("Compile ResearchStatement.pdf with collaborator comments visible")]
-build: (_statement '--pdf-engine-opt="-usepretex=\def\showcollaboratornotes{}"')
+build: (_statement "")
 
 [doc("Compile ResearchStatement.pdf with collaborator comments hidden")]
-public: (_statement "")
+public: (_statement '--pdf-engine-opt="-usepretex=\PassOptionsToPackage{disable}{todonotes}"')
 
 [private]
 _statement engine_option:
