@@ -1,8 +1,9 @@
 research#665 -- verification record for thm:presented-family-representability
 
-Revision checked: the commit that withdraws the invalid nonrepresentability claim and makes
-the relative-Isom determination (trivial kernel, representability reduced to the
-automorphism sheaf of the geometric tuples).
+Revision checked: the commit that records faithfulness on fibre categories over an arbitrary
+base and positive representability of the presented morphism and of the descended total
+families, with the fibre product displayed correctly and its group cited to the relative-Isom
+exact sequence.
 Work unit: research-665-presented-family-representability, native run 2533d663.
 Git author configured for this worktree before the commit:
   user.name  = OpenmathOS <deepseek/deepseek-v4.1-flash>
@@ -58,14 +59,17 @@ docs-check FAILED:
   - open-questions.md:105: @qst:higher-dimensional-period-compactifications names no block in the book — the reference renders as nothing
   - open-questions.md:106: @qst:ksba-k-stability-comparison names no block in the book — the reference renders as nothing
 ---------------------------------------------------------------------
-Summary: 45 findings, all pre-existing at the base; none on a touched page.
+Summary: 45 findings, the same 45 as at the base and none caused by this change; nothing is
+reported on direct-coble-geometry.md. One of them, proof-strategies-and-research-programs.md:153
+(@prop:one-node-saturation), is on a page this commit also edits, at a line the diff does not
+touch and which is byte-identical at the base 62241015fc.
 
 =====================================================================
 $ cd writing/.book && DOCS_LINT=1 uvx --from quarto-cli quarto render \
     coble/heegner-report/coble-heegner-research-report/direct-coble-geometry.md \
-    --to html --output-dir .tmp/lintJ
+    --to html --output-dir .tmp/lintL
 ---------------------------------------------------------------------
-Output created: ../../../.tmp/lintJ/coble/heegner-report/coble-heegner-research-report/direct-coble-geometry.html
+Output created: ../../../.tmp/lintL/coble/heegner-report/coble-heegner-research-report/direct-coble-geometry.html
 ---------------------------------------------------------------------
 Exit status 0; no Pandoc diagnostic.
 
@@ -75,5 +79,5 @@ Structural checks on the page
 fence depth: 0
 duplicate block ids: none
 blocks in page: 14
-page length: 425 lines
+page length: 423 lines (wc -l; splitlines() and readlines() agree)
 =====================================================================
