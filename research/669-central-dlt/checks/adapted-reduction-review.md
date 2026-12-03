@@ -108,3 +108,42 @@ Odd $\delta$ has $w^2=0$ centrally and is nonreduced; even $\delta$ still
 requires the birational reduced-SNC $K$-trivial modification and the same
 simultaneous regularity/adaptedness checks. The earlier broad adaptation review
 does not turn this into a Kulikov model.
+
+## Kummer criterion and the double-point restriction (direction d5)
+
+The citation “AE23 Theorem 3.2 with $N=1$” is not itself the needed converse:
+AE23 Theorem 3.2 supplies a finite base change. The exact converse used below
+is Hassett--Tschinkel, Theorem 35, which gives a Kulikov completion on the
+present trait when the monodromy is already unipotent. That is the applicable
+root criterion; regularity of the two involutions remains a separate problem.
+The first version's missing whole-central control is not being revived.
+
+The node section satisfies $f(x(t),y(t),t)=0$, so its parametric partial in $t$
+also vanishes. The cover really is singular along it, with transverse cA1
+form; its resolution is crepant rather than smoothing a smoothing node.
+
+At a multiplicity-two point of $C_0$, preparation yields $f=x^2+a(y,t)$,
+where $a(y,0)=y^m u(y)$ with a unit $u$. The central cover is locally
+$w^2=x^2+y^m$ and has an $A_{m-1}$ surface singularity. Splitting $v^2=f(s^2)$
+and using the invariant rings reproduces the deck descent, but does not change
+$N_0$ without a base change.
+
+To check the full finite-order claim, I used Kerr--Laza--Saito, *Deformation
+of rational singularities and Hodge structure* (arXiv:1906.03917v3). Its
+introduction explicitly says that after suitable base change a simultaneous
+resolution makes the local monodromy semisimple in the complex surface rational
+singularity case; Corollary 1 then gives the improved nilpotence bounds. The
+result is cited there for finite simultaneous rational-singularity cases,
+ordinary double points included. Its relevance is genuine semisimplicity, not
+just an $A_{m-1}$ label or a mixed-characteristic inertia observation. The
+report's expected Coxeter-power description is compatible with this finite
+alternative, which is all Theorem 4 requires.
+
+Accordingly: if all central branch singularities are ordinary double points,
+the monodromy has finite order. It is unipotent only when it is the identity;
+Kulikov completion then is Type I, and otherwise the same-trait completion does
+not exist. A nonzero $N_0$ for the accepted cover forces multiplicity at least
+three or nonreduced central branch data. That case is still completely open:
+no proof was supplied of its actual multiplicities, of the parity, or of an
+actual Type-II chamber. `verify_kummer_criterion.py` exits 0 with these local
+normal-form and intersection identities and confirms the deck descent.
