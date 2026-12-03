@@ -1145,6 +1145,14 @@ talks, docstrings, issue bodies, and plan cards) follows the
 Cite its codes (`PR-30`, `DEF-26`, `SYM-1`, …) in commits and review. This
 section fixes the mechanisms that the policy leaves to the house.
 
+When the author explains why a passage violates a convention, that
+explanation teaches the rule, even on its first occurrence. When recording
+it, keep the author's name for the pattern, its telltale signs, its effect
+on the reader, and the example that distinguishes it from a nearby rule.
+Extend the rule at its existing heading. When judging a later passage,
+apply it to the words on the page. A general appeal to clarity would lose
+the distinction between redundancy, disclaiming, and projection.
+
 ### Agent-written mathematical prose
 
 Throughout this project, agents state the mathematics directly. Give the
@@ -1154,6 +1162,12 @@ Remove ornamental analogies, dramatic transitions, claims of elegance or
 importance, and conclusions that merely restate the display. These rules
 govern agent contributions. The author chooses and writes any narrative
 framing. Preserve it when editing the author's text.
+
+An account of successive readings can be short and still meander. In a
+note about the Halphen result, the choice of bisection matters because it
+changes the moduli problem. Start with that difference. Retracing each
+forgetful map in the order the agent encountered it makes the recipient
+do the work of discovering the point a second time.
 
 ### Structured citations
 
@@ -1168,6 +1182,10 @@ in raw LaTeX. Narrative citations such as `\textcite` also violate this
 rule: they insert bibliographic information into the sentence. On review,
 read the sentence with the citation removed. It must still state the
 mathematical claim, with no bibliographic information left in the prose.
+When repairing a bare result number, recover the work it belongs to and
+keep both the key and the locator in one citation. Deleting the locator
+loses the evidence. Spelling out the authors merely moves the attribution
+into prose.
 
 ### Comments, annotations, and working notes
 
@@ -1195,6 +1213,13 @@ diff. If the sentence makes a false claim, state the error directly and
 give the reason. If the cited result supports the sentence and only the
 locator needs refinement, supply the precise citation. Give the author
 the finding and leave the editorial decision to them.
+
+A collaborator can use a reminder that a computation is finished or a
+comparison is still open. Write it as a note to self. Calling it a review
+finding turns a status update into a judgment on the author's work.
+Likewise, “cite the next paragraph” issues an instruction where the
+author needs the precise result and its structured citation. A note that
+only paraphrases its anchor gives the author no new information.
 
 ### Moduli functors and coarse spaces
 
@@ -1632,6 +1657,13 @@ Preserve the author's voice, emphasis, and judgment about what matters.
 With comments hidden, the passage should read as the author wrote it,
 including any revisions the author requested.
 
+Read the first-person verbs before editing. Replacing an author's claim
+to have constructed an embedding with a suggestion to study a
+correspondence changes both the result and who gets credit for it.
+Preserving the topic and the pronoun would still lose that contribution.
+Put the specific mathematical objection beside the sentence for the
+author to decide how to present.
+
 **`STMT-03`.** Changes to results in the book can occasion a note on the
 statement. The author decides whether to revise a first-person claim, a
 conjecture, or the account of future work. For a cross-document proof
@@ -1680,13 +1712,14 @@ would recognize. Read the author's argument before inferring what they need
 explained. Correcting the author for an agent's mistake insults the author's
 intelligence even when the correction is mathematically true.
 
-For example, the author computes cusp orbits for a specified subgroup and
-determines their images. A hiring committee needs to know what that
-calculation establishes. If the author is choosing the source of a displayed
-map, a useful comment identifies the cusps with different images and links
-the calculation. A warning that changing the group can identify cusps
-teaches the author the premise of their own computation. Moving that
-warning into a collaborator comment leaves the projection intact.
+For example, the author used the choice of subgroup to distinguish cusp
+orbits and computed their images. A warning about identifying them on a larger
+quotient casts the person who made the distinction as someone who
+overlooked it. Moving the warning into a private note preserves that
+presumption. The committee needs to learn which cusps the author
+distinguished. The author needs to know if the displayed domain
+disagrees with the computation. In that case link the calculation that
+gives the cusps different images.
 
 ### Disclaiming
 
@@ -1708,6 +1741,14 @@ For example, after introducing the plane models and the Coble surfaces, write
 “Forgetting the unlabelled plane model gives a map of generic degree
 $12{,}951{,}552$.” Appending “and is not a birational presentation” makes
 the reader look for a birationality claim the passage never made.
+
+In a note attached to a formula that *does* claim a birational
+presentation, that same objection has a premise. State which map fails
+to be birational and give its degree. Listing two dimensions and a degree
+leaves the author to guess whether the objection concerns the three
+nodal conditions they already supplied or the subsequent step of
+forgetting the plane model. The attached claim determines whether a
+denial is a necessary correction or a straw man.
 
 One recurring form has two clauses. The first reports what the preceding
 sentence accomplished. The second disowns a stronger claim. In the research
