@@ -700,7 +700,7 @@ For each $b\in B$, a local branch of a hyperplane section through a point above 
 
 
 ::: {.theorem #thm:coble-extra-node-normalized-limits title="Actual extra-node normalized stable limits"}
-For the explicit fixed-node pencil defined below, the resolved and contracted normalized central stable pairs are $F_{\mathrm{res}}$ and $F_{\mathrm{con}}$, with component counts, singularities, conductors and log divisors computed exactly. Both are single-component normal pairs with empty conductor. The two coefficient families of relative log canonical section rings commute with arbitrary base change. The normalized graph fibre over the point of $Y_{\mathrm{res}}$ they determine is also finite at this endpoint. This is an actual stable-family result on the extra-node Horikawa stratum, not a global classification, an isomorphism assertion or a proof of full A7.
+For the explicit fixed-node pencil defined below, the resolved and contracted normalized central stable pairs are $F_{\mathrm{res}}$ and $F_{\mathrm{con}}$, with component counts, singularities, conductors and log divisors computed exactly. Both are single-component normal pairs with empty conductor. The two coefficient families of relative log canonical section rings commute with arbitrary base change. The normalized graph fibres over the points of $Y_{\mathrm{res}}$ and $Y_{\mathrm{con}}$ they determine are both finite at these endpoints; the reverse family is constructed in @prop:extra-node-reverse-fibre. This is an actual stable-family result on the extra-node Horikawa stratum, not a global classification, a unibranching assertion, an isomorphism assertion or a proof of full A7.
 :::
 
 ::: {.proof}
@@ -925,89 +925,68 @@ is $\mu_C:F_0\to Z_c$ from Sections 3--4. It leaves the other four $A_1$ points 
 the stated $1/4(1,1)$ point. Conversely the unique $1/4(1,1)$ singularity recovers $F_0$ by resolving it, with
 $W_D=\mu_C^*\bar W-C/2$. Thus these two normalized coarse-pair classes determine one another.
 
-**6. Family-level contractions and the normalized-point fibre**
+**6. Family-level contraction and the normalized-point fibre**
 
-The normalized coarse limits must now be distinguished in their actual stable families. Let $\mathcal Y_a$
-be the proper Deligne--Mumford stack of the normalized high-weight model, with the universal normalized
-marked family supplied by Ascher--Bejleri--Inchiostro--Patakfalvi, Definitions 1.3 and 1.6 and Remark 1.7,
-and let $\Phi_i$ be its two reductions to the endpoint moduli stacks. Their coarse maps are $\phi_i$, as in
-@thm:coble-weighted-model-over-graph.
+The normalized coarse limits must be distinguished in their actual stable families. Let $\mathcal Y_a$ be the proper Deligne--Mumford stack of the normalized high-weight model, with the universal normalized marked family supplied by Ascher--Bejleri--Inchiostro--Patakfalvi, Definitions 1.3 and 1.6 and Remark 1.7, and let $\Phi_i$ be its two reductions to the endpoint moduli stacks, with coarse maps $\phi_i$. For a $\mathbb C$-point $\xi$ of $\mathcal Y_a$, an étale atlas supplies a smooth curve through a lift, with generic point over $U$. Localizing gives a trait $T$ and a morphism $\tau:T\to\mathcal Y_a$ with $\tau(0)=\xi$. Pulling back the universal family gives an actual stable family over $T$; separatedness identifies its reductions with $\phi_i(\xi)$. This is the family-level input missing from normalization of an arbitrary curve of coarse points.
 
-For a $\mathbb C$-point $\xi$ of $\mathcal Y_a$ an étale atlas supplies a smooth curve through a lift of
-$\xi$, with generic point over $U$. Localizing at that point gives a trait $T$ and a morphism
-$\tau:T\to\mathcal Y_a$ with $\tau(0)=\xi$. Pulling back the universal marked family yields an actual
-flat proper stable family over $T$, not merely a curve of isomorphism classes. The reductions of that
-family are stable families at the two coefficients; separatedness identifies their closed coarse classes
-with $\phi_i(\xi)$. This is the family-level input missing from the naive normalization of an arbitrary
-curve of coarse points.
+Start with the resolved stable family $f:\mathcal S\to T$ through the endpoint $F_{\rm res}$, with horizontal markings $\mathcal C,\mathcal W$. Put $c_1=(1+\varepsilon)/2$ and
+$$D=K_{\mathcal S/T}+c_1\mathcal C+\varepsilon\mathcal W.$$
+This differs from the original stable log class by $\varepsilon\mathcal C/2$, so it is $\mathbb Q$-Cartier. The generic and special increased-weight pairs are klt. On the special fibre the checks occur at the four $A_1$ points and along $C$, including its two intersections with $W_D$; the $1/4(1,1)$ point belongs to $Z_c$, not to $F_0$. After shrinking the fixed $\varepsilon$ if necessary, $c_1+\varepsilon<1$ at these intersection points. The special class $D_0$ is the pullback of the ample contracted log class, and its null locus is exactly $C$. Hence $D$ is relatively nef and big. Inversion of adjunction gives log canonicity after adding the reduced special fibre.
 
-Now take the coefficient-$1/2$ marked curve $\mathcal C$ in the normalized $b_0$ family. It is flat and
-relative Cartier by the smooth-support criterion used in @thm:coble-weighted-model-over-graph, and its
-normal bundle has degree $4$ on every $\mathbb P^1$ fibre. Form
-$$\pi:\mathcal S\to\mathcal Z:=\Proj_T\bigoplus_{m\ge0}f_*\mathcal O_{\mathcal S}(-m\mathcal C).$$
-Relative Serre vanishing and the projection formula give a flat normal proper family whose closed fibre
-is exactly the contraction of the closed $(-4)$-curve on $\mathcal S_0$; no second component is inserted.
-Put $\bar{\mathcal W}=\pi_*\widehat{\mathcal W}$. Suitable Veronese multiples of the boundary and of the
-relative log class are Cartier and
-$$\pi^*(K_{\mathcal Z/T}+\varepsilon\bar{\mathcal W})
-=K_{\mathcal S/T}+\frac{1+\varepsilon}{2}\mathcal C+\varepsilon\widehat{\mathcal W}.$$
-Indeed, writing $\pi^*K_{\mathcal Z/T}=K_{\mathcal S/T}+a\mathcal C$ and
-$\pi^*\bar{\mathcal W}=\widehat{\mathcal W}+b\mathcal C$, hypothesis identifies the two sides off
-$\mathcal C$; intersecting with $\mathcal C_t$ gives $0=2-4a$ and $0=2-4b$, hence $a=b=1/2$. Therefore the
-new coefficient is exactly $(1+\varepsilon)/2$. The generic fibre is the canonical contracted pair and
-the closed fibre is $F_{\rm con}$, which Section 3 proves stable. Separatedness identifies its coarse
-class with the $\phi_1$-reduction of the same trait family. This argument does not say that increasing a
-coefficient on an arbitrary already stabilized special fibre preserves local log canonicity or commutes
-with relative section rings: the marked stable-family hypotheses and this relative contraction are used.
+For $m$ sufficiently divisible, on each fibre $\mathcal S_t$ the Cartier divisor $mD_t$ has
+$$mD_t-(K_{\mathcal S_t}+c_1\mathcal C_t+\varepsilon\mathcal W_t)=(m-1)D_t,$$
+nef and big. Fujino, *Fundamental theorems for semi log canonical pairs*, Theorem 1.10 gives higher vanishing, and Theorem 1.16 gives relative generation after a further Veronese. Stacks Project, Lemma 36.30.4 [@stacks-0B91], and cohomology and base change identify the direct images after arbitrary base change; degree zero uses reduced geometrically connected fibres and $f_*\mathcal O_{\mathcal S}=\mathcal O_T$. Thus the Veronese rings have flat graded pieces and their relative Proj commutes with arbitrary base change. Its special fibre is precisely the contraction of $C$, giving $F_{\rm con}$; no exceptional surface component is inserted. In particular this construction does **not** use $\Proj_T\bigoplus_mf_*\mathcal O_{\mathcal S}(-m\mathcal C)$, whose positive-degree pieces vanish on a proper generic fibre.
 
-Finally, let $y\in Y_{\rm res}$ be the normalized point determined by the actual closed model of Sections
-2--4. Every normalized graph point $(y,z)$ comes from a stack point as in the preceding construction, so a
-genuine one-parameter degeneration exists with resolved coarse class $F_{\rm res}$. The relative
-contraction identifies the contracted coarse class with $F_{\rm con}$. Hence $\pi_1(\pi_0^{-1}(y))$ is
-contained in that one coarse class. The normalization of the reduced contracted closure has finite fibres
-over it, and graph normalization has finite fibres too. Thus $\pi_0^{-1}(y)$ is finite. The proof does not
-claim a unique branch or unibranching, and says nothing about the opposite projection.
+Identify this Proj with the already existing contracted stable reduction by the common log resolution of @thm:coble-two-pair-arcwise-models. Include coefficient one on the reduced vertical support and on every horizontal prime exceptional over the generic resolved surface, and coefficient $c_1$ on the strict transform of $C$. On the contracted side the discrepancy difference at that horizontal prime is zero by the generic crepant identity. Both pullbacks differ from the common log divisor by effective exceptional divisors. Normality and the projection formula identify their sufficiently divisible section rings after discarding the common twist by the special fibre. The boundary is the strict horizontal pushforward. Hence the model is the actual contracted reduction, with coefficient $c_1$ replaced by the empty label on its own moduli side, and its section ring specializes correctly on every such trait.
+
+Finally let $y\in Y_{\rm res}$ be the normalized point determined by the actual closed model. Every closed normalized graph point above $y$ comes from a stack point as above, so a genuine generic-$U$ trait exists with resolved coarse class $F_{\rm res}$. The relative log canonical contraction identifies the opposite unnormalized coarse class with $F_{\rm con}$. Thus $\pi_1(\pi_0^{-1}(y))$ lies in the finite normalization preimage of that coarse class. Since graph normalization and normalizations of the finite-type closures are finite, $\pi_0^{-1}(y)$ is finite. The argument neither identifies the opposite normalized coordinate nor assumes unibranching. The opposite projection is treated in @prop:extra-node-reverse-fibre.
 
 
 The exact scripts and output are `computations/reports/coble_650-fixed-pencil-first.py`, `coble_650-fixed-pencil-charts.py`, and their `-run.txt` transcripts, including the corrected chart-harness substitution.
 :::
 
 
-::: {.question #qst:extra-node-reverse-fibre title="The reverse normalized fibre remains open"}
-
-Use $F_{\rm con}=(Z_c,\varepsilon\bar W)$ from @thm:coble-extra-node-normalized-limits, with its actual
-normalized coarse class and the point $z\in Y_{\rm con}$ it determines. Does every normalized graph point
-above $z$ have the same resolved normalized limit, so that $\pi_1^{-1}(z)$ is finite, or is there an
-integral projective curve inside a $\phi_1$-fibre on which $\phi_0$ is nonconstant?
-
-Resolving its sole $1/4(1,1)$ point recovers the surface $F_0$, while the actual ramification formula is
-$$\mu_C^*\bar W=W_D+\frac12C.$$ The measurement $W_D=\mu_C^*\bar W-C/2$ and torsion-freeness of Pic recover
-the intrinsic candidate class $F_{\rm res}$ used in the forward specimen. This limited reconstruction is
-correct and does not distinguish normalized branches by itself. What it does **not** supply is a second
-normalized stable family through a point above $z$ whose closed fibre has $c_0$-log canonical type
-$F_{\rm res}$. Before separatedness could compare classes, that candidate would need to be the closed
-fibre of an actual normalized stable family, have its stability identified under the coefficient change,
-and have its coefficient-changing section-ring base change proved.
-
-That family-level input is missing. Consequently no finiteness of $\pi_1^{-1}(z)$ is claimed here. A
-complete answer requires either construction of the normalized stable family and this log/base-change
-compatibility, or actual traits with equal contracted classes and unequal normalized resolved classes,
-with the relevant stable divisors and normalized comparison maps identified. An intrinsic quarter
-singularity or uniqueness of a pair is not a substitute for those objects. The forward extra-node theorem
-retains its independent finite-fibre proof; this opposite projection is instead precisely open.
+::: {.proposition #prop:extra-node-reverse-fibre title="The reverse normalized fibre at the extra-node endpoint"}
+Use $F_{\rm con}=(Z_c,\varepsilon\bar W)$ from @thm:coble-extra-node-normalized-limits and its normalized coarse class $z\in Y_{\rm con}$. Then $\pi_1^{-1}(z)$ is finite. In fact, every generic-$U$ contracted stable trait whose closed pair is $F_{\rm con}$ has a simultaneous Wahl extraction whose resolved stable closed pair is exactly $F_{\rm res}$, including its marking. The reverse argument does not assume unibranching of either unnormalized closure.
 :::
 
+::: {.proof}
+Take any such contracted stable family $f:\mathcal Z\to T$. Its generic and special surfaces are geometrically integral normal surfaces, so the total space is normal by flatness, $S_2$, and the usual uniformizer argument at the generic point of the special fibre.
+
+**The underlying family is $\mathbb Q$-Gorenstein.** On the generic contracted Coble surface @thm:coble-log-enriques-resolution gives $2K\sim0$: on its minimal resolution $2K_S+C\sim0$ and $\mu^*(2K_Z)=2K_S+C$. After finite base extension a rational function witnessing this relation descends to the generic function field. Extend it to the function field of $\mathcal Z$. Its divisor differs from the integral Weil divisor $2K_{\mathcal Z/T}$ only vertically. Since $\mathcal Z_0$ is integral and reduced, there is one vertical prime, with integral coefficient, and it is principal over the trait. Hence $2K_{\mathcal Z/T}$ is principal and in particular Cartier. The fibres are Cohen--Macaulay, so the relative dualizing module is flat and commutes with base change [@stacks-0C0Z, Lemma 48.23.3]. Its invertible locus is open. All other points of the two fibres are Gorenstein, including the four special $A_1$ points; therefore the non-Gorenstein locus has one generic and one special point and, after finite base extension, extends to a section $\sigma:T\to\mathcal Z$.
+
+**The completed local family is a product.** Locally trivialize $2K_{\mathcal Z/T}$ along $\sigma$. The cyclic algebra $\mathcal O_{\mathcal Z}\oplus\omega_{\mathcal Z/T}$, with multiplication chosen by the trivialization, is a finite-flat rank-two index-one-cover family. It is Cohen--Macaulay over the trait, and its dualizing module commutes with base change. Its special multiplication agrees with the canonical index-one cover away from the isolated non-Gorenstein point; the $S_2$ property extends that equality everywhere. Thus the completed family along $\sigma$ is a $\mathbb Q$-Gorenstein deformation of the $A_1$ index-one cover of the $1/4(1,1)$ singularity.
+
+Hacking, *Exceptional bundles associated to degenerations of surfaces*, equation (2.1) and the paragraph following Remark 2.1, gives the versal $\mathbb Q$-Gorenstein deformation. At $n=2,a=1$ it is
+$$\{xy=z^2+s(t)\}/\mu_2,\qquad
+(x,y,z)\mapsto(-x,-y,-z),\qquad s(0)=0.$$
+The fixed locus of the action is $(x=y=z=0)$, which lies over $s(t)=0$. A nonzero $s$ would make every generic quotient fibre Gorenstein, contrary to the persistent non-Gorenstein section $\sigma$. Hence $s\equiv0$, and the completed germ of $(\mathcal Z,\sigma)$ over $T$ is the product of the $1/4(1,1)$ germ with $T$.
+
+**Extract the Wahl curve simultaneously.** Blow up the ideal of $\sigma(T)$ and write $\mu:\widehat{\mathcal S}\to\mathcal Z$ for this projective morphism, with exceptional relative curve $\mathcal E$. Locally the quarter surface is the cone on the fourth Veronese of $\mathbb P^1$; its vertex blowup is the total space of $\mathcal O_{\mathbb P^1}(-4)$, as the two charts with ratios $v/u$ and $u/v$ show. The completed product germ proves this over the trait. Faithfully flat descent therefore gives flatness of the algebraic blowup near $\mathcal E$ and identifies both fibres with the minimal resolution of the quarter point, with one $(-4)$-curve and no exceptional vertical surface. Away from $\sigma$ the blowup is an isomorphism. So $\widehat{\mathcal S}$ has reduced geometrically connected normal projective fibres, with generic resolved Coble surface and special surface $F_0$.
+
+The original marking is $\mathbb Q$-Cartier because the original stable log class and $2K_{\mathcal Z/T}$ are $\mathbb Q$-Cartier. Define
+$$\mathcal W'=\mu^*\bar{\mathcal W}-\tfrac12\mathcal E.$$
+To check the coefficient, write the complete pullback on either fibre as $\mu^*\bar{\mathcal W}_t=W_t+a_t\mathcal E_t$, with $W_t$ its horizontal strict transform. The projection formula gives
+$$0=\mu^*\bar{\mathcal W}_t\cdot\mathcal E_t=W_t\cdot\mathcal E_t-4a_t.$$
+On the special fibre $W_D\cdot C=2$, so $a_0=1/2$; the completed product germ makes $a_t$ constant, giving the generic coefficient as well. There is no exceptional vertical surface, so $\mathcal W'$ is exactly the horizontal strict transform. Restricting a sufficiently divisible Cartier multiple and using the same charts gives special marking $W_D$ and generic marking $W$. Moreover
+$$K_{\widehat{\mathcal S}/T}=\mu^*K_{\mathcal Z/T}-\tfrac12\mathcal E.$$
+Thus $\mathcal E/2+\varepsilon\mathcal W'$ has $\mathbb Q$-Cartier log class, relatively ample because its generic and special restrictions are ample, and its two fibres are the already proved stable resolved pairs. Inversion of adjunction gives log canonicity after adding the special fibre.
+
+Finally compare this extracted family with the actual resolved stable reduction exactly as in the common-resolution argument of @thm:coble-two-pair-arcwise-models and the preceding theorem. Their generic pairs agree, and the effective exceptional discrepancy differences identify their sufficiently divisible log section rings after removing the common vertical twist. Consequently the closed pair is precisely $F_{\rm res}$, including the coefficient-$1/2$ marking. This proves stability and coefficient-changing specialization for the constructed family; it does not infer an arbitrary family from its special surface.
+
+Now let $(y,z)$ be any closed point of the normalized graph over $z$. As in the proof of @thm:coble-extra-node-normalized-limits, a lift to the high-weight stack gives a generic-$U$ trait through it. The extraction just made identifies its opposite *unnormalized* resolved class with $[F_{\rm res}]$. Writing $\nu_{\rm res}:Y_{\rm res}\to\bar Y_{\rm res}$ and $\nu_{\rm con}:Y_{\rm con}\to\bar Y_{\rm con}$ for the normalization maps to the reduced closures, the possible graph points over $z$ consequently lie, through the finite graph normalization, in $\nu_{\rm res}^{-1}([F_{\rm res}])\times\{z\}$. This is finite. The dual conclusion for points over $y$ is $\{y\}\times\nu_{\rm con}^{-1}([F_{\rm con}])$. A positive-dimensional finite-type $\mathbb C$-fibre would contain infinitely many closed $\mathbb C$-points, contradicting these containments. Hence both graph fibres are finite schemes, without any assertion that the opposite normalized coordinate is unique or that $\nu_{\rm res},\nu_{\rm con}$ are injective there.
+:::
 
 This specimen gives a genuine normalized stable-limit input, explicit component/log-dualizing calculations,
-and a finite normalized graph fibre. The proposed unavoidable $F_0\cup C$ decomposition is false for the actual
+and finite normalized graph fibres over both of its endpoints. The proposed unavoidable $F_0\cup C$ decomposition is false for the actual
 fixed-node pencil used here: Section 2 constructs a different, explicit normal central quotient, Section 3
 proves stability, and Section 4 proves its relative-Proj base change. It is therefore withdrawn as a model of
 this specimen. The alternative smoothing of a single ordinary node, which can introduce a further exceptional
 component, is a different family and cannot be substituted for the fixed-node pencil without a separate
 flat-family computation.
 
-No full #650 comparison, Type II/III period realization, or isomorphism of normalized graph projections is
-claimed. The proved input is an actual extra-node stratum and a finite fibre, not completion of A7.
+No full #650 comparison, Type II/III period realization, unibranching claim, or isomorphism of normalized graph projections is
+claimed. The proved input is an actual extra-node stratum and its two finite endpoint fibres, not completion of A7.
 
 
 ::: {.question #qst:coble-resolved-contracted-ksba-comparison title="Boundary comparison of the resolved and contracted KSBA compactifications"}
@@ -1017,7 +996,7 @@ Research: [research#650](https://github.com/dzackgarza/research/issues/650), [re
 
 The conditional two-$A_7$ contraction and its root-action obstruction are established in @prop:cusp2-two-a7-cover-model and @rmk:cusp2-two-a7-action-obstruction. The finite reduced-conductor gluing result @prop:coble-reduced-curve-gluing-rigidity, positive-degree four-point transfer @prop:coble-typeii-stable-four-point-conductor, and resolved-constant Type II modulus result @prop:coble-fixed-j-resolved-constant-family further constrain possible fibres. Use these as proved inputs with their stated hypotheses. They do not supply the prescribed effective-root realization and regular action, the normalized component variation inside a fixed Type II $(J,j)$ stratum, the zero-degree or wholly Type III pushouts, or either global graph projection. Those constructions remain part of this full boundary comparison.
 
-@thm:coble-extra-node-normalized-limits gives an actual fixed-node normalized stable family and proves relative-Proj base change, with a finite normalized fibre over its endpoint. The reverse direction @qst:extra-node-reverse-fibre remains open: an intrinsic minimal resolution identifies only a candidate, not a second normalized stable family through it, nor the required coefficient-changing base change. The normalized model and relative contractions are supplied by explicit equations, not by a fan label.
+@thm:coble-extra-node-normalized-limits and @prop:extra-node-reverse-fibre give actual normalized stable families on every relevant generic-$U$ trait through their extra-node endpoints, with relative-Proj base change and the recovered markings. Both normalized graph fibres over these endpoints are therefore finite. These results identify only the opposite unnormalized coarse classes: they assert no unibranching, no neighbourhood comparison and no conclusion on the other fibres. The normalized model and relative contractions are supplied by explicit equations, not by a fan label.
 
 Determine the fibres and exceptional loci of both reductions $\phi_i$ and of both normalized-graph projections $\pi_i$. By @prop:coble-normalized-graph-fibre-criterion, determine whether one of $\phi_0,\phi_1$ factors through the other, or construct an integral curve in a fibre of one reduction which the other reduction does not contract. At the trait level this asks for actual traits with equal normalized resolved limits and unequal normalized contracted limits, or vice versa. Construct the relevant components, conductors and gluing involutions using the integral-affine, Kulikov and dlt models, and identify their two stable contractions with the relative log canonical models of @thm:coble-two-pair-arcwise-models. The traitwise section-ring identity compares these constructed models; arithmetic cone labels alone do not determine their fibres. Equalities of normalized coarse-closure points are required; normalization of a special fibre alone does not determine these maps.
 

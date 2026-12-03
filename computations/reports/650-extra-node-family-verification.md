@@ -26,7 +26,7 @@ The earlier second harness stopped before computing, with `ValueError: not enoug
 
 ## Documentation
 
-`python3 scripts/docs_check.py --source` was run after supplying the shared BibTeX and MathJax assets from the existing local Pandoc paths. It exited 1 on six pre-existing `PTVV11` missing-bibliography findings in `hermitian-schemes.md`. No finding names the modified polarizing-divisors page or the new extra-node proof. No render, general engineering suite, CI gate, or broad mathematical review is claimed by this verification note.
+`python3 scripts/docs_check.py --source` was run after supplying the shared BibTeX and MathJax assets from the existing local Pandoc paths. At the reverse-family update it exited 1 on unchanged findings in other pages and on the pre-existing inline-URL finding at `polarizing-divisors-for-coble-moduli.md:672`, outside the edited proof. It reported no missing block or bibliography entry for `prop:extra-node-reverse-fibre`, `@thm:coble-log-enriques-resolution`, or the two new Stacks references. No render, general engineering suite, CI gate, or broad mathematical review is claimed by this verification note. The complete latest output is `research/coble-resolved-contracted-fibres/checks/source-final.out`.
 
 ## Local model and boundary corrections retained
 
@@ -34,19 +34,27 @@ The initial argument replaced a fixed-node family by the smoothing A1 model and 
 
 The divisor W_D is the specialization of the degree-two deck transformation's actual ramification marking, not a freely chosen subsidiary branch divisor. Its complete pullback has each D_i exactly once and satisfies What=K+2h, square 7, and What+C/2=2h, square 8. Central positivity is proved separately by the curve-class computation, not inferred from nullity or merely from square 7. Relative log-ring base change uses the actual normalized family and positive log-class hypothesis, not just coarse separatedness or normality of a central fibre.
 
-The normalized graph statement is restricted to finiteness of the specified resolved-point fibre, with the normalized universal-marked-family construction and base-changing (-4)-contraction. It does not assert a global morphism, unibranching, one-point fibres, Type II/III finiteness, opposite-projection finiteness, or completion of A7.
+The normalized graph statements are restricted to finiteness of the specified resolved-point and contracted-point fibres. Neither identifies the opposite normalized coordinate or assumes unibranching. They make no global morphism, one-point-fibre, Type II/III, or A7-completion claim.
 
-## Retraction of the opposite-projection assertion
+## Repair of the forward family argument
 
-The earlier opposite-projection paragraph inferred that separatedness identified a second resolved stable
-family merely from the intrinsic minimal resolution. That is not a valid inference from a central pair's
-shape or its marked class. One must also construct that normalized stable family, identify its central
-pair and stability, and prove coefficient-changing section-ring base change. Those steps were not proved.
-For that reason the reverse-finiteness assertion in `9716b3343a` has been withdrawn. The intrinsic
-quarter singularity and marking reconstruction is still correct, but by itself it does not establish
-finiteness of the opposite projection.
+The former negative-divisor construction had two defects: it called the $(-4)$ normal degree positive, and it used $\operatorname{Proj}$ of negative powers of the marked curve, whose positive-degree direct images vanish on a proper generic fibre. The published proof now uses the increased-weight log class
+\[
+D=K_{\mathcal S/T}+\frac{1+\varepsilon}{2}\mathcal C+\varepsilon\mathcal W.
+\]
+Fujino's Theorems 1.10 and 1.16 apply fibrewise after clearing denominators, with positive multiples of $D$ nef and big. Stacks Lemma 36.30.4 and the reduced-connected-fibre degree-zero hypothesis give arbitrary base change for all graded pieces. The special Proj contracts exactly $C$. The common-log-resolution comparison identifies it with the actual contracted stable reduction.
 
-The precise open family-level obstruction is now `qst:extra-node-reverse-fibre`: actual normalized stable
-families through a graph point above the contracted endpoint, or distinguishing traits with equal
-contracted but unequal normalized resolved classes. This affects no forward statement in
-`thm:coble-extra-node-normalized-limits`, and no global Type II/III statement is made.
+## Construction of the reverse family and finite fibre
+
+The earlier reverse assertion in `9716b3343a` was correctly retracted in `fb3b553a300d4bf75fd55392fa6ab38c37b4814e`: the intrinsic resolution supplied only a candidate, not a normalized family. The new `prop:extra-node-reverse-fibre` supplies the missing family on every generic-$U$ contracted stable trait through the explicit endpoint:
+
+1. Integrality of the sole special component turns the generic relation $2K\sim0$ into principality of $2K_{\mathcal Z/T}$, so the underlying family is $\mathbb Q$-Gorenstein and its persistent non-Gorenstein locus extends to a section after finite base change.
+2. Hacking's equation (2.1) and the paragraph following Remark 2.1 apply to this family. Its fixed locus lies over $s(t)=0$; persistence forces $s\equiv0$ and makes the completed local family a product of the $1/4(1,1)$ germ with the trait.
+3. Blowing up that section gives a flat simultaneous Wahl extraction with no extra vertical surface. The complete-pullback coefficient is $1/2$ because the projection formula gives $0=W_D\cdot C+a_0C^2=2-4a_0$; the product germ makes it constant. This recovers $W_D$ and the resolved log class rather than merely the isolated central surface.
+4. The generic and special pairs are stable and relatively ample, and the common-resolution section-ring identity identifies the actual resolved reduction. The normalized graph's opposite coordinate therefore lies over one fixed unnormalized coarse class. Finite normalization preimages make both endpoint graph fibres finite without any unibranching input.
+
+For the graph normalization $\nu_G:G^\nu\to G$, the containments are read through $\nu_G$: above $z$ the possible points lie in $\nu_{\rm res}^{-1}([F_{\rm res}])\times\{z\}$, and above $y$ in $\{y\}\times\nu_{\rm con}^{-1}([F_{\rm con}])$. A positive-dimensional finite-type $\mathbb C$-fibre would have infinitely many closed $\mathbb C$-points, contradicting these containments. The stronger endpoint-to-endpoint neighbourhood comparison appearing in an earlier issue comment is not asserted here.
+
+## Independent review
+
+The clean proof is `research/coble-resolved-contracted-fibres/checks/18-proof.md`. Three members of `smx6wf2nc` reviewed its predecessor and found the neighbourhood overreach and a bad marking-coefficient derivation. After those corrections, three members of `smx6x2m4i` independently read all 62 lines of the final proof and returned no gap in the scoped finite-fibre statement. The jury checked and accepted all six reports. `research/coble-resolved-contracted-fibres/checks/20-model.md` records the final independent checks and `checks/19-read.md` records the self-reading. No swarm's aggregate status is used as proof.
