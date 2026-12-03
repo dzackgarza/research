@@ -30,7 +30,7 @@ $$
 The theorem permits wild ramification. For finite abelian extensions, the paper
 also gives a sufficient condition: an isomorphism between their Dirichlet
 character groups that preserves the conductor and parity of each character
-induces an integral trace-lattice isometry [@Zha26, abelian character criterion; version 1]. Parity means the value at $-1$.
+induces an integral trace-lattice isometry [@Zha26, Theorem 7.1]. Parity means the value at $-1$.
 
 ## Real signature
 

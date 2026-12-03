@@ -22,7 +22,7 @@ Writing $X$ as $z^2+f(x,y)=0$, one has three commuting involutions
 
 The first two are nonsymplectic and the product is symplectic.
 The quotient $Z=X/\iota_{\mathrm{En}}$ is generically Enriques, while $X/\iota_{\mathrm{Nik}}$ is a K3 surface with eight $A_1$ singularities.
-The AEGS stable-pair divisor is the ramification of the del Pezzo involution [@AEGS25, §2.2].
+The AEGS stable-pair divisor is the ramification of the del Pezzo involution [@AEGS25, §§2.1, 2.4].
 
 ## Lattice conventions of AEGS {#sec-aegs-lattices}
 

@@ -3,7 +3,7 @@
 ## Result and scope
 
 This is a **scoped acceptance-clause counterexample**, not a universal nonexistence theorem.
-I take the accepted global marking, regular actions, effective root and $A.\alpha=2$ noncontraction on the actual section-ring family as fixed inputs.  I test only the explicit family in `research/669-fixed-root-central-model/checks/component.md` and `checks/gluing.md`.
+The comparison uses the actual algebraic punctured family, its two regular generic involutions and its pointwise-fixed rational root, as constructed in `../../669-marked-cusp245-arc/work/corrected-cusp245-marking.md`. It does not require the former regularity claim for an arbitrary $A$-section model. I test only the explicit family in `research/669-fixed-root-central-model/checks/component.md` and `checks/gluing.md`.
 
 I prove:
 

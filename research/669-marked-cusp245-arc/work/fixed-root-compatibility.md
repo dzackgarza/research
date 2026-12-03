@@ -7,9 +7,9 @@ This note does four things, with their scopes kept separate.
 1. It gives an explicit isometric transport of the prescribed cusp-2 root and null vector into the **actual reflected one-node K3 marking**. The cusp root goes to the class of the actual pointwise-fixed exceptional curve, not to $w_9=e_3-e_2$.
 2. It constructs the corresponding full-K3 integral skew logarithm $N$, proves $N^2=0$, commutation with the actual covering involution, and $N\alpha=NH=0$, and exhibits a positive Type II nilpotent orbit. It also compares $\exp N$ and $\exp(N/2)$ on the discriminant group.
 3. It proves the geometric fixed-curve statements on every actual one-node Horikawa fibre: uniqueness of the effective $H$-null $(-2)$-class, flatness of its class, $T\alpha=\alpha$, hence $N\alpha=0$, and commutation of the covering action with Gauss--Manin transport.
-4. It assembles those data on an actual unramified punctured one-node family, using the fine marked family rather than a dominance lift, and then states exactly what follows for the effective specialization on the completed model. The unramified Kulikov theorem applies because the displayed monodromy is already unipotent. It does **not** by itself make the involutions regular on the central model; that further assertion is not smuggled into the conclusion.
+4. It uses the explicit full cyclic lift for the analytic toroidal chart arc and the actual algebraic family construction after finite base change. Regular central actions below are proved on the two-marked stable model by the proper separated diagonal. The claim that generic invariance automatically preserves an arbitrary integral section algebra of $A=2H-\alpha$ is corrected in Section 5.
 
-The exact computational certificate is `fixed_root_certificate.py`; its output `fixed_root_certificate.out` ends with `TOTAL 40 PASS`. Run:
+The retained arithmetic certificate is `fixed_root_certificate.py`; its saved output `fixed_root_certificate.out` ends with `TOTAL 40 PASS`. Its recorded command is:
 
 ```bash
 python3 -u fixed_root_certificate.py
@@ -35,7 +35,7 @@ and $(\lambda_{\rm cusp},\alpha_i)$ is exactly $(0,1,0^7,0,0^7,1,0)$. In the cle
 $$\lambda_{\rm cusp}=2\bigl(v+(v+\alpha_{10})\bigr)+z,
 \qquad z\in U^\perp,\quad z^2=-8.$$
 
-More precisely, $z=(-y,y)$ in $E_8\perp E_8$, where
+More precisely, $z=(y,-y)$ in $E_8\perp E_8$, where
 
 $$y=-4\gamma_1-5\gamma_2-7\gamma_3-10\gamma_4-8\gamma_5-6\gamma_6-4\gamma_7-2\gamma_8$$
 
@@ -74,7 +74,7 @@ and $\eta,\lambda$ lie in
 
 $$T_{\rm Co}=\mathbb Zh\perp\Delta^-(U_2,U_3)\perp\Delta^-(E_{8,1},E_{8,2}).$$
 
-They are orthogonal to $\alpha$ and $H$, independent, and primitive as a plane: odd entries survive in the $2\times2$ coordinate minors. The discriminant classes of the three nonzero primitive lines belong respectively to the $U(2)$ block, the $E_8(2)$ block, and their sum. These are the labels $2,5,4$, respectively, so the plane is the $\{2,4,5\}$ plane over cusp 245.
+They are orthogonal to $\alpha$ and $H$ and are independent. Their span is primitive: the $2\times2$ coordinate minors using the $e_2$ row and respectively the $e_0,e_7$ rows have absolute values $2,5$, whose greatest common divisor is one. The discriminant classes of the three nonzero primitive lines belong respectively to the $U(2)$ block, the $E_8(2)$ block, and their sum. These are the labels $2,5,4$, respectively, so the plane is the $\{2,4,5\}$ plane over cusp 245.
 
 ## 2. The full-K3 logarithm and its Hodge/discriminant checks
 
@@ -102,9 +102,9 @@ while $\Omega(z)=\exp(zN)\Omega=\Omega+zN\Omega$ satisfies
 $$\Omega(z)^2=0,\qquad
 \Omega(z).\overline{\Omega(z)}=4+32\,\operatorname{Im}z.$$
 
-For $\operatorname{Im}z>0$ this is a positive Type II nilpotent orbit; in particular $N$ satisfies the required filtration shift on it and on any actual variation realizing this normal monodromy.
+For $\operatorname{Im}z>0$ this is a positive Type II nilpotent orbit. At any actual K3 period $F^2=\mathbb C\omega$, $F^1=\omega^\perp$, skewness gives $(N\omega,\omega)=0$, hence $NF^2\subset F^1$; the other filtration inclusions are automatic. This proves the shift without asserting that the actual period map equals this exact orbit.
 
-For the normal-generator comparison, write $T_{\rm Co}=B(2)$ with $B$ unimodular. On dual vectors, $x.(2\lambda)$ and $x.(2\eta)$ are integral, so $N(T_{\rm Co}^\vee)\subset T_{\rm Co}$ and $\exp N$ is trivial on $A_{T_{\rm Co}}=T_{\rm Co}^\vee/T_{\rm Co}$. The real path $s\mapsto\exp(sN)$ also proves preservation of the period component. Thus $\exp N$ belongs to the discriminant-kernel positive subgroup.
+For the normal-generator comparison, write $T_{\rm Co}=B(2)$ with $B$ unimodular. On dual vectors, $x.\lambda$ and $x.\eta$ are integral, so $N(T_{\rm Co}^\vee)\subset T_{\rm Co}$ and $\exp N$ is trivial on $A_{T_{\rm Co}}=T_{\rm Co}^\vee/T_{\rm Co}$. The real path $s\mapsto\exp(sN)$ also proves preservation of the period component. Thus $\exp N$ belongs to the discriminant-kernel positive subgroup.
 
 By contrast, for $f'=e_3-e_5$, the correction of $\exp(N/2)$ on $f'/2$ is $-\lambda/2$. Under $A_{T_{\rm Co}}\simeq B/2B$ this is $-\lambda\pmod{2B}$: its odd $E_8$ coefficients give a nonzero $E_8(2)$-class. Hence $\exp(N/2)$ moves a $U(2)$ discriminant class into a class with nonzero $E_8(2)$-component and is outside the block-preserving group defining $R_{\rm gent}$. The permitted primitive normal generator in this direction is $\exp N$, not $\exp(N/2)$; unit normal contact is what identifies it with an arc.
 
@@ -121,59 +121,148 @@ Consequently any compatible marking on this actual family must send $[D_b]$ to t
 
 The actual reflected marking in Section 1 carries out exactly this identification. Thus there is no remaining smooth-fibre root obstruction: the old $w_9$ contradiction was an obstruction to the wrong dictionary, not to this assignment.
 
-## 4. Actual realization on an unramified punctured family
+## 4. Actual families with the prescribed transported vector
 
-Let $O\subset D(T_{\rm Co})$ be the exact fine marked one-node locus of Theorems B24--B25. Its geometric fibres are resolved one-node Horikawa covers, with both regular involutions, the degree-four class, and the pointwise-fixed effective curve of class $\alpha$. The fine marked family is defined over $O$; full K3 markings remove inertia. This is a genuine family theorem, unlike an inference from a bare coarse-period point.
+For the original \(\lambda\) above,
+[global-marking.md](global-marking.md), Section 4, constructs a
+contact-one analytic arc in the Type II disk bundle before the
+residual arithmetic quotient. The divisor is the zero section of
+AE23 v3, Proposition 4.13 and Definition 4.14; it is not the
+Baily--Borel boundary curve. The central lattice is
+\[
+ \Gamma_{\mathrm{lab}}\cap\exp(\mathbb RN)
+       =\{\exp(jN):j\in\mathbb Z\}.
+\]
+Indeed, \(Nf'=-2\lambda\) forces \(2a\in\mathbb Z\) if \(aN\)
+is integral, while Section 2 excludes the half-translation from the
+prescribed discriminant-block group.
 
-For the curve-selection step, use a **nonempty Zariski-open** $V_0$ contained in the exact image $O/\Gamma_{\rm lab}$, as supplied by `prop:one-node-period-image(2)`, rather than treating the analytic dense open $O/\Gamma_{\rm lab}$ itself as a Zariski-open. In an algebraic semitoroidal compactification of the arithmetic period quotient, choose a very general point $p$ of the prescribed open 245 Type II stratum, regular on the compactification and with the residual quotient a local analytic isomorphism of coarse spaces.
+The fine family over the actual period locus descends along the
+explicit full lift
+\[
+ G=\operatorname{id}_{S_{\mathrm{Co}}}\oplus\exp N_T.
+\]
+It fixes the ample class \(A=2H-\alpha\). Strong Torelli supplies
+the unique endpoint isomorphisms, and their composites agree because
+their full cohomological maps are the same powers of \(G\).
+This proves the cyclic cocycle and regularity of both commuting
+involutions on the punctured analytic family. A reference-fibre
+marking is transported equivariantly on its universal cover. The
+restriction image alone does not choose this full lift.
 
-### The precise normal coordinate and its translation
+The algebraic degeneration is constructed separately in
+[corrected-cusp245-marking.md](corrected-cusp245-marking.md),
+Section 4. A finite level cover is taken on the actual Horikawa
+family, then a curve is chosen in the proper closure of its graph
+over a neat toroidal period cover. The full logarithm is
+\[
+ mN,\qquad m=dk\prod_i r_i,
+\]
+where \(d\) is the central subgroup index, \(k\) is the contact of
+the chosen algebraic branch, and every later ramification index
+\(r_i\) is retained. Its generic root is the same transported
+\(\alpha_{10}\), with the original nineteen \(\ell\)-pairings.
+No algebraization of the contact-one analytic family over its
+unchanged trait is inferred.
 
-The normalization of the logarithm must be checked on a specific coordinate, not inferred from nonvanishing of $N$ or from exclusion of $N/2$ alone. Use the Type II disk-bundle construction of AE23 Proposition 4.13 and Definition 4.14 at the displayed isotropic plane, for the group
-$$G=\Gamma_{\rm lab}=\Gamma^\theta_{\rm Co}=R_{\rm gent}\cap O^+(T_{\rm Co}),$$
-the equality being `thm:gamma-co-2-comparison` and B25. The punctured disk bundle is obtained from the upper-half-plane bundle by quotienting fibre translations by the **central integral** subgroup of the unipotent radical. Its unit coordinate circle represents the positive central translation. After choosing the orientation of Section 2, that translation in our one-vector direction is $\exp N$. It is not the identity, $\exp(mN)$ with $m\ge2$, or $\exp(N/2)$: Section 2 proves that $\exp N$ itself belongs to the discriminant-kernel positive subgroup, whereas $\exp(N/2)$ does not even belong to $R_{\rm gent}$. For completeness, discreteness of the arithmetic subgroup in this one-parameter real direction reduces a possible smaller positive generator to $\exp(N/k)$ for an integer $k\ge2$. Integrality of $\exp(N/k)=1+N/k$ on $f'$ requires $(2/k)\lambda\in T_{\rm Co}$, which the odd entries of $\lambda$ rule out for $k>2$; the remaining $k=2$ is exactly the case excluded by the discriminant calculation. There is therefore no smaller or nonidentity alternative generator: the positive generator of the restricted central translation here is exactly $\exp N$. The multiples $\exp(mN)$, $m\ge2$, correspond to powers $q^m$, not to $q$.
+## 5. Integral actions and the fixed root on the completed model
 
-Let $q$ be the corresponding fibre-disk coordinate, not an arbitrary equation of the boundary. In the disk-bundle enlargement, the added zero section $q=0$ is precisely the Type II boundary divisor. In Construction 5.10 the only further step is the residual Levi quotient. At the very general point $p$ chosen above, this quotient is a local analytic isomorphism on underlying coarse spaces. Hence $q$ descends to a reduced local equation of the same Type II discriminant near $p$; its extension has neither an extra power from a residual isotropy group nor a second boundary component to account for. Residual isotropy acting trivially on the coarse period point is part of the orbifold local system, but it cannot replace or rescale the winding of the explicit $q$-loop.
+### 5.1. The section-algebra extension that must actually be proved
 
-Apply the tangent-controlled algebraic-branch lemma **to this $q$**. It gives an integral algebraic curve $C$ through $p$, regular at $p$, with generic point in $V_0$, and
-$$\operatorname{ord}_p(q|_C)=1.$$
-Indeed, choose the tangent outside both $dq_p=0$ and the tangent cone of the complement of $V_0$. Locally on $C$ one may therefore put $q=t$ after a holomorphic change of parameter. The positive unit $t$-loop has unit winding in this same disk coordinate, so its deck transformation is the positive central translation identified in the preceding paragraph. Consequently
-$$\log T_C=\boxed{N},$$
-not $mN$ for an undetermined $m\ge2$, not $N/2$, and not zero. This is also the monodromy of the orbifold integral local system obtained in Section 2; no appeal to an ordinary local system on a nonfree coarse quotient is being made. Delete the finitely many non-$V_0$ points from the resulting punctured local branch $\Delta^*$.
+Let \(A_0=\mathbb C[[t]]\), \(F=\mathbb C((t))\), and let
+\(\mathscr A\) be a nef extension of \(A=2H-\alpha\) on a chosen
+quasi-polarized Kulikov model. Generic invariance
+\(g^*\mathscr A_F\simeq\mathscr A_F\) does not imply
+\(g^*\mathscr A\simeq\mathscr A\). When both extensions are line
+bundles, their ratio can be
+\(\mathcal O(\sum_i a_iX_{0,i})\), a vertical divisor of
+codimension one. Restriction across a codimension-two subset
+does not remove that discrepancy.
 
-Lift the period map to the universal cover $\widetilde\Delta\to\Delta^*$. By definition of $V_0$, the lift lands in $O$. Pull back the fine actual one-node family over $O$. The endpoint deck equivalence is precisely the monodromy of the arithmetic integral system, so the unmarked family and its full integral K3 local system descend to $\Delta^*$. No function-field extension and no ramified reparametrization has occurred. A full marking chosen on the universal cover therefore gives one global marking $m$ on the whole marked local system, with $m$ and $N$ understood in the standard based-fibre/universal-cover sense, not as a false assertion of a single-valued trivialization on the puncture.
+Nor does torsion-freeness construct an integral algebra action.
+The involution of \(F[x,y]\) defined by
+\[
+ x\longmapsto t^{-1}y,\qquad y\longmapsto tx
+\]
+has square one and preserves degree, but it does not preserve
+the torsion-free \(A_0\)-algebra \(A_0[x,y]\).
+Consequently the earlier argument did not establish regularity
+on
+\[
+ Z_A=\operatorname{Proj}_{A_0}
+       \bigoplus_{n\ge0}H^0(\mathscr X,\mathscr A^{\otimes n}).
+\]
+The precise question for this model is whether one can choose
+the extension and its integral section algebra so that both
+given generic involutions preserve it, with their group
+relations and the required root specialization. Generic
+invariance and uniqueness of a possible extension do not answer it.
 
-This one object now has, simultaneously:
+### 5.2. Regularity on the prescribed two-marked stable completion
 
-* actual smooth resolved one-node K3 covers and both regular involutions;
-* the flat degree-four class $H$ and flat pointwise-fixed effective curve $\mathcal E^*$;
-* $m[\mathcal E^*]=\alpha$, with the common cusp-lift interpretation of Section 1;
-* the exact normal logarithm $N$ of Section 2, integral and skew with $N^2=0$ and the Hodge shift;
-* $[N,I_{\rm Co}]=0$, $N\alpha=0$, and $H.\alpha=0$ by both the explicit calculation and Gauss--Manin flatness.
+For rational \(0<\kappa<1\), take the actual pair
+\((X,\epsilon R+\kappa\epsilon D)\), with
+\(B_\kappa=R+\kappa D\). The construction in
+[corrected-cusp245-marking.md](corrected-cusp245-marking.md),
+Section 5, checks its positive weights, dimension, volume,
+generic Cartier labels and seminormal trait, and applies
+Ascher--Bejleri--Inchiostro--Patakfalvi,
+arXiv:2108.07402v2, Definitions 2.7, 2.11, 2.12 and
+Theorem 2.13. The resulting stable family is obtained after
+a finite extension whose local index is included in \(m\).
 
-On the full lattice, one can also see why there is no hidden term on $S_{\rm Co}$. Flatness gives $NH=0$. Skewness puts $\operatorname{im}(N|_S)$ in $H^\perp$, and $N^2=0$ makes that image totally isotropic. Since $H^2>0$, $H^\perp\cap S_{\rm Co}$ is negative definite, so $N|_S=0$. Commutation with $I_{\rm Co}$ preserves its rational eigenspaces; hence the full operator really is $0_S\oplus N_T$, not merely an operator assumed to vanish on the algebraic classes.
+Here existence of each integral automorphism follows from the
+proper diagonal of the stable-pair stack. Apply its valuative
+criterion to the given generic automorphism of this same
+two-labeled pair. Separatedness makes the extension unique;
+applying uniqueness to its inverse and to the composites
+proves the involution and commutation relations. This supplies
+regularity on the actual stable model without using the
+invalid section-algebra inference of Section 5.1.
 
-## 5. Effective specialization and the precise central qualification
+Let \(\overline{\mathcal D}\) be the scheme-theoretic closure
+of the generic fixed root in that stable family. Its structure
+sheaf is torsion-free over the DVR and hence flat. Closedness
+of the fixed scheme gives
+\[
+ \overline{\mathcal D}_0
+    \subset\operatorname{Fix}(\iota_{\mathrm{Co},0}).
+\]
+For an ample Cartier multiple
+\(\mathcal L=\mathcal O(b(K+\epsilon R+\kappa\epsilon D))\),
+flat Hilbert-polynomial invariance gives
+\[
+ \deg_{\mathcal L_0}[\overline{\mathcal D}_0]_1
+   =2b\epsilon(1-\kappa)>0.
+\]
+Thus its central fixed cycle is nonzero. Its ordinary fibre has
+Euler characteristic one; purity and the genus of its pure
+curve still require the scheme comparison in the original
+problem. The regular adapted model has a Cartier root closure,
+but its genus-zero complete-intersection fibre cannot be
+identified with the stable pure curve by flatness alone.
 
-For the completion, Hassett--Tschinkel, *Rational points on K3 surfaces and derived equivalence*, Theorem 35 (arXiv:1411.6259v2) states that a K3 surface over $\mathbb C((t))$ admits a Kulikov model exactly when its monodromy is unipotent. If a presented arc already has the displayed $\exp N$ as its monodromy, no further ramified base change is needed at this implication. Its logarithm therefore stays the displayed $N$ rather than becoming $mN$.
+On this stable model the plurilog line bundle has its natural
+linearization, so its integral section algebra really is
+preserved. Section 6 of the same proof establishes its
+total-to-central comparison and invariant-ring base change.
+This is a theorem about the prescribed \(B_\kappa\) stable
+family. It does not identify that family with the separate
+\(A\)-only contraction \(Z_A\).
 
-On a resulting proper total family $\mathscr X\to\operatorname{Spec}\mathbb C[[t]]$, take the closure $\mathscr D$ of the horizontal effective divisor $\mathscr D^*$. It dominates the trait and its structure sheaf is torsion-free over the DVR, hence flat. Its one-dimensional central fundamental cycle $[\mathscr D_0]_1$ is an effective specialization of the horizontal fixed curve. No irreducibility, purity, genus, or numerical normal-degree assertion follows from closure alone.
+### 5.3. Kulikov existence and the unchanged-trait question
 
-### Regular actions on the quasi-polarized section-ring model
+Hassett--Tschinkel, arXiv:1411.6259v2, Theorem 35, gives a
+Kulikov model over the same trait for an algebraic K3 surface
+with full unipotent monodromy. Its proof uses auxiliary
+semistable reduction and then returns to that trait. It does
+not supply adaptation of \(R+\kappa D\) or regular actions
+on its chosen Kulikov model. AE23, Section 3B, and AET23,
+Theorem 3.14 and Claim 3.15, allow a further finite base
+change for the prescribed effective divisor; its degree
+must remain in \(m\).
 
-A sharper statement is available without asserting regularity on the smooth Kulikov threefold. Use the quasi-polarized version with
-$$A=2H-\alpha.$$
-On every punctured fibre $A$ is ample, $A^2=14$, and both involutions preserve it; also $A.\alpha=2>0$. Shepherd--Barron's extension, reviewed immediately before Lemma 38 in the cited Hassett--Tschinkel paper, supplies a Kulikov model with $A$ nef and semiample over the trait and gives its induced model
-$$c:\mathscr X\longrightarrow Z,$$
-where $Z$ is obtained from the relative section algebra of $A$.
-
-The generic involutions act regularly on $Z$. Indeed, their birational lifts to the regular total space $\mathscr X$ are defined outside codimension at least two. Since each preserves $A$ on the generic fibre and restriction of line bundles is injective on a regular scheme in codimension two, each lift preserves the extended class of $A$. Codimension-two restriction of sections and torsion-freeness of the graded section algebra therefore give its unique graded algebra automorphism over the trait extending each generic involution. Relative Proj converts these algebra automorphisms into regular automorphisms of $Z$, with the same composition and inverse relations. This argument does not assert regularity on $\mathscr X$ itself.
-
-Consequently $\operatorname{Fix}(\iota_{\rm Co})$ and the fixed scheme of the second involution are closed on $Z$. The image of the central effective cycle is contained in the central fixed scheme of the first. It is not contracted by $c$: the induced morphism is given by $A$, its intersection number with the flat closure is locally constant, and $A.\mathcal E^*=2$, hence is also two centrally. The second involution acts regularly on the same $Z$. Thus regular central actions and an effective non-contracted fixed root cycle are obtained on the **quasi-polarized section-ring model**, not on an unspecified model or on the smooth Kulikov space.
-
-For completeness, the direct fixed-locus argument on any regular model is: if $\iota_{\rm Co}$ is regular there, then $\operatorname{Fix}(\iota_{\rm Co})$ is closed (the intersection of the graph with the diagonal), hence
-$$\mathscr D_0\subseteq\operatorname{Fix}(\iota_{\rm Co}|_{X_0}).$$
-
-The same closure argument applies to any other relative labeled effective divisor. If a flat relatively nef class $\mathscr B$ is supplied, the intersection $\mathscr B_t.\mathscr D_t$ is locally constant. In particular, positive generic degree excludes contraction of the central one-cycle on a model obtained by pulling back a $\mathbb Q$-Cartier polarization from a target on which $\mathscr B$ is trivial on that cycle. This is an additional positivity argument, not a consequence of effectivity.
-
-**Deliberate limit.** The cited Kulikov existence theorem alone does not supply regular central extensions on the smooth threefold, an adapted total model, a central branch/conductor formula, or regularity on a different dlt/stable model. The preceding section-ring argument proves regularity only on the particular quasi-polarized model $Z$. Those further claims require their own adaptedness inputs. What is established here is the corrected global root/monodromy compatibility and the effective specialization statement above, not a nonexistence theorem for other cusp-245 models.
+The full original target still asks for the genus-zero root
+on the required final model and the complete central branch,
+conductor and quotient formula. The fixed-locus inclusion
+proved here is not exhaustion of the central fixed locus.

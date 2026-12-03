@@ -27,9 +27,9 @@ A twist (@def:form-twist) leaves the underlying $\ZZ$-module unchanged and multi
 The same scaling shows $\beta_{T_\Co}(v,v) = 2\beta_B(v,v)$ vanishes exactly when $\beta_B(v,v)$ does, and primitivity is a property of the module alone.
 :::
 
-::: {.proposition #prop:tco-split-maximal title="$T_\Co$ is the twist of a split maximal lattice"}
+::: {.proposition #prop:tco-split-maximal title="$T_\Co$ is a twist with two hyperbolic summands"}
 
-The lattice $B\cong\latI_{2,9}$ of @prop:tco-as-twist is maximal in the sense of @def:maximal-lattice and [split]{.other-sense} in the sense of @def:split-maximal:
+The lattice $B\cong\latI_{2,9}$ of @prop:tco-as-twist has no proper integral overlattice and has two hyperbolic summands:
 $$
 B \cong U\oplus U\oplus\latI_{0,7},
 \qquad\text{hence}\qquad
@@ -47,8 +47,8 @@ $$
 
 ::: {.proof}
 
-$B$ is unimodular, hence maximal by @lem:maximal-overlattice-exists.
-The lattice $U\oplus U\oplus\latI_{0,7}$ is unimodular of signature $(2,9)$ and odd, because $\latI_{0,7}$ is, so it is isometric to $\latI_{2,9}\cong B$ by @thm:indefinite-unimodular-classification; this exhibits $B$ in the shape required by @def:split-maximal.
+$B$ is unimodular. Any integral overlattice $B'$ in $B_\QQ$ satisfies $B\subseteq B'\subseteq B^\vee=B$, since every element of $B'$ pairs integrally with $B$; hence $B'=B$.
+The lattice $U\oplus U\oplus\latI_{0,7}$ is unimodular of signature $(2,9)$ and odd, because $\latI_{0,7}$ is, so it is isometric to $\latI_{2,9}\cong B$ by @thm:indefinite-unimodular-classification.
 Twisting this isometry by $2$ gives the decomposition of $T_\Co = B(2)$, with $\latI_{0,7}(2) = \generators{-2}^{\oplus 7} = A_1^{\oplus 7}$.
 For the quotients, take $e$ to be an isotropic basis vector of the first hyperbolic summand of $B\cong U\oplus U\oplus\latI_{0,7}$; then $e^{\perp B} = \ZZ e\oplus U\oplus\latI_{0,7}$ and $e^{\perp}/e\cong U\oplus\latI_{0,7}\cong\latI_{1,8}$, which is odd unimodular of signature $(1,8)$.
 Taking $J$ to be spanned by isotropic basis vectors of the two hyperbolic summands gives $J^{\perp B} = J\oplus\latI_{0,7}$ and $J^{\perp}/J\cong\latI_{0,7}$.
@@ -177,7 +177,7 @@ P = \Orth(A_{U(2)},q)\times\Orth(A_{E_8(2)},q)
 $$
 be the block-preserving subgroup of the orthogonal complement of the characteristic class, as in `computations/reports/coble_860-binary-models.py` (part E).
 Every $P$-class $C$ of odd order $n$ contains $\bar g\in C$ having a representative $\widehat g\in \Orth(T_\Co)$ such that $\widehat g^n = 1$ and $\rho_{T_\Co}(\widehat g) = \bar g$.
-For $G = \Orth(A^0,q)$, each of the twelve $G$-conjugacy classes meeting $P$ likewise contains an element of $P$ having a same-order integral lift.
+For $G = \Orth(A^0,q)$, each of the twelve odd-order $G$-conjugacy classes meeting $P$ likewise contains an element of $P$ having a same-order integral lift.
 :::
 
 ::: {.proof}
@@ -196,7 +196,7 @@ $$
 $$
 The order of $\widetilde w$ is exactly $n$: its reduction already has order $n$.
 Finally, $\widehat g = \id_{\generators{2}}\perp\id_{U(2)}\perp\widetilde w$ is an integral Gram-preserving action with $q$-refined reduction $\id_{A_{U(2)}}\perp\bar w$, hence with reduction the given block class.
-Part E of `computations/reports/coble_860-binary-models.py` proves that these reductions represent the twelve classes meeting $P$, so each of the twelve classes has a lift.
+Part E of `computations/reports/coble_860-binary-models.py` proves that these reductions represent the twelve odd-order classes meeting $P$, so each of the twelve odd-order classes has a lift.
 :::
 
 ::: {.proposition #prop:coble-q-fibers title="The fibers of $Q$"}
@@ -390,7 +390,7 @@ Now $\latI_{1,8}$ has a unit vector $v$, and $v\perp x$, so $s_v$ fixes $x$ whil
 
 ::: {.proposition #prop:tco-no-hyperbolic-plane title="$T_\Co$ contains no copy of $U$"}
 
-Every value of $\beta_{T_\Co}$ is even (@def:even-bilinear-form). Hence $T_\Co$ contains no sublattice isometric to $U$, and
+For $x,y\in T_\Co$, the pairing $\beta_{T_\Co}(x,y)$ lies in $2\ZZ$. Hence $T_\Co$ contains no sublattice isometric to $U$, and
 @thm:eichler-criterion does not apply to $T_\Co$: the lattice is even, so the evenness hypothesis of that criterion holds, and what fails is its splitting hypothesis.
 :::
 
@@ -454,7 +454,7 @@ in the basis (@def:based-module) $\eps_1,\dots,\eps_{10}$ of @sec-sterk-root-cou
 
 ::: {.proof}
 
-*The scaling lemma.* The form of $K(2)$ is $2b_K$, so an endomorphism $g$ satisfies $2b_K(gx,gy) = 2b_K(x,y)$ for all $x,y$ exactly when it is an isometry of $K$: $\Orth(K(2)) = \Orth(K)$ as subgroups of $\GL(K)$. The reflection $s_r(x) = x - 2\frac{b(x,r)}{b(r,r)}r$ is homogeneous of degree (@def:graded-object) $0$ in the form, so the reflection in $r$ is the same map for $K$ and for $K(2)$, and the wall it defines has norm $r^2$ in $K$ and $2r^2$ in $K(2)$. Hence the chambers correspond wall by wall, with the norms doubled.
+*The scaling lemma.* The form of $K(2)$ is $2b_K$, so an endomorphism $g$ satisfies $2b_K(gx,gy) = 2b_K(x,y)$ for all $x,y$ exactly when it is an isometry of $K$: $\Orth(K(2)) = \Orth(K)$ as subgroups of $\GL(K)$. The reflection $s_r(x) = x - 2\frac{b(x,r)}{b(r,r)}r$ is unchanged when the form is multiplied by a nonzero scalar, so the reflection in $r$ is the same map for $K$ and for $K(2)$, and the wall it defines has norm $r^2$ in $K$ and $2r^2$ in $K(2)$. Hence the chambers correspond wall by wall, with the norms doubled.
 
 *The Enriques chambers.* The walls, their norms and the Coxeter--Vinberg diagrams of items 2 and 4 are the simple roots of the two rank-$10$ quotient lattices in @sec-sterk-root-counts-and-computed-chambers; the ideal vertices, Gram fields and $f$-vectors are those of the $(10,10,0)_1$ and $(10,8,0)_1$ rows of @sec-coxiter-results-for-cusp-lattices.
 

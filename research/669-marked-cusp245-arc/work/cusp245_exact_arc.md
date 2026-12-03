@@ -1,324 +1,366 @@
-# Exact unramified marked degeneration at cusp 245
+# An alternate cusp-245 arithmetic and analytic certificate
 
-## Statement
+## Statement and relation to the prescribed marking
 
-I construct an actual punctured degeneration of resolved one-node Horikawa
-K3 covers over an analytic disc, and its Kulikov/stable completion over the
-**same** completed base. It carries one full K3 marking $m$, the two regular
-commuting involutions, the degree-four polarization, and the flat effective
-pointwise-fixed exceptional curve. The logarithm is exactly $N_0$ displayed in
-(2.1): no $N_0/2$ alternative and no hidden ramification multiple occurs.
+This note retains the second explicit lattice certificate and its tube
+calculation. Write its operator as \(N_{\mathrm{alt}}\), to distinguish it
+from the operator \(N\) of
+[corrected-cusp245-marking.md](corrected-cusp245-marking.md), which uses the
+original transported \(\ell\)-vector. The coordinate \(q=e^{2\pi i\tau}\)
+below has positive-loop logarithm \(-N_{\mathrm{alt}}\). Its exact
+normalization is a statement on the partial toroidal chart before the
+residual arithmetic quotient.
 
-The actual cusp root is Sterk's common integral lift $\delta=u-v$, not the old
-vector $w_9=e_3-e_2$. On every punctured fibre the marked curve is the real
-exceptional $(-2)$-curve of the covering involution. Its central specialization
-is an effective fixed cycle of positive log-polarization degree. I do not claim
-purity or irreducibility of every such cycle, a central conductor formula, or
-regularity on an unchanged root-effective $C_9,C_{10},C_{11}$ model.
+The alternate certificate does not replace the prescribed marked vector.
+Section 5 specifies the full marked comparison that would be necessary to
+use it for that purpose. Nor does the analytic construction by itself give
+an algebraic K3 surface over \(\mathbb C((t))\). The actual algebraic family
+and the completion of the prescribed pair after finite extension are
+constructed in corrected-cusp245-marking.md, Sections 4--6, with every local
+index included in the final logarithm \(mN\).
 
-The no-further-base-change statement has two ingredients that must not be
-conflated. First, descent of the actual family is performed with the explicit
-full K3 isometry $\operatorname{id}_S\oplus\exp(N_{0,T})$, so its full
-monodromy—not just its $T_{\mathrm{Co}}$ part—is unipotent. Second, the
-unipotent Kulikov and canonical stable-model constructions preserve this base;
-no valuative-criterion reparametrization is inserted afterwards.
+The stronger assertion formerly made here, that the specified divisor
+\(R+\kappa D\), both regular actions, and its stable model are obtained over
+the original analytic chart base without further ramification, is not
+proved by Hassett--Tschinkel Theorem 35. The same-base adapted-divisor
+question remains precise; it is not replaced by a choice of a general
+section of a high multiple. The original problem also continues to require
+the genus-zero effective root on the required model, the full quotient
+formula, and the actual conductor comparison.
 
-## 1. One root-and-plane dictionary
+## 1. The alternate root-and-plane dictionary
 
 Write
-$$T_{\mathrm{En}}=U\oplus U(2)\oplus E_8(2)$$
-with bases $(u,v)$, $(A,B)$ and $(c_1,\dots,c_8)$, where
-$u^2=v^2=0$, $uv=1$, $A^2=B^2=0$, $AB=2$, and the last block is twice the
-negative $E_8$ form. Set
-$$\delta=u-v,\qquad \zeta=u+v.$$
-Then $\delta^2=-2$ and
-$$T_{\mathrm{Co}}=\delta^{\perp T_{\mathrm{En}}}
- =\mathbb Z\zeta\oplus U(2)\oplus E_8(2).$$
+\[
+ T_{\mathrm{En}}=U\oplus U(2)\oplus E_8(2)
+\]
+with hyperbolic bases \((u,v)\), \((A,B)\), where
+\(uv=1\), \(AB=2\), and all four basis vectors are isotropic. Set
+\[
+ \delta=u-v,\qquad \zeta=u+v,\qquad
+ T_{\mathrm{Co}}=\delta^{\perp T_{\mathrm{En}}}
+   =\mathbb Z\zeta\oplus U(2)\oplus E_8(2).
+\]
+Thus \(\delta^2=-2\) and \(\zeta^2=2\). Sterk's cusp-2 white root 10
+has common lift \(\pm\delta\), as used in
+thm:coble-cusp-admissibility(2),(4). The full reflected-pair marking
+thm:reflected-pair-integral-gluing carries the actual exceptional curve
+\(D\) of a one-node Horikawa cover to \(\delta\), carries \(H\) to the
+standard degree-four class, and intertwines both reflected involutions.
+It includes the full unimodular K3 gluing. In particular, the fixed node
+of the old diagram is not substituted for this vector.
 
-The corrected theorem `thm:coble-cusp-admissibility`(2),(4) says that Sterk's
-cusp-2 white root 10 is $\pm\delta$, and that this same lift descends along the
-incidence to the $\{2,4,5\}$ parabolic plane. This is a vector statement in
-$T_{\mathrm{En}}$, not a fixed-node statement in the old $W$-diagram. Sterk's
-root-orbit theorem (`thm:coble-root-orbit-uniqueness-published`) gives one
-polarized $\Gamma_{\mathrm{En},2}$-orbit of $(-2)$-vectors, so the dictionary
-uses the correct degree-two group.
+Choose the two orthogonal roots \(c_1,c_2\) used in the retained
+coordinate certificate and put
+\[
+ \lambda_{\mathrm{alt}}=2A+B+c_1+c_2,\qquad
+ \delta_N=-2\zeta+2A-B,\qquad
+ w_N=\delta_N-\lambda_{\mathrm{alt}}.
+\]
+Here \(c_i^2=-4\) in \(E_8(2)\). Expansion gives
+\[
+ \lambda_{\mathrm{alt}}^2=\delta_N^2=w_N^2=0,\qquad
+ (\lambda_{\mathrm{alt}},\delta_N)
+ =(\lambda_{\mathrm{alt}},w_N)=(\delta_N,w_N)=0.
+\]
+The displayed coordinates are
+\[
+ \lambda_{\mathrm{alt}}=(0,0,2,1,1,1,0^6),\qquad
+ w_N=(-2,-2,0,-2,-1,-1,0^6).
+\]
+The minor on the \(B,c_1\) coordinates of
+\((\delta_N,\lambda_{\mathrm{alt}})\) is \(-1\), proving that their
+span \(J_{\mathrm{alt}}\) is primitive. Its three nonzero divided
+discriminant classes have the following block supports:
+\[
+ \delta_N/2:\ U(2),\qquad
+ w_N/2:\ E_8(2),\qquad
+ \lambda_{\mathrm{alt}}/2:\ U(2)\oplus E_8(2).
+\]
+Their labels are respectively \(2,5,4\). This supplies a decorated
+245 plane orthogonal to \(\delta\). It does not identify
+\(w_N\) or \(\lambda_{\mathrm{alt}}\) with the prescribed transported
+\(\ell\)-vector in the original full marking.
 
-Let $D$ be the actual exceptional curve on a one-node Horikawa resolved cover.
-It is the whole divisorial fixed locus of $\iota_{\mathrm{Co}}$, is preserved
-by $\iota_{\mathrm{dP}}$, and has $D^2=-2$ and $HD=0$. The full reflected-pair
-integral-marking theorem (`thm:reflected-pair-integral-gluing`) sends
-$$[D]\longmapsto\delta,$$
-takes $H$ to its standard class, and intertwines both actual involutions with
-the reflected pair. The underlying del Pezzo fixed lattice has rank three; no
-transport from the inconsistent unreflected rank-two presentation is used.
-This full marking includes the unimodular K3 gluing, not just an isometry on
-$T_{\mathrm{Co}}$.
+## 2. The integral operator and the restricted central lattice
 
-Now choose two orthogonal $E_8$ roots $c_1,c_2$ and put
-$$
-\lambda=2A+B+c_1+c_2,\qquad
-\delta_N=-2\zeta+2A-B,\qquad
-w_N=\delta_N-\lambda .
-$$
-Expansion in the displayed Gram blocks gives
-$$
-\lambda^2=\delta_N^2=w_N^2=0,\qquad
-(\lambda,\delta_N)=(\lambda,w_N)=(\delta_N,w_N)=0.
-$$
-All three vectors are primitive and span a primitive totally isotropic plane
-$J=\mathbb Z\lambda+\mathbb Z\delta_N$. In the published rank-12 coordinates
-these generators are
-$$
-\lambda=(0,0,2,1,1,1,0^6),\qquad
-w_N=(-2,-2,0,-2,-1,-1,0^6).
-$$
-Their sum $\delta_N$ has divided discriminant class supported in the $U(2)$
-block, hence is the Sterk-2/$S_1$ line. The three lines have types $2,4,5$, so
-this is the unique degree-two decorated plane for cusp 245. Furthermore
-$\delta\perp J$, hence $J\subset T_{\mathrm{Co}}$. The root and plane are thus
-transported by one common dictionary.
+Use the pairing on the full K3 lattice to define
+\[
+ \boxed{\quad
+ N_{\mathrm{alt}}(x)
+   =(x,\lambda_{\mathrm{alt}})\delta_N
+       -(x,\delta_N)\lambda_{\mathrm{alt}}.
+ \quad}                                                     \tag{2.1}
+\]
+Both vectors are integral, so this is an integral endomorphism of the
+full lattice; it is zero on \(S_{\mathrm{Co}}\). Isotropy proves
+\(N_{\mathrm{alt}}^2=0\), skewness and rank two. The retained
+full-coordinate certificate also gives
+\[
+ [N_{\mathrm{alt}},I_{\mathrm{Co}}]
+ =[N_{\mathrm{alt}},I_{\mathrm{dP}}]=0,\qquad
+ N_{\mathrm{alt}}\delta=N_{\mathrm{alt}}H=0.
+\]
+These are assertions about the full reflected actions, not about a
+restriction image with an unspecified ambient lift.
 
-## 2. The integral full-K3 operator and its normalization
+Write \(T_{\mathrm{Co}}=B_0(2)\), with \(B_0\) unimodular.
+All pairings of vectors in \(T_{\mathrm{Co}}\) are even, so
+\(N_{\mathrm{alt}}(T_{\mathrm{Co}})\subset2T_{\mathrm{Co}}\).
+It follows that \(\exp N_{\mathrm{alt}}=1+N_{\mathrm{alt}}\)
+acts trivially on \(T_{\mathrm{Co}}^\vee/T_{\mathrm{Co}}\).
+The path \(\exp(sN_{\mathrm{alt}})\) preserves the period component.
+Thus this element belongs to the positive discriminant kernel and to
+the labelled subgroup.
 
-On $T_{\mathrm{Co}}$ define
-$$\boxed{N_0(x)=(x,\lambda)\delta_N-(x,\delta_N)\lambda,}\tag{2.1}$$
-and set $N_0=0$ on $S_{\mathrm{Co}}$. The full overlattice formula is checked
-integrally in all 22 K3 coordinates. The isotropy equations imply
-$$N_0^2=0,\qquad N_0\ \text{skew},\qquad \operatorname{rank}N_0=2.$$
-Both $\lambda$ and $\delta_N$ are $I_{\mathrm{Co}}$-anti-invariant, whereas
-$S_{\mathrm{Co}}$ is fixed. Therefore
-$$[N_0,I_{\mathrm{Co}}]=0.$$
-The same direct calculation applies to the reflected del Pezzo action. Since
-$\delta,H\in S_{\mathrm{Co}}$,
-$$N_0\delta=N_0H=0,\qquad \delta^2=-2,\qquad H\delta=0,\qquad H^2=4.$$
-These formulas prove (a), (c) and (d) on the full marked lattice; the flat
-covering involution gives the same commutation geometrically on Gauss--Manin
-transport.
+The integral content is exactly two: for example
+\[
+ N_{\mathrm{alt}}A=2(\delta_N+\lambda_{\mathrm{alt}})
+\]
+has \(c_1\)-coefficient \(2\). Hence integrality of \(aN_{\mathrm{alt}}\)
+on \(T_{\mathrm{Co}}\) forces \(2a\in\mathbb Z\). The half translation
+is integral on \(T_{\mathrm{Co}}\), but
+\[
+ \exp(N_{\mathrm{alt}}/2)(A/2)-A/2
+   =(\delta_N+\lambda_{\mathrm{alt}})/2
+   =-\zeta+2A+(c_1+c_2)/2.
+\]
+This takes a class in the \(U(2)\) discriminant block outside that
+block. It is excluded from the block-preserving labelled group.
+The retained full-lattice calculation also shows that
+\(N_{\mathrm{alt}}/2\) is not integral on the K3 lattice. Therefore
+\[
+ \Gamma_{\mathrm{lab}}\cap
+       \exp(\mathbb R N_{\mathrm{alt}})
+       =\langle\exp N_{\mathrm{alt}}\rangle.                 \tag{2.2}
+\]
+The count of 1536 moved discriminant classes in the saved computation
+is compatible with this explicit block obstruction; the count alone
+is not used to establish primitivity.
 
-For the normal-generator comparison, write $T_{\mathrm{Co}}=B(2)$ with $B$
-unimodular. The exact script enumerates all 2048 elements of $A_T=B/2B$ and
-checks
-$$\exp(N_0)=E(\delta_N,-2\lambda)\in\ker\rho.$$
-The path $s\mapsto\exp(sN_0)$ proves preservation of the period component, so
-$\exp(N_0)$ belongs to the actual positive discriminant-kernel subgroup, and
-hence to $\Gamma_{\mathrm{lab}}$. In contrast,
-$$\exp(N_0/2)=E(\delta_N,-\lambda)$$
-moves 1536 discriminant classes and fails to preserve the $U(2)$ and $E_8(2)$
-blocks. It is therefore outside $P$, $R_{\mathrm{gent}}$ and the required
-degree-two labelled group. Moreover $N_0/2$ is not integral on the full K3
-lattice. The primitive normal generator available in this unipotent direction
-is consequently $\exp(N_0)$, not $\exp(N_0/2)$. This does not use primitivity
-of $\lambda$ as a substitute for the discriminant computation.
+For any actual K3 period \(F^2=\mathbb C\omega\),
+\(F^1=\omega^\perp\). Skewness gives
+\((N_{\mathrm{alt}}\omega,\omega)=0\), hence
+\(N_{\mathrm{alt}}F^2\subset F^1\); the other filtration-shift
+inclusions are automatic. This argument does not identify an actual
+period map with the exact orbit constructed next.
 
-The operator is Type II: it is nonzero, square-zero, and its saturated image
-is the rank-two isotropic plane $J$. Once realized as Gauss--Manin logarithm
-below, its own limiting mixed Hodge structure gives
-$N_0(F^p)\subset F^{p-1}$. In particular this is not merely an abstract matrix
-with a declared filtration.
+## 3. A chart coordinate and its full cyclic lift
 
-## 3. Actual family with full monodromy $\exp N_0$
+### 3.1 The tube calculation and orientation
 
-### 3.1 The restricted Type II coordinate and a contact-one branch
+Put
+\[
+ f_0=B/4,\qquad
+ V=(\mathbb Q\delta_N+\mathbb Qf_0)^\perp,\qquad
+ \widehat\lambda=\lambda_{\mathrm{alt}}-\delta_N
+       =2\zeta+2B+c_1+c_2.
+\]
+Then \((f_0,\delta_N)=(f_0,\lambda_{\mathrm{alt}})=1\),
+\(\widehat\lambda^2=0\), and
+\(V_{\mathbb R}=\mathbb R(\zeta+B)\oplus E_{8,\mathbb R}\).
+With \(\widetilde N=-N_{\mathrm{alt}}\), direct substitution gives
+\[
+ \widetilde Nf_0=\widehat\lambda,\qquad
+ \widetilde Nv=-(v,\widehat\lambda)\delta_N\ (v\in V),\qquad
+ \widetilde N\delta_N=0.                                    \tag{3.1a}
+\]
+For \(z(\tau)=z_0+\tau\widehat\lambda\), set
+\[
+ \Omega(\tau)=f_0+z(\tau)-\tfrac12(z(\tau),z(\tau))\delta_N.
+\]
+Then
+\[
+ \Omega(\tau)^2=0,\qquad
+ \Omega(\tau+1)=\exp(-N_{\mathrm{alt}})\Omega(\tau).           \tag{3.1b}
+\]
+If \(z_0=x_0+i(\zeta+B)\), with \(x_0\in V_{\mathbb R}\), then
+\[
+ \Omega(\tau)\overline{\Omega(\tau)}
+       =4+16\operatorname{Im}\tau>0
+\]
+for sufficiently large \(\operatorname{Im}\tau\). Thus this is a
+genuine exact nilpotent-orbit certificate. The coordinate
+\[
+ q=e^{2\pi i\tau}
+\]
+has positive unit loop represented by \(\exp(-N_{\mathrm{alt}})\).
+Reversing the chosen loop changes the sign of the logarithm; it
+does not change its integral content or central subgroup.
 
-First identify the actual restricted tube coordinate, rather than naming an
-arbitrary reduced boundary equation. Put
-$$f_0=\frac14B,$$
-which is isotropic and satisfies $(f_0,\delta_N)=1$ and
-$(f_0,\lambda)=1$. Define
-$$V=(\mathbb Q\delta_N+\mathbb Qf_0)^\perp\subset T_{\mathrm{Co},\mathbb Q},
-\qquad \widehat\lambda=\lambda-(f_0,\lambda)\delta_N
- =2\zeta+2B+c_1+c_2.$$
-Then $\widehat\lambda^2=0$ and $\widehat\lambda\in V$. In fact the
-orthogonality equations give
-$$V_{\mathbb R}=\mathbb R(\zeta+B)\oplus E_{8,\mathbb R}.$$
-Write $\widetilde N=-N_0$. Direct substitution in (2.1) yields
-$$\widetilde Nf_0=\widehat\lambda,\qquad
-\widetilde Nv=-(v,\widehat\lambda)\delta_N\quad(v\in V),\qquad
-\widetilde N\delta_N=0,\qquad \widetilde N^2=0. 	ag{3.1a}$$
+AE23 v3, Proposition 4.13 and Definition 4.14, constructs the partial
+toroidal disk bundle for this central subgroup. Its zero section is
+a divisor. The one-dimensional Baily--Borel Type II boundary curve
+is its contraction image, and is not itself a divisor in the
+nine-dimensional period space.
 
-For $z_0\in V\otimes\mathbb C$ and $\tau\in\mathbb C$, put
-$$z(\tau)=z_0+\tau\widehat\lambda,\qquad
-\Omega(\tau)=f_0+z(\tau)-\frac12(z(\tau),z(\tau))\delta_N.$$
-These are periods in the prescribed restricted Type II tube chart:
-$$\Omega(\tau)^2=0,$$
-and (3.1a) is exactly the statement that translation of $\tau$ acts by
-$$\Omega(\tau+1)=\exp(\widetilde N)\Omega(\tau). 	ag{3.1b}$$
-Consequently the restricted punctured-disc coordinate is
-$$q=\exp(2\pi i\tau),$$
-and lapse $+1$ of translation, i.e. one counterclockwise unit $q$-loop, has
-monodromy $\exp(\widetilde N)$. The opposite oriented unit loop therefore
-has logarithm $N_0$. This proves both that the transformation is nontrivial
-and that its exponent is one in this chart; it rules out $mN_0$ with $m\ge2$
-as well as the identity. Section 2 separately rules out $N_0/2$ for the
-labelled group.
+Choose a trivializing chart of the disk bundle before taking the
+residual arithmetic quotient. The construction in
+[global-marking.md](global-marking.md), Section 4, chooses a branch
+\(q=t\), with tangential coordinates \(x_j=c_jt\), whose puncture
+lies in an open of actual Horikawa periods. Its contact with the
+zero section is one. To see the required choice, take a nonzero
+local equation vanishing on the forbidden analytic locus and
+choose \(c\) on which its first homogeneous term at \((1,c)\)
+does not vanish. The resulting restricted equation is nonzero
+for all sufficiently small \(t\ne0\).
+No local-isomorphism assumption on the residual coarse quotient
+is needed. This construction supplies a holomorphic chart arc;
+it does not assert that this arc is algebraic or that its coarse
+image has the same contact.
 
-For an explicit positivity check, take
-$$z_0=x_0+i(\zeta+B),\qquad x_0\in V_{\mathbb R}.$$
-Since $(\zeta+B)^2=2$, $(\zeta+B,\widehat\lambda)=4$, and
-$\widehat\lambda^2=0$, writing $s=\operatorname{Im}\tau$ gives
-$$\Omega(\tau)\cdot\overline{\Omega(\tau)}
- =2\bigl((\zeta+B)+s\widehat\lambda\bigr)^2=4+16s.$$
-So this is a genuine Type II nilpotent orbit for sufficiently large $s$, not
-just a coordinate relabelling.
+The Legendre equation
+\[
+ E_a:\ y^2=x(x-1)(x-a)
+\]
+has \(c_4=16(a^2-a+1)\), discriminant
+\(16a^2(a-1)^2\), and therefore
+\[
+ j(a)=256\frac{(a^2-a+1)^3}{a^2(a-1)^2},\qquad j(3)=21952/9.
+                                                               \tag{3.3}
+\]
+This computes the elliptic modulus when the relevant curve and
+four points have actually been identified with this equation.
+It does not identify the conductor of a stable Coble quotient
+from the fan labels alone.
 
-Use the normalized restricted semitoroidal identification to compare this
-arithmetically defined Type II enlargement with the contracted-pair boundary.
-Choose the dense open $V$ of actual one-node contracted-pair periods before
-choosing the curve. The forward Horikawa construction supplies this open: the
-actual-pair period map is generically injective only after recovering the
-resolution, exceptional curve and polarization; the period of a
-forward-transported pair is that of the same resolved cover; and the 11-to-2
-period-fibre dimension count gives a nine-dimensional image containing an open
-subset. Chevalley then permits shrinking $V$ to lie in the actual image. No
-inverse reconstruction from an arbitrary contracted pair is invoked.
+### 3.2 Descent with a specified full lift
 
-At a very general boundary point in this prescribed tube chart, also require
-that the residual quotient is a local analytic isomorphism on underlying
-coarse spaces. Now $q$ is a reduced normal coordinate with $dq_p\ne0$.
-Complete it to étale coordinates
-$(q,x_2,\dots,x_d)$ and take a component of
-$$x_i=a_iq\qquad(i\ge2).$$
-It is smooth at $p$, some choice has generic point in $V$, and its
-normalization can be parametrized by $q=t$. Hence
-$$\operatorname{ord}(q|_C)=1$$
-by direct substitution, not merely by a tangency heuristic. The argument is a
-tangent-controlled construction in the actual restricted Type II disk bundle,
-not an arbitrary hyperplane/contact arc.
+The fine fully marked one-node family in thm:B24--thm:B25
+is the actual-family input. Its objects include the resolved
+cover, both involutions, \(H\), and the actual root divisor \(D\);
+\(A=2H-\delta\) is ample. Pull it back over the lifted punctured
+chart on the universal cover. For the positive loop of Section
+3.1, specify the full isometry
+\[
+ G_-=\operatorname{id}_{S_{\mathrm{Co}}}
+              \oplus\exp(-N_{\mathrm{alt},T}).               \tag{3.4}
+\]
+The full integral formula (2.1) proves that \(G_-\) is an integral
+K3 isometry. It preserves \(A,H,\delta\) and commutes with both
+reflected involutions. Strong marked Torelli supplies the unique
+endpoint isomorphism preserving the ample chamber. The
+isomorphisms for powers of the deck generator satisfy the
+cocycle: the two composites have the same full cohomology action,
+so uniqueness identifies them. They preserve the actual root
+and ramification labels, and descend the actual tuple.
 
-The continuous modulus is fixed independently of the affine labels. On the
-single-rectangle Type II quotient, four conductor branch points normalized as
-$0,1,\infty,a$ give
-$$E_a:\ y^2=x(x-1)(x-a),\qquad
-j(a)=256\frac{(a^2-a+1)^3}{a^2(a-1)^2}.\tag{3.1}$$
-This is the same modulus recovered from the elliptic double curve or, when the
-regular Enriques quotient model is in the scope of the single-rectangle
-proposition, from its four-point quotient. For instance $a=3$ gives
-$j=21952/9$. The Baily--Borel boundary object is specified by $J$ and this
-modulus, not by the fan alone. No regular Enriques action on the modified
-Coble model is being assumed merely to invoke this modular function.
+This gives an analytic punctured family with the specified full
+unipotent transport \(G_-\). A marking of a reference fibre
+extends equivariantly on the universal cover; it is not a
+global flat marking on the punctured disc. In particular,
+no canonical action of the restriction image
+\(\Gamma_{\mathrm{lab}}\) on a universal full K3 family is
+assumed. The ambient kernel is bypassed by specifying the
+full cyclic lift.
 
-### 3.2 Pull back the fine family and descend with a specified full lift
+## 4. The prescribed divisor and finite-extension completion
 
-The fine marked one-node period theorem `thm:B24` gives an explicit connected
-dense invariant open $O\subset D(T_{\mathrm{Co}})$. The theorem
-`thm:B25` identifies the fine fully marked one-node space with $O$. Its
-universal objects are genuine resolved one-node K3 covers with both regular
-involutions, $H$, the contraction, and the actual fixed exceptional divisor.
-The class $A=2H-\delta$ is ample. This is the actual-family input; it does not
-infer a generic-fibre lift over a preselected curve from dominance.
+The algebraic construction required for the original target is
+corrected-cusp245-marking.md, Sections 4--6. It starts with the
+actual parameter family, takes full cohomological level on that
+family, and uses a curve in the proper graph closure over a
+toroidal compactification. If \(d\) is the central subgroup index,
+\(k>0\) the normal contact, and \(r_i\) the subsequent local
+ramification indices, then its full logarithm is
+\[
+ mN,\qquad m=dk\prod_i r_i.
+\]
+The algebraic family has a K3 generic fibre over the completed
+trait. This conclusion does not follow merely from relative
+projectivity of an arbitrary punctured analytic family.
 
-Shrink the punctured branch so that its period puncture lies in $O/\Gamma$,
-where $\Gamma=\Gamma_{\mathrm{lab}}$. On its universal cover
-$\widetilde\Delta$, lift the period map to $O$ and pull back the universal
-actual family. For the deck transformation, do **not** leave the full K3 lift
-unspecified. Use
-$$G_0=\operatorname{id}_{S_{\mathrm{Co}}}\oplus\exp(N_{0,T}). \tag{3.2}$$
-It is integral on the unimodular overlattice, fixes $A$, $H$ and $\delta$, and
-commutes with both involutions. It preserves $O$, and its restriction to
-$T_{\mathrm{Co}}$ is the arithmetic loop $\exp N_0$. Strong marked Torelli,
-with the ample class $A$ preserved, supplies the unique endpoint isomorphism
-of actual tuples with cohomology $G_0$. Descending the relative family and its
-data by that isomorphism therefore produces a genuine analytic family on the
-original punctured disc, with full—not merely anti-invariant—loop transport
-$G_0$.
+On its generic fibre retain the actual labelled divisor
+\[
+ B_\kappa=R+\kappa D,\qquad 0<\kappa<1.
+\]
+The identities \(R+D=2H\), \(R^2=14\), \(RD=2\) and \(HD=0\)
+give \(B_\kappa D=2(1-\kappa)>0\).
+The ampleness argument and all stable-pair hypotheses are given
+in the owning proof. In particular a common integral multiple is
+the actual divisor \(aR+a\kappa D\), not a general member of
+its linear system.
 
-In particular its full monodromy is unipotent and
-$$\log G_0=N_0=0_S\oplus N_{0,T}.$$
-No finite function-field extension was introduced. A reference-fibre instance
-of the reflected-pair full marking extends by Gauss--Manin transport to one
-global full K3 marking $m$ on the universal cover. It sends the actual flat
-class $[D]$ to $\delta$. The two involutions are regular and flat, so their
-commutation with $G_0$ proves the intrinsic condition $[N_0,I_{\mathrm{Co}}]=0$.
+Hassett--Tschinkel, arXiv:1411.6259v2, Theorem 35, gives a
+Kulikov model over the same trait for an algebraic K3 surface
+whose full monodromy is unipotent. Its proof uses auxiliary
+semistable reduction and returns to that trait. It does not
+supply regular involutions on the chosen model or adaptation
+of the specified divisor. AET23, Theorem 3.14 and Claim 3.15,
+explicitly allows further finite base change for adaptation
+of a specified divisor; those indices belong in \(m\).
+Replacing it by a general section would change the marked pair.
 
-The forward contracted pair of this descended tuple has the period of the
-original algebraic branch. On $V$, the recovered resolution and polarization
-make that period map generically injective, so the two classifying maps agree
-on the punctured branch. Their completed Baily--Borel limits consequently lie
-above the selected $J$-boundary point and its modulus; the construction is not
-merely an abstract family over an unrelated period arc.
+Properness of the fixed-weight, two-labelled stable-pair stack
+in ABIP v2, Theorem 2.13, supplies the stable completion after
+finite extension. Its proper diagonal extends the generic
+involutions as automorphisms of that same labelled stable
+family; uniqueness proves their involution and commutation
+relations. This is the regularity argument. Generic invariance
+of a line bundle alone is not an extension theorem.
 
-This deck-lift choice is essential: deriving only $N_0|_S=0$ would not by
-itself exclude an additional finite full-K3 factor on $S$ or justify the
-unipotence hypothesis used next.
+For a sufficiently divisible stable log line bundle
+\[
+ L=\mathcal O\bigl(b(K+\epsilon R+\kappa\epsilon D)\bigr),
+\]
+the flat ordinary closure \(\overline D\) has positive constant
+degree \(2b\epsilon(1-\kappa)\) and lies in the closed covering
+fixed scheme. Its central effective one-cycle is nonzero.
+The closure's flatness and Euler characteristic do not by
+themselves prove that its ordinary central fibre is pure or
+equals the marked divisor fibre. Nor does
+\(2\kappa H=B_\kappa-(1-\kappa)R\) prove separate
+\(\mathbb Q\)-Cartier extensions on the stable model.
+These exact issues, together with the full quotient and
+conductor formula, remain required in the original problem.
 
-## 4. Completion over the same base and effective specialization
+## 5. Required full marked comparison
 
-On the generic fibres let $R$ be the del Pezzo ramification divisor and, for
-$0<\kappa<1$, put
-$$B_\kappa=R+\kappa D=(1-\kappa)R+2\kappa H.$$
-Since $R+D=2H$, $R^2=14$, $RD=2$ and $HD=0$, $B_\kappa$ is big nef and positive
-on every curve, hence ample; in particular
-$$B_\kappa D=2(1-\kappa)>0.$$
+Let \(\eta,\lambda\) denote the original pair in
+corrected-cusp245-marking.md. Any substitution of this
+alternate certificate for that fixed pair requires an
+integral full K3 isometry \(g\) preserving \(H,\delta\), both
+labelled involutions and the ample chamber, with
+\[
+ g\eta=\delta_N,\qquad g\lambda=w_N.
+\]
+Indeed these equations would give
+\[
+ gNg^{-1}(x)=(x,w_N)\delta_N-(x,\delta_N)w_N
+              =-N_{\mathrm{alt}}(x).
+\]
+This is the sign compatible with the positive \(q\)-loop
+in Section 3.1. Coincidence of the three discriminant labels
+does not exhibit such a full marked isometry, and none is
+asserted here. The original \(\ell\)-vector therefore remains
+the owner of the actual finite-base-change construction.
 
-The family is relatively projective using a multiple of $A$, so its formal
-completion is a projective K3 surface over $F=\mathbb C((t))$. By (3.2), its
-full monodromy $G_0$ is unipotent. Hassett--Tschinkel,
-*Rational points on K3 surfaces and derived equivalence*, Theorem 35
-(arXiv:1411.6259v2), states that a K3 surface over $F$ has a Kulikov model if
-and only if its monodromy is unipotent; its proof performs no new ramified
-base change in this case. Type II follows from $(N_0)^2=0$ and the rank-two
-isotropic image.
+The exact stronger same-base question is whether the chart
+family admits the specified adapted divisor model, both
+regular actions and the required marked stable completion
+without further ramification. The finite-base-change proof
+does not answer it. Independently, the baseline still requires
+the pure genus-zero root on the required final model,
+the prescribed equivariant contraction, the full central
+branch formula and the actual conductor gluing. Those
+requirements are not discharged by this arithmetic
+certificate or by the positive degree of a stable root cycle.
 
-Apply the quasi-polarized form of that construction to a positive Cartier
-multiple of $B_\kappa$. It gives a nef semiample extension over the same base.
-Take a suitably high basepoint-free multiple and a general section avoiding
-all central strata. This is a relatively nef adapted divisor model; its
-existence needs no further reparametrization. The resulting relative log
-section ring supplies the canonical stable model, which AE23, Definition 3.12,
-proves unique and independent of the adapted choice.
+## Retained exact computation
 
-Both involutions preserve $R,D,H$ and $B_\kappa$, and hence act on the same
-canonical section ring. Pulling the stable model back by either involution
-gives another stable model of the same generic pair; separatedness identifies
-it with the original and makes the action regular on the total stable family.
-No regularity is inferred from a fan or from reflexive ramification alone.
-
-The closure $\mathcal D$ of the actual fixed divisor is effective and flat.
-Its central cycle remains effective and lies in the central fixed scheme of
-the extended covering involution, since the total fixed scheme is closed. It
-is not wholly contracted because its degree against the central
-log-polarization is the constant $2(1-\kappa)>0$. The other involution also
-preserves it. The actual $\mathbb Q$-Cartier polarization class extends by
-$$2\kappa H=B_\kappa-(1-\kappa)R.$$
-The effective root, both regular involutions and the polarization therefore
-coexist on the completed family over the original base. Its logarithm remains
-exactly $N_0$.
-
-## 5. Conditions (a)--(e), and limitations
-
-* **(a)** $m[D]=\delta$, Sterk's cusp-2 Coble root 10, whose common lift
-  descends to the $\{2,4,5\}$ incidence. No $w_9$ identification is used.
-* **(b)** $N_0$ is integral, skew, nonzero and $N_0^2=0$, with Type II image
-  plane $J$. The actual limiting VHS gives $N_0(F^p)\subset F^{p-1}$.
-* **(c)** The actual regular covering involution is flat and commutes with
-  $G_0$; equivalently $[N_0,I_{\mathrm{Co}}]=0$.
-* **(d)** $N_0\delta=N_0H=0$ and $H\delta=0$.
-* **(e)** Sections 3--4 give one actual K3-cover degeneration with both regular
-  involutions, $H$, and the effective fixed specialization of $D$ over the
-  same base, together with the prescribed modulus and monodromy.
-
-The conclusion is a compatibility construction, not a nonexistence claim about
-other arcs. It does not prove the old $W$-dictionary, identify the central
-cycle with a visible folded node, compute a direct Coble conductor, classify
-stable components, or prove genus zero/purity of every stable cycle.
-
-## Exact computation
-
-From this member directory run
+The earlier command was
 ```sh
 python3 cusp245_arc_check.py
 ```
-Exit status zero and `ALL EXACT CHECKS PASSED` are recorded in
-`cusp245_arc_check.out`. The output contains the full matrix and verifies:
-isotropy and cusp-line data; integrality on all 22 K3 coordinates; nilpotence,
-skewness and commutation; triviality of $\exp N_0$ on all 2048 discriminant
-classes; the 1536 classes moved by $\exp(N_0/2)$ and its block failure;
-nonintegrality of $N_0/2$ on the full K3 lattice; the restricted-tube action
-and positivity $4+16s$; $\delta^2=-2$, $H^2=4$, $H\delta=0$; and
-$j(3)=21952/9$.
-
-The primary no-further-base-change source was checked at Theorem 35 itself,
-not just its title. AE23 Definition 3.12 is used only for uniqueness of the
-stable section-ring model. The fine-family statements are used only for the
-actual auxiliary one-node cover tuples; no inverse equivalence with arbitrary
-bare contracted pairs is asserted.
+Its saved output cusp245_arc_check.out records exit status zero
+and ALL EXACT CHECKS PASSED. It contains the full matrix and
+checks isotropy and the cusp-line data, integrality on all 22
+K3 coordinates, nilpotence, skewness and commutation, the
+discriminant action and half-generator obstruction, the tube
+action and positivity, and the displayed root and
+\(j\)-invariant arithmetic. The script's variable \(N_0\)
+is the \(N_{\mathrm{alt}}\) of this note. These retained
+computations were not rerun during the narration correction;
+they do not establish algebraization, same-base adaptation
+of the specified divisor, or the missing full marked
+comparison.

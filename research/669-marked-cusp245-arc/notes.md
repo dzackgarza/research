@@ -1,5 +1,10 @@
 # Notes
 
+Entries 1--21 retain the earlier candidates and review history. The current
+proofs and their model comparisons are recorded in entries 22--28.
+The saved arithmetic outputs predate this source correction; no tests,
+checkers or renders were run for it.
+
 1. Candidate: `.ultramath/smx6h9o3i/m6/marked-cusp245.md` (member m6, direction d5), copied verbatim at `checks/claim.md`.
 2. Primary checks read at source: `prop:ksba-period-extension-normalized-closure`; the curve-selection/lifting argument used in `prop:coble-type-ii-root-does-not-determine-pair`; AE23 v3 Definitions 3.1, 3.10--3.12, Proposition 3.3 and Theorem 3.13; its mixed/toroidal Type II period extension, Theorems 4.16 and 5.4--5.6; Ascher--Bejleri--Inchiostro--Patakfalvi Definitions 2.11--2.12 and Theorem 2.13; Fujino Theorem 1.10. These give real algebraic families and stable models, not just a fan label.
 3. AE23 3B directly states: start with a K3 family with ADE singularities, resolve simultaneously if needed, then after finite base change obtain a divisor model whose stable extension is unique and base-change compatible. Generic smooth resolved one-node K3 covers satisfy that starting input; regular marked involutions extend by separatedness. The selected two-divisor stable functor is proper.
@@ -21,11 +26,98 @@
 18. `work/generic-fibre-lift-candidate.md` and its independent review establish the repaired generic-fibre mechanism. The old dominance-only ordering is still invalid: first choose V contained set-theoretically in the forward map image, then choose C. The review isolated the separate dominance proof; `work/generic-fibre-dominance-completion.md` completes D1--D3 using the actual contracted-pair locus, the normalization proof's generic period injectivity, and P_U Phi=P from the actual forward construction. The supplied forward family really has the two involutions, H, exceptional root and integral local systems. The inverse #666 equivalence is not used.
 19. The same review phase exposed a deeper root-dictionary failure. Current coordinate theorems give alpha10=w9=e3-e2 and I_Co(w9)=w9'=e5-e4, whereas the transported Horikawa exceptional class is e0-e1 and is fixed. The diagram-central node name w9 does not mean I_Co fixes w9 as a vector; symmetrization has square -4 and gives no (-2)-root. `thm:coble-boundary-integral-vhs` also says alpha10 is not in T_Co, so the earlier T_Co-local logarithm cannot literally be evaluated at it. Therefore the repaired lift is not yet the required marked arc at 245. The next compatibility proof must be one full cohomology marking with m(R)=alpha10 and the requested cusp monodromy.
 20. The completed finite discriminant run `work/coble_index_check.out` (exit 0) classifies all 527 nonzero isotropic classes and all 256 transvection discriminant actions for the cusp-2 stratum. It finds N_c cap P={1}, while |N_c|=256. Since exp(N/2) has nontrivial discriminant action, it is excluded from R_gent; discriminant-kernel exp(N) remains a member. The separately preserved `work/finite-normal-index-audit.md` reports no mathematical gap in this exhaustive arithmetic and gives an independent exact re-derivation; its direction ended without a submitted swarm verdict, so it is retained as an audit rather than promoted to an accepted proof. It explicitly leaves the unit-loop/contact-order exponent, the actual family and the root assignment undecided. The computation therefore supersedes only the half-integral normal-generator alternative for that cusp; it does not repair the root compatibility in item 19.
-21. The accepted independent review `work/alpha10-review.md` gives a precise counterexample to the old root/monodromy assignment, not to the existence of every cusp-245 arc. In the standard marking the actual covering involution is \(I_{\rm Co}=-\theta_{\rm Co}=w_{e_0-e_1}I_{\rm En}\). The old dictionary has \(\alpha_{10}=w_9=e_3-e_2\), but \(I_{\rm Co}(w_9)=w'_9=e_5-e_4\): it is neither fixed nor anti-fixed, both symmetrizations have square \(-4\), and \(w_9\) lies in neither \(S_{\rm Co}\), \(T_{\rm Co}\), nor their sum and is not orthogonal to \(T_{\rm Co}\). Thus a fixed central *node label* is not a fixed vector. For the old transported cusp vector \(\lambda\), the review also computes \(I_{\rm Co}(\lambda)-\lambda=-2e_2-2e_3+2e_4+2e_5\), and its exact linear solve shows that \([N_\delta,I_{\rm Co}]=0\) forces \(\delta\in\mathbf Q\lambda\), hence the displayed \(N=0\). The necessary commutation is the flat covering automorphism's commutation with Gauss--Manin monodromy. The new open obligation is one compatible global K3 marking \(m\): \(m([R])\) is the required root, \(N\) is integral, skew, Type II with \(N^2=0\) and the Hodge shift, \([N,I_{\rm Co}]=0\), \(N\alpha=0=H\cdot\alpha\), and the actual family, polarization, involutions and an effective specialization of the invariant fixed curve realize all of these data. All three retained exact scripts were rerun with exit 0 and reproduced their saved outputs.
-22. Accepted finite-base-change construction `work/corrected-cusp245-marking.md`, with exact check `work/cusp245_folded_check.py` and saved output. It folds before restricting, identifying the actual fixed exceptional curve with the Heegner root \(\delta=e-f\), not \(w_9\), and uses the reflected rank-three del Pezzo marking of `thm:reflected-pair-integral-gluing`. It derives the folded \(\ell\)-vector and an integral skew Type II \(N_0\) with \(N_0^2=0\), commutation, root/polarization orthogonality, the full-lattice gluing check, and the \(\exp(N_0)\) versus \(\exp(N_0/2)\) discriminant distinction. The actual Horikawa family is supplied by the reviewed reordered lift; after all central base changes the logarithm is \(N=rN_0\), with no hidden \(S_{\rm Co}\) term. Proper two-marked stable completion supplies an effective specialized root, and separatedness extends both involutions. This accepts only the finite-base-change statement: no \(r=1\) normalization, adapted model, conductor formula, or full #669 conclusion. The exact checker was rerun independently, exited 0 and reproduced its output byte-for-byte.
-23. Accepted revised unramified construction `work/global-marking.md`, with `work/cusp245_exact.py` and its output. The revised local-period argument uses AE23 Proposition 4.13/Definition 4.14: with \(u=2z\), the full translation by \(1\) is \(\exp(N/2)\), the restricted translation by \(2\) is \(\exp N\), and projective independence of \(\Omega,v\) rules out a smaller hidden translation. Thus \(Q=e^{\pi iu}\) has a unit loop lifting by \(2\) and exact logarithm \(N\). The branch is constructed with \(\operatorname{ord}_p(Q|_C)=1\), rather than assigning \(N\) from primitivity or an arbitrary reduced discriminant. Pulling back the fine actual family over \(O\) realizes this without a function-field extension. Hassett--Tschinkel Theorem 35, read at source, gives the Kulikov completion over the same trait because the presented monodromy is already unipotent; the horizontal fixed-curve closure supplies an effective central cycle. No adapted/dlt model, conductor, purity assertion or full #669 conclusion is included. The revised script was rerun with exit 0 and byte-identical output.
-24. Accepted the trimmed finite-base-change argument `work/finite-base-change-marking-m1.md`. It assigns no uncomputed local coefficient: the AE23 restricted-translation exponent is a positive integer \(m\), and every subsequent family/completion ramification is folded into \(d\), so the actual logarithm is \(dN_0\). It supplies the reflected root-labelled family and nonempty effective root cycle without claiming purity, conductor or coefficient one. Both exact scripts were rerun with exit 0 and byte-identical output.
-25. Accepted `work/unramified-product-regularization.md`. Its restricted \(Q\)-coordinate argument proves exact \(N\) using the two-step restricted translation. The new product regularization closes the generic graph inside a finite fibre product and applies equivariant resolution in characteristic zero, producing a proper flat regular model with regular finite actions and an effective pointwise-fixed central root cycle. It does not assert adapted SNC, purity, conductor, stable quotient or section-ring conclusions. The exact scripts were rerun with exit 0 and byte-identical output.
-26. Accepted `work/unramified-ae-coordinate-log-stable.md`. Its new local section identifies the normalized AE23 disk coordinate directly. Discreteness and integral content restrict the translation candidates, the discriminant computation removes \(N/2\), and Type II nontriviality removes zero, leaving \(\exp N\). The branch has order one in that same coordinate; an analytic unit relates it to the reduced equation used by the tangent construction. The actual fine-marked family, unipotent completion, regular log-stable actions and effective central cycle are accepted only in that scope. The principal exact script was rerun successfully; the separate saved S1 index output was read but not recomputed again here.
-27. Accepted `work/fixed-root-compatibility.md`. It proves discreteness/integrality excludes a smaller normalized generator and uses \(q\)-contact one to obtain exact \(N\). On the \(A=2H-\alpha\) quasi-polarized section-ring model \(Z\), codimension-two restriction of line bundles and sections makes both involutions regular. Closed fixed loci make the effective root cycle centrally fixed, and \(A\cdot\alpha=2\) proves it is not contracted. The 40-assertion exact certificate was rerun with exit 0 and byte-identical output. No smooth-Kulikov central regularity, adapted/dlt quotient or conductor formula is claimed.
-28. Accepted `work/cusp245_exact_arc.md`. Its explicit tube nilpotent orbit satisfies \(\Omega(\tau+1)=\exp(\widetilde N)\Omega(\tau)\) with positivity \(4+16\operatorname{Im}\tau\); the opposite loop has logarithm \(N_0\). The full deck lift \(\operatorname{id}_S\oplus\exp(N_{0,T})\) makes the realized family's monodromy unipotent, so completion uses the same base. The actual effective root has positive \(B_\kappa\)-degree and regular stable actions, with no conductor or purity assertion. Its exact checker was rerun with exit 0 and byte-identical output.
+21. The accepted independent review `work/alpha10-review.md` gives a precise counterexample to the old root/monodromy assignment, not to the existence of every cusp-245 arc. In the standard marking the actual covering involution is \(I_{\rm Co}=-\theta_{\rm Co}=w_{e_0-e_1}I_{\rm En}\). The old dictionary has \(\alpha_{10}=w_9=e_3-e_2\), but \(I_{\rm Co}(w_9)=w'_9=e_5-e_4\): it is neither fixed nor anti-fixed, both symmetrizations have square \(-4\), and \(w_9\) lies in neither \(S_{\rm Co}\), \(T_{\rm Co}\), nor their sum and is not orthogonal to \(T_{\rm Co}\). Thus a fixed central *node label* is not a fixed vector. For the old transported cusp vector \(\lambda\), the review also computes \(I_{\rm Co}(\lambda)-\lambda=-2e_2-2e_3+2e_4+2e_5\), and its exact linear solve shows that \([N_\delta,I_{\rm Co}]=0\) forces \(\delta\in\mathbf Q\lambda\), hence the displayed \(N=0\). The necessary commutation is the flat covering automorphism's commutation with Gauss--Manin monodromy. The new open obligation is one compatible full K3 marking \(m\) of a reference fibre, transported equivariantly on the universal cover: \(m([R])\) is the required root, \(N\) is integral, skew, Type II with \(N^2=0\) and the Hodge shift, \([N,I_{\rm Co}]=0\), \(N\alpha=0=H\cdot\alpha\), and the actual family, polarization, involutions and an effective specialization of the invariant fixed curve realize all of these data. All three retained exact scripts were rerun with exit 0 and reproduced their saved outputs.
+22. The corrected finite-base-change construction is
+    [work/corrected-cusp245-marking.md](work/corrected-cusp245-marking.md).
+    It keeps the original transported \(\ell\)-vector and
+    \(\delta=e-f\), with the reflected full K3 marking. The corrected
+    folded root is \(r_9=-\bar a_8+2f\). The full pairing formula
+    defines the integral skew Type II operator \(N\); the half
+    translation is integral on \(T_{\rm Co}\) but fails the
+    discriminant blocks and full K3 gluing. The actual algebraic
+    family is obtained on a full cohomological level cover of the
+    Horikawa parameter family, followed by a curve in its proper
+    graph closure. Its full logarithm is \(mN\), where
+    \(m=dk\prod_i r_i\) records the central subgroup index, curve
+    contact and every later local ramification index. It is not
+    inferred from a restriction image with an unspecified ambient
+    action.
+
+23. [work/global-marking.md](work/global-marking.md) constructs a
+    contact-one analytic arc before the residual quotient of the
+    partial toroidal disk bundle in AE23 Proposition 4.13 and
+    Definition 4.14. The divisor is its zero section, not the
+    Baily--Borel Type II curve. Integral content and the block
+    calculation give central lattice \(\langle\exp N\rangle\).
+    The explicit full lift
+    \(\operatorname{id}_S\oplus\exp N_T\), together with unique
+    marked Torelli endpoint isomorphisms and their cyclic cocycle,
+    descends the actual analytic family with the specified oriented
+    monodromy. The marking is on a reference fibre and equivariant
+    on the universal cover. Neither coarse contact nor
+    algebraization over \(\mathbb C((t))\) is inferred.
+
+24. [work/finite-base-change-marking-m1.md](work/finite-base-change-marking-m1.md)
+    records the same algebraic finite-extension construction. The
+    specified divisor \(aR+a\kappa D\) is adapted using AET23
+    Theorem 3.14 and Claim 3.15, with any further base change
+    included in \(m\). HT Theorem 35 supplies same-trait Kulikov
+    existence for an algebraic K3 generic fibre with full
+    unipotent monodromy; its proof uses auxiliary base changes
+    and does not give regular actions or adaptation of the
+    prescribed divisor. The stronger same-base adapted completion
+    is an additional precise question, not a proved consequence.
+
+25. [work/unramified-product-regularization.md](work/unramified-product-regularization.md)
+    starts with that actual algebraic family. Closing its finite
+    action graph and applying functorial desingularization gives
+    a regular proper flat model with both regular actions, without
+    another base change. The root closure is Cartier there;
+    its ordinary fibre is a pure complete-intersection curve of
+    arithmetic genus zero and lies in the covering fixed scheme.
+    This regular graph model need not be Kulikov, adapted or the
+    stable model. The required comparison of its root with the
+    stable image remains part of the original target.
+
+26. [work/unramified-ae-coordinate-log-stable.md](work/unramified-ae-coordinate-log-stable.md)
+    distinguishes the exact analytic chart normalization from the
+    algebraic completion with logarithm \(mN\). Properness of the
+    fixed-weight, two-labelled ABIP stable-pair stack completes
+    the prescribed pair after finite extension. Its proper
+    diagonal, followed by uniqueness, extends both generic
+    involutions and proves their relations. A high Cartier
+    Veronese of the stable plurilog line bundle satisfies relative
+    Serre vanishing and base change, yielding the total-to-central
+    section-algebra comparison on this actual stable family.
+
+27. [work/fixed-root-compatibility.md](work/fixed-root-compatibility.md)
+    removes the invalid inference from generic \(A\)-invariance
+    to regularity on an arbitrary \(A\)-section model. Vertical
+    discrepancies can obstruct preservation of its integral
+    algebra; torsion-freeness proves uniqueness only. Regularity
+    on the marked stable model instead follows from the proper
+    diagonal. The flat root closure has stable log degree
+    \(2b\epsilon(1-\kappa)>0\), so its centrally fixed effective
+    one-cycle is nonzero. Equality of its ordinary fibre with
+    the pure marked divisor, vanishing of embedded torsion,
+    genus zero on the required final model, and separate
+    \(\mathbb Q\)-Cartier extensions of \(R,H\) still require
+    the exact model comparison.
+
+28. [work/cusp245_exact_arc.md](work/cusp245_exact_arc.md) retains
+    an alternate arithmetic certificate \(N_{\rm alt}\) and
+    the orbit of norm \(4+16\operatorname{Im}\tau\). Its positive
+    \(q\)-loop has logarithm \(-N_{\rm alt}\). Using it for the
+    prescribed original vector would require a full marked
+    isometry fixing the root, polarization and both labels and
+    sending \((\eta,\lambda)\) to \((\delta_N,w_N)\); the required
+    conjugacy would be \(gNg^{-1}=-N_{\rm alt}\). Equal cusp
+    labels alone do not supply this isometry.
+
+The original problem is not declared complete by these corrections.
+The effective genus-zero root on the required final model, regularity
+of the prescribed equivariant contraction, the full central branch
+formula including any additional \(F_0/2\), the actual conductor and
+different, and the total-to-central comparison on each model used
+in that construction remain the original obligations. No general
+divisor or stronger hypothesis replaces the specified marked pair.

@@ -26,7 +26,7 @@ and if $E^2 = -4$ then $E$ is an irreducible component of $C$ [@DK25, Lem. 9.1.2
 
 Adjunction on the smooth rational curve $E$ gives $E^2 = -2 - E\cdot K_S$.
 Since $C\sim -2K_S$, this is $E^2 = -2 + \tfrac12\,E\cdot C$.
-If $E$ is not a component of $C$, then $E\cdot C\geq 0$, and $E\cdot C = -2E\cdot K_S$ is even (@def:even-bilinear-form).
+If $E$ is not a component of $C$, then $E\cdot C\geq 0$, and $E\cdot C = -2E\cdot K_S$ is [even]{.other-sense}.
 The values $E\cdot C = 0$ and $E\cdot C = 2$ give $E^2 = -2$ and $E^2 = -1$, and $E\cdot C\geq 4$ gives $E^2\geq 0$, which is excluded.
 If $E$ is a component of $C$, then $E$ is a boundary component (@def:coble-boundary-component) and $E^2 = -4$ by @lem:coble-boundary-self-intersection.
 :::
@@ -468,7 +468,7 @@ A Coble surface is of *elliptic type* if it is of Halphen type or of Jacobian ty
 A Coble surface (@def:coble-surface) of elliptic type (@def:coble-elliptic-rational-type) admits a birational morphism onto a surface $Y$ such that $\abs{-K_Y}$ has exactly one member and a general member of the mobile part of $\abs{-2K_Y}$ is a smooth elliptic curve.
 It is obtained in one of two ways:
 
-- **Halphen type**: as a blowup of singular points, and their infinitely near points, of a non-multiple fibre of a minimal (@def:minimal-resolution) rational elliptic surface (@def:halphen-surface-index) with one multiple fibre (@def:multiple-fibre), of multiplicity $2$;
+- **Halphen type**: as a blowup of singular points, and their infinitely near points, of a non-multiple fibre of a relatively minimal (@def:relatively-minimal-fibration) rational elliptic surface (@def:halphen-surface-index) with one multiple fibre (@def:multiple-fibre), of multiplicity $2$;
 
 - **Jacobian type**: as a blowdown of some disjoint sections, and possibly of components of one fibre, of a non-minimal rational elliptic surface with a section.
 
@@ -479,7 +479,7 @@ A Coble surface of elliptic type admits a birational morphism onto $\PP^2$ [@DZ9
 
 Let $X$ be a Coble surface (@def:coble-surface) with $M^2 = 0$, for $M$ as in @def:coble-elliptic-rational-type.
 
-- If $X$ is of Halphen type, obtained from a minimal (@def:minimal-resolution) Halphen surface $Y_m$ of index (@def:index) (@def:halphen-surface-index) $2$ by one blowup of a singular point on its non-multiple fibre $F$, then $X$ is of K3 type if and only if $F$ has type $I_n$, $\II$, $\III$ or $\IV$.
+- If $X$ is of Halphen type, obtained from a relatively minimal (@def:relatively-minimal-fibration) Halphen surface $Y_m$ of index $2$ (@def:halphen-surface-index) by one blowup of a singular point on its non-multiple fibre $F$, then $X$ is of K3 type if and only if $F$ has type $I_n$, $\II$, $\III$ or $\IV$.
 
 - If $X$ is of Jacobian type, obtained from a minimal Jacobian rational elliptic surface (@def:halphen-surface-index) by blowing up a singular point of one fibre $F$ and at least one singular point, with its infinitely near points, of another fibre $F_1$, then $X$ is of K3 type if and only if each of $F$ and $F_1$ has type $I_n$, $\II$, $\III$ or $\IV$.
 
@@ -501,7 +501,7 @@ For a Coble surface (@def:coble-surface) $X$ the following are equivalent:
 
 ::: {.definition #def:rational-log-enriques title="Rational log Enriques surface of exact global index two" defines="rational log Enriques surface of exact global index $2$"}
 
-A *rational log Enriques surface of exact global index (@def:index) $2$* is a normal projective rational surface $\bar X$ with at worst quotient singularities for which
+A *rational log Enriques surface of exact global index $2$* is a normal projective rational surface $\bar X$ with at worst quotient singularities for which
 $$
 \omega_{\bar X}^{[2]}\cong\OO_{\bar X},
 \qquad \omega_{\bar X}\not\cong\OO_{\bar X}.
@@ -607,14 +607,14 @@ The scalar $\mu_4$ chart has invariants $\CC[u^4,u^3v,u^2v^2,uv^3,v^4]$, the con
 
 ::: {.proposition #prop:coble-degree-two-branch-geometry title="The branch geometry of a degree 2 polarization"}
 
-Let $S$ be a Coble surface (@def:coble-surface) with no $(-2)$-curves, and let $h = [F_1 + F_2] \in \Pic(S)$ be a polarization (@def:polarization-functors) of degree (@def:graded-object) (@def:numerical-polarization) $2$.
+Let $S$ be a Coble surface (@def:coble-surface) with no $(-2)$-curves, and let $h = [F_1 + F_2] \in \Pic(S)$ be a degree-two numerical quasi-polarization (@def:coble-polarization-classes).
 Then $\abs{2h}$ defines a morphism $\phi_h\colon S \to \PP^4$ whose image $\mathsf{D}$ is a $4$-nodal quartic del Pezzo surface (@def:degree-of-del-pezzo-surface).
 Let $\sigma$ be its deck transformation, and let $C \in \abs{-2K_S}$ be the anti-bicanonical curve.
 
 1. $\Fix(\sigma)$ is the union of a smooth curve $\bar W$ of genus $4$ and three isolated points.
 2. $\phi_h(C) = \theset{q}$ is a singular point of $\mathsf{D}$, and the other three singular points of $\mathsf{D}$ are the images of the isolated fixed points.
 3. $\bar W$ meets $C$ in two points.
-4. $W \definedas \phi_h(\bar W)$ has $p_a(W) = 5$ and a double point at $q$, and it is the complete (@def:complete) intersection of a net of quadrics.
+4. $W \definedas \phi_h(\bar W)$ has $p_a(W) = 5$ and a double point at $q$, and it is the complete intersection (@def:complete-intersection-variety) of a net of quadrics.
 
 So a Coble surface is obtained as a degeneration of an Enriques surface (@def:enriques-surface) when the branch curve $W$ of $\phi_h$ passes through a singular point of $\mathsf{D}$ [@DK13, §8].
 :::

@@ -2,10 +2,13 @@
 
 ## Scope and conclusion
 
-This note treats exactly `qst:coble-global-dlt-realization` at fixed revision
-`82660b1eafa1416543349291b2be089df496e4e6`. It does **not** review the fixed
-global marking, regular actions, effective root, or the value `A.alpha=2`, and
-it does not claim an adapted model at cusp 245.
+This note treats the hypotheses of
+`qst:coble-global-dlt-realization` at the recorded revision
+`82660b1eafa1416543349291b2be089df496e4e6`.
+It assumes the actual adapted Kulikov family in that question.
+Neither an analytic period arc nor the existence of a stable
+completion constructs that model. The Type III proof below
+allows several irreducible double curves between two components.
 
 Let the Kulikov family and the notation be those of that question. Thus
 $\iota=\iota_{\mathrm{Co}}$ negates a relative canonical generator, every fixed
@@ -51,34 +54,101 @@ particular,
 $$\mathcal E_\eta\neq\varnothing
   \quad\Longrightarrow\quad \mathcal E_0\neq\varnothing. \tag{2}$$
 
-I also use the elementary **swapped-branch fixed-point observation**. At a
-fixed point $p$ the tangent action is diagonalizable. Since $p$ lies in a
-divisorial, not isolated, fixed locus, its eigenvalues on the smooth threefold
-are $(1,1,-1)$. If the involution exchanges two local central branches, choose
-equivariant regular parameters so that those branches are $x=0$ and $y=0$ and
-$t=xy$. The swap has one positive and one negative eigenvalue, so the remaining
-coordinate is invariant. The fixed surface is locally $x=y$, and its
-intersection with the central fibre is the double stratum $x=y=0$. That entire
-local double stratum is therefore fixed. By irreducibility of a compact double
-curve $D$, one such fixed point on $D$ gives
-$D\subset\mathcal E\subseteq\mathcal P$, contrary to the hypothesis that
-$\mathcal P$ contains no central stratum. So no point of a double curve whose
-two branches are exchanged can be fixed.
+I also use the **swapped-branch fixed-point observation**. Let
+\(D\) be a smooth irreducible double curve preserved by the
+involution, with its two incident central components exchanged.
+At a fixed point \(p\in D\), the smooth divisorial fixed locus
+gives tangent eigenvalues \((1,1,-1)\) on the threefold. The
+two exchanged normal directions to \(D\) contribute eigenvalues
+\((1,-1)\). Hence the derivative on \(T_pD\) is \(+1\).
+A finite-order automorphism of a smooth curve is locally
+linearizable: averaging a local coordinate over its finite
+group with the derivative character gives an equivariant
+coordinate. Thus its restriction to \(D\) is the identity
+near \(p\), and consequently on all of \(D\).
+It follows that
+\[
+ D\subset\mathcal E\subseteq\mathcal P,
+\]
+contrary to the hypothesis that \(\mathcal P\) contains no
+central stratum. This argument includes fixed triple points;
+it does not require a two-branch equation \(t=xy\) at \(p\).
 
-## 2. Proof that failure of (A) forces $\mathcal E=\varnothing$
+## 2. Proof that failure of (A) forces \(\mathcal E=\varnothing\)
 
 ### Type I and Type III
 
 Type I has only one central component, so (A) is immediate.
 
-Suppose that (A) fails in Type III. There are distinct components $X_i$ and
-$X_j=\iota(X_i)$ meeting along an irreducible double curve $D$. Every Type III
-double curve is rational. The involution preserves $D$ setwise, and every
-automorphism of order at most two of $\mathbb P^1$ has a fixed point (already
-apparent from $z\mapsto z$ and $z\mapsto az+b$ in affine coordinates, with the
-point at infinity handled separately). At that fixed point the two central
-branches are exchanged. The swapped-branch observation then gives
-$D\subset\mathcal P$, a contradiction. Therefore (A) always holds in Type III.
+For Type III, assume \(\mathcal E_\eta\ne\varnothing\) and
+prove (A). Let \(\Gamma\) be the dual cell complex, with one
+edge for each irreducible double curve, including multiple
+edges between two vertices when they occur. The Type III
+classification gives \(|\Gamma|\simeq S^2\), rational
+components, and rational double curves; see AET23,
+Section 2A, following Definition 2.2. No connectedness of
+pairwise intersections is imposed.
+
+1. The SNC Čech resolution is
+   \[
+    0\longrightarrow\mathcal O_{X_0}
+     \longrightarrow\bigoplus_i\mathcal O_{X_i}
+     \longrightarrow\bigoplus_\alpha\mathcal O_{D_\alpha}
+     \longrightarrow\bigoplus_\beta\mathcal O_{p_\beta}
+     \longrightarrow0.
+   \]
+   Here \(D_\alpha\) runs over all irreducible double curves
+   and \(p_\beta\) over all triple points. The differentials
+   have the usual incidence signs, so the resolution is
+   equivariant. Every positive cohomology group of the
+   rational strata vanishes. Its hypercohomology therefore
+   identifies, equivariantly,
+   \[
+      H^2(X_0,\mathcal O_{X_0})
+          \simeq H^2(|\Gamma|,\mathbb C).
+   \]
+2. Since \(X_0\) is a principal Cartier fibre in the smooth
+   total space, adjunction gives the equivariant base-change
+   identification
+   \(\omega_{X_0}\simeq
+     \omega_{\mathcal X/C}|_{X_0}\).
+   The relative canonical generator restricts to a generator
+   of \(\omega_{X_0}\) and is negated by the involution.
+   The connected proper reduced fibre has
+   \(H^0(\mathcal O_{X_0})=\mathbb C\), so
+   \(H^0(\omega_{X_0})\) is one-dimensional with eigenvalue
+   \(-1\). Equivariant Serre duality on this proper
+   Gorenstein surface gives eigenvalue \(-1\) on
+   \(H^2(\mathcal O_{X_0})\). Thus the induced involution of
+   the sphere reverses orientation.
+3. Properness and (2) provide a fixed point of \(X_0\).
+   Its containing open stratum is preserved, so the
+   corresponding cell has a fixed barycenter in
+   \(|\Gamma|\). An orientation-reversing involution of
+   \(S^2\) with a fixed point is topologically conjugate to
+   reflection [@CK94, arXiv:math/0303256v1,
+   Theorem 4.1 and its proof, pp. 6--7].
+   Its fixed set is therefore a separating simple closed
+   curve, and the two complementary disks are exchanged.
+4. If an edge joins distinct vertices \(v\) and
+   \(\iota(v)\), its endpoints lie in those opposite
+   disks. The edge must meet the fixed circle in its
+   interior. The edge and its image therefore share an
+   interior point; distinct open cells are disjoint, so
+   this edge is itself preserved. The corresponding
+   double curve \(D_\alpha\simeq\mathbb P^1\) is
+   preserved with its incident components exchanged.
+   An involution of \(\mathbb P^1\) has a fixed point:
+   it is represented by a complex \(2\)-by-\(2\) matrix,
+   which has an eigenline. The swapped-branch observation
+   then contradicts adaptedness.
+
+Thus no two distinct exchanged components meet, proving (A).
+This proof uses the nonempty fixed locus; it makes no assertion
+that an empty-fixed-locus Type III action satisfies (A).
+Its contrapositive is the required Type III implication
+\(\neg(\mathrm A)\Rightarrow\mathcal E_\eta=\varnothing\).
+By (1), this also gives \(\mathcal E=\varnothing\).
 
 ### Type II
 
@@ -109,6 +179,10 @@ non-symplectic involution is fixed-point free, so the generic K3 surface is an
 étale double cover of its Enriques quotient. This completes the dichotomy.
 
 ### Consequence for a fixed root
+
+The corresponding live book statement is
+`prop:coble-global-dlt-fixed-root`; the former question identifier
+in the opening paragraph refers to its recorded earlier revision.
 
 A prescribed effective pointwise-fixed root makes $\mathcal E_\eta$ nonempty.
 The preceding argument therefore proves (A) without any extra combinatorial
@@ -188,7 +262,8 @@ and does not contradict slc or relative log positivity.
 
 ## 4. Independent combinatorial check and a hand check
 
-The only nontrivial combinatorial formula used in the proof is (3). The small
+The retained calculation below checks the Type II parity formula (3).
+The Type III sphere argument is proved separately in Section 2. The small
 script `interval_check.py` independently enumerates the two interval
 automorphisms, checks adjacency of exchanged vertices, the parity of $n$, and
 the absence of preserved vertices whenever an exchanged pair meets. Run and
@@ -217,7 +292,7 @@ combinatorial pattern. In the Enriques case the fixed divisor is empty, so
 there is no contradiction, and the published proper model realizes exactly
 this pattern.
 
-## Exact acceptance scope
+## Mathematical scope
 
 For the literal question as printed, the counterexample is complete and asks
 for the additional clause $\mathcal E\neq\varnothing$ (or condition (A), or
@@ -226,5 +301,6 @@ that additional nonemptiness is already geometrically motivated; under the
 same original Kulikov/divisor hypotheses, the positive theorem above supplies
 (A) and hence global dlt. This note supplies no cusp-245 smoothing, no adapted
 or stable model, no quarter-cover discrepancy calculation, and no conductor or
-branch-point coordinates. Those remain independent obligations on the other
-research directions.
+branch-point coordinates. They remain requirements of the original cusp-245 and full #669
+problems. The recorded arithmetic scripts were not rerun during this
+source correction.

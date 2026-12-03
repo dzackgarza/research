@@ -15,11 +15,14 @@ smoothing/comparison with the direct one-node Coble family and its relative
 fixed curve**, required by `prob:cusp2-equivariant-contraction` and by
 requirement (1) of the present task.  Its valid central $A_1$ and
 $\frac14(1,1)$ calculations remain calculations on an abstract countermodel.
-They do not become calculations on the accepted section-ring degeneration.
+They do not identify the central fibre of the actual marked stable degeneration.
 
-I take the accepted global marking, its two regular generic involutions, the
-pointwise-fixed effective $(-2)$-curve on every punctured fibre, and regularity
-on the section-ring model as fixed inputs.  I do not re-examine or revise them.
+The comparison input is the actual algebraic punctured family of
+`../../669-marked-cusp245-arc/work/corrected-cusp245-marking.md`:
+it has two regular generic involutions and a pointwise-fixed effective
+$(-2)$-curve, with a full marking of a reference fibre. The argument below
+uses only those generic facts. It requires neither an unramified completion
+nor regularity on an arbitrary $A$-section model.
 
 ## 1. Equations and complete fixed-locus calculation
 

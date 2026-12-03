@@ -323,7 +323,9 @@ Root orbits whose reflections belong to $G_v$ are the chamber-stabilizer orbits 
 ::: {.problem #prob:coxeter-completeness title="Cusp subdiagrams and arithmetic group actions"}
 For the degree-two cover-tuple group $\Gamma^{\mathrm{lab}}_{\Co,2}$, @thm:one-cusp-lattice gives the cusp lattice, @thm:coble-four-arithmetic-cusp-groups gives the stabilizer images and chamber groups, and @prop:coble-recorded-facets-are-arithmetic-chambers identifies their complete simple systems.
 
-What are all maximal parabolic and elliptic subdiagrams modulo each full arithmetic cusp group? For a different polarized Coble moduli functor, what is its cusp stabilizer image, and how does its action compare with these four actions?
+What are all maximal parabolic and elliptic subdiagrams modulo each full arithmetic cusp group?
+
+For every zero-cusp of each other polarized Coble moduli functor, determine its arithmetic cusp lattice and stabilizer image. Compute the simple roots by Vinberg's algorithm or a two-sided root-link theorem, prove that they bound a fundamental chamber, and determine the chamber automorphism group and the reflection index. Enumerate all maximal parabolic and elliptic subdiagrams modulo the full cusp group. How do these lattices, groups, chambers and subdiagram orbits compare with those of $\Gamma^{\mathrm{lab}}_{\Co,2}$?
 :::
 
 The reflections of $T_\Co$ that lie in $\widetilde\Orth^+(T_\Co)$ are given by @prop:gamma-co-reflective-set, and the index in $\widetilde\Orth^+(T_\Co)$ of the group they generate is @qst:gamma-co-generators.

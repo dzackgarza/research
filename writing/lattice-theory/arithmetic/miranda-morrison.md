@@ -24,7 +24,7 @@ $$
 \sigma_{\mathbb A_f}\colon\Orth(V_{\mathbb A_f})
 \longrightarrow\Gamma_{\mathbb A_f}.
 $$
-Write $\Gamma_\bQ\hookrightarrow\Gamma_{\mathbb A_f}$ for the diagonal (@def:polarization-functors) image of
+Write $\Gamma_\bQ\hookrightarrow\Gamma_{\mathbb A_f}$ for the diagonal image of
 $\Gamma_\bQ:=\theset{\pm1}\times\bQ^\times/(\bQ^\times)^2$.
 :::
 

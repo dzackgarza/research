@@ -61,12 +61,12 @@ The cusp with $p_*(\delta)=1$ is the one the unigonal locus meets (@lem:unigonal
 
 ::: {.lemma #lem:f2-argument-does-not-transfer title="The $F_2$ determination does not transfer to the cusps with $p_*>1$ and $k=1$"}
 
-Let $\eta$ be a $0$-cusp of $F_{2N^2}$ with $N\ge2$ whose class $\{\pm q\}$ is a unit modulo $N$, so that $p_*(\delta)>1$ and $k=d/p_*^2=1$ (@lem:cusp-census). Then: (1) the boundary lattice of $\eta$ is $\langle-2\rangle\oplus U\oplus E_8(-1)^{\oplus2}$, the lattice of the $F_2$ cusp, and its Coxeter fan is the printed fan of twenty-four $(-2)$-roots [@AET23, Def. 4.1 and Fig. 1, printed pp. 21--22]; and (2) the unigonal locus meets only the $0$-cusp with $p_*=1$ (@lem:unigonal-locus-cusp-support), so [@AE23, Thm. 10.16, printed p. 38], whose assertion is a restriction to $\langle-2d\rangle^\perp$ on the unigonal locus, yields nothing at $\eta$. Consequently the argument of @lem:f2-cusp-is-the-refinement-case **does not transfer**: no analogue of the nine-cone fan is recorded on the unigonal hyperplane of $\bar T$ at such a cusp, and no cone (@def:closed-cone) of $\mcf_{R_{\rcop},\eta}$ is recorded there in the sources (@def:globular-boundary) read.
+Let $\eta$ be a $0$-cusp of $F_{2N^2}$ with $N\ge2$ whose class $\{\pm q\}$ is a unit modulo $N$, so that $p_*(\delta)>1$ and $k=d/p_*^2=1$ (@lem:cusp-census). Its boundary lattice is $\langle-2\rangle\oplus U\oplus E_8(-1)^{\oplus2}$, with the twenty-four-root Coxeter fan of the $F_2$ cusp [@AET23, Definition 4.1 and Figure 1, pp. 21--22]. The closure of the unigonal locus is disjoint from $\eta$ (@lem:unigonal-locus-cusp-support). The nine-cone restriction in @lem:f2-cusp-is-the-refinement-case is obtained from that locus at the cusp with $p_*=1$ [@AE23, Theorem 10.16, p. 38]; the semifan at $\eta$ is among those to be determined in @qst:recognizable-semifan.
 :::
 
 ::: {.proof}
 
-Assertion (1) is @lem:cusp-lattice-p-greater-one at $k=1$ together with @lem:k-one-two-sharp's identification of the cusp family. For (2), [@AE23, Thm. 10.16, printed p. 38] restricts $\mcf_{R_{\rcop}}$ to $\langle-2d\rangle^\perp$ and identifies it with the fan of [@ABE22, §4C, printed p. 14]; its proof uses the unigonal locus, a family of elliptic K3 surfaces with $L=s+(d+1)f$, and @lem:unigonal-locus-cusp-support records from the same proof that this locus meets only the $p_*=1$ cusp. At $\eta$ the two lattices agree but the restricting family is absent, so the theorem's hypothesis does not hold there and its conclusion is unavailable — the coincidence of boundary lattices transfers nothing by itself.
+The lattice is @lem:cusp-lattice-p-greater-one at $k=1$. By @lem:unigonal-locus-cusp-support, a degeneration of an elliptic K3 surface with $L=s+(d+1)f$ has $p_*(\delta)=1$. Since $\eta$ has $p_*(\delta)>1$, it is outside the cusp locus of this restricting family.
 :::
 
 ::: {.lemma #lem:f2-cusp-is-the-refinement-case title="The unigonal trace of the rational-curve semifan strictly refines its Coxeter chamber"}
@@ -237,7 +237,7 @@ Let $N=U\oplus E_8(-1)^{\oplus2}\oplus A_1(-1)$ be the boundary lattice of the $
 
 1. the faces of the fundamental chamber (@not:reflective-fundamental-polytope) $\mathcal K$ correspond, order-reversing, to the elliptic and maximal parabolic subdiagrams (@def:parabolic-subdiagram) $G\subseteq\Gamma$, by $F\mapsto\{i: F\subset r_i^\perp\}$ and $G\mapsto\bigcap_{i\in G}r_i^\perp$, the chamber itself corresponding to $G=\emptyset$;
 2. the Type III cones meeting the interior of the positive cone and of dimension $d>0$ correspond to the elliptic subdiagrams (@def:elliptic-subdiagram) of rank $r=19-d$, which are the disjoint unions of Dynkin diagrams $G_i$ of ADE type with $\sum_i|G_i|=r$;
-3. the Type II rays $\RR_{\ge0}v$ with $v^2=0$ correspond to the maximal parabolic subdiagrams, the disjoint unions of affine Dynkin diagrams $\widehat G_i$ with $\sum_i|G_i|=17$;
+3. the Type II rays $\RR_{\ge0}v$ with $v^2=0$ correspond to the maximal parabolic subdiagrams, the disjoint unions of affine Dynkin diagrams $\widehat G_i$ with $\sum_i(|\widehat G_i|-1)=17$;
 4. modulo $W(N)$ the cones are in bijection with the faces of $\mathcal K$, and modulo $O^+(N)=S_3\ltimes W(N)$ with the elliptic and maximal parabolic subdiagrams modulo $S_3$; the maximal parabolic (@def:parabolic-subdiagram) ones number $4$ modulo $S_3$, "illustrated on the right in Fig. 1".
 :::
 
@@ -250,7 +250,32 @@ By @lem:rcop-refinement-criterion, the semifan of $R_{\rcop}$ does not coarsen t
 
 ::: {.remark #rmk:cone-inventory title="Cone counts and diagram-automorphism orbits"}
 
-For the elliptic K3 Coxeter fan, the quotient by $W$ has $19$ facets and $82$ rays; the quotient by $\Gamma$ has $10$ facets and $46$ rays [@ABE22, Cor. 4.3, §4A, p. 13]. The computed chamber has $19$ walls. Its maximal parabolic subdiagrams with one affine component form $10$ orbits under $\Aut G$. This last number counts diagram-automorphism orbits of that specified family, rather than rays modulo $W$ or $\Gamma$ (`computations/reports/coble_679-elliptic-cone-inventory-run.txt`).
+For the elliptic K3 Coxeter fan, the quotient by $W$ has $19$ facets and $82$ rays; the quotient by $\Gamma$ has $10$ facets and $46$ rays [@ABE22, Corollary 4.3, §4A, p. 13].
+
+Let $G$ be the nineteen-vertex diagram of [@ABE22, Figure 1], with vertex set $V=\{1,\ldots,19\}$, and let $H_S$ be the Schläfli matrix of the induced subdiagram on $S\subseteq V$. Consider the family
+$$
+\mathcal P_1=
+\max_{\subseteq}\{S\subseteq V:H_S\text{ is positive semidefinite and }
+\dim\ker H_S=1\}.
+$$
+The ten $\Aut G$-orbits in $\mathcal P_1$ have representatives
+$$
+\{1,\ldots,9\}\cup\bigl(\{11,\ldots,19\}\setminus\{j\}\bigr)
+\quad(11\le j\le19),
+\qquad
+V\setminus\{2,18\}.
+$$
+This is the family counted by the nullity-one predicate in the recorded calculation.[^nullity-one-orbits]
+
+Indeed, the maximal affine unions in $G$ are
+$\widetilde E_8\sqcup\widetilde E_8$ on
+$\{1,\ldots,9\}\cup\{11,\ldots,19\}$ and
+$\widetilde D_{16}$ on $V\setminus\{2,18\}$ [@ABE22, §4A, Figure 1].
+The first has Schläfli nullity two. Its maximal subdiagrams of nullity one are obtained by deleting one vertex from exactly one of its two affine components: every proper principal submatrix of the connected affine $E_8$ diagram is positive definite. The second has nullity one already. Every positive semidefinite induced subdiagram with a nonzero radical is contained in the full diagram of walls through the corresponding ideal vertex, so these two maximal affine unions exhaust the possibilities. The only nontrivial automorphism of $G$ exchanges its ends; it pairs the nine deletions on the left with the nine on the right and fixes the $\widetilde D_{16}$ diagram. This gives ten orbits.
+
+The nine representatives of the first kind all define the same Type II ray: vanishing of the nine left wall coordinates forces vanishing of all nine right wall coordinates by the positive-coefficient relation of [@ABE22, Lemma 4.2]. The $\widetilde D_{16}$ representative defines the other Type II ray. Thus the map from these ten subdiagram orbits to Type II rays has fibres of sizes $9$ and $1$; the $82$ and $46$ ray counts also include Type III rays.
+
+[^nullity-one-orbits]: `computations/reports/coble_679-elliptic-cone-inventory.py` calls `maximal_parabolic_subdiagram_orbits()`; its predicate is positive semidefiniteness with nullity exactly one, followed by maximality for vertex inclusion and quotient by diagram automorphisms. The ten-orbit output is in `computations/reports/coble_679-elliptic-cone-inventory-run.txt`.
 :::
 
 ::: {.corollary #cor:semifan-computed-cases title="Published ramification coarsenings and their actual divisors"}
@@ -316,7 +341,7 @@ Let $\eta$ be a $0$-cusp of $F_{2d}$ with $p_*(\delta_\eta)=p>1$. Write $d=N^2d_
 $$\delta=a g+p e_1+p d_0q^2f_1$$
 is a primitive isotropic representative of $\eta$, and
 $$\delta^\perp/\delta\cong\langle-2d/p_*^2\rangle\oplus U\oplus E_8(-1)^{\oplus2}=\langle-2k\rangle\oplus U\oplus E_8(-1)^{\oplus2},$$
-of rank $19$ and discriminant $2k$. At $k=1$ this is the boundary lattice of the $F_2$ cusp, whose Coxeter semifan (@def:coxeter-semifan) is the one printed there [@AET23, Def. 4.1 and Fig. 1, printed pp. 21--22]; for $k\ge2$ it is the boundary lattice of the unigonal cusp of $F_{2k}$, whose Coxeter diagram (@def:coxeter-diagram) is not printed in the sources (@def:globular-boundary) read here. The formula printed in [@AE23, §10C, printed p. 38] gives $\langle-2d/p_*(\delta)\rangle=\langle-2pk\rangle$ here, of discriminant $2pk$, so at $p_*>1$ the printed first summand is not the one these cusps have; at $p_*=1$ the two readings agree.
+of rank $19$ and discriminant $2k$. This is the boundary lattice of the unigonal cusp of $F_{2k}$; at $k=1$ its Coxeter semifan is the twenty-four-root fan [@AET23, Definition 4.1 and Figure 1, pp. 21--22]. The denominator $p_*(\delta)$ in the first summand displayed in [@AE23, §10C, p. 38] must be squared: the quotient has discriminant $2d/p_*^2=2k$, whereas the displayed $\langle-2d/p_*(\delta)\rangle$ would give $2pk$.
 :::
 
 ::: {.proof}
@@ -363,7 +388,7 @@ $h=\gcd(q,N)$ divides $N$, so $p=N/h=1$ exactly when $h=N$, that is when $N$ div
 
 ::: {.lemma #lem:k-one-two-sharp title="The exceptional cusp parameters $k=1,2$"}
 
-Let $\eta$ be a $0$-cusp of $F_{2d}$ with $p_*(\delta)=p>1$ and $k=d/p^2\in\{1,2\}$, so that $d=N^2$ or $d=2N^2$ with $N\ge2$ and the class $\{\pm q\}$ of $\eta$ is a unit modulo $N$ (@lem:cusp-census), and let $z$ generate the $\langle-2k\rangle$ summand of $\bar T$ as in @lem:generalized-unigonal-hyperplane. Then $z^2=-2$ at $k=1$ and $z^2=-4$ at $k=2$, so $z^\perp$ **is** the mirror (@not:hyperbolic-polytope-setting) of a vector of $\bar T$ of square $-2$, respectively $-4$: the wall (@not:coxeter-polytope-faces) criterion @lem:wall-criterion does not refute (W) at $\eta$, and the generalized-unigonal constraint @lem:generalized-unigonal-constraint is silent there. At $k=1$ the boundary lattice is the lattice of the $F_2$ cusp, whose Coxeter fan is the printed one of twenty-four $(-2)$-roots [@AET23, Def. 4.1 and Fig. 1, printed pp. 21--22], so at those cusps (W) is a well-posed question about a printed fan; no printed source (@def:globular-boundary) records a cone (@def:closed-cone) of $\mcf_{R_{\rcop},\eta}$ at them, so it is not decided.
+Let $\eta$ be a $0$-cusp of $F_{2d}$ with $p_*(\delta)=p>1$ and $k=d/p^2\in\{1,2\}$, so that $d=N^2$ or $d=2N^2$ with $N\ge2$ and the class $\{\pm q\}$ of $\eta$ is a unit modulo $N$ (@lem:cusp-census). For the generator $z$ of the $\langle-2k\rangle$ summand in @lem:generalized-unigonal-hyperplane, one has $z^2=-2$ at $k=1$ and $z^2=-4$ at $k=2$. Thus $z^\perp$ satisfies the square condition in @lem:wall-criterion. At $k=1$ the comparison Coxeter fan is the twenty-four-root fan of the $F_2$ cusp [@AET23, Definition 4.1 and Figure 1, pp. 21--22]. Whether $\mcf_{R_{\rcop},\eta}$ coarsens this fan is the $k=1$, $p>1$ case of @qst:recognizable-semifan.
 :::
 
 ::: {.proof}

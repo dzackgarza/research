@@ -257,17 +257,14 @@ sum vanish.
 ::: {#fig-ias-v3-st-2 .figure}
 \input{tikz/fig_ias_v3_sterk_2.tex}
 
-The horizontal assignment for $(18,0,0)_1$ has ten labels. In the archival
-construction an additional vector $w$ from the Heegner move closes the
-polygon; its admissible choices require a separate check.
+The horizontal assignment for $(18,0,0)_1$ has ten labels and includes
+the additional vector $w$ from the Heegner move used to close the polygon.
 :::
 
 ::: {#fig-ias-v3-st-3 .figure}
 \input{tikz/fig_ias_v3_sterk_3.tex}
 
-The diagonal assignment for $(18,2,0)_1$ has twelve labels. Its closure
-conditions and the dimension of the resulting family remain to be
-determined.
+The diagonal assignment for $(18,2,0)_1$ has twelve labels.
 :::
 
 ::: {#fig-ias-v3-st-4 .figure}
@@ -276,18 +273,17 @@ determined.
 The horizontal assignment for $(18,2,0)_1$ has eleven orbits: nine on the
 outer cycle and two in the interior. Requiring the half-polygon's vector
 sum to lie on the symmetry axis imposes one linear condition, giving a
-ten-dimensional space of formal length assignments. The alternating
-edge weights and geometric realization still require verification.
+ten-dimensional space of formal length assignments. The drawing
+records alternating edge weights.
 :::
 
 ::: {#fig-ias-v3-st-5 .figure}
 \input{tikz/fig_ias_v3_sterk_5.tex}
 
-A candidate twelve-label assignment for cusp $5$. The archival drawing
-highlights the even-numbered outer vertices and labels the odd-numbered
-ones, while its proposed involution places the odd-numbered root vectors
-in the negative eigenspace. The diagram therefore does not yet establish
-the asserted eigenspace construction.
+A twelve-label assignment for cusp $5$. The drawing highlights the
+even-numbered outer vertices and labels the odd-numbered ones; the
+proposed lattice involution places the odd-numbered root vectors in
+the negative eigenspace.
 :::
 
 ::: {.question #qst:ias-sterk-symmetry-realization title="Realizing the symmetric IAS assignments"}
@@ -295,9 +291,20 @@ the asserted eigenspace construction.
 Research: [research#785](https://github.com/dzackgarza/research/issues/785).
 
 Which closure and integrality conditions turn these formal assignments
-into integral affine spheres with an Enriques involution? For cusp $5$,
-which marked vertices survive in the positive eigenspace of the ambient
-lattice involution?
+into integral affine spheres with an Enriques involution?
+
+For cusp $2$, which choices of the additional vector $w$ from the
+Heegner move close the polygon and satisfy the lattice conditions?
+For cusp $3$, what are the closure equations and the dimension of the
+resulting family? For cusp $4$, are the alternating edge weights
+compatible with polygon closure and the Enriques involution, and
+which of the ten-dimensional formal length assignments admit
+geometric realizations?
+
+For cusp $5$, which marked vertices survive in the positive eigenspace
+of the ambient lattice involution, and how do the highlighted
+even-numbered and labelled odd-numbered vertices correspond to that
+eigenspace?
 :::
 
 ::: {.question #qst:ias-model-correspondence title="Recovering equivariant Kulikov models"}
@@ -426,7 +433,7 @@ $$
 G_{e,\lambda,r}\longrightarrow
 \operatorname{Aut}_{\mathrm{IA}}(B,R_{\mathrm{IA}},\mathcal G_r),
 $$
-where $R_{\mathrm{IA}}$ is the full divisor of @def:integral-affine-divisor, including its component line bundles, and $\mathcal G_r$ is the embedded piecewise integral-linear graph realizing $r$. The automorphisms preserve the singularity charts and these decorations. Prove that this action induces the prescribed stabilizer action under the mirror and specialization comparisons; an arbitrary chosen finite group is not the required action. Determine its kernel and whether its image is finite.
+where $R_{\mathrm{IA}}$ is the full divisor of @def:integral-affine-divisor and $\mathcal G_r$ is the support of the local-system-valued cycle in @def:coble-integral-affine-tuple, with its integer vector coefficients. The action must preserve the component line bundles, singularity charts and cycle coefficients, and transport its quotient marking and selected full lift compatibly with the prescribed lattice action. At a collision, use the specified regularization and its cycle transport. Prove that the resulting action agrees with the full stabilizer action under the mirror and specialization comparisons. Determine its kernel and whether its image is finite.
 
 For every model in the stated Coble family, construct a unimodular triangulation invariant under this full action after the allowed integral dilation, finite base change and compatible refinements. Require $\mathcal G_r$ and the weighted divisor graph to be subcomplexes; retain the component line bundles and describe the action and triangulation at every singular vertex, including nonsimple singularities. Prove the hypotheses of the particular Kulikov/divisor-model realization theorem used in @qst:ias-model-correspondence.
 

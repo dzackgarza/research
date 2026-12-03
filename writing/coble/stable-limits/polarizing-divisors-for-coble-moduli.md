@@ -228,7 +228,7 @@ For the degree-two forgetful morphism, a choice in the $2$-fibre over $x$ is exa
 Let $g\colon\mathcal X\to B$ be a smooth proper family of K3 surfaces over a connected complex manifold, with an involution $\sigma_B$ of $\mathcal X$ over $B$, such that every fibre $(X_b,\sigma_b)$ is the K3 cover of a Coble surface as in @not:coble-polarizing-setting.
 Suppose that $\mathcal X$ has a line bundle that is big and nef on every fibre.
 Then the period map (@def:period-map) $p\colon B\to\bD(T_\Co)/\Orth(T_\Co)$ factors through $\bD(T_\Co)/\Gamma'$ for a subgroup $\Gamma'\iscontainedin\Orth(T_\Co)$ that contains the discriminant kernel (@def:mm-integral-spinor-data) and whose index (@def:index) is divisible by $17\cdot31=527$.
-If $p$ is a dominant generically finite algebraic map of integral varieties, its degree (@def:graded-object) is divisible by $527$. More generally the same conclusion holds when $p$ restricts to a finite surjective map over a nonempty Zariski open of the period quotient. In particular no such map is birational. For an arbitrary holomorphic parameter space the factorization still holds, but it does not by itself assign a global finite degree to the parameterization.
+If $p$ is a dominant generically finite algebraic map of integral varieties, its degree is divisible by $527$. More generally the same conclusion holds when $p$ restricts to a finite surjective map over a nonempty Zariski open of the period quotient. In particular no such map is birational. For an arbitrary holomorphic parameter space the factorization still holds, but it does not by itself assign a global finite degree to the parameterization.
 :::
 
 ::: {.proof}
@@ -298,7 +298,7 @@ Let $\lambda = e_0 = f^*H$, of square $2$, and write $\Gamma_P\definedas\Gamma_{
 $$
 [\Orth(T_\Co):\Gamma_P] = \frac{2^{21}\cdot3^5\cdot5^2\cdot7\cdot17\cdot31}{10!} = 2^{13}\cdot3\cdot17\cdot31 = 12\,951\,552 .
 $$
-2. Let $F_2 = \bD(e_0^{\perp})/\theset{\gamma\in\Orth(\lkt)\st\gamma(e_0)=e_0}$ be the moduli space of polarized K3 surfaces of degree (@def:graded-object) $2$ [@AE23, Thm. 2.11, arXiv v3 p. 6]. The map $\bD(T_\Co)/\Gamma_P\to F_2$ is finite onto a closed subset (@def:closed-subset) $Z_P$ and injective (@def:injective-map) on the Picard-general (@def:picard-general-coble) periods. The general point of $Z_P$ is the double plane branched along an irreducible rational sextic with ten nodes.
+2. Let $F_2 = \bD(e_0^{\perp})/\theset{\gamma\in\Orth(\lkt)\st\gamma(e_0)=e_0}$ be the moduli space of polarized K3 surfaces of degree $2$ [@AE23, Thm. 2.11, arXiv v3 p. 6]. The map $\bD(T_\Co)/\Gamma_P\to F_2$ is finite onto a closed subset (@def:closed-subset) $Z_P$ and injective (@def:injective-map) on the Picard-general (@def:picard-general-coble) periods. The general point of $Z_P$ is the double plane branched along an irreducible rational sextic with ten nodes.
 3. $\bD(T_\Co)/\Gamma_P$ has exactly five $0$-cusps. In the basis (@def:based-module) $[\tfrac12e_0],[\tfrac12f^*E_1],\dots,[\tfrac12f^*E_{10}]$ of $A_{S_\Co}$ they are the $S_{10}$-orbits of the nonzero isotropic classes (@def:descent-class) $\sum_ka_k[\,\cdot\,]$, $a_k\in\theset{0,1}$, namely those with $a_0=0$ and $4$ or $8$ further coordinates equal to $1$, and those with $a_0=1$ and $1$, $5$ or $9$ further coordinates equal to $1$; the orbits (@def:group-orbit) have $210$, $45$, $10$, $252$ and $10$ elements.
 :::
 
@@ -552,7 +552,6 @@ Consequently, with $\widetilde E=E+F=\pi_0^*\bar E$ and $P=A-\widetilde E$, one 
 $\bar E^2=\widetilde E^2=-\frac14,\qquad
 P\cdot\widetilde E=\frac14,\qquad P^2=A^2-\frac14,\qquad A\cdot\widetilde E=0.$
 These are intersection numbers on $\widetilde V$, equivalently the rational intersection numbers on $V_0$ computed by pullback.
-This fixes the normalized component and the special curve, but not a direct involution, a quotient involution, or section-ring base change over a trait. Existence of the assumed minimal resolution with the prescribed effective root curves is not asserted here.
 :::
 
 ::: {.proof}
@@ -583,14 +582,13 @@ E\cdot F=\frac74,\qquad F^2=-\frac74,\qquad
 $
 Orthogonality of $A$ gives all the remaining displayed intersection identities. Contracting $\bar E$ then contracts the entire $A_{15}$ chain and recovers the prescribed $c_1$ contraction. Because the chain is disjoint from the conductor, both contractions are isomorphisms near the conductor and preserve its marked gluing. The calculation in `computations/reports/coble_650-cusp2-two-a7.py` gives the same solution.
 
-The separate cusp-$245$ Type II component at the null point is not supplied by this primed $A_{15}$ Type III model. Any coarse-closure fibre comparison still needs the actual traits, regular direct action and its quotients, the conductor pushout, and traitwise base change of section rings. The whole $A_7$ chain's zero numerical degree does not supply that input.
 :::
 
 
 ::: {.remark #rmk:cusp2-two-a7-action-obstruction title="The root action does not preserve the two-$A_7$ contraction"}
 Even under the common-resolution and effective-root hypotheses of @prop:cusp2-two-a7-cover-model, that numerical candidate is not a component-preserving equivariant model for the prescribed root action. Reflection in the middle root sends the outer class $E_7$ to $E_7+E_8$. Its image modulo the span of the discarded side chains is the nonzero class of $\bar E$. The standard prescribed composite sends the same outer class to $-(E_8+E_9)$, whose image is likewise nonzero. Under the alternative sign convention it would negate the retained effective $\bar E$, impossible against its positive polarization degree. Thus the contraction kernel is not preserved.
 
-Consequently any actual model with a regular prescribed involution must either permute components or contain additional effective components receiving those classes, followed by its direct quotient and conductor pushout. This is an obstruction to reusing the numerical two-$A_7$ formula as a direct group-action theorem, not an assertion that no other modified central model exists and not a global graph-fibre conclusion. The exact check is `computations/reports/coble_650-root-mmp.py` and `coble_650-root-mmp-run.txt`.
+Consequently any model with a regular prescribed involution must either permute components or contain additional effective components receiving those classes. Such a realization, together with its quotient and conductor pushout, is sought in @qst:coble-resolved-contracted-ksba-comparison. The lattice calculation is recorded in `computations/reports/coble_650-root-mmp.py` and `coble_650-root-mmp-run.txt`.
 :::
 
 ::: {.proposition #prop:coble-reduced-curve-gluing-rigidity title="Finite reduced-curve gluing over fixed normalized components"}
@@ -620,7 +618,7 @@ Under a single global $H$, identify the two copies of the elliptic double curve 
 $
 H_1\cdot E=\deg(H|_E)=H_2\cdot E.
 $
-For a $\QQ$-Cartier divisor this identity is computed after taking a common Cartier multiple and dividing its degree by that multiple. The two degrees therefore have the same sign. At positive degree the above argument applies on both ends, matching their marked normalized gluing. At zero degree both original conductors collapse and a total pushout must instead be computed. Entire component collapse still requires its own nonnormal pushout and is not concealed by the present local formula.
+For a $\QQ$-Cartier divisor this identity is computed after taking a common Cartier multiple and dividing its degree by that multiple. At positive degree the preceding argument applies on both ends, matching their marked normalized gluing. At zero degree both original conductors collapse; the resulting pushout is part of @qst:coble-resolved-contracted-ksba-comparison.
 :::
 
 ::: {.lemma #lem:coble-finite-admissible-stable-covers title="Finitely many admissible double covers of a fixed stable pair"}
@@ -667,7 +665,7 @@ Use the common weighted model of @thm:coble-weighted-model-over-graph. Let $B$ b
 1. the contracted Baily--Borel elliptic modulus is constant;
 2. on every generic-$U$ Type II trait, the endpoint Coble VHS has the same elliptic modulus on its anti-invariant part as its resolved cover;
 3. after further shrinking $B$, its Baily--Borel image lies in one Type II boundary component, represented by a fixed rational isotropic plane $J$, and the normalized component/conductor combinatorics are fixed. This fixes the cusp class; it does not assert a global marking of the local system on $B$.
-In particular, a positive-dimensional fibre of this orientation cannot be found merely by varying $j$, changing the cusp Type II plane, or contrasting $\widetilde C_6+\widetilde C_2$ with $\widetilde C_4+\widetilde C_4$. Its remaining computation must use the actual normalized relative Proj models inside one fixed $(J,j)$ Type II stratum. This says nothing about wholly Type III fibres, nonreduced gluing, or the opposite orientation with cover-unrelated special pairs.
+Thus any positive-dimensional fibre of this orientation has a dense open subset in one fixed $(J,j)$ Type II stratum with fixed normalized component and conductor combinatorics.
 :::
 
 ::: {.proof}
@@ -992,16 +990,7 @@ Compare this marked family with the resolved stable reduction of the same generi
 Now let $(y,z)$ be any closed point of the normalized graph over $z$. As in the proof of @thm:coble-extra-node-normalized-limits, a lift to the high-weight stack gives a generic-$U$ trait through it. The extraction just made identifies its opposite *unnormalized* resolved class with $[F_{\rm res}]$. Writing $\nu_{\rm res}:Y_{\rm res}\to\bar Y_{\rm res}$ and $\nu_{\rm con}:Y_{\rm con}\to\bar Y_{\rm con}$ for the normalization maps to the reduced closures, the possible graph points over $z$ consequently lie, through the finite graph normalization, in $\nu_{\rm res}^{-1}([F_{\rm res}])\times\{z\}$. This is finite. The dual conclusion for points over $y$ is $\{y\}\times\nu_{\rm con}^{-1}([F_{\rm con}])$. A positive-dimensional finite-type $\mathbb C$-fibre would contain infinitely many closed $\mathbb C$-points, contradicting these containments. Hence both graph fibres are finite schemes.
 :::
 
-This specimen gives a genuine normalized stable-limit input, explicit component/log-dualizing calculations,
-and finite normalized graph fibres over both of its endpoints. The proposed unavoidable $F_0\cup C$ decomposition is false for the actual
-fixed-node pencil used here: Section 2 constructs a different, explicit normal central quotient, Section 3
-proves stability, and Section 4 proves its relative-Proj base change. It is therefore withdrawn as a model of
-this specimen. The alternative smoothing of a single ordinary node, which can introduce a further exceptional
-component, is a different family and cannot be substituted for the fixed-node pencil without a separate
-flat-family computation.
-
-No full #650 comparison, Type II/III period realization, unibranching claim, or isomorphism of normalized graph projections is
-claimed. The proved input is an actual extra-node stratum and its two finite endpoint fibres, not completion of A7.
+The fixed-node pencil has the normal central quotient constructed in @thm:coble-extra-node-normalized-limits. Its central fibre is therefore not a union $F_0\cup C$ of two surface components. A smoothing of the node has a different local equation and need not have this central quotient.
 
 
 ::: {.proposition #prop:coble-quarter-ade-normalized-fibres title="Finite normalized fibres on the normal quarter-point plus ADE locus"}
@@ -1017,11 +1006,11 @@ After a further finite extension, Artin's *Algebraic construction of Brieskorn's
 $$2H_S\sim_{\mathbf Q}S^*\bar W_0.$$
 The intersection numbers are constant in the family, so $H_S^2=2$.
 
-For the amplification calculation below, choose independently the ordinary minimal projective resolution $P_0$ of $X_0$. There is a natural blow-down $r:S_0\to P_0$, not a pullback in the other direction. Define $H_0:=r_*H_S$ only as a numerical class; no descent of a line bundle is asserted. Equivalently, for every $\mathbf Q$-Cartier class $A$ on $P_0$, set $H_0.A=H_S.r^*A$, an integer. Under $\lambda_S=\lambda_0\circ r$, where $\lambda_0:P_0\to Z_0$ is the canonical map, the projection formula gives
+Let $P_0$ be the minimal projective resolution of $X_0$, and let $r:S_0\to P_0$ be the induced birational morphism. The integral divisor $r_*H_S$ defines an integral numerical class $H_0$ on the smooth surface $P_0$. For every integral Cartier divisor $A$ on $P_0$, the projection formula gives $H_0.A=H_S.r^*A\in\mathbf Z$. Writing $\lambda_S=\lambda_0\circ r$, where $\lambda_0:P_0\to Z_0$ is the resolution map, gives
 $$2r_*H_S=r_*r^*(\lambda_0^*\bar W_0)\sim_{\rm num}\lambda_0^*\bar W_0.$$
-Hence $2H_0=\lambda_0^*\bar W_0$ numerically, inside $\operatorname{Pic}(P_0)\otimes\mathbf Q$, rather than by division in that group. The integral degree $2$ and nefness are inherited, and the null curves of $H_0$ are precisely $C$ and every remaining ADE exceptional curve: every other curve has positive integral degree. The global second-canonical relation gives $K_{Z_0}\sim_{\mathbf Q}0$, hence on this minimal resolution $K_{P_0}=-C/2$ by the Wahl discrepancy and crepancy along the ADE curves. This last relation is not transferred from Artin's special surface.
+Thus $2H_0=\lambda_0^*\bar W_0$ numerically and $r^*H_0=H_S$ numerically. In particular $H_0^2=H_S^2=2$, and $H_0$ is nef. Its null curves are precisely $C$ and the remaining ADE exceptional curves; every other curve has positive integral degree. The global second-canonical relation gives $K_{Z_0}\sim_{\mathbf Q}0$, hence $K_{P_0}\sim_{\mathbf Q}-C/2$ by the Wahl discrepancy and crepancy along the ADE curves.
 
-**Nefness, ADE-nullity, and descent.** Put $D=2H_0-C/2$, so $D^2=7$, $D.C=2$, $D.H_0=4$. Here $C$ is not a null curve of $D$, while every remaining ADE curve $E$ is null: $D.E=0$. Directly, $D$ is not claimed to be ample or positive on all curves of $P_0$. Therefore treat $C$ and every such ADE curve separately: $D.C=2$ and $D.E=0$.
+Put $D=2H_0-C/2$. Then $D^2=7$, $D.C=2$, $D.H_0=4$, and $D.E=0$ for every remaining ADE exceptional curve $E$.
 
 For any other irreducible curve $N$, $H_0.N\ge1$ is integral and $C.N\ge0$. If $N^2<0$, adjunction gives
 $$N^2-\tfrac12C.N=2p_a(N)-2\ge-2,$$
@@ -1032,17 +1021,17 @@ $$N_{\rm sp}=\frac{p}{2}H_0-\frac{q}{4}C,\qquad
 N^2\le N_{\rm sp}^2=\frac{p^2}{2}-\frac{q^2}{4},$$
 where the inequality comes from negative definiteness of the complementary numerical subspace. If $D.N=2p-q/2\le0$ then $q\ge4p$ and so
 $$N^2\le N_{\rm sp}^2\le\frac{p^2}{2}-4p^2=-\frac{7p^2}{2}<0,$$
-a contradiction. Hence $D.N>0$. This handles the negative-intersection case as well as the zero case without switching to a different polarization.
+a contradiction. Hence $D.N>0$.
 
-Thus $D$ is big and nef on $P_0$, with null locus exactly the remaining ADE curves. It descends numerically to a $\mathbf Q$-Cartier class on $X_0$ of square $7>0$ and positive degree on every curve there. Nakai--Moishezon on the Du Val surface therefore makes $W_0'$ ample. Arithmetic in the ordinary minimal resolution was used for the sign checks; no claim of ampleness on $P_0$ itself is being made.
+Thus $D$ is big and nef on $P_0$, with null locus exactly the remaining ADE curves. It is the numerical pullback of the $\mathbf Q$-Cartier divisor $W_0'$ on $X_0$. Since $(W_0')^2=7>0$ and $W_0'$ has positive degree on every curve of $X_0$, Nakai--Moishezon makes $W_0'$ ample.
 
 **Actual stable families and normalized graph fibres.** On each fibre of $\widehat{\mathcal S}$,
 $$K+\tfrac12C+\varepsilon W'=\varepsilon W',$$
-is ample by the numerical descent above. Equivalently, the increased-coefficient log class is $\mu^*(K_Z+\varepsilon\bar W)$, relatively nef and big with special null locus exactly $C$. Extracting and subtracting the effective part gives log canonicity by decreasing an effective boundary, and the actual normal projective flat family has reduced geometrically connected fibres. The common-regular-log-resolution comparison of @thm:coble-two-pair-arcwise-models identifies its section ring with the actual stable reduction, including its boundary, rather than inferring a family from its special surface.
+is ample by the numerical descent above. Equivalently, the increased-coefficient log class is $\mu^*(K_Z+\varepsilon\bar W)$, relatively nef and big with special null locus exactly $C$. Extracting and subtracting the effective part gives log canonicity by decreasing an effective boundary, and the actual normal projective flat family has reduced geometrically connected fibres. The common-log-resolution comparison of @thm:coble-two-pair-arcwise-models identifies its section ring and boundary with those of the stable reduction.
 
-For arbitrary coefficient-changing base change, use a sufficiently divisible sufficiently high Veronese. Ample Serre vanishing on generic and special fibres, flatness of their Cartier multiples, and Stacks Project, Lemma 36.30.4 [@stacks-0B91], give locally free direct images and arbitrary base change in every positive degree of that Veronese; degree zero follows from the reduced connected projective fibres. Flat graded pieces give flat relative Proj commuting with base change. No claim about all reflexive pluricanonical powers is needed. Every closed normalized graph point above $z$ is realized by a trait of this construction after finite base change. Its opposite unnormalized class is consequently $(X_0,C/2+\varepsilon W_0')$, a single class. The possible normalized first coordinates lie in a finite normalization fibre over that class, hence $\pi_1^{-1}(z)$ is finite without unibranching.
+For arbitrary coefficient-changing base change, use a sufficiently divisible sufficiently high Veronese. Ample Serre vanishing on generic and special fibres, flatness of their Cartier multiples, and Stacks Project, Lemma 36.30.4 [@stacks-0B91], give locally free direct images and arbitrary base change in every positive degree of that Veronese; degree zero follows from the reduced connected projective fibres. The flat Veronese algebra has flat relative Proj, and its relative Proj commutes with base change. Every closed normalized graph point above $z$ is realized by a trait of this construction after finite base change. Its opposite unnormalized class is consequently $(X_0,C/2+\varepsilon W_0')$, a single class. The possible normalized first coordinates lie in a finite normalization fibre over that class, hence $\pi_1^{-1}(z)$ is finite without unibranching.
 
-Now start from a resolved stable family over generic $U$ with closed pair $(X_0,C/2+\varepsilon W_0')$. The increased class $K+(1+\varepsilon)C/2+\varepsilon\mathcal W'$ is $\mathbf Q$-Cartier and, on both fibres, is the pullback of the ample contracted log class. The discrepancy-and-common-resolution argument identifies the actual contracted stable reduction, with closed pair $(Z_0,\varepsilon\bar W_0)$, and the same high-Veronese argument proves arbitrary base change. Thus every closed graph point over $y$ has the unique unnormalized contracted class above, so $\pi_0^{-1}(y)$ also lies in a finite normalization fibre. Neither projection's opposite normalized coordinate is asserted unique, and no Type II/III comparison follows.
+Now start from a resolved stable family over generic $U$ with closed pair $(X_0,C/2+\varepsilon W_0')$. The increased class $K+(1+\varepsilon)C/2+\varepsilon\mathcal W'$ is $\mathbf Q$-Cartier and, on both fibres, is the pullback of the ample contracted log class. The discrepancy-and-common-resolution argument identifies the actual contracted stable reduction, with closed pair $(Z_0,\varepsilon\bar W_0)$, and the same high-Veronese argument proves arbitrary base change. Thus every closed graph point over $y$ has this same unnormalized contracted class, so $\pi_0^{-1}(y)$ also lies in a finite normalization fibre.
 :::
 
 
@@ -1051,9 +1040,9 @@ Now start from a resolved stable family over generic $U$ with closed pair $(X_0,
 
 Research: [research#650](https://github.com/dzackgarza/research/issues/650), [research#671](https://github.com/dzackgarza/research/issues/671).
 
-Construct the prescribed effective-root realization and regular action for the two-$A_7$ model of @prop:cusp2-two-a7-cover-model, subject to @rmk:cusp2-two-a7-action-obstruction. Determine normalized component variation inside a fixed Type II $(J,j)$ stratum, and the zero-degree and wholly Type III conductor pushouts. The reduced-gluing, four-point and fixed-modulus constraints are @prop:coble-reduced-curve-gluing-rigidity, @prop:coble-typeii-stable-four-point-conductor and @prop:coble-fixed-j-resolved-constant-family. At the extra-node endpoints, @thm:coble-extra-node-normalized-limits and @prop:extra-node-reverse-fibre prove finiteness of both normalized graph fibres by identifying the opposite unnormalized coarse class and using the finite normalization maps.
+Construct the prescribed effective-root realization and regular action for the two-$A_7$ model of @prop:cusp2-two-a7-cover-model, subject to @rmk:cusp2-two-a7-action-obstruction. Determine normalized component variation inside a fixed Type II $(J,j)$ stratum, the zero-degree and wholly Type III conductor pushouts, and the effect of nonreduced gluing data. Determine the opposite orientation also when the two special pairs have no common stable cover. The constraints for reduced gluing, positive-degree conductors and fixed elliptic modulus are @prop:coble-reduced-curve-gluing-rigidity, @prop:coble-typeii-stable-four-point-conductor and @prop:coble-fixed-j-resolved-constant-family.
 
-@thm:coble-extra-node-normalized-limits and @prop:extra-node-reverse-fibre give actual normalized stable families on every relevant generic-$U$ trait through their extra-node endpoints, with relative-Proj base change and the recovered markings. Both normalized graph fibres over these endpoints are therefore finite. @prop:coble-quarter-ade-normalized-fibres enlarges this conclusion to the entire normal irreducible locus with exactly one $1/4(1,1)$ singularity and otherwise only Du Val singularities, using simultaneous Du Val resolution and numerical specialization of the integral degree-two polarization. These results identify only opposite unnormalized coarse classes: they assert no unibranching, no neighbourhood comparison and no conclusion on Type II/III or the other exceptional singularities. They still leave the general graph projections undecided. The normalized model and relative contractions are supplied by explicit equations, not by a fan label.
+On the normal irreducible locus with one $1/4(1,1)$ point and otherwise only Du Val singularities, both normalized graph fibres are finite by @prop:coble-quarter-ade-normalized-fibres. Determine their cardinalities and scheme structures, whether the two reduced closures are unibranch at these endpoints, and whether either graph projection is an isomorphism on a neighbourhood of this locus. Determine the fibres over the remaining singularity types and Type II/III limits.
 
 Determine the fibres and exceptional loci of both reductions $\phi_i$ and of both normalized-graph projections $\pi_i$. By @prop:coble-normalized-graph-fibre-criterion, determine whether one of $\phi_0,\phi_1$ factors through the other, or construct an integral curve in a fibre of one reduction which the other reduction does not contract. At the trait level this asks for actual traits with equal normalized resolved limits and unequal normalized contracted limits, or vice versa. Construct the relevant components, conductors and gluing involutions using the integral-affine, Kulikov and dlt models, and identify their two stable contractions with the relative log canonical models of @thm:coble-two-pair-arcwise-models. The traitwise section-ring identity compares these constructed models; arithmetic cone labels alone do not determine their fibres. Equalities of normalized coarse-closure points are required; normalization of a special fibre alone does not determine these maps.
 

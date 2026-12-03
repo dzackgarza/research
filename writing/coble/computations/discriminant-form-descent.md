@@ -256,8 +256,7 @@ for the flags of datum $(C,J)$, the planes of datum $J$ and the lines of datum $
 Then $\Gamma_{(C,J)}$ acts on each of these three sets, and for $\Gamma$ itself: if $\rho_{L,q}(\Gamma)\subseteq\Stab_Q(C)$ then $\Gamma$ preserves $\Sigma_1(C)$; if $\rho_{L,q}(\Gamma)\subseteq\Stab_Q(J)$ then $\Gamma$ preserves $\Sigma_2(J)$; and if $\rho_{L,q}(\Gamma)\subseteq F_{C,J}$ then $\Gamma$ preserves all three, in particular $\Phi(C,J)$.
 When the set in question is nonempty, each of these conditions is also necessary.
 Moreover the forgetting maps of @lem:flag-datum-compatibility restrict to $\Gamma_{(C,J)}$-equivariant maps
-$$ \Phi(C,J)\longrightarrow\Sigma_1(C),\qquad \Phi(C,J)\longrightarrow\Sigma_2(J), $$
-surjective onto their images; the first has image all of $\Sigma_1(C)$ exactly when every primitive isotropic line of datum $C$ occurs as the line component of a flag of datum $(C,J)$, which is an incidence statement, and dually for planes.
+$$ \Phi(C,J)\longrightarrow\Sigma_1(C),\qquad \Phi(C,J)\longrightarrow\Sigma_2(J). $$
 :::
 
 ::: {.proof}
@@ -896,8 +895,6 @@ Item 3 is @thm:enriques-spinor-orbit-agreement, whose proof gives the spinor-neg
 
 ## The joint discriminant, determinant and spinor image {#sec-descent-joint}
 
-The discriminant image of @thm:stabilizer-discriminant-image is one of three characters that an integral stabilizer has. The determinant and the real spinor norm are the other two, and the second is what decides the orbit questions of @sec-descent-spinor, $\Orth^+(L)$ being its kernel (@def:lattice-spinor-kernels). By @prop:spinor-congruence-obstruction the spinor sign is not a function of the congruence class in general, and at the lattice of @ex:joint-character-sign-witness neither sign is a function of the discriminant image on the whole group $\Orth(L)$. This section computes the joint image of the three, the sign group that the discriminant kernel contributes, and the double-coset count that replaces @thm:descent-double-coset when the signs are not graph characters of the congruence data. The discriminant formula is always the formula for a group containing $\ker\rho_{L,q}$; @thm:joint-double-coset(3) states when its count is the count for $\Gamma_1$ itself, and @thm:joint-double-coset(4) states the fixed-fibre condition under which the two counts agree even when $\ker\rho_{L,q}\nsubseteq\Gamma_1$, as at @ex:joint-fibre-absorption.
-
 ::: {.definition #def:joint-character title="The joint discriminant, determinant and spinor character" defines="$\kappa_L$; $\kappa_{L,q}$; $E_L$; $\epsilon$; $K_\Gamma$; $\Sigma_\Gamma(\kappa)$"}
 
 Let $(V,\beta)$ be a finite-dimensional nondegenerate symmetric bilinear space over $\bQ$ and let $L\subseteq V$ be an integral nondegenerate lattice. Put
@@ -936,7 +933,7 @@ for its discriminant kernel (@def:mm-integral-spinor-data) and for the group of 
 
 Assume $m\geq1$ with $mM\subseteq L$, so that $\pi_m$ of @def:stabilizer-congruence-data is defined, and put $N_m\definedas\bar K_m\intersect\Stab_G(L)$ for the congruence kernel (@def:kernel-cokernel) inside the stabilizer (@def:group-orbit). A group homomorphism $\chi\colon\Stab_G(L)\to C$, for a group $C$, is said here to *factor through the congruence data* at $m$ when $\chi(N_m)=\{1_C\}$. Equivalently it is constant on the cosets of $N_m$, or $\chi=\bar\chi\circ\pi_m$ on $\Stab_G(L)$ for a unique homomorphism $\bar\chi\colon\bar H_m\to C$, where $\bar H_m=\pi_m(\Stab_G(L))$. For the sign group $C=\{\pm1\}$ such a character is called a *graph character* of the data. The equivalences follow from the first isomorphism theorem, since $N_m$ is precisely the kernel of the restricted congruence representation.
 
-Two objects are involved here and they must not be confused. The element $\pi_m(g)$ of $\bar H_m$ is a group element; the vertex $\pi_m(g)\bar L_m$ is a point of the finite action on $M/mM$. For $g\in\Stab_G(L)$ one has $gL=L$, hence $\pi_m(g)\bar L_m=\overline{gL}_m=\bar L_m$: the vertex is the constant $\bar L_m$ on the whole stabilizer, a function of the vertex alone is constant there, and the vertex records only the subgroup $\bar H_m$ that fixes it. A graph character is a function of the group element $\pi_m(g)$, and its triviality on $N_m$ is a condition on that element.
+For $g\in\Stab_G(L)$, the group element $\pi_m(g)\in\bar H_m$ satisfies $\pi_m(g)\bar L_m=\overline{gL}_m=\bar L_m$. Thus the orbit map $g\mapsto\pi_m(g)\bar L_m$ is constant on $\Stab_G(L)$, even when the representation $g\mapsto\pi_m(g)$ and the characters factoring through it are nonconstant.
 :::
 
 ::: {.theorem #thm:schreier-joint-image title="The joint images of the Schreier generators generate the joint image"}
@@ -987,11 +984,11 @@ Item 3 is the definitions of $\kappa_L$ and of a graph character.
 
 Let $\Gamma\leq\Orth(L)$, let $K_\Gamma$ and $\Sigma_\Gamma(\kappa)$ be as in @def:joint-character, and let $\epsilon=(\det,\spinornorm_\bR)$.
 
-1. The identity-discriminant fibre of the joint image is the joint image of the discriminant kernel (@def:mm-integral-spinor-data), and the two occurrences of $\theset{\id}$ in the display below are the same object inside the codomain (@def:codomain-of-a-map) $\Orth(A_L)\times\theset{\pm1}^2$:
+1. The fibre of the joint image over $\id\in\Orth(A_L)$ is
 $$
 \kappa_L(\Gamma)\intersect\qty(\theset{\id}\times\theset{\pm1}^2)=\kappa_L\qty(K_\Gamma)=\theset{\id}\times\Sigma_\Gamma(\kappa),
 $$
-the last member being a subgroup of $\Orth(A_L)\times\theset{\pm1}^2$ and not a subgroup of $\theset{\pm1}^2$ alone. On it the first coordinate is constant, and the projection $\theset{\id}\times\Sigma_\Gamma(\kappa)\to\Sigma_\Gamma(\kappa)$ is a bijection onto the sign group.
+and projection to the two sign coordinates induces an isomorphism $\kappa_L(K_\Gamma)\cong\Sigma_\Gamma(\kappa)$.
 2. $\Sigma_\Gamma(\kappa)$ is one of the five subgroups $\theset{1}$, $\generators{(-1,1)}$, $\generators{(1,-1)}$, $\generators{(-1,-1)}$ and $\theset{\pm1}^2$ of $\theset{\pm1}^2$, with the readings:
    - $\Sigma_\Gamma(\kappa)=\theset{1}$: the discriminant kernel of $\Gamma$ attains no nontrivial sign, so both signs are functions of the discriminant image on all of $\Gamma$: equal discriminant images differ by an element of $K_\Gamma$, whose sign pair is then $(1,1)$;
    - $\generators{(-1,1)}$: a kernel element of determinant $-1$ and positive spinor norm, such as a reflection $s_w$ in a vector $w\in L$ of negative square with $\rho_L(s_w)=\id$ (@ex:joint-character-sign-witness takes $w=a$);

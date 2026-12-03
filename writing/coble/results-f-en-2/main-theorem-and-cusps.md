@@ -6,7 +6,7 @@ The degree-six polarized Enriques model arising from Enriques' original construc
 
 ::: {.theorem #thm:fen2_main title="Compactification of $\fentwo$"}
 
-Let $\ksbacpt{\fentwo}$ denote the KSBA compactification (@def:ksba-compactification) of the moduli space $\fentwo$ of numerically polarized Enriques surfaces (@def:enriques-surface) of degree (@def:graded-object) (@def:numerical-polarization) $2$.
+Let $\ksbacpt{\fentwo}$ denote the KSBA compactification (@def:ksba-compactification) of the moduli space $\fentwo$ of numerically polarized Enriques surfaces (@def:enriques-surface) of degree (@def:numerical-polarization) $2$.
 Let $\semitorfan = \theset{\semifan{F}_k}_{k=1}^5$ be the collection of folded semifans for the $0$-cusps.
 
 1. The normalization $\normksbacpt{\fentwo}$ is isomorphic to the semitoroidal compactification (@def:semitoroidal-compactification) $\semifancpt{\fentwo}{\semitorfan}$ [@AEGS25, Thm. 1.1].
@@ -197,7 +197,7 @@ d={}&(1,9)(2,8)(3,7)(4,6)(10,16)(11,15)(12,14)(17,19),\\
 h={}&(1,5)(2,4)(6,16)(7,15)(8,14)(9,13)(10,12)(17,18)(19,20)(21,22).
 \end{aligned}
 $$
-The generators preserve the norm marks and all $25$ weighted edges of the canonical diagram. The archive's geometric labels for the direction of $\rho$ and the intended lattice involutions were left under review; the cusp foldings above use the lattice involutions of [@AEGS25, Lems. 3.9–3.10, printed p. 594].
+The generators preserve the norm marks and all $25$ weighted edges of the diagram. The cusp foldings use the lattice involutions of [@AEGS25, Lemmas 3.9--3.10].
 :::
 
 ### Root coordinates behind the cusp diagrams
@@ -235,11 +235,14 @@ $U\oplus E_8\oplus E_8$, have a parallel coordinate list:
 | $w_{11},\ldots,w_{17}$ | $\alpha'_8,\alpha'_7,\alpha'_6,\alpha'_5,\alpha'_4,\alpha'_3,\alpha'_1$ |
 | $w_{18},w_{19}$ | $\alpha_2,\alpha'_2$ |
 
-The archived row for $v_{10}$ has $f$ in place of $f'$ and $\alpha'_1$
-in place of $\bar\alpha'_1$. The corrected vector above has square
-$-2$ and lies in $U(2)\oplus E_8^2$; the archived one has square $-4$
-and pairs nontrivially with $e$, so it cannot be this boundary root.
-The corrected lists agree with the root construction in
+The vector $v_{10}=e'+f'+\bar\alpha_8+\bar\alpha'_1$ has square $-2$.
+In contrast,
+$$
+v'=e'+f+\bar\alpha_8+\alpha'_1,\qquad
+(v')^2=-4,\qquad (v',e)=1,
+$$
+so $v'$ does not lie in the boundary lattice $e^\perp/\ZZ e$.
+The root lists agree with the construction in
 `sage_extensions.sterk.Sterk` and with all $231$ pairings of the
 $22$-root diagram and all $171$ pairings of the $19$-root diagram
 against [@AEGS25, Fig. 5] (`computations/reports/sterk_figure5_adjacency.py`).
@@ -253,11 +256,11 @@ For cusp $2$, the corresponding folded
 roots are $w_1+w_{17},\ldots,w_8+w_{10}$, then $w_9$ and
 $w_{18}+w_{19}$. For cusps $3$--$5$, the fold sums are
 computed in `computations/reports/sterk_figure5_adjacency.py`, and the published parabolic
-incidences appear in @sec-cusp-diagrams-by-moduli-space. The archived
-partial tables have unresolved
-entries and do not determine those foldings.
+incidences are those of @sec-cusp-diagrams-by-moduli-space.
 
-::: {#rmk:nagoya-completeness-calculation .remark title="The alternate completeness calculation in the Nagoya draft"}
+::: {#rmk:nagoya-completeness-calculation .remark title="Enumeration of cusp involutions"}
 
-The earlier manuscript also attempts to enumerate the five cusp involutions without Sterk's cusp count. It starts with involutions $J$ of the boundary lattices $U\oplus E_8^2$ and $U(2)\oplus E_8^2$ whose fixed lattice has rank $10$ and type $U(2)\oplus E_8(2)$ or $U\oplus E_8(2)$. Up to the cases constructed in [@AEGS25, Lems. 3.9–3.10, printed p. 594], its remaining candidates are: eight commuting root reflections in $U\oplus E_8^2$; a diagonal symmetry of $U(2)\oplus E_8^2$ followed by reflection in one of $\alpha_0,\alpha_8,\alpha_{16},\alpha_{18},\alpha_{20},\alpha_{21}$; and eight commuting root reflections in $U(2)\oplus E_8^2$. The draft reports a SageMath fixed-lattice check that rejects the first case and retains only $\alpha_{20}$ in the second and $\{\alpha_1,\alpha_3,\ldots,\alpha_{15}\}$ in the third. That calculation is recorded in the draft but has no independently checked computation here; the completeness assertion in @prop:fen2-folded-coxeter uses Sterk's classification.
+Can the five cusp involutions of @prop:fen2-folded-coxeter be enumerated directly from the boundary lattices, without using Sterk's cusp count? Classify the involutions $J$ of $L=U\oplus E_8^2$ and $L=U(2)\oplus E_8^2$ whose fixed lattice has rank $10$ and type $U(2)\oplus E_8(2)$ or $U\oplus E_8(2)$, up to conjugacy in $\Orth(L)$, and compare them with [@AEGS25, Lemmas 3.9--3.10].
+
+For the configurations outside the displayed constructions, determine the fixed lattices of products of eight commuting root reflections in either $L$, and of the diagonal symmetry of $U(2)\oplus E_8^2$ composed with reflection in one of $\alpha_0,\alpha_8,\alpha_{16},\alpha_{18},\alpha_{20},\alpha_{21}$. Do the fixed-lattice conditions exclude the first lattice's eight-reflection case, retain only $\alpha_{20}$ in the diagonal case, and retain only $\{\alpha_1,\alpha_3,\ldots,\alpha_{15}\}$ in the second lattice's eight-reflection case? Prove that these configurations exhaust the remaining possibilities.
 :::

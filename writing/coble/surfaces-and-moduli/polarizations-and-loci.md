@@ -104,7 +104,7 @@ polarized by $U(2)$, of rank two, and
 
 ::: {.proposition #prop:enriques-cover-two-involutions title="The two involutions on the K3 cover of a degree-$2$ polarized Enriques surface"}
 
-Let $Z$ be an Enriques surface (@def:enriques-surface) with a numerical polarization (@def:numerical-polarization) $[\mcl_Z]$ of degree (@def:graded-object) $2$, and let $\pi\colon X\to Z$ be its canonical double cover.
+Let $Z$ be an Enriques surface (@def:enriques-surface) with a numerical polarization $[\mcl_Z]$ of degree $2$ (@def:numerical-polarization), and let $\pi\colon X\to Z$ be its canonical double cover.
 Then the K3 surface $X$ has two commuting involutions: the fixed-point-free **Enriques involution** $\ien$, which is the deck transformation of $\pi$, and the **del Pezzo involution** $\idp$.
 The surface $X$ and both involutions are determined by the pair $(Z,[\mcl_Z])$ [@AEGS25, §2.1, Rem. 2.2].
 :::
@@ -154,7 +154,7 @@ $$
 ::: {.proof}
 
 The expression for $K_S$ is the blowup formula, and $D\cdot K_S = -3a + \Sum_i b_i$, which vanishes if and only if $\Sum_i b_i = 3a$.
-Since $K_S^2 = 9 - 10 = -1$, the rank-one sublattice $\generators{K_S}\cong\generators{-1}$ is unimodular, so by the unimodular-splitting proposition (@prop:unimodular-splits) it splits (@def:hyperbolic-plane) $\Pic(S)$ and its complement $K_S^{\perp}$ is unimodular of signature $(1, 9)$.
+Since $K_S^2 = 9 - 10 = -1$, the rank-one sublattice $\generators{K_S}\cong\generators{-1}$ is unimodular, so by the unimodular-splitting proposition (@prop:unimodular-splits) it splits (@def:lattice-split) $\Pic(S)$ and its complement $K_S^{\perp}$ is unimodular of signature $(1, 9)$.
 That complement is even: for $D = aH - \Sum_i b_iE_i$ with $\Sum_i b_i = 3a$,
 $$
 D^2 = a^2 - \Sum_i b_i^2 \equiv a^2 - \Sum_i b_i = a^2 - 3a \equiv a(a-1) \equiv 0

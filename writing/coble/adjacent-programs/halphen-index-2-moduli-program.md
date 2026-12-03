@@ -18,8 +18,8 @@ notes: |-
 
 ::: {#def:halphen-surface-index .definition title="Index, Halphen pencil, Halphen surface" defines="rational elliptic surface; rational genus-one surface; Halphen index; Halphen pencil of index $m$; Halphen surface of index $m$"}
 
-A **rational genus-one surface** is a smooth projective rational surface $Y$ with a relatively minimal fibration (@def:relatively-minimal-fibration) $\pi: Y\to\PP^1$ whose generic fiber (@def:fiber-cofiber) is a smooth geometrically integral curve of genus one. The term *rational elliptic surface* is also used here without requiring a section; a section makes the fibration Jacobian.
-Its **index (@def:index) (@def:halphen-surface-index)** is the minimal $m$ with $\pi$ given by $|-mK_Y|$.
+A **rational genus-one surface** is a smooth projective rational surface $Y$ with a relatively minimal fibration (@def:relatively-minimal-fibration) $\pi: Y\to\PP^1$ whose generic [fiber]{.other-sense} is a smooth geometrically integral curve of genus one. The term *rational elliptic surface* is also used here without requiring a section; a section makes the fibration Jacobian.
+Its **index** is the minimal $m$ with $\pi$ given by $|-mK_Y|$.
 A **Halphen pencil of index $m$** is the plane pencil associated with such a fibration by a blowdown to $\PP^2$: its members have degree $3m$ and nine, possibly infinitely near, base points of multiplicity $m$ [@MZ21, §1]. Its resolved rational genus-one surface is a **Halphen surface of index $m$**. The minimality of $m$ is part of the index condition.
 :::
 
@@ -45,8 +45,8 @@ A @term:def:halphen-marked-res in [@MZ21, §1] is a pair $(Y,\theta)$, where $Y$
 
 ::: {.proposition #prop:known-halphen-moduli title="Moduli of rational elliptic surfaces of index $1$ and $2$"}
 
-1. Marked rational elliptic surfaces (@def:halphen-marked-res) of index (@def:index) (@def:halphen-surface-index) $1$ depend on $8$ parameters and are parametrized by an open subset of the Grassmannian $\Gr(2,10)$ of pencils of plane cubics.
-   Marked rational elliptic surfaces of index at least $2$ depend on $9$ parameters; the additional parameter is the choice of the multiple fiber (@def:fiber-cofiber) [@MZ21, §1].
+1. Marked rational elliptic surfaces (@def:halphen-marked-res) of index $1$ (@def:halphen-surface-index) depend on $8$ parameters and are parametrized by an open subset of the Grassmannian $\Gr(2,10)$ of pencils of plane cubics.
+   Marked rational elliptic surfaces of index at least $2$ depend on $9$ parameters; the additional parameter is the choice of the multiple fiber (@def:multiple-fibre) [@MZ21, §1].
 
 2. A rational Weierstrass fibration $X\to\PP^1$ is defined by a pair of forms $(A,B)$, up to the action of $k^*\times\SL(V_1)$.
    The point of the GIT quotient of [@Mir81, §4] represented by $(A,B)$ is stable if and only if $X$ has a smooth generic fibre and the associated elliptic surface has only reduced fibres [@Mir81, Thm. 6.2].

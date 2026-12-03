@@ -33,13 +33,18 @@ Let $(X,\mathcal O_X)$ be a scheme over $\operatorname{Spec}\mathbb R$ and let $
 $$
 J_E\in\operatorname{End}_{\mathcal O_X}(E),\qquad J_E^2=-\operatorname{id}_E.
 $$
-This induces an $\mathcal O_{X_{\mathbb C}}$-module structure defined by
+It defines an $(\mathcal O_X\otimes_{\mathbb R}\mathbb C)$-module on $X$ by
 $$
 (u+iv).s:=u.s+v.J_E(s)\qquad\forall s\in E,\ \forall u,v\in\mathcal O_X.
 $$
-We call this a *complex $\mathcal O_X$-module* and write it as a pair $(E,J_E)$ [@Hel01, Ch. 8]. It has the same underlying sections as $E$, and when we wish to emphasize the $\mathcal O_{X_{\mathbb C}}$-module structure, we denote it $E_J$.
+Indeed, $\mathcal O_X$-linearity of $J_E$ and $J_E^2=-1$ give
+$$
+(u+vJ_E)(a+bJ_E)=(ua-vb)+(ub+va)J_E,
+$$
+so the action respects multiplication and its unit acts as $\operatorname{id}_E$. We call the pair $(E,J_E)$ a *complex $\mathcal O_X$-module* and denote the resulting module by $E_J$. Its underlying sheaf of abelian groups is $E$. In the setting of @conv:calculus-complex-setting, $\mathcal O_X\otimes_{\mathbb R}\mathbb C=\mathcal O_{X_{\mathbb C}}$ on the same underlying space, so $E_J$ is an $\mathcal O_{X_{\mathbb C}}$-module.
 
 An *almost complex scheme $X_{\mathbb C}$* is a scheme $(X,\mathcal O_X)$ with a complex structure $J$ on its tangent sheaf $\mathcal T_X$ over $(X,\mathcal O_X)$, and we write this as a pair $(X,J)$. We call $J$ an *almost complex structure* on $X$.
+For a smooth real manifold with $\mathcal O_X=C^\infty_X$, this specializes to an almost complex structure on the tangent bundle [@Hel01, Ch. VIII, §1].
 :::
 
 ::: {.remark #rmk:calculus-real-structures title="Real structures and descent" defines="real structure on a $\mathbb C$-scheme; real structure on an $\mathcal O_{X_{\mathbb C}}$-module; $\operatorname{Re}(E)$; $E_{\mathbb C}$; $E_{\mathbb R}$"}

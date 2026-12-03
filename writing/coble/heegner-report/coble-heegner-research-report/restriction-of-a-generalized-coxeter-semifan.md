@@ -109,7 +109,13 @@ with $8-9$ double and all others single.
 ::: {.proof}
 The integral wall Gram matrices in the record are computed from the printed root representatives, and their normalized off-diagonal entries reproduce the coloured bond lists of the printed figures. The full pair-by-pair angle tables are in the transcript beside its code.
 
-All nine white nodes have only double incident bonds. If $i,j$ are both orthogonal to $\delta$, then $\phi_{ij}=\theta_{ij}$. If $i$ is joined to $\delta$ by a double bond and $j$ is orthogonal to $\delta$, then $\cos\phi_{ij}=\sqrt2\,g_{ij}$; hence a single, double, or thick bond $i-j$ becomes respectively double, thick, or non-intersecting. If both $i$ and $j$ are double-bonded to $\delta$, then $\cos\phi_{ij}=2g_{ij}+1$; in each printed case $i$ and $j$ are nonadjacent, so the induced bond is single. The remaining pairs are orthogonal. These substitutions give every entry of the table, including the parallel and non-intersecting pairs. 
+Put $u_i=\alpha_i/\sqrt{-\alpha_i^2}$ and $u_\delta=\delta/\sqrt{-\delta^2}$. Projection to $\delta^\perp$ gives $v_i=u_i+g_{\delta i}u_\delta$, with
+$$
+(v_i,v_j)=g_{ij}+g_{\delta i}g_{\delta j},
+\qquad
+v_i^2=-1+g_{\delta i}^2.
+$$
+Normalizing these pairings gives the displayed angle formula. All nine white nodes have only double incident bonds. If $i,j$ are both orthogonal to $\delta$, then $\phi_{ij}=\theta_{ij}$. If $i$ is joined to $\delta$ by a double bond and $j$ is orthogonal to $\delta$, then $\cos\phi_{ij}=\sqrt2\,g_{ij}$; hence a single, double, or thick bond $i-j$ becomes respectively double, thick, or non-intersecting. If both $i$ and $j$ are double-bonded to $\delta$, then $\cos\phi_{ij}=2g_{ij}+1$; in each listed case $g_{ij}=0$, so the induced walls are parallel and their bond is thick. These substitutions give the table.
 
 At cusp $2$, deletion of the white node $10$ changes the bond $8-9$ from single to double and leaves the displayed nine-wall diagram. The transcript checks this bond list against @thm:coble-cusp-chamber. The other facets have $11$, $10$, or $13$ induced wall restrictions. Even if each listed parallel pair identified two restrictions, the totals would remain at least $10$, $10$, and $11$ respectively, so they cannot produce the nine-wall diagram.
 :::

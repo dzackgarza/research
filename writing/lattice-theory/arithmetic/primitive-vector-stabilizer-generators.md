@@ -267,7 +267,15 @@ Hence $\tilde P_v$ has rank $n-1$, and $\tilde P_v\cap\QQ v=\ZZ v$: an element o
 So the image of $\tfrac1d\tilde P_v$ in $K_{v,\QQ}$ is free of rank $n-2$: the kernel of $\tfrac1d\tilde P_v\too K_{v,\QQ}$ is $\tfrac1d\tilde P_v\cap\QQ v=\tfrac1d\ZZ v$, since $\tilde P_v\cap\QQ v=\ZZ v$.
 The inclusion $K_v\subseteq P_v$ holds because $dM_v\subseteq\tilde P_v$: every $y\in M_v$ is $\tfrac1d(dy)$ modulo $\QQ v$.
 The two lattices $K_v$ and $P_v$ both have rank $n-2$ in $K_{v,\QQ}$, so the quotient in @eq-isotropic-kernel-index is finite.
-The natural inclusion $\tilde P_v/\ZZ v\hookrightarrow K_v$ has image $dP_v$. The scaled map $m+\ZZ v\mapsto\tfrac1dm+\QQ v$ instead gives an abstract isomorphism $\tilde P_v/\ZZ v\simeq P_v$. These are different maps into $K_{v,\QQ}$. The index of the unscaled image in $K_v$ divides $d^{n-2}$, as follows from the index calculation below.
+On $\tilde P_v/\ZZ v$ define
+$$
+p_{\mathrm{unscaled}}(m+\ZZ v)=m+\QQ v,\qquad
+p_{\mathrm{scaled}}(m+\ZZ v)=\tfrac1dm+\QQ v.
+$$
+Both maps take values in $K_{v,\QQ}$ and satisfy
+$p_{\mathrm{unscaled}}=d\,p_{\mathrm{scaled}}$.
+Their images are $dP_v\subseteq K_v$ and $P_v$, respectively, and the scaled map is an isomorphism $\tilde P_v/\ZZ v\simeq P_v$.
+The index identity @eq-isotropic-kernel-index gives $[K_v:dP_v]\mid d^{n-2}$.
 
 *The isomorphism.* By @lem:isotropic-kernel-rational the map $a\mapsto t(v,a)$ is injective on $K_{v,\QQ}$, hence on $P_v$.
 An element $t(v,a)$ with $a\in P_v$ is integral by the equivalence above and acts as $x\mapsto x-(\tilde a,x)v$ on $M_v$, hence trivially on $K_v$; so it lies in $U_v$.

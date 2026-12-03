@@ -140,9 +140,9 @@ W_J=\langle s_j:j\in J\rangle,
 $$
 In the generalized Coxeter construction of [@AET23, Definition 4.16 and Proposition 4.17(1)--(3), pp. 26--27], the maximal cones are $wL_J$, $w\in W$. The remaining cones are their **actual faces**, with equal faces identified. Arithmetic equivariance and the compatibility at isotropic planes must additionally be checked to obtain a semitoroidal compactification for a specified period quotient.
 
-For a Coxeter cone $F$, its image under coarsening is the smallest generalized cone $\tau(F)$ whose relative interior contains $\operatorname{relint}F$. Equivalently, it is the intersection of the generalized cones containing $F$. Thus $F\subseteq\tau(F)$; equality need not hold. Deleting an irrelevant wall can enlarge neighbouring lower-dimensional faces as well as merge maximal chambers. The instruction to retain every other original face unchanged is therefore incorrect.
+For a Coxeter cone $F$, its image under coarsening is the smallest generalized cone $\tau(F)$ whose relative interior contains $\operatorname{relint}F$. Equivalently, it is the intersection of the generalized cones containing $F$. Thus $F\subseteq\tau(F)$; equality need not hold. Deleting an irrelevant wall can enlarge neighbouring lower-dimensional faces as well as merge maximal chambers.
 
-For example, in the cone $t>\sqrt{x^2+y^2}$ let the two commuting reflections change the signs of $x$ and $y$, and choose the chamber $x,y\ge0$. Declaring the $x$-wall irrelevant gives the half-cone $y\ge0$. Its $y$-facet contains both signs of $x$, while the original chamber's $y$-facet contained only $x\ge0$. This proves directly why the lower face must be enlarged.
+For example, in the cone $t>\sqrt{x^2+y^2}$ let the two commuting reflections change the signs of $x$ and $y$, and choose the chamber $x,y\ge0$. Declaring the $x$-wall irrelevant gives the half-cone $y\ge0$. Its $y$-facet contains both signs of $x$, while the original chamber's $y$-facet contained only $x\ge0$.
 
 For the published elliptic/parabolic diagram descriptions, the *relevant content* of a subdiagram is obtained by deleting each connected component consisting entirely of irrelevant vertices, not by deleting every irrelevant vertex from a mixed component [@AE22, Definition 9.3, p. 53]. This is a description of the coarsening map on diagram types; actual cones still carry their embeddings and group action.
 :::
@@ -224,6 +224,6 @@ If $\mch$ is empty, then the Looijenga compactification of @def:looijenga-compac
 
 The hypothesis of [@Loo02, Cor. 7.5] holds vacuously for the empty arrangement, and the arrangement complement is $D$.
 So the Looijenga compactification is the proj of the algebra of $\Gamma$-automorphic forms on $D$ [@Loo02, Cor. 7.5].
-The automorphic line bundle on $\bbcpt{\FG}$ is ample, and the sections of its $k$-th tensor power are the $\Gamma$-automorphic forms of degree (@def:graded-object) (@def:numerical-polarization) $k$ [@Loo02, Thm. 2.4].
+The automorphic line bundle on $\bbcpt{\FG}$ is ample, and the sections of its $k$-th tensor power are the $\Gamma$-automorphic forms of weight $k$ [@Loo02, Thm. 2.4].
 So this proj is $\bbcpt{\FG}$.
 :::

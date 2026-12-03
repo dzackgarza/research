@@ -177,7 +177,7 @@ For a polarization (@def:numerical-polarization) $h$ of an Enriques surface (@de
 
 1. The groups $\Gamma_h^+$ fall into exactly $87$ conjugacy classes [@SH23, Thm. 3.5].
 
-2. Every moduli space $\mathcal M_{\En,h}$ is dominated by a moduli space of polarized Enriques surfaces of degree (@def:graded-object) (@def:numerical-polarization) $1240$ [@SH23, §3.4].
+2. Every moduli space $\mathcal M_{\En,h}$ is dominated by a moduli space of polarized Enriques surfaces (@def:numerical-polarization) of degree $1240$ [@SH23, §3.4].
 
 3. The $0$- and $1$-dimensional cusps of $\mathcal M_{\En,h}$ are the $\Gamma_h^+$-orbits of primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) lines and planes of $\ten$, and $\Gamma_h^+\backslash\mathcal B(\ten)$ is computed for every $h$ [@SH23, §3.6, Tables 1 and 2].
 :::

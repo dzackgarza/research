@@ -412,7 +412,7 @@ $\Gamma^\theta_\Co$ lies in $\Orth^+(T_\Co)$ and contains $\widetilde\Orth^+(T_\
 
 By @lem:coble-discriminant-blocks(5) a block-compatible anti-isometry $A_{S_\En}\too A_{T_\En}$ exists, and by (4) one that moves the block exists as well; so the hypothesis of @prop:gamma-cong-eq-heegner(2) is a condition on the chosen gluing, neither vacuous nor automatic.
 The three $\Orth(q_{S_\En})$-orbits on $A_{S_\En}$ have sizes $1$, $496$ and $527$, and meet the $U(2)$ block in $1$, $1$ and $2$ classes. In the coordinates of `computations/reports/coble_a20-enriques-gluing-block.py`, the classes $[0]+[1]$ and $[2]+[4]+[7]+[9]$ lie respectively inside and outside the block, but both have value $1$ and belong to the orbit of size $496$.
-There also exists an anti-isometry $A_{S_\En}\to A_{T_\En}(-1)$ carrying the four-element $U(2)$ block into neither target block; an explicit example is given in `computations/reports/coble_a21-ambient-extension.py`.
+There also exists an anti-isometry $A_{S_\En}\to A_{T_\En}(-1)$ carrying the four-element $U(2)$ block into neither target block; an explicit example is given in part (b) of `computations/reports/coble_a20-enriques-gluing-block.py`, with its discriminant-form and block-image calculations in `computations/reports/coble_a20-enriques-gluing-block-run.txt`.
 The pair of discriminant forms does not select a block-compatible anti-isometry. The gluing induced by a marked embedding $S_\En\injects\lkt$ is part of the labelled-embedding datum of @prob:coble-rigidity.
 For the primitive embeddings and marked classes of @prop:coble-enriques-ambient-isometry, both induced gluing anti-isometries are block-compatible (@prop:coble-block-compatibility).
 :::
@@ -527,7 +527,7 @@ Every value below is in `computations/reports/coble_a13-diagram-roots-run.txt`.
 
 **The two polarization classes.** $\tilde h_\Co = H$ is @prop:coble-cover-marking, $H = h$ is @prop:coble-enriques-ambient-isometry(3), and $\theta_\Co(H) = -H$ because $H\in S_\Co$ is the $(-1)$-eigenspace of $\theta_\Co$ (@prop:theta-co-exists); $I_\Co = -\theta_\Co$ is $+\id$ there, so $I_\Co(H) = H$. Both classes belong to the tuple $(S_\Co,T_\Co,H)$, which @thm:theta-co-coordinates determines up to $\Orth(\lkt)$, so their equality is a statement about the tuple and not about this marking.
 
-**The two copies.** The spans are direct sums of standard basis blocks, so their invariants are read off: rank $2+8+8 = 18$, Gram with diagonal (@def:polarization-functors) $0,0,-2^{\times 16}$, determinant $-1$, and signature $(1,17)$, which is $(18,0,0)_1$ (@def:gamma-co-groups names the lattice; the invariants $(18,0,0)_1$ determine it, its signature being indefinite). The action of $\theta_\Co$ on the standard basis of @thm:theta-co-coordinates sends $e_2\mapsto-e_4$, $e_3\mapsto-e_5$ and $e_{6+k}\leftrightarrow -e_{14+k}$, so it carries $W$ to $W'$; and $H$ has the component $e_4$ outside $W$ and $e_2$ outside $W'$, so it lies in neither.
+**The two copies.** The spans are direct sums of standard basis blocks, so their invariants are read off: rank $2+8+8 = 18$, Gram matrix with [diagonal]{.other-sense} $0,0,-2^{\times 16}$, determinant $-1$, and signature $(1,17)$, which is $(18,0,0)_1$ (@def:gamma-co-groups names the lattice; the invariants $(18,0,0)_1$ determine it, its signature being indefinite). The action of $\theta_\Co$ on the standard basis of @thm:theta-co-coordinates sends $e_2\mapsto-e_4$, $e_3\mapsto-e_5$ and $e_{6+k}\leftrightarrow -e_{14+k}$, so it carries $W$ to $W'$; and $H$ has the component $e_4$ outside $W$ and $e_2$ outside $W'$, so it lies in neither.
 
 **The roots.** The table is the transcription of the root table of @sec-root-vectors-and-folded-sterk-diagrams into this marking: $U_2 = \generators{e_2,e_3}$ with $e = e_2$, $f = e_3$, and the two $E_8$ summands with $\alpha_i = e_{5+i}$, $\tilde\alpha_i = e_{13+i}$. The record checks that all nineteen squares are $-2$, that the off-diagonal entries of the Gram matrix lie in $\{0,1\}$, that they give a connected tree on nineteen nodes with eighteen bonds, that the nineteen roots have rank $18$ and so generate $W$, and that the two eight-node blocks are $-\mathrm{Cartan}(E_8)$ in the orders $\alpha_1,\alpha_3,\alpha_4,\alpha_5,\alpha_6,\alpha_7,\alpha_8,\alpha_2$ and $\tilde\alpha_8,\dots,\tilde\alpha_1,\tilde\alpha_2$.
 
@@ -538,7 +538,7 @@ Every value below is in `computations/reports/coble_a13-diagram-roots-run.txt`.
 
 ::: {.theorem #thm:chain-matrices title="The chain $T_\Co\injects\ten\injects\tdp\injects\lkt$ in the standard basis"}
 
-In the marking of @thm:theta-co-coordinates, write $\Delta^\pm$ for the diagonal (@def:polarization-functors) and antidiagonal copies of a summand of a doubled sum and put
+In the marking of @thm:theta-co-coordinates, write $\Delta^\pm$ for the diagonal (@def:diagonal-morphism) and antidiagonal copies of a summand of a doubled sum and put
 $$
 T_\Co = \generators{e_0+e_1}\oplus\Delta^-(U_2,U_3)\oplus\Delta^-(E_{8,1},E_{8,2}),
 \qquad
@@ -629,11 +629,16 @@ At the split-fibre member, the chamber-preserving image is a proper subgroup (@t
 
 ::: {.proposition #prop:direct-eq-heegner title="The four-label group and the generic chamber-preserving group equal the Heegner group"}
 
-Let $\Gamma^{\mathrm{dir}}_{\Co,2}$ be the restriction image of the subgroup of $Z_{\Orth(\lkt)}(I_\Co,I_{\mathrm{dP}})_{H,\alpha}$ preserving the chosen component $D^+_{T_\Co}$, and let $\Gamma^{\mathrm{Hdg}}_{\Co,2}$ be the group of @def:heegner-stabilizer-image. At a member with $\Pic(\widehat X_b)=S_{\Co,b}$, imposing the chamber condition of @def:labeled-centralizer-image gives the same group by @thm:chamber-pinned-by-labels.
+Let $\Gamma_{\mathrm{lab}}$ be the restriction image of the subgroup of $Z_{\Orth(\lkt)}(I_\Co,I_{\mathrm{dP}})_{H,\alpha}$ preserving the chosen component $D^+_{T_\Co}$, and let $\Gamma^{\mathrm{Hdg}}_{\Co,2}$ be the group of @def:heegner-stabilizer-image.
 Then
 $$
-\Gamma^{\mathrm{dir}}_{\Co,2} = \Gamma^{\mathrm{Hdg}}_{\Co,2} = \Gamma^{\mathrm{cong}}_{\Co,2}\intersect\Orth^+(T_\Co).
+\Gamma_{\mathrm{lab}} = \Gamma^{\mathrm{Hdg}}_{\Co,2} = \Gamma^{\mathrm{cong}}_{\Co,2}\intersect\Orth^+(T_\Co).
 $$
+The memberwise chamber-preserving group of @def:labeled-centralizer-image satisfies
+$$
+\Gamma^{\mathrm{dir}}_{\Co,2}(b)\subseteq\Gamma_{\mathrm{lab}}.
+$$
+If $\Pic(\widehat X_b)=S_{\Co,b}$, then $\Gamma^{\mathrm{dir}}_{\Co,2}(b)=\Gamma_{\mathrm{lab}}$. At the split-fibre member of @thm:chamber-subscript-image the inclusion is strict.
 :::
 
 ::: {.proof}
@@ -655,7 +660,7 @@ whose discriminant image is $P_{S_\En}$ of order $\abs{W(E_8)}$ (@prop:gamma-co-
 *The image in $\Orth(A_{T_\Co})$.*
 The glue condition is $\bar\varphi\gamma_\Co=\gamma_\Co\bar\psi$ (@thm:automorphism-lifting-criterion). A lift with negative component sign can be multiplied by $(\id_{S_\Co},s_\zeta)$, where $\zeta^2=2$ is the vector of @prop:gamma-co-reflective-set(2). This pair glues because $s_\zeta$ is discriminant-trivial, fixes $H,\alpha$, and commutes with both involutions, which act as $-\id$ on $T_\Co$. It reverses the period component without changing the discriminant action. Hence the component-preserving centralizer has the same discriminant image as the unrestricted one, and
 $$
-\rho_{T_\Co}\bigl(\Gamma^{\mathrm{dir}}_{\Co,2}\bigr)
+\rho_{T_\Co}\bigl(\Gamma_{\mathrm{lab}}\bigr)
 = \gamma_\Co P_{S_\En}\gamma_\Co^{-1}
 = \Stab_{\Orth(q_{T_\Co})}\bigl(\gamma_\Co(A_{U(2)})\bigr)
 = P,
@@ -664,18 +669,18 @@ the second equality by @lem:coble-discriminant-blocks(4) and the third by @prop:
 
 *The kernel and the sign.*
 For $\varphi\in\widetilde\Orth^+(T_\Co)$ the pair $(\id_{S_\Co},\varphi)$ acts trivially on both discriminant forms, so it glues; it fixes $H$ and $\alpha$ and commutes with both involutions, since $I_{\mathrm{dP}}$ is $-\id$ on $T_\Co$ by fact 2.
-Hence $\widetilde\Orth^+(T_\Co)\subseteq\Gamma^{\mathrm{dir}}_{\Co,2}$, and the same inclusion holds for $\Gamma^{\mathrm{Hdg}}_\Co$ (@prop:gamma-co-in-heegner-group).
-An element of $\Orth^+(T_\Co)$ whose discriminant action lies in $P$ therefore differs from one of $\Gamma^{\mathrm{dir}}_{\Co,2}$ by an element of $\widetilde\Orth^+(T_\Co)$, so
+Hence $\widetilde\Orth^+(T_\Co)\subseteq\Gamma_{\mathrm{lab}}$, and the same inclusion holds for $\Gamma^{\mathrm{Hdg}}_{\Co,2}$ (@prop:gamma-co-in-heegner-group).
+An element of $\Orth^+(T_\Co)$ whose discriminant action lies in $P$ therefore differs from one of $\Gamma_{\mathrm{lab}}$ by an element of $\widetilde\Orth^+(T_\Co)$, so
 $$
-\Gamma^{\mathrm{dir}}_{\Co,2} = \rho_{T_\Co}^{-1}(P)\intersect\Orth^+(T_\Co) = \Gamma^{\mathrm{cong}}_{\Co,2}\intersect\Orth^+(T_\Co),
+\Gamma_{\mathrm{lab}} = \rho_{T_\Co}^{-1}(P)\intersect\Orth^+(T_\Co) = \Gamma^{\mathrm{cong}}_{\Co,2}\intersect\Orth^+(T_\Co),
 $$
-and by @cor:gamma-hdg-is-congruence that is $\Gamma^{\mathrm{Hdg}}_\Co$.
+and by @cor:gamma-hdg-is-congruence that is $\Gamma^{\mathrm{Hdg}}_{\Co,2}$.
 
 *The chamber.*
 
 At a one-node member with $\Pic(\widehat X_b)=S_{\Co,b}$, the chamber is determined by $H_b$ and $\alpha_b$ (@thm:chamber-pinned-by-labels). Thus
 $$Z_{\Orth(\lkt)}(I_\Co,I_{\mathrm{dP}})_{H,\alpha,\mcc} = Z_{\Orth(\lkt)}(I_\Co,I_{\mathrm{dP}})_{H,\alpha}.$$
-The equality also holds after intersecting both centralizers with the chosen-component subgroup. For a member with larger Picard lattice, an element preserving its period preserves its chamber by @lem:chamber-preserved-on-period.
+The equality also holds after intersecting both centralizers with the chosen-component subgroup, giving $\Gamma^{\mathrm{dir}}_{\Co,2}(b)=\Gamma_{\mathrm{lab}}$. At any member the chamber stabilizer is a subgroup of the four-label centralizer, which gives the asserted inclusion; its strictness at the split-fibre member is @thm:chamber-subscript-image. For a member with larger Picard lattice, an element preserving its period preserves its chamber by @lem:chamber-preserved-on-period.
 :::
 
 ::: {.remark #rmk:root-arrangement-answered title="The root arrangement"}
@@ -729,6 +734,7 @@ So $\rho\le13$: if the sign is $+1$ at $11$ or at $19$, $\rho=12$; if it is $-1$
 
 Use the actual chamber of @def:labeled-centralizer-image, in the real Picard space of the member. At the one-node member $b_\star$ of @thm:direct-period-meets-minus-four, the restriction image of the chamber-preserving four-label centralizer in $\Orth^+(T_\Co)$ is a proper subgroup of the Heegner image. More generally, after the labelled identification of @thm:reflected-pair-integral-gluing, its image at a one-node member $b$ is
 $$
+\Gamma^{\mathrm{dir}}_{\Co,2}(b)=
 \Gamma^{\mathrm{Hdg}}_{\Co,2}\intersect
 \Stab_{\Orth^+(T_\Co)}(\Pic(\widehat X_b)\intersect T_\Co).
 $$

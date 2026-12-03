@@ -95,7 +95,7 @@ By @lem:d2-labelled-base-monodromy the group $\Gamma_\Co(B)$ of the presentation
 
 Let $p\colon B'\to B$ be a continuous map of arcwise connected, locally simply connected spaces, let $(\bL,\beta)$ be a local system of lattices (@def:local-system-of-lattices) on $B$, and let $s'\in B'$ with $p(s')=s$.
 Then the monodromy group (@def:transport-and-monodromy) of $p^{-1}\bL$ is $\rho\qty{p_*\pi_1(B',s')}$, the image in $\Aut(\bL_s,\beta_s)$ of the subgroup $p_*\pi_1(B',s')$ of $\pi_1(B,s)$.
-In particular it is contained in the monodromy group (@def:transport-and-monodromy) of $\bL$, and if $p$ is a covering of finite degree (@def:graded-object) then it has finite index (@def:index) in it.
+In particular it is contained in the monodromy group (@def:transport-and-monodromy) of $\bL$, and if $p$ is a covering of finite [degree]{.other-sense} then it has finite index (@def:index) in it.
 :::
 
 ::: {.proof}
@@ -208,7 +208,7 @@ is exact.
 
 Let $B=V/\PGL_3$ and $\bar B=[B/S_{10}]=[V/(\PGL_3\times S_{10})]$ be the effective presentation bases of @not:d2-plane-sextic-base. Then the quotient map $p\colon B\to\bar B$ is a principal $S_{10}$-bundle in the category of stacks: the morphism
 $$S_{10}\times B\too B\times_{\bar B}B,\qquad (\sigma,b)\longmapsto (b,\sigma b)$$
-is an equivalence, and $p$ is finite étale of degree (@def:graded-object) $10!=3\,628\,800$.
+is an equivalence, and $p$ is finite étale of [degree]{.other-sense} $10!=3\,628\,800$.
 Consequently the fundamental-group sequence of @lem:d2-label-lift(2) applies. The induced map of coarse spaces $V/\PGL_3\to V/(\PGL_3\times S_{10})$ is not asserted to be a covering; no freeness of the $S_{10}$-action on $B$ is used. The quotient $[V/(\SL_3\times S_{10})]$ is a different stack: its map to $\bar B$ is the $\mu_3$-gerbe of @not:d2-plane-sextic-base.
 :::
 

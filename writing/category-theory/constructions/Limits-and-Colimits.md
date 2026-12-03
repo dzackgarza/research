@@ -58,7 +58,7 @@ In an $\infty$-category admitting $J$-shaped colimits, the corresponding structu
 $
 \adj{\operatorname{Fun}(J,\mcc)}{\mcc}{\operatorname{colim}_J}{\Delta}.
 $
-Its mapping-space equivalence is natural in both the diagram and the target. A chosen colimit with its cocone has a contractible space of compatible universal choices [@Lur18c, Def. 7.1.1.18, Tag 05Q9]. To obtain a strict functor between specified categories presenting the homotopy theory, which representative of the induced map does the construction give for each arrow? How does it preserve composition on the nose, and how does its localization compare with the left adjoint?
+Its mapping-space equivalence is natural in both the diagram and the target [@Lur18c, Definition 7.1.1.18, Tag 05Q9]. The full subcategory of universal cocones is contractible: its objects are initial objects of the $\infty$-category of cocones under the fixed diagram, so [@Lur18c, Corollary 4.7.3.14, Tag 02HM] applies. To obtain a strict functor between specified categories presenting the homotopy theory, which representative of the induced map does the construction give for each arrow? How does it preserve composition on the nose, and how does its localization compare with the left adjoint?
 :::
 
 ## Named shapes {#sec-named-shapes}

@@ -122,8 +122,8 @@ For a specified relevant/irrelevant partition, the generalized Coxeter construct
 
 (3) The nine wall normals are linearly independent, so imposing the $k$ equations indexed by $S$ leaves a cone face of dimension $9-k$. In a finite-volume simplex with just one ideal vertex, every positive-dimensional projective face meets hyperbolic space, and its normal diagram is elliptic. At projective dimension zero the eight finite vertices are elliptic and the ideal vertex is parabolic. This gives the binomial count displayed above. Every Weyl orbit meets the closed chamber in exactly one point; applying this to relative interiors of the faces shows that distinct chamber faces represent distinct $W$-orbits of cones.
 
-::: {.remark #rmk:reflection-data-synthesis title="The mechanism, its hypotheses and its replacements"}
-The chamber of @thm:coble-cusp-chamber, its diagram and the parabolic subdiagrams with their orbits are the reflection data that determine the boundary of the compactification; the hypotheses under which the mechanism holds, every failure instance among the sibling work units with its evidence, and the replacements in use for the rows where the data fail are gathered in @sec-reflection-data-and-replacements.
+::: {.remark #rmk:reflection-data-synthesis title="Chambers and semitoroidal boundary strata"}
+At a fixed $0$-cusp, the boundary strata of a semitoroidal compactification correspond to the orbits of cones of its admissible semifan under the cusp stabilizer [@AE23, Theorem 5.13]. For a generalized Coxeter semifan, these cones depend on the relevance partition as well as on the reflection chamber. The cusp stabilizer images for the Coble and Enriques quotients are given in @sec-reflection-data-and-replacements.
 :::
 :::
 
@@ -138,14 +138,14 @@ $$
 \Delta \definedas \tfrac12\mathfrak c + \eps W, \qquad K_S+\Delta \equiv \eps W,
 $$
 and $(S,\Delta)$ is lc (hence slc): the two smooth curves form a simple normal crossings divisor, and their coefficients are at most one;
-5. hence $(S,\tfrac12\mathfrak c+\eps W)$ is a KSBA pair with $0<\eps\le\tfrac12$ exactly when $W$ is ample, which is the step the citations do not give; see the warning.
+5. hence $(S,\tfrac12\mathfrak c+\eps W)$ is a KSBA pair with $0<\eps\le\tfrac12$ exactly when $W$ is ample. The ampleness of $W$ follows from @thm:coble-pair-ksba.
 :::
 
 
 ::: {.proof}
 (1) is [@DK13], §8: the deck transformation fixes a smooth curve $W$ of genus $4$ and three isolated points, and the anti-canonical curve is mapped to a singular point of $D$; the ramification divisor of a double cover is its fixed curve, so the ramification of $\varphi_h$ is $W$.
 
-(2) reads the sign off the same passage: $\mathfrak c\in\abs{-2K_S}$ there, so $K_S = -\tfrac12\mathfrak c$ and $K_S+\tfrac12\mathfrak c\equiv0$; squaring gives $4K_S^2 = \mathfrak c^2 = -4$, hence $K_S^2 = -1$. On the blow-up of $\PP^2$ at the ten nodes of a rational sextic, $\mathfrak c$ is the proper transform (@def:strict-transform) $6H-2\sum_iE_i$ and $K_S = -3H+\sum_iE_i$, so $K_S\cdot E_i = -1$ and $\mathfrak c\cdot E_i = 2$.
+(2) Since $\mathfrak c\in\abs{-2K_S}$, one has $K_S+\tfrac12\mathfrak c\sim_\QQ0$. Squaring gives $4K_S^2 = \mathfrak c^2 = -4$, hence $K_S^2 = -1$. On the blow-up of $\PP^2$ at the ten nodes of a rational sextic, $\mathfrak c$ is the proper transform (@def:strict-transform) $6H-2\sum_iE_i$ and $K_S = -3H+\sum_iE_i$, so $K_S\cdot E_i = -1$ and $\mathfrak c\cdot E_i = 2$.
 
 (3) is immediate from (2): $(K_S+\eps W)\cdot E_i = -1+\eps(W\cdot E_i)$, and $W\cdot E_i\ge0$ because $E_i$ is a curve and $W$ is effective; the value is negative for $\eps$ small enough, so $K_S+\eps W$ is not nef and in particular not ample.
 
@@ -167,7 +167,7 @@ $$
 :::
 
 ::: {.proof}
-(1) Hurwitz's formula for the double cover $\varphi_h$, away from its contracted curve, reads $K_S = \varphi_h^*K_D + R$ with $R$ the ramification divisor, and $R = W$ by @prop:coble-pair-boundary(1). Since $D$ is anticanonically embedded --- a del Pezzo surface (@def:degree-of-del-pezzo-surface) of degree (@def:graded-object) $4$ in $\PP^4$ --- one has $K_D = -\mathcal O_D(1)$, so
+(1) Hurwitz's formula for the double cover $\varphi_h$, away from its contracted curve, reads $K_S = \varphi_h^*K_D + R$ with $R$ the ramification divisor, and $R = W$ by @prop:coble-pair-boundary(1). Since $D$ is an anticanonically embedded del Pezzo surface (@def:degree-of-del-pezzo-surface) of degree $4$ in $\PP^4$, one has $K_D = -\mathcal O_D(1)$, so
 $$
 W = R = K_S - \varphi_h^*K_D = K_S + \varphi_h^*\mathcal O_D(1) = K_S + 2h .
 $$

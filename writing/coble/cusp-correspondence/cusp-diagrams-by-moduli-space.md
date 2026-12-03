@@ -174,10 +174,7 @@ with $y_3 = -(2\alpha_1+3\alpha_2+4\alpha_3+6\alpha_4+5\alpha_5+4\alpha_6+3\alph
 
 : Isotropic vectors in $\fentwo$ and their divisibilities.
 
-The coordinates are the lattice database's own, printed for `Sterk.selected_isotropic_vectors()` in the basis $(a_1,\dots,a_8,e,e',f,f')$ of $\ten$ [@Ste91, (4.2.2)--(4.2.3), printed p. 16], and the same vectors stand beside the wall Gram matrices in the transcript of @prop:facet-angles-aegs; $y_3$ has square $-2$ as a vector of $E_8$, hence $-4$ in $E_8(2)$, and $y_4$ has square $-4$, hence $-8$, so $e'+f'$ of square $4$ and $2e'+f'$ and $2e+2f$ of square $8$ make the four vectors isotropic.
-Cusp $4$ has two printed representatives: the table gives the one its chamber is drawn at, $2e'+f'+y_4$, which is `Sterk.sterk4_cusp_vector()`, while `Sterk.selected_isotropic_vectors()` returns (4.2.3)'s $e'+2f'+y_4$; both have the divisibilities tabulated here and isometric reductions.
-An earlier printing of this table named $y_3$ by the single root $\overline\alpha_8$, which is of square $-4$ and does not make $e'+f'+\overline\alpha_8$ isotropic; the vectors above are the library's.
-The two divisibilities, and the reduction at each cusp, are computed in `computations/reports/coble_672-zero-cusp-sterk-two-run.txt`.
+The table represents the five classes of [@Ste91, Proposition 4.2.3, p. 16] in the basis $(a_1,\dots,a_8,e,e',f,f')$ of $\ten$, with the choices $y_3,y_4$ above. In $E_8$, these vectors have squares $-2$ and $-4$; their squares in $E_8(2)$ are therefore $-4$ and $-8$. Since $(e'+f')^2=4$ and $(2e'+f')^2=(2e+2f)^2=8$, the four vectors in rows $2$--$5$ are isotropic. For cusp $4$, Proposition 4.2.3 uses the form $e'+2f'+y_4$, whereas §4.3.8 uses $2e'+f'+y_4$. Exchanging $e'$ and $f'$ in the $U(2)$ summand identifies these representatives and their reductions. The two divisibilities and the reduction at each cusp are computed in `computations/reports/coble_672-zero-cusp-sterk-two-run.txt`.
 :::
 
 ::: {#fig-220-cusp-diagram .figure}
@@ -222,6 +219,6 @@ The four one-cusps incident to the zero-cusp of the degree-two K3 moduli space.
 The nine one-cusps incident to the zero-cusp of the degree-four K3 moduli space.
 :::
 
-::: {.remark #rmk:diagrams-use-the-mechanism title="The mechanism behind these diagrams"}
-The diagrams this page draws are the reflection data at the $0$-cusps of the three moduli spaces; the mechanism by which such data determine the boundary of the compactification, the hypotheses under which it holds, and the replacements in use where the data fail are gathered in @sec-reflection-data-and-replacements.
+::: {.remark #rmk:diagrams-use-the-mechanism title="Isotropic planes through a cusp"}
+For a primitive isotropic line $I$, primitive isotropic planes containing $I$ correspond to primitive isotropic lines in $K_I=I^\perp/I$. Their $\Stab_\Gamma(I)$-equivalence classes are the orbits under the image of $\Stab_\Gamma(I)$ in $\Orth(K_I)$. Passing to the $\Gamma$-orbit of the plane gives the map from these flag classes to the incident $1$-cusps. The cusp images and their reflection subgroups are given in @sec-reflection-data-and-replacements.
 :::

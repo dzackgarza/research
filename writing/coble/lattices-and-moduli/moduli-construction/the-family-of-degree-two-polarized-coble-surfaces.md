@@ -34,9 +34,9 @@ Let $S=\Bl_{p_1,\dots,p_{10}}\PP^2$ be a classical Coble surface, $f\colon X\to 
 $$h^2=4F_1\cdot R+R^2=4F_1\cdot R-2=2,\qquad h\cdot R=2F_1\cdot R+R^2=2F_1\cdot R-2,$$
 hence $F_1\cdot R=1$ and $h\cdot R=0$. Since $R$ is effective and orthogonal to $h$, the class $h$ is not ample.
 
-The dichotomy in (1) is [@CD89, Corollary 4.5.1] for Enriques surfaces. The Coble construction of [@DK13, §8] assumes that $S$ has no $(-2)$-curve, which excludes the degenerate alternative by (2). Whether this dichotomy holds for nodal Coble surfaces remains open.
+The dichotomy in (1) is [@CD89, Corollary 4.5.1] for Enriques surfaces. The Coble construction of [@DK13, §8] assumes that $S$ has no $(-2)$-curve, which excludes the degenerate alternative by (2). Does this dichotomy extend to nodal Coble surfaces?
 
-(4) Let $p_1,p_2,p_3$ be collinear nodes and $L$ the line they span. Since $L$ is a line and $\deg Z=6$, $L$ is not a component of $Z$, so its proper transform is a curve $R\subset S$ with class $H-E_1-E_2-E_3$; then $R^2=1-3=-2$ and $R\cdot K_S=-3+3=0$, so $R$ is a $(-2)$-curve with class in $K_S^{\perp}$. The sextic of @lem:d2-s10-not-free has exactly three nodes on the line $z=0$; the computation cited in (2) verifies that the three are collinear and that $R^2=-2$ and $R\cdot K_S=0$.
+(4) Let $p_1,p_2,p_3$ be collinear nodes and $L$ the line they span. The sextic $Z$ is irreducible of degree six, so $L$ is not a component of $Z$. Its proper transform is a curve $R\subset S$ with class $H-E_1-E_2-E_3$; then $R^2=1-3=-2$ and $R\cdot K_S=-3+3=0$. The sextic of @lem:d2-s10-not-free has exactly three nodes on the line $z=0$. Choose $i\in\{1,2,3\}$ and put $F_i=3H-\sum_{j\ne i}E_j$. By @lem:d2b-family-over-the-labelled-base(1), $F_i$ is nef, $F_i^2=0$, and $F_i\cdot K_S=0$. Since $F_i\cdot R=3-2=1$, the class $h=2F_i+R$ lies in $K_S^\perp$ and satisfies $h^2=2$ and $h\cdot R=0$. For every irreducible curve $C\ne R$, both $F_i\cdot C$ and $R\cdot C$ are nonnegative, so $h$ is nef. It is primitive because its square is $2$. Thus $(S,h)$ is a degenerate degree-two quasi-polarized Coble surface.
 :::
 
 ::: {.remark #rmk:d2b-decomposition-locus title="Where the degree-$2$ class decomposes"}
@@ -300,7 +300,12 @@ The actual equality with $R_{\gent}\cap\Orth^+(T_\Co)$ is @thm:gamma-co-is-the-s
 :::
 
 ::: {.remark #rmk:d2b-index-not-the-reverse-inclusion title="The index and the reverse inclusion"}
-Both are now established for the actual cover-retaining stack by @thm:gamma-co-is-the-stack-monodromy and @prop:d2b-index-exact. These statements do not compute the monodromy of a particular chosen plane-model family.
+For the universal degree-two cover stack,
+$$
+\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T_\Co),\qquad
+[R_{\gent}:\Gamma_{\Co,2}]=2
+$$
+(@thm:gamma-co-is-the-stack-monodromy, @prop:d2b-index-exact). The specified plane-model family has monodromy $\Gamma_\Co(B)$, as in @lem:d2b-family-over-the-labelled-base(4).
 :::
 
 ::: {.remark #rmk:d2-degree-two-vs-DK13 title="The moduli space $\mcm_\Co(2)$ of Dolgachev--Kondo"}
@@ -327,7 +332,7 @@ Reading 2 compares the chosen Coble class with an abstract Enriques-lattice clas
 
 1. **The intrinsic period space and presentation families.** The coarse variety $M_\Co$ of @not:coble-classical-moduli-space is distinct from $B_{\mathrm{pts}}=U/\PGL_3\cong B$. The latter carries the specified family of @lem:d2-unpolarised-family. The universal cover family on $\mathcal K^{\mathrm{an}}$ cannot descend to $M_\Co$: deck inertia would have to act trivially on a pullback from a space, whereas it acts by $-\id$ on $T_\Co$. This concerns descent of the universal family; it does not prohibit particular families over a coarse variety. The actual plane-presentation images and the universal image are compared in @thm:gamma-co-is-stable and @thm:gamma-co-is-the-stack-monodromy.
 2. **The comparison of the bases.** The map $B\to\bar B$ is the principal $S_{10}$-bundle of stacks of @lem:d2-labelling-cover; the coarse space of $\bar B$ is $V/(\PGL_3\times S_{10})$. The map $B\to B_{\mathrm{pts}}$ forgets the sextic and is an isomorphism (@prop:coble-node-configuration-presentation). The map $\bar B\to M_\Co$ forgets the plane presentation of the blown-up surface; it has additional identifications, including those proved in @prop:coble-plane-model-comparison(3). The base $B=V/\PGL_3$ has group $\Gamma_\Co(B)\subseteq\widetilde\Orth^+(T_\Co)$ and the unlabelled one $\Gamma_\Co(\bar B)\subseteq\Gamma_{10A_1}$, with $[\Gamma_\Co(\bar B):\Gamma_\Co(B)]=10!$ and $[\Gamma_{10A_1}:\widetilde\Orth^+(T_\Co)]=10!$ (@thm:gamma-co-is-stable(1), @lem:gamma-co-labelled-index, @thm:gamma-co-sextic-group(3)--(4)); both inclusions are open as equalities, at @qst:gamma-co-sign-is-realised.
-3. **The reverse inclusion for the degree-two family.** The actual equality with the positive restricted stabilizer is proved by @thm:gamma-co-is-the-stack-monodromy. Torelli on actual polarized isomorphism classes and the precise period locus are proved in @thm:coble-degree-two-torelli. This does not identify a particular family base with its period image.
+3. **The degree-two group and period locus.** The universal group is $\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T_\Co)$ (@thm:gamma-co-is-the-stack-monodromy). The period map is a bijection from classical polarized isomorphism classes onto $D_{\mathrm{cl}}/(R_{\gent}\cap\Orth^+(T_\Co))$ (@thm:coble-degree-two-torelli). The chosen plane-model family maps to this quotient with its own monodromy $\Gamma_\Co(B)$ (@lem:d2b-family-over-the-labelled-base).
 4. **Ample against nef.** [@AEGS25, §1] asks for an *ample* numerical polarization of degree $2$, whereas the degree-$2$ quasi-polarized Coble moduli space is defined with a *nef* class of square $2$ [@DK13, §7], called an almost polarization in [@Ste91, §2]. The two conditions differ on the boundary of the cone of curves: $h=F_1+F_2$ with $F_1,F_2$ nef is nef and big on a Picard-general surface (@prop:coble-degree-two-space(1)) but the degenerate split $h=2F_1+R$ with $R$ a $(-2)$-curve is not ample [@DK13, §7]. The full arithmetic divisor $\Delta_2$ is not the base of the smooth moduli problem: @lem:d2-degree-two-base proves the actual classical period image and refutes all-points surjectivity.
 5. **The compactification.** The compactification problem is to extend these families over the boundary and identify its Coble strata.
 :::
@@ -336,9 +341,9 @@ Reading 2 compares the chosen Coble class with an abstract Enriques-lattice clas
 
 
 
-1. The specified plane family and its local system are @lem:d2-unpolarised-family and @lem:d2-local-system. Its monodromy is $\Gamma_\Co(B)$; the universal group is computed in @thm:gamma-co-is-the-stack-monodromy.
-2. *The labels are a torsor of stacks, not a principal bundle of coarse spaces.* The finite-cover statement, formerly introduced without proof, is @lem:d2-labelling-cover, which proves the torsor statement for the quotient stacks and records that the induced map of coarse spaces is not a covering.
+1. The specified plane family of @lem:d2-unpolarised-family carries the local system of @lem:d2-local-system with monodromy $\Gamma_\Co(B)$. The universal cover stack has monodromy $\Gamma_\Co=\Orth^+(T_\Co)$ (@thm:gamma-co-is-the-stack-monodromy).
+2. *The labelling map.* The map $B\to\bar B$ is a principal $S_{10}$-bundle of stacks. Its induced map of coarse spaces is not a covering (@lem:d2-labelling-cover).
 3. *The degree-$2$ object is the Coble quasi-polarization.* The object retains the relative class $h_\Co$ of @def:coble-family-degree-two, with its fibre condition in @def:coble-polarization-classes. Its pullback is identified with the degree-two Enriques-lattice vector by @lem:d2-degree-two-polarization and the integral normalization in @thm:gamma-co-is-the-stack-monodromy. This is a lattice and boundary comparison, not a choice of an ample class on a second smooth Enriques quotient of the same K3 cover.
 4. *Normalization is an arithmetic statement.* The degree-two arithmetic quotient normalizes $\Delta_2$, whereas the actual smooth classical polarized period locus is a proper open locus in that normalization. @lem:d2-degree-two-base identifies the exact image and constructs a point of the full divisor with no smooth lift. The chosen family base is not identified with the entire divisor.
-5. *The map $B\to\bar B$ forgetting the order of the labels is a principal $S_{10}$-bundle of stacks.* @lem:d2-labelling-cover and @lem:d2-label-lift give its fundamental-group sequence. Thus $\Gamma_\Co(B)=\Gamma_\Co(\bar B)\cap\ker\bar\rho$ and $[\Gamma_\Co(\bar B):\Gamma_\Co(B)]=10!$. The projective image of the effective labelled family is full stable projective monodromy, with its integral sign still at issue (@thm:gamma-co-is-stable and @qst:gamma-co-sign-is-realised); the universal image is already the full positive group by the marked-family theorem.
+5. *Monodromy under the labelling cover.* The fundamental-group sequence of the principal $S_{10}$-bundle $B\to\bar B$ (@lem:d2-labelling-cover, @lem:d2-label-lift) gives $\Gamma_\Co(B)=\Gamma_\Co(\bar B)\cap\ker\bar\rho$ and $[\Gamma_\Co(\bar B):\Gamma_\Co(B)]=10!$. The projective image of the effective labelled family is full stable projective monodromy, with its integral sign still at issue (@thm:gamma-co-is-stable and @qst:gamma-co-sign-is-realised). The universal image is $\Orth^+(T_\Co)$ (@thm:gamma-co-is-the-stack-monodromy).
 :::

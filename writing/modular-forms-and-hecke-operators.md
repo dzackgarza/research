@@ -85,7 +85,7 @@ moving the cusp to infinity. If translation by $h$ lies in the resulting
 stabilizer, the local parameter is $q_h=e^{2\pi i\tau/h}$; this parameter depends on the cusp width $h$. At infinity for
 $\Gamma_0(N)$ and $\Gamma_1(N)$ the usual parameter is $q=e^{2\pi i\tau}$.
 These spaces are finite dimensional, with dimension formulas obtained from
-the geometry of the compact curve [@DS05, §§1.2, 3.5–3.6].
+the geometry of the compact curve [@DS05, §§1.2, 3.5–3.6; @Ser73, Chapter VII, for the full modular group].
 
 For a Dirichlet character $\chi$ modulo $N$, write $M_k(N,\chi)$ for the
 forms with transformation factor $\chi(d)(c\tau+d)^k$ on $\Gamma_0(N)$.
@@ -94,7 +94,7 @@ character gives $M_k(\Gamma_0(N))$.
 
 ## Hecke operators and eigenforms
 
-Hecke correspondences induce commuting operators on these spaces. For
+Hecke correspondences induce commuting operators on these spaces [@Shi94]. For
 $p\nmid N$, their normalized action on $f=\sum_{n\geq0}a_nq^n$ is
 
 $$
@@ -198,15 +198,22 @@ points [@Sil09, Prop. VI.5.4; @DS05, §1.4].
 
 ## Automorphic forms
 
-The adelic formulation places classical modular forms in the automorphic
-theory of $\operatorname{GL}_2$ over $\mathbb Q$. It makes the local Hecke
-operators and Euler factors part of the same representation-theoretic
-description. References are Serre's
-*A Course in Arithmetic*, Chapter VII; Shimura's *Introduction to the
-Arithmetic Theory of Automorphic Functions*; Bump's *Automorphic Forms and
-Representations*; and Stein's *Modular Forms, a Computational Approach*.
-The classical theory of modular forms is [@DS05], and the arithmetic of elliptic curves is [@Sil09].
+Let $\mathbb A_{\mathbb Q}$ be the adele ring of $\mathbb Q$. A weight-$k$
+modular form $f$ of level $\Gamma_0(N)$ and character $\chi$ adelizes to an
+automorphic form on $\operatorname{GL}_2(\mathbb A_{\mathbb Q})$. If $f$ is
+nonzero, cuspidal, and a Hecke eigenform, its adelization generates an
+irreducible cuspidal automorphic representation $\pi_f$
+[@Bum97, §3.6, Eq. (6.3) and Theorem 3.6.1]. At a prime $p\nmid N$, the spherical Hecke
+character of $\pi_f$ is determined by the classical Hecke eigenvalues and
+$\chi(p)$ [@Bum97, proof of Theorem 3.6.1]. In the unitary normalization,
+the local Euler factor satisfies
 
-Modular symbols give a finite linear-algebra construction of Hecke actions [@DS05, Chapter 5].
+$$
+L_p(s,\pi_f)=L_p\left(f,s+\frac{k-1}{2}\right)
+$$
+
+[@Bum97, §1.8, Eqs. (8.2)–(8.4)].
+
+Manin symbols present modular-symbol spaces by finitely many generators and relations [@Ste07, Chapter 8, Theorem 8.4 and the paragraph following it]. The Hecke action is computed on this presentation by reducing the symbols in the double-coset formula [@Ste07, §8.3; Chapter 7].
 
 How can one combine finite-index subgroup generators with modular-form and Hecke-algebra computations while retaining the level, character, coefficient ring, and cusp parameters?

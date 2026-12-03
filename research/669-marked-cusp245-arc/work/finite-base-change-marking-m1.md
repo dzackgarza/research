@@ -28,11 +28,11 @@ with the following properties.
    \[
    N\alpha=0,\qquad H\cdot\alpha=0,\qquad NH=0.
    \]
-5. The two involutions extend regularly to the stable completion.  The pure one-dimensional part \(D_0\) of the central marked exceptional cycle is a nonempty effective cycle, invariant under the second involution and contained pointwise in the fixed locus of the covering involution.  The limiting numerical polarization is obtained from the same relative divisor classes.
+5. The two involutions extend regularly to the stable completion.  The pure one-dimensional part \(D_0\) of the central marked exceptional cycle is a nonempty effective cycle, invariant under the second involution and contained pointwise in the fixed locus of the covering involution.  The relatively ample plurilog class is the one attached to the same two labeled divisors. Separate $\mathbb Q$-Cartier extensions of $H,R,D$ on this stable model remain a required comparison.
 
 Here \(m\) is a reference-fibre marking together with its Gauss--Manin transport, not a flat trivialization of a local system with nonzero monodromy.
 
-No coefficient-one assertion is made for the initial branch or after the function-field lift: the actual final-family logarithm is \(dN_0\), not automatically \(N_0\).  Ordinary contact with the discriminant does not determine the AE23 restricted-translation exponent; that exponent is included in \(d\), not set equal to one.  No irreducibility, genus-zero assertion, central conductor computation, or no-new-central-ramification assertion for \(D_0\) is used or made.
+No coefficient-one assertion is made for the initial branch or after the function-field lift: the actual final-family logarithm is \(dN_0\), not automatically \(N_0\).  Ordinary contact with the discriminant does not determine the AE23 restricted-translation exponent; that exponent is included in \(d\), not set equal to one.  The genus-zero stable root, its scheme comparison, and the full central branch/conductor formula remain requirements of `../problem.md`; this theorem is not a completion of that problem.
 
 ## 1. The corrected root and cusp plane
 
@@ -142,40 +142,113 @@ Therefore \(\exp(N_0/2)\notin R_{\rm gent}\), while \(\exp N_0\) lies in the dis
 
 Finally, \(\eta\) lies in the \(U(2)\) block, so its discriminant class is the label-2/\(S_1\) class, as required for 245.  Multiplication by \(d\) preserves skewness, the Type II nilpotence, commutation, orthogonality, and discriminant triviality.
 
-## 3. Simultaneous realization on an actual family
+## 3. Simultaneous realization on an actual algebraic family
 
-The construction uses the repaired forward family lift, not the inverse contracted-pair/cover equivalence.
+Use the construction in
+[corrected-cusp245-marking.md](corrected-cusp245-marking.md),
+Section 4, with the original \(\eta,\lambda,\alpha_{10}\) above.
 
-1. The forward Horikawa map \(\Phi:B\to U\) is dominant by `generic-fibre-dominance-completion.md` (D1--D3).  Chevalley gives a nonempty Zariski-open \(V\subset U\) contained in its actual image.  Choose this \(V\) before choosing a curve.
-2. At a very general point \(p\) of the prescribed Type II stratum, choose \(p\) regular on the normalized closure, smooth on the reduced discriminant, and with the residual quotient a local analytic isomorphism.  The tangent-controlled algebraic-branch lemma gives an integral algebraic branch \(C\) through \(p\), with generic point in \(V\) and contact order one.  The hypotheses \(p\in D\) and \(dq_p\ne0\), omitted in the first version of that lemma, are included here.  Contact order one in the reduced discriminant is used only for the boundary-chart application.  It is **not** used to identify the logarithm.  AE23's Type II enlargement has its own restricted-translation coordinate, and Section 2 leaves its positive exponent undetermined.
-3. Since \(\eta_C\in V\subset\Phi(B)\), the generic fibre of \(\Phi\) is nonempty.  The repaired lifting argument (`generic-fibre-lift-candidate.md`, Lemma 1.1 and Theorem 3.1) gives a finite extension \(K'/K\) and a genuine pulled-back one-node Horikawa family over a punctured normalization \(C'^\circ\).  It includes both regular involutions, the relative degree-four line bundle, the flat effective exceptional divisor, the contracted pair, and their integral local systems.  Write the AE23 restricted-translation logarithm on this arithmetic Type II branch as \(mN_0\), with \(m\in\mathbf Z\).  Membership in the degree-two group gives its integrality, and nontriviality of Type II degeneration gives \(m\ne0\); after choosing the orientation consistent with degeneration, \(m>0\).  Let \(r\) be the ramification index of the selected point over \(p\).  Pullback multiplies this logarithm by \(r\).  Thus the lifted actual family has \(mrN_0\); no coefficient-one assertion is made.
-4. Choose a reference fibre and a full marking compatible with the arithmetic marking.  Here `thm:B24/B25` is used only within its stated scope: the fully marked actual one-node tuple space has period space \(O\), and its integral monodromy is the same positive congruence group \(R_{\rm gent}\cap O^+\).  By `thm:reflected-pair-integral-gluing`, simultaneously impose the actual labels in Section 1.1.  Flatness of \(H\) and \([D]\) and equivariance of Gauss--Manin preserve these identities along the arc.  Sections 1 and 2 therefore concern one and the same marked local system, not two separate dictionaries.
-5. The pulled-back family has its limiting mixed Hodge structure on the Type II extension.  Its logarithm \(mrN_0\) satisfies \(F^p\to F^{p-1}\); equivalently, this is the Hodge-shift property of the logarithm of local monodromy of an admissible weight-two VMHS.  Extension by zero on the algebraic invariant part causes no additional Hodge component.
+1. Shrink the actual forward Horikawa parameter space to the locus
+   with smooth transverse \(R,D\), then take an actual full
+   cohomology level cover and the finite refinement placing its
+   monodromy in a neat subgroup. This removes the full-lattice
+   kernel and finite invariant-side ambiguity; a coarse period
+   cover alone would not do so.
+2. In a projective toroidal compactification of that period cover,
+   take the proper closure of the graph of the actual parameter
+   morphism. Its projection is surjective by properness and
+   dominance. Select an algebraic curve through a point over the
+   245 divisor with generic point in the actual graph, and
+   normalize it. Its punctured part carries the given cover
+   tuple, both regular involutions, \(H\), and its fixed root.
+3. If the neat central subgroup is generated by \(\exp(cN_0)\)
+   and its disk coordinate has order \(k>0\) on this normalized
+   branch, its full logarithm is \(ckN_0\). Every later
+   ramification index \(r_i\) multiplies this logarithm. In the
+   notation of the theorem,
+   \[
+    d=ck\prod_i r_i .
+   \]
+   Thus the integer called \(m\) for the initial arithmetic
+   branch in the earlier version is \(ck\); it is not silently
+   set equal to one.
 
-The involution commutation also follows now from geometry: the actual fibrewise automorphisms and Gauss--Manin monodromy commute.  The explicit matrix calculation is an independent check, not the reason invoked in place of the geometry.
+Contact in this proof is contact with the zero section of the
+toroidal disk bundle, not with the codimension-eight Baily--Borel
+curve. The separate analytic contact-one construction in
+[global-marking.md](global-marking.md), Section 4, uses the
+pre-residual chart and the specified full lift
+\(\operatorname{id}_S\oplus\exp(N_{0,T})\); it is not an
+algebraization of the curve just selected.
 
-## 4. Effective central specialization and regular involutions
+A reference-fibre marking identifies the actual labels with the
+ones in Sections 1--2 and extends equivariantly on the universal
+cover. At any actual K3 period,
+\(F^2=\mathbb C\omega\), \(F^1=\omega^\perp\), and
+\((N_0\omega,\omega)=0\) by skewness. This proves the filtration
+shift. An exact nilpotent orbit is a separate arithmetic
+certificate, not a consequence of Griffiths transversality.
 
-Fix \(0<\kappa<1\) and sufficiently small \(\epsilon>0\).  Write \(\mathcal Q\) for the relative branch divisor, so that \(\mathcal Q+\mathcal D=2\mathcal H\), and take the two marked divisors \((\mathcal Q,\mathcal D)\).  On each punctured fibre,
+## 4. The prescribed stable completion and effective root
+
+For rational \(0<\kappa<1\), the actual pair
+\((X,\epsilon R+\kappa\epsilon D)\) has ample log divisor
+\(\epsilon(R+\kappa D)\), as proved by the intersection calculation
+in corrected-cusp245-marking.md, Section 5. The volume is
+\(\epsilon^2(14+4\kappa-2\kappa^2)\), and the labels are effective
+Cartier divisors on the generic smooth family. ABIP v2,
+Definitions 2.7, 2.11, 2.12 and Theorem 2.13, therefore supply
+the two-marked stable completion after finite extension.
+Its local ramification belongs to \(d\).
+
+Adaptation, when used, is applied to the actual section
+\(aR+a\kappa D\) of \(\mathcal O(a(R+\kappa D))\).
+AE23, Section 3B, and AET23, Theorem 3.14 and Claim 3.15,
+allow further finite base change at this step. A general section
+of a high multiple would define a different generic pair.
+Hassett--Tschinkel Theorem 35 supplies same-trait Kulikov
+existence for full unipotent monodromy, not same-trait
+adaptation of these labels.
+
+On the stable family each generic involution extends by the
+proper diagonal of the stable-pair stack. Separatedness makes
+the extension unique, and the same uniqueness proves the
+involution and commutation relations. The scheme-theoretic
+root closure is flat over the DVR and lies in the closed
+covering fixed scheme. If \(F\) is its ordinary central fibre,
+then
 \[
- B_\kappa=\mathcal Q+\kappa\mathcal D
- =(1-\kappa)\mathcal Q+2\kappa\mathcal H
+ \chi(\mathcal O_F)=1,\qquad
+ \deg_{\mathcal L_0}[F]_1=2b\epsilon(1-\kappa)>0
 \]
-is ample for the standard one-node numerical reason, and the small-coefficient pair is stable.  ABIP Definitions 2.11--2.12 and Theorem 2.13 ([arXiv:2108.07402v2](https://arxiv.org/html/2108.07402v2)) apply to **this supplied family**: they give properness of the fixed-dimension, fixed-volume, two-divisor stable functor over seminormal bases.  After any required further base change, properness supplies a central stable family over the chosen trait.  If a further finite cover is used to remove finite local inertia or make the monodromy unipotent, include that cover as well.  Incorporate the positive integer \(m\) and all this ramification into the integer called \(d\) in the theorem.  The same winding calculation gives final logarithm \(dN_0\).
+for a Cartier multiple
+\(\mathcal L=\mathcal O(b(K+\epsilon R+\kappa\epsilon D))\).
+Thus its central fundamental cycle is effective and nonzero.
 
-Each involution preserves the family and both marked divisors.  Its pullback of a stable limit is another stable limit, so separatedness gives a unique extension of the automorphism and its inverse over the trait.  Hence both involutions are regular on the completed family and preserve the limiting numerical class \(\mathcal H=(\mathcal Q+\mathcal D)/2\).
+The relative-Mumford label, this ordinary fibre, its pure
+curve, and its scheme-theoretic image under a contraction
+must still be compared. If the zero-dimensional torsion in
+\(\mathcal O_F\) has length \(\ell\), the pure curve has
+arithmetic genus \(\ell\). The genus-zero target requires
+\(\ell=0\); discarding embedded structure does not prove it.
+Likewise only the weighted log divisor is known to be
+\(\mathbb Q\)-Cartier on the stable model. The separate
+extensions are proved on the regular adapted model and
+remain to be compared after contraction.
 
-The central marked exceptional fibre need not be pure; this was a genuine defect of the old genus argument.  I therefore discard its zero-dimensional embedded part and let \(D_0\) be the associated pure one-dimensional cycle.  It is nonempty: the associated central marked divisor in a two-marked stable family is one-dimensional, and its support is nonempty by properness over the base.  It is effective by construction.  The fixed subscheme of the covering involution is closed and contains the generic exceptional family, hence contains its closure and then \(D_0\); similarly the second involution preserves the closure and \(D_0\).  No purity stronger than this cycle assertion, no irreducibility, and no arithmetic-genus conclusion is needed for the compatible-marking theorem.
-
-The root and monodromy statements are on the punctured fibres and their integral VMHS.  Effectivity of \(D_0\) is on the central stable fibre of the same completed degeneration.  Thus every datum in the theorem exists on one family after the recorded finite base change.
+The actual stable plurilog section ring and its invariant
+ring commute with central and finite base change by
+corrected-cusp245-marking.md, Section 6. The full central
+branch/conductor formula and stable-root genus requirement
+remain those of the original problem.
 
 ## 5. Exact computations and scope
 
-Run, from the directory containing this file,
+The retained arithmetic records were produced from the directory containing this file by
 ```sh
 python3 compatible_marking_check.py
 python3 sterk_radical_check.py
 ```
-Both exit zero.  The first independently verifies the full 22-dimensional K3 formulas: \(\psi(w_9)=\alpha\), the displayed \(\ell\)-vector, primitivity, all intersection identities, commutation, and discriminant actions.  The second derives the radical from the Sterk Gram kernel and verifies the \(11\)-dimensional \(N_0\) matrix and normal-generator comparison.  Their outputs are in `compatible_marking_check.out` and `sterk_radical_check.out`, including the three independently recomputed plane labels \([2,5,4]\).
+The retained outputs record exit status zero.  The first independently verifies the full 22-dimensional K3 formulas: \(\psi(w_9)=\alpha\), the displayed \(\ell\)-vector, primitivity, all intersection identities, commutation, and discriminant actions.  The second derives the radical from the Sterk Gram kernel and verifies the \(11\)-dimensional \(N_0\) matrix and normal-generator comparison.  Their outputs are in `compatible_marking_check.out` and `sterk_radical_check.out`, including the three independently recomputed plane labels \([2,5,4]\).
 
-This resolves the compatible-marking assignment itself and supplies its actual finite-base-changed family realization.  It refutes the old \(w_9\)-transport as a valid lift, but does not assert nonexistence of other cusp-245 arcs.  Nor does it determine coefficient-one monodromy for the initially selected branch, a full central ramification/conductor theorem, purity or genus zero of the central root curve, the \(\kappa=1\) stable contraction, a regular action of `w_{alpha_10}` on an unchanged root-effective model, or exhaustion of cusp-245 stable objects.  Those statements are separate from the marking theorem proved above.
+The preceding argument supplies the compatible marking on the actual finite-base-changed family, with all the factors in $d$ recorded.  It refutes the old \(w_9\)-transport as a valid lift, but does not assert nonexistence of other cusp-245 arcs.  Nor does it determine coefficient-one monodromy for the initially selected branch, a full central ramification/conductor theorem, purity or genus zero of the central root curve, the \(\kappa=1\) stable contraction, a regular action of `w_{alpha_10}` on an unchanged root-effective model, or exhaustion of cusp-245 stable objects.  Those statements are separate from the marking theorem proved above.

@@ -417,7 +417,7 @@ $$
 \per_T\colon \mcm_T \too \Gamma_T\backslash D(Q)
 $$
 is an algebraic open embedding with image $\Gamma_T\backslash\bigl(D(Q) - \mch_T\bigr)$, where $\mch_T$ is the arrangement of hyperplanes $r^{\perp Q}$ for roots $r$ orthogonal to $H$ and not lying in $L$.
-When $T$ is a nodal (@def:nodal-enriques-surface) type, $\per_T$ is moreover an isomorphism of orbifolds onto $P\Gamma_T\backslash(D(Q) - \mch_T)$ [@YZZ25 §1, §3.2, §3.3, §6.2].
+When the sextics of type $T$ have only nodes, $\per_T$ is moreover an isomorphism of orbifolds onto $P\Gamma_T\backslash(D(Q) - \mch_T)$ [@YZZ25 §1, §3.2, §3.3, §6.2].
 :::
 
 ::: {.proof}

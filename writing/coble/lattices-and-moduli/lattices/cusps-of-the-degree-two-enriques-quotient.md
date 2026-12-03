@@ -450,7 +450,7 @@ $$
 let $\Gamma(2)\definedas\ker\qty(\SL_2(\bZ)\too\SL_2(\bF_2))$ act on $\bZ^2$ and on $\PP^1(\bZ)$, and let $\Lambda\definedas\generators{A,B,-\id}$.
 Then $\Lambda\leq\Gamma(2)$, and for a primitive (@def:primitive-embedding) $(a,c)\in\bZ^2$:
 
-1. there is $\lambda\in\Lambda$ with $\lambda(a,c)$ equal to $\pm(1,0)$ if $a$ is odd and $c$ even (@def:even-bilinear-form), to $\pm(0,1)$ if $a$ is even and $c$ odd, and to $\pm(1,1)$ if $a$ and $c$ are both odd;
+1. there is $\lambda\in\Lambda$ with $\lambda(a,c)$ equal to $\pm(1,0)$ if $a$ is odd and $c$ [even]{.other-sense}, to $\pm(0,1)$ if $a$ is even and $c$ odd, and to $\pm(1,1)$ if $a$ and $c$ are both odd;
 2. every element of $\Gamma(2)$ is congruent to the identity modulo $2$ and therefore preserves the class of a vector modulo $2$ and sign, so the $\Gamma(2)$-orbits on $\PP^1(\bZ)$ are exactly the three classes $[1:0]$, $[0:1]$, $[1:1]$, and each of them is a single $\Lambda$-orbit of primitive vectors;
 3. $\mu$ is not congruent to the identity modulo $2$; it carries $[1:0]$ to $[1:1]$, and fixes $[0:1]$; and every element of $\generators{\Lambda,\mu}$ preserves the parity of the first coordinate, so that $\generators{\Lambda,\mu}$ has exactly two orbits (@def:group-orbit) on $\PP^1(\bZ)$, the primitive lines $[a:c]$ with $a$ odd and those with $a$ even.
 
@@ -762,6 +762,24 @@ It holds in particular when $\rho(H) = \Stab_{\rho(\Gamma^K_\En)}(c)$: when the 
 Transitivity of the kernel $K = \ker\rho$ on the fibre is **sufficient** for a single $\gent$-orbit there: $K\subseteq\gent_c$ by @prop:gamma-en-two-index, so $K$ transitive gives $\Gamma_c = K\cdot H$, whence $\rho(\Gamma_c) = \rho(H)$, and the criterion holds because $M_c\subseteq\rho(\Gamma_c)$. It is **not necessary**, and the obstruction is exactly the lifting of $M_c$: $\gent_c/K\cong M_c$ acts on the set of $K$-orbits in the fibre, the fibre is one $\gent_c$-orbit exactly when that action is transitive, and $M_c$ may permute several $K$-orbits cyclically. That is why the criterion is stated with $\rho(H)$ and not with $K$, and why $K$-transitivity is a sufficient but not a necessary condition.
 What the criterion needs is the image of $\Stab_{\Orth(\ten)}(x)$: by @lem:line-stabilizer-image that image *is* the stabilizer of the class — $M_c$ at the $\gent$ level — so the criterion holds with equality and the finite count $5 = 1+4$ is the number of $0$-cusps of $\fentwo$, not merely a count of $\rho(\gent)$-orbits on classes.
 
-For primitive isotropic planes, the order-$1$ case is impossible and the order-$4$ case occurs by @prop:ten-plane-classes. Together with the order-$2$ case, their integral orbit classification gives the nine $1$-cusps described above.
+*Saturation and a bounded rank-four enumeration.*
+Let $L$ be a nondegenerate integral lattice of rank $r$ with Gram matrix $G$, and let the rows of a $2\times r$ integer matrix $B$ be a basis of a totally isotropic plane $\varPi\subset L$. Put
+$$
+\varPi^*\definedas\varPi_\QQ\cap L^\vee,\qquad
+R\definedas\operatorname{row}_{\ZZ}(BG),\qquad
+R^{\mathrm{sat}}\definedas(R\tensor\QQ)\cap\ZZ^r.
+$$
+The map $\varPi_\QQ\to\operatorname{row}_{\QQ}(BG)$ sending a vector to its pairings with the fixed basis of $L$ identifies $\varPi$ with $R$ and $\varPi^*$ with $R^{\mathrm{sat}}$. Hence
+$$
+\varPi^*/\varPi\cong R^{\mathrm{sat}}/R.
+$$
+Its order is the product of the two nonzero Smith invariant factors of $BG$. Applying the same saturation calculation to the rows of $B$ itself shows that $\varPi$ is primitive in $L$ exactly when that product for $B$ is $1$.
+
+The script `computations/reports/coble_gammaEn2-plane-strata.py` applies these two tests in the rank-four summand $U\oplus U(2)$ of $\ten=U\oplus U(2)\oplus E_8(2)$. It enumerates pairs of primitive isotropic vectors with coordinates in $[-3,3]$, retaining the pairs that span a primitive totally isotropic plane. The stored transcript `computations/reports/coble_gammaEn2-plane-strata-run.txt` gives $1\,040$ unordered basis presentations with $|\varPi^*/\varPi|=2$, and no presentations of order $1$ or $4$ in that box. Distinct bases of the same plane contribute distinct presentations, so $1\,040$ is not a count of planes or of arithmetic orbits. The plane $\varPi_1=\generators{e,e'}$ of @prop:ten-plane-classes is an order-two example. The bounded enumeration concerns only the four coordinates of this summand; a calculation in the full rank-twelve lattice also has the $E_8(2)$ coordinates.
+
+*Reduction and halving questions.*
+What reduction relates a primitive isotropic plane in $\ten$ to the rank-four summand? For the proposed halving argument, can one choose a primitive vector $w\in\varPi\cap U(2)$? If such a vector is available, is the next half-vector integral in $\ten$? The existence and primitivity of $w$ and the integrality of the subsequent halving are separate conditions.
+
+For primitive isotropic planes, the order-$1$ case is impossible and the order-$4$ case occurs by @prop:ten-plane-classes. Together with the order-$2$ case, their integral orbit classification gives the nine $1$-cusps described above. These conclusions use that classification, independently of the bounded rank-four enumeration.
 
 :::
