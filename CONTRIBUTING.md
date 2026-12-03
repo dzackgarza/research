@@ -1144,6 +1144,29 @@ talks, docstrings, issue bodies, and plan cards) follows the
 Cite its codes (`PR-30`, `DEF-26`, `SYM-1`, …) in commits and review. This
 section fixes the mechanisms that the policy leaves to the house.
 
+### Agent-written mathematical prose
+
+Throughout this project, agents state the mathematics directly. Give the
+hypotheses, conclusion, and argument the reader needs. Keep the steps of a
+proof in logical order. Omit accounts of how the agent reached them.
+Remove ornamental analogies, dramatic transitions, claims of elegance or
+importance, and conclusions that merely restate the display. These rules
+govern agent contributions. The author chooses and writes any narrative
+framing. Preserve it when editing the author's text.
+
+### Comments, annotations, and working notes
+
+In margin comments, review findings, collaborator notes, and issue or
+handoff notes, lead with the fact, discrepancy, or open question. Attach
+it to the relevant passage. Include a hypothesis, source locator, or
+pending decision when the recipient needs it. Stop there.
+
+Beside the Halphen citation, write “MZ21, Thm. 1.1 treats pairs
+$(Y,\theta)$. The draft cites it for unmarked $M_{H,2}$.” Beside the cusp
+map, “Computed on $F_{\mathrm{Co},2}$. The display uses $F_{\mathrm{Co}}$.”
+Cut background already on the page, the sequence of sources consulted,
+and explanations of results the recipient proved.
+
 ### Moduli functors and coarse spaces
 
 Use $\mathcal{M}$ for a moduli problem defined as a functor. For example,
