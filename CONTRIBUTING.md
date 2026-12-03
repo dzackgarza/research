@@ -1144,6 +1144,23 @@ talks, docstrings, issue bodies, and plan cards) follows the
 Cite its codes (`PR-30`, `DEF-26`, `SYM-1`, …) in commits and review. This
 section fixes the mechanisms that the policy leaves to the house.
 
+### Moduli functors and coarse spaces
+
+Use $\mathcal{M}$ for a moduli problem defined as a functor. For example,
+$\mathcal{M}_{\mathrm{En}}$ denotes the Enriques moduli problem itself.
+Use $\mathcal{F}$, with the appropriate subscript, for a moduli functor
+associated to K3 surfaces. Reserve ordinary $F$, as in $F_{2d}$, for the
+coarse moduli space, identified up to isomorphism with its period quotient.
+
+For a lattice $T$ with period domain $\mathcal{D}_T$ and a subgroup
+$\Gamma \leq \mathrm{O}(T)$, write
+
+$$
+F_T := \mathrm{O}(T) \backslash \mathcal{D}_T,
+\qquad
+F_{\Gamma_T} := \Gamma \backslash \mathcal{D}_T.
+$$
+
 ### The book
 
 The book is the Quarto site in `writing/.book`, which links in
