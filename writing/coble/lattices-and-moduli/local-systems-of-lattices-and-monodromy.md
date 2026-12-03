@@ -1,6 +1,6 @@
 # Local systems of lattices and monodromy {#sec-local-systems-of-lattices}
 
-Throughout this chapter $B$ is an arcwise connected, locally simply connected topological space, and a *local system* on $B$ is a sheaf of abelian groups that is locally isomorphic to a constant sheaf [@Voi07a, Definition 9.8].
+Let $B$ be an arcwise connected, locally simply connected topological space. A *local system* on $B$ is a sheaf of abelian groups that is locally isomorphic to a constant sheaf [@Voi07a, Definition 9.8].
 
 ::: {.lemma #lem:local-system-on-interval title="A local system on an interval is constant"}
 
@@ -166,7 +166,7 @@ a homomorphism because $\psi^{-1}$ is one. Hence the set of (2) is $\varphi(G)=\
 ::: {.corollary #cor:monodromy-of-the-descended-local-system title="The descended local system $(U\times\Lambda)/G$ on a free quotient has monodromy group $G$"}
 
 Let $G\iscontainedin\Orth(\Lambda)$ be a subgroup acting freely and properly discontinuously on $U$, let $\bL$ be the descent to $X=U/G$ of the constant system $\underline\Lambda_U$ with the equivariant structure $g\cdot(u,\lambda)\definedas(gu,g\lambda)$, and let $\rho$ be its monodromy representation.
-Then $\rho(\pi_1(X,x))=G$: the monodromy group of $\bL$ is $G$ itself and not a proper subgroup of it.
+Then $\rho(\pi_1(X,x))=G$.
 :::
 
 ::: {.proof}
@@ -179,7 +179,7 @@ This is @lem:monodromy-of-a-descended-local-system(3) with $\varphi$ the inclusi
 The phrase "the local system on $X$ that descends the constant system on $U$" names a local system only together with its equivariant structure, and by @lem:monodromy-of-a-descended-local-system(3) its monodromy group is $G$ only when that structure is faithful.
 Take $U=\CC$, let $G=\ZZ$ act by translations, and take the trivial equivariant structure $g\cdot(u,\lambda)=(gu,\lambda)$ on $\underline\Lambda_U$.
 Then $X$ is the space $\CC/\ZZ$; the descended system is the constant local system on it, and its monodromy group is trivial rather than $\ZZ$, which is @lem:monodromy-of-a-descended-local-system(3) with $\varphi$ the trivial homomorphism.
-The assertion of research#803 is therefore false with the descent datum left unspecified, and what it asserts is true of the pair consisting of the $G$-covering $\pi\colon U\to X$ and a faithful $\varphi$.
+
 :::
 
 ::: {.remark #rmk:monodromy-of-the-coble-lattice title="Application to the universal Coble local system"}
@@ -653,7 +653,7 @@ The inclusions $T\injects\Lambda$ and $S\injects\Lambda$ are primitive (@def:pri
 By @cor:liftable-automorphisms, the elements of $\Stab_{\Orth(T)}(h)$ are exactly the isometries of $T$ that extend to an isometry of $\Lambda$ fixing $S$ pointwise, that is, the elements of the image of $\operatorname{res}_T$; the same corollary gives the two inclusions.
 :::
 
-::: {.remark #rmk:pointwise-stabilizer-mechanism title="The step that uses unimodularity"}
+::: {.remark #rmk:pointwise-stabilizer-mechanism title="Unimodularity and the pointwise stabilizer"}
 
 In the proof of @thm:pointwise-stabilizer-is-discriminant-kernel, an element $y\in T^\#$ is the component $x_T$ of an element $x\in\Lambda$, the isometry $g$ fixes the other component $x_S$, and $g_\QQ(y)-y$ is the difference $g(x)-x$ of two elements of $\Lambda$.
 Unimodularity enters only through @lem:components-in-a-primitive-splitting (3).

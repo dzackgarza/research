@@ -21,4 +21,4 @@ f\longmapsto\widetilde e
 $$
 and fixes $E_8(2)$. Both images are isotropic and their pairing is two. Their coordinate matrix in the basis $(\widetilde e,\widetilde f,h)$ has a $2\times2$ minor equal to $-1$, so its image is primitive. Exchanging $e,f$ in the source and $\widetilde e,\widetilde f$ in the target gives the second presentation; this is the explicit intertwiner of @prop:nodal-embedding-forms [@CDL25, Definition 5.6.3, p. 561].
 
-This primitive embedding supplies the lattice-period morphism. Identifying its quotient with a particular nodal-surface family, a chosen-curve family or a polarized family requires the group and forgetful-map comparison of @qst:nodal-family-period-comparison. The integral embedding calculation alone does not prove that those geometric morphisms are injective or that their stacks are equivalent.
+For the corresponding nodal-surface, chosen-curve and polarized functors, the injectivity of the geometric morphisms and the equivalence of their stacks remain open (@qst:nodal-family-period-comparison).

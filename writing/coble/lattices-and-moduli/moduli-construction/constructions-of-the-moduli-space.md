@@ -29,13 +29,13 @@ Here $\rho_{\ten}$ is the discriminant representation; the displayed factors pre
 The quotient $F^K_{\En} = \bD(\ten)/\Gamma^K_{\En}$, with $\Gamma^K_{\En} = \Orth(\ten)$ the group $\Gamma_{\mathrm{Enr}}$ of [@AEGS25, Def. 2.6], has two $0$-cusps $(10,10,0)_1$, $(10,8,0)_1$ and two $1$-cusps $(8,8,0)_0$, $(8,6,0)_0$ [@AEGS25, §3.2, Fig. 3]. The quotient $\fentwo = \bD(\ten)/\gent$, with $\gent = \Gamma^K_{\En}\intersect\Gamma_{\dP}$, has five $0$-cusps [@AEGS25, §3]. Throughout, $\Gamma_\En$ denotes the stable group $\widetilde\Orth^+(\ten)$, also written $\Orth^+(\ten)^*$ (@def:gamma-co-groups, @sec-heegner-line, @thm:normalization, @def:gamma-co-en).
 The group $\Gamma_\Co$ is the monodromy group of the VHS on the universal family over the moduli stack $\mcM_\Co$ (@def:coble-moduli-functor, @def:gamma-co-groups(1)), and $\fco = \bD(T_\Co)/\Gamma_\Co$; the base $B=V/\PGL_3$ of @def:coble-family-unpolarized carries a family whose monodromy group is $\Gamma_\Co(B)$ (@def:gamma-co-groups(1)), and the morphism $B\to\mcM_\Co$ it induces carries $B$ into the open classical substack, is not full and is not injective on isomorphism classes, so it is not an equivalence (@prop:coble-plane-model-comparison(1)--(3)); by @prop:d2a-family-is-universal-nowhere it is universal over no open substack of $\mcM_\Co$.
 
-The objects and actual local systems are those of @sec-coble-families-d2. The arithmetic period quotient for the polarized group is the normalization of the corresponding Heegner divisor, not the base of every degree-two family (@lem:d2-degree-two-base).
+The objects and local systems are those of @sec-coble-families-d2. The arithmetic period quotient for the polarized group is the normalization of the corresponding Heegner divisor, not the base of every degree-two family (@lem:d2-degree-two-base).
 The universal cover-stack monodromy is $\Gamma_\Co=\Orth^+(T_\Co)$, by @thm:gamma-co-is-the-stack-monodromy. The labelled presentation has group $\Gamma_\Co(B)\subseteq\widetilde\Orth^+(T_\Co)$, and the unlabelled presentation has group $\Gamma_\Co(\bar B)\subseteq\Gamma_{10A_1}$, with relative index $10!$ (@thm:gamma-co-sextic-group). Neither presentation realizes the whole universal image. The equality of the labelled group with the stable positive group remains a separate question (@qst:gamma-co-sign-is-realised).
 The group $\Gamma_{\Co,2}$ of the classical degree-two cover stack $\mathcal K_2^{\mathrm{an},\mathrm{cl}}$ is $R_{\gent}\cap\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy. The full restricted Enriques group $R_{\gent}=\bar\rho^{-1}(P)$ also contains a component-reversing reflection (@thm:coble-monodromy-versus-enriques(2)), so it is twice as large.
 The stable subgroup $\widetilde\Orth^+(T_\Co)$ is the kernel of the action on $A_{T_\Co}$ of each of the groups $\Gamma^{\mathrm{Hdg}}_\Co$ and $\Gamma^\theta_\Co$ of @sec-gamma-co-comparison, and both inclusions are strict, of index $\abs{W(E_8)} = 696\,729\,600$ (@prop:gamma-co-heegner-strict, @prop:theta-co-index).
 
 ::: {#rmk:coble-arithmetic-group-description .remark title="The group $\Gamma_{\Co,2}$, explicitly"}
-The actual monodromy is $\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T_\Co)=\bar\rho^{-1}(P)\cap\Orth^+(T_\Co)$, of index $134\,912$ in the full orthogonal group and $67\,456$ in its positive subgroup. See @thm:gamma-co-is-the-stack-monodromy and @thm:coble-monodromy-versus-enriques. The component condition cannot be dropped.
+The actual monodromy is $\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T_\Co)=\bar\rho^{-1}(P)\cap\Orth^+(T_\Co)$, of index $134\,912$ in the full orthogonal group and $67\,456$ in its positive subgroup. See @thm:gamma-co-is-the-stack-monodromy and @thm:coble-monodromy-versus-enriques.
 :::
 
 \begin{tikzcd}[column sep=large, row sep=large]
@@ -96,7 +96,7 @@ Let $Y = \PP^1\times\PP^1$ with the involution $\tau(x,y) = (-x,-y)$, and let $B
 
 ## Period domains
 
-By passing to the K3 cover, one can embed $\fco$ into an arithmetic quotient of a 9-dimensional Hermitian symmetric domain of type $\rm{IV}$.
+The K3 cover gives the period map to the arithmetic quotient of the nine-dimensional type-IV domain of $T_\Co$.
 Let $\lkt = U^3 \oplus E_8^2$ be the canonical K3 lattice.
 
 ::: {.definition #def:type-iv-period-domain title="Type IV period domain and its arithmetic quotients" defines="$\Omega_T$; $\bD(T)$; $\bD(T)/\Gamma$; $\Orth^+(T)^*$"}
@@ -234,7 +234,7 @@ Let $D_{\mathrm{cl}}^{\mathrm{un}}\subset D_{T_\Co}^+$ be the periods of K3 cove
 $$
 M_\Co=\mcm_\Co=D_{\mathrm{cl}}^{\mathrm{un}}/\Orth^+(T_\Co).
 $$
-This is the classical Coble moduli variety of [@DK13, Proposition 3.2], with its identification of geometric points with surface isomorphism classes supplied by the following lemma. A plane presentation and a labelling of its exceptional curves are not retained. The notation does not assert a universal surface or cover family over this variety.
+This is the classical Coble moduli variety of [@DK13, Proposition 3.2], with its identification of geometric points with surface isomorphism classes supplied by the following lemma. A plane presentation and a labelling of its exceptional curves are not retained.
 :::
 
 ::: {.lemma #lem:d2a-coble-moduli-quotient title="The classical Coble moduli space as a period quotient"}
@@ -345,7 +345,7 @@ Take the product of these varieties and restrict to the nonempty open locus of t
 =\frac{6^2+3\cdot6}{2}-10=17.
 \]
 
-By YZZ, Introduction and §2.1, every component of \(\Sigma_{10}\) has dimension 17. The closure within \(\Sigma_{10}\) of each row is consequently a component. Different rows cannot be dense in the same irreducible component: disjoint dense constructible subsets of an irreducible Noetherian space would contain intersecting nonempty opens. The finite union of the five rows exhausts \(\Sigma_{10}\), so there are exactly five components. In fact equisingular deformation preserves the component degrees and internal genera, by simultaneous normalization of a nodal equisingular family; the dimension argument already establishes the component count without needing that additional fact.
+By YZZ, Introduction and §2.1, every component of \(\Sigma_{10}\) has dimension 17. The closure within \(\Sigma_{10}\) of each row is consequently a component. Different rows cannot be dense in the same irreducible component: disjoint dense constructible subsets of an irreducible Noetherian space would contain intersecting nonempty opens. The finite union of the five rows exhausts \(\Sigma_{10}\), so there are exactly five components. In fact equisingular deformation preserves the component degrees and internal genera, by simultaneous normalization of a nodal equisingular family.
 
 Only the first row is the rational irreducible nodal Severi locus. The numerical equality in @cor:ten-nodal-sextic-dimension is valid for every row, but equality of the loci, primitive lattices, or period groups does not follow from that equality.
 
@@ -386,7 +386,7 @@ More precisely, writing \(\Delta=\{r_1,\dots,r_{10}\}\), the finite group \(O(P,
 | \(3+3\) | 2 | \(2^9\) | \(S_9\) |
 | \(4+1+1\) | 4 | \(2^7\) | \((S_4\times S_4)\rtimes C_2\) |
 
-In each two-component case there is a single nonzero glue word, with intersection support of size 5, 8, or 9. Its stabilizer is precisely the product of symmetric groups on the support and its complement. In the last case, the two line words have \(H\)-coordinate one, each with five node coordinates; their supports share the unique line–line node and otherwise are disjoint four-element sets (the two line–quartic intersections). Their sum is the even \(H\)-coordinate quartic word. An allowed permutation fixes or interchanges the two line words, so it fixes the line–line node and the sole quartic self-node, and independently permutes the two four-element sets with the option of exchanging them. This proves the final group. These are exact marked arithmetic stabilizers on \(P\), not an assertion about geometric monodromy or about surjectivity of arbitrary restriction maps from the whole K3 lattice.
+In each two-component case there is a single nonzero glue word, with intersection support of size 5, 8, or 9. Its stabilizer is precisely the product of symmetric groups on the support and its complement. In the last case, the two line words have \(H\)-coordinate one, each with five node coordinates; their supports share the unique line–line node and otherwise are disjoint four-element sets (the two line–quartic intersections). Their sum is the even \(H\)-coordinate quartic word. An allowed permutation fixes or interchanges the two line words, so it fixes the line–line node and the sole quartic self-node, and independently permutes the two four-element sets with the option of exchanging them. This proves the final group. These are the marked arithmetic stabilizers on \(P\).
 
 
 :::
@@ -475,7 +475,7 @@ If some $g\in\Gamma_W$ acts nontrivially on $A_P$ --- in particular if its signe
 Let $g\in\Gamma_W$ be such an element, with $\psi\definedas\restrictionof{g}{P}$, $\varphi\definedas\restrictionof{g}{Q}$ and class actions $\bar\psi$, $\bar\varphi$; here $g(P) = P$ because $\Gamma_W$ normalizes $W(L)$, whose generators determine the classes $r_i$ up to sign (@prop:sextic-group-as-normalizer). The isometry $g$ preserves $P\oplus Q$ and $\Lambda_1$, hence preserves $H_0$, which projects isomorphically onto $A_P$: put $\gamma\definedas p_Qp_P^{-1}$, so that $H_0$ is the graph of $\gamma$ over $A_P$. For $x\in A_P$ the class $(x,\gamma x)$ lies in $H_0$, hence so does $(\bar\psi x,\bar\varphi\gamma x)$, and a graph meets the fibre over $\bar\psi x$ in one point: $\bar\varphi\gamma x = \gamma\bar\psi x$. If $\bar\psi\neq\id$ then $\bar\varphi$ is not the identity on $\gamma(A_P)$, hence $\varphi\notin\discriminantkernel{Q} = \discriminantkernel{T_\Co}$. Since $\Gamma_{10A_1} = \Gamma_W|_Q$ (@prop:sextic-group-as-normalizer), it contains this $\varphi$; and $\widetilde\Orth^+(T_\Co)\subseteq\discriminantkernel{T_\Co}$ by its definition (@def:gamma-co-groups). Finally $\bar\psi[r_i/2] = [\pm r_j/2]\neq[r_i/2]$ for $i\neq j$, because $r_j\mp r_i$ has a coordinate equal to $1$ and so is not in $2P$.
 :::
 
-::: {.remark #rmk:coble-moduli-functor title="Two quotients in the source, and which one $\Gamma_\Co$ is the monodromy of"}
+::: {.remark #rmk:coble-moduli-functor title="Plane presentations and intrinsic Coble moduli"}
 
 The source gives both quotients, in the same section. For lattice polarized K3 surfaces --- isomorphism classes of pairs $(X,j)$ with $j\colon M\injects\operatorname{Pic}(X)$ a primitive embedding --- the arithmetic period quotient described by the source is
 $$\mcm_{\mathrm{K3},M} = \mathcal D(N)/\Orth(N)^*, \qquad \Orth(N)^* = \ker\bigl(\Orth(N)\too\Orth(A_N)\bigr),$$
@@ -496,7 +496,7 @@ with both inclusions strict (@lem:ten-a1-permutation-forces-strictness and the i
 The ten nodes determine the sextic in a fixed plane by Bézout. The actual plane-model forgetful functor is not full and is not injective on isomorphism classes, by the explicit Bertini and Cremona comparisons in @prop:coble-plane-model-comparison. Thus plane presentations and intrinsic surfaces are already proved to be different moduli objects. The arithmetic model $\Gamma^{\mathrm{cong}}_{\Co,2}\intersect\Orth^+(T_\Co)$ of $\Gamma_{\Co,2}$ is a different group (@thm:coble-monodromy-versus-enriques).
 The actual polarized group contains the stable positive group and equals $R_{\gent}\cap\Orth^+(T_\Co)$, by @thm:gamma-co-is-the-stack-monodromy. It is not contained in the plane-presentation bound $\Gamma_{10A_1}$ (@prop:coble-monodromy-equality-false). The particular labelled polarized family has monodromy $\Gamma_\Co(B)$ and maps to the actual stack, so its image is contained in the actual group.
 
-The remaining unknown in this question is exactly the index-one-or-two central-sign question for the specified resultant-square-root family $B$, owned by research#663. The equation-marked family and the universal cover stacks have their separately proved images; replacing $B$ by either of them changes the question.
+For the specified resultant-square-root family over $B$, the equality of integral images is equivalent to realization of the central sign $-\id$ (@qst:gamma-co-sign-is-realised).
 :::
 
 ::: {.proposition #prop:sextic-root-lattice-counts title="Root lattices of plane sextics"}

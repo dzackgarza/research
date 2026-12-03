@@ -73,16 +73,16 @@ $$
 The double coset set controlling the split of the full $\Orth(\ten)$-orbit by the preimage subgroup is therefore a singleton, and the orbit does not split.
 :::
 
-::: {.question #qst:coble_root_orbit_uniqueness title="A5: are the $(-2)$ vectors of $\ten$ with Coble complement one $\gent$-orbit?"}
+::: {.question #qst:coble_root_orbit_uniqueness title="Are the $(-2)$ vectors of $\ten$ with Coble complement one $\gent$-orbit?"}
 
 A **Coble root** is a $(-2)$ vector $\alpha\in\ten$ with $\alpha^{\perp\ten}\cong T_\Co$, and $\delta$ is one, with $\delta^{\perp\ten} = T_\Co$ itself (@lem:coble-heegner-vector).
 The question is whether the Coble roots are one orbit (@def:group-orbit) under $\gent$, the group of the degree-$2$ Enriques family: in the notation of @def:gamma-co-groups it is $\gent = \rho^{-1}(M)$, for $\rho$ the discriminant representation (@def:discriminant-rep) and $M$ the subgroup of $\Orth(A_{\ten},q_{\ten})$ preserving the two summands, and [@AEGS25, Defs. 2.6--2.7] define it as the image of the isometries of the K3 lattice that commute with the Enriques involution and fix the degree-$2$ polarization.
 Sterk writes this group $\Gamma$, and it is $\gent$ and not $\Orth(\ten)$ by @prop:sterk-group-identification(1); the full group contains it with index $2^7\cdot17\cdot31 = 67\,456$ (@prop:gamma-en-two-index).
 That difference is the whole content of the question, since a single $\Orth(\ten)$-orbit can split into several $\gent$-orbits, so the single $\Orth(\ten)$-orbit of $(-2)$ vectors [@Nam85, Thm. 2.13] is not an answer.
-The alternative outcome that the programme could use is a list of the $\gent$-orbits of Coble roots with a proof that they are distinct.
-The use made of it is that of research#648: a semitoroidal structure of $\fentwo$ restricts to the Heegner divisor of a Coble root, and that restriction is one compactification of the Coble locus only when the roots it runs over lie in one orbit.
 
-**Answered, yes: @thm:coble-root-orbit-uniqueness-published, which is [@Ste91, 2.10 and the sentence after it] with the proof at [@Ste91, 3.3] and [@Ste91, 3.6].**
+A semitoroidal structure of $\fentwo$ restricts to the Heegner divisor of a Coble root. Transitivity identifies the restrictions for all Coble roots.
+
+The answer is affirmative by @thm:coble-root-orbit-uniqueness-published [@Ste91, 2.10, 3.3 and 3.6].
 :::
 
 ::: {.theorem #thm:coble-root-orbit-uniqueness-published title="The $(-2)$ vectors of $\ten$ are one $\gent$-orbit"}
@@ -92,13 +92,13 @@ Let $\delta = u-w\in\ten$ be the Heegner vector of @lem:coble-heegner-vector.
 1. The set $R_- \definedas \theset{\alpha\in\ten \st \alpha^2 = -2}$ is one $\gent$-orbit of $\ten$, namely the orbit of $\delta$.
 2. The Coble roots are the $(-2)$ vectors of $\ten$, and they are one $\gent$-orbit.
 
-The statement is [@Ste91, 2.10 and the sentence after it], proved at [@Ste91, 3.6] on [@Ste91, 3.3], for Sterk's group $\Gamma$; that group is $\gent$ (@prop:sterk-group-identification(1)), so the statement transfers to $\gent$ and to no larger group.
-Sterk records it as the analogue of the full-group statement [@Nam85, Thm. 2.13], which is a different and weaker statement; item (1) also gives @thm:coble-heegner-line-unique, without the route through [@Daw22] taken there.
+The statement is [@Ste91, 2.10 and the sentence after it], proved at [@Ste91, 3.6] on [@Ste91, 3.3], for Sterk's group $\Gamma$; that group is $\gent$ (@prop:sterk-group-identification(1)), so the statement transfers to $\gent$.
+Sterk compares this with full-group transitivity [@Nam85, Theorem 2.13]. Part (1) also implies @thm:coble-heegner-line-unique.
 :::
 
 ::: {.proof}
 
-*The three identifications.* Sterk's set is the set in (1), his group is $\gent$, and his vectors are the Coble roots of (2); the identifications are (i)--(iii) and the rest of the proof is his.
+Sterk's root set, group and vectors agree with those in (1)--(2), as follows.
 
 **(i) Lattice and signs.** By [@Ste91, 1.3] the K3 lattice is $L = \mathbf H^{\oplus 3}\oplus E_8(-1)^{\oplus 2}$ with the Enriques involution (@def:enriques-surface) $I\colon (m,m',h)\mapsto (m',m,-h)$, and its anti-invariant lattice is
 $$
@@ -106,7 +106,7 @@ L_- = \theset{(m,-m,h) \st m\in M,\ h\in\mathbf H} \cong \mathbf H\oplus M(2) = 
 $$
 for $M = \mathbf H\oplus E_8(-1)$, of signature $(2,10)$ [@Ste91, 1.3, 1.4].
 That is $\ten = U\oplus U(2)\oplus E_8(2)$ summand by summand, with the same signs: $\mathbf H = U$, and $E_8(-2)$ is the negative-definite $E_8$ with its form doubled, which is $E_8(2)$ for the $E_8$ of @def:enriques-lattice, negative definite as that definition says and as [@AEGS25, §2.3] repeats, where the same lattice is written $T_\En = (12,10,0)_2$.
-No form is negated and none is rescaled, so $R_-$ is the set of $(-2)$ vectors of $\ten$ and the class of vectors in @qst:coble_root_orbit_uniqueness is the same class on both sides.
+$R_-$ is the set of $(-2)$ vectors of $\ten$ and the class of vectors in @qst:coble_root_orbit_uniqueness is the same class on both sides.
 
 **(ii) Group.** Sterk's $\Gamma$ is the image in $\Orth(L_-)$ of
 $$
@@ -114,22 +114,22 @@ $$
 $$
 where $e+f\in L_+ = M(2)$ has square $4$ [@Ste91, §2], and [@Ste91, Prop. 2.7] characterises it as the set of isometries whose discriminant action preserves the two summands $\tfrac12\mathbf H(2)/\mathbf H(2)$ and $\tfrac12 E_8(-2)/E_8(-2)$ of $L_-^*/L_-$.
 Read on $\ten$ these are the definition of $\gent$ [@AEGS25, Def. 2.6] and its description by the summands $A_{U(2)}$ and $A_{E_8(2)}$ of $A_{\ten}$, which is @prop:sterk-group-identification(1), (2).
-In particular no statement below is for $\Orth(\ten)$, of which $\Gamma$ has index $2^7\cdot17\cdot31 = 67\,456$ [@Ste91, Rem. 2.12] (@prop:gamma-en-two-index).
+The index of $\Gamma$ in $\Orth(\ten)$ is $2^7\cdot17\cdot31=67\,456$ [@Ste91, Remark 2.12] (@prop:gamma-en-two-index).
 
 **(iii) The class of vectors.** A $(-2)$ vector is primitive: if $\alpha = k\beta$ with $\abs{k}\geq 2$, then $\alpha^2 = k^2\beta^2$ is divisible by $4$, the lattice being even (@def:even-bilinear-form).
 Hence the set in (2) is a subset of $R_-$ that contains $\delta$ (@lem:coble-heegner-vector) and is $\gent$-invariant, since an isometry carries $\alpha^{\perp\ten}$ to an isometric lattice; so it equals $R_-$ as soon as $R_-$ is one orbit, and (2) follows from (1).
 
-**Integral discriminant-kernel transitivity.** Apply @thm:stable-roots-of-doubled-unimodular-summand to $L_-=U\perp E(2)$ with $E=U\perp E_8$ even unimodular of signature $(1,9)$. This gives $\delta^{\perp L_-}\cong I_{2,9}(2)$, and transitivity on the actual vectors of square $-2$ under $\ker\rho_{L_-}$. Since $\gent$ is the discriminant preimage of the block stabilizer, it contains this kernel. This proves (1) and hence (2). Sterk's conclusion thus follows also from Allcock's Lemma 1 (arXiv:math/9905166, manuscript p. 2) and Nikulin's Theorem 3.6.3 (printed pp. 144--145), without the additional hypothesis verification for [@Ste91, 3.3].
+**Integral discriminant-kernel transitivity.** Apply @thm:stable-roots-of-doubled-unimodular-summand to $L_-=U\perp E(2)$ with $E=U\perp E_8$ even unimodular of signature $(1,9)$. This gives $\delta^{\perp L_-}\cong I_{2,9}(2)$, and transitivity on the actual vectors of square $-2$ under $\ker\rho_{L_-}$. Since $\gent$ is the discriminant preimage of the block stabilizer, it contains this kernel. This proves (1) and hence (2). Sterk's conclusion thus follows also from Allcock's Lemma 1 (arXiv:math/9905166, manuscript p. 2) and Nikulin's Theorem 3.6.3 (printed pp. 144--145).
 :::
 
-::: {.remark #rmk:coble-root-orbit-uniqueness-conventions title="What could have differed from Sterk's setting, and does not"}
+::: {.remark #rmk:coble-root-orbit-uniqueness-conventions title="Lattice, group and period-domain conventions"}
 
-Three conventions could have made [@Ste91, 2.10] say something else about this lattice, and each is checked in the proof above.
+
 The sign: the set is $\theset{x \st x^2 = -2}$ and not $\theset{x \st x^2 = 2}$, on $L_- = \mathbf H\oplus\mathbf H(2)\oplus E_8(-2)$, which is $\ten$ with the signs of @def:enriques-lattice and of [@AEGS25, §2.3].
-The group: Sterk's $\Gamma$ is $\gent$, of index $67\,456$ in $\Orth(\ten)$, and neither $\Orth(\ten)$ nor Namikawa's group is substituted for it.
+The group: Sterk's $\Gamma$ is $\gent$, of index $67\,456$ in $\Orth(\ten)$.
 The vectors: they are vectors of the lattice and not lines, and not classes modulo $\ten$, so (1) is the statement @thm:coble-heegner-line-unique gives only after projectivising.
 
-One thing does differ, and it is the period domain rather than the lattice: Sterk's $\Omega_-$ is the union of the two components of the period domain, and $\Gamma$ contains the isometry $-\id_{\mathbf H}\oplus\id$ interchanging them [@Ste91, Rem. 2.9], whereas $\bD(\ten)$ is one component (AEGS 2025, Def. 2.5).
+Sterk's $\Omega_-$ is the union of the two components of the period domain, and $\Gamma$ contains the isometry $-\id_{\mathbf H}\oplus\id$ interchanging them [@Ste91, Rem. 2.9], whereas $\bD(\ten)$ is one component (AEGS 2025, Def. 2.5).
 That element is $\sigma_U = -\id_U\oplus\id_{U(2)}\oplus\id_{E_8(2)}$, which acts trivially on $A_{\ten}$ because $U$ is unimodular, so it lies in $\ker\rho\subseteq\gent$ (@prop:sterk-group-identification(2)) and the two descriptions of the group agree on it.
 The orbit statement is about the action on the lattice, so it is unaffected by which of the two quotients of the period domain one forms.
 :::
@@ -165,7 +165,7 @@ $$
 Its discriminant action is nontrivial, so it is outside the stable group. These are the reflection criteria of @prop:gamma-co-reflective-set.
 :::
 
-The former notation $\widetilde\Orth^+(T_\Co)^\En(\delta)$ denoted the full restriction image $R_{\gent}$. It is retired: its tilde and plus did not impose either the discriminant-kernel condition or the period-component condition. The geometric equality is
+The universal degree-two monodromy is
 $\Gamma_{\Co,2}=R_{\gent}^{+}$ by @thm:gamma-co-is-the-stack-monodromy.
 
 ::: {.proposition #prop:gamma-en-two-gluing title="Discriminant description of $\gent$"}
@@ -238,7 +238,7 @@ The lattice $\generators{-2}\oplus E_8$ is negative definite (@def:definiteness)
 For the last claim, $\id_U\oplus(-\id_{E_8})$ fixes $h\in U$ and acts on $A_{\sen}\cong C/2C$ as in @prop:twisted-unimodular-discriminant, by the identity on $U/2U$ and by $x\mapsto -x\equiv x$ on $E_8/2E_8$.
 :::
 
-::: {.lemma #lem:gco-orbit-transfer title="The $G_\Co$ orbit decomposition lives on the $S_\En$ summand"}
+::: {.lemma #lem:gco-orbit-transfer title="The $G_\Co$ action on the $S_\En$ summand"}
 
 By @prop:tco-as-twist $T_\Co = B(2) = \generators{2}\oplus U(2)\oplus E_8(2)$, so $T_\Co = \generators{\zeta}\perp S_\En$ with $\zeta^2 = 2$ and $S_\En = U(2)\oplus E_8(2)$, and discriminant forms add over orthogonal sums (@def:orthogonal-sum):
 $$
@@ -325,7 +325,7 @@ For $x = (a,y)$ one has $b(x,[h/2]) = b(a,[h/2])$, which is $0$ for $a\in\theset
 By the table in (2), the first value occurs on $135 + 120 = 255$ classes and the second on $2 + 270 = 272$ classes, so the $H$-orbits have lengths $1$, $255$ and $272$.
 :::
 
-::: {.corollary #cor:coble-heegner-orbit-refinement title="How the two orbit decompositions refine one another"}
+::: {.corollary #cor:coble-heegner-orbit-refinement title="Refinement of the two orbit decompositions"}
 
 In the notation of @thm:coble-heegner-finite-orbits, the $H$-orbit of length $255$ is the union of the $G_\Co$-orbits of lengths $135$ and $120$, and the $H$-orbit of length $272$ is the union of those of lengths $2$ and $270$.
 For an isotropic class $x$ whose $G_\Co$-orbit has length $n$ and whose $H$-orbit has length $m$,
