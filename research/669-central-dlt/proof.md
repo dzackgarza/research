@@ -16,6 +16,8 @@ The original global-dlt question is resolved by a positive fixed-root theorem an
 
 6. **Additional monodromy-scope check (`checks/log-monodromy-counterexample.md`)**. The abstract F4 shape has Euler characteristic $24$ and the expected unramified Type II two-end form. These necessary conditions alone do not produce a smoothing comparison; the fixed-locus obstruction still prohibits promoting that family to the accepted punctured K3 arc. This complements rather than duplicates the conclusion that no generic regularity or arithmetic invariant produces the adapted model.
 
+7. **Root-purity countermodel (`checks/root-purity-k3-countermodel.md`)**. A flat projective quartic-K3 family contains a smooth rational twisted cubic on each punctured fibre, with hyperplane degree $3$ and square $-2$. Elimination gives its exact ideal and $I:t=I$ certifies parameter-torsion-free flatness. The central ideal decomposes as $(w,F)\cap(w^2,y,xw,x^2)$: the nonzero class of $w$ is killed by $(x,y,w)$, so the embedded module has length one at the node. Its pure central plane nodal cubic has arithmetic genus one, while total Euler characteristic is one. This defeats flatness, positive degree and canonical central K3 as a proof of pure genus zero or the divisorial/scheme comparison. The central quartic is irreducible with exactly two $A_1$ singularities. No prescribed Coble action, cusp marking or exact KSBA labels are present, so this does not decide the original full marked existence question.
+
 ## Checks actually performed
 
 - Independent mathematical reading of AEGS Proposition 4.8 and Example 4.16 at the primary source, including the exchanged components, two-torsion conductor gluing, divisor-model hypotheses, slc and relative positivity.
@@ -28,6 +30,7 @@ The original global-dlt question is resolved by a positive fixed-root theorem an
 - `stable_proj_checks.py`: exit 0 with all exact checks and byte-identical output.
 - `verify_scoped_counterexample.py`: exit 0 with 16 checks and byte-identical output.
 - ABIP Definition 2.7 was independently read at source to verify the marked-support obstruction; the conductor counterexample was used to restrict the older formula rather than erase its support theorem.
+- The Singular verifier reproduced ideal generation, quotient flatness, primary decomposition, torsion annihilation and central singularity computation; the independent Python verifier checked parametrization, generic determinants, adjunction, quadratic determinants and the embedded/genus arithmetic. Both exited 0 with byte-identical outputs.
 - No suite, render, compilation or QC gate was run.
 
 ## Exact remaining obligations
