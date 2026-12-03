@@ -39,7 +39,7 @@ Finally, by [@CDL25, Prop. 5.4.6], for each lattice of rank \( 10+n \) in @fig:c
 Thus the data of integral affine structures, and hence dlt and stable models, can be understood by studying restrictions of the K3 boundary data described in [@AE22].
 
 ```{=latex}
-\todoinline{For \(n=1\), the coarse space parametrizes marked Coble surfaces \autocite[Prop.~5.4.6]{CDL25}. For each \(n\), the period image is open in an irreducible closed subset of codimension \(n-1\) in \(\Gamma_{\mathrm{Enr}}^\sharp\backslash\mathcal H(-2)\) \autocite[p.~554, paragraph following Prop.~5.4.6]{CDL25}.}
+\todoinline{For \(n=1\), the coarse space parametrizes marked Coble surfaces \autocite[Prop.~5.4.6]{CDL25}. Each lattice-polarized period locus is open in a closed irreducible subset of codimension \(n-1\) in \(\Gamma_{\mathrm{Enr}}^\sharp\backslash\mathcal H(-2)\) \autocite[p.~554, paragraph following Prop.~5.4.6]{CDL25}. Open in the programme: \href{https://dzackgarza.github.io/research/coble/coble-moduli/coble-families-research-program.html\#qst:coble-n-moduli-comparison}{which surface families realize each component, with what image and integral stabilizer}; \href{https://dzackgarza.github.io/research/coble/coble-moduli/coble-families-research-program.html\#qst:coble-n-semifan-identification}{which restrictions of the K3 boundary data give their integral affine structures, dlt models and stable pairs} \autocite{AE22}.}
 ```
 
 :::
@@ -101,7 +101,7 @@ Open subsets of these moduli spaces are referenced in the literature, e.g. in [@
 [@MZ21] constructs \( M_{H, 2} \), showing it is a toric variety of dimension 9, and [@Zan23] studies the GIT stability of index 2 Halphen pencils in \( {\PP}^2 \), toward a GIT compactification of \( M_{H, 2} \).
 
 ```{=latex}
-\todoinline{The toric moduli space parametrizes \href{https://dzackgarza.github.io/research/coble/adjacent-programs/halphen-index-2-moduli-program.html\#def:halphen-marked-res}{marked pairs} \((Y,\theta)\) \autocite[Thm.~1.1]{MZ21}. The draft uses unmarked \(M_{H,2}\).}
+\todoinline{The nine-dimensional toric space parametrizes \href{https://dzackgarza.github.io/research/coble/adjacent-programs/halphen-index-2-moduli-program.html\#def:halphen-marked-res}{pairs \((Y,\theta)\) with a chosen rational bisection} \autocite[Thm.~1.1]{MZ21}. The GIT construction concerns index-two plane pencils \autocite{Zan23}. The \href{https://dzackgarza.github.io/research/coble/adjacent-programs/halphen-index-2-moduli-program.html\#qst:halphen-family-period-comparison}{comparison with unmarked \(M_{H,2}\)} involves two forgetful maps, one forgetting the bisection and one the plane presentation.}
 ```
 
 

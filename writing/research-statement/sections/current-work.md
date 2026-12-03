@@ -32,7 +32,7 @@ I construct the period domain
 which is birational to the moduli space of Coble surfaces with \( n=1 \) boundary component constructed as a GIT quotient \( ({\PP}^2)^{10}{ \mathbin{/\mkern-6mu/}}\PGL_3 \). The moduli space \( \fco \) is an arithmetic quotient of a Hermitian symmetric domain of Type IV, and thus admits semitoroidal compactifications, including the canonically defined Baily-Borel compactification \( \overline{ F_{\Co} }^{\operatorname{BB}} \).
 
 ```{=latex}
-\todoinline{The displayed quotient has dimension 12. The \href{https://dzackgarza.github.io/research/coble/lattices-and-moduli/moduli-construction/the-moduli-functor.html\#prop:coble-plane-models-are-double-point-sextics}{sextic node locus} has dimension 9 and \href{https://dzackgarza.github.io/research/coble/lattices-and-moduli/lattices/monodromy-groups.html\#thm:gamma-co-sextic-group}{forgetful degree} \(12{,}951{,}552\) for unlabelled models.}
+\todoinline{The ten nodes of an integral rational sextic give a \href{https://dzackgarza.github.io/research/coble/lattices-and-moduli/moduli-construction/the-moduli-functor.html\#prop:coble-plane-models-are-double-point-sextics}{nine-dimensional locus} in the twelve-dimensional configuration quotient. Forgetting the unlabelled plane model has \href{https://dzackgarza.github.io/research/coble/lattices-and-moduli/lattices/monodromy-groups.html\#thm:gamma-co-sextic-group}{generic degree \(12{,}951{,}552\)}.}
 ```
 
 :::
@@ -46,7 +46,7 @@ Furthermore, I extend this to a morphism
 on their Baily-Borel compactifications.
 
 ```{=latex}
-\todoinline{The \href{https://dzackgarza.github.io/research/coble/lattices-and-moduli/moduli-construction/constructions-of-the-moduli-space.html\#prop:enriques-nodal-coble-heegner}{image} lies on the \((-2)\)-Heegner divisor, outside the smooth Enriques locus \autocite[§3]{DK13}. The \href{https://dzackgarza.github.io/research/coble/stable-limits/polarizing-divisors-for-coble-moduli.html\#thm:coble-semitoroidal-normalized-closure}{extension theorem} gives a finite map to the closure.}
+\todoinline{The \href{https://dzackgarza.github.io/research/coble/lattices-and-moduli/moduli-construction/constructions-of-the-moduli-space.html\#prop:enriques-nodal-coble-heegner}{period image} is the \((-2)\)-Heegner divisor in \(F_{T_{\En}}\); the smooth Enriques locus is its complement \autocite[§3]{DK13}. The \href{https://dzackgarza.github.io/research/coble/lattices-and-moduli/lattices/restricted-stabilizers-and-normalization.html\#prop:gamma-co-images}{restricted group} is \(\Orth(T_{\Co})\). On Baily--Borel compactifications, \(\eta\) is the \href{https://dzackgarza.github.io/research/coble/stable-limits/polarizing-divisors-for-coble-moduli.html\#thm:coble-semitoroidal-normalized-closure}{finite normalization map onto the image closure}.}
 ```
 
 To determine the stratification of \( \overline{ F_{\Co} }^{\operatorname{BB}} \), I apply the *mirror moves* of [@AE22], which are encoded in @fig:mirror-moves-coble-simplified-tikz.
@@ -83,7 +83,7 @@ I have extended \( \eta \) to a morphism \( \tilde \eta: \overline{  F_{\Co} }^{
 I determined that that the Coble cusps correspond to \( U\oplus E_8^2 \), the lattice with invariants \( (18, 0, 0)_1 \) in @fig:220-cusps-diagram.
 
 ```{=latex}
-\todoinline{The display uses \(F_{\Co}\). The \href{https://dzackgarza.github.io/research/coble/coble-moduli/cusp-correspondence-morphism-chain.html\#thm:coble-k3-cusp-target-images}{cusp calculation} uses \(F_{\Co,2}\): cusp \(2\) \autocite{Ste91} maps to \((18,0,0)_1\); cusps \(3,4,5\) map to \((18,2,0)_1\).}
+\todoinline{The source of \(\tilde\eta\) is \(F_{\Co,2}\). The \href{https://dzackgarza.github.io/research/coble/coble-moduli/cusp-correspondence-morphism-chain.html\#prop:fen2-forgetful-maps}{intermediate extension image} is \(\Gamma_{\En,2}\) \autocite[Lem.~2.8]{AEGS25}. \href{https://dzackgarza.github.io/research/coble/coble-moduli/cusp-correspondence-morphism-chain.html\#thm:coble-k3-cusp-target-images}{Cusp images} \autocite{Ste91}: \(2\mapsto(18,0,0)_1\), \(3,4,5\mapsto(18,2,0)_1\). The \href{https://dzackgarza.github.io/research/coble/coble-moduli/cusp-correspondence-morphism-chain.html\#prop:coble-k3-cusp-descent-group}{maximal group preserving this assignment} is the stabilizer of divisibility in \(T_{\mathrm{dP}}\).}
 ```
 
 Using our previous work in [@AEGS25], I am working on a correspondence between \( \fco \) and \( F_{\En, 2} \) in order to construct KSBA degenerations.
@@ -91,7 +91,7 @@ The cusp diagram for \( F_{\En, 2} \) was first given by [@Ste91], and I have co
 This correspondence requires studying a separate period domain \( D_{\Co}/\Gamma \) for a certain subgroup \( \Gamma_{\Co} \leq {\Orth}(T_{\Co}) \) and classifying orbits of isotropic vectors under this subgroup.
 
 ```{=latex}
-\todoinline{\href{https://dzackgarza.github.io/research/coble/cusp-correspondence/cusps-over-sterk-cusps.html\#thm:cusp-diagram-tco}{Degree-two diagram}: four \(0\)-cusps over cusps \(2,3,4,5\) \autocite{Ste91}, seven \(1\)-cusps, thirteen incidences. Unpolarized: \href{https://dzackgarza.github.io/research/coble/heegner-report/coble-heegner-research-report/baily-borel-boundary-and-integral-cusp-problems.html\#thm:unpolarized-cusps}{one line orbit} and \href{https://dzackgarza.github.io/research/lattice-theory/unimodular-splittings-and-isotropic-orbits.html\#thm:plane-transitivity-tco}{one plane orbit}.}
+\todoinline{\href{https://dzackgarza.github.io/research/coble/cusp-correspondence/cusps-over-sterk-cusps.html\#thm:cusp-diagram-tco}{Computed for \(R_{\gent}\)}: four line orbits over cusps \(2,3,4,5\) \autocite{Ste91}; plane multiplicities \(1,1,2,1,2\) over \(\{2,4,5\},\{4,5\},\{3,5\},\{3,4\},\{5,5\}\). Thirteen flags, with \(0_k\) incident to \(T\) iff \(k\in T\). The \href{https://dzackgarza.github.io/research/coble/lattices-and-moduli/moduli-construction/quotient-stack-presentations-and-monodromy.html\#thm:gamma-co-is-the-stack-monodromy}{degree-two monodromy group} \(R_{\gent}\cap\Orth^+(T_{\Co})\) has the \href{https://dzackgarza.github.io/research/coble/lattices-and-moduli/integral-line-and-plane-lifting.html\#thm:o2-positive-parabolic-families}{same orbits and incidence}. Unpolarized: \href{https://dzackgarza.github.io/research/coble/heegner-report/coble-heegner-research-report/baily-borel-boundary-and-integral-cusp-problems.html\#thm:unpolarized-cusps}{one line orbit}, \href{https://dzackgarza.github.io/research/lattice-theory/unimodular-splittings-and-isotropic-orbits.html\#thm:plane-transitivity-tco}{one plane orbit}. The stable positive group is \href{https://dzackgarza.github.io/research/coble/lattices-and-moduli/moduli-construction/quotient-stack-presentations-and-monodromy.html\#cor:coble-invariant-marking-monodromy}{invariant-marked monodromy}.}
 ```
 
 
