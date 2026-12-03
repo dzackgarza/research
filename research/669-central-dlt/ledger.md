@@ -31,3 +31,6 @@
 31. CHECK #21 [compute]: PASS: targeted exact Python checker exits 0 for divisor arithmetic, integral N0 and E8(2) half-transvection leakage; earlier coordinate/sign defects corrected before its final run — checks/verify_adapted_reduction.out
 32. CHECK #22 [compute]: PASS: targeted exact Python checker independently confirms content and discriminant leakage required by the full-glued primitivity proof — checks/verify_adapted_reduction.out
 - checkpoint after #32: progress
+33. PROVED: the actual accepted Horikawa generic cover has a normalized finite flat integral model w^2=t^delta f, with f(0) nonzero, both regular involutions and trivial relative dualizing sheaf over the original trait; no ramified base change occurs and delta=1 is nonreduced, so this is not a Kulikov model — checks/actual-arc-formal-double-cover.md
+34. CHECK #33 [model]: PASS: independently verified least-valuation normalization, exact scalar rescaling, generic identification, regular commuting covering involutions and double-cover dualizing formula, without any reduction/SNC inference — checks/adapted-reduction-review.md
+- checkpoint after #34: progress

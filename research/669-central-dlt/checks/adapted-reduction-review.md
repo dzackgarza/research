@@ -89,3 +89,22 @@ conductor, stable contraction or component gluing was accepted on that basis.
 The unramified transport certificate and split-square rejection do not supply it.
 The spec-kit run remains paused, the total ledger remains NOT YET, and no broad
 suite, engineering test suite, book render, compilation or QC gate was run.
+
+## Actual normalized formal cover (after bounded technical review)
+
+The oldest split-square test is not used as an input for this conclusion. On
+the accepted generic Horikawa fibre, $F$ is the invariant branch section of the
+actual $(4,4)$ double cover. Taking $v$ to be its least coefficient valuation,
+$f=t^{-v}F$ is integral with at least one unit coefficient. If $v$ has parity
+$\delta$, then $\lambda=t^{(\delta-v)/2}$ gives
+$(\lambda z)^2=t^{\delta-v}F=t^\delta f$, exactly the normalization in the
+accepted report. The involutions use the same cover-coordinate negation and
+act regularly after the rescaling; the chosen Linearized $(2,2)$ root permits
+their integral extension. The finite-cover dualizing formula has trivial
+$\omega_{Y_R/R}\otimes\mathcal O_Y(2,2)$ and is valid before any resolution.
+
+No coefficient data or SNC central fibre is inferred from this construction.
+Odd $\delta$ has $w^2=0$ centrally and is nonreduced; even $\delta$ still
+requires the birational reduced-SNC $K$-trivial modification and the same
+simultaneous regularity/adaptedness checks. The earlier broad adaptation review
+does not turn this into a Kulikov model.
