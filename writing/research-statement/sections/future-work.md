@@ -7,17 +7,17 @@ For $S$ a Coble surface of *K3 type*, one can write $\abs{-2K_S}=\{C\}$ where $C
 
 | $n$ | $\abs{\Sigma}$ | $K_{\mathrm{V}}^{2}$ | $(r, a, \delta)$ | $S$ | $T=S^{\perp}$ |
 |---:|---:|---:|:---:|:---|:---|
-| 1 | 10 | -1 | $(11,11,1)$ | $\mathrm{II}_{1,9}(2) \oplus \mathrm{A}_{1}$ | $\mathrm{I}_{2,9}(2)$ |
-| 2 | 11 | -2 | $(12,10,1)$ | $\mathrm{II}_{1,1} \oplus \mathrm{A}_{1}^{\oplus 2} \oplus \mathrm{E}_{8}(2)$ | $\mathrm{I}_{2,8}(2)$ |
-| 3 | 12 | -3 | $(13,9,1)$ | $\mathrm{II}_{1,1} \oplus \mathrm{A}_{1}^{\oplus 7} \oplus \mathrm{D}_{4}$ | $\mathrm{I}_{2,7}(2)$ |
-| 4 | 13 | -4 | $(14,8,1)$ | $\mathrm{II}_{1,1}(2) \oplus \mathrm{A}_{1}^{\oplus 5} \oplus \mathrm{E}_{7}$ | $\mathrm{I}_{2,6}(2)$ |
-| 5 | 14 | -5 | $(15,7,1)$ | $\mathrm{II}_{1,1}(2) \oplus \mathrm{A}_{1}^{\oplus 5} \oplus \mathrm{E}_{8}$ | $\mathrm{I}_{2,5}(2)$ |
-| 6 | 15 | -6 | $(16,6,1)$ | $\mathrm{II}_{1,9} \oplus \mathrm{A}_{1}^{\oplus 6}$ | $\mathrm{I}_{2,4}(2)$ |
-| 7 | 16 | -7 | $(17,5,1)$ | $\mathrm{II}_{1,1}(2) \oplus \mathrm{A}_{1} \oplus \mathrm{E}_{7}^{\oplus 2}$ | $\mathrm{I}_{2,3}(2)$ |
+| 1 | 10 | -1 | $(11,11,1)$ | $\mathrm{II}_{1,9}(2) \oplus \mathrm{I}_{0,1}(2)$ | $\mathrm{I}_{2,9}(2)$ |
+| 2 | 11 | -2 | $(12,10,1)$ | $\mathrm{II}_{1,1} \oplus \mathrm{I}_{0,2}(2) \oplus \mathrm{E}_{8}(2)$ | $\mathrm{I}_{2,8}(2)$ |
+| 3 | 12 | -3 | $(13,9,1)$ | $\mathrm{II}_{1,1} \oplus \mathrm{I}_{0,7}(2) \oplus \mathrm{D}_{4}$ | $\mathrm{I}_{2,7}(2)$ |
+| 4 | 13 | -4 | $(14,8,1)$ | $\mathrm{II}_{1,1}(2) \oplus \mathrm{I}_{0,5}(2) \oplus \mathrm{E}_{7}$ | $\mathrm{I}_{2,6}(2)$ |
+| 5 | 14 | -5 | $(15,7,1)$ | $\mathrm{II}_{1,1}(2) \oplus \mathrm{I}_{0,5}(2) \oplus \mathrm{E}_{8}$ | $\mathrm{I}_{2,5}(2)$ |
+| 6 | 15 | -6 | $(16,6,1)$ | $\mathrm{II}_{1,9} \oplus \mathrm{I}_{0,6}(2)$ | $\mathrm{I}_{2,4}(2)$ |
+| 7 | 16 | -7 | $(17,5,1)$ | $\mathrm{II}_{1,1}(2) \oplus \mathrm{I}_{0,1}(2) \oplus \mathrm{E}_{7}^{\oplus 2}$ | $\mathrm{I}_{2,3}(2)$ |
 | 8 | 17 | -8 | $(18,4,0)$ | $\mathrm{II}_{1,1}(2) \oplus \mathrm{D}_{8} \oplus \mathrm{E}_{8}$ | $\mathrm{II}_{1,1}(2)^{\oplus 2}$ |
-| 8 | 17 | -8 | $(18,4,1)$ | $\mathrm{II}_{1,1}(2) \oplus \mathrm{A}_{1} \oplus \mathrm{E}_{7} \oplus \mathrm{E}_{8}$ | $\mathrm{I}_{2,2}(2)$ |
-| 9 | 18 | -9 | $(19,3,1)$ | $\mathrm{II}_{1,1}(2) \oplus \mathrm{A}_{1} \oplus \mathrm{E}_{8}^{\oplus 2}$ | $\mathrm{I}_{2,1}(2)$ |
-| 10 | 19 | -10 | $(20,2,1)$ | $\mathrm{II}_{1,17} \oplus \mathrm{A}_{1}^{\oplus 2}$ | $\langle 2\rangle^{\oplus 2}$ |
+| 8 | 17 | -8 | $(18,4,1)$ | $\mathrm{II}_{1,1}(2) \oplus \mathrm{I}_{0,1}(2) \oplus \mathrm{E}_{7} \oplus \mathrm{E}_{8}$ | $\mathrm{I}_{2,2}(2)$ |
+| 9 | 18 | -9 | $(19,3,1)$ | $\mathrm{II}_{1,1}(2) \oplus \mathrm{I}_{0,1}(2) \oplus \mathrm{E}_{8}^{\oplus 2}$ | $\mathrm{I}_{2,1}(2)$ |
+| 10 | 19 | -10 | $(20,2,1)$ | $\mathrm{II}_{1,17} \oplus \mathrm{I}_{0,2}(2)$ | $\mathrm{I}_{2,0}(2)$ |
 
 : Eleven irreducible families of K3 surfaces corresponding to Coble surfaces with $1\leq n\leq 10$ boundary components, with two components for $n=8$. Here $S$ is the algebraic lattice and $T$ is the transcendental lattice. {#fig:coble-boundary-components-table}
 :::
@@ -35,7 +35,7 @@ Under this assumption, [@AEH24, Thm. 3.24] can be applied to identify the KSBA c
 I conjecture that these semifans are either refinements or coarsenings of the canonical Coxeter fans at the Baily-Borel cusps, and can be described in an explicit way, using an extension of the theory of ADE surfaces developed in [@AT17].
 
 Moreover, from this data one can extract a classification of dlt models for KSBA stable limits of such surfaces, giving a first description of \( \del \overline{F_{\Co, n}} \), as our previous paper [@AEGS25] did for numerically polarized Enriques surfaces.
-Finally, the lattice comparison of [@CDL25, Prop. 5.4.6] motivates the componentwise period correspondence with \(E_{10}(2)\)-polarized K3 surfaces. Any resulting map for \(F_{\Co,n,\delta}\) must use its actual integral stabilizer and distinguish the ambient Enriques arithmetic quotient \(F^K_{\En}\) from its smooth Enriques moduli open. Establishing the componentwise family maps, their exact images and the induced group restrictions is @qst:coble-n-moduli-comparison. The intended integral-affine, dlt and stable-model comparison is the restriction programme of @qst:coble-n-semifan-identification using the K3 boundary data of [@AE22].
+Finally, the lattice comparison of [@CDL25, Prop. 5.4.6] motivates the componentwise period correspondence with \(E_{10}(2)\)-polarized K3 surfaces. Any resulting map for \(F_{\Co,n,\delta}\) must use its actual integral stabilizer and distinguish the ambient Enriques arithmetic quotient \(F^K_{\En}\) from its smooth Enriques moduli open. Establishing the componentwise family maps, their exact images and the induced group restrictions is [the family comparison question](https://dzackgarza.github.io/research/coble/coble-moduli/coble-families-research-program.html#qst:coble-n-moduli-comparison). The intended integral-affine, dlt and stable-model comparison is the restriction programme of [the stable-pair comparison question](https://dzackgarza.github.io/research/coble/coble-moduli/coble-families-research-program.html#qst:coble-n-semifan-identification) using the K3 boundary data of [@AE22].
 :::
 
 ### Nodal Enriques surfaces
@@ -56,20 +56,20 @@ Such surfaces have received a great deal of attention in recent years, c.f.
 
 By [@CDL25, §5.6], the moduli space $F_{\Nod}$ can be constructed using the period domain $F_S$ of lattice-polarized K3 surfaces where
 $$
-S_{\Nod} = \left\langle{-4}\right\rangle \oplus U \oplus E_8(2)
+S_{\Nod} = \mathrm{I}_{0,1}(4) \oplus U \oplus E_8(2)
 $$
 is the generic Picard lattice of the K3 cover \( X \) of \( Y \) and
 $$
-T_{\Nod} \definedas S^{\perp} \cong \left\langle{4}\right\rangle \oplus U \oplus E_8(2)
+T_{\Nod} \definedas S^{\perp} \cong \mathrm{I}_{1,0}(4) \oplus U \oplus E_8(2)
 $$
 is its transcendental lattice.
 It is known that $F_{\En, \Nod}$ forms an irreducible hypersurface in $F_{\En}$, and that a generic Enriques surface is unnodal.
 Similar to the case of Coble surfaces, \( F_{\Nod} \) can also be realized as a divisor \( \mch_{-4}/{\Orth}(T_{\En}) \), yielding an 9-dimensional irreducible quasiprojective variety.
 By [@CDL25, Def. 5.6.3], there is a primitive embedding of lattices
 \[
-\begin{aligned} S_{\En} \definedas E_{10}(2) \definedas U(2) \oplus E_8(2) &\to S_{\Nod} \definedas\left\langle{-4}\right\rangle \oplus U \oplus E_8(2) \\ ((e_1, f_1), x) &\mapsto (f_2, 2e_2 + f_2 + h , x)  \end{aligned}
+\begin{aligned} S_{\En} \definedas E_{10}(2) \definedas U(2) \oplus E_8(2) &\to S_{\Nod} \definedas\mathrm{I}_{0,1}(4) \oplus U \oplus E_8(2) \\ ((e_1, f_1), x) &\mapsto (f_2, 2e_2 + f_2 + h , x)  \end{aligned}
 \]
-(where \( h \) is a generator of \( \left\langle{-4}\right\rangle \)) which exhibits \( F_{\Nod}\hookrightarrow F_{\En} \) as a divisor in the moduli space of unpolarized Enriques surfaces.
+(where \( h \) is a generator of \( \mathrm{I}_{0,1}(4) \)) which exhibits \( F_{\Nod}\hookrightarrow F_{\En} \) as a divisor in the moduli space of unpolarized Enriques surfaces.
 
 This yields a similar setup to \( \fco \), and I conjecture that the Baily-Borel compactification can be studied using similar techniques.
 In particular, I conjecture that orbits under \( {\Orth}(T_{\Nod}) \) of isotropic vectors and planes can be classified, yielding a boundary incidence diagram, and that the above lattice embedding will allow leveraging [@AEGS25] to construct the KSBA compactification.
@@ -92,7 +92,7 @@ In particular, [@DZ99] shows that blowing down any \( (-1) \)-curve on an unnoda
 
 Open subsets of these moduli spaces are referenced in the literature, e.g. in [@DLPU20, Rmk. 5.4] and [@Gri18, §3.3.3].
 [@Mir81] constructs a projective compactification of \( M_{H, 1} \) via GIT applied to the Weierstrass models of such surfaces.
-[@MZ21, Theorem 1.1] constructs a nine-dimensional toric moduli space of smooth marked pairs \( (Y,\theta) \), where \( \theta \) is a chosen rational bisection (@def:halphen-marked-res). Its comparison with the unmarked Halphen problem \( M_{H,2} \) must account for forgetting \( \theta \), as in @qst:halphen-family-period-comparison. [@Zan23] studies the separate GIT problem of index-two plane Halphen pencils, whose comparison with the surface moduli problem also forgets presentation data.
+[@MZ21, Theorem 1.1] constructs a nine-dimensional toric moduli space of smooth marked pairs \( (Y,\theta) \), where \( \theta \) is a chosen rational bisection ([the definition of the marking](https://dzackgarza.github.io/research/coble/adjacent-programs/halphen-index-2-moduli-program.html#def:halphen-marked-res)). Its comparison with the unmarked Halphen problem \( M_{H,2} \) must account for forgetting \( \theta \), as in [the Halphen period comparison question](https://dzackgarza.github.io/research/coble/adjacent-programs/halphen-index-2-moduli-program.html#qst:halphen-family-period-comparison). [@Zan23] studies the separate GIT problem of index-two plane Halphen pencils, whose comparison with the surface moduli problem also forgets presentation data.
 
 Halphen surfaces of index 2 are special classes of elliptic surfaces without a global section, and are double-covered by K3 surfaces cf. [@Kim18].
 [@ABE22] and [@AT17] introduce stable pair compactifications for special classes of elliptic fibrations.

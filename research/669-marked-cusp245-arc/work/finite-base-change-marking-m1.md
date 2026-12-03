@@ -15,7 +15,7 @@ with the following properties.
    m([D])=\alpha=\alpha_{10},
    \]
    where \(\alpha_{10}\) is Sterk's cusp-2 white root (equivalently, the cusp root transported below from the AEGS central node).
-2. On the same marked anti-invariant local system there are the explicit primitive arithmetic Type II logarithm \(N_0\) below and a positive integer \(d\), recording the AE23 restricted-translation exponent together with all ramification of the required family lifts and stable completions at the chosen boundary point, such that the actual logarithm of oriented Gauss--Manin monodromy on the final arc is
+2. On the same marked anti-invariant local system there are the explicit primitive arithmetic Type II logarithm \(N_0\) below and a positive integer \(d\), recording the restricted-translation exponent of [@AE23, arXiv:2101.12186v3, Proposition 4.13 and Definition 4.14] together with all ramification of the required family lifts and stable completions at the chosen boundary point, such that the actual logarithm of oriented Gauss--Manin monodromy on the final arc is
    \[
    \boxed{N=dN_0.}
    \]
@@ -32,7 +32,7 @@ with the following properties.
 
 Here \(m\) is a reference-fibre marking together with its Gauss--Manin transport, not a flat trivialization of a local system with nonzero monodromy.
 
-No coefficient-one assertion is made for the initial branch or after the function-field lift: the actual final-family logarithm is \(dN_0\), not automatically \(N_0\).  Ordinary contact with the discriminant does not determine the AE23 restricted-translation exponent; that exponent is included in \(d\), not set equal to one.  The genus-zero stable root, its scheme comparison, and the full central branch/conductor formula remain requirements of `../problem.md`; this theorem is not a completion of that problem.
+No coefficient-one assertion is made for the initial branch or after the function-field lift: the actual final-family logarithm is \(dN_0\), not automatically \(N_0\).  Ordinary contact with the discriminant does not determine the restricted-translation exponent of [@AE23, arXiv:2101.12186v3, Proposition 4.13 and Definition 4.14]; that exponent is included in \(d\), not set equal to one.  The genus-zero stable root, its scheme comparison, and the full central branch/conductor formula remain requirements of `../problem.md`; this theorem is not a completion of that problem.
 
 ## 1. The corrected root and cusp plane
 
@@ -196,17 +196,16 @@ For rational \(0<\kappa<1\), the actual pair
 \(\epsilon(R+\kappa D)\), as proved by the intersection calculation
 in corrected-cusp245-marking.md, Section 5. The volume is
 \(\epsilon^2(14+4\kappa-2\kappa^2)\), and the labels are effective
-Cartier divisors on the generic smooth family. ABIP v2,
-Definitions 2.7, 2.11, 2.12 and Theorem 2.13, therefore supply
+Cartier divisors on the generic smooth family. [@ABIP23, arXiv:2108.07402v2, Definitions 2.7, 2.11, 2.12 and Theorem 2.13] therefore supply
 the two-marked stable completion after finite extension.
 Its local ramification belongs to \(d\).
 
 Adaptation, when used, is applied to the actual section
 \(aR+a\kappa D\) of \(\mathcal O(a(R+\kappa D))\).
-AE23, Section 3B, and AET23, Theorem 3.14 and Claim 3.15,
+[@AE23, arXiv:2101.12186v3, Section 3B; @AET23, arXiv:1903.09742v3, Theorem 3.14 and Claim 3.15]
 allow further finite base change at this step. A general section
 of a high multiple would define a different generic pair.
-Hassett--Tschinkel Theorem 35 supplies same-trait Kulikov
+[@HT17, arXiv:1411.6259v2, Theorem 35] supplies same-trait Kulikov
 existence for full unipotent monodromy, not same-trait
 adaptation of these labels.
 

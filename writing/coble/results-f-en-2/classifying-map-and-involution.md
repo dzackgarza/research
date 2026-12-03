@@ -7,7 +7,7 @@ Let $B$ be the reduced closure of the Enriques image in the coarse K3 stable-pai
 
 The coarse classifying morphism
 $$\phi:B^\nu\longrightarrow\ksbacpt{\fentwo}$$
-is the morphism constructed in [@AEGS25, proof of Thm. 5.9]. It agrees with the polarized Enriques identification on the interior. Its existence as a coarse morphism does not assert a universal family over $B^\nu$; the tautological coarse-descent claim is ruled out by [prop:enriques-tautological-coarse-nondescent](https://github.com/dzackgarza/research/blob/main/writing/dissertation/sections/3-part-main-theorem/6-chapter/300-extend-univ-family.md#prop:enriques-tautological-coarse-nondescent).
+is the morphism constructed in [@AEGS25, proof of Thm. 5.9]. It agrees with the polarized Enriques identification on the interior. The tautological family on $\mathfrak E$ does not descend to $B^\nu$ by [prop:enriques-tautological-coarse-nondescent](https://github.com/dzackgarza/research/blob/main/writing/dissertation/sections/3-part-main-theorem/6-chapter/300-extend-univ-family.md#prop:enriques-tautological-coarse-nondescent).
 :::
 
 ## Finiteness of the classifying map

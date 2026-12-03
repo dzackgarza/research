@@ -20,7 +20,7 @@ The exact four-chart computation in `computations/reports/coble_650-fixed-pencil
 and their intersection is eight transverse nodes in four free $\tau$-orbits. For generic $t\ne0$ the
 branch has only the ordinary node at $p$; at $t=0$ it has precisely these nine nodes. The quadratic part at
 $p$ is
-$$(1+t)x^2+(1+t)xy+(1+2t)y^2,$$ whose discriminant is $(1+t)(3+7t)$, so it is an ordinary node away from the
+$$(1+t)x^2+(1+t)xy+(1+2t)y^2,$$ whose discriminant $b^2-4ac$ is $-(1+t)(3+7t)$, so it is an ordinary node away from the
 finitely many excluded members. This is the marked algebraic input, not an identification inferred from a
 fan or a local singularity label.
 
@@ -42,7 +42,7 @@ point, keeping the other fibre-nodal positions in place.
 
 The global construction is to blow up $p\times B$ in the smooth family $Y\times B$, not to blow up a
 smoothing $A_1$ threefold (a different degeneration from this pencil). Write $\pi:\Bl_pY\to Y$. Its two
-usual charts are $(x,y)=(u,uv)$ and $(x,y)=(sr,r)$, with $(s,r)=(u/v,v)$. By the usual transverse
+usual charts are $(x,y)=(u,uv)$ and $(x,y)=(sr,r)$, with $(s,r)=(1/v,uv)$. By the usual transverse
 $A_1$ double cover, the base change of $\mathcal X^\sharp$ and its normalization give a proper
 projective partial resolution. Unlike an ordinary blowup at a fixed total-space ideal, this
 normalization step does not create a central exceptional surface component.
@@ -64,22 +64,24 @@ On both charts the lifted involution is
 $$\iota(u,w)=(-u,w),\qquad \iota(r,\xi)=(-r,\xi).$$
 It fixes $E_p$ pointwise and acts by $-1$ on its normal direction. In particular the fixed-locus body on
 the partial resolution is a relative curve, not an exceptional surface contained in the special fibre.
-The other eight nodes are non-base-points of the pencil, where the map to the trait is a submersion;
-they are ordinary double points **only of the closed
-fibre**, not singularities of the total threefold. Thus the projective partial resolution $\mathcal X$ is
-smooth and locally trivial as a family outside the genuine degeneration locus, not merely normal.
+At each of the other eight nodes, $H\ne0$, so the $t$-derivative of
+$z^2-FG-tH$ is nonzero and the total threefold is regular. On that threefold,
+$t=(z^2-FG)/H$ has $dt=0$ at the node; the morphism to the trait is singular
+there. Thus $\mathcal X$ is a regular projective partial resolution whose
+closed fibre retains those eight ordinary double points.
 
 Finite invariants commute with base change and preserve normality. Hence $\mathcal S=\mathcal X/\iota$
 is flat, projective and normal over the trait. In fact the local quotients are invariants under charts
-of pseudo-reflection type, so it is smooth along the branch at $p$ as well as at the other eight
-submersion nodes. Its closed fibre $F_0=\mathcal S_0$ is one normal surface with four $A_1$ points,
+of pseudo-reflection type along the branch at $p$, and the quotient is étale
+near each of the other eight points. Its total space is therefore regular.
+Its closed fibre $F_0=\mathcal S_0$ is one normal surface with four $A_1$ points,
 coming from four $\iota$-orbits on which $\iota$ is etale. The separately contracted model
 $X_0^\sharp/\iota$ has the fixed $1/4(1,1)$ singularity, because on the standard smooth A1 cover the
 involution is $i$. It therefore has four $A_1$ points and one $1/4(1,1)$ point. No two-component
 $F_0\cup C$ central fibre occurs here.
 
 Write
-$$E=\psi^{-1}(E_p),\qquad C=\psi(E),\qquad \psi:\mathcal X\to\mathcal S.$$
+$$E=E_p,\qquad C=\psi(E),\qquad \psi:\mathcal X\to\mathcal S.$$
 The central surface is $F_0$, and $\widetilde S\to F_0$ is the further resolution of its four $A_1$ points
 with exceptional curves $D_1,\ldots,D_4$. Since $\psi^*C=2E$, Hurwitz gives
 $\psi^*K_{\mathcal S/B}=-E$. Hence on the central model
@@ -88,9 +90,13 @@ The covering exceptional curves give $D_i^2=-2$, pairwise disjoint from one anot
 
 ## 3. Marking, log divisors, and essential stability on the central fibres
 
-Use $\widetilde S\to F_0$ as in Section 2. The direct $(1,1)$ class satisfies
-$$\psi^*h=q^*\mathcal O_Y(1,1),$$
-where $q$ is the composite double cover and resolution. Thus $h^2=2$, and precisely $E_p$ and the eight
+Write $\mu:\widetilde S\to F_0$ for the resolution in Section 2 and
+$\widetilde X_0$ for the minimal resolution of $\mathcal X_0$.
+The induced quotient is $\psi_{\rm res}:\widetilde X_0\to\widetilde S$,
+and $q:\widetilde X_0\to Y$ is the composite double cover and resolution.
+The direct $(1,1)$ class satisfies
+$$\psi_{\rm res}^*h=q^*\mathcal O_Y(1,1).$$
+Thus $h^2=2$, and precisely $E_p$ and the eight
 other resolution curves have zero $h$-degree upstairs. Their quotients give
 $$\operatorname{Null}(h)=\{C,D_1,\ldots,D_4\}.$$
 Every other curve has positive integral $h$-degree: its image curve on $Y$ has positive bidegree against
@@ -99,14 +105,18 @@ the ample class $(1,1)$.
 Let $\delta$ be the deck transformation of the degree-two map, and let $W_D$ be the specialization
 on $F_0$ of its ramification marking $W$. It is not the ramification of an arbitrary subsidiary double cover.
 In the actual K3-over-Coble square, $\delta$ acts by $z\mapsto-z$, while the fixed Coble involution is
-$\iota(x,y,z)=(-x,-y,-z)$. Hence $\psi^*W_D$ is the specialization of the $\delta$-fixed ramification
-curve $\widehat R=(z=0)$. On the closed fibre its form is the resolved ramification marked cycle
-$$\sum_{i=1}^{4}D_i+\psi(\widetilde B_F)+\psi(B_G),$$
-comprising the additional exceptional branches and the images of the normalized strict branches of $F$
-and $G$. This is the divisor whose pullback is used below; generic reducedness and nodality alone would
-not specify it. At each extra $A_1$ point it is the reduced node of the marking, Cartier in degree two,
-and each strict node branch meets its $(-2)$-curve at two distinct transverse points. Consequently,
-the complete pullback of $W_D$ contains each $D_i$ exactly once. Denote this pullback by $\widehat W$. The strict branch classes give
+$\iota(x,y,z)=(-x,-y,-z)$. On $\mathcal X_0$, the pullback of $W_D$
+under $\psi_0:\mathcal X_0\to F_0$ is the specialization of the
+$\delta$-fixed ramification curve $\widehat R=(z=0)$.
+Let $\widetilde B_F,\widetilde B_G$ be the strict ramification curves
+over $F,G$ on $\widetilde X_0$. The complete pullback on $\widetilde S$ is
+$$\widehat W=\mu^*W_D=\sum_{i=1}^{4}D_i+
+\psi_{\rm res}(\widetilde B_F)+\psi_{\rm res}(\widetilde B_G).$$
+At each extra $A_1$ point, the surface equation is $z^2=ab$ and the complete
+marking is the Cartier divisor $(z=0)$. Its two strict branches meet the
+exceptional $(-2)$-curve once each, at distinct transverse points. In the
+normalized chart $z=uw$, the exceptional divisor has multiplicity one in
+the pullback, so each $D_i$ occurs once in $\widehat W$. The strict branch classes give
 $$\widehat W=K+2h,\qquad \widehat W+C/2=2h,\qquad
 \widehat W^2=7,\qquad (2h)^2=8,\qquad \widehat W.C=2.$$
 This is the complete flat ramification specialization, not its strict transform alone. At the four $A_1$
@@ -125,8 +135,11 @@ Then $x.h=N.h$, $x.K=0$, adjunction gives $1+(N^2-m)/2=p_a(N)\ge0$ (hence $m\le1
 $$W.N=2(h.x)-m.$$
 If $m\le-1$ this is at least one, from $-m\ge1$ and $h$ nef. If $m=0$ then $N^2=-2$ and $W.N$ is
 nonnegative. If $m=1$, then $N^2=-1$, $p_a(N)=0$ and $W.N$ is at least one: the construction gives
-$x^2=0$, and if $x\ne0$ the ample-side class $h$ must meet it positively, since $K^\perp$ is
-hyperbolic. An $N$ with nonnegative square lies in the same positive-cone component as $W$; if it is not
+$x^2=0$. The case $x=0$ would give $N=K=-C/2$, and hence
+$A.N=-A.C/2<0$ for an ample divisor $A$, contradicting the effectiveness of $N$.
+Thus $x\ne0$. Since $K^\perp$ is hyperbolic and $h^2>0$, the orthogonal
+complement of $h$ in $K^\perp$ is negative definite. Therefore $h.x>0$.
+An $N$ with nonnegative square lies in the same positive-cone component as $W$; if it is not
 proportional to $W$, write $N=aW+N'$ with $N'.W=0$. Negative definiteness on $W^\perp$ and $N^2\ge0$
 force $a>0$, hence $W.N>0$. This proves nefness, not only a numerical list of null curves.
 
@@ -177,7 +190,7 @@ Veronese multiples are Cartier. I restrict to $0<\varepsilon<1/2$, which is perm
 $0<\varepsilon<\varepsilon'\le1/2$. At the fixed $1/4(1,1)$ point, the bare canonical-cover computation
 has discrepancy $-1/2$, and the reduced branch gives the ordinary two-coordinate log-terminal threshold:
 log canonicity pulls back to a pair of coordinate axes, with $2\varepsilon<1$ for klt. At the other $A_1$
-points the Kollár--Mori finite-cover criterion applies to the reduced nodal marking, with the same threshold.
+points the finite-cover criterion [@KM98, Proposition 5.20] applies to the reduced nodal marking, with the same threshold.
 Thus the actual $(V,\Delta)$ boundary is klt. The coefficient of the special fibre in $(V,\Delta)$ is
 zero; no additional vertical divisor is silently added to it.
 
@@ -193,12 +206,12 @@ $$\psi^*(K_V+\Delta)=K_{\mathcal X/B}+\varepsilon P,$$
 with $\widehat W$ on $\widetilde S$ used for the resolved comparison. On the K3 model, define explicitly
 $$P_{\mathrm{res}}=2q^*\mathcal O_Y(1,1)-E,\qquad
 P_{\mathrm{con}}=2q^*\mathcal O_Y(1,1).$$
-Then $P_{\mathrm{res}}^2=14$, it is $\psi^*W_D$ and has the null curves corresponding to the $D_i$;
+Then $P_{\mathrm{res}}^2=14$, it is $\psi_{\rm res}^*\widehat W$ and has the null curves corresponding to the $D_i$;
 $P_{\mathrm{con}}^2=16$ and its null curves are precisely $E$ and the eight other resolution curves.
 The corresponding contractions recover $F_0$ and $Z_c$, respectively. No different ramification divisor
 is substituted. In particular independence of Veronese indexing preserves the prescribed log canonical rings.
 
-For every $m>0$, by Fujino Theorems 1.10 and 1.16 in the form used in that cited note,
+For every $m>0$, by [@Fuj14, Theorems 1.10 and 1.16] in the form used in that cited note,
 $$R^i f_*(\mathcal L^{\otimes m})=0\qquad(i>0),$$
 $h^0$ commutes with arbitrary base change, the relative Veronese is finitely generated and generated
 relative-restriction-free after a further Veronese, and its relative Proj is flat and commutes with all base
@@ -224,9 +237,9 @@ $W_D=\mu_C^*\bar W-C/2$. Thus these two normalized coarse-pair classes determine
 
 The completed forward proof uses the increased-weight log class
 $$D=K_{\mathcal S/T}+\frac{1+\varepsilon}{2}\mathcal C+\varepsilon\mathcal W,$$
-not the empty Proj of negative powers of $\mathcal C$. Fibrewise Fujino vanishing, relative generation, and arbitrary base change give the correct family, and the common-resolution ring comparison identifies it with the actual contracted reduction. `../checks/18-proof.md`, Section 2, gives the exact argument. The old assertion of normal degree $+4$ and the negative-power Proj in this working draft are therefore discarded, not retained as an alternate construction.
+not the empty Proj of negative powers of $\mathcal C$. Fibrewise vanishing and generation [@Fuj14, Theorems 1.10 and 1.16], together with arbitrary base change, give the correct family, and the common-resolution ring comparison identifies it with the actual contracted reduction. `../checks/18-proof.md`, Section 2, gives the exact argument. The old assertion of normal degree $+4$ and the negative-power Proj in this working draft are therefore discarded, not retained as an alternate construction.
 
-`../checks/18-proof.md`, Section 3, supplies the previously missing reverse normalized family. On every generic-$U$ contracted stable trait, $2K_{\mathcal Z/T}$ is Cartier because the special fibre is integral; persistence of the generic quarter germ forces the completed Q-Gorenstein deformation to be a product Wahl germ by Hacking, and its section blowup gives the simultaneous extraction. The marking is recovered by $0=W_D.C+a_0C^2=2-4a_0$, so $a_0=1/2$. After identifying stability and coefficient-changing section rings, the closed resolved pair is precisely $F_{\rm res}$.
+`../checks/18-proof.md`, Section 3, supplies the previously missing reverse normalized family. On every generic-$U$ contracted stable trait, $2K_{\mathcal Z/T}$ is Cartier because the special fibre is integral; persistence of the generic quarter germ forces the completed Q-Gorenstein deformation to be a product Wahl germ [@Hac13, arXiv:1107.2644v1, (2.1) and the paragraph following Remark 2.1], and its section blowup gives the simultaneous extraction. The generic intersection equation $0=2-4a$ determines the exceptional coefficient $a=1/2$ on the total space. Restricting the resulting Cartier identity recovers the closed marking $W_D$. After identifying stability and coefficient-changing section rings, the closed resolved pair is precisely $F_{\rm res}$.
 
 Both normalized graph fibres over the two explicit endpoints are finite. Only the opposite *unnormalized* coarse classes are identified; finite normalization preimages and a closed-C-point argument suffice. No unibranching or endpoint-to-endpoint neighbourhood comparison is asserted. See Section 4 of that proof and the independent review `../checks/20-model.md`.
 

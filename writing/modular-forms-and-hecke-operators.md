@@ -94,7 +94,7 @@ character gives $M_k(\Gamma_0(N))$.
 
 ## Hecke operators and eigenforms
 
-Hecke correspondences induce commuting operators on these spaces [@Shi94]. For
+Hecke correspondences induce commuting operators on $M_k(N,\chi)$ [@Ste07, §8.3, p. 128]. For
 $p\nmid N$, their normalized action on $f=\sum_{n\geq0}a_nq^n$ is
 
 $$

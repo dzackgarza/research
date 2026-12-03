@@ -8,7 +8,7 @@ C\simeq\PP^1,\quad C^2=-4,\quad
 \mathcal O_S(C)\simeq\omega_S^{-2},\quad
 |-K_S|=\varnothing,\quad |-2K_S|=\{C\}.
 $$
-It is a one-boundary Coble surface in the specified wider sense. A presentation as the blow-up of ten distinct nodes of a plane sextic requires the additional classical-locus condition; the local singularity does not prove that condition (@thm:coble-classical-substack-is-open-dense-and-proper).
+It is a one-boundary Coble surface in the specified wider sense. A presentation as the blow-up of ten distinct nodes of a plane sextic requires the additional classical-locus condition (@thm:coble-classical-substack-is-open-dense-and-proper).
 :::
 
 ::: {.proof}
@@ -27,7 +27,7 @@ X=\operatorname{Spec}_S(\mathcal O_S\oplus\omega_S),
 $$
 with multiplication $\omega_S^{\otimes2}\to\mathcal O_S$ given by $C$, is a smooth K3 surface branched along the full divisor $C$. The relative double-cover algebra, including its square root and descent isomorphisms, is part of the family datum.
 
-For the specified nodal Enriques specialization in @prop:coble-from-nodal-enriques-cover, this $X$ is the minimal resolution of the central nodal K3 cover. The existence and equivariant extension of a chosen smoothing are separate family statements. In particular, an Enriques involution regular on the nodal model need not extend regularly to every simultaneous resolution or Kulikov model [@AEGS25, Remark 4.11].
+For the specified nodal Enriques specialization in @prop:coble-from-nodal-enriques-cover, this $X$ is the minimal resolution of the central nodal K3 cover. An Enriques involution regular on the nodal model need not extend regularly to every simultaneous resolution or Kulikov model [@AEGS25, Remark 4.11].
 :::
 
 ::: {.proof}

@@ -122,7 +122,7 @@ This is a positive Type II nilpotent orbit with the displayed logarithm, checked
 
 ## 3. The chart arc, its full lift, and its marking
 
-AE23 v3, Proposition 4.13 and Definition 4.14, adds the zero
+[@AE23, arXiv:2101.12186v3, Proposition 4.13 and Definition 4.14] adds the zero
 section of a partial toroidal disk bundle. The Type II
 Baily--Borel curve is its image, not its divisor. On a small
 simply connected boundary-base chart, use the coordinate
@@ -185,23 +185,21 @@ formally completed to \(\mathbb C((t))\) merely because its
 fibres are projective.
 
 For an algebraic K3 surface with full unipotent monodromy,
-Hassett--Tschinkel, arXiv:1411.6259v2, Theorem 35, gives
+[@HT17, arXiv:1411.6259v2, Theorem 35] gives
 same-trait Kulikov existence. Its proof uses auxiliary
 semistable base changes and returns to the starting trait.
 It does not adapt the actual divisor or give regular actions
 on a chosen Kulikov model.
 
 For rational \(0<\kappa<1\), Section 5 of the corrected proof
-uses the actual section \(aR+a\kappa E\). AE23, Section 3B,
-and AET23, Theorem 3.14 and Claim 3.15, allow further base
+uses the actual section \(aR+a\kappa E\). [@AE23, arXiv:2101.12186v3, Section 3B; @AET23, arXiv:1903.09742v3, Theorem 3.14 and Claim 3.15] allow further base
 change for that section, whose local degree belongs to \(m\).
 The root closure on the regular adapted model is Cartier,
 and its central fibre is a pure genus-zero complete
 intersection. Separate Cartier closures there supply a
 \(\mathbb Q\)-Cartier \(H=(R+E)/2\) on that model.
 
-For the stable model, ABIP v2, Definitions 2.7, 2.11, 2.12
-and Theorem 2.13, supplies the completion of the two actual
+For the stable model, [@ABIP23, arXiv:2108.07402v2, Definitions 2.7, 2.11, 2.12 and Theorem 2.13] supplies the completion of the two actual
 labels. Its proper separated diagonal extends both generic
 involutions uniquely and proves their relations. The
 scheme-theoretic root closure stays in the covering fixed

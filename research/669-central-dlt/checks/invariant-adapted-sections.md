@@ -124,8 +124,8 @@ A nef model and a divisor model have different input:
 the latter includes an effective central divisor avoiding
 all strata [@AE23, Definitions 3.10–3.12].
 The extension of a prescribed divisor in
-[@AET23, Theorem 3.14 and Claim 3.15; @Laz16, Theorem 2.11
-and Remark 2.12] permits ramified base change.
+[@AET23, Theorem 3.14 and Claim 3.15; @Laz16, Theorem 2.9
+and Remark 2.10] permits ramified base change.
 
 At a double curve, use
 \[

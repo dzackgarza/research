@@ -129,9 +129,9 @@ Dropping the degree-$4$ polarization (@def:numerical-polarization) and the del P
  \right)\cap O^+(T_{\Co}).
 \]
 
-The chamber in this displayed group belongs to a specified marked member. The universal group $\Gamma_\Co$ is instead the monodromy of the anti-invariant integral VHS on the universal K3 family over the cover stack $\mathcal K^{\mathrm{an}}$ (@def:gamma-co-groups(1)); it equals $\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy. That theorem realizes the full ambient restriction image by paths of actual marked families. It does not identify a chamber stabilizer at every special member with the universal image.
+The chamber in this displayed group belongs to a specified marked member. The universal group $\Gamma_\Co$ is the monodromy of the anti-invariant integral VHS on the universal K3 family over the cover stack $\mathcal K^{\mathrm{an}}$ (@def:gamma-co-groups(1)); it equals $\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy. That theorem realizes the full ambient restriction image by paths of actual marked families.
 
-The labelled plane-presentation group $\Gamma_\Co(B)$ is separately defined in @def:coble-family-unpolarized(3) and lies in $\widetilde\Orth^+(T_\Co)$; its specified integral lift has the residual central-sign question @qst:gamma-co-sign-is-realised. Neither this presentation group nor the memberwise group in the display is a definition of $\Gamma_\Co$. The integral anti-invariant VHS does not descend to the surface stack (@prop:coble-cover-vhs-rigidification).
+The labelled plane-presentation group $\Gamma_\Co(B)$ is defined in @def:coble-family-unpolarized(3) and lies in $\widetilde\Orth^+(T_\Co)$; its specified integral lift has the central-sign question @qst:gamma-co-sign-is-realised. The integral anti-invariant VHS does not descend to the surface stack (@prop:coble-cover-vhs-rigidification).
 :::
 
 ::: {.definition #def:heegner-stabilizer-image title="The image of the Heegner stabilizer in $O^+(T_{\Co})$" defines="$\Gamma_{\Co,2}^{\mathrm{Hdg}}$"}

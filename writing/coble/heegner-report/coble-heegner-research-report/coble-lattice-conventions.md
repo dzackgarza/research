@@ -127,7 +127,7 @@ For every $\beta\in T_\En$ with $\beta^2=-2$, the pair $(I_\En,w_\beta I_\En)$ i
 :::
 
 ::: {.proof}
-By @thm:coble-root-orbit-uniqueness-published, there is $g\in\gent$ carrying $\beta$ to $\alpha$. By the definition of $\gent$ as the restriction image of the degree-two K3-lattice centralizer, verified in @prop:sterk-group-identification, lift $g$ to $\widetilde g\in\Orth(\lkt)$ commuting with $I_\En$. Reflections commute with transport by an isometry: $\widetilde g w_\beta\widetilde g^{-1}=w_{\widetilde g\beta}=w_\alpha$. Consequently $\widetilde g(w_\beta I_\En)\widetilde g^{-1}=w_\alpha I_\En$, while $\widetilde gI_\En\widetilde g^{-1}=I_\En$. This is an integral conjugacy of the specified pair, not an assertion that either involution is geometrically realized on every K3 surface with that cohomology marking.
+By @thm:coble-root-orbit-uniqueness-published, there is $g\in\gent$ carrying $\beta$ to $\alpha$. By the definition of $\gent$ as the restriction image of the degree-two K3-lattice centralizer, verified in @prop:sterk-group-identification, lift $g$ to $\widetilde g\in\Orth(\lkt)$ commuting with $I_\En$. Reflections commute with transport by an isometry: $\widetilde g w_\beta\widetilde g^{-1}=w_{\widetilde g\beta}=w_\alpha$. Consequently $\widetilde g(w_\beta I_\En)\widetilde g^{-1}=w_\alpha I_\En$, while $\widetilde gI_\En\widetilde g^{-1}=I_\En$.
 :::
 
 ## The local geometric meaning of the root {#sec-root-geometry}
@@ -136,13 +136,11 @@ Let $\wX\too X^\sharp$ be the minimal resolution of the $A_1$-point, and let $E\
 In the explicit local model, the lift of $\iota_{\Co}$ fixes $E$ pointwise, while the lift of $\iota_{\mathrm{dP}}$ acts nontrivially on $E$ with two fixed points.
 The cohomology class $[E]$ is the geometric realization of $\alpha$ after a choice of marking.
 
-The involution $I_{\Co}$ is therefore the expected cohomological involution on the resolved cover.
-Turning this expectation into a global statement in families requires a simultaneous resolution and a rigidity theorem; see @sec-labeled-lattice-data.
+The comparison in families, including simultaneous-resolution data, is the problem in @prob:cover-singular-equivalence.
 
 ## Labeled lattice data {#sec-labeled-lattice-data}
 
-The abstract isomorphism type of $T_{\Co}$ does not determine the geometric moduli problem.
-The relevant datum is a labeled tuple
+Consider the labeled tuple
 
 \[
 \mathfrak L_{\Co,2}
@@ -169,7 +167,7 @@ where
 - the product $I_{\Co}I_{\mathrm{dP}}$ has the required symplectic character.
 
 ::: {.remark #prob:coble-rigidity title="Labelled lattice data and chambers"}
-The assertion that any two tuples $\mathfrak L_{\Co,2}$ arising from the direct projective construction are conjugate by an element of $O(L_{K3})$ preserving the labels, the degree-$4$ class, the effective root, and the chosen chamber is false. On the one-node locus the chamber-free labels are conjugate by @thm:a21-labels, but @thm:chamber-clause-fails gives two one-node members for which no label-preserving isometry identifies their chambers. Independently, @prop:node-count-invariant proves that the invariant rank of $I_{\mathrm{dP}}$ is $k+2$, and exhibits both one-node and two-node members, so their tuples cannot be conjugate even after omitting the chamber. The uniform group of @thm:B25 is the chamber-free labelled group, not the varying memberwise chamber subgroup of @thm:chamber-subscript-image.
+On the one-node locus the chamber-free labels are conjugate by @thm:a21-labels, but @thm:chamber-clause-fails gives two one-node members for which no label-preserving isometry identifies their chambers. Independently, @prop:node-count-invariant proves that the invariant rank of $I_{\mathrm{dP}}$ is $k+2$, and exhibits both one-node and two-node members, so their tuples cannot be conjugate even after omitting the chamber. The uniform group of @thm:B25 is the chamber-free labelled group, not the varying memberwise chamber subgroup of @thm:chamber-subscript-image.
 :::
 
 The direct projective construction gives the tuple of @prop:tuple-of-the-construction. The ambient isometry of @prop:coble-enriques-ambient-isometry compares the Coble-to-Enriques labels in the AEGS marking. For one-node members, @thm:reflected-pair-integral-gluing identifies the geometric involutions, polarization and effective root with the reflected AEGS labels in the integral K3 lattice. At the split-fibre member, however, the restriction image of the chamber stabilizer is strictly smaller than the Heegner image by @thm:chamber-subscript-image.
@@ -352,4 +350,4 @@ T_{\Co}
   \embeds L_{K3}.
 \]
 
-The geometric construction gives $T_\Co$ as the anti-invariant lattice of $I_\Co$. Comparison with the displayed chain requires conjugacy of the labelled embeddings in $L_{K3}$. For the Coble-to-Enriques chains, @prop:coble-enriques-ambient-isometry gives this ambient isometry and its action on the labels.
+The geometric construction gives $T_\Co$ as the anti-invariant lattice of $I_\Co$. For the Coble-to-Enriques chains, @prop:coble-enriques-ambient-isometry gives the ambient isometry in $L_{K3}$ and its action on the labels.

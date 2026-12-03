@@ -22,7 +22,7 @@ Let $S=\Bl_{p_1,\dots,p_{10}}\PP^2$ be a classical Coble surface, $f\colon X\to 
 
 1. Let $X$ be an Enriques surface and $h\in E\definedas K_X^{\perp}\isoto U\oplus E_8$ a nef class (@def:nef-cone) with $h^2=2$. Then $h=F_1+F_2$ with $F_1,F_2$ nef, $F_i^2=0$, $F_1\cdot F_2=1$, or $h=2F_1+R$ with $F_1^2=0$ and $R$ a $(-2)$-curve [@CD89, Cor. 4.5.1], quoted in [@DK13, §7], where $h$ is called *non-degenerate* in the first case and *degenerate* otherwise.
 2. In the degenerate case $F_1\cdot R=1$ and $h\cdot R=0$. In particular $h$ is not ample, and $X$ carries a $(-2)$-curve.
-3. The dichotomy is stated for Enriques surfaces, and for Coble surfaces the source treats only the unnodal case, where by (2) the degenerate alternative cannot occur [@DK13, §8]. A moduli problem of degree-$2$ quasi-polarized Coble surfaces therefore does not have the nondegenerate decomposition available as a definition, and the datum is the class: a nef $h_\Co\in K_S^{\perp}$ with $h_\Co^2=2$ (@def:coble-polarization-classes, and @def:coble-family-degree-two).
+3. The dichotomy is stated for Enriques surfaces, and for Coble surfaces the source treats only the unnodal case, where by (2) the degenerate alternative cannot occur [@DK13, §8]. The degree-$2$ quasi-polarized Coble datum is a nef class $h_\Co\in K_S^{\perp}$ with $h_\Co^2=2$ (@def:coble-polarization-classes, and @def:coble-family-degree-two).
 4. The degenerate locus of the base of @def:coble-family-unpolarized is not empty: at a point whose sextic has three collinear nodes, the proper transform (@def:strict-transform) of the line through them is a $(-2)$-curve with class $R=H-E_1-E_2-E_3\in K_S^{\perp}$ (@lem:d2-s10-not-free).
 :::
 
@@ -41,7 +41,7 @@ The dichotomy in (1) is [@CD89, Corollary 4.5.1] for Enriques surfaces. The Cobl
 
 ::: {.remark #rmk:d2b-decomposition-locus title="Where the degree-$2$ class decomposes"}
 
-For the family of @def:coble-family-degree-two the polarization is a class and not a decomposition (@lem:d2-degree-two-polarization(2), @lem:d2b-polarization-is-a-class). On the locus where $h_{\Co,y}$ is nondegenerate it splits as $F_1+F_2$ with $F_i$ nef and $F_i^2=0$, and then $\tilde h_y=f^*F_1+f^*F_2$ is the vector $h=e+f$ of [@AEGS25, Def. 2.5] (@lem:d2-degree-two-polarization(3), @lem:d2b-polarization-is-a-class(2)); on the degenerate locus it does not (@lem:d2b-polarization-is-a-class(3)), and that case is part of that moduli problem.
+On the locus of @def:coble-family-degree-two where $h_{\Co,y}$ is nondegenerate it splits as $F_1+F_2$ with $F_i$ nef and $F_i^2=0$, and then $\tilde h_y=f^*F_1+f^*F_2$ is the vector $h=e+f$ of [@AEGS25, Def. 2.5] (@lem:d2-degree-two-polarization(3), @lem:d2b-polarization-is-a-class(2)); on the degenerate locus it does not (@lem:d2b-polarization-is-a-class(3)), and that case is part of that moduli problem.
 :::
 
 ::: {.definition #def:coble-family-degree-two title="Degree-two quasi-polarized surface and cover families" defines="degree-$2$ quasi-polarized Coble surface; $\mathcal C_2$; $\mathcal K_2$; $\Delta_2$"}
@@ -64,7 +64,7 @@ q_2:\mathcal K_2^{\mathrm{an},\mathrm{cl}}
 \longrightarrow\mathcal C_2^{\mathrm{an},\mathrm{cl}},
 \qquad (f,\pi,\iota,h)\longmapsto(f,h).
 $$
-The K3 class used in the period calculation is $\tilde h=\pi^*h$. It is a relative Picard class, not a marking or a chosen line bundle on the total space. Write $\Delta_2$ for the arithmetic Heegner divisor of @lem:d2-degree-two-base(1), with its full arithmetic period locus.
+The K3 relative Picard class used in the period calculation is $\tilde h=\pi^*h$. Write $\Delta_2$ for the arithmetic Heegner divisor of @lem:d2-degree-two-base(1), with its full arithmetic period locus.
 :::
 
 ::: {.definition #def:coble-ample-family title="Ample polarized Coble families" defines="ample polarized Coble family; $\mathcal C_d^{\mathrm{amp}}$"}
@@ -73,7 +73,7 @@ Fix an integer $d>0$ and use the bases of @def:coble-surface-family. The groupoi
 $$
 a\in\operatorname{Pic}_{S/B}(B),\qquad a_b^2=d
 $$
-on every geometric fibre, such that $a$ is relatively ample: fppf locally on $B$ it has a relatively ample line-bundle representative. Arrows are isomorphisms of surface families pulling back the target class to the source class, and pullback is Cartesian base change. This uses the relative Picard sheaf of [@stacks-0D24] and the relative ampleness condition of [@stacks-0D3D]. No orthogonality to $K_{S_b}$ is imposed.
+on every geometric fibre, such that $a$ is relatively ample: fppf locally on $B$ it has a relatively ample line-bundle representative. Arrows are isomorphisms of surface families pulling back the target class to the source class, and pullback is Cartesian base change. This uses the relative Picard sheaf of [@stacks-0D24] and the relative ampleness condition of [@stacks-0D3D].
 
 The line-bundle version $\mathcal C_d^{\mathrm{amp},\mathrm{lb}}$ retains a relatively ample line bundle $A$ on $S$; an arrow includes a chosen isomorphism between the source line bundle and the pullback of the target line bundle. Forgetting $A$ to its relative class gives a morphism to $\mathcal C_d^{\mathrm{amp}}$. The corresponding cover problem is the fibre product $\mathcal C_d^{\mathrm{amp}}\times_{\mathcal C}\mathcal K$. Define $(\mathcal C^{\mathrm{fib}})_d^{\mathrm{amp}}$ by the same class and arrow conditions over the wider fibrewise functor of @qst:coble-relative-branch-locus.
 
@@ -111,7 +111,7 @@ For (2), the relative Picard sheaf is the fppf sheafification of the relative li
 
 For (3), $C_b=-2K_{S_b}$ gives $h_b\cdot C_b=0$. An ample divisor has positive intersection with every curve, so $h_b$ is not ample. It is big: for $m\gg0$, $H^0(S_b,K_{S_b}-mh_b)=0$ by intersection with an ample divisor, while Riemann--Roch gives
 $\chi(S_b,mh_b)=1+m^2$; hence $h^0(S_b,mh_b)\geq1+m^2$.
-The condition $h_b\cdot K_{S_b}=0$ is the one used by the degree-two construction of [@DK13, §8]; it is also necessary for a class pulled back from a contraction of $C_b$, by the projection formula. No invariance under every automorphism of $S_b$ is imposed: an isomorphism is an arrow of the quasi-polarized stack exactly when it preserves the chosen $h$. Finally fixing $h$ changes neither the covers of $f$ nor their deck automorphisms, so the root-gerbe description of @lem:coble-moduli-functor-stack applies to $q_2$.
+The condition $h_b\cdot K_{S_b}=0$ is the one used by the degree-two construction of [@DK13, §8]; it is also necessary for a class pulled back from a contraction of $C_b$, by the projection formula. Finally fixing $h$ changes neither the covers of $f$ nor their deck automorphisms, so the root-gerbe description of @lem:coble-moduli-functor-stack applies to $q_2$.
 :::
 
 ::: {.theorem #thm:coble-branch-normalized-picard title="The intrinsic branch canonically rigidifies every relative Picard class"}
@@ -128,7 +128,7 @@ functorially. For $a=h$ in $\mathcal C_2$ the branch rigidification is a trivial
 :::
 
 ::: {.proof}
-The intrinsic branch is a smooth proper genus-zero curve over $B$ and $C_b\sim-2K_{S_b}$. Therefore $\deg(i_b^*a_b)=-2K_{S_b}a_b=-2k_b$, equal to the degree of $\omega_{C_b}^{k_b}$. Local constancy follows from Euler characteristic on a proper flat curve, using local line representatives. No section or splitting of the genus-zero curve is required.
+The intrinsic branch is a smooth proper genus-zero curve over $B$ and $C_b\sim-2K_{S_b}$. Therefore $\deg(i_b^*a_b)=-2K_{S_b}a_b=-2k_b$, equal to the degree of $\omega_{C_b}^{k_b}$. Local constancy follows from Euler characteristic on a proper flat curve, using local line representatives.
 
 Choose an fppf-local representative $L$ of $a$ and put
 $$
@@ -138,7 +138,7 @@ Every geometric fibre of $M$ is trivial on $\PP^1$. Proper flat perfect cohomolo
 
 Replace $L$ by $L\otimes f^*N^{-1}$. Evaluation gives its canonical branch rigidification. On overlaps, two normalized representatives are locally isomorphic because they represent the same fppf Picard section (Stacks Project, Section 108.9, Tag 0DMD [@stacks-0DMD]). A local isomorphism can be uniquely corrected to preserve the branch rigidifications: its discrepancy is a unit on $C$, hence a unique base unit and therefore a unique unit on $S$. These unique corrected arrows satisfy the cocycle. Effective fppf descent of invertible sheaves gives the global normalized representative. Uniqueness gives base-change compatibility and all tensor coherence.
 
-Every other representative is uniquely the normalized one tensored by a base line; recover that line as $p_*(i^*L\otimes\omega_{C/B}^{-k})$. This proves the direct sum and product-stack assertions, including arrows. Relative ampleness is unchanged by a base twist and is fppf local. The proof uses the intrinsic relative branch of $\mathcal C$, not merely fibrewise conditions on an object of $\mathcal C^{\mathrm{fib}}$. It also works for the arithmetic branch-pair functor wherever the same smooth genus-zero branch, anti-bicanonical relation and rational-fibre hypotheses hold.
+Every other representative is uniquely the normalized one tensored by a base line; recover that line as $p_*(i^*L\otimes\omega_{C/B}^{-k})$. This proves the direct sum and product-stack assertions, including arrows. Relative ampleness is unchanged by a base twist and is fppf local. The proof also works for the arithmetic branch-pair functor wherever the same smooth genus-zero branch, anti-bicanonical relation and rational-fibre hypotheses hold.
 :::
 
 ::: {.lemma #lem:d2-degree-two-base title="The precise polarized period image and the arithmetic normalization of the Heegner divisor"}
@@ -152,7 +152,7 @@ Then:
 1. The arithmetic period quotient $D^+/H$ is the normalization of the full Heegner divisor $\Delta_2$ in $F_{\En,2}$.
 2. For the wider smooth Coble cover stack of @def:coble-moduli-functor, adding the same nef numerical class as in D2b, the period image in $D^+/H$ is exactly $(D^+\setminus Z_T)/H$. For the **classical** D2b of @def:coble-family-degree-two, the exact image is $D_{\mathrm{cl}}/H$. In particular $D_{\mathrm{cl}}\subset D^+\setminus Z_T$, and the union defining it is a finite union of translates of the open sextic locus. In both assertions every point of the stated locus is realized by an actual polarized cover with these two integral labels.
 3. The monodromy of actual D2b is $H$ by @thm:gamma-co-is-the-stack-monodromy.
-4. $\Delta_2$ is irreducible. Its assertion as the image of the smooth D2b moduli problem is **false**. There is a point of $\Delta_2$ with no lift from even the wider smooth polarized Coble stack.
+4. $\Delta_2$ is irreducible. There is a point of $\Delta_2$ with no lift from even the wider smooth polarized Coble stack.
 
 :::
 
@@ -181,7 +181,7 @@ Suppose a smooth polarized Coble cover had period mapping to $y$. In its normali
 
 ::: {.theorem #thm:coble-degree-two-torelli title="Torelli for actual nef degree-two Coble pairs on their exact period locus"}
 
-With the marking and the actual groups of @lem:d2-degree-two-base, the period map gives a bijection on isomorphism classes of complex objects of the classical D2b problem with $D_{\mathrm{cl}}/H$, and of the wider smooth polarized problem with $(D^+\setminus Z_T)/H$. Neither statement identifies the actual cover-retaining stack with the quotient stack of its period domain, or asserts that the base of a particular chosen family is this quotient. The map to $\Delta_2$ is the composite of this period map with the arithmetic normalization map, and the full-divisor surjectivity assertion is refuted by @lem:d2-degree-two-base(4).
+With the marking and the actual groups of @lem:d2-degree-two-base, the period map gives a bijection on isomorphism classes of complex objects of the classical D2b problem with $D_{\mathrm{cl}}/H$, and of the wider smooth polarized problem with $(D^+\setminus Z_T)/H$. The map to $\Delta_2$ is the composite of this period map with the arithmetic normalization map, and its image is proper by @lem:d2-degree-two-base(4).
 
 :::
 
@@ -195,9 +195,9 @@ There is a unique Weyl element $w$ in the group generated by the algebraic squar
 For a connected base $Y$ and a D2b object of @def:coble-family-degree-two:
 
 1. Forgetting $\tilde h$ gives a D2a object over $Y$, with the identical local system $\bT$. The monodromy representation on $Y$ is unchanged.
-2. The resulting family classifies to the classical cover-retaining stack, not in general to the stack $\bar B$ of plane presentations. Its monodromy preserves the period component.
-3. The universal degree-two monodromy is $H=R_{\gent}\cap\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy. The arithmetic period quotient has the same monodromy image, but equality of images does not identify local systems on different bases or their inertia.
-4. The forgetful morphism of actual stacks and their period maps are compatible with the quotient maps. No identification of an arbitrary family base with an arithmetic quotient is implied.
+2. The resulting family classifies to the classical cover-retaining stack. Its monodromy preserves the period component.
+3. The universal degree-two monodromy is $H=R_{\gent}\cap\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy. The arithmetic period quotient has the same monodromy image.
+4. The forgetful morphism of actual stacks and their period maps are compatible with the quotient maps.
 
 :::
 
@@ -206,7 +206,7 @@ The cover and involution have not changed in (1), and their anti-invariant local
 :::
 
 ::: {.remark #rmk:d2b-base-and-group title="The base and the group of D2b"}
-The actual polarized stack forgets to the cover-retaining classical stack. In compatible markings its monodromy is $R_{\gent}\cap\Orth^+(T_\Co)$, by @thm:gamma-co-is-the-stack-monodromy, not the image of a purported classifying map to the plane-model stack. The period quotient is the arithmetic normalization of $\Delta_2$; identifying it with a particular base or with a stack is a separate assertion.
+The actual polarized stack forgets to the cover-retaining classical stack. In compatible markings its monodromy is $R_{\gent}\cap\Orth^+(T_\Co)$, by @thm:gamma-co-is-the-stack-monodromy. The period quotient is the arithmetic normalization of $\Delta_2$.
 :::
 
 ::: {.lemma #lem:d2b-family-over-the-labelled-base title="A family of degree-$2$ quasi-polarized Coble surfaces over the base $B=V/\PGL_3$"}
@@ -216,8 +216,8 @@ Let $b=(Z;p_1,\dots,p_{10})\in V$ and, for each label $i$, let $C_i\subset\PP^2$
 1. $F_i^2=0$ and $F_i\cdot K_S=0$; $F_i$ is nef.
 2. For $i\neq j$ the class $h_{ij}\definedas F_i+F_j$ is primitive, nef, of square $2$, and lies in $K_S^{\perp}$; hence $(S_b,h_{ij})$ is a degree-$2$ quasi-polarized Coble surface in the sense of @def:coble-polarization-classes and @lem:d2b-polarization-is-a-class.
 3. The classes $F_i$ are values of global sections of $\bM$, so the $\tilde h_{ij}\definedas f^*h_{ij}$ are flat sections of the local system $f^*(K^{\perp})$ and $(\mcs_V\to V,\ \mcx_V\to\mcs_V,\ \iota_V,\ \tilde h_{ij})$ is an object of @def:coble-family-degree-two over $V$, descending to the base $B=V/\PGL_3$.
-4. Its monodromy group is $\Gamma_\Co(B)$ and is contained in $\widetilde\Orth^+(T_\Co)\subseteq\Gamma_{\Co,2}$. It is the image of a particular family, not the universal group.
-5. The period map of this family lands in $D^+/\Gamma_{\Co,2}$ by (4), and its composite with $D^+/H$ (where $H=R_{\gent}\cap\Orth^+(T_\Co)=\Gamma_{\Co,2}$) has open image. This does not assert that the chosen labelled base maps injectively to the polarized period quotient.
+4. Its monodromy group is $\Gamma_\Co(B)$ and is contained in $\widetilde\Orth^+(T_\Co)\subseteq\Gamma_{\Co,2}$.
+5. The period map of this family lands in $D^+/\Gamma_{\Co,2}$ by (4), and its composite with $D^+/H$ (where $H=R_{\gent}\cap\Orth^+(T_\Co)=\Gamma_{\Co,2}$) has open image.
 :::
 
 ::: {.proof}
@@ -240,12 +240,12 @@ Equality holds throughout. Thus $C_i$ is smooth at each of the nine nodes, $p_i\
 
 (4) The numerical polarization does not change the anti-invariant local system. The family defines a morphism to the actual polarized stack, so the image inclusion also follows by pullback of that local system. The stable containment is @thm:gamma-co-is-stable(1), and the second containment is @thm:gamma-co-is-the-stack-monodromy.
 
-(5) The marked period of this family is that of its underlying unpolarized family. Its local lifts have open image by @lem:d2a-period-map(3), and its transport lies in $H$ by (4). Quotienting these local images by $H$ therefore gives an open image in $D^+/H$. This arithmetic normalization of the Heegner divisor and the actual smooth classical locus therein are distinguished in @lem:d2-degree-two-base. The point-level Torelli theorem @thm:coble-degree-two-torelli concerns actual polarized objects, not the injectivity of this plane-family parameter space.
+(5) The marked period of this family is that of its underlying unpolarized family. Its local lifts have open image by @lem:d2a-period-map(3), and its transport lies in $H$ by (4). Quotienting these local images by $H$ therefore gives an open image in $D^+/H$. The smooth classical locus in this arithmetic normalization is $D_{\mathrm{cl}}/H$ by @lem:d2-degree-two-base.
 :::
 
 ::: {.lemma #lem:d2b-degree-two-family-carries-the-sign title="An equation-marked degree-two family realizes the sign"}
 
-Let $\widehat V$ consist of a labelled ten-nodal sextic with a nonzero defining polynomial, not merely its projective class. On it take the double cover with the multiplication section given by that polynomial and the numerical polarization $\tilde h_{ij}$ of @lem:d2b-family-over-the-labelled-base(3). Then the monodromy of its $T_\Co$ local system is the full stable positive group and in particular contains $-\id$. This is not a statement that an arbitrary cover lift of the family on $B$ has the same integral image.
+Let $\widehat V$ consist of a labelled ten-nodal sextic with a nonzero defining polynomial. On it take the double cover with the multiplication section given by that polynomial and the numerical polarization $\tilde h_{ij}$ of @lem:d2b-family-over-the-labelled-base(3). Then the monodromy of its $T_\Co$ local system is the full stable positive group and in particular contains $-\id$.
 :::
 
 ::: {.proof}
@@ -278,11 +278,11 @@ Put $H=R_{\gent}\cap\Orth^+(T_\Co)$. For the actual D2b stack of @def:coble-fami
 
 1. $\Gamma_{\Co,2}=H$. The arithmetic map $D^+/\Gamma_{\Co,2}\to D^+/H$ is an isomorphism (also of the corresponding arithmetic quotient stacks). Its index and generic degree are one.
 2. There are no two distinct $\Gamma_{\Co,2}$-orbits in a single $H$-orbit.
-3. $D^+/H$ is the arithmetic normalization of $\Delta_2$, by @thm:normalization and @prop:gamma-co-images(3). The exact actual classical period image in the arithmetic normalization is $D_{\mathrm{cl}}/H$ by @lem:d2-degree-two-base(2), with the wider smooth image $(D^+\setminus Z_T)/H$. The point of $\Delta_2$ in @lem:d2-degree-two-base(4) has no smooth preimage on any branch. Neither image identifies an arbitrary family base with the normalization.
+3. $D^+/H$ is the arithmetic normalization of $\Delta_2$, by @thm:normalization and @prop:gamma-co-images(3). The exact actual classical period image in the arithmetic normalization is $D_{\mathrm{cl}}/H$ by @lem:d2-degree-two-base(2), with the wider smooth image $(D^+\setminus Z_T)/H$. The point of $\Delta_2$ in @lem:d2-degree-two-base(4) has no smooth preimage on any branch.
 :::
 
 ::: {.proof}
-The group equality is @thm:gamma-co-is-the-stack-monodromy, and the exact image and the counterexample are @lem:d2-degree-two-base(2), (4). A positive-square reflection in the discriminant kernel exchanges the two components and belongs to $R_{\gent}$ by @thm:coble-monodromy-versus-enriques(2), so the two-component arithmetic quotient by $R_{\gent}$ is the single-component quotient by $H$. The normalization theorem applies to this arithmetic map, not to an arbitrary family period map. Equality of the subgroups proves (1)--(2). In particular $-\id_T\in\Gamma_{\Co,2}$, also independently proved by @lem:d2b-sign-is-in-gamma-co-2. For a finite-index $G\subseteq H$, the generic degree of the arithmetic map $D^+/G\to D^+/H$ is $[H:G\{\pm\id\}]$, since the generic stabilizer in $H$ is $\{\pm\id\}$. Thus it is $[H:G]$ when $-\id\in G$, and half that index otherwise. For the actual group $G=H$ the first case gives degree one.
+The group equality is @thm:gamma-co-is-the-stack-monodromy, and the exact image and the counterexample are @lem:d2-degree-two-base(2), (4). A positive-square reflection in the discriminant kernel exchanges the two components and belongs to $R_{\gent}$ by @thm:coble-monodromy-versus-enriques(2), so the two-component arithmetic quotient by $R_{\gent}$ is the single-component quotient by $H$. Equality of the subgroups proves (1)--(2). In particular $-\id_T\in\Gamma_{\Co,2}$, also independently proved by @lem:d2b-sign-is-in-gamma-co-2. For a finite-index $G\subseteq H$, the generic degree of the arithmetic map $D^+/G\to D^+/H$ is $[H:G\{\pm\id\}]$, since the generic stabilizer in $H$ is $\{\pm\id\}$. Thus it is $[H:G]$ when $-\id\in G$, and half that index otherwise. For the actual group $G=H$ the first case gives degree one.
 :::
 
 ::: {.proposition #prop:d2b-index-exact title="The degree-two index for the actual stack"}
@@ -299,51 +299,28 @@ The group $\Gamma_{\Co,2}$ contains the stable positive group, and its discrimin
 The actual equality with $R_{\gent}\cap\Orth^+(T_\Co)$ is @thm:gamma-co-is-the-stack-monodromy. By @prop:gamma-co-images(3), the full group is the preimage of $P$, of order $696\,729\,600$. The positive-square reflection in the discriminant kernel supplies the other component coset (@thm:coble-monodromy-versus-enriques(2)), so restriction to the component-preserving subgroup leaves the discriminant image unchanged. The indices follow by the group isomorphism theorem.
 :::
 
-::: {.remark #rmk:d2b-index-not-the-reverse-inclusion title="The index and the reverse inclusion"}
-For the universal degree-two cover stack,
-$$
-\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T_\Co),\qquad
-[R_{\gent}:\Gamma_{\Co,2}]=2
-$$
-(@thm:gamma-co-is-the-stack-monodromy, @prop:d2b-index-exact). The specified plane-model family has monodromy $\Gamma_\Co(B)$, as in @lem:d2b-family-over-the-labelled-base(4).
-:::
-
 ::: {.remark #rmk:d2-degree-two-vs-DK13 title="The moduli space $\mcm_\Co(2)$ of Dolgachev--Kondo"}
 
-[@DK13, §8] assumes that $S$ is **unnodal** and considers only the **nondegenerate** degree-$2$ polarization $h=[F_1+F_2]$: here $F_1,F_2$ are nef, $F_i^2=0$ and $F_1\cdot F_2=1$. It writes $\mcm_\Co(2)$ for the resulting coarse moduli space, and its rational forgetful map $\Phi'\colon\mcm_\Co(2)\dashrightarrow\mcm_\Co$ has degree $2^7\cdot17\cdot31$ [@DK13, §8]. This is not the whole problem of @def:coble-family-degree-two, which permits nodal Coble surfaces and degenerate nef classes as well as this nondegenerate class.
+[@DK13, §8] assumes that $S$ is **unnodal** and considers only the **nondegenerate** degree-$2$ polarization $h=[F_1+F_2]$: here $F_1,F_2$ are nef, $F_i^2=0$ and $F_1\cdot F_2=1$. It writes $\mcm_\Co(2)$ for the resulting coarse moduli space, and its rational forgetful map $\Phi'\colon\mcm_\Co(2)\dashrightarrow\mcm_\Co$ has degree $2^7\cdot17\cdot31$ [@DK13, §8]. The moduli problem in @def:coble-family-degree-two also permits nodal Coble surfaces and degenerate nef classes.
 
-By @lem:d2-degree-two-polarization the pullback of $h_\Co=F_1+F_2$ has square $4$ and type $\Gamma_{\tilde h}=R_{\gent}$. The arithmetic quotient $D^+/H$ is the normalization of $\Delta_2$ by @lem:d2-degree-two-base(1), while @thm:coble-degree-two-torelli gives the exact classical image $D_{\mathrm{cl}}/H$ of the wider D2b problem. DK13's period image is the further restriction of $D_{\mathrm{cl}}/H$ to unnodal Coble surfaces with this nondegenerate polarization. There is no identification of $\mcm_\Co(2)$ with $D^+/H$, with $(D^+\setminus Z_T)/H$, or with the wider D2b moduli problem.
+By @lem:d2-degree-two-polarization the pullback of $h_\Co=F_1+F_2$ has square $4$ and type $\Gamma_{\tilde h}=R_{\gent}$. The arithmetic quotient $D^+/H$ is the normalization of $\Delta_2$ by @lem:d2-degree-two-base(1), while @thm:coble-degree-two-torelli gives the exact classical image $D_{\mathrm{cl}}/H$ of the wider D2b problem. DK13's period image is the further restriction of $D_{\mathrm{cl}}/H$ to unnodal Coble surfaces with this nondegenerate polarization.
 
-The degree of $\Phi'$ coincides with the arithmetic index $[\Orth(T_\Co):R_{\gent}]=67\,456$ of @prop:coble-degree-two-space(2). For the actual classical forgetful problem, @prop:coble-polarized-actual-period-loci gives the same generic degree. This arithmetic degree check identifies neither the two marked spaces nor a surjection onto the full normalization or the full $\Delta_2$.
+The degree of $\Phi'$ coincides with the arithmetic index $[\Orth(T_\Co):R_{\gent}]=67\,456$ of @prop:coble-degree-two-space(2). For the actual classical forgetful problem, @prop:coble-polarized-actual-period-loci gives the same generic degree.
 :::
 
 ::: {.remark #rmk:degree-two-two-meanings title="The meanings of degree $2$"}
 
-The phrase occurs in three senses. The first two describe one class on the K3 cover, but not one moduli space or one period image.
-
-1. *The Coble polarization.* That of @def:coble-family-degree-two and of @def:coble-polarization-classes: a **nef** class $h_\Co\in K_S^{\perp}$ with $h_\Co^2=2$, without requiring a decomposition $F_1+F_2$. The nondegenerate case $h_\Co=F_1+F_2$ with $F_i^2=0$ and $F_1\cdot F_2=1$ is the unnodal nondegenerate problem of [@DK13, §8], not the whole D2b definition. For $H=R_{\gent}\cap\Orth^+(T_\Co)$, the normalization of the full Heegner divisor is the arithmetic period quotient $D^+/H$; the exact classical period image is $D_{\mathrm{cl}}/H$, and the wider smooth image is $(D^+\setminus Z_T)/H$ (@lem:d2-degree-two-base(1)--(3)). In particular $\Delta_2$ is not the base of the smooth D2b problem: the original all-$\Delta_2$ assertion is refuted by @lem:d2-degree-two-base(4).
+1. *The Coble polarization.* That of @def:coble-family-degree-two and of @def:coble-polarization-classes: a **nef** class $h_\Co\in K_S^{\perp}$ with $h_\Co^2=2$. The unnodal nondegenerate locus, with $h_\Co=F_1+F_2$, $F_i^2=0$ and $F_1\cdot F_2=1$, is the problem of [@DK13, §8]. For $H=R_{\gent}\cap\Orth^+(T_\Co)$, the normalization of the full Heegner divisor is the arithmetic period quotient $D^+/H$; the exact classical period image is $D_{\mathrm{cl}}/H$, and the wider smooth image is $(D^+\setminus Z_T)/H$ (@lem:d2-degree-two-base(1)--(3)).
 2. *The Enriques-lattice class.* The pullback $\tilde h=f^*h_\Co$ lies in the sublattice $f^*(K_S^\perp)\cong U(2)\oplus E_8(2)$ and has square $4$. After the integral normalization of @thm:gamma-co-is-the-stack-monodromy, it is the vector $h=e+f$ fixed in the abstract Enriques lattice by [@AEGS25, Definitions 2.5--2.6]. For a nondegenerate decomposition this identification is explicit in @lem:d2-degree-two-polarization(2)--(3). In the singular Enriques boundary construction this is the limiting numerical polarization label (@cor:coble-one-node-boundary-degree-two). The arithmetic quotient $D^+/H$ maps finitely onto $\Delta_2$, with the actual classical and wider smooth period images specified in (1).
-3. *The plane model.* The degree is $H^2=2$ of the K3 double cover $X\to\PP^2$ itself, that is the statement that $X$ is a double plane whose branch sextic is $Z$ and whose Coble quotient is $S=\Bl_{10}\PP^2$ (@prop:coble-period-domain(1), @prop:coble-is-the-ten-nodal-sextic-type). It restricts nothing: every classical Coble surface has it, so on this reading the base is the whole of $B$ and not a divisor.
+3. *The plane model.* The degree is $H^2=2$ of the K3 double cover $X\to\PP^2$ itself, that is the statement that $X$ is a double plane whose branch sextic is $Z$ and whose Coble quotient is $S=\Bl_{10}\PP^2$ (@prop:coble-period-domain(1), @prop:coble-is-the-ten-nodal-sextic-type). Every classical Coble surface has such a model, so this is the whole plane-presentation base $B$.
 
-Reading 2 compares the chosen Coble class with an abstract Enriques-lattice class and with its realization in the singular boundary family of @thm:coble-equivariant-one-node-boundary. It does not supply an Enriques quotient of the smooth Coble K3 cover: @lem:d2-degree-two-polarization(4) rules out a commuting automorphism whose invariant lattice is $f^*(K_S^\perp)$. Reading 3 is the plane-presentation degree and is automatic on the classical locus. Retaining only that degree would recover the unpolarized classical problem, not the choice of $h_\Co$.
+The realization in (2) is in the singular boundary family of @thm:coble-equivariant-one-node-boundary. On the smooth Coble K3 cover, @lem:d2-degree-two-polarization(4) rules out a commuting automorphism whose invariant lattice is $f^*(K_S^\perp)$.
 :::
 
 ::: {.remark #rmk:d2-what-is-open title="Presentation bases and period loci"}
 
-1. **The intrinsic period space and presentation families.** The coarse variety $M_\Co$ of @not:coble-classical-moduli-space is distinct from $B_{\mathrm{pts}}=U/\PGL_3\cong B$. The latter carries the specified family of @lem:d2-unpolarised-family. The universal cover family on $\mathcal K^{\mathrm{an}}$ cannot descend to $M_\Co$: deck inertia would have to act trivially on a pullback from a space, whereas it acts by $-\id$ on $T_\Co$. This concerns descent of the universal family; it does not prohibit particular families over a coarse variety. The actual plane-presentation images and the universal image are compared in @thm:gamma-co-is-stable and @thm:gamma-co-is-the-stack-monodromy.
-2. **The comparison of the bases.** The map $B\to\bar B$ is the principal $S_{10}$-bundle of stacks of @lem:d2-labelling-cover; the coarse space of $\bar B$ is $V/(\PGL_3\times S_{10})$. The map $B\to B_{\mathrm{pts}}$ forgets the sextic and is an isomorphism (@prop:coble-node-configuration-presentation). The map $\bar B\to M_\Co$ forgets the plane presentation of the blown-up surface; it has additional identifications, including those proved in @prop:coble-plane-model-comparison(3). The base $B=V/\PGL_3$ has group $\Gamma_\Co(B)\subseteq\widetilde\Orth^+(T_\Co)$ and the unlabelled one $\Gamma_\Co(\bar B)\subseteq\Gamma_{10A_1}$, with $[\Gamma_\Co(\bar B):\Gamma_\Co(B)]=10!$ and $[\Gamma_{10A_1}:\widetilde\Orth^+(T_\Co)]=10!$ (@thm:gamma-co-is-stable(1), @lem:gamma-co-labelled-index, @thm:gamma-co-sextic-group(3)--(4)); both inclusions are open as equalities, at @qst:gamma-co-sign-is-realised.
-3. **The degree-two group and period locus.** The universal group is $\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T_\Co)$ (@thm:gamma-co-is-the-stack-monodromy). The period map is a bijection from classical polarized isomorphism classes onto $D_{\mathrm{cl}}/(R_{\gent}\cap\Orth^+(T_\Co))$ (@thm:coble-degree-two-torelli). The chosen plane-model family maps to this quotient with its own monodromy $\Gamma_\Co(B)$ (@lem:d2b-family-over-the-labelled-base).
-4. **Ample against nef.** [@AEGS25, §1] asks for an *ample* numerical polarization of degree $2$, whereas the degree-$2$ quasi-polarized Coble moduli space is defined with a *nef* class of square $2$ [@DK13, §7], called an almost polarization in [@Ste91, §2]. The two conditions differ on the boundary of the cone of curves: $h=F_1+F_2$ with $F_1,F_2$ nef is nef and big on a Picard-general surface (@prop:coble-degree-two-space(1)) but the degenerate split $h=2F_1+R$ with $R$ a $(-2)$-curve is not ample [@DK13, §7]. The full arithmetic divisor $\Delta_2$ is not the base of the smooth moduli problem: @lem:d2-degree-two-base proves the actual classical period image and refutes all-points surjectivity.
-5. **The compactification.** The compactification problem is to extend these families over the boundary and identify its Coble strata.
+1. **The intrinsic period space and presentation families.** The coarse variety $M_\Co$ of @not:coble-classical-moduli-space is distinct from $B_{\mathrm{pts}}=U/\PGL_3\cong B$. The latter carries the specified family of @lem:d2-unpolarised-family. The universal cover family on $\mathcal K^{\mathrm{an}}$ cannot descend to $M_\Co$: deck inertia would have to act trivially on a pullback from a space, whereas it acts by $-\id$ on $T_\Co$. The actual plane-presentation images and the universal image are compared in @thm:gamma-co-is-stable and @thm:gamma-co-is-the-stack-monodromy.
+2. **The comparison of the bases.** The map $B\to\bar B$ is the principal $S_{10}$-bundle of stacks of @lem:d2-labelling-cover; its coarse-space map is not a covering. The coarse space of $\bar B$ is $V/(\PGL_3\times S_{10})$. The map $B\to B_{\mathrm{pts}}$ forgets the sextic and is an isomorphism (@prop:coble-node-configuration-presentation). The map $\bar B\to M_\Co$ forgets the plane presentation of the blown-up surface; it has additional identifications, including those proved in @prop:coble-plane-model-comparison(3). The base $B=V/\PGL_3$ has group $\Gamma_\Co(B)\subseteq\widetilde\Orth^+(T_\Co)$ and the unlabelled one $\Gamma_\Co(\bar B)\subseteq\Gamma_{10A_1}$, with $[\Gamma_\Co(\bar B):\Gamma_\Co(B)]=10!$ and $[\Gamma_{10A_1}:\widetilde\Orth^+(T_\Co)]=10!$ (@thm:gamma-co-is-stable(1), @lem:gamma-co-labelled-index, @thm:gamma-co-sextic-group(3)--(4)); both inclusions are open as equalities, at @qst:gamma-co-sign-is-realised.
+3. **Ample and nef classes.** The degree-two numerical polarization on an Enriques surface in [@AEGS25, §1] is ample. The Coble class $h$ in @def:coble-family-degree-two satisfies $h\cdot C=-2h\cdot K_S=0$, so it is nef and big but never ample on the smooth surface (@prop:coble-relative-picard-cohomology(3)). Its degree-two problem also includes degenerate nef classes, as in [@DK13, §7]; Sterk defines an almost polarization of degree two to be a nef line bundle of self-intersection two on an Enriques surface [@Ste91, §2].
 :::
 
-::: {.remark #rmk:d2-corrections title="Comparison of the presentation and universal families"}
-
-
-
-1. The specified plane family of @lem:d2-unpolarised-family carries the local system of @lem:d2-local-system with monodromy $\Gamma_\Co(B)$. The universal cover stack has monodromy $\Gamma_\Co=\Orth^+(T_\Co)$ (@thm:gamma-co-is-the-stack-monodromy).
-2. *The labelling map.* The map $B\to\bar B$ is a principal $S_{10}$-bundle of stacks. Its induced map of coarse spaces is not a covering (@lem:d2-labelling-cover).
-3. *The degree-$2$ object is the Coble quasi-polarization.* The object retains the relative class $h_\Co$ of @def:coble-family-degree-two, with its fibre condition in @def:coble-polarization-classes. Its pullback is identified with the degree-two Enriques-lattice vector by @lem:d2-degree-two-polarization and the integral normalization in @thm:gamma-co-is-the-stack-monodromy. This is a lattice and boundary comparison, not a choice of an ample class on a second smooth Enriques quotient of the same K3 cover.
-4. *Normalization is an arithmetic statement.* The degree-two arithmetic quotient normalizes $\Delta_2$, whereas the actual smooth classical polarized period locus is a proper open locus in that normalization. @lem:d2-degree-two-base identifies the exact image and constructs a point of the full divisor with no smooth lift. The chosen family base is not identified with the entire divisor.
-5. *Monodromy under the labelling cover.* The fundamental-group sequence of the principal $S_{10}$-bundle $B\to\bar B$ (@lem:d2-labelling-cover, @lem:d2-label-lift) gives $\Gamma_\Co(B)=\Gamma_\Co(\bar B)\cap\ker\bar\rho$ and $[\Gamma_\Co(\bar B):\Gamma_\Co(B)]=10!$. The projective image of the effective labelled family is full stable projective monodromy, with its integral sign still at issue (@thm:gamma-co-is-stable and @qst:gamma-co-sign-is-realised). The universal image is $\Orth^+(T_\Co)$ (@thm:gamma-co-is-the-stack-monodromy).
-:::

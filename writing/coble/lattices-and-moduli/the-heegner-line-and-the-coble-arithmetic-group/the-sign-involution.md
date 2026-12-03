@@ -283,7 +283,7 @@ The integral coordinates are given in `computations/reports/coble_a21-ambient-ex
 
 ::: {.remark #rmk:scope-of-object title="Lattice labels and chambers"}
 
-This calculation is in the abstract AEGS marking; by itself it does not identify the geometric one-node labels with that marking. Part 3 identifies the polarization and the primitive lattice embeddings, and part 4 gives the sign change on the root. The actual labelled extension is @thm:reflected-pair-integral-gluing, including the reflected rank-three del Pezzo invariant lattice and the full integral glue.
+In the abstract AEGS marking, part 3 identifies the polarization and the primitive lattice embeddings, and part 4 gives the sign change on the root. The labelled extension to the geometric one-node member is @thm:reflected-pair-integral-gluing, including the reflected rank-three del Pezzo invariant lattice and the full integral glue.
 
 The lattice labels do not determine the member's effective chamber (@thm:chamber-clause-fails). The multi-node strata also have different del Pezzo invariant ranks: $\rank S_{\mathrm{dP}}=k+2$ (@prop:tuple-of-the-construction(5)), so one-node and two-node tuples are not conjugate (@prop:node-count-invariant). The saturation identity for $k\ge2$ remains @qst:del-pezzo-saturation-higher-k. Both marked gluing anti-isometries are block-compatible by @prop:coble-block-compatibility.
 

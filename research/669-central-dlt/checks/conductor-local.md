@@ -201,14 +201,14 @@ Let $V=(\mathrm{Bl}_0\mathbf A^2)/\pm1$. In one chart put
 $$
 a=V/U,\qquad u=U^2.
 $$
-The $-1$ action on $\mathrm{Bl}_0\mathbf A^2$ sends $(a,u)$ to $(a,-u)$, so
-these are invariant coordinates and the quotient is smooth. The map to $S_0$ is
+On the blowup chart $(a,U)$, the presentation involution sends $(a,U)$ to $(a,-U)$.
+Its invariant coordinates are $(a,u)=(a,U^2)$, so the quotient is smooth. The map to $S_0$ is
 $$
 (X,Y,Z)=(u,a^2u,au).
 $$
 The other chart has coordinates $(b,v)=(U/V,V^2)$, with transition
 $$
-b=a^{-1},\qquad v=u/a^2.
+b=a^{-1},\qquad v=a^2u.
 $$
 Hence $V\to S_0$ is the crepant minimal resolution, with exceptional
 $\Gamma=(u=0)\cong\mathbf P^1$ and $\Gamma^2=-2$.

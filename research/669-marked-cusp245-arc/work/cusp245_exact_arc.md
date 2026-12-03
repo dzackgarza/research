@@ -22,7 +22,7 @@ index included in the final logarithm \(mN\).
 The stronger assertion formerly made here, that the specified divisor
 \(R+\kappa D\), both regular actions, and its stable model are obtained over
 the original analytic chart base without further ramification, is not
-proved by Hassett--Tschinkel Theorem 35. The same-base adapted-divisor
+proved by [@HT17, arXiv:1411.6259v2, Theorem 35]. The same-base adapted-divisor
 question remains precise; it is not replaced by a choice of a general
 section of a high multiple. The original problem also continues to require
 the genus-zero effective root on the required model, the full quotient
@@ -188,7 +188,7 @@ has positive unit loop represented by \(\exp(-N_{\mathrm{alt}})\).
 Reversing the chosen loop changes the sign of the logarithm; it
 does not change its integral content or central subgroup.
 
-AE23 v3, Proposition 4.13 and Definition 4.14, constructs the partial
+[@AE23, arXiv:2101.12186v3, Proposition 4.13 and Definition 4.14] constructs the partial
 toroidal disk bundle for this central subgroup. Its zero section is
 a divisor. The one-dimensional Baily--Borel Type II boundary curve
 is its contraction image, and is not itself a divisor in the
@@ -281,18 +281,18 @@ in the owning proof. In particular a common integral multiple is
 the actual divisor \(aR+a\kappa D\), not a general member of
 its linear system.
 
-Hassett--Tschinkel, arXiv:1411.6259v2, Theorem 35, gives a
+[@HT17, arXiv:1411.6259v2, Theorem 35] gives a
 Kulikov model over the same trait for an algebraic K3 surface
 whose full monodromy is unipotent. Its proof uses auxiliary
 semistable reduction and returns to that trait. It does not
 supply regular involutions on the chosen model or adaptation
-of the specified divisor. AET23, Theorem 3.14 and Claim 3.15,
+of the specified divisor. [@AET23, arXiv:1903.09742v3, Theorem 3.14 and Claim 3.15]
 explicitly allows further finite base change for adaptation
 of a specified divisor; those indices belong in \(m\).
 Replacing it by a general section would change the marked pair.
 
 Properness of the fixed-weight, two-labelled stable-pair stack
-in ABIP v2, Theorem 2.13, supplies the stable completion after
+in [@ABIP23, arXiv:2108.07402v2, Theorem 2.13] supplies the stable completion after
 finite extension. Its proper diagonal extends the generic
 involutions as automorphisms of that same labelled stable
 family; uniqueness proves their involution and commutation

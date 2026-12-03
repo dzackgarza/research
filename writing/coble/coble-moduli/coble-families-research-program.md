@@ -170,9 +170,9 @@ An isometry of $T$ is an isometry of $B$, because the two forms differ by the sc
 
 Research: [research#675](https://github.com/dzackgarza/research/issues/675), [research#870](https://github.com/dzackgarza/research/issues/870).
 
-For each group determined in @qst:coble-n-moduli-comparison, classify its primitive isotropic lines, planes, and incident flags in $N$, with integral representatives, stabilizers, and the resulting Baily--Borel incidence. Prove the required transitivity and stabilizer-image statements for each $B_n$; the $\latI_{2,9}$ statements @lem:I29-plus-line-transitivity and @lem:cusp-vector-stabilizer-image do not supply them for every row. Include both $n=8$ rows and the endpoint conclusions of @thm:coble-n-boundaries-verdict.
+For each group determined in @qst:coble-n-moduli-comparison, classify its primitive isotropic lines, planes, and incident flags in $N$, with integral representatives, stabilizers, and the resulting Baily--Borel incidence. Prove the required transitivity and stabilizer-image statements for each $B_n$, as in @lem:I29-plus-line-transitivity and @lem:cusp-vector-stabilizer-image for $\latI_{2,9}$. Include both $n=8$ rows and the endpoint conclusions of @thm:coble-n-boundaries-verdict.
 
-At each isotropic line $I$, compute the hyperbolic lattice $I^{\perp N}/I$ and the chamber or semifan needed for its degeneration geometry. The invariant lattice $M$ and this cusp lattice are different inputs. In particular, non-reflectivity of $M$ does not by itself identify the reflection group of $I^{\perp N}/I$. Compare with the mirror-move boundary lattices in @prop:coble-table-cusp-boundary-lattices and determine the additional orbit data required for each moduli group.
+At each isotropic line $I$, compute the hyperbolic lattice $I^{\perp N}/I$, its reflection group, and the chamber or semifan needed for its degeneration geometry. Compare with the mirror-move boundary lattices in @prop:coble-table-cusp-boundary-lattices and determine the additional orbit data required for each moduli group.
 :::
 
 ### The ramification divisor {#sec-coble-n-recognizable}

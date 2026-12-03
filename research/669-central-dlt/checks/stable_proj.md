@@ -80,7 +80,7 @@ Such a $\Gamma_b$ is obtained uniquely on the normal locus by Riemann--Hurwitz a
 **Proof.** Let $\nu:X_b^\nu\to X_b$ and $\mu:V_b^\nu\to V_b$ be normalizations, with reduced conductors $C_X,C_V$. For every normalized component, pulling back (2.1) gives
 $$K_{X_b^\nu}+C_X+\Delta_b^\nu
 =\widetilde q_b^{\,*}\bigl(K_{V_b^\nu}+C_V+\Gamma_b^\nu\bigr).\tag{2.2}$$
-The left side is lc because $(X_b,\Delta_b)$ is slc. Kollár's finite-cover discrepancy comparison in characteristic zero (Chapter 3, Proposition 99 and Corollary 100 of *Semi Log Canonical Pairs*) applies to each normal finite cover, so the right-hand normalized quotient pair is lc. The quotient was assumed demi-normal, the boundary effective with no conductor component, and $K_{V_b}+\Gamma_b$ is $\mathbf Q$-Cartier by descent. Kollár's Definition--Lemma 12 therefore gives slc directly from the normalized lc pair. This use of the definition does not construct or identify an unknown conductor. Finally $M_b$ is ample because its pullback under the finite surjection $q_b$ is a positive power of the ample $L_b$. Thus $K_{V_b}+\Gamma_b$ is ample. $\square$
+The left side is lc because $(X_b,\Delta_b)$ is slc. The finite-cover discrepancy comparison in characteristic zero [@KM98, Proposition 5.20(4), pp. 160--161] applies to each normal finite cover, so the right-hand normalized quotient pair is lc. The quotient was assumed demi-normal, the boundary effective with no conductor component, and $K_{V_b}+\Gamma_b$ is $\mathbf Q$-Cartier by descent. The normalization criterion [@Fuj14, Definition 2.3, p. 202] therefore gives slc directly from the normalized lc pair. This use of the definition does not construct or identify an unknown conductor. Finally $M_b$ is ample because its pullback under the finite surjection $q_b$ is a positive power of the ample $L_b$. Thus $K_{V_b}+\Gamma_b$ is ample. $\square$
 
 No generic formula was used in this lemma. In particular, it does not prove that the old generic coefficients exhaust the central branch. Conversely, a demi-normal failure or failure to represent $D_b$ by an admissible effective boundary is a genuine obstruction, not something repaired by the section-ring isomorphism.
 
@@ -107,7 +107,7 @@ Let $F$ be the ordinary central fibre of the schematic closure of the generic ro
 
 ## 3. The remaining ABI(P) marked-family clause
 
-Definition 2.7 of Ascher--Bejleri--Inchiostro--Patakfalvi (arXiv:2108.07402v2) requires, for every marked divisor, that every component of its total support dominate an irreducible component of the base (and requires the relative Mumford/Cartier-flatness conditions at generic fibre-support points). Definition 2.11 applies this separately to each label; Definition 2.12 then requires the resulting fibres to be stable.
+[@ABIP23, arXiv:2108.07402v2, Definition 2.7] requires, for every marked divisor, that every component of its total support dominate an irreducible component of the base (and requires the relative Mumford/Cartier-flatness conditions at generic fibre-support points). Definition 2.11 applies this separately to each label; Definition 2.12 then requires the resulting fibres to be stable [@ABIP23, arXiv:2108.07402v2, Definitions 2.11--2.12].
 
 Suppose now that (2.1) forces a prime correction $F_0/2$ on $V_0$, where $F_0$ is not in the central support of either total labeled divisor $\mathcal C^{\rm old}$ or $\mathcal W$. Then $F_0$ cannot be the central restriction of a newly added total marked prime divisor without changing the generic pair: such a prime would have to dominate $\operatorname{Spec}A$, hence would be nonzero on $V_\eta$. Nor can the unchanged generic labels account for it, by hypothesis.
 
@@ -168,9 +168,11 @@ The construction does **not** supply the actual adapted/dlt quotient, a complete
 
 ## Primary references used
 
-* Kollár, *Semi Log Canonical Pairs*, Chapter 3 (31 May 2010 draft), Definition--Lemma 12 and Proposition 99--Corollary 100: https://web.math.princeton.edu/~kollar/book/chap3.pdf .
-* Ascher--Bejleri--Inchiostro--Patakfalvi, *Wall crossing for moduli of stable log pairs*, arXiv:2108.07402v2, Definitions 2.7, 2.11, 2.12 and Theorem 2.13: https://arxiv.org/pdf/2108.07402 (the retrieved PDF identifies itself as v2, 26 January 2023).
+* [@KM98, Proposition 5.20(4), pp. 160--161], for the finite normal log-crepant comparison.
+* [@Fuj14, Definition 2.3, p. 202], for the slc normalization criterion.
+* Previously consulted draft (historical source record): Kollár, *Semi Log Canonical Pairs*, Chapter 3 (31 May 2010 draft), Definition--Lemma 12 and Proposition 99--Corollary 100: https://web.math.princeton.edu/~kollar/book/chap3.pdf .
+* [@ABIP23, arXiv:2108.07402v2, Definitions 2.7, 2.11, 2.12 and Theorem 2.13]: https://arxiv.org/pdf/2108.07402 (the retrieved PDF identifies itself as v2, 26 January 2023).
 * [corrected-cusp245-marking.md](../../669-marked-cusp245-arc/work/corrected-cusp245-marking.md), Sections 4--6, for the algebraic marked family, the prescribed finite-extension stable completion, regularity and the stable plurilog algebra.
-* Stacks Project, [Lemma 30.16.2](https://stacks.math.columbia.edu/tag/02O1), [Section 36.32, Lemma 36.32.4](https://stacks.math.columbia.edu/tag/0BDM), and [Lemma 36.32.6](https://stacks.math.columbia.edu/tag/0E0L), for the relative Serre and base-change inputs used there.
+* [@stacks-02O1; @stacks-0D4E; @stacks-0E0L], for the relative Serre and base-change inputs used there.
 
 The saved arithmetic output above is historical; no checker was rerun during this source correction.

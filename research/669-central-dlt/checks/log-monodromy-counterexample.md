@@ -83,7 +83,7 @@ The analytic chart certificate separately realizes the primitive
 translation \(N\); it does not show that the algebraic completion
 has \(m=1\).
 
-AE23 v3, Theorem 3.13, relates the divisibility of the Type II
+[@AE23, arXiv:2101.12186v3, Theorem 3.13] relates the divisibility of the Type II
 invariant to the number of double curves in a Kulikov model.
 For the primitive full pair defining \(N\), logarithm \(mN\)
 therefore gives \(m\) double curves and \(m+1\) components.

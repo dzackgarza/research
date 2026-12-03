@@ -24,8 +24,8 @@ big and nef, and contains no central stratum. There are two conclusions.
    In the exceptional case the action is fixed-point free on the whole total
    family and the generic quotient is Enriques.
 2. **A proper counterexample to the literal assertion allowing
-   $\mathcal E=\varnothing$.** AEGS Example 4.16, together with Proposition
-   4.8, gives a genuine marked Type II Enriques-K3 divisor model satisfying
+   $\mathcal E=\varnothing$.** [@AEGS25, Example 4.16 and Proposition
+   4.8] gives a genuine marked Type II Enriques-K3 divisor model satisfying
    every stated hypothesis with $\mathcal E=\varnothing$, but its unmodified
    pair with the reduced central fibre adjoined is not globally dlt.
 
@@ -85,8 +85,8 @@ prove (A). Let \(\Gamma\) be the dual cell complex, with one
 edge for each irreducible double curve, including multiple
 edges between two vertices when they occur. The Type III
 classification gives \(|\Gamma|\simeq S^2\), rational
-components, and rational double curves; see AET23,
-Section 2A, following Definition 2.2. No connectedness of
+components, and rational double curves; see [@AET23, arXiv:1903.09742v3,
+Section 2A, following Definition 2.2]. No connectedness of
 pairwise intersections is imposed.
 
 1. The SNC Čech resolution is
@@ -240,8 +240,7 @@ It is not dlt for any $\epsilon$. Indeed, its coefficient-one part is $Z_0$,
 which has a nonnormal irreducible component: two exchanged central components
 are identified, and the normalized conductor is self-glued by two-torsion.
 For an lc pair, dlt requires all irreducible components of the coefficient-one
-part to be normal. This is de Fernex–Kollár–Xu, *The dual complex of
-singularities*, Definition 8(1), whose item (5) explicitly applies it to the
+part to be normal. This is [@FKX12, arXiv:1212.1675v3, Definition 8(1)], whose item (5) explicitly applies it to the
 coefficient-one part of a dlt pair; see also the references there to Fujino
 and Kollár. Primary source, arXiv:1212.1675v3:
 <https://arxiv.org/pdf/1212.1675>.
@@ -255,7 +254,7 @@ This also explains why SNC-looking étale charts do not prove global dlt: dlt is
 a Zariski-local condition on irreducible boundary components, and a global
 self-identification is not repaired by an étale-local node.
 
-Finally, Proposition 4.8 proves that the central fibres are slc and that
+Finally, [@AEGS25, Proposition 4.8] proves that the central fibres are slc and that
 $K_{\mathcal V}+\epsilon\mathcal R_Z$ is relatively big and nef. Therefore the
 counterexample isolates **global dlt with the coefficient-one central fibre**,
 and does not contradict slc or relative log positivity.

@@ -294,8 +294,7 @@ alone would not do this.
 
    Take a sufficiently deep full \(H^2(-,\mathbb Z/\ell)\)-level cover of
    this family, using the ample polarization \(A\). Such covers and their algebraic universal families are
-   constructed in Huybrechts, *Lectures on K3 Surfaces*, Section 6.4.2
-   and Remark 5.4.8. Refine by the inverse image of a neat finite-index
+   constructed in [@Huy16, Section 6.4.2 and Remark 5.4.8]. Refine by the inverse image of a neat finite-index
    subgroup
    \[
     \Gamma'\subset
@@ -320,7 +319,7 @@ alone would not do this.
    \Gamma_{\mathrm{lab}}\backslash D(T_{\mathrm{Co}})\) preserves
    dimension and the original image is dense. Algebraicity of the
    period morphism is Borel algebraicity, in the form used in
-   Huybrechts, Section 6.4.1, Theorem 4.1.
+   [@Huy16, Section 6.4.1, Theorem 4.1].
 
 2. **A proper graph over the toroidal boundary.** Choose a projective
    toroidal compactification \(Y'\) of \(F'\) and the Type II divisor
@@ -328,10 +327,9 @@ alone would not do this.
    \(J=\mathbb Z\eta+\mathbb Z\lambda\).
    Existence of a projective toroidal compactification and a neat
    finite-index cover is [@GHS13, arXiv:1012.4155v2, Theorem 5.6
-   and its proof], following AMRT,
-   Chapter IV, Section 2. Near the open Type II divisor its local
-   form is the disk bundle of AE23 v3, Proposition 4.13,
-   Definition 4.14 and Construction 5.10.
+   and its proof], following [@AMRT10, Chapter IV, Section 2]. Near the open Type II divisor its local
+   form is the disk bundle of [@AE23, arXiv:2101.12186v3, Proposition 4.13,
+   Definition 4.14 and Construction 5.10].
 
    Compactify \(P'\), and let \(Z\) be the closure of its graph in
    \(\overline P'\times Y'\). The projection \(Z\to Y'\) is proper
@@ -429,13 +427,13 @@ two and fixed volume
 
 Choose \(a>0\) with \(a\kappa\in\mathbb Z\), and choose
 \(\epsilon\) so that \(\epsilon/a\) is within the stable range
-for this fixed-degree divisor in AET23, Theorem 3.14. The input to the
+for this fixed-degree divisor in [@AET23, arXiv:1903.09742v3, Theorem 3.14]. The input to the
 divisor-model construction is the actual line bundle and section
 \[
  \mathcal M^*=\mathcal O(a(R+\kappa D)),\qquad
  S^*=aR+a\kappa D.
 \]
-AE23, Section 3B, and AET23, Theorem 3.14 and Claim 3.15, produce,
+[@AE23, arXiv:2101.12186v3, Section 3B; @AET23, arXiv:1903.09742v3, Theorem 3.14 and Claim 3.15] produce,
 after finite base change, a regular Kulikov divisor model for this
 specified section, with \(\mathcal M\) relatively nef and the central
 divisor containing no central component, double curve, or triple point.
@@ -455,7 +453,7 @@ this model. This proves the separate extension assertion on the
 regular adapted model; it does not infer separate
 \(\mathbb Q\)-Cartierness on a later stable contraction.
 
-Hassett--Tschinkel, arXiv:1411.6259v2, Theorem 35, supplies same-trait
+[@HT17, arXiv:1411.6259v2, Theorem 35] supplies same-trait
 Kulikov existence once full monodromy is unipotent. Its proof uses
 auxiliary semistable reduction and returns to the original trait.
 Neither that theorem nor the nef-line-bundle step eliminates the
@@ -464,8 +462,7 @@ actions on the chosen adapted model.
 
 ### 5.2. Labeled stable completion and regular actions
 
-Ascher--Bejleri--Inchiostro--Patakfalvi,
-arXiv:2108.07402v2, Definitions 2.7, 2.11, 2.12 and Theorem 2.13,
+[@ABIP23, arXiv:2108.07402v2, Definitions 2.7, 2.11, 2.12 and Theorem 2.13]
 apply with weight vector \((\epsilon,\kappa\epsilon)\), dimension two,
 and volume \(v\). The generic divisors are effective Cartier divisors
 on a smooth family, so all the relative-Mumford-divisor hypotheses
@@ -531,8 +528,8 @@ the proper flat root closure gives
    =2b\epsilon(1-\kappa)>0.
 \]
 Thus \([F]_1\) is a nonzero effective fixed cycle. The Euler
-characteristic and Hilbert-polynomial assertions use Stacks Project,
-Lemma 36.32.2, Tag 0B9T, applied also after twisting by powers of
+characteristic and Hilbert-polynomial assertions use [@stacks-0B9T],
+applied also after twisting by powers of
 \(\mathcal L\).
 
 On the regular adapted model, the root closure is Cartier, and its
@@ -555,7 +552,7 @@ of flatness. The precise existing question is
 [the central-dlt note](../../669-central-dlt/checks/root-purity-k3-countermodel.md)
 shows why flatness alone cannot replace it.
 
-ABIP's labeled divisor is Cartier and flat near the generic points
+The labeled divisor of [@ABIP23, arXiv:2108.07402v2, Definition 2.7] is Cartier and flat near the generic points
 of its fibre support; it is not asserted to be a Cartier divisor
 everywhere. In particular the identity
 \[
@@ -578,16 +575,16 @@ Choose \(b\) so that \(\mathcal L=\mathcal O(bL_{\log})\) is invertible
 and relatively ample. Relative Serre vanishing permits replacing \(b\)
 by a multiple such that
 \(R^if_*\mathcal L^{\otimes n}=0\) for every \(i>0,n>0\);
-see Stacks Project, Lemma 30.16.2, Tag 02O1.
+see [@stacks-02O1].
 The generic and closed fibres have no higher cohomology for these
 powers: on the closed fibre this also follows from the multiplication-by-
 \(t\) exact sequence and the vanishing just stated. The sheaves
 \(\mathcal L^{\otimes n}\) are flat over \(A\), so
 cohomology and base change makes \(f_*\mathcal L^{\otimes n}\)
 finite locally free and compatible with arbitrary base change
-(Stacks Project, Lemma 36.32.4). In degree zero the same statement
+[@stacks-0D4E]. In degree zero the same statement
 is \(f_*\mathcal O=\mathcal O_A\), because the stable fibres are
-geometrically reduced and connected (Lemma 36.32.6, Tag 0E0L).
+geometrically reduced and connected [@stacks-0E0L].
 Hence the graded algebra
 \[
  S=\bigoplus_{n\ge0}H^0(\mathcal X^{\mathrm{st}},
@@ -655,7 +652,7 @@ do not imply them.
 The full problem is therefore not declared complete. The
 same-trait adapted completion of the particular analytic contact-one
 arc is a stronger question than the permitted finite-base-change
-construction (3), and is also not supplied by HT Theorem 35.
+construction (3), and is also not supplied by [@HT17, arXiv:1411.6259v2, Theorem 35].
 
 The retained arithmetic files `cusp245_folded_check.py` and
 `cusp245_folded_check.out` concern the displayed lattice identities.
@@ -663,11 +660,10 @@ They do not prove curve selection, descent, divisor adaptation, or
 central purity. The corrections above use the actual prescribed
 \(\ell\)-vector throughout.
 
-Primary sources for the geometric steps are Huybrechts, Sections
-6.4.1--6.4.2; [@GHS13, arXiv:1012.4155v2, Theorem 5.6];
-AE23 v3, Section 3B, Proposition 4.13, Definition 4.14,
-Construction 5.10 and Theorem 3.13; AET23, Theorem 3.14 and
-Claim 3.15; Hassett--Tschinkel, arXiv:1411.6259v2, Theorem 35;
-Ascher--Bejleri--Inchiostro--Patakfalvi, arXiv:2108.07402v2,
-Definitions 2.7, 2.11, 2.12 and Theorem 2.13; and the Stacks
+Primary sources for the geometric steps are [@Huy16, Sections
+6.4.1--6.4.2]; [@GHS13, arXiv:1012.4155v2, Theorem 5.6];
+[@AE23, arXiv:2101.12186v3, Section 3B, Proposition 4.13, Definition 4.14,
+Construction 5.10 and Theorem 3.13]; [@AET23, arXiv:1903.09742v3, Theorem 3.14 and
+Claim 3.15]; [@HT17, arXiv:1411.6259v2, Theorem 35];
+[@ABIP23, arXiv:2108.07402v2, Definitions 2.7, 2.11, 2.12 and Theorem 2.13]; and the Stacks
 Project lemmas cited in Sections 5--6.

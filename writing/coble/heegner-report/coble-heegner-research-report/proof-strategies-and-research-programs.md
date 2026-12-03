@@ -281,9 +281,9 @@ The equality of $\Gamma_{\mathrm{lab}}$ with the Heegner group is the four-label
 
 For the actual one-node cover-tuple stack, the sign $\iota=\id_{S_\Co}\oplus(-\id_{T_\Co})$ is both deck inertia and transport around an actual family over $\CC^*$ (@thm:sign-is-isotropy; @thm:no-loop-carries-the-sign).
 
-For the particular effective labelled plane-presentation family $B$ with its specified integral lift, the distinct question is @qst:gamma-co-sign-is-realised. Its projective image does not determine whether that lift contains $-\id_T$. The scalar-twist family need not factor through this specified presentation family.
+For the particular effective labelled plane-presentation family $B$ with its specified integral lift, determine whether its image contains $-\id_T$ (@qst:gamma-co-sign-is-realised).
 
-The reflection-word calculation is also distinct. The Picard--Lefschetz reflections of the walls actually met by a chosen family belong to its monodromy, but this does not place every lattice reflection in that family's image. The nodal-pair transformations of square $-4$ can act nontrivially on the discriminant group, whereas $\iota$ acts trivially. Any expression for $\iota$ using them must therefore have trivial total discriminant action. The lattice-word problem is answered by @thm:coble-block-sign-in-w and @cor:coble-rel-section; using such a word to answer the presentation-family question additionally requires every factor to be realized in that family's specified integral representation.
+The Picard--Lefschetz reflections of the walls actually met by a chosen family belong to its monodromy. The nodal-pair transformations of square $-4$ can act nontrivially on the discriminant group, whereas $\iota$ acts trivially. Any expression for $\iota$ using them must therefore have trivial total discriminant action. The lattice-word problem is answered by @thm:coble-block-sign-in-w and @cor:coble-rel-section; to use such a word for the presentation family, realize every factor in that family's specified integral representation.
 
 The deck involution has no square root in the ambient orthogonal group. If $u^2=\iota$ in $\Orth(\lkt)$, then $u$ commutes with $\iota$ and preserves its anti-invariant lattice $T_\Co$. Since $\rank T_\Co=11$,
 $$
@@ -297,7 +297,7 @@ For an actual Enriques K3 cover, the analogous deck involution acts by $-\id$ on
 
 ::: {.theorem #thm:no-loop-carries-the-sign title="The deck sign in integral and projective monodromy"}
 
-On $\mathfrak R_2^{\mathrm{node}}$, the universal anti-invariant integral local system has a loop with transport $-\id_T$, represented by an actual family over $\CC^*$ whose underlying Coble surface family is constant. This integral local system does not descend to the stack obtained by forgetting the cover's deck subgroup, or to the coarse moduli space. Its projective frame system does descend through deck rigidification. Descent of that projective system to a coarse space requires the remaining inertia to act trivially and is not asserted here.
+On $\mathfrak R_2^{\mathrm{node}}$, the universal anti-invariant integral local system has a loop with transport $-\id_T$, represented by an actual family over $\CC^*$ whose underlying Coble surface family is constant. This integral local system does not descend to the stack obtained by forgetting the cover's deck subgroup, or to the coarse moduli space. Its projective frame system does descend through deck rigidification. Descent of that projective system to a coarse space requires the remaining inertia to act trivially.
 :::
 
 ::: {.proof}
@@ -308,7 +308,7 @@ $$
 $$
 All tuple data descend: $j$ commutes with $\iota_\Co$, the polarization is invariant, and the contraction is equivariant. This is finite étale descent in the defined stack. On the quotient surface $S$ the deck involution is the identity, so its descended family is $S\times\CC^*$. Lifting a loop of winding number one in the $t$-line interchanges $z$ and $-z$; the descent isomorphism is $\iota_\Co$, whose action on $T$ is $-\id_T$. This is also the scalar-branch twist of @rmk:d2b-sign-is-a-loop-of-a-family.
 
-A local system pulled back along a morphism of stacks has trivial action by an automorphism mapped to the identity. Here the deck involution maps to the identity after forgetting its subgroup and on the coarse space, but acts by $-\id_T\ne\id_T$. Thus the integral system cannot descend. Projectivizing kills this scalar action, and the descent argument of @prop:coble-cover-vhs-rigidification applies with the retained auxiliary labels. Other inertia can still act projectively, so this proves descent through deck rigidification, not through an arbitrary coarse-space morphism.
+A local system pulled back along a morphism of stacks has trivial action by an automorphism mapped to the identity. Here the deck involution maps to the identity after forgetting its subgroup and on the coarse space, but acts by $-\id_T\ne\id_T$. Thus the integral system cannot descend. Projectivizing kills this scalar action, and the descent argument of @prop:coble-cover-vhs-rigidification applies with the retained auxiliary labels.
 :::
 
 ::: {.theorem #thm:sign-is-isotropy title="Deck inertia and the integral monodromy image"}
@@ -329,7 +329,7 @@ The two involutions are the commuting automorphisms of @prop:tuple-of-the-constr
 
 For the one-node cover-tuple stack, the integral image is $\Gamma_{\mathrm{lab}}$ and the projective image is $P\Gamma_{\mathrm{lab}}$. The latter kills deck inertia. It is not the monodromy of a descended integral lattice local system on the coarse moduli space, and the quotient map from a period domain to its coarse arithmetic quotient need not be an ordinary covering when stabilizers remain.
 
-For the intrinsic cover stacks, the independently defined universal images are @thm:gamma-co-is-the-stack-monodromy. Comparing the auxiliary functor $\mathfrak R_2$ with those intrinsic stacks or with the contracted-pair functor still requires @prob:cover-singular-equivalence; equality of restriction images on $T$ does not prove an equivalence of stacks.
+For the intrinsic cover stacks, the universal images are given by @thm:gamma-co-is-the-stack-monodromy. The functorial comparison of $\mathfrak R_2$ with those intrinsic stacks and with the contracted-pair functor is @prob:cover-singular-equivalence.
 :::
 
 ::: {.remark #warn:no-word-for-the-sign title="The deck sign in the reflection group"}
@@ -369,7 +369,7 @@ Multiplication by an element of $W(T_\Co)$ is a bijection of $\Orth(T_\Co)$, so 
 
 ::: {.remark #rmk:sign-plane-answered title="Positive-plane signs and family monodromy"}
 
-The elements $\epsilon$ and $\iota$ are words in the lattice reflections (@thm:coble-block-sign-in-w). Independently, the scalar-twist family realizes $\iota$ as integral monodromy on the cover-tuple stack (@thm:no-loop-carries-the-sign). Neither assertion decides the integral lift of the particular effective plane-presentation family.
+The elements $\epsilon$ and $\iota$ are words in the lattice reflections (@thm:coble-block-sign-in-w). The scalar-twist family realizes $\iota$ as integral monodromy on the cover-tuple stack (@thm:no-loop-carries-the-sign).
 :::
 
 ::: {.corollary #cor:four-groups-decided title="The four arithmetic groups and the memberwise chamber obstruction"}
@@ -379,7 +379,7 @@ The Heegner group equals $\Gamma^\theta_\Co=\Gamma^{\mathrm{cong}}_{\Co,2}\inter
 
 ::: {.proof}
 
-The block-compatible identification and the equality of the four-label and generic chamber-preserving group with the Heegner group are @prop:direct-eq-heegner and @thm:reflected-pair-integral-gluing. The real spinor character is a homomorphism to $\{\pm1\}$; the reflection $s_\zeta$ lies in the congruence group and has negative real spinor character. Its kernel is the Heegner group, so the congruence group is the disjoint union of that subgroup and its $s_\zeta$-coset. The strict inclusion at $b_\star$ is @thm:chamber-subscript-image. The monodromy comparison concerns the four-label group rather than the smaller memberwise group, so equality of those groups at every member is ruled out by that strict inclusion.
+The block-compatible identification and the equality of the four-label and generic chamber-preserving group with the Heegner group are @prop:direct-eq-heegner and @thm:reflected-pair-integral-gluing. The real spinor character is a homomorphism to $\{\pm1\}$; the reflection $s_\zeta$ lies in the congruence group and has negative real spinor character. Its kernel is the Heegner group, so the congruence group is the disjoint union of that subgroup and its $s_\zeta$-coset. The strict inclusion at $b_\star$ is @thm:chamber-subscript-image.
 :::
 
 ::: {.corollary #cor:g3-g4-decided title="The Heegner and congruence entries versus the member's direct entry"}
@@ -533,7 +533,7 @@ At a cusp, the candidate operation is $J_{\Co}=w_{\bar\alpha}J_{\mathrm{En}}$.
 
 Research: [research#784](https://github.com/dzackgarza/research/issues/784).
 
-Classify the admissible involutions of the two reflective K3 cusp lattices, together with their integral embeddings and lifts preserving the fixed labelled Coble datum. Identify the resulting fixed lattice, the image of the centralizer and its kernel, and the independently defined arithmetic cusp group $G_v^+$ of @thm:coble-four-arithmetic-cusp-groups. An abstract isometry of fixed lattices is not an identification of those groups.
+Classify the admissible involutions of the two reflective K3 cusp lattices, together with their integral embeddings and lifts preserving the fixed labelled Coble datum. Identify the resulting fixed lattice, the image of the centralizer and its kernel, and the independently defined arithmetic cusp group $G_v^+$ of @thm:coble-four-arithmetic-cusp-groups.
 :::
 
 ::: {.problem #prob:C2 title="C2. Direct root-folding theorem"}
@@ -547,7 +547,7 @@ For the admissible direct Coble involutions of @prob:C1, classify the root orbit
 
 Research: [research#784](https://github.com/dzackgarza/research/issues/784).
 
-Prove that the appropriately chosen Coxeter chamber intersects the direct Coble fixed subspace in a fundamental chamber for the independently specified arithmetic reflection group $W_v$. Identify the centralizer restriction image and kernel, prove equality of all relevant mirrors and the group-generation statement, and compare the actual embedding with the chambers in @prop:coble-recorded-facets-are-arithmetic-chambers. The full theorem of @qst:fixed-lattice-chamber-comparison includes non-diagram actions and the extra arithmetic hypotheses; the abstract fixed-Coxeter-subgroup theorem alone does not settle it.
+Prove that the appropriately chosen Coxeter chamber intersects the direct Coble fixed subspace in a fundamental chamber for the independently specified arithmetic reflection group $W_v$. Identify the centralizer restriction image and kernel, prove equality of all relevant mirrors and the group-generation statement, and compare the actual embedding with the chambers in @prop:coble-recorded-facets-are-arithmetic-chambers. Include the non-diagram actions and the extra arithmetic hypotheses of @qst:fixed-lattice-chamber-comparison.
 :::
 
 ::: {.problem #prob:C4 title="C4. Full-lattice and geometric realization theorem"}
@@ -563,12 +563,6 @@ Research: [research#784](https://github.com/dzackgarza/research/issues/784).
 
 Prove that the direct folded chamber agrees with the orthogonal link of the corresponding Enriques root wall after the comparison of labeled embeddings.
 :::
-
-### Projection formula versus Coxeter diagram {#sec-strategy-C-failure}
-
-The orthogonal-projection formula for selected walls does not prove the root converse, chamber completeness, or full-lattice lifting.
-It gives wall-slice diagrams, not Coxeter diagrams.
-Strategy C succeeds only if C1--C5 are proved.
 
 ## Strategy D: computation-first arithmetic and Vinberg analysis {#sec-strategy-computational}
 
@@ -598,4 +592,3 @@ The comparison with the Heegner divisor is made at the open level before the bou
 6. normalized toroidal restriction and semitoroidal compatibility;
 
 7. generic reconstruction/no-further-coarsening.
-

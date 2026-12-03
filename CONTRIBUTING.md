@@ -1144,6 +1144,23 @@ talks, docstrings, issue bodies, and plan cards) follows the
 Cite its codes (`PR-30`, `DEF-26`, `SYM-1`, …) in commits and review. This
 section fixes the mechanisms that the policy leaves to the house.
 
+### Moduli functors and coarse spaces
+
+Use $\mathcal{M}$ for a moduli problem defined as a functor. For example,
+$\mathcal{M}_{\mathrm{En}}$ denotes the Enriques moduli problem itself.
+Use $\mathcal{F}$, with the appropriate subscript, for a moduli functor
+associated to K3 surfaces. Reserve ordinary $F$, as in $F_{2d}$, for the
+coarse moduli space, identified up to isomorphism with its period quotient.
+
+For a lattice $T$ with period domain $\mathcal{D}_T$ and a subgroup
+$\Gamma \leq \mathrm{O}(T)$, write
+
+$$
+F_T := \mathrm{O}(T) \backslash \mathcal{D}_T,
+\qquad
+F_{\Gamma_T} := \Gamma \backslash \mathcal{D}_T.
+$$
+
 ### The book
 
 The book is the Quarto site in `writing/.book`, which links in
@@ -1526,6 +1543,54 @@ the first `[tikzcd-figure-error]` line of the render log.
 - **Source annotations (`STANCE-*`, `RESOURCE-*`).** The rules apply to
   the bibliography pages, such as
   `writing/category-theory/framework/Mathematical-Sources.md`.
+
+### Research statement audience (`PR-18`)
+
+Write for a hiring committee of mathematicians meeting the author's work for
+the first time. Introduce each result or question through the mathematics.
+For example, “For each family, I want to determine the image of its period
+map” gives the reader a research aim. Calling it “the family comparison
+question” assumes the reader knows the author's name for a problem in the
+online book.
+
+Link to a specific argument where a specialist might want the proof. A link
+on “stabilizer calculation” after the degree of a map lets the reader pursue
+that calculation. Read the paragraph with every link left unopened. A
+committee member should still be able to say what the author proved or
+proposes and why it matters.
+
+The research statement also has a working audience: the author and the
+agent collaborating on the draft. Keep notes to self as structured source
+comments that the author can show while working and hide when producing
+the committee's copy. For example, a note beside a degree formula can
+point the author to the book argument and identify which case still needs
+checking. Keep that note attached to the formula as its status changes.
+
+Adding a collaborator note authorizes no change to the surrounding prose.
+Preserve the author's voice, emphasis, and judgment about what matters.
+With comments hidden, the passage should read as the author wrote it,
+including any revisions the author requested.
+
+### Disclaiming
+
+Disclaiming is the habit of interrupting an exposition to rebut a claim
+that nobody made. Look for a negation with no premise in the passage, a
+warning against confusing two objects whose definitions already distinguish
+them, or a qualification whose only purpose is to show that the writer
+knows the difference. These moves set up a straw man. They patronize the
+reader by assigning them an error and then correcting them for it.
+
+Read the passage as someone who has never seen the drafts. Can the reader
+point to a question, argument, or cited claim that makes the distinction
+matter here? If the only reason for the correction is that the writer or
+an agent once made the mistake, remove it. Reassuring oneself that a revision
+is correct serves the writer. Give the reader the objects, the map, and the
+result.
+
+For example, after introducing the plane models and the Coble surfaces, write
+“Forgetting the unlabelled plane model gives a map of generic degree
+$12{,}951{,}552$.” Appending “and is not a birational presentation” makes
+the reader look for a birationality claim the passage never made.
 
 ## Detailed Documentation References
 

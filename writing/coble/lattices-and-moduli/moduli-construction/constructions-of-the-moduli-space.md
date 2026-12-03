@@ -245,7 +245,7 @@ M_\Co=D_{\mathrm{cl}}^{\mathrm{un}}/\Orth^+(T_\Co)
 \subset D_{T_\Co}^+/\Orth^+(T_\Co)
 \cong\Omega_{T_\Co}/\Orth(T_\Co).
 $$
-This is the intrinsic period-space assertion of [@DK13, Proposition 3.2]. It does not identify $M_\Co$ with the ordered-configuration quotient $B_{\mathrm{pts}}$ of @prop:coble-moduli-git.
+This is the intrinsic period-space assertion of [@DK13, Proposition 3.2].
 :::
 
 ::: {.proof}
@@ -481,7 +481,7 @@ The source gives both quotients, in the same section. For lattice polarized K3 s
 $$\mcm_{\mathrm{K3},M} = \mathcal D(N)/\Orth(N)^*, \qquad \Orth(N)^* = \ker\bigl(\Orth(N)\too\Orth(A_N)\bigr),$$
 with $N = M^{\perp L_{\mathrm{K3}}}$ [@DK13, §3]; for the pair $M = \generators{2}\oplus\generators{-2}^{\oplus 10}$, $N = T_\Co$ of [@DK13, (3.6)] this is $\bD(T_\Co)/\discriminantkernel{T_\Co}$, the quotient by the discriminant kernel. For *unpolarized* Coble surfaces the same source gives $\mcm_\Co$ as an open subset of $\bD(N)/\Orth(N)$ [@DK13, Prop. 3.2], the quotient by the full orthogonal group.
 
-The displayed quotients concern different moduli data, and neither computes transport merely by describing isomorphism classes. The corrected marked ample theory is [@AE25, Theorem 4.7 and Corollary 4.8], with a fixed very irrational ample class in the invariant lattice; for the unpolarized involution problem the actual marked space and its quotient are [@AEH24, Definition 2.2, Lemmas 2.7--2.8 and Theorem 2.10]. The discriminant condition for an ambient K3 isometry preserving $M$ is equality of the two discriminant actions under the gluing anti-isometry, not triviality of either action separately. Triviality follows when $M$ is fixed pointwise. Accordingly @cor:coble-invariant-marking-monodromy gives the stable positive group for the invariant-marked stack on the specified component, whereas @thm:gamma-co-is-the-stack-monodromy gives $\Gamma_\Co=\Orth^+(T_\Co)$ for the actual unmarked stack. The restriction to the *stable* Enriques arithmetic group in @prop:gamma-co-images(1) does not lift the full unmarked Coble monodromy. The actual comparison of lattice systems on stacks is @thm:coble-vhs-marking-cover.
+The corrected marked ample theory is [@AE25, Theorem 4.7 and Corollary 4.8], with a fixed very irrational ample class in the invariant lattice; for the unpolarized involution problem the actual marked space and its quotient are [@AEH24, Definition 2.2, Lemmas 2.7--2.8 and Theorem 2.10]. The discriminant condition for an ambient K3 isometry preserving $M$ is equality of the two discriminant actions under the gluing anti-isometry. Both actions are trivial when $M$ is fixed pointwise. Accordingly @cor:coble-invariant-marking-monodromy gives the stable positive group for the invariant-marked stack on the specified component, whereas @thm:gamma-co-is-the-stack-monodromy gives $\Gamma_\Co=\Orth^+(T_\Co)$ for the actual unmarked stack. The restriction to the *stable* Enriques arithmetic group in @prop:gamma-co-images(1) does not lift the full unmarked Coble monodromy. The comparison of lattice systems on stacks is @thm:coble-vhs-marking-cover.
 :::
 
 ::: {.question #qst:sextic-group-comparison title="The presentation bases and the remaining resultant-family sign"}

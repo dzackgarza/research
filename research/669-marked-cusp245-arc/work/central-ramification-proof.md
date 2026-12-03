@@ -122,7 +122,7 @@ non-symplectic action.
 This is a support statement, not a claim that every old component retains its
 expected central multiplicity.  Inclusion of old ramification limits in double
 curves or triple points can make the displayed inclusion proper on exchanged
-components.  The AE22 adapted-divisor condition excludes exactly such limits
+components.  The adapted-divisor condition of [@AE22, arXiv:2208.10383v2, the paragraph following Problem 1.3] excludes exactly such limits
 in singular strata.  Accordingly, equality with the reduced specialization of
 the generic ramification is used below only when that adaptedness (or an
 explicit chart computation) is supplied.
@@ -284,7 +284,7 @@ hypotheses of Corollary 2.4, or an explicit local fixed-locus computation, do.
 
 ## 5. Sharpness I: the published Heegner-move countermodel
 
-AE22 (Alexeev–Engel, arXiv:2208.10383v2), **Lemma 4.10**, considers a smooth
+[@AE22, arXiv:2208.10383v2, Lemma 4.10] considers a smooth
 family of K3 surfaces over $(C,0)$ general in a Heegner divisor and a
 $(+1,+1)$ or $(+1,-1)$ move.  Its proof states
 $$\overline R_0=R_0\cup E\quad(+1,+1),\qquad
@@ -353,7 +353,7 @@ shortcut hidden in the statement:
    central branch support.  With the adapted-divisor hypothesis, (4.2) is the
    exact normalized coefficient formula.
 2. **Only a stable/contracted normal model, or only a birational action on the
-   smooth resolution.**  AE22 Lemma 4.10 and the explicit $A_1$ model show that
+   smooth resolution.**  [@AE22, arXiv:2208.10383v2, Lemma 4.10] and the explicit $A_1$ model show that
    new resolved ramification can occur.  Every exceptional fixed curve and Wahl
    discrepancy must then be computed; generic reflexive extension is
    insufficient.
@@ -375,7 +375,7 @@ actual central fixed locus and normalized conductor are mandatory inputs.
 * Assigned `writing/coble/degenerations/kulikov-models.md`,
   `def:kulikov-model`: smooth total space, reduced SNC central fibre, trivial
   relative dualizing sheaf.
-* AE22 local primary TeX `writing/coble/papers/AE22/2el.tex`, Problem
+* [@AE22, arXiv:2208.10383v2, Problem 1.3 and the following paragraph, Lemma 4.10 and its proof], local primary TeX `writing/coble/papers/AE22/2el.tex`, Problem
   `prob:kulikov-models` and the adapted-divisor definition immediately after it;
   the same file's `heegner-move-interp` proof.  The official arXiv HTML for
   **2208.10383v2** was checked to identify it as **Lemma 4.10** and to verify its

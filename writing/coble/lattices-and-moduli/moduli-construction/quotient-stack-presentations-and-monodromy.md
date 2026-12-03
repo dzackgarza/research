@@ -222,8 +222,8 @@ The actual universal Enriques-cover VHS does have a boundary restriction, via th
 ::: {.proposition #prop:coble-monodromy-is-the-marking-group title="The monodromy of a marking torsor and the different Coble groups"}
 1. For a connected period locus $U$ on which an actual marked moduli space is isomorphic to $U$, the stack quotient $[U/G]$ has the marking torsor $U\to[U/G]$. The descended lattice system with faithful action of $G$ has image $G$ in its monodromy.
 2. For the corrected ample invariant-polarized problem of @prop:coble-quotient-presentation(2), the locus is $D^+\setminus Z_T$ and the group is $\widetilde\Orth^+(T)$. The cover-retaining invariant-marked problem also has this monodromy image on the specified component by @cor:coble-invariant-marking-monodromy, without requiring its marked space to be the period locus.
-3. The corresponding unmarked universal VHS has image $\Orth^+(T)$ and the numerical degree-two universal VHS has image $H$ by @thm:gamma-co-is-the-stack-monodromy. A monodromy image does not determine a marking groupoid: even for degree two the period map has nontrivial kernel on inertia.
-4. The chosen families over $B$ and $\bar B$ are the families of @thm:gamma-co-is-stable. Their projective images are computed there, and the integral sign question for a chosen lift is separate. The deck automorphism of the cover-retaining stack induces $-\id_T$ on the local system; this is not a proof that a chosen effective parameter family has a loop with that transport.
+3. The corresponding unmarked universal VHS has image $\Orth^+(T)$ and the numerical degree-two universal VHS has image $H$ by @thm:gamma-co-is-the-stack-monodromy. The degree-two period map has nontrivial kernel on inertia.
+4. The chosen families over $B$ and $\bar B$ are the families of @thm:gamma-co-is-stable, which computes their projective images. The integral sign realization for the specified lift is @qst:gamma-co-sign-is-realised. The deck automorphism of the cover-retaining stack induces $-\id_T$ on the local system.
 :::
 
 ::: {.proof}

@@ -126,10 +126,11 @@ Therefore $X_t=(Q_t=0)\subset\mathbf P^3$ is a projective quartic family with
 $\mathcal C_t\subset X_t$ as schemes.
 
 At $t=1$ the Jacobian ideal has affine cone dimension zero, so $X_1$ is a
-smooth quartic K3 surface.  The singular locus of the total family is closed
-in $\mathbf P^3\times\mathbf A^1$ and its parameter projection is closed.  It
-therefore meets the parameter line in finitely many points, since it does not
-contain $t=1$.  After deleting those nonzero special values and shrinking
+smooth quartic K3 surface. The relative nonsmooth locus of $X\to\mathbf A^1$
+is the closed fibrewise Jacobian locus. Since $X\to\mathbf A^1$ is projective,
+its image is closed. The calculation at $t=1$ excludes that point from the image,
+so the image is a proper closed subset of $\mathbf A^1$ and is finite.
+After deleting its nonzero points and shrinking
 about $t=0$, every punctured fibre $X_t$ is a smooth quartic K3 surface.
 
 On every smooth punctured fibre, put $E_t=\mathcal C_t$.  It is a smooth

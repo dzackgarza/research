@@ -195,7 +195,7 @@ $$
 \Omega_{T_\Co}/\Orth(T_\Co)\cong
 D_{T_\Co}^+/\Orth^+(T_\Co)
 $$
-(@lem:period-quotient-full-domain). This does not assert an isomorphism $\Orth(T_\Co)\cong\Orth^+(T_\Co)$; the latter is the index-two subgroup preserving the chosen component. A tilde imposes the separate condition of trivial discriminant action. The unmarked polarized denominators of [@GH15, §3, (5) and Theorem 3.2] are inverse images of the allowed action on the polarization lattice under discriminant gluing, followed by intersection with the positive group; they need not be the stable group. No equality of the groups above identifies an actual Coble stack with its separated arithmetic period quotient (@thm:coble-chamber-stack-presentations).
+(@lem:period-quotient-full-domain). The group $\Orth^+(T_\Co)$ is the index-two subgroup preserving the chosen component. A tilde imposes the condition of trivial discriminant action. The unmarked polarized denominators of [@GH15, §3, (5) and Theorem 3.2] are inverse images of the allowed action on the polarization lattice under discriminant gluing, followed by intersection with the positive group. The stack presentations are given in @thm:coble-chamber-stack-presentations.
 :::
 
 ::: {.remark #rmk:gamma-co-stable title="Universal and invariant-marked monodromy"}

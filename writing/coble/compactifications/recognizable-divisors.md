@@ -24,7 +24,7 @@ The function from arithmetic orbits of cones to stable combinatorial types need 
 
 ::: {.proof}
 
-Corollary 8.13 supplies the dependence on the projective monodromy invariant, Corollary 9.2 supplies constancy on strata, and Theorem 9.3 supplies the stated maximal-convex-cone criterion. The paragraph immediately preceding that theorem explicitly allows noninjectivity of the stratum function. Arithmetic equivariance is part of the fixed moduli problem and its admissible semifan, not a new identification with an arbitrary full orthogonal group.
+Corollary 8.13 supplies the dependence on the projective monodromy invariant, Corollary 9.2 supplies constancy on strata, and Theorem 9.3 supplies the stated maximal-convex-cone criterion. The paragraph immediately preceding that theorem explicitly allows noninjectivity of the stratum function. Arithmetic equivariance is part of the fixed moduli problem and its admissible semifan.
 :::
 
 ::: {.example #ex:recognizable-divisors}
@@ -141,7 +141,7 @@ Put $I=V\setminus J$, $W_J=\langle s_j:j\in J\rangle$ and $L_J=\bigcup_{h\in W_J
 
 Inside a maximal convex cone of $\Sigma$, two chamber interior points can be joined by a generic piecewise-linear path meeting only finitely many mirrors and avoiding codimension-two faces. Local finiteness inside $C$ gives a gallery through chambers in the same maximal cone. By the assumed wall rule this gallery uses precisely the generators $s_j$ with $j\in J$. Its chamber set is therefore a left coset $wW_J$. Conversely every such gallery remains in the same maximal cone. Taking closures proves (1), including the boundary faces. The case in which the entire chamber support is one cone is included.
 
-The half-space and stabilizer formulas are [@AET23, Proposition 4.17(1)--(3), pp. 26--27], under the discrete integral reflection/chamber hypotheses stated here. Their support assertion concerns the semifan, not its single distinguished cone. Part (3) follows from the face partition of the coarsening; its diagram-type description is [@AE22, Definition 9.3, p. 53]. Part (4) follows from @prop:generalized-coxeter-semifan-is-fan. Recognizability supplies the stable-pair semifan, but it does not supply the additional group and wall hypotheses.
+The half-space and stabilizer formulas are [@AET23, Proposition 4.17(1)--(3), pp. 26--27], under the discrete integral reflection/chamber hypotheses stated here. Their support assertion concerns the collection $\{wL_J\}$. Part (3) follows from the face partition of the coarsening; its diagram-type description is [@AE22, Definition 9.3, p. 53]. Part (4) follows from @prop:generalized-coxeter-semifan-is-fan.
 :::
 
 ::: {.proposition #prop:semifan-coarsening-extension title="Coarsening and extension of the stable-pair classifying map"}
@@ -154,7 +154,7 @@ The following are equivalent.
 2. The identity on $F_S$ extends to a morphism $\overline F^{\mcf^{\mathrm{cox}}}\to\overline F^{\mcf_R}$ over the Baily--Borel compactification.
 3. The classifying map for the pairs $(X,\eps R)$ extends to a morphism $\overline F^{\mcf^{\mathrm{cox}}}\to Y_R$.
 
-In particular, failure of the coarsening at even one $0$-cusp rules out an extension of the family of stable pairs over the Coxeter toroidal compactification. The converse assertion about existence of a family on the coarse space is not part of the equivalence.
+In particular, failure of the coarsening at even one $0$-cusp rules out an extension of the family of stable pairs over the Coxeter toroidal compactification.
 
 :::
 
@@ -166,9 +166,9 @@ The normalization statement is [@AE23, Thm. 9.1], and the normalized space maps 
 
 For (3) implies (2), the classifying map is dominant, since it is the identity on the dense common moduli open set. The toroidal compactification is normal. The universal property of normalization therefore factors the morphism uniquely through $\overline F^{\mcf_R}$. The two resulting maps to the Baily--Borel compactification agree on $F_S$, so agree everywhere by separatedness.
 
-For (2) implies (1), apply the proof of [@AE23, Thm. 5.14] to the specified morphism from the toroidal compactification for $\mcf^{\mathrm{cox}}$. In that proof the semifan of the normal target is constructed by merging maximal cones of the given source fan along the codimension-one faces whose corresponding boundary curves are contracted; it is a coarsening of the given fan. The uniqueness of the semifan for the normalization of $Y_R$ in [@AE23, Thm. 9.1] identifies that coarsening with $\mcf_R$. This argument uses the given source fan, not merely the existence of some toroidal compactification dominating $Y_R$.
+For (2) implies (1), apply the proof of [@AE23, Thm. 5.14] to the specified morphism from the toroidal compactification for $\mcf^{\mathrm{cox}}$. In that proof the semifan of the normal target is constructed by merging maximal cones of the given source fan along the codimension-one faces whose corresponding boundary curves are contracted; it is a coarsening of the given fan. The uniqueness of the semifan for the normalization of $Y_R$ in [@AE23, Thm. 9.1] identifies that coarsening with $\mcf_R$.
 
-An extending stable family would induce the morphism of item 3 by composition of its map to the stack of stable pairs with the coarse moduli morphism. Consequently failure of item 1 at one cusp precludes such a family. No fine moduli property of $Y_R$ is needed for this implication. Existence of the coarse morphism alone does not supply a lift to the stack and hence does not prove existence of a universal family on the coarse space. Nor does flatness by itself imply local constancy of the combinatorial type of stable fibres.
+An extending stable family would induce the morphism of item 3 by composition of its map to the stack of stable pairs with the coarse moduli morphism. Consequently failure of item 1 at one cusp precludes such a family.
 
 :::
 
@@ -477,9 +477,9 @@ Research: [research#679](https://github.com/dzackgarza/research/issues/679).
 
 For every $d\ge1$ and every $0$-cusp of the fixed degree-$2d$ K3 moduli problem, determine the complete semifan of the recognizable rational-curve divisor $R_{\mathrm{rc}}$. This includes the part of the $F_2$ semifan off its unigonal hyperplanes, not only the higher-degree cusps. Determine stable combinatorial types, maximal convex constancy regions and their faces, with the actual arithmetic action and isotropic-plane compatibility.
 
-The existence of the semifan and recognizability are established by [@AE23, Theorems 9.1 and 10.11]. At cusps with $p^*(\delta)=1$, Theorem 10.16 identifies its restriction to each specified unigonal hyperplane with the elliptic fan and proves that this hyperplane is a union of actual cones. At the $F_2$ cusp, @lem:rcop-refinement-criterion consequently disproves coarsening by the Coxeter fan. These facts do not determine all ambient cones.
+The existence of the semifan and recognizability are established by [@AE23, Theorems 9.1 and 10.11]. At cusps with $p^*(\delta)=1$, Theorem 10.16 identifies its restriction to each specified unigonal hyperplane with the elliptic fan and proves that this hyperplane is a union of actual cones. At the $F_2$ cusp, @lem:rcop-refinement-criterion consequently disproves coarsening by the Coxeter fan.
 
-Compare the full result with the Coxeter decomposition of the specified reflection group: prove refinement, coarsening or the precise regions of incomparability. If coarsening holds, determine and prove the equivariant irrelevant-root rule of @thm:semifan-recognizable-divisor. If it fails, determine the extra cuts from the stable-limit geometry. Keep the original non-unigonal cusp cases and the constraints of @lem:generalized-unigonal-constraint and @lem:wall-criterion, with their exact lattice and restriction hypotheses; an isometric boundary lattice alone does not transport a divisor or its semifan.
+Compare the full result with the Coxeter decomposition of the specified reflection group: prove refinement, coarsening or the precise regions of incomparability. If coarsening holds, determine and prove the equivariant irrelevant-root rule of @thm:semifan-recognizable-divisor. If it fails, determine the extra cuts from the stable-limit geometry. Treat the non-unigonal cusp cases with the constraints of @lem:generalized-unigonal-constraint and @lem:wall-criterion, under their exact lattice and restriction hypotheses. Compare the divisors and semifans under any boundary-lattice isometry used.
 
-The required geometric operation is @rmk:missing-stable-limit. A Coxeter chamber enumeration is an input only where the construction uses it. The known ramification compactifications in @cor:semifan-computed-cases do not supply the rational-curve stable limits without an additional comparison of the actual divisors.
+Construct the rational-curve stable limits described in @rmk:missing-stable-limit. When using the known ramification compactifications in @cor:semifan-computed-cases, compare their divisors with the rational-curve divisor.
 :::

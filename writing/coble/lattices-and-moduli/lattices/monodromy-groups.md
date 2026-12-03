@@ -36,7 +36,7 @@ That image is a subgroup of $\Theta$ (@prop:gamma-co-geometric-bound(2)) and it 
 
 ::: {.lemma #lem:d2-monodromy-in-discriminant-kernel title="The labelled family has trivial discriminant action"}
 
-For the actual family on $B$ of @lem:d2-unpolarised-family, the monodromy is contained in $K^+=\widetilde\Orth^+(T_\Co)$. Its projective image is $K^+/\{\pm\id\}$; its integral image is not determined merely by the coarse or effective orbifold period map.
+For the actual family on $B$ of @lem:d2-unpolarised-family, the monodromy is contained in $K^+=\widetilde\Orth^+(T_\Co)$. Its projective image is $K^+/\{\pm\id\}$.
 
 :::
 
@@ -63,12 +63,12 @@ Every short root $\delta\in Q$ itself is an allowed $r$, with $\lambda=0$, $\gam
 1. A vector $ah+v$ of $Q=\langle h\rangle\perp E_{10}(2)$ has square $-2$ precisely when $a$ is odd and $v^2=-2(a^2+1)$.
 2. Each such root defines a mirror in $\mathcal H_{10A_1}$, and the additional mirrors are as in @lem:d2-arrangement-classes.
 3. The short-root reflection $s_\delta$ belongs to the stable positive group, and its projective action is realized by a loop of the labelled presentation.
-4. The full short-root group $W(Q)$ is contained in the integral monodromy of the equation-marked cover family of @prop:sign-is-a-loop-of-the-labelled-base, but no such containment on $B$ follows merely from the mirror description.
+4. The full short-root group $W(Q)$ is contained in the integral monodromy of the equation-marked cover family of @prop:sign-is-a-loop-of-the-labelled-base.
 
 :::
 
 ::: {.proof}
-Squares in $E_{10}(2)$ are multiples of four, which gives (1), and (2) is the preceding lattice lemma. A reflection in a square-minus-two vector is integral and fixes every discriminant class, because its difference on a dual vector is an integral multiple of the root. It preserves the period component by fixing a positive plane pointwise. Its projective image is realized by @thm:gamma-co-is-stable. For a double-cover family extending across the origin as a transverse smoothing of a single ordinary double point, local monodromy is the Picard--Lefschetz reflection [@Huy16, Chapter 7, §5.4, proof of Proposition 5.5]. The mirror description alone does not supply such a lift for every mirror, or identify its central deck sign on the chosen base. Part (4) follows from the full equation-marked image, independently of a generation claim about these meridians.
+Squares in $E_{10}(2)$ are multiples of four, which gives (1), and (2) is the preceding lattice lemma. A reflection in a square-minus-two vector is integral and fixes every discriminant class, because its difference on a dual vector is an integral multiple of the root. It preserves the period component by fixing a positive plane pointwise. Its projective image is realized by @thm:gamma-co-is-stable. For a double-cover family extending across the origin as a transverse smoothing of a single ordinary double point, local monodromy is the Picard--Lefschetz reflection [@Huy16, Chapter 7, §5.4, proof of Proposition 5.5]. Part (4) follows from the full equation-marked image in @prop:sign-is-a-loop-of-the-labelled-base.
 :::
 ::: {.theorem #thm:gamma-co-is-stable title="The exact projective monodromy of the labelled sextic presentation"}
 
@@ -89,7 +89,7 @@ $$
 $$
 The stack quotient on the right has a connected manifold as its covering atlas: a locally finite union of proper complex hyperplanes has path-connected complement in the domain. For example one can join two points in coordinate balls by a two-segment path avoiding the measure-zero cones over the real codimension-two strata, as in @thm:gamma-co-is-the-stack-monodromy. Given any group element, choose such a path between a base period and its translate; using the corresponding endpoint group arrow defines an orbifold loop. Thus the map from the orbifold fundamental group onto the effective arithmetic group is surjective.
 
-This is precisely the projective transport of the actual family, not a new local system defined on the quotient: locally mark the cohomology of the genuine family and lift its period to the domain. The actual period maps are the ones of Theorem 3.4 by the minimal resolution of the double plane; on overlaps the lifts differ by the change-of-marking isometries. Projectively these are exactly the transition elements in the effective orbifold period map of Proposition 6.5(i). At a special fibre the comparison of isotropy is the one in Proposition 6.1 and Proposition 6.5, where the cover's deck transformation is divided out on both sides. Equivalently, a loop lifts in the projective marking cover to its period path with the same endpoints, so the arithmetic quotient's endpoint element is the projective class of actual transport. This establishes the asserted surjectivity without trying to descend the unprojectivized $T$ local system to a quotient in which its central sign was discarded.
+To compute the projective transport of the family, locally mark its cohomology and lift its period to the domain. The actual period maps are the ones of Theorem 3.4 by the minimal resolution of the double plane; on overlaps the lifts differ by the change-of-marking isometries. Projectively these are exactly the transition elements in the effective orbifold period map of Proposition 6.5(i). At a special fibre the comparison of isotropy is the one in Proposition 6.1 and Proposition 6.5, where the cover's deck transformation is divided out on both sides. Equivalently, a loop lifts in the projective marking cover to its period path with the same endpoints, so the arithmetic quotient's endpoint element is the projective class of actual transport. This proves projective surjectivity.
 
 The $S_{10}$-cover $B\to\bar B$ has kernel on fundamental groups precisely the loops preserving the labels. Under the projective representation that permutation is the discriminant action in $\Theta$, since the invariant classes are permuted faithfully on $A_M$ (Lemma 6.7), and the discriminant gluing agrees with the action on $Q$. The kernel of the map $\Gamma_{10A_1}/Z\to\Theta$ is $K^+/Z$, because $Z$ acts trivially on the exponent-two discriminant group. Projective surjectivity on $\bar B$ therefore gives projective surjectivity on $B$. If $L$ is either integral image inside its asserted ambient group $G$, the equality of projective images means $LZ=G$, so $[G:L]=[Z:L\cap Z]$, either one or two.
 
@@ -101,7 +101,7 @@ For the specified square-root family over the effective labelled base, $\Gamma_\
 :::
 ::: {.remark #rmk:d2-marked-moduli-and-the-sign title="Marked moduli, projective transport and deck inertia"}
 
-The marked-family path theorem @thm:gamma-co-is-the-stack-monodromy computes the monodromy of the actual unmarked Coble stack; @cor:coble-invariant-marking-monodromy computes the invariant-marked image. The effective plane-presentation orbifold is a different moduli problem, but its projective holonomy is precisely the one in @thm:gamma-co-is-stable. The cover-retaining presentation has deck inertia acting as $-\id$; the effective quotient does not. The construction and descent of a genuine chosen cover on the effective base, including its square-root line, are in @lem:d2-unpolarised-family. A projective period quotient alone cannot determine the sign of the integral transport of that chosen family.
+The marked-family path theorem @thm:gamma-co-is-the-stack-monodromy computes the monodromy of the actual unmarked Coble stack; @cor:coble-invariant-marking-monodromy computes the invariant-marked image. The effective plane-presentation orbifold has the projective holonomy of @thm:gamma-co-is-stable. The cover-retaining presentation has deck inertia acting as $-\id$; the effective quotient does not. The construction and descent of a genuine chosen cover on the effective base, including its square-root line, are in @lem:d2-unpolarised-family.
 :::
 ::: {.remark #rmk:d2-routes-for-the-equality title="Projected roots and the central sign"}
 
@@ -109,14 +109,14 @@ The projected-root arrangement strictly contains the short-root arrangement (@le
 :::
 ::: {.remark #rmk:gamma-co-orbifold-obstruction title="The effective period orbifold"}
 
-The nodal-sextic orbifold theorem of [@YZZ25, Propositions 6.5--6.6, p. 24] identifies the projective monodromy of @thm:gamma-co-is-stable. Its effective quotient divides out $\{\pm\id\}$, so this comparison does not determine the central character of an integral lift.
+The nodal-sextic orbifold theorem of [@YZZ25, Propositions 6.5--6.6, p. 24] identifies the projective monodromy of @thm:gamma-co-is-stable. Its effective quotient divides out $\{\pm\id\}$.
 :::
 ::: {.question #qst:gamma-co-sign-is-realised title="The remaining sign for the particular resultant cover on the effective presentation"}
 
 
 Research: [research#663](https://github.com/dzackgarza/research/issues/663).
 
-By @thm:gamma-co-is-stable, the only remaining integral-image question on $B$ is whether the specified resultant-square-root family of @lem:d2-unpolarised-family realizes $-\id$ on a loop. Its index in $\widetilde\Orth^+(T_\Co)$ is one if so, two otherwise. The effective period theorem does not decide it. The cover-retaining presentation stack and the equation-marked base both have full stable integral image, proved independently below. The unmarked universal stack has the full positive group, not the stable group, by @thm:gamma-co-is-the-stack-monodromy.
+Does the specified resultant-square-root family of @lem:d2-unpolarised-family realize $-\id$ on a loop of $B$? By @thm:gamma-co-is-stable, its index in $\widetilde\Orth^+(T_\Co)$ is one if so, two otherwise. Determine also whether each short-root reflection is realized with its integral sign by a loop of this family, and identify the local monodromy signs at its mirrors.
 :::
 
 ::: {.proposition #prop:sign-is-a-loop-of-the-labelled-base title="The equation-marked family realizes the full stable positive group"}
@@ -128,21 +128,21 @@ Let $\widehat V\to V$ be the $\mathbb C^*$-torsor of nonzero sextic equations in
 ::: {.proof}
 The tautological section trivializes the base line on $\widehat V$, so the half-line is the relative anticanonical line and the family is globally defined. The invariant labelled classes are fixed and transport preserves orientation, giving the stable positive upper bound. The maps $\widehat V\to V\to B$ are locally trivial with connected fibres $\mathbb C^*$ and $\PGL_3$. Thus their maps on fundamental groups are onto: lift a base loop and close it by a path in the fibre. All genuine cover lifts of this plane family have identical projective transport, since they differ locally by the central deck sign, and their quotient and branch are the same. Therefore @thm:gamma-co-is-stable(2) gives the full projective image on $\widehat V$.
 
-For a fixed sextic equation $F$, the loop of equations $tF$ with $|t|=1$ is a loop of $\widehat V$ fixing the labelled nodes. Over the double cover $t=u^2$ it trivializes by scaling the covering coordinate by $u$; the path from $u=1$ to $u=-1$ therefore has monodromy the deck involution, which acts as $-\id$ on $Q$. Together with projective surjectivity this proves full integral image. The loop is constant after projecting to $V$ or $B$, and is not a proof of the sign for the resultant family on either effective base.
+For a fixed sextic equation $F$, the loop of equations $tF$ with $|t|=1$ is a loop of $\widehat V$ fixing the labelled nodes. Over the double cover $t=u^2$ it trivializes by scaling the covering coordinate by $u$; the path from $u=1$ to $u=-1$ therefore has monodromy the deck involution, which acts as $-\id$ on $Q$. Together with projective surjectivity this proves full integral image. The loop is constant after projecting to $V$ or $B$.
 :::
 ::: {.remark #rmk:the-sign-is-a-loop-not-a-missing-sign title="The sign distinguishes a chosen lift from its effective period quotient"}
 
-The sign on the cover-retaining stack and equation-marked base is established by @thm:gamma-co-is-stable and @prop:sign-is-a-loop-of-the-labelled-base. On the effective labelled base the index is at most two because the projective image is the full stable projective group. Its integral equality is equivalent to the sign question for the specified cover. The arithmetic fact $-\id\in W(T_\Co)$ in @thm:coble-block-sign-in-w holds; it does not prove that every short-root reflection is a loop with the asserted integral sign in that effective family.
+The sign on the cover-retaining stack and equation-marked base is established by @thm:gamma-co-is-stable and @prop:sign-is-a-loop-of-the-labelled-base. On the effective labelled base the index is at most two because the projective image is the full stable projective group. Its integral equality is equivalent to @qst:gamma-co-sign-is-realised. The arithmetic identity $-\id\in W(T_\Co)$ is @thm:coble-block-sign-in-w.
 :::
 ::: {.remark #rmk:no-loop-carries-the-sign-is-another-base title="Different bases and the projective period map"}
 
-The projective action of $-\id$ is trivial. An effective arithmetic quotient therefore does not detect this sign, whereas an actual cover-retaining family may realize it. The concrete scalar loop over the nonzero-equation base realizes it, and the cover-retaining presentation has it as inertia. The chosen cover on the effective labelled space requires a separate integral sign calculation; the direct construction's coarse period quotient does not perform that calculation.
+The projective action of $-\id$ is trivial. The scalar loop over the nonzero-equation base realizes $-\id$ in integral transport, and the cover-retaining presentation has it as inertia (@prop:sign-is-a-loop-of-the-labelled-base; @thm:gamma-co-is-stable).
 :::
 ::: {.proposition #prop:gamma-co-geometric-bound title="The discriminant image on each base"}
 
 Let $\Gamma_\Co(B)$ and $\Gamma_\Co(\bar B)$ be the monodromy groups of the labelled and unlabelled bases of @def:coble-family-unpolarized, and $\Gamma_\Co$ that of the moduli stack (@def:gamma-co-groups(1)).
 
-1. On the labelled base $B$, $\Gamma_\Co(B)\subseteq\widetilde\Orth^+(T_\Co)$, so $\bar\rho(\Gamma_\Co(B))=\theset{1}$ (@thm:gamma-co-is-stable(1)); the equality $\Gamma_\Co(B)=\widetilde\Orth^+(T_\Co)$ is @qst:gamma-co-sign-is-realised and is not proved.
+1. On the labelled base $B$, $\Gamma_\Co(B)\subseteq\widetilde\Orth^+(T_\Co)$, so $\bar\rho(\Gamma_\Co(B))=\theset{1}$ (@thm:gamma-co-is-stable(1)).
 2. On the unlabelled base $\bar B$, $\bar\rho(\Gamma_\Co(\bar B))\subseteq\Theta\definedas\gamma\,\bar\rho_M(\mathfrak S_{10})\,\gamma^{-1}$, where $\gamma\colon A_M\to A_N(-1)$ is the gluing isometry of @lem:coble-discriminant-actions-conjugate and $\mathfrak S_{10}$ permutes $e_1,\dots,e_{10}$ and fixes $e_0$. The group $\Theta$ is isomorphic to $\mathfrak S_{10}$, of order $10!$, and is a proper subgroup of $\Orth(q_{T_\Co})$ of index $2^{13}\cdot3\cdot17\cdot31=12\,951\,552$.
 :::
 
@@ -214,12 +214,12 @@ $P\Gamma_T=\Gamma_T/\{\pm\id\}$, and [@YZZ25, §6.1] states that $P\Gamma_T\back
 3. The universal unmarked stack has $\Gamma_\Co=\Orth^+(T_\Co)$ and the actual degree-two stack has $\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T_\Co)$, by @thm:gamma-co-is-the-stack-monodromy. The stable quotient is associated instead to the invariant-marked stack (@cor:coble-invariant-marking-monodromy).
 :::
 ::: {.remark #rmk:gamma-co-stable-quotient-counts title="Which quotient the stable counts describe"}
-The stable arithmetic quotient has $527$ line orbits and $189\,720$ plane orbits by the integral lifting results @thm:coble-zero-cusp-count(2) and @thm:plane-fibre(3). These describe the arithmetic quotient of the invariant-marked stack image; the unmarked universal image is the full positive group. Since the deck sign is trivial on isotropic sublattices, either integral lift of the full projective image on the effective labelled base gives the same arithmetic subspace-orbit counts, but this does not identify that presentation with the unmarked moduli problem.
+The stable arithmetic quotient has $527$ line orbits and $189\,720$ plane orbits by the integral lifting results @thm:coble-zero-cusp-count(2) and @thm:plane-fibre(3). These describe the arithmetic quotient of the invariant-marked stack image; the unmarked universal image is the full positive group. Since the deck sign is trivial on isotropic sublattices, either integral lift of the full projective image on the effective labelled base gives the same arithmetic subspace-orbit counts.
 :::
 ::: {.remark #rmk:gamma-co-d2a title="The presentation groups and the actual stack group"}
-The labelled presentation group lies in $\widetilde\Orth^+(T_\Co)$ and the unlabelled presentation group lies in $\Gamma_{10A_1}$; their relative index is $10!$ (@lem:gamma-co-labelled-index, @thm:gamma-co-sextic-group). The equality of the former with the stable group is a separate question. Neither presentation is the actual universal stack: its monodromy is $\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy, even on the classical open substack. The arithmetic quotient by the full orthogonal group identifies the two period components and gives the same arithmetic space as the quotient of one component by the positive group. This statement does not construct a universal family over the coarse arithmetic space.
+The labelled presentation group lies in $\widetilde\Orth^+(T_\Co)$ and the unlabelled presentation group lies in $\Gamma_{10A_1}$; their relative index is $10!$ (@lem:gamma-co-labelled-index, @thm:gamma-co-sextic-group). The universal stack has monodromy $\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy, even on the classical open substack. The arithmetic quotient by the full orthogonal group identifies the two period components and gives the same arithmetic space as the quotient of one component by the positive group.
 :::
 
 ::: {.remark #rmk:gamma-co-status title="Universal groups and the presentation sign"}
-The universal unmarked group is $\Orth^+(T_\Co)$; the actual numerical degree-two group is the positive restricted Enriques stabilizer (@thm:gamma-co-is-the-stack-monodromy). The effective labelled and unlabelled presentation groups have their full projective images by @thm:gamma-co-is-stable, with integral index at most two in the corresponding arithmetic group. Their cover-retaining presentation stacks, and the nonzero-equation labelled family for the first, have the full integral images. The central sign for the specific resultant cover on the effective labelled base is the remaining question @qst:gamma-co-sign-is-realised, not a reflection-index bound.
+The universal unmarked group is $\Orth^+(T_\Co)$; the actual numerical degree-two group is the positive restricted Enriques stabilizer (@thm:gamma-co-is-the-stack-monodromy). The effective labelled and unlabelled presentation groups have their full projective images by @thm:gamma-co-is-stable, with integral index at most two in the corresponding arithmetic group. Their cover-retaining presentation stacks, and the nonzero-equation labelled family for the first, have the full integral images. The central sign for the specific resultant cover on the effective labelled base is the question @qst:gamma-co-sign-is-realised.
 :::

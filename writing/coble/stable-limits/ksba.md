@@ -407,7 +407,7 @@ The count $3+0$ in [@AEGS25, Lemma 5.8, p. 611] concerns Type II and Type III **
 
 **(3).** For two of the three root vectors $r_a$, $r_b$ the record computes the rank over $\QQ$ of the pair $(\eta_5, r_a - r_b)$ and obtains $2$ in all three cases. A difference in $\eta_5^{\perp\ten}$ that is not a rational multiple of $\eta_5$ represents a nonzero class in $K_5$, so the three classes are distinct. With (2) each of the three is irrelevant, so (1) gives the common value $\mathfrak{C}_5^{\mathrm{gen}}$. At cusps $3$ and $4$ there is one admissible root.
 
-Distinct classes are not necessarily inequivalent. For the three indicated roots the orbit problem, including the reading in the cusp quotient, is decided by @prop:coble-root-orbits-cusp-five. Its discriminant-block invariant is preserved by the whole group $R_{\gent}$. It also exhibits an integral orientation-preserving symmetry fixing the cusp and interchanging labels $13$ and $14$. Thus the orbit partition is $\{12\},\{13,14\}$ both for $R_{\gent}$ and, by @thm:gamma-co-is-the-stack-monodromy, for $\Gamma_{\Co,2}$. The assertion about the common cone does not identify these roots with curves of the KSBA stable pair.
+For the three indicated roots the orbit problem, including the reading in the cusp quotient, is decided by @prop:coble-root-orbits-cusp-five. Its discriminant-block invariant is preserved by the whole group $R_{\gent}$. It also exhibits an integral orientation-preserving symmetry fixing the cusp and interchanging labels $13$ and $14$. Thus the orbit partition is $\{12\},\{13,14\}$ both for $R_{\gent}$ and, by @thm:gamma-co-is-the-stack-monodromy, for $\Gamma_{\Co,2}$.
 
 :::
 
@@ -446,8 +446,6 @@ In the simultaneous resolution, the exceptional class becomes algebraic precisel
 
 ::: {.remark #rmk:coble-marked-root-scope title="The node class and a root in $T_\Co$"}
 
-The proposition concerns the nodal cover at an interior Coble period and its transported class. It does not assert that a reducible Type II or Type III KSBA limit has a smooth anti-bicanonical curve $C$, or that the final stable pair recovers the transported class.
-
 The node class lies on $\ZZ\delta$, whereas $T_\Co=\delta^\perp$. At a cusp $I\subset T_\Co$, every lift $\pm\delta+k\eta_I$ has nonzero pairing with $\delta$ (@prop:marking-line-no-coble-lift). Consequently no additional root with a lift in $T_\Co$ is this node class. In the printed cusp-five diagram the node class is label $11$, while the additional $T_\Co$-roots are labels $12,13,14$ (@thm:coble-cusp-admissibility). Their arithmetic orbit partition is @prop:coble-root-orbits-cusp-five. A geometric assignment of one of these additional roots to an actual degeneration is required in @conj:no_moduli_loss.
 :::
 
@@ -485,12 +483,12 @@ The first assertion is the contrapositive of the fibre-constancy hypothesis. For
 
 ::: {.remark #rmk:coble-transport-hypotheses title="The geometric hypotheses of root separation"}
 
-The normalized-closure theorem supplies $Y_{\mathrm{con}}$ and $n$, but neither the additional root assignment $\kappa$ nor its constancy on stable-pair fibres. These are the construction and recovery questions in @conj:no_moduli_loss. At cusp $5$, the two arithmetic root orbits map to one Baily--Borel zero-cusp, and their walls cut the same restricted semifan cone (@prop:coble-root-orbits-cusp-five; @thm:face-irrelevant-marking). Neither calculation determines the fibres of $n$ or identifies an additional root on a stable surface.
+The additional root assignment $\kappa$ and its constancy on stable-pair fibres are the construction and recovery questions in @conj:no_moduli_loss. At cusp $5$, the two arithmetic root orbits map to one Baily--Borel zero-cusp, and their walls cut the same restricted semifan cone (@prop:coble-root-orbits-cusp-five; @thm:face-irrelevant-marking).
 :::
 
 ::: {.remark #rmk:coble-transport-failure title="The unpolarized arithmetic quotient forgets the additional polarization data"}
 
-The universal cover-stack monodromy groups of @def:gamma-co-groups(1) and @def:gamma-co-groups(5) satisfy $\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T)\subset\Gamma_\Co=\Orth^+(T)$ by @thm:gamma-co-is-the-stack-monodromy. Their arithmetic forgetful map has generic degree $67\,456$, and the four polarized zero-cusps map to the single unpolarized zero-cusp. The transposition of the two roots in the full orthogonal group recorded in `computations/reports/coble_760-witness-12-13-run.txt` does not preserve the required marked discriminant blocks; it cannot be used to identify the polarized markings. No assertion that a particular KSBA compactification separates the two decorated root orbits is justified by either group identification.
+The universal cover-stack monodromy groups of @def:gamma-co-groups(1) and @def:gamma-co-groups(5) satisfy $\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T)\subset\Gamma_\Co=\Orth^+(T)$ by @thm:gamma-co-is-the-stack-monodromy. Their arithmetic forgetful map has generic degree $67\,456$, and the four polarized zero-cusps map to the single unpolarized zero-cusp. The transposition of the two roots in the full orthogonal group recorded in `computations/reports/coble_760-witness-12-13-run.txt` does not preserve the required marked discriminant blocks.
 :::
 
 
@@ -589,7 +587,7 @@ $$
 \qquad
 \widetilde C_4[1,2,10,11,14]+\widetilde C_4[4,5,6,12,13].
 $$
-Every connected component contains a relevant vertex, so both rays survive the AEGS coarsening [@AEGS25, Lemma 5.8 and Fig. 10]. These are two arithmetic Type II directions; their common orthogonality to $r_{12}$ does not define a geometric additional root on a stable pair.
+Every connected component contains a relevant vertex, so both rays survive the AEGS coarsening [@AEGS25, Lemma 5.8 and Fig. 10].
 :::
 
 ::: {.proof}
@@ -661,17 +659,17 @@ Stable reduction, after a further finite base change, extends the contracted gen
 
 The proof of [@AEGS25, Thm. 5.9, printed p. 612] recovers the Type II $j$-invariant from the stable pair: it is the invariant of an elliptic double curve, or of the double cover of a rational double curve branched at its four distinguished $A_1$ points. Consequently the two stable pairs cannot be isomorphic. Their transported node lines are both $\ZZ\delta$ in the fixed Coble branch, by @prop:coble-marking-class-is-heegner; since $I\perp\delta$, the corresponding cusp classes are $[\pm\delta]$.
 
-This construction disproves classification of all stable limits by the contracted root alone. It does not supply a geometric additional $T_\Co$-root, so it does not decide the original common-cusp equivalence of research#760 or the separate recovery question of research#759 in @conj:no_moduli_loss. Variation of the elliptic period is allowed in the original research#760 converse; it violates only the additional hypotheses of the explicit fixed-data variant. 
+This construction gives nonisomorphic Type II stable limits with the same contracted node class.
 :::
 
 ::: {.theorem #thm:no-moduli-loss title="The arithmetic marked-root quotient at the marked cusps"}
 
-For the marked cusp $[I]$ use the admissible $T_\Co$-roots of @thm:face-irrelevant-marking(2), with their cusp-quotient classes, and the action of the stabilizer of its isotropic line in the actual degree-two monodromy group. At cusp $2$ no such root exists, the marking line being a different class. At cusps $3$ and $4$ there is one indicated root each. At cusp $5$ the three indicated roots give exactly two orbit classes $\{12\}$ and $\{13,14\}$. These are distinct elements of the quotient of the **decorated** cusp data, not distinct points of the unmarked Baily--Borel zero-cusp.
+For the marked cusp $[I]$ use the admissible $T_\Co$-roots of @thm:face-irrelevant-marking(2), with their cusp-quotient classes, and the action of the stabilizer of its isotropic line in the actual degree-two monodromy group. At cusp $2$ no such root exists, the marking line being a different class. At cusps $3$ and $4$ there is one indicated root each. At cusp $5$ the three indicated roots give exactly two orbit classes $\{12\}$ and $\{13,14\}$. Forgetting the root maps these two **decorated** cusp classes to the same unmarked Baily--Borel zero-cusp.
 
 :::
 
 ::: {.proof}
-The enumerated admissible roots are @prop:marking-line-no-coble-lift and @thm:face-irrelevant-marking(2). For the three at cusp $5$, @prop:coble-root-orbits-cusp-five proves the invariant and transporter even modulo cusp translations, and @thm:gamma-co-is-the-stack-monodromy identifies the acting group. The construction of the decorated orbit set is precisely the equivalence relation just calculated. Forgetting the root maps both classes to the fixed isotropic-line orbit, which is one Baily--Borel zero-cusp; a root decoration is not a coordinate on that zero-cusp.
+The enumerated admissible roots are @prop:marking-line-no-coble-lift and @thm:face-irrelevant-marking(2). For the three at cusp $5$, @prop:coble-root-orbits-cusp-five proves the invariant and transporter even modulo cusp translations, and @thm:gamma-co-is-the-stack-monodromy identifies the acting group. The construction of the decorated orbit set is precisely the equivalence relation just calculated. Forgetting the root maps both classes to the fixed isotropic-line orbit, which is one Baily--Borel zero-cusp.
 :::
 
 ::: {.question #qst:cusp-five-stable-pairs title="Geometric realization and separation of the cusp-five root orbits"}
@@ -681,7 +679,7 @@ Research: [research#760](https://github.com/dzackgarza/research/issues/760), [re
 
 At the marked cusp $I=\ZZ\eta_5$, construct actual Coble degenerations realizing the additional root orbits $\{12\}$ and $\{13,14\}$ of @thm:no-moduli-loss in the geometric subcategory sought by @conj:no_moduli_loss. The family-level datum and its equivalence are @def:coble-additional-root-marking. Compute their stable contractions and decide both directions of the original common-cusp equivalence, without imposing the extra fixed-data hypotheses: whether different root orbits can give isomorphic stable pairs, and whether the same root orbit can give nonisomorphic stable pairs. Retain separately research#759's "differ only in their marked root" recovery question and the explicit fixed-data variant. In the case of separation, identify the divisor, component, conductor or gluing invariant that distinguishes the pairs. In the case of coincidence, construct the stable-pair isomorphism and determine whether it induces the required root transport under the precise cusp group.
 
-The two ambient markings in @prop:coble-ambient-marking-comparison are one simultaneous marking orbit. The same-cone calculation of @thm:face-irrelevant-marking and the two arithmetic rays in @ex:coble-cusp-five-type-ii-rays do not construct the required geometric roots.
+Determine the fibres of the normalization morphism $n$ of @lem:coble-root-separation-transport on the loci of these geometrically realized degenerations. The two ambient markings in @prop:coble-ambient-marking-comparison are one simultaneous marking orbit.
 
 For the two Type II rays, determine the intersection of the Coble Heegner closure with the AEGS stable-pair strata. In particular, establish whether it meets the loci with component types $\widetilde C_6+\widetilde C_2$ and $\widetilde C_4+\widetilde C_4$ without further component contraction, using the component period and branch equations of [@AEGS25, §§6.5, 7.4]. A construction realizing the same geometric additional-root orbit on those two rays, together with nonisomorphic stable limits, would refute the broader research#760 converse. Their different monodromy rays do not exclude that possibility; they exclude the candidates only from the explicit fixed-data variant. The additional-root realization and the required component-stratum intersection remain unproved.
 :::

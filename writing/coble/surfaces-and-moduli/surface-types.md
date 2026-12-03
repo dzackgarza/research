@@ -129,10 +129,14 @@ A *del Pezzo surface* is a normal surface $S$ whose canonical sheaf $\omega_S$ i
 Its *degree* is the self-intersection number $d=K_S^2$ [@Dol12, Def. 8.1.16].
 :::
 
-::: {.definition #def:index-of-log-del-pezzo-surface title="Index of a log del Pezzo surface" defines="index of a log del Pezzo surface; log del Pezzo surface; log del Pezzo surface of index $\leq 2$; log del Pezzo pair of index $2$; del Pezzo surface with boundary of index $\leq 2$"}
+::: {.definition #def:index-of-log-del-pezzo-surface title="Index of a log del Pezzo surface" defines="index of a log del Pezzo surface; log del Pezzo surface; log del Pezzo surface of index $\leq 2$"}
 
 A complete algebraic surface $Z$ with log terminal singularities is a *log del Pezzo surface* if its anticanonical divisor $-K_Z$ is ample. The *index* of a point $z\in Z$ is the minimal positive integer $i$ for which $iK_Z$ is a Cartier divisor in a neighbourhood of $z$ [@AN06, §0.1]. For a resolution of singularities $\pi\colon Y\to Z$ with $K_Y=\pi^*K_Z+\sum\alpha_iF_i$, the least common multiple of the denominators of the $\alpha_i$ is the *index* of $Z$ [@AN06, §1.1].
-A del Pezzo surface (@def:degree-of-del-pezzo-surface) with boundary $(Y,C)$ has *index $\leq 2$* if $-2(K_Y+C)$ is an ample Cartier divisor [@AT17, Lem. 2.3].
+:::
+
+::: {.definition #def:log-del-pezzo-pair-index-two title="Log del Pezzo pair of index at most two" defines="log del Pezzo pair of index at most two; log del Pezzo pair of index $2$; del Pezzo surface with boundary of index $\leq 2$"}
+
+Let $Y$ be a normal projective surface and $C$ a reduced effective Weil divisor. The pair $(Y,C)$ is a *log del Pezzo pair of index at most two* if it is log canonical and $-2(K_Y+C)$ is an ample Cartier divisor [@AT17, Lem. 2.3 and Def. 3.1]. The phrase *index two* in [@AT17, Def. 3.1] uses this convention; the least Cartier index of $K_Y+C$ may be one. The absolute surface index of @def:index-of-log-del-pezzo-surface concerns $K_Y$ alone.
 :::
 
 ::: {.definition #def:index-of-calabi-yau-pair title="Index of a Calabi–Yau pair" defines="index of a Calabi–Yau pair; index of a CY pair; index of an anticanonical pair; Calabi–Yau pair; CY pair"}
@@ -561,7 +565,7 @@ An *$ADE$ surface* is a normal surface $(Y, C)$ with reduced boundary $C$ given 
 1. The $ADE$ surfaces of pure shape are toric. They are defined by the polytopes of [@AT17, Sec. 3A, Def. 3.5, Table 1].
 2. The $ADE$ surfaces of primed shape are obtained from surfaces of pure shape by priming (@def:priming; [@AT17, Sec. 3C, Def. 3.15]).
 
-Each $ADE$ surface is a log del Pezzo surface of index $2$ (@def:index-of-log-del-pezzo-surface): the pair $(Y, C)$ is log canonical, and the divisor $-2(K_Y + C)$ is Cartier and ample [@AT17, Def. 3.1].
+Each $ADE$ surface $(Y,C)$ is a log del Pezzo pair of index at most two (@def:log-del-pezzo-pair-index-two): the pair is log canonical, and $-2(K_Y+C)$ is Cartier and ample [@AT17, Def. 3.1].
 The $ADE$ surfaces are of type III in the sense of [@AT17, Lem. 2.5], so the pair $(Y, C)$ is not klt [@AT17, Def. 3.1, Lem. 2.5].
 The construction associates to each $ADE$ surface a shape: a decorated $ADE$ Dynkin diagram, and the $ADE$ root lattice obtained by deleting the decorations [@AT17, Sec. 3].
 :::

@@ -110,7 +110,7 @@ The double cover of `D` branched at these four points is the original `E`; this 
 ## 3. Exact period obstruction to the proposed identification
 
 A comparison of the full marked cover families identifies their
-upstairs stable K3 limits. AET23, Theorem 3.17 and its proof,
+upstairs stable K3 limits. [@AET23, arXiv:1903.09742v3, Theorem 3.17 and its proof]
 recovers the Baily--Borel Type II modulus from that stable K3
 limit: the elliptic double curve is retained in the normalization
 data, or is recovered by resolving the corresponding elliptic

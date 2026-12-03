@@ -127,7 +127,7 @@ For the original \(\lambda\) above,
 [global-marking.md](global-marking.md), Section 4, constructs a
 contact-one analytic arc in the Type II disk bundle before the
 residual arithmetic quotient. The divisor is the zero section of
-AE23 v3, Proposition 4.13 and Definition 4.14; it is not the
+[@AE23, arXiv:2101.12186v3, Proposition 4.13 and Definition 4.14]; it is not the
 Baily--Borel boundary curve. The central lattice is
 \[
  \Gamma_{\mathrm{lab}}\cap\exp(\mathbb RN)
@@ -206,9 +206,7 @@ For rational \(0<\kappa<1\), take the actual pair
 [corrected-cusp245-marking.md](corrected-cusp245-marking.md),
 Section 5, checks its positive weights, dimension, volume,
 generic Cartier labels and seminormal trait, and applies
-Ascher--Bejleri--Inchiostro--Patakfalvi,
-arXiv:2108.07402v2, Definitions 2.7, 2.11, 2.12 and
-Theorem 2.13. The resulting stable family is obtained after
+[@ABIP23, arXiv:2108.07402v2, Definitions 2.7, 2.11, 2.12 and Theorem 2.13]. The resulting stable family is obtained after
 a finite extension whose local index is included in \(m\).
 
 Here existence of each integral automorphism follows from the
@@ -252,13 +250,12 @@ family. It does not identify that family with the separate
 
 ### 5.3. Kulikov existence and the unchanged-trait question
 
-Hassett--Tschinkel, arXiv:1411.6259v2, Theorem 35, gives a
+[@HT17, arXiv:1411.6259v2, Theorem 35] gives a
 Kulikov model over the same trait for an algebraic K3 surface
 with full unipotent monodromy. Its proof uses auxiliary
 semistable reduction and then returns to that trait. It does
 not supply adaptation of \(R+\kappa D\) or regular actions
-on its chosen Kulikov model. AE23, Section 3B, and AET23,
-Theorem 3.14 and Claim 3.15, allow a further finite base
+on its chosen Kulikov model. [@AE23, arXiv:2101.12186v3, Section 3B; @AET23, arXiv:1903.09742v3, Theorem 3.14 and Claim 3.15] allow a further finite base
 change for the prescribed effective divisor; its degree
 must remain in \(m\).
 

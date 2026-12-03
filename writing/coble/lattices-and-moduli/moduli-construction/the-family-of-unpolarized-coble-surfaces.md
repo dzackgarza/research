@@ -64,7 +64,7 @@ The line $L=\omega_{\mathcal S_V/V}^{-1}\otimes q^*J$ has $L^2\cong\mathcal O(\m
 
 (3) The family, algebra and branch are equivariant under the effective groups by the preceding construction. Descent along the principal $\PGL_3$-bundle and then along the quotient-stack atlas $B\to[B/S_{10}]$ gives the families. The plane hyperplane line itself can be used locally; its cohomology class is invariant under all projectivities, hence descends as a section of the cohomology local system. The exceptional divisors are globally labelled on $B$ and permuted on the unlabelled quotient.  Pullback along the non-effective $\SL_3$ presentation introduces a trivially acting $\mu_3$ and does not change the monodromy image.
 
-(4) Locally trivializing $J$ supplies the original presentation with half-line $\omega^{-1}$, and the cover and multiplication are intrinsic global data. It does not assert global triviality of the base twist. Different choices of a square root with its squared isomorphism differ by a $\mu_2$-torsor on the base, and twisting changes the integral cohomology transport by the corresponding central deck sign. Consequently the integral monodromy of a chosen presentation has to name its cover family. The above construction is one specified such choice.
+(4) Locally trivializing $J$ supplies the presentation with half-line $\omega^{-1}$, and the cover and multiplication are intrinsic global data. Different choices of a square root with its squared isomorphism differ by a $\mu_2$-torsor on the base, and twisting changes the integral cohomology transport by the corresponding central deck sign. The chosen square root above specifies the cover family and its integral monodromy.
 
 :::
 

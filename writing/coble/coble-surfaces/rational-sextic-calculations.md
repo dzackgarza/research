@@ -153,7 +153,7 @@ X(t)^2-Y(t)Z(t)=4(3t^6+12t^4-58t^3+15t^2+2)^2.
 $$
 None of the ten nodes lies on this conic.
 
-Write $H$ for the pullback of a line and $E_i$ for the exceptional divisors. The argument of @ex:explicit-ten-nodal-sextic gives the Coble surface and its K3 cover. The strict transform of the line indexed by $I$ has class $C_I=H-\sum_{i\in I}E_i$. By @prop:blowup-geometric-basis, $C_I^2=-2$, $K_S\cdot C_I=0$ and $B\cdot C_I=0$. The latter vanishing gives disjointness since the effective curves have no common component. The Gram matrix in the displayed order is $G_{IJ}=1-|I\cap J|$. Its determinant is $-256$, with characteristic polynomial $(\lambda-1)(\lambda+1)^5(\lambda+4)^4$. These ten classes therefore span a rank-ten sublattice of $K_S^\perp$. Since $K_S^2=-1$ and the blowup lattice is unimodular, it splits integrally as $\bZ K_S\perp K_S^\perp$ and $K_S^\perp$ is unimodular. The sublattice index is $\sqrt{256}=16$. This calculation does not assert that the curves exhaust the effective roots.
+Write $H$ for the pullback of a line and $E_i$ for the exceptional divisors. The argument of @ex:explicit-ten-nodal-sextic gives the Coble surface and its K3 cover. The strict transform of the line indexed by $I$ has class $C_I=H-\sum_{i\in I}E_i$. By @prop:blowup-geometric-basis, $C_I^2=-2$, $K_S\cdot C_I=0$ and $B\cdot C_I=0$. The latter vanishing gives disjointness since the effective curves have no common component. The Gram matrix in the displayed order is $G_{IJ}=1-|I\cap J|$. Its determinant is $-256$, with characteristic polynomial $(\lambda-1)(\lambda+1)^5(\lambda+4)^4$. These ten classes therefore span a rank-ten sublattice of $K_S^\perp$. Since $K_S^2=-1$ and the blowup lattice is unimodular, it splits integrally as $\bZ K_S\perp K_S^\perp$ and $K_S^\perp$ is unimodular. The sublattice index is $\sqrt{256}=16$.
 
 :::
 
@@ -263,7 +263,7 @@ E. Shustin, [*Enumeration of non-nodal real plane rational curves*, Math. Z. 307
 
 ::: {.proposition #prop:rational-sextic-severi title="The Severi variety of rational sextics"}
 
-1. Let $S_{6,0}\iscontainedin\PP^{27}$ be the Severi variety of rational plane sextics. It is irreducible of dimension $17$ and degree (@def:graded-object) (@def:numerical-polarization) $26312976$. Its general member has exactly $10$ nodes, and the set of these $10$ nodes determines the curve [@BHO+12, §4, proof of Thm. 2].
+1. Let $S_{6,0}\iscontainedin\PP^{27}$ be the Severi variety of rational plane sextics. It is irreducible of dimension $17$ and degree $26312976$. Its general member has exactly $10$ nodes, and the set of these $10$ nodes determines the curve [@BHO+12, §4, proof of Thm. 2].
 2. There is a rational cuspidal plane sextic over $\CC$ whose only singular point is a cusp with multiplicity sequence $[5]$ [@GK20, Thm. 1.1, Thm. 3.1]. It does not have ten $A_1$ singularities.
 
 :::
@@ -439,7 +439,7 @@ and its points are stable for the action of $\SL_3$ on $\bigl(\PP H^0(\PP^2, \OO
 ::: {.corollary #cor:ten-nodal-sextic-dimension title="Dimension of the space of ten-nodal sextics"}
 
 For a singular type $T$ with root lattice $A_1^{\oplus 10}$, $\dim\PP\mcv_T = 17$.
-All five singular types in @thm:five-ten-nodal-sextic-types have this dimension. Only the component $T_{\mathrm{irr}}$ with integral sextic is the rational nodal Severi locus of @prop:rational-sextic-severi; equal dimensions do not identify the other four components with it.
+All five singular types in @thm:five-ten-nodal-sextic-types have this dimension. Only the component $T_{\mathrm{irr}}$ with integral sextic is the rational nodal Severi locus of @prop:rational-sextic-severi.
 
 :::
 

@@ -45,8 +45,7 @@ checkers or renders were run for it.
 
 23. [work/global-marking.md](work/global-marking.md) constructs a
     contact-one analytic arc before the residual quotient of the
-    partial toroidal disk bundle in AE23 Proposition 4.13 and
-    Definition 4.14. The divisor is its zero section, not the
+    partial toroidal disk bundle in [@AE23, arXiv:2101.12186v3, Proposition 4.13 and Definition 4.14]. The divisor is its zero section, not the
     Baily--Borel Type II curve. Integral content and the block
     calculation give central lattice \(\langle\exp N\rangle\).
     The explicit full lift
@@ -59,9 +58,8 @@ checkers or renders were run for it.
 
 24. [work/finite-base-change-marking-m1.md](work/finite-base-change-marking-m1.md)
     records the same algebraic finite-extension construction. The
-    specified divisor \(aR+a\kappa D\) is adapted using AET23
-    Theorem 3.14 and Claim 3.15, with any further base change
-    included in \(m\). HT Theorem 35 supplies same-trait Kulikov
+    specified divisor \(aR+a\kappa D\) is adapted using [@AET23, arXiv:1903.09742v3, Theorem 3.14 and Claim 3.15], with any further base change
+    included in \(m\). [@HT17, arXiv:1411.6259v2, Theorem 35] supplies same-trait Kulikov
     existence for an algebraic K3 generic fibre with full
     unipotent monodromy; its proof uses auxiliary base changes
     and does not give regular actions or adaptation of the
@@ -82,7 +80,7 @@ checkers or renders were run for it.
 26. [work/unramified-ae-coordinate-log-stable.md](work/unramified-ae-coordinate-log-stable.md)
     distinguishes the exact analytic chart normalization from the
     algebraic completion with logarithm \(mN\). Properness of the
-    fixed-weight, two-labelled ABIP stable-pair stack completes
+    fixed-weight, two-labelled stable-pair stack [@ABIP23, arXiv:2108.07402v2, Theorem 2.13] completes
     the prescribed pair after finite extension. Its proper
     diagonal, followed by uniqueness, extends both generic
     involutions and proves their relations. A high Cartier

@@ -124,7 +124,7 @@ half-integral candidate fails the discriminant blocks. Thus
  \Gamma_{\mathrm{lab}}\cap\exp(\mathbb RN)
   =\langle\exp N\rangle.
 \]
-AE23 v3, Proposition 4.13 and Definition 4.14, gives the
+[@AE23, arXiv:2101.12186v3, Proposition 4.13 and Definition 4.14] gives the
 disk-bundle coordinate \(Q=e^{2\pi iz}\) for this subgroup.
 It vanishes on the toroidal zero section, an eight-dimensional
 divisor over the one-dimensional Baily--Borel 245 curve.
@@ -212,8 +212,7 @@ this regular model; their nefness is not asserted.
 
 The central fibre of \(\widetilde Y\) need not be reduced
 SNC, its canonical class need not be trivial, and the
-root need not be adapted to its strata. Hassett--Tschinkel
-Theorem 35 separately gives same-trait Kulikov existence
+root need not be adapted to its strata. [@HT17, arXiv:1411.6259v2, Theorem 35] separately gives same-trait Kulikov existence
 for the algebraic generic surface with unipotent monodromy,
 but it does not identify that Kulikov model with this
 regular \(G\)-model. Constructing the required adapted

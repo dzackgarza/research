@@ -141,9 +141,7 @@ singularities, is a *Symington polytope* for these choices
 :::
 
 The existence of suitable toric models and surgeries is addressed in
-[@EF21, Theorem 5.4]. The definition records the toric model, line
-bundle, and surgery choices; the scalar lengths alone do not supply
-these data. When the anticanonical boundary is smooth, the extension
+[@EF21, Theorem 5.4]. When the anticanonical boundary is smooth, the extension
 of the construction uses a degeneration to a nodal boundary followed
 by node-smoothing surgery [@AE22, Construction 6.16].
 
@@ -356,10 +354,7 @@ $\operatorname{sig}(\lkt)=(3,19)$ gives the stated signature and rank
 
 After fixing this embedding and a positive chamber, Dolgachev's mirror
 moduli space is the moduli of $\check M$-polarized K3 surfaces
-[@Dol96, §6]. The summand is the scaled hyperbolic plane $U(m)$,
-not an orthogonal sum of $m$ hyperbolic planes. The choice of cusp and
-embedding belongs to the mirror construction; the rank relation alone
-does not determine a mirror family.
+[@Dol96, §6]. The summand is the scaled hyperbolic plane $U(m)$.
 
 For K3 surfaces with a nonsymplectic involution, the equivariant
 Lagrangian torus fibrations of [@AE22, Theorem 7.4] use a mirror invariant
