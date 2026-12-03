@@ -147,3 +147,39 @@ three or nonreduced central branch data. That case is still completely open:
 no proof was supplied of its actual multiplicities, of the parity, or of an
 actual Type-II chamber. `verify_kummer_criterion.py` exits 0 with these local
 normal-form and intersection identities and confirms the deck descent.
+
+## Actual fixed-node modification and positivity (direction d2)
+
+This is a genuine integral model of the accepted normalized cover, not a
+Type-I or ADE-only assertion. The order along the actual $p(R)$ is at least
+two, so $\overline f=b^*f/\varepsilon^2$ is integral; its central form is
+nonzero by birationality. Double-cover duality gives trivial relative
+$\omega$. In the chosen chart $y=xY$, $z=xu$,
+$$\iota_{dP}=(x,Y,-u),\qquad \iota_{Co}=(-x,Y,u),$$
+so the del Pezzo ramification is $u=0$, whereas Co fixes $E=(x=0)$ pointwise.
+The density/composition calculations give regular commuting actions over the
+same punctured trait, with no base change and hence exactly the same $N_0$.
+The odd-parity central scheme is still nonreduced; the even one is reduced but
+not asserted normal or SNC.
+
+On the blown-up projective quadric, $M=-K$ has $M.\varepsilon=1$ and
+$M.C=2a+2b-m>0$ for every other irreducible curve, so $M$ is ample. Its finite
+pullback $A_0$ is ample by Stacks Morphisms, Lemma 29.38.7(2). Together with
+nefness of $\mathcal H_0$, Kleiman's positivity characterization gives central
+ampleness of $(1-\kappa)A_0+2\kappa\mathcal H_0$. I checked that Stacks
+32.11.4 permits this same conclusion on a possibly nonreduced central scheme
+and that Stacks 74.13.2 supplies the open relative-ample locus. This is a real
+central positivity theorem, not a Kulikov extension theorem.
+
+The degree-two pullback of $\varepsilon$ proves the exact flat root degrees:
+$A.E=2$, $\mathcal H.E=0$, $E^2=-2$. Hence $\mathcal B_\kappa.E=2(1-\kappa)$
+is nonzero centrally. The product section is then chosen at the $G$-orbits of
+a finite set on the actual central strata, so it does not require a stable
+Proj or an already existing divisor model. Open obligations are precisely the
+normalized coefficients and any further central reduced-SNC modification,
+which the proof explicitly leaves open.
+
+`verify_fixed_node_model.py` exits 0; its saved output agrees with the member's
+independent transcript. It verifies the pasted chart substitutions and signs,
+the $(A,H,E)$ Gram table, $B_\kappa^2$ and $B_\kappa.E$, and the downstairs
+anticanonical positivity identities.
