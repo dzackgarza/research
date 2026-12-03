@@ -155,3 +155,60 @@ adapted/dlt realization, stable-root purity and
 comparison, quotient/conductor formula, stable
 contraction and component gluing remain required
 by [problem.md](../problem.md).
+
+## Kulikov existence and branch specialization
+
+The incoming direction `d5` review attributes the criterion to member
+`m2`. It corrects the appeal to [@AE23, Theorem 3.2]: existence over
+the original trait for an algebraic K3 surface with unipotent monodromy
+uses [@HT17, Theorem 35]. The current statement records the exact
+condition \(M\mid e\), where \(M\) is the order of the semisimple part
+and \(t=s^e\). For the actual algebraic family, \(M=1\) and the
+logarithm is \(mN_0\). This criterion concerns existence of a model;
+it does not define log smoothness for an unspecified completion.
+
+The generic branch node extends to a section by properness of \(Y_A\).
+The identities \(f=f_x=f_y=0\) along it imply \(f_t=0\).
+They do not make the entire relative singular locus finite or keep the
+special Hessian nondegenerate. Blowing up the section preserves the
+relative dualizing class: the ambient codimension-three blow-up has
+discrepancy \(2\), and the hypersurface has multiplicity \(2\).
+The example \(f=x^2+t^2y^2+y^4\) leaves the singular chart
+\(v^2-u^2-t^2-y^2=0\) after this blow-up. Smoothness requires further
+analysis of the actual special branch data.
+
+If \(C_0\) is reduced and all its singularities have multiplicity two,
+Weierstrass preparation gives central surface germs \(uv=y^r\).
+Together with the generic \(A_1\) point, these satisfy the hypotheses
+of [@Art74, Theorem 2]. A finite extension gives a smooth proper
+simultaneous resolution as an algebraic space, so the full monodromy
+has finite order. For \(\delta=1\), the quadratic extension first gives
+the normalized model \(v^2=f(s^2)\), to which the same argument applies.
+This does not determine the least base-change exponent or a projective
+simultaneous resolution [@LM18, proof of Proposition 3.1].
+
+The incoming review also cited
+[Kerr–Laza–Saito, introduction and Corollary 1](https://doi.org/10.14231/AG-2022-014)
+for the relation between simultaneous resolution and semisimple
+monodromy. Corollary 1 inherits Theorem 3's hypothesis that the total
+space outside the central fibre is smooth. The contracted cover is
+singular along its generic node, so direct application would require
+a resolution first. The complete finite-order argument now uses Artin's
+theorem on the whole proper family. A general deformation of an \(A_{r-1}\)
+point need not have the single-parameter form \(uv=y^r+h(t)\);
+Coxeter-power and reflection-power calculations apply to the stated
+special normal forms.
+
+Consequently, the actual nonzero \(mN_0\) forces a nonreduced \(C_0\)
+or a point of multiplicity at least three. Neither condition is
+sufficient for the prescribed simultaneous regular nef realization.
+The actual coefficients, singularities and parity remain to be
+determined. The analytic contact-one realization, the two labelled
+divisors, stable-root comparison, full quotient/conductor formula and
+component gluing remain required.
+
+The incoming `verify_kummer_criterion.py` output records a zero exit
+for local normal forms, reflection powers, deck descent and
+intersection identities. It is retained unchanged. These source
+repairs have not been independently reviewed, and no test, checker,
+build or render was run during them.

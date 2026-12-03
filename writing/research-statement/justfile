@@ -15,3 +15,7 @@ build:
         --biblatex --bibliography="{{pandoc_dir}}/bib/references.bib" \
         --pdf-engine=latexmk --pdf-engine-opt=-pdf \
         -V date="$(date '+%B %e, %Y')" -o ResearchStatement.pdf
+
+[doc("Compile the annotated bibliography to PDF")]
+annotated-bibliography:
+    pandoc annotated-bibliography.md --pdf-engine=lualatex -o annotated-bibliography.pdf

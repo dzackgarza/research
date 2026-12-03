@@ -36,6 +36,7 @@ owning notes, rather than inferred from the retained arithmetic outputs.
 - `verify_scoped_counterexample.py`: exit 0 with 16 checks and byte-identical output.
 - ABIP Definition 2.7 was independently read at source to verify the marked-support obstruction; the conductor counterexample was used to restrict the older formula rather than erase its support theorem.
 - The Singular verifier reproduced ideal generation, quotient flatness, primary decomposition, torsion annihilation and central singularity computation; the independent Python verifier checked parametrization, generic determinants, adjunction, quadratic determinants and the embedded/genus arithmetic. Both exited 0 with byte-identical outputs.
+- The incoming `verify_kummer_criterion.py` output records a zero exit for local normal forms, reflection powers, deck descent and intersection identities. The simultaneous-resolution proof is supplied in its owning note; the checker was not rerun during the source repairs.
 - No suite, render, compilation or QC gate was run.
 
 ## Fixed divisors and simultaneous Kulikov realization
@@ -73,6 +74,32 @@ For the separate analytic contact-one arc, an exact-\(N_0\) formal or
 algebraic realization is also required. Neither the scalar normalization
 nor the existence of a projective analytic family removes the recorded
 multiplier in the algebraic construction.
+
+## Central branch multiplicities and monodromy
+
+In `checks/kummer-root-criterion.md`, reduced central branch data with
+only multiplicity-two singularities give a central cover with only
+rational double points. Simultaneous resolution of the whole proper
+family after a finite extension gives finite monodromy
+[@Art74, Theorem 2]. The argument also applies to odd scalar-twist
+parity after the quadratic extension. Therefore the actual nontrivial
+unipotent logarithm \(mN_0\) forces a nonreduced branch curve or a point
+of multiplicity at least three. This condition is necessary; the
+actual coefficients, parity and singularities remain to be determined.
+
+The persistent generic branch node extends to a singular section.
+Blowing up that section preserves the dualizing class by ambient
+adjunction, but degeneration of the special Hessian can leave a singular
+total space. The note gives an explicit local example. Neither the
+parity nor an arbitrary multiplicity-two singularity determines an
+exact quadratic Kulikov base-change exponent.
+
+For the supplied algebraic family, unipotence already gives a Kulikov
+model over its trait [@HT17, Theorem 35]. Constructing one common regular
+model for both involutions with the prescribed literal divisor
+relatively big and nef remains required, with logarithm \(mN_0\)
+unchanged. The analytic contact-one family has its separate
+exact-\(N_0\) realization requirement.
 
 ## Exact remaining obligations
 

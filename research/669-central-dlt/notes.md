@@ -14,10 +14,14 @@
 12. `checks/invariant-adapted-sections.md` constructs a \(G\)-invariant adapted product section on a supplied common \(G\)-regular model with a relatively basepoint-free nef/big multiple. It retains the marked surface and the separate \(R,E\) labels, while changing the effective boundary; comparison with the prescribed stable pair remains required. `checks/crepant-chamber-obstruction.md` proves that the involution of \(xy=uv\) swapping the two small resolutions lifts to neither. The common regular nef Kulikov realization, its crepant choices and the prescribed-pair comparison remain open over the unchanged trait. The algebraic family retains \(mN_0\); realization of the analytic contact-one family with \(N_0\) remains a separate requirement.
 13. For the supplied algebraic Horikawa generic fibre, `checks/actual-arc-formal-double-cover.md` normalizes \(F=t^vf\), with \(f(0)\ne0\), by \(w=t^{(\delta-v)/2}z\), where \(\delta\equiv v\pmod2\). The projective flat model \(w^2=t^\delta f\) is finite flat of degree two over \(Y_A\), with both regular involutions and trivial relative dualizing sheaf. The scalar change preserves its generic contracted cover over the same field and retains \(mN_0\). Odd \(\delta\) gives a nonreduced central fibre; even \(\delta\) leaves its singularities to be determined. ARC-SEMISTABLE asks for the actual equivariant reduced-SNC \(K\)-trivial modification and the required polarizer.
 
+14. For the normalized integral cover, `checks/kummer-root-criterion.md` proves that reduced central branch data with only multiplicity-two singularities give a surface with only rational double points. Artin's simultaneous resolution after a finite extension then gives finite monodromy, for either scalar-twist parity. The actual nontrivial unipotent logarithm \(mN_0\) consequently forces a nonreduced branch curve or a point of multiplicity at least three. This is a necessary condition, not a construction of the required model. The persistent generic node extends to a singular section; blowing it up preserves the dualizing class by adjunction, but its special Hessian can degenerate and the blow-up can remain singular. Hassett–Tschinkel Theorem 35 already gives nonequivariant Kulikov existence for the supplied algebraic family over its trait. The simultaneous regular actions, literal nef divisor and complete stable-model comparisons remain required.
+
 The previously saved exact outputs are historical records, including the
 final zero-exit output of `checks/verify_adapted_reduction.py` after its
-coordinate/sign corrections. The integration repairs to the Type II and
-integral-period arguments are source proofs; those outputs do not verify
-them. No tests, checkers, builds or renders were run during these source
-repairs. The full adapted model, stable-root purity and genus, full quotient
+coordinate/sign corrections, and the incoming zero-exit record of
+`checks/verify_kummer_criterion.py`. The integration repairs to the Type II,
+integral-period and simultaneous-resolution arguments are source proofs;
+those outputs do not verify them. No tests, checkers, builds or renders
+were run during these source repairs. The full adapted model, stable-root
+purity and genus, full quotient
 formula and actual conductor/gluing remain required by the original problem.
