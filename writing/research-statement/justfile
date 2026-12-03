@@ -7,7 +7,7 @@ default:
 
 [doc("Assemble the sections and compile ResearchStatement.pdf")]
 build:
-    pandoc ResearchStatement.md --from=markdown+tex_math_single_backslash \
+    pandoc ResearchStatement.md --columns=200 --from=markdown+tex_math_single_backslash \
         --lua-filter="{{pandoc_dir}}/filters/include.lua" \
         --filter=pandoc-crossref \
         --lua-filter="{{pandoc_dir}}/filters/convert_amsthm_envs.lua" \
