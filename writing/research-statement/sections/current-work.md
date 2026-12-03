@@ -32,7 +32,7 @@ I construct the period domain
 which is birational to the moduli space of Coble surfaces with \( n=1 \) boundary component constructed as a GIT quotient \( ({\PP}^2)^{10}{ \mathbin{/\mkern-6mu/}}\PGL_3 \). The moduli space \( \fco \) is an arithmetic quotient of a Hermitian symmetric domain of Type IV, and thus admits semitoroidal compactifications, including the canonically defined Baily-Borel compactification \( \overline{ F_{\Co} }^{\operatorname{BB}} \).
 
 ```{=latex}
-\todoinline{The ten nodes of an integral rational sextic give a \href{https://dzackgarza.github.io/research/coble/lattices-and-moduli/moduli-construction/the-moduli-functor.html\#prop:coble-plane-models-are-double-point-sextics}{nine-dimensional locus} in the twelve-dimensional configuration quotient. Forgetting the unlabelled plane model has \href{https://dzackgarza.github.io/research/coble/lattices-and-moduli/lattices/monodromy-groups.html\#thm:gamma-co-sextic-group}{generic degree \(12{,}951{,}552\)}.}
+\todoinline{The displayed GIT quotient is incorrect as a presentation of \(F_{\Co}\). Its dimension is \(12\). The three nodal conditions cut out the nine-dimensional plane-model locus \autocite[§2, (10)]{Cob19}. Even for unlabelled nodes, forgetting the plane model has \href{https://dzackgarza.github.io/research/coble/stable-limits/polarizing-divisors-for-coble-moduli.html\#prop:coble-polarized-actual-period-loci}{generic degree \(12{,}951{,}552\)} on coarse spaces.}
 ```
 
 :::
