@@ -35,7 +35,19 @@ Under this assumption, [@AEH24, Thm. 3.24] can be applied to identify the KSBA c
 I conjecture that these semifans are either refinements or coarsenings of the canonical Coxeter fans at the Baily-Borel cusps, and can be described in an explicit way, using an extension of the theory of ADE surfaces developed in [@AT17].
 
 Moreover, from this data one can extract a classification of dlt models for KSBA stable limits of such surfaces, giving a first description of \( \del \overline{F_{\Co, n}} \), as our previous paper [@AEGS25] did for numerically polarized Enriques surfaces.
-Finally, the lattice comparison of [@CDL25, Prop. 5.4.6] motivates the componentwise period correspondence with \(E_{10}(2)\)-polarized K3 surfaces. Any resulting map for \(F_{\Co,n,\delta}\) must use its actual integral stabilizer and distinguish the ambient Enriques arithmetic quotient \(F^K_{\En}\) from its smooth Enriques moduli open. Establishing the componentwise family maps, their exact images and the induced group restrictions is [the family comparison question](https://dzackgarza.github.io/research/coble/coble-moduli/coble-families-research-program.html#qst:coble-n-moduli-comparison). The intended integral-affine, dlt and stable-model comparison is the restriction programme of [the stable-pair comparison question](https://dzackgarza.github.io/research/coble/coble-moduli/coble-families-research-program.html#qst:coble-n-semifan-identification) using the K3 boundary data of [@AE22].
+Finally, by [@CDL25, Prop. 5.4.6], for each lattice of rank \( 10+n \) in @fig:coble-boundary-components-table, there is an embedding \( F_{\Co, n}\hookrightarrow F_{\En} \) the moduli space of Enriques surfaces as constructed from \( E_{10}(2) \)-polarized K3 surfaces.
+Thus the data of integral affine structures, and hence dlt and stable models, can be understood by studying restrictions of the K3 boundary data described in [@AE22].
+
+```{=latex}
+\begin{collaboratornote}
+```
+
+**Collaborator note — Boundary components.** [@CDL25, Prop. 5.4.6] supplies the lattice comparison. For each component, the family map, its image and its integral stabilizer still need to be identified. The book distinguishes the ambient arithmetic quotient from the smooth Enriques locus. The comparison of integral affine structures, dlt models and stable models depends on the restriction of the boundary data. See [the family comparison question](https://dzackgarza.github.io/research/coble/coble-moduli/coble-families-research-program.html#qst:coble-n-moduli-comparison) and [the stable-pair comparison question](https://dzackgarza.github.io/research/coble/coble-moduli/coble-families-research-program.html#qst:coble-n-semifan-identification).
+
+```{=latex}
+\end{collaboratornote}
+```
+
 :::
 
 ### Nodal Enriques surfaces
@@ -92,7 +104,18 @@ In particular, [@DZ99] shows that blowing down any \( (-1) \)-curve on an unnoda
 
 Open subsets of these moduli spaces are referenced in the literature, e.g. in [@DLPU20, Rmk. 5.4] and [@Gri18, §3.3.3].
 [@Mir81] constructs a projective compactification of \( M_{H, 1} \) via GIT applied to the Weierstrass models of such surfaces.
-[@MZ21, Theorem 1.1] constructs a nine-dimensional toric moduli space of smooth marked pairs \( (Y,\theta) \), where \( \theta \) is a chosen rational bisection ([the definition of the marking](https://dzackgarza.github.io/research/coble/adjacent-programs/halphen-index-2-moduli-program.html#def:halphen-marked-res)). Its comparison with the unmarked Halphen problem \( M_{H,2} \) must account for forgetting \( \theta \), as in [the Halphen period comparison question](https://dzackgarza.github.io/research/coble/adjacent-programs/halphen-index-2-moduli-program.html#qst:halphen-family-period-comparison). [@Zan23] studies the separate GIT problem of index-two plane Halphen pencils, whose comparison with the surface moduli problem also forgets presentation data.
+[@MZ21] constructs \( M_{H, 2} \), showing it is a toric variety of dimension 9, and [@Zan23] studies the GIT stability of index 2 Halphen pencils in \( {\PP}^2 \), toward a GIT compactification of \( M_{H, 2} \).
+
+```{=latex}
+\begin{collaboratornote}
+```
+
+**Collaborator note — Halphen pencils.** The toric space in [@MZ21, Theorem 1.1] parametrizes smooth marked pairs \((Y,\theta)\), with \(\theta\) a rational bisection. Comparison with the unmarked surface problem requires forgetting the bisection. [@Zan23] treats plane pencils, so that comparison also forgets the plane presentation. See [the definition of the marking](https://dzackgarza.github.io/research/coble/adjacent-programs/halphen-index-2-moduli-program.html#def:halphen-marked-res) and [the Halphen period comparison question](https://dzackgarza.github.io/research/coble/adjacent-programs/halphen-index-2-moduli-program.html#qst:halphen-family-period-comparison).
+
+```{=latex}
+\end{collaboratornote}
+```
+
 
 Halphen surfaces of index 2 are special classes of elliptic surfaces without a global section, and are double-covered by K3 surfaces cf. [@Kim18].
 [@ABE22] and [@AT17] introduce stable pair compactifications for special classes of elliptic fibrations.
