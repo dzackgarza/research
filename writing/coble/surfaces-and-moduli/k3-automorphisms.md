@@ -1,4 +1,4 @@
-# K3 Automorphisms {#sec-k3-automorphisms}
+# K3 automorphisms {#sec-k3-automorphisms}
 
 ## Finite groups
 

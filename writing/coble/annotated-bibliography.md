@@ -1,45 +1,39 @@
 # Coble surfaces moduli: annotated bibliography {#sec-coble-annotated-bibliography}
 
-## How the cited mathematical inputs transfer {#sec-cited-input-comparison-mechanisms}
+## Integral comparisons and source hypotheses {#sec-cited-input-comparison-mechanisms}
 
-The comparisons below explain the precise mechanisms used by the cited inputs of research#736. A shared lattice name, the same number of vectors, or an abstractly isomorphic discriminant group is insufficient to transfer a theorem. The input includes the integral module and pairing, the embedded glue, the acting group and component, and the actual algebraic category. The general lattice mechanisms are also proved in @sec-lattice-comparison-hypotheses.
+The integral extension and orbit-transport results are proved in @sec-lattice-comparison-hypotheses.
 
 ### Integral glue, orbit transport, and exhaustive constructions
 
-Suppose $P\subset L\subset P^\#$ is an even overlattice. Its datum is the embedded isotropic subgroup $H=L/P\subset A_P$, and $q_L=H^\perp/H$ [@Nik80, Proposition 1.4.1]. An isometry of $P$ extends to $L$ if and only if its discriminant action preserves $H$: this follows because $L$ is exactly the inverse image of $H$ in $P^\#$. Thus an abstract discriminant-group isomorphism is not an extension theorem. Likewise, the quotient by a primitive isotropic vector is computed from the saturated integral orthogonal kernel; a rational kernel basis without its saturation need not give the quotient lattice.
+Suppose $P\subset L\subset P^\#$ is an even overlattice. Its datum is the embedded isotropic subgroup $H=L/P\subset A_P$, and $q_L=H^\perp/H$ [@Nik80, Proposition 1.4.1]. An isometry of $P$ extends to $L$ if and only if its discriminant action preserves $H$: this follows because $L$ is exactly the inverse image of $H$ in $P^\#$. Likewise, the quotient by a primitive isotropic vector is computed from the saturated integral orthogonal kernel; a rational kernel basis without its saturation need not give the quotient lattice.
 
 An integral module isomorphism $\phi:L\to L'$ with $b'(\phi x,\phi y)=c\,b(x,y)$ for a fixed $c\ne0$ transports primitive isotropic lines, planes, incidence and stabilizers. The acting subgroup transports to exactly $\phi\Gamma\phi^{-1}$; a separately defined discriminant kernel requires a further proof. This is @lem:orbit-transport-under-integral-identification. If the positive period component is fixed, that condition is part of the group throughout. An orbit computation is exhaustive only after a theorem identifies the integral orbits with the finite calculation being performed.
 
-The original concrete discrepancies have the following results and remaining comparison.
-
-| Cited input | Exact failure and replacement used in the book |
+| Cited input | Integral comparison |
 |:---|:---|
-| Dawes' Example 2.2 and the orbit method (research#662) | @prop:dawes-example-22 proves the stated equivalence in the specified $U\oplus A_3$ and stable positive group with the actual signs and integral data. @prop:dawes-orbit-decision distinguishes the definite-complement algorithm from the indefinite algorithm with its discriminant-surjectivity hypothesis; @cor:dawes-orbit-decision-two-elementary verifies that hypothesis for the Coble application. @prop:dawes-building-descent proves the subsequent finite-index building descent. A norm match alone is not the orbit certificate. |
-| Scattone versus AET (research#657) | @prop:eighteen-two-zero-vinberg-diagram proves the full $22$-root chamber for $(18,2,0)$. Its lattice, the degree-two $(19,1,1)$ lattice and the quartic lattice $L_4=\langle-4\rangle\oplus U\oplus E_8^2$ have different integral forms. Scattone §6.3 distinguishes the square-$-2$ group from all integral reflections and asserts a finite-volume six-root completion for the latter, while [@AEGS25, Remark 3.15, p. 598] calls $L_4$ nonreflective without naming the group in that sentence. @lem:quartic-stable-reflections proves the stable and full reflection subgroups differ. @qst:scattone-quartic-reflection-comparison retains the actual cusp-group/projective-action comparison and the integral root realization and completeness test. The rank comparison does not decide it. |
-| The asserted Enriques cusp bijection (research#684) | The old discriminant-form transport to a unimodular lattice is invalid: $A_{T_\En}\cong(\ZZ/2)^{10}$ whereas the comparison lattice has trivial discriminant. The actual result is @prop:fen-two-zero-cusps: the full Enriques quotient has two zero-dimensional cusps, represented by divisibility-one and divisibility-two primitive vectors, with quotients $U(2)\oplus E_8(2)$ and $U\oplus E_8(2)$ respectively. Its integral classification replaces the unsupported bijection; it is not inferred from equality of cusp counts. |
-| The two nodal Enriques embeddings (research#685) | @prop:nodal-embedding-forms gives $j_2=\tau j_1\sigma$, where $\sigma$ swaps the basis of $U(2)$ and $\tau$ swaps the basis of $U$; the displayed integral minor also proves primitivity. This proves equivalence of the two embeddings. @prop:nodal-two-elementary-arithmetic-model separately transports the full integral orthogonal group through the scaled dual; it does not turn the actual $\ZZ/4$ discriminant factor of $T_\Nod$ into a two-elementary group. |
-| The nine $D_{17}$-genus lattices (research#721) | @thm:d17-genus-explicit-gluings constructs every row, including the extra rank-one factors when the root part has rank $16$. For each embedded isotropic glue it computes the actual index, the discriminant quadratic form and the complete root part. The exhaustion is the nine-class genus classification of [@LO21, Appendix A, Theorem A.6(9) and Remark A.8]; the cusp interpretation uses the primitive-embedding results in that appendix. Listing nine root-system names without constructing their overlattices would not establish this result. |
-
-The nine-lattice construction supplies the quartic boundary discussion in the dissertation's *Enumerating Cusps*. Its relevance to any further compactification requires that theorem to use this particular genus; the existence of the construction does not create a dependency on it.
+| Dawes' Example 2.2 and the orbit method | @prop:dawes-example-22 proves the stated equivalence in the specified $U\oplus A_3$ and stable positive group with the actual signs and integral data. @prop:dawes-orbit-decision distinguishes the definite-complement algorithm from the indefinite algorithm with its discriminant-surjectivity hypothesis; @cor:dawes-orbit-decision-two-elementary verifies that hypothesis for the Coble application. @prop:dawes-building-descent proves the subsequent finite-index building descent. |
+| Scattone versus AET | @prop:eighteen-two-zero-vinberg-diagram proves the full $22$-root chamber for $(18,2,0)$. Its lattice, the degree-two $(19,1,1)$ lattice and the quartic lattice $L_4=\langle-4\rangle\oplus U\oplus E_8^2$ have different integral forms. Scattone §6.3 distinguishes the square-$-2$ group from all integral reflections and asserts a finite-volume six-root completion for the latter, while [@AEGS25, Remark 3.15, p. 598] calls $L_4$ nonreflective without naming the group in that sentence. @lem:quartic-stable-reflections proves the stable and full reflection subgroups differ. @qst:scattone-quartic-reflection-comparison retains the actual cusp-group/projective-action comparison and the integral root realization and completeness test. |
+| Enriques cusp classification | The discriminant group is $A_{T_\En}\cong(\ZZ/2)^{10}$. By @prop:fen-two-zero-cusps, the full Enriques quotient has two zero-dimensional cusps, represented by divisibility-one and divisibility-two primitive vectors, with quotients $U(2)\oplus E_8(2)$ and $U\oplus E_8(2)$ respectively. |
+| The two nodal Enriques embeddings | @prop:nodal-embedding-forms gives $j_2=\tau j_1\sigma$, where $\sigma$ swaps the basis of $U(2)$ and $\tau$ swaps the basis of $U$; the displayed integral minor also proves primitivity. This proves equivalence of the two embeddings. @prop:nodal-two-elementary-arithmetic-model separately transports the full integral orthogonal group through the scaled dual. The discriminant of $T_\Nod$ retains a $\ZZ/4$ factor. |
+| The nine $D_{17}$-genus lattices | @thm:d17-genus-explicit-gluings constructs every row, including the extra rank-one factors when the root part has rank $16$. For each embedded isotropic glue it computes the actual index, the discriminant quadratic form and the complete root part. The exhaustion is the nine-class genus classification of [@LO21, Appendix A, Theorem A.6(9) and Remark A.8]; the cusp interpretation uses the primitive-embedding results in that appendix. |
 
 ### Exactness, degree conventions, and categories of forms
 
-The foundational siblings of research#736 involve different mechanisms, all proved on their owning pages.
+* **Connecting maps.** For a short exact sequence of chain complexes in an abelian category, @thm:homology-les constructs the natural long exact homology sequence [@Wei94, Theorem 1.3.1]. In the module case a cycle in the quotient is lifted, its differential is lifted through the subcomplex, and the resulting homology class is independent of both choices: changing the first lift adds a differential from the subcomplex, and changing the representative adds a boundary. The proof uses the right-exact quotient row and left-exact cycle row.
 
-* **Connecting maps (research#828).** For a short exact sequence of chain complexes in an abelian category, @thm:homology-les constructs the natural long exact homology sequence [@Wei94, Theorem 1.3.1]. In the module case a cycle in the quotient is lifted, its differential is lifted through the subcomplex, and the resulting homology class is independent of both choices: changing the first lift adds a differential from the subcomplex, and changing the representative adds a boundary. The corrected proof uses the right-exact quotient row and left-exact cycle row. The former spurious initial or terminal zeroes cannot be used to assert extra exactness.
-
-* **A form of degree $n$ (research#829).** With $C[p]_i=C_{i+p}$ and differential $(-1)^p d$, a value module in homological degree $n$ is $W\langle n\rangle=W[-n]$, not $W[n]$ (@def:translation and @def:value-complex). A form is a chain map $\beta:C\otimes C\to W\langle n\rangle$ (@def:complex-form). Its only nonzero components have $p+q=n$, and the chain-map equation is
+* **A form of degree $n$.** With $C[p]_i=C_{i+p}$ and differential $(-1)^p d$, a value module in homological degree $n$ is $W\langle n\rangle=W[-n]$, not $W[n]$ (@def:translation and @def:value-complex). A form is a chain map $\beta:C\otimes C\to W\langle n\rangle$ (@def:complex-form). Its only nonzero components have $p+q=n$, and the chain-map equation is
   $$
   \beta_{p-1,q}(dx,y)+(-1)^p\beta_{p,q-1}(x,dy)=0
   \qquad(p+q=n+1).
   $$
-  Consequently boundaries pair trivially with cycles, so the form descends to $H_p(C)\otimes H_q(C)\to W$; @prop:form-on-homology proves this and the vanishing of a null-homotopic form. Degree conventions are part of the theorem, not a harmless relabelling.
+  Consequently boundaries pair trivially with cycles, so the form descends to $H_p(C)\otimes H_q(C)\to W$; @prop:form-on-homology proves this and the vanishing of a null-homotopic form.
 
-* **Cotriple resolutions (research#830).** An adjunction $F\dashv U$ produces an augmented simplicial object from $G=FU$, but does not by itself give an exact or projective resolution (@def:comonad-resolution). The augmentation is contractible after $U$ under the stated cotriple construction [@Wei94, Proposition 8.6.10], and the applicable relative projectivity and exactness hypotheses must be checked [@Wei94, Proposition 8.6.8]. For $F=(\ZZ/2)\otimes-$ and $U=\operatorname{Hom}(\ZZ/2,-)$ on abelian groups, $G(\ZZ)=0$, so the augmentation to $\ZZ$ is not exact. The relative bar resolution is split over the base ring; its terms need not be projective over the target ring [@Wei94, §8.6.12]. The free-on-sets example has the additional freeness required for an ordinary free resolution [@Wei94, §8.6.14].
+* **Cotriple resolutions.** An adjunction $F\dashv U$ produces an augmented simplicial object from $G=FU$, but does not by itself give an exact or projective resolution (@def:comonad-resolution). The augmentation is contractible after $U$ under the stated cotriple construction [@Wei94, Proposition 8.6.10], and the applicable relative projectivity and exactness hypotheses must be checked [@Wei94, Proposition 8.6.8]. For $F=(\ZZ/2)\otimes-$ and $U=\operatorname{Hom}(\ZZ/2,-)$ on abelian groups, $G(\ZZ)=0$, so the augmentation to $\ZZ$ is not exact. The relative bar resolution is split over the base ring; its terms need not be projective over the target ring [@Wei94, §8.6.12]. The free-on-sets example has the additional freeness required for an ordinary free resolution [@Wei94, §8.6.14].
 
-* **Stabilization (research#831).** If $\mcc$ has finite limits and $\mca$ is pointed with finite colimits, evaluation induces the stated equivalence between excisive functors $\mca\to\operatorname{Stab}(\mcc)$ and $\mca\to\mcc$ (@thm:stabilization-universal; [@Lur09, Proposition 10.12]). This is the universal property under its actual hypotheses. Spectra are formed from pointed spaces; the equivalence with the stabilization of spaces is supplied by the pointed-object construction [@Lur09, Definition 9.1 and Corollary 15.6]. No unrestricted universal property for arbitrary categories is used.
+* **Stabilization.** If $\mcc$ has finite limits and $\mca$ is pointed with finite colimits, evaluation induces the stated equivalence between excisive functors $\mca\to\operatorname{Stab}(\mcc)$ and $\mca\to\mcc$ (@thm:stabilization-universal; [@Lur09, Proposition 10.12]). Spectra are formed from pointed spaces; the equivalence with the stabilization of spaces is supplied by the pointed-object construction [@Lur09, Definition 9.1 and Corollary 15.6].
 
-* **Variable-value forms (research#832).** For $(f,u):(M,W,b)\to(N,V,c)$, @prop:bilmod-cokernels proves the cokernel is
+* **Variable-value forms.** For $(f,u):(M,W,b)\to(N,V,c)$, @prop:bilmod-cokernels proves the cokernel is
   $$
   \left(N/fM,\;V/J,\;\bar c\right),\qquad
   J=\operatorname{im}u+
@@ -47,7 +41,7 @@ The foundational siblings of research#736 involve different mechanisms, all prov
   $$
   Every morphism annihilating $(f,u)$ kills both mixed-pairing submodules, so it factors uniquely through this quotient; conversely the displayed quotient annihilates the morphism and its form is well defined. The category is not additive or abelian. The embedding, discriminant, twist and orthogonal-complement arguments therefore use their actual universal properties. In particular a twist retains the whole kernel of multiplication on the value module, rather than replacing it by the image of the displayed pairings.
 
-This page supplies the mechanism comparison requested by research#743, including all of research#736's foundational siblings and historical instances. Research#736 still owns the unresolved Scattone reconciliation through research#657; the other displayed inputs are proved or corrected at the cited statements. They do not assert the remaining Coble family or stable-boundary comparison: the actual affine realization, quotient divisor and contraction hypotheses are stated at @qst:ias-model-correspondence and @qst:coble-stable-pair, while the full root-transfer and geometric-lifting questions remain @prob:C2 and @prob:C4.
+The affine realization and stable-pair comparisons are @qst:ias-model-correspondence and @qst:coble-stable-pair. The general root-transfer and geometric-lifting problems are @prob:C2 and @prob:C4.
 
 ## AD18
 
@@ -516,9 +510,7 @@ The root of this tree is the identification of the normalized
 stable-pair compactification of numerically degree-two polarized
 Enriques surfaces in [@AEGS25, Theorem 5.9]. Its construction joins
 periods, integral-affine geometry, equivariant degenerations, and
-recognizable divisors. The branches below record those dependencies;
-the subsequent annotations give the hypotheses and the corresponding
-locations in this book.
+recognizable divisors.
 
 - **[Objects, markings, and period quotients](#sec-coble-literature-objects).**
   AEGS §2 uses the Enriques period and polarization framework of
@@ -764,10 +756,6 @@ its hypotheses. These distinctions enter
 
 ## Stable-pair foundations and related Alexeev constructions {#sec-coble-literature-foundations}
 
-The following works are related branches of the construction. Their
-scope records which additional input a proposed application would
-need.
-
 | Work | Mathematical content and relation to this project |
 |---|---|
 | Alexeev, *Boundedness and $K^2$ for log surfaces* [@Ale94] | Boundedness results for log surfaces; part of the foundation for algebraic stable-pair moduli. |
@@ -784,9 +772,7 @@ log Calabi--Yau pair with **reduced**, nonempty singular
 anticanonical boundary $D$ and an ample line bundle $L$; its stable
 pairs have boundary $D+\epsilon C$ with $C\in|L|$. A proposed Coble
 pair with fractional boundary $\tfrac12 C$ does not satisfy that
-stated hypothesis. Using this construction requires an explicit
-comparison of pair types, rather than changing the boundary
-coefficient in the theorem [@AAB24a, §1.1 and Theorem 8.13].
+stated hypothesis. An application therefore requires a comparison with that pair type [@AAB24a, §1.1 and Theorem 8.13].
 
 ## Application to the Coble comparisons {#sec-coble-literature-coble-comparisons}
 
@@ -816,8 +802,6 @@ to these comparisons in the following order.
    type and then compares their moduli strata. A lattice calculation
    contributes to this argument through a specified group, chamber,
    realization, or stratum comparison.
-
-The [source index](#sec-coble-annotated-bibliography) gives the page-level references.
 
 - [Coble geometry and moduli]{#sec-coble-bibliography-geometry} — [DK25](#dk25), [CD12](#cd12), [Gar24](#gar24), [CDL25](#cdl25), [DZ99](#dz99), [AD18](#ad18), [DK13](#dk13), [PS20](#ps20), [GH15](#gh15).
 - [Lattices, periods, and involutions]{#sec-coble-bibliography-lattices} — [Nik80](#nik80), [AN06](#an06), [AE25](#ae25), [AE22](#ae22), [Dol96](#dol96), [Gar24](#gar24), [PS20](#ps20), [GHS08](#ghs08).

@@ -24,18 +24,18 @@ The curve $B=(f=0)$ has an ordinary node at $p$ if and only if $a_{00}=0$ and $a
 ::: {.proof}
 The first condition says that $p\in B$.
 Invariance kills the linear part.
-The second condition says that the quadratic tangent cone (@def:closed-cone) is nondegenerate (@def:polarization).
+The second condition says that the quadratic tangent cone is nondegenerate.
 This is the analytic criterion for an ordinary plane node.
 :::
 
 ## Toric interpretation {#sec-coble-toric-model}
 
 Let $Q$ be the square polytope of $\mathcal O_Y(4,4)$.
-The quotient $W=Y/\tau$ is the toric surface defined by the same rational polygon but with cocharacter lattice $\bZ^2_{\mathrm{ev}} =\{(a,b)\in\bZ^2:a+b\in2\bZ\}$.
+The quotient $W=Y/\tau$ is the toric surface defined by the same rational polygon but with character lattice $\bZ^2_{\mathrm{ev}} =\{(a,b)\in\bZ^2:a+b\in2\bZ\}$.
 
 The invariant monomials are precisely the lattice points of $Q$ in this even sublattice.
 If $P$ is the pyramid over $Q$ with apex corresponding to $z^2$, the K3 hypersurface is defined in the toric threefold $V_P$.
-The quotient by the sign involution uses the lattice
+The quotient by the sign involution uses the character lattice
 
 \[
 \bZ^3_{\mathrm{ev}}
@@ -75,17 +75,17 @@ $$
 at the preimage of the node.
 The map $\bA^2_{u,v}\to\{xy-z^2=0\}$, $(u,v)\mapsto(u^2,v^2,uv)$, is surjective with fibres the orbits (@def:group-orbit) of $(u,v)\mapsto(-u,-v)$, so $\{xy-z^2=0\}\cong\bA^2_{u,v}/\{\pm1\}$.
 
-The involution $\iota_{\Co}$ does not act here as the deck transformation $\iota_{\mathrm{dP}} = (x,y,-z)$ of the double cover, whose fixed locus through the node is the pair of branches $\{uv = 0\}$ of the branch curve, but as $(x,y,z)\mapsto(-x,-y,-z)$, which preserves $\{xy = z^2\}$ because $(-x)(-y) = (-z)^2$.
-On $\bA^2_{u,v}$ this is $(u,v)\mapsto(iu,iv)$: the unique lift, since $z=uv$ must change sign while $x=u^2$ and $y=v^2$ are fixed, and $iu$ and $iv$ retain the correct squares.
+The involution $\iota_{\Co}$ acts by $(x,y,z)\mapsto(-x,-y,-z)$ on the node $\{xy=z^2\}$.
+Its two lifts to $\bA^2_{u,v}$ are $(u,v)\mapsto(iu,iv)$ and $(u,v)\mapsto(-iu,-iv)$. They differ by the kernel $\{\pm1\}$, and both send $(u^2,v^2,uv)$ to $(-u^2,-v^2,-uv)$.
 
-Composing the two quotients gives $\bA^2/\mu_4$ acting by $(u,v)\mapsto(\zeta u,\zeta v)$ for $\zeta^4=1$, which is the cyclic quotient singularity $\frac14(1,1)$ of @def:coxeter-vinberg-diagram's notation for quotient weights.
+Composing the two quotients gives $\bA^2/\mu_4$ acting by $(u,v)\mapsto(\zeta u,\zeta v)$ for $\zeta^4=1$, which is the cyclic quotient singularity $\frac14(1,1)$.
 So the quotient has a $\frac14(1,1)$ point at the image of the node, and that is the only singular point arising from the node because the action is free away from the origin of $\bA^2$.
 :::
 
 ## Equivariant smoothing {#sec-equivariant-smoothing}
 
-Vary the constant coefficient $a_{00}$ in a one-parameter family.
-For $a_{00}\ne0$, the branch curve avoids the fixed point $p$, the K3 cover is smooth near the corresponding fiber, and the involution $\iota_{\Co}$ has no point over $p$.
+Start with an invariant branch curve whose only singularity is an ordinary node at $p$ and which avoids the other three fixed points. Vary the coefficient $a_{00}$ in a one-parameter family near $0$.
+For $a_{00}\ne0$, the branch curve avoids the fixed point $p$, the K3 cover is smooth near the corresponding fiber, and the involution $\iota_{\Co}$ has no fixed point over $p$.
 If the branch curve avoids all four $\tau$-fixed points, then the same fixed-point calculation shows that $\iota_{\Co}$ is fixed-point free.
 Its quotient is an Enriques surface.
 
@@ -96,7 +96,7 @@ The invariant $(4,4)$ family obtained by varying $a_{00}$ gives an explicit equi
 ::: {.proof}
 
 By @prop:local-quarter the singular quotient is $\bA^2/\mu_4$ of type $\frac14(1,1)$ at the image of the node, and the smoothing is the family obtained by restoring the constant term killed there.
-For $a_{00}\ne0$ the branch curve misses the four $\tau$-fixed points, so the K3 cover is smooth over the corresponding fibre and the involution $\iota_{\Co}$ acts on it without fixed points; a fixed-point-free involution on a K3 surface is Enriques by definition, so the quotient is Enriques and the fibre is smooth.
+The nondegenerate quadratic part gives a smoothing of the node when $a_{00}\ne0$ is sufficiently small. Smoothness away from $p$ and avoidance of the other three fixed points are open conditions, so after shrinking the parameter neighbourhood the branch curve is smooth and avoids all four fixed points for every nonzero parameter. The K3 cover is then smooth and $\iota_{\Co}$ acts freely. Its quotient is Enriques by the K3-cover characterization of Enriques surfaces [@CD89].
 Varying $a_{00}$ through $0$ gives a one-parameter family whose general fibre is that quotient and whose special fibre is the singular one, which is a smoothing, and the involution acts on the whole family, which is the equivariance.
 :::
 
@@ -127,7 +127,7 @@ and let $\mathcal P_{\mathrm{dir}}\subset D^+$ be the periods of full integral m
 1. $\mathcal P_{\mathrm{dir}}\cap W_t=\varnothing$.
 2. $W_t\setminus Z_T$ is dense and open in $W_t$. Every $\Gamma$-orbit in it is the period of an actual object of $\mathcal K_2^{\mathrm{an}}$, and none of those objects is isomorphic, as a polarized Coble cover, to the underlying object of a one-node $(4,4)$ tuple.
 3. Consequently $F$ is not essentially surjective, and the direct one-node period map is not onto $(D^+\setminus Z_T)/\Gamma$. In particular, the forgetful comparison cannot be an equivalence with the whole wider smooth stack or use its whole smooth period open.
-4. The obstruction is special rather than generic. There is a nonempty Zariski-open subset $U$ of the relevant arithmetic period component such that every intrinsic smooth polarized object with period in $U$ is isomorphic to the underlying object of a one-node $(4,4)$ tuple. This pointwise assertion is compatible with (3) and asserts no equivalence of stacks or universal family over $U$.
+4. There is a nonempty Zariski-open subset $U$ of the relevant arithmetic period component such that every intrinsic smooth polarized object with period in $U$ is isomorphic to the underlying object of a one-node $(4,4)$ tuple. This is a pointwise assertion about isomorphism classes.
 :::
 
 ::: {.proof}
@@ -146,7 +146,7 @@ and let $\mathcal P_{\mathrm{dir}}\subset D^+$ be the periods of full integral m
   $$
   A=2H-\alpha=\widehat\pi^*(-K_{\widehat Y}),
   $$
-  where $\widehat\pi$ is finite and $\widehat Y$ is the degree-seven del Pezzo obtained by blowing up $\bP^1\times\bP^1$ at the node. Hence $A$ is genuinely ample, not merely numerically nef. If $x\in\mathcal P_{\mathrm{dir}}\cap W_t$, then $r$ is orthogonal to $x$ and is algebraic on the corresponding marked K3 surface. Riemann--Roch gives
+  where $\widehat\pi$ is finite and $\widehat Y$ is the degree-seven del Pezzo obtained by blowing up $\bP^1\times\bP^1$ at the node. Hence $A$ is ample. If $x\in\mathcal P_{\mathrm{dir}}\cap W_t$, then $r$ is orthogonal to $x$ and is algebraic on the corresponding marked K3 surface. Riemann--Roch gives
   $$
   h^0(r)+h^0(-r)=h^1(r)+\frac{r^2}{2}+2\ge1,
   $$
@@ -156,11 +156,11 @@ and let $\mathcal P_{\mathrm{dir}}\subset D^+$ be the periods of full integral m
 
   The common group is not a chamber-preserving subgroup. @prop:coble-cong-point-stabilizer(1) identifies $R_{\mathrm{gent}}$ with $\Gamma^{\mathrm{cong}}_{\Co,2}$; @thm:B25 then identifies $\Gamma$ with the restriction image of the ambient isometries preserving the four labels, so re-marking a direct tuple by such an isometry leaves its period in $\mathcal P_{\mathrm{dir}}$. This is precisely the $\Gamma$-invariance of $\mathcal P_{\mathrm{dir}}$, not an assertion that $W_t$ is $\Gamma$-invariant. If an object realized over $x\in W_t\setminus Z_T$ were isomorphic to $F(b)$, its period orbit would belong to $\mathcal P_{\mathrm{dir}}/\Gamma$. Choosing the representative of that same orbit over $x$ would then put $x$ in $\mathcal P_{\mathrm{dir}}\cap W_t$, contrary to <1>2. This proves (2), and (3) follows immediately.
 
-- **<1>4.** Retain general-point coverage. @prop:one-node-period-image(2) supplies a nonempty Zariski-open subset of the direct period component. Every direct period avoids $Z_T$ by the same effective-root argument used in @thm:coble-period-surjectivity. If an intrinsic smooth polarized object has period in that open subset, choose a direct tuple with the same period after the common-group identification. @thm:coble-degree-two-torelli applies to these two actual nef-degree-two covers and gives the stated isomorphism respecting the covers and numerical classes. This proves (4), without making a claim about isomorphism sheaves or a universal family.
+- **<1>4.** @prop:one-node-period-image(2) supplies a nonempty Zariski-open subset of the direct period component. Every direct period avoids $Z_T$ by the same effective-root argument used in @thm:coble-period-surjectivity. If an intrinsic smooth polarized object has period in that open subset, choose a direct tuple with the same period after the common-group identification. @thm:coble-degree-two-torelli applies to these two actual nef-degree-two covers and gives the stated isomorphism respecting the covers and numerical classes. This proves (4).
 :::
 
-::: {.remark #rmk:one-node-44-wider-coverage-scope title="Scope of the coverage obstruction"}
-@thm:one-node-44-wider-coverage-fails leaves the smaller classical locus and the essential fibres of @prob:projective-coverage open: it does not assert that $W_t$ meets $D_{\mathrm{cl}}$. It does not refute the arithmetic normalization map $D^+/\Gamma\to\Delta_2$, a direct comparison on its actual image, or the normalized arithmetic Heegner restriction theorem. Neither does it concern a KSBA boundary point or supply a cusp-245 degeneration, a regular modified Enriques action, conductor or discrepancy data, stable contractions, Type II/III realization, or a resolved/contracted comparison.
+::: {.remark #rmk:one-node-44-wider-coverage-scope title="Coverage of the classical locus"}
+Does $W_t$ meet $D_{\mathrm{cl}}$, and what are the essential fibres of the direct-presentation functor? These are the questions of @prob:projective-coverage.
 :::
 
 ## Computations {#sec-computational-record}

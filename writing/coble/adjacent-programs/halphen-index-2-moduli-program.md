@@ -102,7 +102,7 @@ $$
 \longrightarrow\mathcal H_{2,k}
 \longrightarrow\mathcal H_2
 $$
-and the quotient-and-contraction correspondence with terminal Coble families. Determine the extra choices, inertia, and geometric fibres of each map, including multiple eligible fibres, bisections, contractions, square-root data, and simultaneous resolutions. Establish the branch construction in families and its behavior under base change. For $k=8$, determine which objects yield each of the two coparities in @tbl-coble-lattices; do not identify the two loci by their common $I_8$ notation.
+and the quotient-and-contraction correspondence with terminal Coble families. Determine the extra choices, inertia, and geometric fibres of each map, including multiple eligible fibres, bisections, contractions, square-root data, and simultaneous resolutions. Establish the branch construction in families and its behavior under base change. For $k=8$, determine which objects yield each of the two coparities in @tbl-coble-lattices and compare the two loci.
 
 For each selected lattice-polarized component of $\mathcal K_{H,2,k}$, determine the open period domain, universal monodromy, arithmetic group, and exact Torelli statement, distinguishing the cover from its Halphen quotient. Compare the image and any normalization with the coarse space $M_{H,2,k}$ when it exists. Compare also the space of smooth bisection-marked pairs $(Y,\theta)$ of @prop:known-halphen-moduli(3) and the plane-pencil GIT space of item (4), whose retained data differ from those of $\mathcal H_{2,k}$.
 :::
@@ -114,7 +114,7 @@ Research: [research#874](https://github.com/dzackgarza/research/issues/874), [re
 
 After @qst:halphen-family-period-comparison fixes the moduli problem and its group, classify primitive isotropic lines, planes, and flags in its period lattice, with integral representatives, stabilizers, and all boundary incidences. For every line $I$, compute $I^\perp/I$ and the appropriate reflection chamber or semifan.
 
-Construct an effective relative pair divisor on the specified polarized or marked family, establish the hypotheses for recognizability on its K3 cover, and determine its descent to the Halphen model. Use the integral-affine, Symington-surgery, Kulikov, and dlt constructions of [@AE22, §§6--8] to compute stable limits and the regions of monodromy invariants with constant stable combinatorial type. Prove the claimed normalized KSBA/semitoroidal comparison, including compatibility at one-dimensional cusps, and compare it with the existing toric and plane-pencil compactifications. A cusp enumeration or the translation obstruction alone is not the compactification theorem.
+Construct an effective relative pair divisor on the specified polarized or marked family, establish the hypotheses for recognizability on its K3 cover, and determine its descent to the Halphen model. Use the integral-affine, Symington-surgery, Kulikov, and dlt constructions of [@AE22, §§6--8] to compute stable limits and the regions of monodromy invariants with constant stable combinatorial type. Prove the claimed normalized KSBA/semitoroidal comparison, including compatibility at one-dimensional cusps, and compare it with the existing toric and plane-pencil compactifications.
 :::
 
 ::: {#qst:halphen-multiple-fiber-divisor .question title="A divisor constructed from the multiple fiber"}

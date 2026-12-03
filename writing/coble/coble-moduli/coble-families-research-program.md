@@ -9,7 +9,7 @@ tags:
 notes: |-
   Provenance: `/home/dzack/gitclones/diss/100-corpus/100-data/dzg-research/research-statements/canonical/my_research_statement/ResearchStatement.md`, section "Future Work / Coble surfaces with $1\leq n\leq 10$ boundary components".
   Not in the dissertation.
-  The table of the lattices $M = (10+n,\, 12-n,\, \delta)$ and their orthogonal complements $N = M^\perp$ is **already recorded** in [the Coble lattice table](#sec-coble-lattice-table), sourced from Cossec-Dolgachev-Liedtke, *Enriques Surfaces I*, Table 5.1, p. 553. This note records only the research program built on it, which is not recorded elsewhere.
+  Lattice data: [the Coble lattice table](#sec-coble-lattice-table), from Cossec--Dolgachev--Liedtke, Enriques Surfaces I, Table 5.1, p. 553.
 ---
 
 # The research program for $F_{\Co,n}$, $2 \leq n \leq 10$ {#sec-coble-families-research-program}
@@ -53,15 +53,14 @@ In the notation of [@CDL25, §5.4], the ample lattice-polarized K3 functor $\mat
 
 Research: [research#675](https://github.com/dzackgarza/research/issues/675), [research#870](https://github.com/dzackgarza/research/issues/870).
 
-For every $n$, compare $\mcM_{\Co,n}^{\mathrm{bdry}}$ with the moduli problems retaining the K3 cover and involution, an ordering of the boundary components, an invariant-lattice marking, or a chosen polarization. Construct the forgetful morphisms on families and determine their inertia and geometric fibres. In particular, establish formation of the relative anti-bicanonical divisor and its double cover under base change, and identify the descent obstruction rather than replacing a surface family by a cover as part of its definition.
+For every $n$, compare $\mcM_{\Co,n}^{\mathrm{bdry}}$ with the moduli problems retaining the K3 cover and involution, an ordering of the boundary components, an invariant-lattice marking, or a chosen polarization. Construct the forgetful morphisms on families and determine their inertia and geometric fibres. In particular, establish formation of the relative anti-bicanonical divisor and its double cover under base change, and identify the descent obstruction for lifting a surface family to a cover family.
 
 For each resulting connected component, determine the open period locus, the universal integral or projective monodromy representation on the object on which it is defined, and its relation to the arithmetic group of @prop:coble-families-in-enriques-moduli. State separately any stack equivalence, rigidification, coarse-space identification, or normalization. At $n=8$, retain both coparities $(18,4,0)$ and $(18,4,1)$ and determine their geometric components. These comparisons are prerequisites for assigning cusp counts or a compactification to the surface-family problem.
 :::
 
 ## The row of Nikulin's triangle {#sec-coble-row}
 
-The programme's organizing observation is that the lattices of @tbl-coble-lattices are the $g = 0$ row of Nikulin's triangle.
-This section derives that row from the existence theorem for even $2$-elementary lattices, so that the objects are the row's and not a transcription, and records what the derivation corrects.
+The lattices of @tbl-coble-lattices form the $g=0$ row of Nikulin's triangle.
 
 ::: {.notation #not:the-triangle-and-its-edge title="The triangle and its edge" defines="Nikulin triangle; $(r, a, \delta)$; $(t_+, t_-)$"}
 
@@ -124,8 +123,6 @@ The two entries of [@CDL25, Table 5.1, p. 553] that @prop:coble-table-cdl-correc
 :::
 
 ## Boundary classification, polarizing divisors, and compactifications
-
-The programme seeks the Baily--Borel boundary and its incidence relations, recognizable polarizing divisors, and the semitoroidal description of the resulting stable-pair compactifications for all eleven lattice rows. The calculations below supply inputs and exclude particular constructions. The remaining theorem targets are @qst:coble-n-boundary-classification, @qst:coble-n-polarizing-divisor, and @qst:coble-n-semifan-identification, after @qst:coble-n-moduli-comparison.
 
 ### The Baily--Borel boundaries {#sec-coble-n-boundaries}
 
@@ -197,7 +194,7 @@ The ramification divisor $R=X^\sigma=\sum_{i=1}^n\bar C_i$ is a disjoint union o
 $$
 (K_X+\eps R)\cdot\bar C_i=-2\eps<0.
 $$
-Moreover, $\abs{mR}=\{mR\}$ for every positive integer $m$, so $R$ is not big. Thus the fixed divisor alone does not give the polarizing divisor required for the stable-pair construction. This conclusion does not decide uniqueness of its limits in Kulikov families, nor the existence of another recognizable polarizing divisor.
+Moreover, $\abs{mR}=\{mR\}$ for every positive integer $m$, so $R$ is not big. Thus the fixed divisor alone does not give the polarizing divisor required for the stable-pair construction.
 :::
 
 ::: {.proof}
@@ -209,7 +206,7 @@ $$
 Hence $a_i\geq m$ for every $i$. The effective divisor $D-mR$ is linearly trivial, so intersecting it with an ample divisor shows it is zero. Thus $h^0(X,\mathcal O_X(mR))=1$ for all $m>0$, proving that $R$ is not big. The KSBA ampleness condition is @def:ksba-compactification.
 :::
 
-::: {.remark #rmk:coble-g-zero-outside-ae22 title="Why the literature's identification does not cover these rows"}
+::: {.remark #rmk:coble-g-zero-outside-ae22 title="The genus hypothesis in the ramification-divisor construction"}
 The identification of the \KSBA compactification of a family of K3 surfaces with a non-symplectic involution with a semitoroidal one is recorded for the families on which the fixed locus has a component of genus at least $2$, by the ramification-divisor semifan [@AE22, Thm. 9.10, printed p. 56]; the rows of @tbl-coble-lattices have $g = 0$. The same restriction is recorded in @qst:coble-nonreflective-semifans, with the reading [@AE22, §4C, printed pp. 16--17] of the ramification divisor on the line $g = 0$: there the ramification divisor is "the union of the $n$ curves $E_{2i}$", a union of rational curves and not a positive-genus component, and the recognizability theorem recorded for the fixed curve is [@AEH24, Thm. 3.24, p. 12], stated for the fixed curve of genus at least two.
 :::
 
@@ -235,7 +232,7 @@ For a reflection chamber $C$ and a relevant/irrelevant-root partition satisfying
 $$
 C_{\mathrm{gen}}=\bigcup_{w\in W_{\mathrm{irr}}}wC
 $$
-and its translates coarsen the reflection chamber decomposition. If $W_{\mathrm{irr}}=\{1\}$, the two decompositions coincide. This construction does not identify the decomposition defined by stable limits for any of the Coble moduli problems.
+and its translates coarsen the reflection chamber decomposition. If $W_{\mathrm{irr}}=\{1\}$, the two decompositions coincide.
 :::
 
 ::: {.proof}
@@ -250,7 +247,7 @@ Research: [research#675](https://github.com/dzackgarza/research/issues/675).
 
 After the family and group comparisons, cusp classification, and polarizing-divisor construction above, identify the normalized KSBA closure for each row with a semitoroidal compactification of its specified period quotient. For each cusp and monodromy invariant $\lambda$, construct the polarized integral-affine sphere or quotient, its Kulikov or dlt model, and the stable pair. Determine the regions on which the combinatorial type is constant and verify compatibility at isotropic planes and under the arithmetic group.
 
-Compare this geometrically determined semifan with the Coxeter decomposition of the actual cusp lattice: determine its relevant roots and every refinement, coarsening, or equality. Treat non-reflective cases with their reflection semifans; @thm:coble-n-boundaries-verdict(4) supplies no obstruction to the existence of a different polarized compactification. The targets include all eleven rows, with the zero-dimensional endpoint interpreted separately, and remain the full compactification and boundary-classification questions of the original programme. See also @qst:semifan-poset-position and @qst:coble-nonreflective-semifans.
+Compare this geometrically determined semifan with the Coxeter decomposition of the actual cusp lattice: determine its relevant roots and every refinement, coarsening, or equality. Treat non-reflective cases with their reflection semifans; @thm:coble-n-boundaries-verdict(4) supplies no obstruction to the existence of a different polarized compactification. The compactification and boundary classification are required for all eleven rows, including the zero-dimensional endpoint. See also @qst:semifan-poset-position and @qst:coble-nonreflective-semifans.
 :::
 
 Related: [The Coble cusp correspondence and the morphism chain](#sec-cusp-correspondence-morphism-chain), [Moduli of index 2 Halphen and rational elliptic surfaces](#sec-halphen-index-2-moduli-program), [The nodal Enriques moduli program](#sec-nodal-enriques-moduli-program).

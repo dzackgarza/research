@@ -22,7 +22,7 @@ Writing $X$ as $z^2+f(x,y)=0$, one has three commuting involutions
 
 The first two are nonsymplectic and the product is symplectic.
 The quotient $Z=X/\iota_{\mathrm{En}}$ is generically Enriques, while $X/\iota_{\mathrm{Nik}}$ is a K3 surface with eight $A_1$ singularities.
-The ramification divisor used in the AEGS stable-pair problem is the ramification of the **del Pezzo involution**, not the fixed locus of the Enriques involution.
+The AEGS stable-pair divisor is the ramification of the del Pezzo involution [@AEGS25, §2.2].
 
 ## Lattice conventions of AEGS {#sec-aegs-lattices}
 
@@ -56,19 +56,17 @@ is unique up to $O(L_{K3})$.
 ::: {.proof}
 
 This is [@AEGS25, Lem. 2.4].
-
-Uniqueness up to $O(L_{K3})$ means that every embedding of $T_{\mathrm{En}}$ into $L_{K3}$ extending the chosen one differs by an isometry of $L_{K3}$, so no construction built from the chain can depend on a choice of primitive (@def:primitive-embedding) complement.
 :::
 
 ## AEGS arithmetic groups and period maps {#sec-aegs-groups}
 
-AEGS define
+For a chosen period component, the AEGS group is
 
 \[
 \Gamma_{\mathrm{En},2}
  =\im\left(
    \{g\in O(L_{K3}):gI_{\mathrm{En}}=I_{\mathrm{En}}g,
-                         \ g(H)=H\}
+                         \ g(H)=H,\ g(\bD(T_{\mathrm{En}}))=\bD(T_{\mathrm{En}})\}
    \too O(T_{\mathrm{En}})
   \right).
 \]
@@ -76,11 +74,8 @@ AEGS define
 They prove that this is the stabilizer of the Enriques period subdomain inside the del Pezzo arithmetic quotient.
 Consequently the period-domain inclusion gives a finite generically injective map $\mcf_{\mathrm{En},2} \too \mcf_{(2,2,0)}$.
 
-The group definition is geometric: it is taken from the common K3 lattice, the involution, and the polarization.
-This is the standard that any direct Coble group must meet.
-
 ::: {.proposition #prop:coble-and-unigonal-heegner-divisors title="The Coble divisor and the unigonal divisor"}
-Let $\Gamma^K_{\mathrm{En}}=O(T_{\mathrm{En}})$, so that $\mcf_{(10,10,0)}=\bD(T_{\mathrm{En}})/\Gamma^K_{\mathrm{En}}$.
+Let $\Gamma^K_{\mathrm{En}}=O^+(T_{\mathrm{En}})$, so that $\mcf_{(10,10,0)}=\bD(T_{\mathrm{En}})/\Gamma^K_{\mathrm{En}}$. Equivalently, one can quotient the two-component domain by $O(T_{\mathrm{En}})$; the component-preserving convention is explained in @prop:enriques-restriction-full-versus-positive.
 
 1. Up to $\Gamma^K_{\mathrm{En}}$ there is a unique $(-2)$-vector $\alpha\in T_{\mathrm{En}}$. The discriminant divisor $\Delta=\alpha^\perp\subset\bD(T_{\mathrm{En}})/\Gamma^K_{\mathrm{En}}$ parameterizes quotients of nodal K3 surfaces (@def:nodal-k3-surface) by an involution that fixes a node. These quotients are rational Coble surfaces (@def:coble-surface) with a $\frac{1}{4}(1,1)$ singularity.
 
@@ -95,24 +90,4 @@ Items 1 and 2 are [@AEGS25, §2.3]. Item 3 is [@AEGS25, §2.2].
 
 AEGS define stable pairs $(Z,\epsilon R_Z)$, where $R_Z$ is the divisorial ramification of the descended del Pezzo involution.
 Their main theorem identifies the normalization of the KSBA closure with a semitoroidal compactification described by five explicit semifans.
-The proof has the following indispensable stages.
-
-1. classify the Baily--Borel cusps;
-
-2. compute the reflective cusp lattices;
-
-3. prove a root-folding theorem with a converse;
-
-4. prove that chamber intersection gives a fundamental chamber;
-
-5. lift the cusp involutions through the discriminant gluing to the full period lattice;
-
-6. realize monodromy by integral-affine divisor models;
-
-7. extend the involution algebraically;
-
-8. take dlt quotients and the relative Proj;
-
-9. identify the generalized Coxeter semifans; and
-
-10. prove that the classifying map is finite and that no further coarsening occurs.
+The stable strata are determined by the generalized Coxeter semifans of the five cusp lattices [@AEGS25, Thm. 5.9]. The proof constructs integral-affine divisor models, extends their involutions, and takes dlt quotients; the resulting stable contractions determine the relevant walls.

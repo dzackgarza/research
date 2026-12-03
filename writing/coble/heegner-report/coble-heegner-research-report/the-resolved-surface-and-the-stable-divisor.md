@@ -22,17 +22,17 @@ After contracting the full $L$-null configuration, its descent is ample.
 
 ::: {.proof}
 
-Against the fixed curve: $\psi^*L=H$ and $\psi^*C=2E$, so $2\,L\cdot C=\psi^*L\cdot\psi^*C=H\cdot(2E)=2\,H\cdot E=0$, whence $L\cdot C=0$; and $H^2 = (\psi^*L)^2 = \deg\psi\cdot L^2 = 2\,L^2$ (pullback (@def:pullback-square) by a finite morphism of degree (@def:graded-object) (@def:numerical-polarization) $\deg\psi$ scales squares by $\deg\psi$, and here $H^2 = 4$), so $L^2 = H^2/\deg\psi = 2$, using that $\psi$ has degree $2$, being the quotient by the involution $\iota_{\Co}$.
+The projection formula gives
+\[
+2L^2=H^2=4,\qquad
+2L\cdot C=H\cdot2E=0.
+\]
+Thus $L^2=2$, while $L\cdot C=0$ excludes ampleness.
 
-Not ample: an ample class meets every curve positively, and $L\cdot C=0$ with $C$ a curve.
-
-Nef and big on a general one-node member: nef means $L\cdot D\geq0$ for every curve $D$, which holds because $L$ is pulled back from a polarization (@def:numerical-polarization) by the construction of $H=\pi^*\OO_Y(1,1)$ and $H^2=4>0$ makes it big.
-That $C$ is the only null curve is the content of the one-node computation and is where the hypothesis "general" is spent: the null curves of $L$ are the curves contracted by the linear system, and on the general member those are exactly the fibres over the node.
-
-Ampleness after contraction: a nef and big class whose null curves are all contracted is ample on the contraction, by the Nakai--Moishezon criterion applied to the pullback.
+The class $H$ is nef because it is pulled back from $\mathcal O_Y(1,1)$, and nefness descends through the finite surjection $\psi$. Hence $L$ is nef; its positive square makes it big. On a general one-node member, the morphism $\wX\to Y$ contracts only $E$, so the only $L$-null curve is $C$. The descent of $L$ to its contraction has positive square and positive degree on every curve, hence is ample by Nakai--Moishezon.
 :::
 
-The final sentence must be interpreted with care on intersections with other Heegner divisors: additional curves can become $L$-trivial.
+At intersections with other Heegner divisors, additional curves can become $L$-trivial.
 
 ## The anti-bicanonical curve {#sec-anti-bicanonical}
 
@@ -97,29 +97,22 @@ p_a(R_{\wV})=4.
 :::
 
 ::: {.proof}
-Pulling back $2L+K_{\wV}$ gives $2H-E=\wR$, and $R_{\wV}=\psi_*\wR$ is the divisor on $\wV$ whose pullback (@def:pullback-square) is that class.
+Riemann--Hurwitz gives $\psi^*K_{\wV}\sim-E$, so
+\[
+\psi^*(2L+K_{\wV})\sim2H-E\sim\wR=\psi^*R_{\wV}.
+\]
+Pullback on $\Pic(\wV)$ is injective: its kernel is killed by the degree-two norm, and the Picard group of the smooth rational surface $\wV$ is torsion free. Thus $R_{\wV}\sim2L+K_{\wV}$. The pushforward identity is $\psi_*\wR=2R_{\wV}$.
 
-For the self-intersection, $H=\pi^*\OO_Y(1,1)$ and $H\cdot E=0$ because $E$ is the exceptional curve of the minimal resolution (@def:minimal-resolution-of-surface-singularity) of the $A_1$ point, hence contracts to a point of $Y$, so $\pi_*E=0$ and $H\cdot E=\OO_Y(1,1)\cdot\pi_*E=0$.
-So
-$$
-\wR^2=(2H-E)^2=4H^2-4\,H\cdot E+E^2=4\cdot4-0+E^2 .
-$$
-And $E^2=-2$ because $E$ is the exceptional curve of a minimal resolution of a node, so the calculation is $\wR^2=16-0-2=14$.
-Then $R_{\wV}^2=\wR^2/\deg\psi=14/2=7$, because $\psi$ is $2$-to-$1$ and self-intersections of divisors pulled back along a finite map of degree (@def:graded-object) $d$ scale by $d$.
-
-For the remaining numbers: $C=\psi(E)$ has pullback $2E$, so $C^2=(2E)^2/2=4\cdot(-2)/2=-4$, consistent with $C=-2K_{\wV}$; and $R_{\wV}\cdot C=\wR\cdot\psi^*C/2=\wR\cdot2E/2=(2H-E)\cdot E=-E^2=2$.
-Adjunction on $C\cong\PP^1$ then gives $K_{\wV}\cdot C=-2-C^2=-2+4=2$, consistent with $C=-2K_{\wV}$; and since $C=-2K_{\wV}$ the canonical class against $R_{\wV}$ is
-$$
-K_{\wV}\cdot R_{\wV}=-\tfrac12\,C\cdot R_{\wV}=-\tfrac12\cdot2=-1 .
-$$
-Adjunction for $R_{\wV}$ gives
-$$
-2p_a(R_{\wV})-2=R_{\wV}^2+K_{\wV}\cdot R_{\wV}=7-1=6,
-\qquad\text{so } p_a(R_{\wV})=4.
-$$
-
-The divisor $R_{\wV}$ is not the anti-bicanonical curve $C$.
-It is the divisor relevant to the KSBA polarization (@def:numerical-polarization).
+Using $H^2=4$, $H\cdot E=0$, $E^2=-2$ and $C\sim-2K_{\wV}$ gives
+\[
+R_{\wV}^2=\frac{(2H-E)^2}{2}=7,\qquad
+R_{\wV}\cdot C=(2H-E)\cdot E=2,\qquad
+K_{\wV}\cdot R_{\wV}=-1.
+\]
+Adjunction then yields
+\[
+2p_a(R_{\wV})-2=R_{\wV}^2+K_{\wV}\cdot R_{\wV}=6.
+\]
 :::
 
 ::: {.corollary #cor:resolved-coble-canonical-not-torsion title="The canonical class of $\wV$ is not torsion"}

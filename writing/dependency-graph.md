@@ -4,14 +4,14 @@ unit: reference
 
 # Dependency graph {#sec-dependency-graph}
 
-Each numbered block is a node. An arrow from $a$ to $b$ means that the statement of $a$, or its proof, cites $b$. So the references are the whole record of what a block uses, and a result used without a reference is missing from this graph.
+Each numbered block is a node. An arrow from $a$ to $b$ means that the statement of $a$, or its proof, cites $b$.
 
 An arrow is one of two kinds.
 
 - A **uses** arrow, drawn solid, joins two blocks of the logical development: theorems, propositions, lemmas, corollaries, observations, claims, conjectures, definitions, constructions, notations, conventions and assumptions. The statement or proof of $a$ takes $b$ as a premise.
 - A **mentions** arrow, drawn dashed, has an example, remark, note, warning, exercise, problem or question at one end. These blocks illustrate or point, or they ask for work that the text does not do. None of them is a premise, so the arrow records a reference and not a dependency.
 
-Each block kind belongs to one side, for the following reason.
+
 
 | Kind | Side | Reason |
 |---|---|---|
@@ -27,19 +27,13 @@ Each block kind belongs to one side, for the following reason.
 | exercise, problem | commentary | it asks for work that the text does not do, so it cannot be a premise |
 | question | commentary | it asks whether something holds; it states no fact |
 
-The dependency checker stops with an error on a block kind that is not in this table.
+
 
 A result of another work is also a node, drawn grey and named by the work's bibliography key and the result: a block that cites `[@AEGS25, Lem. 3.9]` has an arrow to the node "AEGS25 Lem. 3.9". "Theorem 2" and "Thm. 2" name one node. A result taken from a paper is a premise, so the arrow from a block of the logical development is a uses arrow; from a commentary block it is a mentions arrow. Such a result cites nothing in the book, so each chain of uses stops at a definition, at a block with no citations, or at the literature.
 
 A citation of a whole work, as `[@Vin75]`, or of a chapter, a section or a page of one, names no result. It says where something comes from, or it summarizes the work, so it makes no arrow. In a proof it is an **unlocated citation** on the findings list: if the proof rests on one result of the work, the citation names that result, and if it only says where the argument comes from, the attribution goes in the statement or the text around the block.
 
 Only uses arrows can make a definition or a proof circular. So the check for circular definitions and proofs reads the uses arrows only, and a remark and the theorem it discusses can cite each other.
-
-A book editor can run `just book-catalogue --book-tasks` to find passages that need review. An **uncited use** flags a term listed in a declaration's `defines` attribute when its paragraph has no citation to a defining block. Read the passage to identify the intended sense. Cite the definition there, or mark a different sense with a span such as `[right adjoints]{.other-sense}`. A citation in the statement does not identify the premise of a later proof step.
-
-Review the mathematics in each chapter as well. A formula can use a result without repeating any of its terminology. Give each separately used definition or result a label and state its hypotheses. Cite it at the step that uses it. For example, @lem:coble-canonical-boundary-degree uses both additivity and invariance under linear equivalence to compute the canonical degree. Its proof cites both intersection lemmas at the equality they justify.
-
-Run `just book-catalogue` to export the declarations in prerequisite order. Add a block ID to export that declaration with its prerequisites and their source passages.
 
 Choose a block to see what it rests on, what rests on it, or both, to a chosen depth. Click a node to move to it; the link under the graph opens the block in its chapter. The render builds the graph from the chapter sources. The same graph is in [GraphML](dependency-graph/dependency-graph.graphml), [DOT](dependency-graph/dependency-graph.dot) and [node-link JSON](dependency-graph/dependency-graph.json).
 
