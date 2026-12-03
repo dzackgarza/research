@@ -5,21 +5,21 @@
 ::: {.remark #rmk:researchstatement-4}
 For $S$ a Coble surface of *K3 type*, one can write $\abs{-2K_S}=\{C\}$ where $C = C_1 + \cdots + C_n$, with each $C_i$ an irreducible curve on $S$. The $C_i$ are referred to as *boundary components*, and it is known that $1\leq n \leq 10$. The moduli spaces $F_{\Co, n}$ for $n\geq 2$ have not yet appeared in the literature, but are amenable to a similar study as the $n=1$ case. Let $\Sigma$ be a general *Coble set* of points in ${\PP^2}$, so that the blowup $S$ of ${\PP^2}$ along the points of $\Sigma$ is a Coble surface double covered by a K3 surface $X$ branched along $C$. Following a similar construction as that described in @rmk:divisors-for-coble-compactification yields a collection of primitively embedded sublattices $L_1,\cdots, L_{10}$ in $\Pic(X)$. These are 2-elementary lattices with invariants $(r=10+n, a=12-n,\delta)$, described in [@CDL25, Table 5.1, p. 553] and reproduced in @fig:coble-boundary-components-table.
 
-| $n$ | $\abs{\Sigma}$ | $K_{\mathrm{V}}^{2}$ | $M = (r, a, \delta)$ | 2-elementary lattice $M$ | $N=M^{\perp}$ |
+| $n$ | $\abs{\Sigma}$ | $K_{\mathrm{V}}^{2}$ | $(r, a, \delta)$ | $S$ | $T=S^{\perp}$ |
 |---:|---:|---:|:---:|:---|:---|
-| 1 | 10 | -1 | $(11,11,1)$ | $\left\langle{-2}\right\rangle \oplus \mathrm{II}_{1,9}(2)$ | $\mathrm{I}_{2,9}(2)$ |
-| 2 | 11 | -2 | $(12,10,1)$ | $\left\langle{-2}\right\rangle^{\oplus 2} \oplus \mathrm{II}_{1,1} \oplus \mathrm{E}_{8}(2)$ | $\mathrm{I}_{2,8}(2)$ |
-| 3 | 12 | -3 | $(13,9,1)$ | $\left\langle{-2}\right\rangle^{\oplus 7} \oplus \mathrm{II}_{1,1} \oplus \mathrm{D}_{4}$ | $\mathrm{I}_{2,7}(2)$ |
-| 4 | 13 | -4 | $(14,8,1)$ | $\left\langle{-2}\right\rangle^{\oplus 5} \oplus \mathrm{II}_{1,1}(2) \oplus \mathrm{E}_{7}$ | $\mathrm{I}_{2,6}(2)$ |
-| 5 | 14 | -5 | $(15,7,1)$ | $\left\langle{-2}\right\rangle^{\oplus 5} \oplus \mathrm{II}_{1,1}(2) \oplus \mathrm{E}_{8}$ | $\mathrm{I}_{2,5}(2)$ |
-| 6 | 15 | -6 | $(16,6,1)$ | $\left\langle{-2}\right\rangle^{\oplus 6} \oplus \mathrm{II}_{1,9}$ | $\mathrm{I}_{2,4}(2)$ |
-| 7 | 16 | -7 | $(17,5,1)$ | $\left\langle{-2}\right\rangle \oplus \mathrm{II}_{1,1}(2) \oplus \mathrm{E}_{7}^{\oplus 2}$ | $\mathrm{I}_{2,3}(2)$ |
+| 1 | 10 | -1 | $(11,11,1)$ | $\mathrm{A}_{1} \oplus \mathrm{II}_{1,9}(2)$ | $\mathrm{I}_{2,9}(2)$ |
+| 2 | 11 | -2 | $(12,10,1)$ | $\mathrm{A}_{1}^{\oplus 2} \oplus \mathrm{II}_{1,1} \oplus \mathrm{E}_{8}(2)$ | $\mathrm{I}_{2,8}(2)$ |
+| 3 | 12 | -3 | $(13,9,1)$ | $\mathrm{A}_{1}^{\oplus 7} \oplus \mathrm{II}_{1,1} \oplus \mathrm{D}_{4}$ | $\mathrm{I}_{2,7}(2)$ |
+| 4 | 13 | -4 | $(14,8,1)$ | $\mathrm{A}_{1}^{\oplus 5} \oplus \mathrm{II}_{1,1}(2) \oplus \mathrm{E}_{7}$ | $\mathrm{I}_{2,6}(2)$ |
+| 5 | 14 | -5 | $(15,7,1)$ | $\mathrm{A}_{1}^{\oplus 5} \oplus \mathrm{II}_{1,1}(2) \oplus \mathrm{E}_{8}$ | $\mathrm{I}_{2,5}(2)$ |
+| 6 | 15 | -6 | $(16,6,1)$ | $\mathrm{A}_{1}^{\oplus 6} \oplus \mathrm{II}_{1,9}$ | $\mathrm{I}_{2,4}(2)$ |
+| 7 | 16 | -7 | $(17,5,1)$ | $\mathrm{A}_{1} \oplus \mathrm{II}_{1,1}(2) \oplus \mathrm{E}_{7}^{\oplus 2}$ | $\mathrm{I}_{2,3}(2)$ |
 | 8 | 17 | -8 | $(18,4,0)$ | $\mathrm{II}_{1,1}(2) \oplus \mathrm{D}_{8} \oplus \mathrm{E}_{8}$ | $\mathrm{II}_{1,1}(2)^{\oplus 2}$ |
-| 8 | 17 | -8 | $(18,4,1)$ | $\left\langle{-2}\right\rangle \oplus \mathrm{II}_{1,1}(2) \oplus \mathrm{E}_{7} \oplus \mathrm{E}_{8}$ | $\mathrm{I}_{2,2}(2)$ |
-| 9 | 18 | -9 | $(19,3,1)$ | $\left\langle{-2}\right\rangle \oplus \mathrm{II}_{1,1}(2) \oplus \mathrm{E}_{8}^{\oplus 2}$ | $\mathrm{I}_{2,1}(2)$ |
-| 10 | 19 | -10 | $(20,2,1)$ | $\left\langle{-2}\right\rangle^{\oplus 2} \oplus \mathrm{II}_{1,17}$ | $\langle 2\rangle^{\oplus 2}$ |
+| 8 | 17 | -8 | $(18,4,1)$ | $\mathrm{A}_{1} \oplus \mathrm{II}_{1,1}(2) \oplus \mathrm{E}_{7} \oplus \mathrm{E}_{8}$ | $\mathrm{I}_{2,2}(2)$ |
+| 9 | 18 | -9 | $(19,3,1)$ | $\mathrm{A}_{1} \oplus \mathrm{II}_{1,1}(2) \oplus \mathrm{E}_{8}^{\oplus 2}$ | $\mathrm{I}_{2,1}(2)$ |
+| 10 | 19 | -10 | $(20,2,1)$ | $\mathrm{A}_{1}^{\oplus 2} \oplus \mathrm{II}_{1,17}$ | $\langle 2\rangle^{\oplus 2}$ |
 
-: 10 irreducible families of K3 surfaces corresponding to Coble surfaces with $1\leq n\leq 10$ boundary components. {#fig:coble-boundary-components-table}
+: 10 irreducible families of K3 surfaces corresponding to Coble surfaces with $1\leq n\leq 10$ boundary components. Here $S$ is the algebraic lattice and $T$ is the transcendental lattice. {#fig:coble-boundary-components-table}
 :::
 
 ::: {.remark #rmk:researchstatement-5}
