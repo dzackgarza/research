@@ -56,20 +56,20 @@ Such surfaces have received a great deal of attention in recent years, c.f.
 
 By [@CDL25, §5.6], the moduli space $F_{\Nod}$ can be constructed using the period domain $F_S$ of lattice-polarized K3 surfaces where
 $$
-S_{\Nod} = \left\langle{-4}\right\rangle \oplus U \oplus E_8(2)
+S_{\Nod} = \mathrm{I}_{0,1}(4) \oplus U \oplus E_8(2)
 $$
 is the generic Picard lattice of the K3 cover \( X \) of \( Y \) and
 $$
-T_{\Nod} \definedas S^{\perp} \cong \left\langle{4}\right\rangle \oplus U \oplus E_8(2)
+T_{\Nod} \definedas S^{\perp} \cong \mathrm{I}_{1,0}(4) \oplus U \oplus E_8(2)
 $$
 is its transcendental lattice.
 It is known that $F_{\En, \Nod}$ forms an irreducible hypersurface in $F_{\En}$, and that a generic Enriques surface is unnodal.
 Similar to the case of Coble surfaces, \( F_{\Nod} \) can also be realized as a divisor \( \mch_{-4}/{\Orth}(T_{\En}) \), yielding an 9-dimensional irreducible quasiprojective variety.
 By [@CDL25, Def. 5.6.3], there is a primitive embedding of lattices
 \[
-\begin{aligned} S_{\En} \definedas E_{10}(2) \definedas U(2) \oplus E_8(2) &\to S_{\Nod} \definedas\left\langle{-4}\right\rangle \oplus U \oplus E_8(2) \\ ((e_1, f_1), x) &\mapsto (f_2, 2e_2 + f_2 + h , x)  \end{aligned}
+\begin{aligned} S_{\En} \definedas E_{10}(2) \definedas U(2) \oplus E_8(2) &\to S_{\Nod} \definedas\mathrm{I}_{0,1}(4) \oplus U \oplus E_8(2) \\ ((e_1, f_1), x) &\mapsto (f_2, 2e_2 + f_2 + h , x)  \end{aligned}
 \]
-(where \( h \) is a generator of \( \left\langle{-4}\right\rangle \)) which exhibits \( F_{\Nod}\hookrightarrow F_{\En} \) as a divisor in the moduli space of unpolarized Enriques surfaces.
+(where \( h \) is a generator of \( \mathrm{I}_{0,1}(4) \)) which exhibits \( F_{\Nod}\hookrightarrow F_{\En} \) as a divisor in the moduli space of unpolarized Enriques surfaces.
 
 This yields a similar setup to \( \fco \), and I conjecture that the Baily-Borel compactification can be studied using similar techniques.
 In particular, I conjecture that orbits under \( {\Orth}(T_{\Nod}) \) of isotropic vectors and planes can be classified, yielding a boundary incidence diagram, and that the above lattice embedding will allow leveraging [@AEGS25] to construct the KSBA compactification.
