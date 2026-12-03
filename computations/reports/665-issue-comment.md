@@ -47,9 +47,11 @@ one-node loci at the four $\tau$-fixed points $p_i$:
    $\widetilde W_T$ is the Proj of the pulled-back Rees algebra. Then $\sigma_{T*}\OO=\OO_{W_T}$:
    on each piece the centre is the pullback of $p_i\in Y$, so $\widetilde W$ restricts to
    $(\Bl_{p_i}Y)\times V^\circ_i$ and $\sigma$ to $\beta\times\id$ with $\beta$ proper
-   birational onto the normal surface $Y$; $\beta_*\OO=\OO_Y$ by Zariski and $R^1\beta_*\OO=0$
-   on the rational fibres, so cohomology and base change gives
-   $\beta_{T'*}\OO=\OO_{T'}$ for every $T'\to Y$. Next,
+   birational onto the normal surface $Y$, so $\beta_*\OO=\OO_Y$ by Zariski. $\beta$ is not
+   flat, and no flatness of it is used: the flat morphism in the cartesian square is the
+   projection $\pi:Y\times T\to Y$, and with $\beta$ proper, hence quasi-compact and
+   quasi-separated, flat base change (Stacks 02KH) along $\pi$ gives
+   $\pi^*\beta_*\OO=\beta_{T*}\OO=\OO_{Y\times T}$. Next,
    $0\to\OO\to\OO(\mathcal E_T)\to\OO_{\mathcal E_T}(\mathcal E_T)\to0$ with
    $\OO_{\mathcal E_T}(\mathcal E_T)=\OO_{\PP^1}(-1)$ on the relative $\PP^1$, whose direct
    image and first direct image vanish fibrewise, gives $\sigma_{T*}\OO(\mathcal E_T)=\OO_{W_T}$.
@@ -59,8 +61,9 @@ one-node loci at the four $\tau$-fixed points $p_i$:
    $\OO(-\widetilde{\mathcal B})=\sigma^*L^{-2}(2\mathcal E)$ and agree off the codimension-two
    $\Sigma$ — so the projection formula gives $g_{T*}\OO=\OO_{W_T}\oplus L_T^{-1}$. The
    multiplication is compared as a section of $L_T^2$ agreeing with $f^{\mathrm{univ}}$ on
-   $U_T=W_T\setminus\Sigma_T$; the agreement propagates because $U_T=D(x)\cup D(y)$ and $x,y$
-   are nonzerodivisors (regular sequence), so each $A\to A_x$ is injective. Hence the
+   $U_T=W_T\setminus\Sigma_T$; the agreement propagates because, locally around $\Sigma_T$ on a
+   chart with coordinates $x,y$ at $p_i$, the complement is $D(x)\cup D(y)$ and $x,y$ are
+   nonzerodivisors (regular sequence), so each $A\to A_x$ is injective. Hence the
    pulled-back relative spectrum is the Stein factorisation of $g_T$ over an arbitrary $T$,
    with no flatness, reducedness or normality assumed and no reflexive-sheaf comparison over
    $T$. The pullback $R_T$ is the constructed divisor, not asserted reduced as an absolute

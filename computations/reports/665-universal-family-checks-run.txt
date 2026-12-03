@@ -1,9 +1,9 @@
 research#665 -- verification record for thm:presented-universal-family
 
-Revision checked: the commit that replaces the false degree-zero chart by the fixed-corner
-blow-up with cohomology and base change, corrects the sign of the odd bundles to
-O(-Btilde) = sigma^*L^{-2}(2E), replaces the general section criterion by the regular-
-sequence argument, and scopes the pullback R_T.
+Revision checked: the commit that replaces the invalid cohomology-and-base-change
+invocation in (5.2) by flat base change along the projection pi: Y x T -> Y (Stacks
+02KH), records that beta is not flat, and makes the D(x), D(y) cover explicitly local
+around Sigma_T.
 Work unit: research-665-presented-universal-family, native run dfdf1a10, paused and
 blocked at audit-contribution (owner): no independent non-author reviewer is available
 to this agent.
@@ -66,9 +66,9 @@ Summary: 45 findings, all pre-existing at the base; none on a touched page.
 =====================================================================
 $ cd writing/.book && DOCS_LINT=1 uvx --from quarto-cli quarto render \
     coble/heegner-report/coble-heegner-research-report/direct-coble-geometry.md \
-    --to html --output-dir .tmp/lintG
+    --to html --output-dir .tmp/lintH
 ---------------------------------------------------------------------
-Output created: ../../../.tmp/lintG/coble/heegner-report/coble-heegner-research-report/direct-coble-geometry.html
+Output created: ../../../.tmp/lintH/coble/heegner-report/coble-heegner-research-report/direct-coble-geometry.html
 ---------------------------------------------------------------------
 Exit status 0; no Pandoc diagnostic.
 
