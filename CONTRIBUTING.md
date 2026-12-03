@@ -1544,6 +1544,21 @@ the first `[tikzcd-figure-error]` line of the render log.
   the bibliography pages, such as
   `writing/category-theory/framework/Mathematical-Sources.md`.
 
+### Research statement audience (`PR-18`)
+
+Write for a hiring committee of mathematicians meeting the author's work for
+the first time. Introduce each result or question through the mathematics.
+For example, “For each family, I want to determine the image of its period
+map” gives the reader a research aim. Calling it “the family comparison
+question” assumes the reader knows the author's name for a problem in the
+online book.
+
+Link to a specific argument where a specialist might want the proof. A link
+on “stabilizer calculation” after the degree of a map lets the reader pursue
+that calculation. Read the paragraph with every link left unopened. A
+committee member should still be able to say what the author proved or
+proposes and why it matters.
+
 ### Disclaiming
 
 Disclaiming is the habit of interrupting an exposition to rebut a claim
