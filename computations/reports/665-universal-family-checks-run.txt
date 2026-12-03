@@ -1,9 +1,8 @@
 research#665 -- verification record for thm:presented-universal-family
 
-Revision checked: the commit that fixes the eigensheaf square root sign and the H^1
-computation, separates the reduced ramification divisor from the branch preimage,
-defines the two polarizations before using them, and describes Sigma as a relative
-regular immersion rather than as the zero locus of s(p_i).
+Revision checked: the follow-up that removes the last general contraction-pullback
+assertion from the proof of item 4, so that h = c^*h_X is the displayed identity
+q o c = g and nothing else.
 Work unit: research-665-presented-universal-family, native run dfdf1a10, paused and
 blocked at audit-contribution (owner): no independent non-author reviewer is available
 to this agent.
@@ -66,9 +65,9 @@ Summary: 45 findings, all pre-existing at the base; none on a touched page.
 =====================================================================
 $ cd writing/.book && DOCS_LINT=1 uvx --from quarto-cli quarto render \
     coble/heegner-report/coble-heegner-research-report/direct-coble-geometry.md \
-    --to html --output-dir .tmp/lintD
+    --to html --output-dir .tmp/lintE
 ---------------------------------------------------------------------
-Output created: ../../../.tmp/lintD/coble/heegner-report/coble-heegner-research-report/direct-coble-geometry.html
+Output created: ../../../.tmp/lintE/coble/heegner-report/coble-heegner-research-report/direct-coble-geometry.html
 ---------------------------------------------------------------------
 Exit status 0; no Pandoc diagnostic.
 
