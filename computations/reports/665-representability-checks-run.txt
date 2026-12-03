@@ -1,13 +1,23 @@
 research#665 -- verification record for thm:presented-family-representability
 
-Revision checked: the commit that records faithfulness on fibre categories over an arbitrary
-base and positive representability of the presented morphism and of the descended total
-families, with the fibre product displayed correctly and its group cited to the relative-Isom
-exact sequence.
+Revision checked: the commit that repairs the five defects of the review of
+158aef6dab6021546aac3add716948d75050daa9 -- the false self-product inertia deleted, the
+algebraicity of the presented quotient proved by its groupoid presentation instead of invoked
+from a moduli assertion, the descended total families stated at the algebraic-space level,
+faithfulness carried by the finite locally free rank-two cover, and the all-isomorphisms target
+separated from the covering-arrow stack.
 Work unit: research-665-presented-family-representability, native run 2533d663.
 Git author configured for this worktree before the commit:
   user.name  = OpenmathOS <deepseek/deepseek-v4.1-flash>
   user.email = noreply@openmathmodel.org
+
+=====================================================================
+Bibliographies, and why this is stated
+---------------------------------------------------------------------
+writing/.assets/references.bib is not tracked. Both runs below used the shared bibliography,
+copied from ~/.pandoc/bib/references.bib into this worktree. The repository root checkout carries
+a stale copy of that file (2 929 619 bytes against 3 237 955); against it docs_check reports 101
+findings, which is the bibliography difference and not this change.
 
 =====================================================================
 $ python3 scripts/docs_check.py --source    (exits 1 on the pre-existing findings)
@@ -59,25 +69,27 @@ docs-check FAILED:
   - open-questions.md:105: @qst:higher-dimensional-period-compactifications names no block in the book — the reference renders as nothing
   - open-questions.md:106: @qst:ksba-k-stability-comparison names no block in the book — the reference renders as nothing
 ---------------------------------------------------------------------
-Summary: 45 findings, the same 45 as at the base and none caused by this change; nothing is
-reported on direct-coble-geometry.md. One of them, proof-strategies-and-research-programs.md:153
-(@prop:one-node-saturation), is on a page this commit also edits, at a line the diff does not
-touch and which is byte-identical at the base 62241015fc.
+Summary: 45 findings, and the finding set is identical to the one at the base 158aef6dab -- diffed
+by sorting both outputs, not merely counted. No finding is on a line this commit touches: the
+edited lines are direct-coble-geometry.md 280, 299--333 and 350, the report status row 80,
+proof-strategies-and-research-programs.md 142 and open-questions.md 53, whereas every finding in
+those files sits at proof-strategies-and-research-programs.md 153 and 224 and at
+open-questions.md 104--106 and 134--147, all pre-existing and untouched.
 
 =====================================================================
 $ cd writing/.book && DOCS_LINT=1 uvx --from quarto-cli quarto render \
     coble/heegner-report/coble-heegner-research-report/direct-coble-geometry.md \
-    --to html --output-dir .tmp/lintL
+    --to html --output-dir .tmp/lintM
 ---------------------------------------------------------------------
-Output created: ../../../.tmp/lintL/coble/heegner-report/coble-heegner-research-report/direct-coble-geometry.html
+Output created: ../../../.tmp/lintM/coble/heegner-report/coble-heegner-research-report/direct-coble-geometry.html
 ---------------------------------------------------------------------
 Exit status 0; no Pandoc diagnostic.
 
 =====================================================================
 Structural checks on the page
 ---------------------------------------------------------------------
-fence depth: 0
+block delimiters: 50, all matched (fence depth 0)
 duplicate block ids: none
 blocks in page: 14
-page length: 423 lines (wc -l; splitlines() and readlines() agree)
+page length: 427 lines (wc -l)
 =====================================================================
