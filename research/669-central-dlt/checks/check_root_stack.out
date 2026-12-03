@@ -1,0 +1,8 @@
+one root:  t*h = a**r*(2*Y**2*x**3 + a**r)
+  exponent on the rooted central component: r; on the other: 1
+odd root r=3: deck(a,b)=(-b,-a), Co(a,b)=(b,a); both commute and square to 1
+even root: commutation gives lambda^2=1 with lambda^r=-1, impossible
+both roots, q_A: F=b^r-a^r-2*x^3*Y^2; Jacobian vanishes at the origin
+(s0) = 2*Ap + 2*Bp + 3*e ; literal central branch = 4*Ap + 4*Bp + 6*e
+fixed-root coarse algebra: O_P1 (+) O_P1(-1)w, w^2=0, chi=1
+ALL EXACT CHART CHECKS PASSED
