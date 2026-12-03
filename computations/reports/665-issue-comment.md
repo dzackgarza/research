@@ -20,7 +20,7 @@ Over $V^\circ$, the cone over the one-node locus of `lem:direct-presented-quotie
 
 ### Checks
 
-`docs_check --source`: the same 45 pre-existing findings as at the base, none on a touched page, none of the new references flagged. One-page render through the isolated `docs-lint` path (`--output-dir .tmp/lint8`) printed `Output created` with no Pandoc error.
+`docs_check --source`: the same 45 pre-existing findings as at the base, none on a touched page, none of the new references flagged. One-page render through the isolated `docs-lint` path (`--output-dir .tmp/lint8`) printed `Output created` with no Pandoc error. Both transcripts, re-run against the published revision, are recorded in `computations/reports/665-universal-family-checks-run.txt`.
 
 ### Independent review
 
