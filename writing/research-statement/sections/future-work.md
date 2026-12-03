@@ -39,7 +39,7 @@ Finally, by [@CDL25, Prop. 5.4.6], for each lattice of rank \( 10+n \) in @fig:c
 Thus the data of integral affine structures, and hence dlt and stable models, can be understood by studying restrictions of the K3 boundary data described in [@AE22].
 
 ```{=latex}
-\todoinline{\autocite[Prop. 5.4.6]{CDL25} gives the lattice comparison. Open for each component: \href{https://dzackgarza.github.io/research/coble/coble-moduli/coble-families-research-program.html\#qst:coble-n-moduli-comparison}{the period map, its image and stabilizer}; \href{https://dzackgarza.github.io/research/coble/coble-moduli/coble-families-research-program.html\#qst:coble-n-semifan-identification}{the restriction of the K3 boundary data}.}
+\todoinline{Prop.~5.4.6 treats marked Coble surfaces with \(n=1\). For all rows of Table~5.1, cite the next paragraph (p.~554): each period image is open in an irreducible closed subset of codimension \(n-1\) in \(\Gamma_{\mathrm{Enr}}^\sharp\backslash\mathcal H(-2)\).}
 ```
 
 :::
