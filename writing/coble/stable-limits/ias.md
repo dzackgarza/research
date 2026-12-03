@@ -2,12 +2,9 @@
 
 ## Singularities and divisor data {#sec-ias-singularities-divisors}
 
-The underlying atlas and singular surface are defined in
-[Integral affine geometry](#sec-integral-affine-geometry). Here the
-spheres are oriented: transition functions away from the singularities
+The integral-affine spheres are oriented: transition functions away from the singularities
 belong to $\operatorname{SL}_2(\bZ)\ltimes\RR^2$
-[@ABE22, Definition 5.1]. The additional local data below are part of
-the integral-affine sphere used in the degeneration construction.
+[@ABE22, Definition 5.1] (@def:singular-integral-affine-surface).
 
 ::: {.definition #def:singular_ias title="Integral-affine singularity" defines="integral-affine singularity"}
 
@@ -245,8 +242,7 @@ The $16$-gon with its boundary lines $\ell_1, \ell_{16}, \dots, \ell_{21}$ label
 
 ## Symmetric parameters at the five Sterk cusps
 
-The following diagrams record parameter assignments on the integral affine
-polygons associated with the five Sterk cusps. The labels $\ell_i'$ identify
+The labels $\ell_i'$ on the integral affine polygons for the five Sterk cusps identify
 orbits of the indicated symmetry on the marked vertices. They are parameter
 counts before any closure or realizability condition.
 
@@ -434,5 +430,5 @@ where $R_{\mathrm{IA}}$ is the full divisor of @def:integral-affine-divisor, inc
 
 For every model in the stated Coble family, construct a unimodular triangulation invariant under this full action after the allowed integral dilation, finite base change and compatible refinements. Require $\mathcal G_r$ and the weighted divisor graph to be subcomplexes; retain the component line bundles and describe the action and triangulation at every singular vertex, including nonsimple singularities. Prove the hypotheses of the particular Kulikov/divisor-model realization theorem used in @qst:ias-model-correspondence.
 
-Finiteness of the effective action is a necessary step, not an extra assumption that weakens the target. An action preserving a finite triangulation permutes its finitely many vertices; an integral-affine automorphism in the kernel fixes each regular triangle pointwise, hence fixes $B$ by continuity. Thus such an action has finite image. If the proposed stabilizer action has infinite image, identify the obstruction and determine the appropriate model or precise equivariant replacement; restricting to an arbitrary finite subgroup does not answer this question. The realization of $B$, its root and its action belongs to research#785, and this issue retains the full stabilizer comparison, compatible triangulation and realization-hypothesis obligations.
+An action preserving a finite triangulation permutes its finitely many vertices; an integral-affine automorphism in the kernel fixes each regular triangle pointwise, hence fixes $B$ by continuity. Thus such an action has finite image. If the proposed stabilizer action has infinite image, identify the obstruction and determine the appropriate model or precise equivariant replacement; restricting to an arbitrary finite subgroup does not answer this question.
 :::

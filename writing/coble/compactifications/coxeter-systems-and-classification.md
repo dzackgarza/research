@@ -26,7 +26,7 @@ Let $M$ be a Coxeter matrix (@def:coxeter-matrix) on $S$. Its *Coxeter diagram* 
 
 ::: {.example #ex:four-generator-coxeter-matrix title="Reading a four-generator Coxeter diagram"}
 
-The archived four-vertex example has Coxeter matrix
+Let
 $$
 M=\begin{pmatrix}
 1&3&2&4\\
@@ -40,7 +40,7 @@ $$
 (r_1r_2)^3=(r_1r_3)^2=(r_1r_4)^4
 =(r_2r_3)^7=(r_2r_4)^3=(r_3r_4)^2=e.
 $$
-The missing edges $1$--$3$ and $3$--$4$ stand for order $2$. The integer matrix $M$ records the exponents in this *group presentation*; it does not present $W(M)$ as the cokernel of a homomorphism of free abelian groups.
+The missing edges $1$--$3$ and $3$--$4$ stand for order $2$.
 :::
 
 The rank-two case is visible in the elementary chamber of angle $\pi/m$:
@@ -367,7 +367,7 @@ the smallest field over which the Gram form (@def:coxeter-gram-form) $G(M)$ is d
 
 ::: {.proposition #prop:coxeter-base-field-degree}
 
-For an integer $m\geq 2$ one has $2\cos(\pi/m) = \zeta_{2m} + \inverseof{\zeta_{2m}}$ for a primitive $2m$-th root of unity $\zeta_{2m}$, so $\QQ(2\cos(\pi/m))$ is the maximal totally real subfield of $\QQ(\zeta_{2m})$ and
+For an integer $m\geq 2$ one has $2\cos(\pi/m) = \zeta_{2m} + \inverseof{\zeta_{2m}}$ for $\zeta_{2m}=\exp(\pi i/m)$, so $\QQ(2\cos(\pi/m))$ is the maximal totally real subfield of $\QQ(\zeta_{2m})$ and
 $$
 \left[\QQ\!\left(2\cos(\pi/m)\right) : \QQ\right] = \tfrac12\,\#\unitsof{(\ZZ/2m\ZZ)}
 .
@@ -377,14 +377,13 @@ In particular $K(M) = \QQ$ exactly when $m_{st}\in\theset{2,3,\infty}$ for all $
 
 ::: {.proof}
 
-The first identity is $\zeta_{2m} + \zeta_{2m}^{-1} = 2\cos(2\pi/2m) = 2\cos(\pi/m)$ for a primitive $2m$-th root, and $\zeta\mapsto\zeta^{-1}$ generates $\operatorname{Gal}(\QQ(\zeta_{2m})/\QQ)$, a group (@def:group) of order $\#(\ZZ/2m\ZZ)^{\!\times}$.
-Complex conjugation is $\zeta\mapsto\zeta^{-1}$, so it is the involution $\sigma$ of that group, and an element $x$ of the cyclotomic field is fixed by $\sigma$ exactly when $x\in\QQ(\zeta_{2m})^{\langle\sigma\rangle}$.
-The fixed field of conjugation is the maximal totally real subfield, and $\zeta+\zeta^{-1}$ generates it: it is fixed, and $[\QQ(\zeta):\QQ(\zeta+\zeta^{-1})] = 2$ because $\zeta$ satisfies the quadratic $T^2 - (\zeta+\zeta^{-1})T + 1$ over that field and is not in it.
-Hence $\QQ(2\cos(\pi/m))$ is that fixed field, of degree (@def:graded-object) $\tfrac12\#(\ZZ/2m\ZZ)^{\!\times}$ over $\QQ$.
+Choose $\zeta=\zeta_{2m}=\exp(\pi i/m)$. Then $\zeta+\zeta^{-1}=2\cos(\pi/m)$. Complex conjugation restricts to the order-two automorphism $\zeta\mapsto\zeta^{-1}$ of $\QQ(\zeta)$, whose degree over $\QQ$ is $\varphi(2m)$. The element $\zeta$ satisfies
+$$
+T^2-(\zeta+\zeta^{-1})T+1=0
+$$
+over $\QQ(\zeta+\zeta^{-1})$. Since $m\ge2$, $\zeta$ is nonreal, whereas this latter field is real. The extension therefore has degree two, and $\QQ(\zeta+\zeta^{-1})$ is the fixed field of conjugation. Every conjugate of $\zeta+\zeta^{-1}$ has the form $\zeta^a+\zeta^{-a}$ and is real, so this is the maximal totally real subfield. Its degree is $\varphi(2m)/2$.
 
-For the specializations, Euler's $\varphi$ is $1$ exactly at $1$ and $2$, so $\tfrac12\varphi(2m) = 1$ exactly when $2m\in\{2,4\}$; $2m = 2$ would give $m = 1$, which is not an order $\geq2$, leaving $m = 2$.
-The value $m = 3$ gives $\varphi(6) = 2$ and degree $1$ as well, so these two orders give rational values, and they give $2\cos(\pi/2) = 0$ and $2\cos(\pi/3) = 1$; the order $m = \infty$ is not in the index set of the union and contributes the diagonal (@def:polarization-functors) value $2$ of @def:coxeter-gram-form.
-Every order $m\geq4$ has $\varphi(2m)\geq 4$ and hence degree $\geq2$, so $K(M) = \QQ$ exactly for the three listed orders.
+For even $n\ge4$, the equality $\varphi(n)=2$ holds exactly for $n=4,6$. Indeed, every prime $p\mid n$ has $p-1\mid\varphi(n)$, so $p\in\{2,3\}$. Writing $n=2^a3^b$ with $a\ge1$, Euler's formula gives $\varphi(n)=2^{a-1}$ if $b=0$, and $\varphi(n)=2^a3^{b-1}$ if $b\ge1$. These equal two only for $(a,b)=(2,0)$ and $(1,1)$. Thus the finite orders giving rational Gram entries are $m=2,3$, with entries $0,1$. The order $m=\infty$ contributes the entry $2$ of @def:coxeter-gram-form. This proves the criterion for $K(M)=\QQ$.
 :::
 
 ::: {.proposition #prop:gram-form-integrality title="When the Gram form is integral"}

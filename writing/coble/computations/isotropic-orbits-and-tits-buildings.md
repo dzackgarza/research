@@ -14,8 +14,6 @@ notes: |-
 
 # Orbits of isotropic vectors and the Tits building of a cusp configuration {#sec-isotropic-orbits-and-tits-buildings}
 
-The precise source hypotheses and the proved replacements used here are compared in @sec-cited-input-comparison-mechanisms.
-
 ## The Tits building of a lattice of signature $(2,n)$
 
 ::: {.lemma #lem:signature-two-isotropic-dimension title="Totally isotropic subspaces in signature $(2,n)$"}
@@ -54,8 +52,6 @@ Then
 :::
 
 ::: {.proof}
-
-All three are invariance under an isometry, and none needs $v_i$ isotropic (@def:orthogonal-complement).
 
 (1) $\phi$ preserves the form, so $v_2^2=\phi(v_1)^2=v_1^2$.
 
@@ -114,13 +110,13 @@ The surjectivity is @thm:two-elementary-surjectivity.
 
 ::: {.example #ex:dawes-u-a3 title="Two specimens in $U\oplus A_3$"}
 
-Both specimens are stated in $L = U\oplus A_3$ with the Gram matrices
+Let $L = U\oplus A_3$ have Gram matrices
 $$
 G_U = \begin{pmatrix}0&1\\1&0\end{pmatrix},
 \qquad
 G_{A_3} = \begin{pmatrix}-2&-1&0\\-1&-2&-1\\0&-1&-2\end{pmatrix},
 $$
-the coordinates below being taken in that basis.
+in the chosen basis.
 
 For [@Daw22, Ex. 2.2], $v_1 = (4,4,1,2,-1)$ and $v_2 = (36,144,5,-30,83)$, and both have $v^2 = 20$: the $U$-part contributes $32$ and $10368$, the $A_3$-part $-12$ and $-10348$.
 The paper's conclusion is $v_1\sim v_2$ under the group it denotes $\wh{\Orth}^+(L)$.
@@ -196,12 +192,12 @@ and
 $$
 \Gamma_h^+\backslash\mathcal F_{1,2}(\ten)\longrightarrow\Gamma_h\backslash\mathcal F_{1,2}(\ten)
 $$
-are bijections, where $\mathcal I_k$ denotes primitive totally isotropic rank-$k$ sublattices and $\mathcal F_{1,2}$ their incident flags. Moreover $\rho(\Gamma_h^+)=\rho(\Gamma_h)=M_h$. Thus a public computation using the *full* discriminant preimage $\Gamma_h$ can be compared to the $\Gamma_h^+$ cusp tables of [@SH23, §3.6] without an additional factor of two, provided the finite image is the **actual** polarization-family image $M_h$ rather than a stabilizer (@def:group-orbit) of one discriminant class (@def:lattice-discriminant-class).
+are bijections, where $\mathcal I_k$ denotes primitive totally isotropic rank-$k$ sublattices and $\mathcal F_{1,2}$ their incident flags. Moreover $\rho(\Gamma_h^+)=\rho(\Gamma_h)=M_h$. The cusp tables of [@SH23, §3.6] therefore also give the $\Gamma_h$-orbits for this polarization-family image $M_h$.
 
 :::
 
 ::: {.proof}
 
-Apply @cor:enriques-preimage-vs-positive with $N=\ten$ and $M=M_h$. Its first item gives the equality of finite images; its second gives the two orbit (@def:group-orbit) bijections for lines and planes and, by @thm:enriques-flag-witnesses, for flags. The hypothesis that the group is the full discriminant preimage is essential: the argument uses the spinor-negative elements of $\ker\rho$ in every object stabilizer, and therefore does not apply to an arbitrary proper subgroup with the same finite image. The same distinction prevents replacing $M_h$ by a single-class stabilizer when forming the public arithmetic group (@def:arithmetic-group).
+Apply @cor:enriques-preimage-vs-positive with $N=\ten$ and $M=M_h$. Its first item gives the equality of finite images; its second gives the two orbit (@def:group-orbit) bijections for lines and planes and, by @thm:enriques-flag-witnesses, for flags. The argument uses the spinor-negative elements of $\ker\rho$ in every object stabilizer. An arbitrary proper subgroup of $\rho^{-1}(M_h)$ with the same finite image need not contain these elements. The finite image $M_h$ is determined by the polarization family in [@SH23, §2, (5)].
 
 :::

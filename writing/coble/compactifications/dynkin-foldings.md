@@ -71,7 +71,6 @@ For a chamber-preserving diagram action, Geck–Iancu, *Coxeter groups and autom
 
 Treat separately an involution which does not preserve the chosen chamber, including the reflection-composed involutions at Enriques cusps $3,5$ in [@AEGS25, Lemma 3.10, pp. 594–595]. In that case the diagram fixed-subgroup theorem is not a substitute for the restricted-mirror argument and full-lattice extension in [@AEGS25, Lemmas 3.4, 3.8 and 3.11]. Recover all five published Enriques cases and establish the new Coble root converse, chamber equality and labelled lifts in @prob:C1–@prob:C5.
 
-This is the general theorem of research#784 and the mechanism of research#742/#729; lean-categories#116 and sage-extensions#255 are its formal and computational consumers. The proved Enriques specimen lean-categories#244 does not settle the general theorem or its Coble specialization.
 :::
 
 ## Examples

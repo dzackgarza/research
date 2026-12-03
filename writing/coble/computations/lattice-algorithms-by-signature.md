@@ -119,5 +119,3 @@ The catalogue $\mathcal B$ is $A_n$, $D_n$ and $E_n$ up to rank $20$, the odd an
 The even unimodular lattices are indexed by the signatures with $p\equiv q \bmod 8$.
 When $L$ and the sum are indefinite (@def:definiteness), even and $2$-elementary, step 4 is the comparison of signature, $a$ and $\delta$, by @thm:two-elementary-classification.
 :::
-
-Related: [Toolchain and recipe for a hyperbolic 2-elementary lattice](#sec-computational-toolchain-and-recipe), [Orbits of isotropic vectors and the Tits building of a cusp configuration](#sec-isotropic-orbits-and-tits-buildings), [CoxIter results for the Sterk cusps and the 0-cusp lattices](#sec-coxiter-results-for-cusp-lattices), [Open problems and technical gaps](#sec-open-problems).

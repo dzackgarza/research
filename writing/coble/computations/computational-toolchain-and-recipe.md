@@ -15,9 +15,9 @@ notes: |-
 
 
 
-## The recipe
+## Roots, cusps, and integral-affine structures
 
-::: {#cons:lattice-to-cusps-recipe .construction title="Seven steps, from a lattice to its cusps and integral-affine data" defines="lattice-to-cusps recipe"}
+::: {#cons:lattice-to-cusps-recipe .construction title="Cusps and integral-affine structures" defines="lattice-to-cusps recipe"}
 
 1. **Build the lattice** from $U$, $U(2)$, $E_8$, $E_8(2)$, $\generators{\pm2}$ blocks.
    Confirm 2-elementarity and read off $(r,a,\delta)$, computing $\delta$ by the diagonal test on the discriminant quadratic form (@def:discquad).
@@ -48,5 +48,3 @@ notes: |-
 | Isometry utility module | A complete catalogue of Coxeter and Dynkin Gram matrices and graphs: $A_n, A_n(2), B_n, B_n(2), C_n, C_n(2), D_n, D_n(2), E_{6,7,8}$ and twists, $G_2, G_2(2), F_4, H_3, H_3(2), H_4$, plus all affine types and their 2-twists; `get_all_rank_n_types(n)`, `get_coxeter_label_connected`, `is_lanner`. This is the lookup table behind the subdiagram type labels |
 | Coxeter graph module | A `CoxeterGraph(Graph)` class: matrix-graph conversion, `is_elliptic_matrix` / `is_parabolic_matrix`, connected-subgraph enumeration, ADE type labelling, colour conventions for $-2$ and $-4$ nodes |
 | `hyperbolic_diagrams.sage` | Poincare-disc and upper-half-plane figure generation |
-
-Related: [CoxIter results for cusp lattices](#sec-coxiter-results-for-cusp-lattices), [root vectors and folded Sterk diagrams](#sec-root-vectors-and-folded-sterk-diagrams), [Coble lattice isotropic candidates](#sec-coble-lattice-isotropic-candidates), [Sterk integral-affine data](#sec-sterk-integral-affine-data), [lattice algorithms by signature](#sec-lattice-algorithms-by-signature), [fundamental chamber polyhedra](#sec-fundamental-chamber-polyhedra), [isotropic orbits and Tits buildings](#sec-isotropic-orbits-and-tits-buildings).

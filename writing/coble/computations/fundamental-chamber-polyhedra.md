@@ -62,7 +62,7 @@ Condition (2) is what makes $C$ lie on one side of the hyperplane perpendicular 
 Condition (3) is needed because a nontrivial lineality space means $C$ contains a line, and a line in $\overline{C_L^+}$ is null, again giving infinite volume.
 
 *They are sufficient.*
-Under (1)--(3) the cone $C$ has finitely many extremal rays, all in $\overline{C_L^+}$ and all in one half, so its projectivization $C\cap\HH^n_L$ is the convex hull in the projective model of the finitely many points $[v]$ determined by the extremal rays — this is the standard dictionary between a pointed polyhedral cone and a polytope in the projective model of hyperbolic (@def:hyperbolic-model) space, and it makes the identification with @thm:coxeter-polytope-volume(1) explicit.
+Under (1)--(3) the cone $C$ has finitely many extremal rays, all in $\overline{C_L^+}$ and all in one half, so its projectivization $C\cap\HH^n_L$ is the convex hull in the projective model of the finitely many points $[v]$ determined by the extremal rays (@thm:coxeter-polytope-volume(1)).
 A convex hull of finitely many points has finite volume, so the volume is finite.
 
 *The vertex classification.*
@@ -82,7 +82,6 @@ From the presentation of @cons:chamber-cone one reads off:
 
 - the Hilbert basis of the monoid (@def:semigroup-monoid) $C\intersect L$, that is, its unique minimal generating set as a monoid, together with generators for its integral points.
 
-The last two are the data of the chamber (@cons:chamber-cone) as a subset of $L$, and are what a computation inside $C\intersect L$ requires.
 :::
 
 ::: {#ex:chamber-of-phi-18-2-0 .example title="The chamber of the $22$ roots of $\Phi_{(18,2,0)}$"}
@@ -122,5 +121,3 @@ The numbers $\beta_L(v,w)$, $v^2$ and $w^2$ are integers, so $t(v,w)\in\QQ$ by @
 A bond of exponent $5$ has $t = 4\cos^2(\pi/5) = (3+\sqrt5)/2$, because $\cos(\pi/5) = (1+\sqrt5)/4$, and this value is irrational.
 For the last statement, $g_{vw} = \beta_L(v,w)/\sqrt{v^2w^2} = \pm1/\sqrt8$.
 :::
-
-Related: [reflection groups and Vinberg](#sec-reflection-groups-and-vinberg), [hyperbolic Coxeter polytopes](#sec-hyperbolic-coxeter-polytopes), [CoxIter results for cusp lattices](#sec-coxiter-results-for-cusp-lattices), [Sterk root counts and computed chambers](#sec-sterk-root-counts-and-computed-chambers), [lattice and diagram conventions](#sec-lattice-and-diagram-conventions).

@@ -1,6 +1,6 @@
 # Cusp diagrams of the Enriques, Coble and Sterk moduli spaces {#sec-cusp-diagrams-by-moduli-space}
 
-The archived working picture @fig-archived-cusp-correspondence-sketch juxtaposes the Enriques and Sterk boundary curves and marks proposed correspondences between their labelled cusps. Its handwritten checks and question marks record the stage of the calculation; the established maps and lattice obstructions are given in @sec-enriques-coble-correspondence.
+The archived working picture @fig-archived-cusp-correspondence-sketch juxtaposes the Enriques and Sterk boundary curves and marks proposed correspondences between their labelled cusps. The maps and lattice obstructions are given in @sec-enriques-coble-correspondence.
 
 ![An archived working diagram of cusp correspondences, including tentative identifications and symmetry checks.](/rendered/valery_colorful_diagram.png){#fig-archived-cusp-correspondence-sketch}
 
@@ -34,7 +34,7 @@ For the upper diagram, number the ten vertices along its nine-vertex chain and i
 $$
 (1,2),(2,3),(3,4),(4,5),(5,6),(6,7),(7,8),(8,9),(7,10).
 $$
-Thus the Gram matrix of the norm-$-2$ roots of $E_{10}\cong\mathrm{II}_{1,9}$ in this simple system is $-A$, and the norm-$-4$ roots in $E_{10}(2)$ have Gram matrix $-2A$. This records the Cartan matrix and its sign and scale conventions alongside the native diagram [@AE22, Fig. 3].
+Thus the Gram matrix of the norm-$-2$ roots of $E_{10}\cong\mathrm{II}_{1,9}$ in this simple system is $-A$, and the norm-$-4$ roots in $E_{10}(2)$ have Gram matrix $-2A$. These are the conventions of [@AE22, Fig. 3].
 
 The maximal parabolic subdiagrams for $\EnriquesInvariants$ and $(10, 8, 0)$ are shown in @fig-enriques-maximal-parabolics-10-10-0 and @fig-enriques-maximal-parabolics-10-8-0 respectively.
 
@@ -114,7 +114,7 @@ The one-cusps incident to a zero-cusp of $\fentwo$ are represented by maximal pa
 
 The blue subdiagram in each published panel is the invariant maximal parabolic; the panel label identifies the incident one-cusp, and the adjacent folded diagram gives its Enriques parabolic type. Crosses mark reflection roots. The two degree-four K3 one-cusp types $E_8D_8$ and $D_{16}$ have no symmetric maximal parabolic under these involutions, so they have no preimage one-cusp in $\fentwo$ [@AEGS25, §3D].
 
-The source's own vector figure prints the two invariant maximal parabolics and the folded type at cusp $2$ [@AEGS25, Figure 7, printed p. 594], and the four at cusps $1$, $3$, $4$ and $5$ [@AEGS25, Figure 8, printed p. 595]; those two panels are not reproduced here, because the SVG files this page used to embed were symlinks to `~/.pandoc/figures/vector/aegs-paper/`, a path outside this repository that holds no such file in any version control (research#672). The panels' content is used below only through the folded diagrams, which are drawn from the printed root data in @prop:facet-angles-aegs.
+The invariant maximal parabolics and their folded types appear in [@AEGS25, Figure 7, p. 594] for cusp $2$ and Figure 8, p. 595 for cusps $1,3,4,5$. Their folded diagrams are computed from the root data in @prop:facet-angles-aegs.
 
 ::: {#fig-k3-cusp-18-2-0-vinberg .figure}
 \begin{tikzpicture}
@@ -139,7 +139,7 @@ The degree-four K3 cusp with boundary lattice $(18,0,0)_1\cong U\oplus E_8^2$ ha
 \pic {object=coxeter/vinberg-18-0-0};
 \end{tikzpicture}
 
-The canonical Vinberg diagram of $(18,0,0)_1$, reconstructed from the archived `Vinberg1` example.
+The canonical Vinberg diagram of $(18,0,0)_1$.
 :::
 
 ::: {#fig-k3-cusp-18-0-0-parabolics .figure}
@@ -190,7 +190,7 @@ Cusp diagram for $\fttz$.
 
 In @fig-220-cusp-diagram, a single arrow from a zero-cusp $[\ZZ e]$ to a one-cusp $[\Pi]$ means that the $2$-elementary discriminant ranks of $e^\perp/e$ and $\Pi^\perp/\Pi$ agree. A double arrow means that the rank drops by $2$ on passage to $\Pi^\perp/\Pi$ [@AE22, §§5C–5D]. This arrow convention records a discriminant change; Scattone's incidence multiplicity $\mu$ is defined separately in @sec-scattone-cusp-method.
 
-The forgetful cusp maps from $\fentwo$ can be read in the following two source-native composites. Under $\fentwo\to\fen$, cusp $1$ maps to the $E_{10}(2)$ boundary lattice and cusps $2$--$5$ map to $U\oplus E_8(2)$. Under $\fentwo\to\fttz$, cusp $2$ maps to $U\oplus E_8^2$ and cusps $1,3,4,5$ map to $U(2)\oplus E_8^2$ (@cons:fen2-cusp-involutions; @ex:sterk-isotropic-divisibilities).
+Under $\fentwo\to\fen$, cusp $1$ maps to the $E_{10}(2)$ boundary lattice and cusps $2$--$5$ map to $U\oplus E_8(2)$. Under $\fentwo\to\fttz$, cusp $2$ maps to $U\oplus E_8^2$ and cusps $1,3,4,5$ map to $U(2)\oplus E_8^2$ (@cons:fen2-cusp-involutions; @ex:sterk-isotropic-divisibilities).
 
 ::: {#fig-sterk-to-enriques-cusp-map .figure}
 \input{tikz/dissertation/cusp_correspondence_one.tex}

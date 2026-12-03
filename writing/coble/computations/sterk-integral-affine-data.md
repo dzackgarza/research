@@ -21,8 +21,6 @@ For each cusp, $\ell$ is the ordered vector of integral-affine edge lengths of t
 | Sterk 2 | $(4,1,2,1,2,1,2,1,2,0,2,1,2,1,2,1,2,1,4)$ | $C_2$ | $\begin{psmallmatrix}-1&0\\0&1\end{psmallmatrix}$ |
 | Sterk 3 | $(2,2,2,2,2,2,2,4,2,4,2,2,2,2,2,2,24,6,30,6)$ | $C_2$ | $\begin{psmallmatrix}0&1\\1&0\end{psmallmatrix}$ |
 
-Sterk 4 and Sterk 5 were never plotted.
-
 ## Boundary direction vectors
 
 - For $(18,2,0)$: 16 primitive directions running from $(1,-1)$ around to $(1,-2)$, plus 4 surgery directions.
@@ -46,14 +44,12 @@ $$
 $$
 Indeed, average any preimage of a fixed vector by $(1+P)/2$. Therefore
 $\dim V^\sigma=\dim(\QQ^I)^P-\dim(\ker c)^P$.
-The invariant coefficient-space dimension, the number of folded vectors, the rank of their image, and the index of their integral span in its saturation are different quantities.
+The five actual fixed cusp lattices in [@AEGS25, §3.7, Lemmas 3.9--3.11 and Corollary 3.12] have rank $10$. An image in one of those rational spaces cannot have rank $11$. The archived figures $12,12,12,14$ and the reported rank $11$ must therefore be reconciled with the exact coefficient spaces, relation subspaces, involutions and maps used.
 
-The five actual fixed cusp lattices in [@AEGS25, §3.7, Lemmas 3.9--3.11 and Corollary 3.12] have rank $10$. An image in one of those rational spaces cannot have rank $11$. The archived figures $12,12,12,14$ and the reported rank $11$ must therefore be reconciled with the exact coefficient spaces, relation subspaces, involutions and maps used; they are not evidence for an eleven-dimensional subspace of a ten-dimensional target. The archived polygon table above records only cusps $1$--$3$, so it also does not establish a plotted realization for cusps $4$ and $5$.
-
-Determine these maps and their integral saturation for all five cases, and prove the correspondence between the admissible polygon/surgery cone and the invariant monodromy cone, including its dimensions, lattice, boundary faces and nonnegativity conditions. This is the exact rank and polygon-realization obligation of research#785, with the root-transfer theorem of research#784 and the public operations sage-extensions#255/#256.
+Determine these maps and their integral saturation for all five cases, and prove the correspondence between the admissible polygon/surgery cone and the invariant monodromy cone, including its dimensions, lattice, boundary faces and nonnegativity conditions.
 :::
 
-## The plotting procedure
+## Constructing the polygon
 
 ::: {#cons:polygon-from-boundary-directions .construction title="From directions to a polygon with symmetry" defines="$\ell_i$; $p_i$; $\operatorname{Aut}(P)$"}
 
@@ -68,4 +64,3 @@ Determine these maps and their integral saturation for all five cases, and prove
 5. Recentre at the centroid and call `restricted_automorphism_group(output="matrix")` to obtain $\Aut(P)$.
 :::
 
-Related: [Toolchain and recipe for a hyperbolic 2-elementary lattice](#sec-computational-toolchain-and-recipe), [CoxIter results for the Sterk cusps and the 0-cusp lattices](#sec-coxiter-results-for-cusp-lattices).

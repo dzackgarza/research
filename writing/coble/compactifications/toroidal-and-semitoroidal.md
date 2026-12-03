@@ -51,7 +51,7 @@ For example, $Q=\left(\begin{smallmatrix}2&1\\1&3\end{smallmatrix}\right)$ is po
 
 ![Voronoi cells in the genus-two illustration.](/rendered/Vor_tess.jpg){#fig-ppav-voronoi-cells}
 
-![Two hexagonal cells with edge lengths $a,b,c$ in the archive illustration.](/rendered/honeycomb_sidelengths.jpg){#fig-ppav-hexagons}
+![Two hexagonal cells with edge lengths $a,b,c$.](/rendered/honeycomb_sidelengths.jpg){#fig-ppav-hexagons}
 
 ::: {.question #qst:genus-two-boundary-chamber title="Does a period map explain the genus-two specialization poset?"}
 
