@@ -1544,13 +1544,21 @@ the first `[tikzcd-figure-error]` line of the render log.
   the bibliography pages, such as
   `writing/category-theory/framework/Mathematical-Sources.md`.
 
-### Write for the reader
+### Disclaiming
 
-Before correcting a misconception, identify the claim in the text, the cited
-literature, or the question under discussion that calls for the correction.
-When none does, omit the disclaimer. Correct an earlier draft by replacing
-its error. A reader who has only the revised text has no reason to defend
-an assumption the writer once made.
+Disclaiming is the habit of interrupting an exposition to rebut a claim
+that nobody made. Look for a negation with no premise in the passage, a
+warning against confusing two objects whose definitions already distinguish
+them, or a qualification whose only purpose is to show that the writer
+knows the difference. These moves set up a straw man. They patronize the
+reader by assigning them an error and then correcting them for it.
+
+Read the passage as someone who has never seen the drafts. Can the reader
+point to a question, argument, or cited claim that makes the distinction
+matter here? If the only reason for the correction is that the writer or
+an agent once made the mistake, remove it. Reassuring oneself that a revision
+is correct serves the writer. Give the reader the objects, the map, and the
+result.
 
 For example, after introducing the plane models and the Coble surfaces, write
 “Forgetting the unlabelled plane model gives a map of generic degree
