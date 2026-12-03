@@ -1,42 +1,48 @@
 Intended comment for research#665 (the issue connector here is read-only; the orchestrator posts it).
 
-## Work unit `research-665-presented-family-representability`
+## Work unit `research-665-presented-family-representability`, corrected
 
-Native run `2533d663`. The Isom sheaves of the presented stack and the representability of
-its morphism to $[V^\circ/\widetilde G]$ are decided by `thm:presented-family-representability`
-on `writing/coble/heegner-report/coble-heegner-research-report/direct-coble-geometry.md`.
-The answer is negative where the inertia is nontrivial, and the inertia is computed exactly.
+Native run `2533d663`. The previous version claimed that the presented family is not
+representable, inferring it from the order-four stabiliser of `lem:direct-presented-quotient(5)`.
+That inference is invalid and is withdrawn; `thm:presented-family-representability` now makes
+the relative determination.
 
-1. **Presentation and descent.** $V^\circ\times_{\mathcal P}V^\circ\cong\widetilde G\times V^\circ$
-   with the arrows of `lem:direct-presented-quotient(2)`, so $q:V^\circ\to\mathcal P$ is an fppf
-   atlas, in particular representable; a $\widetilde G$-equivariant family corresponds to an
-   object over $\mathcal P$, unique up to unique isomorphism, so the universal family descends.
-2. **Isom sheaves.** For $T$-points $f,f'$ of $V^\circ$,
-   $\underline{\mathrm{Isom}}_{\mathcal P}(f,f')(T')=\{(g,t)\in\widetilde G(T'):f'=t^2(g\cdot f)\}$
-   and $\underline{\mathrm{Aut}}_{\mathcal P}(f)=\mathrm{Stab}_{\widetilde G}(f)$: exactly the
-   arrow sheaves of `lem:direct-presented-quotient(2)`. These are the presented stack's Isom
-   sheaves, not the automorphism sheaf of the geometric tuples, which stays open.
-3. **Not representable.** At a geometric point of the open subset of
-   `lem:direct-presented-quotient(5)` the stabiliser is $(\mathbb Z/2)^2$, so the fibre of the
-   morphism over the corresponding object has that inertia; an algebraic space has trivial
-   inertia, so the morphism is not representable and no scheme-level family over $\mathcal P$
-   carries the presented data.
-4. **The total family's inertia.** Trivial at a general point of $\mathfrak X$; $\mu_2$, the deck
-   involution, at the general point of the ramification curve $R$; and $\langle(\tau,1)\rangle$
-   at the general point of the exceptional conic family $E$, since $\iota_\Co$ fixes $E$ and
-   $\iota_{\mathrm{dP}}$ moves it. So $\mathfrak X\to\mathcal P$ is representable off $R\cup E$
-   and not at those curves.
-5. **Consequence.** Representability fails globally, with obstruction exactly the displayed
-   inertia; the deck rigidification of `lem:direct-presented-quotient(4)` removes the $\mu_2$
-   along $R$ and leaves the $\langle(\tau,1)\rangle$ along $E$.
+**Accepted and kept:** the fppf presentation $V^\circ\times_{\mathcal P}V^\circ\cong\widetilde G\times V^\circ$,
+the descent of the universal family, and the Isom sheaves of the presented stack,
+$\underline{\mathrm{Isom}}_{\mathcal P}(f,f')(T')=\{(g,t)\in\widetilde G(T'):f'=t^2(g\cdot f)\}$
+with $\underline{\mathrm{Aut}}_{\mathcal P}(f)=\mathrm{Stab}_{\widetilde G}(f)$.
 
-`prob:B21`, `rmk:direct-coverage-scope`, `writing/open-questions.md` and the report's status row
-now record this as decided and keep the geometric automorphism sheaf open.
+**The relative Isom sequence.** For a geometric point $f$, the automorphism group of $(f,\id)$ in
+$\mathcal P\times_{\mathfrak F}\mathcal P$ is
+$\ker(\mathrm{Stab}_{\widetilde G}(f)\to\Aut_{\mathfrak F}(\Phi(f)))$, the relative-Isom kernel of
+Stacks `0CPJ` — not the source inertia.
 
-Checks: `docs_check --source` 45 findings, all pre-existing, none on a touched page; one-page
-render through the isolated `docs-lint` path: `Output created`, no Pandoc diagnostic.
+**The kernel is trivial.** Each nonidentity element of the stabiliser acts faithfully on the
+retained tuple: if $g\ne\id$, the isomorphism of tuples covers the nontrivial automorphism $g$ of
+the fibre $Y\times\{f\}$; if $g=\id$ then $t^2f=f$ forces $t=\pm1$, and $t=-1$ acts by the deck
+involution, whose fixed locus is the reduced ramification divisor $R$. So the fibre products have
+trivial automorphism group at the presented points, and nothing here shows nonrepresentability.
 
-Still open in research#665: the automorphism sheaf of the geometric tuples; the intrinsic
-essential image and 2-fibres over arbitrary bases with descent of $j$ and $c$; the descent of
-$h$ to the Coble quotient and the quotient family; the larger fppf comparison; the excluded-wall
-replacement construction. Independent review is required; nothing here is self-certified.
+**What representability now reduces to.** $\Phi$ is fully faithful at $f$ exactly when the
+presented-stack Isom sheaf equals the Isom sheaf of the tuples, i.e. when the geometric tuples
+carry no isomorphism beyond the $\widetilde G$-action of `thm:presented-universal-family(6)`. That
+is the automorphism-sheaf obligation of `prob:B21`, so neither representability nor its failure is
+decided here.
+
+**Resolved versus singular.** $q_T:\mathcal X_T\to Y\times T$ is finite; $\widehat{\mathcal X}_T\to Y\times T$
+is not finite along $E_T$, which $c_T$ contracts. The deck involution preserves the divisor $E_T$
+but moves every point of $E_T\setminus R_T$, and at points of $R_T\cap E_T$ all four stabiliser
+elements fix the point; so inertia of the presentation does not decide representability of
+$\mathfrak X\to\mathcal P$ either.
+
+`prob:B21`, `rmk:direct-coverage-scope`, `writing/open-questions.md` and the report's status row are
+corrected: no global nonrepresentability and no "no scheme-level family" claim survives.
+
+Checks: `docs_check --source` 45 findings, all pre-existing, none on a touched page (the two inline
+Stacks URLs are now cited as `[@stacks-0CPJ]`); one-page render through the isolated `docs-lint`
+path: `Output created`, no Pandoc diagnostic.
+
+Still open in research#665: the automorphism sheaf of the geometric tuples (and with it full
+faithfulness and representability); the intrinsic essential image and 2-fibres over arbitrary bases
+with descent of $j$ and $c$; the descent of $h$ to the Coble quotient and the quotient family; the
+larger fppf comparison; the excluded-wall replacement construction.

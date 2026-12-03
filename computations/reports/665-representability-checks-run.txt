@@ -1,7 +1,8 @@
 research#665 -- verification record for thm:presented-family-representability
 
-Revision checked: the commit that adds thm:presented-family-representability (the presented
-stack's Isom sheaves and the non-representability of its morphism, with the exact inertia).
+Revision checked: the commit that withdraws the invalid nonrepresentability claim and makes
+the relative-Isom determination (trivial kernel, representability reduced to the
+automorphism sheaf of the geometric tuples).
 Work unit: research-665-presented-family-representability, native run 2533d663.
 Git author configured for this worktree before the commit:
   user.name  = OpenmathOS <deepseek/deepseek-v4.1-flash>
@@ -62,9 +63,9 @@ Summary: 45 findings, all pre-existing at the base; none on a touched page.
 =====================================================================
 $ cd writing/.book && DOCS_LINT=1 uvx --from quarto-cli quarto render \
     coble/heegner-report/coble-heegner-research-report/direct-coble-geometry.md \
-    --to html --output-dir .tmp/lintI
+    --to html --output-dir .tmp/lintJ
 ---------------------------------------------------------------------
-Output created: ../../../.tmp/lintI/coble/heegner-report/coble-heegner-research-report/direct-coble-geometry.html
+Output created: ../../../.tmp/lintJ/coble/heegner-report/coble-heegner-research-report/direct-coble-geometry.html
 ---------------------------------------------------------------------
 Exit status 0; no Pandoc diagnostic.
 
@@ -74,5 +75,5 @@ Structural checks on the page
 fence depth: 0
 duplicate block ids: none
 blocks in page: 14
-page length: 418 lines
+page length: 425 lines
 =====================================================================
