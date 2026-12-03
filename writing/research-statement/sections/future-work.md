@@ -39,7 +39,7 @@ Finally, by [@CDL25, Prop. 5.4.6], for each lattice of rank \( 10+n \) in @fig:c
 Thus the data of integral affine structures, and hence dlt and stable models, can be understood by studying restrictions of the K3 boundary data described in [@AE22].
 
 ```{=latex}
-\todoinline{Prop.~5.4.6 treats marked Coble surfaces with \(n=1\). For all rows of Table~5.1, cite the next paragraph (p.~554): each period image is open in an irreducible closed subset of codimension \(n-1\) in \(\Gamma_{\mathrm{Enr}}^\sharp\backslash\mathcal H(-2)\).}
+\todoinline{Prop.~5.4.6 treats marked Coble surfaces with \(n=1\). The following paragraph (p.~554) covers every row of Table~5.1 and identifies each period image as open in an irreducible closed subset of codimension \(n-1\) in \(\Gamma_{\mathrm{Enr}}^\sharp\backslash\mathcal H(-2)\).}
 ```
 
 :::
