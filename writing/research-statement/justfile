@@ -5,15 +5,14 @@ export TEXINPUTS := ".:" + pandoc_dir + "/styles//:" + pandoc_dir + "/figures:" 
 default:
     @just --list
 
-[doc("Assemble the sections and compile ResearchStatement.pdf")]
-build: (_statement "" "ResearchStatement.pdf")
+[doc("Compile ResearchStatement.pdf with collaborator comments visible")]
+build: (_statement '--pdf-engine-opt="-usepretex=\def\showcollaboratornotes{}"')
 
-[doc("Compile the working copy with collaborator notes in the repository's .tmp directory")]
-notes: (_statement '--pdf-engine-opt="-usepretex=\def\showcollaboratornotes{}"' "../../.tmp/ResearchStatement-notes.pdf")
+[doc("Compile ResearchStatement.pdf with collaborator comments hidden")]
+public: (_statement "")
 
 [private]
-_statement engine_option output:
-    @mkdir -p "{{parent_directory(output)}}"
+_statement engine_option:
     pandoc ResearchStatement.md --columns=200 --from=markdown+tex_math_single_backslash \
         --lua-filter="{{pandoc_dir}}/filters/include.lua" \
         --filter=pandoc-crossref \
@@ -21,7 +20,7 @@ _statement engine_option output:
         --template="{{pandoc_dir}}/templates/research_paper.tex" \
         --biblatex --bibliography="{{pandoc_dir}}/bib/references.bib" \
         --pdf-engine=latexmk --pdf-engine-opt=-pdf {{engine_option}} \
-        -V date="$(date '+%B %e, %Y')" -o "{{output}}"
+        -V date="$(date '+%B %e, %Y')" -o ResearchStatement.pdf
 
 [doc("Compile the annotated bibliography to PDF")]
 annotated-bibliography:
