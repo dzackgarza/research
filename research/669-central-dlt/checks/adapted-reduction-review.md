@@ -183,3 +183,41 @@ which the proof explicitly leaves open.
 independent transcript. It verifies the pasted chart substitutions and signs,
 the $(A,H,E)$ Gram table, $B_\kappa^2$ and $B_\kappa.E$, and the downstairs
 anticanonical positivity identities.
+
+## ARC-COEFFICIENTS: formal scalar control validated independently
+
+Write the actual section as $F=cg$ with a primitive integral $g$, obtained
+by clearing denominators. Primitivity makes $g$ unique up to $R^*$ and gives
+$v=\operatorname{ord}c$. The normalized cover has coefficient $t^{-v}c$,
+a unit, and embedded central branch $V(g_0)$ independent of the unit. This
+removes any false claim that normalization is undefined or that it changes
+the projective branch. The least-order coefficients enumerate every central
+factor and repeated component. At $p$, if the three quadratic coefficients
+all have order larger than $v$, the central multiplicity is at least $4$;
+otherwise multiplicity two and the tangent cone/discriminant are computed
+from the same minimum-order coefficients.
+
+For the actual second-corner normalization in the direct-projective family,
+$F(q)=1$. Primitive $g$ yields $F=g/g_q$, not $g$ alone, so
+$c=g_q^{-1}$, $v=-\operatorname{ord}g_q$ and
+$\delta=\operatorname{ord}g_q\bmod2$. With $a=\operatorname{ord}g_q\ge0$,
+odd $\delta$ consequently makes the embedded central branch pass through $q$
+as well as $p$; even $a>0$ also does, as stated correctly in the report.
+This is the exact missing nonvanishing/coefficient data, not a parity proof.
+
+Odd powers cannot be stripped as if generic family and monodromy were
+unchanged. On $t=s^2$, the deck descent differs by the power of the Horikawa
+deck involution: $G_\delta=I_{dP}^{\delta}G_g$. The forms satisfy
+$\Omega_c=c^{-1/2}\Omega_g$ compatibly, and $I_{dP}|_{T_{Co}}=-1$, so odd
+parity replaces $G_0=\exp N_0$ by a nonunipotent sign-multiple when used as a
+quadratic twist. Even stripping preserves the generic marked pair and exact
+monodromy, and changes neither parity nor the embedded branch.
+
+The contact-one proof controls unit winding via $Q\circ\gamma=ct(1+O(t))$;
+it never translates the free transverse parameters into the thirteen direct
+polynomial coefficients. B24/B25's fine families supply existence of $F,c,g$
+but not their values. That verifies the exact located input
+ARC-COEFFICIENTS: a specified primitive $g$ with its central $g_0$, and $c$
+(or $\operatorname{ord}g_q$) proving generic identification with the actual
+marked Horikawa descent. Nothing beyond this information gap is termed an
+obstruction to a Kulikov modification, and no Kulikov filling is asserted.
