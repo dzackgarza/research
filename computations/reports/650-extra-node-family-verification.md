@@ -36,17 +36,17 @@ The divisor W_D is the specialization of the degree-two deck transformation's ac
 
 The normalized graph statement is restricted to finiteness of the specified resolved-point fibre, with the normalized universal-marked-family construction and base-changing (-4)-contraction. It does not assert a global morphism, unibranching, one-point fibres, Type II/III finiteness, opposite-projection finiteness, or completion of A7.
 
-## Opposite projection on the extra-node specimen
+## Retraction of the opposite-projection assertion
 
-The forward result `thm:coble-extra-node-normalized-limits` concerns the first projection $\pi_0$. The added `prop:extra-node-reverse-finite-fibre` concerns $\pi_1$ on the same graph, so it is not a re-use of the earlier fibre statement.
+The earlier opposite-projection paragraph inferred that separatedness identified a second resolved stable
+family merely from the intrinsic minimal resolution. That is not a valid inference from a central pair's
+shape or its marked class. One must also construct that normalized stable family, identify its central
+pair and stability, and prove coefficient-changing section-ring base change. Those steps were not proved.
+For that reason the reverse-finiteness assertion in `9716b3343a` has been withdrawn. The intrinsic
+quarter singularity and marking reconstruction is still correct, but by itself it does not establish
+finiteness of the opposite projection.
 
-The contracted model has exactly one $1/4(1,1)$ point among its singularities (the others are $A_1$).
-Resolving that point recovers the normalized resolved surface. Its marking is recovered by the full Cartier formula
-\[
-\mu_C^*\bar W=W_D+C/2,\qquad W_D=\mu_C^*\bar W-C/2.
-\]
-The Wahl discrepancy is $-1/2$, and $K_{F_0}+C/2=0$, so torsion-free Pic recovers $h=(W_D+C/2)/2$. This
-identifies a unique normalized resolved class. Every normalized graph point over the contracted point
-comes from an actual generic-$U$ stable degeneration through the normalized marked stack; its resolved
-class is therefore that same class. Normalization fibres are finite, hence $\pi_1^{-1}(z)$ is finite.
-No unibranching is asserted. No new programor numerical search was used.
+The precise open family-level obstruction is now `qst:extra-node-reverse-fibre`: actual normalized stable
+families through a graph point above the contracted endpoint, or distinguishing traits with equal
+contracted but unequal normalized resolved classes. This affects no forward statement in
+`thm:coble-extra-node-normalized-limits`, and no global Type II/III statement is made.
