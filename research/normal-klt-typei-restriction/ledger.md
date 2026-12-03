@@ -1,0 +1,6 @@
+1. OPEN [goal]: Prove the normal-klt/Type I canonical-cover and Coble-period restriction and the off-support strictly-lc consequence, with all source hypotheses checked and no Type II/III existence or zero-degree claim — problem.md
+2. TRIED #1: The initial Artin-resolution draft incorrectly inferred K3 fibres without minimality; replace it by Wahl's simultaneous minimal RDP resolutions and pointwise cover wording, and resubmit for independent review — checks/3-defect.md
+3. PROVED #1: Normal klt contracted endpoints have Type I K3-monodromy by the trait-flat index cover, CKM discrepancy classification, Wahl simultaneous minimal RDP resolution, and actual anti-invariant K3 VHS; genuine normal Type II/III endpoints are strictly lc off the branch support, with no existence or zero-degree claim — checks/2-proof.md
+4. CHECK #3 [model]: PASS: all three independent directions accepted after source reading—cover/CKM, Wahl simultaneous-minimal-resolution and actual VHS/Type I, and exact off-branch/scope analysis; the Artin-minimality and isolated-point defects are repaired — checks/4-model.md
+5. CHECK #3 [self]: PASS: item-by-item independent source reading of the cover construction, K3 potential good reduction, actual VHS, off-branch discrepancy and preserved full scope — checks/5-read.md
+- checkpoint after #5: progress
