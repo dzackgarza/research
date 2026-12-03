@@ -1592,6 +1592,29 @@ For example, after introducing the plane models and the Coble surfaces, write
 $12{,}951{,}552$.” Appending “and is not a birational presentation” makes
 the reader look for a birationality claim the passage never made.
 
+One recurring form has two clauses. The first reports what the preceding
+sentence accomplished. The second disowns a stronger claim. In the research
+statement, “This specifies the arithmetic target” looks back at a displayed
+map whose codomain the reader can already see. “Without asserting that the
+Heegner image is embedded or normal” then asks the reader to consider two
+properties whose truth the passage has no occasion to decide. The subject
+has shifted from the map to the writer's conduct in describing it.
+
+This pattern can extend across a paragraph. A formula states the result,
+the next sentence explains why the writer stopped there, and the next
+distinguishes the result from an interpretation discarded in an earlier
+draft. Read those sentences together. What would a reader learn about the
+object by keeping them? If their only contribution is a record of the
+writer's caution, delete them and let the argument proceed from the formula.
+Preserve any live question about the proof in a working comment for the
+collaborator who will return to it.
+
+Judge a qualification by its role in the argument. If a later deduction
+requires normality, identify that deduction and state the hypothesis where
+it is used. If the passage only identifies a codomain, the displayed map
+already does that work. Apply this test to each recurrence, including ones
+phrased affirmatively or spread over several sentences.
+
 ## Detailed Documentation References
 
 - **Writing guidelines**: [mathematical writing policy](https://github.com/dzackgarza/ai/blob/main/opencode/skills/mathematics/writing/policy/policy.md), with the [writing house conventions](#writing-house-conventions) above
