@@ -46,7 +46,7 @@ Research: [research#665](https://github.com/dzackgarza/research/issues/665), [re
 
 On the common dense locus of contracted degree-two pairs $(Z,\eps\bar W)$, the pair recovers its minimal resolution $S$, exceptional curve $C$, strict transform $W$, and numerical class $h$ from $2h=W-K_S$; this is @cor:coble-degree-two-ksba-normalization. The canonical-cover root gerbe must be retained when comparing groupoids, rather than declaring a unique cover object over an arbitrary base.
 
-For the independently specified auxiliary direct functors, prove that the cover, auxiliary involution, divisor and contraction data are recovered on the asserted locus, and determine their isomorphism sheaves and exact essential images (@prob:projective-coverage and @prob:cover-singular-equivalence). The reflected three-label comparison supplies the geometric auxiliary involution on its stated domain; the unreflected cohomological representative excluded in @cor:no-del-pezzo-involution-coble-cover is a different choice and is not a general obstruction. Prove the resulting generic reconstruction and its compatibility in families with the fixed functors. The finite birational coarse comparison already proved for the contracted closure is an input, not the stack-level reconstruction theorem.
+For the independently specified auxiliary direct functors, the cover and auxiliary-involution data, their automorphism sheaves and their exact essential image are determined in @thm:direct-projective-essential-image, and the classical locus in @cor:direct-classical-coverage-fails; the divisor and contraction data are recovered on the asserted locus by @cor:coble-degree-two-ksba-normalization, and the remaining isomorphism-sheaf and relative comparison is @prob:cover-singular-equivalence. The reflected three-label comparison supplies the geometric auxiliary involution on its stated domain; the unreflected cohomological representative excluded in @cor:no-del-pezzo-involution-coble-cover is a different choice and is not a general obstruction. The finite birational coarse comparison already proved for the contracted closure is an input, not the stack-level reconstruction theorem.
 :::
 
 ::: {.theorem #prob:A5 title="A5. Equivariant integral restriction at every cusp flag"}
@@ -135,11 +135,11 @@ Only after the autonomous compactification theorem is proved does one compare it
 
 The following results are required in order.
 
-::: {.problem #prob:B21 title="B2.1. Direct projective-model theorem"}
+::: {.problem #prob:B21 title="B2.1. The universal family over the direct locus and its divisors"}
 
 Research: [research#665](https://github.com/dzackgarza/research/issues/665).
 
-The nodal invariant $(4,4)$ construction defines the complete generic direct Coble family and its universal divisors.
+The nodal invariant $(4,4)$ construction defines the complete generic direct Coble family and its universal divisors. Its *essential image, fibres and automorphism data* are now @thm:direct-projective-essential-image, and the classical-locus failure is @cor:direct-classical-coverage-fails: the image is the objects whose period lies in $O$, and it is not the whole classical or wider smooth locus. What remains here is the family-level statement those results do not assert: a universal family over the direct locus with its relative divisors, and a projective model presenting the periods on the excluded square-$(-4)$ walls.
 :::
 
 ::: {.problem #prob:B22 title="B2.2. Intrinsic reconstruction theorem"}
@@ -175,7 +175,7 @@ O=D\setminus\left(
 \]
 Every class in $\mathcal B$ has a vector $v$ occurring in the second union. This arrangement is nonempty and locally finite, and $O$ is connected and dense. The unmarked period image is $O/\Gamma_{\mathrm{lab}}$, with the chamber-free positive-component group of @thm:B25. A quotient presentation of the unmarked stack must retain the kernel of the ambient label action, rather than replacing that ambient group by its image on $T$ without checking inertia.
 
-This is the period theorem for the actual auxiliary one-node cover tuples. Its comparison with the independently defined intrinsic Coble, contracted-pair and broader ADE functors remains @prob:projective-coverage and @prob:cover-singular-equivalence.
+This is the period theorem for the actual auxiliary one-node cover tuples. Its comparison with the independently defined intrinsic degree-two Coble functor --- the essential image, the fibres and the automorphism data --- is @thm:direct-projective-essential-image and @cor:direct-classical-coverage-fails; the contracted-pair and broader ADE comparisons remain @prob:cover-singular-equivalence.
 :::
 
 ::: {.proof}

@@ -61,7 +61,7 @@ The first strategy uses more existing geometry, but it requires careful normaliz
 
 The [goal and dependency table](#sec-coble-goals-and-dependencies) is the common order for this chapter and the GitHub tree. Its first input is the actual surface, cover, polarization and contracted-pair functors. Two branches then supply the stable-model construction:
 
-- Geometric comparison supplies the relative divisor, involutions, contractions and the relation to the intended Coble objects (@prob:projective-coverage, @prob:cover-singular-equivalence, @prob:period-diagram).
+- Geometric comparison supplies the relative divisor, involutions, contractions and the relation to the intended Coble objects (@thm:direct-projective-essential-image, @cor:direct-classical-coverage-fails, @prob:cover-singular-equivalence, @prob:period-diagram).
 - Integral cusp classification supplies the acting group, cusp stabilizer images and complete chambers; those supply the affine data, surgeries and compatible triangulations (@prob:coxeter-completeness, @prob:affine-realization).
 
 The branches meet at equivariant Kulikov and divisor models, the dlt quotient and the stable contraction (@prob:algebraic-extension, @prob:dlt-quotient, @prob:stable-proj). Their component classification and geometric constancy statements then supply the direct semifan and KSBA comparison (@prob:component-classification, @prob:direct-semifan, @prob:autonomous-theorem, @prob:comparison-theorem). The final comparison cannot be a prerequisite of the degeneration construction that it uses.
@@ -77,7 +77,7 @@ The table lists each statement, whether it is proved, and the section that prove
 | Local invariant $(4,4)$ node construction | established | @sec-invariant-system |
 | Local $\frac{1}{4}(1,1)$ quotient | established | @sec-cover-quotient |
 | Explicit equivariant smoothing | established for the projective family | @sec-equivariant-smoothing |
-| Coverage of the complete Coble locus | required theorem | @sec-projective-coverage |
+| Coverage by the projective presentation | exact: the essential image is the objects of period in $O$, with singleton fibres and the Klein-four automorphisms (@thm:direct-projective-essential-image); it is a proper subset of the classical locus (@cor:direct-classical-coverage-fails); the family-level statement remains @prob:B21 | @sec-projective-coverage |
 | The direct period image misses every $(-2)$-Heegner divisor of $T_\Co$ | proved | @thm:direct-period-misses-root-walls |
 | Target theorem A, first clause | the cover-stack universal monodromy and smooth period loci are established in @thm:gamma-co-is-the-stack-monodromy and @lem:d2-degree-two-base; the auxiliary direct functor, its coarse image and stack comparison remain @prob:cover-singular-equivalence and @prob:period-diagram | @sec-autonomous-target |
 | Target theorem A, clause three, the cusps | the cusp lattice is one lattice at every cusp (@thm:one-cusp-lattice), computed at the four public representatives: rank $9$, determinant $512$, signature $(1,8)$, $2$-elementary with $a=9$, $\delta=1$, that is $I_{1,8}(2)$ (`computations/reports/coble_671-four-cusps-run.txt`); the cusps themselves are four $0$-cusps and seven $1$-cusps (@prop:coble-cong-point-stabilizer(3), @cor:coble-heegner-integral-plane-descent), and the semifans at the four $0$-cusps are @thm:coble-pair-semifan | @sec-autonomous-target |
