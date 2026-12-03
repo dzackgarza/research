@@ -1,37 +1,36 @@
 Intended comment for research#665 (the issue connector here is read-only; the orchestrator posts it).
 
-## Round four: the two residual proof defects of the third review
+## Round five: the three local corrections of the fourth review
 
-Base `a8d7250636162714941ee007ab96d5990c069bb6`; new isolated worktree of the shared checkout; runs `814b13bf`, `0b477f2e` and `e6979147` are all completed and none was advanced. This round runs as `a3e0e67e` on the same objective and issue.
+Base `d9910520b373dce2a62fdd8891f4fe1bba006a71`; new isolated worktree of the shared checkout; runs `814b13bf`, `0b477f2e`, `e6979147`, `a3e0e67e` are all completed and none was advanced. This round runs as `a6584377` on the same objective and issue.
 
-**1. The false Stein assertion is removed; the Proj proof is the one used.**
-The sentence claiming that $c$ is the Stein factorisation of its own restriction to $X\setminus E$ is deleted. The proof now runs as follows. Item 3 of `def:resolved-coble-cover-tuple` gives $h=c^*A$ with $A$ relatively ample on $X^\sharp$ — that is the only hypothesis. Take the canonical branch-normalized representative $L$ of $h$ (`thm:coble-branch-normalized-picard`) and a representative $\mathfrak a$ of $A$. Since $X^\sharp$ is smooth off its single $\frac14(1,1)$-type point and normal there and $c$ is proper birational, $c_*\mathcal O_X=\mathcal O_{X^\sharp}$, so the projection formula gives $c_*L^m\cong\mathfrak a^m$ for every $m\ge0$, and
+**1. Singularity type and representative (`prop:second-involution-fibre`, proof item 1).**
+- The unique singularity of $X^\sharp$ is now described correctly: $c$ contracts $E$ to a single $A_1$ point (item 2 of `def:resolved-coble-cover-tuple`), so $X^\sharp$ is smooth away from that point and has an ordinary double point there, hence is normal. The $\frac14(1,1)$ type is *not* asserted here; it belongs to the Coble quotient $X^\sharp/\iota_{\mathrm{Co}}$, where the page's own local calculation puts it.
+- The canonical branch-normalized representative is no longer invoked on $X$. It is stated that the representative needed is any line representative $L$ of $h$ on $X$, which is isomorphic to $c^*\mathfrak a$ for a representative $\mathfrak a$ of $A$ because $h=c^*A$; that `thm:coble-branch-normalized-picard` is a statement about the Coble quotient $S$ and is not needed.
+
+**2. Arbitrary rescaling replaced by a line-linearized graded-algebra map.**
+The sentence "Proj is unchanged by rescaling in each graded degree" is gone. Since $\sigma_X^*h=h$, the proof now *chooses* a line-bundle isomorphism $\sigma_X^*L\cong L$; it induces, degree by degree and compatibly with multiplication, a graded $\mathbb C$-algebra automorphism of $R=\bigoplus_mH^0(X,L^m)$, hence $\sigma^\sharp$ on $X^\sharp=\operatorname{Proj}R$; on a principal open $D_+(s)$ the induced map is the substitution from that graded map, so the canonical section-ring morphisms commute with it and $c\,\sigma_X=\sigma^\sharp c$. A different choice of line isomorphism differs by a scalar $\lambda$ and rescales the degree-$m$ summand by $\lambda^m$, which *is* graded and acts trivially on Proj; the text says explicitly that independent scalars in different degrees would not be graded and are not used. Composing the chosen isomorphisms gives $(\sigma\tau)^\sharp=\sigma^\sharp\tau^\sharp$. The transported pair is checked as before, including
 $$
-\operatorname{Proj}\bigoplus_{m\ge0}c_*L^m\;\cong\;\operatorname{Proj}\bigoplus_{m\ge0}\mathfrak a^m\;\cong\;X^\sharp
+(c')^*\bigl((\sigma^\sharp{}^{-1})^*A\bigr)=(\sigma_X^{-1})^*c^*A=(\sigma_X^{-1})^*h=h
 $$
-with $c$ recovered as the section-ring morphism. The text says explicitly that this is the section-ring and uniqueness argument of `thm:coble-relative-degree-two-contraction` applied in the form in which its hypotheses hold here, with $c$ and $L$ in place of the surface morphism and $L_h$, and that the displayed $S\to Z$ formula of that theorem is not literally this morphism and is not quoted as such. An automorphism of the object acts on $c_*L^m$ up to scalars in each graded degree, Proj is unchanged by that, so $\sigma^\sharp$ exists with $c\,\sigma_X=\sigma^\sharp c$ and $(\sigma\tau)^\sharp=\sigma^\sharp\tau^\sharp$; the transported pair is checked against the four items, including that $h$ is the pullback of $(\sigma^\sharp{}^{-1})^*A$ through $\sigma^\sharp c\,\sigma_X^{-1}$. Transport, stabiliser and the index formula are retained with this source.
+for $c'=\sigma^\sharp c\,\sigma_X^{-1}$, so $h$ is the pullback of the relatively ample class $(\sigma^\sharp{}^{-1})^*A$ through $c'$. The orbit, stabiliser and index formula are kept with this proof.
 
-**2. The fppf statement is sheaf-valued, and the quotient claim is scoped.**
-- The arrows over $S$ are now written $\widetilde G(S)=G(S)\times\mathcal O_S^\times(S)$ with $G$ the group scheme $C_{\operatorname{Aut}(Y)}(\tau)$. The text notes that this is not $G(\mathbb C)$ times base units and gives the review's own example: over $\mathbb C[u,u^{-1}]$ the family $(x,y)\mapsto(ux,y)$ is an element of $G(S)$ carrying the family of equations $f$ to $g_u\cdot f$.
-- A new item (3) states the definition: the presented locus over $\mathbb C$-schemes has objects the sections $f\in V^\circ(S)$ of the fixed $L_S^2$ with one node per fibre, together with the double cover $\operatorname{Spec}(\mathcal O\oplus L_S^{-1})$ and its deck involution, and arrows $\widetilde G(S)$ — which item (2) identifies with the isomorphisms of those covers, over an arbitrary base.
-- The item then says what is *not* asserted: that every double cover of $Y\times S$ carrying a $\tau$-lift is presented. Such a cover has eigensheaf $\mathcal M$ with $\mathcal M^{\otimes2}\cong\mathcal O(C)$, and nothing forces $\mathcal M$ to be $L_S^{-1}$ up to a pullback from $S$; when it is not, $C$ is not a section of $L_S^2$. Over a geometric point $\operatorname{Pic}(S)=0$ and there is no gap, which is why the pointwise results stand.
-- The gerbe item and the deck-rigidification item are now stated about the presented locus of (3), and `rmk:direct-coverage-scope` gains a bullet recording the open comparison: the fppf-local transitions, their cocycle, and the effective descent of the cover, deck data and covering line for the larger moduli problem. `writing/open-questions.md` and the historical-refutation remark are scoped the same way. No place now claims the complete presented quotient for arbitrary fppf forms.
-- The example $z^2=f$ versus $z^2=uf$ over $\mathbb C[u,u^{-1}]$ remains, and is compatible with the sheaf-valued statement: the two agree fibrewise and need a unit with square $u$ that the base does not have.
+**3. Covering-$g$ wording, and the example proved for all $(g,t)$.**
+- The isomorphism is now said to *cover* an automorphism $g\in G(S)$ of $(Y,\tau)_S$ — a $g$-semilinear isomorphism of the algebras — and the text says that commuting with the projection to $Y\times S$ would force $g=\mathrm{id}$ and leave only the deck.
+- The example $z^2=f$ versus $z^2=uf$ over $\mathbb C[u,u^{-1}]$ is now complete. For $f$ in the open subset of item (5), an isomorphism would give $g\in G(S)$, $t\in\mathcal O_S^\times(S)$ with $uf=t^2(g\cdot f)$; then $[g(s)\cdot f]=[f]$ at every point, so $g$ takes values in the stabiliser of $[f]$ in $G$, which item (5) computes as $\langle\tau\rangle$; a morphism from the connected $S$ to a constant finite group is constant, and $\tau$ fixes $f$, so $g\cdot f=f$ and $t^2=u$, which does not exist. This excludes every pair $(g,t)$, not only $g=\mathrm{id}$.
 
-**Also corrected (wording).** $U$ is now defined as the union over the four fixed points of an open subset of the hyperplane of sections through that point, rather than as an open subset of the whole projective space; the inertia computation is unchanged.
-
-The four repaired findings and every previously accepted pointwise result are untouched: marked-period injectivity with the $h^{-1}$ action, generic inertia, the 45 discriminant-class scope, the deck-only $\mathcal C_2$ clause, the geometric-point essential image and its $\mathcal C_2$ consequence, the classical counterexample, the denominator and nesting, the Klein-four inclusion, the corrected kernels, the split arrow computation and the intrinsic $A\cdot v=0$ obstruction.
+Preserved unchanged: the scoped presented-locus action groupoid and deck rigidification, marked-period injectivity, generic inertia, the 45-class scope, the deck-only $\mathcal C_2$ clause, the geometric-point essential image and its $\mathcal C_2$ consequence, the classical counterexample, the denominator and nesting, the Klein-four inclusion, the corrected kernels, the split arrow equation and the intrinsic $A\cdot v=0$ obstruction.
 
 ## Checks
 
-`docs_check --source`: the same 45 pre-existing findings as at the base, none on a touched page. One-page render through the isolated `docs-lint` path (`DOCS_LINT=1`, `--output-dir .tmp/lint4`) printed `Output created: ../../../.tmp/lint4/coble/heegner-report/coble-heegner-research-report/direct-coble-geometry.html` with no Pandoc error. No whole-suite gate, no long computation.
+`docs_check --source`: the same 45 pre-existing findings as at the base, none on a touched page. One-page render through the isolated `docs-lint` path (`DOCS_LINT=1`, `--output-dir .tmp/lint5`): `Output created`, no Pandoc error. No whole-suite gate, no long computation.
 
 ## Still open in research#665
 
-1. Arbitrary-base families and 2-fibres.
-2. Full automorphism groups and sheaves, and whether $\operatorname{Aut}(Y)=\operatorname{im}(\operatorname{Aut}(b)\to\operatorname{Aut}(Y))$.
+1. Arbitrary-base enriched families and 2-fibres.
+2. Full automorphism groups and sheaves, and whether $\operatorname{Aut}(Y)=\operatorname{im}(\operatorname{Aut}(b)\to\operatorname{Aut}(Y))$ (equivalently whether $T(Y)$ is a singleton).
 3. The universal direct family with its relative divisors.
-4. The actual excluded-wall replacement construction.
-5. The comparison of the presented locus with the moduli of all double covers of $Y\times S$ carrying a $\tau$-lift, including the descent argument.
+4. The larger fppf comparison: fppf-local transitions, their cocycle, effective descent, and comparison with all double covers of $Y\times S$ admitting a $\tau$-lift.
+5. The actual excluded-wall replacement construction, with its involutions, replacement polarization, branch and contraction data, essential image and fibres.
 
-Independent acceptance is a fresh review; nothing here certifies it and the issue is not closed.
+The historical ordinary-centralizer and full-period formulations remain refuted. Independent acceptance is a fresh review; nothing here certifies it and the issue is not closed.
