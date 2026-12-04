@@ -143,3 +143,59 @@ proof as six paragraphs.
   direct-moduli-functors-arithmetic-groups-and-period-spaces.md: 556 lines, 68 block delimiters,
   23 block ids, none duplicated.
 =====================================================================
+
+=====================================================================
+Repair round 3: scheme representability on the chart, Picard-space equalizer,
+rigidity premise, and the derived analytic contraction
+---------------------------------------------------------------------
+Per adjudication 7405845369. Base 106561fc; edited the moduli-functors page only.
+
+The four repairs, each with the sources read before use:
+  (1) Nitsure Theorem 5.23 is restored *on the fppf chart* only, where the base is a locally
+      Noetherian scheme and the families are projective flat of finite presentation, so the Hom
+      scheme exists and Isom is an open subscheme of it by [@stacks-0DPP]. The chart's Isom
+      schemes are used for j and for the comparison Isom. SGA 3 XII 9.8 (fixed locus) is applied
+      on the chart and then descended: Fix commutes with base change as the equalizer, its ideal
+      is invertible after the fppf base change and invertibility descends [@stacks-04W8], and
+      flatness over the base is fpqc local [@stacks-02L2] (Lemma 35.23.17, read: "the property
+      f is flat is fpqc local on the base").
+  (2) The h^0-semicontinuity argument is deleted. g_S^* h_S = h_S, equivalently g_X^* h = h, is
+      now the preimage of the zero section under g -> g^*h - h into Pic_{X/B'}: that space is an
+      algebraic space by [@stacks-0D2C] (Proposition 99.11.8, read: f flat, f.p., proper and
+      O_T -> f_{T,*}O_{X_T} an isomorphism for all T over B), separated over B' by [@stacks-0DNJ]
+      (Lemma 108.9.4, read: integral geometric fibres imply Pic_{X/B} -> B separated), and its
+      zero section is a closed immersion by [@stacks-03KP] (Lemma 67.4.7, read: a section of a
+      separated morphism is a closed immersion). So the condition is a closed subfunctor stable
+      under arbitrary base change. The normalized L_{h_S} and L = q^* L_{h_S} are retained and
+      used where an actual line bundle is needed.
+  (3) The rigidity lemma is kept, and its geometric-point premise is now proved: phi descends to
+      B'^an by the uniqueness in the fine-moduli property of thm:B24, so over B'^an the analytic
+      tuple is identified with the analytification of the algebraic one; pulling back to
+      V = B~ x_B' B~, the two automorphisms (g_1)_v, (g_2)_v at a C-point v have equal
+      analytifications and hence are equal by SGA 1, Expose XII, Corollaire 2.3 on the fibre
+      scheme X_v. The same conversion supplies the analytic-cocycle comparison for the comparison
+      Isom before its algebraic descent.
+  (4) The contraction comparison is no longer merely fibrewise: Rc^an_* O = O is proved
+      universally by the argument of step 4 of the proof of thm:coble-relative-degree-two-
+      contraction (Tor-independent derived base change over flat families, bounded coherent cone
+      of the unit, derived Nakayama on its highest nonzero cohomology, and the same after base
+      change), the only positive-dimensional fibre being E_b = P^1 with H^1(O) = 0. Only then are
+      the two contractions identified, by the categorical universal property. The algebraic Proj
+      is stated to be the Proj of a quasi-coherent graded O_{B'}-algebra, hence a scheme, and the
+      ordinary scheme Proj on the chart.
+
+$ python3 scripts/docs_check.py --source    (exits 1 on the pre-existing findings)
+---------------------------------------------------------------------
+docs-check: 45 findings, identical after sorting to the run on a clean worktree at 106561fc
+(diffed, not counted); nothing on the touched page.
+
+$ cd writing/.book && DOCS_LINT=1 uvx --from quarto-cli quarto render <page> --to html \
+    --output-dir .tmp/lint665g
+---------------------------------------------------------------------
+Output created, exit 0; no Pandoc diagnostic, no undefined macro, no math input error. The six new
+[@stacks-...] keys (0D24, 0D2C, 0DNJ, 03KP, 04W8, 02L2) resolve to stacks.math.columbia.edu/tag/...
+and "@stacks-" does not occur in the output. The proposition renders as one ordered list of six
+items; the proof as six paragraphs.
+  direct-moduli-functors-arithmetic-groups-and-period-spaces.md: 555 lines, 68 block delimiters,
+  23 block ids, none duplicated.
+=====================================================================

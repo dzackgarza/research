@@ -175,3 +175,23 @@ What remains open in this unit, stated as such: unmarked $2$-fibres (the descend
 automorphisms), the essential image and automorphism sheaves of $\mathfrak F_{\mathrm{all}}$, fppf
 descent for the complete $\mathcal J_Y$ data, the arrow-class comparison behind $T(Y)$, the larger
 fppf comparison, and the excluded walls.
+
+---
+
+## Status after the third review (issue comment 7405845369)
+
+Repaired: (1) Nitsure, Theorem 5.23, is restored **on the fppf chart only**, where the base is
+locally Noetherian and the families are projective flat of finite presentation, and the chart's
+Isom schemes are used for both $j$ and the comparison Isom; SGA 3, Exposé XII, Corollaire 9.8 is
+applied on the chart and descended (ideal invertibility by `[@stacks-04W8]`, flatness by
+`[@stacks-02L2]`). (2) The $h^0$ semicontinuity argument is deleted in favour of the preimage of the
+zero section in the separated relative Picard space (`[@stacks-0D2C]`, `[@stacks-0DNJ]`,
+`[@stacks-03KP]`). (3) The rigidity lemma's geometric-point premise is now proved from the descent of
+$\varphi$ by fine-moduli uniqueness and SGA 1, Exposé XII, Corollaire 2.3 on the fibre schemes; the
+analytic cocycle comparison is supplied the same way. (4) $Rc^{\mathrm{an}}_*\mathcal O=\mathcal O$
+is derived universally as in step 4 of the proof of `thm:coble-relative-degree-two-contraction`
+before the two contractions are identified.
+
+Still open, unchanged: unmarked $2$-fibres, the essential image and automorphism sheaves of
+$\mathfrak F_{\mathrm{all}}$, fppf descent for the complete $\mathcal J_Y$ data, the arrow-class
+comparison behind $T(Y)$, the larger fppf comparison, and the excluded walls.
