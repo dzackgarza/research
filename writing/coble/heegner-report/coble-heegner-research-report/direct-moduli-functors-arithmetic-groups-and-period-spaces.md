@@ -39,7 +39,7 @@ Keep $F:\mathfrak R_2\to\mathcal K_2$ of @prop:enriched-forgetful-two-fibres, an
 2. *The necessary condition and the period locus.* A section restricts to a section at every geometric point, so a necessary condition is that every geometric fibre of $Y$ have period in $O$: outside that locus every fibre category is empty, by @prop:enriched-forgetful-two-fibres(1) with @thm:direct-projective-essential-image(1). Hence the essential image is contained in the objects all of whose geometric fibres have period in $O$, and no object with a fibre of period outside $O$ lies in it.
 3. *The criterion: local existence plus descent of the object.* Let $B'\to B$ be an fppf cover and $\xi'$ an object of $\mathfrak R_2$ over $Y_{B'}$. It descends to an object over $Y$ exactly when it carries a descent datum: an isomorphism $\varphi:\mathrm{pr}_1^*\xi'\to\mathrm{pr}_2^*\xi'$ over $Y_{B'\times_BB'}$ satisfying the cocycle on $B'\times_BB'\times_BB'$. Such a $\varphi$ is a section of the Isom sheaf $\underline{\mathrm{Isom}}(\mathrm{pr}_1^*\xi',\mathrm{pr}_2^*\xi')$ over $B'\times_BB'$, that is a morphism between the two object-sections — not a further object-section of $\mathcal J_Y$ — and by the stack property of $\mathfrak R_2$ an effective descent datum gives exactly one isomorphism class of sections over $B$. So on an arbitrary base the essential image consists of those $Y$ whose geometric fibres have period in $O$ and over which some fppf-local object carries such a compatible family of Isom-sheaf sections.
 4. *Two bases where this is decided.* (a) For $B=\Spec\bC$ the answer is exact: $Y$ lies in the essential image if and only if its period lies in $O$, which is @thm:direct-projective-essential-image(1). (b) For a constant family $Y=Y_0\times B$ a section over $B$ exists if and only if one exists over $\Spec\bC$, by restriction to a point and by pullback along $B\to\Spec\bC$; so on this class the essential image is exactly the period locus, and $\mathcal J_Y$ is nonempty exactly when the period of $Y_0$ lies in $O$. It is *not* claimed that $\mathcal J_Y$ is then equivalent to the complex-point fibre $F^{-1}(Y_0)$ of @prop:enriched-forgetful-two-fibres: a section over $B$ need not be constant, and no such comparison is made.
-5. *What is missing for a general base.* Neither (2) nor the geometric-point computation of @prop:enriched-forgetful-two-fibres(1) produces an object even fppf-locally over a non-constant family, and none is produced here: what is missing is a natural assignment of pairs $(j,c)$ to families with period in $O$, equivalently a supply of local objects for (3). Accordingly the essential image on a general base is asserted neither to be the whole period locus nor to be smaller, and the induced 2-fibres there are left open.
+5. *What is missing for a general base.* Neither (2) nor the geometric-point computation of @prop:enriched-forgetful-two-fibres(1) produces an object even fppf-locally over a non-constant family, and none is produced here: what is missing is a natural assignment of pairs $(j,c)$ to families with period in $O$, equivalently a supply of local objects for (3). That question is reduced in @prop:general-base-local-objects to the representability and flatness of the $(j,c)$-functor over $B$. Accordingly the essential image on a general base is asserted neither to be the whole period locus nor to be smaller, and the induced 2-fibres there are left open.
 :::
 
 ::: {.proof}
@@ -183,6 +183,33 @@ on every geometric fibre.
 
 *6.* records the scope.
 :::
+
+::: {.proposition #prop:general-base-local-objects title="Local objects over a general base: the reduction to flatness of the $(j,c)$-functor"}
+
+Let $B$ be a locally Noetherian complex scheme and $Y=(q:X\to S,\iota,h_S)$ an object of $\mathcal K_2(B)$ whose geometric fibres have period in $O$. Then:
+
+1. *The functor.* Let $\mathcal J_Y$ be the functor on $B$-schemes whose value at $B'\to B$ is the set of pairs $(j,c)$ on $Y_{B'}$ satisfying the four items of @def:resolved-coble-cover-tuple and natural in $B'$; these are exactly the objects of $\mathfrak R_2$ over $Y$ and the elements of the fibre $\mathcal J_Y(B')$ of @prop:enriched-essential-image-sections. It is an fppf sheaf and a locally closed subfunctor of the relative automorphism functor of $X$ over $B$, cut out by the finitely many conditions $j^2=\mathrm{id}$, $j\iota=\iota j$, that $j$ act by $-1$ on $\omega_{X/B}$, that $j^*h_S=h_S$, that $c$ be the contraction of the fixed curve $E$ of $\iota$, and that $j$ commute with it.
+2. *The fibres.* At a geometric point $b$ of $B$ the value $\mathcal J_Y(b)$ is the set $T(Y_b)$ of @prop:second-involution-fibre, and it is nonempty because the period lies in $O$: that is @prop:enriched-forgetful-two-fibres(1) with @thm:direct-projective-essential-image(1). Fibrewise nonemptiness alone does **not** produce a section: a quasi-finite nonempty morphism of $B$-schemes need not have one.
+3. *A sufficient condition for fppf-local objects.* Suppose $\mathcal J_Y$ is representable by a $B$-scheme which is flat, locally of finite presentation and surjective over $B$ --- equivalently, nonempty with those properties. Then $\mathcal J_Y\to B$ is itself an fppf cover, and the base change $\mathcal J_Y\times_B\mathcal J_Y\to\mathcal J_Y$ carries the diagonal section; so over $\mathcal J_Y$ there is the tautological pair, and local objects of $\mathcal J_Y$ exist fppf-locally on $B$, naturally under base change.
+4. *Descent, and the resulting image and 2-fibres.* Given such local objects, membership of $Y$ in the enriched essential image is decided by descent: the local object must carry a compatible family of sections of its Isom sheaf, effectively descending along the fppf cover, which is @prop:enriched-essential-image-sections(3) verbatim. When that holds, the 2-fibre at $Y$ consists of the descended objects and is described by @prop:enriched-two-fibres-over-a-base(1)--(2), with $\mathcal J_Y(B)$ as its object set.
+5. *What is missing, and what is not sufficient.* What is not proved is that $\mathcal J_Y$ is representable by such a scheme for an arbitrary $Y$: neither the representability nor the flatness and finite presentation over $B$ is established, and the geometric-point computation of @prop:enriched-forgetful-two-fibres(1) does not imply it, by (2). So the general-base assertion of @prop:enriched-essential-image-sections(5) is reduced to that statement about $\mathcal J_Y$ and is not decided here.
+6. *Not claimed.* Nothing here replaces the quantifier over $B$: the completed presented family gives objects only over the reduced presented opens, geometric-point and constant-family statements give none over a general $B$, and no arithmetic quotient, normalized restriction or KSBA space is substituted. The larger all-isomorphism target, the arrow-class comparison behind $T(Y)$, the larger fppf comparison and the excluded walls remain separate.
+:::
+
+::: {.proof}
+*1.* The four items are conditions of finite type on a morphism $X_{B'}\to X_{B'}$ over $Y_{B'}$: $j^2=\mathrm{id}$, commutation with $\iota$, the equality of two maps $\omega\to j^*\omega$, the equality of two relative Picard classes, and commutation with the contraction, which by @lem:d0-coble-stack-in-involution-stack is determined by the fixed curve. Equalizers of morphisms of schemes are locally closed, and the conditions are stable under base change, so the functor is a locally closed subfunctor of the relative automorphism functor and is an fppf sheaf because the conditions are.
+
+*2.* The identification with $T(Y_b)$ is the definition of that set; nonemptiness is @prop:enriched-forgetful-two-fibres(1). The failure of the converse is the standard one: a finite nonempty morphism such as a nontrivial double cover of $B$ has no section over $B$.
+
+*3.* Under the hypothesis $\mathcal J_Y\to B$ is flat, locally of finite presentation and surjective, hence an fppf covering. After the base change $\mathcal J_Y\to B$ the projection $\mathcal J_Y\times_B\mathcal J_Y\to\mathcal J_Y$ has the diagonal section, and the tautological element of $\mathcal J_Y(\mathcal J_Y)$ is the required local object.
+
+*4.* is @prop:enriched-essential-image-sections(3) and @prop:enriched-two-fibres-over-a-base(1)--(2), applied to the local object of (3).
+
+*5.* records that the hypothesis of (3) is exactly what is unproved, and (2) that the available geometric-point input cannot replace it.
+
+*6.* records the scope.
+:::
+
 
 
 
