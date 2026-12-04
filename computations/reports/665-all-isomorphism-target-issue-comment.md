@@ -9,41 +9,40 @@ and the coverage rows in `open-questions.md` and the research report.
 
 **Setting.** $\mathfrak F_{\mathrm{all}}$ is the groupoid whose objects are the tuples of
 `def:resolved-coble-cover-tuple` over an arbitrary locally Noetherian complex base and whose arrows
-are **all** isomorphisms of those tuples — commuting with $q$, $c$, $\pi$, $\iota$, $j$ and carrying
-$h_S$, the branch divisor and the two fixed loci. `thm:presented-tuple-automorphism-sheaf` is used
-only on its presented scope.
+are **all** isomorphisms of those tuples. `thm:presented-tuple-automorphism-sheaf` is used only on
+its presented scope.
 
 1. **The contraction is not extra data.** $c$ and $A=\mathcal O_{X^\sharp}(1)$ are the relative
-   section-ring construction of $h=q^*h_S$ with the canonical representative of
-   `thm:coble-branch-normalized-picard`: $X^\sharp=\operatorname{Proj}_B\bigoplus f_*L^m$, $c$ the
-   section-ring morphism, $c_*\mathcal O_X=\mathcal O_{X^\sharp}$ universally, $h=c^*A$. So an object
-   is determined by $(X\to S,\iota,j,h_S)$ and the contraction clauses are properties of it; a
-   morphism of the smaller data extends uniquely. The arrows are still all tuple isomorphisms.
-2. **Covering arrows are a subsheaf, not the whole sheaf, and no relabelling substitutes.**
-   $\underline{\mathrm{Aut}}$ of the presented objects is $\operatorname{Stab}_{\widetilde G}(f)$;
-   beyond them the covering-arrow sheaf is only a subsheaf of $\underline{\mathrm{Aut}}_{\mathfrak
-   F_{\mathrm{all}}}$, and $\mathfrak F_{\mathrm{all}}$ is not a quotient of covering arrows by
-   relabelling, a relabelling being a change of names on the same arrow set. Whether the two agree,
-   and whether every object carries a covering arrow, is the arrow-class comparison and stays open.
-3. **fppf descent holds for the complete objects and their morphisms.** The underlying family
-   descends `[@stacks-0D1G]`; $h_S$ descends as a section of the fppf-sheaf
-   $\mathrm{Pic}_{S/B}$ `[@stacks-0D24]` and its canonical representative descends by the
-   base-change clause of `thm:coble-branch-normalized-picard`; $\iota$ and $j$ descend by full
-   faithfulness, with the identities and two-form signs checked after the covering; the fixed-locus
-   conditions descend by fppf locality of invertibility `[@stacks-04W8]` and flatness
-   `[@stacks-02L2]`; the contraction descends by (1). Arrows likewise. Hence an fppf stack.
-4. **Isom sheaves and the diagonal are representable.** $\underline{\mathrm{Isom}}(\xi_1,\xi_2)$ is
-   the closed subfunctor of $\underline{\mathrm{Isom}}(X_1,X_2)\times\underline{\mathrm{Isom}}(S_1,S_2)$
-   — an algebraic space locally of finite presentation and separated `[@stacks-0DPL;
-   @stacks-0DPM; @stacks-0DPP]` — cut out by the tuple equations, the class condition being the
-   preimage of the zero section of the separated relative Picard space `[@stacks-0D2C;
-   @stacks-0DNJ; @stacks-03KP]`. Hence a representable diagonal.
-5. **What is missing: an atlas.** No smooth cover is constructed, so $\mathfrak F_{\mathrm{all}}$ is
-   not shown to be an algebraic stack in the atlas sense, and neither representability nor an
-   obstruction is claimed. The only candidate is the presented locus
-   $\mathcal P=[V^\circ/\widetilde G]\to\mathfrak F_{\mathrm{all}}$, whose essential surjectivity is
-   item 2's open question and whose smoothness is not proved. This is stated as the missing
-   construction rather than papered over.
+   section-ring construction of $h$ with the canonical representative of
+   `thm:coble-branch-normalized-picard`; objects are determined by $(X\to S,\iota,j,h_S)$, morphisms
+   of the smaller data extend uniquely, and the arrows stay all tuple isomorphisms.
+2. **Covering arrows, at the two scopes.** On presented objects the comparison is proved only as an
+   **inclusion** $\underline{\mathrm{Aut}}_{\mathfrak F_{\mathrm{all}}}(\xi)\hookrightarrow
+   \operatorname{Stab}_{\widetilde G}(f)$: the presented tuple of
+   `thm:presented-tuple-automorphism-sheaf` carries no $h_S$, and equality would require every
+   covering arrow to preserve $h_S$, which that theorem's item 3 reserves and which is not
+   established here. Beyond the presented objects **no covering-arrow sheaf is defined** — a
+   covering arrow is an arrow of $\mathcal P=[V^\circ/\widetilde G]$ attached to a supplied
+   presentation — so no subsheaf or equality statement is made there, and $\mathfrak F_{\mathrm{all}}$
+   is not a quotient of covering arrows by relabelling.
+3. **fppf descent of the complete objects and their morphisms**, with every $\mathcal K_2$ clause:
+   families by `[@stacks-0D1G]`; $q$ finite locally free of degree two, fppf-local in source and
+   target; the geometric K3/Coble fibre conditions, checked on geometric fibres; $h_S$ as a section
+   of the fppf sheaf $\mathrm{Pic}_{S/B}$ `[@stacks-0D24]` with its canonical representative
+   descending by the base-change clause of `thm:coble-branch-normalized-picard`; and the relative
+   condition on $A_f=f_*\omega^{-2}$ — invertibility, arbitrary base change, smooth geometrically
+   connected evaluation divisor — decided by `thm:coble-relative-branch-fitting-locus` with its
+   hypotheses checked (the Fitting ideal of the coherent $R^1f_*\omega^{-2}$ is fppf-local, and
+   membership in $\mathcal C$ is equivalent to its vanishing, hence checked on the cover).
+4. **Isom sheaves and the diagonal are representable**, cut out by exactly the compatibility
+   equations $q_2\sigma_X=\sigma_Sq_1$, $\sigma_X\iota_1=\iota_2\sigma_X$, $\sigma_Xj_1=j_2\sigma_X$,
+   the two-form signs and $\sigma_S^*h_{S,2}=h_{S,1}$. **No equation $\sigma_X^2=\mathrm{id}$ is
+   imposed**: it is undefined between distinct families, and an automorphism of a tuple need not be
+   an involution.
+5. **What is missing: an atlas.** No smooth cover is constructed, so algebraicity in the atlas sense
+   is not claimed, and neither representability nor an obstruction is asserted; the candidate
+   $\mathcal P\to\mathfrak F_{\mathrm{all}}$ has essential surjectivity equal to item 2's open
+   question and smoothness unproved.
 
 **Not substituted.** No arithmetic-group equality, ordinary centralizer quotient, normalized
 arithmetic restriction or contracted/non-stack moduli problem stands in for the geometric stack and

@@ -414,7 +414,7 @@ There is a relatively ample line $\mathfrak a$ on $X^\sharp$ with $L=c^*\mathfra
 2. On presented objects, all tuple arrows are the covering arrows computed in @thm:presented-tuple-automorphism-sheaf. Thus the presented construction defines a fully faithful morphism to $\mathfrak F_{\mathrm{all}}$ on its presented locus.
 3. Complete tuples and their arrows have effective fppf descent. Consequently this groupoid is an fppf stack, agreeing with its stackification.
 4. Its Isom sheaves and its diagonal are representable by algebraic spaces.
-5. The general presentation problem is to determine which objects admit the prescribed presented form fppf locally, and to construct a smooth surjective atlas for $\mathfrak F_{\mathrm{all}}$. For the map from the presented quotient $\mathcal P$, this includes its essential image and smoothness (@prob:B21).
+5. The general presentation problem is to determine which objects admit the prescribed presented form fppf locally, and to construct a smooth surjective atlas for $\mathfrak F_{\mathrm{all}}$. For the map from the presented quotient $\mathcal P$, this includes its essential image and smoothness (@prob:B21; @thm:atlas-inputs-for-the-presented-locus(3)--(4)).
 6. On the complex one-node invariant $(4,4)$ locus, the map forgetting $j,c$ preserves the full automorphism groups and has a unique enhancement over each object of period in $O$ (@prop:second-involution-fibre).
 :::
 
@@ -446,6 +446,34 @@ q_2\sigma_X=\sigma_Sq_1,\qquad
 \sigma_S^*h_{S,2}=h_{S,1}.
 $$
 The first three are closed equalities in relative morphism spaces with separated targets. For the last, the Coble family has $\OO_T\simeq f_{T*}\OO_{S_T}$ universally, by rationality of its geometric fibres and cohomology and base change. Its relative Picard functor is therefore an algebraic space [@stacks-0D2C]. Its geometrically integral fibres imply separatedness [@stacks-0DNJ], so its zero section is closed [@stacks-03KP]. The class condition is the inverse image of that zero section under $(\sigma_X,\sigma_S)\mapsto\sigma_S^*h_{S,2}-h_{S,1}$. The resulting closed subspace of $I$ is the tuple Isom space. Compatibility with the contraction follows from (1), and the fixed divisors are determined by the intertwined involutions. The diagonal has these Isom spaces as its base changes.
+:::
+
+::: {.theorem #thm:atlas-inputs-for-the-presented-locus title="Presented tuples and the atlas problem"}
+
+Let $\mathcal P=[V^\circ/\widetilde G]\to\mathfrak F_{\mathrm{all}}$ be the morphism of @thm:presented-family-representability and @thm:all-isomorphism-target. Then:
+
+1. *Isomorphisms of presented tuples.* For presented packages $B_f,B_{f'}$, the arrow map
+$$
+\underline{\mathrm{Isom}}_{\mathcal P}(f,f')\longrightarrow\underline{\mathrm{Isom}}_{\mathfrak F_{\mathrm{all}}}(B_f,B_{f'})
+$$
+is an isomorphism. In particular,
+$$
+\underline{\mathrm{Aut}}_{\mathfrak F_{\mathrm{all}}}(B_f)=\mathrm{Stab}_{\widetilde G}(f).
+$$
+2. *Full faithfulness.* The morphism $\mathcal P\to\mathfrak F_{\mathrm{all}}$ is fully faithful on all bases. Its image is the full subcategory of $\mathfrak F_{\mathrm{all}}$ on the presented objects.
+3. *Smoothness and essential surjectivity.* A fully faithful morphism of fppf stacks is a monomorphism; a smooth monomorphism of locally Noetherian algebraic stacks is an open immersion. Hence if $\mathcal P\to\mathfrak F_{\mathrm{all}}$ is smooth it is an open immersion, and it is an atlas only when it is an isomorphism, that is only when every object of $\mathfrak F_{\mathrm{all}}$ is presented. The atlas question for this map therefore reduces to essential surjectivity.
+4. *The presentation question.* Essential surjectivity asks whether every tuple of @def:resolved-coble-cover-tuple over a locally Noetherian complex base admits a plane invariant $(4,4)$ presentation, that is whether its contraction $\pi\circ c:X\to Y=\PP^1\times\PP^1$ with its branch section is carried by the displayed family over $V^\circ$. At geometric points the intrinsic reconstruction of @thm:direct-projective-essential-image(1) gives such a presentation: the complete linear system of the relative class, the section ring and the Stein factorisation recover $X^\sharp$, $c$, $Y$, $\pi$ and the branch section from the tuple, and a one-node invariant $(4,4)$ branch curve has its node at a fixed point of $\tau$. Over an arbitrary base the same reconstruction runs through the section ring and the Stein factorisation, which are base-change compatible, and requires the relative linear system of $A$ to be generated and of the expected rank over the base, so that the recovered double cover $\pi$ exists as a morphism of $B$-schemes rather than only fibrewise. The geometric-point reconstruction does not establish the required relative generation and rank. The atlas construction therefore requires this relative result; without it, this reconstruction does not establish the algebraicity of $\mathfrak F_{\mathrm{all}}$.
+5. *The intrinsic target.* The marked transfer and the unmarked essential image are not used to infer (4): they are statements about the enriched and unmarked targets and about marking covers, not about presentation of an arbitrary tuple. The wider relative and arithmetic comparisons are described in @rmk:direct-coverage-scope.
+:::
+
+::: {.proof}
+*1.* Let $\sigma:B_f\to B_{f'}$ be an isomorphism of presented packages. @thm:presented-tuple-automorphism-sheaf(1) identifies the isomorphism sheaf of presented packages with that of $\mathcal P$, so $\sigma$ is a covering arrow $(g,t)\in\widetilde G$, and its equation $t^2(g\cdot f)=f$ is what makes it an automorphism of the package; the class $h=c^*\OO_{X^\sharp}(1)$ is computed from the contraction and $A$, both of which are determined by the package by @thm:all-isomorphism-target(1), so $\sigma_X^*h_2=h_1$. Applying $q^*$ and using $q^*h_{S,i}=h_i$ gives $q^*(\sigma_S^*h_{S,2})=\sigma_X^*q^*h_{S,2}=\sigma_X^*h_2=h_1=q^*h_{S,1}$, and $q_*q^*=2\,\mathrm{id}$ on relative Picard classes makes $q^*$ injective, so $\sigma_S^*h_{S,2}=h_{S,1}$. An isomorphism of packages that also carries $h_S$ is an isomorphism of complete tuples, and conversely; hence the arrow map is bijective. The automorphism statement is the case $f=f'$.
+
+*2.* Full faithfulness on every base is (1) applied after base change, which is legitimate because the two Isom sheaves and $q^*$ all commute with base change.
+
+*3.* A fully faithful morphism is a monomorphism by definition of full faithfulness on fibre categories over every base. For a smooth monomorphism of algebraic stacks, choose a smooth atlas $U\to\mathcal P$; the composite $U\to\mathfrak F_{\mathrm{all}}$ is smooth, and its fibre product with itself over $\mathfrak F_{\mathrm{all}}$ is computed by the monomorphism property, which makes the induced map $U\to U\times_{\mathfrak F_{\mathrm{all}}}U$ an isomorphism; smoothness of the composite together with this gives that $U\to\mathfrak F_{\mathrm{all}}$ is a smooth monomorphism of algebraic spaces, and a smooth monomorphism of locally Noetherian algebraic spaces is an open immersion. So the image is an open substack, and the morphism is an atlas exactly when the open substack is everything.
+
+*4.* The reconstruction at a geometric point is @thm:direct-projective-essential-image(1) together with the identification of the branch curve's node with a corner: $\tau$ preserves the branch curve, so it permutes its singular points, and a single node is therefore fixed, hence one of the four fixed points of $\tau$ on $\PP^1\times\PP^1$, which $G$ moves to any other. Relatively, the section ring of $A$ and the Stein factorisation are formed degree by degree and commute with base change by @thm:coble-relative-degree-two-contraction(1), so $X^\sharp$, $c$ and the Stein factor are recovered over $B$; the remaining condition is that the degree-one part of the recovered graded algebra is generated in the degrees needed to define $\pi$ over $B$ with the expected fibre rank.
 :::
 
 ::: {.remark #rmk:direct-coverage-scope title="The direct image and relative comparisons"}

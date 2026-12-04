@@ -1,0 +1,44 @@
+research#665 -- verification record for thm:atlas-inputs-for-the-presented-locus
+
+Unit: research-665-atlas-and-arrow-fullness, native run 4dd78d22.
+Base: 7ce66bdb8e865add536c207c258dab37bb505c03 on main.
+Edited: direct-coble-geometry.md (new theorem with four substantive items and a scope item, plus the
+aligned statements in thm:all-isomorphism-target(2) and (5), thm:presented-family-representability(8),
+thm:presented-tuple-automorphism-sheaf(4) and the automorphism bullet of rmk:direct-coverage-scope),
+open-questions.md (coverage row), coble-heegner-research-report.md (coverage row).
+Git author: OpenmathOS <deepseek/deepseek-v4.1-flash>, noreply@openmathmodel.org.
+
+No new external import. Inputs: thm:presented-tuple-automorphism-sheaf(1)--(3),
+thm:all-isomorphism-target(1), (2), (5), thm:direct-projective-essential-image(1),
+thm:coble-relative-degree-two-contraction(1), def:resolved-coble-cover-tuple,
+prop:relative-class-descends, and the elementary q_* q^* = 2 id injectivity used already in the
+marked transfer.
+
+Results recorded:
+  * Arrow fullness: PROVED. A covering arrow preserves h = c^* O(1) because the class is a
+    construction from the presented package; then q^*(sigma_S^* h_{S,2}) = sigma_X^* h_2 = h_1 =
+    q^* h_{S,1}, and q^* is injective on relative Picard classes, so every isomorphism of presented
+    packages is an isomorphism of complete tuples. Hence P -> F_all is fully faithful and the
+    automorphism-sheaf inclusion is an equality.
+  * Smoothness: SUBORDINATED. Full faithfulness makes the map a monomorphism, and a smooth
+    monomorphism of locally Noetherian algebraic stacks is an open immersion; so it is an atlas only
+    if it is an isomorphism, i.e. only if essential surjectivity holds.
+  * Essential surjectivity: ISOLATED as the only remaining input, with the geometric-point case
+    decided by the intrinsic reconstruction plus the corner argument (a single node of a
+    tau-invariant branch curve is fixed by tau, hence a corner), and the relative case reduced to
+    relative generation of the degree-one part of the section ring, which is named as the gap. No
+    counterexample is produced.
+
+$ python3 scripts/docs_check.py --source
+---------------------------------------------------------------------
+docs-check: 45 findings, identical after sorting to the run on a clean worktree at 7ce66bdb
+(diffed, not counted); nothing on any touched page.
+
+$ cd writing/.book && DOCS_LINT=1 uvx --from quarto-cli quarto render <page> --output-dir .tmp/lint665r
+---------------------------------------------------------------------
+All three touched pages: Output created, exit 0; no undefined macro, no math input error. The new
+theorem renders as ONE ordered list of five items. As before, cross-page references print empty in a
+single-page build; the labels resolve in a full-book build and docs_check reports no names-no-block
+finding.
+  direct-coble-geometry.md: 521 lines, 62 block delimiters, 17 block ids, none duplicated.
+=====================================================================
