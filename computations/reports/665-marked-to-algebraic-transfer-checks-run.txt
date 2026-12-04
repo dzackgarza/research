@@ -2,8 +2,7 @@ research#665 -- verification record for prop:marked-tuple-algebraizes
 
 Revision checked: the commit that determines the marked-to-algebraic transfer: the relative Isom
 functor restricted to class-preserving isomorphisms and its analytification comparison;
-quasi-finiteness from the big-nef class h with h^2 = 4 and the contraction with the ample class A,
-explicitly not from finiteness of the full automorphism group; the clopen-section argument making the
+the contraction constructed before the ample class, and quasi-finiteness from it with c^* injective via c_*O_X = O_X^sharp and the projection formula; the clopen-section argument making the
 analytic j algebraic; the relative contraction of the (-2)-curve with j descending through it; the
 fixed locus as a relative effective Cartier divisor; and finite-etale descent using uniqueness of
 fully marked tuples.
@@ -28,7 +27,7 @@ Nothing on either touched page.
 =====================================================================
 
 $ cd writing/.book && DOCS_LINT=1 uvx --from quarto-cli quarto render <page> \
-    --to html --output-dir .tmp/lintKK
+    --to html --output-dir .tmp/lintLL
 ---------------------------------------------------------------------
 direct-moduli-functors-arithmetic-groups-and-period-spaces.md: Output created
 direct-coble-geometry.md: Output created

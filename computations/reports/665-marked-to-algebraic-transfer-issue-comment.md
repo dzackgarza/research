@@ -8,20 +8,20 @@ marking cover $B'\to B$ and marked periods in $O$, the analytic tuple of `thm:B2
 $B'^{\mathrm{an}}$ is the analytification of an **algebraic** tuple over $B'$ satisfying the four
 clauses, and it descends to $B$.
 
-**The five steps, as required by the coordinator's route correction.**
+**The six steps, as required by the review of the first version.**
 
-1. *The Isom functor.* For the projective flat finitely presented family $X\to B'$, the relative Isom
-   functor is representable by a scheme locally of finite presentation over $B'$; $g^*h=h$ is an
-   equality of relative classes and cuts out a closed subfunctor; and the analytification of the Isom
-   functor represents the analytic isomorphisms of the analytified family (standard results on Isom
-   functors and their comparison).
-2. *Quasi-finiteness from the big-nef class, not from finiteness of $\operatorname{Aut}$.* $h$ is nef
-   with $h^2=4$, hence big, so $h^\perp$ is negative definite on the Néron–Severi group by the Hodge
-   index theorem. An automorphism preserving $h$ and commuting with $\iota$ preserves $E$, descends to
-   $X^\sharp$, and satisfies $\bar g^*A=A$ because $c^*$ is injective on Picard groups of these
-   rational surfaces; automorphisms fixing an ample class are bounded in the discrete group of lattice
-   isometries, hence finite. The text says explicitly that the **full** automorphism group is not
-   asserted finite.
+1. *The polarized-cover functor.* $\underline{\mathrm{Aut}}_{(q,\iota,h_S)}$ is the closed subfunctor
+   of $\underline{\mathrm{Isom}}(X,X)\times\underline{\mathrm{Isom}}(S,S)$ of pairs with $qg_X=g_Sq$,
+   $g_X\iota=\iota g_X$ and $g_S^*h_S=h_S$; the last is closed because $h_S$ is a section of the
+   separated relative Picard sheaf of the smooth projective quotient. Membership already gives
+   $g_X^*h=h$, so no smaller subfunctor is introduced.
+2. *Contraction first, then quasi-finiteness.* $E$ is exactly the curve family contracted by the big
+   nef class $h$; the relative contraction $c:X\to X^\sharp$ is constructed first, with $h=c^*A$ and
+   $A$ relatively ample read off the relative section ring of $h$, so $A$ is *not* presupposed from the
+   analytic tuple. Injectivity of $c^*$ now comes from $c_*\mathcal O_X=\mathcal O_{X^\sharp}$ and the
+   projection formula, not from rationality of the quotient; automorphisms preserving $h$ descend and
+   fix the ample $A$, hence are finite. The full automorphism group is explicitly not asserted
+   finite.
 3. *The section is algebraic.* A section of a quasi-finite separated morphism is an open immersion
    (Zariski) and closed (separatedness), hence clopen; clopen subsets of the analytification of a
    locally finitely presented $\mathbb C$-scheme are analytifications of algebraic clopen
@@ -29,11 +29,14 @@ clauses, and it descends to $B$.
 4. *The contraction.* $j$ preserves $E$, so it descends through the relative contraction of the
    relatively $(-2)$-curve $E$; $cj=\bar jc$ is the universal property, and both equivariances hold
    because $\iota$ preserves $E$ too; $h=c^*A$ with $A$ relatively ample.
-5. *The fixed locus and descent.* $\operatorname{Fix}(j)$ has smooth fibrewise divisors of constant
-   class, hence is a relative effective Cartier divisor flat over $B'$; full markings remove
-   automorphisms, so the pullbacks over $B'\times_BB'$ are isomorphic by a unique isomorphism and the
-   cocycle over the triple product holds; effective descent along the finite étale cover gives the
-   tuple over $Y$, so $Y$ lies in the enriched essential image.
+5. *The fixed locus, clause 4, and the comparison isomorphisms.* $\operatorname{Fix}(j)$ is smooth
+   over $B'$ by SGA 3, Exposé XII, Corollaire 9.8 (fixed scheme of a constant group of invertible
+   order acting on a smooth family), hence a relative effective Cartier divisor flat over $B'$; the
+   former constant-class argument is deleted. Clause 4 follows from $j^*h=h$ with $q^*$ injective and
+   from the intrinsic ramification construction for the branch divisor. Over $B'\times_BB'$ the unique
+   marked comparison isomorphism is algebraized by the same clopen-section argument applied to the
+   relative Isom functor between the two pullback tuples, with $(j,c)$-compatibility included, and the
+   algebraic cocycle gives finite étale descent to $Y$.
 
 **What is imported rather than proved.** Four standard results are used with their statements given in
 the text: representability of the relative Isom functor for projective families and its
