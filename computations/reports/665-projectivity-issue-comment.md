@@ -1,43 +1,44 @@
 Intended comment for research#665 (the issue connector here is read-only; the orchestrator posts it).
 
-## `research-665-quotient-family-projectivity`: projectivity of the quotient family
+## `research-665-quotient-family-projectivity`: the section indexing repaired
 
-New `prop:quotient-family-projectivity`, on the moduli-functors page. It supplies the missing
-projectivity from the list of `def:coble-surface-family` conditions.
+The review of `f19448dffecfd2332a1664c7185564620206230f` accepted the linearization and sign
+argument, the Reynolds retraction, the fixed-point differential and the categorical-quotient
+conclusion, and found that the norm sections were indexed for the wrong bundle, so that as written
+they did not define the stated morphism. That is repaired in the proof, not in the wording.
 
-**The argument.**
+**1. Correct indexing.** With $\mathcal P=\mathcal M^{\otimes N}$ and
+$\mathcal N=\mathcal M^{\otimes2N}=\mathcal P^{\otimes2}$, products are taken from $\Gamma(\mathcal P)$:
+for $t\in H^0(\mathcal M^N)$ the section $t\cdot\iota^*t$ lies in $H^0(\mathcal M^{2N})=H^0(\mathcal N)$
+and is invariant. The proposition now says explicitly that a section of $\mathcal N$ times its
+translate would lie in $\mathcal N^{\otimes2}$, one twist too high. The fixed-point device uses
+sections of $\mathcal N$: for $s\in\Gamma(\mathcal N)$, the sum $s+\iota^*s$ is an invariant section
+of $\mathcal N$.
 
-1. By `thm:presented-universal-family(4)` the class $A=2h-\alpha$ equals $\widehat\pi^*(-K_{\widetilde
-   Y})$ and is relatively ample, so $\mathcal M=\widehat\pi^*(-K_{\widetilde Y})$ is a relatively
-   ample line bundle on the resolved family, and it carries an $\iota$-linearization: $\iota$
-   preserves the centre $\Sigma$ and the exceptional divisor $\mathcal E$, hence acts on the blow-up
-   and on $-K_{\widetilde Y}$ through the canonical linearization.
-2. **Only even powers are used.** At a fixed point $x\in E$ the action on a fibre is a sign, so on
-   $\mathcal M^{\otimes 2n}$ it is $+1$: an invariant section of an even power may be nonzero at a
-   fixed point, which is exactly what fails for an odd power. This is why no linearization with
-   prescribed sign at the fixed locus has to be constructed, and why nothing here descends a class.
-3. For $N\gg0$, $f_*\mathcal N$ with $\mathcal N=\mathcal M^{\otimes 2N}$ is locally free of finite
-   rank with base change (cohomology and base change after Serre vanishing), and $(f_*\mathcal
-   N)^\iota$ is a direct summand through the $\mathcal O_B$-linear Reynolds projection $\frac12(1+
-   \iota)$, hence locally free.
-4. Invariant sections separate orbits by products of translates, and directions by a product of
-   translates away from $E$ and by the *sum* $t+\iota^*t$ at a fixed point — products vanish to order
-   two there, so the sum is the correct device; its differential is $2d_xt$ on $T_xE$, the directions
-   that survive in the quotient.
-5. The resulting $\iota$-invariant morphism $X\to\mathbb P_B((f_*\mathcal N)^\iota)$ factors through
-   the categorical quotient, is a monomorphism, and is proper because $S\to B$ is proper; a proper
-   monomorphism is a closed immersion into a projective $B$-bundle. Hence $S\to B$ is projective.
+**2. Nonvanishing on the whole orbit.** The product is evaluated as
+$(t\cdot\iota^*t)(x')=t(x')\,t(\iota x')$, so nonvanishing at $x'$ alone is not enough. The
+statement now chooses $t$ vanishing on the whole orbit of $x$ and nonvanishing on the whole orbit of
+$x'$, which is the generation/separation at *finite sets* stated in item (3) as a consequence of
+relative ampleness for large $N$.
 
-**Not claimed.** No line bundle is descended to $S$, no class on $S$ is produced, $h_S$ is not
-constructed, and nothing is said about the descent of $h$ or about the conditions on
-$A_f=f_*\omega_{S/B}^{-2}$; those remain open. A linearization of $h$ itself is deliberately not
-produced, so the 2-torsion obstruction recorded in `prop:presented-quotient-family(4)` is untouched.
+**3. Generation of $\mathcal N$ at every orbit.** Stated before the morphism is defined: away from
+$E$, $t\cdot\iota^*t$ is nonzero at $x$ for $t$ nonzero at both $x$ and $\iota x$; at $x\in E$,
+$s+\iota^*s$ has value $2s(x)\ne0$, which is exactly where the even power is needed to kill the
+stabilizer $-1$.
 
-Consistency: `prop:presented-quotient-family` item 2 and its proof now point at the new proposition
-instead of disclaiming projectivity, its item 5 no longer lists projectivity as unproved, the
-conditional proposition's status sentence and open list are updated, and `thm:presented-universal-
-family(7)`, the $B_f$ description, `prob:B21`, `rmk:direct-coverage-scope`, the report status row and
-`open-questions.md` say the same. No arithmetic quotient is substituted.
+**4. The accepted steps, now after the sections are shown to define the morphism.** The differential
+computations — $d_x(t\cdot\iota^*t)=t(\iota x)d_xt$ away from $E$, and $d_x(s+\iota^*s)=2d_xs$ on
+$T_xE$ — the categorical-quotient factorization and the proper-monomorphism-to-closed-immersion step
+are unchanged, and now follow the generation statement.
+
+**5. `direct-coble-geometry.md:394`.** The clause "the relative projectivity of that quotient family"
+is deleted, since projectivity is proved; the bullet lists the relative class, the $A_f$ conditions
+and the later intrinsic-stack comparisons.
+
+What is not claimed is unchanged: no line bundle is descended to $S$, no class on $S$ is produced,
+$h_S$ is not constructed, nothing is said about the descent of $h$ or the $A_f$ conditions, and no
+linearization of $h$ is produced.
 
 Checks: `docs_check --source` reports 45 findings, a set identical to the one at the base after
-sorting; both touched pages render with `Output created` and no Pandoc diagnostic or undefined macro.
+sorting; both touched pages render with `Output created` and no Pandoc diagnostic or undefined macro,
+including the nested list of item (4).
