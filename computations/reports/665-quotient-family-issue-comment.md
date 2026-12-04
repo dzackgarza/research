@@ -1,50 +1,44 @@
 Intended comment for research#665 (the issue connector here is read-only; the orchestrator posts it).
 
-## `research-665-coble-polarization-descent`: the quotient family and its degree-two cover
+## `research-665-coble-polarization-descent`: the five defects of the review repaired
 
-Native run `c91851ef`. New `prop:presented-quotient-family`, on the moduli-functors page. It proves
-the cover and quotient-family part of the conditions listed by the accepted conditional
-(`direct-moduli-functors-arithmetic-groups-and-period-spaces.md`, item 3 of
-`prop:enriched-two-fibres-over-a-base`) and records exactly which part remains.
+The review of `d11f1d12996a008e05682245d60e7c6ba8f26ffe` kept the cover calculation, the invariant
+algebra retraction, flatness, smoothness, properness and finite presentation, and asked for the
+class/projectivity claims and the stale scope to be repaired rather than promoted. All five are
+repaired.
 
-**Proved.**
+**1. No ampleness of the descended class.** Withdrawn. Since $h_b\cdot E_b=0$ on the effective curve
+$E_b$, a class $h_{S,b}$ with $q^*h_{S,b}=h_b$ **cannot** be ample: $q^*$ of an ample class is ample
+and would give $h_b\cdot E_b>0$. The text now proves and asserts only **nefness** (a pullback of a
+nef class under finite surjective $q$) and **bigness** (nef with square 2), which is what
+`def:coble-family-degree-two` asks for; ampleness is stated to be impossible.
 
-1. *The cover.* $q:X\to S=X/\langle\iota\rangle$ is **finite locally free of degree two**: $E\to B$
-   is a conic bundle, hence smooth (item 2 of `thm:presented-universal-family`); at a point of $E$
-   the involution acts by $+1$ on $E$, by $-1$ on the normal line and trivially on $B$, so in étale
-   coordinates it is $(u,y,t)\mapsto(-u,y,t)$ and $q$ is $(u,y,t)\mapsto(u^2,y,t)$; off $E$ the
-   action is free and $q$ is étale.
-2. *The quotient family.* $S\to B$ is flat ($\mathcal O_S$ is locally the invariants under
-   $\tfrac12(1+\iota)$, an $\mathcal O_B$-module direct summand of a flat module), smooth (local
-   model along $E$, étaleness off it), proper ($X\to B$ proper with $X\to S$ finite surjective), of
-   finite presentation (finite type over a locally Noetherian base) and projective (orbit products of
-   sections of a relatively ample $L^N$ are invariant and embed $S$).
-3. *Fibrewise canonical conditions.* $q^*K_{S_b}=\mathcal O(-E_b)$, so $|-K_{S_b}|=\emptyset$; and
-   $q^*(-2K_{S_b})=2E_b$, so $-2K_{S_b}$ is the branch curve $q(E_b)$, a smooth connected rational
-   curve because $\iota$ fixes $E_b$ pointwise, $q$ is injective there and $E_b\cong\mathbb P^1$. The
-   uniqueness of the anti-bicanonical curve and rationality of the Coble surface are the classical
-   statements cited (DZ99, Introduction; rationality and torsion-freeness recorded in
-   `thm:direct-projective-essential-image(4)`).
-4. *The degree-two class on each geometric fibre.* $h_b$ is $\iota$-invariant; since
-   $\operatorname{Pic}(X_b)$ is free, the cokernel of $q^*:\operatorname{Pic}(S_b)\to
-   \operatorname{Pic}(X_b)^\iota$ is killed by 2 (the norm of an invariant class squares into the
-   image) and embeds in a free group, so it vanishes: $h_b=q^*h_{S,b}$, with $h_{S,b}^2=2$,
-   $h_{S,b}$ ample, and $h_{S,b}\cdot K_{S_b}=0$ because $q^*K_{S_b}=\mathcal O(-E_b)$ and
-   $h_b\cdot E_b=0$.
+**2. The Picard-descent inference is withdrawn.** The norm identity gives only that $2[h_b]$ lies in
+the image of $q^*$, so the obstruction is $2$-torsion; the text now says explicitly that a free
+$\operatorname{Pic}(X_b)$ does **not** remove it, since an index-two subgroup of a free group has a
+$\mathbb Z/2$ quotient. The existence of $h_{S,b}$ is no longer claimed; the numerical consequences
+($h_{S,b}^2=2$, nef, not ample, big, $h_{S,b}\cdot K_{S_b}=0$) are stated as conditional on it.
 
-**Not proved, and named.** The *relative* class $h_S\in\operatorname{Pic}_{S/B}(B)$ with
-$q^*h_S=h$ — of which (4) is only the fibrewise shadow — and the conditions on
-$A_f=f_*\omega_{S/B}^{-2}$ required by `def:coble-surface-family` (invertibility with base change;
-zero divisor of the evaluation map smooth and geometrically connected over $B$). Both are gluing
-statements over the base; neither follows from the fibrewise computations, and the text says so. The
-relation $q^*h_S=h$ is still not asserted to be sufficient, no normalized arithmetic quotient is
-substituted, and no essential-image or 2-fibre conclusion is drawn.
+**3. Correct citation for uniqueness and rationality.** `@DZ99, Introduction` is gone. The statement
+now cites `lem:d0-coble-stack-in-involution-stack(2)`, with its hypothesis made explicit: the
+invariant lattice of $\iota_b$ is $S_\Co$, of invariants $(11,11,1)$, so $(X_b,\iota_b)$ is an object
+of the stack that lemma requires. Its item 2 supplies the nonsingular projective rational surface,
+$|-K|=\emptyset$, $|-2K|=\{C_b\}$ with $C_b$ smooth rational of self-intersection $-4$ and the
+branched double cover — and the independent computation $(2E_b)^2/2=-4$ agrees.
 
-Consistency: `thm:presented-universal-family(7)` now points at this proposition for flatness and
-projectivity of the quotient family, and item 3 of `prop:enriched-two-fibres-over-a-base` no longer
-says "none of (i)–(iii) is established" but records that (ii) is proved and (i), (iii) only in part.
-`prob:B21`, `rmk:direct-coverage-scope`, the report status row and `open-questions.md` are updated to
-match.
+**4. No unlinearized ample class.** Projectivity is no longer claimed. The argument needs a
+relatively ample class together with an $\iota$-linearization, so that sections and their translates
+are defined and the invariant ones separate points and tangent vectors including at the fixed locus,
+and at a point of $E$ the stabilizer may act on the fibre by $-1$, in which case every invariant
+section vanishes there. The item is now titled "the quotient family, except projectivity".
+
+**5. Scope made consistent.** `thm:presented-universal-family(7)` pointed at the proposition for
+"flatness and projectivity"; it now attributes flatness, smoothness, properness and finite
+presentation and keeps projectivity open. Item 3 of `prop:enriched-two-fibres-over-a-base` no longer
+says the quotient is "projective" or that a degree-two class is supplied; `prob:B21`,
+`rmk:direct-coverage-scope`, the report status row and `open-questions.md` say the same. The relative
+class $h_S\in\operatorname{Pic}_{S/B}(B)$ and $A_f=f_*\omega_{S/B}^{-2}$ remain a separate gluing
+problem, and no arithmetic quotient is substituted anywhere.
 
 Checks: `docs_check --source` reports 45 findings, a set identical to the one at the base after
-sorting; both touched pages render with `Output created` and no Pandoc diagnostic.
+sorting; both touched pages render with `Output created` and no Pandoc diagnostic or undefined macro.
