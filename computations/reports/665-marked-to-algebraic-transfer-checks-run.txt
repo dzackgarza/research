@@ -199,3 +199,36 @@ items; the proof as six paragraphs.
   direct-moduli-functors-arithmetic-groups-and-period-spaces.md: 555 lines, 68 block delimiters,
   23 block ids, none duplicated.
 =====================================================================
+
+=====================================================================
+Repair round 4: the rigidity lemma restored, and the citation corrected
+---------------------------------------------------------------------
+Per adjudication 7406176711, which accepted the chart-transfer repairs and returned NOT MET only on
+the deleted rigidity lemma. Diff confined to that restoration and the citation.
+
+  * The lemma and its proof are back in item 3: for T locally of finite type over C and p: J -> T
+    separated with Omega^1_{J/T} = 0, two sections agreeing at every C-point agree; the equalizer
+    is closed because p is separated, is all of T_red because C-points are dense and a reduced
+    scheme has no nilpotents, and the unramified lifting property gives uniqueness across each
+    nilpotent thickening, so it is all of T.
+  * Applied explicitly on V = B~ x_B' B~ after the fine-moduli descent of phi, and on the triple
+    product W = B~ x_B' B~ x_B' B~ for the algebraic comparison cocycle.
+  * The wrong citation is removed: SGA 1, Expose XII, Corollaire 2.3 is about locally constructible
+    subsets, not about faithfulness of morphisms, and no longer appears anywhere in the page. On a
+    reduced K3 fibre the equality of the two automorphisms at a C-point is now the closed
+    equalizer containing every C-point, followed by the rigidity lemma.
+
+$ python3 scripts/docs_check.py --source
+---------------------------------------------------------------------
+docs-check: 45 findings, identical after sorting to the run on a clean worktree at 8d84ce25
+(diffed, not counted); nothing on the touched page.
+
+$ cd writing/.book && DOCS_LINT=1 uvx --from quarto-cli quarto render <page> --output-dir .tmp/lint665i
+---------------------------------------------------------------------
+Output created, exit 0; no Pandoc diagnostic, no undefined macro, no math input error; the string
+"Corollaire 2.3" does not occur in the output. The proposition renders as ONE ordered list of six
+items (the lemma is a run-in head inside item 3, so the list is not interrupted) and the proof as
+six paragraphs.
+  direct-moduli-functors-arithmetic-groups-and-period-spaces.md: 559 lines, 68 block delimiters,
+  23 block ids, none duplicated.
+=====================================================================

@@ -40,7 +40,11 @@ clauses of `def:resolved-coble-cover-tuple`, and it descends to $Y$.
    $\varphi$ descends to $B'^{\mathrm{an}}$ by the fine-moduli uniqueness of `thm:B24`, and that
    descended identity is what proves the geometric-point premise of the rigidity lemma: at a
    $\mathbb C$-point of $V=\widetilde B\times_{B'}\widetilde B$ the two pullback automorphisms have
-   equal analytifications, hence are equal by SGA 1, Expose XII, Corollaire 2.3 on the fibre scheme.
+   the same analytification, so their equalizer is a closed subscheme of the reduced K3 fibre
+   containing every $\mathbb C$-point, hence the whole fibre; the rigidity lemma (separated
+   $J/T$ with $\Omega^1=0$; equality on the reduction by density, then through every nilpotent
+   thickening by the unramified lifting property), stated and proved in item 3, then gives the
+   descent over $V$ and, applied on the triple product, the algebraic cocycle.
    The same conversion supplies the analytic-cocycle comparison before the algebraic one.
 4. *The contraction, the fixed locus and the cocycle.* $Rc^{\mathrm{an}}_*\mathcal O=\mathcal O$ is
    proved universally as in step 4 of the proof of `thm:coble-relative-degree-two-contraction`
@@ -54,8 +58,8 @@ clauses of `def:resolved-coble-cover-tuple`, and it descends to $Y$.
 XII, Propositions 2.4 and 3.1(ii), (viii), (ix) and Corollaires 2.3, 2.6; SGA 3, Expose XII,
 Corollaire 9.8; the Kawamata--Viehweg and basepoint-free theorems as used in the first step of the
 proof of `thm:coble-relative-degree-two-contraction`; and the fine-moduli property of $O$ from
-`thm:B24`. Each is named by number with its hypotheses checked in the text. The rigidity lemma is
-proved in the text.
+`thm:B24`. Each is named by number with its hypotheses checked in the text. The rigidity lemma is stated
+and proved in item 3 of the proposition.
 
 **Not claimed.** No finiteness of any automorphism group and no quasi-finiteness. The unmarked
 $2$-fibres are not asserted contractible; the essential image and automorphism sheaves of

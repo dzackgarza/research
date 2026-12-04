@@ -187,8 +187,8 @@ applied on the chart and descended (ideal invertibility by `[@stacks-04W8]`, fla
 `[@stacks-02L2]`). (2) The $h^0$ semicontinuity argument is deleted in favour of the preimage of the
 zero section in the separated relative Picard space (`[@stacks-0D2C]`, `[@stacks-0DNJ]`,
 `[@stacks-03KP]`). (3) The rigidity lemma's geometric-point premise is now proved from the descent of
-$\varphi$ by fine-moduli uniqueness and SGA 1, Exposé XII, Corollaire 2.3 on the fibre schemes; the
-analytic cocycle comparison is supplied the same way. (4) $Rc^{\mathrm{an}}_*\mathcal O=\mathcal O$
+$\varphi$ by fine-moduli uniqueness, then the closed equalizer on the reduced K3 fibre and the fibre schemes; the
+analytic cocycle comparison is supplied by applying the same lemma on the triple product. (4) $Rc^{\mathrm{an}}_*\mathcal O=\mathcal O$
 is derived universally as in step 4 of the proof of `thm:coble-relative-degree-two-contraction`
 before the two contractions are identified.
 
