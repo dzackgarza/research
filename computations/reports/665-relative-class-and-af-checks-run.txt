@@ -1,9 +1,10 @@
 research#665 -- verification record for prop:relative-class-descends and prop:af-cohomology
 
-Revision checked: the commit that proves the relative class h_S on the Coble quotient by a
-linearization with trivial action at the fixed locus and descent along the finite surjective cover,
-with the numerical invariants, and computes h^0 = 1 and h^1 = 3 for the fibres of omega^-2, so that
-the standard base-change criterion for A_f fails and the missing input is named.
+Revision checked: the commit that applies the review's three corrections -- A_f resolved by
+thm:coble-relative-branch-fitting-locus on the reduced presented base instead of being diagnosed as
+missing, the no-section argument for O(-3E_b) corrected (E_b is not ample; an effective divisor
+linearly equivalent to -3E_b is impossible), and the stale "does not descend h" sentences replaced by
+the accepted descent proposition.
 Work unit: research-665-relative-class-and-af, native run b227685e.
 Git author configured for this worktree before the commit:
   user.name  = OpenmathOS <deepseek/deepseek-v4.1-flash>
@@ -68,11 +69,13 @@ docs-check FAILED:
   - open-questions.md:106: @qst:ksba-k-stability-comparison names no block in the book — the reference renders as nothing
 ---------------------------------------------------------------------
 Summary: 45 findings, and the set is identical to the one at the base 25bc37207f -- diffed after
-sorting. No finding is on a line this commit touches.
+sorting, not counted. Nothing is reported on either touched page, and the newly cited
+@def:coble-fibrewise-family and @thm:coble-relative-branch-fitting-locus are not reported as naming
+no block.
 
 =====================================================================
 $ cd writing/.book && DOCS_LINT=1 uvx --from quarto-cli quarto render <page> \
-    --to html --output-dir .tmp/lintEE
+    --to html --output-dir .tmp/lintFF
 ---------------------------------------------------------------------
 direct-moduli-functors-arithmetic-groups-and-period-spaces.md: Output created
 direct-coble-geometry.md: Output created
