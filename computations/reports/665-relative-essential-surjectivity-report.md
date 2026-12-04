@@ -1,58 +1,69 @@
-# research-665: relative essential surjectivity -- what was done, and why it is not decided
+# research-665: relative presentation of the tuple -- correction addendum and status
 
-Run `4dd78d22`, work unit `research-665-relative-essential-surjectivity`. This record is the honest
-outcome of the attempt: **no determination of essential surjectivity was reached**, neither a proof
-nor a counterexample. What was produced is a reduction of the question to a classical minimality
-statement together with the precise shape a counterexample must have. **That reduction is recorded
-only in this file, not on the page**: while it was being landed, a concurrent sibling commit
-(`e5f19c8918`, "Finish the book prose audit and preserve the latest upstream writing", whose parents
-include my `d4e33b39f9`) rewrote `direct-coble-geometry.md`, deleting the statement blocks of
-`thm:atlas-inputs-for-the-presented-locus` and `thm:all-isomorphism-target` and citing their labels
-from a summary instead. Re-applying the remark there would have meant choosing between that
-rewrite and the theorems it removed, which is not mine to decide, so the page edit was withdrawn and
-the run is blocked as a **dependency**: on the mathematical input below, and on a decision about
-which version of the page stands.
+Run `8f4838ae`, work unit `research-665-relative-essential-surjectivity`. **The determination is not
+reached**: no proof of essential surjectivity and no nonpresented tuple. This file corrects a false
+claim in its own earlier version and records where the actual argument stands. Nothing here is
+inserted into the book: the withdrawn minimality remark stays out.
 
-## What is established
+## Addendum: the earlier reduction was wrong twice
 
-1. The intrinsic object to compare with the presented model is $Y=X^\sharp/\langle j\rangle$ with the
-   branch divisor of that quotient. In the presented model $j$ is the deck involution of the del
-   Pezzo cover while $\iota$ is the Coble deck involution (`thm:presented-tuple-automorphism-sheaf(2)`);
-   this had to be identified before any comparison, since the tuple's other involution does not play
-   that role.
-2. $\pi:X^\sharp\to Y$ exists as a morphism **over the base**: $j\iota=\iota j$ gives $j(E)=E$, so $j$
-   passes to $X^\sharp$ and commutes with $c$; $j^*h=h$ with $q^*$ injectivity gives $j^*A=A$; the
-   quotient by the finite group is the invariant-ring construction of `lem:involution-stack(2)` and is
-   flat projective of finite presentation by the Reynolds-operator argument, hence not merely
-   fibre-by-fibre. This removes the relative-generation worry in the form the earlier draft posed it:
-   no section-ring generation is needed for $\pi$; what is needed is the identification of $Y$.
-3. With $K_{X^\sharp}=0$ and $\pi$ branched along $B$, one has $2K_Y=-B$ and $B^2=4K_Y^2$; the
-   presented model has $Y=\mathbb P^1\times\mathbb P^1$, $B\in|\mathcal O(4,4)|$, $B^2=32$ and
-   $K_Y^2=8$. Since $\mathrm{Bl}_k\mathbb P^2$ has $K^2=9-k$ and $\mathrm{Bl}_k(\mathbb P^1\times\mathbb P^1)$
-   has $K^2=8-k$ with Picard ranks $k+1$ and $k+2$, a rational surface with $K^2=8$ and rank two is
-   $\mathbb P^1\times\mathbb P^1$, and any tuple whose quotient has $K_Y^2\ne8$ has no presentation by
-   the displayed family.
+The earlier version of this file claimed that $K_Y^2=8$ and rank two characterise
+$\PP^1\times\PP^1$. That is false.
 
-## Why this is not yet a determination
+*Every Hirzebruch surface has rank two and $K^2=8$.* For $\mathbb F_n$ one has
+$\mathrm{Pic}=\ZZ C_0\oplus\ZZ f$ with $C_0^2=-n$, $f^2=0$, $C_0\cdot f=1$, so the rank is two for
+every $n$; and $K_{\mathbb F_n}=-2C_0-(n+2)f$, so
+$$K^2=4C_0^2+4(n+2)(C_0\cdot f)+(n+2)^2f^2=-4n+4n+8=8 .$$
+In particular $\mathbb F_1$ has $-2K=4C_0+6f$ with $(-2K)^2=-16n+48=32$ at $n=1$, the same value as
+$\PP^1\times\PP^1$. So neither $K_Y^2=8$ nor $(-2K_Y)^2=32$ distinguishes them, and *minimality is
+not the issue either*: $\mathbb F_1$ is not minimal in the sense of ruling out contractible curves, it
+is the blow-up of $\PP^2$ at a point, and the numerical invariants agree with $\PP^1\times\PP^1$
+regardless.
 
-`def:resolved-coble-cover-tuple` constrains $X\to B$, the two involutions, the class $h_S$, the
-contraction and the fixed divisor. It says nothing about $Y$ or $K_Y^2$. So a counterexample to
-essential surjectivity exists **if and only if** some one-node tuple has a non-minimal
-$\langle j\rangle$-quotient, and a proof exists **if and only if** the definition's clauses force
-$K_Y^2=8$. Neither is available in the corpus: I found no existence construction for such a tuple,
-and no argument forcing minimality. The two statements that might have been mistaken for it do not
-apply -- geometric-point Torelli (`thm:direct-projective-essential-image`) is about the unmarked
-target, and the accepted marked transfer is about the enriched target over marking covers; neither
-constrains the second involution's quotient.
+*What actually separates them is evenness of the Picard lattice, together with the del Pezzo
+condition.* A degree-eight del Pezzo surface is $\PP^1\times\PP^1$ or $\mathbb F_1$. The
+$\mathbb F_1$ lattice is odd ($C_0^2=-1$), while $\PP^1\times\PP^1$ has the even unimodular
+hyperbolic lattice $U$. This is the route the volume already takes: `thm:B24` computes in the
+hyperbolic plane $e^\perp$ after contracting $e$, which exhibits the even lattice $U$ and hence
+$\PP^1\times\PP^1$, not $\mathbb F_1$. Note that evenness alone does not suffice without the del Pezzo
+condition, since $\mathbb F_2$ is not del Pezzo and also carries an even unimodular rank-two lattice;
+so $-K_Y$ ample must be *derived*, not assumed.
 
-I did not manufacture either. Producing the existence construction (a one-node tuple with
-$K_Y^2 \ne 8$) or the minimality proof is the missing input, and it is stated as such on the page and
-in the run's block evidence.
+*Class preservation, corrected.* The step "$j^*h=h$ gives $j^*A=A$" must not use $q^*$. For
+$h=c^*A$ one has $c^*j^*A=j^*c^*A=j^*h=h=c^*A$, and $c^*$ is injective on relative Picard classes
+because $c_*\OO_X=\OO_{X^\sharp}$ with the projection formula gives $c_*c^*=\mathrm{id}$; so
+$j^*A=A$. The canonical section-ring automorphism gives the same conclusion, $j$ acting degree by
+degree on $\bigoplus f_*L^m$. The separately accepted $q^*$ injectivity belongs to the preservation
+of $h_S$ in `thm:atlas-inputs-for-the-presented-locus(1)` and is not used here.
+
+## Where the actual determination stands
+
+Essential surjectivity is the question whether every tuple of `def:resolved-coble-cover-tuple` is
+carried by the displayed invariant $(4,4)$ family, fppf locally. The identification steps it needs,
+and their state, are:
+
+1. $j$ preserves $A$ and acts on $X^\sharp$; the quotient $Y=X^\sharp/\langle j\rangle$ with branch
+   divisor $B$ exists over the base by invariants and Reynolds. **Available** (`lem:involution-stack(2)`).
+2. $-K_Y=B/2$ ample, so $Y$ is a degree-eight del Pezzo. **Not derived**: it requires ampleness of $B$,
+   which nothing in `def:resolved-coble-cover-tuple` supplies.
+3. Evenness of $\mathrm{Pic}(Y)$ together with rank two, hence $Y=\PP^1\times\PP^1$, using the
+   labelled hyperbolic $e^\perp$ and the even/odd Picard distinction of `thm:B24`. **Not transported
+   relatively**: the corpus's computation is at labelled geometric points with its own hypotheses.
+4. The identification of the involution induced by $\iota$ on $Y$ with the standard $\tau$, of the
+   branch divisor and the odd cover eigensheaf with $\omega_Y^{-1}$ and a section of the invariant
+   $(4,4)$ system, with all allowed base twists. **Not done.**
+5. The corner statement: the unique node is $\tau$-fixed, so at a corner, with the other corners off
+   the branch. **Done at geometric points** (the argument is that $\tau$ preserves the branch curve and
+   a node away from the four fixed points would occur in an orbit of two); the relative version is not.
+6. Comparison isomorphisms, their cocycle, and effective descent, giving the presentation over the
+   base. **Not done** downstream of (2)--(4).
+
+Smoothness of the candidate map remains a distinct obligation, untouched here. `def:resolved-coble-cover-tuple`
+imposes none of $K_Y^2=8$, Picard parity or $e^\perp\cong U$, and this file does not add them to the
+target.
 
 ## Checks
 
-`python3 scripts/docs_check.py --source`: 45 findings, identical after sorting to a clean worktree at
-`d4e33b39f9`, nothing on the touched page. The page edit that would have carried the reduction (`rmk:essential-surjectivity-reduced-to-minimality`,
-plus the pointer in item 4 of `thm:atlas-inputs-for-the-presented-locus`) is **not** in this commit.
-It renders cleanly on the pre-collision base `d4e33b39f9` as one ordered list of three items, and is
-recoverable from commit `070df95c8b` if the coordinator wants it after the page question is settled.
+`python3 scripts/docs_check.py --source` on the touched page is reported in the commit message; the
+page renders with no diagnostic. The withdrawal of the minimality remark is unchanged: it is not in
+the book.
