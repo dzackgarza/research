@@ -1,11 +1,10 @@
 research#665 -- verification record for thm:presented-tuple-automorphism-sheaf
 
-Revision checked: the commit that repairs the four defects of the review of 215e2f5d04 -- the
-presented tuple defined from the accepted data only (no h_S, no quotient flatness, not claimed to
-be a resolved-moduli object); the original resolved and quotient arrows identified with the
-canonical ones through schematic density, separatedness and the categorical quotient; the
-scalar/involution dictionary corrected to (1,-1) -> j, (tau,-1) -> iota, (tau,1) -> j iota; and the
-restricted groupoid F_pres distinguished from the larger target F_all.
+Revision checked: the commit that repairs the four residuals of the review of 624bbc4b78 -- the
+arrow defined as a triple with its two compatibilities, the quotient cancellation taken on the
+source through the categorical-universal property, the even component of the algebra map written as
+the transport g^* rather than as an identity, and the T(Y) index formula withdrawn as not proved
+because the two automorphism groups are taken in different groupoids.
 Work unit: research-665-geometric-tuple-automorphisms, native run e1d54145.
 Git author configured for this worktree before the commit:
   user.name  = OpenmathOS <deepseek/deepseek-v4.1-flash>
@@ -69,17 +68,16 @@ docs-check FAILED:
   - open-questions.md:105: @qst:higher-dimensional-period-compactifications names no block in the book — the reference renders as nothing
   - open-questions.md:106: @qst:ksba-k-stability-comparison names no block in the book — the reference renders as nothing
 ---------------------------------------------------------------------
-Summary: 45 findings, and the set is identical to the one at the base 215e2f5d04 -- diffed after
-sorting, not counted. No finding is on a line this commit touches, and none reports the new block's
-citations (@def:resolved-coble-cover-tuple, @prop:second-involution-fibre, @thm:sign-is-isotropy,
-@prob:B21) as naming no block in the book.
+Summary: 45 findings, and the set is identical to the one at the base 624bbc4b78 -- diffed after
+sorting, not counted. No finding is on a line this commit touches, and none reports the block's
+citations as naming no block in the book.
 
 =====================================================================
 $ cd writing/.book && DOCS_LINT=1 uvx --from quarto-cli quarto render \
     coble/heegner-report/coble-heegner-research-report/direct-coble-geometry.md \
-    --to html --output-dir .tmp/lintQ
+    --to html --output-dir .tmp/lintR
 ---------------------------------------------------------------------
-Output created: ../../../.tmp/lintQ/coble/heegner-report/coble-heegner-research-report/direct-coble-geometry.html
+Output created: ../../../.tmp/lintR/coble/heegner-report/coble-heegner-research-report/direct-coble-geometry.html
 ---------------------------------------------------------------------
 Exit status 0; no Pandoc diagnostic.
 
