@@ -30,7 +30,7 @@ branched double cover — and the independent computation $(2E_b)^2/2=-4$ agrees
 relatively ample class together with an $\iota$-linearization, so that sections and their translates
 are defined and the invariant ones separate points and tangent vectors including at the fixed locus,
 and at a point of $E$ the stabilizer may act on the fibre by $-1$, in which case every invariant
-section vanishes there. The item is now titled "the quotient family, except projectivity".
+section vanishes there. The item was then titled "the quotient family, except projectivity"; after the projectivity proof was accepted it is titled "The quotient family".
 
 **5. Scope made consistent**, in two rounds. `thm:presented-universal-family(7)` attributes
 flatness, smoothness, properness and finite presentation to the proposition and keeps projectivity

@@ -44,3 +44,7 @@ linearization of $h$ is produced.
 Checks: `docs_check --source` reports 45 findings, a set identical to the one at the base after
 sorting; both touched pages render with `Output created` and no Pandoc diagnostic or undefined macro,
 including the nested list of item (4).
+
+**6. Heading.** With the projectivity proof accepted, item 2 of `prop:presented-quotient-family` is
+now titled "The quotient family"; the former title recorded that projectivity was open. No other
+change is made in this commit.
