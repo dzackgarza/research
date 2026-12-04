@@ -152,3 +152,26 @@ algebraic and analytic connected components and reflects the isomorphism propert
 Accordingly this revision replaces the quasi-finite/Zariski step by the separated-unramified one, and
 applies D1, D3 and D4 as written above. D2's finiteness claim is no longer asserted at all, not even
 in the strengthened form. D5 was applied by rewriting the unit's issue comment to match the page.
+
+---
+
+## Status after the second review (issue comment 7405194407)
+
+Confirmed and repaired: the representability step used projective-scheme hypotheses
+(Nitsure, Theorem 5.23) that `def:coble-surface-family` and `def:involution-stack` do not supply,
+since the families are smooth proper finite-presentation **algebraic spaces**, projective only fppf
+locally. The step is replaced by the algebraic-space statements `[@stacks-0DPL]`, `[@stacks-0DPM]`,
+`[@stacks-0DPN]`, `[@stacks-0DPP]`, whose hypotheses are checked, and the analytic step is moved to
+an fppf chart where the families are projective schemes, so SGA 1, Exposé XII applies in the category
+of schemes. The descent is a rigidity lemma proved in the text, not a finiteness claim.
+
+Also confirmed and repaired: the semicontinuity argument now uses the canonical representative of
+`thm:coble-branch-normalized-picard`, and the contraction is the section-ring construction of the
+first step of the proof of `thm:coble-relative-degree-two-contraction`, with the null locus proved to
+be exactly $E$ before it is applied, so that the $E$-only marked contraction is distinguished from
+the branch-side $S\to Z$ contraction of that theorem.
+
+What remains open in this unit, stated as such: unmarked $2$-fibres (the descended tuple keeps its
+automorphisms), the essential image and automorphism sheaves of $\mathfrak F_{\mathrm{all}}$, fppf
+descent for the complete $\mathcal J_Y$ data, the arrow-class comparison behind $T(Y)$, the larger
+fppf comparison, and the excluded walls.

@@ -2,63 +2,66 @@ Intended comment for research#665 (the issue connector here is read-only; the or
 
 ## `research-665-marked-to-algebraic-transfer`: the marked analytic tuple algebraizes (repaired revision)
 
-Native run `c449e772`. `prop:marked-tuple-algebraizes`, on the moduli-functors page. The
-adjudication in issue comment 7404566239 is applied: the quasi-finite / Zariski route is replaced by
-the separated-unramified one, so **no finiteness of any automorphism group enters the
-algebraization**, and the null-locus and codimension-one defects of the previous revision are
-repaired.
+Native run `c449e772`. `prop:marked-tuple-algebraizes`, on the moduli-functors page. Two independent
+adjudications are applied: 7404566239 (the quasi-finite / Zariski route is replaced by the
+separated-unramified one, so **no finiteness of any automorphism group enters the algebraization**)
+and 7405194407 (the families are **algebraic spaces**, so no projective-scheme representability is
+assumed; the canonical line-bundle representative and the numbered contraction theorem are the ones
+actually used). The null-locus and codimension-one defects of the earlier revisions are repaired.
 
 **The result.** For $Y\in\mathcal K_2(B)$ over a finite type $\mathbb C$-scheme with a finite etale
 marking cover $B'\to B$ and marked periods in $O$, the analytic tuple of `thm:B24`/`thm:B25` over
 $B'^{\mathrm{an}}$ is the analytification of an **algebraic** tuple over $B'$ satisfying the four
 clauses of `def:resolved-coble-cover-tuple`, and it descends to $Y$.
 
-**The steps.**
+**The steps, as repaired after the review of `755d6818`.**
 
-1. *The functor* is the closed subfunctor $\underline{\mathrm{Aut}}_{(q,\iota,h_S)}$ of the product
-   of the two relative Isom functors, cut out by $qg_X=g_Sq$, $g_X\iota=\iota g_X$ and
-   $g_S^*h_S=h_S$. For projective flat finitely presented families over the noetherian base $B'$ the
-   Hom scheme exists (Nitsure, *Construction of Hilbert and Quot Schemes*, Theorem 5.23), Isom is
-   open in it [@stacks-0DPP], and it is separated and locally of finite presentation over $B'$
-   [@stacks-0DPN]. The first two conditions are equalities of morphisms; the third is closed because
-   over the Isom scheme of $S$ there is a universal line bundle, and $\mathcal M\cong\OO$ on a
-   proper geometrically connected fibre exactly when $h^0(\mathcal M)\ge1$ and
-   $h^0(\mathcal M^{-1})\ge1$, both closed by upper semicontinuity.
-2. *The marked contraction, and unramifiedness.* The null locus of $h$ is exactly $E=\Fix(\iota)$,
-   because clauses 2 and 3 of `def:resolved-coble-cover-tuple`, read on the analytic tuple, give
-   $h^{\mathrm{an}}=(c^{\mathrm{an}})^*A^{\mathrm{an}}$ with $A^{\mathrm{an}}$ relatively ample and
-   $c^{\mathrm{an}}$ an isomorphism off $E_b$, so $h\cdot D=A^{\mathrm{an}}\cdot c^{\mathrm{an}}_*D>0$
-   for $D\not\subset E$ while $h\cdot E=0$. This is a property of the marked tuple: for a bare object
-   of $\mathcal K_2$ the class is null also on the additional $h$-null ADE configurations of
-   `def:coble-contracted-polarized-family`. The section-ring contraction of $h$ is therefore the
-   $E$-only contraction, and it is identified with the analytic one intrinsically. Unramifiedness is
-   the fibre criterion [@stacks-02GF] on $H^0(X_b,T_{X_b})=H^0(X_b,\Omega^1_{X_b})=0$; cover
-   compatibility only restricts the tangent space. No finiteness is used or claimed.
-3. *The section is algebraic.* A section of a separated unramified morphism is open and closed
-   [@stacks-024T], in the analytic category by SGA 1, Expose XII, Proposition 3.1(ii) and (viii). By
-   SGA 1, Expose XII, Proposition 2.4 and Corollaire 2.6 the connected components of $I$ and of
-   $I^{\mathrm{an}}$ form the same partition, so the clopen image of the analytic section is a union
-   of components, hence a clopen subscheme $C\subset I$; and $C\to B'$ is an isomorphism because its
-   analytification is, by SGA 1, Expose XII, Proposition 3.1(ix). So $j$ is algebraic.
-4. *The contraction* is the intrinsic one, so the equivariance and the identification with the
-   analytic contraction are as stated; $h=c^*A$ with $A$ relatively ample.
-5. *The fixed locus.* $\Fix(j)$ is smooth by SGA 3, Expose XII, Corollaire 9.8, and of relative
-   dimension one because at a fixed point $j$ has eigenvalues $(1,-1)$ ($\det=-1$ by
-   $j^*\omega=-\omega$); a smooth closed immersion of relative codimension one is a relative
-   effective Cartier divisor flat over $B'$. Clause 4 follows from $j^*h=h$ with $q^*$ injective and
-   from the intrinsic ramification divisor of the double cover.
-6. *The comparison isomorphisms.* The same argument applies to the relative Isom functor between the
-   two pullbacks over $B'\times_BB'$, with $(j,c)$-compatibility part of the data; it is unramified
-   because the tangent space at an isomorphism is $H^0(X_1,T_{X_1})=0$. The analytic cocycle is
-   algebraic because a morphism of $\mathbb C$-schemes locally of finite type is determined by its
-   analytification (SGA 1, Expose XII, Corollaire 2.3, applied to the closed locus of agreement), and
-   finite etale descent gives the tuple over $Y$.
+1. *The functor, as an algebraic space.* $X\to B'$ and $S\to B'$ are the smooth proper
+   finite-presentation families of **algebraic spaces** of `def:coble-surface-family`, not projective
+   schemes. So $\underline{\mathrm{Aut}}_{(q,\iota,h_S)}$ is a closed subfunctor of
+   $\underline{\mathrm{Isom}}(X,X)\times\underline{\mathrm{Isom}}(S,S)$, and these are algebraic
+   spaces locally of finite presentation and separated over $B'$: `[@stacks-0DPL]` gives
+   $\mathit{Mor}_{B'}$ as an algebraic space locally of finite presentation under exactly these
+   hypotheses, `[@stacks-0DPM]`/`[@stacks-0DPN]` its separatedness and local finite presentation, and
+   `[@stacks-0DPP]` that Isom is open in it because the sources are proper. Nitsure's Theorem 5.23 is
+   no longer used anywhere.
+2. *The canonical representative and the $E$-only contraction.* $h_S$ has the canonical
+   representative $L_{h_S}$ of `thm:coble-branch-normalized-picard`, and $L=q^*L_{h_S}$ represents
+   $h$; this is what makes "$\mathcal M$ is trivial" a closed condition in the semicontinuity
+   argument, and what supplies the section ring. The null locus of $h$ is exactly $E$, from
+   $h^{\mathrm{an}}=(c^{\mathrm{an}})^*A^{\mathrm{an}}$ with $A^{\mathrm{an}}$ relatively ample.
+   Applying the first step of the proof of `thm:coble-relative-degree-two-contraction`
+   (Kawamata--Viehweg, basepoint-free, Proj, `[@stacks-0D4E]`, `[@stacks-01NJ]`) to $X$ and $L$
+   gives $X^\sharp=\Proj_{B'}\bigoplus f_*L^m$, flat projective over $B'$, with section-ring
+   morphism $c$, $c_*\mathcal O_X=\mathcal O_{X^\sharp}$ universally and $h=c^*A$; fibrewise it
+   contracts exactly the null locus, i.e. $E_b$, to one $A_1$ point. It is not the branch-side
+   $S\to Z$ contraction of that theorem, which also contracts the additional $h$-null ADE trees.
+   Unramifiedness is the fibre criterion `[@stacks-02GF]` on $H^0(X_b,T_{X_b})=0$.
+3. *The section is algebraic.* The analytic step is done on an fppf chart $\widetilde B\to B'$ over
+   which $X$ and $S$ are projective schemes (`def:involution-stack`); there SGA 1, Expose XII,
+   Proposition 2.4, Corollaire 2.6 and Proposition 3.1(ii), (viii), (ix) and `[@stacks-024T]` apply
+   in the category of schemes. The analytic tuple and the analytification of the algebraic one over
+   the chart have the same marked period map into the fine space $O$ of `thm:B24`, so they are
+   isomorphic by a unique $\varphi$; SGA 1 then makes $\varphi j\varphi^{-1}$ algebraic. The
+   descent to $B'$ uses a rigidity lemma proved in the text: two sections of a separated morphism
+   with $\Omega^1=0$ agreeing at every $\mathbb C$-point agree (equalizer closed, dense
+   $\mathbb C$-points, then formal unramifiedness across nilpotent thickenings). No finiteness of
+   any automorphism group is used or claimed, and $\varphi$ itself descends by the uniqueness in
+   the fine-moduli property.
+4. *The contraction, the fixed locus and the cocycle.* The algebraic contraction is identified with
+   the analytic one because both are categorical contractions of the same fibre map. $\Fix(j)$ is
+   smooth by SGA 3, Expose XII, Corollaire 9.8, and of relative dimension one because at a fixed
+   point the eigenvalues are $(1,-1)$; clause 4 follows from $j^*h=h$ and the intrinsic ramification
+   divisor. The comparison Isom between the two pullbacks is algebraized by the same chart argument,
+   is unramified because the tangent space at an isomorphism is $H^0(X_1,T_{X_1})=0$, and the
+   cocycle is obtained by the same rigidity lemma; finite etale descent gives the tuple over $Y$.
 
-**What is imported rather than proved.** Nitsure's Theorem 5.23; Stacks 0DPP, 0DPN, 02GF, 024T;
-SGA 1, Expose XII, Proposition 2.4, Corollaires 2.3 and 2.6, Proposition 3.1(ii), (viii), (ix);
-SGA 3, Expose XII, Corollaire 9.8; and the relative contraction theorem for a relatively $(-2)$-curve
-with its section-ring description. Each is named by number, and its hypotheses are checked in the
-text; none of them is in this corpus.
+**What is imported rather than proved.** Stacks 0DPL, 0DPM, 0DPN, 0DPP, 0D4E, 01NJ, 02GF, 024T,
+0D1G; SGA 1, Expose XII, Propositions 2.4 and 3.1(ii), (viii), (ix) and Corollaires 2.3, 2.6; SGA 3,
+Expose XII, Corollaire 9.8; the Kawamata--Viehweg and basepoint-free theorems, as already used in the
+first step of the proof of `thm:coble-relative-degree-two-contraction`; and the fine-moduli property
+of $O$ from `thm:B24`. Each is named by number, and its hypotheses are checked in the text. One step
+is not a citation but a proof obligation discharged in the text: the rigidity lemma.
 
 **Not claimed.** No finiteness of any automorphism group and no quasi-finiteness. The unmarked
 $2$-fibres are not asserted contractible; the essential image and automorphism sheaves of

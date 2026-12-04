@@ -86,3 +86,60 @@ four [@stacks-TAG] keys resolves to stacks.math.columbia.edu/tag/... in the outp
   direct-moduli-functors-arithmetic-groups-and-period-spaces.md: 555 lines, 68 block delimiters,
   23 block ids, none duplicated.
 =====================================================================
+
+=====================================================================
+Repair round 2: algebraic-space representability, and the named contraction inputs
+---------------------------------------------------------------------
+Per adjudication 7405194407. Base 755d6818; edited the moduli-functors page only.
+
+What changed, and why:
+  (i) The families are algebraic spaces. def:coble-surface-family gives smooth proper
+      finitely presented algebraic spaces; def:involution-stack allows projective-scheme
+      presentations only fppf locally. Nitsure Theorem 5.23 is therefore dropped entirely
+      (it needs projective flat schemes), and replaced by the algebraic-space statements of
+      section 108.10 of the Stacks project, read directly:
+        [@stacks-0DPL]  Section 108.10 introduction: B an algebraic space, X and Y algebraic
+                        spaces over B with Y -> B flat, proper and of finite presentation and
+                        X -> B separated and of finite presentation; then Mor_B(Y,X) is an
+                        algebraic space locally of finite presentation over B.
+        [@stacks-0DPM]  Lemma 108.10.1: the diagonal of Mor_B(Y,X) -> B is a closed immersion
+                        of finite presentation.
+        [@stacks-0DPN]  Lemma 108.10.2: Mor_B(Y,X) -> B is separated and locally of finite
+                        presentation.
+        [@stacks-0DPP]  Lemma 108.10.3: with X -> B proper in addition, Isom_B(Y,X) is an
+                        open subspace of Mor_B(Y,X).
+      The extra hypotheses are checked in the text: B' is a scheme of finite type over C and
+      hence an algebraic space, and X -> B', S -> B' are flat, proper and of finite
+      presentation by the definitions of the two moduli problems.
+  (ii) The analytic step is done on an fppf chart where the families are projective schemes,
+      so SGA 1, Expose XII applies in the category of schemes (Propositions 2.4, 3.1(ii),
+      (viii), (ix), Corollaires 2.3, 2.6) together with [@stacks-024T]. The chart exists by
+      def:involution-stack; that a finite etale cover does not projectivize a proper
+      algebraic space is stated rather than glossed.
+  (iii) The descent of the algebraic automorphism is by a rigidity lemma proved in the text:
+      two sections of a separated morphism with Omega^1 = 0 that agree at every C-point agree.
+      This is where the discarded finite-fibre claim is replaced; no finiteness is used.
+  (iv) The line bundle is now the canonical representative of thm:coble-branch-normalized-picard
+      (D2b:117-127), used both for the closedness of g_S^* h_S = h_S and to define the section
+      ring. The contraction is the one of the first step of the proof of
+      thm:coble-relative-degree-two-contraction (DM:315-343), applied to the K3 family X with
+      its Kawamata-Viehweg and basepoint-free inputs, with the null locus proved to be exactly
+      E; the text distinguishes this E-only contraction from the branch-side S -> Z contraction
+      of that theorem. Universal property, fibrewise A_1, isomorphism off E, both equivariances,
+      h = c^* A and uniqueness are each stated and proved in place.
+
+$ python3 scripts/docs_check.py --source    (exits 1 on the pre-existing findings)
+---------------------------------------------------------------------
+docs-check: 45 findings, identical after sorting to the run on a clean worktree at 755d6818
+(diffed, not counted); nothing on the touched page.
+
+$ cd writing/.book && DOCS_LINT=1 uvx --from quarto-cli quarto render <page> --to html \
+    --output-dir .tmp/lint665e
+---------------------------------------------------------------------
+Output created, exit 0; no Pandoc diagnostic, no undefined macro, no math input error. The four
+new [@stacks-...] keys resolve to stacks.math.columbia.edu/tag/... and the string "@stacks-"
+does not occur in the output. The proposition renders as one ordered list of six items; the
+proof as six paragraphs.
+  direct-moduli-functors-arithmetic-groups-and-period-spaces.md: 556 lines, 68 block delimiters,
+  23 block ids, none duplicated.
+=====================================================================
