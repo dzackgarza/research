@@ -18,7 +18,7 @@ The normalized-atlas formula includes the $\tau$-summand because the literal def
 
 The former `prop:general-base-local-objects` placeholder and the superseded analytic algebraization proof have been replaced. `direct-coble-geometry.md`, `proof-strategies-and-research-programs.md` and `open-questions.md` now reserve only the genuinely remaining excluded-wall, off-locus and further-forgetful problems.
 
-The proof and claims-ledger gate are in `research/665-larger-fppf-comparison/proof.md`. The gate accepts #14 with independent model and compute checks; the atlas recomputation is in `checks/atlas_compute.out`. Five Ultramath solutions were independently judged and accepted, including the complete argument. Document source/render checks and the non-author review of this integration are separate and are recorded below when complete.
+The proof and claims-ledger gate are in `research/665-larger-fppf-comparison/proof.md`. The gate accepts #14 with independent model and compute checks; the atlas recomputation is in `checks/atlas_compute.out`. Seven Ultramath solutions were independently judged and accepted, including the complete argument, the local node-branch lemma and the explicit nonflat deformation. Document source/render checks and the non-author review of this integration are separate and are recorded below when complete.
 
 Excluded-wall constructions, off-locus enhancement theory and the further forgetful functors remain outside this unit.
 

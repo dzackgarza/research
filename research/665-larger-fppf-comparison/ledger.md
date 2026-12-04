@@ -19,3 +19,7 @@
 15. CHECK #14 [model]: PASS: independent whole-proof reading, including section-ring incidence, atlas exhaustiveness, fixed loci, descent, stabilizers and the j=iota convention. — checks/14-read.md
 16. CHECK #14 [compute]: PASS: all 32 atlas labels, central D8 count, whole-line C2^2 count and independent-sign nonflat equalizers recomputed with exit status 0. — checks/14-compute.md
 - checkpoint after #16: progress
+17. CHECK #14 [model]: PASS: independent reading of the exact U^3 plus U_0^2 nonflat enhancement scheme, dual-number lifting failure and centralizer/orbit formulas. — checks/17-read.md
+18. CHECK #14 [compute]: PASS: associativity, inverses, substitutions, stabilizers, square-one labels, orbits and centralizers recomputed over all 32 labels with exit status 0. — checks/17-compute.md
+19. CHECK #14 [model]: PASS: independent reading of the relative node-branch, normalization, finite-etale splitting and ordered-branch lemma. — checks/18-read.md
+- checkpoint after #19: stalled 1

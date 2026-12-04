@@ -43,3 +43,7 @@ A section and any equalizer of a separated unramified choice morphism are clopen
 ## 9. Scoped goal PROVED and gate passed (Ultramath m2 plus accepted component lemmas)
 
 The complete arbitrary-base reconstruction and finite-unramified enhancement comparison on the actual one-node locus is proved. The full cleaned proof is `proof.md`; its independent reading is `checks/14-read.md`, and the independent atlas computation is `checks/14-compute.md` with `checks/atlas_compute.out`. The goal does not claim flatness, connectedness, full presentation of every enhancement, excluded-wall models or off-locus theory. The ledger gate reports PROVED #14 with model and compute checks.
+
+## 10. Additional independent atlas and deformation checks (Ultramath m3 and m4)
+
+The local node lemma proves the strict branch smooth and the node-branch scheme finite étale of rank two, with ordered branches after its pullback and no inferred splitting of the exceptional conic. The symmetric deformation has exactly $U^{\sqcup3}\sqcup U_0^{\sqcup2}$ enhancements with Coble deck excluded, and one more copy of $U$ if $j=\iota$ is allowed. Its independent-sign labels have equalizer $V(2t)$ and fail dual-number lifting; centralizer/orbit formulas are distinct from the discrete framed fibres. These accepted reports further check #14 without altering its result.

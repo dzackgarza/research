@@ -379,3 +379,9 @@ presenting enhancement.  Universality over every $Y$ identifies the presented
 quotient with this clopen component on the one-node locus.  This statement does
 not require flatness of $J_Y$, does not make the presented map an atlas of all
 tuples, and does not assert anything on the excluded-wall target.
+
+## Additional independent checks
+
+Ultramath m3 independently proves the relative node-branch lemma: the strict transform is smooth, the branch scheme is finite étale of rank two and ordered branches exist after pullback to it. This does not split the exceptional conic.
+
+Ultramath m4 independently enumerates and verifies the full symmetric deformation. With Coble deck excluded its enhancement scheme is $U^{\sqcup3}\sqcup U_0^{\sqcup2}$; allowing $j=\iota$ adds one copy of $U$. The special labels have equalizer $V(2t)$ and fail dual-number lifting. The enhanced centralizers and the discrete framed fibres are distinct. These results are in `checks/17-proof.md` and `checks/18-proof.md`, with readings `checks/17-read.md` and `checks/18-read.md`, and exact computation `checks/17-compute.md` plus `checks/nonflat_output.txt`.
