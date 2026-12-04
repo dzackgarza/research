@@ -39,3 +39,11 @@ After the repair, `docs_check --source` again has zero new findings against base
 ## Corrected independent verdict
 
 The corrected non-author review distinguishes the original candidate from its repair: `a34fb4d3ee` remains NOT MET only on the essential-image converse, while acceptance items (1), (2) and (4) stand. After inspecting `lem:literal-tuple-underlying-presentation`, the reviewer judges the repair sufficient and item (3) MET. The initial MET report was rejected before correction. The independent records are `checks/25-review.md` and `checks/27-review.md`; the final gate accepts #27. The page now also states explicitly why the covering-line sign is $\epsilon=-1$.
+
+- Final accepted-revision render `665-larger-fppf-comparison-final-render.txt`: exit status 0 and `Output created`, with only the same pre-existing fenced-div warning class already checked against baseline.
+
+## Contribution alignment
+
+- The two finite-atlas computations test mathematical coefficient substitutions, exact group composition, stabilizers, square-one labels, equalizers and centralizers. They are substantive mathematical checks with independent oracles, not mocks, masked tests, process counters or test-suite changes. No existing test was removed, weakened or edited.
+- The accepted non-author review covers the complete writing contribution and its later repair, not only the last commit. Independent proof reading found and forced repair of the essential-image scope defect before acceptance.
+- Frontier measurement (`890e74413a`): `2339` validator/support-pattern LOC against `526746` mathematical product LOC, with `348/13484` subject-heuristic loop candidates. That heuristic is repository-global history and is not used as an acceptance count. This unit's ledger, render logs and proof scripts are required mathematical evidence; no additional production gate or validator was added.
