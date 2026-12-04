@@ -1,0 +1,33 @@
+research#665 -- verification record for thm:unmarked-essential-image-and-two-fibres
+
+Unit: research-665-unmarked-two-fibres, native run ac430d32.
+Base: fcd01f72131df39b941b00732d62f0e8df13b7af on main (the coordinator-verified marked transfer).
+Edited: direct-moduli-functors-arithmetic-groups-and-period-spaces.md (new theorem and proof, five
+items) and direct-coble-geometry.md (one sentence in the Families bullet of rmk:direct-coverage-scope
+recording what the new theorem decides and what stays open).
+Git author configured for this worktree: OpenmathOS <deepseek/deepseek-v4.1-flash>,
+noreply@openmathmodel.org.
+
+Inputs used, all already on main and unchanged by this unit:
+  prop:marked-tuple-algebraizes (the accepted marked transfer and finite-etale descent),
+  def:resolved-coble-cover-tuple (its fppf-stack property is used for the descent-data description),
+  prop:enriched-forgetful-two-fibres(2), prop:enriched-two-fibres-over-a-base(1) (the fibrewise
+  T(Y_b) index), thm:direct-projective-essential-image(1), lem:direct-presented-quotient(2),
+  prob:B21. No new external import is introduced: the theorem is proved from these plus the
+  elementary computation of units in C[u,u^{-1}].
+
+$ python3 scripts/docs_check.py --source    (exits 1 on the pre-existing findings)
+---------------------------------------------------------------------
+docs-check: 45 findings, identical after sorting to the run on a clean worktree at fcd01f72
+(diffed, not counted); nothing on either touched page.
+
+$ cd writing/.book && DOCS_LINT=1 uvx --from quarto-cli quarto render <page> --to html \
+    --output-dir .tmp/lint665j (moduli page) and .tmp/lint665k (direct-coble-geometry)
+---------------------------------------------------------------------
+Both: Output created, exit 0; no Pandoc diagnostic, no undefined macro, no math input error.
+The new theorem renders as ONE ordered list of five items; the cross-reference
+thm:unmarked-essential-image-and-two-fibres resolves on the direct-coble-geometry page.
+  direct-moduli-functors-arithmetic-groups-and-period-spaces.md: 579 lines, 72 block delimiters,
+  24 block ids, none duplicated.
+  direct-coble-geometry.md: line count and block structure unchanged apart from the edited sentence.
+=====================================================================
