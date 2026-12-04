@@ -32,13 +32,23 @@ are defined and the invariant ones separate points and tangent vectors including
 and at a point of $E$ the stabilizer may act on the fibre by $-1$, in which case every invariant
 section vanishes there. The item is now titled "the quotient family, except projectivity".
 
-**5. Scope made consistent.** `thm:presented-universal-family(7)` pointed at the proposition for
-"flatness and projectivity"; it now attributes flatness, smoothness, properness and finite
-presentation and keeps projectivity open. Item 3 of `prop:enriched-two-fibres-over-a-base` no longer
-says the quotient is "projective" or that a degree-two class is supplied; `prob:B21`,
-`rmk:direct-coverage-scope`, the report status row and `open-questions.md` say the same. The relative
-class $h_S\in\operatorname{Pic}_{S/B}(B)$ and $A_f=f_*\omega_{S/B}^{-2}$ remain a separate gluing
-problem, and no arithmetic quotient is substituted anywhere.
+**5. Scope made consistent**, in two rounds. `thm:presented-universal-family(7)` attributes
+flatness, smoothness, properness and finite presentation to the proposition and keeps projectivity
+open; item 3 of `prop:enriched-two-fibres-over-a-base` no longer says the quotient is projective or
+that a degree-two class is supplied; `prob:B21`, `rmk:direct-coverage-scope`, the report status row
+and `open-questions.md` say the same. On the reviewer's follow-up three further sentences were
+corrected. Item 4 of `prop:enriched-two-fibres-over-a-base` no longer says "none of those hypotheses
+is established": it records that (ii) is proved and that, of (i) and (iii), exactly the components of
+`prop:presented-quotient-family` hold --- flatness, smoothness, properness and finite presentation of
+the quotient family, its fibrewise canonical conditions, and the invariant nef class with its
+2-torsion obstruction --- with projectivity, the relative class $h_S$, $A_f$ and the general-base
+comparisons open. Its proof no longer lists flatness among the unproved hypotheses and points at
+`prop:presented-quotient-family` for what is proved, leaving projectivity, the relative class and
+$A_f$ open there. And the replacement-construction bullet of `rmk:direct-coverage-scope` no longer
+lists "its quotient family" as not established; it lists the relative projectivity, the relative
+class, the $A_f$ conditions and the later intrinsic-stack comparisons, and says the flat, smooth,
+proper, finitely presented quotient family itself is supplied by the proposition. No arithmetic
+quotient is substituted anywhere.
 
 Checks: `docs_check --source` reports 45 findings, a set identical to the one at the base after
 sorting; both touched pages render with `Output created` and no Pandoc diagnostic or undefined macro.

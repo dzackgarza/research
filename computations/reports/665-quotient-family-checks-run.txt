@@ -1,10 +1,10 @@
 research#665 -- verification record for prop:presented-quotient-family
 
-Revision checked: the commit that repairs the five defects of the review of d11f1d1299 -- the
-descended class asserted only nef and big and never ample, the Picard-descent inference withdrawn in
-favour of the 2-torsion obstruction, the uniqueness and rationality statements cited to
-lem:d0-coble-stack-in-involution-stack(2) with its (11,11,1) hypothesis, projectivity withdrawn for
-want of a linearized ample class, and every scope sentence brought into line.
+Revision checked: the commit that applies the reviewer's stated findings on scope consistency only --
+no substantive proof change: item 4 of prop:enriched-two-fibres-over-a-base now records which
+hypotheses hold, its proof no longer lists flatness as unproved and points at
+prop:presented-quotient-family, and the replacement-construction bullet of rmk:direct-coverage-scope
+lists the true open items instead of "its quotient family".
 Work unit: research-665-coble-polarization-descent, native run c91851ef.
 Git author configured for this worktree before the commit:
   user.name  = OpenmathOS <deepseek/deepseek-v4.1-flash>
@@ -68,14 +68,12 @@ docs-check FAILED:
   - open-questions.md:105: @qst:higher-dimensional-period-compactifications names no block in the book — the reference renders as nothing
   - open-questions.md:106: @qst:ksba-k-stability-comparison names no block in the book — the reference renders as nothing
 ---------------------------------------------------------------------
-Summary: 45 findings, and the set is identical to the one at the base d11f1d1299 -- diffed after
-sorting. No finding is on a line this commit touches, and none reports the citations added in this
-revision (@lem:d0-coble-stack-in-involution-stack, @def:coble-family-degree-two,
-@def:coble-surface-family) as naming no block.
+Summary: 45 findings, and the set is identical to the one at the base 4467472c55 -- diffed after
+sorting. No finding is on a line this commit touches.
 
 =====================================================================
 $ cd writing/.book && DOCS_LINT=1 uvx --from quarto-cli quarto render <page> \
-    --to html --output-dir .tmp/lintY
+    --to html --output-dir .tmp/lintZ
 ---------------------------------------------------------------------
 direct-moduli-functors-arithmetic-groups-and-period-spaces.md: Output created
 direct-coble-geometry.md: Output created
@@ -83,6 +81,14 @@ direct-coble-geometry.md: Output created
 Exit status 0 for both; no Pandoc diagnostic, no undefined macro.
 
 =====================================================================
+Sweeps required by the review
+---------------------------------------------------------------------
+"flatness and projectivity":           no occurrence in writing/
+"are not established either":          no occurrence in writing/
+"none of those hypotheses":            no occurrence in writing/
+"None of (i)":                         no occurrence in writing/
+"its quotient family," as an unproved item in DG: no occurrence
+
 Structural checks
 ---------------------------------------------------------------------
 direct-moduli-functors-arithmetic-groups-and-period-spaces.md: 410 lines, 48 block delimiters,
