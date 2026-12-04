@@ -51,3 +51,7 @@ The local node lemma proves the strict branch smooth and the node-branch scheme 
 ## 11. Final independent normalized atlas (Ultramath m8)
 
 The complete normalized-atlas proof independently derives the residual arrow groupoid, exact enhancement equalizers, fixed-divisor conditions, finite-unramified descent, stabilizers, canonical clopen component and nonflat deformation. Its arbitrary-family corollary correctly invokes the separate reconstruction as prerequisite. The exact enumeration was rerun successfully with all assertions passed; see `checks/20-proof.md`, `checks/20-read.md` and `checks/atlas_check.out`.
+
+## 12. Independent review gap and required repair (direction C)
+
+Entry #14 is retracted. The missing statement is: **if any tuple satisfying the literal four clauses exists over a complex point, with no presentedness assumption on either its involution or contraction, then its underlying polarized cover is isomorphic to the underlying object of an actual one-node invariant $(4,4)$ presentation, hence has period in $O$.** The failed proof had instead cited the narrower presented-source essential-image theorem. The repair must construct this presentation intrinsically from the allowed $E$-only contraction and $h=c^*A$, or else narrow acceptance item (3). The same repair must cover nonpresented $j$ and the literal $j=\iota$ case. Other accepted lemmas remain in force but do not settle this implication.

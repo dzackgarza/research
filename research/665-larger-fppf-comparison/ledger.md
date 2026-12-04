@@ -25,3 +25,6 @@
 - checkpoint after #19: stalled 1
 20. CHECK #14 [model]: PASS: independent whole normalized-atlas reading, including arrow exhaustiveness, fixed-divisor hypotheses, descent, clopen component and j=iota convention. — checks/20-read.md
 21. CHECK #14 [compute]: PASS: final exact atlas enumeration exited 0 with all assertions, including group orders, orbits, stabilizer counts and equalizer equations. — checks/20-compute.md
+22. CHECK #14 [model]: GAP: exact-image converse uses the narrower presented-tuple essential-image theorem for every literal allowed enhancement; the missing geometric-point lemma is independent of that narrower theorem. — checks/21-gap.md
+23. RETRACT #14: essential-image converse rejected by independent direction-C review at checks/21-gap.md
+- checkpoint after #23: stalled 2
