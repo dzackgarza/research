@@ -69,3 +69,26 @@ Noetherian base is no longer open as stated: it is false even at a point.
 the line number of the pre-existing dangling `@prob:projective-coverage` reference; it introduces no
 new finding. The four touched pages each render with exit 0, no undefined macro and no math input
 error.
+
+
+## Boundary and fibre corrections (issue comment 7412057625)
+
+The counterexample, including $K_{Z_k}^2=0$ against the presented $8$, is retained. The boundary
+forms are now the exact normalized equations checked in the checks record:
+$$v^4f(v^{-1},y)=1+y^4+v^2+v^4(y^2+y^4),\quad
+w^4f(x,w^{-1})=1+x^4+w^2+w^4(x^2+x^4),$$
+and for the quotient
+$$v^2F(v^{-1},y)=1+y^4+v+v^2(y^2+y^4),\quad
+w^4F(u,w^{-1})=1+u^2+w^2+w^4(u+u^2).$$
+The simultaneous-infinity forms are in the same file. Evaluating at the boundary gives $1+y^4$,
+$1+x^4$ and $1+u^2$ with simple zeros, and value $1$ at the double-infinity corner; the origin's
+ordinary $A_1$ node and the quotient computation are unchanged.
+
+The explicit pointwise object now also proves that **two complete enhancements over one $Y$ can be
+nonisomorphic**, with squares $0$ and $8$, so the complete fibre at that point need not be connected.
+Accordingly the published propositions call the singleton criterion and the displayed index only
+those of the *presented enhancement subset*. They do not assert a full count, full stabilizers or
+connectedness of the wider set. `prop:enriched-essential-image-sections(3)` is explicitly
+nonempty-but-not-connected, and the wider classification and stabilizers remain open obligations
+rather than being suppressed to retain an old global index. The accepted marked transfer and
+full-arrow comparison are not modified.

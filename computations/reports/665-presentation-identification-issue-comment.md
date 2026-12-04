@@ -32,3 +32,25 @@ chosen presented tuples, not arbitrary enrichments.
 Checks (`computations/reports/665-presentation-identification-checks-run.txt`): `docs_check` has no
 new findings on any touched page; all four touched pages render with exit 0 and no math error. Larger
 fppf comparison, excluded walls and full research#665 remain open.
+
+### Boundary and fibre corrections (issue comment 7412057625)
+
+The counterexample and its canonical-square obstruction stay intact. The normalized equations are in
+the verified form
+$$v^4f(v^{-1},y)=1+y^4+v^2+v^4(y^2+y^4),\qquad
+w^4f(x,w^{-1})=1+x^4+w^2+w^4(x^2+x^4),$$
+and for the quotient branch
+$$v^2F(v^{-1},y)=1+y^4+v+v^2(y^2+y^4),\qquad
+w^4F(u,w^{-1})=1+u^2+w^2+w^4(u+u^2),$$
+together with the two simultaneous-infinity formulas published in the checks record. These were
+expanded directly from $f$ and $F$ and verify $1+y^4$, $1+x^4$, $1+u^2$ with simple zeros on the
+relevant boundaries, and value $1$ at the double-infinity corner.
+
+The fibre statements are also narrowed honestly to the *presented enhancement component*, never to a
+complete enhancement classification. In particular there are at least two non-isomorphic enhancements
+over one $Y$, with quotient squares $8$ and $0$, so the complete fibre need not be connected; $T(Y)$ is
+only the presented subset and $|T|$ is not a count of all enrichments. `prop:enriched-forgetful-two-fibres`,
+`prop:enriched-essential-image-sections(3)`, `prop:enriched-two-fibres-over-a-base(1)` and
+`thm:unmarked-essential-image-and-two-fibres` now say exactly that, retaining the accepted
+presented-component automorphism and index calculations while putting the broader stabilizers back
+among the open obligations.

@@ -37,3 +37,50 @@ No "Undefined control sequence" and no "Math input error". The page's theorems p
 including the same normalized boundary equations in all four charts.
 
 No full-book render or acceptance list is claimed, and research#665 stays open.
+
+=====================================================================
+Boundary corrections and the full-fibre semantics (issue comment 7412057625)
+---------------------------------------------------------------------
+The counterexample itself and its canonical-square obstruction are retained.
+
+Exact computations of the published equations by substitution, rather than by citation:
+  f = x^2+y^2+x^4+y^4+x^4y^4, with v=x^{-1}, w=y^{-1}:
+    v^4 f(v^{-1},y) = v^4*y^4 + v^4*y^2 + v^2 + y^4 + 1
+    w^4 f(x,w^{-1}) = w^4*x^4 + w^4*x^2 + w^2 + x^4 + 1
+    v^4 w^4 f(v^{-1},w^{-1}) = v^4*w^2 + v^4 + v^2*w^4 + w^4 + 1.
+  These match the published grouped formulas exactly:
+    v^4f(v^{-1},y)=1+y^4+v^2+v^4(y^2+y^4),
+    w^4f(x,w^{-1})=1+x^4+w^2+w^4(x^2+x^4),
+    v^4w^4f(v^{-1},w^{-1})=1+v^4+w^4+v^2w^4+v^4w^2.
+  The quotient branch F = u+y^2+u^2+y^4+u^2y^4, also with v=u^{-1}:
+    v^2 F(v^{-1},y) = v^2*y^4 + v^2*y^2 + v + y^4 + 1
+    w^4 F(u,w^{-1}) = u^2*w^4 + u^2 + u*w^4 + w^2 + 1
+    v^2 w^4 F(v^{-1},w^{-1}) = v^2*w^2 + v^2 + v*w^4 + w^4 + 1,
+  which are exactly the published grouped equations. Hence at v=0 the equations
+    reduce to 1+y^4, at w=0 to 1+x^4 and then 1+u^2, all with simple zeros; at v=w=0
+    the normalized expression has value 1. The origin node, and K_{Z_k}^2 = 0, are unchanged.
+
+The full fibre is corrected everywhere, rather than narrowed for convenience:
+  - prop:enriched-forgetful-two-fibres: the connected groupoid, band and |T(Y)| automorphism
+    computation are stated ONLY for the presented one-node enhancement component. Nonemptiness
+    iff period in O is retained in full; connectedness of the complete fibre is no longer claimed.
+  - prop:enriched-essential-image-sections(3): local existence plus descent is explicitly nonempty,
+    not connected.
+  - prop:enriched-two-fibres-over-a-base(1): the displayed index |T(Y_b)| is restricted to the
+    presented component, with the complete enhancement classification/stabilizers left uncomputed.
+  - thm:unmarked-essential-image-and-two-fibres: two nonisomorphic complete enhancements over one Y
+    are recorded, so the full fibre need not be connected; the index is only the presented subset's.
+  - rmk:nonpresentation-scope now states this connectedness failure explicitly.
+
+$ python3 scripts/docs_check.py --source
+---------------------------------------------------------------------
+Identical to a clean worktree at 4240599025 after sorting, except for the pre-existing dangling
+@prob:projective-coverage line number changing from :601 to :604 following these edits. No new
+finding on any touched page.
+
+$ cd writing/.book && DOCS_LINT=1 uvx --from quarto-cli quarto render <pages> --output-dir .tmp/lint665h
+---------------------------------------------------------------------
+direct-coble-geometry.md, direct-moduli-functors-arithmetic-groups-and-period-spaces.md,
+proof-strategies-and-research-programs.md, coble-heegner-research-report.md, open-questions.md:
+all exit 0, Output created; no "Undefined control sequence", no "Math input error".
+=====================================================================
