@@ -41,3 +41,48 @@ direct-moduli-functors-arithmetic-groups-and-period-spaces.md: 553 lines, 68 blo
   23 block ids, none duplicated
 direct-coble-geometry.md: 471 lines, 54 block delimiters, 15 block ids, none duplicated
 =====================================================================
+
+=====================================================================
+Repair round: the separated-unramified route, per adjudication 7404566239
+---------------------------------------------------------------------
+Base: 21cb43e3f1 on main (report-only commit; the proposition unchanged from a0612b7595).
+Edited: direct-moduli-functors-arithmetic-groups-and-period-spaces.md only, 11 sites inside
+prop:marked-tuple-algebraizes and its proof. Stacks tags 0DPP, 0DPN, 02GF and 024T are now cited by
+key; Nitsure, "Construction of Hilbert and Quot Schemes", Theorem 5.23 and SGA 1, Expose XII,
+Propositions 2.4 and 3.1(ii), (viii), (ix) and Corollaires 2.3, 2.6 are cited in words; SGA 3 XII 9.8
+is as before. The quasi-finite / Zariski step is gone.
+
+Sources read before their numbers were used:
+  Stacks 024T, read directly: Proposition 41.6.1, "Sections of unramified morphisms" -- (1) any
+    section of an unramified morphism is an open immersion, (2) any section of a separated morphism
+    is a closed immersion, (3) any section of an unramified separated morphism is open and closed.
+  Stacks 02GF, read directly: Lemma 29.36.14 -- f is unramified at x iff Omega_{X_s/s,x} (x)
+    kappa(x) = 0, i.e. iff the fibre is unramified over kappa(s) at x.
+  Stacks 0DPN, read directly: Lemma 108.10.2 -- Mor_B(Y,X) -> B is separated and locally of finite
+    presentation. Stacks 0DPP: Lemma 108.10.3 -- Isom_B(Y,X) is an open subspace of Mor_B(Y,X)
+    (X proper over B).
+  SGA 1, Expose XII, "Geometrie algebrique et geometrie analytique" (Mme M. Raynaud), read in the
+    LaTeX re-edition of SGA 1: Proposition 2.4 (X connected, resp. irreducible, iff X^an is),
+    Corollaire 2.6 (pi_0(X^an) -> pi_0(X) bijective), Corollaire 2.3 (a locally constructible part
+    of X is open, closed resp. dense iff its inverse image in X^an is), Proposition 3.1 (the
+    properties (i)-(xi), among them (ii) unramified, (viii) separated and (ix) an isomorphism, hold
+    for f iff they hold for f^an).
+  Nitsure, Theorem 5.23: the Hom scheme exists for X projective and flat over a noetherian base S.
+    The corpus has no bibliography key for the volume, so it is cited in words, as the other volumes
+    without keys are. The base B' here is of finite type over C, hence noetherian, and X -> B' is
+    projective, so the hypothesis is checked in the text.
+
+$ python3 scripts/docs_check.py --source    (exits 1 on the pre-existing findings)
+---------------------------------------------------------------------
+docs-check: 45 findings, identical after sorting to the run on a clean worktree at 21cb43e3f1
+(diffed, not counted); nothing on the touched page.
+
+$ cd writing/.book && DOCS_LINT=1 uvx --from quarto-cli quarto render <page> --to html \
+    --output-dir .tmp/lint665c
+---------------------------------------------------------------------
+Output created, exit 0; no Pandoc diagnostic, no undefined macro and no math input error. Each of the
+four [@stacks-TAG] keys resolves to stacks.math.columbia.edu/tag/... in the output, and the string
+"@stacks-" does not occur in it; the SGA 1 citations render with their accents.
+  direct-moduli-functors-arithmetic-groups-and-period-spaces.md: 555 lines, 68 block delimiters,
+  23 block ids, none duplicated.
+=====================================================================

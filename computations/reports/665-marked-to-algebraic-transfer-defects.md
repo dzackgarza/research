@@ -138,3 +138,17 @@ page before it is posted.
 
 It does not edit the page, does not push anything, and does not unblock, align or close the run. D1
 and D3-D5 are closable by the text quoted above; D2 is an open obligation with no proof in hand.
+
+---
+
+## Status after the independent adjudication (issue comment 7404566239)
+
+The adjudication confirms D2 as raised, supplies a finite-fibre proof (positive Hodge plane, and
+$P^\perp\cap h^\perp$ negative definite, with cohomological faithfulness from Huybrechts,
+Chapter 15, §2.1, Proposition 2.1) and shows that **no finiteness is needed** for the algebraization:
+a section of a separated unramified morphism is open and closed, and SGA 1, Exposé XII, compares
+algebraic and analytic connected components and reflects the isomorphism property.
+
+Accordingly this revision replaces the quasi-finite/Zariski step by the separated-unramified one, and
+applies D1, D3 and D4 as written above. D2's finiteness claim is no longer asserted at all, not even
+in the strengthened form. D5 was applied by rewriting the unit's issue comment to match the page.
