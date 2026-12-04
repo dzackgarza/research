@@ -84,3 +84,35 @@ direct-coble-geometry.md, direct-moduli-functors-arithmetic-groups-and-period-sp
 proof-strategies-and-research-programs.md, coble-heegner-research-report.md, open-questions.md:
 all exit 0, Output created; no "Undefined control sequence", no "Math input error".
 =====================================================================
+
+=====================================================================
+Residual boundary and subgroup-index repairs (issue comment 7412800068)
+---------------------------------------------------------------------
+  * The leftover simultaneous-infinity identity is now the exact verified
+    v^4 w^4 f(v^{-1},w^{-1}) = 1+v^4+w^4+v^2w^4+v^4w^2,
+    replacing the incorrect 1+v^2w^2+v^2w^4+v^4w^4. The boundary still has value 1.
+    The equivalent correction in the identification report eliminates the older normalization.
+  * prop:enriched-two-fibres-over-a-base is explicitly restricted to presented one-node
+    enhancements: the comparison is injective but its image H = im(Aut(xi_b) -> Aut(Y_b)) has
+      [Aut(Y_b):H] = |T(Y_b)| (subgroup index),  |H| = |Aut(Y_b)|/|T(Y_b)|.
+    That is an index/order of a subgroup of Aut(Y_b), not an index in a set of all enhancements.
+    Failure of broader-lifting is exhibited concretely: sigma(x,y,z) = (y,x,z) preserves Y, yet
+      sigma k sigma^{-1}(x,y,z) = (x,-y,z) != k = (-x,y,z);
+    although |T(Y)|=1 by prop:second-involution-fibre(3), that sigma does not lift to the k-tuple.
+  * prop:general-base-local-objects(4) now writes T(Y_b)=J_{Y,pres}(b) SUBSET OF J_Y(b),
+    with J_{Y,pres} the explicitly identified presented subfunctor. J_Y is defined with all pairs
+    satisfying def:resolved-coble-cover-tuple and is NOT the presented subset.
+  * prop:enriched-forgetful-two-fibres(1) already said presented component connected; with these
+    edits no general stabilizer formula for nonpresented enhancements is claimed anywhere.
+
+$ python3 scripts/docs_check.py --source
+---------------------------------------------------------------------
+Identical verbatim to the clean worktree at 37624460 after sorting. No new finding on either page.
+
+$ cd writing/.book && DOCS_LINT=1 uvx --from quarto-cli quarto render <two pages> --output-dir .tmp/lint665i
+---------------------------------------------------------------------
+direct-coble-geometry.md: exit 0, Output created.
+direct-moduli-functors-arithmetic-groups-and-period-spaces.md: exit 0, Output created.
+No "Undefined control sequence", no "Math input error". The subgroup-index equations are present in
+rendered form, not only in the report.
+=====================================================================

@@ -54,3 +54,28 @@ only the presented subset and $|T|$ is not a count of all enrichments. `prop:enr
 `thm:unmarked-essential-image-and-two-fibres` now say exactly that, retaining the accepted
 presented-component automorphism and index calculations while putting the broader stabilizers back
 among the open obligations.
+
+### Residual repairs on issue comment 7412800068
+
+The simultaneous-infinity normalization in the proof is now the verified
+$$v^4w^4f(v^{-1},w^{-1})=1+v^4+w^4+v^2w^4+v^4w^2$$
+rather than the earlier form $1+v^2w^2+v^2w^4+v^4w^4$; the report has the same corrected identity.
+The origin node and $K_{Z_k}^2=0$ are unchanged.
+
+The stabilizer calculation now distinguishes an index in the underlying automorphism group from a
+count of enhancements. Only in the presented one-node component:
+$$[\Aut(Y_b):\im(\Aut(\xi_b)\to\Aut(Y_b))]=|T(Y_b)|,\qquad
+|\im(\Aut(\xi_b)\to\Aut(Y_b))|={|\Aut(Y_b)|\over|T(Y_b)|}.$$
+This is an index/order of a subgroup, not an index in the set of enhancements. The displayed proof
+also gives the reason any full-lifting assertion would be false: $\sigma(x,y,z)=(y,x,z)$ preserves the
+underlying cover but sends $k=(-x,y,z)$ to $(x,-y,z)\neq k$, although $|T(Y)|=1$ by
+`prop:second-involution-fibre(3)`. Hence that $\sigma$ does not lift to the $k$-tuple, and full
+lifting or global stabilizer formulas for nonpresented enhancements are not claimed.
+
+Finally `prop:general-base-local-objects` now states exactly
+$T(Y_b)=\mathcal J_{Y,\mathrm{pres}}(b)\subseteq\mathcal J_Y(b)$, with the narrower subfunctor
+$\mathcal J_{Y,\mathrm{pres}}$ identified by name. It does not equate $\mathcal J_Y(b)$, which
+quantifies over every enhancement in `def:resolved-coble-cover-tuple`, with the presented subset's $T$.
+
+Checks: two touched pages render with `Output created`, exit 0 and no math error; `docs_check --source`
+is verbatim identical to the clean base at `37624460` after sorting.

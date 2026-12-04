@@ -17,8 +17,10 @@ The proof on the page checks:
 
 1. $f_x=2x(1+2x^2+2x^2y^4)$, $f_y=2y(1+2y^2+2x^4y^2)$ and the origin's Hessian
    $(f_{xx},f_{yy},f_{xy})=(2,2,0)$. With $v=x^{-1}$, $w=y^{-1}$, the boundary forms are
-   $1+y^4+v^2y^2+v^4(1+y^4)$ and $1+x^4+w^2x^2+w^4(1+x^4)$; their fourth derivatives are nonzero on
-   their zeros. At both infinities the normalized form is $1+v^2w^2+v^2w^4+v^4w^4$, with value one.
+   $$v^4f(v^{-1},y)=1+y^4+v^2+v^4(y^2+y^4),\qquad w^4f(x,w^{-1})=1+x^4+w^2+w^4(x^2+x^4),$$
+   and
+   $$v^4w^4f(v^{-1},w^{-1})=1+v^4+w^4+v^2w^4+v^4w^2.$$
+   Their fourth derivatives are nonzero on their zeros; the last expression has value $1$ at $(0,0)$.
    This proves exactly one ordinary node at $(0,0)$, and the other three sign-fixed corners off the
    branch.
 2. $k\iota=\iota k$, the action descends through the same $A_1$ contraction, it preserves
@@ -92,3 +94,25 @@ connectedness of the wider set. `prop:enriched-essential-image-sections(3)` is e
 nonempty-but-not-connected, and the wider classification and stabilizers remain open obligations
 rather than being suppressed to retain an old global index. The accepted marked transfer and
 full-arrow comparison are not modified.
+
+## Final residual corrections on subgroup indices and the fibre set
+
+The simultaneous-infinity error in the proof is now corrected to
+$$v^4w^4f(v^{-1},w^{-1})=1+v^4+w^4+v^2w^4+v^4w^2.$$
+The same correction has been made in the body of this report, so the cited proof and recorded formula
+agree. The node and canonical-square obstruction remain exactly as before.
+
+For a presented one-node enhancement, the comparison calculation is an index **of a subgroup**:
+$$[\Aut(Y_b):\im(\Aut(\xi_b)\to\Aut(Y_b))]=|T(Y_b)|,\qquad
+|\im(\Aut(\xi_b)\to\Aut(Y_b))|={|\Aut(Y_b)|\over|T(Y_b)|}.$$
+It is not an index "in the set of enhancements". Outside that component there is no claimed
+complete classification or stabilizer formula. The explicit reason broader lifting fails is included
+in the page proof: $\sigma=(y,x,z)$ preserves the symmetric base cover but
+$\sigma k\sigma^{-1}=(x,-y,z)\neq k=(-x,y,z)$, even though $|T(Y)|=1$ by
+`prop:second-involution-fibre(3)`. That $\sigma$ therefore does not lift to the $k$-tuple.
+
+`prop:general-base-local-objects(4)` now also says only
+$T(Y_b)=\mathcal J_{Y,\mathrm{pres}}(b)\subseteq\mathcal J_Y(b)$, introducing
+$\mathcal J_{Y,\mathrm{pres}}$ by that name for the narrower presented subfunctor. Since
+$\mathcal J_Y$ is defined by all pairs $(j,c)$ satisfying `def:resolved-coble-cover-tuple`, it can
+contain more than the presented subset and is not identified with it.
