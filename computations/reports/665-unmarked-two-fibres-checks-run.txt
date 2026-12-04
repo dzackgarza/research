@@ -31,3 +31,36 @@ thm:unmarked-essential-image-and-two-fibres resolves on the direct-coble-geometr
   24 block ids, none duplicated.
   direct-coble-geometry.md: line count and block structure unchanged apart from the edited sentence.
 =====================================================================
+
+=====================================================================
+Repair round: three local corrections (adjudication 7406847502)
+---------------------------------------------------------------------
+Accepted there: the essential image and the descent groupoid. Corrected here, and nothing else:
+
+  1. Item 3 and proof item 3 of thm:unmarked-essential-image-and-two-fibres now state the correct
+     sheaf-level equalizer. With p: B' -> B, r: B'' = B' x_B B' -> B and p_1,p_2: B'' -> B',
+       p_* Isom_{B'}(xi'_1,xi'_2)  =>  r_* Isom_{B''}(p_1^* xi'_1, p_2^* xi'_2),
+     with the maps alpha -> p_2^* alpha o phi_1 and alpha -> phi_2 o p_1^* alpha; Isom(xi_1,xi_2) is
+     their equalizer, and Aut is the case xi_1 = xi_2. The text now says explicitly that
+     conjugation by phi compares the two pullbacks and is not an endomorphism over B'. The torsor,
+     injectivity and fibrewise-index conclusions are unchanged.
+  2. Proof item 4 reverses the displayed algebra arrow to OO[z]/(z^2-uf) -> OO[z]/(z^2-f), in that
+     direction, with the justification that the relation z^2 = uf of the source goes to z^2 = f of
+     the target. The computation a^2 + b^2 f = uf, 2ab = 0 and the conclusion b^2 = u, with no
+     global unit square root, are unchanged; the example remains illustrative only.
+  3. "the 2-fibre ... is not a singleton" became "need not be a singleton", with the pointer to the
+     open question in item 4 about whether |T(Y_b)| > 1 occurs.
+
+$ python3 scripts/docs_check.py --source
+---------------------------------------------------------------------
+docs-check: 45 findings, identical after sorting to the run on a clean worktree at e1d5a5dd
+(diffed, not counted); nothing on either touched page.
+
+$ cd writing/.book && DOCS_LINT=1 uvx --from quarto-cli quarto render <page> --output-dir .tmp/lint665m
+---------------------------------------------------------------------
+Output created, exit 0; no Pandoc diagnostic, no undefined macro, no math input error; the displayed
+rightrightarrows formula renders (7 occurrences of the token in the output, no undefined macro) and
+the theorem still renders as ONE ordered list of five items.
+  direct-moduli-functors-arithmetic-groups-and-period-spaces.md: 581 lines, 72 block delimiters,
+  24 block ids, none duplicated.
+=====================================================================
