@@ -182,11 +182,11 @@ with $\Omega^2_{X/k}$ in degree $0$. So $\mathcal A^{2,cl}(X,0)$ is the discrete
 :::
 
 ::: {.remark #rmk:calculus-hermitian-riemannian-symplectic title="The Riemannian metric and the Kähler form of an almost Hermitian scheme" defines="Kähler form; $\omega$ of an almost Hermitian scheme"}
-Suppose $(X,g,J)$ is a Riemannian scheme (@def:calculus-metric-module) with an almost complex structure, and let $g$ be symmetric (@def:calculus-real-positivity). If $g$ is compatible with $J$ (@rmk:calculus-hermitian-three), then one can define a symplectic form on $\mathcal T_X$ (@def:calculus-symplectic), the associated @term:rmk:calculus-hermitian-riemannian-symplectic,
+Suppose $(X,g,J)$ is a Riemannian scheme (@def:calculus-metric-module) with an almost complex structure, and let $g$ be symmetric (@def:calculus-real-positivity). If $g$ is compatible with $J$ (@rmk:calculus-hermitian-three), then one can define a symplectic form on $\mathcal T_X$ (@def:calculus-symplectic), the associated @rmk:calculus-hermitian-riemannian-symplectic,
 $$
 \omega(u,v):=g(J(u),v),
 $$
-which recovers $g(u,v)=\omega(u,J(v))$. This defines a @term:def:calculus-sesquilinear on $(\mathcal T_X,J)$ by
+which recovers $g(u,v)=\omega(u,J(v))$. This defines a @def:calculus-sesquilinear on $(\mathcal T_X,J)$ by
 $$
 h(u,v):=g(u,v)-i\omega(u,v)=g(u,v)-i\,g(J(u),v)=g(u,v)+i\,g(u,J(v)),
 $$
