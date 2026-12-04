@@ -76,7 +76,7 @@ A cartesian or cocartesian monoidal structure is symmetric, with $\gamma$ the is
 
 ::: {.definition #def:closed-monoidal title="Closed structure and internal hom" defines="closed monoidal category; internal hom; dual object"}
 
-A monoidal category (@def:monoidal-category) $V$ is *closed* when it is symmetric and each functor $-\tensor b\colon V\to V$ has a specified right adjoint (@def:pairing-adjoints) $[b,-]\colon V\to V$,
+A monoidal category (@def:monoidal-category) $V$ is *closed* when it is symmetric and each functor $-\tensor b\colon V\to V$ has a specified right adjoint $[b,-]\colon V\to V$,
 $$
 \adj{V}{V}{-\tensor b}{[b,-]},
 \qquad

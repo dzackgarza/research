@@ -29,14 +29,12 @@ For $b\colon A\tensor_RB\too W$, the tensor–Hom adjunction gives the *left adj
 $$
 \begin{aligned}
 b^\ell\colon A&\longrightarrow\Hom_R(B,W),
-&a&\longmapsto(b\mapsto b(a,b)),\\
+&x&\longmapsto(y\mapsto b(x,y)),\\
 b^r\colon B&\longrightarrow\Hom_R(A,W),
-&b&\longmapsto(a\mapsto b(a,b)).
+&y&\longmapsto(x\mapsto b(x,y)).
 \end{aligned}
 $$
-Here the symbols in parentheses designate evaluation (@def:dualizable-object) of the original pairing; these two curried morphisms are morphisms in $R\text{-}\mathbf{Mod}$.
-
-The *left radical (@def:two-witnesses)*, *right radical*, *left coradical*, and *right coradical* are the kernels (@def:kernel-cokernel) and cokernels (@def:kernel-cokernel) in the complete exact (@def:exact-complex) sequences
+The @term:def:pairing-adjoints/left-radical, @term:def:pairing-adjoints/right-radical, @term:def:pairing-adjoints/left-coradical, and @term:def:pairing-adjoints/right-coradical are the kernels (@def:kernel-cokernel) and cokernels (@def:kernel-cokernel) in the exact sequences in $R\text{-}\mathbf{Mod}$
 $$
 \begin{aligned}
 0&\too\radic_\ell(b)\too A\xrightarrow{b^\ell}\Hom_R(B,W)
@@ -56,11 +54,11 @@ $$
 \operatorname{ev}_A\colon A^\vee\tensor_RA\longrightarrow R,
 \qquad A^\vee\definedas\Hom_R(A,R),
 $$
-is perfect (@def:polarization) for every finitely generated projective $A$.
+is a perfect pairing (@def:pairing-adjoints) for every finitely generated projective $A$.
 :::
 
 ::: {.proof}
-Finitely generated projective modules are dualizable (@def:dualizable-object) by @prop:projective-dualizable, and the evaluation (@def:dualizable-object) morphism $B\longrightarrow B^{\vee\vee}$ is an isomorphism. The right adjoint (@def:pairing-adjoints) is the composite
+Finitely generated projective modules are dualizable (@def:dualizable-object), and the biduality morphism $B\longrightarrow B^{\vee\vee}$ is an isomorphism by @prop:projective-dualizable. The right adjoint (@def:pairing-adjoints) is the composite
 $$
 B\xrightarrow{\sim}B^{\vee\vee}
 \xrightarrow{(b^\ell)^\vee}A^\vee.
@@ -96,7 +94,7 @@ $$
 b_S\colon(S\tensor_RA)\tensor_S(S\tensor_RB)
 \longrightarrow S\tensor_RW
 $$
-has adjoints (@def:adjoint-morphism) canonically isomorphic to $S\tensor_Rb^\ell$ and $S\tensor_Rb^r$. If $S$ is flat over $R$, the four exact (@def:exact-complex) kernel (@def:kernel-cokernel)–cokernel (@def:kernel-cokernel) sequences of @def:pairing-adjoints remain exact after base change (@def:module-base-change), so the radicals (@def:two-witnesses) and coradicals (@def:two-witnesses) commute with scalar extension. If $S$ is faithfully flat, $b$ is nondegenerate (@def:polarization), respectively perfect (@def:polarization), if and only if $b_S$ is.
+has adjoints (@def:pairing-adjoints) canonically isomorphic to $S\tensor_Rb^\ell$ and $S\tensor_Rb^r$. If $S$ is flat over $R$, the two exact sequences of @def:pairing-adjoints remain exact after base change (@def:module-base-change), so their kernels and cokernels commute with scalar extension. If $S$ is faithfully flat, $b$ is a nondegenerate pairing (@def:pairing-adjoints), respectively a perfect pairing (@def:pairing-adjoints), if and only if $b_S$ is.
 :::
 
 ::: {.proof}
@@ -145,7 +143,7 @@ Research question: [research#880](https://github.com/dzackgarza/research/issues/
 ## Perfectness depends on the value module {#sec-value-module-duality}
 
 ::: {.example #ex:pairing-nondegenerate-not-perfect title="Nondegenerate and perfect are distinct"}
-The pairing $b\colon\bZ\tensor_\bZ\bZ\too\bZ$ with $b(a,b)=2ab$ has zero left and right radicals. Each adjoint is multiplication by $2$, with nonzero coradical $\bZ/2\bZ$. Thus it is nondegenerate but not perfect.
+The pairing $b\colon\bZ\tensor_\bZ\bZ\too\bZ$ with $b(x,y)=2xy$ has zero left and right radicals. Each adjoint is multiplication by $2$, with nonzero coradical $\bZ/2\bZ$. Thus it is nondegenerate but not perfect.
 
 For the finite module $C_2\definedas\bZ/2\bZ$, the pairing
 $$

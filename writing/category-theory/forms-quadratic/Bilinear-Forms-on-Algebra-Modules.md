@@ -104,7 +104,7 @@ From (2) to (1): if $B(x,y)=\eps(xy)$ then $B(xy,z)=\eps((xy)z)=\eps(x(yz))=B(x,
 :::
 
 ::: {.definition #def:frobenius-form title="Frobenius forms" defines="Frobenius form"}
-A linear form $\eps\colon A\to R$ is a *Frobenius form* when $(x,y)\mapsto\eps(xy)$ is perfect in the sense of @def:polarization: both adjoint (@def:adjoint-morphism) maps $A\to\Hom_R(A,R)$ are isomorphisms [@nlab:frobenius_algebra].
+A linear form $\eps\colon A\to R$ is a *Frobenius form* when $(x,y)\mapsto\eps(xy)$ is perfect in the sense of @def:polarization: both adjoint (@def:pairing-adjoints) maps $A\to\Hom_R(A,R)$ are isomorphisms [@nlab:frobenius_algebra].
 :::
 
 ::: {.proposition #prop:structure-constants title="Structure constants"}

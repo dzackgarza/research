@@ -74,7 +74,7 @@ Which further data can be recovered from the integral conjugacy class of $T$ for
 
 ::: {.proposition #prop:kulikov-ias-gluing title="Integral affine gluing from a Type III central fiber"}
 
-Let $\mcx_0=\Union_iV_i$ be a $d$-semistable Type III Kulikov surface, and let $D_i=\Sum_jD_{ij}$ be the cycle of double curves on $V_i$. The dual complex is assembled from the pseudofans (@def:ias-pseudofan) of the anticanonical pairs (@def:anticanonical-pair) $(V_i,D_i)$. Each face is a unit lattice triangle. For consecutive primitive (@def:primitive-embedding) edge vectors $e_{i,j-1},e_{ij},e_{i,j+1}$ in the star (@def:plane-star) of the vertex of $V_i$, the integral affine gluing rule is
+Let $\mcx_0=\Union_iV_i$ be a $d$-semistable Type III Kulikov surface, and let $D_i=\Sum_jD_{ij}$ be the cycle of double curves on $V_i$. The dual complex is assembled from the pseudofans (@def:ias-pseudofan) of the anticanonical pairs (@def:anticanonical-pair) $(V_i,D_i)$. Each face is a unit lattice triangle. For consecutive primitive edge vectors $e_{i,j-1},e_{ij},e_{i,j+1}$ in the star of the vertex corresponding to $V_i$ in the dual simplicial complex, the integral affine gluing rule is
 $$
 e_{i,j-1}+e_{i,j+1}=-D_{ij}^{2}e_{ij}.
 $$

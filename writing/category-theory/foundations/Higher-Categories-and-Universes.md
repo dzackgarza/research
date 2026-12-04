@@ -393,7 +393,7 @@ Iterating the same point and local hom-object (@def:internal-hom) constructions 
 
 Write $[x,y]^{(1)}_C:=[x,y]_C$ and, for a choice of parallel $k$-cells $u,v$ of $C$, write $[u,v]^{(k+1)}_C$ for the local hom-object formed at the $k$-th stage of @def:cells.
 By construction the $n$-cells of $[u,v]^{(k)}_C$ are the $(n+k)$-cells of $C$ that are parallel over the chosen $u,v$; in particular its $0$-cells are the $k$-cells of $C$ between them.
-Passing from $C$ to a local hom-object therefore lowers the dimension of every cell by one, and its adjoint (@def:adjoint-morphism) (@def:pairing-adjoints) direction is $B_{01}\dashv\Omega_{01}$ (@def:B01-construction).
+Passing from $C$ to a local hom-object therefore lowers the dimension of every cell by one, and its adjoint direction is $B_{01}\dashv\Omega_{01}$ (@def:B01-construction).
 :::
 
 ::: {.proof}
@@ -452,12 +452,12 @@ Assume the adjunctions
 $$
 \Pi_\infty\dashv i\dashv(-)^\simeq.
 $$
-The left adjoint (@def:pairing-adjoints)
+The left adjoint
 $$
 \Pi_\infty\colon\mathbf{Cat}_{\infty,\infty}\too\mcs
 $$
 is the underlying homotopy type obtained by inverting every morphism.
-The right adjoint (@def:pairing-adjoints) $C\mapsto C^\simeq$ is the core obtained by retaining every object and only the equivalences (@def:equivalence-of-objects) [@Lur18c, Tags 01DQ and 02F5].
+The right adjoint $C\mapsto C^\simeq$ is the core obtained by retaining every object and only the equivalences (@def:equivalence-of-objects) [@Lur18c, Tags 01DQ and 02F5].
 :::
 
 ::: {.definition #def:bicomplete-cat-infinity title="Limits, loops, and suspensions" defines="loop object; $\Omega_xX$; $\Sigma A$"}
@@ -500,7 +500,7 @@ Since the pushout (@def:pullback-square) of $*\from\varnothing\to*$ is the copro
 
 ::: {.example #ex:initial-terminal-cat title="The initial and terminal higher categories"}
 
-Closedness makes $-\times C$ a left adjoint (@def:pairing-adjoints), so it preserves colimits and in particular the initial object:
+Closedness makes $-\times C$ a left adjoint, so it preserves colimits and in particular the initial object:
 $$
 \varnothing\times C\simeq\varnothing,
 \qquad
@@ -530,7 +530,7 @@ $$
 \qquad
 (X;x_0,x_1)\longmapsto[x_0,x_1]_X.
 $$
-Assume that $\Omega_{01}$ has a left adjoint (@def:pairing-adjoints)
+Assume that $\Omega_{01}$ has a left adjoint
 $$
 B_{01}\dashv\Omega_{01}.
 $$
@@ -708,7 +708,7 @@ Assume
 $$
 \tau_{\leq n}\dashv\iota_n.
 $$
-If $\iota_n$ also has a right adjoint (@def:pairing-adjoints), write
+If $\iota_n$ also has a right adjoint, write
 $$
 \iota_n\dashv\tau_{\leq n}^{\mathrm R}.
 $$

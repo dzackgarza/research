@@ -22,7 +22,7 @@ has the following data.
 
 The sphere $B(\lambda)$ has the singularity data of @def:singular_ias, $24$ distinct $I_1$ points, and a chosen triangulation by affine triangles with rational-slope edges. The divisor $R_{\IA}$ is the full datum of @def:integral-affine-divisor, compatible with this triangulation, including the component line bundles at its vertices. The two $\iota_{\bullet,IA}$ are commuting integral-affine involutions preserving the singularity data, triangulation and $R_{\IA}$.
 
-The root datum is
+The data representing the root are
 $$
 E_{\IA}=(\mu:S\to B,\ \gamma,\ \chi),\qquad
 \chi:H_2(S,\ZZ)\xrightarrow{\sim}\lkt,\qquad \chi(f)=e,
@@ -422,7 +422,7 @@ Construct the genuine marked cusp-$2$ Type II degeneration at $\ell=(0,1,0^7,0,0
 
 Determine the actual contracted configuration, the fixed divisor and the conductor on the normalized stable quotient. In particular establish the proposed identification of the fixed curve with the period/cusp class $\pm\alpha_{10}$ through the maps of @prob:cusp2-primed-marking-dictionary, and decide whether its image is the conductor, branch divisor, or a distinct locus in the relevant model. A negative answer to a proposed identification must concern this actual family and comparison, and must lead to the corrected construction of its stable limit.
 
-Retain the $\frac14(1,1)$ point, but do not insert a branch divisor through that contracted point: every nonidentity element of the local $\mu_4(1,1)$ action fixes only a codimension-two locus. Instead, on the crepant resolution identify the transported fixed curve $E_0$ and its quotient branch $C_0$, with $\psi^*C_0=2E_0$ and $C_0^2=-4$, and prove that $C_0$ is the curve contracted over the quarter point. After contraction, compute the global conductor and log pair separately from this resolved branch calculation. In particular, the quarter point itself is not a one-dimensional conductor and carries no new divisorial branch coefficient.
+Retain the $\frac14(1,1)$ point, but do not insert a branch divisor through that contracted point: every nonidentity element of the local $\mu_4(1,1)$ action fixes only a codimension-two locus. Instead, on the crepant resolution identify the transported fixed curve $E_0$ and its quotient branch $C_0$, with $\psi^*C_0=2E_0$ and $C_0^2=-4$, and prove that $C_0$ is the curve contracted over the $\frac14(1,1)$ point. After contraction, compute the global conductor and log pair separately from this resolved branch calculation. In particular, the $\frac14(1,1)$ point itself is not a one-dimensional conductor and carries no new divisorial branch coefficient.
 
 Require the contraction to intertwine both involutions and to carry the exceptional-root marking and limiting polarization to those of the stable quotient.
 :::

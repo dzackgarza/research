@@ -182,11 +182,11 @@ with $\Omega^2_{X/k}$ in degree $0$. So $\mathcal A^{2,cl}(X,0)$ is the discrete
 :::
 
 ::: {.remark #rmk:calculus-hermitian-riemannian-symplectic title="The Riemannian metric and the Kähler form of an almost Hermitian scheme" defines="Kähler form; $\omega$ of an almost Hermitian scheme"}
-Suppose $(X,g,J)$ is a Riemannian scheme (@def:calculus-metric-module) with an almost complex structure. If $g$ is compatible with $J$ (@rmk:calculus-hermitian-three), then one can define a symplectic form on $\mathcal T_X$ (@def:calculus-symplectic), the associated *Kähler form*,
+Suppose $(X,g,J)$ is a Riemannian scheme (@def:calculus-metric-module) with an almost complex structure, and let $g$ be symmetric (@def:calculus-real-positivity). If $g$ is compatible with $J$ (@rmk:calculus-hermitian-three), then one can define a symplectic form on $\mathcal T_X$ (@def:calculus-symplectic), the associated @term:rmk:calculus-hermitian-riemannian-symplectic,
 $$
 \omega(u,v):=g(J(u),v),
 $$
-which recovers $g(u,v)=\omega(u,J(v))$. This induces a Hermitian form on $\mathcal T_X$
+which recovers $g(u,v)=\omega(u,J(v))$. This defines a @term:def:calculus-sesquilinear on $(\mathcal T_X,J)$ by
 $$
 h(u,v):=g(u,v)-i\omega(u,v)=g(u,v)-i\,g(J(u),v)=g(u,v)+i\,g(u,J(v)),
 $$
@@ -194,7 +194,7 @@ which are related by
 $$
 g=\operatorname{Re}(h)=\tfrac12(h+\overline h),\qquad\omega=-\operatorname{Im}(h)=\tfrac i2(h-\overline h),
 $$
-and all of $g,\omega,h$ are compatible with $J$. Thus this determines an almost Hermitian scheme $(X,h,J)$ (@def:calculus-almost-hermitian): under $\eta\colon(\mathcal T_X,J)\to\mathcal T^{1,0}_{X_{\mathbb C}}$ (@rmk:calculus-eigensheaves), $h$ is a Hermitian metric on $\mathcal T^{1,0}_{X_{\mathbb C}}$, twice the metric of @prop:calculus-hermitian-complexification.
+and all of $g,\omega,h$ are compatible with $J$. If $g$ is positive definite (@def:calculus-real-positivity), this determines an almost Hermitian scheme $(X,h,J)$ (@def:calculus-almost-hermitian): under $\eta\colon(\mathcal T_X,J)\to\mathcal T^{1,0}_{X_{\mathbb C}}$ (@rmk:calculus-eigensheaves), $h$ is a Hermitian metric on $\mathcal T^{1,0}_{X_{\mathbb C}}$, twice the metric of @prop:calculus-hermitian-complexification [@Huy05, Lemmas 1.2.15 and 1.2.17].
 
 Conversely, given an almost Hermitian scheme $(X,h,J)$, write $h(u,v):=h(\eta(u)\otimes\overline{\eta(v)})$ for $u,v\in\mathcal T_X$. One can define a compatible Riemannian metric $g=\operatorname{Re}(h)$ and a compatible nondegenerate $(1,1)$-form $\omega=-\operatorname{Im}(h)$. Thus $(X,h,J)$ gives rise to a Riemannian scheme $(X,g)$ with Levi-Civita connection $\nabla_{LC}$ (@thm:calculus-levi-civita), as well as a symplectic form $\omega$ on $\mathcal T_X$. The pair $(X,\omega)$ is a symplectic scheme (@def:calculus-symplectic) if and only if $d\omega=0$ (@rmk:calculus-symplectic-classical), that is, if and only if $(X,h,J)$ is almost Kähler (@def:calculus-kahler).
 

@@ -212,7 +212,7 @@ $$
 $$
 that is universal among arrows from $\mca^{K}$ to $T$: every pair $(S,\sigma\colon S\circ K\Rightarrow T)$ factors as $\sigma=\eps\cdot(\alpha K)$ for a unique $\alpha\colon S\Rightarrow\operatorname{Ran}_KT$.
 Dually, a *left Kan extension* is a pair $(\operatorname{Lan}_KT,\;\eta\colon T\Rightarrow(\operatorname{Lan}_KT)\circ K)$ universal among arrows from $T$ to $\mca^{K}$ [@Mac98, §X.3].
-When these exist for every $T$, they are the adjoints (@def:adjoint-morphism) of precomposition:
+When these exist for every $T$, they are the adjoints of precomposition:
 $$
 \adj{\mca^{M}}{\mca^{\mcc}}{\operatorname{Lan}_K}{\mca^{K}},
 \qquad

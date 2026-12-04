@@ -7,7 +7,7 @@ Fix a commutative ring $R$.
 ::: {.definition #def:generating-frame title="Generating frames" defines="$\operatorname{GenFrame}_I(R)$; generating frame; generating family"}
 
 Fix a set $I$ and write $R^{(I)}$ for the free (@def:free-module) $R$-module on $I$.
-The comma category (@def:comma-category) $\bigl(R^{(I)}\downarrow R\text{-}\mathbf{Mod}\bigr)$ has objects the pairs $(M,s)$ with $s\colon R^{(I)}\to M$ an $R$-linear map, and a morphism $(M,s)\to(N,t)$ is an $R$-linear map $f\colon M\to N$ satisfying $fs=t$.
+The under-category (@def:comma-category) $\bigl(R^{(I)}\downarrow R\text{-}\mathbf{Mod}\bigr)$ has objects the pairs $(M,s)$ with $s\colon R^{(I)}\to M$ an $R$-linear map, and a morphism $(M,s)\to(N,t)$ is an $R$-linear map $f\colon M\to N$ satisfying $fs=t$ [@stacks-001H].
 Let
 $$
 \operatorname{GenFrame}_I(R)\iscontainedin\bigl(R^{(I)}\downarrow R\text{-}\mathbf{Mod}\bigr)
@@ -32,7 +32,7 @@ For emptiness take $R=\bZ$, $I=\{1,2\}$, $M=N=\bZ$, $s(a,b)=a$ and $t(a,b)=b$: b
 
 ::: {.proposition #prop:generating-frame-is-structure title="A generating frame is chosen structure"}
 Write $U_I\colon\operatorname{GenFrame}_I(R)\to R\text{-}\mathbf{Mod}$ for the comma-category projection $(M,s)\mapsto M$.
-Then $U_I$ is faithful, and its fibre over $M$ is the discrete category on the set of surjections $R^{(I)}\twoheadrightarrow M$.
+Then $U_I$ is faithful, and its homotopy fibre over $M$ is equivalent to the discrete category on the set of surjections $R^{(I)}\twoheadrightarrow M$.
 Moreover, $U_I$ is not full if $I\neq\varnothing$ and $R\neq0$; it is full if $I=\varnothing$ or $R=0$.
 Hence a generating frame (@def:generating-frame) is a chosen object of a fibre of $U_I$, and $M$ admits one exactly when that set is nonempty.
 :::
@@ -41,7 +41,7 @@ Hence a generating frame (@def:generating-frame) is a chosen object of a fibre o
 A morphism of $\operatorname{GenFrame}_I(R)$ is an $R$-linear map subject to a condition, so $U_I$ is injective (@def:injective-map) on morphisms and faithful.
 Suppose $I\neq\varnothing$ and $R\neq0$. Choose $i\in I$ and let $s=t\colon R^{(I)}\twoheadrightarrow R$ be projection onto the $i$th coordinate. The zero $R$-linear endomorphism of $R$ is not a morphism $(R,s)\to(R,t)$, since $0\circ s\neq t$; hence $U_I$ is not full.
 If $I=\varnothing$, any surjection $R^{(I)}=0\twoheadrightarrow M$ forces $M=0$. If $R=0$, every $R$-module is zero. In either case all morphisms between the available framed objects are the unique zero-module morphisms, so $U_I$ is full.
-A morphism $(M,s)\to(M,s')$ over $\id_M$ is the identity of $M$ together with the requirement $s=s'$, so the fibre has no morphisms other than identities.
+An object of the homotopy fibre is $((N,t),\varphi)$ with $\varphi\colon N\xrightarrow{\sim}M$. Send it to the surjection $\varphi t\colon R^{(I)}\twoheadrightarrow M$. A morphism to $((N',t'),\varphi')$ is a map $f$ with $ft=t'$ and $\varphi'f=\varphi$. The second equality forces $f=(\varphi')^{-1}\varphi$, and the first then holds exactly when $\varphi t=\varphi't'$. Every surjection $s$ is the image of $((M,s),\id_M)$, so this is an equivalence with the discrete category of surjections. The strict fibre consists of these representatives and their identity morphisms.
 :::
 
 ::: {.definition #def:coordinatized-module title="The two morphism conventions" defines="$\operatorname{Coord}_I(R)$"}
@@ -54,8 +54,32 @@ $$
 $$
 
 The frame-preserving one classifies a chosen frame as structure, by @prop:generating-frame-is-structure.
-The coordinatized one is the setting for matrix calculus: a morphism there has a matrix relative to the two chosen frames, and change of frame acts by the congruence of @prop:gram-congruence.
 The basis case of the pair is @def:based-module and @prop:basis-is-structure.
+:::
+
+::: {.proposition #prop:generating-frame-matrix-lifts title="Matrix lifts and change of generating frame"}
+
+Let $(M,s)$ and $(N,t)$ be objects of $\operatorname{Coord}_I(R)$.
+Every morphism $f\colon(M,s)\to(N,t)$ admits a lift $A\colon R^{(I)}\to R^{(I)}$ satisfying $tA=fs$.
+In the standard basis, $A$ is a matrix whose columns have finite support.
+Two lifts of $f$ differ by a map with image in $\ker t$.
+If $s$ and $t$ are isomorphisms, the lift is unique and equals $t^{-1}fs$.
+
+Let $b$ be an $R$-valued bilinear form on $M$.
+The pullback $s^*b$ has Gram matrix $G_s=(b(s(e_i),s(e_j)))_{i,j\in I}$.
+For $u\in\Aut_R(R^{(I)})$ with matrix $P$, the generating frame $su$ satisfies
+$$
+G_{su}=P^{\mathsf T}G_sP.
+$$
+:::
+
+::: {.proof}
+
+Projectivity of $R^{(I)}$ lifts $fs$ through the surjection $t$; in the finite case this is [@stacks-07JX]. Each $A(e_i)$ has finite support, giving the stated matrix. For two lifts, $t(A-A')=0$, so $A-A'$ factors uniquely through $\ker t$. If $t$ is invertible, $A=t^{-1}fs$ is forced.
+
+For nonuniqueness take $R\ne0$, $I=\{1,2\}$, $M=N=R$, $s=t\colon(a,b)\mapsto a$, and $f=\id_R$. Both $A=\id_{R^2}$ and $A'=\operatorname{diag}(1,0)$ lift $f$.
+For the Gram identity, bilinearity gives $b(su(e_i),su(e_j))=\sum_{k,l}P_{ki}G_{s,kl}P_{lj}$. Each sum is finite because the $i$th and $j$th columns of $P$ have finite support. Thus the identity holds for arbitrary $I$; its finite case is @prop:gram-congruence.
+Generating frames need not lie in one $\Aut_R(R^{(I)})$-orbit: for $R=\bZ$, $I=\{1\}$ and $M=\bZ/5\bZ$, the surjections $s(1)=\bar1$ and $s'(1)=\bar2$ cannot satisfy $s'=su$, since $u=\pm1$.
 :::
 
 ::: {.definition #def:cyclic-module title="Cyclic and finitely generated modules" defines="cyclic module; finitely generated module"}
@@ -193,7 +217,7 @@ For submodules $2\bZ,3\bZ\subset\bZ$, their intersection is $6\bZ$ and their sum
 
 ::: {.proposition #prop:automorphisms-act-on-frames title="The action on the fibre"}
 Let $I$ be a set and let $M$ be an $R$-module.
-Precomposition, $(M,s)\cdot u=(M,su)$ for $u$ in the automorphism group $\Aut_R\bigl(R^{(I)}\bigr)$ of @def:endomorphism-monoid, is a right action of $\Aut_R\bigl(R^{(I)}\bigr)$ on the fibre $U_I^{-1}(M)$ of @prop:generating-frame-is-structure.
+Precomposition, $(M,s)\cdot u=(M,su)$ for $u$ in the automorphism group $\Aut_R\bigl(R^{(I)}\bigr)$ of @def:endomorphism-monoid, is a right action on the set of surjections $R^{(I)}\twoheadrightarrow M$, which is the discrete model of the fibre $U_I^{-1}(M)$ in @prop:generating-frame-is-structure.
 The stabilizer (@def:group-orbit) of $(M,s)$ is the subgroup of those $u$ with $(u-\id)\bigl(R^{(I)}\bigr)\subseteq\ker s$.
 If $s$ and $s'$ are both isomorphisms (@def:isomorphism-of-objects), then $u=s^{-1}s'$ is the unique element with $su=s'$.
 :::
@@ -215,7 +239,7 @@ Since $su(a,b)=a=s(a,b)$, the element $u$ fixes $(M,s)$, so the action of @prop:
 
 ::: {.definition #def:free-module-functor title="Free modules on a set" defines="$R^{(-)}$; $\eta_I$"}
 
-Sending a set $I$ to $R^{(I)}$ and a function $\varphi\colon I\to J$ to the $R$-linear map $e_i\mapsto e_{\varphi(i)}$ defines a functor $R^{(-)}\colon\mathbf{Set}\to R\text{-}\mathbf{Mod}$, left adjoint (@def:pairing-adjoints) to the underlying-set functor $U$:
+Sending a set $I$ to $R^{(I)}$ and a function $\varphi\colon I\to J$ to the $R$-linear map $e_i\mapsto e_{\varphi(i)}$ defines a functor $R^{(-)}\colon\mathbf{Set}\to R\text{-}\mathbf{Mod}$, left adjoint to the underlying-set functor $U$:
 $$
 \adj{\mathbf{Set}}{R\text{-}\mathbf{Mod}}{R^{(-)}}{U},
 \qquad
