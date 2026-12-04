@@ -21,6 +21,8 @@ statement now chooses $t$ vanishing on the whole orbit of $x$ and nonvanishing o
 $x'$, which is the generation/separation at *finite sets* stated in item (3) as a consequence of
 relative ampleness for large $N$.
 
+**2b. Why the even power is what is needed.** Item (2) now says it outright: at a fixed point the action of $\iota$ on a fibre is a sign $\epsilon$, so an even power acts by $+1$ while an odd power acts by $\epsilon$, which may be $-1$ — and then every invariant section would vanish at $x$. This is stated before the morphism is defined.
+
 **3. Generation of $\mathcal N$ at every orbit.** Stated before the morphism is defined: away from
 $E$, $t\cdot\iota^*t$ is nonzero at $x$ for $t$ nonzero at both $x$ and $\iota x$; at $x\in E$,
 $s+\iota^*s$ has value $2s(x)\ne0$, which is exactly where the even power is needed to kill the

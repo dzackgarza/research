@@ -3,7 +3,7 @@ research#665 -- verification record for prop:quotient-family-projectivity
 Revision checked: the commit that repairs the index of the norm sections -- products taken from
 H^0(M^N) so that they lie in H^0(M^2N) = H^0(N), products of sections of N being one twist too high
 -- proves nonvanishing on the whole second orbit, states generation of N at every orbit before the
-morphism is defined, and deletes the stale "relative projectivity" clause on the geometry page.
+morphism is defined, and deletes the stale "relative projectivity" clause on the geometry page, and states in item 2 that an odd power may act by -1 at a fixed point, so that the even power is what the argument needs.
 Work unit: research-665-quotient-family-projectivity, native run 1c459df5.
 Git author configured for this worktree before the commit:
   user.name  = OpenmathOS <deepseek/deepseek-v4.1-flash>
@@ -72,7 +72,7 @@ sorting. No finding is on a line this commit touches.
 
 =====================================================================
 $ cd writing/.book && DOCS_LINT=1 uvx --from quarto-cli quarto render <page> \
-    --to html --output-dir .tmp/lintBB
+    --to html --output-dir .tmp/lintCC
 ---------------------------------------------------------------------
 direct-moduli-functors-arithmetic-groups-and-period-spaces.md: Output created
 direct-coble-geometry.md: Output created
