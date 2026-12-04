@@ -15,7 +15,7 @@ Consider the groupoid over $B$ whose objects consist of an object $(q:X\to S,h_S
 Arrows are Cartesian isomorphisms of the families commuting with $q$, $c$, $\iota$ and $j$ and carrying $h_S$ and the indicated divisors to their counterparts. Pullback gives the functor on bases. A relative Picard class is the chosen polarization datum; a representing line bundle is additional data. Let $\mathfrak R_2$ denote the fppf stackification of this groupoid.
 :::
 
-The symbols $\iota_{\mathrm{dP}}$ and $\mch$ denote $j$ and $h$. A marked object's chamber $\mcc$ is the image of its ample cone under that marking; its closure is the marked nef cone. Extra markings are defined in @def:coble-marking-change-group. Forgetting $j$, $c$ and a marking gives maps to the corresponding cover problem. The fibres of the map forgetting $j,c$ are described in @prop:enriched-forgetful-two-fibres; its essential image over an arbitrary base and the images of the further forgetful maps remain to be determined. An integral lattice involution need not be induced by an automorphism of a given surface (@cor:no-del-pezzo-involution-coble-cover).
+The symbols $\iota_{\mathrm{dP}}$ and $\mch$ denote $j$ and $h$. A marked object's chamber $\mcc$ is the image of its ample cone under that marking; its closure is the marked nef cone. Extra markings are defined in @def:coble-marking-change-group. Forgetting $j$, $c$ and a marking gives maps to the corresponding cover problem. The fibres of the map forgetting $j,c$ are described in @prop:enriched-forgetful-two-fibres and @thm:larger-fppf-comparison; the images of the further forgetful maps remain to be determined. An integral lattice involution need not be induced by an automorphism of a given surface (@cor:no-del-pezzo-involution-coble-cover).
 
 ::: {.proposition #prop:enriched-forgetful-two-fibres title="The 2-fibres of the enriched forgetful map"}
 
@@ -27,7 +27,7 @@ be the map of @def:resolved-coble-cover-tuple forgetting the second involution a
 
 1. *The presented component of the 2-fibre at a complex point.* Let $Y\in\mathcal K_2^{\mathrm{an}}(\Spec\bC)$ have period in $O$. Let $F^{-1}_{\mathrm{pres}}(Y)$ be the full subgroupoid of $F^{-1}(Y)$ on the presented one-node enhancements. By @prop:second-involution-fibre it is the connected groupoid with object set $T(Y)$, and at $b\in T(Y)$ its automorphism group is $\im(\Aut(b)\to\Aut(Y))$, so it is equivalent to the classifying groupoid of that group; the comparison $\Aut_{\mathfrak R_2}(b)\to\Aut_{\mathcal K_2}(Y)$ is injective with that image, of index $\abs{T(Y)}$ **within the presented subset**. This describes only that component: @thm:presentation-fails-on-complex-points produces a second enhancement from a nonpresented second involution, with a different $j$-quotient, so the full fibre $F^{-1}(Y)$ need not be connected.
 2. *Fullness only within the presented component.* On that component, surjectivity of the comparison on isomorphism sheaves at $Y$ holds exactly when $T(Y)$ is a singleton, that is exactly when $\Aut(Y)=\im(\Aut(b)\to\Aut(Y))$ for a presented $b$; an automorphism outside that image carries $(j,c)$ to a different presented pair and supplies no arrow of $\mathfrak R_2$ at $b$. This index is therefore a genuine defect of fullness only for the presented subset; it is not a count of all enrichments and yields no formula for the stabilizers or connected components of the fuller fibre.
-3. *Nonempty iff the period is in $O$, not connectedness.* At a geometric point $b$, the full fibre category $F^{-1}(Y_b)$ is nonempty exactly when the period lies in $O$ and empty otherwise, by @thm:direct-projective-essential-image(1). Unlike the presented component in (1), the full fibre is not asserted to be connected, and @thm:presentation-fails-on-complex-points supplies two nonisomorphic enhancements of a single such $Y$. An object of $\mathfrak R_2$ over $Y$ is a section over $B$ of the stack of all pairs $(j,c)$ satisfying @def:resolved-coble-cover-tuple, and its fibre category at $b$ is that full category. Whether every family with these periods has such a section remains open, both over arbitrary algebraic bases and for $\mathcal K_2^{\mathrm{an}}$ as a whole. For a specified underlying isomorphism $\varphi:Y\to Y'$, a lift is a section of the enriched Isom sheaf at $(\xi,\xi')$, that is a morphism $\xi\to\xi'$ over $\varphi$; fibrewise isomorphisms alone do not supply it. Item (2) gives the criterion in the presented component only.
+3. *Nonempty iff the period is in $O$, not connectedness.* At a geometric point $b$, the full fibre category $F^{-1}(Y_b)$ is nonempty exactly when the period lies in $O$ and empty otherwise, by @thm:direct-projective-essential-image(1). Unlike the presented component in (1), the full fibre need not be connected, and @thm:presentation-fails-on-complex-points supplies two nonisomorphic enhancements of a single such $Y$. An object of $\mathfrak R_2$ over $Y$ is a section over $B$ of the stack of all pairs $(j,c)$ satisfying @def:resolved-coble-cover-tuple, and its fibre category at $b$ is that full category. @thm:larger-fppf-comparison proves that every family of this locus has such a section and identifies the full finite-unramified enhancement scheme. For a specified underlying isomorphism $\varphi:Y\to Y'$, a lift is a section of the enriched Isom sheaf at $(\xi,\xi')$, that is a morphism $\xi\to\xi'$ over $\varphi$; it exists exactly when transport by $\varphi$ carries $\xi$ to $\xi'$ and is then unique. Item (2) records how the narrower presented component sits inside this complete answer.
 4. The further forgetful maps to $\mathcal C_2$ and $\mathcal V_2$, the comparison with all double covers of $Y\times S$ carrying a $\tau$-lift, and the excluded-wall questions remain @prob:cover-singular-equivalence, @prob:B21 and @rmk:direct-coverage-scope.
 :::
 
@@ -37,9 +37,9 @@ Keep $F:\mathfrak R_2\to\mathcal K_2$ of @prop:enriched-forgetful-two-fibres, an
 
 1. *The essential image is exactly the objects carrying a section.* An object of $\mathfrak R_2$ over $Y$ is by definition an element of $\mathcal J_Y(B)$, so $Y$ lies in the essential image of $F$ if and only if $\mathcal J_Y$ has a section over $B$, and the objects of $\mathfrak R_2$ over $Y$ are exactly those sections.
 2. *The necessary condition and the period locus.* A section restricts to a section at every geometric point, so a necessary condition is that every geometric fibre of $Y$ have period in $O$: outside that locus every fibre category is empty, by @prop:enriched-forgetful-two-fibres(1) with @thm:direct-projective-essential-image(1). Hence the essential image is contained in the objects all of whose geometric fibres have period in $O$, and no object with a fibre of period outside $O$ lies in it.
-3. *The criterion: local existence plus descent of the object (nonempty, not connected).* Let $B'\to B$ be an fppf cover and $\xi'$ an object of $\mathfrak R_2$ over $Y_{B'}$. It descends to an object over $Y$ exactly when it carries a descent datum: an isomorphism $\varphi:\mathrm{pr}_1^*\xi'\to\mathrm{pr}_2^*\xi'$ over $Y_{B'\times_BB'}$ with the cocycle on the triple product; this is a section of the Isom sheaf of those two objects, not another object of $\mathcal J_Y$. The isomorphism classes are then those of the descended object. In particular nonemptiness of the geometric categories in (2) supplies no connectedness of the complete enhancement set, whose classification and stabilizers outside the presented subset remain to be determined.
+3. *The criterion: local existence plus descent of the object (nonempty, not connected).* Let $B'\to B$ be an fppf cover and $\xi'$ an object of $\mathfrak R_2$ over $Y_{B'}$. It descends to an object over $Y$ exactly when it carries a descent datum: an isomorphism $\varphi:\mathrm{pr}_1^*\xi'\to\mathrm{pr}_2^*\xi'$ over $Y_{B'\times_BB'}$ with the cocycle on the triple product; this is a section of the Isom sheaf of those two objects, not another object of $\mathcal J_Y$. The isomorphism classes are then those of the descended object. In particular nonemptiness of the geometric categories in (2) supplies no connectedness of the complete enhancement set; the full finite-unramified classification and the stabilizers of every component are @thm:larger-fppf-comparison.
 4. *Point and constant bases.* For $B=\Spec\bC$, membership in the essential image is equivalent to the period lying in $O$ (@thm:direct-projective-essential-image(1)). For a constant family $Y=Y_0\times B$, a section exists over $B$ if and only if one exists over $\Spec\bC$, by restriction to a point and pullback along $B\to\Spec\bC$. Thus $\mathcal J_Y$ is nonempty exactly when the period of $Y_0$ lies in $O$. Sections over $B$ need not be constant.
-5. For a nonconstant family with periods in $O$, fppf-local existence of pairs $(j,c)$ remains open. The reduction in @prop:general-base-local-objects requires a flat, locally finitely presented, surjective $B$-scheme representing the $(j,c)$-functor, a section of the Isom sheaf of the two pullbacks over $J\times_BJ$ satisfying the cocycle, and effective descent. These three requirements remain unproved. The general-base essential image and induced 2-fibres therefore remain undetermined, including whether the essential image equals the period locus.
+5. For every family with geometric fibres in the actual presentation locus, @thm:larger-fppf-comparison constructs fppf-local presentations and a canonical global presenting enhancement. Its finite-unramified enhancement scheme supplies the local objects and effective descent without a flatness assumption. Consequently the general-base essential image is exactly this locus, and all induced 2-fibres are determined. Flatness of the full enhancement scheme is false in general; only the canonical component is clopen and isomorphic to the base.
 :::
 
 ::: {.proof}
@@ -59,10 +59,10 @@ Keep $F:\mathfrak R_2\to\mathcal K_2$ and the stacks $\mathcal J_Y$ over a local
 
 1. *Automorphism sheaf of a section, with the index only in the presented component.* Let $\xi\in\mathfrak R_2(B)$ have underlying object $Y\in\mathcal K_2(B)$. Its automorphism sheaf $\underline{\mathrm{Aut}}(\xi)$ is a sheaf of groups on $B$ whose geometric fibre at $b$ is $\im(\Aut(\xi_b)\to\Aut(Y_b))$, with $\xi_b$ the restriction of $\xi$ to $b$; the comparison $\underline{\mathrm{Aut}}(\xi)\to\underline{\mathrm{Aut}}_{\mathcal K_2}(Y)$ is injective with those fibres. For a *presented one-node* enhancement, that image is the stabilizer of $(j,c)$ in $\Aut(Y_b)$. Hence its index is the index of that subgroup,
 $$[\Aut(Y_b):\im(\Aut(\xi_b)\to\Aut(Y_b))]=\abs{T(Y_b)},\qquad \left|\im(\Aut(\xi_b)\to\Aut(Y_b))\right|={|\Aut(Y_b)|\over\abs{T(Y_b)}}.$$
-This is an index of a subgroup of the underlying automorphism group, **not** an index in the set of enhancements. No complete classification or stabilizer formula for nonpresented enhancements is claimed.
+This is an index of a subgroup of the underlying automorphism group, **not** an index in the set of enhancements. All enhancements, including nonpresented ones, are classified by @thm:larger-fppf-comparison; their automorphism sheaves are the centralizers of their retained involutions in the underlying automorphism sheaves.
 *2.* For any groupoid and two of its objects the Isom sheaf is empty or a torsor under the automorphism sheaf of either object, by composing with a section; the criterion for isomorphism is the definition. On the presented component the fibre subgroup order is $\left|\im(\Aut(\xi_b)\to\Aut(Y_b))\right|={|\Aut(Y_b)|/|T(Y_b)|}$, obtained by passing from an orbit count to a stabilizer count; the index of that subgroup is $\abs{T(Y_b)}$, not a separate cardinality symbol for the set of all enhancements (which is not being classified here).
 3. *The presented locus.* Let $X\to B$ be the resolved presented family over an open piece of $V^\circ$ of @thm:presented-universal-family, with involutions $\iota,j$, contraction $c$, class $h$ and categorical quotient $q:X\to S=X/\langle\iota\rangle$. An object of $\mathfrak R_2$ with these data requires a class $h_S$ with $q^*h_S=h$, by @def:resolved-coble-cover-tuple. Conversely, suppose (i) $S\to B$ is a Coble family in the sense of @def:coble-surface-family, smooth, proper and of finite presentation with the required relative canonical conditions; (ii) $q$ is finite locally free of degree two; and (iii) $h_S\in\mathrm{Pic}_{S/B}(B)$ satisfies $q^*h_S=h$, is nef on each geometric fibre, and has $h_b^2=2$ and $h_b\cdot K_{S_b}=0$. Then $Y=(S\to B,q,\iota,h_S)\in\mathcal K_2(B)$ and $(Y,j,c)\in\mathfrak R_2(B)$, by @def:coble-family-degree-two and @thm:presented-universal-family(3)--(4). All three conditions hold on each reduced presented open base: @prop:presented-quotient-family gives the finite locally free cover and the smooth proper finitely presented quotient with its fibrewise canonical conditions; @prop:quotient-family-projectivity gives projectivity; @prop:relative-class-descends gives $h_S$ and its invariants; and @prop:af-cohomology gives the conditions on $A_f$ through @thm:coble-relative-branch-fitting-locus. Over a general base, $\mathcal C$ and $\mathcal C^{\mathrm{fib}}$ differ and the Fitting ideal need not vanish.
-4. The general-base comparisons of @rmk:direct-coverage-scope remain open.
+4. The larger general-base comparison is @thm:larger-fppf-comparison. The excluded-wall and further forgetful comparisons of @rmk:direct-coverage-scope remain open.
 :::
 
 ::: {.proof}
@@ -188,29 +188,363 @@ on every geometric fibre.
 
 :::
 
-::: {.proposition #prop:general-base-local-objects title="Local objects and descent over a general base"}
+::: {.theorem #thm:larger-fppf-comparison title="The larger fppf comparison on the one-node locus"}
 
-Let $B$ be a locally Noetherian complex scheme and $Y=(q:X\to S,\iota,h_S)$ an object of $\mathcal K_2(B)$ whose geometric fibres have period in $O$, and put $h=q^*h_S\in\operatorname{Pic}_{X/B}(B)$. Then:
+All bases are locally Noetherian schemes over $\mathbf C$.  Denote by
+$\mathcal K_2^{\mathrm{node}}$ the full substack of $\mathcal K_2$ whose objects
+have every geometric fibre isomorphic, as a polarized Coble cover, to an actual
+one-node invariant $(4,4)$ presentation.  No assertion is made on excluded walls.
 
-1. *The functor.* Let $\mathcal J_Y$ be the functor on $B$-schemes whose value at $B'\to B$ is the set of pairs $(j,c)$ where $j\in\operatorname{Aut}_{B'}(X_{B'})$ and $c:X_{B'}\to X'^\sharp$ is a morphism to a flat projective $B'$-scheme, such that the four items of @def:resolved-coble-cover-tuple hold on the whole data: (1) $X_{B'}\to B'$ is a smooth proper K3 family, $j$ and $\iota_{B'}$ commute, $j$ acts by $-1$ on the holomorphic two-form of every geometric fibre, $j^*h=h$, and $\Fix(j)$ is a relative effective Cartier divisor flat over $B'$; (2) $c$ is, on every geometric fibre, the contraction of the fixed curve $E_b$ of $\iota_b$ to one $A_1$ point and an isomorphism elsewhere; (3) $c$ is equivariant for both involutions and $h=c^*A$ for a relatively ample $A\in\operatorname{Pic}_{X'^\sharp/B'}(B')$; (4) the induced involution on $S_{B'}$ preserves $h_S$ and its branch divisor. Clause (4) is a separate condition; clause (2) is a condition on geometric fibres, including when the base is nonreduced.
-2. *Representability and descent.* The contraction $c$, its target, the conditions (2)--(3) and uniqueness of those data are additional structure. An identification of $\mathcal J_Y$ with a locally closed subfunctor of the relative automorphism functor remains unproved, as do its fppf sheaf property and effective descent of the complete data.
-3. *Fppf-local objects.* Suppose $\mathcal J_Y$ is represented by a $B$-scheme $J$ which is flat, locally of finite presentation and surjective, with a nonempty fibre over every geometric point. Then $J\to B$ is an fppf cover, and the universal pair, the image of $\mathrm{id}_J$, is a local object. Descent to $B$ additionally requires a section of the Isom sheaf between its two pullbacks to $J\times_BJ$, the cocycle condition, and effectivity.
-4. *Fibres and the enhancement subset.* At a geometric point $b$, write $T(Y_b)$ for the set of presented one-node enhancements, and $\mathcal J_{Y,\mathrm{pres}}$ for the corresponding subfunctor of $\mathcal J_Y$ of which that is the value. By the definition of $\mathcal J_Y$, which quantifies over every pair $(j,c)$ satisfying @def:resolved-coble-cover-tuple, one has $T(Y_b)=\mathcal J_{Y,\mathrm{pres}}(b)\subseteq\mathcal J_Y(b)$, and this inclusion is in general strict. $\mathcal J_Y(b)$ therefore includes every such enhancement, not just the presented type; nonemptiness holds when the period lies in $O$, by @prop:enriched-forgetful-two-fibres(1) and @thm:direct-projective-essential-image(1). The classification and stabilizers of the enhancements outside the presented subfunctor remain open. Fibrewise nonemptiness alone does not produce a section: a quasi-finite nonempty morphism of $B$-schemes need not have one, so the geometric-point computation cannot replace representability or descent.
-5. *A descended object.* For a global object over $Y$ obtained by descent, membership in the enriched essential image and the 2-fibre are given by @prop:enriched-essential-image-sections(3) and @prop:enriched-two-fibres-over-a-base(1)--(2).
-6. The presented construction supplies objects over the reduced presented opens. Over arbitrary $B$, the all-isomorphism target, the arrow-class comparison behind $T(Y)$, the larger fppf comparison and the excluded walls remain separate questions.
+**Convention about the word “second”.**  The literal four clauses of
+`def:resolved-coble-cover-tuple` do not say $j\ne\iota$.  Thus the literal answer
+includes $j=\iota$; indeed its fixed divisor is $E$, it commutes with itself, and
+its induced involution on $S$ is the identity.  Below $\mathsf A=P$ always includes
+the label $\tau$ giving $\iota$.  If “second” is intended as an additional axiom
+$j\ne\iota$, delete exactly the $\tau$-summand from $\mathsf A$ and subtract one
+from each displayed fibre count.  Nothing else changes.
+
+For every $Y\in\mathcal K_2^{\mathrm{node}}(B)$:
+
+1. $Y$ has an actual presentation fppf locally.  Its presenting involution $j_0$
+   and contraction $c_0$ are canonical over $B$ and commute with all parameter
+   base changes and all isomorphisms of the underlying objects.  Every underlying
+   arrow lifts to $(j_0,c_0)$.
+2. The framed enhancement functor is represented by a finite unramified
+   $B$-scheme $J_Y$.  It has a canonical global section $j_0$, which is open and
+   closed.  It need not be flat.  The normalized-atlas model, all arrow lifts,
+   and all enhanced automorphism sheaves are given in Sections 2--4.
+3. The essential image of $F$ over $B$ is exactly
+   $\mathcal K_2^{\mathrm{node}}(B)$.  On this locus the presented quotient is
+   the canonical clopen component, not an atlas of all enhancements.
+
+The proof does not identify two different notions: the **framed** 2-fibre is a
+setoid, whereas the automorphism group of an enhanced tuple is the centralizer of
+its retained involution in the underlying automorphism group.
 :::
 
 ::: {.proof}
-*1.* The objects are those of @def:resolved-coble-cover-tuple, with $h=q^*h_S$ on $X$, the two-form condition on each geometric fibre, and clause (4) imposed separately.
+*1. Canonical algebraic presentation.*
 
-*2.* The target of $c$, its fibrewise contraction property and relative ampleness of $A$ are additional object data, so a locally closed embedding into the automorphism functor does not follow. Fppf descent would have to descend $c$, its target and the numerical conditions together.
+*1.1 The complete linear system gives a smooth relative quadric.*
 
-*3.* Flatness, local finite presentation and surjectivity make $J\to B$ an fppf cover. Its universal pair is the required local object; the comparisons on $J\times_BJ$ and effective descent remain additional requirements.
+Put $p:X\to B$, $L=q^*L_{h_S}$ with the branch-normalized representative, and
+$V_n=p_*L^n$.  On an actual presented geometric fibre write
+$c_b:X_b\to\bar X_b$ for the $A_1$ resolution and
+$\pi_b:\bar X_b\to Q_b=\mathbf P^1\times\mathbf P^1$ for the double cover.  Its
+algebra is $\mathcal O\oplus\mathcal O(-2,-2)$ and
+$Rc_{b*}\mathcal O_{X_b}=\mathcal O_{\bar X_b}$.  Hence, for $n>0$,
+$$H^i(X_b,L_b^n)=H^i(Q_b,\mathcal O(n,n))\oplus
+ H^i(Q_b,\mathcal O(n-2,n-2))=0\quad(i>0),$$
+and $h^0=2n^2+2$.  Proper flat perfect cohomology and base change ([@stacks-0CTM]) therefore makes
+$V_n$ locally free, with arbitrary parameter base change.  The same assertion in
+degree zero uses $p_*\mathcal O_X=\mathcal O_B$.
 
-*4.* There are two fibre sets in play now. $T(Y_b)$ denotes the presented one-node enhancement set, and $\mathcal J_Y(b)$ is defined by **all** pairs $(j,c)$ satisfying @def:resolved-coble-cover-tuple; it is not the same set. What holds is $T(Y_b)=\mathcal J_{Y,\mathrm{pres}}(b)\subseteq\mathcal J_Y(b)$, whereas the equality of arbitrary enhancements with the presented subset is not asserted. Nonemptiness of the whole $\mathcal J_Y(b)$ over the period locus $O$ follows from @prop:enriched-forgetful-two-fibres(1). Thus the narrower presented subset is identified if it is wanted, while the full enhancement classification and stabilizers remain open. The usual converse warning stands: a nontrivial finite double cover of $B$ is nonempty at every geometric point and admits no section, so nonempty fibres alone cannot substitute for representability or descent.
+Trace splitting for $q$ identifies the $+1$ eigenspace with
+$H^0(S_b,L_{h_S,b}^n)$.  Its higher cohomology vanishes by the direct-summand
+argument, and Riemann--Roch on the rational fibre gives $h^0=1+n^2$.  Since 2 is
+invertible, the two idempotents commute with base change and
+$$\operatorname{rk}V_1^+=\operatorname{rk}V_1^-=2,\qquad
+\operatorname{rk}V_2^+=\operatorname{rk}V_2^-=5.$$
 
-*5.* is @prop:enriched-essential-image-sections(3) and @prop:enriched-two-fibres-over-a-base(1)--(2), applied to the descended object.
+Let $\mu:\operatorname{Sym}^2V_1\to V_2$ be multiplication.  Its plus and minus
+sources have ranks $6$ and $4$.  On each presented fibre $\mu^+$ is surjective,
+with kernel the Segre determinant, and $\mu^-$ is injective.  Over a local base,
+fibrewise maximal rank makes a maximal minor a unit.  Thus globally $\mu^+$ is a
+surjection with invertible kernel $K$, and $\mu^-$ is a locally split injection
+with invertible cokernel.  These kernels and cokernels commute with base change;
+this is stronger than a constant-rank assertion for the unsplit matrix.
 
+Evaluation $p^*V_1\to L$ is surjective by fibrewise generation and Nakayama.  It
+defines $m:X\to\mathbf P_B(V_1)$, and $m$ factors through the smooth relative
+quadric $Q\subset\mathbf P_B(V_1)$ cut out by $K$.  The fibre $m_b$ is the given
+resolved double-cover map.
+
+*1.2 The fixed section, blowup, and trace deck.*
+
+The branch normalization gives $L|_E\simeq\mathcal O_E$, and
+$p_{E*}\mathcal O_E=\mathcal O_B$ universally.  Restriction defines a surjection
+$V_1\to\mathcal O_B$, hence a section $a:B\to Q$ with $m|_E=a\,p_E$.  It is fixed
+by the involution $\tau$ induced by $\iota$.
+
+Let $J\subset\mathcal O_Q$ be the ideal of $a(B)$.  The section equality gives
+$J\mathcal O_X\subset\mathcal O_X(-E)$.  On a presented fibre the two ordinary
+blowup charts have $(x,y)=(r,ru)$ or $(ru,r)$, and in them the pullback of
+$(x,y)$ is $(r)$.  These charts cover the exceptional conic.  Nakayama on the
+coherent cokernel therefore proves the scheme identity
+$$J\mathcal O_X=\mathcal O_X(-E).$$
+The blowup universal property ([@stacks-085U]) now gives a unique factorization
+$$X\xrightarrow{\widehat\pi}\widehat Q=\operatorname{Bl}_{a(B)}Q
+ \xrightarrow{\beta}Q,\qquad \widehat\pi^{-1}(e)=E$$
+scheme-theoretically.  Blowing up a section of a smooth relative surface commutes
+with base change and is smooth over $B$.
+
+The map $\widehat\pi$ is proper and quasi-finite, hence finite ([@stacks-0A4X]).  Both families
+are $B$-flat and every geometric fibre of $\widehat\pi$ is the standard finite
+flat double cover, so the fibral flatness criterion ([@stacks-039D; @stacks-0416]) makes it finite locally free
+of rank two.  Its trace decomposition and the map $z\mapsto-z$ on the trace-zero
+line define a canonical deck involution $j_0$ on $X$.  Functoriality of trace
+proves $j_0\iota=\iota j_0$, and $j_0$ preserves $L$.  Its fixed scheme is the
+branch divisor, a smooth relative effective Cartier divisor, and on every fibre
+$j_0$ is the antisymplectic presenting deck.
+
+For clause (4), commutation with $\iota$ makes the induced involution on $S$
+preserve the intrinsic branch.  To prove preservation of $h_S$ over nilpotents,
+let $M$ be the normalized line representing
+$\bar j_0^{\,*}h_S-h_S$.  Then $q^*M\simeq\mathcal O_X$, so the norm gives
+$M^2\simeq\mathcal O_S$.  Torsion-freeness on the rational geometric fibres
+gives $M_b\simeq\mathcal O_{S_b}$.  Perfect cohomology and evaluation therefore
+identify $M$ with the pullback of its degree-zero direct image, a base line.
+Thus the relative class is zero and $\bar j_0^{\,*}(h_S)=h_S$.
+
+The section algebra $R=\bigoplus_{n\ge0}V_n$ is generated in degrees 1 and 2:
+this generation holds on the presented fibres and hence globally by Nakayama.
+Its second Veronese is generated in degree one.  Degree-zero chart localizations
+are graded direct summands of $B$-flat localizations, so
+$$\bar X=\operatorname{Proj}_B R$$
+is flat and projective and commutes with parameter base change.  The degree-one
+charts cover and $\mathcal O_{\bar X}(1)$ is invertible and relatively ample.
+Evaluation gives $c_0:X\to\bar X$ with $L=c_0^*\mathcal O(1)$.  Both involutions
+act on $R$ and descend.  This is the prescribed contraction on every fibre.
+
+*1.3 Exact branch incidence and the actual presentation.*
+
+Degree-one sections also define $\pi:\bar X\to Q$ with $m=\pi c_0$.  The same
+proper/quasi-finite and fibral-flatness arguments ([@stacks-0A4X; @stacks-039D; @stacks-0416]) make $\pi$ finite locally free
+of rank two.  To compare the descended $j_0$ with the trace deck even over a
+nonreduced base, write its local action on a trace-zero generator as
+$g(z)=a+bz$.  Involutivity and $z^2=f$ give $b^2=1$, $a(1+b)=0$ and $2ab=0$.
+Since $b=-1$ on every geometric fibre, $b+1$ times the unit $b-1$ is zero,
+so $b=-1$; then $2ab=0$ gives $a=0$.  Hence $g$ is exactly the trace deck.
+
+Restriction of $R$ to $E$ is surjective in degree one and defines a section
+$b:B\to\bar X$ through which $c_0|_E$ factors.  It is $\iota$-fixed.  The fixed
+scheme $\bar X^\iota$ is proper and quasi-finite over $B$, hence finite.  On
+every geometric fibre its reduced fixed-point calculation at the node gives one
+reduced point and no other point: in local coordinates the fixed ideal is
+$(2x,2y,2z)=(x,y,z)$.  The augmentation defined by $b$ splits the finite
+algebra, and the kernel has zero geometric fibres, hence vanishes by Nakayama.
+Consequently $\bar X^\iota=b(B)$ scheme-theoretically, not just topologically.
+
+Fppf locally, split the nondegenerate quadratic on the two rank-two eigenbundles,
+obtaining $Q=\mathbf P^1\times\mathbf P^1$ with
+$\tau(x,y)=(-x,-y)$ and $a=(0,0)$.  The trace-zero line of $\pi$ differs from
+$\mathcal O(-2,-2)$ by a base line: after twisting by $\mathcal O(2,2)$ it is
+fibrewise trivial, so cohomology and evaluation identify it with a base line.
+Trivialize that line.  The ratio of the given lift with the canonical
+anticanonical lift is a base unit $u$ with $u^2=1$ and residue $-1$ everywhere.
+Since $u-1$ is then a unit and $(u-1)(u+1)=0$, $u=-1$ exactly.  The equation is
+therefore an invariant $(4,4)$ section $f$ with the Coble lift
+$(x,y,z)\mapsto(-x,-y,-z)$.
+
+Because $j_0$ preserves $c_0(E)$, $b$ is a section of the fixed scheme of the
+trace deck.  Locally that fixed scheme is $\operatorname{Spec}R[z]/(z^2-f,z)$,
+which is also $\operatorname{Spec}R/(f)$.  Thus $b$ forces $f(a)=0$ **in the
+base ring**, including on nonreduced bases.  Nondegeneracy of the quadratic jet
+at $a$ and smoothness away from $a$ are the open conditions on the actual
+node-incidence hyperplane.  By the definition of $V^\circ$, these are exactly
+its incidence and open conditions, so $f$ is a $V^\circ$-point and the accepted
+universal presented family applies; this is not merely a geometric-fibre nodal
+cover.
+
+Finally compare $X$ with the standard resolved double cover.  The raw fibre
+product $\bar X\times_Q\widehat Q$ must not be identified with $X$ directly: in
+local equations it is $z^2=r^2\widehat f$, whereas $X$ has $v^2=\widehat f$ and
+$z=rv$, so it is generally nonnormal along $e$.  To prove divisibility by $e$,
+note that the negative canonical lift proved above makes $\iota$ act by $-1$ on
+$a^*N$.  The fixed-subscheme ideal therefore contains twice the trace-zero
+coordinate, hence that coordinate itself.  Since $\bar X^\iota=b(B)$, the
+coordinate lies in the ideal of $b$.  Its pullback vanishes on
+$E=\widehat\pi^{-1}(e)$; as it is $j_0$-anti-invariant and $e$ is invariant, it
+belongs to $e\widehat N$.  Thus the map of trace-zero lines factors through
+$\widehat N(-e)$, and its twist gives
+$\widehat N\leftarrow\beta^*N(e)$.  This is an isomorphism on each fibre and
+away from $e$, hence globally by Nakayama.  Cancelling the square of the
+relative Cartier equation identifies the multiplication section with $f/e^2$.
+Consequently $\widehat\pi_*\mathcal O_X$ is exactly the normalized pullback
+algebra $\mathcal O\oplus\beta^*N(e)$, and the original $X$, both involutions,
+and $c_0$ are the standard resolved presentation (the map to the raw fibre
+product being its normalization).
+
+Every step was intrinsic to $(Y,L,E)$ and commuted with base change.  An
+isomorphism of underlying objects induces an isomorphism of these constructions;
+conjugation preserves a unique rank-two trace deck.  This proves canonicity and
+all underlying arrow lifts for $(j_0,c_0)$.
+
+*2. A finite normalized atlas and all enhancements.*
+
+First remove the contraction from the choice problem.  By the accepted
+`thm:all-isomorphism-target(1)`, every allowed contraction and every compatible
+contraction arrow is uniquely recovered from the section algebra of $h$.  Thus an
+enhancement is determined by $j$, and an underlying arrow is compatible with the
+contractions as soon as it intertwines the retained involutions.
+
+*2.1 Normalization.*
+
+Use the actual presentation from Section 1.  Move its unique node to
+$(0,0)$, and use the opposite corner to normalize the covering line and the two
+sheets.  The corner coefficients $a_{40},a_{04},a_{44}$ are units: vanishing at
+any other fixed corner would be another singular point of the invariant branch.
+After replacing $f$ by $\lambda f(sx,ty)$, the normalization equations are
+$$\lambda=\frac{a_{44}}{a_{40}a_{04}},\qquad
+s^4=\frac{a_{04}}{a_{44}},\qquad t^4=\frac{a_{40}}{a_{44}}.$$
+These choices exist etale locally, including over nonreduced bases.  Hence every
+object lies fppf locally in
+$$W=\left\{x^4+y^4+x^4y^4+\sum_{(i,j)\in I}b_{ij}x^iy^j\right\},
+\quad I=\{02,11,13,20,22,24,31,33,42\},$$
+subject to the open ordinary-node-at-zero and smooth-elsewhere conditions.
+
+The residual coordinate freedom is exactly
+$P=\mu_4^2\rtimes C_2$, where $\tau=(-1,-1)$ acts trivially on $W$.  Choosing
+the other sheet over the opposite corner contributes a central $\mu_2$.
+Uniqueness of the normalization gives the cocycle, and effective fppf descent of
+the cover algebras gives the converse construction.  Since $j_0$ is preserved
+by every underlying arrow, the accepted presented-arrow calculation identifies
+all arrows, not only complex stabilizers.  The resulting fppf model of the
+underlying polarized-cover locus is
+$$[W/(P\times\mu_2)].$$
+At $f$, write $P_f=\{r\in P:r\cdot f=f\}$, with equality as sections on the
+entire test base.  The underlying automorphism group at a geometric point is
+$P_f\times\mu_2$.
+
+*2.2 The finite equalizer formula.*
+
+For $g\in P$, let $W^g$ be the scheme-theoretic equalizer of $g$ and the identity
+on $W$.  A sheet lift is $(x,y,z)\mapsto(g(x,y),\epsilon z)$.  On
+$dx\wedge dy/z$ its scalar is $\det(g)/\epsilon$, so antisymplecticity forces
+$$\epsilon_g=-\det(g).$$
+For diagonal square-one elements $\det(g)=st$; for an exchange
+$(x,y)\mapsto(sy,tx)$, square-one forces $st=1$ and $\det(g)=-st=-1$.  Thus the
+sheet sign is unique even over a nonreduced base: two signs differ by a unit
+$u$ with $u^2=1$ and the same sign on all geometric fibres, so the same
+unit-residue argument as above makes them equal.
+
+Put
+$$\mathsf A=\{g\in P:g^2=1\}$$
+(or delete $\tau$ under the $j\ne\iota$ convention), and
+$$\boxed{J_W=\coprod_{g\in\mathsf A}W^g.}$$
+On $W^g$, $(g,\epsilon_g)$ is the required involution.  It commutes with
+$\iota=(\tau,-1)$ and preserves $h$ because it acts on the complete linear
+system.  Its fixed divisor has the required relative Cartier and flatness
+properties: if $g=1$ it is the smooth covering branch; if $g=\tau$ it is $E$;
+in the remaining cases $\det g=-1$ and $Q^g$ is a smooth fixed curve.  To rule
+out an additional isolated component at the resolved node, note that in the
+last case the tangent action has a rank-two $+1$ eigenspace and a rank-one
+$-1$ eigenspace.  The nondegenerate invariant quadratic form has no mixed term
+in this eigenbasis, so the $-1$ eigenvector does not lie on the exceptional
+tangent cone.  The fixed points on that cone are therefore the intersection
+with the $+1$ plane, exactly the points on the strict fixed curves.  The cases
+$g=1,\tau$ give respectively the strict branch and the whole exceptional conic.
+Thus there is no hidden isolated component; tame fixed-locus linearization ([@GD11, Exposé XII, Corollaire 9.8]) and
+the fibrewise Cartier criterion ([@stacks-062Y]) then give the relative smooth divisor.  The
+induced involution on $S$ preserves the branch since it commutes with $\iota$, and it
+preserves $h_S$ by injectivity of $q^*$ on relative Picard classes.  The unique
+canonical contraction is equivariant.
+
+Conversely, any allowed $j$ preserves $h$, hence acts on the complete linear
+system, the canonical contraction, and the normalized presentation.  Commuting
+with $\iota$ makes it an underlying polarized-cover automorphism.  On this atlas
+it is therefore exactly one $(g,\epsilon)$ above.  Its two defining conditions
+are precisely $g^2=1$ and $\epsilon=-\det g$.  Thus $J_W$ is the complete model,
+with no additional contraction quotient.
+
+An atlas arrow $(r,u)$ sends the label $g$ to $rgr^{-1}$ and sends $W^g$
+isomorphically to $W^{rgr^{-1}}$; $u$ acts trivially on labels.  These maps are
+the descent data.  Each $W^g\to W$ is a closed immersion, so $J_W\to W$ is finite
+unramified.  Affine descent is effective for this finite cover, and finiteness
+and unramifiedness descend.  Effective descent of the involution and canonical
+contraction identifies the resulting $B$-scheme $J_Y$ with the complete framed
+enhancement functor.  The label $1$ is fixed by conjugation, so its summand
+$W^1=W$ descends to a canonical section $B\to J_Y$, namely $(j_0,c_0)$.
+
+*3. Exact 2-fibres, arrow lifts, and stabilizers.*
+
+A framed enhancement of $Y_T$ has no nontrivial automorphism over
+$\operatorname{id}_{Y_T}$: after transport by its frame such an arrow would be
+the identity on the underlying object and would force the retained involution
+to equal itself.  Two framed enhancements have an arrow over the identity
+exactly when their transported data agree, and then uniquely.  Hence the framed
+2-fibre is precisely the setoid $J_Y(T)$.
+
+Let $\xi_a$ be the enhancement labelled by $a$ on a normalized chart.  An
+underlying arrow $\varphi=(r,u):Y_f\to Y_{f'}$ lifts to an arrow
+$\xi_a\to\xi_{a'}$ if and only if
+$$\boxed{a'=r a r^{-1}}$$
+(the sheet signs then agree automatically).  The lift for the specified
+$\varphi$ is unique, and contraction compatibility is automatic.  In terms of
+Isom sheaves, the forgetful map is the inclusion of exactly this
+conjugation-transport subsheaf.  At $a=1$ every underlying arrow lifts.
+
+The automorphism sheaf of the **enhanced tuple**, rather than of its framed
+fibre object, is
+$$\underline{\operatorname{Aut}}(\xi_a)=
+\{ \varphi\in\underline{\operatorname{Aut}}(Y):
+   \varphi\,j_a\,\varphi^{-1}=j_a\}.$$
+On the atlas its $T$-sections are
+$$\{(r,u)\in P(T)\times\mu_2(T):
+  r\cdot f=f\ \text{on }T,\quad rar^{-1}=a\}.$$
+At a complex point this is simply
+$$C_{P_f}(a)\times\mu_2.$$
+It is a closed subgroup sheaf of the underlying automorphism sheaf.  It is all
+of $P_f\times\mu_2$ at $a=1$ and at $a=\tau$, but can be strictly smaller at an
+extra enhancement.  The groupoid obtained by allowing all changes of frame is
+therefore $\mathsf A_f//P_f$, with these centralizers; replacing this by the
+full framed set $\mathsf A_f$ would lose the stabilizer information.
+
+For the fibre count, let $D=P_f\cap\mu_4^2$.  Nondegeneracy of the quadratic
+jet gives $b_{11}\ne0$ or $b_{20}b_{02}\ne0$.  In the first case $st=1$ on $D$,
+so $D$ is $\langle\tau\rangle\cong C_2$ or
+$\langle(i,-i)\rangle\cong C_4$; in the second $s^2=t^2=1$, so $D$ is $C_2$ or
+$C_2^2$.  An exchange coset has index at most two.  Its square and conjugation
+action leave exactly the possibilities $C_2,C_2^2,C_4,D_8$ (order 8): an
+exchange over $D=C_4$ inverts its generator, while the independent-sign case
+has commuting independent signs.  Hence the framed counts, including $\iota$,
+are respectively
+$$2,\quad 4,\quad 2,\quad 6,$$
+because these groups have $2,4,2,6$ square-one elements.  Delete one under the
+$j\ne\iota$ convention.  The orbit index at $a$ is $[P_f:C_{P_f}(a)]$, not the
+size of the full framed fibre.
+
+*4. Essential image, nonflatness, and the clopen component.*
+
+The canonical section constructed above has no residual descent obstruction.
+Hence every $Y\in\mathcal K_2^{\mathrm{node}}(B)$ lies in the essential image.
+Conversely, if an enhancement exists over $B$, restriction to a geometric point
+and the accepted `thm:direct-projective-essential-image(1)` put that fibre in
+the same period/presentation locus.  This proves the exact arbitrary-base
+essential image in the theorem.
+
+To see that flatness of the whole choice scheme is false, take a Zariski
+neighbourhood of $0$ in the $t$-line and
+$$f_t=x^2+y^2+x^4+y^4+x^4y^4+txy.$$
+The quadratic jet is nondegenerate for $t^2\ne4$, and shrinking makes the
+smooth-elsewhere open condition hold throughout.  For $g=(-1,1)$,
+$$f_t\circ g-f_t=-2txy.$$
+Thus the $g$-label summand of $J_Y$ in this one-parameter family is exactly
+$\operatorname{Spec}\mathbf C[t]/(t)$.  It is not flat: multiplication by $t$
+is injective on
+$\mathbf C[t]$ but zero on $\mathbf C[t]/(t)$.  After pullback to
+$\mathbf C[\varepsilon]/(\varepsilon^2)$ this component has fibre ring $\mathbf C$,
+so this special involution does not lift to the displayed first-order family,
+although $j_0$ does.
+
+The direct finite computation in `atlas_compute.py` checks that the central
+stabilizer has eight elements and is $D_8$, with six square-one labels, while
+for $t\ne0$ the residual stabilizer is
+$\{1,\tau,r,\tau r\}\cong C_2^2$, with four square-one labels.  Here $r$ swaps
+$x$ and $y$.  The two independent-sign labels are cut out by $(t)$; the labels
+$1,r,\tau r$ survive over the whole line.  This also checks the nonpresentation
+example: $k=(-x,y,z)$ is one of the independent-sign labels.  Its quotient has
+$K^2=0$, against $8$ for the presented quotient by the already accepted explicit
+calculation, so it cannot belong to the presented component on any nonempty
+fppf cover.
+
+Finally, $J_Y\to B$ is finite, hence separated, and unramified.  The canonical
+section is therefore an open-and-closed immersion by Stacks Proposition 41.6.1 [@stacks-024T]: sections of unramified maps are open immersions and sections of
+separated maps are closed immersions.  Its image is exactly the canonical
+presenting enhancement.  Universality over every $Y$ identifies the presented
+quotient with this clopen component on the one-node locus.  This statement does
+not require flatness of $J_Y$, does not make the presented map an atlas of all
+tuples, and does not assert anything on the excluded-wall target.
 :::
 
 ::: {.proposition #prop:marked-tuple-algebraizes title="Algebraization over a finite étale marking cover"}
@@ -238,17 +572,12 @@ Let $B$ be a scheme of finite type over $\CC$, let $Y=(q:X\to S,\iota,h_S)\in\ma
 :::
 
 ::: {.proof}
-*1.* Representability in the algebraic-space category is [@stacks-0DPL]: for $B$ an algebraic space and $X,Y$ algebraic spaces over $B$ with $Y\to B$ flat, proper and of finite presentation and $X\to B$ separated and of finite presentation, $\mathit{Mor}_B(Y,X)$ is an algebraic space locally of finite presentation over $B$. Here $B=B'$ is a scheme of finite type over $\CC$, and both $X\to B'$ and $S\to B'$ are flat, proper and of finite presentation, so both relative morphism functors are algebraic spaces locally of finite presentation over $B'$, separated over $B'$ by [@stacks-0DPM] and [@stacks-0DPN], and their $\mathrm{Isom}$ subfunctors are open subspaces because the sources are proper, by [@stacks-0DPP]. On the chart in (3), the Isom functor is represented by a scheme. The equations $qg_X=g_Sq$, $g_X\iota=\iota g_X$ and $g_X^2=\mathrm{id}$ are closed conditions of equality of morphisms into the separated $X$ and $S$. *The class condition.* The relative Picard functor $\mathrm{Pic}_{X/B'}$ of [@stacks-0D24] is an algebraic space by [@stacks-0D2C], whose hypotheses hold: $X\to B'$ is flat, of finite presentation and proper, and $\OO_T\to f_{T,*}\OO_{X_T}$ is an isomorphism for every $T$ over $B'$ because $X$ is a K3 family with $H^0(\OO_{X_b})=\CC$ and $H^1(\OO_{X_b})=0$ so that $f_*\OO_X=\OO_{B'}$ universally. Its geometric fibres are integral, so $\mathrm{Pic}_{X/B'}\to B'$ is separated by [@stacks-0DNJ]; hence the zero section is a closed immersion by [@stacks-03KP], and the preimage of the closed zero section under the morphism $I\to\mathrm{Pic}_{X/B'}$, $g\mapsto g^*h-h$, is a closed subfunctor of $I$ stable under arbitrary base change. This includes nilpotent test bases. The canonical representative $L_{h_S}$ of @thm:coble-branch-normalized-picard, with $L=q^*L_{h_S}$, is used where a line-bundle representative is needed, in (2). The automatic preservation of $h$ is the computation displayed in the statement.
+Items (1) and (2) are consequences of @thm:all-isomorphism-target(1), (4) and the canonical algebraic construction in @thm:larger-fppf-comparison(1). The branch-normalized representative is supplied by @thm:coble-branch-normalized-picard. The section-ring formula, its base change, the unique compatible contraction and both equivariances are exactly the intrinsic formulas proved there; they do not depend on the marking. The unramifiedness assertion is the tangent computation $H^0(X_b,T_{X_b})=0$ for a K3 surface, with contraction of the nonvanishing symplectic form identifying $T_{X_b}$ with $\Omega^1_{X_b}$.
 
-*2.* Nefness, bigness and $h_b\cdot E_b=0$ are @thm:presented-universal-family(4), the last as recorded in @prop:relative-class-descends(3); the canonical representative $L$ of $h$ is $q^*L_{h_S}$ by @thm:coble-branch-normalized-picard, first applying that theorem to the class $h_S$ over the same base. *The null locus.* Clauses 2 and 3 of @def:resolved-coble-cover-tuple, read on the analytic tuple, give a contraction which is an isomorphism off $E_b$ and a relatively ample $A^{\mathrm{an}}$ with $h_b^{\mathrm{an}}=(c^{\mathrm{an}})^*A^{\mathrm{an}}$; hence $h_b^{\mathrm{an}}\cdot D^{\mathrm{an}}=A^{\mathrm{an}}\cdot c^{\mathrm{an}}_*(D^{\mathrm{an}})>0$ for every curve $D\not\subset E_b$, while $h_b\cdot E_b=0$. Intersection numbers of algebraic curve classes with $h_b$ are their topological intersection numbers with $h_b^{\mathrm{an}}$, and the first Chern class is injective on $\mathrm{Pic}(X_b)$ because $H^1(X_b,\OO_X)=0$, so an algebraic curve $D$ with $h_b\cdot D=0$ is contained in $E_b$. The marked contraction determines this null locus. On the wider $\mathcal V_2$ of @def:coble-contracted-polarized-family the class is null on further ADE configurations, and the section ring would contract those curves as well. *The section ring.* The construction is that of the first step of the proof of @thm:coble-relative-degree-two-contraction, applied to the K3 family $X$ rather than to $S$ and with its Kawamata--Viehweg and basepoint-free inputs: on a geometric fibre $X_b$ is a K3 surface, so $H^i(X_b,L_b^m)=0$ for $i>0$ and $m>0$, since $K_{X_b}$ is trivial, and $h^0(X_b,L_b^m)=2+m^2h_b^2/2$ by Riemann--Roch; hence $f_*L^m$ is locally free and commutes with arbitrary base change, including nonreduced bases, by [@stacks-0D4E]. The pair $(X_b,0)$ is klt with $K_{X_b}\sim0$, so the basepoint-free theorem applies to the nef and big class $h_b$ and gives generation of every sufficiently large power, in particular of two consecutive powers, and by the base change just stated, Nakayama and properness those two powers are relatively generated near every base point. Set $A^\bullet=\bigoplus_{m\ge0}f_*L^m$ and $X^\sharp=\Proj_{B'}A^\bullet$. The algebra is locally finitely generated, because a generated power defines a proper morphism to a projective space and the residue-class modules $\bigoplus_{k\ge0}f_*L^{kn+j}$ are finite over its coordinate algebra; the section-ring morphism is the standard one, [@stacks-01NJ, §27.14]; $\Proj$ of a quasi-coherent graded algebra is a scheme and its formation commutes with base change, and each degree-zero localization is a filtered colimit of flat graded pieces, so $X^\sharp\to B'$ is flat and projective with $\OO_{X^\sharp}(1)$ relatively ample. With $c:X\to X^\sharp$ the section-ring morphism, $c_*\OO_X=\OO_{X^\sharp}$ universally, so $f_*L^m=g_*\OO_{X^\sharp}(m)$ for all $m$ by the projection formula, where $g:X^\sharp\to B'$; the identity of section rings $\bigoplus_m g_*\OO_{X^\sharp}(m)$ defines the relatively ample $A=\OO_{X^\sharp}(1)$, whose pullback is $L$ by the same identification, so $h=c^*A$. On the fppf chart $X_{\widetilde B}\to\widetilde B$ is a projective scheme and this is the ordinary scheme Proj of [@stacks-01NJ], to which the flatness argument applies; over $B'$ it is the Proj of a quasi-coherent graded $\OO_{B'}$-algebra. *The fibres.* On a geometric fibre the section ring of a semiample class is the section ring of the ample class of its Stein target, and bigness makes the morphism birational; the null locus of $h_b$ is $E_b$, so $c_b$ contracts exactly $E_b$, which is a single smooth rational curve of square $-2$, to one ordinary double point and is an isomorphism elsewhere. Neither $c$ nor $A$ presupposes the analytic tuple. *Uniqueness and equivariance.* With $c_*\OO_X=\OO_{X^\sharp}$, a proper surjective morphism with these fibres is a categorical contraction: any morphism constant on the fibres factors uniquely through it, first on topological spaces and then on structure sheaves. So $c$ is unique up to unique isomorphism and commutes with base change. Both $\iota$ and any $g_X$ of the functor preserve $h$, hence preserve the section ring degree by degree and descend to $X^\sharp$, which gives the equivariance required by clause 3. *Unramifiedness.* Let $b$ be a geometric point of $B'$ and $(g_S,g_X)$ a point of the fibre of $I=\underline{\mathrm{Aut}}_{(q,\iota,h_S)}$; its tangent space is a subspace of $H^0(X_b,T_{X_b})\oplus H^0(S_b,T_{S_b})$ in which the second component is determined by the first, since $qg_X=g_Sq$ differentiates to $\mathrm{d}q\cdot v_X=v_S\circ q$ and $q$ is surjective, while the extra conditions only cut it down. Now $H^0(X_b,T_{X_b})=H^0(X_b,\Omega^1_{X_b})=0$, because $T_{X_b}\cong\Omega^1_{X_b}$ through the symplectic form and a K3 surface has no nonzero holomorphic one-form. Vanishing of the relative differentials at every point of every fibre is the fibre criterion [@stacks-02GF], so $I\to B'$ is unramified; it is enough to check closed points because the support of $\Omega^1_{I/B'}$ is closed and every nonempty closed subset of a scheme locally of finite type over $\CC$ contains a $\CC$-point.
+For (3)--(6), restrict the canonical algebraic presenting enhancement of @thm:larger-fppf-comparison to $B'$. The analytic tuple supplied by @thm:B24 and @thm:B25 and this algebraic tuple have isomorphic underlying polarized covers. The canonical complete-linear-system, blowup, section-ring and trace-deck constructions identify the retained involution and contraction, so their comparison is algebraic and its analytification is the comparison supplied by the marked theorems.
 
-*3.* On the chart $\widetilde B$ the base is a locally Noetherian scheme and $X_{\widetilde B}$, $S_{\widetilde B}$ are projective flat families of finite presentation, so by [@FGI14, Nitsure, Chapter 5, *Construction of Hilbert and Quot Schemes*, Theorem 5.23], both $\mathrm{Hom}$ functors are represented by schemes, and by [@stacks-0DPP] the $\mathrm{Isom}$ subfunctors are open subschemes of them, hence schemes locally of finite presentation. Thus the source, target and base satisfy the scheme hypotheses of [@Gro63a]. Because source, target and base are schemes, [@stacks-024T] gives that a section of a separated unramified morphism of schemes is an open and closed immersion, [@Gro63a, Exposé XII, Proposition 3.1(ii) and (viii)] carries separatedness and unramifiedness to the analytic morphism $I_{\widetilde B}^{\mathrm{an}}\to\widetilde B^{\mathrm{an}}$, [@Gro63a, Exposé XII, Proposition 2.4 and Corollaire 2.6] compare connected components, and [@Gro63a, Exposé XII, Proposition 3.1(ix)] reflects the isomorphism property. So the transported analytic automorphism gives a clopen subscheme $C\subset I_{\widetilde B}$ isomorphic to $\widetilde B$, hence an algebraic section over the chart. For the action on the two-form over a possibly nonreduced base one uses the $\pm1$-eigensheaf decomposition of $f_*\Omega^2_{X/B'}$: the condition that the automorphism act by $-1$ on every geometric fibre says the $(+1)$-eigensheaf has zero geometric fibres, hence vanishes by Nakayama, which is checked fibrewise and hence after the fppf base change. The rigidity lemma is stated and proved in item 3; its hypotheses are separatedness from (1) and $\Omega^1_{I/B'}=0$ from (2), and its premise is the equality at every $\CC$-point of $V$, proved there from the descended $\varphi$ together with the closed equalizer on the reduced K3 fibre $X_v$; the conclusion includes nilpotent thickenings, without a reducedness hypothesis on $V$.
+On $B'\times_BB'$, naturality of these constructions gives unique algebraic comparison isomorphisms over the canonical underlying descent data. Their cocycle holds by uniqueness, including on nonreduced bases. Effective fppf descent for the complete tuple target (@thm:all-isomorphism-target(3)) therefore gives a tuple over $Y$. The comparison over any parameter base change is the same canonical one. This replaces the earlier independent analytic algebraization route with the stronger intrinsic algebraic theorem; the finite étale marking is needed only to state the analytic comparison, not to construct or descend the algebraic presentation.
 
-*4.* The descent of $j$ through the contraction uses only that $j$ maps $E$ to itself, which follows from $j\iota=\iota j$ and $\Fix(\iota)=E$; both $\iota$ and $j$ preserve $h$ and hence the section ring, so both descend to $X^\sharp$ and the equivariance of clause 3 is the universal property of $c$. For the comparison with the analytic contraction, the derived statement is proved first, as in step 4 of the proof of @thm:coble-relative-degree-two-contraction: $c^{\mathrm{an}}_b$ is a proper birational map of smooth surfaces contracting the single curve $E_b$ to a point, so $c^{\mathrm{an}}_{b*}\OO=\OO$ and $R^ic^{\mathrm{an}}_{b*}\OO=0$ for $i>0$, the only positive-dimensional fibre being the rational curve $E_b$ with $H^1(\OO_{E_b})=H^1(\OO_{\PP^1})=0$; both families are flat over the base, so the derived base change to a fibre is Tor-independent, and the cone of the unit $\OO\to Rc^{\mathrm{an}}_*\OO$ is bounded coherent by properness, with derived Nakayama on its highest nonzero cohomology giving its vanishing, and the same argument after base change. Hence $Rc^{\mathrm{an}}_*\OO_X=\OO_{X^\sharp}$ universally. The algebraic $c$ has the same property by construction, so both are categorical contractions of the same fibre map and a categorical contraction is unique: the two contractions coincide.
-
-*5.* [@GD11, Exposé XII, Corollaire 9.8] is applied on the chart, to the constant group $\langle j\rangle\cong\ZZ/2$ acting on the smooth scheme $X_{\widetilde B}$ over the scheme $\widetilde B$, and gives that $\Fix(j_{\widetilde B})$ is smooth over $\widetilde B$; at a fixed point $j$ is diagonalisable with eigenvalues $\pm1$ in characteristic zero and $j^*\omega=-\omega$ forces $\det=-1$, so the eigenvalues are $(1,-1)$ and the fixed scheme has relative dimension one. A smooth closed immersion of relative codimension one is a relative effective Cartier divisor, flat over $\widetilde B$. For descent to $B'$, $\Fix(j)$ is the equalizer of $j$ and the identity and so commutes with base change, its ideal sheaf is invertible after the fppf base change and invertibility descends because quasi-coherent sheaves descend effectively [@stacks-04W8], and flatness over the base is fpqc local [@stacks-02L2]. Clause 4 follows from the preservation of $h_S$ and the branch divisor proved in (5).
-
-*6.* is @thm:B25's injectivity, the comparison $\mathrm{Isom}$ functor's chart representability by [@FGI14, Nitsure, Chapter 5, *Construction of Hilbert and Quot Schemes*, Theorem 5.23] as in (3), the same clopen argument for its unique marked section, the analytic cocycle and the rigidity lemma of item 3 on the triple product, and fppf descent for the tuple by [@stacks-0D1G] --- flat, proper algebraic-space families of finite presentation --- together with full faithfulness for the involution and the contraction data, as in @lem:involution-stack(1). Hence $Y$ lies in the enriched essential image of @prop:enriched-essential-image-sections.
 :::
 
 ::: {.theorem #thm:unmarked-essential-image-and-two-fibres title="The essential image and 2-fibres under descent"}
@@ -257,9 +586,9 @@ Let $B$ be a scheme of finite type over $\CC$, let $Y=(q:X\to S,\iota,h_S)\in\ma
 
 1. *The essential image.* $Y$ lies in the essential image of $F$: the algebraic tuple $\xi$ of @prop:marked-tuple-algebraizes descends from $B'$ to $B$ and satisfies @def:resolved-coble-cover-tuple with underlying object $Y$. The full 2-fibre need not be a singleton, and @thm:presentation-fails-on-complex-points gives at least two nonisomorphic enhancements of one such $Y$, so it need not be connected either.
 2. *The 2-fibre and base change.* Since $\mathfrak R_2$ is an fppf stack by @def:resolved-coble-cover-tuple, restriction along $B'\to B$ identifies $F^{-1}(Y)$ with the groupoid of pairs $(\xi',\varphi)$ where $\xi'$ is an object of $F^{-1}(Y_{B'})$ and $\varphi:\mathrm{pr}_1^*\xi'\to\mathrm{pr}_2^*\xi'$ is a descent datum whose underlying isomorphism is the canonical one on $Y_{B'\times_BB'}$ and which satisfies the cocycle on $B'\times_BB'\times_BB'$. Objects, arrows and Isom sheaves are formed by pullback and equalizer, so $F^{-1}(Y_1)=F^{-1}(Y)\times_{B}B_1$ for every $B_1\to B$ and the computation commutes with arbitrary base change. The set of isomorphism classes of objects of $F^{-1}(Y)$ is the set of isomorphism classes of such $\varphi$-fixed lifts; the arrows are all isomorphisms of lifts, since they lie over $\mathrm{id}_Y$.
-3. *Automorphism and Isom sheaves.* Write $p:B'\to B$, $r:B''=B'\times_BB'\to B$ and $p_1,p_2:B''\to B'$ for the two projections, and let $\varphi_i:p_1^*\xi'_i\to p_2^*\xi'_i$ be the descent data of two lifts. Then $p_*\underline{\mathrm{Isom}}_{B'}(\xi'_1,\xi'_2)\rightrightarrows r_*\underline{\mathrm{Isom}}_{B''}(p_1^*\xi'_1,p_2^*\xi'_2)$, with the two maps $\alpha\mapsto p_2^*\alpha\circ\varphi_1$ and $\alpha\mapsto\varphi_2\circ p_1^*\alpha$, and $\underline{\mathrm{Isom}}(\xi_1,\xi_2)$ is their equalizer; it is a sheaf on $B$, empty or a torsor under $\underline{\mathrm{Aut}}(\xi_1)$. For one object, $\underline{\mathrm{Aut}}(\xi)$ is the equalizer of the same two maps in the case $\xi_1=\xi_2=\xi'$, $\varphi_1=\varphi_2=\varphi$, and it is $\underline{\mathrm{Aut}}_{F^{-1}(Y)}(\xi)$. Conjugation by $\varphi$ compares the two pullbacks of an automorphism over $B'$; it is not an endomorphism of $\underline{\mathrm{Aut}}(\xi')$ over $B'$, and it is not what the equalizer is formed of. The map $\underline{\mathrm{Aut}}(\xi)\to\underline{\mathrm{Aut}}_{\mathcal K_2}(Y)$ is injective, with image the automorphisms lifting to the pair $(j,c)$. For a presented one-node enhancement its fibre at a point $b$ has index $\abs{T(Y_b)}$ among presented enhancements; the index of the full enhancement set is not computed, and no global index follows. The full 2-fibre retains its groupoid and inertia, including components other than the presented one.
+3. *Automorphism and Isom sheaves.* Write $p:B'\to B$, $r:B''=B'\times_BB'\to B$ and $p_1,p_2:B''\to B'$ for the two projections, and let $\varphi_i:p_1^*\xi'_i\to p_2^*\xi'_i$ be the descent data of two lifts. Then $p_*\underline{\mathrm{Isom}}_{B'}(\xi'_1,\xi'_2)\rightrightarrows r_*\underline{\mathrm{Isom}}_{B''}(p_1^*\xi'_1,p_2^*\xi'_2)$, with the two maps $\alpha\mapsto p_2^*\alpha\circ\varphi_1$ and $\alpha\mapsto\varphi_2\circ p_1^*\alpha$, and $\underline{\mathrm{Isom}}(\xi_1,\xi_2)$ is their equalizer; it is a sheaf on $B$, empty or a torsor under $\underline{\mathrm{Aut}}(\xi_1)$. For one object, $\underline{\mathrm{Aut}}(\xi)$ is the equalizer of the same two maps in the case $\xi_1=\xi_2=\xi'$, $\varphi_1=\varphi_2=\varphi$, and it is $\underline{\mathrm{Aut}}_{F^{-1}(Y)}(\xi)$. Conjugation by $\varphi$ compares the two pullbacks of an automorphism over $B'$; it is not an endomorphism of $\underline{\mathrm{Aut}}(\xi')$ over $B'$, and it is not what the equalizer is formed of. The map $\underline{\mathrm{Aut}}(\xi)\to\underline{\mathrm{Aut}}_{\mathcal K_2}(Y)$ is injective, with image the centralizer of the retained involution in the underlying automorphism sheaf. @thm:larger-fppf-comparison gives this condition on every base and for every enhancement. For a presented one-node enhancement its fibre at a point $b$ has index $\abs{T(Y_b)}$ among presented enhancements; this is not a count or index of the full enhancement set. The full 2-fibre retains its groupoid and inertia, including components other than the presented one.
 4. *Fibrewise isomorphisms without a section.* The complex-point computation of @prop:enriched-forgetful-two-fibres(2) gives the fibre groupoid and the $\abs{T(Y_b)}$-index **only for the presented component**, whereas (2) requires object sections and descent of the full data. Over $S=\Spec\CC[u,u^{-1}]$, with $f$ a generic invariant branch section, the deck-marked covers $z^2=f$ and $z^2=uf$ are not isomorphic: an isomorphism would require a unit whose square is $u$, and the units are $au^m$. They become isomorphic at every geometric point, where $u$ is a square. In addition, @thm:presentation-fails-on-complex-points gives nonisomorphic enhancements on one object whose second-involution quotients have canonical squares $0$ and $8$, so the broader fibre is not necessarily connected. Nonemptiness at geometric points, or connectivity of the presented component alone, is weaker than a global section or a classification of every enhancement.
-5. The descent data retain $j,c,h_S$, both equivariances and the fixed divisor. The complete enhancement classification and stabilizers outside the presented subset, the arrow-class comparison behind $T(Y)$, the larger fppf comparison and the excluded walls remain separate questions.
+5. The descent data retain $j,c,h_S$, both equivariances and the fixed divisor. The complete enhancement classification, stabilizers and larger fppf comparison are @thm:larger-fppf-comparison. The excluded-wall models and off-locus enhancement theory remain separate questions.
 :::
 
 ::: {.proof}

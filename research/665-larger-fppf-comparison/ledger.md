@@ -1,0 +1,21 @@
+1. OPEN [goal]: Prove the arbitrary-base canonical presentation, full finite-unramified enhancement comparison and exact 2-fibres/essential image on the actual one-node locus, without claiming all enhancements are presented. — problem.md
+2. OPEN: Establish the cohomological relative quadric and its fixed section over arbitrary locally Noetherian bases. — problem.md
+3. PROVED #2: The cohomological relative quadric and its fixed section are established over arbitrary locally Noetherian bases. — checks/2-proof.md
+4. CHECK #3 [model]: PASS: independent source and calculation reading of the cohomological quadric/fixed-section lemma, including 0CTM and 062Y hypotheses. — checks/2-read.md
+- checkpoint after #4: progress
+5. OPEN: Establish the derived base-change lemma and the faithful framed-fibre, arrow-lift, stabilizer and clopen-section formulas. — problem.md
+6. PROVED #5: The derived base-change lemma and faithful framed-fibre, arrow-lift, stabilizer and clopen-section formulas are established. — checks/5-proof.md
+7. CHECK #6 [model]: PASS: independent reading of the derived base-change and framed-fibre proofs, with primary-source citation checks and no atlas/reconstruction overclaim. — checks/5-read.md
+- checkpoint after #7: progress
+8. OPEN: Construct the fixed-section blowup, canonical trace deck and normalized contracted cover over nonreduced bases. — problem.md
+9. PROVED #8: The fixed-section blowup, canonical trace deck and normalized contracted cover are constructed over nonreduced bases, subject to the stated quadric and section-ring inputs. — checks/8-proof.md
+10. CHECK #9 [model]: PASS: independent proof and source reading of the ideal identity, finite flat double cover, trace deck and normalized cover algebra. — checks/8-read.md
+- checkpoint after #10: progress
+11. OPEN: Prove the separated-unramified canonical-section, equalizer and complementary-component statements. — problem.md
+12. PROVED #11: The separated-unramified canonical-section, equalizer and complementary-component statements are established, including finiteness and base change. — checks/11-proof.md
+13. CHECK #12 [model]: PASS: independent component, base-change, conditional-arrow and sharpness-example reading. — checks/11-read.md
+- checkpoint after #13: progress
+14. PROVED #1: The scoped arbitrary-base reconstruction, full finite-unramified enhancement comparison and exact 2-fibres/essential image on the actual one-node locus are proved using #3, #6, #9 and #12, without claiming all enhancements are presented. — checks/14-proof.md
+15. CHECK #14 [model]: PASS: independent whole-proof reading, including section-ring incidence, atlas exhaustiveness, fixed loci, descent, stabilizers and the j=iota convention. — checks/14-read.md
+16. CHECK #14 [compute]: PASS: all 32 atlas labels, central D8 count, whole-line C2^2 count and independent-sign nonflat equalizers recomputed with exit status 0. — checks/14-compute.md
+- checkpoint after #16: progress

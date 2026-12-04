@@ -1,0 +1,29 @@
+# research#665: larger fppf comparison — framing
+
+Run: `4e88ebd9`.
+
+Starting revision: `ee6dc73b6a73017c2f1110c74f0003711ca9b434` on `omm/main`.
+
+Clean isolated worktree: `.scratch/wt665fppf`, branch `research-665-larger-fppf`.
+
+The authorized residue is the arbitrary-base comparison of `def:resolved-coble-cover-tuple` with the fixed degree-two cover functor. The precise question, accepted inputs, proof obligations and exclusions are in `research/665-larger-fppf-comparison/problem.md` and `notes.md`.
+
+The intended specimens are the explicit normalized symmetric member $f_0=x^2+y^2+x^4+y^4+x^4y^4$, its deformation $f_t=f_0+txy$, and the nonpresented coordinate-sign enhancement. They distinguish the canonical presenting section from the full, possibly nonflat enhancement scheme and test the arrow-stabilizer statement. The earlier genus-9/GIT route was rejected and is not reused. The accepted canonical-square counterexample remains in force.
+
+## Proved result
+
+`thm:larger-fppf-comparison` is now proved in `direct-moduli-functors-arithmetic-groups-and-period-spaces.md`. It constructs the canonical algebraic presentation over every locally Noetherian complex base in the actual one-node locus, including nonreduced bases; identifies the complete finite-unramified framed enhancement scheme and all enhanced arrow and centralizer sheaves; proves the exact essential image; and exhibits the canonical clopen component without claiming that the full enhancement scheme is flat or connected.
+
+The normalized-atlas formula includes the $\tau$-summand because the literal definition allows $j=\iota$. If “second involution” is intended to mean $j\ne\iota$, delete exactly that summand and subtract one from each displayed fibre count. The accepted counterexample to presentation of every enhancement is preserved.
+
+The former `prop:general-base-local-objects` placeholder and the superseded analytic algebraization proof have been replaced. `direct-coble-geometry.md`, `proof-strategies-and-research-programs.md` and `open-questions.md` now reserve only the genuinely remaining excluded-wall, off-locus and further-forgetful problems.
+
+The proof and claims-ledger gate are in `research/665-larger-fppf-comparison/proof.md`. The gate accepts #14 with independent model and compute checks; the atlas recomputation is in `checks/atlas_compute.out`. Five Ultramath solutions were independently judged and accepted, including the complete argument. Document source/render checks and the non-author review of this integration are separate and are recorded below when complete.
+
+Excluded-wall constructions, off-locus enhancement theory and the further forgetful functors remain outside this unit.
+
+## Documentation checks
+
+- `python3 scripts/docs_check.py --source`: completed with exit status 1 because the baseline findings remain. Normalizing only `file:line` locators and comparing with the clean accepted worktree gives **zero new findings** (66 lines before and after). The bibliography and macro inputs were copied directly from `~/.pandoc`, avoiding the unrelated `just docs-assets` LFS path.
+- A first draft had an imported top-level Markdown heading inside the new theorem block and a `coble`/`cobble` misspelling downstream; both were corrected before this final comparison. No other finding on the touched pages was introduced.
+- Four one-page renders and the independent integration review are pending at this checkpoint.
