@@ -6,12 +6,21 @@ Native run `929d8ad3`. New `prop:general-base-local-objects`, on the moduli-func
 question is the one left open by `prop:enriched-essential-image-sections(5)`; this unit does not
 close it, it reduces it exactly and states what is missing.
 
-**The functor.** For $Y=(q:X\to S,\iota,h_S)\in\mathcal K_2(B)$ with geometric fibres of period in $O$,
-let $\mathcal J_Y$ be the functor $B'\mapsto$ (pairs $(j,c)$ on $Y_{B'}$ satisfying the four items of
-`def:resolved-coble-cover-tuple`, natural in $B'$). It is an fppf sheaf and a locally closed
-subfunctor of the relative automorphism functor of $X$, cut out by $j^2=\mathrm{id}$,
-$j\iota=\iota j$, $j$ acting by $-1$ on $\omega_{X/B}$, $j^*h_S=h_S$, $c$ the contraction of the
-fixed curve $E$ of $\iota$, and commutation of $j$ with $c$.
+**The functor, with the complete data.** For $Y=(q:X\to S,\iota,h_S)\in\mathcal K_2(B)$ with
+$h=q^*h_S$ and geometric fibres of period in $O$, $\mathcal J_Y(B')$ is the set of pairs $(j,c)$ with
+$j\in\operatorname{Aut}_{B'}(X_{B'})$ and $c:X_{B'}\to X'^\sharp$ to a flat projective family, such
+that all four clauses of `def:resolved-coble-cover-tuple` hold: commutation with $\iota$, the action
+by $-1$ on each geometric fibre's holomorphic two-form, $j^*h=h$ with $h=q^*h_S$, $\operatorname{Fix}(j)$
+a relative effective Cartier divisor flat over $B'$, $c$ fibrewise the contraction of the fixed curve
+of $\iota$ to one $A_1$ point and an isomorphism elsewhere, equivariance of $c$ for both involutions,
+$h=c^*A$ with $A$ relatively ample, and the induced involution on $S$ preserving $h_S$ and its branch
+divisor. The fourth clause is retained as a condition, not deduced, and the two-form condition is
+fibrewise.
+
+**What is *not* proved about it.** It is not a locally closed subfunctor of the relative automorphism
+functor — the contraction, its target and its conditions are extra structure, and no such
+identification is shown — nor is it shown to be an fppf sheaf, nor is descent of the complete data
+carried out.
 
 **What is proved.**
 
@@ -30,9 +39,11 @@ fixed curve $E$ of $\iota$, and commutation of $j$ with $c$.
    fppf cover, which is `prop:enriched-essential-image-sections(3)`; the 2-fibre is then described by
    `prop:enriched-two-fibres-over-a-base(1)–(2)` with $\mathcal J_Y(B)$ as object set.
 
-**What is missing.** Neither representability of $\mathcal J_Y$ by a scheme nor its flatness and
-finite presentation over $B$ is established for an arbitrary $Y$. That is the exact residue of the
-general-base assertion, and no argument in the volume supplies it.
+**What is missing — three separate things.** Representability of $\mathcal J_Y$ by a flat, locally
+finitely presented, surjective $B$-scheme (which would give fppf-local existence only); a section of
+the Isom sheaf of the two pullbacks over $J\times_BJ$ together with its cocycle; and effective
+descent. "The exact residue" is therefore not representability alone, and no argument in the volume
+supplies any of the three.
 
 **Not claimed.** The quantifier over $B$ is kept. The completed presented family gives objects only
 over the reduced presented opens; geometric-point and constant-family statements give none over a

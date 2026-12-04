@@ -1,10 +1,11 @@
 research#665 -- verification record for prop:general-base-local-objects
 
-Revision checked: the commit that introduces the (j,c)-functor over an arbitrary base, identifies its
-geometric fibres with T(Y_b), shows that fibrewise nonemptiness does not yield a section, proves the
-fppf-local existence under flatness and finite presentation of the functor by the diagonal-section
-argument, ties descent and the resulting image and 2-fibres to the accepted propositions, and names
-representability and flatness of the functor as the exact missing input.
+Revision checked: the commit that defines the (j,c)-functor by the complete tuple data with h = q^*h_S,
+explicitly refrains from claiming it a locally closed subfunctor of the automorphism functor or an
+fppf sheaf, keeps only the valid local consequence -- a flat, locally finitely presented, surjective
+representing scheme is an fppf cover whose universal pair is a local object -- and records that a
+section of the Isom sheaf over J x_B J with its cocycle, and effective descent, remain independent
+obligations.
 Work unit: research-665-general-base-local-objects, native run 929d8ad3.
 Git author configured for this worktree before the commit:
   user.name  = OpenmathOS <deepseek/deepseek-v4.1-flash>
