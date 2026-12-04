@@ -1,57 +1,71 @@
-# research-665: presentation identification -- correction addendum, and the relative question
+# research-665: presentation identification, now decided on complex points
 
-Run `66ee7d70`, work unit `research-665-presentation-identification`. This file replaces its earlier
-version. The invariant proposed there is **withdrawn**: it computed the arithmetic genus of the nodal
-branch on the *singular* model, not of the fixed curve on the resolved smooth K3 that
-`def:resolved-coble-cover-tuple` requires. The evidence is kept, the conclusion is withdrawn, and no
-determination of essential surjectivity is claimed.
+Run `66ee7d70`, work unit `research-665-presentation-identification`. The determination is
+**essential surjectivity is false already on complex points**, by
+`thm:presentation-fails-on-complex-points` on
+`writing/coble/heegner-report/coble-heegner-research-report/direct-coble-geometry.md`. The invariant
+and every clause check are on the page; this file only records what the checks did.
 
-## The corrected fixed-curve computation
+## Real objects and invariants
 
-On the resolved smooth K3 surface $X$ the fixed curve of $j$ is $R_X\simeq\widetilde B$, the
-normalisation of the branch curve: connected and smooth of genus $8$. Its class is
-$$[R_X]=2h-E,\qquad [R_X]^2=4h^2-4\,h\cdot E+E^2=16-0-2=14,\qquad R_X\cdot E=2h\cdot E-E^2=2,$$
-using $h^2=4$, $h\cdot E=0$ and $E^2=-2$, and adjunction on a K3 surface gives
-$2g(R_X)-2=R_X^2=14$, that is $g=8$.
+On $W=\mathbb P^1_x\times\mathbb P^1_y$, set
+$$f=x^2+y^2+x^4+y^4+x^4y^4,$$
+and let $X^\sharp$ be the $A_1$ double cover with $z^2=f$. Let $c:X\to X^\sharp$ be the minimal
+resolution, $\iota:(x,y,z)\mapsto(-x,-y,-z)$, and $k:(x,y,z)\mapsto(-x,y,z)$.
 
-On the singular model the branch curve $B\subset Y$ has $B^2=32$, $B\cdot K_Y=-16$ and
-$p_a(B)=1+(32-16)/2=9$; the one ordinary node is what the resolution separates, and normalisation
-lowers the genus by one, $9-1=8$, consistently. The node has **two separated branches** on the
-resolution, so $R_X\cap E$ is a degree-two locus lying over the node, **not** two global sections;
-the resolved curve $R_X$ is smooth and connected and has no second node.
+The proof on the page checks:
 
-In lattice terms the second involution has $S_{\mathrm{dP}}=U(2)\perp\ZZ\alpha$ with
-$(r,a,\delta)=(3,3,0)$, so Nikulin's fixed-locus formulas give $g=(22-r-a)/2=(22-6)/2=8$ and $k=0$,
-agreeing with the adjunction computation. This is the same one-node presentation that `thm:B24`
-reconstructs on the whole period open $O$, and `prop:second-involution-fibre` gives the corresponding
-cohomological uniqueness. Hence the fixed-curve type is **forced**, not free, and a counterexample
-along "disconnected or different genus" cannot exist: it would need a second involution with
-$S_j\ne U(2)\perp\langle-2\rangle$ while retaining both Coble labels and the required ample class.
-That search is abandoned rather than pursued.
+1. $f_x=2x(1+2x^2+2x^2y^4)$, $f_y=2y(1+2y^2+2x^4y^2)$ and the origin's Hessian
+   $(f_{xx},f_{yy},f_{xy})=(2,2,0)$. With $v=x^{-1}$, $w=y^{-1}$, the boundary forms are
+   $1+y^4+v^2y^2+v^4(1+y^4)$ and $1+x^4+w^2x^2+w^4(1+x^4)$; their fourth derivatives are nonzero on
+   their zeros. At both infinities the normalized form is $1+v^2w^2+v^2w^4+v^4w^4$, with value one.
+   This proves exactly one ordinary node at $(0,0)$, and the other three sign-fixed corners off the
+   branch.
+2. $k\iota=\iota k$, the action descends through the same $A_1$ contraction, it preserves
+   $h=c^*A$ by the section-ring description, and preserves $h_S$ via relative Picard injectivity.
+   The fixed base loci $x=0$ and $x=\infty$ provide nonempty smooth divisorial fixed loci, whose
+   local $(+1,-1)$ tangents make $k$ antisymplectic; no free/empty fixed-locus issue arises.
+3. Quotient algebra: with $u=x^2$ and $Q=\mathbb P^1_u\times\mathbb P^1_y$,
+   $F=u+y^2+u^2+y^4+u^2y^4$, the invariant algebra is
+   $\mathcal O_Q[z]/(z^2-F)=\mathcal O_Q\oplus\mathcal O_Q(-1,-2)$.
+   This gives $Z_k=\operatorname{Spec}(\mathcal O_Q\oplus\mathcal O_Q(-1,-2))$, so
+   $K_{Z_k}=\pi^*(K_Q\otimes\mathcal O_Q(1,2))=\pi^*\mathcal O_Q(-1,0)$ and
+   $\boxed{K_{Z_k}^2=0}$.
+4. Presented del Pezzo quotients have canonical square $8$. A complete-tuple isomorphism would
+   identify that quotient square, so this is impossible, also after any nonempty fppf base change.
 
-## The remaining question, stated as such
+The proof also checks the quotient branch's smoothness: at $(0,0)$, $F_u=1$; at $y=0$, $F=u(1+u)$
+with nonzero derivative at either zero; for $y\ne0$, $F_y=2y(1+2y^2+2u^2y^2)$ and the other
+derivative force $u(1+y^4)=y^2(1+u^2)=-1/2$. With $a=u$ and $b=y^2$, the alternatives
+$ab=1$ give $F=-5/4\neq0$, while $a=b$ gives $F=a(a+3/2)\neq0$ (because $a=-3/2$ violates
+$a^3+a=-1/2$). The same boundary normals are used and have simple zeros.
 
-What is left is not pointwise. Essential surjectivity relative to an arbitrary locally Noetherian
-base requires, fppf locally on the base:
+## What this does and does not change
 
-1. an identification of the quotient $Y=X^\sharp/\langle j\rangle$ with the **constant** quadric
-   $\PP^1\times\PP^1$ over that base, not merely fibre by fibre;
-2. the identification of the involution induced by $\iota$ with the standard $\tau$, of the branch
-   divisor and odd cover eigensheaf with $\omega_Y^{-1}$ and a section of the invariant $(4,4)$
-   system, with base twists and ramification matching;
-3. the unique node at a $\tau$-fixed corner with the other three corners off the branch, relatively;
-4. comparison isomorphisms, their cocycle and effective descent for all of that data.
+The labelled reconstruction, marked transfer and full-arrow comparison all remain unchanged:
+those choose or compare presented objects. The example adds an *enhancement* admitted by
+`def:resolved-coble-cover-tuple` without being in the presented image, so essential surjectivity is
+properly false. It is not offered as a counterexample to the marked transfer: that transfer never
+claimed every tuple was its own presentation. The extra second involution is not identified by the
+assumed standard $\tau$, as the quotient canonical square shows.
 
-The pointwise reconstruction of `thm:B24` supplies none of 1--4: it is a statement at geometric
-points with its own labelled hypotheses. The shape a counterexample must have is correspondingly
-relative rather than pointwise: a family whose quadric bundle $Y$ is a nontrivial fppf form of
-$\PP^1\times\PP^1$ --- every fibre presented, no global identification --- or, even if $Y$ is
-isotrivial, a failure of effectivity for the descent datum of the presentation data (2)--(3). I have
-not constructed either, and I do not claim one.
+`thm:atlas-inputs-for-the-presented-locus(4)` therefore says the presentation question is decided
+negatively, and clarifies that relative generation was a condition of its particular section-ring
+route, not a universal atlas prerequisite. The all-isomorphism target's presentation item is aligned
+as well. On smoothness: if established, the map can at most be an open presentation of the full
+presented subcategory, not an atlas of $\mathfrak F_{\mathrm{all}}$; a genuinely separate atlas of the
+whole target would need a different construction, and none is asserted.
 
-## Checks
+`T(Y)` in `prop:second-involution-fibre` stays exactly the presented one-node enhancements and is
+not the set of all enrichments satisfying the broader tuple definition.
 
-Documentation workflow at this revision: the focused render of
-`direct-coble-geometry.md` exits 0 with `docs-terms: 1482 term forms; 42 references verified`, and
-`docs_check --source` reports no finding on any page of this unit. This report changes no page text,
-so the accepted full-arrow, Picard, fixed-locus and all-isomorphism results are untouched.
+The withdrawn minimality reduction, Hirzebruch $K^2=8$ rank-two shortcut, genus-9 alternative and
+disconnected-genus search are not reintroduced. Essential surjectivity over an arbitrary locally
+Noetherian base is no longer open as stated: it is false even at a point.
+
+## Focused check
+
+`python3 scripts/docs_check.py --source` matches the sorted base worktree at `eceb9a8da6` except for
+the line number of the pre-existing dangling `@prob:projective-coverage` reference; it introduces no
+new finding. The four touched pages each render with exit 0, no undefined macro and no math input
+error.

@@ -1,0 +1,39 @@
+research#665 -- verification record for thm:presentation-fails-on-complex-points
+
+Unit: research-665-presentation-identification, native run 66ee7d70.
+Base: eceb9a8da6f9fb0b4e98057feed98a28607fda59.
+Edited: direct-coble-geometry.md (new theorem and proof, atlas item 4 and scope item, all-target items
+5 and 6, presented-family-representability(8), presented-tuple-automorphism-sheaf(4), a new scope
+remark, and an added clarification to prop:second-involution-fibre); open-questions.md (coverage row);
+coble-heegner-research-report.md (coverage row); the report file of this unit.
+Git identity: OpenmathOS <moonshotai/kimi-k3.1-pro>, noreply@openmathmodel.org, with matching trailer.
+
+Algebra performed with sympy, independently of the supplied formulas:
+  partial derivatives at (0,0): f_x=f_y=0, f_xx=f_yy=2, f_xy=0, hence ordinary A_1 node;
+  x inverse: v^4*y^2 + v^2 + y^4*(v^4+1) + 1;
+  y inverse: w^4*x^2 + w^2 + x^4*(w^4+1) + 1;
+  both inverse: v^4*(w^2+1) + v^2*w^4 + w^4 + 1;
+  quotient canonical formula: K_Q = (-2,-2) tensor O_Q(1,2) = O_Q(-1,0), square 0.
+
+Invariant algebra and branch smoothness are proved in full on the page (affine singular-set
+elimination in both variables and boundary descriptions). No minimality, fibre-only invariant, or
+Gerbe/invariant shortcut is substituted. k-antisymplecticity, k*iota commutation, fixed divisors,
+h = c^*A, q^*h_S = h, class and branch preservation and the A_1 contraction are all stated there.
+
+$ python3 scripts/docs_check.py --source
+---------------------------------------------------------------------
+Sorted output equals the base worktree at eceb9a8da6 except for the line number of the pre-existing
+dangling @prob:projective-coverage reference: now direct-coble-geometry.md:601. No new finding on any
+touched page.
+
+$ cd writing/.book && DOCS_LINT=1 uvx --from quarto-cli quarto render <four pages> \
+    --to html --output-dir .tmp/lint665counter
+---------------------------------------------------------------------
+direct-coble-geometry.md: exit 0, Output created.
+proof-strategies-and-research-programs.md: exit 0, Output created.
+coble-heegner-research-report.md: exit 0, Output created.
+open-questions.md: exit 0, Output created.
+No "Undefined control sequence" and no "Math input error". The page's theorems parse,
+including the same normalized boundary equations in all four charts.
+
+No full-book render or acceptance list is claimed, and research#665 stays open.

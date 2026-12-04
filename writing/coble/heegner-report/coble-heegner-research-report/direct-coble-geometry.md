@@ -206,6 +206,8 @@ $$
 \abs{T(Y)}=[\Aut(Y):\im(\Aut(b)\to\Aut(Y))]=1.
 $$
 4. For the one-node invariant $(4,4)$ enhancements defining $T(Y)$, the cover involution and the labels $h,\alpha$ determine the auxiliary involution cohomologically.
+
+5. This notation is **not** the set of all enrichments of $Y$ admitted by @def:resolved-coble-cover-tuple: it is the set of those one-node invariant $(4,4)$ enhancements whose labelled type is the presented one. @thm:presentation-fails-on-complex-points supplies a valid enhancement with a different $j$-quotient, so that wider set is strictly larger than $T(Y)$ and cannot be used as if it counted all possible enrichments.
 :::
 
 ::: {.proof}
@@ -357,7 +359,7 @@ for every $T'\to T$. In particular $\underline{\mathrm{Aut}}_{\mathcal P}(f)=\ma
 5. For every $T\to\mathfrak F_{\mathrm{cov}}$, its base change $T\times_{\mathfrak F_{\mathrm{cov}}}\mathcal P\to T$ is an equivalence. Thus $\Phi$ is representable by algebraic spaces.
 6. The relative inertia of $\Phi$ is trivial. In contrast, the automorphisms of $(f,f,\id)$ in $\mathcal P\times_{\mathfrak F_{\mathrm{cov}}}\mathcal P$ are the diagonal copy of $\mathrm{Stab}_{\widetilde G}(f)$, generically $(\ZZ/2)^2$.
 7. The morphisms $\mathfrak X\to\mathcal P$ and $\widehat{\mathfrak X}\to\mathcal P$ are representable by algebraic spaces. They carry the descended relatively ample linearized lines $q^*L$ and $\OO(R)$, respectively.
-8. The comparison with all tuple isomorphisms on presented objects is @thm:presented-tuple-automorphism-sheaf. The general tuple target is $\mathfrak F_{\mathrm{all}}$ of @thm:all-isomorphism-target; the relative presentation and excluded-period questions are @prob:B21 and @rmk:direct-coverage-scope.
+8. The comparison with all tuple isomorphisms on presented objects is @thm:presented-tuple-automorphism-sheaf, and it remains full on that locus. The general tuple target is $\mathfrak F_{\mathrm{all}}$ of @thm:all-isomorphism-target. Essential surjectivity of the presented map to that target is false on complex points by @thm:presentation-fails-on-complex-points, so at most its image has a candidate open presentation; its smoothness and any different atlas are left to @prob:B21 and @rmk:direct-coverage-scope, and the excluded periods are unaffected.
 :::
 
 ::: {.proof}
@@ -389,7 +391,7 @@ $$
 $$
 \Aut(Y)=\Aut(b)=\mathrm{Stab}_{\widetilde G}(f),\qquad \abs{T(Y)}=1.
 $$
-4. Comparing the entire target $\mathfrak F_{\mathrm{all}}$ with the presented locus, constructing its atlas, and finding projective models for the excluded periods are the problems of @prob:B21 and @rmk:direct-coverage-scope.
+4. Comparing the entire target $\mathfrak F_{\mathrm{all}}$ with the presented locus now has a definite answer: the map is not an atlas of that target because presentation fails on complex points by @thm:presentation-fails-on-complex-points. If smoothness is established it can only be an open presentation of the presented subcategory. The uniqueness in (3) is only for the labelled one-node enhancement and does not exhaust the enrichments of @def:resolved-coble-cover-tuple. Further excluded periods and the larger fppf comparison remain the problems of @prob:B21 and @rmk:direct-coverage-scope.
 :::
 
 ::: {.proof}
@@ -414,8 +416,8 @@ There is a relatively ample line $\mathfrak a$ on $X^\sharp$ with $L=c^*\mathfra
 2. On presented objects, all tuple arrows are the covering arrows computed in @thm:presented-tuple-automorphism-sheaf. Thus the presented construction defines a fully faithful morphism to $\mathfrak F_{\mathrm{all}}$ on its presented locus.
 3. Complete tuples and their arrows have effective fppf descent. Consequently this groupoid is an fppf stack, agreeing with its stackification.
 4. Its Isom sheaves and its diagonal are representable by algebraic spaces.
-5. The general presentation problem is to determine which objects admit the prescribed presented form fppf locally, and to construct a smooth surjective atlas for $\mathfrak F_{\mathrm{all}}$. For the map from the presented quotient $\mathcal P$, this includes its essential image and smoothness (@prob:B21; @thm:atlas-inputs-for-the-presented-locus(3)--(4)).
-6. On the complex one-node invariant $(4,4)$ locus, the map forgetting $j,c$ preserves the full automorphism groups and has a unique enhancement over each object of period in $O$ (@prop:second-involution-fibre).
+5. The general presentation problem, decided for the canonical candidate. @thm:presentation-fails-on-complex-points shows that $\mathcal P=[V^\circ/\widetilde G]\to\mathfrak F_{\mathrm{all}}$ is not essentially surjective on complex points: there is an explicit second-involution enrichment whose quotient canonical square is $0$, against $8$ for every presented del Pezzo quotient. Consequently the presented map can at most be an open presentation of the presented subcategory once smoothness is proved, and cannot be an atlas of the whole target. Any full algebraicity claim would therefore require a different atlas, not merely a verification of the map's smoothness.
+6. On the complex one-node invariant $(4,4)$ locus, the map forgetting $j,c$ preserves the full automorphism groups and has a unique enhancement over each object of period in $O$ (@prop:second-involution-fibre). This uniqueness is confined to the labelled one-node enhancements that enter $T(Y)$; it is not an assertion about every enrichment admitted by @def:resolved-coble-cover-tuple. @thm:presentation-fails-on-complex-points exhibits an additional enhancement satisfying the broader definition but not the presented type.
 :::
 
 ::: {.proof}
@@ -462,8 +464,8 @@ $$
 $$
 2. *Full faithfulness.* The morphism $\mathcal P\to\mathfrak F_{\mathrm{all}}$ is fully faithful on all bases. Its image is the full subcategory of $\mathfrak F_{\mathrm{all}}$ on the presented objects.
 3. *Smoothness over an algebraic target.* A fully faithful morphism of fppf stacks is a monomorphism. If $\mathfrak F_{\mathrm{all}}$ is algebraic and $\mathcal P\to\mathfrak F_{\mathrm{all}}$ is smooth, the map is an open immersion. It is then an atlas only when it is an isomorphism, that is only when every object of $\mathfrak F_{\mathrm{all}}$ is presented.
-4. *The presentation question.* Essential surjectivity asks whether every tuple of @def:resolved-coble-cover-tuple over a locally Noetherian complex base admits a plane invariant $(4,4)$ presentation, that is whether its contraction $\pi\circ c:X\to Y=\PP^1\times\PP^1$ with its branch section is carried by the displayed family over $V^\circ$. At geometric points the intrinsic reconstruction of @thm:direct-projective-essential-image(1) gives such a presentation: the complete linear system of the relative class, the section ring and the Stein factorisation recover $X^\sharp$, $c$, $Y$, $\pi$ and the branch section from the tuple, and a one-node invariant $(4,4)$ branch curve has its node at a fixed point of $\tau$. Over an arbitrary base the same reconstruction runs through the section ring and the Stein factorisation, which are base-change compatible, and requires the relative linear system of $A$ to be generated and of the expected rank over the base, so that the recovered double cover $\pi$ exists as a morphism of $B$-schemes rather than only fibrewise. The geometric-point reconstruction does not establish the required relative generation and rank. That is a requirement of *this* route, the one that recovers $\pi$ from the section ring and Stein factorisation of $A$; it is not asserted to be a prerequisite for every atlas construction. The alternative route needs nothing more: $j$ preserves $A$ (because $h=c^*A$ and $j^*h=h$ give $c^*j^*A=c^*A$, and $c^*$ is injective on relative Picard classes by the projection formula and $c_*\OO_X=\OO_{X^\sharp}$), so $j$ acts on $X^\sharp$, and the quotient $Y=X^\sharp/\langle j\rangle$ with its branch divisor exists over the base by the invariant-ring and Reynolds construction of @lem:involution-stack(2), with no section-ring generation. What that route still owes is the identification of that $Y$ with $\PP^1\times\PP^1$ together with the branch section, which is a separate obligation and not a corollary of the geometric-point reconstruction.
-5. *The intrinsic target.* The marked transfer and the unmarked essential image are not used to infer (4): they are statements about the enriched and unmarked targets and about marking covers, not about presentation of an arbitrary tuple. The wider relative and arithmetic comparisons are described in @rmk:direct-coverage-scope.
+4. *The presentation question is decided negatively on complex points.* @thm:presentation-fails-on-complex-points exhibits a genuine object of @def:resolved-coble-cover-tuple, with a retained involution $k$, whose quotient has canonical square $0$, whereas every presented del Pezzo quotient has canonical square $8$. An isomorphism of complete tuples would identify these invariants, so none exists on any nonempty fppf cover; hence $\mathcal P$ is not essentially surjective. In particular smoothness cannot turn it into an atlas of $\mathfrak F_{\mathrm{all}}$: at best, when later proved, it can present its full subcategory on the presented objects as an open immersion. For clarity, the relative generation and rank conditions in this reconstruction concern only the section-ring/Stein-factorisation route and were never a universal prerequisite for every atlas construction; here the failure is an explicit geometric nonisomorphism, not missing generation.
+5. *The intrinsic target and the meaning of $T(Y)$.* The accepted marked transfer and the unmarked essential image are not used to infer (4): they are statements about the enriched and unmarked targets and about marking covers, not about arbitrary enhancement. The wider relative and arithmetic comparisons remain those of @prob:B21 and @rmk:direct-coverage-scope, especially the excluded walls, while the atlas of the presented subcategory is a different problem from an atlas of the whole target. Moreover $T(Y)$ in @prop:second-involution-fibre is the set of presented one-node enhancements, not the set of all enrichments of $Y$ satisfying @def:resolved-coble-cover-tuple; the last set genuinely contains additional objects, for example the counterexample of (4).
 :::
 
 ::: {.proof}
@@ -488,6 +490,50 @@ Let $\sigma:B_f\to B_{f'}$ be an isomorphism of presented packages. @thm:present
 *4.* The reconstruction at a geometric point is @thm:direct-projective-essential-image(1) together with the identification of the branch curve's node with a corner: $\tau$ preserves the branch curve, so it permutes its singular points, and a single node is therefore fixed, hence one of the four fixed points of $\tau$ on $\PP^1\times\PP^1$, which $G$ moves to any other. Relatively, the section ring of $A$ and the Stein factorisation are formed degree by degree and commute with base change by @thm:coble-relative-degree-two-contraction(1), so $X^\sharp$, $c$ and the Stein factor are recovered over $B$; the remaining condition is that the degree-one part of the recovered graded algebra is generated in the degrees needed to define $\pi$ over $B$ with the expected fibre rank.
 :::
 
+::: {.theorem #thm:presentation-fails-on-complex-points title="Essential surjectivity of the presented quotient is false on complex points"}
+
+Work over $\CC$, on $W=\PP^1_x\times\PP^1_y$, with $L=\OO_W(2,2)$ and the invariant section
+$$
+f=x^2+y^2+x^4+y^4+x^4y^4\in H^0(W,L^2).
+$$
+Let $X^\sharp\to W$ be the double cover with equation $z^2=f$, let $c:X\to X^\sharp$ be the minimal resolution, let $\iota$ be the Coble deck involution $(x,y,z)\mapsto(-x,-y,-z)$, and let $Y=(q:X\to S,\iota,h_S)$ be the underlying polarized cover of the presented member. Retain the second involution only as data, replacing it by
+$$k(x,y,z)=(-x,y,z).$$
+Then:
+
+1. *The branch belongs to the displayed one-node family.* The branch $B=\{f=0\}$ has exactly one singular point, $(0,0)$, which is an ordinary node; the other three sign-fixed corners, $(\infty,0),(0,\infty),(\infty,\infty)$, are off $B$.
+2. *$(Y,k,c)$ is a genuine object of @def:resolved-coble-cover-tuple.* The involution $k$ commutes with $\iota$, is antisymplectic, preserves both classes $h=c^*A$ and $h_S$, has a nonempty smooth divisorial fixed locus, descends through the same equivariant $A_1$ contraction, and induces on $S$ an action preserving $h_S$ and the branch hence all four clauses hold.
+3. *The quotient has a different canonical class.* Write $Q=\PP^1_u\times\PP^1_y$ with $u=x^2$. Then
+$$Z_k:=X^\sharp/\langle k\rangle\simeq\Spec_Q\bigl(\OO_Q\oplus\OO_Q(-1,-2)\bigr),$$
+where the associated section is $\ell=u+y^2+u^2+y^4+u^2y^4$, whose zero locus is smooth. Consequently $K_{Z_k}=\pi^*\OO_Q(-1,0)$ for $\pi:Z_k\to Q$, and
+$$K_{Z_k}^2=0.$$
+4. *No presentation exists, on any nonempty fppf cover either.* Every presented del Pezzo quotient is $\PP^1\times\PP^1$, with $K_Y=-B/2$ and $K_Y^2=8$. An isomorphism of complete tuples would identify this quotient canonical square, hence $(Y,k,c)$ cannot be isomorphic to any presented tuple. The obstruction persists after every nonempty fppf base change, since its computation commutes with base change.
+5. *Essential surjectivity is therefore false already on complex points.* By (2)--(4), $\mathcal P\to\mathfrak F_{\mathrm{all}}$ is not essentially surjective. If smoothness is later established it can at most be an open presentation of the full subcategory of presented objects, never an atlas of $\mathfrak F_{\mathrm{all}}$. This does not contradict @thm:B24 or @prop:second-involution-fibre: $T(Y)$ there denotes only the presented one-node enhancement, not every enhancement admitted by @def:resolved-coble-cover-tuple, and the marked transfer chooses or compares presented objects rather than arbitrary enrichments.
+
+:::
+
+::: {.proof}
+*1. The node and its boundary charts.* With $f_x=2x(1+2x^2+2x^2y^4)$ and $f_y=2y(1+2y^2+2x^4y^2)$, $(0,0)$ is a common zero of $f,f_x,f_y$, and $f_{xx}(0,0)=f_{yy}(0,0)=2$, $f_{xy}(0,0)=0$: the local equation starts $x^2+y^2$ with nonzero quadratic Hessian, hence is an ordinary node of $B$, and $z^2=f$ is an ordinary $A_1$ double point there. If $x=0\neq y$, then $f_y=0$ forces $y^2=-1/2$ while $f(0,y)=y^2+y^4=-1/4\ne0$; the argument for $y=0\neq x$ is identical. If $xy\ne0$, put $a=x^2,b=y^2$ to get
+$$a(1+b^2)=b(1+a^2)=-{1\over2},\qquad (a-b)(1-ab)=0.$$
+When $ab=1$, necessarily $a+b=-1/2$, and then
+$$f=a+b+a^2+b^2+a^2b^2=(a+b)+(a^2+b^2)+1=-{5\over4}\ne0.$$
+When $a=b$, necessarily $a^3+a=-1/2$ and then $f=a(a+3/2)$, which is nonzero, because $a=0$ is excluded and $a=-3/2$ does not satisfy $a^3+a=-1/2$. This proves the only singularity in the chart. Set $v=x^{-1}$, $w=y^{-1}$: the normalized equations are
+$$F_v=1+y^4+v^2y^2+v^4(1+y^4),\qquad F_w=1+x^4+w^2x^2+w^4(1+x^4),$$
+and at $v=0$ or $w=0$ these become $1+y^4$ or $1+x^4$, with simple zeros by the nonzero fourth derivative. Both at once are away from the branch, since $v^4w^4f=1+v^2w^2+v^2w^4+v^4w^4$ takes value $1$ at $(0,0)$. The other sign-fixed corners are therefore off the branch.
+
+*2. The tuple and all its clauses.* The original presented member is the family with $q:X\to S$, deck involution $\iota$, the relative class $h$ from @thm:presented-universal-family, and $h_S$ from @prop:relative-class-descends. In particular $h^2=4$, $h_S^2=h^2/2=2$, $h_S\cdot K_{S_b}=0$, and the class $h$ is the pullback of $\OO_W(1,1)$ up to the canonical base twist. The new map $k$ is an involution of $X^\sharp$ preserving $f$, and it commutes with $\iota$ because both composites equal $(x,-y,-z)$. Since $k$ commutes with $\iota$ it preserves $E=\Fix(\iota)$ and so descends through $c$; the same equivariant $A_1$ contraction and the same class $h=c^*A$ apply. On the presented model $h=(\pi c)^*\OO_W(1,1)$, possibly after the canonical base twist, and $k$ pulls this line bundle back to an isomorphic one, so $k^*h=h$. Injectivity of $c^*$ on relative Picard classes, from the projection formula and $c_*\OO_X=\OO_{X^\sharp}$, then gives $k^*A=A$; and injectivity of $q^*$ gives preservation of $h_S$. On $W$ the locus $x=0$, and likewise $x=\infty$, is a smooth embedded fixed curve of $(x,y)\mapsto(-x,y)$, so the resolved fixed divisor is nonempty. It is a smooth relative effective Cartier divisor away from finitely many points, with the ordinary double point resolved on $X$; at a generic fixed point the diagonalisable action has tangent eigenvalues $(1,-1)$, whose determinant is $-1$, so $k$ is antisymplectic. In particular it is not only an involution with isolated fixed points. The Coble branch is the intrinsic ramification divisor of $q$, preserved because $k\iota=\iota k$, so clause 4 holds too. This proves $(Y,k,c)$ is an object of @def:resolved-coble-cover-tuple, independently of the presented del Pezzo involution.
+
+*3. The quotient algebra.* Put $u=x^2$ and $Q=\PP^1_u\times\PP^1_y$, and write $F=u+y^2+u^2+y^4+u^2y^4$. As an $\OO_Q$-module
+$$\OO_Q[x,z]\bigl/(x^2-u,z^2-F\bigr)
+ =\OO_Q[z]/(z^2-F)\ \oplus\ x\,\OO_Q[z]/(z^2-F),$$
+and $k$ acts by $+1$ on the first summand and $-1$ on the second. Hence the invariant algebra is $\OO_Q[z]/(z^2-F)$, and it is exactly the algebra $\OO_Q\oplus\OO_Q(-1,-2)$ whose covering line $L=\OO_Q(1,2)$ satisfies $L^2=\OO_Q(2,4)$. Thus the quotient has the displayed $\Spec_Q$ model. The branch $F$ is smooth: at $(0,0)$ one has $F_u=1+2u+2uy^4=1$; at $y=0$ one has $F=u(1+u)$, with roots $0,-1$ and derivative $F_u=1+2u=\pm1$; and if $y\ne0$, $F_y=2y(1+2y^2+2u^2y^2)=0$ and $F_u=0$ force $u(1+y^4)=-1/2$ and $y^2(1+u^2)=-1/2$, to which the same two-case analysis of (1) applies, again giving $F=-5/4$ or $a(a+3/2)$, never zero. For $v=u^{-1}$ and $w=y^{-1}$ the equations have the same three forms as in (1), so the branch has only simple zeros at the boundaries. By the double-cover canonical formula,
+$$K_{Z_k}=\pi^*(K_Q\otimes L)=\pi^*\OO_Q(-1,0),$$
+and $\OO_Q(-1,0)$ has zero self-intersection, hence $K_{Z_k}^2=0$.
+
+*4. Why that is a counterexample.* In the presented model the del Pezzo quotient is $\PP^1\times\PP^1$, with $K_Y=-B/2$ a degree-eight del Pezzo, hence $K_Y^2=8$. Complete-tuple isomorphisms preserve $X^\sharp$, $c$ and the retained involution, so they induce isomorphisms of the quotient by that involution and preserve $K^2$; here $0\ne8$. The fourth power in the algebra and the normalization computations above are unchanged by any base change, so no fppf cover repairs it.
+
+*5. Scope.* The accepted transfer produces a presented tuple and its descent but does not assert every enhancement carries it; @thm:B24 reconstructs the labelled one-node presentation on the period open $O$, not arbitrary tuples with a second involution. $T(Y)$ of @prop:second-involution-fibre is consequently that presented enhancement, while $(Y,k,c)$ is an additional enrichment admitted by @def:resolved-coble-cover-tuple without entering the presented image.
+:::
+
 ::: {.remark #rmk:direct-coverage-scope title="The direct image and relative comparisons"}
 
 The presented cover stack is $[V^\circ/\widetilde G]$, with deck rigidification $[U/G]$ and generic inertia of orders four and two respectively. The period comparison uses the common group $H=\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T_\Co)=\Gamma_{\mathrm{lab}}$ and the inclusions
@@ -500,6 +546,11 @@ The direct image is $O/H$; @cor:direct-classical-coverage-fails supplies omitted
 The one-node enhancement is unique on complex objects by @prop:second-involution-fibre. Over a finite type complex base admitting a finite étale lattice-marking cover with periods in $O$, @prop:marked-tuple-algebraizes constructs its compatible algebraic family and descent. The corresponding descent and Isom equalizers are @thm:unmarked-essential-image-and-two-fibres. The broader relative problem retains all tuples of @def:resolved-coble-cover-tuple: determine its essential image and fibres over general bases, its automorphism sheaves outside the presented locus, and an atlas for $\mathfrak F_{\mathrm{all}}$ (@prob:B21). The smoothness implication for the presented map assumes an algebraic target (@thm:atlas-inputs-for-the-presented-locus(3)).
 
 The comparison with all double covers carrying a $\tau$-lift also requires the covering line, the lift and their fppf transitions. For a double cover with branch $C$, the odd eigensheaf $\mathcal M$ has multiplication $\mathcal M^{\otimes2}\to\OO$ and $\mathcal M^{\otimes2}\simeq\OO(-C)$. The relative presentation problem identifies this data, including its base twists and descent, with the fixed $L^{-1}$ presentation on charts. The further forgetful maps to polarized surfaces and contracted pairs are @prob:cover-singular-equivalence. A projective construction covering the excluded square-$(-4)$ periods, with its divisors and relative comparisons, remains the problem of @cor:direct-classical-coverage-fails(5).
+:::
+
+::: {.remark #rmk:nonpresentation-scope title="The boundary of the presented image is actual, not merely unproved"}
+
+@thm:presentation-fails-on-complex-points gives a second involution $k$ whose quotient has $K_{Z_k}^2=0$, while the presented del Pezzo quotients have canonical square $8$. Therefore $\mathcal P=[V^\circ/\widetilde G]$ cannot cover $\mathfrak F_{\mathrm{all}}$ even on complex points. The candidate map can only be an open presentation of its full presented subcategory if smoothness is later verified; it cannot be used to infer an atlas of the full target. For clarity, $T(Y)$ in @prop:second-involution-fibre is the set of the presented one-node enhancements only and is not the set of all enrichments of $Y$ admitted by @def:resolved-coble-cover-tuple. The larger fppf comparison and the excluded square-$(-4)$ walls remain independent subsequent obligations.
 :::
 
 ::: {.theorem #thm:one-node-44-wider-coverage-fails title="The one-node $(4,4)$ presentation does not cover the wider smooth locus"}
