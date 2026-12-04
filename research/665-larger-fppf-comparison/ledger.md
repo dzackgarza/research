@@ -28,3 +28,4 @@
 22. CHECK #14 [model]: GAP: exact-image converse uses the narrower presented-tuple essential-image theorem for every literal allowed enhancement; the missing geometric-point lemma is independent of that narrower theorem. — checks/21-gap.md
 23. RETRACT #14: essential-image converse rejected by independent direction-C review at checks/21-gap.md
 - checkpoint after #23: stalled 2
+24. OPEN: For any literal allowed enhancement on a complex point, construct an actual one-node invariant (4,4) underlying presentation directly from the allowed E-only contraction and h=c^*A, without using the narrower presented-source essential-image theorem. — literal-presentation-lemma.md

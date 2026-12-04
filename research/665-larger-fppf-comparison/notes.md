@@ -55,3 +55,9 @@ The complete normalized-atlas proof independently derives the residual arrow gro
 ## 12. Independent review gap and required repair (direction C)
 
 Entry #14 is retracted. The missing statement is: **if any tuple satisfying the literal four clauses exists over a complex point, with no presentedness assumption on either its involution or contraction, then its underlying polarized cover is isomorphic to the underlying object of an actual one-node invariant $(4,4)$ presentation, hence has period in $O$.** The failed proof had instead cited the narrower presented-source essential-image theorem. The repair must construct this presentation intrinsically from the allowed $E$-only contraction and $h=c^*A$, or else narrow acceptance item (3). The same repair must cover nonpresented $j$ and the literal $j=\iota$ case. Other accepted lemmas remain in force but do not settle this implication.
+
+## 13. Direct geometric-point repair awaiting independent review
+
+`literal-presentation-lemma.md` proves the missing implication directly. An allowed $E$-only contraction makes $H$ big and nef with $E$ the only null curve. Big/nef cohomology and the Coble trace eigenspaces exclude the Saint-Donat fixed-part alternative, force a smooth quadric by the invariant quadratic relation and cone parity, and recover the standard double cover, its four fixed corners and the unique corner node. Only after this presentation is constructed does the proof use the forward image theorem for period $O$. The retained arbitrary $j$ and the literal $j=\iota$ play no role in the identification. The standard form is forced by the two rank-two eigenspaces on $V_1$, not by an unsupported assertion about fixed curves.
+
+All repetitions of the converse in the moduli page now cite the new lemma together with the forward theorem, and the surviving-label list includes $\tau$. The ledger has the new geometric-point obligation open; #1 remains open pending a fresh independent check.

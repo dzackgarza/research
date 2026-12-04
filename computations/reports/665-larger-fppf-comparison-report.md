@@ -29,3 +29,9 @@ Excluded-wall constructions, off-locus enhancement theory and the further forget
 - Four one-page renders and the independent integration review are pending at this checkpoint.
 
 - `DOCS_LINT=1 uvx --from quarto-cli quarto render ...`: all four touched pages completed with exit status 0 and `Output created` in `665-larger-fppf-comparison-render-run.txt`. The two fenced-div warnings on `direct-moduli-functors...md` are also present verbatim in the clean accepted baseline render of that page; they are not introduced by this change. The other warnings are unresolved section references caused by rendering individual pages, and no new math/citation diagnostic appears.
+
+## Independent review and repair
+
+Two independent reviewers found that the exact-image converse used the narrower presented-tuple theorem for every literal enhancement. Their objection was accepted and claims-ledger #14 was retracted (`4a0ef2ae1d`). A third reviewer returned MET but did not test that citation, so that verdict was rejected. The required direct proof is now `lem:literal-tuple-underlying-presentation`: it recovers the actual smooth quadric and standard one-node double cover from the allowed $E$-only contraction, using big/nef cohomology, Saint-Donat, cone parity, and the two rank-two eigenspaces. All converse repetitions now cite this lemma. The surviving-label list includes $\tau$.
+
+After the repair, `docs_check --source` again has zero new findings against baseline. The repaired direct moduli page renders with exit status 0 in `665-larger-fppf-comparison-repair-render.txt`. The repaired proof awaits independent acceptance before delivery.

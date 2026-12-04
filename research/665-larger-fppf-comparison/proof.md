@@ -1,6 +1,6 @@
 # Status
 
-**RETRACTED pending repair of acceptance item (3).** Independent direction-C review found that the essential-image converse invokes the narrower presented-tuple theorem for every literal allowed enhancement, including nonpresented involutions and $j=\iota$. The claims-ledger entry #14 has been retracted and the goal reopened; the remaining text is retained as the argument to be repaired, not as accepted proof of that item. The earlier gate output is preserved below only as history:
+**REPAIR IMPLEMENTED, PENDING INDEPENDENT CHECK.** The direct geometric-point converse in `literal-presentation-lemma.md` replaces the withdrawn citation. Entry #14 remains retracted until the new proof is independently accepted: Independent direction-C review found that the essential-image converse invokes the narrower presented-tuple theorem for every literal allowed enhancement, including nonpresented involutions and $j=\iota$. The claims-ledger entry #14 has been retracted and the goal reopened; the remaining text is retained as the argument to be repaired, not as accepted proof of that item. The earlier gate output is preserved below only as history:
 
 > PROVED #14. The argument was checked by: model.
 >   model: PASS: independent whole-proof reading, including section-ring incidence, atlas exhaustiveness, fixed loci, descent, stabilizers and the j=iota convention.

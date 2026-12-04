@@ -17,17 +17,58 @@ Arrows are Cartesian isomorphisms of the families commuting with $q$, $c$, $\iot
 
 The symbols $\iota_{\mathrm{dP}}$ and $\mch$ denote $j$ and $h$. A marked object's chamber $\mcc$ is the image of its ample cone under that marking; its closure is the marked nef cone. Extra markings are defined in @def:coble-marking-change-group. Forgetting $j$, $c$ and a marking gives maps to the corresponding cover problem. The fibres of the map forgetting $j,c$ are described in @prop:enriched-forgetful-two-fibres and @thm:larger-fppf-comparison; the images of the further forgetful maps remain to be determined. An integral lattice involution need not be induced by an automorphism of a given surface (@cor:no-del-pezzo-involution-coble-cover).
 
+::: {.lemma #lem:literal-tuple-underlying-presentation title="Underlying presentations of arbitrary retained enhancements"}
+
+Let $Y=(q:X\to S,\iota,h_S)$ be a complex object of $\mathcal K_2^{\mathrm{an}}$, and suppose that $j$ and $c$ exist satisfying every clause of @def:resolved-coble-cover-tuple, with no condition that $j$ be the presenting involution or $j\ne\iota$. Then $Y$ is isomorphic, as a polarized Coble cover, to the underlying object of an actual one-node invariant $(4,4)$ presentation. In particular its period lies in $O$.
+
+::: {.proof}
+Write $E=\Fix(\iota)$, $h=q^*h_S$, and choose a line $H$ representing $h$. The allowed contraction gives $h=c^*A$ with $A$ ample, so $H$ is nef and big, $H\cdot E=0$, and every irreducible curve $D$ with $H\cdot D=0$ is contained in $E$. Throughout this proof $D^2$ is even, by adjunction on the K3 surface. No condition on $j$ is used below; only this permitted contraction and the Coble cover are needed.
+
+**1. Cohomology and base-point freeness.** Big-and-nef vanishing and Riemann--Roch on a K3 surface [@Huy16, Chapter 2, Proposition 3.1 and Remark 3.3] give, for $n>0$,
+$$
+H^i(X,nH)=0\quad(i>0),\qquad h^0(X,nH)=2+2n^2.
+$$
+Trace splitting for $q$ identifies the invariant part with $H^0(S,nh_S)$. It is a direct summand, so its higher cohomology also vanishes. Rationality of $S$, $h_S^2=2$, $K_S h_S=0$, and Riemann--Roch give
+$$
+h^0(V_n^+)=h^0(V_n^-)=1+n^2,\qquad V_n=H^0(X,nH).
+$$
+In particular $h^0(H)=4$. If $|H|$ were not base-point free, Saint-Donat's fixed-part theorem [@Huy16, Chapter 2, Corollary 3.15(ii)] would give $H=mF+\Gamma$, with $F$ a smooth elliptic pencil fibre, $\Gamma\cong\PP^1$ the unique fixed rational component, $m\ge2$, and $m+1=h^0(H)=4$. Hence $m=3$, $F\Gamma=1$, and $H\Gamma=1$. The involution $\iota$ preserves $\Gamma$ but cannot fix it pointwise: its only fixed curve is $E$, and $H\Gamma=1\ne0=H\cdot E$. Thus $q|_\Gamma$ has generic degree two, and the projection formula for the actual pullback $H=q^*h_S$ makes $H\Gamma$ even, a contradiction. Therefore $|H|$ is base-point free.
+
+**2. The image is a smooth quadric and a double cover.** The complete system gives $\varphi:X\to\PP^3$. Its image is integral and nondegenerate. In the notation of step 1, multiplication on the invariant part maps a rank-six source to $V_2^+$ of dimension five, so there is a nonzero invariant quadratic equation containing that image. The nondegeneracy and integrality force the image to be the whole quadric $Q$, and the degree formula gives
+$$
+4=H^2=\deg(\varphi)\,\deg(Q).
+$$
+Consequently $\varphi$ has generic degree two.
+
+Suppose $Q$ were a cone. A tangent plane along a ruling has intersection $2\ell$ with $Q$ away from the vertex. Since $E$ is the only $H$-null curve, its pullback would have the form $H=2D+mE$ in $\Pic(X)$ for an integral divisor $D$ and an integer $m$. From $H\cdot E=0$ and $E^2=-2$ one obtains $DE=m$, and hence
+$$
+4=H^2=4D^2+2m^2.
+$$
+The right side is $0$ or $2\pmod8$ because $D^2$ is even, a contradiction. Therefore $Q$ is smooth, $Q\cong\PP^1\times\PP^1$. The positive-dimensional fibres of $\varphi$ are exactly the curves null for $H$, hence only $E$.
+
+Let $X\to W\to Q$ be the Stein factorization [@stacks-03GY]. Then $W$ is normal, $\varphi$ factors as $X\xrightarrow{c_0}W\xrightarrow{\pi}Q$ with $c_{0*}\OO_X=\OO_W$, and $W$ has precisely the singularities of the section-ring contraction of a big-and-nef K3 class [@Huy16, Chapter 2, Remark 3.4]. Since only the single $(-2)$-curve $E$ is contracted, $W$ has exactly one $A_1$ point and is smooth elsewhere. The trivializing two-form on $X$ descends off that point and extends across the normal Gorenstein surface, so $\omega_W\simeq\OO_W$. Finally $\pi$ is finite of degree two and flat by miracle flatness [@stacks-00R4]: its source local rings are Cohen--Macaulay, those of $Q$ are regular, and finiteness gives the dimension equality. Thus
+$$
+\pi_*\OO_W=\OO_Q\oplus M^{-1},\qquad z^2=f
+$$
+for a line $M$ and a section $f$. The double-cover canonical formula gives $\omega_W=\pi^*(\omega_Q\otimes M)$. Since $\Pic(Q)$ is torsion-free and $\omega_W\simeq\OO_W$, $M=\omega_Q^{-1}=\OO_Q(2,2)$. The section $f$ has bidegree $(4,4)$, with exactly the ordinary node corresponding to the $A_1$ point of $W$ and no other singularity. The original $X$ is its minimal resolution, unique up to unique isomorphism; $c_0$ is the standard contraction and its trace deck is the presenting del Pezzo involution.
+
+**3. The involution and the node have the standard form.** The Coble deck acts on the complete system and on $Q$. Step 1 gives each of its eigenspaces on $V_1$ dimension two, so its fixed locus in $\PP^3$ consists only of the projectivizations of those two subspaces. The invariant quadratic equation is block diagonal between them, and both binary blocks are nondegenerate. Hence each line meets $Q$ in two distinct points, giving four fixed corners and no fixed ruling or ruling-exchange graph on $Q$.
+
+It follows that $\iota$ preserves both rulings and is conjugate on $Q$ to $\tau(x,y)=(-x,-y)$. The unique $A_1$ node is fixed by $\iota$, hence is one of the four corners. The other corners avoid $f$: vanishing there would make the invariant equation have no linear term and would give a second singular point of the double cover. This is exactly the invariant one-node $(4,4)$ presentation of the actual construction, with the same $H$ and branch data. The unique compatible isomorphism of contracted targets identifies the original $(q,h_S)$ with that of this presentation; the retained arbitrary $j$ is not used in this identification. Its period is consequently in $O$ by the forward direction of @thm:direct-projective-essential-image(1).
+
+:::
+
 ::: {.proposition #prop:enriched-forgetful-two-fibres title="The 2-fibres of the enriched forgetful map"}
 
 Work over locally Noetherian complex schemes, and let
 $$
 F:\mathfrak R_2\longrightarrow\mathcal K_2,\qquad (q:X\to S,h_S,j,c)\longmapsto(q:X\to S,h_S),
 $$
-be the map of @def:resolved-coble-cover-tuple forgetting the second involution and the contraction, with the conventions of @def:coble-family-degree-two for its target. Over $\bC$ it is faithful, and its essential image on geometric points and isomorphism classes consists of the objects of $\mathcal K_2^{\mathrm{an}}$ whose period lies in $O$ (@thm:direct-projective-essential-image(1)).
+be the map of @def:resolved-coble-cover-tuple forgetting the second involution and the contraction, with the conventions of @def:coble-family-degree-two for its target. Over $\bC$ it is faithful, and its essential image on geometric points and isomorphism classes consists of the objects of $\mathcal K_2^{\mathrm{an}}$ whose period lies in $O$ (@thm:direct-projective-essential-image(1) for the forward inclusion and @lem:literal-tuple-underlying-presentation for the converse).
 
 1. *The presented component of the 2-fibre at a complex point.* Let $Y\in\mathcal K_2^{\mathrm{an}}(\Spec\bC)$ have period in $O$. Let $F^{-1}_{\mathrm{pres}}(Y)$ be the full subgroupoid of $F^{-1}(Y)$ on the presented one-node enhancements. By @prop:second-involution-fibre it is the connected groupoid with object set $T(Y)$, and at $b\in T(Y)$ its automorphism group is $\im(\Aut(b)\to\Aut(Y))$, so it is equivalent to the classifying groupoid of that group; the comparison $\Aut_{\mathfrak R_2}(b)\to\Aut_{\mathcal K_2}(Y)$ is injective with that image, of index $\abs{T(Y)}$ **within the presented subset**. This describes only that component: @thm:presentation-fails-on-complex-points produces a second enhancement from a nonpresented second involution, with a different $j$-quotient, so the full fibre $F^{-1}(Y)$ need not be connected.
 2. *Fullness only within the presented component.* On that component, surjectivity of the comparison on isomorphism sheaves at $Y$ holds exactly when $T(Y)$ is a singleton, that is exactly when $\Aut(Y)=\im(\Aut(b)\to\Aut(Y))$ for a presented $b$; an automorphism outside that image carries $(j,c)$ to a different presented pair and supplies no arrow of $\mathfrak R_2$ at $b$. This index is therefore a genuine defect of fullness only for the presented subset; it is not a count of all enrichments and yields no formula for the stabilizers or connected components of the fuller fibre.
-3. *Nonempty iff the period is in $O$, not connectedness.* At a geometric point $b$, the full fibre category $F^{-1}(Y_b)$ is nonempty exactly when the period lies in $O$ and empty otherwise, by @thm:direct-projective-essential-image(1). Unlike the presented component in (1), the full fibre need not be connected, and @thm:presentation-fails-on-complex-points supplies two nonisomorphic enhancements of a single such $Y$. An object of $\mathfrak R_2$ over $Y$ is a section over $B$ of the stack of all pairs $(j,c)$ satisfying @def:resolved-coble-cover-tuple, and its fibre category at $b$ is that full category. @thm:larger-fppf-comparison proves that every family of this locus has such a section and identifies the full finite-unramified enhancement scheme. For a specified underlying isomorphism $\varphi:Y\to Y'$, a lift is a section of the enriched Isom sheaf at $(\xi,\xi')$, that is a morphism $\xi\to\xi'$ over $\varphi$; it exists exactly when transport by $\varphi$ carries $\xi$ to $\xi'$ and is then unique. Item (2) records how the narrower presented component sits inside this complete answer.
+3. *Nonempty iff the period is in $O$, not connectedness.* At a geometric point $b$, the full fibre category $F^{-1}(Y_b)$ is nonempty exactly when the period lies in $O$ and empty otherwise, by the forward inclusion of @thm:direct-projective-essential-image(1) and the converse in @lem:literal-tuple-underlying-presentation. Unlike the presented component in (1), the full fibre need not be connected, and @thm:presentation-fails-on-complex-points supplies two nonisomorphic enhancements of a single such $Y$. An object of $\mathfrak R_2$ over $Y$ is a section over $B$ of the stack of all pairs $(j,c)$ satisfying @def:resolved-coble-cover-tuple, and its fibre category at $b$ is that full category. @thm:larger-fppf-comparison proves that every family of this locus has such a section and identifies the full finite-unramified enhancement scheme. For a specified underlying isomorphism $\varphi:Y\to Y'$, a lift is a section of the enriched Isom sheaf at $(\xi,\xi')$, that is a morphism $\xi\to\xi'$ over $\varphi$; it exists exactly when transport by $\varphi$ carries $\xi$ to $\xi'$ and is then unique. Item (2) records how the narrower presented component sits inside this complete answer.
 4. The further forgetful maps to $\mathcal C_2$ and $\mathcal V_2$, the comparison with all double covers of $Y\times S$ carrying a $\tau$-lift, and the excluded-wall questions remain @prob:cover-singular-equivalence, @prob:B21 and @rmk:direct-coverage-scope.
 :::
 
@@ -36,20 +77,20 @@ be the map of @def:resolved-coble-cover-tuple forgetting the second involution a
 Keep $F:\mathfrak R_2\to\mathcal K_2$ of @prop:enriched-forgetful-two-fibres, and for $Y\in\mathcal K_2(B)$ over a locally Noetherian complex base $B$ let $\mathcal J_Y$ be the stack in groupoids over $B$ whose objects over $B'\to B$ are the pairs $(j,c)$ on the fibres of $Y_{B'}$ with the four properties of @def:resolved-coble-cover-tuple, natural in $B'$, so that its fibre category $\mathcal J_Y(B')$ is the fibre category of $F$ over $Y_{B'}$. Then:
 
 1. *The essential image is exactly the objects carrying a section.* An object of $\mathfrak R_2$ over $Y$ is by definition an element of $\mathcal J_Y(B)$, so $Y$ lies in the essential image of $F$ if and only if $\mathcal J_Y$ has a section over $B$, and the objects of $\mathfrak R_2$ over $Y$ are exactly those sections.
-2. *The necessary condition and the period locus.* A section restricts to a section at every geometric point, so a necessary condition is that every geometric fibre of $Y$ have period in $O$: outside that locus every fibre category is empty, by @prop:enriched-forgetful-two-fibres(1) with @thm:direct-projective-essential-image(1). Hence the essential image is contained in the objects all of whose geometric fibres have period in $O$, and no object with a fibre of period outside $O$ lies in it.
+2. *The necessary condition and the period locus.* A section restricts to a section at every geometric point, so a necessary condition is that every geometric fibre of $Y$ have period in $O$: outside that locus every fibre category is empty, by @prop:enriched-forgetful-two-fibres(1), with @thm:direct-projective-essential-image(1) for the forward inclusion and @lem:literal-tuple-underlying-presentation for the converse. Hence the essential image is contained in the objects all of whose geometric fibres have period in $O$, and no object with a fibre of period outside $O$ lies in it.
 3. *The criterion: local existence plus descent of the object (nonempty, not connected).* Let $B'\to B$ be an fppf cover and $\xi'$ an object of $\mathfrak R_2$ over $Y_{B'}$. It descends to an object over $Y$ exactly when it carries a descent datum: an isomorphism $\varphi:\mathrm{pr}_1^*\xi'\to\mathrm{pr}_2^*\xi'$ over $Y_{B'\times_BB'}$ with the cocycle on the triple product; this is a section of the Isom sheaf of those two objects, not another object of $\mathcal J_Y$. The isomorphism classes are then those of the descended object. In particular nonemptiness of the geometric categories in (2) supplies no connectedness of the complete enhancement set; the full finite-unramified classification and the stabilizers of every component are @thm:larger-fppf-comparison.
-4. *Point and constant bases.* For $B=\Spec\bC$, membership in the essential image is equivalent to the period lying in $O$ (@thm:direct-projective-essential-image(1)). For a constant family $Y=Y_0\times B$, a section exists over $B$ if and only if one exists over $\Spec\bC$, by restriction to a point and pullback along $B\to\Spec\bC$. Thus $\mathcal J_Y$ is nonempty exactly when the period of $Y_0$ lies in $O$. Sections over $B$ need not be constant.
+4. *Point and constant bases.* For $B=\Spec\bC$, membership in the essential image is equivalent to the period lying in $O$ (@thm:direct-projective-essential-image(1) and @lem:literal-tuple-underlying-presentation). For a constant family $Y=Y_0\times B$, a section exists over $B$ if and only if one exists over $\Spec\bC$, by restriction to a point and pullback along $B\to\Spec\bC$. Thus $\mathcal J_Y$ is nonempty exactly when the period of $Y_0$ lies in $O$. Sections over $B$ need not be constant.
 5. For every family with geometric fibres in the actual presentation locus, @thm:larger-fppf-comparison constructs fppf-local presentations and a canonical global presenting enhancement. Its finite-unramified enhancement scheme supplies the local objects and effective descent without a flatness assumption. Consequently the general-base essential image is exactly this locus, and all induced 2-fibres are determined. Flatness of the full enhancement scheme is false in general; only the canonical component is clopen and isomorphic to the base.
 :::
 
 ::: {.proof}
 *1.* An object of $\mathfrak R_2$ over $Y$ is an object of $\mathfrak R_2(B)$ whose underlying object of $\mathcal K_2(B)$ is $Y$; unwinding @def:resolved-coble-cover-tuple that is exactly a section of $\mathcal J_Y$, and conversely. This is the definition of the essential image.
 
-*2.* Restriction of a section along $\Spec\bC\to B$ gives an object of the fibre category at that geometric point, so a section forces every fibre category to be nonempty; by @prop:enriched-forgetful-two-fibres(1) and @thm:direct-projective-essential-image(1) that happens exactly when the period of the fibre lies in $O$.
+*2.* Restriction of a section along $\Spec\bC\to B$ gives an object of the fibre category at that geometric point, so a section forces every fibre category to be nonempty; by @prop:enriched-forgetful-two-fibres(1), @thm:direct-projective-essential-image(1) for the forward inclusion, and @lem:literal-tuple-underlying-presentation for the converse, that happens exactly when the period of the fibre lies in $O$.
 
 *3.* is the same effectivity statement as before, for the full stack: $\mathfrak R_2$ is an fppf stack by @def:resolved-coble-cover-tuple, so a descent datum on an object is effective, with the datum being an isomorphism $\mathrm{pr}_1^*\xi'\to\mathrm{pr}_2^*\xi'$ over $Y_{B'\times_BB'}$ carrying the cocycle. The descent is an equivalence of categories and so fixes the isomorphism classes. What is new is only the qualification that the geometric nonempty fibre in (2) is not a connectedness assertion: @thm:presentation-fails-on-complex-points produces components with different quotients.
 
-*4.* (a) is @thm:direct-projective-essential-image(1). For (b), a section over $B$ restricts along any point of $B$ to a section over $\Spec\bC$, and conversely an object over $\Spec\bC$ pulls back along $B\to\Spec\bC$ to one over $B$ with underlying object $Y_0\times B$; the two operations exhibit the equivalence of nonemptiness. Nothing is asserted about sections over $B$ being pulled back from the point, so the fibre over the constant family is not compared with $F^{-1}(Y_0)$.
+*4.* (a) is @thm:direct-projective-essential-image(1) for the forward inclusion and @lem:literal-tuple-underlying-presentation for the converse. For (b), a section over $B$ restricts along any point of $B$ to a section over $\Spec\bC$, and conversely an object over $\Spec\bC$ pulls back along $B\to\Spec\bC$ to one over $B$ with underlying object $Y_0\times B$; the two operations exhibit the equivalence of nonemptiness. Nothing is asserted about sections over $B$ being pulled back from the point, so the fibre over the constant family is not compared with $F^{-1}(Y_0)$.
 
 :::
 
@@ -508,9 +549,7 @@ size of the full framed fibre.
 
 The canonical section constructed above has no residual descent obstruction.
 Hence every $Y\in\mathcal K_2^{\mathrm{node}}(B)$ lies in the essential image.
-Conversely, if an enhancement exists over $B$, restriction to a geometric point
-and the accepted `thm:direct-projective-essential-image(1)` put that fibre in
-the same period/presentation locus.  This proves the exact arbitrary-base
+Conversely, if an enhancement exists over $B$, @lem:literal-tuple-underlying-presentation puts its geometric fibres in the actual presentation locus, and the forward inclusion of @thm:direct-projective-essential-image(1) puts their periods in $O$.  This proves the exact arbitrary-base
 essential image in the theorem.
 
 To see that flatness of the whole choice scheme is false, take a Zariski
@@ -532,7 +571,7 @@ stabilizer has eight elements and is $D_8$, with six square-one labels, while
 for $t\ne0$ the residual stabilizer is
 $\{1,\tau,r,\tau r\}\cong C_2^2$, with four square-one labels.  Here $r$ swaps
 $x$ and $y$.  The two independent-sign labels are cut out by $(t)$; the labels
-$1,r,\tau r$ survive over the whole line.  This also checks the nonpresentation
+$1,\tau,r,\tau r$ survive over the whole line.  This also checks the nonpresentation
 example: $k=(-x,y,z)$ is one of the independent-sign labels.  Its quotient has
 $K^2=0$, against $8$ for the presented quotient by the already accepted explicit
 calculation, so it cannot belong to the presented component on any nonempty
@@ -608,7 +647,7 @@ Let $B$ be a scheme of finite type over $\CC$, let $Y=(q:X\to S,\iota,h_S)\in\ma
 
 *2.* For $b$ in the presented component, the comparison on isomorphism sheaves at $Y$ is the inclusion $\Aut_{\mathfrak R_2}(b)\to\Aut_{\mathcal K_2}(Y)$ with image the stabiliser of $(j,c)$ in $\Aut(Y)$, by @prop:second-involution-fibre(3). That image is all of $\Aut(Y)$ exactly when $\Aut(Y)$ fixes $(j,c)$, which is what the singleton criterion means. No conclusion about the automorphism groups or indices of other fibre components follows.
 
-*3.* By @def:resolved-coble-cover-tuple an object of $\mathfrak R_2$ over $Y$ is any pair $(j,c)$ on the fibres of $Y$ satisfying the four items, so $F^{-1}(Y_b)$ is the category of all those enhancements, not just presented ones. By @thm:direct-projective-essential-image(1) it is nonempty exactly for period in $O$ and empty otherwise. This does not give connectedness, since the accepted counterexample has two different second-involution quotients that cannot be identified by any complete-tuple isomorphism. The remaining section and Isom assertions are the definitions of those sheaves, not an assertion that $T(Y)$ exhausts their objects.
+*3.* By @def:resolved-coble-cover-tuple an object of $\mathfrak R_2$ over $Y$ is any pair $(j,c)$ on the fibres of $Y$ satisfying the four items, so $F^{-1}(Y_b)$ is the category of all those enhancements, not just presented ones. By the forward inclusion of @thm:direct-projective-essential-image(1) and the converse in @lem:literal-tuple-underlying-presentation, it is nonempty exactly for period in $O$ and empty otherwise. This does not give connectedness, since the accepted counterexample has two different second-involution quotients that cannot be identified by any complete-tuple isomorphism. The remaining section and Isom assertions are the definitions of those sheaves, not an assertion that $T(Y)$ exhausts their objects.
 
 :::
 
