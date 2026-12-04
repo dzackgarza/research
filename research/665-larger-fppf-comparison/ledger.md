@@ -29,3 +29,7 @@
 23. RETRACT #14: essential-image converse rejected by independent direction-C review at checks/21-gap.md
 - checkpoint after #23: stalled 2
 24. OPEN: For any literal allowed enhancement on a complex point, construct an actual one-node invariant (4,4) underlying presentation directly from the allowed E-only contraction and h=c^*A, without using the narrower presented-source essential-image theorem. — literal-presentation-lemma.md
+25. PROVED #24: Every literal allowed enhancement on a complex point has an actual one-node underlying presentation, proved directly from the allowed contraction without using the retained arbitrary involution. — literal-presentation-lemma.md
+26. CHECK #25 [model]: PASS: independent second-pass review of the direct contraction/quadric/double-cover proof and the final negative Coble-lift sign. — checks/25-review.md
+27. PROVED #1: The scoped arbitrary-base reconstruction, full finite-unramified enhancement comparison and exact 2-fibres/essential image on the actual one-node locus are proved using #3, #6, #9, #12 and #25, without claiming all enhancements are presented. — proof.md
+28. CHECK #27 [model]: PASS: independent corrected full review covering internal algebra, normalized atlas, essential image and downstream scope, including review-second.md's explicit acceptance of the repaired converse. — checks/27-review.md
