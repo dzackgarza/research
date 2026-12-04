@@ -1,7 +1,11 @@
 research#665 -- verification record for prop:relative-class-descends and prop:af-cohomology
 
-Revision checked: the commit that applies the second review's four corrections to the integrated
-statement -- the evaluation written as a section of omega^{-2} (x) f^*A_f^{-1} vanishing along C
+Revision checked: the commit that applies the completed-status scope correction -- the conditional
+statement's second bullet is headed "What is sufficient, and is now proved" and ends by recording that
+the A_f conditions are @prop:af-cohomology, its proof states that the hypotheses are all available on
+each reduced presented open base, and the report's claim about the phrase "partly available" is
+corrected to describe what this commit actually removes. Originally applied the second review's four
+corrections to the integrated statement -- the evaluation written as a section of omega^{-2} (x) f^*A_f^{-1} vanishing along C
 rather than as an identity, "nothing here decides the requirement" replaced by the fitting theorem's
 decision with h^1 = 3 kept as compatible input, the conditional status made complete on each reduced
 presented open base, and the stale non-descent sentences removed from both pages and from
@@ -77,7 +81,7 @@ no block.
 
 =====================================================================
 $ cd writing/.book && DOCS_LINT=1 uvx --from quarto-cli quarto render <page> \
-    --to html --output-dir .tmp/lintGG
+    --to html --output-dir .tmp/lintHH
 ---------------------------------------------------------------------
 direct-moduli-functors-arithmetic-groups-and-period-spaces.md: Output created
 direct-coble-geometry.md: Output created

@@ -47,9 +47,12 @@ or undefined macro.
   rather than as the tautological section of $\mathcal O_S(C)$.
 - "Nothing here decides the requirement either way" is gone: `thm:coble-relative-branch-fitting-locus`
   decides it, and $h^1=3$ is kept as compatible cohomological input, not as a gap.
-- The conditional statement's item 4 and its proof record completed hypotheses status on each reduced
-  presented open base — Coble family, finite double cover and degree-two class all proved — instead of
-  calling anything "conditional throughout" or partly available.
+- The conditional statement, including the heading of its second bullet, and its proof now state
+  completed hypotheses status on each reduced presented open base — Coble family, finite double cover
+  and degree-two class all proved, the $A_f$ conditions being supplied by the fitting theorem. This
+  commit is what removes "what would be sufficient, and is not proved", "the hypotheses are only
+  partly available" and any "conditional throughout": until it, the second of those was still present
+  in the proof, so the earlier note in this comment overstated their absence.
 - The stale non-descent sentences are removed from the geometry page and from
   `open-questions.md:53`; the open list is now the intrinsic essential image and induced 2-fibres, the
   larger all-isomorphism target's automorphism sheaves/descent/atlas, the intrinsic comparisons, the
