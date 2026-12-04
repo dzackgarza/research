@@ -42,3 +42,42 @@ single-page build; the labels resolve in a full-book build and docs_check report
 finding.
   direct-coble-geometry.md: 521 lines, 62 block delimiters, 17 block ids, none duplicated.
 =====================================================================
+
+=====================================================================
+Repair round: three corrections (adjudication 7408602072)
+---------------------------------------------------------------------
+Accepted there: the fixed-corner argument and the strict essential-surjectivity gap.
+
+  1. The argument "Nm o q^* = 2 id, hence injective" is replaced by a proof of injectivity of q^* on
+     the relative Picard sheaf over an ARBITRARY locally Noetherian base, stated as a run-in lemma
+     inside thm:atlas-inputs-for-the-presented-locus(1): after an fppf base change T -> B put
+     q_T^*M = f_T^*N; the norm identities give (M (x) f_T^*N^{-1})^{otimes 2} = O, so the class
+     epsilon is 2-torsion; every fibre epsilon_b is trivial because Pic(S_b) is torsion free for a
+     smooth rational surface (exponential sequence, Pic(S_b) = H^2(S_b,Z)); and the associated
+     etale double cover, being split on every geometric fibre, acquires a splitting idempotent after
+     an etale cover of T, so epsilon = O and a_T = 0, whence a = 0 in the fppf sheaf. The text says
+     explicitly that the norm identity alone gives only ker q^* contained in Pic_{S/B}[2]. The
+     full-arrow equality is retained.
+  2. The false source-atlas identity is removed. The smooth-monomorphism implication is now proved by
+     base change to an atlas V -> F_all of the TARGET: P x_{F_all} V -> V is smooth and a
+     monomorphism, hence an open immersion of algebraic spaces, so by the definition of an open
+     immersion of stacks (representability plus openness after base change to an atlas of the target)
+     the map is an open immersion - conditionally on the existence of V, which the text states is
+     precisely what is not constructed. The text also records why the erroneous computation was
+     wrong: for a quotient [U/G] the self-fibre-product is G x U, not U.
+  3. rmk:direct-coverage-scope(3) is aligned: full faithfulness makes the presented stabilizer image
+     the whole of Stab_{G~}(f), with h_S preserved by the injectivity of q^*, while |T(Y)|,
+     |T(Y)| = 1 and the full Aut(Y) remain open with the explicit statement that image fullness is
+     not an inference to any of them.
+
+$ python3 scripts/docs_check.py --source
+---------------------------------------------------------------------
+docs-check: 45 findings, identical after sorting to the run on a clean worktree at 4d6d88f0
+(diffed, not counted); nothing on the touched page.
+
+$ cd writing/.book && DOCS_LINT=1 uvx --from quarto-cli quarto render <page> --output-dir .tmp/lint665s
+---------------------------------------------------------------------
+Output created, exit 0; no undefined macro, no math input error; the theorem still renders as ONE
+ordered list of five items (the injectivity lemma is a run-in head inside item 1).
+  direct-coble-geometry.md: 521 lines, 62 block delimiters, 17 block ids, none duplicated.
+=====================================================================
