@@ -1,10 +1,12 @@
 Intended comment for research#665 (the issue connector here is read-only; the orchestrator posts it).
 
-## `research-665-general-base-local-objects`: the general-base question reduced to flatness of the $(j,c)$-functor
+## `research-665-general-base-local-objects`: the $(j,c)$-functor, and the three separate obligations
 
 Native run `929d8ad3`. New `prop:general-base-local-objects`, on the moduli-functors page. The
 question is the one left open by `prop:enriched-essential-image-sections(5)`; this unit does not
-close it, it reduces it exactly and states what is missing.
+close it. It isolates what a representing scheme would supply — an fppf-local object only — and names
+three separate obligations, of which representability with flatness, finite presentation and
+surjectivity is only the first.
 
 **The functor, with the complete data.** For $Y=(q:X\to S,\iota,h_S)\in\mathcal K_2(B)$ with
 $h=q^*h_S$ and geometric fibres of period in $O$, $\mathcal J_Y(B')$ is the set of pairs $(j,c)$ with
