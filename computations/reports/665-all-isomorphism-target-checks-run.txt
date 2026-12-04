@@ -28,3 +28,54 @@ new theorem renders as ONE ordered list of six items, and the cross-reference fr
 items resolves.
   direct-coble-geometry.md: 498 lines, 58 block delimiters, 16 block ids, none duplicated.
 =====================================================================
+
+=====================================================================
+Repair round: three substantive corrections (adjudication 7407513348)
+---------------------------------------------------------------------
+Accepted there: the canonical section-ring reconstruction and the atlas boundary. Corrected here:
+
+  1. The equation sigma_X^2 = id is deleted from the all-Isom subfunctor. The imposed equations are
+     now exactly q_2 sigma_X = sigma_S q_1, sigma_X iota_1 = iota_2 sigma_X, sigma_X j_1 = j_2
+     sigma_X, the two-form signs and sigma_S^* h_{S,2} = h_{S,1}; the text states why no
+     self-composition is admissible (undefined between distinct families, and an automorphism of a
+     tuple need not be an involution) and the proof and the diagonal statement use only the
+     compatibility equations.
+  2. Object descent is now the full K_2 descent, not only Stacks 0D1G for the underlying families:
+     (i) families by 0D1G; (ii) q finite locally free of degree two, fppf-local in source and
+     target; (iii) the geometric K3/Coble fibre conditions, checked on geometric fibres; (iv) h_S as
+     a section of the fppf sheaf Pic_{S/B} (0D24) with its canonical representative descending by
+     thm:coble-branch-normalized-picard; (v) the relative condition on A_f = f_* omega^{-2},
+     including invertibility, arbitrary base change and the smooth geometrically connected
+     evaluation divisor, via thm:coble-relative-branch-fitting-locus (the-moduli-functor.md:158-174)
+     with its hypotheses checked (f in C^fib(B) over a locally Noetherian complex base, the Fitting
+     ideal of the coherent R^1 f_* omega^{-2} being fppf-local, membership in C equivalent to its
+     vanishing and hence checked on the cover; identically true over a reduced base by
+     prop:af-cohomology); (vi) iota, j by full faithfulness, fixed loci by 04W8 and 02L2, the
+     contraction by item 1.
+  3. The covering-arrow comparison is repaired at both scopes. On presented objects the comparison is
+     now proved only as an INCLUSION Aut_{F_all} -> Stab_{G~}(f), because a covering arrow is not
+     known to preserve h_S and thm:presented-tuple-automorphism-sheaf(3) reserves exactly that
+     comparison; equality is not claimed. Beyond the presented objects no covering-arrow sheaf is
+     defined at all, and the earlier "subsheaf by construction" claim is explicitly withdrawn.
+
+Downstream aligned: thm:presented-family-representability(8), the automorphism bullet of
+rmk:direct-coverage-scope, the coverage row of writing/open-questions.md and that of the research
+report.
+
+$ python3 scripts/docs_check.py --source
+---------------------------------------------------------------------
+docs-check: 45 findings, identical after sorting to the run on a clean worktree at 591b5832
+(diffed, not counted); nothing on any touched page and no "names no block" finding for the new
+cross-reference to thm:coble-relative-branch-fitting-locus.
+
+$ cd writing/.book && DOCS_LINT=1 uvx --from quarto-cli quarto render <page> --output-dir .tmp/lint665p
+---------------------------------------------------------------------
+All three touched pages: Output created, exit 0; no undefined macro and no math input error. The
+theorem still renders as ONE ordered list of six items.
+  NOTE on the single-page render: cross-page references do not resolve in a one-page build (only
+  same-page hrefs are emitted), so the reference to thm:coble-relative-branch-fitting-locus prints
+  empty in that artefact. That label is defined at the-moduli-functor.md:158, docs_check reports no
+  "names no block" finding, and the reference resolves in a full-book build; the empty text is a
+  one-page-render limitation, not a missing label.
+  direct-coble-geometry.md: 498 lines, 58 block delimiters, 16 block ids, none duplicated.
+=====================================================================
