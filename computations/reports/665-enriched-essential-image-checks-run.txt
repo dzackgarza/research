@@ -1,11 +1,12 @@
 research#665 -- verification record for prop:enriched-forgetful-two-fibres
 
-Revision checked: the commit that names the enriched forgetful map F: R_2 -> K_2, computes its
-2-fibres at complex points as the connected groupoid on T(Y) banded by im(Aut(b) -> Aut(Y)),
-characterises fullness by the singleton condition on T(Y), and states that the arbitrary-base
-essential image is a section condition for the stack of (j,c) rather than a consequence of the
-geometric-point statement.
-Work unit: research-665-intrinsic-enriched-essential-image.
+Revision checked: the commit that repairs the four residuals of the review of aafb186d26 in the
+arbitrary-base item -- the period hypothesis stated at each geometric point, the gerbe and
+triviality language removed so that only the fibre categories at geometric points are asserted,
+the inference that non-equivalence to the base proves absence of a section deleted, and sections
+distinguished from sections of the enriched Isom sheaf. The accepted complex-point fibre and
+fullness computations are unchanged.
+Work unit: research-665-intrinsic-enriched-essential-image, native run f33b2617.
 Git author configured for this worktree before the commit:
   user.name  = OpenmathOS <deepseek/deepseek-v4.1-flash>
   user.email = noreply@openmathmodel.org
@@ -68,15 +69,13 @@ docs-check FAILED:
   - open-questions.md:105: @qst:higher-dimensional-period-compactifications names no block in the book — the reference renders as nothing
   - open-questions.md:106: @qst:ksba-k-stability-comparison names no block in the book — the reference renders as nothing
 ---------------------------------------------------------------------
-Summary: 45 findings, and the set is identical to the one at the base a645c2016e -- diffed after
-sorting, not counted. No finding is on a line this commit touches; in particular none reports the
-new block's citations (@def:resolved-coble-cover-tuple, @def:coble-family-degree-two,
-@prop:second-involution-fibre, @prop:coble-cover-root-gerbe, @thm:direct-projective-essential-image)
-as naming no block in the book.
+Summary: 45 findings, and the set is identical to the one at the base aafb186d26 -- diffed after
+sorting, not counted. No finding is on a line this commit touches, and none reports the block's
+citations as naming no block in the book.
 
 =====================================================================
 $ cd writing/.book && DOCS_LINT=1 uvx --from quarto-cli quarto render <page> \
-    --to html --output-dir .tmp/lintS
+    --to html --output-dir .tmp/lintT
 ---------------------------------------------------------------------
 direct-moduli-functors-arithmetic-groups-and-period-spaces.md: Output created
 direct-coble-geometry.md: Output created
@@ -84,9 +83,9 @@ direct-coble-geometry.md: Output created
 Exit status 0 for both; no Pandoc diagnostic.
 
 =====================================================================
-Structural checks on the touched pages
+Structural checks
 ---------------------------------------------------------------------
 direct-moduli-functors-arithmetic-groups-and-period-spaces.md: 337 lines, 36 block delimiters,
-  15 block ids, none duplicated
+  15 block ids, none duplicated; the word "gerbe" does not occur in the proposition
 direct-coble-geometry.md: 471 lines, 54 block delimiters, 15 block ids, none duplicated
 =====================================================================
