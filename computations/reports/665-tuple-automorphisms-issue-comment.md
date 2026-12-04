@@ -1,50 +1,48 @@
 Intended comment for research#665 (the issue connector here is read-only; the orchestrator posts it).
 
-## `research-665-geometric-tuple-automorphisms`: the automorphism sheaf of a presented tuple
+## `research-665-geometric-tuple-automorphisms`: the four defects of the review repaired
 
-Native run `e1d54145`. The all-isomorphisms question left open by the accepted representability
-theorem is decided here on the presented objects, and only there.
+Native run `e1d54145`. The review of `215e2f5d04fdd783bc268021579bf0b5644c8f22` returned NOT MET on
+four defects. Each is repaired at its object; the descent to $g\in G(T)$, the rank-two
+eigensheaf/unit computation and the formal index deduction are retained, now as parts of a complete
+comparison.
 
-**The target.** $\mathfrak F_{\mathrm{all}}$ is the groupoid of tuples of
-`def:resolved-coble-cover-tuple` with *all* isomorphisms of tuples as arrows, restricted to the
-tuples $b_f$ built from $f\in V^\circ$ by `thm:presented-universal-family`. No algebraicity is
-asserted for it and none is inferred from the covering-arrow quotient.
+**1. The target no longer asserts objects it has not built.** $B_f$ is now the *presented tuple*:
+the data of items 1–4 of `thm:presented-universal-family` pulled back to $T$, together with the
+quotient map $q:\widehat{\mathcal X}_T\to S_T$ onto the Coble quotient, which exists as the
+categorical quotient of the finite group action. No class $h_S$ on $S_T$ is part of $B_f$, no
+flatness or projectivity of $S_T\to T$ is asserted or used, and the theorem says explicitly that
+$B_f$ is **not** claimed to satisfy the hypotheses of `def:resolved-coble-cover-tuple`. The two items
+that are not established on the presented locus are left out of the definition rather than added
+later as hypotheses.
 
-**The theorem** (`thm:presented-tuple-automorphism-sheaf`). For $f,f'\in V^\circ(T)$ the comparison
-$$\underline{\mathrm{Isom}}_{\mathcal P}(f,f')\longrightarrow\underline{\mathrm{Isom}}_{\mathfrak F_{\mathrm{all}}}(b_f,b_{f'})$$
-is an isomorphism of fppf sheaves: **every isomorphism of presented tuples is already a covering-$g$
-arrow**, and conversely. Hence
-$\underline{\mathrm{Aut}}_{\mathfrak F_{\mathrm{all}}}(b_f)=\mathrm{Stab}_{\widetilde G}(f)$, which
-is the Klein four $\{1,\iota,j,\iota j\}$ of `thm:sign-is-isotropy` at the points of
-`lem:direct-presented-quotient(5)` and the correspondingly larger stabilizer where the $G$-stabilizer
-of $f$ is larger — in no case an isomorphism outside the covering arrows.
+**2. The original arrow is identified, not only its contraction.** The proof now has the three
+steps that were missing. Off $E_T$ the contraction $c$ is an isomorphism, so $\sigma_X$ and the
+canonical $\sigma_X^{\mathrm{can}}$ agree there; $E_T=\pi_T^{-1}(\mathcal E_T)$ is the preimage of a
+Cartier divisor under the finite flat $\pi_T$, so its local equation is a nonzerodivisor and
+$\widehat{\mathcal X}_T\setminus E_T$ is schematically dense for possibly nonreduced $T$; the target
+is projective over $T$, hence separated. Hence $\sigma_X=\sigma_X^{\mathrm{can}}$ on the resolved
+family. The quotient arrows then agree because $q'\sigma_S=\sigma_Xq=\sigma_X^{\mathrm{can}}q$ and
+$q'$ is the categorical quotient of a finite group action, hence an epimorphism — so no flatness of
+$S_T\to T$ is used. Surjectivity of the comparison is obtained from this, not from faithfulness.
 
-**The step that decides it.** An arrow of `def:resolved-coble-cover-tuple` commutes with $j$ and with
-$\iota$ and with the contraction, so it induces $\sigma^\sharp$ on $X^\sharp$ conjugating the
-involutions $j^\sharp$; both quotients $X^\sharp/\langle j^\sharp\rangle$ are the fixed $Y\times T$
-(item 3 of `thm:presented-universal-family`, where $\pi$ is a double cover with deck involution $j$),
-so $\sigma^\sharp$ induces $g\in\Aut(Y)(T)$; and since $\iota$ induces $\tau$ there,
-$\sigma_X\iota=\iota'\sigma_X$ forces $g\tau=\tau g$, i.e. $g\in G(T)$. The eigensheaf decomposition
-$\mathcal O\oplus L^{-1}$ is intrinsic to the double cover, so $\sigma^\sharp$ is $g$-semilinear, is
-the identity on the even summand and is a unit $\lambda$ times the canonical lift on the odd one;
-comparing the two multiplications gives the relation $f'=t^2(g\cdot f)$ of
-`lem:direct-presented-quotient(2)` with $t=\lambda$. That computation applies although its hypothesis
-that the ambient identification of $L_T$ be preserved is not available here: that hypothesis exists
-only to pin the linearization, and the freedom it gives up is exactly the unit $\lambda$.
+**3. The scalar/involution dictionary is corrected.** $(1,-1)\mapsto j$,
+$(\tau,-1)\mapsto\iota$, $(\tau,1)=(1,-1)(\tau,-1)\mapsto j\iota$: the lift of $\tau$ to
+$L=\omega_Y^{-1}$ has local sign $+1$, so it is the deck element that is $j$ and $(\tau,-1)$ that is
+$\iota$. The former $(\tau,1)\mapsto\iota$ is deleted.
 
-**Relation to the second-involution data.** With $T(Y)$ as in `prop:second-involution-fibre`,
-$|T(Y)|=[\Aut(Y):\mathrm{Stab}_{\widetilde G}(f)]$, so $T(Y)$ is a single point exactly when
-$\Aut(Y)=\mathrm{Stab}_{\widetilde G}(f)$ — still undecided, and a separate question: the comparison
-here is about arrows between presented tuples, while $|T(Y)|$ counts objects over one fixed $Y$.
-What the comparison does give is that two elements of $T(Y)$ that are both presented have their
-tuples related by a covering arrow.
+**4. The two targets are distinguished.** $\mathfrak F_{\mathrm{pres}}$ is the groupoid of the
+presented tuples $B_f$ with all their isomorphisms — the only object computed. $\mathfrak F_{\mathrm{all}}$
+is named as the larger all-isomorphisms target of `prob:B21`, with objects over an arbitrary base not
+restricted to the $B_f$, and item 4 states that its essential image, automorphism sheaves, fppf
+descent, diagonal and atlas are all open and none is inferred from the covering-arrow quotient.
 
-**Not claimed.** Nothing about the objects of $\mathfrak F_{\mathrm{all}}$ beyond the $b_f$: its
-essential image, its automorphism sheaves there, fppf descent, a representable diagonal and an atlas
-are all outside this statement and are not inferred from the covering-arrow quotient. Intrinsic
-enriched images and 2-fibres, the descent to the Coble quotient, the larger fppf comparison and the
-excluded-wall replacement are untouched.
+**Conditionality made explicit.** The $T(Y)$ deduction now states its hypothesis: it requires a class
+$h_S$ on $S$ with $q^*h_S=h$ at a geometric point, which `thm:presented-universal-family(4)` does not
+prove, and which is neither assumed nor used by the comparison itself. The scope remark in
+`rmk:direct-coverage-scope` carries the same qualifier.
 
 Checks: `docs_check --source` reports 45 findings, a set identical to the one at the base after
-sorting, none on a line this commit touches; one-page render of `direct-coble-geometry.md`:
-`Output created`, no Pandoc diagnostic; fence depth 0, 15 blocks, no duplicate block ids.
+sorting, none on a line this commit touches and none naming the new block's citations as naming no
+block; one-page render: `Output created`, no Pandoc diagnostic; fence depth 0, 15 blocks, no
+duplicate ids.

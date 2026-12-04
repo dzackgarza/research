@@ -1,10 +1,11 @@
 research#665 -- verification record for thm:presented-tuple-automorphism-sheaf
 
-Revision checked: the commit that defines the all-isomorphisms tuple groupoid on the presented
-objects, proves the Isom comparison with the covering arrows an isomorphism there (so every
-isomorphism of presented tuples is a covering-g arrow), computes the automorphism sheaf
-Stab_Gtilde(f) with the Klein four at the generic points, and relates it to the second-involution
-set T(Y) of prop:second-involution-fibre without deciding its size.
+Revision checked: the commit that repairs the four defects of the review of 215e2f5d04 -- the
+presented tuple defined from the accepted data only (no h_S, no quotient flatness, not claimed to
+be a resolved-moduli object); the original resolved and quotient arrows identified with the
+canonical ones through schematic density, separatedness and the categorical quotient; the
+scalar/involution dictionary corrected to (1,-1) -> j, (tau,-1) -> iota, (tau,1) -> j iota; and the
+restricted groupoid F_pres distinguished from the larger target F_all.
 Work unit: research-665-geometric-tuple-automorphisms, native run e1d54145.
 Git author configured for this worktree before the commit:
   user.name  = OpenmathOS <deepseek/deepseek-v4.1-flash>
@@ -68,19 +69,17 @@ docs-check FAILED:
   - open-questions.md:105: @qst:higher-dimensional-period-compactifications names no block in the book — the reference renders as nothing
   - open-questions.md:106: @qst:ksba-k-stability-comparison names no block in the book — the reference renders as nothing
 ---------------------------------------------------------------------
-Summary: 45 findings, and the set is identical to the one at the base db178fc4a3 -- diffed after
-sorting, not counted. No finding is on a line this commit touches: the findings in the edited files
-sit at proof-strategies-and-research-programs.md 153 and 224 and at open-questions.md 104--106 and
-134--147, all pre-existing. In particular no finding reports the new block's citations
-(@def:resolved-coble-cover-tuple, @prop:second-involution-fibre, @thm:sign-is-isotropy) as naming no
-block in the book.
+Summary: 45 findings, and the set is identical to the one at the base 215e2f5d04 -- diffed after
+sorting, not counted. No finding is on a line this commit touches, and none reports the new block's
+citations (@def:resolved-coble-cover-tuple, @prop:second-involution-fibre, @thm:sign-is-isotropy,
+@prob:B21) as naming no block in the book.
 
 =====================================================================
 $ cd writing/.book && DOCS_LINT=1 uvx --from quarto-cli quarto render \
     coble/heegner-report/coble-heegner-research-report/direct-coble-geometry.md \
-    --to html --output-dir .tmp/lintP
+    --to html --output-dir .tmp/lintQ
 ---------------------------------------------------------------------
-Output created: ../../../.tmp/lintP/coble/heegner-report/coble-heegner-research-report/direct-coble-geometry.html
+Output created: ../../../.tmp/lintQ/coble/heegner-report/coble-heegner-research-report/direct-coble-geometry.html
 ---------------------------------------------------------------------
 Exit status 0; no Pandoc diagnostic.
 
@@ -90,5 +89,5 @@ Structural checks on the page
 block delimiters: 54, all matched (fence depth 0)
 duplicate block ids: none
 blocks in page: 15
-page length: 458 lines (wc -l)
+page length: 471 lines (wc -l)
 =====================================================================
