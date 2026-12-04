@@ -47,3 +47,7 @@ The complete arbitrary-base reconstruction and finite-unramified enhancement com
 ## 10. Additional independent atlas and deformation checks (Ultramath m3 and m4)
 
 The local node lemma proves the strict branch smooth and the node-branch scheme finite étale of rank two, with ordered branches after its pullback and no inferred splitting of the exceptional conic. The symmetric deformation has exactly $U^{\sqcup3}\sqcup U_0^{\sqcup2}$ enhancements with Coble deck excluded, and one more copy of $U$ if $j=\iota$ is allowed. Its independent-sign labels have equalizer $V(2t)$ and fail dual-number lifting; centralizer/orbit formulas are distinct from the discrete framed fibres. These accepted reports further check #14 without altering its result.
+
+## 11. Final independent normalized atlas (Ultramath m8)
+
+The complete normalized-atlas proof independently derives the residual arrow groupoid, exact enhancement equalizers, fixed-divisor conditions, finite-unramified descent, stabilizers, canonical clopen component and nonflat deformation. Its arbitrary-family corollary correctly invokes the separate reconstruction as prerequisite. The exact enumeration was rerun successfully with all assertions passed; see `checks/20-proof.md`, `checks/20-read.md` and `checks/atlas_check.out`.

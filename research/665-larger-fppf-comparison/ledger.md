@@ -23,3 +23,5 @@
 18. CHECK #14 [compute]: PASS: associativity, inverses, substitutions, stabilizers, square-one labels, orbits and centralizers recomputed over all 32 labels with exit status 0. — checks/17-compute.md
 19. CHECK #14 [model]: PASS: independent reading of the relative node-branch, normalization, finite-etale splitting and ordered-branch lemma. — checks/18-read.md
 - checkpoint after #19: stalled 1
+20. CHECK #14 [model]: PASS: independent whole normalized-atlas reading, including arrow exhaustiveness, fixed-divisor hypotheses, descent, clopen component and j=iota convention. — checks/20-read.md
+21. CHECK #14 [compute]: PASS: final exact atlas enumeration exited 0 with all assertions, including group orders, orbits, stabilizer counts and equalizer equations. — checks/20-compute.md
