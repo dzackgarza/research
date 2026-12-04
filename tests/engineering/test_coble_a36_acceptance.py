@@ -117,7 +117,7 @@ def test_the_withdrawn_counterexample_is_not_back():
 
 
 def test_the_proportionality_probe_reproduces_its_record():
-    """The smallest deciding probe: exact arithmetic in the (s, f) lattice, re-run here."""
+    """Re-run the exact (s, f) lattice probe and independently check its decision."""
     script = REPORTS / "coble_679-proportionality.py"
     record = REPORTS / "coble_679-proportionality-run.txt"
     assert script.exists() and record.exists()
@@ -214,7 +214,8 @@ def test_the_semifan_is_determined_on_one_chamber_whatever_the_half():
     lattice lies in the monodromy, so the semifan is W_2-invariant; a W_2-invariant
     locally finite fan is determined by its trace on the closure of a fundamental
     chamber, and Gamma-admissibility leaves finitely many cones to record.  Nothing
-    here uses coarsening or refinement.
+    here uses coarsening or refinement. Research#777 realizes refinement,
+    refuting the coarsening-only reading.
     """
     page = page_text()
     assert "#lem:semifan-determined-on-one-chamber" in page
@@ -434,6 +435,9 @@ def test_the_wall_criterion_is_on_the_page():
     mirror of a simple root (AET23, Lemma 4.4, printed p. 22); so an 18-dimensional cone of
     F_rc spanning a hyperplane that is no root mirror refutes (W).  At the cusps with
     d = p^2 the boundary lattice is the F_2 one and the root mirrors are the 24 printed ones.
+    The printed root list has (-2)-vectors everywhere, (-4)-vectors of divisibility 2
+    only where the boundary lattice is 2-elementary (AE22, 3A, p. 10). Gamma is the
+    group of changes of marking, not a discriminant kernel (AE23, Cor. 2.9, printed p. 5).
     """
     page = page_text()
     assert "#lem:wall-criterion" in page
@@ -535,6 +539,7 @@ def test_the_coble_pair_semifan_table_merges_no_walls():
     coble_672-zero-cusp-sterk-two-run.txt prints the projected walls and an empty
     proportional-pair set at all four cusps, so no two walls coincide and the counts
     are 9, 11, 10, 13 -- the same as thm:coble-zero-cusp-sterk-two.
+    The degeneracy claim concerns only the recorded pairs; cusp 5 owes a five-wall Gram.
     """
     page = (REPO / "writing/coble/cusp-correspondence/cusp-diagram-calculations.md").read_text(
         encoding="utf-8"
@@ -559,7 +564,7 @@ def test_the_cusp_census_record_reproduces_its_table():
     lem:cusp-census is proved in prose from the printed parametrisation (AE23, Section 10C,
     printed p. 37).  This record is what makes its numbers nameable: p = 1 exactly at the
     class {0}, k = d_0 h^2, k in {1,2} exactly for h = 1 and d_0 in {1,2}, and
-    floor((N+2)/2) classes for every d.
+    floor((N+2)/2) classes for every d. The survivors are named individually, not just counted.
     """
     script = REPORTS / "coble_679-cusp-census.py"
     record = REPORTS / "coble_679-cusp-census-run.txt"
@@ -735,7 +740,7 @@ def test_the_mirror_trace_step_does_not_claim_the_lattice_has_no_minus_four_vect
 
 @pytest.mark.xfail(
     strict=True,
-    reason="no record decides the split at the cusps of F_2d for d >= 2: the explicit description "
+    reason="research#679: no record decides the split at the cusps of F_2d for d >= 2: the explicit description "
     "of the rational-curve semifan is open in the literature (AE23, Intro., printed p. 3), the "
     "KSBA stable limit of (X, eps R_rc) over a cone is not an operation of sage-extensions "
     "(rmk:missing-stable-limit), and the Coxeter fan at those cusps is not printed",

@@ -38,6 +38,7 @@ and [run it](#dev-58-run-it).
 | Family | Governs |
 | --- | --- |
 | `DEV-*` | development, verification, migrations, and policy promotion |
+| `STMT-01`–`STMT-04` | [annotation provenance](#comments-annotations-and-working-notes), [lattice notation](#diagonal-lattice-factors), [public text and proof links](#research-statement-audience-pr-18), [working and public PDFs](#research-statement-pdf) |
 
 ### 12. Development Discipline & Verification (`DEV-*`)
 
@@ -1144,6 +1145,82 @@ talks, docstrings, issue bodies, and plan cards) follows the
 Cite its codes (`PR-30`, `DEF-26`, `SYM-1`, …) in commits and review. This
 section fixes the mechanisms that the policy leaves to the house.
 
+When the author explains why a passage violates a convention, that
+explanation teaches the rule, even on its first occurrence. When recording
+it, keep the author's name for the pattern, its telltale signs, its effect
+on the reader, and the example that distinguishes it from a nearby rule.
+Extend the rule at its existing heading. When judging a later passage,
+apply it to the words on the page. A general appeal to clarity would lose
+the distinction between redundancy, disclaiming, and projection.
+
+### Agent-written mathematical prose
+
+Throughout this project, agents state the mathematics directly. Give the
+hypotheses, conclusion, and argument the reader needs. Keep the steps of a
+proof in logical order. Omit accounts of how the agent reached them.
+Remove ornamental analogies, dramatic transitions, claims of elegance or
+importance, and conclusions that merely restate the display. These rules
+govern agent contributions. The author chooses and writes any narrative
+framing. Preserve it when editing the author's text.
+
+An account of successive readings can be short and still meander. In a
+note about the Halphen result, the choice of bisection matters because it
+changes the moduli problem. Start with that difference. Retracing each
+forgetful map in the order the agent encountered it makes the recipient
+do the work of discovering the point a second time.
+
+### Structured citations
+
+In all agent-written text, including comments, state the mathematical fact
+and cite the source parenthetically. Put every reference to another work
+inside the literal citation syntax. This includes author names, titles,
+editions, chapters, sections, pages, numbered results, tables, figures,
+and relative locators such as “the paragraph following Proposition 5.4.6.”
+Use the bibliography key and put the entire locator in the citation's
+postnote. Use `[@key, locator]` in Markdown and `\autocite[locator]{key}`
+in raw LaTeX. Narrative citations such as `\textcite` also violate this
+rule: they insert bibliographic information into the sentence. On review,
+read the sentence with the citation removed. It must still state the
+mathematical claim, with no bibliographic information left in the prose.
+When repairing a bare result number, recover the work it belongs to and
+keep both the key and the locator in one citation. Deleting the locator
+loses the evidence. Spelling out the authors merely moves the attribution
+into prose.
+
+### Comments, annotations, and working notes
+
+In margin comments, review findings, collaborator notes, and issue or
+handoff notes, lead with the fact, discrepancy, or open question. Attach
+it to the relevant passage. Include a hypothesis, source locator, or
+pending decision when the recipient needs it. Stop there.
+
+Beside the claim about toricity of the unmarked Halphen space, write
+“Toricity is proved for pairs $(Y,\theta)$ with a chosen bisection
+[@MZ21, Thm. 1.1]. Toricity of the unmarked space does not follow.”
+Beside the cusp map, write “The displayed source $F_{\mathrm{Co}}$ omits
+the degree-two polarization required by the calculation on $F_{\mathrm{Co},2}$.”
+Cut background already on the page, the sequence of sources consulted,
+and explanations of results the recipient proved.
+
+**`STMT-01`.** When asked why wording or notation appeared, use Git blame to
+locate the change. Follow moved lines and later edits to the introducing
+diff. Read the author's sentence, its replacement, and the commit's reason.
+If the record gives no reason for a symbol, say so.
+
+When moving an edit into a comment, preserve what it challenged, the
+evidence, and what it left open. Compare the finished comment with that
+diff. If the sentence makes a false claim, state the error directly and
+give the reason. If the cited result supports the sentence and only the
+locator needs refinement, supply the precise citation. Give the author
+the finding and leave the editorial decision to them.
+
+A collaborator can use a reminder that a computation is finished or a
+comparison is still open. Write it as a note to self. Calling it a review
+finding turns a status update into a judgment on the author's work.
+Likewise, “cite the next paragraph” issues an instruction where the
+author needs the precise result and its structured citation. A note that
+only paraphrases its anchor gives the author no new information.
+
 ### Moduli functors and coarse spaces
 
 Use $\mathcal{M}$ for a moduli problem defined as a functor. For example,
@@ -1160,6 +1237,15 @@ F_T := \mathrm{O}(T) \backslash \mathcal{D}_T,
 \qquad
 F_{\Gamma_T} := \Gamma \backslash \mathcal{D}_T.
 $$
+
+### Diagonal lattice factors
+
+**`STMT-02`.** In lattice decompositions in the research statement, group
+orthogonal rank-one factors of the same sign and scale. For $d>0$, write
+$k$ copies of $\langle d\rangle$ as $\mathrm{I}_{k,0}(d)$ and $k$ copies
+of $\langle-d\rangle$ as $\mathrm{I}_{0,k}(d)$. This includes the
+negative root lattice $A_1=\mathrm{I}_{0,1}(2)$ and factors of norm
+$4$ or $-4$. Apply the convention in the text as well as in tables.
 
 ### The book
 
@@ -1571,6 +1657,70 @@ Preserve the author's voice, emphasis, and judgment about what matters.
 With comments hidden, the passage should read as the author wrote it,
 including any revisions the author requested.
 
+Read the first-person verbs before editing. Replacing an author's claim
+to have constructed an embedding with a suggestion to study a
+correspondence changes both the result and who gets credit for it.
+Preserving the topic and the pronoun would still lose that contribution.
+Put the specific mathematical objection beside the sentence for the
+author to decide how to present.
+
+**`STMT-03`.** Changes to results in the book can occasion a note on the
+statement. The author decides whether to revise a first-person claim, a
+conjecture, or the account of future work. For a cross-document proof
+link, use the published book page and its result anchor. Keep a reference
+within the statement local. Check the destination from the link embedded
+in the PDF, including the fragment.
+
+### Research statement PDF
+
+**`STMT-04`.** A statement edit includes rebuilding the working
+`ResearchStatement.pdf` with `just build` in
+`writing/research-statement/`. Use `just public` when the author asks
+for the committee copy. Both recipes write the same file. The recipe
+runs Pandoc and latexmk together in the Sage container. Repair a broken
+build at the recipe so the next edit uses the same command.
+
+Place the template's `\todoinline` macro at the exact sentence or
+formula. Its placement identifies the subject and its formatting identifies
+the comment. The shared Pandoc research template owns note placement and
+margin geometry. Check the changed passage in the built PDF. For a
+layout change, check the outer gutters on both left- and right-hand pages
+and the public view with notes hidden. Deliver the requested view on
+`origin/main` with its source.
+
+### Sentence-by-sentence audience review (`PR-18`)
+
+For every sentence under review, including a source comment, answer these
+questions silently in words:
+
+1. Who will read this sentence, and what do they already know from their
+   role, their own work, and the passage so far?
+2. What does that reader need to understand or decide at this point?
+3. What does this sentence contribute to that need? Is its point already
+   obvious to this reader? Is it irrelevant to their purpose here?
+
+Count either an obvious point or an irrelevant one as a policy violation.
+Judge the sentence in context: a familiar fact can have a new consequence
+that the reader needs. In that case, state the consequence. Keep the
+reviewer's answers out of the prose.
+
+**Projection** occurs when an agent attributes its own misunderstanding to
+the reader. Signs include rebutting an inference the reader never made,
+warning the author about a distinction on which their own proof depends,
+and explaining an abandoned approach that only someone who saw the drafts
+would recognize. Read the author's argument before inferring what they need
+explained. Correcting the author for an agent's mistake insults the author's
+intelligence even when the correction is mathematically true.
+
+For example, the author used the choice of subgroup to distinguish cusp
+orbits and computed their images. A warning about identifying them on a larger
+quotient casts the person who made the distinction as someone who
+overlooked it. Moving the warning into a private note preserves that
+presumption. The committee needs to learn which cusps the author
+distinguished. The author needs to know if the displayed domain
+disagrees with the computation. In that case link the calculation that
+gives the cusps different images.
+
 ### Disclaiming
 
 Disclaiming is the habit of interrupting an exposition to rebut a claim
@@ -1591,6 +1741,37 @@ For example, after introducing the plane models and the Coble surfaces, write
 “Forgetting the unlabelled plane model gives a map of generic degree
 $12{,}951{,}552$.” Appending “and is not a birational presentation” makes
 the reader look for a birationality claim the passage never made.
+
+In a note attached to a formula that *does* claim a birational
+presentation, that same objection has a premise. State which map fails
+to be birational and give its degree. Listing two dimensions and a degree
+leaves the author to guess whether the objection concerns the three
+nodal conditions they already supplied or the subsequent step of
+forgetting the plane model. The attached claim determines whether a
+denial is a necessary correction or a straw man.
+
+One recurring form has two clauses. The first reports what the preceding
+sentence accomplished. The second disowns a stronger claim. In the research
+statement, “This specifies the arithmetic target” looks back at a displayed
+map whose codomain the reader can already see. “Without asserting that the
+Heegner image is embedded or normal” then asks the reader to consider two
+properties whose truth the passage has no occasion to decide. The subject
+has shifted from the map to the writer's conduct in describing it.
+
+This pattern can extend across a paragraph. A formula states the result,
+the next sentence explains why the writer stopped there, and the next
+distinguishes the result from an interpretation discarded in an earlier
+draft. Read those sentences together. What would a reader learn about the
+object by keeping them? If their only contribution is a record of the
+writer's caution, delete them and let the argument proceed from the formula.
+Preserve any live question about the proof in a working comment for the
+collaborator who will return to it.
+
+Judge a qualification by its role in the argument. If a later deduction
+requires normality, identify that deduction and state the hypothesis where
+it is used. If the passage only identifies a codomain, the displayed map
+already does that work. Apply this test to each recurrence, including ones
+phrased affirmatively or spread over several sentences.
 
 ## Detailed Documentation References
 

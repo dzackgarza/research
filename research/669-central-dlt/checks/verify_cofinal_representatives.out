@@ -1,0 +1,4 @@
+PASS: homogeneous central factor x0^2*y0^2*R and local Hessian
+PASS: integral valuation profile has v=0, delta=0; after phi_(1,0), v=1, delta=1, f0=xy
+PASS: N=10 large-scale model has h=3, v=23, delta=1, all higher central terms zero
+PASS: opposite quadratic twist has M^2=exp(2N) and semisimple factor sigma

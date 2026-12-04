@@ -170,8 +170,14 @@ docs-citation-audit:
 [doc("Local check in seconds: the gate's source checks over the whole book (citation keys, cross-references, path links, heading numbers, inline citation URLs, theorem references), then one page rendered for tikz and markdown syntax errors. e.g. `just docs-lint coble/index.md`")]
 [private]
 docs-lint FILE: docs-assets
+    #!/usr/bin/env bash
+    set -euo pipefail
     python3 scripts/docs_check.py --source
-    cd writing/.book && uvx --from quarto-cli quarto render "{{FILE}}" --to html
+    cd writing/.book
+    mkdir -p .tmp
+    out=$(mktemp -d .tmp/docs-lint.XXXXXXXX)
+    trap 'rm -rf -- "$out"' EXIT
+    DOCS_LINT=1 uvx --from quarto-cli quarto render "{{FILE}}" --to html --output-dir "$out"
 
 [doc("Rename a docs cross-reference/anchor slug everywhere, then prove every reference still resolves. Rewrites {#slug} anchors, @slug crossrefs, and ](…#slug) link fragments in one hyphen-boundary-safe pass (a longer slug is never partially hit) and runs the docs gate. e.g. `just docs-rename-ref def-old-name def-new-name`")]
 [private]

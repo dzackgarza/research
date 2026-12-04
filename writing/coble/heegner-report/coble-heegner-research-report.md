@@ -55,7 +55,7 @@ On the covers of [@DK13, section 3], the isometry of $H^2(X,\ZZ)$ defined by the
 
 The surface, cover, polarization and contracted-pair functors are the inputs to the [compactification problems](#sec-coble-goals-and-dependencies). Their stable-model construction requires geometric and arithmetic comparisons:
 
-- Geometric comparison supplies the relative divisor, involutions, contractions and the relation to the intended Coble objects (@prob:projective-coverage, @prob:cover-singular-equivalence, @prob:period-diagram).
+- Geometric comparison supplies the relative divisor, involutions, contractions and the relation to the intended Coble objects (@thm:direct-projective-essential-image, @cor:direct-classical-coverage-fails, @prob:cover-singular-equivalence, @prob:period-diagram).
 - Integral cusp classification supplies the acting group, cusp stabilizer images and complete chambers; those supply the affine data, surgeries and compatible triangulations (@prob:coxeter-completeness, @prob:affine-realization).
 
 The branches meet at equivariant Kulikov and divisor models, the dlt quotient and the stable contraction (@prob:algebraic-extension, @prob:dlt-quotient, @prob:stable-proj). Their component classification and geometric constancy statements then supply the direct semifan and KSBA comparison (@prob:component-classification, @prob:direct-semifan, @prob:autonomous-theorem, @prob:comparison-theorem).
@@ -65,6 +65,11 @@ The branches meet at equivariant Kulikov and divisor models, the dlt quotient an
 | Mathematical statement | Reference |
 | :--- | :--- |
 | Invariant $(4,4)$ curves with one node give a local $\frac14(1,1)$ quotient and an equivariant smoothing to Enriques surfaces. | @sec-invariant-system; @prop:local-quarter; @prop:explicit-smoothing |
+| The direct period image is $O/\Gamma_{\mathrm{lab}}$ and omits classical Coble periods. The forgetful map is injective on complex isomorphism classes. | @thm:direct-projective-essential-image; @cor:direct-classical-coverage-fails |
+| On a fixed polarized cover in that image, the one-node $(4,4)$ auxiliary involution and contraction are unique, and every automorphism preserves them. | @prop:second-involution-fibre |
+| The presented family has relative branch, ramification and exceptional divisors; its Coble quotient is smooth and projective, with the descended degree-two class. | @thm:presented-universal-family; @prop:presented-quotient-family; @prop:quotient-family-projectivity; @prop:relative-class-descends |
+| The presented quotient is algebraic, and its covering arrows give all isomorphisms of presented tuples. The broader tuple groupoid satisfies fppf descent and has representable diagonal. | @thm:presented-family-representability; @thm:presented-tuple-automorphism-sheaf; @thm:all-isomorphism-target |
+| Complex families over a finite-type base with a finite étale marking cover and period in $O$ admit the one-node enhancement; the enriched forgetful fibres are described by its descent data. | @prop:marked-tuple-algebraizes; @thm:unmarked-essential-image-and-two-fibres |
 | The direct period image avoids the $(-2)$ mirrors of $T_\Co$ and meets a primitive $(-4)$ mirror. | @thm:direct-period-misses-root-walls; @thm:direct-period-meets-minus-four |
 | The degree-two cover stack has the universal monodromy and smooth period loci specified in the cited theorems. Its comparison with the auxiliary direct functor is a separate question. | @thm:gamma-co-is-the-stack-monodromy; @lem:d2-degree-two-base; @prob:cover-singular-equivalence; @prob:period-diagram |
 | The period lattice is $T_\Co\cong\langle2\rangle\oplus U(2)\oplus E_8(2)$. | @sec-orthogonal-complement |
@@ -89,23 +94,17 @@ The canonical cover, auxiliary involution and fixed divisor must be compared in 
 
 ## Source map {#sec-source-map}
 
-- AEGS [@AEGS25] is the controlling model for the projective diagram, unique embedding chain, cusp folding, integral-affine quotient models, generalized Coxeter semifans, and the finite/no-further-coarsening step.
-
-- Nikulin [@Nik80] is the primary source for even $2$-elementary lattices, discriminant forms, and primitive embeddings.
-
-- Namikawa [@Nam85] and Sterk [@Ste91] control the Enriques period and cusp theory used in the Heegner strategy.
-
-- Dolgachev--Kond\=o [@DK13] treat orthogonal modular descriptions of classical Coble surfaces.
-
-- Vinberg [@Vin72; @Vin75] supplies the reflection-group algorithms and Coxeter theory.
-
-- Alexeev--Engel and related work [@AE22; @AE23; @AEH21; @AET23; @ABE22] supplies recognizable divisors, integral-affine models, and semitoroidal normalizations of K3 moduli.
-
-- Koll\'ar, Koll\'ar--Mori, Koll\'ar--Xu, and Birkar [@KM98; @Kol23a; @KX20; @Bir23] supply the MMP and KSBA framework.
-
-- Kulikov, Persson--Pinkham, Friedman--Scattone, Gross--Hacking--Keel, Engel, and Engel--Friedman [@Kul77; @PP81; @FS86; @GHK15a; @GHK15b; @Eng18; @EF21] supply the degeneration and integral-affine background.
-
-- The Stacks Project [@Stacks] is a general reference for relative spectra, finite morphisms, normalization, descent, and family-theoretic language.
+| Topic | Sources |
+| :--- | :--- |
+| Projective diagrams, uniqueness of embedding chains, cusp folding, integral-affine quotient models, generalized Coxeter semifans, and finiteness and absence of further coarsening | [@AEGS25] |
+| Even $2$-elementary lattices, discriminant forms and primitive embeddings | [@Nik80] |
+| Enriques periods and cusps | [@Nam85; @Ste91] |
+| Orthogonal modular descriptions of classical Coble surfaces | [@DK13] |
+| Reflection-group algorithms and Coxeter theory | [@Vin72; @Vin75] |
+| Recognizable divisors, integral-affine models and semitoroidal normalizations of K3 moduli | [@AE22; @AE23; @AEH21; @AET23; @ABE22] |
+| The MMP and KSBA framework | [@KM98; @Kol23a; @KX20; @Bir23] |
+| Degenerations and integral-affine geometry | [@Kul77; @PP81; @FS86; @GHK15a; @GHK15b; @Eng18; @EF21] |
+| Relative spectra, finite morphisms, normalization, descent and families | [@Stacks] |
 
 ## Arithmetic comparisons {#sec-a20-status}
 

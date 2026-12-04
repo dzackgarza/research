@@ -44,7 +44,7 @@ Research: [research#665](https://github.com/dzackgarza/research/issues/665), [re
 
 On the common dense locus of contracted degree-two pairs $(Z,\eps\bar W)$, the pair recovers its minimal resolution $S$, exceptional curve $C$, strict transform $W$, and numerical class $h$ from $2h=W-K_S$; this is @cor:coble-degree-two-ksba-normalization. The canonical-cover root gerbe must be retained when comparing groupoids, rather than declaring a unique cover object over an arbitrary base.
 
-For the independently specified auxiliary direct functors, prove that the cover, auxiliary involution, divisor and contraction data are recovered on the asserted locus, and determine their isomorphism sheaves and exact essential images (@prob:projective-coverage and @prob:cover-singular-equivalence). The reflected three-label comparison supplies the geometric auxiliary involution on its stated domain; the unreflected cohomological representative excluded in @cor:no-del-pezzo-involution-coble-cover is a different choice and is not a general obstruction. Prove the resulting generic reconstruction and its compatibility in families with the fixed functors.
+On the one-node $(4,4)$ locus, @thm:direct-projective-essential-image identifies the image on complex geometric points, and @prop:second-involution-fibre recovers the auxiliary involution and contraction from the polarized cover, with its full automorphism group. The presented family and its isomorphism sheaves are given by @thm:presented-universal-family and @thm:presented-tuple-automorphism-sheaf; @thm:unmarked-essential-image-and-two-fibres gives the intrinsic descent comparison under its marking-cover hypotheses. Prove the relative comparison with the independently specified functors of @prob:cover-singular-equivalence, including the contracted pair and its divisor. The reflected three-label comparison supplies the geometric auxiliary involution on its stated domain. The unreflected cohomological representative of @cor:no-del-pezzo-involution-coble-cover is a different choice.
 :::
 
 ::: {.theorem #prob:A5 title="A5. Equivariant integral restriction at every cusp flag"}
@@ -109,7 +109,11 @@ Start with the K3-cover functor of @def:resolved-coble-cover-tuple. Its period t
 
 Research: [research#665](https://github.com/dzackgarza/research/issues/665).
 
-The nodal invariant $(4,4)$ construction defines the complete generic direct Coble family and its universal divisors.
+Determine the image of the invariant $(4,4)$ presentation in the intrinsic degree-two family functors and compare its isomorphism sheaves with those of the moduli of all double covers of $Y\times B$ carrying a $\tau$-lift.
+
+On complex geometric points, the image is the period locus $O$ of @thm:direct-projective-essential-image. The auxiliary one-node data are unique by @prop:second-involution-fibre. The presented quotient and its universal family are algebraic; the Coble quotient is projective, its relative degree-two class descends, and its covering arrows give all isomorphisms between presented tuples (@thm:presented-family-representability; @prop:quotient-family-projectivity; @prop:relative-class-descends; @thm:presented-tuple-automorphism-sheaf). The intrinsic enhancement descends under the finite-type and finite étale marking-cover hypotheses of @thm:unmarked-essential-image-and-two-fibres.
+
+For the broader groupoid of @def:resolved-coble-cover-tuple, determine whether every object admits the prescribed presentation fppf locally and whether the presentation morphism is smooth, so that it gives an atlas for the stack of @thm:all-isomorphism-target. Compute its relative automorphism sheaves beyond the presented locus. Extend the intrinsic comparison to the full bases and descent data of the original functors, preserving the cover, auxiliary involution, polarization, relative divisors and contraction. Construct a projective model for the periods on the excluded square-$(-4)$ walls.
 :::
 
 ::: {.problem #prob:B22 title="B2.2. Intrinsic reconstruction theorem"}
@@ -145,15 +149,15 @@ O=D\setminus\left(
 \]
 Every class in $\mathcal B$ has a vector $v$ occurring in the second union. This arrangement is nonempty and locally finite, and $O$ is connected and dense. The unmarked period image is $O/\Gamma_{\mathrm{lab}}$, with the chamber-free positive-component group of @thm:B25. A quotient presentation of the unmarked stack must retain the kernel of the ambient label action, rather than replacing that ambient group by its image on $T$ without checking inertia.
 
-This is the period theorem for the actual auxiliary one-node cover tuples. Its comparison with the independently defined intrinsic Coble, contracted-pair and broader ADE functors remains @prob:projective-coverage and @prob:cover-singular-equivalence.
+The comparison with the intrinsic degree-two Coble functor identifies its image on complex geometric points (@thm:direct-projective-essential-image) and recovers the one-node auxiliary data and automorphisms (@prop:second-involution-fibre). The family comparison is @thm:unmarked-essential-image-and-two-fibres under its marking-cover hypotheses. The contracted-pair and broader ADE comparisons are @prob:cover-singular-equivalence and @prob:B21.
 :::
 
 ::: {.proof}
-**The ample class and its exact root obstruction.** On an actual one-node member, the quotient by $I_{\mathrm{dP}}$ is $Y=\operatorname{Bl}_p(\PP^1\times\PP^1)$ and $A=\pi^*(-K_Y)$, hence $A$ is ample (@prop:one-node-period-image). In particular no root of $L$ perpendicular to $A$ is algebraic on such a member. Conversely the period theorem for a primitively polarized K3 surface identifies the marked $A$-ample locus with the complement of the hyperplanes of all $d\in L$ satisfying $d^2=-2$ and $(d,A)=0$. See Huybrechts, *Lectures on K3 surfaces*, Chapter 6, Theorem 3.4 and Remark 3.7, [author's draft, pp. 113--114](https://www.math.uni-bonn.de/people/huybrech/K3Global.pdf#page=113). The argument is surjectivity of the K3 period map, followed by root reflections to place $A$ in the ample chamber; a perpendicular root is precisely the obstruction. Restrict this locus to $D$, where every vector of $S$ is of type $(1,1)$.
+**The ample class and its exact root obstruction.** On an actual one-node member, the quotient by $I_{\mathrm{dP}}$ is $Y=\operatorname{Bl}_p(\PP^1\times\PP^1)$ and $A=\pi^*(-K_Y)$, hence $A$ is ample (@prop:one-node-period-image). In particular no root of $L$ perpendicular to $A$ is algebraic on such a member. Conversely the period theorem for a primitively polarized K3 surface identifies the marked $A$-ample locus with the complement of the hyperplanes of all $d\in L$ satisfying $d^2=-2$ and $(d,A)=0$. See [@Huy16, Chapter 6, Theorem 3.4 and Remark 3.7]. The argument is surjectivity of the K3 period map, followed by root reflections to place $A$ in the ample chamber; a perpendicular root is precisely the obstruction. Restrict this locus to $D$, where every vector of $S$ is of type $(1,1)$.
 
-**The lattice calculation.** In $L_0$ put $k=3e_0-\sum_{i=1}^8e_i$, so $k^2=1$. The rank-nine summand spanned by $e_0,\ldots,e_8$ splits integrally as $\ZZ k\perp E_8(-1)$: $k$ is characteristic of norm one, so its perpendicular is even negative definite unimodular of rank eight. Equivalently, its standard roots $e_i-e_{i+1}$ and $e_0-e_1-e_2-e_3$ give the $E_8$ Gram matrix of determinant one. Thus
+**The lattice calculation.** In $L_0$ put $k=3e_0-\sum_{i=1}^8e_i$, so $k^2=1$. The rank-nine summand spanned by $e_0,\ldots,e_8$ splits integrally as $\ZZ k\perp E_8$: $k$ is characteristic of norm one, so its perpendicular is even negative definite unimodular of rank eight. Equivalently, its standard roots $e_i-e_{i+1}$ and $e_0-e_1-e_2-e_3$ give the $E_8$ Gram matrix of determinant one. Thus
 \[
-L_0=E_8(-1)\perp\langle k,e_9,e_{10}\rangle,
+L_0=E_8\perp\langle k,e_9,e_{10}\rangle,
 \qquad A=3k-e_9-e_{10}.
 \]
 The perpendicular of $A$ in the last summand has basis
@@ -162,7 +166,7 @@ u=e_9-e_{10},\qquad w=k-2e_9-e_{10},
 \]
 with Gram matrix $\left(\begin{smallmatrix}-2&1\\1&-4\end{smallmatrix}\right)$. These generate the full perpendicular: its integral coordinates satisfy $3x+y+z=0$, and every solution is $xw+(y+2x)u$. Consequently
 \[
-K=E_8(-1)\perp Q,
+K=E_8\perp Q,
 \qquad Q=\left(\begin{smallmatrix}-2&1\\1&-4\end{smallmatrix}\right).
 \]
 The only roots of $Q$ are $\pm u$, because a vector $mu+nw$ has square $-2(m^2-mn+2n^2)$ and $m^2-mn+2n^2=1$ forces $n=0$, $m=\pm1$. The $E_8$ factor has $240$ roots: in its Euclidean model they are the $112$ vectors with two entries $\pm1$ and the $128$ vectors with all entries $\pm\frac12$ and even sign parity. Since both factors are negative definite, $K$ has $242$ roots in total.
@@ -191,7 +195,7 @@ The finite set of $s$ above bounds $t^2$ to $-1$ or $-2$. The corresponding hype
 
 The fixed loci of each involution in these smooth local families are smooth and proper over the base: in characteristic zero a finite-order action is locally linearizable, and the fixed tangent space is the invariant direct summand. Hence their curve classes are locally constant in the full marking. The fixed-locus formula @prop:nikulin-fixed-locus says that $I_\Co$ has one rational fixed curve and $I_{\mathrm{dP}}$ has one genus-eight fixed curve. Since $O$ is connected and contains an actual one-node member, their classes everywhere are respectively $\alpha$ and $A$, as on that member.
 
-The quotient $\pi:X\to Y=X/I_{\mathrm{dP}}$ is smooth: near its fixed curve the local action is $(z_1,z_2)\mapsto(-z_1,z_2)$ and elsewhere it is free. The double-cover canonical formula gives $\pi^*(-K_Y)=A$, so $Y$ is a smooth del Pezzo surface of degree $A^2/2=7$. Its classification is the blowup of the plane at two distinct points; see Dolgachev, *Classical Algebraic Geometry*, §§8.1.3 and 8.4.1, [publisher's chapter](https://doi.org/10.1017/CBO9781139084437.009). The rational fixed curve of $I_\Co$ is preserved by $I_{\mathrm{dP}}$, which acts on it nontrivially: otherwise it would be a component of the latter's irreducible genus-eight fixed curve. Its image $e\subset Y$ is a smooth rational curve with $\pi^*e=\alpha$, hence $e^2=-1$.
+The quotient $\pi:X\to Y=X/I_{\mathrm{dP}}$ is smooth: near its fixed curve the local action is $(z_1,z_2)\mapsto(-z_1,z_2)$ and elsewhere it is free. The double-cover canonical formula gives $\pi^*(-K_Y)=A$, so $Y$ is a smooth del Pezzo surface of degree $A^2/2=7$. Its classification is the blowup of the plane at two distinct points; see [@Dol12, §§8.1.3 and 8.4.1]. The rational fixed curve of $I_\Co$ is preserved by $I_{\mathrm{dP}}$, which acts on it nontrivially: otherwise it would be a component of the latter's irreducible genus-eight fixed curve. Its image $e\subset Y$ is a smooth rational curve with $\pi^*e=\alpha$, hence $e^2=-1$.
 
 Moreover $\pi^*\Pic(Y)=S_{\mathrm{dP}}$. Both have rank three and determinant eight: $\Pic(Y)$ is unimodular and the pullback doubles its pairing, while $S_{\mathrm{dP}}=U(2)\perp\ZZ\alpha$ is the actual invariant lattice of the labels. Equality follows by the index formula. Therefore $e^\perp\subset\Pic(Y)$ is $U$, and contracting $e$ gives the degree-eight del Pezzo surface with even Picard lattice, namely $Q=\PP^1\times\PP^1$, rather than the odd-lattice Hirzebruch surface $\mathbb F_1$.
 

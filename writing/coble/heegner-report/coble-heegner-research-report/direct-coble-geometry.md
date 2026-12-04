@@ -105,14 +105,361 @@ The double-cover algebra is locally free of rank two over the fixed smooth quoti
 The projective invariant linear system has dimension $12$.
 Imposing $a_{00}=0$ gives a hyperplane, and the connected centralizer of $\tau$ in $\Aut(Y)$ has dimension $2$.
 Thus the expected moduli dimension is $12-1-2=9$.
+This dimension is a necessary constraint; the essential image also depends on the exact period loci and automorphism data.
 
 The finite symmetry group permutes the four fixed points.
 
-::: {.problem #prob:projective-coverage title="Which degree-two Coble data admit the direct invariant $(4,4)$ presentation?"}
+::: {.lemma #lem:direct-presented-quotient title="The presented cover stack and its deck rigidification"}
 
-Research: [research#665](https://github.com/dzackgarza/research/issues/665).
+Let $Y=\PP^1\times\PP^1$, $\tau(x,y)=(-x,-y)$, $G=C_{\Aut(Y)}(\tau)$ and $L=\OO_Y(2,2)=\omega_Y^{-1}$, with its canonical linearization. For each $\tau$-fixed point $p$, take the open subset of the hyperplane of invariant $(4,4)$ sections vanishing at $p$ whose members have an ordinary node at $p$ and are smooth elsewhere. Let $U$ be the disjoint union of these four projective loci and $V^\circ$ its affine cone. Set
+$$
+\widetilde G=G\times\GG_m,\qquad (g,t)\cdot f=t^2(g\cdot f).
+$$
+Then:
 
-Given a generic degree-two Coble pair, how can one reconstruct the quadric, its involution $\tau$, and the branch curve from the pair? Do the resulting presentations, with isomorphisms in the full centralizer of $\tau$, give an equivalence from the quotient of the open nodal invariant $(4,4)$ locus to the direct moduli stack? The direct one-node construction misses every root divisor of $T_\Co$ (@thm:direct-period-misses-root-walls). Which points of the classical polarized period image $D_{\mathrm{cl}}/H$ of @lem:d2-degree-two-base admit this presentation?
+1. The substitution of $t$ times the lift of $g$ for the cover coordinate carries $z^2=f$ to $z^2=t^2(g\cdot f)$. The projection $\widetilde G\to G$ has kernel $\{1\}\times\GG_m$, while the isogeny $(g,t)\mapsto(g,t^2)$ to $G\times\GG_m$ has kernel $\langle(1,-1)\rangle\cong\mu_2$. This kernel acts on the double cover by its deck involution.
+2. Over a complex scheme $T$, an isomorphism between the presented covers of $f,f'\in V^\circ(T)$ that covers $g\in G(T)$ and intertwines their deck involutions is given by a unique pair $(g,t)$ satisfying $f'=t^2(g\cdot f)$. Thus its arrow sheaf is
+$$
+\{(g,t)\in\widetilde G_T:f'=t^2(g\cdot f)\}.
+$$
+The vertical arrows satisfy $f'=t^2f$; at one fixed equation they are the deck group. Both $g$ and $t$ vary over the base.
+3. The groupoid of sections $f\in V^\circ(T)$, their cover algebras $\OO_{Y_T}\oplus L_T^{-1}$ with multiplication given by $f$, and these covering arrows has fppf stackification $[V^\circ/\widetilde G]$.
+4. The induced morphism
+$$
+[V^\circ/\widetilde G]\longrightarrow[V^\circ/(G\times\GG_m)]=[U/G]
+$$
+is a $\mu_2$-gerbe. Consequently $[U/G]$ is the deck rigidification of the presented cover stack.
+5. In coordinates with the node at $(0,0)$, write $f=\sum a_{ij}x^iy^j$. On the nonempty open subset where $a_{20}a_{11}a_{02}a_{40}a_{04}\ne0$ and $a_{40}a_{02}^2/(a_{04}a_{20}^2)\notin\{1,-1\}$, the projective stabilizer in $G$ is $\langle\tau\rangle$. The inertia groups of $[U/G]$ and $[V^\circ/\widetilde G]$ there are respectively $\mu_2$ and $(\ZZ/2)^2$.
+:::
+
+::: {.proof}
+The cover algebra has even summand $\OO_{Y_T}$ and odd summand $L_T^{-1}$. An isomorphism over $g$ restricts to $g^*$ on the even summand. The canonical linearization identifies the two odd lines, so its odd component differs from that lift by a unit on $Y\times T$. Since the projection $Y\times T\to T$ has structure-sheaf direct image $\OO_T$ universally, that unit belongs to $\Gamma(T,\OO_T^\times)$. Compatibility with multiplication gives precisely the relation in (2), in the action convention of (1). The action groupoid and its stackification give (3). The kernel of the isogeny acts trivially on $V^\circ$, while $V^\circ\to U$ is the scalar $\GG_m$-torsor; this proves (4), with the root-gerbe description of @prop:coble-cover-root-gerbe.
+
+For (5), an element of $C_{\operatorname{PGL}_2}([-1])$ has the form $z\mapsto sz$ or $z\mapsto s/z$. A stabilizer of $[f]$ fixes its unique node. Hence, after placing the node at $(0,0)$, neither component can be an inversion. Without exchanging the factors, comparison of the coefficients at $(2,0),(1,1),(0,2),(4,0),(0,4)$ gives
+$$
+s^2=st=t^2=s^4=t^4=\lambda,
+$$
+where $\lambda$ is the projective scalar. Therefore $s=t=\pm1$ and $\lambda=1$. With the factors exchanged, write the map as $(x,y)\mapsto(ay,bx)$. The same comparisons give $\lambda=ab$, $\lambda^2=a^2b^2=a^4b^4$, hence $\lambda^2=1$, and elimination gives
+$$
+\frac{a_{40}a_{02}^2}{a_{04}a_{20}^2}=\lambda.
+$$
+The stated inequality excludes this case. Its conditions define a nonempty open subset of the irreducible one-node hyperplane locus, so the stabilizers have the stated generic values.
+
+The dependence on the base is visible over $T=\Spec\bC[u,u^{-1}]$. The automorphism $(x,y)\mapsto(ux,y)$ belongs to $G(T)$. For a fixed equation $f$ in the open set of (5), the covers $z^2=f$ and $z^2=uf$ become isomorphic after adjoining $\sqrt u$. An isomorphism over $T$ would give $uf=t^2(g\cdot f)$, forcing $g$ to take values in the constant stabilizer $\langle\tau\rangle$. Since $T$ is connected and $\tau\cdot f=f$, this gives $t^2=u$, impossible in $\bC[u,u^{-1}]^\times$. Thus their Isom sheaf is locally nonempty but has no section over $T$.
+:::
+
+::: {.lemma #lem:ten-a1-negative-four-mirrors title="At most $45$ square-$(-4)$ discriminant classes occur among the mirrors of the classical arrangement"}
+
+In the notation of @lem:d2-arrangement-classes let $\mathcal C_{10A_1}\subset A_{T_\Co}$ be the set of classes $[v/2]$ of those primitive $v\in T_\Co$ of square $-4$ for which $v^\perp\cap D^+$ is one of the mirrors of the nodal-sextic arrangement $\mathcal H_{10A_1}$. Then
+$$
+\abs{\mathcal C_{10A_1}}\le 45=\binom{10}{2}.
+$$
+:::
+
+::: {.proof}
+
+A square-$(-4)$ mirror of $\mathcal H_{10A_1}$ is cut by a projected root $\gamma$ of square $-4$ (@lem:d2-arrangement-classes), and $\gamma^2=-8+2\sum_in_i^2$ with $\lambda=\sum_in_i\ell_i$. So $\sum_in_i^2=2$, which forces $n_i\in\{\pm1\}$ at exactly two distinct indices and $n_k=0$ elsewhere.
+
+The gluing identifies $[\lambda/2]\in A_M$ with $[\gamma/2]\in A_Q$ under the fixed anti-isometry, so it is enough to count the classes $[\lambda/2]$. Now $M=\langle H\rangle\perp L$ with $H^2=2$ and $L=A_1^{\oplus10}$ spanned by the $\ell_i$ of square $-2$, so $[H/2],[\ell_1/2],\dots,[\ell_{10}/2]$ is an $\mathbb F_2$-basis of $A_M\cong(\ZZ/2)^{11}$. In this group $[-x]=[x]$, so
+$$
+[\lambda/2]=[\ell_i/2]+[\ell_j/2]
+$$
+for the two indices at which $n_i\ne0$, independently of their signs. Distinct two-element subsets give sums of distinct basis vectors, so there are exactly $\binom{10}{2}=45$ such classes.
+
+Finally a square-$(-4)$ hyperplane of the arrangement is cut by a primitive vector: if the projected root is $\gamma=mv$ with $v$ primitive, then $v^2\in2\ZZ$ and $m^2v^2=-4$ force $m=1$ and $v^2=-4$, and $[v/2]=[\gamma/2]$ is one of the $45$ classes. The bound concerns discriminant classes. A class can be represented by nonproportional primitive vectors of square $-4$, which cut different hyperplanes. For example in $T_\Co=I_{2,9}(2)$ the vectors $v=e_3+e_4$ and $v'=e_3-e_4$ are primitive of square $-4$ with $[v/2]=[v'/2]$, since $v-v'=2e_4$, and they are not proportional.
+:::
+
+::: {.theorem #thm:direct-projective-essential-image title="The geometric essential image of the one-node presentation"}
+
+Work over $\bC$. Let $O\subset D^+$ be the marked one-node period image of @thm:B24 and put
+$$
+H=\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T_\Co)=\Gamma_{\mathrm{lab}}.
+$$
+Let $F$ forget the auxiliary involution and contraction from the groupoid of resolved one-node invariant $(4,4)$ tuples, retaining the degree-two Coble cover $(q:X\to S,\iota,h_S)$ in $\mathcal K_2^{\mathrm{an}}$. Then:
+
+1. $F$ is faithful and its essential image consists exactly of the complex objects with period in $O$. In the period quotient of @thm:coble-degree-two-torelli its image is $O/H$, a proper subset of $(D^+\setminus Z_T)/H$ by @thm:one-node-44-wider-coverage-fails.
+2. $F$ is injective on isomorphism classes: two one-node tuples whose periods belong to the same $H$-orbit are isomorphic.
+3. The map $\Aut(b)\to\Aut(F(b))$ is an isomorphism. Both groups contain $\{1,\iota,j,\iota j\}\cong(\ZZ/2)^2$; the uniqueness of the one-node enhancement and the automorphism comparison are @prop:second-involution-fibre.
+4. The image in $\mathcal C_2^{\mathrm{an}}$ consists exactly of the complex polarized Coble surfaces whose K3 cover has period in $O$.
+:::
+
+::: {.proof}
+Theorem @thm:B24 identifies the marked periods of one-node tuples with $O$, and @lem:b25-O-connected gives its $H$-invariance. Forgetting $j,c$ changes neither the K3 period nor its anti-invariant lattice. Conversely, for an object $Y$ of period $x\in O$, choose a one-node tuple $b$ of that period by @thm:B24. The period bijection of @thm:coble-degree-two-torelli, applied on the wider smooth polarized locus of @lem:d2-degree-two-base(2), identifies $Y$ with $F(b)$. An arrow of tuples is determined by its underlying cover isomorphism, which proves faithfulness.
+
+If two tuples have periods $x$ and $hx$, choose an ambient four-label isometry restricting to $h^{-1}$ on $T_\Co$. Re-mark the second tuple by this isometry. Its marked period becomes $x$, and its labels remain $(I_\Co,I_{\mathrm{dP}},H,\alpha)$. The marked-period injectivity in @thm:B25 and @lem:chamber-from-marked-period gives the tuple isomorphism; its ample class is $A=2H-\alpha$.
+
+The automorphism assertion follows from @prop:second-involution-fibre, and the four indicated automorphisms are @thm:sign-is-isotropy. Finally every Coble surface in $\mathcal C$ is rational by @def:coble-surface-family, so its Picard group is torsion-free. The square root of its intrinsic branch line is unique up to isomorphism, and so is the double cover (@prop:coble-cover-root-gerbe). All cover objects above a fixed polarized surface therefore have the same K3 period, proving (4).
+:::
+
+::: {.proposition #prop:second-involution-fibre title="Uniqueness of the one-node auxiliary involution and contraction"}
+
+Let $Y=(X\xrightarrow q S,\iota,h_S)$ be a complex object of $\mathcal K_2^{\mathrm{an}}$ with period in $O$. Let $T(Y)$ be the set of pairs $(j,c)$ making $Y$ a one-node invariant $(4,4)$ tuple, with contraction targets identified by their unique compatible isomorphisms. Write $h=q^*h_S$ and $\alpha=[\Fix(\iota)]$. Then:
+
+1. Every $\sigma=(\sigma_S,\sigma_X)\in\Aut(Y)$ induces a unique automorphism $\sigma^\sharp$ of the contraction target with $c\sigma_X=\sigma^\sharp c$. The formula
+$$
+\sigma\cdot(j,c)=(\sigma_Xj\sigma_X^{-1},\ \sigma^\sharp c\sigma_X^{-1})
+$$
+defines an action on $T(Y)$.
+2. $T(Y)$ is nonempty and is a single orbit under this action.
+3. Every automorphism of $Y$ preserves $j$ and the contraction. Thus $\Aut(b)\to\Aut(Y)$ is an isomorphism for the corresponding one-node tuple $b$, and
+$$
+\abs{T(Y)}=[\Aut(Y):\im(\Aut(b)\to\Aut(Y))]=1.
+$$
+4. For the one-node invariant $(4,4)$ enhancements defining $T(Y)$, the cover involution and the labels $h,\alpha$ determine the auxiliary involution cohomologically.
+:::
+
+::: {.proof}
+For (1), choose a line bundle $\mathfrak a$ representing the ample class on $X^\sharp$ with $L=c^*\mathfrak a$ representing $h$. The contraction is proper and birational onto a normal surface with one ordinary double point, so $c_*\OO_X=\OO_{X^\sharp}$. The projection formula gives
+$$
+H^0(X,L^m)=H^0(X^\sharp,\mathfrak a^m),\qquad
+X^\sharp=\Proj_{\bC}\bigoplus_{m\ge0}H^0(X,L^m).
+$$
+An isomorphism $\sigma_X^*L\simeq L$ induces a graded automorphism of this section ring and hence $\sigma^\sharp$. Changing that isomorphism by a scalar rescales degree $m$ by its $m$-th power and acts trivially on $\Proj$. The construction is therefore independent of that choice, commutes with composition and satisfies $c\sigma_X=\sigma^\sharp c$. Conjugation transports both involutions, their fixed divisors and the ample pullback relation, giving the action. Nonemptiness and transitivity in (2) follow from the geometric essential image and the injectivity on isomorphism classes in @thm:direct-projective-essential-image(1)--(2).
+
+Use the integral model of @thm:reflected-pair-integral-gluing. Its invariant lattice and labels are
+$$
+S_\Co=U(2)\perp E_8(2)\perp\ZZ\alpha,\qquad
+H=e+f,\quad (e,f)=2,\quad\alpha^2=-2,
+$$
+and the $+1$-eigenspace of the actual reflected $I_{\mathrm{dP}}$ is $\QQ e+\QQ f+\QQ\alpha$. Let $g\in\Orth(L_{K3})$ commute with $I_\Co$ and fix $H,\alpha$. It preserves $S_\Co$ and $\alpha^\perp\cap S_\Co=U(2)\perp E_8(2)$. An isotropic vector $v=xe+yf+r$ of this latter lattice satisfying $(v,H)=2$ obeys
+$$
+x+y=1,\qquad 4xy+r^2=0.
+$$
+Here $xy=x(1-x)\le0$ for $x\in\ZZ$, and $r^2\le0$ with equality only at $r=0$. Hence $r=0$ and $\{x,y\}=\{0,1\}$. The vectors $e,f$ are consequently determined as an unordered pair by $H$ in $\alpha^\perp\cap S_\Co$. Thus $g$ preserves the $+1$-eigenspace of $I_{\mathrm{dP}}$ and its orthogonal complement, and commutes with that involution.
+
+The action of $\sigma\in\Aut(Y)$ on $H^2(X,\ZZ)$ has precisely these properties: it preserves the cover involution, $h$, and the intrinsic ramification class $\alpha$. Therefore $\sigma_Xj\sigma_X^{-1}$ and $j$ have the same cohomological action. K3 automorphisms act faithfully on $H^2$ [@Huy16, Chapter 15, Proposition 2.1], so $\sigma_Xj\sigma_X^{-1}=j$. Part (1) supplies the compatible automorphism of the contraction. The stabilizer of $(j,c)$ is therefore all of $\Aut(Y)$, which proves (3) and (4).
+:::
+
+::: {.corollary #cor:direct-classical-coverage-fails title="The classical periods omitted by the one-node presentation"}
+
+Keep $O,H,F$ of @thm:direct-projective-essential-image. Let $D_{\mathrm{cl}}\subset D^+$ be the classical period locus and write $A_{\mathrm{sext}}=D^+\setminus\mathcal H_{10A_1}$ for the nodal-sextic locus of @lem:d2-degree-two-base. Then:
+
+1. The classical objects in the essential image have periods $(D_{\mathrm{cl}}\cap O)/H$, a nonempty open dense subset of $D_{\mathrm{cl}}/H$.
+2. Choose a primitive $v\in T_\Co$ with $v^2=-4$ and $[v/2]\in\mathcal B\setminus\mathcal C_{10A_1}$. Such a vector exists because $\abs{\mathcal B}=121>45\ge\abs{\mathcal C_{10A_1}}$, and every class in $\mathcal B$ has such a representative (@thm:B24). For $W_v=v^\perp\cap D^+$ one has $W_v\cap O=\varnothing$, while $W_v\cap A_{\mathrm{sext}}$ is open dense in $W_v$ and lies in $D_{\mathrm{cl}}$.
+3. The classical degree-two Coble objects with periods in $W_v\cap A_{\mathrm{sext}}$ admit no one-node invariant $(4,4)$ presentation.
+4. The obstruction is an integral root orthogonal to the intrinsic class $A=2h-\alpha$. In the gluing notation of @thm:B24, choose $a\in A^{\perp L_0}$ with $a^2_{L_0}=-2$ and $\gamma([a/2])=[v/2]$. Then
+$$
+r=\frac{a+v}{2}\in L_{K3},\qquad r^2=-2,\qquad (A,r)=0.
+$$
+At a period in $W_v$, $r$ is algebraic. One of $r,-r$ is effective, whereas $A$ is ample on every one-node model.
+5. A projective construction covering these omitted objects must supply the auxiliary involution, its quotient and branch divisor, the polarization and the contraction, together with their family and Isom comparisons. The multiple-corner invariant $(4,4)$ models in @qst:fixed-incidence-branch-singularities and @qst:quadric-sextic-exceptional-curves are candidates for this problem (research#675); coverage of $W_v\cap A_{\mathrm{sext}}$ and its fibres remain part of research#665.
+:::
+
+::: {.proof}
+The geometric essential image and the period bijection of @thm:coble-degree-two-torelli give (1). Both $O$ and $D_{\mathrm{cl}}$ are dense open in $D^+$, the latter containing $A_{\mathrm{sext}}$, so their intersection is nonempty and dense.
+
+For (2), $O$ excludes every mirror with half-class in $\mathcal B$. A mirror $W_v$ contained in the locally finite arrangement $\mathcal H_{10A_1}$ would coincide with one of its mirrors: a locally finite union of proper hyperplane sections cannot cover an open subset of $W_v$. Equality would put $[v/2]$ in $\mathcal C_{10A_1}$, contrary to its choice. The arrangement therefore cuts a locally finite union of proper analytic subsets in $W_v$, whose complement $W_v\cap A_{\mathrm{sext}}$ is open dense. The cardinality bound is @lem:ten-a1-negative-four-mirrors.
+
+For (3), the period bijection supplies a classical object at each such period. An isomorphism to the underlying object of a one-node tuple would place its period in the $H$-invariant set $O$, contradicting (2).
+
+For (4), $S=L_0(2)$, so $a^2_S=-4$. The defining anti-isometry $\gamma:A_S\to A_T$ identifies $[a/2]$ with $[v/2]$; the primitive unimodular gluing therefore makes $r=(a+v)/2$ integral. Orthogonality of $S$ and $T$ gives $r^2=(-4-4)/4=-2$ and $(A,r)=0$. Since $a\in S$ is of type $(1,1)$ and $v$ is of type $(1,1)$ at a period in $W_v$, so is $r$. K3 Riemann--Roch and Serre duality give $h^0(r)+h^0(-r)\ge\chi(\OO(r))=1$ [@Huy16, Chapter 2, Section 1]. Thus one sign is an effective nonzero divisor, contradicting ampleness of $A=\widehat\pi^*(-K_{\widehat Y})$ on a one-node model (@prop:one-node-period-image). Both $h$ and $\alpha$ belong to the underlying object, so this obstruction survives re-marking.
+:::
+
+::: {.theorem #thm:presented-universal-family title="The universal one-node family and its relative divisors"}
+
+Keep $Y,\tau,L,G$ of @lem:direct-presented-quotient and write $V^\circ=\coprod_{i=1}^4V_i^\circ$, where the equation has its unique node at the fixed point $p_i$ on the $i$-th piece. Then:
+
+1. The evaluation section $f^{\mathrm{univ}}(y,s)=s(y)$ of $L^2$ on $W=Y\times V^\circ$ is $\tau$-invariant. Its zero scheme $\mathcal B$ is a flat relative effective Cartier divisor, with an ordinary node at $p_i$ and smooth elsewhere on every fibre over $V_i^\circ$.
+2. The node locus
+$$
+\Sigma=\coprod_i(\{p_i\}\times V_i^\circ)
+$$
+is a smooth section of $W\to V^\circ$, of codimension two. Blow it up:
+$$
+\sigma:\widetilde W=\Bl_\Sigma W\longrightarrow W,
+$$
+with exceptional divisor $\mathcal E$. The strict transform $\widetilde{\mathcal B}=\sigma^*\mathcal B-2\mathcal E$ is a smooth proper relative curve of genus $8$. Put $L'=\sigma^*L(-\mathcal E)$. The double cover
+$$
+\pi:\widehat{\mathcal X}=\Spec_{\widetilde W}(\OO\oplus(L')^{-1})\longrightarrow\widetilde W
+$$
+branched on $\widetilde{\mathcal B}$ is a smooth proper K3 family. For $g=\sigma\pi$ its Stein factorization is
+$$
+\widehat{\mathcal X}\xrightarrow{c}\mathcal X\xrightarrow{q}W,
+\qquad \mathcal X=\Spec_W(\OO\oplus L^{-1}),
+$$
+with multiplication given by $f^{\mathrm{univ}}$. The contraction $c$ has $c_*\OO_{\widehat{\mathcal X}}=\OO_{\mathcal X}$ and contracts exactly $E=\pi^{-1}(\mathcal E)$. This is a smooth conic bundle over $V^\circ$, with $E_s^2=-2$. Set $h=g^*[\OO_Y(1,1)]$ and $h_{\mathcal X}=q^*[\OO_Y(1,1)]$.
+3. The family $\mathcal X\to V^\circ$ is flat and projective, with one $A_1$ point in each fibre. The deck involution $j=\iota_{\mathrm{dP}}$ and the lift $\iota=\iota_\Co$ commute and act by $-1$ on the relative holomorphic two-form. Their fixed divisors on $\widehat{\mathcal X}$ are respectively $R$ and $E$, where
+$$
+\pi^{-1}(\widetilde{\mathcal B})=2R,
+\qquad R\xrightarrow{\sim}\widetilde{\mathcal B},
+\qquad R^2=14,\quad R\cdot E=2.
+$$
+4. With $\alpha=[E]$, one has $h^2=4$, $\alpha^2=-2$, $h\cdot\alpha=0$, and
+$$
+A=2h-\alpha=[R]=\pi^*[-K_{\widetilde Y}]
+$$
+is relatively ample. The relation $qc=g$ gives $h=c^*h_{\mathcal X}$, and $h_{\mathcal X}$ is relatively ample. The degree-two class on the Coble quotient is supplied by @prop:relative-class-descends.
+5. For every base change $T\to V^\circ$,
+$$
+g_{T*}\OO_{\widehat{\mathcal X}_T}=\OO_{Y\times T}\oplus L_T^{-1}
+$$
+as algebras, and the pulled-back $c_T$ is the Stein contraction. The covers, contractions, relative Cartier divisors and classes in (1)--(4) commute with this base change. In particular $R_T$ is the pulled-back ramification divisor and $\pi_T^{-1}(\widetilde{\mathcal B}_T)=2R_T$.
+6. The construction is $\widetilde G$-equivariant. An element $(g,t)$ carries the equation $f$ to $t^2(g\cdot f)$, acts on the cover algebra through the canonical lift and the scalar $t$, and permutes the four pieces according to $g(p_i)$. A single piece carries the action of its point stabilizer.
+7. The Coble quotient over each $V_i^\circ$ is a projective Coble family, its cover is finite locally free of degree two, and it carries a relative class $h_S$ with $q_\Co^*h_S=h$, $h_S^2=2$ and $h_S\cdot K_S=0$. These assertions are @prop:presented-quotient-family, @prop:quotient-family-projectivity, @prop:relative-class-descends and @prop:af-cohomology, and remain true after pullback.
+:::
+
+::: {.proof}
+Each fibre section $f_s$ is nonzero on the integral surface $Y$. Its zero scheme is therefore Cartier, and the fibrewise Cartier criterion on the flat family $W\to V^\circ$ gives (1). The node condition makes its quadratic term in the two coordinates normal to $\Sigma$ nondegenerate. Thus its order along $\Sigma$ is exactly two. On $V_i^\circ$, the blow-up is $(\Bl_{p_i}Y)\times V_i^\circ$; it separates the two branches of the node. The strict transform is smooth over the base and has genus $(4-1)(4-1)-1=8$.
+
+The section $\sigma^*f^{\mathrm{univ}}$ divided by the square of the exceptional equation defines the double cover with root line $L'=\sigma^*L(-\mathcal E)$. In particular its odd eigensheaf is explicitly
+$$
+\mathcal N'=(L')^{-1}=\sigma^*L^{-1}(\mathcal E).
+$$
+The relative canonical formula for the blow-up gives $L'=\omega_{\widetilde W/V^\circ}^{-1}$. The double-cover canonical formula then gives $\omega_{\widehat{\mathcal X}/V^\circ}\simeq\OO$. On a fibre, $\pi_*\OO=\OO\oplus\omega_{\widetilde Y}$, so rationality of $\widetilde Y$ and Serre duality give $H^1(\widehat X_s,\OO)=0$. The cover is smooth because its branch divisor is smooth, hence its fibres are K3 surfaces.
+
+On the $i$-th piece, write $\beta:\Bl_{p_i}Y\to Y$. Proper birationality and normality give $\beta_*\OO=\OO_Y$. For any complex scheme $T$, the projection $Y\times T\to Y$ is flat, so flat base change [@stacks-02KH] gives $\sigma_{T*}\OO=\OO_{Y\times T}$. The exceptional sequence
+$$
+0\longrightarrow\OO\longrightarrow\OO(\mathcal E_T)
+\longrightarrow\OO_{\mathcal E_T}(\mathcal E_T)\longrightarrow0
+$$
+has last term $\OO_{\PP^1_T}(-1)$ on each piece. Its direct image and first higher direct image vanish. Hence $\sigma_{T*}\OO(\mathcal E_T)=\OO_{Y\times T}$. The projection formula and the explicit $\mathcal N'$ give
+$$
+g_{T*}\OO
+ =\sigma_{T*}(\OO\oplus\sigma_T^*L_T^{-1}(\mathcal E_T))
+ =\OO_{Y\times T}\oplus L_T^{-1}.
+$$
+The multiplication is $f_T^{\mathrm{univ}}$, by construction of $L'$ and the divided branch section. Equivalently it agrees off the node section, and restriction there is injective: in its local product coordinates the node ideal is $(x,y)$ and $x$ remains a nonzerodivisor after every complex base change. This proves the algebra identity even for nonreduced $T$, and its relative spectrum gives the claimed Stein factorization. On the complement of $E$ it is an isomorphism. Each $E_s$ is the double cover of the exceptional $\PP^1$ branched at its two distinct intersections with $\widetilde{\mathcal B}_s$; hence $E\to V^\circ$ is a smooth conic bundle and $E_s^2=2(-1)=-2$.
+
+The singular double cover is finite locally free of degree two over $W$, hence flat and projective over $V^\circ$. The ordinary node of its branch gives an $A_1$ singularity. Locally at that node, the two lifts are
+$$
+j(x,y,z)=(x,y,-z),\qquad
+\iota(x,y,z)=(-x,-y,-z).
+$$
+They commute and negate $dx\wedge dy/z$. In the resolution chart $y=xv$, $z=xw$, the second lift is $(x,v,w)\mapsto(-x,v,w)$. Its fixed scheme is therefore $E=\{x=0\}$, with normal eigenvalue $-1$, after arbitrary base change. At the other three fixed corners the branch value is nonzero, and $z\mapsto-z$ has no fixed point. The fixed scheme of $j$ is the ramification divisor $R$, with $\pi^{-1}(\widetilde{\mathcal B})=2R$.
+
+Intersection numbers under the finite double cover give
+$$
+h^2=4,\quad \alpha^2=-2,\quad h\cdot\alpha=0,
+\qquad [R]=2h-\alpha,\quad R^2=14,\quad R\cdot E=2.
+$$
+Since $\widetilde Y=\Bl_p(\PP^1\times\PP^1)$ is del Pezzo of degree seven, $-K_{\widetilde Y}$ is ample and its finite pullback is $A$. The identities defining $h,h_{\mathcal X}$ give the remaining assertions of (4).
+
+Finally, $g\in G$ permutes the node sections and acts on their blow-up; its canonical lift to $L$ and multiplication of the cover coordinate by $t$ carry the cover equation to $t^2(g\cdot f)$. On the odd eigensheaf the corresponding pullback is $s\mapsto t^{-1}(g^{-1})^*s$. These maps respect multiplication and compose according to the group law, proving (6).
+:::
+
+::: {.theorem #thm:presented-family-representability title="The presented quotient stack and its total families"}
+
+Let $\mathcal P=[V^\circ/\widetilde G]$ and let $\mathfrak F_{\mathrm{cov}}$ be the fppf stackification of the presented families with their covering arrows $(g,t)$ of @lem:direct-presented-quotient. The family construction defines $\Phi:\mathcal P\to\mathfrak F_{\mathrm{cov}}$. Let $\mathfrak X$ and $\widehat{\mathfrak X}$ be its descended singular and resolved total families. Then:
+
+1. The morphism $q:V^\circ\to\mathcal P$ is a smooth surjective atlas with
+$$
+V^\circ\times_{\mathcal P}V^\circ\simeq\widetilde G\times V^\circ.
+$$
+The $\widetilde G$-equivariant families of @thm:presented-universal-family descend along this groupoid.
+2. For $f,f'\in V^\circ(T)$,
+$$
+\underline{\mathrm{Isom}}_{\mathcal P}(f,f')(T')
+ =\{(g,t)\in\widetilde G(T'):f'_{T'}=t^2(g\cdot f_{T'})\}
+$$
+for every $T'\to T$. In particular $\underline{\mathrm{Aut}}_{\mathcal P}(f)=\mathrm{Stab}_{\widetilde G}(f)$.
+3. The covering arrows act faithfully on the complete presented tuple over every complex base.
+4. $\Phi$ is an equivalence $\mathcal P\simeq\mathfrak F_{\mathrm{cov}}$, and this stack is algebraic.
+5. For every $T\to\mathfrak F_{\mathrm{cov}}$, its base change $T\times_{\mathfrak F_{\mathrm{cov}}}\mathcal P\to T$ is an equivalence. Thus $\Phi$ is representable by algebraic spaces.
+6. The relative inertia of $\Phi$ is trivial. In contrast, the automorphisms of $(f,f,\id)$ in $\mathcal P\times_{\mathfrak F_{\mathrm{cov}}}\mathcal P$ are the diagonal copy of $\mathrm{Stab}_{\widetilde G}(f)$, generically $(\ZZ/2)^2$.
+7. The morphisms $\mathfrak X\to\mathcal P$ and $\widehat{\mathfrak X}\to\mathcal P$ are representable by algebraic spaces. They carry the descended relatively ample linearized lines $q^*L$ and $\OO(R)$, respectively.
+8. The comparison with all tuple isomorphisms on presented objects is @thm:presented-tuple-automorphism-sheaf. The general tuple target is $\mathfrak F_{\mathrm{all}}$ of @thm:all-isomorphism-target; the relative presentation and excluded-period questions are @prob:B21 and @rmk:direct-coverage-scope.
+:::
+
+::: {.proof}
+The quotient groupoid is $(V^\circ,\widetilde G\times V^\circ)$ with source the projection and target the action. Its arrow sheaves are those of (2). The group $\widetilde G$ is smooth over $\bC$, so the source and target are smooth: the target is the projection composed with $(g,x)\mapsto(g,gx)$. The quotient-stack theorem [@stacks-06FI] gives (1) and (4), and equivariant descent gives the total families. The definition of $\mathfrak F_{\mathrm{cov}}$ uses this same action groupoid, so $\Phi$ is the asserted equivalence and (5) follows by base change.
+
+For (3), suppose a stabilizing pair $(g,t)$ acts trivially on a presented tuple over $T$. Its singular cover $\mathcal X_T\to Y\times T$ is finite locally free of rank two and hence faithfully flat. Compatibility with this map forces $g=1$. On its odd invertible summand the action is multiplication by $t^{-1}$, so $t=1$. This argument is stable under every base change. In the fibre over a specified object of $\mathfrak F_{\mathrm{cov}}$, automorphisms are the kernel just computed. In the self-fibre-product, an automorphism is a pair $(u_1,u_2)$ with $\Phi(u_1)=\Phi(u_2)$, hence $u_1=u_2$; this proves (6).
+
+For a $\widetilde G$-equivariant scheme family $\mathcal Z\to V^\circ$, the quotient $[\mathcal Z/\widetilde G]$ is algebraic by the same groupoid theorem, and its pullback to the atlas is $\mathcal Z$. Representability by algebraic spaces descends along the flat surjective atlas [@stacks-04ZP], giving (7). The lines $q^*L$ and $\OO(R)$ have their linearizations from @thm:presented-universal-family(6), and are relatively ample by its construction; their equivariant descent gives the stated lines.
+:::
+
+::: {.theorem #thm:presented-tuple-automorphism-sheaf title="Isomorphisms and automorphisms of the presented tuples"}
+
+For $f\in V^\circ(T)$ let $B_f$ consist of the branch divisor, singular double cover, resolution, contraction, involutions $\iota,j$, divisors $R,E$ and classes $h,\alpha,A$ of @thm:presented-universal-family, together with the Coble quotient $q_\Co:\widehat{\mathcal X}_f\to S_f$. An isomorphism $B_f\to B_{f'}$ is an isomorphism of these families compatible with the contraction and Coble quotient, intertwining $\iota,j$ and carrying the indicated divisors and classes to their counterparts. It induces an isomorphism of the del Pezzo quotient and hence of its contracted $Y$; these base isomorphisms are part of the commutative diagrams. Let $\mathfrak F_{\mathrm{pres}}$ be this groupoid with all its isomorphisms. Then:
+
+1. The natural comparison
+$$
+\underline{\mathrm{Isom}}_{\mathcal P}(f,f')
+ \longrightarrow
+\underline{\mathrm{Isom}}_{\mathfrak F_{\mathrm{pres}}}(B_f,B_{f'})
+$$
+is an isomorphism of fppf sheaves over $T$.
+2. Consequently $\underline{\mathrm{Aut}}_{\mathfrak F_{\mathrm{pres}}}(B_f)=\mathrm{Stab}_{\widetilde G}(f)$. At the geometric points of @lem:direct-presented-quotient(5) this is the Klein four group, with
+$$
+(1,-1)\longmapsto j,\qquad
+(\tau,-1)\longmapsto\iota,\qquad
+(\tau,1)\longmapsto j\iota.
+$$
+3. The class $h_S$ of @prop:relative-class-descends makes the presented data a resolved-cover tuple $b$ over its polarized Coble cover $Y$. Its automorphism sheaf equals that of $B_f$: preserving $h$ preserves $h_S$, and the quotient and contraction maps recover the presented arrows. At complex points,
+$$
+\Aut(Y)=\Aut(b)=\mathrm{Stab}_{\widetilde G}(f),\qquad \abs{T(Y)}=1.
+$$
+4. Comparing the entire target $\mathfrak F_{\mathrm{all}}$ with the presented locus, constructing its atlas, and finding projective models for the excluded periods are the problems of @prob:B21 and @rmk:direct-coverage-scope.
+:::
+
+::: {.proof}
+Let an isomorphism have components $\sigma_X$ on the resolution, $\sigma^\sharp$ on the singular cover and $\sigma_S$ on the Coble quotient. Since $\sigma^\sharp$ intertwines $j$, it descends to an automorphism $g$ of $Y\times T$. Intertwining $\iota$ gives $g\tau=\tau g$, so $g\in G(T)$. The even and odd summands of the singular cover algebra are intrinsic to $j$. The eigensheaf calculation in @lem:direct-presented-quotient(2) therefore supplies a unique $t\in\Gamma(T,\OO_T^\times)$ with $f'=t^2(g\cdot f)$, and $\sigma^\sharp$ is the corresponding covering arrow.
+
+The lifted canonical arrow and $\sigma_X$ agree off $E_T$, where the contraction is an isomorphism. The divisor $E_T$ is effective Cartier, being the finite flat pullback of $\mathcal E_T$. Its complement is schematically dense, also over nonreduced $T$; the target is separated. Thus the two resolved arrows agree. Their quotient arrows agree after the finite locally free surjection $q_\Co$ and hence agree on $S_f$. Conversely every $(g,t)$ induces such an isomorphism by @thm:presented-universal-family(6). The construction is compatible with all base changes, proving (1).
+
+Taking $f=f'$ proves (2). The canonical lift of $\tau$ to $L=\omega_Y^{-1}$ has local sign $+1$, while the Coble lift is $(x,y,z)\mapsto(-x,-y,-z)$, giving the three displayed identifications.
+
+For (3), the Coble quotient and its relative class satisfy the defining family conditions by @thm:presented-universal-family(7). Pullback on relative Picard classes is injective (@prop:coble-relative-picard-cohomology(1)). Indeed a class $a$ in its kernel satisfies $2a=0$ by the norm for the finite locally free double cover. On every geometric fibre $S_b$, rationality makes $\Pic(S_b)$ torsion-free, so $a_b=0$. The relative Picard space is unramified because its tangent spaces are $H^1(S_b,\OO_{S_b})=0$; the equalizer of $a$ with its zero section is therefore open and contains every geometric point, hence is the whole base. This also applies after base change. A compatible isomorphism preserving $h$ consequently preserves $h_S$. Conversely an isomorphism of the resolved-cover tuples intertwines $j$ and the intrinsic contraction, and therefore induces the same quotient automorphism $g$ used in the proof of (1); it preserves $R,E,h,\alpha,A$. This identifies the two automorphism sheaves. At a complex point @prop:second-involution-fibre identifies the tuple automorphisms with those of the underlying polarized cover and proves uniqueness.
+:::
+
+::: {.theorem #thm:all-isomorphism-target title="Descent and diagonal of the full tuple target"}
+
+Let $\mathfrak F_{\mathrm{all}}$ be the groupoid of @def:resolved-coble-cover-tuple over locally Noetherian complex schemes, with all tuple isomorphisms as arrows. Its objects retain the degree-two Coble cover $q:X\to S$, the involutions $\iota,j$, the projective contraction $c:X\to X^\sharp$ and the relative class $h_S$. Arrows intertwine $q,c,\iota,j$ and carry $h_S$ and the fixed divisors to their counterparts. Then:
+
+1. The contraction is determined by the smaller datum $(q,\iota,j,h_S)$. With $f:X\to B$, $h=q^*h_S$ and $L=q^*L_{h_S}$, where $L_{h_S}$ is the branch-normalized representative of @thm:coble-branch-normalized-picard, it is
+$$
+X^\sharp=\Proj_B\bigoplus_{m\ge0}f_*L^m.
+$$
+There is a relatively ample line $\mathfrak a$ on $X^\sharp$ with $L=c^*\mathfrak a$, and $c_*\OO_X=\OO_{X^\sharp}$ universally. Every isomorphism of the smaller data extends uniquely to the contraction.
+2. On presented objects, all tuple arrows are the covering arrows computed in @thm:presented-tuple-automorphism-sheaf. Thus the presented construction defines a fully faithful morphism to $\mathfrak F_{\mathrm{all}}$ on its presented locus.
+3. Complete tuples and their arrows have effective fppf descent. Consequently this groupoid is an fppf stack, agreeing with its stackification.
+4. Its Isom sheaves and its diagonal are representable by algebraic spaces.
+5. The general presentation problem is to determine which objects admit the prescribed presented form fppf locally, and to construct a smooth surjective atlas for $\mathfrak F_{\mathrm{all}}$. For the map from the presented quotient $\mathcal P$, this includes its essential image and smoothness (@prob:B21).
+6. On the complex one-node invariant $(4,4)$ locus, the map forgetting $j,c$ preserves the full automorphism groups and has a unique enhancement over each object of period in $O$ (@prop:second-involution-fibre).
+:::
+
+::: {.proof}
+For (1), the tuple conditions give $h=c^*A$ for a relatively ample class on the flat projective target, and the geometric fibres of $c$ are resolutions of a single $A_1$ point. On these fibres $Rc_*\OO=\OO$: the exceptional curve is the $(-2)$-curve of a rational double point. The proper derived base-change and derived Nakayama argument in step 4 of the proof of @thm:coble-relative-degree-two-contraction applies to these flat families and gives $Rc_*\OO=\OO$ universally. Fppf locally on $B$, represent $A$ by an ample line and absorb a base twist so that its pullback is the canonical $L=q^*L_{h_S}$. The projection formula makes $c_*L$ that line locally, hence an invertible sheaf $\mathfrak a$ globally; its evaluation pulls back to $L$. Its relative ampleness is fppf local. Therefore
+$$
+f_*L^m=(X^\sharp\to B)_*\mathfrak a^m
+$$
+for all $m$, and the full section ring of the relatively ample $\mathfrak a$ recovers $X^\sharp$. This proves the displayed construction and its uniqueness. The canonical representative commutes with base change and family isomorphisms, so the construction does too. The construction depends only on the tuple data over $B$.
+
+Part (2) is the Isom comparison of @thm:presented-tuple-automorphism-sheaf, including its identification of the descended relative class. For (3), let $B'\to B$ be an fppf cover and let $\xi'$ carry a comparison over $B'\times_B B'$ satisfying the cocycle over $B'\times_B B'\times_B B'$. The underlying algebraic spaces, morphisms, smoothness, properness and finite presentation descend [@stacks-0D1G]. The cover $q$ remains finite locally free of degree two, an fppf-local property of a morphism. Its geometric fibres retain the K3 and rational-surface conditions, the empty anti-canonical system, and the unique smooth connected anti-bicanonical branch curve. Thus the descended surface family lies in $\mathcal C^{\mathrm{fib}}(B)$.
+
+The relative condition defining $\mathcal C$ descends through @thm:coble-relative-branch-fitting-locus. Its ideal
+$$
+\mathcal I_f=\operatorname{Fitt}_2(R^1f_*\omega_{S/B}^{-2})
+$$
+commutes with base change, and $f_T\in\mathcal C(T)$ exactly when $\mathcal I_f\OO_T=0$. It vanishes after the faithfully flat cover, so it vanishes on $B$. Consequently $A_f=f_*\omega_{S/B}^{-2}$ is invertible and commutes with arbitrary base change, with the required smooth connected evaluation divisor. The class $h_S$ descends through the fppf Picard sheaf [@stacks-0D24], its numerical conditions hold on geometric fibres, and its canonical representative descends by @thm:coble-branch-normalized-picard. The involutions, their equations, commutation and two-form signs descend with the morphisms. Their fixed schemes commute with base change; invertibility of the fixed-divisor ideals and flatness descend [@stacks-04W8; @stacks-02L2]. Finally the contraction descends by (1), with its flatness, projectivity and specified geometric fibres. Arrows descend by full faithfulness of descent for morphisms and their defining equations.
+
+For (4), the ambient space
+$$
+I=\underline{\mathrm{Isom}}_B(X_1,X_2)
+ \times_B\underline{\mathrm{Isom}}_B(S_1,S_2)
+$$
+is an algebraic space locally of finite presentation and separated over $B$ [@stacks-0DPL; @stacks-0DPM; @stacks-0DPP]. The tuple Isom sheaf is cut out by
+$$
+q_2\sigma_X=\sigma_Sq_1,\qquad
+\sigma_X\iota_1=\iota_2\sigma_X,\qquad
+\sigma_Xj_1=j_2\sigma_X,\qquad
+\sigma_S^*h_{S,2}=h_{S,1}.
+$$
+The first three are closed equalities in relative morphism spaces with separated targets. For the last, the Coble family has $\OO_T\simeq f_{T*}\OO_{S_T}$ universally, by rationality of its geometric fibres and cohomology and base change. Its relative Picard functor is therefore an algebraic space [@stacks-0D2C]. Its geometrically integral fibres imply separatedness [@stacks-0DNJ], so its zero section is closed [@stacks-03KP]. The class condition is the inverse image of that zero section under $(\sigma_X,\sigma_S)\mapsto\sigma_S^*h_{S,2}-h_{S,1}$. The resulting closed subspace of $I$ is the tuple Isom space. Compatibility with the contraction follows from (1), and the fixed divisors are determined by the intertwined involutions. The diagonal has these Isom spaces as its base changes.
+:::
+
+::: {.remark #rmk:direct-coverage-scope title="The direct image and relative comparisons"}
+
+The presented cover stack is $[V^\circ/\widetilde G]$, with deck rigidification $[U/G]$ and generic inertia of orders four and two respectively. The period comparison uses the common group $H=\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T_\Co)=\Gamma_{\mathrm{lab}}$ and the inclusions
+$$
+(D_{\mathrm{cl}}\cap O)/H\subseteq O/H
+ \subseteq(D^+\setminus Z_T)/H\subseteq D^+/H.
+$$
+The direct image is $O/H$; @cor:direct-classical-coverage-fails supplies omitted classical objects. The full quotient $D^+/H$ normalizes the arithmetic Heegner divisor (@lem:d2-degree-two-base).
+
+The one-node enhancement is unique on complex objects by @prop:second-involution-fibre. Over a finite type complex base admitting a finite étale lattice-marking cover with periods in $O$, @prop:marked-tuple-algebraizes constructs its compatible algebraic family and descent. The corresponding descent and Isom equalizers are @thm:unmarked-essential-image-and-two-fibres. The broader relative problem retains all tuples of @def:resolved-coble-cover-tuple: determine its essential image and fibres over general bases, its automorphism sheaves outside the presented locus, and an atlas for $\mathfrak F_{\mathrm{all}}$ (@prob:B21).
+
+The comparison with all double covers carrying a $\tau$-lift also requires the covering line, the lift and their fppf transitions. For a double cover with branch $C$, the odd eigensheaf $\mathcal M$ has multiplication $\mathcal M^{\otimes2}\to\OO$ and $\mathcal M^{\otimes2}\simeq\OO(-C)$. The relative presentation problem identifies this data, including its base twists and descent, with the fixed $L^{-1}$ presentation on charts. The further forgetful maps to polarized surfaces and contracted pairs are @prob:cover-singular-equivalence. A projective construction covering the excluded square-$(-4)$ periods, with its divisors and relative comparisons, remains the problem of @cor:direct-classical-coverage-fails(5).
 :::
 
 ::: {.theorem #thm:one-node-44-wider-coverage-fails title="The one-node $(4,4)$ presentation does not cover the wider smooth locus"}
@@ -152,15 +499,15 @@ and let $\mathcal P_{\mathrm{dir}}\subset D^+$ be the periods of full integral m
   $$
   so one of $r,-r$ is effective. Its intersection with the ample class $A$ would be positive, contradicting $A\cdot r=0$.
 
-- **<1>3.** Realize the missing wider smooth objects. For any $(-2)$-root $\delta\in T_\Co$, equality $\delta^\perp\cap W_t=W_t$ would imply $\delta\in\bQ t\cap T_\Co=\bZ t$, impossible because $\delta^2=-2$ while $t^2=-4$. Thus every intersection $\delta^\perp\cap W_t$ is a proper closed analytic subset of $W_t$. Local finiteness and the Baire theorem make $W_t\setminus Z_T$ dense and open. @lem:d2-degree-two-base(2) realizes every $\Gamma$-orbit in it by an actual wider smooth polarized Coble cover with the prescribed integral ramification and numerical-polarization labels. Its proof applies Alexeev--Engel--Han Lemma 2.7(1) with both required inputs: avoidance of $Z_T$ and an invariant ample class.
+- **<1>3.** Realize the missing wider smooth objects. For any $(-2)$-root $\delta\in T_\Co$, equality $\delta^\perp\cap W_t=W_t$ would imply $\delta\in\bQ t\cap T_\Co=\bZ t$, impossible because $\delta^2=-2$ while $t^2=-4$. Thus every intersection $\delta^\perp\cap W_t$ is a proper closed analytic subset of $W_t$. Local finiteness and the Baire theorem make $W_t\setminus Z_T$ dense and open. @lem:d2-degree-two-base(2) realizes every $\Gamma$-orbit in it by an actual wider smooth polarized Coble cover with the prescribed integral ramification and numerical-polarization labels. The realization uses [@AEH24, Lemma 2.7(1)] with avoidance of $Z_T$ and an invariant ample class.
 
-  The common group is not a chamber-preserving subgroup. @prop:coble-cong-point-stabilizer(1) identifies $R_{\mathrm{gent}}$ with $\Gamma^{\mathrm{cong}}_{\Co,2}$; @thm:B25 then identifies $\Gamma$ with the restriction image of the ambient isometries preserving the four labels, so re-marking a direct tuple by such an isometry leaves its period in $\mathcal P_{\mathrm{dir}}$. This is precisely the $\Gamma$-invariance of $\mathcal P_{\mathrm{dir}}$, not an assertion that $W_t$ is $\Gamma$-invariant. If an object realized over $x\in W_t\setminus Z_T$ were isomorphic to $F(b)$, its period orbit would belong to $\mathcal P_{\mathrm{dir}}/\Gamma$. Choosing the representative of that same orbit over $x$ would then put $x$ in $\mathcal P_{\mathrm{dir}}\cap W_t$, contrary to <1>2. This proves (2), and (3) follows immediately.
+  The common group is the full four-label restriction image, with no memberwise chamber condition. @prop:coble-cong-point-stabilizer(1) identifies $R_{\mathrm{gent}}$ with $\Gamma^{\mathrm{cong}}_{\Co,2}$; @thm:B25 then identifies $\Gamma$ with the restriction image of the ambient isometries preserving the four labels, so re-marking a direct tuple by such an isometry leaves its period in $\mathcal P_{\mathrm{dir}}$. The period comparison uses this $\Gamma$-invariance of $\mathcal P_{\mathrm{dir}}$. If an object realized over $x\in W_t\setminus Z_T$ were isomorphic to $F(b)$, its period orbit would belong to $\mathcal P_{\mathrm{dir}}/\Gamma$. Choosing the representative of that same orbit over $x$ would then put $x$ in $\mathcal P_{\mathrm{dir}}\cap W_t$, contrary to <1>2. This proves (2), and (3) follows immediately.
 
 - **<1>4.** @prop:one-node-period-image(2) supplies a nonempty Zariski-open subset of the direct period component. Every direct period avoids $Z_T$ by the same effective-root argument used in @thm:coble-period-surjectivity. If an intrinsic smooth polarized object has period in that open subset, choose a direct tuple with the same period after the common-group identification. @thm:coble-degree-two-torelli applies to these two actual nef-degree-two covers and gives the stated isomorphism respecting the covers and numerical classes. This proves (4).
 :::
 
-::: {.remark #rmk:one-node-44-wider-coverage-scope title="Coverage of the classical locus"}
-Does $W_t$ meet $D_{\mathrm{cl}}$, and what are the essential fibres of the direct-presentation functor? These are the questions of @prob:projective-coverage.
+::: {.remark #rmk:one-node-44-wider-coverage-scope title="The two coverage obstructions"}
+The wall $W_t$ above supplies omitted objects in the wider smooth locus. The classical obstruction of @cor:direct-classical-coverage-fails uses a wall $W_v$ whose half-class avoids the nodal-sextic arrangement classes. The incidence of the particular $W_t$ with the classical locus, and projective models for the omitted objects, are the remaining coverage questions of @prob:projective-coverage.
 :::
 
 ## Computations {#sec-computational-record}

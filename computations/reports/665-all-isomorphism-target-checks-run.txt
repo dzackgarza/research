@@ -1,0 +1,30 @@
+research#665 -- verification record for thm:all-isomorphism-target
+
+Unit: research-665-all-isomorphism-target, native run d2111ac4.
+Base: 35698c587e517f9c85c7d4a37613ee226e7199b8 on main.
+Edited: direct-coble-geometry.md (new theorem with five substantive items and a scope item; item 4 of
+thm:presented-tuple-automorphism-sheaf; item 8 of thm:presented-family-representability; the
+automorphism bullet of rmk:direct-coverage-scope), open-questions.md (coverage row),
+coble-heegner-research-report.md (coverage row).
+Git author: OpenmathOS <deepseek/deepseek-v4.1-flash>, noreply@openmathmodel.org.
+
+No new external import: the descent and representability inputs are the tags already used on this
+page (Stacks 0D1G, 0D24, 0D2C, 0DNJ, 03KP, 04W8, 02L2, 0DPL, 0DPM, 0DPP), and the corpus statements
+prop:marked-tuple-algebraizes(2) (the section-ring contraction), thm:coble-branch-normalized-picard,
+lem:involution-stack(1), thm:presented-tuple-automorphism-sheaf(1)--(3),
+thm:presented-family-representability, prop:enriched-two-fibres-over-a-base(1),
+thm:unmarked-essential-image-and-two-fibres.
+
+$ python3 scripts/docs_check.py --source    (exits 1 on the pre-existing findings)
+---------------------------------------------------------------------
+docs-check: 45 findings, identical after sorting to the run on a clean worktree at 35698c58
+(diffed, not counted); nothing on any touched page.
+
+$ cd writing/.book && DOCS_LINT=1 uvx --from quarto-cli quarto render <page> --to html
+    outputs .tmp/lint665n (direct-coble-geometry) and .tmp/lint665o (research report, open-questions)
+---------------------------------------------------------------------
+All four: Output created, exit 0; no Pandoc diagnostic, no undefined macro, no math input error; the
+new theorem renders as ONE ordered list of six items, and the cross-reference from the corrected
+items resolves.
+  direct-coble-geometry.md: 498 lines, 58 block delimiters, 16 block ids, none duplicated.
+=====================================================================

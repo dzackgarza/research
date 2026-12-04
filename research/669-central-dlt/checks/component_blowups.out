@@ -1,0 +1,14 @@
+m=2: final strict-graph chart t/unit = x**4*(v - 1)*(v + 1); central multiplicity on x=0 is 4
+m=3: final strict-graph chart t/unit = x**6*(v - 1)*(v + 1); central multiplicity on x=0 is 6
+m=3: deck and Co preserve x=0 and exchange v=1 with v=-1
+A'.A' = -1
+B'.B' = -1
+e.e = -1
+A'.e = 1
+B'.e = 1
+A'.B' = 0
+D.A' = 1
+D.B' = 1
+D.e = 1
+On a regular germ C=A',B',e has C^2=-1 and deg(V_+|_C)=-D.C=-1: numerical (-1,-1) type.
+all exact component-blowup checks passed

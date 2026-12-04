@@ -5,15 +5,23 @@ export TEXINPUTS := ".:" + pandoc_dir + "/styles//:" + pandoc_dir + "/figures:" 
 default:
     @just --list
 
-[doc("Assemble the sections and compile ResearchStatement.pdf")]
-build:
-    pandoc ResearchStatement.md --columns=200 --from=markdown+tex_math_single_backslash \
+[doc("Compile ResearchStatement.pdf with collaborator comments visible")]
+build: (_statement "")
+
+[doc("Compile ResearchStatement.pdf with collaborator comments hidden")]
+public: (_statement '--pdf-engine-opt="-usepretex=\PassOptionsToPackage{disable}{todonotes}"')
+
+[private]
+_statement engine_option:
+    docker --context rootless exec --workdir /repos/research/writing/research-statement \
+        --env TEXINPUTS --env TMPDIR=/repos/research/.tmp sage-research \
+        pandoc ResearchStatement.md --columns=200 --from=markdown+tex_math_single_backslash \
         --lua-filter="{{pandoc_dir}}/filters/include.lua" \
         --filter=pandoc-crossref \
         --lua-filter="{{pandoc_dir}}/filters/convert_amsthm_envs.lua" \
         --template="{{pandoc_dir}}/templates/research_paper.tex" \
         --biblatex --bibliography="{{pandoc_dir}}/bib/references.bib" \
-        --pdf-engine=latexmk --pdf-engine-opt=-pdf \
+        --pdf-engine=latexmk --pdf-engine-opt=-pdf {{engine_option}} \
         -V date="$(date '+%B %e, %Y')" -o ResearchStatement.pdf
 
 [doc("Compile the annotated bibliography to PDF")]

@@ -750,13 +750,13 @@ Full catalogue: `.agents/references/terminology-dictionary.md`; code-shape patte
 
 # Writing work is writing only (always-on)
 
-An assignment to write, edit, restructure, move or split prose is done by reading sources and editing text. This applies to the book under `writing/` and to every other prose document in this repository. When the assignment is only writing, do none of these actions until a message from the owner asks for that action by name:
+An assignment to write, edit, restructure, move or split prose is done by reading sources and editing text. An edit to the research statement also delivers its [working PDF under `STMT-04`](CONTRIBUTING.md#research-statement-pdf). Except for that statement build, when the assignment is only writing, do none of these actions until a message from the owner asks for that action by name:
 
 - **Tests:** run a test; write or change a test file.
 - **Renders:** render, preview, compile, build or deploy the book, a paper or one page (`just docs-lint`, `just docs-check`, `just docs-preview`, `just docs-deploy`, `just compile`, `just preview`, `quarto render`).
 - **Gates and checkers:** run a QC gate, a linter or a checker script (`scripts/docs_check.py`).
 
-Only the owner's own words start one of these actions: "render the page", "run the tests". None of these is that request:
+For the other actions above, only the owner's own words start the action: "render the page", "run the tests". None of these is that request:
 
 - a rule, a skill or a workflow stage that describes a check;
 - an edit that appears to need a check or a change outside the text;
