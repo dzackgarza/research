@@ -81,3 +81,43 @@ Output created, exit 0; no undefined macro, no math input error; the theorem sti
 ordered list of five items (the injectivity lemma is a run-in head inside item 1).
   direct-coble-geometry.md: 521 lines, 62 block delimiters, 17 block ids, none duplicated.
 =====================================================================
+
+=====================================================================
+Repair round 2: the lemma's types, and the two stale proof duplicates (7408897666)
+---------------------------------------------------------------------
+  1. The injectivity lemma now introduces the base projection p_T: S_T -> T and the cover
+     q_T: X_T -> S_T, states q_T^* M = q_T^* p_T^* N for a line bundle N on T as the meaning of
+     q^* a_T = 0, and defines epsilon = M (x) p_T^* N^{-1} on S_T with the norm taken along
+     q_T: X_T -> S_T, so that epsilon^{otimes 2} = Nm_{q_T}(q_T^* epsilon) = O has matching types.
+     Torsion-freeness of Pic(S_b) is retained. The splitting step is no longer asserted: the algebra
+     A = O (+) epsilon is finite etale of degree two over S_T, its STEIN FACTORISATION over T is
+     Spec p_{T*} A, a finite etale O_T-algebra of degree two because p_{T*} O_{S_T} = O_T for the
+     smooth proper family with geometrically connected fibres; it is split at every geometric point,
+     so it becomes split, hence acquires its idempotent, after an etale cover T' -> T, and then
+     epsilon = O, a_{T'} = 0, and a = 0 by the fppf-sheaf property of Pic_{S/B}.
+  2. The two rejected duplicates in the proof environment are gone. The norm-identity inference
+     (q_* q^* = 2 id implies injectivity) no longer occurs anywhere; the proof's item 1 now invokes
+     the lemma just described. The source-atlas assertion U -> U x_{F_all} U being an isomorphism no
+     longer occurs anywhere; the proof's item 3 now runs only the target-atlas argument, smooth
+     monomorphism pulled back to an atlas of the target being an open immersion of locally Noetherian
+     algebraic spaces, conditional on that atlas existing, with the remark that for [U/G] the
+     self-fibre-product is G x U.
+     NOTE on how the duplicates arose: in the previous round the line-anchored edit matched the
+     FIRST proof item starting with the same words, which belongs to
+     thm:presented-family-representability, so the new text was written there and the atlas proof kept
+     the old text. Both proofs' items were restored from 4d6d88f0 and re-edited block-by-block; the
+     restored items 1 and 3 of thm:presented-family-representability are byte-identical to that
+     commit's, and the theorem renders with all eight items.
+
+$ python3 scripts/docs_check.py --source
+---------------------------------------------------------------------
+docs-check: 45 findings, identical after sorting to the run on a clean worktree at 83d6344e
+(diffed, not counted); nothing on the touched page.
+
+$ cd writing/.book && DOCS_LINT=1 uvx --from quarto-cli quarto render <page> --output-dir .tmp/lint665t
+---------------------------------------------------------------------
+Output created, exit 0; no undefined macro, no math input error. thm:all-isomorphism-target renders as
+one list of six items and thm:atlas-inputs-for-the-presented-locus as one list of five, both intact
+after the restoration.
+  direct-coble-geometry.md: 521 lines, 62 block delimiters, 17 block ids, none duplicated.
+=====================================================================
