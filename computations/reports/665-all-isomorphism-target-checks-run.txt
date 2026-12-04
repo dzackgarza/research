@@ -79,3 +79,36 @@ theorem still renders as ONE ordered list of six items.
   one-page-render limitation, not a missing label.
   direct-coble-geometry.md: 498 lines, 58 block delimiters, 16 block ids, none duplicated.
 =====================================================================
+
+=====================================================================
+Scope-only round: two statements reworded (adjudication 7407887510)
+---------------------------------------------------------------------
+Accepted there: the finite-cover/branch-fitting descent, the inclusion, the Isom diagonal and the
+section-ring reconstruction. Changed here, and nothing else:
+
+  * direct-coble-geometry.md:314 (thm:presented-family-representability(8)) no longer says the
+    all-isomorphism/covering-arrow comparison is decided on presented objects for F_all. It now says
+    that what thm:presented-tuple-automorphism-sheaf computes is the automorphism sheaf of the
+    PRESENTED PACKAGE, whose tuple omits h_S and whose item 3 expressly reserves the class-preserving
+    comparison, while for the full F_all-object only the inclusion
+    Aut_{F_all}(xi) -> Stab_{G~}(f) follows, by the injectivity of the section-ring description of
+    the class, with equality unproved.
+  * direct-coble-geometry.md:389 (thm:all-isomorphism-target(5)) separates the two missing inputs for
+    an atlas: (a) essential surjectivity of P = [V^o/G~] -> F_all, the object-presentation question
+    (whether every tuple carries a covering arrow), and (b) arrow fullness, the arrow-class
+    comparison behind T(Y) -- surjectivity of P(f,f') -> Isom_{F_all}(B_f,B_f') and, on one object,
+    equality in the inclusion of item 2 -- with (c) smoothness still unproved. The text states that
+    these are independent and does not merge them into one equivalence.
+  * thm:presented-tuple-automorphism-sheaf(4) aligned to the same wording.
+
+$ python3 scripts/docs_check.py --source
+---------------------------------------------------------------------
+docs-check: 45 findings, identical after sorting to the run on a clean worktree at ef55536a
+(diffed, not counted); nothing on any touched page.
+
+$ cd writing/.book && DOCS_LINT=1 uvx --from quarto-cli quarto render <page> --output-dir .tmp/lint665q
+---------------------------------------------------------------------
+Output created, exit 0; no undefined macro, no math input error; the theorem still renders as ONE
+ordered list of six items, and the phrases that claimed the comparison was decided on presented
+objects for F_all are gone from the output.
+=====================================================================
