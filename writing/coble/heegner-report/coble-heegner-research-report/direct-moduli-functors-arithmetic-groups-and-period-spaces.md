@@ -54,6 +54,30 @@ Keep $F:\mathfrak R_2\to\mathcal K_2$ of @prop:enriched-forgetful-two-fibres, an
 *5.* records what is not supplied.
 :::
 
+::: {.proposition #prop:enriched-two-fibres-over-a-base title="The 2-fibre where sections exist, and the input missing on the presented locus"}
+
+Keep $F:\mathfrak R_2\to\mathcal K_2$ and the stacks $\mathcal J_Y$ over a locally Noetherian complex base $B$ of @prop:enriched-essential-image-sections. Then:
+
+1. *The automorphism sheaf of a section.* Let $\xi\in\mathfrak R_2(B)$ have underlying object $Y\in\mathcal K_2(B)$. Its automorphism sheaf $\underline{\mathrm{Aut}}(\xi)$ is a sheaf of groups on $B$ whose geometric fibre at $b$ is $\im(\Aut(\xi_b)\to\Aut(Y_b))$, with $\xi_b$ the restriction of $\xi$ to $b$, of index $\abs{T(Y_b)}$ in $\Aut(Y_b)$ by @prop:second-involution-fibre(3); the comparison $\underline{\mathrm{Aut}}(\xi)\to\underline{\mathrm{Aut}}_{\mathcal K_2}(Y)$ is injective, with those fibres.
+2. *Isomorphisms between sections, and what the fibre is not.* For two sections $\xi,\xi'$ the sheaf $\underline{\mathrm{Isom}}(\xi,\xi')$ is either empty or a torsor under $\underline{\mathrm{Aut}}(\xi)$, and the sections are isomorphic over $B$ exactly when it has a section over $B$. So on a base where sections exist the 2-fibre is described by its set of objects together with these torsors, and it is not the groupoid computed at a geometric point: the fibre order of $\underline{\mathrm{Aut}}(\xi)$ at $b$ is $\abs{\Aut(Y_b)}/\abs{T(Y_b)}$, and nothing here asserts that this order, or the sheaf, is locally constant on $B$.
+3. *The input missing on the presented locus.* Let $X\to B$ be the resolved presented family over an open piece of $V^\circ$ of @thm:presented-universal-family with its involutions $\iota,j$, its contraction $c$, its class $h$, and let $q:X\to S$ be the Coble quotient $S=X/\langle\iota\rangle$. Then:
+   - if $h_S\in\mathrm{Pic}_{S/B}(B)$ is a class satisfying the degree-two conditions of @def:coble-family-degree-two with $q^*h_S=h$, the data $(S\to B,q,\iota,h_S)$ is an object $Y$ of $\mathcal K_2(B)$, and $(Y,j,c)$ is an object of $\mathfrak R_2(B)$ over it: items 1--4 of @def:resolved-coble-cover-tuple are items 3 and 4 of @thm:presented-universal-family, which hold for the constructed data;
+   - conversely every object of $\mathfrak R_2$ over such a $Y$ has, as its underlying class on $S$, a class $h_S$ with $q^*h_S=h$, and the quotient data $Y$ itself is an object of $\mathcal K_2(B)$ only through such a class.
+   So on the presented locus the supply of local objects asked for by @prop:enriched-essential-image-sections, and the availability of the target object at all, both amount to the same thing: the descent of the class $h$ from $X$ to the Coble quotient $S$. That is item 4 of @thm:presented-universal-family, stated there as not proved, and it is a statement about the relative Picard sheaf of $S$, not about the period.
+4. *Not claimed.* No gerbe-hood, no cohomological triviality or vanishing statement, no atlas, no quotient or wall result, and no reduction of the essential image to the period locus or to any finer substack. Item (3) names the missing input and does not supply it, and (1)--(2) compute the fibre only where a section is given.
+:::
+
+::: {.proof}
+*1.* By the sheaf property of $\mathfrak R_2$ the automorphism sheaf of $\xi$ is $B'\mapsto\Aut(\xi_{B'})$, and at a geometric point it is $\Aut(\xi_b)$, which is $\im(\Aut(b_b)\to\Aut(Y_b))$ by @prop:second-involution-fibre(3); the comparison with $\Aut_{\mathcal K_2}(Y)$ is injective because an automorphism of a tuple is determined by its underlying automorphism of $Y$.
+
+*2.* For any groupoid and two of its objects the Isom sheaf is either empty or a torsor under the automorphism sheaf of either object, by composing with a section; the criterion for isomorphism is the definition. The fibre order at $b$ is $\abs{\im(\Aut(b_b)\to\Aut(Y_b))}=\abs{\Aut(Y_b)}/\abs{T(Y_b)}$ by the index formula of @prop:second-involution-fibre(3), and no statement here makes it locally constant.
+
+*3.* In @def:coble-family-degree-two an object of $\mathcal K_2(B)$ is $(f,\pi,\iota,h)$ with $h$ a relative degree-two class on the surface family, so the quotient data of the presented family is an object of $\mathcal K_2(B)$ exactly when a class $h_S$ with $q^*h_S=h$ and the degree-two conditions is chosen; and then items 1--4 of @def:resolved-coble-cover-tuple for $(Y,j,c)$ are exactly items 3 and 4 of @thm:presented-universal-family, which are proved for the constructed family. Conversely the underlying class of any object of $\mathfrak R_2$ over $Y$ is such a class, and $Y$'s own membership in $\mathcal K_2(B)$ is through it. The last sentence is item 4 of @thm:presented-universal-family, which records that the descent of $h$ is not claimed there.
+
+*4.* records the scope.
+:::
+
+
 
 ::: {.proof}
 *1.* By @thm:direct-projective-essential-image(1) the fibre is nonempty. By @prop:second-involution-fibre(2) its object set is $T(Y)$ and it is connected, since two pairs lie in one orbit exactly when the corresponding tuples are isomorphic; by (3) of the same proposition the automorphism group of $b$ in the fibre is $\im(\Aut(b)\to\Aut(Y))$, which is also the image of $\Aut_{\mathfrak R_2}(b)\to\Aut_{\mathcal K_2}(Y)$, the map on the underlying object. A connected groupoid is equivalent to the classifying groupoid of any of its automorphism groups, which gives the equivalence and the band together with the index formula of that proposition.
