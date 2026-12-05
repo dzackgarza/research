@@ -26,4 +26,4 @@ _statement engine_option:
 
 [doc("Compile the annotated bibliography to PDF")]
 annotated-bibliography:
-    pandoc annotated-bibliography.md --pdf-engine=lualatex -o annotated-bibliography.pdf
+    pandoc annotated-bibliography.md --citeproc --bibliography="{{pandoc_dir}}/bib/references.bib" --pdf-engine=lualatex -o annotated-bibliography.pdf
