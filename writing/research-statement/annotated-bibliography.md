@@ -167,7 +167,7 @@
 
 [@DM20] · [PDF](zotero://open-pdf/library/items/7F39RBI4)
 
-- Tests ampleness of a Fano polarization by nondegeneracy of its isotropic ten-sequence and obtains the ten half-fibers from a nondegenerate supermarking [@DM20, Prop. 2.7 and Thm. 2.8].
+- On an Enriques surface $S$, a nef class $\Delta$ with $3\Delta\equiv f_1+\cdots+f_{10}$, for effective isotropic classes $f_i$ with $f_i\cdot f_j=1$ ($i\ne j$), has $\Delta^2=10$, and $\lvert\Delta\rvert$ maps $S$ birationally onto a normal surface of degree $10$ in $\mathbf P^5$ [@DM20, Thm. 2.6 and §2.3]. After reflections in smooth rational curves, each $f_i$ is a nef class or a nef class plus a chain of smooth rational curves, and $\Delta$ is ample if and only if all ten $f_i$ are nef [@DM20, Prop. 2.4 and Prop. 2.7]. An isomorphism $\mathsf E_8\oplus\mathsf U\oplus\mathbf F_2\to\operatorname{Pic}(S)$ lifting a lattice isomorphism $\mathsf E_8\oplus\mathsf U\to\operatorname{Num}(S)$ determines such classes; when all are nef, it determines ten half-fibers $F_i$, with $\lvert2F_i\rvert$ an elliptic pencil and $3\Delta\sim F_1+\cdots+F_{10}$ [@DM20, Def. 2.2, Cor. 2.5 and Thm. 2.8].
 - Maps the anti-bicanonical divisor of a terminal Coble surface of K3 type to a plane sextic. With one boundary component, blowing up ten points recovers the surface [@DM20, §5.1].
 
 ## DM69
@@ -224,21 +224,21 @@
 [@Ill79] · [PDF](zotero://open-pdf/library/items/CA3MYRUJ)
 
 - Computes crystalline cohomology of a smooth scheme over a perfect field of characteristic $p$ from its de Rham–Witt complex with Frobenius [@Ill79, Ch. II, §1, comparison theorem].
-- For Enriques surfaces in characteristic two, computes $H^2(W\mathcal O_X)$ and the crystalline groups. The former is zero in the classical case and is $k$ in the singular and supersingular cases; Frobenius separates the latter two [@Ill79, Ch. II, Prop. 7.3.2 and table in Prop. 7.3.5].
+- Let $X$ be an Enriques surface over an algebraically closed field $k$ of characteristic $2$, $W=W(k)$, and call $X$ classical, singular or supersingular as $H^1(\mathcal O_X)$ is $0$, is $k$ with Frobenius bijective, or is $k$ with Frobenius zero [@Ill79, Ch. II, 7.3.1(c)]. Then $H^2(W\mathcal O_X)$ is $0$ for classical $X$ and $k$ otherwise, with Frobenius $x\mapsto x^2$ and Verschiebung $0$ for singular $X$ and both zero for supersingular $X$ [@Ill79, Ch. II, Prop. 7.3.2]. In all three cases $H^1(X/W)=0$, $H^2(X/W)\simeq W^{10}\oplus k$ and $H^3(X/W)\simeq k$; in characteristic $p\ne2$ these are $0$, $W^{10}$ and $0$ [@Ill79, Ch. II, Prop. 7.3.5].
 
 ## Kim18
 
 [@Kim18] · [PDF](zotero://open-pdf/library/items/VZP64D6Q)
 
 - Starts with a rational sextic with ten nodes and blows up nine of them to obtain an index-two Halphen fibration. The tenth node remains on the $I_1$ fiber [@Kim18, §2.2.1].
-- Varies the branch member $f+ag^2$ of the Halphen pencil in the double cover $\tau^2=f+ag^2$. Treats smooth and singular branch fibers separately and constructs genus-one K3 fibrations with a bisection [@Kim18, §§3.1.1–3.1.2, eq. (9)].
+- For a plane sextic $f=0$ singular at nine points and the cubic $g=0$ through them, the pencil $f+ag^2=0$ fibers the blowup of the nine points, an index-two Halphen surface [@Kim18, §2.2.1] [@Kim18, §3.1.1, eq. (8)]. The double cover $\tau^2=f+ag^2$ is a K3 surface with a genus-one fibration that has a bisection and generically no section. For generic $a$ it is the quadratic base change, with two $I_n$ fibers over each $I_n$ fiber of the Halphen surface, $n=1,2,3,5,6$ [@Kim18, §3.1.1, eq. (9)]. For $a=0$ the cover branches over $f=0$, where two $I_n$ fibers merge into an $I_{2n}$ fiber. If one of the nine singular points is a cusp, the exceptional curve over it pulls back to two sections [@Kim18, §3.1.2, eq. (12)].
 
 ## Knu20
 
 [@Knu20] · [PDF](zotero://open-pdf/library/items/DWI4CZDV)
 
 - For the forgetful map from polarized to numerically polarized Enriques moduli, the inverse image of an irreducible component splits precisely when its numerical polarization is divisible by two [@Knu20, Thm. 1.1].
-- Extracts the ordered ten-entry $\phi$-vector from an effective polarization of positive square. It recovers the degree by $L^2=(\sum_i\phi_i)^2/9-\sum_i\phi_i^2$ [@Knu20, Thm. 1.3].
+- For an effective line bundle $L$ with $L^2>0$ on an Enriques surface, the $\phi$-vector $(\phi_1,\dots,\phi_{10})$ is the least value of $(E_1\cdot L,\dots,E_{10}\cdot L)$, ordered by sum and then lexicographically, over effective isotropic divisors $E_i$ with $E_i\cdot E_j=1$ ($i\ne j$) and $0<E_1\cdot L\le\cdots\le E_{10}\cdot L$ [@Knu20, Def. 1.2 and Def. 2.1]. It recovers the degree by $L^2=(\sum_i\phi_i)^2/9-\sum_i\phi_i^2$ [@Knu20, Thm. 1.3].
 
 ## Kol23a
 
@@ -299,8 +299,8 @@
 
 [@MMV24] · [PDF](zotero://open-pdf/library/items/DAMNDGXM)
 
-- Gives a criterion on a classical Enriques surface for a Fano polarization to be Fano–Reye: a Reye bundle for that polarization gives the Grassmannian model [@MMV24, Thm. 3.7].
-- Uses a special isotropic $3$-sequence to produce a Reye model and proves that every **classical nodal** Enriques surface admits one [@MMV24, Thms. 4.3 and 1.1].
+- On a classical Enriques surface $X$, one with $K_X$ numerically but not linearly trivial, let a half-fiber be a connected nef divisor $F$ with $F^2=0$ and $h^0(F)=1$. A Fano polarization is a nef class $H$ with $H^2=10$ and $\min_F H\cdot F=3$. Then $3H\equiv E_1+\cdots+E_{10}$, where each $E_i$ is a half-fiber $F_i$ plus an initial segment of a chain $T_i$ of $(-2)$-curves meeting $F_i$, and $F_i\cdot F_j=1$ for $i\ne j$ [@MMV24, §2, Defs. 2.4–2.5 and the paragraphs following Def. 2.6]. If $H-2(F_i+T_i)$ is numerically equivalent to an effective divisor for some $i$, then for $H$ or $H+K_X$ there is a non-split extension $\mathcal V$ of $\mathcal O_X(H-F_i-T_i)$ by $\mathcal O_X(F_i+T_i)$, and $\lvert H\rvert$ maps $X$ through the Grassmannian $\mathbb G(2,H^0(\mathcal V))$, a smooth quadric in $\mathbf P^5$ [@MMV24, Def. 3.2, Lem. 3.3 and Thm. 3.7 with its proof].
+- Half-fibers $F_1,F_2,F_3$ with $F_i\cdot F_j=1$ ($i\ne j$) form a special triple if $F_2+F_3-F_1$ is numerically equivalent to an effective divisor. A classical Enriques surface with a special triple has a Fano polarization whose linear system maps it into a smooth quadric in $\mathbf P^5$; in characteristic $p\ne2$ every Enriques surface containing a $(-2)$-curve has one [@MMV24, §4, paragraph preceding Thm. 4.3, and Thm. 4.3]. Proves that every **classical nodal** Enriques surface, one containing a $(-2)$-curve, has such a polarization [@MMV24, Thm. 1.1].
 
 ## MZ21
 
