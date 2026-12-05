@@ -11,10 +11,10 @@
 
 [@AE22] · [PDF](zotero://open-pdf/library/items/94VRWP8H)
 
-- Lists the 75 hyperbolic $2$-elementary lattices $(r,a,\delta)$ that embed primitively in the K3 lattice [@Nik80, 3.6.2] [@AE22, §2 and Fig. 1]. For the involution with invariant lattice $(r,a,\delta)$, the fixed locus has $k+1$ components of total genus $g$, with $g=11-\tfrac12(r+a)$ and $k=\tfrac12(r-a)$ [@AE22, §2].
+- Lists the 75 hyperbolic $2$-elementary lattices $(r,a,\delta)$ that embed primitively in the K3 lattice [@Nik80, 3.6.2] [@AE22, §2 and Fig. 1]. For the involution with invariant lattice $(r,a,\delta)\ne(10,10,0)$, the fixed locus has $k+1$ components of total genus $g$, with $g=11-\tfrac12(r+a)$ and $k=\tfrac12(r-a)$. For $(10,10,0)$ the fixed locus is empty and the quotient is an Enriques surface [@AE22, §2].
 - On the $g=0$ line, reads the fixed rational curves from the alternating components of the singular fiber and recovers an index-two Halphen surface on the quotient side by contraction [@AE22, §4C and Fig. 1].
-- For a primitive isotropic line $\mathbf Ze$ or plane $J$, computes the boundary lattice $e^\perp/\mathbf Ze$ or $J^\perp/J$ by mirror moves. The tables give the possible one-cusp lattices [@AE22, Def. 5.6, Thms. 5.8 and 5.11, Table 2].
-- At a zero-cusp, sends an integral monodromy vector $\lambda$ to the combinatorial type of the KSBA limit. For $g\ge2$ and $S\ne(10,8,0)$, constancy of that type determines the cones of the ramification semifan [@AE22, Prop. 8.1 and Thm. 9.10]. The adapted Kulikov model assertion also applies without the genus hypothesis [@AE22, Prop. 8.1].
+- For a primitive isotropic line $\mathbf Ze$ or plane $J$ in $T=S^\perp$, computes the boundary lattice $e^\perp/\mathbf Ze$ or $J^\perp/J$ by mirror moves. For $S=(r,a,\delta)$, $e^\perp/\mathbf Ze$ is $(20-r,a,\delta)$ for $e$ odd, $(20-r,a-2,\delta)$ for $e$ even ordinary, and $(20-r,a-2,0)$ for $e$ even characteristic with $\delta=1$; each move that the diagram of the 75 lattices allows gives a unique $0$-cusp [@AE22, Def. 5.6 and Thm. 5.8]. $J^\perp/J$ is the negative definite lattice of rank $18-r$ reached by a mirror move followed by one more move of the same three kinds, and each isomorphism class gives a unique $1$-cusp [@AE22, Thm. 5.10]. The even negative definite $2$-elementary lattices $J^\perp/J$ that occur are determined up to isomorphism by $(r,a,\delta)$ and their root sublattice $R$, of finite or infinite index [@AE22, Thm. 5.11 and Table 2].
+- At a zero-cusp, sends an integral monodromy vector $\lambda$ to the combinatorial type of the KSBA limit. For $g\ge2$ and $S\ne(10,8,0)$, constancy of that type determines the cones of the ramification semifan [@AE22, Prop. 8.1 and Thm. 9.10]. Without the genus hypothesis, every degeneration with monodromy invariant $\lambda$ admits a Kulikov model of fixed combinatorial type adapted to $R$: a $K$-trivial SNC model $X\to(C,0)$ with smooth total space in which $R_t$, $t\ne0$, extends to $X_0$ as a divisor containing no singular strata, and the limit of each component of positive genus is nef [@AE22, Prop. 8.1 and paragraph following Problem 1.3].
 
 ## AE23
 
@@ -28,8 +28,8 @@
 
 [@AEGS25] · [PDF](zotero://open-pdf/library/items/JB2YRBN3)
 
-- Folds the del Pezzo chamber by the Enriques involution, retaining folded vectors that are roots in the invariant lattice. The maximal-dimensional intersections give the five Enriques zero-cusp diagrams [@AEGS25, Def. 3.7, Lem. 3.8 and Cor. 3.12]. Gives the cusp maps to the two ambient period spaces [@AEGS25, Fig. 4].
-- Pairs $\lambda$ with the simple roots $\alpha_i$ to obtain the lengths $\ell_i=\lambda\cdot\alpha_i$ on the integral-affine sphere. Gives the folding and marking conditions on the polarized sphere at each Enriques cusp [@AEGS25, Def. 4.1, Fig. 5 and Prop. 4.5].
+- Folds the del Pezzo chamber by the Enriques involution, retaining folded vectors that are roots in the invariant lattice. The maximal-dimensional intersections give the five Enriques zero-cusp diagrams [@AEGS25, Def. 3.7, Lem. 3.8 and Cor. 3.12]. The morphism $F_{\mathrm{En},2}=\mathbb D(T_{\mathrm{En}})/\Gamma_{\mathrm{En},2}\to F_{(2,2,0)}=\mathbb D(T_{\mathrm{dP}})/\Gamma_{\mathrm{dP}}$ induced by $\mathbb D(T_{\mathrm{En}})\subset\mathbb D(T_{\mathrm{dP}})$ identifies $F_{\mathrm{En},2}$ with the normalization of a closed subvariety, and $F_{\mathrm{En},2}\to F_{(10,10,0)}=\mathbb D(T_{\mathrm{En}})/\Gamma_{\mathrm{En}}$ is induced by $\Gamma_{\mathrm{En},2}\subset\Gamma_{\mathrm{En}}$. Both extend to the Baily–Borel compactifications, sending $0$-cusps to $0$-cusps and $1$-cusps to $1$-cusps [@AEGS25, Def. 2.7, Lem. 2.8, Lem. 3.2 and Figs. 3–4].
+- Pairs $\lambda$ with the simple roots $\alpha_i$ to obtain the lengths $\ell_i=\lambda\cdot\alpha_i$ on the integral-affine sphere. The sphere is $B(\ell)=P(\ell)\cup P(\ell)^{\mathrm{opp}}$, two copies of a Symington polytope glued along their boundary, with polarization $R_{\mathrm{IA}}$ on the equator [@AEGS25, Def. 4.1, Fig. 5 and §4.2]. The vector $\lambda$ lies in the folded chamber $\mathcal C^J$ of an Enriques $0$-cusp exactly when $\ell_i=\ell_{8+i}$ ($0\le i\le7$), $\ell_{16}=\ell_{18}$, $\ell_{17}=\ell_{19}$ at cusp 1; $\ell_i=\ell_{20-i}$ ($1\le i\le9$) at cusp 2; $\ell_i=\ell_{16-i}$ ($1\le i\le7$), $\ell_{17}=\ell_{19}$, $\ell_{20}=0$ at cusp 3; each hemisphere is symmetric under the flip in the horizontal line bisecting the edges $\ell_6(0,1)$ and $\ell_{14}(0,-1)$ at cusp 4; and $\ell_{2i+1}=0$ ($0\le i\le7$) at cusp 5. The dual complexes of divisor models of Enriques K3 degenerations in $F_{\mathrm{En},2}$ are exactly the polarized spheres with the induced symmetry $\iota_{\mathrm{En,IA}}$ in which, for each root $\alpha_i$ in which $J$ reflects (cusps 3 and 5), the two $I_1$ singularities bounding the visible curve of $\alpha_i$ collide [@AEGS25, Prop. 4.5 and its proof].
 - Marks the irrelevant roots in the folded diagrams and coarsens the chambers. The resulting semifans give the normalization of the stable-pair closure of $F_{\mathrm{En},2}$, with six Type II and twenty-one Type III boundary divisors [@AEGS25, Def. 5.4, Lems. 5.5–5.8 and Thm. 5.9].
 - Constructs type $B$ and $C$ component surfaces as involution quotients of ADE surfaces, then takes quotients of the Type III K3 models to describe the stable Enriques limits [@AEGS25, §6 and §7.3].
 
@@ -38,7 +38,7 @@
 [@AEH24] · [PDF](zotero://open-pdf/library/items/URNR4MW8)
 
 - For an involution, gives the compatibility condition on the cusp decompositions: the sublattice induced in $(J')^\perp/J'$ at an isotropic plane $J'$ must be independent of the line $J\subset J'$ used to obtain it [@AEH24, Defs. 3.17–3.18].
-- A recognizable $R$ gives a unique semifan for the stable-pair compactification of $F_\rho$. When the fixed locus contains a curve $C_1$ of genus at least two, proves recognizability for $R=C_1$. This is the genus hypothesis to check before applying the fixed-curve theorem [@AEH24, Thms. 3.23–3.24].
+- A canonical choice of polarizing divisor $R$ for $U\subset F_\rho$ is recognizable if every Kulikov surface $X_0$ of Type I, II or III that smooths to a $\rho$-markable K3 surface carries a divisor $R_0$ that, up to $\mathrm{Aut}^0(X_0)$, is the flat limit of $R_t$ on every smoothing $X\to(C,0)$ into $\rho$-markable K3 surfaces with $C^*\subset U$ [@AEH24, Def. 3.22]. For a recognizable $R$, the stable-pair compactification $\overline F_\rho^{\mathrm{slc}}$ is the semitoroidal compactification of $F_\rho$ for a unique semifan $\mathfrak F_R$ [@AEH24, Thm. 3.23]. When the fixed locus $\operatorname{Fix}(\sigma)$ contains a curve $C_1$ of genus $g\ge2$, the divisor $R=C_1$ is recognizable, so $\overline F_\rho^{\mathrm{slc}}$ is a semitoroidal compactification of $\mathbb D_\rho/\Gamma_\rho$ [@AEH24, Thm. 3.24].
 - Passes from the stable K3 pair to $Y=X/\mu_n$ with branch divisor $B$ satisfying $nK_Y+(n-1)B\sim0$, and recovers the pair by the index-one cover [@AEH24, Thm. 4.2 and Cor. 4.3].
 
 ## AET23
@@ -80,7 +80,7 @@
 
 [@AT17] · [PDF](zotero://open-pdf/library/items/SWZZXUS2)
 
-- Classifies the index-two log del Pezzo pairs studied in this work by ADE and affine ADE shapes [@AT17, Thm. A and Thm. 4.10]. The priming operations specify how further shapes arise from the initial ones [@AT17, Thm. 4.10].
+- Proves that the log canonical non-klt del Pezzo surfaces with boundary $(Y,C)$, with $C$ reduced (possibly empty) and $-2(K_Y+C)$ an ample Cartier divisor, are exactly the $ADE$ and $\widetilde A\widetilde D\widetilde E$ surfaces, pure and primed [@AT17, Thm. A]. Priming chooses ideals $I_i\simeq(y,x^2)$ at distinct smooth points $P_i\in C$ with directions transversal to $C$, makes the weighted blowup $Y'\to Y$ at $\prod I_i$, which puts an $A_1$ singularity on the strict preimage $C'$, and contracts by $|NL'|$ for $L'=-2(K_{Y'}+C')$ and $N\gg0$. On a pure shape a priming exists if and only if $L'^2>0$ and $L'C'_s\ge0$ for every side $C_s$ [@AT17, Def. 3.13 and Thm. 3.18]. In genus $g(Y,C)=1$ every such pair has shape $\widetilde D_4$, $D_4$, $A_3$, $A_2^-$ or ${}^-A_1^-$, or is obtained from one of them by allowable primings [@AT17, Thm. 4.10].
 - For a pure ADE shape, describes the normalization of the compactified moduli of stable pairs as a Weyl-group quotient of the toric variety for the generalized Coxeter fan [@AT17, Thm. C and Thm. 6.38].
 
 ## BB66
@@ -102,13 +102,13 @@
 [@CD12] · [PDF](zotero://open-pdf/library/items/NHGMTEJQ)
 
 - Describes an index-$m$ Halphen fibration as a torsor under its Jacobian. For $m>1$ the data pick out a base point of the fibration’s base curve and a torsion class of order $m$ on the corresponding Jacobian fiber [@CD12, Rem. 2.8].
-- On an unnodal Halphen surface the automorphism action contains the translations by $mE_8$. For a Coble surface in the convention of this work, contraction of a $(-1)$-curve gives an index-two Halphen surface. Conversely, blowing up a singular point of an irreducible nonmultiple fiber gives a Coble surface [@CD12, Thm. 2.10 and Prop. 3.1].
+- On an unnodal Halphen surface the automorphism action contains the translations by $mE_8$ [@CD12, Thm. 2.10]. Take a Coble surface to be a smooth rational surface $X$ with $|-K_X|=\emptyset\ne|-2K_X|$, $K_X^2=-1$, and $|-2K_X|$ consisting of one irreducible curve $C$, which is then a smooth rational curve with $C^2=-4$ [@CD12, §3 and §3.1]. Contracting a $(-1)$-curve on $X$ gives an index-two Halphen surface. Conversely, blowing up a singular point of an irreducible nonmultiple fiber of an index-two Halphen surface gives a Coble surface [@CD12, Prop. 3.1].
 
 ## CD85
 
 [@CD85] · [PDF](zotero://open-pdf/library/items/FZEUW85N)
 
-- Identifies the automorphism group of a generic nodal Enriques surface with the subgroup $\overline W(2)$ [@CD85, §3] and proves that it acts transitively on smooth rational curves [@CD85, Thms. 1 and 3].
+- Identifies the automorphism group of a generic nodal Enriques surface with $\overline W(2)$ and proves that it acts transitively on smooth rational curves [@CD85, Thms. 1 and 3]. Here $W$ is the Weyl group of the rank-$10$ lattice of the diagram $T_{2,4,6}$, with simple roots $\alpha_0,\dots,\alpha_9$, and $\overline W(2)$ is the unique normal subgroup of $W$ containing the $2$-congruence subgroup $W(2)$ with $W/\overline W(2)\cong\mathrm{Sp}(8,\mathbf F_2)$ [@CD85, §2]. For the longest elements $\omega_0^{(1)},\omega_0^{(2)},\omega_0^{(3)}$ of the subdiagrams $E_8=\langle\alpha_0,\alpha_2,\dots,\alpha_8\rangle$, $E_7=\langle\alpha_0,\alpha_1,\dots,\alpha_6\rangle$, $E_7=\langle\alpha_0,\alpha_2,\dots,\alpha_7\rangle$ and the reflection $s_9$ in $\alpha_9$, $W(2)$ is the normal closure of $\omega_0^{(1)}$ and $\omega_0^{(2)}$, and $\overline W(2)$ is the normal closure of these and $\omega_0^{(3)}s_9$ [@CD85, §3, Prop. 1].
 - Counts the inequivalent double-plane representations of the same surface: $34{,}780$ nonspecial and $136$ special [@CD85, Thm. 2].
 
 ## CDGK18
@@ -132,7 +132,7 @@
 
 [@Cob19] · [PDF](zotero://open-pdf/library/items/854CRIX2)
 
-- Gives conditions on ten ordered plane points for them to be the nodes of a rational sextic, expressed in terms of the point configuration [@Cob19, Part I, §2, “The Discriminant Conditions”].
+- Takes the ten nodes of a rational plane sextic, a point set subject to three conditions with nine absolute constants, and studies a fourth condition on it. A discriminant condition says that an $f$-curve $f_r(j_1^{k_1}\cdots)$ of the set (a Cremona transform of the directions at one point, of order $r$ with multiplicity $k_i$ at $p_{j_i}$) passes through one more point of the set than in general: $f_0(i_1i_2)=0$ (two points coincide), $f_1(i_1i_2i_3)=0$ (three on a line), $f_2(i_1\cdots i_6)=0$ (six on a conic) [@Cob19, Part I, §§1–2]. For the ten nodes, two discriminant conditions whose signatures are congruent modulo $2$ impose the same condition, and the independent ones are the $496=2^4(2^5-1)$ conditions of types $f_0(i_1i_2)$, $f_1(i_1i_2i_3)$, $f_2(i_1\cdots i_6)$, $f_3(i_1^2i_2\cdots i_8)$ and $f_4(i_1^3i_2\cdots i_{10})$, permuted by Cremona transformation like the odd theta characteristics in genus $5$ [@Cob19, Part I, §2, “The Discriminant Conditions,” (10)].
 - Follows regular Cremona transformations of the nodal symmetroid and its transformed point configuration [@Cob19, Part II, §§4–5, “The Transforms of the Symmetroid”].
 
 ## Cob29
@@ -189,7 +189,7 @@
 [@Enr07] · [PDF](zotero://open-pdf/library/items/MJR4469F)
 
 - Recalls the sextic surface in $\mathbf P^3$ double along the edges of a tetrahedron. The tetrahedron cuts the biadjoint system, giving the example with $p_a=p_g=0$ and bigenus one [@Enr07, Introduction, collected-works scan dated 1906].
-- Maps the surface to a double plane with branch octic consisting of a sextic and two lines, and determines the singularity conditions on the sextic at the distinguished points [@Enr07, No. 14, collected-works scan dated 1906].
+- Maps the surface, through the net $|L|=|2C_1+C_2|$ of hyperelliptic curves of genus three, to a double plane with branch octic $K_6+p+q$, where the lines $p,q$ correspond to the base points of $|L|$ and $K_6$ is a sextic with a double point at $O=p\cap q$ and tacnodes at $M\in p$ and $N\in q$ with tacnodal tangents $p$ and $q$ [@Enr07, No. 14, collected-works scan dated 1906]. For the net $|L|=|X+2C_1+C_1'|$, with $X$ rational meeting the elliptic curve $C_1$ in one point, one tacnode lies infinitely near $O$ [@Enr07, Nos. 13–14, collected-works scan dated 1906]. Conversely, if $K_6$ is double at $O$ and $p,q$ pass through $O$, then $p_a=p_g=0$ and $P_2=1$ require $K_6+p+q$ to have two pairs of triple points aligned with $O$, which may be taken on $p$ and $q$; $p+q$ is then the bicanonical curve of the double plane [@Enr07, No. 14, collected-works scan dated 1906].
 
 ## For20
 
@@ -202,7 +202,7 @@
 
 [@GH15] · [PDF](zotero://open-pdf/library/items/85R28K3T)
 
-- Gives the orthogonal modular group associated to a numerical polarization and proves finiteness of the isomorphism classes of these moduli spaces as the polarization varies [@GH15, §3 and Cor. 3.5].
+- Let $M=U(2)\oplus E_8(-2)$ and $N=U\oplus U(2)\oplus E_8(-2)$ be the $\pm1$-eigenlattices of the Enriques involution on $L_{\mathrm{K3}}$. For a primitive $h\in M(1/2)=U\oplus E_8(-1)$ with $h^2=2d>0$, the modular group is $\Gamma_h=\pi_N^{-1}(\pi_M(\mathrm O(M,h)))$, for $\mathrm O(M,h)$ the stabilizer of $h$ and $\pi_M,\pi_N$ the projections to $\mathrm O(D(M))=\mathrm O(D(N))$, and the moduli space is $\mathcal M_{\mathrm{En},h}=\Gamma_h^+\backslash\mathcal D_N$ with $\Gamma_h^+=\Gamma_h\cap\mathrm O^+(N)$; an open subset of it parametrizes numerically polarized Enriques surfaces $(S,h)$ [@GH15, §§2–3 and Thm. 3.2]. Since $\mathcal M_{\mathrm{En},h}$ depends only on the finite subgroup $\pi_M(\mathrm O(M,h))\subset\mathrm O(D(M))$, these moduli spaces fall into finitely many birational and isomorphism classes as $h$ varies [@GH15, Rem. 3.4 and Cor. 3.5].
 - Uses automorphic forms to prove negative Kodaira dimension for the numerically polarized moduli spaces with $h^2\le32$ [@GH15, Cor. 5.6].
 
 ## Gri18
@@ -217,7 +217,7 @@
 [@IK15] · [PDF](zotero://open-pdf/library/items/6S922BQX)
 
 - For a small resolution $X^+$ of the nodal quartic double solid, splits off $\mathcal O_{X^+}(-h)$ and $\mathcal O_{X^+}$ as exceptional objects in $D^b(X^+)$ [@IK15, Prop. 3.8].
-- Identifies the residual category $\mathcal A_{X^+}$ with $\mathcal A_S$ for the Enriques surface associated to the branch symmetroid [@IK15, Thm. 4.3]. On $S$, specifies the orthogonal complement to the ten exceptional line bundles [@IK15, eq. (1)].
+- Identifies the residual category $\mathcal A_{X^+}$ with $\mathcal A_S$ for the Enriques surface associated to the branch symmetroid [@IK15, Thm. 4.3]. On $S$, with $F_i^\pm$ the multiple fibers of the ten elliptic pencils, the line bundles $\mathcal O_S(-F_i^+)$ form a completely orthogonal exceptional collection [@IK15, Thm. 1.1, due to Zube], $\mathcal A_S={}^\perp\langle\{\mathcal O_S(-F_i^+)\}_{i=1}^{10}\rangle$ [@IK15, eq. (1)], and $\mathcal D^b(S)=\langle\{\mathcal O_S(-F_i^+)\}_{i=1}^{10},\mathcal A_S\rangle$ [@IK15, §5.4].
 
 ## Ill79
 
@@ -265,7 +265,7 @@
 [@Lan83] · [PDF](zotero://open-pdf/library/items/9MZFYUU3)
 
 - Proves $\rho(X)=b_2(X)=10$. For $p\ne2$, passes to the étale K3 cover to obtain $H^2(X,T_X)=0$, the vanishing used for unobstructed deformations [@Lan83, Thm. 1.1 and the part of its proof for $p\ne2$].
-- Constructs linear systems from half-pencils. In the absence of a system of type (b), finds three half-pencils $C_i$ with $C_i\cdot C_j=1$ for $i\ne j$ [@Lan83, Thms. 2.2–2.3].
+- Constructs linear systems from half-pencils: a system of type (a) is $\lvert C_1+C_2\rvert$ with half-pencils $C_1\cdot C_2=1$, and a system of type (b) is $\lvert 2C+F\rvert$ with $C$ a half-pencil and $F$ a $(-2)$-curve with $C\cdot F=1$. Every Enriques surface carries a system of type (a) or of type (b) [@Lan83, Defs. 2.1–2.2 and Thm. 2.2]. In the absence of a system of type (b), finds three half-pencils $C_i$ with $C_i\cdot C_j=1$ for $i\ne j$ [@Lan83, Thm. 2.3].
 
 ## Lie13
 
@@ -278,7 +278,7 @@
 
 [@Loo02] · [PDF](zotero://open-pdf/library/items/BC55UPDX)
 
-- For a cone $\sigma$ of a decomposition $\Sigma$, the common zero set of the real linear forms that are nonnegative on a cone $\tau\ge\sigma$ of $\Sigma$ meeting $C$ and zero on $\sigma$ does not depend on $\tau$. This is the $\Sigma$-support space of $\sigma$ [@Loo02, Lemma-Def. 4.5].
+- Let $L$ be a complex vector space defined over $\mathbf Q$ with a nondegenerate symmetric bilinear form defined over $\mathbf Q$ of signature $(1,\dim L-1)$, $C$ a connected component of $\{x\in L(\mathbf R):x\cdot x>0\}$, $C_+$ the convex hull of $L(\mathbf Q)\cap\overline C$, $\Gamma$ an arithmetic subgroup of $O(L(\mathbf Q))$ preserving $C$, and $\Sigma$ a $\Gamma$-invariant locally rational decomposition of $C_+$ [@Loo02, Defs. 4.2 and 4.4]. For a cone $\sigma$ of $\Sigma$, the common zero set of the real linear forms that are nonnegative on a cone $\tau\ge\sigma$ of $\Sigma$ meeting $C$ and zero on $\sigma$ does not depend on $\tau$. This is the $\Sigma$-support space of $\sigma$ [@Loo02, Lemma-Def. 4.5].
 - Defines an admissible decomposition of the conical locus: a $\Gamma$-invariant collection $\Sigma$ of cones that decomposes each $C_{I,+}$, for $I$ a $\mathbf Q$-isotropic line, into locally rational cones, such that for each $\mathbf Q$-isotropic plane $J$ the support space of $C_{J,+}$ relative to $\Sigma|C_{I,+}$, as a subspace of $J^\perp$ containing $J$, is the same for every $\mathbf Q$-isotropic line $I\subset J$ [@Loo02, Def. 6.1].
 
 ## MFK94
@@ -321,7 +321,7 @@
 [@Nik79] · [PDF](zotero://open-pdf/library/items/FETTDJYH)
 
 - Gives a sufficient lattice criterion for a subgroup of $O(L_{K3})$ to occur on cohomology as a finite group of symplectic automorphisms: the orthogonal complement of its invariant lattice is negative definite, root-free and of rank at most $18$ [@Nik79, §4, Thm. 4.3].
-- Determines the fixed-point data for finite abelian symplectic groups [@Nik79, §5].
+- Determines the fixed-point data for a finite abelian group $G$ of order $m$ of automorphisms preserving $\omega_X\in H^{2,0}(X)$. The stabilizer $G_x$ of a fixed point is cyclic, generated by an element acting as $\operatorname{diag}(\zeta,\zeta^{-1})$ with $\zeta$ a primitive $\lvert G_x\rvert$-th root of unity, and $X/G$ has an $A_{\lvert G_x\rvert-1}$ singularity there. If $k_i$ points have the cyclic subgroup $G_i\ne1$ of order $m_i$ as stabilizer, then $24(m-1)=\sum_i k_i(m_i^2-1)$ and $(m/m_i)\mid k_i$; an element of prime order $p$ has $24/(p+1)$ fixed points and $2\le p\le7$ [@Nik79, §5, (5.2) and case 1]. A nontrivial such $G$ is $\mathbf Z/m$ with $2\le m\le8$, $(\mathbf Z/2)^k$ with $k=2,3,4$, $(\mathbf Z/3)^2$, $\mathbf Z/2\times\mathbf Z/4$, $(\mathbf Z/4)^2$ or $\mathbf Z/2\times\mathbf Z/6$ [@Nik79, Thm. 6.3].
 
 ## Sca87
 
@@ -334,8 +334,8 @@
 
 [@Ste91] · [PDF](zotero://open-pdf/library/items/USRNMNIP)
 
-- Gives representatives of primitive isotropic lines under the arithmetic group for degree-two Enriques surfaces. There are five zero-cusps [@Ste91, Prop. 4.2.3 and Rem. 4.2.4].
-- Describes the modular curves associated with primitive isotropic planes [@Ste91, §4.3, (4.3.16)–(4.3.17)]. Records which of the five zero-cusps lie on each curve [@Ste91, Diagram (4.4)].
+- For degree-two Enriques surfaces, every primitive isotropic vector of $L_-$ is equivalent under the arithmetic group to one of $e$, $e'$, $e'+f'+\omega$, $e'+2f'+\alpha$, $2e+2f+\alpha$, where $e,f$ and $e',f'$ are the standard bases of the $\mathbf H$ and $\mathbf H(2)$ summands and $\omega,\alpha\in E_8(-2)$ have $\omega^2=-4$, $\alpha^2=-8$. So there are five zero-cusps, numbered $1,\dots,5$ in this order [@Ste91, Prop. 4.2.3, Rem. 4.2.4 and Rem. 4.3.15].
+- The modular curve of a primitive isotropic plane $F$ is the closure of the one-dimensional boundary component it defines, with group $\Gamma(F)=N_\Gamma(F)/Z_\Gamma(F)$. For the four planes $F=\mathbf Ze+\mathbf Zv$ with $(v,L_-)=2\mathbf Z$, of types $E_8$, $D_8$, $A_7\oplus A_1$ and $E_7\oplus A_1$, $\Gamma(F)\cap SL(F)=\Gamma^1(2)$ and the curve is $\widehat H/\Gamma^1(2)$ with no cusps identified [@Ste91, (4.3.16)]. For the planes of cusp types $\{2,4,5\}$, $\{4,5\}$, $\{3,5\}$, $\{3,4\}$, $\{5,5\}$ the group $\Gamma(F)\cap SL(F)$ is $\Gamma(2)$, $\Gamma^1(2)$, $\Gamma^1(2)$, $\Gamma^1(2)$, $SL_2(\mathbf Z)$ [@Ste91, (4.3.17)]. A zero-cusp $[\mathbf Zv]$ lies on the curve of $[F]$ exactly when $F$ contains a vector $\Gamma$-equivalent to $v$, and the nine curves have cusp sets $\{1,2\}$, $\{1,3\}$, $\{1,4\}$, $\{1,5\}$, $\{2,4,5\}$, $\{3,4\}$, $\{3,5\}$, $\{4,5\}$, $\{5,5\}$ [@Ste91, §4.4 and Diagram (4.4)].
 
 ## Vie95
 
@@ -348,5 +348,5 @@
 
 [@Zan23] · [PDF](zotero://open-pdf/library/items/5ERJNJUQ)
 
-- Gives the GIT stability criteria for an index-two Halphen pencil according as the cubic supporting its double member is smooth or singular. The criteria distinguish Kodaira fiber types and test simultaneous destabilization of plane members [@Zan23, Thms. 1.4–1.5].
+- Writes an index-two Halphen pencil as $\lambda B+\mu(2C)=0$, with $C$ the unique cubic through the nine base points and $B$ the curve of a non-multiple fiber of the rational elliptic surface $Y$, and gives its GIT stability under $SL(V)$ in $\mathcal P_6=Gr(2,S^6V^*)$ [@Zan23, §1, paragraphs preceding Thm. 1.4]. When $C$ is smooth, the pencil is stable if and only if all fibers of $Y$ are reduced; or $Y$ has exactly one non-multiple fiber of type $I_n^*$ or $IV^*$; or $Y$ has exactly one non-multiple fiber of type $II^*$ or $III^*$ and $B$ is semistable; or $Y$ has two fibers of type $I_0^*$ and no one-parameter subgroup destabilizes the two corresponding curves simultaneously [@Zan23, Thm. 1.4]. When $C$ is singular, it is stable if and only if all fibers of $Y$ are reduced; or $Y$ has a non-multiple non-reduced fiber whose curve $B$ is semistable and no one-parameter subgroup destabilizes $2C$ and $B$ simultaneously; or $Y$ has a fiber of type $IV^*$ and $B$ is unstable [@Zan23, Thm. 1.5].
 - Uses $\operatorname{lct}(\mathbf P^2,2C)=1/2$ for the double cubic to show that a pencil which fails stability has a nonreduced fiber on its rational elliptic surface [@Zan23, Prop. 4.9].

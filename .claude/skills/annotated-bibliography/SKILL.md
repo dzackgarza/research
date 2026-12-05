@@ -68,7 +68,7 @@ Looking only at the citation to Prop. 8.1 would miss the independent check of th
 
 **Good — `## Loo02`, then `[@Loo02]`:**
 
-- For a cone \(\sigma\) of a decomposition \(\Sigma\), the common zero set of the real linear forms that are nonnegative on a cone \(\tau\ge\sigma\) of \(\Sigma\) meeting \(C\) and zero on \(\sigma\) does not depend on \(\tau\). This is the \(\Sigma\)-support space of \(\sigma\) [@Loo02, Lemma-Def. 4.5].
+- Let \(C\) be a connected component of \(\{x\in L(\mathbf R):x\cdot x>0\}\) for a \(\mathbf Q\)-form on \(L\) of signature \((1,\dim L-1)\), and \(\Sigma\) a \(\Gamma\)-invariant locally rational decomposition of the convex hull \(C_+\) of \(L(\mathbf Q)\cap\overline C\) [@Loo02, Defs. 4.2 and 4.4]. For a cone \(\sigma\) of \(\Sigma\), the common zero set of the real linear forms that are nonnegative on a cone \(\tau\ge\sigma\) of \(\Sigma\) meeting \(C\) and zero on \(\sigma\) does not depend on \(\tau\). This is the \(\Sigma\)-support space of \(\sigma\) [@Loo02, Lemma-Def. 4.5].
 - Defines an admissible decomposition of the conical locus: a \(\Gamma\)-invariant collection \(\Sigma\) of cones that decomposes each \(C_{I,+}\), for \(I\) a \(\mathbf Q\)-isotropic line, into locally rational cones, such that for each \(\mathbf Q\)-isotropic plane \(J\) the support space of \(C_{J,+}\) relative to \(\Sigma|C_{I,+}\), as a subspace of \(J^\perp\) containing \(J\), is the same for every \(\mathbf Q\)-isotropic line \(I\subset J\) [@Loo02, Def. 6.1].
 
 Each line states the definition, so a reader can check a decomposition against it without opening the paper. The locator then takes the reader to the proofs. [Loo02 source](zotero://open-pdf/library/items/BC55UPDX)
