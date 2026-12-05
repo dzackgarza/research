@@ -20,3 +20,33 @@ def chapters(page: pathlib.Path) -> list[pathlib.Path]:
 def page_text(page: pathlib.Path) -> str:
     """The text of a page, with the chapter files joined in book order."""
     return "\n".join(path.read_text(encoding="utf-8") for path in chapters(page))
+
+
+def replay_historical_coble_probe(stem: str, revision: str) -> str:
+    """Replay a source-reading report against the committed manuscript it inspected."""
+    import subprocess
+    import sys
+    import tempfile
+
+    root = WRITING.parent
+    probe = f"computations/reports/coble_658-{stem}-probe.py"
+    transcript = probe.replace(".py", "-run.txt")
+    sources = [
+        probe,
+        "writing/coble/lattices-and-moduli/lattices.md",
+        "writing/coble/cusp-correspondence/enriques-to-coble-cusp-correspondence.md",
+    ]
+    scratch = root / ".scratch"
+    scratch.mkdir(exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=scratch) as directory:
+        checkout = pathlib.Path(directory)
+        for relative in sources:
+            target = checkout / relative
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_bytes(subprocess.check_output(
+                ["git", "show", f"{revision}:{relative}"], cwd=root
+            ))
+        output = subprocess.check_output([sys.executable, str(checkout / probe)], cwd=checkout)
+    original = subprocess.check_output(["git", "show", f"{revision}:{transcript}"], cwd=root)
+    assert output == original == (root / transcript).read_bytes()
+    return output.decode("utf-8")

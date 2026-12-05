@@ -260,6 +260,26 @@ $B$ is odd unimodular, so $\Orth(B)$ is transitive on its primitive isotropic ve
 *The groups of item 3.* The full orthogonal group is transitive on primitive isotropic vectors (@thm:unpolarized-cusps). By @thm:gamma-co-is-the-stack-monodromy the actual unpolarized stack group is $\Orth^+(T_\Co)$ and the actual degree-two stack group is $R_{\gent}\cap\Orth^+(T_\Co)$; these differ from the invariant-marked group. For every primitive isotropic line $\ell$, @lem:odd-unimodular-isotropic-splitting gives an orthogonal splitting $B=P\perp M$ with $\ell\subset P$ and $P\cong I_{1,1}$. The isometry $t=-\id_P\perp\id_M$ belongs to $K$, since it is the identity modulo $2B$, stabilizes $\ell$, and has real spinor sign $-1$ by @lem:minus-identity-spinor-norm. For every subgroup $K\leq\Gamma\leq\Orth(B)$, replacing any negative-sign $g$ carrying $\ell$ to another line by $gt$ gives a positive-sign isometry in $\Gamma$ with the same image of $\ell$. In particular $\Orth^+(T_\Co)$ has the full group's one line orbit. The same argument applies to $R_{\gent}$, and its number of line orbits is its number of finite $P$-orbits by the intermediate-group assertion just proved. The labelled presentation’s central sign question (@qst:gamma-co-sign-is-realised) is immaterial for unoriented line orbits, since the two signs fix every line.
 :::
 
+::: {.corollary #cor:coble-stable-cusp-action title="The kernel of the action on stable cusp lines"}
+
+For any $H\leq\Orth^+(T_\Co)$ the following are equivalent:
+
+1. $\rho(H)=\{\id\}$;
+2. $H$ fixes every one of the $527$ nonzero isotropic classes of $A_{T_\Co}$;
+3. $H$ fixes each of the $527$ $0$-cusps of the stable quotient $\bD(T_\Co)/\widetilde\Orth^+(T_\Co)$;
+4. $[H:H\cap\widetilde\Orth^+(T_\Co)]=1$.
+
+For the universal unmarked group $\Gamma_\Co$ and the actual degree-two group $\Gamma_{\Co,2}$ the index in (4) is, respectively, $46\,998\,591\,897\,600$ and $696\,729\,600$. In particular neither satisfies (1)--(4).
+:::
+
+::: {.proof}
+
+The equivalence of (1) and (2) is @prop:coble-isotropic-action-faithful. For a primitive isotropic vector $v$ and $g\in H$, $[g(v)/2]=\rho(g)[v/2]$. The bijection of @thm:coble-zero-cusp-count(2) is therefore equivariant; $H$ acts on its domain because the stable positive group is normal in $\Orth^+(T_\Co)$. This proves (2) if and only if (3). The kernel of $\rho|_H$ is $H\cap\widetilde\Orth^+(T_\Co)$ since $H\leq\Orth^+(T_\Co)$, so the first isomorphism theorem gives $[H:H\cap\widetilde\Orth^+(T_\Co)]=\abs{\rho(H)}$, proving (1) if and only if (4).
+
+For the two actual groups use @thm:gamma-co-is-the-stack-monodromy. The reduction of $\Orth^+(T_\Co)$ is all of $\Orth(q_{T_\Co})$ (@thm:two-elementary-surjectivity and @prop:gamma-co-reflective-set(2)), whose order is @prop:coble-discriminant-group. The degree-two group reduces onto $P$ by @lem:coble-monodromy-reverse-reduction, of order $696\,729\,600$ by @prop:gamma-co-images(3) and @prop:coble-discriminant-group. The latter finite group has the four nonzero isotropic orbits of sizes $2,120,135,270$ by @thm:coble-heegner-finite-orbits(2) and the identification $G_\Co=P$ in @thm:coble-integral-lifting-fibre(4)(b).
+:::
+
+
 ::: {.remark #rmk:coble-zero-cusp-count-subgroups title="The $0$-cusp count for $R_{\gent}$ and $\Gamma_{\Co,2}$"}
 
 In @thm:coble-zero-cusp-count(3), the count for $R_{\gent}=\rho^{-1}(P)$ is four by @thm:cusp-lifting(1) and @prop:coble-cong-point-stabilizer. By the integral sign correction of @thm:o2-positive-parabolic-families and the actual stack group identification, the degree-two arithmetic quotient has the same four line orbits.

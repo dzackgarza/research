@@ -1,23 +1,4 @@
-"""Red test first: the nodal-pair reading that decides item 1e is on no page.
-
-LEMMA.  The record of the one-node construction (computations/reports/smwo_direct-period.md,
-Theorem E) states that the monodromy image G1 contains the nodal-pair transformations with
-s = delta + delta', e = delta - delta', s^2 = e^2 = -4, and that "the nodal-pair products ...
-act on T_Co as the reflection in a class e of square -4".  The parenthesised (w_s, w_e) of that
-item is the block decomposition of the single element w_delta w_delta', not a pair of monodromy
-elements: w_delta alone does not preserve the summands S_Co, T_Co.
-
-That element acts on T_Co as the reflection w_e in a (-4)-class.  By the page's own
-@prop:gamma-co-reflective-set(3), s_v for v^2 = -4 lies in O^+(T_Co) and NOT in ker rho_{T_Co},
-so Gamma_Co is not contained in the discriminant kernel: item 1e is FALSE, and with it the
-Gamma_Co form of the strong lifting (@prop:gamma-co-strong-lifting, (1) <=> (2)) and the forward
-half Gamma_Co <= O~^+(T_Co) of @conj:gamma-co-stable.
-
-The probe computes the block identity from scratch, the integrality and spinor sign of w_e, and
-its non-trivial action on A_{T_Co}.  This test is RED because no page records the consequence.
-
-Run standalone (``python3 tests/engineering/test_coble_658_nodal_pair.py``) or under pytest.
-"""
+"""Check the arithmetic reflection witness and the precise geometric hypotheses of its interpretation."""
 
 from __future__ import annotations
 
@@ -27,27 +8,9 @@ import pathlib
 
 from book_pages import page_text
 
-try:
-    import pytest
-except ImportError:                         # pragma: no cover
-    pytest = None
-
-
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-RED_NAME = "test_the_nodal_pair_monodromy_is_on_a_page"
 PROBE = ROOT / "computations/reports/coble_658-nodal-pair-refutation-probe.py"
 TRANSCRIPT = ROOT / "computations/reports/coble_658-nodal-pair-refutation-probe-run.txt"
-
-
-def _red(fn):
-    if pytest is None:
-        return fn
-    return pytest.mark.xfail(
-        strict=True,
-        reason="research#658 item 1e is refuted: the nodal-pair monodromy acts on T_Co as the "
-               "reflection in a (-4)-class, which lies outside the discriminant kernel. No page "
-               "records it. Remove this marker when one does.",
-    )(fn)
 
 
 def test_the_record_is_as_quoted():
@@ -71,53 +34,36 @@ def test_the_block_identity_is_computed():
     assert "verdict: item 1e is FALSE." in out
 
 
-@_red
 def test_the_nodal_pair_monodromy_is_on_a_page():
-    for path in sorted((ROOT / "writing").rglob("*.md")):
-        text = path.read_text(encoding="utf-8", errors="replace")
-        for line in text.splitlines():
-            if "nodal-pair" in line and ("(-4)" in line or "square $-4$" in line) and "monodromy" in line:
-                return
-    raise AssertionError(
-        "no page records that the nodal-pair monodromy acts on T_Co as the reflection in a "
-        "(-4)-class, hence lies outside the discriminant kernel and refutes item 1e"
-    )
+    lattices = page_text(ROOT / "writing/coble/lattices-and-moduli/lattices")
+    start = lattices.index("#rmk:gamma-co-nodal-pair-proposal")
+    body = lattices[start:lattices.index("\n:::", start)]
+    assert "If a two-node degeneration has commuting Picard--Lefschetz reflections" in body
+    assert "square $-4$" in body
+    assert "integral component-preserving reflection with nontrivial discriminant action" in body
+    assert "Every integral negative-norm reflection" in body
+    assert "@thm:gamma-co-is-the-stack-monodromy" in body
 
 
 def test_the_argument_is_a_proposal_that_names_its_missing_inputs():
-    """The reviewer's condition on main: the (-4)-reflection stays, as a proposal with named gaps."""
     lattices = page_text(ROOT / "writing/coble/lattices-and-moduli/lattices")
-
-    def block(label):
-        start = lattices.index("#" + label)
-        body = lattices.index("\n", start) + 1
-        return lattices[body:lattices.index("\n:::", body)]
-
-    conj = block("conj:gamma-co-stable")
-    assert "is false" not in conj, "the conjecture is open; it may not be marked refuted"
-
-    proposal = block("rmk:gamma-co-nodal-pair-proposal")
-    assert "smw0o7jbf/m5" in proposal, "the off-main derivation must be named as missing"
-    assert "restrict ourselves to these classical examples" in proposal, "DK13's scope must be named"
-    assert "a singular Coble quotient in the book's sense" in proposal
-    assert "says nothing about whether the one-node members lie in the same open subset" in proposal
-    assert "contained in $\\Gamma_\\Co$" in proposal, "the containment step must be named"
-    assert "proposal, not a theorem" in proposal
+    start = lattices.index("#rmk:gamma-co-nodal-pair-proposal")
+    body = lattices[start:lattices.index("\n:::", start)]
+    assert "requires a family of Coble covers, the two smoothing parameters" in body
+    assert "comparison of its integral transport with the product of reflections" in body
+    assert "[@DK13, Proposition 3.2] alone supplies neither the family nor its local transport" in body
+    assert "its monodromy is contained in the universal monodromy by functoriality" in body
+    assert "specified loop" in body or "specified such loop" in body
 
 
 def test_the_classical_model_cannot_host_the_witness():
-    """The proposal's gap 2 has a reason: in DK13's model the node classes lie in M_X, orthogonal to T_Co."""
     lattices = page_text(ROOT / "writing/coble/lattices-and-moduli/lattices")
     start = lattices.index("#rmk:gamma-co-nodal-pair-proposal")
-    body = lattices[start:lattices.index("\n:::", lattices.index("\n", start))]
-    assert "M_X\\cong\\generators{2}\\oplus\\generators{-2}" in body
-    assert "acts as the identity on $T_\\Co$" in body
-    assert "they are not vanishing classes" in body
-    assert "neither produced nor excluded by it" in body
-    assert "a met divisor of square $-4$ would give an element outside" in body
-    assert "*(MG)* is where the work is" in body
-    assert "an input, not a result of this book" in body
-    assert "cons:lefschetz-periods" in body
+    body = lattices[start:lattices.index("\n:::", start)]
+    assert r"classes $e_0,\dots,e_{10}$ span the invariant lattice $M_X$" in body
+    assert r"their reflections restrict to the identity on $T_\Co=M_X^\perp$" in body
+    assert r"perpendicular to $M_X$ and lie in $T_\Co$" in body
+    assert "they are not the persistent classes" in body
 
 
 def test_the_gap_ledger_states_what_the_conditionality_reduces_to():
@@ -131,61 +77,31 @@ def test_the_gap_ledger_states_what_the_conditionality_reduces_to():
 
 
 def test_the_cusp_correspondence_from_f_co_descends_under_the_lifting():
-    """The stage question needs a map on Gamma_Co cusps, not only on the stable ones."""
-    page = (ROOT / "writing/coble/cusp-correspondence/enriques-to-coble-cusp-correspondence.md").read_text(
-        encoding="utf-8")
+    page = (ROOT / "writing/coble/cusp-correspondence/enriques-to-coble-cusp-correspondence.md").read_text(encoding="utf-8")
     start = page.index("#prop:cusp-correspondence-descends")
-    block = page[start:page.index("\n:::", page.index("\n", start))]
-    assert "@conj:gamma-co-stable" in block
-    assert "Gamma_\\Co\\backslash" in block or "\\Gamma_\\Co\\backslash" in block
-    assert "Ext}(\\Gamma_\\Co)\\subseteq\\Gamma_{\\En,2}" in block
-    proof = page[start:start + 2000]
-    assert "@cor:coble-lifting-under-conjecture" in proof
+    block = page[start:page.index("\n:::", start)]
+    assert r"$G\le R_\Gamma$" in block
+    assert r"G\backslash I(T_\Co)\longrightarrow\Gamma\backslash I(\ten)" in block
+    assert "invariant-marked stack and the labelled presentation" in block
+    assert "respective unmarked and degree-two Coble monodromy groups" in block
+    assert "@cor:coble-lifting-under-conjecture" in page[start:start+2000]
 
 
 def test_the_upstairs_theorem_and_its_consequences():
-    """The generation is a theorem; which inclusion it proves, which it refutes, is stated."""
     lattices = page_text(ROOT / "writing/coble/lattices-and-moduli/lattices")
-
-    def block(label):
-        start = lattices.index("#" + label)
-        body = lattices.index("\n", start) + 1
-        return lattices[body:lattices.index("\n:::", body)]
-
-    thm = block("thm:gamma-co-is-full")
-    assert "\\Gamma_\\Co=\\Orth(T_\\Co)" in thm
-    assert "[@DK13, Prop. 3.2, printed p. 513]" in thm
-
-    proof = lattices[lattices.index("#thm:gamma-co-is-full"):]
-    assert "SGA1, Exposé X, Corollaire 3.3, printed p. 213" in proof
-
-    cor = block("cor:gamma-co-inclusions")
-    assert "the *reverse* inclusion" in cor
-    assert "the *forward* inclusion" in cor
-    assert "fails" in cor
-
-    after = lattices[lattices.index("#cor:gamma-co-inclusions"):]
-    assert "whether its hypothesis is the book's reading" in after
-
-
-def _run_all() -> int:
-    items = [(name, fn) for name, fn in sorted(globals().items())
-             if name.startswith("test_") and callable(fn)]
-    failures = 0
-    for name, fn in items:
-        try:
-            fn()
-        except AssertionError as exc:
-            if name == RED_NAME:
-                print(f"RED  {name}: {exc}")
-                continue
-            failures += 1
-            print(f"FAIL {name}: {exc}")
-        else:
-            print(f"ok   {name}")
-    print(f"\n{len(items) - failures}/{len(items)} checks pass (1 red expected: the nodal-pair monodromy)")
-    return failures
+    start = lattices.index("#thm:gamma-co-is-full")
+    theorem = lattices[start:lattices.index("\n:::", start)]
+    assert r"\Gamma_\Co=\Orth^+(T_\Co)" in theorem
+    assert r"H=R_{\gent}\cap\Orth^+(T_\Co)" in theorem
+    assert "actual stack morphisms are not equivalences" in theorem
+    start = lattices.index("#cor:gamma-co-inclusions")
+    cor = lattices[start:lattices.index("\n:::", start)]
+    assert r"\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T_\Co)" in cor
+    assert "@cor:coble-invariant-marking-monodromy" in cor
+    assert "@thm:gamma-co-is-the-stack-monodromy" in cor
 
 
 if __name__ == "__main__":
-    raise SystemExit(1 if _run_all() else 0)
+    for name, test in sorted(globals().copy().items()):
+        if name.startswith("test_") and callable(test):
+            test()

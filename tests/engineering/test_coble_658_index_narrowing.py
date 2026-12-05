@@ -1,66 +1,28 @@
-"""Red test first: the index form of item 1e is not on any page.
+"""Exact discriminant indices for the two universal Coble monodromy groups.
 
-LEMMA.  Assume Gamma_Co <= Gamma_{Co,2} (thm:gamma-co-2-comparison(4), conditional on conj:gamma-co-stable)
-and let rho = rho_{T_Co}.  Then
-
-    [Gamma_Co : Gamma_Co cap O~+(T_Co)] = |rho(Gamma_Co)| divides |P| = 696,729,600,
-
-and item 1e -- Gamma_Co <= ker(rho) -- holds if and only if that index is 1.
-
-PROOF.  Gamma_{Co,2} = rho^{-1}(P) by def:gamma-co-groups(5), so rho(Gamma_Co) <= P.  The sign lemma puts
-Gamma_Co in O^+(T_Co), so Gamma_Co cap O~+(T_Co) = Gamma_Co cap ker(rho) = ker(rho|_{Gamma_Co}), and the
-first isomorphism theorem gives the index as |rho(Gamma_Co)|.  The order of P is the book's two numbers:
-|O(q_{T_Co})| = 46,998,591,897,600 (prop:coble-discriminant-group) and [O(T_Co) : R_{gent}] = 2^7*17*31 =
-67,456 (thm:gamma-co-2-comparison(3)), so |P| = 46,998,591,897,600 / 67,456 = 696,729,600 = 2^14*3^5*5^2*7,
-which the probe checks exactly.  []
-
-So item 1e is not an infinite question: the index is a divisor of 696,729,600, and the item is the
-statement that it equals 1.
-
-This test is RED because no page states the index form.
+Retain the historical transcript as an arithmetic control, and check the current
+proved result independently of the historical conjectural group identification.
 """
 
 from __future__ import annotations
 
 import pathlib
 
-try:
-    import pytest
-except ImportError:                         # pragma: no cover
-    pytest = None
-
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-RED_NAME = "test_the_index_form_is_on_a_page"
 
 
-def _red(fn):
-    if pytest is None:
-        return fn
-    return pytest.mark.xfail(
-        strict=True,
-        reason="research#658 item 1e: given Gamma_Co <= Gamma_{Co,2}, the item is "
-               "[Gamma_Co : Gamma_Co cap O~+(T_Co)] = |rho(Gamma_Co)| = 1, an index dividing "
-               "696,729,600. No page states it. Remove this marker when one does.",
-    )(fn)
-
-
-@_red
 def test_the_index_form_is_on_a_page():
-    # the record must tie the bound to Gamma_Co's own index: a line carrying 696,729,600 together with
-    # [Gamma_Co : Gamma_Co cap O~+(T_Co)] or |rho(Gamma_Co)|.  Mentions of the same number elsewhere
-    # (for Gamma^Hdg_Co, for Gamma^theta_Co) do not carry the item.
-    for path in sorted((ROOT / "writing").rglob("*.md")):
-        text = path.read_text(encoding="utf-8", errors="replace")
-        for line in text.splitlines():
-            if "696" not in line or "729" not in line or "600" not in line:
-                continue
-            if "Gamma_\\Co : " in line or "rho(Gamma_\\Co)" in line or "rho_{T_\\Co}(Gamma_\\Co)" in line:
-                return
-    raise AssertionError(
-        "no page records that item 1e is the index statement "
-        "[Gamma_Co : Gamma_Co cap O~+(T_Co)] = |rho(Gamma_Co)| = 1, the index dividing 696,729,600"
-    )
+    page = ROOT / "writing/coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group/integral-cusp-lifting.md"
+    text = page.read_text(encoding="utf-8")
+    block = text.split("#cor:coble-stable-cusp-action", 1)[1].split("::: {.remark", 1)[0]
+    assert r"$\Gamma_\Co$ and the actual degree-two group $\Gamma_{\Co,2}$" in block
+    assert r"$46\,998\,591\,897\,600$ and $696\,729\,600$" in block
+    assert r"[H:H\cap\widetilde\Orth^+(T_\Co)]=\abs{\rho(H)}" in block
+    assert "@thm:gamma-co-is-the-stack-monodromy" in block
+    assert "@lem:coble-monodromy-reverse-reduction" in block
+    assert "@prop:coble-discriminant-group" in block
+    assert 46_998_591_897_600 == 67_456 * 696_729_600
 
 
 def test_the_arithmetic_is_checked():
@@ -88,14 +50,11 @@ def _run_all() -> int:
         try:
             fn()
         except AssertionError as exc:
-            if name == RED_NAME:
-                print(f"RED  {name}: {exc}")
-                continue
             failures += 1
             print(f"FAIL {name}: {exc}")
         else:
             print(f"ok   {name}")
-    print(f"\n{len(items) - failures}/{len(items)} checks pass (1 red expected: the index form)")
+    print(f"\n{len(items) - failures}/{len(items)} checks pass")
     return failures
 
 

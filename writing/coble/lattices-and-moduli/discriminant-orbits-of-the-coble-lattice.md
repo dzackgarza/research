@@ -276,6 +276,16 @@ Witt's extension theorem for nondegenerate quadratic forms over a field states t
 The zero class is fixed, and by @prop:coble-q-fibers there are $528 - 1 = 527$ nonzero singular vectors.
 :::
 
+::: {.proposition #prop:coble-isotropic-action-faithful title="Faithfulness on nonzero isotropic discriminant classes"}
+
+An isometry of $(A_{T_\Co},q_{T_\Co})$ is the identity if and only if it fixes each of its $527$ nonzero isotropic classes.
+:::
+
+::: {.proof}
+
+By @prop:coble-discriminant-group restriction to $A^0=A_{E_{10}(2)}$ is injective. Under @lem:even-unimodular-mod-two-form, $A^0=(U/2U)\perp(E_8/2E_8)$ with quadratic form $\bar q_{E_{10}}$. For the hyperbolic basis $e,f$ of $U$, the classes $\bar e,\bar f$ are isotropic and $\bar q_{E_{10}}(\bar e+\bar f)=1$. For each $x\in E_8/2E_8$ with $\bar q_{E_8}(x)=1$, the vector $x+\bar e+\bar f$ is isotropic by orthogonality. Thus every vector of $E_8/2E_8$ is either isotropic itself or a sum of three isotropic vectors. Together with $\bar e,\bar f$ these vectors span $A^0$ over $\bF_2$. An isometry fixing the $527$ nonzero isotropic classes fixes $A^0$ pointwise and hence is the identity by injectivity of restriction. The converse is immediate.
+:::
+
 ## Finite-order integral lifting and finite automorphisms
 
 ::: {.question #qst:coble-exact-order-discriminant-lifts title="Which finite discriminant actions lift with their exact order?"}

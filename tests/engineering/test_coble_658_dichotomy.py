@@ -1,20 +1,7 @@
-"""Red test first: the dichotomy between item 1e and the book's computed group is on no page.
+"""The actual monodromy groups act nontrivially on the isotropic classes.
 
-LEMMA.  Let rho = rho_{T_Co}.  Then either rho(Gamma_Co) = 1 (item 1e holds) or rho(Gamma_Co) contains a
-nontrivial element that moves some nonzero isotropic class of A_{T_Co}.  Consequently the book's computed
-group cannot be the image: if rho(Gamma_Co) = G_Co, the group of thm:coble-heegner-finite-orbits(2) of order
-|W(E_8)| with orbits [1, 2, 120, 135, 270] on the 528 classes, then item 1e is FALSE.
-
-PROOF.  If rho(Gamma_Co) != 1 it has a nontrivial element g, and by
-coble_658-isotropic-separates-probe.py an isometry of (A_{T_Co}, q) that fixes every nonzero isotropic class
-is the identity; so g moves one.  G_Co is nontrivial -- its orbits on the nonzero isotropic classes have
-lengths 2, 120, 135, 270 (thm:coble-heegner-finite-orbits(2)) -- so taking rho(Gamma_Co) = G_Co puts a
-class-moving element in the image, which is the negation of item 1e.  []
-
-So the book's finite computation does not support item 1e; if anything it exhibits the shape of a
-counterexample, and the open question is whether the monodromy's image is that group or the trivial one.
-
-This test is RED because no page states the dichotomy.
+Retain the historical transcript as an arithmetic control, and check the current
+proved result independently of the historical conjectural group identification.
 """
 
 from __future__ import annotations
@@ -23,27 +10,9 @@ import pathlib
 
 from book_pages import page_text
 
-try:
-    import pytest
-except ImportError:                         # pragma: no cover
-    pytest = None
-
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 PAGE = ROOT / "writing/coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group"
-RED_NAME = "test_the_dichotomy_is_on_a_page"
-
-
-def _red(fn):
-    if pytest is None:
-        return fn
-    return pytest.mark.xfail(
-        strict=True,
-        reason="research#658 item 1e: rho(Gamma_Co) is either trivial or contains an element moving a "
-               "nonzero isotropic class; so rho(Gamma_Co) = G_Co (order |W(E_8)|, orbits "
-               "[1,2,120,135,270]) would FALSIFY item 1e. No page states the dichotomy. Remove this marker "
-               "when one does.",
-    )(fn)
 
 
 def test_the_book_s_orbit_computation_is_as_quoted():
@@ -52,17 +21,16 @@ def test_the_book_s_orbit_computation_is_as_quoted():
     assert "has order $\\abs{W(E_8)} = 696\\,729\\,600$" in text
 
 
-@_red
 def test_the_dichotomy_is_on_a_page():
-    for path in sorted((ROOT / "writing").rglob("*.md")):
-        text = path.read_text(encoding="utf-8", errors="replace")
-        for line in text.splitlines():
-            if "G_\\\\Co" in line and "rho" in line and ("false" in line.lower() or "falsif" in line.lower()):
-                return
-    raise AssertionError(
-        "no page records that rho(Gamma_Co) = G_Co would falsify item 1e, since G_Co has orbits of lengths "
-        "2, 120, 135, 270 on the nonzero isotropic classes and a nontrivial isometry moves one"
-    )
+    text = (PAGE / "integral-cusp-lifting.md").read_text(encoding="utf-8")
+    block = text.split("#cor:coble-stable-cusp-action", 1)[1].split("::: {.remark", 1)[0]
+    assert "neither satisfies (1)--(4)" in block
+    assert "@thm:gamma-co-is-the-stack-monodromy" in block
+    assert "@prop:coble-isotropic-action-faithful" in block
+    assert "four nonzero isotropic orbits of sizes $2,120,135,270$" in block
+    assert r"$G_\Co=P$" in block
+    assert "@thm:coble-integral-lifting-fibre(4)(b)" in block
+    assert sum((2, 120, 135, 270)) == 527
 
 
 def test_the_dichotomy_is_computed():
@@ -91,14 +59,11 @@ def _run_all() -> int:
         try:
             fn()
         except AssertionError as exc:
-            if name == RED_NAME:
-                print(f"RED  {name}: {exc}")
-                continue
             failures += 1
             print(f"FAIL {name}: {exc}")
         else:
             print(f"ok   {name}")
-    print(f"\n{len(items) - failures}/{len(items)} checks pass (1 red expected: the dichotomy)")
+    print(f"\n{len(items) - failures}/{len(items)} checks pass")
     return failures
 
 
