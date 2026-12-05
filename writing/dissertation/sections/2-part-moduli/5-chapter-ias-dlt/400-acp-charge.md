@@ -5,7 +5,7 @@
 The components of certain singular fibers in degenerations are naturally described as log Calabi–Yau surfaces, also known as anticanonical pairs.
 
 ::: {.definition title="Anticanonical Pairs" #def:anticanonical-pairs}
-Let $V$ be a smooth projective rational surface, and let $D = \sum_j D_j$ be a reduced divisor on $V$ with simple normal crossings.
+Let $V$ be a smooth projective rational surface, and let $D = \sum_j D_j$ be a reduced divisor on $V$ that is either a smooth elliptic curve or a nodal cycle of rational curves (including an irreducible nodal rational curve).
 The pair $(V, D)$ is called an *anticanonical pair* if the log canonical divisor is $\QQ$-linearly trivial:
 
 \begin{align*}
@@ -19,26 +19,27 @@ The following is a numerical invariant that measures the deviation of an antican
 
 ::: {.definition title="Charge of an Anticanonical Pair" #def:charge-anticanonical-pair}
 Let $(V, D = \sum_j D_j)$ be an anticanonical pair.
-The *charge* of the pair is defined as
+For the complex rational pairs considered here, define the *charge* as the topological Euler characteristic of the complement. This extends the rational-cycle definition of Friedman and Miranda [@FM83, Def. 3.1] to the smooth elliptic boundary:
 
 \begin{align*}
-Q(V, D) \definedas  12 - \sum_j (D_j^2 + 3).
+Q(V, D) \definedas \chi_{\mathrm{top}}(V\setminus D) = 12 - D^2 - \chi_{\mathrm{top}}(D).
 .\end{align*}
 
-This quantity is a non-negative integer for all anticanonical pairs and is zero if and only if the pair $(V, D)$ is toric.
+The equality follows from additivity of the Euler characteristic and Noether's formula, since $V$ is rational and $D^2=K_V^2$. For a rational-cycle boundary, nonnegativity and the characterization of charge zero by toricity are [@FM83, Lem. 3.5; @Fri15, Lem. 2.7]. For a smooth elliptic boundary, $\chi_{\mathrm{top}}(D)=0$ and $K_V^2\leq 9$ (contract to a minimal rational surface), so the charge is at least $3$.
 :::
 
-The definition of charge can be restated using the adjunction formula, depending on the geometry of the boundary divisor $D$.
+The following formulas use $\chi_{\mathrm{top}}(D)=n$ for a cycle of $n$ rational curves (including the nodal one-component case), and $D^2=\sum_jD_j^2+2n$ for $n\geq2$.
 
 ::: {.definition title="Alternative Formulas for Charge" #def:charge-alt-formulas}
 Let $(V, D)$ be an anticanonical pair.
 If $D = \sum_j D_j$ is a nodal cycle of $n \ge 2$ rational components, the charge is $Q(V, D) = 12 + \sum_j (-D_j^2 - 3)$.
-If $D$ is an irreducible nodal curve, the charge is $Q(V, D) = 11 - D^2$.
+If $D$ is an irreducible nodal curve, the charge is $Q(V, D) = 11 - D^2$ [@FM83, Def. 3.1].
+If $D$ is a smooth elliptic curve, the charge is $Q(V,D)=12-D^2$.
 :::
 
 #### Toric Models and Blowups
 
-Rational anticanonical pairs can be constructed from toric pairs via a sequence of two fundamental types of birational modifications.
+For rational-cycle anticanonical pairs, toric models use two fundamental types of birational modifications.
 
 ::: {.definition title="Corner and Interior Blowups" #def:corner-interior-blowups}
 Let $(V, D)$ be an anticanonical pair.
@@ -47,32 +48,31 @@ Let $(V, D)$ be an anticanonical pair.
   If $\pi: V' \to V$ is such a blowup and $D'$ is the reduced total transform of $D$, then $(V', D')$ is an anticanonical pair with its charge preserved: $Q(V', D') = Q(V, D)$.
 
 - An *interior blowup* is the blowup of $V$ at a smooth point of a component of $D$.
-  If $D''$ is the union of the proper transform of $D$ and the exceptional divisor, then $(V'', D'')$ is an anticanonical pair whose charge increases by one: $Q(V'', D'') = Q(V, D) + 1$.
+  If $D''$ is the strict transform of $D$ (excluding the exceptional divisor), then $(V'', D'')$ is an anticanonical pair whose charge increases by one: $Q(V'', D'') = Q(V, D) + 1$. At a smooth boundary point, $K_{V''}=\pi^*K_V+E$ and $D''=\pi^*D-E$, so $K_{V''}+D''=\pi^*(K_V+D)$. Including $E$ would destroy this identity. The corresponding rational-cycle blowup formulas are [@FM83, Lem. 3.3].
 :::
 
-Any rational anticanonical pair can be obtained from a toric pair (which has charge 0) by a sequence of corner blowups followed by a sequence of interior blowups [@GHK15].
-In the context of K3 surface degenerations, these local invariants are subject to a global conservation law discovered by Friedman and Morrison.
+For a rational-cycle pair $(V,D)$, Gross, Hacking and Keel prove that after corner blowups $(V',D')\to(V,D)$ the resulting pair admits a toric model $(V',D')\to(\bar V,\bar D)$ contracting curves from interior blowups, with boundary isomorphism (Mirror symmetry for log Calabi–Yau surfaces I, [Prop. 1.3](https://arxiv.org/abs/1106.4977)). This is a two-arrow diagram, not a claim that $(V,D)$ itself is obtained from a toric pair by blowups alone. It does not apply to the smooth elliptic boundary.
+For Type III K3 degenerations the rational-cycle charges satisfy the conservation law of Friedman and Miranda.
 
-::: {.theorem title="Friedman–Morrison Charge Theorem for Type $\III$ Degenerations" #thm:friedman-morrison-charge}
-Let $\mcx \to \Delta$ be a Type $\III$ Kulikov degeneration of K3 surfaces, with $\mcx_0$ $\mcx_0 = \bigcup_{i=1}^n V_i$.
-For each component $V_i$, let $D_i = V_i \cap \overline{(\mcx_0 \setminus V_i)}$ be its boundary divisor, so that $(V_i, D_i)$ is an anticanonical pair.
+::: {.theorem title="Friedman–Miranda Charge Theorem for Type $\III$ Degenerations" #thm:friedman-morrison-charge}
+Let $\mcx \to \Delta$ be a Type $\III$ Kulikov degeneration of K3 surfaces, with $\mcx_0 = \bigcup_{i=1}^n V_i$.
+For each component $V_i$, let $\widetilde V_i$ be its normalization and $\widetilde D_i$ the reduced inverse image of the double locus on that normalization. Then $(\widetilde V_i,\widetilde D_i)$ is a rational-cycle anticanonical pair. In the simple normal crossings case these are the components and their double-curve boundaries themselves.
 Then the sum of the charges of these pairs is constant:
 
 \begin{align*}
-\sum_{i=1}^n Q(V_i, D_i) = 24.
+\sum_{i=1}^n Q(\widetilde V_i, \widetilde D_i) = 24.
 .\end{align*}
 
 This imposes the constraint that at most 24 of the components $V_i$ can be non-toric, as toric pairs contribute zero to the sum.
-This result provides a rigidity condition on the combinatorics of K3 degenerations [@FM83, Thm. 2.2], [@Fri15].
+This is Friedman–Miranda, [@FM83, Prop. 3.7, pp. 195–196].
 :::
 
 ::: {.proof}
 
-The identity is [@FM83, Thm. 2.2].
-A toric anticanonical pair has charge zero, so the components that are not toric are precisely those carrying the total charge $24$; the bound on their number is a bound on the number of positive summands, and needs the individual charges of the components of a Type $\III$ Kulikov model to be non-negative, which is where [@Fri15] is used.
+Friedman and Miranda prove the identity in [@FM83, Prop. 3.7], using the triple-point formula and the incidence and Euler relations on the dual sphere. By their Lemma 3.5 and [@Fri15, Lem. 2.7], the non-toric normalized pairs are exactly those with positive integer charge, hence there are at most $24$ of them.
 :::
 
 ::: {.remark #rmk:400-acp-charge}
 The conservation property constrains the possible combinatorial types of $\mcx_0$s and ensures that the total complexity of a degeneration, as measured by the charge, remains constant across the moduli space.
-This invariance establishes the relationship between the KSBA and Baily-Borel compactifications of the moduli space.
+The charge identity alone does not establish a comparison of KSBA and Baily–Borel compactifications; such a comparison requires the geometric and period-map results of the subsequent construction.
 :::
