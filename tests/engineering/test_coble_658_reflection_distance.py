@@ -1,24 +1,9 @@
-"""Acceptance gate for the negative half of research#658 item 1f: the witness is not at distance two.
+"""Historical bounded reflection search, not an exhaustive distance exclusion.
 
-The image question for the witness w = 2e~ + e~' is whether a (-2)-vector orthogonal to w lies in the
-Gamma_En-orbit of k.  Reflections s_r in ((-2))-vectors generate a subgroup of Gamma_En -- each s_r is
-integral, isometric, acts trivially on A_{T_En}, and has spinor norm [-r^2/2] = [1] -- so a word of
-reflections carrying k to a (-2)-vector orthogonal to w is a certificate that the witness IS in the
-image, needing no group-theoretic input.  computations/reports/coble_658-two-step-transporter-probe.py
-searches that orbit, and its committed transcript records:
-
-  depth 1:  306 distinct images of k under the 614 enumerated reflections,
-  depth 2:  45 604 distinct images at word length two, all of them examined,
-  verdict:  no image orthogonal to w at either layer -- undecided, with the bound stated.
-
-So the witness is not at reflection distance one or two from k; the earlier elementary-transvection
-probe already showed it is not at distance one by a transvection either.  What the transcript does NOT
-say is anything about distance three and beyond, and it must not be read as saying it.
-
-The RED test: this bound and what it excludes are recorded in a transcript and nowhere in the book; the
-test asserting that a page carries the negative result is strict xfail, green when one does.
-
-Run standalone (``python3 tests/engineering/test_coble_658_reflection_distance.py``) or under pytest.
+The original transcript is preserved. The first layer has 306 images, but the
+script expands only 150 at the next depth, over a finite root family. It gives
+no unrestricted exclusion at distance two. The stable cusp image is proved by
+prop:cusp-map-onto-criterion independently of the search.
 """
 
 from __future__ import annotations
@@ -27,27 +12,10 @@ import contextlib
 import io
 import pathlib
 
-try:                                        # pytest marks the red item; standalone prints it as RED
-    import pytest
-except ImportError:                         # pragma: no cover
-    pytest = None
-
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 PROBE = ROOT / "computations/reports/coble_658-two-step-transporter-probe.py"
 TRANSCRIPT = ROOT / "computations/reports/coble_658-two-step-transporter-probe-run.txt"
-RED_NAME = "test_the_distance_two_exclusion_is_recorded"
-
-
-def _red(fn):
-    if pytest is None:
-        return fn
-    return pytest.mark.xfail(
-        strict=True,
-        reason="research#658 item 1f: no reflection word of length <= 2 carries k to a (-2)-vector "
-               "orthogonal to w = 2e~ + e~'. The book does not record this negative result. Remove "
-               "this marker when a page carries it.",
-    )(fn)
 
 
 def test_the_transcript_is_the_script_output():
@@ -73,18 +41,18 @@ def test_the_verdict_claims_nothing_beyond_the_bound():
     assert "A (-2)-orbit is infinite, so this bound proves nothing about what lies beyond it" in out
 
 
-@_red
-def test_the_distance_two_exclusion_is_recorded():
-    """Red until a page records that no reflection word of length <= 2 reaches the witness."""
-    for path in sorted((ROOT / "writing").rglob("*.md")):
-        text = path.read_text(encoding="utf-8", errors="replace")
-        for line in text.splitlines():
-            if "reflection" in line and ("distance" in line or "length two" in line or "word of length" in line):
-                return
-    raise AssertionError(
-        "no page records that no reflection word of length <= 2 carries k to a (-2)-vector "
-        "orthogonal to w = 2e~ + e~'"
-    )
+def test_the_bounded_search_and_its_limits_are_recorded():
+    text = (ROOT / "writing/coble/cusp-correspondence/enriques-to-coble-cusp-correspondence.md").read_text(encoding="utf-8")
+    block = text.split("The earlier bounded reflection search", 1)[1].split("\n\n", 1)[0]
+    assert "614 roots" in block
+    assert "306 first-layer images only the first 150 are expanded at depth two" in block
+    assert "no exclusion for all reflection words of length two" in block
+    assert "stable orbit membership above is independent of this search" in block
+    assert "#prop:cusp-map-onto-criterion" in text
+    source = PROBE.read_text(encoding="utf-8")
+    assert "WIDTH = 150" in source
+    assert "frontier = dict(list(nxt.items())[:WIDTH])" in source
+    assert "capped at 150" in TRANSCRIPT.read_text(encoding="utf-8")
 
 
 def _run_all() -> int:
@@ -95,14 +63,11 @@ def _run_all() -> int:
         try:
             fn()
         except AssertionError as exc:
-            if name == RED_NAME:
-                print(f"RED  {name}: {exc}")
-                continue
             failures += 1
             print(f"FAIL {name}: {exc}")
         else:
             print(f"ok   {name}")
-    print(f"\n{len(items) - failures}/{len(items)} checks pass (1 red expected: the distance-two exclusion)")
+    print(f"\n{len(items) - failures}/{len(items)} checks pass")
     return failures
 
 
