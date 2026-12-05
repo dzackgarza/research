@@ -6,7 +6,7 @@
 A Coble surface is a smooth projective rational surface \( S \) with \( {\left\lvert {-K_S} \right\rvert} = \emptyset \) but \( {\left\lvert {-2K_X} \right\rvert}\neq \emptyset \). Such surfaces arise from the work of [@Cob19] and [@Cob29] on Cremona transformations of \( {\PP}^2 \) preserving an irreducible rational sextic \( C \) with ten nodal singularities.
 The blowup \( S \) of these nodes yields a Coble surface.
 Coble surfaces occur as degenerations of Enriques surfaces and were ultimately classified in [@DZ99].
-As such, they are closely tied to the theory of algebraic K3 surfaces with nonsymplectic involutions, which were classified by [@Nik79].`\todoinline{The invariant lattices of nonsymplectic involutions, the \(2\)-elementary hyperbolic lattices with a primitive embedding in the K3 lattice, are classified by \((r,a,\delta)\) \autocite[Thm.~3.6.2]{Nik80}, as cited at \autocite[§2]{AE22}.}`{=latex}
+As such, they are closely tied to the theory of algebraic K3 surfaces with nonsymplectic involutions, which were classified by [@Nik79].
 For a reduced sextic \( C \), the double cover of \( S \) branched along the proper transform of \( C \) is a K3 surface \( X \) which can be realized as a degeneration of the universal double cover of an Enriques surface, where \( X \) is allowed to acquire an \( A_1 \) singularity fixed by the Enriques involution.
 
 Denote by \( F_{\Co, n} \) the moduli space of Coble surfaces with \( n \) boundary components.
