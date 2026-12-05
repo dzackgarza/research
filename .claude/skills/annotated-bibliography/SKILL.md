@@ -5,6 +5,16 @@ description: Use when writing or revising an annotated bibliography for the auth
 
 # Annotated bibliography
 
+## Purpose, checked first
+
+The bibliography is an index. A researcher reading the research statement uses it to find what a cited work proves and where to reopen the work. Judge each entry by that job before you apply any rule below:
+
+- A reader who scans the entry finds each result of the work, in a sentence or two, with its locator.
+- The entry covers what the research statement cites the work for.
+- A reader does not have to read through transcribed definitions to reach a result. Give a definition only as far as the result needs it. When the full definition would bury the result, state the result in standard terms and leave the definition at its locator.
+
+The line rules below serve this job. A line that obeys every line rule and does not do this job fails. Check usefulness on a draft before you correct its lines: correcting the lines of an entry that does not do its job is wasted work.
+
 ## Policy index
 
 This page applies the existing shared writing policies; it introduces no new policy IDs.
