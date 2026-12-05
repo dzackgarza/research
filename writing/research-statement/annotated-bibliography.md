@@ -244,7 +244,7 @@
 [@Kol23] · [PDF](zotero://open-pdf/library/items/AMDGWJQS)
 
 - Interprets plane Cremona transformations through the Weyl-group action on the Picard lattice of the blow-up of the plane. The ten-point example is the blow-up at the nodes of a rational sextic [@Kol23, p. 2, discussion of the plane Cremona group].
-- The stable-pair citation in the overview resolves to this biographical memoir, which states no stability criterion. The local stability criterion over a regular curve in characteristic zero is a definition–theorem [@Kol23a, Def.–Thm. 2.3; draft: Thm. 2.4]. [PDF](zotero://open-pdf/library/items/2NILZZPY) · [Draft PDF](zotero://open-pdf/library/items/SIYEIMZQ)
+- The stable-pair citation in the overview resolves to this biographical memoir. The local stability criterion over a regular curve in characteristic zero is stated elsewhere [@Kol23a, Def.–Thm. 2.3; draft: Thm. 2.4]. [PDF](zotero://open-pdf/library/items/2NILZZPY) · [Draft PDF](zotero://open-pdf/library/items/SIYEIMZQ)
 
 ## Kon94
 
@@ -279,7 +279,7 @@
 [@Loo03] · [PDF](zotero://open-pdf/library/items/EHK8ZG6S)
 
 - For an arrangement in a **ball quotient**, modifies the Baily–Borel boundary and contracts the arrangement blow-up using a semiample line bundle to obtain a projective completion of the arrangement complement [@Loo03, §5, Thm. 5.7].
-- For the **type-IV** domain in the statement, gives the compatibility of cusp decompositions at isotropic planes [@Loo02, Def. 6.1] and the support spaces used in that condition [@Loo02, Def. 4.5]. [PDF](zotero://open-pdf/library/items/BC55UPDX)
+- For the **type-IV** domain in the statement, the compatibility of cusp decompositions at isotropic planes is defined in the type-IV setting [@Loo02, Def. 6.1], with the support spaces that the condition uses [@Loo02, Def. 4.5]. [PDF](zotero://open-pdf/library/items/BC55UPDX)
 
 ## MFK94
 
