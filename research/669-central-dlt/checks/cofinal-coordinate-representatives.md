@@ -2,7 +2,7 @@
 
 ## Conclusion
 
-The accepted contact-one construction does **not** supply a numerical branch section from which its original $(v,\delta,f_0)$ can be evaluated. More precisely, it does not specify an integral coordinate presentation of the Horikawa quotient, a linearization at a fixed corner, or the valuations of the coefficients of $F$.
+The contact-one analytic construction does **not** supply a numerical branch section from which its original $(v,\delta,f_0)$ can be evaluated. More precisely, it does not specify an integral coordinate presentation of the Horikawa quotient, a linearization at a fixed corner, or the valuations of the coefficients of $F$.
 
 This note does something more specific than record that absence. Starting with the *actual, but unnamed*, branch section $F$ of the accepted $K=C((t))$-fibre, it constructs explicit finite flat double covers over $C[[t]]$, all isomorphic over the **same** $K$ to the accepted marked generic family. For a cofinal sequence of these representatives:
 
@@ -19,7 +19,7 @@ $t^{-h}(c_{20},c_{11},c_{02})$, with the coefficients taken at the persistent no
 
 B24 (`thm:B24`, *The exact period image of the one-node cover tuples*) identifies the fine fully marked one-node space with the explicit open $O$, and reconstructs a resolved one-node Horikawa cover with both involutions, $H$, and the exceptional class at every point of $O$. B25 (`thm:B25`, *Universal monodromy of the one-node cover-tuple stack*) identifies the local period charts of the fine marked space with $O$ and identifies its universal anti-invariant monodromy with $\Gamma_{\rm lab}$. These are exactly the existence statements used below; no broader period coverage is assumed.
 
-In `research/669-marked-cusp245-arc/work/global-marking.md`, §4.2, the selected algebraic branch satisfies
+In `research/669-marked-cusp245-arc/work/global-marking.md`, §4.2, the selected analytic branch satisfies
 $$Q\circ\gamma(t)=ct(1+O(t)),\qquad c\ne0,$$
 and the universal family is pulled back to the universal cover of the punctured branch and descended by the monodromy identification. The alternative presentation in `cusp245_exact_arc.md`, §3.1, uses local period equations $x_i=a_iq$ and $q=t$. Neither assertion is a formula in the thirteen coefficients of an invariant $(4,4)$ section. The descent in §3.2 specifies the full lift
 $$G_0=\mathrm{id}_{S_{\rm Co}}\oplus\exp(N_{0,T}),$$
@@ -30,6 +30,14 @@ $$t\longmapsto [c_{ij}(t)]\in B\subset |\mathcal O_Y(4,4)|^\tau.$$
 No such map, and no integral trivialization of the Horikawa linearization after Torelli descent, is supplied by the accepted text.
 
 ## 2. Exact coordinate action on the actual branch section
+
+For this construction, take the supplied algebraic generic fibre with
+logarithm $\mu N_0$, where $\mu=m$ is the full multiplier in
+`typeii-central-constraint.md`. The contact-one analytic period calculation
+above has logarithm $N_0$; its formal or algebraic realization over the
+original trait is a separate requirement. The coordinate changes below
+preserve the supplied multiplier.
+
 
 Use coordinates $([x_0:x_1],[y_0:y_1])$ on $Y$, put $x=x_1/x_0$, $y=y_1/y_0$, and take the node at $p=(0,0)$. The invariant affine monomials are $x^iy^j$ with
 $$0\le i,j\le4,\qquad i+j\equiv0\pmod2.$$
@@ -54,7 +62,7 @@ $$\{z_{n,m}^2=F_{n,m}(p)\}\longrightarrow \{z^2=F(q)\},
 \qquad (p,z_{n,m})\longmapsto(\phi_{n,m}(p),z_{n,m}). \tag{2.2}$$
 It commutes with the deck involution and, because $\phi_{n,m}\tau=\tau\phi_{n,m}$, with the covering involution. It pulls back $\mathcal O_Y(1,1)$ to the same class and carries the one-node section to the one-node section. After the generic minimal resolution, the full marked tuple $(H,E,\iota_{\rm dP},\iota_{\rm Co})$ is transported, as are
 $$R=2H-E,\qquad B_\kappa=R+\kappa E.$$
-Transporting the accepted full marking through (2.2) identifies the two integral local systems with the same operator $N_0$. The parameter is literally the same $t$; no substitution $t=s^r$ occurs.
+Transporting the accepted full marking through (2.2) identifies the two integral local systems with the same operator $\mu N_0$. The parameter is literally the same $t$; no substitution $t=s^r$ occurs.
 
 Let
 $$v_{n,m}=\min_{i,j}\bigl(v(c_{ij})+ni+mj\bigr),\qquad
@@ -63,7 +71,7 @@ $$v_{n,m}=\min_{i,j}\bigl(v(c_{ij})+ni+mj\bigr),\qquad
 Excluding $c_{00}=0$ from the minimum is immaterial because its valuation is infinite. Exactly as in the accepted normalization,
 $$w=t^{(\delta_{n,m}-v_{n,m})/2}z_{n,m}
 \quad\Longrightarrow\quad w^2=t^{\delta_{n,m}}f_{n,m}. \tag{2.3}$$
-The exponent is an integer. This is a finite flat projective $R$-scheme, $R=C[[t]]$, with trivial relative dualizing sheaf and the two regular commuting actions $w\mapsto-w$ over $\mathrm{id}_Y$ and $\tau$. Equation (2.2), followed by the scalar cover-coordinate change (2.3), identifies its $K$-fibre with the accepted generic family. Hence the generic marked pair and exact $N_0$ are preserved and no ramified base change is made.
+The exponent is an integer. This is a finite flat projective $R$-scheme, $R=C[[t]]$, with trivial relative dualizing sheaf and the two regular commuting actions $w\mapsto-w$ over $\mathrm{id}_Y$ and $\tau$. Equation (2.2), followed by the scalar cover-coordinate change (2.3), identifies its $K$-fibre with the accepted generic family. Hence the generic marked pair and exact $\mu N_0$ are preserved and no ramified base change is made.
 
 ### Fixed-presentation versus coordinate-dependent parity
 
@@ -73,7 +81,7 @@ The accepted construction, however, does not fix an integral coordinate model. T
 
 The following exact computation shows that this is not a merely verbal coordinate ambiguity. Suppose an integral presentation of the actual $F$ has $c_{44}$ and $c_{11}$ units, every coefficient with $i=0$ of order at least $2$, and all remaining coefficients integral. Initially $v=0$ and $\delta=0$. After $\phi_{1,0}$, the terms with $i=0$ still have order at least $2$, every term with $i\ge1$ has new order at least $1$, and the $xy$ term has order exactly $1$. Hence
 $$v_{1,0}=1,\qquad \delta_{1,0}=1.$$
-The two normalized covers have opposite parities, yet (2.2) identifies their generic marked families and their exact $N_0$. If, in addition, $c_{13}$ has positive order and no other unit coefficient has $i=1$, then the second central branch is exactly $xy$; its higher-degree terms all specialize to zero. This calculation is a test on the coefficient data of the *same actual section*, not a replacement family. The accepted arc does not state whether these (or any other) valuation inequalities hold, so it cannot be used to select between such normalized coordinate models.
+The two normalized covers have opposite parities, yet (2.2) identifies their generic marked families and their exact $\mu N_0$. If, in addition, $c_{13}$ has positive order and no other unit coefficient has $i=1$, then the second central branch is exactly $xy$; its higher-degree terms all specialize to zero. This calculation is a test on the coefficient data of the *same actual section*, not a replacement family. The accepted arc does not state whether these (or any other) valuation inequalities hold, so it cannot be used to select between such normalized coordinate models.
 
 ## 3. A representative whose central branch is only the node quadratic jet
 
@@ -121,15 +129,15 @@ with four coordinate lines of multiplicities $3,1,3,1$. When the two $L_i$ are i
 
 The two actions on (2.3) are exactly $w\mapsto-w$ over $\mathrm{id}_Y$ and over $\tau$, and the generic identities $B_\kappa.E=2(1-\kappa)$, $R^2=14$, and $R.E=2$ are transported by (2.2). No claim is made that their classes on this particular central scheme are nef or adapted.
 
-## 4. Why exact $N_0$ does not supply the missing parity
+## 4. Why exact $\mu N_0$ does not supply the missing parity
 
 The following descent computation also rules out repairing the gap by a monodromy argument alone. Fix $f$ and compare the two models
 $$\mathfrak C_0=\{z^2=f\},\qquad \mathfrak C_1=\{w^2=tf\}.$$
 After $t=s^2$, the substitution $w=sz$ identifies $\mathfrak C_1$ with $\mathfrak C_0$. Under the deck transformation $s\mapsto-s$, the two descents differ by $z\mapsto-z$: indeed $w/s$ changes sign while $w$ is invariant. Consequently, if $M_0,M_1$ are the full $t$-loop monodromies and $\sigma=(\iota_{\rm dP})^*$, then
 $$M_1=\sigma M_0,\qquad \sigma M_0=M_0\sigma,\qquad M_1^2=M_0^2,$$
-up to the harmless inverse convention for a loop. If one of these families has the accepted unipotent monodromy $\exp N_0$, the other therefore has monodromy $\sigma\exp N_0$. Since $\sigma$ is a nontrivial finite-order isometry, $\sigma^2=1$, and $[\sigma,N_0]=0$, this product is its commuting Jordan decomposition: $\sigma$ is the semisimple part and $\exp N_0$ is the unipotent part.
+up to the harmless inverse convention for a loop. If one of these families has the accepted unipotent monodromy $\exp(\mu N_0)$, the other therefore has monodromy $\sigma\exp(\mu N_0)$. Since $\sigma$ is a nontrivial finite-order isometry, $\sigma^2=1$, and $[\sigma,\mu N_0]=0$, this product is its commuting Jordan decomposition: $\sigma$ is the semisimple part and $\exp(\mu N_0)$ is the unipotent part.
 
-Exact unipotent $N_0$ selects one member of the quadratic-twist pair, but it does not evaluate the coefficient valuation of an unnamed $F$. Once the actual $F$ is fixed, equation (3.3) computes the parity of the displayed large-$N$ representative directly; once $F$ is not fixed numerically, $N_0$ supplies no value of $h$.
+Exact unipotent $\mu N_0$ selects one member of the quadratic-twist pair, but it does not evaluate the coefficient valuation of an unnamed $F$. Once the actual $F$ is fixed, equation (3.3) computes the parity of the displayed large-$N$ representative directly; once $F$ is not fixed numerically, $\mu N_0$ supplies no value of $h$.
 
 ## 5. Precisely located indeterminacy and remaining obstruction
 
@@ -142,4 +150,4 @@ For the explicit representatives (2.3) with $N$ satisfying (3.2), the gap is sma
 
 Without them, neither $\delta_{N,N}$ nor $f_{N,N}(0)$ has a numerical value. The contact-one equation $Q=ct(1+O(t))$, the cusp lattice, and the exact full monodromy $G_0$ do not state them. The nonreduced factorization (3.8) is proved for every representative in this cofinal sequence.
 
-Accordingly, this is a precisely located indeterminacy in the accepted coefficient presentation, not a nonexistence assertion about the arc. The same-$K$, base-index-one, equivariant integral models (2.3) and their central factorization are a concrete modification step. What remains for a filling is the actual ARC-SEMISTABLE modification after choosing coefficient data: a crepant regular reduced-SNC model with both regular actions, followed by the relatively big/nef extension and an invariant adapted section avoiding central strata. This note does not construct that model, does not establish central $B_\kappa$-adaptedness, and does not claim a new root-closure theorem. The accepted root datum is preserved on the generic fibre by (2.2), and exact $N_0$ is preserved without any forbidden ramified base change.
+Accordingly, this is a precisely located indeterminacy in the accepted coefficient presentation, not a nonexistence assertion about the arc. The same-$K$, base-index-one, equivariant integral models (2.3) and their central factorization are a concrete modification step. What remains for a filling is the actual ARC-SEMISTABLE modification after choosing coefficient data: a crepant regular reduced-SNC model with both regular actions, followed by the relatively big/nef extension and an invariant adapted section avoiding central strata. This note does not construct that model, does not establish central $B_\kappa$-adaptedness, and does not claim a new root-closure theorem. The accepted root datum is preserved on the generic fibre by (2.2), and exact $\mu N_0$ is preserved without any forbidden ramified base change.

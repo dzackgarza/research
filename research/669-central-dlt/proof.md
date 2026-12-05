@@ -4,7 +4,7 @@ The original global-dlt question is resolved by a positive fixed-root theorem an
 
 ## Established results
 
-1. **Literal global dlt.** Failure of condition (A) forces the reduced divisorial fixed locus E to be empty: Type III uses a fixed point on an exchanged rational double curve, while Type II forces interval reversal with a preserved middle elliptic double curve. At an exchanged branch point the fixed surface forces that entire double curve into P, contradicting adaptedness. Nonempty fixed root therefore yields condition (A) and global dlt through the existing quotient calculation. Conversely, AEGS Example 4.16 supplies a proper model with E empty whose coefficient-one central boundary is nonnormal by two-torsion self-gluing and therefore is not dlt. Its slc and relative log positivity remain valid. See `checks/global-dlt-resolution.md`, with the independent interval script and primary-source check in `checks/source-review.md`.
+1. **Global dlt under the original adapted-family hypotheses.** A nonempty fixed root implies condition (A). In Type III, the equivariant SNC Čech resolution over all irreducible strata identifies \(H^2(\mathcal O_{X_0})\) with cohomology of the dual sphere. Adjunction and equivariant Serre duality make the dual action orientation reversing; a central fixed point and [@CK94, Theorem 4.1] identify it with a reflection. Every edge between exchanged vertices is individually preserved, even when two components have several double curves. Its rational curve has a fixed point, and the tangent-eigenvalue argument forces that curve into the adapted divisor, a contradiction. Type II uses interval reversal. Thus the existing quotient calculation gives global dlt on such an actual adapted family. [@AEGS25, Example 4.16] still gives the proper empty-fixed-locus counterexample with nonnormal coefficient-one boundary. See checks/global-dlt-resolution.md. This theorem does not construct the required adapted family.
 
 2. **Direct-F4 promotion counterexamples.** The displayed two-end F4 family cannot be compared to the accepted punctured K3 family by finite base change or generic-birational modification while preserving the generic pair. No displayed involution supplies a generic rational (-2)-fixed root. This defeats the genuine marked-family/direct-Coble and prescribed-generic-pair clauses for that candidate, not universal existence or the original global-dlt assertion. See `checks/scoped-f4-counterexample.md` and `checks/smoothing-counterexample.md`.
 
@@ -12,13 +12,18 @@ The original global-dlt question is resolved by a positive fixed-root theorem an
 
 4. **Conductor transport needs adaptedness (`checks/conductor-local.md`)**. The swapped $t=yz$ chart has two conductor lines upstairs but $D_Z=\varnothing$ downstairs, despite no normalized-cover ramification. The old flat branch specializes as $2L$, so the exact relation is $K_X+D_X=q^*(K_Z+L)$, not an unrestricted normalized conductor formula. This chart violates adaptedness and condition (A), so it does not refute the fixed-root global-dlt result. The older `central-ramification-proof.md` has been restricted accordingly. The same report computes acquired $A_1$ branch discrepancy $-1/2$, the required resolved coefficient $(1+\varepsilon)/2$, the null quarter class at $\kappa=1$, and why no branch passes through the quarter point.
 
-5. **Generalized invariant stable Proj (`checks/stable_proj.md`)**. Under explicit stable-family and log-section comparison hypotheses, Reynolds splitting and GIT prove finite generation, flat projectivity, all corresponding base changes, central fibre $X_0/G$, relatively ample log class, and a nonzero central root one-cycle. Normalized finite-cover theory gives slc only after representing the actual full branch/conductor, not from unipotent monodromy alone. ABIP Definition 2.7 requires every marked support component to dominate a base component; a newly supported central branch outside the generic labeled closures therefore obstructs the raw quotient being the unchanged marked stable family. A different comparison is needed unless the actual fixed-locus calculation excludes that case.
+5. **Invariant stable Proj on the actual finite-extension family.** The prescribed two-labelled stable completion and its regular actions are supplied by ../669-marked-cusp245-arc/work/corrected-cusp245-marking.md, with full logarithm \(mN\) and all local indices recorded. A high plurilog Veronese has locally free sections and arbitrary base change by relative Serre vanishing; this proves the algebra hypothesis in checks/stable_proj.md for that stable family. Reynolds splitting and finite-group invariant theory give finite generation, flat projectivity, central fibre \(X_0/G\) and the relatively ample descended log class. The root cycle has positive stable log degree \(2b\epsilon(1-\kappa)\). Slc still requires the actual full branch/conductor representation. [@ABIP23, arXiv:2108.07402v2, Definition 2.7] requires marked support components to dominate the base, so a new central branch outside the old labelled closures obstructs identifying the raw quotient with the unchanged marked stable family.
 
-6. **Additional monodromy-scope check (`checks/log-monodromy-counterexample.md`)**. The abstract F4 shape has Euler characteristic $24$ and the expected unramified Type II two-end form. These necessary conditions alone do not produce a smoothing comparison; the fixed-locus obstruction still prohibits promoting that family to the accepted punctured K3 arc. This complements rather than duplicates the conclusion that no generic regularity or arithmetic invariant produces the adapted model.
+6. **Monodromy comparison for the abstract F4 shape.** The retained Euler calculation gives \(24\), but the two-end Kulikov shape has primitive Type II count. The actual algebraic family has logarithm \(mN\), so a comparison of Kulikov models must also match \(m\); stable contraction can change component counts. The generic fixed-locus and reducibility obstructions in checks/log-monodromy-counterexample.md remain valid for every \(m\), independently of this necessary topological comparison.
 
 7. **Root-purity countermodel (`checks/root-purity-k3-countermodel.md`)**. A flat projective quartic-K3 family contains a smooth rational twisted cubic on each punctured fibre, with hyperplane degree $3$ and square $-2$. Elimination gives its exact ideal and $I:t=I$ certifies parameter-torsion-free flatness. The central ideal decomposes as $(w,F)\cap(w^2,y,xw,x^2)$: the nonzero class of $w$ is killed by $(x,y,w)$, so the embedded module has length one at the node. Its pure central plane nodal cubic has arithmetic genus one, while total Euler characteristic is one. This defeats flatness, positive degree and canonical central K3 as a proof of pure genus zero or the divisorial/scheme comparison. The central quartic is irreducible with exactly two $A_1$ singularities. No prescribed Coble action, cusp marking or exact KSBA labels are present, so this does not decide the original full marked existence question.
 
-## Checks actually performed
+## Retained verification record
+
+The following records concern earlier computations and reviews. The current
+source corrections did not rerun tests, checkers, builds or renders. The Type III
+sphere proof and the revised stable-family dependencies are proved in their
+owning notes, rather than inferred from the retained arithmetic outputs.
 
 - Independent mathematical reading of AEGS Proposition 4.8 and Example 4.16 at the primary source, including the exchanged components, two-torsion conductor gluing, divisor-model hypotheses, slc and relative positivity.
 - Independent mathematical reading of the F4 fixed-locus, adjunction, component-period, branch/conductor and stable-contraction arguments; no accepted-family smoothing was inferred from them.
@@ -31,80 +36,243 @@ The original global-dlt question is resolved by a positive fixed-root theorem an
 - `verify_scoped_counterexample.py`: exit 0 with 16 checks and byte-identical output.
 - ABIP Definition 2.7 was independently read at source to verify the marked-support obstruction; the conductor counterexample was used to restrict the older formula rather than erase its support theorem.
 - The Singular verifier reproduced ideal generation, quotient flatness, primary decomposition, torsion annihilation and central singularity computation; the independent Python verifier checked parametrization, generic determinants, adjunction, quadratic determinants and the embedded/genus arithmetic. Both exited 0 with byte-identical outputs.
+- The incoming `verify_kummer_criterion.py` output records a zero exit for local normal forms, reflection powers, deck descent and intersection identities. The simultaneous-resolution proof is supplied in its owning note; the checker was not rerun during the source repairs.
 - No suite, render, compilation or QC gate was run.
 
-## Bounded adapted-model reduction after independent review
+## Fixed divisors and simultaneous Kulikov realization
 
-The following reports were independently read against the primary sources and then accepted only in their stated scopes. None supplies the missing global model.
+1. `checks/canonical-fixed-divisors.md` proves \(R=2H-E\), \(R^2=14\), \(R\cdot E=2\), \(g(R)=8\), and \(B_\kappa=(1-\kappa)R+\kappa(2H)\) ample for \(0<\kappa<1\). The two fixed divisors belong to the separate invariant types \((3,3,1)\) and \((11,11,1)\). Realizing their ordered pair in one divisor-\(\lambda\) family is the simultaneous recognizability problem.
+2. The integral period condition is \(\psi((1+g)\Lambda)=0\). The reflected marking gives \((1+j)\Lambda\subseteq(1+\iota)\Lambda\), so covering anti-invariance implies del Pezzo anti-invariance on all finite components. The proof in `checks/arc-chamber-compatibility.md` constructs an integral preimage for every norm vector; rational eigenspaces and restriction to two-torsion alone do not suffice. The marked ample chamber, complete period map, limiting marking and descent cocycle still have to agree with the chosen arc.
+3. Full-lattice primitivity of \(N_0\) gives \(m\) elliptic double curves for a Kulikov model with logarithm \(mN_0\) [@AE23, Theorem 3.13]. In `checks/typeii-central-constraint.md`, the component-exchange sign in Mayer–Vietoris is included. The actual genus-zero and genus-eight fixed curves exclude exchange of adjacent components: the horizontal fixed surface would otherwise have entire central fibre \(2D\), forcing genus one by proper flatness. Residues then give four fixed points on each preserved double curve. Thus the literal \(R_0+\kappa E_0\) avoids all strata on a supplied common regular model. Existence of that model with the literal divisor relatively big and nef remains required.
+4. On a supplied \(G\)-regular Kulikov model with a relatively basepoint-free nef/big multiple, `checks/invariant-adapted-sections.md` constructs an invariant adapted product section. Its generic divisor is linearly equivalent to a positive multiple of \(R+\kappa E\); it need not equal that effective divisor. The marked surface and separate \(R,E\) labels are retained, but identification of its stable contraction with the prescribed labelled stable pair remains a comparison problem.
+5. In `checks/crepant-chamber-obstruction.md`, the involution of \(xy=uv\) interchanges the two small crepant resolutions and has no regular lift to either. This is a counterexample to automatic lifting of a stable action, not an equation asserted on the chosen family. The full simultaneous regular nef Kulikov realization remains required.
 
-1. `checks/canonical-fixed-divisors.md` uses the actual one-node double cover to prove $R=2H-E$, $R^2=14$, $R.E=2$ and $g(R)=8$. The reflected dP invariant lattice is type $(3,3,1)$; the covering lattice is $(11,11,1)$. Hence $B_\kappa=(1-\kappa)R+\kappa(2H)$ is ample for every $0<\kappa<1$, but the separate AE22 ramification divisors cannot by themselves recognize the ordered pair in a common divisor-$\lambda$ family.
-2. `checks/arc-chamber-compatibility.md` proves that the necessary Type-II covering anti-invariance implies the necessary dP condition, including its finite $E[2]$ translates. This does not produce a central action or regular smoothing. The exact $A=2H-E$ ample chamber instead excludes the B24 root hyperplanes, so an arbitrary $F_S$ smoothing cannot be substituted for the accepted one-node arc.
-3. `checks/typeii-central-constraint.md` proves that the monodromy invariant has imprimitivity one in the full glued K3 lattice, not only in $T_{Co}$. AE23 Theorem 3.13 consequently gives two central components and one elliptic double curve. If both actions are regular, residue canonical forms rule out component exchange and force four fixed points of each action on that curve. Hence the literal $R_0+\kappa E_0$ avoids every component, double curve and triple point. This is conditional on the same simultaneous regular nef Kulikov filling which remains unconstructed.
-4. `checks/invariant-adapted-sections.md` proves a divisor-only step. Start with a $G$-regular Kulikov model carrying a relatively basepoint-free positive multiple of a nef/big extension of $dB_\kappa$. Pick a general central section nonzero at all $G$-translates of designated points on the components, double curves and triple points. Its four translated factors give a $G$-invariant effective adapted divisor of class $4ndB_\kappa$ on the puncture. Relative generation therefore needs no initial effective adapted divisor.
-5. `checks/crepant-chamber-obstruction.md` explicitly verifies that the involution on $xy=uv$ exchanging $(x,u)$ with $(x,v)$ interchanges the two small crepant resolutions. Regularity on the stable Proj therefore cannot be lifted automatically to either. This is a counterexample to the general inference, not an equation asserted on the accepted arc.
+The retained `checks/verify_adapted_reduction.py` output records its earlier
+final zero exit and its arithmetic checks of divisor classes, integral
+\(N_0\), and discriminant action. It was not rerun during the source
+corrections. `checks/adapted-reduction-review.md` distinguishes that
+recorded review from the corrected specialization and norm-image arguments.
 
-`checks/verify_adapted_reduction.py` exits 0 and independently checks $R=2H-E$, the positivity formulae, the integral $N_0$ identities, the discriminant kernel basis for $N_0$, and the nonzero $E_8(2)$ coefficients in the half-transvection correction. An initial checker run exposed coordinate/sign errors in the checker; these were corrected before the final zero-exit run. `checks/adapted-reduction-review.md` records the independent mathematical review and source scope. The decisive missing object is still one smooth $K$-trivial reduced-SNC Kulikov filling on the original trait with both regular actions and the relatively big/nef extension. Root transport is not the remaining obstruction. The unqualified general adapted/dlt goal remains NOT YET.
+## Integral representative of the actual algebraic cover
 
-## Normalized actual-cover representative
+For the algebraic generic Horikawa fibre,
+`checks/actual-arc-formal-double-cover.md` gives
+\[
+ F=t^vf,\quad f(0)\ne0,\quad
+ \delta\equiv v\pmod2,\quad
+ w=t^{(\delta-v)/2}z,\qquad w^2=t^\delta f.
+\]
+This is a projective flat model over the given trait, finite flat of degree
+two over \(Y_A\), with both regular involutions and trivial relative
+dualizing sheaf. The scalar change uses the same field \(K\) and preserves
+the supplied logarithm \(mN_0\). Odd \(\delta\) gives a nonreduced central
+fibre; for even \(\delta\), the central singularities depend on \(f(0)\).
 
-`checks/actual-arc-formal-double-cover.md` supplies a genuine normalized integral representative of the accepted generic Horikawa cover, independently reviewed in `checks/adapted-reduction-review.md`. If the invariant branch section is $F=t^v f$ with least coefficient order $v$, and if $v$ has parity $\delta\in\{0,1\}$, then $w=t^{(\delta-v)/2}z$ satisfies $w^2=t^\delta f$ with $f(0)
-eq0$. This is a finite flat double cover over the original trait, with both involutions regular and commuting, and with trivial relative dualizing sheaf. No ramified base change is taken. The odd case has nonreduced central fibre, and neither parity gives a reduced-SNC Kulikov conclusion. What remains is ARC-SEMISTABLE: the same-$K$ crepant reduced-SNC modification of this actual representative, with both actions and an invariant adapted polarizer.
+ARC-SEMISTABLE requires the actual same-trait reduced-SNC \(K\)-trivial
+model with both regular actions and the required adapted polarizer.
+For the separate analytic contact-one arc, an exact-\(N_0\) formal or
+algebraic realization is also required. Neither the scalar normalization
+nor the existence of a projective analytic family removes the recorded
+multiplier in the algebraic construction.
 
-## Scoped monodromy obstruction for central double points
+## Central branch multiplicities and monodromy
 
-`checks/kummer-root-criterion.md`, independently reviewed in `checks/adapted-reduction-review.md`, proves that if every singularity of the normalized central branch data is an ordinary double point then the monodromy is semisimple. It is unipotent only if trivial, when the completion is Type I. Thus a nonzero $N_0$ for this cover forces multiplicity at least three or nonreduced data. The existence of such singular data, the actual parity and any filling in that case remain unproved. The unipotent existence conversely cites Hassett--Tschinkel Theorem 35, not merely AE23 Theorem 3.2. Its exact local normal-form checker `checks/verify_kummer_criterion.py` exits 0. The first monodromy submissions were rejected for omitting central singularities; this restricted statement does not repeat their global claim.
+In `checks/kummer-root-criterion.md`, reduced central branch data with
+only multiplicity-two singularities give a central cover with only
+rational double points. Simultaneous resolution of the whole proper
+family after a finite extension gives finite monodromy
+[@Art74, Theorem 2]. The argument also applies to odd scalar-twist
+parity after the quadratic extension. Therefore the actual nontrivial
+unipotent logarithm \(mN_0\) forces a nonreduced branch curve or a point
+of multiplicity at least three. This condition is necessary; the
+actual coefficients, parity and singularities remain to be determined.
 
-## Actual fixed-node modification with central positivity
+The persistent generic branch node extends to a singular section.
+Blowing up that section preserves the dualizing class by ambient
+adjunction, but degeneration of the special Hessian can leave a singular
+total space. The note gives an explicit local example. Neither the
+parity nor an arbitrary multiplicity-two singularity determines an
+exact quadratic Kulikov base-change exponent.
 
-The actual normalized cover has now been modified over the original trait, rather than replaced by another central-type example. Let $b:\widetilde Y=\operatorname{Bl}_{p(R)}Y_R	o Y_R$. The strict cover has $u^2=t^\delta b^*f/\varepsilon^2$, with root bundle $M=b^*\mathcal O(2,2)(-\varepsilon)$. It is projective and flat over $R$, crepant with trivial relative dualizing sheaf, and is $K$-isomorphic to the accepted resolved family with exact $N_0$. The actions are explicit: $\iota_{dP}=(x,Y,-u)$ and $\iota_{Co}=(-x,Y,u)$, with the pointwise-fixed exceptional conic distinct from the del Pezzo ramification $u=0$.
+For the supplied algebraic family, unipotence already gives a Kulikov
+model over its trait [@HT17, Theorem 35]. Constructing one common regular
+model for both involutions with the prescribed literal divisor
+relatively big and nef remains required, with logarithm \(mN_0\)
+unchanged. The analytic contact-one family has its separate
+exact-\(N_0\) realization requirement.
 
-The central positivity is proved: $A_0=\pi_0^*M_0$ is ample, $\mathcal H_0$ is nef, and $(1-\kappa)A_0+2\kappa\mathcal H_0$ is ample for every real $0<\kappa<1$. For rational $\kappa$, positive integral multiples are relatively ample. The flat root satisfies $A.E=2$, $\mathcal H.E=0$, $E^2=-2$, and $B_\kappa.E=2(1-\kappa)$, with an invariant effective section obtained from the finite orbit product. The even central cover is reduced but not claimed SNC; the odd cover remains nonreduced. Parity, central coefficients and the further reduced-SNC equivariant chamber remain open. See `checks/fixed-node-modified-model.md` and `checks/adapted-reduction-review.md`; the exact chart/intersection verifier agrees byte-for-byte with the independently generated transcript.
+## Fixed-node modification and central positivity
 
-## Exact coefficient indeterminacy of the accepted arc
+Let $b:\widetilde Y=\operatorname{Bl}_{p(R)}Y_R\to Y_R$. The strict cover
+has $u^2=t^\delta b^*f/\varepsilon^2$, with root bundle
+$M=b^*\mathcal O(2,2)(-\varepsilon)$. It is projective and flat over $R$,
+crepant with trivial relative dualizing sheaf, and $K$-isomorphic to the
+supplied resolved family with logarithm $mN_0$. The actions are
+$\iota_{dP}=(x,Y,-u)$ and $\iota_{Co}=(-x,Y,u)$; the pointwise-fixed
+exceptional conic is distinct from the del Pezzo ramification $u=0$.
 
-`checks/arc-coefficient-normalization.md` pins down the missing coefficient input. Write the actual Horikawa branch section as $F=cg$ with $g$ primitive over $R$. Then $v=\operatorname{ord}c$, $\delta=v\bmod2$, and $f_0=(\mathrm{unit})g_0$. In the actual second-corner normalization $F(q)=1$, this becomes $F=g/g_q$, $v=-\operatorname{ord}g_q$ and $\delta=\operatorname{ord}g_q\bmod2$; an odd parity forces the central branch through both fixed corners. The minimum-order coefficients list all central components and the multiplicity-two tangent cone; higher quadratic orders force multiplicity at least four at $p$.
+The class $A_0=\pi_0^*M_0$ is ample and $\mathcal H_0$ is nef. Hence
+$(1-\kappa)A_0+2\kappa\mathcal H_0$ is ample for every real
+$0<\kappa<1$; for rational $\kappa$, positive integral multiples are
+relatively ample. The flat root satisfies $A.E=2$, $\mathcal H.E=0$,
+$E^2=-2$ and $B_\kappa.E=2(1-\kappa)$. The finite orbit product gives
+an invariant effective section. The even central cover is reduced and the
+odd cover nonreduced; the further reduced-SNC equivariant modification
+remains required. See `checks/fixed-node-modified-model.md`.
 
-Square rescaling and even coefficient stripping preserve the marked family and exact $N_0$. Odd stripping instead induces the Horikawa deck quadratic twist and is not a same-family normalization. B24/B25 and the unit-$Q$ loop supply the actual classifying family but neither the primitive $g_0$ nor the scalar/valuation comparison that determines the central branch. This is a located obstruction in the present arc construction, not another central-type model or a nonexistence claim. The unresolved input is ARC-COEFFICIENTS, with the direct polynomial data and the generic marked descent proved on the same $K$-tuple. The review is in `checks/adapted-reduction-review.md`.
+## Coefficients and integral representatives
 
-## Explicit actual integral representative and its strict central data
+Write the Horikawa branch section as $F=cg$ with $g$ primitive over $R$.
+Then $v=\operatorname{ord}c$, $\delta=v\bmod2$ and
+$f_0=(\mathrm{unit})g_0$. In the second-corner normalization $F(q)=1$,
+these become $F=g/g_q$, $v=-\operatorname{ord}g_q$ and
+$\delta=\operatorname{ord}g_q\bmod2$. Odd parity forces the central
+branch through both fixed corners. The minimum-order coefficients determine
+its repeated components and multiplicity-two tangent cone; higher quadratic
+orders force multiplicity at least four at $p$. Square rescaling and even
+coefficient stripping preserve the marked family and its $mN_0$; odd
+stripping induces the Horikawa deck quadratic twist. B24/B25 and the
+contact-one analytic loop do not give the original-frame $g_0$, scalar
+$c$ or $\operatorname{ord}g_q$. The remaining coefficient comparison is
+specified in `checks/arc-coefficient-normalization.md`.
 
-The generic Horikawa quotient now has a computable integral representative on the original trait, rather than an indeterminate frame. The accepted one-node normalization gives $a_{00}=1$ at a second fixed corner. Diagonal pullback by $G_{a,b}$, acting on each projective factor by a power of $t$, is an explicit $K$-isomorphism preserving the cover, degree-four class, persistent node, generic ramification curves, both involutions and hence the full integral local system with exact $N_0$. Selecting $M$ with $M(i+j)>-\operatorname{ord}a_{ij}$ for all nonzero non-$q$ coefficients makes those have positive order, while $a_{00}=1$ survives. The resulting primitive section has $v=\delta=0$ and $F_M(0)=X_0^4Y_0^4$. Its generic fibre is identified by the pullback map, with no ramified base change and no odd scalar twist.
+In the one-node presentation normalized by $a_{00}=1$ at the second fixed
+corner, diagonal pullback by $G_{a,b}$ is a $K$-isomorphism preserving the
+cover, degree-four class, persistent node, generic ramification curves and
+both involutions. It therefore preserves the full marked local system with
+logarithm $mN_0$. Choose $M$ such that
+$M(i+j)>-\operatorname{ord}a_{ij}$ for each nonzero non-$q$ coefficient.
+Then only $a_{00}$ survives at $t=0$, giving $v=\delta=0$ and
+$F_M(0)=X_0^4Y_0^4$. No ramified base change or odd scalar twist occurs.
 
-Central branch is $4L_X+4L_Y$, of multiplicity eight at $p$. The central cover splits as $(w-s)(w+s)$ for $s=X_0^2Y_0^2$, into two smooth copies of $Y$ with intersection $2L_X+2L_Y$; both nonsymplectic involutions exchange these two copies. It is reduced but not SNC. Node strict branch is precisely
-$$4\widetilde L_X+4\widetilde L_Y+6\varepsilon_0,$$
-because branch multiplicity eight at $p$ is reduced by $\varepsilon^2$. The preceding actual fixed-node proof retains root effectivity and central positivity. The initial ungauged frame is still not computed: this is an explicitly chosen integral representative whose generic marked family is shown to be the accepted one.
+The central branch is $4L_X+4L_Y$, of multiplicity eight at $p$. Its cover
+splits as $(w-s)(w+s)$, with $s=X_0^2Y_0^2$, into two smooth copies of $Y$
+intersecting in $2L_X+2L_Y$. Both nonsymplectic involutions exchange these
+copies. The cover is reduced and not SNC. After the fixed-node modification,
+the strict branch is
+\[
+ 4\widetilde L_X+4\widetilde L_Y+6\varepsilon_0,
+\]
+since division by $\varepsilon^2$ subtracts two from multiplicity eight.
+The root effectivity and central positivity above apply. This chosen
+integral representative does not compute the initial arbitrary frame;
+see `checks/explicit-integral-representative.md`.
 
-`checks/cofinal-coordinate-representatives.md` supplies a separate large equal-diagonal sequence: $v_{N,N}=2N+h$, with central branch a factorable quadratic section having homogeneous nonreduced factors, all computed from the actual original Laurent coefficients. `checks/residual-gauge-normal-form.md` establishes that ordered corners leave exactly diagonal $(K^\times)^2$ residual gauge, gives $v\le0$ and $f_0(q)=1$ exactly when $v=0$, and computes the alternate $v_N=h-6N$ Hessian triangle. All three small checkers reproduced their independent transcripts exactly. None supplies an SNC adapted filling; that remains a further modification of the now explicit central configuration.
+For a raw $F$, `checks/cofinal-coordinate-representatives.md` gives a
+cofinal equal-diagonal sequence with $v_{N,N}=2N+h$ and quadratic central
+branch, including its nonreduced homogeneous factors. Ordered corners leave
+diagonal $(K^\times)^2$ residual gauge, with $v\le0$ and $f_0(q)=1$
+exactly when $v=0$; the alternate $g_{-N,-N}$ gives $v_N=h-6N$ and its
+Hessian triangle. These are the calculations of
+`checks/residual-gauge-normal-form.md`; the reduced-SNC modification remains
+required.
 
-## Strict root algebra, normalized descent, and period jets
+## Strict root algebra, normalized descent and period jets
 
-The root restriction on the explicit representative has been computed independently, not merely declared smooth or effective. For the exceptional line $e$, $M|_e=\mathcal O(1)$, and the root algebra is
-$$\mathcal O_{\mathcal E_0}=\mathcal O_{\mathbf P^1}\oplus\mathcal O_{\mathbf P^1}(-1)w,\qquad w^2=0,\qquad \chi(\mathcal O_{\mathcal E_0})=1.$$
-Its nonzero nilpotent ideal is $\mathcal O(-1)w$. The covering involution preserves $w$ and fixes the whole algebra pointwise; the del Pezzo deck negates $w$ and fixes exactly the reduced $\mathbf P^1$. The effective root and positive degree $2(1-\kappa)$ survive. On the strict cover, the components intersect along the nonreduced divisor $2A'+2B'+3e$, and literal ramification is $4A'+4B'+6e$, so the model is not adapted and not SNC. See `checks/explicit-root-scheme.md`.
+For the exceptional line $e$, $M|_e=\mathcal O(1)$ and
+\[
+ \mathcal O_{\mathcal E_0}
+ =\mathcal O_{\mathbf P^1}\oplus\mathcal O_{\mathbf P^1}(-1)w,
+ \qquad w^2=0,\qquad\chi(\mathcal O_{\mathcal E_0})=1.
+\]
+The nonzero nilpotent ideal is $\mathcal O(-1)w$. The covering involution
+preserves $w$ and fixes the whole algebra pointwise; the del Pezzo deck
+negates $w$ and fixes exactly the reduced $\mathbf P^1$. The effective
+root and degree $2(1-\kappa)$ survive. The two strict graph components
+intersect along $2A'+2B'+3e$, and literal ramification is
+$4A'+4B'+6e$, so the model is neither adapted nor SNC. See
+`checks/explicit-root-scheme.md`.
 
-`checks/period-jets-and-normalization.md` additionally proves the normalization descent directly: when marked tuples are compared, $F_1=b^2F_2$, and $F_i(q)=1$ gives $b^2=1$, hence the normalized branch sections agree even if the cover coordinate changes sign. The normalized logarithmic-period trajectory has the form $A+(2\pi i)^{-1}(\log t)B$, so its second logarithmic derivative vanishes, but transverse $(t,a_i t+b_i t^2)$ retain unit contact with arbitrary higher jets. Exact $N_0$ does not supply a Laurent inversion for the branch section. A third independent diagonal-clearing analysis in `checks/diagonal-clearing-crosscheck.md` agrees with the same split central components and positive root degree. Its scalar square datum is $\operatorname{ord}(a_{00})$ in the unnormalized frame; the actual $F(q)=1$ presentation gives zero. All three supplemental verifiers match the independently generated outputs byte-for-byte.
+For normalized marked tuples, $F_1=b^2F_2$ and $F_i(q)=1$ give $b^2=1$;
+the normalized sections agree even if the cover coordinate changes sign.
+The resulting same-$K$ isomorphisms preserve the supplied algebraic
+$mN_0$. Separately, the contact-one analytic logarithmic period has form
+$A+(2\pi i)^{-1}(\log t)B$ and zero second logarithmic derivative.
+Transverse arcs $(t,a_i t+b_i t^2)$ retain unit contact with arbitrary higher
+jets. Their exact $N_0$ gives no Laurent inversion for the branch section;
+a formal or algebraic realization of that analytic family remains required.
+The proofs are in `checks/period-jets-and-normalization.md`.
+`checks/diagonal-clearing-crosscheck.md` gives the same split central
+components and positive root degree. Its scalar square datum is
+$\operatorname{ord}(a_{00})$ in an unnormalized frame, and zero in the
+actual $F(q)=1$ presentation.
 
-## New modification mechanisms: exact certificates and the remaining gap
+## Same-trait modifications and the remaining model
 
-A further independent round tested eight mechanisms on the actual strict equations: toric/base-first blow-ups, square-class descent, a small log-crepant/flop modification, ordinary component blow-ups, a Klein-four quotient, divisorial root stacks, a base-first/elementary-transform presentation, and a fixed-locus-first analysis. All were independently read, and their smallest exact local checkers exited $0$ except where one proof was corrected as described below. None supplies a completed global filling or any acceptance-clause counterexample for the full programme.
+For the supplied algebraic logarithm $mN_0$, a regular reduced-SNC
+$K$-trivial model has $m+1$ components and $m$ elliptic double curves
+[@AE23, Proposition 3.3(3) and Theorem 3.13]. The fixed-curve specialization
+in `checks/typeii-central-constraint.md` excludes adjacent-component
+exchange. When $m$ is odd, interval reversal would exchange the middle
+adjacent pair, so both involutions preserve every final component. The
+covering involution exchanges the two old strict graph valuations; neither
+can then survive as a final component. This includes an exact-$N_0$
+realization with $m=1$. When $m$ is even, reversal about the middle vertex
+remains possible, so survival or replacement of the two old valuations
+requires further analysis. The arbitrary-$m$ construction problem remains.
 
-The most useful common conclusion is now proved explicitly, not merely suggested by a failed chart. In an exact-$N_0$, regular, reduced-SNC, $K$-trivial chamber, the covering involution must preserve both final Type-II components, whereas it exchanges the two original strict graph valuations. Thus neither old graph surface can survive as a central divisorial valuation. A final construction must contract/replace both, not simply separate their tangent components, and its fixed points on a double curve must use the preserved-branch $(+,+,-)$ fixed-surface form, not the exchanged form with $t=a^2$ on the fixed surface.
+At any fixed point on a double curve where a horizontal fixed divisor
+passes, its admissible tangent form is the preserved-branch $(+,+,-)$ form.
+The exchanged-branch form instead has $t=a^2$ on the fixed surface and puts
+the double curve in its central support. The equations and valuation
+argument are in `checks/fixed-locus-chamber.md`.
 
-The numerical discrepancy computation is independently decisive against small repairs. At every regular transverse germ with $t=u^2-x^{2m}$, the $(1,m)$-weighted valuation has canonical coefficient $m$ and central valuation $2m$, hence log discrepancy $1-m=-1$ for $m=2$ and $-2$ for $m=3$. Small $K$-trivial modifications over the same trait preserve $A_X(E)-v_E(t)$, so no opposite small chamber or composition of flops can cure these values. The normalized conductor coefficients $2,3$ independently exclude log canonicity in inversion of adjunction, whose normal-pair reduced-divisor form was read in Odaka--Xu Corollary 1.2 at the primary text.
+Independently of $m$, the central pair has negative log discrepancies.
+For the local tangency exponent $r=2$ or $3$, the regular transverse germ
+$t=u^2-x^{2r}$ has a $(1,r)$-weighted valuation with canonical coefficient
+$r$ and central valuation $2r$, hence log discrepancy $1-r=-1$ or $-2$.
+Small $K$-trivial modifications over the same trait preserve
+$A_X(E)-v_E(t)$, so flops cannot repair these values. The normalized
+conductor coefficients $2,3$ also exclude log canonicity by inversion of
+adjunction. See `checks/log-crepant-flip-obstruction.md`.
 
-The other reports isolate why seemingly natural extensions remain incomplete:
+The other local calculations retain the following obstructions and
+intermediate equations:
 
-* divisorial root stacks retain central multiplicity $r$ for single roots, become singular at the graph points for symmetric roots, and recover the unchanged non-SNC cover on coarsening;
-* successive ordinary graph-component blow-ups reach only $t=x^{2m}(v_m-1)(v_m+1)\ell$, with central multiplicity $4$ or $6$ and positive canonical discrepancies;
-* the toric/base computation gives the exact three cases $\omega<2$ (nonintegral), $\omega>2$ (vertical branch), and $\omega=2$ (residual singular overlap), while every base-only blowup retains the two forbidden old valuations;
-* ordinary base-first operations transform the residual central branch to $x^{2m-2}U$, after which a regular reduced cover has a $D_4$ triple curve for $m=2$ or a tangent nonreduced intersection for $m=3$;
-* the square-class report, after a proof correction described in the next paragraph, supplies an exact crepant intermediate chart with both actual involution lifts but a $D_4$ triple curve, plus $A_3/A_5$ vanishing-cohomology monodromy checks and the even-branch correction criterion;
-* the Klein-four quotient reports the corrected two-stage discrepancy and vertical-ramification tables. In its favourable even root-jet case, the remaining overlap still has $t=T\varepsilon$ and residual deck data, and further central weighted extraction has $v_F(t)\ge2$.
+* Divisorial root stacks retain central multiplicity $r$ for a single root;
+  symmetric roots are singular at the graph points. Coarsening recovers the
+  same non-SNC cover and nilpotent root algebra.
+* Successive ordinary graph-component blow-ups give
+  $t=x^{2r}(v_r-1)(v_r+1)\ell$ for local $r=2,3$, with multiplicities
+  $4,6$ and positive canonical discrepancies. The old component curves have
+  numerical type $(-1,-1)$ and both actions lift; gluing through higher-order
+  and special graph points remains unresolved.
+* The toric/base calculation gives $\omega<2$ (nonintegral branch),
+  $\omega>2$ (vertical branch) and $\omega=2$ (residual singular overlap).
+  Base-only blow-ups retain the old graph valuations, an additional
+  obstruction when the monodromy multiplier $m$ is odd.
+* Ordinary base-first operations give residual branch $x^{2r-2}U$. A regular
+  reduced cover then has a $D_4$ triple curve for local $r=2$, or a tangent
+  nonreduced intersection for $r=3$; later central ordinary blow-ups make
+  the base and its flat cover nonreduced.
+* The corrected square-class calculation gives an exact crepant reduced
+  intermediate chart with both involution lifts and a non-SNC $D_4$ triple
+  curve. It also computes $D=2Q+e$, the even-branch crepancy criterion and
+  the $A_3/A_5$ Coxeter actions on $(2r-1)$-dimensional vanishing cohomology.
+* The full Klein-four quotient gives
+  $d_E=a_E-\lfloor r_a/2\rfloor-\lfloor r_\phi/2\rfloor$.
+  Ordinary root ramification forces central multiplicity two. In the strict
+  line case only local $r=2$ gives log-crepant reduced normalization. An even
+  root-curve weight must equal the quadratic-jet order; in favourable parity,
+  the remaining chart has $t=T\varepsilon$ with residual deck data, and
+  further central weighted extraction has $v_F(t)\ge2$.
 
-The first square-descent submission contained an off-by-one compact-period eigenvalue formula and was rejected. Its corrected version removes that argument completely and uses only the explicit $(2m-1)$-dimensional vanishing-cohomology Coxeter calculation. The revised artifact and checker were accepted. The earlier erroneous formula was not incorporated into any accepted claim.
+These calculations are in `checks/root-stack-obstruction.md`,
+`checks/component-blowup-normal-forms.md`, `checks/toric-base-modification.md`,
+`checks/base-first-obstruction.md`, `checks/square_descent_obstruction.md` and
+`checks/quotient-root-obstruction.md`.
 
-The final gap is consequently narrower but still mathematical: construct a proper same-trait model which performs a genuine, globally checked divisorial replacement of both graph valuations, is regular with reduced SNC central fibre and trivial relative canonical class, preserves the generic marked pair and both involutions, and retains an effective adapted fixed-root closure. The full positive-order coefficients and fixed loci at the graph intersections must be checked there. It must then be followed by the actual normalized conductor, discrepancies, log positivity, stable Proj, component-period/gluing, and four-point comparison. No statement in this section asserts nonexistence for the accepted family or success for any partial intermediate chart.
+The required construction is a proper same-trait model for the supplied
+$mN_0$, regular with reduced SNC centre and trivial relative canonical
+class, preserving the generic marked pair and both involutions and carrying
+the effective adapted fixed-root closure. The negative discrepancies require
+a divisorial modification; for odd $m$ both old graph valuations must also
+be replaced. For even $m$, their possible survival must be decided on the
+actual model. The positive-order coefficients and fixed loci at graph
+intersections, normalized conductor, discrepancies, log positivity, stable
+Proj, component periods/gluing and four-point comparison all remain part of
+the original construction.
 
 ## Exact remaining obligations
 
-Supply an actual adapted/dlt model on an accepted marked degeneration, including full fixed loci and acquired ramification, normalized conductor and discrepancies, klt/slc, relative log positivity, stable relative Proj and genuine component-period/gluing data. Prove the generic-pair and base-change comparisons and give the four marked coordinates when asserted. The accepted global-dlt theorem helps only after a nonempty fixed root is present on the actual adapted family; it does not construct that family. The F4 counterexamples do not decide another candidate or the special modulus 1728. Stable-root purity and full Type II/III realization/exhaustion remain outside the present completion.
+Supply an actual adapted/dlt model on an accepted marked degeneration, including full fixed loci and acquired ramification, normalized conductor and discrepancies, klt/slc, relative log positivity, stable relative Proj and genuine component-period/gluing data. Prove the generic-pair and base-change comparisons and give the four marked coordinates when asserted. The global-dlt theorem applies after the actual adapted family, regular action and nonempty fixed root are supplied; it does not construct that family. The F4 counterexamples do not decide another candidate or the special modulus 1728. The pure genus-zero root on the required stable model, its comparison with the regular or adapted root, the full quotient/conductor formula, and full Type II/III realization/exhaustion remain requirements of the original problem. The generic-invariance argument does not establish regularity on an arbitrary $A$-section model; separate $\mathbf Q$-Cartier extensions of $R,H$ on the stable model also require proof.

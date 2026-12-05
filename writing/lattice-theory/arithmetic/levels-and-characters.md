@@ -14,7 +14,7 @@ N\,\beta_{L_\bQ}(x,x)\in2\bZ
 \text{ for every }x\in L^\#
 }.
 $$
-Equivalently, after choosing an ordered basis (@def:based-module) with Gram matrix $G_L$, the matrix $N_q(L)G_L^{-1}$ is integral with even (@def:even-bilinear-form) diagonal (@def:polarization-functors).
+Equivalently, after choosing an ordered basis (@def:based-module) with Gram matrix $G_L$, the matrix $N_q(L)G_L^{-1}$ is integral and its diagonal entries lie in $2\bZ$.
 For even $L$, this is the level used in the theory of theta series [@Han13; @SSP99].
 Its *bilinear denominator* is the exponent of the finite group (@def:group) $L^\#/L$,
 $$
@@ -54,7 +54,7 @@ is nondegenerate.
 
 ::: {.definition #def:lattice-discriminant-character title="The discriminant quadratic character" defines="discriminant quadratic character; $\Delta_L$; $d_L$; $\chi_L$"}
 
-Let $L$ be a nondegenerate (@def:polarization) integral lattice of even (@def:even-bilinear-form) rank $2m$.
+Let $L$ be a nondegenerate (@def:polarization) integral lattice of rank $2m$.
 Set
 $$
 \Delta_L\definedas(-1)^m\disc{L}.

@@ -1,0 +1,5 @@
+# Independent reading: relative node-branch and ordered-branch lemma
+
+- The scheme-theoretic incidence and unit-discriminant hypotheses are necessary and are used where required. The blowup expansion divides by $x^2$, nondegeneracy makes the derivative a unit at every branch zero, and saturation proves the strict-transform ideal. Hence the strict transform is smooth and the branch scheme is finite étale of rank two.
+- The normalization statement is only on geometric fibres and does not assert absolute normality over a nonreduced base. The diagonal/complement splitting proves ordered branches after pullback to the branch scheme, and ordered lifts are exactly those fixing both sections. No splitting of the exceptional conic is inferred.
+- The $f_0$ check has $\operatorname{Br}=\{1+v^2=0\}=\{\pm i\}$; coordinate sign and exchange interchange these branches, while $(-1,-1)$ fixes both. The Laurent example genuinely has no global ordered branch. The dual-number nonincidence example shows why geometric-fibre nodality alone is insufficient.

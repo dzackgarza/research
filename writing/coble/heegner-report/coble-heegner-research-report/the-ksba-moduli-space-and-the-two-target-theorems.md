@@ -2,10 +2,9 @@
 
 ## The open KSBA moduli functor {#sec-open-ksba}
 
-Let $\mathfrak M_{\Co,2}^{\circ}$ denote the image of $\mathfrak S_2$ in the KSBA stack of pairs after forgetting the auxiliary involution and polarization class, on the component under consideration. Determine this image as part of @prob:cover-singular-equivalence; it is not asserted to retain all the original data. Define $\overline{\mathfrak M}_{\Co,2}\uksba$ as its reduced closure with the fixed coefficient, volume and other numerical invariants of those pairs. Distinguish this stable-pair image from both $\mathfrak S_2$ and its cover presentation.
+Let $\mathfrak M_{\Co,2}^{\circ}$ denote the image of $\mathfrak S_2$ in the KSBA stack of pairs after forgetting the auxiliary involution and polarization class, on the component under consideration. Determine this image as part of @prob:cover-singular-equivalence; it is not asserted to retain all the original data. Define $\overline{\mathfrak M}_{\Co,2}\uksba$ as its reduced closure with the fixed coefficient, volume and other numerical invariants of those pairs.
 
-The divisor $R^\sharp$ must be defined universally as the divisorial fixed locus of the descended del Pezzo involution.
-Choosing a divisor separately on each fiber does not define a moduli problem.
+Define the relative divisor $R^\sharp$ as the divisorial fixed locus of the descended del Pezzo involution.
 
 ## Autonomous target theorem {#sec-autonomous-target}
 
@@ -17,11 +16,9 @@ For the specified direct degree-two functor, determine its open period image and
 
 Construct the direct KSBA compactification and prove that its normalization is the semitoroidal compactification for the explicit direct Coble semifans. Determine all cusps, stabilizer chambers, Type II and Type III stable component pairs and their gluing, and the fan-versus-semifan loci. Prove the geometric realization and completeness of the boundary classification.
 
-Complete the original unpolarized objective as well: construct the compactification and moduli interpretation of @qst:coble-unpolarized-compactification and prove its relationship to the degree-two and plane-presentation constructions. A theorem for one chosen polarization does not by itself supply this last assertion. Research#671 owns these complete targets.
+Complete the original unpolarized objective as well: construct the compactification and moduli interpretation of @qst:coble-unpolarized-compactification and prove its relationship to the degree-two and plane-presentation constructions.
 :::
 
-This theorem is logically independent of the Enriques Heegner comparison.
-It requires direct analogues of the entire AEGS proof architecture.
 
 ::: {.theorem #thm:direct-period-misses-root-walls title="no period of the direct construction lies on a root divisor of $T_\Co$"}
 Let $X$ be a projective K3 surface, $\iota$ a nonsymplectic involution of $X$, $h$ an ample class fixed by $\iota^*$, and $T\subset H^2(X,\ZZ)$ the $(-1)$-eigenspace of $\iota^*$.
@@ -62,9 +59,9 @@ So no $(-2)$-vector of $T_{\Co,b}$ is orthogonal to $\omega_b$.
 The Riemann--Roch argument above excludes all roots of $T_\Co$ and says nothing by itself about square $-4$ classes, which can be ineffective in both signs. The additional excluded divisors are determined by @thm:B24: project all roots of the full K3 lattice orthogonal to the actual ample class $A=2H-\alpha$ through the fixed primitive gluing. This gives precisely the square-$-4$ vectors whose half-classes belong to the explicitly defined $121$-element subset $\mathcal B$ of $\{q_T=1\}$. The full level set has $496$ elements. The bound on projected norms follows from the negative definiteness of $A^\perp$ on the invariant side; a finite search without that reduction would not prove completeness.
 :::
 
-**What this proves for @prob:autonomous-theorem.** The exact period image of the actual auxiliary one-node cover-tuple stack is now @thm:B24, and its universal denominator is the chamber-free $\Gamma_{\mathrm{lab}}$ of @thm:B25. The memberwise chamber subgroup is a different, varying group. The unpolarized classical Coble period description is [@DK13, Proposition 3.2], with its independently proved universal cover monodromy @thm:gamma-co-is-the-stack-monodromy. Comparing these actual functors, their precise essential images and their relative divisors remains @prob:projective-coverage and @prob:cover-singular-equivalence; the one-node period theorem does not identify them by definition.
+The period image of the auxiliary one-node cover-tuple stack is $O/\Gamma_{\mathrm{lab}}$ (@thm:B24; @thm:B25). The memberwise chamber subgroup varies with the member. Its comparison with the intrinsic degree-two stack identifies the image on complex geometric points and recovers the one-node auxiliary data and automorphisms (@thm:direct-projective-essential-image; @prop:second-involution-fibre); the family comparison is @thm:unmarked-essential-image-and-two-fibres under its marking-cover hypotheses. The unpolarized classical Coble period description is [@DK13, Proposition 3.2], with universal cover monodromy @thm:gamma-co-is-the-stack-monodromy. The direct image omits classical periods by @cor:direct-classical-coverage-fails. The relative contracted-pair, divisor and broader presentation comparisons are @prob:cover-singular-equivalence and @prob:B21.
 
-The whole root arrangement is excluded, while the actual split-fibre member in @thm:direct-period-meets-minus-four realizes a square-$-4$ hyperplane outside the excluded $121$-class set. Thus the excluded arrangement is a proper, nonempty part of the negative Heegner arrangement. The remaining autonomous compactification and stable-boundary assertions retain their full scope in research#661 and research#671.
+The whole root arrangement is excluded, while the actual split-fibre member in @thm:direct-period-meets-minus-four realizes a square-$-4$ hyperplane outside the excluded $121$-class set. Thus the excluded arrangement is a proper, nonempty part of the negative Heegner arrangement.
 
 ::: {.remark #rmk:coble-discriminant-levels title="Discriminant values, divided vectors and the 121 excluded classes"}
 For $q_L([x])=x^2\bmod2\ZZ$, the numbers of classes at the four possible values are
@@ -109,13 +106,10 @@ So the period of $b_\star$ is orthogonal to a primitive class of square $-4$ of 
 :::
 
 ::: {.remark #rmk:what-this-fixes-in-the-complement-and-what-it-leaves title="The exact arrangement and the split-fibre member"}
-The actual member $b_\star$ meets the square-$-4$ hyperplane just constructed and meets no root hyperplane. Theorem @thm:B24 determines the complete excluded arrangement: the root hyperplanes and exactly the square-$-4$ hyperplanes with half-class in $\mathcal B$. Consequently the half-class of this primitive square-$-4$ vector is outside $\mathcal B$; the integral class $[v]$ is zero but the relevant half-class $[v/2]$ is not. This reconciles the actual included divisor with the excluded $121$ classes without conflating integral and divided vectors. The comparison of the auxiliary one-node functor with the intrinsic surface and contracted-pair functors remains the separate research#665/#666 problem.
+The actual member $b_\star$ meets the square-$-4$ hyperplane just constructed and meets no root hyperplane. Theorem @thm:B24 determines the complete excluded arrangement: the root hyperplanes and exactly the square-$-4$ hyperplanes with half-class in $\mathcal B$. Consequently the half-class of this primitive square-$-4$ vector is outside $\mathcal B$; the integral class $[v]$ is zero but the relevant half-class $[v/2]$ is not. The comparison of the auxiliary one-node functor with the intrinsic surface and contracted-pair functors is @prob:cover-singular-equivalence.
 :::
 
-**Clauses two and three are not established, so this problem is not settled, and this page claims no more than @tbl-status-ledger records.**
-What clause three has is a computation of the cusps and of one cusp lattice at all four of them — $I_{1,8}(2)$, at the four public representatives (`computations/reports/coble_671-four-cusps-run.txt`, which also states that the identification rests on the computed invariants and [@Nik80, Thm. 3.6.2] and not on a library call).
-The actual integral cusp images, full arithmetic reflection chambers and chamber symmetries are @lem:cusp-image-is-finite, @thm:coble-four-arithmetic-cusp-groups and @prop:coble-recorded-facets-are-arithmetic-chambers. They use the whole transported discriminant decomposition and the integral unipotent kernel; transporting one characteristic class is insufficient. The remaining work matches these walls with actual effective curves, the direct relevance marking and the stable contractions of a genuine Coble degeneration (@warn:coble-marking). Arithmetic finite volume and the restricted Enriques semifan do not supply that geometric comparison.
-Clause two, the semitoroidal identification of the normalized KSBA closure, waits on the direct dlt and stable-model theorem of @sec-coble-dlt, marked open, and on those diagrams.
+The four cusp lattices are isometric to $I_{1,8}(2)$, by the invariants in `computations/reports/coble_671-four-cusps-run.txt` and [@Nik80, Thm. 3.6.2]. Their integral cusp images, arithmetic reflection chambers and chamber symmetries are given by @lem:cusp-image-is-finite, @thm:coble-four-arithmetic-cusp-groups and @prop:coble-recorded-facets-are-arithmetic-chambers. These depend on the transported discriminant decomposition and the integral unipotent kernel. Identifying their walls with effective curves, the direct relevance marking and stable contractions requires the degeneration models of @sec-coble-dlt and the comparison in @warn:coble-marking.
 
 ## Heegner comparison target {#sec-heegner-target}
 
@@ -134,5 +128,5 @@ Identify the actual direct degree-two period image with the corresponding geomet
 5. Compare the actual relative stable divisor with the AEGS ramification divisor $R_Z$, including its extension and contraction in degeneration.
 6. Identify the normalization of the direct KSBA closure with the normalized Heegner closure in the AEGS compactification. Determine separately any stronger claim about the closure before normalization, boundary identifications or decorated-root separation.
 
-The arithmetic restriction theorem @thm:coble-semitoroidal-normalized-closure is an input to the sixth assertion. It is not a replacement for the family, divisor and stable-limit comparisons. Research#650 and #671 own this comparison with Target A.
+The sixth assertion uses the arithmetic restriction theorem @thm:coble-semitoroidal-normalized-closure together with the family, divisor and stable-limit comparisons.
 :::

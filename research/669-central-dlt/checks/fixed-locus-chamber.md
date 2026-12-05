@@ -2,11 +2,9 @@
 
 ## Outcome and scope
 
-I do **not** obtain a Kulikov chamber, and I do not invoke global dlt, a
-section ring or the adapted-section theorem.  The result is a precise
-obstruction to the natural modification which simply separates the two
-existing graph branches, with a global consequence for every proposed
-chamber:
+The graph-separation equations obstruct adaptedness of the fixed-root
+closure. They also exclude survival of the old graph valuations when the
+supplied algebraic monodromy multiplier is odd:
 
 1. The actual strict equation has a global factorization identity
    \(pq=tH\), where \(p=u-\bar s\), \(q=u+\bar s\), with the two actual
@@ -21,20 +19,18 @@ chamber:
    \(t=a^2\) on its fixed surface.  The central support of that fixed
    surface is the entire double curve, so no effective divisor containing
    the fixed-root closure can be adapted there.
-3. In **any** smooth, regular-action, reduced-SNC, \(K\)-trivial completion
-   with exact \(N_0\), neither of the original strict graph surfaces can
-   survive as a divisorial valuation.  This applies to divisorial blow-ups,
-   not only to small resolutions.  A construction retaining the strict
-   transform of either graph surface as a central component cannot be the
-   required final chamber.
+3. In a smooth, regular-action, reduced-SNC, \(K\)-trivial completion
+   with logarithm \(\mu N_0\) and odd \(\mu\), neither original strict graph
+   surface can survive as a central divisorial valuation. For even \(\mu\),
+   interval reversal about a middle vertex remains possible, and this
+   valuation argument does not settle survival of the old graph surfaces.
 4. At a double-curve point of an admissible chamber, a pointwise-fixed
    horizontal divisor forces the local nonsymplectic fixed-surface normal
    form \((a,b,z)\mapsto(a,b,-z)\), \(t=ab\), not the exchanged form
    \((a,b,z)\mapsto(b,a,z)\), \(t=a^2\) on the fixed surface.
 
 This is an equation-level failure of the graph-separation mechanism, not a
-nonexistence theorem for the accepted family.  It also identifies what a
-successful modification must replace.
+nonexistence theorem for the accepted family.
 
 ## 1. A global identity from the actual normalized representative
 
@@ -164,43 +160,51 @@ symplectic action \((-p,-q,z)\).  On
 \(-1\), and their product has eigenvalue \(+1\).  Thus residue signs alone
 do not fix this chamber: the fixed-root support calculation is essential.
 
-## 4. Both old graph valuations must be replaced
+## 4. Graph valuations and the monodromy multiplier
 
-This section states the necessary global chamber condition used above.
-The accepted exact \(N_0\) satisfies \(N_0^2=0\ne N_0\), and the full
-K3-lattice imprimitivity calculation in `typeii-central-constraint.md`
-gives index one.  Hence a regular, \(K\)-trivial, reduced-SNC completion is
-Type II with exactly two central components and one elliptic double curve.
-The residue and specialization calculation in that same note proves that
-each of the two actual nonsymplectic involutions must **preserve each** of
-those components.  The proof uses precisely their actions on the accepted
-null vectors; it does not use a free-Enriques hypothesis.
+The supplied algebraic family has logarithm \(\mu N_0\), with the full
+multiplier \(\mu=m\) recorded in `typeii-central-constraint.md`. The
+full-lattice primitivity of \(N_0\) gives \(\mu\) elliptic double curves
+and \(\mu+1\) components in a Kulikov model
+[@AE23, Theorem 3.13 and Proposition 3.3(3)]. The contact-one analytic
+family has logarithm \(N_0\); its formal or algebraic realization over
+its original trait remains a separate requirement.
 
-Now suppose that the strict graph surface \(V_+\) survived as a divisorial
-valuation in such a final chamber.  On a common normal graph modification,
-that valuation would be one final central component \(W\).  Since
-\(\iota_{\rm Co}\) is regular on both models, its induced action on
-valuations gives
+The fixed-curve specialization in `typeii-central-constraint.md` excludes
+exchange of adjacent components by either actual nonsymplectic involution.
+It uses the fixed curves of genera \(0\) and \(8\): a reversal across the
+middle edge would give a proper flat horizontal fixed surface with entire
+central fibre \(2D\), forcing generic genus one. An automorphism of a
+finite interval either fixes every vertex or reverses its order. When
+\(\mu\) is odd, reversal exchanges the adjacent vertices of the middle
+edge and is therefore excluded. Both involutions then preserve every
+central component. When \(\mu\) is even, reversal about the middle vertex
+is not excluded by this argument.
+
+Suppose \(\mu\) is odd and the strict graph surface \(V_+\) survives as
+a central divisorial valuation in such a final chamber. Its valuation
+would belong to a final central component \(W\). The regular covering
+action on both models induces
 \[
  \iota_{\rm Co}(v_{V_+})=v_{V_-}.
 \]
-But preservation of final central components would make the same valuation
-fixed by \(\iota_{\rm Co}\).  As \(V_+\ne V_-\), this is impossible.  The
-same argument applies to \(V_-\).  Therefore
+Preservation of \(W\) would instead fix \(v_{V_+}\). The distinct graph
+components define distinct valuations, so this is a contradiction. The
+same argument applies to \(V_-\). Thus
 \[
- \boxed{\text{neither }V_+\text{ nor }V_-
- \text{ can survive as a central divisorial valuation}.} \tag{6}
+ \boxed{\mu\text{ odd}\ \Longrightarrow\quad
+ V_+,V_-\text{ do not survive as central divisorial valuations}.} \tag{6}
 \]
-In particular, a sequence of blow-ups which always retains the strict
-transforms of the two graph surfaces cannot finish by declaring those
-surfaces preserved.  Nor can an exclusively small/codimension-one repair
-work: it preserves the component correspondence and hence their exchange.
-A successful construction must contract/replace both old graph valuations,
-or prove an equivalent change of the central birational model, rather than
-merely resolving their tangent intersection.
+For odd \(\mu\), a sequence retaining both strict transforms cannot be
+the final chamber; both graph valuations must be contracted or replaced.
+This includes any exact-\(N_0\) realization with \(\mu=1\).
 
-This conclusion does not forbid new components appearing temporarily, and
-it does not assert that the required replacement is impossible.
+For even \(\mu\), the action could exchange nonadjacent components under
+middle-vertex reversal. Whether the old graph valuations can survive in a
+proper regular model with both actions and the prescribed fixed root
+therefore remains part of the original construction problem. The separate
+negative-discrepancy argument in `log-crepant-flip-obstruction.md` still
+excludes exclusively small \(K\)-trivial repairs for every \(\mu\).
 
 ## 5. Admissible fixed-surface normal forms
 

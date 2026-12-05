@@ -64,7 +64,7 @@ The section on the distinguished segment defines a double cover of $\PP^1$ by an
 
 The affine $\widetilde A_{2d-1}$ case uses a cone over an elliptic curve. The analytic formulas require a specified line bundle and automorphy factor; a degree alone does not fix the equivariant construction.
 
-::: {.proposition #prop:affine-a-theta-automorphy title="A corrected equivariant theta basis on the stated Tate curve"}
+::: {.proposition #prop:affine-a-theta-automorphy title="An equivariant theta basis on the Tate curve"}
 Fix $E_q=\CC^*/q^\ZZ$, $0<|q|<1$, a logarithm of $q$, $d>0$ and $m=2d$. Let $L$ be the degree-$d$ bundle defined by $(x,y)\sim(qx,x^{-d}y)$. Then
 \[
 T_i(x)=\sum_{k\equiv i\pmod m}q^{k(k-m)/(2m)}x^k,\qquad i\in\ZZ/m,
@@ -234,8 +234,6 @@ ramification indices give
 $f^*D_T=D+F$ for the reduced image $D_T$. Interpreting pullbacks of Weil divisors in codimension one and choosing
 compatible canonical divisors, $K_X=f^*K_T+F$ gives the same logarithmic
 Hurwitz identity.
-This calculation supplies the boundary multiplicities that a
-corrected quotient statement must retain.
 
 ## Quotients on the torus and by polytope symmetries
 
@@ -261,7 +259,7 @@ The toric quotient $(W,C_W)$ has the same polygon $Q$ in the even lattice. Its A
 
 For $Q=[0,2]^2$, take the two boundary fibers on $Y$ corresponding to the sides meeting at $(2,2)$ and $B\in|\mathcal O(2,2)|$. The del Pezzo ADE type of $(Y,C+B/2)$ is $D_4$, that of $(W,C_W)$ is ${}'D_3^{-}$, and the index-two type is ${}_2{}'B_2^{-}$. The two anticanonical double covers of $W$ branch over complementary pairs of its four torus-fixed $A_1$ points, as well as over $B_W$. For the triangular $Q$, take $C$ to be the sum of the boundary curves on $Y$ corresponding to the two sides meeting at $(2,2)$ and $B\in|\mathcal O_{\PP^2}(2)|$. The quotient $W$ is the quadratic cone; $(Y,C)$ has type $A_1$ and $(W,C_W)$ type $A_0^-$. The index-two cover branches over $B_W$ and the boundary divisor corresponding to the long side, with two $A_1$ points over that divisor's intersection with $B_W$ and two over the apex. The index-one cover branches over $B_W$ and the apex and is isomorphic to $\PP^2$ [@AEGS25, §6.5].
 
-For a polytope involution $\tau(x,y)=(x^{-1},-y)$, take $\iota_{\mathrm{En}}(x,y,z)=(x^{-1},-y,-z)$. In the affine $\widetilde A_{4n-1}$ row, use $d=2n$, $m=4n$ and the corrected basis of @prop:affine-a-theta-automorphy. The involution $(x,y,z)\mapsto(qx^{-1},-y,-z)$ sends $T_i$ to $T_{-i}$, so the defining equation is invariant exactly when $c_i=c_{-i}$. In the finite $A_{4n-1}$ example, the symmetric equation has
+For a polytope involution $\tau(x,y)=(x^{-1},-y)$, take $\iota_{\mathrm{En}}(x,y,z)=(x^{-1},-y,-z)$. In the affine $\widetilde A_{4n-1}$ row, use $d=2n$, $m=4n$ and the basis of @prop:affine-a-theta-automorphy. The involution $(x,y,z)\mapsto(qx^{-1},-y,-z)$ sends $T_i$ to $T_{-i}$, so the defining equation is invariant exactly when $c_i=c_{-i}$. In the finite $A_{4n-1}$ example, the symmetric equation has
 $$
 f=y^2+x^{-2n}+\sum_{i=1}^{2n-1}a_ix^{-2n+i}+a_{2n}
 +\sum_{i=1}^{2n-1}a_{4n-i}x^{2n-i}+x^{2n},
@@ -289,4 +287,4 @@ The Enriques quotient of a Type III K3 stable model is determined by the folding
 
 An exchanged pair of K3 components contributes one Enriques component whose normalization is either member of that pair. A fixed component contributes its quotient by the restricted involution. In the first maximal connected diagram of [@AEGS25, Fig. 19], the folded component is irreducible with normalization of type ${}^-E_8^-$; its two boundary sides are identified with each other. The gluing of all components follows the incidence edges of the folded Coxeter diagram [@AEGS25, §7C].
 
-The Coxeter diagram and its folded elliptic or parabolic subdiagram therefore specify which component shapes and double curves survive. The invariant root coordinates $\ell_i$ specify the corresponding integral affine sphere or its Type II segment (@sec-ias-degenerations). An equivariant divisor model realizes that affine data; quotienting by the Enriques involution gives the dlt Enriques model, and contracting by the descended ramification divisor gives its KSBA pair [@AEGS25, §§4, 7]. On the moduli space, an irrelevant folded root labels a wall that this contraction erases. Deleting precisely the faces made only of irrelevant folded roots yields the generalized Coxeter semifans of @thm:ksba_semitoroidal_En2 [@AEGS25, Def. 5.4, Lem. 5.5].
+The Coxeter diagram and its folded elliptic or parabolic subdiagram therefore specify which component shapes and double curves survive. The invariant root coordinates $\ell_i$ specify the corresponding integral affine sphere or its Type II segment (@sec-ias-degenerations). An equivariant divisor model realizes that affine data; quotienting by the Enriques involution gives the dlt Enriques model, and contracting by the descended ramification divisor gives its KSBA pair [@AEGS25, §§4, 7]. On the moduli space, an irrelevant folded root labels a wall that this contraction erases. The union of Coxeter chambers under the subgroup generated by irrelevant reflections is a maximal generalized chamber. Its translates and their faces form the generalized Coxeter semifans of @thm:ksba_semitoroidal_En2 [@AEGS25, Def. 5.4, Lem. 5.5] (@def:generalized-coxeter-semifan).

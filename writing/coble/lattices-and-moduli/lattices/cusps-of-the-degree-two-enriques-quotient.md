@@ -450,7 +450,7 @@ $$
 let $\Gamma(2)\definedas\ker\qty(\SL_2(\bZ)\too\SL_2(\bF_2))$ act on $\bZ^2$ and on $\PP^1(\bZ)$, and let $\Lambda\definedas\generators{A,B,-\id}$.
 Then $\Lambda\leq\Gamma(2)$, and for a primitive (@def:primitive-embedding) $(a,c)\in\bZ^2$:
 
-1. there is $\lambda\in\Lambda$ with $\lambda(a,c)$ equal to $\pm(1,0)$ if $a$ is odd and $c$ even (@def:even-bilinear-form), to $\pm(0,1)$ if $a$ is even and $c$ odd, and to $\pm(1,1)$ if $a$ and $c$ are both odd;
+1. there is $\lambda\in\Lambda$ with $\lambda(a,c)$ equal to $\pm(1,0)$ if $a$ is odd and $c$ [even]{.other-sense}, to $\pm(0,1)$ if $a$ is even and $c$ odd, and to $\pm(1,1)$ if $a$ and $c$ are both odd;
 2. every element of $\Gamma(2)$ is congruent to the identity modulo $2$ and therefore preserves the class of a vector modulo $2$ and sign, so the $\Gamma(2)$-orbits on $\PP^1(\bZ)$ are exactly the three classes $[1:0]$, $[0:1]$, $[1:1]$, and each of them is a single $\Lambda$-orbit of primitive vectors;
 3. $\mu$ is not congruent to the identity modulo $2$; it carries $[1:0]$ to $[1:1]$, and fixes $[0:1]$; and every element of $\generators{\Lambda,\mu}$ preserves the parity of the first coordinate, so that $\generators{\Lambda,\mu}$ has exactly two orbits (@def:group-orbit) on $\PP^1(\bZ)$, the primitive lines $[a:c]$ with $a$ odd and those with $a$ even.
 
@@ -702,7 +702,7 @@ So exactly one of $g$ and $g\tau_0$ lies in $\Gamma^+$, which gives $\Gamma=\Gam
 
 *Application to the polarization tables of Dutour Sikirić--Hulek.* In [@SH23, arXiv v2, pp. 6--7, equation (5)], the invariant and coinvariant lattices are $M=U(2)\oplus E_8(2)$ and $N=U\oplus M$, and the group before taking the component-preserving half is $\Gamma_h=\pi_N^{-1}(\pi_M(\Orth(M,h)))$, with the discriminant actions identified through the gluing anti-isometry. This is a full preimage: since the primitive orthogonal summands are glued along their entire discriminant forms in the unimodular K3 lattice, a pair of isometries extends precisely when their discriminant actions agree under that anti-isometry ([@Nik80, Cor. 1.5.2], @thm:automorphism-lifting-criterion). Thus the restriction of the centralizer of the Enriques involution fixing $h$ is exactly $\Gamma_h$, and contains $\ker\pi_N$. The scaling of the invariant form by two does not change its isometry group or its polarization stabilizer.
 
-The counts on pp. 12--14 (Tables 1--2) are stated for $\Gamma_h^+$, whereas Section 3.6, pp. 22--23, uses the full preimage in computing the orbits. For any primitive isotropic flag $x=(\ell\subset P)$, @thm:enriques-flag-witnesses gives $k\in\ker\pi_N$ fixing $x$ with negative real spinor sign. In particular this includes the odd--odd primitive lines in the second plane class: the witness there is $E_1\tau_0$ transported by the level-two shears, not merely a diagonal sign change fixing the two coordinate lines. If $g\in\Gamma_h$ takes $x$ to $y$, either $g$ or $gk$ belongs to $\Gamma_h^+$ and takes $x$ to $y$. The same argument applies to lines and planes by @thm:enriques-spinor-orbit-agreement. Consequently the two groups have identical orbit partitions on each of the three sets, for every $h$, without any assumption about the size of the finite image or a comparison of tabulated numbers. This justifies the choice of arithmetic group in a computation using the full polarization-stabilizer preimage; it does not establish completeness or termination of the separate computational orbit-representative algorithm. For Table 4 (p. 17), the conjugacy classes counted are instead those of the finite discriminant images; equality of these images for $\Gamma_h$ and $\Gamma_h^+$ follows from (1).
+The counts on pp. 12--14 (Tables 1--2) are stated for $\Gamma_h^+$, whereas Section 3.6, pp. 22--23, uses the full preimage in computing the orbits. For any primitive isotropic flag $x=(\ell\subset P)$, @thm:enriques-flag-witnesses gives $k\in\ker\pi_N$ fixing $x$ with negative real spinor sign. In particular this includes the odd--odd primitive lines in the second plane class: the witness there is $E_1\tau_0$ transported by the level-two shears. If $g\in\Gamma_h$ takes $x$ to $y$, either $g$ or $gk$ belongs to $\Gamma_h^+$ and takes $x$ to $y$. The same argument applies to lines and planes by @thm:enriques-spinor-orbit-agreement. Consequently the two groups have identical orbit partitions on each of the three sets, for every $h$. This justifies using the full polarization-stabilizer preimage in the computation. For Table 4 (p. 17), the conjugacy classes counted are those of the finite discriminant images; equality of these images for $\Gamma_h$ and $\Gamma_h^+$ follows from (1).
 :::
 
 ## The gluing anti-isometry for $\gent$
@@ -732,20 +732,20 @@ so the two preimages are conjugate in $\Orth(\ten)$.
 
 :::
 
-::: {.remark #rmk:gamma-en-two-fibres title="What the index does and does not give for the cusps"}
+::: {.remark #rmk:gamma-en-two-fibres title="Discriminant classes and integral cusp orbits"}
 
 The $0$-cusps of $\fentwo$ are the $\gent$-orbits of primitive isotropic $v\in\ten$.
-$[\Gamma^K_\En : \gent]$ being a finite index of an infinite arithmetic group, and equal to the index of $\rho(\gent)$ in the finite orthogonal group, is what lets a discriminant computation say anything here at all; it is not itself a count of orbits, and two further facts are needed.
+The finite index $[\Gamma^K_\En:\gent]$ is the index of $\rho(\gent)$ in the finite orthogonal group. Cusp orbits are determined by the fibres of the discriminant-class map.
 
 *Surjectivity of the divisibility map.*
 A primitive isotropic $v$ with $\operatorname{div}(v) = 2$ satisfies $v^2 = 0$, so $v/2\in\ten^*$ has $q_{\ten}([v/2]) = 0$ and $[v/2]\neq 0$; and $\operatorname{div}(v)=1$ gives the class $0$.
-By [@AEGS25 §3.2] $\Orth(\ten)$ has exactly two orbits on primitive isotropic vectors, $\operatorname{div}=1$ and $\operatorname{div}=2$ — reproduced as a lattice computation by `T_En.cusps(1)`, which returns the two $0$-cusps of $F_{(10,10,0)}$ (record `computations/reports/coble_gammaEn2-cusps-lattice.md`) — and $\Orth(A_{\ten},q_{\ten})$ is transitive on the $527$ nonzero isotropic classes, which `coble_gammaEn2-card-run.txt` reports as one orbit before passing to a subgroup.
+By [@AEGS25, §3.2], $\Orth(\ten)$ has two orbits of primitive isotropic vectors, distinguished by divisibility $1$ or $2$, and $\Orth(A_{\ten},q_{\ten})$ is transitive on the $527$ nonzero isotropic classes.
 
-The lattice call counts *lines*, and the passage to vectors is a separate step rather than the same statement: a $0$-cusp is a primitive isotropic rank-one subobject $\ZZ v$, not the vector $v$, and $\theset{v,-v}$ are two generators of one line.
+A $0$-cusp is a primitive isotropic line $\ZZ v$, whose primitive generators are $v$ and $-v$.
 The two counts agree because $-\id_{\ten}\in\Orth(\ten)$ sends $v$ to $-v$, so a line's $\Orth(\ten)$-orbit is the image of a single vector orbit and the map $\text{vector orbits}\to\text{line orbits}$ is bijective: it is onto by definition of the action on subobjects, and injective because the two generators of a line lie in one vector orbit.
 The same argument makes the class $[v/\operatorname{div}(v)]$ an invariant of the line, since $v$ and $-v$ have the same class in $A_{\ten}$. So the image of the $\operatorname{div}=2$ class is a single $\Orth(q)$-orbit, and it is nonempty: every one of the $527$ classes is $[v/2]$ for some primitive isotropic $v$ with $\operatorname{div}(v)=2$. The divisibility map is therefore surjective onto the classes, and $\gent$-orbits map onto $\rho(\gent)$-orbits.
 
-*What is not proved by equivariance alone, and what is.*
+*Fibres of the discriminant-class map.*
 Surjectivity on point sets does not make the map on orbits injective, and the correct criterion is not transitivity of the kernel.
 Let $X$ be a $\Gamma^K_\En$-orbit of primitive isotropic lines, $x\in X$, $H = \Stab_{\Gamma^K_\En}(x)$, $c = \varphi(x)$ its class, $M_c = \Stab_M(c)$ for $M = \rho(\gent)$, and $\Gamma_c = \Stab_{\Gamma^K_\En}(c)$, $\gent_c = \rho^{-1}(M_c)$.
 The $\gent$-orbits on $X$ are the double cosets $\gent\backslash\Gamma^K_\En/H$, the orbit of $gx$ has size $[\gent : \gent\cap gHg^{-1}]$, and the $\gent$-orbits lying over one $M$-orbit of classes are the double cosets $\gent_c\backslash\Gamma_c/H$.
@@ -760,13 +760,26 @@ $$
 the middle equality being the image of the first under $\rho$ and the last a rewriting of it; the criterion is stated in $\rho(\Gamma^K_\En)$, and replacing that group by all of $\Orth(q_{\ten})$ uses the surjectivity of the discriminant representation (@thm:two-elementary-surjectivity), not the definition.
 It holds in particular when $\rho(H) = \Stab_{\rho(\Gamma^K_\En)}(c)$: when the discriminant image of the stabilizer of the chosen line is the *whole* stabilizer of its class in the image group.
 Transitivity of the kernel $K = \ker\rho$ on the fibre is **sufficient** for a single $\gent$-orbit there: $K\subseteq\gent_c$ by @prop:gamma-en-two-index, so $K$ transitive gives $\Gamma_c = K\cdot H$, whence $\rho(\Gamma_c) = \rho(H)$, and the criterion holds because $M_c\subseteq\rho(\Gamma_c)$. It is **not necessary**, and the obstruction is exactly the lifting of $M_c$: $\gent_c/K\cong M_c$ acts on the set of $K$-orbits in the fibre, the fibre is one $\gent_c$-orbit exactly when that action is transitive, and $M_c$ may permute several $K$-orbits cyclically. That is why the criterion is stated with $\rho(H)$ and not with $K$, and why $K$-transitivity is a sufficient but not a necessary condition.
-What the criterion needs is the image of $\Stab_{\Orth(\ten)}(x)$: by @lem:line-stabilizer-image that image *is* the stabilizer of the class — $M_c$ at the $\gent$ level — so the criterion holds with equality and the finite count $5 = 1+4$ is the number of $0$-cusps of $\fentwo$, not merely a count of $\rho(\gent)$-orbits on classes. The computational route through `computations/reports/coble_gammaEn2-cusps-lattice.py` (the stabilizer generators that `T_En.cusps(1)` retains, for both lines) remains as an independent check of the lemma; it is not the proof of it.
+What the criterion needs is the image of $\Stab_{\Orth(\ten)}(x)$: by @lem:line-stabilizer-image that image *is* the stabilizer of the class — $M_c$ at the $\gent$ level — so the criterion holds with equality and the finite count $5 = 1+4$ is the number of $0$-cusps of $\fentwo$, not merely a count of $\rho(\gent)$-orbits on classes.
 
-**A bounded rank-4 search, as evidence only.**
-The enumeration that produced those lines asks a decidable finite question and should be read at exactly its scope. For any lattice $L$ of rank $r$ with basis $B$ of a totally isotropic plane $\varPi$ (a $2\times r$ integer matrix) one has $\varPi^*/\varPi = R^{\mathrm{sat}}/R$ where $R$ is the row space of $BG$ in $\ZZ^r$; and $\varPi$ is primitive in $L$ exactly when that product computed for $B$ alone is $1$.
-The script `computations/reports/coble_gammaEn2-plane-strata.py` runs this with $r = 4$, in the rank-$4$ summand $U\oplus U(2)$ **of** $T_\En$ — not in $T_\En$ itself, whose rank is 12, where the basis would be $2\times 12$ and the E_8(2)-components would matter. It then enumerates all primitive totally isotropic **presentations** with entries in $[-3,3]$: bases of planes, not the planes themselves, so the pairwise count double-counts planes with different bases of the same plane and is not a count of planes.
-This is hence *bounded evidence in the rank-$4$ summand only*: it exhibits planes of order $2$ ($1040$ presentations), it finds none of order $1$ or $4$ in that box, and it proves nothing about nonexistence — not there, and still less in $T_\En$, where no reduction to the summand has been proved. The plane $\varPi = \langle e,e'\rangle$ displayed above is the genuine order-$2$ exhibit.
-**What is open.** Order-$1$ and order-$4$, the reduction from the summand to $T_\En$, the availability of a primitive $w\in\varPi\cap U(2)$ on which a halving argument could rest, and the integrality of the next half each remain unproved. The nine published $1$-cusps are not assessed by this search in either direction, and no sum over the finite strata is asserted here as an arithmetic count.
-No conclusion about cusps is drawn from that bounded search: the published nine $1$-cusps remain the source target, and liftability of order-$1$ and order-$4$ stays open rather than being negated.
+*Saturation and a bounded rank-four enumeration.*
+Let $L$ be a nondegenerate integral lattice of rank $r$ with Gram matrix $G$, and let the rows of a $2\times r$ integer matrix $B$ be a basis of a totally isotropic plane $\varPi\subset L$. Put
+$$
+\varPi^*\definedas\varPi_\QQ\cap L^\vee,\qquad
+R\definedas\operatorname{row}_{\ZZ}(BG),\qquad
+R^{\mathrm{sat}}\definedas(R\tensor\QQ)\cap\ZZ^r.
+$$
+The map $\varPi_\QQ\to\operatorname{row}_{\QQ}(BG)$ sending a vector to its pairings with the fixed basis of $L$ identifies $\varPi$ with $R$ and $\varPi^*$ with $R^{\mathrm{sat}}$. Hence
+$$
+\varPi^*/\varPi\cong R^{\mathrm{sat}}/R.
+$$
+Its order is the product of the two nonzero Smith invariant factors of $BG$. Applying the same saturation calculation to the rows of $B$ itself shows that $\varPi$ is primitive in $L$ exactly when that product for $B$ is $1$.
+
+The script `computations/reports/coble_gammaEn2-plane-strata.py` applies these two tests in the rank-four summand $U\oplus U(2)$ of $\ten=U\oplus U(2)\oplus E_8(2)$. It enumerates pairs of primitive isotropic vectors with coordinates in $[-3,3]$, retaining the pairs that span a primitive totally isotropic plane. The stored transcript `computations/reports/coble_gammaEn2-plane-strata-run.txt` gives $1\,040$ unordered basis presentations with $|\varPi^*/\varPi|=2$, and no presentations of order $1$ or $4$ in that box. Distinct bases of the same plane contribute distinct presentations, so $1\,040$ is not a count of planes or of arithmetic orbits. The plane $\varPi_1=\generators{e,e'}$ of @prop:ten-plane-classes is an order-two example. The bounded enumeration concerns only the four coordinates of this summand; a calculation in the full rank-twelve lattice also has the $E_8(2)$ coordinates.
+
+*Reduction and halving questions.*
+What reduction relates a primitive isotropic plane in $\ten$ to the rank-four summand? For the proposed halving argument, can one choose a primitive vector $w\in\varPi\cap U(2)$? If such a vector is available, is the next half-vector integral in $\ten$? The existence and primitivity of $w$ and the integrality of the subsequent halving are separate conditions.
+
+For primitive isotropic planes, the order-$1$ case is impossible and the order-$4$ case occurs by @prop:ten-plane-classes. Together with the order-$2$ case, their integral orbit classification gives the nine $1$-cusps described above. These conclusions use that classification, independently of the bounded rank-four enumeration.
 
 :::

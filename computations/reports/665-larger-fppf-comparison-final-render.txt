@@ -1,0 +1,134 @@
+docs-terms: 1482 term forms; 42 references verified
+
+[1mpandoc [22m
+  to: html
+  output-file: direct-moduli-functors-arithmetic-groups-and-period-spaces.html
+  standalone: true
+  toc: true
+  number-sections: true
+  title-prefix: Coble and Enriques surfaces
+  section-divs: true
+  html-math-method: mathjax
+  wrap: none
+  default-image-extension: png
+  toc-depth: 3
+  css:
+    - ../../../tikz-diagrams.css
+  number-offset:
+    - 166
+
+[1mmetadata[22m
+  crossref:
+    chapters: true
+  document-css: false
+  link-citations: true
+  date-format: long
+  lang: en
+  bibliography:
+    - ../../../.assets/references.bib
+    - ../../../.assets/refs-web.bib
+    - ../../../coble/coble_supplement.bib
+    - ../../../coble/heegner-report/coble_references.bib
+  tikz:
+    cache: true
+    svg-engine: pdftocairo
+  custom-numbered-blocks:
+    appearances:
+      thmlike:
+        container: quartothmlike
+    groups:
+      blocks:
+        appearance: thmlike
+    classes:
+      theorem:
+        group: blocks
+        label: Theorem
+        listin:
+          - results
+      lemma:
+        group: blocks
+        label: Lemma
+        listin:
+          - results
+      corollary:
+        group: blocks
+        label: Corollary
+        listin:
+          - results
+      proposition:
+        group: blocks
+        label: Proposition
+        listin:
+          - results
+      conjecture:
+        group: blocks
+        label: Conjecture
+        listin:
+          - results
+          - outstanding-work
+      definition:
+        group: blocks
+        label: Definition
+        listin:
+          - definitions
+      example:
+        group: blocks
+        label: Example
+      construction:
+        group: blocks
+        label: Construction
+        listin:
+          - definitions
+      notation:
+        group: blocks
+        label: Notation
+        listin:
+          - definitions
+      convention:
+        group: blocks
+        label: Convention
+        listin:
+          - definitions
+      exercise:
+        group: blocks
+        label: Exercise
+      problem:
+        group: blocks
+        label: Problem
+      question:
+        group: blocks
+        label: Question
+        listin:
+          - outstanding-work
+      remark:
+        group: blocks
+        label: Remark
+      warning:
+        group: blocks
+        label: Warning
+      observation:
+        group: blocks
+        label: Observation
+      note:
+        group: blocks
+        label: Note
+      claim:
+        group: blocks
+        label: Claim
+      assumption:
+        group: blocks
+        label: Assumption
+  theme:
+    light: cosmo
+    dark: darkly
+  code-copy: true
+  smooth-scroll: true
+  hide-description: true
+  title: "[[166]{.chapter-number}\_ [Direct moduli functors, arithmetic groups, and period spaces]{.chapter-title}]{#sec-moduli-groups .quarto-section-identifier}"
+
+[33mWARNING (/workspace/nucleus/work/projects/p-9fcb4ed7f4b64e008de2ee29a7197bf4/.cache/uv/archive-v0/rlAAnxI9DcpqnHYs/lib/python3.12/site-packages/quarto_cli/share/filters/main.lua:10073)
+The following string was found in the document: :::
+
+This usually indicates a problem with a fenced div in the document. Please check the document for errors.
+[39m
+Output created: ../../../_site/coble/heegner-report/coble-heegner-research-report/direct-moduli-functors-arithmetic-groups-and-period-spaces.html

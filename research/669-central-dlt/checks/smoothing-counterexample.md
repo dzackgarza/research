@@ -3,7 +3,7 @@
 ## Result and scope
 
 This is a **scoped acceptance-clause counterexample**, not a universal nonexistence theorem.
-I take the accepted global marking, regular actions, effective root and $A.\alpha=2$ noncontraction on the actual section-ring family as fixed inputs.  I test only the explicit family in `research/669-fixed-root-central-model/checks/component.md` and `checks/gluing.md`.
+The comparison uses the actual algebraic punctured family, its two regular generic involutions and its pointwise-fixed rational root, as constructed in `../../669-marked-cusp245-arc/work/corrected-cusp245-marking.md`. It does not require the former regularity claim for an arbitrary $A$-section model. I test only the explicit family in `research/669-fixed-root-central-model/checks/component.md` and `checks/gluing.md`.
 
 I prove:
 
@@ -49,7 +49,7 @@ The last statement also follows directly from elliptic-curve automorphisms: a po
 
 For every $t\ne0$, $S_t$ and $W$ are distinct integral surfaces, and $E$ is a proper closed curve in each.  Hence $S_t$ and $W$ are the two irreducible components of $X_t$.  In particular $X_t$ is not a smooth irreducible K3 surface.
 
-A finite substitution $t=s^r$ changes neither the equations nor the component count on any fibre with $s\ne0$.  Simultaneous resolution of this family is an isomorphism over the punctured base, because the noncentral two-end fibres are already smooth SNC surfaces.
+A finite substitution $t=s^r$ changes neither the equations nor the component count on any fibre with $s\ne0$. The simultaneous $A_1$-resolution on the first component, followed by the same gluing to $W$ along $E$, is an isomorphism over the punctured base because $S_t$ is smooth there. The glued fibres $S_t\cup_E W$ retain their crossing along $E$.
 
 More generally, no modification that is **birational on generic fibres** can make $X_t$ an integral K3 surface.  A birational identification restricts to an isomorphism of dense open subschemes.  A dense open of $X_t$ meets both $S_t$ and $W$, hence is reducible; a dense open of an integral K3 surface is integral.  A modification that does not preserve this generic birational type does not preserve the prescribed generic pair and is not the requested comparison.
 

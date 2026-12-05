@@ -4,7 +4,6 @@
 
 ::: {.definition #def:distinguished-factorization title="Factorizations through a category" defines="factorization through a category"}
 A factorization of $F\colon C\to E$ through $D$ consists of functors $H\colon C\to D$ and $G\colon D\to E$ together with an equality $F=G\circ H$ or a specified natural isomorphism (@def:isomorphism-of-objects) $F\Rightarrow G\circ H$.
-The source, target, and comparison are part of the factorization.
 
 :::
 
@@ -14,7 +13,6 @@ $$
 R\text{-}\mathbf{Mod}\too\mathbf{Ab}
 \too\mathbf{Grp}\too\mathbf{Set}.
 $$
-An alternative forgetful functor is accompanied by its comparison with this composite.
 :::
 
 ## Creation of limits {#sec-creation}
@@ -38,7 +36,6 @@ The module forgetful functor is monadic by [@Rie16, Corollary 5.5.3]. Apply @thm
 :::
 
 Creation is a statement about limit cones: a subgroup of the underlying abelian group of an $R$-module need not be a submodule, while the underlying set of a kernel admits exactly one module structure making it the kernel in $R\text{-}\mathbf{Mod}$.
-A construction whose value happens to agree on underlying sets across two categories names the functor along which it is created, since agreement of underlying data is not by itself a factorization (@sec-statements-vs-constructions).
 
 ## Parallel functors {#sec-parallel-functors}
 
@@ -55,17 +52,15 @@ If the transformation has an inverse, evaluation at each object gives an inverse
 :::
 
 ::: {.example #ex:ring-forgetful-functors title="Distinct functors from rings to monoids"}
-The additive and multiplicative monoids of a ring give distinct functors $\mathbf{Ring}\to\mathbf{Mon}$: for a nonzero ring the identity of the additive monoid is $0$ and that of the multiplicative monoid is $1$. The existence of a common domain and codomain does not specify a comparison.
+The additive and multiplicative monoids of a ring give distinct functors $\mathbf{Ring}\to\mathbf{Mon}$: for a nonzero ring the identity of the additive monoid is $0$ and that of the multiplicative monoid is $1$.
 :::
 
 ## Comparison through a common target {#sec-comparison-common-target}
 
 Suppose $X\in C$, $Y\in D$, and functors $F\colon C\to E$ and $G\colon D\to E$ have been named.
 A relation or operation involving $X$ and $Y$ may be formed in $E$ from $F(X)$ and $G(Y)$ when $E$ has the required relation or operation.
-The resulting statement names $E$, $F$, and $G$.
 
 When several targets are available, the comparison data include either a chosen target or a functor comparing the targets.
-Their mere existence supplies no order relation among them.
 
 ## Landing statements and constructions {#sec-statements-vs-constructions}
 
@@ -82,4 +77,3 @@ Set $\bar F(X)=F(X)$. Fullness gives a unique lift of each morphism $F(f)$ betwe
 :::
 
 Pulling back a property or a family along $F$ uses the square in @sec-pullback-general.
-Applying a construction after $F$ uses the explicit composite; the construction is not silently transferred to $C$.

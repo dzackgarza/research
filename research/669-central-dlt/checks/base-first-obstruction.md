@@ -1,5 +1,9 @@
 # The base-first ordinary-blow-up mechanism fails on the actual central equations
 
+Write \(\mu N_0\) for the logarithm of the supplied algebraic family, with
+\(\mu=m\) the full multiplier recorded in
+[typeii-central-constraint.md](typeii-central-constraint.md).
+
 ## Status and scope
 
 This note **does not construct the requested Kulikov model**. It proves a precise
@@ -68,7 +72,7 @@ At the generic point $c$, the only scalar square-class change of cover
 coordinate is multiplication by $t^\ell$ (up to a unit absorbed in $U$ and
 $P$). The new section has the local form
 $$f'=t^\ell b^*f/x^2. \tag{3.1}$$
-Same-$K$ and exact-$N_0$ require $\ell$ even. An odd $\ell$ is the forbidden
+Same-$K$ and exact-$\mu N_0$ require $\ell$ even. An odd $\ell$ is the forbidden
 quadratic twist; the argument below fails for odd $\ell$ as well, so the twist
 does not provide an escape.
 
@@ -156,7 +160,7 @@ extension remains $2(1-\kappa)$ by flatness. This limited closure statement
 does **not** assert preservation of the central nilpotent root algebra,
 relative nefness, or adaptedness; those would require a genuine final chamber.
 
-Likewise, even $\ell$ leaves the generic marked pair and exact $N_0$ unchanged,
+Likewise, even $\ell$ leaves the generic marked pair and exact $\mu N_0$ unchanged,
 while odd $\ell$ is excluded. The necessary center is stable under each of the
 two base actions, but no lifting statement can repair the non-SNC equation
 (3.3). Consequently I do not invoke the four-section orbit-product theorem,

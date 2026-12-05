@@ -73,12 +73,11 @@ A functor $H\colon\mcc^{\opop}\to\mcs$ is *represented* by $B\in\mcc$ when there
 $$
 \eta\colon H(-)\simeq\operatorname{Map}_{\mcc}(-,B).
 $$
-Only then is $B$ called a classifying object for $H$.
+The object $B$ is a classifying object for $H$.
 
 Suppose $H(X)$ is the space of families of a specified kind over $X$.
 The *universal family* $p\colon E\to B$ is the family corresponding under $\eta_B^{-1}$ to $\id_B$.
 Naturality identifies pullback (@def:pullback-square) of $p$ along $f\colon X\to B$ with the family corresponding to $f$.
-Thus the equivalence $\eta$ records existence, equivalences between presentations, and automorphisms of families; mere existence of some pullback presentation is not a universal property.
 :::
 
 ## Operations and endomorphism operads {#sec-operations}

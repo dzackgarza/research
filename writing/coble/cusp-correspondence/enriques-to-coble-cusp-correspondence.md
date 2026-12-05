@@ -31,7 +31,7 @@ Write $T_\Co=L(2)$ for $L\definedas\generators{1}\oplus E_{10}$, which is unimod
 $$
 T_\Co=\generators{2}\oplus E_{10}(2)=\qty{\generators{1}\oplus E_{10}}(2)
 $$
-of @prop:coble-transcendental, and twisting by a unit does not change the underlying module.
+of @prop:coble-transcendental. Rescaling the bilinear form does not change the underlying module.
 So $T_\Co$ and $L$ have the same underlying $\bZ$-module and $\beta_{T_\Co}=2\,\beta_L$.
 
 For $v,x\in T_\Co$ then $\beta_{T_\Co}(v,x)=2\beta_L(v,x)$, so every value is even, whether or not $v$ pairs nontrivially with something: $\divisibility_{T_\Co}(v)$ is even for every $v$.
@@ -40,7 +40,7 @@ For the second, $\divisibility_{T_\Co}(v)=2\divisibility_L(v)$, so $\divisibilit
 Because $L$ is unimodular, $\beta_L^{\sharp}\colon L\to L^{*}$ is an isomorphism (@def:isomorphism-of-objects), and $\beta_L(v,-)$ is divisible by $m$ exactly when $v\in mL$; so $\divisibility_L(v)=1$ is the indivisibility of the functional $\beta_L(v,-)$, equivalently the primitivity of $v$ in $L$, and in coordinates it is the statement that the gcd of the coordinates of $v$ is one.
 Evaluated in a $\ZZ$-basis with Gram matrix $G$, the divisibility is the gcd of the entries of $Gv$, which is the gcd of the coordinates of $v$ exactly when $G$ is unimodular; the two gcds are then related by the adjugate, whose entries are integral.
 The gcd of the coordinates is itself basis-independent, since one $\ZZ$-basis of $L$ changes to another by a unimodular matrix.
-For a form that is not unimodular the identification fails, and the rank-one lattice $\generators{2}$ shows both directions failing: its generator is primitive and has divisibility $2$, while $3$ is not primitive and has divisibility $6$.
+Divisibility one implies primitivity in every integral lattice: if $v=mw$ with $m>1$, then every pairing $(v,x)=m(w,x)$ is divisible by $m$. The converse can fail in a nonunimodular lattice; the generator of $\generators{2}$ is primitive and has divisibility $2$.
 :::
 
 ::: {.lemma #lem:divisibilityTcoOne}
@@ -155,12 +155,12 @@ Items 1 and 2 are the cited results. For item 3, $\tilde J^{\perp}/\tilde J\cong
 
 ::: {.lemma #lem:cusp_map_dP}
 
-Let $\tilde w_i$ be the images of $v_i$ in $\tdp$ under the embedding of @lem:sequence_of_embeddings. Then
+Let $\tilde w_i$ be the images of $v_i$ in $\tdp$ under the embedding of @lem:sequence_of_embeddings, and put $\tilde J_\dP=\generators{\tilde w_1,\tilde w_2}$. Then
 
 $$
 \begin{aligned}
 \tilde w_1^{\perp \tdp}/\tilde w_1 &\cong (18, 0, 0)_1 \cong U \oplus E_8^2 \\
-\tilde w_2^{\perp \tdp}/\tilde w_2 &\cong (16, 0, 0)_0
+\tilde J_\dP^{\perp \tdp}/\tilde J_\dP &\cong (16, 0, 0)_0
 \end{aligned}
 $$
 
@@ -199,14 +199,14 @@ Thus $\tilde w_2$ is odd, and we apply case (a) of [@AE22 Thm. 5.10].
 
 ::: {.proposition #prop:rank_16_cusp_D16}
 
-The negative-definite lattice $\tilde w_2^{\perp \tdp}/\tilde w_2 \cong (16,0,0)_0$ of @lem:cusp_map_dP is isometric to $D_{16}^+$; among the two even negative-definite unimodular lattices of rank $16$, this specifies the $D_{16}^+$ class.
+The negative-definite lattice $\tilde J_\dP^{\perp \tdp}/\tilde J_\dP \cong (16,0,0)_0$ of @lem:cusp_map_dP is isometric to $D_{16}^+$.
 :::
 
 ::: {.proof}
 
-The invariants $(r,a,\delta) = (16,0,0)$ do not by themselves determine the isometry class, since the even negative-definite unimodular lattices of rank $16$ are exactly $E_8^{\oplus 2}$ and $D_{16}^+$.
+By @thm:definite-unimodular-class-numbers, the even negative-definite unimodular lattices of rank $16$ are $E_8^{\oplus 2}$ and $D_{16}^+$.
 The root system (@def:root-system-base) of $E_8^{\oplus 2}$ has two orthogonal components, each of rank $8$; the root system of $D_{16}^+$ is the irreducible system $D_{16}$.
-So it suffices to exhibit a chain of roots of $\tilde J^\perp/\tilde J$, where $\tilde J = \generators{\tilde w_1, \tilde w_2}$, in which consecutive roots are not orthogonal and which spans a sublattice of rank greater than $8$.
+It therefore suffices to exhibit a chain of roots of $\tilde J_\dP^\perp/\tilde J_\dP$ in which consecutive roots are not orthogonal and which spans a sublattice of rank greater than $8$.
 
 Label the simple roots of each $E_8$ summand as in Bourbaki, so that $\alpha_1 \perp \alpha_2$, as $\tilde w_2^2 = 0$ requires, and $\alpha_3$ meets $\alpha_1$, as in the proof above.
 Put $s = \alpha_3 + \alpha_4$ and $\tilde s = \tilde\alpha_3 + \tilde\alpha_4$.
@@ -218,9 +218,9 @@ $$
 
 have square $-2$ and are orthogonal to $\tilde w_1 = e'$ and to $\tilde w_2 = 2e + 2f + \alpha_1 + \alpha_2 + \tilde\alpha_1 + \tilde\alpha_2$.
 Consecutive vectors in the list pair to $\pm 1$.
-Since $\tilde J$ is isotropic, it lies in the radical (@def:two-witnesses) of the form on $\tilde J^\perp$, so the images in $\tilde J^\perp/\tilde J$ are roots with the same pairings.
-The twelve vectors together with $\tilde J$ span a sublattice of rank $14$, so the images span a sublattice of rank $12$.
-The images therefore lie in one irreducible component of rank at least $12$, and $\tilde J^\perp/\tilde J \not\cong E_8^{\oplus 2}$.
+Since $\tilde J_\dP$ is isotropic, it lies in the radical (@def:two-witnesses) of the form on $\tilde J_\dP^\perp$, so the images in the quotient are roots with the same pairings.
+These twelve classes are independent. In a linear relation among the twelve vectors and $\tilde w_1,\tilde w_2$, the $e'$ and $\alpha_2$ coordinates first force the coefficients of $\tilde w_1,\tilde w_2$ to vanish. The coordinates $\alpha_3,\alpha_5,\ldots,\alpha_8$ and $\tilde\alpha_3,\tilde\alpha_5,\ldots,\tilde\alpha_8$ then eliminate all but $\tilde\alpha_1+f$ and $\tilde\alpha_1+e$; their $f$ and $e$ coordinates eliminate those two as well.
+The images thus span a rank-$12$ sublattice of one irreducible root component. Hence $\tilde J_\dP^\perp/\tilde J_\dP\not\cong E_8^{\oplus2}$, and the quotient is $D_{16}^+$.
 :::
 
 ## The orbit map on $0$-cusps {#sec-cusp-orbit-map}

@@ -1,7 +1,5 @@
 # Derivations, differentials and connections {#sec-calculus-differentials}
 
-Much of the material of this page can be found in [@Kat70] or [@Ram04].
-
 ## The setting {#sec-calculus-setting}
 
 ::: {.convention #conv:calculus-setting title="The scheme $X$, its tangent sheaf and its differentials" defines="relative tangent sheaf; $\mathcal T_{X/k}$; sheaf of relative differentials; $\Omega_{X/k}$"}
@@ -27,7 +25,7 @@ Let $\pi\colon X\to\operatorname{Spec}k$ be a $k$-scheme and let $E$ be an $\mat
 
 - is additive,
 - annihilates the image of the structure map $\pi^{-1}\mathcal O_k\to\mathcal O_X$, and
-- is not $\mathcal O_X$-linear, but satisfies the Leibniz rule
+- satisfies the Leibniz rule
 $$
 D(f\cdot g)=f\cdot D(g)+D(f)\cdot g
 $$
@@ -114,7 +112,7 @@ $$
 \pi_0\operatorname{Map}_{\operatorname{Mod}_k}
    (k\otimes_A^{\mathbf L} L_{A/k},k).
 $$
-Both algebras in the section calculation are discrete, so these components are precisely the classical derivations $D$ above. This identifies the object that represents first-order variation and the operation that recovers the given vector.
+Both algebras in the section calculation are discrete, so these components are precisely the classical derivations $D$ above.
 :::
 
 ::: {.definition #def:calculus-de-rham title="Forms and the exterior derivative" defines="$\Omega^p_{X/k}$; exterior derivative"}
@@ -142,7 +140,7 @@ The isomorphisms (@def:isomorphism-of-objects) send $\lambda\otimes s$ to $u\map
 :::
 
 ::: {.remark #rmk:calculus-duality title="Properties of duals"}
-We briefly recall some properties of duals of finite locally free (@def:finite-locally-free-module) $\mathcal O_X$-modules $L_1,L_2,L$, with all tensor products and homomorphisms over $R:=\mathcal O_X$:
+For finite locally free (@def:finite-locally-free-module) $\mathcal O_X$-modules $L_1,L_2,L$, with tensor products and homomorphisms over $R:=\mathcal O_X$,
 
 - $L_1^\vee\otimes_RL_2=\operatorname{Hom}_R(L_1,L_2)=\operatorname{Hom}_R(L_2^\vee,L_1^\vee)$, so $L^\vee\otimes_RL=L\otimes_RL^\vee=\operatorname{End}_R(L)$,
 - $L_1\otimes_RL_2^\vee=\operatorname{Hom}_R(L_2,L_1)=\operatorname{Hom}_R(L_1^\vee,L_2^\vee)$,
@@ -162,11 +160,11 @@ which explicitly is a map of sheaves
 $$
 \nabla\colon E\to\Omega_{X/k}\otimes_{\mathcal O_X}E
 $$
-which is not $\mathcal O_X$-linear, but rather is $\pi^{-1}\mathcal O_k$-linear and satisfies the Leibniz rule
+which is $\pi^{-1}\mathcal O_k$-linear and satisfies the Leibniz rule
 $$
 \nabla(f.s)=(df\otimes s)+(f.\nabla(s))\qquad\forall f\in\mathcal O_X,\ s\in E.
 $$
-This is the Leibniz formulation of [@Ram04, Ch. 5, 1.4; @Huy05, Definition 4.2.1].
+[@Kat70; @Ram04, Ch. 5, 1.4; @Huy05, Definition 4.2.1].
 :::
 
 ::: {.definition #def:calculus-covariant-derivative title="Covariant derivatives on schemes" defines="covariant derivative; $\nabla_v$"}

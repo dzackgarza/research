@@ -1,8 +1,6 @@
 # Bilinear and quadratic forms {#sec-form-theory}
 
-The precise source hypotheses and the proved replacements used here are compared in @sec-cited-input-comparison-mechanisms.
-
-Fix a commutative ring $R$ and an $R$-module $W$, the *value module* of the forms below.
+Fix a commutative ring $R$ and an $R$-module $W$, the *value module*.
 
 ::: {.definition #def:form-presheaves title="Bilinear and quadratic form presheaves" defines="$T_R(M)_2$; $\Bil_{R,W}$; $\Gamma_R^2(M)$; $\operatorname{Quad}_{R,W}$"}
 
@@ -78,9 +76,6 @@ p_{\mathrm{Bil}}\colon\mathbf{BilMod}_R\too R\text{-}\mathbf{Mod},
 $$
 has fibre $p_{\mathrm{Bil}}^{-1}(W)=\mathcal B_{R,W}$.
 Define $\mathbf{QuadMod}_R$ and $p_{\mathrm{Quad}}$ analogously using $\Gamma_R^2(M)$; its fibre over $W$ is $\mcq_{R,W}$.
-
-The category-of-elements presentations of $\mathcal B_{R,W}$ and $\mcq_{R,W}$ are the fixed-value fibres of these projections, not additional form categories.
-Kernel (@def:kernel-cokernel), cokernel (@def:kernel-cokernel), image, and exact-sequence notation below is always taken in the explicitly named form category.
 :::
 
 ::: {.proposition #prop:bilmod-cokernels title="Cokernels in the variable-value form category"}
@@ -245,7 +240,7 @@ M
 =
 b(\iota(t),x).
 $$
-Define the *left orthogonal complement* \({}^{\perp_b}T\), the *right orthogonal complement* \(T^{\perp_b}\), and their coradicals (@def:two-witnesses) by the exact (@def:exact-complex) sequences
+Define the *left orthogonal complement* \({}^{\perp_b}T\), the *right orthogonal complement* \(T^{\perp_b}\), and the corresponding coradicals by the exact (@def:exact-complex) sequences in $R\text{-}\mathbf{Mod}$
 $$
 0
 \too
@@ -335,34 +330,28 @@ Both $S\subseteq T^\perp$ and $T\subseteq S^\perp$ state that $b(y,z)=0$ for all
 So the two conditions are equivalent.
 
 Regard $(-)^\perp$ as two order-preserving maps $F\colon\operatorname{Sub}(M)\too\operatorname{Sub}(M)^{\mathrm{op}}$ and $G\colon\operatorname{Sub}(M)^{\mathrm{op}}\too\operatorname{Sub}(M)$.
-The displayed equivalence (@def:equivalence-of-objects) states that $FS\supseteq T$ in $\operatorname{Sub}(M)$ if and only if $S\subseteq GT$, so $F$ is left adjoint (@def:pairing-adjoints) to $G$ and the pair is a Galois connection [@Mac98, §IV.5, Thm. 1].
+The displayed equivalence states that $FS\supseteq T$ in $\operatorname{Sub}(M)$ if and only if $S\subseteq GT$, so $F$ is left adjoint to $G$ and the pair is a Galois connection [@Mac98, §IV.5, Thm. 1].
 Taking $T=S^\perp$ gives $S\subseteq S^{\perp\perp}$.
 Applying the order-reversing map to $S\subseteq S^{\perp\perp}$ gives $S^{\perp\perp\perp}\subseteq S^\perp$, and $S^\perp\subseteq(S^\perp)^{\perp\perp}$ is the previous inclusion for $S^\perp$.
 Hence $S^\perp=S^{\perp\perp\perp}$.
 :::
 
-::: {.definition #def:nondegenerate-reduction title="Nondegenerate reduction" defines="$B^{\mathrm{nd}}$; nondegenerate-reduction endofunctor; $T^\perp$"}
+::: {.definition #def:nondegenerate-reduction title="Nondegenerate reduction" defines="$B^{\mathrm{nd}}$; nondegenerate reduction; $T^\perp$"}
 
-Let $B$ be a symmetric bilinear module and let
+Let $B=(M,W,b)$ be a symmetric bilinear module, and let $\iota\colon\radic(B)\injects M$ be the kernel of $b^\sharp$ (@def:polarization).
+The radical inclusion defines the morphism
 $$
-\rho_B\colon\radic(B)\too B
+\rho_B=(\iota,0)\colon(\radic(B),0,0)\too(M,W,b)
 $$
-be its radical (@def:two-witnesses) morphism.
+in $\mathbf{BilMod}_R$.
 Define
 $$
 B^{\mathrm{nd}}
 \definedas
 \coker_{\mathbf{BilMod}_R}(\rho_B).
 $$
-This defines the *nondegenerate-reduction endofunctor*
-$$
-(-)^{\mathrm{nd}}\colon
-\mathbf{BilMod}_R
-\too
-\mathbf{BilMod}_R.
-$$
 
-If $L$ is nondegenerate (@def:polarization) and
+If $L$ is symmetric and nondegenerate (@def:polarization) and
 $$
 \iota\colon T\injects L
 $$
@@ -374,6 +363,33 @@ T^\perp
 $$
 :::
 
+::: {.proposition #prop:radical-quotient-descent title="Morphisms induced on radical quotients"}
+
+For a symmetric bilinear module $B=(M,W,b)$, the object $B^{\mathrm{nd}}$ is $(M/\radic(B),W,\bar b)$, where $\bar b([x],[y])=b(x,y)$, and its form is nondegenerate.
+Let $(f,u)\colon B\to C=(N,V,c)$ be a morphism of $\mathbf{BilMod}_R$ between symmetric bilinear modules.
+It induces a morphism $(\bar f,u)\colon B^{\mathrm{nd}}\to C^{\mathrm{nd}}$ commuting with the quotient maps if and only if
+$$
+f(\radic(B))\subseteq\radic(C).
+$$
+The induced morphism is unique, with $\bar f([x])=[f(x)]$.
+These induced maps preserve identities and composition; in particular, every isomorphism of symmetric bilinear modules induces an isomorphism of their nondegenerate reductions.
+:::
+
+::: {.proof}
+
+Symmetry gives $b(\radic(B),M)=0=b(M,\radic(B))$. The cokernel formula of @prop:bilmod-cokernels therefore leaves the value module $W$ unchanged and gives the asserted quotient form. If $[x]$ lies in its radical, then $b(x,y)=0$ for every $y\in M$, so $x\in\radic(B)$ and $[x]=0$.
+
+The universal property of the module quotient gives $\bar f$ exactly under the displayed containment. The equation $c(fx,fy)=u(b(x,y))$ then descends to $\bar c(\bar f[x],\bar f[y])=u(\bar b([x],[y]))$, proving that $(\bar f,u)$ is a form morphism. Uniqueness gives the assertions about identities and composition. If $(f,u)$ is an isomorphism, then for $x\in\radic(B)$ and $n=f(y)\in N$ one has $c(fx,n)=u(b(x,y))=0$. Applying the same argument to the inverse gives $f(\radic(B))=\radic(C)$, so the two induced maps are inverse.
+:::
+
+::: {.example #ex:radical-quotient-not-functor title="A form morphism that does not descend"}
+
+Let $B=(\bZ,\bZ,0)$ and $C=(\bZ^2,\bZ,h)$, where $h((x_1,x_2),(y_1,y_2))=x_1y_2+x_2y_1$.
+The map $(f,\id_\bZ)$ with $f(x)=(x,0)$ is a bilinear-module morphism, since $h(fx,fy)=0$.
+But $\radic(B)=\bZ$ and $\radic(C)=0$, whereas $f(\bZ)\ne0$.
+Thus this morphism does not induce a map on radical quotients, and the objectwise construction of @def:nondegenerate-reduction does not define an endofunctor on all morphisms of $\mathbf{BilMod}_R$.
+:::
+
 ::: {.theorem #thm:orthogonal-decomposition title="Orthogonal decomposition"}
 
 Let $(M,W,b)$ be symmetric and let
@@ -383,17 +399,17 @@ $$
 be a bilinear submodule on which the restricted form is perfect (@def:polarization).
 Then the canonical orthogonal-sum morphism
 $$
-T\perp T^\perp
+T\perp T^{\perp_b}
 \too
 M
 $$
-is an isomorphism (@def:isomorphism-of-objects) [@MH73, I §3.1].
+is an isomorphism (@def:isomorphism-of-objects).
 :::
 
 ::: {.proof}
 
-This is [@MH73, I §3.1].
-The argument needs nothing of $M$: for $m\in M$ the functional $t\mapsto b(m,\iota(t))$ equals $b(t_0,\iota(t))$ for a unique $t_0\in T$ by perfectness of $b|_T$, and then $m-\iota(t_0)\in T^{\perp}$; injectivity is that $T\cap T^{\perp}$ is the kernel (@def:kernel-cokernel) of the perfect form $b_T$.
+When $W=R$, $M\cong T\perp T^{\perp_b}$ [@MH73, I §3.1].
+For arbitrary $W$ and each $m\in M$, the functional $t\mapsto b(m,\iota(t))$ equals $b(\iota(t_0),\iota(t))$ for a unique $t_0\in T$ by perfectness of $b|_T$, and then $m-\iota(t_0)\in T^{\perp_b}$ by symmetry. The kernel of the sum map is zero because $T\cap T^{\perp_b}$ is the kernel (@def:kernel-cokernel) of the perfect form $b_T$. Here $T^{\perp_b}$ is the orthogonal complement of @def:orthogonal-complement with its restricted form.
 :::
 
 ## Gram matrices and the determinant {#sec-gram-determinant}
@@ -446,18 +462,18 @@ $$
 normalized by the second index.
 For the simple roots of a root system (@def:root-system-base) these entries are the *Cartan integers* [@Hum72, §11.1].
 
-Write $G$ for the Gram matrix of the family, as in @prop:gram-matrix-free-module, and put $d_j=b(\alpha_j,\alpha_j)/2$.
-Then
+Write $G=(b(\alpha_i,\alpha_j))_{i,j}$ for the Gram matrix of the family, obtained by pulling $b$ back to $R^\ell$ along $e_i\mapsto\alpha_i$ as in @prop:gram-matrix-free-module. Then
 $$
-A=G\cdot\diag\!\left(\tfrac{2}{G_{jj}}\right),
-\qquad
+A=G\cdot\diag\!\left(\tfrac{2}{G_{jj}}\right).
+$$
+If $2$ is a unit, put $d_j=b(\alpha_j,\alpha_j)/2$; the entries then satisfy
+$$
 G_{ij}=d_j\,A_{ij}.
 $$
 
-Normalizing by the first index instead produces the transpose of $A$, and the second identity then reads $G_{ij}=d_iA_{ij}$.
+Normalizing by the first index instead produces $A^{\mathsf T}$, and when $2$ is a unit the recovery identity is $G_{ij}=d_i(A^{\mathsf T})_{ij}$.
 
-$G$ is symmetric, while $A$ need not be, so a Cartan matrix with $d_i\neq d_j$ is not a Gram matrix.
-Take $\ell=2$ with
+$G$ is symmetric, while $A$ need not be. A nonsymmetric $A$ cannot be the Gram matrix of a symmetric form. For $R=\bQ$ and $\ell=2$, take
 $$
 G=\begin{pmatrix}-2&2\\2&-4\end{pmatrix},
 \qquad
@@ -466,11 +482,12 @@ d=(-1,-2),
 A=\begin{pmatrix}2&-1\\-2&2\end{pmatrix}.
 $$
 Here $d_2A_{12}=(-2)(-1)=2=G_{12}$, whereas $d_1A_{12}=(-1)(-1)=1$, so only the second index recovers $G$ from $A$.
+Unequal diagonal weights alone do not force nonsymmetry: $G=\operatorname{diag}(2,4)$ gives $d=(1,2)$ and $A=2I_2$.
 :::
 
 ::: {.definition #def:determinant-class title="The determinant" defines="$R^{\bullet}$; $(R^{\bullet})^{2}$; determinant class"}
 
-Write $R^{\bullet}$ for the group (@def:group) of units of $R$ and $(R^{\bullet})^{2}$ for the subgroup of squares of units.
+Let the underlying free module have finite rank. Write $R^{\bullet}$ for the group (@def:group) of units of $R$ and $(R^{\bullet})^{2}$ for the subgroup of squares of units.
 By @prop:gram-congruence the determinant of a Gram matrix changes by the square of a unit under change of basis (@def:based-module), so a perfect (@def:polarization) form on a free (@def:free-module) module has a well-defined
 $$
 \det(b)\in R^{\bullet}/(R^{\bullet})^{2},
@@ -557,7 +574,7 @@ The Gram matrix is the Kronecker product because $(b_M\tensor b_N)(e_i\tensor f_
 ::: {.definition #def:form-twist title="Twisting" defines="twist; $b(\lambda)$; $M(\lambda)$"}
 
 For $\lambda\in R$ the *twist* $b(\lambda)$ of $(M,b)$ is the form $\lambda b$ on the same module, written $M(\lambda)$.
-Its Gram matrix in a basis (@def:based-module) is $\lambda G$, its adjoint (@def:adjoint-morphism) maps are $\lambda\,b^{\sharp}$ and $\lambda\,{}^{\sharp}b$, and on a free (@def:free-module) module of rank $n$
+Its Gram matrix in a basis (@def:based-module) is $\lambda G$, its adjoint (@def:polarization) maps are $\lambda\,b^{\sharp}$ and $\lambda\,{}^{\sharp}b$, and on a free (@def:free-module) module of rank $n$
 $$
 \det\bigl(b(\lambda)\bigr)=\lambda^{\,n}\det(b).
 $$
@@ -586,11 +603,7 @@ $$
 \definedas
 \Hom_{\mathbf{CRing}}(R,\bR).
 $$
-For
-$$
-\sigma\in\Sigma_\infty(R)
-$$
-let
+Let $b$ be an $R$-valued symmetric form on an $R$-module $M$ such that $M\tensor_{R,\sigma}\bR$ is finite-dimensional for every $\sigma\in\Sigma_\infty(R)$. For such a $\sigma$, let
 $$
 \operatorname{sig}_\sigma(M,b)
 $$
@@ -603,7 +616,23 @@ $$
 $$
 For $R=\bZ$ there is one real place and the tuple is identified with its single component.
 
-For a nondegenerate (@def:polarization) form every component has radical (@def:two-witnesses) dimension $0$ and is written as a pair.
+Each component with radical dimension $0$ is written as a pair.
+:::
+
+::: {.proposition #prop:perfect-form-real-specializations title="Real specializations of a perfect form"}
+Let $M$ be a finitely generated projective $R$-module and $b$ a perfect symmetric $R$-valued form on $M$.
+Then every component of $\operatorname{sig}_R(M,b)$ has radical dimension $0$.
+:::
+
+::: {.proof}
+By @prop:pairing-duality-base-change, the adjoint after scalar extension along $\sigma$ is the scalar extension of $b^\sharp$. It remains an isomorphism, so its kernel is zero.
+:::
+
+::: {.example #ex:nondegenerate-real-specialization title="An injective adjoint with a degenerate real specialization"}
+Take $R=\bR[t]$, $M=R$ and $b(x,y)=txy$.
+Both adjoints are multiplication by $t$, which is injective because $R$ is an integral domain, so $b$ is nondegenerate.
+For $\sigma\colon R\to\bR$, $p(t)\mapsto p(0)$, the scalar-extended form is zero on the one-dimensional space $M\tensor_{R,\sigma}\bR$.
+Hence $\operatorname{sig}_\sigma(M,b)=(0,0,1)$.
 :::
 
 ::: {.theorem #thm:sylvester title="Sylvester's law of inertia"}
@@ -703,11 +732,13 @@ Here $\dim S=2\,i(V)$ and $\dim A=\dim V-2\,i(V)$.
 
 This is [@MH73, III §1.1 and §1.7].
 
-Existence does not need $2$ to be a unit: if $v$ is isotropic (@def:orthogonal-complement) and $b(v,w)=\lambda\neq0$, then $P=\langle v,w\rangle$ has Gram matrix with determinant $-1$, a unit in every ring, so $P$ splits off by @thm:orthogonal-decomposition, and the line $\langle v\rangle$ is a lagrangian (@def:lagrangian) of $P$ because $b(v,\alpha v+\beta w)=\beta\lambda$ vanishes exactly on $\langle v\rangle$ — whatever $b(w,w)$ is.
+Existence does not need $2$ to be a unit: if $v$ is isotropic (@def:orthogonal-complement) and $b(v,w)=\lambda\neq0$, then $P=\langle v,w\rangle$ has Gram matrix with determinant $-\lambda^2$, nonzero in the field, so $P$ splits off by @thm:orthogonal-decomposition, and the line $\langle v\rangle$ is a lagrangian (@def:lagrangian) of $P$ because $b(v,\alpha v+\beta w)=\beta\lambda$ vanishes exactly on $\langle v\rangle$ — whatever $b(w,w)$ is.
 So the induction produces $S\perp A$ with $A$ anisotropic over any field.
 
-The proof uses (i) that $i(V)=i(S)$ when $A$ is anisotropic, which is Witt's extension theorem applied to a maximal totally isotropic subspace (@def:isotropic-subspace) [@MH73, III §1.2], and (ii) the uniqueness of the anisotropic representative of a Witt class, which [@MH73, III Thm. 1.7] proves for every field, characteristic $2$ included.
-Clause (i) needs the hypothesis on $A$: $\langle1\rangle\perp\langle-1\rangle$ is hyperbolic (@def:definiteness) with index (@def:witt-index) $1$, while neither summand contains an isotropic vector (@def:isotropic-subspace).
+Since $A$ is anisotropic, $i(S\perp A)+i(S)\leq\dim S=2i(S)$ [@MH73, III Lem. 1.3 and the paragraph following its proof].
+Every totally isotropic subspace of $S$ is also totally isotropic in $S\perp A$, so the reverse inequality gives $i(V)=i(S)$.
+The anisotropic representative of a Witt class is unique up to isomorphism over every field, including characteristic $2$ [@MH73, III Thm. 1.7].
+For $S=0$ and $A=H(F)$ (@def:hyperbolic-form), the standard isotropic line in $A$ has dimension $1=\tfrac12\dim A$, so $i(S\perp A)=1$ whereas $i(S)=0$.
 :::
 
 ::: {.example #ex:witt-index-over-Q title="Witt index and signature"}

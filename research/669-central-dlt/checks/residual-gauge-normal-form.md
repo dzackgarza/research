@@ -1,5 +1,9 @@
 # Bi-double-cover normal form and a computable central representative
 
+Write \(\mu N_0\) for the logarithm of the supplied algebraic family, with
+\(\mu=m\) the full multiplier recorded in
+[typeii-central-constraint.md](typeii-central-constraint.md).
+
 ## Scope
 
 All objects below are the accepted one-node Horikawa arc, not a new K3 example. The geometric inputs are `@prop:local-operators`, `@prop:del-pezzo-type-on-the-resolution`, `@prop:tuple-of-the-construction`, and `@prop:one-node-family` in `the-one-node-direct-projective-construction.md`, together with the reconstruction step of B24. No AE23/AEGS theorem is used.
@@ -49,7 +53,7 @@ If $v<0$, $\tau$-invariance makes the least order at $q$ even, so $q$ is a centr
 
 This locates the coefficient indeterminacy inside the actual family. In particular, a central assertion that forgets the persistent singularity at $p$ is impossible, and negative $v$ has a computable geometric signature at $q$.
 
-Inside one **fixed integral** $(Y_R,p,q)$ presentation, the same centralizer calculation leaves only diagonal $R^\times$-units (inversions would exchange corners). They do not change any valuation, so scalar stripping has a well-defined embedded $f_0$ up to central units there. The later changes occur because a $K$-isomorphism with nonconstant diagonal coefficients need not extend to that chosen integral $Y_R$. Coefficient stripping alone therefore cannot select or remove this global arc gauge, while every displayed gauge identification preserves the marked local system and exact $N_0$.
+Inside one **fixed integral** $(Y_R,p,q)$ presentation, the same centralizer calculation leaves only diagonal $R^\times$-units (inversions would exchange corners). They do not change any valuation, so scalar stripping has a well-defined embedded $f_0$ up to central units there. The later changes occur because a $K$-isomorphism with nonconstant diagonal coefficients need not extend to that chosen integral $Y_R$. Coefficient stripping alone therefore cannot select or remove this global arc gauge, while every displayed gauge identification preserves the marked local system and exact $\mu N_0$.
 
 ## 3. A same-$K$ integral representative with completely explicit $f_0$
 
@@ -68,7 +72,7 @@ $$\mathfrak C^\sharp=\underline{\operatorname{Spec}}_{Y_R}
 with the two regular actions $w\mapsto-w$ over $\mathrm{id}_Y$ and $\tau$. Relative double-cover duality gives
 $$\omega_{\mathfrak C^\sharp/R}\simeq
  \pi^*(\omega_{Y_R/R}\otimes\mathcal O_{Y_R}(2,2))\simeq\mathcal O,$$
-so this starting model is relatively $K$-trivial. No substitution $t=s^r$ occurs. The transformed generic cover is explicitly isomorphic over $K$ to the accepted cover by $g_{M,M}$. Consequently its marked pair and full integral local system, hence its exact $N_0$, are those of the accepted arc; period contact and monodromy have not been replaced or rescaled.
+so this starting model is relatively $K$-trivial. No substitution $t=s^r$ occurs. The transformed generic cover is explicitly isomorphic over $K$ to the accepted cover by $g_{M,M}$. Consequently its marked pair and full integral local system, hence its exact $\mu N_0$, are those of the accepted arc; period contact and monodromy have not been replaced or rescaled.
 
 There is a second, also exact, normalization of this same $K$-family. Let $n_{ij}>0$ be the cleared valuations and put
 $$h=\min(n_{24},n_{33},n_{43}),$$
@@ -101,11 +105,11 @@ $$\begin{array}{c|c|c}
 \iota_{\rm Co}&(y,s)\mapsto(\tau y,-s)\in S_-&(y,-s)\mapsto(\tau y,s)\in S_+\\
 \rho&(y,s)\mapsto(\tau y,s)&(y,-s)\mapsto(\tau y,-s).
 \end{array}$$
-Here $s(\tau y)=s(y)$. Hence **both nonsymplectic involutions exchange the two central components**, while their symplectic product preserves each and restricts to $\tau$. On $D$, $\tau$ preserves each ruling line. This rules out identifying the displayed algebra itself with the sought equivariant two-component Kulikov model: the accepted residue argument on such a Type II model requires each regular nonsymplectic action to preserve components. A subsequent modification must change this central geometry; regularity cannot merely be asserted on (7).
+Here $s(\tau y)=s(y)$. Hence **both nonsymplectic involutions exchange the two central components**, while their symplectic product preserves each and restricts to $\tau$. On $D$, $\tau$ preserves each ruling line. The displayed algebra is not SNC. A final Kulikov model for $\mu N_0$ has $\mu+1$ components and $\mu$ elliptic double curves [@AE23, Proposition 3.3(3) and Theorem 3.13]. The fixed-curve specialization in `typeii-central-constraint.md` excludes adjacent-component exchange. For odd $\mu$, it excludes interval reversal and forces every final component to be preserved; the two exchanged graph valuations must then be replaced. For even $\mu$, reversal about the middle vertex remains possible, so that valuation conclusion requires a further argument. The required simultaneous regular model remains to be constructed for the supplied $\mu$.
 
-## 5. Generic pair, $N_0$, and effective root transport
+## 5. Generic pair, $\mu N_0$, and effective root transport
 
-The transformation in Section 3 is an isomorphism over the original $K$, not a stable-model substitution. It identifies $(H,E,R=2H-E)$ and both actions with those of the accepted generic fibre. Therefore $H^2=4$, $E^2=-2$, $R^2=14$, $R.E=2$ and $B_\kappa.E=2(1-\kappa)$ are unchanged, and the monodromy logarithm remains exactly the accepted $N_0$. There is no base-change exponent.
+The transformation in Section 3 is an isomorphism over the original $K$, not a stable-model substitution. It identifies $(H,E,R=2H-E)$ and both actions with those of the accepted generic fibre. Therefore $H^2=4$, $E^2=-2$, $R^2=14$, $R.E=2$ and $B_\kappa.E=2(1-\kappa)$ are unchanged, and the monodromy logarithm remains exactly the accepted $\mu N_0$. There is no base-change exponent.
 
 Blow up the invariant horizontal node section $\{p\}\times\operatorname{Spec}R$ in this explicit integral cover. Over $K$ this is precisely the accepted $A_1$ resolution, so its exceptional curve is $E_K$. Both involutions lift regularly to the blow-up because the centre and equation are invariant. Take the Zariski closure of the generic exceptional curve in the blown-up proper model. It is integral and dominant over the DVR, hence flat, and gives a nonzero effective central one-cycle. Closedness of the fixed schemes shows that this cycle stays in the central fixed locus of the covering action and is preserved by the other action. This is effective root retention on the actual normalized representative; it is **not** a purity, adaptedness, nefness, or reduced-SNC assertion.
 

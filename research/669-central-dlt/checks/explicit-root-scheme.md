@@ -1,5 +1,9 @@
 # Explicit central geometry of a same-$K$ representative of the accepted arc
 
+Write \(\mu N_0\) for the logarithm of the supplied algebraic family, with
+\(\mu=m\) the full multiplier recorded in
+[typeii-central-constraint.md](typeii-central-constraint.md).
+
 ## Result
 
 The accepted contact-one arc has an integral representative with
@@ -80,7 +84,7 @@ is precisely the scalar square-class datum that must not be discarded.
 The map $\phi_{a,b}$ is defined over $K$ and leaves $t$ untouched. On the
 punctured family it transports the flat $H,E$ classes, both involutions and
 the full marking. Gauss--Manin transport is compatible with this
-isomorphism, so its exact logarithm remains the accepted $N_0$. No
+isomorphism, so its exact logarithm remains the accepted $\mu N_0$. No
 substitution $t=s^r$ or quadratic twist is involved.
 
 ## 2. Strict central branch at the persistent node
@@ -254,7 +258,7 @@ fixed-free, whereas the accepted one-node covering involution fixes $E_K$
 pointwise. It therefore cannot be quoted directly for this marked pair.
 The calculations above need neither assertion.
 
-The same-$K$ representative, its generic pair and $N_0$ comparison, its
+The same-$K$ representative, its generic pair and $\mu N_0$ comparison, its
 central components, every central component intersection, the nonreduced
 exceptional root, and both actions are explicit. What remains unconstructed
 is a further modification over the same trait which is regular, reduced SNC

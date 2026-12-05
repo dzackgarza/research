@@ -8,15 +8,16 @@ Write $A_L$ and $A_{L,q}$ for the bilinear and quadratic discriminant objects of
 
 ::: {.definition #def:rank-of-free-module title="Rank of a free module" defines="rank of a free module"}
 
-Let $R$ be a commutative ring with identity.
+Let $R$ be a nonzero commutative ring with identity.
 Any two bases (@def:based-module) of a free $R$-module have the same cardinality [@Hun74, Ch. IV, Cor. 2.12].
 This cardinality is the *rank* of the free module (@def:free-module) [@Hun74, Ch. IV, Def. 2.8].
+For the zero ring, $R^{(I)}=0$ for every set $I$, so the cardinality of a chosen basis is not an invariant of the underlying module.
 :::
 
 ::: {.definition #def:module-of-finite-length title="Module of finite length" defines="module of finite length; length of a module"}
 
 A module $M$ over a ring is *of finite length* if $M=0$ or $M$ admits a finite filtration $M=M_1\supset M_2\supset\cdots\supset M_r=0$ in which each quotient $M_i/M_{i+1}$ is simple, meaning nonzero with no submodules other than $0$ and itself.
-By the Jordan–Hölder theorem the number $r$ of steps of such a filtration is uniquely determined by $M$; it is the *length* of $M$ [@Lan05, Ch. III, §8].
+By the Jordan–Hölder theorem the number of simple factors in such a filtration is uniquely determined by $M$; it is the *length* of $M$ [@Lan05, Ch. III, §8].
 :::
 
 ::: {.definition #def:exponent-of-abelian-group title="Exponent of a finite abelian group" defines="exponent of a finite abelian group; exponent of a group"}
@@ -61,7 +62,7 @@ For an extension field $E$ of a field $F$, the *degree* $[E:F]$ is the dimension
 
 Let $k$ be a field.
 An element $\zeta\in k$ with $\zeta^m=1$ for some integer $m\ge1$ is an $m$-th root of unity.
-If $m$ is not divisible by the characteristic of $k$ (@def:characteristic-of-field), the $m$-th roots of unity in an algebraic closure of $k$ form a cyclic group (@def:group) of order $m$, and a generator of it is a *primitive $m$-th root of unity*, that is, an $m$-th root of unity of exact (@def:exact-complex) multiplicative order $m$ [@Lan05, Ch. VI, §3].
+If $m$ is not divisible by the characteristic of $k$ (@def:characteristic-of-field), the $m$-th roots of unity in an algebraic closure of $k$ form a cyclic group (@def:group) of order $m$, and a generator of it is a *primitive $m$-th root of unity*, that is, an $m$-th root of unity of exact multiplicative order $m$ [@Lan05, Ch. VI, §3].
 :::
 
 ::: {.definition #def:maximal-real-subfield-cyclotomic title="Maximal real subfield of a cyclotomic field" defines="maximal real subfield of a cyclotomic field; maximal totally real subfield of a cyclotomic field; $K^+$"}
@@ -149,7 +150,7 @@ $$
 
 ::: {.proof}
 The first two isomorphisms (@def:isomorphism-of-objects) follow by applying the metric-dual pullback (@def:pullback-square) of @def:metric-dual to the orthogonal-sum and twist functors of @def:form-twist.
-The determinant of the twisted adjoint (@def:adjoint-morphism) is $m^{\rank L}$ times the determinant of the original adjoint, which gives the discriminant identity.
+The determinant of the twisted adjoint (@def:polarization) is $m^{\rank L}$ times the determinant of the original adjoint, which gives the discriminant identity.
 :::
 
 ## The genus, class set, and spinor genera
@@ -180,7 +181,7 @@ $$
 \definedas
 \ker\left(\spinornorm_{\mathbb A_f}\big|_{\SO(V_{\mathbb A_f})}\right).
 $$
-Equivalently this is the kernel of the ordinary spinor norm on the special orthogonal group: a determinant-one local isometry is a product of an even number of reflections by Cartan--Dieudonné, so the factors $-1/2$ in the normalized reflection norms multiply to a square. In particular, $\Theta_{\mathbb A_f}(V)$ is normal in $\Orth(V_{\mathbb A_f})$, being the intersection of the kernels of two homomorphisms. The full normalized kernel of @def:spinor-norm is a different construction and must not replace this intersection. For the classical rational case see [@Man15, Definition 1.1(3), p. 3].
+Equivalently this is the kernel of the ordinary spinor norm on the special orthogonal group: a determinant-one local isometry is a product of an even number of reflections by Cartan--Dieudonné, so the factors $-1/2$ in the normalized reflection norms multiply to a square. In particular, $\Theta_{\mathbb A_f}(V)$ is normal in $\Orth(V_{\mathbb A_f})$, being the intersection of the kernels of two homomorphisms. The full normalized kernel of @def:spinor-norm need not lie in the special orthogonal group. For the classical rational case see [@Man15, Definition 1.1(3), p. 3].
 For $M\in\operatorname{Gen}(L)$, the integral local isometries of @def:genus give isometries of the rational spaces at all places. By Hasse--Minkowski ([Yihang Zhu, *Algebraic Number Theory (II)*, Theorem 3.3.1, p. 75](https://yhzhumath.github.io/ANT2.pdf)), identify $M\tensor_R K$ isometrically with $V$.
 Under this identification regard $M$ and $L$ as full lattices in $V$. Clearing denominators in both inclusions gives $0\ne a\in R$ with $aL\subset M\subset a^{-1}L$. At primes not dividing $a$ their completions agree. At every remaining prime use the $R_v$-linear isometry of @def:genus and extend scalars to $K_v$; at other primes use the identity. These maps form a finite adelic isometry $\alpha\in\Orth(V_{\mathbb A_f})$ satisfying
 $\alpha(\widehat L)=\widehat M$.
@@ -318,5 +319,5 @@ and @thm:milgram gives $\signature{S}+\signature{T}\equiv0\pmod8$.
 
 ::: {.proof}
 
-The signature of a primitive complement is the difference of signatures, which is additivity of @def:signature over the orthogonal splitting (@def:lattice-split) of @thm:orthogonal-decomposition, applied to the embedding whose complement is primitive.
+The restricted form on $S_{\bR}$ is nondegenerate, hence perfect. Applying @thm:orthogonal-decomposition after extension of scalars gives $\Lambda_{\bR}\cong S_{\bR}\perp T_{\bR}$, so signatures add by @def:signature. The discriminant-form anti-isometry from @cons:embedding-gluing-data and @thm:milgram give the stated congruence.
 :::

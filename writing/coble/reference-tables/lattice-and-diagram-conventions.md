@@ -10,8 +10,6 @@ tags:
 
 # Lattice length table and Coxeter-Vinberg diagram conventions {#sec-lattice-and-diagram-conventions}
 
-The length $\ell(L)$ is defined in [Discriminant forms and genus](#sec-discriminant-genus).
-
 ## Length table
 
 $\ell(L)$ is the minimal cardinality of a set of group generators of the discriminant group $A_L$.
@@ -130,11 +128,10 @@ $$
 $$
 The covering $F_{\En,2}\to F_{K3,\En}$ is finite of degree $2^7\cdot17\cdot31$.
 
-Related: [Explicit root vectors and the folded Sterk diagrams](#sec-root-vectors-and-folded-sterk-diagrams), [CoxIter results for the Sterk cusps and the 0-cusp lattices](#sec-coxiter-results-for-cusp-lattices), [Candidate isotropic vectors in $T_{\Co}$](#sec-coble-lattice-isotropic-candidates).
 
 ## The four Coble groups
 
-Four groups act on the period domain of the Coble lattice, and every statement about a quotient of it names the one it uses (@def:gamma-co-groups, @rmk:gamma-co-stable, @prop:gamma-co-images):
+The four period-domain groups are defined in @def:gamma-co-groups and compared in @rmk:gamma-co-stable and @prop:gamma-co-images.
 
 | group | what defines it | source |
 | --- | --- | --- |
@@ -144,4 +141,4 @@ Four groups act on the period domain of the Coble lattice, and every statement a
 | $\widetilde\Orth^+(T_\Co)$ | the stable subgroup $\Orth^+(T_\Co)\intersect\ker\bar\rho$, equal to the image of $\Stab_{\Gamma_\En}(\delta)$ (@prop:gamma-co-images(1)) | [@DK13, (2.1)] |
 
 The stable positive group is the monodromy image of the invariant-marked cover stack, by @cor:coble-invariant-marking-monodromy, and not of the unmarked stack. The chosen labelled plane presentation still has its own monodromy question (@qst:gamma-co-sign-is-realised).
-The integral orbit counts are as follows: the full group and its component-preserving subgroup (the actual unpolarized monodromy) have one line orbit, one plane orbit and one flag orbit; the discriminant kernel and its positive subgroup have $527$ line orbits, $189\,720$ plane orbits and $569\,160$ flag orbits; the full restricted stabilizer and its positive subgroup (the actual degree-two monodromy) have four line orbits, seven plane orbits and thirteen flag orbits, with thirteen incidence edges. The line, plane and flag theorems are @thm:coble-integral-lifting-fibre and @cor:coble-flag-counts-per-group, and the positive-group agreement is @rmk:coble-monodromy-counts. These are statements about arithmetic Baily--Borel boundary orbits, not a replacement for the public computation or the KSBA comparison.
+The integral orbit counts are as follows: the full group and its component-preserving subgroup (the actual unpolarized monodromy) have one line orbit, one plane orbit and one flag orbit; the discriminant kernel and its positive subgroup have $527$ line orbits, $189\,720$ plane orbits and $569\,160$ flag orbits; the full restricted stabilizer and its positive subgroup (the actual degree-two monodromy) have four line orbits, seven plane orbits and thirteen flag orbits, with thirteen incidence edges. The line, plane and flag theorems are @thm:coble-integral-lifting-fibre and @cor:coble-flag-counts-per-group, and the positive-group agreement is @rmk:coble-monodromy-counts. These counts describe the arithmetic Baily--Borel boundary.

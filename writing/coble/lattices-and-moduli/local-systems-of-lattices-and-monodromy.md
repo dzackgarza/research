@@ -1,6 +1,6 @@
 # Local systems of lattices and monodromy {#sec-local-systems-of-lattices}
 
-Throughout this chapter $B$ is an arcwise connected, locally simply connected topological space, and a *local system* on $B$ is a sheaf of abelian groups that is locally isomorphic to a constant sheaf [@Voi07a, Definition 9.8].
+Let $B$ be an arcwise connected, locally simply connected topological space. A *local system* on $B$ is a sheaf of abelian groups that is locally isomorphic to a constant sheaf [@Voi07a, Definition 9.8].
 
 ::: {.lemma #lem:local-system-on-interval title="A local system on an interval is constant"}
 
@@ -166,7 +166,7 @@ a homomorphism because $\psi^{-1}$ is one. Hence the set of (2) is $\varphi(G)=\
 ::: {.corollary #cor:monodromy-of-the-descended-local-system title="The descended local system $(U\times\Lambda)/G$ on a free quotient has monodromy group $G$"}
 
 Let $G\iscontainedin\Orth(\Lambda)$ be a subgroup acting freely and properly discontinuously on $U$, let $\bL$ be the descent to $X=U/G$ of the constant system $\underline\Lambda_U$ with the equivariant structure $g\cdot(u,\lambda)\definedas(gu,g\lambda)$, and let $\rho$ be its monodromy representation.
-Then $\rho(\pi_1(X,x))=G$: the monodromy group of $\bL$ is $G$ itself and not a proper subgroup of it.
+Then $\rho(\pi_1(X,x))=G$.
 :::
 
 ::: {.proof}
@@ -179,7 +179,7 @@ This is @lem:monodromy-of-a-descended-local-system(3) with $\varphi$ the inclusi
 The phrase "the local system on $X$ that descends the constant system on $U$" names a local system only together with its equivariant structure, and by @lem:monodromy-of-a-descended-local-system(3) its monodromy group is $G$ only when that structure is faithful.
 Take $U=\CC$, let $G=\ZZ$ act by translations, and take the trivial equivariant structure $g\cdot(u,\lambda)=(gu,\lambda)$ on $\underline\Lambda_U$.
 Then $X$ is the space $\CC/\ZZ$; the descended system is the constant local system on it, and its monodromy group is trivial rather than $\ZZ$, which is @lem:monodromy-of-a-descended-local-system(3) with $\varphi$ the trivial homomorphism.
-The assertion of research#803 is therefore false with the descent datum left unspecified, and what it asserts is true of the pair consisting of the $G$-covering $\pi\colon U\to X$ and a faithful $\varphi$.
+
 :::
 
 ::: {.remark #rmk:monodromy-of-the-coble-lattice title="Application to the universal Coble local system"}
@@ -200,7 +200,7 @@ $$
 \definedas
 \theset{(o_b)_{b\in O}\st o_b\in\operatorname{Or}^+_b,\ \gamma^*o_{\gamma(0)}=o_{\gamma(1)}\text{ for every path }\gamma\text{ in }O}.
 $$
-The sheaf $\operatorname{Or}^-_{\bL}$ of orientation (@def:free-module-orientation) (@def:orientation-sheaf) classes of maximal (@def:maximal-lattice) negative-definite subspaces is $\operatorname{Or}^+$ of $(\bL,-\beta)$.
+The sheaf $\operatorname{Or}^-_{\bL}$ of orientation (@def:free-module-orientation) (@def:orientation-sheaf) classes of maximal negative-definite subspaces (@def:negative-index) is $\operatorname{Or}^+$ of $(\bL,-\beta)$.
 :::
 
 ::: {.proposition #prop:orientation-sheaf-section title="Monodromy lies in $\Orth^+$ exactly when $\operatorname{Or}^+_{\bL}$ has a global section"}
@@ -235,7 +235,7 @@ Neither $\operatorname{Or}^+_{\bL}$ nor $\operatorname{Or}^-_{\bL}$ has a global
 
 ::: {.definition #def:polarized-integral-vhs title="Polarized integral variation of Hodge structure" defines="Hodge structure of weight $k$ on $L$ polarized by $Q$; $H^{p,q}$; Hodge numbers; $h^{p,q}$; polarized integral variation of Hodge structure of weight $k$; polarization form; $S$"}
 
-Let $k$ be an integer and let $(L,Q)$ be a $\ZZ$-lattice with $Q$ nondegenerate (@def:polarization), symmetric if $k$ is even (@def:even-bilinear-form) and alternating (@def:alternating-form) if $k$ is odd.
+Let $k$ be an integer and let $(L,Q)$ be a $\ZZ$-lattice with $Q$ nondegenerate (@def:polarization), symmetric if $k$ is [even]{.other-sense} and alternating (@def:alternating-form) if $k$ is odd.
 A *Hodge structure (@def:polarized-integral-vhs) of weight $k$ on $L$ polarized by $Q$* is a decreasing filtration $F^\bullet$ of $L_\CC$ by complex subspaces such that the subspaces
 $$
 H^{p,q}\definedas F^p\cap\overline{F^q},\qquad p+q=k,
@@ -261,7 +261,7 @@ The polarization form of [@Sch73, (2.10)] is $S=(-1)^{k(k-1)/2}Q$.
 
 ::: {.lemma #lem:hodge-real-pieces title="Signs of the polarization on the real Hodge pieces"}
 
-Let $F^\bullet$ be a Hodge structure (@def:polarized-integral-vhs) of even (@def:even-bilinear-form) weight $k=2m$ on $L$ polarized by $Q$, and put $\epsilon\definedas(-1)^{m+1}$.
+Let $F^\bullet$ be a Hodge structure (@def:polarized-integral-vhs) of [even]{.other-sense} weight $k=2m$ on $L$ polarized by $Q$, and put $\epsilon\definedas(-1)^{m+1}$.
 For $j\ge0$ define the real subspaces
 $$
 R_j\definedas\qty{H^{m+j,m-j}\oplus H^{m-j,m+j}}\cap L_\RR
@@ -273,7 +273,7 @@ of $L_\RR$, so that $R_0=H^{m,m}\cap L_\RR$; only finitely many are nonzero.
 $$
 W^{\mathrm{odd}}_F\definedas\bigoplus_{j\text{ odd}}R_j
 $$
-is a subspace of maximal (@def:maximal-lattice) dimension among those on which $\epsilon Q$ is positive definite, and
+is a subspace of maximal dimension (@def:maximal-positive-definite-subspace) among those on which $\epsilon Q$ is positive definite, and
 $$
 W^{\mathrm{ev}}_F\definedas\bigoplus_{j\text{ even}}R_j
 $$
@@ -653,7 +653,7 @@ The inclusions $T\injects\Lambda$ and $S\injects\Lambda$ are primitive (@def:pri
 By @cor:liftable-automorphisms, the elements of $\Stab_{\Orth(T)}(h)$ are exactly the isometries of $T$ that extend to an isometry of $\Lambda$ fixing $S$ pointwise, that is, the elements of the image of $\operatorname{res}_T$; the same corollary gives the two inclusions.
 :::
 
-::: {.remark #rmk:pointwise-stabilizer-mechanism title="The step that uses unimodularity"}
+::: {.remark #rmk:pointwise-stabilizer-mechanism title="Unimodularity and the pointwise stabilizer"}
 
 In the proof of @thm:pointwise-stabilizer-is-discriminant-kernel, an element $y\in T^\#$ is the component $x_T$ of an element $x\in\Lambda$, the isometry $g$ fixes the other component $x_S$, and $g_\QQ(y)-y$ is the difference $g(x)-x$ of two elements of $\Lambda$.
 Unimodularity enters only through @lem:components-in-a-primitive-splitting (3).
@@ -901,7 +901,7 @@ Let $M$ be the algebraic monodromy group (@def:algebraic-monodromy-group) (@def:
 The map $\Gamma/\qty{\Gamma\cap H(\QQ)}\to M(\overline\QQ)/H(\overline\QQ)$ is injective (@def:injective-map) and its target (@def:globular-boundary) is finite, so $\Gamma\cap H(\QQ)$ has finite index in $\Gamma$; it is contained in $\Gamma'$.
 This proves (1), and (2) is @prop:mumford-tate-sub-hodge-structures.
 
-For (3), let $h\in H^2(X_t,\ZZ)$ be the class of the polarization (@def:polarization-functors).
+For (3), let $h\in H^2(X_t,\ZZ)$ be the class of the polarization (@def:numerical-polarization).
 It is the value of a flat section, so every $g\in\Gamma$ is an isometry of $H^2(X_t,\ZZ)$ with $g(h)=h$, and $g$ is determined by its restriction to $h^\perp$.
 An isometry $g$ of $H^2(X_t,\ZZ)$ with $g_\CC H^{2,0}(X_t)=H^{2,0}(X_t)$ preserves $H^{0,2}(X_t)=\overline{H^{2,0}(X_t)}$ and $H^{1,1}(X_t)=\qty{H^{2,0}(X_t)\oplus H^{0,2}(X_t)}^\perp$.
 The restrictions to $h^\perp$ of the elements $g$ in (3) therefore lie in the group (@def:group) $G_\ZZ\cap V_F$ for the polarized Hodge structure $F$ on $h^\perp$, which is finite by @prop:monodromy-hodge-automorphism (1).

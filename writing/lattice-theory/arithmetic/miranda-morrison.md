@@ -24,7 +24,7 @@ $$
 \sigma_{\mathbb A_f}\colon\Orth(V_{\mathbb A_f})
 \longrightarrow\Gamma_{\mathbb A_f}.
 $$
-Write $\Gamma_\bQ\hookrightarrow\Gamma_{\mathbb A_f}$ for the diagonal (@def:polarization-functors) image of
+Write $\Gamma_\bQ\hookrightarrow\Gamma_{\mathbb A_f}$ for the diagonal image of
 $\Gamma_\bQ:=\theset{\pm1}\times\bQ^\times/(\bQ^\times)^2$.
 :::
 
@@ -69,7 +69,6 @@ $$
 \twoheadrightarrow\operatorname{MM}(L)
 \too0.
 $$
-Thus $\operatorname{MM}(L)$ retains the adelic determinant–spinor obstruction after rational and discriminant-trivial integral isometries are accounted for.
 :::
 
 ::: {.definition #def:mm-genus-group title="Genus group" defines="genus group; $g(L)$"}

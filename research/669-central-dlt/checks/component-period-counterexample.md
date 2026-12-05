@@ -4,7 +4,7 @@
 
 This note does **not** construct a Kulikov smoothing or an adapted model on the accepted marked cusp-245 family.  It proves two self-contained facts about the explicit abstract `F_4` component and its glued quotient:
 
-1. Its normalized-conductor period and four distinguished coordinates are exact: the period is `j=1728`.  Consequently this object cannot be the central stable fibre of an accepted degeneration whose Baily--Borel Type-II modulus is not `1728`.  This is a precise counterexample to promoting the abstract component to such an accepted realization.  The very-general selection in `fixed-root-compatibility.md`, Section 4, remains valid if the proper special-modulus locus `j=1728` is also excluded.  If an accepted point has `j=1728`, this argument gives no obstruction; a genuine smoothing and gluing comparison would still have to be supplied.
+1. Its normalized-conductor period and four distinguished coordinates are exact: the period is `j=1728`.  Consequently this object cannot be the central stable fibre of an accepted degeneration whose Baily--Borel Type-II modulus is not `1728`.  This is a precise counterexample to promoting the abstract component to such an accepted realization.  The toroidal boundary point in `../../669-marked-cusp245-arc/work/corrected-cusp245-marking.md`, Section 4, may be chosen away from `j=1728`; its proper-graph curve construction and the later finite extensions preserve that boundary modulus.  If an accepted point has `j=1728`, this argument gives no obstruction; a genuine smoothing and gluing comparison would still have to be supplied.
 2. On the abstract component, the actual root-retaining `0<kappa<1` contraction is different from the published quarter-point `kappa=1` contraction.  I prove the required positivity, identify the retained normalization and conductor pushout, and give the exact branch/conductor/ramification coefficients.  This is an abstract component calculation, not an asserted cusp-245 smoothing.
 
 The exact acceptance clause defeated by using this component at a non-1728 accepted point is the **genuine-realization and explicit four-point/gluing requirement** in `prob:cusp2-245-stable-conductor-comparison`.  Independently, replacing the required `0<kappa<1` model by the quarter-point model violates the prescribed-generic-pair/KSBA-comparison clause in `prob:stable-proj` and `prob:cusp2-equivariant-contraction`.  No universal nonexistence theorem, and no assertion about the original global-dlt question or condition (A), is made.
@@ -109,13 +109,32 @@ The double cover of `D` branched at these four points is the original `E`; this 
 
 ## 3. Exact period obstruction to the proposed identification
 
-For a genuine Type-II stable realization, AEGS Theorem 5.9 (as used in `prop:cusp2-typeii-normalization`) recovers its Baily--Borel modulus from the double cover of the normalized rational conductor branched at the four distinguished points.  Hence any identification of the abstract glued stable object with the central fibre at an accepted boundary point `p` forces
+A comparison of the full marked cover families identifies their
+upstairs stable K3 limits. [@AET23, arXiv:1903.09742v3, Theorem 3.17 and its proof]
+recovers the Baily--Borel Type II modulus from that stable K3
+limit: the elliptic double curve is retained in the normalization
+data, or is recovered by resolving the corresponding elliptic
+singularity if it is contracted. In the displayed abstract
+pushout, the normalized conductor cover is the explicit
+elliptic curve \(E\) computed in Section 2. Hence the proposed
+full marked comparison forces
+\[
+ j(p)=j(E)=1728.
+\]
+This argument uses the cover and its actual normalization data.
+A bare Coble quotient is not assigned this modulus by invoking
+an Enriques conductor theorem outside its hypotheses.
 
-```
-j(p)=1728.
-```
-
-The cusp-245 Type-II ray does not impose this equality.  The accepted construction selects a very general point of the positive-dimensional Type-II stratum; excluding the inverse image of the special value `1728` is compatible with all its regularity, residual-action, tangency, one-node-family and monodromy requirements.  For every such accepted choice with `j(p) != 1728`, the normalized conductors themselves are non-isomorphic as four-pointed `P^1`'s.  This is stronger than an objection based only on a fan label or on an unspecified smoothing.
+The toroidal divisor over the 245 Baily--Borel curve has points
+with \(j(p)\ne1728\). Choose one in the algebraic construction
+of corrected-cusp245-marking.md, Section 4: the proper graph
+closure of the actual level family surjects onto the toroidal
+compactification, and the constructed curve has its puncture
+in that actual family. Finite extensions preserve the chosen
+central point and its elliptic modulus. Thus the proposed full
+marked identification with this abstract object is impossible
+at those points. This conclusion does not require freeness of
+a residual coarse quotient or contact one of an algebraic arc.
 
 Accordingly, the abstract `F_4` object is a **scoped countermodel** to the proposed promotion “the displayed component and gluing are the actual accepted stable central object.”  It does not rule out a different component at `j=1728`, or even this component there together with a newly proved smoothing.  The remaining false/unsupported input in the candidate is exactly the genuine marked realization in `prob:cusp2-245-stable-conductor-comparison`, including that point's component period and gluing—not the local quotient equations themselves.
 

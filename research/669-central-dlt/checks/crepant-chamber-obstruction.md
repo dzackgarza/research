@@ -1,185 +1,168 @@
-# Equivariant modified-Kulikov audit for the accepted cusp-245 arc
-
-## Outcome
-
-I do **not** obtain the requested model, and I do not assert that it cannot exist.
-The single failed hypothesis is the following concrete **fixed-chamber selection
-lemma**, denoted (FC).
-
-> **(FC)** For the accepted punctured family, with
-> $G=\langle\iota_{\rm dP},\iota_{\rm Co}\rangle\simeq(\mathbf Z/2)^2$,
-> there is, over the **same** unramified trait $A$, one member
-> $(\mathscr X,\mathscr D)$ of the nef/divisor-model modification construction
-> for a positive multiple of $B_\kappa$ such that
-> 1. $\mathscr X$ is a smooth $K$-trivial reduced-SNC Kulikov model;
-> 2. both generic involutions act regularly on $\mathscr X$; and
-> 3. $\mathscr D$ is effective and relatively nef/big, has horizontal class a
->    positive multiple of $B_\kappa$, and $\mathscr D_0$ contains no component,
->    double curve, or triple point.
-
-No $G$-invariance of $\mathscr D$ itself is needed in (FC): Section 1 below
-supplies it by symmetrization.  The missing issue is therefore not another
-section-ring argument.  It is the selection of a **$G$-fixed Kulikov/divisor
-chamber**, equivalently compatible $G$-equivariant crepant choices at the small
-contractions of the stable model.  At a $G$-fixed small-contraction stratum,
-the concrete local input is that its stabilizer fix at least one Kulikov
-small-resolution chamber, rather than interchange the available sides.
-The accepted inputs do not prove (FC), and there is a genuine local obstruction
-to inferring it from separatedness or from regularization alone.
-
-## 1. Why (FC) is exactly sufficient for all the remaining output
-
-Assume (FC), and put $\mathscr B=\mathcal O(\mathscr D)$.  Let
-$\mathscr D'=\sum_{g\in G}g^*\mathscr D$ (equivalently, use the product of the
-four sections).  Each $g$ preserves the central fibre and permutes its zero-,
-one-, and two-dimensional strata.  If a stratum $S$ were contained in
-$(g^*\mathscr D)_0$, then $g^{-1}S$ would be a stratum contained in
-$\mathscr D_0$, contrary to (FC)(3).  Thus $\mathscr D'_0$ contains no such
-stratum.  It is $G$-invariant, effective, relatively nef/big, and represents the
-corresponding positive multiple of $B_\kappa$, since that class is invariant
-and ample on the punctured fibres.  This proves the requested invariant adapted
-polarizer, allowing precisely the stated positive multiple/section change.
-
-Let $\mathscr E$ be the closure of the horizontal covering-fixed exceptional
-family in $\mathscr X$.  It is integral and dominates the DVR, hence is flat;
-its central one-dimensional fundamental cycle is nonzero and effective.
-Closedness of the fixed scheme shows that it is pointwise fixed by
-$\iota_{\rm Co}$ and preserved by the other involution.  Thus root effectivity
-is preserved.  No purity, irreducibility, genus, or double-curve purity of
-$\mathscr E_0$ is being asserted.
-
-The generic marked pair is unchanged by the modifications.  The two regular
-actions commute because they commute on the dense punctured family.  Since no
-base change is made, the monodromy logarithm is still exactly the accepted
-$N_0$.  AE23 Theorem 3.13 then gives Type II from $N_0^2=0\ne N_0$.  Hence (FC)
-would give the entire bounded prerequisite, without invoking any further base
-change.
-
-## 2. What the accepted constructions actually supply
-
-Hassett--Tschinkel Theorem 35 states that a K3 surface over
-$\mathbf C((t))$ has a Kulikov model iff its monodromy is unipotent.  This
-applies here without further ramification, but its statement has no group and
-no divisors.  AE23 Definitions 3.10--3.12 subsequently supply nef, divisor,
-and stable models.  In particular, Definition 3.11 requires exactly that the
-central divisor contain no strata, and Definition 3.12 forms a relative section
-ring.  Neither stated result says that the Kulikov/divisor model can be chosen
-equivariantly.
-
-The accepted fixed-root note correctly obtains regular actions on the
-quasi-polarized section-ring model $Z$ by extending the invariant section
-algebra.  If $c:\mathscr X\to Z$ is the quasi-polarized crepant contraction,
-the lift of each $g\in G$ to $\mathscr X$ is defined on $c^{-1}(U)$ whenever
-$g$ preserves $U\subset Z$ and $c$ is an isomorphism over $U$.  Consequently,
-all remaining indeterminacy is over the small central exceptional locus of
-$c$.  This localizes (FC) to the crepant chambers; it does not solve it.
-
-The separate fibre-product/equivariant-resolution regularization in the
-accepted unramified-product note also cannot close the gap.  It produces a
-regular $G$-action, but gives neither discrepancy control nor reduced-SNC
-control.  For example, even blowing up one smooth closed point of a smooth
-$K$-trivial threefold with exceptional divisor $F$ gives
-$K_{\widetilde X}=\pi^*K_X+2F$; hence generic equivariant resolution cannot be
-asserted $K$-trivial.  Its central fibre likewise need not be reduced SNC.
-Combining this model with stable separatedness does not produce (FC).
-
-## 3. The mathematical obstruction to an automatic equivariant crepant choice
-
-Regularity on the section-ring/stable model does not in general imply a regular
-lift to a smooth crepant resolution.  Here is the standard local mechanism,
-included to make the failure of that implication explicit rather than merely
-bibliographic.
+# Regular actions and crepant Kulikov models
 
 Let
-$$Z=\{xy=uv\}\subset\mathbf A^4,\qquad
-\tau(x,y,u,v)=(x,y,v,u).$$
-The two conifold small crepant resolutions are the blowups governed by the two
-non-Cartier Weil divisors
-$$D_1=(x=u=0),\qquad D_2=(x=v=0),$$
-respectively the blowups of $I_1=(x,u)$ and $I_2=(x,v)$.  Away from the vertex
-each ideal is locally principal, so these blowups are isomorphisms there; over
-the vertex each exceptional locus is a $\mathbf P^1$.  But
-$\tau^*I_1=I_2$ and $\tau^*I_2=I_1$.  Universality of blowup therefore makes
-$\tau$ interchange the two small resolutions rather than act on either one.
-An ordinary point blowup is not a substitute: its exceptional divisor has
-positive discrepancy, so it is not crepant.  This is the side-swap obstruction
-to a fixed crepant chamber.  It is **not** being claimed that this particular
-local equation occurs on the accepted arc; it disproves the general
-crepant-resolution inference on which an argument from separatedness alone
-would depend.
+\[
+ G=\langle\iota_{\rm dP},\iota_{\rm Co}\rangle
+ \simeq(\mathbf Z/2)^2
+\]
+act on the given punctured one-node Horikawa family.
 
-AE23 Definitions 7.15--7.19 describe M0/M1/M2 modifications and relate Kulikov
-models by them, but do not assert a fixed point for a finite group permuting
-those modifications.  Thus citing that theorem, or averaging after
-equivariant resolution, cannot prove (FC).
+**Problem (FC).** Construct, over the same trait, a proper
+regular \(K\)-trivial reduced-SNC Kulikov model \(\mathscr X\)
+carrying both regular involutions and an effective relatively
+big and nef divisor \(\mathscr D\) in a positive multiple of
+the generic class \(B_\kappa=R+\kappa E\), with
+\(\mathscr D_0\) containing no component, double curve or
+triple point.
 
-## 4. Why the closest primary positive theorems do not prove (FC) here
+For the algebraic family, retain its recorded logarithm
+\(mN_0\) and all indices in
+[corrected-cusp245-marking.md](../../669-marked-cusp245-arc/work/corrected-cusp245-marking.md).
+For the contact-one analytic arc, construct its exact-\(N_0\)
+realization over the original trait. For the prescribed
+stable pair, require the literal
+\(\mathcal R+\kappa\mathcal E\) to be relatively nef,
+or prove the auxiliary-divisor comparison of
+[invariant-adapted-sections.md](invariant-adapted-sections.md).
 
-### 4.1 AE22 Lemma 4.10 shows that the regularity issue is real for fixed roots
+## Symmetrization
 
-For a Heegner move, AE22 Lemma 4.10 considers an additional invariant
-$(-2)$-curve, pointwise fixed in the $(+1,-1)$ case.  Its proof states:
-> "The birational involution on $X$ equaling $\iota_t$ on the general fiber
-> extends to a regular involution of $\overline X$"
-after "the small contraction $X\to\overline X$".  In the $(+1,-1)$ case it
-also records that $E$ is pointwise fixed by the central involution although it
-is not in the flat limit of generic ramification.
-Invariant cohomology and a pointwise-fixed horizontal root therefore do not
-make the action regular on the smooth total space.  This does not prove
-nonexistence for our 245 arc, but it rules out using AE22 Lemma 4.10 itself as
-the regular smooth extension required by (FC).
+If \((\mathscr X,\mathscr D)\) satisfies FC, then
+\[
+ \mathscr D'=\sum_{g\in G}g^*\mathscr D
+\]
+is invariant, effective and relatively big and nef.
+Every \(g\) permutes the central strata. No irreducible
+stratum lies in a summand, so none lies in their finite
+union. Thus \(\mathscr D'_0\) also avoids all strata,
+and its generic class is four times that of \(\mathscr D\).
 
-### 4.2 AEGS Theorem 4.6 has a generic-model hypothesis and no tie to this arc
+The literal closures of \(E_K\) and \(R_K\) remain
+effective, flat and \(G\)-invariant. In Type II they
+avoid the central strata by
+[typeii-central-constraint.md](typeii-central-constraint.md).
+This statement concerns these closures and their generic
+labels; symmetrization of an auxiliary \(\mathscr D\)
+changes its effective boundary.
 
-AEGS Theorem 4.6 states:
-> "For all $\lambda\in C_J$, the general divisor model $(X,R)\to(C,0)$ with
-> monodromy invariant $\lambda$ admits a second involution $\iota_{En}:X\to X$
-> extending the Enriques involution on the general fiber ...".
-Its proof uses anti-invariant central period points and constructs smoothings
-keeping the corresponding polarization.  The statement concerns a **general
-divisor model** with a monodromy invariant, not every tangent-selected arc in
-the additional effective-root locus.  Equal $\lambda$ alone does not identify
-the generic marked pair, the complete period map, or the effective horizontal
-$\delta$.  The theorem supplies no central effective model of our exceptional
-curve nor the two-divisor $B_\kappa$ adaptedness required by (FC).
+The regular extensions commute because their commutator
+is the identity on the dense generic fibre. The
+modifications and section operations use the same trait,
+so they retain the supplied logarithm \(mN_0\).
 
-AEGS Remark 4.11 makes the remaining regularity limitation explicit:
-> "$\iota_{En}$ will in general be a birational involution. This issue arises
-> even for Type I degenerations, when $X_0$ acquires a $(-2)$-curve."
-The suggested contraction of central ADE configurations gives a contracted or
-dlt model, not a proof that a smooth $K$-trivial SNC model remains.  Moreover,
-AE22 Section 8H's existence of Type II models does not identify one with the
-accepted full-lattice exact $N_0$ arc; monodromy-invariant vectors and the
-normal monodromy coordinate must not be conflated.
+## Stable actions and nonequivariant models
 
-Consequently neither AEGS Theorem 4.6 nor AE22 Section 8H can be quoted as the
-missing fixed-chamber lemma for this specific one-node family without a new
-one-node/effective-root deformation and selection argument.
+For an algebraic K3 surface over \(\mathbf C((t))\),
+unipotent monodromy gives a Kulikov model over the same
+trait [@HT17, Theorem 35]. Nef extension and higher-power
+generation are the nonequivariant constructions in
+[@AET23, proof of Theorem 3.14; @Laz16, Theorem 2.8].
 
-## 5. Bounded conclusion
+The prescribed two-labelled stable completion in
+[corrected-cusp245-marking.md, §§5–6](../../669-marked-cusp245-arc/work/corrected-cusp245-marking.md)
+has regular actions by the proper separated diagonal
+of its moduli stack. This is the stable family to which
+that argument applies; generic invariance of a class
+does not identify the section algebra of an arbitrary
+\(A=2H-\alpha\) model with its transforms.
 
-The accepted exact monodromy, unramified Kulikov existence, stable-model
-regularity, and effective closure arguments stop at two different objects:
-(i) a smooth Kulikov/divisor model on which the actions may only be birational,
-and (ii) a regular $G$-equivariant section-ring or graph-closure model without
-the required smooth $K$-trivial reduced-SNC conclusion.  The first precise
-unproved hypothesis is **(FC): a $G$-fixed adapted Kulikov/divisor chamber on
-the same trait**.  Side-swapping at small crepant contractions is a concrete
-obstruction to deriving (FC) from invariant stable Proj or equivariant
-resolution.  I therefore report failure of the construction, not a
-nonexistence theorem for the accepted cusp-245 family.  No finite base change
-is used or offered as an answer; in particular, a half-transvection or a
-root-of-$t$ substitution would change the monodromy normalization and is
-outside this base-index-one request.
+If \(c:\mathscr X\to Z\) is a specified contraction to
+a model with regular \(G\)-action, the birational lift
+of \(g\) is regular over every \(G\)-invariant open
+\(U\subset Z\) on which \(c\) is an isomorphism.
+Extension across the exceptional locus depends on the
+contraction. That locus need not be small.
+An equivariant resolution by itself does not preserve
+the Kulikov conditions: blowing up a smooth point of
+a smooth threefold gives
+\[
+ K_{\widetilde X}=\pi^*K_X+2F
+\]
+for the exceptional divisor \(F\).
 
-## Primary texts read
+## The two small resolutions of an ordinary double point
 
-- `.scratch/issue669-sources/ht.txt`, Theorem 35 and the surrounding proof.
-- `.scratch/issue669-sources/ae23.txt`, Definitions 3.1, 3.10--3.12, Theorem
-  3.13, and Definitions 7.15--7.19.
-- `.scratch/issue669-sources/ae22.txt`, Lemma 4.10, Theorem 8.3 and Section 8H.
-- `.scratch/issue669-sources/aegs-primary.txt`, Theorem 4.6 and Remark 4.11.
-- The four accepted notes named in the task, especially their explicit scope
-  exclusions in `global-marking.md` Section 7,
-  `fixed-root-compatibility.md` Section 5, and
-  `unramified-product-regularization.md` Section 1.
+**Example.** Let
+\[
+ Z=(xy=uv)\subset\mathbf A^4,\qquad
+ \tau(x,y,u,v)=(x,y,v,u).
+\]
+The involution is regular on \(Z\) and interchanges
+the two small crepant resolutions
+\[
+ Y_1=\operatorname{Bl}_{(x,u)}Z,\qquad
+ Y_2=\operatorname{Bl}_{(x,v)}Z.
+\]
+It has no regular lift to either one over \(\tau\).
+
+**Proof.** In the chart of \(Y_1\) where the ratio
+\(q=u/x\) is defined, the strict-transform equations are
+\[
+ u=qx,\qquad y=qv.
+\]
+Thus the chart is affine three-space with coordinates
+\((x,v,q)\). The other chart, with \(p=x/u\), has
+\(x=pu,\ v=py\) and coordinates \((u,y,p)\).
+The exceptional fibre is \(\mathbf P^1\), and the
+map is an isomorphism away from the origin. The
+resolution is small and crepant: \(Z\) is Gorenstein,
+and the two canonical divisors agree outside a set
+of codimension two, with no exceptional divisor to
+support a discrepancy. The same holds for \(Y_2\).
+
+Now \(\tau^*(x,u)=(x,v)\). Universality of blowup
+therefore gives an isomorphism \(Y_1\to Y_2\) over
+\(\tau\). If \(\tau\) lifted to an automorphism of
+\(Y_1\), the invertible ideal
+\((x,u)\mathcal O_{Y_1}\) would pull back to an
+invertible ideal \((x,v)\mathcal O_{Y_1}\).
+On the displayed chart this is the height-two ideal
+\((x,v)\) in the regular local ring at \((0,0,0)\);
+it is not principal. This contradiction excludes
+the lift. Interchanging \(u,v\) gives the same
+argument for \(Y_2\). \(\square\)
+
+The ordinary blowup of the vertex is not a crepant
+replacement: adjunction in the blowup of
+\(\mathbf A^4\), where the hypersurface has
+multiplicity two, gives discrepancy \(3-2=1\).
+This example refutes automatic regular lifting;
+its equation has not been identified on the
+chosen cusp-245 degeneration.
+
+For a contraction with this local structure,
+the stabilizer must preserve a small-resolution
+choice in order to lift to that resolution.
+The global existence problem also includes
+compatibility of the local choices and relative
+nefness. Birational connectivity by the
+modifications of [@AE23, Definition 7.15,
+Theorems 7.19 and 7.28] does not specify a
+\(G\)-fixed model.
+
+## The source constructions and the given arc
+
+In the Heegner specialization of [@AE22, Lemma 4.10],
+the generic involution extends regularly after a small
+contraction of the additional \((-2)\)-curve.
+In the \((+1,-1)\) case the central curve is fixed
+pointwise although it is absent from the flat
+generic ramification divisor.
+
+For the Enriques construction, [@AEGS25, Theorem 4.6]
+constructs the second involution on a general divisor
+model with specified monodromy invariant.
+[@AEGS25, Remark 4.11] records that on other
+degenerations the extension may be birational,
+including when a Type I fibre acquires a
+\((-2)\)-curve. The one-involution Type II construction
+is [@AE22, §8H].
+
+Applying these constructions to the selected one-node
+family requires the marked arc and chamber comparison
+of [arc-chamber-compatibility.md](arc-chamber-compatibility.md),
+with both fixed-divisor labels retained. The full
+simultaneous regular nef model, stable-root
+comparison, quotient/conductor formula and
+component gluing remain the requirements of
+[problem.md](../problem.md).

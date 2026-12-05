@@ -1,5 +1,9 @@
 # The actual Klein-four quotient: a root-curve valuation criterion and its failure chart
 
+Write \(\mu N_0\) for the logarithm of the supplied algebraic family, with
+\(\mu=m\) the full multiplier recorded in
+[typeii-central-constraint.md](typeii-central-constraint.md).
+
 ## Status and scope
 
 This is a computation on the **same normalized integral representative** of the
@@ -133,7 +137,7 @@ Only the deck parity is now relevant.  The complete table is
 So $m=2$ is the **only** valuation-admissible ordinary case.  Equivalently,
 $\partial_t\phi$ must vanish to order exactly one along the generic strict
 line, with no term of lower weighted order.  This is a local condition on the
-actual $\Phi$, not something that follows from ampleness or $N_0$.
+actual $\Phi$, not something that follows from ampleness or $\mu N_0$.
 
 At the graph point $p$, the ordinary point blowup has $r_a=1$ and therefore
 vertical root ramification again.  Its central monomial $a^3Y^4$ gives
@@ -156,7 +160,7 @@ where $\Phi$ is the normalized strict branch section.  The order is finite:
 over $K$ the strict one-nodal branch does not contain the exceptional line.
 In local quadratic-jet notation this is the minimum valuation of the three
 Hessian coefficients of the persistent node.  It is not inferred from contact
-one or from $N_0$.
+one or from $\mu N_0$.
 
 For the weighted root-curve blowup with
 $$v_E(a)=r,\qquad v_E(t)=1,$$
@@ -235,7 +239,7 @@ presented as a global solution.  The other chart is exact and is included in
   vertical ramification rather than discarding its flat nonreduced
   specialization.  No regular reflection of an effective root is used.
 * No $t=s^q$ substitution or quadratic twist occurs.  Consequently the generic
-  marked pair and exact $N_0$ would be unchanged by any of these birational
+  marked pair and exact $\mu N_0$ would be unchanged by any of these birational
   candidates, but none is promoted to the required model.
 * No adapted polarizer is claimed on these failed/intermediate models.
   Relative positivity does not alter parity, discrepancy or the central

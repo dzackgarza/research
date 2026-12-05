@@ -33,22 +33,20 @@ For each direct Coble $0$-cusp, define a root to be relevant if a general crossi
 
 5. the isomorphism class of the relative Proj.
 
-::: {.problem #prob:direct-semifan title="Required theorem (direct Coble semifan)"}
+::: {.problem #prob:direct-semifan title="Direct Coble semifan"}
 
 Research: [research#768](https://github.com/dzackgarza/research/issues/768), [research#740](https://github.com/dzackgarza/research/issues/740), [research#679](https://github.com/dzackgarza/research/issues/679).
 
 The maximal regions of combinatorial constancy of direct Coble stable pairs are exactly the cones of the generalized Coxeter semifan obtained from the direct Coble Coxeter diagram of @prob:coxeter-completeness and the intrinsic relevance marking.
+
+Construct the actual degenerations and recover their divisor, component, branch and conductor data (@prob:algebraic-extension and @prob:component-classification; research#669/#740). Prove constancy and separation on the claimed maximal convex cones (research#768). Determine cusp by cusp whether the irrelevant reflection group is finite, whether the semifan is an actual fan, and whether any Type II parabolic component consists entirely of irrelevant roots.
 :::
 
-At the four arithmetic $0$-cusps of $\bD(T_\Co)/R_{\gent}$, @thm:coble-pair-semifan determines the **restricted Enriques semifans**, with the effective marking supplied by @thm:semifan-restriction. The group and non-splitting theorems identify these four arithmetic cusp orbits. This proves the cone calculation and the normalized arithmetic Heegner restriction; it does not prove @prob:direct-semifan for the independently defined direct Coble stable pairs.
+At the four arithmetic $0$-cusps of $\bD(T_\Co)/R_{\gent}$, @thm:coble-pair-semifan determines the **restricted Enriques semifans**, with the effective marking supplied by @thm:semifan-restriction. The normalized arithmetic Heegner closure is identified in @thm:coble-semitoroidal-normalized-closure.
 
-For the direct problem, construct the actual degenerations and recover their divisor, component, branch and conductor data (@prob:algebraic-extension and @prob:component-classification; research#669/#740). Then prove constancy and separation on the claimed maximal convex cones (research#768). At the unpolarized arithmetic cusp, @thm:coble-coxeter-semifan supplies the Coxeter fan with one Type II ray, while @warn:coble-marking asks for the intrinsic root-to-curve dictionary. Neither quotient choice eliminates these geometric requirements.
-
-The theorem must determine cusp by cusp whether the irrelevant reflection group is finite, whether the semifan is an actual fan, and whether any Type II parabolic component consists entirely of irrelevant roots.
+At the unpolarized arithmetic cusp, @thm:coble-coxeter-semifan supplies the Coxeter fan with one Type II ray; the intrinsic root-to-curve dictionary is the question in @warn:coble-marking.
 
 ## Normalized closure of a subtorus {#sec-subtorus-lemma}
-
-The Heegner-restriction strategy uses the following standard toric fact.
 
 ::: {.lemma #lem:subtorus-normalization title="normalization of a subtorus closure"}
 Let $N\subset M$ be a saturated (@def:saturation) sublattice of cocharacter lattices, let $T_N\subset T_M$ be the corresponding subtorus, and let $X_\torfan$ be a toric variety for a fan $\torfan\subset M_\bR$.
@@ -57,46 +55,43 @@ The normalization of the closure of $T_N$ in $X_\torfan$ is the toric variety as
 
 ::: {.proof}
 
-This is standard in toric geometry; the saturation (@def:saturation) hypothesis enters in the last step.
+Let $M^\vee$ and $N^\vee$ be the character lattices. Saturation makes the restriction $\rho:M^\vee\to N^\vee$ surjective. On the affine chart
+\[
+U_\sigma=\operatorname{Spec}\bC[\sigma^\vee\cap M^\vee],
+\]
+the scheme-theoretic closure of $T_N$ has coordinate ring $\bC[S_\sigma]$, where
+\[
+S_\sigma=\rho(\sigma^\vee\cap M^\vee)\subset N^\vee.
+\]
+Indeed, this is the image of the character-ring map to $\bC[N^\vee]$. Since $\sigma$ is strongly convex, $\sigma^\vee\cap M^\vee$ generates $M^\vee$ as a group, so $S_\sigma$ generates $N^\vee$. Its real cone is
+\[
+\rho_{\bR}(\sigma^\vee)=(\sigma\cap N_\bR)^\vee.
+\]
+The normalization of a finitely generated monoid algebra is the algebra of its saturation in the generated group [@CLS11, Prop. 1.3.8]. Thus the normalized chart is
+\[
+\operatorname{Spec}\bC[(\sigma\cap N_\bR)^\vee\cap N^\vee].
+\]
+These charts agree on the face localizations and glue to the toric variety of the induced fan. Saturation of $N\subset M$ identifies the character group; normalization saturates each $S_\sigma$, which need not itself be saturated.
 
-The $T_M$-orbits of $X_\torfan$ correspond to the cones (@def:closed-cone) of $\torfan$, and the closure of $T_N$ meets exactly those orbits (@def:group-orbit) whose cone meets $N_\bR$ in a full-dimensional subset — that is, the closure is the union of the $T_N$-orbits indexed by the intersections $\sigma\cap N_\bR$.
-Each such intersection is a cone in $N_\bR$ because $\sigma$ is a cone and $N_\bR\subseteq M_\bR$ is a linear subspace, and the intersections are closed under taking faces, so they form the fan $\torfan|_{N_\bR}$.
-The toric variety of that fan is normal by construction, and it is the closure up to normalization; the two agree because $N$ is saturated in $M$, which is what makes $M/N$ torsion-free so that the intersections above are the faces of a genuine fan with saturated cones rather than only a rational polyhedral subdivision.
 :::
-
-This lemma is local and toric.
-It does not by itself identify the normalized closure of a Heegner divisor in a semitoroidal arithmetic quotient.
 
 ## Semitoroidal normalization after the semifan theorem {#sec-semitoroidal-after-restriction}
 
-@thm:semifan-restriction is a statement about cone complexes and markings, not about the normalization of a Heegner closure. Its hypotheses are the conditions that must be checked to identify a restricted generalized Coxeter semifan; the assertions about branch saturation, arithmetic compatibility, normalization, and nonidentification of Coble branches are not consequences of it. By contrast, the saturation, arithmetic compatibility, and normalized-closure inputs are supplied by separate arithmetic theorems; nonidentification of unnormalized Coble branches is neither proved nor required. In particular @thm:coble-semitoroidal-normalized-closure and @cor:coble-polarized-semitoroidal-closures prove the arithmetic restriction required by research#739; @thm:coble-restricted-semifan and @thm:coble-pair-semifan identify the resulting cone complexes.
+The normalized arithmetic Heegner closure is identified by @thm:coble-semitoroidal-normalized-closure and @cor:coble-polarized-semitoroidal-closures. Its cone complexes are computed in @thm:coble-restricted-semifan and @thm:coble-pair-semifan.
 
 ::: {.remark #rmk:coble-arithmetic-restriction-normalization title="Hypotheses and normal form of the arithmetic Heegner restriction"}
-The restriction theorem has the following exact scope.
-
-1. It starts with a rational nondegenerate type-IV subdomain $V$ of signature $(2,n)$, $n\ge3$, in $V'$ of signature $(2,n')$, an integral congruence arithmetic group $G'$ on $V'$, and the **full image $H$ of the setwise subdomain stabilizer** on $V$. The source and target use compatible connected domain components, and $X=\bD(V)/H\to Y=\bD(V')/G'$ is required to be generically injective. A smaller level or geometric monodromy group cannot be substituted for $H$ without another argument. At a Coble root $\delta$, $V=\delta^\perp$ and $V'=T_\En\otimes\QQ$. The discriminant kernel supplies the required congruence property, and reflection in $\delta$ makes the full setwise stabilizer image $R_\gent$ (@cor:coble-polarized-semitoroidal-closures).
-2. The object determined by the theorem is the **normalization** $Z$ of the reduced closure, not necessarily the reduced closure itself. It follows by using the AEGS normalization $(\overline{F}_{\En,2}^{\mathcal F}\to\overline{F}_{\En,2}$) and @cor:coble-degree-two-ksba-normalization that the same $Z$ is obtained from either the closure $W_\Delta$ in the AEGS semitoroidal compactification or its image $\bar\Delta$ in the KSBA compactification. Finiteness of the normalization map is used; boundary Torelli or nonidentification of marked roots is not.
-3. The maximal cones are precisely the full-dimensional intersections of the ambient semifan cones with the Coble cusp subspaces, after saturated intersection; faces and rank-two collapsing data are induced as well. Merging across a codimension-one face of a common toroidal refinement is detected by contraction of the corresponding torus orbit, not by an arbitrary list of sliced chamber walls. At the Coble instance these are $\mathcal F^k\cap\delta^\perp$ for $k=2,3,4,5$, with the effective relevance markings and rank-two contraction subgroups computed in @thm:coble-pair-semifan. The resulting collection is toroidal at the first three and strictly semitoroidal at the fourth.
-4. The actual degree-two monodromy group is $H^{+}=R_\gent\cap\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy, not $R_\gent$. The positive-parabolic correction @thm:o2-positive-parabolic-families proves that the four zero-cusp line orbits do not split. Thus the compactification just described also applies to the arithmetic quotient for the actual degree-two group on the chosen component. This does not identify every arithmetic interior point with a smooth degree-two Coble object; @lem:d2-degree-two-base supplies the precise classical locus and its counterexamples.
+1. Let $V\subset V'$ be a rational nondegenerate quadratic subspace of signature $(2,n)$, $n\ge3$, in signature $(2,n')$, let $G'$ be an integral congruence arithmetic group on $V'$, and let $H$ be the full image on $V$ of its setwise subdomain stabilizer. Use compatible connected domain components and assume $X=\bD(V)/H\to Y=\bD(V')/G'$ is generically injective. At a Coble root $\delta$, $V=\delta^\perp$ and $V'=T_\En\otimes\QQ$. The discriminant kernel supplies the congruence property, and reflection in $\delta$ makes the full setwise stabilizer image $R_\gent$ (@cor:coble-polarized-semitoroidal-closures).
+2. Let $Z$ be the **normalization** of the reduced closure. Using the AEGS normalization $(\overline{F}_{\En,2}^{\mathcal F}\to\overline{F}_{\En,2}$) and @cor:coble-degree-two-ksba-normalization, the same $Z$ is obtained from either the closure $W_\Delta$ in the AEGS semitoroidal compactification or its image $\bar\Delta$ in the KSBA compactification. This follows from finiteness of the normalization map.
+3. The maximal cones are precisely the full-dimensional intersections of the ambient semifan cones with the Coble cusp subspaces, after saturated intersection; faces and rank-two collapsing data are induced as well. Merging across a codimension-one face of a common toroidal refinement is detected by contraction of the corresponding torus orbit. At the Coble instance these are $\mathcal F^k\cap\delta^\perp$ for $k=2,3,4,5$, with the effective relevance markings and rank-two contraction subgroups computed in @thm:coble-pair-semifan. The resulting collection is toroidal at the first three and strictly semitoroidal at the fourth.
+4. The degree-two monodromy group is $H^{+}=R_\gent\cap\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy. By @thm:o2-positive-parabolic-families, the four zero-cusp line orbits do not split. Thus the compactification just described also applies to the arithmetic quotient for the degree-two group on the chosen component. The smooth and classical period loci are identified in @lem:d2-degree-two-base.
 :::
 
-The literal irrelevance criterion that used to accompany this section is false. At cusp $3$ the projected wall coming from the ambient irrelevant node $11$ is relevant: deleting that wall alone does not join the two opposite half-rays of the normal slice. The replacement is the dihedral rule @thm:semifan-restriction(3), followed by the explicit effective marks in @thm:coble-pair-semifan. This is why the restricted Enriques group can be infinite while the effective cusp-$3$ group is finite. The correct computation must intersect the **semifan**, including faces containing the subspace, rather than calling every intersection of a raw Coxeter wall with $\delta^\perp$ a new wall.
-
-The failures and the replacements actually used are as follows.
-
-| Incorrect or insufficient step | Evidence and replacement in use |
-| :--- | :--- |
-| Deduce the global arithmetic conclusion from the local subtorus lemma @lem:subtorus-normalization. | The lemma supplies only a toric chart. Use @thm:coble-semitoroidal-normalized-closure for the global toroidal-to-semitoroidal sandwich and for the contraction argument. |
-| Replace the full induced setwise stabilizer by an arbitrary smaller level or by $R_\gent$ without the positive-component condition. | The normalized theorem requires the full setwise stabilizer. The actual degree-two application then uses @thm:gamma-co-is-the-stack-monodromy and the line-orbit correction @thm:o2-positive-parabolic-families separately. |
-| Drop the normalization, or impose marked-root separation as a prerequisite for it. | Only the normalized closure is identified by @cor:coble-polarized-semitoroidal-closures. The geometric marked-root comparison remains @qst:cusp-five-stable-pairs and @conj:no_moduli_loss; it was never used by the normalized restriction. Re-marking a fixed Enriques pair changes the chosen Coble complement unless that datum is transported as well. No separation of decorated roots is inferred from equal or different cones. |
-| Inherit every ambient relevant mark, or every ambient irrelevant mark, literally. | This fails at cusp $3$ node $11$; slicing already amalgamated chambers can also create a full-dimensional region rather than a wall. Intersect the semifan and apply @thm:semifan-restriction(3). @thm:coble-pair-semifan gives fans at cusps $2,3,4$, a nonfan at cusp $5$, and there two raw ideal-ray incidences with infinite effective irrelevant parabolic subgroup in the displayed chamber, before arithmetic orbit identification. |
-| Include Sterk's cusp $1$, or descend the degree-two collection unchanged to the unpolarized stack. | The Coble root gives four arithmetic cusps over Sterk's cusps $2,3,4,5$, not cusp $1$. The degree-two collection is not $\Orth(T_\Co)$-invariant (@prop:coble-degree-two-semifan-not-invariant). @thm:coble-symmetrized-compactification gives the common-refinement arithmetic replacement; it is not an unpolarized KSBA moduli space, and the intrinsic marking at the unpolarized cusp remains open (@warn:coble-marking). |
-| Read a Type II ray as the whole boundary modulus, or a point of the modular curve as a bare isotropic ray. | @thm:ia-data-verdict proves that the integral-affine data determine the stratum, not its point. Type II period and modulus data remain necessary even after the restricted cone and its rank-two contraction data are known. |
-| Infer a regular direct Coble action on special models from AEGS Remark 4.11, or from @prop:cusp2-245-central-section-ring. | AEGS Remark 4.11 is a generic-model statement, and the section-ring result is only base change under a regular half-divisor model. Neither is required by the normalized arithmetic restriction. The Type II Enriques component/index/modulus recovery is separate; @prob:algebraic-extension, @prob:dlt-quotient, @prob:stable-proj and the full dlt/classification obligations of research#669 remain open in their original scope. #784's C1--C5 are a different folding problem and #860's class/lifting counts are not evidence for this mechanism. |
+At cusp $3$ the projected wall coming from the ambient irrelevant node $11$ is relevant: deleting that wall alone does not join the two opposite half-rays of the normal slice. The effective marking is given by the dihedral rule @thm:semifan-restriction(3), followed by the explicit effective marks in @thm:coble-pair-semifan. This is why the restricted Enriques group can be infinite while the effective cusp-$3$ group is finite. The restricted cones are intersections with the semifan, including faces containing the subspace.
 
 ::: {.problem #prob:restricted-semifan title="Residual stable-pair constancy after arithmetic restriction"}
 
 Research: [research#768](https://github.com/dzackgarza/research/issues/768), [research#740](https://github.com/dzackgarza/research/issues/740), [research#679](https://github.com/dzackgarza/research/issues/679).
 
-The normalized arithmetic restriction above does not settle the second assertion that used to be bundled here: identify the induced semitoroidal contractions with combinatorial constancy for a **specified direct Coble stable-pair family**. To state that comparison, one must name the regular action and stable divisor of that family and prove the required Heegner-specialization and normal-form identities. The marked-root comparison is @qst:cusp-five-stable-pairs: the arithmetic root must be realized as a defined decoration of actual Coble stable limits, with the same ambient marking convention and the same remaining degeneration data. A re-marking of one Enriques pair does not establish this comparison, and vanishing monodromy lengths do not by themselves impose the Coble Heegner equation on the punctured family. The direct comparison and #671's Target B remain open; neither follows from equality of arithmetic groups, nor from the section-ring base-change lemma.
+For a specified direct Coble stable-pair family, identify the induced semitoroidal contractions with combinatorial constancy. Construct the regular action and stable divisor and prove the required Heegner-specialization and normal-form identities. Realize the arithmetic root as a decoration of the actual stable limit, with the ambient marking and remaining degeneration data fixed, as in @qst:cusp-five-stable-pairs. Determine whether the resulting comparison identifies the direct compactification with the normalized Heegner closure of @prob:comparison-theorem.
+
 :::

@@ -99,7 +99,7 @@ $$
 [[1],C]\too C\times C.
 $$
 
-For ordinary categories the strict endpoint fibre is the discrete Hom-set. In a higher model, identifying an endpoint fibre with the full local hom-category requires the specified arrow object and its transformations; this is @qst:higher-arrow-and-truncation-model. Once the local hom-object is supplied, its **core** gives $\operatorname{Map}_C(x,y)$; its groupoid completion is a different homotopy type (@prop:completion-is-not-mapping-core). The analogous local object $[x,x]_C$ is the endomorphism category, and its full subcategory on equivalence $1$-cells retains higher transformations; the core of that subcategory is the equivalence space. The category and its core are distinct objects.
+For ordinary categories the strict endpoint fibre is the discrete Hom-set. In a higher model, identifying an endpoint fibre with the full local hom-category requires the specified arrow object and its transformations; this is @qst:higher-arrow-and-truncation-model. Once the local hom-object is supplied, its **core** gives $\operatorname{Map}_C(x,y)$; its groupoid completion is a different homotopy type (@prop:completion-is-not-mapping-core). The analogous local object $[x,x]_C$ is the endomorphism category, and its full subcategory on equivalence $1$-cells retains higher transformations; the core of that subcategory is the equivalence space.
 
 ::: {.question #qst:arrow-fibre-fullness title="In what sense does the arrow category contain a hom-category?"}
 
@@ -132,7 +132,7 @@ $$
 \pi_{-n}\operatorname{map}(A,A)=\Hom_{D(R)}(A,A[n])=\operatorname{Ext}^n_R(A,A),\qquad n\ge0 .
 $$
 
-What does a loop *at* $A$ in the space of objects give? The core $\mathcal C^\simeq$ retains only equivalences, so $\Omega_A(\mathcal C^\simeq)\simeq\operatorname{Aut}_{\mathcal C}(A)$. Inside $\Omega^\infty\operatorname{map}(A,A)$ this is the union of components invertible under composition. Thus shifting an object, taking homotopy groups of its endomorphism spectrum, and following an equivalence around a loop at that object answer different questions.
+What does a loop *at* $A$ in the space of objects give? The core $\mathcal C^\simeq$ retains only equivalences, so $\Omega_A(\mathcal C^\simeq)\simeq\operatorname{Aut}_{\mathcal C}(A)$. Inside $\Omega^\infty\operatorname{map}(A,A)$ this is the union of components invertible under composition.
 :::
 
 ::: {.definition #def:fiber-sequence title="Fiber sequences" defines="fiber sequence"}
@@ -159,7 +159,6 @@ $$
 =\pi_k^{\mathrm s}(S^0).
 $$
 For which $k$ can one compute the left side from a geometric model of $QS^n$ (@def:q-construction)? In a model by configurations of points labelled in $S^n$, which attaching maps or operations determine a homotopy class and its order? For $n=0$, which positive stems can one obtain from the ordinary homotopy of the degree-zero component $Q_0S^0$ after group completion?
-:
 
 Research question: [research#879](https://github.com/dzackgarza/research/issues/879).
 :::

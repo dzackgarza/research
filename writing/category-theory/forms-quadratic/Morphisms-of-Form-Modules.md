@@ -13,7 +13,7 @@ For $R$ a Dedekind domain, the lattice category $\mathbf{Lat}_R$ of @def:lattice
 ::: {.proposition #prop:form-morphism-injective title="Kernels of form-preserving maps"}
 
 Let $f\colon(M,b_M)\to(N,b_N)$ be a morphism of $\mathcal B_{R,W}$.
-Then $\ker f\iscontainedin\ker b_M^{\sharp}$, with $b_M^{\sharp}$ the adjoint (@def:adjoint-morphism) map of @def:polarization.
+Then $\ker f\iscontainedin\ker b_M^{\sharp}$, with $b_M^{\sharp}$ the adjoint map of @def:polarization.
 If $b_M$ is nondegenerate then $f$ is injective (@def:injective-map).
 In particular every morphism of $\mathbf{Lat}_R^{\mathrm{nd}}$ is injective, hence a monomorphism.
 :::
@@ -28,7 +28,6 @@ so $b_M^{\sharp}(x)=0$ and $\ker f\iscontainedin\ker b_M^{\sharp}$.
 By @def:polarization, nondegeneracy of $b_M$ is the vanishing of $\ker b_M^{\sharp}$, so a nondegenerate source has $\ker f=0$.
 
 The restriction to nondegenerate sources is necessary, and a lattice of @def:lattice need not be one: on $(\bZ,0)$, the lattice with zero form, the zero map to itself satisfies $0^{*}0=0$ and is a morphism, and it is not injective.
-The lattice category of @def:lattice is $\mathbf{Lat}_R$, with $\mathbf{Lat}_R^{\mathrm{nd}}$ the full subcategory cut out by nondegeneracy, which is where the assertion applies.
 A morphism of $\mathbf{Lat}_R^{\mathrm{nd}}$ is monic in it because its underlying map is injective and the forgetful functor to $R\text{-}\mathbf{Mod}$ is faithful.
 :::
 
@@ -84,8 +83,8 @@ So there is exactly one morphism out of $(0,0)$ into any object, and the pair is
 ::: {.proposition #prop:summand-functor-no-right-adjoint title="Adjoints of orthogonal sum with a fixed object"}
 
 Let $M=(M,b_M)$ be an object of $\mathcal B_{R,W}$ with $b_M\neq0$ and let $F_M=-\perp M$ be the functor of @def:hyperbolic-stabilization.
-Then $F_M$ does not preserve the initial object (@def:initial-terminal), so $F_M$ is neither a left adjoint (@def:pairing-adjoints) nor an equivalence (@def:equivalence-of-objects).
-For $R$ a Dedekind domain and $M$ an $R$-lattice the same holds for $F_M$ on $\mathbf{Lat}_R$; in particular the hyperbolic stabilization $S=F_{H(R)}$ has no right adjoint (@def:pairing-adjoints).
+Then $F_M$ does not preserve the initial object (@def:initial-terminal), so $F_M$ is neither a left adjoint nor an equivalence (@def:equivalence-of-objects).
+For $R$ a Dedekind domain and $M$ an $R$-lattice the same holds for $F_M$ on $\mathbf{Lat}_R$; in particular the hyperbolic stabilization $S=F_{H(R)}$ has no right adjoint.
 :::
 
 ::: {.proof}
@@ -93,7 +92,7 @@ For $R$ a Dedekind domain and $M$ an $R$-lattice the same holds for $F_M$ on $\m
 By @prop:form-initial-object the pair $(0,0)$ is initial in $\mathcal B_{R,W}$, and it is an $R$-lattice, so it is initial in the full subcategory (@def:subcategory) $\mathbf{Lat}_R$ as well: the unique morphism out of it is the same map.
 Now $0\perp M\cong M$, and $\Hom\bigl(M,(0,0)\bigr)$ is empty by @prop:form-initial-object, since $b_M\neq0$; an initial object admits a morphism to every object, so $M$ is not initial, and $F_M$ carries an initial object to a non-initial one.
 
-A left adjoint preserves colimits (@def:limit), and the initial object is the colimit of the empty diagram, so a left adjoint preserves initial objects; an equivalence does too, being part of an adjoint (@def:adjoint-morphism) equivalence.
+A left adjoint preserves colimits (@def:limit), and the initial object is the colimit of the empty diagram, so a left adjoint preserves initial objects; an equivalence does too, being part of an adjoint equivalence.
 Hence $F_M$ is neither.
 A functor admits a right adjoint exactly when it is a left adjoint, so $F_M$ has no right adjoint either.
 For $S=F_{H(R)}$ the hypothesis is $h_R\neq0$, which holds by @ex:hyperbolic-plane, so $S$ has no right adjoint.
@@ -167,7 +166,6 @@ An abelian category is additive by @def:abelian-category, so neither category is
 
 ## Hypotheses of the homological constructions {#sec-additive-hypotheses}
 
-The constructions of @sec-stable-duality each state a hypothesis on their base category.
 A chain complex is a family $C_n$ with $d_{n-1}d_n=0$, an equation naming the zero morphism; the category $\mathbf{Ch}(\mca)$ and its homology functors are built for $\mca$ additive (@def:preadditive).
 Normalization is an intersection of kernels and the Dold–Kan correspondence is stated for $\mca$ abelian (@thm:dold-kan).
 The bar resolution is the augmented simplicial object of the comonad of an adjunction, in a module category, and it computes the derived functors of an additive functor out of that category (@def:comonad-resolution).

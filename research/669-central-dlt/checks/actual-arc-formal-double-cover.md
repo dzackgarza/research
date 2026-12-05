@@ -1,124 +1,116 @@
-# The accepted arc's actual normalized formal double cover
+# An integral double cover for the algebraic cusp-245 family
 
-## Result and limit
+Let \(A=\operatorname{Spec}\mathbf C[[t]]\), \(K=\mathbf C((t))\),
+and let \(\widehat X_K\) be the resolved one-node Horikawa surface
+from [the algebraic construction](../../669-marked-cusp245-arc/work/corrected-cusp245-marking.md).
+Its full logarithm is \(mN_0\), with
+\(m=dk\prod_i r_i\) as recorded there. The separate contact-one
+analytic arc has logarithm \(N_0\); it supplies a \(K\)-surface
+only after a formal or algebraic realization has been established.
 
-This note concerns only the accepted cusp-245 family itself. It supersedes the
-separate split-square test as evidence: that test was an unrealized method and
-makes no assertion about this arc.
+The Horikawa structure contracts the exceptional curve \(E_K\)
+and gives
+\[
+ \widehat X_K\longrightarrow X_K^\sharp
+ \xrightarrow{\pi_K}Y_K,\qquad Y=\mathbf P^1\times\mathbf P^1.
+\]
+Let \(L=\mathcal O_Y(2,2)\), and write \(z^2=F\) for its double
+cover equation, with
+\[
+ F\in H^0(Y,L^{\otimes2})^\tau\otimes_{\mathbf C}K.
+\]
+The actual involutions act by \(z\mapsto-z\), over
+\(\operatorname{id}_Y\) and over \(\tau\), respectively
+(@prop:local-operators, @prop:one-node-family).
 
-Let $R=\mathbf C[[t]]$, $K=\mathbf C((t))$, and let
-$\widehat X_K\to\operatorname{Spec}K$ be the accepted resolved one-node K3
-fibre, with its actual commuting nonsymplectic involutions, degree-four class,
-and pointwise-cover-fixed exceptional curve $E_K$. Its Horikawa structure has
-an $A_1$-contraction $X_K^\sharp$ and a finite degree-two map
-$\pi_K:X_K^\sharp\to Y_K$, where $Y=\mathbf P^1\times\mathbf P^1$. Write
-$\iota_{\rm dP}$ for the deck involution, $\iota_{\rm Co}$ for the other actual
-involution, and $\tau$ for its action on $Y$.
+## Integral normalization
 
-**Theorem 1 (actual normalized integral cover).** There are
-$$
- f\in H^0(Y,\mathcal O_Y(4,4))^\tau\otimes_{\mathbf C}R,
- \qquad f(0)\ne0,
-$$
-a parity $\delta\in\{0,1\}$, and a finite flat projective $R$-scheme
-$$
+**Proposition.** There are
+\[
+ f\in H^0(Y,L^{\otimes2})^\tau\otimes_{\mathbf C}\mathbf C[[t]],
+ \qquad f(0)\ne0,\qquad \delta\in\{0,1\},
+\]
+such that
+\[
  \mathfrak C^\sharp
- =\underline{\operatorname{Spec}}_{Y_R}
-   (\mathcal O_{Y_R}\oplus\mathcal O_Y(-2,-2)w),
- \qquad w^2=t^\delta f,
-$$
-with the following properties.
+ =\underline{\operatorname{Spec}}_{Y_A}
+   (\mathcal O_{Y_A}\oplus L_A^{-1}),\qquad w^2=t^\delta f,
+\]
+is a projective flat \(A\)-scheme, finite flat of degree two over
+\(Y_A\), with both involutions regular and
+\(\omega_{\mathfrak C^\sharp/A}\simeq\mathcal O_{\mathfrak C^\sharp}\).
+Its generic contracted cover, and hence its minimal resolution
+with the labelled \(E_K,R_K,H\), is the supplied Horikawa cover
+over the same field \(K\).
 
-1. Over $K$, a rescaling $w=\lambda z$ in the cover coordinate identifies
-   $\mathfrak C^\sharp_K$ with the accepted $X_K^\sharp$, including its two
-   involutions. Thus the generic marked pair and exact $N_0$ are unchanged;
-   no substitution $t=s^r$ is made.
-2. The extensions $w\mapsto-w$ over $\operatorname{id}_Y$ and
-   $w\mapsto-w$ over $\tau$ are the two regular commuting involutions on
-   $\mathfrak C^\sharp$.
-3. $\omega_{\mathfrak C^\sharp/R}\simeq\mathcal O_{\mathfrak C^\sharp}$ by
-   the finite-double-cover formula.
-4. If $\delta=1$, the central scheme has local equation $w^2=0$ and is
-   nonreduced. If $\delta=0$, its equation is $w^2=f(0)$, but no smoothness,
-   reduced SNC, or Type-II conclusion about this particular central scheme is
-   inferred.
+**Proof.** In a fixed basis of \(H^0(Y,L^{\otimes2})^\tau\),
+let \(v\) be the least valuation of the coefficients of \(F\).
+Put
+\[
+ f=t^{-v}F,\qquad
+ \delta\equiv v\pmod2,\quad 0\le\delta\le1,\qquad
+ w=t^{(\delta-v)/2}z.
+\]
+One coefficient of \(f\) is a unit and
+\[
+ w^2=t^{\delta-v}F=t^\delta f.
+\]
+The scalar change lies in \(K^\times\); no extension of \(K\)
+occurs. The two involutions retain their formulas and preserve
+the integral equation because \(f\) is \(\tau\)-invariant.
+Their relations hold on this algebra.
 
-This is not the requested Kulikov/divisor model. It supplies an explicit
-actual degeneration of the accepted generic cover and isolates the precise
-modification problem at its central fibre.
+The covering algebra is locally free of rank two. Its relative
+dualizing sheaf is
+\[
+ \omega_{\mathfrak C^\sharp/A}
+ \simeq\pi^*(\omega_{Y_A/A}\otimes L_A)
+ \simeq\mathcal O_{\mathfrak C^\sharp}.
+\]
+Indeed, locally the cover is the Cartier hypersurface
+\(w^2-t^\delta f=0\) in the total space of \(L_A\);
+adjunction gives the displayed formula, including when the
+central fibre is nonreduced. Projectivity follows from finiteness
+over the projective scheme \(Y_A\). \(\square\)
 
-## Proof
+The central equations are
+\[
+ \mathfrak C^\sharp_0:
+ \begin{cases}
+  w^2=f(0),&\delta=0,\\
+  w^2=0,&\delta=1.
+ \end{cases}
+\]
+The second is nonreduced. In the first, \(f(0)\ne0\) means a
+nonzero section, not a smooth branch curve; its central
+singularities depend on that section.
 
-The formal Horikawa branch datum is a nonzero
-$$
- F\in V_K,\qquad
- V=H^0(Y,\mathcal O_Y(4,4))^\tau,
-$$
-and the accepted singular cover is $z^2=F$ in the square root
-$L=\mathcal O_Y(2,2)$ of $\mathcal O_Y(4,4)$. This is part of the actual
-one-node double-cover family, not a new family inferred from its period.
-Choose a fixed $\mathbf C$-basis of $V$. Let $v\in\mathbf Z$ be the least
-$t$-order of the finitely many coefficients of $F$, and put
-$$
- f=t^{-v}F\in V_R.
-$$
-At least one coefficient of $f$ is a unit, hence $f(0)\ne0$. Define
-$\delta\in\{0,1\}$ by $v\equiv\delta\pmod2$ and put
-$\lambda=t^{(\delta-v)/2}$. Then $\lambda\in K^\times$ and
-$$
- (\lambda z)^2=t^{\delta-v}F=t^\delta f.
-$$
-Consequently $w=\lambda z$ gives the displayed integral algebra and property
-(1). This operation is only a scalar change in the cover coordinate, not a
-base change or a different quadratic twist over $K$.
+## Equivariant Kulikov modification
 
-The two original involutions send $z$ to $-z$ and act respectively by
-$\operatorname{id}_Y$ and $\tau$. Since $\lambda$ is a scalar in $K$, the same
-formulas hold for $w$ on the generic cover. They preserve $t^\delta f$ because
-$f$ is $\tau$-invariant, and extend regularly to the displayed integral
-algebra. Their composition and inverse relations persist on the generic and
-integral models, proving (2).
+**Problem (ARC-SEMISTABLE).** For the actual data \((f,\delta)\),
+construct a proper birational model \(\mathfrak X\to A\) with
+generic fibre the supplied resolved \(\widehat X_K\), regular
+total space, reduced SNC central fibre, and trivial relative
+canonical bundle. Extend both actual involutions regularly to
+this model. Construct an invariant effective relatively big
+and nef divisor in a positive multiple of \(B_\kappa=R+\kappa E\),
+whose central restriction contains no component, double curve,
+or triple point, and retain the closure of \(E_K\).
 
-For a finite flat double cover with square root $L$, relative duality and
-adjunction give
-$$
- \omega_{\mathfrak C^\sharp/R}
- \simeq\pi^*(\omega_{Y_R/R}\otimes L).
-$$
-Here $\omega_{Y_R/R}=\mathcal O_{Y_R}(-2,-2)$ and
-$L=\mathcal O_{Y_R}(2,2)$, so the pullback is trivial. This is the same formula
-used fibrewise in the accepted direct projective construction; no SNC claim is
-being made. Assertion (4) is immediate from substituting $t=0$. $\square$
+For the prescribed pair, require the literal closures
+\(\mathcal R+\kappa\mathcal E\) to give the divisor model.
+If an auxiliary section is used, compare its stable contraction
+and labels with those of
+\((X_K,\epsilon(R_K+\kappa E_K))\), as specified in
+[invariant-adapted-sections.md](invariant-adapted-sections.md).
+The fixed-divisor argument in
+[typeii-central-constraint.md](typeii-central-constraint.md)
+proves stratum avoidance once a common regular model exists;
+relative nefness and that model's existence remain required.
 
-## The exact missing lemma for this actual representative
-
-Let $(f,\delta)$ be the data produced by Theorem 1. What the double-cover
-method still requires is the following single statement.
-
-> **(ARC-SEMISTABLE)** For this actual $R$-model $\mathfrak C^\sharp$, there is
-> a proper birational model $\mathfrak X\to R$, isomorphic over $K$ to the
-> accepted resolved family, such that $\mathfrak X$ is regular, its central
-> fibre is reduced SNC, its relative canonical is trivial, both actual
-> involutions are regular, and there is an invariant relatively big/nef
-> effective positive multiple/section change of $B_\kappa$ whose central
-> divisor contains no component, double curve or triple point, retaining the
-> effective closure of $E_K$.
-
-Such a model would automatically have exact $N_0$ by property (1), and would
-be Type II by the accepted monodromy certificate. Theorem 1 supplies no part
-of ARC-SEMISTABLE beyond the generic identification and a $K$-trivial starting
-cover. In particular:
-
-* The theorem does not determine $(f(0),\delta)$ from the period selection.
-* When $\delta=1$, the natural central cover itself already fails reducedness.
-* When $\delta=0$, no general argument supplied here makes its central cover
-  regular or reduced SNC, resolves the horizontal one-node section
-  simultaneously, or extends the two actions to a chosen crepant resolution.
-* It does not produce an adapted section or transport $E_K$ through such a
-  resolution.
-
-Accordingly, the explicit double-cover direction ends with this actual
-arc-specific missing lemma, not with a model and not with a purported
-nonexistence theorem. Any further construction must work with this normalized
-$f$ (or prove a different integral representative is isomorphic over the same
-$K$) and verify ARC-SEMISTABLE directly.
+A model over this unchanged trait retains \(mN_0\).
+For the analytic contact-one arc, the corresponding problem also
+includes its formal or algebraic realization over the original
+trait, with logarithm \(N_0\). The normalization proposition
+does not eliminate any ramification index already used to
+construct the algebraic family.

@@ -3,7 +3,7 @@
 The scheme $X$, its complexification $X_{\mathbb C}$ and the sheaves $\mathcal O_{X_{\mathbb C}}$, $\mathcal O^h_{X_{\mathbb C}}$ are as in @conv:calculus-complex-setting.
 
 ::: {.definition #def:calculus-holomorphic-module title="Holomorphic modules and sections" defines="holomorphic structure on a complex $\mathcal O_X$-module; holomorphic $\mathcal O_X$-module; holomorphic section; $E^h$; $\bar\partial_E$"}
-For a complex vector bundle on a complex manifold, a holomorphic structure is determined by such an operator [@Huy05, Theorem 2.6.26]. Let $(X,J_X)$ be an almost complex scheme and let $(E,J_E)$ be a complex $\mathcal O_X$-module (@def:calculus-module-complex-structure). A *holomorphic structure on $E$* is a $\mathbb C$-linear morphism of sheaves between $\mathcal O_{X_{\mathbb C}}$-modules
+Let $(X,J_X)$ be an almost complex scheme and let $(E,J_E)$ be a complex $\mathcal O_X$-module (@def:calculus-module-complex-structure). A *holomorphic structure on $E$* is a $\mathbb C$-linear morphism of sheaves between $\mathcal O_{X_{\mathbb C}}$-modules
 $$
 \bar\partial_E\colon E_J\to\Omega^{0,1}_{X_{\mathbb C}}(E_J):=\Omega^{0,1}_{X_{\mathbb C}}\otimes_{\mathcal O_{X_{\mathbb C}}}E_J
 $$
@@ -13,7 +13,7 @@ $$
 $$
 and $\bar\partial_E^2=0$. Here $\bar\partial_E$ is extended to $\Omega^{0,1}_{X_{\mathbb C}}(E_J)\to\Omega^{0,2}_{X_{\mathbb C}}(E_J)$ by $\alpha\otimes s\mapsto\bar\partial(\alpha)\otimes s-\alpha\wedge\bar\partial_E(s)$, as in @def:calculus-exterior-connection, with $\bar\partial$ as in @rmk:calculus-types. We refer to $(E,J_E,\bar\partial_E)$ as a *holomorphic $\mathcal O_X$-module*.
 
-A smooth section $s\in E$ is said to be a *holomorphic section* if $\bar\partial_E(s)=0$. We write $E^h:=\ker(\bar\partial_E)$ for the *sheaf of holomorphic sections of $E$*, noting that this is an $\mathcal O^h_{X_{\mathbb C}}$-module.
+A smooth section $s\in E$ is said to be a *holomorphic section* if $\bar\partial_E(s)=0$. We write $E^h:=\ker(\bar\partial_E)$ for the *sheaf of holomorphic sections of $E$*, which is an $\mathcal O^h_{X_{\mathbb C}}$-module. For a complex vector bundle on a complex manifold, such an operator determines a holomorphic structure [@Huy05, Theorem 2.6.26].
 :::
 
 ::: {.proposition #prop:calculus-holomorphic-module-integrable title="A holomorphic structure and the integrability of $J_X$"}
@@ -59,15 +59,21 @@ We write this as a tuple $(E,J_E,\partial_E,\bar\partial_E)$.
 ::: {.remark #rmk:calculus-holomorphic-and-smooth-connections title="Holomorphic connections and $C^\infty_X$ connections"}
 Given a holomorphic $\mathcal O_X$-module with connection $(E,J_E,\bar\partial_E,\partial_E)$ (@def:calculus-holomorphic-connection), one can construct a $C^\infty_X$ connection (@def:calculus-connection) on $E$ by setting $\nabla:=\partial_E\oplus\bar\partial_E$. Here $\partial_E$ is extended to $\mathcal O_{X_{\mathbb C}}\otimes_{\mathcal O^h_{X_{\mathbb C}}}E^h$ by $\partial_E(f\otimes s):=\partial(f)\otimes s+f.\partial_E(s)$, and $\nabla$ is defined on $E_J$ when the multiplication $\mathcal O_{X_{\mathbb C}}\otimes_{\mathcal O^h_{X_{\mathbb C}}}E^h\to E_J$ is an isomorphism (@def:isomorphism-of-objects). For a complex vector bundle on a complex manifold it is one [@Huy05, Theorem 2.6.26].
 
+Suppose $X$ is as in @conv:calculus-complex-setting, $J_X$ is integrable, and $E_J$ is finite locally free. The subcase of [@Huy05, Definition 4.2.17] is characterized by
+$$
+\partial_E(E^h)\subseteq\ker\bigl(\bar\partial\colon\Omega^{1,0}_{X_{\mathbb C}}\to\Omega^{1,1}_{X_{\mathbb C}}\bigr)\otimes_{\mathcal O^h_{X_{\mathbb C}}}E^h.
+$$
+For a local holomorphic frame $e_a$, write $\partial_E(e_a)=\sum_b A_{ba}\otimes e_b$. The containment holds if and only if every smooth $(1,0)$-form $A_{ba}$ is holomorphic, equivalently $\bar\partial A_{ba}=0$ (@rmk:calculus-types). The Leibniz rule then makes $\partial_E$ a connection with values in the sheaf of holomorphic $1$-forms tensored with $E^h$.
+
 Conversely, let $(X,J_X)$ be a complex scheme (@def:calculus-integrable), and let $\nabla$ be a flat (@def:calculus-flat) $C^\infty_X$ connection on an $\mathcal O_X$-module $E$ which admits a complex structure $J^E$ with $\nabla\circ J^E=(1\otimes J^E)\circ\nabla$. Setting $\bar\partial_E:=\nabla^{0,1}$ defines a holomorphic structure on $E$, and $\partial_E:=\nabla^{1,0}$ defines a holomorphic connection on $E$. The condition on $J^E$ gives the Leibniz rule of $\nabla^{0,1}$ for $f\in\mathcal O_{X_{\mathbb C}}$; since $d=\partial+\bar\partial$ (@prop:calculus-integrable-criteria), the component of $R_\nabla$ in $\Omega^{0,2}_{X_{\mathbb C}}(E_J)$ is $(\nabla^{0,1})^2$, which is zero.
+
+In the smooth setting, let $s\in E^h$ and write $\nabla^{1,0}s=\sum_j dz_j\otimes s_j$ in local holomorphic coordinates. The $(1,1)$-component of $R_\nabla(s)=0$ and the graded Leibniz rule (@def:calculus-exterior-connection) give $0=\bar\partial_E(\nabla^{1,0}s)=-\sum_j dz_j\wedge\bar\partial_E(s_j)$, hence $\bar\partial_E(s_j)=0$ for each $j$. Thus $\partial_E(s)=\sum_j dz_j\otimes s_j$ takes values in the displayed tensor product with the sheaf of holomorphic $1$-forms. This argument uses local freeness of the cotangent sheaf and applies to arbitrary $E$.
 :::
 
 ::: {.question #qst:calculus-holomorphic-module-generation title="Which holomorphic $\mathcal O_X$-modules are generated by their holomorphic sections?"}
-The question is owned by [research#884](https://github.com/dzackgarza/research/issues/884).
-
 Let $(E,J_E,\bar\partial_E)$ be a holomorphic $\mathcal O_X$-module (@def:calculus-holomorphic-module) over a complex scheme. For which $E$ is the multiplication
 $$
 \mathcal O_{X_{\mathbb C}}\otimes_{\mathcal O^h_{X_{\mathbb C}}}E^h\to E_J
 $$
-an isomorphism? It is one for a finite locally free $E_J$ on a complex manifold [@Huy05, Theorem 2.6.26]. The construction $\nabla:=\partial_E\oplus\bar\partial_E$ of @rmk:calculus-holomorphic-and-smooth-connections uses it. For a quasicoherent $E_J$ that is not finite locally free, no statement is recorded here.
+an isomorphism? It is one for a finite locally free $E_J$ on a complex manifold [@Huy05, Theorem 2.6.26]. The construction $\nabla:=\partial_E\oplus\bar\partial_E$ of @rmk:calculus-holomorphic-and-smooth-connections uses it. What is the criterion for a quasicoherent $E_J$ that is not finite locally free? [research#884](https://github.com/dzackgarza/research/issues/884).
 :::

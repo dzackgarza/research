@@ -1,11 +1,11 @@
 # Metrics on $\mathcal O_X$-modules and Riemannian schemes {#sec-calculus-metrics}
 
-The scheme $X$, its tangent sheaf $\mathcal T_{X/k}$ and its differentials are as in @conv:calculus-setting. The pairings and their positivity are as in [@HK24].
+The scheme $X$, its tangent sheaf $\mathcal T_{X/k}$ and its differentials are as in @conv:calculus-setting.
 
 ## Pairings and positivity {#sec-calculus-pairings}
 
 ::: {.definition #def:calculus-real-positivity title="Symmetric, positive and nondegenerate pairings" defines="positive semidefinite; positive definite at $p$; nondegenerate at $p$"}
-[@HK24, Definitions 3.1, 7.1 and 7.3]. Let $X/\operatorname{Spec}\mathbb R$ be a scheme and let $E_1,E_2$ be $\mathcal O_X$-modules. A pairing $g\colon E_1\otimes_{\mathcal O_X}E_2\to\mathcal O_X$ naturally induces two morphisms
+Let $X/\operatorname{Spec}\mathbb R$ be a scheme and let $E_1,E_2$ be $\mathcal O_X$-modules. A pairing $g\colon E_1\otimes_{\mathcal O_X}E_2\to\mathcal O_X$ induces two morphisms [@HK24, Definitions 3.1, 7.1 and 7.3]
 $$
 g_1\colon E_1\to\operatorname{Hom}_{\mathcal O_X}(E_2,\mathcal O_X),\qquad g_2\colon E_2\to\operatorname{Hom}_{\mathcal O_X}(E_1,\mathcal O_X),
 $$

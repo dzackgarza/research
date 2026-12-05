@@ -6,7 +6,7 @@ The explicit component family in `research/669-fixed-root-central-model/checks/c
 
 Thus the exact false clause for this proposed candidate is the **genuine smoothing/comparison with the direct one-node Coble family and its relative fixed curve**, required by `prob:cusp2-equivariant-contraction` and requirement (1) of the present task. This is not a universal nonexistence assertion and not a counterexample to `qst:coble-global-dlt-realization`. The central $A_1$, quotient discrepancy, $\frac14(1,1)$, Ferrand-pushout and conductor computations remain valid only on the abstract countermodel.
 
-I take the accepted marking, actual regular generic actions, relative pointwise-fixed root, and section-ring model as fixed inputs. I do not re-review them.
+The comparison input is the actual algebraic punctured family in `../../669-marked-cusp245-arc/work/corrected-cusp245-marking.md`, with its reference-fibre full marking, two regular generic involutions and relative pointwise-fixed root. The counterexample uses these generic facts; it does not assume an unramified stable completion or regularity on an arbitrary $A$-section model.
 
 ## 1. Complete fixed-locus check on the component family
 
@@ -74,9 +74,25 @@ for every $t$. Every $X_t$ is reducible, whereas the accepted punctured fibres a
 
 The central exceptional curve does not change the conclusion. At $t=0$, $c_0=q(x-1)^2$, and the unique node at $p=(1,0,0)$ has quadratic part $2w^2+6(x-1)^2$. The derivative of $\sigma$ on $(x-1,w,z)$ is $-\mathrm{id}$. On the ambient blowup, its projectivized tangent action is trivial, so the exceptional $(-2)$-curve $E_0$ is pointwise fixed. This proves that $E_0$ is an **acquired central fixed curve**, not the specialization of a relative fixed divisor in the displayed family. Consequently the valid abstract identities $\psi^*C_0=2E_0$ and $C_0^2=-4$, and the later quarter contraction, cannot supply the missing comparison.
 
-## 3. The monodromy shape is compatible, but proves no smoothing
+## 3. The monodromy index must also be compared
 
-This section records a necessary check and prevents an overstatement of the counterexample. On the accepted unramified family, the fixed logarithm is nonzero, rank two and square-zero, with primitive Type II invariant $\lambda$. AE23, Theorem 3.13 therefore forces any Kulikov model to have one double curve and two rational ends; after $t=s^r$, the invariant is $r\lambda$ and the corresponding counts are $r$ double curves and $r+1$ components. The abstract $V\cup_E W$ has precisely the unramified shape, with $E$ elliptic. Monodromy therefore does not rule it out.
+The actual algebraic family's full logarithm is \(mN\), where the
+central subgroup index, curve contact and all later local
+ramification indices are recorded in the owning construction.
+The analytic chart certificate separately realizes the primitive
+translation \(N\); it does not show that the algebraic completion
+has \(m=1\).
+
+[@AE23, arXiv:2101.12186v3, Theorem 3.13] relates the divisibility of the Type II
+invariant to the number of double curves in a Kulikov model.
+For the primitive full pair defining \(N\), logarithm \(mN\)
+therefore gives \(m\) double curves and \(m+1\) components.
+The two-end shape \(V\cup_E W\) has the primitive count.
+A proposed comparison as Kulikov models must match this integer.
+A stable contraction can change component counts, so this count
+does not alone decide a comparison of stable models. The generic
+fixed-locus and reducibility obstructions in Sections 1--2
+remain valid for every \(m\).
 
 Its Euler characteristic is compatible as well. On $\mathbf F_4$,
 $$
@@ -94,7 +110,7 @@ A one-$A_1$ smoothing has $e(S_t)=e(S_0)+1$, and minimal resolution replaces the
 $$
 e(V\cup_E W)=20+4=24.
 $$
-The same number results from the nearby-fibre calculation on the smooth central stratum, since the double curve is elliptic. So neither topology nor monodromy supplies a substitute for the failed fixed-locus/smoothing comparison.
+The same number results from the nearby-fibre calculation on the smooth central stratum, since the double curve is elliptic. This Euler equality does not determine the monodromy index or supply the failed fixed-locus/smoothing comparison.
 
 ## 4. Exact acceptance diagnosis
 

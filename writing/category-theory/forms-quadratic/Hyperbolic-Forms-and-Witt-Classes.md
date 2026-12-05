@@ -21,8 +21,8 @@ is an object of $\mathcal B_{R,R}$.
 
 ::: {.proposition #prop:hyperbolic-adjoint title="The adjoint map of a hyperbolic form"}
 
-Let $\operatorname{can}_M\colon M\to M^{**}$ be the evaluation (@def:dualizable-object) map, $\operatorname{can}_M(x)(\psi)=\psi(x)$.
-Under the canonical isomorphism $(M\oplus M^{*})^{*}\cong M^{*}\oplus M^{**}$, the adjoint (@def:adjoint-morphism) map of @def:polarization is
+Let $\operatorname{can}_M\colon M\to M^{**}$ be the biduality map of @def:closed-monoidal, $\operatorname{can}_M(x)(\psi)=\psi(x)$.
+Under the canonical isomorphism $(M\oplus M^{*})^{*}\cong M^{*}\oplus M^{**}$, the adjoint map of @def:polarization is
 $$
 h_M^{\sharp}\colon M\oplus M^{*}\too M^{*}\oplus M^{**},
 \qquad
@@ -37,14 +37,14 @@ A functional on a biproduct (@def:preadditive) restricts to its two summands, gi
 Apply it to $\lambda=h_M^{\sharp}(x,\varphi)$, whose value on $(y,\psi)$ is $\psi(x)+\varphi(y)$: the restriction to $M\oplus0$ is $y\mapsto\varphi(y)$, which is $\varphi$, and the restriction to $0\oplus M^{*}$ is $\psi\mapsto\psi(x)$, which is $\operatorname{can}_M(x)$.
 So $h_M^{\sharp}$ is the morphism displayed, and its two components are $\varphi$ and $\operatorname{can}_M(x)$.
 
-Under this identification $h_M^{\sharp}=\id_{M^{*}}\oplus\operatorname{can}_M$.
-Its kernel is $0\oplus\ker\operatorname{can}_M$, so it is injective exactly when $\operatorname{can}_M$ is; and a morphism of $R$-modules is an isomorphism exactly when it is injective and surjective, so $h_M^{\sharp}$ is an isomorphism exactly when $\operatorname{can}_M$ is, the other component being $\id_{M^{*}}$.
+After interchanging the source summands, $h_M^{\sharp}$ is $\id_{M^{*}}\oplus\operatorname{can}_M$.
+In the original order its kernel is $\ker\operatorname{can}_M\oplus0\subseteq M\oplus M^*$, so it is injective exactly when $\operatorname{can}_M$ is. The displayed direct-sum map is an isomorphism exactly when $\operatorname{can}_M$ is, since its other component is $\id_{M^{*}}$.
 By @def:polarization, nondegeneracy of $h_M$ is vanishing of $\ker h_M^{\sharp}$ and perfection is vanishing of $\ker h_M^{\sharp}$ and $\operatorname{coker}h_M^{\sharp}$, so the two equivalences (@def:equivalence-of-objects) asserted follow.
 :::
 
 ::: {.lemma #lem:double-dual-fg-projective title="The double dual of a finitely generated projective module"}
 
-For a finitely generated projective (@def:finitely-generated-projective-module) $R$-module $M$, the evaluation (@def:dualizable-object) map $\operatorname{can}_M\colon M\to M^{**}$ is an isomorphism (@def:isomorphism-of-objects).
+For a finitely generated projective (@def:finitely-generated-projective-module) $R$-module $M$, the biduality map $\operatorname{can}_M\colon M\to M^{**}$ is an isomorphism (@def:isomorphism-of-objects).
 :::
 
 ::: {.proof}
@@ -60,7 +60,7 @@ Hence $\operatorname{can}_M$ is an isomorphism.
 ::: {.proposition #prop:hyperbolic-lattice title="Hyperbolic lattices"}
 
 Let $R$ be a Dedekind domain and let $M$ be a finitely generated projective (@def:finitely-generated-projective-module) $R$-module.
-Then $H(M)$ is a unimodular $R$-lattice in the sense of @def:lattice and @def:unimodular, and its discriminant module (@def:discriminant) is $A_{H(M)}=0$.
+Then $H(M)$ is a unimodular $R$-lattice in the sense of @def:lattice and @def:unimodular, and $A_{H(M)}^\sharp=0$ (@def:metric-dual). For $R=\bZ$, its bilinear discriminant form (@def:discriminant) is $A_{H(M)}=0$.
 :::
 
 ::: {.proof}
@@ -68,10 +68,10 @@ Then $H(M)$ is a unimodular $R$-lattice in the sense of @def:lattice and @def:un
 The dual $M^{*}=\Hom_R(M,R)$ of a finitely generated projective module is finitely generated projective: a decomposition $M\oplus M'\cong R^{n}$ gives $M^{*}\oplus M'^{*}\cong(R^{n})^{*}\cong R^{n}$, because $\Hom_R(-,R)$ carries finite biproducts (@def:preadditive) to finite biproducts.
 So $M\oplus M^{*}$ is finitely generated projective and $H(M)$ is an $R$-lattice in the sense of @def:lattice.
 
-By @lem:double-dual-fg-projective the evaluation (@def:dualizable-object) map $\operatorname{can}_M$ is an isomorphism, so by @prop:hyperbolic-adjoint the adjoint (@def:adjoint-morphism) $h_M^{\sharp}$ is an isomorphism.
+By @lem:double-dual-fg-projective the biduality map $\operatorname{can}_M$ is an isomorphism, so by @prop:hyperbolic-adjoint the adjoint (@def:polarization) $h_M^{\sharp}$ is an isomorphism.
 Vanishing of the radical and the coradical is then nondegeneracy and perfection by @def:polarization, so $h_M$ is perfect.
 
-The discriminant module $A_{H(M)}$ is the cokernel of $h_M^{\sharp}$ by @def:two-witnesses, and the cokernel of an isomorphism is zero; so $A_{H(M)}=0$, which is unimodularity by @def:unimodular.
+By @thm:double-complex, $A_{H(M)}^\sharp\cong\operatorname{coker}h_M^\sharp=0$, which is unimodularity by @def:unimodular. For $R=\bZ$, the bilinear denominator is $1$, so the discriminant object of @def:discriminant is $(0,0,0)$.
 :::
 
 ::: {.example #ex:hyperbolic-plane title="The hyperbolic plane"}
@@ -151,11 +151,11 @@ Then $X\perp Y$ is metabolic, with lagrangian $N_X\perp N_Y$, and $X\otimes Z$, 
 Orthogonal complementation in an orthogonal sum is componentwise, so $(N_X\oplus N_Y)^\perp=N_X\oplus N_Y$. It is a direct summand.
 
 For tensor product, restriction after the perfect adjoint gives a split exact sequence
-$
+$$
 0\longrightarrow N_X\longrightarrow X
 \xrightarrow{x\mapsto b_X(x,-)|_{N_X}}N_X^*
 \longrightarrow0.
-$
+$$
 Restriction is onto because $N_X$ is a direct summand, and its kernel is $N_X^\perp=N_X$. Tensor with the projective module $Z$ and use the perfect pairing $Z\simeq Z^*$ to identify the resulting map with
 $
 X\otimes Z\longrightarrow(N_X\otimes Z)^*.
@@ -175,7 +175,7 @@ is a lagrangian (@def:lagrangian).
 
 ::: {.proof}
 
-This gives additive inverses in $W_{\mathrm{bil}}(R)$, and in $W(R)$ on the symmetric domain [@MH73, Lem. I.6.2]: the diagonal (@def:polarization-functors) $N=\theset{(x,x)}$ is a direct summand split (@def:split-form) by $(x,y)\mapsto x$, it is isotropic (@def:orthogonal-complement) because the two summands carry opposite forms, and an element of its orthogonal complement satisfies $b_X(x,z)=b_X(y,z)$ for all $z$, so $x=y$ by perfection.
+This gives additive inverses in $W_{\mathrm{bil}}(R)$, and in $W(R)$ on the symmetric domain [@MH73, Lem. I.6.2]: the diagonal (@def:diagonal-morphism) $N=\theset{(x,x)}$ is a direct summand with retraction $(x,y)\mapsto x$, it is isotropic (@def:orthogonal-complement) because the two summands carry opposite forms, and an element of its orthogonal complement satisfies $b_X(x,z)=b_X(y,z)$ for all $z$, so $x=y$ by perfection.
 :::
 
 ## Hyperbolic stabilization {#sec-hyperbolic-stabilization}
@@ -210,65 +210,65 @@ If both are nondegenerate then $L\perp L'$ is nondegenerate, and if both are uni
 
 ::: {.proof}
 
-Under $(L\oplus L')^{*}\cong L^{*}\oplus L'^{*}$ the adjoint (@def:adjoint-morphism) of the orthogonal sum is $b_{L\perp L'}^{\sharp}=b_L^{\sharp}\oplus b_{L'}^{\sharp}$, by @def:orthogonal-sum: the mixed terms vanish, so the components of $b_{L\perp L'}^{\sharp}(x,x')$ are $b_L^{\sharp}(x)$ and $b_{L'}^{\sharp}(x')$.
-A biproduct (@def:preadditive) morphism has zero kernel exactly when both components do, and is an isomorphism exactly when both components are, so the two assertions follow from @def:polarization and @def:two-witnesses.
+Under $(L\oplus L')^{*}\cong L^{*}\oplus L'^{*}$ the adjoint (@def:polarization) of the orthogonal sum is $b_{L\perp L'}^{\sharp}=b_L^{\sharp}\oplus b_{L'}^{\sharp}$, by @def:orthogonal-sum: the mixed terms vanish, so the components of $b_{L\perp L'}^{\sharp}(x,x')$ are $b_L^{\sharp}(x)$ and $b_{L'}^{\sharp}(x')$.
+A biproduct (@def:preadditive) morphism has zero kernel exactly when both components do, and is an isomorphism exactly when both components are, so the two assertions follow from @def:polarization and @def:unimodular.
 The underlying module of an orthogonal sum of lattices is finitely generated projective, being a biproduct of such.
 :::
 
 ::: {.proposition #prop:stabilization-discriminant title="Stabilization preserves the discriminant"}
 
 Let $R$ be a Dedekind domain with fraction field $K$, and let $L$ be an $R$-lattice.
-Then
-$$
-A_{S(L)}\;\cong\;A_L ,
-$$
-the canonical isomorphism $(L\oplus H(R))^{*}\cong L^{*}\oplus H(R)^{*}$ identifying
+The canonical isomorphism $(L\oplus H(R))^{*}\cong L^{*}\oplus H(R)^{*}$ identifies
 $$
 b_{S(L)}^{\sharp}=b_L^{\sharp}\oplus h_R^{\sharp}.
 $$
-For $R=\bZ$ and $L$ symmetric it is an isomorphism in $\mathbf{DiscBil}_{\bZ}$ (@def:discbil); if $L$ is also even, it is an isomorphism in $\mathbf{DiscQuad}_{\bZ}$ (@def:discquad). The underlying cokernel-module statement above does not require symmetry.
+It induces an isomorphism of $R$-modules
+$$
+\operatorname{coker}b_{S(L)}^\sharp\cong\operatorname{coker}b_L^\sharp.
+$$
+If $L$ is nondegenerate, this is $A_{S(L)}^\sharp\cong A_L^\sharp$ under @thm:double-complex.
+For $R=\bZ$ and $L$ symmetric and nondegenerate, it is an isomorphism $A_{S(L)}\cong A_L$ in $\mathbf{DiscBil}_{\bZ}^{\simeq}$ (@def:discbil). If $L$ is also even, it gives $A_{S(L),q}\cong A_{L,q}$ in $\mathbf{DiscQuad}_{\bZ}^{\simeq}$ (@def:discquad).
 :::
 
 ::: {.proof}
 
-The adjoint (@def:adjoint-morphism) of an orthogonal sum is the orthogonal sum of the adjoints, as in @prop:orthogonal-sum-unimodular, and the canonical isomorphism of duals identifies $b_{S(L)}^{\sharp}$ with $b_L^{\sharp}\oplus h_R^{\sharp}$.
-By @prop:hyperbolic-lattice, $h_R^{\sharp}$ is an isomorphism, so the cokernel of the sum is $\operatorname{coker}b_L^{\sharp}$, the cokernels being taken componentwise in @def:two-witnesses: $\operatorname{coker}(f\oplus g)\cong\operatorname{coker}f\oplus\operatorname{coker}g$, and $\operatorname{coker}h_R^{\sharp}=0$.
-This gives $A_{S(L)}\cong A_L$.
+The adjoint (@def:polarization) of an orthogonal sum is the orthogonal sum of the adjoints, as in @prop:orthogonal-sum-unimodular, and the canonical isomorphism of duals identifies $b_{S(L)}^{\sharp}$ with $b_L^{\sharp}\oplus h_R^{\sharp}$.
+By @prop:hyperbolic-lattice, $h_R^{\sharp}$ is an isomorphism. Cokernels in $R\text{-}\mathbf{Mod}$ satisfy $\operatorname{coker}(f\oplus g)\cong\operatorname{coker}f\oplus\operatorname{coker}g$, so the asserted module isomorphism follows from $\operatorname{coker}h_R^{\sharp}=0$. For nondegenerate $L$, @thm:double-complex identifies these cokernels with $A_{S(L)}^\sharp$ and $A_L^\sharp$.
 
-For the discriminant pairings assume $L$ symmetric. Then $H(R)$ is unimodular by @prop:hyperbolic-lattice, so $H(R)^{\#}=H(R)$ inside $H(R)\tensor_RK$ by @def:metric-dual, and
+For the discriminant forms assume $R=\bZ$ and $L$ symmetric and nondegenerate. Then $H(R)$ is unimodular by @prop:hyperbolic-lattice, so $H(R)^{\#}=H(R)$ inside $H(R)\tensor_RK$ by @def:metric-dual, and
 $$
 S(L)^{\#}=L^{\#}\oplus H(R),
 \qquad
 S(L)^{\#}/S(L)=L^{\#}/L .
 $$
-The $K/R$-valued form of @def:discriminant on an orthogonal sum restricts to the orthogonal sum of the forms on the summands, because the mixed terms vanish, and it vanishes identically on the second summand, whose dual equals the summand itself.
-So the identification is an isometry of discriminant forms, in $\mathbf{DiscBil}_{\bZ}$ when $R=\bZ$; when $L$ is even, $H(\bZ)$ is even by @ex:hyperbolic-plane, so $S(L)$ is even and $q_L$ is defined by the same formula, giving an isometry in $\mathbf{DiscQuad}_{\bZ}$ of @def:discquad.
+After its value-module inclusion into $K/R$, the discriminant pairing of @def:discriminant on an orthogonal sum restricts to the orthogonal sum of the pairings on the summands, because the mixed terms vanish, and it vanishes identically on the second summand, whose dual equals the summand itself.
+The bilinear denominator is unchanged, so this is an isometry $A_{S(L)}\cong A_L$ in $\mathbf{DiscBil}_{\bZ}^{\simeq}$. When $L$ is even, $H(\bZ)$ is even by @ex:hyperbolic-plane; its diagonal values are in $2\bZ$, so the quadratic level and the quadratic form on the quotient are unchanged. This gives $A_{S(L),q}\cong A_{L,q}$ in $\mathbf{DiscQuad}_{\bZ}^{\simeq}$.
 :::
 
 ::: {.theorem #thm:stabilization-not-unimodular title="The discriminant along the stabilization tower"}
 
-Let $R$ be a Dedekind domain and let $L$ be an $R$-lattice with $A_L\neq0$.
-Then $A_{S^{n}(L)}\cong A_L$ for every $n\geq0$.
+Let $R$ be a Dedekind domain and let $L$ be an $R$-lattice with $\operatorname{coker}b_L^\sharp\neq0$.
+Then $\operatorname{coker}b_{S^{n}(L)}^\sharp\cong\operatorname{coker}b_L^\sharp$ for every $n\geq0$.
 Consequently $S^{n}(L)$ is not unimodular, and $S^{n}(L)$ is not isometric to $H(P)$ for any finitely generated projective (@def:finitely-generated-projective-module) $R$-module $P$ and any $n\geq0$.
 :::
 
 ::: {.proof}
 
-Iterating @prop:stabilization-discriminant gives $A_{S^{n}(L)}\cong A_{S^{n-1}(L)}\cong\cdots\cong A_L$, and the hypothesis $A_L\neq0$ makes every term nonzero.
-A unimodular lattice has vanishing discriminant module, by @def:unimodular and @def:two-witnesses, so $S^{n}(L)$ is not unimodular.
-The discriminant module is carried along by isometries, since an isometry is an isomorphism of the defining exact sequences of @def:two-witnesses and hence induces an isomorphism of cokernels.
-So if $S^{n}(L)$ were isometric to $H(P)$ for a finitely generated projective $P$, then $A_{S^{n}(L)}\cong A_{H(P)}=0$ by @prop:hyperbolic-lattice, contradicting $A_L\neq0$.
+Iterating @prop:stabilization-discriminant identifies every $\operatorname{coker}b_{S^{n}(L)}^\sharp$ with the nonzero module $\operatorname{coker}b_L^\sharp$.
+A unimodular lattice has invertible adjoint by @def:unimodular and @thm:double-complex, so $S^{n}(L)$ is not unimodular.
+An isometry $f\colon L\to L'$ satisfies $b_L^\sharp=f^*b_{L'}^\sharp f$, where $f^*\colon (L')^*\to L^*$ is precomposition with $f$. Both $f$ and $f^*$ are isomorphisms, so they induce an isomorphism of the adjoint cokernels.
+If $S^{n}(L)$ were isometric to $H(P)$ for a finitely generated projective $P$, its adjoint cokernel would therefore vanish by @prop:hyperbolic-lattice, a contradiction.
 :::
 
 ::: {.example #ex:stabilizing-rank-one title="Stabilizing a rank-one lattice"}
 
 Let $R=\bZ$ and let $L=\bZ e$ with $b(e,e)=2$.
-Then $b^{\sharp}\colon\bZ\to\bZ^{*}\cong\bZ$ is multiplication by $2$, so $A_L\cong\bZ/2\bZ$, generated by the class of $e/2\in L^{\#}$, with
+Then $b^{\sharp}\colon\bZ\to\bZ^{*}\cong\bZ$ is multiplication by $2$, so $A_L^\sharp\cong\bZ/2\bZ$, generated by the class of $e/2\in L^{\#}$, with
 $$
 \bar b_L\bigl(\overline{e/2},\overline{e/2}\bigr)=\tfrac12+\bZ .
 $$
 The lattice $L$ is even, and $q_L(\overline{e/2})=\tfrac12+2\bZ$.
-By @thm:stabilization-not-unimodular, $A_{S^{n}(L)}\cong\bZ/2\bZ$ for every $n\geq0$.
+By @prop:stabilization-discriminant, $A_{S^{n}(L)}^\sharp\cong\bZ/2\bZ$ for every $n\geq0$.
 :::
 
 ## Symmetric Witt classes {#sec-witt-classes}
@@ -292,7 +292,6 @@ $$
 X\perp Y\;\cong\;X'\perp Y'
 $$
 [@MH73, Def. I.7.1].
-That $\sim$ is an equivalence relation (@def:equivalence-relation), and that it is compatible with orthogonal sum (@def:orthogonal-sum) and with tensor product, is proved below.
 :::
 
 ::: {.lemma #lem:witt-equivalence title="Witt equivalence is a congruence"}
@@ -331,7 +330,7 @@ In particular $[H(P)]=0$ for every finitely generated projective (@def:finitely-
 The zero lattice is metabolic, with lagrangian $0$.
 Taking $Y=0$ and $Y'=X$ in @def:witt-class, both metabolic by hypothesis, the isometry $X\perp0\cong0\perp X$ of the symmetric monoidal coherence exhibits $X\sim0$, so the class of $X$ is zero in $W(R)$ of @thm:witt-ring.
 
-The hyperbolic lattice (@not:reflection-groups-sign-convention) $H(P)$ is metabolic by @prop:hyperbolic-metabolic, applied with the isomorphism (@def:isomorphism-of-objects) $\operatorname{can}_P$ of @lem:double-dual-fg-projective.
+The hyperbolic lattice $H(P)$ of @def:hyperbolic-form is metabolic by @prop:hyperbolic-metabolic, applied with the isomorphism (@def:isomorphism-of-objects) $\operatorname{can}_P$ of @lem:double-dual-fg-projective.
 :::
 
 ::: {.theorem #thm:witt-shift-by-summand title="Which summand shifts the Witt class"}
@@ -361,7 +360,7 @@ For $M=H(R)$ the class is zero by @prop:metabolic-witt-trivial, so $[S(L)]=[L]$ 
 ::: {.theorem #thm:witt-group-of-z title="The Witt ring of $\mathbb Z$"}
 
 The signature on symmetric unimodular forms is a ring isomorphism
-$
+$$
 \sigma\colon W(\bZ)\xrightarrow{\ \sim\ }\bZ,
 \qquad
 \sigma\bigl[\langle1\rangle\bigr]=1,
@@ -372,7 +371,7 @@ with $\langle1\rangle$ as in @ex:rank-one-forms and [@MH73, Cor. II.4.4].
 ::: {.proof}
 
 The isomorphism is [@MH73, Cor. II.4.4].
-Alternatively, with $\sigma(L)=p-q$ the signature of @def:signature, $\sigma$ is additive and multiplicative on representatives, because orthogonality concatenates diagonalizations and a tensor product of diagonalizations is diagonal (@def:polarization-functors) (@thm:sylvester); it vanishes on metabolic forms (@def:lagrangian), a lagrangian (@def:lagrangian) having dimension $\tfrac12\dim$ and a totally isotropic (@def:orthogonal-complement) subspace of a real form of signature $(p,q)$ at most $\min(p,q)$; so it descends.
+Alternatively, with $\sigma(L)=p-q$ the signature of @def:signature, $\sigma$ is additive and multiplicative on representatives, because orthogonality concatenates diagonalizations and the tensor product of orthogonal bases is orthogonal (@prop:tensor-gram) (@thm:sylvester); it vanishes on metabolic forms (@def:lagrangian), a lagrangian (@def:lagrangian) having dimension $\tfrac12\dim$ and a totally isotropic (@def:orthogonal-complement) subspace of a real form of signature $(p,q)$ at most $\min(p,q)$; so it descends.
 Surjectivity is represented by $\langle1\rangle^{\perp n}$ for $n\geq0$ and by $\langle-1\rangle^{\perp(-m)}$ for $m<0$.
 For injectivity, a symmetric unimodular lattice (@def:unimodular) with $\sigma(L)=0$ has rank zero or is indefinite with $p=q>0$. In the latter case it is a sum of copies of $\langle1\rangle\perp\langle-1\rangle$ or of the hyperbolic plane (@def:hyperbolic-plane) by @thm:indefinite-unimodular-classification, both metabolic.
 :::
@@ -473,7 +472,7 @@ p_n(t)=\det(tI-T_{G_n})=t^2+(n^2-2)t+1.
 $$
 The discriminant $n^2(n^2-4)$ is not a rational square, since $(n-1)^2<n^2-4<n^2$. Hence the $p_n$ are distinct monic irreducible self-reciprocal polynomials. The homomorphism $[G]\mapsto(\nu_{p_n}(G))_{n\ge3}$ has finite support for each finite-rank form, and $[G_n]$ maps to the $n$th standard basis vector. This proves surjectivity. For a symmetric form $G$, $T_G=I$, so every displayed invariant vanishes.
 
-The asymmetry and reciprocal-primary decomposition are also the starting point of [Corbas--Williams, *Bilinear forms over an algebraically closed field*, §1](https://doi.org/10.1016/S0022-4049(01)00123-2). The argument above proves only the displayed integral quotient; it does not claim that a field classification classifies $W_{\mathrm{bil}}(\ZZ)$.
+The asymmetry and reciprocal-primary decomposition are also the starting point of [Corbas--Williams, *Bilinear forms over an algebraically closed field*, §1](https://doi.org/10.1016/S0022-4049(01)00123-2).
 :::
 
 ::: {.example #ex:bilinear-metabolic-signature-obstruction title="A metabolic nonsymmetric form has no signature class"}
@@ -484,5 +483,5 @@ J=\begin{pmatrix}0&1\\-1&1\end{pmatrix}
 $$
 on $\ZZ^2$ is metabolic: $N=\ZZ e_1$ is a direct summand, and $b((x,y),e_1)=-y$ gives $N^\perp=N$. Its class in $W_{\mathrm{bil}}(\ZZ)$ is zero. But its symmetrization $(J+J^{\mathsf T})/2=\operatorname{diag}(0,1)$ has signature difference one, even if a radical is allowed. Signature after symmetrization therefore does not descend to this metabolic quotient.
 
-The same form is metabolic over $\QQ$, where $2$ is a unit, but is not isometric to a symmetric hyperbolic form: symmetry is preserved by congruence. Thus the symmetry hypothesis in @thm:metabolic-is-hyperbolic is necessary. This example does not change the valid symmetric theorem or the intentionally broader bilinear category.
+The same form is metabolic over $\QQ$, where $2$ is a unit, but is not isometric to a symmetric hyperbolic form: symmetry is preserved by congruence. Thus the symmetry hypothesis in @thm:metabolic-is-hyperbolic is necessary.
 :::

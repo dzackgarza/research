@@ -69,7 +69,7 @@ It is the terminal object (@def:initial-terminal) of $\mathbf{Cat}$ [@Rie16, Exa
 ::: {.definition #def:graded-object title="Graded objects" defines="graded object; degree"}
 
 Let $\mathcal A$ be an additive category (@def:preadditive).
-A *graded object* of $\mathcal A$ is a family $A=(A^i)_{i\in\bZ}$ of objects of $\mathcal A$; the index (@def:index) $i$ is the *degree* of the component $A^i$.
+A *graded object* of $\mathcal A$ is a family $A=(A^i)_{i\in\bZ}$ of objects of $\mathcal A$; the index $i$ is the *degree* of the component $A^i$.
 A morphism $A\to B$ of graded objects is a family of morphisms $f^i\colon A^i\to B^i$ of $\mathcal A$ [@The25, Tag 0125].
 :::
 
@@ -86,7 +86,7 @@ A sheaf, and in particular a local system, has a stalk at each point by this def
 
 ::: {.definition #def:algebraic-signature title="Signatures of one-sorted algebraic theories" defines="algebraic signature; signature of an algebraic theory; operation symbol"}
 
-A *signature (@def:signature)* is a pair $\Omega=(|\Omega|,\operatorname{ari})$ where $|\Omega|$ is a set of *operation symbols* and $\operatorname{ari}$ assigns to each $\alpha\in|\Omega|$ a nonnegative integer, the arity of $\alpha$.
+A *signature* is a pair $\Omega=(|\Omega|,\operatorname{ari})$ where $|\Omega|$ is a set of *operation symbols* and $\operatorname{ari}$ assigns to each $\alpha\in|\Omega|$ a nonnegative integer, the arity of $\alpha$.
 An $\Omega$-algebra is a set $|A|$ with, for each $\alpha\in|\Omega|$, an $\operatorname{ari}(\alpha)$-ary operation $\alpha_A$ on $|A|$ [@Ber15, §2.7].
 The signature is *one-sorted* because all operations act on a single set.
 :::
@@ -150,13 +150,11 @@ The objects of $\mcc$ satisfying an isomorphism-invariant condition span a full 
 
 A *concrete category* is a category $C$ equipped with a faithful functor $U\colon C\to\mathbf{Set}$.
 The set $U(X)$ is the underlying set of $X$.
-Any further underlying-set construction is stated as a factorization through this functor.
 :::
 
-For a concrete category, a morphism whose underlying function is injective is monic, and one whose underlying function is surjective is epic; each converse is a separate claim about $U$.
+For a concrete category, a morphism whose underlying function is injective is monic, and one whose underlying function is surjective is epic.
 When $U$ is corepresented by an object $P$ as in @def:element-functor, $U(f)=\Hom_C(P,f)$ and $f$ is monic exactly when $U(f)$ is injective: one direction applies the definition of a monomorphism to $P$, the other uses faithfulness.
 The corresponding claim for epimorphisms fails: the inclusion $\bZ\hookrightarrow\bQ$ is monic and epic in $\mathbf{Ring}$, and it is neither surjective nor invertible [@Rie16, Example 1.2.10].
-Invertibility is asked of the morphism, by exhibiting a two-sided inverse in $C$.
 
 ## Comma categories and universal arrows {#sec-comma}
 
@@ -179,7 +177,7 @@ For a $1$-category $C$, the arrow category is also $[[1],C]$, and evaluation at 
 Let $S\colon\mcd\to\mcc$ and $c\in\mcc$.
 A morphism $u\colon c\to Sr$ is *universal from $c$ to $S$* when, for every $d\in\mcd$ and every $f\colon c\to Sd$, there is a unique $g\colon r\to d$ with $Sg\circ u=f$.
 Equivalently, $\langle r,u\rangle$ is an initial object (@def:initial-terminal) of the comma category (@def:comma-category) $(c\downarrow S)$, so it is unique up to a unique isomorphism (@def:isomorphism-of-objects) of $(c\downarrow S)$ and $r$ is unique up to isomorphism in $\mcd$ [@Mac98, §III.1].
-Dually, a morphism $v\colon Sr\to c$ is couniversal when $\langle r,v\rangle$ is terminal (@def:terminal-coble-surface) in $(S\downarrow c)$.
+Dually, a morphism $v\colon Sr\to c$ is couniversal when $\langle r,v\rangle$ is terminal (@def:initial-terminal) in $(S\downarrow c)$.
 :::
 
 Free constructions are of this form: the insertion of a graph into the underlying graph of the free category on it is universal from the graph to the forgetful functor $U\colon\mathbf{Cat}\to\mathbf{Grph}$ (@def:free-category).
@@ -293,7 +291,6 @@ $$
 \too\pi_0(B).
 $$
 Consequently, the fiber of $\pi_0(E)\to\pi_0(B)$ need not equal $\pi_0(F)$ [@May99, Ch. 9 §3, last display].
-A set-valued invariant formed from this sequence must specify whether it uses the fiber after $\pi_0$ or the components of the homotopy fiber.
 
 ::: {.definition #def:generalized-element title="Generalized elements" defines="generalized element"}
 
@@ -317,7 +314,7 @@ The dual convention applies to corepresentable covariant functors.
 ::: {.theorem #thm:yoneda title="The Yoneda lemma"}
 
 Let $C$ be locally small, $F\colon C\to\mathbf{Set}$ a functor, and $c\in C$.
-Evaluation (@def:dualizable-object) of a natural transformation at $\id_c$ is a bijection
+Evaluation of a natural transformation at $\id_c$ is a bijection
 $$
 \operatorname{Nat}\bigl(\Hom_C(c,-),\,F\bigr)
 \;\cong\;
@@ -353,8 +350,7 @@ Evaluating at $\id_X$ gives $F(\varphi)(v)=u$.
 ::: {.definition #def:el-convention title="The $\int_C F$ convention" defines="$\int_C F$"}
 []{#sec-el}
 
-For every presheaf $F\colon C^{\opop}\to\mathbf{Set}$, use the category of elements and discrete-fibration convention of @def:category-of-elements.
-Thus the projection $\int_C F\to C$ is a discrete fibration; no additional opposite category is taken after forming $\int_C F$.
+For a presheaf $F\colon C^{\opop}\to\mathbf{Set}$, $\int_C F$ denotes the category of elements of @def:category-of-elements, with its discrete fibration $\int_C F\to C$.
 :::
 
 ::: {.definition #def:smooth-manifold title="Smooth manifolds as locally ringed spaces" defines="$\mathsf{LRS}_{\bR}$; standard local model; $M_n$; smooth atlas; smooth manifold"}
@@ -377,16 +373,13 @@ $$
 
 A *smooth manifold* is an object $X \in \mathsf{LRS}_{\bR}$ that admits a smooth atlas [@nlab:effective_epimorphism; @nlab:smooth_manifold].
 
-The data encode the classical construction as follows.
 The object $U$ is the disjoint union of charts.
 The fibered product $U \times_X U$ represents the pairwise intersections of charts in $X$.
 The two projections $\pi_1, \pi_2\colon U \times_X U \to U$ encode the transition functions.
-The coequalizer condition forces $X$ to be the colimit obtained from charts glued along their transitions: the classical manifold, recovered without point-set intersections.
+The coequalizer condition forces $X$ to be the colimit obtained from charts glued along their transitions.
 :::
 
 ::: {.definition #def:scheme-as-lrs title="Schemes as locally ringed spaces" defines="$\mathsf{LRS}$; $M_A$; Zariski atlas; scheme"}
-
-The smooth manifold definition of @def:smooth-manifold transfers to algebraic geometry by substituting the ambient category and local models.
 
 Let $\mathsf{LRS}$ denote the category of all locally ringed spaces.
 The local models are affine schemes: for a commutative (@def:operation-axioms) ring $A$, write
@@ -404,13 +397,12 @@ $$
 
 A *scheme* is an object $X \in \mathsf{LRS}$ that admits a Zariski atlas.
 
-The coequalizer is essential in algebraic geometry because the intersection of two affine open subschemes need not be affine.
+The intersection of two affine open subschemes need not be affine.
 The fibered product $U \times_X U$ encodes the scheme-theoretic intersections of the affine covers without requiring the intersections themselves to be local models.
 :::
 
 ::: {.definition #def:grothendieck-topology-generalization title="Generalization by Grothendieck topology" defines="admissible morphism; $\mca$-atlas"}
 
-The formulation of @def:smooth-manifold and @def:scheme-as-lrs admits a uniform generalization.
 Fix a category $\mcc$ of locally ringed spaces, a class $\mcl$ of local models, and a class $\mca$ of admissible morphisms.
 A *$\mca$-atlas* for $X \in \mcc$ is an effective epimorphism $p\colon \coprod_{i \in I} L_i \to X$ with each $L_i \in \mcl$ and each component an $\mca$-morphism.
 Different choices of $\mca$ yield different Grothendieck topologies and geometric objects:

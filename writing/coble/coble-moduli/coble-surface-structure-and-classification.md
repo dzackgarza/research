@@ -10,8 +10,6 @@ tags:
 
 # Structure and classification facts for Coble surfaces
 
-The [comparison of hypotheses](#sec-lattice-comparison-hypotheses) relates this chapter’s integral, categorical and geometric comparison problems to their exact source theorems.
-
 ## Negative curves
 
 ::: {.proposition #prop:coble-negative-curve-norms title="Norms of smooth rational negative curves"}
@@ -28,7 +26,7 @@ and if $E^2 = -4$ then $E$ is an irreducible component of $C$ [@DK25, Lem. 9.1.2
 
 Adjunction on the smooth rational curve $E$ gives $E^2 = -2 - E\cdot K_S$.
 Since $C\sim -2K_S$, this is $E^2 = -2 + \tfrac12\,E\cdot C$.
-If $E$ is not a component of $C$, then $E\cdot C\geq 0$, and $E\cdot C = -2E\cdot K_S$ is even (@def:even-bilinear-form).
+If $E$ is not a component of $C$, then $E\cdot C\geq 0$, and $E\cdot C = -2E\cdot K_S$ is [even]{.other-sense}.
 The values $E\cdot C = 0$ and $E\cdot C = 2$ give $E^2 = -2$ and $E^2 = -1$, and $E\cdot C\geq 4$ gives $E^2\geq 0$, which is excluded.
 If $E$ is a component of $C$, then $E$ is a boundary component (@def:coble-boundary-component) and $E^2 = -4$ by @lem:coble-boundary-self-intersection.
 :::
@@ -120,7 +118,7 @@ p(w)=w+\sum_i\frac{(w,b_i)}4b_i.
 $$
 It maps $Q^*$ into $M$. The subgroup $M$ is saturated in the free abelian group $Q$, since it is the intersection with a rational vector subspace. Every integral functional on $M$ therefore extends to $Q$. Given $z\in M^*$, extend $(z,-)$ in this way and represent the extension by $w\in Q^*$ using the nondegenerate rational pairing. For every $m\in M$ one has $(p(w)-z,m)=0$. Nondegeneracy on $M_{\QQ}$ gives $z=p(w)\in M$. Thus $M^*=M$.
 
-The signature of $P$ is $(1,9+n)$ by the Hodge index theorem; removing the $n$ negative orthogonal directions $b_i$ gives (3). The classification of indefinite even unimodular lattices now gives $M\cong U\perp E_8(-1)$, proving (6); see [@Huy16, Chapter 14, Corollary 1.3]. This argument uses no K3 cover.
+The signature of $P$ is $(1,9+n)$ by the Hodge index theorem; removing the $n$ negative orthogonal directions $b_i$ gives (3). The classification of indefinite even unimodular lattices now gives $M\cong U\perp E_8(-1)$, proving (6); see [@Huy16, Chapter 14, Corollary 1.3].
 
 For (2), suppose a nonempty proper subset $J$ had $F=\sum_{i\in J}d_i\in P$. Then $F^2=-|J|$ and $(K_S,F)=|J|$, whence $\chi(\mathcal O_S(-F))=1$. Both $-F$ and $K_S+F=-\sum_{i\notin J}d_i$ have negative degree against an ample divisor. Thus $h^0(-F)=h^2(-F)=0$ by Serre duality, contradicting $\chi=1$. Therefore
 $$
@@ -132,7 +130,7 @@ and the sole binary relation among the generators of $Q/P$ is $\sum_i d_i=-K_S$.
 
 ::: {.remark #rmk:coble-mukai-source-comparison title="Exact definition and the characteristic-independent argument"}
 
-The group $Q$ here is precisely the span of $\Pic(S)$ and the individual half-boundary classes in [@DK25, §9.2, (9.2.1), printed p. 288]; it is not a different saturation. That source states the general isometry as Conjecture 9.2.13 and proves it over $\CC$ in Theorem 9.2.14. The preceding dual-and-projection argument proves the characteristic-independent assertion for exactly this disjoint $(-4)$-boundary definition. It does not supply a smoothing or compare monodromy representations.
+The group $Q$ here is precisely the span of $\Pic(S)$ and the individual half-boundary classes in [@DK25, §9.2, (9.2.1), printed p. 288]; it is not a different saturation. That source states the general isometry as Conjecture 9.2.13 and proves it over $\CC$ in Theorem 9.2.14. The dual-and-projection argument proves the assertion in every characteristic for disjoint $(-4)$-boundaries.
 :::
 
 ### The boundary isotropic subgroup and the Picard extension group
@@ -446,7 +444,7 @@ Research: [research#673](https://github.com/dzackgarza/research/issues/673).
 
 For a terminal K3-type Coble surface use the exact lattices $P=\Pic(S)$, $Q=P+\sum_i\ZZ\,\beta_i/2$ and $M=\CM(S)$ of @def:coble-mukai-lattice. The abstract lattice is $E_{10}$ in every characteristic by @prop:coble-mukai-lattice, so its discriminant is zero.
 
-Over $\CC$, the arithmetic extension problem is settled by @prop:coble-labelled-picard-extension, @cor:coble-labelled-picard-index and @prop:coble-setwise-picard-extension. These determine the images in $O(M)$ of Picard isometries fixing or permuting the boundary, including the genuine mod-four test and the eight-boundary bipartition. The invariant K3 lattice is $Q(2)$ at every period, and its finite compatible group is $O(A_I)\times S_n$ by @prop:coble-invariant-boundary-code and @thm:coble-finite-boundary-group. Preserve the distinction between these proved arithmetic groups and the images of actual surface automorphisms or family transport.
+Over $\CC$, @prop:coble-labelled-picard-extension, @cor:coble-labelled-picard-index and @prop:coble-setwise-picard-extension determine the images in $O(M)$ of Picard isometries fixing or permuting the boundary, including the genuine mod-four test and the eight-boundary bipartition. The invariant K3 lattice is $Q(2)$ at every period, and its finite compatible group is $O(A_I)\times S_n$ by @prop:coble-invariant-boundary-code and @thm:coble-finite-boundary-group.
 
 For each connected family problem fixed in @qst:coble-n-moduli-comparison, determine the corresponding geometric images inside these arithmetic groups. Construct the Coble--Mukai local system, specify the same base stack for its representation and the invariant and anti-invariant K3 representations, and determine their kernels and forgetting maps for labelled and unlabelled boundaries and each chosen polarized enhancement. A factorization through another representation's image requires the corresponding containment of kernels.
 
@@ -470,7 +468,7 @@ A Coble surface is of *elliptic type* if it is of Halphen type or of Jacobian ty
 A Coble surface (@def:coble-surface) of elliptic type (@def:coble-elliptic-rational-type) admits a birational morphism onto a surface $Y$ such that $\abs{-K_Y}$ has exactly one member and a general member of the mobile part of $\abs{-2K_Y}$ is a smooth elliptic curve.
 It is obtained in one of two ways:
 
-- **Halphen type**: as a blowup of singular points, and their infinitely near points, of a non-multiple fibre of a minimal (@def:minimal-resolution) rational elliptic surface (@def:halphen-surface-index) with one multiple fibre (@def:multiple-fibre), of multiplicity $2$;
+- **Halphen type**: as a blowup of singular points, and their infinitely near points, of a non-multiple fibre of a relatively minimal (@def:relatively-minimal-fibration) rational elliptic surface (@def:halphen-surface-index) with one multiple fibre (@def:multiple-fibre), of multiplicity $2$;
 
 - **Jacobian type**: as a blowdown of some disjoint sections, and possibly of components of one fibre, of a non-minimal rational elliptic surface with a section.
 
@@ -481,7 +479,7 @@ A Coble surface of elliptic type admits a birational morphism onto $\PP^2$ [@DZ9
 
 Let $X$ be a Coble surface (@def:coble-surface) with $M^2 = 0$, for $M$ as in @def:coble-elliptic-rational-type.
 
-- If $X$ is of Halphen type, obtained from a minimal (@def:minimal-resolution) Halphen surface $Y_m$ of index (@def:index) (@def:halphen-surface-index) $2$ by one blowup of a singular point on its non-multiple fibre $F$, then $X$ is of K3 type if and only if $F$ has type $I_n$, $\II$, $\III$ or $\IV$.
+- If $X$ is of Halphen type, obtained from a relatively minimal (@def:relatively-minimal-fibration) Halphen surface $Y_m$ of index $2$ (@def:halphen-surface-index) by one blowup of a singular point on its non-multiple fibre $F$, then $X$ is of K3 type if and only if $F$ has type $I_n$, $\II$, $\III$ or $\IV$.
 
 - If $X$ is of Jacobian type, obtained from a minimal Jacobian rational elliptic surface (@def:halphen-surface-index) by blowing up a singular point of one fibre $F$ and at least one singular point, with its infinitely near points, of another fibre $F_1$, then $X$ is of K3 type if and only if each of $F$ and $F_1$ has type $I_n$, $\II$, $\III$ or $\IV$.
 
@@ -503,7 +501,7 @@ For a Coble surface (@def:coble-surface) $X$ the following are equivalent:
 
 ::: {.definition #def:rational-log-enriques title="Rational log Enriques surface of exact global index two" defines="rational log Enriques surface of exact global index $2$"}
 
-A *rational log Enriques surface of exact global index (@def:index) $2$* is a normal projective rational surface $\bar X$ with at worst quotient singularities for which
+A *rational log Enriques surface of exact global index $2$* is a normal projective rational surface $\bar X$ with at worst quotient singularities for which
 $$
 \omega_{\bar X}^{[2]}\cong\OO_{\bar X},
 \qquad \omega_{\bar X}\not\cong\OO_{\bar X}.
@@ -556,7 +554,7 @@ so $L$ is nef and big. Also $(X,D/2)$ is klt and $K_X+D/2\sim_{\QQ}0$. Now $M$ i
 $$
 K_X=\pi^*K_Y-\tfrac12D.
 $$
-The displayed crepant identity and the klt property of $(X,D/2)$ imply that $Y$ is klt, hence has quotient surface singularities [@KM98, Prop. 4.18]. More explicitly, the Hirzebruch–Jung calculation in (2) identifies the image of a length-$r$ component of $D$ as $\frac1{4r}(1,2r-1)$, and $Y$ is smooth elsewhere. At the image of each component of $D$, the nonintegral discrepancy means that $K_Y$ is not Cartier; together with $2K_Y\sim0$, this gives exact global index two. This proves sufficiency in (1) and, in particular, that the global relation $2K_Y\sim0$ is not inferred from the local quotient type alone.
+The displayed crepant identity and the klt property of $(X,D/2)$ imply that $Y$ is klt, hence has quotient surface singularities [@KM98, Prop. 4.18]. More explicitly, the Hirzebruch–Jung calculation in (2) identifies the image of a length-$r$ component of $D$ as $\frac1{4r}(1,2r-1)$, and $Y$ is smooth elsewhere. At the image of each component of $D$, the nonintegral discrepancy means that $K_Y$ is not Cartier; together with $2K_Y\sim0$, this gives exact global index two. This proves sufficiency in (1).
 
 *Necessity and the crepant distinction.* Let $\pi:X\to Y$ be the minimal resolution of any rational projective log Enriques surface of exact global index two, without assuming in advance that $X$ is Coble, with full exceptional set $\{E_i\}$, where $K_X=\pi^*K_Y+\sum b_iE_i$. The matrix $N=(E_i\cdot E_j)$ is negative definite, $E_i^2\le-2$, and $b_i\in\frac12\ZZ$ because $2K_Y$ is Cartier. Klt gives $b_i>-1$, while adjunction gives $K_X\cdot E_i\ge0$, equivalently $Nb\ge0$. If the positive part $b_+$ were nonzero, then
 $$
@@ -587,7 +585,7 @@ so are generated by $A=u^{2r}$, $B=v^{2r}$, $C=uv$, subject to $AB=C^{2r}$. This
 $$
 K_{X'}^2=-n,\qquad \rho(X')=10-K_{X'}^2=10+n
 $$
-by Noether's formula for the smooth rational surface $X'$. The divisor $D'$ is smooth because its components are disjoint smooth rational curves, so the double cover $S\to X'$ branched over $D'$ is smooth; it is K3 by [@DZ99, Lem. 6.2]. Pullback of $\operatorname{Pic}(X')$ contributes rank $10+n$ to $\operatorname{Pic}(S)$, because $\pi_*\pi^*=2$ on divisor classes. Each additional crepant ADE tree is disjoint from the branch divisor and lifts to two disjoint copies; differences of corresponding components span an anti-invariant negative-definite rank-$a$ sublattice orthogonal to that pullback lattice. Consequently $20\ge\rho(S)\ge10+n+a$. No converse realizability assertion is made.
+by Noether's formula for the smooth rational surface $X'$. The divisor $D'$ is smooth because its components are disjoint smooth rational curves, so the double cover $S\to X'$ branched over $D'$ is smooth; it is K3 by [@DZ99, Lem. 6.2]. Pullback of $\operatorname{Pic}(X')$ contributes rank $10+n$ to $\operatorname{Pic}(S)$, because $\pi_*\pi^*=2$ on divisor classes. Each additional crepant ADE tree is disjoint from the branch divisor and lifts to two disjoint copies; differences of corresponding components span an anti-invariant negative-definite rank-$a$ sublattice orthogonal to that pullback lattice. Consequently $20\ge\rho(S)\ge10+n+a$.
 :::
 
 ::: {.example #ex:coble-local-index-is-not-global-log-enriques title="Local index two does not imply global log Enriques"}
@@ -609,14 +607,14 @@ The scalar $\mu_4$ chart has invariants $\CC[u^4,u^3v,u^2v^2,uv^3,v^4]$, the con
 
 ::: {.proposition #prop:coble-degree-two-branch-geometry title="The branch geometry of a degree 2 polarization"}
 
-Let $S$ be a Coble surface (@def:coble-surface) with no $(-2)$-curves, and let $h = [F_1 + F_2] \in \Pic(S)$ be a polarization (@def:polarization-functors) of degree (@def:graded-object) (@def:numerical-polarization) $2$.
+Let $S$ be a Coble surface (@def:coble-surface) with no $(-2)$-curves, and let $h = [F_1 + F_2] \in \Pic(S)$ be a degree-two numerical quasi-polarization (@def:coble-polarization-classes).
 Then $\abs{2h}$ defines a morphism $\phi_h\colon S \to \PP^4$ whose image $\mathsf{D}$ is a $4$-nodal quartic del Pezzo surface (@def:degree-of-del-pezzo-surface).
 Let $\sigma$ be its deck transformation, and let $C \in \abs{-2K_S}$ be the anti-bicanonical curve.
 
 1. $\Fix(\sigma)$ is the union of a smooth curve $\bar W$ of genus $4$ and three isolated points.
 2. $\phi_h(C) = \theset{q}$ is a singular point of $\mathsf{D}$, and the other three singular points of $\mathsf{D}$ are the images of the isolated fixed points.
 3. $\bar W$ meets $C$ in two points.
-4. $W \definedas \phi_h(\bar W)$ has $p_a(W) = 5$ and a double point at $q$, and it is the complete (@def:complete) intersection of a net of quadrics.
+4. $W \definedas \phi_h(\bar W)$ has $p_a(W) = 5$ and a double point at $q$, and it is the complete intersection (@def:complete-intersection-variety) of a net of quadrics.
 
 So a Coble surface is obtained as a degeneration of an Enriques surface (@def:enriques-surface) when the branch curve $W$ of $\phi_h$ passes through a singular point of $\mathsf{D}$ [@DK13, §8].
 :::

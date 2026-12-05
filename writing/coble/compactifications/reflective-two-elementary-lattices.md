@@ -224,8 +224,8 @@ The first two assertions are @thm:nonreflective-r-plus-a-22 together with @cor:v
 Each lattice $M$ of the table is an even $2$-elementary hyperbolic lattice distinct from $\EnriquesInvariants$ that embeds primitively in $\lkt$ with the complement listed in @tbl-coble-lattices, so @thm:k3-automorphism-sequence applies to a K3 surface $X$ with $S_X = M$: $\Aut X$ is finite exactly when $S_X$ is two-reflective, and no lattice of the table is.
 :::
 
-::: {.remark #rmk:reflection-data-hypotheses title="The hypotheses of the mechanism"}
-Reflectivity and two-reflectivity are the hypotheses under which the reflection data determine the boundary of the compactification; the mechanism itself, every failure instance among the sibling work units with its evidence, and the replacements in use for the rows where the data fail are gathered in @sec-reflection-data-and-replacements.
+::: {.remark #rmk:reflection-data-hypotheses title="Finite reflection chambers"}
+Reflectivity gives a finite-volume chamber for $W_r(S)$, and two-reflectivity gives one for $W_2(S)$, by @cor:vinberg-terminates-reflective. A stable-pair compactification additionally requires its geometric wall marking and contraction rule, as in @sec-reflection-data-and-replacements.
 :::
 
 ## Maximal parabolic subdiagrams and cusps
@@ -470,11 +470,11 @@ Research: [research#675](https://github.com/dzackgarza/research/issues/675).
 
 For $n=7$, $n=8$ with $\delta=1$, and $n=9$, the generic invariant/Picard lattice $M$ is respectively $(17,5,1)$, $(18,4,1)$, and $(19,3,1)$ and is non-reflective (@thm:nonreflective-r-plus-a-22). Its reflection chamber still exists; non-reflectivity concerns the index/covolume of its reflection group, not the existence of a chamber.
 
-The cusp lattice is a different object. Put $N=M^{\perp\lkt}$ and, for a primitive isotropic vector $\eta\in N$, put $K_\eta=\eta^{\perp N}/\ZZ\eta$. By @prop:coble-table-cusp-boundary-lattices the actual cusp lattices are $(3,3,1)$; $(2,2,1)$ and $(2,2,0)$; and $\langle2\rangle$, respectively. They are reflective, with finite Coxeter data; $\langle2\rangle$ is rootless and its positive ray gives the cusp fan. Thus the arithmetic replacement for the missing finite diagram of $M$ is already established. Non-reflectivity of $M$ does not imply non-reflectivity of $K_\eta$ or refute a compactification theorem for the period space.
+The cusp lattice is a different object. Put $N=M^{\perp\lkt}$ and, for a primitive isotropic vector $\eta\in N$, put $K_\eta=\eta^{\perp N}/\ZZ\eta$. By @prop:coble-table-cusp-boundary-lattices the actual cusp lattices are $(3,3,1)$; $(2,2,1)$ and $(2,2,0)$; and $\langle2\rangle$, respectively. They are reflective, with finite Coxeter data; $\langle2\rangle$ is rootless and its positive ray gives the cusp fan. Non-reflectivity of $M$ does not imply non-reflectivity of $K_\eta$ or refute a compactification theorem for the period space.
 
 For each of these three families, fix the actual family functor, the polarization or added structure, and the relative stable divisor. Construct its stable-pair compactification, prove the required recognizability and semitoroidal comparison, and determine its compatible semifans at every actual cusp, under the actual parabolic images. Decide by proof whether each is described by a generalized Coxeter construction or a folding of specified ambient diagrams. The arithmetic chamber alone does not specify the stable divisor or its relevance marking.
 
-The raw fixed rational-curve divisor does not satisfy the positive-genus hypothesis of [@AE22, Theorem 9.10, printed p. 56]; its positivity obstruction is @thm:coble-n-recognizable-verdict. This does not disprove the target for another specified stable divisor. The full geometric replacement is part of research#675; the reflectivity and cusp-lattice classification completed in research#676 remain proved inputs.
+The raw fixed rational-curve divisor does not satisfy the positive-genus hypothesis of [@AE22, Theorem 9.10, printed p. 56]; its positivity obstruction is @thm:coble-n-recognizable-verdict. This does not disprove the target for another specified stable divisor.
 :::
 
 ## Reflection groups and automorphisms of the K3 cover

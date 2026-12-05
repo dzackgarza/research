@@ -1,4 +1,4 @@
-# K3 Automorphisms {#sec-k3-automorphisms}
+# K3 automorphisms {#sec-k3-automorphisms}
 
 ## Finite groups
 
@@ -12,7 +12,7 @@ the same order as the automorphism.
 Let $G$ be a finite group (@def:group) acting faithfully on a complex K3 surface.
 If every element acts symplectically, then $|G|\leq960$; equality is
 attained by the Mathieu group $M_{20}$ [@Muk88, Thm. 0.6 and Ex. 0.4].
-Without the symplectic condition, $|G|\leq3840$, and the maximal (@def:maximal-lattice) group
+Without the symplectic condition, $|G|\leq3840$, and the [maximal]{.other-sense} group
 contains $M_{20}$ with index (@def:index) $4$ [@Kon99].
 These are bounds on **finite subgroups**; $\Aut(X)$ itself can be
 infinite.
@@ -231,7 +231,7 @@ Then the subgroup of $\Orth(S)$ that preserves positive sign structures (@def:po
 
 ::: {.proof}
 
-A positive sign structure on $S$ is an orientation (@def:free-module-orientation) of a maximal (@def:maximal-lattice) positive-definite subspace of $S\tensor\RR$, and $\det_+\colon\Orth(S)\to\theset{\pm1}$ records whether an isometry preserves or reverses it [@AD15, §3.7].
+A positive sign structure on $S$ is an orientation (@def:free-module-orientation) of a maximal positive-definite subspace (@def:maximal-positive-definite-subspace) of $S\tensor\RR$, and $\det_+\colon\Orth(S)\to\theset{\pm1}$ records whether an isometry preserves or reverses it [@AD15, §3.7].
 The same definition gives a homomorphism $\det_+\colon\Orth(S\tensor\RR)\to\theset{\pm1}$.
 Let $w\in S\tensor\RR$ with $w^2\neq0$.
 If $w^2<0$, then $w^\perp$ has signature (@def:signature) $(1,\rho-2)$, so it contains a maximal positive-definite subspace (@def:maximal-positive-definite-subspace), which $s_w$ fixes; hence $\det_+(s_w)=1$.

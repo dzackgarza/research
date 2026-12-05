@@ -29,7 +29,7 @@ A linear system is *base-point-free* if it has no base point (@def:base-point-li
 
 Let $f\colon S\to X$ be a morphism of smooth varieties.
 The inverse image of an invertible sheaf gives a homomorphism $f^*\colon\Pic X\to\Pic S$.
-If $f$ is surjective, the *pullback (@def:pullback-square)* $f^*D$ of a divisor $D$ on $X$ is the divisor on $S$ with $f^*\OO_X(D)=\OO_S(f^*D)$ [@Bea96, Fact I.1].
+If $f$ is surjective, the *pullback* $f^*D$ of a divisor $D$ on $X$ is the divisor on $S$ with $f^*\OO_X(D)=\OO_S(f^*D)$ [@Bea96, Fact I.1].
 :::
 
 ::: {.definition #def:degree-line-bundle-curve title="Degree of a line bundle on a proper curve" defines="degree of a line bundle on a proper curve"}
@@ -84,7 +84,7 @@ A *resolution of the base points (@def:base-point-linear-system)* of $P$ is a co
 
 ::: {.definition #def:degree-of-plane-pencil title="Degree of a pencil of plane curves" defines="degree of a pencil of curves; pencil of plane curves of degree $d$"}
 
-A *pencil of plane curves of degree (@def:graded-object) $d$* is a pencil (@def:resolution-of-base-points-of-a-pencil) in $\PP^2$ of curves $\lambda F+\mu G=0$ with $F,G$ forms of degree $d$; the integer $d$ is its *degree* [@CD89, §5.6, on Halphen pencils].
+A *pencil of plane curves of degree $d$* is a pencil (@def:resolution-of-base-points-of-a-pencil) in $\PP^2$ of curves $\lambda F+\mu G=0$ with $F,G$ forms of degree $d$; the integer $d$ is its *degree* [@CD89, §5.6, on Halphen pencils].
 :::
 
 ::: {.definition #def:cremona-equivalence-of-sextics title="Cremona equivalence of nodal sextics" defines="Cremona equivalence of plane models; Cremona equivalent; Cremona equivalence class"}
@@ -126,13 +126,17 @@ A resolution of singularities $\pi\colon Y\to X$ of a normal surface $X$ is *min
 ::: {.definition #def:degree-of-del-pezzo-surface title="Degree of a del Pezzo surface" defines="degree of a del Pezzo surface; del Pezzo surface"}
 
 A *del Pezzo surface* is a normal surface $S$ whose canonical sheaf $\omega_S$ is invertible, with $\omega_S^{-1}$ ample and all singularities rational double points [@Dol12, Def. 8.1.12].
-Its *degree (@def:graded-object)* is the self-intersection number $d=K_S^2$ [@Dol12, Def. 8.1.16].
+Its *degree* is the self-intersection number $d=K_S^2$ [@Dol12, Def. 8.1.16].
 :::
 
-::: {.definition #def:index-of-log-del-pezzo-surface title="Index of a log del Pezzo surface" defines="index of a log del Pezzo surface; log del Pezzo surface; log del Pezzo surface of index $\leq 2$; log del Pezzo pair of index $2$; del Pezzo surface with boundary of index $\leq 2$"}
+::: {.definition #def:index-of-log-del-pezzo-surface title="Index of a log del Pezzo surface" defines="index of a log del Pezzo surface; log del Pezzo surface; log del Pezzo surface of index $\leq 2$"}
 
-A complete algebraic surface $Z$ with log terminal singularities is a *log del Pezzo surface* if its anticanonical divisor $-K_Z$ is ample. The *index (@def:index)* of a point $z\in Z$ is the minimal positive integer $i$ for which $iK_Z$ is a Cartier divisor in a neighbourhood of $z$ [@AN06, §0.1]. For a resolution of singularities $\pi\colon Y\to Z$ with $K_Y=\pi^*K_Z+\sum\alpha_iF_i$, the least common multiple of the denominators of the $\alpha_i$ is the *index* of $Z$ [@AN06, §1.1].
-A del Pezzo surface (@def:degree-of-del-pezzo-surface) with boundary $(Y,C)$ has *index $\leq 2$* if $-2(K_Y+C)$ is an ample Cartier divisor [@AT17, Lem. 2.3].
+A complete algebraic surface $Z$ with log terminal singularities is a *log del Pezzo surface* if its anticanonical divisor $-K_Z$ is ample. The *index* of a point $z\in Z$ is the minimal positive integer $i$ for which $iK_Z$ is a Cartier divisor in a neighbourhood of $z$ [@AN06, §0.1]. For a resolution of singularities $\pi\colon Y\to Z$ with $K_Y=\pi^*K_Z+\sum\alpha_iF_i$, the least common multiple of the denominators of the $\alpha_i$ is the *index* of $Z$ [@AN06, §1.1].
+:::
+
+::: {.definition #def:log-del-pezzo-pair-index-two title="Log del Pezzo pair of index at most two" defines="log del Pezzo pair of index at most two; log del Pezzo pair of index $2$; del Pezzo surface with boundary of index $\leq 2$"}
+
+Let $Y$ be a normal projective surface and $C$ a reduced effective Weil divisor. The pair $(Y,C)$ is a @term:def:log-del-pezzo-pair-index-two if it is log canonical and $-2(K_Y+C)$ is an ample Cartier divisor [@AT17, Lem. 2.3 and Def. 3.1]. The phrase *index two* in [@AT17, Def. 3.1] uses this convention; the least Cartier index of $K_Y+C$ may be one. The absolute surface index of @def:index-of-log-del-pezzo-surface concerns $K_Y$ alone.
 :::
 
 ::: {.definition #def:index-of-calabi-yau-pair title="Index of a Calabi–Yau pair" defines="index of a Calabi–Yau pair; index of a CY pair; index of an anticanonical pair; Calabi–Yau pair; CY pair"}
@@ -147,7 +151,7 @@ A variety $Y\subset\PP^n$ of dimension $r$ is a (strict) *complete intersection*
 
 ::: {.definition #def:nondegenerate-projective-variety title="Nondegenerate projective variety" defines="nondegenerate projective variety; nondegenerate variety"}
 
-A variety $X\subset\PP^n$ is *nondegenerate (@def:polarization)* if it spans $\PP^n$, that is, if $X$ is contained in no hyperplane [@Har92, Lecture 11].
+A variety $X\subset\PP^n$ is *nondegenerate* if it spans $\PP^n$, that is, if $X$ is contained in no hyperplane [@Har92, Lecture 11].
 :::
 
 ## Kodaira dimension and minimal surfaces
@@ -183,8 +187,7 @@ $\mathcal M_0$ and $\mathcal M_1$ have dimensions zero and one.
 For compact complex surfaces the classification is broader. There are
 nonprojective complex tori and K3 surfaces, non-Kähler Kodaira surfaces
 of Kodaira dimension zero, and class VII surfaces of Kodaira dimension
-$-\infty$ [@BHPV04, Chapter VI]. These analytic surfaces are distinct
-from the smooth projective surfaces considered in the rest of this chapter.
+$-\infty$ [@BHPV04, Chapter VI]. 
 
 Kodaira dimension one does not prevent endomorphisms of degree greater
 than one. If $E$ is an elliptic curve and $C$ has genus at least two,
@@ -364,8 +367,7 @@ Conversely, Riemann--Roch makes one of $v,-v$ effective. Reflections
 in effective $(-2)$-classes move an effective primitive (@def:primitive-embedding) isotropic class (@def:descent-class)
 to the nef cone (@def:nef-cone); its complete linear system (@def:complete-linear-system) is a basepoint-free
 genus-one pencil [@Huy16, Prop. 11.1.3 and Rem. 8.2.13].
-The statement concerns a genus-one fibration. A section, which makes
-it Jacobian, is additional data.
+With a section, the genus-one fibration is Jacobian.
 :::
 
 ### Linear systems, curves, and positivity
@@ -396,8 +398,7 @@ p_a(C)-g(\widetilde C)
 $$
 On a K3 surface, adjunction gives $p_a(C)=1+C^2/2$. Hence an
 *irreducible* curve has $C^2\geq-2$, and an irreducible curve of square
-$-2$ is smooth and rational. This does not say that every curve on a
-K3 is smooth. If $C$ is smooth of genus $g\geq1$, the restriction
+$-2$ is smooth and rational. If $C$ is smooth of genus $g\geq1$, the restriction
 sequence and $K_X=0$ give $h^0(X,\mathcal O_X(C))=g+1$
 [@Huy16, §§2.1–2.2].
 
@@ -423,15 +424,14 @@ The cone of effective curves $\mathrm{NE}(X)\subset N_1(X)_{\mathbb R}$
 is generated by classes of integral curves with nonnegative real
 coefficients. Its closure $\overline{\mathrm{NE}}(X)$ is the closed
 Mori cone; the nef cone in $N^1(X)_{\mathbb R}$ is its dual under
-intersection. This separates a cone generated by actual curves from
-its possible limit rays.
+intersection.
 
 In characteristic zero, Kawamata–Viehweg vanishing on a smooth
 projective surface gives $H^i(X,K_X+L)=0$ for $i>0$ when $L$ is nef
 and big. This statement fails in general in positive characteristic.
 For K3 surfaces, the corresponding $H^1(X,L)=0$ for nef and big $L$
 holds in every characteristic by the surface argument in
-[@Huy16, §3.1]; it does not follow just from the existence of a lift.
+[@Huy16, §3.1].
 The numerical bound $\rho(X)\leq22$ also holds in positive
 characteristic: for a prime $\ell$ different from the characteristic,
 the Kummer sequence injects $\mathrm{NS}(X)\otimes\mathbb Q_\ell$
@@ -565,7 +565,7 @@ An *$ADE$ surface* is a normal surface $(Y, C)$ with reduced boundary $C$ given 
 1. The $ADE$ surfaces of pure shape are toric. They are defined by the polytopes of [@AT17, Sec. 3A, Def. 3.5, Table 1].
 2. The $ADE$ surfaces of primed shape are obtained from surfaces of pure shape by priming (@def:priming; [@AT17, Sec. 3C, Def. 3.15]).
 
-Each $ADE$ surface is a log del Pezzo surface (@def:index-of-log-del-pezzo-surface) (@def:degree-of-del-pezzo-surface) of index (@def:index) $2$: the pair $(Y, C)$ is log canonical, and the divisor $-2(K_Y + C)$ is Cartier and ample [@AT17, Def. 3.1].
+Each $ADE$ surface $(Y,C)$ is a @term:def:log-del-pezzo-pair-index-two: the pair is log canonical, and $-2(K_Y+C)$ is Cartier and ample [@AT17, Def. 3.1].
 The $ADE$ surfaces are of type III in the sense of [@AT17, Lem. 2.5], so the pair $(Y, C)$ is not klt [@AT17, Def. 3.1, Lem. 2.5].
 The construction associates to each $ADE$ surface a shape: a decorated $ADE$ Dynkin diagram, and the $ADE$ root lattice obtained by deleting the decorations [@AT17, Sec. 3].
 :::
@@ -608,7 +608,7 @@ $$
 K_Y^2 = (-2\ell_1 - 2\ell_2)^2 = 8\,(\ell_1\cdot\ell_2) = 8
 ,
 $$
-so that $Y$ is a del Pezzo surface (@def:degree-of-del-pezzo-surface) of degree (@def:graded-object) $8$.
+so that $Y$ is a del Pezzo surface of degree $8$ (@def:degree-of-del-pezzo-surface).
 :::
 
 ## The toric surface $W$
@@ -637,7 +637,7 @@ $$
 ::: {.definition #def:moduli-elliptic-k3 title="The moduli space $F_{\mathrm{ell}}$" defines="$F_{\mathrm{ell}}$; $s$; $f$"}
 
 The moduli space $F_{\mathrm{ell}}$ is the moduli space of $K3$ surfaces polarized by the hyperbolic plane (@def:hyperbolic-plane) $U = \latII_{1,1}$, with a choice of vectors $s, f\in U$ such that $s^2 = -2$, $f^2 = 0$ and $s\cdot f = 1$.
-For a suitable marking these are elliptic surfaces $X\to\PP^1$ with section $s$ and fiber (@def:fiber-cofiber) $f$ [@ABE22, Sec. 1].
+For a suitable marking these are elliptic surfaces $X\to\PP^1$ with section $s$ and fiber (@def:fiber-over-point) $f$ [@ABE22, Sec. 1].
 :::
 
 ::: {.proposition #prop:elliptic-period-lattice title="The period lattice of $F_{\mathrm{ell}}$"}
@@ -659,14 +659,14 @@ Its signature is $(3,19) - (1,1) = (2,18)$, and it is even and unimodular, so it
 
 ::: {.theorem #thm:abe-elliptic-compactifications title="Two stable pair compactifications of $F_{\mathrm{ell}}$"}
 
-The following hold [@ABE22, Sec. 1, Thms. 1.1 and 1.2].
+The ramification and rational-curve divisors give the following compactifications [@ABE22, Sec. 1, Thms. 1.1 and 1.2].
 
 1. **Ramification divisor compactification** $\overline{F}^{\,\operatorname{ram}}$.
    The polarizing divisor is the ramification divisor $R\in\abs{3(s + 2f)}$ of the double cover $X\to\PP(1, 1, 4)$.
    The normalization of $\overline{F}^{\,\operatorname{ram}}$ is the toroidal compactification (@def:toroidal-compactification) for the $\Gamma$-orbit of one chamber (@cons:chamber-cone), which is the union of $4$ Coxeter chambers.
 
 2. **Rational curve divisor compactification** $\overline{F}^{\,\mathrm{rc}}$.
-   The polarizing divisor is $R = s + m\Sum_{i=1}^{24} f_i$, where $f_i$ are the $24$ singular fibers (@def:fiber-cofiber) counted with multiplicity, and any $m\geq 1$ gives the same result.
+   The polarizing divisor is $R = s + m\Sum_{i=1}^{24} f_i$, where $f_i$ are the $24$ singular fibers (@def:fiber-over-point) counted with multiplicity, and any $m\geq 1$ gives the same result.
    The normalization of $\overline{F}^{\,\mathrm{rc}}$ is the toroidal compactification for the $\Gamma$-orbit of a subdivision of the Coxeter chamber into $9$ sub-chambers.
 
 Here $\Gamma = O^+(\latII_{1,17})$.

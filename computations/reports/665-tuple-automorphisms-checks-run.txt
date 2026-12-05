@@ -1,0 +1,91 @@
+research#665 -- verification record for thm:presented-tuple-automorphism-sheaf
+
+Revision checked: the commit that repairs the four residuals of the review of 624bbc4b78 -- the
+arrow defined as a triple with its two compatibilities, the quotient cancellation taken on the
+source through the categorical-universal property, the even component of the algebra map written as
+the transport g^* rather than as an identity, and the T(Y) index formula withdrawn as not proved
+because the two automorphism groups are taken in different groupoids.
+Work unit: research-665-geometric-tuple-automorphisms, native run e1d54145.
+Git author configured for this worktree before the commit:
+  user.name  = OpenmathOS <deepseek/deepseek-v4.1-flash>
+  user.email = noreply@openmathmodel.org
+
+=====================================================================
+Bibliographies, and why this is stated
+---------------------------------------------------------------------
+writing/.assets/references.bib is not tracked. Both runs below used the shared bibliography, copied
+from ~/.pandoc/bib/references.bib into the worktrees. The repository root checkout carries a stale
+copy; against it docs_check reports 101 findings, which is the bibliography difference and not this
+change.
+
+=====================================================================
+$ python3 scripts/docs_check.py --source    (exits 1 on the pre-existing findings)
+---------------------------------------------------------------------
+docs-check FAILED:
+  - hermitian-schemes.md:162: citation @PTVV11 is in no bibliography
+  - hermitian-schemes.md:175: citation @PTVV11 is in no bibliography
+  - hermitian-schemes.md:177: citation @PTVV11 is in no bibliography
+  - hermitian-schemes.md:177: citation @PTVV11 is in no bibliography
+  - hermitian-schemes.md:177: citation @PTVV11 is in no bibliography
+  - hermitian-schemes.md:181: citation @PTVV11 is in no bibliography
+  - hermitian-schemes.md:181: citation @PTVV11 is in no bibliography
+  - Higher-Categories-and-Universes.md:153: citation @Nui23 is in no bibliography
+  - Stable-Categories-of-Modules-with-Duality.md:342: citation @COP25 is in no bibliography
+  - Stable-Categories-of-Modules-with-Duality.md:369: citation @DM05 is in no bibliography
+  - coble-surface-structure-and-classification.md:211: citation @All18 is in no bibliography
+  - coble-surface-structure-and-classification.md:349: citation @All18 is in no bibliography
+  - open-problems.md:150: citation @Shi19 is in no bibliography
+  - embeddings-and-overlattices.md:287: citation @CKMZ26 is in no bibliography
+  - embeddings-and-overlattices.md:502: citation @AGM20 is in no bibliography
+  - embeddings-and-overlattices.md:540: citation @AGM20 is in no bibliography
+  - embeddings-and-overlattices.md:625: citation @MS76 is in no bibliography
+  - embeddings-and-overlattices.md:743: citation @Gro17 is in no bibliography
+  - embeddings-and-overlattices.md:774: citation @MS76 is in no bibliography
+  - Hyperbolic-Forms-and-Witt-Classes.md:476: inline citation URL https://doi.org bypasses the bibliography — cite via @key, [@stacks-TAG], or `just cite-nlab`
+  - dynkin-foldings.md:70: inline citation URL https://arxiv.org/abs bypasses the bibliography — cite via @key, [@stacks-TAG], or `just cite-nlab`
+  - integral-affine-structures-dlt-quotients-and-stable-models.md:269: inline citation URL https://stacks.math.columbia.edu bypasses the bibliography — cite via @key, [@stacks-TAG], or `just cite-nlab`
+  - integral-affine-structures-dlt-quotients-and-stable-models.md:271: inline citation URL https://stacks.math.columbia.edu bypasses the bibliography — cite via @key, [@stacks-TAG], or `just cite-nlab`
+  - integral-affine-structures-dlt-quotients-and-stable-models.md:280: inline citation URL https://stacks.math.columbia.edu bypasses the bibliography — cite via @key, [@stacks-TAG], or `just cite-nlab`
+  - proof-strategies-and-research-programs.md:224: inline citation URL https://doi.org bypasses the bibliography — cite via @key, [@stacks-TAG], or `just cite-nlab`
+  - polarizing-divisors-for-coble-moduli.md:672: inline citation URL https://stacks.math.columbia.edu bypasses the bibliography — cite via @key, [@stacks-TAG], or `just cite-nlab`
+  - open-questions.md:134: inline citation URL https://arxiv.org/abs bypasses the bibliography — cite via @key, [@stacks-TAG], or `just cite-nlab`
+  - open-questions.md:135: inline citation URL https://arxiv.org/abs bypasses the bibliography — cite via @key, [@stacks-TAG], or `just cite-nlab`
+  - open-questions.md:136: inline citation URL https://arxiv.org/abs bypasses the bibliography — cite via @key, [@stacks-TAG], or `just cite-nlab`
+  - open-questions.md:137: inline citation URL https://arxiv.org/abs bypasses the bibliography — cite via @key, [@stacks-TAG], or `just cite-nlab`
+  - open-questions.md:138: inline citation URL https://arxiv.org/abs bypasses the bibliography — cite via @key, [@stacks-TAG], or `just cite-nlab`
+  - open-questions.md:139: inline citation URL https://arxiv.org/abs bypasses the bibliography — cite via @key, [@stacks-TAG], or `just cite-nlab`
+  - open-questions.md:140: inline citation URL https://arxiv.org/abs bypasses the bibliography — cite via @key, [@stacks-TAG], or `just cite-nlab`
+  - open-questions.md:141: inline citation URL https://arxiv.org/abs bypasses the bibliography — cite via @key, [@stacks-TAG], or `just cite-nlab`
+  - open-questions.md:142: inline citation URL https://arxiv.org/abs bypasses the bibliography — cite via @key, [@stacks-TAG], or `just cite-nlab`
+  - open-questions.md:145: inline citation URL https://arxiv.org/abs bypasses the bibliography — cite via @key, [@stacks-TAG], or `just cite-nlab`
+  - open-questions.md:146: inline citation URL https://arxiv.org/abs bypasses the bibliography — cite via @key, [@stacks-TAG], or `just cite-nlab`
+  - open-questions.md:147: inline citation URL https://arxiv.org/abs bypasses the bibliography — cite via @key, [@stacks-TAG], or `just cite-nlab`
+  - annotated-bibliography.md:19: @prop:fen-two-zero-cusps names no block in the book — the reference renders as nothing
+  - annotated-bibliography.md:21: @thm:d17-genus-explicit-gluings names no block in the book — the reference renders as nothing
+  - proof-strategies-and-research-programs.md:153: @prop:one-node-saturation names no block in the book — the reference renders as nothing
+  - open-questions.md:104: @qst:general-nef-divisor-models names no block in the book — the reference renders as nothing
+  - open-questions.md:104: @qst:higher-dimensional-ksba-boundaries names no block in the book — the reference renders as nothing
+  - open-questions.md:105: @qst:higher-dimensional-period-compactifications names no block in the book — the reference renders as nothing
+  - open-questions.md:106: @qst:ksba-k-stability-comparison names no block in the book — the reference renders as nothing
+---------------------------------------------------------------------
+Summary: 45 findings, and the set is identical to the one at the base 624bbc4b78 -- diffed after
+sorting, not counted. No finding is on a line this commit touches, and none reports the block's
+citations as naming no block in the book.
+
+=====================================================================
+$ cd writing/.book && DOCS_LINT=1 uvx --from quarto-cli quarto render \
+    coble/heegner-report/coble-heegner-research-report/direct-coble-geometry.md \
+    --to html --output-dir .tmp/lintR
+---------------------------------------------------------------------
+Output created: ../../../.tmp/lintR/coble/heegner-report/coble-heegner-research-report/direct-coble-geometry.html
+---------------------------------------------------------------------
+Exit status 0; no Pandoc diagnostic.
+
+=====================================================================
+Structural checks on the page
+---------------------------------------------------------------------
+block delimiters: 54, all matched (fence depth 0)
+duplicate block ids: none
+blocks in page: 15
+page length: 471 lines (wc -l)
+=====================================================================

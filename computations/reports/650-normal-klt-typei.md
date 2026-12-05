@@ -1,20 +1,32 @@
 # Research #650: normal-klt/Type I restriction
 
-## Result and exact scope
+## Result
 
-`prop:coble-normal-klt-contracted-typei` in `writing/coble/stable-limits/polarizing-divisors-for-coble-moduli.md` states that an actual generic-$U$ contracted endpoint with geometrically integral normal **klt underlying surface** has potential good reduction of its generic canonical K3 cover after finite extension, with Type I period monodromy. Any genuine geometrically integral normal Type II/III endpoint is therefore strictly lc somewhere, and every such germ lies off the effective branch support. This is a necessary search restriction only, with no Type II/III endpoint existence, conductor/component construction, zero-degree argument, or A7/unpolarized completion.
+For every actual generic-$U$ contracted stable family of `thm:coble-two-pair-arcwise-models`, including coefficient traits over extension fields of $\mathbb C$, a geometrically integral normal klt special surface gives potential good reduction of the prescribed generic canonical K3 cover. The pulled-back étale realization has zero monodromy logarithm after unipotent base change. On complex analytic arcs, the actual integral K3 VHS has Type I limiting monodromy.
 
-## Checked primary inputs
+A geometrically integral normal Type II or III endpoint is therefore strictly log canonical somewhere. Every strictly log canonical point lies off the effective branch divisor. Its germ is simple elliptic, cusp, or a finite quotient of one of these types.
 
-- CKM, *Higher Dimensional Complex Geometry*: Definition 6.8 (index-one cover), Proposition 6.7 (finite-discrepancy comparison), Proposition 6.9 (log terminal via free-in-codimension-one quotient), Proposition 6.10 (canonical surface equals Du Val), the index-one-cover argument in Proposition 6.11, and Proposition 6.12 (log terminal/simple elliptic/cusp/quotient). Primary PDF: `research/normal-klt-typei-restriction/work/sources/ckm-1988.pdf`.
-- AE, *Compact moduli of K3 surfaces*: Definition 3.1 and Theorem 3.13, distinguishing Type I from Type II/III by the logarithm of integral monodromy. Primary PDF: `research/normal-klt-typei-restriction/work/sources/ae-2101.12186v3.pdf`.
-- Wahl, *Simultaneous resolution of rational singularities*: the introductory definition requires each fibre's map to be a **minimal** resolution, followed by Brieskorn's stated theorem on versal RDP deformations after Galois base change. Pullbacks at finitely many relevant points and gluing give the simultaneous smooth family; an arbitrary nonminimal Artin output is not called K3. Primary PDF: `research/normal-klt-typei-restriction/work/sources/wahl-1979.pdf`.
-- Stacks Lemma 48.23.3 (0C0Z) for relative dualizing base change, and the repaired proof's relative second-canonical/index-one-cover argument. The cover is flat over the trait, not flat of rank two over the singular surface.
+The proposition is `prop:coble-normal-klt-contracted-typei` in `writing/coble/stable-limits/polarizing-divisors-for-coble-moduli.md`; the current research proof is `research/normal-klt-typei-restriction/proof.md`.
 
-## Proof coverage
+## Proof
 
-The written proof checks all index points, not only a quarter point. It constructs connected normal trait-flat covers, obtains Du Val singularities upstairs, computes Euler characteristic two and $h^1=0$, resolves ordinary fibres to smooth K3 surfaces, and then applies simultaneous RDP resolution. The actual generic Coble VHS is identified with the anti-invariant subsystem of this actual generic K3 VHS by `thm:coble-boundary-integral-vhs`; vanishing integral monodromy then gives Type I by AE Theorem 3.13. It is not inferred from surface invariants alone. The off-support step uses discrepancy $(-1)$, a positive Cartier multiple of the effective branch, and log canonicity; CKM Proposition 6.12 supplies only the stated germ restriction.
+Normality of the fibres, flatness and the uniformizer calculation give a normal total space. The generic relation $2K\sim0$ extends because the reduced integral special fibre is the only vertical prime and is principal. The relative dualizing sheaf therefore defines the algebra $\mathcal O_{\mathcal Z}\oplus\omega_{\mathcal Z/T}$, flat over the trait. Its generic multiplication agrees with that of the prescribed cover after adjoining the square root of their constant ratio.
 
-`python3 scripts/docs_check.py --source` exited 1; its only finding on the touched polarizing page is the same pre-existing inline URL at line 672, with no new finding on the repaired block. See `research/normal-klt-typei-restriction/checks/3-source.out`. `git diff --check` passed. No general render, engineering suite, Lean build, or CI was run. No numerical classification required an additional computation.
+On geometric fibres the cover is $S_2$ and étale in codimension one, hence normal. The index-two point persists under specialization and prevents disconnection. The canonical sheaf upstairs is trivial. The finite-cover discrepancy formula takes klt to klt; integer discrepancies then give canonical, hence Du Val, singularities. Constancy of Euler characteristic gives $\chi=2$, and connectedness and Serre duality give $h^1=0$.
 
-Independent replacement review `smx76ixa0` accepted every direction after complete reports and orchestrator source checking: Wahl/simultaneous resolution (m2), scope/citations (m3), and the repaired cover calculation also independently confirmed in m1/audit-m1.md. The initial minimality and isolated-point defects were repaired before acceptance; see `research/normal-klt-typei-restriction/checks/3-defect.md`. The final ledger gate is `PROVED #3` with model and self checks, recorded in `research/normal-klt-typei-restriction/checks/4-model.md` and `5-read.md`.
+Artin's Theorem 2 gives simultaneous minimal resolution after finite extension. The resulting proper smooth algebraic space has K3 fibres, and its generic fibre is the prescribed K3 surface. Smooth proper base change kills inertia on $\ell$-adic cohomology. Universal Betti--étale comparison identifies this with the realization of the actual K3 local system and its Coble anti-invariant subsystem; complex analytic arcs consequently have finite integral monodromy and Type I limit.
+
+For a normal Type II or III endpoint, non-klt and lc imply strictly lc. The divisor $\bar W_0$ is $\mathbb Q$-Cartier. A discrepancy-$(-1)$ divisor centred on its support has positive valuation on $\bar W_0$, contradicting log canonicity of $(Z_0,\varepsilon\bar W_0)$.
+
+## Primary sources
+
+- Clemens--Kollár--Mori, *Higher Dimensional Complex Geometry*, Definition 6.8 and Propositions 6.7--6.12, pp. 40--42: index-one covers, discrepancies and surface singularities [@CKM88, Definition 6.8 and Propositions 6.7--6.12, pp. 40--42]. Source text and PDF: `research/normal-klt-typei-restriction/work/sources/ckm.txt` and `ckm-1988.pdf`.
+- [@Art74, Introduction and Theorem 2]: the resolution functor uses minimal resolutions on geometric fibres, and rational-double-point families admit simultaneous resolution after finite extension.
+- [@LM18, §2.1, Theorem 2.4 and proof of Proposition 3.1]: proper smooth algebraic-space models, their unramified cohomology, and the Artin simultaneous-resolution step. Source: `research/coble-resolved-contracted-fibres/work/sources/liedtke-matsumoto-1411.4797.txt`.
+- [@stacks-0BV8; @stacks-0C0Z]: relative dualizing flatness and fibre restriction; [@stacks-0C09]: openness of the relatively Gorenstein locus; [@stacks-0B9T]: constancy of Euler characteristic.
+- [@AGV72, Exposé XVI, Theorem 4.1]: Betti--étale comparison on the algebraic complex charts of the universal family.
+- [@AE23, Theorem 3.13]: the monodromy logarithm distinguishes the three Kulikov types. Source: `research/normal-klt-typei-restriction/work/sources/ae.txt`.
+
+## Earlier review records
+
+The acceptance reports in `research/normal-klt-typei-restriction/checks/4-model.md` and `5-read.md` concern the earlier proof in `checks/2-proof.md`. Its claim that Artin's resolutions may be nonminimal is superseded by the source identification above. The current proof also fixes the generic-cover multiplication and the coefficient-trait cohomology comparison. The earlier source-check output, review files and ledger retain their original contents.

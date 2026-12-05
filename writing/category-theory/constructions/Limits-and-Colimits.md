@@ -58,7 +58,7 @@ In an $\infty$-category admitting $J$-shaped colimits, the corresponding structu
 $
 \adj{\operatorname{Fun}(J,\mcc)}{\mcc}{\operatorname{colim}_J}{\Delta}.
 $
-Its mapping-space equivalence is natural in both the diagram and the target. A chosen colimit with its cocone has a contractible space of compatible universal choices. To obtain a strict functor between specified categories presenting the homotopy theory, which representative of the induced map does the construction give for each arrow? How does it preserve composition on the nose, and how does its localization compare with the left adjoint? A list of representatives of the values leaves those questions open [@Lur18c, Def. 7.1.1.18, Tag 05Q9].
+Its mapping-space equivalence is natural in both the diagram and the target [@Lur18c, Definition 7.1.1.18, Tag 05Q9]. The full subcategory of universal cocones is contractible: its objects are initial objects of the $\infty$-category of cocones under the fixed diagram, so [@Lur18c, Corollary 4.7.3.14, Tag 02HM] applies. To obtain a strict functor between specified categories presenting the homotopy theory, which representative of the induced map does the construction give for each arrow? How does it preserve composition on the nose, and how does its localization compare with the left adjoint?
 :::
 
 ## Named shapes {#sec-named-shapes}
@@ -129,7 +129,7 @@ Equivalently $F\colon P\to Q^{\opop}$ is left adjoint to $G\colon Q^{\opop}\to P
 :::
 
 The shapes for products, pullbacks, pushouts, and towers are posets.
-The parallel pair is not a preorder, since it has two distinct morphisms between the same pair of objects; it is obtained instead by the following construction.
+The parallel pair is not a preorder, since it has two distinct morphisms between the same pair of objects; it is the free category on a graph with two parallel edges.
 
 ::: {.definition #def:free-category title="Free categories on graphs" defines="directed graph; underlying graph; free category; insertion"}
 
@@ -212,7 +212,7 @@ $$
 $$
 that is universal among arrows from $\mca^{K}$ to $T$: every pair $(S,\sigma\colon S\circ K\Rightarrow T)$ factors as $\sigma=\eps\cdot(\alpha K)$ for a unique $\alpha\colon S\Rightarrow\operatorname{Ran}_KT$.
 Dually, a *left Kan extension* is a pair $(\operatorname{Lan}_KT,\;\eta\colon T\Rightarrow(\operatorname{Lan}_KT)\circ K)$ universal among arrows from $T$ to $\mca^{K}$ [@Mac98, §X.3].
-When these exist for every $T$, they are the adjoints (@def:adjoint-morphism) of precomposition:
+When these exist for every $T$, they are the adjoints of precomposition:
 $$
 \adj{\mca^{M}}{\mca^{\mcc}}{\operatorname{Lan}_K}{\mca^{K}},
 \qquad

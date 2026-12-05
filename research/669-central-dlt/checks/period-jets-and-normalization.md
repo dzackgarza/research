@@ -5,7 +5,7 @@
 The contact-one period calculation determines only the logarithmic period
 coefficient, hence the exact monodromy logarithm.  It does **not** evaluate the
 Laurent coefficients of the Horikawa branch section in the original projective
-frame. More precisely, the actual construction leaves all higher transverse
+frame. More precisely, the analytic construction leaves all higher transverse
 Taylor jets free while preserving the same contact order and the same displayed
 $N_0$. This is demonstrated below on the very equations used in
 `cusp245_exact_arc.md`, not on another moduli problem.
@@ -23,8 +23,10 @@ sign. No odd scalar twist is involved.
 
 The coordinate change itself is an isomorphism of punctured families, so
 naturality of the integral Betti local systems proves preservation of the full
-generic marking and **exactly** $N_0$, not merely preservation of $H$ and $E$ up
-to an uncomputed marking. No substitution $t=s^r$ is made. Section 4 computes
+generic marking and the supplied logarithm $\mu N_0$, where $\mu=m$ is the
+full algebraic multiplier in `typeii-central-constraint.md`. The contact-one
+analytic family in Sections 1–2 has $N_0$ and requires a separate formal or
+algebraic realization over its original trait. No substitution $t=s^r$ is made. Section 4 computes
 the central components and both involutions. For completeness it also records
 what happens if one starts with an arbitrary unnormalized section of corner
 valuation $n$: the formula is $\delta=n\bmod2$, and odd $n$ cannot be discarded
@@ -218,8 +220,8 @@ $$m'=(\Phi^*)^{-1}\circ m.$$
 This is flat and carries the two fixed involutions, $H$, and $E$ to their stated
 counterparts. Naturality under the deck transformation gives literally the
 same operator on the fixed reference lattice:
-$$\log T'=\log T=N_0.$$
-In particular no unknown finite-order or ramification multiple is introduced.
+$$\log T'=\log T=\mu N_0.$$
+The isomorphism introduces no further finite-order factor or ramification multiplier; it retains those already recorded in the algebraic construction.
 The base parameter is unchanged throughout.
 
 ## 4. Full central branch and involution data
@@ -341,7 +343,7 @@ chamber.
 
 What is now explicit is a same-$K$, $K$-trivial representative of the accepted
 normalized cover, with $v'=0$, $\delta'=0$, central branch $4L_X+4L_Y$, both
-regular actions, and the proof that the marked generic pair and $N_0$ are
+regular actions, and the proof that the marked generic pair and $\mu N_0$ are
 unchanged. The arbitrary-frame parity is separately recorded by
 $\operatorname{ord}a_{00}\bmod2$; it is not needed in the accepted normalized
 presentation.

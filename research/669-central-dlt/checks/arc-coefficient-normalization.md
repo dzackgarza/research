@@ -156,9 +156,10 @@ series for `(1+t h(t))^(1/2)`, lifts it formally. Consequently
    Here `I_dP` is the Horikawa deck involution (not `I_Co`). Since
    `T_Co` is contained in its anti-invariant lattice, `I_dP|T_Co=-id`.
    Thus if the accepted cover has full monodromy
-   `G_0=id_S direct-sum exp(N_0)`, then
+   `G_0=id_S direct-sum exp(mu N_0)`, with `mu` the recorded algebraic
+   multiplier in `typeii-central-constraint.md`, then
    `G_g=G_0` for `delta=0`, whereas for `delta=1`
-   `G_g|T=(-id_T)exp(N_0)`. The latter is not unipotent.
+   `G_g|T=(-id_T)exp(mu N_0)`. The latter is not unipotent.
 
 *Proof of (4).* After absorbing the unit square, the two equations are
 `w^2=t^delta g` and `z^2=g`. On the auxiliary analytic base `t=s^2`, put
@@ -176,8 +177,8 @@ also why contact of the projective period coordinate cannot by itself compute
 the scalar square class.
 
 **Consequence.** One cannot force `delta=0` by multiplying the actual section
-by an odd power of `t` and then claim the same exact-`N_0` family. That
-operation changes unipotent monodromy `exp(N_0)` to `-exp(N_0)` on `T_Co`.
+by an odd power of `t` and then claim the same marked family with logarithm `mu N_0`. That
+operation changes unipotent monodromy `exp(mu N_0)` to `-exp(mu N_0)` on `T_Co`.
 Nor can one manufacture two different central branches by even coefficient
 stripping: Lemma 2(1)--(2) shows that the embedded `V(f_0)` is unchanged.
 Within the fixed presentation, `f_0` and `delta` are genuine data of the
@@ -206,7 +207,7 @@ exist; it does not evaluate them.
 
 `Q(gamma(t))=ct(1+O(t))`, `c != 0`.
 
-This computes unit winding and hence the logarithm `N_0`. The second version,
+This computes unit winding and hence the logarithm `N_0` for that analytic arc. Its formal or algebraic realization over the same trait is a separate requirement; the supplied algebraic family retains the recorded multiplier. The second version,
 `cusp245_exact_arc.md`, section 3.1, chooses the transverse period coordinates
 in the form `x_i=a_iq` and normalizes `q=t`. The tube formula then proves
 `Omega(tau+1)=exp(tilde N)Omega(tau)` and the positivity identity. These are

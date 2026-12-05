@@ -16,7 +16,6 @@ E_{e, a}(v) = v + (ev)\,a - (av)\,e
 .
 $$
 The construction is due to Eichler [@Eic74].
-The pair $(e,a)$ is taken in the rational space $L_\QQ$.
 :::
 
 The pair $(e,a)$ is taken in the rational space $L_\QQ$, so $E_{e,a}$ is an isometry of the rational symmetric bilinear space; it need not preserve $L$. For integral parameters, @prop:eichler-integrality-criterion gives a sufficient condition, which is necessary when $e$ is primitive of divisibility one.
@@ -67,7 +66,7 @@ If this lies in $L$, then $\tfrac12 a^2 e\in L$, and since $e$ is primitive, $\Q
 ::: {.remark #rmk:eichler-transvections}
 
 On an even lattice every $a\in L$ has even square, so @def:eichler-group is the generating family of [@GHS08, §3.3], whose lattice is integral and even by hypothesis.
-@prop:eichler-integrality-criterion is the sharp form of the integrality condition under the primitive divisibility-one hypotheses: [@GHS08, §3.1, Lem. 3.1, eq. (4)] states the transvection as a rational isometry and licenses no integrality claim beyond the formula itself.
+The rational transvection formula is [@GHS08, §3.1, Lem. 3.1, eq. (4)]; @prop:eichler-integrality-criterion gives the integral criterion for primitive vectors of divisibility one.
 :::
 
 ::: {.theorem #thm:eichler-criterion title="The Eichler criterion"}

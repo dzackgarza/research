@@ -112,7 +112,7 @@ Concretely, the condition $h_1=\tau^*h_2$ enforces
 $$
 h(s\otimes t)=\tau_{\mathcal O_{X_{\mathbb C}}}(h(\tau_E^{-1}(t)\otimes\tau_E(s)))\qquad\forall s\in E_J,\ t\in\overline{E_J},
 $$
-with $\tau_E$ as in @def:calculus-conjugate, which on fibers reduces to the well-known identity for Hermitian forms
+with $\tau_E$ as in @def:calculus-conjugate, which on fibers reduces to the identity for Hermitian forms
 $$
 h(s,\overline t)=\overline{h(t,\overline s)}\qquad\forall s\in E,\ \overline t\in\overline E.
 $$
@@ -174,7 +174,7 @@ and the map to the underlying $2$-form is the inclusion of the $2$-forms $\omega
 
 Condition (2) holds if and only if $\omega$ is a symplectic form on the $\mathcal O_X$-module $\mathcal T_X$ (@prop:calculus-metric-perfect). For a smooth scheme this is the symplectic form of [@PTVV11, Introduction], and for a smooth manifold it is the symplectic form of [@Huy05, Exercise 3.1.13].
 
-The definition is stated with $\sigma_{\geq2}\Omega^\bullet_X$ because this is the form that generalizes. Let $k$ be a noetherian ring of residual characteristic zero, let $F$ be a derived Artin stack that is locally of finite presentation over $k$, and let $n\in\mathbb Z$. There is a space $\mathcal A^{2,cl}(F,n)$ of closed $2$-forms of degree $n$ on $F$, with a map to the space $\mathcal A^2(F,n)$ of $2$-forms of degree $n$ [@PTVV11, Definitions 1.8 and 1.12]. For $F=\operatorname{Spec}A$ affine, the homotopy fiber of this map at a $2$-form is its space of keys [@PTVV11, Definition 1.10]. The map is in general not the inclusion of a union of connected components, so a closed $2$-form is a $2$-form together with a key, and "closed" is not a property of a $2$-form. An *$n$-shifted symplectic structure* on $F$ is a closed $2$-form of degree $n$ whose underlying $2$-form induces an isomorphism $T_F\to L_F[n]$ from the dual of the cotangent complex $L_F$ to its shift [@PTVV11, Definition 1.18]. For a smooth scheme $X$ over $k$,
+Let $k$ be a noetherian ring of residual characteristic zero, let $F$ be a derived Artin stack that is locally of finite presentation over $k$, and let $n\in\mathbb Z$. There is a space $\mathcal A^{2,cl}(F,n)$ of closed $2$-forms of degree $n$ on $F$, with a map to the space $\mathcal A^2(F,n)$ of $2$-forms of degree $n$ [@PTVV11, Definitions 1.8 and 1.12]. For $F=\operatorname{Spec}A$ affine, the homotopy fiber of this map at a $2$-form is its space of keys [@PTVV11, Definition 1.10]. The map is in general not the inclusion of a union of connected components, so a closed $2$-form is a $2$-form together with a key, and "closed" is not a property of a $2$-form. An *$n$-shifted symplectic structure* on $F$ is a closed $2$-form of degree $n$ whose underlying $2$-form induces an isomorphism $T_F\to L_F[n]$ from the dual of the cotangent complex $L_F$ to its shift [@PTVV11, Definition 1.18]. For a smooth scheme $X$ over $k$,
 $$
 \mathcal A^{2,cl}(X,n)\simeq|R\Gamma(X,\Omega^{\geq2}_{X/k})[n]|,
 $$
@@ -182,11 +182,11 @@ with $\Omega^2_{X/k}$ in degree $0$. So $\mathcal A^{2,cl}(X,0)$ is the discrete
 :::
 
 ::: {.remark #rmk:calculus-hermitian-riemannian-symplectic title="The Riemannian metric and the Kähler form of an almost Hermitian scheme" defines="Kähler form; $\omega$ of an almost Hermitian scheme"}
-Suppose $(X,g,J)$ is a Riemannian scheme (@def:calculus-metric-module) with an almost complex structure. If $g$ is compatible with $J$ (@rmk:calculus-hermitian-three), then one can define a symplectic form on $\mathcal T_X$ (@def:calculus-symplectic), the associated *Kähler form*,
+Suppose $(X,g,J)$ is a Riemannian scheme (@def:calculus-metric-module) with an almost complex structure, and let $g$ be symmetric (@def:calculus-real-positivity). If $g$ is compatible with $J$ (@rmk:calculus-hermitian-three), then one can define a symplectic form on $\mathcal T_X$ (@def:calculus-symplectic), the associated @rmk:calculus-hermitian-riemannian-symplectic,
 $$
 \omega(u,v):=g(J(u),v),
 $$
-which recovers $g(u,v)=\omega(u,J(v))$. This induces a Hermitian form on $\mathcal T_X$
+which recovers $g(u,v)=\omega(u,J(v))$. This defines a @def:calculus-sesquilinear on $(\mathcal T_X,J)$ by
 $$
 h(u,v):=g(u,v)-i\omega(u,v)=g(u,v)-i\,g(J(u),v)=g(u,v)+i\,g(u,J(v)),
 $$
@@ -194,7 +194,7 @@ which are related by
 $$
 g=\operatorname{Re}(h)=\tfrac12(h+\overline h),\qquad\omega=-\operatorname{Im}(h)=\tfrac i2(h-\overline h),
 $$
-and all of $g,\omega,h$ are compatible with $J$. Thus this determines an almost Hermitian scheme $(X,h,J)$ (@def:calculus-almost-hermitian): under $\eta\colon(\mathcal T_X,J)\to\mathcal T^{1,0}_{X_{\mathbb C}}$ (@rmk:calculus-eigensheaves), $h$ is a Hermitian metric on $\mathcal T^{1,0}_{X_{\mathbb C}}$, twice the metric of @prop:calculus-hermitian-complexification.
+and all of $g,\omega,h$ are compatible with $J$. If $g$ is positive definite (@def:calculus-real-positivity), this determines an almost Hermitian scheme $(X,h,J)$ (@def:calculus-almost-hermitian): under $\eta\colon(\mathcal T_X,J)\to\mathcal T^{1,0}_{X_{\mathbb C}}$ (@rmk:calculus-eigensheaves), $h$ is a Hermitian metric on $\mathcal T^{1,0}_{X_{\mathbb C}}$, twice the metric of @prop:calculus-hermitian-complexification [@Huy05, Lemmas 1.2.15 and 1.2.17].
 
 Conversely, given an almost Hermitian scheme $(X,h,J)$, write $h(u,v):=h(\eta(u)\otimes\overline{\eta(v)})$ for $u,v\in\mathcal T_X$. One can define a compatible Riemannian metric $g=\operatorname{Re}(h)$ and a compatible nondegenerate $(1,1)$-form $\omega=-\operatorname{Im}(h)$. Thus $(X,h,J)$ gives rise to a Riemannian scheme $(X,g)$ with Levi-Civita connection $\nabla_{LC}$ (@thm:calculus-levi-civita), as well as a symplectic form $\omega$ on $\mathcal T_X$. The pair $(X,\omega)$ is a symplectic scheme (@def:calculus-symplectic) if and only if $d\omega=0$ (@rmk:calculus-symplectic-classical), that is, if and only if $(X,h,J)$ is almost Kähler (@def:calculus-kahler).
 

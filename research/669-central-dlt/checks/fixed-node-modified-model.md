@@ -1,5 +1,9 @@
 # The actual arc after the fixed-node modification: exact actions and a relatively ample $B_\kappa$
 
+Write \(\mu N_0\) for the logarithm of the supplied algebraic family, with
+\(\mu=m\) the full multiplier recorded in
+[typeii-central-constraint.md](typeii-central-constraint.md).
+
 ## Status and quantifiers
 
 This is a construction on the **same normalized accepted cusp-245 family**, not a replacement family and not a central-type classification. It proves a bounded modification theorem and a positivity theorem. It does **not** compute the still-unsupplied $(v,\delta,f_0)$ and does **not** assert that the central fibre below is regular or SNC. In particular it is not a claim to have proved ARC-SEMISTABLE.
@@ -48,7 +52,7 @@ $$\mathcal B_\kappa:=\mathcal R+\kappa E
 
 For the actual pair $(f,\delta)$:
 
-1. $\mathfrak X_\delta$ is projective and flat over $R$. Over $K$ it is the accepted resolved K3 fibre, with the same full marked local system and exact logarithm $N_0$. Its central equation is $u^2=0$ if $\delta=1$, and $u^2=\overline f_0\neq0$ if $\delta=0$.
+1. $\mathfrak X_\delta$ is projective and flat over $R$. Over $K$ it is the accepted resolved K3 fibre, with the same full marked local system and exact logarithm $\mu N_0$. Its central equation is $u^2=0$ if $\delta=1$, and $u^2=\overline f_0\neq0$ if $\delta=0$.
 2. $\omega_{\mathfrak X_\delta/R}\simeq\mathcal O_{\mathfrak X_\delta}$. The modification is crepant with respect to the natural trivializing forms on $\mathfrak C^\sharp_\delta$ and $\mathfrak X_\delta$.
 3. Both actual involutions extend regularly and commute. The del Pezzo action is $u\mapsto-u$ over $\operatorname{id}_{\widetilde Y}$. In the exceptional chart it is seen explicitly that the Coble action fixes $E$ pointwise.
 4. The total space is regular over $R[1/t]$. For $\delta=0$ the central scheme $\mathfrak X_{\delta,0}$ is reduced (possibly reducible, nonnormal and highly singular); for $\delta=1$ it is nonreduced. No central SNC assertion is made.
@@ -94,7 +98,7 @@ The blow-up adjunction formula is
 $\omega_{\widetilde Y/R}=b^*\omega_{Y_R/R}(\varepsilon)=L^{-1}(\varepsilon)=M^{-1}$.
 Therefore $\omega_{\mathfrak X_\delta/R}\simeq\mathcal O$, independently of $\delta$ and of the central singularities.
 
-For $t\neq0$, (2.1) is smooth along $E$ because its exceptional conic has the nondegenerate Hessian of the generic node. Away from $E$ the original cover is smooth over the puncture. Hence the total space is regular over $R[1/t]$. Its $K$-fibre is exactly the accepted resolved K3 surface. Gauss--Manin cohomology and its global full marking are unchanged by this $K$-isomorphism, so the logarithm remains exactly the accepted $N_0$, not a multiple.
+For $t\neq0$, (2.1) is smooth along $E$ because its exceptional conic has the nondegenerate Hessian of the generic node. Away from $E$ the original cover is smooth over the puncture. Hence the total space is regular over $R[1/t]$. Its $K$-fibre is exactly the accepted resolved K3 surface. Gauss--Manin cohomology and its global full marking are unchanged by this $K$-isomorphism, so the logarithm remains the supplied $\mu N_0$, with no additional multiplier.
 
 ### 2.3 Central positivity, with no Kulikov chamber hypothesis
 
@@ -147,4 +151,4 @@ The remaining problem is exactly the central geometry of (2.1), together with al
 
 Nothing in the contact-one period construction evaluates the leading coefficients of $f$ or the Hessian specialization $\Phi(0,0,Y)$. Thus this report does not assign $\delta$, $f_0$, component multiplicities, or central singularities. It also does not infer regularity of a future small resolution, nor SNC from relative ampleness.
 
-What is gained on the actual arc is nevertheless unconditional for the normalized input: the fixed node has been resolved equivariantly over the whole trait; the dualizing sheaf is trivial; both actions are explicit; the generic marked pair and exact $N_0$ are preserved with base index one; $B_\kappa$ has an actual relatively ample extension and effective $G$-invariant sections; and the effective fixed root has been retained with exact positive degree. ARC-SEMISTABLE is now a statement about further modifying the displayed central cover, not about finding the chamber or transporting $B_\kappa$ from an unidentified model.
+What is gained on the actual arc is nevertheless unconditional for the normalized input: the fixed node has been resolved equivariantly over the whole trait; the dualizing sheaf is trivial; both actions are explicit; the generic marked pair and exact $\mu N_0$ are preserved with base index one; $B_\kappa$ has an actual relatively ample extension and effective $G$-invariant sections; and the effective fixed root has been retained with exact positive degree. ARC-SEMISTABLE is now a statement about further modifying the displayed central cover, not about finding the chamber or transporting $B_\kappa$ from an unidentified model.

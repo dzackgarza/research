@@ -21,9 +21,7 @@ extend only birationally; this can happen already in Type I when the
 central fiber acquires a $(-2)$-curve. Contracting the $ADE$
 configurations that form its indeterminacy locus makes the involution
 regular on the resulting model. Its quotient is generally dlt rather
-than a Kulikov-type normal crossings model. Thus @def:dlt-model applies
-after the regular action has been obtained; it does not assert that
-every chosen Kulikov model carries one.
+than a Kulikov-type normal crossings model. 
 
 ::: {.definition #def:dlt-involution-pair title="Polarized involution pair" defines="$(K+D)$-trivial polarized involution pair; polarized involution pair; involution pair"}
 

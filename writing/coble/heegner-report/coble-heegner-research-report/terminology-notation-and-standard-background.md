@@ -3,10 +3,10 @@
 ## General conventions {#sec-general-conventions}
 
 The ground field is $\bC$.
-All lattices are free abelian groups of finite rank equipped with a nondegenerate symmetric bilinear form.
+In this chapter, lattices are free abelian groups of finite rank equipped with a nondegenerate symmetric bilinear form.
 The K3 lattice is $L_{K3}=II_{3,19}\cong U^3\oplus E_8^2$, where $E_8$ is negative definite.
 If $M$ is a lattice, then $M(n)$ denotes the same abelian group with its bilinear form multiplied by $n$.
-The orthogonal group preserving a chosen component of the positive cone is denoted $O^+(M)$.
+For a hyperbolic lattice $M$, $O^+(M)$ preserves a chosen component of its positive cone. For signature $(2,n)$, it preserves a chosen component of the space of oriented positive two-planes, equivalently the type-IV domain $\bD(M)$ below.
 
 For an even lattice $M$, its discriminant group and discriminant quadratic form are $A_M=M^*/M$ and $q_M:A_M\too \bQ/2\bZ$.
 
@@ -28,13 +28,13 @@ The cyclic quotient singularity
 \]
 
 has quotient group of order $4$ and canonical index $2$.
-Its canonical index-one cover is the $A_1$-singularity $\bA^2/\{\pm1\}$, not the smooth plane.
-The index-one map $\bA^2/\{\pm1\}\to\bA^2/\mu_4$ has residual involution $(u,v)\mapsto(iu,iv)$; on $A_1=\{ac-b^2=0\}$ with $(a,b,c)=(u^2,uv,v^2)$ this is $(a,b,c)\mapsto(-a,-b,-c)$, fixing the vertex and acting freely elsewhere. It is quasi-étale, not étale, despite having no divisorial branch locus.
-The smooth plane is instead the total space of the degree-$4$ quotient $\bA^2\to\bA^2/\mu_4$. That quotient is likewise quasi-\'etale, with fixed locus only the origin, but is not the index-one cover.
+Its canonical index-one cover is the $A_1$-singularity $\bA^2/\{\pm1\}$.
+The index-one map $\bA^2/\{\pm1\}\to\bA^2/\mu_4$ has residual involution $(u,v)\mapsto(iu,iv)$; on $A_1=\{ac-b^2=0\}$ with $(a,b,c)=(u^2,uv,v^2)$ this is $(a,b,c)\mapsto(-a,-b,-c)$, fixing the vertex and acting freely elsewhere. It is étale away from the vertex.
+The smooth plane is instead the total space of the degree-$4$ quotient $\bA^2\to\bA^2/\mu_4$. Its fixed locus is the origin.
 
 A normal surface is $R_1$ and $S_2$.
 In particular, the $\frac{1}{4}(1,1)$-singularity is normal.
-Nonnormal surfaces can nevertheless occur at the KSBA boundary through conductor self-gluings; this phenomenon is logically separate from the local quotient singularity.
+Nonnormal surfaces can occur at the KSBA boundary through conductor self-gluings.
 
 The terms **index-one cover**, **reflexive power**, **deminormal**, **semi-log-canonical**, and **divisorially log terminal** are used in the standard MMP sense [@KM98; @Kol23a; @Stacks].
 In particular, an slc pair is tested by requiring the normalized pair with conductor to be log canonical, not klt.
@@ -43,9 +43,6 @@ In particular, an slc pair is tested by requiring the normalized pair with condu
 
 A K3 surface is a smooth projective surface $X$ with $K_X\sim0$ and $H^1(X,\mathcal O_X)=0$.
 An Enriques surface is a smooth projective surface $Z$ with $2K_Z\sim0$, $K_Z\not\sim0$, and $q(Z)=0$; see [@CD89; @CDL25].
-
-The word **Coble surface** is used in two closely related senses in the literature.
-To remove ambiguity, this report uses the following notation.
 
 ::: {.definition #def:singular-coble title="singular Coble quotient" defines="singular Coble quotient"}
 A *singular Coble quotient* is a normal rational surface $V^\sharp$ obtained as the quotient of a K3 surface $X^\sharp$ with one $A_1$-singularity by a nonsymplectic involution that fixes the singular point and is otherwise free in codimension one.
@@ -66,7 +63,7 @@ on the classical one-node locus.
 :::
 
 The smooth one-boundary Coble class and the classical locus are distinct: in the terminology of @rmk:coble-class-smooth-antinbicanonical, the latter consists of those surfaces admitting a plane presentation by ten distinct nodes. That additional condition is not part of the preceding singular-quotient definition.
-On the specified one-node locus, the curve $C$ of @sec-anti-bicanonical is the entire unique anti-bicanonical divisor of $\wV$, so $\mu^*(2K_{V^\sharp})=2K_{\wV}+C\sim0$. The singular quotient is therefore numerically $K$-trivial, with $2K_{V^\sharp}\sim0$ by @thm:coble-log-enriques-resolution; it is not asserted that every surface with this local singularity satisfies that global relation. The singular quotient and its resolved cover are distinct objects.
+On the specified one-node locus, the curve $C$ of @sec-anti-bicanonical is the entire unique anti-bicanonical divisor of $\wV$, so $\mu^*(2K_{V^\sharp})=2K_{\wV}+C\sim0$. The singular quotient is therefore numerically $K$-trivial, with $2K_{V^\sharp}\sim0$ by @thm:coble-log-enriques-resolution.
 
 ## Polarizations {#sec-polarization-terminology}
 
@@ -103,7 +100,7 @@ For a negative vector $r\in M$, the reflection is
 w_r(x)=x-\frac{2(x,r)}{r^2}r.
 \]
 
-The vector $r$ is a **root** if $w_r\in O(M)$; equivalently, $2\divisibility(r)\in r^2\bZ$.
+The vector $r$ is a **root** if $w_r\in O(M)$. For primitive $r$, this is equivalent to $2\divisibility(r)\in r^2\bZ$: primitivity makes $\bQ r\cap M=\bZ r$, so the displayed reflection is integral exactly when $2(x,r)/r^2$ is an integer for every $x\in M$.
 
 A **Coxeter chamber** is a fundamental chamber for a reflection group acting on the positive cone.
 Its codimension-one walls are perpendicular to simple roots.

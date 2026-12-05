@@ -53,7 +53,7 @@ Write $\mathbf{EvenLat}_R\hookrightarrow\mathbf{Lat}_R$ for the corresponding re
 
 ::: {.definition #def:signature-subcategories title="Signature subcategories" defines="signature subcategory; $\mathbf{Lat}_R^{\underline s}$; $\mathbf{Def}_{\bZ}^{+}$; $\mathbf{Def}_{\bZ}^{-}$; $\mathbf{Def}_{\bZ}$; $\mathbf{Indef}_{\bZ}$; $\mathbf{Hyp}_{\bZ}$"}
 
-For a signature tuple $\underline s=(s_\sigma)_{\sigma\in\Sigma_\infty(R)}$ of @def:signature, let $\mathbf{Lat}_R^{\underline s}\hookrightarrow\mathbf{Lat}_R$ be the replete full subcategory (@def:property-structure-stuff) of lattices with signature tuple $\underline s$.
+For a signature tuple $\underline s=(s_\sigma)_{\sigma\in\Sigma_\infty(R)}$ of @def:signature, let $\mathbf{Lat}_R^{\underline s}\hookrightarrow\mathbf{Lat}_R$ be the replete full subcategory (@def:property-structure-stuff) of symmetric lattices with signature tuple $\underline s$.
 
 For $R=\bZ$, define
 $$
@@ -181,7 +181,7 @@ For symmetric $b$, the two duals agree, so $(L^\#)^\#=L$ and this is the usual d
 :::
 
 ::: {.proof}
-The left adjoint identifies $D_\ell(P)$ with $P^*=\operatorname{Hom}_R(P,R)$. An element of $D_rD_\ell(P)$ gives an integral functional on $P^*$ by $f\mapsto f_K(x)$. Finite projectivity identifies $P^{**}$ with $P$ (prove this first for finite free modules and then take direct summands); these functionals separate points in $V$. This proves the first identity, and exchanging arguments proves the other. Both mixed terms in the proposed pairing are integral by definition, so it descends. The two radicals vanish by these identities. Each quotient is finite length, and torsion duality preserves its local lengths by @prop:torsion-duality-exact. The two injections into the opposite dual therefore force equal lengths and are isomorphisms. Symmetry identifies the two constructions. These are identities in the fixed rational space, not just abstract module isomorphisms.
+The left adjoint identifies $D_\ell(P)$ with $P^*=\operatorname{Hom}_R(P,R)$. An element of $D_rD_\ell(P)$ gives an integral functional on $P^*$ by $f\mapsto f_K(x)$. Finite projectivity identifies $P^{**}$ with $P$ (prove this first for finite free modules and then take direct summands); these functionals separate points in $V$. This proves the first identity, and exchanging arguments proves the other. Both mixed terms in the pairing are integral by definition, so it descends. The two radicals vanish by these identities. Each quotient is finite length, and torsion duality preserves its local lengths by @prop:torsion-duality-exact. The two injections into the opposite dual therefore force equal lengths and are isomorphisms. Symmetry identifies the two constructions. These are identities in the fixed rational space, not just abstract module isomorphisms.
 :::
 
 ::: {.example #ex:nonsymmetric-discriminant-descent title="Evenness does not supply a discriminant self-pairing"}
@@ -369,7 +369,7 @@ Hence $A_{A_3}^\sharp$ has exponent $4$, whereas a $2$-elementary $\bZ$-module h
 
 ::: {.definition #def:two-witnesses title="Radical and coradical" defines="radical; $\radic(M)$; coradical; $\operatorname{corad}_b(M)$"}
 
-For a symmetric bilinear form $b$ on a finitely generated projective (@def:finitely-generated-projective-module) $R$-module $M$, define its radical and coradical by the exact (@def:exact-complex) sequence
+For a symmetric bilinear form $b$ on a finitely generated projective (@def:finitely-generated-projective-module) $R$-module $M$, define its radical and coradical by the exact (@def:exact-complex) sequence in $R\text{-}\mathbf{Mod}$
 $$
 0
 \too
@@ -400,11 +400,15 @@ $$
 \qquad
 q_M\colon M\surjects M^{\mathrm{nd}}
 $$
-be the radical (@def:two-witnesses) morphism and its cokernel (@def:kernel-cokernel) in $\mathbf{BilMod}_R$:
+be the radical (@def:two-witnesses) inclusion and quotient map of $R$-modules. Equip $M^{\mathrm{nd}}=M/\radic(M)$ with the descended $R$-valued form of @def:nondegenerate-reduction. The sequence
 $$
-0\too\radic(M)\xrightarrow{\rho_M}M\xrightarrow{q_M}M^{\mathrm{nd}}\too0.
+0\too\radic(M)\xrightarrow{\rho_M}M\xrightarrow{q_M}M^{\mathrm{nd}}\too0
 $$
-Then there exists a section
+is exact in $R\text{-}\mathbf{Mod}$. In $\mathbf{BilMod}_R$, the form morphism $(q_M,\id_R)$ is the cokernel (@def:kernel-cokernel) of
+$$
+(\rho_M,0)\colon(\radic(M),0,0)\too(M,R,b).
+$$
+There exists a section
 $$
 s_M\colon M^{\mathrm{nd}}\too M,
 \qquad
@@ -417,11 +421,11 @@ $$
 \isoto
 M
 $$
-is an isomorphism (@def:isomorphism-of-objects) of $R$-valued bilinear modules.
+is an isomorphism (@def:isomorphism-of-objects) of $R$-valued bilinear modules, where the radical summand carries the zero $R$-valued form.
 :::
 
 ::: {.proof}
-The adjoint (@def:adjoint-morphism) factors uniquely through $q_M$:
+The adjoint (@def:polarization) factors uniquely through $q_M$:
 $$
 M\xrightarrow{q_M}M^{\mathrm{nd}}
 \xrightarrow{\overline b^{\sharp}}
@@ -514,12 +518,11 @@ again because $L$ is projective (@def:projective-module).
 
 ::: {.proof}
 
-The long exact sequence is the snake lemma of @thm:diagram-lemmas applied to the coefficient sequence 0 -> R -> K -> K/R -> 0, with the Tor vanishing of @def:ext-tor killing the left term because the lattice is projective. Those vanishings are what the sequence requires.
+Apply the long exact Tor sequence to $0\to R\to K\to K/R\to0$. Localization is flat, so $\Tor_1^R(M,K)=0$; the resulting segment is @eq:module-localization. If $M=L$ is projective, then $\Tor_1^R(L,K/R)=0$ by @def:ext-tor, giving @eq:lattice-localization. Projectivity also makes $\Hom_R(L,-)$ exact, which gives @eq:dual-localization.
 :::
 
 ::: {.theorem #thm:double-complex title="Discriminant comparison via localization"}
-Let $L\in\mathbf{Lat}_R^{\mathrm{nd}}$.
-The adjoint (@def:adjoint-morphism) of the scalar-extended form gives the commutative (@def:operation-axioms) diagram
+Let $L\in\mathbf{Lat}_R^{\mathrm{nd}}$ and put $C_L:=\operatorname{coker}(b^\sharp\colon L\to L^*)$. The left adjoint $b^\sharp$ of @def:polarization and its scalar extension give the commutative (@def:commutative-diagram) diagram
 
 \begin{tikzcd}
 0 \arrow[r] &
@@ -538,7 +541,7 @@ The snake lemma gives
 $$
 0
 \too
-\operatorname{corad}_{b}(L)
+C_L
 \too
 L\tensor_R(K/R)
 \too
@@ -548,14 +551,14 @@ L\tensor_R(K/R)
 $$
 and the canonical isomorphism (@def:isomorphism-of-objects)
 $$
-\operatorname{corad}_{b}(L)
+C_L
 \isoto
 A_L^\sharp.
 $$
-For $R=\bZ$, this gives $U(A_L)=A_L^\sharp\isoto\operatorname{corad}_{b}(L)$.
+When $b$ is symmetric, $C_L=\operatorname{corad}_b(L)$ by @def:two-witnesses. For $R=\bZ$ and symmetric $b$, this gives $U(A_L)=A_L^\sharp\isoto\operatorname{corad}_b(L)$.
 :::
 
 ::: {.proof}
 
-The double complex is the one associated with a resolution of each term, and its total complex computes the same homology (@def:homology) by the standard spectral sequence argument, and the total complex is exact (@def:exact-complex) when the columns are exact (@thm:chain-complexes-abelian).
+Both rows are exact by @thm:localization-les. Nondegeneracy makes $b^\sharp$ injective and $b_K^\sharp$ an isomorphism. The snake lemma (@thm:diagram-lemmas) therefore identifies $\ker\bar b$ with $C_L$ and gives $\operatorname{coker}\bar b=0$, yielding the displayed exact sequence. By the pullback definition of $L^\#$ (@def:metric-dual), $b_K^\sharp$ restricts to an isomorphism $L^\#\to L^*$ carrying $L$ to $b^\sharp(L)$. It induces $A_L^\sharp=L^\#/L\cong L^*/b^\sharp(L)=C_L$. The inverse sends the class of $\varphi\in L^*$ to the class of $(b_K^\sharp)^{-1}(\varphi)$ modulo $L$.
 :::

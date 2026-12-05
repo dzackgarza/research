@@ -51,7 +51,7 @@ Consider the pencil in $\PP^3\times\Delta$ given by
 $$
 x_0x_1x_2x_3=t(x_0^4+x_1^4+x_2^4+x_3^4).
 $$
-For $t=0$ the fiber is the union of the four coordinate planes, with tetrahedral dual complex. The total space is singular at the points where two coordinates vanish and the sum of the fourth powers of the other two vanishes. Each of the six coordinate lines contains four such points, giving $24$ ordinary double points. At one of these points, two vanishing coordinates and a local coordinate for the residual quartic put the equation in the node form $uv=tw$ to first order. A choice of small resolutions yields a smooth semistable model; different choices can be related by flops. With a symmetric distribution of the resolutions, each plane component is blown up at six points, two on each of its three boundary lines. Its dual complex remains the tetrahedron, while the anticanonical components acquire the blowups needed for the triple-point formula. This example is a degree-four K3 degeneration and illustrates the Type III geometry independently of the degree-two construction in @cons:degree-two-k3-affine-sphere.
+For $t=0$ the fiber is the union of the four coordinate planes, with tetrahedral dual complex. The total space is singular at the points where two coordinates vanish and the sum of the fourth powers of the other two vanishes. Each of the six coordinate lines contains four such points, giving $24$ ordinary double points. At one of these points, two vanishing coordinates and a local coordinate for the residual quartic put the equation in the node form $uv=tw$ to first order. A choice of small resolutions yields a smooth semistable model; different choices can be related by flops. With a symmetric distribution of the resolutions, each plane component is blown up at six points, two on each of its three boundary lines. Its dual complex remains the tetrahedron, while the anticanonical components acquire the blowups needed for the triple-point formula. The general fibre has degree four.
 :::
 
 ![The four planes $H_i$ give the vertices of the tetrahedral dual complex; their pairwise lines $L_{ij}$ give its edges and their triple points give its triangular faces.](/rendered/dual_complex.jpg){#fig-tetrahedral-quartic-dual-complex}
@@ -74,7 +74,7 @@ Which further data can be recovered from the integral conjugacy class of $T$ for
 
 ::: {.proposition #prop:kulikov-ias-gluing title="Integral affine gluing from a Type III central fiber"}
 
-Let $\mcx_0=\Union_iV_i$ be a $d$-semistable Type III Kulikov surface, and let $D_i=\Sum_jD_{ij}$ be the cycle of double curves on $V_i$. The dual complex is assembled from the pseudofans (@def:ias-pseudofan) of the anticanonical pairs (@def:anticanonical-pair) $(V_i,D_i)$. Each face is a unit lattice triangle. For consecutive primitive (@def:primitive-embedding) edge vectors $e_{i,j-1},e_{ij},e_{i,j+1}$ in the star (@def:plane-star) of the vertex of $V_i$, the integral affine gluing rule is
+Let $\mcx_0=\Union_iV_i$ be a $d$-semistable Type III Kulikov surface, and let $D_i=\Sum_jD_{ij}$ be the cycle of double curves on $V_i$. The dual complex is assembled from the pseudofans (@def:ias-pseudofan) of the anticanonical pairs (@def:anticanonical-pair) $(V_i,D_i)$. Each face is a unit lattice triangle. For consecutive primitive edge vectors $e_{i,j-1},e_{ij},e_{i,j+1}$ in the star of the vertex corresponding to $V_i$ in the dual simplicial complex, the integral affine gluing rule is
 $$
 e_{i,j-1}+e_{i,j+1}=-D_{ij}^{2}e_{ij}.
 $$

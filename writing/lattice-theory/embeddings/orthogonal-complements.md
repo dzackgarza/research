@@ -1,6 +1,6 @@
 # Orthogonal complements of lattice embeddings {#sec-lattice-orthogonal-complements}
 
-All lattices in this section have symmetric pairing. Exact sequences of underlying modules and categorical cokernels with variable value modules are distinguished as in @prop:bilmod-cokernels.
+All lattices in this section have symmetric pairing.
 
 For $\iota_v\colon\generators{v}_{\bZ}\injects L$, write $\kappa_v\colon v^{\perp_L}\injects L$ for its right orthogonal-complement kernel.
 When $v$ is isotropic, $v^{\perp_L}$ is degenerate with nondegenerate reduction $\qty{v^{\perp_L}}^{\mathrm{nd}}$.
@@ -39,7 +39,7 @@ L_\bQ .
 \end{tikzcd}
 
 Hence $\radic(v^{\perp_L})$ is the pullback (@def:pullback-square) of $\bQ v\injects v^{\perp_{L_\bQ}}$ along $v^{\perp_L}\injects v^{\perp_{L_\bQ}}$, so $\bar{\lambda}_v$ is an isomorphism.
-The form descends because $\mathbb Z v$ pairs to zero in both arguments. With value module $\mathbb Z$ retained, @prop:bilmod-cokernels gives its categorical quotient by $(\mathbb Z v,0,0)$, whose module is the displayed nondegenerate reduction. Its kernel is that same zero-value object. This proves the stated universal properties without an abelian-category assumption.
+The form descends because $\mathbb Z v$ pairs to zero in both arguments. With value module $\mathbb Z$ retained, @prop:bilmod-cokernels gives its categorical quotient by $(\mathbb Z v,0,0)$, whose module is the displayed nondegenerate reduction. Its kernel is that same zero-value object.
 :::
 
 ::: {.proposition #prop:isotropic-complement-embedding title="Splitting an isotropic orthogonal complement"}
@@ -392,7 +392,7 @@ Its image modulo $D(gP)$ is $\rho_L(g)\qty(\hat y+D(P))$, because $g$ preserves 
 The commutativity of the square follows, and restricting to $g\in\Stab_{\Orth(L)}(P)$ gives the stabilizer (@def:group-orbit) statement.
 :::
 
-::: {.corollary #cor:isotropic-reduction-stabilizer title="The exact image of the parabolic stabilizer, and the action on the subquotient"}
+::: {.corollary #cor:isotropic-reduction-stabilizer title="The parabolic stabilizer action on the discriminant subquotient"}
 
 Let the data and hypotheses be those of @thm:isotropic-reduction-discriminant, put $Q_0=\rho_L(\Orth(L))$ for the discriminant representation $\rho_L$ of @def:discriminant-rep, and let
 $$
@@ -400,7 +400,7 @@ C\definedas\ker\qty(\Stab_{Q_0}\qty(D(P))\too\Aut\qty(D(P)^{\perp}/D(P))).
 $$
 Then:
 
-1. the image of $\Stab_{\Orth(L)}(P)$ in $\Orth(A_L)$ is exactly $\rho_L(\Stab_{\Orth(L)}(P))$, and it is contained in $\Stab_{Q_0}(D(P))$; it consists of those elements of the finite stabilizer (@def:group-orbit) that are realised by an integral isometry preserving $P$;
+1. $\rho_L(\Stab_{\Orth(L)}(P))\subseteq\Stab_{Q_0}(D(P))$;
 2. for $g\in\Stab_{\Orth(L)}(P)$ let $\bar g_D$ be the automorphism of $D(P)^{\perp}/D(P)$ induced by $\rho_L(g)$ through the representative action
    $$
    \bar g_D\qty(c+D(P))=\rho_L(g)(c)+D(P),
@@ -415,7 +415,7 @@ Then:
 
 ::: {.proof}
 
-Item 1 is the containment of @thm:isotropic-reduction-discriminant read as a statement about the image, together with the description of $\rho_L$ as the map that records the action on $A_L$.
+For item 1, naturality in @thm:isotropic-reduction-discriminant gives $\rho_L(g)D(P)=D(gP)=D(P)$ whenever $gP=P$.
 For item 2, the commuting square of @thm:isotropic-reduction-discriminant states $\bar g_D\circ\varphi_P=\varphi_{gP}\circ\bar g_Q$; when $g\in\Stab_{\Orth(L)}(P)$ one has $gP=P$ and $gQ=Q$, so it reads $\bar g_D\circ\varphi_P=\varphi_P\circ\bar g_Q$, that is the displayed formula, and composing with $\varphi_P$ identifies the two kernels.
 For item 3, the kernel of $\Stab_{\Orth(L)}(P)\too\Orth(A_Q)$ is $\Stab_{\Orth(L)}(P)\cap\rho_L^{-1}(C)$ by item 2, and it contains $\Stab_{\Orth(L)}(P)\cap\widetilde\Orth(L)$, where $\widetilde\Orth(L)=\ker\rho_L$ is the discriminant kernel of @def:discriminant-rep: those isometries act trivially on $A_L$, hence on every subgroup and subquotient of it, and hence on $A_Q$ by item 2.
 So the action in item 2 is faithful exactly when $\Stab_{\Orth(L)}(P)\cap\rho_L^{-1}(C)=1$, and in particular it fails to be faithful whenever $\Stab_{\Orth(L)}(P)\cap\widetilde\Orth(L)\neq1$.

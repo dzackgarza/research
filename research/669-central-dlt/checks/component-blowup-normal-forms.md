@@ -1,5 +1,9 @@
 # Exact graph-component blow-ups on the strict cusp-245 model
 
+Write \(\mu N_0\) for the logarithm of the supplied algebraic family, with
+\(\mu=m\) the full multiplier recorded in
+[typeii-central-constraint.md](typeii-central-constraint.md).
+
 ## Outcome and scope
 
 This is a **failed-modification certificate**, not a Kulikov chamber.  The
@@ -264,7 +268,7 @@ the blow-up, and it does not repair (3), (5), or (8).
 
 All centres lie over $t=0$, so these failed intermediate models are still
 proper over the same trait and are isomorphisms over the same $K$.  Their
-generic marked pair and exact $N_0$ are unchanged.  This preservation is
+generic marked pair and exact $\mu N_0$ are unchanged.  This preservation is
 not a substitute for the missing central model.
 
 ## 7. Global gluing limit and precise conclusion

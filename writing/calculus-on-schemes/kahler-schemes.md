@@ -23,7 +23,7 @@ A complex $\mathcal O_X$-module $(E,J^E)$ can admit a skew-symmetric bilinear fo
 $$
 \omega\in\operatorname{Hom}_{\mathcal O_X}(E\wedge E,\mathcal O_X)
 $$
-which is compatible with $J^E$, so $\omega(J^E(s),J^E(t))=\omega(s,t)$ for all $s,t\in E$, and such that $g(s,t):=\omega(s,J^E(t))$ defines a Riemannian metric on $E$. Note that $h:=g-i\omega$ thus defines a Hermitian form on $E$ compatible with $J^E$.
+which is compatible with $J^E$, so $\omega(J^E(s),J^E(t))=\omega(s,t)$ for all $s,t\in E$, and such that $g(s,t):=\omega(s,J^E(t))$ defines a Riemannian metric on $E$. Then $g(t,s)=\omega(t,J^E(s))=-\omega(J^E(s),t)=\omega(s,J^E(t))=g(s,t)$. If $g$ is positive definite (@def:calculus-real-positivity), $h:=g-i\omega$ is a Hermitian metric, by the formulas of @rmk:calculus-hermitian-riemannian-symplectic [@Huy05, Lemma 1.2.15].
 
 Let $E$ be finite locally free (@def:finite-locally-free-module) and let $\nabla^E$ be compatible with $g$ (@def:calculus-metric-connection). Then $E$ admits a Kähler structure (@def:calculus-kahler-structure) if and only if $\tilde\nabla^E(\omega)=0$. Indeed $\omega(s,t)=g(J^E(s),t)$, so
 $$

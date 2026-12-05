@@ -100,7 +100,7 @@ K_0(\mathcal Q_{2,W}^{\simeq})
 \cong\bZ\langle[q]\rangle\oplus
 (\bZ/4\bZ)\langle[p]-[q]\rangle.
 $$
-In particular, $[q]$ has infinite order and $[p]-[q]$ has exact order $4$. This computes monoidal $K_0$, not a Grothendieck group associated with an unspecified exact structure.
+In particular, $[q]$ has infinite order and $[p]-[q]$ has exact order $4$.
 :::
 
 ::: {.proof}

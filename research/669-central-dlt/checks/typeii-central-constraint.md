@@ -1,94 +1,236 @@
-# The Type-II central constraint for the accepted exact-$N_0$ arc
+# Fixed divisors on a regular Type II completion
 
-## Scope
+Let \(A=\operatorname{Spec}\mathbf C[[t]]\), with fraction field \(K\), and
+let \(X_K\) be the resolved one-node Horikawa surface in
+[the algebraic cusp-245 construction](../../669-marked-cusp245-arc/work/corrected-cusp245-marking.md).
+Its full logarithm is
+\[
+ N=mN_0,\qquad m=dk\prod_i r_i,
+\]
+where the central-lattice index \(d\), contact \(k\), and ramification
+indices \(r_i\) are those of that construction. The contact-one analytic
+family in
+[global-marking.md](../../669-marked-cusp245-arc/work/global-marking.md)
+has logarithm \(N_0\); a formal or algebraic realization over its original
+trait is a separate requirement.
 
-This note analyses only a smooth, $K$-trivial, reduced-SNC Kulikov completion over the **original** trait. It does not assume that the two generic automorphisms extend to it until that is stated explicitly. The punctured input is the accepted fine marked one-node Horikawa family, with logarithm $N_0$ and the two actual commuting involutions. No base change is made.
+Write \(E_K\) for the covering-fixed exceptional curve and \(R_K\) for the
+ramification curve of the reflected del Pezzo involution. They are smooth
+and geometrically integral, of genera \(0\) and \(8\), respectively
+(@prop:local-operators, @prop:del-pezzo-type-on-the-resolution,
+@prop:tuple-of-the-construction). Their divisor classes satisfy
+\(R_K=2H-E_K\).
 
-The conclusion is a necessary-condition theorem and an exact reduction of the adapted-divisor problem. It is not a construction of the missing equivariant nef Kulikov completion.
+## Primitivity and the number of double curves
 
-## 1. The monodromy invariant is primitive in the full K3 lattice
+Use the null vectors \(\eta,\lambda\) of
+[global-marking.md, §2](../../669-marked-cusp245-arc/work/global-marking.md),
+with \(N_0x=(x,\lambda)\eta-(x,\eta)\lambda\).
 
-Write $\eta$ for the primitive null vector denoted by $u$ or $e'$ in the accepted notes, and write $\lambda$ for their displayed null vector. On $H^2(X_t,\mathbb Z)$,
+**Proposition.** The class of \(\lambda\) in
+\(\eta^\perp/\mathbf Z\eta\), taken in the full K3 lattice, is primitive.
+A Kulikov model with logarithm \(mN_0\) has \(m\) elliptic double curves
+and \(m+1\) components.
 
-$$N_0x=(x,\lambda)\eta-(x,\eta)\lambda,\qquad N_0^2=0\ne N_0.$$
+**Proof.** The vectors of
+[global-marking.md, §§2–3](../../669-marked-cusp245-arc/work/global-marking.md)
+satisfy
+\[
+ N_0x=(x,\lambda)\eta-(x,\eta)\lambda,\qquad
+ \eta^2=\lambda^2=(\eta,\lambda)=0.
+\]
+Suppose \(\lambda=k\mu+c\eta\), with \(k\ge2\) and
+\(\mu\in\eta^\perp\cap L_{K3}\). Then
+\[
+ Mx=(x,\mu)\eta-(x,\eta)\mu,\qquad N_0=kM.
+\]
+Here \(\mu^2=0\), so \(M^2=0\) and \(1+M\) is an integral isometry
+of \(L_{K3}\). It fixes \(S_{\rm Co}\) pointwise and preserves
+\(T_{\rm Co}\), the primitive orthogonal complement. The matrix of
+\(N_0|_{T_{\rm Co}}\) displayed in the cited calculation has entry gcd
+\(2\), so \(k=2\).
 
-AE23, Theorem 3.13, identifies the corresponding monodromy invariant with the class of $\lambda$ in $\eta^\perp/\mathbb Z\eta$. We check that this class has imprimitivity $k=1$ in the **full glued K3 lattice**, not just in $T_{\rm Co}$.
+Compatibility with the discriminant gluing
+\(A_{S_{\rm Co}}\simeq A_{T_{\rm Co}}\) would then make
+\(1+N_0/2\) act trivially on \(A_{T_{\rm Co}}\). But
+\[
+ (N_0/2)(f'/2)=-\lambda/2
+ \equiv (a_2+a_3)/2\not\equiv0
+ \pmod {T_{\rm Co}}
+\]
+in its \(E_8(2)\) discriminant summand. This contradicts the required
+trivial discriminant action and proves primitivity.
 
-Suppose that $\lambda=k\mu$ in $\eta^\perp/\mathbb Z\eta$, with $k\ge2$ integral. Choosing representatives and changing $\mu$ by a multiple of $\eta$ gives
+For \(N=mN_0\), the monodromy invariant is \(m\lambda\), of
+imprimitivity \(m\). Its imprimitivity is the number of double curves
+[@AE23, Theorem 3.13]. The Type II dual complex is an interval
+[@AE23, Proposition 3.3(3)], so it has \(m+1\) vertices. For \(m=1\),
+\[
+ X_0=V_-\cup_D V_+
+\]
+has one smooth elliptic double curve. \(\square\)
 
-$$\lambda=k\mu+c\eta,\qquad Mx:=(x,\mu)\eta-(x,\eta)\mu,\qquad N_0=kM.$$
+## Component exchange and the specialization sign
 
-The formula for $M$ is integral because $\eta$ is primitive null and $\mu\in\eta^\perp$; this is just the standard transvection formula. Equivalently, $M=N_0/k$ is an integral endomorphism of $H^2(X_t,\mathbb Z)$ with $M^2=0$, so $\exp M=I+M$ is an integral isometry. It preserves $S_{\rm Co}$ and $T_{\rm Co}$: $N_0$ (and hence $M$) is zero on the former and preserves the latter over $\mathbb Q$. Since $T_{\rm Co}$ is primitive in the K3 lattice, integrality on $L_{K3}$ now gives $M(T_{\rm Co})\subset T_{\rm Co}$. The displayed integral matrix of $N_0$ on $T_{\rm Co}$ has all entries even and has entries $4,10,14$, so its entry gcd is $2$. Integrality of $M$ on $T_{\rm Co}$ now forces $k\mid2$, hence $k=2$.
+For \(X_0=V_-\cup_DV_+\), the Mayer–Vietoris map to the overlap is the
+difference of the two restrictions. Exchanging \(V_-\) and \(V_+\)
+therefore multiplies the action on the overlap term by \(-1\). Under
+the specialization identification of its \(H^1(D,\mathbf Z)\) term
+with the saturated isotropic plane
+\(I=(\mathbf Z\eta+\mathbf Z\lambda)^{\rm sat}
+\subset H^2(X_t,\mathbf Z)\),
+\[
+ g|_I=
+ \begin{cases}
+  g_D^*,&g(V_\pm)=V_\pm,\\
+  -g_D^*,&g(V_\pm)=V_\mp.
+ \end{cases}
+\]
+This is the alternating-sign convention in the Mayer–Vietoris
+construction of \(I\) [@AE23, §3C, after Definition 3.15].
 
-For $k=2$, the following discriminant argument gives a contradiction. The endomorphism $M$ is zero on $S_{\rm Co,\mathbb Q}$, so $\exp M$ is trivial on $A_{S_{\rm Co}}$. Since $\exp M$ preserves the discriminant-glued K3 lattice, compatibility with the graph isomorphism $A_{S_{\rm Co}}\simeq A_{T_{\rm Co}}$ implies that it is also trivial on $A_{T_{\rm Co}}$. Therefore
+Thus \(g|_I=-1\) permits component exchange with \(g_D^*=1\).
+The two-component Type II degeneration of
+[@AEGS25, Proposition 4.8 and Example 4.16] realizes this case:
+the Enriques involution exchanges the components and restricts to
+a nonzero two-torsion translation on the elliptic double curve.
+Its fixed locus is empty. A nonempty horizontal fixed curve is
+needed for the following argument.
 
-$$M(T_{\rm Co}^{\vee})\subset T_{\rm Co}.$$
+## Specialization of the fixed curves
 
-But $M=N_0/2$ for $k=2$, so this says that $\exp(N_0/2)$ acts trivially on $A_{T_{\rm Co}}$. The accepted direct calculation says precisely the opposite: `global-marking.md`, Section 3, states that the half transvection has nonzero correction $a_2/2+a_3/2$ in the $E_8(2)$ discriminant summand, and hence is not in the discriminant kernel. Its integrality assertion there is on $T_{\rm Co}$ and its dual, not on the full discriminant-glued K3 lattice. Thus $k\ne2$, and $k=1$.
+**Proposition.** Let \(X\to A\) be a proper regular Kulikov model
+with reduced SNC Type II central fibre, and let \(g\) be a regular
+nonsymplectic involution over \(A\). Suppose the generic fixed locus
+contains a smooth geometrically integral curve \(C_K\) of genus
+different from \(1\). Then \(g\) exchanges no two adjacent components
+of \(X_0\). The closure \(F=\overline{C_K}\) is a regular proper flat
+surface over \(A\), and \(F_0\) contains no double curve of \(X_0\).
 
-**Primary-source consequence.** AE23, Theorem 3.13, says verbatim: “When $\lambda^2=0$, its imprimitivity is the number of double curves of $X_0$.” Since $N_0\ne0$ and $N_0^2=0$, every Kulikov model of this exact arc is Type II and has exactly one double curve. AE23, Proposition 3.3(3), says that the dual complex in Type II is “a segment decomposed into subsegments.” Therefore
+**Proof.** The fixed scheme of \(g\) is regular. Indeed, at a fixed
+closed point choose eigenvectors for the action on the cotangent
+space and lift them to regular parameters by averaging with
+\((1\pm g)/2\). In the completed regular local ring, \(g\) changes
+the signs of the negative parameters and fixes the positive ones.
+Its fixed scheme is the regular coordinate subspace on the latter
+parameters. This is the local fixed-locus argument used for
+horizontal fixed-divisor families in [@AET23, proof of Theorem 6.35].
 
-$$X_0=V_-\cup_D V_+,$$
+The closure \(F\) is the horizontal component of this fixed scheme
+containing \(C_K\). It is a regular integral surface, closed in the
+proper model \(X\). Since \(t\) is nonzero on \(F\), it is flat over
+the DVR. Properness makes \(F_0\) nonempty. It is the effective
+Cartier divisor \((t)\) on the regular surface \(F\), hence is
+Cohen–Macaulay and purely one-dimensional.
 
-with two irreducible components and one smooth elliptic double curve $D=V_-\cap V_+$. There are no intermediate elliptic ruled components and no triple points.
+An automorphism of the dual interval either fixes all its vertices
+or reverses their order. If \(g\) exchanges adjacent vertices, it
+reverses the interval across its middle edge. Every component is
+then paired with a different component, so every fixed point of
+\(X_0\) lies on the middle elliptic double curve \(D\). Consequently
+\(\operatorname{Supp}F_0=D\), and \(g\) fixes \(D\) pointwise.
 
-In particular, the one-double-curve assertion in the accepted coordinate-log-stable note is correct on the full K3 lattice, but the discriminant-gluing check above is the needed justification; primitivity only in $T_{\rm Co}$ would not suffice.
+At a point of \(D\), take a branch parameter \(x\), put
+\(y=g^*x\), and choose an invariant parameter along \(D\).
+The SNC equation has the form
+\[
+ t=u\,xy,\qquad u\ \text{a unit}.
+\]
+The fixed surface has equation \(x=y\), so \(t|_F=u x^2\).
+It follows at every point of \(D\) that
+\[
+ F_0=2D
+\]
+as a Cartier divisor on \(F\), with no embedded points. Since
+\(2D\) is the whole fibre,
+\(\mathcal O_D(2D)\simeq\mathcal O_D\) and
+\(\deg\mathcal O_D(D)=0\). The exact sequence
+\[
+ 0\longrightarrow\mathcal O_D(-D)
+ \longrightarrow\mathcal O_{2D}
+ \longrightarrow\mathcal O_D
+ \longrightarrow0
+\]
+therefore gives
+\[
+ \chi(\mathcal O_{F_0})
+ =\chi(\mathcal O_D(-D))+\chi(\mathcal O_D)=0
+\]
+because \(D\) is elliptic and \(\mathcal O_D(-D)\) has degree zero
+[@Stacks, Tag 0AYQ]. Proper flatness gives
+\(\chi(\mathcal O_{C_K})=\chi(\mathcal O_{F_0})\)
+[@Stacks, Tag 0B9T], forcing \(\operatorname{genus}(C_K)=1\), a contradiction.
+Thus adjacent components cannot be exchanged.
 
-## 2. A regular nonsymplectic extension cannot exchange the two components
+If \(g\) preserves a double curve \(D_i\), it preserves its two
+adjacent components individually. A generator \(\sigma\) of
+\(\omega_{X/A}\) satisfies \(g^*\sigma=-\sigma\), since this
+identity holds on the generic fibre. Taking the two successive
+residues of \(dt/t\wedge\sigma\) gives
+\[
+ g_{D_i}^*\vartheta_i=-\vartheta_i
+\]
+for a nonzero holomorphic one-form on \(D_i\), as in
+[@AEGS25, proof of Proposition 4.8]. Thus, after choosing an origin,
+\(g_{D_i}(z)=-z+b_i\), whose fixed set has four points
+(the solutions of \(2z=b_i\)). If \(g\) exchanges \(D_i\) with a
+different double curve, it has no fixed point on \(D_i\), since
+the Type II double curves are disjoint. In either case,
+\(D_i\not\subset F_0\). \(\square\)
 
-Let $g$ be a regular involution of such a Kulikov total space $X\to C$, over $C$, and suppose that on a punctured fibre it is nonsymplectic and satisfies
+For an odd number \(m\) of edges, excluding reversal across the
+middle edge forces \(g\) to preserve every component. For even
+\(m\), reversal about the middle vertex is still possible.
+The proposition excludes adjacent-component exchange in both cases.
 
-$$g\eta=-\eta,\qquad g\lambda=-\lambda.$$
+## The literal two-divisor model
 
-The accepted `unramified-ae-coordinate-log-stable.md`, Proposition 2.1 and its proof, verify these hypotheses for each of the two actual involutions: “each actual $I$ fixes $\alpha,H$ and negates $u,\lambda$.” Both are nonsymplectic on the punctured K3 fibres.
+Assume both actual involutions extend regularly to the same model
+\(X\to A\). Apply the proposition to \(C_K=E_K\), of genus \(0\),
+and to \(C_K=R_K\), of genus \(8\). Their closures
+\(\mathcal E,\mathcal R\) are regular proper flat surfaces and
+Cartier divisors on \(X\). Their central fibres are purely
+one-dimensional and contain no double curve. Type II has no
+triple points. Hence, for \(0<\kappa<1\),
+\[
+ \mathcal B_{\kappa,0}=R_0+\kappa E_0
+\]
+contains no component, double curve, or triple point of \(X_0\).
 
-Choose a trivializing relative canonical $2$-form $\sigma$. Since $K_X\sim_C0$ and $g$ is regular on all of $X$, $g^*\sigma=c\sigma$ for a unit $c$ on the base. On the punctured fibres $c=-1$, hence $c=-1$ globally. Taking residues of $dt/t\wedge\sigma$ gives nonzero logarithmic canonical $2$-forms $\omega_\pm$ on $(V_\pm,D)$. Put $\vartheta_\pm=\operatorname{Res}_D\omega_\pm$; $d$-semistability gives $\vartheta_-=-\vartheta_+$ after identifying $D$ on the two components. This is exactly the residue observation used in AEGS, Proposition 4.8, proof.
+The two closures are \(G\)-invariant: each generic curve is
+preserved by both commuting involutions, and its closure is
+unique. Moreover \(E_0\) is nonempty and
+\(\chi(\mathcal O_{E_0})=1\). These assertions concern the root
+on the regular model. Its image on a stable contraction still
+requires the scheme-theoretic comparison and purity proof of
+[the original problem](../problem.md).
 
-If $g$ preserves the components, then $g^*\omega_\pm=-\omega_\pm$ and hence $g|_D^*\vartheta_\pm=-\vartheta_\pm$. If instead $g$ exchanges them, then $g^*\omega_+=-\omega_-$. Taking residues and using $\vartheta_-=-\vartheta_+$ therefore gives
-$$g|_D^*\vartheta_+=-\vartheta_-=\vartheta_+,$$
-so $g|_D$ preserves a nonzero holomorphic $1$-form. In this exchange case $g|_D$ is consequently a translation and acts as $+1$ on $H^1(D,\mathbb Z)$. On the other hand, functoriality of specialization (equivalently, an equivariant choice of Clemens collapse) and AE23's identification $c_t^*(H^1(D,\mathbb Z))=I$, where $I$ is the saturation of $\mathbb Z\eta+\mathbb Z\lambda$, show that $g|_D$ acts as $-1$ on $H^1(D,\mathbb Z)$. This rules out the exchange case.
+For \(m=1\), both involutions preserve \(V_-\) and \(V_+\), and
+\[
+ \iota_{\rm Co}|_D(z)=-z+b_{\rm Co},\qquad
+ \iota_{\rm dP}|_D(z)=-z+b_{\rm dP}.
+\]
+Their commuting product is translation by
+\(b_{\rm dP}-b_{\rm Co}\), a point of order dividing two.
 
-Hence $g$ preserves each of $V_-$ and $V_+$. The residue identities now give $g|_D^*\vartheta=-\vartheta$ for the nonzero holomorphic $1$-form $\vartheta$. Consequently, after choosing an origin on $D$,
+## Simultaneous regular nef realization
 
-$$g|_D(z)=-z+b.$$
+Construct, over the trait of the algebraic family with its recorded
+logarithm \(mN_0\), one proper regular \(K\)-trivial reduced-SNC
+Kulikov model carrying both regular involutions and on which the
+literal divisor
+\(\mathcal R+\kappa\mathcal E\) is relatively big and nef.
+The proposition then supplies its stratum avoidance. For the
+contact-one analytic family, construct the corresponding realization
+over its original trait with logarithm \(N_0\), including the
+formal or algebraic realization needed to apply a
+\(\mathbf C((t))\)-model theorem.
 
-Such an elliptic involution has exactly four fixed points. This agrees with, but does not assume the extra fixed-locus hypotheses of, AEGS Proposition 4.8.
-
-## 3. Application to the two actual fixed divisors
-
-Assume now that **both** actual involutions extend regularly to the same Kulikov model. Section 2 gives
-
-$$\iota_{\rm Co}|_D(z)=-z+b_{\rm Co},\qquad
-\iota_{\rm dP}|_D(z)=-z+b_{\rm dP},$$
-
-and both preserve $V_-$ and $V_+$. Their commuting product acts on $D$ by the translation $z\mapsto z+b_{\rm dP}-b_{\rm Co}$, of order dividing two.
-
-Let $\mathcal R$ and $\mathcal E$ be the flat closures in $X$ of the actual punctured ramification divisor $R^*$ and covering-fixed exceptional curve $E^*$. They are effective relative Cartier divisors, with nonempty central curves $R_0$ and $E_0$. Each is stable under the group: this holds on the dense punctured family, and the regular action identifies its transform with another closure of the same punctured divisor. Hence the literal sum $\mathcal R+\kappa\mathcal E$ is invariant under both involutions. Closedness of fixed loci gives
-
-$$R_0\subset\operatorname{Fix}(\iota_{\rm dP}),\qquad
-E_0\subset\operatorname{Fix}(\iota_{\rm Co}).$$
-
-If $D$ were contained in the support of $R_0$, then $\iota_{\rm dP}$ would fix every point of $D$, contradicting its exactly four fixed points on $D$. The same argument with $\iota_{\rm Co}$ excludes $D\subset\operatorname{Supp}E_0$. Each component $V_\pm$ has dimension two, while $R_0$ and $E_0$ are purely one-dimensional Cartier divisors on the local complete-intersection surface $X_0$, so neither contains $V_-$ or $V_+$. Type II has no triple points.
-
-For every real $0<\kappa<1$, the literal central cycle
-
-$$B_{\kappa,0}=R_0+\kappa E_0$$
-
-therefore contains **no component, double curve, or triple point of $X_0$**. More precisely, its intersections with $D$ lie in the four-point fixed set of the corresponding elliptic involution. The flat closure of $E^*$ also automatically supplies an effective central specialization of the fixed root; no purity or irreducibility claim is needed.
-
-## 4. Exact remaining failed hypothesis
-
-The argument above does **not** produce a model to which Sections 2–3 apply. The precise missing hypothesis for the requested construction is:
-
-> **Simultaneous regular nef Kulikov filling.** On the original trait, there exists one smooth $K$-trivial reduced-SNC Kulikov completion of the accepted punctured family to which both actual involutions extend regularly and on which the flat class $R+\kappa E$ is relatively big and nef for the chosen $0<\kappa<1$.
-
-Kulikov–Persson–Pinkham/Hassett–Tschinkel supplies an unramified Kulikov model but neither regularity of these two actions nor this nef extension. Shepherd–Barron supplies a nef Kulikov model for a quasipolarization but not regularity of the two given tangent-selected actions. The separately constructed invariant stable section ring is not such a smooth $K$-trivial filling.
-
-If the displayed missing hypothesis is established for the literal divisors $R,E$, then Section 3 supplies their invariant effective adapted sum, its central support-avoidance, and root effectivity without an additional recognizability theorem. The modification is an isomorphism over the punctured trait, so the generic marked pair is unchanged; working over the original trait leaves the logarithm exactly $N_0$, and the two regular extensions commute because they do so generically. If a section change replaces these literal closures, its central support requires a new check. Thus recognizability and stratum avoidance are no longer the first gap for the literal $R+\kappa E$: the first gap is precisely the simultaneous regular nef $K$-trivial filling above.
-
-## Primary sources read
-
-* AE23 (`ae23.txt`), Definition 3.1; Proposition 3.3; Definitions 3.10–3.12; Theorem 3.13; the Clemens-collapse discussion immediately after Theorem 3.13.
-* Hassett–Tschinkel (`ht.txt`), Theorem 35 and its proof, including the Type-II and Shepherd–Barron paragraphs.
-* AEGS (`aegs-primary.txt`), Proposition 4.8 and its proof, specifically the Type-II residue analysis. Its global conclusion is not applied outside its hypotheses; only the residue mechanism is reproduced above.
-* Accepted `global-marking.md`, Sections 2–3, and `unramified-ae-coordinate-log-stable.md`, Proposition 2.1.
+Unipotent monodromy gives same-trait Kulikov existence for an
+algebraic K3 surface [@HT17, Theorem 35]. Nef extension and
+semiampleness are the nonequivariant steps in
+[@AET23, proof of Theorem 3.14; @Laz16, Theorem 2.8].
+Regularity of both actions on one such model, with the prescribed
+literal divisors relatively nef, remains to be proved.
+The full fixed-locus, quotient/conductor, stable-root and gluing
+requirements of [problem.md](../problem.md) also remain.

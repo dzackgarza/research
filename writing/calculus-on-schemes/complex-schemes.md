@@ -1,12 +1,8 @@
 # (Almost) complex schemes {#sec-calculus-complex-schemes}
 
-Much of the material for this page and the following ones can be generalized from [@Hel01, Ch. 8].
-
 ## The complexification {#sec-calculus-complex-setting}
 
 ::: {.convention #conv:calculus-complex-setting title="The complexification $X_{\mathbb C}$" defines="$X_{\mathbb C}$; $\mathcal O_{X_{\mathbb C}}$; complexification of a scheme over $\mathbb R$"}
-In this page and the following ones, we define
-
 - $c\colon\operatorname{Spec}\mathbb C\to\operatorname{Spec}\mathbb R$ is the étale double cover induced by the inclusion $\mathbb R\hookrightarrow\mathbb C\cong\mathbb R[x]/(x^2+1)$ of $\mathbb R$-algebras,
 - $(X,\mathcal O_X)$ is a scheme over $\operatorname{Spec}(\mathbb R)$ where $\mathcal O_X:=C^\infty_X:=C^\infty(X,\mathbb R)$ is the sheaf of smooth real-valued functions on $X$ (@conv:calculus-manifold-as-scheme),
 - $X_{\mathbb C}:=X\times_{\operatorname{Spec}\mathbb R}\operatorname{Spec}\mathbb C$,
@@ -37,13 +33,18 @@ Let $(X,\mathcal O_X)$ be a scheme over $\operatorname{Spec}\mathbb R$ and let $
 $$
 J_E\in\operatorname{End}_{\mathcal O_X}(E),\qquad J_E^2=-\operatorname{id}_E.
 $$
-This induces an $\mathcal O_{X_{\mathbb C}}$-module structure defined by
+It defines an $(\mathcal O_X\otimes_{\mathbb R}\mathbb C)$-module on $X$ by
 $$
 (u+iv).s:=u.s+v.J_E(s)\qquad\forall s\in E,\ \forall u,v\in\mathcal O_X.
 $$
-We call this a *complex $\mathcal O_X$-module* and write it as a pair $(E,J_E)$. It has the same underlying sections as $E$, and when we wish to emphasize the $\mathcal O_{X_{\mathbb C}}$-module structure, we denote it $E_J$.
+Indeed, $\mathcal O_X$-linearity of $J_E$ and $J_E^2=-1$ give
+$$
+(u+vJ_E)(a+bJ_E)=(ua-vb)+(ub+va)J_E,
+$$
+so the action respects multiplication and its unit acts as $\operatorname{id}_E$. We call the pair $(E,J_E)$ a *complex $\mathcal O_X$-module* and denote the resulting module by $E_J$. Its underlying sheaf of abelian groups is $E$. In the setting of @conv:calculus-complex-setting, $\mathcal O_X\otimes_{\mathbb R}\mathbb C=\mathcal O_{X_{\mathbb C}}$ on the same underlying space, so $E_J$ is an $\mathcal O_{X_{\mathbb C}}$-module.
 
 An *almost complex scheme $X_{\mathbb C}$* is a scheme $(X,\mathcal O_X)$ with a complex structure $J$ on its tangent sheaf $\mathcal T_X$ over $(X,\mathcal O_X)$, and we write this as a pair $(X,J)$. We call $J$ an *almost complex structure* on $X$.
+For a smooth real manifold with $\mathcal O_X=C^\infty_X$, this specializes to an almost complex structure on the tangent bundle [@Hel01, Ch. VIII, §1].
 :::
 
 ::: {.remark #rmk:calculus-real-structures title="Real structures and descent" defines="real structure on a $\mathbb C$-scheme; real structure on an $\mathcal O_{X_{\mathbb C}}$-module; $\operatorname{Re}(E)$; $E_{\mathbb C}$; $E_{\mathbb R}$"}
@@ -94,9 +95,11 @@ s&\mapsto\tfrac12(s-i.J(s))
 and
 
 \begin{align*}
-\bar\eta\colon(E,-J)&\to(E^{0,1},-i)\\
+\bar\eta\colon(E,-J)&\to(E^{0,1},i)\\
 s&\mapsto\tfrac12(s+i.J(s)).
 \end{align*}
+
+The second map is complex-linear because $\bar\eta(-J(s))=i.\bar\eta(s)$; both target eigensheaves have the scalar multiplication induced from $\mathcal O_{X_{\mathbb C}}$ [@Huy05, Lemma 1.2.5 and the following paragraph].
 
 Moreover, $\tau\colon X_{\mathbb C}\to X_{\mathbb C}$ induces an $\mathcal O_X$-linear endomorphism $\tau^*\colon\pi^*E\to\pi^*E$, "conjugation", which restricts to an $\mathcal O_X$-linear isomorphism $\tau^*\colon E^{1,0}\to E^{0,1}$.
 :::
@@ -107,7 +110,7 @@ $$
 \mathcal T_{X_{\mathbb C}}:=\pi^*\mathcal T_X\cong\mathcal T^{1,0}_{X_{\mathbb C}}\oplus\mathcal T^{0,1}_{X_{\mathbb C}},\qquad
 \Omega_{X_{\mathbb C}}:=\pi^*\Omega_X\cong\Omega^{1,0}_{X_{\mathbb C}}\oplus\Omega^{0,1}_{X_{\mathbb C}}.
 $$
-On the cotangent sheaf the endomorphism is $\alpha\mapsto\alpha\circ J_{\mathbb C}$, so $\Omega^{1,0}_{X_{\mathbb C}}$ is the annihilator of $\mathcal T^{0,1}_{X_{\mathbb C}}$. We refer to $\mathcal T^{1,0}_{X_{\mathbb C}}$ (resp. $\Omega^{1,0}_{X_{\mathbb C}}$) as the *holomorphic tangent (resp. cotangent) sheaf of $X$*. Moreover, $\mathcal T_{X_{\mathbb C}}$ inherits a conjugation defined by $\overline{s\otimes z}:=s\otimes\bar z$, yielding equalities
+On the cotangent sheaf the endomorphism is $\alpha\mapsto\alpha\circ J_{\mathbb C}$, so $\Omega^{1,0}_{X_{\mathbb C}}$ is the annihilator of $\mathcal T^{0,1}_{X_{\mathbb C}}$. We refer to $\mathcal T^{1,0}_{X_{\mathbb C}}$ as the @rmk:calculus-types and to $\Omega^{1,0}_{X_{\mathbb C}}$ as the @rmk:calculus-types. In the setting of @conv:calculus-complex-setting, these are sheaves of smooth sections of the type-$(1,0)$ bundles [@Huy05, Definitions 2.6.5 and 2.6.7]. Moreover, $\mathcal T_{X_{\mathbb C}}$ inherits a conjugation defined by $\overline{s\otimes z}:=s\otimes\bar z$, yielding equalities
 $$
 \mathcal T^{1,0}_{X_{\mathbb C}}=\overline{\mathcal T^{0,1}_{X_{\mathbb C}}},\qquad
 \Omega^{1,0}_{X_{\mathbb C}}=\overline{\Omega^{0,1}_{X_{\mathbb C}}}.
@@ -129,21 +132,27 @@ d\colon\Omega^{p,q}_{X_{\mathbb C}}\to\textstyle\bigwedge^{p+q+1}\Omega_{X_{\mat
 $$
 has projections to $\Omega^{p+1,q}_{X_{\mathbb C}}$ and $\Omega^{p,q+1}_{X_{\mathbb C}}$, which we call $\partial$ and $\bar\partial$ respectively [@Huy05, Definition 2.6.9]. When $J$ is integrable, $d$ has no other component (@prop:calculus-integrable-criteria).
 
-We define a subsheaf $\mathcal O^h_{X_{\mathbb C}}:=\ker(\bar\partial)$, the sheaf of *holomorphic functions on $X$*, and refer to the $\mathbb C$-scheme $(X_{\mathbb C},\mathcal O^h_{X_{\mathbb C}})$ as an *almost complex manifold*. Later we will see that if $(E,\bar\partial_E)$ is a *holomorphic* $\mathcal O_X$-module, the above splitting induces a splitting $\nabla=\nabla^{1,0}+\nabla^{0,1}$ (@rmk:calculus-compatible-holomorphic).
+We define a subsheaf $\mathcal O^h_{X_{\mathbb C}}:=\ker(\bar\partial)$, the sheaf of *holomorphic functions on $X$*, and refer to the $\mathbb C$-scheme $(X_{\mathbb C},\mathcal O^h_{X_{\mathbb C}})$ as an *almost complex manifold*. For a holomorphic $\mathcal O_X$-module $(E,\bar\partial_E)$, the splitting into types induces $\nabla=\nabla^{1,0}+\nabla^{0,1}$ on a connection (@rmk:calculus-compatible-holomorphic).
+
+For $X$ as in @conv:calculus-complex-setting and $J$ integrable (@def:calculus-integrable), a smooth section $\sum_j a_j\partial/\partial z_j$ of $\mathcal T^{1,0}_{X_{\mathbb C}}$ is a @def:calculus-holomorphic-module exactly when every $a_j$ is holomorphic in local holomorphic coordinates $z_1,\ldots,z_n$ [@Huy05, Definition 2.2.14, Example 2.2.20 and Proposition 2.6.4]. The sheaf of holomorphic $1$-forms is
+$$
+\ker\bigl(\bar\partial\colon\Omega^{1,0}_{X_{\mathbb C}}\to\Omega^{1,1}_{X_{\mathbb C}}\bigr).
+$$
+Indeed, $\bar\partial(\sum_j b_j\,dz_j)=\sum_j\bar\partial(b_j)\wedge dz_j$, which is zero exactly when every $b_j$ is holomorphic [@Huy05, Proposition 2.6.11].
 :::
 
 ::: {.proposition #prop:calculus-holomorphic-functions-local title="The holomorphic functions form a locally ringed space"}
-Let $(X,J)$ be an almost complex scheme with $X$ as in @conv:calculus-complex-setting. The pair $(X_{\mathbb C},\mathcal O^h_{X_{\mathbb C}})$ (@rmk:calculus-types), the underlying space of $X_{\mathbb C}$ with the sheaf $\mathcal O^h_{X_{\mathbb C}}$, is a locally ringed space over $\operatorname{Spec}\mathbb C$.
+Let $(X,J)$ be an almost complex scheme with $X$ as in @conv:calculus-complex-setting. The pair $(X_{\mathbb C},\mathcal O^h_{X_{\mathbb C}})$ (@rmk:calculus-types), the underlying space of $X_{\mathbb C}$ with the sheaf $\mathcal O^h_{X_{\mathbb C}}$, is a locally ringed space over $\operatorname{Spec}\mathbb C$. If $J$ is integrable (@def:calculus-integrable), it is locally isomorphic to an open subset of $\mathbb C^n$ with its sheaf of holomorphic functions.
 :::
 
 ::: {.proof}
-The map $\bar\partial$ is a $\mathbb C$-linear derivation, so its kernel is a sheaf of $\mathbb C$-algebras. Let $f$ be a germ of $\mathcal O^h_{X_{\mathbb C}}$ at $x$ with $f(x)\neq0$. Then $f$ has an inverse in $\mathcal O_{X_{\mathbb C},x}$ (@prop:calculus-complexification-space), and $\bar\partial(f^{-1})=-f^{-2}\bar\partial(f)=0$. Hence the germs that vanish at $x$ form the unique maximal ideal of the stalk. $\square$
+The map $\bar\partial$ is a $\mathbb C$-linear derivation, so its kernel is a sheaf of $\mathbb C$-algebras. Let $f$ be a germ of $\mathcal O^h_{X_{\mathbb C}}$ at $x$ with $f(x)\neq0$. Then $f$ has an inverse in $\mathcal O_{X_{\mathbb C},x}$ (@prop:calculus-complexification-space), and $\bar\partial(f^{-1})=-f^{-2}\bar\partial(f)=0$. Hence the germs that vanish at $x$ form the unique maximal ideal of the stalk. If $J$ is integrable, the Newlander–Nirenberg theorem gives complex coordinate charts inducing $J$ [@Huy05, Theorem 2.6.19]. On each chart, $\ker\bar\partial$ is the sheaf of holomorphic functions [@Huy05, Proposition 2.6.11 with $p=0$]. $\square$
 :::
 
 ## Integrability {#sec-calculus-integrability}
 
-::: {.definition #def:calculus-integrable title="Integrable almost complex structures and complex schemes" defines="integrable almost complex structure; complex scheme"}
-Let $(X,J)$ be an almost complex scheme (@def:calculus-module-complex-structure). We say $J$ is *integrable* if the Lie bracket $[u,v]$ of two holomorphic sections $u,v\in\mathcal T^{0,1}_{X_{\mathbb C}}$ (@rmk:calculus-types) is again a holomorphic section, i.e. $\mathcal T^{0,1}_{X_{\mathbb C}}$ is closed under the bracketing operation on $\mathcal T_{X_{\mathbb C}}$ induced from the bracket (@def:calculus-bracket) on $\mathcal T_X$, i.e.
+::: {.definition #def:calculus-integrable title="Integrable almost complex structures and complex schemes" defines="integrable almost complex structure; integrable|integrable; complex scheme"}
+Let $(X,J)$ be an almost complex scheme (@def:calculus-module-complex-structure). We say $J$ is @def:calculus-integrable if the bracket of local sections of $\mathcal T^{0,1}_{X_{\mathbb C}}$ is again of type $(0,1)$ [@Huy05, Proposition 2.6.17]. In the smooth setting of @conv:calculus-complex-setting these are smooth sections. Equivalently,
 $$
 [\mathcal T^{1,0}_{X_{\mathbb C}},\mathcal T^{1,0}_{X_{\mathbb C}}]_{\mathcal T_{X_{\mathbb C}}}\subseteq\mathcal T^{1,0}_{X_{\mathbb C}}.
 $$
@@ -196,15 +205,13 @@ with $a,b\in\mathcal T_X$, and $a+i.b$ is in $\mathcal T^{0,1}_{X_{\mathbb C}}$ 
 ## Conjugate modules {#sec-calculus-conjugate}
 
 ::: {.definition #def:calculus-conjugate title="Conjugate modules" defines="conjugate structure sheaf; conjugate complex scheme; conjugate $\mathcal O_{X_{\mathbb C}}$-module; conjugate complex $\mathcal O_X$-module; $\tau_E$"}
-The following comes from [@HK24].
-
 Let $(X,J)$ be a complex scheme (@def:calculus-integrable) and let $\tau\colon X_{\mathbb C}\to X_{\mathbb C}$ be the morphism induced by conjugation. We define the *conjugate structure sheaf* $\overline{\mathcal O_{X_{\mathbb C}}}:=\mathcal O_{\overline{X_{\mathbb C}}}:=\tau^*\mathcal O_{X_{\mathbb C}}$ and the *conjugate complex scheme* $\overline X:=(X,\mathcal O_{\overline{X_{\mathbb C}}})$. Note that $\mathcal O_{\overline{X_{\mathbb C}}}$ is an $\mathcal O_{X_{\mathbb C}}$-module by the action $f.\overline g:=\overline{fg}$, and similarly $\mathcal O_{X_{\mathbb C}}$ is an $\overline{\mathcal O_{X_{\mathbb C}}}$-module with action $\overline f.g:=fg$.
 
 More generally, given an $\mathcal O_{X_{\mathbb C}}$-module $E$, the *conjugate $\mathcal O_{X_{\mathbb C}}$-module* is defined as $\overline E:=\tau^*E=E\otimes_{\mathcal O_{X_{\mathbb C}}}\overline{\mathcal O_{X_{\mathbb C}}}$. Similarly, given an $\overline{\mathcal O_{X_{\mathbb C}}}$-module $F$, we define the $\mathcal O_{X_{\mathbb C}}$-module $\overline F:=\tau^*F=F\otimes_{\overline{\mathcal O_{X_{\mathbb C}}}}\mathcal O_{X_{\mathbb C}}$.
 
 Conjugating is an involution in the sense that $\overline{\overline E}=\tau^*\tau^*E=E$, and there is an $\mathcal O_{X_{\mathbb C}}$-linear isomorphism $\tau_E\colon E\to\overline E$, $s\mapsto s\otimes\overline1$, for the action of $\mathcal O_{X_{\mathbb C}}$ on the factor $E$. For the action of $\mathcal O_{X_{\mathbb C}}=\tau^*\mathcal O_{X_{\mathbb C}}$ on the other factor, $\tau_E(f.s)=\bar f.\tau_E(s)$. Given a section $s\in E$, we write its image in $\overline E$ as $\overline s:=\tau_E(s)$.
 
-If $(E,J^E)$ is a complex $\mathcal O_X$-module (@def:calculus-module-complex-structure), we define the *conjugate complex $\mathcal O_X$-module* as $(E,-J^E)$ and denote it by $\overline E$ as a complex $\mathcal O_X$-module and $\overline{E_J}$ as an $\mathcal O_{X_{\mathbb C}}$-module. Note that there is again an $\mathcal O_X$-linear isomorphism $\tau_E\colon E_J\to\overline{E_J}$.
+If $(E,J^E)$ is a complex $\mathcal O_X$-module (@def:calculus-module-complex-structure), we define the *conjugate complex $\mathcal O_X$-module* as $(E,-J^E)$ [@HK24] and denote it by $\overline E$ as a complex $\mathcal O_X$-module and $\overline{E_J}$ as an $\mathcal O_{X_{\mathbb C}}$-module. Note that there is again an $\mathcal O_X$-linear isomorphism $\tau_E\colon E_J\to\overline{E_J}$.
 :::
 
 ::: {.remark #rmk:calculus-conjugation-types title="The conjugation $\tau_E$ in terms of types"}

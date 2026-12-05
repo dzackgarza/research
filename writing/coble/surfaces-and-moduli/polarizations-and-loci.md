@@ -64,7 +64,7 @@ is irreducible: the numerical degree-two component is irreducible,
 and a class of square $2$ cannot be twice an integral class, so
 [@Knu20, Theorem 1.1] applies.
 
-The group $\Aut(Z,[L]_{\operatorname{Pic}})$ of surface automorphisms $g$ with $g^*L\simeq L$ is finite. For sufficiently large $m$, $L^m$ embeds $Z$ in projective space, so this group is an algebraic group of finite type. Its tangent space is $H^0(Z,T_Z)=0$: a vector field would lift to the étale K3 cover, where contraction with a nonzero holomorphic two-form identifies it with a holomorphic one-form, and $h^{1,0}=0$. Thus the group is zero-dimensional and finite in characteristic zero. An automorphism preserving the numerical class $[L]$ permutes $L$ and $L\otimes\omega_Z$, so $\Aut(Z,[L])$ is finite as well. If the moduli object instead retains a line bundle and the arrows include a chosen line-bundle isomorphism, its stabilizer also contains the scalar $\mathbb G_m$: every nonzero scalar acts on $L$ over the identity of $Z$. The finite group just proved is the group after removing those scalar automorphisms. This distinguishes both polarized moduli problems from the unpolarized one, whose surfaces can have infinite automorphism groups [@Ste91, §2]. The unpolarized arithmetic period quotient parametrizes isomorphism classes set-theoretically [@AEH24, Thm. 2.9]; a claim that an associated stack is Deligne–Mumford requires a specified stack and its diagonal, not merely a count of automorphisms.
+The group $\Aut(Z,[L]_{\operatorname{Pic}})$ of surface automorphisms $g$ with $g^*L\simeq L$ is finite. For sufficiently large $m$, $L^m$ embeds $Z$ in projective space, so this group is an algebraic group of finite type. Its tangent space is $H^0(Z,T_Z)=0$: a vector field would lift to the étale K3 cover, where contraction with a nonzero holomorphic two-form identifies it with a holomorphic one-form, and $h^{1,0}=0$. Thus the group is zero-dimensional and finite in characteristic zero. An automorphism preserving the numerical class $[L]$ permutes $L$ and $L\otimes\omega_Z$, so $\Aut(Z,[L])$ is finite as well. If the moduli object instead retains a line bundle and the arrows include a chosen line-bundle isomorphism, its stabilizer also contains the scalar $\mathbb G_m$: every nonzero scalar acts on $L$ over the identity of $Z$. The finite group just proved is the group after removing those scalar automorphisms. This distinguishes both polarized moduli problems from the unpolarized one, whose surfaces can have infinite automorphism groups [@Ste91, §2]. The unpolarized arithmetic period quotient parametrizes isomorphism classes set-theoretically [@AEH24, Thm. 2.9].
 
 For a normal compactification $\overline F^{\mathrm{num}}_{\En,2}$,
 the polarized compactification is its normalization in the finite
@@ -104,14 +104,14 @@ polarized by $U(2)$, of rank two, and
 
 ::: {.proposition #prop:enriques-cover-two-involutions title="The two involutions on the K3 cover of a degree-$2$ polarized Enriques surface"}
 
-Let $Z$ be an Enriques surface (@def:enriques-surface) with a numerical polarization (@def:numerical-polarization) $[\mcl_Z]$ of degree (@def:graded-object) $2$, and let $\pi\colon X\to Z$ be its canonical double cover.
+Let $Z$ be an Enriques surface (@def:enriques-surface) with a numerical polarization $[\mcl_Z]$ of degree $2$ (@def:numerical-polarization), and let $\pi\colon X\to Z$ be its canonical double cover.
 Then the K3 surface $X$ has two commuting involutions: the fixed-point-free **Enriques involution** $\ien$, which is the deck transformation of $\pi$, and the **del Pezzo involution** $\idp$.
 The surface $X$ and both involutions are determined by the pair $(Z,[\mcl_Z])$ [@AEGS25, §2.1, Rem. 2.2].
 :::
 
 ::: {.definition #def:nl-locus-enriques title="Noether–Lefschetz locus \\mathrm{NL}_{S_{\\mathrm{En}}}" defines="Noether–Lefschetz locus; $\mathrm{NL}_{S_{\mathrm{En}}}$; $\sen$; Noether–Lefschetz closure; $B$"}
 
-The moduli space $\fentwo$ of degree-$2$ numerically polarized Enriques surfaces (@def:enriques-surface) maps to the K3 moduli space $\fttz$ via the canonical morphism $j$ of @lem:fen2_normalization. Its map to the scheme-theoretic image is the normalization; an embedding is not asserted. The image lies in the *Noether–Lefschetz locus* $\mathrm{NL}_{S_{\mathrm{En}}}$ defined by the primitive embedding (@def:primitive-embedding) of the *invariant* (algebraic) lattice of $\ien$,
+The moduli space $\fentwo$ of degree-$2$ numerically polarized Enriques surfaces (@def:enriques-surface) maps to the K3 moduli space $\fttz$ via the canonical morphism $j$ of @lem:fen2_normalization. Its map to the scheme-theoretic image is the normalization. The image lies in the *Noether–Lefschetz locus* $\mathrm{NL}_{S_{\mathrm{En}}}$ defined by the primitive embedding (@def:primitive-embedding) of the *invariant* (algebraic) lattice of $\ien$,
 $$
 \sen = E_{10}(2) = U(2)\oplus E_8(2)
 ,
@@ -154,7 +154,7 @@ $$
 ::: {.proof}
 
 The expression for $K_S$ is the blowup formula, and $D\cdot K_S = -3a + \Sum_i b_i$, which vanishes if and only if $\Sum_i b_i = 3a$.
-Since $K_S^2 = 9 - 10 = -1$, the rank-one sublattice $\generators{K_S}\cong\generators{-1}$ is unimodular, so by the unimodular-splitting proposition (@prop:unimodular-splits) it splits (@def:hyperbolic-plane) $\Pic(S)$ and its complement $K_S^{\perp}$ is unimodular of signature $(1, 9)$.
+Since $K_S^2 = 9 - 10 = -1$, the rank-one sublattice $\generators{K_S}\cong\generators{-1}$ is unimodular, so by the unimodular-splitting proposition (@prop:unimodular-splits) it splits (@def:lattice-split) $\Pic(S)$ and its complement $K_S^{\perp}$ is unimodular of signature $(1, 9)$.
 That complement is even: for $D = aH - \Sum_i b_iE_i$ with $\Sum_i b_i = 3a$,
 $$
 D^2 = a^2 - \Sum_i b_i^2 \equiv a^2 - \Sum_i b_i = a^2 - 3a \equiv a(a-1) \equiv 0
@@ -203,9 +203,7 @@ $$
 H^2=1,\quad e_0^2=2,\quad
 h_\Co^2=2,\quad \tilde h_\Co^2=4,\quad h_\Co\cdot C=0.
 $$
-The class $h_\Co$ is big and nef and is not ample. Semiampleness
-and descent to a specified relative contraction are separate
-assertions; they are not included in the definition.
+The class $h_\Co$ is big and nef and is not ample. Relative semiampleness and Cartier descent are established in @thm:coble-relative-degree-two-contraction.
 :::
 
 ::: {.proof}

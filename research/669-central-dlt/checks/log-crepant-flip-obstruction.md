@@ -25,11 +25,13 @@ $R=\mathbf C[[t]]$, with
 $$X=\underline{\operatorname{Spec}}_{\widetilde Y}
   (\mathcal O\oplus M^{-1}u),\qquad u^2=\bar f,\qquad
   M=b^*\mathcal O(2,2)(-\varepsilon).$$
-Its generic fibre, full marking and $N_0$, effective root, and commuting
+Its generic fibre, full marking and $\mu N_0$, effective root, and commuting
 involutions are those of the accepted same-$K$ representative. Its relative
 dualizing sheaf is trivial. All modifications considered below are also
 assumed to be isomorphisms over $K$, so they retain the same generic marked
-pair and exact $N_0$ by the same dense-open identification.
+pair and the supplied $\mu N_0$ by the same dense-open identification.
+Here $\mu=m$ is the algebraic multiplier in `typeii-central-constraint.md`;
+the local exponent $m$ below measures graph tangency.
 
 ## 1. The actual failed local normal forms
 
@@ -198,13 +200,12 @@ shortcut.
 
 A successful continuation must contain a non-small/divisorial operation that
 changes at least one of the negative log discrepancies above. It must still
-end with two central components and one elliptic double curve, since the
-accepted primitive $N_0$ has $N_0^2=0\ne N_0$ and the component-count
-theorem applies to the eventual Kulikov model. If temporary central
-components are extracted to alter the discrepancies, they cannot simply be
-left in a claimed final two-component comparison: their later contraction
-and the transforms of both actual involutions and the fixed root must be
-checked.
+end with $\mu+1$ central components and $\mu$ elliptic double curves:
+$N_0$ is primitive and the supplied algebraic logarithm is $\mu N_0$
+[@AE23, Proposition 3.3(3) and Theorem 3.13]. Every temporary extraction and
+later contraction must be compared with that count and with the transforms
+of both actual involutions and the fixed root. The negative-discrepancy
+obstruction above holds independently of $\mu$.
 
 No component-count theorem, residue calculation, adapted-section theorem,
 normalized conductor formula, global-dlt result, or section-ring contraction

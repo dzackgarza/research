@@ -2,11 +2,20 @@
 
 ## 1. Statement and scope
 
-I construct a genuine punctured one-node K3-cover degeneration with both regular involutions, its polarization and its pointwise-fixed exceptional curve, and with exactly the displayed integral monodromy logarithm. I then complete it over the same completed base, without ramification, so that both involutions remain regular and the fixed curve has an effective central specialization. The transported root is the actual cusp-2 root $\delta=e-f$, not $w_9=e_3-e_2$.
+The original transported root \(\delta=e-f\) and null vector
+\(\lambda\) are realized on the algebraic finite-base-change
+family of [corrected-cusp245-marking.md](corrected-cusp245-marking.md).
+Its full logarithm is \(mN\), with all central, contact and
+ramification factors specified there. Given that algebraic family,
+the graph construction below produces a regular proper flat model
+with both regular involutions and the effective fixed root over
+the same trait, without introducing another base change.
 
-The completion argument gives a regular proper flat model with an effective fixed central cycle. It does **not** assert that this model is an adapted SNC Kulikov divisor model, and does not compute a conductor, a stable log quotient, a section ring, or an AEGS visible-curve configuration. Those stronger geometric conclusions are outside the present single-marking target.
-
-The fine one-node family and the common cusp-root lift are the two corrections to the failed transport. No use is made of the old $w_9$ dictionary, of a bare discriminant computation as a substitute for a family, or of dominance to lift a preselected function-field point.
+This regularization need not be a reduced-SNC Kulikov divisor
+model: it does not assert trivial canonical class, adaptedness,
+or the required stable quotient/conductor comparison. The
+genus-zero root on this regular model must still be compared
+with its stable image in the original problem.
 
 ## 2. Root, plane, and logarithm
 
@@ -52,7 +61,14 @@ N\zeta=4\eta,\qquad Nf'=-2\lambda,\qquad N\eta=N\lambda=0,
 $$
 and all other nonzero values are multiples of $\eta$.
 
-The extension to the full K3 lattice is forced. Indeed, $H$ is flat, so $NH=0$. Since $I_{\rm Co}$ is flat and is $+1$ on $S_{\rm Co}$ and $-1$ on $T_{\rm Co}$, commutation with monodromy implies that $N$ preserves $S_{\rm Co}$ and $T_{\rm Co}$. For $x\in S_{\rm Co}$, skewness gives $Nx\in H^\perp\cap S_{\rm Co}$, which is negative definite. Also $N^2=0$ gives $(Nx,Ny)=-(x,N^2y)=0$. Therefore $N|_{S_{\rm Co}}=0$. The same formula above is meaningful on all of $L_{K3}$ and supplies that integral extension. Direct calculation gives
+Use the same pairing formula on all of \(L_{K3}\). It is integral
+and kills \(S_{\mathrm{Co}}\), since \(\eta,\lambda\in T_{\mathrm{Co}}\).
+For the analytic cyclic descent the full lift is explicitly
+\(\operatorname{id}_S\oplus\exp N_T\). For the algebraic family
+the finite-level construction fixes the full lift before monodromy
+is read. Thus no additional finite action on \(S\) is inferred
+to vanish merely from a logarithm on \(T\).
+Direct calculation gives
 $$
 [N,I_{\rm Co}]=[N,I_{\rm dP}]=0,\qquad N\delta=NH=0.
 $$
@@ -97,89 +113,140 @@ $$
 \boxed{\Omega(z)^2=0,\qquad
 \Omega(z).\overline{\Omega(z)}=4+32\,\operatorname{Im}z.}
 $$
-Also $\Omega,v$ are projectively independent. Thus $N$ is a genuine Hodge-Type II nilpotent orbit generator, and the actual variation has $N(F^p)\subset F^{p-1}$ by Gauss--Manin transversality. These formulae are used to normalize the translation in the next section, not as a replacement for an actual K3 family.
+Also $\Omega,v$ are projectively independent. At an actual K3 period $F^2=\mathbb C\omega$, $F^1=\omega^\perp$, skewness gives $(N\omega,\omega)=0$, hence $NF^2\subset F^1$; the remaining inclusions are automatic. The exact orbit above normalizes a translation, but is not asserted to equal the actual period map.
 
-## 3. An actual arc with exactly $N$
+## 3. The chart arc and the algebraic family
 
-### 3.1 The full-radical and restricted normal coordinates
+The central lattice is computed from the displayed \(N\):
+integrality of \(aN\) forces \(2a\in\mathbb Z\), and the
+half-integral candidate fails the discriminant blocks. Thus
+\[
+ \Gamma_{\mathrm{lab}}\cap\exp(\mathbb RN)
+  =\langle\exp N\rangle.
+\]
+[@AE23, arXiv:2101.12186v3, Proposition 4.13 and Definition 4.14] gives the
+disk-bundle coordinate \(Q=e^{2\pi iz}\) for this subgroup.
+It vanishes on the toroidal zero section, an eight-dimensional
+divisor over the one-dimensional Baily--Borel 245 curve.
 
-AE23, Proposition 4.13 (arXiv:2101.12186v3) embeds the Type II unipotent-quotient period space openly in a punctured holomorphic disk bundle; the central $\mathbb Z$ acts by fibrewise translation. Definition 4.14 fills that bundle by its zero section. Theorem 4.16 uses the nilpotent-orbit theorem for mixed-marked families over a smooth base with smooth discriminant. Here I use those statements only for the local normal coordinate, not to infer the existence of a geometric family.
+In [global-marking.md](global-marking.md), Section 4, a chart
+arc \(Q=t\) is chosen before the residual quotient, with
+punctured image in an actual Horikawa period open. The full
+lift \(\operatorname{id}_S\oplus\exp N_T\) fixes the ample
+class and both involution labels. Unique Torelli endpoint
+isomorphisms satisfy the cyclic cocycle, producing an
+analytic punctured family with this exact oriented
+monodromy. Its marking is based on one fibre and transported
+equivariantly on the universal cover. No freeness of the
+residual quotient or contact-one assertion on its coarse
+image is used.
 
-Set $u=2z$ and $\Theta(u)=\Omega+(u/2)v$. Then
-$$
-\Theta(u+1)=\exp(N/2)\Theta(u),\qquad
-\Theta(u+2)=\exp N\,\Theta(u).
-$$
-Projective independence of $\Omega,v$ excludes a smaller translation becoming scalar on the period. Thus, in the notation of Section 2.3,
-$$
-q=e^{2\pi i u}
-$$
-is the full-radical disk coordinate, while
-$$
-Q=e^{\pi i u},\qquad q=Q^2,
-$$
-is the coordinate on the index-two restricted quotient. The zero section is respectively $q=0$ and $Q=0$. A positively oriented unit $q$-loop lifts $u$ by $1$, with action $\exp(N/2)$; a positively oriented unit $Q$-loop lifts $u$ by $2$, with action **exactly** $\exp N$. At a very general boundary point, residual elements with fixed loci are discarded so that no further orbifold winding enters.
+For the algebraic model below, use instead the actual
+family level cover and proper-graph curve construction in
+corrected-cusp245-marking.md, Section 4. If \(d\) is the
+central subgroup index, \(k\) its curve contact, and the
+later local indices are \(r_i\), then
+\[
+ \log T_{\mathrm{full}}=mN,\qquad m=dk\prod_i r_i .
+\]
+This supplies an algebraic K3 surface and its actual
+involutions over the fraction field of the trait. It does
+not formalize an arbitrary punctured analytic family over
+\(\mathbb C((t))\).
 
-### 3.2 A contact-one branch in this same coordinate
+## 4. Regular finite actions without a further base change
 
-Use a normal semitoroidal compactification $Y$ of the arithmetic period quotient containing the prescribed 245 Type II boundary stratum. Choose a very general point $p$ on that boundary curve, regular on $Y$, at which the residual quotient is a local analytic isomorphism. Let $D$ be the reduced principal zero-section divisor $Q=0$. Let $V$ be a nonempty Zariski-open set of realized one-node periods (the original one-node period theorem supplies one; B24 describes the full fine analytic locus).
+Let \(A_0\) be the resulting DVR, \(F\) its fraction field,
+and \(G\) the finite group generated by the two given
+generic involutions. Let \(\mathfrak X/A_0\) be a proper
+model of the algebraic generic K3 surface, for instance
+the stable model already constructed.
 
-At a regular point of an integral analytic germ, select a tangent line outside $T_pD$ and outside the tangent cone of $Y\setminus V$. Cut out that line by regular equations. This gives an integral curve germ $\gamma$ through $p$, smooth there, with generic point in $V$ and
-$$
-Q\circ\gamma(t)=ct(1+O(t)),\qquad c\neq0.
-$$
-The order is therefore one in **the same** $Q$ used in Section 3.1, not one in an arbitrary reduced boundary equation. After shrinking and deleting finitely many nonactual points, the oriented unit $t$-loop has unit $Q$-winding. Its monodromy is therefore $\exp N$, not zero, $\exp(N/2)$, or $\exp(mN)$ with $m>1$. No finite base change occurs.
+**Graph regularization.**
 
-### 3.3 Pullback of the genuine fully marked tuple family
+1. In \(\mathfrak X^{|G|}_{A_0}\), index the factors by
+   \(g\in G\), and take the scheme-theoretic closure \(Y\)
+   of the generic graph
+   \[
+    x\longmapsto(g^{-1}x)_{g\in G}.
+   \]
+   It is integral and proper. For \(h\in G\), the
+   permutation \((y_g)_g\mapsto(y_{h^{-1}g})_g\) carries
+   this graph to itself and restricts there to \(x\mapsto hx\).
+   Hence it preserves its scheme-theoretic closure.
+2. The integral \(Y\) dominates the trait, so multiplication
+   by its parameter is injective and \(Y\) is flat over
+   \(A_0\). Its generic fibre is the original smooth K3.
+3. Apply functorial desingularization to \(Y\). Temkin's theorem
+   [@Tem12, arXiv:0904.1592v2, Theorem 1.2.1] gives a regular
+   proper modification, unchanged over the regular locus,
+   functorial under regular morphisms. Every automorphism
+   is a regular morphism, so the finite \(G\)-action lifts,
+   with its relations, to the resulting \(\widetilde Y\).
+   This applies both over the algebraic curve trait and
+   over its excellent characteristic-zero completion.
+   The generic fibre is unchanged, and the integral
+   \(\widetilde Y\) remains flat over \(A_0\).
 
-Theorems B24--B25 identify the fine fully marked one-node cover-tuple space with an explicit dense invariant open $O\subset D(T_{\rm Co})$. The actual family over it has resolved one-node K3 covers, both regular involutions, $H$, the prescribed contraction, and the pointwise-cover-fixed rational $(-2)$-curve of class $\delta$. The second involution is the actual reflected rank-three del Pezzo label; no unreflected rank-two transport is used.
+This argument introduces no further extension of \(A_0\).
+It preserves the logarithm \(mN\) already recorded; it does
+not change that integer to one.
 
-Over the punctured branch, take the principal period-marking bundle and its period lift. The lift lies in $O$ because the branch was chosen in the realized one-node open $V$. Pull back the universal tuple family from $O$. Full Torelli identifies deck endpoints uniquely, so the family, both involutions, polarization, contraction, and effective fixed curve descend to the punctured analytic disc. The coarse contracted-pair map agrees with the starting period branch.
+Let \(\overline{\mathcal E}\) be the root closure in
+\(\widetilde Y\). It is integral, horizontal, and Cartier
+on the regular total space. Its central ordinary fibre
+is a complete intersection cut out by the root equation
+and the base parameter, which is a regular sequence.
+It is consequently a pure Cohen--Macaulay curve.
+Proper flatness gives
+\(\chi(\mathcal O_{\overline{\mathcal E}_0})=1\), hence
+arithmetic genus zero. Its fundamental one-cycle is
+nonzero and effective. The fixed scheme is closed, so
+\[
+ \overline{\mathcal E}_0
+   \subset\operatorname{Fix}(\iota_{\mathrm{Co},0}),
+\]
+and the second involution preserves it. The Cartier
+closures of the generic divisor classes also exist on
+this regular model; their nefness is not asserted.
 
-A single reference-fibre full K3 marking $m$ now gives one global marking on the integral local system. Gauss--Manin transport preserves both actions, $H$, and $[\mathcal E^*]=\delta$. By construction of the $Q$-loop and of the marking bundle, its transport is $\exp N$. The simultaneous conditions are therefore
-$$
-m[\mathcal E^*_t]=\delta,\qquad
-N\delta=0,\qquad H.\delta=0,\qquad
-[N,I_{\rm Co}]=0,\qquad N(F^p)\subset F^{p-1}.
-$$
-This is a real equivariant K3-cover family, with no appeal to a preselected dominance lift or to a discriminant calculation as a family.
-
-## 4. Completion without changing $N$, and equivariant root specialization
-
-The descended family is relatively projective (a multiple of the ample class $A=2H-\delta$ gives a linearization). Pass to its generic K3 surface over $\mathbb C((t))$ by formal completion. The integral local system and therefore the presented monodromy are unchanged by completion.
-
-Hassett--Tschinkel, *Rational points on K3 surfaces and derived equivalence*, Theorem 35 (arXiv:1411.6259v2), states directly: a K3 surface over $\mathbb C((t))$ admits a Kulikov model if and only if its monodromy is unipotent. Here $\exp N$ is already unipotent, so the result is over the **present** base, not after $t=s^r$. No scaling of $N$ occurs. AE23, Theorem 3.13 again gives the same nilpotent formula on a Kulikov model; since $N^2=0\neq N$, the central model is Type II.
-
-To retain both regular involutions centrally instead of merely assuming them, use the following regularization. Let $G$ be the finite group generated by the two commuting generic involutions, and let $\mathfrak X/A$ be the proper model just obtained. In the $|G|$-fold fibre product $\mathfrak X^{|G|}_A$, index the factors by $g\in G$ and close the image of
-$$
-x\longmapsto(g^{-1}x)_{g\in G}
-$$
-on the generic fibre. The permutation action of $G$ on the product preserves this closure. The closure is proper and, being integral and dominating the trait, flat. An equivariant resolution of singularities in characteristic zero gives a regular proper flat model on which every element of $G$ acts regularly over $A$, with unchanged generic fibre. Extend the effective polarization divisors on this regular model as Cartier divisors.
-
-Now let $\mathscr E$ be the closure of the pointwise-fixed generic exceptional family. It is integral and flat, and its one-dimensional central fundamental cycle $[\mathscr E_0]_1$ is nonzero and effective. The total fixed scheme of each regular involution is closed, so $\mathscr E$ remains inside the covering fixed scheme and is preserved by the other involution. The effective specialization is therefore invariant and pointwise fixed by the covering action, not merely an abstract lattice class. Its marked transported class is the same horizontal $\delta$.
-
-No purity, irreducibility or arithmetic-genus assertion about $\mathscr E_0$ is needed. Nor does this last step assert reduced SNC or adaptedness of the newly regularized central model; the standard reduced-SNC Kulikov model was used one step earlier only to identify its Type II monodromy independently.
+The central fibre of \(\widetilde Y\) need not be reduced
+SNC, its canonical class need not be trivial, and the
+root need not be adapted to its strata. [@HT17, arXiv:1411.6259v2, Theorem 35] separately gives same-trait Kulikov existence
+for the algebraic generic surface with unipotent monodromy,
+but it does not identify that Kulikov model with this
+regular \(G\)-model. Constructing the required adapted
+equivariant model and comparing the genus-zero root with
+its stable image remain the original requirements.
 
 ## 5. Exact computational record
 
-Source: `cusp245_exact.py` in this member directory. Command:
+The retained arithmetic source is `cusp245_exact.py`. Its earlier command was:
 ```sh
 python3 -u cusp245_exact.py > cusp245_exact.out 2>&1
 ```
-It exited $0$. The code computes the parabolic radical from the root Gram matrix; checks the three cusp labels and saturation; verifies skewness, rank, $N^2$, integrality and the half/squared monodromy; tests every dual generator for discriminant triviality; exhibits the $E_8(2)$ block obstruction for $\exp(N/2)$; and symbolically verifies every Hodge-orbit identity above. The output ends with
+Its saved output records exit status $0$. The code computes the parabolic radical from the root Gram matrix; checks the three cusp labels and saturation; verifies skewness, rank, $N^2$, integrality and the half/squared monodromy; tests every dual generator for discriminant triviality; exhibits the $E_8(2)$ block obstruction for $\exp(N/2)$; and symbolically verifies every Hodge-orbit identity above. The output ends with
 ```text
 Omega and v are linearly independent: PASS
 nilpotent orbit: Omega(z)^2=0, Omega(z).conjugate(Omega(z))=4+32 Im(z): PASS
 ALL EXACT ASSERTIONS PASSED
 ```
 
-The independent `weight_245_check.py` also ran with $26$ checks and no failures. That separate check uses the simpler basis of the same 245 plane,
+The independent `weight_245_check.py` also ran with $26$ checks and no failures. That separate arithmetic example uses the 245 plane generated by
 $$
 \eta_0=e_2-e_4,\qquad
 \nu_0=2(e_0+e_1)+(e_6-e_{14})+(e_7-e_{15}),
 $$
-and verifies full-K3 commutation, root/H polarization, half-generator block mixing, and the nonzero $\operatorname{Gr}_2^W$ argument in coordinates. It is a cross-check, not an additional geometric input.
+and verifies full-K3 commutation, root/H polarization, half-generator block mixing, and the nonzero $\operatorname{Gr}_2^W$ argument in coordinates. It is an arithmetic example. An identification with the prescribed original $\lambda$ requires an explicit full marked transport; none is inferred merely from the same cusp labels.
 
-## 6. What this does not decide
+## 6. The required comparison
 
-This resolves the single compatible-marking condition positively for the corrected common root $\delta$, including exact normal monodromy, both actions and simultaneous fixed-root specialization. It does not prove or disprove existence of every cusp-245 arc, because one concrete arc is sufficient. It does not revive $w_9$, identify the folded node with a full K3 vector, assert a central $C_9,C_{10},C_{11}$ dictionary, or prove the direct Coble quotient, adapted-SNC, conductor, stable-component and section-ring problems.
+The regular graph model carries the actual commuting actions
+and a pure genus-zero fixed root fibre, while the stable
+model carries the relatively ample log class and its
+section-ring comparison. The original question requires
+the appropriate data on the specified final model,
+including its full branch and conductor equation.
+Neither the graph construction nor the nilpotent-orbit
+calculation identifies those models or proves the
+stable-root scheme comparison.

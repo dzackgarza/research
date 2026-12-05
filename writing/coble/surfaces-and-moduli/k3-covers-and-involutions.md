@@ -48,7 +48,6 @@ Thus the induced K3 lattice polarization is by $E_{10}(2)$; the
 period-domain description must also impose the Enriques open locus
 of @prop:enriques-period-domain.
 
-The diagonal model makes the factor of $2$ in the pullback explicit.
 Set $M=U\oplus E_8$ and identify $H^2(X,\ZZ)$ with
 $M\oplus M\oplus U$. In this marking, the Enriques involution acts by
 $$
@@ -58,7 +57,6 @@ Its invariant lattice is the diagonal copy
 $\{(m,m,0):m\in M\}\cong M(2)$, since
 $(m,m,0)^2=2m^2$. Its anti-invariant lattice is
 $\{(m,-m,u):m\in M,\ u\in U\}\cong M(2)\oplus U$.
-The negative sign on the third $U$ is required by these eigenspaces.
 
 ::: {.proposition #prop:k3-cover-p1xp1-involutions title="The K3 double cover of $\PP^1\times\PP^1$ and its involutions"}
 
@@ -122,8 +120,7 @@ Y=\operatorname{Spec}_W(\OO_W\oplus M),\qquad
 X=\operatorname{Norm}(Y\times_W Z).
 $$
 The algebra multiplication is the composite
-$M\otimes M\to M^{[2]}\cong\OO_W$. This specifies the missing
-multiplication data in the degree-two cover. Over $\CC$, rescaling the
+$M\otimes M\to M^{[2]}\cong\OO_W$. Over $\CC$, rescaling the
 chosen trivialization gives an isomorphic cover.
 
 Normalization in the second formula is necessary. Near an $A_1$ point
@@ -208,11 +205,11 @@ $\pi^*B=2R$. The map $q$ is étale and $q^*R_Z=R$
 [@AEGS25, §2.1], so $K_X=q^*K_Z$ and the second covering equality
 follows. On $Y$, $K_Y=(-2,-2)$ and $B=(4,4)$; hence
 $K_Y+(1+\epsilon)B/2=(2\epsilon,2\epsilon)$ has square $8\epsilon^2$.
-Pullback (@def:pullback-square) multiplies intersections by the degree (@def:graded-object) of the cover, which
+Pullback of divisors (@def:pullback-of-divisor) multiplies intersections by the [degree]{.other-sense} of the cover, which
 gives the remaining equalities.
 :::
 
-Let $\mathfrak U$ be the parameter stack on which the square-root line bundle of the universal branch divisor is chosen. Write $\mathcal X$, $\mathcal T$, and $\mathcal S$ for the branch-surface, K3-cover, and Enriques-quotient families over $\mathfrak U$. If $\mathcal B$ is the branch divisor, $\mathcal R$ its ramification preimage, and $\mathcal R_{\mathcal S}$ the reduced image on the Enriques family, the source-native covering square is:
+Let $\mathfrak U$ be the parameter stack on which the square-root line bundle of the universal branch divisor is chosen. Write $\mathcal X$, $\mathcal T$, and $\mathcal S$ for the branch-surface, K3-cover, and Enriques-quotient families over $\mathfrak U$. If $\mathcal B$ is the branch divisor, $\mathcal R$ its ramification preimage, and $\mathcal R_{\mathcal S}$ the reduced image on the Enriques family, the covering square is:
 
 ::: {#fig-horikawa-family-cover-square .figure}
 \input{tikz/dissertation/horikawa-family-cover-square.tex}

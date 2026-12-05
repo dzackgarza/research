@@ -21,7 +21,7 @@ A *closed immersion* is a morphism $f\colon Y\to X$ of schemes (@def:scheme-as-l
 :::
 
 ::: {.definition #def:base-scheme title="Scheme over a base scheme" defines="base scheme; scheme over $S$; $S$-morphism"}
-Let $S$ be a fixed scheme (@def:scheme-as-lrs). A *scheme over $S$* is a scheme $X$ together with a morphism $X\to S$. If $X$ and $Y$ are schemes over $S$, a morphism of $X$ to $Y$ as schemes over $S$, also called an *$S$-morphism*, is a morphism $f\colon X\to Y$ compatible with the given morphisms to $S$ [@Har77, Chapter II, §3]. The scheme $S$ is then a *base scheme*: one is interested in the category of schemes over $S$ [@Har77, Chapter II, §3, base extension].
+Let $S$ be a fixed scheme (@def:scheme-as-lrs). A *scheme over $S$* is a scheme $X$ together with a morphism $X\to S$. If $X$ and $Y$ are schemes over $S$, a morphism of $X$ to $Y$ as schemes over $S$, also called an *$S$-morphism*, is a morphism $f\colon X\to Y$ compatible with the given morphisms to $S$ [@Har77, Chapter II, §3]. The scheme $S$ is the *base scheme* [@Har77, Chapter II, §3, base extension].
 :::
 
 ::: {.definition #def:regular-scheme title="Regular scheme" defines="regular scheme"}
@@ -37,7 +37,7 @@ If $X$ is a quasi-projective variety (@def:projective-variety) and $Y\subset X$ 
 :::
 
 ::: {.definition #def:finite-locally-free-module title="Locally free and finite locally free module" defines="finite locally free module; finite locally free; locally free module; locally free sheaf"}
-Let $(X,\mathcal O_X)$ be a ringed space and let $\mathcal F$ be a sheaf of $\mathcal O_X$-modules. Then $\mathcal F$ is *locally free* if for every point $x\in X$ there exist a set $I$ and an open neighbourhood $x\in U\subset X$ such that $\mathcal F|_U$ is isomorphic to $\bigoplus_{i\in I}\mathcal O_X|_U$ as an $\mathcal O_X|_U$-module. It is *finite locally free* if the index (@def:index) sets $I$ can be chosen finite [@The25, Definition 17.14.1, Tag 01C6].
+Let $(X,\mathcal O_X)$ be a ringed space and let $\mathcal F$ be a sheaf of $\mathcal O_X$-modules. Then $\mathcal F$ is *locally free* if for every point $x\in X$ there exist a set $I$ and an open neighbourhood $x\in U\subset X$ such that $\mathcal F|_U$ is isomorphic to $\bigoplus_{i\in I}\mathcal O_X|_U$ as an $\mathcal O_X|_U$-module. It is *finite locally free* if the index sets $I$ can be chosen finite [@The25, Definition 17.14.1, Tag 01C6].
 :::
 
 ::: {.definition #def:orbifold-quotient-structure title="Quotient orbifold structure" defines="orbifold quotient structure; quotient orbifold structure; quotient orbifold"}
@@ -71,7 +71,7 @@ For a family of polarized K3 surfaces over $S$ with monodromy representation (@d
 :::
 
 ::: {.definition #def:pullback-of-local-system title="Inverse image of a sheaf and pullback of a local system" defines="inverse image sheaf; pullback of a sheaf; pullback of a local system"}
-Let $\pi\colon X\to Y$ be a continuous map and $\mathcal F$ a sheaf on $Y$. The *inverse image* (pullback (@def:pullback-square)) $\pi^{-1}\mathcal F$ is the sheaf on $X$ with $\pi^{-1}\mathcal F(U)=\varinjlim_{\pi(U)\subset V}\mathcal F(V)$, the limit over open $V\subset Y$ containing $\pi(U)$ [@Voi07a, §5.3.2]. Its stalk at $x\in X$ is the stalk (@def:stalk) $\mathcal F_{\pi(x)}$. For a local system $\mathcal F$ on $Y$, locally isomorphic to a constant sheaf of stalk $G$ [@Voi07a, Definition 9.8], the *pullback* $\pi^{-1}\mathcal F$ is again a local system of stalk $G$: if $\mathcal F|_V\cong\underline G_V$, then $\pi^{-1}\mathcal F|_{\pi^{-1}V}\cong\underline G_{\pi^{-1}V}$, since $\pi^{-1}$ takes the constant sheaf to the constant sheaf.
+Let $\pi\colon X\to Y$ be a continuous map and $\mathcal F$ a sheaf on $Y$. The *inverse image* (pullback (@def:pullback-square)) $\pi^{-1}\mathcal F$ is the sheaf associated to the presheaf $U\mapsto\varinjlim_{\pi(U)\subset V}\mathcal F(V)$, with the colimit taken over open $V\subset Y$ containing $\pi(U)$ [@Voi07a, §5.3.2]. Its stalk at $x\in X$ is the stalk (@def:stalk) $\mathcal F_{\pi(x)}$. For a local system $\mathcal F$ on $Y$, locally isomorphic to a constant sheaf of stalk $G$ [@Voi07a, Definition 9.8], the *pullback* $\pi^{-1}\mathcal F$ is again a local system of stalk $G$: if $\mathcal F|_V\cong\underline G_V$, then $\pi^{-1}\mathcal F|_{\pi^{-1}V}\cong\underline G_{\pi^{-1}V}$, since $\pi^{-1}$ takes the constant sheaf to the constant sheaf.
 :::
 
 ::: {.definition #def:primitive-cohomology title="Primitive cohomology" defines="primitive cohomology; primitive cohomology of a Kähler manifold"}

@@ -9,10 +9,6 @@ tags:
 
 # The nodal Enriques moduli program {#sec-nodal-enriques-moduli-program}
 
-The precise source hypotheses and the proved replacements used here are compared in @sec-cited-input-comparison-mechanisms.
-
-The [comparison of hypotheses](#sec-lattice-comparison-hypotheses) relates this chapter’s integral, categorical and geometric comparison problems to their exact source theorems.
-
 ## Setting
 
 ::: {#def:nodal-enriques-surface .definition title="Nodal and unnodal" defines="nodal Enriques surface; unnodal Enriques surface"}
@@ -43,7 +39,7 @@ Fix an $\Orth(E_{10})$-orbit of a primitive positive class $h\in E_{10}$. For a 
 A @term:def:nodal-enriques-line-bundle-family of type $h$ is $(Y\to B,L)$ with $Y\to B$ a @term:def:nodal-enriques-family and $L$ a relatively ample line bundle whose numerical class has type $h$. Its stack is $\mcM_{\Nod,h}^{\mathrm{lb}}$; an isomorphism includes an isomorphism of the line bundles. Sending $L$ to its relative Picard class, and then to its numerical class, gives forgetful morphisms to the relative-Picard-class problem and to $\mcM_{\Nod,h}^{\mathrm{num}}$. Scalar automorphisms of $L$ are retained in the first stack. A section of the relative Picard sheaf is not the choice of a representing line bundle on $Y$.
 :::
 
-The fibrewise polarized and numerically polarized objects are those of [@GH15, §§1 and 3]. These working family definitions fix the data for the comparisons below; none includes a requirement that the chosen ample class be invariant under all automorphisms of the surface after forgetting the class.
+The fibrewise polarized and numerically polarized objects are those of [@GH15, §§1 and 3]. Isomorphisms of polarized objects preserve the chosen class.
 
 ::: {.proposition #prop:nodal-enriques-period-locus title="The nodal period locus"}
 
@@ -103,7 +99,7 @@ $$
 \longrightarrow\Orth^+(T_{\Nod})\right),
 \qquad T_{\Nod}=v^{\perp\ten},
 $$
-and, for numerical type $h$, with the corresponding image from $\operatorname{Stab}_{\Gamma_h^+}(\ZZ v)$, where $\Gamma_h^+$ is the polarized Enriques group of [@GH15, §3, equation (5)]. Distinguish preservation of $v$, of its line, and of a chosen curve; identify the period open set and any central or Weyl quotient. Determine rather than assume equality with $\Orth^+(T_{\Nod})$ or its discriminant kernel.
+and, for numerical type $h$, with the corresponding image from $\operatorname{Stab}_{\Gamma_h^+}(\ZZ v)$, where $\Gamma_h^+$ is the polarized Enriques group of [@GH15, §3, equation (5)]. Distinguish preservation of $v$, of its line, and of a chosen curve; identify the period open set and any central or Weyl quotient. Determine whether these groups equal $\Orth^+(T_{\Nod})$ or its discriminant kernel.
 :::
 
 ::: {.question #qst:nodal-cusp-incidence title="Integral cusp classification for the correct nodal groups"}
@@ -121,7 +117,7 @@ Research: [research#873](https://github.com/dzackgarza/research/issues/873), [re
 
 For the degree-two numerical problem, specify the actual nodal locus inside the AEGS family of Enriques stable pairs and construct its reduced closure and normalization. Determine how smooth quasipolarized nodal surfaces, their ADE contractions, and the ample models in [@AEGS25, §2] compare on families. State which data the stable pair remembers and whether its normalization is the compactification of the same moduli problem identified above.
 
-For every cusp and admissible monodromy invariant $\lambda$, use the polarized integral-affine construction and the equivariant Kulikov/dlt models of [@AEGS25, §4] to determine the stable pair, its gluing data, and its stratum. Identify the relevant and irrelevant walls by constancy of the stable combinatorial type; prove compatibility at one-dimensional cusps and determine the semifan of the normalized closure. The full nodal programme also requires the forgetful comparison with $\mcM_{\Nod}$; constructing only the lattice embedding or the degree-two arithmetic locus does not settle it.
+For every cusp and admissible monodromy invariant $\lambda$, use the polarized integral-affine construction and the equivariant Kulikov/dlt models of [@AEGS25, §4] to determine the stable pair, its gluing data, and its stratum. Identify the relevant and irrelevant walls by constancy of the stable combinatorial type; prove compatibility at one-dimensional cusps and determine the semifan of the normalized closure. Compare the resulting compactification with $\mcM_{\Nod}$ under the forgetful morphism.
 :::
 
 ::: {.proposition #prop:nodal-transcendental-not-two-elementary title="$T_{\Nod}$ is not $2$-elementary"}
@@ -170,7 +166,7 @@ This supplies an arithmetic method for the full-group nodal quotient. For a smal
 1. Let $Q$ be the quadratic form of rank $10$ of the Dynkin diagram $T_{2,4,6}$, let $W$ be its Weyl group (@def:weyl-group), and let $\overline W(2)$ be the unique normal subgroup of $W$ that contains the $2$-congruence subgroup $W(2)$ and has $W/\overline W(2)\cong\mathrm{Sp}(8,\mathbb F_2)$.
    Over an algebraically closed field (@def:algebraically-closed-field) of characteristic $p\notin\theset{2,3,5,7,17}$, the automorphism group (@def:endomorphism-monoid) of a generic nodal (@def:nodal-enriques-surface) Enriques surface (@def:enriques-surface) is isomorphic to $\overline W(2)$, and any two nonsingular rational curves on a generic nodal Enriques surface differ by an automorphism of the surface [@CD85, Thms. 1 and 3].
 
-2. Every classical nodal Enriques surface $X$ is a Reye congruence: $X$ has a Fano polarization (@def:numerical-polarization) $H$ whose morphism $\varphi_H\colon X\to\PP^5$ maps $X$ onto a nondegenerate surface of degree (@def:graded-object) (@def:numerical-polarization) $10$ and factors through a smooth quadric hypersurface [@MMV24, Def. 3.1 and Thm. 1.1].
+2. Every classical nodal Enriques surface $X$ is a Reye congruence: $X$ has a Fano polarization (@def:numerical-polarization) $H$ whose morphism $\varphi_H\colon X\to\PP^5$ maps $X$ onto a nondegenerate surface (@def:nondegenerate-projective-variety) of [degree]{.other-sense} $10$ and factors through a smooth quadric hypersurface [@MMV24, Def. 3.1 and Thm. 1.1].
 
 3. Let $S$ be the nodal Enriques surface of a quartic symmetroid $D\subset\PP^3$, let $X$ be the nodal quartic double solid ramified in $D$, and let $X^+$ be a small resolution of $X$.
    Let $\mathcal A_S\subset D^b(S)$ be the orthogonal subcategory of the completely orthogonal exceptional collection $\theset{\mathcal O_S(-F_i^+)}_{i=1}^{10}$, where $F_i^+$ is a multiple fiber of the $i$-th of the ten elliptic pencils on $S$.

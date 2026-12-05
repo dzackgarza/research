@@ -87,7 +87,7 @@ $$
 \iso
 \lkt.
 $$
-A global marking trivializes the integral local system; monodromy below is therefore defined first for an arbitrary object of $F_{\Kthree}$, using only a marking of one chosen fiber.
+A global marking trivializes $\bV_f$ and hence its monodromy representation.
 
 For any lattice $L$, write
 $$
@@ -110,7 +110,7 @@ $$
 where $0\neq\omega_s\in H^{2,0}(X_s)$.
 The notation $[\omega]$ always denotes the projective class of a nonzero holomorphic symplectic form (@def:calculus-symplectic) after the relevant marking.
 
-Now let $f\in F_{\Kthree}(S)$, choose $s_0\in S$, and choose a marking of the single fiber
+Let $f\in F_{\Kthree}(S)$, choose $s_0\in S$, and choose a marking of the single fiber
 $$
 \eta_{s_0}\colon
 H^2(X_{s_0},\ZZ)\iso\lkt.
@@ -140,9 +140,9 @@ $$
 \iscontainedin
 \Orth(\lkt).
 $$
-Thus monodromy is attached to the local system $\bV_f$; the marking only identifies its fiber with the fixed lattice $\lkt$.
 
-Finally, define
+
+Define
 $$
 \operatorname{Mon}(\lkt)
 $$
@@ -220,7 +220,7 @@ $$
 \cong
 \generators{-2d}\oplus U^2\oplus E_8^2.
 $$
-Thus $\lkttd$ is the degree-$2d$ primitive K3 lattice already used for $\ftd$.
+
 
 For a connected complex manifold $S$, an object of $\ftd(S)$ is a pair
 $$
@@ -278,7 +278,7 @@ $$
 $$
 equivalently in the subgroup preserving a connected component of the type-IV domain
 $\Omega_{\lkttd}$.
-This is the polarized form of the positive-orientation statement above.
+See @prop:polarized-k3-monodromy-positive.
 :::
 
 ::: {.proposition #prop:polarized-k3-monodromy-positive title="Polarized K3 monodromy preserves the primitive period component"}

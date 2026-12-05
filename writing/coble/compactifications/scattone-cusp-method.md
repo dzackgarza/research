@@ -253,9 +253,8 @@ W_{\mathrm{int}}(L_4)=
 where \(s_v(x)=x-2(x,v)v/v^2\). His notation is respectively
 \(O_r(L_4)\) and \(\widehat O_r(L_4)\); \(O'(L_4)\) preserves the chosen positive-cone component [@Sca87, §2.2, Remark 2.2.9 and §3.5]. Both reflection groups are integral. The distinction is the allowed root norms.
 
-In the 1985 dissertation microfilm attached to the Sca87 record, §6.3, printed p. 101 (PDF p. 116), Figure 6.3.1 gives the \(24\)-vertex diagram for \(W_{-2}(L_4)\), and the text asserts its infinite index. The native drawing below reproduces that figure's graph. The following Figure 6.3.2 adds six vertices \(v_1,\ldots,v_4,w_1,w_2\). Scattone asserts that the resulting chamber for \(W_{\mathrm{int}}(L_4)\) has finite volume and
+In the 1985 dissertation microfilm attached to the Sca87 record, §6.3, printed p. 101 (PDF p. 116), Figure 6.3.1 gives the \(24\)-vertex diagram for \(W_{-2}(L_4)\), and the text asserts its infinite index. The following Figure 6.3.2 adds six vertices \(v_1,\ldots,v_4,w_1,w_2\). Scattone asserts that the resulting chamber for \(W_{\mathrm{int}}(L_4)\) has finite volume and
 \(O'(L_4)=W_{\mathrm{int}}(L_4)\rtimes D_4\).
-This is a positive source assertion, not merely a proposed calculation.
 
 By contrast, [@AEGS25, Remark 3.15, p. 598] calls the quartic cusp lattice nonreflective, without explicitly naming the group in that sentence. Definition 3.6 of that paper uses reflection subgroups of actual cusp-stabilizer images. Consequently the comparison must first determine whether the remark concerns the full integral orthogonal group, a discriminant kernel, or the effective action of the chosen arithmetic cusp stabilizer. Those choices need not have the same reflections. The source figure also omits the six vectors' integral coordinates, norms, divisibilities and some numerical Gram weights. Neither an asserted contradiction between the sources nor an asserted reconciliation follows from their lattice name alone.
 

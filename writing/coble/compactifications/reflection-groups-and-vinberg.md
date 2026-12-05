@@ -285,7 +285,7 @@ Let $D$ be a subdiagram (@def:coxeter-subdiagram) without dotted edges on $d+1$ 
 
 ::: {.proof}
 
-This is [@LM22, §3.4], stated there for the cosine matrix $C_W$ with diagonal (@def:polarization-functors) entries $2$, which is $-G$ for the Gram form $G$ of @def:coxeter-gram-form.
+This is [@LM22, §3.4], stated there for the cosine matrix $C_W$ with diagonal entries $2$, which is $-G$ for the Gram form $G$ of @def:coxeter-gram-form.
 There a Coxeter group is Lannér, respectively quasi-Lannér, if $\det C_W < 0$ and every proper subset of $S$ generates a spherical, respectively spherical or irreducible affine, Coxeter group; these are the elliptic and connected parabolic subdiagrams of @def:coxeter-system-type.
 These conditions agree with those of @def:lanner-subgraph.
 A Lannér or quasi-Lannér Coxeter group of rank $d+1$ has $C_W$ of signature (@def:signature) $(d,1)$ [@LM22, §3.4], so $D$ is hyperbolic (@def:definiteness).

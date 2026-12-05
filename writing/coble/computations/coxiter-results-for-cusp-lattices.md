@@ -95,5 +95,3 @@ The numbers of connected elliptic subdiagrams of the folded Sterk diagrams, coun
 The types that occur are the mixed-norm systems $A_n(2)$, $B_n(2)$, $D_n(2)$, $E_n(2)$ and $G_2$.
 At rank $8$ the Sterk 1 diagram has $4$ subdiagrams of type $A_8(2)$, $4$ of type $E_8(2)$ and $8$ of type $D_8(2)$.
 :::
-
-Related: [root vectors and folded Sterk diagrams](#sec-root-vectors-and-folded-sterk-diagrams), [computational toolchain and recipe](#sec-computational-toolchain-and-recipe), [Sterk root counts and computed chambers](#sec-sterk-root-counts-and-computed-chambers).

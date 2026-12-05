@@ -1,205 +1,269 @@
-# The Kummer/root-datum criterion for ledger #20, and the two exact corrections it needs
+# Kulikov existence and central branch multiplicities
 
-Direction d5 (member m2). Two parts: (A) the criterion — a same-trait
-$K$-trivial reduced-SNC completion of the accepted punctured family exists
-**iff** the local monodromy $T$ is unipotent, equivalently iff the family is
-log smooth over the *standard* log point rather than only over a Kummer cover
-(§1); (B) the two facts about the actual cover that the criterion needs, both
-proved here: the branch node *persists*, so $f_t=0$ along its section and the
-blow-up of that section **is** crepant (§2.1 — this corrects a claim on the
-board), and each double point of the central branch curve contributes only a
-*finite-order* local monodromy (§2.2). Consequence in §3: for the accepted arc
-a same-trait SNC completion exists iff the central branch curve has a
-singular point of multiplicity $\ge3$; in the complementary (double-points
-only) case no such completion exists at all. Nothing here is claimed about the
-multiplicity $\ge3$ case.
+Let \(A=\operatorname{Spec}\mathbf C[[t]]\), \(K=\mathbf C((t))\), and
+\(Y_A=(\mathbf P^1\times\mathbf P^1)_A\). The integral representative in
+[actual-arc-formal-double-cover.md](actual-arc-formal-double-cover.md) is
+\[
+ \mathfrak X_\delta^\sharp=\{w^2=t^\delta f\},\qquad
+ \delta\in\{0,1\},\qquad
+ f\in H^0(Y_A,\mathcal O(4,4))^\tau,\qquad f_0\ne0.
+\]
+Write \(C_0=V(f_0)\). The smooth generic K3 surface \(X_K\) is the minimal
+resolution of \(\mathfrak X_{\delta,K}^\sharp\); its branch curve has one
+ordinary node. The exceptional curve is the labelled \(E_K\) of
+[canonical-fixed-divisors.md](canonical-fixed-divisors.md).
 
----
+For the algebraic family in
+[corrected-cusp245-marking.md](../../669-marked-cusp245-arc/work/corrected-cusp245-marking.md),
+the full monodromy is \(T=\exp(mN_0)\), where
+\[
+ m=dk\prod_i r_i,\qquad N_0\ne0,\qquad N_0^2=0.
+\]
+The analytic contact-one family has logarithm \(N_0\); its formal or
+algebraic realization over the original trait remains a separate
+requirement.
 
-## 1. The criterion
+## Kulikov existence and the base-change exponent
 
-Let $\Delta=\mathrm{Spec}\,R$, $R=\mathbf C[[t]]$ (or the analytic germ),
-$\Delta^*=\Delta\setminus0$, and $X^*\to\Delta^*$ be a family of smooth K3
-surfaces. Let $\mathbb N$ be the standard log point (the log structure of
-$\Delta$), and for $N\ge1$ let $\mathbb N[1/N]$ be its Kummer cover, realized
-by $s\mapsto t=s^N$.
+**Proposition 1.** Let \(T=T_{\mathrm{ss}}T_{\mathrm u}\) be the Jordan
+decomposition of the full monodromy of an algebraic K3 surface over \(K\),
+and let \(M\) be the order of \(T_{\mathrm{ss}}\). After \(t=s^e\), a
+proper algebraic-space Kulikov model exists if and only if \(M\mid e\).
+In particular, a Kulikov
+model over the original trait exists if and only if \(T\) is unipotent.
 
-**Lemma 1 (Kummer form of a non-unipotent degeneration).** Let $T$ be the
-Picard–Lefschetz transformation of $X^*$, $T=T_{ss}T_u$ its Jordan
-decomposition, $N_0=\log T_u$, and $M$ the order of $T_{ss}$. Then the
-pullback of $X^*$ to $\Delta$ is log smooth over $\mathbb N[1/M]$ and not over
-any $\mathbb N[1/N]$ with $N<M$; in particular it is log smooth over
-$\mathbb N$ iff $T$ is unipotent.
+**Proof.** Base change replaces \(T\) by \(T^e\). Its semisimple part is
+\(T_{\mathrm{ss}}^e\), so \(T^e\) is unipotent exactly when \(M\mid e\).
+A semistable model has unipotent monodromy
+[@AE23, §3C]. The converse for a K3 surface over \(\mathbf C((s))\) is
+[@HT17, Theorem 35]. Thus the least possible positive exponent is \(M\).
+\(\square\)
 
-*Proof.* Take $N=M$: $T^M=T_u^M$ is unipotent, so the pullback family has
-unipotent monodromy; by the (unramified) Kulikov/Persson–Pinkham existence
-theorem in the form quoted for this arc (Hassett–Tschinkel, Theorem 35, i.e.
-`ht.txt`, with AE23 Theorem 3.2) it admits a Kulikov model over $\Delta$ after
-the base change $t=s^M$, and a Kulikov model is log smooth over
-$\mathbb N[1/M]$ in the sense of Kato–Nakayama (its fibre is reduced normal
-crossings with $K$ trivial). Conversely, a log smooth morphism over
-$\mathbb N[1/N]$ with SNC fibre is a semistable family, whose local monodromy
-is unipotent (AE23 §3C: "since $X_0$ is reduced normal crossings, $T$ is
-unipotent"); a semistable model over $\mathbb N$ therefore forces
-$T_{ss}=1$. $\square$
+The finite-base-change statement of [@AE23, Theorem 3.2] alone does not
+give this converse over the original trait. Regularity of both specified
+involutions, a reduced-SNC model with the required literal divisor
+relatively big and nef, and comparison with the prescribed stable pair
+are additional requirements.
 
-**Theorem 2 (criterion).** Let $X\to\Delta$ be a same-trait Kulikov model
-(AE23 Def. 3.1: $X$ smooth, $K_X\sim_\Delta0$, $X_0$ reduced normal
-crossings) of $X^*$. Then $T$ is unipotent. Conversely, if $T$ is unipotent,
-then $X^*$ admits such a model over the *original* trait (AE23 Thm. 3.2 with
-$N=1$, i.e. no base change is needed precisely when $T_u=T$).
-Hence
-$$\bigl\{\text{same-trait }K\text{-trivial reduced-SNC completion}\bigr\}\neq\varnothing
-\iff T=T_u\iff T_{ss}=1 .$$
-This is a criterion on the *punctured* family alone. It is independent of the
-group: if $X^*$ carries commuting involutions, their regularity on a model is
-a separate question (§3), but the *existence* of a model does not depend on
-them.
+For the supplied algebraic cusp family, \(T=\exp(mN_0)\) is already
+unipotent, so \(M=1\). Nonequivariant Kulikov existence over this trait
+therefore follows from Proposition 1. Its logarithm remains \(mN_0\);
+a further base change of degree \(e\) would replace it by \(emN_0\).
 
-**Remark 3 (the root datum).** For the actual arc the two possible
-non-unipotent parts are concrete: $\delta=1$ gives $T=\sigma^*$ of order $2$
-($\sigma$ the Horikawa deck involution), and a *smoothing* node or a smoothing
-double point of the branch curve gives a Picard–Lefschetz reflection of order
-$2$ (§2.2). In both cases $T_{ss}\neq1$ has order $2$, so the Kummer cover
-that makes the family log smooth is exactly $t=s^2$ — the forbidden base
-change of the problem statement. There is no third possibility in the
-double-points-only case, so there the criterion reads: **no same-trait
-completion exists**.
+## The persistent node and its blow-up
 
----
+First take \(\delta=0\). The unique geometric node of the generic branch
+curve is a \(K\)-point. Properness of \(Y_A\) extends it uniquely to a
+section \(N\to A\). In local coordinates its defining identities are
+\[
+ f(t,x(t),y(t))=f_x(t,x(t),y(t))=f_y(t,x(t),y(t))=0.
+\]
+They hold on the whole section because they hold at its generic point.
+Differentiating the first identity gives
+\[
+ f_t(t,x(t),y(t))
+ +f_x(t,x(t),y(t))x'(t)+f_y(t,x(t),y(t))y'(t)=0,
+\]
+hence \(f_t=0\) along \(N\). Thus the double-cover total space is singular
+along the section \(w=0\) over \(N\).
 
-## 2. The two facts about the actual cover
+This argument extends the unique generic node. It does not identify the
+entire relative singular locus with that section: additional singularities
+can occur centrally, and the branch Hessian can degenerate at the special
+point of the section.
 
-Let $Y_R=(\mathbf P^1\times\mathbf P^1)_R$, $f\in H^0(\mathcal O_Y(4,4))^\tau\otimes R$
-with $f(0)\neq0$ (accepted normalization, `checks/actual-arc-formal-double-cover.md`),
-$\mathfrak C^\sharp=\{w^2=f\}$ over $\Delta$ (the $\delta=0$ model; $\delta=1$
-is treated in §2.3), and $C_t=V(f_t)\subset Y$.
+**Proposition 2.** Blowing up this section preserves the relative
+dualizing class. If the branch Hessian remains nondegenerate along the
+whole section, the blow-up resolves the transverse \(A_1\) singularities
+there. Without that hypothesis the blow-up need not be regular.
 
-### 2.1 The branch node persists, and the blow-up is crepant
+**Proof.** Translate coordinates so that \(N=(x=y=0)\). The identities
+above give \(f\in(x,y)^2\). Embed the cover in the smooth four-dimensional
+space
+\[
+ W=\operatorname{Tot}_{Y_A}\mathcal O_{Y_A}(2,2).
+\]
+Its equation \(w^2-f\) has multiplicity exactly two along the smooth
+codimension-three centre \(N=(x=y=w=0)\), because the coefficient of
+\(w^2\) is one. Let \(b:\widetilde W\to W\) be the blow-up, with exceptional
+divisor \(F\), and let \(\widetilde{\mathfrak Z}\) be the strict transform
+of \(\mathfrak Z=\{w^2=f\}\). On an \(x\)-chart, the substitutions
+\(y=xu,\ w=xv\) give a
+Jacobian factor \(x^2\). Hence
+\[
+ K_{\widetilde W/A}=b^*K_{W/A}+2F,\qquad
+ \widetilde{\mathfrak Z}=b^*\mathfrak Z-2F.
+\]
+The map \(\pi:\widetilde{\mathfrak Z}\to\mathfrak Z\) is the blow-up
+of the cover along \(N\).
+Adjunction therefore gives
+\[
+ \omega_{\widetilde{\mathfrak Z}/A}
+ \simeq\pi^*\omega_{\mathfrak Z/A}
+ \simeq\mathcal O_{\widetilde{\mathfrak Z}}.
+\]
+If the branch Hessian is nondegenerate, the formal Morse lemma over
+\(\mathbf C[[t]]\) reduces the branch equation near \(N\) to \(x^2+y^2\).
+The cover is then a transverse \(A_1\) family. Blowing up the section gives
+the minimal resolution in each fibre; its exceptional divisor is a smooth
+conic over the trait.
 
-The accepted data (`checks/canonical-fixed-divisors.md`) say $C_K$ has exactly
-one singular point, an ordinary node, and that $E$, the *exceptional conic of
-the minimal resolution* $\widehat X\to X^\sharp$, is that node's exceptional
-curve. Two consequences, both elementary:
+For a degeneration of the Hessian, consider
+\[
+ f=x^2+t^2y^2+y^4.
+\]
+The origin is an ordinary branch node for \(t\ne0\). On the \(y\)-chart
+of the blow-up, \(x=yu,\ w=yv\) gives
+\[
+ v^2-u^2-t^2-y^2=0.
+\]
+All four partial derivatives vanish at the origin. The transformed total
+space is still singular, although the adjunction calculation remains
+valid. \(\square\)
 
-**(a)** The node does not escape: $C= V(f)\subset Y_R$ is proper over
-$\Delta$, so the relative singular locus
-$\Sigma_{\rm rel}=\{f=f_x=f_y=0\}\subset Y_R$ is finite over $\Delta$; its
-generic fibre has degree one, and the formal implicit function theorem
-(Jacobian at the node $=$ a nondegenerate Hessian) exhibits it as a section
-$$N=\{f=f_x=f_y=0\}\cong\Delta,\qquad N\cap Y_0=\{p_0\},\qquad
-N\subset V(f).$$
+## Reduced branch curves with multiplicity-two singularities
 
-**(b)** $f_t=0$ along $N$: write $N=\{(t,x(t),y(t))\}$ and
-$h(t)=f(t,x(t),y(t))$. Since $N\subset V(f)$, $h\equiv0$, hence
-$$0=h'(t)=f_t(t,x(t),y(t))+f_x\dot x+f_y\dot y=f_t(t,x(t),y(t)),$$
-because $f_x=f_y=0$ on $N$. Therefore, with $G=w^2-f$,
-$$dG=(2w,-f_t,-f_x,-f_y)=(0,0,0,0)\quad\text{on }N,$$
-i.e. **$\mathfrak C^\sharp$ is singular along all of $N$**, with transverse
-type $A_1$ (the quadratic part of $f$ transverse to $N$ is the node Hessian;
-the parametric Morse lemma gives $f=x^2+y^2+O(3)$ along $N$).
+**Lemma 3.** Suppose \(C_0\) is reduced and every singular point of
+\(C_0\) has multiplicity two. Then the central surface
+\(\mathfrak X_{0,0}^\sharp=\{w^2=f_0\}\) is normal and has only rational
+double points.
 
-**(c) Consequence (crepancy).** $\mathrm{Bl}_N\mathfrak C^\sharp$ is smooth,
-its exceptional divisor is $\mathbf P^1\times N$, and it is **crepant**:
-locally the model is $A_1\times N$, and the resolution $\widetilde{A_1}\times N$
-has $E^2=-2$, $K_{\widetilde{A_1}}\cdot E=0$, so $K=\pi^*K_{\mathfrak C^\sharp}$
-and $K_{\mathfrak C^\sharp}=0$. So the blow-up of the node section is a
-$K$-trivial modification, and after it the transverse-$A_1$ singularities are
-gone.
+**Proof.** At a singular point, choose a coordinate \(x\) for which
+the quadratic part has a nonzero \(x^2\) coefficient. Weierstrass
+preparation writes the completed local branch equation as
+\[
+ f_0=u(x,y)\bigl(x^2+a(y)x+b(y)\bigr),
+\]
+with \(u\) a unit. A square root of \(u\) can be absorbed into \(w\).
+Completing the square in \(x\) gives
+\[
+ w'^2=x'^2+c(y).
+\]
+Reducedness implies \(c\ne0\), while the multiplicity-two hypothesis gives
+\(\operatorname{ord}_y(c)=r\ge2\). Write \(c=y^r v(y)\), with \(v\) a unit,
+and absorb an \(r\)-th root of \(v\) into \(y\). The resulting surface
+equation is
+\[
+ uv=y^r,
+\]
+the rational double point \(A_{r-1}\). Away from these finitely many
+points the double cover is smooth, including above smooth points of the
+branch curve. The central cover is therefore normal with only the stated
+rational double points. \(\square\)
 
-*This corrects a claim now on the board (direction d1, finding f11): that $N$
-"lies in the smooth locus" because $dG=(0,0,0,-f_t)$ with $f_t\neq0$. Step (b)
-shows $f_t=0$ on $N$ whenever the node exists over the punctured trait, which
-is exactly the accepted situation ($E$ exists as an exceptional curve). The
-blow-up is crepant, and the $\delta=0$ repair step is available.*
+The lemma includes cusps and higher tangencies of multiplicity two.
+An ordinary node is only the case \(r=2\); the hypothesis is not restricted
+to ordinary nodes.
 
-### 2.2 Double points contribute finite-order monodromy only
+**Proposition 4.** Under the hypotheses of Lemma 3, the monodromy of the
+smooth generic K3 surface has finite order, for either parity \(\delta\).
+If it is unipotent, it is the identity; a Kulikov completion then has
+Type I central fibre.
 
-Let $q$ be a singular point of $C_0=V(f_0)$ of multiplicity $2$. By the
-preparation theorem, after a change of the $(x,y)$-coordinates,
-$$f=x^2+a(y,t),\qquad a(y,0)=y^m u(y),\ u(0)\neq0,\ m\ge2 .$$
-Hence on the central fibre $\mathfrak C^\sharp_0=\{w^2=x^2+a(y,0)\}$ the point
-over $q$ is an $A_{m-1}$ singularity: with $u=v$ we may write
-$a=y^m u=(y\,u^{1/m})^m$, so $\{w^2=x^2+y^m\}$ is $\{uv=y^m\}$, the rational
-double point $A_{m-1}$ (Du Val; checked for $m=2,3,4$ in `verify3.py`).
+**Proof.** For \(\delta=0\), the generic contracted cover has its single
+\(A_1\) singularity, and Lemma 3 describes every singularity of the
+central fibre. Thus all geometric fibres are normal surfaces with only
+rational double points. The relative singular locus is proper with finite
+fibres, hence finite over \(A\).
 
-Let $h_q(t)=a(y_q(t),t)$ be the critical value, $y_q(t)$ the critical locus
-of $a$. Two cases:
+Artin's simultaneous-resolution theorem applies to this whole proper
+family. After a finite extension \(A'\to A\), it gives a smooth proper
+algebraic space over \(A'\), whose fibres are the minimal resolutions
+[@Art74, Theorem 2; @LM18, proof of Proposition 3.1].
+The generic fibre is the given \(X_K\) after extension, by uniqueness
+of the minimal resolution. Smooth proper base change applies to these
+algebraic-space models [@LM18, Theorem 2.4 and the preceding paragraph].
+The residue field is \(\mathbf C\), so the absolute Galois group equals
+inertia and acts trivially. If \(e\) is the ramification index, then
+\(T^e=1\).
 
-* **$h_q\equiv0$** (the singularity persists). Then the total space has a
-  curve of $A_{m-1}$'s over $\Delta$ (same computation as §2.1(a,b) applied to
-  $a$), which is resolved simultaneously and crepantly; the resolution is
-  locally a product with $\Delta$, so it contributes **no** monodromy.
-* **$h_q\not\equiv0$.** Write $k=\mathrm{ord}_0h_q\ge1$. On the disc the
-  local family is $uv=y^m+h_q(t)$, a smoothing of $A_{m-1}$; over $t^k$ it is
-  the standard (versal) smoothing, whose monodromy is the Coxeter element
-  $\mathrm{Cox}(A_{m-1})$, of finite order $m$. Going once around $t$ winds
-  $k$ times around $t^k$, so the local monodromy is
-  $$\mathrm{Cox}(A_{m-1})^{k},$$
-  again of finite order ($m=2$: a Picard–Lefschetz reflection, so the
-  monodromy is $R^k=R$ for $k$ odd and $1$ for $k$ even).
+For \(\delta=1\), first take \(t=s^2\). On the generic fibre,
+\(v=w/s\) gives
+\[
+ v^2=f(s^2).
+\]
+The integral double cover defined by this equation has the same
+reduced central branch curve and only rational double points in its
+fibres. Its relative singular locus is finite, so the total space is
+regular in codimension one; as a hypersurface it satisfies \(S_2\).
+It is therefore normal. Adjoining \(v=w/s\), which satisfies the monic
+equation \(v^2=f(s^2)\), is finite and birational over the base-changed
+cover. Thus this new model is its normalization. Applying
+the preceding simultaneous-resolution argument after this quadratic
+extension again gives potential good reduction. Thus a finite power of
+the original monodromy is the identity.
 
-So every multiplicity-$2$ singular point of $C_0$ contributes a finite-order
-monodromy, and the contributions from distinct points commute (disjoint
-vanishing lattices). Adding these to §2.1 (which contributes nothing after the
-crepant resolution) we get:
+A finite-order unipotent transformation in characteristic zero is the
+identity. The Kulikov type for trivial monodromy is Type I
+[@AE23, Theorem 3.13]. \(\square\)
 
-**Theorem 4.** If every singular point of $C_0=V(f_0)$ has multiplicity $2$,
-then $T$ has finite order. Hence $T_{ss}=T\neq1$ or $T=1$, in particular
-$T$ is **not** unipotent unless $T=1$; by Theorem 2 a same-trait
-$K$-trivial reduced-SNC completion exists only in the sub-case $T=1$, and then
-it is Type I (AE23 Def. 3.1 + Thm. 3.13).
+The quadratic change in the proof removes the scalar twist; it need not
+be the least base change giving a Kulikov model. Under an identification
+of the generic fibres, the two descents satisfy
+\[
+ T_1=\sigma^*T_0,\qquad \sigma^*T_0=T_0\sigma^*,
+\]
+where \(\sigma\) is the double-cover involution. Indeed, \(s\mapsto-s\)
+fixes \(w=sv\) precisely when it also sends \(v\mapsto-v\).
+The order of this product is not determined by \(\delta\) alone.
 
-### 2.3 The $\delta=1$ twist
+A multiplicity-two central branch germ also does not determine a
+one-parameter deformation of the form \(uv=y^r+h(t)\).
+For the particular family \(uv=y^r+t^k\), the roots of \(y^r+t^k\)
+are permuted by the \(k\)-th power of an \(r\)-cycle. Under the
+\(A_{r-1}\) Weyl-group description of the simultaneous-resolution cover
+[@Art74, discussion after Theorem 2], this is the corresponding Coxeter
+power on the vanishing lattice.
+For \(r=2\), this is the Picard–Lefschetz reflection to the \(k\)-th
+power, trivial for even \(k\).
 
-For arbitrary $f$, $w=sv$ over $t=s^2$ gives
-$\rho^*\mathfrak C^\sharp_{\delta=1}=\{v^2=f(s^2)\}=\rho^*\mathfrak C^\sharp_{\delta=0}$,
-and the two descents differ by $v\mapsto-v$: $T_{\delta=1}=\sigma^*T_{\delta=0}$.
-So the Kummer index of the accepted cover is $2$ whenever $\delta=1$ or a
-double point smooths (Remark 3), and the forbidden base change $t=s^2$ is
-exactly the Kummer cover of Lemma 1.
+For a different deformation, take
+\[
+ uv=y^3+ty.
+\]
+The roots are \(0,\sqrt{-t},-\sqrt{-t}\). A loop around \(t=0\)
+exchanges the last two and fixes the first, giving a transposition in
+\(W(A_2)=S_3\). On
+\(A_2=\{(a,b,c)\in\mathbf Z^3:a+b+c=0\}\), this action has order two.
+A Coxeter element is a three-cycle, whose powers have orders one or
+three. Thus this deformation has finite monodromy which is not a
+Coxeter power.
 
----
+## Consequence for the cusp-245 family
 
-## 3. What this decides, and what it does not
+For the supplied algebraic family,
+\[
+ T=\exp(mN_0)\ne1
+\]
+is unipotent. Proposition 4 therefore forces the alternative
+\[
+ C_0\ \text{is nonreduced}
+ \quad\text{or}\quad
+ C_0\ \text{has a point of multiplicity at least three}.
+\]
+This is a necessary condition on its central branch section. Neither
+alternative is a sufficient condition for a Type II degeneration or for
+the required simultaneous regular nef model. The precise \(f_0\), its
+singularities, and the parity \(\delta\) still require determination.
 
-By Theorem 2 the question of ledger #20 factorizes:
+Construct the common regular \(K\)-trivial reduced-SNC model over this
+same trait with both regular involutions and the literal
+\(\mathcal R+\kappa\mathcal E\) relatively big and nef. Preserve its
+logarithm \(mN_0\), the full marking and the separate divisor labels.
+For the analytic contact-one family, supply its formal or algebraic
+realization with exact logarithm \(N_0\). The fixed-locus analysis,
+stable-root purity and comparison, quotient/conductor formula, prescribed
+stable contraction and component gluing remain the requirements of
+[problem.md](../problem.md).
 
-1. **Existence** of a same-trait $K$-trivial reduced-SNC completion $\iff$
-   $T$ unipotent $\iff$ the family is log smooth over the standard log point.
-2. **Regularity of the two involutions and the nef extension** only make
-   sense once (1) holds.
+## Retained computation record
 
-For the accepted cover, Theorem 4 gives: if $C_0$ has only double points then
-$T$ is of finite order, so either $T=1$ (then the only completions are Type I
-models, with a smooth central fibre) or $T\neq1$ of finite order (then no
-completion exists by Theorem 2). **The Type-II chamber is available for this
-cover only if $C_0$ has a singular point of multiplicity $\ge3$** (or $f_0$ is
-non-reduced); that is the single case in which $T$ can be unipotent with
-$N_0\neq0$, and it is the case that ledger #20 must assume if the accepted
-rank-two $N_0$ is to be the monodromy of this cover. In that case the Kummer
-index is $2$ or larger and the models of #20 exist only through a genuine
-$N_0\neq0$.
-
-**Not claimed here:** any analysis of the multiplicity $\ge3$ (or
-non-reduced) case; any construction of a model in that case; any statement
-about the accepted period computation behind $N_0$. What *is* claimed and
-proved: Theorem 2 (the criterion), §2.1 (the node persists, $f_t=0$ on $N$,
-$\mathrm{Bl}_N$ is crepant — correcting the board), §2.2 (multiplicity-two
-contributions are finite order), Theorem 4.
-
----
-
-## 4. Verification status
-
-* `verify3.py` (all exact checks pass): the identity $h\equiv0\Rightarrow f_t=0$
-  on $N$ in explicit normal forms (persistent vs. stationary node); the
-  $A_{m-1}$ normal forms $\{uv=y^m\}$ for $m=2,3,4$ with the correct
-  adjunction/self-intersection data; the powers $R^k$ of a Picard–Lefschetz
-  reflection for $k$ odd/even; the descent computation for $\delta=1$; the
-  intersection numbers $R=2H-E$, $R^2=14$, $R\cdot E=2$, $B_\kappa^2$.
-* Read at source: AE23 Def. 3.1, §3C, Thm. 3.2, Thm. 3.13
-  (`.scratch/issue669-sources/ae23.txt`); HT35 as quoted in `ht.txt`.
-* **Not** verified: the actual value of $\delta$ and of $f_0$ for the accepted
-  arc; the accepted period computation of $N_0$; and any statement in the
-  multiplicity $\ge3$ case.
+The incoming proof was attributed to member `m2` of direction `d5`.
+The saved output of `verify_kummer_criterion.py` records a zero exit for
+local normal forms, reflection powers, deck descent and intersection
+identities. Those identities do not establish a nondegenerate Hessian at the
+special point, a Coxeter-power form for every deformation, or an exact
+quadratic Kulikov base-change exponent. The global finite-order statement
+above follows from simultaneous resolution. The saved script and output
+are unchanged; no tests, checkers, builds or renders were run during this
+source correction.

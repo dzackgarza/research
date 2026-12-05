@@ -202,34 +202,36 @@ also unchanged by later blow-ups. Thus a chain of base-only toric blow-ups
 cannot erase these defects without eventually contracting the offending
 component.
 
-## 6. Why even a hypothetically smooth base-first chart is the wrong final chamber
+## 6. The graph-valuation obstruction for odd monodromy multiplier
 
-This is independent of the unknown higher terms. Assume that a finite flat
-double cover resulting only from base blow-ups is regular and has reduced
-central fibre. The strict transform of the original central base surface is
-still present. At its generic point the original central section is the
-nonzero square $s_0^2$. If the transformed branch vanished along this central
-base prime, the finite flat cover would be centrally nonreduced. Reducedness
-therefore forces the cover to split there into the same two old graph
-valuations $V_+$ and $V_-$.
+Assume a finite flat double cover obtained only by base blow-ups is regular
+and has reduced central fibre. The strict transform of the original central
+base surface is still present. At its generic point the original central
+section is the nonzero square \(s_0^2\). If the transformed branch vanished
+along this central base prime, the finite flat cover would be centrally
+nonreduced. Reducedness therefore forces splitting there into the same two
+old graph valuations \(V_+\) and \(V_-\).
 
-Consequently both original graph valuations survive as central prime divisors
-in every such base-only modification. But on any exact-$N_0$ regular
-$K$-trivial reduced-SNC filling, the proved Type-II/primitivity theorem gives
-exactly two central components, and the residue/specialization theorem in
-`typeii-central-constraint.md` forces $\iota_{\rm Co}$ to preserve each one.
-The actual strict $\iota_{\rm Co}$ exchanges $V_+$ and $V_-$. Stability of
-valuations under a common dominating model then gives a contradiction if
-either old graph valuation were a final component. **Both must be contracted
-or replaced**, not merely separated or blown up further in the base.
+Write \(\mu N_0\) for the supplied algebraic logarithm, with \(\mu=m\)
+as in `typeii-central-constraint.md`. A final Kulikov
+model has \(\mu+1\) components and \(\mu\) elliptic double curves
+[@AE23, Proposition 3.3(3) and Theorem 3.13]. The fixed-curve specialization
+in `typeii-central-constraint.md` excludes adjacent-component exchange.
+For odd \(\mu\), any nontrivial interval automorphism would exchange the
+vertices of the middle edge, so every final component is preserved. Since
+\(\iota_{\rm Co}\) exchanges \(V_+\) and \(V_-\), neither valuation can
+then be a final component; both must be contracted or replaced, as proved
+in `fixed-locus-chamber.md`, §4. This excludes the base-only blow-up route
+for odd \(\mu\), including an exact-\(N_0\) realization.
 
-This rules out the entire base-only blow-up mechanism as a source of the
-requested final $G$-regular chamber. It does not rule out a total-space
-divisorial replacement, a contraction followed by a checked crepant
-resolution, or another genuinely new model. Since no such chamber is
-constructed here, there is no legitimate next step to the orbit-product
-section theorem, global dlt, stable Proj, or normalized conductor/component
-comparison in this note.
+For even \(\mu\), reversal about the middle vertex remains possible, so
+this valuation argument alone does not exclude survival of the two old
+graph components. Their role in the required arbitrary-\(\mu\) model
+remains unresolved. The coefficient, discrepancy and central-multiplicity
+obstructions in Sections 1–5 remain valid for every \(\mu\); none depends
+on a two-component final model. No simultaneous regular reduced-SNC chamber
+is constructed here, so the adapted-section, quotient/conductor and stable
+component comparisons still require that model.
 
 ## 7. Exact verification
 

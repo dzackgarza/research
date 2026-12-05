@@ -1,5 +1,9 @@
 # Square/square-class descent: a crepant chart and two exact failed normal forms
 
+Write \(\mu N_0\) for the logarithm of the supplied algebraic family, with
+\(\mu=m\) the full multiplier recorded in
+[typeii-central-constraint.md](typeii-central-constraint.md).
+
 ## Status
 
 This is **not** a Kulikov chamber and not a global modified model of the accepted
@@ -202,7 +206,7 @@ reduced-SNC chamber.  The descent depends on the positive-order branch data:
   locus, not merely an exchange of component names.
 
 The supplied exact same-$K$ normalization preserves the generic marked pair
-and $N_0$, but it does not list those post-clearing Laurent coefficients.
+and $\mu N_0$, but it does not list those post-clearing Laurent coefficients.
 The computations above show why this is geometrically consequential, rather
 than a request for another period-jet calculation.  They also rule out using
 $Q$ or $H$ as a standalone replacement square root while declaring the root

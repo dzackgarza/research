@@ -1,12 +1,16 @@
 # An explicit same-$K$ diagonal-clearing representative of the accepted arc
 
+Write \(\mu N_0\) for the logarithm of the supplied algebraic family, with
+\(\mu=m\) the full multiplier recorded in
+[typeii-central-constraint.md](typeii-central-constraint.md).
+
 ## Scope and result
 
 Let $R=\mathbb C[[t]]$, $K=\mathbb C((t))$, and let
 $\widehat X_K\to X^\sharp_K\to Y_K$ be the accepted resolved one-node
 Horikawa cover.  It has the two commuting involutions, $H$ with $H^2=4$, the
 pointwise-cover-fixed exceptional conic $E_K$, and the full marked monodromy
-$G_0=\exp N_0$ supplied by the accepted cusp-245 construction.
+$G_0=\exp(\mu N_0)$ supplied by the accepted cusp-245 construction.
 
 This note constructs another integral representative **of this same object**,
 not a replacement K3 family.  In the new representative the central branch is
@@ -52,7 +56,7 @@ The statements used from the source are narrow.
 3. B24 supplies precisely the fine marked period image and geometric
    reconstruction of these one-node tuples.  B25 supplies their genuine local
    universal equivariant families.  The cusp-245 arc supplies the full lift
-   $G_0$ and exact logarithm $N_0$.  No formula for the Laurent coefficients
+   $G_0$ and exact logarithm $\mu N_0$.  No formula for the Laurent coefficients
    of $F$ is asserted in those statements, and none is needed for the
    coordinate construction below.
 
@@ -122,7 +126,7 @@ If only the projective branch was normalized to $F(q)=1$, the scalar relating
 it to the actual double-cover section must first be retained; (1), not an
 asserted $\delta=0$, is then the conclusion.
 
-### Why the generic pair and exact $N_0$ are literally preserved
+### Why the generic pair and exact $\mu N_0$ are literally preserved
 
 The composition of the base automorphism $\rho_{M,M}$ and
 $z\mapsto t^{(\delta-n)/2}z$ is a $K$-isomorphism from the new normalized
@@ -137,7 +141,7 @@ away from the puncture.  It therefore gives one global isomorphism of the two
 punctured families, including their deck identifications.  Gauss--Manin
 transport and the full lift $G_0$ are unchanged under this isomorphism;
 there is no additional scalar-twist descent.  Thus the new family has the
-same full monodromy $\exp N_0$, not merely the same nilpotent rank or projective
+same full monodromy $\exp(\mu N_0)$, not merely the same nilpotent rank or projective
 monodromy.  The parameter is still $t$ on the original trait.
 
 ## 3. Every central branch stratum in this representative
@@ -294,7 +298,7 @@ cover section or merely its projective branch representative.  The missing
 item is then exactly the scalar square class of that comparison, equivalently
 the integer $n=\operatorname{ord}a_{00}$ in (1).  Discarding it by an odd
 power of $t$ would alter the cover; retaining it gives the valid explicit
-representative above.  Contact one in $Q$ proves unit winding and exact $N_0$,
+representative above.  Contact one in $Q$ for the separate analytic arc proves unit winding and exact $N_0$,
 but contains no coefficient valuation at $q$.
 
 Accordingly, this note determines the numerical parity in the actual

@@ -1,12 +1,16 @@
 # A same-$K$ integral branch model, its exact central cover, and the scalar square class
 
+Write \(\mu N_0\) for the logarithm of the supplied algebraic family, with
+\(\mu=m\) the full multiplier recorded in
+[typeii-central-constraint.md](typeii-central-constraint.md).
+
 ## Status
 
 This note works on the accepted cusp-245 one-node Horikawa family. It does not choose another K3 family, classify Kulikov types, or make a base change.
 
 There are two different normalization questions:
 
-* In the direct-projective frame of `@prop:one-node-family`, the branch section is normalized to have value $1$ at an off-branch fixed corner $q$. In that frame a diagonal quotient gauge gives an explicit integral representative over the **same** $K=\mathbf C((t))$ with $v=0$, $\delta=0$, and $f_0=X_0^4Y_0^4$. The generic marked pair and exact $N_0$ are unchanged. Its central cover is reduced but not SNC.
+* In the direct-projective frame of `@prop:one-node-family`, the branch section is normalized to have value $1$ at an off-branch fixed corner $q$. In that frame a diagonal quotient gauge gives an explicit integral representative over the **same** $K=\mathbf C((t))$ with $v=0$, $\delta=0$, and $f_0=X_0^4Y_0^4$. The generic marked pair and exact $\mu N_0$ are unchanged. Its central cover is reduced but not SNC.
 * This does **not** evaluate the least valuation of the original section in an arbitrary, ungauged frame. For that original section the missing datum remains its Laurent coefficient vector. In particular, one must not infer the new representative's parity by an odd scalar strip: an odd quadratic twist changes the full monodromy.
 
 ## 1. Coordinates and the actual one-node normalization
@@ -50,7 +54,7 @@ $$\iota_{\mathrm{dP}}:(y,z)\mapsto(y,-z),\qquad
  \iota_{\mathrm{Co}}:(y,z)\mapsto(\tau y,-z).$$
 Indeed $G_{a,b}$ commutes with $\tau$, so these are precisely the pullbacks by $\Psi_{a,b}$ of the two actual involutions. They commute. Since $G_{a,b}^*\mathcal O(1,1)\simeq\mathcal O(1,1)$, the degree-four class $H$ is preserved. The fixed node $p$ is fixed, so $\Psi_{a,b}$ lifts to the minimal $A_1$ resolutions, identifies their exceptional conics, and intertwines the resolved involutions. Consequently the pointwise-$\iota_{\mathrm{Co}}$-fixed conic $E$ and the genus-eight ramification curve $R=2H-E$ are transported as divisors, not merely as numerical classes.
 
-These isomorphisms are relative over the punctured arc. They therefore identify the Gauss--Manin local systems, both flat actions, $H$, $E$, and $R$. Transporting the accepted full marking through (2.2) leaves its monodromy logarithm exactly $N_0$; it is not multiplied or replaced by a quadratic twist. The generic pair $(R,E)$ and $B_\kappa=R+\kappa E$ are preserved literally under this identification.
+These isomorphisms are relative over the punctured arc. They therefore identify the Gauss--Manin local systems, both flat actions, $H$, $E$, and $R$. Transporting the accepted full marking through (2.2) leaves its monodromy logarithm exactly $\mu N_0$; it is not multiplied or replaced by a quadratic twist. The generic pair $(R,E)$ and $B_\kappa=R+\kappa E$ are preserved literally under this identification.
 
 ## 3. Clearing gives a computable integral representative
 
@@ -71,7 +75,7 @@ The desired same-$K$ finite flat integral cover is therefore
 $$\boxed{\quad \mathfrak C_M=\underline{\operatorname{Spec}}_{Y_R}
  (\mathcal O_{Y_R}\oplus\mathcal O_Y(-2,-2)w),
  \qquad w^2=F_M.\quad}\tag{3.2}$$
-Its $K$-fibre is the accepted singular one-node cover by (2.2), including the two regular actions, the generic marked pair and exact $N_0$. The double-cover formula gives
+Its $K$-fibre is the accepted singular one-node cover by (2.2), including the two regular actions, the generic marked pair and exact $\mu N_0$. The double-cover formula gives
 $$\omega_{\mathfrak C_M/R}\simeq
  \pi^*(\omega_{Y_R/R}\otimes\mathcal O_Y(2,2))\simeq\mathcal O.$$
 This is a genuine same-$K$ integral representative, with no forbidden ramified base change.
@@ -161,20 +165,20 @@ Over the **auxiliary comparison** base $t=s^2$, put $z_\delta=s^\delta z_g$. The
 $$\boxed{\quad G_\delta=\iota_{\mathrm{dP}}^{\ \delta}\,G_g.\quad}\tag{6.1}$$
 This auxiliary base is used only to compare the two covers; it is not applied to the accepted family or to the construction in Sections 2--5.
 
-On $T_{\mathrm{Co}}$ the Horikawa deck action is $-\operatorname{id}$. The accepted family has $G_\delta=\exp N_0$ there. Hence (6.1) says
+On $T_{\mathrm{Co}}$ the Horikawa deck action is $-\operatorname{id}$. The accepted family has $G_\delta=\exp(\mu N_0)$ there. Hence (6.1) says
 $$G_g|T_{\mathrm{Co}}=
  \begin{cases}
- \exp N_0,&\delta=0,\\
- -\exp N_0,&\delta=1.
+ \exp(\mu N_0),&\delta=0,\\
+ -\exp(\mu N_0),&\delta=1.
  \end{cases}$$
-In the odd case $-\exp N_0$ is not unipotent: $N_0$ is nilpotent and nonzero, so every generalized eigenvalue is $-1$. The correct conclusion is about the **comparison cover** $X_g$, not that the accepted unipotent cover $X_\delta$ has order-two monodromy or requires a new base change.
+In the odd case $-\exp(\mu N_0)$ is not unipotent: $\mu N_0$ is nilpotent and nonzero, so every generalized eigenvalue is $-1$. The correct conclusion is about the **comparison cover** $X_g$, not that the accepted unipotent cover $X_\delta$ has order-two monodromy or requires a new base change.
 
 In particular:
 
-1. Multiplying the accepted branch by $t$ while leaving its cover coordinate unchanged is a quadratic twist. On $T_{\mathrm{Co}}$ it changes $\exp N_0$ to $-\exp N_0$, so it is forbidden when exact $N_0$ and the same marked family are required.
+1. Multiplying the accepted branch by $t$ while leaving its cover coordinate unchanged is a quadratic twist. On $T_{\mathrm{Co}}$ it changes $\exp(\mu N_0)$ to $-\exp(\mu N_0)$, so it is forbidden when exact $\mu N_0$ and the same marked family are required.
 2. The normalization $f=t^{-v}F$ together with the cover-coordinate rescaling used in the accepted formal-double-cover theorem is not such a twist: it retains precisely the class $t^\delta$ and is a $K$-isomorphism.
 3. Square scalar changes $F\mapsto b^2F$ preserve the same cover, shift $v$ by $2\operatorname{ord}b$, preserve $\delta$, and change the embedded central branch only by the corresponding nonzero square scalar.
-4. The diagonal gauge (2.1) is different again: it is a quotient-coordinate isomorphism and needs no scalar square class at all. This is why it can legally supply the computable representative (3.1)--(3.2) without touching $N_0$.
+4. The diagonal gauge (2.1) is different again: it is a quotient-coordinate isomorphism and needs no scalar square class at all. This is why it can legally supply the computable representative (3.1)--(3.2) without touching $\mu N_0$.
 
 Accordingly, parity by itself does not add a Kummer cover to the accepted family. Any statement that $\delta=1$ makes the *accepted* monodromy nonunipotent confuses $G_g$ with $G_\delta$ in (6.1).
 
@@ -185,4 +189,4 @@ Sections 3--5 supply a same-$K$, finite flat, $K$-trivial, reduced central model
 To obtain the requested Kulikov filling one must still modify the explicit resolved equation
 $$u^2=\overline F_M,\qquad
  \overline F_M(0)=\overline s^2$$
-to a regular reduced-SNC model while retaining the two involutions, exact $N_0$, the $B_\kappa$-chamber and the root. The higher-order terms of $\overline F_M$ are precisely the remaining input for such a local resolution. Nothing in this note infers that modification from unipotence, from the central factorization, or from a ramified base change.
+to a regular reduced-SNC model while retaining the two involutions, exact $\mu N_0$, the $B_\kappa$-chamber and the root. The higher-order terms of $\overline F_M$ are precisely the remaining input for such a local resolution. Nothing in this note infers that modification from unipotence, from the central factorization, or from a ramified base change.
