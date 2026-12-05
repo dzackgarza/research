@@ -303,6 +303,8 @@ On the component of the invariant-marked Coble stack of @cor:coble-invariant-mar
 ::: {.proof}
 
 The invariant marking gives precisely the stable positive image by @cor:coble-invariant-marking-monodromy. The unmarked image is the full positive group and has nontrivial discriminant action by @thm:gamma-co-is-the-stack-monodromy. The labelled presentation has image contained in the stable positive group by @thm:gamma-co-is-stable(1). Apply @prop:gamma-co-strong-lifting to each group.
+
+For an explicit witness to the failure of the unmarked lifting, use the decomposition $T_\Co=\generators{h}\oplus U(2)\oplus E_8(2)$ from @thm:coble-strong-lifting and the isotropic basis $e',f'$ of $U(2)$. Interchanging $e'$ and $f'$ and fixing the other summands defines an integral isometry $s$. It fixes the positive plane spanned by $h$ and $e'+f'$ pointwise, so it preserves the period component. On the discriminant group it interchanges the distinct classes $[e'/2]$ and $[f'/2]$; it preserves the decomposition into the two discriminant blocks of @prop:gamma-co-images(3). Thus $s\in R_{\gent}\cap\Orth^+(T_\Co)$, and @thm:gamma-co-is-the-stack-monodromy identifies it as an element of both actual universal monodromy groups $\Gamma_{\Co,2}\leq\Gamma_\Co$. Neither group lies in the discriminant kernel. The historical exact arithmetic controls in `computations/reports/coble_658-gamma-co-discriminant-probe.py` and `computations/reports/coble_658-polarized-not-kernel-probe.py` check this isometry and its discriminant action; the geometric membership is supplied by the cited stack theorem, not by the controls or a conjectural nodal degeneration.
 :::
 
 ::: {.proposition #prop:cusp-correspondence-descends title="Descent of the isotropic-line map to orbit sets"}
