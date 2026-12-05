@@ -11,6 +11,7 @@
 
 [@AE22] · [PDF](zotero://open-pdf/library/items/94VRWP8H)
 
+- Lists the 75 hyperbolic $2$-elementary lattices $(r,a,\delta)$ that embed primitively in the K3 lattice [@Nik80, 3.6.2] [@AE22, §2 and Fig. 1]. For the involution with invariant lattice $(r,a,\delta)$, the fixed locus has $k+1$ components of total genus $g$, with $g=11-\tfrac12(r+a)$ and $k=\tfrac12(r-a)$ [@AE22, §2].
 - On the $g=0$ line, reads the fixed rational curves from the alternating components of the singular fiber and recovers an index-two Halphen surface on the quotient side by contraction [@AE22, §4C and Fig. 1].
 - For a primitive isotropic line $\mathbf Ze$ or plane $J$, computes the boundary lattice $e^\perp/\mathbf Ze$ or $J^\perp/J$ by mirror moves. The tables give the possible one-cusp lattices [@AE22, Def. 5.6, Thms. 5.8 and 5.11, Table 2].
 - At a zero-cusp, sends an integral monodromy vector $\lambda$ to the combinatorial type of the KSBA limit. For $g\ge2$ and $S\ne(10,8,0)$, constancy of that type determines the cones of the ramification semifan [@AE22, Prop. 8.1 and Thm. 9.10]. The adapted Kulikov model assertion also applies without the genus hypothesis [@AE22, Prop. 8.1].
@@ -37,7 +38,7 @@
 [@AEH24] · [PDF](zotero://open-pdf/library/items/URNR4MW8)
 
 - For an involution, gives the compatibility condition on the cusp decompositions: the sublattice induced in $(J')^\perp/J'$ at an isotropic plane $J'$ must be independent of the line $J\subset J'$ used to obtain it [@AEH24, Defs. 3.17–3.18].
-- A recognizable $R$ gives a unique semifan for the stable-pair compactification of $F_\rho$. When the fixed locus contains a curve $C_1$ of genus at least two, the authors prove recognizability for $R=C_1$. This is the genus hypothesis to check before applying the fixed-curve theorem [@AEH24, Thms. 3.23–3.24].
+- A recognizable $R$ gives a unique semifan for the stable-pair compactification of $F_\rho$. When the fixed locus contains a curve $C_1$ of genus at least two, proves recognizability for $R=C_1$. This is the genus hypothesis to check before applying the fixed-curve theorem [@AEH24, Thms. 3.23–3.24].
 - Passes from the stable K3 pair to $Y=X/\mu_n$ with branch divisor $B$ satisfying $nK_Y+(n-1)B\sim0$, and recovers the pair by the index-one cover [@AEH24, Thm. 4.2 and Cor. 4.3].
 
 ## AET23
@@ -79,7 +80,7 @@
 
 [@AT17] · [PDF](zotero://open-pdf/library/items/SWZZXUS2)
 
-- Classifies the index-two log del Pezzo pairs of the paper by ADE and affine ADE shapes [@AT17, Thm. A and Thm. 4.10]. The priming operations specify how further shapes arise from the initial ones [@AT17, Thm. 4.10].
+- Classifies the index-two log del Pezzo pairs studied in this work by ADE and affine ADE shapes [@AT17, Thm. A and Thm. 4.10]. The priming operations specify how further shapes arise from the initial ones [@AT17, Thm. 4.10].
 - For a pure ADE shape, describes the normalization of the compactified moduli of stable pairs as a Weyl-group quotient of the toric variety for the generalized Coxeter fan [@AT17, Thm. C and Thm. 6.38].
 
 ## BB66
@@ -101,13 +102,13 @@
 [@CD12] · [PDF](zotero://open-pdf/library/items/NHGMTEJQ)
 
 - Describes an index-$m$ Halphen fibration as a torsor under its Jacobian. For $m>1$ the data pick out a base point of the fibration’s base curve and a torsion class of order $m$ on the corresponding Jacobian fiber [@CD12, Rem. 2.8].
-- On an unnodal Halphen surface the automorphism action contains the translations by $mE_8$. For a Coble surface in the authors’ convention, contraction of a $(-1)$-curve gives an index-two Halphen surface. Conversely, blowing up a singular point of an irreducible nonmultiple fiber gives a Coble surface [@CD12, Thm. 2.10 and Prop. 3.1].
+- On an unnodal Halphen surface the automorphism action contains the translations by $mE_8$. For a Coble surface in the convention of this work, contraction of a $(-1)$-curve gives an index-two Halphen surface. Conversely, blowing up a singular point of an irreducible nonmultiple fiber gives a Coble surface [@CD12, Thm. 2.10 and Prop. 3.1].
 
 ## CD85
 
 [@CD85] · [PDF](zotero://open-pdf/library/items/FZEUW85N)
 
-- Identifies the automorphism group of a generic nodal Enriques surface with the subgroup $\overline W(2)$ and proves that it acts transitively on smooth rational curves [@CD85, Thms. 1 and 3; §3 for the definition of $\overline W(2)$].
+- Identifies the automorphism group of a generic nodal Enriques surface with the subgroup $\overline W(2)$ [@CD85, §3] and proves that it acts transitively on smooth rational curves [@CD85, Thms. 1 and 3].
 - Counts the inequivalent double-plane representations of the same surface: $34{,}780$ nonspecial and $136$ special [@CD85, Thm. 2].
 
 ## CDGK18
@@ -123,7 +124,7 @@
 
 - Resolving the nine base points of a Halphen pencil, including infinitely near points, identifies Cremona classes of pencils with relatively minimal genus-one fibrations on rational surfaces [@CDL25, Rem. 4.9.4].
 - For a terminal Coble surface of K3 type with $n$ boundary components, tabulates the invariant lattice and its orthogonal complement. The invariants are $(r,a)=(10+n,12-n)$, with both values of $\delta$ at $n=8$ [@CDL25, Def. 5.4.3 and Table 5.1]. The fixed locus has $g=0$ and $k=n-1$, hence $n$ rational curves [@CDL25, eq. (5.3.1)].
-- Constructs an open embedding of the ample $M_1$-polarized K3 locus into the $E_{10}(2)$-polarized locus, with period image open in Coble moduli [@CDL25, Prop. 5.4.6]. The construction extends to the other lattices in the table: the image for $n$ boundary components is open in a closed irreducible subset of codimension $n-1$ in $\Gamma_{\mathrm{Enr}}^\sharp\backslash\mathcal H(-2)$ [@CDL25, paragraph following Prop. 5.4.6, and Table 5.1].
+- Constructs an open embedding of the ample $M_1$-polarized K3 locus into the $E_{10}(2)$-polarized locus, with period image open in Coble moduli [@CDL25, Prop. 5.4.6]. The construction extends to the other invariant lattices of terminal Coble surfaces of K3 type: the image for $n$ boundary components is open in a closed irreducible subset of codimension $n-1$ in $\Gamma_{\mathrm{Enr}}^\sharp\backslash\mathcal H(-2)$ [@CDL25, paragraph following Prop. 5.4.6, and Table 5.1].
 - Defines the Cayley lattice $\mathsf{Ca}=U\oplus E_8(-2)\oplus\langle-4\rangle$ (here $E_8$ is positive definite) [@CDL25, Def. 5.6.3]. The embedding $E_{10}(2)\hookrightarrow\mathsf{Ca}$ realizes the marked nodal locus [@CDL25, paragraph following Def. 5.6.3]. Identifies $\mathsf{Ca}$ with the Picard lattice of the K3 cover of a general nodal Enriques surface [@CDL25, Cor. 7.9.9].
 - Represents the fixed-degree polarized Enriques moduli functors by quasi-separated Artin stacks of finite type. Over a base on which $2$ is invertible, the stacks for smooth polarized Enriques surfaces are smooth Deligne–Mumford stacks [@CDL25, Thm. 5.11.6].
 
@@ -187,8 +188,8 @@
 
 [@Enr07] · [PDF](zotero://open-pdf/library/items/MJR4469F)
 
-- Recalls the sextic surface in $\mathbf P^3$ double along the edges of a tetrahedron. The tetrahedron cuts the biadjoint system, giving the example with $p_a=p_g=0$ and bigenus one [@Enr07, Introduction].
-- Maps the surface to a double plane with branch octic consisting of a sextic and two lines, and determines the singularity conditions on the sextic at the distinguished points [@Enr07, No. 14].
+- Recalls the sextic surface in $\mathbf P^3$ double along the edges of a tetrahedron. The tetrahedron cuts the biadjoint system, giving the example with $p_a=p_g=0$ and bigenus one [@Enr07, Introduction, collected-works scan dated 1906].
+- Maps the surface to a double plane with branch octic consisting of a sextic and two lines, and determines the singularity conditions on the sextic at the distinguished points [@Enr07, No. 14, collected-works scan dated 1906].
 
 ## For20
 
@@ -239,12 +240,11 @@
 - For the forgetful map from polarized to numerically polarized Enriques moduli, the inverse image of an irreducible component splits precisely when its numerical polarization is divisible by two [@Knu20, Thm. 1.1].
 - Extracts the ordered ten-entry $\phi$-vector from an effective polarization of positive square. It recovers the degree by $L^2=(\sum_i\phi_i)^2/9-\sum_i\phi_i^2$ [@Knu20, Thm. 1.3].
 
-## Kol23
+## Kol23a
 
-[@Kol23] · [PDF](zotero://open-pdf/library/items/AMDGWJQS)
+[@Kol23a] · [PDF](zotero://open-pdf/library/items/2NILZZPY) · [Draft PDF](zotero://open-pdf/library/items/SIYEIMZQ)
 
-- Interprets plane Cremona transformations through the Weyl-group action on the Picard lattice of the blow-up of the plane. The ten-point example is the blow-up at the nodes of a rational sextic [@Kol23, p. 2, discussion of the plane Cremona group].
-- The stable-pair citation in the overview resolves to this biographical memoir. The local stability criterion over a regular curve in characteristic zero is stated elsewhere [@Kol23a, Def.–Thm. 2.3; draft: Thm. 2.4]. [PDF](zotero://open-pdf/library/items/2NILZZPY) · [Draft PDF](zotero://open-pdf/library/items/SIYEIMZQ)
+- Let $C$ be a one-dimensional regular scheme over a field of characteristic $0$, and $f\colon(X,\Delta)\to C$ a family of pairs with $X$ satisfying $S_2$ and $\omega_{X/C}$ locally free at the codimension-one points of each fiber. Proves that the following conditions at a point $p\in X_c$ are equivalent, and defines $f$ to be locally stable at $p$ when they hold: $K_{X/C}+\Delta$ is $\mathbf R$-Cartier at $p$ and $(X_c,\Delta_c)$ is slc at $p$; $K_{X/C}+\Delta$ is $\mathbf R$-Cartier at $p$ and $(\bar X_c,\operatorname{Diff}_{\bar X_c}(\Delta))$ is log canonical over $p$, for $\bar X_c$ the normalization of $X_c$; $(X,X_c+\Delta)$ is slc at $p$; $(X,X_{f(q)}+\Delta)$ is slc at $q$ for every $q$ in a neighborhood of $p$ [@Kol23a, §2.1, (2.2.1)–(2.2.2) and Def.–Thm. 2.3, Thm. 2.4 in the draft].
 
 ## Kon94
 
@@ -274,19 +274,19 @@
 - Maps the canonical double cover of an Enriques surface birationally onto a complete intersection of three quadrics in $\mathbf P^5$ [@Lie13, Thm. 3.1].
 - Lifts Enriques surfaces in odd characteristic over $W(k)$, and distinguishes the cases in characteristic two for which $W(k)$ itself suffices from those requiring a ramified extension [@Lie13, Thm. 4.10].
 
-## Loo03
+## Loo02
 
-[@Loo03] · [PDF](zotero://open-pdf/library/items/EHK8ZG6S)
+[@Loo02] · [PDF](zotero://open-pdf/library/items/BC55UPDX)
 
-- For an arrangement in a **ball quotient**, modifies the Baily–Borel boundary and contracts the arrangement blow-up using a semiample line bundle to obtain a projective completion of the arrangement complement [@Loo03, §5, Thm. 5.7].
-- For the **type-IV** domain in the statement, the compatibility of cusp decompositions at isotropic planes is defined in the type-IV setting [@Loo02, Def. 6.1], with the support spaces that the condition uses [@Loo02, Def. 4.5]. [PDF](zotero://open-pdf/library/items/BC55UPDX)
+- For a cone $\sigma$ of a decomposition $\Sigma$, the common zero set of the real linear forms that are nonnegative on a cone $\tau\ge\sigma$ of $\Sigma$ meeting $C$ and zero on $\sigma$ does not depend on $\tau$. This is the $\Sigma$-support space of $\sigma$ [@Loo02, Lemma-Def. 4.5].
+- Defines an admissible decomposition of the conical locus: a $\Gamma$-invariant collection $\Sigma$ of cones that decomposes each $C_{I,+}$, for $I$ a $\mathbf Q$-isotropic line, into locally rational cones, such that for each $\mathbf Q$-isotropic plane $J$ the support space of $C_{J,+}$ relative to $\Sigma|C_{I,+}$, as a subspace of $J^\perp$ containing $J$, is the same for every $\mathbf Q$-isotropic line $I\subset J$ [@Loo02, Def. 6.1].
 
 ## MFK94
 
 [@MFK94] · [Publisher page](https://link.springer.com/book/9783540569633)
 
-- Constructs the reductive quotient on the semistable locus for a linearized action. For a projective variety and an ample linearization it is the Proj of the graded invariant section ring [@MFK94, Ch. 1, §4, pp. 36–43; Thm. 1.10 in the numbering of the 2nd ed., and the discussion following its proof].
-- Tests semistability by the weights of one-parameter subgroups on the limiting fibers of the linearized line bundle [@MFK94, Ch. 2, §1, pp. 48–54; Thm. 2.1 in the numbering of the 2nd ed.]. The criterion applies to Weierstrass coefficients [@Mir81, Prop. (5.1)].
+- Constructs the reductive quotient on the semistable locus for a linearized action. For a projective variety and an ample linearization it is the Proj of the graded invariant section ring [@MFK94, Ch. 1, §4, pp. 36–43, Thm. 1.10 in the numbering of the 2nd ed. and the discussion following its proof].
+- Tests semistability by the weights of one-parameter subgroups on the limiting fibers of the linearized line bundle [@MFK94, Ch. 2, §1, pp. 48–54, Thm. 2.1 in the numbering of the 2nd ed.].
 
 ## Mir81
 
@@ -321,7 +321,7 @@
 [@Nik79] · [PDF](zotero://open-pdf/library/items/FETTDJYH)
 
 - Gives a sufficient lattice criterion for a subgroup of $O(L_{K3})$ to occur on cohomology as a finite group of symplectic automorphisms: the orthogonal complement of its invariant lattice is negative definite, root-free and of rank at most $18$ [@Nik79, §4, Thm. 4.3].
-- Determines the fixed-point data for finite abelian symplectic groups [@Nik79, §5]. For the **nonsymplectic involutions** used in the statement, the invariant-lattice triples $(r,a,\delta)$ and their fixed loci are tabulated [@AE22, §2 and Fig. 1].
+- Determines the fixed-point data for finite abelian symplectic groups [@Nik79, §5].
 
 ## Sca87
 

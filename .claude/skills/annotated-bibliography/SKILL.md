@@ -11,16 +11,21 @@ This page applies the existing shared writing policies; it introduces no new pol
 
 | Policy IDs | Owner | Application here |
 | --- | --- | --- |
-| `CITE-1`, `CITE-4`, `CITE-10` | [Citations](https://github.com/dzackgarza/ai/blob/main/opencode/skills/mathematics/writing/policy/references/citations.md) | Bibliographic identity, exact locators and attribution |
+| `CITE-1`, `CITE-4`, `CITE-7`, `CITE-10` | [Citations](https://github.com/dzackgarza/ai/blob/main/opencode/skills/mathematics/writing/policy/references/citations.md) | Bibliographic identity, exact locators, content in place of pointers, attribution |
+| Structured citations | [`CONTRIBUTING.md`, "Structured citations"](../../../CONTRIBUTING.md#structured-citations) | Every bibliographic detail inside `[@key, locator]`; the removal test |
 | `SOURCE005`, `SOURCE011` | [Source fidelity](https://github.com/dzackgarza/ai/blob/main/opencode/skills/writing/source-fidelity/source-fidelity.md) | Expert readership and coverage of the source's distinct contributions |
 
 ## Applying the policies to bibliography entries
 
-**`CITE-1`, `CITE-4`, `SOURCE005`.** Start each entry with the source's citation key and bibliographic citation. Under it, index the mathematical work a reader can find there. Write for the researcher who knows the paper and wants to reopen it at the right place. Apply the same treatment to the researcher's own papers.
+**`CITE-1`, structured citations.** Start each entry with `[@key]`; the bibliography renders the author, title and year from Zotero. Write no author, title, year, edition or library key in prose. Put every locator, relative locator ("paragraph following Prop. 5.4.6") and edition note in the postnote: `[@key, locator]`. A reference to another work goes in its own citation, `[@otherkey, locator]`.
 
-**`SOURCE011`.** Read across the source, including constructions in proofs, computations, figures, tables, and appendices. Give distinct contributions separate lines under the same citation, even when the research statement cites the paper for just one of them. Use the paper's order when it makes a long entry easier to navigate.
+**`CITE-4`, `CITE-7`, the removal test.** Read each line with its citations deleted. It must still name the object and state what the source does with it: the definition, the construction, the theorem with its hypotheses. A line that says a notion "is defined", "is given", "is treated" or "is supplied" at a locator states nothing; replace it with the definition. A notion that the line names and does not define is a pointer, whatever its locator.
 
-**`CITE-4`, `CITE-10`.** On each line, name the object, say exactly what the authors do with it, and give the smallest locator that recovers it in the cited edition. Use notation when it distinguishes the object or the range of a result. Preserve verbs of attribution: constructing a model, conjecturing its existence, reproducing a table, and independently checking its entries are different acts. Verify each line at its locator.
+**`SOURCE005`.** Write for the researcher who knows the paper and wants to reopen it at the right place. Apply the same treatment to the researcher's own papers.
+
+**`SOURCE011`.** Read across the source, including constructions in proofs, computations, figures, tables, and appendices. Give distinct contributions separate lines under the same citation, even when the research statement cites the paper for just one of them. Use the paper's order when it makes a long entry easier to navigate. A line about a second work goes under that work's own entry.
+
+**`CITE-10`.** On each line, use notation when it distinguishes the object or the range of a result. Preserve verbs of attribution: constructing a model, conjecturing its existence, reproducing a table, and independently checking its entries are different acts. Verify each line at its locator.
 
 ## Worked replacements
 
@@ -28,10 +33,10 @@ This page applies the existing shared writing policies; it introduces no new pol
 
 **Bad:** “[ABE22] supplies background on stable-pair compactifications of elliptic K3 surfaces.”
 
-**Good — [ABE22] Valery Alexeev, Adrian Brunyate, and Philip Engel, *Compactification of moduli of elliptic K3 surfaces*.**
+**Good — `## ABE22`, then `[@ABE22]`:**
 
-- Constructs the rational-curve fan by cutting the Coxeter chamber \(P\) along \(\beta_L^\perp,\gamma_L^\perp,\beta_R^\perp,\gamma_R^\perp\). The independent subdivisions at the two ends give nine maximal subcones \(\sigma_{LR}\), six up to \(\Gamma\). See §4C, “The rational curve fan.”
-- Tabulates the divisor \(R_i\subset V_i\) on each anticanonical component of a divisor model, indexed by the integral-affine singularity. For an outer \(Y_2\) the entry is \(2f_1+2f_2\). See “Nef and divisor models of degenerations,” table “Divisors on each anticanonical pair.”
+- Constructs the rational-curve fan by cutting the Coxeter chamber \(P\) along \(\beta_L^\perp,\gamma_L^\perp,\beta_R^\perp,\gamma_R^\perp\). The independent subdivisions at the two ends give nine maximal subcones \(\sigma_{LR}\), six up to \(\Gamma\) [@ABE22, §4C, “The rational curve fan”].
+- Tabulates the divisor \(R_i\subset V_i\) on each anticanonical component of a divisor model, indexed by the integral-affine singularity. For an outer \(Y_2\) the entry is \(2f_1+2f_2\) [@ABE22, “Nef and divisor models of degenerations,” table “Divisors on each anticanonical pair”].
 
 The two locators answer different questions about the same paper: where to find the chamber subdivision and where to look up a component divisor. [ABE22 source](../../../writing/coble/papers/ABE22/el-arxiv-final.tex)
 
@@ -39,10 +44,10 @@ The two locators answer different questions about the same paper: where to find 
 
 **Bad:** “[AEGS25] §3. Cusps and Coxeter diagrams. §4. Dlt models via integral-affine structures.”
 
-**Good — [AEGS25] Valery Alexeev, Philip Engel, D. Zack Garza, and Luca Schaffler, *Compact moduli of Enriques surfaces with a numerical polarization of degree 2*.**
+**Good — `## AEGS25`, then `[@AEGS25]`:**
 
-- Defines the folded diagram by retaining folded vectors that are roots of the invariant lattice. Proves that a maximal-dimensional chamber intersection \(C^J\) is fundamental for the Enriques cusp reflection group. Def. 3.7 and Lem. 3.8. Cor. 3.12 identifies the five folded diagrams as the complete list at the zero-cusps.
-- Gives the length coordinates \(\ell_i=\lambda\cdot\alpha_i\) for the two zero-cusps of \(F_{(2,2,0)}\), with the roots \(\alpha_i\) indexed by the diagrams in Fig. 5. Def. 4.1.
+- Defines the folded diagram by retaining folded vectors that are roots of the invariant lattice. Proves that a maximal-dimensional chamber intersection \(C^J\) is fundamental for the Enriques cusp reflection group [@AEGS25, Def. 3.7 and Lem. 3.8]. Identifies the five folded diagrams as the complete list at the zero-cusps [@AEGS25, Cor. 3.12].
+- Gives the length coordinates \(\ell_i=\lambda\cdot\alpha_i\) for the two zero-cusps of \(F_{(2,2,0)}\), with the roots \(\alpha_i\) indexed by the diagrams [@AEGS25, Def. 4.1 and Fig. 5].
 
 The first line locates both the folding rule and its completeness result. The second recovers the formula needed to pass from a monodromy vector to lengths. [AEGS25 source](../../../writing/coble/papers/AEGS23.pdf)
 
@@ -50,9 +55,20 @@ The first line locates both the folding rule and its completeness result. The se
 
 **Bad:** “Recognizable divisors and semifans — [AE22, Prop. 8.1].”
 
-**Good — [AE22] Valery Alexeev and Philip Engel, *Compactifications of moduli spaces of K3 surfaces with a nonsymplectic involution*.**
+**Good — `## AE22`, then `[@AE22]`:**
 
-- Recomputes and confirms Nikulin's Coxeter diagrams for the 50 Picard lattices with \(g\ge 2\), excluding \((10,8,0)\). See the subsection “Coxeter diagrams for lattices with \(g\ge2\), excluding \((10,8,0)\).”
-- At a zero-cusp \(e\), identifies the cones of the semifan by constancy of the stable combinatorial type as \(\lambda\in(e^\perp/e)\cap\mathcal C\) varies, for \(g\ge2\) and \(S\ne(10,8,0)\). The same proposition gives an adapted Kulikov model of fixed combinatorial type without the genus restriction. See Proposition 8.1 in “The main construction.”
+- Recomputes and confirms the Coxeter diagrams of the 2-elementary lattices with \(g\ge 2\), excluding \((10,8,0)\), that were computed earlier [@AN06] [@AE22, subsection “Coxeter diagrams for lattices with \(g\ge2\), excluding \((10,8,0)\)”].
+- At a zero-cusp \(e\), identifies the cones of the semifan by constancy of the stable combinatorial type as \(\lambda\in(e^\perp/e)\cap\mathcal C\) varies, for \(g\ge2\) and \(S\ne(10,8,0)\). The same proposition gives an adapted Kulikov model of fixed combinatorial type without the genus restriction [@AE22, Prop. 8.1, “The main construction”].
 
 Looking only at the citation to Prop. 8.1 would miss the independent check of the Coxeter diagrams. Reading across the paper recovers both contributions under AE22. [AE22 source](../../../writing/coble/papers/AE22/2el.tex)
+
+### Replace a pointer with the definition it points to
+
+**Bad**, under the Loo03 entry: “Def. 6.1 gives the compatibility of cusp decompositions at isotropic planes. Def. 4.5 supplies the support spaces used in that condition.” Moving the locators into citations does not repair it: “the compatibility of cusp decompositions at isotropic planes is defined in the type-IV setting [@Loo02, Def. 6.1], with the support spaces that the condition uses [@Loo02, Def. 4.5].” With the citations deleted, neither version says what the condition is or what a support space is. The line also sits under the wrong work.
+
+**Good — `## Loo02`, then `[@Loo02]`:**
+
+- For a cone \(\sigma\) of a decomposition \(\Sigma\), the common zero set of the real linear forms that are nonnegative on a cone \(\tau\ge\sigma\) of \(\Sigma\) meeting \(C\) and zero on \(\sigma\) does not depend on \(\tau\). This is the \(\Sigma\)-support space of \(\sigma\) [@Loo02, Lemma-Def. 4.5].
+- Defines an admissible decomposition of the conical locus: a \(\Gamma\)-invariant collection \(\Sigma\) of cones that decomposes each \(C_{I,+}\), for \(I\) a \(\mathbf Q\)-isotropic line, into locally rational cones, such that for each \(\mathbf Q\)-isotropic plane \(J\) the support space of \(C_{J,+}\) relative to \(\Sigma|C_{I,+}\), as a subspace of \(J^\perp\) containing \(J\), is the same for every \(\mathbf Q\)-isotropic line \(I\subset J\) [@Loo02, Def. 6.1].
+
+Each line states the definition, so a reader can check a decomposition against it without opening the paper. The locator then takes the reader to the proofs. [Loo02 source](zotero://open-pdf/library/items/BC55UPDX)
