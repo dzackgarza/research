@@ -12,10 +12,10 @@ it so a reader sees what to use instead.
      Replacement: the dated correction block appended to that record.
   3. "which divisibility-2 classes these are is open" (the register) -- stale: the classes are
      exactly the 527 nonzero isotropic classes (prop:cusp-map-surjective-on-classes).
-     Replacement: the orbit count of prop:cusp-map-onto-criterion.
+     Replacement: the bijection of prop:cusp-map-onto-criterion.
   4. the equality Gamma_Co = O~^+(T_Co) asserted as a fact (it was briefly a theorem here) -- it is
-     the open conjecture conj:gamma-co-stable.
-     Replacement: conj:gamma-co-stable plus rmk:gamma-co-nodal-pair-proposal.
+     false for the universal unmarked stack.
+     Replacement: thm:gamma-co-is-the-stack-monodromy and cor:coble-invariant-marking-monodromy.
 
 Run standalone (``python3 tests/engineering/test_coble_658_no_stale_text.py``) or under pytest.
 """
@@ -71,7 +71,7 @@ def test_the_record_keeps_the_dated_correction():
 
 
 def test_the_pages_point_at_the_divisor_form():
-    """A page that calls the discriminant half open must say what that now reduces to."""
+    """Every account distinguishes the actual universal image from the stable marked image."""
     sites = [
         "writing/coble/lattices-and-moduli/lattices",
         "writing/coble/lattices-and-moduli/moduli-construction",
@@ -80,7 +80,7 @@ def test_the_pages_point_at_the_divisor_form():
     missing = []
     for rel in sites:
         text = page_text(ROOT / rel)
-        if "rmk:gamma-co-nodal-pair-proposal" not in text:
+        if not all(ref in text for ref in ("thm:gamma-co-is-the-stack-monodromy", "cor:coble-invariant-marking-monodromy")):
             missing.append(rel)
     assert not missing, missing
 

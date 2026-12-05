@@ -52,28 +52,29 @@ def test_the_shortcut_needs_unimodularity():
 
 
 def test_the_page_states_one_f_at_the_strength_of_its_proof():
-    """The proposition is about classes; the orbit question is stated as open, not as a theorem."""
+    """The class bijection has the precise stable source and discriminant target."""
     page = (ROOT / "writing/coble/cusp-correspondence/enriques-to-coble-cusp-correspondence.md").read_text(
         encoding="utf-8")
     start = page.index("#prop:cusp-map-surjective-on-classes")
     block = page[start:page.index("\n:::", page.index("\n", start))]
     assert "The divisibility-$2$ classes are exactly the classes of the image" in block
-    assert "is a question about the orbits of $\\Gamma_\\En$" in block
-    assert "open" in block
+    assert "exactly the $527$ nonzero isotropic classes" in block
+    assert r"$v\mapsto[\eta(v)/2]$ is a bijection" in block
+    assert r"$\widetilde\Orth^+(T_\Co)$-orbits" in block
 
 
 def test_one_f_is_reduced_to_an_orbit_count_per_class():
-    """The equivalence is proved from the injectivity and the class-level proposition."""
+    """The class-level bijection and the Enriques fibre theorem give the orbit-level bijection."""
     page = (ROOT / "writing/coble/cusp-correspondence/enriques-to-coble-cusp-correspondence.md").read_text(
         encoding="utf-8")
     start = page.index("#prop:cusp-map-onto-criterion")
     block = page[start:page.index("\n:::", page.index("\n", start))]
-    assert "if and only if every nonzero isotropic class" in block
-    assert "exactly one $\\Gamma_\\En$-orbit" in block
+    assert r"bijection onto the divisibility-$2$ cusps of $\bD(\ten)/\Gamma_\En$" in block
+    assert "full Enriques quotient has a single image point" in block
     proof = page[page.index("#prop:cusp-map-onto-criterion"):]
     proof = proof[:proof.index("#prop:cusp-map-surjective-on-classes")]
-    assert "@prop:cusp-map-injective" in proof
-    assert "@thm:coble-zero-cusp-count(2)" in proof
+    assert "@thm:sterk-line-fibres" in proof
+    assert "@thm:enriques-spinor-orbit-agreement" in proof
     assert "@prop:cusp-map-surjective-on-classes" in proof
 
 
@@ -88,18 +89,17 @@ def test_the_eichler_criterion_is_unavailable_for_t_en():
     proof = page[start:]
     proof = proof[:proof.index("## The two $0$-cusp lattices")]
     assert "U^{\\perp\\ten} = B_0(2)" in proof
-    assert "prop:tco-no-hyperbolic-plane" in proof
+    assert r"\ell(A_{\ten})=10" in proof
+    assert "rank-eight" in proof
 
 
-def test_the_register_states_the_class_level_answer_and_the_open_orbit_count():
-    """The register said "which divisibility-2 classes these are is open"; the classes are known."""
-    row = [l for l in (ROOT / "writing/open-questions.md").read_text(encoding="utf-8").splitlines()
-           if "Which divisibility-$2$ $0$-cusps" in l]
+def test_the_register_states_the_resolved_orbit_bijection():
+    row = [line for line in (ROOT / "writing/open-questions.md").read_text(encoding="utf-8").splitlines()
+           if "research#658" in line]
     assert len(row) == 1
-    row = row[0]
-    assert "exactly the $527$ nonzero isotropic classes" in row
-    assert "@prop:cusp-map-onto-criterion" in row
-    assert "which divisibility-$2$ classes these are is open" not in row
+    assert "bijection onto the divisibility-two Enriques cusps" in row[0]
+    assert "$527$" in row[0]
+    assert "@prop:cusp-map-onto-criterion" in row[0]
 
 
 def _run_all() -> int:

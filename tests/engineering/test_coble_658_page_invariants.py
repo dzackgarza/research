@@ -63,12 +63,12 @@ def test_every_reference_resolves():
     defined = set()
     for path in (ROOT / "writing").rglob("*.md"):
         text = path.read_text(encoding="utf-8", errors="replace")
-        for m in re.finditer(r"\{\.\w+ #([A-Za-z][A-Za-z0-9_:.\-]*)", text):
+        for m in re.finditer(r"\{(?:\.[\w-]+\s+)*#([A-Za-z][A-Za-z0-9_:.\-]*)", text):
             defined.add(m.group(1).rstrip("."))
     offenders = []
     for page in PAGES:
         text = (ROOT / page).read_text(encoding="utf-8", errors="replace")
-        for m in re.finditer(r"@([a-z][A-Za-z0-9_]*:[A-Za-z0-9_.\-]+)", text):
+        for m in re.finditer(r"@(?:term:)?([a-z][A-Za-z0-9_]*:[A-Za-z0-9_.\-]+)", text):
             ref = m.group(1).rstrip(".")
             if ref not in defined:
                 offenders.append("%s -> %s" % (page, ref))
