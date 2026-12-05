@@ -1,4 +1,4 @@
-# Overview
+# Period quotients and Coble compactifications
 
 ::: {.theorem #thm:baily-borel-compactification title="The Baily--Borel compactification"}
 
@@ -23,15 +23,15 @@ A fundamental polyhedron $P$ for the Weyl group of a hyperbolic lattice acting o
 Such a polyhedron is computed by Vinberg's algorithm [@Vin75, §1.4].
 :::
 
-::: {.conjecture #conj:coble-ksba-semitoroidal-morphism title="The KSBA compactification of $\fco$ maps to a semitoroidal one"}
+::: {.conjecture #conj:coble-ksba-semitoroidal-morphism title="The unpolarized Coble compactification and its semifan"}
 
-There is a collection of semifans $\theset{\mcf_I}$, one at each $0$-cusp of $\fco$, such that there exists a morphism
-$$
-\Psi: (\overline{F_\Co})^{\nu} \to \overline{F_\Co}^{\theset{\mcf_I}}
-$$
-from the normalization of the KSBA compactification (@def:ksba-compactification) to the semitoroidal compactification (@def:semitoroidal-compactification) associated with them.
-At the cusp represented by $v_1$, whose boundary lattice is $\latI_{1,8}(2) = (9,9,1)_1$, the Coxeter fan of $T_{\Co}$ refines the semifan $\mcf_{v_1}$.
-Stable Coble surfaces (@def:coble-surface) in the boundary of $\overline{F_\Co}$ admit explicit descriptions in terms of surfaces associated to sub-Dynkin diagrams of Coxeter--Vinberg diagrams (@def:coxeter-vinberg-diagram).
+Research: [research#650](https://github.com/dzackgarza/research/issues/650), [research#671](https://github.com/dzackgarza/research/issues/671).
+
+Construct a geometric compactification of the intrinsic Coble surface moduli, with its objects, isomorphisms and stable limits, and compare it with the arithmetic period quotient $F_\Co$. For a KSBA realization, the pair functor, divisor and coefficients, and the independence or descent of any auxiliary polarization are part of @qst:coble-unpolarized-compactification.
+
+For that specified geometric compactification, the conjectural comparison is a morphism from its normalization to a semitoroidal compactification $\overline F_\Co^{\{\mathcal F_I\}}$, for a compatible collection of semifans at the zero-dimensional cusps. At a cusp represented by $v_1$, the relevant Coxeter fan is the fan in the hyperbolic cusp lattice $v_1^\perp/\ZZ v_1\cong I_{1,8}(2)$, not a hyperbolic fan of the signature-$(2,9)$ lattice $T_\Co$. Determine the refinement or coarsening relation and wall relevance for the geometric stable divisor, and the boundary strata as stable component pairs with their conductor and gluing, constructed from the corresponding integral-affine and sub-Dynkin data.
+
+The degree-two and plane-presentation closures satisfy @cor:coble-polarized-semitoroidal-closures. Their comparison with the unpolarized compactification includes the forgetful morphisms and boundary fibres of @qst:coble-unpolarized-compactification.
 :::
 
 ## Acknowledgements

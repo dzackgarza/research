@@ -1,0 +1,13 @@
+A15 nodes: [1, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 19]
+det Gram(A15) = -16
+D16 null equations G(lambda)=(0 on D16; 1 at alpha_2,alpha_18): PASS
+rank/radical dimension Gram(D16) = 16 / 1
+lambda^2 = 0
+R0.R-degrees on A15: [(9, -1), (10, 2), (11, -1)]
+R0.R-degrees on D16: [(9, -1), (10, 2), (11, -1)]
+R0.(C9+C10+C11) = 0
+R0.lambda = 0
+J-symmetry of (-1,2,-1): PASS
+(w_C10(C9)).C9 = -1
+w_C10(C10) = -C10: exact by definition
+Total volume check when R.C10=0: (R-C10)^2 = R^2-2; 16 -> 14

@@ -1,0 +1,7 @@
+# Fixed-curve specialization on regular Horikawa models
+
+On the generic-U contracted Horikawa arc, the branch has an ordinary node at a fixed point p of tau, and the Enriques lift fixes that A1 point. Resolving the fixed-node section gives a smooth rational (-2)-curve fixed pointwise by the Enriques action; the anti-bicanonical cover identities are K_X=psi^*K_S+E and psi^*C=2E.
+
+On any proper regular equivariant model of this generic resolved cover, let Gamma be the closure of an irreducible component of that generic fixed divisor in the closed fixed scheme. Gamma has dimension at least two, because its function field has transcendence degree at least two over C. Properness makes its central fibre nonempty, and dim Gamma <= 1 + max fibre dimension implies that its central support has dimension at least one. Consequently every such regular common model has a central fixed curve.
+
+The unmodified AEGS Type II models instead have finite fixed loci: none in a double rectangle and only four points on each elliptic double curve in a single rectangle. Their quotient and conductor formulas therefore cannot be reused equivariantly on the Coble common model solely by flat base change. The required fixed-specialization component theorem must compute the nonzero Theta on a normalized component, the two coefficients, direct quotient and conductor pushouts, incident marked gluing, and central relative Proj base change. It is not a graph-fibre result and does not assert that Theta is the elliptic conductor.

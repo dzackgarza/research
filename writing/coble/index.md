@@ -1,5 +1,5 @@
 # Coble surfaces {#sec-coble-surfaces}
 
-This part is the Coble--Enriques program: the moduli spaces it compactifies, the lattices whose arithmetic classifies their boundary strata, and its results.
+The Coble--Enriques compactification problem asks for a geometric compactification of Coble moduli, an explicit description of its stable limits, and a comparison with the Enriques construction of AEGS (@prob:autonomous-theorem; @prob:comparison-theorem).
 
-[Annotated bibliography and literature map](#sec-coble-annotated-bibliography): references by project topic, with direct links to PDF sections in Zotero.
+[Compactification questions](#sec-coble-goals-and-dependencies) · [Literature from AEGS](#sec-coble-literature-tree) · [Annotated bibliography](#sec-coble-annotated-bibliography) · [Open questions](#sec-open-questions)

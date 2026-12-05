@@ -1,0 +1,33 @@
+--- Picard/stray-half arithmetic on Bl_p(P1xP1) ---
+PASS D=2Q+e
+PASS D-e=2Q
+PASS D+e=2H
+PASS Q+H=-K_S=O(s0)
+Q.e,H.e,(Q+H).e = 1 0 1
+PASS e not two-divisible: coefficient equation 2c=1 has no integral solution
+
+--- Unit-jet models u^2=x^(2m)+t ---
+m= 2 A_3 Coxeter charpoly = (lam + 1)*(lam**2 + 1) order = 4
+PASS weighted-correction inequality fails for 1<=a,b<=7
+m= 3 A_5 Coxeter charpoly = (lam + 1)*(lam**2 - lam + 1)*(lam**2 + lam + 1) order = 6
+PASS weighted-correction inequality fails for 1<=a,b<=7
+
+--- Involution-compatible perturbation after square descent ---
+persistent node Hessian determinant = -t**2
+PASS tau invariance
+PASS strict branch after correction
+PASS equation in v=u/(x*y^2)
+PASS elimination of T
+PASS t as three factors
+PASS deck v->-v
+PASS Co v->v
+PASS Co T->-T
+PASS deck sends a to -b
+PASS Co sends a to b
+normal Jacobian = Matrix([[1, 0, 0], [-1, 1, 0], [1, 1, 0]]) rank = 2
+transverse central polynomial = v**2*x - x**3
+D4 Coxeter charpoly = (lam + 1)**2*(lam**2 - lam + 1) order = 6
+PASS D4 monodromy is finite-order and nonunipotent
+PASS residual smooth triple curve has codim 2; its ordinary blowup has discrepancy +1
+
+All exact checks completed.

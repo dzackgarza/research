@@ -1,0 +1,30 @@
+1. Reciprocity and covariance of the displayed double cover
+x^4*a(1/x)-a = 0
+x^12*c_t(1/x)-c_t = 0
+x^12*F(sigma(x,w,z))-F = 0
+
+2. Sigma and delta*sigma fixed-point equations for t != 0
+c_t(1) = 24*t ; c_t(-1) = 24
+a(1) = 2 ; a(-1) = 2
+sigma off E: w=z=0, so c_t(+/-1) must vanish: impossible for t != 0.
+sigma on E: s^2=a(+/-1)=2, giving two points over each of x=+/-1.
+delta*sigma off E: w=0 and z^2=c_t(+/-1), giving four points for t != 0.
+delta*sigma on E would require s=-s and s^2=2, impossible.
+
+3. Smoothness for all sufficiently small t != 0 and a noncentral witness
+Res(q,r_t) = 4*(t - 3)**2*(t - 1)**2*(3*t - 1)**2*(t**2 - 14*t + 1)**2
+Res(a,c_t) = 16*(t**2 - 6*t + 1)**2
+gcd(q,q') = 1
+t=1/10: gcd(a,c_t) = 1
+t=1/10: gcd(c_t,c_t') = 1
+t=0: gcd(c_0,c_0') = x - 1
+discriminant_x((x-1)^2+t(x+1)^2) = -16*t
+t=0: gcd(a,c_0) = 1
+
+4. Adjunction arithmetic for the delta-fixed ramification curve
+M^2 = 8 ; M.C = 2
+R^2 = 16 ; R.E = 4
+2g(R)-2 = R^2+K_S.R = 12 ; hence g(R) = 7
+The two delta-fixed ruling fibres on P1xP1 have square 0.
+
+ALL EXACT CHECKS PASSED

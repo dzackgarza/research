@@ -1,0 +1,42 @@
+=== D2: t=yz, sigma(x,y,z)=(x,z,y) ===
+PASS Newton class n=1
+PASS Newton class n=2
+PASS Newton class n=3
+PASS Newton class n=4
+PASS Newton class n=5
+PASS Newton class n=6
+PASS Newton class n=7
+PASS Newton class n=8
+PASS fixed-plane pullback is twice the diagonal
+PASS flat central branch is the nonreduced divisor 2*(a=0)
+PASS normalization chart z=0 has conductor y=0 and a=y
+PASS normalization chart y=0 has conductor z=0 and a=z
+=== Projective F4 chart: exact total-space and central A1 data ===
+F_x(p) = 0
+F_y(p) = 0
+F_z(p) = 0
+F_t(p) = -24
+PASS total space regular at p
+PASS central quadratic coefficient of w^2
+PASS central quadratic coefficient of (x-1)^2
+PASS generic fixed-point obstruction at x=1
+PASS fixed-point obstruction at x=-1
+PASS a reciprocal
+PASS c_t reciprocal
+=== Minimal A1 resolution and its second quotient ===
+PASS A1 invariants
+PASS i action on invariant X
+PASS i action on invariant Y
+PASS i action on invariant Z
+PASS i squared is the presentation involution
+PASS resolution maps to A1
+PASS resolution chart transition
+PASS second quotient branch pulls back with multiplicity two
+PASS B^2=-4
+PASS K_W.B=2
+PASS contracting discrepancy is -1/2
+PASS R_Q pullback correction is +B/2
+PASS log-crepant branch coefficient is (1+epsilon)/2
+PASS unresolved quarter-crepant k=1 log class is null on B
+PASS scoped contracted and naive volumes are 8 and 7
+ALL 34 EXACT CHECKS PASSED

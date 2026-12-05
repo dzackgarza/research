@@ -1,7 +1,5 @@
 # Constructive splitting over the real and rational fields {#sec-constructive-real-rational-splitting}
 
-The decomposition sought in @sec-integral-hyperbolic-index has different existence tests over $\bR$ and $\bQ$. Both return an isometry from the sum, rather than only its index or the Gram matrix of a complement.
-
 ## Real forms {#sec-real-hyperbolic-splitting}
 
 ::: {.theorem #thm:real-hyperbolic-index title="Real hyperbolic index"}
@@ -18,7 +16,7 @@ Then $q(e_i)=q(f_i)=0$ and $b(e_i,f_i)=1$. The unpaired unit vectors form a defi
 
 A congruence is $S^TGS=D$, not a similarity. A nonzero diagonal pivot eliminates its row and column. If all remaining diagonal entries vanish but the matrix is nonzero, an off-diagonal entry $b(u,v)\ne0$ gives $q(u+v)=2b(u,v)\ne0$ and hence a pivot. Retaining every basis change gives the forward and inverse isometries. An alternative normalization uses $e=p+n$, $f=(p-n)/2$ for unit vectors $q(p)=1$, $q(n)=-1$. If $x=ap+bn$, then
 $$x=\frac{a+b}{2}e+(a-b)f,$$
-and the inverse coordinate change is $ue+vf=(u+v/2)p+(u-v/2)n$. These identities specify both maps even when the scalar presentation is lazy.
+and the inverse coordinate change is $ue+vf=(u+v/2)p+(u-v/2)n$.
 
 ### Certified computable real input {#sec-certified-real-signature}
 
@@ -56,16 +54,16 @@ $$w_j=d u_j-s_jv.$$
 These vectors lie in $v^\perp$. The column change has block matrix
 $$E=\begin{pmatrix}1&-s^T\\0&dI\end{pmatrix},\qquad
 E^{-1}=\begin{pmatrix}1&s^T/d\\0&d^{-1}I\end{pmatrix}.$$
-Thus they form a basis, the perpendicular remains nonsingular, and the displayed inverse updates the coordinate map. Repeat in smaller dimension. Each selected denominator has already been proved nonzero by a separating enclosure. The resulting diagonalizing isometry and its inverse are expressed in the original endpoints; rank zero uses the empty inverse pair.
+Thus they form a basis, the perpendicular remains nonsingular, and the displayed inverse updates the coordinate map. Repeat in smaller dimension. Each selected denominator has already been proved nonzero by a separating enclosure.
 :::
 
 For each nonzero diagonal square $d_i$, enclosure refinement eventually decides its sign. Put $r_i=\sqrt{|d_i|}$ and normalize $v_i/r_i$. Pair opposite signs as in the proof of @thm:real-hyperbolic-index. The inverse first applies the retained diagonalization inverse, then multiplies coordinates by $r_i$, then uses the displayed two-coordinate change. The forward map evaluates on the selected generators of the orthogonal sum. The coordinate identities prove both inverse composites.
 
 For $\langle\pi,-1\rangle$, the vectors $p=\pi^{-1/2}e_1$ and $n=e_2$ have unit squares of opposite sign. Their hyperbolic combinations give a Witt isometry and inverse in the original real space. The positive square $\pi$ is represented by $e_1$; $\langle\pi\rangle$ embeds in $\langle1\rangle$ by multiplication by $\sqrt\pi$, and it cannot embed in $\langle-1\rangle$.
 
-A prescribed nonzero norm $a$ is represented by $v_i\sqrt{a/d_i}$ when a diagonal square has its sign. If $a=0$, opposite signs give a nonzero isotropic vector. A definite form has no nonzero isotropic vector. The zero status of the requested $a$ is a separate hypothesis: a lazy presentation of zero need not have decidable equality. This distinction also applies to real embedding decisions. For nonsingular source and target, an embedding exists exactly when the source positive and negative indices do not exceed the target indices. Match diagonal basis vectors by sign and scale each by $\sqrt{a_i/b_{\sigma(i)}}$. For equal dimensions retain the reverse scaling and the two diagonalization maps to obtain the inverse isometry.
+A prescribed nonzero norm $a$ is represented by $v_i\sqrt{a/d_i}$ when a diagonal square has its sign. If $a=0$, opposite signs give a nonzero isotropic vector. A definite form has no nonzero isotropic vector. The zero status of the requested $a$ is a separate hypothesis: equality to zero is not uniformly decidable from a computable-real presentation. This distinction also applies to real embedding decisions. For nonsingular source and target, an embedding exists exactly when the source positive and negative indices do not exceed the target indices. Match diagonal basis vectors by sign and scale each by $\sqrt{a_i/b_{\sigma(i)}}$. For equal dimensions retain the reverse scaling and the two diagonalization maps to obtain the inverse isometry.
 
-If singular computable forms were given a uniform index decision, it would decide whether a nonnegative computable real $a$ is zero: $\langle a,-1\rangle$ has index zero for $a=0$ and one for $a>0$. The nonsingularity promise is therefore a mathematical boundary of this computation. A stored fixed-precision number can be treated as an exact dyadic rational; it does not certify the signature of the unknown real it approximates.
+If singular computable forms were given a uniform index decision, it would decide whether a nonnegative computable real $a$ is zero: $\langle a,-1\rangle$ has index zero for $a=0$ and one for $a>0$.
 
 ## Rational forms {#sec-rational-hyperbolic-splitting}
 
@@ -93,10 +91,10 @@ Let $\ell$ be prime, $c=v_\ell(\det A)+v_\ell(2)$ and $N=2c+1$. The form $x^TAx$
 A nonzero $\ell$-adic zero scales to a primitive (@def:primitive-embedding) integral one. Conversely let $x$ be a primitive residue solution. Some coordinate of $Ax$ has valuation at most $v_\ell(\det A)$: otherwise $\operatorname{adj}(A)Ax=(\det A)x$ contradicts primitivity. The corresponding derivative $2(Ax)_j$ has valuation $s\le c$. Since the value of the one-variable polynomial obtained by varying $x_j$ has valuation at least $N>2s$, the strong Hensel criterion gives a root congruent to $x_j$ modulo $\ell$. The vector stays primitive [Conrad, *Hensel's Lemma*, §4](https://kconrad.math.uconn.edu/blurbs/gradnumthy/hensel.pdf).
 :::
 
-Each residue search is finite. After a positive decision, enumerate nonzero integral vectors by increasing maximum coordinate size; clearing denominators of a rational isotropic vector ensures this search eventually returns one. A solver such as Sage's [PARI-backed qfsolve](https://doc.sagemath.org/html/en/reference/quadratic_forms/sage/quadratic_forms/qfsolve.html) can instead provide the vector. A returned isotropic subspace is not automatically maximal; the remaining complement must be proved anisotropic or a maximality guarantee must apply.
+Each residue search is finite. After a positive decision, enumerate nonzero integral vectors by increasing maximum coordinate size; clearing denominators of a rational isotropic vector ensures this search eventually returns one.
 
 ## Determinants of presented real matrices {#sec-cauchy-real-determinants}
 
-The determinant polynomial can be evaluated on convergent enclosures even when zero status is undecided. At precision $p$, enclose each Gram entry by an outward-rounded ball. A division-free determinant calculation uses finitely many additions and multiplications, so induction on the expression shows that its output ball contains $\det G$. For fixed rank these polynomial operations are continuous; convergent input enclosures and vanishing rounding error give determinant enclosures of vanishing diameter. Taking rational midpoints at width at most $2^{-(n+1)}$ produces a regular Cauchy presentation of $\det G$, by the triangle-inequality argument after (1). This construction works for singular matrices. An enclosure containing zero is not an equality proof; only an exact zero enclosure may be dropped as a zero coefficient.
+The determinant polynomial can be evaluated on convergent enclosures even when zero status is undecided. At precision $p$, enclose each Gram entry by an outward-rounded ball. A division-free determinant calculation uses finitely many additions and multiplications, so induction on the expression shows that its output ball contains $\det G$. For fixed rank these polynomial operations are continuous; convergent input enclosures and vanishing rounding error give determinant enclosures of vanishing diameter. Taking rational midpoints at width at most $2^{-(n+1)}$ produces a regular Cauchy presentation of $\det G$, by the triangle-inequality argument after (1). This construction works for singular matrices. An enclosure containing zero does not imply that the enclosed number is zero.
 
-For example, let $z=\lim_n2^{-n}=0$ with its retained presentation. The determinant of $\operatorname{diag}(z,1,1,1)$ is the real number zero, although the chosen presentation may have no finite equality decision. If $x=\lim_n(1+2^{-n})=1$, the trace-zero form $\operatorname{diag}(x,-x,1,-1)$ has determinant $x^2=1$ and signature $(2,2)$. Its trace coefficient is zero even when direct comparison of the stored real presentations cannot decide that fact. Polynomial arithmetic on enclosing balls retains a coefficient whose ball merely contains zero; it discards only an exact zero ball. Neither determinant computation certifies a scalar zero relation unless the presentation supplies that separate decision.
+For example, $z=\lim_n2^{-n}=0$ gives $\det\operatorname{diag}(z,1,1,1)=0$. If $x=\lim_n(1+2^{-n})=1$, the form $\operatorname{diag}(x,-x,1,-1)$ has trace zero, determinant $x^2=1$ and signature $(2,2)$. These equalities follow from the specified limits; finite enclosures alone need not decide equality to zero.

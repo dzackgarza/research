@@ -1,0 +1,196 @@
+# Hodge structures and orthogonal period domains {#sec-hsd-hodge-period-domains}
+
+## Hodge structures and Tate twists {#sec-hsd-hodge-structures}
+
+A pure integral Hodge structure of weight $n$ consists of a finite-rank
+free abelian group $H$ and a decomposition
+$$
+H_\CC=\bigoplus_{p+q=n}H^{p,q},
+\qquad
+\overline{H^{p,q}}=H^{q,p}.
+$$
+Its decreasing Hodge filtration is
+$F^pH_\CC=\bigoplus_{r\geq p}H^{r,n-r}$; conversely
+$H^{p,q}=F^pH_\CC\cap\overline{F^qH_\CC}$.
+The integral classes of type $(p,p)$ in a weight-$2p$ structure are
+$H\cap H^{p,p}$; rational Hodge classes lie in
+$H_\QQ\cap H^{p,p}$ [@Del71].
+
+The Tate structure $\ZZ(1)$ has weight $-2$ and type $(-1,-1)$.
+For $k\in\ZZ$, the twist $H(k)=H\tensor\ZZ(k)$ has weight $n-2k$
+and $H(k)^{p,q}=H^{p+k,q+k}$. Thus the first Chern class of a line
+bundle on a complex surface is naturally a morphism into
+$H^2(X,\ZZ(1))$, while its untwisted class has type $(1,1)$
+[@Del71]. A polarization is a bilinear form satisfying the
+Hodge orthogonality and positivity conditions; for a K3 surface,
+the cup-product form polarizes the primitive weight-two structure
+[@Huy16, §1.2].
+
+Two integral Hodge structures are *isogenous* when their rational
+Hodge structures are isomorphic. For a projective K3 surface $X$,
+the first Chern class identifies
+$\operatorname{NS}(X)=H^2(X,\ZZ)\cap H^{1,1}(X)$, and its
+**transcendental lattice** is
+$T(X)=\operatorname{NS}(X)^\perp\subset H^2(X,\ZZ)$.
+It is an integral Hodge substructure; after tensoring with $\QQ$,
+the polarization splits $H^2(X,\QQ)$ into its algebraic and
+transcendental parts. Integral orthogonal direct-sum splitting need
+not hold because the two primitive sublattices can be glued through
+their discriminant groups [@Huy16, §§1.2–1.3].
+For a nonprojective compact complex K3 surface, the same orthogonal
+definition of $T(X)$ is available, but $\operatorname{NS}(X)$ need not
+have hyperbolic signature. Consequently its orthogonal complement
+need not be a polarizable, irreducible Hodge structure
+[@Huy16, Ch. 3, §2].
+
+The Hodge conjecture asks, for a smooth projective complex variety
+$X$, whether every rational Hodge class of degree $2p$ is a rational
+linear combination of codimension-$p$ algebraic cycle classes:
+$$
+H^{2p}(X,\QQ)\cap H^{p,p}(X)
+=\operatorname{span}_{\QQ}
+\theset{[Z]\st Z\subset X\text{ has codimension }p}.
+$$
+The Lefschetz $(1,1)$ theorem proves this for $p=1$. Hence it holds
+for every Hodge class on a projective K3 surface, where the only
+degrees are $0$, $2$ and $4$ [@Voi07].
+
+For a compact Kähler manifold $X$ of complex dimension $n$ and a
+Kähler class $\ell$, write $L(\alpha)=\ell\smile\alpha$. Hard Lefschetz
+states that $L^{n-k}:H^k(X,\mathbb R)\to H^{2n-k}(X,\mathbb R)$ is an
+isomorphism for $k\leq n$. With
+$P^k=\ker(L^{n-k+1}:H^k\to H^{2n-k+2})$, the primitive decomposition is
+$$
+H^k(X,\mathbb R)=
+\bigoplus_{j\geq0}L^jP^{k-2j}.
+$$
+The summands respect the Hodge decomposition. On a compact Kähler
+surface the real cup-product form has signature
+$(2h^{2,0}+1,h^{1,1}-1)$ and its restriction to real $(1,1)$ classes
+has signature $(1,h^{1,1}-1)$. In particular, the orthogonal
+complement of a Kähler class in $H^{1,1}(X,\mathbb R)$ is negative
+definite [@Voi07; @Huy05, Ch. 3]. The corresponding statement for
+the Néron–Severi group is the algebraic Hodge index theorem.
+
+## Orthogonal period domains {#sec-hsd-period-domains}
+
+:::{.definition #def:hsd-period-domain title="The type IV period domain" defines="type IV period domain; $\Omega_L$; $\Omega_L^+$; $\Omega_L^-$"}
+Let $L$ be a nondegenerate (@def:polarization) integral lattice of signature (@def:signature) $(2,n)$, with $n\geq1$. Extend its pairing complex-bilinearly and set
+
+\begin{align*}
+\Omega_L&=\{[z]\in\mathbb P(L_{\mathbb C}):(z,z)=0,\ (z,\bar z)>0\}
+=\Omega_L^+\sqcup\Omega_L^-.
+\end{align*}
+
+The superscripts name the two connected components. Choose one, $\Omega_L^+$.
+:::
+
+:::{.remark #rmk:hsd-oriented-periods title="Oriented positive planes"}
+Write $z=x+iy$. The period conditions say
+
+\begin{align*}
+x^2&=y^2>0,&(x,y)&=0.
+\end{align*}
+
+Thus $(x,y)$ is an oriented orthogonal basis of a positive plane. Multiplication by $a+ib\ne0$ changes this basis by a matrix of determinant $a^2+b^2>0$. Conversely, an oriented positive plane admits an oriented orthogonal basis of equal length, unique up to rotation and positive rescaling. We obtain
+
+\begin{align*}
+\Omega_L&\xrightarrow{\sim}\operatorname{Gr}^{+,\mathrm{or}}_2(L_{\mathbb R}),&
+[x+iy]&\longmapsto\langle x,y\rangle,\\
+\Omega_L^+&\cong\operatorname{SO}^0(2,n)/(\operatorname{SO}(2)\times\operatorname{SO}(n)).
+\end{align*}
+
+Complex conjugation reverses the orientation and exchanges the components. The connected stabilizer contains $\operatorname{SO}(2)\cong\operatorname U(1)$, which supplies the invariant complex structure.
+:::
+
+:::{.remark #rmk:hsd-spinor-conventions title="Components and the real spinor norm"}
+Use the real spinor norm $\theta(r_v)=\operatorname{sign}(v^2)$ for the reflection
+$r_v(x)=x-2(x,v)v/(v,v)$. For signature $(p,q)$, let $\varepsilon_+(g)$ be the character describing whether $g$ preserves the orientation component of maximal positive planes. Then
+
+\begin{align*}
+\varepsilon_+(g)&=\det(g)\theta(g).
+\end{align*}
+
+Indeed, reflection in a positive vector has $(\det,\theta,\varepsilon_+)=(-1,+1,-1)$, while reflection in a negative vector has $(-1,-1,+1)$. The Cartan–Dieudonné theorem extends the identity to every isometry. Hence
+
+\begin{align*}
+\operatorname O^+(p,q)&=\ker(\det\cdot\theta),&
+\operatorname{SO}^0(p,q)&=\ker(\det)\cap\ker(\theta)\qquad(p,q>0),\\
+\Omega_L^+&\cong\operatorname O^+(2,n)/(\operatorname{SO}(2)\times\operatorname O(n)).
+\end{align*}
+
+Some references normalize the spinor norm by $\theta'(r_v)=-\operatorname{sign}(v^2)$; then $\theta'=\det\cdot\theta$, and $\operatorname O^+$ is its kernel. With the first convention, the sheet-preserving group in signature $(1,n)$ satisfies $\theta(g)=\det(g)$.
+:::
+
+:::{.construction #cons:hsd-tube-coordinates title="Tube coordinates for the orthogonal domain" defines="tube coordinates; $V$; $w(z)$"}
+Choose real isotropic (@def:orthogonal-complement) vectors $e,f$ with $(e,f)=1$, and put $V=\langle e,f\rangle^\perp$, of signature (@def:signature) $(1,n-1)$. For $z\in V_{\mathbb C}$ set
+
+\begin{align*}
+w(z)&=f+z-\tfrac12(z,z)e.
+\end{align*}
+
+Then $(w,w)=0$, $(w,e)=1$, and $(w,\bar w)=2(\operatorname{Im}z,\operatorname{Im}z)$. Every period has nonzero pairing with $e$: otherwise its positive real plane would lie in $e^\perp$, whose quotient by $\mathbb Re$ has only one positive direction. Normalize $(w,e)=1$ and solve the isotropy equation to recover the displayed formula. Thus
+
+\begin{align*}
+\Omega_L^+&\cong V+iC^+,\qquad
+C^+\text{ a component of }\{y\in V:(y,y)>0\}.
+\end{align*}
+
+For $n=1$, this is the ordinary upper half-plane. Rational choices of $e,f$ are available when the rational quadratic space contains a hyperbolic plane (@def:hyperbolic-plane).
+:::
+
+:::{.example #ex:hsd-conic-half-plane title="The conic and the upper half-plane"}
+Take coordinates $(a,b,c)$ with quadratic form $a^2+2bc$, of signature $(2,1)$. The preceding construction becomes
+
+\begin{align*}
+\mathbb H&\longrightarrow\{[a:b:c]\in\mathbb P^2_{\mathbb C}:a^2+2bc=0\},&
+z&\longmapsto[z:-z^2/2:1].
+\end{align*}
+
+The Hermitian square of this representative is $|z|^2-\operatorname{Re}(z^2)=2(\operatorname{Im}z)^2$. Positivity therefore selects the upper and lower half-planes; choose the component $\operatorname{Im}z>0$. Projection from the isotropic point $[0:1:0]$ gives the inverse $[a:b:c]\mapsto a/c$. The denominator cannot vanish at a positive period: the conic equation would then force $a=0$, leaving that isotropic point, whose Hermitian square is zero.
+:::
+
+:::{.remark #rmk:hsd-discriminant-arrangements title="Discriminant arrangements"}
+For a lattice $L$ of signature $(2,n)$, put
+
+\begin{align*}
+R_{-2}(L)&=\{\delta\in L:(\delta,\delta)=-2\},&
+\mathcal H_L&=\bigcup_{\delta\in R_{-2}(L)}\bigl(\delta^\perp\cap\Omega_L^+\bigr).
+\end{align*}
+
+This is the root hyperplane arrangement, or *discriminant arrangement*. For polarized K3 surfaces the ample periods form its complement in the appropriate domain; the quasi-polarized periods permit these hyperplanes [@GHS13, Thm. 2.9]. In other period problems the excluded arrangement depends on the moduli problem and its Torelli theorem.
+
+The orthogonal period lattices have the following signatures [@GHS13, Proposition 3.2 and §5.1]:
+
+| Period problem | Signature of the orthogonal period lattice |
+| --- | --- |
+| Polarized K3 surfaces | $(2,19)$ |
+| K3 surfaces polarized by a lattice of signature $(1,r-1)$ | $(2,20-r)$ |
+| Polarized abelian surfaces and their Kummer surfaces | $(2,3)$ |
+| Enriques surfaces | $(2,10)$ |
+| Polarized generalized Kummer varieties | $(2,4)$ |
+| Polarized O'Grady sixfolds | $(2,5)$ |
+| Polarized manifolds of K3$^{[m]}$ type, $m\geq2$ | $(2,20)$ |
+| Polarized O'Grady tenfolds | $(2,21)$ |
+
+For lattice-polarized K3 surfaces the period lattice is the orthogonal complement of the prescribed polarization lattice in $\Lambda_{\mathrm{K3}}$. For the irreducible symplectic examples, it is the orthogonal complement of a positive polarization class in the Beauville lattice. Removing a positive direction explains the signatures in the table. These domains supply arithmetic period quotients; the actual moduli image and arithmetic group still depend on the marking and polarization data. In particular, the abelian and Kummer moduli problems need not have the same arithmetic quotient [@GHS13, §3.2].
+
+The marked complex K3 period domain has complex dimension $20$.
+Fixing a primitive positive class $h$ of square $2d$ imposes the
+single period equation $(\omega,h)=0$ and gives a type IV domain of
+dimension $19$. Its ample open locus modulo the appropriate arithmetic
+group is the quasiprojective moduli space of primitively polarized K3
+surfaces of degree $2d$. Varying over all possible polarizations does
+not give one $19$-dimensional moduli space of *all* projective K3
+surfaces [@Huy16, Chs. 6--7].
+Inside a fixed polarized moduli space, a Noether--Lefschetz locus
+records periods with an algebraic class independent of $h$; its
+members have $\rho(X)\geq2$. The condition $\rho(X)\geq1$ is automatic
+for a polarized K3 surface.
+The moduli **stack** retains automorphisms of each polarized pair;
+its coarse space retains only isomorphism classes. In characteristic
+zero the stack of primitively polarized K3 surfaces of fixed degree is
+Deligne--Mumford and its coarse space is quasiprojective. The period
+quotient describes the coarse space after the ample root hyperplanes
+are removed [@Huy16, Ch. 7; @GHS13, Thm. 2.9].
+:::

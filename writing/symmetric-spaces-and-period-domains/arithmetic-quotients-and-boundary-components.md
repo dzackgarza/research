@@ -1,0 +1,133 @@
+# Arithmetic quotients and boundary components {#sec-hsd-arithmetic-boundary}
+
+:::{.definition #def:hsd-arithmetic-subgroup title="Arithmetic subgroups" defines="$G(\mathbb Z)$; arithmetic subgroup"}
+Let $G$ be a linear algebraic group (@def:group) over $\mathbb Q$ with a fixed faithful rational representation (@def:faithful-rational-representation) $G\hookrightarrow\operatorname{GL}_m$. Put $G(\mathbb Z)=G(\mathbb Q)\cap\operatorname{GL}_m(\mathbb Z)$. A subgroup $\Gamma\subset G(\mathbb Q)$ is *arithmetic* if it is commensurable with $G(\mathbb Z)$. This condition is independent of the chosen faithful rational representation [@BB66, 3.1].
+:::
+
+:::{.definition #def:hsd-parabolic-subgroup title="Parabolic subgroups" defines="parabolic subgroup; rational parabolic"}
+For a connected reductive algebraic group (@def:group) $G$ over $\mathbb Q$, a subgroup $P\subset G$ is *parabolic (@def:hsd-parabolic-subgroup)* if $G/P$ is projective. A rational parabolic is one defined over $\mathbb Q$. In $\operatorname{SL}_2$, the stabilizer (@def:group-orbit) of a line is parabolic; for the upper-triangular subgroup $B$, the map $gB\mapsto g\langle e_1\rangle$ identifies $\operatorname{SL}_2(\mathbb Q)/B(\mathbb Q)$ with $\mathbb P^1(\mathbb Q)$ [@DS05, §1.5].
+:::
+
+Let $\operatorname O(L)^+$ be the subgroup preserving $\Omega_L^+$. For an arithmetic subgroup $\Gamma\subset\operatorname O(L_{\mathbb Q})\cap\operatorname O^+(L_{\mathbb R})$, put
+
+\begin{align*}
+F_L(\Gamma)&=\Gamma\backslash\Omega_L^+.
+\end{align*}
+
+This is a locally symmetric arithmetic quotient. Baily–Borel theory makes it a quasiprojective variety with a canonical projective compactification [@BB66]. If $\Gamma$ is torsion-free, its properly discontinuous action makes $F_L(\Gamma)$ a complex manifold. In general, finite stabilizers give local analytic models that are finite quotients of a complex ball [@GHS13, §5.1].
+
+::: {.definition #def:hsd-orthogonal-modular-form title="Orthogonal modular form" defines="modular form of weight $k$ and character $\chi$; $M_k(\Gamma,\chi)$"}
+Suppose $n\geq3$, and let $\widetilde\Omega_L^+\subset L\otimes\mathbb C$
+be the inverse image of $\Omega_L^+$ under projectivization, with the zero
+vector removed. A *modular form of weight $k$ and character $\chi$* for a
+finite-index subgroup $\Gamma\subset\operatorname O^+(L)$ is a holomorphic
+function $f:\widetilde\Omega_L^+\to\mathbb C$ satisfying
+\[
+f(tz)=t^{-k}f(z),\qquad f(\gamma z)=\chi(\gamma)f(z)
+\quad(t\in\mathbb C^*,\ \gamma\in\Gamma).
+\]
+Write $M_k(\Gamma,\chi)$ for this vector space. The homogeneity condition is
+on the affine cone (@def:closed-cone), not on its projectivization [@GHS13, Definition 6.4].
+:::
+
+For $n\geq3$, Koecher's principle supplies holomorphy at the rational
+boundary. In lower dimensions that condition must be imposed separately
+[@GHS13, §6.1]. With trivial character, multiplication of forms gives the
+graded ring
+\[
+M_\bullet(\Gamma)=\bigoplus_{k\geq0}M_k(\Gamma,1),\qquad
+F_L(\Gamma)^{\mathrm{BB}}=\operatorname{Proj}M_\bullet(\Gamma).
+\]
+The degree-zero term contains the constants. A sufficiently divisible power
+of the automorphic line descends to an ample line bundle $\mathcal L$ on the
+compactification; passing to the corresponding Veronese subring gives the
+same Proj. Its degree-$m$ piece is $H^0(F_L(\Gamma)^{\mathrm{BB}},\mathcal
+L^{\otimes m})$. This is the section-ring interpretation of the
+Baily–Borel construction [@BB66, Thm. 10.11].
+
+Its rational boundary components are associated with nonzero totally isotropic rational subspaces. Since the real signature is $(2,n)$, these have dimension at most two:
+
+| Rational isotropic subspace | Boundary component before arithmetic quotient | Stratum in the compactification |
+| --- | --- | --- |
+| Line $I$ | A point | A $0$-cusp |
+| Plane $J$ | An upper half-plane | A modular curve, a $1$-cusp |
+
+Strata are indexed by $\Gamma$-orbits of these subspaces. The incidence $I\subset J$ gives a point in the closure of the corresponding curve. Their stabilizers give the rational boundary parabolics; in the usual type IV range $n\geq3$ these are maximal parabolics. This is the boundary correspondence used in @thm:baily-borel-isotropic-boundary.
+
+:::{.remark #rmk:hsd-boundary-components title="Boundary components and rationality"}
+In the Harish-Chandra realization $D\subset\mathbb C^N$, a boundary component is an equivalence class in $\overline D$ under chains of holomorphic discs. Its normalizer $N_G(F)$ is a parabolic subgroup of the connected automorphism group $G$, and $F$ is rational relative to a specified $\mathbb Q$-form of $G$ when this normalizer is defined over $\mathbb Q$ [@Viv14, §4.1, Theorem 4.5; @BB66, Thm. 3.7]. The arithmetic group permutes rational boundary components. The Baily–Borel topology on the union of $D$ with these components gives the compactification after taking the $\Gamma$-quotient. The compact dual from the Borel embedding is a different compactification of $D$; its full projective boundary is not the Baily–Borel boundary of $\Gamma\backslash D$.
+:::
+
+The other classical Hermitian arithmetic quotients include Siegel modular varieties of type $III_n$ from $\operatorname{Sp}(2n,\mathbb R)$, Hermitian modular varieties of type $I_{n,n}$ from $\operatorname{SU}(n,n)$, and type $II_{2n}$ quotients from $\operatorname{SO}^*(4n)$. The compact duals are respectively $\operatorname{LGr}(\mathbb C^{2n})$, $\operatorname{Gr}_n(\mathbb C^{2n})$, and one component of $\operatorname{OGr}_{2n}(\mathbb C^{4n})$ [@Viv14, §§3.1–3.3]. An arithmetic quotient requires a specified rational form and arithmetic subgroup of its real group. In particular, the type $II_{2n}$ group is the quaternionic skew-Hermitian orthogonal group of @rmk:hsd-quaternionic-orthogonal, not the quaternionic Hermitian group $\operatorname{Sp}(p,q)$.
+
+The Riemannian symmetric space $\operatorname{SL}(n,\mathbb C)/\operatorname{SU}(n)$ of determinant-one positive Hermitian forms is not Hermitian symmetric for $n\geq2$: the center of $\operatorname{SU}(n)$ is finite, whereas the maximal compact subgroup of a noncompact Hermitian symmetric space has a one-dimensional center [@Hel01, Chapter VIII, §4; @Viv14, Theorem 2.12]. Its arithmetic quotients therefore do not acquire the holomorphic boundary-component description just given for bounded symmetric domains.
+
+:::{.example #ex:hsd-k3-boundary title="Polarized K3 surfaces"}
+Write $\Lambda_{\mathrm{K3}}=U^3\oplus E_8(-1)^2$, choose a primitive vector $h$ with $h^2=2d>0$, and put
+
+\begin{align*}
+L_{2d}&=h^\perp\subset\Lambda_{\mathrm{K3}},&
+A_{L_{2d}}&=L_{2d}^\vee/L_{2d},\\
+\widetilde{\operatorname O}^+(L_{2d})
+&=\ker\bigl(\operatorname O(L_{2d})^+\longrightarrow\operatorname O(A_{L_{2d}})\bigr).
+\end{align*}
+
+The lattice $L_{2d}$ has signature $(2,19)$. The polarized K3 period quotient uses this discriminant kernel. For ample polarizations the period domain excludes the hyperplanes $\delta^\perp$ with $\delta\in L_{2d}$ and $\delta^2=-2$; the full quotient also permits the quasi-polarized periods [@GHS13, Thm. 2.9].
+
+For a Kulikov–Persson–Pinkham degeneration, after finite base change to unipotent monodromy, let $N$ be the logarithm of monodromy. Type II has $N\ne0$ and $N^2=0$ and determines an isotropic plane, hence a $1$-cusp. Its elliptic double curve supplies the limiting point of that modular curve. Type III has $N^2\ne0$ and $N^3=0$ and determines an isotropic line, hence a $0$-cusp. Type II central fibers have a chain of components with elliptic double curves; Type III fibers have rational components with dual complex a sphere [@AE23, Prop. 3.3 and Thm. 3.13]. The Baily–Borel boundary records limiting periods; it does not classify central fibers up to isomorphism.
+:::
+
+:::{.remark #rmk:hsd-toroidal title="Toroidal compactification at a type IV cusp"}
+For each $\Gamma$-orbit of rational isotropic lines $I\subset L_{\mathbb Q}$, put $P_I=\operatorname{Stab}(I)$ and let $U(I)$ be its unipotent radical. The quadratic pairing identifies its rational vector group with $(I^\perp/I)\otimes I$. The quotient $I^\perp/I$ has signature $(1,n-1)$, and a choice of component of its positive cone determines a cusp cone $C_I$. A toroidal compactification uses a $\Gamma$-admissible rational polyhedral fan $\Sigma_I$ in the rational closure of $C_I$, with finitely many cone orbits under the cusp stabilizer and compatible choices for equivalent cusps [@Eng23, §2.4, Definition 2.13; @AE23, Defs. 5.8 and 5.9].
+
+Write $U(I)_{\mathbb Z}=\Gamma\cap U(I)(\mathbb Q)$. The tube realization gives an open immersion $D/U(I)_{\mathbb Z}\hookrightarrow U(I)_{\mathbb C}/U(I)_{\mathbb Z}$, and $\Sigma_I$ supplies a torus embedding at this cusp. The cusp charts glue to a compactification $\overline{F_L(\Gamma)}^{\Sigma}$ with a morphism to the Baily–Borel compactification [@Eng23, §2.4, Theorem 2.12 and Definition 2.13; @AE23, Prop. 4.13 and Constr. 5.10]. An isotropic boundary ray in $I^\perp/I$ is associated with an isotropic plane containing $I$ and hence with a $1$-cusp; its chart must agree with that curve's boundary chart [@Eng23, §2.4, Remark 2.14].
+
+Each cone $\sigma\in\Sigma_I$ gives a torus orbit in the partial compactification. Orbits for cones meeting the interior of $C_I$ lie over the $0$-cusp of $I$; rational isotropic boundary rays lie over the incident $1$-cusps. The partial charts at $1$-cusps are canonical and need no independent fan. Their gluing is a proper algebraic space over $\mathbb C$ [@Eng23, §2.4; @AMRT10, Chapter III, Theorem 5.2].
+:::
+
+:::{.example #ex:hsd-modular-curve title="The modular curve and its cusps"}
+For a finite-index subgroup $\Gamma\subset\operatorname{SL}_2(\mathbb Z)$, set $Y(\Gamma)=\Gamma\backslash\mathfrak H_1$. Its rational cusps are the $\Gamma$-orbits of $\mathbb P^1(\mathbb Q)$; adjoining them gives the compact modular curve $X(\Gamma)$ [@DS05, §§1.5, 2.4]. The line stabilizers are the rational parabolic subgroups from @def:hsd-parabolic-subgroup.
+
+For $N\geq1$, let $\Gamma(N)$ be the kernel of reduction $\operatorname{SL}_2(\mathbb Z)\to\operatorname{SL}_2(\mathbb Z/N\mathbb Z)$; let $\Gamma_0(N)$ and $\Gamma_1(N)$ be the inverse images of the upper-triangular and upper-unitriangular subgroups, respectively. Their quotients $Y(N)$, $Y_0(N)$, and $Y_1(N)$ parametrize, over $\mathbb C$, elliptic curves with a symplectic basis $(P,Q)$ of $E[N]$ satisfying $e_N(P,Q)=e^{2\pi i/N}$, a cyclic subgroup of order $N$, and a point of exact order $N$, respectively [@DS05, §1.5, Theorem 1.5.1].
+
+For the full modular group, the graded ring of holomorphic modular forms is $\bigoplus_k M_k(\operatorname{SL}_2(\mathbb Z))=\mathbb C[E_4,E_6]$, with weights $4$ and $6$ [@DS05, Theorem 3.5.2]. The cusp form $\Delta=(E_4^3-E_6^2)/1728$ has weight $12$. The two weight-$12$ sections give $[E_4^3:\Delta]$ on $X(1)$, and $j=E_4^3/\Delta$ is its affine coordinate. Thus $X(1)$ is the coarse projective line obtained from this graded ring; the modular curve carries orbifold stabilizers at elliptic points [@DS05, §§1.1, 2.4, 3.5].
+
+The line-bundle form of this map uses the Hodge line $\lambda_E=H^0(E,\Omega_E^1)$ on the moduli stack of elliptic curves, extended across the cusp by invariant differentials on the generalized elliptic curve. A weight-$k$ modular form is a section of $\lambda^{\otimes k}$: under $\tau\mapsto(a\tau+b)/(c\tau+d)$, the standard differential transforms by $dz\mapsto dz/(c\tau+d)$ while the form transforms by $(c\tau+d)^k$ [@DS05, §§1.1, 1.5]. The bundle $\lambda^{\otimes12}$ descends to the coarse curve $X(1)$, and its complete linear system has basis $E_4^3,\Delta$ by @ex:hsd-modular-curve and [@DS05, Theorem 3.5.2]. Its map $[E_4^3:\Delta]$ identifies $X(1)$ with $\mathbb P^1$.
+
+More generally, suppose a power of the automorphic line descends to a line bundle $\mathcal L$ on the compactified quotient. A basepoint-free space of sections with basis $f_0,\ldots,f_N$ defines
+
+\begin{align*}
+\phi_{\mathcal L}:x&\longmapsto[f_0(x):\cdots:f_N(x)].
+\end{align*}
+
+A change of local trivialization multiplies all coordinates by the same nonzero scalar, so the projective point is well-defined; basepoint-freeness ensures that the coordinates do not vanish simultaneously. A very ample complete linear system gives a closed embedding. Baily–Borel theory supplies such embeddings from sufficiently high powers of its ample automorphic line [@BB66, Thm. 10.11].
+:::
+
+:::{.remark #rmk:hsd-siegel-boundary title="The Siegel boundary"}
+For a unimodular symplectic lattice $\Lambda$ of rank $2g$, the Satake–Baily–Borel compactification of $\mathcal A_g=\operatorname{Sp}(\Lambda)\backslash\mathfrak H_g$ has the set-theoretic stratification
+
+\begin{align*}
+\mathcal A_g^*&=\bigsqcup_{r=0}^{g}\mathcal A_{g-r},&
+\partial\mathcal A_g^*&=\bigsqcup_{k=0}^{g-1}\mathcal A_k,
+\end{align*}
+
+where $\mathcal A_0$ is one point [@Mum64, §2]. Rational boundary components correspond to totally isotropic rational subspaces $I\subset\Lambda_{\mathbb Q}$; for the full symplectic group their orbits are indexed by $r=\dim I$, and the component for $r$ has Siegel degree $g-r$. In particular, $X(1)=\mathcal A_1^*$.
+
+For $g\geq2$, every finite-index subgroup of $\operatorname{Sp}(\Lambda)$ contains the kernel of reduction modulo some positive integer $N$. Thus every such subgroup is a congruence subgroup [@BMS67, Theorem 14.1].
+
+The domain also has a Lagrangian model. In a symplectic basis with form matrix $J_g$, the point $Z\in\mathfrak H_g$ corresponds to the plane spanned by the columns of $\binom{Z}{I_g}$. It is isotropic, and $-i\omega(w,\bar w)>0$ for every nonzero $w$ in that plane [@Viv14, §3.3]. A maximal isotropic rational $I$ has $r=g$, so its rational boundary component is a point.
+:::
+
+:::{.remark #rmk:hsd-siegel-toroidal title="Toroidal compactifications of Siegel modular varieties"}
+For an arithmetic subgroup $\Gamma\subset\operatorname{Sp}(\Lambda)$ and each rational isotropic subspace $I\subset\Lambda_{\mathbb Q}$, the center $U(I)$ of the unipotent radical of $\operatorname{Stab}(I)$ is the vector group $\operatorname{Sym}^2 I$. Its cone consists of positive semidefinite tensors whose kernel is rational. A $\Gamma$-admissible system of rational polyhedral fans $\Sigma_I$ subdivides these cones and is compatible under the arithmetic group and inclusions of boundary components [@FC91, Chapter IV; @AMRT10, Chapter III, §§5–7].
+
+The fan gives a torus embedding for $U(I)_{\mathbb C}/U(I)_{\mathbb Z}$, where $U(I)_{\mathbb Z}=\Gamma\cap U(I)(\mathbb Q)$, and a partial compactification of the cusp chart $\mathfrak H_g/U(I)_{\mathbb Z}$. The stabilizer $\Gamma_I=\Gamma\cap\operatorname{Stab}(I)$ acts on this chart through $\Gamma_I/U(I)_{\mathbb Z}$. Gluing the resulting quotients gives a compact Moishezon space with a morphism to $\mathcal A_g^*$. A suitable projective fan yields a projective compactification [@FC91, Chapter IV; @AMRT10, Chapter IV, §2].
+:::
+
+:::{.example #ex:hsd-hilbert-modular title="Hilbert modular varieties"}
+Let $F$ be a totally real field of degree $d>1$. Its real embeddings give an action of $\operatorname{SL}_2(F)$ on $\mathfrak H_1^d$. For a finite-index subgroup $\Gamma\subset\operatorname{SL}_2(\mathcal O_F)$, the quotient $Y_F(\Gamma)=\Gamma\backslash\mathfrak H_1^d$ is a Hilbert modular variety. Its Baily–Borel compactification adds finitely many point cusps indexed by $\Gamma\backslash\mathbb P^1(F)$ [@BB66, §10; @AMRT10, Chapter I, §5].
+
+Every such $\Gamma$ contains the kernel of reduction $\operatorname{SL}_2(\mathcal O_F)\to\operatorname{SL}_2(\mathcal O_F/\mathfrak a)$ for some nonzero ideal $\mathfrak a\subset\mathcal O_F$. Hence it is a congruence subgroup [@Ser70, §1.2 and Theorem 2].
+
+At each cusp, the additive unipotent group has real vector space $F\otimes_{\mathbb Q}\mathbb R\cong\mathbb R^d$. A $\Gamma$-admissible fan in the cone of totally positive elements determines a toroidal cusp chart. The charts glue to a toroidal compactification with a map to the Baily–Borel compactification; its boundary is a divisor over the finite cusp set [@AMRT10, Chapters I and III].
+:::

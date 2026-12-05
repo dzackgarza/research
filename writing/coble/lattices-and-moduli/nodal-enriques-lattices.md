@@ -1,22 +1,24 @@
 # Nodal Enriques surfaces {#sec-nodal-enriques-lattices}
 
-The lattices for $S_{\Nod}$ comes from [@DK13 Prop. 3.1].
-There is a primitive embedding
+Use the negative-definite convention for $E_8$. The lattices of a general nodal Enriques K3 cover are
+$$
+S_{\Nod}=\langle-4\rangle\perp U\perp E_8(2),
+\qquad
+T_{\Nod}=\langle4\rangle\perp U\perp E_8(2).
+$$
+These are the lattices of [@DK13, Prop. 3.1] and @prop:nodal-enriques-period-locus. Their discriminant groups are both
+$\ZZ/4\ZZ\oplus(\ZZ/2\ZZ)^8$; the rank-one summand contributes the element of order four. Consequently neither lattice has a $2$-elementary $(r,a,\delta)$ classification label. In particular $S_{\Nod}$ is not $\langle-4\rangle\perp E_{10}(2)$.
 
+For the primitive embedding
 $$
-\begin{aligned}
-    \sen &\injects S_{\Nod} \\
-    U(2) \oplus E_{8}(2) &\injects U \oplus \generators{-4}  \oplus E_8(2) \\
-    ( (e, f), x) &\mapsto ( (2\tilde f + \tilde e + h, \tilde e), x)
-\end{aligned}
+S_{\En}=U(2)\perp E_8(2)\longrightarrow
+U\perp\langle-4\rangle\perp E_8(2),
 $$
+take bases $e,f$ of $U(2)$, $\widetilde e,\widetilde f$ of $U$, and $h^2=-4$ orthogonal to $U$. One presentation sends
+$$
+e\longmapsto2\widetilde f+\widetilde e+h,\qquad
+f\longmapsto\widetilde e
+$$
+and fixes $E_8(2)$. Both images are isotropic and their pairing is two. Their coordinate matrix in the basis $(\widetilde e,\widetilde f,h)$ has a $2\times2$ minor equal to $-1$, so its image is primitive. Exchanging $e,f$ in the source and $\widetilde e,\widetilde f$ in the target gives the second presentation; this is the explicit intertwiner of @prop:nodal-embedding-forms [@CDL25, Definition 5.6.3, p. 561].
 
-where $U(2) = \generators{e,f}$, $U = \generators{\tilde e, \tilde f}$, and $\generators{-4} = \generators{h}$; this map is the identity on the $E_8(2)$ component.
-This formula is given on [@CDL25, p. 561], where it induces a map $F_{S_{\Nod}} \injects F_{\sen}$, and $F_{S_{\Nod}}$ is the moduli space of nodal Enriques surfaces.
-Geometrically, a nodal Enriques surface is one that contains a smooth rational curve, i.e. a $(-2)$-curve [@CDL25]; the embedding above is thus the lattice-theoretic avatar of this locus inside $F_{\sen}$.
-
-$$
-\begin{aligned}
-S_{\Nod} &= (11, 10, 1)_1 = \generators{-4} \oplus E_{10}(2) & T_{\Nod} &= (11, 8, 1)_2 \,\,\,= \generators{4} \oplus U \oplus E_8(2)
-\end{aligned}
-$$
+For the corresponding nodal-surface, chosen-curve and polarized functors, the injectivity of the geometric morphisms and the equivalence of their stacks remain open (@qst:nodal-family-period-comparison).

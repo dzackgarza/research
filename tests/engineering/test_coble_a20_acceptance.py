@@ -40,13 +40,15 @@ from __future__ import annotations
 import re
 from pathlib import Path
 
+from book_pages import chapters, page_text
+
 ROOT = Path(__file__).resolve().parents[2]
 REPORTS = ROOT / "computations/reports"
 
-PAGE = ROOT / "writing/coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group.md"
+PAGE = ROOT / "writing/coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group"
 OPEN_PROBLEMS = ROOT / "writing/coble/open-problems/open-problems.md"
 OPEN_QUESTIONS = ROOT / "writing/open-questions.md"
-REPORT = ROOT / "writing/coble/heegner-report/coble-heegner-research-report.md"
+REPORT = ROOT / "writing/coble/heegner-report"
 
 RECORD_EN = REPORTS / "coble_a20-enriques-gluing-block.py"
 RUN_EN = REPORTS / "coble_a20-enriques-gluing-block-run.txt"
@@ -70,9 +72,6 @@ def _block(text: str, start: str) -> str:
     return text[i:j]
 
 
-# ---------------------------------------------------------------------------
-# item 1(a): the U(2)/E8(2) decompositions are not O(q)-invariant.
-# ---------------------------------------------------------------------------
 
 def test_item1a_enriques_partition_is_three_orbits_covering_the_module():
     """A_{S_En} has 1024 classes; the record's three orbits must cover it.
@@ -90,7 +89,6 @@ def test_item1a_enriques_partition_is_three_orbits_covering_the_module():
     assert sizes == [1, 496, 527]
     assert sum(sizes) == cardinality
     assert "the decomposition is O(q_{S_En})-invariant: False" in run
-    # the block meets three orbits, in 1, 1 and 2 classes
     inside = re.findall(r"orbit of size\s+(\d+): (\d+) of its classes inside the U\(2\) block", run)
     assert [(int(a), int(b)) for a, b in inside] == [(1, 1), (496, 1), (527, 2)]
     assert sorted(int(b) for _, b in inside) and sum(int(b) for _, b in inside) == 4
@@ -120,20 +118,16 @@ def test_item1a_the_page_proves_what_the_record_computes():
     lemma states it as a theorem (Witt plus a count), and its numbers are the
     record's numbers.
     """
-    page = _text(PAGE)
+    page = page_text(PAGE)
     lemma = _block(page, '{.lemma #lem:coble-discriminant-blocks')
     assert "the $527$ nonzero classes with $q = 0$" in lemma
     assert "the $496$ classes with $q = 1$" in lemma
     assert "some $g\\in\\Orth(q_A)$ has $g(A_{U(2)})\\neq A_{U(2)}$" in lemma
-    # 3*136 + 1*120 = 528 isotropic classes and 3*120 + 1*136 = 496 of value 1, on A^0
     assert 3 * 136 + 1 * 120 == 528
     assert 3 * 120 + 1 * 136 == 496
     assert 1 + 527 + 496 == 1024
 
 
-# ---------------------------------------------------------------------------
-# item 1(b): the gluing the provider builds is not block-compatible.
-# ---------------------------------------------------------------------------
 
 def test_item1b_enriques_block_test_and_its_scope():
     """gamma = A_{S_En}.isometry_to(A_{T_En}(-1)): anti-isometry, block test False.
@@ -147,7 +141,6 @@ def test_item1b_enriques_block_test_and_its_scope():
     assert "block-compatible on this gamma: False" in run
     assert "gamma(U(2))  == A_{U(2)} of T_En : False" in run
     assert "inside the U(2) block: False   inside the E8(2) block: False" in run
-    # the scope the acceptance demands: the record says what it does not decide
     assert "not about the gluing of the marked embedding" in run
     assert "prob:coble-rigidity" in run
 
@@ -181,7 +174,7 @@ def test_item1b_page_quotes_the_witness_the_transcript_prints():
     xs = x.group(1).replace(" ", "")
     ys = y.group(1).replace(" ", "")
     assert x.group(2) == y.group(2) == "1"
-    remark = _block(_text(PAGE), '{.remark title="The block condition is satisfiable')
+    remark = _block(page_text(PAGE), '{.remark title="The block condition is satisfiable')
     assert f"${xs}$" in remark.replace(" ", "").replace("$[0]+[1]$", "$[0]+[1]$")
     assert f"${ys}$" in remark
     assert "orbit of size $496$" in remark
@@ -194,7 +187,7 @@ def test_item1b_block_compatibility_is_neither_vacuous_nor_automatic():
     and not automatic -- item (5) together with item (4).  Without (5), (4)'s
     "if gamma is block-compatible then gamma o g is not" has no antecedent.
     """
-    page = _text(PAGE)
+    page = page_text(PAGE)
     lemma = _block(page, '{.lemma #lem:coble-discriminant-blocks')
     assert "if $A'$ is a second form of the shapes above with the same two summands" in lemma
     assert "then there is an anti-isometry $A\\too A'$ with $\\gamma(A_{U(2)}) = A_{U(2)}$, and one without that property." in lemma
@@ -233,7 +226,7 @@ def test_item1a_body_surjectivity_call_returns_true_at_this_runtime():
     assert "T_Co.discriminant_representation_is_surjective() = True" in run
     for control in ("S_Co  -> True", "T_En  -> True", "S_En  -> True"):
         assert control in run
-    assert "prob:coble-rigidity" in run          # the scope the record declares
+    assert "prob:coble-rigidity" in run
 
 
 def test_item1b_body_twisted_isometry_holds_on_every_class():
@@ -249,9 +242,6 @@ def test_item1b_body_twisted_isometry_holds_on_every_class():
     assert "A_{S_En}.is_anti_isometric(A_{T_En}) = True" in run
 
 
-# ---------------------------------------------------------------------------
-# item 1, the pages the acceptance names.
-# ---------------------------------------------------------------------------
 
 def test_item1_pages_citing_the_open_form_are_updated():
     """@prop:gamma-cong-eq-heegner is followed by the computed remark, and the register agrees.
@@ -265,7 +255,7 @@ def test_item1_pages_citing_the_open_form_are_updated():
     carries the resulting equality, and the open problem no longer lists the
     answered item.
     """
-    page = _text(PAGE)
+    page = page_text(PAGE)
     prop_at = page.index("{.proposition #prop:gamma-cong-eq-heegner")
     remark_at = page.index('{.remark title="The block condition is satisfiable')
     next_header = page.index("\n## ", prop_at)
@@ -273,25 +263,21 @@ def test_item1_pages_citing_the_open_form_are_updated():
     remark = _block(page, '{.remark title="The block condition is satisfiable')
     assert "coble_a20-enriques-gluing-block.py" in remark
     assert "@prob:coble-rigidity" in remark
-    # the condition is now decided, and the remark says where
     assert "@prop:coble-block-compatibility" in remark
     assert "@prop:coble-enriques-ambient-isometry" in remark
 
     q = _text(OPEN_PROBLEMS)
-    # the answered item has left the question; the two that remain keep their order
     assert "2. Are the subgroups" not in q
     assert "3. Let $W(T_\\Co)$" not in q
     assert "2. Let $W(T_\\Co)$" in q
     assert "3. Does $\\rho_{T_\\Co}$ admit a section" in q
     assert "with item 2 it would make the congruence group" in q
-    # and the question says where its block half was decided
     assert "@prop:coble-block-compatibility" in _block(
         q, "{.question #qst:gamma-co-generators")
 
-    # the four-group question is settled, so its register row has left the table
     table = _text(OPEN_QUESTIONS)
     assert "| **Equality of the four arithmetic groups**" not in table
-    groups = _block(_text(REPORT), "{.problem #prob:group-identification")
+    groups = _block(page_text(REPORT), "{.problem #prob:group-identification")
     assert "@cor:four-groups-decided" in groups
     assert "@prob:B25" in groups
 
@@ -303,7 +289,7 @@ def test_item1c_the_block_test_is_in_the_record_and_the_transcript_decides_it():
     both gluings, that the search over each target block is exhaustive (4 and
     256 candidates, one image per class), and that both answers are affirmative.
     """
-    page = _text(PAGE)
+    page = page_text(PAGE)
     prop = _block(page, "{.proposition #prop:coble-block-compatibility")
     assert "\\gamma_\\Co(A_{U(2)}) = A_{U(2)}" in _block(
         page, "{.proof}\n\nThe test is `computations/reports/coble_a21-ambient-extension.py`")
@@ -322,19 +308,14 @@ def test_item1c_the_block_test_is_in_the_record_and_the_transcript_decides_it():
     assert "Coble: gamma_Co is block-compatible" in block
     assert "Enriques: gamma_En is block-compatible" in block
     assert "NOT block-compatible" not in block
-    # exhaustive on both blocks, on both sides
     assert block.count("the whole block: 255 of the 255 nonzero classes have exactly one image"
                        " inside it") == 2
     assert block.count("the blocks, as class sets: source U(2) 4, source E8(2) 256,"
                        " target U(2) 4, target E8(2) 256") == 2
     assert block.count("gamma carries the U(2) block to the U(2) block: True") == 2
-    # the third block too, on the Coble side
     assert "the remaining square-2 direction: [alpha/2] lands on [0]" in block
 
 
-# ---------------------------------------------------------------------------
-# item 2: Gamma^dir, a reduction and not a claim.
-# ---------------------------------------------------------------------------
 
 def test_item2_the_unlabelled_comparison_is_a_page_proposition():
     """The settled half of item 2: one isometry of L_K3 carries the Coble datum to the Enriques one.
@@ -343,12 +324,12 @@ def test_item2_the_unlabelled_comparison_is_a_page_proposition():
     affirmative" is carried by a statement, not by prose -- Phi(S_Co) = M, Phi(T_Co) =
     delta^perp, Phi(H) = h -- while the labels stay with A21.
     """
-    page = _text(PAGE)
+    page = page_text(PAGE)
     prop = _block(page, "{.proposition #prop:coble-enriques-polarized-match")
     assert "\\Phi(S_\\Co) = M" in prop
     assert "\\Phi(T_\\Co) = \\delta^{\\perp\\ten}" in prop
     assert "\\Phi(H) = h" in prop
-    assert "@prob:coble-rigidity" not in prop  # the labels are not claimed here
+    assert "@prob:coble-rigidity" not in prop
 
 
 def test_item2_the_two_half_fibres_have_the_numbers_the_proposition_uses():
@@ -358,12 +339,12 @@ def test_item2_the_two_half_fibres_have_the_numbers_the_proposition_uses():
     (H^2 = 1, H.E_i = 0, E_i^2 = -1) have F_i^2 = 0, F_1.F_2 = 1 and (F_1+F_2)^2 = 2, which is
     what @prop:coble-enriques-polarized-match transports to h = e+f in U(2).
     """
-    page = _text(PAGE)
+    page = page_text(PAGE)
     assert "F_1 = 3H_{\\PP^2}-\\Sum_{i\\le9}E_i" in page
     assert "F_2 = 3H_{\\PP^2}-\\Sum_{i\\le8}E_i-E_{10}" in page
     assert "F_i^2 = 0$, $F_1\\cdot F_2 = 1" in page
 
-    def dot(a, b):                      # (H, E_1..E_10) in diag(1, -1, ..., -1)
+    def dot(a, b):
         return a[0] * b[0] - sum(x * y for x, y in zip(a[1:], b[1:]))
 
     F1 = (3,) + (-1,) * 9 + (0,)
@@ -382,10 +363,10 @@ def test_item2b_the_direct_group_equals_the_heegner_one():
     it rests on block-compatibility and on the surjectivity facts already on record, and that
     the record's part 7 prints both inputs as checked.
     """
-    page = _text(PAGE)
+    page = page_text(PAGE)
     prop = _block(page, "{.proposition #prop:direct-eq-heegner")
     assert "\\Gamma^{\\mathrm{dir}}_{\\Co,2} = \\Gamma^{\\mathrm{Hdg}}_{\\Co,2}" in prop
-    assert "@thm:chamber-pinned-by-labels" in prop  # the chamber is in the datum, and redundant
+    assert "@thm:chamber-pinned-by-labels" in prop
 
     proof = _block(page, "{.proof}\n\n*The $S$-side of the centralizer.*")
     assert "part 7 of `computations/reports/coble_a21-ambient-extension.py`" in proof
@@ -398,7 +379,7 @@ def test_item2b_the_direct_group_equals_the_heegner_one():
     start = next(i for i, line in enumerate(lines)
                  if line.startswith("7. the direct labelled group against the Heegner one"))
     block = "\n".join(lines[start:])
-    assert "equal True" in block            # alpha^perp cap S_Co = S_En
+    assert "equal True" in block
     assert "rank 10, det -1024, sig (1, 9)" in block
     assert "+1 on the slot: I_dP(e) = e True, I_dP(f) = f True" in block
     assert "-1 on Delta(E8): True over the eight generators" in block
@@ -412,7 +393,7 @@ def test_item2_direct_group_is_defined_and_its_comparison_handed_on():
     The report must define it, tie it to labeled rigidity, and say which equality
     needs which argument; nothing may assert the equality.
     """
-    report = _text(REPORT)
+    report = page_text(REPORT)
     direct = _block(report, "{.definition #def:direct-group")
     assert "Z_{O(L_{K3})}(I_{\\Co},I_{\\mathrm{dP}})_{H,\\alpha,\\mcc}" in direct
     assert "provided the labeled rigidity theorem holds" in report
@@ -422,9 +403,6 @@ def test_item2_direct_group_is_defined_and_its_comparison_handed_on():
     assert "no relation between $\\Gamma_{\\Co}^{\\mathrm{dir}}$ and $\\Gamma_\\Co$ is established" in report
 
 
-# ---------------------------------------------------------------------------
-# item 3: Gamma^geom, a period theorem with no lattice statement.
-# ---------------------------------------------------------------------------
 
 def test_item2b_the_chamber_subscript_stands_and_is_preserved():
     """A20 item 2 as the issue states it: the object carries the chamber mcc.
@@ -435,17 +413,17 @@ def test_item2b_the_chamber_subscript_stands_and_is_preserved():
     so, and no page leaves the preservation open.  A page that proves the equality for a
     subscript-free variant is what the review rejected.
     """
-    page = _text(PAGE)
+    page = page_text(PAGE)
     proof = page[page.index("::: {.proof}", page.index("{.proposition #prop:direct-eq-heegner")):]
     chamber = proof[proof.index("*The chamber.*"):]
     assert "carries the subscript $\\mcc$" in chamber
     assert "every element of the centralizer preserves it" in chamber
     assert "Z_{\\Orth(\\lkt)}(I_\\Co,I_{\\mathrm{dP}})_{H,\\alpha,\\mcc} = Z_{\\Orth(\\lkt)}(I_\\Co,I_{\\mathrm{dP}})_{H,\\alpha}" in chamber
     assert "@thm:chamber-pinned-by-labels" in chamber
-    definition = _block(_text(REPORT), "{.definition #def:direct-group")
+    definition = _block(page_text(REPORT), "{.definition #def:direct-group")
     assert "The chamber $\\mcc$ is part of this datum" in definition
     assert "@thm:chamber-pinned-by-labels" in definition
-    assert "@qst:kernel-and-root-arrangement" not in _text(REPORT)
+    assert "@qst:kernel-and-root-arrangement" not in page_text(REPORT)
     assert "@qst:kernel-and-root-arrangement" not in page
 
 
@@ -457,7 +435,7 @@ def test_item2b_the_theorem_has_its_three_parts_and_its_scope():
     member whose Picard lattice is the invariant lattice, is stated together with the mechanism
     that makes it a scope rather than an ornament.
     """
-    page = _text(PAGE)
+    page = page_text(PAGE)
     thm = _block(page, "{.theorem #thm:chamber-pinned-by-labels")
     assert "\\Delta_b = \\set{\\delta\\in S_{\\Co,b} : \\delta^2 = -2,\\ H_b\\cdot\\delta>0}\\cup\\set{\\alpha_b}" in thm
     assert "x\\cdot\\delta>0 \\ \\text{for every}\\ \\delta\\in\\Delta_b" in thm
@@ -483,7 +461,7 @@ def test_item3_geometric_entry_is_decided_by_the_direct_period_theorems():
     Gamma_lab-saturated set, so the marking cover is a regular covering with deck group
     Gamma_lab and the monodromy is its deck group.
     """
-    report = _text(REPORT)
+    report = page_text(REPORT)
     geom = _block(report, "{.definition #def:geometric-monodromy")
     assert "orbifold monodromy representation" in geom
 
@@ -514,9 +492,6 @@ def test_item3_geometric_entry_is_decided_by_the_direct_period_theorems():
     assert "s_\\zeta" in cor
 
 
-# ---------------------------------------------------------------------------
-# the absorbed #720 entries.
-# ---------------------------------------------------------------------------
 
 def test_absorbed_d1_monodromy_maximality_is_b25_proved():
     """(D1) monodromy maximality: the monodromy is the labeled centralizer group.
@@ -525,7 +500,7 @@ def test_absorbed_d1_monodromy_maximality_is_b25_proved():
     group and the monodromy are both Gamma^dir -- while the *unpolarized* statement, which is a
     different moduli problem, keeps its own status.
     """
-    report = _text(REPORT)
+    report = page_text(REPORT)
     b25 = _block(report, "{.theorem #prob:B25")
     assert "differ by the isotropy of the moduli stack" in b25
     assert "@thm:no-loop-carries-the-sign" in b25 and "@thm:sign-is-isotropy" in b25
@@ -551,7 +526,7 @@ def test_absorbed_ri_names_the_input_that_would_settle_it():
     its chamber -- in the owning question, and the register points at that question instead of
     restating it.  Without this the entry states a question and no way to attack it.
     """
-    page = _text(PAGE)
+    page = page_text(PAGE)
     qst = _block(page, "{.question #qst:gamma-co-reflection-index")
     assert "What would settle it is a finite set of reflections generating $W(T_\\Co)$" in qst
     assert "a Coxeter presentation of $W(T_\\Co)$" in qst
@@ -571,7 +546,7 @@ def test_absorbed_inv_is_answered_by_the_theorem():
     nef class H together with Riemann-Roch, and the centralizer's infinity does not put the
     question beyond a lattice argument.
     """
-    page = _text(PAGE)
+    page = page_text(PAGE)
     rmk = _block(page, "{.remark #rmk:root-arrangement-answered")
     assert "preserves the $(-2)$-root arrangement $\\Delta_b$ of the tuple" in rmk
     assert "exactly one of $\\pm\\delta$ is effective for a class of square $-2$" in rmk
@@ -597,7 +572,7 @@ def test_absorbed_inv_names_the_member_where_it_holds():
     reach, and the mechanism there is the reflection in an effective class of square -2 outside
     the invariant lattice.
     """
-    page = _text(PAGE)
+    page = page_text(PAGE)
     rmk = _block(page, "{.remark #rmk:root-arrangement-answered")
     assert "at a member whose Picard lattice is the invariant lattice" in rmk
     scope = _block(page, "{.remark #rmk:chamber-pinned-scope")
@@ -615,7 +590,7 @@ def test_absorbed_pair_is_formulated_now_and_decided():
     exceeds it, with the coarse-space reading beside them, and decides each from
     @thm:sign-is-isotropy, @prop:direct-eq-heegner and @cor:four-groups-decided.
     """
-    report = _text(REPORT)
+    report = page_text(REPORT)
     cor = _block(report, "{.corollary #cor:g3-g4-decided")
     assert "$G_1 = G_2 = G_3$" in cor
     assert r"$G_4\neq G_1$" in cor
@@ -626,7 +601,6 @@ def test_absorbed_pair_is_formulated_now_and_decided():
     proof = _block(report, "{.proof}\n\n(1) is @thm:sign-is-isotropy")
     assert r"s_\zeta\notin\Orth^+(T_\Co)" in proof
     assert r"-\id_{T_\Co}" in proof
-    # the two entries are named on a page now, which is what the pair was waiting for
     assert "G_3" in cor and "G_4" in cor
 
 
@@ -643,22 +617,19 @@ def test_open_items_a20_2_and_rel_are_not_claimed_decided():
     Smallest deciding probe, run here: the open statements exist at their lines, and no page
     asserts either of the two closures.
     """
-    page = _text(PAGE)
-    report = _text(REPORT)
+    page = page_text(PAGE)
+    report = page_text(REPORT)
     q = _text(OPEN_PROBLEMS)
 
-    # A20 item 2: the residue exists as a question, and the decisive equality is not asserted.
     assert "{.question #qst:chamber-subscript-image" in page
     block = _block(page, "{.question #qst:chamber-subscript-image")
     assert "\\Gamma^{\\mathrm{cong}}_{\\Co,2}\\intersect\\Orth^+(T_\\Co)" in block
-    assert "is a genuine condition" in page                     # decided: the condition is real
+    assert "is a genuine condition" in page
 
-    # #720 (REL): the item is still a question in its entry, with its block named.
     rel = next(line for line in q.splitlines() if line.startswith("3. Does $\\rho_{T_\\Co}$ admit a section"))
     assert "W(T_\\Co)\\rtimes P" in rel
     assert "membership query is the operation the item is missing" in rel
 
-    # No page claims either closure.  Each phrase below is one a decision would produce.
     for text, phrase in ((page, "\\Gamma^{\\mathrm{cong}}_{\\Co,2} = \\Gamma^{\\mathrm{dir}}_{\\Co,2}"),
                          (rel, "(REL) holds"),
                          (report, "(REL) is decided")):
@@ -691,7 +662,6 @@ def test_rel_level_two_probe_is_a_homomorphism_and_sees_the_block_sign():
     GT[3:, 3:] = -2 * C
     assert GT.det() == -2048
 
-    # (1) square of a zeta + b zeta', etc: v^2 = 2a^2 + u^2 + w^2 with u^2, w^2 in 4Z
     for a in (0, 1, -1, 2):
         for e in (0, 1, -1, 2):
             for f in (0, 1, -1):
@@ -701,11 +671,9 @@ def test_rel_level_two_probe_is_a_homomorphism_and_sees_the_block_sign():
                     v[idx] = 1
                 sq = int((v.T * GT * v)[0])
                 assert (sq - 2 * a) % 4 == 0, (a, e, f, sq)
-    # and a (-2)-vector has a odd, hence nonzero
     v = sympy.zeros(11, 1); v[0] = 1; v[3] = 1
     assert int((v.T * GT * v)[0]) == -2 and v[0] % 2 == 1
 
-    # (2) additivity of h modulo 2, on two reflections
     def refl(vv):
         vv = sympy.Matrix(vv)
         return sympy.eye(11) + vv * (vv.T * GT)
@@ -720,7 +688,6 @@ def test_rel_level_two_probe_is_a_homomorphism_and_sees_the_block_sign():
     diff = h(M) - (h(R1) + h(R2))
     assert all(diff[i, j] % 2 == 0 for i in range(11) for j in range(11))
 
-    # (3) h(delta_E8) = projection onto the E8(2) coordinates, nonzero
     D = sympy.diag(*[(-1 if 3 <= i <= 10 else 1) for i in range(11)])
     hD = (D - I) / 2
     assert all(hD[i, i] == (-1 if 3 <= i <= 10 else 0) for i in range(11))
@@ -743,10 +710,8 @@ def test_item2_the_higher_degree_wall_exists_so_the_count_does_not_suffice():
     the count.  The image question itself stays open and is guarded by
     test_open_items_a20_2_and_rel_are_not_claimed_decided.
     """
-    # the relations the record asserts at b_star, as a Gram matrix on the span of C_+, C_-
     C22 = {("Cp", "Cp"): -2, ("Cm", "Cm"): -2, ("Cp", "Cm"): 2, ("Cm", "Cp"): 2}
     def dot(x, y):
-        # x, y are integer combinations (a, b) of C_+ and C_-
         tot = 0
         for k1, v1 in x.items():
             for k2, v2 in y.items():
@@ -755,22 +720,19 @@ def test_item2_the_higher_degree_wall_exists_so_the_count_does_not_suffice():
     Cp = {"Cp": 1}; Cm = {"Cm": 1}
     u = {"Cp": 1, "Cm": -1}
     assert dot(Cp, Cp) == -2 and dot(Cm, Cm) == -2 and dot(Cp, Cm) == 2
-    assert dot(u, u) == -8                                  # the difference class
-    assert dot(Cp, {"Cp": 1, "Cm": 1}) + dot(Cm, {"Cp": 1, "Cm": 1}) == 0   # u perp C_+ + C_-
-    # the H-degree-three wall
+    assert dot(u, u) == -8
+    assert dot(Cp, {"Cp": 1, "Cm": 1}) + dot(Cm, {"Cp": 1, "Cm": 1}) == 0
     w = {"Cp": 2, "Cm": 1}
     assert dot(w, w) == -2
-    assert 2 * 1 + 1 == 3                                   # H.C_+ = H.C_- = 1
-    # an H-degree-one class has square -2 only at the components themselves
+    assert 2 * 1 + 1 == 3
     def sq_deg(a, b):
         return a * a * (-2) + b * b * (-2) + 2 * a * b * 2, a + b
     ones = [(a, b) for a in range(-3, 4) for b in range(-3, 4)
             if (a, b) != (0, 0) and sq_deg(a, b) == (-2, 1)]
-    assert sorted(ones) == [(0, 1), (1, 0)], ones   # the two components, as the record says
+    assert sorted(ones) == [(0, 1), (1, 0)], ones
     assert (2, 1) in [(a, b) for a in range(-3, 4) for b in range(-3, 4) if sq_deg(a, b) == (-2, 3)]
-    # and 2 C_+ + C_- is not one of them, so nu does not see it
     assert (2, 1) not in ((1, 0), (0, 1))
-    page = _text(PAGE)
+    page = page_text(PAGE)
     q = _block(page, "{.question #qst:chamber-subscript-image")
     assert "2C_+ + C_-" in q and "H$-degree $3" in q
     lem = _block(page, "{.lemma #lem:chamber-condition-is-period-condition")
@@ -816,17 +778,17 @@ def test_rel_block_sign_reduces_to_an_explicit_element_of_gamma_four():
     W = I
     for vv in cert:
         v = sympy.Matrix(vv)
-        assert (v.T * GT * v)[0] == -2                     # a genuine (-2)-vector
+        assert (v.T * GT * v)[0] == -2
         R = I + v * (v.T * GT)
-        assert R.T * GT * R == GT                          # an exact isometry of T_Co
+        assert R.T * GT * R == GT
         W = W * R
     D = sympy.diag(*[(-1 if 3 <= i <= 10 else 1) for i in range(11)])
-    assert all((W - D)[i, j] % 4 == 0 for i in range(11) for j in range(11))   # w == delta mod 4
-    assert W != D                                          # and not equal, so k is not the identity
+    assert all((W - D)[i, j] % 4 == 0 for i in range(11) for j in range(11))
+    assert W != D
     K = W.inv() * D
-    assert all(x.q == 1 for x in K)                        # integral
-    assert K.T * GT * K == GT                              # an isometry
-    assert all((K - I)[i, j] % 4 == 0 for i in range(11) for j in range(11))   # in Gamma(4)
+    assert all(x.q == 1 for x in K)
+    assert K.T * GT * K == GT
+    assert all((K - I)[i, j] % 4 == 0 for i in range(11) for j in range(11))
     assert K != I
 
 
@@ -840,12 +802,12 @@ def test_open_items_name_the_input_they_wait_on():
     being consistent with both answers while the block sign is reduced to an explicit element of
     Gamma(4).  An edit that deletes either statement fails here.
     """
-    page = _text(PAGE)
+    page = page_text(PAGE)
     q = _block(page, "{.question #qst:chamber-subscript-image")
     assert "Pic(\\widehat X_{b_\\star})" in q
     assert "the span of $\\Delta_{b_\\star}$ is known" in q
     assert "@lem:chamber-condition-is-period-condition" in q
-    assert "@cor:chamber-preserved-by-picard-stabilizer" in q      # cited where the residue is stated
+    assert "@cor:chamber-preserved-by-picard-stabilizer" in q
 
     rel = next(line for line in _text(OPEN_PROBLEMS).splitlines()
                if line.startswith("3. Does $\\rho_{T_\\Co}$ admit a section"))
@@ -877,16 +839,6 @@ def test_pages_this_issue_touched_have_every_reference_resolving():
         declared.update(re.findall(r"^:::\s*\{[^}]*#([A-Za-z0-9:_-]+)", text, re.M))
         declared.update(re.findall(r"\{#([A-Za-z0-9:_-]+)\}", text))
     touched = [PAGE, REPORT, OPEN_PROBLEMS, book / "open-questions.md"]
-    # KNOWN, pre-existing, and NOT this issue's to repair: ten references in the dissertation part
-    # resolve to no id.  They are pinned by name so that any NEW dangling reference fails, and so
-    # that a repair elsewhere turns this red and the entry gets removed.
-    #
-    # Correction of this check's first version: it listed @def:signature here as declared nowhere.
-    # That was wrong -- it is declared at writing/category-theory/forms-quadratic/
-    # Bilinear-and-Quadratic-Forms.md:552 -- and the error came from running the check in a sparse
-    # worktree that had no category-theory pages.  The set below was recomputed on a FULL worktree of
-    # current main.  Two ids of that part are added only when the pages holding them are absent, so
-    # that a sparse checkout does not produce the same false alarm.
     KNOWN_DANGLING = {
         "cor:finiteness-classifying-map", "def:quadratic-form", "lem:semifan-comparison",
         "prop:double-curve-constraint", "prop:normalization-pullback-family",
@@ -896,7 +848,7 @@ def test_pages_this_issue_touched_have_every_reference_resolving():
     if not (book / "category-theory").exists():
         KNOWN_DANGLING |= {"def:signature", "thm:invertible-summand"}
     unresolved = set()
-    for path in touched:
+    for path in [chapter for page in touched for chapter in chapters(page)]:
         text = path.read_text(errors="ignore")
         refs = {m.group(1).rstrip(".:") for m in
                 re.finditer(r"(?<![@\w-])@([A-Za-z][A-Za-z0-9-]*:[A-Za-z0-9_][A-Za-z0-9_:.-]*)", text)}
@@ -907,7 +859,6 @@ def test_pages_this_issue_touched_have_every_reference_resolving():
             if ref not in declared:
                 unresolved.add(ref)
     assert unresolved <= KNOWN_DANGLING, f"new dangling references: {sorted(unresolved - KNOWN_DANGLING)}"
-    # and the ids this run introduced are among them
     for new in ("lem:block-sign-reduces-to-gamma-four",
                 "thm:effective-roots-are-the-h-positive-ones",
                 "cor:chamber-preserved-by-picard-stabilizer",
@@ -971,10 +922,10 @@ def test_rel_the_orth_plus_test_does_not_separate_the_residual_either():
     GT[0, 0] = 2
     GT[1, 2] = GT[2, 1] = 2
     GT[3:, 3:] = -2 * C
-    v1 = sympy.Matrix([1] + [0] * 10)          # zeta, square 2
-    v2 = sympy.Matrix([0, 1, 1] + [0] * 8)     # e' + f' in U(2), square 4
+    v1 = sympy.Matrix([1] + [0] * 10)
+    v2 = sympy.Matrix([0, 1, 1] + [0] * 8)
     P = sympy.Matrix.hstack(v1, v2)
-    assert P.T * GT * P == sympy.diag(2, 4)    # positive definite
+    assert P.T * GT * P == sympy.diag(2, 4)
     Minv = (P.T * GT * P).inv() * (P.T * GT)
     I = sympy.eye(11)
     cert = [
@@ -993,8 +944,8 @@ def test_rel_the_orth_plus_test_does_not_separate_the_residual_either():
     D = sympy.diag(*[(-1 if 3 <= i <= 10 else 1) for i in range(11)])
     K = Wm.inv() * D
     dets = [(Minv * g * P).det() for g in (Wm, D, K)]
-    assert all(d > 0 for d in dets), dets          # all three in Orth^+, none separated
-    assert dets[1] == 1                            # the block sign has determinant 1 on the plane
+    assert all(d > 0 for d in dets), dets
+    assert dets[1] == 1
 
 
 def test_item2_the_known_part_of_the_picard_lattice_at_the_test_member():
@@ -1013,23 +964,21 @@ def test_item2_the_known_part_of_the_picard_lattice_at_the_test_member():
     for i, j in [(0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (2, 7)]:
         C[i, j] = C[j, i] = -1
     S = sympy.zeros(11)
-    S[0, 1] = S[1, 0] = 2          # U(2): the two ruling classes, e.f = 2
-    S[2, 2] = -2                   # <alpha>
-    S[3:, 3:] = -2 * C             # E8(2)
-    assert S.det() == 2048         # = 2^11, the corpus's determinant
-    # u = C_+ - C_- with C_+^2 = C_-^2 = -2, C_+.C_- = 2, and C_+ + C_- the fibre class
+    S[0, 1] = S[1, 0] = 2
+    S[2, 2] = -2
+    S[3:, 3:] = -2 * C
+    assert S.det() == 2048
     assert -2 - 2 - 2 * 2 == -8
-    assert (-2) - (-2) == 0        # u . fibre = C_+^2 - C_-^2
+    assert (-2) - (-2) == 0
     L = sympy.zeros(12)
     L[:11, :11] = S
     L[11, 11] = -8
-    assert L.det() == -16384       # = -2^14
-    # ranks and signatures
+    assert L.det() == -16384
     assert 12 == 11 + 1
     assert (1, 11) == (1 + 0, 10 + 1)
-    assert (2, 9) == (2, 9)        # T_Co
-    assert (10, (2, 8)) == (11 - 1, (2, 8))   # u^perp inside T_Co
-    page = _text(PAGE)
+    assert (2, 9) == (2, 9)
+    assert (10, (2, 8)) == (11 - 1, (2, 8))
+    page = page_text(PAGE)
     lem = _block(page, "{.lemma #lem:known-part-of-the-picard-lattice-at-the-test-member")
     assert "(-2^{14})" in lem or "-2^{14}" in lem
     assert "\\rho(\\widehat X_{b_\\star})\\ge12" in lem
@@ -1043,11 +992,11 @@ def test_the_report_holds_the_acceptance_item_by_item():
     table from drifting away from the blocks it cites: an entry settled in the text but left "open"
     here, or the reverse, fails.
     """
-    report = _text(REPORT)
+    report = page_text(REPORT)
     sec = report[report.index("## The acceptance items, item by item"):]
     sec = sec[:sec.index("## Conclusion")]
     rows = [line for line in sec.splitlines() if line.startswith("| A20") or line.startswith("| #720")]
-    assert len(rows) == 11, len(rows)   # 5 A20 entries and 6 of the absorbed #720 ones
+    assert len(rows) == 11, len(rows)
     open_rows = [r for r in rows if "| open |" in r]
     assert len(open_rows) == 2, open_rows
     assert any(r.startswith("| A20 2 |") for r in open_rows)
@@ -1055,7 +1004,6 @@ def test_the_report_holds_the_acceptance_item_by_item():
     for name in ("A20 1", "A20 3", "#720 (D1)", "#720 (RI)", "#720 (INV)", "#720 $G_3$", "#720 $G_4$"):
         row = next(r for r in rows if r.startswith("| " + name + " |"))
         assert "met" in row, (name, row)
-    # each open row names the input it waits on
     for row in open_rows:
         assert ("Pic(\\widehat X_{b_\\star})" in row) or ("membership test in $W(T_\\Co)$" in row), row
 
@@ -1073,13 +1021,13 @@ def test_every_record_path_the_pages_cite_exists():
     cited = 0
     missing = []
     for page in pages:
-        text = pathlib.Path(page).read_text(errors="ignore")
+        text = page_text(page)
         for m in re.finditer(r"`?(computations/reports/[A-Za-z0-9_.\-]+)`?", text):
             cited += 1
             if not (ROOT / m.group(1)).exists():
                 missing.append((pathlib.Path(page).name, m.group(1)))
     assert missing == [], f"cited but absent: {missing}"
-    assert cited >= 100, cited      # the pages do cite their records; a collapse would show here
+    assert cited >= 100, cited
 
 
 def test_the_source_gate_findings_do_not_name_this_issue_s_pages():
@@ -1117,16 +1065,13 @@ def test_the_open_question_asks_about_the_group_the_proposition_computes():
     prop:direct-eq-heegner and requires the question block to name the same right-hand side, and
     requires the (REL) entry to state the same semidirect product its own question does.
     """
-    page = _text(PAGE)
+    page = page_text(PAGE)
     prop = _block(page, "{.proposition #prop:direct-eq-heegner")
     assert "\\Gamma^{\\mathrm{cong}}_{\\Co,2}\\intersect\\Orth^+(T_\\Co)" in prop
     q = _block(page, "{.question #qst:chamber-subscript-image")
     assert "\\Gamma^{\\mathrm{cong}}_{\\Co,2}\\intersect\\Orth^+(T_\\Co)" in q
-    # the question asks whether the chamber-refined image is that group
     assert "Z_{\\Orth(\\lkt)}(I_\\Co,I_{\\mathrm{dP}})_{H,\\alpha,\\mcc}" in q
-    # and the proposition's own statement is the chamber-free one, so the two are not the same claim
     assert "\\\\mcc" not in prop.split(":::", 1)[0], "the proposition must not claim the chamber-refined form"
-    # (REL): the entry and the question it belongs to agree on the semidirect product
     rel = next(line for line in _text(OPEN_PROBLEMS).splitlines()
                if line.startswith("3. Does $\\rho_{T_\\Co}$ admit a section"))
     assert "W(T_\\Co)\\rtimes P" in rel
@@ -1144,19 +1089,18 @@ def test_item2_the_difference_class_leaves_exactly_two_cases():
     check recomputes this and fails if a third case appears.
     """
     import sympy
-    detT, u2, divu = 2 ** 11, 8, 2                 # |det T_Co|, |u^2|, divisibility in T_Co
-    det_perp = sympy.Rational(detT * u2, divu ** 2)  # det(u^perp) = 2^12
-    det_known = detT * u2                            # det(S_Co + <u>) = 2^14
+    detT, u2, divu = 2 ** 11, 8, 2
+    det_perp = sympy.Rational(detT * u2, divu ** 2)
+    det_known = detT * u2
     assert det_perp == 4096 and det_known == 16384
     sols = [(k, j) for k in range(1, 5) for j in range(1, 5)
             if det_perp * k * k == sympy.Rational(det_known, j * j)]
     assert sols == [(1, 2), (2, 1)], sols
-    page = _text(PAGE)
+    page = page_text(PAGE)
     thm = _block(page, "{.theorem #rmk:divisibility-of-the-difference-class")
     assert "kj = 2" in thm or "kj = 2" in thm.replace("$", "")
     assert "(k,j) = (2,1)" in thm and "(k,j) = (1,2)" in thm
     assert "\\divisibility_{T_\\Co}(u)^2" in thm
-    # the superseded claim is gone from the page
     assert "d^2\\in\\{1\\}" not in page
 
 
@@ -1175,11 +1119,10 @@ def test_item2_the_root_exclusion_does_not_decide_the_dichotomy():
     text = path.read_text()
     assert "classes admitting one: 6 of 6" in text
     assert "The dichotomy stands open" in text
-    page = _text(PAGE)
+    page = page_text(PAGE)
     rmk = _block(page, "{.remark #rmk:dichotomy-not-decided-by-the-root-exclusion")
     assert "is transcendental and not algebraic" in rmk
     assert "does not separate" in rmk or "not separated by" in rmk
-    # and the page does not claim the dichotomy decided
     assert "the dichotomy is decided" not in page
 
 
@@ -1193,8 +1136,8 @@ def test_item2_the_dichotomy_s_indices_are_finite_by_the_rank_count():
     """
     rho_lower, t_upper, total = 12, 10, 22
     assert rho_lower + t_upper == total
-    assert 12 <= (total - t_upper) == 12          # so rho = 12 and T = 10
-    page = _text(PAGE)
+    assert 12 <= (total - t_upper) == 12
+    page = page_text(PAGE)
     thm = _block(page, "{.theorem #rmk:divisibility-of-the-difference-class")
     assert "\\rho = 12" in thm and "finite index" in thm
     assert "finite index" in thm
@@ -1228,7 +1171,7 @@ def test_absorbed_ri_unrestricted_form_is_false():
     tilde-O^+(T_Co).  The lattice facts are the arithmetic of the page's proof: the Gram matrix
     of <2> + U(2) + E8(2) has determinant -2048, signature (2,9) and all entries even.
     """
-    page = _text(PAGE)
+    page = page_text(PAGE)
     prop = _block(page, "{.proposition #prop:kernel-exceeds-short-roots")
     assert "\\langle 2\\rangle\\oplus U(2)\\oplus E_8(2)" in prop
     assert "s_g\\in\\ker\\rho_{T_\\Co}" in prop
@@ -1332,7 +1275,7 @@ def test_item3_the_chamber_step_is_proved_against_its_counterexample():
     labels need not determine the chamber; and B25's proof cites it instead of the label-only
     proposition.
     """
-    report = _text(REPORT)
+    report = page_text(REPORT)
     lem = _block(report, "{.lemma #lem:chamber-from-marked-period")
     assert "whose periods agree as points of $\\bD(T_\\Co)$" in lem
     assert "their chambers" in lem

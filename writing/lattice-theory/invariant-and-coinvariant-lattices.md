@@ -3,7 +3,7 @@
 ::: {.definition #def:invariant_coinvariant_lattices title="Invariants and coinvariants of integral group actions" defines="$\epsilon_G$; augmentation ideal $J_G$; invariant lattice; $L^G$; geometric coinvariant lattice; $L_G$; translation submodule; $I_G L$; module coinvariants; $L_G^{\mathrm{mod}}$"}
 Let $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$ and let $\rho\colon G\too\Orth(L)$ be an action of a finite group (@def:group). The homomorphism $\rho$ makes $L$ a left module over the integral group ring $\bZ[G]$, with augmentation $\epsilon_G\colon\bZ[G]\too\bZ$ and augmentation ideal $J_G\definedas\ker(\epsilon_G)$.
 
-The *invariant lattice* is the evaluation (@def:dualizable-object) sublattice $L^G\isoto\Hom_{\bZ[G]}(\bZ,L)\injects L$, with $\bZ$ carrying the trivial action. Its *geometric coinvariant lattice* is $L_G\definedas(L^G)^{\perp_L}$, the orthogonal complement of @def:orthogonal-complement.
+The *invariant lattice* is the sublattice $L^G\isoto\Hom_{\bZ[G]}(\bZ,L)\injects L$, where the inclusion is evaluation $\varphi\mapsto\varphi(1)$ and $\bZ$ carries the trivial action. Its *geometric coinvariant lattice* is $L_G\definedas(L^G)^{\perp_L}$, the orthogonal complement of @def:orthogonal-complement.
 
 The *translation submodule* is $I_G L\definedas J_G L\injects L$, the image of the group-ring multiplication $J_G\tensor_{\bZ[G]}L\too L$. The *module coinvariants* are $L_G^{\mathrm{mod}}\definedas\bZ\tensor_{\bZ[G]}L$, with their defining cokernel (@def:kernel-cokernel) sequence in $\bZ\text{-}\mathbf{Mod}$
 $$

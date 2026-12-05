@@ -1,0 +1,85 @@
+# Preliminary notions {#sec-preliminary-notions}
+
+::: {.definition #def:closed-subset title="Closed subset" defines="closed subset; closed set"}
+A subset $A$ of a topological space $X$ is *closed* if $X-A$ is open [@Mun00, §17].
+:::
+
+::: {.definition #def:locally-closed-subset title="Locally closed subset" defines="locally closed subset; locally closed"}
+A subset of a topological space is *locally closed* if it is an open subset of its closure, or, equivalently, if it is the intersection of an open set with a closed set (@def:closed-subset) [@Har77, Chapter I, Ex. 3.10].
+:::
+
+::: {.definition #def:irreducible-closed-subset title="Irreducible closed subset" defines="irreducible closed subset; irreducible subset"}
+A nonempty subset $Y$ of a topological space $X$ is *irreducible* if it cannot be expressed as the union $Y=Y_1\cup Y_2$ of two proper subsets, each one of which is closed in $Y$. The empty set is not irreducible [@Har77, Chapter I, §1]. An *irreducible closed subset* of $X$ is a closed subset (@def:closed-subset) of $X$ that is irreducible.
+:::
+
+::: {.definition #def:closed-analytic-subset title="Closed analytic subset" defines="closed analytic subset; analytic subset"}
+Let $X$ be a complex manifold and let $Z\subset X$ be a closed subset (@def:closed-subset). Then $Z$ is an *analytic subset* of $X$ if $X$ admits a covering by open sets $U\subset X$ such that $U\cap Z$ is the zero locus of holomorphic functions $f_1,\dots,f_N\in\Gamma(U,\mathcal O_U)$ [@Voi07a, §11.1.1, Def. 11.2].
+:::
+
+::: {.definition #def:closed-subscheme title="Closed immersion and closed subscheme" defines="closed subscheme; closed immersion"}
+A *closed immersion* is a morphism $f\colon Y\to X$ of schemes (@def:scheme-as-lrs) such that $f$ induces a homeomorphism of $\operatorname{sp}(Y)$ onto a closed subset (@def:closed-subset) of $\operatorname{sp}(X)$, and the induced map $f^\#\colon\mathcal O_X\to f_*\mathcal O_Y$ of sheaves on $X$ is surjective. A *closed subscheme* of a scheme $X$ is an equivalence class (@def:equivalence-relation) of closed immersions, where $f\colon Y\to X$ and $f'\colon Y'\to X$ are equivalent if there is an isomorphism $i\colon Y'\to Y$ with $f'=f\circ i$ [@Har77, Chapter II, §3].
+:::
+
+::: {.definition #def:base-scheme title="Scheme over a base scheme" defines="base scheme; scheme over $S$; $S$-morphism"}
+Let $S$ be a fixed scheme (@def:scheme-as-lrs). A *scheme over $S$* is a scheme $X$ together with a morphism $X\to S$. If $X$ and $Y$ are schemes over $S$, a morphism of $X$ to $Y$ as schemes over $S$, also called an *$S$-morphism*, is a morphism $f\colon X\to Y$ compatible with the given morphisms to $S$ [@Har77, Chapter II, §3]. The scheme $S$ is the *base scheme* [@Har77, Chapter II, §3, base extension].
+:::
+
+::: {.definition #def:regular-scheme title="Regular scheme" defines="regular scheme"}
+A scheme (@def:scheme-as-lrs) is *regular* if all of its local rings are regular local rings [@Har77, Chapter II, Rem. 6.11.1A].
+:::
+
+::: {.definition #def:projective-variety title="Projective variety" defines="projective variety; projective algebraic variety; quasi-projective variety; quasiprojective variety; abstract variety"}
+Let $k$ be an algebraically closed field (@def:algebraically-closed-field). A *projective variety* is an irreducible (@def:irreducible-closed-subset) algebraic set in $\mathbf P^n$, with the induced topology. An open subset of a projective variety is a *quasi-projective variety* [@Har77, Chapter I, §2]. An *abstract variety* is an integral separated scheme (@def:scheme-as-lrs) of finite type over $k$. The varieties of Chapter I of [@Har77] are identified with their associated schemes, which are abstract varieties [@Har77, Chapter II, §4, Def. and Rem. 4.10.1].
+:::
+
+::: {.definition #def:closed-subvariety title="Closed subvariety" defines="closed subvariety; subvariety"}
+If $X$ is a quasi-projective variety (@def:projective-variety) and $Y\subset X$ is an irreducible locally closed subset (@def:locally-closed-subset), then $Y$ with the induced structure is a *subvariety* of $X$ [@Har77, Chapter I, Ex. 3.10]. It is a *closed subvariety* if $Y$ is a closed subset (@def:closed-subset) of $X$. For a closed subset $Y$ of a scheme $X$, the smallest of the closed subscheme (@def:closed-subscheme) structures on $Y$ is the *reduced induced closed subscheme structure* [@Har77, Chapter II, Example 3.2.6].
+:::
+
+::: {.definition #def:finite-locally-free-module title="Locally free and finite locally free module" defines="finite locally free module; finite locally free; locally free module; locally free sheaf"}
+Let $(X,\mathcal O_X)$ be a ringed space and let $\mathcal F$ be a sheaf of $\mathcal O_X$-modules. Then $\mathcal F$ is *locally free* if for every point $x\in X$ there exist a set $I$ and an open neighbourhood $x\in U\subset X$ such that $\mathcal F|_U$ is isomorphic to $\bigoplus_{i\in I}\mathcal O_X|_U$ as an $\mathcal O_X|_U$-module. It is *finite locally free* if the index sets $I$ can be chosen finite [@The25, Definition 17.14.1, Tag 01C6].
+:::
+
+::: {.definition #def:orbifold-quotient-structure title="Quotient orbifold structure" defines="orbifold quotient structure; quotient orbifold structure; quotient orbifold"}
+Let $M$ be a manifold and let $\Gamma$ be a group (@def:group) acting properly discontinuously on $M$. The *quotient orbifold structure* on $M/\Gamma$ has the following charts. For $x\in M/\Gamma$, choose $\tilde x\in M$ over $x$, let $I_x$ be the isotropy group of $\tilde x$, and choose a neighbourhood $\widetilde U_x$ of $\tilde x$ invariant by $I_x$ and disjoint from its translates by the elements of $\Gamma$ not in $I_x$. The projection of $U_x=\widetilde U_x/I_x$ to $M/\Gamma$ is a homeomorphism onto its image. The cover $\{U_x\}$, augmented by its finite intersections, gives $M/\Gamma$ the structure of an orbifold [@Thu79, Prop. 13.2.1].
+:::
+
+::: {.definition #def:path-connectedness title="Path and path-connectedness" defines="path; path-connectedness; path connected; path-connected"}
+A *path* in a topological space $X$ from $p$ to $q$ is a continuous map $f\colon[0,1]\to X$ with $f(0)=p$ and $f(1)=q$. The space $X$ is *path connected* if for all $p,q\in X$ there is a path in $X$ from $p$ to $q$ [@Lee11, Chapter 4].
+:::
+
+::: {.definition #def:based-loop title="Loop and base point" defines="loop; based loop; base point of a loop"}
+A *loop* in a topological space $X$ is a path (@def:path-connectedness) $f\colon[0,1]\to X$ with $f(0)=f(1)=x_0$. The common endpoint $x_0$ is its *base point*, and $f$ is a *loop based at $x_0$*. The set of homotopy classes, relative to the endpoints, of loops based at $x_0$ is the fundamental group (@def:group) $\pi_1(X,x_0)$ [@Hat02, Chapter 1, §1.1].
+:::
+
+::: {.definition #def:projective-morphism-of-schemes title="Projective space and projective morphism" defines="projective space; projective $n$-space; projective morphism of schemes; projective morphism"}
+For a scheme (@def:scheme-as-lrs) $Y$, *projective $n$-space over $Y$* is $\mathbf P^n_Y=\mathbf P^n_{\mathbf Z}\times_{\operatorname{Spec}\mathbf Z}Y$. A morphism $f\colon X\to Y$ of schemes is *projective* if it factors as a closed immersion (@def:closed-subscheme) $X\to\mathbf P^n_Y$ for some $n$ followed by the projection $\mathbf P^n_Y\to Y$ [@Har77, Chapter II, §4].
+:::
+
+::: {.definition #def:degree-of-finite-morphism title="Degree of a finite morphism of curves" defines="degree of a finite morphism; degree of a finite morphism of curves"}
+Let $f\colon X\to Y$ be a finite dominant morphism of integral curves and $K(X),K(Y)$ their function fields. The *degree* of $f$ is the field-extension degree $[K(X):K(Y)]$ (@def:degree-of-field-extension) [@Har77, Chapter II, §6].
+:::
+
+::: {.definition #def:regular-singular-point title="Linear ordinary differential equation and regular singular point" defines="ordinary differential equation; linear ordinary differential equation; regular singular point; regular singularity"}
+Let $U$ be an open neighbourhood of $0$ in $\mathbf C$. A *linear ordinary differential equation* of order $n$ with coefficients holomorphic on $U-\{0\}$ is an equation
+$$y^{(n)}+\sum_{i=0}^{n-1}a_i(x)\,y^{(i)}=0,$$
+with each $a_i$ holomorphic on $U-\{0\}$. The point $0$ is a *regular singular point* of the equation if the functions $x^{n-i}a_i(x)$ are holomorphic at $0$. Equivalently, after multiplication by $x^n$ the equation takes the form $(x\tfrac{d}{dx})^ny+\sum_{i=0}^{n-1}b_i(x)(x\tfrac{d}{dx})^iy=0$ with every $b_i$ holomorphic at $0$ [@Del70, Chapter II, §1, 1.1].
+:::
+
+::: {.definition #def:algebraic-monodromy-group title="Algebraic monodromy group" defines="algebraic monodromy group"}
+For a family of polarized K3 surfaces over $S$ with monodromy representation (@def:transport-and-monodromy) $\rho\colon\pi_1(S,t)\to\mathrm O(H^2(X_t,\mathbb Q))$, the *algebraic monodromy group* is the Zariski closure $\overline{\mathrm{Im}(\rho)}\subset\mathrm O(H^2(X_t,\mathbb Q))$ [@Huy16, Chapter 4, §4.3].
+:::
+
+::: {.definition #def:pullback-of-local-system title="Inverse image of a sheaf and pullback of a local system" defines="inverse image sheaf; pullback of a sheaf; pullback of a local system"}
+Let $\pi\colon X\to Y$ be a continuous map and $\mathcal F$ a sheaf on $Y$. The *inverse image* (pullback (@def:pullback-square)) $\pi^{-1}\mathcal F$ is the sheaf associated to the presheaf $U\mapsto\varinjlim_{\pi(U)\subset V}\mathcal F(V)$, with the colimit taken over open $V\subset Y$ containing $\pi(U)$ [@Voi07a, §5.3.2]. Its stalk at $x\in X$ is the stalk (@def:stalk) $\mathcal F_{\pi(x)}$. For a local system $\mathcal F$ on $Y$, locally isomorphic to a constant sheaf of stalk $G$ [@Voi07a, Definition 9.8], the *pullback* $\pi^{-1}\mathcal F$ is again a local system of stalk $G$: if $\mathcal F|_V\cong\underline G_V$, then $\pi^{-1}\mathcal F|_{\pi^{-1}V}\cong\underline G_{\pi^{-1}V}$, since $\pi^{-1}$ takes the constant sheaf to the constant sheaf.
+:::
+
+::: {.definition #def:primitive-cohomology title="Primitive cohomology" defines="primitive cohomology; primitive cohomology of a Kähler manifold"}
+Let $X$ be a compact Kähler manifold (@def:calculus-kahler) of complex dimension $n$, and let $L\colon H^k(X,\mathbb R)\to H^{k+2}(X,\mathbb R)$ be the Lefschetz operator, cup product with the class of the Kähler form. For $k\le n$ the *primitive cohomology* is
+$$H^k(X,\mathbb R)_{\mathrm{prim}}=\operatorname{Ker}\bigl(L^{n-k+1}\colon H^k(X,\mathbb R)\to H^{2n-k+2}(X,\mathbb R)\bigr)$$
+[@Voi07a, §6.2.3]. For a smooth complex projective variety (@def:projective-variety) with a chosen embedding $j:X\hookrightarrow\PP^N$, one may take the Kähler class to be the hyperplane class $h=c_1(j^*\mathcal O_{\PP^N}(1))$. With this choice, for $n=2$ and $k=2$, primitive cohomology is the orthogonal complement of $h$ for the intersection form.
+:::
+
+::: {.definition #def:split-torus title="Split torus" defines="split torus; $F$-split torus; torus"}
+Let $F$ be a subfield of the algebraically closed field (@def:algebraically-closed-field) $k$. An $F$-torus is an $F$-group that is a torus, that is, isomorphic over $k$ to a product $\mathbf G_m^n$. An $F$-torus $T$ that is $F$-isomorphic to some group (@def:group) $\mathbf D_n$ of invertible diagonal $n\times n$ matrices, that is, to $\mathbf G_m^n$, is *$F$-split* [@Spr09, §3.2, paragraph preceding Proposition 3.2.12]. Equivalently, all characters of $T$ are defined over $F$ [@Spr09, Proposition 3.2.12 (i)].
+:::

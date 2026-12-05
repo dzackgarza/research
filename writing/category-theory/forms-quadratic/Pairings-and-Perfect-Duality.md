@@ -21,7 +21,7 @@ The fixed-value *category of pairings* $\mathbf{Pair}_{R,W}$ has objects $(A,B,b
 $$
 (f,g)\colon(A,B,b)\too(A',B',b')
 $$
-satisfying $b=b'\circ(f\tensor_Rg)$. Pullback along the diagonal (@def:polarization-functors) $M\mapsto(M,M)$ gives the bilinear-form presheaf $\Bil_{R,W}$ of @def:form-presheaves. A pairing of two possibly different modules does not require symmetry or a choice of identification between them.
+satisfying $b=b'\circ(f\tensor_Rg)$. Pullback along the diagonal (@def:diagonal-morphism) $M\mapsto(M,M)$ gives the bilinear-form presheaf $\Bil_{R,W}$ of @def:form-presheaves. A pairing of two possibly different modules does not require symmetry or a choice of identification between them.
 :::
 
 ::: {.definition #def:pairing-adjoints title="The adjoints and their exact sequences" defines="left adjoint; right adjoint; $b^\ell$; $b^r$; left radical; right radical; $\radic_\ell(b)$; $\radic_r(b)$; left coradical; right coradical; $\operatorname{corad}_\ell(b)$; $\operatorname{corad}_r(b)$; left nondegenerate pairing; right nondegenerate pairing; nondegenerate pairing; perfect pairing"}
@@ -29,14 +29,12 @@ For $b\colon A\tensor_RB\too W$, the tensor–Hom adjunction gives the *left adj
 $$
 \begin{aligned}
 b^\ell\colon A&\longrightarrow\Hom_R(B,W),
-&a&\longmapsto(b\mapsto b(a,b)),\\
+&x&\longmapsto(y\mapsto b(x,y)),\\
 b^r\colon B&\longrightarrow\Hom_R(A,W),
-&b&\longmapsto(a\mapsto b(a,b)).
+&y&\longmapsto(x\mapsto b(x,y)).
 \end{aligned}
 $$
-Here the symbols in parentheses designate evaluation (@def:dualizable-object) of the original pairing; these two curried morphisms are morphisms in $R\text{-}\mathbf{Mod}$.
-
-The *left radical (@def:two-witnesses)*, *right radical*, *left coradical*, and *right coradical* are the kernels (@def:kernel-cokernel) and cokernels (@def:kernel-cokernel) in the complete exact (@def:exact-complex) sequences
+The @term:def:pairing-adjoints/left-radical, @term:def:pairing-adjoints/right-radical, @term:def:pairing-adjoints/left-coradical, and @term:def:pairing-adjoints/right-coradical are the kernels (@def:kernel-cokernel) and cokernels (@def:kernel-cokernel) in the exact sequences in $R\text{-}\mathbf{Mod}$
 $$
 \begin{aligned}
 0&\too\radic_\ell(b)\too A\xrightarrow{b^\ell}\Hom_R(B,W)
@@ -56,16 +54,16 @@ $$
 \operatorname{ev}_A\colon A^\vee\tensor_RA\longrightarrow R,
 \qquad A^\vee\definedas\Hom_R(A,R),
 $$
-is perfect (@def:polarization) for every finitely generated projective $A$.
+is a perfect pairing (@def:pairing-adjoints) for every finitely generated projective $A$.
 :::
 
 ::: {.proof}
-Finitely generated projective modules are dualizable (@def:dualizable-object) by @prop:projective-dualizable, and the evaluation (@def:dualizable-object) morphism $B\longrightarrow B^{\vee\vee}$ is an isomorphism. The right adjoint (@def:pairing-adjoints) is the composite
+Finitely generated projective modules are dualizable (@def:dualizable-object), and the biduality morphism $B\longrightarrow B^{\vee\vee}$ is an isomorphism by @prop:projective-dualizable. The right adjoint (@def:pairing-adjoints) is the composite
 $$
 B\xrightarrow{\sim}B^{\vee\vee}
 \xrightarrow{(b^\ell)^\vee}A^\vee.
 $$
-Thus $b^\ell$ is invertible precisely when $b^r$ is. For $b=\operatorname{ev}_A$, the right adjoint is $\id_{A^\vee}$ and the left adjoint (@def:pairing-adjoints) is the evaluation biduality isomorphism $A\xrightarrow{\sim}A^{\vee\vee}$, up to the symmetry of the tensor product.
+Thus $b^\ell$ is invertible precisely when $b^r$ is. For $b=\operatorname{ev}_A$, the left adjoint is $\id_{A^\vee}$ and the right adjoint (@def:pairing-adjoints) is the biduality isomorphism $A\xrightarrow{\sim}A^{\vee\vee}$.
 :::
 
 ## Orthogonality for pairings {#sec-pairing-orthogonality}
@@ -96,7 +94,7 @@ $$
 b_S\colon(S\tensor_RA)\tensor_S(S\tensor_RB)
 \longrightarrow S\tensor_RW
 $$
-has adjoints (@def:adjoint-morphism) canonically isomorphic to $S\tensor_Rb^\ell$ and $S\tensor_Rb^r$. If $S$ is flat over $R$, the four exact (@def:exact-complex) kernel (@def:kernel-cokernel)–cokernel (@def:kernel-cokernel) sequences of @def:pairing-adjoints remain exact after base change (@def:module-base-change), so the radicals (@def:two-witnesses) and coradicals (@def:two-witnesses) commute with scalar extension. If $S$ is faithfully flat, $b$ is nondegenerate (@def:polarization), respectively perfect (@def:polarization), if and only if $b_S$ is.
+has adjoints (@def:pairing-adjoints) canonically isomorphic to $S\tensor_Rb^\ell$ and $S\tensor_Rb^r$. If $S$ is flat over $R$, the two exact sequences of @def:pairing-adjoints remain exact after base change (@def:module-base-change), so their kernels and cokernels commute with scalar extension. If $S$ is faithfully flat, $b$ is a nondegenerate pairing (@def:pairing-adjoints), respectively a perfect pairing (@def:pairing-adjoints), if and only if $b_S$ is.
 :::
 
 ::: {.proof}
@@ -139,12 +137,13 @@ With $(f,h)_{L^2}=\int_U\mu_\RR(f(x),h(x))\,dx$, the distributional operator of 
 In @cons:kernel-pairing, where does a reference pairing enter if the kernel is to act on functions? Let $\mathcal D(U)$ embed continuously and densely in a real Hilbert space $H$, and let $J\colon H\to H'$ be the Riesz map $Jg(f)=(f,g)_H$. For which $g\in\mathcal D(U)$ is $T_Kg$ continuous for the $H$-norm, and hence the restriction of a unique $Ju$ with $u\in H$?
 
 For an associative real algebra $A$ with multiplication $\mu_A$, fixing $a\in A$ gives two operators on $A$, $L_a=\mu_A(a,-)$ and $R_a=\mu_A(-,a)$. For test functions with values in modules over $A$, what replaces the integrand $\mu_\RR(f(x),M_{K(x,y)}(g(y)))$ of @ex:scalar-kernel-multiplication? For $K(x,y)\in A$, which pairing lets the left action on the input move across as a right action on the output test function? If the kernel takes values in a bimodule instead, which map sends its value to an operator between the coefficient modules? Which transpose or involution enters the integral adjoint?
-:::
 
+Research question: [research#880](https://github.com/dzackgarza/research/issues/880).
+:::
 ## Perfectness depends on the value module {#sec-value-module-duality}
 
 ::: {.example #ex:pairing-nondegenerate-not-perfect title="Nondegenerate and perfect are distinct"}
-The pairing $b\colon\bZ\tensor_\bZ\bZ\too\bZ$ with $b(a,b)=2ab$ has zero left and right radicals. Each adjoint is multiplication by $2$, with nonzero coradical $\bZ/2\bZ$. Thus it is nondegenerate but not perfect.
+The pairing $b\colon\bZ\tensor_\bZ\bZ\too\bZ$ with $b(x,y)=2xy$ has zero left and right radicals. Each adjoint is multiplication by $2$, with nonzero coradical $\bZ/2\bZ$. Thus it is nondegenerate but not perfect.
 
 For the finite module $C_2\definedas\bZ/2\bZ$, the pairing
 $$

@@ -21,11 +21,13 @@ T^\dagger\definedas\Hom_R(T,K/R),
 \qquad
 \eta_T\colon T\longrightarrow T^{\dagger\dagger}.
 $$
-The morphism $\eta_T$ is induced by evaluation (@def:dualizable-object) $T\tensor_RT^\dagger\too K/R$ under the tensor–Hom adjunction of @def:closed-monoidal.
+The morphism $\eta_T$ is induced by evaluation $T\tensor_RT^\dagger\too K/R$, $x\tensor\varphi\mapsto\varphi(x)$, under the tensor–Hom adjunction of @def:closed-monoidal.
 :::
 
 ::: {.proposition #prop:torsion-duality-exact title="Exact self-duality of finite torsion modules"}
-The contravariant functor $(-)^\dagger$ is exact (@def:exact-complex) on the category of finite-length $R$-modules, and $\eta_T$ is an isomorphism (@def:isomorphism-of-objects) for every such $T$. In particular, for a short exact sequence (@def:exact-complex)
+The contravariant functor $(-)^\dagger$ is exact (@def:exact-complex) on the category of finite-length $R$-modules. The map $\eta_T$ is an isomorphism (@def:isomorphism-of-objects) for every finite-length torsion module $T$. If $R$ is not a field, every finite-length module is torsion; if $R=K$ is a field, then $T^\dagger=0$ and $\eta_T$ is an isomorphism exactly when $T=0$.
+
+For a short exact sequence (@def:exact-complex)
 $$
 0\too T_1\too T_2\too T_3\too0
 $$
@@ -37,15 +39,19 @@ is exact, and $T^\dagger$ has the same finite length as $T$ at each nonzero prim
 :::
 
 ::: {.proof}
-The divisible module $K/R$ is injective (@def:injective-map) over the Dedekind domain $R$, so $\Hom_R(-,K/R)$ is exact. Localization decomposes a finite-length module into its primary components. Over the discrete valuation ring $R_{\mathfrak p}$ the dual of $R_{\mathfrak p}/\mathfrak p^e R_{\mathfrak p}$ is $\mathfrak p^{-e}R_{\mathfrak p}/R_{\mathfrak p}$, which has the same length and is isomorphic to the original cyclic module (@def:cyclic-module). Evaluation (@def:dualizable-object) identifies each component with its double dual. These componentwise isomorphisms give the natural biduality isomorphism $\eta_T$.
+The module $K/R$ is injective. Indeed, every nonzero ideal $I$ is projective [@stacks-0AUW], so a map $I\to K/R$ lifts to a map $g\colon I\to K$. Choose $0\ne a\in I$; linearity gives $a g(x)=x g(a)$ for $x\in I$, so $g(x)=cx$ with $c=g(a)/a\in K$. Multiplication by $c$ extends $g$ to $R$, and composition with $K\to K/R$ extends the original map. Baer's criterion [@stacks-0AVF] gives injectivity, hence exactness of $\Hom_R(-,K/R)$.
+
+A finite-length torsion module is the direct sum of its primary components at nonzero primes. Over the discrete valuation ring $R_{\mathfrak p}$, choose a uniformizer $\pi$. The dual of $R_{\mathfrak p}/\pi^eR_{\mathfrak p}$ is $\pi^{-e}R_{\mathfrak p}/R_{\mathfrak p}$, which has the same length. The evaluation pairing is $([x],[y/\pi^e])\mapsto xy/\pi^e+R_{\mathfrak p}$, and it identifies the cyclic module with its double dual. Finite direct sums give $\eta_T$ and the asserted local lengths.
+
+If $R$ is not a field, every maximal ideal is nonzero, so a composition series of a finite-length module has torsion factors and the module is torsion. If $R=K$, then $K/R=0$ and $\eta_T$ is the zero map $T\to0$, proving the remaining assertions.
 :::
 
 ::: {.proposition #prop:torsion-perfectness title="Nondegenerate linking pairings are perfect"}
-Let $b\colon T\tensor_RT\too K/R$ be a symmetric pairing on a finite-length $R$-module $T$, with adjoint (@def:adjoint-morphism)
+Let $b\colon T\tensor_RT\too K/R$ be a symmetric pairing on a finite-length $R$-module $T$, with adjoint (@def:polarization)
 $$
 b^\sharp\colon T\longrightarrow T^\dagger.
 $$
-Then the following are equivalent: $\ker(b^\sharp)=0$; $\operatorname{coker}(b^\sharp)=0$; and $b^\sharp$ is an isomorphism. Hence a symmetric finite torsion linking pairing (@def:torsion-pairing) is nondegenerate exactly when it is perfect.
+Then $\ker(b^\sharp)=0$ if and only if $b^\sharp$ is an isomorphism. If $T$ is torsion, these conditions are also equivalent to $\operatorname{coker}(b^\sharp)=0$. Hence a symmetric finite torsion linking pairing (@def:torsion-pairing) is nondegenerate exactly when it is perfect.
 
 The complete exact sequence is
 $$
@@ -55,7 +61,7 @@ $$
 :::
 
 ::: {.proof}
-The modules $T$ and $T^\dagger$ have identical finite lengths at every prime by @prop:torsion-duality-exact. An injective (@def:injective-map) morphism between them must have zero cokernel, and a surjective morphism must have zero kernel. Symmetry identifies the two adjoints of @def:pairing-adjoints, proving the equivalence (@def:equivalence-of-objects) with nondegeneracy.
+For torsion $T$, the modules $T$ and $T^\dagger$ have identical finite lengths at every prime by @prop:torsion-duality-exact. An injective (@def:injective-map) morphism between them must have zero cokernel, and a surjective morphism must have zero kernel. Symmetry identifies the two adjoints of @def:pairing-adjoints, proving the equivalence with nondegeneracy. The remaining case is $R=K$, when $b^\sharp\colon T\to0$ is injective exactly when $T=0$, equivalently when it is an isomorphism. Its cokernel is zero for every $T$, so cokernel vanishing alone is insufficient in this case.
 :::
 
 ## Discriminant forms as categorical cokernels {#sec-torsion-discriminants}
@@ -75,12 +81,10 @@ $$
 \end{aligned}
 $$
 This is a perfect symmetric torsion linking pairing (@def:torsion-pairing). For $R=\bZ$, it is the composite of the bilinear discriminant form $A_L$ of @def:discriminant with the canonical value-module inclusion $W_b(L)\injects\bQ/\bZ$.
-
-The adjective **discriminant** refers to the bilinear form arising from this metric-dual cokernel (and, for quadratic refinements, to the corresponding quadratic discriminant cokernel). It is not a synonym for an arbitrary torsion linking pairing.
 :::
 
 ::: {.proof}
-The formula descends along $\pi_L$ in both entries: $\beta_{L_K}(L,L^\#)\subseteq R$ by the metric-dual pullback (@def:pullback-square). If $x\in L^\#$ pairs integrally with every $y\in L^\#$, then $x\in(L^\#)^\#=L$, so the adjoint (@def:adjoint-morphism) of $\overline\beta_L$ has zero kernel. By @prop:torsion-perfectness it is an isomorphism. The value-module comparison for $R=\bZ$ is the universal property of the bilinear-module cokernel of @def:discriminant and the canonical embedding of its value module in $\bQ/\bZ$.
+The formula descends along $\pi_L$ in both entries: $\beta_{L_K}(L,L^\#)\subseteq R$ by the metric-dual pullback (@def:pullback-square). If $x\in L^\#$ pairs integrally with every $y\in L^\#$, then $x\in(L^\#)^\#=L$ by @prop:metric-mixed-biduality, so the adjoint (@def:polarization) of $\overline\beta_L$ has zero kernel. By @prop:torsion-perfectness it is an isomorphism. The value-module comparison for $R=\bZ$ is the universal property of the bilinear-module cokernel of @def:discriminant and the canonical embedding of its value module in $\bQ/\bZ$.
 :::
 
 ::: {.example #ex:rank-one-discriminant-linking title="The linking form of a rank-one lattice"}

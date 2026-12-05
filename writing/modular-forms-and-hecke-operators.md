@@ -1,12 +1,5 @@
 # Modular forms, Hecke operators and L-functions {#sec-modular-forms-hecke}
 
-Modular forms connect the geometry of modular curves with arithmetic data such
-as point counts over finite fields. Hecke operators act on their finite-dimensional
-spaces, and normalized eigenforms turn those operators into Fourier coefficients.
-The same coefficients occur in Euler products. The boundary restrictions of
-orthogonal modular forms provide a further connection with lattice classes;
-see @sec-kneser-neighbors.
-
 ## Congruence subgroups and modular curves
 
 For a positive integer $N$, the *principal congruence subgroup* is
@@ -89,11 +82,10 @@ and holomorphic at every cusp. Its space is denoted $M_k(\Gamma)$.
 A *cusp form* vanishes at every cusp; these form $S_k(\Gamma)$.
 Holomorphy and vanishing at cusps are conditions on Fourier expansions after
 moving the cusp to infinity. If translation by $h$ lies in the resulting
-stabilizer, the local parameter is $q_h=e^{2\pi i\tau/h}$; a cusp width cannot
-be discarded by writing $q=e^{2\pi i\tau}$ at every cusp. At infinity for
+stabilizer, the local parameter is $q_h=e^{2\pi i\tau/h}$; this parameter depends on the cusp width $h$. At infinity for
 $\Gamma_0(N)$ and $\Gamma_1(N)$ the usual parameter is $q=e^{2\pi i\tau}$.
 These spaces are finite dimensional, with dimension formulas obtained from
-the geometry of the compact curve [@DS05, §§1.2, 3.5–3.6].
+the geometry of the compact curve [@DS05, §§1.2, 3.5–3.6; @Ser73, Chapter VII, for the full modular group].
 
 For a Dirichlet character $\chi$ modulo $N$, write $M_k(N,\chi)$ for the
 forms with transformation factor $\chi(d)(c\tau+d)^k$ on $\Gamma_0(N)$.
@@ -102,7 +94,7 @@ character gives $M_k(\Gamma_0(N))$.
 
 ## Hecke operators and eigenforms
 
-Hecke correspondences induce commuting operators on these spaces. For
+Hecke correspondences induce commuting operators on $M_k(N,\chi)$ [@Ste07, §8.3, p. 128]. For
 $p\nmid N$, their normalized action on $f=\sum_{n\geq0}a_nq^n$ is
 
 $$
@@ -187,8 +179,7 @@ kernel. A finite subgroup determines a quotient $E\to E/K$; for a separable
 kernel, Vélu's formulas give explicit equations for this quotient. An isogeny
 $\phi:E\to E'$ of degree $d$ has a dual $\widehat\phi:E'\to E$ with
 $\widehat\phi\phi=[d]$ and $\phi\widehat\phi=[d]$. Curves isogenous over
-$\mathbb Q$ have equal $a_p$ at their good primes. The field of definition
-matters in this assertion [@Sil09, Prop. III.4.12, Thm. III.6.1 and Ex. V.5.4].
+$\mathbb Q$ have equal $a_p$ at their good primes [@Sil09, Prop. III.4.12, Thm. III.6.1 and Ex. V.5.4].
 
 For the complex torus $E(\mathbb C)=\mathbb C/\Lambda$, with
 $\Lambda=\mathbb Z+\mathbb Z\tau$, multiplication by $n$ gives
@@ -205,25 +196,24 @@ $(\mathbb Z/n\mathbb Z)^{2g}$ and $n^{2g}$ points. This is complex torsion;
 the rational torsion subgroup over a number field need not contain these
 points [@Sil09, Prop. VI.5.4; @DS05, §1.4].
 
-## Automorphic and computational directions
+## Automorphic forms
 
-The adelic formulation places classical modular forms in the automorphic
-theory of $\operatorname{GL}_2$ over $\mathbb Q$. It makes the local Hecke
-operators and Euler factors part of the same representation-theoretic
-description. The reading directions in the original notes are Serre's
-*A Course in Arithmetic*, Chapter VII; Shimura's *Introduction to the
-Arithmetic Theory of Automorphic Functions*; Bump's *Automorphic Forms and
-Representations*; and Stein's *Modular Forms, a Computational Approach*.
-Diamond–Shurman supplies the classical route used above, and Silverman
-supplies the arithmetic of elliptic curves.
+Let $\mathbb A_{\mathbb Q}$ be the adele ring of $\mathbb Q$. A weight-$k$
+modular form $f$ of level $\Gamma_0(N)$ and character $\chi$ adelizes to an
+automorphic form on $\operatorname{GL}_2(\mathbb A_{\mathbb Q})$. If $f$ is
+nonzero, cuspidal, and a Hecke eigenform, its adelization generates an
+irreducible cuspidal automorphic representation $\pi_f$
+[@Bum97, §3.6, Eq. (6.3) and Theorem 3.6.1]. At a prime $p\nmid N$, the spherical Hecke
+character of $\pi_f$ is determined by the classical Hecke eigenvalues and
+$\chi(p)$ [@Bum97, proof of Theorem 3.6.1]. In the unitary normalization,
+the local Euler factor satisfies
 
-For computation, the original entry points are SageMath's `Gamma0`, `Gamma1`,
-`ModularForms`, `CuspForms`, and `ModularSymbols`; elliptic-curve operations
-`ap`, `lseries`, `isogeny`, and `torsion_subgroup`; PARI's modular-form
-functions `mf*`, together with `ellap` and `lfun`; and the LMFDB for examples.
-Modular symbols provide a finite linear-algebra route to Hecke actions.
-These are library entry points, not executed computations in this chapter.
-The construction problem named in the original notes is to combine this
-modular-form and Hecke-algebra structure with finite-index subgroup
-generators, retaining the level, character, coefficient ring, and cusp
-parameters in every operation.
+$$
+L_p(s,\pi_f)=L_p\left(f,s+\frac{k-1}{2}\right)
+$$
+
+[@Bum97, §1.8, Eqs. (8.2)–(8.4)].
+
+Manin symbols present modular-symbol spaces by finitely many generators and relations [@Ste07, Chapter 8, Theorem 8.4 and the paragraph following it]. The Hecke action is computed on this presentation by reducing the symbols in the double-coset formula [@Ste07, §8.3; Chapter 7].
+
+How can one combine finite-index subgroup generators with modular-form and Hecke-algebra computations while retaining the level, character, coefficient ring, and cusp parameters?

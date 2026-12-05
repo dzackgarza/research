@@ -21,6 +21,8 @@ from __future__ import annotations
 
 import pathlib
 
+from book_pages import page_text
+
 try:
     import pytest
 except ImportError:                         # pragma: no cover
@@ -28,7 +30,7 @@ except ImportError:                         # pragma: no cover
 
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-LATTICES = ROOT / "writing/coble/lattices-and-moduli/lattices.md"
+LATTICES = ROOT / "writing/coble/lattices-and-moduli/lattices"
 RED_NAME = "test_the_tension_is_on_a_page"
 
 
@@ -45,7 +47,7 @@ def _red(fn):
 
 
 def test_both_sentences_are_on_the_page():
-    text = LATTICES.read_text(encoding="utf-8")
+    text = page_text(LATTICES)
     assert "induces this family and its local system" in text
     assert "Neither inclusion between $\\Gamma_\\Co$ and $\\widetilde\\Orth^+(T_\\Co)$ is proved" in text
     assert "1. $R_{\\Gamma_\\En} = \\widetilde\\Orth^+(T_\\Co)$." in text

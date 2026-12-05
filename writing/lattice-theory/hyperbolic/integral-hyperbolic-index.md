@@ -92,7 +92,7 @@ The bounded searches of @sec-effective-integral-embedding-bounds give a finite e
 
 Rank zero and one have index zero. A nondegenerate rank-two integral form has index one exactly when it is even and has determinant $-1$. Necessity follows from $H$. Conversely, the determinant makes the binary form indefinite and rationally isotropic. Clear denominators of a rational zero and divide by its coordinate gcd to get a primitive integral isotropic $e$. Unimodularity makes $Ge$ primitive, and (4) supplies an integral partner.
 
-For $L\cong U^{\perp r}\perp M$, the discriminant group of $L$ is that of $M$, so its minimum number of generators is at most $\operatorname{rank}(L)-2r$. If $2r=\operatorname{rank}(L)$, then $L$ is even. These are useful exclusions before an embedding decision; neither substitutes for a witness in the remaining cases.
+For $L\cong U^{\perp r}\perp M$, the discriminant group of $L$ is that of $M$, so its minimum number of generators is at most $\operatorname{rank}(L)-2r$. If $2r=\operatorname{rank}(L)$, then $L$ is even.
 
 Genus equality is not a general isometry decision. Peters's [*Primitive lattices*, Theorem 2.3](https://www-fourier.ujf-grenoble.fr/~peters/Articles/PrimLats.pdf) gives a uniqueness range for an indefinite lattice of rank $n$: discriminant length at most $n-2$ for even lattices and at most $n-3$ for odd lattices. Since $U^r$ is unimodular, a comparison with $U^r\perp M$ lies in that range when the lattice is even and $r\ge1$, or odd and $r\ge2$. The odd $r=1$ case requires an actual embedding or isometry decision.
 

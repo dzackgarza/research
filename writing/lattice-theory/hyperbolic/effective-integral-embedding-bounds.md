@@ -28,7 +28,7 @@ For $m>0$ put $B=\max_j b_G(A_{jj})$. Every column of every embedding lies in $[
 $$G=\begin{pmatrix}1&N\\N&N^2+1\end{pmatrix},\quad N>0,$$
 the vector $(-N,1)$ has square one and $b_G(1)=N$: a small bound after changing basis does not bound coordinates in the selected basis. For the zero source, the empty column family is the only candidate.
 
-The same inequality proves finiteness of a definite norm shell. A maintained exact short-vector enumeration may replace the box, provided its returned signs and original coordinates are restored. In particular a count returned by floating-point short-vector code is not an exclusion proof. The nonzero minimum of a positive definite integral form lies between one and the least diagonal Gram entry; the finite bound therefore allows exact minimization. The negative definite convention can report the negative of the corresponding positive minimum, the square closest to zero.
+The same inequality proves finiteness of a definite norm shell. The nonzero minimum of a positive definite integral form lies between one and the least diagonal Gram entry; the finite bound therefore allows exact minimization. For a negative definite form, negating the corresponding positive minimum gives the nonzero square closest to zero.
 
 For $G=\left(\begin{smallmatrix}2&1\\1&2\end{smallmatrix}\right)$, the square-two shell is $\{\pm e_1,\pm e_2,\pm(e_1-e_2)\}$. Thus $\operatorname{Emb}_{\bZ}(\langle2\rangle,L)$ has six elements. Requiring a positive first target coordinate keeps $e_1$ and $e_1-e_2$, exactly two. This condition depends on the selected basis, so the example uses a box containing every embedding. For
 $$G=2^{34}\begin{pmatrix}2&-1\\-1&2\end{pmatrix},\qquad a=2^{35},$$
@@ -41,7 +41,7 @@ $$
 \|X\|_\infty<C_n|\det A|^{n^4}|\det G|^{n^3}
 \|A\|_\infty^{n^3}\|G\|_\infty^{n^3}. \tag{1}
 $$
-For $A=H^{\oplus r}$ the first and third factors are one. Their displayed theorem leaves $C_n$ dimension-dependent. The proof makes it effective, but a numerical search requires an evaluated value or another explicit bound. The following construction obtains one from Calderón [@Cal23, Theorem 5.1 and Appendices A, B, F].
+For $A=H^{\oplus r}$ the first and third factors are one. Their displayed theorem leaves $C_n$ dimension-dependent. The proof makes it effective, but a numerical search requires an evaluated value or another explicit bound. An explicit bound follows from Calderón [@Cal23, Theorem 5.1 and Appendices A, B, F].
 
 ### Representative and completion bounds {#sec-integral-representative-bound}
 
@@ -76,9 +76,9 @@ The independent vectors generate a sublattice of index (@def:index) $d\le L_n^n$
 For an indefinite binary isotropic (@def:orthogonal-complement) form, complete a primitive (@def:primitive-embedding) zero to a basis and reduce the other diagonal coefficient modulo twice the cross coefficient; its determinant is minus the cross coefficient squared, giving bound $D$. For an anisotropic binary form, choose a primitive $v$ minimizing $|q(v)|=|a|>0$, complete it to a basis and shift the other vector until $|b|\le|a|/2$. Minimality gives $|c|\ge|a|$. Since $ac=b^2-D$, the inequalities force $ac<0$, $a^2\le D-b^2$ and $|c|\le D$. Rank one has coefficient of absolute value $D$.
 :::
 
-The compact-subset step is a source-dependent estimate, not a bound on the change-of-basis matrix. In particular @prop:integral-representative-bound alone does not bound an embedding.
+The bound of @prop:integral-representative-bound controls the equivalent Gram matrix, rather than the change-of-basis matrix.
 
-The sharper Li–Margulis representation constant in (1) remains a separate computation. Their §8.5 reduces Theorem 4 to Theorem 1 and Lemma 20; @prop:integral-completion-bound evaluates the latter's completion step. Their §6 reduces Theorem 1 to Theorems 5 and 6 and Lemma 1. Numerical values for Theorem 5 still require its injectivity-radius and bump-function estimates and Lemma 3(2)'s matrix-coefficient estimate, for which the paper points to Shalom, Theorem 2.1, and Kontorovich–Oh, Proposition 3.2 [@LM16b]. The evaluated Calderón route below avoids claiming a numerical value for that sharper chain.
+The sharper Li–Margulis representation constant in (1) remains a separate computation. Their §8.5 reduces Theorem 4 to Theorem 1 and Lemma 20; @prop:integral-completion-bound evaluates the latter's completion step. Their §6 reduces Theorem 1 to Theorems 5 and 6 and Lemma 1. Numerical values for Theorem 5 still require its injectivity-radius and bump-function estimates and Lemma 3(2)'s matrix-coefficient estimate, for which the paper points to Shalom, Theorem 2.1, and Kontorovich–Oh, Proposition 3.2 [@LM16b].
 
 ::: {.proposition #prop:integral-completion-bound title="Completion preserving prescribed columns"}
 
@@ -167,10 +167,10 @@ The image of $X$ need not be primitive (@def:primitive-embedding).
 
 Complete $X$ to $\gamma$ as in @prop:integral-completion-bound; for $m=n$ take $\gamma=X$. Put $H=\gamma^TG\gamma$, $d=|\det\gamma|\le a$, and $P=\gamma^{-1}\bZ^n$. The lattice $dP$ has a column Hermite basis (@def:based-module) $B$ with entries at most $d$; $\beta=B/d$ is a basis of $P$ with $\|\beta\|_\infty\le1$ and $\beta^{-1}$ integral with entries bounded by $d(n-1)!$. Since $V=\gamma\beta$ is unimodular,
 $$J=\beta^TH\beta=V^TGV,\qquad \|J\|_\infty\le n^2C.$$
-Choose $U$ from @prop:calderon-equivalence-bound with $U^TGU=J$. If $E$ selects the first $m$ columns, $X'=U\beta^{-1}E$ is integral, has Gram matrix $A$, and obeys (5). Moreover $g=UV^{-1}\in O(G,\bZ)$ and $gX=X'$. This last identity proves the orbit (@def:group-orbit) assertion, not only existence of some bounded embedding.
+Choose $U$ from @prop:calderon-equivalence-bound with $U^TGU=J$. If $E$ selects the first $m$ columns, $X'=U\beta^{-1}E$ is integral, has Gram matrix $A$, and obeys (5). Moreover $g=UV^{-1}\in O(G,\bZ)$ and $gX=X'$.
 :::
 
-The bound (5) is vast but finite and fully evaluated. It does not make the box polynomial in input *bit length*. For $A=H^{\oplus r}$ it gives a complete integral hyperbolic-summand decision when combined with @prop:hyperbolic-summand-splits.
+The bound (5) gives a finite box, whose size need not be polynomial in the input bit length. For $A=H^{\oplus r}$ it gives a complete integral hyperbolic-summand decision when combined with @prop:hyperbolic-summand-splits.
 
 ## Binary indefinite targets {#sec-binary-indefinite-embedding-bounds}
 
@@ -224,4 +224,4 @@ An embedding satisfying $P$ moves into the box by a target (@def:codomain-of-a-m
 
 Primitivity is invariant: postcomposition by $g$ identifies the quotient modules $L/j(T)$ and $L/(g\circ j)(T)$. For $U(2)\to U$, the map $e\mapsto2e$, $f\mapsto f$ is an embedding of index two. Every embedding has index two because $(\det j)^2=\det U(2)/\det U=4$; hence the embedding space is nonempty but its primitive subspace is empty. A fixed-coordinate sign condition need not be invariant under $O(L,\bZ)$. Its emptiness does not follow from an orbit box.
 
-An alternative finite procedure enumerates bounded Gram matrices for complements of ranks $n-2r$, determinant $(-1)^r\det G$, and signature $(p-r,q-r)$, then tests integral equivalence to $H^{\oplus r}\oplus K$. It needs an isometry witness, not merely an affirmative genus or equivalence label. Rank-one complements are fixed by their determinant and rank zero is empty. The direct embedding bounds avoid this intermediate enumeration.
+An alternative finite procedure enumerates bounded Gram matrices for complements of ranks $n-2r$, determinant $(-1)^r\det G$, and signature $(p-r,q-r)$, then tests integral equivalence to $H^{\oplus r}\oplus K$. An isometry $H^{\oplus r}\oplus K\to G$ restricts to the required embedding. Rank-one complements are fixed by their determinant and rank zero is empty.

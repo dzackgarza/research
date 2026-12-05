@@ -1,0 +1,6 @@
+RED: possible-cusp-images still excludes 245 as a double rectangle
+RED: possible-cusp-images lacks the necessary five-candidate set
+RED: the quotient proposition lacks the primary-source premise
+RED: the quotient proposition lacks component preservation
+RED: the quotient proposition lacks the rational conductor
+RED: the end model still applies the wrong rectangle case

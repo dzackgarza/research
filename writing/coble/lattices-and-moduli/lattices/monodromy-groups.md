@@ -1,0 +1,225 @@
+# Universal and presentation monodromy groups {#sec-coble-monodromy-groups}
+
+::: {.theorem #thm:gamma-co-is-full title="G1: actual universal VHS and tautological arithmetic VHS"}
+Put $D_0=D(T_\Co)^+\setminus Z_T$, with $Z_T$ the anti-invariant root arrangement. On the arithmetic stack $[D_0/\Orth^+(T_\Co)]$, the tautological integral local system has monodromy $\Orth^+(T_\Co)$. Its pullback along the actual period morphism of the universal cover-retaining Coble stack is the universal anti-invariant lattice system. The induced map on fundamental groups is surjective after applying the arithmetic monodromy representation, so
+$$
+\Gamma_\Co=\Orth^+(T_\Co).
+$$
+The analogous assertions for the numerical degree-two stack hold with its actual period locus and group $H=R_{\gent}\cap\Orth^+(T_\Co)$. The actual stack morphisms are not equivalences of stacks.
+:::
+
+::: {.proof}
+The complement of the locally finite root arrangement is path connected by the real-codimension-two path argument of @thm:gamma-co-is-the-stack-monodromy. The quotient marking torsor of the arithmetic stack has connected total space, so the endpoint group elements of its loops range over the entire arithmetic group; its defining representation on $T_\Co$ is faithful. This is @lem:orbifold-monodromy-of-a-nonfree-quotient and @thm:quotient-local-system-descent. For the classical polarized locus, path connectedness follows by joining its actual marked objects to Picard-general ones in the local charts and joining their periods by paths in the Picard-general locus, as in @thm:gamma-co-is-the-stack-monodromy. For the actual universal systems the marked-family descent comparison is @thm:coble-vhs-marking-cover, and the marked paths of @thm:gamma-co-is-the-stack-monodromy prove surjectivity of the composed representations, independently of the arithmetic computation. The inertia obstructions in @thm:coble-chamber-stack-presentations rule out the asserted stack equivalences, while the same local system can pull back across such a morphism.
+:::
+
+::: {.lemma #lem:gamma-co-labelled-index title="The principal $S_{10}$-bundle $B\to\bar B$ and the index $10!$"}
+
+Let $B=V/\PGL_3$ and $\bar B=[V/(\PGL_3\times S_{10})]$ be the labelled and unlabelled bases of @not:d2-plane-sextic-base, with the local system $\bT$ of @lem:d2-local-system and the monodromy groups
+$$\Gamma_\Co(B)=\rho\qty{\pi_1(B,s)},\qquad \Gamma_\Co(\bar B)=\rho\qty{\pi_1(\bar B,s)}$$
+of @lem:d2-labelled-base-monodromy and @lem:d2-local-system(4), the base point of $B$ lying over that of $\bar B$. Then
+1. $\Gamma_\Co(B)=\Gamma_\Co(\bar B)\cap\ker\bar\rho$.
+2. $[\Gamma_\Co(\bar B):\Gamma_\Co(B)]=\abs{\bar\rho\qty{\Gamma_\Co(\bar B)}}$, and $\bar\rho(\Gamma_\Co(\bar B))=\Theta$; so this index is $\abs{\Theta}=10!=3\,628\,800$ (@prop:gamma-co-geometric-bound(2), @lem:relabelling-discriminant-action(3)).
+:::
+
+::: {.proof}
+
+The map $B\to\bar B$ is a principal $S_{10}$-bundle of stacks (@lem:d2-labelling-cover), so $\pi_1(B,s)$ is the kernel of the surjection $\pi_1(\bar B,s)\to S_{10}$; the classes $\varepsilon_i$ are permuted by the elements of $S_{10}$ and fixed by no other generator (@lem:d2-local-system(4)).
+
+*First inclusion.* A loop of $\pi_1(B,s)$ acts trivially on the labels; hence it fixes each of the classes $\varepsilon_1,\dots,\varepsilon_{10}$ of @lem:d2-local-system(2), and it fixes $\varepsilon_0$ on every base. Its monodromy therefore acts trivially on $M$ and on $A_M$, hence, by @lem:coble-discriminant-actions-conjugate, trivially on $A_{T_\Co}$. So $\Gamma_\Co(B)\subseteq\Gamma_\Co(\bar B)\cap\ker\bar\rho$.
+
+*Second inclusion.* Let $\gamma\in\pi_1(\bar B,s)$ with $\rho(\gamma)\in\ker\bar\rho$. Its monodromy acts trivially on $A_{T_\Co}$, hence, by @lem:coble-discriminant-actions-conjugate, trivially on $A_M$. The action of the label permutations on $A_M$ is faithful: $[h/2],[e_1/2],\dots,[e_{10}/2]$ is a $\ZZ/2$-basis of $A_M$, and a permutation $\sigma$ carries $[e_i/2]$ to $[e_{\sigma(i)}/2]$ and fixes $[h/2]$, so distinct permutations give distinct matrices (the same statement is [@YZZ25, Lemma 6.7 and its proof]). Hence $\gamma$ acts trivially on the labels, that is $\gamma\in\pi_1(B,s)$. Hence $\Gamma_\Co(\bar B)\cap\ker\bar\rho\subseteq\Gamma_\Co(B)$.
+
+*The index.* The map $\bar\rho$ carries $\Gamma_\Co(\bar B)$ onto its image, with kernel $\Gamma_\Co(\bar B)\cap\ker\bar\rho=\Gamma_\Co(B)$ by the two inclusions, so
+$$[\Gamma_\Co(\bar B):\Gamma_\Co(B)]=\abs{\bar\rho\qty{\Gamma_\Co(\bar B)}}.$$
+That image is a subgroup of $\Theta$ (@prop:gamma-co-geometric-bound(2)) and it is $\Theta$: the relabelling arrows act on $T_\Co$ by the discriminant classes $\gamma\bar\rho_M(\sigma)\gamma^{-1}$ over all $\sigma\in\mathfrak S_{10}$, and that is $\Theta$ (@lem:relabelling-discriminant-action(3)); equivalently the label permutations are all realized by the monodromy of the unlabelled family. So the index is $\abs{\Theta}=10!$.
+:::
+
+::: {.lemma #lem:d2-monodromy-in-discriminant-kernel title="The labelled family has trivial discriminant action"}
+
+For the actual family on $B$ of @lem:d2-unpolarised-family, the monodromy is contained in $K^+=\widetilde\Orth^+(T_\Co)$. Its projective image is $K^+/\{\pm\id\}$.
+
+:::
+
+::: {.proof}
+The eleven classes in @lem:d2-local-system(2) are global flat sections, span the primitive invariant lattice, and are fixed by transport. The discriminant actions on the two primitive orthogonal lattices in the unimodular K3 lattice agree through their anti-isometry, so the action on $A_{T_\Co}$ is trivial. The Hodge two-plane orientation gives the positive condition. The projective equality is @thm:gamma-co-is-stable, which applies the effective nodal-sextic orbifold theorem.
+:::
+::: {.lemma #lem:d2-arrangement-classes title="The projected roots cutting the nodal-sextic arrangement"}
+
+Use the primitive invariant lattice $M=\ZZ H\perp L$, $L=A_1^{\oplus10}$ and $Q=T_\Co$ inside the unimodular K3 lattice, with $H^2=2$. The arrangement $\mathcal H_{10A_1}$ of [Yu--Zheng--Zhong, *Moduli spaces of sextic curves with simple singularities and their compactifications*, arXiv:2505.16727, Theorem 3.4 and preceding definition, p. 8](https://arxiv.org/pdf/2505.16727) is the union of the restrictions of the mirrors of roots $r\perp H$, $r\notin L$. Write $r=(\lambda+\gamma)/2$ by projection to $L_\QQ\oplus Q_\QQ$. Then $\lambda\in L$, $\gamma\in Q$, and the gluing condition is that the divided classes agree via the anti-isometry from $A_M$ to $A_Q$. In particular
+$$
+\gamma^2=-8+2\sum_{i=1}^{10} n_i^2,\qquad \lambda=\sum_i n_i\ell_i.
+$$
+A nonempty intersection with the type IV domain requires $\gamma^2<0$. Thus only the projected norms $-8,-6,-4,-2$ can give hyperplanes there. The arrangement contains, but is strictly larger than, the short-root arrangement of $Q$.
+
+:::
+
+::: {.proof}
+The two projections have denominator dividing two because the discriminant groups of the primitive invariant and anti-invariant lattices have exponent two. The $H$-coefficient is zero by orthogonality, and $\gamma\ne0$ by primitivity of $L$ (it is a direct summand of the primitive $M$). The equation follows by taking squares. A nonzero vector in a real space of signature $(2,n)$ can be perpendicular to a positive-definite two-plane if and only if its square is negative: the orthogonal complement of such a plane is negative definite, and conversely the complement of a negative vector has positive index two. An isotropic projected vector therefore has no perpendicular period in the domain.
+
+Every short root $\delta\in Q$ itself is an allowed $r$, with $\lambda=0$, $\gamma=2\delta$. For an additional mirror take $\lambda=\ell_1+\ell_2$, of square $-4$. The anti-isometric image of $[\lambda/2]$ lies in the characteristic element's perpendicular of $A_Q$, is nonzero and has quadratic value $1$ modulo $2$. The hyperbolic-plane vector $u=e'-f'\in U(2)\subset Q$ is primitive of square $-4$, and $[u/2]$ is another such nonsingular class. The quadratic form on the characteristic perpendicular is nondegenerate over $\mathbb F_2$ (@lem:coble-discriminant-blocks); Witt extension gives an isometry carrying one nonsingular class to the other, and extend it by the identity on the characteristic line. By Nikulin's surjectivity theorem (@thm:two-elementary-surjectivity, Theorem 3.6.3 of [@Nik80], p. 144), this finite isometry lifts to $\Orth(Q)$. Thus there is a primitive $\gamma$ of square $-4$ with the required glued class. The vector $r=(\lambda+\gamma)/2$ lies in the unimodular lattice, is perpendicular to $H$, and has square $-2$. Its mirror meets the domain and is not a short-root mirror: proportional rational vectors of squares $-4$ and $-2$ would have squared ratio $2$ or $1/2$, impossible for a rational ratio.
+:::
+::: {.lemma #lem:d2-vanishing-reflections title="Short-root mirrors and the sign of local monodromy"}
+
+1. A vector $ah+v$ of $Q=\langle h\rangle\perp E_{10}(2)$ has square $-2$ precisely when $a$ is odd and $v^2=-2(a^2+1)$.
+2. Each such root defines a mirror in $\mathcal H_{10A_1}$, and the additional mirrors are as in @lem:d2-arrangement-classes.
+3. The short-root reflection $s_\delta$ belongs to the stable positive group, and its projective action is realized by a loop of the labelled presentation.
+4. The full short-root group $W(Q)$ is contained in the integral monodromy of the equation-marked cover family of @prop:sign-is-a-loop-of-the-labelled-base.
+
+:::
+
+::: {.proof}
+Squares in $E_{10}(2)$ are multiples of four, which gives (1), and (2) is the preceding lattice lemma. A reflection in a square-minus-two vector is integral and fixes every discriminant class, because its difference on a dual vector is an integral multiple of the root. It preserves the period component by fixing a positive plane pointwise. Its projective image is realized by @thm:gamma-co-is-stable. For a double-cover family extending across the origin as a transverse smoothing of a single ordinary double point, local monodromy is the Picard--Lefschetz reflection [@Huy16, Chapter 7, §5.4, proof of Proposition 5.5]. Part (4) follows from the full equation-marked image in @prop:sign-is-a-loop-of-the-labelled-base.
+:::
+::: {.theorem #thm:gamma-co-is-stable title="The exact projective monodromy of the labelled sextic presentation"}
+
+Let $B=V/\PGL_3$ and $\bar B=[B/S_{10}]$ with the genuine cover family of @lem:d2-unpolarised-family. Put $K^+=\widetilde\Orth^+(T_\Co)$ and $Z=\{\pm\id\}$. Then
+
+1. $\Gamma_\Co(B)\leq K^+$ and $\Gamma_\Co(\bar B)\leq\Gamma_{10A_1}$.
+2. Their projective images are exactly $K^+/Z$ and $\Gamma_{10A_1}/Z$, respectively. In particular the index of $\Gamma_\Co(B)$ in $K^+$ is either one or two, with equality of the groups if and only if $-\id\in\Gamma_\Co(B)$. The analogous conclusion holds on $\bar B$.
+3. On the cover-retaining plane-presentation stacks (labelled and unlabelled) the integral monodromy images are $K^+$ and $\Gamma_{10A_1}$, respectively. A different integral lift of the same projective system on an effective presentation can change the central character; it is not determined by the period map. The particular resultant choice is specified by @lem:d2-unpolarised-family.
+
+:::
+
+::: {.proof}
+The two upper bounds follow from the actual labelled lattice classes and unimodular gluing: the labelled group fixes them, and the unlabelled group permutes the ten exceptional classes, hence has discriminant action in $\Theta$. Orientation of the period plane is preserved. The arithmetic image of the marked $H,\Delta$ stabilizer is $\Gamma_{10A_1}=\Orth^+(Q)\cap\bar\rho^{-1}(\Theta)$ by @thm:gamma-co-sextic-group(2).
+
+The effective unlabelled nodal-sextic quotient is the orbifold of the irreducible type $10A_1$ in [Yu--Zheng--Zhong, arXiv:2505.16727, Theorem 3.4, p. 8, Proposition 6.5(i), Proposition 6.6, p. 24, and Lemma 6.7, p. 25](https://arxiv.org/pdf/2505.16727). Its irreducible nodal hypothesis holds by the definition of $V$; the lattice $P=\langle H\rangle\oplus A_1^{10}$ and the $S_{10}$ action on its discriminant are exactly those of @lem:d2-local-system. The cited statements prove an isomorphism of effective orbifolds
+$$
+\bar B\cong[(D^+\setminus\mathcal H_{10A_1})/(\Gamma_{10A_1}/Z)].
+$$
+The stack quotient on the right has a connected manifold as its covering atlas: a locally finite union of proper complex hyperplanes has path-connected complement in the domain. For example one can join two points in coordinate balls by a two-segment path avoiding the measure-zero cones over the real codimension-two strata, as in @thm:gamma-co-is-the-stack-monodromy. Given any group element, choose such a path between a base period and its translate; using the corresponding endpoint group arrow defines an orbifold loop. Thus the map from the orbifold fundamental group onto the effective arithmetic group is surjective.
+
+To compute the projective transport of the family, locally mark its cohomology and lift its period to the domain. The actual period maps are the ones of Theorem 3.4 by the minimal resolution of the double plane; on overlaps the lifts differ by the change-of-marking isometries. Projectively these are exactly the transition elements in the effective orbifold period map of Proposition 6.5(i). At a special fibre the comparison of isotropy is the one in Proposition 6.1 and Proposition 6.5, where the cover's deck transformation is divided out on both sides. Equivalently, a loop lifts in the projective marking cover to its period path with the same endpoints, so the arithmetic quotient's endpoint element is the projective class of actual transport. This proves projective surjectivity.
+
+The $S_{10}$-cover $B\to\bar B$ has kernel on fundamental groups precisely the loops preserving the labels. Under the projective representation that permutation is the discriminant action in $\Theta$, since the invariant classes are permuted faithfully on $A_M$ (Lemma 6.7), and the discriminant gluing agrees with the action on $Q$. The kernel of the map $\Gamma_{10A_1}/Z\to\Theta$ is $K^+/Z$, because $Z$ acts trivially on the exponent-two discriminant group. Projective surjectivity on $\bar B$ therefore gives projective surjectivity on $B$. If $L$ is either integral image inside its asserted ambient group $G$, the equality of projective images means $LZ=G$, so $[G:L]=[Z:L\cap Z]$, either one or two.
+
+The cover-retaining plane-presentation stack is the $\mu_2$-gerbe of @lem:d2a-moduli-stack. Its actual cohomology transport includes the projective image just computed and the deck inertia acting by $-\id$ on $Q$. It also satisfies the same integral upper bound. Hence its image is the entire specified ambient group. This proves (3). In fact if a cover on the effective base has representation $\rho$, twist that cover by the $\mu_2$-torsor defined by the character $\det\circ\rho$; the new representation is $\gamma\mapsto(\det\rho(\gamma))\rho(\gamma)$. Since $\rank Q=11$ is odd, this lift has determinant $+1$ and cannot contain $-\id$. It still has the same full projective image. The torsor is an ordinary two-sheeted topological cover with its induced holomorphic structure on the analytic base (or a finite étale cover by the Riemann existence theorem on the complex algebraic base); descent of the double-cover algebra gives the twisted genuine family. In the unlabelled case perform the twist on the effective stack. Thus a full integral image is not a consequence of the projective image, even when the cover has been constructed globally.
+:::
+::: {.remark #rmk:gamma-co-is-stable-context title="The remaining integral question on the effective presentation"}
+
+For the specified square-root family over the effective labelled base, $\Gamma_\Co(B)$ has index one or two in $\widetilde\Orth^+(T_\Co)$; equality is equivalent to realization of the central sign $-\id$ (@qst:gamma-co-sign-is-realised). The cover-retaining presentation stack and the equation-marked base have full stable integral image (@thm:gamma-co-is-stable).
+:::
+::: {.remark #rmk:d2-marked-moduli-and-the-sign title="Marked moduli, projective transport and deck inertia"}
+
+The marked-family path theorem @thm:gamma-co-is-the-stack-monodromy computes the monodromy of the actual unmarked Coble stack; @cor:coble-invariant-marking-monodromy computes the invariant-marked image. The effective plane-presentation orbifold has the projective holonomy of @thm:gamma-co-is-stable. The cover-retaining presentation has deck inertia acting as $-\id$; the effective quotient does not. The construction and descent of a genuine chosen cover on the effective base, including its square-root line, are in @lem:d2-unpolarised-family.
+:::
+::: {.remark #rmk:d2-routes-for-the-equality title="Projected roots and the central sign"}
+
+The projected-root arrangement strictly contains the short-root arrangement (@lem:d2-arrangement-classes). Its additional mirror has negative norm. The scalar loop on the equation-marked base realizes the deck sign (@prop:sign-is-a-loop-of-the-labelled-base); its projection to the effective base is constant.
+:::
+::: {.remark #rmk:gamma-co-orbifold-obstruction title="The effective period orbifold"}
+
+The nodal-sextic orbifold theorem of [@YZZ25, Propositions 6.5--6.6, p. 24] identifies the projective monodromy of @thm:gamma-co-is-stable. Its effective quotient divides out $\{\pm\id\}$.
+:::
+::: {.question #qst:gamma-co-sign-is-realised title="The remaining sign for the particular resultant cover on the effective presentation"}
+
+
+Research: [research#663](https://github.com/dzackgarza/research/issues/663).
+
+Does the specified resultant-square-root family of @lem:d2-unpolarised-family realize $-\id$ on a loop of $B$? By @thm:gamma-co-is-stable, its index in $\widetilde\Orth^+(T_\Co)$ is one if so, two otherwise. Determine also whether each short-root reflection is realized with its integral sign by a loop of this family, and identify the local monodromy signs at its mirrors.
+:::
+
+::: {.proposition #prop:sign-is-a-loop-of-the-labelled-base title="The equation-marked family realizes the full stable positive group"}
+
+Let $\widehat V\to V$ be the $\mathbb C^*$-torsor of nonzero sextic equations in the tautological line, retaining the node labels. Define its actual K3 family by the blow-up of the ten nodes and the double-cover multiplication given by the pulled-back tautological equation. Its integral monodromy on $Q$ is $\widetilde\Orth^+(Q)$, including $-\id$.
+
+:::
+
+::: {.proof}
+The tautological section trivializes the base line on $\widehat V$, so the half-line is the relative anticanonical line and the family is globally defined. The invariant labelled classes are fixed and transport preserves orientation, giving the stable positive upper bound. The maps $\widehat V\to V\to B$ are locally trivial with connected fibres $\mathbb C^*$ and $\PGL_3$. Thus their maps on fundamental groups are onto: lift a base loop and close it by a path in the fibre. All genuine cover lifts of this plane family have identical projective transport, since they differ locally by the central deck sign, and their quotient and branch are the same. Therefore @thm:gamma-co-is-stable(2) gives the full projective image on $\widehat V$.
+
+For a fixed sextic equation $F$, the loop of equations $tF$ with $|t|=1$ is a loop of $\widehat V$ fixing the labelled nodes. Over the double cover $t=u^2$ it trivializes by scaling the covering coordinate by $u$; the path from $u=1$ to $u=-1$ therefore has monodromy the deck involution, which acts as $-\id$ on $Q$. Together with projective surjectivity this proves full integral image. The loop is constant after projecting to $V$ or $B$.
+:::
+::: {.remark #rmk:the-sign-is-a-loop-not-a-missing-sign title="The sign distinguishes a chosen lift from its effective period quotient"}
+
+The sign on the cover-retaining stack and equation-marked base is established by @thm:gamma-co-is-stable and @prop:sign-is-a-loop-of-the-labelled-base. On the effective labelled base the index is at most two because the projective image is the full stable projective group. Its integral equality is equivalent to @qst:gamma-co-sign-is-realised. The arithmetic identity $-\id\in W(T_\Co)$ is @thm:coble-block-sign-in-w.
+:::
+::: {.remark #rmk:no-loop-carries-the-sign-is-another-base title="Different bases and the projective period map"}
+
+The projective action of $-\id$ is trivial. The scalar loop over the nonzero-equation base realizes $-\id$ in integral transport, and the cover-retaining presentation has it as inertia (@prop:sign-is-a-loop-of-the-labelled-base; @thm:gamma-co-is-stable).
+:::
+::: {.proposition #prop:gamma-co-geometric-bound title="The discriminant image on each base"}
+
+Let $\Gamma_\Co(B)$ and $\Gamma_\Co(\bar B)$ be the monodromy groups of the labelled and unlabelled bases of @def:coble-family-unpolarized, and $\Gamma_\Co$ that of the moduli stack (@def:gamma-co-groups(1)).
+
+1. On the labelled base $B$, $\Gamma_\Co(B)\subseteq\widetilde\Orth^+(T_\Co)$, so $\bar\rho(\Gamma_\Co(B))=\theset{1}$ (@thm:gamma-co-is-stable(1)).
+2. On the unlabelled base $\bar B$, $\bar\rho(\Gamma_\Co(\bar B))\subseteq\Theta\definedas\gamma\,\bar\rho_M(\mathfrak S_{10})\,\gamma^{-1}$, where $\gamma\colon A_M\to A_N(-1)$ is the gluing isometry of @lem:coble-discriminant-actions-conjugate and $\mathfrak S_{10}$ permutes $e_1,\dots,e_{10}$ and fixes $e_0$. The group $\Theta$ is isomorphic to $\mathfrak S_{10}$, of order $10!$, and is a proper subgroup of $\Orth(q_{T_\Co})$ of index $2^{13}\cdot3\cdot17\cdot31=12\,951\,552$.
+:::
+
+::: {.proof}
+
+(1) is @thm:gamma-co-is-stable. For (2), a point of $\bar B$ is a sextic together with its ten nodes as a set (@not:d2-plane-sextic-base), so the class $e_0=f^*H$ of the pullback of a line is the value of a global section of $\bV|_{\bar B}$, while the ten classes $e_1,\dots,e_{10}$ are permuted. A monodromy operator therefore fixes $e_0$ and acts on $M$ by an element of $\mathfrak S_{10}$, and @lem:coble-discriminant-actions-conjugate gives $\bar\rho(\Gamma_\Co(\bar B))\subseteq\gamma\bar\rho_M(\mathfrak S_{10})\gamma^{-1}$. That $\Theta\cong\mathfrak S_{10}$, and its index, is the computation of the same paragraph: the classes $[e_i/2]$, $i\ge1$, are permuted among themselves and $[e_0/2]$ is fixed, so $\mathfrak S_{10}\to\Orth(q_M)$ is injective (@def:injective-map), $|\Theta|=10!$, and $[\Orth(q_{T_\Co}):\Theta]=\abs{\Orth(q_{T_\Co})}/10!=2^{13}\cdot3\cdot17\cdot31$ by @prop:coble-discriminant-group.
+:::
+
+::: {.remark #rmk:gamma-co-coarse-space title="The universal cover family does not descend to the coarse variety"}
+
+The universal K3 cover family does not descend to the intrinsic period variety $M_\Co$, whereas the presentation space $B\cong B_{\mathrm{pts}}$ carries its specified family (@rmk:d2-what-is-open(1)); @thm:gamma-co-is-full computes the tautological monodromy on the arithmetic stack and its pullback to the actual stack. Both images equal $\Orth^+(T_\Co)$, and neither is $\Gamma_\Co(B)$.
+:::
+
+::: {.lemma #lem:d2a-family-is-yzz title="The D2a family is the family $X_F$ of Yu--Zheng--Zhong"}
+
+Let $\bar B$ be the unlabelled base of @def:coble-family-unpolarized(2), let $\mcx\to\mcs\to\bar B$ be the family of @lem:d2-unpolarised-family(3), and let $\bT$ be the local system of @lem:d2-local-system. Let $T=10A_1$, let $\mcv_T$ be the space of sextics of type $T$ and $\mcm_T=\mcv_T/\PGL_3$ [@YZZ25, §2.1], and let $Q_F=P_F^{\perp\Lambda_F}$ be the local system of [@YZZ25, §3.1]. Then the family $\mcx\to\mcs\to\bar B$ and the family $X_F\to\mcv_T$ of [@YZZ25, §2.3] have the same base up to labelling, the same fibres, and stalkwise the same lattice with the same generators; the local system $\bT$ has stalk (@def:stalk) $Q_F$ and the generating classes $H_F,\ell_1,\dots,\ell_{10}$ of [@YZZ25, §3.1]. Their projective equivariant comparison is @thm:gamma-co-is-stable; an integral comparison also requires equality of the central characters.
+:::
+
+::: {.proof}
+
+*The bases.* A point of $\bar B$ is an irreducible plane sextic with its ten nodes as a set (@not:d2-plane-sextic-base), that is a sextic of the irreducible type $T=10A_1$; a sextic of type $T$ determines its singular set, so forgetting the labelling is a surjection $V\to\mcv_T$ whose fibres are the $10!$ orderings of the nodes, and quotienting by $S_{10}$ and $\PGL_3$ identifies $\bar B$ with $\mcm_T$.
+
+*The fibres.* For a sextic $Z$ of type $T$, [@YZZ25, §2.3] defines $X_F$ as the minimal resolution (@def:minimal-resolution-of-surface-singularity) of the double cover of $\PP^2$ branched along $Z$. The fibre of @lem:d2-unpolarised-family(1) is the double cover of $\Bl_{p_1,\dots,p_{10}}\PP^2$ branched along the proper transform (@def:strict-transform) $C_b$ of $Z$. At a node of $Z$ the double cover has local equation $z^2=xy$, an $A_1$ singularity; blowing up the node replaces it by the exceptional curve, along which the proper transform of $Z$ is smooth of self-intersection $-4$, and the double cover branched along it is smooth there, the exceptional curve lifting to a $(-2)$-curve. That is the minimal resolution of the $A_1$ point, and the minimal resolution is unique, so the two constructions give the same K3 surface with the same covering involution and the same proper transform of $Z$.
+
+*The local systems.* [@YZZ25, §3.1] puts $P_F=\generators{H_F}\oplus L_F$, with $L_F=A_1^{\oplus10}$ generated by the classes of the ten exceptional curves of the resolution and $H_F$ the class of the pullback of a line, and $Q_F=P_F^{\perp\Lambda_F}$. The span $\bM$ of @lem:d2-local-system(2) is generated by the class $\varepsilon_0$ of the pullback of a line and the classes $\varepsilon_1,\dots,\varepsilon_{10}$ of the ten exceptional curves, and $\bT=\bM^{\perp}$. By the identification of the fibres the two generating sets are the same classes of $H^2(X_F)$, so $P_F=\bM$ and $Q_F=\bT$.
+
+
+
+The action of $\PGL_3$ on the labelled base $V$ is free, so $B=V/\PGL_3$ is a space and $\bT$ on $B$ is an ordinary local system of lattices (@lem:d2-plane-sextic-freeness(2)--(3)).
+
+On the unlabelled base, projectivities permuting the nodes give orbifold stabilizers. An integral equivariant comparison there must identify their actions on the cohomology stalks, including the deck sign (@rmk:gamma-co-orbifold-obstruction).
+:::
+
+::: {.theorem #thm:gamma-co-sextic-group title="The sextic base: $\Gamma_{10A_1}=\Orth^+(T_\Co)\intersect\bar\rho^{-1}(\Theta)$, and the two indices"}
+
+Let $T=10A_1$, so that $P=\generators{H}\oplus L$ with $L=A_1^{\oplus10}$ and $Q=P^{\perp\Lkt}=T_\Co$ (@thm:occult-period-map-sextics, @lem:ten-a1-permutation-forces-strictness), and let $\Gamma_{10A_1}\le\Orth(T_\Co)$ be the group of [@YZZ25, §3.1] for that type: the image of $\Orth(\Lkt,\Delta,H)\to\Orth(Q)$, restricted to the subgroup preserving the component $\bD(Q)$. Let $\Theta\le\Orth(q_{T_\Co})$ be the image of the permutations of $e_1,\dots,e_{10}$ fixing $e_0$ (@prop:gamma-co-geometric-bound(2)). Then:
+
+0. The unlabelled base $\bar B$ of @def:coble-family-unpolarized is the moduli stack of sextics of irreducible type $T=10A_1$, with coarse space $\mathcal M_T$, and the stalk (@def:stalk) of the local system $\bT$ of @lem:d2-local-system is the lattice $Q_F$ of [@YZZ25, §3.1] (@lem:d2a-family-is-yzz). The integral *group* identity $\Gamma_\Co(\bar B)=\Gamma_{10A_1}$ on the effective presentation is not a consequence of the stalk comparison; its projective version is proved by @thm:gamma-co-is-stable, for the reason recorded in @rmk:gamma-co-orbifold-obstruction; what holds is $\Gamma_\Co(\bar B)\subseteq\Gamma_{10A_1}$ (@prop:gamma-co-geometric-bound(2)), with the index of $\Gamma_\Co(B)$ in $\Gamma_\Co(\bar B)$ equal to $\abs{\bar\rho(\Gamma_\Co(\bar B))}$ (@lem:gamma-co-labelled-index).
+1. $\Theta\cong\mathfrak S_{10}$ and $|\Theta|=10!=3\,628\,800$.
+2. $\Gamma_{10A_1}=\Orth^+(T_\Co)\intersect\bar\rho^{-1}(\Theta)$.
+3. $[\Gamma_{10A_1}:\widetilde\Orth^+(T_\Co)]=|\Theta|=10!$ and
+$$[\Orth^+(T_\Co):\Gamma_{10A_1}]=\frac{\abs{\Orth(q_{T_\Co})}}{10!}=2^{13}\cdot3\cdot17\cdot31=12\,951\,552 .$$
+4. $\widetilde\Orth^+(T_\Co)\subsetneq\Gamma_{10A_1}\subsetneq\Orth^+(T_\Co)$. The actual effective-family images satisfy $\Gamma_\Co(B)\subseteq\Gamma_\Co(\bar B)\subseteq\Gamma_{10A_1}$ and $[\Gamma_\Co(\bar B):\Gamma_\Co(B)]=10!$ by @lem:gamma-co-labelled-index. Both projective images are the entire corresponding projective groups, by @thm:gamma-co-is-stable. Both integral indices in the corresponding ambient group are equal and at most two. The unmarked stack has the full positive group, and is not the unlabelled presentation.
+:::
+
+::: {.proof}
+
+(0). A point of $\bar B$ is an irreducible plane sextic with its ten nodes as a set (@not:d2-plane-sextic-base), which is the datum of a sextic of the irreducible type $T=10A_1$ in the sense of [@YZZ25, §2.1]; reducible sextics with ten nodes form a different type and are not points of $\bar B$. By @lem:d2a-family-is-yzz the two families have the same base, the same fibres and stalkwise the same lattice.
+
+By [@YZZ25, Thm. 3.4] the period map induces an isomorphism $\mathcal M_T\cong\Gamma_T\backslash(\bD_T-\mathcal H_T)$ of *coarse spaces*, and by [@YZZ25, Prop. 6.6] with [@YZZ25, Prop. 6.5] the period map preserves orbifold structures on the quotient $P\Gamma_T\backslash(\bD_T-\mathcal H_T)$ of [@YZZ25, Thm. 1.1].
+
+$P\Gamma_T=\Gamma_T/\{\pm\id\}$, and [@YZZ25, §6.1] states that $P\Gamma_T\backslash(\bD_T-\mathcal H_T)$ is a *different orbifold* from $\Gamma_T\backslash(\bD_T-\mathcal H_T)$: $-\id$ acts trivially on $\bD_T$, so it lies in every point stabilizer (@def:group-orbit) of the second and in none of the first. The lattice local system cannot be carried across that comparison either, because $-\id$ acts on the fibre $Q_F=T_\Co$ as $-\id$ (@prop:coble-discriminant-group) and not as the identity; an orbifold local system with fibre $Q_F$ therefore does not descend to $P\Gamma_T\backslash(\bD_T-\mathcal H_T)$. So the cited orbifold statement is a statement about the *period*, and it does not identify the monodromy group of $\bT$ with $\Gamma_T$. The integral sign is the question @qst:gamma-co-sign-is-realised.
+
+(1) is @prop:gamma-co-geometric-bound(2).
+
+(2), *the inclusion $\subseteq$.* By [@YZZ25, §3.1] an element of $\Orth(\Lkt,\Delta,H)$ preserves $H$ and the set $\Delta=\theset{r_1,\dots,r_{10}}$ of the ten classes of the resolution. Hence its restriction to $P$ lies in $\Orth(P,H,\Delta)$, which is $\operatorname{Aut}(\Delta)\cong\mathfrak S_{10}$ and acts on $A_P\cong\ZZ/2\times(\ZZ/2)^{10}$ by permuting the ten generators $[r_i/2]$ and fixing $[H/2]$ [@YZZ25, Lemma 6.7]. By @lem:coble-discriminant-actions-conjugate the discriminant action on $Q=T_\Co$ is $\gamma\bar\rho_P(\psi)\gamma^{-1}$ for $\psi$ the restriction to $P$, so it lies in $\Theta$. That gives the inclusion into $\bar\rho^{-1}(\Theta)$; the inclusion into $\Orth^+(T_\Co)$ is the restriction to the component in the definition of $\Gamma_{10A_1}$ [@YZZ25, §3.1].
+
+(2), *the inclusion $\supseteq$.* Let $\varphi\in\Orth^+(T_\Co)$ with $\bar\rho(\varphi)\in\Theta$. By [@YZZ25, Lemma 6.7] the map $\Orth(P,H,\Delta)\to\Orth(A_P)$ has image $\gamma^{-1}\Theta\gamma$, so there is $\psi\in\Orth(P,H,\Delta)$ with $\bar\rho_P(\psi)=\gamma^{-1}\bar\rho(\varphi)\gamma$; equivalently $\bar\rho(\varphi)=\gamma\bar\rho_P(\psi)\gamma^{-1}$, which by @lem:coble-discriminant-actions-conjugate is the condition that the pair $(\psi,\varphi)$ preserve the gluing subgroup of $P\oplus Q$ in $\Lkt$. By Nikulin's criterion [@Nik80, Cor. 1.5.2], which is @thm:automorphism-lifting-criterion, the pair then extends to an isometry $g\in\Orth(\Lkt)$ with $g|_P=\psi$ and $g|_Q=\varphi$. Since $\psi$ preserves $H$ and permutes $\Delta$, so does $g$; hence $\varphi$ is the restriction of an element of $\Orth(\Lkt,\Delta,H)$, and $\varphi\in\Gamma_{10A_1}$ because the restriction map $\Orth(\Lkt,H,\Delta)\to\Gamma_{10A_1}$ is an isomorphism: condition (ii) of [@YZZ25, Prop. 6.5], which holds for the irreducible nodal type $10A_1$ by [@YZZ25, Prop. 6.6].
+
+(3). By @thm:two-elementary-surjectivity the map $\bar\rho\colon\Orth(T_\Co)\to\Orth(q_{T_\Co})$ is onto, its hypotheses being that $T_\Co$ is even, indefinite and $2$-elementary, which it is: $T_\Co=\generators{2}\oplus E_{10}(2)$ of signature $(2,9)$ (@prop:coble-period-domain(2)). The kernel $\ker\bar\rho$ contains the reflection $s_\zeta$ in a primitive vector $\zeta$ of square $2$, and $s_\zeta\notin\Orth^+(T_\Co)$ (@prop:gamma-co-reflective-set(2)); so of the two cosets of $\ker\bar\rho$ over a class $g\in\Orth(q_{T_\Co})$ one lies in $\Orth^+$, and $\bar\rho$ maps $\Orth^+(T_\Co)$ onto $\Orth(q_{T_\Co})$. Hence $\Orth^+(T_\Co)\intersect\bar\rho^{-1}(\Theta)\to\Theta$ is onto with kernel $\Orth^+(T_\Co)\intersect\ker\bar\rho=\widetilde\Orth^+(T_\Co)$, so the first index is $|\Theta|=10!$, and the second is $|\Orth(q_{T_\Co})|/10!$ with $|\Orth(q_{T_\Co})|$ from @prop:coble-discriminant-group.
+
+(4). The relative index of the presentation groups is $10!$ by @lem:gamma-co-labelled-index, which follows from the faithful permutation action on the invariant discriminant and the connected label cover. The arithmetic index of $\Gamma_{10A_1}$ over the stable group is also $10!$ by (3). Hence the two remaining indices are equal by multiplicativity of subgroup indices. Their bound and projective equality are @thm:gamma-co-is-stable. The distinction from the unmarked stack is @thm:gamma-co-is-the-stack-monodromy.
+:::
+
+::: {.corollary #cor:gamma-co-inclusions title="The actual and presentation monodromy groups"}
+
+1. The effective labelled family has full stable projective image, integral index at most two in $\widetilde\Orth^+(T_\Co)$; the cover-retaining labelled presentation and the nonzero-equation family have that entire integral group (@thm:gamma-co-is-stable, @prop:sign-is-a-loop-of-the-labelled-base).
+2. The effective unlabelled family has full projective image in $\Gamma_{10A_1}/\{\pm\id\}$ and integral index at most two; its actual cover-retaining presentation stack has integral image $\Gamma_{10A_1}$. The two chosen effective-family images have relative index $10!$ by the discriminant action and the label cover.
+3. The universal unmarked stack has $\Gamma_\Co=\Orth^+(T_\Co)$ and the actual degree-two stack has $\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T_\Co)$, by @thm:gamma-co-is-the-stack-monodromy. The stable quotient is associated instead to the invariant-marked stack (@cor:coble-invariant-marking-monodromy).
+:::
+::: {.remark #rmk:gamma-co-stable-quotient-counts title="Which quotient the stable counts describe"}
+The stable arithmetic quotient has $527$ line orbits and $189\,720$ plane orbits by the integral lifting results @thm:coble-zero-cusp-count(2) and @thm:plane-fibre(3). These describe the arithmetic quotient of the invariant-marked stack image; the unmarked universal image is the full positive group. Since the deck sign is trivial on isotropic sublattices, either integral lift of the full projective image on the effective labelled base gives the same arithmetic subspace-orbit counts.
+:::
+::: {.remark #rmk:gamma-co-d2a title="The presentation groups and the actual stack group"}
+The labelled presentation group lies in $\widetilde\Orth^+(T_\Co)$ and the unlabelled presentation group lies in $\Gamma_{10A_1}$; their relative index is $10!$ (@lem:gamma-co-labelled-index, @thm:gamma-co-sextic-group). The universal stack has monodromy $\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy, even on the classical open substack. The arithmetic quotient by the full orthogonal group identifies the two period components and gives the same arithmetic space as the quotient of one component by the positive group.
+:::
+
+::: {.remark #rmk:gamma-co-status title="Universal groups and the presentation sign"}
+The universal unmarked group is $\Orth^+(T_\Co)$; the actual numerical degree-two group is the positive restricted Enriques stabilizer (@thm:gamma-co-is-the-stack-monodromy). The effective labelled and unlabelled presentation groups have their full projective images by @thm:gamma-co-is-stable, with integral index at most two in the corresponding arithmetic group. Their cover-retaining presentation stacks, and the nonzero-equation labelled family for the first, have the full integral images. The central sign for the specific resultant cover on the effective labelled base is the question @qst:gamma-co-sign-is-realised.
+:::

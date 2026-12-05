@@ -1,0 +1,3 @@
+# Problem
+
+Determine the whole-component/zero-degree Type II conductor pushout on the actual normalized stable families of research#650, including reduced and nonreduced conductor branches where they occur, retained components and markings in both coefficient reductions, and both normalized graph-projection fibres. Do not substitute the positive-degree four-point calculation, a fixed elliptic modulus, an abstract Type II-shaped central pair, or the quarter-singularity/Du Val finite-fibre result. The root must be an actual normalized stable family supplied by the accepted construction, with arbitrary residue-field coefficients and all required markings, and the graph-fibre criterion must be used. Keep the full #650, Type III and unpolarized goals open.

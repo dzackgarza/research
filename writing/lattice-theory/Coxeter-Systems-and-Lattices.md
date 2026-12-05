@@ -75,7 +75,6 @@ The action of $W$ on the affine hyperplane $\{f\in V^{*}\mid f(\delta)=1\}$ is f
 
 This is [@Hum90, §2.6] for the radical and [@Hum90, §6.5] for the affine realization.
 
-Two of the clauses follow from @def:polarization and @def:signature rather than from the citation.
 Since $b$ is negative semidefinite with radical of rank $1$, the quotient $V/\radic(V)$ carries a well-defined form, which is nondegenerate and still negative semidefinite, hence negative definite, of dimension $n-1$.
 Every simple reflection $\sigma_s$ fixes every $x\in\radic(V)$ because $b(x,\alpha_s)=0$ in the reflection formula of @def:coxeter-form. Since the simple reflections generate the action of $W$, the entire radical is fixed pointwise.
 :::
@@ -86,8 +85,6 @@ Let $(W,S)$ be irreducible with $b$ nondegenerate (@def:polarization), and set
 $$
 C=\{\lambda\in V\mid b(\lambda,\alpha_s)<0\ \text{for all}\ s\in S\}.
 $$
-
-Two conditions on $(W,S)$ are used below, and they cut out different classes.
 
 - *The signature (@def:signature) condition.* The form $b$ is hyperbolic, equivalently of Lorentzian signature, when its signature is $(1,n-1,0)$; this is @def:definiteness, and it is the condition under which a lattice is called hyperbolic.
   The term *Lorentzian* for a form with exactly one positive square is the usage of [@CS10, Ch. 27].
@@ -103,7 +100,7 @@ The condition on $C$ is a further restriction, and the two classes differ: hyper
 
 ::: {.proposition #prop:hyperbolic-covolume title="Covolume"}
 
-Give the homogeneous space $O(V,b)/W$ the measure induced by the Haar measure of the real Lie group (@def:real-lie-group) $O(V,b)$.
+Assume that $(W,S)$ is irreducible and $b$ is nondegenerate. Give the homogeneous space $O(V,b)/W$ the measure induced by the Haar measure of the real Lie group (@def:real-lie-group) $O(V,b)$.
 That measure is finite exactly when $b$ is negative definite, in which case $W$ is finite, or when $(W,S)$ is a hyperbolic Coxeter system (@def:hyperbolic-coxeter) in the sense of @def:hyperbolic-coxeter, the condition on the cone (@def:closed-cone) $C$ included [@Hum90, §6.8].
 
 When $b$ has signature (@def:signature) $(1,n-1,0)$, one component of $\{\lambda\in V\mid b(\lambda,\lambda)=2\}$ is a model of hyperbolic space of dimension $n-1$ [@Hum90, §6.8].
@@ -113,10 +110,7 @@ When $b$ has signature (@def:signature) $(1,n-1,0)$, one component of $\{\lambda
 
 The finiteness criterion is [@Hum90, §6.8]: the covolume (@def:covolume) is finite exactly for the finite and the hyperbolic systems, with the cone condition of @def:hyperbolic-coxeter included, and not for the merely Lorentzian ones.
 
-The hyperboloid claim reduces to @def:hyperbolic-model.
-Let $S^{n-1}\subseteq V$ be a component of $\{v\mid b(v,v)=1\}$; the orthogonal projection $v\mapsto v-\tfrac12b(v,v)\lambda$ for $\lambda$ the model point gives a well-defined positive definite metric on each tangent space, and $\{b=1\}$ with it is the hyperboloid model.
-Rescaling by $\lambda\mapsto\sqrt2\,\lambda$ identifies $\{b=2\}$ with $\{b=1\}$ up to the constant factor $2$, and a homothety is an isometry of the two models up to a constant, so one component of $\{b=2\}$ is the same hyperbolic space.
-Since $b$ has signature $(1,n-1,0)$, its restriction to a tangent space of the hyperboloid is definite, of the opposite sign to $b$ on the model points.
+Choose coordinates in which $b(x,x)=x_0^2-x_1^2-\cdots-x_{n-1}^2$. A component $H$ of $\{x:b(x,x)=1\}$ is the hyperboloid model of @def:hyperbolic-model. At $x\in H$, differentiating the defining equation gives $T_xH=x^\perp$, on which $b$ is negative definite; its Riemannian metric is $-b|_{T_xH}$. The map $x\mapsto\sqrt2x$ carries $H$ to a component of $\{b(x,x)=2\}$. It is an isometry when the latter has tangent metric $-\tfrac12b$. Both components have dimension $n-1$.
 :::
 
 ## Coxeter systems in a lattice {#sec-coxeter-in-lattice}
@@ -153,19 +147,19 @@ are functors to $\mathbf{Lat}_R$.
 
 ::: {.proposition #prop:coxeter-embedding-index title="The index of the root embedding"}
 
-Let $\iota\colon\langle\Phi\rangle\to L$ be a morphism of $\mathbf{Lat}_R$ with $R=\mathbb Z$ and with the two lattices of equal rank.
+Let $\iota\colon\langle\Phi\rangle\to L$ be a morphism of $\mathbf{Lat}_R$ whose underlying module map is injective, with $R=\mathbb Z$ and with the two lattices of equal rank.
 Its index $[L:\iota(\langle\Phi\rangle)]$ of @def:index satisfies
 $$
 \det\qty{b_{\langle\Phi\rangle}}=[L:\iota(\langle\Phi\rangle)]^{2}\det(b_L)
 $$
-by @prop:embedding-index, and equals $1$ exactly when $\iota$ is an isometry.
+by @prop:embedding-index, and equals $1$ exactly when $\iota$ is an isometry. If $\iota$ is primitive, its index is $1$.
 :::
 
 ::: {.proof}
 
-The determinant formula and the criterion are @prop:embedding-index applied to $f=\iota$, which needs only that the two lattices have equal rank.
+The determinant formula and the criterion are @prop:embedding-index applied to $f=\iota$, with its injectivity and equal-rank hypotheses.
 
-For the vanishing, let $Q\definedas L/\iota(\langle\Phi\rangle)$.
+For primitive $\iota$, let $Q\definedas L/\iota(\langle\Phi\rangle)$.
 Primitivity of $\iota$ in the sense of @def:primitive-embedding is exactly that $Q$ is torsion-free, and equal ranks give $\rank Q=\rank L-\rank\langle\Phi\rangle=0$, the ranks being additive in a short exact sequence of finitely generated modules (@def:cyclic-module) over the domain $\ZZ$.
 A finitely generated torsion-free module of rank $0$ is $0$, hence $Q=0$ and $\iota$ is surjective, so it is an isometry by the criterion above.
 :::

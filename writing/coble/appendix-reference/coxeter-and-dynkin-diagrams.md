@@ -8,8 +8,6 @@ Conventions:
 
 ## Classical and affine Dynkin diagrams
 
-The table below lists the labelled classical and affine Dynkin diagrams.
-
 {{< include ../tables/dynkin-diagrams.md >}}
 
 ### Mirror move algorithm

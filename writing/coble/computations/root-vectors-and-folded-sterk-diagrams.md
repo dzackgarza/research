@@ -77,7 +77,6 @@ $s^2_k = w_k + w_{18-k}$, together with $s^2_9 = w_9$ and $s^2_{10} = w_{18}+w_{
 
 ::: {#cons:sterk-3-root-vectors .construction title="Sterk 3: 12 nodes, norms $(-2,-4,-4,-4,-4,-4,-4,-4,-2,-4,-4,-4)$" defines="$w_\alpha$; $I$; $s^3_{11}$; $s^3_{12}$"}
 
-This case uses a composite involution rather than a plain permutation.
 Set
 $$
 w_\alpha(x) = x + \tfrac12\inner{v_{22}}{x}\, v_{22},
@@ -115,7 +114,7 @@ For $j = 1,\dots,5$, the multiset of squares of the nodes of the folded Sterk $j
 
 On the 22-dimensional root space, the $+1$-eigenspace ranks are 12, 12, 12, 14 for Sterk 1, 3, 4, 5 respectively.
 
-## Rank checks
+## Ranks of the root Gram matrices
 
 ::: {.example #ex:gram-ranks-of-root-systems title="Ranks of Gram matrices"}
 
@@ -132,33 +131,35 @@ The vectors $v_1,\dots,v_{22}$ span a sublattice of rank $18$ of $U(2)\oplus E_8
 
 ::: {.proposition #prop:eighteen-two-zero-vinberg-diagram title="The 22 roots give the Vinberg diagram of $(18,2,0)$"}
 
-Put $\epsilon_i = -1$ for $i\in\theset{2,10,17,19,21,22}$ and $\epsilon_i = 1$ otherwise.
-Then $(\epsilon_i v_i,\epsilon_j v_j)\geq 0$ for all $i\neq j$, and the Coxeter--Vinberg diagram (@def:coxeter-vinberg-diagram) of $\epsilon_1v_1,\ldots,\epsilon_{22}v_{22}$ is the diagram of the lattice $(18,2,0)$ in [@AE22, Fig. 4].
+The displayed vectors $v_1,\ldots,v_{22}$, with their displayed signs, integrally generate $L=U(2)\oplus E_8^{\oplus2}$. Under $\alpha_i\leftrightarrow v_{i+1}$ they are the simple roots of the full integral-root reflection chamber in [@AEGS25, §3.4 and Figure 5, pp. 591–592]. All their distinct pairings are nonnegative.
 :::
 
 ::: {.proof}
 
-The nonzero products $(v_i,v_j)$ with $i<j$ are as follows.
+The dual-weight convention in @not:coordinates-on-l-20-2-0 is $(\alpha_i,w_j)=\delta_{ij}$. Pairing the displayed vectors gives precisely the following nonzero off-diagonal entries; all others vanish.
 
-| Value | Pairs $\theset{i,j}$ |
+| Value | Pairs |
 | --- | --- |
-| $1$ | $\theset{1,16}$, $\theset{3,4}$, $\theset{4,5}$, $\theset{5,6}$, $\theset{5,18}$, $\theset{6,7}$, $\theset{7,8}$, $\theset{8,9}$, $\theset{11,12}$, $\theset{12,13}$, $\theset{13,14}$, $\theset{13,20}$, $\theset{14,15}$, $\theset{15,16}$ |
-| $-1$ | $\theset{1,2}$, $\theset{1,17}$, $\theset{2,3}$, $\theset{9,10}$, $\theset{9,19}$, $\theset{10,11}$ |
-| $2$ | $\theset{17,21}$, $\theset{19,21}$ |
-| $-2$ | $\theset{18,22}$, $\theset{20,22}$ |
-| $4$ | $\theset{21,22}$ |
+| $1$ | the $16$-cycle $\{1,2\},\{2,3\},\ldots,\{15,16\},\{16,1\}$, and $\{1,17\},\{5,18\},\{9,19\},\{13,20\}$ |
+| $2$ | $\{17,21\},\{19,21\},\{18,22\},\{20,22\}$ |
+| $4$ | $\{21,22\}$ |
 
-Each pair with a negative product contains exactly one index (@def:index) $i$ with $\epsilon_i = -1$, and each pair with a positive product contains zero or two such indices, so the signs $\epsilon_i$ make every product nonnegative.
-With the conventions of [@AE22, Sec. 3A], two $(-2)$-roots with product $1$ are joined by a single edge, a $(-2)$-root and a $(-4)$-root with product $2$ by a double edge, and the two $(-4)$-roots $v_{21}, v_{22}$ with product $4$ by a thick edge.
-The diagram is therefore the $16$-cycle
-$$
-v_1, v_2, v_3, v_4, v_5, v_6, v_7, v_8, v_9, v_{10}, v_{11}, v_{12}, v_{13}, v_{14}, v_{15}, v_{16},
-$$
-the four vertices $v_{17}, v_{18}, v_{19}, v_{20}$ joined by single edges to $v_1, v_5, v_9, v_{13}$, and the two black vertices $v_{21}, v_{22}$ joined to each other by a thick edge, with $v_{21}$ joined by double edges to $v_{17}, v_{19}$ and $v_{22}$ to $v_{18}, v_{20}$.
-This is the $(18,2,0)$ diagram of [@AE22, Fig. 4], with $v_1, v_5, v_9, v_{13}$ the four corners of its square.
+For example $(v_1,v_2)=1$ and $(v_{18},v_{22})=2$. The diagonal entries are $-2$ for $v_1,\ldots,v_{20}$ and $-4$ for $v_{21},v_{22}$.
+
+The sixteen simple roots visible in the list generate both $E_8$ factors. Modulo these, $v_{17}$ gives $e'$, and $v_{21}=f'-e'$ then gives $f'$. Hence the vectors generate $L$ integrally.
+
+The Gram matrix agrees under $\alpha_i\leftrightarrow v_{i+1}$ with [@AEGS25, §3.4, Figure 5 and relation (3.4), pp. 591–592]. The source roots also generate that nondegenerate lattice. For either generating family, a coefficient vector is an integral relation precisely when its linear combination pairs to zero with every generator. Both relation kernels therefore equal the kernel of their common Gram matrix. Their identified free-module quotients give an integral isometry carrying the published wall roots to the displayed vectors. Transporting the published chamber and its positive-cone component proves completeness.
 :::
 
-The Coxeter diagram of [@AET23, Fig. 1] has $24$ nodes and describes a fundamental chamber of $W(N)$ for $N = U\oplus E_8^{\oplus 2}\oplus A_1$, of rank $19$ and type $(19,1,1)$ [@AET23, §4].
+| Period problem | Hyperbolic cusp lattice | Rank and discriminant group |
+| --- | --- | --- |
+| The divisibility-one cusp of $F_{(2,2,0)}$ | $U(2)\oplus E_8^2$ | $18$, $(\mathbb Z/2)^2$ |
+| Degree-two polarized K3 surfaces, AET | $U\oplus E_8^2\oplus\langle-2\rangle$ | $19$, $\mathbb Z/2$ |
+| Quartic K3 surfaces, Scattone | $U\oplus E_8^2\oplus\langle-4\rangle$ | $19$, $\mathbb Z/4$ |
+
+The first chamber has the $22$ walls above. The degree-two AET chamber has $24$ walls [@AET23, arXiv:1903.09742v3, §4A, Figure 1, p. 22]. Scattone Figure 6.3.1 instead concerns the quartic lattice and its square-$-2$ reflection group. Thus the latter two diagrams are not alternative Gram diagrams for $(18,2,0)$: rank and discriminant already distinguish the lattices. Scattone then asserts a finite-volume six-root completion for all integral reflections, whereas [@AEGS25, Remark 3.15, p. 598] calls that quartic lattice nonreflective. The actual group meant by the latter remark and the six-root completion must be reconciled at @qst:scattone-quartic-reflection-comparison. The stable and full reflection subgroups are different by @lem:quartic-stable-reflections; their effective projective cusp actions must also be specified.
+
+The source graphs themselves also differ. The AET figure has an outer $18$-cycle, six internal vertices and a dotted triangle on vertices $21,22,23$ whose root pairings are $6$ (§4A). Scattone Figure 6.3.1 has an outer $16$-cycle, eight internal vertices and no dotted edges. Their equal total of $24$ vertices does not identify the decorated diagrams.
 
 ::: {.proposition #prop:aegs-toroidal-cusps title="Toroidal cusps of the stable-pair compactification"}
 
@@ -166,4 +167,3 @@ The normalization of $\ofentwo$ is semitoroidal for the semifans (@def:semitoroi
 It is toroidal over the $0$-cusps $2$ and $4$, over the $1$-cusps adjacent to them and over the $1$-cusp $35$, and strictly semitoroidal over the remaining cusps [@AEGS25, Thm. 5.9].
 :::
 
-Related: [CoxIter results for cusp lattices](#sec-coxiter-results-for-cusp-lattices), [computational toolchain and recipe](#sec-computational-toolchain-and-recipe), [lattice and diagram conventions](#sec-lattice-and-diagram-conventions), [cusp-correspondence morphism chain](#sec-cusp-correspondence-morphism-chain).

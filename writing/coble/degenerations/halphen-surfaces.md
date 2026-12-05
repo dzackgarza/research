@@ -57,9 +57,7 @@ The $I_1$ fibre is an irreducible nodal curve; $I_n$ for $n\geq2$ is a
 cycle of $n$ rational curves, with $I_2$ having two intersection points.
 The $III$ fibre has two tangent components and the $IV$ fibre has three
 components meeting at one point [@Mir89, Lecture II, Table (II.3.1)].
-Changing the homology basis conjugates every displayed matrix. In
-particular, the matrices are representatives, not canonical matrices
-attached to the fibre.
+Changing the homology basis conjugates every displayed matrix.
 
 ::: {.question #qst:genus-one-monodromy-types title="How does the genus-one degeneration classification read directly from $M\in\mathrm{SL}_2(\ZZ)$?"}
 Let $M\in\mathrm{SL}_2(\ZZ)$ be the local monodromy around the puncture. After a base change $t=u^e$ making $M^e$ unipotent, what is the nilpotency index of $N=\log(M^e)$? Within each resulting type, which powers of the modular generators $S$, $ST$, or $T$, with which central sign, represent the integral conjugacy class of the original $M$?

@@ -2,22 +2,12 @@
 
 ## Global extension of the Enriques involution
 
-::: {.proposition #prop:enriques-involution-extends title="Extension of the Enriques involution and the classifying morphism"}
+::: {.proposition #prop:enriques-involution-extends title="The retained involution and the induced coarse classifying morphism"}
+Let $B$ be the reduced closure of the Enriques image in the coarse K3 stable-pair compactification. The normalized stack $\mathfrak E$ of [prop:existence-uniqueness-universal-family](https://github.com/dzackgarza/research/blob/main/writing/dissertation/sections/3-part-main-theorem/6-chapter/300-extend-univ-family.md#prop:existence-uniqueness-universal-family) has coarse space $B^\nu$ and carries the stable K3 family with its two commuting labelled involutions. The Enriques action is global on this stack by [thm:global-extension-enriques-involution](https://github.com/dzackgarza/research/blob/main/writing/dissertation/sections/3-part-main-theorem/6-chapter/300-extend-univ-family.md#thm:global-extension-enriques-involution). Its quotient gives the specified Enriques stable models on the divisor-model charts in [@AEGS25, Prop. 4.8 and Cor. 4.9]. The relative comparison with the stable Enriques stack, including the canonical-power conditions, is [qst:enriques-nl-classifying-descent](https://github.com/dzackgarza/research/blob/main/writing/dissertation/sections/3-part-main-theorem/6-chapter/500-descent-semitor.md#qst:enriques-nl-classifying-descent).
 
-Let $B$ be the closure of the image of $\fentwo$ in $\ksbacpt{\fttz}$, and let $(\mcx_B, \eps\mcr_B)\to B$ be the pullback (@def:pullback-square) of the universal family (@def:classifying-object) of KSBA-stable pairs (@def:ksba-compactification).
-Its general fibre is a pair $(X, \eps R)$ of an Enriques K3 surface $X$ and the ramification divisor $R$ of the del Pezzo involution.
-
-1. The Enriques involution (@def:enriques-surface) $\ien$ of the general fibre extends uniquely to an involution of $(\mcx_B, \eps\mcr_B)$ commuting with the del Pezzo involution $\idp$.
-   The quotient is a flat family $(\mcz, \eps\mcr_\mcz)\to B$ over a compact base, which extends the universal family of Enriques surfaces with divisor.
-
-2. The normalization $\normalize{B}$ is a compactification of $\fentwo$ with a universal family of pairs, so there is a classifying morphism $\normalize{B}\to\ksbacpt{\fentwo}$
-
-[@AEGS25, Lem. 2.8 and proof of Thm. 5.9].
-:::
-
-::: {.proof}
-
-The generic involution preserves $R$, hence acts on the relative log canonical algebra that forms the stable model. It therefore extends to the relative $\Proj$ of that algebra. Two extensions agree on a dense open subset and hence everywhere by separatedness; since $\ien$ and $\idp$ commute on the generic fibre, their extensions commute. In characteristic zero, the invariant part of a flat relative coordinate algebra is a direct summand, so the finite quotient remains flat over $B$. The quotient is a family of stable Enriques pairs; over $\fentwo$ it is the original family, which gives the classifying morphism after normalization [@AEGS25, proof of Thm. 5.9].
+The coarse classifying morphism
+$$\phi:B^\nu\longrightarrow\ksbacpt{\fentwo}$$
+is the morphism constructed in [@AEGS25, proof of Thm. 5.9]. It agrees with the polarized Enriques identification on the interior. The tautological family on $\mathfrak E$ does not descend to $B^\nu$ by [prop:enriques-tautological-coarse-nondescent](https://github.com/dzackgarza/research/blob/main/writing/dissertation/sections/3-part-main-theorem/6-chapter/300-extend-univ-family.md#prop:enriques-tautological-coarse-nondescent).
 :::
 
 ## Finiteness of the classifying map
@@ -28,14 +18,14 @@ The classifying morphism
 $$
 \phi\colon \normalize{B} \to \ksbacpt{\fentwo}
 $$
-of @prop:enriques-involution-extends(2), from the normalization $\normalize{B}$ of the Noether--Lefschetz closure (@def:nl-locus-enriques), is finite [@AEGS25, proof of Thm. 5.9].
+of @prop:enriques-involution-extends, from the normalization $\normalize{B}$ of the Noether--Lefschetz closure (@def:nl-locus-enriques), is finite [@AEGS25, proof of Thm. 5.9].
 :::
 
 ::: {.proof}
 
 The normalization of the KSBA compactification (@def:ksba-compactification) dominates its Baily–Borel compactification: at a Type II boundary point, the elliptic modulus can be recovered from the slc Enriques pair. Either its double curve is elliptic, or it is a rational curve with four distinguished $A_1$ points. In the latter case, the double cover of $\PP^1$ branched at those points has the required $j$-invariant [@AEGS25, proof of Thm. 5.9; @AET23, Thm. 3.17].
 
-The normalized KSBA space therefore lies between the semitoroidal compactification (@def:semitoroidal-compactification) determined by the folded semifans $\semifan{F}_k$ and Baily–Borel. The semitoroidal comparison theorem makes its semifans coarsenings $\semifan{G}_k$ of the $\semifan{F}_k$ [@AE23, Thm. 7.18]. If a maximal (@def:maximal-lattice) cone (@def:closed-cone) were lost in a strict coarsening (@def:refinement-coarsening-of-fan), a codimension-one cone of some $\semifan{F}_k$ would parametrize a one-dimensional family of K3 pairs with fewer than the maximal number of double curves while their Enriques quotients had the maximal number. The explicit quotient models have the maximal number of double curves exactly when their K3 covers do [@AEGS25, Prop. 4.8, Cor. 4.9]. Thus the maximal cones (@def:maximal-cone-of-fan) remain distinct, and the classifying morphism is finite by the semitoroidal cone comparison [@AEGS25, proof of Thm. 5.9].
+The normalized KSBA space therefore lies between the semitoroidal compactification (@def:semitoroidal-compactification) determined by the folded semifans $\semifan{F}_k$ and Baily–Borel. The semitoroidal comparison theorem makes its semifans coarsenings $\semifan{G}_k$ of the $\semifan{F}_k$ [@AE23, Thm. 7.18]. If a maximal cone (@def:maximal-cone-of-fan) were lost in a strict coarsening (@def:refinement-coarsening-of-fan), a codimension-one cone of some $\semifan{F}_k$ would parametrize a one-dimensional family of K3 pairs with fewer than the maximal number of double curves while their Enriques quotients had the maximal number. The explicit quotient models have the maximal number of double curves exactly when their K3 covers do [@AEGS25, Prop. 4.8, Cor. 4.9]. Thus the maximal cones (@def:maximal-cone-of-fan) remain distinct, and the classifying morphism is finite by the semitoroidal cone comparison [@AEGS25, proof of Thm. 5.9].
 :::
 
 ::: {.proposition #prop:enriques-semifan-coarsening title="The semifans of the normalized KSBA compactification"}
@@ -44,7 +34,7 @@ Let $\semitorfan = \theset{\semifan{F}_k}_{k=1}^5$ be the generalized Coxeter se
 
 1. The normalization $\normksbacpt{\fentwo}$ dominates the Baily--Borel compactification $\bbcpt{\fentwo}$, and it is the semitoroidal compactification (@def:semitoroidal-compactification) for a collection of semifans $\semifan{G}_k$ that coarsen the $\semifan{F}_k$.
 
-2. If the maximal (@def:maximal-lattice) cones (@def:closed-cone) of the $\semifan{G}_k$ are the maximal cones (@def:maximal-cone-of-fan) of the $\semifan{F}_k$, then $\phi$ is finite.
+2. If the maximal cones (@def:maximal-cone-of-fan) of the $\semifan{G}_k$ are the maximal cones (@def:maximal-cone-of-fan) of the $\semifan{F}_k$, then $\phi$ is finite.
 
 3. A degeneration of $(\mcz, \eps\mcr_\mcz)$ has the maximal number of double curves if and only if the corresponding degeneration of $(\mcx, \eps\mcr)$ does.
 
@@ -78,19 +68,5 @@ with $\nu\circ\psi=\phi$, and $\psi$ is an isomorphism (@def:isomorphism-of-obje
 
 ::: {.proof}
 
-The space $\fentwo=\bD(\ten)/\gent$ is the image of the connected complex manifold $\bD(\ten)$, so it is irreducible.
-The space $\ksbacpt{\fentwo}$ is a compactification of $\fentwo$: it is the closure of $\fentwo$ in the moduli space of KSBA-stable pairs, and $\fentwo$ is open in it [@AEGS25, Def. 2.10].
-So $\ksbacpt{\fentwo}$ is irreducible.
-The space $B$ is the closure of the image of $\fentwo$ in $\ksbacpt{\fttz}$, so it is irreducible too, and its normalization $\normalize{B}$ is an integral normal variety [@stacks-035Q, (1)].
-The space $\normalize{B}$ is a compactification of $\fentwo$ that carries a universal family (@def:classifying-object) of pairs extending the universal family of Enriques pairs over $\fentwo$ (@prop:enriques-involution-extends, [@AEGS25, proof of Thm. 5.9]).
-Over the open subset $\fentwo\iscontainedin\normalize{B}$, the morphism $\phi$ classifies the universal family of Enriques pairs, so it restricts to the open embedding $\fentwo\injects\ksbacpt{\fentwo}$.
-
-The image of $\phi$ therefore contains the dense subset $\fentwo$, so $\phi$ is dominant.
-By the universal property of normalization [@stacks-035Q, (4)], $\phi$ factors uniquely as $\phi=\nu\circ\psi$.
-The morphism $\phi$ is finite (@thm:classifying-map-finite) and $\nu$ is separated, so $\psi$ is finite [@stacks-035D].
-
-The space $\fentwo$ is normal: it is the open stratum $V_0$ of its Baily--Borel compactification, which is a normal analytic space (@thm:baily-borel-compactification).
-So $\nu$ is an isomorphism over $\fentwo$, and $\psi$ restricts to an isomorphism of the dense open subset $\fentwo$ of $\normalize{B}$ onto the dense open subset $\nu^{-1}(\fentwo)$ of $\normksbacpt{\fentwo}$.
-Hence $\psi$ is birational.
-The variety $\normksbacpt{\fentwo}$ is normal, so the finite birational morphism $\psi$ is an isomorphism by @thm:zariski_main_theorem.
+The relevant connected arithmetic quotient is irreducible and normal. Its reduced closure and the reduced closure $B$ of its image are irreducible. The morphism $\phi$ is finite by @thm:classifying-map-finite and agrees on the dense interior with the original degree-two moduli identification [@AEGS25, Lem. 2.8 and proof of Thm. 5.9]; hence it is birational. Since $B^\nu$ is normal, finite birationality identifies it with the normalization of its target. Explicitly, on affine charts $A\subset D\subset\Frac A$, the algebra $D$ is finite over $A$ and integrally closed, so it equals the integral closure of $A$. This gives the unique isomorphism $\psi$ and its compatibility with $\phi$.
 :::

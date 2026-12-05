@@ -21,8 +21,6 @@ For each cusp, $\ell$ is the ordered vector of integral-affine edge lengths of t
 | Sterk 2 | $(4,1,2,1,2,1,2,1,2,0,2,1,2,1,2,1,2,1,4)$ | $C_2$ | $\begin{psmallmatrix}-1&0\\0&1\end{psmallmatrix}$ |
 | Sterk 3 | $(2,2,2,2,2,2,2,4,2,4,2,2,2,2,2,2,24,6,30,6)$ | $C_2$ | $\begin{psmallmatrix}0&1\\1&0\end{psmallmatrix}$ |
 
-Sterk 4 and Sterk 5 were never plotted.
-
 ## Boundary direction vectors
 
 - For $(18,2,0)$: 16 primitive directions running from $(1,-1)$ around to $(1,-2)$, plus 4 surgery directions.
@@ -31,13 +29,27 @@ Sterk 4 and Sterk 5 were never plotted.
 
 The Coble $0$-cusp maps to the $0$-cusp $(18,0,0)_1$ of $\fttz$ (@lem:cusp_map_dP).
 
-::: {#qst:rank-of-projected-root-vectors .question title="The rank of the projected root vectors"}
+::: {#qst:rank-of-projected-root-vectors .question title="Root coefficient spaces, fixed lattices, and polygon parameters"}
 
-The integral-affine plots for Sterk 4 and Sterk 5 project the root vectors to a space of rank $10$; the projected vectors span a space of rank $11$.
-The $+1$-eigenspaces of [Explicit root vectors and the folded Sterk diagrams](#sec-root-vectors-and-folded-sterk-diagrams) have ranks $12, 12, 12, 14$; whether their image has rank $10$ is open.
+
+Research: [research#785](https://github.com/dzackgarza/research/issues/785).
+
+Let $R=(r_i)_{i\in I}$ be the specified ordered ambient root family and let
+$c:\QQ^I\to V$ send the $i$th basis vector to $r_i$, where $V$ is the actual rational cusp lattice. For an involution $\sigma$ of $V$ and an action $P$ on the coefficient space, first prove $cP=\sigma c$. An involution which is composed with a root reflection need not act as a permutation of the displayed simple roots.
+
+When $c$ is surjective and $cP=\sigma c$, taking invariants over $\QQ$ gives
+$$
+0\longrightarrow(\ker c)^P\longrightarrow(\QQ^I)^P
+\xrightarrow{c}V^\sigma\longrightarrow0.
+$$
+Indeed, average any preimage of a fixed vector by $(1+P)/2$. Therefore
+$\dim V^\sigma=\dim(\QQ^I)^P-\dim(\ker c)^P$.
+The five actual fixed cusp lattices in [@AEGS25, §3.7, Lemmas 3.9--3.11 and Corollary 3.12] have rank $10$. An image in one of those rational spaces cannot have rank $11$. The archived figures $12,12,12,14$ and the reported rank $11$ must therefore be reconciled with the exact coefficient spaces, relation subspaces, involutions and maps used.
+
+Determine these maps and their integral saturation for all five cases, and prove the correspondence between the admissible polygon/surgery cone and the invariant monodromy cone, including its dimensions, lattice, boundary faces and nonnegativity conditions.
 :::
 
-## The plotting procedure
+## Constructing the polygon
 
 ::: {#cons:polygon-from-boundary-directions .construction title="From directions to a polygon with symmetry" defines="$\ell_i$; $p_i$; $\operatorname{Aut}(P)$"}
 
@@ -52,4 +64,3 @@ The $+1$-eigenspaces of [Explicit root vectors and the folded Sterk diagrams](#s
 5. Recentre at the centroid and call `restricted_automorphism_group(output="matrix")` to obtain $\Aut(P)$.
 :::
 
-Related: [Toolchain and recipe for a hyperbolic 2-elementary lattice](#sec-computational-toolchain-and-recipe), [CoxIter results for the Sterk cusps and the 0-cusp lattices](#sec-coxiter-results-for-cusp-lattices).

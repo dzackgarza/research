@@ -148,7 +148,7 @@ The Jordan type of the monodromy in any basis of $H^1(X_t,\CC)$ is one Jordan bl
 
 ::: {.proof}
 
-The monodromy is induced by parallel transport (@cons:calculus-transport) along a loop (@def:based-loop) in the base, which is a homeomorphism of the fiber (@def:fiber-cofiber).
+The monodromy is induced by parallel transport (@rmk:calculus-flat-analytic) along a loop (@def:based-loop) in the base, which is a homeomorphism of the fiber (@def:fiber-cofiber).
 It therefore preserves $H_1(X_t,\ZZ)\cong\ZZ^2$ and $H^1(X_t,\ZZ)$, and its matrix in a $\ZZ$-basis of either lies in $\GL_2(\ZZ)$.
 The matrix $T$ of @ex:legendre-monodromy has the entry $2\pi i\notin\ZZ$.
 The second statement is @cor:pf-unipotent-monodromy(3) applied to the single Jordan block of $T$.
@@ -186,14 +186,26 @@ For the integral matrix, let $\zeta$ act on $H_1(C,\ZZ)$ by transport $T$. The r
 
 The monodromy of a projection of a fixed plane curve and the fundamental group of its ambient complement are different constructions from the integral local system of a family. For a plane curve defined over $\QQ$ or an embedded number field, the [Sage Zariski--van Kampen implementation](https://doc.sagemath.org/html/en/reference/curves/sage/schemes/curves/zariski_vankampen.html) computes braid monodromy for a projection and constructs a finite presentation of the affine or projective complement group. [SIROCCO2](https://github.com/miguelmarco/sirocco2) supplies certified root continuation along the paths used by Sage's `followstrand` and `braid_monodromy`; `fundamental_group_from_braid_mon` converts the braids to a presentation. The projection, geometric basis of loops, factor labels, vertical components and affine versus projective ambient space are part of the input or output data, not interchangeable presentation choices.
 
-The original lattice-research Sirocco investigation recorded a local Sage run for $f=x^2+y^3$ giving the braid $(s_1s_0)^2$ and the affine complement presentation
+For $f=x^2+y^3$, a positive loop $x(t)=e^{2\pi it}$ about the origin moves the three roots by $y(t)=e^{4\pi it/3}y(0)$. Their braid is therefore conjugate to $(s_1s_0)^2$ in the three-strand braid group. The [Sage documentation, `fundamental_group` examples](https://doc.sagemath.org/html/en/reference/curves/sage/schemes/curves/zariski_vankampen.html#sage.schemes.curves.zariski_vankampen.fundamental_group), gives the affine complement presentation
 $$
 \langle a,b\mid b^{-1}a^{-1}b^{-1}aba=1\rangle
 =\langle a,b\mid aba=bab\rangle.
 $$
-The projective completion has complement group cyclic of order three, as recorded in the linked Sage documentation. These are not isomorphic: abelianizing the affine presentation gives the single relation $a=b$ on two free abelian generators, hence $\ZZ$. The original [backend mapping and probe](https://github.com/dzackgarza/research/blob/main/archives/provenance/lattice-research/historical-branches/migrate-memories-to-iwe2/.agents/plans/features/FEATURE-GEOMETRY-CATEGORY-INTERFACES/specs/SPEC-SIROCCO-ZARISKI-VANKAMPEN-BACKEND-MAPPING.md) did not implement a public mathematical complement-group operation; that requirement is [sage-extensions #628](https://github.com/dzackgarza/sage-extensions/issues/628).
+The projective completion has complement group cyclic of order three, as recorded in the linked Sage documentation. These are not isomorphic: abelianizing the affine presentation gives the single relation $a=b$ on two free abelian generators, hence $\ZZ$.
 
-For a smooth compact complex curve $C$, choose an integral homology basis and a basis of holomorphic differentials. The period map into $H^0(C,\Omega_C^1)^\vee$ sends a cycle to the functional given by integration. The quotient by the integral period lattice is the Jacobian; integrating degree-zero divisors along paths gives the Abel--Jacobi map modulo periods. The [Sage RiemannSurface implementation](https://doc.sagemath.org/html/en/reference/curves/sage/schemes/riemann_surfaces/riemann_surface.html) supplies lifted homology from a plane model, holomorphic differentials, numerical period integrals, and Abel--Jacobi evaluation. Its numerical searches for endomorphisms, homomorphisms and symplectic isomorphisms of period lattices supply candidates, not proofs of exact morphisms or integral transport in a family. The original [Jacobian and period-lattice specification](https://github.com/dzackgarza/research/blob/main/archives/provenance/lattice-research/historical-branches/migrate-memories-to-iwe2/.agents/plans/features/FEATURE-GEOMETRY-CATEGORY-INTERFACES/specs/SPEC-CURVE-JACOBIAN-PERIOD-LATTICE-OWNERSHIP.md) distinguishes these outputs from exact mathematical maps. Its computational requirements are [sage-extensions #629](https://github.com/dzackgarza/sage-extensions/issues/629).
+For a smooth compact connected complex curve $C$, integration defines an embedding
+$$
+\Phi\colon H_1(C,\ZZ)\longrightarrow H^0(C,\Omega_C^1)^\vee,
+\qquad
+\Phi(\gamma)(\omega)=\int_\gamma\omega.
+$$
+Its image $\Lambda_C$ is the integral period lattice, and the Jacobian is
+$$
+J(C)=H^0(C,\Omega_C^1)^\vee/\Lambda_C.
+$$
+For a degree-zero divisor $D=\sum_\nu(p_\nu-q_\nu)$, the functional $\omega\mapsto\sum_\nu\int_{q_\nu}^{p_\nu}\omega$ is independent of the chosen paths modulo $\Lambda_C$. This defines the Abel--Jacobi map; its kernel consists of principal divisors, and it induces $\Pic^0(C)\cong J(C)$ [@BL04, §11.1, Lemma 11.1.1 and Theorem 11.1.3, pp. 316--319]. For a disconnected curve, homology and holomorphic differentials decompose over the connected components, so $J(C)$ is the product of their Jacobians and the same construction applies to divisors of degree zero on every component.
+
+The [Sage RiemannSurface implementation](https://doc.sagemath.org/html/en/reference/curves/sage/schemes/riemann_surfaces/riemann_surface.html) supplies lifted homology from a plane model, holomorphic differentials, numerical period integrals, and Abel--Jacobi evaluation. Its numerical searches for endomorphisms, homomorphisms and symplectic isomorphisms of period lattices supply candidates; an exact morphism or integral transport in a family requires an additional proof.
 
 ## Periods from Lefschetz pencils
 
@@ -202,7 +214,5 @@ For a smooth compact complex curve $C$, choose an integral homology basis and a 
 For a smooth projective hypersurface $X$, an iterated Lefschetz pencil $X\dashrightarrow\PP^1$ has critical values the roots of the discriminant of the pencil.
 At each critical value there is a vanishing cycle $\delta_i\in H_{n-1}(X_b)$ in the homology (@def:homology) of a nearby fiber (@def:fiber-cofiber), and a thimble $\Delta_i\in H_n(Y,Y_b)$ with $\partial\Delta_i = \delta_i$.
 Integrating a basis (@def:based-module) of rational differential forms over the thimbles gives the period matrix (@def:period-map); a homology modification corrects $H_n(Y)$ to $H_n(X)$ across the blow-up.
-The monodromy around a critical value is the Picard--Lefschetz twist (@def:form-twist) along the corresponding vanishing cycle, and continuing the periods numerically around each critical value returns the monodromy matrices on $H_{n-1}(X_b)$ in an explicit homology basis.
+The monodromy around a critical value is the Picard--Lefschetz transformation along the corresponding vanishing cycle, and continuing the periods numerically around each critical value returns the monodromy matrices on $H_{n-1}(X_b)$ in an explicit homology basis.
 :::
-
-Related: [Kulikov models and limiting mixed Hodge structures](#sec-kulikov-models), [Open problems and technical gaps](#sec-open-problems), [Toolchain and recipe for a hyperbolic 2-elementary lattice](#sec-computational-toolchain-and-recipe).

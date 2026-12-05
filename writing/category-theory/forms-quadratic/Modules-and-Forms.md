@@ -80,33 +80,28 @@ Write $\operatorname{Bas}_I(M)$ for the set of such isomorphisms.
 The group (@def:group) $\Aut_R(R^{(I)})$ acts on $\operatorname{Bas}_I(M)$ by precomposition, and the action is simply transitive whenever the set is nonempty: for $e,e'\in\operatorname{Bas}_I(M)$ the automorphism $e^{-1}e'$ is the unique one taking $e$ to $e'$.
 So $\operatorname{Bas}_I(M)$ is either empty or a torsor under $\Aut_R(R^{(I)})$, and it is nonempty exactly when $M\cong R^{(I)}$.
 
-Let $R\text{-}\mathbf{Mod}^{\mathrm{bas}}_I$ be the category whose objects are based modules $(M,e)$ with index (@def:index) set $I$ and whose morphisms $(M,e)\to(N,f)$ are the $R$-linear maps $u\colon M\to N$ satisfying $ue=f$.
+Let $R\text{-}\mathbf{Mod}^{\mathrm{bas}}_I$ be the category whose objects are based modules $(M,e)$ with index set $I$ and whose morphisms $(M,e)\to(N,f)$ are the $R$-linear maps $u\colon M\to N$ satisfying $ue=f$.
 Since $e$ and $f$ are isomorphisms, such a $u$ both exists and is forced to be $fe^{-1}$, so every hom-set is a singleton and the category is equivalent to the terminal (@def:initial-terminal) category.
 The forgetful functor
 $$
 U_{\mathrm{bas}}\colon R\text{-}\mathbf{Mod}^{\mathrm{bas}}_I\too R\text{-}\mathbf{Mod}
 $$
 is faithful.
-It is not full: the hom-set from $(R,\id)$ to itself is $\{\operatorname{id}\}$, while $\Hom_R(R,R)=R$.
+If $R\ne0$ and $I\ne\varnothing$, it is not full: the endomorphism set of $(R^{(I)},\id)$ consists only of the identity, while the module also has a distinct zero endomorphism. If $R=0$ or $I=\varnothing$, every based module is zero and $U_{\mathrm{bas}}$ is full.
 :::
 
 ::: {.proposition #prop:basis-is-structure title="A basis is structure"}
 
-The fibre of $U_{\mathrm{bas}}$ over $M$ is the discrete category on $\operatorname{Bas}_I(M)$.
+The fibre of $U_{\mathrm{bas}}$ over $M$ is equivalent to the discrete category on $\operatorname{Bas}_I(M)$.
 
-An object of that fibre is a pair $\bigl((N,f),\varphi\bigr)$ with $\varphi\colon N\xrightarrow{\ \sim\ }M$, and a morphism to $\bigl((N',f'),\varphi'\bigr)$ is a morphism $u$ of $R\text{-}\mathbf{Mod}^{\mathrm{bas}}_I$ with $\varphi'u=\varphi$.
-Sending $\bigl((N,f),\varphi\bigr)$ to the basis (@def:based-module) $\varphi f\in\operatorname{Bas}_I(M)$ identifies the objects of the fibre with $\operatorname{Bas}_I(M)$, and the condition $\varphi'u=\varphi$ together with $u=f'f^{-1}$ reads $\varphi'f'=\varphi f$, so a morphism of the fibre exists exactly between objects with equal associated basis, and is then unique.
+By @def:property-structure-stuff a faithful functor with discrete fibres presents structure: a basis is a chosen object of the fibre, while freeness of @def:free-module is the property that the fibre be nonempty for some $I$.
 
-By @def:property-structure-stuff a faithful functor with discrete fibres presents structure: a basis is a chosen object of the fibre, while freeness of @def:module-subcategories is the property that the fibre be nonempty for some $I$.
-The simply transitive $\Aut_R(R^{(I)})$-action above is the action on that fibre, and a construction defined on a based module (@def:based-module) is stated together with its transformation rule under that action.
-
-Dropping the requirement that $e$ be an isomorphism (@def:isomorphism-of-objects) and asking only that it be surjective gives the generating frames of @def:generating-frame, for which the same argument runs and reaches the same conclusion by @prop:generating-frame-is-structure.
-A basis is the case of a generating frame whose structure map (@def:prespectrum) is an isomorphism.
+A generating frame (@def:generating-frame) requires $e$ to be surjective; a basis requires it to be an isomorphism.
 :::
 
 ::: {.proof}
 
-A basis is structure and not a property: two bases (@def:based-module) of one module are related by an element of GL_n, which is a torsor and not a truth value. The proof is the argument of @def:property-structure-stuff applied to the forgetful functor from modules-with-basis.
+An object of the fibre is $((N,f),\varphi)$ with $\varphi:N\xrightarrow{\sim}M$. A morphism to $((N',f'),\varphi')$ is a basis-preserving map $u$ satisfying $\varphi'u=\varphi$. The map to $\operatorname{Bas}_I(M)$ sends this object to $\varphi f$. Each basis $e$ is the image of $((M,e),\id_M)$. Since $u=f'f^{-1}$, the fibre condition is equivalent to $\varphi'f'=\varphi f$. Two objects have the same image exactly when there is a unique morphism between them, so this map is an equivalence with the discrete category on $\operatorname{Bas}_I(M)$.
 :::
 
 ::: {.definition #def:free-module-orientation title="Orientation of a free module" defines="$\det(M)$; orientation; orientation modulo $U$"}

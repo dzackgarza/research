@@ -27,7 +27,7 @@ is exact in $\mca$ [@Wei94, Thm. 1.2.3, Ex. 1.2.4].
 ::: {.proof}
 
 This is [@Wei94, Thm. 1.2.3 and Ex. 1.2.4].
-The reason it transfers is that every construction involved is degreewise: kernels (@def:kernel-cokernel) and cokernels (@def:kernel-cokernel) of a chain map (@def:chain-complexes) are taken in each degree (@def:graded-object) with the restricted differentials, which are well defined because $f$ intertwines them, and $\operatorname{Coim}\to\operatorname{Im}$ is degreewise the isomorphism (@def:isomorphism-of-objects) of the abelian base (@def:abelian-category) and hence, by the degreewise criterion for a chain map to be an isomorphism, one of complexes.
+Kernels (@def:kernel-cokernel) and cokernels (@def:kernel-cokernel) of a chain map (@def:chain-complexes) are taken in each degree (@def:graded-object) with the restricted differentials, which are well defined because $f$ intertwines them, and $\operatorname{Coim}\to\operatorname{Im}$ is degreewise the isomorphism (@def:isomorphism-of-objects) of the abelian base (@def:abelian-category) and hence, by the degreewise criterion for a chain map to be an isomorphism, one of complexes.
 Since kernels and cokernels are degreewise, monic, epic and exactness are checked in each degree, which is the second assertion.
 :::
 
@@ -97,8 +97,35 @@ Z_{n-1}(B) \arrow[r] &
 Z_{n-1}(C) & {}
 \end{tikzcd}
 
-whose rows are exact by @thm:chain-complexes-abelian and whose two ends the snake lemma of @thm:diagram-lemmas identifies as $H_n(C)$ and $H_{n-1}(A)$.
-Applying it to the translate $[n]$ gives the sequence in every degree (@def:graded-object) at once, and naturality is functoriality of the snake lemma.
+The top row is right exact, and the bottom row becomes left exact after inserting $0\to Z_{n-1}(A)$; neither is asserted short exact. To check the top middle term for modules, if $b$ maps to a boundary $d_Cc'$, lift $c'$ to $b'$ and replace $b$ by $b-d_Bb'$; it then lies in the image of $A_n$. Surjectivity at the final top term follows from degreewise surjectivity. The bottom assertion follows from left exactness of kernels applied to the degreewise exact sequence. These statements and the snake-lemma diagram hold in any abelian category, as in [@Wei94, proof of Thm. 1.3.1, pp. 13–14].
+
+The vertical kernels are $H_n(A),H_n(B),H_n(C)$ and their cokernels are $H_{n-1}(A),H_{n-1}(B),H_{n-1}(C)$. The snake lemma in its right-exact-top/left-exact-bottom form gives those six terms. For modules the connecting map sends a cycle $c$ to the class of $a$ with $f(a)=d_Bb$, where $g(b)=c$; different choices change $a$ by a boundary. Applying the construction in each degree gives the full long exact sequence, with naturality inherited from the snake lemma.
+:::
+
+::: {.definition #def:chain-homotopy-equivalence title="Chain homotopies and chain equivalences" defines="chain homotopy; chain homotopy equivalence; chain equivalence; contractible complex"}
+
+For chain maps $f,g:C\to D$, a chain homotopy from $g$ to $f$ is a family $h_n:C_n\to D_{n+1}$ with
+$$ f_n-g_n=d^D_{n+1}h_n+h_{n-1}d^C_n. $$
+A *chain equivalence* means a chain homotopy equivalence: a chain map $f$ admitting a chain map $g$ in the reverse direction for which $gf$ and $fg$ are chain homotopic to the respective identities. A complex is *contractible* if its identity is chain homotopic to zero [@Wei94, §1.4].
+:::
+
+::: {.proposition #prop:projective-quasi-isomorphism-homotopy title="When a quasi-isomorphism is a chain equivalence"}
+Every chain homotopy equivalence is a quasi-isomorphism. Conversely, a quasi-isomorphism between bounded-below complexes of projective modules is a chain homotopy equivalence.
+:::
+
+::: {.proof}
+Homotopic maps induce the same map on homology, proving the first assertion. For the converse, the mapping cone of a quasi-isomorphism is acyclic by @def:mapping-cone and remains bounded below and degreewise projective. Every such acyclic complex $E$ is contractible: starting at its lowest degree, split
+$$0\to Z_n(E)\to E_n\to Z_{n-1}(E)\to0$$
+inductively. The first cycle module is projective; each succeeding one is a direct summand of a projective module. In the resulting coordinates $E_n=Z_n(E)\oplus Z_{n-1}(E)$ the differential is $(x,y)\mapsto(y,0)$, and $(x,y)\mapsto(0,x)$ is a contracting homotopy. For the sign convention of @def:mapping-cone, the negative of the upper-right block of a contracting homotopy of $\cone(f)$ is a chain map $g:D\to C$; the two diagonal equations in $dh+hd=1$ say $gf\simeq1_C$ and $fg\simeq1_D$. Thus $f$ is a chain equivalence.
+:::
+
+::: {.example #ex:acyclic-noncontractible-complex title="A quasi-isomorphism without a chain homotopy inverse"}
+The complex
+$$
+0\to\ZZ/2\xrightarrow{\,1\mapsto2\,}\ZZ/4
+ \xrightarrow{\ \mathrm{mod}\,2\ }\ZZ/2\to0
+$$
+is acyclic. A contracting homotopy would give a section of its final quotient map, but every homomorphism $\ZZ/2\to\ZZ/4$ has image in $\{0,2\}$ and composes with that quotient to zero. Therefore its map to the zero complex is a quasi-isomorphism but not a chain equivalence. The two-term complex $\ZZ/4\xrightarrow{2}\ZZ/4$ is not acyclic: it has $\ZZ/2$ homology at both ends.
 :::
 
 ## Translation, truncation, and the mapping cone {#sec-translation-cone}
@@ -212,14 +239,13 @@ $$
 $$
 Then $\beta\mapsto\beta^{\sharp}$ is a bijection from the bilinear forms of degree $n$ on $C$ to the chain maps (@def:chain-complexes) $C\to C^{n-*}$.
 
-The condition that $\beta^{\sharp}$ be a chain equivalence (@def:equivalence-of-objects) is the Poincaré condition of @def:poincare-complex.
+The nondegeneracy condition for this strict form is that $\beta^\sharp$ be a chain homotopy equivalence (@def:chain-homotopy-equivalence). A Poincaré complex in @def:poincare-complex additionally includes its specified symmetric or quadratic structure; the leading equivalence alone does not supply those coherence data.
 :::
 
 ::: {.proof}
 
 For each $r$, an $R$-bilinear map $C_r\times C_{n-r}\to R$ is the same as an $R$-linear map $C_r\to\Hom_R(C_{n-r},R)$, by the universal property of the hom module, and the sign $(-1)^r$ is a bijection of each such set with itself, so the two families correspond.
 
-It remains to match the two conditions.
 For $x\in C_r$ and $y\in C_{n-r+1}$,
 $$
 \beta^{\sharp}_{r-1}(d^Cx)(y)=(-1)^{r-1}\beta_{r-1,n-r+1}(d^Cx,y),
@@ -233,7 +259,7 @@ $$
 $$
 that is, multiplying by $(-1)^{r-1}$, exactly when $\beta_{r-1,n-r+1}(d^Cx,y)+(-1)^{r}\beta_{r,n-r}(x,d^Cy)=0$ for all $r$, which is the condition of @def:complex-form with $p=r$ and $q=n+1-r$.
 
-A chain map $\beta^{\sharp}$ is a chain equivalence exactly when it is a quasi-isomorphism (@def:quasi-isomorphism), and under the bijection that is the condition of @def:poincare-complex.
+If $C$ is bounded and degreewise finitely generated projective, then so is $C^{n-*}$; @prop:projective-quasi-isomorphism-homotopy makes quasi-isomorphism and chain equivalence equivalent for $\beta^\sharp$. No such implication is asserted for the arbitrary module complexes in the first part of the proposition; @ex:acyclic-noncontractible-complex shows why that restriction is necessary.
 :::
 
 ::: {.proposition #prop:form-on-homology title="The induced pairing on homology"}
@@ -361,7 +387,6 @@ With those, the bound is $\Tor^R_i(M,k)\cong F_i\tensor_Rk$ for the minimal reso
 
 Let $(R,\mathfrak m)$ be a commutative local ring, or a nonnegatively graded commutative algebra over a field $k$ with $R_0=k$ and $\mathfrak m=R_{>0}$ (in the latter case all modules and maps in the resolution are graded).
 A free resolution (@def:resolution) $F$ of $M$ is *minimal* if $\im\varphi_n\iscontainedin\mathfrak mF_{n-1}$ for every $n\geq1$, equivalently if every differential of the unaugmented complex $F\tensor_R R/\mathfrak m$ is zero [@Eis95, §19.1, Definition before Lem. 19.4, pp. 472–473].
-This definition does not assert existence over arbitrary local rings.
 
 :::
 
@@ -381,7 +406,7 @@ Write $K_0=M$. In the local case, choose lifts of a basis of the finite-dimensio
 
 For splitting, use @thm:resolution-comparison to choose chain maps $a:F\to G$ and $b:G\to F$ lifting the identity of $M$, in the indicated category. Their composite $ba$ is chain homotopic to $\id_F$. Minimality implies $(ba)_i\equiv\id_{F_i}\pmod{\mathfrak m}$, since both terms of the homotopy formula contain a differential of $F$. In the local case the determinant of $(ba)_i$ is a unit (finite freeness is essential here). In the graded case its cokernel is a bounded-below graded module and is zero by graded Nakayama, so $(ba)_i$ is surjective; since $F_i$ is finite free, a right inverse gives a unit determinant and hence invertibility. Its inverse is graded since the map is graded and bijective. Thus $ba$ is a chain automorphism, and replacing $b$ by $(ba)^{-1}b$ makes $ba=\id_F$. In particular $a$ identifies $F$ with a direct summand complex of $G$, with complementary complex $C=\ker b$.
 
-Here is why the complementary terms are free, even for infinite-rank $G_i$. A split injection $F_i\to G_i$ remains injective modulo $\mathfrak m$. The images of a finite basis of $F_i$ have finite support in a basis of $G_i$, and some square minor of size $\operatorname{rank}F_i$ is invertible modulo $\mathfrak m$. In the local case this minor has unit determinant. In the graded case choose the minor separately for each residue-space degree, with homogeneous coordinates of the same degrees as the source generators; the selected free summand then has the same multiset of generator degrees as $F_i$. Its projection matrix has determinant of degree zero, nonzero modulo $R_{>0}$, so its determinant is a unit in $k$. The projection of $a(F_i)$ to that selected free summand is therefore an isomorphism. In the decomposition of $G_i$ into the selected summand and the span of the remaining basis vectors, $a(F_i)$ is the graph of a linear map out of the selected summand. The quotient $G_i/a(F_i)$ is isomorphic to the span of the remaining basis vectors, so is free (graded free in the graded case). Since $C_i\simeq G_i/a(F_i)$, this proves freeness without a finite-rank assumption on $G_i$.
+A split injection $F_i\to G_i$ remains injective modulo $\mathfrak m$. The images of a finite basis of $F_i$ have finite support in a basis of $G_i$, and some square minor of size $\operatorname{rank}F_i$ is invertible modulo $\mathfrak m$. In the local case this minor has unit determinant. In the graded case choose the minor separately for each residue-space degree, with homogeneous coordinates of the same degrees as the source generators; the selected free summand then has the same multiset of generator degrees as $F_i$. Its projection matrix has determinant of degree zero, nonzero modulo $R_{>0}$, so its determinant is a unit in $k$. The projection of $a(F_i)$ to that selected free summand is therefore an isomorphism. In the decomposition of $G_i$ into the selected summand and the span of the remaining basis vectors, $a(F_i)$ is the graph of a linear map out of the selected summand. The quotient $G_i/a(F_i)$ is isomorphic to the span of the remaining basis vectors, so is free (graded free in the graded case). Since $C_i\simeq G_i/a(F_i)$, this proves freeness without a finite-rank assumption on $G_i$.
 
 The augmentations of $F$ and $G$ agree under $a$, hence $C$ is exact, with zero augmentation. A bounded-below exact complex of projective modules is contractible: writing $Z_i=\ker(d_i:C_i\to C_{i-1})$ with $C_{-1}=0$, the exact sequences $0\to Z_i\to C_i\to Z_{i-1}\to0$ split inductively starting at $Z_0=C_0$, since each previous $Z_{i-1}$ is projective and then $Z_i$ is a direct summand of $C_i$. The splittings provide the contracting homotopy; this argument also works in graded modules. Finally if $G$ is minimal, its direct summand $C$ is minimal. Exactness and minimality give $C_0=\mathfrak m C_0$, which forces $C_0=0$ because a nonzero free module, of any rank, has nonzero residue vector space. Inductively $C_{i-1}=0$ gives $C_i=\im d_{i+1}\subseteq\mathfrak m C_i$, so $C_i=0$. Thus $C=0$ and the minimal resolution is unique up to isomorphism.
 
@@ -402,7 +427,7 @@ $$
 $$
 so $F_0/\mathfrak m F_0\cong k$. Since $F_0$ is free it has rank one, and under a basis whose image in $k$ is $1$, $\epsilon:R\to k$ is the residue map. Now $d_1(F_1)=\mathfrak m$, and
 $$ d_1(\mathfrak m F_1)=\mathfrak m d_1(F_1)=\mathfrak m^2=\mathfrak m. $$
-Given $x\in F_1$, choose $y\in\mathfrak m F_1$ with $d_1(y)=d_1(x)$. Then $x-y\in\ker d_1=\im d_2\subseteq\mathfrak m F_1$, so $F_1=\mathfrak m F_1$. A free module of arbitrary rank reduces to a direct sum of copies of the residue field, one per basis element; thus $F_1=0$, contrary to $d_1(F_1)=\mathfrak m\ne0$. No application of Nakayama's lemma to an infinitely generated module is involved.
+Given $x\in F_1$, choose $y\in\mathfrak m F_1$ with $d_1(y)=d_1(x)$. Then $x-y\in\ker d_1=\im d_2\subseteq\mathfrak m F_1$, so $F_1=\mathfrak m F_1$. A free module of arbitrary rank reduces to a direct sum of copies of the residue field, one per basis element; thus $F_1=0$, contrary to $d_1(F_1)=\mathfrak m\ne0$.
 
 :::
 

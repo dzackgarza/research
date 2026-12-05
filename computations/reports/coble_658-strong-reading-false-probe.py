@@ -26,10 +26,10 @@ import pathlib
 
 try:
     ROOT = pathlib.Path(__file__).resolve().parents[2]
-except NameError:                           # exec'd without __file__ (the test re-derives this output)
+except NameError:
     ROOT = pathlib.Path.cwd()
 
-LATTICES = ROOT / "writing/coble/lattices-and-moduli/lattices.md"
+LATTICES = ROOT / "writing/coble/lattices-and-moduli/lattices"
 CUSP = ROOT / "writing/coble/cusp-correspondence/enriques-to-coble-cusp-correspondence.md"
 
 DK13_QUOTATION = ("The quotient D(N)/O(N) is a normal quasi-projective variety of dimension 10, and "
@@ -38,7 +38,7 @@ DK13_CITATION = "[DK13, printed p. 512]"
 
 
 def main():
-    lattices = LATTICES.read_text(encoding="utf-8")
+    lattices = "\n".join(path.read_text(encoding="utf-8") for path in sorted(LATTICES.glob("*.md")))
     cusp = CUSP.read_text(encoding="utf-8")
     image = "its image is the Heegner divisor $\\mch_{-2}/\\Gamma$" in lattices
     periods = "Heegner divisor" in cusp

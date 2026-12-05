@@ -1,0 +1,279 @@
+research#787 -- invented-mathematical-language audit
+
+Revision: 88f5adc5e495359745c3cee6db91fba043dc61bc
+Comparison base: 79a16e1d0bbc6a324a392407e050fedc8d1be1c9
+Scope: the complete 26-file diff (392 added lines), using the priming in
+tmp/sources/mathematical-auditor-priming.md. This is not an audit of theorem
+correctness. Existing cross-reference anchors are quoted only as identifiers;
+the flags concern mathematical prose added by this diff.
+
+Classification: (a) standard/cited; (b) standard term misused; (c) invention.
+For every (c) item below, the artifact's own references and exact-phrase
+corpus searches supplied no independent definition with the stated meaning.
+The smallest correction uses only standard objects and the explicit data
+already present in the artifact.
+
+FLAGS
+
+1. "cover-retaining" (including "cover-retaining family/stack/group/monodromy")
+   Verdict: (c) invention.
+
+   Where added:
+     computations/reports/787-acceptance-item-by-item.txt:10-11
+     computations/reports/787-independent-delivery-review.txt:26, 51, 86
+     writing/coble/coble-moduli/cusp-correspondence-morphism-chain.md:224, 293
+     writing/coble/lattices-and-moduli/lattices.md:689
+     writing/coble/reference-tables/lattice-and-diagram-conventions.md:142
+     writing/coble/stable-limits/polarizing-divisors-for-coble-moduli.md:565
+
+   Displaced standard entity: a family/moduli stack of K3 covers of Coble
+   surfaces, with the covering involution where it is part of the morphisms;
+   for the last two nouns, the monodromy group of that stack's local system.
+   [DK13], introduction and section 3, calls these "K3-covers of Coble
+   surfaces" and constructs the double cover and its involution. [AEH24],
+   Definition 2.2, similarly treats pairs (X,sigma) and their families. Neither
+   source has a separate "cover-retaining" kind of family, stack, or group.
+   The compound imported from implementation language what should instead be
+   stated as the objects and their morphisms.
+
+   Smallest correction: where a definition anchor is already present, delete
+   the adjective ("the actual unmarked stack", "the actual unpolarized
+   monodromy"). Where the object must be made explicit, use "family/moduli
+   stack of K3 covers of Coble surfaces, with the covering involution" and
+   then "its monodromy group". Do not create a new class of groups.
+
+2. "invariant-marked" (component/problem/stack)
+   Verdict: (c) invention.
+
+   Where added:
+     computations/reports/787-acceptance-item-by-item.txt:31
+     computations/reports/787-independent-delivery-review.txt:91, 160
+     writing/coble/coble-moduli/coble-families-research-program.md:156
+     writing/coble/compactifications/reflection-data-and-replacements.md:18, 46
+     writing/coble/computations/discriminant-form-descent.md:427
+     writing/coble/lattices-and-moduli/discriminant-orbits-of-the-coble-lattice.md:302
+     writing/coble/lattices-and-moduli/lattices.md:653, 689
+     writing/coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group.md:1781
+     writing/open-questions.md:48
+     writing/research-statement/ResearchStatement.md:154
+
+   Displaced standard entity: a moduli problem with an isometry of the
+   invariant integral cohomology local system to a constant lattice. This is
+   not automatically the full rho-marking of [AEH24], Definition 2.2: that
+   definition gives an isometry of the whole R^2 f_* Z with a constant local
+   system, intertwining the automorphism with rho. [AEH24], Lemma 2.8, uses
+   the standard names "rho-marked K3 surfaces" and "fine moduli space". The
+   new hyphenated adjective names no upstream object and obscures precisely
+   which marking has been imposed.
+
+   Smallest correction: since these passages cite or locate the corollary that
+   explicitly defines the isometry, replace "the invariant-marked
+   problem/stack/component of @cor:coble-invariant-marking-monodromy" by "the
+   moduli problem/stack/component of @cor:coble-invariant-marking-monodromy".
+   At the first independent description, say "the stack with an isometry of
+   its invariant integral cohomology local system to the constant M_0".
+   Do not call this a full rho-marking.
+
+3. "arithmetic normalization"
+   Verdict: (c) invention, as a name for the geometric normalization here.
+   Exact-phrase uses found elsewhere concern normalizations of automorphic
+   forms or L-functions, not this operation on a Heegner divisor.
+
+   Where added:
+     computations/reports/787-acceptance-item-by-item.txt:22-27, 80
+     computations/reports/787-independent-delivery-review.txt:63, 67
+     writing/coble/lattices-and-moduli/moduli-construction.md:2526-2527
+
+   Displaced standard entity: the normalization of the full Heegner divisor
+   Delta_2, represented in this case by the arithmetic quotient D^+/H.
+   "Normalization" is the standard geometric operation: [Stacks], Definition
+   29.55.1, defines nu:X^nu -> X. [DK13], section 3, supplies the standard
+   terms "arithmetic quotient" and "Heegner divisor". Their composition does
+   not define a second kind of normalization called "arithmetic
+   normalization".
+
+   Smallest correction: write "the arithmetic period quotient D^+/H is the
+   normalization of Delta_2" or "the normalization of the full Heegner
+   divisor is the arithmetic quotient D^+/H". Only the unsourced compound is
+   removed; the quotient and the normalization statement are unchanged.
+
+4. "invariant lattice frame" and "invariant plane frame"
+   Verdict: (c) invention.
+
+   Where added:
+     computations/reports/787-acceptance-item-by-item.txt:12-13
+     computations/reports/787-independent-delivery-review.txt:32-33
+
+   Displaced standard entity: the invariant local system M (or its fibre M_X),
+   not a new "frame" whose orthogonal complement is being taken. [DK13],
+   section 3, says that the eleven divisor classes generate the sublattice
+   M_X and defines N_X as its orthogonal complement. The revised source's own
+   lem:d2-local-system likewise has T = M^{perp}. A basis on a plane
+   presentation is additional data, not the object whose complement defines
+   the anti-invariant local system globally.
+
+   Smallest correction: replace both compounds by "the invariant local system
+   \bM". If the presentation is relevant, say "the invariant local system \bM,
+   spanned on the plane presentation by the eleven classes"; then state
+   \bT = \bM^{\perp\bV}, using the notation of lem:d2-local-system.
+
+5. "positive-parabolic" (transfer/theorem/correspondence)
+   Verdict: (c) invention.
+
+   Where added as mathematical prose (not merely inside the pre-existing
+   cross-reference identifier):
+     computations/reports/787-acceptance-item-by-item.txt:87
+     computations/reports/787-independent-delivery-review.txt:84, 101, 165
+     writing/coble/lattices-and-moduli/discriminant-orbits-of-the-coble-lattice.md:304
+
+   Displaced standard entity: the comparison of G-orbits and G^+-orbits on
+   primitive isotropic lines, planes, and incident flags, together with their
+   stabilizers. [Ma17], section 1, defines O^+(L) as the subgroup preserving
+   the chosen component; [AEH24], section 3D, uses "parabolic stabilizer" for
+   the stabilizer of an isotropic object. These standard terms do not yield a
+   third named correspondence or transfer called "positive-parabolic".
+
+   Smallest correction: use "the orbit comparison in [the cited theorem]" for
+   all four report occurrences, and "the proved comparison of G- and
+   G^+-orbits" for the occurrence in discriminant-orbits-of-the-coble-lattice.
+   Where more precision is wanted, say "comparison of G- and G^+-orbits on
+   primitive isotropic lines, planes and incident flags".
+
+6. "Halphen-labelled-family"
+   Verdict: (c) invention.
+
+   Where added:
+     computations/reports/787-acceptance-item-by-item.txt:66-67
+
+   Displaced standard entities: the explicit family over the labelled base
+   B = V/PGL_3 and, separately, the Halphen pencil of index 2 used to prove
+   nefness. [DZ99], section 5.1, gives the latter standard name and states
+   that the classical Coble sextic is a member of such a pencil. It defines no
+   family type called "Halphen-labelled".
+
+   Smallest correction: replace the heading fragment by "the explicit
+   labelled-family construction and its nefness proof using a Halphen pencil
+   of index 2".
+
+7. "disjoint-Halphen-pencil" argument
+   Verdict: (c) invention.
+
+   Where added:
+     computations/reports/787-acceptance-item-by-item.txt:69
+
+   Displaced standard entity: disjoint effective members Z'_i and 2C'_i of
+   |2f_i| and the base-point-free pencil they generate. [DZ99], section 5.1,
+   calls the plane input a "Halphen pencil of index 2"; that plane pencil has
+   nine double base points, so the revised proof's disjointness and
+   base-point-freeness after blow-up must not be packaged as a new pencil
+   type. The disjointness belongs to the two effective divisors, and
+   base-point-freeness belongs to the generated pencil on Y_i (and then to
+   its pullback).
+
+   Smallest correction: write "the argument using disjoint members of |2f_i|
+   and the resulting base-point-free pencil". The existing citation to the
+   standard Halphen pencil can remain in the proof that follows.
+
+8. "square-root base line"
+   Verdict: (c) invention.
+
+   Where added:
+     computations/reports/787-acceptance-item-by-item.txt:63-64
+
+   Displaced standard entity: the specified algebraic square root J of the
+   line bundle J_0 on the base V, together with J^2 = J_0 and its descent.
+   The construction in lem:d2-unpolarised-family uses precisely that standard
+   line-bundle language. [EV92], section 3.5, gives the standard cyclic-cover
+   construction from a line bundle L and a section of L^N, called taking the
+   N-th root out of the section; it supplies no object called a "base line".
+
+   Smallest correction: replace the list by "the explicit cover family, the
+   square root J of the line bundle J_0 on V with J^2 = J_0, and descent".
+
+STANDARD/CITED TERMS CHECKED AND NOT FLAGGED
+
+The following are the zero-flag checks supporting coverage of the rest of the
+load-bearing added vocabulary (the report itself therefore does not rest on
+having checked only the flagged strings above):
+
+* "K3-cover of a Coble surface", "double cover", "invariant lattice",
+  "orthogonal complement", "arithmetic quotient", and "Heegner divisor" --
+  standard/cited by [DK13], introduction and sections 2-3.
+
+* "degree 2 polarized Enriques surfaces", "non-degenerate polarization", and
+  "degenerate polarization" -- standard/cited by [DK13], section 7, which
+  explicitly divides h into the F_1+F_2 and 2F_1+R cases. Section 8 uses the
+  F_1+F_2 case for an unnodal Coble surface. The diff's restriction language
+  is therefore terminology-based, not an invented dichotomy.
+
+* "Halphen pencil of index 2" (also printed "index-two Halphen pencil") --
+  standard/cited by [DZ99], section 5.1. The base-point-free pencil generated
+  on the blown-up surface is a separate, standard use of "base-point-free
+  pencil" and is not the flagged compound in item 7.
+
+* "A Halphen pencil of index m" more generally -- standard/cited by
+  Zanardini, *Explicit Constructions of Halphen Pencils*, Example 7.1, which
+  explicitly assigns a Halphen pencil of index two to any choice of nine of
+  the ten nodes of an irreducible rational plane sextic. This independently
+  corroborates the standard term; it is not needed for the nefness proof.
+
+* "A marking is an isometry", "rho-marking", "family of rho-marked surfaces",
+  and "fine moduli space of rho-marked K3 surfaces" -- standard/cited by
+  [AEH24], section 2B, Definition 2.2 and Lemma 2.8. These are not evidence
+  for the different compound in item 2.
+
+* "Stable orthogonal group" for the kernel of O^+(L) -> O(A_L) --
+  standard/cited by [Ma17], section 2. Section 1 also gives the standard
+  component-preserving group O^+(L) and its arithmetic quotient. The diff's
+  notation widetilde-O^+ and its distinction from O^+ therefore have a
+  standard source.
+
+* "Parabolic stabilizer" -- standard/cited by [AEH24], section 3D, for the
+  stabilizer of an isotropic line in the Baily--Borel construction. Only the
+  unsourced composite shorthand in item 5 is rejected.
+
+* "Normalization" -- standard/cited by [Stacks], Definition 29.55.1.
+  It is the operation displaced by the compound in item 3, not itself a flag.
+
+* "Cyclic cover obtained by taking the N-th root out of a section", from a
+  line bundle L and a section of L^N -- standard/cited by [EV92], section 3.5.
+  This supports the line-bundle correction in item 8, not the flagged compound.
+
+SOURCES
+
+[DK13] Igor Dolgachev and Shigeyuki Kondo, *The rationality of the moduli
+spaces of Coble surfaces and of nodal Enriques surfaces*, Izvestiya:
+Mathematics 77 (2013), 509-524, especially introduction and sections 3, 7, 8.
+DOI: https://doi.org/10.1070/IM2013V077N03ABEH002646
+Primary PDF: https://www.mathnet.ru/links/19cf38391a4717ac2578f3d475691a38/im7959.pdf
+The deposited full source extract used in the worktree is
+references/literature/lattice-research/dolgachev_kondo_2013.md.
+
+[DZ99] Igor Dolgachev and De-Qi Zhang, *Coble rational surfaces*, American
+Journal of Mathematics 123 (2001), 79-114, especially section 5.1 (printed
+p. 103). Author's primary PDF:
+https://sites.lsa.umich.edu/idolga/wp-content/uploads/sites/1334/2024/08/coble01.pdf
+
+[AEH24] Valery Alexeev, Philip Engel and Changho Han, *Compact moduli of K3
+surfaces with a nonsymplectic automorphism*, section 2B, Definition 2.2,
+Lemma 2.8, and section 3D. Authors' manuscript:
+https://hanchangho.github.io/Papers/nonsympK3.pdf
+The AMS viewer was also located but returned a human check to the fetch tool;
+no claim here depends on reading that viewer rather than the manuscript.
+
+[Ma17] Shouhei Ma, *On the Kodaira dimension of orthogonal modular varieties*,
+arXiv:1701.03225, sections 1-2.
+https://arxiv.org/pdf/1701.03225
+
+[Stacks] The Stacks Project, Morphisms of Schemes, section 29.55,
+"Normalization", especially Definition 29.55.1.
+https://stacks.math.columbia.edu/tag/035E
+
+[Zanardini] Aline Zanardini, *Explicit Constructions of Halphen Pencils*,
+Example 7.1, arXiv:2008.08128.
+https://arxiv.org/pdf/2008.08128
+
+[EV92] Hélène Esnault and Eckart Viehweg, *Lectures on Vanishing Theorems*,
+DMV Seminar 20, Birkhäuser, 1992, section 3.5, "Cyclic covers".
+DOI: https://doi.org/10.1007/978-3-0348-8600-0
+Author's primary PDF: http://page.mi.fu-berlin.de/esnault/books/esvibuch.pdf

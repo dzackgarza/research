@@ -46,7 +46,7 @@ $$
 $$
 where $(\bar V,\bar D)$ is a smooth toric surface with its toric boundary, $V'\to V$ is a sequence of corner blowups at nodes of $D$, and $V'\to\bar V$ is the contraction of the exceptional curves of a sequence of interior blowups at smooth points of the boundary. The boundary on the corner blowup is the reduced inverse image; on an interior blowup it is the strict transform (@def:strict-transform) [@AE22, §6.1].
 
-The diagram gives a birational map $V\dashrightarrow\bar V$ through their common model $V'$. The intermediate $V'$ need not be toric: its map to the toric surface contracts curves created by interior blowups. Thus “toric model” names the toric target (@def:globular-boundary) of the diagram, rather than every surface in it [@AE22, §6.1].
+The diagram gives a birational map $V\dashrightarrow\bar V$ through their common model $V'$. The intermediate $V'$ need not be toric: its map to the toric surface contracts curves created by interior blowups. 
 :::
 
 ::: {.theorem #thm:anticanonical-toric-model title="Existence of toric models"}
@@ -77,7 +77,7 @@ The toric pair $(\bar V,\bar D)$ has charge (@def:charge) $0$ by @prop:charge-un
 
 ::: {.example #ex:nine-interior-blowups title="Nine interior blowups of $\PP^1\times\PP^1$"}
 
-Let $D$ be the four toric boundary curves on $\PP^1\times\PP^1$. Blow up nine distinct smooth points of $D$, away from its nodes, and let $D'$ be its strict transform. The pair $(V',D')$ is anticanonical and has charge $9$ by @prop:charge-counts-interior-blowups. @fig-anticanonical-interior-blowups shows the blowup centers and exceptional curves.
+Let $D$ be the four toric boundary curves on $\PP^1\times\PP^1$. Blow up nine distinct smooth points of $D$, away from its nodes, and let $D'$ be its strict transform. The pair $(V',D')$ is anticanonical and has charge $9$ by @prop:charge-counts-interior-blowups.
 :::
 
 ::: {.theorem #thm:friedman-miranda-charge title="Friedman--Miranda charge theorem"}

@@ -1,12 +1,72 @@
 # Integral affine structures {#sec-ias-degenerations}
 
-::: {.definition #def:singular_ias defines="singular integral affine structure"}
+## Singularities and divisor data {#sec-ias-singularities-divisors}
 
-The dual complex $\Gamma(\mcx_0)$ of a Type III Kulikov model (@def:kulikov-model) has a canonical *singular integral affine structure*: away from a finite singular set its charts map to $\RR^2$ with transition functions in $\operatorname{GL}_2(\bZ) \ltimes \RR^2$, and its singularities correspond to the components of positive charge (@def:charge), the non-toric anticanonical pairs (@def:anticanonical-pair).
-The total charge is $24$, which constrains the number and type of singularities; for instance one may have $24$ singularities of type $I_1$.
+The integral-affine spheres are oriented: transition functions away from the singularities
+belong to $\operatorname{SL}_2(\bZ)\ltimes\RR^2$
+[@ABE22, Definition 5.1] (@def:singular-integral-affine-surface).
+
+::: {.definition #def:singular_ias title="Integral-affine singularity" defines="integral-affine singularity"}
+
+An *integral-affine singularity* is an integral-affine cone germ modeled
+by the pseudofan $\mathcal F(V,D)$ of an anticanonical pair
+(@def:ias-pseudofan), together with the following ray data. Choose a
+representative after corner blow-ups and a sequence of successively
+contractible $(-1)$-curves outside its boundary whose contraction gives
+a toric pair. Record, with multiplicity, the rays corresponding to the
+boundary components meeting those exceptional curves. An isomorphism
+of two such singularities is an affine isomorphism of the cone germs
+for which the transported and target multisets of rays determine the
+same deformation type of anticanonical pair after corner blow-ups
+[@ABE22, Definitions 5.8--5.10].
 :::
 
-## Monodromy, fiber class, and affine volume
+Thus an integral-affine sphere in this chapter has both the underlying
+structure of @def:singular-integral-affine-surface and the local
+singularity data of @def:singular_ias [@ABE22, Definition 5.11]. A Type
+III Kulikov central fiber supplies these data through its component
+anticanonical pairs. Conversely, a unit-lattice-triangulated sphere
+determines the central fiber only up to topologically trivial
+deformations; the gluing parameters remain to be specified
+[@ABE22, Theorem 5.16; @AE22, Construction 6.15]. The total singularity
+charge is $24$, independently of the number of singular points
+[@AE23, Proposition 3.8]; see [Type III spheres](#sec-type-iii-ias).
+
+::: {.definition #def:integral-affine-divisor title="Integral-affine divisor" defines="integral-affine divisor; integral affine divisor; $R_{\IA}$"}
+
+Let $B$ be an integral-affine sphere with the singularity data above.
+An *integral-affine divisor* $R_{\IA}$ consists of:
+
+1. A finite graph in $B$ with rational-slope line segments as edges
+   $v_{ij}$ and an integer weight $n_{ij}$ on each edge.
+2. At each vertex $v_i$, an anticanonical pair $(V_i,D_i)$ whose
+   pseudofan models the local singularity and contains all incident
+   edge rays, and a line bundle $L_i\in\operatorname{Pic}(V_i)$.
+   If $D_{ij}$ corresponds to the edge $v_{ij}$, then
+   $\deg(L_i|_{D_{ij}})=n_{ij}$; the degree is zero on every other
+   component of $D_i$.
+
+This is the divisor datum of [@ABE22, Definition 5.17]. Compatibility
+with a chosen triangulation means that each graph edge is a union of
+edges of that triangulation [@ABE22, Definition 5.21].
+:::
+
+::: {.definition #def:polarizing-integral-affine-divisor title="Polarizing integral-affine divisor" defines="polarizing integral-affine divisor"}
+
+An @term:def:integral-affine-divisor is *polarizing* if every $L_i$ is
+nef and at least one $L_i$ is big [@ABE22, Definition 5.18].
+:::
+
+The weighted graph alone describes the divisor when $B$ is generic,
+meaning that its singularities are $24$ distinct $I_1$ points. The
+conditions on its primitive incident vectors $e_{ij}$ are
+$\sum_j n_{ij}e_{ij}=0$ at a smooth vertex and
+$\sum_j n_{ij}e_{ij}\in\bZ e$ at an $I_1$ vertex whose monodromy-invariant
+direction is $e$. In that case the weights determine the line bundles;
+at general singularities the definition retains the $L_i$
+[@ABE22, Definition 5.15 and Remark 5.20].
+
+## Monodromy, fiber class, and affine volume {#sec-ias-monodromy-volume}
 
 Let $B$ be a generic integral affine sphere triangulated into lattice
 triangles of normalized volume $1$, and let
@@ -32,9 +92,9 @@ normalized volumes of the triangles in the chosen integral affine
 triangulation. It varies with the degeneration and polarization; the
 fixed total singularity charge $24$ is a different quantity.
 
-An integral affine divisor $R_{\mathrm{IA}}$ is a balanced graph in $B$.
-Its weighted edges lift to Lagrangian cylinders in the torus fibration;
-the balancing condition closes them to a Lagrangian visible surface
+For an @term:def:integral-affine-divisor on this generic $B$, the
+weighted edges lift to Lagrangian cylinders in the torus fibration.
+The local closing construction gives a Lagrangian visible surface
 $\Sigma_{R_{\mathrm{IA}}}$. The choice of closing chains changes its
 homology class only by a multiple of $f$, so it defines a class in
 $f^\perp/\bZ f$. If a line bundle $\mathcal L$ on the Kulikov family
@@ -53,15 +113,62 @@ $\lambda$ records the monodromy direction.
 
 At Sterk cusp $1$, the Enriques involution acts freely on the Type III integral affine sphere by the antipodal map [@AEGS25, Prop. 4.8]. Its quotient is an integral affine $\RP^2$. Each singularity downstairs has two lifts of the same charge upstairs, so the quotient has total charge $12$. This gives the charge-$12$ model sought by viewing an Enriques degeneration as the quotient of its charge-$24$ K3 cover. The equivariant divisor-model construction and smoothing, including its period condition, are given in [@AEGS25, Thm. 4.6]; the stable pair follows by the descended ramification contraction [@AEGS25, Cor. 4.9].
 
-::: {.definition #def:symington_polytope defines="Symington polytope; $P(\lambda)$; $B(\lambda)$"}
+## Symington polytopes and the mirror construction {#sec-symington-polytopes}
 
-Given a monodromy invariant $\lambda$ with barycentric coordinates $\ell_i = \lambda \cdot \alpha_i$, the *Symington polytope* $P(\lambda)$ is the integral affine polygon determined by these coordinates [@Sym02].
-Gluing two copies along their boundary,
-$$
-B(\lambda) = P(\lambda) \union P(\lambda)^{\opop},
-$$
-produces the integral affine sphere (@def:singular-integral-affine-surface) realizing the dual complex $\Gamma(\mcx_0)$; the equator along which the two copies are glued supports the integral affine polarization $R_{\mathrm{IA}}$ [@AE23].
+::: {.definition #def:symington_polytope title="Symington polytope" defines="Symington polytope"}
+
+Fix an anticanonical pair $(\widehat V,\widehat D)$, a
+@term:def:toric-model-anticanonical
+$\widehat V\xleftarrow{f}\widehat V'\xrightarrow{g}\overline V$,
+and a big and nef line bundle $L$ on $\widehat V$. Here $f$ is a
+sequence of corner blow-ups and $g$ contracts an exceptional collection
+outside the boundary to the toric pair $(\overline V,\overline D)$.
+Put $L'=f^*L$. In additive Picard-group notation write
+$L'=g^*\overline L-\sum_{j,k}a_{jk}E_{jk}$, where
+$\overline L\in\operatorname{Pic}(\overline V)$ and the $E_{jk}$ are
+the total-transform exceptional classes; then $a_{jk}=L'\cdot E_{jk}$.
+Let $\overline P$ be the moment polygon of
+$(\overline V,\overline L)$.
+
+Choose nonintersecting surgery triangles, with the charts and shears
+of the [internal-blowup surgery](#sec-integral-affine-surgeries), on
+the edges corresponding to the internal blow-ups of $g$. Their sizes
+are the exceptional coefficients $a_{jk}$.
+Remove each triangle and identify its remaining two sides by the unit
+integral shear. The resulting integral-affine disc, with its surgery
+singularities, is a *Symington polytope* for these choices
+[@AE22, Construction 6.16; @Sym03, §6].
 :::
+
+The existence of suitable toric models and surgeries is addressed in
+[@EF21, Theorem 5.4]. When the anticanonical boundary is smooth, the extension
+of the construction uses a degeneration to a nodal boundary followed
+by node-smoothing surgery [@AE22, Construction 6.16].
+
+For the degree-two and involution constructions, zero-length boundary
+parameters are treated by the singularity-collision constructions of
+[@AET23, §§6B--6D, especially Theorem 6.29; @AE22, §8D]. The local
+data at a collision are the resulting integral-affine singularity
+of @def:singular_ias, rather than a list of distinct $I_1$ points.
+
+In the specific mirror construction of [@AEGS25, §4.2], the chosen
+mirror lattice and roots $\alpha_i$ give intersection coordinates
+$\ell_i=\lambda\cdot\alpha_i$. The notation $P(\lambda)$ refers to
+the Symington polytope made from that mirror surface and its chosen
+toric model. The associated sphere is obtained by the prescribed
+boundary gluing
+$$
+B(\lambda)=P(\lambda)\union_{\varphi}P(\lambda)^{\opop}.
+$$
+Here $\varphi$ is the boundary identification in the construction;
+both it and the divisor data $R_{\IA}$ must be specified. In the
+ramification construction the equator supports the divisor, with
+weights supplied by the polarization [@AE22, §7; @AEGS25, §4.2].
+The equivariant Kulikov and divisor models realizing these spheres
+use the realization and period arguments of [@AE22, Theorem 8.3] and
+[@AEGS25, Theorems 4.4 and 4.6]. The
+[mirror-lattice comparison](#sec-mirror-lattices-half-twist) below
+records the additional half-twist in the Enriques construction.
 
 ::: {#fig-moduli-degeneration .figure}
 \input{tikz/moduli_space_degeneration.tikz}
@@ -133,8 +240,7 @@ The $16$-gon with its boundary lines $\ell_1, \ell_{16}, \dots, \ell_{21}$ label
 
 ## Symmetric parameters at the five Sterk cusps
 
-The following diagrams record parameter assignments on the integral affine
-polygons associated with the five Sterk cusps. The labels $\ell_i'$ identify
+The labels $\ell_i'$ on the integral affine polygons for the five Sterk cusps identify
 orbits of the indicated symmetry on the marked vertices. They are parameter
 counts before any closure or realizability condition.
 
@@ -149,17 +255,14 @@ sum vanish.
 ::: {#fig-ias-v3-st-2 .figure}
 \input{tikz/fig_ias_v3_sterk_2.tex}
 
-The horizontal assignment for $(18,0,0)_1$ has ten labels. In the archival
-construction an additional vector $w$ from the Heegner move closes the
-polygon; its admissible choices require a separate check.
+The horizontal assignment for $(18,0,0)_1$ has ten labels and includes
+the additional vector $w$ from the Heegner move used to close the polygon.
 :::
 
 ::: {#fig-ias-v3-st-3 .figure}
 \input{tikz/fig_ias_v3_sterk_3.tex}
 
-The diagonal assignment for $(18,2,0)_1$ has twelve labels. Its closure
-conditions and the dimension of the resulting family remain to be
-determined.
+The diagonal assignment for $(18,2,0)_1$ has twelve labels.
 :::
 
 ::: {#fig-ias-v3-st-4 .figure}
@@ -168,28 +271,44 @@ determined.
 The horizontal assignment for $(18,2,0)_1$ has eleven orbits: nine on the
 outer cycle and two in the interior. Requiring the half-polygon's vector
 sum to lie on the symmetry axis imposes one linear condition, giving a
-ten-dimensional space of formal length assignments. The alternating
-edge weights and geometric realization still require verification.
+ten-dimensional space of formal length assignments. The drawing
+records alternating edge weights.
 :::
 
 ::: {#fig-ias-v3-st-5 .figure}
 \input{tikz/fig_ias_v3_sterk_5.tex}
 
-A candidate twelve-label assignment for cusp $5$. The archival drawing
-highlights the even-numbered outer vertices and labels the odd-numbered
-ones, while its proposed involution places the odd-numbered root vectors
-in the negative eigenspace. The diagram therefore does not yet establish
-the asserted eigenspace construction.
+A twelve-label assignment for cusp $5$. The drawing highlights the
+even-numbered outer vertices and labels the odd-numbered ones; the
+proposed lattice involution places the odd-numbered root vectors in
+the negative eigenspace.
 :::
 
 ::: {.question #qst:ias-sterk-symmetry-realization title="Realizing the symmetric IAS assignments"}
+
+Research: [research#785](https://github.com/dzackgarza/research/issues/785).
+
 Which closure and integrality conditions turn these formal assignments
-into integral affine spheres with an Enriques involution? For cusp $5$,
-which marked vertices survive in the positive eigenspace of the ambient
-lattice involution?
+into integral affine spheres with an Enriques involution?
+
+For cusp $2$, which choices of the additional vector $w$ from the
+Heegner move close the polygon and satisfy the lattice conditions?
+For cusp $3$, what are the closure equations and the dimension of the
+resulting family? For cusp $4$, are the alternating edge weights
+compatible with polygon closure and the Enriques involution, and
+which of the ten-dimensional formal length assignments admit
+geometric realizations?
+
+For cusp $5$, which marked vertices survive in the positive eigenspace
+of the ambient lattice involution, and how do the highlighted
+even-numbered and labelled odd-numbered vertices correspond to that
+eigenspace?
 :::
 
 ::: {.question #qst:ias-model-correspondence title="Recovering equivariant Kulikov models"}
+
+Research: [research#740](https://github.com/dzackgarza/research/issues/740).
+
 Given a Vinberg chamber at an Enriques zero-cusp and an invariant
 monodromy vector, which additional affine, triangulation, and gluing data
 recover its Type III Kulikov models with both commuting involutions?
@@ -235,10 +354,7 @@ $\operatorname{sig}(\lkt)=(3,19)$ gives the stated signature and rank
 
 After fixing this embedding and a positive chamber, Dolgachev's mirror
 moduli space is the moduli of $\check M$-polarized K3 surfaces
-[@Dol96, §6]. The summand is the scaled hyperbolic plane $U(m)$,
-not an orthogonal sum of $m$ hyperbolic planes. The choice of cusp and
-embedding belongs to the mirror construction; the rank relation alone
-does not determine a mirror family.
+[@Dol96, §6]. The summand is the scaled hyperbolic plane $U(m)$.
 
 For K3 surfaces with a nonsymplectic involution, the equivariant
 Lagrangian torus fibrations of [@AE22, Theorem 7.4] use a mirror invariant
@@ -280,6 +396,9 @@ the half-twist to preserve the marking; replacing $L$ by $2L$ achieves
 this condition [@AE22, §8E].
 
 ::: {.question #qst:mirror-comparisons title="Comparing mirror constructions"}
+
+Research: [research#885](https://github.com/dzackgarza/research/issues/885).
+
 How does the lattice-polarized K3 mirror construction above compare with
 SYZ dual torus fibrations, homological mirror symmetry, Batyrev's toric
 hypersurface construction, and Landau–Ginzburg mirrors? In explicit toric
@@ -289,11 +408,29 @@ superpotential or categorical equivalence forms part of the answer?
 
 ## Marked-root structures for the Coble locus
 
-::: {.question #qst:equivariant_triangulation}
+::: {.question #qst:equivariant_triangulation title="Triangulation equivariant for the full stabilizer of the cusp data"}
 
-Let $r$ be a root of the K3 lattice, and let the period lie on the Heegner divisor $r^{\perp}$, so that the monodromy invariant satisfies
+Research: [research#655](https://github.com/dzackgarza/research/issues/655).
+
+Fix the polarized moduli functor and the group $\Gamma\leq\Orth^+(T)$ used for its period problem. A geometric assertion uses its universal monodromy group; replacing that group by an arithmetic candidate requires the comparison in @prob:group-identification. For a primitive isotropic vector $e\in T$, put
 $$
-\lambda \cdot r = 0.
+L_e=e^\perp/\ZZ e,\qquad
+G_e=\operatorname{im}\bigl(\operatorname{Stab}_\Gamma(e)\to\Orth(L_e)\bigr).
 $$
-Does there exist an equivariant triangulation of the integral affine sphere $B(\lambda)$ compatible with the marked root $r$?
+The polarization and level conditions are already part of $\Gamma$. Fix the integral monodromy invariant $\lambda\in L_e$ and the additional marked root $r\in L_e$, with $\lambda\cdot r=0$, and define the full stabilizer of these marked cusp data by
+$$
+G_{e,\lambda,r}=\{g\in G_e:g\lambda=\lambda,\ gr=r\}.
+$$
+These are vector stabilizers. If a moduli problem forgets either sign or retains only a ray, state and compare its larger setwise stabilizer explicitly.
+
+For the Coble integral-affine model $B$ sought in @qst:ias-sterk-symmetry-realization, construct the action
+$$
+G_{e,\lambda,r}\longrightarrow
+\operatorname{Aut}_{\mathrm{IA}}(B,R_{\mathrm{IA}},\mathcal G_r),
+$$
+where $R_{\mathrm{IA}}$ is the full divisor of @def:integral-affine-divisor and $\mathcal G_r$ is the support of the local-system-valued cycle in @def:coble-integral-affine-tuple, with its integer vector coefficients. The action must preserve the component line bundles, singularity charts and cycle coefficients, and transport its quotient marking and selected full lift compatibly with the prescribed lattice action. At a collision, use the specified regularization and its cycle transport. Prove that the resulting action agrees with the full stabilizer action under the mirror and specialization comparisons. Determine its kernel and whether its image is finite.
+
+For every model in the stated Coble family, construct a unimodular triangulation invariant under this full action after the allowed integral dilation, finite base change and compatible refinements. Require $\mathcal G_r$ and the weighted divisor graph to be subcomplexes; retain the component line bundles and describe the action and triangulation at every singular vertex, including nonsimple singularities. Prove the hypotheses of the particular Kulikov/divisor-model realization theorem used in @qst:ias-model-correspondence.
+
+An action preserving a finite triangulation permutes its finitely many vertices; an integral-affine automorphism in the kernel fixes each regular triangle pointwise, hence fixes $B$ by continuity. Thus such an action has finite image. If the proposed stabilizer action has infinite image, identify the obstruction and determine the appropriate model or precise equivariant replacement; restricting to an arbitrary finite subgroup does not answer this question.
 :::

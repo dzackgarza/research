@@ -1,0 +1,1 @@
+1. OPEN [goal]: Complete research issue 669: affine realization, algebraic extension of involutions, dlt quotient, stable contraction, complete Type II/III classification and gluing, and resolved/contracted comparison. — problem.md

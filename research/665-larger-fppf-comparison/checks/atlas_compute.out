@@ -1,0 +1,10 @@
+|P| = 32 ; |Stab(f0)| = 8
+Stab(f0) = [('D', 1, 1), ('D', 1, -1), ('D', -1, 1), ('D', -1, -1), ('E', 1, 1), ('E', 1, -1), ('E', -1, 1), ('E', -1, -1)]
+square-one in Stab(f0) = [('D', 1, 1), ('D', 1, -1), ('D', -1, 1), ('D', -1, -1), ('E', 1, 1), ('E', -1, -1)]
+Stab(ft) over the whole t-line = [('D', 1, 1), ('D', -1, -1), ('E', 1, 1), ('E', -1, -1)]
+equalizer for ('D', -1, -1) : 0
+equalizer for ('D', 1, 1) : 0
+equalizer for ('D', -1, 1) : -2*t*x*y
+equalizer for ('D', 1, -1) : -2*t*x*y
+equalizer for ('E', 1, 1) : 0
+equalizer for ('E', -1, -1) : 0

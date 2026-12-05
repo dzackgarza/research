@@ -1,0 +1,7 @@
+Branch gcds, reciprocity, node coefficients, resultants and quadratic discriminant: exact PASS
+M^2,M.C = 8 2 ; H^2,H.E,E^2 = 16 4 -8
+strict R^2,R.E0 = 14 2
+quotient C0^2,RW^2,RW.C0 = -4 7 2
+Wahl discrepancy along C0 = -1/2 ; L^2 = 8 ; distinct volume coefficients 8 and 7
+all fresh exact assertions passed
+exit=0

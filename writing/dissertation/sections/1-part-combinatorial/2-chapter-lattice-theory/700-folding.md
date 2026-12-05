@@ -19,28 +19,16 @@ $$
 2\cdot v = v_+ + v_-, \qquad v_+ = v + I(v) \in L^G,\quad v_- = v - I(v) \in L_G.
 $$
 
-#### Folded Root Systems
+#### Orbit sums and folded root systems
 
-Given a simple root $\alpha_i \in \Phi \iscontainedin L$, let $[\alpha_i] \subset \Phi$ denote its $G$-orbit.
-The associated **folded root** and **folded root system** are defined by
-$$
-\beta_{[\alpha_i]} \definedas \Sum_{\alpha_j \in [\alpha_i]} \alpha_j \in L^G, \quad
-\Phi^G \definedas  \left\{\beta_{[\alpha_i]} \in L^G\ \st\ [\alpha_i] \in \Phi/G \right\}.
-$$
-Each folded root, corresponding to a folded node in the corresponding Dynkin diagram, thus corresponds to a $G$-orbit of roots in the ambient lattice $L$.
-For involutions, this simplifies to
-$$
-\beta_{[\alpha_i]} \definedas \alpha_i + I(\alpha_i) \in L^G.
-$$
-If $I$ fixes $\alpha_i$, then $\beta_{[\alpha_i]} = 2\alpha_i$; otherwise, $\beta_{[\alpha_i]}$ has a different norm, thereby affecting the multiplicity of edges in the corresponding Dynkin diagram.
+Use @def:folded-root: sum the distinct roots in each orbit. Thus a fixed root contributes $\alpha$, not $2\alpha$. Specify a preserved simple system when speaking of a diagram fold. An orbit sum, its average, its primitive integral representative, and a root of the fixed lattice are different data. The negative-$A_3$ example @ex:orbit-sums-need-root-hypotheses shows that preservation of the full root set alone does not make the orbit sums a root system.
 
-#### Examples of Classical Foldings
+For the finite simply-laced examples here the automorphism preserves the displayed simple system, and the members of each simple-root orbit are orthogonal. The resulting crystallographic root system is denoted $\Phi_{\mathrm{fold}}(L,G)$; its displayed orbit sums form a simple system. The invariant lattice remains $L^G$. In particular $\Phi_{\mathrm{fold}}(L,G)$ is not notation for every vector of norm two in $L^G$. The precise folding theorem is [@Ste08, condition (1) and Claims 1, 3–4, pp. 1–3]. For an arbitrary integral over-lattice, a diagram symmetry must also preserve that over-lattice before it defines an isometry of the lattice.
 
-The process of folding nontrivial diagram automorphisms produces non-simply-laced root systems from simply-laced diagrams; the key condition is that roots in the same orbit under the folding group must be orthogonal for a valid quotient.
-We note that this is easy to check at the level of diagrams -- noting that folding takes place at the level of lattices, i.e. computing $\Phi(L^G)$, such an automorphism group $G$ can arise from any representation $G\to \Sym(G_{\Phi(L)})$ on the Coxeter diagram of $\Phi(L)$.
-This uses the fact that for the lattices $T$ that occur in our study, there is a decomposition $\Orth(L) \cong W(L) \semidirect P$ where $P\leq \Sym(G_{\Phi(L)})$ is some subgroup of diagram symmetries, which are simply graph isomorphisms that preserve vertex and edge weights.
-In good cases, $P$ is the entire automorphism group, and so any representation $G\to \Sym(G_{\Phi(L)})$ can be lifted along the inclusion $P\injects\Orth(L)$ to obtain a representation $G\to \Orth(L)$, allowing one to apply the folding theory described above.
-In particular, this property holds for the classical root lattices, and we can thus construct foldings by selecting subgroups $G$ of automorphisms of their Coxeter-Dynkin diagrams.
+#### Examples of classical foldings
+
+The following table records the types of the fixed Lie algebras. The orbit-sum convention in the subsequent calculations gives their coroot systems, with the indicated metric scaling; see @prop:classical-foldings. In particular the $B/C$ types are dual, not two names for the same normalized root system.
+
 Classical examples in the context of semisimple Lie algebras include:
 
 : Foldings of simply-laced Dynkin diagrams
@@ -49,7 +37,7 @@ Classical examples in the context of semisimple Lie algebras include:
 |---------|---------------|-----------|
 | $A_{2n-1} \to C_n$ | $S_2$ | Horizontal reflection |
 | $D_{n+1} \to B_n$ | $S_2$ | Vertical reflection |
-| $D_4 \to G_2$ | $S_3$ | Rotation by $2\pi /3$ |
+| $D_4 \to G_2$ | $\ZZ/3\ZZ$ | Triality |
 | $E_6 \to F_4$ | $S_2$ | Horizontal reflection |
 
 In the study of $\fentwo$, the folding procedure must be carried out more carefully at the level of lattices, explicitly tracking the explicit twists that folding introduces, along with other parity-related data necessary for distinguishing irreducible components of the associated KSBA stable models, which we describe in the section on ADE surfaces.
@@ -127,10 +115,12 @@ I =
 \end{pmatrix}
 $$
 
-The invariant sublattice is
-$$
-A_5^G \cong \{ (x_1, x_2, x_3, x_3, x_2, x_1) \in \ZZ^6 : x_1 + x_2 + x_3 + x_3 + x_2 + x_1 = 0 \}
-$$
+In the ambient coordinates this simple-root involution is negative coordinate reversal, $I(e_i)=-e_{7-i}$. Its invariant lattice is
+$
+A_5^G=\{(a,b,c,-c,-b,-a):a,b,c\in\mathbb Z\}
+=\mathbb Zp_1\perp\mathbb Zp_2\perp\mathbb Zp_3,\qquad p_i=e_i-e_{7-i},\quad p_i^2=2.
+$
+The orbit-sum basis below is $p_1-p_2,p_2-p_3,p_3$. Hence the fixed lattice is $\langle2\rangle^{\perp3}$ and its norm-two roots are the six vectors $\pm p_i$, of type $A_1^3$. The folded $B_3$ root system also contains the long roots $\pm p_i\pm p_j$.
 
 with orbits
 
@@ -142,7 +132,7 @@ G \cdot \alpha_2 = \{\alpha_2, \alpha_4\} \\
 G \cdot \alpha_3 = \{\alpha_3\}
 \end{cases}
 \implies
-\Phi(A_5^G)\colon
+\Phi_{\mathrm{fold}}(A_5,G)\colon
 \begin{cases}
 \beta_{[\alpha_1]} = \alpha_1 + \alpha_5 = e_1 - e_2 + e_5 - e_6 \\
 \beta_{[\alpha_2]} = \alpha_2 + \alpha_4 = e_2 - e_3 + e_4 - e_5 \\
@@ -151,21 +141,21 @@ G \cdot \alpha_3 = \{\alpha_3\}
 $$
 and thus
 $$
-G_{\Phi(A_5^G)} =
+G_{\Phi_{\mathrm{fold}}(A_5,G)} =
 \begin{pmatrix}
 4 & -2 & 0 \\
 -2 & 4 & -2 \\
 0 & -2 & 2
 \end{pmatrix}
 =
-G_{B_3} =
+2G_{B_3} =
 \begin{pmatrix}
 4 & -2 & 0 \\
 -2 & 4 & -2 \\
 0 & -2 & 2
 \end{pmatrix}
 $$
-which is precisely the Gram matrix for $B_3$, so $\Phi(A_5^G) \cong \Phi(B_3)$.
+This is the Gram matrix of the $B_3$ orbit-sum system with squared lengths $4,4,2$, namely $2G_{B_3}$ in the Bourbaki normalization used in @ex:classical-foldings.
 One can see the equivalence of these root systems by noting that the Coxeter diagrams are isomorphic as weighted graphs with weighted nodes:
 
 ::: {#fig-a5-fold-b3 .figure}
@@ -174,13 +164,13 @@ One can see the equivalence of these root systems by noting that the Coxeter dia
 % and beta_2 beta_3 has cos^2 = 1/2 (m = 4) in both diagrams.
 \pic (G) at (0,0) {root chain={black/\beta_{[\alpha_1]}^2 = 4/3, black/\beta_{[\alpha_2]}^2 = 4/4,
   white/\beta_{[\alpha_3]}^2 = 2/}};
-\node at (1.5,1.2) {\Large $A_5^G$};
+\node at (1.5,1.2) {\Large $\Phi_{\mathrm{fold}}(A_5,G)$};
 \pic (B) at (6,0) {root chain={black/\alpha_1^2 = 4/3, black/\alpha_2^2 = 4/4,
   white/\alpha_3^2 = 2/}};
 \node at (7.5,1.2) {\Large $B_3$};
 \end{tikzpicture}
 
-The folded root system $A_5^G$ compared with the Coxeter diagram of $B_3$.
+The orbit-sum root system $\Phi_{\mathrm{fold}}(A_5,G)$, with squared lengths $4,4,2$.
 
 :::
 
@@ -234,7 +224,7 @@ G \cdot \alpha_2 = \{\alpha_2\} \\
 G \cdot \alpha_3 = \{\alpha_3, \alpha_4\},
 \end{cases}
 \implies
-\Phi(D_4^G)\colon
+\Phi_{\mathrm{fold}}(D_4,G)\colon
 \begin{cases}
 \beta_{[\alpha_1]} = \alpha_1 = e_1 - e_2 \\
 \beta_{[\alpha_2]} = \alpha_2 = e_2 - e_3 \\
@@ -244,7 +234,7 @@ $$
 
 The Gram matrix is
 $$
-G_{\Phi(D_4^G)} =
+G_{\Phi_{\mathrm{fold}}(D_4,G)} =
 \begin{pmatrix}
 2 & -1 & 0 \\
 -1 & 2 & -2 \\
@@ -257,20 +247,20 @@ G_{C_3} =
 0 & -2 & 4
 \end{pmatrix}
 ,$$
-which is precisely the Gram matrix for $C_3$, so $\Phi(D_4^G) \cong \Phi(C_3)$.
+which is precisely the Gram matrix for $C_3$, so $\Phi_{\mathrm{fold}}(D_4,G) \cong \Phi(C_3)$.
 One can again see the equivalence by noting the isomorphism of Coxeter diagrams:
 
 ::: {#fig-d4-fold-c3 .figure}
 \begin{tikzpicture}
 \pic (G) at (0,0) {root chain={white/\beta_{[\alpha_1]}^2 = 2/3, white/\beta_{[\alpha_2]}^2 = 2/4,
   black/\beta_{[\alpha_3]}^2 = 4/}};
-\node at (1.5,1.2) {\Large $D_4^G$};
+\node at (1.5,1.2) {\Large $\Phi_{\mathrm{fold}}(D_4,G)$};
 \pic (C) at (6,0) {root chain={white/\alpha_1^2 = 2/3, white/\alpha_2^2 = 2/4,
   black/\alpha_3^2 = 4/}};
 \node at (7.5,1.2) {\Large $C_3$};
 \end{tikzpicture}
 
-The folded root system $D_4^G$ compared with the Coxeter diagram of $C_3$.
+The orbit-sum root system $\Phi_{\mathrm{fold}}(D_4,G)$ for the involution, compared with $C_3$.
 
 :::
 
@@ -294,19 +284,19 @@ G \cdot \alpha_1 = \{\alpha_1, \alpha_3, \alpha_4\}.
 $$
 Then
 $$
-\Phi(D_4^G)\colon
+\Phi_{\mathrm{fold}}(D_4,G)\colon
 \begin{cases}
 \beta_{[\alpha_1]} = \alpha_1 + \alpha_3 + \alpha_4 = e_1 - e_2 + 2e_3 \\
 \beta_{[\alpha_2]} = \alpha_2 = e_2 - e_3
 \end{cases}
 \implies
-G_{\Phi(D_4^G)} =
+G_{(\beta_{[\alpha_2]},\beta_{[\alpha_1]})} =
 \begin{pmatrix}
 2 & -3 \\
 -3 & 6
 \end{pmatrix} = G_{\Phi(G_2)},
 $$
-yielding the isometry $\Phi(D_4^G)\cong \Phi(G_2)$ on the nose.
+yielding the isometry $\Phi_{\mathrm{fold}}(D_4,G)\cong \Phi(G_2)$ on the nose.
 
 ##### Case 4: $E_6 \to F_4$ (Horizontal Reflection, $G=S_2$)
 
@@ -377,7 +367,7 @@ G \cdot \alpha_2 = \{\alpha_2\} \\
 G \cdot \alpha_3 = \{\alpha_3, \alpha_5\} \\
 G \cdot \alpha_4 = \{\alpha_4\}
 \end{cases} \implies
-\Phi(E_6^G)\colon
+\Phi_{\mathrm{fold}}(E_6,G)\colon
 \begin{cases}
 \beta_{[\alpha_1]} = \alpha_1 + \alpha_6 \\
 \beta_{[\alpha_2]} = \alpha_2 \\
@@ -387,14 +377,14 @@ G \cdot \alpha_4 = \{\alpha_4\}
 $$
 and thus
 $$
-G_{\Phi(E_6^G)} =
+G_{\Phi_{\mathrm{fold}}(E_6,G)} =
 \begin{pmatrix}
 4 & 0 & -2 & 0 \\
 0 & 2 & 0 & -1 \\
 -2 & 0 & 4 & -2 \\
 0 & -1 & -2 & 2
 \end{pmatrix}
-\sim G_{F_4(2)} =
+\sim G_{F_4(2)} = 2
 \begin{pmatrix}
 2 & -1 & 0 & 0 \\
 -1 & 2 & -1 & 0 \\
@@ -402,7 +392,7 @@ G_{\Phi(E_6^G)} =
 0 & 0 & -{1\over 2} & 1
 \end{pmatrix}
 ,$$
-which coincide after applying the permutation $(1,3,4,2)$ to the $\beta_{[\alpha_i]}$, so $\Phi(E_6^G) \cong \Phi(F_4(2))$.
+which coincide after applying the permutation $(1,3,4,2)$ to the $\beta_{[\alpha_i]}$, so $\Phi_{\mathrm{fold}}(E_6,G) \cong \Phi(F_4(2))$.
 One can also additionally check that the computed Coxeter diagrams are isomorphic, or equivalently that the associated Cartan matrices are similar via a permutation matrix.
 
 ### Applications to $\fentwo$ and $\fttz$
@@ -419,104 +409,27 @@ In the case of interest to us, the semifan $\semitorfan$ is constructed by:
 4. Removing the corresponding walls to create a coarser fan structure for $\fentwo$
 
 This process constructs the compactification $\semitorcpt{\fentwo}$ appearing in the main theorem, and the distinction between toroidal and strictly semitoroidal behavior depends on the order of the irrelevant root subgroup: toroidal cusps are those with finite irrelevant subgroups, while strictly semitoroidal cusps are those with infinite irrelevant subgroups.
-The folding procedure operates as follows: Let $W$ be the reflection group generated by $\Phi$ inside $\Orth(L)$, and $W^G$ the reflection group generated by $\Phi^G$ where $G$ acts as a diagram automorphism.
-If $\thecone{C} \subset L_\RR$ is a $G$-invariant Weyl chamber for $W$, then the restriction
-$$
-\thecone{C}^G \definedas \thecone{C} \intersect L^G_\RR
-$$
-is a fundamental chamber for $W^G$.
-The walls are given by hyperplanes orthogonal to the folded roots $\beta_{[\alpha_i]}$, where each folded root is either a fixed root under $G$ or the "average" of an orbit: the sum of roots in a $G$-orbit, satisfying orthogonality conditions.
+The chamber comparison uses the specified groups of @def:fixed-lattice-chamber-groups and the hypotheses of @qst:fixed-lattice-chamber-comparison. For a chamber-preserving diagram involution the abstract Coxeter fixed-subgroup theorem identifies longest elements of finite orbit-parabolics. It does not identify that subgroup with every reflection of the invariant lattice. In the five Enriques cases the required root-transfer, restricted-mirror and full-lattice extension statements are [@AEGS25, Lemmas 3.4, 3.8 and 3.11, Corollary 3.12]. Cusps $3,5$ involve reflection-composed involutions [@AEGS25, Lemma 3.10], so they are not instances of a bare diagram-automorphism argument.
+
 The relationship between $\fttz$ (quartic hyperelliptic K3 surfaces) and $\fentwo$ (degree 2 numerically polarized Enriques surfaces) is determined by the lattice involution $I = -\Ien$ acting on the transcendental lattice $\tdp = U \oplus U(2) \oplus E_8^2$.
 The fixed sublattice under this involution is precisely the Enriques transcendental lattice $\ten = U \oplus U(2) \oplus E_8(2)$.
-At each 0-cusp $\eta$ of $\bd\bbcpt\fttz$, which are distinguished by primitive isotropic vectors $\eta\in \tdp$ of divisibility 1 or 2, there exists a stable reflection group $\Gamma_\eta$ whose reflection group $W(\Gamma_\eta)$ and associated Coxeter diagram $G(\Gamma\eta)$ encodes the incidence relations of points and curves in $\bd \bbcpt{\fttz}$ at $I$.
+For a primitive isotropic vector $\eta\in T_{\mathrm{dP}}$, distinguish its integral stabilizer in the specified period group from its image $G_\eta$ on $K_\eta=\eta^\perp/\mathbb Z\eta$. After fixing the component and ray convention, define $W_\eta$ to be the subgroup generated by the integral hyperplane reflections belonging to $G_\eta^+$. A proposed folded chamber must be proved fundamental for this subgroup; it is not determined merely by the abstract fixed lattice or by a list of projected normals. The definitions are @def:fixed-lattice-chamber-groups; the analogous Coble parabolic calculation and its infinite unipotent kernel are @lem:cusp-image-is-finite and @thm:coble-four-arithmetic-cusp-groups. Incidence with one-dimensional boundary components additionally uses primitive isotropic planes and the full integral stabilizer, rather than just the Coxeter diagram.
 A technical result governing the folding is:
 
-::: {.lemma
-  title="Root folding criterion"
-  #lem:which-roots-descend
-}
-Let $\Phi(\tdp)$ be the root system of $\tdp$ and $I$ be the induced involution.
-The folded roots $\beta_{[v]} \in\Phi( \tdp^{\generators{I}} )$ arise in exactly one of the following ways:
+::: {.lemma title="Root folding criterion" #lem:which-roots-descend}
 
-1. $v \in \Phi^2(\tdp)$ and $\beta_{[v]}\in \Phi(\ten)$,
+Let $I=-\Ien$ act on $\tdp$ as in @lem:root-folding-tdp, with fixed lattice $\ten$. For a root $v$ of $\tdp$, set $\beta_{[v]}=v$ if $Iv=v$ and $\beta_{[v]}=v+Iv$ otherwise. The vector is a root of $\ten$ exactly in the following cases:
 
-2. $v \in \Phi^4(\tdp)$ and $\beta_{[v]}\in \Phi(\ten)$, or
+1. $Iv=v$ and $v^2=-2$;
+2. $Iv=v$ and $v^2=-4$ with the required divisibility two;
+3. $Iv\ne v$, $v^2=-2$ and $(v,Iv)=0$, giving a square-$-4$, divisibility-two root in $\ten$.
 
-3. $v\in \Phi^2(\tdp)\intersect I(v)^{\perp \tdp}$, and so $\beta_{[v]} \definedas v + I(v) \in \Phi^4(\ten)$ is the sum of orthogonal roots in $\Phi^2(\tdp)$.
-
+Every negative orbit sum in this particular lattice/action is a root. This statement classifies roots which occur as the specified sums; the assertion that every root of a separate target arithmetic group occurs is an additional converse.
 :::
 
 ::: {.proof}
-Noting that $\ten = \tdp^{I=1}$ is a sublattice, any $v\in \Phi(\tdp)$ which is $I$-invariant is also in $\Phi(\ten)$ by definition, since its norm, primitivity, and divisibility are unchanged, and the folded root is defined by $\beta_{[v]} = v$.
-So suppose $I(v) \neq v$, so $\beta_{[v]} \definedas v + I(v)$ is the orbit sum, which is $I$-invariant by construction.
-If $v^2 = -2$, noting that $I \in \Orth(\ten)$ is an isometry, we have
-$$
-\beta_{[v]}^2 \definedas (v + I(v) )^2 = v^2 + 2 v\cdot I(v) + I(v)^2 =
-2v^2 + 2v\cdot I(v)
-,$$
-and thus if $v\perp I(v)$ then the norm is doubled, and if $v$ is a $(-2)$-root then $\beta_{[v]}$ is a $(-4)$-root.
-The remaining cases are when
 
-1. $I(v)\neq v$ but $v^2=-4$, or
-
-2. when $v^2 = -2$ but $v$ is not orthogonal to $I(v)
-
-The first case can be immediately dispensed with, since folding doubles the norm.
-Suppose that $v \notin \ten$, so $v_I = v + I(v)$.
-Write $v \in \tdp$ in the block form as in Definition 2.3. Then one can write
-
-\begin{align*}
-v = (u_1, u_2, u_3, \alpha_1, \alpha_2)
-\implies I(v) &= (u_1, u_2, u_3, -\alpha_2, -\alpha_1) \\
-&= v - (0,0,0,\alpha_1+\alpha_2,\alpha_1+\alpha_2) \\
-\implies v \cdot I(v) &= v^2 - (\alpha_1+\alpha_2)^2, \\
-\implies v_I^2 &= (v + I(v))^2 \\
-&= 2( v^2 + v \cdot I(v) ) \\
-&= 2( 2v^2 - (\alpha_1+\alpha_2)^2) \\
-&= 4v^2 - 2(\alpha_1 + \alpha_2)^2 < 0,
-\end{align*}
-
-Now since $v\neq I(v)$, we have $0\neq v-I(v) = (0,0,0,\alpha_1+\alpha_2, \alpha_1+\alpha_2)$ and thus $\alpha_1 + \alpha_2\neq 0$ in $E_8$, forcing $(\alpha_1 + \alpha_2)^2 < 0$ since $E_8$ is negative-definite.
-But then $v\cdot I(v) = v^2 + c$ where $c := -(\alpha_1+\alpha_2)^2 > 0$, so $v\cdot I(v) > v^2$.
-Let $\lambda := (\alpha_1 + \alpha_2)^2$; there are now two cases:
-
-Case 1: $v^2=-2$.
-
-In this case, we have
-$$
-v_I^2 = 4(-2) - 2\lambda = -8 - 2\lambda < 0
-$$
-We want $v_I$ to be a root with the correct divisibility and primitiveness in $\ten$.
-The only possibility is $v\cdot I(v) = 0$, and we thus have \begin{align*}
-0 = v\cdot I(v)
-&= v^2 - \lambda \\
-\implies \lambda
-&= -2  \\
-\implies v_I^2
-&= 4v^2 - 2\lambda  \\
-&= -8 - 2(-2) \\
-&= -4
-\end{align*} and since $\operatorname{div}_{T_{En}}(v_I) = 2$, $v_I$ is a well-defined root of $\ten$.
-However, note that $\operatorname{div}_{T_{dP}}(v_I) \ne 2$ -- otherwise, $\alpha_1 + \alpha_2 \in 2E_8$, which implies that $\lambda = (2(\alpha_1'+\alpha_2'))^2 = 4\lambda'\in 4\ZZ$ with $\lambda' = (\alpha_1' + \alpha_2')^2 < 0$.
-But then
-$$
-v\cdot I(v) = v^2 - \lambda = -2 - 4\lambda' \geq 2
-$$
-and thus
-$$
-v_I^2 = 4v^2 -2 (\alpha_1+\alpha_2)^2 = -8 -2\cdot (4\lambda') \geq 0
-,$$
-a contradiction.
-
-Case 2: $v^2=-4$.
-
-In this case we have $\divisibility_{T_{dP}}(v) = 2$ and $\alpha_1,\alpha_2,\alpha_1 + \alpha_2 \in 2E_8$.
-By similar computations as in the first case, we again obtain
-$$
--\lambda \geq 8 \implies v \cdot I(v) \geq 4 \implies v_I^2 \geq 0
-,$$
-a contradiction.
-Finally, the converse follows from [Nam85, 2.13 and 2.15], since $\ten[k]/\Orth(\ten)$ contains one orbit for $k=-2$ and two orbits for $k=-4$.
+Apply @lem:root-folding-tdp, whose proof checks primitivity, divisibility and all nonfixed cases in the displayed $U\oplus U(2)\oplus E_8^2$ coordinates. In particular divisibility need not stay unchanged under passage to an invariant sublattice, and a nonorthogonal orbit sum need not have twice the original norm. The calculation uses the actual anti-swap action of [@AEGS25, Definition 2.3 and Lemma 3.4]; it is not a general statement about arbitrary involutions.
 :::
 
 

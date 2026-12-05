@@ -82,7 +82,7 @@ The deck transformation of $\phi_{ij}$ is a biregular automorphism of $S$ [@Dol1
 
 ::: {.proposition #prop:polarized-enriques-double-cover title="The double cover defined by a degree-$2$ numerical polarization"}
 
-Let $Z$ be an Enriques surface (@def:enriques-surface) with $ADE$ singularities, and let $[\mcl_Z]\in\Pic(Z)/\ZZ_2$ be an ample numerical polarization (@def:numerical-polarization) of degree (@def:graded-object) $2$.
+Let $Z$ be an Enriques surface (@def:enriques-surface) with $ADE$ singularities, and let $[\mcl_Z]\in\Pic(Z)/\ZZ_2$ be an ample numerical polarization (@def:numerical-polarization) of degree $2$.
 Let $\mathcal{M} = \mcl_Z^{\tensor_{\OO_Z} 2}$, a $2$-divisible polarization (@def:polarization-functors) of degree $8$.
 Then $\abs{\mathcal{M}}$ is basepoint-free and defines a double cover $\rho\colon Z\to W$ onto a quartic del Pezzo surface (@def:degree-of-del-pezzo-surface) $W$ with singularities of type $4A_1$ or $A_3 + 2A_1$.
 The ramification divisor $R_Z\in\abs{\mathcal{M}}$ of $\rho$ is ample, and the pair $(Z, \eps R_Z)$ is log canonical for $0 < \eps \ll 1$ [@AEGS25, Sec. 1].

@@ -1,0 +1,31 @@
+INDEPENDENT ACCEPTANCE — research-665-larger-fppf-comparison
+
+Starting base: ee6dc73b6a73017c2f1110c74f0003711ca9b434 (also fetched omm/main just before delivery).
+Route: research. Original objects: F:R_2 -> K_2, arbitrary locally Noetherian complex bases, literal def:resolved-coble-cover-tuple including nonpresented j and j=iota.
+Scope exclusions retained: excluded-wall models, off-locus enhancements, further forgetful maps. Research#665 itself is not closed.
+
+1. Canonical algebraic presentation, nilpotents, base change, arrows: MET.
+Source: thm:larger-fppf-comparison(1) and its complete proof in direct-moduli-functors-arithmetic-groups-and-period-spaces.md. Independent corrected full review, item (1), in checks/27-review.md. The proof reconstructs section modules, invariant quadric, fixed section, blowup, trace deck and normalized contracted cover, commuting with arbitrary base change and every underlying arrow.
+
+2. Complete finite-unramified framed enhancement scheme, descent and fixed-divisor hypotheses: MET.
+Source: thm:larger-fppf-comparison(2), normalized equalizers and conjugation descent. Independent corrected full review, item (2), plus checks/20-read.md and checks/20-compute.md. No flatness or connectedness assertion is made; V(2t) components fail first-order lifting.
+
+3. Exact arrow-lifts, enhanced stabilizers and 2-fibres: MET.
+Source: normalized-atlas conjugation r a r^{-1}=a' and C_{P_f}(a) x mu_2. Framed fibres are setoids, while enhanced automorphism groups are centralizers; orbit indices are not total fibre counts. Independent reviews in checks/27-review.md, checks/20-read.md and checks/20-compute.md. Literal tau is retained, with deletion only under the distinct-second convention.
+
+4. Exact essential image for every literal enhancement: MET after repair.
+Initial a34fb4d3ee was NOT MET here: the old proof used the narrower presented-source essential-image theorem. Two independent gap findings were accepted and #14 retracted; the initial MET verdict was rejected for failing to test that scope. The new lem:literal-tuple-underlying-presentation proves the implication directly from the allowed E-only contraction, Saint-Donat, cone parity and Stein-factorized double cover. The corrected second review in checks/25-review.md accepts this repair. Updated converse citations now cover every literal j, including j=iota.
+
+5. Canonical clopen component and non-atlas scope: MET.
+Source: thm:larger-fppf-comparison items (3) and (4), direct-coble-geometry atlas-inputs and nonpresentation scope. A finite unramified scheme is separated; 024T makes its canonical section open and closed. It is a presentation of the canonical component only, not an atlas of all tuples. The accepted K^2=0 extra enhancement remains.
+
+6. Downstream uses and retained open questions: MET.
+direct-coble-geometry.md, proof-strategies-and-research-programs.md and open-questions.md were checked at the full diff. They no longer call the solved on-locus items open and retain genuinely independent excluded-wall/off-locus/further-forgetful problems. No full-atlas statement survives.
+
+7. Independent proof and source verification: MET.
+The final corrected non-author review covers the entire contribution and its repair, not just the last commit. Model verification accepts claims-ledger #27. Exact atlas/deflection scripts exited 0 and verified group laws, substitutions, stabilizers, labels, orbits and centralizers. No Lean statement was requested or used. No engineering suite or CI gate is claimed as mathematical evidence. docs_check --source has zero new findings against the accepted baseline. Four modified pages rendered successfully; the final repaired page also rendered successfully.
+
+8. Contribution integrity and test quality: MET.
+All paths in the complete contribution belong to the four owning writing pages or their research/report evidence. No tests were removed, weakened or edited. The exact mathematical scripts check actual coefficient/group behavior with independent oracles, not mocks or process counters. The worktree is clean. omm/main equals the intake base, so no rebase or integration change has invalidated the accepted review.
+
+Overall: the authorized larger-fppf-comparison unit is MET and ready for delivery. Research#665 remains open for its independently owned excluded-wall/off-locus/further-forgetful obligations.

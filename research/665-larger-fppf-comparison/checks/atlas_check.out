@@ -1,0 +1,17 @@
+|P| = 32 ; |Stab(f0)| = 8 ; square-one = 6
+Stab(f0): ['D(1,1)', 'D(1,-1)', 'D(-1,1)', 'D(-1,-1)', 'E(1,1)', 'E(1,-1)', 'E(-1,1)', 'E(-1,-1)']
+Enhancements excluding iota: 5
+Element orders in Stab(f0): [1, 2, 2, 2, 2, 2, 4, 4]
+orbit D(-1,1) size 2 ; |C_P| = 4 ; |enhanced Aut| = 8
+orbit D(1,1) size 1 ; |C_P| = 8 ; |enhanced Aut| = 16
+orbit E(-1,-1) size 2 ; |C_P| = 4 ; |enhanced Aut| = 8
+Whole-line stabilizer: ['D(1,1)', 'D(-1,-1)', 'E(1,1)', 'E(-1,-1)']
+Whole-line enhancements excluding iota: 3
+Equalizers on the t-line for labels occurring at 0 or generically:
+D(1,1) : ( 0 ), det = 1
+D(1,-1) : ( -2*t*x*y ), det = -1
+D(-1,1) : ( -2*t*x*y ), det = -1
+D(-1,-1) : ( 0 ), det = 1
+E(1,1) : ( 0 ), det = -1
+E(-1,-1) : ( 0 ), det = -1
+All exact assertions passed.

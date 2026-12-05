@@ -224,8 +224,8 @@ The first two assertions are @thm:nonreflective-r-plus-a-22 together with @cor:v
 Each lattice $M$ of the table is an even $2$-elementary hyperbolic lattice distinct from $\EnriquesInvariants$ that embeds primitively in $\lkt$ with the complement listed in @tbl-coble-lattices, so @thm:k3-automorphism-sequence applies to a K3 surface $X$ with $S_X = M$: $\Aut X$ is finite exactly when $S_X$ is two-reflective, and no lattice of the table is.
 :::
 
-::: {.remark #rmk:reflection-data-hypotheses title="The hypotheses of the mechanism"}
-Reflectivity and two-reflectivity are the hypotheses under which the reflection data determine the boundary of the compactification; the mechanism itself, every failure instance among the sibling work units with its evidence, and the replacements in use for the rows where the data fail are gathered in @sec-reflection-data-and-replacements.
+::: {.remark #rmk:reflection-data-hypotheses title="Finite reflection chambers"}
+Reflectivity gives a finite-volume chamber for $W_r(S)$, and two-reflectivity gives one for $W_2(S)$, by @cor:vinberg-terminates-reflective. A stable-pair compactification additionally requires its geometric wall marking and contraction rule, as in @sec-reflection-data-and-replacements.
 :::
 
 ## Maximal parabolic subdiagrams and cusps
@@ -399,15 +399,13 @@ This is [@Ale22, §3, paragraph "(11,11,1)"], the case $(11,11,1)$ of @thm:maxim
 
 ::: {.corollary #cor:coble-picard-cusp-quotients title="The two quotient lattices of $S_\Co$"}
 
-Let $v_1,v_2\in S_\Co$ represent the two orbits (@def:group-orbit) of @thm:coble-picard-parabolics.
-Then $\qty{v_1^{\perp}}^{\mathrm{nd}}$ and $\qty{v_2^{\perp}}^{\mathrm{nd}}$ are negative definite (@def:definiteness) even $2$-elementary lattices with invariants $(9,9,1)$, and they are not isometric.
+The two primitive isotropic-vector orbits of @thm:coble-picard-parabolics have negative-definite reductions
+$$K_1=E_8(2)\oplus A_1,\qquad K_2=A_1^{\oplus9}.$$
+Both have invariants $(9,9,1)$ and both isotropic vectors have even ordinary type, but the reductions are nonisometric.
 :::
 
 ::: {.proof}
-
-Both vectors are even ordinary (@def:two-elementary-isotropic-types), so by @thm:isotropic-trichotomy (2) each reduction is negative definite with invariants $(11-2,11-2,1)=(9,9,1)$.
-The isometry $-1$ exchanges the two components of the positive cone (@not:reflection-groups-sign-convention), so $\Orth(S_\Co)=\Orth^+(S_\Co)\times\{\pm1\}$, and an element of $\Orth(S_\Co)$ that maps $v_1$ to a vector in the closure of the positive cone lies in $\Orth^+(S_\Co)$.
-So $v_1$ and $v_2$ lie in distinct $\Orth(S_\Co)$-orbits, and by @thm:isotropic-trichotomy their reductions are not isometric.
+Each lattice $U(2)\oplus K_i$ has signature $(1,10)$ and invariants $(11,11,1)$, hence is isometric to $S_\Co$ by the indefinite $2$-elementary uniqueness theorem [@Nik80, Thm. 3.6.2]. The first basis vector of $U(2)$ is primitive of divisibility two and has reduction $K_i$; its discriminant class is noncharacteristic, so its type is even ordinary. In $K_1$ there are exactly two vectors of square $-2$, the roots in its $A_1$ summand, while $K_2$ has 18. Indeed $E_8(2)$ has minimal nonzero negative norm $-4$, and norms add in these negative orthogonal sums. Thus the two reductions and isotropic-vector orbits are distinct. The preceding two-orbit theorem makes this list exhaustive. The trichotomy records their common type and discriminant invariants; its uniqueness clause for indefinite reductions does not identify these definite lattices.
 :::
 
 ## The $0$-cusps of the Coble families without a finite diagram
@@ -454,16 +452,29 @@ Every boundary lattice of the table is therefore two-reflective by [@Nik79b, Thm
 
 ::: {.remark #rmk:coble-isotropic-types title="The fibration classes without the diagram"}
 
-For the three non-reflective rows, the $\Orth(M)$-orbits of primitive isotropic vectors of $M$ --- the classes that the maximal parabolic subdiagrams of $\Gamma_r(M)$ would classify by @thm:parabolic-isotropic-correspondence --- are classified instead by the three isotropic types: a primitive isotropic vector of a $2$-elementary lattice is odd, even ordinary or even characteristic, the type is decided by the divisibility and the discriminant class, and each type realizes at most one $\Orth(M)$-orbit [@AE22, Prop. 5.5, printed p. 22].
-By @thm:elliptic-fibrations-isotropic these orbits are the classes of elliptic fibrations of the K3 cover, so the fibration classes of the three families are available without any Coxeter diagram.
+The trichotomy gives divisibility and discriminant type; it does not classify primitive isotropic-vector orbits when the reductions are negative definite. Here is an explicit failure for each of the three non-reflective rows. With negative-definite root-lattice conventions, the following pairs $K,K'$ have the same $2$-elementary invariants, and $U\oplus K\simeq U\oplus K'\simeq M$ by indefinite uniqueness [@Nik80, Thm. 3.6.2]:
+
+| $(r(M),a(M),\delta(M))$ | $K$ | $K'$ | Numbers of square-$-2$ vectors |
+|---|---|---|---|
+| $(17,5,1)$ | $E_8\oplus D_4\oplus A_1^{\oplus3}$ | $D_{10}\oplus D_4\oplus A_1$ | $270$, $206$ |
+| $(18,4,1)$ | $E_8\oplus D_6\oplus A_1^{\oplus2}$ | $D_{14}\oplus A_1^{\oplus2}$ | $304$, $368$ |
+| $(19,3,1)$ | $E_8\oplus D_8\oplus A_1$ | $D_{16}\oplus A_1$ | $354$, $482$ |
+
+The discriminant groups follow from $A_{E_8}=0$, $A_{D_{2m}}\simeq(\ZZ/2)^2$ and $A_{A_1}\simeq\ZZ/2$; the $A_1$ factors give $\delta=1$. The root counts are $240$ for $E_8$, $2n(n-1)$ for $D_n$, and $2$ for $A_1$, and add under negative orthogonal sum. Hence each pair is nonisometric. In each displayed decomposition the first basis vector of $U$ is primitive of divisibility one, so all six examples have the same odd type within their row. An isometry taking one vector to another induces an isometry of the reductions, which the root counts exclude. Thus even the odd type already contains multiple $\Orth(M)$-orbits in each row. A complete fibration classification requires definite reductions and embedding/orbit data, beyond these examples; it is distinct from the cusp classification for the signature-$(2,\ast)$ period complement $N$ in @prop:coble-table-cusp-boundary-lattices.
 :::
 
-::: {.question #qst:coble-nonreflective-semifans title="The semifans of the three non-reflective Coble families"}
+::: {.question #qst:coble-nonreflective-semifans title="Stable-pair semifans for the families with non-reflective generic Picard lattice"}
 
-For the rows $n = 7$, $8$ with $\delta = 1$, and $9$ of @tbl-coble-lattices the lattice $M$ is not reflective (@thm:nonreflective-r-plus-a-22): $W_r(M)$ has infinite index in $\Orth(M)$, Vinberg's algorithm does not terminate (@cor:vinberg-terminates-reflective), and the reflection semifan of $W_r(M)$ is not a fan [@AE22, Def. 3.5, printed p. 10].
-The $0$-cusps of the three families and their boundary lattices are nonetheless classified without the diagram, by @prop:coble-table-cusp-boundary-lattices.
-Which collection of semifans does the semitoroidal compactification of these three families use at their $0$-cusps, and does it admit a description by folding a finite Coxeter diagram, as the Enriques model does (@prop:fen2-zero-cusp-lattices)?
-The candidate replacements are semifans from recognizable divisors, where no chamber exists, and the induced reflection subgroup, where the diagram would belong to a subgroup; the first is conjectural on the line $g = 0$, since the ramification divisor of the involution is a union of rational curves [@AE22, §4C, printed pp. 16--17], and [@AE22, Thm. 9.10, printed p. 56] identifies the semitoroidal compactification by ramification semifans only for the fifty lattices with $g \geq 2$.
+
+Research: [research#675](https://github.com/dzackgarza/research/issues/675).
+
+For $n=7$, $n=8$ with $\delta=1$, and $n=9$, the generic invariant/Picard lattice $M$ is respectively $(17,5,1)$, $(18,4,1)$, and $(19,3,1)$ and is non-reflective (@thm:nonreflective-r-plus-a-22). Its reflection chamber still exists; non-reflectivity concerns the index/covolume of its reflection group, not the existence of a chamber.
+
+The cusp lattice is a different object. Put $N=M^{\perp\lkt}$ and, for a primitive isotropic vector $\eta\in N$, put $K_\eta=\eta^{\perp N}/\ZZ\eta$. By @prop:coble-table-cusp-boundary-lattices the actual cusp lattices are $(3,3,1)$; $(2,2,1)$ and $(2,2,0)$; and $\langle2\rangle$, respectively. They are reflective, with finite Coxeter data; $\langle2\rangle$ is rootless and its positive ray gives the cusp fan. Non-reflectivity of $M$ does not imply non-reflectivity of $K_\eta$ or refute a compactification theorem for the period space.
+
+For each of these three families, fix the actual family functor, the polarization or added structure, and the relative stable divisor. Construct its stable-pair compactification, prove the required recognizability and semitoroidal comparison, and determine its compatible semifans at every actual cusp, under the actual parabolic images. Decide by proof whether each is described by a generalized Coxeter construction or a folding of specified ambient diagrams. The arithmetic chamber alone does not specify the stable divisor or its relevance marking.
+
+The raw fixed rational-curve divisor does not satisfy the positive-genus hypothesis of [@AE22, Theorem 9.10, printed p. 56]; its positivity obstruction is @thm:coble-n-recognizable-verdict. This does not disprove the target for another specified stable divisor.
 :::
 
 ## Reflection groups and automorphisms of the K3 cover
