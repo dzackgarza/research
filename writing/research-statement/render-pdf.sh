@@ -1,6 +1,9 @@
 #!/usr/bin/env bash
 set -euo pipefail
 export TEXINPUTS=".:${PANDOC_DIR:?}/styles//:$PANDOC_DIR/figures:$PANDOC_DIR/config//:"
+log=$(mktemp)
+trap 'rm -f "$log"' EXIT
+{
 case "${1:?Specify statement or bibliography}" in
     statement)
         shift
@@ -22,3 +25,8 @@ case "${1:?Specify statement or bibliography}" in
         exit 2
         ;;
 esac
+} 2>&1 | tee "$log"
+if grep -Eq 'Citeproc: citation .* not found|Citation .* undefined|There were undefined citations' "$log"; then
+    printf '%s\n' 'PDF has unresolved citations; fix the published bibliography.' >&2
+    exit 1
+fi
