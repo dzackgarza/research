@@ -1,0 +1,14 @@
+# Tasks: Relative Coble moduli comparisons
+
+Authority: [#797](https://github.com/dzackgarza/research/issues/797), source revision `4aba1619b5ea0434f36101441d6dbe0f61055a30`, issue updated 2026-12-06T11:36:04Z. The original issue retains its complete acceptance.
+
+Use the existing repository work order and real prerequisites. These are the executable tasks for the owning work unit; do not close the issue until its complete original acceptance holds.
+
+- [ ] T001 (FR-001) Resolve global boundedness of the nef labels and global properties of the specified refinements from cor:coble-one-node-boundary-degree-two in the actual moduli-functor chapter. Establish a proof or exact counterexample and distinguish analytic comparison from algebraicity.
+- [ ] T002 (FR-002) Resolve qst:coble-ample-quasipolarized-comparison for def:coble-ample-family and its line-bundle versions. Determine forgetting maps, essential images, fibres, automorphisms and correspondence retaining both classes. Use the proved branch-normalized representative; distinguish nef-and-big and ample.
+- [ ] T003 (FR-003) Complete def:coble-contracted-polarized-family and def:coble-resolution-correspondence comparisons for V₂, V₂^one and Res₂ at the chapter and actual #666 owner. Verify Cartier/Q-Cartier/reflexive data, additional Du Val contractions, simultaneous resolution and exact family hypotheses. **After:** T002 where used.
+- [ ] T004 (FR-004) Complete the specified neighbouring Enriques and lattice-polarized K3 correspondence maps with all cover/involution/resolution/marking choices; establish universal objects and base-change compatibility on the actual stacks. **After:** applicable T002–T003.
+- [ ] T005 (FR-005) Determine actual local systems, representations, period and monodromy comparisons on the remaining functors; preserve proved cover groups, refuted integral anti-invariant descent and proved projective descent. **After:** applicable T004 and family comparisons.
+- [ ] T006 (FR-006) Complete outstanding marked Torelli and quotient/rigidification comparisons and full automorphism groups, checking AE25 v4 Remark 5.11 against the earlier assertion. Distinguish smooth nonseparated and ADE/Weyl-modified moduli. **After:** applicable T004–T005.
+- [ ] T007 (FR-007) Complete arithmetic models and qst:coble-projective-return for every specified intrinsic, cover, polarized, neighbouring and marked functor. Establish actual effective-return obstruction and hypotheses, deck rigidification and all required base-ring, stack, coarse-space and analytic properties using numbered primary sources. **After:** applicable T001–T006.
+- [ ] T008 Integrate actual results into all affected mathematical definitions, statements and consumers. Verify every original theorem-chain and base-ring obligation against the published mathematical source, not a conditional result or report. **After:** T001–T007.
