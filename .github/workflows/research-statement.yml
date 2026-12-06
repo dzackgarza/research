@@ -4,6 +4,8 @@ name: Research statement PDFs
     branches: [main]
     paths:
       - 'writing/research-statement/**'
+      - '!writing/research-statement/ResearchStatement.pdf'
+      - '!writing/research-statement/annotated-bibliography.pdf'
       - '.github/workflows/research-statement.yml'
   workflow_dispatch: null
 permissions:
