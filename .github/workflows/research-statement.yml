@@ -1,0 +1,34 @@
+name: Research statement PDFs
+'on':
+  push:
+    branches: [main]
+    paths:
+      - 'writing/research-statement/**'
+      - '.github/workflows/research-statement.yml'
+  workflow_dispatch: null
+permissions:
+  contents: read
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    container: ghcr.io/dzackgarza/sage:develop
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: Provision shared Pandoc sources
+        run: git clone --depth 1 https://github.com/dzackgarza/pandoc-config "$HOME/.pandoc"
+      - name: Build the statement and bibliography
+        working-directory: writing/research-statement
+        shell: bash
+        run: |
+          export PANDOC_DIR="$HOME/.pandoc"
+          bash render-pdf.sh statement
+          bash render-pdf.sh bibliography
+          pdfinfo ResearchStatement.pdf
+          pdfinfo annotated-bibliography.pdf
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: research-statement-pdfs
+          path: |
+            writing/research-statement/ResearchStatement.pdf
+            writing/research-statement/annotated-bibliography.pdf
+          if-no-files-found: error
