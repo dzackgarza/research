@@ -488,7 +488,7 @@
 [@MFK94] · [Publisher page](https://link.springer.com/book/9783540569633)
 
 - Constructs the reductive quotient on the semistable locus for a linearized action. For a projective variety and an ample linearization it is the Proj of the graded invariant section ring [@MFK94, Ch. 1, §4, pp. 36–43, Thm. 1.10 in the numbering of the 2nd ed. and the discussion following its proof].
-- Tests semistability by the weights of one-parameter subgroups on the limiting fibers of the linearized line bundle [@MFK94, Ch. 2, §1, pp. 48–54, Thm. 2.1 in the numbering of the 2nd ed.].
+- Let a reductive group $G$ act on a proper scheme $X$ with an ample linearized line bundle $L$. For a one-parameter subgroup $\lambda$ and the limit $x_0=\lim_{t\to0}\lambda(t)x$, write $\chi(t)=t^r$ for the character by which $\lambda$ acts on $L_{x_0}$, and set $\mu^L(x,\lambda)=-r$. The Hilbert–Mumford criterion is $x\in X^{ss}(L)$ exactly when $\mu^L(x,\lambda)\ge0$ for every $\lambda$, and $x\in X^s_{(0)}(L)$ exactly when $\mu^L(x,\lambda)>0$ for every $\lambda$ [@MFK94, Ch. 2, §1, Def. 2.2 and Thm. 2.1, p. 49 in the numbering of the 2nd ed.].
 
 ## Mir81
 
