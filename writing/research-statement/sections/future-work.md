@@ -100,10 +100,10 @@ Open subsets of these moduli spaces are referenced in the literature, e.g. in [@
 Halphen surfaces of index 2 are special classes of elliptic surfaces without a global section, and are double-covered by K3 surfaces cf. [@Kim18].
 [@ABE22] and [@AT17] introduce stable pair compactifications for special classes of elliptic fibrations.
 In particular, there is a starting point for this study provided by [@AE22], for which the case \( S = (10, 10, 1) \) corresponds to K3 surfaces \( X \) with nonsymplectic involution \( \iota \) such that \( Y \definedas X/\iota \) is an index 2 Halphen pencil.
-More generally, by [@AE22, §4C], the lattices \( S = (10+n, 12-n, \delta) \) for \( 1\leq n\leq 9 \) yield index 2 Halphen K3 surfaces \( X \) with \( I_{2k} \) fiber, and the surfaces \( \overline{Y} \) obtained from contracting the \( (-1) \)-curves in the special fiber are index 2 Halphen pencils with an \( I_k \) fiber.
+More generally, by [@AE22, §4C], the lattices \( S = (10+k, 12-k, \delta) \) for \( 1\leq k\leq 9 \) yield index 2 Halphen K3 surfaces \( X \) with \( I_{2k} \) fiber, and the surfaces \( \overline{Y} \) obtained from contracting the \( (-1) \)-curves in the special fiber are index 2 Halphen pencils with an \( I_k \) fiber.
 
 In particular, these are precisely the lattices that appear in @fig:coble-boundary-components-table.
-I conjecture that these lattices can be used to construct period domains of such pencils, yielding moduli spaces \( M_{H, 2, k} \) of Halphen surfaces of index 2 with an \( I_{2k} \) fiber, and that the matching of these lattices arises from a geometric comparison to Coble surfaces.
+I conjecture that these lattices can be used to construct period domains of such pencils, yielding moduli spaces \( M_{H, 2, k} \) of Halphen surfaces of index 2 with a simple \( I_k \) fiber, and that the matching of these lattices arises from a geometric comparison to Coble surfaces.
 Consequently, their KSBA compactifications can be studied, much as was done for \( F_{\En, 2} \) and \( \fco \) in our previous and current work, and I conjecture that the boundary strata of \( M_{H, 2, k} \) can be classified in a similar way.
 In particular, I conjecture that the normalizations of the stable pair compactifications \( \overline{M_{H, 2, k}}^R \) are isomorphic to semitoroidal compactifications of the corresponding period domains, where \( R \) is a suitably canonical choice of divisor.
 In particular, a Halphen surface of index \( m\geq 2 \) has a unique multiple fiber of multiplicity \( m \), and I conjecture that such a fiber can be used to construct a recognizable divisor \( R \).
@@ -115,7 +115,7 @@ Further study would include
 
 - Constructing Baily-Borel compactification \( \overline{F_{S}}^{\operatorname{BB}} \),
 
-- Studying \( {\Orth}(S) \)-orbits of isotropic vectors \( e_i \) in \( S \),
+- Studying orbits of primitive isotropic vectors \( e_i \) in the period lattice \( T=S^\perp\subset L_{K3} \) under the arithmetic group of the chosen moduli problem (the full \( {\Orth}(T) \) in the unmarked involution period space of [@AE22, §5]),
 
 - Using lattice-theoretic techniques to determine the cusp diagram of \( \del \overline{ F_{S}}^{\operatorname{BB}} \),
 
