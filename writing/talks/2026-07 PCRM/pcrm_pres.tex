@@ -593,10 +593,36 @@ where $\Gamma_{\Co, n, 2} \definedas \Orth^+(T_{\Co, n, \delta}) \cap \im\!\big(
 \item Since $\exists\, T_{\Co, n, \delta} \injects T_{\En} \injects T_{(2,2,0)} \injects \lkt$ and $\Gamma_{\Co, n, 2} \leq \Orth^+(T_{\Co, n, \delta})$, $\Gamma_{\En, 2} \leq \Orth^+(T_{\En})$ have finite index, both vertical maps below have finite fibres:
 \[
 \begin{tikzcd}[ampersand replacement=\&, column sep=1.8em, row sep=1.6em]
-F_{(10+n, 12-n, \delta)} \arrow[r] \& F_{\En} \& \coprod_{h} F_{\En, h} \arrow[l, "\text{fin.}"'] \arrow[r] \& \coprod_{d} F_{2d} \\
+F_{(10+n, 12-n, \delta)} \arrow[r] \& F_{\En} \& {\displaystyle\coprod_{h}} F_{\En, h} \arrow[l, "\text{fin.}"'] \arrow[r] \& {\displaystyle\coprod_{d}} F_{2d} \\
 F_{(10+n, 12-n, \delta), 2} \arrow[u, "\text{fin.}"'] \arrow[r] \& F_{\En, 2} \arrow[u, "\text{fin.}"'] \arrow[ur, hook] \arrow[r] \& F_{(2,2,0)} \arrow[r] \arrow[ur, hook] \& F_4 \arrow[u, hook]
 \end{tikzcd}
 \]
+\end{itemize}
+}
+\end{frame}
+
+\begin{frame}\frametitle{Geometric Maps Between Moduli Spaces}
+\begin{center}
+\vspace{-0.2em}
+{\scriptsize
+\begin{tikzcd}[ampersand replacement=\&, column sep=1.2em, row sep=0.75em]
+M_{H, 2, (I_n)} \arrow[r, "\rho"] \& M_{\mathrm{RES}, 2, (I_n)} \arrow[dr, dashed, shift left=2.5pt, "\beta_2"] \arrow[drr, dashed, bend left=11, "\kappa_2"] \& \&[1.2em] \\
+\& \& M_{\Co, n} \arrow[ul, dashed, shift left=2.5pt, "\gamma_2"] \arrow[dl, dashed, shift left=2.5pt, "\gamma_1"] \arrow[r, dashed, "\kappa"] \& F_{(10+n, 12-n, \delta)} \\
+{\displaystyle\coprod_{k_1+k_2=n}} M_{H, 1, (I_{k_1}, I_{k_2})} \arrow[r, "\rho"] \& {\displaystyle\coprod_{k_1+k_2=n}} M_{\mathrm{RES}, 1, (I_{k_1}, I_{k_2})} \arrow[ur, dashed, shift left=2.5pt, "\beta_1"] \arrow[urr, dashed, bend right=11, "\kappa_1"'] \& \&
+\end{tikzcd}\par
+}
+\vspace{1pt}
+{\tiny All spaces have $\dim = 10 - n$ (top: $1 \leq n \leq 9$; bottom: $2 \leq n \leq 10$); dashed arrows are conjectural on moduli.\par}
+\end{center}
+\vspace{-0.5em}
+{
+\setbeamerfont{itemize/enumerate body}{size=\scriptsize}
+\begin{itemize}\setlength{\itemsep}{1.5pt}\setlength{\parskip}{0pt}
+\item $\rho$: blows up the $9$ basepoints of a plane pencil in $\PP^2$ and forgets the plane model (modulo Cremona equivalence) \cite[Rmk.~4.9.4]{CDL25}.
+\item $J\colon M_{\mathrm{RES}, m, \vec{a}} \to M_{\mathrm{RES}, 1, \vec{a}}$: takes the Jacobian fibration $Y \mapsto J(Y)$, forgetting the $m$-tuple fiber ($1$-dim.\ fibers for $m \geq 2$) \cite{CD12, MZ21}.
+\item $\beta_2, \gamma_2$ ($1 \leq n \leq 9$): $\beta_2$ blows up the $n$ nodes of a simple $I_n$ fiber; $\gamma_2$ contracts $n$ disjoint $(-1)$-curves forming an $n$-cycle with $C_1, \dots, C_n$ ($n=1$: any $(-1)$-curve on unnodal $V$ \cite{DZ99, DM20}).
+\item $\beta_1, \gamma_1$ ($2 \leq n \leq 10$): $\beta_1$ blows up the $n$ nodes of two simple fibers $(I_{k_1}, I_{k_2})$, $k_1 + k_2 = n$; $\gamma_1$ contracts $n$ disjoint $(-1)$-curves forming $(k_1, k_2)$-cycles (sole route at $n=10$ \cite[\S 4C]{AE22}). Surface correspondences \cite[Prop.~9.1.4]{DK25}; finite-to-finite generically \cite[Thm.~6.7]{DZ99}.
+\item $\kappa, \kappa_1, \kappa_2$: $\kappa$ takes the K3 cover branched along $C = \sum C_i$ (marked $n=1$ \cite[Prop.~5.4.6]{CDL25}); $\kappa_1, \kappa_2$ branch over the simple fiber(s) and resolve the $n$ $A_1$-nodes, factoring through $\kappa$ \cite[\S 4C]{AE22}.
 \end{itemize}
 }
 \end{frame}
