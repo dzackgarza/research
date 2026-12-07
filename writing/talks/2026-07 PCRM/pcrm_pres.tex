@@ -578,17 +578,23 @@ Eleven K3 lattice families for Coble surfaces with $1 \leq n \leq 10$ boundary c
 \end{frame}
 
 \begin{frame}\frametitle{Moduli Spaces and Period Embeddings}
-{\footnotesize
-\begin{itemize}\setlength{\itemsep}{4pt}
-\item $M_{\Co, n}$: moduli space of Coble surfaces with $n$ boundary components.
-\item $M_{\mathrm{RES}, m, \vec{a}}$: moduli space of index-$m$ rational elliptic surfaces with fiber configuration $\vec{a}$ (e.g.\ $M_{\mathrm{RES}, 1}$ \cite{Mir81}, $M_{\mathrm{RES}, 2}$ \cite{MZ21}, $\vec{a} = (I_k)$).
-\item $M_{H, m, \vec{a}}$: moduli space of index-$m$ Halphen pencils in $\PP^2$ \cite{Zan23}; resolving the $9$ basepoints gives $M_{H, m, \vec{a}} \to M_{\mathrm{RES}, m, \vec{a}}$ \cite[Rmk.~4.9.4]{CDL25}.
-\item $F_{(10+n, 12-n, \delta)}$: moduli space of (polarized) index-$2$ Halphen K3 surfaces \cite[\S 4C]{AE22} with invariant lattice $S_{\Co, n}$; blowing up / contracting along an $I_n$ fiber and taking K3 double covers relates $M_{\Co, n}$, $M_{\mathrm{RES}, 2, (I_n)}$, and $F_{(10+n, 12-n, \delta)}$ \cite{DZ99, DM20, DK25}.
-\item For each $n$, $\exists\, T_{\Co, n} \injects T_{\En}$, giving the factorization
+{\scriptsize
+\begin{itemize}\setlength{\itemsep}{2.5pt}\setlength{\parskip}{0pt}
+\item $M_{\Co, n}$: moduli of Coble surfaces with $n$ boundary components.
+\item $M_{\mathrm{RES}, m, \vec{a}}$: moduli of index-$m$ rational elliptic surfaces with fiber configuration $\vec{a}$ (e.g.\ $M_{\mathrm{RES}, 1}$ \cite{Mir81}, $M_{\mathrm{RES}, 2}$ \cite{MZ21}, $\vec{a} = (I_k)$).
+\item $M_{H, m, \vec{a}}$: moduli of index-$m$ Halphen pencils in $\PP^2$ \cite{Zan23}; resolving the $9$ basepoints gives $M_{H, m, \vec{a}} \to M_{\mathrm{RES}, m, \vec{a}}$ \cite[Rmk.~4.9.4]{CDL25}.
+\item Index-$2$ Halphen K3 period quotients \cite[\S 4C]{AE22} (related to $M_{\Co, n}$ and $M_{\mathrm{RES}, 2, (I_n)}$ via $I_n$-fiber blowups/contractions and K3 double covers \cite{DZ99, DM20, DK25}):
 \[
-\begin{tikzcd}[ampersand replacement=\&, column sep=2.2em, row sep=1.2em]
-F_{(10+n, 12-n, \delta)} \arrow[rr, hook] \arrow[dr, hook, dashed] \& \& F_{\En} \\
-\& \coprod_{d} F_{\En, d} \arrow[ur] \&
+F_{(10+n, 12-n, \delta)} \definedas \Orth^+(T_{\Co, n, \delta}) \backslash D_{T_{\Co, n, \delta}},
+\qquad
+F_{(10+n, 12-n, \delta), 2} \definedas \Gamma_{\Co, n, 2} \backslash D_{T_{\Co, n, \delta}},
+\]
+where $\Gamma_{\Co, n, 2} \definedas \Orth^+(T_{\Co, n, \delta}) \cap \im\!\big(\Stab_{\Gamma_{\En, 2}}(T_{\Co, n, \delta}) \to \Orth(T_{\Co, n, \delta})\big)$.
+\item Since $\exists\, T_{\Co, n, \delta} \injects T_{\En} \injects T_{(2,2,0)} \injects \lkt$ and $\Gamma_{\Co, n, 2} \leq \Orth^+(T_{\Co, n, \delta})$, $\Gamma_{\En, 2} \leq \Orth^+(T_{\En})$ have finite index, both vertical maps below have finite fibres:
+\[
+\begin{tikzcd}[ampersand replacement=\&, column sep=2.2em, row sep=1.4em]
+F_{(10+n, 12-n, \delta)} \arrow[r] \& F_{\En} \& \& \\
+F_{(10+n, 12-n, \delta), 2} \arrow[u, "\text{fin.}"'] \arrow[r] \& F_{\En, 2} \arrow[u, "\text{fin.}"'] \arrow[r] \& F_{(2,2,0)} \arrow[r] \& F_4
 \end{tikzcd}
 \]
 \end{itemize}
