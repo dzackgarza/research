@@ -15,7 +15,7 @@ def test_the_conditional_corollary_is_on_a_page():
     text = page.read_text(encoding="utf-8")
     assert "#cor:coble-lifting-under-conjecture" in text
     start = text.index("#cor:coble-lifting-under-conjecture")
-    block = text[start:text.index("\n:::", text.index("::: {.proof}", start))]
+    block = text[start : text.index("\n:::", text.index("::: {.proof}", start))]
     assert "entire anti-invariant monodromy lifts" in block
     assert "the subgroup admitting this lift is the proper subgroup" in block
     assert "@cor:coble-invariant-marking-monodromy" in block

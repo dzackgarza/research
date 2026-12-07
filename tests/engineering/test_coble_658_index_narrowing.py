@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import pathlib
 
+from book_pages import replay_coble_probe, run_standalone_checks
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 
@@ -26,7 +27,8 @@ def test_the_index_form_is_on_a_page():
     assert "@prop:d2b-index-exact" in block
     lattices = ROOT / "writing/coble/lattices-and-moduli"
     unmarked = (lattices / "lattices/period-domain-embeddings.md").read_text(encoding="utf-8").split("#rmk:gamma-co-stable ", 1)[1].split("\n:::", 1)[0]
-    polarized = (lattices / "moduli-construction/the-family-of-degree-two-polarized-coble-surfaces.md").read_text(encoding="utf-8").split("#prop:d2b-index-exact", 1)[1].split("\n:::", 1)[0]
+    polarized_text = (lattices / "moduli-construction/the-family-of-degree-two-polarized-coble-surfaces.md").read_text(encoding="utf-8")
+    polarized = polarized_text.split("#prop:d2b-index-exact", 1)[1].split("\n:::", 1)[0]
     assert r"its stable subgroup has index $46\,998\,591\,897\,600$" in unmarked
     assert r"[\Gamma_{\Co,2}:\widetilde\Orth^+(T_\Co)]=696\,729\,600" in polarized
     assert 46_998_591_897_600 == 67_456 * 696_729_600
@@ -34,35 +36,16 @@ def test_the_index_form_is_on_a_page():
 
 def test_the_arithmetic_is_checked():
     probe = ROOT / "computations/reports/coble_658-index-narrowing-probe.py"
-    transcript = (ROOT / "computations/reports/coble_658-index-narrowing-probe-run.txt").read_text(
-        encoding="utf-8")
-    import contextlib
-    import io
-    ns = {}
-    exec(compile(probe.read_text(encoding="utf-8"), str(probe), "exec"), ns)
-    buf = io.StringIO()
-    with contextlib.redirect_stdout(buf):
-        ns["main"]()
-    assert buf.getvalue() == transcript
+    transcript = (ROOT / "computations/reports/coble_658-index-narrowing-probe-run.txt").read_text(encoding="utf-8")
+    output = replay_coble_probe(probe)
+    assert output == transcript
     assert "|P| = 46998591897600 / 67456 = 696729600  = 2^14 * 3^5 * 5^2 * 7" in transcript
     assert "|P| = |W(E_8)| = 696,729,600" in transcript
     assert "verdict: the lemma holds" in transcript
 
 
 def _run_all() -> int:
-    items = [(name, fn) for name, fn in sorted(globals().items())
-             if name.startswith("test_") and callable(fn)]
-    failures = 0
-    for name, fn in items:
-        try:
-            fn()
-        except AssertionError as exc:
-            failures += 1
-            print(f"FAIL {name}: {exc}")
-        else:
-            print(f"ok   {name}")
-    print(f"\n{len(items) - failures}/{len(items)} checks pass")
-    return failures
+    return run_standalone_checks(globals())
 
 
 if __name__ == "__main__":

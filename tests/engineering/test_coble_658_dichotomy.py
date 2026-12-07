@@ -8,8 +8,7 @@ from __future__ import annotations
 
 import pathlib
 
-from book_pages import page_text
-
+from book_pages import page_text, replay_coble_probe, run_standalone_checks
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 PAGE = ROOT / "writing/coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group"
@@ -35,16 +34,9 @@ def test_the_dichotomy_is_on_a_page():
 
 def test_the_dichotomy_is_computed():
     probe = ROOT / "computations/reports/coble_658-dichotomy-probe.py"
-    transcript = (ROOT / "computations/reports/coble_658-dichotomy-probe-run.txt").read_text(
-        encoding="utf-8")
-    import contextlib
-    import io
-    ns = {}
-    exec(compile(probe.read_text(encoding="utf-8"), str(probe), "exec"), ns)
-    buf = io.StringIO()
-    with contextlib.redirect_stdout(buf):
-        ns["main"]()
-    assert buf.getvalue() == transcript
+    transcript = (ROOT / "computations/reports/coble_658-dichotomy-probe-run.txt").read_text(encoding="utf-8")
+    output = replay_coble_probe(probe)
+    assert output == transcript
     assert "the page carries the orbit list [1, 2, 120, 135, 270]: True" in transcript
     assert "orbit lengths sum to |A_{T_Co}| - 1 = 527: True" in transcript
     assert "so G_Co and P have the same order" in transcript
@@ -52,19 +44,7 @@ def test_the_dichotomy_is_computed():
 
 
 def _run_all() -> int:
-    items = [(name, fn) for name, fn in sorted(globals().items())
-             if name.startswith("test_") and callable(fn)]
-    failures = 0
-    for name, fn in items:
-        try:
-            fn()
-        except AssertionError as exc:
-            failures += 1
-            print(f"FAIL {name}: {exc}")
-        else:
-            print(f"ok   {name}")
-    print(f"\n{len(items) - failures}/{len(items)} checks pass")
-    return failures
+    return run_standalone_checks(globals())
 
 
 if __name__ == "__main__":

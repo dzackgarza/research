@@ -8,25 +8,18 @@ bounded search or assuming root transitivity.
 
 from __future__ import annotations
 
-import contextlib
-import io
 import pathlib
 
-
+from book_pages import replay_coble_probe, run_standalone_checks
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 PROBE = ROOT / "computations/reports/coble_658-image-census-probe.py"
 TRANSCRIPT = ROOT / "computations/reports/coble_658-image-census-probe-run.txt"
 
 
-
 def test_the_transcript_is_the_script_output():
-    ns = {}
-    exec(compile(PROBE.read_text(encoding="utf-8"), str(PROBE), "exec"), ns)
-    buf = io.StringIO()
-    with contextlib.redirect_stdout(buf):
-        ns["main"]()
-    assert buf.getvalue() == TRANSCRIPT.read_text(encoding="utf-8")
+    output = replay_coble_probe(PROBE)
+    assert output == TRANSCRIPT.read_text(encoding="utf-8")
 
 
 def test_the_counts_are_the_lattices_counts():
@@ -52,19 +45,7 @@ def test_the_census_is_recorded_on_a_page():
 
 
 def _run_all() -> int:
-    items = [(name, fn) for name, fn in sorted(globals().items())
-             if name.startswith("test_") and callable(fn)]
-    failures = 0
-    for name, fn in items:
-        try:
-            fn()
-        except AssertionError as exc:
-            failures += 1
-            print(f"FAIL {name}: {exc}")
-        else:
-            print(f"ok   {name}")
-    print(f"\n{len(items) - failures}/{len(items)} checks pass")
-    return failures
+    return run_standalone_checks(globals())
 
 
 if __name__ == "__main__":

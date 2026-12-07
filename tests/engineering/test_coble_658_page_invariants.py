@@ -23,28 +23,31 @@ import re
 import shutil
 import subprocess
 
-from book_pages import chapters
+from book_pages import chapters, run_standalone_checks
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 
-PAGES = [path.relative_to(ROOT).as_posix() for page in [
-    "writing/coble/coble-moduli/coble-families-research-program.md",
-    "writing/coble/compactifications/reflection-data-and-replacements.md",
-    "writing/coble/computations/discriminant-form-descent.md",
-    "writing/coble/cusp-correspondence/enriques-to-coble-cusp-correspondence.md",
-    "writing/coble/heegner-report",
-    "writing/coble/lattices-and-moduli/discriminant-orbits-of-the-coble-lattice.md",
-    "writing/coble/lattices-and-moduli/lattices",
-    "writing/coble/lattices-and-moduli/moduli-construction",
-    "writing/coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group",
-    "writing/coble/reference-tables/lattice-and-diagram-conventions.md",
-    "writing/coble/stable-limits/ksba.md",
-    "writing/dissertation/GAPS.md",
-    "writing/open-questions.md",
-] for path in chapters(ROOT / page)]
+PAGES = [
+    path.relative_to(ROOT).as_posix()
+    for page in [
+        "writing/coble/coble-moduli/coble-families-research-program.md",
+        "writing/coble/compactifications/reflection-data-and-replacements.md",
+        "writing/coble/computations/discriminant-form-descent.md",
+        "writing/coble/cusp-correspondence/enriques-to-coble-cusp-correspondence.md",
+        "writing/coble/heegner-report",
+        "writing/coble/lattices-and-moduli/discriminant-orbits-of-the-coble-lattice.md",
+        "writing/coble/lattices-and-moduli/lattices",
+        "writing/coble/lattices-and-moduli/moduli-construction",
+        "writing/coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group",
+        "writing/coble/reference-tables/lattice-and-diagram-conventions.md",
+        "writing/coble/stable-limits/ksba.md",
+        "writing/dissertation/GAPS.md",
+        "writing/open-questions.md",
+    ]
+    for path in chapters(ROOT / page)
+]
 
-BANNED_MACROS = ["\\Gent", "\\Fcox", "\\Fgen", "\\Fco", "\\Fen", "\\Fram", "\\TEn", "\\rk",
-                 "\\bqty", "\\pqty"]
+BANNED_MACROS = ["\\Gent", "\\Fcox", "\\Fgen", "\\Fco", "\\Fen", "\\Fram", "\\TEn", "\\rk", "\\bqty", "\\pqty"]
 
 
 def test_no_undefined_macro():
@@ -55,7 +58,7 @@ def test_no_undefined_macro():
             pattern = re.escape(macro) + (r"(?![A-Za-z])" if macro == "\\Fco" else "")
             for m in re.finditer(pattern, text):
                 line = text.count("\n", 0, m.start()) + 1
-                offenders.append("%s:%d %s" % (page, line, macro))
+                offenders.append(f"{page}:{line} {macro}")
     assert not offenders, offenders
 
 
@@ -71,7 +74,7 @@ def test_every_reference_resolves():
         for m in re.finditer(r"@(?:term:)?([a-z][A-Za-z0-9_]*:[A-Za-z0-9_.\-]+)", text):
             ref = m.group(1).rstrip(".")
             if ref not in defined:
-                offenders.append("%s -> %s" % (page, ref))
+                offenders.append(f"{page} -> {ref}")
     assert not offenders, offenders
 
 
@@ -81,27 +84,14 @@ def test_every_page_parses():
         return
     offenders = []
     for page in PAGES:
-        r = subprocess.run([pandoc, "-f", "markdown", "-t", "native", str(ROOT / page)],
-                           capture_output=True, text=True)
+        r = subprocess.run([pandoc, "-f", "markdown", "-t", "native", str(ROOT / page)], capture_output=True, text=True)
         if r.returncode != 0:
-            offenders.append("%s: %s" % (page, r.stderr.strip().splitlines()[:1]))
+            offenders.append(f"{page}: {r.stderr.strip().splitlines()[:1]}")
     assert not offenders, offenders
 
 
 def _run_all() -> int:
-    items = [(name, fn) for name, fn in sorted(globals().items())
-             if name.startswith("test_") and callable(fn)]
-    failures = 0
-    for name, fn in items:
-        try:
-            fn()
-        except AssertionError as exc:
-            failures += 1
-            print(f"FAIL {name}: {exc}")
-        else:
-            print(f"ok   {name}")
-    print(f"\n{len(items) - failures}/{len(items)} checks pass")
-    return failures
+    return run_standalone_checks(globals())
 
 
 if __name__ == "__main__":

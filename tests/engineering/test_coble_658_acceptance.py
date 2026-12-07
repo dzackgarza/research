@@ -10,6 +10,8 @@ from __future__ import annotations
 import pathlib
 import re
 
+from book_pages import run_standalone_checks
+
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 PAGE = ROOT / "writing/coble/cusp-correspondence/enriques-to-coble-cusp-correspondence.md"
 STACK = ROOT / "writing/coble/lattices-and-moduli/moduli-construction/quotient-stack-presentations-and-monodromy.md"
@@ -44,8 +46,8 @@ def test_the_sign_half_is_stated_in_the_spinor_kernel_and_not_in_SO():
     lemma = block(text, "lem:monodromy-is-spinor-positive")
     assert r"\Orth^+(T_\Co)=\Theta_\bR(T_\Co)" in lemma
     assert "SO^+" not in lemma
-    proof = text[text.index("#lem:monodromy-is-spinor-positive"):]
-    proof = proof[proof.index("::: {.proof}"):proof.index(":::", proof.index("::: {.proof}") + 10)]
+    proof = text[text.index("#lem:monodromy-is-spinor-positive") :]
+    proof = proof[proof.index("::: {.proof}") : proof.index(":::", proof.index("::: {.proof}") + 10)]
     assert "determinant $-1$" in proof
     assert "$[-\\delta^2/2]=[1]$" in proof
 
@@ -72,8 +74,7 @@ def test_no_page_asserts_the_false_universal_stable_equality():
         if pattern.search(line)
     ]
     assert occurrences, "the explicit refutation must remain in the book"
-    assert all("false" in line and "@thm:gamma-co-is-the-stack-monodromy" in line
-               for _, line in occurrences), occurrences
+    assert all("false" in line and "@thm:gamma-co-is-the-stack-monodromy" in line for _, line in occurrences), occurrences
 
 
 def test_the_register_tracks_arithmetic_and_geometric_obligations():
@@ -99,7 +100,7 @@ def test_the_probe_decides_the_question_on_given_generators():
     ns = {}
     exec(compile(PROBE.read_text(encoding="utf-8"), str(PROBE), "exec"), ns)
     s_r, swap = ns["controls"]()
-    assert ns["decide"]([]) [0] == "undecided"
+    assert ns["decide"]([])[0] == "undecided"
     assert ns["decide"]([s_r])[0] == "inclusion-holds"
     verdict, detail = ns["decide"]([s_r, swap])
     assert verdict == "excluding" and detail and detail[0][0] == 1
@@ -127,20 +128,7 @@ def test_item_1e_the_discriminant_half_is_decided():
 
 
 def _run_all() -> int:
-    items = [(name, fn) for name, fn in sorted(globals().items())
-             if name.startswith("test_") and callable(fn)]
-    failures = 0
-    for name, fn in items:
-        try:
-            fn()
-        except AssertionError as exc:
-            failures += 1
-            print(f"FAIL {name}: {exc}")
-        else:
-            print(f"ok   {name}")
-    print(f"\n{len(items) - failures}/{len(items)} checks pass "
-          f"(research#658 item 1e)")
-    return failures
+    return run_standalone_checks(globals(), " (research#658 item 1e)")
 
 
 if __name__ == "__main__":

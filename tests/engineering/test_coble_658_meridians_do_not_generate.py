@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import pathlib
 
+from book_pages import replay_coble_probe, run_standalone_checks
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 
@@ -27,16 +28,9 @@ def test_the_refutation_is_on_a_page():
 def test_the_refutation_is_computed():
     """The refutation's two halves: meridians in the kernel, the swap in Gamma_{Co,2} outside it."""
     probe = ROOT / "computations/reports/coble_658-meridians-do-not-generate-probe.py"
-    transcript = (ROOT / "computations/reports/coble_658-meridians-do-not-generate-probe-run.txt").read_text(
-        encoding="utf-8")
-    import contextlib
-    import io
-    ns = {}
-    exec(compile(probe.read_text(encoding="utf-8"), str(probe), "exec"), ns)
-    buf = io.StringIO()
-    with contextlib.redirect_stdout(buf):
-        ns["main"]()
-    assert buf.getvalue() == transcript
+    transcript = (ROOT / "computations/reports/coble_658-meridians-do-not-generate-probe-run.txt").read_text(encoding="utf-8")
+    output = replay_coble_probe(probe)
+    assert output == transcript
     assert "wall meridian s_d (d = h + a_1):      isometry True, acts trivially on A True" in transcript
     assert "cusp meridian tau_{e', 2h+a_1+a_3}:   isometry True, acts trivially on A True" in transcript
     assert "the swap s of e', f':                 isometry True, acts trivially on A False" in transcript
@@ -45,19 +39,7 @@ def test_the_refutation_is_computed():
 
 
 def _run_all() -> int:
-    items = [(name, fn) for name, fn in sorted(globals().items())
-             if name.startswith("test_") and callable(fn)]
-    failures = 0
-    for name, fn in items:
-        try:
-            fn()
-        except AssertionError as exc:
-            failures += 1
-            print(f"FAIL {name}: {exc}")
-        else:
-            print(f"ok   {name}")
-    print(f"\n{len(items) - failures}/{len(items)} checks pass")
-    return failures
+    return run_standalone_checks(globals())
 
 
 if __name__ == "__main__":

@@ -44,19 +44,19 @@ def test_every_transcript_is_present_with_its_verdict():
     for name, needle in CHAIN:
         path = REPORTS / name
         if not path.is_file():
-            missing.append("%s: absent" % name)
+            missing.append(f"{name}: absent")
             continue
         if needle not in path.read_text(encoding="utf-8"):
-            missing.append("%s: verdict line absent" % name)
+            missing.append(f"{name}: verdict line absent")
         if not (REPORTS / name.replace("-run.txt", ".py")).is_file():
-            missing.append("%s: script absent" % name)
+            missing.append(f"{name}: script absent")
     assert not missing, missing
 
 
 def test_the_index_covers_every_probe_on_main():
     scripts = {p.name for p in REPORTS.glob("coble_658-*.py")}
     indexed = {name.replace("-run.txt", ".py") for name, _ in CHAIN}
-    assert not (scripts - indexed), "unindexed probes: %s" % sorted(scripts - indexed)
+    assert not (scripts - indexed), f"unindexed probes: {sorted(scripts - indexed)}"
 
 
 def test_the_chain_index_is_in_the_book():

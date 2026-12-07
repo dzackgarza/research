@@ -2,9 +2,9 @@
 
 from __future__ import annotations
 
-import contextlib
-import io
 import pathlib
+
+from book_pages import replay_coble_probe, run_standalone_checks
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 PROBE = ROOT / "computations/reports/coble_658-polarized-not-kernel-probe.py"
@@ -12,12 +12,9 @@ TRANSCRIPT = ROOT / "computations/reports/coble_658-polarized-not-kernel-probe-r
 
 
 def test_the_transcript_is_the_script_output():
-    ns = {}
-    exec(compile(PROBE.read_text(encoding="utf-8"), str(PROBE), "exec"), ns)
-    buf = io.StringIO()
-    with contextlib.redirect_stdout(buf):
-        ns["main"]()
-    assert buf.getvalue() == TRANSCRIPT.read_text(encoding="utf-8")
+    output = replay_coble_probe(PROBE)
+    assert output == TRANSCRIPT.read_text(encoding="utf-8")
+
 
 def test_the_swap_is_a_non_trivial_element_of_the_polarized_group():
     out = TRANSCRIPT.read_text(encoding="utf-8")
@@ -26,11 +23,13 @@ def test_the_swap_is_a_non_trivial_element_of_the_polarized_group():
     assert "preserves the E8(2) part of A_{T_Co}: True" in out
     assert "and swaps the two classes [e'/2], [f'/2] of A_{U(2)}: True" in out
 
+
 def test_the_conclusion_is_stated_without_overclaiming():
     out = TRANSCRIPT.read_text(encoding="utf-8")
     assert "NOT contained in ker(rho_{T_Co})" in out
     assert "which this probe does not decide" in out
     assert "verdict: the discriminant kernel is strictly smaller than Gamma_{Co,2}." in out
+
 
 def test_the_polarized_contrast_is_recorded():
     page = ROOT / "writing/coble/cusp-correspondence/enriques-to-coble-cusp-correspondence.md"
@@ -43,19 +42,7 @@ def test_the_polarized_contrast_is_recorded():
 
 
 def _run_all() -> int:
-    items = [(name, fn) for name, fn in sorted(globals().items())
-             if name.startswith("test_") and callable(fn)]
-    failures = 0
-    for name, fn in items:
-        try:
-            fn()
-        except AssertionError as exc:
-            failures += 1
-            print(f"FAIL {name}: {exc}")
-        else:
-            print(f"ok   {name}")
-    print(f"\n{len(items) - failures}/{len(items)} checks pass")
-    return failures
+    return run_standalone_checks(globals())
 
 
 if __name__ == "__main__":

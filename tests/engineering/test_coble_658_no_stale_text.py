@@ -24,7 +24,7 @@ from __future__ import annotations
 
 import pathlib
 
-from book_pages import page_text
+from book_pages import page_text, run_standalone_checks
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 WRITING = ROOT / "writing"
@@ -51,7 +51,7 @@ def test_no_withdrawn_phrasing_survives():
         text = path.read_text(encoding="utf-8", errors="replace")
         for phrase in WITHDRAWN:
             if phrase in text:
-                offenders.append("%s: %s" % (path.relative_to(ROOT), phrase))
+                offenders.append(f"{path.relative_to(ROOT)}: {phrase}")
     assert not offenders, offenders
 
 
@@ -60,7 +60,7 @@ def test_the_replacements_are_present():
     for label, rel in REPLACEMENTS.items():
         text = page_text(ROOT / rel)
         if "#" + label not in text:
-            missing.append("%s in %s" % (label, rel))
+            missing.append(f"{label} in {rel}")
     assert not missing, missing
 
 
@@ -86,19 +86,7 @@ def test_the_pages_point_at_the_divisor_form():
 
 
 def _run_all() -> int:
-    items = [(name, fn) for name, fn in sorted(globals().items())
-             if name.startswith("test_") and callable(fn)]
-    failures = 0
-    for name, fn in items:
-        try:
-            fn()
-        except AssertionError as exc:
-            failures += 1
-            print(f"FAIL {name}: {exc}")
-        else:
-            print(f"ok   {name}")
-    print(f"\n{len(items) - failures}/{len(items)} checks pass")
-    return failures
+    return run_standalone_checks(globals())
 
 
 if __name__ == "__main__":

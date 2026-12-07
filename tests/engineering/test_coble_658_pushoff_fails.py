@@ -4,6 +4,8 @@ from __future__ import annotations
 
 import pathlib
 
+from book_pages import replay_coble_probe
+
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 
 
@@ -18,16 +20,9 @@ def test_the_pushoff_failure_is_on_a_page():
 
 def test_the_family_is_verified():
     probe = ROOT / "computations/reports/coble_658-pushoff-fails-probe.py"
-    transcript = (ROOT / "computations/reports/coble_658-pushoff-fails-probe-run.txt").read_text(
-        encoding="utf-8")
-    import contextlib
-    import io
-    ns = {}
-    exec(compile(probe.read_text(encoding="utf-8"), str(probe), "exec"), ns)
-    buf = io.StringIO()
-    with contextlib.redirect_stdout(buf):
-        ns["main"]()
-    assert buf.getvalue() == transcript
+    transcript = (ROOT / "computations/reports/coble_658-pushoff-fails-probe-run.txt").read_text(encoding="utf-8")
+    output = replay_coble_probe(probe)
+    assert output == transcript
     assert "a =  1:  x_a^2 = -2   (e', f') coefficients (1, -1)" in transcript
     assert "a = 21:  x_a^2 = -2   (e', f') coefficients (1, -221)" in transcript
     assert "distinct lines among them: 11 of 11" in transcript

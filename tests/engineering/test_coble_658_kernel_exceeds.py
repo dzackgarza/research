@@ -2,9 +2,9 @@
 
 from __future__ import annotations
 
-import contextlib
-import io
 import pathlib
+
+from book_pages import replay_coble_probe
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 PROBE = ROOT / "computations/reports/coble_658-kernel-exceeds-short-roots-probe.py"
@@ -12,12 +12,8 @@ TRANSCRIPT = ROOT / "computations/reports/coble_658-kernel-exceeds-short-roots-p
 
 
 def test_the_transcript_is_the_script_output():
-    ns = {}
-    exec(compile(PROBE.read_text(encoding="utf-8"), str(PROBE), "exec"), ns)
-    buf = io.StringIO()
-    with contextlib.redirect_stdout(buf):
-        ns["main"]()
-    assert buf.getvalue() == TRANSCRIPT.read_text(encoding="utf-8")
+    output = replay_coble_probe(PROBE)
+    assert output == TRANSCRIPT.read_text(encoding="utf-8")
 
 
 def test_the_summand_reflection_is_in_the_kernel_and_outside_o_plus():
