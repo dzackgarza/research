@@ -2,6 +2,7 @@
 
 import pathlib
 import re
+from types import ModuleType
 
 WRITING = pathlib.Path(__file__).resolve().parents[2] / "writing"
 
@@ -58,9 +59,9 @@ def replay_coble_probe(probe: pathlib.Path) -> str:
     return subprocess.check_output([sys.executable, str(probe)], cwd=WRITING.parent).decode("utf-8")
 
 
-def run_standalone_checks(namespace: dict[str, object], suffix: str = "") -> int:
+def run_standalone_checks(module: ModuleType, suffix: str = "") -> int:
     """Run the module's zero-argument regression checks and report failures."""
-    items = [(name, fn) for name, fn in sorted(namespace.items()) if name.startswith("test_") and callable(fn)]
+    items = [(name, fn) for name, fn in sorted(vars(module).items()) if name.startswith("test_") and callable(fn)]
     failures = 0
     for name, fn in items:
         try:

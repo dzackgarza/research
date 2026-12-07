@@ -8,6 +8,7 @@ from the historical probe's identification of an arithmetic group with monodromy
 from __future__ import annotations
 
 import pathlib
+import sys
 
 from book_pages import replay_coble_probe, run_standalone_checks
 
@@ -39,7 +40,7 @@ def test_the_refutation_is_computed():
 
 
 def _run_all() -> int:
-    return run_standalone_checks(globals())
+    return run_standalone_checks(sys.modules[__name__])
 
 
 if __name__ == "__main__":

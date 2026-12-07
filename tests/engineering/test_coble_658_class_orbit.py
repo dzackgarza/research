@@ -7,6 +7,7 @@ check the proof of the witness's image membership on the cusp page.
 from __future__ import annotations
 
 import pathlib
+import sys
 
 from book_pages import replay_coble_probe, run_standalone_checks
 
@@ -46,7 +47,7 @@ def test_the_class_reduction_is_recorded():
 
 
 def _run_all() -> int:
-    return run_standalone_checks(globals())
+    return run_standalone_checks(sys.modules[__name__])
 
 
 if __name__ == "__main__":

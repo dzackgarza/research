@@ -23,6 +23,7 @@ Run standalone (``python3 tests/engineering/test_coble_658_no_stale_text.py``) o
 from __future__ import annotations
 
 import pathlib
+import sys
 
 from book_pages import page_text, run_standalone_checks
 
@@ -86,7 +87,7 @@ def test_the_pages_point_at_the_divisor_form():
 
 
 def _run_all() -> int:
-    return run_standalone_checks(globals())
+    return run_standalone_checks(sys.modules[__name__])
 
 
 if __name__ == "__main__":

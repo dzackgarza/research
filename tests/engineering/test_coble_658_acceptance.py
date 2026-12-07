@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import pathlib
 import re
+import sys
 
 from book_pages import run_standalone_checks
 
@@ -128,7 +129,7 @@ def test_item_1e_the_discriminant_half_is_decided():
 
 
 def _run_all() -> int:
-    return run_standalone_checks(globals(), " (research#658 item 1e)")
+    return run_standalone_checks(sys.modules[__name__], " (research#658 item 1e)")
 
 
 if __name__ == "__main__":

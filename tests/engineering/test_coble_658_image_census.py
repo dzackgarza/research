@@ -9,6 +9,7 @@ bounded search or assuming root transitivity.
 from __future__ import annotations
 
 import pathlib
+import sys
 
 from book_pages import replay_coble_probe, run_standalone_checks
 
@@ -45,7 +46,7 @@ def test_the_census_is_recorded_on_a_page():
 
 
 def _run_all() -> int:
-    return run_standalone_checks(globals())
+    return run_standalone_checks(sys.modules[__name__])
 
 
 if __name__ == "__main__":

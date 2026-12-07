@@ -22,6 +22,7 @@ import pathlib
 import re
 import shutil
 import subprocess
+import sys
 
 from book_pages import chapters, run_standalone_checks
 
@@ -91,7 +92,7 @@ def test_every_page_parses():
 
 
 def _run_all() -> int:
-    return run_standalone_checks(globals())
+    return run_standalone_checks(sys.modules[__name__])
 
 
 if __name__ == "__main__":
