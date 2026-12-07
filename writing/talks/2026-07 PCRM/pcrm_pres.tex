@@ -605,24 +605,24 @@ F_{(10+n, 12-n, \delta), 2} \arrow[u, "\text{fin.}"'] \arrow[r] \& F_{\En, 2} \a
 \begin{center}
 \vspace{-0.2em}
 {\scriptsize
-\begin{tikzcd}[ampersand replacement=\&, column sep=1.2em, row sep=0.75em]
+\begin{tikzcd}[ampersand replacement=\&, column sep=1.2em, row sep=0.8em]
 M_{H, 2, (I_n)} \arrow[r, "\rho"] \& M_{\mathrm{RES}, 2, (I_n)} \arrow[dr, dashed, shift left=2.5pt, "\beta_2"] \arrow[drr, dashed, bend left=11, "\kappa_2"] \& \&[1.2em] \\
 \& \& M_{\Co, n} \arrow[ul, dashed, shift left=2.5pt, "\gamma_2"] \arrow[dl, dashed, shift left=2.5pt, "\gamma_1"] \arrow[r, dashed, "\kappa"] \& F_{(10+n, 12-n, \delta)} \\
 {\displaystyle\coprod_{k_1+k_2=n}} M_{H, 1, (I_{k_1}, I_{k_2})} \arrow[r, "\rho"] \& {\displaystyle\coprod_{k_1+k_2=n}} M_{\mathrm{RES}, 1, (I_{k_1}, I_{k_2})} \arrow[ur, dashed, shift left=2.5pt, "\beta_1"] \arrow[urr, dashed, bend right=11, "\kappa_1"'] \& \&
 \end{tikzcd}\par
 }
-\vspace{1pt}
-{\tiny All spaces have $\dim = 10 - n$ (top: $1 \leq n \leq 9$; bottom: $2 \leq n \leq 10$); dashed arrows are conjectural on moduli.\par}
+\vspace{2pt}
+{\tiny Top row: $1 \leq n \leq 9$; bottom row: $2 \leq n \leq 10$. Dashed arrows are conjectural on moduli.\par}
 \end{center}
-\vspace{-0.5em}
+\vspace{-0.3em}
 {
-\setbeamerfont{itemize/enumerate body}{size=\scriptsize}
-\begin{itemize}\setlength{\itemsep}{1.5pt}\setlength{\parskip}{0pt}
-\item $\rho$: blows up the $9$ basepoints of a plane pencil in $\PP^2$ and forgets the plane model (modulo Cremona equivalence) \cite[Rmk.~4.9.4]{CDL25}.
-\item $J\colon M_{\mathrm{RES}, m, \vec{a}} \to M_{\mathrm{RES}, 1, \vec{a}}$: takes the Jacobian fibration $Y \mapsto J(Y)$, forgetting the $m$-tuple fiber ($1$-dim.\ fibers for $m \geq 2$) \cite{CD12, MZ21}.
-\item $\beta_2, \gamma_2$ ($1 \leq n \leq 9$): $\beta_2$ blows up the $n$ nodes of a simple $I_n$ fiber; $\gamma_2$ contracts $n$ disjoint $(-1)$-curves forming an $n$-cycle with $C_1, \dots, C_n$ ($n=1$: any $(-1)$-curve on unnodal $V$ \cite{DZ99, DM20}).
-\item $\beta_1, \gamma_1$ ($2 \leq n \leq 10$): $\beta_1$ blows up the $n$ nodes of two simple fibers $(I_{k_1}, I_{k_2})$, $k_1 + k_2 = n$; $\gamma_1$ contracts $n$ disjoint $(-1)$-curves forming $(k_1, k_2)$-cycles (sole route at $n=10$ \cite[\S 4C]{AE22}). Surface correspondences \cite[Prop.~9.1.4]{DK25}; finite-to-finite generically \cite[Thm.~6.7]{DZ99}.
-\item $\kappa, \kappa_1, \kappa_2$: $\kappa$ takes the K3 cover branched along $C = \sum C_i$ (marked $n=1$ \cite[Prop.~5.4.6]{CDL25}); $\kappa_1, \kappa_2$ branch over the simple fiber(s) and resolve the $n$ $A_1$-nodes, factoring through $\kappa$ \cite[\S 4C]{AE22}.
+\setbeamerfont{itemize/enumerate body}{size=\footnotesize}
+\begin{itemize}\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\item $\rho$: blow up $9$ basepoints of pencil in $\PP^2$ and forget $Y \to \PP^2$, mod $\operatorname{Bir}(\PP^2)$ \cite[Rmk.~4.9.4]{CDL25}.
+\item $J\colon M_{\mathrm{RES}, m, \vec{a}} \to M_{\mathrm{RES}, 1, \vec{a}}$: Jacobian fibration $Y \mapsto J(Y)$, forgetting $m$-tuple fiber \cite{CD12, MZ21}.
+\item $\beta_2 / \gamma_2$: blow up $n$ nodes of a simple $I_n$ fiber / contract $n$ disjoint $(-1)$-curves in an $n$-cycle with $C_1, \dots, C_n$ \cite{DZ99, DM20, DK25}.
+\item $\beta_1 / \gamma_1$: blow up $n$ nodes of two simple fibers $(I_{k_1}, I_{k_2})$ / contract $n$ disjoint $(-1)$-curves in $(k_1, k_2)$-cycles \cite[Prop.~9.1.4]{DK25}.
+\item $\kappa, \kappa_i$: K3 double cover branched along $C = \sum C_j$ ($\kappa$), or along simple fiber(s) + minimal resolution ($\kappa_i = \kappa \circ \beta_i$) \cite[\S 4C]{AE22}.
 \end{itemize}
 }
 \end{frame}
