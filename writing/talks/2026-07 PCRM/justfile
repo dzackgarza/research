@@ -5,13 +5,11 @@ export TEXINPUTS := ".:" + pandoc_dir + "/figures//:" + pandoc_dir + "/templates
 export BIBINPUTS := ".:" + pandoc_dir + "/bib//:"
 
 [doc("Show available recipes")]
-[private]
 default:
     @just --list
 
 [doc("Compile pcrm_pres.tex to pcrm_pres.pdf using a hidden build directory cleaned on exit")]
-[private]
-build:
+compile:
     #!/usr/bin/env bash
     set -euo pipefail
     trap 'if [ -d "{{build_dir}}" ]; then trash "{{build_dir}}"; fi' EXIT
@@ -27,14 +25,12 @@ build:
     cp "{{build_dir}}/pcrm_pres.pdf" pcrm_pres.pdf
 
 [doc("Clean hidden LaTeX build directory")]
-[private]
 clean:
     #!/usr/bin/env bash
     set -euo pipefail
     if [ -d "{{build_dir}}" ]; then trash "{{build_dir}}"; fi
 
 [doc("Clean hidden LaTeX build directory and generated PDF")]
-[private]
 clean-all: clean
     #!/usr/bin/env bash
     set -euo pipefail
