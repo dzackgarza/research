@@ -1,15 +1,32 @@
+pandoc_dir := env("PANDOC_DIR", home_dir() / ".pandoc")
+export PANDOC_DIR := pandoc_dir
+export TEXINPUTS := ".:" + pandoc_dir + "/figures//:" + pandoc_dir + "/templates//:" + pandoc_dir + "/styles//:" + pandoc_dir + "/styles/macros//:" + pandoc_dir + "/config//:"
+export BIBINPUTS := ".:" + pandoc_dir + "/bib//:"
+
+[doc("Show available recipes")]
 [private]
 default:
     @just --list
 
+[doc("Compile pcrm_pres.tex to pcrm_pres.pdf in the Sage container")]
 [private]
 build:
-    latexmk -xelatex -shell-escape -bibtex -interaction=nonstopmode -halt-on-error -file-line-error pcrm_pres.tex
+    docker --context rootless exec \
+        --workdir "/repos/research/writing/talks/2026-07 PCRM" \
+        --env PANDOC_DIR --env TEXINPUTS --env BIBINPUTS --env TMPDIR=/repos/research/.tmp \
+        sage-research \
+        latexmk -xelatex -shell-escape -bibtex -interaction=nonstopmode -halt-on-error -file-line-error pcrm_pres.tex
 
+[doc("Clean LaTeX build artifacts excluding PDFs")]
 [private]
 clean:
-    latexmk -c
+    docker --context rootless exec \
+        --workdir "/repos/research/writing/talks/2026-07 PCRM" \
+        sage-research latexmk -c pcrm_pres.tex
 
+[doc("Clean all LaTeX generated files including PDFs")]
 [private]
 clean-all:
-    latexmk -C
+    docker --context rootless exec \
+        --workdir "/repos/research/writing/talks/2026-07 PCRM" \
+        sage-research latexmk -C pcrm_pres.tex
