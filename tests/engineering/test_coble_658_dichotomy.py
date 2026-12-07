@@ -22,11 +22,11 @@ def test_the_book_s_orbit_computation_is_as_quoted():
 
 
 def test_the_dichotomy_is_on_a_page():
-    text = (PAGE / "integral-cusp-lifting.md").read_text(encoding="utf-8")
-    block = text.split("#cor:coble-stable-cusp-action", 1)[1].split("::: {.remark", 1)[0]
+    text = (ROOT / "writing/dissertation/GAPS.md").read_text(encoding="utf-8")
+    block = text.split("### Existing stable-cusp action and index statements", 1)[1].split("### Scope", 1)[0]
     assert "neither satisfies (1)--(4)" in block
     assert "@thm:gamma-co-is-the-stack-monodromy" in block
-    assert "@prop:coble-isotropic-action-faithful" in block
+    assert "@lem:coble-full-finite-image-root-lifts" in block
     assert "four nonzero isotropic orbits of sizes $2,120,135,270$" in block
     assert r"$G_\Co=P$" in block
     assert "@thm:coble-integral-lifting-fibre(4)(b)" in block

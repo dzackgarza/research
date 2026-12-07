@@ -13,15 +13,22 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 
 
 def test_the_index_form_is_on_a_page():
-    page = ROOT / "writing/coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group/integral-cusp-lifting.md"
+    page = ROOT / "writing/dissertation/GAPS.md"
     text = page.read_text(encoding="utf-8")
-    block = text.split("#cor:coble-stable-cusp-action", 1)[1].split("::: {.remark", 1)[0]
+    block = text.split("### Existing stable-cusp action and index statements", 1)[1].split("### Scope", 1)[0]
     assert r"$\Gamma_\Co$ and the actual degree-two group $\Gamma_{\Co,2}$" in block
     assert r"$46\,998\,591\,897\,600$ and $696\,729\,600$" in block
     assert r"[H:H\cap\widetilde\Orth^+(T_\Co)]=\abs{\rho(H)}" in block
     assert "@thm:gamma-co-is-the-stack-monodromy" in block
     assert "@lem:coble-monodromy-reverse-reduction" in block
     assert "@prop:coble-discriminant-group" in block
+    assert "@rmk:gamma-co-stable" in block
+    assert "@prop:d2b-index-exact" in block
+    lattices = ROOT / "writing/coble/lattices-and-moduli"
+    unmarked = (lattices / "lattices/period-domain-embeddings.md").read_text(encoding="utf-8").split("#rmk:gamma-co-stable ", 1)[1].split("\n:::", 1)[0]
+    polarized = (lattices / "moduli-construction/the-family-of-degree-two-polarized-coble-surfaces.md").read_text(encoding="utf-8").split("#prop:d2b-index-exact", 1)[1].split("\n:::", 1)[0]
+    assert r"its stable subgroup has index $46\,998\,591\,897\,600$" in unmarked
+    assert r"[\Gamma_{\Co,2}:\widetilde\Orth^+(T_\Co)]=696\,729\,600" in polarized
     assert 46_998_591_897_600 == 67_456 * 696_729_600
 
 

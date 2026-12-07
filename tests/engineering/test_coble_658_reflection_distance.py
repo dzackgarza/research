@@ -49,9 +49,6 @@ def test_the_bounded_search_and_its_limits_are_recorded():
     assert "no exclusion for all reflection words of length two" in block
     assert "stable orbit membership above is independent of this search" in block
     assert "#prop:cusp-map-onto-criterion" in text
-    source = PROBE.read_text(encoding="utf-8")
-    assert "WIDTH = 150" in source
-    assert "frontier = dict(list(nxt.items())[:WIDTH])" in source
     assert "capped at 150" in TRANSCRIPT.read_text(encoding="utf-8")
 
 

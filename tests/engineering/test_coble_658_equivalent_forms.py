@@ -13,16 +13,21 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 
 
 def test_the_four_forms_are_on_a_page():
-    page = ROOT / "writing/coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group/integral-cusp-lifting.md"
+    page = ROOT / "writing/dissertation/GAPS.md"
     text = page.read_text(encoding="utf-8")
-    block = text.split("#cor:coble-stable-cusp-action", 1)[1].split("::: {.remark", 1)[0]
+    block = text.split("### Existing stable-cusp action and index statements", 1)[1].split("### Scope", 1)[0]
     assert r"\rho(H)=\{\id\}" in block
     assert "527$ nonzero isotropic classes" in block
     assert "527$ $0$-cusps" in block
     assert r"[H:H\cap\widetilde\Orth^+(T_\Co)]=1" in block
-    assert "@prop:coble-isotropic-action-faithful" in block
+    assert "@lem:coble-full-finite-image-root-lifts" in block
     assert "@thm:coble-zero-cusp-count(2)" in block
-    assert r"[g(v)/2]=\rho(g)[v/2]" in block
+    assert "@thm:coble-integral-line-lifting(1)" in block
+    source = (ROOT / "writing/coble/lattices-and-moduli/the-heegner-line-and-the-coble-arithmetic-group/integral-cusp-lifting.md").read_text(encoding="utf-8")
+    lifting = source.split("#thm:coble-integral-line-lifting", 1)[1].split("\n:::", 1)[0]
+    assert r"\rho(g)[v/2]=[gv/2]" in lifting
+    assert r"single $\widetilde\Orth^+(T_\Co)$-orbit" in lifting
+    assert r"\abs{\mathcal C}=527$ line orbits" in lifting
     assert "first isomorphism theorem" in block
 
 

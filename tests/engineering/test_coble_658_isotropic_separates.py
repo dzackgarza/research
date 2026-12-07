@@ -13,15 +13,13 @@ ROOT = pathlib.Path(__file__).resolve().parents[2]
 
 
 def test_the_isotropic_reduction_is_on_a_page():
-    page = ROOT / "writing/coble/lattices-and-moduli/discriminant-orbits-of-the-coble-lattice.md"
+    page = ROOT / "writing/coble/heegner-report/coble-heegner-research-report/baily-borel-boundary-and-integral-cusp-problems.md"
     text = page.read_text(encoding="utf-8")
-    block = text.split("#prop:coble-isotropic-action-faithful", 1)[1].split("## Finite-order", 1)[0]
-    assert "527" in block and "if and only if" in block
-    assert "@prop:coble-discriminant-group" in block
-    assert r"x+\bar e+\bar f" in block
-    assert r"\bar q_{E_8}(x)=1" in block
-    assert "span $A^0$" in block
-    assert "injectivity of restriction" in block
+    block = text.split("#lem:coble-full-finite-image-root-lifts", 1)[1].split("::: {.lemma", 1)[0]
+    assert "Their action on the $527$ nonzero isotropic classes" in block
+    assert "is faithful" in block
+    assert "identify " in block and r"\Orth(q)" in block
+    assert "The $527$ nonzero singular classes span $V$, making their permutation representation faithful" in block
 
 
 def test_the_spanning_is_computed():

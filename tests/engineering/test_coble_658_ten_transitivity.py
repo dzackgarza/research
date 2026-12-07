@@ -79,7 +79,7 @@ def test_one_f_is_reduced_to_an_orbit_count_per_class():
 
 
 def test_the_eichler_criterion_is_unavailable_for_t_en():
-    """Like T_Co, T_En has no second hyperbolic plane, so the criterion that would give fibres does not run."""
+    """The Gram matrix has mod-two rank two, not the rank at least four of a U-perp-U summand."""
     page = (ROOT / "writing/coble/lattices-and-moduli/discriminant-orbits-of-the-coble-lattice.md").read_text(
         encoding="utf-8")
     start = page.index("#prop:ten-no-second-plane")
@@ -89,8 +89,11 @@ def test_the_eichler_criterion_is_unavailable_for_t_en():
     proof = page[start:]
     proof = proof[:proof.index("## The two $0$-cusp lattices")]
     assert "U^{\\perp\\ten} = B_0(2)" in proof
-    assert r"\ell(A_{\ten})=10" in proof
-    assert "rank-eight" in proof
+    ns = {}
+    exec(compile(PROBE.read_text(encoding="utf-8"), str(PROBE), "exec"), ns)
+    rows_mod_two = {tuple(x % 2 for x in row) for row in ns["TEN"]}
+    rows_mod_two.discard((0,) * len(ns["TEN"]))
+    assert len(rows_mod_two) == 2
 
 
 def test_the_register_states_the_resolved_orbit_bijection():
