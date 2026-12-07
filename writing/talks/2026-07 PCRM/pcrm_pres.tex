@@ -592,9 +592,9 @@ F_{(10+n, 12-n, \delta), 2} \definedas \Gamma_{\Co, n, 2} \backslash D_{T_{\Co, 
 where $\Gamma_{\Co, n, 2} \definedas \Orth^+(T_{\Co, n, \delta}) \cap \im\!\big(\Stab_{\Gamma_{\En, 2}}(T_{\Co, n, \delta}) \to \Orth(T_{\Co, n, \delta})\big)$.
 \item Since $\exists\, T_{\Co, n, \delta} \injects T_{\En} \injects T_{(2,2,0)} \injects \lkt$ and $\Gamma_{\Co, n, 2} \leq \Orth^+(T_{\Co, n, \delta})$, $\Gamma_{\En, 2} \leq \Orth^+(T_{\En})$ have finite index, both vertical maps below have finite fibres:
 \[
-\begin{tikzcd}[ampersand replacement=\&, column sep=2.2em, row sep=1.4em]
-F_{(10+n, 12-n, \delta)} \arrow[r] \& F_{\En} \& \& \\
-F_{(10+n, 12-n, \delta), 2} \arrow[u, "\text{fin.}"'] \arrow[r] \& F_{\En, 2} \arrow[u, "\text{fin.}"'] \arrow[r] \& F_{(2,2,0)} \arrow[r] \& F_4
+\begin{tikzcd}[ampersand replacement=\&, column sep=1.8em, row sep=1.6em]
+F_{(10+n, 12-n, \delta)} \arrow[r] \& F_{\En} \& \coprod_{h} F_{\En, h} \arrow[l, "\text{fin.}"'] \arrow[r] \& \coprod_{d} F_{2d} \\
+F_{(10+n, 12-n, \delta), 2} \arrow[u, "\text{fin.}"'] \arrow[r] \& F_{\En, 2} \arrow[u, "\text{fin.}"'] \arrow[ur, hook] \arrow[r] \& F_{(2,2,0)} \arrow[r] \arrow[ur, hook] \& F_4 \arrow[u, hook]
 \end{tikzcd}
 \]
 \end{itemize}
