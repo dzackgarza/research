@@ -584,13 +584,13 @@ Eleven K3 lattice families for Coble surfaces with $1 \leq n \leq 10$ boundary c
 \item $M_{\mathrm{RES}, m, \vec{a}}$: moduli space of index-$m$ rational elliptic surfaces with fiber configuration $\vec{a}$ (e.g.\ $M_{\mathrm{RES}, 1}$ \cite{Mir81}, $M_{\mathrm{RES}, 2}$ \cite{MZ21}, $\vec{a} = (I_k)$).
 \item $M_{H, m, \vec{a}}$: moduli space of index-$m$ Halphen pencils in $\PP^2$ \cite{Zan23}; resolving the $9$ basepoints gives $M_{H, m, \vec{a}} \to M_{\mathrm{RES}, m, \vec{a}}$ \cite[Rmk.~4.9.4]{CDL25}.
 \item $F_{(10+n, 12-n, \delta)}$: moduli space of (polarized) index-$2$ Halphen K3 surfaces \cite[\S 4C]{AE22} with invariant lattice $S_{\Co, n}$; blowing up / contracting along an $I_n$ fiber and taking K3 double covers relates $M_{\Co, n}$, $M_{\mathrm{RES}, 2, (I_n)}$, and $F_{(10+n, 12-n, \delta)}$ \cite{DZ99, DM20, DK25}.
-\item For each $n$, $\exists\, T_{\Co, n} \injects T_{\En}$, yielding
+\item For each $n$, $\exists\, T_{\Co, n} \injects T_{\En}$, giving the factorization
 \[
-F_{(10+n, 12-n, \delta)} \injects F_{\En}
-\qquad\text{and}\qquad
-F_{(10+n, 12-n, \delta)} \injects F_{\En, d}
+\begin{tikzcd}[ampersand replacement=\&, column sep=2.2em, row sep=1.2em]
+F_{(10+n, 12-n, \delta)} \arrow[rr, hook] \arrow[dr, hook, dashed] \& \& F_{\En} \\
+\& \coprod_{d} F_{\En, d} \arrow[ur] \&
+\end{tikzcd}
 \]
-for various degrees $d$.
 \end{itemize}
 }
 \end{frame}
