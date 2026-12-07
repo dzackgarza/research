@@ -581,9 +581,9 @@ Eleven K3 lattice families for Coble surfaces with $1 \leq n \leq 10$ boundary c
 {\scriptsize
 \begin{itemize}\setlength{\itemsep}{2.5pt}\setlength{\parskip}{0pt}
 \item $M_{\Co, n}$: moduli of Coble surfaces with $n$ boundary components.
-\item $M_{\mathrm{RES}, m, \vec{a}}$: moduli of index-$m$ rational elliptic surfaces with fiber configuration $\vec{a}$ (e.g.\ $M_{\mathrm{RES}, 1}$ \cite{Mir81}, $M_{\mathrm{RES}, 2}$ \cite{MZ21}, $\vec{a} = (I_k)$).
-\item $M_{H, m, \vec{a}}$: moduli of index-$m$ Halphen pencils in $\PP^2$ \cite{Zan23}; resolving the $9$ basepoints gives $M_{H, m, \vec{a}} \to M_{\mathrm{RES}, m, \vec{a}}$ \cite[Rmk.~4.9.4]{CDL25}.
-\item Index-$2$ Halphen K3 period quotients \cite[\S 4C]{AE22} (related to $M_{\Co, n}$ and $M_{\mathrm{RES}, 2, (I_n)}$ via $I_n$-fiber blowups/contractions and K3 double covers \cite{DZ99, DM20, DK25}):
+\item $M_{\mathrm{RES}, m, \vec{a}}$: moduli of index-$m$ rational elliptic surfaces with fiber configuration $\vec{a}$ (e.g.\ $M_{\mathrm{RES}, 1}$ \cite{Mir81}, $M_{\mathrm{RES}, 2}$ \cite{MZ21}, $\vec{a} = (I_k)$); Jacobian fibration $J\colon M_{\mathrm{RES}, m, \vec{a}} \to M_{\mathrm{RES}, 1, \vec{a}}$, $Y \mapsto J(Y)$ \cite{CD12}.
+\item $M_{H, m, \vec{a}}$: moduli of index-$m$ Halphen pencils in $\PP^2$ \cite{Zan23}.
+\item Index-$2$ Halphen K3 period quotients \cite[\S 4C]{AE22}:
 \[
 F_{(10+n, 12-n, \delta)} \definedas \Orth^+(T_{\Co, n, \delta}) \backslash D_{T_{\Co, n, \delta}},
 \qquad
@@ -617,12 +617,11 @@ M_{H, 2, (I_n)} \arrow[r, "\rho"] \& M_{\mathrm{RES}, 2, (I_n)} \arrow[dr, dashe
 \vspace{-0.3em}
 {
 \setbeamerfont{itemize/enumerate body}{size=\footnotesize}
-\begin{itemize}\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\begin{itemize}\setlength{\itemsep}{4pt}\setlength{\parskip}{0pt}
 \item $\rho$: blow up $9$ basepoints of pencil in $\PP^2$ and forget $Y \to \PP^2$, mod $\operatorname{Bir}(\PP^2)$ \cite[Rmk.~4.9.4]{CDL25}.
-\item $J\colon M_{\mathrm{RES}, m, \vec{a}} \to M_{\mathrm{RES}, 1, \vec{a}}$: Jacobian fibration $Y \mapsto J(Y)$, forgetting $m$-tuple fiber \cite{CD12, MZ21}.
-\item $\beta_2 / \gamma_2$: blow up $n$ nodes of a simple $I_n$ fiber / contract $n$ disjoint $(-1)$-curves in an $n$-cycle with $C_1, \dots, C_n$ \cite{DZ99, DM20, DK25}.
-\item $\beta_1 / \gamma_1$: blow up $n$ nodes of two simple fibers $(I_{k_1}, I_{k_2})$ / contract $n$ disjoint $(-1)$-curves in $(k_1, k_2)$-cycles \cite[Prop.~9.1.4]{DK25}.
-\item $\kappa, \kappa_i$: K3 double cover branched along $C = \sum C_j$ ($\kappa$), or along simple fiber(s) + minimal resolution ($\kappa_i = \kappa \circ \beta_i$) \cite[\S 4C]{AE22}.
+\item $\beta_2 / \gamma_2$: blow up $n$ nodes of a simple $I_n$ fiber / contract $n$ disjoint $(-1)$-curves mapping $C$ to a simple $I_n$ fiber \cite{DZ99, DM20, DK25}.
+\item $\beta_1 / \gamma_1$: blow up $n$ nodes of two simple fibers $(I_{k_1}, I_{k_2})$ / contract $n$ disjoint $(-1)$-curves mapping $C$ to $(I_{k_1}, I_{k_2})$ \cite[Prop.~9.1.4]{DK25}.
+\item $\kappa / \kappa_i$: K3 double cover branched along $C$ / along simple fiber(s) + minimal resolution \cite[\S 4C]{AE22}.
 \end{itemize}
 }
 \end{frame}
