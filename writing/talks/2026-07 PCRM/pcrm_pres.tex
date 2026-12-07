@@ -556,7 +556,7 @@ One takes the corresponding integral affine manifolds and performs contractions 
 \setlength{\tabcolsep}{4pt}
 \begin{tabular}{rrrc ll}
 \toprule
-$n$ & $\abs{\Sigma}$ & $K_V^2$ & $(r, a, \delta)$ & $S$ & $T = S^{\perp}$ \\
+$n$ & $\abs{\Sigma}$ & $K_V^2$ & $(r, a, \delta)$ & $S_{\Co, n}$ & $T_{\Co, n} = S_{\Co, n}^{\perp}$ \\
 \midrule
 1 & 10 & $-1$ & $(11,11,1)$ & $\mathrm{II}_{1,9}(2) \oplus \mathrm{I}_{0,1}(2)$ & $\mathrm{I}_{2,9}(2)$ \\
 2 & 11 & $-2$ & $(12,10,1)$ & $\mathrm{II}_{1,1} \oplus \mathrm{I}_{0,2}(2) \oplus \mathrm{E}_{8}(2)$ & $\mathrm{I}_{2,8}(2)$ \\
@@ -565,16 +565,34 @@ $n$ & $\abs{\Sigma}$ & $K_V^2$ & $(r, a, \delta)$ & $S$ & $T = S^{\perp}$ \\
 5 & 14 & $-5$ & $(15,7,1)$ & $\mathrm{II}_{1,1}(2) \oplus \mathrm{I}_{0,5}(2) \oplus \mathrm{E}_{8}$ & $\mathrm{I}_{2,5}(2)$ \\
 6 & 15 & $-6$ & $(16,6,1)$ & $\mathrm{II}_{1,9} \oplus \mathrm{I}_{0,6}(2)$ & $\mathrm{I}_{2,4}(2)$ \\
 7 & 16 & $-7$ & $(17,5,1)$ & $\mathrm{II}_{1,1}(2) \oplus \mathrm{I}_{0,1}(2) \oplus \mathrm{E}_{7}^{\oplus 2}$ & $\mathrm{I}_{2,3}(2)$ \\
-8 & 17 & $-8$ & $(18,4,0)$ & $\mathrm{II}_{1,1}(2) \oplus \mathrm{D}_{8} \oplus \mathrm{E}_{8}$ & $\mathrm{II}_{1,1}(2)^{\oplus 2}$ \\
+$8^{\ast}$ & 17 & $-8$ & $(18,4,0)$ & $\mathrm{II}_{1,1}(2) \oplus \mathrm{D}_{8} \oplus \mathrm{E}_{8}$ & $\mathrm{II}_{1,1}(2)^{\oplus 2}$ \\
 8 & 17 & $-8$ & $(18,4,1)$ & $\mathrm{II}_{1,1}(2) \oplus \mathrm{I}_{0,1}(2) \oplus \mathrm{E}_{7} \oplus \mathrm{E}_{8}$ & $\mathrm{I}_{2,2}(2)$ \\
 9 & 18 & $-9$ & $(19,3,1)$ & $\mathrm{II}_{1,1}(2) \oplus \mathrm{I}_{0,1}(2) \oplus \mathrm{E}_{8}^{\oplus 2}$ & $\mathrm{I}_{2,1}(2)$ \\
 10 & 19 & $-10$ & $(20,2,1)$ & $\mathrm{II}_{1,17} \oplus \mathrm{I}_{0,2}(2)$ & $\mathrm{I}_{2,0}(2)$ \\
 \bottomrule
 \end{tabular}
 \\[2pt]
-Eleven K3 lattice families for Coble surfaces with $1 \leq n \leq 10$ boundary components \cite[Table~5.1]{CDL25}.
+Eleven K3 lattice families for Coble surfaces with $1 \leq n \leq 10$ boundary components \cite[Table~5.1]{CDL25}. $^{\ast}$At $n=8$: $T_{\Co, 8}$ ($\delta=0$) and $T_{\Co, 8, \delta=1}$.
 }
 \end{center}
+\end{frame}
+
+\begin{frame}\frametitle{Moduli Spaces and Period Embeddings}
+{\footnotesize
+\begin{itemize}\setlength{\itemsep}{4pt}
+\item $M_{\Co, n}$: moduli space of Coble surfaces with $n$ boundary components.
+\item $M_{\mathrm{RES}, m, \vec{a}}$: moduli space of index-$m$ rational elliptic surfaces with fiber configuration $\vec{a}$ (e.g.\ $M_{\mathrm{RES}, 1}$ \cite{Mir81}, $M_{\mathrm{RES}, 2}$ \cite{MZ21}, $\vec{a} = (I_k)$).
+\item $M_{H, m, \vec{a}}$: moduli space of index-$m$ Halphen pencils in $\PP^2$ \cite{Zan23}; resolving the $9$ basepoints gives $M_{H, m, \vec{a}} \to M_{\mathrm{RES}, m, \vec{a}}$ \cite[Rmk.~4.9.4]{CDL25}.
+\item $F_{(10+n, 12-n, \delta)}$: moduli space of (polarized) index-$2$ Halphen K3 surfaces \cite[\S 4C]{AE22} with invariant lattice $S_{\Co, n}$; blowing up / contracting along an $I_n$ fiber and taking K3 double covers relates $M_{\Co, n}$, $M_{\mathrm{RES}, 2, (I_n)}$, and $F_{(10+n, 12-n, \delta)}$ \cite{DZ99, DM20, DK25}.
+\item For each $n$, $\exists\, T_{\Co, n} \injects T_{\En}$, yielding
+\[
+F_{(10+n, 12-n, \delta)} \injects F_{\En}
+\qquad\text{and}\qquad
+F_{(10+n, 12-n, \delta)} \injects F_{\En, d}
+\]
+for various degrees $d$.
+\end{itemize}
+}
 \end{frame}
 
 \begin{frame}[allowframebreaks]{References}
