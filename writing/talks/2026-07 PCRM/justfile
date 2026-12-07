@@ -1,4 +1,5 @@
 pandoc_dir := env("PANDOC_DIR", home_dir() / ".pandoc")
+build_dir := ".build"
 export PANDOC_DIR := pandoc_dir
 export TEXINPUTS := ".:" + pandoc_dir + "/figures//:" + pandoc_dir + "/templates//:" + pandoc_dir + "/styles//:" + pandoc_dir + "/styles/macros//:" + pandoc_dir + "/config//:"
 export BIBINPUTS := ".:" + pandoc_dir + "/bib//:"
@@ -8,25 +9,33 @@ export BIBINPUTS := ".:" + pandoc_dir + "/bib//:"
 default:
     @just --list
 
-[doc("Compile pcrm_pres.tex to pcrm_pres.pdf in the Sage container")]
+[doc("Compile pcrm_pres.tex to pcrm_pres.pdf using a hidden build directory cleaned on exit")]
 [private]
 build:
+    #!/usr/bin/env bash
+    set -euo pipefail
+    trap 'if [ -d "{{build_dir}}" ]; then trash "{{build_dir}}"; fi' EXIT
+    mkdir -p "{{build_dir}}/svg-inkscape"
     docker --context rootless exec \
         --workdir "/repos/research/writing/talks/2026-07 PCRM" \
         --env PANDOC_DIR --env TEXINPUTS --env BIBINPUTS --env TMPDIR=/repos/research/.tmp \
         sage-research \
-        latexmk -xelatex -shell-escape -bibtex -interaction=nonstopmode -halt-on-error -file-line-error pcrm_pres.tex
+        latexmk -xelatex -shell-escape -bibtex -interaction=nonstopmode -halt-on-error -file-line-error \
+            -outdir="{{build_dir}}" \
+            '-usepretex=\PassOptionsToPackage{inkscapepath={{build_dir}}/svg-inkscape}{svg}' \
+            pcrm_pres.tex
+    cp "{{build_dir}}/pcrm_pres.pdf" pcrm_pres.pdf
 
-[doc("Clean LaTeX build artifacts excluding PDFs")]
+[doc("Clean hidden LaTeX build directory")]
 [private]
 clean:
-    docker --context rootless exec \
-        --workdir "/repos/research/writing/talks/2026-07 PCRM" \
-        sage-research latexmk -c pcrm_pres.tex
+    #!/usr/bin/env bash
+    set -euo pipefail
+    if [ -d "{{build_dir}}" ]; then trash "{{build_dir}}"; fi
 
-[doc("Clean all LaTeX generated files including PDFs")]
+[doc("Clean hidden LaTeX build directory and generated PDF")]
 [private]
-clean-all:
-    docker --context rootless exec \
-        --workdir "/repos/research/writing/talks/2026-07 PCRM" \
-        sage-research latexmk -C pcrm_pres.tex
+clean-all: clean
+    #!/usr/bin/env bash
+    set -euo pipefail
+    if [ -f pcrm_pres.pdf ]; then trash pcrm_pres.pdf; fi
