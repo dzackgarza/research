@@ -288,7 +288,7 @@ A \textbf{Coble surface} \cite{Cob19, Nam85, MS87, DZ99, DM20} is a smooth, proj
 \[
 h^0(\omega_Y^{-1}) = 0, \,\, h^0(\omega_Y^{-2})\neq 0\qquad \qty{\iff \abs{-K_Y} = \emptyset,\,\, \abs{-2K_Y}\neq \emptyset }
 .\] 
-It is \textit{terminal of K3 type} if $\abs{-2K_Y} \ni C = \sum_{i=1}^n C_i$ with $C_i\cong \PP^1$ and $C_iC_j = -4\delta_{i=j}$. Write $F_{\Co} \definedas \isoclasses{\theset{\text{Coble surfaces } Y}}$.
+It is \textit{terminal of K3 type} if $\abs{-2K_Y} \ni C = \sum_{i=1}^n C_i$ with $C_i\cong \PP^1$ and $C_iC_j = -4\delta_{i=j}$. Write $F_{\Co, n}$ for the moduli of Coble surfaces with $n$ boundary components, and $F_{\Co} \definedas F_{\Co, 1}$.
 \end{definition}
 \begin{fact}
 Every Coble is a basic rational surface: $\rho: Y\to \PP^2$ decomposes as a sequence of blowups at $N = 9+n$ points, and 
@@ -389,32 +389,32 @@ There is an isomorphism $\normalize{\cpt{F _{\Co}}} \iso \semitorcpt{F_{\Co}}$ w
 \begin{theorem}
 There are isometries
 \begin{align*}
-S_{\Co} &\cong \I_{1, 10}(2) \cong \generators{-2} \oplus U(2) \oplus E_8(2) = (11,11,1)_1 \\
-T_{\Co} &\cong \I_{2, 9}(2) \cong \generators{2} \oplus U(2) \oplus E_8(2) = (11,11,1)_2
+S_{\Co, 1} &\cong \I_{1, 10}(2) \cong \generators{-2} \oplus U(2) \oplus E_8(2) = (11,11,1)_1 \\
+T_{\Co, 1} &\cong \I_{2, 9}(2) \cong \generators{2} \oplus U(2) \oplus E_8(2) = (11,11,1)_2
 \end{align*}
 \end{theorem}
 \begin{theorem}
 There is a primitive embedding of lattices
 \begin{align*}
-T_{\Co} \cong \generators{2} \oplus U(2) \oplus E_8(2) &\injects T_{\En} = U \oplus U(2) \oplus E_8(2) \\
+T_{\Co, 1} \cong \generators{2} \oplus U(2) \oplus E_8(2) &\injects T_{\En} = U \oplus U(2) \oplus E_8(2) \\
 h \oplus u \oplus \alpha &\mapsto (e+f) \oplus u \oplus \alpha
 \end{align*}
 \end{theorem}
 \end{frame}
-\begin{frame}\frametitle{Prelimary Results}
+\begin{frame}\frametitle{Preliminary Results}
 {\small
 \begin{theorem}
 The sequence of primitive embeddings
 \begin{align*}
-T_{\Co} \injects T_{\En} \injects T_{(2,2,0)} \injects \lkt
+T_{\Co, 1} \injects T_{\En} \injects T_{(2,2,0)} \injects \lkt
 \end{align*}
 is unique (as a \textit{sequence} of embeddings) up to $\Orth(\lkt)$, and thus the corresponding maps on period domains are well-defined.
 \end{theorem}
 \begin{theorem}
-The quotient $F_{\Co} \definedas D_{T_\Co} / \Orth^+(T_\Co)$ is a moduli space of \textbf{unpolarized} Coble surfaces, and there is a moduli space $F_{\Co, 2} \definedas D_{T_{\Co}}/\Gamma_{T_{\Co}, 2}$ of \textbf{polarized} Cobles surfaces.
+The quotient $F_{\Co, 1} \definedas D_{T_{\Co, 1}} / \Orth^+(T_{\Co, 1})$ is a moduli space of \textbf{unpolarized} Coble surfaces ($n=1$), and $F_{\Co, 1}^{(2)} \definedas D_{T_{\Co, 1}}/\Gamma_{\Co, 1}^{(2)}$ is a moduli space of degree-$2$ \textbf{polarized} Coble surfaces ($n=1$).
 If the unique orbit $\delta$ in $T_{\En}[2]/\Orth^+(\ten)$ remains unique in $T_{\En}[2]/\Gamma_{\En, 2}$, then there are identifications
 \[
-\Gamma_{T_{\Co}, 2} \cong \im( Z_{\Orth(\ten)} (\delta) \to \Orth(\delta^\perp) ) \text{ and } \delta^\perp \cong T_{\Co}
+\Gamma_{\Co, 1}^{(2)} \cong \im( Z_{\Orth(\ten)} (\delta) \to \Orth(\delta^\perp) ) \text{ and } \delta^\perp \cong T_{\Co, 1}
 .\]
 \end{theorem}
 }
@@ -422,7 +422,7 @@ If the unique orbit $\delta$ in $T_{\En}[2]/\Orth^+(\ten)$ remains unique in $T_
 \end{frame}
 \begin{frame}\frametitle{Coble Surfaces}
 \begin{theorem}\label{thm:cusp_correspondence}
-The morphism $\eta: F_\Co\to F_\En$ (unpolarized!) extends to an morphism $\bd \bbcpt{F_{\Co}} \to \bd \bbcpt{F_{\En}}$:
+The morphism $\eta: F_{\Co, 1}\to F_\En$ (unpolarized!) extends to a morphism $\bd \bbcpt{F_{\Co, 1}} \to \bd \bbcpt{F_{\En}}$:
 
 \ctikzsvg[width=0.6\linewidth]{tikz/fig_Cusp_Correspondence_Co_En.tex}
 
@@ -434,17 +434,17 @@ Why: by \cite{KK72}, this is because (1) both sides are \textit{bounded} symmetr
 \begin{frame}\frametitle{Coble Surfaces}
 {\small
 \begin{theorem}
-$\bd\bbcpt{F_{\Co, 2}}$ has four 0-cusps and maps to $\bd\bbcpt{\fentwo}$ as follows:
+$\bd\bbcpt{F_{\Co, 1}^{(2)}}$ has four 0-cusps and maps to $\bd\bbcpt{\fentwo}$ as follows:
 \ctikzsvg[width=0.7\linewidth]{tikz/coble_to_sterk_f_en_2_cusp_diagram.tex}
 \end{theorem}
 \tiny
-Why: $\delta=e-f$ is primitive of square $-2$ and $T_{\Co}=\delta^{\perp}$; $v_i\perp\delta$ for $i=2,3,4,5$ and $v_1\not\in\delta^{\perp}$ \cite{Ste91}, so the four are primitive isotropic vectors of $T_{\Co}$. The four $0$-cusps are the four nonzero orbits of $P=\rho(\Gamma_{\Co,2})$ on the $527$ isotropic classes of $A_{T_{\Co}}$, of sizes $2,135,270,120$. The map carries the cusp of a primitive isotropic line $\ell$ to the cusp of the same line in $\ten$; the four targets are the distinct cusps $2,3,4,5$ of $\fentwo$ \cite{Ste91}.
+Why: $\delta=e-f$ is primitive of square $-2$ and $T_{\Co, 1}=\delta^{\perp}$; $v_i\perp\delta$ for $i=2,3,4,5$ and $v_1\not\in\delta^{\perp}$ \cite{Ste91}, so the four are primitive isotropic vectors of $T_{\Co, 1}$. The four $0$-cusps are the four nonzero orbits of $P=\rho(\Gamma_{\Co, 1}^{(2)})$ on the $527$ isotropic classes of $A_{T_{\Co, 1}}$, of sizes $2,135,270,120$. The map carries the cusp of a primitive isotropic line $\ell$ to the cusp of the same line in $\ten$; the four targets are the distinct cusps $2,3,4,5$ of $\fentwo$ \cite{Ste91}.
 }
 \end{frame}
-\begin{frame}\frametitle{Boundary Cusp Diagram of $F_{\Co, 2}$}
+\begin{frame}\frametitle{Boundary Cusp Diagram of $F_{\Co, 1}^{(2)}$}
 {\small
 \begin{theorem}
-$\bd\bbcpt{F_{\Co, 2}}$ has four $0$-cusps, seven $1$-cusps, and thirteen incidences:
+$\bd\bbcpt{F_{\Co, 1}^{(2)}}$ has four $0$-cusps, seven $1$-cusps, and thirteen incidences:
 \ctikzsvg[width=0.66\linewidth]{objects/bb-cusps/fco2.tikz}
 \end{theorem}
 \vspace{-0.5em}
@@ -454,22 +454,22 @@ Each $0$-cusp $0_k$ lies over Sterk's cusp $k \in \{2,3,4,5\}$ with boundary lat
 \end{frame}
 \begin{frame}\frametitle{Coble Surfaces}
 \begin{theorem}
-$F_{\Co, 2}$ is the normalization of a closed subvariety of $F_{\En, 2}$.
+$F_{\Co, 1}^{(2)}$ is the normalization of a closed subvariety of $F_{\En, 2}$.
 \end{theorem}
 {\small
-Idea: restrict $T_{\Co}/\Gamma_{\Co, 2} \to T_{\En}/\Gamma_{\En, 2}$ to scheme theoretic image $\implies$ birational. Proper and quasi-finite (because finite index subgroup) $\implies$ finite. Both are normal by \cite{BB66}; apply Zariski's main theorem and identify image with a Noether-Lefschetz locus.
+Idea: restrict $T_{\Co, 1}/\Gamma_{\Co, 1}^{(2)} \to T_{\En}/\Gamma_{\En, 2}$ to scheme theoretic image $\implies$ birational. Proper and quasi-finite (because finite index subgroup) $\implies$ finite. Both are normal by \cite{BB66}; apply Zariski's main theorem and identify image with a Noether-Lefschetz locus.
 }
 \begin{conjecture}
 {\small
-Let $X\to \tilde Y$ be the K3 cover of a Coble surface, with $Y = X/\iota_{\iota_{\Co}}$. Then $\iota_{\Co}$ is the limit of an Enriques involution $\ien$ which commutes with a \textit{del Pezzo involution} $\idp\actson X$. Thus $\idp\actson Y$ yields an ample $\QQ$-Cartier ramification divisor. Resolving the $\frac{ (1,1)}{ 4}$ singularity $Y\to \tilde Y$, the pair \[ (Y, \frac{1 + \eps}{2} C + \eps \Ram(\idp)) \] 
-is KSBA stable and induced by taking the closures $F_{\Co} \injects \cpt{\fentwo} \injects \cpt{\fttz}$.
+Let $X\to \tilde Y$ be the K3 cover of a Coble surface, with $Y = X/\iota_{\Co}$. Then $\iota_{\Co}$ is the limit of an Enriques involution $\ien$ which commutes with a \textit{del Pezzo involution} $\idp\actson X$. Thus $\idp\actson Y$ yields an ample $\QQ$-Cartier ramification divisor. Resolving the $\frac{ (1,1)}{ 4}$ singularity $Y\to \tilde Y$, the pair \[ (Y, \frac{1 + \eps}{2} C + \eps \Ram(\idp)) \] 
+is KSBA stable and induced by taking the closures $F_{\Co, 1}^{(2)} \injects \cpt{\fentwo} \injects \cpt{\fttz}$.
 }
 \end{conjecture}
 \end{frame}
 
 \begin{frame}
 \begin{theorem}
-For the unique $v_0 \in T_{\Co}[0]/\Orth^+(T_\Co)$, there is an identification
+For the unique $v_0 \in T_{\Co, 1}[0]/\Orth^+(T_{\Co, 1})$, there is an identification
 \[
 v_0^\perp / v_0 \cong \generators{2} + E_8(2) \cong (9,9,1)_1
 \]
@@ -589,14 +589,14 @@ Eleven K3 lattice families for Coble surfaces with $1 \leq n \leq 10$ boundary c
 \[
 F_{(10+n, 12-n, \delta)} \definedas \Orth^+(T_{\Co, n, \delta}) \backslash D_{T_{\Co, n, \delta}},
 \qquad
-F_{(10+n, 12-n, \delta), 2} \definedas \Gamma_{\Co, n, 2} \backslash D_{T_{\Co, n, \delta}},
+F_{(10+n, 12-n, \delta)}^{(2)} \definedas \Gamma_{\Co, n}^{(2)} \backslash D_{T_{\Co, n, \delta}},
 \]
-where $\Gamma_{\Co, n, 2} \definedas \Orth^+(T_{\Co, n, \delta}) \cap \im\!\big(\Stab_{\Gamma_{\En, 2}}(T_{\Co, n, \delta}) \to \Orth(T_{\Co, n, \delta})\big)$.
-\item Since $\exists\, T_{\Co, n, \delta} \injects T_{\En} \injects T_{(2,2,0)} \injects \lkt$ and $\Gamma_{\Co, n, 2} \leq \Orth^+(T_{\Co, n, \delta})$, $\Gamma_{\En, 2} \leq \Orth^+(T_{\En})$ have finite index, both vertical maps below have finite fibres:
+where $\Gamma_{\Co, n}^{(2)} \definedas \Orth^+(T_{\Co, n, \delta}) \cap \im\!\big(\Stab_{\Gamma_{\En, 2}}(T_{\Co, n, \delta}) \to \Orth(T_{\Co, n, \delta})\big)$.
+\item Since $\exists\, T_{\Co, n, \delta} \injects T_{\En} \injects T_{(2,2,0)} \injects \lkt$ and $\Gamma_{\Co, n}^{(2)} \leq \Orth^+(T_{\Co, n, \delta})$, $\Gamma_{\En, 2} \leq \Orth^+(T_{\En})$ have finite index, both vertical maps below have finite fibres:
 \[
 \begin{tikzcd}[ampersand replacement=\&, column sep=1.8em, row sep=1.6em]
 F_{(10+n, 12-n, \delta)} \arrow[r] \& F_{\En} \& {\displaystyle\coprod_{h}} F_{\En, h} \arrow[l, "\text{fin.}"'] \arrow[r] \& {\displaystyle\coprod_{d}} F_{2d} \\
-F_{(10+n, 12-n, \delta), 2} \arrow[u, "\text{fin.}"'] \arrow[r] \& F_{\En, 2} \arrow[u, "\text{fin.}"'] \arrow[ur, hook] \arrow[r] \& F_{(2,2,0)} \arrow[r] \arrow[ur, hook] \& F_4 \arrow[u, hook]
+F_{(10+n, 12-n, \delta)}^{(2)} \arrow[u, "\text{fin.}"'] \arrow[r] \& F_{\En, 2} \arrow[u, "\text{fin.}"'] \arrow[ur, hook] \arrow[r] \& F_{(2,2,0)} \arrow[r] \arrow[ur, hook] \& F_4 \arrow[u, hook]
 \end{tikzcd}
 \]
 \end{itemize}
