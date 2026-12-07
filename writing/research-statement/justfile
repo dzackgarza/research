@@ -1,5 +1,5 @@
 pandoc_dir := env("PANDOC_DIR", home_dir() / ".pandoc")
-export TEXINPUTS := ".:" + pandoc_dir + "/styles//:" + pandoc_dir + "/figures:" + pandoc_dir + "/config//:"
+export PANDOC_DIR := pandoc_dir
 
 [doc("Show available recipes")]
 default:
@@ -14,16 +14,10 @@ public: (_statement '--pdf-engine-opt="-usepretex=\PassOptionsToPackage{disable}
 [private]
 _statement engine_option:
     docker --context rootless exec --workdir /repos/research/writing/research-statement \
-        --env TEXINPUTS --env TMPDIR=/repos/research/.tmp sage-research \
-        pandoc ResearchStatement.md --columns=200 --from=markdown+tex_math_single_backslash \
-        --lua-filter="{{pandoc_dir}}/filters/include.lua" \
-        --filter=pandoc-crossref \
-        --lua-filter="{{pandoc_dir}}/filters/convert_amsthm_envs.lua" \
-        --template="{{pandoc_dir}}/templates/research_paper.tex" \
-        --biblatex --bibliography="{{pandoc_dir}}/bib/references.bib" \
-        --pdf-engine=latexmk --pdf-engine-opt=-pdf {{engine_option}} \
-        -V date="$(date '+%B %e, %Y')" -o ResearchStatement.pdf
+        --env PANDOC_DIR --env TMPDIR=/repos/research/.tmp sage-research \
+        bash render-pdf.sh statement {{engine_option}}
+
 
 [doc("Compile the annotated bibliography to PDF")]
 annotated-bibliography:
-    pandoc annotated-bibliography.md --citeproc --bibliography="{{pandoc_dir}}/bib/references.bib" --pdf-engine=lualatex -o annotated-bibliography.pdf
+    bash render-pdf.sh bibliography
