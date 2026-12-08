@@ -132,7 +132,7 @@ d\colon\Omega^{p,q}_{X_{\mathbb C}}\to\textstyle\bigwedge^{p+q+1}\Omega_{X_{\mat
 $$
 has projections to $\Omega^{p+1,q}_{X_{\mathbb C}}$ and $\Omega^{p,q+1}_{X_{\mathbb C}}$, which we call $\partial$ and $\bar\partial$ respectively [@Huy05, Definition 2.6.9]. When $J$ is integrable, $d$ has no other component (@prop:calculus-integrable-criteria).
 
-We define a subsheaf $\mathcal O^h_{X_{\mathbb C}}:=\ker(\bar\partial)$, the sheaf of *holomorphic functions on $X$*, and refer to the $\mathbb C$-scheme $(X_{\mathbb C},\mathcal O^h_{X_{\mathbb C}})$ as an *almost complex manifold*. For a holomorphic $\mathcal O_X$-module $(E,\bar\partial_E)$, the splitting into types induces $\nabla=\nabla^{1,0}+\nabla^{0,1}$ on a connection (@rmk:calculus-compatible-holomorphic).
+We define a subsheaf $\mathcal O^h_{X_{\mathbb C}}:=\ker(\bar\partial)$, the sheaf of *holomorphic functions on $X$*, and refer to the $\mathbb C$-scheme $(X_{\mathbb C},\mathcal O^h_{X_{\mathbb C}})$ as an *almost complex manifold*. For a complex $\mathcal O_X$-module $(E,J_E)$, the splitting into types induces the target decomposition $\nabla=\nabla^{1,0}+\nabla^{0,1}$ of any real connection. Its two components are complex-linear connection operators when $\nabla$ preserves $J_E$ (@rmk:calculus-compatible-holomorphic); the decomposition does not imply this preservation.
 
 For $X$ as in @conv:calculus-complex-setting and $J$ integrable (@def:calculus-integrable), a smooth section $\sum_j a_j\partial/\partial z_j$ of $\mathcal T^{1,0}_{X_{\mathbb C}}$ is a @def:calculus-holomorphic-module exactly when every $a_j$ is holomorphic in local holomorphic coordinates $z_1,\ldots,z_n$ [@Huy05, Definition 2.2.14, Example 2.2.20 and Proposition 2.6.4]. The sheaf of holomorphic $1$-forms is
 $$
