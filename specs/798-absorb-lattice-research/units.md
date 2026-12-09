@@ -2,6 +2,20 @@
 
 Each unit is one bullet: an id, the unit, its source in the retired tree or the provenance copy, and the audits that reported it. A unit that several audits reported appears once. A disagreement between audits is stated in the bullet.
 
+
+## Destination corrections (these govern where a bullet below says otherwise)
+
+| Units | Destination and form |
+| --- | --- |
+| U-f-1 to U-f-9 (fixtures and oracles for indefinite lattices) | Items in cas-dsl#8, as specimens. sage-indefinite-port is a leaf and receives no expected values from this feature |
+| U-f-10 (build trap), U-f-11, U-f-12 (OSCAR findings) | sage-extensions `TRAPS.md`, engine-finding form (probe first) |
+| U-b-14, U-b-15, U-b-16, U-b-18, U-b-19, U-b-22 (open API questions) | Items in the sage-extensions issue tree; no rule is written in `CONTRIBUTING.md` |
+| U-b-2 (finite constant projective rank over a Dedekind domain) | lean-categories request under #102 |
+| Added unit U-a-110: Sage's `IntegerLattice` LLL-reduces its basis by default (audit 5, part F) | sage-extensions `TRAPS.md`, probe first |
+| Added unit U-n-11: `references/literature/lattice-research/vinberg1975arithmetical.md` holds Vinberg 1967 (`Vin67`), audit 7 | The file is renamed to `vinberg1967discrete.md` in the move of FR-011, and its README row corrected |
+| Added unit U-o-28: research#924 body links the provenance copy on `main` and says to reuse it | Re-pointed with the other issues |
+
+
 ## Legend
 
 **Source roots**
@@ -23,14 +37,14 @@ Each unit is one bullet: an id, the unit, its source in the retired tree or the 
 
 | Audit | Report | Scope |
 |---|---|---|
-| A1 | `AR/a1a67c2a2f5fd6971.md` | `M/category_specs/{rings,algebras,forms,lattices}` |
-| A2 | `AR/a6822aad24c49e510.md` | `M/category_specs/{sets,modules,posets,cat,homsets,topological_spaces,tensor_algebra_components}` |
-| A3 | `AR/a315788339353c306.md` (workers `a7eaa7346383ec807` sage_spec, `ae28c1194fb551cd7` variety_spec, `a86628a50802cc07d` tests.bak, `af62ac0e481d033a9` src.bak) | `M/tests/sage_spec`, `M/tests/category_specs`, `M/tests.bak`, `M/src.bak`, fixtures, varieties |
-| A4 | `AR/af3f300ada1c91e40.md` | `M/theory`, `M/GOAL.md`, sessions |
-| A5 | `AR/afddfc3ccd3bbec3a.md` (workers `ac0c917b322f3b274`, `a1f29c44de0a1bfa2`, `aaa7e28c518173053`) | Sage inventories, legacy skills, workstream reports |
-| A6 | `AR/a484e4c8e61355209.md`, `RD/audit6/` | the 11 SPEC-MAPPING cards and two more slices; ids T*, S*, L*, R* |
-| A7 | `AR/a955dfcab451f24dc.md`, `RD/audit7/` | bibliography and Zotero |
-| A8 | `AR/a065289327a7bdfb1.md` | issue texts |
+| A1 | `RD/audit1-5/a1a67c2a2f5fd6971.md` | `M/category_specs/{rings,algebras,forms,lattices}` |
+| A2 | `RD/audit1-5/a6822aad24c49e510.md` | `M/category_specs/{sets,modules,posets,cat,homsets,topological_spaces,tensor_algebra_components}` |
+| A3 | `RD/audit1-5/a315788339353c306.md` (workers `a7eaa7346383ec807` sage_spec, `ae28c1194fb551cd7` variety_spec, `a86628a50802cc07d` tests.bak, `af62ac0e481d033a9` src.bak) | `M/tests/sage_spec`, `M/tests/category_specs`, `M/tests.bak`, `M/src.bak`, fixtures, varieties |
+| A4 | `RD/audit1-5/af3f300ada1c91e40.md` | `M/theory`, `M/GOAL.md`, sessions |
+| A5 | `RD/audit1-5/afddfc3ccd3bbec3a.md` (workers `ac0c917b322f3b274`, `a1f29c44de0a1bfa2`, `aaa7e28c518173053`) | Sage inventories, legacy skills, workstream reports |
+| A6 | `RD/audit1-5/a484e4c8e61355209.md`, `RD/audit6/` | the 11 SPEC-MAPPING cards and two more slices; ids T*, S*, L*, R* |
+| A7 | `RD/audit1-5/a955dfcab451f24dc.md`, `RD/audit7/` | bibliography and Zotero |
+| A8 | `RD/audit1-5/a065289327a7bdfb1.md` | issue texts |
 | A9 | `RD/audit9-early-records-deleted-history.md` | `P/early-records`, `P/deleted-history`; ids #1–#37 |
 | A10 | `RD/audit10-branches-agents-legacy.md`, `RD/audit10-tables.md` | the rest of `P/`; ids A1–A25, B1–B7, C1–C2, D1–D24, E1–E18, F1–F3 |
 

@@ -10,16 +10,16 @@
 
 **Tracking issue**: [research#924](https://github.com/dzackgarza/research/issues/924) tracks the retirement of three former repositories. This feature delivers its lattice-research part.
 
-**Unit list**: [`units.md`](units.md) is part of this specification. It lists every unit that no active owner states (680 units), with a stable id `U-<section>-<number>`, grouped by destination, and ends with the units that the audits left under-specified and the source file to read for each.
+**Unit list**: [`units.md`](units.md) is part of this specification. It lists every unit that no active owner states (683 units), with a stable id `U-<section>-<number>`, grouped by destination, and ends with the units that the audits left under-specified and the source file to read for each.
 
 ## Definitions
 
 - **Retired tree**: `dzackgarza/lattice-research` at `cc87614` (556 tracked files).
 - **Provenance copy**: `archives/provenance/lattice-research/` in research (2,510 tracked files), which also holds content that is not on the retired tree's `main`: `deleted-history/`, `early-records/`, `historical-branches/`, `agents/`.
 - **Unit**: one definition, operation, statement, specimen with its expected value, finding about an engine, lesson, work, or data table. A file is not a unit.
-- **Active owner**: research, sage-extensions, sage-indefinite-port, lean-categories, cas-dsl, lattice-database, sage-stubs, the agent-memory vault at `/home/dzack/.agent-memory-vault`, or the Zotero library.
+- **Active owner**: research, sage-extensions, sage-indefinite-port, lean-categories, cas-dsl, lattice-database, sage-stubs, sagemath-mypy-plugin, the shared agent configuration at `/home/dzack/ai`, the agent-memory vault at `/home/dzack/.agent-memory-vault`, or the Zotero library.
 - **Absorbed**: the active owner states the unit in its own form. A file that mirrors the retired tree's bytes or layout is not absorption.
-- **History**: an earlier version of a unit that a later version on the retired tree replaced, and records of process (plans, logs, review reports, agent configuration, backups). History is not migrated.
+- **History**: an earlier version of a unit that a later version on the retired tree replaced, and records of process (plans, logs, review reports, agent configuration, backups). History is not migrated. A mathematical requirement, expected value, proof, Sage finding or durable rule inside such a file is a unit.
 
 ## User Scenarios & Testing
 
@@ -33,13 +33,13 @@ The owner works only in the active repositories. For any definition, operation, 
 
 **Acceptance Scenarios**:
 
-1. **Given** an operation in `units.md` section (c) that lean-categories declares, **When** the owner searches sage-extensions (or sage-indefinite-port for an indefinite-lattice algorithm), **Then** the operation is a method at its mathematical owner, written to that repository's rules, with no class, file layout or name taken from the retired tree's `src/`.
+1. **Given** an operation in `units.md` section (c) that lean-categories declares, **When** the owner searches sage-extensions (or sage-indefinite-port for an indefinite-lattice algorithm), **Then** the operation is a method at its mathematical owner, written to that repository's rules, with no class or file layout copied from the retired tree's `src/`; names follow sage-extensions' naming rules.
 2. **Given** an operation or notion that lean-categories does not declare, **When** the owner reads the lean-categories issue named for it in `units.md` section (d), **Then** the issue states the notion as a request in standard mathematical terms, and no Sage repository carries an implementation of it from this feature.
-3. **Given** a specimen in `units.md` section (e), **When** the owner reads the named cas-dsl issue (#7, #8 or #9), **Then** the issue lists the specimen as a named item with its expected value and the ground of that value; where the retired value is false, the item is the correction: the false statement, the true statement and the reason.
+3. **Given** a specimen in `units.md` section (e), **When** the owner reads the named cas-dsl issue (#7, #8 or #9), **Then** the issue lists the specimen as a named item with its expected value and, where one is in hand, its independent ground; where the retired value is false, the item is the correction: the false statement, the true statement and the reason.
 4. **Given** an engine finding in section (a), **When** the owner reads sage-extensions `TRAPS.md`, **Then** a row gives the command, the specimen, the engine version and the measured result of a probe run in the shared math container during this feature. A finding that could not be probed has no row and is a vault card whose text says "untested".
 5. **Given** a statement in section (h), **When** the owner opens the named `writing/` page, **Then** the statement is there in the page's conventions with a citation that was opened and read during this feature. A statement in section (i) is an entry in `writing/open-questions.md` or an open research issue.
 6. **Given** a lesson, convention or policy unit (sections (b), (j), (m)), **When** the owner reads the named policy file or vault card, **Then** it states the rule, with a policy id where the file uses ids.
-7. **Given** a work in section (l), **When** the owner searches Zotero, **Then** the item exists with its DOI or arXiv identifier, and Popa's notes on Kodaira dimension have the PDF attached.
+7. **Given** a work in section (l), **When** the owner searches Zotero, **Then** the item exists with its DOI or arXiv identifier, or, for a work that has neither, its full bibliographic data (and ISBN for a book), and Popa's notes on Kodaira dimension have the PDF attached.
 8. **Given** the Scharlau–Kirschmer table of reflective Lorentzian lattices, **When** the owner reads lattice-database, **Then** `sources/scharlau_kirschmer/` holds the 18 upstream `ListN`/`GramN` pairs, a reader module seeds one card for each of the 675 records, and each card's Gram determinant equals the negative of the listed value.
 
 ---
@@ -54,7 +54,7 @@ After Story 1, research no longer holds lattice-research as a record. Nothing in
 
 **Acceptance Scenarios**:
 
-1. **Given** Story 1 holds, **When** the owner lists research, **Then** these are absent: `archives/provenance/lattice-research/`; `formalization/coble-enriques/NodeCriteria.lean` and `IsotropicPlanes.lean`; `formalization/coble-enriques/references.bib`; `references/databases/scharlau-kirschmer-reflective-lorentzian/lorentzian_lattices.json`; `references/literature/lattice-research/dawes2022orbits_source_notes.md`; the directory name `references/literature/lattice-research/`.
+1. **Given** Story 1 holds, **When** the owner lists research, **Then** these are absent: `archives/provenance/lattice-research/`; `formalization/coble-enriques/NodeCriteria.lean` and `IsotropicPlanes.lean`; `formalization/coble-enriques/references.bib`; the directory `references/databases/scharlau-kirschmer-reflective-lorentzian/` (the JSON copy and the README that describes it); `references/literature/lattice-research/dawes2022orbits_source_notes.md`; the directory name `references/literature/lattice-research/`.
 2. **Given** the same, **When** the owner runs `git tag -l 'archive/lattice-research/*'` and `git ls-remote --tags origin 'archive/lattice-research/*'`, **Then** both are empty.
 3. **Given** the same, **When** the owner reads `AGENTS.md`, `README.md`, `computations/AGENTS.md`, `docs/agents/repository-layout.md`, `formalization/coble-enriques/README.md` and `references/databases/alexeev-engel-two-elementary/README.md`, **Then** no sentence says to retain the copy or links into it.
 4. **Given** the same, **When** the owner opens any issue or comment in research, sage-extensions, lean-categories or cas-dsl that linked the copy through `main`, **Then** it states the cited requirement itself or links the active owner; the two sentences that required retention (research#102, research#725) are gone.
@@ -96,12 +96,12 @@ The GitHub repository is read-only, tells a visitor where the work went, and has
 
   | Kind of unit | Destination | Form |
   | --- | --- | --- |
-  | Operation that lean-categories declares | sage-extensions; sage-indefinite-port for indefinite-lattice algorithms | A method at its mathematical owner, by that repository's rules |
+  | Operation that lean-categories declares | sage-extensions; sage-indefinite-port for indefinite-lattice algorithms (code only; it receives no expected values) | A method at its mathematical owner, by that repository's rules |
   | Operation or notion that lean-categories does not declare | lean-categories issue tree | A request that states the notion, in the existing issue for that foundation or a new one |
-  | Specimen with expected value | cas-dsl issue #7 (sets, modules, rings, categories), #8 (lattices, forms, groups), #9 (geometry) | A named item with value and ground; a false retired value becomes the correction with its replacement |
+  | Specimen with expected value | cas-dsl issue #7 (sets, modules, rings, categories), #8 (lattices, forms, groups), #9 (geometry) | A named item with its value and, where one is in hand, its independent ground; a false retired value becomes the correction with its replacement |
   | Finding about Sage or another engine | sage-extensions `TRAPS.md` | A row with command, specimen, version, measured result; without a probe, a vault card that says "untested" |
   | Rejection of a Sage surface, or a naming or convention rule | sage-extensions `CONTRIBUTING.md` | A rule in that file's form |
-  | Indefinite-lattice fixture, oracle or build trap | sage-indefinite-port | Its fixture, citation and trap forms |
+  | Open question about an API | the owning repository's issue tree | One issue item |
   | Statement with a source in hand | a named page of research `writing/` | The page's conventions, transcribed from the opened source |
   | Idea without a source in hand | `writing/open-questions.md` or a research issue | One entry |
   | Lesson about how to work | vault card, or the policy file that governs the area | A card or a rule with an id |
@@ -122,8 +122,9 @@ The GitHub repository is read-only, tells a visitor where the work went, and has
 - **FR-010 (table import)**: The Scharlau–Kirschmer import MUST read the upstream files held at `archives/provenance/lattice-research/deleted-history/theory/computations/fixtures/lorentz/` and MUST NOT read the JSON copy. It follows lattice-database's intake form: printed files under `sources/<source>/`, a reader module under `src/latticedb/`, cards seeded from it; a field the card schema cannot hold becomes a named lattice-database issue.
 - **FR-011 (other identical files)**: The 15 extracted texts of published works and Popa's PDF under `references/literature/lattice-research/` MUST move to `references/literature/`, with the nine files that read them updated and the README's sentences about the retired repository removed. `dawes2022orbits_source_notes.md` MUST be absorbed into `writing/` (statements that `writing/` lacks, checked against arXiv:2205.10601) and then deleted. `computations/scripts/coble-discriminant/coble_standard_target_discriminant_orbits.sage` and `computations/scripts/components/hodge-periods/foliation.lib` stay.
 - **FR-012 (re-pointing before deletion)**: Before the deletion, every tracked file, vault file, and issue body or comment that links the provenance copy or the tags through a path that the deletion breaks MUST state the cited requirement itself or link the active owner. The starting list is `units.md` section (o); a search at execution time is the scope.
-- **FR-013 (deletion)**: After every unit is placed, the feature MUST delete the paths and tags of Story 2 scenarios 1 and 2 (tags locally and on the remote), and rewrite the sentences of scenario 3. `units.md` is deleted in the same step, because its source locators point into the deleted copy; the commit history keeps it.
+- **FR-013 (deletion)**: After every unit is placed, the feature MUST delete the paths and tags of Story 2 scenarios 1 and 2 (tags locally and on the remote), and rewrite the sentences of scenario 3. `units.md` stays as part of this specification.
 - **FR-014 (retirement)**: After the independent contribution review passes, the feature MUST: unarchive `dzackgarza/lattice-research`; close issues #6–#11 with the comments of Story 3 scenario 2; set the description; archive the repository; remove the local checkout and the `~/gitclones/lattice-research` link; comment on research#924.
+- **FR-012a (issue edits)**: An issue body is corrected with strikethrough beside the correction; only text that would mislead after the deletion (a dead link, a sentence that requires the copy) is pruned. A comment of another author is not edited: a new comment states the requirement or the active owner.
 - **FR-015 (no mapping document)**: The feature MUST NOT create a document that maps retired paths to new locations.
 - **FR-016 (privacy)**: No commit, issue or file leaving this machine quotes the owner's messages.
 - **FR-017 (delivery)**: Each touched repository's work is committed and pushed on `main`; the vault is committed.
