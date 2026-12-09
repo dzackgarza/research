@@ -84,7 +84,7 @@ The GitHub repository is read-only, tells a visitor where the work went, and has
 - **A unit in `units.md` is under-specified.** The executor reads the source file that `units.md` names for it in the provenance copy and states the unit; the provenance copy is deleted only after this.
 - **A receiving repository's rule forbids the form.** The unit takes the form that repository's intake rule gives (for example, cas-dsl takes issue items from workers, not assertion files).
 - **A defect is seen in an active file that did not come from lattice-research.** It is filed at its owner's issue tree (`DEV-59`) and not repaired by this feature (`units.md` section (n)).
-- **The repository is already archived** (it was archived on 2026-12-09 at 09:31:55Z by another session on the owner's direction recorded in research#924). It stays archived during Stories 1 and 2 and is unarchived only for the time needed to close its issues and set its description.
+- **The repository is already archived** (it was archived on 2026-12-09 at 09:31:55Z following the owner's direction recorded in research#924). It stays archived during Stories 1 and 2 and is unarchived only for the time needed to close its issues and set its description.
 - **An issue link is pinned to a commit SHA.** It still resolves after the deletion and is left as it is.
 
 ## Requirements
