@@ -6,7 +6,7 @@
 
 ## Summary
 
-Each of the 683 units of `units.md` is placed at its destination in the form that spec FR-002 gives for its kind. Then the copies of lattice-research in research are deleted, and the GitHub repository is retired. The work is mostly text and issue edits in seven places; the code part is six operations in sage-extensions and one source importer in lattice-database.
+Each of the 687 units of `units.md` is placed at its destination in the form that spec FR-002 gives for its kind. Then the copies of lattice-research in research are deleted, and the GitHub repository is retired. The work is mostly text and issue edits in seven places; the code part is six operations in sage-extensions and one source importer in lattice-database.
 
 ## Technical Context
 
@@ -26,7 +26,7 @@ Each of the 683 units of `units.md` is placed at its destination in the form tha
 
 **Constraints**: Not stated by the request.
 
-**Scale/Scope**: 683 units; counts per destination are in `units.md`.
+**Scale/Scope**: 687 units; counts per destination are in `units.md`.
 
 ## Constitution Check
 
@@ -40,7 +40,7 @@ The constitution defers to `AGENTS.md`, `CONTRIBUTING.md`, `INTENT.md` and the s
 | Expectation subtrees are not edited | No task touches `tests/constructions/*.sage` or `tests/user_simulations/` |
 | Writing work is writing only; no definition or citation from memory | Writing tasks read the opened source and edit text; they run nothing |
 | One line of record; no branches or PRs | All commits on `main` of each repository |
-| Pre-push terminology audit (`AGENTS.md`) | Task T074, before the last push |
+| Pre-push terminology audit (`AGENTS.md`) | Each writing run and each receiving-repository run has the audit before its push; task T074 audits the rest before the last push |
 | Removal means deletion | The retain sentences are deleted; nothing tracked reports the removal |
 
 No violation; no complexity to justify.
@@ -54,13 +54,13 @@ No violation; no complexity to justify.
 
   | Unit | Input | Output |
   | --- | --- | --- |
-  | U-c-1 | a lattice (L, b) over R | the scale ideal ⟨b(x,y)⟩ ⊆ R and, as a second operation, the norm ideal ⟨b(x,x)⟩ ⊆ R; the existing `scale()` keeps its meaning |
+  | U-c-1 | a lattice (L, b) over R | the scale ideal ⟨b(x,y)⟩ ⊆ R and, as a second operation, the norm ideal ⟨b(x,x)⟩ ⊆ R; the name `scale()` is the separate unit U-b-6 |
   | U-c-2 | a lattice L over R and a ring R′ ⊇ R | the module Hom_R(L, R′) with its evaluation pairing; the name states which duality (never bare `dual`) |
   | U-c-3 | a finite abelian group | the multiset of prime powers of its primary decomposition |
-  | U-c-4 | a subgroup G ≤ O(q_L) and a finite subset S of the discriminant module that G maps to itself | the set of G-orbits on S |
+  | U-c-4 | a subgroup G ≤ O(q_L) and a finite family F of subsets of the discriminant module that G maps to itself under the induced action on the power set | the set of G-orbits on F (orbits of subsets, not of elements) |
   | U-c-5 | a subgroup H of an orthogonal group G | the centralizer of H in G, as a subgroup |
   | U-c-6 | a finitely generated subgroup M ⊆ L ⊗ ℚ | the least positive integer n with nM ⊆ L, and nM as a subgroup of L |
-- **Runs in receiving repositories.** sage-extensions: one run per operation, one for the `TRAPS.md` rows, one writing run for `CONTRIBUTING.md`. lattice-database: one run for the import. sage-indefinite-port: one run for the build entry. `/home/dzack/ai`: one writing run for U-m-27. Issue comments, Zotero items and vault cards are not repository edits and stay in this run.
+- **Runs in receiving repositories.** sage-extensions: one run per operation, one for the `TRAPS.md` rows, one writing run for `CONTRIBUTING.md`. lattice-database: one run for the import. sage-indefinite-port: one run for the build entry. `/home/dzack/ai`: one writing run for U-m-27. Issue comments, Zotero items and vault cards are not repository edits; each is made by the task that `tasks.md` assigns it to, whichever run that task is in.
 - **Acceptance at boundaries.** Each run's own boundary hooks carry its acceptance; this feature adds no recipe to research.
 - **Prose parts use the writing workflow** (spec FR-006a): one writing run for the mathematical prose in research `writing/`, one for the sage-extensions `CONTRIBUTING.md` rules, one for research policy text and the retain-sentence deletions. Each has its independent reader.
 - **Network.** SSH to `github.com:22` times out on this host since its restart on 2026-12-09; pushes use `ssh://git@ssh.github.com:443/<owner>/<repo>.git` until port 22 answers.

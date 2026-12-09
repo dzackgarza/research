@@ -32,12 +32,13 @@ Each unit is one bullet: an id, the unit, its source in the retired tree or the 
 | U-j-2, U-j-3 (method surfaces and module files that `docs/sage-inventory` lacks) | One issue item under research#46 that names the generator gap and lists the facts. The generator reads tracked audit data that this feature cannot regenerate |
 | U-l-57 (rekeying rule for retired citation keys) | Applied in the writing run of section (h); it is not a Zotero item |
 | U-n-6 | Only the `writing/` name is checked against the work; the retired bib copy is deleted |
+| U-c-1 | Adds the scale ideal and the norm ideal as operations. The meaning of the existing name `scale()` is U-b-6 |
 | U-c-5, general case | The centralizer in Aut_C(A) for a general category is a lean-categories request, posted with section (d) under "New issue: categories" |
 | U-d-15 | A new lean-categories issue (Ore localization), not a comment on #102 |
 | U-a-7, U-a-10, defect parts (a defect in active sage-extensions code, for example the inverted meet and join names in `cat.py`) | The defect part is an item in the sage-extensions issue tree; the Sage fact stays a `TRAPS.md` row |
 | Added unit U-e-276: the torsion form on ℤ/2 × ℤ/4 with Gram [[0,¼],[¼,0]] of the retired `torsion_bilinear_modules.py` is ill-posed (2·¼ ∉ ℤ) | A correction item in cas-dsl#8 |
 | Added unit U-e-277: the lift-and-project section on U(2) of the same file has a wrong source value | A correction item in cas-dsl#8, with the value computed by hand from the definition and the computation shown |
-| Added unit U-a-111: the signature-only Sage rows of audit 5 part F (about 25 methods of the modules, algebras and tensor inventories) | sage-extensions `TRAPS.md`: each method is probed; a row is written where the probe shows behaviour that a caller must know; the others are listed in the task's commit as probed with nothing to record |
+| Added unit U-a-111: the signature-only Sage rows of audit 5 part F (about 25 methods of the modules, algebras and tensor inventories) | sage-extensions `TRAPS.md`: each method is probed, and each probe result is one row (command, specimen, version, measured result), whether or not the behaviour is surprising |
 | Added unit U-a-112: the "concrete-parent extras" of audit 5 (sets inventory) | Same form as U-a-111 |
 | U-m-2, U-m-11, U-m-12 (deletion of vault legacy cards) | Done in the deletion task, after every unit that reads those cards is placed |
 | U-m-27 | A writing run of its own in `/home/dzack/ai` |
