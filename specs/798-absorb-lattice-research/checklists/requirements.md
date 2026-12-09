@@ -28,5 +28,7 @@
 
 ## Notes
 
+- Rechecked after specification review 3: issue-comment handling (FR-012, FR-012a, Story 2.4, SC-003) is consistent; prose parts have the writing route (FR-006a); deletion of retain sentences is stated.
+
 - The feature has no screen; the interface categories of the coverage scan do not apply.
 - Under-specified units are listed at the end of `units.md` with the source file to read.
