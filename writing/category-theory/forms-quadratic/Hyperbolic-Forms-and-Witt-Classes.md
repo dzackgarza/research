@@ -472,7 +472,7 @@ p_n(t)=\det(tI-T_{G_n})=t^2+(n^2-2)t+1.
 $$
 The discriminant $n^2(n^2-4)$ is not a rational square, since $(n-1)^2<n^2-4<n^2$. Hence the $p_n$ are distinct monic irreducible self-reciprocal polynomials. The homomorphism $[G]\mapsto(\nu_{p_n}(G))_{n\ge3}$ has finite support for each finite-rank form, and $[G_n]$ maps to the $n$th standard basis vector. This proves surjectivity. For a symmetric form $G$, $T_G=I$, so every displayed invariant vanishes.
 
-The asymmetry and reciprocal-primary decomposition are also the starting point of [Corbas--Williams, *Bilinear forms over an algebraically closed field*, §1](https://doi.org/10.1016/S0022-4049(01)00123-2).
+The asymmetry and reciprocal-primary decomposition are also the starting point in @CW01 [§1].
 :::
 
 ::: {.example #ex:bilinear-metabolic-signature-obstruction title="A metabolic nonsymmetric form has no signature class"}
