@@ -8,7 +8,8 @@ Each unit is one bullet: an id, the unit, its source in the retired tree or the 
 | Units | Destination and form |
 | --- | --- |
 | U-f-1 to U-f-9 (fixtures and oracles for indefinite lattices) | Items in cas-dsl#8, as specimens. sage-indefinite-port is a leaf and receives no expected values from this feature |
-| U-f-10 (build trap), U-f-11, U-f-12 (OSCAR findings) | sage-extensions `TRAPS.md`, engine-finding form (probe first) |
+| U-f-10 (the port's build needs `boost/archive/tmpdir.hpp`) | sage-indefinite-port's build documentation, after the build is checked |
+| U-f-11, U-f-12 (OSCAR findings) | sage-extensions `TRAPS.md`, engine-finding form (probe first) |
 | U-b-14, U-b-15, U-b-16, U-b-18, U-b-19, U-b-22 (open API questions) | Items in the sage-extensions issue tree; no rule is written in `CONTRIBUTING.md` |
 | U-b-2 (finite constant projective rank over a Dedekind domain) | lean-categories request under #102 |
 | Added unit U-a-110: Sage's `IntegerLattice` LLL-reduces its basis by default (audit 5, part F) | sage-extensions `TRAPS.md`, probe first |

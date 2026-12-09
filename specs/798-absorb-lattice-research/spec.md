@@ -102,6 +102,7 @@ The GitHub repository is read-only, tells a visitor where the work went, and has
   | Finding about Sage or another engine | sage-extensions `TRAPS.md` | A row with command, specimen, version, measured result; without a probe, a vault card that says "untested" |
   | Rejection of a Sage surface, or a naming or convention rule | sage-extensions `CONTRIBUTING.md` | A rule in that file's form |
   | Open question about an API | the owning repository's issue tree | One issue item |
+| Build dependency of sage-indefinite-port | sage-indefinite-port's build documentation | One entry, after the build is checked |
   | Statement with a source in hand | a named page of research `writing/` | The page's conventions, transcribed from the opened source |
   | Idea without a source in hand | `writing/open-questions.md` or a research issue | One entry |
   | Lesson about how to work | vault card, or the policy file that governs the area | A card or a rule with an id |
