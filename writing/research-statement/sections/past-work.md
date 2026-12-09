@@ -3,7 +3,7 @@
 ### Compact moduli spaces of Enriques surfaces
 
 An **Enriques surface** is a non-rational minimal algebraic surface \( Y \) of Kodaira dimension \( \kappa(Y) = 0 \) for which \( h^1({\mathcal{O}}_Y) = h^2({\mathcal{O}}_Y) = 0 \) and \( K_Y \) is nontrivial 2-torsion.
-[@Enr07] originally constructed such surfaces, motivated by relating the rationality of a surface to its irregularity \( q_Y \definedas h^1({\mathcal{O}}_Y) \). There has been a resurgence of interest in moduli spaces of Enriques surfaces, c.f. [@Vie95; @Lie13; @GH15; @CDGK18; @Knu20; @CDL25; @For20].
+[@Enr07] originally constructed such surfaces, motivated by relating the rationality of a surface to its irregularity \( q_Y \definedas h^1({\mathcal{O}}_Y) \). There has been a resurgence of interest in moduli spaces of Enriques surfaces, cf. [@Vie95; @Lie13; @GH15; @CDGK18; @Knu20; @CDL25; @For20].
 
 Away from characteristic 2, deformations of (numerically polarized) Enriques surfaces are unobstructed by [@Ill79; @Lan83], yielding a quasi-separated 10-dimensional Artin stack of finite type over \( {\mathbf{C}} \) by [@CDL25, Thm. 5.11.6].
 By [@Kon94], the coarse moduli space is known to be rational.
