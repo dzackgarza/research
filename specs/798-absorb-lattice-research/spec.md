@@ -128,9 +128,9 @@ The GitHub repository is read-only, tells a visitor where the work went, and has
 - **FR-013 (deletion)**: After every unit is placed, the feature MUST delete the paths and tags of Story 2 scenarios 1 and 2 (tags locally and on the remote), and rewrite the sentences of scenario 3. `units.md` stays as part of this specification.
 - **FR-014 (retirement)**: After the independent contribution review passes, the feature MUST: unarchive `dzackgarza/lattice-research`; close issues #6–#11 with the comments of Story 3 scenario 2; set the description; archive the repository; remove the local checkout and the `~/gitclones/lattice-research` link; comment on research#924. The final report to the owner states that the repository was archived before the work and was unarchived only for the time needed to close its issues.
 - **FR-012a (issue edits)**: Each issue correction is a new comment that names what was wrong (the dead link or the sentence that required the copy) and states the requirement or the active owner. Where the issue body is edited as well, the correction sits beside the old text in strikethrough; only text that would mislead after the deletion is pruned. Existing comments are not edited.
-- **FR-015 (no mapping document)**: The feature MUST NOT create a document that maps retired paths to new locations.
+- **FR-015 (no mapping document)**: The feature MUST NOT deliver a maintained index from retired paths to new owners. `units.md` is the feature's work input; its source locators point into the deleted copy after delivery, and it is not maintained.
 - **FR-016 (privacy)**: No commit, issue or file leaving this machine quotes the owner's messages.
-- **FR-017 (delivery)**: Each touched repository's work is committed and pushed on `main`; the vault is committed.
+- **FR-017 (delivery)**: Each touched repository's work is committed and pushed on `main`; the vault is committed. research has one line of record, so the `writing/` additions of this feature are pushed with the rest: the deletion and the retirement need `main` pushed, and the owner's assignment covers the whole feature.
 
 ### Key Entities
 
