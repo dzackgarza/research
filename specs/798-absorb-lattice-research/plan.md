@@ -40,7 +40,7 @@ The constitution defers to `AGENTS.md`, `CONTRIBUTING.md`, `INTENT.md` and the s
 | Expectation subtrees are not edited | No task touches `tests/constructions/*.sage` or `tests/user_simulations/` |
 | Writing work is writing only; no definition or citation from memory | Writing tasks read the opened source and edit text; they run nothing |
 | One line of record; no branches or PRs | All commits on `main` of each repository |
-| Pre-push terminology audit (`AGENTS.md`) | Each writing run and each receiving-repository run has the audit before its push; task T074 audits the rest before the last push |
+| Pre-push terminology audit (`AGENTS.md`) | Once per coherent deliverable, before its push (spec FR-019); task T074 for the remaining research text |
 | Removal means deletion | The retain sentences are deleted; nothing tracked reports the removal |
 
 No violation; no complexity to justify.
@@ -62,7 +62,7 @@ No violation; no complexity to justify.
   | U-c-6 | a finitely generated subgroup M ⊆ L ⊗ ℚ | the least positive integer n with nM ⊆ L, and nM as a subgroup of L |
 - **Runs in receiving repositories.** sage-extensions: one run per operation, one for the `TRAPS.md` rows, one writing run for `CONTRIBUTING.md`. lattice-database: one run for the import. sage-indefinite-port: one run for the build entry. `/home/dzack/ai`: one writing run for U-m-27. Issue comments, Zotero items and vault cards are not repository edits; each is made by the task that `tasks.md` assigns it to, whichever run that task is in.
 - **Acceptance at boundaries.** Each run's own boundary hooks carry its acceptance; this feature adds no recipe to research.
-- **Prose parts use the writing workflow** (spec FR-006a): one writing run for the mathematical prose in research `writing/`, one for the sage-extensions `CONTRIBUTING.md` rules, one for research policy text and the retain-sentence deletions. Each has its independent reader.
+- **Prose parts use the writing workflow** (spec FR-006a): one writing run for the mathematical prose in research `writing/`, one for the sage-extensions `CONTRIBUTING.md` rules, one for research policy text, and one for the retain-sentence deletions at the deletion step. Each has its independent reader.
 - **Network.** SSH to `github.com:22` times out on this host since its restart on 2026-12-09; pushes use `ssh://git@ssh.github.com:443/<owner>/<repo>.git` until port 22 answers.
 - **lean-categories revision.** The audits read a lean-categories checkout that was 231 commits behind `origin/main` (fetched 2026-12-09). Before a unit of sections (c) or (d) is placed, its notion is searched in `origin/main` with `git grep <term> origin/main -- LeanCategories` (read-only; the checkout has another worker's uncommitted toolchain files and is not merged by this feature). A section (d) notion that `origin/main` declares moves to section (c) form, or is marked already stated when sage-extensions has it.
 - **Order.** All of Story 1 first. The provenance copy is the source of the upstream table files and of the under-specified units, so the lattice-database import and all unit placement precede its deletion. Retirement is last, after the independent contribution review.

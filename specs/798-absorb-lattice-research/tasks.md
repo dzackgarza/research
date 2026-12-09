@@ -18,7 +18,7 @@ Unit ids are those of `units.md`, with its "Destination corrections" table appli
 - [ ] T011 [P] [US1] cas-dsl#8: post U-e units of the sub-group "cas-dsl#8: lattices, forms, groups" U-f-1 to U-f-9, U-h-13 to U-h-15, U-h-16 (specimen half), U-e-276 and U-e-277, same form.
 - [ ] T012 [P] [US1] cas-dsl#9: post U-e units of the sub-group "cas-dsl#9: geometry" and U-h-12, same form.
 - [ ] T013 [P] [US1] lean-categories: check each of U-d-1 to U-d-77 and U-b-2 against `origin/main` (plan, "lean-categories revision"), then post those it lacks as requests, on the existing issue named by each sub-group heading; open one new issue for each sub-group headed "New issue" and one for U-d-15; the general case of U-c-5 goes under "New issue: categories".
-- [ ] T014 [P] [US1] sage-extensions issue tree: U-b-14, U-b-15, U-b-16, U-b-18, U-b-19, U-b-22 and the defect parts of U-a-7 and U-a-10 as issue items.
+- [ ] T014 [P] [US1] sage-extensions issue tree: U-b-14, U-b-15, U-b-16, U-b-18, U-b-19, U-b-22 the defect parts of U-a-7 and U-a-10, and the defect that `scale()` at `form_modules.py:679` returns a similarity factor against U-b-6, as issue items.
 - [ ] T015 [P] [US1] sage-stubs: U-k-1 to U-k-6 as issue items.
 - [ ] T016 [P] [US1] Defects in active files: U-n-1 to U-n-10 and the generator gap of U-j-2 and U-j-3 (one item under research#46), each filed at its owner's issue tree (research defects under research#46 by `DEV-59`).
 
@@ -61,7 +61,7 @@ Unit ids are those of `units.md`, with its "Destination corrections" table appli
 - [ ] T072 [US2] Delete (after every Phase 2 task): `archives/provenance/lattice-research/`; `formalization/coble-enriques/NodeCriteria.lean`, `IsotropicPlanes.lean`, `references.bib`; `references/databases/scharlau-kirschmer-reflective-lorentzian/`; the four `archive/lattice-research/*` tags locally and on the remote; in the vault (U-m-2, U-m-11, U-m-12), the `legacy-lattice-research/` directory, its four sibling `references/legacy-lattice-research-*` files, the eleven archived `SPEC-MAPPING-*` cards and the lattice-research project registration.
 - [ ] T075 [US2] Writing run (policy), with T072: the deletion of the sentences of spec Story 2 scenario 3, with its independent reader (spec FR-006a, FR-013a).
 - [ ] T073 [US2] Check SC-002, SC-003 and SC-005 by the commands of `plan.md`, and repair what they find.
-- [ ] T074 [US2] Terminology audit (spec FR-019): a fresh subagent primed with `.agents/references/mathematical-auditor-priming.md` reads the complete delivered text; its findings are corrected. Each writing run and each receiving-repository run has the same audit before its own push.
+- [ ] T074 [US2] Terminology audit (spec FR-019) of the research text of this feature that no writing run delivered: a fresh subagent primed with `.agents/references/mathematical-auditor-priming.md` reads it complete; its findings are corrected. Each writing run and each receiving-repository run has its own single audit of its complete deliverable before its push.
 
 **Checkpoint**: Stories 1 and 2 hold; the independent contribution review runs here.
 

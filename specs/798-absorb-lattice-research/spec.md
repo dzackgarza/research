@@ -106,6 +106,7 @@ The GitHub repository is read-only, tells a visitor where the work went, and has
   | Rejection of a Sage surface, or a naming or convention rule | sage-extensions `CONTRIBUTING.md` | A rule in that file's form, only where no existing rule covers it |
   | Open question about an API | the owning repository's issue tree | One issue item |
   | Build dependency of sage-indefinite-port | sage-indefinite-port's build documentation | One entry, after the build is checked; if the build cannot be checked, a vault card that says "untested" |
+  | Elementary statement with no citable work in hand (U-h-34 to U-h-38) | research `writing/`, the page named in `units.md` | The statement with its complete proof |
   | Fact about a method surface of Sage | research issue tree, under research#46 | One issue item that names the gap of the `docs/sage-inventory` generator and lists the facts |
   | Reference text about an engine's command-line interface | research `references/lattice-engines/method-inventories/` | One reference page in that directory's form |
   | Statement with a source in hand | a named page of research `writing/` | The page's conventions, transcribed from the opened source |
@@ -137,7 +138,7 @@ The GitHub repository is read-only, tells a visitor where the work went, and has
 - **FR-016 (privacy)**: No commit, issue or file leaving this machine quotes the owner's messages.
 - **FR-017 (delivery)**: Each touched repository's work is committed and pushed on `main`; the vault is committed. research has one line of record, so the `writing/` additions of this feature are pushed with the rest: the deletion and the retirement need `main` pushed, and the owner's assignment covers the whole feature.
 - **FR-018 (receiving repositories' workflows)**: The part of this feature in a repository whose rules require its own Spec Kit run (sage-extensions, lattice-database, sage-indefinite-port, `/home/dzack/ai`) is done under a run started in that repository. For the six operations of section (c), that run's design fixes the method name, owner class and return type by sage-extensions' rules; this specification fixes the mathematics (`plan.md`, "The six operations"). U-c-1 adds the scale ideal and the norm ideal as operations. What the existing name `scale()` means is the separate unit U-b-6, which this feature places in its own form and does not decide by code.
-- **FR-019 (terminology audit)**: No text or code of this feature is pushed before a fresh subagent primed with `.agents/references/mathematical-auditor-priming.md` has read it complete and its findings are corrected (`AGENTS.md`, pre-push terminology audit). Each writing run and each receiving-repository run has this audit before its push; task T074 audits what remains before the last push.
+- **FR-019 (terminology audit)**: The pre-push terminology audit of `AGENTS.md` is run once on each coherent deliverable, complete, before that deliverable's push: the deliverable of each writing run, the deliverable of each receiving-repository run, and (task T074) the remaining research text of this feature. A fresh subagent primed with `.agents/references/mathematical-auditor-priming.md` reads the deliverable, and its findings are corrected. No deliverable is audited in parts.
 
 ### Key Entities
 
