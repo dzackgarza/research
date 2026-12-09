@@ -44,7 +44,7 @@ Unit ids are those of `units.md`, with its "Destination corrections" table appli
 ### research
 
 - [ ] T050 [US1] Writing run (mathematical prose), after T060: U-h-1 to U-h-38 except U-h-5 and U-h-12 to U-h-15, each into the one page that `units.md` names (bullet, or the "Destination corrections" table where it names one); the statements of `references/literature/lattice-research/dawes2022orbits_source_notes.md` that `writing/` lacks; U-h-20 and U-i-1 into `writing/open-questions.md`; the rekeying rule U-l-57. Each statement is transcribed from the opened source, or stated with its proof where the corrections table says so. The independent reader checks the mathematics written. U-h-5 is a comment on research#915.
-- [ ] T051 [US1] Writing run (policy and docs): U-j-1 and U-j-5 in the policy files named; U-j-4 as a reference page under `references/lattice-engines/method-inventories/crystallographic_stack/`; the deletion of the sentences of spec Story 2 scenario 3. The independent reader's result covers all of them.
+- [ ] T051 [US1] Writing run (policy and docs): U-j-1 and U-j-5 in the policy files named; U-j-4 as a reference page under `references/lattice-engines/method-inventories/crystallographic_stack/`.
 
 ### Zotero and vault
 
@@ -59,8 +59,9 @@ Unit ids are those of `units.md`, with its "Destination corrections" table appli
 - [ ] T070 [US2] Re-point citations U-o-1 to U-o-28 (spec FR-012, FR-012a): tracked research files, vault files, issue bodies, and correction comments for issue comments; a search at execution time finds further links.
 - [ ] T071 [US2] Move the 15 third-party texts and `popa_kodaira.pdf` from `references/literature/lattice-research/` to `references/literature/`; rename `vinberg1975arithmetical.md` to `vinberg1967discrete.md` (U-n-11); update the nine readers and the README; delete `dawes2022orbits_source_notes.md` (after T050).
 - [ ] T072 [US2] Delete (after every Phase 2 task): `archives/provenance/lattice-research/`; `formalization/coble-enriques/NodeCriteria.lean`, `IsotropicPlanes.lean`, `references.bib`; `references/databases/scharlau-kirschmer-reflective-lorentzian/`; the four `archive/lattice-research/*` tags locally and on the remote; in the vault (U-m-2, U-m-11, U-m-12), the `legacy-lattice-research/` directory, its four sibling `references/legacy-lattice-research-*` files, the eleven archived `SPEC-MAPPING-*` cards and the lattice-research project registration.
+- [ ] T075 [US2] Writing run (policy), with T072: the deletion of the sentences of spec Story 2 scenario 3, with its independent reader (spec FR-006a, FR-013a).
 - [ ] T073 [US2] Check SC-002, SC-003 and SC-005 by the commands of `plan.md`, and repair what they find.
-- [ ] T074 [US2] Terminology audit (spec FR-019): a fresh subagent primed with `.agents/references/mathematical-auditor-priming.md` reads the complete delivered text; its findings are corrected.
+- [ ] T074 [US2] Terminology audit (spec FR-019): a fresh subagent primed with `.agents/references/mathematical-auditor-priming.md` reads the complete delivered text; its findings are corrected. Each writing run and each receiving-repository run has the same audit before its own push.
 
 **Checkpoint**: Stories 1 and 2 hold; the independent contribution review runs here.
 
@@ -74,4 +75,4 @@ Unit ids are those of `units.md`, with its "Destination corrections" table appli
 - Phase 2 tasks are independent of each other, except T060 before T050.
 - T013, T020 and T021 read the vault legacy cards; T072 deletes those cards.
 - T040 and T050 read the provenance copy; both precede T071 and T072.
-- T070 → T071 → T072 → T073 → T074 → contribution review → T080.
+- T070 → T071 → T072 and T075 → T073 → T074 → contribution review → T080.
