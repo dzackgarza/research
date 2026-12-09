@@ -34,7 +34,7 @@ Each unit is one bullet: an id, the unit, its source in the retired tree or the 
 | `PORT/` | `/home/dzack/gitclones/sage-indefinite-port/` |
 | `SAGE-INV(x)` | `M/category_specs/x/docs/SAGE_INVENTORY.md` |
 
-**Audits.** `RD` = `/home/dzack/research/.specify/workflows/runs/9d862c67/`; `AR` = `/home/dzack/.local/share/docker/volumes/sage-repos/_data/research/.tmp/claude-1000/s/963867598752/scratchpad/consolidate/reports/`.
+**Audits.** `RD` = `/home/dzack/research/.specify/workflows/runs/9d862c67/`.
 
 | Audit | Report | Scope |
 |---|---|---|
@@ -44,7 +44,7 @@ Each unit is one bullet: an id, the unit, its source in the retired tree or the 
 | A4 | `RD/audit1-5/af3f300ada1c91e40.md` | `M/theory`, `M/GOAL.md`, sessions |
 | A5 | `RD/audit1-5/afddfc3ccd3bbec3a.md` (workers `ac0c917b322f3b274`, `a1f29c44de0a1bfa2`, `aaa7e28c518173053`) | Sage inventories, legacy skills, workstream reports |
 | A6 | `RD/audit1-5/a484e4c8e61355209.md`, `RD/audit6/` | the 11 SPEC-MAPPING cards and two more slices; ids T*, S*, L*, R* |
-| A7 | `RD/audit1-5/a955dfcab451f24dc.md`, `RD/audit7/` | bibliography and Zotero |
+| A7 | `RD/audit7/report.md`, `RD/audit7/` | bibliography and Zotero |
 | A8 | `RD/audit1-5/a065289327a7bdfb1.md` | issue texts |
 | A9 | `RD/audit9-early-records-deleted-history.md` | `P/early-records`, `P/deleted-history`; ids #1–#37 |
 | A10 | `RD/audit10-branches-agents-legacy.md`, `RD/audit10-tables.md` | the rest of `P/`; ids A1–A25, B1–B7, C1–C2, D1–D24, E1–E18, F1–F3 |
@@ -936,7 +936,7 @@ Pinned links that survive and need no change: lean-categories#228 body (953e30f)
 
 | Section | Units |
 |---|---:|
-| (a) sage-extensions TRAPS.md | 109 |
+| (a) sage-extensions TRAPS.md | 110 |
 | (b) sage-extensions CONTRIBUTING.md | 28 |
 | (c) sage-extensions operations (lean-categories declares the notion) | 6 |
 | (d) lean-categories requests | 77 |
@@ -949,8 +949,8 @@ Pinned links that survive and need no change: lean-categories#228 body (953e30f)
 | (k) sage-stubs | 6 |
 | (l) Zotero | 57 |
 | (m) agent-memory vault | 27 |
-| (n) defects in active files | 10 |
-| (o) provenance citations | 27 |
-| **Total** | **680** |
+| (n) defects in active files | 11 |
+| (o) provenance citations | 28 |
+| **Total** | **683** |
 
 Merged duplicates: 119. This counts, for each unit, the audits beyond the first that reported it (from the *Audits* fields); duplicates that one audit had already merged inside its own report are not counted again. Reading-list count for (l): 84 entries before line 944; 51 unmatched in `bib_result.json`; 50 are units and `coble1917ten` is excluded.
