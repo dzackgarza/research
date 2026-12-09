@@ -32,6 +32,7 @@ Each unit is one bullet: an id, the unit, its source in the retired tree or the 
 | U-j-2, U-j-3 (method surfaces and module files that `docs/sage-inventory` lacks) | One issue item under research#46 that names the generator gap and lists the facts. The generator reads tracked audit data that this feature cannot regenerate |
 | U-l-57 (rekeying rule for retired citation keys) | Applied in the writing run of section (h); it is not a Zotero item |
 | U-n-6 | Only the `writing/` name is checked against the work; the retired bib copy is deleted |
+| U-e-178 | The source's depth-2 claim is about ℚ[x,y] localized at (x,y), not ℤ[x] localized at (2) (a discrete valuation ring, depth 1). The item is posted for the correct ring |
 | U-c-1 | Adds the scale ideal and the norm ideal as operations. The meaning of the existing name `scale()` is U-b-6 |
 | U-c-5, general case | The centralizer in Aut_C(A) for a general category is a lean-categories request, posted with section (d) under "New issue: categories" |
 | U-d-15 | A new lean-categories issue (Ore localization), not a comment on #102 |
