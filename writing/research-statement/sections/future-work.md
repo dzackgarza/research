@@ -3,7 +3,7 @@
 ### Coble surfaces with \( 1\leq n\leq 10 \) boundary components {#coble-surfaces-with-1leq-nleq-10-boundary-components}
 
 ::: {.remark #rmk:researchstatement-4}
-For $S$ a Coble surface of *K3 type*, one can write $\abs{-2K_S}=\{C\}$ where $C = C_1 + \cdots + C_n$, with each $C_i$ an irreducible curve on $S$. The $C_i$ are referred to as *boundary components*, and it is known that $1\leq n \leq 10$. The moduli spaces $F_{\Co, n}$ for $n\geq 2$ have not yet appeared in the literature, but are amenable to a similar study as the $n=1$ case. Let $\Sigma$ be a general *Coble set* of points in ${\PP^2}$, so that the blowup $S$ of ${\PP^2}$ along the points of $\Sigma$ is a Coble surface double covered by a K3 surface $X$ branched along $C$. Following a similar construction as that described in @rmk:divisors-for-coble-compactification yields eleven invariant-lattice types $L_{n,\delta}$, primitively embedded in $\Pic(X)$: one for each $1\le n\le10$ except for the two types $(n,\delta)=(8,0),(8,1)$. These are 2-elementary lattices with invariants $(r=10+n, a=12-n,\delta)$, described in [@CDL25, Table 5.1, p. 553] and reproduced in @fig:coble-boundary-components-table.
+For $S$ a Coble surface of *K3 type*, one can write $\abs{-2K_S}=\{C\}$ where $C = C_1 + \cdots + C_n$, with each $C_i$ an irreducible curve on $S$. The $C_i$ are referred to as *boundary components*, and it is known that $1\leq n \leq 10$. The moduli spaces $F_{\Co, n}$ for $n\geq 2$ have not yet appeared in the literature, but are amenable to a similar study as the $n=1$ case. Let $\Sigma$ be a general *Coble set* of points in ${\PP^2}$, so that the blowup $S$ of ${\PP^2}$ along the points of $\Sigma$ is a Coble surface double covered by a K3 surface $X$ branched along $C$. Following a construction similar to the one described in @rmk:divisors-for-coble-compactification yields eleven invariant-lattice types $L_{n,\delta}$, primitively embedded in $\Pic(X)$: one for each $1\le n\le10$ except for the two types $(n,\delta)=(8,0),(8,1)$. These are 2-elementary lattices with invariants $(r=10+n, a=12-n,\delta)$, described in [@CDL25, Table 5.1, p. 553] and reproduced in @fig:coble-boundary-components-table.
 
 | $n$ | $\abs{\Sigma}$ | $K_{\mathrm{V}}^{2}$ | $(r, a, \delta)$ | $S$ | $T=S^{\perp}$ |
 |---:|---:|---:|:---:|:---|:---|
@@ -30,12 +30,12 @@ Most immediately, I have computed several of the boundary incidence diagrams of 
 :::
 
 ::: {.remark #rmk:researchstatement-6}
-The ramification locus of the K3 cover of \( S \) is described in [@CDL25, Eqn. 5.3.1] -- I conjecture that the corresponding involutions are nonsymplectic and that a component of the ramification locus forms a **recognizable divisor** c.f. [@AE23; @AEH24].
+The ramification locus of the K3 cover of \( S \) is described in [@CDL25, Eqn. 5.3.1] -- I conjecture that the corresponding involutions are nonsymplectic and that a component of the ramification locus forms a **recognizable divisor**; cf. [@AE23; @AEH24].
 Under this assumption, [@AEH24, Thm. 3.24] can be applied to identify the KSBA compactification with a semitoroidal compactification for a specific choice of semifans.
 I conjecture that these semifans are either refinements or coarsenings of the canonical Coxeter fans at the Baily-Borel cusps, and can be described in an explicit way, using an extension of the theory of ADE surfaces developed in [@AT17].
 
 Moreover, from this data one can extract a classification of dlt models for KSBA stable limits of such surfaces, giving a first description of \( \del \overline{F_{\Co, n}} \), as our previous paper [@AEGS25] did for numerically polarized Enriques surfaces.
-Finally, by [@CDL25, Prop. 5.4.6], for each lattice of rank \( 10+n \) in @fig:coble-boundary-components-table, there is an embedding \( F_{\Co, n}\hookrightarrow F_{\En} \) the moduli space of Enriques surfaces as constructed from \( E_{10}(2) \)-polarized K3 surfaces.`\todoinline{The marked moduli identification is for \(n=1\) \autocite[Prop.~5.4.6]{CDL25}. For every row the period locus is open in an irreducible closed subset of codimension \(n-1\) in \(\Gamma_{\mathrm{Enr}}^\sharp\backslash\mathcal H(-2)\) \autocite[p.~554, paragraph following Prop.~5.4.6]{CDL25}. The \href{https://dzackgarza.github.io/research/coble/coble-moduli/coble-families-research-program.html\#qst:coble-n-moduli-comparison}{image and integral stabilizer of each surface family} remain open.}`{=latex}
+Finally, by [@CDL25, Prop. 5.4.6], for each lattice of rank \( 10+n \) in @fig:coble-boundary-components-table, there is an embedding \( F_{\Co, n}\hookrightarrow F_{\En} \) into the moduli space of Enriques surfaces as constructed from \( E_{10}(2) \)-polarized K3 surfaces.`\todoinline{The marked moduli identification is for \(n=1\) \autocite[Prop.~5.4.6]{CDL25}. For every row the period locus is open in an irreducible closed subset of codimension \(n-1\) in \(\Gamma_{\mathrm{Enr}}^\sharp\backslash\mathcal H(-2)\) \autocite[p.~554, paragraph following Prop.~5.4.6]{CDL25}. The \href{https://dzackgarza.github.io/research/coble/coble-moduli/coble-families-research-program.html\#qst:coble-n-moduli-comparison}{image and integral stabilizer of each surface family} remain open.}`{=latex}
 Thus the data of integral affine structures, and hence dlt and stable models, can be understood by studying restrictions of the K3 boundary data described in [@AE22].`\todoinline{Which \href{https://dzackgarza.github.io/research/coble/coble-moduli/coble-families-research-program.html\#qst:coble-n-semifan-identification}{restrictions of the K3 boundary data} recover the dlt models and stable pairs \autocite{AE22}?}`{=latex}
 
 :::
@@ -44,10 +44,10 @@ Thus the data of integral affine structures, and hence dlt and stable models, ca
 
 An Enriques surface \( Y \) is called **nodal** if \( Y \) contains a rational \( (-2) \)-curve, and **unnodal** otherwise.
 Let \( F_{\En, \Nod} \) be the moduli space of nodal Enriques surfaces.
-Such surfaces have received a great deal of attention in recent years, c.f.
+Such surfaces have received a great deal of attention in recent years. For example:
 
 - [@CD85] describes the automorphism group of a generic point of \( F_{\En, \Nod} \) using non-transcendental methods, showing it is equal to a normal subgroup of the Weyl group \( W(T_{2,4,6}) \) containing its 2-congruence subgroup.
-  They further show that up to \( \mathop{\mathrm{Aut}}(S) \), there is a unique smooth rational curve on such a surface.
+  They further show that up to \( \mathop{\mathrm{Aut}}(Y) \), there is a unique smooth rational curve on such a surface.
   Combined with the work of [@BP83] on unnodal surfaces, this gives a description of the automorphism group at a generic point of \( F_{\En} \).
 
 - [@IK15] studies semiorthogonal decompositions of the derived categories \( D^b(Y) \) of nodal Enriques surfaces, as progress toward answering similar questions for general Enriques surfaces.
@@ -62,11 +62,11 @@ S_{\Nod} = \mathrm{I}_{0,1}(4) \oplus U \oplus E_8(2)
 $$
 is the generic Picard lattice of the K3 cover \( X \) of \( Y \) and
 $$
-T_{\Nod} \definedas S^{\perp} \cong \mathrm{I}_{1,0}(4) \oplus U \oplus E_8(2)
+T_{\Nod} \definedas S_{\Nod}^{\perp} \cong \mathrm{I}_{1,0}(4) \oplus U \oplus E_8(2)
 $$
 is its transcendental lattice.
 It is known that $F_{\En, \Nod}$ forms an irreducible hypersurface in $F_{\En}$, and that a generic Enriques surface is unnodal.
-Similar to the case of Coble surfaces, \( F_{\Nod} \) can also be realized as a divisor \( \mch_{-4}/{\Orth}(T_{\En}) \), yielding an 9-dimensional irreducible quasiprojective variety.
+Similar to the case of Coble surfaces, \( F_{\Nod} \) can also be realized as a divisor \( \mch_{-4}/{\Orth}(T_{\En}) \), yielding a 9-dimensional irreducible quasiprojective variety.
 By [@CDL25, Def. 5.6.3], there is a primitive embedding of lattices
 \[
 \begin{aligned} S_{\En} \definedas E_{10}(2) \definedas U(2) \oplus E_8(2) &\to S_{\Nod} \definedas\mathrm{I}_{0,1}(4) \oplus U \oplus E_8(2) \\ ((e_1, f_1), x) &\mapsto (f_2, 2e_2 + f_2 + h , x)  \end{aligned}
@@ -85,9 +85,9 @@ Given a rational elliptic surface, the **index** of \( Y \) is the minimal \( m 
 A rational surface obtained by minimally resolving the base points of a Halphen pencil of index \( m \) is called a **Halphen surface of index \( m \)**. Equivalently, by [@Gri18, Def. 3.18] they are rational surfaces \( Y \) such that \( {\left\lvert {-mK_Y} \right\rvert} \) is of dimension 1, has no fixed part, and defines a basepoint-free pencil.
 
 By [@CDL25, Rmk. 4.9.4], the set of Halphen pencils in \( {\PP}^2 \) up to Cremona equivalence is in bijection with the set of rational surfaces with genus 1 fibrations.
-Indeed, and by [@DZ99, Rmk. 2.4] and [@Gri18, §3.3.3], any relatively minimal rational elliptic surface \( Y \) is a Halphen surface of some index \( m \), realized as the blowup of \( {\PP}^2 \) along the 9 basepoints of a Halphen pencil,
+Indeed, and by [@DZ99, Rmk. 2.4] and [@Gri18, §3.3.3], any relatively minimal rational elliptic surface \( Y \) is a Halphen surface of some index \( m \), realized as the blowup of \( {\PP}^2 \) along the 9 basepoints of a Halphen pencil.
 
-By [@CD12, Rmk. 2.8], Halphen surfaces of index 1 are parameterized by an open subset of the Grassmannian \( {\Gr}*2(10) \) of pencils of plane cubic curves, and their moduli space \( M*{H, 1} \) is an irreducible variety of dimension 8. Moreover, there are moduli spaces \( M_{H, m} \) of Halphen surfaces of index \( m \) for \( m\geq 2 \) which are fibrations over \( M_{H, 1} \) with 1-dimensional fibers, and are conjectured to be irreducible varieties of dimension 9. Equivalently, these are moduli spaces of rational elliptic surfaces of index \( m \).
+By [@CD12, Rmk. 2.8], Halphen surfaces of index 1 are parameterized by an open subset of the Grassmannian \( {\Gr}_2(10) \) of pencils of plane cubic curves, and their moduli space \( M_{H, 1} \) is an irreducible variety of dimension 8. Moreover, there are moduli spaces \( M_{H, m} \) of Halphen surfaces of index \( m \) for \( m\geq 2 \) which are fibrations over \( M_{H, 1} \) with 1-dimensional fibers, and are conjectured to be irreducible varieties of dimension 9. Equivalently, these are moduli spaces of rational elliptic surfaces of index \( m \).
 
 By [@DK25, Prop. 9.1.4], any terminal Coble surface of K3 type is isomorphic to a blowup of a Halphen surface of index 1 or 2 at either 2 or 1 simple reduced fibers.
 In particular, [@DZ99] shows that blowing down any \( (-1) \)-curve on an unnodal Coble surface \( S \) yields a Halphen surface \( Y \) of index 2. Conversely, by [@DM20], any such Coble surface \( S \) is obtained by blowing up the singular point of a non-multiple irreducible fiber of a Halphen surface \( Y \). Due to this close geometric relationship between Coble surfaces and Halphen surfaces of index 1 and 2, I conjecture that there is a relationship between \( \fco \) and the moduli spaces \( M_{H, 1} \) and \( M_{H, 2} \).
@@ -97,7 +97,7 @@ Open subsets of these moduli spaces are referenced in the literature, e.g. in [@
 [@MZ21] constructs \( M_{H, 2} \), showing it is a toric variety of dimension 9, and [@Zan23] studies the GIT stability of index 2 Halphen pencils in \( {\PP}^2 \), toward a GIT compactification of \( M_{H, 2} \).`\todoinline{Toricity is proved for \href{https://dzackgarza.github.io/research/coble/adjacent-programs/halphen-index-2-moduli-program.html\#def:halphen-marked-res}{pairs \((Y,\theta)\) with a chosen rational bisection} \autocite[Thm.~1.1]{MZ21}. The GIT quotient retains the plane pencil \autocite{Zan23}. Its \href{https://dzackgarza.github.io/research/coble/adjacent-programs/halphen-index-2-moduli-program.html\#qst:halphen-family-period-comparison}{comparison with the unmarked surface quotient} is open.}`{=latex}
 
 
-Halphen surfaces of index 2 are special classes of elliptic surfaces without a global section, and are double-covered by K3 surfaces cf. [@Kim18].
+Halphen surfaces of index 2 are special classes of elliptic surfaces without a global section, and are double-covered by K3 surfaces; cf. [@Kim18].
 [@ABE22] and [@AT17] introduce stable pair compactifications for special classes of elliptic fibrations.
 In particular, there is a starting point for this study provided by [@AE22], for which the case \( S = (10, 10, 1) \) corresponds to K3 surfaces \( X \) with nonsymplectic involution \( \iota \) such that \( Y \definedas X/\iota \) is an index 2 Halphen pencil.
 More generally, by [@AE22, §4C], the lattices \( S = (10+k, 12-k, \delta) \) for \( 1\leq k\leq 9 \) yield index 2 Halphen K3 surfaces \( X \) with \( I_{2k} \) fiber, and the surfaces \( \overline{Y} \) obtained from contracting the \( (-1) \)-curves in the special fiber are index 2 Halphen pencils with an \( I_k \) fiber.
