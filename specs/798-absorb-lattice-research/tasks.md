@@ -17,7 +17,7 @@ Unit ids are those of `units.md`, with its "Destination corrections" table appli
 - [ ] T010 [P] [US1] cas-dsl#7: post U-e units of the sub-group "cas-dsl#7: sets, modules, rings, categories" as named items, one comment per sub-topic; each item has its value and, where in hand, its ground, or the correction with its replacement.
 - [ ] T011 [P] [US1] cas-dsl#8: post U-e units of the sub-group "cas-dsl#8: lattices, forms, groups" and U-f-1 to U-f-9, same form.
 - [ ] T012 [P] [US1] cas-dsl#9: post U-e units of the sub-group "cas-dsl#9: geometry", same form.
-- [ ] T013 [P] [US1] lean-categories: post U-d-1 to U-d-77 and U-b-2 as requests, on the existing issue named by each sub-group heading; open one new issue for each sub-group headed "New issue".
+- [ ] T013 [P] [US1] lean-categories: check each of U-d-1 to U-d-77 and U-b-2 against `origin/main` (plan, "lean-categories revision"), then post those it lacks as requests, on the existing issue named by each sub-group heading; open one new issue for each sub-group headed "New issue".
 - [ ] T014 [P] [US1] sage-extensions issue tree: U-b-14, U-b-15, U-b-16, U-b-18, U-b-19, U-b-22 as issue items.
 - [ ] T015 [P] [US1] sage-stubs: U-k-1 to U-k-6 as issue items.
 - [ ] T016 [P] [US1] Defects in active files: U-n-1 to U-n-10, each filed at its owner's issue tree (research defects under research#46 by `DEV-59`).
