@@ -40,6 +40,7 @@ The constitution defers to `AGENTS.md`, `CONTRIBUTING.md`, `INTENT.md` and the s
 | Expectation subtrees are not edited | No task touches `tests/constructions/*.sage` or `tests/user_simulations/` |
 | Writing work is writing only; no definition or citation from memory | Writing tasks read the opened source and edit text; they run nothing |
 | One line of record; no branches or PRs | All commits on `main` of each repository |
+| Pre-push terminology audit (`AGENTS.md`) | Task T074, before the last push |
 | Removal means deletion | The retain sentences are deleted; nothing tracked reports the removal |
 
 No violation; no complexity to justify.
@@ -47,9 +48,20 @@ No violation; no complexity to justify.
 ## Decisions (Phase 0)
 
 - **Issue-form units are posted as grouped comments.** One comment per sub-topic on the owning issue (cas-dsl#7, #8, #9; the named lean-categories issues), each unit a named item with its mathematical statement. Rationale: the receiving planner reads items by topic; one comment per unit would bury the issue. A new lean-categories issue is opened only for a sub-group that `units.md` marks "new issue".
-- **Under-specified units are completed from the source before posting.** The last section of `units.md` names the file to read for each. A unit whose source gives no value is posted as a specimen without a value (the object and the invariant asked), which the cas-dsl intake allows. A unit that is ill-posed in the source is posted as a correction, or dropped with the reason stated in the task's commit or comment.
+- **Under-specified units are completed from the source before posting.** The last section of `units.md` names the file to read for each. A unit whose source gives no value is posted as an item that says so and asks the invariant (spec FR-002, specimen row). A unit that is ill-posed or false in the source is posted as a correction. No unit is dropped.
 - **Probe grouping.** Findings are probed by `TRAPS.md` section, one script per section; each finding is one small call that prints the claimed behaviour beside the observed one. A finding whose call needs an engine that the container lacks becomes an untested vault card.
-- **The six operations.** Each gets its acceptance assertion at its owner in sage-extensions' test tree, written first and seen failing, then the method. The assertion states mathematics of the operation on a small specimen with a hand-checked value.
+- **The six operations.** Each is done in a sage-extensions run (spec FR-018), with its acceptance assertion at its owner written first and seen failing. The mathematics each run implements:
+
+  | Unit | Input | Output |
+  | --- | --- | --- |
+  | U-c-1 | a lattice (L, b) over R | the scale ideal ⟨b(x,y)⟩ ⊆ R and, as a second operation, the norm ideal ⟨b(x,x)⟩ ⊆ R; the existing `scale()` keeps its meaning |
+  | U-c-2 | a lattice L over R and a ring R′ ⊇ R | the module Hom_R(L, R′) with its evaluation pairing; the name states which duality (never bare `dual`) |
+  | U-c-3 | a finite abelian group | the multiset of prime powers of its primary decomposition |
+  | U-c-4 | a subgroup G ≤ O(q_L) and a finite subset S of the discriminant module that G maps to itself | the set of G-orbits on S |
+  | U-c-5 | a subgroup H of an orthogonal group G | the centralizer of H in G, as a subgroup |
+  | U-c-6 | a finitely generated subgroup M ⊆ L ⊗ ℚ | the least positive integer n with nM ⊆ L, and nM as a subgroup of L |
+- **Runs in receiving repositories.** sage-extensions: one run per operation, one for the `TRAPS.md` rows, one writing run for `CONTRIBUTING.md`. lattice-database: one run for the import. sage-indefinite-port: one run for the build entry. `/home/dzack/ai`: one writing run for U-m-27. Issue comments, Zotero items and vault cards are not repository edits and stay in this run.
+- **Acceptance at boundaries.** Each run's own boundary hooks carry its acceptance; this feature adds no recipe to research.
 - **Prose parts use the writing workflow** (spec FR-006a): one writing run for the mathematical prose in research `writing/`, one for the sage-extensions `CONTRIBUTING.md` rules, one for research policy text and the retain-sentence deletions. Each has its independent reader.
 - **Network.** SSH to `github.com:22` times out on this host since its restart on 2026-12-09; pushes use `ssh://git@ssh.github.com:443/<owner>/<repo>.git` until port 22 answers.
 - **lean-categories revision.** The audits read a lean-categories checkout that was 231 commits behind `origin/main` (fetched 2026-12-09). Before a unit of sections (c) or (d) is placed, its notion is searched in `origin/main` with `git grep <term> origin/main -- LeanCategories` (read-only; the checkout has another worker's uncommitted toolchain files and is not merged by this feature). A section (d) notion that `origin/main` declares moves to section (c) form, or is marked already stated when sage-extensions has it.
@@ -59,7 +71,7 @@ No violation; no complexity to justify.
 
 | Check | Command or reading |
 | --- | --- |
-| SC-001 | Each task's commit body or issue comment lists the unit ids it placed; a reader samples by search of the destination |
+| SC-001 | Each task's commit body or issue comment lists every unit id it placed; the union of those lists is compared with the ids of `units.md`. A reader's sample checks the form only |
 | SC-002 | `git ls-files` for the deleted paths; `git tag -l 'archive/lattice-research/*'`; `git ls-remote --tags origin 'archive/lattice-research/*'`; blob comparison of lattice-research `HEAD` with research `HEAD` |
 | SC-003 | `rg 'provenance/lattice-research|archive/lattice-research'` over research tracked files and the vault; `gh search issues` per repository for the same strings, each hit read |
 | SC-004 | `gh repo view dzackgarza/lattice-research --json isArchived,description`; `gh issue list -R dzackgarza/lattice-research --state open` |

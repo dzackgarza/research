@@ -15,6 +15,32 @@ Each unit is one bullet: an id, the unit, its source in the retired tree or the 
 | Added unit U-a-110: Sage's `IntegerLattice` LLL-reduces its basis by default (audit 5, part F) | sage-extensions `TRAPS.md`, probe first |
 | Added unit U-n-11: `references/literature/lattice-research/vinberg1975arithmetical.md` holds Vinberg 1967 (`Vin67`), audit 7 | The file is renamed to `vinberg1967discrete.md` in the move of FR-011, and its README row corrected |
 | Added unit U-o-28: research#924 body links the provenance copy on `main` and says to reuse it | Re-pointed with the other issues |
+| U-h-5 | A comment on research#915, with the two statements and their source locators |
+| U-h-7, U-h-8 | `writing/coble/annotated-bibliography.md` |
+| U-h-11, U-h-19 | `writing/coble/coble-surfaces/rational-sextic-calculations.md` (U-h-11) and `writing/coble/coble-moduli/coble-surface-structure-and-classification.md` (U-h-19) |
+| U-h-12 (fourth ten-nodal sextic; unverified claims that need a computed certificate) | An item in cas-dsl#9, as a specimen whose values are the source's claims without a ground. Nothing is written in `writing/` |
+| U-h-13, U-h-14, U-h-15 (claims whose only source is a retired test file) | Items in cas-dsl#8, as specimens whose values are the source's claims without a ground |
+| U-h-16 | `writing/lattice-theory/classification/two-elementary-lattices.md`, and an item in cas-dsl#8 |
+| U-h-17, U-h-18 | `writing/coble/coble-moduli/coble-surface-structure-and-classification.md` |
+| U-h-20 (unverified identification of Sterk's group) | `writing/open-questions.md` |
+| U-h-21 | `writing/lattice-theory/arithmetic/spinor-norm.md` |
+| U-h-32 | `writing/lattice-theory/unimodular-splittings-and-isotropic-orbits.md` |
+| U-h-34 | `writing/lattice-theory/Isometries-and-Arithmetic-Invariants.md`, stated with its proof |
+| U-h-35, U-h-36 | `writing/lattice-theory/basic-invariants.md`, stated with the proof (U-h-36) or the two conventions side by side (U-h-35) |
+| U-h-37, U-h-38 | `writing/lattice-theory/discriminant-forms-and-genus.md`, stated with its proof |
+| U-i-1 | `writing/open-questions.md` |
+| U-j-2, U-j-3 (method surfaces and module files that `docs/sage-inventory` lacks) | One issue item under research#46 that names the generator gap and lists the facts. The generator reads tracked audit data that this feature cannot regenerate |
+| U-l-57 (rekeying rule for retired citation keys) | Applied in the writing run of section (h); it is not a Zotero item |
+| U-n-6 | Only the `writing/` name is checked against the work; the retired bib copy is deleted |
+| U-c-5, general case | The centralizer in Aut_C(A) for a general category is a lean-categories request, posted with section (d) under "New issue: categories" |
+| U-d-15 | A new lean-categories issue (Ore localization), not a comment on #102 |
+| U-a-7, U-a-10, defect parts (a defect in active sage-extensions code, for example the inverted meet and join names in `cat.py`) | The defect part is an item in the sage-extensions issue tree; the Sage fact stays a `TRAPS.md` row |
+| Added unit U-e-276: the torsion form on ℤ/2 × ℤ/4 with Gram [[0,¼],[¼,0]] of the retired `torsion_bilinear_modules.py` is ill-posed (2·¼ ∉ ℤ) | A correction item in cas-dsl#8 |
+| Added unit U-e-277: the lift-and-project section on U(2) of the same file has a wrong source value | A correction item in cas-dsl#8, with the value computed by hand from the definition and the computation shown |
+| Added unit U-a-111: the signature-only Sage rows of audit 5 part F (about 25 methods of the modules, algebras and tensor inventories) | sage-extensions `TRAPS.md`: each method is probed; a row is written where the probe shows behaviour that a caller must know; the others are listed in the task's commit as probed with nothing to record |
+| Added unit U-a-112: the "concrete-parent extras" of audit 5 (sets inventory) | Same form as U-a-111 |
+| U-m-2, U-m-11, U-m-12 (deletion of vault legacy cards) | Done in the deletion task, after every unit that reads those cards is placed |
+| U-m-27 | A writing run of its own in `/home/dzack/ai` |
 
 
 ## Legend
@@ -936,11 +962,11 @@ Pinned links that survive and need no change: lean-categories#228 body (953e30f)
 
 | Section | Units |
 |---|---:|
-| (a) sage-extensions TRAPS.md | 110 |
+| (a) sage-extensions TRAPS.md | 112 |
 | (b) sage-extensions CONTRIBUTING.md | 28 |
 | (c) sage-extensions operations (lean-categories declares the notion) | 6 |
 | (d) lean-categories requests | 77 |
-| (e) cas-dsl specimens | 275 |
+| (e) cas-dsl specimens | 277 |
 | (f) sage-indefinite-port | 12 |
 | (g) lattice-database | 2 |
 | (h) research writing | 38 |
@@ -951,6 +977,6 @@ Pinned links that survive and need no change: lean-categories#228 body (953e30f)
 | (m) agent-memory vault | 27 |
 | (n) defects in active files | 11 |
 | (o) provenance citations | 28 |
-| **Total** | **683** |
+| **Total** | **687** |
 
 Merged duplicates: 119. This counts, for each unit, the audits beyond the first that reported it (from the *Audits* fields); duplicates that one audit had already merged inside its own report are not counted again. Reading-list count for (l): 84 entries before line 944; 51 unmatched in `bib_result.json`; 50 are units and `coble1917ten` is excluded.
