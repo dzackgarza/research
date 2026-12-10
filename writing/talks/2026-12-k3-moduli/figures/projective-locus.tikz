@@ -1,0 +1,13 @@
+\begin{tikzpicture}
+  \draw[moduli blob] (-3,-1.8) rectangle (3,1.8);
+  \node[anchor=north west] at (-2.9,1.7) {$D$};
+  \draw[hyperplane] (-2.8,-1.1) -- (2.7,1.1)
+    node[above left] {$D\cap h_1^\perp$};
+  \draw[hyperplane] (-1.6,1.6) -- (0.8,-1.6)
+    node[below] {$D\cap h_2^\perp$};
+  \draw[hyperplane] (-2.3,-1.6) -- (1.3,1.6)
+    node[above] {$D\cap h_3^\perp$};
+  \node[point, label=right:$x$] at (1.8,-0.9) {};
+  \node[below] at (0,-2.3)
+    {$h_i\in\Lambda,\quad h_i^2>0$};
+\end{tikzpicture}

@@ -1,0 +1,9 @@
+\begin{tikzcd}[row sep=large, column sep=huge]
+\mathcal D^{\mathrm{KSBA}}_{\epsilon,m}
+  \arrow[r, hook] \arrow[d, "\mathcal L_{\epsilon,m}"']
+  \arrow[dr, phantom, "\lrcorner", very near start]
+  & \mathcal D^{\mathrm{slc}}_{\epsilon,m}
+    \arrow[d, "\mathcal L_{\epsilon,m}"] \\
+\mathcal{P}\!ic^{\mathrm{amp}}_{\pi} \arrow[r, hook]
+  & \mathcal{P}\!ic_{\pi}
+\end{tikzcd}

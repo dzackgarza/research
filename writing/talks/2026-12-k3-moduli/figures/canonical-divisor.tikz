@@ -1,0 +1,6 @@
+\begin{tikzcd}[row sep=large, column sep=huge]
+\mathcal X|_U \arrow[d]
+  & \mathcal P_{N,2d}|_U \arrow[d, "\mathrm{forget}"] \\
+U \arrow[r, equal]
+  & U \arrow[u, "s_R", bend right=35]
+\end{tikzcd}

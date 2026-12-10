@@ -1,0 +1,15 @@
+mod pandoc '~/.pandoc/justfile'
+
+[doc("Show available recipes")]
+[private]
+default:
+  @just --list
+
+[doc("Compile the writeup through the shared Pandoc article recipe")]
+[private]
+[script("bash")]
+compile:
+  PANDOC_WRITER=latex PANDOC_CROSSREF=no-crossref \
+    PANDOC_BIB_SOURCE="$HOME/.pandoc/bib/references.bib" \
+    just pandoc::compile-pandoc-project k3-moduli research_paper.tex main.md \
+      --lua-filter=../../.book/_extensions/local/stacks-tags/stacks-tags.lua

@@ -1,0 +1,6 @@
+\begin{tikzcd}[row sep=large, column sep=huge]
+X_p \arrow[r] \arrow[d, "f"'] \arrow[dr, phantom, "\lrcorner", very near start]
+  & \mathcal E \arrow[d, "\pi"] \\
+T \arrow[r, "p"']
+  & \mathcal M
+\end{tikzcd}

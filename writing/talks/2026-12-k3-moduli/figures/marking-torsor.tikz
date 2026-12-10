@@ -1,0 +1,7 @@
+\begin{tikzcd}[row sep=large, column sep=huge]
+\mathcal F_{K3}^{\mathrm{mk}} \arrow[r] \arrow[d]
+  \arrow[dr, phantom, "\lrcorner", very near start]
+  & * \arrow[d] \\
+\mathcal F_{K3}^{\mathrm{an}} \arrow[r, "{R^2\pi_*\ZZ}"']
+  & B O(\Lambda)
+\end{tikzcd}

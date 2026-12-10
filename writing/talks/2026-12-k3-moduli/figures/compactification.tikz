@@ -1,0 +1,7 @@
+\begin{tikzcd}[row sep=large, column sep=huge]
+F_{2d} \arrow[r, hook] \arrow[d, hook]
+  & \overline F_{2d}^{\,\Phi_R}
+    \arrow[d, "\nu"] \\
+\overline F_{2d}^{\,R} \arrow[r, equal]
+  & \overline F_{2d}^{\,R}
+\end{tikzcd}
