@@ -35,7 +35,7 @@ A citation of a whole work, as `[@Vin75]`, or of a chapter, a section or a page 
 
 Only uses arrows can make a definition or a proof circular. So the check for circular definitions and proofs reads the uses arrows only, and a remark and the theorem it discusses can cite each other.
 
-Choose a block to see what it rests on, what rests on it, or both, to a chosen depth. Click a node to move to it; the link under the graph opens the block in its chapter. The render builds the graph from the chapter sources. The same graph is in [GraphML](dependency-graph/dependency-graph.graphml), [DOT](dependency-graph/dependency-graph.dot) and [node-link JSON](dependency-graph/dependency-graph.json).
+Choose a block to see what it rests on, what rests on it, or both, to a chosen depth. Click a node to move to it; the link under the graph opens the block in its chapter. The render builds the graph from the chapter sources. The same graph is in [GraphML](dependency-graph/dependency-graph.graphml), [DOT](dependency-graph/dependency-graph.dot) [node-link JSON](dependency-graph/dependency-graph.json), and [Literature Links](dependency-graph/book.lit.jsonl). The [source findings](dependency-graph/source-findings.json) give the citing block and locator for references that could not be resolved to a passage.
 
 ```{=html}
 <div class="depgraph">

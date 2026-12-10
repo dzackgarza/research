@@ -224,6 +224,7 @@ class Contents:
     """What one statement or proof holds, not counting nested numbered blocks or proofs."""
 
     cited: list[tuple[str, str]] = dataclasses.field(default_factory=list)
+    leading_text: list[str] = dataclasses.field(default_factory=list)
     paragraphs: list[tuple[str, set[str], str]] = dataclasses.field(default_factory=list)
     marked_terms: list[set[str]] = dataclasses.field(default_factory=list)
 
@@ -241,6 +242,7 @@ def contents(elem: pf.Element, block_classes: set[str]) -> Contents:
         if isinstance(e, pf.Cite):
             if any(c.id.startswith(TERM_PREFIX) for c in e.citations):
                 words.append(" ¤ ")
+            found.leading_text.extend(["".join(words[-32:])] * len(e.citations))
             found.cited.extend((c.id, pf.stringify(pf.Span(*c.suffix)).strip(" ,"))
                                for c in e.citations)
             return
@@ -279,10 +281,10 @@ def _descendants(e: pf.Element) -> list[pf.Element]:
 def children(e: pf.Element) -> list[pf.Element]:
     out: list[pf.Element] = []
     content = getattr(e, "content", None)
-    if content is not None and not isinstance(e, pf.Cite):
-        out.extend(content)
     if isinstance(e, pf.Table):
         out.extend([e.head, *e.content, e.foot])
+    elif content is not None and not isinstance(e, pf.Cite):
+        out.extend(content)
     for attr in ("caption", "term"):
         sub = getattr(e, attr, None)
         if isinstance(sub, pf.Element):
@@ -307,7 +309,18 @@ def block_lists(e: pf.Element) -> list[list[pf.Element]]:
     return out
 
 
-def build(project: Path) -> tuple[nx.DiGraph, list[Finding]]:
+@dataclass(frozen=True)
+class WorkCitation:
+    chapter: str
+    source: str
+    work: str
+    locator: str
+    part: str
+    leading_text: str
+    targets: tuple[str, ...]
+
+
+def build(project: Path, *, literature: list[WorkCitation] | None = None) -> tuple[nx.DiGraph, list[Finding]]:
     config = yaml.safe_load((project / "_quarto.yml").read_text())
     block_classes = set(config["custom-numbered-blocks"]["classes"])
     unclassified = block_classes - LOGICAL - COMMENTARY
@@ -317,7 +330,7 @@ def build(project: Path) -> tuple[nx.DiGraph, list[Finding]]:
     prefixes = theorem_prefixes(project)
     graph = nx.DiGraph()
     findings: list[Finding] = []
-    citations: list[tuple[str, str, str, str, str]] = []
+    citations: list[tuple[str, str, str, str, str, str]] = []
     prose: dict[tuple[str, str], Contents] = {}
     definers: dict[str, set[str]] = {}
     registry = Registry()
@@ -351,8 +364,8 @@ def build(project: Path) -> tuple[nx.DiGraph, list[Finding]]:
                     )
                     position += 1
                     found = contents(block, block_classes)
-                    for cited, locator in found.cited:
-                        citations.append((chapter, ident, cited, locator, "statement"))
+                    for (cited, locator), lead in zip(found.cited, found.leading_text, strict=True):
+                        citations.append((chapter, ident, cited, locator, "statement", lead))
                     prose[ident, "statement"] = found
                     if graph.nodes[ident]["kind"] in DEFINING:
                         terms = defined_terms(block.attributes.get("defines", ""))
@@ -374,8 +387,8 @@ def build(project: Path) -> tuple[nx.DiGraph, list[Finding]]:
                     else:
                         graph.nodes[previous]["proved"] = True
                         found = contents(block, block_classes)
-                        for cited, locator in found.cited:
-                            citations.append((chapter, previous, cited, locator, "proof"))
+                        for (cited, locator), lead in zip(found.cited, found.leading_text, strict=True):
+                            citations.append((chapter, previous, cited, locator, "proof", lead))
                         prose[previous, "proof"] = found
                     previous = None
                 else:
@@ -400,7 +413,7 @@ def build(project: Path) -> tuple[nx.DiGraph, list[Finding]]:
         findings.append(Finding(Kind.INVALID_TERM_REFERENCE, error.chapter, (),
                                 f"@{error.key}: {error.reason}"))
 
-    for chapter, source, cited, locator, part in citations:
+    for chapter, source, cited, locator, part, lead in citations:
         if cited.startswith(TERM_PREFIX):
             try:
                 target = registry.resolve(cited).owner
@@ -408,7 +421,7 @@ def build(project: Path) -> tuple[nx.DiGraph, list[Finding]]:
                 continue
             add_edge(source, target, part)
             continue
-        if cited in graph:
+        if cited in graph and graph.nodes[cited]["kind"] != REFERENCE:
             add_edge(source, cited, part)
             continue
         if ":" in cited and cited.split(":", 1)[0] in prefixes:
@@ -417,6 +430,8 @@ def build(project: Path) -> tuple[nx.DiGraph, list[Finding]]:
         if cited.startswith(QUARTO_CROSSREF_PREFIXES):
             continue
         results = cited_results(cited, locator)
+        if literature is not None:
+            literature.append(WorkCitation(chapter, source, cited, locator, part, lead, tuple(results)))
         for result in results:
             if result not in graph:
                 graph.add_node(result, kind=REFERENCE, work=cited, chapter=chapter,
@@ -500,11 +515,20 @@ def main() -> None:
                         help="custom-numbered-blocks registry (._htmlbook_xref.json) "
                              "to take printed block numbers from")
     parser.add_argument("--check", action="store_true", help="exit 1 when there are findings")
+    parser.add_argument("--literature", action="store_true",
+                        help="export Literature Links and link citations in the rendered site")
     args = parser.parse_args()
-    graph, findings = build(args.project)
+    if args.literature and not args.registry:
+        parser.error("--literature requires the completed render's --registry")
+    citations = [] if args.literature else None
+    graph, findings = build(args.project, literature=citations)
     if args.registry is not None:
         add_numbers(graph, args.registry)
     write(graph, findings, args.out)
+    if args.literature:
+        from docs_literature_links import publish
+
+        publish(graph, citations, args.project, args.registry, args.out, cited_results, LOGICAL)
     for finding in findings:
         print(f"docs-deps: {finding}", file=sys.stderr)
     works = sum(1 for _, kind in graph.nodes(data="kind") if kind == REFERENCE)
