@@ -11,5 +11,5 @@ default:
 compile:
   PANDOC_WRITER=latex PANDOC_CROSSREF=no-crossref \
     PANDOC_BIB_SOURCE="$HOME/.pandoc/bib/references.bib" \
-    just pandoc::compile-pandoc-project k3-moduli research_paper.tex main.md \
+    just pandoc::compile-pandoc-project k3-moduli "$HOME/.pandoc/templates/research_paper.tex" main.md \
       --lua-filter=../../.book/_extensions/local/stacks-tags/stacks-tags.lua
