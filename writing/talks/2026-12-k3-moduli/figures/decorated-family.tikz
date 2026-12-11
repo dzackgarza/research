@@ -1,0 +1,24 @@
+\[
+\begin{aligned}
+F_{\mathcal C,S}:
+\operatorname{Sch}_{/\ZZ}^{\mathrm{op}}
+&\longrightarrow\operatorname{Grpd}_\infty,\\
+T&\longmapsto
+\left\{
+\left.
+\left(
+\begin{matrix}X\\\downarrow f\\T\end{matrix},
+\quad
+\begin{tikzcd}[ampersand replacement=\&, row sep=large, column sep=large]
+\underline S_T\arrow[r,hook]\arrow[d,"?"']
+\&\underline L_T\arrow[d,"?"]\\
+\operatorname{Pic}_{X/T}
+ \arrow[r,hook,"c_1"']
+\&R^nf_*\underline\ZZ_X
+\end{tikzcd}
+\right)
+\ \right|\
+X/T\in F_{\mathcal C}(T)
+\right\}^{\simeq}.
+\end{aligned}
+\]

@@ -1,6 +1,14 @@
+\begin{tikzcd}[column sep=huge]
+\overline{\mathcal M}_{\mathcal C}^{R_{\mathcal C}}
+  \arrow[r, shift left=1.5ex, "\mathrm{forget}"]
+  & \mathcal M_{\mathcal C}
+    \arrow[l, dashed, shift left=1.5ex, "\mathrm{section}"]
+\end{tikzcd}
+\par\medskip
 \begin{tikzcd}[row sep=large, column sep=huge]
-\mathcal X|_U \arrow[d]
-  & \mathcal P_{N,2d}|_U \arrow[d, "\mathrm{forget}"] \\
-U \arrow[r, equal]
-  & U \arrow[u, "s_R", bend right=35]
+\mathcal E_{\mathcal C} \arrow[d]
+  & \underline{\operatorname{CDiv}}_{\mathcal E_{\mathcal C}/\mathcal M_{\mathcal C}}
+    \arrow[d] \\
+\mathcal M_{\mathcal C} \arrow[r, equal]
+  & \mathcal M_{\mathcal C}
 \end{tikzcd}

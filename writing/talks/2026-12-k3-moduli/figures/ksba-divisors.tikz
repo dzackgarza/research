@@ -1,9 +1,18 @@
-\begin{tikzcd}[row sep=large, column sep=huge]
-\mathcal D^{\mathrm{KSBA}}_{\epsilon,m}
-  \arrow[r, hook] \arrow[d, "\mathcal L_{\epsilon,m}"']
-  \arrow[dr, phantom, "\lrcorner", very near start]
-  & \mathcal D^{\mathrm{slc}}_{\epsilon,m}
-    \arrow[d, "\mathcal L_{\epsilon,m}"] \\
-\mathcal{P}\!ic^{\mathrm{amp}}_{\pi} \arrow[r, hook]
-  & \mathcal{P}\!ic_{\pi}
+\begin{tikzcd}[row sep=huge, column sep=huge]
+\underbrace{\operatorname{KSBADiv}_{\mathcal E_{\mathcal C}/\mathcal M_{\mathcal C}}}_{\text{SLC substack required}}
+  \arrow[r] \arrow[d]
+  & \underline{\operatorname{CDiv}}^{+}_{\mathcal E_{\mathcal C}/\mathcal M_{\mathcal C}}
+    \arrow[d] \\
+\operatorname{Pic}^{\mathrm{amp}}_{\mathcal E_{\mathcal C}/\mathcal M_{\mathcal C}}
+  \arrow[r, hook]
+  & \operatorname{Pic}_{\mathcal E_{\mathcal C}/\mathcal M_{\mathcal C}}
 \end{tikzcd}
+\par\medskip
+\(
+\begin{aligned}
+R&\longmapsto
+\omega_{\mathcal E_{\mathcal C}/\mathcal M_{\mathcal C}}^{\otimes q}
+\otimes\mathcal O_{\mathcal E_{\mathcal C}}(pR),\\
+\varepsilon&=p/q\in\mathbb Q.
+\end{aligned}
+\)

@@ -1,7 +1,8 @@
 \begin{tikzcd}[row sep=large, column sep=huge]
-\mathcal F_{K3}^{\mathrm{mk}} \arrow[r] \arrow[d]
+BF_{K3}^{\mathrm m} \arrow[r]
+  \arrow[d, "{\underline{O(L)}_S\text{-torsor}}"']
   \arrow[dr, phantom, "\lrcorner", very near start]
   & * \arrow[d] \\
-\mathcal F_{K3}^{\mathrm{an}} \arrow[r, "{R^2\pi_*\ZZ}"']
-  & B O(\Lambda)
+BF_{K3} \arrow[r]
+  & B\underline{O(L)}_S
 \end{tikzcd}

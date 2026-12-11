@@ -1,0 +1,10 @@
+\[
+[X/G](T)=
+\left\{
+\begin{tikzcd}[ampersand replacement=\&, row sep=large, column sep=large]
+\&P\arrow[dl,"G\text{-torsor}"']
+   \arrow[dr,"G\text{-equivariant}"]\&\\
+T\&\&X
+\end{tikzcd}
+\right\}^{\simeq}.
+\]
