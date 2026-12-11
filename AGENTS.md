@@ -776,7 +776,7 @@ On 2026-12-02 an agent split seven pages of the book into chapter pages. It then
 
 Use MathJax as the sole renderer for all mathematics. This includes inline and display math in prose, headings, captions, diagrams, labels, and interactive controls.
 
-Before drafting, load the [`writing` router](https://github.com/dzackgarza/ai/blob/main/opencode/skills/writing/SKILL.md) and the specialists required by the shared writing workflow's `read-skills` stage. Apply its `WRITE001`, `WRITE002` and `WRITE003` policies. For existing-source work, load [`source-fidelity`](https://github.com/dzackgarza/ai/blob/main/opencode/skills/writing/source-fidelity/source-fidelity.md) and its worked cases.
+Before drafting, load the [`writing` router](https://github.com/dzackgarza/ai/blob/main/opencode/skills/writing/SKILL.md) and the specialists required by the selected prose workflow's `read-skills` stage. Apply its `WRITE001`, `WRITE002` and `WRITE003` policies. For existing-source work, load [`source-fidelity`](https://github.com/dzackgarza/ai/blob/main/opencode/skills/writing/source-fidelity/source-fidelity.md) and its worked cases.
 
 For an interactive mathematical article, use the mathematical writing policy and the writing house conventions before drafting the proof, figure captions, or worked example. This applies under `examples/` just as it does under `writing/`. When adapting a published calculation, cite the specific result, state what it establishes, and identify any further argument needed for the conclusion. Give a figure caption a mathematical job: name the class or map the reader should inspect and say what they can read from it.
 
@@ -810,7 +810,7 @@ An unverified definition or citation is worse than a TODO placeholder, so leave 
 
 # Docs workflow (always-on)
 
-Documentation work — the docs book under `writing/` — uses the [shared writing workflow](https://github.com/dzackgarza/ai/blob/main/spec-kit/workflows/README.md#writing-workflow). Start it in this checkout with `speckit-flow start --workflow writing WORK_UNIT`. Develop the text directly with the user and/or through autonomous research; the native workflow owns commits and pushes at its declared checkpoints. Preserve explicit owner holds. The writing-only limits above govern builds, tests and renders.
+Documentation work — the docs book under `writing/` — selects its prose workflow by the assigned operation under the [shared writing workflow selection](https://github.com/dzackgarza/ai/blob/main/spec-kit/workflows/README.md#writing-workflow). Start the selected workflow in this checkout with `speckit-flow start --workflow WORKFLOW WORK_UNIT`. Develop the text directly with the user and/or through autonomous research; the selected native workflow owns commits and pushes at its declared checkpoints. Preserve explicit owner holds. The writing-only limits above govern builds, tests and renders.
 Do not open an issue or PR to plan, track, or hand off docs work, and do not treat the PR completion gate as applying to it; the issue-tree and milestone policy below governs implementation and research work, not the book.
 
 When the owner asks for a build, a preview or a deploy of the docs book, or for work on browser annotations, first read [docs hosting and annotation](docs/agents/docs-hosting-and-annotation.md). It covers the local site, the live preview, GitHub Pages, the two bibliographies, and the `annotate` feedback cycle.
@@ -948,7 +948,7 @@ The local Git hooks use the shared ai-review-ci development tier. A commit
 checks staged Python, JSON and TOML syntax; a push checks outgoing committed
 source, not the working tree. Neither gate installs tools, runs a test suite,
 checks typing or style, performs a full-tree scan, or deploys the documentation.
-Prose-only changes use the writing workflow's Git checkpoints and the ordinary hooks.
+Prose-only changes use the selected prose workflow's Git checkpoints and the ordinary hooks.
 
 The full Sage suite and independent debt checks belong to CI. The
 tensor-boundary scanner remains intact, but the project CI and scheduled
