@@ -813,7 +813,7 @@ An unverified definition or citation is worse than a TODO placeholder, so leave 
 Documentation work — the docs book under `writing/` — uses the [shared writing workflow](https://github.com/dzackgarza/ai/blob/main/spec-kit/workflows/README.md#writing-workflow). Start it in this checkout with `speckit-flow start --workflow writing WORK_UNIT`. Develop the text directly with the user and/or through autonomous research; the native workflow owns commits and pushes at its declared checkpoints. Preserve explicit owner holds. The writing-only limits above govern builds, tests and renders.
 Do not open an issue or PR to plan, track, or hand off docs work, and do not treat the PR completion gate as applying to it; the issue-tree and milestone policy below governs implementation and research work, not the book.
 
-When the owner asks for a build, a preview or a deploy of the docs book, or for work on browser annotations, first read [docs hosting and annotation](docs/agents/docs-hosting-and-annotation.md). It covers the local site, the live preview, GitHub Pages, the two bibliographies, and the `annotate` feedback cycle.
+When the owner asks for a build, a preview or a deploy of the docs book, or gives feedback on a rendered page, first read [docs hosting and annotation](docs/agents/docs-hosting-and-annotation.md). It covers the local site, the live preview, GitHub Pages, the two bibliographies, and how to act on docs feedback.
 
 # Work-selection discipline (always-on)
 
