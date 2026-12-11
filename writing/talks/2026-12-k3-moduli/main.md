@@ -288,6 +288,7 @@ J\in\operatorname{End}(H^0(T_M))
 \begin{array}{l}
 J^2=-\operatorname{id},\\
 N_J=0,\\
+\exists\,(K3,J_{K3})\text{ a complex K3 surface}:\\
 (M,J)\simeq(K3,J_{K3})
 \quad\text{as complex manifolds}
 \end{array}
@@ -330,11 +331,17 @@ H^1(C;\ZZ)_{\CC}
 D_T&:=
 \{[v]\in\PP(T_{\CC}):i\beta_T(v,\bar v)>0\},\\
 T&\simeq
-\left(\ZZ^2,\begin{pmatrix}0&-1\\1&0\end{pmatrix}\right),
-\qquad D_T\simeq\mathfrak H^1.
+\left(\ZZ^2,\begin{pmatrix}0&-1\\1&0\end{pmatrix}\right).
 \end{aligned}
 \]
-The cubic quotient and $\mathcal M_{1,1}$ have the same coarse parameter space; the quotient stacks are different.
+
+\begin{tikzcd}[ampersand replacement=\&, column sep=large, row sep=large]
+D_T\arrow[r,"\sim"]\arrow[d]
+\&\mathfrak H^1\\
+B\operatorname{Hodge}(T,1,(1,1))\&
+\end{tikzcd}
+
+The cubic quotient and $\mathcal M_{1,1}$ have the same coarse parameter space; the quotient stacks are different [@Ber16, Propositions 6.1 and 6.4].
 
 In the rank-two example,
 \[
@@ -491,7 +498,35 @@ d\omega=0,\\
 \right\}
 \subseteq H^{1,1}(X;\RR).
 \]
-The conditions are imposed on a representative $\omega$ of the class. The algebraic loci are
+The conditions are imposed on a representative $\omega$ of the class. Writing $\mathcal K_X=\mathcal K_J$ for $X=(M,J)$, the algebraic moduli locus on complex points is [@Huy16, Chapter 8, Remark 1.3(i) and §5.1]
+\[
+\begin{aligned}
+\mathcal M_{K3}^{\mathrm{alg}}
+&:=
+\left\{
+X\in\mathcal M_{K3}^{\mathrm{an}}
+\ \middle|\
+X\text{ is algebraic}
+\right\}\\
+&=
+\left\{
+X\in\mathcal M_{K3}^{\mathrm{an}}
+\ \middle|\
+H^2(X;\ZZ)\cap\mathcal K_X\ne\varnothing
+\right\}\\
+&=
+\left\{
+\left.
+X\in\mathcal M_{K3}^{\mathrm{an}}
+\ \right|\
+\begin{array}{l}
+\exists h\in H^{1,1}(X)\cap H^2(X;\ZZ),\\
+\beta(h,h)>0
+\end{array}
+\right\}.
+\end{aligned}
+\]
+The corresponding complex-structure loci are
 \[
 \begin{aligned}
 \mathcal J^{\mathrm{alg}}(M)
@@ -510,7 +545,7 @@ J\in\mathcal J(M)
 \right\}.
 \end{aligned}
 \]
-For K3 surfaces, projectivity is also equivalent to the presence of a positive integral $(1,1)$-class [@Huy16, Chapter 8, Remark 1.3(i) and §5.1]. Hence
+The algebraic period locus and its quotient are
 \[
 \begin{aligned}
 D_L^{\mathrm{alg}}
@@ -529,8 +564,9 @@ D_L^{\mathrm{alg}}
 \bigcup_{\substack{h\in L\\\beta(h,h)>0}}
 \bigl(D_L\cap\PP(h^\perp_{\CC})\bigr),\\
 D_L^{\mathrm{nonalg}}&:=D_L\setminus D_L^{\mathrm{alg}},
-\qquad
-F_L:=O(L)\backslash D_L.
+\\
+F_L&:=O(L)\backslash D_L,\\
+F_L^{\mathrm{alg}}&:=O(L)\backslash D_L^{\mathrm{alg}}.
 \end{aligned}
 \]
 The analytic and algebraic period squares are
@@ -601,7 +637,8 @@ T&\longmapsto
 \ \right|\
 \begin{array}{l}
 \widetilde T/T\in F_{K3}^{\mathrm{hol}}(T),\\
-\widetilde T_t\text{ nonalgebraic for every }t\in T
+\mathcal K_{\widetilde T_t}\cap H^2(\widetilde T_t;\ZZ)=\varnothing
+\quad(t\in T)
 \end{array}
 \right\}^{\simeq}.
 \end{aligned}
@@ -660,6 +697,26 @@ c_1(\lambda_{\bar t})^2=2d
 \right\}^{\simeq}.
 \end{aligned}
 \]
+The proposed fixed-degree comparison is
+\[
+F_{K3,2d}^{\mathrm{alg}}
+\overset{\text{marking?}}{\dashrightarrow}
+D_{L_{2d}}.
+\]
+After analytification, a primitive marking of a family $f:X\to T$ is an isometry
+\[
+m:\operatorname{Prim}_{c_1(\lambda)}R^2f_*\underline\ZZ_X
+\xrightarrow{\sim}\underline{L_{2d}}_T.
+\]
+It gives the period assignment [@Huy16, Chapter 6, Proposition 2.3]
+\[
+\begin{aligned}
+T&\longrightarrow D_{L_{2d}},\\
+t&\longmapsto[m_{t,\CC}(H^{2,0}(X_t))].
+\end{aligned}
+\]
+Changing $m$ acts on the period by $O(L_{2d})$; the unmarked period therefore lies in $O(L_{2d})\backslash D_{L_{2d}}$.
+
 The forgetful map and its assignment are
 
 \begin{tikzcd}[ampersand replacement=\&, column sep=huge, row sep=large]
@@ -728,11 +785,14 @@ F_{\mathcal C,S}\arrow[d]
 F_{\mathcal C}\&X/T.
 \end{tikzcd}
 
-The full-lattice identity specialization is
+::: {.question #q:identity-decoration}
+How should the displayed square be interpreted so that the full-lattice identity specialization satisfies
 \[
 \left.F_{\mathcal C,L_X}\right|_{\operatorname{id}_{L_X}}
-=F_{\mathcal C}.
+=F_{\mathcal C}?
 \]
+For a complex K3 surface, taking the right-hand comparison to be the identity would force $c_1:\operatorname{Pic}(X)\to H^2(X;\ZZ)$ to be surjective. But its image lies in $H^{1,1}(X)\cap H^2(X;\ZZ)$, of rank at most $20$, whereas $H^2(X;\ZZ)$ has rank $22$ [@Huy16, Chapter 1, §§3.2–3.3, (3.1)–(3.3)]. That identity comparison is therefore incompatible with the Picard lift.
+:::
 
 ::: {.question #q:lattice-specializations}
 Understand this construction for
