@@ -17,6 +17,13 @@ CONTRIBUTING.md `DEV-39`: "Isometry, isomorphism, same genus and same class are 
 | `tests/constructions/test_torsion_bilinear_form_modules_construct.sage:27` | `assert form.is_isomorphic(form)` | isomorphism of object with itself |
 | `tests/constructions/test_torsion_bilinear_form_modules_construct.sage:28` | `assert form.is_anti_isometric(form)` | anti-isometry of object with itself |
 | `tests/constructions/test_toric_isomorphism_construct.sage:9` | `assert plane.is_isomorphic_to(plane)` | isomorphism of object with itself; file docstring: "A toric variety is isomorphic to itself" |
+| `tests/constructions/test_discriminant_bilinear_modules_construct.sage:56` | `assert form.is_isometric_to(form)` | isometry of object with itself |
+| `tests/constructions/test_discriminant_bilinear_modules_construct.sage:57` | `assert form.is_isomorphic(form)` | isomorphism of object with itself |
+| `tests/constructions/test_discriminant_quadratic_modules_construct.sage:60` | `assert form.is_isometric_to(form)` | isometry of object with itself |
+| `tests/constructions/test_discriminant_quadratic_modules_construct.sage:61` | `assert form.is_isomorphic(form)` | isomorphism of object with itself |
+| `tests/constructions/test_forms_construct.sage:207` | `assert form.is_isometric_to(form)` | isometry of object with itself |
+
+Not listed (valid, non-equal objects): `test_torsion_bilinear_form_modules_construct.sage:90,96` and `test_torsion_quadratic_form_modules_construct.sage:92,98` compare a regenerated/twisted form against the original.
 
 ## Policy search
 
