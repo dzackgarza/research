@@ -222,7 +222,7 @@ Let $b=(Z;p_1,\dots,p_{10})\in V$ and, for each label $i$, let $C_i\subset\PP^2$
 
 ::: {.proof}
 
-(1) Blow up only the nine nodes other than $p_i$, writing
+(1) The index-two Halphen pencil and the disjoint-divisor argument are due to Cantat--Dolgachev [@CD12, Prop. 3.1 and proof, pp. 875–876]; see @lem:coble_halphen_blowdown. We apply their construction in the labelled plane model. Blow up only the nine nodes other than $p_i$, writing
 $$
 Y_i=\Bl_{\{p_j:j\neq i\}}\PP^2,\qquad f_i=3H-\sum_{j\neq i}E_j=-K_{Y_i},\qquad f_i^2=0 .
 $$
