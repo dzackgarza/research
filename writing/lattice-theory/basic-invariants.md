@@ -121,8 +121,10 @@ For a root lattice $L$ it is the connection index of the root system $R(L)$ (@de
 
 Let $W$ be an irreducible essential finite reflection group (@def:reflection-group) (@def:coxeter-group) with simple reflections $s_1,\ldots,s_n$.
 A *Coxeter element* is a product $s_1\cdots s_n$ in some order; all Coxeter elements are conjugate, and their common order is the *Coxeter number* $h$.
-If $\zeta$ is a primitive $h$-th root of unity, the eigenvalues of a Coxeter element are $\zeta^{m_1},\ldots,\zeta^{m_n}$ with $0\le m_1\le\cdots\le m_n<h$.
-The integers $m_i$ are the *exponents* of $W$ [@Hum90, §3.16; @Bou08, Ch. V, §6, no. 2, Def. 2].
+Set $\zeta_h=\exp(2\pi i/h)$. The eigenvalues of a Coxeter element are $\zeta_h^{m_1},\ldots,\zeta_h^{m_n}$ with $1\le m_1\le\cdots\le m_n<h$.
+The integers $m_i$ are the *exponents* of $W$ [@Hum90, §3.16, p. 75, as corrected in the second-printing errata; @Bou08, Ch. V, §6, no. 2, Def. 2].
+For another primitive root $\eta=\zeta_h^a$ with $\gcd(a,h)=1$, the eigenvalue labels $r_i\in\{1,\ldots,h-1\}$ satisfying $\eta^{r_i}=\zeta_h^{m_i}$ obey $ar_i\equiv m_i\pmod h$; they need not be the exponents.
+For $I_2(5)$, the product of the two simple reflections in lines meeting at angle $\pi/5$ is a rotation through $\pm 2\pi/5$, with eigenvalues $\zeta_5,\zeta_5^{-1}$. Its exponents are $(1,4)$, whereas the increasing labels relative to $\zeta_5^2$ are $(2,3)$.
 :::
 
 ::: {.definition #def:even-odd-part-reflection-group title="Even and odd parts of a reflection group" defines="even part of a reflection group; odd part of a reflection group; even part; odd part"}
