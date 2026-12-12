@@ -13,6 +13,8 @@ Preserve the original acceptance, exact assigned tasks, approved planning author
 > task IDs, order, prerequisites, acceptance criteria and evidence. Verify the transfer
 > on the issue before retiring the old tracker. An open obligation stays open.
 
+The [constitution](.specify/memory/constitution.md) names where this repository's principles are stated; the development feedback loop is specified in [specs/000-feedback-loop/spec.md](specs/000-feedback-loop/spec.md).
+
 Git use: git for this repo is primarily an alternative to dropbox. It is not used for typically software engineering (blaming, focused commits, PRs, etc), it is just used to save whatever the current state is (however messy) and understand what the research work looked like at any point in time. It is not a problem if unrelated work is swept into a commit, if a commit is broad and not "targeted". If auto-formatting is applied, that is intended and should never be excluded from a commit or reverted. Nothing should ever be left in local-only unstaged work -- this can result in lost work or research. Just because it is unrelated to this session does not mean it is not your concern, your job is to ensure all work is committed at all times so that no critical research progress is ever lost.
 
 # Ground everything in INTENT.md (read before anything else)
@@ -950,11 +952,11 @@ source, not the working tree. Neither gate installs tools, runs a test suite,
 checks typing or style, performs a full-tree scan, or deploys the documentation.
 Prose-only changes use the selected prose workflow's Git checkpoints and the ordinary hooks.
 
-The full Sage suite and independent debt checks belong to CI. The
-tensor-boundary scanner remains intact, but the project CI and scheduled
-ambient recipes run it as an independent check inside the central diagnostic
-collector, retaining its result, source locations, log, and debt burndown.
-Developers can invoke just tensor-boundary staged for targeted source review.
+The full Sage suite and independent debt checks belong to CI. This
+repository's `test-ci` and `ambient` recipes delegate to the central Sage
+profile; it has no `tensor-boundary` recipe. The tensor-boundary scanner is
+sage-extensions' `tensor-boundary` recipe, which its own CI and ambient
+recipes run as an independent check inside the central diagnostic collector.
 A finding is not a command to interrupt unrelated feature implementation.
 
 The Sage CI profile preparses .sage sources into a temporary directory and
