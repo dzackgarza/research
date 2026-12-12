@@ -139,15 +139,46 @@ Then $C_{+}(\mca)$ is a model category (@def:model-category) in which
 - the cofibrations are the injective maps (@def:injective-map) $i$ for which $\coker i$ has a projective object of $\mca$ in each degree (@def:graded-object)
 
 [@Qui67, Ch. I §1, Ex. B].
-The cofibrant replacement of an object of $\mca$ concentrated in degree $0$ is a projective resolution (@def:resolution) of that object.
+For $M\in\mca$, write $M[0]$ for the complex with $M$ in degree $0$ and zero elsewhere.
+Every projective resolution (@def:resolution) of $M$ is a cofibrant replacement of $M[0]$.
+Conversely, if $\epsilon:P\to M[0]$ is a cofibrant replacement, the good truncation (@def:good-truncation) $\tau_{\ge0}P$ with the restricted augmentation is a projective resolution of $M$, and its inclusion into $P$ is a quasi-isomorphism and a chain homotopy equivalence (@def:chain-homotopy-equivalence).
+The construction and inclusion are natural in the replacement.
 :::
 
 ::: {.proof}
 
 The model structure is [@Qui67, Ch. I §1, Ex. B]; the axioms are checked there for the three classes named.
 
-A cofibrant object is one for which $\varnothing\to C$ is a cofibration, that is, injective (@def:injective-map) with a projective cokernel (@def:kernel-cokernel) in each degree; a complex concentrated in degree $0$ in $\mca$ is not cofibrant in general, because its cokernel is the object itself and need not be projective.
-A cofibrant replacement $P\to A$ is a degreewise map from such a $P$ to $A$ in degree $0$ and to $0$ elsewhere, a weak equivalence by hypothesis; being a degreewise epimorphism with projective terms it is a projective resolution of $A$, and exactness of the augmented complex is the vanishing of homology above degree $0$ required by the weak equivalence.
+The map $0\to C$ is a cofibration precisely when every term of $C$ is projective; in particular, $M[0]$ need not be cofibrant.
+A projective resolution of $M$ is degreewise projective and its augmentation to $M[0]$ is a degreewise epimorphism and quasi-isomorphism, by exactness of the augmented complex.
+It is therefore a cofibrant replacement.
+
+The converse requires truncation because a cofibrant replacement can have nonzero negative terms.
+For example, over $\ZZ$, let $D$ have $D_{-1}=D_{-2}=\ZZ$ and $d_{-1}=\id$, with all other terms zero.
+The complex $D$ is contractible, so $D\to0$ is a cofibrant replacement but not a projective resolution in the sense of @def:resolution.
+For any projective resolution $Q$ of a $\ZZ$-module $M$, the augmentation $Q\oplus D\to M[0]$ (zero on $D$) gives the same obstruction.
+
+Let $\epsilon:P\to M[0]$ be a cofibrant replacement and write $Z_i(P)=\ker(d_i:P_i\to P_{i-1})$.
+Choose $a<0$ such that $P_i=0$ for $i<a$.
+Then $Z_a(P)=P_a$ is projective, and for $a\le i<0$ the vanishing of $H_i(P)$ gives short exact sequences
+$$0\to Z_{i+1}(P)\to P_{i+1}\to Z_i(P)\to0.$$
+Inductively each sequence splits because $Z_i(P)$ is projective; its kernel $Z_{i+1}(P)$ is a direct summand of the projective object $P_{i+1}$ and hence projective.
+In particular $Z_0(P)$ is projective.
+
+The good truncation $T=\tau_{\ge0}P$ has terms $T_i=P_i$ for $i>0$, $T_0=Z_0(P)$, and $T_i=0$ for $i<0$.
+The differential $d_1$ factors through $Z_0(P)$ because $d_0d_1=0$.
+The restricted augmentation $\epsilon_0|_{Z_0(P)}$ induces the isomorphism $Z_0(P)/\im d_1=H_0(P)\xrightarrow{\sim}M$, so it is an epimorphism with kernel $\im d_1$.
+Exactness in positive degrees follows from $H_i(P)=0$ for $i>0$.
+Thus $T$ is a projective resolution, and a cofibrant replacement already supported in nonnegative degrees is itself such a resolution.
+
+The inclusion $j:T\to P$ is a quasi-isomorphism, since good truncation preserves homology in nonnegative degrees and both complexes have zero homology in negative degrees.
+Its mapping cone (@def:mapping-cone) $E$ is a bounded-below acyclic complex of projective objects.
+The sequences $0\to Z_i(E)\to E_i\to Z_{i-1}(E)\to0$ split inductively, starting with zero cycles below the lower bound.
+In the resulting decompositions $E_i\cong Z_i(E)\oplus Z_{i-1}(E)$, the differential is $(z,w)\mapsto(w,0)$ and the degree-$1$ maps $(z,w)\mapsto(0,z)$ form a contracting homotopy.
+The mapping-cone argument of @prop:projective-quasi-isomorphism-homotopy uses only biproducts and morphism identities, so applies in $\mca$: the negative upper-right block of this contracting homotopy is a chain homotopy inverse to $j$, with the diagonal identities giving the two required homotopies.
+
+A chain map of replacements over a morphism $M\to N$ restricts in degree $0$ to a map of cycles, commuting with the factored differential and restricted augmentation.
+These restrictions preserve identities and composition and commute with the inclusions into the original complexes, establishing naturality.
 :::
 
 In a pointed model category the loop and suspension functors and the fibration and cofibration sequences are constructed on the homotopy category [@Qui67, Ch. I §§2–3].
