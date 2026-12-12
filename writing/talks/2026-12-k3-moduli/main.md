@@ -194,11 +194,15 @@ X_p\simeq T\times_{BF_{\mathcal C}}EF_{\mathcal C}.
 
 ## Decompositions and flags
 
-The Hodge construction varies the lattice, weight, and Hodge numbers:
+Let $\mathcal L_{\mathrm{Hdg}}$ be the groupoid of triples $(L,w,\vec a)$, where $w\ge0$, $L=(L,\beta)$ is an integral lattice with nondegenerate $(-1)^w$-symmetric form, and $\vec a=(a_0,\ldots,a_w)$ consists of nonnegative integers satisfying
+\[
+a_p=a_{w-p},\qquad \sum_{p=0}^w a_p=\operatorname{rank}L.
+\]
+Arrows are lattice isometries preserving $w$ and $\vec a$. Put $s_w=(-1)^{w(w-1)/2}$. The Hodge construction is
 \[
 \begin{aligned}
 \operatorname{Hodge}:
-\operatorname{Lat}_{\ZZ}\times\NN\times\NN^\infty
+\mathcal L_{\mathrm{Hdg}}
 &\longrightarrow\operatorname{Grpd}_\infty,\\
 (L,w,\vec a)&\longmapsto
 \left\{
@@ -210,13 +214,37 @@ L_{\CC}=\bigoplus_{p=0}^{w}L_{\CC}^{p,w-p}
 (2)&\overline{L_{\CC}^{p,w-p}}=L_{\CC}^{w-p,p},\\
 (3)&\beta(L_{\CC}^{p,w-p},L_{\CC}^{q,w-q})=0
       \quad(p+q\ne w),\\
-(4)&(-1)^{\epsilon(p,w)}\beta(v,\bar v)>0
-      \quad(0\ne v\in L_{\CC}^{p,w-p})\quad ?
+(4)&s_w i^{2p-w}\beta(v,\bar v)>0
+      \quad(0\ne v\in L_{\CC}^{p,w-p})
 \end{array}
 \right\}.
 \end{aligned}
 \]
-In weight two, condition (4) requires positive signs on $H^{2,0}$ and $H^{0,2}$ and a negative sign on $H^{1,1}$.
+The isometry $g:L\to L'$ acts by sending every summand to its image under $g_{\CC}$; this preserves the four conditions, including (4) since $g$ is real and preserves $\beta$.
+
+## Positivity for the cup-product form
+
+Extend $\beta$ complex bilinearly. The expression in (4) is real since
+\[
+\overline{\beta(v,\bar v)}=\beta(\bar v,v)=(-1)^w\beta(v,\bar v),
+\qquad
+\overline{i^{2p-w}}=(-1)^w i^{2p-w}.
+\]
+In particular,
+\[
+s_w i^{2p-w}=
+\begin{cases}
+(-1)^p,&w\text{ even},\\
+(-1)^{p+1}i,&w\text{ odd}.
+\end{cases}
+\]
+For a compact Kähler $n$-fold with Kähler form $\omega$ and $w\le n$, take the unsigned Lefschetz pairing $\beta(\alpha,\gamma)=\int_X\alpha\wedge\gamma\wedge\omega^{n-w}$. The Hodge–Riemann bilinear relations give, for a nonzero primitive harmonic form $\alpha$ of type $(p,w-p)$,
+\[
+s_w i^{2p-w}\beta(\alpha,\bar\alpha)=(n-w)!\|\alpha\|^2>0
+\]
+([Schnell, Complex Manifolds, Class 18](https://www.math.stonybrook.edu/~cschnell/mat545/class18.pdf#page=6), Theorem 18.15). Thus the original middle-degree cup-product pairing needs no change. In weight two, the signs on $H^{2,0},H^{1,1},H^{0,2}$ are respectively $+,-,+$.
+
+## The equivalent flag presentation
 
 The increasing flag is
 \[
@@ -235,24 +263,42 @@ L_{\CC}&=F_p\oplus\overline{F_{w-p-1}},\\
 F_p^\perp&=F_{w-p-1}.
 \end{aligned}
 \]
-For the flag presentation, the positivity condition is written
+Here $F_{-1}=0$, and the conditions hold for $0\le p\le w$. Positivity for the flag is
 \[
-i^{2p-w}\beta(v,\bar v)>0
-\qquad(0\ne v\in L_{\CC}^{p,w-p})\quad ?
+s_w i^{2p-w}\beta(v,\bar v)>0
+\qquad(0\ne v\in F_p\cap\overline{F_{w-p}}).
 \]
 
-For a reference flag $F_\bullet^\circ$ of type $\vec a$, put
+## Equivalence of decompositions and flags
+
+From a decomposition, set $F_p=\bigoplus_{j\le p}L_{\CC}^{j,w-j}$. Conjugation gives the complementary flag condition. Orthogonality of the summands gives $F_{w-p-1}\subseteq F_p^\perp$; nondegeneracy and $a_j=a_{w-j}$ give equality by dimension.
+
+Conversely, define
+\[
+H^{p,w-p}:=F_p\cap\overline{F_{w-p}}.
+\]
+The complementary flag condition in degree $p-1$ (or $F_{-1}=0$ when $p=0$) gives
+\[
+F_p=F_{p-1}\oplus H^{p,w-p}.
+\]
+Iteration gives the decomposition and its dimensions. Conjugation interchanges $H^{p,w-p}$ and $H^{w-p,p}$. If $p+q<w$, then $H^{q,w-q}\subseteq F_{w-p-1}=F_p^\perp$; if $p+q>w$, apply this argument to the conjugate summands. The flag inequality is exactly (4) on the recovered summands.
+
+The two operations are inverse: for a given decomposition the intersection recovers precisely the $p$-th summand, and for a given flag the direct sums recover $F_p$. Both commute with the complexification of any arrow in $\mathcal L_{\mathrm{Hdg}}$, which commutes with conjugation, sums, and intersections. They are continuous on these subspace loci of fixed dimensions (sum and intersection of constant rank), giving the same parameter space in $\operatorname{Grpd}_\infty$.
+
+## Period domains and arithmetic quotients
+
+For a reference flag $F_\bullet^\circ$ satisfying these conditions, put
 \[
 \begin{aligned}
 G(\CC)&=O(L_{\CC})^\circ,&
 P&=\operatorname{Stab}_{G(\CC)}(F_\bullet^\circ),\\
-D_L:=G(\RR)\cdot F_\bullet^\circ
+D(F_\bullet^\circ):=G(\RR)\cdot F_\bullet^\circ
 &\subseteq G(\CC)/P
 \subseteq\operatorname{Flag}_{\vec a}(L_{\CC}).
 \end{aligned}
 \]
-For fixed $(L,w,\vec a)$, the period-domain presentation is also denoted
-$\operatorname{Hodge}(L,w,\vec a)$, with arithmetic quotient
+Here $O$ denotes the isometry group of $\beta$ also in odd weight, and $G(\RR)$ is the real subgroup of $G(\CC)$.
+The orbit lies in the full space $\operatorname{Hodge}(L,w,\vec a)$, whose arithmetic quotient is
 \[
 B\operatorname{Hodge}(L,w,\vec a)
 :=
@@ -334,6 +380,13 @@ T&\simeq
 \left(\ZZ^2,\begin{pmatrix}0&-1\\1&0\end{pmatrix}\right).
 \end{aligned}
 \]
+For $w=p=1$, the coefficient in (4) is $i$. Taking $v=(\tau,1)$ gives
+\[
+\beta_T(v,\bar v)=\bar\tau-\tau,\qquad
+i\beta_T(v,\bar v)=2\operatorname{Im}\tau>0
+\quad\Longleftrightarrow\quad\tau\in\mathfrak H^1.
+\]
+The line with second coordinate zero has zero pairing with its conjugate and is excluded. Each positive line determines the conjugate $(0,1)$-line and hence the decomposition.
 
 \begin{tikzcd}[ampersand replacement=\&, column sep=large, row sep=large]
 D_T\arrow[r,"\sim"]\arrow[d]
@@ -404,8 +457,8 @@ Consequently,
 \quad\Longrightarrow\quad
 (2,20)\ne(3,19).
 \]
-This is an obstruction to polarization by the full intersection form. For weight $2n$, define
-$\operatorname{Hodge}'$ by omitting condition (4) on the middle summand $H^{n,n}$, while retaining it on the other summands. A Kähler class has positive square and lies in $H^{1,1}$ [@Huy16, Chapter 8, §5.1 and Definition 5.1].
+The full intersection form is not a polarization: a Kähler class $h\in H^{1,1}(X;\RR)$ has $\beta(h,h)>0$, whereas (4) requires $\beta(h,h)<0$ [@Huy16, Chapter 8, §5.1 and Definition 5.1].
+For weight $2n$, define $\operatorname{Hodge}'$ by omitting condition (4) on the middle summand $H^{n,n}$ only, keeping the original lattice and all other conditions.
 
 ## The period maps
 
@@ -445,7 +498,13 @@ D_L&:=
 \right\}.
 \end{aligned}
 \]
-For $L=L_{K3}$, this has complex dimension $20$. It is the full K3 period domain, rather than a polarized Hodge classifying space or a Hermitian symmetric domain [@Huy16, Chapter 6, Proposition 1.2 and the following paragraph; @AE23b, proof of Proposition 4.13].
+For $L=L_{K3}$, the line $H^{2,0}=\CC\sigma$ determines the weakened Hodge decomposition:
+\[
+H^{0,2}=\CC\bar\sigma,\qquad
+H^{1,1}=(\CC\sigma\oplus\CC\bar\sigma)^\perp.
+\]
+Indeed, writing $\sigma=x+iy$ with $x,y$ real, $\beta(\sigma,\sigma)=0$ and $\beta(\sigma,\bar\sigma)>0$ give $\beta(x,x)=\beta(y,y)>0$ and $\beta(x,y)=0$. Their real plane has signature $(2,0)$, and its orthogonal complement has signature $(1,19)$. Conversely (2), (3) and the retained positivity in $\operatorname{Hodge}'$ imply the two equations for $[\sigma]$. Thus $D_{L_{K3}}$ parametrizes precisely $\operatorname{Hodge}'(L_{K3},2,(1,20,1))$.
+It has complex dimension $20$. It is the full K3 period domain, rather than a polarized Hodge classifying space or a Hermitian symmetric domain [@Huy16, Chapter 6, Proposition 1.2 and the following paragraph; @AE23b, proof of Proposition 4.13].
 
 For a connected component $\operatorname{Teich}^{\circ}(K3)$, the period diagram is [@Loo20, Theorem 3.1; @Huy16, Chapter 7, Theorems 5.3 and 5.7]
 
@@ -672,6 +731,11 @@ _{\text{Hodge numbers }(1,19,1)}.
 \end{aligned}
 \]
 The splitting here is rational [@Huy16, Chapter 3, Example 1.7(ii); Chapter 6, §1; Chapter 14, Example 1.11].
+The primitive pairing is the restriction of the original cup-product form. The Hodge–Riemann relations give (4) on each primitive summand, in particular negative definiteness on the primitive $(1,1)$-part. Conversely, for $[\sigma]\in D_{L_{2d}}$ the positive real plane spanned by $\operatorname{Re}\sigma,\operatorname{Im}\sigma$ has negative definite orthogonal complement by signature $(2,19)$. The same reconstruction from the period line now satisfies all four conditions:
+\[
+D_{L_{2d}}\longleftrightarrow\operatorname{Hodge}(L_{2d},2,(1,19,1)).
+\]
+The full lattice uses $\operatorname{Hodge}'$; the primitive lattice uses $\operatorname{Hodge}$.
 
 The polarized family construction is
 \[
