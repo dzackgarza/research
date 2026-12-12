@@ -121,7 +121,7 @@ For a root lattice $L$ it is the connection index of the root system $R(L)$ (@de
 
 Let $W$ be an irreducible essential finite reflection group (@def:reflection-group) (@def:coxeter-group) with simple reflections $s_1,\ldots,s_n$.
 A *Coxeter element* is a product $s_1\cdots s_n$ in some order; all Coxeter elements are conjugate, and their common order is the *Coxeter number* $h$.
-If $\zeta$ is a primitive $h$-th root of unity, the eigenvalues of a Coxeter element are $\zeta^{m_1},\ldots,\zeta^{m_n}$ with $0\le m_1\le\cdots\le m_n<h$.
+If $\zeta_h=\exp(2\pi i/h)$, the eigenvalues of a Coxeter element are $\zeta_h^{m_1},\ldots,\zeta_h^{m_n}$ with $0\le m_1\le\cdots\le m_n<h$.
 The integers $m_i$ are the *exponents* of $W$ [@Hum90, §3.16; @Bou08, Ch. V, §6, no. 2, Def. 2].
 :::
 

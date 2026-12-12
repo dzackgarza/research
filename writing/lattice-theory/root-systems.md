@@ -260,6 +260,7 @@ The root systems $B_n,C_n,F_4,G_2$ have roots of two lengths. The lattice of eac
 ::: {.proposition #prop:finite-crystallographic-coxeter-classification title="Crystallographic finite Coxeter systems"}
 
 A finite Coxeter system is crystallographic in the sense of @def:crystallographic-coxeter if and only if every off-diagonal Coxeter-matrix entry satisfies $m_{ij}\in\theset{2,3,4,6}$.
+Here $m_{ij}=\operatorname{ord}(s_i s_j)$ is the order of the product of two simple reflections, not one of the eigenvalue exponents $m_1,\ldots,m_n$ in @def:coxeter-exponent.
 The remaining irreducible finite reflection groups (@def:reflection-group) (@def:group) $H_3$, $H_4$ and $I_2(p)$ for $p\notin\theset{2,3,4,6}$ preserve no lattice of full rank (@thm:crystallographic-lattice), and so are finite Coxeter systems that are the Weyl group (@def:weyl-group) of no root system (@def:root-system-base) in a lattice; their Gram forms are defined over the real number fields of @ex:noncrystallographic-base-rings rather than over $\ZZ$.
 :::
 
