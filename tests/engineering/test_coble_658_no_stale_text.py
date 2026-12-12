@@ -12,10 +12,10 @@ it so a reader sees what to use instead.
      Replacement: the dated correction block appended to that record.
   3. "which divisibility-2 classes these are is open" (the register) -- stale: the classes are
      exactly the 527 nonzero isotropic classes (prop:cusp-map-surjective-on-classes).
-     Replacement: the orbit count of prop:cusp-map-onto-criterion.
+     Replacement: the bijection of prop:cusp-map-onto-criterion.
   4. the equality Gamma_Co = O~^+(T_Co) asserted as a fact (it was briefly a theorem here) -- it is
-     the open conjecture conj:gamma-co-stable.
-     Replacement: conj:gamma-co-stable plus rmk:gamma-co-nodal-pair-proposal.
+     false for the universal unmarked stack.
+     Replacement: thm:gamma-co-is-the-stack-monodromy and cor:coble-invariant-marking-monodromy.
 
 Run standalone (``python3 tests/engineering/test_coble_658_no_stale_text.py``) or under pytest.
 """
@@ -23,8 +23,9 @@ Run standalone (``python3 tests/engineering/test_coble_658_no_stale_text.py``) o
 from __future__ import annotations
 
 import pathlib
+import sys
 
-from book_pages import page_text
+from book_pages import page_text, run_standalone_checks
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 WRITING = ROOT / "writing"
@@ -51,7 +52,7 @@ def test_no_withdrawn_phrasing_survives():
         text = path.read_text(encoding="utf-8", errors="replace")
         for phrase in WITHDRAWN:
             if phrase in text:
-                offenders.append("%s: %s" % (path.relative_to(ROOT), phrase))
+                offenders.append(f"{path.relative_to(ROOT)}: {phrase}")
     assert not offenders, offenders
 
 
@@ -60,7 +61,7 @@ def test_the_replacements_are_present():
     for label, rel in REPLACEMENTS.items():
         text = page_text(ROOT / rel)
         if "#" + label not in text:
-            missing.append("%s in %s" % (label, rel))
+            missing.append(f"{label} in {rel}")
     assert not missing, missing
 
 
@@ -71,7 +72,7 @@ def test_the_record_keeps_the_dated_correction():
 
 
 def test_the_pages_point_at_the_divisor_form():
-    """A page that calls the discriminant half open must say what that now reduces to."""
+    """Every account distinguishes the actual universal image from the stable marked image."""
     sites = [
         "writing/coble/lattices-and-moduli/lattices",
         "writing/coble/lattices-and-moduli/moduli-construction",
@@ -80,25 +81,13 @@ def test_the_pages_point_at_the_divisor_form():
     missing = []
     for rel in sites:
         text = page_text(ROOT / rel)
-        if "rmk:gamma-co-nodal-pair-proposal" not in text:
+        if not all(ref in text for ref in ("thm:gamma-co-is-the-stack-monodromy", "cor:coble-invariant-marking-monodromy")):
             missing.append(rel)
     assert not missing, missing
 
 
 def _run_all() -> int:
-    items = [(name, fn) for name, fn in sorted(globals().items())
-             if name.startswith("test_") and callable(fn)]
-    failures = 0
-    for name, fn in items:
-        try:
-            fn()
-        except AssertionError as exc:
-            failures += 1
-            print(f"FAIL {name}: {exc}")
-        else:
-            print(f"ok   {name}")
-    print(f"\n{len(items) - failures}/{len(items)} checks pass")
-    return failures
+    return run_standalone_checks(sys.modules[__name__])
 
 
 if __name__ == "__main__":

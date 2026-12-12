@@ -6,6 +6,108 @@ What has since been settled is listed at the end, so that a reader can tell "res
 
 The book writes $\Gamma_{\mathrm{Co}}$ for the anti-invariant monodromy group of the unmarked stack of Coble covers (@def:gamma-co-groups(1)). This group is $\Orth^+(T_{\mathrm{Co}})$ by @thm:gamma-co-is-the-stack-monodromy. The invariant-marked stack on the component of @cor:coble-invariant-marking-monodromy has the stable positive group. Read the historical entries below that assume trivial discriminant action with the stable group as their hypothesis. The monodromy of the labelled plane presentation is a subgroup of that stable group (@thm:gamma-co-is-stable).
 
+## Historical evidence chain for research #658
+
+The archived reports in `computations/reports/` record the original questions and computations, not the current theorem statements. In particular the historical “induces” clause cannot be interpreted as a restriction of a smooth family: there is no period-compatible map to smooth Enriques moduli from the Coble locus, since its periods lie in the excluded Heegner divisor (@thm:normalization). The integral boundary restriction is instead @thm:coble-boundary-integral-vhs. The stable arithmetic Enriques notation is distinct from the full group in [@AEGS25, Definition 2.6] (@def:gamma-co-groups).
+
+- `coble_658-gamma-co-discriminant-probe`, `coble_658-nodal-pair-refutation-probe`, `coble_658-pointwise-criterion-probe`, `coble_658-forward-half-probe`, `coble_658-conditional-corollary-probe`, `coble_658-polarized-containment-probe`, and `coble_658-polarized-not-kernel-probe`: the unmarked and numerical degree-two monodromy groups are now determined by @thm:gamma-co-is-the-stack-monodromy; both contain the discriminant-moving swap exhibited in @cor:coble-lifting-under-conjecture. The invariant-marked group is stable by @cor:coble-invariant-marking-monodromy. The nodal-pair calculation is arithmetic; its realization as a specified local geometric meridian still requires the comparison in @rmk:gamma-co-nodal-pair-proposal.
+- `coble_658-meridian-lemma-probe`, `coble_658-reflective-generation-probe`, `coble_658-cusp-parabolic-probe`, `coble_658-kernel-exceeds-short-roots-probe`, and `coble_658-meridians-do-not-generate-probe`: these arithmetic computations concern the kernel in @lem:meridian-kernel and @prop:kernel-exceeds-short-roots. The latter's computation checks 47 short-root reflections in the kernel and the positive component stabilizer, whereas the positive summand reflection reverses the period component while remaining in the kernel. These computations do not assert generation by the checked elements.
+- `coble_658-isotropic-separates-probe`, `coble_658-index-narrowing-probe`, `coble_658-equivalent-forms-probe`, `coble_658-dichotomy-probe`: reconciled below using the already published results, not new numbered claims.
+- `coble_658-source-census-probe`, `coble_658-enriques-monodromy-gap-probe`, `coble_658-induces-tension-probe`, and `coble_658-strong-reading-false-probe`: the original census examined 41 files in `tmp/sources` and reported zero candidate monodromy statements; this is not a proof of absence from the literature. The source-reading reports refer to historical manuscript revisions, not the current definitions. The modern statements are @def:gamma-co-groups, @thm:gamma-co-is-the-stack-monodromy and @thm:normalization.
+- `coble_658-pushoff-fails-probe`: the eleven displayed root lines have square minus two and are distinct. Countability does not imply nonclosedness (even a countable union consisting of a single closed divisor is closed), and distinct root lines upstairs need not be distinct divisors downstairs. The original inference to nonclosedness is invalid. The actual proof uses the locally finite root arrangement and marked paths, as in @thm:gamma-co-is-full.
+- `coble_658-ten-transitivity-probe`, `coble_658-image-witness-probe`, `coble_658-stabilizer-image-probe`, `coble_658-class-orbit-probe`, `coble_658-two-step-transporter-probe`, `coble_658-image-census-probe`, and `coble_658-class-surjectivity-probe`: the historical search and its explicit transporters are retained. The bounded search without a certificate is not an obstruction; the image question is settled by the integral line lifting in @thm:coble-zero-cusp-count and the cusp correspondence in @prop:cusp-correspondence-descends.
+
+
+### Existing stable-cusp action and index statements
+
+For $H\leq\Orth^+(T_\Co)$ the four equivalent forms recorded in the historical probe are:
+
+1. $\rho(H)=\{\id\}$;
+2. $H$ fixes each of the $527$ nonzero isotropic classes;
+3. $H$ fixes each of the $527$ $0$-cusps of the stable quotient $\bD(T_\Co)/\widetilde\Orth^+(T_\Co)$;
+4. $[H:H\cap\widetilde\Orth^+(T_\Co)]=1$.
+
+The sources are the faithful action in @lem:coble-full-finite-image-root-lifts, the stable bijection @thm:coble-zero-cusp-count(2) and the equivariant class map of @thm:coble-integral-line-lifting(1), and the index of the kernel of reduction by the first isomorphism theorem, $[H:H\cap\widetilde\Orth^+(T_\Co)]=\abs{\rho(H)}$. The stable condition must not be substituted for the actual group in @thm:gamma-co-is-the-stack-monodromy. For the unmarked group $\Gamma_\Co$ and the actual degree-two group $\Gamma_{\Co,2}$ the indices are respectively $46\,998\,591\,897\,600$ and $696\,729\,600$, as recorded in @rmk:gamma-co-stable and @prop:d2b-index-exact (cf. @lem:coble-monodromy-reverse-reduction and @prop:coble-discriminant-group). Hence neither satisfies (1)--(4). For the degree-two group the four nonzero isotropic orbits of sizes $2,120,135,270$ come from $G_\Co=P$ in @thm:coble-integral-lifting-fibre(4)(b) and @thm:coble-heegner-finite-orbits(2).
+
+### Scope of the #658 regression reconciliation
+
+The 25 originally marked obligations below are identified at published revision
+[4cc0b135a9](https://github.com/dzackgarza/research/tree/4cc0b135a98e6207021e772fa8cf54f67a946270)
+against the closure of [#658](https://github.com/dzackgarza/research/issues/658).
+Module names omit the common prefix in tests/engineering/test_coble_658_*.py;
+the marked case names omit test_. The right column records the live obligation
+and the already established mathematical source or historical evidence owner.
+Unmarked modules are included because the reconciliation also changed them.
+The archived probe/transcript pairs themselves are unchanged.
+
+| Module | Originally marked case (if any) | Reconciled obligation and owner |
+|---|---|---|
+| acceptance | item_1e_the_discriminant_half_is_decided | Item 1e: integral extension and spinor sign, actual stack vs invariant-marked group, class-moving swap; @thm:coble-strong-lifting, @prop:gamma-co-strong-lifting, @thm:gamma-co-is-the-stack-monodromy, @cor:coble-invariant-marking-monodromy. Original generator probe still distinguishes inclusion, exclusion and no data. |
+| chain_index | the_chain_index_is_in_the_book | Index all 28 historical scripts, preserve their transcripts and verdicts, and point to this existing evidence chain. |
+| class_orbit | the_class_reduction_is_recorded | Item 1f: explicit same-class witness and transporter; @thm:sterk-line-fibres and @thm:enriques-spinor-orbit-agreement. |
+| conditional_corollary | — | Conditional lifting vs actual group and marked subgroup; @cor:coble-lifting-under-conjecture, @prop:gamma-co-strong-lifting. Historical conditional probe replayed against historical source. |
+| cusp_parabolic | the_cusp_parabolic_record_is_on_a_page | 16 transvections with trivial discriminant action and nontrivial swap control; @lem:meridian-kernel. No geometric generation claim. |
+| dichotomy | the_dichotomy_is_on_a_page | Actual groups have nontrivial action and degree-two four orbits; @thm:coble-heegner-finite-orbits, @thm:coble-integral-lifting-fibre, @thm:gamma-co-is-the-stack-monodromy; exact historical orbit computation. |
+| enriques_monodromy_gap | the_enriques_monodromy_gap_is_on_a_page | Stable Enriques convention vs full AEGS25 group, historical citation-gap evidence; @def:gamma-co-groups and [@AEGS25, Definition 2.6]. |
+| equivalent_forms | the_four_forms_are_on_a_page | Four equivalent kernel/fixed-class/fixed-cusp/index conditions; preceding existing-source comparison, @lem:coble-full-finite-image-root-lifts and @thm:coble-zero-cusp-count. Preserve exact arithmetic replay. |
+| forward_half | the_forward_half_is_on_a_page | Stable positive containment for invariant-marked group, not universal unmarked or degree-two group; @cor:coble-invariant-marking-monodromy, @thm:gamma-co-is-the-stack-monodromy. |
+| image_census | the_census_is_recorded_on_a_page | Item 1f: class census all 527 attained, bounded root search and exact transcript; @prop:cusp-map-surjective-on-classes. |
+| image_residue | the_image_of_phi_is_recorded | Item 1f: root-orthogonality criterion, explicit witness and exact replay; settled stable orbit bijection @prop:cusp-map-onto-criterion, not an open image residue. |
+| index_narrowing | the_index_form_is_on_a_page | Exact indices and group orders, not a hypothetical divisor; @rmk:gamma-co-stable, @prop:d2b-index-exact, @prop:coble-discriminant-group; replay order arithmetic. |
+| induces_tension | the_tension_is_on_a_page | Historical induces-clause refuted, no smooth restriction, actual integral boundary VHS; @thm:normalization and @thm:coble-boundary-integral-vhs. |
+| isotropic_separates | the_isotropic_reduction_is_on_a_page | Faithful action on 527 classes spanning 1024-element even-norm subgroup; existing @lem:coble-full-finite-image-root-lifts and exact original spanning computation. |
+| kernel_exceeds | the_kernel_exceeds_record_is_on_a_page | 47 tested negative short-root reflections in the stable positive group; positive summand reflection in kernel outside positive group; @prop:kernel-exceeds-short-roots. No generation assertion. |
+| meridian_lemma | — | Short-root reflection and Eichler transvection give trivial discriminant action; @lem:meridian-kernel, exact smallest-case arithmetic replay. |
+| meridians_do_not_generate | the_refutation_is_on_a_page | Discriminant-moving swap prevents the two arithmetic forms generating either actual group; @lem:meridian-kernel, @cor:coble-lifting-under-conjecture. No claim about all geometric meridians. |
+| no_stale_text | — | Withdrawn phrases and dated correction remain absent/preserved respectively; current divisor form @thm:normalization and current source owners. |
+| nodal_pair | the_nodal_pair_monodromy_is_on_a_page | Computed -4 reflection moves discriminant; geometric local-loop comparison remains conditional @rmk:gamma-co-nodal-pair-proposal; actual group @thm:gamma-co-is-the-stack-monodromy. Check persistence of the classical classes and moved proposal text. |
+| page_invariants | — | Existing relevant manuscript pages parse, have defined macros and resolvable references; multi-class div IDs counted; fix already dangling references rather than disable checks. |
+| pointwise_criterion | the_pointwise_criterion_is_on_a_page | Pointwise fixing of invariant lattice implies trivial discriminant action by unimodular gluing; @cor:coble-invariant-marking-monodromy; actual unmarked group differs. Replay original substitution. |
+| polarized_containment | the_consequence_is_on_a_page | Actual degree-two group is a subgroup of unmarked group; neither is in kernel; @thm:gamma-co-is-the-stack-monodromy and @cor:coble-lifting-under-conjecture, original swap control. |
+| polarized_not_kernel | the_polarized_contrast_is_recorded | Integral discriminant-moving swap in actual degree-two group; @prop:gamma-co-images(3), @thm:gamma-co-is-the-stack-monodromy; replay exact swap. |
+| pushoff_fails | the_pushoff_failure_is_on_a_page | Eleven distinct root lines are verified; invalid inference to nonclosedness is withdrawn, current proof uses locally finite arrangement and marked paths; @thm:gamma-co-is-the-stack-monodromy. |
+| reflection_distance | the_distance_two_exclusion_is_recorded | Replaced false universal distance-two exclusion with exact bounded search record, 614 roots, 306 first-layer images, width 150, undecided verdict; @prop:cusp-map-onto-criterion supplies independent orbit result. |
+| reflective_generation | the_reflective_generation_reduction_is_recorded | 2668 reflections, 200 transvections, 100 products in kernel, nontrivial swap control; @lem:meridian-kernel and @prop:kernel-exceeds-short-roots. Reflection index belongs to stable positive group. |
+| source_census | the_census_is_on_a_page | Original 41-file, zero-candidate search and its bounded conclusion retained; no literature-wide absence assertion. |
+| stabilizer_image | the_witness_class_is_recorded | Item 1f: explicit 28 elementary transporters, trivial discriminant action, sign absorbed; @prop:cusp-map-onto-criterion and @thm:enriques-spinor-orbit-agreement. |
+| strong_reading_false | the_resolution_is_on_a_page | Smooth moduli excludes Heegner divisor, hence no smooth restriction; @thm:normalization, @thm:coble-boundary-integral-vhs. |
+| surjects_on_classes | — | Exact 527-class bijection @prop:cusp-map-surjective-on-classes; original Enriques and Coble class counts replayed. |
+| ten_transitivity | — | Item 1f: nonunimodularity refutes transitivity shortcut, @prop:ten-no-second-plane and actual Gram parity obstruction; settled @prop:cusp-map-onto-criterion and @thm:sterk-line-fibres. Register now records resolved orbit bijection. |
+
+The other changed engineering file, book_pages.py, replays the historical
+source-dependent probes in their pinned manuscript revisions and compares
+the regenerated output to both the historical and current transcript.
+
+The six unmarked failures in the first complete reconciled run were separate
+from the marked obligations: test_the_pages_point_at_the_divisor_form and
+test_every_reference_resolves had obsolete source references, while
+test_the_page_states_one_f_at_the_strength_of_its_proof,
+test_one_f_is_reduced_to_an_orbit_count_per_class,
+test_the_eichler_criterion_is_unavailable_for_t_en and
+test_the_register_states_the_class_level_answer_and_the_open_orbit_count
+still required superseded text or an obsolete open-question row.
+The replacement assertions use the current divisor, the resolved reference
+owners, @prop:cusp-map-surjective-on-classes, @prop:cusp-map-onto-criterion
+and @prop:ten-no-second-plane. They do not re-open the completed orbit question.
+
+The removed test_the_register_tracks_both_residues required two open rows
+that no longer exist at the cited revision. Its mathematical obligations now
+belong to @thm:gamma-co-is-the-stack-monodromy, @prop:gamma-co-strong-lifting
+and @prop:cusp-map-onto-criterion, with remaining geometric/sign questions
+still in the register. The removed
+test_the_register_row_states_the_criterion_and_not_a_claim required the
+image question to remain open; that contract is invalidated by
+@prop:cusp-map-onto-criterion and is replaced by the completed integral
+correspondence check. The removed
+test_the_register_states_the_class_level_answer_and_the_open_orbit_count is
+replaced by test_the_register_states_the_resolved_orbit_bijection for the
+same reason. The renamed test_no_page_asserts_the_false_universal_stable_equality
+rejects the superseded conjectural equality in the actual unmarked setting.
+The removed test_the_distance_two_exclusion_is_recorded is replaced by the
+bounded-search test: the historical finite search did not establish the
+claimed exclusion, and the current orbit bijection does not rely on it.
+
+
 ## Possibly missing content
 
 - [[450-scattone|Scattone boundary analysis]] carries
