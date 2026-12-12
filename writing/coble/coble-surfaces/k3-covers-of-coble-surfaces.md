@@ -108,6 +108,8 @@ $$
 $$
 :::
 
+Cantat and Dolgachev ([*Rational surfaces with a large group of automorphisms*, J. Amer. Math. Soc. 25 (2012), Remark 3.12, p. 883](https://doi.org/10.1090/S0894-0347-2012-00732-2)) state that the pullback of the Coble Picard lattice to its K3 double cover is primitive and isometric to $\generators{-2}\oplus E_{10}(2)$. The following proposition records this lattice in the geometric blowup basis and identifies it with the invariant lattice using the fixed-locus formulas of Nikulin.
+
 ::: {.proposition #prop:coble-invariant-lattice}
 
 Let $f: X\to S$ be the K3 double cover (@not:coble-ten-point-blowup) of a terminal (@def:terminal-coble-surface) Coble surface of K3 type (@def:terminal-coble-k3-type) with $n = 1$, and let $\sigma$ be the covering involution.
