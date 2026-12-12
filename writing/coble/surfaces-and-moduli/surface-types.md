@@ -662,7 +662,9 @@ Its signature is $(3,19) - (1,1) = (2,18)$, and it is even and unimodular, so it
 The ramification and rational-curve divisors give the following compactifications [@ABE22, Sec. 1, Thms. 1.1 and 1.2].
 
 1. **Ramification divisor compactification** $\overline{F}^{\,\operatorname{ram}}$.
-   The polarizing divisor is the ramification divisor $R\in\abs{3(s + 2f)}$ of the double cover $X\to\PP(1, 1, 4)$.
+   Let $c:W\to\bar X$ contract the section on the Weierstrass model $W$, and put $H=s+2f$ on its smooth resolution $X$. The resulting polarized ADE surface $\bar X$ has a finite morphism $\bar p:\bar X\to\PP(1,1,4)$ of degree two, the quotient by the elliptic involution.
+   The ample polarizing divisor $R=c(C)$ is the image of the trisection $C$ of nonzero $2$-torsion points on $W$. Its pullback to $X$ lies in $\abs{3H}$; the fixed section of the involution on $W$ is not a component of $R$ [@ABE22, Sec. 2B, Def. 2.14].
+   The composite map on the resolution is given by $\abs{2H}$, not $\abs{H}$; see the unigonal case of [@Laz16, Sec. 1.3, p. 232].
    The normalization of $\overline{F}^{\,\operatorname{ram}}$ is the toroidal compactification (@def:toroidal-compactification) for the $\Gamma$-orbit of one chamber (@cons:chamber-cone), which is the union of $4$ Coxeter chambers.
 
 2. **Rational curve divisor compactification** $\overline{F}^{\,\mathrm{rc}}$.
@@ -673,3 +675,29 @@ Here $\Gamma = O^+(\latII_{1,17})$.
 The Baily--Borel boundary of $F_{\mathrm{ell}}$ consists of a unique $0$-cusp and two $1$-cusps [@ABE22, Sec. 2C].
 For the two $1$-cusps, with primitive (@def:primitive-embedding) isotropic planes $J\subset\latII_{2,18}$, the lattices $J^\perp/J$ are $E_8^{2}$ and $D_{16}^{+} = \latII_{0,16}$ [@ABE22, Sec. 7I, proof of Thm. 7.58].
 :::
+
+### The unigonal quotient and its vertex
+
+On the general smooth Weierstrass locus the fiberwise inversion quotient $p:X\to\mathbb F_4$ has branch divisor $a+B$, where $a$ is the negative section, $b$ is a ruling fiber, $a^2=-4$, $a\cdot b=1$, $b^2=0$, and $B\in\abs{3a+12b}$ is disjoint from $a$. Indeed the Weierstrass fiber coordinate $x$ is a section of $L^2$, where $L=(R^1\pi_*\OO_X)^\vee\cong\OO_{\PP^1}(2)$ by relative duality and $K_X\sim0$. The quotient forgets $y$ in the Weierstrass equation $y^2=x^3+Ax+B'$ and compactifies the total space of $L^2$ by its section at infinity. The cubic has degree three on each ruling fiber and misses the section at infinity, giving the class $3a+12b$. The relative degree-one system on a smooth elliptic fiber has a single section up to scalar, vanishing at the origin; hence every section of $\OO_X(H)$ vanishes along $s$. Removing that fixed component gives $H^0(X,\OO_X(H))\cong H^0(X,\OO_X(2f))\cong H^0(\PP^1,\OO_{\PP^1}(2))$, by connected fibers and the projection formula. The moving system maps to a conic, not a surface.
+
+Since $p^*a=2s$, $p^*b=f$ and $K_{\mathbb F_4}=-2a-6b$, the full ramification is $s+C\sim p^*(-K_{\mathbb F_4})=4s+6f$. Thus $C\sim3H$, $C\cdot s=0$ and $(s+C)\cdot s=-2$. Also $2H=p^*(a+4b)$. The double-cover decomposition $p_*\OO_X=\OO_{\mathbb F_4}\oplus\OO_{\mathbb F_4}(K_{\mathbb F_4})$ shows that every section of $2H$ comes from $\abs{a+4b}$: the other summand is $H^0(\mathbb F_4,\OO(-a-2b))=0$ by its negative intersection with $b$. The latter system maps $\mathbb F_4$ to the quartic cone, contracting $a$. Consequently the Stein factorization is
+$$
+X\xrightarrow{c}\bar X\xrightarrow{\bar p}\PP(1,1,4)\subset\PP^5 .
+$$
+On this locus $c$ contracts precisely $s$ to an $A_1$ point. The image of $H$ gives the degree-two ample polarization on $\bar X$, whereas $H^2=2$ and $H\cdot s=0$ on $X$. The polarizing divisor of the ramification compactification pulls back to $C$, not $s+C$. The rational-curve divisor compactification instead retains the section on the Weierstrass model. In particular the undoubled system in [@ABE22, Sec. 2B, arXiv:2002.07127v5, p. 9] must be replaced by $\abs{2H}$ as in [@Laz16, Sec. 1.3, p. 232].
+
+The quotient $\bar p$ is finite but not flat at the vertex. Over an algebraically closed field $k$ of characteristic zero use the normal form of [@Laz16, Sec. 4.3, Eq. (4.8), p. 253]:
+$$
+S=k[x_0,x_1,x_2,y]/(x_0x_2-x_1^2),\qquad
+\bar X=\operatorname{Proj}S[z]/(z^2-F_6),\qquad F_6=y^3+yg_4(x)+g_6(x),
+$$
+with $\deg x_i=1$, $\deg y=2$, $\deg z=3$ and $g_i$ homogeneous of degree $i$. Substitution $(x_0,x_1,x_2,y)=(u^2,uv,v^2,w)$ identifies $S$ with the second Veronese of $k[u,v,w]$ of weights $(1,1,4)$ with its degrees halved. The graded decomposition $S\oplus S(-3)$ gives $\bar p_*\OO_{\bar X}=\OO_Y\oplus\OO_Y(-6)$ for $Y=\PP(1,1,4)$, in the original weights, by degree-zero localization. The anti-invariant summand is a reflexive divisorial sheaf, not a line bundle at the vertex.
+
+On the chart $y=1$ the residual sign sends $(x_i,z)$ to $(-x_i,-z)$. The completed equation for $z$ has two branches because $F_6$ has constant term $1$ and $2$ is invertible. The residual sign exchanges the branches. Choosing the branch through $z=1$ identifies the completed local cover ring with $A=k[[x_0,x_1,x_2]]/(x_0x_2-x_1^2)$ and the quotient with $D=A^j$, where $j(x_i)=-x_i$. Equivalently $A=k[[u,v]]^{\mu_2}$ and $D=k[[u,v]]^{\mu_4}$ for the scalar actions. The anti-invariants $M$ are the series of degrees $2\bmod4$, generated over $D$ by $u^2,uv,v^2$. Every positive-degree invariant monomial is a product of two anti-invariant monomials, so $MM=\mathfrak m_D$. In particular
+$$
+A/\mathfrak m_D A=k[x_0,x_1,x_2]/(x_0,x_1,x_2)^2,\qquad
+\dim_k A/\mathfrak m_D A=4.
+$$
+The vertex fiber is one geometric point of length four, whereas the generic degree is two. Finite flatness would imply local freeness of rank two, a contradiction. The point is fixed by the descended involution even though the divisorial branch curve avoids the vertex. The ring $D$ is normal as the invariant subring of a normal ring under a finite group. The Cohen--Macaulay ring $A$ has depth two over $D$ (a system of parameters of $D$ is one for $A$ by finiteness), so its torsion-free direct summand $M$ is reflexive. Off the vertex $M$ is invertible with multiplication an isomorphism; thus $(M\otimes_D M)^{**}\cong D$ on this completed germ although $MM=\mathfrak m_D$.
+
+The same local obstruction occurs in the one-node Coble boundary of @thm:coble-equivariant-one-node-boundary. Over a complete Noetherian local base $T$ with $2$ invertible and $t\in\mathfrak m_T$, put $A_T=T[[x_0,x_1,x_2]]/(x_0x_2-x_1^2-t)$ and $D_T=A_T^j$ for the same sign action. The anti-invariant summand $M_T=\sum_i D_Tx_i$ has multiplication image $J=(x_ix_l)_{0\le i\le l\le2}\subset D_T$, since odd monomials factor by a variable and positive even monomials by a quadratic. The fixed scheme is cut out by $(x_0,x_1,x_2)$ on the cover. The invariant projector gives $D_T/J\cong T/(t)$, so $V(J)$ is its scheme-theoretic image. On $\operatorname{Spec}D_T\setminus V(J)$ some $x_i^2$ is invertible, so $M_T=D_Tx_i$ there and the cover is the étale square-root algebra of a unit. Over each geometric point of $V(J)$ the fiber is the length-four algebra above. Hence the rank-two finite locally free locus is exactly the complement of $V(J)$ on this chart. The sign projectors commute with base change of the cover algebra. A root line and a Cartier branch section on the smooth resolved quotient therefore do not supply the cover algebra on the contracted one-node quotient.
