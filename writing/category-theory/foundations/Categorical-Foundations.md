@@ -368,10 +368,12 @@ A *smooth atlas* for an object $X \in \mathsf{LRS}_{\bR}$ is a morphism $p\colon
 
 2. For every component inclusion $\iota_i\colon M_{n_i} \hookrightarrow U$, the composite $p \circ \iota_i\colon M_{n_i} \to X$ is an open immersion.
 
-3. $p$ is an effective epimorphism: it is the coequalizer of its kernel (@def:kernel-cokernel) pair $$ U \times_X U \;\rightrightarrows\; U \;\xrightarrow{p}\; X.
-$$
+3. $p$ is an effective epimorphism: it is the coequalizer of its kernel pair
+   $$
+   U \times_X U \;\rightrightarrows\; U \;\xrightarrow{p}\; X.
+   $$
 
-A *smooth manifold* is an object $X \in \mathsf{LRS}_{\bR}$ that admits a smooth atlas [@nlab:effective_epimorphism; @nlab:smooth_manifold].
+A *smooth manifold* is an object $X \in \mathsf{LRS}_{\bR}$ whose underlying topological space is Hausdorff and second countable and which admits a smooth atlas [@nlab:effective_epimorphism; @nlab:smooth_manifold].
 
 The object $U$ is the disjoint union of charts.
 The fibered product $U \times_X U$ represents the pairwise intersections of charts in $X$.
@@ -392,8 +394,10 @@ A *Zariski atlas* for an object $X \in \mathsf{LRS}$ is a morphism $p\colon U \t
 
 2. For every component inclusion $\iota_i\colon M_{A_i} \hookrightarrow U$, the composite $p \circ \iota_i\colon M_{A_i} \to X$ is an open immersion.
 
-3. $p$ is an effective epimorphism: it is the coequalizer of its kernel (@def:kernel-cokernel) pair $$ U \times_X U \;\rightrightarrows\; U \;\xrightarrow{p}\; X.
-$$
+3. $p$ is an effective epimorphism: it is the coequalizer of its kernel pair
+   $$
+   U \times_X U \;\rightrightarrows\; U \;\xrightarrow{p}\; X.
+   $$
 
 A *scheme* is an object $X \in \mathsf{LRS}$ that admits a Zariski atlas.
 
@@ -401,18 +405,126 @@ The intersection of two affine open subschemes need not be affine.
 The fibered product $U \times_X U$ encodes the scheme-theoretic intersections of the affine covers without requiring the intersections themselves to be local models.
 :::
 
+::: {.proposition #prop:lrs-open-atlas title="Open gluing in locally ringed spaces"}
+
+Let $X$ be a locally ringed space (respectively a locally $\bR$-ringed space), and let $p\colon U=\coprod_i U_i\to X$ have open-immersion components $U_i\to X$.
+The following are equivalent:
+
+1. The images of the $U_i$ cover $X$.
+2. $p$ is an effective epimorphism.
+3. $p$ is an epimorphism.
+:::
+
+::: {.proof}
+
+If the images cover, a morphism $U\to Y$ equalizing the projections of $U\times_X U$ is a family of morphisms $U_i\to Y$ agreeing on $U_i\times_X U_j$.
+The continuous maps and the homomorphisms of structure sheaves glue uniquely on the open cover.
+The homomorphism on each stalk is local because it is local on a chart containing that point.
+This gives the unique morphism $X\to Y$ factoring the family, hence (1) implies (2).
+Every coequalizer is an epimorphism, so (2) implies (3).
+
+For (3) implies (1), write $V=\bigcup_i p(U_i)$ and suppose $V\ne X$.
+Glue two copies of $X$ along the open subspace $V$, identifying their structure sheaves by the identity on $V$.
+The resulting space $Y$ is locally ringed (and locally $\bR$-ringed in the relative case): every point lies in an open copy of $X$, with the same stalk.
+The two inclusions $X\rightrightarrows Y$ agree after composition with $p$ but differ at every point of $X\setminus V$, contradicting epimorphy.
+:::
+
+Thus the Zariski atlas of @def:scheme-as-lrs is equivalent to an affine open covering, and the smooth atlas of @def:smooth-manifold is equivalent to an open covering by smooth local models.
+Hausdorffness and second countability do not follow from this atlas condition: the line with two origins, obtained by gluing two copies of $M_1$ along $\bR\setminus\{0\}$, admits such an atlas but its two origins have no disjoint neighborhoods.
+An uncountable disjoint union of copies of $M_1$ is Hausdorff and admits such an atlas, but a countable basis cannot meet every nonempty open component with a basis element contained in that component.
+
 ::: {.definition #def:grothendieck-topology-generalization title="Generalization by Grothendieck topology" defines="admissible morphism; $\mca$-atlas"}
 
 Fix a category $\mcc$ of locally ringed spaces, a class $\mcl$ of local models, and a class $\mca$ of admissible morphisms.
 A *$\mca$-atlas* for $X \in \mcc$ is an effective epimorphism $p\colon \coprod_{i \in I} L_i \to X$ with each $L_i \in \mcl$ and each component an $\mca$-morphism.
-Different choices of $\mca$ yield different Grothendieck topologies and geometric objects:
+The smooth atlas uses $\mcl = \{M_n\}_{n \geq 0}$ and $\mca =$ open immersions in $\mathsf{LRS}_{\bR}$.
+:::
 
-| Admissible morphisms $\mca$ | Topology | Geometric objects |
-| --- | --- | --- |
-| Open immersions | Zariski | Schemes |
-| Étale morphisms | Étale | Algebraic spaces, Deligne–Mumford stacks |
-| Faithfully flat morphisms of finite presentation | fppf | Artin stacks |
-| Faithfully flat quasi-compact morphisms | fpqc | fpqc sheaves |
+A Grothendieck pretopology requires a choice of covering families satisfying the isomorphism, base-change and composition axioms [@stacks-03NH], not just a class of admissible morphisms.
+For algebraic spaces and stacks, the ambient category and the reconstruction of the object from its atlas also change.
 
-The smooth manifold case uses $\mcl = \{M_n\}_{n \geq 0}$ and $\mca =$ open immersions in $\mathsf{LRS}_{\bR}$.
+Fix a base scheme $S$. Write $\mathrm{Sch}/S$ for the category of schemes over $S$ and use the fppf topology for the descent of algebraic spaces and algebraic stacks.
+The scheme, algebraic-space and stack atlas conditions are:
+
+| Geometric object | Ambient category | Diagonal | Atlas |
+| --- | --- | --- | --- |
+| Scheme | Locally ringed spaces | — | Zariski atlas by affine schemes |
+| Algebraic space over $S$ | fppf sheaves of sets on $\mathrm{Sch}/S$ | Representable by schemes | Representable, surjective étale map from a scheme |
+| Deligne–Mumford stack over $S$ | fppf stacks in groupoids on $\mathrm{Sch}/S$ | Representable by algebraic spaces | Representable by algebraic spaces, surjective étale map from a scheme |
+| Algebraic (Artin) stack over $S$ | fppf stacks in groupoids on $\mathrm{Sch}/S$ | Representable by algebraic spaces | Representable by algebraic spaces, surjective smooth map from a scheme |
+
+The last three rows use the definitions in [@stacks-025X; @stacks-03YO; @stacks-026O].
+Representability of a diagonal is tested by pullback along maps from schemes into its target; the stated properties of atlas morphisms are tested after base change by schemes.
+An fpqc sheaf, by contrast, means a sheaf on the fpqc site, whose coverings include single faithfully flat quasi-compact morphisms [@stacks-022B]; the sheaf condition does not impose an atlas or a representable diagonal.
+
+::: {.proposition #prop:etale-equivalence-relation-atlas title="Reconstruction of algebraic spaces"}
+
+For an algebraic space $X$ over $S$ with surjective étale atlas $U\to X$ from a scheme, the fibre product $R=U\times_X U$ is a scheme and
+$$
+(s,t)\colon R \hookrightarrow U\times_S U
+$$
+is an étale equivalence relation. The comparison $U/R\to X$ from the quotient sheaf is an isomorphism.
+Conversely, every étale equivalence relation $R\rightrightarrows U$ in schemes over $S$ presents an algebraic space $U/R$ with surjective étale atlas $U\to U/R$.
+:::
+
+::: {.proof}
+
+Representability of the diagonal makes $R$ a scheme, and since $X$ is a sheaf of sets the relation on $U(T)$ is equality of the images in $X(T)$ for every test scheme $T$.
+Both projections are étale by base change.
+Every section of $X$ admits local lifts to $U$ for the fppf topology, and two lifts of a section are related by $R$.
+Therefore the fppf sheafification of the presheaf $T\mapsto U(T)/R(T)$, where the quotient is by this equivalence relation, maps bijectively onto $X$: local surjectivity gives surjectivity as a sheaf, and equality of local lifts modulo $R$ gives injectivity as a sheaf.
+The converse is [@stacks-02WW].
+:::
+
+::: {.proposition #prop:stack-atlas-groupoid title="Reconstruction of algebraic stacks"}
+
+Let $\mathcal X$ be an algebraic stack over $S$ and $U\to\mathcal X$ a surjective smooth atlas from a scheme (étale if $\mathcal X$ is Deligne–Mumford).
+The $2$-fibre product
+$$
+R=U\times_{\mathcal X}U
+$$
+is an algebraic space, and $R\rightrightarrows U$ is a smooth (respectively étale) groupoid in algebraic spaces over $S$.
+The comparison from the quotient stack
+$$
+[U/R]\longrightarrow\mathcal X
+$$
+is an equivalence.
+Conversely, a groupoid $R\rightrightarrows U$ in algebraic spaces over $S$ with $U$ a scheme and with both projections smooth (respectively étale) presents an algebraic stack (respectively Deligne–Mumford stack) with atlas $U\to[U/R]$.
+:::
+
+::: {.proof}
+
+Representability of the diagonal gives the algebraic space $R$.
+For a scheme $T$, an element of $R(T)$ consists of $a,b\colon T\to U$ and an isomorphism between their images in $\mathcal X(T)$; composition, identities and inverses are those of the isomorphisms.
+Base change of the atlas gives the stated properties of $s,t$.
+In contrast to the sheaf-of-sets case, the morphism $(s,t)\colon R\to U\times_S U$ need not be a monomorphism.
+
+The quotient stack is the fppf stackification of the groupoid-valued prestack with objects $U(T)$ and arrows $R(T)$.
+Every object of $\mathcal X(T)$ lifts fppf-locally to $U$, by surjectivity and smoothness of the atlas.
+The isomorphisms identifying the lifts on overlaps are arrows of $R$, and their cocycle identity is exactly the composition law of the groupoid.
+Effectivity of descent for objects in a stack yields a global object from such local data.
+Moreover, the isomorphisms between two local lifts are precisely the arrows of $R$ with their prescribed endpoints; these satisfy sheaf descent, so compatible local isomorphisms glue uniquely.
+It follows that the comparison is essentially surjective and fully faithful on each fibre groupoid.
+
+For the converse, the diagonal of $[U/R]$ is representable by algebraic spaces and $U\to[U/R]$ is representable, smooth and surjective by [@stacks-04TJ].
+When $s,t$ are étale, the atlas is étale as well: after the surjective smooth base change by the atlas itself its pullback is a projection $R\to U$, and étaleness is local on the target for the fppf topology.
+This gives the Deligne–Mumford case.
+:::
+
+The smoothness assumption in the groupoid presentation can also be relaxed: if $R\rightrightarrows U$ is a groupoid in algebraic spaces with both projections flat and locally of finite presentation, then $[U/R]$ is an algebraic stack [@stacks-06FI].
+This is a theorem about the fppf quotient stack; it does not assert an ordinary coequalizer in locally ringed spaces.
+
+::: {.example #ex:classifying-stack-atlas title="An étale atlas whose ordinary coequalizer loses automorphisms"}
+
+Over $k=\bC$, let $G$ be the constant group scheme associated to $C_2$, and let $BG$ denote the stack of $G$-torsors and equivariant isomorphisms, equivalently $[\Spec k/G]$ [@stacks-04UV].
+The map $U=\Spec k\to BG$ classifying the trivial torsor is a surjective étale atlas: its base change along a morphism $T\to BG$ classifying a torsor $P$ is the scheme of trivializations of $P$, itself a $G$-torsor and hence finite étale and surjective over $T$.
+Its Čech groupoid is
+$$
+U\times_{BG}U\cong G \;\rightrightarrows\; \Spec k.
+$$
+Both structure maps are the same, so their ordinary coequalizer in locally ringed spaces is $\Spec k$, with coequalizer map the identity.
+But the trivial torsor has automorphism group $G(k)\cong C_2$ in $BG(k)$.
+Any functor represented by a locally ringed space is set-valued, and its values regarded as groupoids have only identity automorphisms.
+Since equivalences of groupoids preserve automorphism groups, $BG$ is not represented by any locally ringed space.
+The quotient stack of this groupoid is $BG$, not the ordinary coequalizer.
 :::
