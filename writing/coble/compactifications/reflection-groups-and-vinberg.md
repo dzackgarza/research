@@ -133,13 +133,13 @@ the right-hand side being at least $1$ by the reverse Cauchy--Schwarz inequality
 On the unit hyperboloid, where $v^2 = w^2 = 1$, this reads $\cosh d(v,w) = \beta_L(v,w)$.
 
 To a vector $v$ with $v^2 < 0$ we associate the hyperplane $H_v \definedas v^{\perp}\intersect \HH^n_L$.
-Taking $v,w$ to be unit normals of $H_v, H_w$, the relative position of two hyperplanes is governed by the pairing $v\cdot w \definedas \beta_L(v,w)$:
+For linearly independent unit normals $v,w$ (so $v^2=w^2=-1$), put $v\cdot w \definedas \beta_L(v,w)$. The relative position of the distinct hyperplanes is determined by $|v\cdot w|$ (cf. [@Bog23, §3.1], with the opposite sign of the form):
 
-- $|v\cdot w| < 1$: the hyperplanes meet (@def:replete-full-meet) in the interior of $\HH^n_L$, at dihedral angle $\theta$ with $-v\cdot w = \cos\theta$;
+- $|v\cdot w| < 1$: the hyperplanes meet (@def:replete-full-meet) in the interior of $\HH^n_L$; their smaller unoriented angle $\theta$ satisfies $\cos\theta=|v\cdot w|$;
 
 - $|v\cdot w| = 1$: the hyperplanes are asymptotically parallel, meeting at an ideal point of the boundary $\partial\HH^n_L$;
 
-- $|v\cdot w| > 1$: the hyperplanes are ultra-parallel (divergent), at distance $d$ with $-v\cdot w = \cosh d$.
+- $|v\cdot w| > 1$: the hyperplanes are ultraparallel (divergent), at distance $d$ with $\cosh d=|v\cdot w|$.
 :::
 
 ![Ultraparallel geodesics have a common perpendicular in the hyperbolic plane; asymptotically parallel geodesics meet only at an ideal point. The original sketch shows both in the disc and half-plane models.](/rendered/ultraparallel.jpg){#fig-hyperbolic-parallelism-sketch}
@@ -197,18 +197,30 @@ A *simple system* is a set of roots whose mirrors (@not:hyperbolic-polytope-sett
 
 The *Coxeter--Vinberg diagram* of a hyperbolic (@def:definiteness) Coxeter polytope (@def:coxeter-polytope) is a graph whose vertices correspond to the simple roots $r_i$ (equivalently, to the hyperplanes $H_i = r_i^{\perp}$ bounding the fundamental chamber (@def:weyl-chamber)), and whose edges encode the relative position of the mirrors (@not:hyperbolic-polytope-setting) $H_i, H_j$ through the normalized pairing
 $$
-g_{ij} \definedas \frac{r_i\cdot r_j}{\sqrt{r_i^2\, r_j^2}} = \cos\!\left(\frac{\pi}{m_{ij}}\right)
-.
+g_{ij} \definedas \frac{r_i\cdot r_j}{\sqrt{r_i^2\, r_j^2}},
+\qquad
+g_{ii}=-1.
 $$
-Edges are drawn according to the following conventions:
+With inward normals chosen so that the chamber is given by $r_i\cdot x\geq0$, the off-diagonal entries are nonnegative. Let $m_{ij}=\operatorname{ord}(s_{r_i}s_{r_j})$ be the Coxeter-matrix entries (@def:coxeter-matrix). For $i\neq j$,
+$$
+g_{ij}=
+\begin{cases}
+\cos(\pi/m_{ij}), & H_i,H_j\text{ intersect in }\HH^n_L,\\
+1, & H_i,H_j\text{ are asymptotically parallel},\\
+\cosh d(H_i,H_j), & H_i,H_j\text{ are ultraparallel},
+\end{cases}
+$$
+where $d(H_i,H_j)>0$ in the last case is their distance. In both disjoint cases $m_{ij}=\infty$; the weighted Coxeter--Vinberg diagram retains the distance data absent from the ordinary Coxeter matrix (@prop:bond-invariant-rational for integral roots).
 
-- *omitted* if $m_{ij}\leq 2$ (orthogonal mirrors);
+Edges between distinct vertices are drawn according to the following conventions:
 
-- *multiple (or labeled) lines* if $3\leq m_{ij} < \infty$, when $H_i\intersect H_j$ lies in the interior of $\HH^n$;
+- *omitted* if $m_{ij}=2$ (orthogonal mirrors);
 
-- *thick / bold* if $g_{ij} = 1$, when $H_i\intersect H_j$ lies on the boundary $\partial\HH^n$ (asymptotically parallel mirrors);
+- *multiple (or labeled) lines* if $3\leq m_{ij}<\infty$, when the mirrors intersect in the interior of $\HH^n_L$;
 
-- *dotted* if $g_{ij} > 1$ (ultra-parallel mirrors).
+- *thick / bold* if $g_{ij}=1$ (asymptotically parallel mirrors);
+
+- *dotted*, with weight $g_{ij}=\cosh d(H_i,H_j)>1$, for ultraparallel mirrors.
 
 For $2$-elementary lattices, vertices are drawn *white* for short roots ($v^2 = -2$, @def:2elementary-roots) and *black* for long roots ($v^2 = -4$).
 :::
