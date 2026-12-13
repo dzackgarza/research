@@ -251,12 +251,12 @@ This is the group denoted $O^+(L)$ in [@Daw22, §1.3]. The subscript distinguish
 
 ::: {.definition #def:period-component-character title="Period-component character" defines="period-component character; type-IV period domain; $\Omega_L$; $\chi_{\mathrm{per}}$"}
 
-Let $L$ have signature (@def:signature) $(2,n)$, with $n\geq1$, and let $b$ be its bilinear form. Its type-IV period domain is
+Let $L$ have signature (@def:signature) $(2,n)$, with $n\geq0$, and let $b$ be its bilinear form. Its type-IV period domain is
 $$
 \Omega_L=\{[\omega]\in\mathbb P(L\otimes\mathbb C):
 b(\omega,\omega)=0,\ b(\omega,\bar\omega)>0\}.
 $$
-The map $[\omega]\mapsto\langle\operatorname{Re}\omega,\operatorname{Im}\omega\rangle$, with this ordered orientation (@def:free-module-orientation), identifies it with the space of oriented positive-definite real two-planes. It has two connected components. The action on them defines
+The map $[\omega]\mapsto\langle\operatorname{Re}\omega,\operatorname{Im}\omega\rangle$, with this ordered orientation (@def:free-module-orientation), identifies it with the space of oriented positive-definite real two-planes. It has two connected components (two points when $n=0$). The action on them defines
 $\chi_{\mathrm{per}}\colon O(L)\to\{+1,-1\}$, where $+1$ means that each component is preserved.
 :::
 
@@ -461,4 +461,202 @@ $$
 \qquad
 \operatorname{Stab}_{\Gamma_P}(\Omega_T^+)=\widetilde O_{\mathrm{sp}}^+(T).
 $$
-The first equality is [@Dol96, Proposition 3.3]; the second follows by intersecting with the period-component stabilizer. Dolgachev's ample lattice-polarized period space is the complement of the root hyperplanes in $\Omega_T$, modulo $\Gamma_P$ [@Dol96, §3, Corollary 3.2 and the discussion following Proposition 3.3].
+The first equality is [@Dol96, Proposition 3.3]; the second follows by intersecting with the period-component stabilizer.
+
+Fix an open Weyl chamber $C=C(P)^+$ in a component of the positive cone of $P_{\mathbb R}$ as in @def:lattice-polarization-k3. For a period $z\in\Omega_T$ put $N_z=\Lambda_{\mathrm{K3}}\cap z^\perp$. For $w\in T_{\mathbb Q}$ of negative square let $H_w=\{z\in\Omega_T:(z,w)=0\}$, and set
+$$
+B=\Omega_T\setminus\bigcup_{\substack{r\in T\\r^2=-2}}H_r.
+$$
+A marking of a $P$-polarized surface is an isometry of its integral second cohomology with $\Lambda_{\mathrm{K3}}$ identifying the specified embedding of $P$ with the fixed embedding.
+
+::: {.theorem #thm:k3-ample-period-chamber-gluing title="Ample lattice-polarized K3 period spaces"}
+
+Let $\mathcal F_C$ denote the analytic moduli stack of pairs $(X,j)$ of the fixed primitive embedding type satisfying $j(C\cap P)\cap\operatorname{Amp}(X)\ne\varnothing$, and let $\mathcal F_h$ be the analogous stack for a fixed @term:def:very-irrational-vector $h\in C$ with $j_{\mathbb R}(h)$ ample.
+
+1. The marked period map for $\mathcal F_h$ is an isomorphism onto $B$, and $\mathcal F_h\simeq[B/\Gamma_P]$.
+2. Choose a @term:def:very-irrational-vector $h_i$ in each @term:def:small-cone-k3 of $C$. The marked space $Y_C$ for $\mathcal F_C$ is obtained by gluing copies $B_i=B$ along the identity on the open subsets
+$$
+B_{ij}=B\setminus
+\bigcup_{\substack{\beta\in\Lambda_{\mathrm{K3}},\ \beta^2=-2\\
+(\beta,h_i)(\beta,h_j)<0,\ \beta_T^2<0}}
+H_{\beta_T},
+$$
+where $\beta_T$ denotes rational orthogonal projection to $T$. Its period map $Y_C\to B$ is locally an isomorphism, and $\mathcal F_C\simeq[Y_C/\Gamma_P]$.
+3. At $z\notin B$ the ample fiber is empty. At $z\in B$ the marked fiber is the set of connected components of
+$$
+C\setminus\bigcup_{\substack{\beta\in N_z\\\beta^2=-2}}\beta^\perp .
+$$
+The same set parametrizes geometric isomorphism classes of pointwise $P$-labelled pairs over the arithmetic period class of $z$.
+4. Every morphism from $Y_C$ to a separated complex analytic space factors uniquely through $Y_C\to B$. The analogous assertion for its coarse analytic quotient holds with target $\Gamma_P\backslash B$. If a fiber of $Y_C\to B$ has more than one point, $Y_C$ is nonseparated.
+
+For the fixed-vector problem on one component $B^+=B\cap\Omega_T^+$ the quotient is $[B^+/\widetilde O_{\mathrm{sp}}^+(T)]$. This presents the entire fixed-vector stack if $\Gamma_P$ exchanges the two period components; otherwise the two component quotients are separate. The same component convention applies to $Y_C$.
+:::
+
+::: {.proof}
+
+Since $P$ contains a positive vector, a marked K3 surface with period in $\Omega_T$ is projective and has hyperbolic Néron–Severi lattice $N_z$. An algebraic root perpendicular to $P$ is effective up to sign and precludes ampleness of any class in $P_{\mathbb R}$. In its absence, each full open root chamber of $N_z$ in the positive component containing $C$ that meets $C$ determines a marked isomorphism class, by period surjectivity and the strong Torelli theorem with its Weyl-chamber description [@AE25, Theorems 3.4, 3.12 and Corollary 3.13]. The intersections of full chambers with $C$ are convex and relatively open; each nonempty intersection contains an integral positive class after rescaling a rational vector. They are exactly the components in (3): every root has constant sign on a component, and different full chambers have different root signs. A change of marking in $\Gamma(P)$ fixes every vector of $C$ and therefore preserves each intersection with $C$ under transport. In particular its period stabilizer cannot identify distinct components. This proves (3) for geometric points, without taking a quotient by $O(P)$.
+
+For fixed very irrational $h$ the marked quasipolarized space is smooth, with an étale period map whose fiber is a torsor under the Weyl group of the transverse algebraic roots. Its ample locus is isomorphic to $B$ [@AE25, Theorem 4.7 and Corollary 4.8]. The change-of-marking quotient gives (1) [@AE25, Theorem 4.22; @BBV25, Theorems 5.5–5.6]. The restriction to the ample locus is essential: the quasipolarized stack is the quotient of the marked quasipolarized space, not in general the quotient of $\Omega_T$.
+
+The small-cone decomposition is locally finite and the ample condition is constant within a small cone for a fixed surface of the prescribed embedding type [@AE25, Propositions 4.14 and 4.17]. Thus the condition for $h_i$ is equivalent to ampleness of any one integral class in that small cone, an open condition on families. Every full chamber meeting $C$ contains a small cone, since its intersection with $C$ is open, the small-cone walls are locally finite, and each small cone is disjoint from every eligible root mirror. The fixed-vector charts therefore cover the functor in (2).
+
+At a period of $B$, the chambers containing $h_i$ and $h_j$ coincide precisely when no algebraic root separates the two vectors. Roots in $P$ cannot separate them, and no algebraic root is perpendicular to $P$. A separating algebraic root has nonzero projections $\beta_P\in P^\vee$ and $\beta_T\in T^\vee$, each of negative square, since the first projection is perpendicular to a positive vector of $C$ and the second to the period's positive two-plane. Conversely a root in the union defining $B_{ij}$ is algebraic on $H_{\beta_T}$ and separates $h_i$ and $h_j$. No endpoint is on a root mirror by very irrationality and the definition of $B$. This proves the overlap formula.
+
+The union in that formula is locally finite. The separating projection $\beta_P$ has $-2<\beta_P^2<0$ and is perpendicular to some point of the compact segment joining $h_i$ and $h_j$ in the positive cone. Negative definiteness on the perpendicular spaces, uniformly over the segment, bounds its Euclidean norm. For $\beta_T$, whose square also lies in $(-2,0)$, the same argument over any compact family of positive two-planes in $\Omega_T$ bounds its Euclidean norm when its hyperplane meets that family. Both dual lattices are discrete, so only finitely many pairs of projections contribute on a compact subset. Every such hyperplane is proper, hence $B_{ij}$ is open dense in $B$.
+
+The charts represent the corresponding marked open subfunctors, and the universal marked families agree on their overlaps by the fine marked moduli property [@AE25, Theorem 4.7]. Their unique marked isomorphisms satisfy the cocycle condition. Gluing therefore represents the entire marked functor. The action of $\Gamma(P)$ fixes the polarization lattice pointwise, so each chart is invariant and the action on each chart is its restriction action on $B$. Forgetting the full marking gives the quotient in (2). Restriction to a period component gives the stated stabilizer and component convention.
+
+If two distinct points lie over $z$, their chart neighborhoods meet over the dense intersection $B_{ij}$ and cannot be separated. A map to a separated analytic space restricts to maps from the copies of $B$ agreeing on the dense open overlaps. These restrictions agree everywhere by separatedness and reducedness, so they define the unique map from $B$. For the coarse quotient the common restriction is $\Gamma_P$-invariant and descends to the analytic quotient. This proves (4).
+:::
+
+For rank one there is only one positive ray in the chosen positive component, and every positive vector lies in the same small cone. Thus the two ample predicates have the same period presentation in rank one. In higher rank they can differ even over the open root complement [@AE25, Remarks 4.3, 4.10 and 4.24]. The following calculations determine the chamber fibers in explicit embedding types.
+
+::: {.proposition #prop:un-ample-period-fibers title="Ample period fibers for $U(n)$"}
+
+For $n\geq2$, fix a primitive embedding $P=U(n)\hookrightarrow\Lambda_{\mathrm{K3}}$ with basis $e,f$, $e^2=f^2=0$, $(e,f)=n$, and take $C=\{xe+yf:x,y>0\}$. Let $\gamma:A_P\to A_T$ be the discriminant anti-isometry of unimodular gluing, so $\Lambda_{\mathrm{K3}}\subset P^\vee\oplus T^\vee$ is defined by the graph of $\gamma$.
+For $z\in B$, set
+$$
+S_z=\left\{\frac vu:
+\begin{array}{l}
+u,v\in\mathbb Z_{>0},\ uv<n,\ \exists w\in T^\vee\cap z^\perp,\\
+w^2=-2+\frac{2uv}{n},\quad
+[w]=\gamma\left[\frac{-ve+uf}{n}\right]
+\end{array}\right\}.
+$$
+The fiber of $\mathcal F_C$ over the arithmetic period class of $z$ has exactly $1+|S_z|$ geometric isomorphism classes, and
+$$
+1+|S_z|\leq 1+\sum_{m=1}^{n-1}2^{\omega(m)},
+$$
+where $\omega(m)$ counts distinct prime divisors. The fiber outside $B$ is empty.
+:::
+
+::: {.proof}
+
+The lattice $P$ has no roots because its squares are multiples of $2n$. For a root $\beta\in N_z$ whose hyperplane meets $C$, change its sign so that $u=(\beta,e)>0$ and $v=-(\beta,f)>0$. Write its orthogonal projections as
+$$
+\begin{aligned}
+p&=\frac{-ve+uf}{n}, & p^2&=-\frac{2uv}{n},\\
+w&=\beta-p, & w^2&=-2+\frac{2uv}{n}.
+\end{aligned}
+$$
+Primitivity and the absence of roots in $P$ imply $w\ne0$. Since $N_{z,\mathbb R}\cap T_{\mathbb R}$ is negative definite, $uv<n$ (cf. [@AE25, Example 4.12]). The discriminant-graph condition is precisely integrality of $p+w$ in the unimodular overlattice. Conversely a pair $p,w$ satisfying these conditions yields an algebraic root with wall $x/y=v/u$. Projectivizing $C$ thus gives the positive interval cut by the distinct slopes in $S_z$. The count follows from @thm:k3-ample-period-chamber-gluing(3). Each eligible slope has a unique coprime pair of positive numerator and denominator with product $m<n$. The number of coprime ordered factorizations of $m$ is $2^{\omega(m)}$, obtained by assigning each prime power of $m$ to exactly one factor.
+:::
+
+::: {.example #ex:u2-ample-period-two-point title="Two ample $U(2)$-polarizations with the same period"}
+
+In $\Lambda_{\mathrm{K3}}=U^{\oplus3}\oplus E_8(-1)^{\oplus2}$ with hyperbolic bases $e_i,f_i$, embed $U(2)$ by $e=e_1+e_2$, $f=f_1+f_2$. Set $\delta=e_1-f_1$ and $N=\langle e,f,\delta\rangle$. In this basis
+$$
+\operatorname{Gram}(N)=
+\begin{pmatrix}0&2&-1\\2&0&1\\-1&1&-2\end{pmatrix},
+\qquad
+\det N=4,\qquad
+N\cap T=\mathbb Z(2\delta-e+f).
+$$
+The last generator has square $-4$. Both $P$ and $N$ are primitive: the coefficients of a rational combination $ae+bf+c\delta$ in the first two hyperbolic planes are $(a+c,b-c,a,b)$, and integrality forces $a,b,c$ to be integers. The projection of $\delta$ to $P_{\mathbb Q}$ has square $-1$ and its transverse projection also has square $-1$, so $N$ has signature $(1,2)$.
+
+Choose a very general period of $\Omega_{N^\perp}$. The domain is nonempty by signature $(2,17)$, and outside the countably many proper extra algebraic hyperplanes, primitivity gives $N_z=N$. Period surjectivity realizes this lattice as the Néron–Severi lattice [@AE25, Theorem 3.12]. There are no transverse roots. By @prop:un-ample-period-fibers only the pair $u=v=1$ is eligible, and $\delta$ gives the wall $x=y$. The fiber therefore has exactly two points, even after quotienting by the pointwise marking stabilizer.
+
+In fact for this embedding, put $w_0=\delta-(e-f)/2\in T^\vee$, so $w_0^2=-1$ and $2w_0\in T$. Over $B$ the two-point fibers occur exactly on
+$$
+B\cap\bigcup_{\substack{w\in T^\vee,\ w^2=-1\\[w]=[w_0]\in A_T}}H_w .
+$$
+Every root normalized as in @prop:un-ample-period-fibers has $P$-projection $(-e+f)/2$; subtracting $-\delta$ shows that its transverse projection is congruent to $-w_0$ modulo $T$. Conversely $(-e+f)/2+w$ for any such $w$ differs from $-\delta$ by a vector of $T$, and has square $-2$. Since $[w_0]=[-w_0]$, this is precisely the discriminant-class condition. Off the indicated union the fiber has one point.
+:::
+
+::: {.proposition #prop:un-ample-wall-realization title="Realizing wall slopes for $U(n)$"}
+
+For $n\geq2$, fix the primitive embedding $P=U(n)$ defined by $e=e_1$ and $f=nf_1+e_2$. Every slope $v/u$ with $u,v\in\mathbb Z_{>0}$ coprime and $uv<n$ occurs on $B$.
+
+More precisely, put $\delta=uf_1-vf_2+e_3-f_3$, $N=P+\mathbb Z\delta$ and $w=\delta-(-ve+uf)/n$. At a very general period of $\Omega_{N^\perp}$, the set of slopes is
+$$
+\left\{\frac{v'}{u'}:
+\begin{array}{l}
+c\in\mathbb Z,\quad 0<c^2(n-uv)<n,\quad 1\leq u',v'<n,\\
+u'\equiv cu\pmod n,\quad v'\equiv cv\pmod n,\quad
+u'v'=n-c^2(n-uv)
+\end{array}\right\}.
+$$
+:::
+
+::: {.proof}
+
+The coefficients at $e_3,e_2,e_1$ recover in that order the coefficients of $\delta,f,e$ in any rational combination, proving primitivity of $P$ and $N$. We have
+$$
+\begin{aligned}
+\delta^2&=-2, &(\delta,e)&=u, &(\delta,f)&=-v,\\
+w^2&=-2(n-uv)/n,\qquad&
+N\cap T&=\mathbb Z(nw), &(nw)^2&=-2n(n-uv).
+\end{aligned}
+$$
+Indeed $Ae+Bf+c\delta\in T$ is equivalent to $nB=-cu$ and $nA=cv$, which force $n\mid c$ by coprimality of $u,v$. Since $(nw)^2\leq-4$, there are no transverse roots at a very general period with $N_z=N$, obtained as in @ex:u2-ample-period-two-point since $N$ has signature $(1,2)$. The root $\delta$ realizes the prescribed slope.
+
+Normalize the sign of any root $Ae+Bf+c\delta$ meeting $C$ as in @prop:un-ample-period-fibers. Its pairings are $u'=nB+cu>0$ and $v'=-nA+cv>0$, and its transverse projection is $cw$. Substituting into the square identity gives
+$$
+-\frac{2u'v'}{n}-\frac{2c^2(n-uv)}{n}=-2.
+$$
+Thus $0<c^2(n-uv)<n$ and $1\leq u',v'<n$. For each such $c$ there is at most one candidate pair in that range, determined by the two residues. Conversely the congruences recover integral $A,B$ and the product identity guarantees a root. Counting distinct ratios gives the exact set of slopes at this period.
+:::
+
+::: {.example #ex:u7-ample-period-three-point title="Three ample pairs on a single Heegner hyperplane"}
+
+Use @prop:un-ample-wall-realization with $n=7,u=2,v=3$. Then
+$$
+\operatorname{Gram}(N)=
+\begin{pmatrix}0&7&2\\7&0&-3\\2&-3&-2\end{pmatrix},
+\quad
+\det N=14,\quad
+N\cap T=\mathbb Z(7w),\quad (7w)^2=-14 .
+$$
+Only $c=\pm1,\pm2$ are eligible. For $c=1,-1,2,-2$ the candidate pairs $(u',v')$ are respectively $(2,3),(5,4),(4,6),(3,1)$. The product condition $u'v'=7-c^2$ leaves $(2,3)$ and $(3,1)$, corresponding to the roots $\delta$ and $-e+f-2\delta$. The walls have slopes $3/2$ and $1/3$; their transverse projections $w$ and $-2w$ define the same period hyperplane. Thus at a very general point of $H_w$ the fiber has exactly three geometric isomorphism classes of ample $U(7)$-labelled K3 surfaces. The number of distinct period hyperplanes alone does not determine the fiber cardinality.
+:::
+
+::: {.example #ex:anisotropic-ample-period-infinite title="An infinite ample fiber and a Pell equation"}
+
+In the same K3 lattice take
+$$
+\begin{aligned}
+u&=e_1+2f_1,& v&=e_2-4f_2,& \delta&=2f_2+e_3-f_3,\\
+P&=\langle u,v\rangle,& N&=\langle u,v,\delta\rangle .
+\end{aligned}
+$$
+The Gram matrices and determinant are
+$$
+\operatorname{Gram}(P)=\operatorname{diag}(4,-8),\qquad
+\operatorname{Gram}(N)=
+\begin{pmatrix}4&0&0\\0&-8&2\\0&2&-2\end{pmatrix},
+\qquad \det N=48.
+$$
+The coefficients at $e_1,e_2,e_3$ show that $P$ and $N$ are primitive. Put $w=\delta+v/4\in T^\vee$. Then $w^2=-3/2$ and the orthogonality equations give
+$$
+N\cap T=\mathbb Z(4w)=\mathbb Z(4\delta+v),\qquad (4w)^2=-24 .
+$$
+The positive component $C=\{xu+yv:x>0,\ |y|<x/\sqrt2\}$ is a full Weyl chamber, since $P$ has no roots. At a very general period of $\Omega_{N^\perp}$ we have $N_z=N$ as in @ex:u2-ample-period-two-point, since $N$ has signature $(1,2)$. In particular the period is in $B$.
+
+A root $\beta=au+bv+c\delta$ meeting $C$ has negative $P$-projection, whose square is $-2+3c^2/2$. Therefore $c=\pm1$ (the value $c=0$ is excluded by rootlessness of $P$). Change sign to take $c=1$. The root-square identity and wall equation become
+$$
+\begin{aligned}
+a^2&=2b^2-b,\\
+t^2-8a^2&=1,\quad t=4b-1\equiv-1\pmod4,\\
+y/x&=2a/t.
+\end{aligned}
+$$
+Conversely every such Pell solution gives a root with negative $P$-projection, hence a wall in $C$.
+
+The Pell generator theorem is classical [@IR98, §17.5]; see also the formal statement [`Pell.IsFundamental.eq_zpow_or_neg_zpow`](https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/Pell.html#Pell.IsFundamental.eq_zpow_or_neg_zpow). The following is a direct proof for this particular arithmetic equation, not a formal verification of the geometric argument. Write $\varepsilon=3+\sqrt8$. The norm-one elements $t+a\sqrt8$ are exactly $\pm\varepsilon^k$ for $k\in\mathbb Z$: if $\alpha=t+a\sqrt8>0$ has norm one, multiply it by a suitable integral power of $\varepsilon$ to obtain $\eta=p+q\sqrt8$ with $1\leq\eta<\varepsilon$. Then $p=(\eta+\eta^{-1})/2\in[1,3)$ is integral. The value $p=2$ is impossible since it would give $8q^2=3$, and $p=1$ forces $q=0$. Negative norm-one elements follow by multiplication by $-1$. Each solution has odd $t$, so exactly one common sign of its two coefficients gives $t\equiv-1\pmod4$. The wall slopes are consequently
+$$
+r_k=\frac{1}{\sqrt2}
+\frac{\varepsilon^k-\varepsilon^{-k}}{\varepsilon^k+\varepsilon^{-k}},
+\qquad k\in\mathbb Z .
+$$
+They are strictly increasing with limits $-1/\sqrt2$ and $1/\sqrt2$ at the two ends. The restricted root arrangement therefore has precisely the projective chamber intervals $(r_k,r_{k+1})$. By @thm:k3-ample-period-chamber-gluing(3), the ample fiber at this very general period consists of countably infinitely many geometric isomorphism classes, indexed by $\mathbb Z$. At every period of $H_w\cap B$ the displayed roots are still algebraic, so the fiber is infinite there as well, though additional roots can subdivide the intervals. Infinite small-cone decompositions and infinite fibers for the large-chamber ample predicate are discussed in [@AE25, Example 4.13, Proposition 4.14 and Remark 4.24].
+:::
+
+::: {.corollary #cor:k3-large-chamber-not-quasicompact title="Failure of quasi-compactness for the large-chamber ample moduli"}
+
+For the anisotropic $P$ and $C$ of @ex:anisotropic-ample-period-infinite, the algebraic moduli stack of primitive $P$-polarizations satisfying the ample predicate of @def:lattice-polarization-k3 over $\mathbb C$ is not quasi-compact, even on the fixed embedding-type locus. Its coarse algebraic space is not quasi-compact either.
+:::
+
+::: {.proof}
+
+For the choice of allowed ample classes $C$, the algebraic moduli stack is locally of finite type and quasi-separated, with finite inertia; its primitive locus is open [@BBV25, Lemma 2.10, Theorem 2.11 and Proposition 2.12]. It has the Zariski open cover by the conditions $j(h)$ ample for $h\in C\cap P$. Each of these opens contains at most one point of the infinite fiber in @ex:anisotropic-ample-period-infinite, since $h$ either lies on a wall or belongs to one of its chamber intervals. Consequently no finite subfamily covers the stack, or its fixed embedding-type locus. The coarse morphism induces a homeomorphism on underlying topological spaces [@BBV25, §2.4], yielding the same conclusion for the coarse space. In particular these spaces need not be of finite type over $\mathbb C$.
+:::

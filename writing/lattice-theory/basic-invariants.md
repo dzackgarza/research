@@ -144,9 +144,24 @@ For a K3 surface (@def:k3-surface) the ample cone is that of @def:ample-cone.
 
 Let $M$ be a lattice of signature (@def:signature) $(1,t)$ and $X$ a K3 surface (@def:k3-surface).
 A *lattice polarization* of $X$ by $M$ is a primitive embedding $j\colon M\hookrightarrow\operatorname{Pic}(X)$ (@def:primitive-embedding); the pair $(X,j)$ is an *$M$-polarized K3 surface*.
-Let $C(M)^{+}$ be the set of vectors of $M$ in the positive cone (@not:reflection-groups-sign-convention) of $M$ that pair positively with a fixed set $\Delta(M)^{+}$ of positive roots, the vectors of norm (@not:lattice-basic-invariants) $-2$.
-The polarization is *ample* when $j(C(M)^{+})$ contains an ample class [@Dol96, §1, Definition].
+Fix a component of the positive cone (@not:reflection-groups-sign-convention) in $M_{\bR}$ and a set $\Delta(M)^{+}$ of positive roots, the vectors of norm (@not:lattice-basic-invariants) $-2$. Write $C(M)^{+}$ for the open real Weyl chamber of that component defined by positive pairings with $\Delta(M)^{+}$; its integral points $C(M)^{+}\cap M$ are Dolgachev’s original set of polarization vectors.
+The polarization is *ample* when $j(C(M)^{+}\cap M)$ contains an ample class [@Dol96, §1, Definition].
 :::
+
+::: {.definition #def:small-cone-k3 title="Small cones" defines="small cone; plural|small cones"}
+
+Fix a primitive embedding of $M$ into the K3 lattice $\Lambda_{\mathrm{K3}}$. The @term:def:small-cone-k3/plural are the connected components of the positive cone in $M_{\bR}$ after removing the restrictions of the hyperplanes $\beta^\perp$ for roots $\beta\in\Lambda_{\mathrm{K3}}\setminus M^\perp$ for which $\langle M,\beta\rangle$ is nondegenerate of signature $(1,s)$ for some $s\geq0$ [@AE25, Definition 4.9].
+:::
+
+::: {.definition #def:very-irrational-vector title="Very irrational vector" defines="very irrational vector"}
+A @term:def:very-irrational-vector is a vector $h\in M_{\bR}$ that lies in no proper rational hyperplane of $M_{\bR}$ [@AE25, Definition 4.1].
+:::
+
+::: {.definition #def:fixed-vector-k3-polarization title="Fixed-vector K3 polarization" defines="fixed-vector K3 polarization; ample fixed-vector K3 polarization; quasipolarized fixed-vector K3 polarization"}
+Fix a @term:def:small-cone-k3 $\sigma\subset C(M)^{+}$ and a @term:def:very-irrational-vector $h\in\sigma$. For the chosen primitive embedding type, a @term:def:fixed-vector-k3-polarization (an $(M,h)$-polarization) is the lattice polarization $j$ of @def:lattice-polarization-k3 with this fixed choice of $h$. It is an @term:def:fixed-vector-k3-polarization/ample-fixed-vector-k3-polarization if $j_{\bR}(h)$ is ample and a @term:def:fixed-vector-k3-polarization/quasipolarized-fixed-vector-k3-polarization if $j_{\bR}(h)$ is big and nef, with the conditions on real classes as in [@AE25, Definitions 4.1–4.2].
+:::
+
+For a @term:def:fixed-vector-k3-polarization, the ample condition depends only on $\sigma$ [@AE25, Proposition 4.17; @BBV25, Proposition 3.8]. The ample predicate of @def:lattice-polarization-k3 instead allows the choice of an ample class to vary over the entire chamber $C(M)^{+}$. The period presentations of the two functors are given in @thm:k3-ample-period-chamber-gluing.
 
 ::: {.definition #def:polarization-vector title="Polarization vector" defines="polarization vector"}
 
