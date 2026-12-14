@@ -99,9 +99,9 @@ $$
 t(v,w) \definedas \frac{4\,\beta_L(v,w)^2}{v^2\, w^2} = 4\,g_{vw}^2 ,
 $$
 where $g_{vw}$ is the normalized pairing of @def:coxeter-vinberg-diagram.
-For a bond of Coxeter exponent (@def:coxeter-exponent) (@def:coxeter-matrix) $m$ one has $t = 4\cos^2(\pi/m)$, so
+For a bond with Coxeter-matrix entry (@def:coxeter-matrix) $m_{ij}=\operatorname{ord}(s_i s_j)$ one has $t = 4\cos^2(\pi/m_{ij})$, so
 $$
-m = 2,\ 3,\ 4,\ 6,\ \infty
+m_{ij} = 2,\ 3,\ 4,\ 6,\ \infty
 \quad\longleftrightarrow\quad
 t = 0,\ 1,\ 2,\ 3,\ 4 ,
 $$
@@ -111,13 +111,13 @@ and $t > 4$ is the ultraparallel case, with $t = 4\cosh^2 d$ for $d$ the distanc
 ::: {.proposition #prop:bond-invariant-rational title="The bond invariant is rational"}
 
 Let $v,w$ be roots of an integral lattice $L$ with $v^2,w^2\neq0$.
-Then $t(v,w)\in\QQ$, and $v,w$ do not span a bond of Coxeter exponent (@def:coxeter-exponent) (@def:coxeter-matrix) $5$.
+Then $t(v,w)\in\QQ$, and $v,w$ do not span a bond with Coxeter-matrix entry (@def:coxeter-matrix) $m_{ij}=5$.
 For $v^2 = -2$, $w^2 = -4$ and $\beta_L(v,w) = \pm1$ the normalized pairing $g_{vw} = \pm1/(2\sqrt2)$ is irrational.
 :::
 
 ::: {.proof}
 
 The numbers $\beta_L(v,w)$, $v^2$ and $w^2$ are integers, so $t(v,w)\in\QQ$ by @def:bond-invariant.
-A bond of exponent $5$ has $t = 4\cos^2(\pi/5) = (3+\sqrt5)/2$, because $\cos(\pi/5) = (1+\sqrt5)/4$, and this value is irrational.
+A bond with $m_{ij}=5$ has $t = 4\cos^2(\pi/5) = (3+\sqrt5)/2$, because $\cos(\pi/5) = (1+\sqrt5)/4$, and this value is irrational.
 For the last statement, $g_{vw} = \beta_L(v,w)/\sqrt{v^2w^2} = \pm1/\sqrt8$.
 :::
