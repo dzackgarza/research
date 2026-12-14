@@ -72,6 +72,8 @@ L(i)=\{x\in L:b(x,L)\subset p^iR\},\qquad
 F_i=(L(i)+pL)/pL,\qquad
 V_i=F_i/F_{i+1}.
 $$
+These are the intrinsic Jordan graded spaces of Simon Brandhorst and Davide Cesare Veniani, [*Hensel lifting algorithms for quadratic forms*, arXiv:2303.11981v2, Definition 5.2 and Remark 5.3, p. 20](https://arxiv.org/pdf/2303.11981#page=20): their $H_i=L(i)+pL$ gives $\rho_i(L)=V_i$. They prove surjectivity of the graded action in Proposition 5.4. The character identities below are obtained from this structure and reflection parity in the normalization of @def:spinor-norm.
+
 For representatives in $L(i)$ the formula $b_i=p^{-i}b\bmod p$ induces a nondegenerate symmetric form on $V_i$. Every $g\in\Orth(L)$ induces $g_i\in\Orth(V_i,b_i)$. Write $\epsilon_i=0$ or $1$ according as $\det g_i=1$ or $-1$, and let $\iota:k^\times/k^{\times2}\to R^\times/R^{\times2}$ be the map given by any unit lift. With the normalized spinor norms of @def:spinor-norm,
 $$
 \det g=\prod_i\det g_i,\qquad
@@ -92,12 +94,12 @@ These formulas also prove that changes of representatives by $L(i+1)$ or $pL\cap
 
 By Cartan--Dieudonne, each $g_i$ is a product of anisotropic reflections. Lift the reflecting vectors to $U_i$; they have unit norm. Their reflections extend integrally by the identity on the other Jordan constituents. Thus $\Orth(L)\to\prod_i\Orth(V_i)$ is onto. A reflection lifted at scale $i$ has local spinor class $[p]^i$ times the lift of its normalized residue spinor class. Unit lifts define the same square class because $1+pR$ consists of squares by Hensel's lemma. Reflection parity is $\epsilon_i$.
 
-The kernel $N$ of the graded action is pro-$p$. Its reduction modulo $p$ is block-unitriangular for the filtration, and successive congruence kernels are subgroups of additive matrix groups over $k$. Every element of $N$ has a square root in $N$: in the closure of its cyclic subgroup, the compatible cyclic finite $p$-group quotients have unique square roots. Both the determinant and spinor characters have exponent-two targets, so they vanish on $N$. Comparing $g$ with a product of the lifted reflections gives both formulas.
+Brandhorst and Veniani describe the graded-action kernel and its congruence filtration in the same paper, pp. 23–24. At odd $p$ this kernel $N$ is pro-$p$. Its reduction modulo $p$ is block-unitriangular for the filtration, and successive congruence kernels are subgroups of additive matrix groups over $k$. Every element of $N$ has a square root in $N$: in the closure of its cyclic subgroup, the compatible cyclic finite $p$-group quotients have unique square roots. Both the determinant and spinor characters have exponent-two targets, so they vanish on $N$. Comparing $g$ with a product of the lifted reflections gives both formulas.
 :::
 
 ::: {.corollary #cor:odd-prime-discriminant-kernel-character title="Character image of the local discriminant kernel"}
 
-Let $A=L^\#/L$ and $\widetilde\Orth(L)=\ker(\Orth(L)\to\Aut(A))$. Its determinant--spinor image is exactly
+Let $A=L^\#/L$ and $\widetilde\Orth(L)=\ker(\Orth(L)\to\Aut(A))$. Rick Miranda and David R. Morrison [@MM09, Ch. VII, Theorem 9.3, p. 170] compute its determinant--spinor image in all three cases of the rank of the unimodular constituent. In their convention a reflection has spinor class $[b(w,w)/2]$; to use @def:spinor-norm multiply the spinor class by $[-1]$ when the determinant is $-1$. In the notation of the preceding proposition, their classification reads
 $$
 \{(\det u,\iota(\spinornorm_k(u))):u\in\Orth(V_0,b_0)\}.
 $$

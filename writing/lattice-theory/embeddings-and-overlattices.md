@@ -557,6 +557,8 @@ For odd $p$, let $\mathcal C$ be the groupoid of finite free $\ZZ_p$-modules wit
 
 ::: {.proposition #prop:canonical-jordan-graded-functor title="Intrinsic Jordan graded spaces and the exact congruence kernels"}
 
+The intrinsic graded spaces are those of Simon Brandhorst and Davide Cesare Veniani, [*Hensel lifting algorithms for quadratic forms*, arXiv:2303.11981v2, Definition 5.2 and Remark 5.3, p. 20](https://arxiv.org/pdf/2303.11981v2#page=20). In their notation $H_i=(p^iL^\vee\cap L)+pL=L(i)+pL$ and $\rho_i(L)=H_i/H_{i+1}=V_i$. Their Proposition 5.4 establishes surjectivity of the graded orthogonal action; the congruence filtration on pp. 23–24 gives the finite $p$-group kernels below. We use these constructions in the symmetric monoidal groupoid setting.
+
 The formulas
 $$
 L(i)=\{x\in L:b(x,L)\subset p^i\ZZ_p\},\quad
@@ -587,8 +589,10 @@ F_i=\bigoplus_{a\ge i}U_a/pU_a,\quad
 $$
 Thus the forms are nonsingular. The construction uses only the pairing, so is natural under every isometry and under orthogonal sum. Odd-prime constituent classification gives the bijection on isometry classes; any finite list of residue forms lifts by lifting symmetric Gram matrices with unit determinants.
 
-Every residue isometry of a unimodular Gram matrix lifts integrally. Indeed, if $P_m^{\mathsf T}AP_m=A+p^mE$, replace $P_m$ by $P_m(I+p^mX)$ with
+The lifting argument is the odd-prime unimodular Hensel correction of Brandhorst–Veniani, [Algorithm 1 and its proof, pp. 13–14](https://arxiv.org/pdf/2303.11981v2#page=13), here written with column vectors and a one-step precision increase. Every residue isometry of a unimodular Gram matrix lifts integrally. Indeed, if $P_m^{\mathsf T}AP_m=A+p^mE$, replace $P_m$ by $P_m(I+p^mX)$ with
 $X=-\tfrac12A^{-1}E\bmod p$; this corrects the error modulo $p^{m+1}$. The compatible corrections converge in $\ZZ_p$. Apply this blockwise in a chosen Jordan decomposition to prove surjectivity on automorphism groups.
+
+The following is the odd-prime specialization of the congruence filtration of Brandhorst–Veniani, [pp. 23–24](https://arxiv.org/pdf/2303.11981v2#page=23): their $K_0$ is the kernel of the graded action and their $K_n$ the kernel of reduction modulo $p^n$, so $N_n(L)=K_0/K_n$.
 
 At level one, an isometry in the kernel preserves $F_\bullet$ and acts identically on every graded quotient. In a filtration-adapted basis it belongs to a finite unitriangular $p$-group. For general $n$, the kernel of $GL(L/p^nL)\to GL(L/pL)$ has a filtration by additive matrix groups over $\mathbf F_p$. Combining the two observations gives the asserted finite $p$-kernel. The full integral kernel is their inverse limit as a profinite group, because the integral isometry group is closed in $GL(L)$.
 :::
@@ -616,7 +620,7 @@ The localization inverts multiplication by $p$; it is not $p$-completion.
 
 ::: {.proof}
 
-On each component, @prop:canonical-jordan-graded-functor gives
+Apply the finite-kernel result of Brandhorst–Veniani in @prop:canonical-jordan-graded-functor to the group-completion comparison. On each component, @prop:canonical-jordan-graded-functor gives
 $BN_n\to BG_n\to B\prod_iO(V_i)$. For a finite $p$-group, positive-degree homology over $\ZZ[1/p]$ vanishes: averaging by $|N_n|^{-1}\sum_{g\in N_n}g$ splits the augmentation, making the trivial group-ring module projective. The group-extension homology spectral sequence therefore shows that $BJ_n$ is a $\ZZ[1/p]$-homology equivalence. It is also a bijection on components.
 
 The group-completion theorem localizes homology at the component monoid; its centrality condition holds for symmetric monoidal groupoids [@MS76, Proposition 1]. Thus the group-completed spaces still have the same $\ZZ[1/p]$-homology. Their iterated bar deloopings do as well, by Künneth and the realization spectral sequence. The associated connective spectra therefore have identical stable ordinary homology after inverting $p$. A nonzero connective cofiber would have a first nonzero homotopy group, detected by stable Hurewicz in that degree, a contradiction. This proves the equivalence with $E^\perp(\mathcal D)[1/p]$. Finally $\mathcal D$ is the filtered union of finite products of the residue-form groupoid. Group completion commutes with these filtered colimits and finite products, giving the displayed coproduct of spectra.
