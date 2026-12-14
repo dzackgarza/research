@@ -198,7 +198,7 @@ Let $\mathcal L_{\mathrm{Hdg}}$ be the groupoid of triples $(L,w,\vec a)$, where
 \[
 a_p=a_{w-p},\qquad \sum_{p=0}^w a_p=\operatorname{rank}L.
 \]
-Arrows are lattice isometries preserving $w$ and $\vec a$. Put $s_w=(-1)^{w(w-1)/2}$. The Hodge construction is
+Arrows are invertible lattice isometries preserving $w$ and $\vec a$. Put $s_w=(-1)^{w(w-1)/2}$. The Hodge construction is
 \[
 \begin{aligned}
 \operatorname{Hodge}:
@@ -221,6 +221,8 @@ L_{\CC}=\bigoplus_{p=0}^{w}L_{\CC}^{p,w-p}
 \end{aligned}
 \]
 The isometry $g:L\to L'$ acts by sending every summand to its image under $g_{\CC}$; this preserves the four conditions, including (4) since $g$ is real and preserves $\beta$.
+
+The restriction to isometries is essential. At weight zero with $a_0=1$, the inclusion $(\ZZ,\langle1\rangle)\hookrightarrow(\ZZ^2,\langle1\rangle\perp\langle1\rangle)$ is a form-preserving embedding, but the Hodge locus of the source is a point and that of the target is empty because of the rank condition. There is no map between these loci in that direction.
 
 ## Positivity for the cup-product form
 
@@ -285,6 +287,8 @@ Iteration gives the decomposition and its dimensions. Conjugation interchanges $
 
 The two operations are inverse: for a given decomposition the intersection recovers precisely the $p$-th summand, and for a given flag the direct sums recover $F_p$. Both commute with the complexification of any arrow in $\mathcal L_{\mathrm{Hdg}}$, which commutes with conjugation, sums, and intersections. They are continuous on these subspace loci of fixed dimensions (sum and intersection of constant rank), giving the same parameter space in $\operatorname{Grpd}_\infty$.
 
+Equivalently, let $C$ act on $H^{p,w-p}$ by $i^{2p-w}$. The form $h(v,z)=s_w\beta(Cv,\bar z)$ is Hermitian: different Hodge summands are orthogonal for $h$, and on each summand Hermitian symmetry follows from the parity identities above. Condition (4) is exactly positive definiteness of $h$.
+
 ## Period domains and arithmetic quotients
 
 For a reference flag $F_\bullet^\circ$ satisfying these conditions, put
@@ -298,7 +302,9 @@ D(F_\bullet^\circ):=G(\RR)\cdot F_\bullet^\circ
 \end{aligned}
 \]
 Here $O$ denotes the isometry group of $\beta$ also in odd weight, and $G(\RR)$ is the real subgroup of $G(\CC)$.
-The orbit lies in the full space $\operatorname{Hodge}(L,w,\vec a)$, whose arithmetic quotient is
+The full real isometry group $O(L_{\RR})$ acts transitively on the nonempty Hodge locus. To map one decomposition to another, choose $h$-orthonormal bases on one summand of each conjugate pair and use their conjugates on the other; for a middle summand, choose real orthonormal bases for the positive form $s_w\beta$. The resulting complex linear map commutes with conjugation and preserves $\beta$, since the complementary pairings are determined by $h$ and the fixed phase on each summand. Thus it is the complexification of a real isometry.
+
+The orbit $D(F_\bullet^\circ)$ under $G(\RR)=O(L_{\RR})\cap G(\CC)$ may be strictly smaller. The full Hodge locus is $O(L_{\RR})\cdot F_\bullet^\circ$, whose arithmetic quotient is
 \[
 B\operatorname{Hodge}(L,w,\vec a)
 :=
@@ -306,6 +312,17 @@ B\operatorname{Hodge}(L,w,\vec a)
 \qquad
 O(L):=\{g\in\operatorname{Aut}_{\ZZ}(L):g^*\beta=\beta\}.
 \]
+To restrict the arithmetic action to a chosen orbit, use its setwise stabilizer in $O(L)$, not necessarily all of $O(L)$.
+
+## A disconnected orthogonal flag locus
+
+Take $L=\ZZ^2$ with Gram matrix $2I_2$, weight $2$, and Hodge numbers $(1,0,1)$. Its isotropic complex lines are
+\[
+\ell_\pm=\CC(e_1\pm i e_2),\qquad
+\beta(e_1\pm i e_2,e_1\mp i e_2)=4.
+\]
+They are complementary conjugates. Either choice $H^{0,2}=\ell_\pm$, $H^{2,0}=\ell_\mp$, $H^{1,1}=0$ satisfies all four conditions, with flag $F_0=F_1=\ell_\pm$, $F_2=L_{\CC}$. In the isotropic basis an isometry either preserves both lines, with matrix $\operatorname{diag}(a,a^{-1})$, or exchanges them, with an antidiagonal matrix of determinant $-1$. Hence $SO(2,\CC)$ fixes each flag, so the chosen orbit is a singleton. The integral isometry $\operatorname{diag}(1,-1)$ in the original basis exchanges the two flags. This proves why the full arithmetic action need not restrict to an individual orbit. Both the rank obstruction and this orbit obstruction are recorded in [the mathematical audit of issue 954](https://github.com/dzackgarza/research/issues/954#issuecomment-7652700556).
+
 For the middle cohomology of an oriented $2n$-manifold, $\beta$ is $(-1)^n$-symmetric. A unimodular alternating lattice of rank $m$ has $O(L)\simeq\operatorname{Sp}_{m}(\ZZ)$ after choosing a symplectic basis.
 
 ::: {.question #q:general-period-comparison}
