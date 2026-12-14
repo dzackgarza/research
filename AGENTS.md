@@ -1,6 +1,8 @@
 ## Mandatory shared Spec Kit workflow
 
-Every authorized repository assignment, including research, review, diagnosis, bug fixes and small source edits, uses the shared [Spec Kit workflow runbook](https://github.com/dzackgarza/ai/blob/main/spec-kit/workflows/README.md). Before work, ensure the global `speckit-flow` command and native Spec Kit project are available; use the runbook to provision missing global tools once per host. For OpenMath-assigned research-programme work, the existing allocator binds the actual next ready task round from the repository's approved Spec Kit features, task order and prerequisites. A separately authorized planner uses `research-plan`; an execution worker uses `research-task` with the assigned feature, exact task IDs, approved planning revision, authority locator and authenticated allocation from the shared runbook. Use the domain mathematical-research for mathematical arguments; mathematical-computation for exact computations and mathematical software; research-infrastructure for the research environment. The domain is a standard for planning and independent review, not a separate execution workflow. The executor follows the fixed-task implementation skill and does not select a new task, regenerate planning artifacts or change acceptance. A genuine planning defect returns to its authorized planner. Before a new run, fast-forward the shared `~/ai` checkout, preserving unrelated work. Continue a correct run with `speckit-flow next RUN_ID` in its actual workspace. Preserve retired run evidence and reassign only the same unfinished obligation; follow actual prerequisites before later work. Preserve the original acceptance, existing work order, and any owner pause. Use itree to select issue-owned work; execute every stage returned by the native workflow, with its required skills, global Frontier hooks, project hooks, convergence and contribution alignment, until verified delivery or a genuine recorded blocker. Do not manually select stages, start a substitute workflow, skip a stage, or copy the shared workflows or Frontier into this repository. Reuse the run and its work-unit identity on handoff. Separately assigned findings-only work has its own stable identity; it does not authorize repairs to the reviewed artifact. The existing constitution, mathematical requirements, work order and evidence obligations remain binding. For issue-owned work, the issue retains original requirements and evidence; its linked approved Spec Kit feature owns executable tasks and completion. Preserve the existing repository selection authority and owner pauses. A missing or defective plan goes to the separately authorized planner, not the execution worker.
+Every authorized repository assignment follows the current [shared Spec Kit workflow runbook](https://github.com/dzackgarza/ai/blob/main/spec-kit/workflows/README.md) and canonical `~/ai/AGENTS.global.md`. Read both before starting or continuing work. Provision or refresh the existing shared installation as they direct, and execute the native workflow through the globally installed `speckit-flow` in the assignment's actual workspace. The shared runbook governs workflow selection, stage order, required skills, hooks, reviews and succession of existing runs.
+
+Preserve the original acceptance, exact assigned tasks, approved planning authority and allocation, task order and prerequisites, owner pauses, existing work, and saved run evidence. Use itree for issue-owned work under the repository's existing selection authority. The issue retains original requirements and evidence; its linked approved Spec Kit feature owns executable tasks and completion. Separately assigned findings-only work does not authorize repairs to the reviewed artifact.
 
 > **Planning migration — Spec Kit and itree**
 >
@@ -10,6 +12,8 @@ Every authorized repository assignment, including research, review, diagnosis, b
 > identify records to migrate. Match each obligation to its owning issue. Preserve
 > task IDs, order, prerequisites, acceptance criteria and evidence. Verify the transfer
 > on the issue before retiring the old tracker. An open obligation stays open.
+
+The [constitution](.specify/memory/constitution.md) names where this repository's principles are stated; the development feedback loop is specified in [specs/000-feedback-loop/spec.md](specs/000-feedback-loop/spec.md).
 
 Git use: git for this repo is primarily an alternative to dropbox. It is not used for typically software engineering (blaming, focused commits, PRs, etc), it is just used to save whatever the current state is (however messy) and understand what the research work looked like at any point in time. It is not a problem if unrelated work is swept into a commit, if a commit is broad and not "targeted". If auto-formatting is applied, that is intended and should never be excluded from a commit or reverted. Nothing should ever be left in local-only unstaged work -- this can result in lost work or research. Just because it is unrelated to this session does not mean it is not your concern, your job is to ensure all work is committed at all times so that no critical research progress is ever lost.
 
@@ -774,6 +778,8 @@ On 2026-12-02 an agent split seven pages of the book into chapter pages. It then
 
 Use MathJax as the sole renderer for all mathematics. This includes inline and display math in prose, headings, captions, diagrams, labels, and interactive controls.
 
+Before drafting, load the [`writing` router](https://github.com/dzackgarza/ai/blob/main/opencode/skills/writing/SKILL.md) and the specialists required by the selected prose workflow's `read-skills` stage. Apply its `WRITE001`, `WRITE002` and `WRITE003` policies. For existing-source work, load [`source-fidelity`](https://github.com/dzackgarza/ai/blob/main/opencode/skills/writing/source-fidelity/source-fidelity.md) and its worked cases.
+
 For an interactive mathematical article, use the mathematical writing policy and the writing house conventions before drafting the proof, figure captions, or worked example. This applies under `examples/` just as it does under `writing/`. When adapting a published calculation, cite the specific result, state what it establishes, and identify any further argument needed for the conclusion. Give a figure caption a mathematical job: name the class or map the reader should inspect and say what they can read from it.
 
 Use `design-taste-frontend` and `design` before laying out a research figure with controls. Start with the reader’s mathematical action: following a differential calls for a visible source, target, and map, with page navigation close to the diagram and display settings secondary. Use `responsive-design` when the figure is embedded at different widths. Inspect the figure inside its article with a term selected and after a page change. Check the mathematics in the controls and inspector as well as on the axes: a bidegree beside a status label still goes through MathJax.
@@ -794,8 +800,7 @@ Run the index in the fresh-context audit (`.agents/references/mathematical-audit
 Requirements the docs must satisfy (definition-before-use, resolvable references) are audited against the artifact, never self-certified in prose (`PR-3`).
 
 **Delegating a docs rewrite.** Give the writer the artifact itself, the writing policy and house conventions above, the chapter slice with the purpose and prerequisites of each section, the source passages whose mathematics must survive, the anchors of the definitions it uses, and the files it must not edit.
-After the edit, compare the destination with the source for lost definitions, hypotheses, codomains, diagrams, citations, examples, and anchors; then run the fresh-context audit above.
-Each source proposition ends preserved, corrected with a mathematical reason, or recorded as an open contradiction.
+Apply `SOURCE015` to the writer's brief and `SOURCE011` to the writer's comparison with the source. The workflow's independent reader applies `SOURCE014` and the fresh-context audit above. Apply `SOURCE012` and `SOURCE013` when delivering the transfer.
 When a diagram fails to render, render it alone and read the first TeX diagnostic.
 
 **Diagrams go through the user's TikZ template.** Write a diagram in a book page as a bare raw `\begin{tikzcd}` … `\end{tikzcd}` block, with no code fence. The figure holds only the diagram: never packages, `additionalPackages`, `\usetikzlibrary`, styles or macro definitions. The template in pandoc-config supplies them, and a missing one goes into pandoc-config. Read [Diagrams (`DIA-8`)](CONTRIBUTING.md#diagrams-dia-8) before adding or editing a diagram: it has the pipeline, the accepted forms, the bad forms and what each does, and the render check.
@@ -807,10 +812,10 @@ An unverified definition or citation is worse than a TODO placeholder, so leave 
 
 # Docs workflow (always-on)
 
-Documentation work — the docs book under `writing/` — is not externalized to GitHub issues or PRs. It is developed directly: interactive work with the user and/or autonomous research, iterative refinement committed as each unit settles, and pushes are typically held until the user approves. That approval normally follows an interactive pass rather than a PR review lifecycle — organization and coherence audits, re-readings, reviews, and reorganization of the accreted material, plus basic intelligent coherence checks.
+Documentation work — the docs book under `writing/` — selects its prose workflow by the assigned operation under the [shared writing workflow selection](https://github.com/dzackgarza/ai/blob/main/spec-kit/workflows/README.md#writing-workflow). Start the selected workflow in this checkout with `speckit-flow start --workflow WORKFLOW WORK_UNIT`. Develop the text directly with the user and/or through autonomous research; the selected native workflow owns commits and pushes at its declared checkpoints. Preserve explicit owner holds. The writing-only limits above govern builds, tests and renders.
 Do not open an issue or PR to plan, track, or hand off docs work, and do not treat the PR completion gate as applying to it; the issue-tree and milestone policy below governs implementation and research work, not the book.
 
-When the owner asks for a build, a preview or a deploy of the docs book, or for work on browser annotations, first read [docs hosting and annotation](docs/agents/docs-hosting-and-annotation.md). It covers the local site, the live preview, GitHub Pages, the two bibliographies, and the `annotate` feedback cycle.
+When the owner asks for a build, a preview or a deploy of the docs book, or gives feedback on a rendered page, first read [docs hosting and annotation](docs/agents/docs-hosting-and-annotation.md). It covers the local site, the live preview, GitHub Pages, the two bibliographies, and how to act on docs feedback.
 
 # Work-selection discipline (always-on)
 
@@ -945,13 +950,13 @@ The local Git hooks use the shared ai-review-ci development tier. A commit
 checks staged Python, JSON and TOML syntax; a push checks outgoing committed
 source, not the working tree. Neither gate installs tools, runs a test suite,
 checks typing or style, performs a full-tree scan, or deploys the documentation.
-Prose-only changes use the ordinary commit path; bypassing hooks is unnecessary.
+Prose-only changes use the selected prose workflow's Git checkpoints and the ordinary hooks.
 
-The full Sage suite and independent debt checks belong to CI. The
-tensor-boundary scanner remains intact, but the project CI and scheduled
-ambient recipes run it as an independent check inside the central diagnostic
-collector, retaining its result, source locations, log, and debt burndown.
-Developers can invoke just tensor-boundary staged for targeted source review.
+The full Sage suite and independent debt checks belong to CI. This
+repository's `test-ci` and `ambient` recipes delegate to the central Sage
+profile; it has no `tensor-boundary` recipe. The tensor-boundary scanner is
+sage-extensions' `tensor-boundary` recipe, which its own CI and ambient
+recipes run as an independent check inside the central diagnostic collector.
 A finding is not a command to interrupt unrelated feature implementation.
 
 The Sage CI profile preparses .sage sources into a temporary directory and

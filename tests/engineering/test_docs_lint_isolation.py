@@ -121,3 +121,39 @@ def test_full_render_still_runs_publication_hooks(book):
     site = project / "_site"
     assert (site / "category-theory/category-graph.dot").read_text() == "digraph {}"
     assert (site / "dependency-graph/dependency-graph.json").is_file()
+
+
+def test_full_gate_checks_balanced_parens_in_url(book, monkeypatch, capsys):
+    import runpy
+    import sys
+    import urllib.error
+    import urllib.request
+
+    project, _ = book
+    (project.parent / "calculus-on-schemes").mkdir()
+    (project / "calculus-on-schemes").symlink_to("../calculus-on-schemes")
+    (project / ".assets/references.bib").touch()
+    valid = "https://example.test/paper/(a(b))/full"
+    missing = "https://example.test/missing/(2026)/full"
+    simple = "https://example.test/simple"
+    (project / "index.md").write_text(f"[Paper]({valid}) [Other]({simple}) [Missing]({missing})")
+    seen = set()
+
+    def head(request, *, timeout):
+        seen.add(request.full_url)
+        if request.full_url not in {valid, simple}:
+            raise urllib.error.HTTPError(request.full_url, 404, "Not Found", {}, None)
+
+    root = project.parent.parent
+    monkeypatch.chdir(root)
+    monkeypatch.setattr(sys, "argv", ["docs_check.py"])
+    monkeypatch.setattr(
+        subprocess, "run",
+        lambda cmd, **kwargs: subprocess.CompletedProcess(cmd, int(cmd[0] == "pgrep"), "", ""),
+    )
+    monkeypatch.setattr(urllib.request, "urlopen", head)
+    with pytest.raises(SystemExit) as failure:
+        runpy.run_path(str(root / "scripts/docs_check.py"), run_name="__main__")
+    assert failure.value.code == 1
+    assert seen == {valid, simple, missing}
+    assert "external link 404 (does not exist): " + missing in capsys.readouterr().out

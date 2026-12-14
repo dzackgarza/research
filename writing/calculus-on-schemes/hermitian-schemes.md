@@ -17,7 +17,7 @@ Let $(X,J)$ be an almost complex scheme and $(H,\nabla)$ a flat $\mathcal O_X$-m
 $$
 d(h(a,\overline b))=h(\nabla a,\overline b)+h(a,\overline{\nabla b}).
 $$
-Let $h$ be linear over $\mathcal O_{X_{\mathbb C}}$ with values in $\mathcal O_{X_{\mathbb C}}$, and extend it to forms by $h(\alpha\otimes a,\overline b):=\alpha.h(a,\overline b)$ and $h(a,\overline{\beta\otimes b}):=\overline\beta.h(a,\overline b)$. Then the condition is equivalent to
+In the complex-valued case let $H$ have complex structure $J^H$, let $h$ be an $\mathcal O_{X_{\mathbb C}}$-linear pairing on $H_J\otimes_{\mathcal O_{X_{\mathbb C}}}\overline{H_J}$, and require the flat real connection to preserve $J^H$ so that it induces a complex connection on $H_J$ and its conjugate connection on $\overline{H_J}$ (@rmk:calculus-compatible-holomorphic). Extend $h$ to forms by $h(\alpha\otimes a,\overline b):=\alpha.h(a,\overline b)$ and $h(a,\overline{\beta\otimes b}):=\overline\beta.h(a,\overline b)$. Then the condition is equivalent to
 
 \begin{align*}
 \partial(h(a,\overline b))&=h(\partial^Ha,\overline b)+h(a,\overline{\bar\partial^Hb}),\\
@@ -126,14 +126,29 @@ for all closed points $x\in X_{\mathbb C}$.
 ## Hermitian connections {#sec-calculus-hermitian-connections}
 
 ::: {.definition #def:calculus-hermitian-connection title="Hermitian connections" defines="Hermitian connection"}
-Let $(E,J^E,h)$ be a Hermitian $\mathcal O_X$-module (@def:calculus-hermitian-module) over an almost complex scheme $(X,J)$. A connection (@def:calculus-connection) $\nabla$ on $E$ is a *Hermitian connection* if it is compatible with $h$ (@def:calculus-metric-connection), i.e. if
+Let $(E,J^E,h)$ be a Hermitian $\mathcal O_X$-module (@def:calculus-hermitian-module) over an almost complex scheme $(X,J)$. A real connection (@def:calculus-connection) $\nabla$ on $E$ is a *Hermitian connection* if it preserves both the complex structure and the real metric (@def:calculus-metric-connection):
 $$
-\tilde\nabla(h)=0.
+\nabla\circ J^E=(1\otimes J^E)\circ\nabla,\qquad\tilde\nabla(h)=0.
 $$
+Equivalently, in the setting of @conv:calculus-complex-setting it is a complex connection on $E_J$ preserving the complex Hermitian metric of @prop:calculus-hermitian-complexification [@Kob14, Sections 1.1 and 1.4]. Indeed, the first equality is equivalent to the complex Leibniz rule (@rmk:calculus-compatible-holomorphic). For such a connection, preservation of $h$ implies preservation of the form $(s,t)\mapsto h(s,J^Et)$ by the Leibniz rule and preservation of $J^E$. Therefore it preserves $\tfrac12(h(s,t)+i.h(s,J^Et))$. Conversely, taking the real part of the metric compatibility equation for this complex metric gives compatibility with $\tfrac12h$, hence with $h$.
 :::
 
 ::: {.remark #rmk:calculus-chern-connection title="The Chern connection" defines="Chern connection; $\nabla_{Ch}$"}
-Let $(E,\bar\partial_E)$ be a holomorphic vector bundle with Hermitian metric $h$. Then there is a unique connection $\nabla_{Ch}$ on $E$, the *Chern connection*, which is a Hermitian connection (@def:calculus-hermitian-connection), so $\tilde\nabla_{Ch}(h)=0$, and is compatible with the holomorphic structure on $E$ (@rmk:calculus-compatible-holomorphic), i.e. $\nabla_{Ch}^{0,1}=\bar\partial_E$ [@Huy05, Proposition 4.2.14].
+Let $(E,J^E,\bar\partial_E)$ be the underlying smooth module of a holomorphic vector bundle on a complex manifold, with compatible positive-definite real metric $h$. There is a unique real connection $\nabla_{Ch}$ satisfying
+$$
+\nabla_{Ch}\circ J^E=(1\otimes J^E)\circ\nabla_{Ch},\qquad
+\tilde\nabla_{Ch}(h)=0,\qquad
+\nabla_{Ch}^{0,1}=\bar\partial_E.
+$$
+It is the *Chern connection*: by @def:calculus-hermitian-connection and @rmk:calculus-compatible-holomorphic these are precisely the conditions of the existence and uniqueness theorem for complex connections on Hermitian holomorphic vector bundles [@Huy05, Proposition 4.2.14; @Kob14, Proposition 1.4.9].
+:::
+
+::: {.example #ex:calculus-real-metric-not-chern title="Real metric connections with the same $(0,1)$ projection"}
+On a complex disc with $z=x+iy$, let $E$ be the trivial holomorphic bundle of rank two, $J^E(s)=is$, and $h(s,t)=\operatorname{Re}(s_1\overline{t_1}+s_2\overline{t_2})$. Define the real-linear endomorphism $B(s_1,s_2)=(\overline{s_2},-\overline{s_1})$. It satisfies $BJ^E=-J^EB$ and $B^2=-1$. It preserves the Euclidean norm, so $B^t=B^{-1}=-B$, and $(J^EB)^t=BJ^E=-J^EB$. Thus the distinct real connections
+$$
+\nabla_0=d,\qquad \nabla_1=d+dx\otimes B+dy\otimes J^EB
+$$
+both preserve $h$. Under the identification of targets in @rmk:calculus-compatible-holomorphic, $(\nabla_1-\nabla_0)(s)=dz\otimes Bs$, so both $(0,1)$ projections equal $\bar\partial_E$ on every smooth section. But $\nabla_1$ does not preserve $J^E$, since $B$ anticommutes with it and is nonzero. Therefore only $\nabla_0$ is a Hermitian connection. Likewise the $(0,1)$ projection of $d+dx\otimes B$ is $\bar\partial_E+\tfrac12d\bar z\otimes B$, which is not complex-linear.
 :::
 
 ## Hermitian schemes {#sec-calculus-hermitian-metrics-on-schemes}

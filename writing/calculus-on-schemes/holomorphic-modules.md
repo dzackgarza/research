@@ -33,15 +33,30 @@ Both squares are zero. For $s$ in a local frame of $E_J$ this gives $\bar\partia
 :::
 
 ::: {.remark #rmk:calculus-compatible-holomorphic title="Connections compatible with a holomorphic structure" defines="$\nabla^{1,0}$; $\nabla^{0,1}$; connection compatible with the holomorphic structure"}
-Let $\nabla$ be a connection (@def:calculus-connection) on a complex $\mathcal O_X$-module $(E,J_E)$. Since $\Omega_X\otimes_{\mathcal O_X}E=\Omega_{X_{\mathbb C}}\otimes_{\mathcal O_{X_{\mathbb C}}}E_J$, the splitting of $\Omega_{X_{\mathbb C}}$ (@rmk:calculus-types) induces a splitting
+Let $\nabla$ be a real connection (@def:calculus-connection, relative to $\mathbb R$) on a complex $\mathcal O_X$-module $(E,J_E)$ in the setting of @conv:calculus-complex-setting. Under the natural identification
+$$
+\Omega_X\otimes_{\mathcal O_X}E\cong\Omega_{X_{\mathbb C}}\otimes_{\mathcal O_{X_{\mathbb C}}}E_J,
+$$
+the splitting of $\Omega_{X_{\mathbb C}}$ (@rmk:calculus-types) gives
 $$
 \nabla=\nabla^{1,0}+\nabla^{0,1},\qquad\nabla^{1,0}\colon E_J\to\Omega^{1,0}_{X_{\mathbb C}}(E_J),\quad\nabla^{0,1}\colon E_J\to\Omega^{0,1}_{X_{\mathbb C}}(E_J).
 $$
-We say a connection $\nabla$ is *compatible with the holomorphic structure on $E$* (@def:calculus-holomorphic-module) if
+These projections are maps of sheaves of real vector spaces. They are the two complex-linear differential operators of a complex connection precisely when $\nabla$ preserves $J_E$:
+$$
+\nabla\circ J_E=(1\otimes J_E)\circ\nabla.
+$$
+Indeed, for real smooth functions $a,b$ and a section $s$, the real Leibniz rule then gives
+$$
+\nabla((a+ib)s)=da\otimes s+db\otimes J_Es+a\nabla s+b(1\otimes J_E)\nabla s
+=d_{\mathbb C}(a+ib)\otimes s+(a+ib)\nabla s.
+$$
+Conversely the complex Leibniz rule applied to the constant $i$ gives preservation of $J_E$. Both projections commute with multiplication by $i$ on the target, so projecting the complex Leibniz rule gives the Leibniz rules with $\partial$ and $\bar\partial$, respectively. If both projections are complex-linear, their sum preserves $J_E$. This is the usual notion of a connection on a complex vector bundle [@Kob14, Section 1.1, equation (1.1.1)].
+
+A connection $\nabla$ is *compatible with the holomorphic structure on $E$* (@def:calculus-holomorphic-module) if it preserves $J_E$ and
 $$
 \nabla^{0,1}=\bar\partial_E.
 $$
-This is the condition of [@Huy05, Definition 4.2.12].
+For complex connections the second condition alone is the condition of [@Huy05, Definition 4.2.12].
 :::
 
 ::: {.definition #def:calculus-holomorphic-connection title="Holomorphic connections" defines="holomorphic connection; $\partial_E$"}

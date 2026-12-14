@@ -1,0 +1,8 @@
+\begin{tikzcd}[row sep=large, column sep=huge]
+BF_{K3}^{\mathrm m} \arrow[r]
+  \arrow[d, "{\underline{O(L)}_S\text{-torsor}}"']
+  \arrow[dr, phantom, "\lrcorner", very near start]
+  & * \arrow[d] \\
+BF_{K3} \arrow[r]
+  & B\underline{O(L)}_S
+\end{tikzcd}

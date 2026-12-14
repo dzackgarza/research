@@ -51,7 +51,7 @@ Equivalently, any two such lattices are isometric if and only if they have the s
 
 #### Decomposability of 2-elementary lattices
 
-By [@AE22, §2.6] and [@Nik79a, Prop. 1.8.1], if $L$ is an even 2-elementary lattice, then $A_{L}$ can be written as a finite direct sum of discriminant forms $p, q, u$, and $v$ above, subject to the relations
+By [@Nik80, Props. 1.8.1–1.8.2 and §3.6], if $L$ is an even 2-elementary lattice, then $A_{L}$ can be written as a finite direct sum of discriminant forms $p, q, u$, and $v$ above, subject to the relations
 
 \begin{align*}
 u^{ 2} & =v^{ 2} \\

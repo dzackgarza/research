@@ -1,0 +1,15 @@
+\[
+EF_{\mathcal C}(T)=
+\left\{
+\left.
+\begin{tikzcd}[ampersand replacement=\&, row sep=large]
+\widetilde T\arrow[d,shift left=1ex,"p"]\\
+T\arrow[u,dashed,shift left=1ex,"s"]
+\end{tikzcd}
+\ \right|\
+\begin{array}{l}
+\widetilde T/T\in F_{\mathcal C}(T),\\
+p\circ s=\operatorname{id}_T
+\end{array}
+\right\}^{\simeq}.
+\]

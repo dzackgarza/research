@@ -656,7 +656,7 @@ Here compatible canonical divisors are chosen. Indeed, the involution extends to
 Over the smooth open $U$ in @lem:coble-finite-admissible-stable-covers, the ordinary Hurwitz formula is
 $K_{X^\nu}=(f^\nu)^*K_U+\operatorname{Ram}(f^\nu)$.
 Subtracting it from the preceding equality gives
-$\operatorname{Ram}(f^\nu)+D_X=0$ there. Both divisors are effective, so neither a ramification divisor nor a conductor component occurs above $U$. Purity of the branch locus ([Stacks Project, Lemma 58.21.4, Tag 0BMB](https://stacks.math.columbia.edu/tag/0BMB)) then makes the finite normal cover étale over $U$: the target is regular and the map is unramified in codimension one. The source is already normal over $U$, since the reduced conductor is absent.
+$\operatorname{Ram}(f^\nu)+D_X=0$ there. Both divisors are effective, so neither a ramification divisor nor a conductor component occurs above $U$. Purity of the branch locus [@stacks-0BMB, Lemma 58.21.4] then makes the finite normal cover étale over $U$: the target is regular and the map is unramified in codimension one. The source is already normal over $U$, since the reduced conductor is absent.
 :::
 
 

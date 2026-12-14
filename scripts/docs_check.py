@@ -459,7 +459,21 @@ src = "\n".join(
     for p in SITE_MD + [REFS_WEB]
     if p.exists()
 )
-urls |= set(re.findall(r'https?://[^\s)\]}>"]+', src))
+url_candidate = re.compile(r'https?://[^\s\]}>"]+')
+offset = 0
+while match := url_candidate.search(src, offset):
+    candidate = match.group()
+    depth = 0
+    for end, char in enumerate(candidate):
+        if char == "(":
+            depth += 1
+        elif char == ")":
+            if depth == 0:
+                candidate = candidate[:end]
+                break
+            depth -= 1
+    urls.add(candidate)
+    offset = match.start() + len(candidate)
 urls |= {
     f"https://stacks.math.columbia.edu/tag/{t}"
     for t in re.findall(r"@stacks-([0-9A-Za-z]{4})", src)

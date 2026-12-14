@@ -39,6 +39,7 @@ and [run it](#dev-58-run-it).
 | --- | --- |
 | `DEV-*` | development, verification, migrations, and policy promotion |
 | `STMT-01`–`STMT-04` | [annotation provenance](#comments-annotations-and-working-notes), [lattice notation](#diagonal-lattice-factors), [public text and proof links](#research-statement-audience-pr-18), [working and public PDFs](#research-statement-pdf) |
+| `TALK-01` | [talk slides and author-owned manuscripts](#talk-slides-and-author-owned-manuscripts-talk-01) |
 
 ### 12. Development Discipline & Verification (`DEV-*`)
 
@@ -1772,6 +1773,32 @@ requires normality, identify that deduction and state the hypothesis where
 it is used. If the passage only identifies a codomain, the displayed map
 already does that work. Apply this test to each recurrence, including ones
 phrased affirmatively or spread over several sentences.
+
+### Talk slides and author-owned manuscripts (`TALK-01`)
+
+**`TALK-01`.** Author-owned talks (`writing/talks/`) and standalone
+manuscripts are not targets for prose rewrites during book reconciliation,
+proof-update, or hygiene sweeps unless the assignment explicitly asks to
+rewrite that document's prose. When a book change affects a slide or
+manuscript claim, record the mathematical objection separately—a Beamer
+`\note{...}`, a `\todoinline` on the research statement (`STMT-03`), or a
+direct report to the author—rather than displacing the author's text.
+
+Beamer slides are projected talking points, not formal textbook prose.
+Keep slide statements concise and scannable, and preserve the author's
+concrete examples, footnotes, and informal `Idea:`/`Why:` proof sketches.
+Do not replace a concise slide statement with multi-sentence prose caveats,
+defensive qualifications about unstated hypotheses, or meta-commentary
+pointing back to the book.
+
+Specimen: commits `87713c6a49` and `1a65387f3a` replaced a one-sentence
+period-domain slide and footnote in
+`writing/talks/2026-07 PCRM/pcrm_pres.tex` with a five-line caveat
+paragraph ("For a specified moduli stack retaining the required lattice
+data… a Torelli and period-image theorem is required… Extra markings and
+removal of root hyperplanes change that statement") and deleted concrete
+proof sketches and singularity examples across the deck; restored in
+`51dd1d6f27`.
 
 ## Detailed Documentation References
 

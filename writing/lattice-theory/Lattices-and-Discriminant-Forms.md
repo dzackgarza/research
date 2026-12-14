@@ -488,7 +488,7 @@ M\tensor_RK
 M\tensor_R(K/R)
 \too
 0.
-$$ {#eq:module-localization}
+$$ {#eq-module-localization}
 For a lattice $L$, projectivity kills the Tor term:
 $$
 0
@@ -500,7 +500,7 @@ L_K
 L\tensor_R(K/R)
 \too
 0.
-$$ {#eq:lattice-localization}
+$$ {#eq-lattice-localization}
 Applying $\Hom_R(L,-)$ to $\mathcal E_R$ gives
 $$
 0
@@ -512,13 +512,13 @@ L^*
 \Hom_R(L,K/R)
 \too
 0,
-$$ {#eq:dual-localization}
+$$ {#eq-dual-localization}
 again because $L$ is projective (@def:projective-module).
 :::
 
 ::: {.proof}
 
-Apply the long exact Tor sequence to $0\to R\to K\to K/R\to0$. Localization is flat, so $\Tor_1^R(M,K)=0$; the resulting segment is @eq:module-localization. If $M=L$ is projective, then $\Tor_1^R(L,K/R)=0$ by @def:ext-tor, giving @eq:lattice-localization. Projectivity also makes $\Hom_R(L,-)$ exact, which gives @eq:dual-localization.
+Apply the long exact Tor sequence to $0\to R\to K\to K/R\to0$. Localization is flat, so $\Tor_1^R(M,K)=0$; the resulting segment is @eq-module-localization. If $M=L$ is projective, then $\Tor_1^R(L,K/R)=0$ by @def:ext-tor, giving @eq-lattice-localization. Projectivity also makes $\Hom_R(L,-)$ exact, which gives @eq-dual-localization.
 :::
 
 ::: {.theorem #thm:double-complex title="Discriminant comparison via localization"}

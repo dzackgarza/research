@@ -1,9 +1,8 @@
-\documentclass{beamer}
+\documentclass[notheorems]{beamer}
 \usepackage{scuwqt}
 \usepackage{booktabs}
 \usepackage{mathtools}
 \usepackage{dzg-beamer}
-\usepackage{tikzit}
 \usepackage{dynkin-diagrams}
 \usepackage{subcaption}
 \setlength\parindent{2em}
@@ -40,14 +39,14 @@
 \begin{itemize}
 \item K3 surface: \quad\hspace{0.6em} $q(X) \coloneqq h^1(\mathcal{O}_X) = 0$ and $\omega_X \cong \mathcal{O}_X$.
 \item Enriques surface:  $q(X) = 0$ and $\omega_X \neq \mathcal{O}_X$ but $\omega_X^2 \cong \mathcal{O}_X$.
-\item Coble surface: a smooth projective rational surface with $h^0(\omega_X^{-1})=0$ and $h^0(\omega_X^{-2})>0$; the table uses one boundary component.
+\item Coble surface: \hspace{1em} $q(X) = 0$, $h^0(\omega_X^{-1}) = 0$ but $h^0(\omega_X^{-2}) > 0$.
 \end{itemize}
 \vspace{1em}
 \begin{centering}
 {
 \small
 \begin{tabular}{l|llllll}
-	Surface 	& $\mathrm{ord}(K_X)$ & $\kappa(X)$ 	& $H^2(X,\ZZ)/\mathrm{tors}$ & $h^{2, 0}$
+	Surface 	& $\mathrm{ord}(K_X)$ & $\kappa(X)$ 	& $\mathrm{Pic}(X)/\mathrm{tors}$ & $h^{2, 0}$ 
 		& $h^{1,1}$ & $h^{0, 2}$ \\ \hline
 	K3 			& $1$ & $0$ 			& $L_{K3} \coloneqq U^3 \oplus E_8^2$ 
 		& $1$ & $20$ & $1$ \\
@@ -119,10 +118,11 @@ is a \textbf{nonsymplectic involution}:
 S_{\En} \coloneqq L_{K3}^{\generators{\iota_{\En}}} \cong L_{\En}(2) = U(2) \oplus E_8(2)
 .\]
 
-\item \cite{Nik79}: if $\iota\actson X$ is a nonsymplectic involution on a K3 surface, there are 75 possibilities for 
+\item Across K3 surfaces with a nonsymplectic involution $\iota$, there are 75 isometry types of the orthogonal pair
 \[
 S(\iota) \definedas \lkt^{\generators{\iota}}\quad\text{and}\quad T(\iota) \definedas S^{\perp \lkt}
 .\]
+See \cite[\S 2A and Fig.~1]{AE22} for the list and \cite[Thm.~3.6.2]{Nik80} for the lattice classification.
 
 \end{itemize}
 
@@ -143,8 +143,8 @@ For any lattice $T$ of signature $(2, n)$, there is a \textit{period domain} cla
 \[
 \Omega_T \definedas \theset{v\in \PP(T \otimes_\ZZ \CC) \st v^2 = 0, \bar{v}\cdot v > 0} = D_T \disjoint \overline{D}_T
 .\]
-Always a Type \IV Hermitian symmetric domain.
-For a specified moduli stack retaining the required lattice data, let $\Gamma_T\leq O^+(T)$ be the image of its universal integral VHS. Assume $[O^+(T):\Gamma_T]<\infty$, as in the cited period presentations on the next slide. Its period morphism then takes values in the arithmetic quotient below; a Torelli and period-image theorem is required to identify a coarse moduli space with a specified open subset. Extra markings and removal of root hyperplanes change that statement.
+Always a Type $\IV$ Hermitian symmetric domain.
+When $T$ is of geometric origin\footnote{e.g. $T = S^{\perp \lkt}$ for $S \injects \Pic(X)$ with $X$ a K3 surface.} and $\Gamma_T \leq \Orth(T)$ the monodromy group of the corresponding \textrm{ZVHS}, $\exists$ a moduli space $S$-polarized K3 surfaces
 \[
 F_T \definedas \dcosetl{\Gamma_T}{D_T}
 .\]
@@ -180,9 +180,9 @@ Examples:
 		& $U \oplus U(2) \oplus E_8(2)$
 		& $\II_{1,9}(2)$
 		& $\II_{1,1} \oplus \II_{1,9}(2)$ 
-		& $\Orth^+(T)$ \\
+		& $\Orth^+(T) \intersect \tilde{\Orth}(T)$ \\
 		
-	$F_{\En, h}$\cite{Ste91}
+	$F_{\En, h}$\cite{Ste95a}
 		& $\cdots$
 		& $\cdots$
 		& $\cdots$
@@ -199,7 +199,7 @@ Where
 \[
 \Gamma_{T, h} = \inverseof{\rho_T}\qty{ \rho_S(\Stab_{\Orth(S)}(h) ) },
 \qquad
-\tilde{\Orth}(T) \definedas  \inverseof{\rho_T}(\{1\})
+\tilde{\Orth}(T) \definedas  \inverseof{\rho_T}(0)
 .\]
 
 {\tiny
@@ -274,16 +274,22 @@ s_\alpha(v) = v - (2v\alpha) \hat{\alpha}, \qquad \hat{\alpha} \definedas \alpha
 \begin{frame}\frametitle{Stratified Spaces and Posets}
 \ctikzsvg[width=0.83\linewidth]{tikz/compactification_posets_over_BB.tex}
 \end{frame}
+\begin{frame}
+\ctikzsvg{tikz/m2_stable_graph_poset.tex}
+\end{frame}
+\begin{frame}\frametitle{Stratification posets from Coxeter diagrams}
+\ctikzsvg[width=\linewidth]{tikz/large_subdiagram_poset.tex}
+\end{frame}
 
 \section{Coble Surfaces}
 
 \begin{frame}\frametitle{Coble Surfaces}
 \begin{definition}[Coble Surfaces]
-A \textbf{Coble surface} \cite{Cob19, Oda85, DZ99, DM20} is a smooth, projective, rational surface $Y$ with 
+A \textbf{Coble surface} \cite{Cob19, Nam85, MS87, DZ99, DM20} is a smooth, projective, rational surface $Y$ with 
 \[
 h^0(\omega_Y^{-1}) = 0, \,\, h^0(\omega_Y^{-2})\neq 0\qquad \qty{\iff \abs{-K_Y} = \emptyset,\,\, \abs{-2K_Y}\neq \emptyset }
 .\] 
-It is \textit{terminal of K3 type} if $\abs{-2K_Y} \ni C = \sum_{i=1}^n C_i$ with $C_i\cong \PP^1$ and $C_iC_j = -4\delta_{i=j}$. Write $F_{\Co} \definedas \isoclasses{\theset{\text{Coble surfaces } Y}}$.
+It is \textit{terminal of K3 type} if $\abs{-2K_Y} \ni C = \sum_{i=1}^n C_i$ with $C_i\cong \PP^1$ and $C_iC_j = -4\delta_{i=j}$. Write $F_{\Co, n}$ for the moduli of Coble surfaces with $n$ boundary components, and $F_{\Co} \definedas F_{\Co, 1}$.
 \end{definition}
 \begin{fact}
 Every Coble is a basic rational surface: $\rho: Y\to \PP^2$ decomposes as a sequence of blowups at $N = 9+n$ points, and 
@@ -293,7 +299,7 @@ Every Coble is a basic rational surface: $\rho: Y\to \PP^2$ decomposes as a sequ
 \end{fact}
 \end{frame}
 \begin{frame}\frametitle{Why Cobles are of interest}
-In \cite{AEGS23} we construct $\cpt{ \fentwo} \cong \cpt{D_{\ten}/\Gamma_{\ten, 2}}$. By \cite{Nam85},
+In \cite{AEGS25} we construct $\cpt{ \fentwo} \cong \cpt{D_{\ten}/\Gamma_{\ten, 2}}$. By \cite{Nam85},
 \begin{itemize}
 \item \[ \ten[-2]/\Gamma_{\ten, 2} = \theset{\alpha}, \qquad \Delta_{-2} = \alpha^\perp \] are Coble surfaces with a ${(1,1)\over 4}$ singularity,
 \item \[ \ten[-4]/\Gamma_{\ten, 2} = \theset{\beta_1, \beta_2}, \qquad \Delta_{-4} = \beta_1^\perp \union \beta_2^\perp, \]
@@ -301,7 +307,7 @@ In \cite{AEGS23} we construct $\cpt{ \fentwo} \cong \cpt{D_{\ten}/\Gamma_{\ten, 
 \item $\beta_2^{\perp}$ are \textit{unigonal} Enriques surfaces $Z \mapsvia{2-\text{to}-1} \PP(1,1,2)$.
 \end{itemize}
 {\small 
-These root hyperplanes lie in the ambient arithmetic period quotient. The smooth-Enriques locus excludes the Coble hyperplane. Relating its normalized arithmetic quotient to a KSBA closure requires the specified contracted pairs and their family comparison.
+So $F_{\Co} \injects \fentwo$ as a divisor, as do $F_{\Nod}$ and $F_{\mathrm{uni}}$. So there exist KSBA compactifications of all three divisors.
 }
 \end{frame}
 \begin{frame}\frametitle{Coble Surfaces}
@@ -309,11 +315,16 @@ We primarily consider the $n=1$ case, so $K_Y^2 = -1$ and there are $N=10$ blowu
 \begin{construction}
 Let $C \subseteq \PP^2$ be an irreducible rational sextic, then
 \[
-g(\widetilde C) = { (d-1)(d-2)\over 2 } - \sum_{p\in C^\sing} \delta_p = 0 \implies \sum_p \delta_p = 10
+p_a(C) = { (d-1)(d-2)\over 2 } + \sum_{p\in C^\sing} \delta_p \implies \sum_p \delta_p = 10
 .\]
 \end{construction}
-For the construction below choose $C$ integral with exactly ten ordinary nodes and no other singularities. Its strict transform on the blowup is smooth rational of square $-4$.
-Other singularity profiles require their own resolution and branch analysis; the equation $\sum\delta_p=10$ alone does not supply a Coble surface or a stable pair.
+Choose $C$ with at worst slc singularities, then $C \in S_{6, 0}$ generically satisfies $C^\sing = A_1^{10}$ but admits many singularity profiles:
+{\small
+\begin{align*}
+\delta(A_k) = \ceiling{k/2} \leadsto & A_{20}, A_1^{10}, A_1^9 + A_2, A_1^8 + A_3, A_7 + A_6,  \\
+&\quad  D_4 + A_1^7, E_6 + A_1^7, E_8 + A_1^6, \cdots
+\end{align*}
+}
 \end{frame}
 \begin{frame}\frametitle{Coble Surfaces}
 Then take $\rho: Y \definedas \Bl_{C^\sing}(\PP^2) \to \PP^2$, and $\tilde C \in\abs{-2K_Y}$ defines a 2-to-1 cover $\pi: X\to Y$ by a K3 surface $X$. We have
@@ -323,8 +334,8 @@ Then take $\rho: Y \definedas \Bl_{C^\sing}(\PP^2) \to \PP^2$, and $\tilde C \in
 \]
 The image is a 2-elementary \cite{Nik80} lattice, thus
 \begin{align*}
-S_{\Co} &\definedas \Pic(Y)(2) \cong \I_{1, 10}(2) &&\cong \generators{-2} \oplus U(2) \oplus E_8(2) = (11,11,1)_1 \\
-T_{\Co} &\definedas S_{\Co}^{\perp \lkt} \cong \I_{2, 9}(2) &&\cong \generators{2} \oplus U(2) \oplus E_8(2) = (11,11,1)_2
+S_{\Co} &\definedas \Pic(Y)(2) \cong \I_{1, 10}(2) &&\cong \generators{-2} \oplus U(2) \oplus E_8(2) = (11,11,11)_1 \\
+T_{\Co} &\definedas S_{\Co}^{\perp \lkt} \cong \I_{2, 9}(2) &&\cong \generators{2} \oplus U(2) \oplus E_8(2) = (11,11,11)_2
 \end{align*}
 \[
 \implies \exists \iota_{\Co}\actson X \,\text{nonsymplectic,}\,
@@ -336,11 +347,11 @@ T_{\Co} &\definedas S_{\Co}^{\perp \lkt} \cong \I_{2, 9}(2) &&\cong \generators{
 \end{frame}
 
 \begin{frame}\frametitle{Coble Surfaces}
-Plane presentations form a nine-dimensional moduli space of integral ten-nodal sextics modulo $\PGL_3$ \cite{DK13}. Their node configurations lie in a proper sublocus of the twelve-dimensional quotient $(\PP^2)^{10}/\PGL_3$. Forgetting the plane presentation is a separate generically finite map to the surface moduli space; the presentation space and the surface space are not identified.
+Note $F_{\Co} \subseteq (\PP^2)^{10}/\PGL_3$, and \cite{Cob19} shows there are 3 discriminant conditions, so $\dim{F_{\Co}} = 12-3$ agrees with $\dim( F_{\I_{1, 10}(2)} ) = 11-2$ and this is an open subset.
 
 \begin{goal}
-In \cite{AEGS23}, we show $\normalize{ \cpt{\fentwo} } \cong \semitorcpt{\fentwo}$ for a specific semifan.
-For the specified degree-two stable-pair construction, compare the direct Coble KSBA closure with the Heegner restriction of the Enriques compactification. The arithmetic normalized-closure theorem is established; the full boundary stable-pair comparison is the remaining geometric objective:
+In \cite{AEGS25}, we show $\normalize{ \cpt{\fentwo} } \cong \semitorcpt{\fentwo}$ for a specific semifan.
+Since $F_{\Co} \injects \cpt{\fentwo}$, its closure defines a KSBA compactification $\overline{F_{\Co}}$, and one can hope to recover $\partial \cpt{ F_{\Co}}$ from its intersection with $\partial \cpt{\fentwo}$:
 \end{goal}
 
 \begin{conjecture}
@@ -349,21 +360,15 @@ There is an isomorphism $\normalize{\cpt{F _{\Co}}} \iso \semitorcpt{F_{\Co}}$ w
 
 \end{frame}
 \section{Boundaries}
-\begin{frame}
-\ctikzsvg{tikz/m2_stable_graph_poset.tex}
-\end{frame}
-\begin{frame}\frametitle{Stratification posets from Coxeter diagrams}
-\ctikzsvg[width=\linewidth]{tikz/large_subdiagram_poset.tex}
-\end{frame}
 
 \begin{frame}\frametitle{Strategy}
 {\small
 \begin{itemize}
 \item Compute the polarization $L_{Y_0}$ on a Coble central fiber $Y_0$ of a degeneration $(\mcz, \mcl_{\mcz} )$ of Enriques surfaces in $\fentwo$.
-\item Fix the surface, cover and degree-two pair functors and the maps between their period quotients. Positive-codimension period embeddings are not open immersions.
-\item Separate the ambient Heegner quotient from its smooth surface locus and from the KSBA boundary.
-\item Use the proved universal cover-monodromy and integral cusp-group comparisons for these fixed functors.
-\item Use the complete arithmetic line, plane and flag classifications; realize their actual geometric stable limits.
+\item $\exists !$ open immersions of period domains
+\[ F_{\Co} \injects F_{\I_{1, 10}(2)} \injects \fentwo \injects F_{(2,2,0)} \]
+\item Compute the monodromy group $\Gamma_{\Co}$ and descend to quotients.
+\item Construct $\bbcpt{F_{\Co}}$ and compute $\bd \bbcpt{F_{\Co}}$.
 \item Compute the semifan refinement inducing $\semitorcpt{F_{Co}} \to \bbcpt{F_{\Co}}$ that coincides with $\cpt{F_{\Co}}$.
 \item Compute the induced divisors $R_Y$ for induced stable pairs $(Y, \eps R_Y)$ in the closure of $F_{\Co}$ in $\cpt{\fentwo}$ or $\cpt{\fttz}$.
 \item Compute the intersection of $\bd \cpt{F_{\Co}}$ with $\bd \cpt{\fentwo}$ lattice-theoretically.
@@ -385,49 +390,40 @@ There is an isomorphism $\normalize{\cpt{F _{\Co}}} \iso \semitorcpt{F_{\Co}}$ w
 \begin{theorem}
 There are isometries
 \begin{align*}
-S_{\Co} &\cong \I_{1, 10}(2) \cong \generators{-2} \oplus U(2) \oplus E_8(2) = (11,11,1)_1 \\
-T_{\Co} &\cong \I_{2, 9}(2) \cong \generators{2} \oplus U(2) \oplus E_8(2) = (11,11,1)_2
+S_{\Co, 1} &\cong \I_{1, 10}(2) \cong \generators{-2} \oplus U(2) \oplus E_8(2) = (11,11,1)_1 \\
+T_{\Co, 1} &\cong \I_{2, 9}(2) \cong \generators{2} \oplus U(2) \oplus E_8(2) = (11,11,1)_2
 \end{align*}
 \end{theorem}
 \begin{theorem}
 There is a primitive embedding of lattices
 \begin{align*}
-T_{\Co} \cong \generators{2} \oplus U(2) \oplus E_8(2) &\injects T_{\En} = U \oplus U(2) \oplus E_8(2) \\
+T_{\Co, 1} \cong \generators{2} \oplus U(2) \oplus E_8(2) &\injects T_{\En} = U \oplus U(2) \oplus E_8(2) \\
 h \oplus u \oplus \alpha &\mapsto (e+f) \oplus u \oplus \alpha
 \end{align*}
 \end{theorem}
 \end{frame}
-\begin{frame}\frametitle{Prelimary Results}
+\begin{frame}\frametitle{Preliminary Results}
 {\small
 \begin{theorem}
 The sequence of primitive embeddings
 \begin{align*}
-T_{\Co} \injects T_{\En} \injects T_{(2,2,0)} \injects \lkt
+T_{\Co, 1} \injects T_{\En} \injects T_{(2,2,0)} \injects \lkt
 \end{align*}
 is unique (as a \textit{sequence} of embeddings) up to $\Orth(\lkt)$, and thus the corresponding maps on period domains are well-defined.
 \end{theorem}
 \begin{theorem}
-Write $\mathscr P_{\Co}=D^+_{T_{\Co}}/O^+(T_{\Co})$ for the full arithmetic period quotient. Smooth unpolarized Coble surfaces have the specified open period image in this quotient. The universal cover stack and the surface stack differ by the deck $\mu_2$-gerbe.
-
-For the classical degree-two relative Picard-class problem, the universal anti-invariant monodromy is
+The quotient $F_{\Co, 1} \definedas D_{T_{\Co, 1}} / \Orth^+(T_{\Co, 1})$ is a moduli space of \textbf{unpolarized} Coble surfaces ($n=1$), and $F_{\Co, 1}^{(2)} \definedas D_{T_{\Co, 1}}/\Gamma_{\Co, 1}^{(2)}$ is a moduli space of degree-$2$ \textbf{polarized} Coble surfaces ($n=1$).
+If the unique orbit $\delta$ in $T_{\En}[2]/\Orth^+(\ten)$ remains unique in $T_{\En}[2]/\Gamma_{\En, 2}$, then there are identifications
 \[
-\Gamma_{\Co,2}
-=
-O^+(T_{\Co})\cap
-\operatorname{im}\bigl(
-\operatorname{Stab}_{\Gamma_{\En,2}}(\ZZ\delta)
-\longrightarrow O(\delta^\perp)
-\bigr),\qquad
-\delta^2=-2,\quad \delta^\perp=T_{\Co}.
-\]
-Here $\Gamma_{\En,2}$ is the specified degree-two Enriques arithmetic group. This image comparison and its geometric monodromy theorem are proved in the book; they are different assertions.
+\Gamma_{\Co, 1}^{(2)} \cong \im( Z_{\Orth(\ten)} (\delta) \to \Orth(\delta^\perp) ) \text{ and } \delta^\perp \cong T_{\Co, 1}
+.\]
 \end{theorem}
 }
 
 \end{frame}
 \begin{frame}\frametitle{Coble Surfaces}
 \begin{theorem}\label{thm:cusp_correspondence}
-The period embedding induces a morphism from the unpolarized Coble arithmetic quotient $\mathscr P_{\Co}$ to the ambient Enriques arithmetic quotient $\mathscr P_{\En}=D^+_{T_{\En}}/O^+(T_{\En})$, and extends to their Baily--Borel compactifications. Its interior image is a root Heegner divisor, outside the smooth-Enriques period open. The displayed diagram concerns these arithmetic quotients:
+The morphism $\eta: F_{\Co, 1}\to F_\En$ (unpolarized!) extends to a morphism $\bd \bbcpt{F_{\Co, 1}} \to \bd \bbcpt{F_{\En}}$:
 
 \ctikzsvg[width=0.6\linewidth]{tikz/fig_Cusp_Correspondence_Co_En.tex}
 
@@ -439,37 +435,48 @@ Why: by \cite{KK72}, this is because (1) both sides are \textit{bounded} symmetr
 \begin{frame}\frametitle{Coble Surfaces}
 {\small
 \begin{theorem}
-$\bd\bbcpt{F_{\Co, 2}}$ has four 0-cusps and maps to $\bd\bbcpt{\fentwo}$ as follows:
+$\bd\bbcpt{F_{\Co, 1}^{(2)}}$ has four 0-cusps and maps to $\bd\bbcpt{\fentwo}$ as follows:
 \ctikzsvg[width=0.7\linewidth]{tikz/coble_to_sterk_f_en_2_cusp_diagram.tex}
 \end{theorem}
 \tiny
-The integral root--line--plane flag classification in the book identifies the four orbits for the actual group $\Gamma_{\Co,2}$; the finite discriminant orbits have sizes $2,135,270,120$. The integral stabilizer and orientation arguments are required to lift those finite orbits and prove that they do not split. The four targets are Sterk's cusps $2,3,4,5$ \cite{Ste91}.
+Why: $\delta=e-f$ is primitive of square $-2$ and $T_{\Co, 1}=\delta^{\perp}$; $v_i\perp\delta$ for $i=2,3,4,5$ and $v_1\not\in\delta^{\perp}$ \cite{Ste91}, so the four are primitive isotropic vectors of $T_{\Co, 1}$. The four $0$-cusps are the four nonzero orbits of $P=\rho(\Gamma_{\Co, 1}^{(2)})$ on the $527$ isotropic classes of $A_{T_{\Co, 1}}$, of sizes $2,135,270,120$. The map carries the cusp of a primitive isotropic line $\ell$ to the cusp of the same line in $\ten$; the four targets are the distinct cusps $2,3,4,5$ of $\fentwo$ \cite{Ste91}.
+}
+\end{frame}
+\begin{frame}\frametitle{Boundary Cusp Diagram of $F_{\Co, 1}^{(2)}$}
+{\small
+\begin{theorem}
+$\bd\bbcpt{F_{\Co, 1}^{(2)}}$ has four $0$-cusps, seven $1$-cusps, and thirteen incidences:
+\ctikzsvg[width=0.66\linewidth]{objects/bb-cusps/fco2.tikz}
+\end{theorem}
+\vspace{-0.5em}
+\tiny
+Each $0$-cusp $0_k$ lies over Sterk's cusp $k \in \{2,3,4,5\}$ with boundary lattice $(9,9,1)_1 = \langle 2 \rangle \oplus E_8(2)$ and divisibility $2$; each $1$-cusp has boundary lattice $(7,7,1)_0 = A_1^{\oplus 7}$ and modular curve $X(\Lambda_I)$ as labelled.
 }
 \end{frame}
 \begin{frame}\frametitle{Coble Surfaces}
 \begin{theorem}
-The arithmetic quotient $D^+_{T_{\Co}}/\Gamma_{\Co,2}$ normalizes the corresponding root Heegner divisor in the ambient quotient $D^+_{T_{\En}}/\Gamma_{\En,2}$. This ambient quotient includes periods excluded from the smooth-Enriques moduli open.
+$F_{\Co, 1}^{(2)}$ is the normalization of a closed subvariety of $F_{\En, 2}$.
 \end{theorem}
 {\small
-The normalization statement uses the stabilizer of the root hyperplane, its exact restriction kernel and image, and the induced finite map onto the Heegner divisor. Finite index alone is not a proof of properness of an unrelated moduli morphism. See the book's integral Heegner gluing and normalization theorem; \cite{BB66} supplies the arithmetic compactification.
+Idea: restrict $T_{\Co, 1}/\Gamma_{\Co, 1}^{(2)} \to T_{\En}/\Gamma_{\En, 2}$ to scheme theoretic image $\implies$ birational. Proper and quasi-finite (because finite index subgroup) $\implies$ finite. Both are normal by \cite{BB66}; apply Zariski's main theorem and identify image with a Noether-Lefschetz locus.
 }
 \begin{conjecture}
 {\small
-Let $X\to \tilde Y$ be the K3 cover of a Coble surface, with $Y = X/\iota_{\iota_{\Co}}$. Then $\iota_{\Co}$ is the limit of an Enriques involution $\ien$ which commutes with a \textit{del Pezzo involution} $\idp\actson X$. Thus $\idp\actson Y$ yields an ample $\QQ$-Cartier ramification divisor. Resolving the $\frac{ (1,1)}{ 4}$ singularity $Y\to \tilde Y$, the pair \[ (Y, \frac{1 + \eps}{2} C + \eps \Ram(\idp)) \] 
-is KSBA stable and induced by taking the closures $F_{\Co} \injects \cpt{\fentwo} \injects \cpt{\fttz}$.
+Let $X\to \tilde Y$ be the K3 cover of a Coble surface, with $Y = X/\iota_{\Co}$. Then $\iota_{\Co}$ is the limit of an Enriques involution $\ien$ which commutes with a \textit{del Pezzo involution} $\idp\actson X$. Thus $\idp\actson Y$ yields an ample $\QQ$-Cartier ramification divisor. Resolving the $\frac{ (1,1)}{ 4}$ singularity $Y\to \tilde Y$, the pair \[ (Y, \frac{1 + \eps}{2} C + \eps \Ram(\idp)) \] 
+is KSBA stable and induced by taking the closures $F_{\Co, 1}^{(2)} \injects \cpt{\fentwo} \injects \cpt{\fttz}$.
 }
 \end{conjecture}
 \end{frame}
 
 \begin{frame}
 \begin{theorem}
-For the unique $v_0 \in T_{\Co}[0]/\Orth^+(T_\Co)$, there is an identification
+For the unique $v_0 \in T_{\Co, 1}[0]/\Orth^+(T_{\Co, 1})$, there is an identification
 \[
 v_0^\perp / v_0 \cong \generators{2} + E_8(2) \cong (9,9,1)_1
 \]
 whose Coxeter diagram is obtained from $\fentwo$ by restriction:
 
-\ctikzsvg{tikz/k3-to-enriques-to-coble.tex}
+\ctikzsvg{tikz/coxeter-diagrams/k3-to-enriques-to-coble.tex}
 \end{theorem}
 \end{frame}
 
@@ -478,23 +485,6 @@ whose Coxeter diagram is obtained from $\fentwo$ by restriction:
 \includegraphics[width=0.7\linewidth]{screenshots/f-en-2-folding.png} 
 \includegraphics[width=0.5\linewidth]{screenshots/example-ias2.png}
 \end{center}
-\end{frame}
-
-\begin{frame}\frametitle{$\IAS^2$ and dlt models}
-\begin{center}
-\includegraphics[width=\linewidth]{screenshots/f-en-2-stable-models}
-\end{center}
-{\tiny
-Surfaces appearing as (double covers of) irreducible components in divisorial log terminal models:
-\begin{itemize}
-\item $\Bl_{4\Tor}(\PP^1\times \PP^1)$
-\item $\Bl_{2\Tor}\FF_4$
-\item $\Bl_{2\mathrm{Nontor}}(\PP^1\times \PP^1)$
-\item $\FF_2$
-\item An $A_{15}$ $\ADE$ surface
-\end{itemize}
-One takes the corresponding integral affine manifolds and performs contractions to obtain KSBA stable models.
-}
 \end{frame}
 
 \begin{frame}\frametitle{Irreducible components of KSBA Stable Models}
@@ -534,6 +524,133 @@ One takes the corresponding integral affine manifolds and performs contractions 
 \end{subfigure}
 \end{figure}
 
+\end{frame}
+
+\begin{frame}\frametitle{$\IAS^2$ and dlt models}
+\begin{center}
+\includegraphics[width=\linewidth]{screenshots/f-en-2-stable-models}
+\end{center}
+{\tiny
+Surfaces appearing as (double covers of) irreducible components in divisorial log terminal models:
+\begin{itemize}
+\item $\Bl_{4\Tor}(\PP^1\times \PP^1)$
+\item $\Bl_{2\Tor}\FF_4$
+\item $\Bl_{2\mathrm{Nontor}}(\PP^1\times \PP^1)$
+\item $\FF_2$
+\item An $A_{15}$ $\ADE$ surface
+\end{itemize}
+One takes the corresponding integral affine manifolds and performs contractions to obtain KSBA stable models.
+}
+\end{frame}
+
+\section{Upcoming Work}
+
+\begin{frame}\frametitle{Halphen Surfaces and $1 \leq n \leq 10$ Boundary Components}
+{\scriptsize
+\begin{itemize}\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}
+\item A \textbf{rational elliptic surface} \cite{MZ21} is a smooth, projective, rational surface $Y$ admitting a relatively minimal fibration $\pi: Y \to \PP^1$ with smooth elliptic generic fiber; its \textbf{index} is the minimal $m$ such that $\pi$ corresponds to $\abs{-mK_Y}$.
+\item A \textbf{Halphen pencil of index $m$} is a pencil of curves of degree $3m$ in $\PP^2$ with $9$ basepoints; minimally resolving them yields a \textbf{Halphen surface of index $m$} (equivalently \cite[Def.~3.18]{Gri18}, $\abs{-mK_Y}$ is $1$-dimensional, has no fixed part, and defines a basepoint-free pencil).
+\end{itemize}
+}
+\vspace{0.3em}
+\begin{center}
+{\tiny
+\renewcommand{\arraystretch}{1.05}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{rrrc ll}
+\toprule
+$n$ & $\abs{\Sigma}$ & $K_V^2$ & $(r, a, \delta)$ & $S_{\Co, n}$ & $T_{\Co, n} = S_{\Co, n}^{\perp}$ \\
+\midrule
+1 & 10 & $-1$ & $(11,11,1)$ & $\mathrm{II}_{1,9}(2) \oplus \mathrm{I}_{0,1}(2)$ & $\mathrm{I}_{2,9}(2)$ \\
+2 & 11 & $-2$ & $(12,10,1)$ & $\mathrm{II}_{1,1} \oplus \mathrm{I}_{0,2}(2) \oplus \mathrm{E}_{8}(2)$ & $\mathrm{I}_{2,8}(2)$ \\
+3 & 12 & $-3$ & $(13,9,1)$ & $\mathrm{II}_{1,1} \oplus \mathrm{I}_{0,7}(2) \oplus \mathrm{D}_{4}$ & $\mathrm{I}_{2,7}(2)$ \\
+4 & 13 & $-4$ & $(14,8,1)$ & $\mathrm{II}_{1,1}(2) \oplus \mathrm{I}_{0,5}(2) \oplus \mathrm{E}_{7}$ & $\mathrm{I}_{2,6}(2)$ \\
+5 & 14 & $-5$ & $(15,7,1)$ & $\mathrm{II}_{1,1}(2) \oplus \mathrm{I}_{0,5}(2) \oplus \mathrm{E}_{8}$ & $\mathrm{I}_{2,5}(2)$ \\
+6 & 15 & $-6$ & $(16,6,1)$ & $\mathrm{II}_{1,9} \oplus \mathrm{I}_{0,6}(2)$ & $\mathrm{I}_{2,4}(2)$ \\
+7 & 16 & $-7$ & $(17,5,1)$ & $\mathrm{II}_{1,1}(2) \oplus \mathrm{I}_{0,1}(2) \oplus \mathrm{E}_{7}^{\oplus 2}$ & $\mathrm{I}_{2,3}(2)$ \\
+$8^{\ast}$ & 17 & $-8$ & $(18,4,0)$ & $\mathrm{II}_{1,1}(2) \oplus \mathrm{D}_{8} \oplus \mathrm{E}_{8}$ & $\mathrm{II}_{1,1}(2)^{\oplus 2}$ \\
+8 & 17 & $-8$ & $(18,4,1)$ & $\mathrm{II}_{1,1}(2) \oplus \mathrm{I}_{0,1}(2) \oplus \mathrm{E}_{7} \oplus \mathrm{E}_{8}$ & $\mathrm{I}_{2,2}(2)$ \\
+9 & 18 & $-9$ & $(19,3,1)$ & $\mathrm{II}_{1,1}(2) \oplus \mathrm{I}_{0,1}(2) \oplus \mathrm{E}_{8}^{\oplus 2}$ & $\mathrm{I}_{2,1}(2)$ \\
+10 & 19 & $-10$ & $(20,2,1)$ & $\mathrm{II}_{1,17} \oplus \mathrm{I}_{0,2}(2)$ & $\mathrm{I}_{2,0}(2)$ \\
+\bottomrule
+\end{tabular}
+\\[2pt]
+Eleven K3 lattice families for Coble surfaces with $1 \leq n \leq 10$ boundary components \cite[Table~5.1]{CDL25}. $^{\ast}$At $n=8$: $T_{\Co, 8}$ ($\delta=0$) and $T_{\Co, 8, \delta=1}$.
+}
+\end{center}
+\end{frame}
+
+\begin{frame}\frametitle{Moduli Spaces and Period Embeddings}
+{\scriptsize
+\begin{itemize}\setlength{\itemsep}{2.5pt}\setlength{\parskip}{0pt}
+\item $M_{\Co, n}$: moduli of Coble surfaces with $n$ boundary components.
+\item $M_{\mathrm{RES}, m, \vec{a}}$: moduli of index-$m$ rational elliptic surfaces with fiber configuration $\vec{a}$ (e.g.\ $M_{\mathrm{RES}, 1}$ \cite{Mir81}, $M_{\mathrm{RES}, 2}$ \cite{MZ21}, $\vec{a} = (I_k)$); Jacobian fibration $J\colon M_{\mathrm{RES}, m, \vec{a}} \to M_{\mathrm{RES}, 1, \vec{a}}$, $Y \mapsto J(Y)$ \cite{CD12}.
+\item $M_{H, m, \vec{a}}$: moduli of index-$m$ Halphen pencils in $\PP^2$ \cite{Zan23}.
+\item Index-$2$ Halphen K3 period quotients \cite[\S 4C]{AE22}:
+\[
+F_{(10+n, 12-n, \delta)} \definedas \Orth^+(T_{\Co, n, \delta}) \backslash D_{T_{\Co, n, \delta}},
+\qquad
+F_{(10+n, 12-n, \delta)}^{(2)} \definedas \Gamma_{\Co, n}^{(2)} \backslash D_{T_{\Co, n, \delta}},
+\]
+where $\Gamma_{\Co, n}^{(2)} \definedas \Orth^+(T_{\Co, n, \delta}) \cap \im\!\big(\Stab_{\Gamma_{\En, 2}}(T_{\Co, n, \delta}) \to \Orth(T_{\Co, n, \delta})\big)$.
+\item Since $\exists\, T_{\Co, n, \delta} \injects T_{\En} \injects T_{(2,2,0)} \injects \lkt$ and $\Gamma_{\Co, n}^{(2)} \leq \Orth^+(T_{\Co, n, \delta})$, $\Gamma_{\En, 2} \leq \Orth^+(T_{\En})$ have finite index, both vertical maps below have finite fibres:
+\[
+\begin{tikzcd}[ampersand replacement=\&, column sep=1.8em, row sep=1.6em]
+F_{(10+n, 12-n, \delta)} \arrow[r] \& F_{\En} \& {\displaystyle\coprod_{h}} F_{\En, h} \arrow[l, "\text{fin.}"'] \arrow[r] \& {\displaystyle\coprod_{d}} F_{2d} \\
+F_{(10+n, 12-n, \delta)}^{(2)} \arrow[u, "\text{fin.}"'] \arrow[r] \& F_{\En, 2} \arrow[u, "\text{fin.}"'] \arrow[ur, hook] \arrow[r] \& F_{(2,2,0)} \arrow[r] \arrow[ur, hook] \& F_4 \arrow[u, hook]
+\end{tikzcd}
+\]
+\end{itemize}
+}
+\end{frame}
+
+\begin{frame}\frametitle{Geometric Maps Between Moduli Spaces}
+\begin{center}
+\vspace{-0.2em}
+{\scriptsize
+\begin{tikzcd}[ampersand replacement=\&, column sep=1.2em, row sep=0.8em]
+M_{H, 2, (I_n)} \arrow[r, "\rho"] \& M_{\mathrm{RES}, 2, (I_n)} \arrow[dr, dashed, shift left=2.5pt, "\beta_2"] \arrow[drr, dashed, bend left=11, "\kappa_2"] \& \&[1.2em] \\
+\& \& M_{\Co, n} \arrow[ul, dashed, shift left=2.5pt, "\gamma_2"] \arrow[dl, dashed, shift left=2.5pt, "\gamma_1"] \arrow[r, dashed, "\kappa"] \& F_{(10+n, 12-n, \delta)} \\
+{\displaystyle\coprod_{k_1+k_2=n}} M_{H, 1, (I_{k_1}, I_{k_2})} \arrow[r, "\rho"] \& {\displaystyle\coprod_{k_1+k_2=n}} M_{\mathrm{RES}, 1, (I_{k_1}, I_{k_2})} \arrow[ur, dashed, shift left=2.5pt, "\beta_1"] \arrow[urr, dashed, bend right=11, "\kappa_1"'] \& \&
+\end{tikzcd}\par
+}
+\vspace{2pt}
+{\tiny Top row: $1 \leq n \leq 9$; bottom row: $2 \leq n \leq 10$. Dashed arrows are conjectural on moduli.\par}
+\end{center}
+\vspace{-0.3em}
+{
+\setbeamerfont{itemize/enumerate body}{size=\footnotesize}
+\begin{itemize}\setlength{\itemsep}{4pt}\setlength{\parskip}{0pt}
+\item $\rho$: blow up $9$ basepoints of pencil in $\PP^2$ and forget $Y \to \PP^2$, mod $\operatorname{Bir}(\PP^2)$ \cite[Rmk.~4.9.4]{CDL25}.
+\item $\beta_2 / \gamma_2$: blow up $n$ nodes of a simple $I_n$ fiber / contract $n$ disjoint $(-1)$-curves mapping $C$ to a simple $I_n$ fiber \cite{DZ99, DM20, DK25}.
+\item $\beta_1 / \gamma_1$: blow up $n$ nodes of two simple fibers $(I_{k_1}, I_{k_2})$ / contract $n$ disjoint $(-1)$-curves mapping $C$ to $(I_{k_1}, I_{k_2})$ \cite[Prop.~9.1.4]{DK25}.
+\item $\kappa / \kappa_i$: K3 double cover branched along $C$ / along simple fiber(s) + minimal resolution \cite[\S 4C]{AE22}.
+\end{itemize}
+}
+\end{frame}
+
+\begin{frame}\frametitle{Nodal and Unigonal Enriques Surfaces}
+
+The two other distinguished Heegner divisors in $\fentwo$ are the
+$(-4)$-hyperplane loci \cite{Nam85, AEGS25}:
+\begin{itemize}
+\item \textbf{Nodal:} Enriques surfaces containing a smooth rational
+$(-2)$-curve. The generic K3 cover has transcendental lattice
+\[
+T_{\Nod} \cong \generators{4} \oplus U \oplus E_8(2)
+\qquad \text{\cite[\S 5.6]{CDL25}}.
+\]
+\item \textbf{Unigonal:} the degree-two model with K3 cover
+$X \mapsvia{2-\text{to}-1} \PP(1,1,2)$ \cite[\S 2.2]{AEGS25}.
+\end{itemize}
+
+\begin{goal}
+Compute their Baily--Borel cusp incidence diagrams and the maps to
+$\bd\bbcpt{\fentwo}$. Compare their normalized KSBA closures with
+semitoroidal compactifications and classify their stable limits.
+\end{goal}
+
+Unlike $T_{\Co}$, the lattice $T_{\Nod}$ is not $2$-elementary.
 \end{frame}
 
 \begin{frame}[allowframebreaks]{References}

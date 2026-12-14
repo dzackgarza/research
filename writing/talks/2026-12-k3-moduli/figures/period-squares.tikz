@@ -1,0 +1,15 @@
+\[
+\begin{tikzcd}[ampersand replacement=\&, row sep=large, column sep=huge]
+\mathcal J(M)\arrow[r,"\mathrm{per}"]\arrow[d]
+\&D_L\arrow[d]\\
+\operatorname{Teich}(M)\arrow[r]
+\&F_L
+\end{tikzcd}
+\qquad
+\begin{tikzcd}[ampersand replacement=\&, row sep=large, column sep=huge]
+\mathcal J^{\mathrm{alg}}(M)\arrow[r,"\mathrm{per}"]\arrow[d]
+\&D_L^{\mathrm{alg}}\arrow[d]\\
+\operatorname{Teich}^{\mathrm{alg}}(M)\arrow[r]
+\&F_L^{\mathrm{alg}}.
+\end{tikzcd}
+\]
