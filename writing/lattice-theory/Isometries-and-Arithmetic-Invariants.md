@@ -338,3 +338,159 @@ $$
 ::: {.remark #rmk:integral-local-isometry-cannot-be-replaced-by-rational-local-isometry title="Integral local isometry cannot be replaced by rational local isometry"}
 Over $\bZ$, let $L$ have rank $r>0$ and nonsingular Gram matrix $B$. For $m>1$, the lattice $mL$ has Gram matrix $m^2B$ in its scaled basis, so its determinant is $m^{2r}\det B$. It cannot lie in $\operatorname{Gen}(L)$: at a prime $p\mid m$, an integral local isometry changes the Gram determinant by the square of a $\bZ_p^\times$-unit, preserving its valuation, whereas the scaled determinant has valuation greater by $2r\operatorname{ord}_p(m)$. Nevertheless $mL$ and $L$ span the same rational space and hence have isometric fraction-field extensions at every place. Thus the fraction-field-only condition would give infinitely many different integral classes even for a positive-definite lattice.
 :::
+
+
+## Local integral Hermitian isometries {#sec-local-hermitian-isometries}
+
+For the Hermitian version of @def:genus, the completions must be taken at the places of the **specified fixed field**. Let $K$ be a characteristic-zero nonarchimedean local field with integer ring $R$, maximal ideal $\mathfrak p$, and residue cardinality $q$. Let $E/K$ be quadratic étale with its nontrivial $K$-involution $\sigma$, and let $B$ be the maximal order of $E$. Write $I$ for the maximal ideal if $E$ is a field, and $I=\mathfrak p B$ if $E=K\times K$. In the latter case $\sigma$ exchanges the factors; neither individual factor with the identity involution models this Hermitian problem. Put $P^*=\sigma(P)^{\mathsf T}$ and use the conjugate-linear-first convention, so the transporter from a Gram matrix $H$ to a Gram matrix $G$ satisfies $P^*GP=H$. For the linear-first convention conjugate both Gram matrices. In every quotient $B/I^k$ the involution is induced by the actual $\sigma$, even when its action on $B/I$ is trivial.
+
+The local lattice bases used below are bases of the completed lattice, including its fractional-ideal coefficients, not merely bases of its scalar extension to $E$.
+
+### An unweighted finite precision criterion
+
+::: {.proposition #prop:hermitian-unweighted-lift title="Finite precision criterion for an integral Hermitian transporter"}
+Let $G,H$ be nonsingular integral Hermitian Gram matrices of equal rank. Choose integers $b,a\geq0$ such that $I^b G^{-1}\subseteq\operatorname{Mat}_n(B)$ and some $t\in I^{-a}$ satisfies $t+\sigma(t)=1$. For $k\geq1$ put
+$$
+N=\max(b+2a+1,b+a+k).
+$$
+The image modulo $I^k$ of the exact integral transporter is the projection of
+$$
+\{P\in\operatorname{GL}_n(B/I^N):P^*GP=H\bmod I^N\}.
+$$
+:::
+
+::: {.proof}
+An invertible matrix over $B/I^N$ has an integral invertible representative $P$. Put $A=P^*GP$, $D=H-A$ and $Z=tA^{-1}D$. Since $I^b A^{-1}$ is integral, $Z$ has entries in $I^{N-b-a}\subseteq I^k$. The replacement $P(1+Z)$ is invertible, agrees with $P$ modulo $I^k$, and has error
+$$
+(1+Z)^*A(1+Z)-H=Z^*AZ
+=\sigma(t)tDA^{-1}D\in I^{2N-b-2a}\operatorname{Mat}_n(B).
+$$
+Iterating at error depths $N_{j+1}=2N_j-b-2a$ gives depths tending to infinity; the inverse bound remains $b$ because all matrices $P$ remain integral invertible. Completeness gives the required limit, still invertible modulo $I$. Conversely an exact transporter reduces to a solution at depth $N$. The split case uses the same calculation componentwise.
+:::
+
+The choice $t=1/2$ always exists. At an unramified field place the residue trace is surjective, so the trace of an integral element can be a unit; dividing by that trace gives $a=0$. The same bound holds at a nondyadic place, and at a split place use $t=(1,0)$. Thus for a unimodular Gram matrix at these places every invertible Gram solution lifts at its original positive depth.
+
+::: {.example #ex:hermitian-dyadic-gram-image title="A unimodular dyadic Gram image need not lift"}
+Over $B=\mathbb Z_2[\pi]$ with $\pi^2=-2$ and $\sigma(\pi)=-\pi$, take $H=\left[\begin{smallmatrix}4&1\\1&4\end{smallmatrix}\right]$. This Gram matrix is unimodular at $2$ and defines a positive-definite form over $\mathbb Q(\sqrt{-2})$. Its residue matrix is alternating, so the residue Gram group over $\mathbb F_2$ has order six. However, for $x=a+b\pi$ and $y=c+d\pi$, the divided norm is
+$$
+\frac{h((x,y),(x,y))}{2}=2(x\sigma(x)+y\sigma(y))+ac+2bd.
+$$
+Consequently an integral isometry must preserve $ac$ on $\mathbb F_2^2$. It can only fix or exchange the two nonzero isotropic vectors, and both permutations lift as integral isometries. The true image therefore has order two, not six. In particular the upper triangular shear with off-diagonal entry $1$ does not lift. Its anisotropic residue column has norm $2$ modulo $4$, whereas each column must have norm $4$. The raw Gram congruence modulo $I^4=(4)$ already detects this obstruction.
+:::
+
+### Direct lifting from ordinary residue matrices in Jordan bases
+
+By Kirschmer, [*Determinant groups of hermitian lattices over local fields*, Definition 2.1 and Proposition 3.2](https://arxiv.org/abs/1904.04518), the local lattice admits an orthogonal decomposition into modular summands. Group the summands by their scale $I^i$. A Gram block $H_i$ of an $I^i$-modular summand has entries in $I^i$, with inverse entries in $I^{-i}$. In particular these are ordinary lattice bases, including in the ramified dyadic case. Equality of Jordan scale multiplicities for two isometric lattices is necessary: the elementary divisors of their Gram maps agree under invertible left and right transformations (in the split case use either factor). The following criterion decides liftability of a specified residue matrix; the determinant-group classification in Kirschmer's Theorem 3.7 alone does not decide it.
+
+::: {.lemma #lem:hermitian-trace-ideal title="Relative different and trace of a fractional ideal"}
+In the field case write $e=e(E/K)$ and $\mathfrak D_{E/K}=I^d$. Put $c=\max(0,d-e+1)$. In the split case put $e=1$, $d=c=0$. For every integer $m$ the trace ideal $T_m=\operatorname{Tr}_{E/K}(I^m)$ satisfies
+$$
+T_m=\mathfrak p^{\lfloor(m+d)/e\rfloor},
+\qquad
+K\cap I^{m+c}\subseteq T_m.
+$$
+Here $K$ is embedded diagonally in the split case.
+:::
+
+::: {.proof}
+In the field case $\operatorname{Tr}(I^m)\subseteq\mathfrak p^a$ holds precisely when $\operatorname{Tr}(\mathfrak p^{-a}I^m)\subseteq R$. Since $\mathfrak p^{-a}I^m$ is a $B$-ideal this is equivalent to its containment in the inverse different $I^{-d}=\{x:\operatorname{Tr}(xB)\subseteq R\}$. Thus $m-ea\geq-d$, which proves the trace-ideal formula. Also $K\cap I^{m+c}=\mathfrak p^{\lceil(m+c)/e\rceil}$ and $\lceil(m+d-e+1)/e\rceil=\lfloor(m+d)/e\rfloor$. Increasing $c$ only decreases the ideal on the left. In the split case trace is addition of the two coordinates and the formula follows directly.
+:::
+
+::: {.theorem #thm:hermitian-direct-residue-lifting title="Direct Hermitian residue lifting above the relative different threshold"}
+Let $G=\bigoplus_iG_i$ and $H=\bigoplus_iH_i$ be nonsingular Hermitian Gram matrices in local Jordan bases, with matching multiplicities $n_i$ of their scales $I^i$; the block entries and their inverses satisfy the bounds above. A common nonzero fixed-field scalar may first be used to make both matrices integral. Let $c$ be as in @lem:hermitian-trace-ideal and $k>c$.
+
+For $U\in\operatorname{GL}_n(B/I^k)$ compute $Y=U^{-1}$ in that quotient. Construct an integral matrix $X$ in blocks as follows. For $i\geq j$ choose any lift of $U_{ij}$ modulo $I^k$. For $i<j$, choose
+$$
+X_{ij}\equiv G_i^{-1}(Y_{ji})^*H_j\pmod{I^{k+j-i}},
+$$
+using any integral lift of $Y_{ji}$; reject if the resulting block does not reduce to $U_{ij}$ modulo $I^k$. In the absence of rejection, put $D=X^*GX-H$.
+
+Then $U$ is the reduction of an exact integral transporter if and only if, for every block and every individual diagonal entry,
+$$
+D_{ij}\in I^{k+\max(i,j)}\operatorname{Mat}_{n_i,n_j}(B),
+\qquad
+(D_{ii})_{aa}\in T_{k+i}.
+$$
+There is no search over extensions of $U$ to higher residue depth. The threshold on $k$ does not depend on the largest Jordan scale.
+:::
+
+::: {.proof}
+Define the order $\mathcal A$ of block matrices $Z$ with $Z_{ij}$ in $I^{\max(0,j-i)}$. It is closed under multiplication since $\max(0,j-i)\leq\max(0,h-i)+\max(0,j-h)$. It is stable under each involution $Z\mapsto H^{-1}Z^*H$ and $Z\mapsto G^{-1}Z^*G$: on block $(i,j)$ the latter operations change the lower bound to $-i+\max(0,i-j)+j=\max(0,j-i)$. Every integral invertible element of $\mathcal A$ has inverse in $\mathcal A$ by Cayley–Hamilton and the unit determinant.
+
+For any $l\geq0$, let $\mathcal M_l=H I^l\mathcal A=G I^l\mathcal A$. These equalities follow from the modular block bounds: $\mathcal M_l$ consists precisely of matrices with block $(i,j)$ in $I^{l+\max(i,j)}$. In particular it is stable under star. Multiplication on the right by $I^s\mathcal A$ or on the left by $(I^s\mathcal A)^*$ takes $\mathcal M_l$ into $\mathcal M_{l+s}$. The ideal $I^l\mathcal A$ is defined entrywise, so no choice of generator of $I$ enters these assertions.
+
+An exact transporter $P$ satisfies $P=G^{-1}(P^{-1})^*H$. Since $P^{-1}$ is integral, $P\in\mathcal A$ and the formula determines its upper blocks modulo $I^{k+j-i}$ from its ordinary residue inverse. Thus reconstruction does not reject and $X-P\in I^k\mathcal A$. Conversely the reconstruction, whenever it does not reject, produces an element $X\in\mathcal A\cap\operatorname{GL}_n(B)$, since its upper blocks have the required divisibility and $X\bmod I=U\bmod I$ is invertible.
+
+Let $\mathcal W_l$ be the Hermitian elements of $\mathcal M_l$ with each individual diagonal entry in block $i$ belonging to $T_{l+i}$. The linear map
+$$
+I^l\mathcal A\longrightarrow\mathcal W_l,\qquad
+Z\longmapsto HZ+Z^*H
+$$
+is surjective. Indeed, for a prescribed $D'\in\mathcal W_l$, choose $C\in\mathcal M_l$ above the individual matrix diagonal equal to the corresponding entries of $D'$, below it equal to zero, and on it with trace equal to the corresponding entries of $D'$. This is possible by the definition of $T_{l+i}$. Then $C+C^*=D'$ and $Z=H^{-1}C\in I^l\mathcal A$. This argument does not require diagonalizing the Hermitian form within its modular blocks.
+
+For necessity write $X=P+F$, where $F\in I^k\mathcal A$. Then $P^*GF\in\mathcal M_k$, so $P^*GF+F^*GP\in\mathcal W_k$. The remaining term $F^*GF$ is Hermitian in $\mathcal M_{2k}$; its individual diagonal entry in block $i$ lies in $K\cap I^{2k+i}\subseteq T_{k+i}$ by @lem:hermitian-trace-ideal and $k\geq c$. Hence $X^*GX-H\in\mathcal W_k$.
+
+For sufficiency start with $D\in\mathcal W_k$ and solve $HZ+Z^*H=-D$ with $Z\in I^k\mathcal A$. The new matrix $X(1+Z)$ is integral invertible and has the same ordinary residue. Its error is
+$$
+DZ+Z^*D+Z^*(H+D)Z.
+$$
+This is Hermitian and belongs to $\mathcal M_{2k}$. Its individual diagonal entry in block $i$ lies in $K\cap I^{2k+i}\subseteq T_{2k-c+i}$, so the entire error belongs to $\mathcal W_{2k-c}$. Repeat at depths $k_{t+1}=2k_t-c$. Since $k>c$, the depths tend to infinity and every correction is in $I^k\mathcal A$. Completeness and the polynomial Gram equation give the exact integral transporter in the prescribed residue. Necessity and sufficiency for arbitrary choices of representatives also prove that the verdict is independent of those choices.
+:::
+
+::: {.corollary #cor:hermitian-arbitrary-depth-image title="Finite local images and discriminant actions"}
+To compute the full image of the integral transporter at any depth $k\geq1$, use @thm:hermitian-direct-residue-lifting at depth $\max(k,c+1)$ and project the accepted ordinary residues modulo $I^k$. In particular nonemptiness decides integral local isometry after comparison of the Jordan types. This computes a matrix image, not merely the determinant group. The construction remains valid for a transporter between different lattices; matching scale multiplicities alone does not assert that such a transporter exists.
+
+For $G=H$, choose $b$ with $I^b H^{-1}$ integral. Then $L^\#\subseteq I^{-b}L$, where $L^\#$ is the Hermitian dual lattice. At depth $k\geq\max(1,b)$, two exact automorphisms with the same ordinary residue differ on $L^\#$ by a map into $L$, hence act identically on $L^\#/L$. The accepted residues therefore determine the full local image on this quotient. For finite congruence markings on a global Hermitian lattice one must still impose the simultaneous global determinant obstruction; local images alone need not be the global arithmetic image.
+:::
+
+### Congruence subgroups and exact layer orders
+
+::: {.theorem #thm:hermitian-congruence-layer-orders title="Orders of the successive Hermitian congruence quotients"}
+Let $G=H$, let $P_k$ be the kernel of ordinary reduction of the integral unitary group modulo $I^k$, and put $n=\sum_i n_i$, $Q=|B/I|$. For $k>c$ set
+$$
+\delta_i(k)=
+\left\lfloor\frac{k+i+1+d}{e}\right\rfloor-
+\left\lfloor\frac{k+i+d}{e}\right\rfloor.
+$$
+Then
+$$
+[P_k:P_{k+1}]
+=Q^{n(n+1)/2}q^{-\sum_i n_i\delta_i(k)}.
+$$
+For split or unramified $E/K$ this is $q^{n^2}$ at every positive depth. For ramified $E/K$ it gives $[P_k:P_{k+2}]=q^{n^2}$ for $k>c$.
+:::
+
+::: {.proof}
+Use the order and modules $\mathcal A$, $\mathcal M_l$, $\mathcal W_l$ from the proof of @thm:hermitian-direct-residue-lifting. The inverse reconstruction identity for an exact isometry implies
+$$
+P_k=U(H)\cap(1+I^k\mathcal A)
+$$
+for every positive $k$: if its ordinary residue is $1$, so is the residue of its inverse, which forces the additional upper-block divisibility. Conversely weighted congruence implies ordinary congruence.
+
+The quotient of $1+I^k\mathcal A$ by $1+I^{k+1}\mathcal A$ is additive, identified with $I^k\mathcal A/I^{k+1}\mathcal A$, since $2k\geq k+1$. A class $Z$ in the latter quotient has an exact isometry representative $1+Z\bmod I^{k+1}\mathcal A$ precisely when the linear defect $HZ+Z^*H$ vanishes in $\mathcal W_k/\mathcal W_{k+1}$. For necessity expand around an exact isometry. For sufficiency the quadratic defect $Z^*HZ$ belongs to $\mathcal W_{2k-c}\subseteq\mathcal W_{k+1}$ by the trace inclusion and $k>c$; apply the correction argument at depth $k+1$ to $1+Z$. The kernel of the surjective linear defect map on these quotients therefore identifies with $P_k/P_{k+1}$.
+
+The source has order $Q^{n^2}$. In the target each unordered pair of different individual coordinates contributes one copy of $B/I$, and each individual diagonal coordinate in block $i$ contributes $T_{k+i}/T_{k+i+1}$ of order $q^{\delta_i(k)}$, by @lem:hermitian-trace-ideal. Dividing gives the formula. When $e=1$ we have $d=0$, $Q=q^2$ and every $\delta_i(k)=1$. When $e=2$, $Q=q$ and $\delta_i(k)+\delta_i(k+1)=1$, giving the two-step formula.
+:::
+
+::: {.example #ex:hermitian-separated-jordan-scales title="Ramified dyadic congruence images at separated scales"}
+Take $E=\mathbb Q_2(\pi)$ with $\pi^2=-2$ and $H=\operatorname{diag}(1,2^m)$ for any $m\geq1$. The polynomial is Eisenstein, the maximal order is $\mathbb Z_2[\pi]$, and its relative different is $(2\pi)=I^3$ (Kirschmer, Lemma 3.1). Thus $e=2$, $d=3$, $c=2$, with occupied scales $0,2m$. The successive indices at odd $k\geq3$ and even $k\geq4$ are respectively $8$ and $2$, and the two-step index is $16$. For rank one with $H=[1]$ the corresponding one-step indices are $2$ and $1$. In an unramified quadratic rank-two example the one-step index is $16$ at every positive depth over $\mathbb Q_2$.
+
+There is an independent finite calculation for this family using the unweighted cutoff @prop:hermitian-unweighted-lift. Put $\lambda=2^m$. Every exact isometry has the form
+$$
+P=\begin{pmatrix}a&-\lambda\sigma(z)u\\ z&\sigma(a)u\end{pmatrix},
+\quad a\sigma(a)+\lambda z\sigma(z)=1,\quad u\sigma(u)=1.
+$$
+Indeed $u=\det P$ has norm one, and comparing the adjugate formula for $P^{-1}$ with $H^{-1}P^*H$ gives the second column. Conversely the two scalar norm equations give $P^*HP=H$ directly.
+
+To enumerate the exact image modulo $I^k$, take $N=\max(2m+5,2m+2+k)$, enumerate $a,z,u$ in $B/I^N$ satisfying these scalar equations modulo $I^N$, form $P$, and project modulo $I^k$. Every such matrix has unit determinant and satisfies the raw Gram equation modulo $I^N$, hence lifts by @prop:hermitian-unweighted-lift; every exact matrix occurs. This gives a distinct finite oracle for the direct criterion. Represent an element of $B/I^r$ by $a+b\pi$ with $0\leq a<2^{\lceil r/2\rceil}$ and $0\leq b<2^{\lfloor r/2\rfloor}$, multiplying by $\pi^2=-2$ and taking the norm $a^2+2b^2$. For the direct test enumerate the ordinary invertible residues at depth $k$, reconstruct their upper block using the inverse, and check the weighted entry and trace ideals. Exact integer enumeration of the two sets, not just their cardinalities, gives the same images for the following parameters:
+
+| $m$ | Depth $3$ | Depth $4$ | Depth $5$ |
+| ---: | ---: | ---: | ---: |
+| $1$ | $16$ | $128$ | $256$ |
+| $2$ | $16$ | $128$ | $256$ |
+| $4$ | $32$ | $256$ | $512$ |
+
+The image sizes need not agree across scales at the initial depth; the successive layer ratios do agree. The enumeration is an independent check on the proof, not a claim about a Sage or Magma implementation.
+:::
+
+The cutoff and direct lifting proofs, including the divided-norm obstruction, originate in the investigation [research#962](https://github.com/dzackgarza/research/issues/962), specifically the [unweighted cutoff](https://github.com/dzackgarza/research/issues/962#issuecomment-7663684498) and [Jordan-weighted lifting and layer computation](https://github.com/dzackgarza/research/issues/962#issuecomment-7680635389). They are separate from quadratic spinor-norm lifting ([research#916](https://github.com/dzackgarza/research/issues/916)) and genus normalization ([research#894](https://github.com/dzackgarza/research/issues/894)). They use the actual coefficient involution and the relative different; substituting the identity involution at a ramified place or an absolute different of the coefficient field changes the problem.
