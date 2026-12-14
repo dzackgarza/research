@@ -39,19 +39,19 @@ Fix a Hilbert polynomial $P_L$. A @term:def:halphen-polarized-family is an objec
 
 ::: {.definition #def:halphen-marked-res title="The marking in Miranda--Zanardini's moduli space" defines="marked rational elliptic surface of index two; marked rational elliptic surface"}
 
-A @term:def:halphen-marked-res in [@MZ21, §1] is a pair $(Y,\theta)$, where $Y$ is a smooth projective rational surface with a relatively minimal genus-one fibration of index two (@def:halphen-surface-index), and $\theta\subset Y$ is a chosen rational bisection. More generally, their marked rational elliptic surface of index $m$ is the smooth surface $Y$ together with a chosen rational $m$-section. The marking is this curve; a Picard-lattice marking and an ordering of fibre components are different data. Theorem 1.1 of that source concerns the index-two smooth marked pairs.
+Start with a smooth index-two Halphen surface $Y$ (@def:halphen-surface-index) and a chosen smooth rational bisection $\theta$. In the published definition of Miranda--Zanardini [@MZ21, §1, p. 2 of the accepted manuscript], the @term:def:halphen-marked-res is the pair $(\bar Y,\theta)$ obtained by contracting the fibre components disjoint from $\theta$; $\bar Y$ has only rational double points and $\theta$ is relatively ample. The marking is the curve, not a Picard-lattice marking or an ordering of fibre components. The smooth pair $(Y,\theta)$ is a separate family problem. The published Theorem 1.1 uses the contracted object.
 :::
 
 ::: {.proposition #prop:known-halphen-moduli title="Moduli of rational elliptic surfaces of index $1$ and $2$"}
 
-1. Marked rational elliptic surfaces (@def:halphen-marked-res) of index $1$ (@def:halphen-surface-index) depend on $8$ parameters and are parametrized by an open subset of the Grassmannian $\Gr(2,10)$ of pencils of plane cubics.
+1. Marked rational elliptic surfaces (@def:halphen-marked-res) of index $1$ (@def:halphen-surface-index) depend on $8$ parameters. Plane cubic pencil presentations are parametrized by an open subset of the $16$-dimensional Grassmannian $\Gr(2,10)$ before quotienting by projective changes of coordinates.
    Marked rational elliptic surfaces of index at least $2$ depend on $9$ parameters; the additional parameter is the choice of the multiple fiber (@def:multiple-fibre) [@MZ21, §1].
 
 2. A rational Weierstrass fibration $X\to\PP^1$ is defined by a pair of forms $(A,B)$, up to the action of $k^*\times\SL(V_1)$.
    The point of the GIT quotient of [@Mir81, §4] represented by $(A,B)$ is stable if and only if $X$ has a smooth generic fibre and the associated elliptic surface has only reduced fibres [@Mir81, Thm. 6.2].
    The stable locus $W_1$ is a coarse moduli space for stable rational Weierstrass fibrations, and the GIT quotient of [@Mir81, §4] is a compactification $\overline W_1$ of it [@Mir81, Thm. 7.2 and §7].
 
-3. A moduli space for the smooth marked pairs $(Y,\theta)$ of index $2$ in @def:halphen-marked-res exists as a noncomplete toric variety of dimension $9$, the quotient of an affine toric variety by an action of $\mathbb G_m$.
+3. Miranda--Zanardini construct a moduli space for the contracted marked pairs $(\bar Y,\theta)$ of index $2$ in @def:halphen-marked-res as a noncomplete toric variety of dimension $9$, the quotient of an affine toric variety by an action of $\mathbb G_m$. Their Theorem 2.3 gives a correspondence of geometric isomorphism classes with the specified $(4,3)$ branch curves, not a relative stack equivalence or a simultaneous resolution [@MZ21, Thm. 2.3].
    It has compactifications that are complete toric varieties, the quotients of $\mathbb A^{12}$ by actions of $\mathbb G_m^3$ [@MZ21, Thm. 1.1].
 
 4. Let $V = H^0(\PP^2,\mathcal O_{\PP^2}(1))$.
@@ -101,7 +101,7 @@ $$
 $$
 and the quotient-and-contraction correspondence with terminal Coble families. Compare these family constructions with the branched covers of [@Kim20, §3.1] and the quotients and contractions of [@AE22, §4C]. Determine the extra choices, inertia, and geometric fibres of each map, including multiple eligible fibres, bisections, contractions, square-root data, and simultaneous resolutions. Establish the branch construction and existence of simultaneous resolutions over a given base, and their behavior under base change. Determine the locus on which the period has each proposed lattice type. For $k=8$, determine which objects yield each of the two coparities in @tbl-coble-lattices and compare the two loci.
 
-For each selected lattice-polarized component of $\mathcal K_{H,2,k}$, determine the open period domain, universal monodromy, arithmetic group, and exact Torelli statement, distinguishing the cover from its Halphen quotient. Compare the image and any normalization with the coarse space $M_{H,2,k}$ when it exists. Compare also the space of smooth bisection-marked pairs $(Y,\theta)$ of @prop:known-halphen-moduli(3) and the plane-pencil GIT space of item (4), whose retained data differ from those of $\mathcal H_{2,k}$.
+For each selected lattice-polarized component of $\mathcal K_{H,2,k}$, determine the open period domain, universal monodromy, arithmetic group, and exact Torelli statement, distinguishing the cover from its Halphen quotient. Compare the image and any normalization with the coarse space $M_{H,2,k}$ when it exists. Compare also the smooth bisection-marked pairs $(Y,\theta)$ with the contracted marked moduli space of @prop:known-halphen-moduli(3), by relative contraction and simultaneous resolution, and with the plane-pencil GIT space of item (4). Their retained data differ from those of $\mathcal H_{2,k}$.
 :::
 
 ::: {.question #qst:halphen-cusps-and-stable-models title="Cusp incidence and the geometric compactification theorem"}

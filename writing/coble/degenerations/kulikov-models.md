@@ -19,14 +19,16 @@ Such a model is *semistable* by conditions (1) and (2) and *$K$-trivial* by cond
 
 Let $\pi\colon X\to\Delta$ be a proper flat morphism from a complex manifold $X$ of dimension $3$ to the unit disc, with nonsingular fibers (@def:fiber-cofiber) $X_t$ for $t\neq 0$.
 
-1. Assume that $\pi$ is projective, that the general fiber is a K3 surface ($m = 1$) or an Enriques surface (@def:enriques-surface) ($m = 2$), and that $X_0 = V_1 + \cdots + V_n$ is a normal crossings divisor whose components $V_i$ are smooth and of multiplicity $1$.
-   Then $\pi$ has a modification $\pi_1\colon X'\to\Delta$ such that $X_0'$ is a normal crossings divisor with smooth components of multiplicity $1$ and $mK_{X'}$ is trivial [@Kul77, Thm. I].
+1. Assume that $\pi$ is projective, that the general fiber is a K3 surface, and that $X_0 = V_1 + \cdots + V_n$ is a normal crossings divisor whose components $V_i$ are smooth and of multiplicity $1$.
+   Then $\pi$ has a modification $\pi_1\colon X'\to\Delta$ such that $X_0'$ is a normal crossings divisor with smooth components of multiplicity $1$ and $K_{X'}$ is trivial [@Kul77, Thm. I, subject to the translator's correction on p. 958].
 
 2. Assume that every component of $X_0$ has multiplicity $1$, that $X_0$ has local normal crossings, that $K_{X_t}$ is trivial for $t\neq0$, and that every component of $X_0$ is algebraic.
    Then $\pi$ has a modification $\pi'\colon X'\to\Delta$ such that every component of $X_0'$ has multiplicity $1$, $X_0'$ has local normal crossings, and $K_{X'}$ is trivial [@PP81, Theorem].
 
 Here a modification of $\pi$ is a degeneration $\pi'\colon X'\to\Delta$ with a bimeromorphic map $X \dashrightarrow X'$ over $\Delta$ that is biholomorphic away from $X_0$ and $X_0'$.
 :::
+
+**Correction (2026-12-13).** The Enriques case ($m=2$) of Kulikov's original Theorem I is false, as the translator's note on p. 958 of [@Kul77] explicitly records, citing Persson's flower-pot counterexamples (1977, §3.3 and Appendix 2). The erroneous Enriques conclusion cannot be used to infer the existence of a semistable modification with trivial bicanonical bundle. Alexeev–Engel–Garza–Schaffler [@AEGS25, Proposition 4.8 and Remarks 4.11–4.12] instead treat dlt quotient models. See the [source and provenance correction](https://github.com/dzackgarza/research/issues/950#issuecomment-7673769562) for the distinction and the outstanding Enriques question.
 
 ::: {.definition #def:kulikov-types title="Type I, II, III Kulikov degenerations" defines="log monodromy; Type $\latI$; Type $\latII$; Type $\mathrm{III}$"}
 
