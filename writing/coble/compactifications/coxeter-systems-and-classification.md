@@ -73,7 +73,7 @@ The cited geometric representation theorem applies to the real vector space with
 ::: {.proposition #prop:coxeter-normalized-pairing title="Normalized pairings of a Coxeter matrix"}
 
 Let $M$ be a Coxeter matrix on $S$ and $s\neq t$ in $S$.
-The normalized pairing of @def:coxeter-vinberg-diagram of the simple roots $\alpha_s,\alpha_t$ of @def:coxeter-gram-form is
+The normalized pairing in the canonical Gram form of @def:coxeter-gram-form, for its basis vectors $\alpha_s,\alpha_t$, is
 $$
 g_{st} = \frac{\beta(\alpha_s,\alpha_t)}{\sqrt{\alpha_s^2\,\alpha_t^2}}
 = \frac{G(M)_{st}}{2}
@@ -82,11 +82,12 @@ g_{st} = \frac{\beta(\alpha_s,\alpha_t)}{\sqrt{\alpha_s^2\,\alpha_t^2}}
 $$
 read as $g_{st} = 1$ when $m_{st} = \infty$.
 In particular $g_{st}\leq 1$.
+For actual walls of a hyperbolic Coxeter polytope (@def:coxeter-vinberg-diagram), the normalized Gram entry equals this canonical value when the mirrors intersect or are asymptotically parallel; for ultraparallel mirrors the actual entry is $\cosh d>1$, where $d$ is their distance.
 :::
 
 ::: {.proof}
 
-By @def:coxeter-gram-form, $\alpha_s^2 = \alpha_t^2 = -2$, so $\sqrt{\alpha_s^2\,\alpha_t^2} = 2$, and $\beta(\alpha_s,\alpha_t) = G(M)_{st}$ is $2\cos(\pi/m_{st})$ for $m_{st} < \infty$ and $2$ for $m_{st} = \infty$.
+By @def:coxeter-gram-form, $\alpha_s^2 = \alpha_t^2 = -2$, so $\sqrt{\alpha_s^2\,\alpha_t^2} = 2$, and $\beta(\alpha_s,\alpha_t) = G(M)_{st}$ is $2\cos(\pi/m_{st})$ for $m_{st} < \infty$ and $2$ for $m_{st} = \infty$. The comparison with actual walls follows from @def:coxeter-vinberg-diagram.
 :::
 
 ::: {.example #ex:coxeter-form-values title="The values at small orders"}
