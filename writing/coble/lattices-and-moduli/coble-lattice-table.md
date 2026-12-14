@@ -25,6 +25,8 @@ The triples $(r,a,\delta)$ are those of [@CDL25, Table 5.1, p. 553]. The notatio
 
 ::: {.lemma #lem:coble-halving-the-form title="Halving the form on the complement"}
 
+The halving and parity criterion of Brandhorst--Sonel--Veniani ([*Idoneal genera and K3 surfaces covering an Enriques surface*, Lemma 3.11, pp. 26–27 of arXiv:2003.08914v7](https://arxiv.org/pdf/2003.08914v7#page=26); [published version](https://doi.org/10.1016/j.jpaa.2025.107974)), citing Nikulin (1980, §1.16, p. 130), specializes as follows; the elementary discriminant group makes the halved lattice unimodular.
+
 Let $N$ be an even $2$-elementary lattice with $a(N)=\rank N$. Then $N\cong L(2)$ for a unimodular lattice $L$ of the same signature. The lattice $L$ is even exactly when $\delta(N)=0$.
 
 :::
