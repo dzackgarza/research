@@ -560,7 +560,7 @@ For odd $p$, let $\mathcal C$ be the groupoid of finite free $\ZZ_p$-modules wit
 The intrinsic graded spaces are those of Simon Brandhorst and Davide Cesare Veniani, [*Hensel lifting algorithms for quadratic forms*, arXiv:2303.11981v2, Definition 5.2 and Remark 5.3, p. 20](https://arxiv.org/pdf/2303.11981v2#page=20). In their notation $H_i=(p^iL^\vee\cap L)+pL=L(i)+pL$ and $\rho_i(L)=H_i/H_{i+1}=V_i$. Their Proposition 5.4 establishes surjectivity of the graded orthogonal action; the congruence filtration on pp. 23–24 gives the finite $p$-group kernels below. We use these constructions in the symmetric monoidal groupoid setting.
 
 The formulas
-$
+$$
 L(i)=\{x\in L:b(x,L)\subset p^i\ZZ_p\},\quad
 F_i=(L(i)+pL)/pL,\quad V_i=F_i/F_{i+1},
 $$
