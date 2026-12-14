@@ -1,0 +1,117 @@
+name: Reviewer 909 exact unchanged-test comparison
+on:
+  push:
+    branches: [reviewer/909-baseline-evidence-20261214-1335]
+permissions:
+  contents: read
+  issues: read
+jobs:
+  compare:
+    name: Compare ${{ matrix.side }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    container: ghcr.io/dzackgarza/sage@sha256:5c2c06b80ea14e3c54eb148fe8d74cc0e7bb87c6f7b79d6aa6dd492847ff0ab9
+    defaults:
+      run:
+        shell: bash
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - side: target
+            ref: e3a2e6d3de27f359fa7c8fd2aed8d90d043aefa6
+          - side: repaired
+            ref: a4ed34b9ba1ff517c9a9c0c77b258849a2ee3dac
+    env:
+      QC_TIER: test-ci
+      QC_PROFILE: sage
+      QC_ENFORCEMENT: correctness
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ matrix.ref }}
+          fetch-depth: 0
+          submodules: true
+      - name: Trust exact checkout and pin existing QC infrastructure
+        run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          test "$(git rev-parse HEAD)" = '${{ matrix.ref }}'
+          git clone https://github.com/dzackgarza/ai-review-ci.git "$HOME/ai-review-ci"
+          git -C "$HOME/ai-review-ci" checkout --detach 3f39f39fe145d340b615cd0cc659207aab7974c4
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.14'
+      - uses: astral-sh/setup-uv@d0cc045d04ccac9d8b7881df0226f9e82c39688e
+        with:
+          enable-cache: false
+      - uses: extractions/setup-just@53165ef7e734c5c07cb06b3c8e7b647c5aa16db3
+        with:
+          github-token: ${{ github.token }}
+          just-version: '1.59.0'
+      - name: Standard QC runner and project setup
+        run: |
+          just -f "$HOME/ai-review-ci/ci/runner.just" setup-infra
+          if [ "$(id -u)" -eq 0 ]; then
+            DEBIAN_FRONTEND=noninteractive apt-get update
+            DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends sudo
+          fi
+          sudo DEBIAN_FRONTEND=noninteractive apt-get update
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends pandoc ripgrep unzip jq gh
+      - name: Install the same pinned pandoc-flowmark as standard QC
+        run: |
+          tag=flowmark-3.10.2-4
+          curl -fsSL -o "$RUNNER_TEMP/pandoc-flowmark.tar.gz" "https://github.com/dzackgarza/pandoc/releases/download/$tag/$tag-linux-amd64.tar.gz"
+          echo "50ce56aa651ce19e94a7c9f2d0376f3b09510396659f5e39a56fff9f3a83d2a9  $RUNNER_TEMP/pandoc-flowmark.tar.gz" | sha256sum -c -
+          tar xzf "$RUNNER_TEMP/pandoc-flowmark.tar.gz" -C "$RUNNER_TEMP"
+          sudo install -m755 "$RUNNER_TEMP/$tag-linux-amd64/pandoc-flowmark" /usr/local/bin/pandoc-flowmark
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: '24'
+      - uses: dtolnay/rust-toolchain@df2a88e9fe4098bad09cb42c3dec7187f15861fc
+        with:
+          toolchain: '1.88.0'
+      - name: Install standard Sage profile dependencies
+        run: just -f "$HOME/ai-review-ci/ci/runner.just" setup-profile sage
+      - name: Fetch real issue-state policy metadata
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api --method GET "repos/$GITHUB_REPOSITORY/topics" > "$RUNNER_TEMP/ai-review-ci-repository-topics.json"
+          gh api --paginate "repos/$GITHUB_REPOSITORY/issues?state=all&per_page=100" --jq '.[] | select(has("pull_request") | not) | [.number,.state] | @tsv' > "$RUNNER_TEMP/ai-review-ci-issue-states.tsv"
+      - name: Execute unchanged test population with the actual Sage plugins
+        run: |
+          printf 'export DIRENV_CONFIGURED_CORRECTLY=1\n' > "$HOME/.envrc"
+          source_up() { . "$HOME/.envrc"; }
+          set -a
+          [ -f .envrc ] && . .envrc
+          set +a
+          if [[ -n "${TMPDIR:-}" ]]; then mkdir -p "$TMPDIR"; fi
+          recipe="$HOME/ai-review-ci/justfiles/sage.just"
+          mkdir -p .ai-review-ci/sage/pytest-history
+          out=.ai-review-ci/sage/pytest-history
+          git rev-parse HEAD > "$out/exact-head.txt"
+          just -f "$recipe" -d . _sage-test-files > "$out/sage-inventory.txt"
+          just -f "$recipe" -d . _sage-python-test-files > "$out/python-inventory.txt"
+          paths=()
+          omitted=0
+          while IFS= read -r path; do
+            [[ -n "$path" ]] || continue
+            case "$path" in
+              tests/engineering/test_coble_658_*.py) omitted=$((omitted+1));;
+              *) paths+=("$path");;
+            esac
+          done < <(cat "$out/sage-inventory.txt" "$out/python-inventory.txt")
+          test "$omitted" -eq 31
+          test "${#paths[@]}" -gt 0
+          printf '%s\n' "${paths[@]}" > "$out/compared-inventory.txt"
+          export PYTHONPATH="$GITHUB_WORKSPACE${PYTHONPATH:+:$PYTHONPATH}"
+          just -f "$recipe" -d . _sage-pytest-run -p qc_unique_inventory "${paths[@]}" 2>&1 | tee "$out/comparison.log"
+      - name: Retain comparison and exact inventory even on failure
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: comparison-${{ matrix.side }}-${{ github.run_id }}
+          path: .ai-review-ci/sage/pytest-history/
+          include-hidden-files: true
+          if-no-files-found: error
