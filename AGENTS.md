@@ -4,6 +4,8 @@ Every authorized repository assignment follows the current [shared Spec Kit work
 
 Preserve the original acceptance, exact assigned tasks, approved planning authority and allocation, task order and prerequisites, owner pauses, existing work, and saved run evidence. Use itree for issue-owned work under the repository's existing selection authority. The issue retains original requirements and evidence; its linked approved Spec Kit feature owns executable tasks and completion. Separately assigned findings-only work does not authorize repairs to the reviewed artifact.
 
+Use the domain mathematical-research for mathematical arguments; mathematical-computation for exact computations and mathematical software; research-infrastructure for the research environment.
+
 > **Planning migration — Spec Kit and itree**
 >
 > Select the work-unit issue with itree. A separately authorized planner prepares its Spec Kit artifacts; execution consumes the approved task list.
