@@ -207,11 +207,12 @@ $$
 $$
 A pointed $\mcc$ is stable if and only if it admits finite limits and colimits and a square in $\mcc$ is a pushout if and only if it is a pullback [@Lur09, Prop. 4.4].
 
-::: {.definition #def:prespectrum title="Prespectrum and spectrum objects" defines="prespectrum object; $E_n$; structure map; $\sigma_n$; $\eps_n$; spectrum object; $\mathrm{Sp}(\mcc)$"}
+::: {.definition #def:prespectrum title="Prespectrum objects" defines="prespectrum object; plural|prespectrum objects; initial|Prespectrum objects; $E_n$; structure map; $\sigma_n$; $\eps_n$; $\mathrm{PSp}(\mcc)$"}
 
 Let $\mcc$ be an $\infty$-category.
-A *prespectrum object* of $\mcc$ is a functor $X\colon\mathrm N(\mathbf Z\times\mathbf Z)\to\mcc$ whose value $X(i,j)$ is a zero object (@def:preadditive) of $\mcc$ whenever $i\neq j$; write $E_n=X(n,n)$ [@Lur09, Def. 8.1, Rmk. 8.3].
-The square of $X$ on the corners $(n,n)$, $(n,n+1)$, $(n+1,n)$, $(n+1,n+1)$ is
+A @term:def:prespectrum of $\mcc$ is a functor $X\colon\mathrm N(\mathbf Z\times\mathbf Z)\to\mcc$ whose value $X(i,j)$ is a zero object (@def:stable-infinity-category) of $\mcc$ whenever $i\neq j$; write $E_n=X(n,n)$ [@Lur09, Def. 8.1, Rmk. 8.3].
+@term:def:prespectrum/initial form the full subcategory $\mathrm{PSp}(\mcc)$ of $\operatorname{Fun}(\mathrm N(\mathbf Z\times\mathbf Z),\mcc)$.
+For each $n\in\mathbf Z$, the coherent square of $X$ on the corners $(n,n)$, $(n,n+1)$, $(n+1,n)$, $(n+1,n+1)$ is
 
 \begin{tikzcd}
 E_n
@@ -223,32 +224,100 @@ E_n
 0 \arrow[r] & E_{n+1}
 \end{tikzcd}
 
-By @def:loops-suspension the pushout (@def:pullback-square) of the span $0\from E_n\to0$ is $\Sigma E_n$, and the pullback (@def:pullback-square) of the cospan $0\to E_{n+1}\from0$ is $\Omega E_{n+1}$, so the square determines the *structure maps*
+If the loop object $\Omega E_{n+1}$ exists, the universal property of the pullback (@def:loops-suspension) determines the structure map
 $$
-\sigma_n\colon\Sigma E_n\too E_{n+1},
-\qquad
-\eps_n\colon E_n\too\Omega E_{n+1},
+\eps_n\colon E_n\too\Omega E_{n+1}.
 $$
-which correspond to one another under $\Sigma\dashv\Omega$.
-The prespectrum is a *spectrum object* when every $\eps_n$ is an equivalence (@def:equivalence-of-objects); the spectrum objects span a full subcategory (@def:subcategory) $\mathrm{Sp}(\mcc)\iscontainedin\mathrm{PSp}(\mcc)$ [@Lur09, Def. 8.4].
+If the pushout of $0\from E_n\to0$ exists, its universal property also gives the structure map
+$$
+\sigma_n\colon\Sigma E_n\too E_{n+1}.
+$$
+:::
+
+::: {.definition #def:spectrum-object title="Spectrum objects" defines="spectrum object; plural|spectrum objects; initial|Spectrum objects; $\mathrm{Sp}(\mcc)$"}
+
+A @term:def:prespectrum in a pointed $\infty$-category is a @term:def:spectrum-object if every adjacent square of @def:prespectrum is a pullback. @term:def:spectrum-object/initial span a full subcategory (@def:subcategory) $\mathrm{Sp}(\mcc)\iscontainedin\mathrm{PSp}(\mcc)$ [@Lur09, Def. 8.4].
+:::
+
+::: {.proposition #prop:spectrum-loop-criterion title="Structure maps of spectra"}
+
+In a pointed $\infty$-category with finite limits a @term:def:prespectrum is a @term:def:spectrum-object precisely when every $\eps_n$ is an equivalence (@def:equivalence-of-objects). When the category also admits the suspension functor, the structure maps correspond under $\Sigma\dashv\Omega$.
+:::
+
+::: {.proof}
+Finite limits supply each $\Omega E_{n+1}$. The pullback universal property says that the defining square is a pullback precisely when the induced map into its pullback is an equivalence. The adjunction identifies the two structure maps because both are induced by the same coherent square [@Lur09, Rmk. 8.3].
+:::
+
+::: {.example #ex:finite-limits-without-suspensions title="Finite limits do not imply the existence of suspensions"}
+
+Let $\mathcal F$ be the full $\infty$-subcategory of spaces consisting of $\pi$-finite spaces: those with finitely many components, finite homotopy groups at each basepoint, and vanishing homotopy groups above some finite degree. It contains the terminal space and is closed under homotopy pullbacks. Indeed, the long exact homotopy sequence of a homotopy fiber of a map between such spaces gives finite homotopy groups, vanishing in sufficiently high degrees, and finitely many components (the components of the fiber over a component of the source form an orbit of the finite fundamental group of the target). Applying the same sequence to the projection from a homotopy pullback proves the assertion. Thus $\mathcal F$ has finite limits. The category $\mathcal F_*$ of pointed objects is also pointed and has finite limits, computed on underlying spaces with the induced basepoint.
+
+Suppose that the pointed two-element discrete space $S^0$ has a reduced suspension $Y$ in $\mathcal F_*$. Its pushout universal property gives, for every $D\in\mathcal F_*$,
+$$
+\operatorname{Map}_*(Y,D)\simeq
+\Omega\operatorname{Map}_*(S^0,D)\simeq\Omega D.
+$$
+With $D=S^0$, the right side is contractible; the components of the left side are the pointed maps $\pi_0(Y)\to\pi_0(S^0)$. Consequently $Y$ is connected. Choose a prime $p$ not dividing the order of the finite group $\pi_1(Y)$ and take $D=K(\ZZ/p,1)$. The based homotopy classes of maps from the connected space $Y$ to $D$ are the homomorphisms $\pi_1(Y)\to\ZZ/p$ [@Hat02, Prop. 1B.9], of which there is only the trivial one by Lagrange's theorem. But $\pi_0(\Omega D)\cong\ZZ/p$, a contradiction. Thus $\Sigma S^0$ does not exist in $\mathcal F_*$, although its loop functor exists.
+:::
+
+::: {.definition #def:stabilization title="Stabilization" defines="stabilization; $\mathrm{Stab}(\mcc)$"}
+
+For an $\infty$-category $\mcc$ with terminal object $1$, write $\mcc_*:=\mcc_{1/}$ for its category of pointed objects. The @term:def:stabilization of $\mcc$ is $\mathrm{Stab}(\mcc):=\mathrm{Sp}(\mcc_*)$ [@Lur09, Def. 8.4]. The functor $\Omega^\infty\colon\mathrm{Stab}(\mcc)\to\mcc$ evaluates a spectrum at $E_0$ and forgets the point.
+:::
+
+::: {.proposition #prop:stabilization-finite-limits title="Stability and the loop tower"}
+
+If $\mcc$ admits finite limits, $\mcc_*$ is pointed with finite limits, $\mathrm{Stab}(\mcc)$ is stable, and
+$$
+\mathrm{Stab}(\mcc)\simeq\varprojlim\bigl(
+\cdots\xrightarrow{\Omega}\mcc_*\xrightarrow{\Omega}\mcc_*\xrightarrow{\Omega}\mcc_*
+\bigr)
+$$
+in the $\infty$-category of $\infty$-categories. If $\mcc$ is presentable, $\mathrm{Stab}(\mcc)$ is presentable and $\Omega^\infty$ admits a left adjoint $\Sigma^\infty\colon\mcc\to\mathrm{Stab}(\mcc)$.
+:::
+
+::: {.proof}
+The object $\operatorname{id}_1$ is initial in the undercategory $\mcc_*$ and terminal because $1$ is terminal in $\mcc$. Finite limits in $\mcc_*$ are computed in $\mcc$ with the induced point, by the limit universal property applied to the compatible maps from $1$. Now apply [@Lur09, Props. 8.14 and 8.27(3)] to $\mcc_*$. Presentability and the adjunction follow from [@Lur09, Prop. 15.4(1–2)].
+:::
+
+::: {.definition #def:reduced-excisive-functor title="Reduced excisive functors" defines="reduced excisive functor"}
+
+For $\infty$-categories $\mathcal A$ with finite colimits and $\mcc$, a @term:def:reduced-excisive-functor $F\colon\mathcal A\to\mcc$ sends the initial object of $\mathcal A$ to a terminal object of $\mcc$ and pushout squares to pullback squares. Write $\mathrm{Exc}(\mathcal A,\mcc)$ for the full subcategory spanned by these functors. This is the reduced convention of [@Lur09, Def. 10.1 and Warning 10.2].
+:::
+
+::: {.definition #def:category-of-spectra title="The category of spectra" defines="category of spectra; $\mathrm{Sp}$"}
+
+The @term:def:category-of-spectra is the $\infty$-category $\mathrm{Sp}:=\mathrm{Sp}(\mcs_*)=\mathrm{Stab}(\mcs)$ [@Lur09, Def. 9.1].
+:::
+
+::: {.definition #def:sphere-spectrum title="The sphere spectrum" defines="sphere spectrum; $\mathbb S$"}
+
+Let $\Sigma^\infty\colon\mcs\to\mathrm{Sp}$ be the left adjoint to $\Omega^\infty$ given by @prop:stabilization-finite-limits. The @term:def:sphere-spectrum is $\mathbb S:=\Sigma^\infty(*)$ [@Lur09, before Cor. 15.6].
 :::
 
 ::: {.theorem #thm:stabilization-universal title="The universal property of the stabilization"}
 
-For an $\infty$-category $\mcc$ admitting finite limits, the stabilization $\mathrm{Stab}(\mcc)$ satisfies the following universal property [@Lur09, Prop. 10.12]: for every pointed $\infty$-category $\mathcal A$ admitting finite colimits, composition with the canonical functor $\mathrm{Stab}(\mcc)\to\mcc$ induces an equivalence
-\[
-\mathrm{Exc}(\mathcal A,\mathrm{Stab}(\mcc))\simeq\mathrm{Exc}(\mathcal A,\mcc),
-\]
-where $\mathrm{Exc}$ denotes the $\infty$-category of excisive functors.
-The $\infty$-category of spectra is $\mathrm{Sp}=\mathrm{Sp}(\mcs_{*})=\mathrm{Stab}(\mcs)$ [@Lur09, Def. 9.1], and it is freely generated under colimits (@def:limit), as a stable $\infty$-category, by the sphere (@def:spheres) spectrum [@Lur09, Cor. 15.6].
+For an $\infty$-category $\mcc$ admitting finite limits and a pointed $\infty$-category $\mathcal A$ admitting finite colimits, composition with $\Omega^\infty$ induces an equivalence
+$$
+\mathrm{Exc}(\mathcal A,\mathrm{Stab}(\mcc))\simeq\mathrm{Exc}(\mathcal A,\mcc)
+$$
+of the reduced excisive functor categories of @def:reduced-excisive-functor [@Lur09, Prop. 10.12].
+Moreover, $\mathrm{Sp}=\mathrm{Stab}(\mcs)$ is stable and presentable. For every stable presentable $\infty$-category $\mathcal D$, evaluation at the @term:def:sphere-spectrum induces
+$$
+\operatorname{Pr}^{\mathrm L}(\mathrm{Sp},\mathcal D)\simeq\mathcal D
+$$
+where the left side is the $\infty$-category of colimit-preserving functors [@Lur09, Cor. 15.6]. In this sense the @term:def:sphere-spectrum freely generates $\mathrm{Sp}$ as a presentable stable $\infty$-category.
 :::
 
 ::: {.proof}
 
-$\mathrm{Stab}(\mcc)=\mathrm{Sp}(\mcc_{*})$ is [@Lur09, Def. 8.4].
 $\mathrm{Sp}=\mathrm{Sp}(\mcs_*)=\mathrm{Stab}(\mcs)$ follows directly by applying [@Lur09, Def. 8.4] to $\mcs$ and using [@Lur09, Def. 9.1]. $\mcs_*$ and $\mcs$ are inequivalent: the former has a zero object, while the latter has distinct initial and terminal objects $\varnothing$ and $*$. The trivial-fibration statement of [@Lur09, Rem. 8.5] applies only when its input $\infty$-category is already pointed.
-The displayed equivalence of excisive-functor $\infty$-categories is exactly [@Lur09, Prop. 10.12], with its hypotheses: the source $\mathcal A$ is pointed with finite colimits, and the target $\mcc$ has finite limits.
-Free (@def:free-module) generation by the sphere spectrum is [@Lur09, Cor. 15.6]: evaluation (@def:dualizable-object) on the sphere spectrum induces $\operatorname{Pr}^{\mathrm L}(\mathrm{Sp},\mathcal{D})\simeq\mathcal{D}$ for stable presentable $\mathcal{D}$.
+The first equivalence is [@Lur09, Prop. 10.12] with the convention of Definition 10.1. The category of spaces is presentable, so @prop:stabilization-finite-limits gives stability and presentability of $\mathrm{Sp}$ (see also [@Lur09, Prop. 9.2(1)]). For the second equivalence, composition with $\Sigma^\infty$ gives $\operatorname{Pr}^{\mathrm L}(\mathrm{Sp},\mathcal D)\simeq\operatorname{Pr}^{\mathrm L}(\mcs,\mathcal D)$ by [@Lur09, Cor. 15.5]. Evaluation at the terminal space gives an equivalence of the latter category with $\mathcal D$ by the universal property of spaces as the free presentable $\infty$-category on a point [@Lur09, Cor. 15.6, proof]. The composite evaluates at $\mathbb S$.
+:::
+
+::: {.example #ex:reduced-excision-necessary title="The reduction condition is essential"}
+
+If $\mathcal A$ is the terminal category and $\mcc=\mcs$, every functor from $\mathcal A$ carries pushouts to pullbacks. Without the reduction condition in @def:reduced-excisive-functor, the first equivalence of @thm:stabilization-universal would assert that $\Omega^\infty\colon\mathrm{Sp}\to\mcs$ is an equivalence. But the empty space cannot belong to its essential image, since each zeroth space admits a point.
 :::
 
 ::: {.theorem #thm:derived-category-heart title="The derived $\infty$-category"}
