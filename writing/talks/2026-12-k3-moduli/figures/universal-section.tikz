@@ -1,4 +1,5 @@
-\[
+\begin{tikzpicture}
+\node[inner sep=0pt] {$\displaystyle
 EF_{\mathcal C}(T)=
 \left\{
 \left.
@@ -12,4 +13,5 @@ T\arrow[u,dashed,shift left=1ex,"s"]
 p\circ s=\operatorname{id}_T
 \end{array}
 \right\}^{\simeq}.
-\]
+$};
+\end{tikzpicture}
