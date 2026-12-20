@@ -1,4 +1,5 @@
-\[
+\begin{tikzpicture}
+\node[inner sep=0pt] {$\displaystyle
 [X/G](T)=
 \left\{
 \begin{tikzcd}[ampersand replacement=\&, row sep=large, column sep=large]
@@ -7,4 +8,5 @@
 T\&\&X
 \end{tikzcd}
 \right\}^{\simeq}.
-\]
+$};
+\end{tikzpicture}
