@@ -1,4 +1,5 @@
-\[
+\begin{tikzpicture}
+\node[inner sep=0pt] {$\displaystyle
 \begin{aligned}
 F_{\mathcal C,S}:
 \operatorname{Sch}_{/\ZZ}^{\mathrm{op}}
@@ -21,4 +22,5 @@ T&\longmapsto
 X/T\in F_{\mathcal C}(T)
 \right\}^{\simeq}.
 \end{aligned}
-\]
+$};
+\end{tikzpicture}
