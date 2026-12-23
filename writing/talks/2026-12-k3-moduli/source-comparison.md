@@ -184,7 +184,7 @@ Lines 747–758 instead define $\mathcal J_{K3}^{\mathrm{alg}}$ by “is project
 
 The two source definitions and their chosen integral/rational formulations are not preserved as the definitions. A later equivalence does not restore their defining role.
 
-The nonalgebraic family functor from U10 survives with its every-fibre predicate at lines 812–820, but is renamed “everywhere-nonprojective” and its symbol is changed. The named $\mathbb D_L^{\mathrm{nonalg}}$ from U8 is replaced by a set-difference expression.
+The nonalgebraic family functor from U10 survives with its every-fibre predicate at lines 812–820, but is renamed “everywhere-nonprojective” and its symbol is changed. The named $\Omega_L^{\mathrm{nonalg}}$ from U8 is replaced by a set-difference expression.
 
 **Rules:** `SOURCE001–002`, `SOURCE007`.
 
@@ -569,7 +569,7 @@ The first independent reading found five source units that the replacement still
 | Source | Restored unit |
 |---|---|
 | N4 | The named $\mathcal M_{K3}^{\mathrm{alg}}$ locus, with its three displayed characterizations by algebraicity, an integral Kähler class, and a positive integral $(1,1)$-class. |
-| U8 | The definition $F_L^{\mathrm{alg}}:=O(L)\backslash D_L^{\mathrm{alg}}$, used in the algebraic period square. |
+| U8 | The definition $F_L^{\mathrm{alg}}:=O(L)\backslash\Omega_L^{\mathrm{alg}}$, used in the algebraic period square. |
 | U10 | The nonalgebraic-family comprehension's fibrewise condition $\mathcal K_{X_t}\cap H^2(X_t;\ZZ)=\varnothing$. The adjective “nonalgebraic” had replaced the defining occurrence. |
 | U2 | The diagram connecting the rank-two period domain both to $\mathfrak H^1$ and to $B\operatorname{Hodge}(T,1,(1,1))$. |
 | U6 | The proposed fixed-degree comparison $F_{K3,2d}^{\mathrm{alg}}\dashrightarrow D_{L_{2d}}$, with its marking issue. After analytification, a primitive marking of the family's local system gives the displayed period map on the base. A change of marking changes each period by an element of $O(L_{2d})$, so the unmarked period determines its orbit. The original comparison is retained as the marking problem, rather than silently replaced by the later coproduct of arithmetic quotients. |
