@@ -78,6 +78,7 @@ T&\longmapsto
 \left\{
 \left.
 \begin{matrix}P\\\downarrow\\T\end{matrix}
+\in\operatorname{AlgSp}_{/T}
 \ \right|\ P\to T\text{ a }G\text{-torsor}
 \right\}^{\simeq},
 \end{aligned}
@@ -105,9 +106,9 @@ T&\longmapsto
 \left\{
 \left.
 \begin{matrix}X\\\downarrow\\T\end{matrix}
+\in\operatorname{AlgSp}_{/T}
 \ \right|\
 \begin{array}{l}
-X\text{ an algebraic space},\\
 X\to T\text{ flat and finitely presented},\\
 X_{\bar t}\in\mathcal C\text{ for every geometric }\bar t
 \end{array}
@@ -124,9 +125,9 @@ T&\longmapsto
 \left\{
 \left.
 \begin{matrix}\widetilde T\\\downarrow\\T\end{matrix}
+\in\mathrm d\operatorname{AlgSp}_{/T}
 \ \right|\
 \begin{array}{l}
-\widetilde T\in\mathrm d\operatorname{AlgSp}_{/T},\\
 \widetilde T\to T\text{ proper, flat, finitely presented},\\
 \widetilde T\times_T k\in\mathcal C
 \quad\forall\,\operatorname{Spec}k\to T,\quad k=\bar k
@@ -372,9 +373,10 @@ T&\longmapsto
 \left\{
 \left.
 \begin{matrix}X\\\downarrow\\T\end{matrix}
+\in\operatorname{An}_{/T}
 \ \right|\
 \begin{array}{l}
-X\to T\text{ proper, holomorphic, and smooth},\\
+X\to T\text{ proper and smooth},\\
 X_t\text{ diffeomorphic to a K3 for every }t\in T
 \end{array}
 \right\}^{\simeq}.
