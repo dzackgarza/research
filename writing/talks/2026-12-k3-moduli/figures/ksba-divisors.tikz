@@ -1,18 +1,18 @@
 \begin{tikzcd}[row sep=huge, column sep=huge]
-\underbrace{\operatorname{KSBADiv}_{\mathcal E_{\mathcal C}/\mathcal M_{\mathcal C}}}_{\text{SLC substack required}}
+\underbrace{\operatorname{KSBADiv}_{EF_{\mathcal C}/BF_{\mathcal C}}}_{\text{SLC substack required}}
   \arrow[r] \arrow[d]
-  & \underline{\operatorname{CDiv}}^{+}_{\mathcal E_{\mathcal C}/\mathcal M_{\mathcal C}}
+  & \underline{\operatorname{CDiv}}^{+}_{EF_{\mathcal C}/BF_{\mathcal C}}
     \arrow[d] \\
-\operatorname{Pic}^{\mathrm{amp}}_{\mathcal E_{\mathcal C}/\mathcal M_{\mathcal C}}
+\operatorname{Pic}^{\mathrm{amp}}_{EF_{\mathcal C}/BF_{\mathcal C}}
   \arrow[r, hook]
-  & \operatorname{Pic}_{\mathcal E_{\mathcal C}/\mathcal M_{\mathcal C}}
+  & \operatorname{Pic}_{EF_{\mathcal C}/BF_{\mathcal C}}
 \end{tikzcd}
 \par\medskip
 \(
 \begin{aligned}
 R&\longmapsto
-\omega_{\mathcal E_{\mathcal C}/\mathcal M_{\mathcal C}}^{\otimes q}
-\otimes\mathcal O_{\mathcal E_{\mathcal C}}(pR),\\
+\omega_{EF_{\mathcal C}/BF_{\mathcal C}}^{\otimes q}
+\otimes\mathcal O_{EF_{\mathcal C}}(pR),\\
 \varepsilon&=p/q\in\mathbb Q.
 \end{aligned}
 \)

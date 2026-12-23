@@ -12,14 +12,14 @@ colorlinks: true
 
 ## Classifying objects
 
-Let $F\in\operatorname{Fun}(\mathcal C,\mathcal D)$ and $y\in\mathcal D$. The construction
+Let $F\in\operatorname{Fun}(\mathcal B,\mathcal D)$ and $y\in\mathcal D$. The construction
 \[
-\int_{\mathcal C}^{y}F
+\int_{\mathcal B}^{y}F
 :=
 \left\{
 (x,p)\ \middle|\
 \begin{aligned}
-x&\in\mathcal C,\\
+x&\in\mathcal B,\\
 p&:y\longrightarrow F(x)
 \end{aligned}
 \right\}
@@ -27,35 +27,35 @@ p&:y\longrightarrow F(x)
 has projection
 
 \begin{tikzcd}[row sep=small, column sep=huge, ampersand replacement=\&]
-\displaystyle\int_{\mathcal C}^{y}F \arrow[d]
+\displaystyle\int_{\mathcal B}^{y}F \arrow[d]
 \& (x,p)\arrow[d,mapsto]\\
-\mathcal C \& x.
+\mathcal B \& x.
 \end{tikzcd}
 
 Its fibres are
 \[
 \begin{aligned}
-\left(\int_{\mathcal C}^{y}F\right)_x
+\left(\int_{\mathcal B}^{y}F\right)_x
 &\simeq\operatorname{Map}_{\mathcal D}(y,F(x)),\\
-\left(\int_{\mathcal C}^{*}F\right)_x
+\left(\int_{\mathcal B}^{*}F\right)_x
 &\simeq F(x)^\simeq
 \qquad(\mathcal D=\operatorname{Cat}_\infty).
 \end{aligned}
 \]
-Usually $y=*$ is terminal; write $BF:=\int_{\mathcal C}F$.
+Usually $y=*$ is terminal; write $BF:=\int_{\mathcal B}F$.
 
-For a presheaf $F:\mathcal C^{\mathrm{op}}\to\operatorname{Grpd}_\infty$, the classifying formula is
+For a presheaf $F:\mathcal B^{\mathrm{op}}\to\operatorname{Grpd}_\infty$, the classifying formula is
 \[
 \begin{aligned}
-\operatorname{Map}_{\operatorname{RFib}(\mathcal C)}
-  (\mathcal C_{/T},BF)
+\operatorname{Map}_{\operatorname{RFib}(\mathcal B)}
+  (\mathcal B_{/T},BF)
 &\simeq F(T),\\
-\operatorname{RFib}(\mathcal C)
-&\simeq\operatorname{Fun}(\mathcal C^{\mathrm{op}},
+\operatorname{RFib}(\mathcal B)
+&\simeq\operatorname{Fun}(\mathcal B^{\mathrm{op}},
                          \operatorname{Grpd}_\infty).
 \end{aligned}
 \]
-When $BF$ is represented in $\mathcal C$, this is $F(T)\simeq\operatorname{Map}_{\mathcal C}(T,BF)$ [@Lur09a, Proposition 5.1.1.1; @Lur18c, Proposition 8.3.1.3].
+When $BF$ is represented in $\mathcal B$, this is $F(T)\simeq\operatorname{Map}_{\mathcal B}(T,BF)$ [@Lur09a, Proposition 5.1.1.1; @Lur18c, Proposition 8.3.1.3].
 For a family problem, the represented classifying correspondence is
 \[
 \left\{
@@ -64,7 +64,7 @@ For a family problem, the represented classifying correspondence is
 \underbrace{\operatorname{Map}_{\mathcal D}(*,F(T))}
 _{\text{fibre type}}
 \right\}
-\simeq\operatorname{Map}_{\mathcal C}(T,BF).
+\simeq\operatorname{Map}_{\mathcal B}(T,BF).
 \]
 
 ## Torsors and quotients
@@ -168,7 +168,7 @@ EF_{\mathcal C}:=
 \int_{p\in\operatorname{El}(BF_{\mathcal C})}h_{X_p/T}
 \arrow[d,"\pi"]
 \\
-\displaystyle BF_{\mathcal C}:=\int_{\operatorname{Sch}}F_{\mathcal C}.
+\displaystyle BF_{\mathcal C}:=\int_{\mathrm d\operatorname{Sch}}F_{\mathcal C}.
 \end{tikzcd}
 
 Its objects over $T$ include a section:
@@ -331,7 +331,7 @@ For the family problem, construct the period comparison
 \begin{tikzcd}[ampersand replacement=\&, row sep=large, column sep=small]
 \operatorname{fib}(f)\arrow[r]
 \&BF_{\mathcal C}\arrow[r,"f"]
-\&B\operatorname{Hodge}(L,n,\vec a)\arrow[r]\arrow[d,dashed,"?"]
+\&B\operatorname{Hodge}(L,w,\vec a)\arrow[r]\arrow[d,dashed,"?"]
 \&\operatorname{cof}(f)\\
 \&\&\operatorname{Flag}_{\vec a}(L_{\CC})\&
 \end{tikzcd}
@@ -391,24 +391,24 @@ H^1(C;\ZZ)_{\CC}
 =H^{1,0}(C)\oplus H^{0,1}(C),\\
 \mathcal M_{\mathrm{cub}}
 &:=[|\OO_{\PP^2}(3)|^{\mathrm{sm}}/\operatorname{Aut}(\PP^2)],\\
-D_T&:=
-\{[v]\in\PP(T_{\CC}):i\beta_T(v,\bar v)>0\},\\
-T&\simeq
+D_\Lambda&:=
+\{[v]\in\PP(\Lambda_{\CC}):i\beta_\Lambda(v,\bar v)>0\},\\
+\Lambda&\simeq
 \left(\ZZ^2,\begin{pmatrix}0&-1\\1&0\end{pmatrix}\right).
 \end{aligned}
 \]
 For $w=p=1$, the coefficient in (4) is $i$. Taking $v=(\tau,1)$ gives
 \[
-\beta_T(v,\bar v)=\bar\tau-\tau,\qquad
-i\beta_T(v,\bar v)=2\operatorname{Im}\tau>0
+\beta_\Lambda(v,\bar v)=\bar\tau-\tau,\qquad
+i\beta_\Lambda(v,\bar v)=2\operatorname{Im}\tau>0
 \quad\Longleftrightarrow\quad\tau\in\mathfrak H^1.
 \]
 The line with second coordinate zero has zero pairing with its conjugate and is excluded. Each positive line determines the conjugate $(0,1)$-line and hence the decomposition.
 
 \begin{tikzcd}[ampersand replacement=\&, column sep=large, row sep=large]
-D_T\arrow[r,"\sim"]\arrow[d]
+D_\Lambda\arrow[r,"\sim"]\arrow[d]
 \&\mathfrak H^1\\
-B\operatorname{Hodge}(T,1,(1,1))\&
+B\operatorname{Hodge}(\Lambda,1,(1,1))\&
 \end{tikzcd}
 
 The cubic quotient and $\mathcal M_{1,1}$ have the same coarse parameter space; the quotient stacks are different [@Ber16, Propositions 6.1 and 6.4].
@@ -559,7 +559,7 @@ $\operatorname{Hodge}'(L_{K3},2,(1,20,1))$ recover the analytic K3 family proble
 
 ## The Kähler cone and projectivity
 
-For $(X,J)$, write
+For $X=(M,J)$, write
 \[
 \mathcal K_J:=
 \left\{
@@ -574,7 +574,7 @@ d\omega=0,\\
 \right\}
 \subseteq H^{1,1}(X;\RR).
 \]
-The conditions are imposed on a representative $\omega$ of the class. Writing $\mathcal K_X=\mathcal K_J$ for $X=(M,J)$, the algebraic moduli locus on complex points is [@Huy16, Chapter 8, Remark 1.3(i) and §5.1]
+The conditions are imposed on a representative $\omega$ of the class. Writing $\mathcal K_X=\mathcal K_J$, the algebraic moduli locus on complex points is [@Huy16, Chapter 8, Remark 1.3(i) and §5.1]
 \[
 \begin{aligned}
 \mathcal M_{K3}^{\mathrm{alg}}
@@ -812,10 +812,10 @@ X/T.
 
 Together over all degrees,
 \[
-F:\coprod_{d>0}F_{K3,2d}^{\mathrm{alg}}
+\phi:\coprod_{d>0}F_{K3,2d}^{\mathrm{alg}}
 \longrightarrow F_{K3}^{\mathrm{alg}},
 \qquad
-F^{-1}(X)=\operatorname{Pic}^{\mathrm{amp,prim}}(X).
+\phi^{-1}(X)=\operatorname{Pic}^{\mathrm{amp,prim}}(X).
 \]
 The analytic, algebraic, and polarized comparisons are
 
@@ -849,11 +849,11 @@ The fixed-degree period locus is a divisor in the full period domain; the union 
 
 ## The general decoration problem
 
-Let $\mathcal C$ be a class of varieties whose analytifications have a common oriented homeomorphism type of real dimension $2n$. Write
+Let $\mathcal C$ be a class of varieties whose analytifications have a common oriented homeomorphism type of real dimension $2n$. For $X\in\mathcal C$, write
 \[
-L_X:=\bigl(H^n(X;\ZZ),\cup\bigr),
+L_X:=\bigl(H^n(X;\ZZ),\cup\bigr).
 \]
-and fix a primitive embedding $S\hookrightarrow L_X$. The proposed decorated-family construction is
+Fix a lattice $L\simeq L_X$ and a primitive embedding $S\hookrightarrow L$. The proposed decorated-family construction is
 
 \input{figures/decorated-family.tikz}
 
@@ -870,7 +870,7 @@ F_{\mathcal C}\&X/T.
 ::: {.question #q:identity-decoration}
 How should the displayed square be interpreted so that the full-lattice identity specialization satisfies
 \[
-\left.F_{\mathcal C,L_X}\right|_{\operatorname{id}_{L_X}}
+\left.F_{\mathcal C,L}\right|_{\operatorname{id}_{L}}
 =F_{\mathcal C}?
 \]
 For a complex K3 surface, taking the right-hand comparison to be the identity would force $c_1:\operatorname{Pic}(X)\to H^2(X;\ZZ)$ to be surjective. But its image lies in $H^{1,1}(X)\cap H^2(X;\ZZ)$, of rank at most $20$, whereas $H^2(X;\ZZ)$ has rank $22$ [@Huy16, Chapter 1, §§3.2–3.3, (3.1)–(3.3)]. That identity comparison is therefore incompatible with the Picard lift.
@@ -890,23 +890,23 @@ S&=L_{K3}^{\iota},
 
 ## Pairings in a family and markings
 
-For a K3 family $f:X\to S$, the bilinear pairing of sheaves is
+For a K3 family $f:X\to T$, the bilinear pairing of sheaves is
 \[
 \beta:
 R^2f_*\underline\ZZ_X\otimes R^2f_*\underline\ZZ_X
 \xrightarrow{\ \cup\ }
 R^4f_*\underline\ZZ_X
 \xrightarrow{\ \operatorname{tr}\ }
-\underline\ZZ_S.
+\underline\ZZ_T.
 \]
 On a stalk it is
 \[
 \begin{aligned}
-\beta_s:
-H^2(X_s;\ZZ)\otimes H^2(X_s;\ZZ)
+\beta_t:
+H^2(X_t;\ZZ)\otimes H^2(X_t;\ZZ)
 &\longrightarrow\ZZ,\\
-\alpha\otimes\beta
-&\longmapsto\int_{X_s}\alpha\cup\beta.
+\alpha\otimes\gamma
+&\longmapsto\int_{X_t}\alpha\cup\gamma.
 \end{aligned}
 \]
 The marking is a section of the isometry sheaf:
@@ -915,27 +915,27 @@ The marking is a section of the isometry sheaf:
 F_{K3}^{m}:
 \operatorname{An}_{\CC}^{\mathrm{op}}
 &\longrightarrow\operatorname{Grpd}_\infty,\\
-S&\longmapsto
+T&\longmapsto
 \left\{
 \left.
 \left(
-\begin{matrix}X\\\downarrow f\\S\end{matrix},
+\begin{matrix}X\\\downarrow f\\T\end{matrix},
 \quad
 \underbrace{
 m\in H^0\!\left(
-S,\underline{\operatorname{Isom}}_{\operatorname{Bil}}
-(R^2f_*\underline\ZZ_X,L_S)
+T,\underline{\operatorname{Isom}}_{\operatorname{Bil}}
+(R^2f_*\underline\ZZ_X,\underline{L_{K3}}_T)
 \right)}_{\text{section of the marking sheaf}}
 \right)
 \ \right|\
-X/S\in F_{K3}^{\mathrm{an}}(S)
+X/T\in F_{K3}^{\mathrm{an}}(T)
 \right\}^{\simeq}.
 \end{aligned}
 \]
 Its group sheaf is
 \[
-\underline{O(L)}_S
-=\underline{\operatorname{Aut}}_{\operatorname{Bil}}(L_S).
+\underline{O(L_{K3})}_T
+=\underline{\operatorname{Aut}}_{\operatorname{Bil}}(\underline{L_{K3}}_T).
 \]
 The marking torsor gives the Cartesian square
 
@@ -945,34 +945,34 @@ The marking torsor gives the Cartesian square
 
 and the quotient presentation
 \[
-BF_{K3}
+BF_{K3}^{\mathrm{an}}
 \simeq
-[BF_{K3}^{m}/\underline{O(L)}_S].
+[BF_{K3}^{m}/\underline{O(L_{K3})}].
 \]
 
 ## Geometric actions
 
 For a geometric action
 \[
-\sigma:G\longrightarrow\operatorname{Aut}(X),
+\rho:G\longrightarrow\operatorname{Aut}(X),
 \]
 the induced character is
 \[
-\widetilde\sigma:
+\chi:
 G\longrightarrow
 \operatorname{Aut}\bigl(H^{2,0}(X)\bigr)
 \simeq\CC^*.
 \]
-When its image is finite, write $\operatorname{im}\widetilde\sigma=\mu_n$. Then
+When its image is finite, write $\operatorname{im}\chi=\mu_n$. Then
 \[
 1\longrightarrow
-\underbrace{\ker\widetilde\sigma}_{\text{symplectic subgroup}}
+\underbrace{\ker\chi}_{\text{symplectic subgroup}}
 \longrightarrow G
-\xrightarrow{\ \widetilde\sigma\ }
+\xrightarrow{\ \chi\ }
 \mu_n
 \longrightarrow1.
 \]
-An action is symplectic when $\widetilde\sigma=1$; a nontrivial character is the nonsymplectic case. The two proposed family problems retain respectively
+An action is symplectic when $\chi=1$; a nontrivial character is the nonsymplectic case. The two proposed family problems retain respectively
 \[
 \begin{aligned}
 F_{K3,\chi}:&\qquad \chi:G\longrightarrow\CC^*,\\
@@ -1029,8 +1029,8 @@ The relative divisor construction is taken over generalized families:
 \[
 \operatorname{CDiv}_{EF_{\mathcal C}/BF_{\mathcal C}}
 :=
-\int_{\rho\in\operatorname{El}(BF_{\mathcal C})}
-\operatorname{CDiv}(X_\rho/T_\rho).
+\int_{p\in\operatorname{El}(BF_{\mathcal C})}
+\operatorname{CDiv}(X_p/T_p).
 \]
 The desired universal family and relative divisor object lie over the same moduli base:
 

@@ -1,8 +1,8 @@
 \begin{tikzcd}[row sep=large, column sep=huge]
 BF_{K3}^{\mathrm m} \arrow[r]
-  \arrow[d, "{\underline{O(L)}_S\text{-torsor}}"']
+  \arrow[d, "{\underline{O(L_{K3})}\text{-torsor}}"']
   \arrow[dr, phantom, "\lrcorner", very near start]
   & * \arrow[d] \\
-BF_{K3} \arrow[r]
-  & B\underline{O(L)}_S
+BF_{K3}^{\mathrm{an}} \arrow[r]
+  & B\underline{O(L_{K3})}
 \end{tikzcd}
