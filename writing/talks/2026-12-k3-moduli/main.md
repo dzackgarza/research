@@ -748,9 +748,10 @@ _{\text{Hodge numbers }(1,19,1)}.
 \end{aligned}
 \]
 The splitting here is rational [@Huy16, Chapter 3, Example 1.7(ii); Chapter 6, §1; Chapter 14, Example 1.11].
-The primitive pairing is the restriction of the original cup-product form. The Hodge–Riemann relations give (4) on each primitive summand, in particular negative definiteness on the primitive $(1,1)$-part. Conversely, for $[\sigma]\in D_{L_{2d}}$ the positive real plane spanned by $\operatorname{Re}\sigma,\operatorname{Im}\sigma$ has negative definite orthogonal complement by signature $(2,19)$. The same reconstruction from the period line now satisfies all four conditions:
+For $L_{2d}$, of signature $(2,19)$, the positive locus of $Q_{L_{2d}}$ has two components; write $\Omega_{L_{2d}}$ for this locus and $D_{L_{2d}}$ for one component.
+The primitive pairing is the restriction of the original cup-product form. The Hodge–Riemann relations give (4) on each primitive summand, in particular negative definiteness on the primitive $(1,1)$-part. Conversely, for $[\sigma]\in \Omega_{L_{2d}}$ the positive real plane spanned by $\operatorname{Re}\sigma,\operatorname{Im}\sigma$ has negative definite orthogonal complement by signature $(2,19)$. The same reconstruction from the period line now satisfies all four conditions:
 \[
-D_{L_{2d}}\longleftrightarrow\operatorname{Hodge}(L_{2d},2,(1,19,1)).
+\Omega_{L_{2d}}\longleftrightarrow\operatorname{Hodge}(L_{2d},2,(1,19,1)).
 \]
 The full lattice uses $\operatorname{Hodge}'$; the primitive lattice uses $\operatorname{Hodge}$.
 
@@ -782,7 +783,7 @@ The proposed fixed-degree comparison is
 \[
 F_{K3,2d}^{\mathrm{alg}}
 \overset{\text{marking?}}{\dashrightarrow}
-D_{L_{2d}}.
+\Omega_{L_{2d}}.
 \]
 After analytification, a primitive marking of a family $f:X\to T$ is an isometry
 \[
@@ -792,11 +793,11 @@ m:\operatorname{Prim}_{c_1(\lambda)}R^2f_*\underline\ZZ_X
 It gives the period assignment [@Huy16, Chapter 6, Proposition 2.3]
 \[
 \begin{aligned}
-T&\longrightarrow D_{L_{2d}},\\
+T&\longrightarrow \Omega_{L_{2d}},\\
 t&\longmapsto[m_{t,\CC}(H^{2,0}(X_t))].
 \end{aligned}
 \]
-Changing $m$ acts on the period by $O(L_{2d})$; the unmarked period therefore lies in $O(L_{2d})\backslash D_{L_{2d}}$.
+Changing $m$ acts on the period by $O(L_{2d})$; the unmarked period therefore lies in $O(L_{2d})\backslash \Omega_{L_{2d}}$.
 
 The forgetful map and its assignment are
 
@@ -826,7 +827,7 @@ The analytic, algebraic, and polarized comparisons are
 \arrow[r,dashed]
 \&
 O(L_{K3})\backslash D_{L_{K3}}\\
-\underbrace{BF_{K3}^{\mathrm{alg}}}_{\dim 20}
+\underbrace{BF_{K3}^{\mathrm{alg}}}_{\dim 19}
 \arrow[u]\arrow[r,dashed]
 \&
 \operatorname{MCG}(K3)\backslash\operatorname{Teich}^{\mathrm{alg}}(K3)
@@ -838,7 +839,7 @@ O(L_{K3})\backslash D_{L_{K3}}\\
 \arrow[u]\arrow[rr,dashed]
 \&\&
 \displaystyle
-\coprod_{d>0}O(L_{2d})\backslash D_{L_{2d}}\,/\,?
+\coprod_{d>0}O(L_{2d})\backslash \Omega_{L_{2d}}\,/\,?
 \arrow[u]
 \end{tikzcd}
 
@@ -879,7 +880,8 @@ For a complex K3 surface, taking the right-hand comparison to be the identity wo
 Understand this construction for
 \[
 \begin{aligned}
-S&=c_1(\mathcal L)^\perp=L_{2d},\\
+S&=\langle c_1(\mathcal L)\rangle=\langle2d\rangle,
+\qquad S^\perp=c_1(\mathcal L)^\perp=L_{2d},\\
 S&=L_{K3}^{\iota},
 \qquad \iota\text{ a nonsymplectic involution}.
 \end{aligned}
