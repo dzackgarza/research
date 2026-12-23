@@ -1,1 +1,0 @@
-../integral-affine-geometry.md

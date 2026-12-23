@@ -1,6 +1,0 @@
-ordered pairs of distinct labels: 90
-every F_i is a curve class of square 0 lying in K_S^perp (the cubic may be reducible)
-h_ij = F_i + F_j: 90 classes, each primitive, of square 2, in K_S^perp
-nefness is proved separately by the base-point-free index-two Halphen pencil
-K3 pullback h-tilde_ij = f^*h_ij has square 4
-NUMERICAL ASSERTIONS HOLD
