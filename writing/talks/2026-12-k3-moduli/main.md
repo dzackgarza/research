@@ -331,7 +331,7 @@ For the family problem, construct the period comparison
 \begin{tikzcd}[ampersand replacement=\&, row sep=large, column sep=small]
 \operatorname{fib}(f)\arrow[r]
 \&BF_{\mathcal C}\arrow[r,"f"]
-\&B\operatorname{Hodge}(L,w,\vec a)\arrow[r]\arrow[d,dashed,"?"]
+\&B\operatorname{Hodge}(L,w,\vec a)\arrow[r]\arrow[d,hook]
 \&\operatorname{cof}(f)\\
 \&\&\operatorname{Flag}_{\vec a}(L_{\CC})\&
 \end{tikzcd}
@@ -547,7 +547,7 @@ Here $\mathrm{Haus}$ denotes Hausdorff reduction; the horizontal Torelli arrows 
 \begin{tikzcd}[ampersand replacement=\&, row sep=large, column sep=huge]
 O(L_{K3})\backslash D_{L_{K3}}\\
 O^+(L_{K3})\backslash D_{L_{K3}}
- \arrow[u,"?"]
+ \arrow[u]
  \arrow[r,dashed,"\text{period comparison}"]
 \&BF_{K3}^{\mathrm{an}}
 \end{tikzcd}
@@ -783,7 +783,7 @@ c_1(\lambda_{\bar t})^2=2d
 The proposed fixed-degree comparison is
 \[
 F_{K3,2d}^{\mathrm{alg}}
-\overset{\text{marking?}}{\dashrightarrow}
+\xrightarrow{\ \exists\ }
 \Omega_{L_{2d}}.
 \]
 After analytification, a primitive marking of a family $f:X\to T$ is an isometry
@@ -858,7 +858,7 @@ Fix a lattice $L\simeq L_X$ and a primitive embedding $S\hookrightarrow L$. The 
 
 \input{figures/decorated-family.tikz}
 
-The vertical comparisons and the degree of the displayed Chern-class map are part of the problem.
+The degree of the displayed Chern-class map is part of the problem.
 
 Forgetting the decoration gives
 
@@ -1041,9 +1041,9 @@ $BF_{K3,2d}$ or $BF_{K3,S}$?
 \begin{tikzcd}[ampersand replacement=\&, column sep=huge, row sep=large]
 \&BF_{K3,2d}\arrow[d]\\
 \mathcal M_{\mathcal C}
- \arrow[ur,dashed,"?"]
+ \arrow[ur,dashed,"\exists\,?"]
  \arrow[r]
- \arrow[dr,dashed,"?"']
+ \arrow[dr,dashed,"\exists\,?"']
 \&BF_{K3}\\
 \&BF_{K3,S}\arrow[u]
 \end{tikzcd}
