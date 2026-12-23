@@ -454,15 +454,15 @@ The period diagram is [@Loo20, Theorem 3.1; @Huy16, Chapter 7, Theorems 5.3 and 
 \operatorname{Teich}(K3)
  \arrow[r,"\text{Haus. red.}"]\arrow[dd,"\text{forget differentiable marking}"']
 \&
-\widetilde{\operatorname{Teich}(K3)}^{\circ}
- \arrow[d,"\mathrm{per}","\sim"']\\
+\widetilde{\operatorname{Teich}(K3)}
+ \arrow[d,two heads,"\mathrm{per}"]\\
 \&\Omega_{L_{K3}}\arrow[d]\\
 \mathcal J(K3)/\operatorname{Diff}(K3)
  \arrow[r,"\sim","\text{Torelli}"']
-\&O^+(L_{K3})\backslash \Omega_{L_{K3}}\\
+\&O(L_{K3})\backslash \Omega_{L_{K3}}\\
 \mathcal J^{\mathrm{alg}}(K3)/\operatorname{Diff}(K3)
  \arrow[u,hook]\arrow[r,"\sim"]
-\&O^+(L_{K3})\backslash \Omega_{L_{K3}}^{\mathrm{alg}}
+\&O(L_{K3})\backslash \Omega_{L_{K3}}^{\mathrm{alg}}
  \arrow[u,hook]
 \end{tikzcd}
 
