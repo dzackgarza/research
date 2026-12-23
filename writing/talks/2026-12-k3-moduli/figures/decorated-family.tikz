@@ -6,9 +6,9 @@ F_{\mathcal C,S}:
 &\longrightarrow\operatorname{Grpd}_\infty,\\
 T&\longmapsto
 \left\{
-\left.
 \left(
-\begin{matrix}X\\\downarrow f\\T\end{matrix},
+\begin{matrix}X\\\downarrow f\\T\end{matrix}
+\in F_{\mathcal C}(T),
 \quad
 \begin{tikzcd}[ampersand replacement=\&, row sep=large, column sep=large]
 \underline S_T\arrow[r,hook]\arrow[d,"\wr"']
@@ -18,8 +18,6 @@ T&\longmapsto
 \&R^nf_*\underline\ZZ_X
 \end{tikzcd}
 \right)
-\ \right|\
-X/T\in F_{\mathcal C}(T)
 \right\}^{\simeq}.
 \end{aligned}
 $};

@@ -635,12 +635,10 @@ T&\longmapsto
 \left\{
 \left.
 \begin{matrix}\widetilde T\\\downarrow\\T\end{matrix}
+\in F_{K3}^{\mathrm{hol}}(T)
 \ \right|\
-\begin{array}{l}
-\widetilde T/T\in F_{K3}^{\mathrm{hol}}(T),\\
 \mathcal K_{\widetilde T_t}\cap H^2(\widetilde T_t;\ZZ)=\varnothing
 \quad(t\in T)
-\end{array}
 \right\}^{\simeq}.
 \end{aligned}
 \]
@@ -685,12 +683,13 @@ T&\longmapsto
 \left\{
 \left.
 \left(
-\begin{matrix}X\\\downarrow\\T\end{matrix},
+\begin{matrix}X\\\downarrow\\T\end{matrix}
+\in F_{K3}^{\mathrm{alg}}(T),
+\quad
 \lambda\in\operatorname{Pic}_{X/T}(T)
 \right)
 \ \right|\
 \begin{array}{l}
-X/T\in F_{K3}^{\mathrm{alg}}(T),\\
 \lambda_{\bar t}\text{ ample},\\
 \lambda_{\bar t}\text{ primitive},\\
 c_1(\lambda_{\bar t})^2=2d
@@ -837,9 +836,9 @@ F_{K3}^{m}:
 &\longrightarrow\operatorname{Grpd}_\infty,\\
 T&\longmapsto
 \left\{
-\left.
 \left(
-\begin{matrix}X\\\downarrow f\\T\end{matrix},
+\begin{matrix}X\\\downarrow f\\T\end{matrix}
+\in F_{K3}^{\mathrm{an}}(T),
 \quad
 \underbrace{
 m\in H^0\!\left(
@@ -847,8 +846,6 @@ T,\underline{\operatorname{Isom}}_{\operatorname{Bil}}
 (R^2f_*\underline\ZZ_X,\underline{L_{K3}}_T)
 \right)}_{\text{section of the marking sheaf}}
 \right)
-\ \right|\
-X/T\in F_{K3}^{\mathrm{an}}(T)
 \right\}^{\simeq}.
 \end{aligned}
 \]
@@ -899,27 +896,23 @@ F_{K3,\chi}:\operatorname{An}_{\CC}^{\mathrm{op}}
 &\longrightarrow\operatorname{Grpd}_\infty,\\
 T&\longmapsto
 \left\{
-\left.
 \left(
-\begin{matrix}X\\\downarrow f\\T\end{matrix},
+\begin{matrix}X\\\downarrow f\\T\end{matrix}
+\in F_{K3}^{\mathrm{an}}(T),
 \quad
 \chi:G\longrightarrow\operatorname{Aut}\bigl(f_*\Omega^2_{X/T}\bigr)
 \right)
-\ \right|\
-X/T\in F_{K3}^{\mathrm{an}}(T)
 \right\}^{\simeq},\\
 F_{K3,\rho}:\operatorname{An}_{\CC}^{\mathrm{op}}
 &\longrightarrow\operatorname{Grpd}_\infty,\\
 T&\longmapsto
 \left\{
-\left.
 \left(
-\begin{matrix}X\\\downarrow f\\T\end{matrix},
+\begin{matrix}X\\\downarrow f\\T\end{matrix}
+\in F_{K3}^{\mathrm{an}}(T),
 \quad
 \rho:G\longrightarrow\operatorname{Aut}_T(X)
 \right)
-\ \right|\
-X/T\in F_{K3}^{\mathrm{an}}(T)
 \right\}^{\simeq}.
 \end{aligned}
 \]
