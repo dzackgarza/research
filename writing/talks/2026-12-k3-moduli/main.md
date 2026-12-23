@@ -245,7 +245,7 @@ For a reference flag $F_\bullet^\circ$ of type $\vec a$, put
 \begin{aligned}
 G(\CC)&=O(L_{\CC})^\circ,&
 P&=\operatorname{Stab}_{G(\CC)}(F_\bullet^\circ),\\
-D_L:=G(\RR)\cdot F_\bullet^\circ
+\Omega_L:=G(\RR)\cdot F_\bullet^\circ
 &\subseteq G(\CC)/P
 \subseteq\operatorname{Flag}_{\vec a}(L_{\CC}).
 \end{aligned}
@@ -448,29 +448,29 @@ Q_L&:=
 \]
 For $L=L_{K3}$, this has complex dimension $20$. It is the full K3 period domain, rather than a polarized Hodge classifying space or a Hermitian symmetric domain [@Huy16, Chapter 6, Proposition 1.2 and the following paragraph; @AE23b, proof of Proposition 4.13].
 
-For a connected component $\operatorname{Teich}^{\circ}(K3)$, the period diagram is [@Loo20, Theorem 3.1; @Huy16, Chapter 7, Theorems 5.3 and 5.7]
+The period diagram is [@Loo20, Theorem 3.1; @Huy16, Chapter 7, Theorems 5.3 and 5.7]
 
 \begin{tikzcd}[ampersand replacement=\&, column sep=huge, row sep=large]
-\operatorname{Teich}^{\circ}(K3)
- \arrow[r]\arrow[dd,"\text{forget differentiable marking}"']
+\operatorname{Teich}(K3)
+ \arrow[r,"\text{Haus. red.}"]\arrow[dd,"\text{forget differentiable marking}"']
 \&
-\operatorname{Teich}^{\circ}(K3)_{\mathrm{Haus}}
+\widetilde{\operatorname{Teich}(K3)}^{\circ}
  \arrow[d,"\mathrm{per}","\sim"']\\
-\&D_{L_{K3}}\arrow[d]\\
+\&\Omega_{L_{K3}}\arrow[d]\\
 \mathcal J(K3)/\operatorname{Diff}(K3)
  \arrow[r,"\sim","\text{Torelli}"']
-\&O^+(L_{K3})\backslash D_{L_{K3}}\\
+\&O^+(L_{K3})\backslash \Omega_{L_{K3}}\\
 \mathcal J^{\mathrm{alg}}(K3)/\operatorname{Diff}(K3)
  \arrow[u,hook]\arrow[r,"\sim"]
-\&O^+(L_{K3})\backslash D_{L_{K3}}^{\mathrm{alg}}
+\&O^+(L_{K3})\backslash \Omega_{L_{K3}}^{\mathrm{alg}}
  \arrow[u,hook]
 \end{tikzcd}
 
-Here $\mathrm{Haus}$ denotes Hausdorff reduction; the horizontal Torelli arrows are bijections on isomorphism classes. The further quotient comparison is
+The horizontal Torelli arrows are bijections on isomorphism classes. The further quotient comparison is
 
 \begin{tikzcd}[ampersand replacement=\&, row sep=large, column sep=huge]
 O(L_{K3})\backslash\Omega_{L_{K3}}\\
-O^+(L_{K3})\backslash D_{L_{K3}}
+O^+(L_{K3})\backslash \Omega_{L_{K3}}
  \arrow[u,"\wr"]
  \arrow[r,dashed,"\text{period comparison}"]
 \&BF_{K3}^{\mathrm{an}}
@@ -671,7 +671,6 @@ _{\text{Hodge numbers }(1,19,1)}.
 \end{aligned}
 \]
 The splitting here is rational [@Huy16, Chapter 3, Example 1.7(ii); Chapter 6, §1; Chapter 14, Example 1.11].
-For $L_{2d}$, of signature $(2,19)$, the positive locus of $Q_{L_{2d}}$ has two components; write $\Omega_{L_{2d}}$ for this locus and $D_{L_{2d}}$ for one component.
 
 The polarized family construction is
 \[
