@@ -84,7 +84,7 @@ T&\longmapsto
 \qquad
 BF_G=\operatorname{Bun}_G.
 \]
-Thus $\operatorname{Map}(T,\operatorname{Bun}_G)\simeq F_G(T)$.
+Thus $\operatorname{Map}_{\mathrm{St}_\infty}(T,\operatorname{Bun}_G)\simeq F_G(T)$.
 
 For a $G$-space $X$, the quotient is defined by the span
 
@@ -134,9 +134,9 @@ T&\longmapsto
 \right\}^{\simeq}.
 \end{aligned}
 \]
-Write $F_{\mathcal C}$ for the derived variant with separated, flat, finitely presented families. Here $(-)^\simeq:\operatorname{Cat}_\infty\to\operatorname{Grpd}_\infty$ is the core.
+Write $F_{\mathcal C}:\mathrm d\operatorname{Sch}_{/\ZZ}^{\mathrm{op}}\to\operatorname{Grpd}_\infty$ for the derived variant with separated, flat, finitely presented families. Here $(-)^\simeq:\operatorname{Cat}_\infty\to\operatorname{Grpd}_\infty$ is the core.
 
-For $X\to S$, set
+For $X\to S$ and $T\in\mathrm d\operatorname{Sch}_{/S}$, set
 \[
 \begin{aligned}
 \operatorname{Pic}_{X/S}(T)
@@ -179,7 +179,7 @@ The classifying correspondence and its universal square are
 \[
 \begin{aligned}
 F_{\mathcal C}(T)&\simeq
-\operatorname{Map}(T,BF_{\mathcal C}),\\
+\operatorname{Map}_{\mathrm d\mathrm{St}}(T,BF_{\mathcal C}),\\
 X_p&\longleftrightarrow p,
 \end{aligned}
 \qquad
@@ -363,7 +363,7 @@ Set
 \operatorname{Teich}(M)
 &:=\operatorname{Diff}^{0}(M)\backslash\mathcal J(M),\\
 \operatorname{MCG}(M)
-&:=\operatorname{cof}\bigl(
+&:=\operatorname{cof}_{\operatorname{Grp}}\bigl(
 \operatorname{Diff}^{0}(M)\hookrightarrow\operatorname{Diff}(M)
 \bigr).
 \end{aligned}
@@ -385,10 +385,11 @@ For the oriented torus $\Sigma_1$ [@FM12, Theorem 2.5, Proposition 10.1, and §1
 The cubic and Hodge descriptions give
 \[
 \begin{aligned}
-C\in|\OO_{\PP^2}(3)|^{\mathrm{sm}}
-&\longmapsto
-H^1(C;\ZZ)_{\CC}
-=H^{1,0}(C)\oplus H^{0,1}(C),\\
+|\OO_{\PP^2}(3)|^{\mathrm{sm}}
+&\longrightarrow B\operatorname{Hodge}(\Lambda,1,(1,1)),\\
+C&\longmapsto
+\bigl(H^1(C;\ZZ)_{\CC}
+=H^{1,0}(C)\oplus H^{0,1}(C)\bigr),\\
 \mathcal M_{\mathrm{cub}}
 &:=[|\OO_{\PP^2}(3)|^{\mathrm{sm}}/\operatorname{Aut}(\PP^2)],\\
 D_\Lambda&:=
@@ -1042,8 +1043,12 @@ The desired universal family and relative divisor object lie over the same modul
 
 A KSBA construction asks for a global effective ample divisor section $R_{\mathcal C}$. For $\varepsilon=p/q$, the log-polarization assignment is
 \[
-R\longmapsto
+\begin{aligned}
+\underline{\operatorname{CDiv}}^{+}_{EF_{\mathcal C}/BF_{\mathcal C}}
+&\longrightarrow\operatorname{Pic}_{EF_{\mathcal C}/BF_{\mathcal C}},\\
+R&\longmapsto
 \omega^{\otimes q}\otimes\OO(pR).
+\end{aligned}
 \]
 The divisor and Picard objects fit into the following proposed diagram; the semilog-canonical substack must be imposed.
 
