@@ -413,7 +413,7 @@ For weight $2n$, define $\operatorname{Hodge}'$ by omitting condition (4) on the
 With the differentiable marking used to identify the cohomology lattice, the period assignment is
 \[
 \begin{aligned}
-\operatorname{Per}:\mathcal J(K3)&\longrightarrow D_{L_{K3}},\\
+\operatorname{Per}:\mathcal J(K3)&\longrightarrow\Omega_{L_{K3}},\\
 J&\longmapsto[H^{2,0}(K3,J)].
 \end{aligned}
 \]
@@ -425,7 +425,7 @@ For fixed $J$, the orbit map gives [@Huy16, Chapter 15, Proposition 2.1]
 The induced period map is surjective [@Huy16, Chapter 7, Theorems 4.1 and 5.7]:
 \[
 \begin{aligned}
-\operatorname{Teich}(K3)&\twoheadrightarrow D_{L_{K3}},\\
+\operatorname{Teich}(K3)&\twoheadrightarrow\Omega_{L_{K3}},\\
 [J]&\longmapsto[H^{2,0}(K3,J)].
 \end{aligned}
 \]
@@ -438,7 +438,7 @@ Q_L&:=
 \ \middle|\
 \beta(v,v)=0
 \right\},\\
-D_L&:=
+\Omega_L&:=
 \left\{
 [v]\in Q_L
 \ \middle|\
@@ -469,7 +469,7 @@ For a connected component $\operatorname{Teich}^{\circ}(K3)$, the period diagram
 Here $\mathrm{Haus}$ denotes Hausdorff reduction; the horizontal Torelli arrows are bijections on isomorphism classes. The further quotient comparison is
 
 \begin{tikzcd}[ampersand replacement=\&, row sep=large, column sep=huge]
-O(L_{K3})\backslash D_{L_{K3}}\\
+O(L_{K3})\backslash\Omega_{L_{K3}}\\
 O^+(L_{K3})\backslash D_{L_{K3}}
  \arrow[u,"\wr"]
  \arrow[r,dashed,"\text{period comparison}"]
@@ -549,11 +549,11 @@ J\in\mathcal J(M)
 The algebraic period locus and its quotient are
 \[
 \begin{aligned}
-D_L^{\mathrm{alg}}
+\Omega_L^{\mathrm{alg}}
 &:=
 \left\{
 \left.
-[v]\in D_L
+[v]\in \Omega_L
 \ \right|\
 \begin{array}{l}
 \exists\,h\in L,\\
@@ -563,11 +563,11 @@ D_L^{\mathrm{alg}}
 \right\}
 =
 \bigcup_{\substack{h\in L\\\beta(h,h)>0}}
-\bigl(D_L\cap\PP(h^\perp_{\CC})\bigr),\\
-D_L^{\mathrm{nonalg}}&:=D_L\setminus D_L^{\mathrm{alg}},
+\bigl(\Omega_L\cap\PP(h^\perp_{\CC})\bigr),\\
+\Omega_L^{\mathrm{nonalg}}&:=\Omega_L\setminus \Omega_L^{\mathrm{alg}},
 \\
-F_L&:=O(L)\backslash D_L,\\
-F_L^{\mathrm{alg}}&:=O(L)\backslash D_L^{\mathrm{alg}}.
+F_L&:=O(L)\backslash \Omega_L,\\
+F_L^{\mathrm{alg}}&:=O(L)\backslash \Omega_L^{\mathrm{alg}}.
 \end{aligned}
 \]
 The analytic and algebraic period squares are
@@ -745,7 +745,7 @@ The analytic, algebraic, and polarized comparisons are
 \operatorname{MCG}(K3)\backslash\operatorname{Teich}(K3)
 \arrow[r,dashed]
 \&
-O(L_{K3})\backslash D_{L_{K3}}\\
+O(L_{K3})\backslash\Omega_{L_{K3}}\\
 \underbrace{BF_{K3}^{\mathrm{alg}}}_{\dim 19}
 \arrow[u]\arrow[r,dashed]
 \&
