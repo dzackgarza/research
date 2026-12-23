@@ -976,8 +976,32 @@ When its image is finite, write $\operatorname{im}\chi=\mu_n$. Then
 An action is symplectic when $\chi=1$; a nontrivial character is the nonsymplectic case. The two proposed family problems retain respectively
 \[
 \begin{aligned}
-F_{K3,\chi}:&\qquad \chi:G\longrightarrow\CC^*,\\
-F_{K3,\rho}:&\qquad \rho:G\longrightarrow\operatorname{Aut}(X).
+F_{K3,\chi}:\operatorname{An}_{\CC}^{\mathrm{op}}
+&\longrightarrow\operatorname{Grpd}_\infty,\\
+T&\longmapsto
+\left\{
+\left.
+\left(
+\begin{matrix}X\\\downarrow f\\T\end{matrix},
+\quad
+\chi:G\longrightarrow\operatorname{Aut}\bigl(f_*\Omega^2_{X/T}\bigr)
+\right)
+\ \right|\
+X/T\in F_{K3}^{\mathrm{an}}(T)
+\right\}^{\simeq},\\
+F_{K3,\rho}:\operatorname{An}_{\CC}^{\mathrm{op}}
+&\longrightarrow\operatorname{Grpd}_\infty,\\
+T&\longmapsto
+\left\{
+\left.
+\left(
+\begin{matrix}X\\\downarrow f\\T\end{matrix},
+\quad
+\rho:G\longrightarrow\operatorname{Aut}_T(X)
+\right)
+\ \right|\
+X/T\in F_{K3}^{\mathrm{an}}(T)
+\right\}^{\simeq}.
 \end{aligned}
 \]
 
