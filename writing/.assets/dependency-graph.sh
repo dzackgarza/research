@@ -9,6 +9,14 @@ fi
 
 root="$(cd "$(dirname "$(readlink -f "$0")")/../.." && pwd)"
 
-uv run --script "${root}/scripts/docs_dependency_graph.py" \
-    --project . --registry ._htmlbook_xref.json --out "${out}/dependency-graph" 2>&1 |
-    tail -n 1
+log="$(mktemp)"
+trap 'rm -f -- "$log"' EXIT
+if ! uv run --script "${root}/scripts/docs_dependency_graph.py" \
+    --project . --literature --registry ._htmlbook_xref.json --out "${out}/dependency-graph" >"$log" 2>&1; then
+    tail -n 30 "$log" >&2
+    exit 1
+fi
+tail -n 1 "$log"
+
+uvx --from 'git+https://github.com/mathlib-initiative/literature-links@v1.0.2' \
+    literature-links validate --root "${out}/dependency-graph" "${out}/dependency-graph/book.lit.jsonl"

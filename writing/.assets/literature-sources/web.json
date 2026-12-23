@@ -1,0 +1,238 @@
+{
+  "https://kerodon.net/tag/01DQ": {
+    "fragment": "subsection:equivalences-of-infty-categories",
+    "sha256": "74468dae649961f440aaa7719ac9fa8a79ecfc17d4a4c4f015e912bcc0925fab"
+  },
+  "https://kerodon.net/tag/02F5": {
+    "fragment": "subsection:reflective-subcategory",
+    "sha256": "2c0ccdbc7df2a00b47a4c47056195466c2dd60001475210d18771acd3569c29c"
+  },
+  "https://kerodon.net/tag/04VD": {
+    "fragment": "subsection:monomorphisms",
+    "sha256": "fc1739cc82e045db2f506bc44c243cdcfacb770195526b31b086c1841dc88b89"
+  },
+  "https://kerodon.net/tag/05EA": {
+    "fragment": "section:truncated-object-of-infinity",
+    "sha256": "a6d77c6590e289d0084c1b0c6e412db494a998aff8256b31e95bf3328503ffbb"
+  },
+  "https://kerodon.net/tag/05F8": {
+    "fragment": "subsection:truncated-morphisms-of-infinity",
+    "sha256": "0aa5bb9b71f2798b8d569921f99a381fb3b1eaff2686c13f7748d3692901188c"
+  },
+  "https://kerodon.net/tag/05FS": {
+    "fragment": "05FS",
+    "sha256": "2b5cefe422270aecfb9fdb3296e71c96a92c9570ffd4c192c86bf6e0c08e3a26"
+  },
+  "https://kerodon.net/tag/05Q9": {
+    "fragment": "05Q9",
+    "sha256": "16a3b4cf98e988b33dcffa4101d1a98acf6b624fc17fb83e6817aff7d9c4efed"
+  },
+  "https://ncatlab.org/nlab/revision/Frobenius+algebra/66": {
+    "fragment": "Content",
+    "version": "66"
+  },
+  "https://ncatlab.org/nlab/revision/Grothendieck+construction/106": {
+    "fragment": "Content",
+    "version": "106"
+  },
+  "https://ncatlab.org/nlab/revision/category+of+elements/53": {
+    "fragment": "Content",
+    "version": "53"
+  },
+  "https://ncatlab.org/nlab/revision/effective+epimorphism/25": {
+    "fragment": "Content",
+    "version": "25"
+  },
+  "https://ncatlab.org/nlab/revision/nerve/86": {
+    "fragment": "Content",
+    "version": "86"
+  },
+  "https://ncatlab.org/nlab/revision/replete+subcategory/18": {
+    "fragment": "Content",
+    "version": "18"
+  },
+  "https://ncatlab.org/nlab/revision/smooth+manifold/45": {
+    "fragment": "Content",
+    "version": "45"
+  },
+  "https://ncatlab.org/nlab/revision/stuff%2C+structure%2C+property/58": {
+    "fragment": "Content",
+    "version": "58"
+  },
+  "https://stacks.math.columbia.edu/tag/001D": {
+    "fragment": "001D",
+    "sha256": "d1cea0dacf74546a313c6a6499e34018008956295c49f08a8ff8e409a7daca3e"
+  },
+  "https://stacks.math.columbia.edu/tag/001J": {
+    "fragment": "001J",
+    "sha256": "590ae710522fe28dfb7c0aefdbd48b950a0770481dda115aa0573ade36ab2d46"
+  },
+  "https://stacks.math.columbia.edu/tag/005U": {
+    "fragment": "005U",
+    "sha256": "d7c4f8856035d3e16b4fe762f980187e5f457159937f97777fab9958374b8a27"
+  },
+  "https://stacks.math.columbia.edu/tag/005X": {
+    "fragment": "005X",
+    "sha256": "a1de32aa71387cc260d8c0494bd4e5296e86efd406498db87b934283aad85a07"
+  },
+  "https://stacks.math.columbia.edu/tag/0078": {
+    "fragment": "sheaves-section-stalks",
+    "sha256": "cc968e7a4232bab16c4df9eb6fec9b15404a0eee41c73bf8e1caf9260b5cee3d"
+  },
+  "https://stacks.math.columbia.edu/tag/00NP": {
+    "fragment": "00NP",
+    "sha256": "5e8fc76f202b603711e5dcd02dbfe673b7452a02be4fed0320e35468e5a60ccd"
+  },
+  "https://stacks.math.columbia.edu/tag/0109": {
+    "fragment": "0109",
+    "sha256": "56da75675dd8de158569e56bcc3815af44df955288206b911104704f19672347"
+  },
+  "https://stacks.math.columbia.edu/tag/0125": {
+    "fragment": "0125",
+    "sha256": "67265572d8bd8dc17db5478446e5a17c1ea7afbd8398e0efb44dc1b25f6ea3d0"
+  },
+  "https://stacks.math.columbia.edu/tag/01C6": {
+    "fragment": "01C6",
+    "sha256": "cdede28d81413438cf26d99e6751d128387748a6245ef4f7f06c657391a4358c"
+  },
+  "https://stacks.math.columbia.edu/tag/01I1": {
+    "fragment": "01I1",
+    "sha256": "88650437e2c2123312936afa3d1401a36faf1d81d5913ee3fadfb21ca9d5249c"
+  },
+  "https://stacks.math.columbia.edu/tag/01VW": {
+    "fragment": "01VW",
+    "sha256": "54add1f7914e303f06bafb6c8903f207504904cd16ad16526db03966a7ab4170"
+  },
+  "https://stacks.math.columbia.edu/tag/01X0": {
+    "fragment": "01X0",
+    "sha256": "2daa6a77cc0adfdda405f66b091b6898b6de1ae8a00c43c197487d59f0715bc2"
+  },
+  "https://stacks.math.columbia.edu/tag/026O": {
+    "fragment": "026O",
+    "sha256": "8e60db2577b43c057ed3e4c47e5aff3880957f042ab0ada6fe1a572e3151fafd"
+  },
+  "https://stacks.math.columbia.edu/tag/02G1": {
+    "fragment": "02G1",
+    "sha256": "87219061870b422cc031ce55f67d607fca1b4c6bc3259bfcaa1a7865b0746c30"
+  },
+  "https://stacks.math.columbia.edu/tag/02J6": {
+    "fragment": "02J6",
+    "sha256": "c3a098852997400e1c19c04bba00f9ddceaf78e70985d5c382be173f48eecb88"
+  },
+  "https://stacks.math.columbia.edu/tag/02LS": {
+    "fragment": "02LS",
+    "sha256": "c0002c37c07b94e8e7838fd23294d9748091316488fc2ea0d6ee136cfbcc3f9f"
+  },
+  "https://stacks.math.columbia.edu/tag/035D": {
+    "fragment": "035D",
+    "sha256": "93872117f4595abed94121b331b9e0ec3425f301f16468b8bb30d4ec4199419b"
+  },
+  "https://stacks.math.columbia.edu/tag/035Q": {
+    "fragment": "035Q",
+    "sha256": "5e61b2665633f37a030a1848e08311c12ac0cc65f29292be7120c95cc56b86d1"
+  },
+  "https://stacks.math.columbia.edu/tag/03YO": {
+    "fragment": "03YO",
+    "sha256": "8a872dc707cce8b8a32da1856b71aeed438d0fce1fced83860b705ac1eb22b94"
+  },
+  "https://stacks.math.columbia.edu/tag/042C": {
+    "fragment": "042C",
+    "sha256": "d61a60e7b16fc542094d3b7dc71c13af7a7185e02e2b5056772c896fa4e0a60a"
+  },
+  "https://stacks.math.columbia.edu/tag/04W8": {
+    "fragment": "04W8",
+    "sha256": "73b3474abccacb2ecd47229ff2322316368c60fa5f90112cb351a1f1b2fe315a"
+  },
+  "https://stacks.math.columbia.edu/tag/04YW": {
+    "fragment": "04YW",
+    "sha256": "9a08d82f1fc686f4772bc3ac7b6f2bcb66e83b3f5a4c74b321f8a67772cae111"
+  },
+  "https://stacks.math.columbia.edu/tag/05WN": {
+    "fragment": "05WN",
+    "sha256": "47ebdbf02f89986243934f816eed460e4fc68a051357fec7b0102a03b86df57b"
+  },
+  "https://stacks.math.columbia.edu/tag/05ZC": {
+    "fragment": "05ZC",
+    "sha256": "989c8c662a4ee31e5a375a63bc1d125f88efcb7dd8ae725389d6c051c3ae6e9b"
+  },
+  "https://stacks.math.columbia.edu/tag/06FS": {
+    "fragment": "06FS",
+    "sha256": "418404cacbafd11c1a669e8a3e170c7a0c67a6ce2f54e2fe4ec0fb3fa1baea1b"
+  },
+  "https://stacks.math.columbia.edu/tag/06N3": {
+    "fragment": "06N3",
+    "sha256": "64cf58369e3cdec59baf4b9a42302ed6819c4fd86bc7382a948e9ccc67ef26e1"
+  },
+  "https://stacks.math.columbia.edu/tag/06PL": {
+    "fragment": "06PL",
+    "sha256": "d0066f2c77bfce916611a6faf676743a60884a6da73ce868ebdefd97a8a53013"
+  },
+  "https://stacks.math.columbia.edu/tag/06TR": {
+    "fragment": "06TR",
+    "sha256": "279908b3df95a450a3f9d6d8d5e6521f9acb391bc190baf28248cd791cd20196"
+  },
+  "https://stacks.math.columbia.edu/tag/081V": {
+    "fragment": "081V",
+    "sha256": "a509ad6ea43a4aeef78dc0c5c1100b014d4cdcfe49462f75ee11d1843581cf14"
+  },
+  "https://stacks.math.columbia.edu/tag/08J0": {
+    "fragment": "examples-section-non-descending-property-projective",
+    "sha256": "337411d49ec51de925dc13d984754c918fce02eb83c34fdb6bd7a0abb8e49052"
+  },
+  "https://stacks.math.columbia.edu/tag/08KE": {
+    "fragment": "examples-section-non-effective-descent-projective",
+    "sha256": "1cdc3b7b768a4ec8e05a7122ee95c9caf3468ec0b5ace720e026774d67aa0046"
+  },
+  "https://stacks.math.columbia.edu/tag/08RL": {
+    "fragment": "modules-section-differentials",
+    "sha256": "d955c3df59b9c43137cfacb45d018614f6103d732d7b44eaff1021982461a129"
+  },
+  "https://stacks.math.columbia.edu/tag/0ADV": {
+    "fragment": "0ADV",
+    "sha256": "3ab57931c58cac117d230c510ce05f75a88ada6de067bbb0b106daea0ef8733a"
+  },
+  "https://stacks.math.columbia.edu/tag/0AYR": {
+    "fragment": "0AYR",
+    "sha256": "f2745d027a1946731bdf1f0ff0a8b387c3f7370889b6cc8e9528b68d8557e763"
+  },
+  "https://stacks.math.columbia.edu/tag/0AYX": {
+    "fragment": "0AYX",
+    "sha256": "032d53941c5b0fcf0127e2323267a985365e37b3f5323d67a4ad9a508c987f73"
+  },
+  "https://stacks.math.columbia.edu/tag/0B28": {
+    "fragment": "varieties-section-tangent-spaces",
+    "sha256": "088c725eb00d260afac5c462578067615beaa20a61ce990344d00ee6b5555c7a"
+  },
+  "https://stacks.math.columbia.edu/tag/0BCL": {
+    "fragment": "0BCL",
+    "sha256": "fc56350be0ad2dddc866754755c3c894a6d694ece4f41de8bc690d57745949c5"
+  },
+  "https://stacks.math.columbia.edu/tag/0CCJ": {
+    "fragment": "0CCJ",
+    "sha256": "b14dd154b0a709c975b7dfcf0df3038e578d6f0b8650115aabce191b3c640c39"
+  },
+  "https://stacks.math.columbia.edu/tag/0CE0": {
+    "fragment": "curves-section-genus-geometric-genus",
+    "sha256": "cfa60a655ae5f9b48c7baabb22c75c3bf84e6526ee39eeaf0579de4611339f06"
+  },
+  "https://stacks.math.columbia.edu/tag/0D1G": {
+    "fragment": "0D1G",
+    "sha256": "cda92e8c0e6d85b49a25a58d0c9d288e2f1de568b605b9e6cf8f4efd3e7ffaa9"
+  },
+  "https://stacks.math.columbia.edu/tag/0D36": {
+    "fragment": "0D36",
+    "sha256": "fe81303017969d98817139a774ad9cbe71404e8cc0abaad1ae046d83f21c4c23"
+  },
+  "https://stacks.math.columbia.edu/tag/0D3C": {
+    "fragment": "0D3C",
+    "sha256": "b2f54fd2c8d273969b45cce1c37fd8a4d7403c19ed95a6628d27de67ce4500a4"
+  },
+  "https://stacks.math.columbia.edu/tag/0DFQ": {
+    "fragment": "0DFQ",
+    "sha256": "779f3fd187c9fd314353b8c31f0d81eb539976091c4d05249fcbeca5d14f1e35"
+  },
+  "https://stacks.math.columbia.edu/tag/0FKM": {
+    "fragment": "0FKM",
+    "sha256": "d521213d8c0ed0a9723cbd827774c435a180b1c8844fb4b3a86b2e51360288ed"
+  }
+}
