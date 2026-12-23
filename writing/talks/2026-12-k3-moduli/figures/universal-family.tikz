@@ -1,7 +1,0 @@
-\begin{tikzcd}[row sep=large, column sep=huge]
-X_p \arrow[r] \arrow[d]
-  \arrow[dr, phantom, "\lrcorner", very near start]
-  & EF_{\mathcal C} \arrow[d] \\
-T \arrow[r, "p"']
-  & BF_{\mathcal C}
-\end{tikzcd}

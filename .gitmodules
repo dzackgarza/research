@@ -1,6 +1,0 @@
-[submodule "subrepos/jupyter-assistant-api"]
-	path = subrepos/jupyter-assistant-api
-	url = https://github.com/dzackgarza/jupyter-mcp-server.git
-[submodule "formalization/prove2me_workspace"]
-	path = formalization/prove2me_workspace
-	url = https://github.com/dzackgarza/prove2me_workspace.git
