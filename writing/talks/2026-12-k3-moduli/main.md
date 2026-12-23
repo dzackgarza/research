@@ -751,13 +751,13 @@ O(L_{K3})\backslash\Omega_{L_{K3}}\\
 \operatorname{MCG}(K3)\backslash\operatorname{Teich}^{\mathrm{alg}}(K3)
 \arrow[u,hook]\arrow[r,dashed]
 \&
-?\arrow[u]\\
+O(L_{K3})\backslash\Omega_{L_{K3}}^{\mathrm{alg}}\arrow[u,hook]\\
 \underbrace{\displaystyle
-\coprod_{d>0}BF_{K3,2d}^{\mathrm{alg}}\,/\,?}_{\dim 19}
+\coprod_{d>0}BF_{K3,2d}^{\mathrm{alg}}}_{\dim 19}
 \arrow[u]\arrow[rr,dashed]
 \&\&
 \displaystyle
-\coprod_{d>0}O(L_{2d})\backslash \Omega_{L_{2d}}\,/\,?
+\coprod_{d>0}O(L_{2d})\backslash \Omega_{L_{2d}}
 \arrow[u]
 \end{tikzcd}
 
