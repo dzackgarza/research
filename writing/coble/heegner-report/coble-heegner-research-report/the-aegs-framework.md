@@ -75,9 +75,9 @@ They prove that this is the stabilizer of the Enriques period subdomain inside t
 Consequently the period-domain inclusion gives a finite generically injective map $\mcf_{\mathrm{En},2} \too \mcf_{(2,2,0)}$.
 
 ::: {.proposition #prop:coble-and-unigonal-heegner-divisors title="The Coble divisor and the unigonal divisor"}
-Let $\Gamma^K_{\mathrm{En}}=O^+(T_{\mathrm{En}})$, so that $\mcf_{(10,10,0)}=\bD(T_{\mathrm{En}})/\Gamma^K_{\mathrm{En}}$. Equivalently, one can quotient the two-component domain by $O(T_{\mathrm{En}})$; the component-preserving convention is explained in @prop:enriques-restriction-full-versus-positive.
+With the full group $\Gamma^K_{\mathrm{En}}=O(T_{\mathrm{En}})$ of @def:gamma-co-groups, the quotient $\mcf_{(10,10,0)}$ of the two-component domain by $\Gamma^K_{\mathrm{En}}$ is equivalently the quotient of $\bD(T_{\mathrm{En}})$ by the component stabilizer $O^+(T_{\mathrm{En}})$, as in @thm:normalization.
 
-1. Up to $\Gamma^K_{\mathrm{En}}$ there is a unique $(-2)$-vector $\alpha\in T_{\mathrm{En}}$. The discriminant divisor $\Delta=\alpha^\perp\subset\bD(T_{\mathrm{En}})/\Gamma^K_{\mathrm{En}}$ parameterizes quotients of nodal K3 surfaces (@def:nodal-k3-surface) by an involution that fixes a node. These quotients are rational Coble surfaces (@def:coble-surface) with a $\frac{1}{4}(1,1)$ singularity.
+1. Up to $\Gamma^K_{\mathrm{En}}$ there is a unique $(-2)$-vector $\alpha\in T_{\mathrm{En}}$. The discriminant divisor $\Delta=\alpha^\perp\subset\bD(T_{\mathrm{En}})/O^+(T_{\mathrm{En}})$ parameterizes quotients of nodal K3 surfaces (@def:nodal-k3-surface) by an involution that fixes a node. These quotients are rational Coble surfaces (@def:coble-surface) with a $\frac{1}{4}(1,1)$ singularity.
 
 2. Namikawa (1985, Thm. 2.15 and Prop. 6.2), as recalled by [Gritsenko--Hulek, §3, p. 8](https://arxiv.org/pdf/1502.02723#page=8), distinguishes two full-group orbits of $(-4)$-vectors in $T_{\mathrm{En}}$ by divisibility. The even orbit has divisibility two and complement $\langle4\rangle\oplus U\oplus E_8(2)$; away from the $(-2)$ arrangement its divisor parameterizes nodal Enriques surfaces (@def:nodal-enriques-surface). The odd orbit has divisibility one and complement $\langle4\rangle\oplus U(2)\oplus E_8(2)$; its general point is unnodal. It must not be identified with the quadric-cone model.
 
