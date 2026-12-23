@@ -129,14 +129,17 @@ b_{\mathcal M}.
 \end{tikzcd}
 
 The representing equivalence includes arrows and all @{term:def:cells/higher-cells} between families, not only the existence of $F$.
+
+If the $\mathcal M$-families also carry a base-change-stable class of strong morphisms, write $\mathcal M^{\mathrm{str}}(b)$ for the sub-higher category of $\mathcal M(b)$ with the same objects, the strong morphisms as $1$-cells, and all higher morphisms between those $1$-cells. A strong classifier is defined by replacing $\mathcal M(b)$ by $\mathcal M^{\mathrm{str}}(b)$ in the displayed representing correspondence. The inclusion $\mathcal M^{\mathrm{str}}(b)\subseteq\mathcal M(b)$ need not be full.
 :::
 
 ::: {.definition #def:cat-infty title="The category of higher categories" defines="$\mathbf{Cat}_{\infty,\infty}$; $\widetilde{\mathbf{Cat}}_{\infty,\infty}$; $p_{\mathcal V}$"}
 
 The higher category @{term:def:cat-infty} is specified by the following data.
 
-Let $\mathcal M_{\mathrm{cocart}}$ be the base-change-stable class of $1$-cells $G$ in $\mcu$ for which $\operatorname{Dec}_{\mcu}(G)$ is a $\mcu$-small cocartesian fibration in $\mck$.
-Assume that it has a classifier
+Let $\mathcal M_{\mathrm{cocart}}$ be the base-change-stable class of $1$-cells $G$ in $\mcu$ for which $\operatorname{Dec}_{\mcu}(G)$ is a $\mcu$-small cocartesian fibration in $\mck$. Form the strong mapping category $\mathcal M_{\mathrm{cocart}}^{\mathrm{str}}(b)$ of @def:family-classifier from the strong morphisms of the specified external model. In an $(\infty,1)$-categorical model, a strong morphism between cocartesian fibrations over the same object is precisely a map that sends cocartesian $1$-morphisms to cocartesian $1$-morphisms. In Nuiten's finite-dimensional model, strong morphisms additionally satisfy the recursive homwise condition of Definition 5.10(d), and Definition 5.23 retains all higher morphisms between them. The required strong-morphism structure for an unrestricted $(\infty,\infty)$-categorical model is part of the model still to be supplied; it is not defined here by taking every morphism in the full slice.
+
+Whenever $\mathcal M_{\mathrm{cocart}}^{\mathrm{str}}$ has a strong classifier, write it as
 $$
 p_{\mathcal M_{\mathrm{cocart}}}\colon
 e_{\mathcal M_{\mathrm{cocart}}}
@@ -206,6 +209,59 @@ $$
 
 :::
 
+::: {.theorem #thm:finite-d-strong-straightening title="Finite-dimensional strong straightening"}
+
+Let $d\geq0$, let $B$ be a small $(\infty,d+1)$-category in Nuiten's iterated complete Segal space model, and let $\mathbf{Cocart}_d(B)$ be the $(\infty,d+1)$-category of $d$-cocartesian fibrations over $B$ and strong morphisms, with all higher morphisms between them. Unstraightening gives a correspondence of $(\infty,d+1)$-categories
+$$
+\operatorname{Un}\colon
+\operatorname{Fun}_{d+1}(B,\mathbf{Cat}_d)
+\xrightarrow{\;\simeq\;}
+\mathbf{Cocart}_d(B).
+$$
+Nuiten's Theorem 6.20 makes these correspondences into a natural transformation of $(d+2)$-functors
+$$
+\mathbf{Cocart}_d(-)
+\simeq
+\operatorname{Fun}_{d+1}(-,\mathbf{Cat}_d)
+\colon
+\mathbf{Cat}_{d+1}^{\mathrm{op}}
+\too
+\mathbf{CAT}_{d+1}.
+$$
+For a [regular]{.other-sense} uncountable cardinal $\kappa$, the same statement holds with $\kappa$-small fibres and $\mathbf{Cat}_d(\kappa)$.
+:::
+
+::: {.proof}
+Nuiten's Definition 5.10(b),(d) defines $d$-cocartesian fibrations by pre-cocartesian and recursive homwise $(d-1)$-cartesian conditions, and defines strong morphisms by preservation of cocartesian $1$-morphisms together with the recursive homwise condition. Definition 5.23 forms the $(d+2)$-category with precisely these objects and $1$-morphisms and all higher morphisms between them. Theorem 6.20 proves naturality of this correspondence; the size-restricted form is Notation 6.21 and Theorem 6.25. Examples 6.14–6.15 identify the value at a point with the fibre and describe transport by cocartesian extensions, including the constant-diagram product projection. Arbitrary maps over the same object are a separate lax construction, not additional morphisms in $\mathbf{Cocart}_d(B)$. See Joost Nuiten, [*On straightening for Segal spaces*, arXiv:2108.11431v2](https://arxiv.org/abs/2108.11431v2), pp. 1–2, 46, 56–57, and 59.
+:::
+
+In the case $d=1$, this is
+$$
+\operatorname{Fun}(B,\mathbf{Cat}_{(\infty,1)})
+\simeq
+\mathbf{Cocart}(B)
+\subseteq
+\mathbf{Cat}_{(\infty,1)/B},
+$$
+where $\operatorname{Fun}$ retains noninvertible natural transformations and the right-hand side includes only cocartesian-arrow-preserving maps and all @{term:def:cells/higher-cells} between them. For ordinary categories, the same correspondence holds with ordinary functors and all ordinary natural transformations.
+
+::: {.example #ex:full-slice-map-not-strong title="A full-slice map that is not strong"}
+
+Take $B=D=[1]$ in $\mathbf{Cat}_{(\infty,1)}$, with
+$$
+p=\operatorname{id}_B\colon B\to B,
+\qquad
+q=\operatorname{pr}_1\colon B\times D\to B.
+$$
+The diagonal section $s(i)=(i,i)$ is a morphism $p\to q$ in the full slice. The arrow $u:0\to1$ is $p$-cocartesian, but $s(u)=(u,u)$ is not $q$-cocartesian: a $q$-cocartesian lift of $u$ has second component an identity, and every other cocartesian lift differs from it by a vertical invertible arrow, whereas the second component of $(u,u)$ is the noninvertible arrow $u$. Thus $s$ belongs to the full slice but not to $\mathbf{Cocart}(B)$, and the latter inclusion is not full.
+:::
+
+The obstruction is stronger than non-fullness of one proposed straightening functor. No object $K$ can represent the natural full-slice functor already when $d=1$. Indeed, $\operatorname{Map}_{\mathbf{Cat}_{(\infty,1)}}(*,[1])$ has two points, while $\operatorname{Map}_{\mathbf{Cat}_{(\infty,1)}}([1],[1])$ has three singleton natural-isomorphism classes, represented by the two constant diagrams and $\operatorname{id}_{[1]}$. Since $[1]$ has a final object, the constant-diagram functor is fully faithful: $\operatorname{Map}_{\operatorname{Fun}([1],K)}(\Delta a,\Delta b)\simeq\operatorname{Map}_K(a,b)$. Naturality along $[1]\to*$ and full-slice representability would therefore make the two-point space equivalent to the three-point full-slice mapping space from $p$ to $q$. The diagonal section is the missing third map.
+
+::: {.remark #rmk:unrestricted-cocart-classifier-scope title="Scope of the strong classifier construction"}
+@thm:finite-d-strong-straightening supplies external finite-dimensional classifiers. It does not by itself supply the internal codes $b_{\mathcal M_{\mathrm{cocart}}}$ and $e_{\mathcal M_{\mathrm{cocart}}}$, prove their compatibility with $p_{\mcu}$ and $\operatorname{Dec}_{\mcu}$, or construct an unrestricted $(\infty,\infty)$-categorical strong-morphism model. Those constructions remain required before @def:cat-infty and @def:grothendieck-construction specialize to the intended unrestricted case. In particular, the finite-dimensional theorem is not used here to redefine $\mathbf{Cat}_{\infty,\infty}$ as a finite-dimensional $\mathbf{Cat}_d$.
+:::
+
 ::: {.definition #def:higher-category title="Higher categories" defines="higher category; higher-categories|higher categories"}
 
 A @{term:def:higher-category} is a point
@@ -241,7 +297,7 @@ More generally, a functor $R\colon C\to\mathbf{Cat}_{\infty,\infty}$ sends a poi
 
 ::: {.definition #def:grothendieck-construction title="Categorical families and categories of elements" defines="$F^{\sharp}$; $\int_B F^{\sharp}$; fiber over $s$"}
 
-Let $G\colon c\to b$ be a family in $\mcu$, and write @{term:def:grothendieck-construction} as follows:
+Suppose that the strong classifier of @def:cat-infty has been supplied. Let $G\colon c\to b$ be a family in $\mcu$, and write @{term:def:grothendieck-construction} as follows:
 $$
 C:=\operatorname{Dec}_{\mcu}(c),
 \qquad
@@ -249,7 +305,7 @@ B:=\operatorname{Dec}_{\mcu}(b),
 \qquad
 G^{\sharp}:=\operatorname{Dec}_{\mcu}(G)\colon C\to B.
 $$
-It is an $\mathcal M_{\mathrm{cocart}}$-family precisely when it corresponds to a classifying $1$-cell
+It is an $\mathcal M_{\mathrm{cocart}}$-family precisely when it corresponds to a classifying $1$-cell in the strong representing correspondence
 $$
 F\colon b\too b_{\mathcal M_{\mathrm{cocart}}}.
 $$
@@ -275,10 +331,11 @@ B
 \mathbf{Cat}_{\infty,\infty}.
 \end{tikzcd}
 
-Decoding the classifier square identifies $G^{\sharp}$ with $q_{F^{\sharp}}$ over $B$, and hence identifies
+Decoding the strong classifier square identifies $G^{\sharp}$ with $q_{F^{\sharp}}$ by a strong morphism over $B$, and hence identifies
 $$
 C\simeq_B\int_BF^{\sharp}.
 $$
+The representing correspondence also identifies strong morphisms between cocartesian families and the corresponding transformations between classifying functors, together with all higher morphisms between them. It does not include arbitrary full-slice morphisms such as the one in @ex:full-slice-map-not-strong; when arbitrary slice maps are required, they belong to a separately specified lax construction.
 For a point $s\colon *\to B$, the fiber (@def:fiber-cofiber) over $s$ is $\int_*(F^{\sharp}\circ s)$.
 A point of the family over $s$ is a point
 $$
