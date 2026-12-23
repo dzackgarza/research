@@ -250,16 +250,55 @@ P&=\operatorname{Stab}_{G(\CC)}(F_\bullet^\circ),\\
 \subseteq\operatorname{Flag}_{\vec a}(L_{\CC}).
 \end{aligned}
 \]
-For fixed $(L,w,\vec a)$, the period-domain presentation is also denoted
-$\operatorname{Hodge}(L,w,\vec a)$, with arithmetic quotient
-\[
-B\operatorname{Hodge}(L,w,\vec a)
-:=
-[O(L)\backslash\operatorname{Hodge}(L,w,\vec a)],
-\qquad
-O(L):=\{g\in\operatorname{Aut}_{\ZZ}(L):g^*\beta=\beta\}.
-\]
+The value $\operatorname{Hodge}(L,w,\vec a)$ is the Griffiths period domain $\Omega_L$. Write $O(L):=\{g\in\operatorname{Aut}_{\ZZ}(L):g^*\beta=\beta\}$.
 For the middle cohomology of an oriented $2n$-manifold, $\beta$ is $(-1)^n$-symmetric. A unimodular alternating lattice of rank $m$ has $O(L)\simeq\operatorname{Sp}_{m}(\ZZ)$ after choosing a symplectic basis.
+
+## Families of Hodge structures
+
+The construction for one lattice extends to a local system of lattices. For $T\in\operatorname{An}_{\CC}$, let $\operatorname{Loc}_L(T)$ be the groupoid of local systems of lattices on $T$ with fibres isometric to $L$. The family problem is
+\[
+\begin{aligned}
+\underline{\operatorname{Hodge}}(L,w,\vec a):
+\operatorname{An}_{\CC}^{\mathrm{op}}
+&\longrightarrow\operatorname{Grpd}_\infty,\\
+T&\longmapsto
+\left\{
+\left.
+\left(
+\mathbb L\in\operatorname{Loc}_L(T),
+\quad
+F_\bullet\subseteq\mathbb L\otimes_{\ZZ}\OO_T
+\right)
+\ \right|\
+(F_\bullet)_t\in\operatorname{Hodge}(\mathbb L_t,w,\vec a)
+\quad(t\in T)
+\right\}^{\simeq},
+\end{aligned}
+\]
+with $F_\bullet$ a flag of holomorphic subbundles. Its classifying object is
+\[
+B\operatorname{Hodge}(L,w,\vec a):=B\underline{\operatorname{Hodge}}(L,w,\vec a),
+\]
+and it carries the tautological local system $\mathbb L^{\mathrm{univ}}$.
+
+A marking is a trivialization $m:\mathbb L\xrightarrow{\sim}\underline L_T$. The marked problem is represented by $\Omega_L$, and forgetting the marking is a torsor under $O(L)\simeq\operatorname{Aut}(\mathbb L^{\mathrm{univ}}_x)$:
+\[
+\Omega_L\longrightarrow B\operatorname{Hodge}(L,w,\vec a),
+\qquad
+B\operatorname{Hodge}(L,w,\vec a)\simeq[O(L)\backslash\Omega_L].
+\]
+For a connected family problem with a comparison $f:BF_{\mathcal C}\to B\operatorname{Hodge}(L,w,\vec a)$ and a point $x$, the local system $f^*\mathbb L^{\mathrm{univ}}$ has monodromy
+\[
+K_x\hookrightarrow\pi_1(BF_{\mathcal C};x)
+\xrightarrow{\ \rho_x\ }
+\operatorname{Aut}(\mathbb L^{\mathrm{univ}}_{f(x)}),
+\qquad
+K_x:=\ker\rho_x.
+\]
+The cover $E_{K_x}F_{\mathcal C}\to BF_{\mathcal C}$ with fundamental group $K_x$ has deck group $\operatorname{im}\rho_x$, and
+\[
+BF_{\mathcal C}\simeq[\operatorname{im}\rho_x\backslash E_{K_x}F_{\mathcal C}].
+\]
 
 ::: {.question #q:general-period-comparison}
 For the family problem, construct the period comparison
