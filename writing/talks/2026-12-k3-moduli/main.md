@@ -243,7 +243,7 @@ For the flag presentation, the positivity condition is written
 For a reference flag $F_\bullet^\circ$ of type $\vec a$, put
 \[
 \begin{aligned}
-G(\CC)&=O(L_{\CC})^\circ,&
+G(\CC)&=O(L_{\CC}),&
 P&=\operatorname{Stab}_{G(\CC)}(F_\bullet^\circ),\\
 \Omega_L:=G(\RR)\cdot F_\bullet^\circ
 &\subseteq G(\CC)/P
