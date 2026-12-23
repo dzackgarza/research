@@ -547,7 +547,7 @@ Here $\mathrm{Haus}$ denotes Hausdorff reduction; the horizontal Torelli arrows 
 \begin{tikzcd}[ampersand replacement=\&, row sep=large, column sep=huge]
 O(L_{K3})\backslash D_{L_{K3}}\\
 O^+(L_{K3})\backslash D_{L_{K3}}
- \arrow[u]
+ \arrow[u,"\wr"]
  \arrow[r,dashed,"\text{period comparison}"]
 \&BF_{K3}^{\mathrm{an}}
 \end{tikzcd}
