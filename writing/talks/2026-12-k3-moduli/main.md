@@ -107,7 +107,8 @@ T&\longmapsto
 \ \right|\
 \begin{array}{l}
 X\to T\text{ flat and finitely presented},\\
-X_{\bar t}\in\mathcal C\text{ for every geometric }\bar t
+X\times_T k\in\mathcal C
+\quad\forall\,\operatorname{Spec}k\to T,\quad k=\bar k
 \end{array}
 \right\}^{\simeq}.
 \end{aligned}
@@ -689,10 +690,10 @@ T&\longmapsto
 \right)
 \ \right|\
 \begin{array}{l}
-\lambda_{\bar t}\text{ ample},\\
-\lambda_{\bar t}\text{ primitive},\\
-c_1(\lambda_{\bar t})^2=2d
-\quad\text{for every geometric }\bar t
+\lambda|_{X\times_T k}\text{ ample},\\
+\lambda|_{X\times_T k}\text{ primitive},\\
+c_1(\lambda|_{X\times_T k})^2=2d
+\quad\forall\,\operatorname{Spec}k\to T,\quad k=\bar k
 \end{array}
 \right\}^{\simeq}.
 \end{aligned}
