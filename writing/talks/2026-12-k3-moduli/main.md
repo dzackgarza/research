@@ -87,12 +87,9 @@ BF_G=\operatorname{Bun}_G.
 \]
 Thus $\operatorname{Map}_{\mathrm{St}_\infty}(T,\operatorname{Bun}_G)\simeq F_G(T)$.
 
-For a $G$-space $X$, the quotient is defined by the span
+For a $G$-space $X$, the quotient is defined by the span [@stacks-04WM]
 
 \input{figures/quotient-span.tikz}
-
-The two legs lie respectively in $\operatorname{Tors}_G(T)$ and
-$\operatorname{Map}_{G\text{-}\mathrm{St}}(P,X)$ [@stacks-04WM].
 
 ## Families and Picard data
 
