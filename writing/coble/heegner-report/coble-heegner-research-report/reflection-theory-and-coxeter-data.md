@@ -256,9 +256,9 @@ For the four embeddings and root lists used in @thm:coble-pair-semifan, the dist
 :::
 
 ::: {.proof}
-Use $p=\alpha+(\alpha,\delta)\delta/2$ for each listed wall root $\alpha$ other than $\delta$. The integral vectors are those in \texttt{computations/reports/coble\_enriques-white-root-facets.py}; the complete square, integrality and proportional-hyperplane tests are also the inputs to @thm:coble-pair-semifan. There are $9,11,10,13$ distinct primitive normals, all integral in $K_v$, with squares $-2$ or $-4$.
+Use $p=\alpha+(\alpha,\delta)\delta/2$ for each listed wall root $\alpha$ other than $\delta$. The integral vectors are those in `computations/reports/coble_enriques-white-root-facets.py`; the complete square, integrality and proportional-hyperplane tests are also the inputs to @thm:coble-pair-semifan. There are $9,11,10,13$ distinct primitive normals, all integral in $K_v$, with squares $-2$ or $-4$.
 
-Number the input roots by the one-based \texttt{ROOTS} lists in that file. Let $i$ denote the $i$th simple-root class in $V$, and put $I=2+5+7$ in the binary space. In every row the $h$ coordinate of $p$ is even.
+Number the input roots by the one-based `ROOTS` lists in that file. Let $i$ denote the $i$th simple-root class in $V$, and put $I=2+5+7$ in the binary space. In every row the $h$ coordinate of $p$ is even.
 
 | Cusp | Long-normal indices | Classes of $p/2$ |
 |---|---|---|

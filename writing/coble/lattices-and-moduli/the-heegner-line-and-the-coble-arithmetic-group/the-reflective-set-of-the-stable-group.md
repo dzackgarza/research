@@ -137,7 +137,7 @@ Write $T_\Co=B(2)$ with $B=\langle1\rangle\perp E$ and $E=U\perp E_8(-1)$. For $
 
 1. The residues of the $(-2)$-vectors of $T_\Co$ are exactly $(1,\bar x)$ with $q(\bar x)=1$. There are $496$ such residues, and every one has an integral root representative.
 2. The image $h(W(T_\Co))$ is the span of the actual root shadows and has dimension $55$. The weaker test $v^2_{T_\Co}\equiv-2\pmod4$ admits $1024$ candidate residues; their shadow matrices span a larger space of dimension $56$.
-3. The shadow of $\delta_{E_8}$ lies in the actual root span, as witnessed by the $14$-reflection product of @lem:block-sign-reduces-to-gamma-four. Consequently no linear functional of $h$ vanishing on $W(T_\Co)$ is nonzero at $\delta_{E_8}$. Its integral membership, together with that of $\iota=-\id_T$, $\epsilon'$ and the positive-plane $\epsilon$, is established by @thm:coble-block-sign-in-w.
+3. The shadow of $\delta_{E_8}$ lies in the actual root span, as witnessed by the $14$-reflection product of @lem:block-sign-reduces-to-gamma-four. Consequently no linear functional of $h$ vanishing on $W(T_\Co)$ is nonzero at $\delta_{E_8}$. Its integral membership, together with that of $\iota=-\id_T$, $\epsilon'$ and the positive-plane $\epsilon$, is established by @thm:coble-block-sign-in-w. Every word in short-root reflections representing $\delta_{E_8}$ uses a root with nonzero $U(2)$-component (@rmk:longest-element-route-closed).
 4. The distinct hyperbolic-block sign
    $$\sigma_U=\id_{\langle2\rangle}\oplus(-\id_{U(2)})\oplus\id_{E_8(2)}$$
    is outside $W(T_\Co)$, and its shadow is outside the actual $55$-dimensional span, although it belongs to the $56$-dimensional candidate span. It differs from the positive-plane $\epsilon$ of @lem:sign-reduces-to-positive-plane.
@@ -290,7 +290,7 @@ Now take $x=x_\delta\in\Spin_B$. If $2\in T$, choose $k\in K$ whose $2$-componen
 
 ::: {.corollary #cor:coble-rel-section title="The block-diagonal section of $\rho_{T_\Co}$ exists, so $(REL)$ holds"}
 
-Let $H_0=\langle\tau\rangle\times W(E_8)\subseteq\Orth(T_\Co)$, with $\tau$ the transposition of the two isotropic generators of $U(2)$ and $W(E_8)$ acting on $E_8(2)$. Then $\rho_{T_\Co}(H_0)=P$ and $H_0\cap\ker\rho_{T_\Co}=\langle\delta_{E_8}\rangle\subseteq W(T_\Co)$. Consequently $H_0\subseteq\Gamma^{\mathrm{cong}}_{\Co,2}$, and a normalized set-theoretic section $\sigma\colon P\to H_0$, with $\sigma(1)=1$, of $\rho_{T_\Co}|_{H_0}$ satisfies $\sigma(p)w\sigma(p)^{-1}\in W(T_\Co)$ and $\sigma(p)\sigma(q)\sigma(pq)^{-1}\in H_0\cap\ker\rho_{T_\Co}\subseteq W(T_\Co)$; that is, $(REL)$ in @qst:gamma-co-generators(3), holds.
+Let $H_0=\langle\tau\rangle\times W(E_8)\subseteq\Orth(T_\Co)$, with $\tau$ the transposition of the two isotropic generators of $U(2)$ and $W(E_8)$ acting on $E_8(2)$. Then $\rho_{T_\Co}(H_0)=P$ and $H_0\cap\ker\rho_{T_\Co}=\langle\delta_{E_8}\rangle\subseteq W(T_\Co)$. Consequently $H_0\subseteq\Gamma^{\mathrm{cong}}_{\Co,2}$, and a normalized set-theoretic section $\sigma\colon P\to H_0$, with $\sigma(1)=1$, of $\rho_{T_\Co}|_{H_0}$ satisfies $\sigma(p)w\sigma(p)^{-1}\in W(T_\Co)$ and $\sigma(p)\sigma(q)\sigma(pq)^{-1}\in H_0\cap\ker\rho_{T_\Co}\subseteq W(T_\Co)$; that is, $\sigma$ is a homomorphism modulo $W(T_\Co)$ whose image normalizes $W(T_\Co)$. This is the statement $(REL)$ about the section in @qst:gamma-co-generators.
 :::
 
 ::: {.proof}
