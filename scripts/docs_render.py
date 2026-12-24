@@ -264,31 +264,33 @@ def book_scripts(*names: str) -> None:
         )
 
 
-def without_order(value):
+def numbers(value):
     """`value` with its lists sorted, because the filters write them in no fixed order.
 
-    A list of integers is a section number, whose order counts.
+    A list of integers is a section number, whose order counts. The caption of a figure is
+    left out: a caption that refers to a later chapter has no number for it in pass 1, and
+    no page reads the caption of another chapter's figure.
     """
     if isinstance(value, dict):
-        return {key: without_order(item) for key, item in value.items()}
+        return {key: numbers(item) for key, item in value.items() if key != "caption"}
     if isinstance(value, list) and not all(isinstance(item, int) for item in value):
-        return sorted((without_order(item) for item in value), key=json.dumps)
+        return sorted((numbers(item) for item in value), key=json.dumps)
     return value
 
 
 def settled(before: dict, after: dict) -> None:
     """Stop unless pass 2 wrote for its chapters the state that pass 1 gave it."""
-    changed = sorted(
-        key
+    changed = [
+        f"{key}\n  pass 1: {json.dumps(first)}\n  pass 2: {json.dumps(second)}"
         for kind in ("registry", "index", "entries")
-        for key in {**before[kind], **after[kind]}
-        if key in after[kind]
-        and without_order(before[kind].get(key)) != without_order(after[kind][key])
-    )
+        for key in sorted(after[kind])
+        if (first := numbers(before[kind].get(key)))
+        != (second := numbers(after[kind][key]))
+    ]
     if changed:
         sys.exit(
-            "docs-render: pass 2 gives other numbers than pass 1 for "
-            + ", ".join(changed[:20])
+            "docs-render: pass 2 gives other numbers than pass 1 for\n"
+            + "\n".join(changed)
         )
 
 

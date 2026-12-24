@@ -13,3 +13,7 @@ jobs:
       profile: 'sage'
       infra_ref: 'main'
       enforcement: correctness
+      # The checks that need no Sage run without its image. `develop-ci` is the Sage image
+      # without the Lean layers, which these checks and tests do not use.
+      parts: '["checks-static", "checks-sage", "tests"]'
+      sage_image: ghcr.io/dzackgarza/sage:develop-ci
