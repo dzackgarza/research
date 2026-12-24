@@ -1,14 +1,14 @@
-"""Red test first: the labelled-base identification from D2a's own cover is on no page.
+"""The labelled and unlabelled sextic bases: the cover index 10! and what it gives.
 
-LEMMA.  For the family of @def:coble-family-unpolarized, with B the labelled base and
-Bbar the unlabelled one, the inclusion Gamma_Co(B) <= Gamma_Co(Bbar) has index 10!,
-because B -> Bbar is a principal S_10-bundle and the monodromy of a deck transformation
-is the permutation of the ten classes.  With Gamma_Co(B) <= Otilde^+(T_Co) (flat classes)
-and [Gamma_{10A_1} : Otilde^+] = 10!, this forces Gamma_Co(B) = Otilde^+(T_Co): the
-labelled-base identification is then a consequence of D2a's cover and the sextic-base
-theorem, with no period-map input.
+For the family of def:coble-family-unpolarized, with B the labelled base and Bbar the
+unlabelled one, B -> Bbar is a principal S_10-bundle and the monodromy of a deck
+transformation is the permutation of the ten classes, so [Gamma_Co(Bbar) : Gamma_Co(B)]
+= 10!  (lem:gamma-co-labelled-index).
 
-This test is RED until the lemma is on the page and the two uses are wired to it.
+The index does not give Gamma_Co(B) = Otilde^+(T_Co).  The page proves equality of the
+projective images and an integral index of one or two, decided by whether -id lies in
+Gamma_Co(B) (thm:gamma-co-is-stable), and equality on the equation-marked family, where
+the sign is a loop (prop:sign-is-a-loop-of-the-labelled-base).
 """
 
 from __future__ import annotations
@@ -47,28 +47,33 @@ def test_the_cover_index_is_a_lemma():
     assert "10!" in body
     proof = _proof_after(text, "lem:gamma-co-labelled-index")
     assert "@lem:d2-labelling-cover" in proof
-    assert "@lem:d2-local-system(5)" in proof
+    assert "@lem:d2-local-system(4)" in proof
     assert "YZZ25, Lemma 6.7" in proof
 
 
-def test_the_labeled_identification_is_the_inclusion_and_the_open_equality():
-    """The equality was claimed twice and withdrawn twice.  The theorem now states the
-    inclusion, the exact statement a proof must supply, and the three failed routes."""
+def test_the_labeled_identification_is_projective_with_index_at_most_two():
+    """The integral equality was claimed twice and withdrawn twice.  The theorem states the
+    inclusion, the projective equality and the exact integral ambiguity."""
     text = page_text(LATTICES)
     body = _block(text, "thm:gamma-co-is-stable")
-    assert "is a subgroup of $\\widetilde\\Orth^+(T_\\Co)$" in body
-    assert "explicit" in body and "surjective" in body.replace("onto", "surjective")
+    assert "$\\Gamma_\\Co(B)\\leq K^+$ and $\\Gamma_\\Co(\\bar B)\\leq\\Gamma_{10A_1}$" in body
+    assert "projective images are exactly $K^+/Z$ and $\\Gamma_{10A_1}/Z$" in body
+    assert "the index of $\\Gamma_\\Co(B)$ in $K^+$ is either one or two" in body
+    assert "if and only if $-\\id\\in\\Gamma_\\Co(B)$" in body
     proof = _proof_after(text, "thm:gamma-co-is-stable")
-    assert "@rmk:d2-routes-for-the-equality" in proof
+    assert "means $LZ=G$, so $[G:L]=[Z:L\\cap Z]$, either one or two" in proof
 
 
 def test_the_withdrawn_enriques_route_cannot_return():
-    """Guard: the Enriques-stabilizer lemma was withdrawn; it must not reappear."""
+    """Guard: the Enriques-stabilizer lemma was withdrawn; it must not reappear.  The
+    central sign is settled by the scalar loop of the equation-marked family instead."""
     text = page_text(LATTICES)
     assert "lem:d2-monodromy-is-enriques-stabilizer" not in text
     routes = _block(text, "rmk:d2-routes-for-the-equality")
-    assert "withdrawn" in routes
-    assert "pi_1(H,s)" in routes or "\\pi_1(H,s)" in routes
+    assert "@prop:sign-is-a-loop-of-the-labelled-base" in routes
+    assert "its projection to the effective base is constant" in routes
+    sign = _block(text, "prop:sign-is-a-loop-of-the-labelled-base")
+    assert "is $\\widetilde\\Orth^+(Q)$, including $-\\id$" in sign
 
 
 def test_the_refuted_orbifold_identification_cannot_come_back():
@@ -89,9 +94,9 @@ def test_the_refuted_orbifold_identification_cannot_come_back():
 def test_the_sextic_theorem_uses_the_cover_index_not_the_labelled_theorem():
     text = page_text(LATTICES)
     body = _block(text, "thm:gamma-co-sextic-group")
-    assert "@lem:gamma-co-labelled-index" in body
-    clause = body[body.index("on the family of @def:coble-family-unpolarized"):]
-    assert "@thm:gamma-co-is-stable" not in clause
+    relative = "$[\\Gamma_\\Co(\\bar B):\\Gamma_\\Co(B)]=10!$ by "
+    assert relative + "@lem:gamma-co-labelled-index" in body
+    assert "Both projective images are the entire corresponding projective groups, by @thm:gamma-co-is-stable" in body
 
 
 def _run_all() -> int:

@@ -1,21 +1,17 @@
-"""Red test first: the Torelli input is cited by an eponym, not by a numbered statement.
+"""The Torelli input is cited by a numbered statement, not by an eponym.
 
 The repository's citation standard: every published input is cited by author and
 numbered statement (chapter, section, theorem, lemma, definition or exercise), and no
 printed page or page offset is written on a page.
 
-PROPOSITION (to be proved).  Item 3 of @prop:coble-period-domain asserts that the
-moduli space M_Co of Coble surfaces is an open subset of D(T_Co)/O(T_Co).  The
-published statement that carries this is [@DK13, Prop. 3.2], whose hypotheses are the
-ones the book already checks in @lem:d2-unpolarised-family(1): the fibre X_b is an
-algebraic K3 surface, and its M-lattice is the M of (3.6) with N = <2> + E(2).  The
-bare reference [@PS71] names a paper and no statement, so under the standard it is not
-a citation of an input at all: DK13 Prop. 3.2 is the numbered statement, and the
+The moduli space M_Co of classical Coble surfaces is an open subset of
+D^+(T_Co)/O^+(T_Co).  The published statement is [@DK13, Proposition 3.2], applied to
+N = <2> + E(2).  The bare reference [@PS71] names a paper and no statement; the
 Torelli-type theorem of Pyatetskii--Shapiro and Shafarevich enters through DK13's own
-proof of it, not as an independent input of this book.
+proof, not as an independent input of this book.
 
-This test is RED until the lemma is on the page, item 3 cites it, and no bare [@PS71]
-remains on either D2a page.
+The statement was item 3 of prop:coble-period-domain; it is now the lemma
+lem:d2a-coble-moduli-quotient, and the proposition keeps the two lattice computations.
 """
 
 from __future__ import annotations
@@ -48,27 +44,30 @@ def test_the_lemma_is_a_proved_statement_with_a_numbered_source():
     text = page_text(MC)
     assert "#" + LEMMA in text, sorted(re.findall(r"#(lem:[a-z0-9-]*quotient)", text))
     body = _block(text, LEMMA)
-    assert "@DK13, Prop. 3.2" in body
-    assert "@DK13, (3.6)" in body or "@DK13, §3" in body
-    assert "E_{10}(2)" in body or "E(2)" in body
+    assert "@DK13, Proposition 3.2" in body
+    assert "M_\\Co=D_{\\mathrm{cl}}^{\\mathrm{un}}/\\Orth^+(T_\\Co)" in body
+    assert "\\cong\\Omega_{T_\\Co}/\\Orth(T_\\Co)" in body
 
 
 def test_the_lemma_checks_the_hypotheses_of_the_citation():
     text = page_text(MC)
     assert "#" + LEMMA in text, "the lemma is not on the page"
-    start = text.index("#" + LEMMA)
-    proof = text[start:]
+    proof = text[text.index("#" + LEMMA):]
     proof = proof[proof.index("::: {.proof}"):]
-    proof = proof[:proof.index("\n:::", proof.index("::: {.proof}") + 10)]
-    assert "@lem:d2-unpolarised-family(1)" in proof
-    assert "K3" in proof
+    proof = proof[:proof.index("\n:::")]
+    assert "Apply [@DK13, Proposition 3.2] to $N=\\generators{2}\\oplus E(2)=T_\\Co$" in proof
+    assert "the orthogonal complement $N=M^\\perp$ of the invariant lattice $M$ in K3 cohomology" in proof
+    assert "@lem:period-quotient-full-domain" in proof
+    assert "@thm:coble-classical-substack-is-open-dense-and-proper(2)" in proof
 
 
-def test_item_three_cites_the_lemma():
+def test_the_proposition_supplies_the_lattices_of_the_lemma():
     text = page_text(MC)
     body = _block(text, "prop:coble-period-domain")
-    item = body[body.index("3. The quotient"):]
-    assert "@" + LEMMA in item, item[:400]
+    assert "$X$ is a K3 surface" in body
+    assert "\\generators{2}\\oplus \\generators{-2}^{10}" in body
+    assert "\\generators{2} \\oplus E_{10}(2)" in body
+    assert "@DK13, §3" in body and "@Nik80, Thm. 3.6.2" in body
 
 
 def _run_all() -> int:

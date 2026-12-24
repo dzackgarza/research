@@ -61,17 +61,18 @@ def sentences(text: str):
 
 
 def test_item1_the_morphism_chain_page_cites_the_theorem_at_the_count():
-    """The reviewer's witness: the 527-cusp count is not applied bare."""
+    """The reviewer's witness: the 527-cusp count is not applied bare.
+
+    The page used the count in a sentence on the cusps of the stable quotient; it now uses
+    it for the stable line classes and their image in the unpolarized quotient.
+    """
     text = MORPHISM_CHAIN.read_text(encoding="utf-8")
-    hits = [
-        line
-        for line in text.splitlines()
-        if "527" in line and "cusps of the stable quotient" in line
-    ]
-    assert hits, "the 527-cusp sentence of the morphism chain is gone; re-anchor this test"
-    for line in hits:
-        assert THEOREM in line, "the stable-quotient 527 count is applied without the theorem"
-        assert "orbit" in line, "the fibre hypothesis -- one orbit per class -- is not stated"
+    hits = [sentence for _, sentence in sentences(text)
+            if "527" in sentence and "stable line classes" in sentence]
+    assert hits, "the 527-class sentence of the morphism chain is gone; re-anchor this test"
+    for sentence in hits:
+        assert THEOREM in sentence, "the stable 527 count is applied without the theorem"
+        assert "one orbit over each" in sentence, "the fibre hypothesis is not stated"
 
 
 def test_item1_the_comparison_page_cites_the_theorem_at_its_count():

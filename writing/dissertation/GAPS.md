@@ -107,6 +107,27 @@ The removed test_the_distance_two_exclusion_is_recorded is replaced by the
 bounded-search test: the historical finite search did not establish the
 claimed exclusion, and the current orbit bijection does not rely on it.
 
+### Scope of the page-text reconciliation
+
+The regression cases below quoted manuscript passages that later corrections replaced.
+Each one keeps its recorded computation and now requires the statement and the proof that the
+manuscript carries at present. The case names omit test_ and are the names before the
+change, at published revision
+[6de61774d0](https://github.com/dzackgarza/research/tree/6de61774d0); a case that is not
+listed in one of these modules was not changed.
+
+| Module | Case before the change | Reconciled obligation and owner |
+|---|---|---|
+| 780_arrangement_classes | the_classes_are_classified, the_ample_hypothesis_is_not_misused, the_generated_subgroup_stays_in_the_stable_group | Square $-8+2\sum n_i^2$, only the norms $-8,-6,-4,-2$; signature argument with no ampleness hypothesis; short-root reflections in the stable positive group, strictly larger arrangement; @lem:d2-arrangement-classes, @lem:d2-vanishing-reflections. |
+| 780_dolgachev_kernel | the_lemma_cites_two_numbered_statements, the_lemma_says_why_the_reverse_is_out_of_reach, the_forward_inclusion_cites_it | Containment in the discriminant kernel by direct gluing in place of the citation, equality only modulo the sign; @lem:d2-monodromy-in-discriminant-kernel, @thm:gamma-co-is-stable. |
+| 780_enriques_stabilizer | the_lemma_states_both_inclusions, the_reverse_inclusion_uses_the_complement_of_the_other_divisors, the_coble_locus_is_cited_by_number | The withdrawn identification of the monodromy with the Enriques stabilizer stays absent; $R_{\Gamma_\En}=\widetilde\Orth^+$ against the universal monodromy $\Orth^+(T_\Co)$; @prop:gamma-co-images, @thm:gamma-co-is-the-stack-monodromy, @lem:d2a-coble-moduli-quotient, @thm:gamma-co-sextic-group. |
+| 780_labelled_index | the_cover_index_is_a_lemma, the_labeled_identification_is_the_inclusion_and_the_open_equality, the_withdrawn_enriques_route_cannot_return, the_sextic_theorem_uses_the_cover_index_not_the_labelled_theorem | Cover index by @lem:d2-local-system(4), integral index one or two over the projective equality, sign loop @prop:sign-is-a-loop-of-the-labelled-base, relative index $10!$. |
+| 780_sextic_group | the_corollary_points_at_the_proved_identification | @cor:gamma-co-inclusions rests on @thm:gamma-co-is-stable and the stack monodromy; strict chain in @thm:gamma-co-sextic-group. |
+| 780_torelli_citation | the_lemma_is_a_proved_statement_with_a_numbered_source, the_lemma_checks_the_hypotheses_of_the_citation, item_three_cites_the_lemma | Torelli citation [@DK13, Proposition 3.2] carried by @lem:d2a-coble-moduli-quotient, which took over the third item of @prop:coble-period-domain. |
+| 780_vanishing_reflections | the_arrangement_is_computed_not_asserted, the_withdrawn_equality_cannot_return, the_meridian_step_is_not_overstated, the_arrangement_is_strictly_larger_with_an_explicit_root | The additional mirror has square $-4$ and replaces the isotropic vector; @lem:d2-vanishing-reflections. |
+| 788_arithmetic_group_naming | no_page_identifies_the_monodromy_group_with_the_arithmetic_one, the_page_keeps_the_containment_and_the_question, no_prose_says_the_monodromy_group_is_the_restricted_stabilizer, no_page_infers_membership_in_the_monodromy_group, the_cusp_five_orbits_are_the_arithmetic_groups, no_page_infers_r_gent_from_the_full_stabilizer, no_page_reads_discriminant_triviality_as_monodromy_membership, root_reflections_are_split_by_the_square_at_552, no_page_asserts_non_membership_that_is_the_open_question, the_register_row_names_the_arithmetic_group_for_the_cusp_five_orbits, the_volume_sends_each_group_to_its_own_question | The question is answered: $\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T_\Co)$, of index two in $R_{\gent}$; @thm:coble-monodromy-versus-enriques, @thm:gamma-co-is-the-stack-monodromy. The register keeps only the stable-pair half, @qst:cusp-five-stable-pairs. Membership in $R_{\gent}$ by preservation of both summands and in $\Gamma_{\Co,2}$ by a fixed oriented positive plane; the transporter printed on the page is multiplied out; @prop:coble-root-orbits-cusp-five, @prop:sterk-group-identification(2). |
+| 797_comparison | the_functor_is_fully_faithful_with_the_stated_image, openness_is_not_claimed_without_a_citation | The same statement in the notation $S=X/\iota$; openness and density by @thm:coble-classical-substack-is-open-dense-and-proper. |
+| a667_lifting_citations | item1_the_morphism_chain_page_cites_the_theorem_at_the_count | The count is used for the $527$ stable line classes and cites @thm:coble-integral-lifting-fibre there. |
 
 ## Possibly missing content
 

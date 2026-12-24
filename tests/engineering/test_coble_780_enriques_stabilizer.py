@@ -1,13 +1,12 @@
-"""Red test first: Gamma_Co is the image of the Enriques divisor stabilizer.
+"""The Enriques stabilizer is an arithmetic group, not the monodromy by itself.
 
-Route.  The Coble locus is the (-2)-Heegner divisor delta-perp of the Enriques period
-domain [@DK13, Prop. 3.2 and the sentence after it], and T_Co = delta-perp cap T_En
-(@def:gamma-co-groups).  The monodromy of a local system restricted to a Heegner divisor
-is the image of the setwise stabilizer of the divisor: a loop of the divisor's image lifts
-to a path inside the divisor, hence to an element preserving it, and conversely an element
-of the stabilizer is realized by a path inside the divisor that avoids the other Heegner
-divisors, whose union is a proper closed analytic subset.  With
-R_{Gamma_En} = Otilde^+(T_Co) (@prop:gamma-co-images(1)) this gives Gamma_Co = Otilde^+.
+The first version of this file asked for a lemma identifying Gamma_Co with the image of
+the stabilizer of the Heegner divisor delta-perp in the Enriques period domain.  That
+lemma was withdrawn: the restricted stabilizer R_{Gamma_En} equals Otilde^+(T_Co)
+(prop:gamma-co-images(1)), while the monodromy of the Coble stack is O^+(T_Co)
+(thm:gamma-co-is-the-stack-monodromy), which is strictly larger.  This file requires the
+two groups to be stated separately, and the realization argument that replaced the
+lemma: paths in the complement of countably many proper analytic hyperplanes.
 """
 
 from __future__ import annotations
@@ -19,6 +18,7 @@ from book_pages import page_text
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 LA = ROOT / "writing/coble/lattices-and-moduli/lattices"
 
+MC = ROOT / "writing/coble/lattices-and-moduli/moduli-construction"
 LEMMA = "lem:d2-monodromy-is-enriques-stabilizer"
 
 
@@ -29,27 +29,32 @@ def _block(text: str, label: str) -> str:
     return text[body:text.index("\n:::", body)]
 
 
-def test_the_lemma_states_both_inclusions():
-    body = _block(page_text(LA), LEMMA)
-    assert "Stab" in body
-    assert "@prop:gamma-co-images" in body
+def test_the_stabilizer_and_the_monodromy_are_separate_statements():
+    lattices = page_text(LA)
+    assert LEMMA not in lattices
+    images = _block(lattices, "prop:gamma-co-images")
+    assert "R_{\\Gamma_\\En} = \\widetilde\\Orth^+(T_\\Co)" in images
+    universal = _block(page_text(MC), "thm:gamma-co-is-the-stack-monodromy")
+    assert "\\Gamma_\\Co=\\Orth^+(T_\\Co)" in universal
+    assert "\\Gamma_{\\Co,2}=R_{\\gent}\\cap\\Orth^+(T_\\Co)" in universal
+    chain = _block(lattices, "thm:gamma-co-sextic-group")
+    assert "\\widetilde\\Orth^+(T_\\Co)\\subsetneq\\Gamma_{10A_1}\\subsetneq\\Orth^+(T_\\Co)" in chain
 
 
-def test_the_reverse_inclusion_uses_the_complement_of_the_other_divisors():
-    text = page_text(LA)
-    assert "#" + LEMMA in text, "the lemma is not on the page"
-    start = text.index("#" + LEMMA)
-    proof = text[start:]
+def test_the_realization_uses_the_complement_of_the_hyperplanes():
+    text = page_text(MC)
+    proof = text[text.index("#thm:gamma-co-is-the-stack-monodromy"):]
     proof = proof[proof.index("::: {.proof}"):]
-    proof = proof[:proof.index("\n:::", 10)]
-    assert "closed analytic" in proof or "proper closed" in proof
-    assert "simply connected" in proof or "connected" in proof
+    proof = proof[:proof.index("\n:::")]
+    assert "countable union of proper complex analytic hyperplanes" in proof
+    assert "dense and path connected" in proof
+    assert "Since $g$ was arbitrary, the image contains $\\Orth^+(T)$" in proof
 
 
 def test_the_coble_locus_is_cited_by_number():
-    body = _block(page_text(LA), LEMMA)
-    assert "@DK13, Prop. 3.2" in body
-    assert "@def:gamma-co-groups" in body
+    body = _block(page_text(MC), "lem:d2a-coble-moduli-quotient")
+    assert "@DK13, Proposition 3.2" in body
+    assert "@def:gamma-co-groups" in _block(page_text(LA), "prop:gamma-co-images")
 
 
 def _run_all() -> int:

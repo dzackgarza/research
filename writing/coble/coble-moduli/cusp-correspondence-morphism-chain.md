@@ -33,7 +33,7 @@ where $R_\Gamma$ is the restriction of the stabilizer of $\ZZ\delta$. This map n
 On the boundary, $\overline f^\Gamma$ sends the cusp indexed by $\ZZ v$ to the cusp indexed by $\ZZ\eta(v)$ (@lem:cusp-map-of-a-period-lattice-embedding). Its orbit depends on the target group (@prop:gamma-co-images).
 
 
-The quotient maps from the stable groups to the full groups commute with $f^\Gamma$. Both composites send $[\omega]$ to the full orbit of $[\eta_\CC(\omega)]$. At the boundary this sends the $527$ stable line classes to a single unpolarized cusp. On the full Coble quotient, the mirror moves for $(11,11,1)_1$ record the incidence of its unique zero-dimensional cusp with the one-dimensional boundary (@fig-mirror-moves-coble-simplified). For a geometric family the passage to any of these arithmetic quotients uses its actual marking data and monodromy (@prop:coble-enriques-maps-and-the-vhs).
+The quotient maps from the stable groups to the full groups commute with $f^\Gamma$. Both composites send $[\omega]$ to the full orbit of $[\eta_\CC(\omega)]$. At the boundary this sends the $527$ stable line classes, one orbit over each nonzero isotropic class (@thm:coble-integral-lifting-fibre), to a single unpolarized cusp. On the full Coble quotient, the mirror moves for $(11,11,1)_1$ record the incidence of its unique zero-dimensional cusp with the one-dimensional boundary (@fig-mirror-moves-coble-simplified). For a geometric family the passage to any of these arithmetic quotients uses its actual marking data and monodromy (@prop:coble-enriques-maps-and-the-vhs).
 :::
 
 | Target group | Source group $R_\Gamma$ | Image on zero-dimensional cusps |
