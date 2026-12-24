@@ -21,7 +21,7 @@ concurrency:
   cancel-in-progress: false
 # The book is rendered twice (writing/.book/TRAPS.md). Each pass is divided over the jobs of
 # a matrix, and scripts/docs_render.py says how the parts fit together. Only the figures
-# need TeX Live, so only their job pulls a TeX Live image.
+# need TeX Live, so only their job pulls an image with it.
 jobs:
   numbers:
     name: Pass 1 (${{ matrix.shard }}/6)
@@ -47,15 +47,9 @@ jobs:
   figures:
     name: Figures
     runs-on: ubuntu-latest
-    # The TeX Live image that pandoc-config tests the figure filter with.
-    container: texlive/texlive@sha256:24face11dc1c64a6e650356a90ea8624d28ebabd83c2d5d7e4f611816d204b68
+    # TeX, pandoc and pdf2svg (dzackgarza/sage, docker/SAGE-ENVIRONMENT.md).
+    container: ghcr.io/dzackgarza/sage:develop-documents
     steps:
-      - name: Install pandoc and pdf2svg
-        run: |
-          curl -fsSL -o /tmp/pandoc.deb https://github.com/jgm/pandoc/releases/download/3.14/pandoc-3.14-1-amd64.deb
-          echo "dedb81f20345b76d7168ba551d90abceb707977fece789a79874094fe3833915  /tmp/pandoc.deb" | sha256sum -c -
-          apt-get update -qq
-          apt-get install -y -qq --no-install-recommends /tmp/pandoc.deb pdf2svg git python3 ca-certificates
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - run: git clone --depth 1 https://github.com/dzackgarza/pandoc-config "$HOME/.pandoc"
       - run: python3 scripts/docs_render.py --figures
