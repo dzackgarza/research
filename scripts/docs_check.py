@@ -407,7 +407,6 @@ UNDEFINED_MACRO_SPELLINGS = (
     "Fram",
     "TEn",
     "rk",
-    "bqty",
     "pqty",
 )
 if not MACRO_CORPUS.exists():

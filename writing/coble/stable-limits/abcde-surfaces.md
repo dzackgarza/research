@@ -69,7 +69,7 @@ Fix $E_q=\CC^*/q^\ZZ$, $0<|q|<1$, a logarithm of $q$, $d>0$ and $m=2d$. Let $L$ 
 \[
 T_i(x)=\sum_{k\equiv i\pmod m}q^{k(k-m)/(2m)}x^k,\qquad i\in\ZZ/m,
 \]
-is the classical level-$m$ theta basis of $H^0(E_q,L^2)$, translated to the specified automorphy factor. More precisely, in the theta-with-characteristics notation of Mumford, as stated by Burban and Kreussler ([*Vector bundles on degenerations of elliptic curves and Yang–Baxter equations*, Lemma 8.14](https://doi.org/10.1090/S0065-9266-2012-00654-X)), write $q=e^{2\pi i\tau}$ and $x=e^{2\pi i s}$; then $T_i(x)=\theta[i/m,0](m(s-\tau/2)\mid m\tau)$. Equivalently it is the level-$m$ series of Candelori ([*Metaplectic stacks and vector-valued modular forms of half-integral weight*, 2014, Proposition 2.3.2, pp. 72–74](https://www.math.mcgill.ca/~darmon/theses/candelori/PhDthesis.pdf#page=72)) with the variable replaced by $q^{-1/2}x$ and the differential trivialization suppressed. It satisfies
+is the classical level-$m$ theta basis of $H^0(E_q,L^2)$, translated to the specified automorphy factor. More precisely, in the theta-with-characteristics notation of Mumford, as stated by Burban and Kreussler [@BK12, Lemma 8.14], write $q=e^{2\pi i\tau}$ and $x=e^{2\pi i s}$; then $T_i(x)=\theta[i/m,0](m(s-\tau/2)\mid m\tau)$. Equivalently it is the level-$m$ series of Candelori ([*Metaplectic stacks and vector-valued modular forms of half-integral weight*, 2014, Proposition 2.3.2, pp. 72–74](https://www.math.mcgill.ca/~darmon/theses/candelori/PhDthesis.pdf#page=72)) with the variable replaced by $q^{-1/2}x$ and the differential trivialization suppressed. It satisfies
 \[
 T_i(qx)=x^{-m}T_i(x),\qquad
 T_i(q/x)=T_{-i}(x),\qquad

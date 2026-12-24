@@ -601,7 +601,7 @@ and let $\mathcal P_{\mathrm{dir}}\subset D^+$ be the periods of full integral m
 :::
 
 ::: {.remark #rmk:one-node-44-wider-coverage-scope title="The two coverage obstructions"}
-The wall $W_t$ above supplies omitted objects in the wider smooth locus. The classical obstruction of @cor:direct-classical-coverage-fails uses a wall $W_v$ whose half-class avoids the nodal-sextic arrangement classes. The incidence of the particular $W_t$ with the classical locus, and projective models for the omitted objects, are the remaining coverage questions of @prob:projective-coverage.
+The wall $W_t$ above supplies omitted objects in the wider smooth locus. The classical obstruction of @cor:direct-classical-coverage-fails uses a wall $W_v$ whose half-class avoids the nodal-sextic arrangement classes. The incidence of the particular $W_t$ with the classical locus, and projective models for the omitted objects, are the remaining coverage questions of @prob:B21 and @rmk:direct-coverage-scope.
 :::
 
 ## Computations {#sec-computational-record}
