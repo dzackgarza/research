@@ -15,7 +15,7 @@ def test_the_enriques_monodromy_gap_is_on_a_page():
     assert r"\Gamma_\En=\widetilde\Orth^+(T_\En)" in text
     assert r"\Gamma^K_\En=\Orth(T_\En)" in text
     assert "The first notation is the book's stable-group convention" in text
-    assert r"The second is the group denoted $\Gamma_\En$ in [@AEGS25, Definition 2.6]" in text
+    assert r"The second is the group denoted $\Gamma_\En$ in [@AEGS25, Definition 2.6, printed p. 587]" in text
     assert "induces this family and its local system" not in text
 
 

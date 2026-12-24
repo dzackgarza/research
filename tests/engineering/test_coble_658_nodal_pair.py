@@ -45,7 +45,7 @@ def test_the_argument_is_a_proposal_that_names_its_missing_inputs():
     body = lattices[start : lattices.index("\n:::", start)]
     assert "requires a family of Coble covers, the two smoothing parameters" in body
     assert "comparison of its integral transport with the product of reflections" in body
-    assert "[@DK13, Proposition 3.2] alone supplies neither the family nor its local transport" in body
+    assert "[@DK13, Proposition 3.2, printed p. 513] alone supplies neither the family nor its local transport" in body
     assert "its monodromy is contained in the universal monodromy by functoriality" in body
     assert "specified loop" in body or "specified such loop" in body
 

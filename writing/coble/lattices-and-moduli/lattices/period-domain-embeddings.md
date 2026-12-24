@@ -84,7 +84,7 @@ Its cokernel is $U/\bZ(\tilde e+\tilde f)\oplus(E_8\oplus E_8)/\theset{(y,y)}$.
 The first summand is $\bZ$ by @lem:primitive_embedding_eta, and $(a,b)\mapsto a-b$ identifies the second with $E_8$.
 The cokernel is torsion-free, so the map is primitive by @prop:primitive-characterization.
 
-For uniqueness, by [@AEGS25 Lem. 2.4] it suffices to show uniqueness of $\sen \injects S_{\Co}$, i.e.
+For uniqueness, by [@AEGS25 Lem. 2.4, printed p. 586] it suffices to show uniqueness of $\sen \injects S_{\Co}$, i.e.
 
 $$
 E_{10}(2) \injects \generators{-2}\oplus E_{10}(2)
@@ -101,7 +101,7 @@ $$
 This embedding is unique because $E_{10} = U \oplus E_8$ is unimodular.
 For a primitive embedding $\iota\colon E_{10}\injects L$, @prop:unimodular-splits gives $L\isoto E_{10}\perp E_{10}^{\perp L}$.
 By @cons:embedding-gluing-data, its gluing datum is the graph of an isometry between a subgroup of $A_{E_{10}}$ and a subgroup of $A_{E_{10}^{\perp L}}$; since $A_{E_{10}}=0$, the datum is trivial and the embedding is determined by the isometry class of the complement.
-Similarly, by [@Nik80 Cor. 1.5.2, Thm. 3.6.3], the homomorphism $\Orth(\lkt)\to \Orth(T_\Co)$ is surjective.
+Similarly, by [@Nik80, Cor. 1.5.2, printed p. 111, and Thm. 3.6.3, printed p. 144], the homomorphism $\Orth(\lkt)\to \Orth(T_\Co)$ is surjective.
 :::
 
 ::: {.lemma #lem:locally_closed_embedding_BB title="Extension of an equivariant period-domain map"}
@@ -130,7 +130,7 @@ $$
 \Gamma^K_\En=\Orth(T_\En),\qquad
 \gent=\rho_{T_\En}^{-1}\bigl(\Orth(q_{U(2)})\times\Orth(q_{E_8(2)})\bigr),
 $$
-where the two factors preserve the displayed discriminant summands of $T_\En$. The first notation is the book's stable-group convention. The second is the group denoted $\Gamma_\En$ in [@AEGS25, Definition 2.6]; the third is that source's degree-two group, with its description in [@Ste91, Proposition 2.7]. On a single period component their acting groups are $\Gamma_\En$, $\Orth^+(T_\En)$ and $\gent^+=\gent\cap\Orth^+(T_\En)$, respectively.
+where the two factors preserve the displayed discriminant summands of $T_\En$. The first notation is the book's stable-group convention. The second is the group denoted $\Gamma_\En$ in [@AEGS25, Definition 2.6, printed p. 587]; the third is that source's degree-two group, with its description in [@Ste91, Proposition 2.7, printed p. 6]. On a single period component their acting groups are $\Gamma_\En$, $\Orth^+(T_\En)$ and $\gent^+=\gent\cap\Orth^+(T_\En)$, respectively.
 
 1. Let $p:\mathcal X\to\mathcal K^{\mathrm{an}}$ be the universal K3 family of @def:coble-moduli-functor, with its universal deck involution $\iota$. Set
    $$
@@ -206,7 +206,7 @@ The universal anti-invariant local system on the cover stack has monodromy $\Gam
 
 If a two-node degeneration has commuting Picard--Lefschetz reflections $w_\delta,w_{\delta'}$ whose product restricts to $s_e$ for $e=\delta-\delta'$ of square $-4$, then its transport on $T_\Co$ is an integral component-preserving reflection with nontrivial discriminant action (@prop:gamma-co-reflective-set(3); `computations/reports/smwo_direct-period.md`, Theorem E). It therefore cannot be monodromy of the labelled plane family, whose image acts trivially on the discriminant (@thm:gamma-co-is-stable).
 
-The identification of this lattice isometry with a local meridian requires a family of Coble covers, the two smoothing parameters, and a comparison of its integral transport with the product of reflections. A singular one-node quotient and its resolved smooth Coble surface are related by @thm:coble-equivariant-one-node-boundary; the classical ten-node coarse period assignment of [@DK13, Proposition 3.2] alone supplies neither the family nor its local transport. Once a morphism from the family to the cover stack is given, its monodromy is contained in the universal monodromy by functoriality.
+The identification of this lattice isometry with a local meridian requires a family of Coble covers, the two smoothing parameters, and a comparison of its integral transport with the product of reflections. A singular one-node quotient and its resolved smooth Coble surface are related by @thm:coble-equivariant-one-node-boundary; the classical ten-node coarse period assignment of [@DK13, Proposition 3.2, printed p. 513] alone supplies neither the family nor its local transport. Once a morphism from the family to the cover stack is given, its monodromy is contained in the universal monodromy by functoriality.
 
 In the classical model the algebraic classes $e_0,\dots,e_{10}$ span the invariant lattice $M_X$, and their reflections restrict to the identity on $T_\Co=M_X^\perp$ (@prop:coble-transcendental). Vanishing classes in a degeneration preserving these labels are perpendicular to $M_X$ and lie in $T_\Co$; they are not the persistent classes $e_i$.
 

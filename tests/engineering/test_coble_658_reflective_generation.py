@@ -10,13 +10,63 @@ from __future__ import annotations
 import pathlib
 import sys
 
+import pytest
 from book_pages import replay_coble_probe, run_standalone_checks
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
+
+# The Cartan matrix of E8: u.u = 2 sum u_i^2 - 2 sum over the edges.
+E8_EDGES = ((0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (2, 7))
+
+
+def _e8(u, v):
+    return 2 * sum(map(int.__mul__, u, v)) - sum(u[i] * v[j] + u[j] * v[i] for i, j in E8_EDGES)
+
 PROBE = ROOT / "computations/reports/coble_658-reflective-generation-probe.py"
 TRANSCRIPT = ROOT / "computations/reports/coble_658-reflective-generation-probe-run.txt"
 
 
+def test_one_generator_of_each_form_is_trivial_on_the_discriminant_group():
+    """T_Co = <2> + U(2) + E8(-2) = 2B with B unimodular, so the dual is T_Co/2.
+
+    An isometry g is trivial on the discriminant group exactly when g(x) - x is in 2 T_Co for
+    every x in T_Co.  One reflection, one Eichler transvection, their product, and a control.
+    """
+    def pairing(x, y):
+        return 2 * (x[0] * y[0] + x[1] * y[2] + x[2] * y[1] - _e8(x[3:], y[3:]))
+
+    def combine(*terms):
+        return tuple(sum(c * v[i] for c, v in terms) for i in range(11))
+
+    basis = [tuple(int(i == j) for j in range(11)) for i in range(11)]
+
+    def is_isometry(g):
+        return all(pairing(g(x), g(y)) == pairing(x, y) for x in basis for y in basis)
+
+    def is_trivial(g):
+        return all((a - b) % 2 == 0 for x in basis for a, b in zip(g(x), x))
+
+    root = (1, 1, -1) + (0,) * 8
+    isotropic = (0, 1, 0) + (0,) * 8
+    other = (2, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0)
+    assert pairing(root, root) == -2
+    assert pairing(isotropic, isotropic) == pairing(isotropic, other) == pairing(other, other) == 0
+
+    def reflection(x):
+        return combine((1, x), (pairing(x, root), root))
+
+    def transvection(x):
+        return combine((1, x), (pairing(x, isotropic), other), (-pairing(x, other), isotropic))
+
+    def swap(x):
+        return (x[0], x[2], x[1]) + x[3:]
+
+    for g in (reflection, transvection, lambda x: transvection(reflection(x))):
+        assert is_isometry(g) and is_trivial(g)
+    assert is_isometry(swap) and not is_trivial(swap)
+
+
+@pytest.mark.hard_computation(push_case="test_one_generator_of_each_form_is_trivial_on_the_discriminant_group")
 def test_the_transcript_is_the_script_output():
     output = replay_coble_probe(PROBE)
     assert output == TRANSCRIPT.read_text(encoding="utf-8")

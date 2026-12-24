@@ -16,5 +16,5 @@ jobs:
       # The checks that need no Sage run without its image. `develop-ci` is the Sage image
       # without the Lean layers, which these checks and tests do not use.
       setup_recipe: '_ci-tooling-suite'
-      parts: '["checks-static", "checks-sage", "tests-1-of-2", "tests-2-of-2"]'
+      parts: '["checks-static", "checks-sage", "tests"]'
       sage_image: ghcr.io/dzackgarza/sage:develop-ci

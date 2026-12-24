@@ -431,10 +431,15 @@ test-push:
 test-ci:
     @just -f ~/ai-review-ci/justfiles/sage.just -d . test-ci
 
-[doc("Setup step of the push checks: leave the expectation subtrees to expectation-suite.yml (specs/000-feedback-loop).")]
+[doc("Setup step of the push checks: leave the expectation subtrees and the hard computations to expectation-suite.yml (specs/000-feedback-loop).")]
 [private]
 _ci-tooling-suite:
-    @echo "PYTEST_ADDOPTS=--deselect tests/constructions --deselect tests/user_simulations" >> "$GITHUB_ENV"
+    @echo "PYTEST_ADDOPTS=--deselect tests/constructions --deselect tests/user_simulations -m 'not hard_computation'" >> "$GITHUB_ENV"
+
+[doc("Setup step of expectation-suite.yml: run the tests marked hard_computation alone.")]
+[private]
+_ci-hard-computations:
+    @echo "PYTEST_ADDOPTS=--deselect tests/constructions --deselect tests/user_simulations -m hard_computation" >> "$GITHUB_ENV"
 
 [doc("Setup step of expectation-suite.yml: run the expectation subtrees alone.")]
 [private]

@@ -10,7 +10,9 @@ from __future__ import annotations
 
 import pathlib
 import sys
+import types
 
+import pytest
 from book_pages import replay_coble_probe, run_standalone_checks
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
@@ -18,6 +20,20 @@ PROBE = ROOT / "computations/reports/coble_658-two-step-transporter-probe.py"
 TRANSCRIPT = ROOT / "computations/reports/coble_658-two-step-transporter-probe-run.txt"
 
 
+def test_the_first_reflection_layer_has_306_images():
+    probe = types.ModuleType("two_step_transporter_probe")
+    exec(compile(PROBE.read_text(encoding="utf-8"), str(PROBE), "exec"), probe.__dict__)
+    k = [1, -1] + [0] * (probe.N - 2)
+    w = [2, 0, 1] + [0] * (probe.N - 3)
+    roots = probe.short_roots()
+    images = {tuple(probe.mv(probe.reflection(list(root)), k)) for root in roots}
+    assert len(roots) == 614
+    assert len(images) == 306
+    assert all(probe.dot(list(image), list(image)) == -2 for image in images)
+    assert all(probe.dot(list(image), w) != 0 for image in images)
+
+
+@pytest.mark.hard_computation(push_case="test_the_first_reflection_layer_has_306_images")
 def test_the_transcript_is_the_script_output():
     output = replay_coble_probe(PROBE)
     assert output == TRANSCRIPT.read_text(encoding="utf-8")

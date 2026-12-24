@@ -28,7 +28,10 @@ run overwrites (`tests/.report/` is ignored).
 
 Workflows: `development.yml` runs the central `test-ci` tier on every push with
 `enforcement: correctness`, over the tests of this repository's tooling
-(`tests/engineering`, `tests/utilities`); `expectation-suite.yml` runs the
+(`tests/engineering`, `tests/utilities`), except those marked `hard_computation`:
+whole records recomputed from their scripts, which `expectation-suite.yml` runs every
+night, each naming the push test that decides the same claim on a small case;
+`expectation-suite.yml` also runs the
 expectation subtrees (`tests/constructions`, `tests/user_simulations`) with the
 same tier and enforcement every night and on dispatch, because they need hours of
 machine time and measure the preamble; `ambient.yml` runs the scheduled audit;

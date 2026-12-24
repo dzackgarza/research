@@ -199,7 +199,12 @@ print("   the 2048 classes 1/2 sum eps_i t_i; values of q take the %d values %s"
       % (len({v for v in qval}), sorted({str(v) for v in qval})))
 A0 = [i for i in range(1 << 11) if qval[i].denominator == 1]
 print("   A^0 = the classes with q integral: %d elements = 2^%d" % (len(A0), len(A0).bit_length() - 1))
-print("   A^0 is a subgroup: %s" % all((i ^ j) in set(A0) for i in A0 for j in A0))
+# A finite set is a subgroup exactly when it is the span of its own elements.
+A0_span = {0}
+for i in A0:
+    if i not in A0_span:
+        A0_span |= {i ^ j for j in A0_span}
+print("   A^0 is a subgroup: %s" % (A0_span == set(A0)))
 print("   the class of zeta/2 has q = %s, outside A^0: %s"
       % (qval[(1 << 0)], (1 << 0) not in set(A0)))
 print("")

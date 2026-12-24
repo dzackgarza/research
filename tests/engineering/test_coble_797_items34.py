@@ -91,8 +91,8 @@ DEFORMATIONS = "lem:coble-deformations-are-not-all-of-Def-S"
 
 def test_item5_states_the_route_that_supplies_torelli():
     body = _block(page_text(MC), TORELLI)
-    assert "[@DK13, Proposition 3.2] identifies the intrinsic classical Coble moduli space" in body
-    assert "[@DK13, §5 and Theorem 5.2] treats the different lattice $U\\oplus D_9$" in body
+    assert "[@DK13, Proposition 3.2, printed p. 513] identifies the intrinsic classical Coble moduli space" in body
+    assert "[@DK13, §5 and Theorem 5.2, printed p. 516] treats the different lattice $U\\oplus D_9$" in body
     assert "@thm:coble-torelli-for-pairs proves the needed transfer" in body
     assert "a Torelli statement for smooth Enriques surfaces does not itself restrict to the Coble locus" in body
     assert "The full marked smooth-cover image is exactly $D^+\\setminus Z_T$ by @thm:coble-period-surjectivity" in body

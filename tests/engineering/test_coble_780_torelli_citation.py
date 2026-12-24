@@ -55,7 +55,7 @@ def test_the_lemma_checks_the_hypotheses_of_the_citation():
     proof = text[text.index("#" + LEMMA):]
     proof = proof[proof.index("::: {.proof}"):]
     proof = proof[:proof.index("\n:::")]
-    assert "Apply [@DK13, Proposition 3.2] to $N=\\generators{2}\\oplus E(2)=T_\\Co$" in proof
+    assert "Apply [@DK13, Proposition 3.2, printed p. 513] to $N=\\generators{2}\\oplus E(2)=T_\\Co$" in proof
     assert "the orthogonal complement $N=M^\\perp$ of the invariant lattice $M$ in K3 cohomology" in proof
     assert "@lem:period-quotient-full-domain" in proof
     assert "@thm:coble-classical-substack-is-open-dense-and-proper(2)" in proof

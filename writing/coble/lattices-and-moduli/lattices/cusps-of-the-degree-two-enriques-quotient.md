@@ -5,15 +5,15 @@
 Let $\rho\colon\Orth(\ten)\to\Orth(A_{\ten}, q_{\ten})$ be the discriminant representation (@def:discriminant-rep) and $K = \ker\rho$.
 Identify $\ten = U\oplus U(2)\oplus E_8(2)$ with the lattice $L_- = \mathbf H\oplus\mathbf H(2)\oplus E_8(-2)$ of [@Ste91, 1.3] summand by summand, and let $e', f'$ be the isotropic (@def:orthogonal-complement) basis (@def:based-module) of $U(2)$, with $(e', f') = 2$.
 
-1. $\gent$ is the group (@def:group) $\Gamma$ of [@Ste91, §2, Prop. 2.7], and $\gent = \theset{g\in\Orth(\ten) \st \rho(g)\text{ preserves the summands } A_{U(2)} \text{ and } A_{E_8(2)} \text{ of } A_{\ten}}$.
+1. $\gent$ is the group (@def:group) $\Gamma$ of [@Ste91, §2, Prop. 2.7, printed p. 6], and $\gent = \theset{g\in\Orth(\ten) \st \rho(g)\text{ preserves the summands } A_{U(2)} \text{ and } A_{E_8(2)} \text{ of } A_{\ten}}$.
 2. $\rho(\gent) = M\definedas\Orth(q_{U(2)})\times\Orth(q_{E_8(2)})$, and $\gent = \rho^{-1}(M)$; in particular $K\subseteq\gent$.
 3. $\gent$ is a proper subgroup of $\Stab_{\Orth(\ten)}\bigl([(e'+f')/2]\bigr)$.
 :::
 
 ::: {.proof}
 
-(1) The group $\Gamma$ of [@Ste91, Prop. 2.7] is the image in $\Orth(L_-)$ of the isometries of the K3 lattice that commute with the Enriques involution (@def:enriques-surface) and fix the polarization vector (@def:polarization-vector), and $\gent$ is the image in $\Orth(\ten)$ of the same group [@AEGS25 Def. 2.6].
-The description by the two summands is [@Ste91, Prop. 2.7].
+(1) The group $\Gamma$ of [@Ste91, Prop. 2.7, printed p. 6] is the image in $\Orth(L_-)$ of the isometries of the K3 lattice that commute with the Enriques involution (@def:enriques-surface) and fix the polarization vector (@def:polarization-vector), and $\gent$ is the image in $\Orth(\ten)$ of the same group [@AEGS25 Def. 2.6, printed p. 587].
+The description by the two summands is [@Ste91, Prop. 2.7, printed p. 6].
 
 (2) Because $U$ is unimodular, $A_{\ten} = A_{U(2)}\perp A_{E_8(2)}$, and an isometry of $q_{\ten}$ preserves both summands exactly when it is a pair of isometries of the summands.
 So (1) says $\gent = \rho^{-1}(M)$.
@@ -22,7 +22,7 @@ The lattice $\ten$ is even (@def:even-bilinear-form), indefinite (@def:definiten
 (3) The three nonzero classes of $A_{U(2)}$ are $[e'/2]$, $[f'/2]$ and $[(e'+f')/2]$, with $q$-values $0$, $0$ and $(e'+f')^2/4 = 1$.
 So every element of $\Orth(q_{U(2)})$ fixes $[(e'+f')/2]$, and $\gent$ stabilizes it by (2).
 Since $f'\in\ten$, the classes $[(e'+f')/2]$ and $[(e'-f')/2]$ are equal.
-The isometry $\psi\in\Orth(L_-)$ of [@Ste91, Rem. 2.8] stabilizes $\tfrac12(e'-f')+L_-$ and is not in $\Gamma$.
+The isometry $\psi\in\Orth(L_-)$ of [@Ste91, Rem. 2.8, printed p. 7] stabilizes $\tfrac12(e'-f')+L_-$ and is not in $\Gamma$.
 :::
 
 ::: {.proposition #prop:gamma-en-two-index title="The index of $\gent$"}
@@ -39,7 +39,7 @@ By @prop:sterk-group-identification, $\gent = \rho^{-1}(M)$ and $\rho$ is surjec
 Because $U$ is unimodular, $A_{\ten} = A_{E_{10}(2)}$, so $\abs{\Orth(A_{\ten},q_{\ten})} = 2^{21}\cdot3^5\cdot5^2\cdot7\cdot17\cdot31$ by @prop:coble-discriminant-group.
 By @prop:gamma-en-two-gluing, $M = \rho(\gent)$ is the $\gamma$-transport of the image of $\Stab_{\Orth(\sen)}(h)$ in $\Orth(q_{\sen})$, which has order $\abs{W(E_8)} = 2^{14}\cdot3^5\cdot5^2\cdot7$ by @thm:coble-heegner-finite-orbits(1).
 The quotient of the two orders is $2^7\cdot17\cdot31$.
-This is the index computed in [@Ste91, Rem. 2.12].
+This is the index computed in [@Ste91, Rem. 2.12, printed p. 8].
 :::
 
 ::: {.proposition #prop:ten-plane-classes title="The two classes of primitive isotropic planes of $\ten$"}
@@ -61,7 +61,7 @@ For a primitive totally isotropic plane $\varPi\subseteq\ten$ let $D(\varPi)\leq
 The vector $\alpha/2$ corresponds to $e_1\notin E_8$, so $z$ is primitive in $U\oplus E_8(2)$, and $e'$ is primitive in $U(2)$; a span of primitive vectors of two orthogonal summands is primitive in their sum, so $\varPi_2$ is primitive, and so is $\varPi_1$.
 The vector $e$ has divisibility one.
 For a primitive $az+be'\in\varPi_2$, the ideal $(az+be',\ten)$ contains $(az+be',f) = 2a$ and $(az+be',f') = 2b$, and it lies in $2\ZZ$ because $(z,\ten)$ and $(e',\ten)$ do; so $az+be'$ has divisibility two.
-By [@Ste91, Prop. 4.6] there are exactly two $\Orth(\ten)$-classes of primitive isotropic planes. An independent proof of both rank-one and rank-two transitivity classifications is [@All99, Lemma 1 and Corollary 4]: the intrinsic lattice construction identifies the full isometry group of $U\perp U(2)\perp E_8(2)$ with that of the odd unimodular lattice $I_{2,10}$, where Corollary 4 proves that each of the two ranks has exactly two orbits. The correspondence on primitive sublattices sends a rational totally isotropic subspace to its saturated intersection with the respective lattice (after the common scalar rescaling in Lemma 1); it is bijective and equivariant for the identical actions. Thus the orbit counts apply to $\ten$ itself, not merely to its finite discriminant form. Divisibility is invariant under $\Orth(\ten)$, so $\varPi_1$ and $\varPi_2$ represent the two classes.
+By [@Ste91, Prop. 4.6, printed p. 29] there are exactly two $\Orth(\ten)$-classes of primitive isotropic planes. An independent proof of both rank-one and rank-two transitivity classifications is [@All99, Lemma 1 and Corollary 4]: the intrinsic lattice construction identifies the full isometry group of $U\perp U(2)\perp E_8(2)$ with that of the odd unimodular lattice $I_{2,10}$, where Corollary 4 proves that each of the two ranks has exactly two orbits. The correspondence on primitive sublattices sends a rational totally isotropic subspace to its saturated intersection with the respective lattice (after the common scalar rescaling in Lemma 1); it is bijective and equivariant for the identical actions. Thus the orbit counts apply to $\ten$ itself, not merely to its finite discriminant form. Divisibility is invariant under $\Orth(\ten)$, so $\varPi_1$ and $\varPi_2$ represent the two classes.
 
 (2), (3): the subgroup $D(\varPi)$.
 $A_{\ten}$ has exponent two, so $2\ten^*\subseteq\ten$, and primitivity of $\varPi$ gives $\varPi_\QQ\cap\ten^*\subseteq\tfrac12(\varPi_\QQ\cap\ten) = \tfrac12\varPi$.
@@ -193,7 +193,7 @@ $$
 ::: {.proof}
 
 For $g\in\Orth(\ten)$ one has $c(g\ZZ v) = \rho(g)\,c(\ZZ v)$, because $g$ preserves divisibility (@def:lattice-divisibility).
-By the rank-one classification of [@Ste91, Prop. 4.5] (also Allcock, Lemma 1 and Corollary 4, with the saturated-subspace correspondence in @prop:ten-plane-classes), there are exactly two orbits on primitive isotropic lines. The lines $\ZZ e$ and $\ZZ e'$ have distinct divisibilities $1$ and $2$, so one can choose $g\in\Orth(\ten)$ with $g\ZZ v_0=\ZZ v$ for $v_0=e$ or $e'$.
+By the rank-one classification of [@Ste91, Prop. 4.5, printed p. 28] (also Allcock, Lemma 1 and Corollary 4, with the saturated-subspace correspondence in @prop:ten-plane-classes), there are exactly two orbits on primitive isotropic lines. The lines $\ZZ e$ and $\ZZ e'$ have distinct divisibilities $1$ and $2$, so one can choose $g\in\Orth(\ten)$ with $g\ZZ v_0=\ZZ v$ for $v_0=e$ or $e'$.
 Conjugation by $g$ carries $\Stab_{\Orth(\ten)}(\ZZ v_0)$ to $\Stab_{\Orth(\ten)}(\ZZ v)$, and conjugation by $\rho(g)$ carries the stabilizer (@def:group-orbit) of $c(\ZZ v_0)$ to the stabilizer of $c(\ZZ v)$.
 The first equality holds for $v_0$ by @lem:ten-base-stabilizers, because $c(\ZZ e) = 0$ and $c(\ZZ e') = d_1$.
 
@@ -285,7 +285,7 @@ Then $h^{-1}\rho(g)$ stabilizes $D(\varPi)$, so $h^{-1}\rho(g) = \rho(s)$ with $
 Let $M = \rho(\gent)$ as in @prop:sterk-group-identification.
 Use the four $M$-orbits $A$, $B$, $C$, $D$ of nonzero isotropic elements of $A_{\ten}$ and the five $M$-orbits $AAA$, $ABC$, $ACC$, $ADD$, $CCD$ of isotropic subgroups of order $4$ of @ex:gco-finite-orbits, with $[e'/2]$, $[f'/2]$, $[(e'+f')/2]$ in place of $[u_0/2]$, $[w_0/2]$, $[h/2]$.
 
-1. The primitive isotropic lines of $\ten$ form five $\gent$-orbits, the orbits (@def:group-orbit) of the vectors of [@Ste91, Prop. 4.2.3]:
+1. The primitive isotropic lines of $\ten$ form five $\gent$-orbits, the orbits (@def:group-orbit) of the vectors of [@Ste91, Prop. 4.2.3, printed p. 16]:
 
    | type | representative | class $c(\ZZ v)$ | $M$-orbit of the class |
    | :--- | :--- | :--- | :--- |
@@ -316,7 +316,7 @@ Use the four $M$-orbits $A$, $B$, $C$, $D$ of nonzero isotropic elements of $A_{
    | $\theset{3,5}$ | | | $\tilde B_6\oplus\tilde C_2$ | | $\tilde C_6\oplus\tilde C_2$ |
    | $\theset{3,4}$ | | | $\tilde C_8$ | $\tilde C_8$ | |
    | $\theset{5,5}$ | | | | | $\tilde B_3\oplus\tilde B_3\oplus\tilde C_2$ |
-4. For a plane $\varPi$ with label $\lambda$, the intersection of the image of $\Stab_{\gent}(\varPi)$ in $\GL(\varPi)$ with $\SL(\varPi)$ is $\Gamma^1(2)$ for $\lambda = \theset{1,t}$ [@Ste91, §4.3.16]; it is $\Gamma(2)$ for $\theset{2,4,5}$, $\Gamma^1(2)$ for $\theset{4,5}$, $\theset{3,5}$ and $\theset{3,4}$, and $\SL_2(\ZZ)$ for $\theset{5,5}$ [@Ste91, §4.3.17, and the proof of Prop. 4.7].
+4. For a plane $\varPi$ with label $\lambda$, the intersection of the image of $\Stab_{\gent}(\varPi)$ in $\GL(\varPi)$ with $\SL(\varPi)$ is $\Gamma^1(2)$ for $\lambda = \theset{1,t}$ [@Ste91, §4.3.16]; it is $\Gamma(2)$ for $\theset{2,4,5}$, $\Gamma^1(2)$ for $\theset{4,5}$, $\theset{3,5}$ and $\theset{3,4}$, and $\SL_2(\ZZ)$ for $\theset{5,5}$ [@Ste91, §4.3.17, and the proof of Prop. 4.7, printed pp. 27--29].
 5. The orbits of $\gent^+ = \gent\cap\Orth^+(\ten)$ on lines and on planes are the orbits of $\gent$.
 
 So the Baily--Borel compactification of $\fentwo$ has five $0$-dimensional and nine $1$-dimensional boundary components, with the incidence of item 3 [@Ste91, §4.2, §4.4].
@@ -700,7 +700,7 @@ So exactly one of $g$ and $g\tau_0$ lies in $\Gamma^+$, which gives $\Gamma=\Gam
 
 (2) The first sentence is @thm:enriques-spinor-orbit-agreement, with @thm:enriques-flag-witnesses for the flags, and the second is @lem:spinor-orbit-agreement.
 
-*Application to the polarization tables of Dutour Sikirić--Hulek.* In [@SH23, arXiv v2, pp. 6--7, equation (5)], the invariant and coinvariant lattices are $M=U(2)\oplus E_8(2)$ and $N=U\oplus M$, and the group before taking the component-preserving half is $\Gamma_h=\pi_N^{-1}(\pi_M(\Orth(M,h)))$, with the discriminant actions identified through the gluing anti-isometry. This is a full preimage: since the primitive orthogonal summands are glued along their entire discriminant forms in the unimodular K3 lattice, a pair of isometries extends precisely when their discriminant actions agree under that anti-isometry ([@Nik80, Cor. 1.5.2], @thm:automorphism-lifting-criterion). Thus the restriction of the centralizer of the Enriques involution fixing $h$ is exactly $\Gamma_h$, and contains $\ker\pi_N$. The scaling of the invariant form by two does not change its isometry group or its polarization stabilizer.
+*Application to the polarization tables of Dutour Sikirić--Hulek.* In [@SH23, arXiv v2, pp. 6--7, equation (5)], the invariant and coinvariant lattices are $M=U(2)\oplus E_8(2)$ and $N=U\oplus M$, and the group before taking the component-preserving half is $\Gamma_h=\pi_N^{-1}(\pi_M(\Orth(M,h)))$, with the discriminant actions identified through the gluing anti-isometry. This is a full preimage: since the primitive orthogonal summands are glued along their entire discriminant forms in the unimodular K3 lattice, a pair of isometries extends precisely when their discriminant actions agree under that anti-isometry ([@Nik80, Cor. 1.5.2, printed p. 111], @thm:automorphism-lifting-criterion). Thus the restriction of the centralizer of the Enriques involution fixing $h$ is exactly $\Gamma_h$, and contains $\ker\pi_N$. The scaling of the invariant form by two does not change its isometry group or its polarization stabilizer.
 
 The counts on pp. 12--14 (Tables 1--2) are stated for $\Gamma_h^+$, whereas Section 3.6, pp. 22--23, uses the full preimage in computing the orbits. For any primitive isotropic flag $x=(\ell\subset P)$, @thm:enriques-flag-witnesses gives $k\in\ker\pi_N$ fixing $x$ with negative real spinor sign. In particular this includes the odd--odd primitive lines in the second plane class: the witness there is $E_1\tau_0$ transported by the level-two shears. If $g\in\Gamma_h$ takes $x$ to $y$, either $g$ or $gk$ belongs to $\Gamma_h^+$ and takes $x$ to $y$. The same argument applies to lines and planes by @thm:enriques-spinor-orbit-agreement. Consequently the two groups have identical orbit partitions on each of the three sets, for every $h$. This justifies using the full polarization-stabilizer preimage in the computation. For Table 4 (p. 17), the conjugacy classes counted are those of the finite discriminant images; equality of these images for $\Gamma_h$ and $\Gamma_h^+$ follows from (1).
 :::

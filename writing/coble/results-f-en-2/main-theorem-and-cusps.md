@@ -139,7 +139,7 @@ The five involutions $J$ below are numbered by the $0$-cusps in Sterk's numberin
 | $4$ | $(18,2,0)_1$ | reflection of the diagram about a horizontal line | $U\oplus E_8(2)$ |
 | $5$ | $(18,2,0)_1$ | composition of the $8$ commuting reflections in the roots $\alpha_1,\alpha_3,\dots,\alpha_{15}$ | $U\oplus E_8(2)$ |
 
-[@AEGS25, Lem. 3.9, Lem. 3.10].
+[@AEGS25, Lem. 3.9, Lem. 3.10, printed p. 594].
 :::
 
 ::: {.lemma #lem:enriques-folding-lifts title="Lifting a cusp folding involution"}
@@ -167,14 +167,14 @@ The folded diagram $G(\overline{T}_{\mathrm{dP}})^J$ of the Coxeter--Vinberg dia
 1. Let $\mathfrak{C}$ be a chamber (@cons:chamber-cone) of $W(\Gamma_{\mathrm{dP},e})$ in the positive cone (@not:reflection-groups-sign-convention) of $\overline{T}_{\mathrm{dP}}$ whose intersection with $\overline{T}_{\mathrm{En}}\otimes\RR$ has maximal dimension.
    Then $\mathfrak{C}^J = \mathfrak{C}\intersect\overline{T}_{\mathrm{En}}\otimes\RR$ is a fundamental chamber of $W(\Gamma_{\mathrm{En},2,e})$, and its Coxeter--Vinberg diagram is $G(\overline{T}_{\mathrm{dP}})^J$ [@AEGS25, Lem. 3.8].
 
-2. The five involutions $J$ of @cons:fen2-cusp-involutions give the folded diagrams of the five $0$-cusps, in Sterk's numbering [@AEGS25, Lem. 3.9, Lem. 3.10].
+2. The five involutions $J$ of @cons:fen2-cusp-involutions give the folded diagrams of the five $0$-cusps, in Sterk's numbering [@AEGS25, Lem. 3.9, Lem. 3.10, printed p. 594].
 
 3. These five folded diagrams are precisely the Coxeter--Vinberg diagrams of the reflection groups (@def:reflection-group) $W(\Gamma_{\mathrm{En},2,e})$, for the isotropic vectors (@def:isotropic-subspace) $e\in\ten$ up to $\Gamma_{\mathrm{En},2}$ [@AEGS25, Cor. 3.12].
 :::
 
 ::: {.proof}
 
-The root-folding criterion @lem:root-folding-tdp identifies the folded walls (@not:coxeter-polytope-faces) with root hyperplanes of $\overline T_{\mathrm{En}}$. Intersecting a chamber of the ambient reflection group with $\overline T_{\mathrm{En}}\otimes\RR$ gives the chamber in (1): the hyperplane of $\alpha$ restricts to that of $\alpha+J\alpha$ when $J\alpha\ne\alpha$, and a nonempty wall has negative folded norm. At cusp $2$, the orbit (@def:group-orbit) sums $\alpha_k+\alpha_{20-k}$, $1\le k\le8$, span $E_8(2)$, while $\alpha_{10}$ and the isotropic vector of the diagram relation span an orthogonal $U$ [@AEGS25, proof of Lem. 3.9]. For cusp $1$, the folded diagram contains $\widetilde E_8(2)$: half its null root and the disjoint simple root span $U(2)$ orthogonal to $E_8(2)$. At cusp $3$, the $E_7A_1(2)$ subsystem has index (@def:index) $2$ in $E_8(2)$, while half the null root of $\widetilde A_1(2)$ and its disjoint root span $U$. The diagrams at cusps $4$ and $5$ start from $\widetilde D_8(2)$ and $\widetilde A_7\widetilde A_1(2)$, respectively [@AEGS25, proofs of Lems. 3.9–3.10, printed pp. 594–595].
+The root-folding criterion @lem:root-folding-tdp identifies the folded walls (@not:coxeter-polytope-faces) with root hyperplanes of $\overline T_{\mathrm{En}}$. Intersecting a chamber of the ambient reflection group with $\overline T_{\mathrm{En}}\otimes\RR$ gives the chamber in (1): the hyperplane of $\alpha$ restricts to that of $\alpha+J\alpha$ when $J\alpha\ne\alpha$, and a nonempty wall has negative folded norm. At cusp $2$, the orbit (@def:group-orbit) sums $\alpha_k+\alpha_{20-k}$, $1\le k\le8$, span $E_8(2)$, while $\alpha_{10}$ and the isotropic vector of the diagram relation span an orthogonal $U$ [@AEGS25, proof of Lem. 3.9, printed p. 594]. For cusp $1$, the folded diagram contains $\widetilde E_8(2)$: half its null root and the disjoint simple root span $U(2)$ orthogonal to $E_8(2)$. At cusp $3$, the $E_7A_1(2)$ subsystem has index (@def:index) $2$ in $E_8(2)$, while half the null root of $\widetilde A_1(2)$ and its disjoint root span $U$. The diagrams at cusps $4$ and $5$ start from $\widetilde D_8(2)$ and $\widetilde A_7\widetilde A_1(2)$, respectively [@AEGS25, proofs of Lems. 3.9–3.10, printed pp. 594–595].
 
 Each $J$ lifts to $\tdp$ by @lem:enriques-folding-lifts, so the five chambers correspond to Enriques cusp reflection groups. Sterk's classification gives exactly five $0$-cusps [@Ste91, §4.3]; hence the list is exhaustive [@AEGS25, proof of Cor. 3.12].
 :::
@@ -197,7 +197,7 @@ d={}&(1,9)(2,8)(3,7)(4,6)(10,16)(11,15)(12,14)(17,19),\\
 h={}&(1,5)(2,4)(6,16)(7,15)(8,14)(9,13)(10,12)(17,18)(19,20)(21,22).
 \end{aligned}
 $$
-The generators preserve the norm marks and all $25$ weighted edges of the diagram. The cusp foldings use the lattice involutions of [@AEGS25, Lemmas 3.9--3.10].
+The generators preserve the norm marks and all $25$ weighted edges of the diagram. The cusp foldings use the lattice involutions of [@AEGS25, Lemmas 3.9--3.10, printed p. 594].
 :::
 
 ### Root coordinates behind the cusp diagrams
@@ -260,7 +260,7 @@ incidences are those of @sec-cusp-diagrams-by-moduli-space.
 
 ::: {#rmk:nagoya-completeness-calculation .remark title="Enumeration of cusp involutions"}
 
-Can the five cusp involutions of @prop:fen2-folded-coxeter be enumerated directly from the boundary lattices, without using Sterk's cusp count? Classify the involutions $J$ of $L=U\oplus E_8^2$ and $L=U(2)\oplus E_8^2$ whose fixed lattice has rank $10$ and type $U(2)\oplus E_8(2)$ or $U\oplus E_8(2)$, up to conjugacy in $\Orth(L)$, and compare them with [@AEGS25, Lemmas 3.9--3.10].
+Can the five cusp involutions of @prop:fen2-folded-coxeter be enumerated directly from the boundary lattices, without using Sterk's cusp count? Classify the involutions $J$ of $L=U\oplus E_8^2$ and $L=U(2)\oplus E_8^2$ whose fixed lattice has rank $10$ and type $U(2)\oplus E_8(2)$ or $U\oplus E_8(2)$, up to conjugacy in $\Orth(L)$, and compare them with [@AEGS25, Lemmas 3.9--3.10, printed p. 594].
 
 For the configurations outside the displayed constructions, determine the fixed lattices of products of eight commuting root reflections in either $L$, and of the diagonal symmetry of $U(2)\oplus E_8^2$ composed with reflection in one of $\alpha_0,\alpha_8,\alpha_{16},\alpha_{18},\alpha_{20},\alpha_{21}$. Do the fixed-lattice conditions exclude the first lattice's eight-reflection case, retain only $\alpha_{20}$ in the diagonal case, and retain only $\{\alpha_1,\alpha_3,\ldots,\alpha_{15}\}$ in the second lattice's eight-reflection case? Prove that these configurations exhaust the remaining possibilities.
 :::

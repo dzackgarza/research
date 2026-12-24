@@ -44,7 +44,7 @@ $$
 $$
 Indeed, average any preimage of a fixed vector by $(1+P)/2$. Therefore
 $\dim V^\sigma=\dim(\QQ^I)^P-\dim(\ker c)^P$.
-The five actual fixed cusp lattices in [@AEGS25, §3.7, Lemmas 3.9--3.11 and Corollary 3.12] have rank $10$. An image in one of those rational spaces cannot have rank $11$. The archived figures $12,12,12,14$ and the reported rank $11$ must therefore be reconciled with the exact coefficient spaces, relation subspaces, involutions and maps used.
+The five actual fixed cusp lattices in [@AEGS25, §3.7, Lemmas 3.9--3.11 and Corollary 3.12, printed pp. 594--595] have rank $10$. An image in one of those rational spaces cannot have rank $11$. The archived figures $12,12,12,14$ and the reported rank $11$ must therefore be reconciled with the exact coefficient spaces, relation subspaces, involutions and maps used.
 
 Determine these maps and their integral saturation for all five cases, and prove the correspondence between the admissible polygon/surgery cone and the invariant monodromy cone, including its dimensions, lattice, boundary faces and nonnegativity conditions.
 :::

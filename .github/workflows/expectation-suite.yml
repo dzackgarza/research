@@ -9,6 +9,21 @@ on:
     - cron: "47 17 * * *"
   workflow_dispatch: {}
 jobs:
+  # The tooling tests marked hard_computation (pyproject.toml): whole records recomputed.
+  # Each names the push test that decides the same claim on a small case.
+  hard-computations:
+    uses: dzackgarza/ai-review-ci/.github/workflows/_qc.yml@main
+    permissions:
+      contents: read
+      issues: read
+    with:
+      tier: test-ci
+      profile: 'sage'
+      infra_ref: 'main'
+      enforcement: correctness
+      setup_recipe: '_ci-hard-computations'
+      parts: '["tests"]'
+      sage_image: ghcr.io/dzackgarza/sage:develop-ci
   expectations:
     uses: dzackgarza/ai-review-ci/.github/workflows/_qc.yml@main
     permissions:
