@@ -12,10 +12,11 @@ Neither target theorem is settled.  What this gate locks is the state of item 1 
   item 1b  that class is pinned by the lattice: it is the only class of square 1/2 whose
            orthogonal complement carries the E_8(-2) form, and it is the all-ones class.
   item 1c  every root of the cusp lattice fixes it, so the image contains every reflection and the
-           labelled chamber is the unpolarized chamber: the nine-node diagram, no node deleted.
+           chamber at cusp 2 is the unpolarized nine-wall chamber.  The other three degree-two
+           cusps have the groups and chambers of thm:coble-four-arithmetic-cusp-groups.
   item 2   the statements that stood on the page against a DIFFERENT class ([H_0/2], whose
-           complement is <-2>^8 and not E_8(-2)) are withdrawn by name, on the page, with the
-           reason, and no page still asserts them.
+           complement is <-2>^8 and not E_8(-2)) are withdrawn, and no page still declares, cites
+           or asserts them.
 
 The tests read the page and the transcript for structure, and ``test_b_the_arithmetic_is_re_derived``
 rebuilds A_K, e_0 and the verdicts in exact arithmetic.  Nothing here claims either target theorem
@@ -59,36 +60,52 @@ def block(text: str, ident: str) -> str:
 
 
 
+def proof_after(text: str, ident: str) -> str:
+    """The proof that follows the labelled block, with nothing but blank lines between them."""
+    start = text.index(f"#{ident}")
+    end = text.index("\n:::", start) + len("\n:::")
+    rest = text[end:].lstrip("\n")
+    assert rest.startswith("::: {.proof}"), f"{ident} is not followed by its proof"
+    return rest[:rest.index("\n:::", 4)]
+
+
 def test_a1_the_image_is_stated_as_the_stabilizer_of_one_class() -> None:
-    body = block(page(), LEMMA)
-    assert "\\Stab_{\\Orth(q_K)}(e_0)" in body
-    assert "[h/2]" in body
-    assert "4\\mid(r,h)" in body, "the criterion for a (-4)-root is missing"
+    text = page()
+    body = block(text, LEMMA)
+    assert "\\Stab_{O(A_K)}([h/2])" in body
+    assert "$K=\\langle h\\rangle\\perp E_8(-2)$" in body
+    assert "corresponding to cusp $2$" in body
+    assert "it is not the formula for the other three cusps" in body
+    assert "Every isometry of $A_K$ fixes its characteristic class $c=[h/2]$" in proof_after(text, LEMMA)
 
 
 def test_a1_the_theorem_stands_with_its_proof() -> None:
     text = page()
     assert re.search(r"::: \{\.theorem #" + THEOREM + r"\b", text)
     body = block(text, THEOREM)
-    assert "nine-node" in body and "no node is deleted" in body
-    after = text[text.index(f"#{THEOREM}"):]
-    assert "::: {.proof}" in after[:4000]
+    assert "Its chamber is the nine-wall chamber of @thm:unpolarized-coxeter." in body
+    assert "The other three degree-two cusps have the different groups and chambers of @thm:coble-four-arithmetic-cusp-groups." in body
+    assert "The equality of groups is the preceding lemma." in proof_after(text, THEOREM)
 
 
 def test_a1_the_page_no_longer_needs_the_lifting_theory_it_named() -> None:
+    """The proof of the lemma uses the finite computation on A_K and one cited lemma, and no lift."""
     text = page()
     assert "A shortcut for the first is not available either" not in text
-    assert "only *some* action on the $U(2)$ block" in text
+    proof = proof_after(text, LEMMA)
+    assert "lift" not in proof
+    assert re.findall(r"@([a-z]+:[\w-]+)", proof) == ["lem:cusp-image-is-finite"]
 
 
-
-def test_a2_the_withdrawn_statements_are_named_as_withdrawn() -> None:
-    text = page()
-    assert "are withdrawn" in text
-    for ident in WITHDRAWN:
-        assert f"`{ident}`" in text, f"{ident} is not named as withdrawn"
-        assert f"# {ident}" not in text, f"{ident} is still declared as a statement"
-        assert f"@{ident}" not in text, f"{ident} is still referred to as live"
+def test_a2_the_withdrawn_statements_are_gone() -> None:
+    """No page declares or cites a withdrawn statement."""
+    pages = [p for p in (ROOT / "writing").rglob("*.md") if ".book" not in p.parts]
+    assert len(pages) > 100, "the sweep found too few pages"
+    for path in pages:
+        text = path.read_text(encoding="utf-8", errors="replace")
+        for ident in WITHDRAWN:
+            assert f"#{ident}" not in text, f"{path}: {ident} is still declared as a statement"
+            assert f"@{ident}" not in text, f"{path}: {ident} is still referred to as live"
 
 
 def test_a2_no_page_still_asserts_the_old_census() -> None:
@@ -186,17 +203,20 @@ def test_b_the_arithmetic_is_re_derived() -> None:
 
 def test_a3_the_status_ledger_carries_the_new_state() -> None:
     text = page()
-    row = [l for l in text.split("\n") if l.startswith("| Target theorem A, clause three, the diagrams")]
+    row = [l for l in text.split("\n") if l.startswith("| The four arithmetic cusp groups have chambers of AN types")]
     assert len(row) == 1
-    assert THEOREM in row[0] and LEMMA in row[0]
-    assert "is the nine-node Coble diagram with no node deleted" in row[0]
+    assert "$10a,10i,10f,10c$, with $9,11,10,13$ walls" in row[0]
+    assert "The nine-wall unpolarized chamber is the degree-two cusp-$2$ case." in row[0]
+    assert "@thm:coble-four-arithmetic-cusp-groups" in row[0]
 
 
 def test_a3_the_open_question_register_names_it() -> None:
+    """The register lists the settled chambers as established, with the issue that settled them."""
     text = OPEN_QUESTIONS.read_text(encoding="utf-8")
-    row = [l for l in text.split("\n") if l.startswith("| **The direct Coble theory**")]
-    assert len(row) == 1
-    assert THEOREM in row[0]
+    line = [l for l in text.split("\n") if "completeness of the four arithmetic chambers" in l]
+    assert len(line) == 1
+    assert "research#781" in line[0]
+    assert "are established" in line[0]
 
 
 if __name__ == "__main__":

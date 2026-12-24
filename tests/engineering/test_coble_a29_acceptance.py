@@ -61,8 +61,13 @@ def test_a1_the_conjecture_is_gone_and_a_theorem_stands_in_its_place():
 def test_a1_the_page_states_both_halves_of_the_settlement():
     text = page()
     assert "boundary lattice" in text and "(9,9,1)_1" in text
-    assert "singles out no cusp" in text
-    assert "singles out cusp $2$" in text
+    # The lattice half: the four cusps have the same boundary lattice, so it separates none of them.
+    assert "**The four cusp lattices.** For \\(k=2,3,4,5\\)" in text
+    assert "=(9,9,1)_1." in text
+    assert "These are the four zero-dimensional cusps for \\(H=R_{\\gent}\\cap O^+(T_\\Co)\\)" in text
+    # The chamber half: the wall counts separate cusp 2.
+    assert "**The chamber singles out cusp $2$.**" in text
+    assert "there are $9$, $11$, $10$ and $13$ of them at cusps $2$, $3$, $4$ and $5$" in text
 
 
 def test_a1_the_cusp_map_lemma_the_argument_rests_on_is_stated_and_proved():
@@ -331,10 +336,35 @@ FORBIDDEN_CLAIMS = (
 )
 
 
+STATEMENT = ROOT / "writing/research-statement/sections"
+# The author's first-person sentences and the collaborator note that corrects each one.  The statement
+# is the author's text: `STMT-03` (CONTRIBUTING.md) has a changed result noted beside the sentence and
+# leaves the sentence for the author to revise.  A sentence listed here is accepted only while its note
+# stands directly after it and names the theorem that corrects it.
+NOTED_SENTENCES = {
+    "I have computed that the Coble 0-cusp corresponds with cusp 2 of @fig:sterk-cusp-diagram.":
+        (r"#thm:unpolarized-cusps}", r"#thm:cusp-diagram-tco}{one over each of \(2,3,4,5\)}"),
+    "I determined that the Coble cusps correspond to \\( U\\oplus E_8^2 \\), the lattice with invariants "
+    "\\( (18, 0, 0)_1 \\) in @fig:220-cusps-diagram.":
+        ("Only the cusp over \\(2\\) maps there.", r"#thm:coble-k3-cusp-target-images}{map to \((18,2,0)_1\)}"),
+}
+
+
+def without_noted_sentences(text: str) -> str:
+    """``text`` less each author's sentence that carries its correcting note."""
+    for sentence, needles in NOTED_SENTENCES.items():
+        note = re.compile(re.escape(sentence) + r"`\\todoinline\{(.*?)\}`\{=latex\}", re.S)
+        text = note.sub(lambda m: "" if all(n.replace("\\#", "#") in m.group(1).replace("\\#", "#") for n in needles)
+                        else m.group(0), text)
+    return text
+
+
 def test_a2_no_page_anywhere_still_asserts_the_unique_correspondence():
     hits = []
     for path in list(pages()) + authored_tex():
         text = path.read_text(encoding="utf-8")
+        if STATEMENT in path.parents:
+            text = without_noted_sentences(text)
         for claim in FORBIDDEN_CLAIMS:
             if claim in text:
                 hits.append((path.relative_to(ROOT).as_posix(), claim))
@@ -355,10 +385,15 @@ def test_a2_the_restricted_semifan_page_says_cusp_2_is_where_the_chamber_occurs(
     assert "carry Coble $0$-cusps with boundary lattice $(9,9,1)_1$" in text
 
 
-def test_a2_the_research_statement_no_longer_asserts_the_unique_correspondence():
-    text = "\n".join(path.read_text(encoding="utf-8") for path in (ROOT / "writing/research-statement/sections").glob("*.md"))
-    assert "I have computed that the Coble 0-cusp corresponds with cusp 2" not in text
-    assert "does not sit over a single one of Sterk's cusps" in text
+def test_a2_the_research_statement_notes_the_correction_beside_each_claim():
+    """Each superseded first-person sentence carries its correction, and a bare one is caught."""
+    text = "\n".join(path.read_text(encoding="utf-8") for path in STATEMENT.glob("*.md"))
+    assert set(NOTED_SENTENCES) == {s for s in NOTED_SENTENCES if s in text}
+    rest = without_noted_sentences(text)
+    for sentence in NOTED_SENTENCES:
+        assert sentence not in rest, f"no correcting note beside: {sentence}"
+        assert sentence in without_noted_sentences(sentence), "an unnoted sentence passes"
+        assert sentence in without_noted_sentences(sentence + r"`\todoinline{See the book.}`{=latex}")
 
 
 def test_a2_every_computed_number_names_its_record():
@@ -378,7 +413,10 @@ def test_a2_the_cusp_vectors_printed_on_the_diagram_page_are_the_library_ones():
     text = DIAGRAM_PAGE.read_text(encoding="utf-8")
     assert "\\overline{\\alpha}_8$ | 2 | 1" not in text
     assert "y_3 = -(2\\alpha_1+3\\alpha_2+4\\alpha_3+6\\alpha_4" in text
-    assert "Sterk.selected_isotropic_vectors()" in text
+    assert "| 2 | $e'$ | 2 | 2 |" in text
+    record_name = "computations/reports/coble_672-zero-cusp-sterk-two-run.txt"
+    assert f"The two divisibilities and the reduction at each cusp are computed in `{record_name}`." in text
+    assert (ROOT / record_name) == RECORD and RECORD.exists()
 
 
 
@@ -415,6 +453,8 @@ triangleleft triangleright trianglelefteq trianglerighteq
 square blacksquare Box boxtimes ltimes rtimes
 ll gg sharp flat natural
 hline arrow cline multicolumn
+Longrightarrow Longleftrightarrow longmapsto twoheadrightarrow rightrightarrows xrightarrow
+coprod substack prime boxed tag texttt
 input include pic usepackage newtheorem theoremstyle set
 newcommand renewcommand DeclareMathOperator
 """.split())
@@ -425,7 +465,8 @@ def undefined_macros(page: pathlib.Path) -> set[str]:
     text = MACRO_CORPUS.read_text(encoding="utf-8")
     defined = set(re.findall(r"\\(?:newcommand|renewcommand)\s*\{?\\?([A-Za-z]+)", text))
     defined |= set(re.findall(r"\\DeclareMathOperator\s*\{?\\?([A-Za-z]+)", text))
-    body = page.read_text(encoding="utf-8")
+    # A raw LaTeX span reaches the PDF template alone, and `\\\\` ends a row rather than opening a macro.
+    body = re.sub(r"`[^`]*`\{=latex\}", "", page.read_text(encoding="utf-8")).replace("\\\\", " ")
     used = set(re.findall(r"\\([A-Za-z]+)", body))
     return {m for m in used if m not in defined and m not in STANDARD_MACROS}
 
