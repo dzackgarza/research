@@ -4,7 +4,7 @@ set -euo pipefail
 out="${QUARTO_PROJECT_OUTPUT_DIR:?post-render step run outside Quarto}"
 mkdir -p "${out}/category-theory"
 
-if [[ "${DOCS_LINT:-}" == 1 ]]; then
+if [[ "${DOCS_LINT:-}" == 1 || "${DOCS_PART:-}" == 1 ]]; then
     exit 0
 fi
 

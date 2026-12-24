@@ -61,7 +61,7 @@ docs-publish:
     ls -1d "$releases"/*/ | head -n -2 | while read -r old; do trash "$old"; done
     echo "docs-publish: http://lattice-research.localhost/ is serving $(find "$new" -name '*.html' | wc -l) pages from $new"
 
-[doc("Full gate, the build CI runs on every push: render the docs book twice and fail on undefined citations, unresolved cross-refs, broken anchor links, or dead external links")]
+[doc("Full gate, with the checks CI runs on every push: render the docs book twice, in parallel parts, and fail on undefined citations, unresolved cross-refs, broken anchor links, or dead external links")]
 [private]
 docs-check: docs-assets
     python3 scripts/docs_check.py
