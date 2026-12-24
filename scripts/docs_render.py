@@ -310,13 +310,24 @@ def numbers(value):
 
 
 def settled(before: dict, after: dict) -> None:
-    """Stop unless pass 2 wrote for its chapters the state that pass 1 gave it."""
+    """Stop unless pass 2 wrote for its chapters the state that pass 1 gave it.
+
+    The index of definitions repeats the text of other chapters, with its citations, only in
+    pass 2. The one reference list of the book needs the works that all chapters cite together,
+    so a work that pass 2 finds in a chapter counts when pass 1 found it in any chapter.
+    """
     changed = [
         f"{key}\n  pass 1: {json.dumps(first)}\n  pass 2: {json.dumps(second)}"
-        for kind in ("registry", "index", "entries", "cites")
+        for kind in ("registry", "index", "entries")
         for key in sorted(after[kind])
         if (first := numbers(before[kind].get(key)))
         != (second := numbers(after[kind][key]))
+    ]
+    cited = {work for works in before["cites"].values() for work in works}
+    changed += [
+        f"{key}\n  works that no chapter cites in pass 1: {json.dumps(new)}"
+        for key, works in sorted(after["cites"].items())
+        if (new := sorted(set(works) - cited))
     ]
     if changed:
         sys.exit(
