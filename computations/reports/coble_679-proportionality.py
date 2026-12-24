@@ -36,7 +36,21 @@ from fractions import Fraction
 GRAM = {"ss": Fraction(-2), "ff": Fraction(0), "sf": Fraction(1)}
 
 FIBRES = 24            # the 24 singular fibres
-YAU_ZASLOW = {1: 24}   # n_1, the number of rational curves in |L| for d = 1
+
+
+def yau_zaslow(d):
+    """n_d = [q^(d+1)] prod_{n>=1} (1 - q^n)^(-24), the rational curves in |L| when L^2 = 2d."""
+    series = [1] + [0] * (d + 1)
+    for n in range(1, d + 2):
+        for _ in range(24):
+            for power in range(n, d + 2):
+                series[power] += series[power - n]
+    return series[d + 1]
+
+
+# The genus-one coefficient is 24; for d = 1 the 324 curves lie over the bitangent lines of the branch sextic.
+assert yau_zaslow(0) == 24 and yau_zaslow(2) == 3200
+YAU_ZASLOW = {1: yau_zaslow(1)}
 
 
 def pairing(u, v):
@@ -103,7 +117,7 @@ for d in sorted(YAU_ZASLOW):
 print("The reading under which the display is true: the coefficient is (d+1)/24 itself, and")
 print("ABE22's divisor is s + (d+1)/24 (sum f_i) = s + (d+1) f, which is the polarization L.")
 print("  so the divisor whose compactification ABE22 compute is proportional to L, and not to")
-print("  the rational-curve divisor R_rc, whose class is n_d L with n_1 = 24.")
+print("  the rational-curve divisor R_rc, whose class is n_d L with n_1 = %d." % YAU_ZASLOW[1])
 print()
 print("Conclusion.  Under no reading is ABE22's divisor -- with an integer m >= 1, as their")
 print("display's 's + m sum f_i' is written -- proportional to the rational-curve divisor's")

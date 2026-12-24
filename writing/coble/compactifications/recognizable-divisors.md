@@ -176,7 +176,7 @@ An extending stable family would induce the morphism of item 3 by composition of
 
 Let $F$ be the moduli space of elliptic K3 surfaces with section $s$ and singular fibers (@def:fiber-cofiber) $f_1,\dots,f_{24}$, and let $R=s+m\sum_{i=1}^{24}f_i$ with $m\ge1$. Then the semifan (@def:semitoroidal-compactification) of the stable-pair compactification of $F$ for the divisor $R$ is the rational-curve fan $\mcf_{\mathrm{rc}}$ of [@ABE22, §4C, printed p. 14], and $\mcf_{\mathrm{rc}}$ does not coarsen the Coxeter semifan (@def:coxeter-semifan): it subdivides each chamber (@def:coxeter-semifan) of $\mcf^{\mathrm{cox}}$ by the four hyperplanes $\beta_L^\perp,\gamma_L^\perp,\beta_R^\perp,\gamma_R^\perp$ into nine cones (@def:closed-cone), and none of the four is the mirror (@not:hyperbolic-polytope-setting) of a root.
 
-On a surface of $F$ the rational curves of $|L|$ specialize to $s+(d+1)f$, so the rational-curve divisor of $F_{2d}$ restricts on this locus to $n_d\bigl(s+\frac{d+1}{24}\sum_i f_i\bigr)$, proportional to $R$ [@ABE22, Intro.].
+On a surface of $F$ the rational curves of $|L|$ specialize to $s+(d+1)f$, so the rational-curve divisor of $F_{2d}$ restricts on this locus to $n_d\bigl(s+\frac{d+1}{24}\sum_i f_i\bigr)$ [@ABE22, Intro.]. This is a multiple of $R$ exactly when $m=(d+1)/24$.
 :::
 
 ::: {.proof}
@@ -193,7 +193,7 @@ $$
 $$
 as [@ABE22, §4C, printed p. 14] prints them, and by the symmetry exchanging the two ends of the diagram $\gamma_R^2=-4$ and $\beta_R^2=-8$. The vectors $(1,2,-1)$ and $(1,-1)$ in the simple roots are primitive (@def:primitive-embedding), and a primitive integral vector proportional to a root has square $-2$; so none of the four is a multiple of a root and their mirrors are not mirrors of roots. The four hyperplanes cut the interior of the chamber, so $\mcf_{\mathrm{rc}}$ strictly refines $\mcf^{\mathrm{cox}}$ and (W) fails.
 
-The proportionality is [@ABE22, Intro.]: "each curve $C_i$ specializes to a sum of the section $s$ and $d+1$ singular fibers", so $R\equiv n_d\bigl(s+\frac{d+1}{24}\sum_i f_i\bigr)$, "which is proportional to $s+m\sum_{i=1}^{24}f_i$".
+The restriction is [@ABE22, Intro.]: "each curve $C_i$ specializes to a sum of the section $s$ and $d+1$ singular fibers", so the rational-curve divisor is numerically $n_d\bigl(s+\frac{d+1}{24}\sum_i f_i\bigr)$. The coefficient of $s$ in $R$ is $1$, so this class is a multiple of $R=s+m\sum_i f_i$ only for $m=(d+1)/24$, that is $d=24m-1$ when $m$ is an integer. For example, at $d=1$, where $n_1=324$, it is $324s+648f$, which is not proportional to $s+24mf$ for any integer $m\ge1$ (`computations/reports/coble_679-proportionality-run.txt`).
 :::
 
 ::: {.proposition #prop:recognizability-restricts title="Recognizability under a specified lattice-polarization restriction"}
