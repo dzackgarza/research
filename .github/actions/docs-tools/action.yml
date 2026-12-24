@@ -1,0 +1,30 @@
+name: Document tools
+description: >-
+  Quarto, pandoc, uv, the pandoc-config checkout and the staged assets that the
+  documentation book needs. The versions of Quarto and pandoc are those of the research
+  image (dzackgarza/sage, docker/research-environment.Dockerfile).
+runs:
+  using: composite
+  steps:
+    - uses: quarto-dev/quarto-actions/setup@8a96df13519ee81fd526f2dfca5962811136661b # v2.2.0
+      with:
+        version: 1.11.9
+    - uses: pandoc/actions/setup@ae312111f8aecde13e11672badd8c90a26b036c0 # v1.1.1
+      with:
+        version: "3.14"
+    - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+    - name: Install pdftoppm
+      shell: bash
+      run: command -v pdftoppm || { sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils; }
+    - name: Provision shared Pandoc filters
+      shell: bash
+      run: git clone --depth 1 https://github.com/dzackgarza/pandoc-config "$HOME/.pandoc"
+    - name: Stage the bibliography, the MathJax macros and the figures
+      # From the pandoc-config clone above, the same way `just docs-assets` takes them
+      # from ~/.pandoc. Fetching the bib over raw.githubusercontent instead let CI read
+      # a different revision than the filters beside it.
+      shell: bash
+      run: |
+        cp "$HOME/.pandoc/bib/references.bib" writing/.assets/references.bib
+        cp "$HOME/.pandoc/templates/css/mathjax-macros.html" writing/.assets/mathjax-macros.html
+        python3 scripts/docs_figures.py

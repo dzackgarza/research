@@ -65,10 +65,12 @@ def test_the_sextic_identification_is_a_proved_statement():
 
 def test_the_corollary_points_at_the_proved_identification():
     text = page_text(LATTICES)
-    start = text.index("#cor:gamma-co-inclusions")
-    body = text[start:text.index("\n:::", start)]
-    assert "@thm:gamma-co-sextic-group" in body
-    assert "\\subsetneq" in body
+    corollary = _blocks(text)["cor:gamma-co-inclusions"]
+    assert "@thm:gamma-co-is-stable" in corollary
+    assert "relative index $10!$" in corollary
+    assert "@thm:gamma-co-is-the-stack-monodromy" in corollary
+    theorem = _blocks(text)["thm:gamma-co-sextic-group"]
+    assert "\\widetilde\\Orth^+(T_\\Co)\\subsetneq\\Gamma_{10A_1}\\subsetneq\\Orth^+(T_\\Co)" in theorem
 
 
 def _run_all() -> int:

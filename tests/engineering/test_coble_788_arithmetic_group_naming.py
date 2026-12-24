@@ -1,11 +1,15 @@
-"""research#788: the monodromy group is never identified with the arithmetic one.
+"""research#788: the monodromy group is never identified with the full restricted stabilizer.
 
-``thm:coble-monodromy-versus-enriques`` proves ``Gamma_{Co,2} <= R_gent cap O^+`` and
-refutes the equality ``Gamma_{Co,2} = R_gent``; the reverse inclusion is
-``qst:coble-monodromy-equality`` and is open.  A page that writes the equality says
-something false about the monodromy group, and a set or a count computed through it is
-the arithmetic group's.  The equality is allowed on a line that itself refutes it or
-asks it, and nowhere else.
+``thm:gamma-co-is-the-stack-monodromy`` proves ``Gamma_{Co,2} = R_gent cap O^+(T_Co)``.
+The restricted stabilizer ``R_gent = rho-bar^{-1}(P)`` itself is larger: a reflection in a
+vector of square two lies in it and exchanges the period components, so the index is two
+(``thm:coble-monodromy-versus-enriques(2),(3)``).  A page that writes
+``Gamma_{Co,2} = R_gent`` without the positive part says something false about the
+monodromy group, and a set or a count computed through it is the larger group's.
+
+The first version of this file was written while the reverse inclusion was the open
+question ``qst:coble-monodromy-equality``.  That question is answered, its label is gone,
+and the cases below require the proved equality in its place.
 
 Run: python3 tests/engineering/test_coble_788_arithmetic_group_naming.py
 """
@@ -23,9 +27,9 @@ PAGE = WRITING / "coble/lattices-and-moduli/the-heegner-line-and-the-coble-arith
 
 IDENTITY = re.compile(
     r"\\Gamma_\{\\Co,2\}\s*=\s*"
-    r"(?:\\bar\\rho\^\{-1\}\(P\)|R_\{\\gent\}(?!\\intersect))")
+    r"(?:\\bar\\rho\^\{-1\}\(P\)|R_\{\\gent\})(?!\s*\\(?:intersect|cap)\s*(?:\\Orth|O)\^\+|\^\{?\+)")
 
-REFUTING = ("is false", "qst:coble-monodromy-equality", r"\neq", "refut")
+REFUTING = ("is false", r"\neq", "refut")
 
 
 def conditional_sites() -> list[str]:
@@ -48,13 +52,27 @@ def test_no_page_identifies_the_monodromy_group_with_the_arithmetic_one():
     assert not sites, sites
 
 
-def test_the_page_keeps_the_containment_and_the_question():
-    """The corrected form the pages owe: the containment of item (4), and the question."""
-    text = page_text(PAGE)
-    assert "\\Gamma_{\\Co,2}\\subseteq R_{\\gent}\\intersect\\Orth^+(T_\\Co)" in text
-    assert "@qst:coble-monodromy-equality" in text
+def test_the_identity_guard_separates_the_positive_part():
+    for false in (r"\Gamma_{\Co,2}=R_{\gent}$", r"\Gamma_{\Co,2} = \bar\rho^{-1}(P)$",
+                  r"\Gamma_{\Co,2}=R_{\gent}, of index"):
+        assert IDENTITY.search(false), false
+    for proved in (r"\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T_\Co)", r"\Gamma_{\Co,2}=R_{\gent}^{+}",
+                   r"\Gamma_{\Co,2}=\bar\rho^{-1}(P)\intersect\Orth^+(T_\Co)"):
+        assert not IDENTITY.search(proved), proved
 
 
+def test_the_pages_state_the_containment_the_equality_and_the_index():
+    lattices = page_text(LATTICES)
+    assert "\\Gamma_{\\Co,2}\\subseteq R_{\\gent}\\cap\\Orth^+(T_\\Co)" in lattices
+    assert "3. $\\Gamma_{\\Co,2}\\ne R$." in lattices
+    assert "$R=H\\sqcup s_\\zeta H$, $[R:H]=2$" in lattices
+    assert "\\Gamma_{\\Co,2}=R_{\\gent}\\cap\\Orth^+(T_\\Co)" in page_text(CONSTRUCTION)
+    for path in (*chapters(LATTICES), *chapters(CONSTRUCTION), *chapters(PAGE), KSBA):
+        assert "qst:coble-monodromy-equality" not in path.read_text(), path.name
+
+
+LATTICES = WRITING / "coble/lattices-and-moduli/lattices"
+CONSTRUCTION = WRITING / "coble/lattices-and-moduli/moduli-construction"
 KSBA = WRITING / "coble/stable-limits/ksba.md"
 
 
@@ -64,45 +82,72 @@ def test_no_prose_says_the_monodromy_group_is_the_restricted_stabilizer():
         text = path.read_text()
         assert "$\\Gamma_{\\Co,2}$ is the restricted stabilizer" not in text, path.name
         assert "\\Gamma_{\\Co,2} is the restricted stabilizer" not in text, path.name
-    assert "$R_{\\gent} = \\bar\\rho^{-1}(P)$ is the restricted stabilizer" in page_text(PAGE)
+    ksba = KSBA.read_text()
+    assert "The group $\\Gamma_{\\Co,2}$ is not this full stabilizer" in ksba
+    assert "The full two-component stabilizer is not the monodromy group." in ksba
 
 
 def test_no_page_infers_membership_in_the_monodromy_group():
-    """A lattice computation places an element in R_gent, not in Gamma_{Co,2}.
+    """A lattice computation places an element in R_gent; Gamma_{Co,2} needs the orientation too.
 
-    The witnesses at cusp 5 are isometries fixing delta and preserving the discriminant
-    decomposition, that is elements of Gent, and thm:coble-monodromy-versus-enriques(3),(4)
-    refute the equality with Gamma_{Co,2} and prove only the containment; the reverse
-    inclusion is qst:coble-monodromy-equality.  So a page may not read membership in R_gent
-    as membership in Gamma_{Co,2}; the only remaining use is the definitional action.
+    The transporter at cusp 5 is an isometry fixing delta and preserving the discriminant
+    decomposition, that is an element of Gent, so its restriction lies in R_gent.  It lies in
+    Gamma_{Co,2} = R_gent cap O^+ only because it also fixes an oriented positive plane, and
+    the page has to give that second step.
     """
     text = KSBA.read_text()
     for phrase in ("form-preserving, in $\\Gamma_{\\Co,2}$",
                    "places in $\\Gamma_{\\Co,2}$",
                    "returns an element of $\\Gamma_{\\Co,2}$",
-                   "The membership test in $\\Gamma_{\\Co,2}$",
-                   "lies in $\\Gamma_{\\Co,2}$"):
+                   "The membership test in $\\Gamma_{\\Co,2}$"):
         assert phrase not in text, phrase
-    assert "$\\Gamma_{\\Co,2}$ acts on $T_\\Co$" in text
+    proof = text[text.index("#prop:coble-root-orbits-cusp-five"):]
+    assert "and its restriction to $T$ lies in $R_{\\gent}$" in proof
+    assert "The oriented positive plane they span is fixed pointwise." in proof
+    assert "Thus $A|_T\\in R_{\\gent}\\cap\\Orth^+(T)$." in proof
 
 
 def test_the_cusp_five_orbits_are_the_arithmetic_groups():
-    """The cusp-5 witnesses lie in R_gent; a positive R-relation does not descend to Gamma_{Co,2}.
+    """The cusp-5 orbits are computed for R_gent and for its positive part separately.
 
-    thm:coble-monodromy-versus-enriques(4) gives Gamma_{Co,2} <= R_gent cap O^+ and (3)
-    refutes the equality, so R_gent-equivalence of roots 13 and 14 says nothing about
-    their Gamma_{Co,2}-orbits.  The negative pair (12,13) is decided in the larger group
-    and hence in the smaller, which is what makes thm:no-moduli-loss's hypothesis met.
+    A positive R_gent-relation does not descend to a subgroup by itself; the transporter of
+    roots 13 and 14 is orientation-preserving, so the relation holds in Gamma_{Co,2}.  The
+    negative relation (12,13) is decided in the larger group and hence in the smaller.
     """
     text = KSBA.read_text()
-    forbidden = ("$13$ and $14$ lie in one $\\Gamma_{\\Co,2}$-orbit",
-                 "$13$ and $14$ are $\\Gamma_{\\Co,2}$-equivalent",
-                 "two $\\Gamma_{\\Co,2}$-orbits, $\\{13,14\\}$",
-                 "form one $\\Gamma_{\\Co,2}$-orbit")
-    hits = [f for f in forbidden if f in text]
-    assert not hits, hits
-    assert "$R_{\\gent}$-equivalent" in text
-    assert "$R_{\\gent}$-orbits" in text
+    statement = text[text.index("#prop:coble-root-orbits-cusp-five"):]
+    statement = statement[:statement.index("\n:::")]
+    assert "the orbits for $R_{\\gent}$ are $\\{12\\}$ and $\\{13,14\\}$" in statement
+    assert ("The same partition holds for $R_{\\gent}\\cap\\Orth^+(T)$, hence for the actual "
+            "$\\Gamma_{\\Co,2}$ by @thm:gamma-co-is-the-stack-monodromy") in statement
+    assert "**An orientation-preserving transporter.**" in text
+
+
+def test_the_cusp_five_transporter_has_the_stated_properties():
+    """The matrix printed on the page, multiplied out."""
+    text = KSBA.read_text()
+    block = text[text.index("**An orientation-preserving transporter.**"):]
+    rows = re.search(r"\\begin\{pmatrix\}\n(.*?)\n\\end\{pmatrix\}", block, re.S).group(1)
+    a = [[int(x) for x in row.removesuffix("\\\\").split("&")] for row in rows.splitlines()]
+    assert len(a) == 12 and all(len(row) == 12 for row in a)
+
+    def apply(v):
+        return [sum(x * y for x, y in zip(row, v)) for row in a]
+
+    def vector(name):
+        entries = re.search(re.escape(name) + r"&=\(([-\d,]+)\)\^t", text).group(1)
+        return [int(x) for x in entries.split(",")]
+
+    delta = [1, -1] + [0] * 10
+    eta, r12, r13, r14 = map(vector, ("\\eta", "r_{12}", "r_{13}", "r_{14}"))
+    assert [apply(apply(row)) for row in ([int(i == j) for j in range(12)] for i in range(12))] == \
+        [[int(i == j) for j in range(12)] for i in range(12)]
+    assert apply(delta) == delta and apply(eta) == eta
+    assert apply(r13) == r14 and apply(r14) == r13
+    quadratic = [(v[2] % 2) * (v[3] % 2) for v in (r12, r13, r14)]
+    assert quadratic == [1, 0, 0]
+    for p in ([1, 1] + [0] * 10, [0, 0, 5, 3, 0, 6, 6, 10, 8, 6, 4, 2]):
+        assert apply(p) == p
 
 
 def test_no_page_infers_r_gent_from_the_full_stabilizer():
@@ -120,20 +165,25 @@ def test_no_page_infers_r_gent_from_the_full_stabilizer():
                    "that is in $R_{\\gent}$",
                    "and preserving both summands, so its restriction"):
         assert phrase not in text, phrase
-    assert "\\ker\\rho_{T_\\En}\\subseteq\\gent" in text or "\\ker\\rho\\subseteq\\gent" in text
+    assert "An isometry of $T_\\En$ fixing $\\delta$ and $\\eta_5$ need not lie in $\\gent$." in text
+    assert ("the discriminant action preserves both marked summands, so $A\\in\\gent$ by "
+            "@prop:sterk-group-identification(2)") in text
+    assert "the discriminant kernel, which is contained in $\\gent$ by @prop:sterk-group-identification(2)" in text
 
 
 def test_no_page_reads_discriminant_triviality_as_monodromy_membership():
-    """ker(rho-bar) <= R_gent is proved (prop:gamma-co-images(3)); Gamma_{Co,2} >= ker is not.
+    """ker(rho-bar) <= R_gent (prop:gamma-co-images(3)), but ker(rho-bar) is not in Gamma_{Co,2}.
 
-    The reverse inclusion is qst:coble-monodromy-equality, so a page may not infer that an
-    isometry acting trivially on A_{T_Co} lies in Gamma_{Co,2}.  What it may infer is
-    membership in R_gent, and then membership in Gamma_{Co,2} only by the containment of
-    thm:coble-monodromy-versus-enriques(4), which runs the other way.
+    The reflection in a vector of square two is discriminant-trivial and exchanges the
+    period components.  So a page may pass from trivial discriminant action to
+    Gamma_{Co,2} only together with preservation of the period component.
     """
     text = KSBA.read_text()
     assert "so $s_m\\in\\Gamma_{\\Co,2}$" not in text
-    assert "$s_m\\in\\ker\\bar\\rho\\subseteq R_{\\gent}$" in text
+    assert ("so it preserves the period component. Thus it belongs to the stable positive "
+            "subgroup, hence to $\\Gamma_{\\Co,2}$") in text
+    assert ("A reflection $s_\\zeta$ in a vector of square two belongs to $\\ker\\bar\\rho\\subset R$ "
+            "but exchanges the period components") in page_text(LATTICES)
 
 
 def test_the_shear_is_placed_in_the_arithmetic_group_corpus_wide():
@@ -153,62 +203,57 @@ def test_the_shear_is_placed_in_the_arithmetic_group_corpus_wide():
     assert not sites, sites
 
 
-def test_root_reflections_are_split_by_the_square_at_552():
-    """A lattice reflection is discriminant-trivial only for w^2 = -2.
+def test_root_reflections_are_split_by_the_square():
+    """A lattice reflection is discriminant-trivial by integrality only for w^2 = -2.
 
     The coefficient 2(x*,w)/(w,w) is integral when w^2 = -2 and a half-integer in general
     when w^2 = -4, so only the (-2)-roots lie in ker(rho_{T_En}) by integrality; the
-    (-4)-roots are placed in Gent by a summand test, and the page must say which is which.
+    lift-dependence of the (-4)-roots is a separate criterion, and the page must say which
+    is which.
     """
     text = KSBA.read_text()
     assert "moves every dual vector by an integral multiple of that vector" not in text
-    assert "$w^2=-2$" in text and "$w^2=-4$" in text
+    assert "a $(-2)$ vector $\\alpha$ of $\\ten$ has $s_\\alpha(x) = x + (x, \\alpha)\\alpha$" in text
+    assert ("the lift-dependence that @lem:sterk-reflection-lift-criterion(3) records for the "
+            "printed $(-4)$ roots at cusps $2$, $3$ and $4$") in text
 
 
-def test_no_page_asserts_non_membership_that_is_the_open_question():
-    """The reverse inclusion is qst:coble-monodromy-equality, so neither membership nor its
-    negation of a discriminant-trivial element in Gamma_{Co,2} is available."""
+def test_the_former_question_is_answered_the_same_way_on_every_page():
     text = KSBA.read_text()
     assert "and not in $\\Gamma_{\\Co,2}$" not in text
-    assert "@qst:coble-monodromy-equality and is not asserted either way" in text
+    assert "is not asserted either way" not in text
+    assert ("$\\Gamma_{\\Co,2}=R_{\\gent}\\cap\\Orth^+(T)\\subset\\Gamma_\\Co=\\Orth^+(T)$ by "
+            "@thm:gamma-co-is-the-stack-monodromy") in text
 
 
 REGISTER = WRITING / "open-questions.md"
 RS_SECTIONS = WRITING / "research-statement/sections"
 
 
-def test_the_register_row_names_the_arithmetic_group_for_the_cusp_five_orbits():
-    """The volume's own summary row must use the route its research statement uses.
-
-    ResearchStatement names the lattice group R_gent for the cusp counts and sends the
-    passage to Gamma_Co and Gamma_{Co,2} to qst:coble-monodromy-equality.  The register row
-    for the KSBA comparison has to do the same: a positive relation proved in R_gent does
-    not descend to Gamma_{Co,2}, and the row once said that it did.
-    """
-    row = [l for l in REGISTER.read_text(encoding="utf-8").splitlines()
-           if "no-moduli-loss" in l or "no_moduli_loss" in l][0]
-    assert "the $\\Gamma_{\\Co,2}$-orbits at cusp $5$ are decided" not in row
-    assert "the $R_{\\gent}$-orbits at cusp $5$ are decided" in row
-    assert "are one $\\Gamma_{\\Co,2}$-orbit by an explicit integral isometry" not in row
-    assert "are one $R_{\\gent}$-orbit by an explicit integral isometry" in row
-    assert "@qst:coble-monodromy-equality" in row
+def test_the_register_keeps_only_the_stable_pair_half_of_the_cusp_five_question():
+    """The root orbits at cusp 5 are decided (prop:coble-root-orbits-cusp-five), so the register
+    may list only the comparison of the stable pairs, and may not call the orbits open."""
+    rows = [l for l in REGISTER.read_text(encoding="utf-8").splitlines()
+            if "no-moduli-loss" in l or "no_moduli_loss" in l]
+    assert len(rows) == 1, rows
+    assert "Decorated stable-pair separation at cusp five" in rows[0]
+    assert "@qst:cusp-five-stable-pairs" in rows[0]
+    assert "orbit" not in rows[0]
 
 
-def test_the_volume_sends_each_group_to_its_own_question():
-    """Gamma_Co and Gamma_{Co,2} are different groups with different open questions.
+def test_the_volume_names_each_group_by_its_own_statement():
+    """Gamma_Co and Gamma_{Co,2} are different groups, and both are determined.
 
-    Gamma_{Co,2}'s relation to R_gent cap O^+ is qst:coble-monodromy-equality; Gamma_Co's
-    relation to Otilde^+(T_Co) is conj:gamma-co-stable, and the cusp diagram's passage for
-    Gamma_Co is not the degree-two question.  A summary page that sends both to one question
-    misstates Gamma_Co's status, and the register row may not call the orbit question closed.
+    Gamma_Co = O^+(T_Co) and Gamma_{Co,2} = R_gent cap O^+(T_Co).  No page of the book and no
+    section of the research statement may still send either group to the question it
+    replaced, or name the stable group Otilde^+(T_Co) as a conjectural value of Gamma_Co.
     """
     rs = "\n".join(path.read_text() for path in RS_SECTIONS.glob("*.md"))
-    assert ("the passage to \\( \\Gamma_{\\Co} \\) and \\( \\Gamma_{\\Co,2} \\) is "
-            "@qst:coble-monodromy-equality") not in rs
-    assert "@conj:gamma-co-stable" in rs
-    row = [l for l in REGISTER.read_text(encoding="utf-8").splitlines()
-           if "no-moduli-loss" in l or "no_moduli_loss" in l][0]
-    assert "what is open there is the identification step and not the orbit" not in row
+    book = "\n".join(p.read_text(encoding="utf-8") for p in (WRITING / "coble").rglob("*.md"))
+    for label in ("qst:coble-monodromy-equality", "conj:gamma-co-stable"):
+        assert label not in rs and label not in book, label
+    assert "R_{\\gent}\\cap\\Orth^+(T_{\\Co})" in rs
+    assert "\\Gamma_\\Co=\\Orth^+(T_\\Co)" in page_text(CONSTRUCTION)
 
 
 def _run_all() -> int:

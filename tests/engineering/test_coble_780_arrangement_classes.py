@@ -1,13 +1,14 @@
-"""Red test first: which classes gamma cut the discriminant, and which can matter.
+"""Which projected roots cut the discriminant of the nodal-sextic family.
 
-lem:d2-vanishing-reflections shows H_T is strictly larger than the square-(-2)
-arrangement (the isotropic class e-perp).  This lemma classifies the gamma that occur
-(gamma = 2s with lambda = 2t in L and lambda^2 + gamma^2 = -8).  It once used the Hodge
-index theorem on the orthogonal complement of the class H to conclude that the classes
-with gamma^2 >= 0 cannot carry monodromy of the family, because every algebraic class
-orthogonal to the ample H has negative square.  H = f^*O(1) is nef and NOT ample
-(H.l_i = 0 for the ten nonzero (-2)-curves l_i = f^*E_i), so that step is withdrawn and
-this file pins the correction: no exclusion of the components with gamma^2 >= 0.
+lem:d2-arrangement-classes writes a root r orthogonal to H and outside L as
+r = (lambda + gamma)/2, with lambda = sum n_i l_i in L and gamma in Q = T_Co, so
+gamma^2 = -8 + 2 sum n_i^2.  A gamma cuts the type IV domain exactly when gamma^2 < 0,
+so only the norms -8, -6, -4 and -2 give hyperplanes there.
+
+An earlier version excluded gamma^2 >= 0 with the Hodge index theorem for an ample H.
+H is nef and not ample (H.l_i = 0 for the ten (-2)-curves l_i), so that argument is not
+available.  The signature argument that replaced it uses no positivity of H, and this
+file requires it.
 """
 
 from __future__ import annotations
@@ -31,25 +32,43 @@ def _block(text: str, label: str) -> str:
 
 def test_the_classes_are_classified():
     body = _block(page_text(LA), LEMMA)
-    assert "\\sum_i n_i^2" in body or "\\Sigma" in body
-    assert "-8" in body
+    assert "\\gamma^2=-8+2\\sum_{i=1}^{10} n_i^2" in body
+    assert "\\lambda=\\sum_i n_i\\ell_i" in body
+    assert "only the projected norms $-8,-6,-4,-2$ can give hyperplanes" in body
+
+
+def test_the_four_norms_are_the_negative_ones():
+    norms = {-8 + 2 * n for n in range(20)}
+    assert sorted(n for n in norms if n < 0) == [-8, -6, -4, -2]
 
 
 def test_the_ample_hypothesis_is_not_misused():
-    """The lemma once excluded the components with gamma^2 >= 0 by the Hodge index
-    theorem for an ample class.  H is nef and not ample (H.l_i = 0), so that step is
-    withdrawn and the guard pins the correction."""
+    """The classes with gamma^2 >= 0 are excluded by the signature (2,n) of the period
+    space, and not by the Hodge index theorem for H, which is nef and not ample."""
     text = page_text(LA)
     body = _block(text, LEMMA)
-    assert "not** ample" in body or "nef and" in body
-    assert "not* excluded" in body or "not excluded" in body
+    assert "A nonempty intersection with the type IV domain requires $\\gamma^2<0$" in body
+    assert "ample" not in body
+    proof = _proof(text, LEMMA)
+    assert "can be perpendicular to a positive-definite two-plane if and only if its square is negative" in proof
+    assert "An isotropic projected vector therefore has no perpendicular period in the domain" in proof
+    assert "Hodge index" not in proof and "ample" not in proof
+
+
+def _proof(text: str, label: str) -> str:
+    rest = text[text.index("#" + label):]
+    rest = rest[rest.index("::: {.proof}"):]
+    return rest[:rest.index("\n:::")]
 
 
 def test_the_generated_subgroup_stays_in_the_stable_group():
+    """The short-root reflections lie in the stable positive group; the arrangement has
+    further mirrors, so the short roots alone do not describe it."""
     text = page_text(LA)
-    body = _block(text, LEMMA)
-    assert "W(T_\\Co)" in body
-    assert "\\widetilde\\Orth^+(T_\\Co)" in body
+    assert "strictly larger than, the short-root arrangement of $Q$" in _block(text, LEMMA)
+    roots = _block(text, "lem:d2-vanishing-reflections")
+    assert "The short-root reflection $s_\\delta$ belongs to the stable positive group" in roots
+    assert "The full short-root group $W(Q)$ is contained in the integral monodromy" in roots
 
 
 def _run_all() -> int:

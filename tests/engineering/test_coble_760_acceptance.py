@@ -52,8 +52,11 @@ def test_item_1_the_page_states_the_verdict() -> None:
     """Item 1: the smallest input is the theorem's own statement."""
     theorem = block("thm:face-irrelevant-marking")
     assert ".theorem" in theorem
-    assert "irrelevant" in theorem and "one and the same cone" in theorem
-    assert "12" in theorem and "13" in theorem and "14" in theorem
+    assert "cuts the same cone of the restricted semifan" in theorem
+    assert "does not depend on which irrelevant root $r$ is" in theorem
+    assert "at cusp $5$ his labels $12$, $13$ and $14$" in theorem
+    assert ("$$\\mathfrak{f}(r_{12}) = \\mathfrak{f}(r_{13}) = \\mathfrak{f}(r_{14}) "
+            "= \\mathfrak{C}_5^{\\mathrm{gen}} .$$") in theorem
 
 
 def test_item_2_every_step_is_cited_at_a_printed_page() -> None:
@@ -63,9 +66,9 @@ def test_item_2_every_step_is_cited_at_a_printed_page() -> None:
         "Def. 5.4, printed p. 611",
         "Lemma 5.5, printed p. 611",
         "Lemma 5.6, printed p. 611",
-        "Lemma 5.8, printed p. 611",
+        "Lemma 5.8, p. 611",
         "Lemma 5.2, printed p. 610",
-        "Lemma 3.10, printed p. 594",
+        "Lemma 3.10, p. 594",
         "Fig. 5, printed p. 592",
         "§5.2, printed p. 610",
     ):
@@ -73,19 +76,24 @@ def test_item_2_every_step_is_cited_at_a_printed_page() -> None:
 
 
 def test_item_3_the_conjecture_is_corrected_not_proved() -> None:
-    """Item 3: what the issue names is a theorem on the quotient side, and its residual is named.
+    """Item 3: the arithmetic half is a theorem and the stable-pair half is a question.
 
-    #759 renamed the statement: the quotient-side injection is thm:no-moduli-loss, proved, and the
-    form that names the KSBA boundary is conj:ksba_semitoroidal_comparison's.  What the theorem must
-    still carry is the curve that supplies the marking, the face that does not, and the operation
-    the boundary form needs and the library lacks.
+    thm:no-moduli-loss now states only the partition of the admissible roots into orbits and
+    the map that forgets the root.  Whether the stable pair recovers the orbit is
+    conj:no_moduli_loss, which keeps both directions of the original equivalence, and its
+    cusp-five case is qst:cusp-five-stable-pairs.
     """
     statement = block("thm:no-moduli-loss")
     assert ".theorem" in statement
-    assert "contracted" in statement                        # the curve that supplies the marking
-    assert "no face can" in statement                       # what the face does and does not give
-    assert any(t in statement for t in ("limit-pair", "stable_pairs", "no operation in the library",
-                                        "cannot be computed")), statement[:200]
+    assert "exactly two orbit classes $\\{12\\}$ and $\\{13,14\\}$" in statement
+    assert "to the same unmarked Baily--Borel zero-cusp" in statement
+    question = block("conj:no_moduli_loss")
+    assert ".question" in question
+    assert "\\Longleftrightarrow" in question and "includes both directions" in question
+    assert "whether root transport induces an isomorphism of the stable pairs" in question
+    cusp_five = block("qst:cusp-five-stable-pairs")
+    assert "whether different root orbits can give isomorphic stable pairs" in cusp_five
+    assert "The additional-root realization and the required component-stratum intersection remain unproved." in cusp_five
 
 
 def test_item_3_the_lean_route_and_its_blocker() -> None:
@@ -171,35 +179,25 @@ def test_item_3_the_statement_cannot_be_expressed() -> None:
     assert "no face lattice of a fan to coarsen" in record.read_text(encoding="utf-8")
 
 
-def test_item_3_beneath_the_library_the_statement_is_unstatable() -> None:
-    """Item 3, second input: the marking the conjecture reads off the contracted curve.
+def test_item_3_the_two_markings_are_defined_and_the_chamber_dictionary_is_open() -> None:
+    """Item 3, second input: which class a marking is.
 
-    The corrected conjecture reads the marking off the contracted (-4)-curve, and doing so needs an
-    identification of that curve with a class of the boundary lattice.  #759 and #760 recorded that
-    gap as `warn:coble-marking`, and the page said the marking "has no referent yet".  A later turn
-    built the identification instead: `def:coble-marking-dictionary` with
-    `prop:coble-marking-class-is-heegner` gives the class of the contracted curve as the Heegner
-    vector, one class at every degeneration at a marked cusp, so the marking has the referent it was
-    said to lack.  What stays true is the narrower warning, that no source pairs a *simple root of
-    the chamber* with a curve of the Coble surface.  This test now holds both halves: the warning is
-    still cited and still says what it says, and the theorem names the dictionary that replaced it.
+    Three objects were once one word.  The class of the contracted (-4)-curve is the Heegner
+    vector (prop:coble-marking-class-is-heegner); an additional root is lattice data with a
+    monodromy condition (def:coble-additional-root-marking); and a dictionary between the nine
+    chamber roots and curve classes is what warn:coble-marking still asks for.
     """
-    page_text = page()
-    assert "@warn:coble-marking" in page_text, "the page no longer cites the warning it corrects"
-    # the conjecture's body still reads unconditionally, so its referent has to be named inside the
-    # same block: the object it names now exists, and where it comes from has to be said there
-    conj_block = block("thm:no-moduli-loss")
-    assert "determines its marked Coble root" in conj_block
-    assert "def:coble-marking-dictionary" in conj_block, "the referent of the marking is not named"
-    assert "no referent" not in conj_block, "the page still says the marking has no referent"
+    branch = block("prop:coble-marking-class-is-heegner")
+    assert "The nearby vanishing class is primitive, has square $-2$" in branch
+    assert "$\\nu_\\xi=\\pm\\delta$" in branch
+    extra = block("def:coble-additional-root-marking")
+    assert "(\\exp N-1)w\\in I" in extra and "w^2=-2" in extra
+    assert "The monodromy condition is a lattice condition; realization requires" in block("conj:no_moduli_loss")
     marking = (ROOT / "writing/coble/cusp-correspondence/cusp-diagram-calculations.md").read_text(encoding="utf-8")
-    warn_block = marking[marking.index("#warn:coble-marking"):]
-    warn_block = warn_block[:warn_block.index("\n:::")] if "\n:::" in warn_block else warn_block[:4000]
-    joined = " ".join(warn_block.split())
-    assert "no dictionary from the nine roots" in joined
-    assert "cusp marking" in joined
-    assert "the sources read supply none" in " ".join(marking.split()) or \
-           "the sources read give no dictionary" in joined
+    warning = marking[marking.index("#warn:coble-marking"):]
+    warning = warning[:warning.index("\n:::")]
+    assert "must identify the nine simple roots of the chamber with the relevant curve classes" in warning
+    assert "This dictionary is not supplied by the lattice chamber" in warning
 
 
 def test_item_3_the_cusp_marking_is_in_no_source_held_here() -> None:
@@ -283,36 +281,46 @@ def test_item_3_the_marking_is_absent_from_the_whole_corpus() -> None:
     assert "DZ01 (dolgachev-zhang 2001)" in close.read_text(encoding="utf-8")
 
 
-def test_item_3_the_vacuity_claim_is_withdrawn_and_the_pair_named() -> None:
-    """Item 3: the vacuity theorem of bdb78a77ce is withdrawn, and the page names the open pair.
+def _cusp_five_vectors() -> dict[str, list[int]]:
+    """The cusp vector and the three roots, read off the page's displayed coordinates."""
+    shown = block("prop:coble-root-orbits-cusp-five")
+    text = page()
+    proof = text[text.index(shown) + len(shown):]
+    proof = proof[:proof.index("\n:::", proof.index("{.proof}"))]
+    found = dict(re.findall(r"(\\eta|r_\{1[234]\})&=\(([-\d,]+)\)\^t", proof))
+    return {name: [int(x) for x in row.split(",")] for name, row in found.items()}
 
-    That commit argued that the three admissible roots at cusp 5 are one Gamma_Co,2-orbit and that
-    conj:no_moduli_loss therefore holds vacuously.  The argument failed on membership in Gent: the
-    12 <-> 13 witness is an integral isometry of T_En fixing delta and eta_5, but it does not
-    preserve the two summands of A_{T_En}, so it is not in Gent = rho^{-1}(M) and proves only an
-    O(T_En)-orbit (computations/reports/coble_760-gent-membership-run.txt).  The page must carry
-    that withdrawal in place of the theorem, and it must not claim the hypothesis is never met.
+
+def test_item_3_the_vacuity_claim_is_withdrawn_and_the_pair_named() -> None:
+    """Item 3: an O(T_En)-witness is not a Gent-witness, and the page says which pair is which.
+
+    A withdrawn theorem argued that the three admissible roots at cusp 5 are one orbit, so that
+    the recovery statement would hold vacuously.  Its 12 <-> 13 witness does not preserve the two
+    summands of A_{T_En} (computations/reports/coble_760-gent-membership-run.txt).
     """
     text = page()
     assert "#thm:no-moduli-loss-vacuous}" not in text, "the withdrawn theorem is still declared"
+    assert "holds vacuously" not in text
     warning = block("warn:no-moduli-loss-vacuity")
-    for step in ("bdb78a77ce", "coble_760-gent-membership-run.txt", "@AEGS25, Def. 2.6",
-                 "@Ste91, Prop. 2.7", "13\\leftrightarrow14"):
+    for step in ("need not lie in $\\gent$", "coble_760-gent-membership-run.txt",
+                 "@AEGS25, Def. 2.6", "@Ste91, Prop. 2.7", "fails this condition",
+                 "excludes every $\\Gamma_{\\Co,2}$-transporter between $12$ and $13$",
+                 "the orbit partition is $\\{12\\},\\{13,14\\}$"):
         assert step in warning, step
-    conj_block = block("thm:no-moduli-loss")
-    assert "Not vacuous" in conj_block
-    assert "Settled, vacuously" not in conj_block
-    assert "holds vacuously: the marking is unique" not in text
-    # the pair is named in the remark and is now decided, with the two surviving facts.
-    # The 13 <-> 14 witness is an element of Gent, so what it proves is R_gent-equivalence:
-    # thm:coble-monodromy-versus-enriques(3) refutes Gamma_{Co,2} = R_gent and (4) gives only
-    # the containment, so the Gamma_{Co,2} half of the pair is not established by it.
-    remark = block("rmk:coble-root-orbits-cusp-five")
-    assert "no element of it carries $r_{12}$ to $r_{13}$ at all" in remark
-    assert "coble_759-gamma-co-2-orbit-1213-run.txt" in remark
-    assert "13$ and $14$ are $R_{\\gent}$-equivalent" in remark
-    assert "lies outside $\\gent$" in remark
-    assert "coble_760-gent-membership-run.txt" in remark
+
+
+def test_item_3_the_discriminant_invariant_separates_root_12() -> None:
+    """The invariant itself, from the coordinates the page prints.
+
+    T_En = U + U(2) + E_8(2); the class of v/2 in A_{U(2)} is (v_3, v_4) mod 2 and its quadratic
+    form is the product.  It is 1 on root 12 and 0 on roots 13 and 14 and on the cusp vector, so
+    adding multiples of the cusp vector or a sign changes nothing.
+    """
+    vectors = _cusp_five_vectors()
+    assert set(vectors) == {"\\eta", "r_{12}", "r_{13}", "r_{14}"}
+    q = {name: (v[2] % 2) * (v[3] % 2) for name, v in vectors.items()}
+    assert q == {"\\eta": 0, "r_{12}": 1, "r_{13}": 0, "r_{14}": 0}
+    assert [x % 2 for x in vectors["\\eta"][2:4]] == [0, 0]
 
 
 def test_item_4_a_pair_whose_faces_agree() -> None:
@@ -336,23 +344,76 @@ def test_item_6_the_object_is_defined() -> None:
     """Item 6: the definition of the cone cut by r^perp, and the rejected alternative."""
     theorem = block("thm:face-irrelevant-marking")
     assert "relative interior of $r^{\\perp}\\intersect\\mathfrak{C}_I$" in theorem
-    assert "smallest cone, and not the restricted fan" in theorem
+    assert "it is unique, and one exists" in theorem
+    assert "This cone differs from the restricted fan" in theorem
+    assert "is a cone of the one semifan $\\semifan{F}_I$ and is comparable without one" in theorem
+
+
+def _orbit_proof() -> str:
+    """The proof of the cusp-five orbit partition."""
+    shown = block("prop:coble-root-orbits-cusp-five")
+    text = page()
+    start = text.index("{.proof}", text.index(shown))
+    return text[start:text.index("\n:::", start)]
 
 
 def test_item_7_the_inequivalence_leg_and_its_bound() -> None:
-    """Item 7: decided, negatively.  The transcript of the older probe carries the bound and the
-    invariants that fail to separate the roots; the remark now carries the decision, from
-    coble_759-gamma-co-2-orbit-1213-run.txt, and the two are not in conflict: an invariant that
-    agrees is not a transporter, and the coset computation is one."""
+    """Item 7: decided by an invariant of the whole group.
+
+    The transcript of the older probe carries its bound and stays on file: a search that ends
+    without the target decides nothing.  The page rests on the invariant and on an explicit
+    transporter, both asserted by the certificate it cites."""
     text = ORBIT_RUN.read_text(encoding="utf-8")
     assert "div_{K_5}(r) = 1" in text
     assert "not reached within depth 12 over 20484 classes" in text
     assert "the subgroup generated by the twelve certified reflections does not carry" in text
-    remark = block("rmk:coble-root-orbits-cusp-five")
-    for token in ("witness-13-14-run.txt", "witness-12-13-run.txt",
-                  "no element of it carries $r_{12}$ to $r_{13}$ at all",
-                  "coble_759-gamma-co-2-orbit-1213-run.txt"):
-        assert token in remark, token
+    statement = block("prop:coble-root-orbits-cusp-five")
+    assert "the orbits for $R_{\\gent}$ are $\\{12\\}$ and $\\{13,14\\}$" in statement
+    assert "hence for the actual $\\Gamma_{\\Co,2}$ by @thm:gamma-co-is-the-stack-monodromy" in statement
+    proof = _orbit_proof()
+    assert "**no** element of $R_{\\gent}$ carries $r_{12}$ to $r_{13}$ or $r_{14}$" in proof
+    certificate = "coble_759-cusp5-discriminant-and-orientation"
+    assert certificate + ".py" in proof and certificate + "-run.txt" in proof
+    assert (ROOT / f"computations/reports/{certificate}-run.txt").exists()
+
+
+def test_item_7_the_displayed_transporter_does_what_the_page_says() -> None:
+    """The page's matrix exchanges roots 13 and 14, fixes the cusp vector and delta, is an
+    isometry and an involution, and respects the two marked discriminant summands."""
+    rows = re.search(r"A=\\begin\{pmatrix\}\n(.*?)\n\\end\{pmatrix\}", _orbit_proof(), re.S).group(1)
+    a = [[int(x) for x in row.split("&")] for row in rows.replace("\\\\", "").split("\n")]
+    n = len(a)
+    assert n == 12 and all(len(row) == n for row in a)
+
+    def act(v):
+        return [sum(x * y for x, y in zip(row, v)) for row in a]
+
+    v = _cusp_five_vectors()
+    delta = [1, -1] + [0] * 10
+    assert act(v["r_{13}"]) == v["r_{14}"] and act(v["r_{14}"]) == v["r_{13}"]
+    assert act(v["\\eta"]) == v["\\eta"] and act(delta) == delta
+    e8 = [[0] * 8 for _ in range(8)]
+    for i in range(8):
+        e8[i][i] = 2
+    for i, j in ((0, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 7), (1, 3)):
+        e8[i][j] = e8[j][i] = -1
+    gram = [[0] * n for _ in range(n)]
+    gram[0][1] = gram[1][0] = 1
+    gram[2][3] = gram[3][2] = 2
+    for i in range(8):
+        for j in range(8):
+            gram[4 + i][4 + j] = -2 * e8[i][j]
+
+    def pair(x, y):
+        return sum(x[i] * gram[i][j] * y[j] for i in range(n) for j in range(n))
+
+    columns = [[row[j] for row in a] for j in range(n)]
+    assert all(pair(columns[i], columns[j]) == gram[i][j] for i in range(n) for j in range(n))
+    assert [act(c) for c in columns] == [[int(i == j) for i in range(n)] for j in range(n)]
+    assert all(a[i][j] % 2 == 0 for i in range(2, 4) for j in range(4, 12))
+    assert all(a[i][j] % 2 == 0 for i in range(4, 12) for j in range(2, 4))
+    assert pair(v["\\eta"], v["\\eta"]) == 0
+    assert all(pair(v[f"r_{{{k}}}"], v[f"r_{{{k}}}"]) == -2 for k in (12, 13, 14))
 
 
 def test_item_7_the_orbit_decision_probe_and_its_bound() -> None:
@@ -656,42 +717,31 @@ def test_item_7_names_what_is_missing() -> None:
 
 
 def test_the_body_letter_of_route_b_and_the_comment_that_tightens_it() -> None:
-    """Route (B) as the body words it: a pair whose faces agree, a record, the conjecture
-    corrected.  All three are on the page.  Comment 1 adds inequivalence, which is item 7 and is
-    the only piece missing; this test records the difference rather than collapsing it."""
-    body_letter = (
-        bool(block("thm:face-irrelevant-marking")),
-        FACE_RUN.exists(),
-        ".corrected" in block("thm:no-moduli-loss") or "no face can" in block("thm:no-moduli-loss"),
-    )
-    assert all(body_letter), body_letter
-    comment_letter = "not reached within depth 12 over 20484 classes" in ORBIT_RUN.read_text(encoding="utf-8")
-    assert comment_letter, "the inequivalence leg must remain visibly unproved"
+    """Route (B) as the body words it: a pair whose faces agree, a record, the statement
+    corrected.  Comment 1 adds inequivalence, which item 7 settles by the invariant; the older
+    bounded search remains a bound."""
+    assert ("\\mathfrak{f}(r_{12}) = \\mathfrak{f}(r_{13})") in block("thm:face-irrelevant-marking")
+    assert FACE_RUN.exists()
+    assert "Forgetting the root maps these two **decorated** cusp classes" in block("thm:no-moduli-loss")
+    assert "not reached within depth 12 over 20484 classes" in ORBIT_RUN.read_text(encoding="utf-8")
 
 
-def test_item_7_the_two_records_agree_on_what_is_open() -> None:
-    """Item 7: the page's remark, the open-questions row and #759's swap record say the same thing.
+def test_item_7_the_records_agree_on_what_is_open() -> None:
+    """Item 7: the proposition decides the orbits; the open-questions row asks about the pairs.
 
-    Three places now record the state of the orbit question: this issue's remark on the page, the
-    open-questions row, and the parallel record `coble_759-swap-1213-run.txt`, which attacks the
-    (12,13) pair by a direct-sum construction and reports the same obstruction this issue's probes
-    found --- the pair's span is not a direct summand.  They must not drift apart.
+    The swap record `coble_759-swap-1213-run.txt` attacked the (12,13) pair by a direct-sum
+    construction and reports the obstruction it met.  The proposition explains it: no transporter
+    exists.  The row must ask only what is left, which is the geometry of the stable pairs.
     """
-    remark = block("rmk:coble-root-orbits-cusp-five")
-    assert "no element of it carries $r_{12}$ to $r_{13}$ at all" in remark
-    assert "does not make the pair $\\gent$-inequivalent" in remark
     row = [l for l in OPEN_QUESTIONS.read_text(encoding="utf-8").splitlines()
-           if ("no-moduli-loss" in l or "no_moduli_loss" in l)][0]
-    assert "roots $13$ and $14$ are one orbit" in row
-    assert "Sterk's label $12$ is in another" in row
-    assert "exhausts it without the target" in row
-    assert "coble_760-gent-membership-run.txt" in row
-    assert "holds vacuously" not in row
-    # the parallel record's obstruction stays on file, as the reason no diagram symmetry sufficed
+           if "@qst:cusp-five-stable-pairs" in l]
+    assert len(row) == 1, row
+    assert "Decorated stable-pair separation at cusp five" in row[0]
+    assert "research#760" in row[0] and "research#759" in row[0]
+    assert "holds vacuously" not in row[0]
     swap = ROOT / "computations/reports/coble_759-swap-1213-run.txt"
     assert swap.exists(), swap
-    text = " ".join(swap.read_text(encoding="utf-8").split())
-    assert "P is not a direct summand (index 4)" in text
+    assert "P is not a direct summand (index 4)" in " ".join(swap.read_text(encoding="utf-8").split())
 
 
 def test_item_7_the_mod_two_probe_is_one_sided_and_says_so() -> None:
@@ -701,8 +751,8 @@ def test_item_7_the_mod_two_probe_is_one_sided_and_says_so() -> None:
     along a Gamma_Co,2-orbit and the mod-2 orbit is a necessary condition.  The orbit this record
     can compute is the orbit under a subgroup of Gent --- the elements it can build and check --- so
     a class missing from it is not a proof of inequivalence.  The record must carry that scope.  The
-    page's decision does not come from this probe but from the coset computation of
-    coble_759-gamma-co-2-orbit-1213-run.txt, which is what the page cites.
+    page's decision does not come from this probe but from the discriminant invariant of
+    prop:coble-root-orbits-cusp-five.
     """
     record = ROOT / "computations/reports/coble_760-mod2-orbit-probe.py"
     run = ROOT / "computations/reports/coble_760-mod2-orbit-probe-run.txt"
@@ -721,9 +771,8 @@ def test_item_7_the_mod_two_probe_is_one_sided_and_says_so() -> None:
     assert "decides nothing about the pair" in doc
     assert "Nothing here is a substitute for it" in " ".join(doc.split())
     # the page does not lean on this probe for its decision
-    remark = block("rmk:coble-root-orbits-cusp-five")
-    assert "no element of it carries $r_{12}$ to $r_{13}$ at all" in remark
-    assert "mod2-orbit-probe" not in remark, "the page must not lean on a one-sided probe"
+    assert "**no** element of $R_{\\gent}$ carries $r_{12}$ to $r_{13}$ or $r_{14}$" in _orbit_proof()
+    assert "mod2-orbit-probe" not in page(), "the page must not lean on a one-sided probe"
 
 
 def test_item_7_the_gent_family_is_named_by_the_call_that_fails() -> None:
@@ -750,8 +799,7 @@ def test_item_7_the_gent_family_is_named_by_the_call_that_fails() -> None:
     doc = " ".join(record.read_text(encoding="utf-8").split())
     assert "does not return" in doc
     assert "Nothing here is a substitute for either" in doc
-    remark = block("rmk:coble-root-orbits-cusp-five")
-    assert "gent-family-probe" not in remark, "the page must not lean on a killed computation"
+    assert "gent-family-probe" not in page(), "the page must not lean on a killed computation"
 
 
 def test_item_7_the_orbit_call_exists_and_its_family_is_refuted() -> None:
@@ -774,14 +822,10 @@ def test_item_7_the_orbit_call_exists_and_its_family_is_refuted() -> None:
                  "so its reduction lies in G_v and joins the classes of 13 and 14, which the call separates",
                  "complete generating family at a primitive isotropic line"):
         assert line in flat, line
-    remark = block("rmk:coble-root-orbits-cusp-five")
-    assert "coble_760-cusp5-root-orbits-run.txt" in remark
-    # the page no longer names #312 as the missing input: that issue is closed and the pair is
-    # decided by the coset computation; what the bounded search is left for is the class reading.
-    assert "weaker class reading" in remark
-    assert "coble_760-transporter-pruned-search-run.txt" in remark
-    assert "51\\,830" in remark
-    assert "bound rather than a decision" in remark
+    # the page rests on the invariant and the exact transporter, not on this call or the search
+    for probe in ("cusp5-root-orbits-run", "transporter-pruned-search-run"):
+        assert probe not in page(), probe
+    assert "Thus $A|_T\\in R_{\\gent}\\cap\\Orth^+(T)$" in _orbit_proof()
 
 
 def test_item_7_the_gamma_co_2_transporter_search_is_bounded_and_says_so() -> None:
@@ -897,11 +941,12 @@ def test_item_7_the_orbit_class_of_v0_is_counted_and_the_caveat_stands() -> None
 
 
 def test_open_questions_row_names_the_open_step() -> None:
-    """The row for the withdrawn step names the orbit computation as what is open."""
+    """The row names what is open: whether common-cusp equivalence holds, and in which variant."""
     text = OPEN_QUESTIONS.read_text(encoding="utf-8")
-    row = [l for l in text.splitlines() if ("no-moduli-loss" in l or "no_moduli_loss" in l)]
+    row = [l for l in text.splitlines() if "no-moduli-loss" in l or "no_moduli_loss" in l]
     assert len(row) == 1, row
-    assert "Gamma" in row[0] or "\\Gamma" in row[0]
+    assert "Does common-cusp equivalence hold without restrictions" in row[0]
+    assert "with the other data fixed" in row[0]
 
 
 def _run_all() -> int:

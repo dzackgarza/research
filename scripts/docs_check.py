@@ -9,7 +9,9 @@ Renders the book and fails (nonzero exit) on any data-integrity defect:
   3. broken links            — `[t](#id)` whose id no page has, or a link that names
                                 a page by its path or a numbered block by its id
 
-Quarto command from $QUARTO (default `uvx --from quarto-cli quarto`).
+`scripts/docs_render.py` renders the book, on this machine or, with `--parts`, in the
+jobs of `.github/workflows/docs.yml` whose results this script joins. The Quarto command
+is $QUARTO (default `uvx --from quarto-cli quarto`).
 Run: `just docs-check`.
 
 `--source` runs only the checks that read the markdown sources: the chapter list,
@@ -51,25 +53,30 @@ checkout without anything in this repository changing.
 """
 
 import argparse
-import os
 import re
-import shlex
 import subprocess
 import sys
 from pathlib import Path
+
+import docs_render
 
 DOCS = Path("writing")
 BOOK = DOCS / ".book"
 ASSETS = DOCS / ".assets"
 SITE = BOOK / "_site"
 REFS_WEB = ASSETS / "refs-web.bib"
-QUARTO = shlex.split(os.environ.get("QUARTO", "uvx --from quarto-cli quarto"))
 
 parser = argparse.ArgumentParser(description="integrity gate for the docs book")
 parser.add_argument(
     "--source", action="store_true", help="source checks only: no render, no network"
 )
-SOURCE_ONLY = parser.parse_args().source
+parser.add_argument(
+    "--parts",
+    help="join the site from the output directories of `docs_render.py --pass 2` that "
+    "match this pattern, instead of rendering the book",
+)
+args = parser.parse_args()
+SOURCE_ONLY, PARTS = args.source, args.parts
 
 failures: list[str] = []
 
@@ -141,19 +148,7 @@ EXPLICIT_IDS = {
 }
 
 if not SOURCE_ONLY:
-    for _pass in (1, 2):
-        proc = subprocess.run(
-            [*QUARTO, "render", str(BOOK)],
-            check=False,
-            capture_output=True,
-            text=True,
-        )
-        log = proc.stdout + proc.stderr
-        if proc.returncode != 0:
-            print(log)
-            sys.exit(
-                f"docs-check: `quarto render` failed on pass {_pass} (exit {proc.returncode})"
-            )
+    log = docs_render.join_parts(PARTS) if PARTS else docs_render.render_book()
 
     for html in sorted(SITE.rglob("*.html")):
         hits = html.read_text(encoding="utf-8", errors="replace").count(
@@ -412,7 +407,6 @@ UNDEFINED_MACRO_SPELLINGS = (
     "Fram",
     "TEn",
     "rk",
-    "bqty",
     "pqty",
 )
 if not MACRO_CORPUS.exists():

@@ -1,3 +1,9 @@
+-- Pass 1 of scripts/docs_render.py gives only the numbers of the book, and a compiled
+-- figure changes no number.
+if os.getenv("DOCS_PASS") == "1" then
+  return {}
+end
+
 local home = os.getenv("HOME")
 assert(home and home ~= "", "pandoc-tikzcd.lua: HOME is not set")
 

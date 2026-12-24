@@ -17,7 +17,7 @@ def book(tmp_path):
     writing = tmp_path / "writing"
     project = writing / ".book"
     project.mkdir(parents=True)
-    for name in ("category-theory", "coble", "data", "lattice-theory", ".assets"):
+    for name in ("calculus-on-schemes", "category-theory", "coble", "data", "lattice-theory", ".assets"):
         (writing / name).mkdir()
         (project / name).symlink_to(Path("..") / name)
     (writing / "index.md").write_text("# Preface\n\nPreface text.\n")
@@ -46,7 +46,8 @@ custom-numbered-blocks:
                     lua / "amsthm-refs.lua")
     for name in ("term-registry.sh", "copy-resources.sh", "dependency-graph.sh"):
         shutil.copy2(REPO / "writing/.assets" / name, writing / ".assets" / name)
-    for name in ("docs_check.py", "docs_figures.py", "docs_dependency_graph.py", "docs_terms.py"):
+    for name in ("docs_check.py", "docs_render.py", "docs_figures.py", "docs_dependency_graph.py",
+                 "docs_terms.py"):
         (tmp_path / "scripts").mkdir(exist_ok=True)
         shutil.copyfile(REPO / "scripts" / name, tmp_path / "scripts" / name)
     (writing / ".assets/refs-web.bib").touch()
@@ -126,12 +127,11 @@ def test_full_render_still_runs_publication_hooks(book):
 def test_full_gate_checks_balanced_parens_in_url(book, monkeypatch, capsys):
     import runpy
     import sys
+    import types
     import urllib.error
     import urllib.request
 
     project, _ = book
-    (project.parent / "calculus-on-schemes").mkdir()
-    (project / "calculus-on-schemes").symlink_to("../calculus-on-schemes")
     (project / ".assets/references.bib").touch()
     valid = "https://example.test/paper/(a(b))/full"
     missing = "https://example.test/missing/(2026)/full"
@@ -147,6 +147,9 @@ def test_full_gate_checks_balanced_parens_in_url(book, monkeypatch, capsys):
     root = project.parent.parent
     monkeypatch.chdir(root)
     monkeypatch.setattr(sys, "argv", ["docs_check.py"])
+    render = types.ModuleType("docs_render")
+    render.render_book = lambda: ""  # the pages of `project` are the finished render
+    monkeypatch.setitem(sys.modules, "docs_render", render)
     monkeypatch.setattr(
         subprocess, "run",
         lambda cmd, **kwargs: subprocess.CompletedProcess(cmd, int(cmd[0] == "pgrep"), "", ""),

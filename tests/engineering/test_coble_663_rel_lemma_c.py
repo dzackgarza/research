@@ -32,7 +32,7 @@ def test_coble_663_rel_lemma_c_record():
     assert data["controls"]["eps_diag_minus_one_minus_one_in_subgroup_mod_16"] is True
     subprocess.run(
         ["sage", str(FOLDER / "coble_663-rel-lemma-c.py")],
-        cwd=FOLDER.parents[1], check=True, capture_output=True, text=True,
+        cwd=FOLDER.parents[1], check=True,
     )
     assert artifact.read_bytes() == before
 
@@ -53,6 +53,6 @@ def test_coble_663_rel_odd_local_perfection_record():
     assert all(row["adjoint_commutator_rank"] == 55 for row in data["records"])
     subprocess.run(
         ["sage", str(FOLDER / "coble_663-rel-odd-local-perfection.py")],
-        cwd=FOLDER.parents[1], check=True, capture_output=True, text=True,
+        cwd=FOLDER.parents[1], check=True,
     )
     assert artifact.read_bytes() == before

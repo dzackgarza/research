@@ -60,6 +60,8 @@ The symptom is a rename failure naming a file that "does not exist", on a differ
 A writer outside Quarto does the same thing: an agent editing prose in a directory during a render can remove an intermediate before Quarto reaches it.
 Do not run a full render while another process is writing under `writing/`.
 
+`scripts/docs_render.py` renders the book with several Quarto processes. Each has its own copy of this directory, with its own `_site`, `.quarto` and registry, and each chapter is rendered by one process only, so no two processes write one path.
+
 `docs_check.py` stops if a preview is listening, because the failure is otherwise read as a defect in the book.
 
 ## A part replaced by a copy renders green
@@ -84,7 +86,7 @@ The book therefore uses the fork `dzackgarza/custom-numbered-blocks`, branch `pr
 
 **The gate renders twice.** The registry is built as the render proceeds, so a first pass reaches only blocks in chapters it has already processed and every forward reference is dropped.
 The registry is written to disk and read back at the start of each chapter, so a second pass resolves them all.
-`scripts/docs_check.py` therefore runs `quarto render` twice — the same reason a LaTeX document is compiled twice — and CI calls that script, so a fresh clone gets both passes.
+`scripts/docs_render.py` therefore renders the book twice — the same reason a LaTeX document is compiled twice — and `docs_check.py` and CI both use it, so a fresh clone gets both passes. It compares the registry of the second pass with that of the first and stops if they differ.
 
 `docs-check` cannot see a dropped reference directly: its check looks for Quarto's `quarto-unresolved-ref` marker in the rendered HTML, and a reference the block filter dropped never became a Quarto crossref.
 Its check 7 reads the source instead: every `@thm:x` must name a block that some chapter declares.

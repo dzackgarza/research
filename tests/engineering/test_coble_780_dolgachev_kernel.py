@@ -1,17 +1,12 @@
-"""Red test first: item 16's forward half has a second, independent source.
+"""The labelled family's monodromy lies in the discriminant kernel (research#780, item 16).
 
-[@Dol96, Proposition 3.3] states Gamma_M = O(N)^*, where Gamma(M) is the pointwise
-stabilizer of M in O(L_K3) and N = M^perp; [@Dol96, Corollary 3.2] states that the
-period map is a bijection between marked ample M-polarized K3 surfaces and the open
-period domain.  Together they give, for M = <2> + <-2>^10 and N = T_Co, the containment
-Gamma_Co subset O(N)^* cap O^+(N) = Otilde^+(T_Co) -- the book's forward inclusion, by a
-source independent of the gluing computation.
-
-What the same source cannot give is the reverse inclusion, and the page must say why:
--id acts trivially on the period domain, so the quotient determines the monodromy group
-only modulo {+-id}.
-
-This test is RED until that lemma is on the page, citing both numbered statements.
+The forward half was first asked for as a consequence of [@Dol96, Prop. 3.3 and Cor. 3.2].
+The page proves it directly: the eleven classes of lem:d2-local-system(2) are flat
+sections that span the primitive invariant lattice, and unimodular gluing carries the
+trivial action on its discriminant to T_Co.  Because -id acts trivially on the period
+domain, the period map determines the monodromy only modulo {+-id}; the page therefore
+states equality for the projective images and an index of one or two for the integral
+ones.
 """
 
 from __future__ import annotations
@@ -32,29 +27,38 @@ def _block(text: str, label: str) -> str:
     return text[body:text.index("\n:::", body)]
 
 
-def test_the_lemma_cites_two_numbered_statements():
+def test_the_lemma_proves_the_containment_by_gluing():
     text = page_text(LA)
-    assert "#" + LEMMA in text, "the second source for the forward inclusion is not on the page"
+    assert "#" + LEMMA in text, "the forward inclusion is not on the page"
     body = _block(text, LEMMA)
-    assert "@Dol96, Prop. 3.3" in body or "@Dol96, Proposition 3.3" in body
-    assert "@Dol96, Cor. 3.2" in body or "@Dol96, Corollary 3.2" in body
-    assert "O(N)^*" in body or "\\Orth(N)^*" in body
+    assert "the monodromy is contained in $K^+=\\widetilde\\Orth^+(T_\\Co)$" in body
+    proof = _proof(text, LEMMA)
+    assert "The eleven classes in @lem:d2-local-system(2) are global flat sections" in proof
+    assert "span the primitive invariant lattice" in proof
+    assert "agree through their anti-isometry, so the action on $A_{T_\\Co}$ is trivial" in proof
 
 
-def test_the_lemma_says_why_the_reverse_is_out_of_reach():
+def _proof(text: str, label: str) -> str:
+    rest = text[text.index("#" + label):]
+    rest = rest[rest.index("::: {.proof}"):]
+    return rest[:rest.index("\n:::")]
+
+
+def test_the_lemma_states_equality_only_modulo_the_sign():
     text = page_text(LA)
-    assert "#" + LEMMA in text, "the lemma is not on the page"
-    body = _block(text, LEMMA)
-    assert "-\\id" in body
-    assert "kernel" in body or "trivially" in body
+    assert "Its projective image is $K^+/\\{\\pm\\id\\}$" in _block(text, LEMMA)
+    theorem = _block(text, "thm:gamma-co-is-stable")
+    assert "either one or two, with equality of the groups if and only if $-\\id\\in\\Gamma_\\Co(B)$" in theorem
+    assert "it is not determined by the period map" in theorem
 
 
-def test_the_forward_inclusion_cites_it():
+def test_the_forward_inclusion_and_the_lemma_agree():
     text = page_text(LA)
-    proof = text[text.index("#thm:gamma-co-is-stable"):]
-    proof = proof[proof.index("::: {.proof}"):]
-    proof = proof[:proof.index("\n:::", 10)]
-    assert "@" + LEMMA in proof, "clause 1 must cite the independent source"
+    theorem = _block(text, "thm:gamma-co-is-stable")
+    assert "1. $\\Gamma_\\Co(B)\\leq K^+$" in theorem
+    proof = _proof(text, "thm:gamma-co-is-stable")
+    assert "follow from the actual labelled lattice classes and unimodular gluing" in proof
+    assert "@thm:gamma-co-is-stable" in _proof(text, LEMMA)
 
 
 def _run_all() -> int:

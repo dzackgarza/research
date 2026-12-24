@@ -49,19 +49,20 @@ docs-publish:
     set -euo pipefail
     site="$(pwd)/writing/.book/_site"
     releases="$(pwd)/writing/.book/.releases"
-    link=/var/www/static-sites/lattice-research
+    link="${DOCS_SERVED_LINK:-/var/www/static-sites/lattice-research}"
+    url="${DOCS_SERVED_URL:-http://127.0.0.1/}"
     [ -f "$site/index.html" ] || { echo "docs-publish: $site has no index.html" >&2; exit 1; }
     mkdir -p "$releases"
     new="$releases/$(date +%Y%m%dT%H%M%S)-$(git rev-parse --short HEAD)"
     cp -a "$site" "$new"
     ln -sfn "$new" "$link.next"
     mv -T "$link.next" "$link"
-    code=$(curl -s -o /dev/null -w '%{http_code}' -H 'Host: lattice-research.localhost' http://127.0.0.1/)
+    code=$(curl -s -o /dev/null -w '%{http_code}' -H 'Host: lattice-research.localhost' "$url")
     [ "$code" = 200 ] || { echo "docs-publish: nginx answered $code for lattice-research.localhost" >&2; exit 1; }
     ls -1d "$releases"/*/ | head -n -2 | while read -r old; do trash "$old"; done
     echo "docs-publish: http://lattice-research.localhost/ is serving $(find "$new" -name '*.html' | wc -l) pages from $new"
 
-[doc("Full gate, the build CI runs on every push: render the docs book twice and fail on undefined citations, unresolved cross-refs, broken anchor links, or dead external links")]
+[doc("Full gate, with the checks CI runs on every push: render the docs book twice, in parallel parts, and fail on undefined citations, unresolved cross-refs, broken anchor links, or dead external links")]
 [private]
 docs-check: docs-assets
     python3 scripts/docs_check.py
@@ -429,6 +430,16 @@ test-push:
 [private]
 test-ci:
     @just -f ~/ai-review-ci/justfiles/sage.just -d . test-ci
+
+[doc("Setup step of the push checks: leave the expectation subtrees to expectation-suite.yml (specs/000-feedback-loop).")]
+[private]
+_ci-tooling-suite:
+    @echo "PYTEST_ADDOPTS=--deselect tests/constructions --deselect tests/user_simulations" >> "$GITHUB_ENV"
+
+[doc("Setup step of expectation-suite.yml: run the expectation subtrees alone.")]
+[private]
+_ci-expectation-suite:
+    @echo "PYTEST_ADDOPTS=--deselect tests/engineering --deselect tests/utilities" >> "$GITHUB_ENV"
 
 [doc("The scheduled whole-tree audit.")]
 [private]

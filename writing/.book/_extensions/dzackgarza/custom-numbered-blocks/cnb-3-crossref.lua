@@ -277,7 +277,7 @@ local writexref = function(filename)
          file = v.file,
          src = v.src,
          listin = v.listin,
-         md = v.mdtitle}
+         md = v.mdtitle or v.md}
     strippedxref.pandoctitle = nil
   end
 

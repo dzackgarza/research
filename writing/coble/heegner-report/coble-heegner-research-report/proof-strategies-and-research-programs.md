@@ -124,7 +124,7 @@ The singular Coble pair recovers the quartic del Pezzo quotient, the two double-
 :::
 
 ::: {.remark #prob:B23 title="B2.3. Labelled lattices and chamber stabilizers"}
-The simultaneous eigenspaces, primitive closures and marked integral gluing of the one-node construction are computed in @prop:tuple-of-the-construction, @prop:one-node-saturation and @thm:reflected-pair-integral-gluing. The one-node chamber-free labels are conjugate by @thm:a21-labels. The chamber varies among members with the same labels (@thm:chamber-clause-fails), and the number of nodes is invariant under labelled isometry (@prop:node-count-invariant). The exact higher-node del Pezzo saturation is @qst:del-pezzo-saturation-higher-k.
+The simultaneous eigenspaces, primitive closures and marked integral gluing of the one-node construction are computed in @prop:tuple-of-the-construction, @prop:det-saturation-del-pezzo and @thm:reflected-pair-integral-gluing. The one-node chamber-free labels are conjugate by @thm:a21-labels. The chamber varies among members with the same labels (@thm:chamber-clause-fails), and the number of nodes is invariant under labelled isometry (@prop:node-count-invariant). The exact higher-node del Pezzo saturation is @qst:del-pezzo-saturation-higher-k.
 :::
 
 ::: {.theorem #thm:B24 title="B2.4. The exact period image of the one-node cover tuples"}
@@ -238,7 +238,7 @@ The unrestricted group $Z$ also contains component-reversing elements.
 ::: {.proof}
 The discriminant groups of $S_\Co$ and $T_\Co$ are both $2$-torsion. Thus $\id_{S_\Co}\oplus(-\id_{T_\Co})$ acts trivially on their discriminant groups and preserves the gluing subgroup defining $\lkt$ (@thm:nikulin-gluing). It commutes with both labels, fixes $H,\alpha$, and fixes the chamber because $\Pic(\widehat X_b)=S_{\Co,b}$. On a positive two-plane, $-\id$ has determinant $1$ and preserves orientation, so this element lies in $Z^+$. The image equality is @prop:direct-eq-heegner.
 
-For the last assertion, choose a vector $\zeta\in T_\Co$ of square $2$ as in @prop:enriques-restriction-full-versus-positive. Its reflection
+For the last assertion, choose a vector $\zeta\in T_\Co$ of square $2$ as in @prop:kernel-exceeds-short-roots. Its reflection
 \[
 s_\zeta(x)=x-(x,\zeta)\zeta
 \]

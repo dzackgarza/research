@@ -9,22 +9,17 @@ What is settled, and lives on
 writing/coble/compactifications/toroidal-and-semitoroidal.md and
 writing/coble/compactifications/recognizable-divisors.md:
 
-    thm:semifan-stratum            the stratum description, for every recognizable divisor
-    thm:semifan-recognizable-divisor  the closed form, conditional on (W)
-    prop:semifan-coarsening-extension (W) <=> extension of the universal family
+    thm:semifan-stratum            maximal cones as maximal convex constancy regions
+    thm:semifan-recognizable-divisor  the closed form, under (W) and an equivariant wall rule
+    prop:semifan-coarsening-extension (W) <=> extension of the classifying map
     prop:semifan-coarsening-fails  (W) fails for ABE22's elliptic divisor
-    rmk:recognizable-gap           why that alone does not settle it, and the statement that does
+    rmk:recognizable-gap           that divisor is recognizable, by a rescaling at d = 24m - 1
     thm:cone-inventory-printed     the cones at the F_2 cusp, from AET23 p. 22
-    rmk:missing-stable-limit       the contract of the operation a general cusp needs
+    rmk:missing-stable-limit       the stable-limit computation the remaining cases need
     lem:rcop-refinement-criterion  proved: (W) fails for R_rcop at the F_2 cusp
 
-What is not settled is the split $I\\sqcup J$ at the $0$-cusps of $F_{2d}$ for $d\\ge2$: AE23's
-Introduction, printed p. 3, states that there is no explicit description of the rational-curve
-semifan and calls one an interesting open question; a computation would need the KSBA stable
-limit of $(X,\\eps R_\\rcop)$ over a cone, which is not an operation of `sage-extensions`
-(rmk:missing-stable-limit), and the Coxeter fan at those cusps is not printed.
-The row for it below is marked xfail(strict=True): it is red today, and it turns
-red-for-the-opposite-reason the day a record lands without the page being updated.
+What is not settled is the full rational-curve semifan: at the F_2 cusp off the unigonal
+hyperplane, and at the $0$-cusps of $F_{2d}$ for $d\\ge2$ (qst:recognizable-semifan).
 
 Run it with
 
@@ -95,25 +90,49 @@ def test_the_general_theorem_is_on_the_page():
         assert label in text, label
 
 
+def labelled_block(label):
+    """The labelled block of the two pages, and its proof when one follows it."""
+    text = page_text()
+    assert text.count("#" + label) == 1, label
+    block, rest = text[text.index("#" + label):].split("\n:::\n", 1)
+    if rest.lstrip().startswith("::: {.proof}"):
+        block += "\n" + rest.lstrip().split("\n:::\n", 1)[0]
+    return block
+
+
+def register_row():
+    rows = [
+        line
+        for line in REGISTER.read_text(encoding="utf-8").splitlines()
+        if "qst:recognizable-semifan" in line
+    ]
+    assert len(rows) == 1
+    return rows[0]
+
+
 def test_the_withdrawn_counterexample_is_not_back():
-    """The withdrawn theorem stays withdrawn; the gap is closed by a named source, not by it.
+    """The withdrawn theorem stays withdrawn; the gap is closed by named sources, not by it.
 
     The referee's finding stands: proportionality of divisor classes does not identify the two
-    compactifications.  What replaces the withdrawn argument is AE23's own identification of
-    the restriction of the semifan with ABE22's fan, through the stratum function, so the page
-    must name that source and must not resurrect the withdrawn identifier.
+    compactifications.  What replaces the withdrawn argument is an equality of divisors at
+    d = 24m - 1, and, for the degree-two coefficient, AE23's comparison of the stratum
+    functions.
     """
     text = page_text()
     assert "#thm:recognizable-fails-W" not in text
-    gap = text[text.index("#rmk:recognizable-gap"):]
-    gap = gap[: gap.index("\n:::")] if "\n:::" in gap else gap
-    assert "only up to proportionality" in gap
-    assert "does not by itself exhibit a recognizable divisor" in gap
-    assert "AE23, Thm. 10.16, printed p. 38" in gap
-    register = REGISTER.read_text(encoding="utf-8")
-    assert "answered affirmatively by @lem:rcop-refinement-criterion" in register
+    gap = labelled_block("rmk:recognizable-gap")
+    assert "numerical proportionality alone is not a proof that two pair compactifications coincide" in gap
+    assert "Set $d=24m-1$" in gap
+    assert "=n_d\\left(s+\\frac{d+1}{24}\\sum_i f_i\\right)=n_dD_m" in gap
+    assert "This divisor is recognizable" in gap
+    assert "at the degree-two unigonal locus the coefficient is $1/12$, not an arbitrary integer $m$" in gap
+    assert "[@AE23, Theorem 10.16 and its proof, pp. 37--38], which compares the stratum functions" in gap
+    row = register_row()
+    assert "Recognizability alone does not imply the extra coarsening property (W)" in row
+    assert "@lem:rcop-refinement-criterion is the $F_2$ counterexample" in row
     dissertation = DISSERTATION.read_text(encoding="utf-8")
-    assert "That a recognizable divisor does fail it is @lem:rcop-refinement-criterion" in dissertation
+    assert "the recognizable divisor $R_{\\mathrm{rc}}$ on $F_2$ fails the coarsening property" in dissertation
+    assert "@lem:rcop-refinement-criterion" in dissertation
 
 
 def test_the_proportionality_probe_reproduces_its_record():
@@ -125,17 +144,26 @@ def test_the_proportionality_probe_reproduces_its_record():
         [sys.executable, str(script)], capture_output=True, text=True, check=True
     ).stdout
     assert produced == record.read_text(encoding="utf-8"), "the transcript no longer matches the script"
-    page = page_text()
-    assert "24s+48f" in page and "not proportional" in page, "the page no longer carries the probe's numbers"
-    assert "which is the polarization $L$ itself" in page, "the page no longer records the second reading"
+    page = labelled_block("prop:semifan-coarsening-fails")
+    assert "$n_1=324$, it is $324s+648f$" in page and "not proportional" in page, "the page no longer carries the probe's numbers"
+    assert "a multiple of $R$ exactly when $m=(d+1)/24$" in page
+    assert "coble_679-proportionality-run.txt" in page
+    # (s + 2 f) against s + 24 m f: the determinant 24 m - 2 vanishes only at m = 1/12.
+    assert all(24 * m - 2 != 0 for m in range(1, 100))
+    assert "(324) s + (648) f   degree against L: 648" in produced
     assert "which is the polarization L" in produced
-    assert "the degrees agree at m = 2" in produced
+    assert "the degrees agree at m = 27" in produced
     assert "there the classes are proportional: False" in produced
     assert "that is m = (d+1)/24 = 1/12" in produced
 
 
 def test_the_locus_probe_reproduces_its_record():
-    """The second probe: in which family ABE22's divisor exists, and that it is polarizing there."""
+    """The second probe: in which family ABE22's divisor exists, and that it is polarizing there.
+
+    The probe adjoins a (-2)-class to U; the family of elliptic K3 surfaces with section needs
+    only the rank-two lattice U spanned by s and f, which is what the page states.  Either way
+    the rank exceeds one, so the divisor lives on a proper locus of F_2.
+    """
     script = REPORTS / "coble_679-locus-probe.py"
     record = REPORTS / "coble_679-locus-probe-run.txt"
     assert script.exists() and record.exists()
@@ -145,9 +173,10 @@ def test_the_locus_probe_reproduces_its_record():
     assert produced == record.read_text(encoding="utf-8"), "the transcript no longer matches the script"
     assert "proper locus F in F_2: rank 3 > 1" in produced
     assert "D.s = 22 > 0" in produced
-    page = page_text()
-    assert "Picard group contains $U\\oplus\\langle-2\\rangle$, of rank $3$" in page
-    assert "coble_679-locus-probe-run.txt" in page
+    gap = labelled_block("rmk:recognizable-gap")
+    assert "Let $F_U$ be the moduli of elliptic K3 surfaces with section" in gap
+    assert "span $U$ of rank two; no extra rank-one summand is required" in gap
+    assert "it is ample after the usual ADE contraction" in gap
 
 
 def test_the_fan_on_the_unigonal_hyperplane_is_the_same_for_every_d():
@@ -171,71 +200,83 @@ def test_what_the_unigonal_restriction_gives():
     cone of F_rc and not a slice.  This is the theorem the F_2 case uses and the
     k = 1 cusps with p_* > 1 lack.
     """
-    page = page_text()
-    assert "#lem:unigonal-restriction" in page
-    assert "is a union of cones of" in page
-    assert "not only a slice of a $19$-dimensional cone" in page
+    page = labelled_block("lem:unigonal-restriction")
+    assert "to $t^\\perp$ is a **fan**" in page
+    assert "$t^\\perp\\cap C^+$ is a union of cones" in page
+    assert "that fan is the fan of [@ABE22, §4C, printed p. 14]" in page
+    assert "not only a slice of a $19$-dimensional one" in page
     assert "Thm. 10.16, printed p. 38" in page
 
 
 def test_the_f2_argument_does_not_transfer_to_the_k_one_cusps():
     """The next cusp: same boundary lattice, but no unigonal restriction there.
 
-    At the k = 1 cusps of F_{N^2}, N >= 2, the boundary lattice is the F_2 one and its
+    At the k = 1 cusps of F_{2N^2}, N >= 2, the boundary lattice is the F_2 one and its
     Coxeter fan is the printed 24-root fan; but the unigonal locus meets only the
     p_* = 1 cusp (lem:unigonal-locus-cusp-support), so AE23 Thm. 10.16 gives nothing
     there and the nine-cone argument of lem:f2-cusp-is-the-refinement-case does not
     transfer.  That is the statement, not a computation.
     """
-    page = page_text()
-    assert "#lem:f2-argument-does-not-transfer" in page
+    page = labelled_block("lem:f2-argument-does-not-transfer")
     assert "does not transfer" in page
-    assert "no analogue of the nine-cone fan is recorded" in page
+    assert "$F_{2N^2}$ with $N\\ge2$" in page
+    assert "The closure of the unigonal locus is disjoint from $\\eta$ (@lem:unigonal-locus-cusp-support)" in page
+    assert "is obtained from that locus at the cusp with $p_*=1$" in page
+    assert "among those to be determined in @qst:recognizable-semifan" in page
 
 
 def test_the_f2_cusp_is_the_refinement_case():
-    """The smallest case, decided without (W): at the F_2 cusp the semifan refines.
+    """The smallest case, decided without (W): the unigonal trace strictly refines.
 
     AE23 Thm. 10.16 (printed p. 38) identifies the restriction of F_rc to the unigonal
-    hyperplane with ABE22's fan, which subdivides the chamber into nine cones; so the
-    semifan refines the Coxeter fan along that wall, which is the refinement half of the
-    owner's dichotomy and not the coarsening half.
+    hyperplane with ABE22's fan, which subdivides the chamber into nine cones.  The proof is
+    on the hyperplane only, so the page must not claim the whole F_2 semifan.
     """
-    page = page_text()
-    assert "#lem:f2-cusp-is-the-refinement-case" in page
-    assert "realises the **refinement** half" in page
-    assert "nine cones, none of the four being the mirror of a root" in page
+    page = labelled_block("lem:f2-cusp-is-the-refinement-case")
+    assert "strictly refines its Coxeter chamber" in page
+    assert "subdividing its Coxeter chamber into nine cones" in page
+    assert "are actual cones of the ambient rational-curve semifan" in page
+    assert "This proves a strict refinement **on the unigonal hyperplane**" in page
+    assert "It does not classify the whole $F_2$ semifan off that hyperplane" in page
+    assert "no additional ambient $(-2)$ mirrors cutting the interior of an $M$-chamber" in page
+    failure = labelled_block("prop:semifan-coarsening-fails")
+    assert "none of the four is the mirror (@not:hyperbolic-polytope-setting) of a root" in failure
 
 
 def test_the_semifan_is_determined_on_one_chamber_whatever_the_half():
-    """The reading-independent determination: W_2-invariance, hence one chamber suffices.
+    """W_2-invariance reduces the semifan to the whole cones that meet one chamber.
 
     lem:minus-two-reflections-lift gives that every (-2)-reflection of the boundary
-    lattice lies in the monodromy, so the semifan is W_2-invariant; a W_2-invariant
-    locally finite fan is determined by its trace on the closure of a fundamental
-    chamber, and Gamma-admissibility leaves finitely many cones to record.  Nothing
-    here uses coarsening or refinement. Research#777 realizes refinement,
-    refuting the coarsening-only reading.
+    lattice lies in the monodromy, so the semifan is W_2-invariant and its whole cones
+    meeting the closed chamber are orbit representatives.  Their intersections with the
+    chamber do not suffice, and a finite number of W-orbits needs a finite-index hypothesis.
+    Nothing here uses coarsening or refinement.
     """
-    page = page_text()
-    assert "#lem:semifan-determined-on-one-chamber" in page
-    assert "determined by its restriction to the closure of a fundamental chamber" in page
-    assert "holds for either half of the dichotomy" in page
-    assert "the reading in which every Coble semifan coarsens" in page
-    assert "is refuted at that cusp" in page
+    page = labelled_block("lem:semifan-determined-on-one-chamber")
+    assert "Let $\\Sigma$ be a semifan invariant under a reflection group $W$" in page
+    assert "**whole cones** whose relative interiors meet the closed chamber give orbit representatives" in page
+    assert "alone need not determine how cones continue across its walls" in page
+    assert "$W=W_2(K)$, by @lem:minus-two-reflections-lift" in page
+    assert "Finitely many arithmetic orbits do not imply finitely many $W$-orbits" in page
+    assert "(W)" not in page
 
 
 def test_the_page_says_w_is_the_coarsening_half_of_the_dichotomy():
     """The owner's wording is "refinements or coarsenings"; (W) is the second half only.
 
-    future-work.md:35 states the dichotomy, and research#777 records that the
-    refinement half is unsettled.  Every page result proved under (W) is conditional on
-    the coarsening half, and the remark has to say which results are not.
+    The research statement states the dichotomy.  The closed form of the semifan assumes the
+    coarsening half and an equivariant wall-merging rule, the page exhibits a semifan for
+    which the coarsening half fails, and it gives a coarsening for which the rule fails.
     """
-    page = page_text()
-    assert "#rmk:coarsening-is-one-half" in page
-    assert "either refinements or coarsenings of the canonical Coxeter fans" in page
-    assert "conditional on the coarsening half" in page
+    remark = labelled_block("rmk:coarsening-is-one-half")
+    assert "does not coarsen its Coxeter fan by @lem:rcop-refinement-criterion" in remark
+    assert "determines neither the full ambient refinement relation" in remark
+    assert "requires the group action and wall-merging hypotheses of @thm:semifan-recognizable-divisor" in remark
+    assert "Coarsening alone, without that equivariance, is insufficient" in remark
+    theorem = labelled_block("thm:semifan-recognizable-divisor")
+    assert "- **(W)** $\\Sigma$ coarsens that Coxeter semifan;" in theorem
+    question = labelled_block("qst:recognizable-semifan")
+    assert "prove refinement, coarsening or the precise regions of incomparability" in question
     statement = (REPO / "writing/research-statement/sections/future-work.md").read_text(encoding="utf-8")
     assert "either refinements or coarsenings of the canonical Coxeter fans" in statement
 
@@ -256,7 +297,12 @@ def test_the_pages_that_discuss_the_semifan_state_the_hypothesis_as_one():
 
 
 def test_the_recognizability_inventory_reproduces_and_names_the_gap():
-    """Which deposits assert recognizability, and for which divisor: the input of question 1."""
+    """Which deposits assert recognizability, and for which divisor: the input of question 1.
+
+    The record finds no deposited statement for the section-and-fibre divisor.  The page fills
+    that gap with a proof, and cites AE23 for the rational-curve divisor and AE23a for the
+    linear system it lies in.
+    """
     script = REPORTS / "coble_679-recognizability-inventory.py"
     record = REPORTS / "coble_679-recognizability-inventory-run.txt"
     assert script.exists() and record.exists()
@@ -267,10 +313,12 @@ def test_the_recognizability_inventory_reproduces_and_names_the_gap():
     assert "lines speaking of recognizability: 9" in produced
     assert "[flex divisor]" in produced
     assert "whose paper does not use the word" in produced
-    assert "coble_679-recognizability-inventory-run.txt" in page_text()
     assert "has a deposited witness; AE23 itself is not deposited" in produced
-    page = page_text()
-    assert "was proven to be recognizable in" in page and "@AE23a]" in page
+    examples = labelled_block("ex:recognizable-divisors")
+    assert "recognizable for all $d$ [@AE23]" in examples and "@AE23a]" in examples
+    gap = labelled_block("rmk:recognizable-gap")
+    assert "By Theorem 10.11 and Proposition 9.4 of the same paper, the left-hand divisor is recognizable" in gap
+    assert "The recognizability condition therefore holds for $D_m$" in gap
 
 
 def test_the_four_records_of_the_unit_are_committed():
@@ -298,47 +346,44 @@ def test_the_four_records_of_the_unit_are_committed():
 def test_the_lemma_is_proved_from_the_published_sources():
     """lem:rcop-refinement-criterion is decided, and the proof names its sources by page.
 
-    AE23 Prop. 10.10 (printed p. 36) identifies the rational-curve divisor on the unigonal
-    locus, AE23 Thm. 10.16 (printed p. 38) identifies the restriction of its semifan to the
-    unigonal hyperplane with the ABE22 fan and makes each of its maximal cones a cone of the
-    semifan, and ABE22 Sec. 4C (printed p. 14) with its Fig. 1 (printed p. 12) supplies the
-    two cutting vectors.  The proof must keep the page citations and the mirror-trace step.
+    AE23 Thm. 10.16 identifies the restriction of the semifan to the unigonal hyperplane with
+    the ABE22 fan and makes each of its maximal cones a cone of the semifan; ABE22 Sec. 4C
+    supplies the nine cones; AET23 Def. 4.1 supplies the ambient mirrors.  The proof shows
+    that the interior of an M-chamber is one stratum of the ambient Coxeter fan.
     """
-    page = page_text()
-    start = page.index("#lem:rcop-refinement-criterion")
-    block = page[start:page.index("#qst:recognizable-semifan")]
+    block = labelled_block("lem:rcop-refinement-criterion")
     assert "is not a union of cones of" in block
-    assert "AE23, Prop. 10.10, printed p. 36" in block
-    assert "AE23, Thm. 10.16, printed p. 38" in block
-    assert "ABE22, §4C, printed p. 14" in block
-    assert "ABE22, Fig. 1, printed p. 12" in block
-    assert "AET23, Def. 4.1, printed p. 21" in block
-    assert "AET23, §5C, printed p. 29; Fig. 1, printed p. 22" in block
-    assert "mirror of a root other than $t^\\perp$" in block
-    assert "@prop:semifan-coarsening-extension" in block
     assert "::: {.proof}" in block
+    assert "recognizable by [@AE23, Thm. 10.11]" in block
+    assert "By [@AE23, Thm. 10.16 and proof]" in block
+    assert "its eighteen-dimensional maximal cones are actual cones of the ambient semifan" in block
+    assert "This statement applies at $d=1$" in block
+    assert "By [@ABE22, §4C, Fig. 2 and (4.2)]" in block
+    assert "By [@AET23, Def. 4.1]" in block
+    assert "no other ambient root mirror cuts the positive cone in $t^\\perp$" in block
+    assert "is a single relative-interior stratum of the ambient fan" in block
+    assert "@prop:semifan-coarsening-extension" in block
 
 
 def test_the_two_questions_are_reduced_to_one_inventory():
-    """The inventory, and what the lemma leaves of it: the cusps of F_2d for d >= 2.
+    """The inventory of recognizable divisors, and what the lemma leaves of the question.
 
-    The deposits carry a recognizability proof for two classes of divisor -- the ramification
-    divisor in its fixed-locus and Enriques forms, and R_rc.  (W) is computed for the first
-    class in three families and, for the second, at the unique F_2 cusp by
-    lem:rcop-refinement-criterion; what remains is the second class at d >= 2.  The page must
-    keep the inventory and the register row must keep the remaining question.
+    Recognizability is established for the fixed components under their genus hypotheses, for
+    R_rc in every degree, and for the elliptic restriction and its rescaling.  The lemma decides
+    the comparison at the F_2 cusp on the unigonal hyperplane, so the full semifan remains to be
+    determined there and in higher degree.
     """
-    page = page_text()
-    block = page[page.index("#rmk:two-questions-are-one"):]
-    block = block[: block.index("\n:::")] if "\n:::" in block else block
-    assert "only two classes of polarizing divisor carry a recognizability proof" in block
-    assert "the fifty two-elementary lattices with $g\\ge2$" in block
-    assert "hypothesis (W) fails for $R_{\\rcop}$ at the unique $0$-cusp of $F_2$" in block
-    assert "for $d\\ge2$" in block
-    register = REGISTER.read_text(encoding="utf-8")
-    row = [line for line in register.splitlines() if "qst:recognizable-semifan" in line][0]
-    assert "whether a *recognizable* divisor can fail" in row
-    assert "at the $0$-cusps of $F_{2d}$ for $d\\ge2$" in row
+    block = labelled_block("rmk:two-questions-are-one")
+    assert "establish the fixed-component cases under their genus hypotheses" in block
+    assert "the canonical rational-curve divisor in every positive degree" in block
+    assert "the elliptic restriction and rescaling proved in @rmk:recognizable-gap" in block
+    assert "the genus-at-least-two theorem does not apply" in block
+    assert "@lem:rcop-refinement-criterion disproves global coarsening, but determines only the specified unigonal trace" in block
+    assert "is still a target even in degree two, as are the other cusp systems in higher degree" in block
+    question = labelled_block("qst:recognizable-semifan")
+    assert "the part of the $F_2$ semifan off its unigonal hyperplanes, not only the higher-degree cusps" in question
+    row = register_row()
+    assert "Determine the full $F_2$ semifan, including its regions off the unigonal hyperplanes, and the higher-degree cases" in row
 
 
 def test_no_bound_on_the_search_delivers_the_chamber():
@@ -346,8 +391,8 @@ def test_no_bound_on_the_search_delivers_the_chamber():
 
     The probe bounds Vinberg's search at 1, 4, 12 and 24 roots and runs the rank-18 lattice as a
     control.  Rank 19 times out at every bound; the control returns all eighteen roots in 63-66
-    seconds.  So the cost is the rank, not the number of roots searched, and no parameter of the
-    call can supply the chamber the stable-limit operation needs.
+    seconds.  So the cost is the rank, not the number of roots searched.  The page therefore
+    takes the rank-19 chamber from the printed twenty-four-root diagram and not from a search.
     """
     record = (REPORTS / "coble_679-chamber-bound-probe-run.txt").read_text(encoding="utf-8")
     assert "max_roots= 1 -> timeout at 120 s" in record
@@ -356,19 +401,19 @@ def test_no_bound_on_the_search_delivers_the_chamber():
     assert "bounding the search cannot deliver the chamber" in record or "a bound on the" in record
     script = REPORTS / "coble_679-chamber-bound-probe.py"
     assert script.exists()
-    page = page_text()
-    assert "coble_679-chamber-bound-probe-run.txt" in page
+    chamber = labelled_block("thm:cone-inventory-printed")
+    assert "with vertex set the $24$ roots $r_0,\\dots,r_{23}$" in chamber
+    assert "This is [@AET23, Definition 4.2, Theorem 4.3, Lemma 4.4 and Lemma 4.5, printed p. 22]" in chamber
 
 
 def test_the_two_blockers_of_the_open_rows_are_what_the_records_say():
-    """The controls on the two red rows: if either blocker lifts, this fires and the row must be re-read.
+    """The recorded limits of the computation, and what the page asks for in their place.
 
-    A red row is only honest while the reason it is red is true and machine-checked.  The two
-    reasons are (i) the library has no operation for the stable limit of a pair over a cone,
-    and (ii) the Vinberg walk at the F_2 cusp does not finish.  (i) is recorded by the two
-    AttributeErrors of coble_679-rcop-split-run.txt; (ii) by the timeout lines of the three
-    bounded attempts.  Both are asserted here, together with the bound each record carries, so
-    a re-run that changes either number makes this test fail before the page goes stale.
+    The records show (i) that the library had no operation for the stable limit of a pair over a
+    cone, by the two AttributeErrors of coble_679-rcop-split-run.txt, and (ii) that the Vinberg
+    walk at the F_2 cusp does not finish, by the timeout lines of the bounded attempts, each with
+    its bound.  The chamber of (ii) is printed; the page states (i) as the stable-limit
+    computation to be constructed, and says that a chamber alone does not supply it.
     """
     split_record = (REPORTS / "coble_679-rcop-split-run.txt").read_text(encoding="utf-8")
     assert "stand_in.stable_pairs() -> AttributeError" in split_record
@@ -383,49 +428,58 @@ def test_the_two_blockers_of_the_open_rows_are_what_the_records_say():
     }
     for name, line in bounds.items():
         assert line in (REPORTS / name).read_text(encoding="utf-8"), name
-    page = page_text()
-    for bound in ("900", "1800", "2400", "1500"):
-        assert bound in page, "the page no longer quotes the %s s bound" % bound
+    split = labelled_block("rmk:rcop-split-computation")
+    assert "At the $F_2$ cusp the Coxeter chamber is given in @thm:cone-inventory-printed" in split
+    assert "requires the geometric constancy or wall-crossing theorem for the chosen rational-curve divisor" in split
+    limit = labelled_block("rmk:missing-stable-limit")
+    assert "determine the stable combinatorial type" in limit
+    assert "A whole Coxeter cone determines the type only if geometric constancy on that cone has been proved" in limit
+    assert "requires its own realization and stable-limit theorem" in limit
+    assert "Construct the rational-curve stable limits described in @rmk:missing-stable-limit" in labelled_block(
+        "qst:recognizable-semifan"
+    )
 
 
 def test_a_recognizable_divisor_failing_the_coarsening_is_exhibited():
-    """Question 1 of qst:recognizable-semifan, decided in prose from the published sources.
+    """A recognizable divisor whose semifan does not coarsen, decided from published sources.
 
     The issue accepts a proof, a disproof or a computation record.  The proof is
-    lem:rcop-refinement-criterion: R_rcop is recognizable (AE23 Thm. 10.11, printed p. 36) and
-    (W) fails for it at the unique F_2 cusp, so the universal family of stable pairs does not
-    extend over the Coxeter toroidal compactification.  No computation record is claimed, and
-    the test therefore asserts the proof rather than a transcript.
+    lem:rcop-refinement-criterion: R_rcop is recognizable (AE23 Thm. 10.11) and (W) fails for it
+    at the unique F_2 cusp, so the classifying map of the stable pairs does not extend over the
+    Coxeter toroidal compactification.  No computation record is claimed, and the test therefore
+    asserts the proof rather than a transcript.
     """
-    page = page_text()
-    assert "the rational-curve divisor $R_{\\rcop}$ on $F_2$ is recognizable [@AE23, Thm. 10.11, printed p. 36]" in page
-    assert "does not extend over the Coxeter toroidal compactification" in page
-    assert "hypothesis (W) fails for $R_{\\rcop}$" in page
+    lemma = labelled_block("lem:rcop-refinement-criterion")
+    assert "The rational-curve divisor does not coarsen the Coxeter semifan at the $F_2$ cusp" in lemma
+    assert "recognizable by [@AE23, Thm. 10.11]" in lemma
+    assert "does not extend over the Coxeter toroidal compactification" in lemma
+    assert "neither does a family of stable pairs inducing that map" in lemma
+    inventory = labelled_block("thm:cone-inventory-printed")
+    assert "By @lem:rcop-refinement-criterion, the semifan of $R_{\\rcop}$ does not coarsen this Coxeter semifan" in inventory
 
 
 def test_the_citations_and_the_open_status_carry_their_printed_pages():
-    """The referee's citation repair, and the source's own statement of what remains.
+    """The referee's citation repair, and the statement of what remains.
 
     The Coxeter-fan counts 19/82 and 10/46 are Corollary 4.3 in Section 4A of ABE22, printed
     p. 13, not Section 4C on p. 14; the two squares -8 and -4 are Section 4C, printed p. 14,
-    and stay there.  The remaining cusps are not a gap of this repository: AE23, Introduction,
-    printed p. 3, states that there is no explicit description of the rational-curve semifan
-    and calls one an interesting open question, and the page, the register and the dissertation
-    section must carry that sentence with its page.
+    and stay there.  The full semifan is stated as a question, with the published part of its
+    answer cited, and the register and the dissertation do not claim more.
     """
-    page = page_text()
-    assert "[@ABE22, Cor. 4.3, §4A, printed p. 13] prints the counts" in page
-    assert "[@ABE22, §4C, printed p. 14] prints the counts" not in page
-    assert "[@ABE22, §4C, printed p. 14]," in page, "the squares are still cited to Section 4C"
-    assert "an interesting open question" in page
-    assert "[@AE23, Intro., printed p. 3]" in page
-    assert "[@AE22, §3A, printed p. 10]" in page, "the long-root convention is not recorded"
-    assert "$h_\\beta=\\sigma_{22}\\cap\\beta_L^\\perp$" in page
-    assert "the long root $g$ at $k=2$ is included in this and does not repair (W)" in page
-    register = REGISTER.read_text(encoding="utf-8")
-    assert "[@AE23, Intro., printed p. 3]" in register
+    counts = labelled_block("rmk:cone-inventory")
+    assert "$19$ facets and $82$ rays" in counts and "$10$ facets and $46$ rays" in counts
+    assert "[@ABE22, Corollary 4.3, §4A, p. 13]" in counts
+    failure = labelled_block("prop:semifan-coarsening-fails")
+    assert "\\gamma_L^2=-4" in failure and "\\beta_L^2=-12" in failure and "=-8" in failure
+    assert "as [@ABE22, §4C, printed p. 14] prints them" in failure
+    criterion = labelled_block("lem:wall-criterion")
+    assert "[@AE22, §3A, printed p. 10]" in criterion, "the long-root convention is not recorded"
+    question = labelled_block("qst:recognizable-semifan")
+    assert "established by [@AE23, Theorems 9.1 and 10.11]" in question
+    assert "determine the complete semifan of the recognizable rational-curve divisor" in question
+    assert "Determine the full $F_2$ semifan" in register_row()
     dissertation = DISSERTATION.read_text(encoding="utf-8")
-    assert "[@AE23, Intro., printed p. 3]" in dissertation
+    assert "neither a determination of the entire ambient rational-curve semifan nor a counterexample at a Coble cusp" in dissertation
 
 
 def test_the_wall_criterion_is_on_the_page():
@@ -439,12 +493,13 @@ def test_the_wall_criterion_is_on_the_page():
     only where the boundary lattice is 2-elementary (AE22, 3A, p. 10). Gamma is the
     group of changes of marking, not a discriminant kernel (AE23, Cor. 2.9, printed p. 5).
     """
-    page = page_text()
-    assert "#lem:wall-criterion" in page
-    assert "If $H$ is not the mirror of a vector of $\\bar T$ of square $-2$ or $-4$" in page
+    page = labelled_block("lem:wall-criterion")
+    assert re.search(
+        r"If \$H\$ is not the mirror (\(@[\w:-]+\) )?of a vector of \$\\bar T\$ of square \$-2\$ or \$-4\$", page
+    )
     assert "spans one of those $24$ root mirrors" in page
     assert "the $(-2)$-vectors in every diagram read here" in page
-    assert "Cor. 2.9, printed p. 5" in page
+    assert "Cor. 2.9, printed p. 5" in labelled_block("lem:minus-two-reflections-lift")
 
 
 def test_every_minus_two_reflection_of_the_boundary_lattice_lifts():
@@ -518,18 +573,21 @@ def test_the_cusp_census_says_where_the_constraint_bites():
 def test_the_k_one_two_cusps_are_the_survivors_and_nothing_printed_decides_them():
     """Where the constraint is silent, and what is printed there.
 
-    By the census the p_* > 1 cusps with k in {1,2} are those of F_{N^2} and F_{2N^2},
+    By the census the p_* > 1 cusps with k in {1,2} are those with d = N^2 and d = 2N^2,
     N >= 2, with the class {+-q} a unit modulo N.  There z has square -2 or -4, so z^perp
     IS a root mirror and neither the wall criterion nor the generalized-unigonal constraint
     fires.  At k = 1 the boundary lattice is the F_2 cusp lattice, whose Coxeter fan is the
-    printed 24-root one (AET23, Def. 4.1 and Fig. 1, printed pp. 21-22), so (W) there is a
-    well-posed question about a printed fan; no printed source gives a cone of F_rc at those
-    cusps, so it is not decided.
+    printed 24-root one (AET23, Def. 4.1 and Fig. 1, printed pp. 21-22); the comparison there
+    is part of the open question.
     """
-    page = page_text()
-    assert "#lem:k-one-two-sharp" in page
-    assert "is a well-posed question about a printed fan" in page
-    assert "neither criterion fires" in page
+    page = labelled_block("lem:k-one-two-sharp")
+    assert "so that $d=N^2$ or $d=2N^2$ with $N\\ge2$" in page
+    assert "$z^2=-2$ at $k=1$ and $z^2=-4$ at $k=2$" in page
+    assert "satisfies the square condition in @lem:wall-criterion" in page
+    assert "the hypothesis of @lem:wall-criterion fails" in page
+    assert "its conclusion needs $k\\notin\\{1,2\\}$" in page
+    assert "the twenty-four-root fan of the $F_2$ cusp" in page
+    assert "is the $k=1$, $p>1$ case of @qst:recognizable-semifan" in page
 
 
 def test_the_coble_pair_semifan_table_merges_no_walls():
@@ -538,24 +596,39 @@ def test_the_coble_pair_semifan_table_merges_no_walls():
     The table merged walls by a test research#672 refuted; the record
     coble_672-zero-cusp-sterk-two-run.txt prints the projected walls and an empty
     proportional-pair set at all four cusps, so no two walls coincide and the counts
-    are 9, 11, 10, 13 -- the same as thm:coble-zero-cusp-sterk-two.
-    The degeneracy claim concerns only the recorded pairs; cusp 5 owes a five-wall Gram.
+    are 9, 11, 10, 13.  Cusp 5 owed the Gram matrix of its five irrelevant walls;
+    coble_796_actual_restriction-run.txt computes it, and its signature is checked here.
     """
     page = (REPO / "writing/coble/cusp-correspondence/cusp-diagram-calculations.md").read_text(
         encoding="utf-8"
     )
-    assert "| distinct walls | $9$ | $11$ | $10$ | $13$ |" in page
-    assert "no two walls coincide" in page
-    assert "for the pairs the record lists $q(x)=q(y)=-2$" in page
-    assert "$5$, on $5$ walls" in page
-    assert "are owed for the five" in page
+    assert "| distinct restricted walls | $9$ | $11$ | $10$ | $13$ |" in page
+    assert "respectively $9,11,10,13$ actual, distinct reflective facets" in page
+    assert "| effective irrelevant walls | $4$ | $10,12$ | $10,11$ | $9,10,12,13,14$ |" in page
+    assert "It has rank five and signature $(1,4)$, not negative semidefinite" in page
     assert "$x+y$ is isotropic there while" not in page
     assert "$4\\equiv 11$" not in page and "$3\\equiv 13\\equiv 10$" not in page
-    record = REPORTS / "coble_672-zero-cusp-sterk-two-run.txt"
-    assert record.exists()
-    text = record.read_text(encoding="utf-8")
+    text = (REPORTS / "coble_672-zero-cusp-sterk-two-run.txt").read_text(encoding="utf-8")
     assert text.count("proportional pairs []") == 4
     assert "projected 11" in text and "projected 13" in text
+    restriction = (REPORTS / "coble_796_actual_restriction-run.txt").read_text(encoding="utf-8")
+    printed = restriction[restriction.index("cusp 5 "):].split("irrelevant Gram ", 1)[1].split(" rank ")[0]
+    gram = [[int(entry) for entry in re.findall(r"-?\d+", row)] for row in re.findall(r"\[([^\[\]]+)\]", printed)]
+    displayed = "\\begin{pmatrix}\n" + "\\\\\n".join("&".join(map(str, row)) for row in gram) + "\n\\end{pmatrix}"
+    assert displayed in page
+    # Signs of the leading principal minors: one change from the negative definite pattern.
+    minors = [determinant([row[:size] for row in gram[:size]]) for size in range(1, 6)]
+    assert minors[4] > 0 and determinant([row[3:] for row in gram[3:]]) == -8
+    assert [minor > 0 for minor in minors[:3]] == [False, True, False]
+
+
+def determinant(matrix):
+    if not matrix:
+        return 1
+    return sum(
+        (-1) ** column * entry * determinant([row[:column] + row[column + 1:] for row in matrix[1:]])
+        for column, entry in enumerate(matrix[0])
+    )
 
 
 def test_the_cusp_census_record_reproduces_its_table():
@@ -589,28 +662,33 @@ def test_the_cusp_census_record_reproduces_its_table():
 def test_the_register_row_records_where_the_question_now_stands():
     """Item 2 of the issue, kept true after the constraint and the census landed.
 
-    The register row is the standing statement of this open question, so it has to say
-    that (W) is now decided conditionally at every p_* > 1 cusp except the unit classes of
-    F_{N^2} and F_{2N^2}, N >= 2, and that those are blocked on the stable limit.
+    The register row is the standing statement of this open question: it names the F_2
+    counterexample, the constraint at the higher-degree cusps with the classes it does not
+    reach, and the stable-limit computation.  The census gives those classes.
     """
-    register = REGISTER.read_text(encoding="utf-8")
-    assert "@lem:generalized-unigonal-constraint" in register
-    assert "@lem:k-one-two-sharp" in register
-    assert "except the unit classes of $F_{N^2}$ and $F_{2N^2}$" in register
-    assert "@rmk:missing-stable-limit" in register
+    row = register_row()
+    assert "@lem:generalized-unigonal-constraint retains the exceptional higher-degree cusp classes" in row
+    assert "@rmk:missing-stable-limit" in row
+    census = labelled_block("lem:cusp-census")
+    assert "exactly those of $F_{2N^2}$ and of $F_{4N^2}$ whose class $\\{\\pm q\\}$ has $\\gcd(q,N)=1$" in census
+    assert "Treat the non-unigonal cusp cases with the constraints of @lem:generalized-unigonal-constraint and @lem:wall-criterion" in labelled_block(
+        "qst:recognizable-semifan"
+    )
 
 
 def test_the_dissertation_states_what_is_known_beyond_d_one():
-    """The third page that states the open form: the dissertation's semitoroidal section.
+    """The dissertation's semitoroidal section states the published comparisons and the failure.
 
-    It already cites @lem:rcop-refinement-criterion and @prop:semifan-coarsening-extension
-    from the coble chapter, so the new lemmas resolve there; what it lacked is the
-    constraint and the survivor set.
+    Its table gives the coarsening cases with their divisors, its closing paragraph the two
+    cases in which the semifan refines instead, and it limits the F_2 statement to the
+    unigonal hyperplane.
     """
     dissertation = DISSERTATION.read_text(encoding="utf-8")
-    assert "@lem:generalized-unigonal-constraint" in dissertation
-    assert "@lem:k-one-two-sharp" in dissertation
-    assert "except the unit classes of $F_{N^2}$ and $F_{2N^2}$" in dissertation
+    assert "The Coxeter fan refines the ramification semifan" in dissertation
+    assert "K3 surfaces with a nonsymplectic involution and a fixed component $C_g$, $g\\ge2$" in dissertation
+    assert "gives a nine-cone subdivision of each Coxeter chamber" in dissertation
+    assert "its unigonal restriction is that elliptic fan [@AE23, Theorem 10.16, pp. 37--38; @lem:rcop-refinement-criterion]" in dissertation
+    assert "The comparison is on that hyperplane" in dissertation
 
 
 def test_the_p_greater_one_cusp_lattice_record_reproduces_and_the_page_states_it():
@@ -639,12 +717,10 @@ def test_the_p_greater_one_cusp_lattice_record_reproduces_and_the_page_states_it
     assert "general cusp: d = 144, N = 12, d_0 = 1, q = 5, h = 1, p = 12, k = 1, a = 5" in produced
     assert "z = 2 v + 5 u, z^2 = -2" in produced
     assert "general cusp: d = 16, N = 4, d_0 = 1, q = 2, h = 2, p = 2, k = 4, a = 1" in produced
-    page = page_text()
-    assert "#lem:cusp-lattice-p-greater-one" in page
+    page = labelled_block("lem:cusp-lattice-p-greater-one")
     assert "$\\langle-2k\\rangle\\oplus U\\oplus E_8(-1)^{\\oplus2}$" in page
     assert "boundary lattice of the unigonal cusp of $F_{2k}$" in page
-    register = REGISTER.read_text(encoding="utf-8")
-    assert "lem:cusp-lattice-p-greater-one" in register
+    assert "must be squared: the quotient has discriminant $2d/p_*^2=2k$" in page
 
 
 def test_the_unigonal_locus_meets_only_the_p_one_cusp():
@@ -656,12 +732,9 @@ def test_the_unigonal_locus_meets_only_the_p_one_cusp():
     unigonal cusp, and at a p_* > 1 cusp the identification of R_rc with ABE22's
     divisor is unavailable.
     """
-    page = page_text()
-    assert "#lem:unigonal-locus-cusp-support" in page
+    page = labelled_block("lem:unigonal-locus-cusp-support")
     assert "meets only the $0$-cusps with $p_*(\\delta)=1$" in page
     assert "cannot be applied there" in page
-    register = REGISTER.read_text(encoding="utf-8")
-    assert "lem:unigonal-locus-cusp-support" in register
 
 
 def test_the_k_greater_one_comparison_group_is_not_a_lattice():
@@ -673,16 +746,13 @@ def test_the_k_greater_one_comparison_group_is_not_a_lattice():
     hence W_2(N_k) has infinite index in Orth(N_k), and by AET23 Def. 3.5 the Coxeter
     semifan is not a fan.
     """
-    page = page_text()
-    assert "#lem:k-not-two-reflective" in page
+    page = labelled_block("lem:k-not-two-reflective")
     assert "[@Nik79b, Thm. 0.2.2, printed p. 1403]" in page
     assert "[@Nik79b, Prop. 0.2.1, printed p. 1402, and the equivalence on p. 1404;" in page
-    assert "against a semifan and not a fan" in page
+    assert re.search(r"against a semifan (\(@[\w:-]+\) )?and not a fan", page)
     assert "if and only if $k=1$" in page
     assert "$p_*(\\delta)=\\sqrt d$" in page
     assert "has a two-reflective boundary lattice only for $d=1$" in page
-    register = REGISTER.read_text(encoding="utf-8")
-    assert "lem:k-not-two-reflective" in register
 
 
 def test_the_k_greater_one_comparison_fan_is_not_a_prism():
@@ -693,12 +763,9 @@ def test_the_k_greater_one_comparison_fan_is_not_a_prism():
     Coxeter chamber of N_k is strictly smaller than the prism, and for k >= 2 the fan at
     the cusp with d/p^2 = k cannot be read off the printed 24-root diagram.
     """
-    page = page_text()
-    assert "#lem:k-greater-one-fan-not-prism" in page
+    page = labelled_block("lem:k-greater-one-fan-not-prism")
     assert "is not the product of the printed $F_2$ fan with a line" in page
     assert "$r=g+(k-1)e+f$" in page
-    register = REGISTER.read_text(encoding="utf-8")
-    assert "lem:k-greater-one-fan-not-prism" in register
 
 
 def test_the_p_greater_one_cusp_shares_a_one_cusp_with_the_unigonal_one():
@@ -718,24 +785,24 @@ def test_the_p_greater_one_cusp_shares_a_one_cusp_with_the_unigonal_one():
     assert "$H_{J,\\delta}=H_{J,e_2}$" in page
     assert "with $p_*(\\delta_\\eta)=p>1$" in page
     assert "k=d/p^2=d_0h^2" in page
-    register = REGISTER.read_text(encoding="utf-8")
-    assert "lem:p-cusp-meets-unigonal" in register
 
 
 def test_the_mirror_trace_step_does_not_claim_the_lattice_has_no_minus_four_vector():
     """gamma_L itself is a vector of N of square -4, so the square -4 case is not empty.
 
-    What excludes the two facets is that the Coxeter fan is cut by the (-2)-roots alone
-    (AET23 Def. 4.1, printed p. 21), and that no (-2)-vector other than +-t has its mirror
-    through h_gamma or h_beta.  The landed version said the square (-4) case was empty, by a
-    count of N* that ignores gamma_L in U + E8(-1)^2; that sentence must not return.
+    What makes the interior of an M-chamber one stratum of the ambient fan is that the Coxeter
+    fan is cut by the (-2)-roots alone (AET23 Def. 4.1, printed p. 21), and that a (-2)-vector
+    at + w of <t> + M with a and w nonzero has no mirror inside the positive cone of M.  An
+    earlier version said the square (-4) case was empty, by a count of N* that ignores gamma_L
+    in U + E8(-1)^2; that sentence must not return.
     """
-    page = page_text()
-    block = page[page.index("#lem:rcop-refinement-criterion"):page.index("#qst:recognizable-semifan")]
+    block = labelled_block("lem:rcop-refinement-criterion")
     assert "$2s$ with $s\\in N^*$" not in block
     assert "and here that case is empty" not in block
-    assert r"$\gamma_L$ itself has $\gamma_L^2=-4$" in block
-    assert r"no $(-2)$-vector other than $\pm t$" in block
+    assert "cut out by the mirrors of all $r\\in N$ with $r^2=-2$" in block
+    assert "w^2=2a^2-2" in block
+    assert "If $a\\ne0$ and $w\\ne0$, then $w^2\\ge0$" in block
+    assert "\\gamma_L^2=-4" in labelled_block("prop:semifan-coarsening-fails")
 
 
 @pytest.mark.xfail(

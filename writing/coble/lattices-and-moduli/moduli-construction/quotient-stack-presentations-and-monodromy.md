@@ -351,7 +351,7 @@ The fibre of the full marked period map consists of the Kähler chambers meeting
 
 
 $Z$ is the union of the hyperplanes of the $(-2)$-vectors of $T_\Co$ (@prop:the-coble-locus-in-the-period-domain). Its complement is the set of periods realised by some Coble cover, because the criterion for the marking's involution to be an automorphism is that no $(-2)$-class of $T_\Co$ become algebraic.
-The D2a arrangement $\calH_T$ is strictly larger. Its components arise from the classes $\gamma$ with $\gamma^2\in\set{0,-4,-6,-8}$ in @lem:d2-arrangement-classes, and a family member degenerates along these divisors (@lem:d2-vanishing-reflections(2)). The base $B$ is the labelled moduli space of @lem:d2a-family-is-yzz, with classifying map of @lem:d2a-period-map. Its arrangement is defined by that family.
+The D2a arrangement $\calH_T$ is strictly larger. Its components arise from the classes $\gamma$ with $\gamma^2\in\set{-2,-4,-6,-8}$ in @lem:d2-arrangement-classes, and a family member degenerates along these divisors (@lem:d2-vanishing-reflections(2)). The base $B$ is the labelled moduli space of @lem:d2a-family-is-yzz, with classifying map of @lem:d2a-period-map. Its arrangement is defined by that family.
 
 Thus the D2a family gives a proper open locus among smooth Coble covers: it removes $\calH_T$, whereas smooth covers have periods in $\bD\sm Z$.
 

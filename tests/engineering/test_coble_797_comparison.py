@@ -35,15 +35,17 @@ def test_the_comparison_lemma_exists_and_cites_both_sides():
 def test_the_functor_is_fully_faithful_with_the_stated_image():
     text = page_text(MC)
     body = _block(text, LEMMA)
-    assert "fully faithful" in body
-    assert "\\abs{-K_{X/\\iota}}=\\emptyset" in body or "abs{-K}" in body
+    assert "fully faithful morphism $\\mcM_\\Co\\to\\mathfrak{Inv}$" in body
+    assert "Over $\\CC$ the morphism is essentially surjective" in body
+    assert "$\\abs{-K_S}=\\emptyset$ and $\\abs{-2K_S}=\\theset{C}$" in body
 
 
 def test_openness_is_not_claimed_without_a_citation():
     text = page_text(MC)
     body = _block(text, LEMMA)
-    if "open" in body:
-        assert "semicontinuity" in body or "not proved" in body
+    openness = body.split("form an open dense substack of $\\mcM_\\Co$", 1)
+    assert len(openness) == 2
+    assert openness[1].split(".", 1)[0].endswith("(@thm:coble-classical-substack-is-open-dense-and-proper)")
 
 
 def _run_all() -> int:
