@@ -49,14 +49,15 @@ docs-publish:
     set -euo pipefail
     site="$(pwd)/writing/.book/_site"
     releases="$(pwd)/writing/.book/.releases"
-    link=/var/www/static-sites/lattice-research
+    link="${DOCS_SERVED_LINK:-/var/www/static-sites/lattice-research}"
+    url="${DOCS_SERVED_URL:-http://127.0.0.1/}"
     [ -f "$site/index.html" ] || { echo "docs-publish: $site has no index.html" >&2; exit 1; }
     mkdir -p "$releases"
     new="$releases/$(date +%Y%m%dT%H%M%S)-$(git rev-parse --short HEAD)"
     cp -a "$site" "$new"
     ln -sfn "$new" "$link.next"
     mv -T "$link.next" "$link"
-    code=$(curl -s -o /dev/null -w '%{http_code}' -H 'Host: lattice-research.localhost' http://127.0.0.1/)
+    code=$(curl -s -o /dev/null -w '%{http_code}' -H 'Host: lattice-research.localhost' "$url")
     [ "$code" = 200 ] || { echo "docs-publish: nginx answered $code for lattice-research.localhost" >&2; exit 1; }
     ls -1d "$releases"/*/ | head -n -2 | while read -r old; do trash "$old"; done
     echo "docs-publish: http://lattice-research.localhost/ is serving $(find "$new" -name '*.html' | wc -l) pages from $new"

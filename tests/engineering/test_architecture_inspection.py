@@ -15,11 +15,13 @@ from dzack_research.utilities.source_inventory import source_fingerprint
 
 
 ROOT = Path(__file__).resolve().parents[2]
+SCRATCH = ROOT / ".tmp"  # ignored by git, so a fresh checkout has none
+SCRATCH.mkdir(exist_ok=True)
 
 
 class ArchitectureInspection(unittest.TestCase):
     def test_source_routes_keep_receiver_and_lexical_owner(self) -> None:
-        with tempfile.TemporaryDirectory(dir=ROOT / ".tmp") as directory:
+        with tempfile.TemporaryDirectory(dir=SCRATCH) as directory:
             source = Path(directory) / "subgroups.py"
             source.write_text(
                 'class Subgroups:\n'
@@ -45,7 +47,7 @@ class ArchitectureInspection(unittest.TestCase):
             self.assertEqual(data["files"], [str(source)])
 
     def test_source_parse_failure_is_visible(self) -> None:
-        with tempfile.TemporaryDirectory(dir=ROOT / ".tmp") as directory:
+        with tempfile.TemporaryDirectory(dir=SCRATCH) as directory:
             source = Path(directory) / "broken.py"
             source.write_text("class Broken(\n")
             result = self.run_tool("refactor_survey", "--root", directory, "subgroup", check=False)
@@ -53,7 +55,7 @@ class ArchitectureInspection(unittest.TestCase):
             self.assertIn("broken.py", result.stderr)
 
     def test_declared_categories_are_inspectable_without_sage(self) -> None:
-        with tempfile.TemporaryDirectory(dir=ROOT / ".tmp") as directory:
+        with tempfile.TemporaryDirectory(dir=SCRATCH) as directory:
             source = Path(directory) / "categories.py"
             source.write_text(
                 'class Sets(OwnedCategory):\n'
@@ -76,7 +78,7 @@ class ArchitectureInspection(unittest.TestCase):
             self.assertEqual(json.loads(down.stdout)["vertices"], ["Subgroups", "Subsets"])
 
     def test_snapshot_slices_and_changes_preserve_method_owners(self) -> None:
-        with tempfile.TemporaryDirectory(dir=ROOT / ".tmp") as directory:
+        with tempfile.TemporaryDirectory(dir=SCRATCH) as directory:
             root = Path(directory)
             (root / "source.py").write_text("x = 1\n")
             categories = {
