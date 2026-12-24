@@ -12,7 +12,8 @@ through the same relative links, and no chapter belongs to two units.
 
 The book is rendered in two passes, for the reason `TRAPS.md` gives: a reference to a
 block of a later chapter needs the registry that the whole book writes. Pass 1 gives the
-state: the numbered-block registry and Quarto's cross-reference index. Pass 2 starts
+state: the numbered-block registry, Quarto's cross-reference index and the works that each
+chapter cites, from which Quarto makes the one reference list of the book. Pass 2 starts
 every process from the joined state of pass 1 and gives the pages. Pass 2 writes the
 state again; if it is not the state that pass 1 gave, the numbers on the pages are not
 settled and the script stops.
@@ -33,6 +34,7 @@ Quarto command from $QUARTO (default `uvx --from quarto-cli quarto`).
 
 import argparse
 import glob
+import html
 import json
 import os
 import re
@@ -121,13 +123,41 @@ def owned_state(project: Path, chapters: list[str]) -> dict:
             for name in chapters
             for entry in index.get(name, {}).values()
         },
+        "cites": {
+            name: page_cites(project / "_site" / Path(name).with_suffix(".html"))
+            for name in chapters
+        },
     }
+
+
+def page_cites(page: Path) -> list[str]:
+    """The keys of the works that a page cites, as Quarto reads them from the page."""
+    found = re.findall(r'data-cites="([^"]*)"', page.read_text())
+    return sorted({key for keys in found for key in html.unescape(keys).split()})
+
+
+def write_cites(site: Path, cites: dict[str, list[str]]) -> None:
+    """Give Quarto the citations of the chapters that another process renders.
+
+    The chapter with the `#refs` block lists the works of the whole book. Quarto reads
+    them from the pages of the site that the current render did not write, so each page
+    that is not there yet is a page with the citations alone. `collect` leaves it out.
+    """
+    for name, keys in cites.items():
+        page = site / Path(name).with_suffix(".html")
+        if not page.exists():
+            page.parent.mkdir(parents=True, exist_ok=True)
+            page.write_text(
+                "<!DOCTYPE html><html><body>"
+                f'<span class="citation" data-cites="{html.escape(" ".join(keys))}">'
+                "</span></body></html>"
+            )
 
 
 def join_states(states: list[dict]) -> dict:
     return {
         kind: {key: value for state in states for key, value in state[kind].items()}
-        for kind in ("registry", "index", "entries")
+        for kind in ("registry", "index", "entries", "cites")
     }
 
 
@@ -164,6 +194,7 @@ def render(parts, state: dict | None, site: Path, number: int) -> tuple[dict, st
         )
         if state:
             write_state(project, state)
+            write_cites(project / "_site", state["cites"])
         done, logs = [], []
         while (unit := take(todo)) is not None:
             target, chapters = unit
@@ -282,7 +313,7 @@ def settled(before: dict, after: dict) -> None:
     """Stop unless pass 2 wrote for its chapters the state that pass 1 gave it."""
     changed = [
         f"{key}\n  pass 1: {json.dumps(first)}\n  pass 2: {json.dumps(second)}"
-        for kind in ("registry", "index", "entries")
+        for kind in ("registry", "index", "entries", "cites")
         for key in sorted(after[kind])
         if (first := numbers(before[kind].get(key)))
         != (second := numbers(after[kind][key]))
