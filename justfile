@@ -430,6 +430,16 @@ test-push:
 test-ci:
     @just -f ~/ai-review-ci/justfiles/sage.just -d . test-ci
 
+[doc("Setup step of the push checks: leave the expectation subtrees to expectation-suite.yml (specs/000-feedback-loop).")]
+[private]
+_ci-tooling-suite:
+    @echo "PYTEST_ADDOPTS=--deselect tests/constructions --deselect tests/user_simulations" >> "$GITHUB_ENV"
+
+[doc("Setup step of expectation-suite.yml: run the expectation subtrees alone.")]
+[private]
+_ci-expectation-suite:
+    @echo "PYTEST_ADDOPTS=--deselect tests/engineering --deselect tests/utilities" >> "$GITHUB_ENV"
+
 [doc("The scheduled whole-tree audit.")]
 [private]
 ambient:
