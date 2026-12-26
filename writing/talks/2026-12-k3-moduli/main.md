@@ -754,7 +754,19 @@ T&\longrightarrow \Omega_{L_{2d}},\\
 t&\longmapsto[m_{t,\CC}(H^{2,0}(X_t))].
 \end{aligned}
 \]
-Changing $m$ acts on the period by $O(L_{2d})$; the unmarked period therefore lies in $O(L_{2d})\backslash \Omega_{L_{2d}}$.
+Changing $m$ acts on the period by $O(L_{2d})$; the unmarked primitive Hodge structure therefore lies in $O(L_{2d})\backslash \Omega_{L_{2d}}$. For the polarized surface, fix a primitive $h\in L_{K3}$ of square $2d$ and identify $L_{2d}=h^\perp$. Nikulin's integral gluing criterion (Corollary 1.5.2), as applied by Gritsenko–Hulek–Sankaran ([§2.5, Theorem 2.9 and proof](https://arxiv.org/pdf/1012.4155v2#page=11)), gives
+\[
+\begin{aligned}
+\Gamma_h&=\operatorname{im}\bigl(\operatorname{Stab}_{O(L_{K3})}(h)\to O(L_{2d})\bigr)
+=\ker\bigl(O(L_{2d})\to O(A_{L_{2d}},q_{L_{2d}})\bigr),\\
+\Omega_{L_{2d}}^\circ&=\Omega_{L_{2d}}\setminus
+\bigcup_{\substack{\delta\in L_{2d}\\\delta^2=-2}}
+\PP(\delta^\perp_{\CC}),
+\end{aligned}
+\]
+where $A_{L_{2d}}=L_{2d}^\vee/L_{2d}$ and $q_{L_{2d}}$ is its discriminant quadratic form. Their polarized Torelli theorem identifies the complex coarse moduli points of smooth primitively ample polarized K3 surfaces with $\Gamma_h\backslash\Omega_{L_{2d}}^\circ$.
+
+The inclusion $h^\perp\hookrightarrow L_{K3}$ gives the upward forgetful comparison on period orbits for $\Gamma_h$, not for the full orthogonal denominator. Stellari ([Theorem 2.2, Lemmas 2.3 and 2.6, proof in §2.3](https://arxiv.org/pdf/math/0505535v2#page=3)), using Mukai's duality and Orlov's derived Torelli theorem, proves that the effective residual group acts freely and transitively on the polarized Fourier–Mukai partners in Picard rank one. In degree $12$ it has order two; both surfaces have a unique primitive ample generator, so the two polarized partners are also distinct unpolarized surfaces. Their periods coincide in the full primitive quotient but not in $O(L_{K3})\backslash\Omega_{L_{K3}}$ by weak Torelli. Consequently the original full-quotient upward arrow does not descend even on complex isomorphism classes.
 
 The forgetful map and its assignment are
 
@@ -792,11 +804,11 @@ O(L_{K3})\backslash\Omega_{L_{K3}}\\
 \&
 O(L_{K3})\backslash\Omega_{L_{K3}}^{\mathrm{alg}}\arrow[u,hook]\\
 \underbrace{\displaystyle
-\coprod_{d>0}BF_{K3,2d}^{\mathrm{alg}}}_{\dim 19}
+\coprod_{d>0}BF_{K3,2d}^{\mathrm{alg}}}_{\text{coarse dim }19}
 \arrow[u]\arrow[rr,dashed]
 \&\&
 \displaystyle
-\coprod_{d>0}O(L_{2d})\backslash \Omega_{L_{2d}}
+\coprod_{d>0}\Gamma_h\backslash \Omega_{L_{2d}}^\circ
 \arrow[u]
 \end{tikzcd}
 
