@@ -63,7 +63,7 @@ Consider the pencil in $\PP^3\times\Delta$ given by
 $$
 x_0x_1x_2x_3=t(x_0^4+x_1^4+x_2^4+x_3^4).
 $$
-For $t=0$ the @{term:def:base-scheme/fiber} is the union of the four coordinate planes, with tetrahedral dual complex. The total space is singular at the points where two coordinates vanish and the sum of the fourth powers of the other two vanishes. Each of the six coordinate lines contains four such points, giving $24$ @{term:def:ordinary-double-point/ordinary-double-points}. At one of these points, two vanishing coordinates and a local coordinate for the residual quartic put the equation in the node form $uv=tw$ to first order. A choice of small resolutions yields a smooth semistable model; different choices can be related by flops. With a symmetric distribution of the resolutions, each plane component is blown up at six points, two on each of its three boundary lines. Its dual complex remains the tetrahedron, while the anticanonical components acquire the blowups needed for the triple-point formula. The general @{term:def:base-scheme/fibre} has degree four.
+For $t=0$ the @{term:def:base-scheme/fiber} is the union of the four coordinate planes, with tetrahedral dual complex. The total space is singular at the points where two coordinates vanish and the sum of the fourth powers of the other two vanishes. Each of the six coordinate lines contains four such points, giving $24$ @{term:def:ordinary-double-point/ordinary-double-points}. At one of these points, two vanishing coordinates and a local coordinate for the residual quartic put the equation in the node form $uv=tw$ to first order. A choice of small resolutions yields a smooth semistable model; different choices can be related by flops. With a @{term:def:form-axioms/symmetric} distribution of the resolutions, each plane component is blown up at six points, two on each of its three boundary lines. Its dual complex remains the tetrahedron, while the anticanonical components acquire the blowups needed for the triple-point formula. The general @{term:def:base-scheme/fibre} has degree four.
 :::
 
 ![The four planes $H_i$ give the vertices of the tetrahedral dual complex; their pairwise lines $L_{ij}$ give its edges and their triple points give its triangular faces.](/rendered/dual_complex.jpg){#fig-tetrahedral-quartic-dual-complex}
@@ -191,7 +191,7 @@ The boundary components of $\bbcpt{\ftd}$ are classified by the @{term:def:nilpo
   The weight filtration is 3-step ($W_0 \subset W_1 \subset W_2 \subset W_3$), and $\Gr_2^W = I^\perp / I = \overline{T}_I$ has a pure polarized Hodge structure of weight 2.
 
 - Type $\mathrm{III}$ degenerations (0-cusps): $N^2 \neq 0$, $N^3 = 0$.
-  The weight filtration is of maximal length.
+  The weight filtration is of [maximal]{.other-sense} length.
   These correspond to normal crossing varieties whose dual complex is a triangulation of $S^2$.
 :::
 
@@ -201,6 +201,6 @@ The limiting mixed Hodge structure is constructed by the nilpotent @{term:def:gr
 
 For a degeneration of type II the monodromy is unipotent with $N\neq0$, $N^2=0$, so the weight filtration has the three steps $0\subset W_1\subset W_2\subset W_3$ with $\Gr^W_i=0$ otherwise; the @{term:def:primitive-embedding/primitive} part of $H^2$ contributing to $\Gr^W_2$ is annihilated by $N$ and by its transpose, hence is the orthogonal complement of the @{term:def:isotropic-subspace} $I$ of the special @{term:def:base-scheme/fibre}, quotiented by $I$ itself, which is $\overline{T}_I$ of the boundary @{term:def:lattice/lattice}.
 So the pure Hodge structure of weight $2$ on $\Gr^W_2$ is the one on $\overline{T}_I$, and by @def:signature its @{term:def:signature} is $(2-k,n-k)$ for $\rank I=k$.
-For type III the @{term:def:nilpotency-index/index} is $3$ and the weight filtration has the maximal length (@prop:weight-filtration-by-type).
+For type III the @{term:def:nilpotency-index/index} is $3$ and the weight filtration has the [maximal]{.other-sense} length (@prop:weight-filtration-by-type).
 The dual complex of the central @{term:def:base-scheme/fibre} is a triangulation of $S^2$ [@Kul77, Thm. II].
 :::

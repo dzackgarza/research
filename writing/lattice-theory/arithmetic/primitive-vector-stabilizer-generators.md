@@ -3,7 +3,7 @@
 
 ## A general generating family for the orthogonal group
 
-Throughout this section $M$ is a nondegenerate even integral @{term:def:lattice/lattice} and $B$ is its Gram matrix in a selected $\ZZ$-basis.
+Throughout this section $M$ is a @{term:def:polarization/nondegenerate} @{term:def:even-lattice/even} integral @{term:def:lattice/lattice} and $B$ is its Gram matrix in a selected $\ZZ$-basis.
 
 ::: {.lemma #lem:definite-orthogonal-enumeration title="Exact enumeration in the definite case"}
 
@@ -70,7 +70,7 @@ is finite and generates $\Orth(M)$.
 
 ::: {.proof}
 
-Since $B$ is integral, symmetric and nondegenerate, Li–Margulis [@LM16b, Theorem 2] applies with $n=r$. It asserts precisely that this set generates. Their §1.7 states that the dimensional constants can be evaluated from the argument, and their appendix supplies the compact set needed for the one constant singled out there. Hence the bound can be evaluated algorithmically from $r$. The set is finite because it is contained in a finite matrix box, and the congruence test is exact. Neither isotropy nor an integral split @{term:def:hyperbolic-plane} is a hypothesis of their theorem.
+Since $B$ is integral, @{term:def:form-axioms/symmetric} and @{term:def:polarization/nondegenerate}, Li–Margulis [@LM16b, Theorem 2] applies with $n=r$. It asserts precisely that this set generates. Their §1.7 states that the dimensional constants can be evaluated from the argument, and their appendix supplies the compact set needed for the one constant singled out there. Hence the bound can be evaluated algorithmically from $r$. The set is finite because it is contained in a finite matrix box, and the congruence test is exact. Neither isotropy nor an integral split @{term:def:hyperbolic-plane} is a hypothesis of their theorem.
 :::
 
 ::: {.theorem #thm:even-orthogonal-group-generators title="A computable finite generating family for every even orthogonal group"}
@@ -83,7 +83,7 @@ $$
 
 ::: {.proof}
 
-A nondegenerate form of positive @{term:def:rank-of-free-module/rank} is definite or indefinite. @{term:def:rank-of-free-module/initial-rank} one is definite, so the four items exhaust every possibility. The three preceding lemmas prove each one.
+A @{term:def:polarization/nondegenerate} form of positive @{term:def:rank-of-free-module/rank} is definite or indefinite. @{term:def:rank-of-free-module/initial-rank} one is definite, so the four items exhaust every possibility. The three preceding lemmas prove each one.
 :::
 
 ::: {.lemma #lem:finite-image-schreier-transversal title="A computable Schreier transversal in a finite quotient"}
@@ -96,14 +96,14 @@ $$
 
 ::: {.proof}
 
-Because $S$ generates $G$, $\varrho(X)$ generates $F_0$, so the traversal reaches every right coset of $D_0$ in $F_0$. If $C=D_0f$, then $C\varrho(x)=D_0f\varrho(x)$ is independent of $f$, hence the graph is well defined. The displayed products lie in $H$ because the two endpoint cosets agree. They are the Schreier family associated with the inverse-closed generating alphabet $X$ and the transversal $T$; the ordinary Schreier telescope proves generation.
+Because $S$ generates $G$, $\varrho(X)$ generates $F_0$, so the traversal reaches every right coset of $D_0$ in $F_0$. If $C=D_0f$, then $C\varrho(x)=D_0f\varrho(x)$ is independent of $f$, hence the graph is well defined. The displayed products lie in $H$ because the two endpoint cosets agree. They are the Schreier family associated with the inverse-closed generating alphabet $X$ and the transversal $T$; the [ordinary]{.other-sense} Schreier telescope proves generation.
 :::
 
 ## The isotropic case
 
 ::: {.notation #not:primitive-vector-stabilizer-data title="Data of a primitive isotropic vector" defines="$d$; m-v|$M_v$; k-v|$K_v$; rho-v|$\rho_v$; u-v|$U_v$; overline-g-v|$\overline G_v$"}
 
-Let $L$ be a nondegenerate (@def:metric-dual) even integral @{term:def:lattice/lattice} (@def:even-lattice) of @{term:def:rank-of-free-module/rank} $n$, and let $v\in L$ be @{term:def:primitive-embedding/primitive} and @{term:def:orthogonal-complement/isotropic}, $v^2=0$.
+Let $L$ be a @{term:def:polarization/nondegenerate} (@def:metric-dual) @{term:def:even-lattice/even} integral @{term:def:lattice/lattice} (@def:even-lattice) of @{term:def:rank-of-free-module/rank} $n$, and let $v\in L$ be @{term:def:primitive-embedding/primitive} and @{term:def:orthogonal-complement/isotropic}, $v^2=0$.
 Put
 $$
 d\definedas\divisibility_L(v),\qquad M_v\definedas v^{\perp L},\qquad K_v\definedas M_v/\ZZ v .
@@ -121,7 +121,7 @@ U_v\definedas\ker\rho_v,\qquad
 $$
 An element of $\Stab_{\Orth(L)}(v)$ @{term:def:group-orbit/preserves} @{term:not:primitive-vector-stabilizer-data/m-v} and the line $\ZZ v\subseteq M_v$, so $\rho_v$ is a well-defined homomorphism of @{term:def:group/groups}.
 Write $\pi_v\colon M_v\too K_v$ for the projection.
-Since $v$ is @{term:def:saturation/primitive} in $L$, the quotient $M_v/\ZZ v$ embeds into the free abelian @{term:def:group/group} $L/\ZZ v$. It is therefore free abelian. Lifting a @{term:def:based-module} of this quotient and adjoining $v$ gives $M_v$ a $\ZZ$-basis
+Since $v$ is @{term:def:saturation/primitive} in $L$, the quotient $M_v/\ZZ v$ embeds into the @{term:def:free-module/free} abelian @{term:def:group/group} $L/\ZZ v$. It is therefore @{term:def:free-module/free} abelian. Lifting a @{term:def:based-module} of this quotient and adjoining $v$ gives $M_v$ a $\ZZ$-basis
 $$
 m_1\definedas v,\ m_2,\ \dots,\ m_{n-1},
 $$ {#eq-isotropic-complement-basis}
@@ -131,16 +131,16 @@ Every section differs from $s$ by a homomorphism $\lambda\colon K_v\too\ZZ$, the
 
 ::: {.lemma #lem:isotropic-complement-structure title="The orthogonal complement of a primitive isotropic vector"}
 
-With the notation of @not:primitive-vector-stabilizer-data, $M_v$ is @{term:def:saturation/primitive} of @{term:def:rank-of-free-module/rank} $n-1$ in $L$, its @{term:def:two-witnesses} is $\ZZ v$, and $K_v$ is an even integral @{term:def:lattice/lattice} of @{term:def:rank-of-free-module/rank} $n-2$ with nondegenerate polarization, so $A_{K_v}=K_v^\#/K_v$ (@def:metric-dual) is finite.
+With the notation of @not:primitive-vector-stabilizer-data, $M_v$ is @{term:def:saturation/primitive} of @{term:def:rank-of-free-module/rank} $n-1$ in $L$, its @{term:def:two-witnesses} is $\ZZ v$, and $K_v$ is an @{term:def:even-lattice/even} integral @{term:def:lattice/lattice} of @{term:def:rank-of-free-module/rank} $n-2$ with @{term:def:polarization/nondegenerate} polarization, so $A_{K_v}=K_v^\#/K_v$ (@def:metric-dual) is finite.
 Moreover $\ZZ v$ is @{term:def:saturation/primitive} in $M_v$.
 :::
 
 ::: {.proof}
 
 The functional $\beta_L(v,-)\colon L\to\ZZ$ has @{term:def:codomain-of-a-map/image} $d\ZZ$, so its @{term:def:kernel-cokernel} $M_v$ has @{term:def:rank-of-free-module/rank} $n-1$ and $L/M_v\cong d\ZZ$; in particular $M_v$ is @{term:def:saturation/primitive} in $L$.
-The radical of the restriction of $\beta_L$ to $M_v$ is $(M_{v,\QQ})^{\perp}\cap M_v$, and the orthogonal complement of $M_{v,\QQ}$ in $L_\QQ$ is $\QQ v$ because $M_v$ has @{term:def:rank-of-free-module/rank} $n-1$ and $L$ is nondegenerate; so the radical is $\QQ v\cap L=\ZZ v$, by primitivity of $v$.
+The @{term:def:two-witnesses} of the restriction of $\beta_L$ to $M_v$ is $(M_{v,\QQ})^{\perp}\cap M_v$, and the orthogonal complement of $M_{v,\QQ}$ in $L_\QQ$ is $\QQ v$ because $M_v$ has @{term:def:rank-of-free-module/rank} $n-1$ and $L$ is @{term:def:polarization/nondegenerate}; so the @{term:def:two-witnesses} is $\QQ v\cap L=\ZZ v$, by primitivity of $v$.
 Again by primitivity, $\QQ v\cap M_v=\ZZ v$, so $\ZZ v$ is @{term:def:saturation/primitive} in $M_v$ and $K_v$ is torsion-free of @{term:def:rank-of-free-module/rank} $n-2$.
-The polarization of $K_v$ is the restriction of $\beta_L$ to $M_v$ modulo its radical, hence integral and nondegenerate, and its values are even because $L$ is even and $v^2=0$.
+The polarization of $K_v$ is the restriction of $\beta_L$ to $M_v$ modulo its @{term:def:two-witnesses}, hence integral and @{term:def:polarization/nondegenerate}, and its values are [even]{.other-sense} because $L$ is @{term:def:even-lattice/even} and $v^2=0$.
 
 :::
 
@@ -156,7 +156,7 @@ The subgroup fixing $v$ is $\Hom(K_v,\ZZ v)\rtimes\Orth(K_v)$.
 
 ::: {.proof}
 
-This is @prop:orthogonal-group-degenerate applied to $M_v$, whose radical is $\ZZ v$ and whose nondegenerate quotient is $K_v$ by @lem:isotropic-complement-structure.
+This is @prop:orthogonal-group-degenerate applied to $M_v$, whose @{term:def:two-witnesses} is $\ZZ v$ and whose @{term:def:polarization/nondegenerate} quotient is $K_v$ by @lem:isotropic-complement-structure.
 The subgroup fixing $v$ is the preimage of $\{\id_{\ZZ v}\}\times\Orth(K_v)$ under the displayed @{term:def:isomorphism-of-objects/isomorphism}.
 
 :::
@@ -185,7 +185,7 @@ Multiplicativity $t(e,a)t(e,b)=t(e,a+b)$ is [@GHS08, §3.1, eq. (5)].
 
 Conversely let $g$ fix $e$ and act as the identity on $e^{\perp V}/\QQ e$.
 Then $g(x)-x\in\QQ e$ for $x\in e^{\perp V}$, and $c(x)$ defined by $g(x)=x+c(x)e$ is a $\QQ$-linear functional on $e^{\perp V}$ with $c(e)=0$.
-The restriction of the form to $e^{\perp V}$ has radical exactly $\QQ e$ and $V$ is nondegenerate, so the induced pairing identifies $e^{\perp V}/\QQ e$ with its dual; hence there is a unique $a\in e^{\perp V}/\QQ e$ with $c(x)=-(a,x)$ for all $x\in e^{\perp V}$.
+The restriction of the form to $e^{\perp V}$ has @{term:def:two-witnesses} exactly $\QQ e$ and $V$ is @{term:def:polarization/nondegenerate}, so the induced pairing identifies $e^{\perp V}/\QQ e$ with its dual; hence there is a unique $a\in e^{\perp V}/\QQ e$ with $c(x)=-(a,x)$ for all $x\in e^{\perp V}$.
 Then $g$ and $t(e,a)$ agree on $e$ and on $e^{\perp V}$, and an isometry of $V$ is determined by its restriction to $e^{\perp V}$ together with the @{term:def:codomain-of-a-map/image} of $e$, as in the first step of the proof of [@GHS08, §3.1, Lem. 3.1].
 
 :::
@@ -205,7 +205,7 @@ Moreover $\tilde P_v$ is a subgroup of $M_v$ containing $dM_v$ and $\ZZ v$, with
 $$
 P_v\definedas\theset{\tfrac1dm+\QQ v\mid m\in\tilde P_v}\subseteq K_{v,\QQ}=M_{v,\QQ}/\QQ v
 $$ {#eq-isotropic-kernel-lattice}
-is a free abelian @{term:def:group/group} of @{term:def:rank-of-free-module/rank} $n-2$ containing $K_v=M_v/\ZZ v$, and
+is a @{term:def:free-module/free} abelian @{term:def:group/group} of @{term:def:rank-of-free-module/rank} $n-2$ containing $K_v=M_v/\ZZ v$, and
 $$
 U_v=\ker\rho_v=\theset{t(v,a)\mid a\in P_v}\cong P_v
 $$
@@ -261,10 +261,10 @@ $$
 (m_1+m_2,f)+\tfrac12(m_1+m_2)^2=\bqty{(m_1,f)+\tfrac12m_1^2}+\bqty{(m_2,f)+\tfrac12m_2^2}+(m_1,m_2)
 $$
 shows closure under addition. Closure under negation follows from $(-m,f)+\tfrac12(-m)^2=-[(m,f)+\tfrac12m^2]+m^2$ and $(m,m)\in d\ZZ$. Thus $\tilde P_v$ is a subgroup.
-It contains $dM_v$: for $m\in M_v$ one has $(dm,M_v)\subseteq d\ZZ$, and $(dm,f)+\tfrac12(dm)^2=d\bqty{(m,f)+\tfrac12dm^2}\in d\ZZ$ because $(m,f)\in\ZZ$ and $\tfrac12dm^2\in\ZZ$ as $m^2$ is even.
+It contains $dM_v$: for $m\in M_v$ one has $(dm,M_v)\subseteq d\ZZ$, and $(dm,f)+\tfrac12(dm)^2=d\bqty{(m,f)+\tfrac12dm^2}\in d\ZZ$ because $(m,f)\in\ZZ$ and $\tfrac12dm^2\in\ZZ$ as $m^2$ is [even]{.other-sense}.
 It contains $\ZZ v$: $(v,M_v)=0$ and $(v,f)+\tfrac12v^2=d$.
 Hence $\tilde P_v$ has @{term:def:rank-of-free-module/rank} $n-1$, and $\tilde P_v\cap\QQ v=\ZZ v$: an element of the intersection is $\lambda v$ with $(\lambda v,f)+\tfrac12(\lambda v)^2=\lambda d\in d\ZZ$, so $\lambda\in\ZZ$.
-So the @{term:def:codomain-of-a-map/image} of $\tfrac1d\tilde P_v$ in $K_{v,\QQ}$ is free of @{term:def:rank-of-free-module/rank} $n-2$: the @{term:def:kernel-cokernel} of $\tfrac1d\tilde P_v\too K_{v,\QQ}$ is $\tfrac1d\tilde P_v\cap\QQ v=\tfrac1d\ZZ v$, since $\tilde P_v\cap\QQ v=\ZZ v$.
+So the @{term:def:codomain-of-a-map/image} of $\tfrac1d\tilde P_v$ in $K_{v,\QQ}$ is @{term:def:free-module/free} of @{term:def:rank-of-free-module/rank} $n-2$: the @{term:def:kernel-cokernel} of $\tfrac1d\tilde P_v\too K_{v,\QQ}$ is $\tfrac1d\tilde P_v\cap\QQ v=\tfrac1d\ZZ v$, since $\tilde P_v\cap\QQ v=\ZZ v$.
 The inclusion $K_v\subseteq P_v$ holds because $dM_v\subseteq\tilde P_v$: every $y\in M_v$ is $\tfrac1d(dy)$ modulo $\QQ v$.
 The two @{term:def:lattice/lattices} $K_v$ and $P_v$ both have @{term:def:rank-of-free-module/rank} $n-2$ in $K_{v,\QQ}$, so the quotient in @eq-isotropic-kernel-index is finite.
 On $\tilde P_v/\ZZ v$ define
@@ -313,7 +313,7 @@ In particular $t(v,\tfrac1dv)=\id$: the parameter $v$ is the class of $\ZZ v$ in
 
 ::: {.remark #rmk:isotropic-kernel-classical-case title="The divisibility-one case, and the exact condition for growth"}
 
-For $d=1$ the @{term:def:lattice/lattice} $\tilde P_v$ is all of $M_v$: $(m,M_v)\subseteq\ZZ$ holds for every $m\in M_v$ because $L$ is integral, and $(m,f)+\tfrac12m^2\in\ZZ$ because $(m,f)\in\ZZ$ and $m^2$ is even.
+For $d=1$ the @{term:def:lattice/lattice} $\tilde P_v$ is all of $M_v$: $(m,M_v)\subseteq\ZZ$ holds for every $m\in M_v$ because $L$ is integral, and $(m,f)+\tfrac12m^2\in\ZZ$ because $(m,f)\in\ZZ$ and $m^2$ is [even]{.other-sense}.
 So @thm:isotropic-stabilizer-kernel reduces to the classical statement that the @{term:def:kernel-cokernel} is $\{t(v,a)\mid a\in K_v\}\cong K_v$, generated by the Eichler transvections of @def:eichler-group.
 For $d>1$ the transvections with $a\in K_v$ are still integral, since $K_v\subseteq P_v$, and by @eq-isotropic-kernel-index they generate a proper subgroup of $U_v$ exactly when
 $$
@@ -331,7 +331,7 @@ Put
 $$
 \kappa_s\in K_v^*\definedas\Hom(K_v,\ZZ),\qquad \kappa_s(y)\definedas(f,s(y)),
 $$
-which is integral-valued because $s(y)\in M_v\subseteq L$ and $L$ is integral, and let $\kappa_s^*\in K_v^\#$ be the unique element with $(\kappa_s^*,y)=\kappa_s(y)$ for all $y\in K_v$; it exists because $K_v$ is nondegenerate of @{term:def:rank-of-free-module/rank} $n-2$ (@lem:isotropic-complement-structure) and $\kappa_s$ is integral.
+which is integral-valued because $s(y)\in M_v\subseteq L$ and $L$ is integral, and let $\kappa_s^*\in K_v^\#$ be the unique element with $(\kappa_s^*,y)=\kappa_s(y)$ for all $y\in K_v$; it exists because $K_v$ is @{term:def:polarization/nondegenerate} of @{term:def:rank-of-free-module/rank} $n-2$ (@lem:isotropic-complement-structure) and $\kappa_s$ is integral.
 For $\psi\in\Orth(K_v)$, let $\psi$ act on $K_v^\#$ through $(\psi x,y)\definedas(x,\psi^{-1}y)$, and put
 $$
 \bar\nu_{\psi,s}\definedas\psi\kappa_s^*-\kappa_s^*\in K_v^\# ,
@@ -341,7 +341,7 @@ Finally put
 $$
 \Phi_s(p)\definedas\kappa_s(p)+\tfrac12p^2\in\ZZ\qquad(p\in K_v),
 $$
-an integer because $p^2$ is even on the @{term:def:even-lattice} $K_v$.
+an integer because $p^2$ is [even]{.other-sense} on the @{term:def:even-lattice} $K_v$.
 Replacing $s$ by the section $s+\lambda v$ of @not:primitive-vector-stabilizer-data replaces $\kappa_s$ by $\kappa_s+d\lambda$, hence $\kappa_s^*$ by $\kappa_s^*+d\hat\lambda$ for the dual $\hat\lambda\in K_v^\#$ of $\lambda$.
 :::
 
@@ -398,7 +398,7 @@ Note that the set $\{\bar\nu_{\psi,s}+x\mid x\in dK_v^\#\}\cap K_v$, whose @{ter
 $$
 \Phi_s(p+dk)-\Phi_s(p)=d\kappa_s(k)+d(p,k)+\tfrac12d^2k^2=d\qty{\kappa_s(k)+(p,k)+\tfrac12dk^2}\in d\ZZ ,
 $$
-because $\kappa_s(k)\in\ZZ$, $(p,k)\in\ZZ$ and $k^2$ is even; so $\Phi_s$ is constant modulo $d\ZZ$ on the cosets of $dK_v$, which is the first claim.
+because $\kappa_s(k)\in\ZZ$, $(p,k)\in\ZZ$ and $k^2$ is [even]{.other-sense}; so $\Phi_s$ is constant modulo $d\ZZ$ on the cosets of $dK_v$, which is the first claim.
 For the second, replacing $s$ by $s+\lambda v$ replaces $\kappa_s(p)$ by $\kappa_s(p)+d\lambda(p)$, so $\Phi_s$ changes by a multiple of $d$.
 
 *Item 4.* By item 2 the criterion is the pair $(\Sigma_\psi,\bar\Phi_s)$, and the second part of item 3 disposes of the section.
@@ -457,7 +457,7 @@ Fixing one lift $h_\lambda$ of $\psi$ and testing only the class $p$ that @eq-is
 An example is $L=U(2)\perp\langle 2\rangle$: a @{term:def:based-module} $e,f,k$ with $e^2=f^2=(e,k)=(f,k)=0$, $(e,f)=2$ and $k^2=2$, and $v\definedas e$.
 Then $d=2$, $M_v=\langle e,k\rangle$, $K_v=\langle k\rangle\cong\langle 2\rangle$ and $\kappa_s=0$ for the section with $s(k)=k$, so $\bar\nu_{\psi,s}=0$ and $\Sigma_\psi$ is the single coset $dK_v^\#/dK_v=K_v/2K_v$ of order $2$.
 The lifts of $-\id_{K_v}$ are $h_c(k)=-k+ce$ for $c\in\ZZ$, that is $\lambda(k)=c$ in @eq-isotropic-lift-family; the lift $h_c$ produces the class $p_c=ck$, and $\Phi_s(p_c)=c^2$ by @eq-isotropic-nu-is-psi-eta and @eq-isotropic-explicit-lift.
-This lies in $d\ZZ=2\ZZ$ exactly for $c$ even, so the fixed-lift test rejects $-\id_{K_v}$ for every odd $c$, although $-\id_{K_v}\in\overline G_v$ by @cor:isotropic-stabilizer-split, realised by the lift $h_0$ and the class $p=0$.
+This lies in $d\ZZ=2\ZZ$ exactly for $c$ [even]{.other-sense}, so the fixed-lift test rejects $-\id_{K_v}$ for every [odd]{.other-sense} $c$, although $-\id_{K_v}\in\overline G_v$ by @cor:isotropic-stabilizer-split, realised by the lift $h_0$ and the class $p=0$.
 The class $p_c$ depends on $c$ only modulo $2$: $p_{c+2}-p_c=2k\in dK_v$, in agreement with @lem:isotropic-image-well-defined(3).
 :::
 
@@ -563,7 +563,7 @@ $$
 H_v\definedas L/(\ZZ v\oplus M_v)
 $$
 be the gluing subobject of $A_{\ZZ v}\oplus A_{M_v}$ (@def:gluing-datum-of-a-pair), that is, the @{term:def:kernel-cokernel/cokernel} of the inclusion $\ZZ v\perp M_v\injects L$; it has finite length.
-Since $v^2\ne0$, @{term:not:anisotropic-vector-stabilizer-data} is nondegenerate of @{term:def:rank-of-free-module/rank} $n-1$ and $L_\QQ=\QQ v\perp M_{v,\QQ}$.
+Since $v^2\ne0$, @{term:not:anisotropic-vector-stabilizer-data} is @{term:def:polarization/nondegenerate} of @{term:def:rank-of-free-module/rank} $n-1$ and $L_\QQ=\QQ v\perp M_{v,\QQ}$.
 Put
 $$
 G_{v,\mathrm{glue}}\definedas\theset{\psi\in\Orth(M_v)\mid(\id_{\ZZ v}\oplus\bar\psi)(H_v)=H_v},
@@ -665,7 +665,7 @@ Let $L$ be the rank-three @{term:def:lattice/lattice} with @{term:def:based-modu
 $$
 \begin{pmatrix}0&2&0\\2&0&1\\0&1&2\end{pmatrix},
 $$
-which is even of determinant $-8$; let $v\definedas e_1$ and $f\definedas e_2$, so that $v$ is @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} with $d=2$ and $(v,f)=2$.
+which is @{term:def:even-lattice/even} of determinant $-8$; let $v\definedas e_1$ and $f\definedas e_2$, so that $v$ is @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} with $d=2$ and $(v,f)=2$.
 Then $M_v=\langle e_1,e_3\rangle$ and $K_v=\langle e_3\rangle\cong\langle 2\rangle$.
 The class $a=\tfrac12e_3$ satisfies $(a,L)\not\subseteq\ZZ$, since $(a,e_2)=\tfrac12$, and $\tfrac12d(a,a)=\tfrac12$, and $a\notin K_v$.
 Nevertheless $t(v,a)\in\Orth(L)$: it fixes $e_1$, sends $e_2$ to $e_2+e_3-e_1$ and $e_3$ to $e_3-e_1$, so its matrix in the @{term:def:based-module} $(e_1,e_2,e_3)$ is
@@ -683,7 +683,7 @@ Let $L$ be the @{term:def:lattice/lattice} with @{term:def:based-module} $e_1,e_
 $$
 \begin{pmatrix}0&2&0&0\\2&0&1&0\\0&1&2&0\\0&0&0&2\end{pmatrix},
 $$
-which is even of determinant $-16$; let $v\definedas e_1$ and $f\definedas e_2$, so that $v$ is @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} with $d=2$, $M_v=\langle e_1,e_3,e_4\rangle$, $K_v=\langle e_3,e_4\rangle\cong\langle2\rangle\oplus\langle2\rangle$ and $(v,f)=2$.
+which is @{term:def:even-lattice/even} of determinant $-16$; let $v\definedas e_1$ and $f\definedas e_2$, so that $v$ is @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} with $d=2$, $M_v=\langle e_1,e_3,e_4\rangle$, $K_v=\langle e_3,e_4\rangle\cong\langle2\rangle\oplus\langle2\rangle$ and $(v,f)=2$.
 Put $a\definedas\tfrac14e_1+\tfrac12e_3+\tfrac12e_4$. Then
 $$
 (a,L)=(0,1,1,1)\subseteq\ZZ,\qquad
@@ -718,7 +718,7 @@ Let $L$ be the rank-three @{term:def:lattice/lattice} with @{term:def:based-modu
 $$
 \begin{pmatrix}0&3&0\\3&2&1\\0&1&6\end{pmatrix},
 $$
-which is even of determinant $-54$, and put $v\definedas(1,0,0)$.
+which is @{term:def:even-lattice/even} of determinant $-54$, and put $v\definedas(1,0,0)$.
 Then $v$ is @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} with $d=3$, $M_v=\langle v,w\rangle$, $K_v=\langle 6\rangle$, and $\kappa_s(w)=1$ for the section with $s(w)=w$, so $\kappa_s^*$ is the class of $\tfrac16w$ in $A_{K_v}\cong\ZZ/6\ZZ$.
 Here $\Orth(K_v)=\{\pm\id\}$.
 For $\psi=\id$ the class $\bar\nu_{\psi,s}$ is $0$, and $\Sigma_\psi=K_v/dK_v\cong\ZZ/3\ZZ$ has the three classes $0,w,2w$, on which
@@ -741,7 +741,7 @@ Let $L$ be the rank-four @{term:def:lattice/lattice} with @{term:def:based-modul
 $$
 \begin{pmatrix}0&2&0&0\\2&0&1&0\\0&1&2&0\\0&0&0&2\end{pmatrix},
 $$
-which is even of @{term:def:signature} $(3,1)$, and put $v\definedas(1,0,0,0)$.
+which is @{term:def:even-lattice/even} of @{term:def:signature} $(3,1)$, and put $v\definedas(1,0,0,0)$.
 Then $d=2$, $M_v=\langle v,w_1,w_2\rangle$, $K_v=\langle 2\rangle\oplus\langle 2\rangle$, and $\kappa_s$ is $(f,s(-))$ with $\kappa_s(w_1)=1$ and $\kappa_s(w_2)=0$ for the section with $s(w_i)=w_i$, so $\kappa_s^*$ is the class of $\tfrac12w_1$.
 The @{term:def:group/group} $\Orth(K_v)$ is the @{term:def:group/group} of signed coordinate permutations, of order $8$, and $\Gamma_v(2)$ is its subgroup of diagonal sign changes, of order $4$.
 The transposition $\psi$ of $w_1,w_2$ has $\bar\nu_{\psi,s}=\tfrac12w_2-\tfrac12w_1$, and $dK_v^\#=2K_v^\#=K_v$, so $\bar\nu_{\psi,s}+dK_v^\#$ meets $K_v$ in no element and $\Sigma_\psi$ is empty; thus $\psi\notin\overline G_v$, and the signed transposition is excluded in the same way.
@@ -755,7 +755,7 @@ Let $L$ have @{term:def:based-module} $k_1,k_2,f,v$ and Gram matrix
 $$
 \begin{pmatrix}2&1&1&0\\1&2&0&0\\1&0&0&3\\0&0&3&0\end{pmatrix},
 $$
-which is even of determinant $-27$ and @{term:def:signature} $(3,1)$; let $v$ be the fourth @{term:def:based-module} vector and $f$ the third.
+which is @{term:def:even-lattice/even} of determinant $-27$ and @{term:def:signature} $(3,1)$; let $v$ be the fourth @{term:def:based-module} vector and $f$ the third.
 Then $v$ is @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} with $d=3$, $M_v=\langle k_1,k_2,v\rangle$, and $K_v=\langle k_1,k_2\rangle$ is the root @{term:def:lattice/lattice} $A_2$ with Gram matrix $\begin{pmatrix}2&1\\1&2\end{pmatrix}$, so $\Orth(K_v)\cong D_6$ has order $12$.
 Here $\kappa_s(k_1)=1$ and $\kappa_s(k_2)=0$ for the section with $s(k_i)=k_i$, so $\kappa_s^*=\tfrac23k_1-\tfrac13k_2$, and $\overline G_v$ is the @{term:def:weyl-group} $W(A_2)\cong S_3$, of @{term:def:index} $2$: the six elements
 $$
@@ -786,7 +786,7 @@ Let $L$ be the rank-three @{term:def:lattice/lattice} with @{term:def:based-modu
 $$
 \begin{pmatrix}0&1&0\\1&0&1\\0&1&2\end{pmatrix},
 $$
-which is even of determinant $-2$, and put $v\definedas(1,0,0)$.
+which is @{term:def:even-lattice/even} of determinant $-2$, and put $v\definedas(1,0,0)$.
 Then $d=1$, $M_v=\langle v,w\rangle$, $K_v=\langle 2\rangle$, and $\kappa_s^*$ is the class of $\tfrac12w\ne0$ for the section with $s(w)=w$.
 By @thm:isotropic-stabilizer-image-level we have $\overline G_v=\Orth(K_v)=\{\pm\id\}$, and both elements lift.
 The lift of $-\id$ fixes $v$ and $f$ and sends $w$ to $-w+2v$.

@@ -119,7 +119,7 @@ In case 2 the @{term:def:base-scheme/fibre} is of type $\tilde A_k$ with $k\leq8
 The plane contraction and the genus-one pencil of [@DK25, Proposition 9.1.4] give precisely the two alternatives.
 In @{term:def:halphen-surface-index/index} one each @{term:def:base-scheme/fibre} represents $-K$ and two @{term:def:base-scheme/fibres} are needed, whereas in @{term:def:index} two a single simple @{term:def:base-scheme/fibre} represents $-2K$.
 At a tangency of two smooth branches the first blowup makes them transverse and a second separates them.
-At an ordinary triple point the exceptional divisor occurs once in the transformed anti-bicanonical member.
+At an [ordinary]{.other-sense} triple point the exceptional divisor occurs once in the transformed anti-bicanonical member.
 It meets the three separated branches at distinct points, requiring three further blowups.
 This explains the counts two and four.
 The fibre-component root @{term:def:lattice/lattices} lie in the rank-eight negative definite quotient of the @{term:def:base-scheme/fibre} perpendicular by the @{term:def:base-scheme/fibre} direction.
@@ -156,7 +156,7 @@ Thus the number of final boundary components is the original number of component
 
 ::: {.proposition #prop:terminal-coble-deformations title="Deformations of terminal Coble surfaces"}
 
-Let $k$ be the base field, of characteristic $p\neq2$.
+Let $k$ be the base field, of @{term:def:characteristic-of-field/characteristic} $p\neq2$.
 Let $V$ be a terminal (@def:terminal-coble-surface) Coble surface of K3 type (@def:terminal-coble-k3-type) with $K_V^2 = -n$ and anti-bicanonical curve $C$.
 Then
 $$
@@ -180,7 +180,7 @@ $$
 \longrightarrow\bigoplus_{i=1}^n\OO_{C_i}(C_i)\longrightarrow0.
 $$
 The first term is the invariant direct [image]{.other-sense} of the tangent sheaf of the smooth K3 cover, as seen from the equation $z^2=x$.
-Its second cohomology vanishes by the vanishing on the K3 cover and the splitting into eigensheaves in characteristic different from two.
+Its second cohomology vanishes by the vanishing on the K3 cover and the splitting into eigensheaves in @{term:def:characteristic-of-field/characteristic} different from two.
 Each normal bundle is $\OO_{\PP^1}(-4)$ with $h^0=0$ and $h^1=3$.
 The long exact sequence therefore subtracts $3n$ from $10+2n$, leaving $10-n$ as in [@DK25, Remark 9.1.9].
 For one component this is nine.

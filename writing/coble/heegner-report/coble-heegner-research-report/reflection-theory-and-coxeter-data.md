@@ -142,7 +142,7 @@ So there is an isometry $g$ of $T_\Co$ with $g(e)=e_0$ for the representative $e
 :::
 
 ::: {.remark #rmk:what-this-fixes-in-prob-coxeter-completeness-and-what-it-leaves title="The lattice, parabolic image and chamber are different inputs"}
-All four @{term:def:hsd-arithmetic-subgroup/arithmetic} cusps have the @{term:def:lattice/lattice} $K_v=v^\perp/\bZ v\cong I_{1,8}(2)$ by @thm:one-cusp-lattice. Their @{term:def:group-orbit/stabilizer} @{term:def:codomain-of-a-map/images} need not coincide. The finite datum to reduce is the entire decomposition $A_{T_\Co}=\langle c\rangle\perp H\perp V$ preserved by $P=O(H)\times O(V)$, where $c=[h/2]$, $H=A_{U(2)}$ and $V=A_{E_8(-2)}$. The characteristic class $c$ alone cannot distinguish the four @{term:def:codomain-of-a-map/images}: every discriminant isometry fixes it.
+All four @{term:def:hsd-arithmetic-subgroup/arithmetic} cusps have the @{term:def:lattice/lattice} $K_v=v^\perp/\bZ v\cong I_{1,8}(2)$ by @thm:one-cusp-lattice. Their @{term:def:group-orbit/stabilizer} @{term:def:codomain-of-a-map/images} need not coincide. The finite datum to reduce is the entire decomposition $A_{T_\Co}=\langle c\rangle\perp H\perp V$ preserved by $P=O(H)\times O(V)$, where $c=[h/2]$, $H=A_{U(2)}$ and $V=A_{E_8(-2)}$. The [characteristic]{.other-sense} class $c$ alone cannot distinguish the four @{term:def:codomain-of-a-map/images}: every discriminant isometry fixes it.
 
 Let $R=\rho_{T_\Co}^{-1}(P)$ be the full congruence group. For the connected type-IV @{term:def:hsd-period-domain/domain} the fixed @{term:def:group/group} is $\Gamma^{\mathrm{lab}}_{\Co,2}=R\cap O^+(T_\Co)$ of @thm:B25; this concerns that theorem's cover-tuple stack, with the comparison to other surface functors stated separately. It is not the member-dependent chamber @{term:def:group/group} $\Gamma^{\mathrm{dir}}_{\Co,2,b}$.
 :::
@@ -199,7 +199,7 @@ This single-class formula is special to this representative; it is not the formu
 :::
 
 ::: {.proof}
-Here $x=[e/2]\in H$ is nonzero singular and $x^\perp/\langle x\rangle=\langle c\rangle\perp V$. Reduction of $P_x$ gives all of $O(V)$. Every isometry of $A_K$ fixes its characteristic class $c=[h/2]$ and restricts to an arbitrary isometry of $V=c^\perp$, so this is all of $O(A_K)$. Apply @lem:cusp-image-is-finite.
+Here $x=[e/2]\in H$ is nonzero singular and $x^\perp/\langle x\rangle=\langle c\rangle\perp V$. Reduction of $P_x$ gives all of $O(V)$. Every isometry of $A_K$ fixes its [characteristic]{.other-sense} class $c=[h/2]$ and restricts to an arbitrary isometry of $V=c^\perp$, so this is all of $O(A_K)$. Apply @lem:cusp-image-is-finite.
 :::
 
 ::: {.theorem #thm:labelled-chamber-is-the-unpolarized-chamber title="The cusp-2 chamber is the full nine-wall chamber"}
@@ -242,11 +242,11 @@ W(E_8)\twoheadrightarrow O(Q),\quad\ker=\{\pm1_{E_8}\}.
 $$
 Short @{term:def:reflection-in-a-vector/reflections} act trivially on the discriminant, so the inverse-image formula gives $G_v^+=N\rtimes\widetilde D_x$. The long @{term:def:reflection-in-a-vector/reflections} are the $N$-conjugates of finite $E_8$ root @{term:def:reflection-in-a-vector/reflections}. Those lying in $G_v^+$ are exactly the ones whose anisotropic transvections belong to $D_x$.
 
-These finite root subsystems can be checked in the unscaled positive $E_8$. Opposite root pairs represent the $120$ anisotropic classes bijectively: two distinct nonopposite congruent roots would have a half-difference of positive even @{term:not:lattice-basic-invariants} less than $2$. Fixing an anisotropic class gives its perpendicular $E_7$ and its own $A_1$. For the singular class represented by $2e_1$, exactly the integral roots $\pm e_i\pm e_j$ pair evenly, giving $D_8$. For a hyperbolic plane choose the singular classes represented by
+These finite root subsystems can be checked in the unscaled positive $E_8$. Opposite root pairs represent the $120$ anisotropic classes bijectively: two distinct nonopposite congruent roots would have a half-difference of positive [even]{.other-sense} @{term:not:lattice-basic-invariants} less than $2$. Fixing an anisotropic class gives its perpendicular $E_7$ and its own $A_1$. For the singular class represented by $2e_1$, exactly the integral roots $\pm e_i\pm e_j$ pair evenly, giving $D_8$. For a hyperbolic plane choose the singular classes represented by
 $$
 X=2e_1,\qquad Y=(3/2,-1/2,1/2,\ldots,1/2).
 $$
-Their @{term:not:lattice-basic-invariants/norms} are $4$ and their mutual pairing is odd. The plane's anisotropic root is $X-Y$; the roots in its orthogonal complement modulo $2$ form $A_7$, @{term:def:orthogonal-complement/orthogonal} to that root. This gives $A_7+A_1$. Hence $W_v=N\rtimes W(R_x)$.
+Their @{term:not:lattice-basic-invariants/norms} are $4$ and their mutual pairing is [odd]{.other-sense}. The plane's anisotropic root is $X-Y$; the roots in its orthogonal complement modulo $2$ form $A_7$, @{term:def:orthogonal-complement/orthogonal} to that root. This gives $A_7+A_1$. Hence $W_v=N\rtimes W(R_x)$.
 
 The chamber construction and its @{term:not:coxeter-polytope-faces} vectors are [@AN06, Theorem 6.4 and §9.4.5, cases $10a,10i,10f,10c$]. The normal @{term:def:reflection-in-a-vector/reflection} subgroup acts simply transitively on its chambers, so every element of $G_v^+$ has a unique product of an element of $W_v$ and a chamber @{term:def:group-orbit/stabilizer}. The @{term:not:coxeter-polytope-faces/walls} span $K_\bR$, so a @{term:def:group-orbit/stabilizer} fixing their @{term:def:saturation/primitive} inward normals is the identity. The orders follow from $|W(E_8)|=696729600$, $|W(E_7+A_1)|=5806080$, $|W(D_8)|=2^7\,8!$, $|W(A_7+A_1)|=2\,8!$ and the finite indices above. Each $W_v$ has finite @{term:def:index} in $O^+(K)$, proving finite volume. Finally $1_{U(2)}\perp(-1_K)$ has trivial discriminant action and reverses the positive-cone sheet, proving the central-sign decomposition.
 :::
@@ -258,7 +258,7 @@ For the four embeddings and root lists used in @thm:coble-pair-semifan, the dist
 ::: {.proof}
 Use $p=\alpha+(\alpha,\delta)\delta/2$ for each listed @{term:not:coxeter-polytope-faces} root $\alpha$ other than $\delta$. The integral vectors are those in \texttt{computations/reports/coble\_enriques-white-root-facets.py}; the complete square, integrality and proportional-hyperplane tests are also the inputs to @thm:coble-pair-semifan. There are $9,11,10,13$ distinct @{term:def:saturation/primitive} normals, all integral in $K_v$, with squares $-2$ or $-4$.
 
-Number the input roots by the one-based \texttt{ROOTS} lists in that file. Let $i$ denote the $i$th simple-root class in $V$, and put $I=2+5+7$ in the binary space. In every row the $h$ coordinate of $p$ is even.
+Number the input roots by the one-based \texttt{ROOTS} lists in that file. Let $i$ denote the $i$th simple-root class in $V$, and put $I=2+5+7$ in the binary space. In every row the $h$ coordinate of $p$ is [even]{.other-sense}.
 
 | Cusp | Long-normal indices | Classes of $p/2$ |
 |---|---|---|
@@ -295,7 +295,7 @@ The sizes count finite discriminant classes, not @{term:def:lattice/lattice} vec
 :::
 
 ::: {.proof}
-The short-root chamber of $N$ is the union of the full chambers under $W(E_8)$; its $240$ inward @{term:not:coxeter-polytope-faces} normals are $h+\beta$, with $\beta$ a root of $E_8(-2)$ [@AN06, §9.4.5]. Distinct such @{term:not:coxeter-polytope-faces/walls} have nonnegative even pairings, so their Coxeter graph has no odd finite edge. Each gives a different conjugacy class of simple @{term:def:reflection-in-a-vector/reflections} in $N$: odd-edge components classify such classes, since odd dihedral relations give conjugacy while the Coxeter abelianization distinguishes the components. As $G_v^+=N\rtimes\widetilde D_x$ and $-1_{E_8}\in\widetilde D_x$, its @{term:def:group-orbit/orbits} correspond exactly to $D_x$-orbits on the $120$ opposite root pairs.
+The short-root chamber of $N$ is the union of the full chambers under $W(E_8)$; its $240$ inward @{term:not:coxeter-polytope-faces} normals are $h+\beta$, with $\beta$ a root of $E_8(-2)$ [@AN06, §9.4.5]. Distinct such @{term:not:coxeter-polytope-faces/walls} have nonnegative [even]{.other-sense} pairings, so their Coxeter graph has no [odd]{.other-sense} finite edge. Each gives a different conjugacy class of simple @{term:def:reflection-in-a-vector/reflections} in $N$: odd-edge components classify such classes, since [odd]{.other-sense} dihedral relations give conjugacy while the Coxeter abelianization distinguishes the components. As $G_v^+=N\rtimes\widetilde D_x$ and $-1_{E_8}\in\widetilde D_x$, its @{term:def:group-orbit/orbits} correspond exactly to $D_x$-orbits on the $120$ opposite root pairs.
 
 Every long @{term:def:reflection-in-a-vector/reflection} is an $N$-conjugate of a finite $E_8$ root @{term:def:reflection-in-a-vector/reflection}. This follows from the full chamber and $O^+(K)=N\rtimes W(E_8)$. Distinct finite @{term:def:reflection-in-a-vector/reflections} have different projections to $W(E_8)$, which conjugation by $N$ cannot change. Their $G_v^+$-orbits therefore give the same finite $D_x$-orbits, including the long @{term:def:reflection-in-a-vector/reflections} excluded from $G_v$.
 
@@ -309,7 +309,7 @@ Their sizes are $1,28,35,2\cdot28$. The sizes in the other rows are obtained fro
 :::
 
 ::: {.remark #rmk:what-this-withdraws-and-why-the-earlier-census-differed title="The coordinate class and the characteristic class"}
-The coordinate classes $[H_0/2]$ and $[h/2]$ in $I_{1,8}(2)$ are different: the former has perpendicular @{term:def:lattice/lattice} $\langle-2\rangle^8$, the latter $E_8(-2)$. At cusp $2$ the parabolic @{term:def:codomain-of-a-map/image} is $O(K)$. At the other cusps it is the inverse image of the action of $P_x$ from @lem:cusp-image-is-finite. Conjugation of the whole subgroup $P$ transports these @{term:def:codomain-of-a-map/images}; the characteristic class alone does not distinguish them.
+The coordinate classes $[H_0/2]$ and $[h/2]$ in $I_{1,8}(2)$ are different: the former has perpendicular @{term:def:lattice/lattice} $\langle-2\rangle^8$, the latter $E_8(-2)$. At cusp $2$ the parabolic @{term:def:codomain-of-a-map/image} is $O(K)$. At the other cusps it is the inverse image of the action of $P_x$ from @lem:cusp-image-is-finite. Conjugation of the whole subgroup $P$ transports these @{term:def:codomain-of-a-map/images}; the [characteristic]{.other-sense} class alone does not distinguish them.
 :::
 
 ::: {.remark #rmk:the-lifting-theory-the-earlier-form-of-this-section-said-was-needed title="Parabolic images and root orbits"}
@@ -317,15 +317,15 @@ The integral lift correction is @lem:cusp-image-is-finite, and the four @{term:d
 
 Which roots represent effective component curves, with which relevance markings, in Coble degenerations? How do their KSBA contractions compare with these chambers? These are the geometric questions of @warn:coble-marking, @prob:affine-realization, @prob:algebraic-extension and @prob:component-classification.
 
-Root @{term:def:group-orbit/orbits} whose @{term:def:reflection-in-a-vector/reflections} belong to $G_v$ are the chamber-stabilizer @{term:def:group-orbit/orbits} on the connected components of the graph of odd finite Coxeter edges. Individual @{term:not:coxeter-polytope-faces} @{term:def:group-orbit/orbits} under $S_v^+$ alone are not root @{term:def:group-orbit/orbits}: generators on an odd Coxeter edge are conjugate, while Coxeter abelianization distinguishes different odd-edge components. This describes roots whose @{term:def:reflection-in-a-vector/reflections} belong to $G_v$; roots whose @{term:def:reflection-in-a-vector/reflections} are excluded require their own $D_x$-orbit calculation.
+Root @{term:def:group-orbit/orbits} whose @{term:def:reflection-in-a-vector/reflections} belong to $G_v$ are the chamber-stabilizer @{term:def:group-orbit/orbits} on the connected components of the graph of [odd]{.other-sense} finite Coxeter edges. Individual @{term:not:coxeter-polytope-faces} @{term:def:group-orbit/orbits} under $S_v^+$ alone are not root @{term:def:group-orbit/orbits}: generators on an [odd]{.other-sense} Coxeter edge are conjugate, while Coxeter abelianization distinguishes different odd-edge components. This describes roots whose @{term:def:reflection-in-a-vector/reflections} belong to $G_v$; roots whose @{term:def:reflection-in-a-vector/reflections} are excluded require their own $D_x$-orbit calculation.
 :::
 
 ::: {.problem #prob:coxeter-completeness title="Cusp subdiagrams and arithmetic group actions"}
 For the degree-two cover-tuple @{term:def:group/group} $\Gamma^{\mathrm{lab}}_{\Co,2}$, @thm:one-cusp-lattice gives the cusp @{term:def:lattice/lattice}, @thm:coble-four-arithmetic-cusp-groups gives the @{term:def:group-orbit/stabilizer} @{term:def:codomain-of-a-map/images} and chamber @{term:def:group/groups}, and @prop:coble-recorded-facets-are-arithmetic-chambers identifies their complete simple systems.
 
-What are all maximal parabolic and elliptic subdiagrams modulo each full @{term:def:hsd-arithmetic-subgroup/arithmetic} cusp @{term:def:group/group}?
+What are all [maximal]{.other-sense} parabolic and elliptic subdiagrams modulo each full @{term:def:hsd-arithmetic-subgroup/arithmetic} cusp @{term:def:group/group}?
 
-For every zero-cusp of each other polarized Coble moduli functor, determine its @{term:def:hsd-arithmetic-subgroup/arithmetic} cusp @{term:def:lattice/lattice} and @{term:def:group-orbit/stabilizer} @{term:def:codomain-of-a-map/image}. Compute the simple roots by Vinberg's algorithm or a two-sided root-link theorem, prove that they bound a fundamental chamber, and determine the chamber automorphism group and the @{term:def:reflection-in-a-vector/reflection} @{term:def:index}. Enumerate all maximal parabolic and elliptic subdiagrams modulo the full cusp @{term:def:group/group}. How do these @{term:def:lattice/lattices}, @{term:def:group/groups}, chambers and subdiagram @{term:def:group-orbit/orbits} compare with those of $\Gamma^{\mathrm{lab}}_{\Co,2}$?
+For every zero-cusp of each other polarized Coble moduli functor, determine its @{term:def:hsd-arithmetic-subgroup/arithmetic} cusp @{term:def:lattice/lattice} and @{term:def:group-orbit/stabilizer} @{term:def:codomain-of-a-map/image}. Compute the simple roots by Vinberg's algorithm or a two-sided root-link theorem, prove that they bound a fundamental chamber, and determine the chamber automorphism group and the @{term:def:reflection-in-a-vector/reflection} @{term:def:index}. Enumerate all [maximal]{.other-sense} parabolic and elliptic subdiagrams modulo the full cusp @{term:def:group/group}. How do these @{term:def:lattice/lattices}, @{term:def:group/groups}, chambers and subdiagram @{term:def:group-orbit/orbits} compare with those of $\Gamma^{\mathrm{lab}}_{\Co,2}$?
 :::
 
 The @{term:def:reflection-in-a-vector/reflections} of $T_\Co$ that lie in $\widetilde\Orth^+(T_\Co)$ are given by @prop:gamma-co-reflective-set, and the @{term:def:index} in $\widetilde\Orth^+(T_\Co)$ of the @{term:def:group/group} they generate is @qst:gamma-co-generators.

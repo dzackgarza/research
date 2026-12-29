@@ -2,7 +2,7 @@
 
 ## The lattice and its invariants
 
-For a number field $K/\mathbb Q$, its ring of integers $\mathcal O_K$ is a free
+For a number field $K/\mathbb Q$, its ring of integers $\mathcal O_K$ is a @{term:def:free-module/free}
 abelian @{term:def:group/group}. The trace pairing defines the integral @{term:def:lattice/lattice}
 
 $$
@@ -46,7 +46,7 @@ negative index itself.
 ## Integral bases and isometries
 
 A power @{term:def:based-module} of a defining polynomial need not be an integral
-@{term:def:based-module} of the maximal order. Its trace determinant can therefore describe a
+@{term:def:based-module} of the [maximal]{.other-sense} order. Its trace determinant can therefore describe a
 different @{term:def:lattice/lattice}. If $\mathbb Z[\alpha]\subseteq\mathcal O_K$ has @{term:def:index} $m$,
 the two trace determinants differ by the factor $m^2$, from the determinant
 rule for a change of @{term:def:lattice/lattice} @{term:def:based-module}.

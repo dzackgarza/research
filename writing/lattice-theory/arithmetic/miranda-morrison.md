@@ -1,6 +1,6 @@
 # Miranda–Morrison obstructions {#sec-miranda-morrison}
 
-Let $L$ be a nondegenerate indefinite even integral @{term:def:lattice/lattice} of @{term:def:rank-of-free-module/rank} at least $3$, with @{term:def:discriminant/quadratic-discriminant-form} $A_{L,q}$ from @def:discriminant. Put $V\definedas L_\bQ$, $\widehat{\bZ}\definedas\prod_p\bZ_p$, and $\widehat L\definedas L\tensor_\bZ\widehat{\bZ}$.
+Let $L$ be a @{term:def:polarization/nondegenerate} indefinite @{term:def:even-lattice/even} integral @{term:def:lattice/lattice} of @{term:def:rank-of-free-module/rank} at least $3$, with @{term:def:discriminant/quadratic-discriminant-form} $A_{L,q}$ from @def:discriminant. Put $V\definedas L_\bQ$, $\widehat{\bZ}\definedas\prod_p\bZ_p$, and $\widehat L\definedas L\tensor_\bZ\widehat{\bZ}$.
 
 ## Adelic determinant and spinor data
 
@@ -135,8 +135,8 @@ $$
 
 ::: {.corollary #cor:nikulin-mm-vanishing title="Nikulin's criterion for vanishing obstructions"}
 
-Let $L$ be an even (@def:even-lattice) indefinite (@def:definiteness) integral @{term:def:lattice/lattice} of @{term:def:rank-of-free-module/rank} at least $3$. Write $\ell_p(A_L)$ for the length (@def:coble-discriminant-forms) of its $p$-primary discriminant module and $q_{L,2}$ for its $2$-primary @{term:def:discriminant/quadratic-discriminant-form}. Assume
-1. $\rank L\geq\ell_p(A_L)+2$ for every odd prime $p$;
+Let $L$ be an @{term:def:even-lattice/even} indefinite (@def:definiteness) integral @{term:def:lattice/lattice} of @{term:def:rank-of-free-module/rank} at least $3$. Write $\ell_p(A_L)$ for the length (@def:coble-discriminant-forms) of its $p$-primary discriminant module and $q_{L,2}$ for its $2$-primary @{term:def:discriminant/quadratic-discriminant-form}. Assume
+1. $\rank L\geq\ell_p(A_L)+2$ for every [odd]{.other-sense} prime $p$;
 2. if $\rank L=\ell_2(A_L)$, then $q_{L,2}$ has an @{term:def:orthogonal-sum/orthogonal} summand isometric to the rank-two form $u$ or $v$ of @thm:2elementary-decomposition.
 
 Then the @{term:def:discriminant-rep/discriminant-representation} $\rho_{L,q}$ is surjective, $L$ is unique in its genus, and

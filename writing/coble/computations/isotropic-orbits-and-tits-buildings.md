@@ -18,7 +18,7 @@ notes: |-
 
 ::: {.lemma #lem:signature-two-isotropic-dimension title="Totally isotropic subspaces in signature $(2,n)$"}
 
-Let $T$ be a nondegenerate (@def:polarization) @{term:def:lattice/lattice} of @{term:def:signature} $(2,n)$.
+Let $T$ be a @{term:def:polarization/nondegenerate} @{term:def:lattice/lattice} of @{term:def:signature} $(2,n)$.
 Every totally @{term:def:orthogonal-complement/isotropic} subspace of $T\tensor\RR$ has dimension at most $2$.
 :::
 
@@ -31,7 +31,7 @@ Hence $\dim W\leq\dim(T\tensor\RR)-\dim N = 2$.
 
 ::: {.definition #def:signature-two-tits-building title="The Tits building of a lattice of signature $(2,n)$" defines="Tits building"}
 
-Let $T$ be a nondegenerate (@def:polarization) @{term:def:lattice/lattice} of @{term:def:signature} $(2,n)$.
+Let $T$ be a @{term:def:polarization/nondegenerate} @{term:def:lattice/lattice} of @{term:def:signature} $(2,n)$.
 The @{term:def:signature-two-tits-building} of $T$ is the bipartite graph whose vertices are the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines and the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/totally-isotropic} planes of $T$, with an edge from a line $I$ to a plane $J$ when $I\subset J$.
 A subgroup $\Gamma\leq\Orth(T)$ acts on it by graph automorphisms.
 By @lem:signature-two-isotropic-dimension these are all the nonzero @{term:def:saturation/primitive} @{term:def:isotropic-subspace/totally-isotropic} sublattices of $T$.
@@ -56,7 +56,7 @@ Then
 (1) $\phi$ @{term:def:form-categories/preserves} the form, so $v_2^2=\phi(v_1)^2=v_1^2$.
 
 (2) $\phi$ induces an @{term:def:isomorphism-of-objects/isomorphism} of the dual lattices, so $\beta_{L}(\phi v_1,\phi x)=\beta_L(v_1,x)$ shows that the @{term:def:lattice-divisibility/divisibility-ideals} of @def:lattice-divisibility agree, hence $\divisibility_L(v_1)=\divisibility_L(v_2)$ as positive generators of the same ideal.
-For the classes: $\phi$ carries $v_1/\divisibility_L(v_1)$ to $v_2/\divisibility_L(v_2)$ because it is linear and [preserves]{.other-sense} the divisibility, and it passes to the quotient $A_L=L^\#/L$ because it maps $L$ to $L$; so the induced automorphism of $A_L$ sends $[v_1^*]$ to $[v_2^*]$ by @def:lattice-discriminant-class.
+For the classes: $\phi$ carries $v_1/\divisibility_L(v_1)$ to $v_2/\divisibility_L(v_2)$ because it is linear and [preserves]{.other-sense} the @{term:def:lattice-divisibility/divisibility}, and it passes to the quotient $A_L=L^\#/L$ because it maps $L$ to $L$; so the induced automorphism of $A_L$ sends $[v_1^*]$ to $[v_2^*]$ by @def:lattice-discriminant-class.
 
 (3) $\phi(v_1)=v_2$ gives $\phi(v_1^{\perp L})=v_2^{\perp L}$: if $x\perp v_1$ then $\beta(\phi x,v_2)=\beta(x,v_1)=0$, and conversely by applying $\phi^{-1}$.
 The restriction is an isometry onto, hence an isometry of @{term:def:lattice/lattices}, so the complements are isometric and by @def:discriminant they have the same discriminant form.
@@ -88,7 +88,7 @@ On the other hand $\det(\ZZ v\oplus v^{\perp L}) = q(v)\cdot\det(v^{\perp L})$ a
 
 ::: {.proposition #prop:dawes-orbit-decision title="Deciding equivalence of non-isotropic vectors"}
 
-Let $L$ be an even (@def:even-lattice) nondegenerate (@def:polarization) @{term:def:lattice/lattice}, let $\Gamma\leq\Orth(L)$, and let $v_1, v_2\in L\tensor\QQ$ with $v_1$ non-isotropic.
+Let $L$ be an @{term:def:even-lattice/even} @{term:def:polarization/nondegenerate} @{term:def:lattice/lattice}, let $\Gamma\leq\Orth(L)$, and let $v_1, v_2\in L\tensor\QQ$ with $v_1$ non-isotropic.
 Whether $g(v_1) = v_2$ for some $g\in\Gamma$ is decidable in each of the following cases:
 
 1. $v_1^{\perp}$ is definite (@def:definiteness) and membership in $\Gamma$ is decidable [@Daw22, Alg. 2.1];
@@ -111,7 +111,7 @@ This proves decidability independently of the choice of complement lifts in the 
 
 ::: {.corollary #cor:dawes-orbit-decision-two-elementary title="The surjectivity hypothesis for $2$-elementary lattices"}
 
-Let $L$ be an even (@def:even-bilinear-form) indefinite (@def:definiteness) nondegenerate (@def:polarization) $2$-elementary @{term:def:lattice/lattice}.
+Let $L$ be an @{term:def:even-bilinear-form/even} indefinite (@def:definiteness) @{term:def:polarization/nondegenerate} $2$-elementary @{term:def:lattice/lattice}.
 Then $\Orth(L)\too\Orth(q_L)$ is surjective, so case 2 of @prop:dawes-orbit-decision applies to every non-isotropic $v_1\in L\tensor\QQ$ with $v_1^\perp$ indefinite.
 In particular it applies to $L = T_\Co$.
 :::
@@ -174,11 +174,11 @@ So $g\in\wh{\Orth}^+(L)$.
 
 ::: {.proposition #prop:dawes-building-descent title="Computing quotients of the Tits building"}
 
-Let $T$ be an even (@def:even-lattice) nondegenerate (@def:polarization) @{term:def:lattice/lattice} of @{term:def:signature} $(2,n)$, and for a subgroup $G\leq\Orth^+(T\tensor\QQ)$ let $G\backslash\mathcal B(T)$ be the quotient by $G$ of the @{term:def:signature-two-tits-building} of @def:signature-two-tits-building.
+Let $T$ be an @{term:def:even-lattice/even} @{term:def:polarization/nondegenerate} @{term:def:lattice/lattice} of @{term:def:signature} $(2,n)$, and for a subgroup $G\leq\Orth^+(T\tensor\QQ)$ let $G\backslash\mathcal B(T)$ be the quotient by $G$ of the @{term:def:signature-two-tits-building} of @def:signature-two-tits-building.
 
 1. If $G_1\leq G_2\leq\Orth^+(T\tensor\QQ)$ with $[G_2:G_1]<\infty$, then $G_1\backslash\mathcal B(T)$ is computable from $G_2\backslash\mathcal B(T)$ and a transversal of $G_2/G_1$, with representatives and effective @{term:def:group-orbit/stabilizer} actions on the cosets [@Daw22, Alg. 3.1].
 
-2. If $T$ is maximal (@def:maximal-lattice) and $T\iso U\oplus U\oplus T_0$ for a @{term:def:lattice/lattice} $T_0$, and $n\geq2$, then $\Orth^+(T)\backslash\mathcal B(T)$ is computable [@Daw22, Alg. 3.2].
+2. If $T$ is @{term:def:maximal-lattice/maximal} and $T\iso U\oplus U\oplus T_0$ for a @{term:def:lattice/lattice} $T_0$, and $n\geq2$, then $\Orth^+(T)\backslash\mathcal B(T)$ is computable [@Daw22, Alg. 3.2].
 :::
 
 ::: {.proof}

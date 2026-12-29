@@ -62,7 +62,7 @@ If $D\in|-2K_{\wV}|$, then $\psi^*D\in|2E|$.
 Since $E^2=-2$, every effective divisor linearly equivalent to $2E$ contains $E$; iterating gives $|2E|=\{2E\}$.
 Thus $D=C$.
 If $D\in|-K_{\wV}|$, then $\psi^*D\in|E|=\{E\}$.
-The pullback of a divisor (@def:pullback-of-divisor) from the quotient has even multiplicity along a branch component, so this is impossible.
+The pullback of a divisor (@def:pullback-of-divisor) from the quotient has [even]{.other-sense} multiplicity along a branch component, so this is impossible.
 
 If the invariant branch curve has ordinary nodes at $k$ distinct fixed points, the same argument gives $|-2K_{\wV}| =\{C_1+\cdots+C_k\}$, where the $C_i$ are disjoint rational $(-4)$-curves.
 Thus $n=1$ on the generic Heegner divisor but not on its higher-codimension multiple-node loci.
@@ -101,7 +101,7 @@ Riemann--Hurwitz gives $\psi^*K_{\wV}\sim-E$, so
 $$
 \psi^*(2L+K_{\wV})\sim2H-E\sim\wR=\psi^*R_{\wV}.
 $$
-Pullback on $\Pic(\wV)$ is injective: its @{term:def:kernel-cokernel} is killed by the degree-two @{term:not:lattice-basic-invariants}, and the Picard @{term:def:group/group} of the smooth rational surface $\wV$ is torsion free. Thus $R_{\wV}\sim2L+K_{\wV}$. The pushforward identity is $\psi_*\wR=2R_{\wV}$.
+Pullback on $\Pic(\wV)$ is injective: its @{term:def:kernel-cokernel} is killed by the degree-two @{term:not:lattice-basic-invariants}, and the Picard @{term:def:group/group} of the smooth rational surface $\wV$ is torsion [free]{.other-sense}. Thus $R_{\wV}\sim2L+K_{\wV}$. The pushforward identity is $\psi_*\wR=2R_{\wV}$.
 
 Using $H^2=4$, $H\cdot E=0$, $E^2=-2$ and $C\sim-2K_{\wV}$ gives
 $$

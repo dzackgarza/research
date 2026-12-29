@@ -116,10 +116,10 @@ where $e+f\in L_+ = M(2)$ has square $4$ [@Ste91, §2], and [@Ste91, Prop. 2.7] 
 Read on $\ten$ these are the definition of $\gent$ [@AEGS25, Def. 2.6] and its description by the summands $A_{U(2)}$ and $A_{E_8(2)}$ of $A_{\ten}$, which is @prop:sterk-group-identification(1), (2).
 The @{term:def:index} of $\Gamma$ in $\Orth(\ten)$ is $2^7\cdot17\cdot31=67\,456$ [@Ste91, Remark 2.12] (@prop:gamma-en-two-index).
 
-**(iii) The class of vectors.** A $(-2)$ vector is @{term:def:saturation/primitive}: if $\alpha = k\beta$ with $\abs{k}\geq 2$, then $\alpha^2 = k^2\beta^2$ is divisible by $4$, the @{term:def:lattice/lattice} being even (@def:even-bilinear-form).
+**(iii) The class of vectors.** A $(-2)$ vector is @{term:def:saturation/primitive}: if $\alpha = k\beta$ with $\abs{k}\geq 2$, then $\alpha^2 = k^2\beta^2$ is divisible by $4$, the @{term:def:lattice/lattice} being @{term:def:even-bilinear-form/even}.
 Hence the set in (2) is a subset of $R_-$ that contains $\delta$ (@lem:coble-heegner-vector) and is $\gent$-invariant, since an isometry carries $\alpha^{\perp\ten}$ to an isometric @{term:def:lattice/lattice}; so it equals $R_-$ as soon as $R_-$ is one @{term:def:group-orbit/orbit}, and (2) follows from (1).
 
-**Integral discriminant-kernel transitivity.** Apply @thm:stable-roots-of-doubled-unimodular-summand to $L_-=U\perp E(2)$ with $E=U\perp E_8$ even unimodular of @{term:def:signature} $(1,9)$. This gives $\delta^{\perp L_-}\cong I_{2,9}(2)$, and transitivity on the actual vectors of square $-2$ under $\ker\rho_{L_-}$. Since $\gent$ is the discriminant preimage of the block @{term:def:group-orbit/stabilizer}, it contains this @{term:def:kernel-cokernel}. This proves (1) and hence (2). Sterk's conclusion thus follows also from Allcock's Lemma 1 (arXiv:math/9905166, manuscript p. 2) and Nikulin's Theorem 3.6.3 (printed pp. 144--145).
+**Integral discriminant-kernel transitivity.** Apply @thm:stable-roots-of-doubled-unimodular-summand to $L_-=U\perp E(2)$ with $E=U\perp E_8$ @{term:def:even-lattice/even} unimodular of @{term:def:signature} $(1,9)$. This gives $\delta^{\perp L_-}\cong I_{2,9}(2)$, and transitivity on the actual vectors of square $-2$ under $\ker\rho_{L_-}$. Since $\gent$ is the discriminant preimage of the block @{term:def:group-orbit/stabilizer}, it contains this @{term:def:kernel-cokernel}. This proves (1) and hence (2). Sterk's conclusion thus follows also from Allcock's Lemma 1 (arXiv:math/9905166, manuscript p. 2) and Nikulin's Theorem 3.6.3 (printed pp. 144--145).
 :::
 
 ::: {.remark #rmk:coble-root-orbit-uniqueness-conventions title="Lattice, group and period-domain conventions"}
@@ -203,7 +203,7 @@ The polarization $h$ lies in $\sen$, so the condition $g(h) = h$ on $\lkt$ is th
 
 Let $\iota$ be an Enriques involution on the K3 @{term:def:lattice/lattice} $\Lambda$, and $h$ the @{term:def:saturation/primitive} invariant class of square four pulled back from a numerical polarization of degree two. Replace $\Lambda$ by $K=h^\perp$ *before* taking the centralizer of $\iota$. What happens to the @{term:def:period-map/period} @{term:def:lattice/lattice}, and what happens to the @{term:def:group/group} acting on it?
 
-The anti-invariant @{term:def:lattice/lattice} $T=\ker(1+\iota)$ is unchanged, even integrally. For $x\in T$, the identity $(x,h)=(\iota x,\iota h)=-(x,h)$ gives $x\in K$. For the @{term:def:group/groups}, restriction gives
+The anti-invariant @{term:def:lattice/lattice} $T=\ker(1+\iota)$ is unchanged, @{term:def:even-lattice/even} integrally. For $x\in T$, the identity $(x,h)=(\iota x,\iota h)=-(x,h)$ gives $x\in K$. For the @{term:def:group/groups}, restriction gives
 $$
 \{g\in O(\Lambda):g\iota=\iota g,\ g(h)=h\}
 \longrightarrow C_{O(K)}(\iota|_K)\longrightarrow O(T).
@@ -215,7 +215,7 @@ Do the two @{term:def:group/groups} have the same @{term:def:codomain-of-a-map/i
 
 ::: {.proposition #prop:polarization-stabilizer-enriques title="The integral stabilizer of the degree-$2$ polarization"}
 
-Write $\sen = C(2)$ with $C = U\oplus E_8$ even unimodular of @{term:def:signature} $(1,9)$, and let $h\in \sen$ be the polarization (@def:numerical-polarization) vector of the discriminant description of $\gent$ (@prop:gamma-en-two-gluing), so that $h = u_0 + w_0$ for a @{term:def:based-module} $u_0, w_0$ of the $U$ summand of $C$ with $u_0\cdot w_0 = 1$.
+Write $\sen = C(2)$ with $C = U\oplus E_8$ @{term:def:even-lattice/even} unimodular of @{term:def:signature} $(1,9)$, and let $h\in \sen$ be the polarization (@def:numerical-polarization) vector of the discriminant description of $\gent$ (@prop:gamma-en-two-gluing), so that $h = u_0 + w_0$ for a @{term:def:based-module} $u_0, w_0$ of the $U$ summand of $C$ with $u_0\cdot w_0 = 1$.
 After identifying $\Orth(\sen)=\Orth(C)$, restriction to $h^{\perp C}$ gives an @{term:def:isomorphism-of-objects/isomorphism}
 $$
 \Stab_{\Orth(\sen)}(h)
@@ -294,7 +294,7 @@ So the @{term:def:codomain-of-a-map/images} of these isometries generate $G$, an
 Each of these isometries @{term:def:group-orbit/preserves} the splitting $A_{\sen} = A_{U(2)}\perp A_{E_8(2)}$, so $G\leq P\definedas\Orth(q_{U(2)})\times\Orth(q_{E_8(2)})$; by @prop:gamma-cong-eq-heegner(1), $\abs{P} = \abs{W(E_8)} = \abs{G}$, hence $G = P$.
 
 (2) By the proof of @prop:gamma-cong-eq-heegner(1), $q_{U(2)}$ takes the values $0, 0, 1$ on the nonzero classes $[u_0/2]$, $[w_0/2]$, $[h/2]$, and $\Orth(q_{U(2)})$ has the @{term:def:group-orbit/orbits} $\theset{0}$, $\theset{[h/2]}$ and $\theset{[u_0/2], [w_0/2]}$.
-By the proof of @prop:coble-q-fibers, $q_{E_8(2)}$ is a nondegenerate quadratic form of plus type on the $8$-dimensional $\bF_2$-space $E_8/2E_8$ with $136$ zeros, so it has $135$ nonzero singular vectors and $256 - 136 = 120$ nonsingular vectors.
+By the proof of @prop:coble-q-fibers, $q_{E_8(2)}$ is a @{term:def:polarization/nondegenerate} quadratic form of plus type on the $8$-dimensional $\bF_2$-space $E_8/2E_8$ with $136$ zeros, so it has $135$ nonzero singular vectors and $256 - 136 = 120$ nonsingular vectors.
 Witt's extension theorem, applied as in the proof of @thm:coble-isotropic-class-orbits, makes $\Orth(q_{E_8(2)})$ transitive on each of these two sets; its @{term:def:group-orbit/orbits} are $\theset{0}$, the $135$ nonzero singular vectors and the $120$ nonsingular vectors.
 The @{term:def:group-orbit/orbits} of the product $P$ on $A_{U(2)}\perp A_{E_8(2)}$ are the products of these @{term:def:group-orbit/orbits}, and a class $(a,y)$ is @{term:def:isotropic-subspace/isotropic} exactly when $q_{U(2)}(a) = q_{E_8(2)}(y)$.
 The @{term:def:isotropic-subspace/isotropic} @{term:def:group-orbit/orbits} are therefore
@@ -312,7 +312,7 @@ and their lengths sum to $528$, the number of @{term:def:descent-class/isotropic
 (3) $G$ fixes $[h/2]$, since it is the @{term:def:codomain-of-a-map/image} of the @{term:def:group-orbit/stabilizer} of $h$, so $G_\Co\leq H$.
 The class $c$ has $q_{T_\Co}(c) = -q_{\sen}([h/2]) = -1 = 1$ in $\ZZ/2\ZZ$.
 The classes of $A_{T_\Co}$ with $q_{T_\Co} = 1$ lie in $A^0$ and are the $496$ classes of the @{term:def:injective-map/fiber} $\inverseof{Q}(2)$ of @prop:coble-q-fibers.
-The form $q_{T_\Co}|_{A^0}\cong q_{E_{10}(2)}$ is nondegenerate, so by Witt's extension theorem $\Orth(q_{T_\Co})$ is transitive on these $496$ classes, and by @prop:coble-discriminant-group
+The form $q_{T_\Co}|_{A^0}\cong q_{E_{10}(2)}$ is @{term:def:polarization/nondegenerate}, so by Witt's extension theorem $\Orth(q_{T_\Co})$ is transitive on these $496$ classes, and by @prop:coble-discriminant-group
 $$
 \abs{H} = \frac{46\,998\,591\,897\,600}{496} = 94\,755\,225\,600,
 \qquad

@@ -17,7 +17,7 @@ notes: |-
 
 ::: {.example #ex:coxiter-sterk-cusp-invariants title="CoxIter invariants of the folded Sterk diagrams"}
 
-For the folded @{term:def:coxeter-diagram} of each of the five Sterk cusps of $\fentwo$, CoxIter returns dimension $9$, non-cocompact with finite covolume, Euler characteristic $0$, and the following data.
+For the folded @{term:def:coxeter-diagram} of each of the five Sterk cusps of $\fentwo$, CoxIter returns dimension $9$, non-cocompact with finite covolume, Euler [characteristic]{.other-sense} $0$, and the following data.
 
 | Cusp | Nodes | Gram field | Vertices at $\infty$ | @{term:def:signature/initial-signature} line | $f$-vector |
 | --- | --- | --- | --- | --- | --- |
@@ -48,7 +48,7 @@ After removal of every @{term:def:coxeter-subdiagram} with a connected component
 
 ::: {.proof}
 Work in a fundamental chamber for $W(G^k)$ and then take diagram automorphism @{term:def:group-orbit/orbits}.
-A ray on the @{term:def:isotropic-subspace/isotropic} boundary is cut out by a maximal parabolic diagram.
+A ray on the @{term:def:isotropic-subspace/isotropic} boundary is cut out by a @{term:def:parabolic-subdiagram/maximal} parabolic diagram.
 For a positive ray the incident @{term:not:coxeter-polytope-faces/walls} span a negative definite root system of corank one in the ambient @{term:def:lattice/lattice}.
 These are the two parts of the enumeration of [@AEGS25, Lemma 5.2].
 On replacing the fan by the generalized Coxeter semifan, crossing irrelevant @{term:not:coxeter-polytope-faces/walls} removes the rays whose diagram contains a whole connected component of irrelevant vertices.
@@ -79,16 +79,16 @@ The polytope has nine ideal vertices (@ex:coxiter-sterk-cusp-invariants), and by
 
 ::: {.proposition #prop:zero-cusp-lattice-types title="The $0$-cusp lattices by type"}
 
-The even $2$-elementary hyperbolic lattices of types $(9,9,1)$, $(10,10,0)$ and $(10,8,0)$ are $\I_{1,8}(2)$, $U(2)\oplus E_8(2)$ and $U\oplus E_8(2)$.
+The @{term:def:even-lattice/even} $2$-elementary hyperbolic lattices of types $(9,9,1)$, $(10,10,0)$ and $(10,8,0)$ are $\I_{1,8}(2)$, $U(2)\oplus E_8(2)$ and $U\oplus E_8(2)$.
 The first is the Coble $0$-cusp @{term:def:lattice/lattice} and the other two are the two Enriques $0$-cusp @{term:def:lattice/lattices} (@thm:zero-cusp-chambers).
 :::
 
 ::: {.proof}
 
-By @thm:two-elementary-classification an @{term:def:definiteness/indefinite} even $2$-elementary @{term:def:lattice/lattice} is determined by its @{term:def:signature}, $a$ and $\delta$, so it suffices to compute these invariants.
+By @thm:two-elementary-classification an @{term:def:definiteness/indefinite} @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} is determined by its @{term:def:signature}, $a$ and $\delta$, so it suffices to compute these invariants.
 The types of $U(2)\oplus E_8(2)$ and $U\oplus E_8(2)$ are computed in @prop:sterk-cusp-quotients.
-The @{term:def:lattice/lattice} $\I_{1,8}$ is odd unimodular of @{term:def:rank-of-free-module/rank} $9$, so $\I_{1,8}(2)$ is even with discriminant group (@def:discriminant) $\tfrac12\I_{1,8}(2)/\I_{1,8}(2)\cong(\ZZ/2)^9$, and $a = 9$.
-Its quadratic form takes the value $\tfrac12 y^2$ on the class of $\tfrac12 y$, which is not in $\ZZ$ when $y^2$ is odd, so $\delta = 1$.
+The @{term:def:lattice/lattice} $\I_{1,8}$ is @{term:def:odd-lattice/odd} unimodular of @{term:def:rank-of-free-module/rank} $9$, so $\I_{1,8}(2)$ is [even]{.other-sense} with discriminant group (@def:discriminant) $\tfrac12\I_{1,8}(2)/\I_{1,8}(2)\cong(\ZZ/2)^9$, and $a = 9$.
+Its quadratic form takes the value $\tfrac12 y^2$ on the class of $\tfrac12 y$, which is not in $\ZZ$ when $y^2$ is [odd]{.other-sense}, so $\delta = 1$.
 The identification with the $0$-cusp @{term:def:lattice/lattices} is @thm:zero-cusp-chambers.
 :::
 

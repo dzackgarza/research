@@ -40,7 +40,7 @@ Let
 $$
 \lkt\definedas U^3\oplus E_8^2
 $$
-with its integral symmetric bilinear form; this is the K3 @{term:def:lattice/lattice} of @{term:def:signature} $(3,19)$.
+with its integral @{term:def:form-axioms/symmetric} bilinear form; this is the K3 @{term:def:lattice/lattice} of @{term:def:signature} $(3,19)$.
 
 For a connected complex manifold $S$, let $F_{\Kthree}(S)$ be the groupoid of smooth proper holomorphic maps
 $$

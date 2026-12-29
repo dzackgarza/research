@@ -1,6 +1,6 @@
 # Hyperbolic index and integral splitting {#sec-integral-hyperbolic-index}
 
-Let $R$ be $\bZ$, $\bQ$, or $\bR$, and let $(L,b)$ be a finite free symmetric bilinear $R$-module. Write $q(x)=b(x,x)$. The @{term:def:hyperbolic-plane} $U_R$ has a @{term:def:based-module} $e,f$ with
+Let $R$ be $\bZ$, $\bQ$, or $\bR$, and let $(L,b)$ be a finite @{term:def:free-module/free} @{term:def:form-axioms/symmetric} bilinear $R$-module. Write $q(x)=b(x,x)$. The @{term:def:hyperbolic-plane} $U_R$ has a @{term:def:based-module} $e,f$ with
 $$
 q(e)=q(f)=0,\qquad b(e,f)=1,\qquad
 H=\begin{pmatrix}0&1\\1&0\end{pmatrix}.
@@ -15,7 +15,7 @@ h_{\bZ}(L)=\max\{r\geq0:U_{\bZ}^{\perp r}\perp M\cong L\text{ for some }M\}.
 $$
 :::
 
-Over $\bQ$ and $\bR$ the same formula defines $h_R(L)$; for a nondegenerate form it is the @{term:def:witt-index} [Knebusch, *Specialization of Quadratic and Symmetric Bilinear Forms*, §2, Theorem 1](https://homepages.uni-regensburg.de/~knm22087/book.pdf). If $G$ is the Gram matrix in a selected @{term:def:based-module}, a constructive splitting is a Gram matrix $G_M$ and a matrix $P\in\mathrm{GL}_n(R)$ such that
+Over $\bQ$ and $\bR$ the same formula defines $h_R(L)$; for a @{term:def:polarization/nondegenerate} form it is the @{term:def:witt-index} [Knebusch, *Specialization of Quadratic and Symmetric Bilinear Forms*, §2, Theorem 1](https://homepages.uni-regensburg.de/~knm22087/book.pdf). If $G$ is the Gram matrix in a selected @{term:def:based-module}, a constructive splitting is a Gram matrix $G_M$ and a matrix $P\in\mathrm{GL}_n(R)$ such that
 $$
 P^TGP=H^{\oplus h_R(L)}\oplus G_M. \tag{1}
 $$
@@ -49,7 +49,7 @@ A splitting of $L/N$ lifts to a splitting of $L$ whose complement contains $N$.
 
 ::: {.proof}
 
-If $ax\in N$ for nonzero $a\in R$, then $ab(x,y)=0$ for every $y$, hence $x\in N$. The quotient is free because $R$ is a field or $\bZ$; choose a linear section. The @{term:def:two-witnesses} is perpendicular to the section, proving the first decomposition. Its quotient form has zero radical. A hyperbolic (@def:definiteness) summand of $L/N$ lifts along the section, and @prop:hyperbolic-summand-splits splits (@def:hyperbolic-plane) it in $L$. Conversely, the @{term:def:codomain-of-a-map/image} of a hyperbolic summand in $L/N$ remains hyperbolic.
+If $ax\in N$ for nonzero $a\in R$, then $ab(x,y)=0$ for every $y$, hence $x\in N$. The quotient is @{term:def:free-module/free} because $R$ is a field or $\bZ$; choose a linear section. The @{term:def:two-witnesses} is perpendicular to the section, proving the first decomposition. Its quotient form has zero @{term:def:two-witnesses}. A hyperbolic (@def:definiteness) summand of $L/N$ lifts along the section, and @prop:hyperbolic-summand-splits splits (@def:hyperbolic-plane) it in $L$. Conversely, the @{term:def:codomain-of-a-map/image} of a hyperbolic summand in $L/N$ remains hyperbolic.
 :::
 
 The zero module has @{term:def:index} zero; the empty @{term:def:based-module} change has determinant one.
@@ -80,23 +80,23 @@ The specified inclusion $\iota_S:S\to L$ and complementary inclusion $\iota_M:M\
 
 For $e\in L$, the *divisibility* $\operatorname{div}(e)$ is the positive generator of $b(e,L)$, equivalently the gcd of the entries of $Ge$. Suppose $q(e)=0$ and $\operatorname{div}(e)=1$. Bézout gives $v$ with $b(e,v)=1$; then
 $$f=v-\frac{q(v)}2e,\qquad b(e,f)=1,\quad q(f)=0. \tag{4}$$
-This is integral precisely when $q(v)$ is even. In an @{term:def:even-lattice} every such $e$ has a partner.
+This is integral precisely when $q(v)$ is [even]{.other-sense}. In an @{term:def:even-lattice} every such $e$ has a partner.
 
 In an @{term:def:odd-lattice}, choose one Bézout solution $v_0$ and an integer @{term:def:based-module} $k_i$ of $\ker b(e,-)$. Every solution is $v_0+k$, and
 $$q(v_0+k)\equiv q(v_0)+q(k)\pmod2.$$
-The @{term:not:lattice-basic-invariants} modulo two is additive, so an even-norm solution exists precisely when $q(v_0)$ is even or one of the $k_i$ has odd @{term:not:lattice-basic-invariants}. The same calculation gives a partner of a supplied vector. It does not decide whether an unsupplied suitable $e$ exists.
+The @{term:not:lattice-basic-invariants} modulo two is additive, so an even-norm solution exists precisely when $q(v_0)$ is [even]{.other-sense} or one of the $k_i$ has [odd]{.other-sense} @{term:not:lattice-basic-invariants}. The same calculation gives a partner of a supplied vector. It does not decide whether an unsupplied suitable $e$ exists.
 
 ## Maximality over the integers {#sec-integral-hyperbolic-algorithm}
 
-The bounded searches of @sec-effective-integral-embedding-bounds give a finite existence decision for each $\operatorname{Emb}_{\bZ}(U^{\perp r},L)$ when the nondegenerate quotient has @{term:def:rank-of-free-module/rank} at least three. Search $r$ from the rational @{term:def:index} down to one. At the first nonempty embedding space, take its map $j$, then form (3) from its @{term:def:codomain-of-a-map/images}. If every space is empty, return the identity $L\to L$ as the index-zero splitting. Each search is finite, and @prop:hyperbolic-summand-splits turns a successful embedding into the required integral isometry. Searching in $L$ for every $r$ avoids an integral cancellation premise: a complement with no further $U$ need not certify that the first choice was maximal.
+The bounded searches of @sec-effective-integral-embedding-bounds give a finite existence decision for each $\operatorname{Emb}_{\bZ}(U^{\perp r},L)$ when the @{term:def:polarization/nondegenerate} quotient has @{term:def:rank-of-free-module/rank} at least three. Search $r$ from the rational @{term:def:index} down to one. At the first nonempty embedding space, take its map $j$, then form (3) from its @{term:def:codomain-of-a-map/images}. If every space is empty, return the identity $L\to L$ as the index-zero splitting. Each search is finite, and @prop:hyperbolic-summand-splits turns a successful embedding into the required integral isometry. Searching in $L$ for every $r$ avoids an integral cancellation premise: a complement with no further $U$ need not certify that the first choice was [maximal]{.other-sense}.
 
-@{term:def:rank-of-free-module/initial-rank} zero and one have @{term:def:index} zero. A nondegenerate rank-two integral form has @{term:def:index} one exactly when it is even and has determinant $-1$. Necessity follows from $H$. Conversely, the determinant makes the binary form indefinite and rationally @{term:def:isotropic-subspace/isotropic}. Clear denominators of a rational zero and divide by its coordinate gcd to get a @{term:def:saturation/primitive} integral @{term:def:isotropic-subspace/isotropic} $e$. Unimodularity makes $Ge$ @{term:def:saturation/primitive}, and (4) supplies an integral partner.
+@{term:def:rank-of-free-module/initial-rank} zero and one have @{term:def:index} zero. A @{term:def:polarization/nondegenerate} rank-two integral form has @{term:def:index} one exactly when it is @{term:def:even-lattice/even} and has determinant $-1$. Necessity follows from $H$. Conversely, the determinant makes the binary form indefinite and rationally @{term:def:isotropic-subspace/isotropic}. Clear denominators of a rational zero and divide by its coordinate gcd to get a @{term:def:saturation/primitive} integral @{term:def:isotropic-subspace/isotropic} $e$. Unimodularity makes $Ge$ @{term:def:saturation/primitive}, and (4) supplies an integral partner.
 
-For $L\cong U^{\perp r}\perp M$, the discriminant group of $L$ is that of $M$, so its minimum number of generators is at most $\operatorname{rank}(L)-2r$. If $2r=\operatorname{rank}(L)$, then $L$ is even.
+For $L\cong U^{\perp r}\perp M$, the discriminant group of $L$ is that of $M$, so its minimum number of generators is at most $\operatorname{rank}(L)-2r$. If $2r=\operatorname{rank}(L)$, then $L$ is @{term:def:even-lattice/even}.
 
-Genus equality is not a general isometry decision. Peters's [*Primitive lattices*, Theorem 2.3](https://www-fourier.ujf-grenoble.fr/~peters/Articles/PrimLats.pdf) gives a uniqueness range for an indefinite @{term:def:lattice/lattice} of @{term:def:rank-of-free-module/rank} $n$: discriminant length at most $n-2$ for @{term:def:even-lattice/plural} and at most $n-3$ for @{term:def:odd-lattice/plural}. Since $U^r$ is unimodular, a comparison with $U^r\perp M$ lies in that range when the @{term:def:lattice/lattice} is even and $r\ge1$, or odd and $r\ge2$. The odd $r=1$ case requires an actual embedding or isometry decision.
+Genus equality is not a general isometry decision. Peters's [*Primitive lattices*, Theorem 2.3](https://www-fourier.ujf-grenoble.fr/~peters/Articles/PrimLats.pdf) gives a uniqueness range for an indefinite @{term:def:lattice/lattice} of @{term:def:rank-of-free-module/rank} $n$: discriminant length at most $n-2$ for @{term:def:even-lattice/plural} and at most $n-3$ for @{term:def:odd-lattice/plural}. Since $U^r$ is unimodular, a comparison with $U^r\perp M$ lies in that range when the @{term:def:lattice/lattice} is @{term:def:even-lattice/even} and $r\ge1$, or @{term:def:odd-lattice/odd} and $r\ge2$. The [odd]{.other-sense} $r=1$ case requires an actual embedding or isometry decision.
 
 ::: {.example #ex:hyperbolic-indices title="Three base rings"}
 
-For $\langle1,-2\rangle$, the indices over $(\bZ,\bQ,\bR)$ are $(0,0,1)$: $x^2=2y^2$ has no nonzero rational solution. For $2H$ they are $(0,1,1)$: $e=(1,0)^T$, $f=(0,1/2)^T$ form a rational @{term:def:isotropic-basis-hyperbolic-plane/hyperbolic-pair}, while every integral pairing is even. For $\langle1,-1\rangle$ they are also $(0,1,1)$: $e=(1,1)^T$, $f=(1/2,-1/2)^T$ form a rational pair, but the @{term:def:lattice/lattice} is odd even though the integral $e$ has divisibility one. Finally $H\oplus2H$ has indices $(1,2,2)$; its displayed first plane splits integrally, and a second integral plane would force determinant one, whereas its determinant is four.
+For $\langle1,-2\rangle$, the indices over $(\bZ,\bQ,\bR)$ are $(0,0,1)$: $x^2=2y^2$ has no nonzero rational solution. For $2H$ they are $(0,1,1)$: $e=(1,0)^T$, $f=(0,1/2)^T$ form a rational @{term:def:isotropic-basis-hyperbolic-plane/hyperbolic-pair}, while every integral pairing is @{term:def:even-bilinear-form/even}. For $\langle1,-1\rangle$ they are also $(0,1,1)$: $e=(1,1)^T$, $f=(1/2,-1/2)^T$ form a rational pair, but the @{term:def:lattice/lattice} is @{term:def:odd-lattice/odd} [even]{.other-sense} though the integral $e$ has @{term:def:lattice-divisibility/divisibility} one. Finally $H\oplus2H$ has indices $(1,2,2)$; its displayed first plane splits integrally, and a second integral plane would force determinant one, whereas its determinant is four.
 :::

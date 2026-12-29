@@ -98,7 +98,7 @@ The canonical cover, auxiliary @{term:def:endomorphism-monoid/involution} and fi
 | Topic | Sources |
 | :--- | :--- |
 | Projective diagrams, uniqueness of embedding chains, cusp folding, integral-affine quotient models, @{term:def:generalized-coxeter-semifan/generalized-coxeter-semifans}, and finiteness and absence of further coarsening | [@AEGS25] |
-| Even $2$-elementary @{term:def:lattice/lattices}, discriminant forms and primitive embeddings | [@Nik80] |
+| @{term:def:even-lattice/initial-even} $2$-elementary @{term:def:lattice/lattices}, discriminant forms and primitive embeddings | [@Nik80] |
 | Enriques @{term:def:period-map/periods} and cusps | [@Nam85; @Ste91] |
 | @{term:def:lattice-isometries/initial-orthogonal} modular descriptions of classical @{term:def:coble-surface/coble-surfaces} | [@DK13] |
 | Reflection-group algorithms and Coxeter theory | [@Vin72; @Vin75] |

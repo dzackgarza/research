@@ -37,7 +37,7 @@ where $\chi_D$ is the Kronecker character [@Dia26, §1.1; version 1].
 
 The notation $\ll$ asserts an upper bound up to a constant independent of $X$.
 Without an explicit usable constant, the displayed function is not a numerical
-ceiling for a particular enumeration. Even with such a constant, an upper bound
+ceiling for a particular enumeration. [Even]{.other-sense} with such a constant, an upper bound
 on a total does not prove that a returned list contains every class.
 
 The class-number formula also explains the role of Pell equations: with $D$
@@ -49,11 +49,11 @@ the $L$-value into an exact @{term:def:genus/class-number} without adequate erro
 
 Allowing changes of variables of determinant $-1$ enlarges proper equivalence and can merge proper classes.
 
-The associated even bilinear Gram matrix is
+The associated @{term:def:even-bilinear-form/even} bilinear Gram matrix is
 $\qty{\begin{smallmatrix}2a&b\\b&2c\end{smallmatrix}}$, whose determinant
 is $-D$. The summation [domain]{.other-sense} includes nonfundamental order discriminants.
 
-Ordinary field class @{term:def:group/groups} also identify principal ideals using a different
+[Ordinary]{.other-sense} field class @{term:def:group/groups} also identify principal ideals using a different
 positivity convention from narrow class @{term:def:group/groups}. Their orders cannot be
 substituted for $h^+(D)$ without the corresponding @{term:def:hsd-arithmetic-subgroup/arithmetic} relation.
 

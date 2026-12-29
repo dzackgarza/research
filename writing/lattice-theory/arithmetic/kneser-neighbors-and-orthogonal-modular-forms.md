@@ -23,7 +23,7 @@ $$
 D_I=I^\perp/I
 $$
 
-is @{term:def:definiteness/positive-definite}, even, and unimodular, of @{term:def:rank-of-free-module/rank} $n-2$. For the orthogonal
+is @{term:def:definiteness/positive-definite}, @{term:def:even-lattice/even}, and unimodular, of @{term:def:rank-of-free-module/rank} $n-2$. For the orthogonal
 group, the isometry classes in the genus $II_{n-2,0}$ parameterize the
 one-dimensional cusps. The genus here means the collection of classes,
 not a single positive-definite @{term:def:lattice/lattice}. For the special orthogonal group,
@@ -34,7 +34,7 @@ The cusp-restriction map $\Phi$ takes values in the tensor product of elliptic m
 
 ## Genus classes and enumeration
 
-For $n>2$ and $n\equiv2\pmod8$, uniqueness of the indefinite even unimodular
+For $n>2$ and $n\equiv2\pmod8$, uniqueness of the indefinite @{term:def:even-lattice/even} unimodular
 lattice gives
 
 $$
@@ -57,7 +57,7 @@ of @def:mass. It need not equal the class number.
 
 ## The eigenvalue identity
 
-Let $II_{n,2}$ be an even @{term:def:unimodular/unimodular-lattice} of @{term:def:signature} $(n,2)$, with
+Let $II_{n,2}$ be an @{term:def:even-lattice/even} @{term:def:unimodular/unimodular-lattice} of @{term:def:signature} $(n,2)$, with
 $n>2$ and $n\equiv2\pmod8$. Put $k=n/2-1$ and
 $\Gamma_n=\operatorname{O}^{+}(II_{n,2})$. Use the character
 $\chi\in\{1,\det\}$ and the corresponding space

@@ -18,7 +18,7 @@ $$
 \too1,
 $$
 
-where $U_e$ is the intersection of $\Gamma$ with the unipotent radical of the rational vector @{term:def:group-orbit/stabilizer}, and $\Gamma_e$ is its restriction @{term:def:codomain-of-a-map/image} on $\oT_e$.
+where $U_e$ is the intersection of $\Gamma$ with the unipotent [radical]{.other-sense} of the rational vector @{term:def:group-orbit/stabilizer}, and $\Gamma_e$ is its restriction @{term:def:codomain-of-a-map/image} on $\oT_e$.
 The arithmetic group $\Gamma_e$, not the full orthogonal group of $\oT_e$, is the @{term:def:group/group} relevant to the cusp @{term:def:reflection-in-a-vector/reflection} problem.
 
 ## The unpolarized Coble boundary {#sec-unpolarized-cusps}
@@ -43,7 +43,7 @@ planes it is @thm:plane-transitivity-tco. The quotients are given by @cor:tco-is
 
 ## Reduction to the discriminant form {#sec-finite-shadow}
 
-For a $2$-elementary @{term:def:lattice/lattice}, a @{term:def:saturation/primitive} isotropic vector of divisibility $2$ determines a nonzero @{term:def:descent-class/isotropic-class} in the discriminant group.
+For a $2$-elementary @{term:def:lattice/lattice}, a @{term:def:saturation/primitive} isotropic vector of @{term:def:lattice-divisibility/divisibility} $2$ determines a nonzero @{term:def:descent-class/isotropic-class} in the discriminant group.
 Write $R_{\gent}$ for the @{term:def:codomain-of-a-map/image} of $\Stab_{\gent}(\delta)$ in $\Orth(T_\Co)$ (@prop:gamma-co-images(3)), the arithmetic group that the computations of this section use; the actual monodromy group of @def:coble-family-degree-two is its positive subgroup $\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy, not the whole two-component @{term:def:group/group} $R_{\gent}$ (@thm:coble-monodromy-versus-enriques).
 Thus reduction modulo the @{term:def:lattice/lattice} gives maps
 
@@ -65,7 +65,7 @@ and analogous maps for @{term:def:isotropic-subspace/isotropic} planes and incid
 By @lem:gco-orbit-transfer, the @{term:def:descent-class/isotropic-classes} of $A_{T_\Co}$ are those of the summand $A_{S_\En} = A_{U(2)}\perp A_{E_8(2)}$, and by @thm:coble-heegner-finite-orbits the @{term:def:group/group} $G_\Co$ acts there as $P = \Orth(q_{U(2)})\times\Orth(q_{E_8(2)})$.
 Write a class as $(a,y)$ with $a\in A_{U(2)} = \{0,[u_0/2],[w_0/2],[h/2]\}$ and $y\in E_8/2E_8$, and identify the values $0,\tfrac12$ of the bilinear form with $\bF_2$.
 The form $q_{U(2)}$ takes the values $0,0,1$ on $[u_0/2],[w_0/2],[h/2]$, and two distinct nonzero classes of $A_{U(2)}$ pair to $1$.
-The form $q_{E_8(2)}$ is a nondegenerate plus-type form on the $8$-dimensional space $E_8/2E_8$, with $135$ nonzero singular vectors and $120$ nonsingular vectors.
+The form $q_{E_8(2)}$ is a @{term:def:polarization/nondegenerate} plus-type form on the $8$-dimensional space $E_8/2E_8$, with $135$ nonzero singular vectors and $120$ nonsingular vectors.
 
 *Vectors.* By part (2) of @thm:coble-heegner-finite-orbits, the nonzero @{term:def:descent-class/isotropic-classes} fall into four $P$-orbits:
 
@@ -78,7 +78,7 @@ The form $q_{E_8(2)}$ is a nondegenerate plus-type form on the $8$-dimensional s
 Two classes of type $B$ pair to $1$, and so do a class of type $B$ and a class of type $C$ or $D$ with a different $U(2)$-coordinate.
 A sum of two classes of type $C$ with the same $U(2)$-coordinate has type $A$, and with different $U(2)$-coordinates has type $D$; a sum of two classes of type $D$ has type $A$.
 So the possible types are $AAA$, $ABC$, $ACC$, $ADD$ and $CCD$.
-For a nonzero singular $s\in E_8/2E_8$, the space $s^\perp/\bF_2s$ is a nondegenerate plus-type space of dimension $6$, with $36$ singular and $28$ nonsingular vectors; so $s^\perp$ contains $72$ singular and $56$ nonsingular vectors, and $136-72 = 64$ nonzero singular vectors $t$ have $b(s,t) = 1$.
+For a nonzero singular $s\in E_8/2E_8$, the space $s^\perp/\bF_2s$ is a @{term:def:polarization/nondegenerate} plus-type space of dimension $6$, with $36$ singular and $28$ nonsingular vectors; so $s^\perp$ contains $72$ singular and $56$ nonsingular vectors, and $136-72 = 64$ nonzero singular vectors $t$ have $b(s,t) = 1$.
 The counts are:
 
 - $AAA$: totally singular planes of $E_8/2E_8$; there are $135\cdot70$ ordered pairs $(s,t)$ of distinct nonzero @{term:def:orthogonal-complement/orthogonal} singular vectors, and each plane has $6$ ordered bases, so there are $1575$;
@@ -128,9 +128,9 @@ Let $J$ be an order-$4$ @{term:def:discriminant/isotropic-subgroup} and $F = \St
 In the coordinates of @thm:coble-plane-stabilizer-image(4), $V$ is the six-dimensional plus-type space $V_6$ of even-weight classes $\sum c_i\bar d_i$, and $\beta(x,y)$ is the parity of the number of common coordinates.
 The nonsingular vectors of $V_6$ are the $21$ classes of weight $2$ and the $7$ classes of weight $6$. Label them by the $28$ two-element subsets of $\{1,\dots,8\}$: the weight-$2$ class $\bar d_i+\bar d_j$ corresponds to $\{i,j\}$, and the weight-$6$ class missing $\bar d_i$ corresponds to $\{i,8\}$. Directly from the common-coordinate formula for $\beta$, two distinct nonsingular vectors have $\beta=1$ exactly when their two-element labels intersect. Thus a star is a collection of seven pairwise intersecting two-element subsets of an eight-element set. Such a collection must be the seven pairs containing a fixed label: indeed, if it contains $\{i,j\}$ and $\{i,k\}$ but not every pair contains $i$, a pair meeting both must be $\{j,k\}$, after which every pair meeting all three is one of these three. Hence there are exactly eight stars $s_i$, one for each label $i=1,\dots,8$.
 
-The @{term:def:group-orbit/stabilizer} $F=\Stab_{\Orth(q)}(J)$ acts on $V_6$ through its full Levi quotient $\Orth^+(6,2)$ (@thm:coble-plane-stabilizer-image(4)). Each isometry @{term:def:form-categories/preserves} $\beta$ and hence permutes the eight maximal seven-cliques, giving a homomorphism $\Orth^+(6,2)\to S_8$. This homomorphism is injective (@def:injective-map): every nonsingular vector is the unique intersection of the two distinct stars indexed by its pair label, so an isometry fixing all stars fixes all $28$ nonsingular vectors; the weight-$2$ vectors span $V_6$, so it is the identity. Since $\abs{\Orth^+(6,2)}=8!$ by the exceptional @{term:def:isomorphism-of-objects/isomorphism} in @thm:coble-plane-stabilizer-image(4), the homomorphism is onto $S_8$. In particular $F$ acts transitively on the eight stars.
+The @{term:def:group-orbit/stabilizer} $F=\Stab_{\Orth(q)}(J)$ acts on $V_6$ through its full Levi quotient $\Orth^+(6,2)$ (@thm:coble-plane-stabilizer-image(4)). Each isometry @{term:def:form-categories/preserves} $\beta$ and hence permutes the eight [maximal]{.other-sense} seven-cliques, giving a homomorphism $\Orth^+(6,2)\to S_8$. This homomorphism is injective (@def:injective-map): every nonsingular vector is the unique intersection of the two distinct stars indexed by its pair label, so an isometry fixing all stars fixes all $28$ nonsingular vectors; the weight-$2$ vectors span $V_6$, so it is the identity. Since $\abs{\Orth^+(6,2)}=8!$ by the exceptional @{term:def:isomorphism-of-objects/isomorphism} in @thm:coble-plane-stabilizer-image(4), the homomorphism is onto $S_8$. In particular $F$ acts transitively on the eight stars.
 
-The @{term:def:codomain-of-a-map/image} $S=\rho(\Stab_{\Orth(B)}(P))$ of the standard plane acts on $V_6$ through the coordinate permutations $S_7$, because its unipotent radical acts trivially on $J^{\perp}/J$; this is precisely the subgroup fixing label $8$ and permuting labels $1,\dots,7$. Since $S$ contains the full unipotent radical of $F$ and its Levi @{term:def:codomain-of-a-map/image} is $S_3\times S_7$ (@thm:coble-plane-stabilizer-image(3), (4)), it equals the full @{term:def:group-orbit/stabilizer} of $s_8$ in $F$.
+The @{term:def:codomain-of-a-map/image} $S=\rho(\Stab_{\Orth(B)}(P))$ of the standard plane acts on $V_6$ through the coordinate permutations $S_7$, because its unipotent [radical]{.other-sense} acts trivially on $J^{\perp}/J$; this is precisely the subgroup fixing label $8$ and permuting labels $1,\dots,7$. Since $S$ contains the full unipotent [radical]{.other-sense} of $F$ and its Levi @{term:def:codomain-of-a-map/image} is $S_3\times S_7$ (@thm:coble-plane-stabilizer-image(3), (4)), it equals the full @{term:def:group-orbit/stabilizer} of $s_8$ in $F$.
 So each @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} plane $P$ determines one star $s(P)$ of $J(P)$, the star fixed by $\rho(\Stab_{\Orth(B)}(P))$, and $s(gP) = \rho(g)\,s(P)$.
 Over each $J$, the map $P\mapsto s(P)$ is a bijection from the eight $\ker\rho$-orbits of planes (@thm:coble-plane-stabilizer-image(5)) onto the eight stars: if $s(gP) = s(P)$ with $\rho(g)\in F$, then $\rho(g) = \rho(h)$ for some $h\in\Stab_{\Orth(B)}(P)$, and $gP = (gh^{-1})P$ with $gh^{-1}\in\ker\rho$.
 
@@ -230,7 +230,7 @@ For $\rho_{T_\Co}^{-1}(G_\Co)$ they are $4$, $7$ and $13$.
 :::
 
 ::: {.proof}
-The $\widetilde\Orth^+(T_\Co)$-orbits on vectors, planes and flags coincide with the $\ker\rho$-orbits by the spinor-negative @{term:def:group-orbit/stabilizer} witnesses below. Since $\widetilde\Orth^+(T_\Co)\subseteq\Gamma$, each part therefore reduces to the $\ker\rho$-orbits over a fixed finite datum, even when $\Gamma$ does not contain $\ker\rho$.
+The $\widetilde\Orth^+(T_\Co)$-orbits on vectors, planes and flags coincide with the $\ker\rho$-orbits by the spinor-negative @{term:def:group-orbit/stabilizer} witnesses below. Since $\widetilde\Orth^+(T_\Co)\subseteq\Gamma$, each part therefore reduces to the $\ker\rho$-orbits over a fixed finite datum, [even]{.other-sense} when $\Gamma$ does not contain $\ker\rho$.
 Part 1: every nonzero @{term:def:descent-class/isotropic-class} is $[v/2]$ for a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} $v$, the zero class is not, and $\rho(\Stab_{\Orth(B)}(v)) = \Stab_{\Orth(q)}([v/2])$ (@lem:isotropic-classes-lift, @lem:cusp-vector-stabilizer-image(1)), so each @{term:def:injective-map/fibre} is one $\ker\rho$-orbit. Since $-\id\in\ker\rho$ and its normalized real spinor @{term:def:spinor-norm/norm} on $B$ of @{term:def:signature} $(2,9)$ is $(-1)^2=1$ (write $-\id$ as the product of @{term:def:reflection-in-a-vector/reflections} in an @{term:def:orthogonal-complement/orthogonal} @{term:def:based-module}, with two positive and nine negative vectors), vector @{term:def:group-orbit/orbits} are line @{term:def:group-orbit/orbits} also for $\widetilde\Orth^+(T_\Co)$.
 Part 2 is @lem:plane-stars(3).
 Part 3: two flags with the same triple lie on planes in one $\widetilde\Orth^+(T_\Co)$-orbit by part 2 and the spinor @{term:def:group-orbit/stabilizer} witness below, and with the plane fixed, the line action of $\Stab_{\widetilde\Orth^+(T_\Co)}(P)$ in the proof of @prop:coble-arithmetic-flag-incidence carries one line of class $c$ to the other.

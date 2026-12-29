@@ -58,13 +58,13 @@ The forgetful functor $U$ sends an @{term:def:algebra-bilinear-form} $\phi$ to a
 Let $A$ be an associative (@def:operation-axioms) unital $R$-algebra.
 The @{term:def:free-module/free} unital associative $R$-algebra $R\langle S\rangle$ on a set $S$ represents $A\mapsto\mathbf{Set}(S,A)$: a function $S\to A$ of @{term:def:concrete-category/underlying-sets} extends uniquely to a homomorphism $R\langle S\rangle\to A$ in $R\text{-}\mathbf{Alg}$.
 
-- $A$ is free as an $R$-module on a set $E=\{e_i\}_{i\in I}$ when $U(A)\cong R^{(I)}$ on that @{term:def:based-module}.
+- $A$ is @{term:def:free-module/free} as an $R$-module on a set $E=\{e_i\}_{i\in I}$ when $U(A)\cong R^{(I)}$ on that @{term:def:based-module}.
   Every $v\in A$ is then uniquely $v=\Sum_{i\in I} v^i e_i$ with finite support in $I$.
 
 - A subset $S\subset A$ @{term:def:algebra-generating-set/generates-a-as-a-unital-r-algebra} when the unique homomorphism $R\langle S\rangle\to A$ sending each generator to the corresponding element of $S$ is surjective.
 
 Finite algebra generation does not imply that $U(A)$ is @{term:def:module-subcategories}.
-The polynomial ring $R[x]$ is generated as a unital $R$-algebra by $\{x\}$, and is free as an $R$-module on $\{x^n:n\ge 0\}$.
+The polynomial ring $R[x]$ is generated as a unital $R$-algebra by $\{x\}$, and is @{term:def:free-module/free} as an $R$-module on $\{x^n:n\ge 0\}$.
 :::
 
 ## Associative bilinear forms {#sec-associative-forms}
@@ -104,7 +104,7 @@ From (2) to (1): if $B(x,y)=\eps(xy)$ then $B(xy,z)=\eps((xy)z)=\eps(x(yz))=B(x,
 :::
 
 ::: {.definition #def:frobenius-form title="Frobenius forms" defines="Frobenius form"}
-A linear form $\eps\colon A\to R$ is a @{term:def:frobenius-form} when $(x,y)\mapsto\eps(xy)$ is perfect in the sense of @def:polarization: both adjoint (@def:pairing-adjoints) maps $A\to\Hom_R(A,R)$ are @{term:def:isomorphism-of-objects/isomorphisms} (see [@nlab:frobenius_algebra]).
+A linear form $\eps\colon A\to R$ is a @{term:def:frobenius-form} when $(x,y)\mapsto\eps(xy)$ is @{term:def:polarization/perfect} in the sense of @def:polarization: both adjoint (@def:pairing-adjoints) maps $A\to\Hom_R(A,R)$ are @{term:def:isomorphism-of-objects/isomorphisms} (see [@nlab:frobenius_algebra]).
 :::
 
 ::: {.proposition #prop:structure-constants title="Structure constants"}
@@ -141,12 +141,12 @@ and $B(xy,z)=B(x,yz)$ for all $x,y,z$ is equivalent to its holding on the @{term
 
 ::: {.example #ex:polynomial-forms title="Forms on $R[x]$"}
 
-Let $R\ne0$ and $A=R[x]$, generated as a unital $R$-algebra by $\{x\}$ and free as an $R$-module on $\{x^n:n\ge 0\}$.
+Let $R\ne0$ and $A=R[x]$, generated as a unital $R$-algebra by $\{x\}$ and @{term:def:free-module/free} as an $R$-module on $\{x^n:n\ge 0\}$.
 Let $B_1$ be the zero @{term:def:module-bilinear-form}, and let $B_2$ be the @{term:def:module-bilinear-form} with $B_2(x^i,x^j)=1$ if $(i,j)=(2,2)$ and $B_2(x^i,x^j)=0$ otherwise.
 Then $B_1$ and $B_2$ agree on $\operatorname{Span}_R\{1,x\}$, while $B_2(x^2,x^2)=1\neq 0$.
 
 If $B$ is associative, @thm:associative-is-trace gives $B(x,y)=\eps(xy)$.
-The values of $B$ on $\operatorname{Span}_R\{1,x\}$ determine $\eps$ on $\{1,x,x^2\}$, and leave $\eps(x^n)$ for $n\ge 3$ free, so $B(x^2,x^2)=\eps(x^4)$ is not determined by those values.
+The values of $B$ on $\operatorname{Span}_R\{1,x\}$ determine $\eps$ on $\{1,x,x^2\}$, and leave $\eps(x^n)$ for $n\ge 3$ @{term:def:free-module/free}, so $B(x^2,x^2)=\eps(x^4)$ is not determined by those values.
 :::
 
 ::: {.proposition #prop:generators-insufficient title="Algebra generators do not determine module bilinear forms"}

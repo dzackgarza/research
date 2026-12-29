@@ -4,7 +4,7 @@
 
 ::: {.theorem #thm:real-hyperbolic-index title="Real hyperbolic index"}
 
-A real symmetric bilinear space of @{term:def:signature} $(p,q)$ has hyperbolic @{term:def:index} (@def:witt-index) $\min(p,q)$. Its remaining @{term:def:polarization/nondegenerate} summand is @{term:def:definiteness/definite}.
+A real @{term:def:form-axioms/symmetric} bilinear space of @{term:def:signature} $(p,q)$ has hyperbolic @{term:def:index} (@def:witt-index) $\min(p,q)$. Its remaining @{term:def:polarization/nondegenerate} summand is @{term:def:definiteness/definite}.
 :::
 
 ::: {.proof}
@@ -26,12 +26,12 @@ Completeness gives a limit $x$ satisfying $|x-a(n)|\le2^{-n}$. Conversely an app
 
 ::: {.proposition #prop:certified-real-signature title="Signature from enclosures"}
 
-Let $G$ be a symmetric real matrix with effective convergent rational enclosures for its entries, and suppose $\det G\ne0$. Then its @{term:def:signature} is computable without deciding equality of arbitrary real scalars.
+Let $G$ be a @{term:def:form-axioms/symmetric} real matrix with effective convergent rational enclosures for its entries, and suppose $\det G\ne0$. Then its @{term:def:signature} is computable without deciding equality of arbitrary real scalars.
 :::
 
 ::: {.proof}
 
-Choose symmetric rational midpoint matrices $A_n$ with entrywise error at most $2^{-n}$, and let $r$ be the size. Then $\|G-A_n\|_\infty\le e_n=r2^{-n}$. At a stage where $A_n$ is invertible, compute $K_n=\|A_n^{-1}\|_\infty$ exactly and stop when $K_ne_n<1$. For $0\le t\le1$,
+Choose @{term:def:form-axioms/symmetric} rational midpoint matrices $A_n$ with entrywise error at most $2^{-n}$, and let $r$ be the size. Then $\|G-A_n\|_\infty\le e_n=r2^{-n}$. At a stage where $A_n$ is invertible, compute $K_n=\|A_n^{-1}\|_\infty$ exactly and stop when $K_ne_n<1$. For $0\le t\le1$,
 $$A_n+t(G-A_n)=A_n\qty{I+tA_n^{-1}(G-A_n)}$$
 is invertible by the geometric series. Its inertia is constant along the @{term:def:path-connectedness}, so the rational inertia of $A_n$ is that of $G$. Since $G^{-1}$ exists, for large $n$ one has $\|A_n^{-1}\|_\infty\le2\|G^{-1}\|_\infty$, and $K_ne_n\to0$. Every stage uses rational decisions. @{term:def:rank-of-free-module/initial-rank} zero gives $(0,0)$.
 :::
@@ -40,7 +40,7 @@ The same argument works with measured row-sum errors from outward-rounded ball e
 
 For $x=\lim_n(1+2^{-n})=1$, the form $\operatorname{diag}(x,-1)$ has @{term:def:signature} $(1,1)$. The positive matrix
 $$\begin{pmatrix}1&\pi\\\pi&\pi^2+2^{-512}\end{pmatrix}$$
-has determinant $2^{-512}$; its small positive eigenvalue calls for refinement, not a fixed precision rule. The off-diagonal plane $\qty{\begin{smallmatrix}0&\pi\\\pi&0\end{smallmatrix}}$ has @{term:def:signature} $(1,1)$ although both displayed diagonal entries vanish. Adding a zero radical line gives the singular form $\qty{\begin{smallmatrix}0&\pi&0\\\pi&0&0\\0&0&0\end{smallmatrix}}$; the congruence construction still identifies its two nonzero signs when the scalar decisions are available.
+has determinant $2^{-512}$; its small positive eigenvalue calls for refinement, not a fixed precision rule. The off-diagonal plane $\qty{\begin{smallmatrix}0&\pi\\\pi&0\end{smallmatrix}}$ has @{term:def:signature} $(1,1)$ although both displayed diagonal entries vanish. Adding a zero @{term:def:two-witnesses} line gives the singular form $\qty{\begin{smallmatrix}0&\pi&0\\\pi&0&0\\0&0&0\end{smallmatrix}}$; the congruence construction still identifies its two nonzero signs when the scalar decisions are available.
 
 ::: {.proposition #prop:certified-real-diagonalization title="A diagonalizing isometry from a nonsingularity promise"}
 
@@ -76,7 +76,7 @@ where $A$ is anisotropic and $w=h_{\bQ}(L)$.
 
 ::: {.proof}
 
-Work on the @{term:def:polarization/nondegenerate} quotient if necessary. Decide whether the current complement has a nonzero @{term:def:orthogonal-complement/isotropic} vector $e$. If so, solve $b(e,v)=1$ and put $f=v-q(v)e/2$. Then $q(f)=0$ and $b(e,f)=1$. Split the pair by @prop:hyperbolic-summand-splits and repeat on its nondegenerate complement. Each step removes two dimensions. The final complement is anisotropic by the exact stopping decision, and Witt decomposition makes the number of @{term:def:hyperbolic-plane/hyperbolic-planes} maximal [Knebusch, *Specialization of Quadratic and Symmetric Bilinear Forms*, §2, Theorem 1](https://homepages.uni-regensburg.de/~knm22087/book.pdf). Compose the retained @{term:def:based-module} maps to express the isometry in the original space.
+Work on the @{term:def:polarization/nondegenerate} quotient if necessary. Decide whether the current complement has a nonzero @{term:def:orthogonal-complement/isotropic} vector $e$. If so, solve $b(e,v)=1$ and put $f=v-q(v)e/2$. Then $q(f)=0$ and $b(e,f)=1$. Split the pair by @prop:hyperbolic-summand-splits and repeat on its @{term:def:polarization/nondegenerate} complement. Each step removes two dimensions. The final complement is anisotropic by the exact stopping decision, and Witt decomposition makes the number of @{term:def:hyperbolic-plane/hyperbolic-planes} [maximal]{.other-sense} [Knebusch, *Specialization of Quadratic and Symmetric Bilinear Forms*, §2, Theorem 1](https://homepages.uni-regensburg.de/~knm22087/book.pdf). Compose the retained @{term:def:based-module} maps to express the isometry in the original space.
 :::
 
 Hasse–Minkowski supplies a finite isotropy decision over $\bQ$ [Conrad, *The Local–Global Principle*, Theorem 3.3](https://kconrad.math.uconn.edu/blurbs/gradnumthy/localglobal.pdf). In dimension two, diagonalize and test whether $-b/a$ is a rational square. In dimension at least three, clear denominators to a nonsingular integral matrix $A$. The real test is indefiniteness. At primes not dividing $2\det A$, a nonzero zero modulo the prime exists in at least three variables and lifts. The remaining primes have the following finite test.
@@ -95,6 +95,6 @@ Each residue search is finite. After a positive decision, enumerate nonzero inte
 
 ## Determinants of presented real matrices {#sec-cauchy-real-determinants}
 
-The determinant polynomial can be evaluated on convergent enclosures even when zero status is undecided. At precision $p$, enclose each Gram entry by an outward-rounded ball. A division-free determinant calculation uses finitely many additions and multiplications, so induction on the expression shows that its output ball contains $\det G$. For fixed @{term:def:rank-of-free-module/rank} these polynomial operations are continuous; convergent input enclosures and vanishing rounding error give determinant enclosures of vanishing diameter. Taking rational midpoints at width at most $2^{-(n+1)}$ produces a regular Cauchy presentation of $\det G$, by the triangle-inequality argument after (1). This construction works for singular matrices. An enclosure containing zero does not imply that the enclosed number is zero.
+The determinant polynomial can be evaluated on convergent enclosures [even]{.other-sense} when zero status is undecided. At precision $p$, enclose each Gram entry by an outward-rounded ball. A division-free determinant calculation uses finitely many additions and multiplications, so induction on the expression shows that its output ball contains $\det G$. For fixed @{term:def:rank-of-free-module/rank} these polynomial operations are continuous; convergent input enclosures and vanishing rounding error give determinant enclosures of vanishing diameter. Taking rational midpoints at width at most $2^{-(n+1)}$ produces a regular Cauchy presentation of $\det G$, by the triangle-inequality argument after (1). This construction works for singular matrices. An enclosure containing zero does not imply that the enclosed number is zero.
 
 For example, $z=\lim_n2^{-n}=0$ gives $\det\operatorname{diag}(z,1,1,1)=0$. If $x=\lim_n(1+2^{-n})=1$, the form $\operatorname{diag}(x,-x,1,-1)$ has trace zero, determinant $x^2=1$ and @{term:def:signature} $(2,2)$. These equalities follow from the specified limits; finite enclosures alone need not decide equality to zero.

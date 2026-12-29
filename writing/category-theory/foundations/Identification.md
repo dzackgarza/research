@@ -11,7 +11,7 @@ Its nonemptiness asserts $X\cong Y$; a chosen element $f\in\operatorname{Isom}_C
 
 ## Isomorphisms as data {#sec-witnesses}
 
-If $\operatorname{Isom}_C(X,Y)$ is nonempty, postcomposition gives a free and transitive left action of $\Aut_C(Y)$ and precomposition gives a free and transitive right action of $\Aut_C(X)$.
+If $\operatorname{Isom}_C(X,Y)$ is nonempty, postcomposition gives a @{term:def:free-group-action/free} and transitive left action of $\Aut_C(Y)$ and precomposition gives a @{term:def:free-group-action/free} and transitive right action of $\Aut_C(X)$.
 These actions commute, so $\operatorname{Isom}_C(X,Y)$ is an $(\Aut_C(Y),\Aut_C(X))$-bitorsor [@nlab:torsor].
 
 ## Inverse data and coherence {#sec-inverse-data}

@@ -2,7 +2,7 @@
 
 ::: {.definition #def:spinor-norm title="Determinant and spinor-norm exact sequences" defines="$s_w$; normalized spinor norm; spinornorm-f|$\spinornorm_F$; so-v|$\SO(V)$; theta-f-v|$\Theta_F(V)$; normalized-spinor-norms|normalized spinor norms; norm; norms; reflection; reflections; initial-reflection|Reflection; initial-reflections|Reflections"}
 
-Let $F$ be a field of characteristic different from $2$, and let $(V,\beta)$ be a finite-dimensional @{term:def:polarization/nondegenerate} symmetric $F$-bilinear space.
+Let $F$ be a field of @{term:def:characteristic-of-field/characteristic} different from $2$, and let $(V,\beta)$ be a finite-dimensional @{term:def:polarization/nondegenerate} @{term:def:form-axioms/symmetric} $F$-bilinear space.
 For anisotropic $w\in V$, define the @{term:def:spinor-norm/reflection}
 $$
 s_w(x)
@@ -52,21 +52,21 @@ $$
 
 ::: {.definition #def:lattice-spinor-kernels title="Spinor kernels of an integral symmetric lattice" defines="spinor kernel of an integral lattice; theta-f-l|$\Theta_F(L)$; orth-plus-l|$\Orth^+(L)$; so-f-l|$\SO_F(L)$"}
 
-Let $L$ be a finite-rank free integral module with a symmetric pairing nonsingular over $\QQ$. For a field $F$ with a ring map $\ZZ\to F$, scalar extension gives $\Orth(L)\to\operatorname{GL}(L_F)$. Its determinant character defines @{term:def:lattice-spinor-kernels/so-f-l} without a nondegeneracy assumption on the reduced form.
+Let $L$ be a finite-rank @{term:def:free-module/free} integral module with a @{term:def:form-axioms/symmetric} pairing nonsingular over $\QQ$. For a field $F$ with a ring map $\ZZ\to F$, scalar extension gives $\Orth(L)\to\operatorname{GL}(L_F)$. Its determinant character defines @{term:def:lattice-spinor-kernels/so-f-l} without a nondegeneracy assumption on the reduced form.
 
-The spinor character is defined here only if $\operatorname{char}F\ne2$ and the scalar-extended symmetric form on $L_F$ is nondegenerate, as required by @def:spinor-norm. Under these hypotheses, put
+The spinor character is defined here only if $\operatorname{char}F\ne2$ and the scalar-extended symmetric form on $L_F$ is @{term:def:polarization/nondegenerate}, as required by @def:spinor-norm. Under these hypotheses, put
 $$
 \Theta_F(L)=\ker\qty{\Orth(L)\longrightarrow
 \Orth(L_F)\xrightarrow{\spinornorm_F}F^\times/(F^\times)^2}.
 $$
-Each character gives the short exact sequence from its @{term:def:kernel-cokernel} to $\Orth(L)$ to its @{term:def:codomain-of-a-map/image}. For an integral Gram matrix $B$, the spinor hypotheses hold in characteristic zero and at an odd prime $p$ exactly when $p\nmid\det B$.
+Each character gives the short exact sequence from its @{term:def:kernel-cokernel} to $\Orth(L)$ to its @{term:def:codomain-of-a-map/image}. For an integral Gram matrix $B$, the spinor hypotheses hold in @{term:def:characteristic-of-field/characteristic} zero and at an [odd]{.other-sense} prime $p$ exactly when $p\nmid\det B$.
 
-Define $\Orth^+(L)=\Theta_{\RR}(L)$. At a bad odd prime the local character on $\Orth(L\otimes\ZZ_p)$ is evaluated after extension to $\QQ_p$, as below; it is not the ordinary field spinor @{term:def:spinor-norm/norm} of the degenerate reduction. Characteristic two requires a separate construction.
+Define $\Orth^+(L)=\Theta_{\RR}(L)$. At a bad [odd]{.other-sense} prime the local character on $\Orth(L\otimes\ZZ_p)$ is evaluated after extension to $\QQ_p$, as below; it is not the [ordinary]{.other-sense} field spinor @{term:def:spinor-norm/norm} of the degenerate reduction. @{term:def:characteristic-of-field/initial-characteristic} two requires a separate construction.
 :::
 
 ::: {.proposition #prop:odd-prime-graded-spinor-character title="Intrinsic odd-prime determinant and spinor characters"}
 
-Let $p$ be odd, $R=\ZZ_p$, $k=\mathbf F_p$, and let $(L,b)$ be finite free over $R$ with an integral symmetric pairing nonsingular over $\QQ_p$. Set
+Let $p$ be [odd]{.other-sense}, $R=\ZZ_p$, $k=\mathbf F_p$, and let $(L,b)$ be finite @{term:def:free-module/free} over $R$ with an integral @{term:def:form-axioms/symmetric} pairing nonsingular over $\QQ_p$. Set
 $$
 L(i)=\{x\in L:b(x,L)\subset p^iR\},\qquad
 F_i=(L(i)+pL)/pL,\qquad
@@ -74,7 +74,7 @@ V_i=F_i/F_{i+1}.
 $$
 These are the intrinsic Jordan graded spaces of Simon Brandhorst and Davide Cesare Veniani, [*Hensel lifting algorithms for quadratic forms*, arXiv:2303.11981v2, Definition 5.2 and Remark 5.3, p. 20](https://arxiv.org/pdf/2303.11981#page=20): their $H_i=L(i)+pL$ gives $\rho_i(L)=V_i$. They prove surjectivity of the graded action in Proposition 5.4. The character identities below are obtained from this structure and @{term:def:spinor-norm/reflection} parity in the normalization of @def:spinor-norm.
 
-For representatives in $L(i)$ the formula $b_i=p^{-i}b\bmod p$ induces a nondegenerate symmetric form on $V_i$. Every $g\in\Orth(L)$ induces $g_i\in\Orth(V_i,b_i)$. Write $\epsilon_i=0$ or $1$ according as $\det g_i=1$ or $-1$, and let $\iota:k^\times/k^{\times2}\to R^\times/R^{\times2}$ be the map given by any unit lift. With the normalized spinor norms of @def:spinor-norm,
+For representatives in $L(i)$ the formula $b_i=p^{-i}b\bmod p$ induces a @{term:def:polarization/nondegenerate} symmetric form on $V_i$. Every $g\in\Orth(L)$ induces $g_i\in\Orth(V_i,b_i)$. Write $\epsilon_i=0$ or $1$ according as $\det g_i=1$ or $-1$, and let $\iota:k^\times/k^{\times2}\to R^\times/R^{\times2}$ be the map given by any unit lift. With the normalized spinor norms of @def:spinor-norm,
 $$
 \det g=\prod_i\det g_i,\qquad
 \spinornorm_{\QQ_p}(g)
@@ -94,7 +94,7 @@ These formulas also prove that changes of representatives by $L(i+1)$ or $pL\cap
 
 By Cartan--Dieudonne, each $g_i$ is a product of anisotropic @{term:def:spinor-norm/reflections}. Lift the reflecting vectors to $U_i$; they have unit @{term:not:lattice-basic-invariants}. Their @{term:def:spinor-norm/reflections} extend integrally by the identity on the other Jordan constituents. Thus $\Orth(L)\to\prod_i\Orth(V_i)$ is onto. A @{term:def:spinor-norm/reflection} lifted at scale $i$ has local spinor class $[p]^i$ times the lift of its normalized residue spinor class. Unit lifts define the same square class because $1+pR$ consists of squares by Hensel's lemma. @{term:def:spinor-norm/initial-reflection} parity is $\epsilon_i$.
 
-Brandhorst and Veniani describe the graded-action @{term:def:kernel-cokernel} and its congruence filtration in the same paper, pp. 23–24. At odd $p$ this @{term:def:kernel-cokernel} $N$ is pro-$p$. Its reduction modulo $p$ is block-unitriangular for the filtration, and successive congruence @{term:def:kernel-cokernel/kernels} are subgroups of additive matrix @{term:def:group/groups} over $k$. Every element of $N$ has a square root in $N$: in the closure of its cyclic subgroup, the compatible cyclic finite $p$-group quotients have unique square roots. Both the determinant and spinor characters have exponent-two targets, so they vanish on $N$. Comparing $g$ with a product of the lifted @{term:def:spinor-norm/reflections} gives both formulas.
+Brandhorst and Veniani describe the graded-action @{term:def:kernel-cokernel} and its congruence filtration in the same paper, pp. 23–24. At [odd]{.other-sense} $p$ this @{term:def:kernel-cokernel} $N$ is pro-$p$. Its reduction modulo $p$ is block-unitriangular for the filtration, and successive congruence @{term:def:kernel-cokernel/kernels} are subgroups of additive matrix @{term:def:group/groups} over $k$. Every element of $N$ has a square root in $N$: in the closure of its cyclic subgroup, the compatible cyclic finite $p$-group quotients have unique square roots. Both the determinant and spinor characters have exponent-two targets, so they vanish on $N$. Comparing $g$ with a product of the lifted @{term:def:spinor-norm/reflections} gives both formulas.
 :::
 
 ::: {.corollary #cor:odd-prime-discriminant-kernel-character title="Character image of the local discriminant kernel"}
@@ -110,11 +110,11 @@ $\{\pm1\}\times R^\times/R^{\times2}$ when $\dim V_0\ge2$.
 ::: {.proof}
 If $g$ acts trivially on $A$ and $x\in L(i)$, then $p^{-i}x\in L^\#$ and $g(x)-x\in p^iL$. Therefore $g_i=1$ for $i>0$. The graded formula gives the indicated containment. Conversely any $u\in\Orth(V_0)$ lifts to an isometry of $U_0$, extended by identity on all other constituents; the unimodular constituent contributes no discriminant, so the lift is discriminant-trivial. This proves equality.
 
-In dimension at least two a nondegenerate binary diagonal subform $ax^2+by^2$ over $k$ represents every nonzero value $t$: the two sets of values $ax^2$ and $t-by^2$ have size $(p+1)/2$ and intersect. @{term:def:spinor-norm/initial-reflections} therefore realize both unit square classes at determinant $-1$, and products realize the determinant-$1$ classes. Dimensions zero and one follow directly.
+In dimension at least two a @{term:def:polarization/nondegenerate} binary diagonal subform $ax^2+by^2$ over $k$ represents every nonzero value $t$: the two sets of values $ax^2$ and $t-by^2$ have size $(p+1)/2$ and intersect. @{term:def:spinor-norm/initial-reflections} therefore realize both unit square classes at determinant $-1$, and products realize the determinant-$1$ classes. Dimensions zero and one follow directly.
 :::
 
 The bad-reduction distinction is visible in
-$L=\langle2\rangle\perp\langle6\rangle\perp\langle12\rangle$ at $p=3$. The sign changes on the last two coordinate lines both act trivially on the radical quotient and both have determinant $-1$, while their local normalized spinor classes are $[-3]$ and $[-6]$. Their ratio is the nonsquare unit $2$ in $\QQ_3$. The radical quotient and full determinant therefore do not recover the local character. The graded formula supplies the odd-prime data of @def:mm-integral-spinor-data; no dyadic analogue follows from this pro-$p$ argument.
+$L=\langle2\rangle\perp\langle6\rangle\perp\langle12\rangle$ at $p=3$. The sign changes on the last two coordinate lines both act trivially on the @{term:def:two-witnesses} quotient and both have determinant $-1$, while their local normalized spinor classes are $[-3]$ and $[-6]$. Their ratio is the nonsquare unit $2$ in $\QQ_3$. The @{term:def:two-witnesses} quotient and full determinant therefore do not recover the local character. The graded formula supplies the odd-prime data of @def:mm-integral-spinor-data; no dyadic analogue follows from this pro-$p$ argument.
 
 
 ::: {.convention #conv:spinor-positive-subgroup title="Spinor-positive subgroups" defines="spinor-positive subgroup; g-plus|$G^+$; so-plus-l|$\SO^+(L)$; widetilde-orth-plus-l|$\widetilde\Orth^+(L)$; spinor-positive subgroups"}
@@ -142,7 +142,7 @@ Let $L$ be a @{term:def:lattice/lattice} of @{term:def:signature} $(p,q)$. Then
 $$
 \spinornorm_\bR(-\id_L) = [(-1)^p],
 $$
-and consequently $-\id_L\in\Orth^+(L)$ exactly when $p$ is even.
+and consequently $-\id_L\in\Orth^+(L)$ exactly when $p$ is [even]{.other-sense}.
 :::
 
 ::: {.proof}
@@ -180,7 +180,7 @@ By the Cartan--Dieudonné theorem [@Mei13, Theorem 1.1] the @{term:def:spinor-no
 
 ## Orientation classes of a real quadratic space {#sec-orientation-classes}
 
-Throughout this section $(V,\beta)$ is a finite-dimensional nondegenerate symmetric $\bR$-bilinear space of @{term:def:signature} $(p,q)$ in the sense of @def:signature.
+Throughout this section $(V,\beta)$ is a finite-dimensional @{term:def:polarization/nondegenerate} @{term:def:form-axioms/symmetric} $\bR$-bilinear space of @{term:def:signature} $(p,q)$ in the sense of @def:signature.
 Write $\Gr^+(V)$ for the set of $p$-dimensional subspaces of $V$ on which $\beta$ is @{term:def:definiteness/positive-definite}, topologized as a subset of the Grassmannian of $p$-planes in $V$, and write
 $$
 \widetilde\Gr^+(V)\too\Gr^+(V)
@@ -225,7 +225,7 @@ Hence $c=+1$ exactly on the two components of the product that meet the diagonal
 
 The two components of $\widetilde\Gr^+(V)$ are the @{term:def:orientation-classes/positive-orientation-classes} of $V$.
 An isometry $g\in\Orth(V)$ @{term:def:orientation-classes/preserves-the-positive-orientation-classes} when it maps each of them to itself.
-The @{term:def:orientation-classes/negative-orientation-classes} of $V$ are the @{term:def:orientation-classes/positive-orientation-classes} of the twist $V(-1)$ of @def:form-twist, under the equality $\Orth(V)=\Orth(V(-1))$.
+The @{term:def:orientation-classes/negative-orientation-classes} of $V$ are the @{term:def:orientation-classes/positive-orientation-classes} of the @{term:def:form-twist} $V(-1)$ of @def:form-twist, under the equality $\Orth(V)=\Orth(V(-1))$.
 :::
 
 ::: {.lemma #lem:orientation-classes-action title="The action of $\Orth(V)$ on the positive orientation classes"}

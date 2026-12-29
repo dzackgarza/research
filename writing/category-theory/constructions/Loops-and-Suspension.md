@@ -99,11 +99,11 @@ $$
 [[1],C]\too C\times C.
 $$
 
-For ordinary categories the strict endpoint @{term:def:fiber-over-point/fibre} is the discrete Hom-set. In a higher model, identifying an endpoint @{term:def:fiber-over-point/fibre} with the full local hom-category requires the specified arrow object and its transformations; this is @qst:higher-arrow-and-truncation-model. Once the local hom-object is supplied, its core gives $\operatorname{Map}_C(x,y)$; its groupoid completion is a different homotopy type (@prop:completion-is-not-mapping-core). The analogous local object $[x,x]_C$ is the endomorphism category, and its full subcategory on equivalence $1$-cells retains higher transformations; the core of that subcategory is the equivalence space.
+For [ordinary]{.other-sense} categories the strict endpoint @{term:def:fiber-over-point/fibre} is the discrete Hom-set. In a higher model, identifying an endpoint @{term:def:fiber-over-point/fibre} with the full local hom-category requires the specified arrow object and its transformations; this is @qst:higher-arrow-and-truncation-model. Once the local hom-object is supplied, its core gives $\operatorname{Map}_C(x,y)$; its groupoid completion is a different homotopy type (@prop:completion-is-not-mapping-core). The analogous local object $[x,x]_C$ is the endomorphism category, and its full subcategory on equivalence $1$-cells retains higher transformations; the core of that subcategory is the equivalence space.
 
 ::: {.question #qst:arrow-fibre-fullness title="In what sense does the arrow category contain a hom-category?"}
 
-For an ordinary category $C$, the endpoint functor $\operatorname{Fun}([1],C)\to C\times C$ sends a commutative square to its two vertical maps. Its strict @{term:def:fiber-over-point/fibre} over $(x,y)$ contains the arrows $x\to y$. A square in that @{term:def:fiber-over-point/fibre} must have vertical maps $\id_x,\id_y$, so its two horizontal arrows agree. The @{term:def:fiber-over-point/fibre} is the discrete category on $\Hom_C(x,y)$.
+For an [ordinary]{.other-sense} category $C$, the endpoint functor $\operatorname{Fun}([1],C)\to C\times C$ sends a commutative square to its two vertical maps. Its strict @{term:def:fiber-over-point/fibre} over $(x,y)$ contains the arrows $x\to y$. A square in that @{term:def:fiber-over-point/fibre} must have vertical maps $\id_x,\id_y$, so its two horizontal arrows agree. The @{term:def:fiber-over-point/fibre} is the discrete category on $\Hom_C(x,y)$.
 
 Is it full on those objects? In vector spaces the square from $\id_V$ to itself with both vertical maps zero commutes. For $V\ne0$, the square lies outside the endpoint @{term:def:fiber-over-point/fibre}. In a strict $2$-category there is a further choice. Strictly commuting squares with identity endpoints still impose equality of the horizontal arrows. A lax square with the same endpoints can carry a specified $2$-cell between them; reversing the lax convention reverses its direction. Which arrow construction and which cells over the identities recover the intended hom-category? This choice is part of interpreting the endpoint square in @def:mapping-spaces.
 :::
@@ -127,7 +127,7 @@ In a stable $\infty$-category $\mathcal C$, the loop object $\Omega B=0\times_B0
 $$
 \operatorname{map}_{\mathcal C}(A,\Omega B)\simeq\Omega\operatorname{map}_{\mathcal C}(A,B).
 $$
-For the derived $\infty$-category of an ordinary ring $R$, put a module $A$ in degree zero. With cohomological shift $[n]$, its derived endomorphisms give
+For the derived $\infty$-category of an [ordinary]{.other-sense} ring $R$, put a module $A$ in degree zero. With cohomological shift $[n]$, its derived endomorphisms give
 $$
 \pi_{-n}\operatorname{map}(A,A)=\Hom_{D(R)}(A,A[n])=\operatorname{Ext}^n_R(A,A),\qquad n\ge0 .
 $$
@@ -158,7 +158,7 @@ $$
 \pi_{n+k}(QS^n)\cong\operatorname*{colim}_r\pi_{n+k+r}(S^{n+r})
 =\pi_k^{\mathrm s}(S^0).
 $$
-For which $k$ can one compute the left side from a geometric model of $QS^n$ (@def:q-construction)? In a model by configurations of points labelled in $S^n$, which attaching maps or operations determine a homotopy class and its order? For $n=0$, which positive stems can one obtain from the ordinary homotopy of the degree-zero component $Q_0S^0$ after @{term:def:group/group} completion?
+For which $k$ can one compute the left side from a geometric model of $QS^n$ (@def:q-construction)? In a model by configurations of points labelled in $S^n$, which attaching maps or operations determine a homotopy class and its order? For $n=0$, which positive stems can one obtain from the [ordinary]{.other-sense} homotopy of the degree-zero component $Q_0S^0$ after @{term:def:group/group} completion?
 
 Research question: [research#879](https://github.com/dzackgarza/research/issues/879).
 :::

@@ -14,7 +14,7 @@ For $R$ a Dedekind [domain]{.other-sense}, the @{term:def:lattice/lattice} categ
 
 Let $f\colon(M,b_M)\to(N,b_N)$ be a @{term:def:cells/morphism} of $\mathcal B_{R,W}$.
 Then $\ker f\iscontainedin\ker b_M^{\sharp}$, with $b_M^{\sharp}$ the adjoint map of @def:polarization.
-If $b_M$ is nondegenerate then $f$ is @{term:def:injective-map/injective}.
+If $b_M$ is @{term:def:polarization/nondegenerate} then $f$ is @{term:def:injective-map/injective}.
 In particular every @{term:def:cells/morphism} of $\mathbf{Lat}_R^{\mathrm{nd}}$ is injective, hence a monomorphism.
 :::
 
@@ -25,9 +25,9 @@ $$
 b_M(x,y)=b_N\qty{f(x),f(y)}=b_N\qty{0,f(y)}=0,
 $$
 so $b_M^{\sharp}(x)=0$ and $\ker f\iscontainedin\ker b_M^{\sharp}$.
-By @def:polarization, nondegeneracy of $b_M$ is the vanishing of $\ker b_M^{\sharp}$, so a nondegenerate source has $\ker f=0$.
+By @def:polarization, nondegeneracy of $b_M$ is the vanishing of $\ker b_M^{\sharp}$, so a @{term:def:polarization/nondegenerate} source has $\ker f=0$.
 
-The restriction to nondegenerate sources is necessary, and a @{term:def:lattice/lattice} of @def:lattice need not be one: on $(\bZ,0)$, the @{term:def:lattice/lattice} with zero form, the zero map to itself satisfies $0^{*}0=0$ and is a @{term:def:cells/morphism}, and it is not injective.
+The restriction to @{term:def:polarization/nondegenerate} sources is necessary, and a @{term:def:lattice/lattice} of @def:lattice need not be one: on $(\bZ,0)$, the @{term:def:lattice/lattice} with zero form, the zero map to itself satisfies $0^{*}0=0$ and is a @{term:def:cells/morphism}, and it is not injective.
 A @{term:def:cells/morphism} of $\mathbf{Lat}_R^{\mathrm{nd}}$ is monic in it because its underlying map is injective and the forgetful functor to $R\text{-}\mathbf{Mod}$ is faithful.
 :::
 
@@ -101,7 +101,7 @@ For $S=F_{H(R)}$ the hypothesis is $h_R\neq0$, which holds by @ex:hyperbolic-pla
 ::: {.theorem #thm:invertible-summand title="Invertible summands and the Witt class"}
 
 Let $R$ be a Dedekind [domain]{.other-sense}.
-The zero @{term:def:lattice/lattice} lies in $\mathbf{Lat}_R$ and an @{term:def:orthogonal-sum} of $R$-lattices is an $R$-lattice, so the symmetric monoidal structure of @def:orthogonal-sum restricts to $(\mathbf{Lat}_R,\perp,0)$.
+The zero @{term:def:lattice/lattice} lies in $\mathbf{Lat}_R$ and an @{term:def:orthogonal-sum} of $R$-lattices is an $R$-lattice, so the @{term:def:braided-symmetric/symmetric} monoidal structure of @def:orthogonal-sum restricts to $(\mathbf{Lat}_R,\perp,0)$.
 
 1. The only invertible object of $(\mathbf{Lat}_R,\perp,0)$ is the unit, and $[0]=0$ in $W(R)$.
 
@@ -183,7 +183,7 @@ Consequently, for $R$ with $4\cdot1_R\neq0$, no $t$-structure on a stable $\inft
 
 The first two clauses are the cited result [@Lur09, Def. 6.11 and Rmk. 6.12]: the heart of a $t$-structure is equivalent to the nerve of its @{term:def:model-category/homotopy-category}, and that @{term:def:model-category/homotopy-category} is abelian.
 Suppose $\mcc^{\heartsuit}\simeq\mathrm N(\mcb)$ with $\mcb$ one of $\mathcal{B}_{R,R}$ or $\mathbf{Lat}_R$; by the first clause $\mcc^{\heartsuit}\simeq\mathrm N(\operatorname{Ho}\mcc^{\heartsuit})$ as well, so $\mathrm N(\mcb)$ is equivalent to the nerve of an @{term:def:abelian-category}.
-The nerve is fully faithful [@nlab:nerve], so that equivalence (@def:equivalence-of-objects) is induced by one of ordinary categories, giving $\mcb\simeq\operatorname{Ho}\mcc^{\heartsuit}$, and being abelian is invariant under equivalence.
+The nerve is fully faithful [@nlab:nerve], so that equivalence (@def:equivalence-of-objects) is induced by one of [ordinary]{.other-sense} categories, giving $\mcb\simeq\operatorname{Ho}\mcc^{\heartsuit}$, and being abelian is invariant under equivalence.
 Then $\mcb$ would be abelian, which @thm:form-not-additive forbids when $4\cdot1_R\neq0$.
 :::
 

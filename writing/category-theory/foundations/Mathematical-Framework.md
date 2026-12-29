@@ -108,6 +108,6 @@ $$
 so a homomorphism out of $F(X)$ is an assignment of a value in $A$ to each variable.
 :::
 
-Each category of @def:tower is a category of $\Sigma$-algebras satisfying equations, so each of its forgetful functors to $\mathbf{Set}$ has such a left adjoint: the free magma, free semigroup, free monoid, free @{term:def:group/group}, free abelian @{term:def:group/group}, and free ring on a set.
-The free abelian @{term:def:group/group} on $X$ is $\bZ^{(X)}$ and the free commutative ring on $X$ is the polynomial ring $\bZ[X]$.
+Each category of @def:tower is a category of $\Sigma$-algebras satisfying equations, so each of its forgetful functors to $\mathbf{Set}$ has such a left adjoint: the @{term:def:free-module/free} magma, @{term:def:free-module/free} semigroup, [free]{.other-sense} monoid, [free]{.other-sense} @{term:def:group/group}, @{term:def:free-module/free} abelian @{term:def:group/group}, and @{term:def:free-module/free} ring on a set.
+The @{term:def:free-module/free} abelian @{term:def:group/group} on $X$ is $\bZ^{(X)}$ and the @{term:def:free-module/free} commutative ring on $X$ is the polynomial ring $\bZ[X]$.
 Their values on a one-element set, $\bZ$ and $\bZ[x]$, are the @{term:def:element-functor/corepresenting-objects} named in @def:element-functor.

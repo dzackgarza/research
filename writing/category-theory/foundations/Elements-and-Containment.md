@@ -36,7 +36,7 @@ $$
 $$
 Indeed a neighborhood of $x\in X$ in $X$ is the intersection with $X$ of an ambient neighborhood of $x$, and since $A\subseteq X$, either neighborhood meets $A$ exactly when its intersection with $X$ meets $A$. In particular $[0,1]$ is open in itself and has empty boundary there, whereas its boundary in $\mathbb R$ is $\{0,1\}$.
 
-For a subset represented as a finite union of intervals, its maximal connected intervals form a finite set of components; these components are not the points of the subset. The subset $(0,1)\cup(2,3)$ has two interval components, but infinitely many points. In the absolute real-line topology the boundary of the normalized union is the union of the component boundaries: the finite union of their closures is the closure, and a shared finite endpoint at which the union is a neighborhood would join the intervals into a single connected component.
+For a subset represented as a finite union of intervals, its [maximal]{.other-sense} connected intervals form a finite set of components; these components are not the points of the subset. The subset $(0,1)\cup(2,3)$ has two interval components, but infinitely many points. In the absolute real-line topology the boundary of the normalized union is the union of the component boundaries: the finite union of their closures is the closure, and a shared finite endpoint at which the union is a neighborhood would join the intervals into a single connected component.
 
 The measure of a measurable subset is evaluated using a specified measure, here Lebesgue measure on $\mathbb R$; a sigma-algebra alone does not select such a measure.
 :::
@@ -87,7 +87,7 @@ E_y=\{(x,r)\in X\oplus R:f(x)=ry\},
 $$
 A section is determined by its value at $1$, and has the form $s(r)=(rx_0,r)$ for a unique $x_0$ with $f(x_0)=y$. Hence the underlying @{term:def:injective-map/fiber} is nonempty precisely when $y\in\operatorname{im} f$, equivalently when $q$ is surjective: surjectivity gives a preimage $(x_0,1)$, and such a preimage defines a section by the displayed formula.
 
-The inclusion $k\mapsto(k,0)$ identifies $\ker f$ with $\ker q$. When a section exists, the sequence $0\to\ker f\to E_y\xrightarrow{q}R\to0$ is split exact. Its sections form a torsor under $\Hom_R(R,\ker f)\cong\ker f$: the difference of two sections takes values in $\ker q$, and adding any such kernel-valued map to a section gives another section. On the underlying @{term:def:injective-map/fiber} this is the translation action of $\ker f$, which is free by cancellation and transitive since $f(x'-x)=0$ for any two preimages of $y$ [@nlab:torsor]. Choosing a preimage $x_0$ gives the affine bijection
+The inclusion $k\mapsto(k,0)$ identifies $\ker f$ with $\ker q$. When a section exists, the sequence $0\to\ker f\to E_y\xrightarrow{q}R\to0$ is split exact. Its sections form a torsor under $\Hom_R(R,\ker f)\cong\ker f$: the difference of two sections takes values in $\ker q$, and adding any such kernel-valued map to a section gives another section. On the underlying @{term:def:injective-map/fiber} this is the translation action of $\ker f$, which is @{term:def:free-group-action/free} by cancellation and transitive since $f(x'-x)=0$ for any two preimages of $y$ [@nlab:torsor]. Choosing a preimage $x_0$ gives the affine bijection
 $$
 \ker f\;\xrightarrow{\ \sim\ }\;U(f)^{-1}(y),
 \qquad k\longmapsto x_0+k.

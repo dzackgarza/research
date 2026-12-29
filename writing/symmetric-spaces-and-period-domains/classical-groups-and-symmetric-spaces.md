@@ -123,7 +123,7 @@ Adding an orientation (@def:free-module-orientation) gives $\operatorname{Gr}_k^
 &\cong\frac{\operatorname O(p,q)}{\operatorname{SO}(k)\times\operatorname O(p-k,q)}.
 \end{align*}
 
-In particular, the @{term:def:group-orbit/stabilizer} of the standard maximal positive subspace $\mathbb R^p\oplus0$ is $\operatorname O(p)\times\operatorname O(q)$. For $p,q>0$, the oriented maximal positive Grassmannian has two components, each isomorphic to
+In particular, the @{term:def:group-orbit/stabilizer} of the standard [maximal]{.other-sense} positive subspace $\mathbb R^p\oplus0$ is $\operatorname O(p)\times\operatorname O(q)$. For $p,q>0$, the oriented [maximal]{.other-sense} positive Grassmannian has two components, each isomorphic to
 
 \begin{align*}
 \frac{\operatorname{SO}^0(p,q)}{\operatorname{SO}(p)\times\operatorname{SO}(q)}.
@@ -134,7 +134,7 @@ $\operatorname{Gr}_p^+(\mathbb C^{p,q})\cong\operatorname U(p,q)/(\operatorname 
 :::
 
 :::{.remark #rmk:hsd-positive-graphs title="Graph coordinates"}
-Every maximal positive subspace of $\mathbb R^p\oplus\mathbb R^q$ is the graph of a unique map $A:\mathbb R^p\to\mathbb R^q$. Its restricted form is $I_p-A^{\mathsf t}A$, so
+Every [maximal]{.other-sense} positive subspace of $\mathbb R^p\oplus\mathbb R^q$ is the graph of a unique map $A:\mathbb R^p\to\mathbb R^q$. Its restricted form is $I_p-A^{\mathsf t}A$, so
 
 \begin{align*}
 \operatorname{Gr}_p^+(\mathbb R^{p,q})
@@ -147,7 +147,7 @@ An orientation on the graph is specified by an orientation of its projection ont
 ### Isotropic Grassmannians and complex structures
 
 :::{.definition #def:hsd-isotropic-grassmannians title="Isotropic Grassmannians" defines="$\operatorname{OGr}_k(V,b)$; sgr-k-v-omega|$\operatorname{SGr}_k(V,\omega)$; Lagrangian Grassmannian; lgr-v-omega|$\operatorname{LGr}(V,\omega)$"}
-For a nondegenerate (@def:polarization) symmetric form (@def:form-axioms) $b$ on $V$, write $\operatorname{OGr}_k(V,b)=\{W\in\operatorname{Gr}_k(V):b|_{W\times W}=0\}$. For an alternating (@def:alternating-form) form $\omega$, use $\operatorname{SGr}_k(V,\omega)$ for the same condition. In symplectic dimension $2n$, $\operatorname{LGr}(V,\omega)=\operatorname{SGr}_n(V,\omega)$ is the @{term:def:hsd-isotropic-grassmannians/lagrangian-grassmannian}.
+For a @{term:def:polarization/nondegenerate} symmetric form (@def:form-axioms) $b$ on $V$, write $\operatorname{OGr}_k(V,b)=\{W\in\operatorname{Gr}_k(V):b|_{W\times W}=0\}$. For an alternating (@def:alternating-form) form $\omega$, use $\operatorname{SGr}_k(V,\omega)$ for the same condition. In symplectic dimension $2n$, $\operatorname{LGr}(V,\omega)=\operatorname{SGr}_n(V,\omega)$ is the @{term:def:hsd-isotropic-grassmannians/lagrangian-grassmannian}.
 :::
 
 :::{.example #ex:hsd-isotropic-models title="Compact models for isotropic Grassmannians"}
@@ -192,7 +192,7 @@ Each quotient follows by taking an orthonormal basis adapted to the structure an
 :::
 
 :::{.example #ex:hsd-split-isotropics title="Split Hermitian and skew-Hermitian forms"}
-For $k=\mathbb R,\mathbb C,\mathbb H$, put $U_k(n)=\operatorname O(n),\operatorname U(n),\operatorname{Sp}(n)$ respectively. The maximal isotropic subspaces for the split Hermitian form with matrix $D_n$ on $k^{2n}$ form
+For $k=\mathbb R,\mathbb C,\mathbb H$, put $U_k(n)=\operatorname O(n),\operatorname U(n),\operatorname{Sp}(n)$ respectively. The @{term:def:isotropic-subspace/maximal} isotropic subspaces for the split Hermitian form with matrix $D_n$ on $k^{2n}$ form
 
 \begin{align*}
 \frac{U_k(n)\times U_k(n)}{\Delta U_k(n)}\cong U_k(n).
@@ -200,7 +200,7 @@ For $k=\mathbb R,\mathbb C,\mathbb H$, put $U_k(n)=\operatorname O(n),\operatorn
 
 After diagonalizing the form to $I_{n,n}$, every such subspace is the graph of an isometry $k^n\to k^n$.
 
-The maximal quaternionic @{term:def:isotropic-subspace/isotropic} $n$-planes for the skew-Hermitian form $b(x,y)=x^*J_ny$ on $\mathbb H^{2n}$ form $\operatorname U(2n)/\operatorname{Sp}(n)$. To see the @{term:def:group-orbit/stabilizer}, regard $J_n$ as an @{term:def:orthogonal-complement/orthogonal} quaternionic-linear complex structure. An @{term:def:isotropic-subspace/isotropic} plane $W$ has $J_nW=W^\perp$. Orthonormal bases of $W$ and $J_nW$ identify any two such decompositions; transformations commuting with $J_n$ form $\operatorname U(2n)$, and those fixing $W$ form $\operatorname{Sp}(n)$.
+The [maximal]{.other-sense} quaternionic @{term:def:isotropic-subspace/isotropic} $n$-planes for the skew-Hermitian form $b(x,y)=x^*J_ny$ on $\mathbb H^{2n}$ form $\operatorname U(2n)/\operatorname{Sp}(n)$. To see the @{term:def:group-orbit/stabilizer}, regard $J_n$ as an @{term:def:orthogonal-complement/orthogonal} quaternionic-linear complex structure. An @{term:def:isotropic-subspace/isotropic} plane $W$ has $J_nW=W^\perp$. Orthonormal bases of $W$ and $J_nW$ identify any two such decompositions; transformations commuting with $J_n$ form $\operatorname U(2n)$, and those fixing $W$ form $\operatorname{Sp}(n)$.
 :::
 
 ## Matrix spaces and symmetric pairs {#sec-hsd-matrices}
@@ -214,7 +214,7 @@ Let $\operatorname{Sym}_n(\mathbb R)=\{A:A^{\mathsf t}=A\}$ and $\operatorname{H
 \operatorname{Herm}_{n,1}^+(\mathbb C)&\cong\operatorname{SL}(n,\mathbb C)/\operatorname{SU}(n).
 \end{align*}
 
-Surjectivity follows from the positive square root; the displayed compact @{term:def:group/groups} are the @{term:def:group-orbit/stabilizers} of $I_n$. Here positivity includes symmetry or Hermitian symmetry. The real dimension of $\operatorname{Sym}_{n,1}^+(\mathbb R)$ is $n(n+1)/2-1$: symmetric matrices have $n(n+1)/2$ independent entries, and the derivative of determinant at $I_n$ is the nonzero trace functional.
+Surjectivity follows from the positive square root; the displayed compact @{term:def:group/groups} are the @{term:def:group-orbit/stabilizers} of $I_n$. Here positivity includes symmetry or Hermitian symmetry. The real dimension of $\operatorname{Sym}_{n,1}^+(\mathbb R)$ is $n(n+1)/2-1$: @{term:def:form-axioms/symmetric} matrices have $n(n+1)/2$ independent entries, and the derivative of determinant at $I_n$ is the nonzero trace functional.
 
 :::{.example #ex:hsd-classical-pairs title="Classical symmetric pairs"}
 The classical compact/noncompact pairs are [@Hel01, §X.6, Table V]:
@@ -229,7 +229,7 @@ The classical compact/noncompact pairs are [@Hel01, §X.6, Table V]:
 | CI | $\operatorname{Sp}(2n,\mathbb R)/\operatorname U(n)$ | $\operatorname{Sp}(n)/\operatorname U(n)$ |
 | CII | $\operatorname{Sp}(p,q)/(\operatorname{Sp}(p)\times\operatorname{Sp}(q))$ | $\operatorname{Sp}(p+q)/(\operatorname{Sp}(p)\times\operatorname{Sp}(q))$ |
 
-The Hermitian families are AIII, DIII, CI, and BDI when one signature [index]{.other-sense} is two, together with EIII and EVII. The exceptional EIII space has complex dimension $16$ and @{term:def:group/group} locally $E_{6(-14)}$ with maximal compact locally $\operatorname{Spin}(10)\times\operatorname U(1)$; EVII has complex dimension $27$ and @{term:def:group/group} locally $E_{7(-25)}$ with maximal compact locally $E_6\times\operatorname U(1)$. Their compact duals use the compact real forms of $E_6$ and $E_7$ [@Viv14, §§3.5–3.6].
+The Hermitian families are AIII, DIII, CI, and BDI when one signature [index]{.other-sense} is two, together with EIII and EVII. The exceptional EIII space has complex dimension $16$ and @{term:def:group/group} locally $E_{6(-14)}$ with [maximal]{.other-sense} compact locally $\operatorname{Spin}(10)\times\operatorname U(1)$; EVII has complex dimension $27$ and @{term:def:group/group} locally $E_{7(-25)}$ with [maximal]{.other-sense} compact locally $E_6\times\operatorname U(1)$. Their compact duals use the compact real forms of $E_6$ and $E_7$ [@Viv14, §§3.5–3.6].
 :::
 
 ## Hyperbolic models {#sec-hsd-hyperbolic}
@@ -242,7 +242,7 @@ h(x,y)&=\sum_{j=1}^n\overline{x_j}y_j-\overline{x_{n+1}}y_{n+1},&
 \mathbb H_k^n&=\{\ell\in\mathbb P(k^{n+1}):h|_\ell<0\}.
 \end{align*}
 
-The positive orthogonal complement identifies negative lines with maximal positive $n$-planes. Their homogeneous descriptions are
+The positive orthogonal complement identifies negative lines with [maximal]{.other-sense} positive $n$-planes. Their homogeneous descriptions are
 
 \begin{align*}
 \mathbb H_{\mathbb R}^n&\cong\operatorname{SO}^0(n,1)/\operatorname{SO}(n),\\

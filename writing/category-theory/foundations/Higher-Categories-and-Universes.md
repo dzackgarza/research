@@ -596,7 +596,7 @@ $$
 \simeq
 C\times C.
 $$
-For points $x,y\colon*\to C$, the local hom-object is the specified object of @def:internal-hom. Its presentation by an endpoint @{term:def:fiber-over-point/fibre} requires an arrow object with the correct transformations: in an ordinary category the strict @{term:def:fiber-over-point/fibre} of the functor category is its discrete Hom-set; in a higher category an ordinary cartesian internal functor object need not retain the noninvertible higher cells of the local hom. The following square is a required comparison to be constructed in the chosen higher model, not a consequence of cartesian closedness alone:
+For points $x,y\colon*\to C$, the local hom-object is the specified object of @def:internal-hom. Its presentation by an endpoint @{term:def:fiber-over-point/fibre} requires an arrow object with the correct transformations: in an [ordinary]{.other-sense} category the strict @{term:def:fiber-over-point/fibre} of the functor category is its discrete Hom-set; in a higher category an [ordinary]{.other-sense} cartesian internal functor object need not retain the noninvertible higher cells of the local hom. The following square is a required comparison to be constructed in the chosen higher model, not a consequence of cartesian closedness alone:
 
 \begin{tikzcd}
 {[x,y]_C}
@@ -631,7 +631,7 @@ The core and groupoid completion of a functor category can have different compon
 :::
 
 ::: {.proof}
-For $D=[1]$, the natural transformation $\mathrm{id}_D\to c_1$ connects the identity to the terminal constant functor. The latter is not fully faithful, since it sends $\operatorname{Hom}_D(1,0)=\varnothing$ to a singleton. Completion makes this transformation a path, whereas the core does not: the two functors are not naturally isomorphic. Moreover $\operatorname{Fun}(*,D)^\simeq$ has two points, while $\Pi_\infty D$ is contractible. For every ordinary $A$, $c_1$ is terminal in $\operatorname{Fun}(A,D)$, so all its groupoid completions are contractible; those completions would falsely pass the terminal-object test for $D$.
+For $D=[1]$, the natural transformation $\mathrm{id}_D\to c_1$ connects the identity to the terminal constant functor. The latter is not fully faithful, since it sends $\operatorname{Hom}_D(1,0)=\varnothing$ to a singleton. Completion makes this transformation a path, whereas the core does not: the two functors are not naturally isomorphic. Moreover $\operatorname{Fun}(*,D)^\simeq$ has two points, while $\Pi_\infty D$ is contractible. For every [ordinary]{.other-sense} $A$, $c_1$ is terminal in $\operatorname{Fun}(A,D)$, so all its groupoid completions are contractible; those completions would falsely pass the terminal-object test for $D$.
 :::
 
 ::: {.question #qst:higher-arrow-and-truncation-model title="Compare the arrow presentation and truncation tower in the chosen higher model"}
@@ -757,7 +757,7 @@ on the locally $(n-1)$-truncated higher categories [@Lur18c, Tag 05EA].
 Its inclusion supplies $\iota_n$ after an equivalence $\mathbf{Cat}_n^{\mathrm{loc}}\simeq\mathbf{Cat}_n$ has been established.
 Its left and right adjoints, when they exist, supply $\tau_{\leq n}$ and $\tau_{\leq n}^{\mathrm R}$.
 
-This local-dimension construction is not the subcategory of categorically $n$-truncated objects from @def:truncated. Even for $\mathrm{Cat}_\infty$, the exact criterion is local $n$-truncation and an $n$-truncated core [Kerodon, Corollary 5.5.3.19](https://kerodon.net/tag/0208). The relation to the unbounded truncation tower is @qst:higher-arrow-and-truncation-model.
+This local-dimension construction is not the subcategory of categorically $n$-truncated objects from @def:truncated. [Even]{.other-sense} for $\mathrm{Cat}_\infty$, the exact criterion is local $n$-truncation and an $n$-truncated core [Kerodon, Corollary 5.5.3.19](https://kerodon.net/tag/0208). The relation to the unbounded truncation tower is @qst:higher-arrow-and-truncation-model.
 
 For @{term:def:higher-category/higher-categories} $C,D$, define
 $$
@@ -773,7 +773,7 @@ These are the $n$-truncated objects of the functor category. They are not, by th
 
 In the established underlying category $\mathrm{Cat}_\infty$, the $(-2)$-truncated objects are precisely its terminal objects by @def:truncated. Thus their full subcategory is contractible and is spanned by $*$. This identifies the proposed $\mathbf{Cat}_{-2}$ only after the truncation-tower comparison has been proved.
 Both $\varnothing$ and $*$ are $(-1)$-truncated: $\operatorname{Map}(Y,*)$ is contractible for every $Y$, and $\operatorname{Map}(Y,\varnothing)$ is empty unless $Y\simeq\varnothing$, in which case it is contractible.
-Thus the categorically $(-1)$-truncated subcategory contains $\varnothing$ and $*$. Its identification with the proposed level $\mathbf{Cat}_{-1}$ is a separate requirement of the tower. The walking arrow is excluded even from categorical $(-1)$-truncation, because its mapping space from $*$ consists of two points.
+Thus the categorically $(-1)$-truncated subcategory contains $\varnothing$ and $*$. Its identification with the proposed level $\mathbf{Cat}_{-1}$ is a separate requirement of the tower. The walking arrow is excluded [even]{.other-sense} from categorical $(-1)$-truncation, because its mapping space from $*$ consists of two points.
 :::
 
 ::: {.definition #def:equivalence-of-objects title="Equivalence of objects" defines="equivalence; equiv-c-x-y|$\operatorname{Equiv}_C(X,Y)$; x-simeq-y|$X\simeq Y$; equivalences|equivalences"}

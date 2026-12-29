@@ -55,6 +55,6 @@ The pots are the components of the @{term:def:dlt-model/dlt-models} along which 
 In [@AEGS25, Remark 4.12] the semistable resolution contracts the flowers and stalk assemblies to the indicated quotient singularities, leaving the pots as the attaching components.
 For a point as dual complex, the presence of the contracted flower separates the singular case (i b) from (i a).
 For an interval the two alternatives are distinguished by whether the endpoints are exchanged or fixed.
-For the sphere, @prop:enriques-quotient-dual-complex gives the projective plane for the free antipodal action and the disc for the hemispherical action.
+For the sphere, @prop:enriques-quotient-dual-complex gives the projective plane for the @{term:def:free-group-action/free} antipodal action and the disc for the hemispherical action.
 These are respectively the first and the remaining four Type III cusps, giving the listed correspondence with [@Mor81, Corollary 6.2].
 :::

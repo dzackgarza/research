@@ -100,7 +100,7 @@ The node and cusp description with infinitely near centres is that of [@DK25, Ex
 
 ::: {.proposition #prop:coble-enriques-degeneration title="Coble surfaces as degenerations of Enriques quotients"}
 
-Let $S$ be a terminal (@def:terminal-coble-surface) Coble surface of K3 type (@def:terminal-coble-k3-type) over an @{term:def:algebraically-closed-field} of characteristic $p\neq2$, with anti-bicanonical divisor $C$.
+Let $S$ be a terminal (@def:terminal-coble-surface) Coble surface of K3 type (@def:terminal-coble-k3-type) over an @{term:def:algebraically-closed-field} of @{term:def:characteristic-of-field/characteristic} $p\neq2$, with anti-bicanonical divisor $C$.
 The double cover $X_0\to S$ branched along $C$ is separable and $X_0$ is a smooth K3 surface, with covering @{term:def:endomorphism-monoid/involution} $\tau_0$ [@DK25, Proposition 9.1.1 and the $p\neq2$ case of its proof; @KK21, Introduction].
 After contracting the fixed curves, the resulting nodal pair is a degeneration of a pair $(X, \tau)$ of a K3 surface $X$ and a fixed-point-free @{term:def:endomorphism-monoid/involution} $\tau$ [@Dol17, §5.1]. The original pair is the equivariant resolution of the special @{term:def:base-scheme/fibre}.
 :::
@@ -115,9 +115,9 @@ Locally the @{term:def:endomorphism-monoid/involution} on $xy=z^2$ negates all t
 It @{term:def:group-orbit/preserves} the smoothing $xy=z^2+t$ and has no fixed point there for $t\neq0$.
 We explain why the nodes can be smoothed together.
 Write $c:X_0\to Y$ and $R=\sum R_i$.
-Then $c_*\Theta_{X_0}(-\log R)=\Theta_Y$, since derivations at a node preserve its maximal ideal and lift to its blowup.
+Then $c_*\Theta_{X_0}(-\log R)=\Theta_Y$, since derivations at a node preserve its [maximal]{.other-sense} ideal and lift to its blowup.
 The higher direct [images]{.other-sense} vanish by formal functions [@stacks-020C].
-Indeed the restriction to each $R_i$ is an extension of $T_{R_i}$ by $\OO_{R_i}$, and the successive twists on the thickenings are by $\OO_{\PP^1}(2a)$ with $a\geq0$.
+Indeed the restriction to each $R_i$ is an extension of $T_{R_i}$ by $\OO_{R_i}$, and the successive [twists]{.other-sense} on the thickenings are by $\OO_{\PP^1}(2a)$ with $a\geq0$.
 All have vanishing first cohomology.
 Serre duality now identifies $H^2(Y,\Theta_Y)^*$ with $H^0(X_0,\Omega^1_{X_0}(\log R))$.
 There are no regular one-forms on a K3 surface, and the residue connecting map is injective since the classes of $R_i$ restrict with matrix $-2I$ on the curves.
@@ -153,8 +153,8 @@ The deck transformation of $\phi_{ij}$ is a biregular automorphism of $S$ [@Dol1
 :::
 
 ::: {.proof}
-The vector $K_S=-3e_0+\sum e_i$ is characteristic of square $-1$ in the odd unimodular plane blowup @{term:def:lattice/lattice}.
-Its orthogonal complement is therefore even unimodular of @{term:def:signature} $(1,9)$, hence isometric to $E_{10}$.
+The vector $K_S=-3e_0+\sum e_i$ is @{term:def:characteristic-of-field/characteristic} of square $-1$ in the @{term:def:odd-lattice/odd} unimodular plane blowup @{term:def:lattice/lattice}.
+Its orthogonal complement is therefore @{term:def:even-lattice/even} unimodular of @{term:def:signature} $(1,9)$, hence isometric to $E_{10}$.
 The displayed classes are $f_i=-K_S+e_i$.
 They satisfy $f_i^2=f_i\cdot K_S=0$ and $f_i\cdot f_j=1$ for $i\neq j$.
 The nine-point cubic exists by the dimension count and cannot pass through the remaining node since $\abs{-K_S}$ is empty.
@@ -173,7 +173,7 @@ The ramification divisor $R_Z\in\abs{\mathcal{M}}$ of $\rho$ is ample, and the p
 :::
 
 ::: {.proof}
-Replacing $\mcl_Z$ by its canonical twist leaves $\mathcal M$ unchanged, and its square as a numerical class is $4\cdot2=8$.
+Replacing $\mcl_Z$ by its canonical [twist]{.other-sense} leaves $\mathcal M$ unchanged, and its square as a numerical class is $4\cdot2=8$.
 The general and special models of [@AEGS25, §§2.1 and 2.2] realize the complete system as the map to the quartic quotient, with the two singularity configurations indicated.
 Its pullback of a hyperplane is ample, so it contracts no curves and its degree is $8/4=2$.
 The branch construction identifies the ramification with a member of the doubled system, hence with an ample divisor.

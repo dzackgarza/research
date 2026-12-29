@@ -3,7 +3,7 @@
 ## Hodge structures and Tate twists {#sec-hsd-hodge-structures}
 
 A pure integral Hodge structure of weight $n$ consists of a finite-rank
-free abelian @{term:def:group/group} $H$ and a decomposition
+@{term:def:free-module/free} abelian @{term:def:group/group} $H$ and a decomposition
 $$
 H_\CC=\bigoplus_{p+q=n}H^{p,q},
 \qquad
@@ -17,7 +17,7 @@ $H\cap H^{p,p}$; rational Hodge classes lie in
 $H_\QQ\cap H^{p,p}$ [@Del71].
 
 The Tate structure $\ZZ(1)$ has weight $-2$ and type $(-1,-1)$.
-For $k\in\ZZ$, the twist $H(k)=H\tensor\ZZ(k)$ has weight $n-2k$
+For $k\in\ZZ$, the [twist]{.other-sense} $H(k)=H\tensor\ZZ(k)$ has weight $n-2k$
 and $H(k)^{p,q}=H^{p+k,q+k}$. Thus the first Chern class of a line
 bundle on a complex surface is naturally a @{term:def:cells/morphism} into
 $H^2(X,\ZZ(1))$, while its untwisted class has type $(1,1)$
@@ -75,7 +75,7 @@ the Néron–Severi @{term:def:group/group} is the algebraic Hodge [index]{.othe
 ## Orthogonal period domains {#sec-hsd-period-domains}
 
 :::{.definition #def:hsd-period-domain title="The type IV period domain" defines="type IV period domain; omega-l|$\Omega_L$; omega-l-plus|$\Omega_L^+$; omega-l-2|$\Omega_L^-$; period domain; period domains; period; domain; domains"}
-Let $L$ be a nondegenerate (@def:polarization) integral @{term:def:lattice/lattice} of @{term:def:signature} $(2,n)$, with $n\geq1$. Extend its pairing complex-bilinearly. The @{term:def:hsd-period-domain} of $L$ is
+Let $L$ be a @{term:def:polarization/nondegenerate} integral @{term:def:lattice/lattice} of @{term:def:signature} $(2,n)$, with $n\geq1$. Extend its pairing complex-bilinearly. The @{term:def:hsd-period-domain} of $L$ is
 
 \begin{align*}
 \Omega_L&=\{[z]\in\mathbb P(L_{\mathbb C}):(z,z)=0,\ (z,\bar z)>0\}
@@ -105,7 +105,7 @@ Complex conjugation reverses the orientation and exchanges the components. The c
 
 :::{.remark #rmk:hsd-spinor-conventions title="Components and the real spinor norm"}
 Use the real spinor @{term:def:spinor-norm/norm} $\theta(r_v)=\operatorname{sign}(v^2)$ for the @{term:def:reflection-in-a-vector/reflection}
-$r_v(x)=x-2(x,v)v/(v,v)$. For @{term:def:signature} $(p,q)$, let $\varepsilon_+(g)$ be the character describing whether $g$ @{term:def:group-orbit/preserves} the orientation component of maximal positive planes. Then
+$r_v(x)=x-2(x,v)v/(v,v)$. For @{term:def:signature} $(p,q)$, let $\varepsilon_+(g)$ be the character describing whether $g$ @{term:def:group-orbit/preserves} the orientation component of [maximal]{.other-sense} positive planes. Then
 
 \begin{align*}
 \varepsilon_+(g)&=\det(g)\theta(g).
@@ -136,7 +136,7 @@ Then $(w,w)=0$, $(w,e)=1$, and $(w,\bar w)=2(\operatorname{Im}z,\operatorname{Im
 C^+\text{ a component of }\{y\in V:(y,y)>0\}.
 \end{align*}
 
-For $n=1$, this is the ordinary upper half-plane. Rational choices of $e,f$ are available when the rational quadratic space contains a hyperbolic plane (@def:hyperbolic-plane).
+For $n=1$, this is the [ordinary]{.other-sense} upper half-plane. Rational choices of $e,f$ are available when the rational quadratic space contains a hyperbolic plane (@def:hyperbolic-plane).
 :::
 
 :::{.example #ex:hsd-conic-half-plane title="The conic and the upper half-plane"}
@@ -188,7 +188,7 @@ records @{term:def:period-map/periods} with an algebraic class independent of $h
 members have $\rho(X)\geq2$. The condition $\rho(X)\geq1$ is automatic
 for a polarized K3 surface.
 The moduli stack retains automorphisms of each polarized pair;
-its coarse space retains only @{term:def:isomorphism-of-objects/isomorphism} classes. In characteristic
+its coarse space retains only @{term:def:isomorphism-of-objects/isomorphism} classes. In @{term:def:characteristic-of-field/characteristic}
 zero the stack of primitively polarized K3 surfaces of fixed degree is
 Deligne--Mumford and its coarse space is quasiprojective. The @{term:def:hsd-period-domain/period}
 quotient describes the coarse space after the ample root hyperplanes

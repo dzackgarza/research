@@ -24,7 +24,7 @@ This is [@Kac90, Prop. 7.9(b), (e), (f)].
 
 ::: {.definition #def:folded-root title="Orbit sums in the fixed lattice" defines="$[\alpha]$; orbit-sum vector; beta-alpha|$\beta_{[\alpha]}$; phi-sum-g|$\Phi_{\mathrm{sum}}^G$; folded-roots|folded roots; folded root"}
 
-Let $L$ be a nondegenerate integral @{term:def:lattice/lattice}, let $\Phi\subset L$ be a specified $G$-stable set of roots, and let $G\subset\Orth(L)$ be finite. Write @{term:def:folded-root} for the @{term:def:group-orbit/orbit} $O$ of $\alpha$ in $\Phi$. Summing over distinct elements, set
+Let $L$ be a @{term:def:polarization/nondegenerate} integral @{term:def:lattice/lattice}, let $\Phi\subset L$ be a specified $G$-stable set of roots, and let $G\subset\Orth(L)$ be finite. Write @{term:def:folded-root} for the @{term:def:group-orbit/orbit} $O$ of $\alpha$ in $\Phi$. Summing over distinct elements, set
 $$
 \beta_O=\sum_{\alpha'\in O}\alpha'\in L^G,\qquad
 \Phi_{\mathrm{sum}}^G=\{\beta_O:O\in\Phi/G\}.
@@ -42,7 +42,7 @@ $$
 Indeed, primitivity gives $\mathbb Qr_O\cap L^G=\mathbb Zr_O$, so $s_{r_O}(x)\in L^G$ exactly when $2(x,r_O)/(r_O,r_O)\in\mathbb Z$; the inclusion is an equality because $s_{r_O}^2=1$.
 The vectors $\beta_O$, $|O|^{-1}\beta_O$ and $r_O$ define the same @{term:def:reflection-in-a-vector/reflection} and perpendicular hyperplane. Their squares and their membership in $L^G$ can differ.
 
-A diagram folding has, in addition, a simple system $\Pi\subseteq\Phi$ with $G\Pi=\Pi$. Its candidate simple vectors are the @{term:def:group-orbit/orbit} sums for $O\in\Pi/G$. For a specified arithmetic subgroup $G_M\leq\Orth(L^G)$ and a specified set of allowed @{term:not:lattice-basic-invariants} and divisibility pairs, an admissible @{term:def:saturation/primitive} candidate $r_O$ satisfies the displayed integrality condition, $s_{r_O}\in G_M$, and the @{term:not:lattice-basic-invariants} and divisibility restriction. The root-system and chamber comparisons for these candidates are the questions in @qst:fixed-lattice-chamber-comparison.
+A diagram folding has, in addition, a simple system $\Pi\subseteq\Phi$ with $G\Pi=\Pi$. Its candidate simple vectors are the @{term:def:group-orbit/orbit} sums for $O\in\Pi/G$. For a specified arithmetic subgroup $G_M\leq\Orth(L^G)$ and a specified set of allowed @{term:not:lattice-basic-invariants} and @{term:def:lattice-divisibility/divisibility} pairs, an admissible @{term:def:saturation/primitive} candidate $r_O$ satisfies the displayed integrality condition, $s_{r_O}\in G_M$, and the @{term:not:lattice-basic-invariants} and @{term:def:lattice-divisibility/divisibility} restriction. The root-system and chamber comparisons for these candidates are the questions in @qst:fixed-lattice-chamber-comparison.
 :::
 
 For the finite simply-laced examples below, the diagram action @{term:def:group-orbit/preserves} the specified simple system and the simple roots in each @{term:def:group-orbit/orbit} are pairwise @{term:def:orthogonal-complement/orthogonal}. These are the admissible folding hypotheses of Stembridge [@Ste08, condition (1) and Claims 1, 3–4, pp. 1–3]; @prop:classical-foldings gives the associated root/coroot convention. The hyperbolic problem requires its own chamber and arithmetic-group comparison.
@@ -58,7 +58,7 @@ The nonzero @{term:def:group-orbit/orbit} sums therefore do not form an integral
 
 ::: {.definition #def:fixed-lattice-chamber-groups title="The groups in a chamber-folding comparison" defines="restricted wall arrangement; full integral-root reflection group; folded|$W_{\mathrm{fold}}$; centralizer|$C_W(\sigma)$; reflection-subgroup|$W(G_M)$"}
 
-Let $L$ be an even hyperbolic lattice with a chosen positive cone, $W\leq\Orth^+(L)$ a @{term:def:reflection/reflection-group} with chamber $C$ and specified @{term:def:saturation/primitive} inward @{term:not:coxeter-polytope-faces} normals $\Pi$, and $\sigma\in\Orth(L)$ an @{term:def:endomorphism-monoid/involution}. Put $M=L^\sigma$ and assume its real fixed subspace meets the positive cone.
+Let $L$ be an @{term:def:even-lattice/even} hyperbolic lattice with a chosen positive cone, $W\leq\Orth^+(L)$ a @{term:def:reflection/reflection-group} with chamber $C$ and specified @{term:def:saturation/primitive} inward @{term:not:coxeter-polytope-faces} normals $\Pi$, and $\sigma\in\Orth(L)$ an @{term:def:endomorphism-monoid/involution}. Put $M=L^\sigma$ and assume its real fixed subspace meets the positive cone.
 
 1. The @{term:def:fixed-lattice-chamber-groups} consists of the proper hyperplanes $\alpha^\perp\cap M_\mathbb R$ for ambient @{term:not:hyperbolic-polytope-setting/mirrors} under consideration. Its facet normals are projections of ambient roots, with duplicate hyperplanes removed.
 2. If $\sigma C=C$, conjugation @{term:def:group-orbit/preserves} the Coxeter generators of $W$. Its fixed subgroup is $C_W(\sigma)=\{w\in W:w\sigma=\sigma w\}$, with restriction homomorphism $\operatorname{res}\colon C_W(\sigma)\to\Orth(M)$.
@@ -124,7 +124,7 @@ Moreover, if $\beta_{[v]}^2<0$, then $\beta_{[v]}\in\Phi(\ten)$.
 By @def:lattice-involutions-k3 [@AEGS25, Def. 2.3], $\tdp = \lkt^{\Idp = -1}$ consists of the vectors $(u_1, w, -w, \alpha_1, \alpha_2)$ with $u_1, w\in U$ and $\alpha_1,\alpha_2\in E_8$.
 Write such a vector as $(u, \alpha_1, \alpha_2)$ with $u = (u_1, w, -w)$ in the sublattice $N\cong U\oplus U(2)$ formed by the first three coordinates, so that $\tdp = N\perp E_8\perp E_8$.
 Then $I(u, \alpha_1, \alpha_2) = -\Ien(u, \alpha_1, \alpha_2) = (u, -\alpha_2, -\alpha_1)$, whose fixed vectors $(u, \alpha, -\alpha)$ form $\lkt^{\Ien = -1} = \ten$.
-By @prop:k3-cover-eigenlattices both $\tdp$ and $\ten$ are even and $2$-elementary, so their roots are the two types of @def:2elementary-roots.
+By @prop:k3-cover-eigenlattices both $\tdp$ and $\ten$ are @{term:def:even-lattice/even} and $2$-elementary, so their roots are the two types of @def:2elementary-roots.
 
 Suppose $I(v) = v$, so $\beta_{[v]} = v\in\ten$.
 If $v = m y$ with $y\in\ten$ then $y\in\tdp$, so $v$ is @{term:def:primitive-embedding/primitive} in $\ten$ because it is @{term:def:saturation/primitive} in $\tdp$.
@@ -141,7 +141,7 @@ $$
 \quad\text{for } x\in\ten
 .
 $$
-In coordinates $\beta = (2u, \alpha_1 - \alpha_2, \alpha_2 - \alpha_1)$, so $\beta^2 = 4u^2 + 2(\alpha_1-\alpha_2)^2\in 4\ZZ$, since $N$ and $E_8$ are even.
+In coordinates $\beta = (2u, \alpha_1 - \alpha_2, \alpha_2 - \alpha_1)$, so $\beta^2 = 4u^2 + 2(\alpha_1-\alpha_2)^2\in 4\ZZ$, since $N$ and $E_8$ are @{term:def:even-lattice/even}.
 So $\beta^2\neq -2$, and by @def:2elementary-roots $\beta\in\Phi(\ten)$ exactly when $\beta^2 = -4$ and $\divisibility_\ten(\beta) = 2$.
 If $\beta^2 = -4$ and $\beta = m y$ with $y\in\ten$, then $y^2 = -4/m^2$ lies in $2\ZZ$, so $m = \pm1$ and $\beta$ is @{term:def:saturation/primitive}; and $\beta\cdot\ten\iscontainedin 2\ZZ$ by the displayed identity, so $\divisibility_\ten(\beta) = 2$.
 Hence $\beta\in\Phi(\ten)$ if and only if $v^2 + v\cdot I(v) = -2$.
@@ -150,7 +150,7 @@ For $v\in\Phi^2(\tdp)$ this is the condition $v\cdot I(v) = 0$ of (3), and then 
 For $v\in\Phi^4(\tdp)$ it would require $v\cdot I(v) = 2$.
 But $\divisibility_\tdp(v) = 2$ gives $u\cdot N\iscontainedin 2\ZZ$ and $\alpha_j\cdot E_8\iscontainedin 2\ZZ$.
 As $E_8$ is unimodular, $\alpha_j\in 2E_8$, so $\alpha_1\cdot\alpha_2\in 4\ZZ$.
-Writing $u = u' + u''$ with $u'\in U$ and $u''\in U(2)$, unimodularity of $U$ gives $u'\in 2U$, so $u'^2\in 8\ZZ$, while $u''^2\in 4\ZZ$ because the form of $U(2)$ is twice an even form.
+Writing $u = u' + u''$ with $u'\in U$ and $u''\in U(2)$, unimodularity of $U$ gives $u'\in 2U$, so $u'^2\in 8\ZZ$, while $u''^2\in 4\ZZ$ because the form of $U(2)$ is twice an @{term:def:even-bilinear-form/even} form.
 So $v\cdot I(v) = u^2 - 2\,\alpha_1\cdot\alpha_2\in 4\ZZ$, which excludes $v\cdot I(v) = 2$.
 
 The three cases are mutually exclusive: (1) and (2) differ in $v^2$, and in (3) $v\cdot I(v) = 0\neq v^2$, so $I(v)\neq v$.
@@ -165,7 +165,7 @@ v^2-v\cdot I(v)
 =(\alpha_1+\alpha_2)^2
 .
 $$
-The @{term:def:lattice/lattice} $E_8$ is even and @{term:def:definiteness/negative-definite}, so $v\cdot I(v)\geq v^2+2$, and $v\cdot I(v)=u^2-2\,\alpha_1\cdot\alpha_2$ is even.
+The @{term:def:lattice/lattice} $E_8$ is @{term:def:even-lattice/even} and @{term:def:definiteness/negative-definite}, so $v\cdot I(v)\geq v^2+2$, and $v\cdot I(v)=u^2-2\,\alpha_1\cdot\alpha_2$ is [even]{.other-sense}.
 If $v\in\Phi^2(\tdp)$, then $v\cdot I(v)\geq0$, and $\beta_{[v]}^2=-4+2\,v\cdot I(v)<0$ gives $v\cdot I(v)<2$.
 So $v\cdot I(v)=0$, and $\beta_{[v]}\in\Phi(\ten)$ by (3).
 If $v\in\Phi^4(\tdp)$, then $\alpha_1,\alpha_2\in2E_8$ as above, so $(\alpha_1+\alpha_2)^2\leq-8$ and $v\cdot I(v)\geq4$.
@@ -179,13 +179,13 @@ The last statement and the list (1)--(3) together are the forward direction of [
 
 A @{term:def:mirror-move} is a lattice-theoretic operation governed by the existence of a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} vector $\eta \in T$ of a specified type and splitting [@AE22, Def. 5.6, printed p. 23]:
 
-- Odd/simple: $\divisibility_T(\eta) = 1$, splitting as $T \cong U \oplus K$.
-  The new invariants are $(r-2, a, \delta)$: the odd move @{term:def:group-orbit/preserves} the @{term:def:lattice-coparity}.
+- @{term:def:two-elementary-isotropic-types/initial-odd}/simple: $\divisibility_T(\eta) = 1$, splitting as $T \cong U \oplus K$.
+  The new invariants are $(r-2, a, \delta)$: the @{term:def:two-elementary-isotropic-types/odd} move @{term:def:group-orbit/preserves} the @{term:def:lattice-coparity}.
 
-- Even ordinary (@def:two-elementary-isotropic-types): $\divisibility_T(\eta) = 2$ and $\eta^*$ is ordinary, splitting as $T \cong U(2) \oplus K$.
+- Even ordinary (@def:two-elementary-isotropic-types): $\divisibility_T(\eta) = 2$ and $\eta^*$ is [ordinary]{.other-sense}, splitting as $T \cong U(2) \oplus K$.
   The new invariants are $(r-2, a-2, \delta)$: the @{term:def:two-elementary-isotropic-types/even-ordinary} move @{term:def:group-orbit/preserves} the coparity and lowers the discriminant generator length (@def:coble-discriminant-forms) by two.
 
-- Even, characteristic: $\divisibility_T(\eta) = 2$ and $\eta^*$ is characteristic, splitting as $T \cong I_{1,1}(2) \oplus K$.
+- [Even]{.other-sense}, @{term:def:characteristic-of-field/characteristic}: $\divisibility_T(\eta) = 2$ and $\eta^*$ is @{term:def:characteristic-of-field/characteristic}, splitting as $T \cong I_{1,1}(2) \oplus K$.
   The move is possible only from a @{term:def:lattice/lattice} of coparity $\delta = 1$, and the new invariants are $(r-2, a-2, 0)$.
 
 The move replaces $T$ with $\overline{T}_\eta = \eta^{\perp T}/\eta$.

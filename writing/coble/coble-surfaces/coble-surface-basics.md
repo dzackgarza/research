@@ -100,7 +100,7 @@ Conversely, every unnodal Halphen set and every unnodal Coble set is Cremona spe
 :::
 
 ::: {.proof}
-The Main Theorem of [@CD12, §1.4] gives unnodality and the alternatives of a Halphen set, a Coble set, or a Harbourne set in positive characteristic.
+The Main Theorem of [@CD12, §1.4] gives unnodality and the alternatives of a Halphen set, a Coble set, or a Harbourne set in positive @{term:def:characteristic-of-field/characteristic}.
 Over $\CC$ only the first two occur.
 It also proves the converse for each unnodal set.
 In the second case blowing up ten points gives $K_S^2=9-10=-1$, and the anti-bicanonical description is the Coble-set condition of [@CD12, §3.1].

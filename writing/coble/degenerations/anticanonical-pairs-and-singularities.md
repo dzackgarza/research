@@ -105,11 +105,11 @@ $$
 
 ::: {.proof}
 Noether's formula on the rational surface $\tilde V_i$ gives $e(\tilde V_i)=12-\tilde D_i^2$.
-A cycle of $r$ rational curves has Euler characteristic $2r-r=r$, also for an irreducible nodal rational curve.
+A cycle of $r$ rational curves has Euler [characteristic]{.other-sense} $2r-r=r$, also for an irreducible nodal rational curve.
 Thus $Q(\tilde V_i,\tilde D_i)=e(\tilde V_i\setminus\tilde D_i)$.
 In a reduced normal crossing degeneration the nearby @{term:def:base-scheme/fibre} over a stratum where $j$ branches meet has local homotopy @{term:def:fiber-over-point/fibre} $(S^1)^{j-1}$.
 Only the open component strata have nonzero Euler contribution.
-The sum therefore equals the Euler characteristic of the nearby K3 surface, namely $24$ [@FM83, Proposition 3.7].
+The sum therefore equals the Euler [characteristic]{.other-sense} of the nearby K3 surface, namely $24$ [@FM83, Proposition 3.7].
 :::
 
 ## Singularities in the minimal model program

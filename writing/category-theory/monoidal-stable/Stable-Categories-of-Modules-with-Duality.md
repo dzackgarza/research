@@ -43,7 +43,7 @@ In both formulas the dual $\chi^{*}\colon M^{**}\to M^{*}$ of a @{term:def:cells
 :::
 
 Take $A=R$ commutative with the identity @{term:def:ring-with-involution/involution} and $\epsilon=1$.
-Then a $1$-symmetric form on $M$ is the adjoint map $b^{\sharp}$ of a symmetric $R$-bilinear form $b\colon M\times M\to R$ (@def:form-axioms, @def:polarization), and nonsingularity is the perfectness of @def:polarization.
+Then a $1$-symmetric form on $M$ is the adjoint map $b^{\sharp}$ of a @{term:def:form-axioms/symmetric} $R$-bilinear form $b\colon M\times M\to R$ (@def:form-axioms, @def:polarization), and nonsingularity is the perfectness of @def:polarization.
 For $M$ @{term:def:finitely-generated-projective-module}, the hyperbolic form of @def:hyperbolic-form is a nonsingular $1$-symmetric form by @prop:hyperbolic-adjoint, and $0\oplus M^{*}$ is a lagrangian in the sense of @def:lagrangian by @prop:hyperbolic-metabolic.
 
 ## Complexes, duality, and $L$-groups {#sec-poincare-complexes}
@@ -83,7 +83,7 @@ The general result is that the augmented simplicial object becomes left contract
 For a counterexample to unconditional exactness, take $\mcc=\mca=\mathbf{Ab}$, $F(V)=(\bZ/2)\tensor_{\bZ}V$, $U(M)=\Hom_{\bZ}(\bZ/2,M)$, and $X=\bZ$. The tensor–Hom adjunction gives $\bot X=0$, so the augmented complex $0\to X\to0$ is not exact.
 
 For a ring homomorphism $k\to R$, the forgetful functor $U:R\text{-}\mathbf{Mod}\to k\text{-}\mathbf{Mod}$ with left adjoint $F(V)=R\tensor_kV$ yields the @{term:def:comonad-resolution/relative-bar-resolution}: its degree-$n$ term is $R^{\tensor_k(n+1)}\tensor_kM$, and the augmented complex is exact over $R$ and split exact over $k$; its terms need not be projective $R$-modules [@Wei94, 8.6.12].
-In contrast, for $U:R\text{-}\mathbf{Mod}\to\mathbf{Sets}$ and its free-module left adjoint $F(S)=R^{(S)}$, the cotriple yields an ordinary free resolution of every $R$-module, suitable for computing ordinary left-derived functors of additive functors [@Wei94, 8.6.14].
+In contrast, for $U:R\text{-}\mathbf{Mod}\to\mathbf{Sets}$ and its free-module left adjoint $F(S)=R^{(S)}$, the cotriple yields an [ordinary]{.other-sense} free resolution of every $R$-module, suitable for computing [ordinary]{.other-sense} left-derived functors of additive functors [@Wei94, 8.6.14].
 :::
 
 ::: {.definition #def:n-dual-complex title="The $n$-dual of a complex" defines="$C^{r}$; n--dual|$n$-dual"}
@@ -103,20 +103,20 @@ $$
 Let $C$ be a bounded complex of finitely generated projective $A$-modules. The @{term:def:ring-with-involution/involution} on $A$ makes the first factor of $C\tensor_A C$ a right module; its $\epsilon$-transposition is
 $$T_\epsilon(x\tensor y)=(-1)^{pq}\epsilon\,y\tensor x
 \quad(x\in C_p,\ y\in C_q).$$
-For a free resolution $W\to\ZZ$ over $\ZZ[\ZZ/2]$, an $n$-dimensional symmetric structure is a degree-$n$ cycle in $\Hom_{\ZZ[\ZZ/2]}(W,C\tensor_A C)$; a quadratic structure is a degree-$n$ cycle in $W\tensor_{\ZZ[\ZZ/2]}(C\tensor_A C)$, with the total-complex conventions of [@Ran98, Def. 20.2, pp. 209–210]. Thus the structure includes its higher components.
+For a free resolution $W\to\ZZ$ over $\ZZ[\ZZ/2]$, an $n$-dimensional @{term:def:form-axioms/symmetric} structure is a degree-$n$ cycle in $\Hom_{\ZZ[\ZZ/2]}(W,C\tensor_A C)$; a quadratic structure is a degree-$n$ cycle in $W\tensor_{\ZZ[\ZZ/2]}(C\tensor_A C)$, with the total-complex conventions of [@Ran98, Def. 20.2, pp. 209–210]. Thus the structure includes its higher components.
 
-The symmetric complex $(C,\phi)$ is @{term:def:poincare-complex/poincare} when $\phi_0:C^{n-*}\to C$ is a chain homotopy equivalence (@def:chain-homotopy-equivalence); the quadratic condition uses $(1+T_\epsilon)\psi_0$. For a duality-invariant subgroup $U\subseteq\widetilde K_0(A)$, the @{term:def:group/groups} $L^n_U(A,\epsilon)$ and $L^U_n(A,\epsilon)$ use these Poincaré complexes with Euler class $[C]\in U$, and the correspondingly decorated cobordisms [@Ran98, Def. 20.10, pp. 213–214]. The choice $U=\widetilde K_0(A)$ is the unrestricted projective decoration. Decorations imposing freeness or a Whitehead-torsion condition are different data and are not dropped on passing to dimension zero.
+The @{term:def:form-axioms/symmetric} complex $(C,\phi)$ is @{term:def:poincare-complex/poincare} when $\phi_0:C^{n-*}\to C$ is a chain homotopy equivalence (@def:chain-homotopy-equivalence); the quadratic condition uses $(1+T_\epsilon)\psi_0$. For a duality-invariant subgroup $U\subseteq\widetilde K_0(A)$, the @{term:def:group/groups} $L^n_U(A,\epsilon)$ and $L^U_n(A,\epsilon)$ use these Poincaré complexes with Euler class $[C]\in U$, and the correspondingly decorated cobordisms [@Ran98, Def. 20.10, pp. 213–214]. The choice $U=\widetilde K_0(A)$ is the unrestricted projective decoration. Decorations imposing freeness or a Whitehead-torsion condition are different data and are not dropped on passing to dimension zero.
 :::
 
 ::: {.theorem #thm:l-zero-is-witt title="The zero-dimensional projective $L$-group"}
-For $U=\widetilde K_0(A)$, the symmetric @{term:def:group/group} $L^0_U(A,\epsilon)$ is the Witt @{term:def:group/group} of nonsingular $\epsilon$-symmetric forms on finitely generated projective $A$-modules. The quadratic @{term:def:group/group} $L^U_0(A,\epsilon)$ uses nonsingular $\epsilon$-quadratic forms and their quadratic lagrangians. A form with a lagrangian in the corresponding theory is zero. For a proper subgroup $U$, both the allowed Euler classes and the decorated cobordism relation of @def:poincare-complex must be retained.
+For $U=\widetilde K_0(A)$, the [symmetric]{.other-sense} @{term:def:group/group} $L^0_U(A,\epsilon)$ is the Witt @{term:def:group/group} of nonsingular $\epsilon$-symmetric forms on finitely generated projective $A$-modules. The quadratic @{term:def:group/group} $L^U_0(A,\epsilon)$ uses nonsingular $\epsilon$-quadratic forms and their quadratic lagrangians. A form with a lagrangian in the corresponding theory is zero. For a proper subgroup $U$, both the allowed Euler classes and the decorated cobordism relation of @def:poincare-complex must be retained.
 :::
 
 ::: {.proof}
-In degree zero, a chain homotopy equivalence is an @{term:def:isomorphism-of-objects/isomorphism} of the single module. The symmetric and quadratic structures therefore give the respective nonsingular forms. The identification of their projective Poincaré cobordisms with the corresponding Witt relations is [@Ran98, Ex. 20.11, p. 214]. The restriction on $U$ records exactly the data in Definition 20.10.
+In degree zero, a chain homotopy equivalence is an @{term:def:isomorphism-of-objects/isomorphism} of the single module. The @{term:def:form-axioms/symmetric} and quadratic structures therefore give the respective nonsingular forms. The identification of their projective Poincaré cobordisms with the corresponding Witt relations is [@Ran98, Ex. 20.11, p. 214]. The restriction on $U$ records exactly the data in Definition 20.10.
 :::
 
-For a commutative Dedekind [domain]{.other-sense} $R$, identity @{term:def:ring-with-involution/involution} and $\epsilon=1$, this is the classical Witt @{term:def:group/group} of symmetric unimodular forms. Hyperbolic forms are zero by their displayed lagrangians (@prop:hyperbolic-metabolic).
+For a commutative Dedekind [domain]{.other-sense} $R$, identity @{term:def:ring-with-involution/involution} and $\epsilon=1$, this is the classical Witt @{term:def:group/group} of @{term:def:form-axioms/symmetric} unimodular forms. Hyperbolic forms are zero by their displayed lagrangians (@prop:hyperbolic-metabolic).
 
 
 ## Model presentation {#sec-model-presentation}
@@ -193,7 +193,7 @@ $$
 T\longmapsto\operatorname{Map}(T,X)
  \times^h_{\operatorname{Map}(T,Y)}*.
 $$
-These are not ordinary @{term:def:kernel-cokernel/kernels} and @{term:def:kernel-cokernel/cokernels} in the homotopy category.
+These are not [ordinary]{.other-sense} @{term:def:kernel-cokernel/kernels} and @{term:def:kernel-cokernel/cokernels} in the homotopy category.
 
 A triangle is a coherent square with vertices $X,Y,0,Z$ and maps $X\to Y\to Z$, including the nullhomotopy of the composite. It is @{term:def:stable-infinity-category/exact} when that square is a pullback and @{term:def:stable-infinity-category/coexact} when it is a pushout. An $\infty$-category is @{term:def:stable-infinity-category/stable} when it has a zero object, every @{term:def:cells/morphism} has a @{term:def:stable-infinity-category/fiber} and cofiber, and these two classes of triangles coincide [@Lur09, Defs. 2.1, 2.4, 2.6, 2.9 and Rmk. 2.5, pp. 3–5].
 
@@ -312,7 +312,7 @@ where the left side is the $\infty$-category of colimit-preserving functors [@Lu
 ::: {.proof}
 
 $\mathrm{Sp}=\mathrm{Sp}(\mcs_*)=\mathrm{Stab}(\mcs)$ follows directly by applying [@Lur09, Def. 8.4] to $\mcs$ and using [@Lur09, Def. 9.1]. $\mcs_*$ and $\mcs$ are inequivalent: the former has a zero object, while the latter has distinct initial and @{term:def:initial-terminal/terminal-objects} $\varnothing$ and $*$. The trivial-fibration statement of [@Lur09, Rem. 8.5] applies only when its input $\infty$-category is already pointed.
-The first equivalence is [@Lur09, Prop. 10.12] with the convention of Definition 10.1. The category of spaces is presentable, so @prop:stabilization-finite-limits gives stability and presentability of $\mathrm{Sp}$ (see also [@Lur09, Prop. 9.2(1)]). For the second equivalence, composition with $\Sigma^\infty$ gives $\operatorname{Pr}^{\mathrm L}(\mathrm{Sp},\mathcal D)\simeq\operatorname{Pr}^{\mathrm L}(\mcs,\mathcal D)$ by [@Lur09, Cor. 15.5]. Evaluation at the terminal space gives an equivalence of the latter category with $\mathcal D$ by the universal property of spaces as the free presentable $\infty$-category on a point [@Lur09, Cor. 15.6, proof]. The composite evaluates at $\mathbb S$.
+The first equivalence is [@Lur09, Prop. 10.12] with the convention of Definition 10.1. The category of spaces is presentable, so @prop:stabilization-finite-limits gives stability and presentability of $\mathrm{Sp}$ (see also [@Lur09, Prop. 9.2(1)]). For the second equivalence, composition with $\Sigma^\infty$ gives $\operatorname{Pr}^{\mathrm L}(\mathrm{Sp},\mathcal D)\simeq\operatorname{Pr}^{\mathrm L}(\mcs,\mathcal D)$ by [@Lur09, Cor. 15.5]. Evaluation at the terminal space gives an equivalence of the latter category with $\mathcal D$ by the universal property of spaces as the @{term:def:free-module/free} presentable $\infty$-category on a point [@Lur09, Cor. 15.6, proof]. The composite evaluates at $\mathbb S$.
 :::
 
 ::: {.example #ex:reduced-excision-necessary title="The reduction condition is essential"}
@@ -332,13 +332,13 @@ The three clauses are the three numbered parts of [@Lur09, Prop. 13.10]: stabili
 :::
 
 ::: {.proposition #prop:perfect-derived-duality title="The duality lives on perfect complexes"}
-For a ring $A$ with @{term:def:ring-with-involution/involution}, the bounded finite-projective complexes of @def:poincare-complex define the perfect derived category $\operatorname{Perf}(A)$. The signed dual $D(C)=C^{0-*}$ gives an exact contravariant equivalence on this category, with signed bidual evaluation an equivalence. This assertion is about the perfect subcategory, not an involutive endofunctor of all $\mcd^{-}(A\text{-}\mathbf{Mod})$.
+For a ring $A$ with @{term:def:ring-with-involution/involution}, the bounded finite-projective complexes of @def:poincare-complex define the @{term:def:polarization/perfect} derived category $\operatorname{Perf}(A)$. The signed dual $D(C)=C^{0-*}$ gives an exact contravariant equivalence on this category, with signed bidual evaluation an equivalence. This assertion is about the @{term:def:polarization/perfect} subcategory, not an involutive endofunctor of all $\mcd^{-}(A\text{-}\mathbf{Mod})$.
 :::
 
 ::: {.proof}
-The dual of a finite projective module is finite projective: exhibit it as a direct summand of a finite free module and dualize the splitting. A quasi-isomorphism between bounded projective complexes is a chain homotopy equivalence by @prop:projective-quasi-isomorphism-homotopy, and dualizing [preserves]{.other-sense} a chain homotopy inverse. Thus this chain dual descends to the perfect derived category. Its bidual evaluation is an @{term:def:isomorphism-of-objects/isomorphism} degreewise by @def:ring-with-involution; the sign $(-1)^r$ in degree $r$ makes it commute with the double-dual differential. Duality takes @{term:def:mapping-cone/cone} triangles to the reversed @{term:def:mapping-cone/cone} triangles, with the usual shifts, so is exact as a functor to the opposite stable category.
+The dual of a finite projective module is finite projective: exhibit it as a direct summand of a finite free module and dualize the splitting. A quasi-isomorphism between bounded projective complexes is a chain homotopy equivalence by @prop:projective-quasi-isomorphism-homotopy, and dualizing [preserves]{.other-sense} a chain homotopy inverse. Thus this chain dual descends to the @{term:def:polarization/perfect} derived category. Its bidual evaluation is an @{term:def:isomorphism-of-objects/isomorphism} degreewise by @def:ring-with-involution; the sign $(-1)^r$ in degree $r$ makes it commute with the double-dual differential. Duality takes @{term:def:mapping-cone/cone} triangles to the reversed @{term:def:mapping-cone/cone} triangles, with the usual shifts, so is exact as a functor to the opposite stable category.
 
-The unrestricted assertions fail even over $\ZZ$. The ordinary dual of $\ZZ/2$ is zero, whereas dualizing its two-term free resolution gives nonzero $\operatorname{Ext}^1_{\ZZ}(\ZZ/2,\ZZ)=\ZZ/2$. Hence termwise duality does not preserve arbitrary quasi-isomorphisms. Even derived duality changes boundedness: in cohomological grading let $C^i=\ZZ$ for all $i\leq0$, zero for $i>0$, and all differentials zero. It is bounded above and projective, so its derived dual is represented by its ordinary Hom complex, with $\ZZ$ in every degree $i\geq0$. That is not bounded above.
+The unrestricted assertions fail [even]{.other-sense} over $\ZZ$. The [ordinary]{.other-sense} dual of $\ZZ/2$ is zero, whereas dualizing its two-term free resolution gives nonzero $\operatorname{Ext}^1_{\ZZ}(\ZZ/2,\ZZ)=\ZZ/2$. Hence termwise duality does not preserve arbitrary quasi-isomorphisms. [Even]{.other-sense} derived duality changes boundedness: in cohomological grading let $C^i=\ZZ$ for all $i\leq0$, zero for $i>0$, and all differentials zero. It is bounded above and projective, so its derived dual is represented by its [ordinary]{.other-sense} Hom complex, with $\ZZ$ in every degree $i\geq0$. That is not bounded above.
 :::
 
 ## Ring spectra and trace invariants {#sec-ring-spectra-trace}
@@ -383,15 +383,15 @@ The constant functor at a zero object satisfies the equation, since suspension @
 :::
 
 ::: {#prop:invertible-lattice-nonzero-witt-class .proposition title="Tensor-invertible lattices with nonzero Witt class"}
-Tensor product of symmetric forms gives a symmetric monoidal structure on symmetric integral @{term:def:lattice/lattices} over a Dedekind [domain]{.other-sense} $R$, with unit $\langle1\rangle$. Its invertible objects are exactly the rank-one projective modules $P$ with a perfect pairing $P\otimes_RP\xrightarrow{\sim}R$. Every such form has nonzero Witt class and is its own tensor inverse. Over $\ZZ$, $\langle-1\rangle$ is an invertible object not isometric to the unit.
+Tensor product of symmetric forms gives a @{term:def:braided-symmetric/symmetric} monoidal structure on [symmetric]{.other-sense} integral @{term:def:lattice/lattices} over a Dedekind [domain]{.other-sense} $R$, with unit $\langle1\rangle$. Its invertible objects are exactly the rank-one projective modules $P$ with a perfect pairing $P\otimes_RP\xrightarrow{\sim}R$. Every such form has nonzero Witt class and is its own tensor inverse. Over $\ZZ$, $\langle-1\rangle$ is an invertible object not isometric to the unit.
 :::
 
 ::: {.proof}
-Tensor product of forms is @def:form-tensor; the module associator, unitors and symmetry preserve its product pairing. If $(P,b)\otimes(Q,c)\cong\langle1\rangle$, extension to the fraction field forces both @{term:def:rank-of-free-module/ranks} to equal one. At each maximal ideal the two Gram entries multiply to a unit, so each pairing is perfect. Conversely a perfect line pairing $\alpha:P^{\otimes2}\simeq R$ is an isometry from its tensor square to $\langle1\rangle$: in a local generator with Gram entry $a$, the tensor-square Gram entry is $a^2$ and $\alpha(e\otimes e)=a$. This equality is local and hence global.
+Tensor product of forms is @def:form-tensor; the module associator, unitors and symmetry preserve its product pairing. If $(P,b)\otimes(Q,c)\cong\langle1\rangle$, extension to the fraction field forces both @{term:def:rank-of-free-module/ranks} to equal one. At each [maximal]{.other-sense} ideal the two Gram entries multiply to a unit, so each pairing is @{term:def:polarization/perfect}. Conversely a @{term:def:polarization/perfect} line pairing $\alpha:P^{\otimes2}\simeq R$ is an isometry from its tensor square to $\langle1\rangle$: in a local generator with Gram entry $a$, the tensor-square Gram entry is $a^2$ and $\alpha(e\otimes e)=a$. This equality is local and hence global.
 
-@{term:def:rank-of-free-module/initial-rank} modulo two descends to the Witt quotient, since a metabolic perfect form has twice the @{term:def:rank-of-free-module/rank} of its lagrangian after passage to the fraction field. A rank-one form therefore has nonzero Witt class. Over $\ZZ$, the form $\langle-1\rangle$ squares to $\langle1\rangle$ and is not isometric to it because changing an integral generator changes the Gram entry by a unit square.
+@{term:def:rank-of-free-module/initial-rank} modulo two descends to the Witt quotient, since a metabolic @{term:def:polarization/perfect} form has twice the @{term:def:rank-of-free-module/rank} of its lagrangian after passage to the fraction field. A rank-one form therefore has nonzero Witt class. Over $\ZZ$, the form $\langle-1\rangle$ squares to $\langle1\rangle$ and is not isometric to it because changing an integral generator changes the Gram entry by a unit square.
 
-Equivalently, the perfect lines are pairs $(P,\alpha:P^{\otimes2}\simeq R)$, classified by $H^1_{\mathrm{fppf}}(\operatorname{Spec}R,\mu_2)$; the fppf Kummer sequence gives
+Equivalently, the @{term:def:polarization/perfect} lines are pairs $(P,\alpha:P^{\otimes2}\simeq R)$, classified by $H^1_{\mathrm{fppf}}(\operatorname{Spec}R,\mu_2)$; the fppf Kummer sequence gives
 $$
 1\longrightarrow R^\times/(R^\times)^2
 \longrightarrow\operatorname{Pic}_{\otimes}(\mathbf{Lat}_R)
@@ -400,22 +400,22 @@ $$
 Here $\operatorname{Pic}_{\otimes}$ means tensor-invertible isometry classes. This is the classification in the Stacks Project, Lemmas 59.28.3 and 59.28.5 [@stacks-03PK], and does not require $2$ invertible in $R$.
 :::
 
-Tensoring by a perfect line acts multiplicatively on the Witt ring; over $\ZZ$, tensoring by $\langle-1\rangle$ negates the @{term:def:signature}. It sends zero to zero and is not additive translation by a nonzero Witt class.
+Tensoring by a @{term:def:polarization/perfect} line acts multiplicatively on the Witt ring; over $\ZZ$, tensoring by $\langle-1\rangle$ negates the @{term:def:signature}. It sends zero to zero and is not additive translation by a nonzero Witt class.
 
 ::: {#rmk:discriminant-through-poincare-complexes .remark title="The discriminant-boundary factorization"}
-On even symmetric integral @{term:def:lattice/lattices} and their isometries, the full discriminant quadratic-form functor factors through the ordinary quadratic Poincare homotopy groupoid by @prop:even-discriminant-algebraic-boundary, with the coefficients and @{term:def:cells/morphisms} specified there. On odd symmetric @{term:def:lattice/lattices} the canonical invariant is the bilinear linking form; @prop:odd-discriminant-refinement-obstruction disproves an isometry-natural choice of nonsingular quadratic refinement. A @{term:def:lattice/lattice} with a chosen characteristic class includes additional data. The nonsymmetric descent obstruction is separate: a self-pairing on one dual quotient cannot be assumed to exist on arbitrary nonsymmetric forms. A lift retaining higher quadratic @{term:def:cells/morphism} coherences is a further question.
+On @{term:def:even-bilinear-form/even} @{term:def:form-axioms/symmetric} integral @{term:def:lattice/lattices} and their isometries, the full discriminant quadratic-form functor factors through the [ordinary]{.other-sense} quadratic Poincare homotopy groupoid by @prop:even-discriminant-algebraic-boundary, with the coefficients and @{term:def:cells/morphisms} specified there. On @{term:def:odd-lattice/odd} @{term:def:form-axioms/symmetric} @{term:def:lattice/lattices} the canonical invariant is the bilinear linking form; @prop:odd-discriminant-refinement-obstruction disproves an isometry-natural choice of nonsingular quadratic refinement. A @{term:def:lattice/lattice} with a chosen @{term:def:characteristic-vector/characteristic} class includes additional data. The nonsymmetric descent obstruction is separate: a self-pairing on one dual quotient cannot be assumed to exist on arbitrary nonsymmetric forms. A lift retaining higher quadratic @{term:def:cells/morphism} coherences is a further question.
 :::
 
 ::: {.proposition #prop:even-discriminant-algebraic-boundary title="The discriminant of an even lattice is its algebraic boundary"}
-Let $\mathcal E$ be the groupoid of finite-rank free abelian @{term:def:group/groups} $L$ with even symmetric integral Gram form $B$ of nonzero determinant, and integral isometries. Its full discriminant-form functor factors as
+Let $\mathcal E$ be the groupoid of finite-rank @{term:def:free-module/free} abelian @{term:def:group/groups} $L$ with @{term:def:even-bilinear-form/even} @{term:def:form-axioms/symmetric} integral Gram form $B$ of nonzero determinant, and integral isometries. Its full discriminant-form functor factors as
 $$
 \mathcal E\xrightarrow{\partial}
 \mathcal P_{\QQ\text{-acyclic}}^{-1,+}(\ZZ)
 \xrightarrow{\mathrm{link}}\mathcal Q_{\mathrm{fin}}^\simeq.
 $$
-Here $\mathcal P$ is the following ordinary homotopy groupoid. Its objects are rationally acyclic two-term boundary complexes $K$ of finite free abelian @{term:def:group/groups} in degrees $0,-1$, equipped with a Poincare quadratic class $\eta\in Q_{-1}(K,+1)$. A @{term:def:cells/morphism} is a chain-homotopy class $[f]$ of chain equivalences for which $f_\%\eta=\eta'$. The maps on $Q$-groups are invariant under chain homotopy [@Ran98, Definition 20.2 and the following discussion, printed pp. 209--211], so composition is well defined; a chain-homotopy inverse also [preserves]{.other-sense} the class.
+Here $\mathcal P$ is the following [ordinary]{.other-sense} homotopy groupoid. Its objects are rationally acyclic two-term boundary complexes $K$ of finite @{term:def:free-module/free} abelian @{term:def:group/groups} in degrees $0,-1$, equipped with a Poincare quadratic class $\eta\in Q_{-1}(K,+1)$. A @{term:def:cells/morphism} is a chain-homotopy class $[f]$ of chain equivalences for which $f_\%\eta=\eta'$. The maps on $Q$-groups are invariant under chain homotopy [@Ran98, Definition 20.2 and the following discussion, printed pp. 209--211], so composition is well defined; a chain-homotopy inverse also [preserves]{.other-sense} the class.
 
-The full quadratic class, represented by a cycle with all its quadratic components as in @def:poincare-complex, is retained. @{term:def:cells/initial-morphism} cochains witnessing equality of two such classes are not additional @{term:def:cells/morphism} data in this groupoid. In particular this statement does not assert a lift to the full infinity-core retaining those cochains and their higher homotopies, or to the groupoid of homotopy classes of Ranicki's pairs $(f,\chi)$ from Definition 20.4. The specified ordinary factorization retains the full finite quadratic linking form and all its isometries, rather than passing to Witt classes.
+The full quadratic class, represented by a cycle with all its quadratic components as in @def:poincare-complex, is retained. @{term:def:cells/initial-morphism} cochains witnessing equality of two such classes are not additional @{term:def:cells/morphism} data in this groupoid. In particular this statement does not assert a lift to the full infinity-core retaining those cochains and their higher homotopies, or to the groupoid of homotopy classes of Ranicki's pairs $(f,\chi)$ from Definition 20.4. The specified [ordinary]{.other-sense} factorization retains the full finite quadratic linking form and all its isometries, rather than passing to Witt classes.
 :::
 
 ::: {.proof}
@@ -438,13 +438,13 @@ $$
 b([x],[y])=x^{\mathsf T}B^{-1}y\bmod\ZZ,\qquad
 \nu([x])=\tfrac12x^{\mathsf T}B^{-1}x\bmod\ZZ .
 $$
-The quadratic refinement in the @{term:def:lattice/lattice} convention is $q=2\nu\in\QQ/2\ZZ$, where doubling is the @{term:def:isomorphism-of-objects/isomorphism} $\QQ/\ZZ\to\QQ/2\ZZ$. Replacing $x$ by $x+Bz$ changes $q$ by $2z^{\mathsf T}x+z^{\mathsf T}Bz\in2\ZZ$. If $b([x],-)=0$, then $B^{-1}x\in L$, so the finite pairing is perfect. For an isometry $f:L\to L'$, the maps on the two terms are $f$ and $(f^{-1})^*$; the identity $B'f=(f^{-1})^*B$ proves that the induced linking isometry is the usual discriminant action. These maps preserve composition and orthogonal sum.
+The quadratic refinement in the @{term:def:lattice/lattice} convention is $q=2\nu\in\QQ/2\ZZ$, where doubling is the @{term:def:isomorphism-of-objects/isomorphism} $\QQ/\ZZ\to\QQ/2\ZZ$. Replacing $x$ by $x+Bz$ changes $q$ by $2z^{\mathsf T}x+z^{\mathsf T}Bz\in2\ZZ$. If $b([x],-)=0$, then $B^{-1}x\in L$, so the finite pairing is @{term:def:polarization/perfect}. For an isometry $f:L\to L'$, the maps on the two terms are $f$ and $(f^{-1})^*$; the identity $B'f=(f^{-1})^*B$ proves that the induced linking isometry is the usual discriminant action. These maps preserve composition and orthogonal sum.
 
 The boundary object is essential. Rationalization already identifies $\langle2\rangle$ and $\langle8\rangle$, whereas their discriminant groups have orders two and eight. Nor is the functor defined on arbitrary isometric embeddings: the @{term:def:primitive-embedding/primitive} inclusion $\langle2\rangle\to U$, $v\mapsto e+f$, sends $v/2$ outside $U^\#=U$.
 :::
 
 ::: {.proposition #prop:odd-discriminant-refinement-obstruction title="No natural quadratic refinement on the odd domain"}
-There is no assignment to every odd nondegenerate symmetric integral @{term:def:lattice/lattice} $L$ of a function $Q_L:A_L\to\QQ/\ZZ$ with polar form $b_L$ which is preserved by every @{term:def:lattice/lattice} isometry.
+There is no assignment to every @{term:def:odd-lattice/odd} @{term:def:polarization/nondegenerate} @{term:def:form-axioms/symmetric} integral @{term:def:lattice/lattice} $L$ of a function $Q_L:A_L\to\QQ/\ZZ$ with polar form $b_L$ which is preserved by every @{term:def:lattice/lattice} isometry.
 :::
 
 ::: {.proof}
@@ -457,12 +457,12 @@ The canonical replacement is the entire characteristic-refinement torsor. For
 $$
 C(L)=\{w\in L^\#:(w,z)\equiv z^2\pmod{2\ZZ}\ \text{for all }z\in L\},
 $$
-put $Q_w([x])=(x^2-(w,x))/2\bmod\ZZ$. The characteristic condition makes this independent of the representative of $[x]$; its polar form is $b_L$. The difference for $w$ and $w+2v$ is $-b_L([v],-)$. Since the pairing is perfect,
-$C(L)/2L\to\operatorname{Quad}(b_L)$ is an affine bijection, equivariant for isometries. This is [@DM05, Theorem 2.10 and Corollary 2.11](https://arxiv.org/pdf/math/0301040#page=7). A chosen characteristic class is additional data; the proof above rules out forgetting that choice while retaining a single refinement functorially.
+put $Q_w([x])=(x^2-(w,x))/2\bmod\ZZ$. The [characteristic]{.other-sense} condition makes this independent of the representative of $[x]$; its polar form is $b_L$. The difference for $w$ and $w+2v$ is $-b_L([v],-)$. Since the pairing is @{term:def:polarization/perfect},
+$C(L)/2L\to\operatorname{Quad}(b_L)$ is an affine bijection, equivariant for isometries. This is [@DM05, Theorem 2.10 and Corollary 2.11](https://arxiv.org/pdf/math/0301040#page=7). A chosen @{term:def:characteristic-vector/characteristic} class is additional data; the proof above rules out forgetting that choice while retaining a single refinement functorially.
 :::
 
 ::: {.proposition #prop:stable-realization-of-hyperbolic-localization title="The stabilized lattice core is not a full stable core"}
-For $R=\ZZ$, the sequential homotopy colimit of @{term:def:lattice/lattice} isometry groupoids under $L\mapsto L\perp U$ does not embed as a full sub-groupoid of the core of any stable infinity-category. This already fails on even nondegenerate @{term:def:lattice/lattices} and does not require compatibility with suspension.
+For $R=\ZZ$, the sequential homotopy colimit of @{term:def:lattice/lattice} isometry groupoids under $L\mapsto L\perp U$ does not embed as a full sub-groupoid of the core of any stable infinity-category. This already fails on @{term:def:even-lattice/even} @{term:def:polarization/nondegenerate} @{term:def:lattice/lattices} and does not require compatibility with suspension.
 :::
 
 ::: {.proof}
@@ -471,7 +471,7 @@ The homotopy category of a stable infinity-category is additive [@Lur09, Lemma 3
 A characteristic-two unital ring containing a unit $c$ of order five must have a unit of order three: its unital subring $\mathbf F_2[c]$ is a quotient of
 $\mathbf F_2[t]/(t^5-1)=\mathbf F_2\times\mathbf F_{16}$, and $c\ne1$ forces the $\mathbf F_{16}$ factor to survive. Its multiplicative @{term:def:group/group} contains an element of order fifteen.
 
-Now take the positive even root @{term:def:lattice/lattice}
+Now take the positive @{term:def:even-lattice/even} root @{term:def:lattice/lattice}
 $A_4=\{(x_0,\ldots,x_4)\in\ZZ^5:\sum x_i=0\}$.
 Its automorphism group in the sequential colimit is
 $$
@@ -490,5 +490,5 @@ The sublattice fixed by $K$ is precisely $A_4$, since sign change on each indivi
 
 Let $c$ cyclically permute the five coordinates of $A_4$. The @{term:def:group/group} $C_{\Orth(A_4)}(c)$ contains an element of order five and no element of order three. Indeed it acts freely on the twenty roots $e_i-e_j$: the five translates of any one root under $c$ span $A_4\otimes\QQ$, as they are the edges of a connected five-cycle. An element centralizing $c$ and fixing one root therefore fixes a rational @{term:def:based-module}. Its centralizer order consequently divides twenty.
 
-If $G=E^\times$ for an object in a stable category, $E$ has characteristic two, and the subring centralizing $K\cup\{c\}$ would have unit @{term:def:group/group} $C_{\Orth(A_4)}(c)$. That @{term:def:group/group} contains an element of order five and none of order three, contradicting the ring calculation. A full core embedding is therefore impossible.
+If $G=E^\times$ for an object in a stable category, $E$ has @{term:def:characteristic-of-field/characteristic} two, and the subring centralizing $K\cup\{c\}$ would have unit @{term:def:group/group} $C_{\Orth(A_4)}(c)$. That @{term:def:group/group} contains an element of order five and none of order three, contradicting the ring calculation. A full core embedding is therefore impossible.
 :::

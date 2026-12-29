@@ -10,16 +10,16 @@ E_{10} \definedas U\oplus E_8 \iso \latII_{1, 9}
 ,
 $$
 the @{term:def:orthogonal-sum/orthogonal} direct sum of the @{term:def:hyperbolic-plane} and the negative-definite $E_8$ @{term:def:lattice/lattice}.
-It is even (@def:even-bilinear-form), unimodular, of @{term:def:signature} $(1,9)$, and is the unique even @{term:def:unimodular/unimodular-lattice} of that @{term:def:signature} up to isometry.
+It is @{term:def:even-bilinear-form/even}, unimodular, of @{term:def:signature} $(1,9)$, and is the unique @{term:def:even-lattice/even} @{term:def:unimodular/unimodular-lattice} of that @{term:def:signature} up to isometry.
 :::
 
 ::: {.proposition #prop:doubled-enriques-lattice title="The doubled Enriques lattice"}
 
-Its twist
+Its @{term:def:form-twist}
 $$
 E_{10}(2)=U(2)\oplus E_8(2)
 $$
-is even (@def:even-bilinear-form) of @{term:def:signature} $(1,9)$ and, because $E_{10}$ is unimodular of @{term:def:rank-of-free-module/rank} $10$, the scaled-discriminant exact sequence (@prop:scaled-discriminant-ses) gives
+is @{term:def:even-bilinear-form/even} of @{term:def:signature} $(1,9)$ and, because $E_{10}$ is unimodular of @{term:def:rank-of-free-module/rank} $10$, the scaled-discriminant exact sequence (@prop:scaled-discriminant-ses) gives
 $$
 A_{E_{10}(2)}\cong E_{10}/2E_{10}\cong(\ZZ/2\ZZ)^{10}.
 $$
@@ -28,7 +28,7 @@ Thus $E_{10}(2)$ is $2$-elementary of type $(r,a,\delta)=\EnriquesInvariants$.
 
 ::: {.proof}
 
-The invariants of the twist E_10(2) follow from the scaled-discriminant sequence of @prop:scaled-discriminant-ses applied to the unimodular rank-10 @{term:def:lattice/lattice} E_10: its discriminant @{term:def:group/group} is 0, so the discriminant of the twist is E_10/2E_10, of order 2^10 and exponent 2.
+The invariants of the @{term:def:form-twist} E_10(2) follow from the scaled-discriminant sequence of @prop:scaled-discriminant-ses applied to the unimodular rank-10 @{term:def:lattice/lattice} E_10: its discriminant @{term:def:group/group} is 0, so the discriminant of the @{term:def:form-twist} is E_10/2E_10, of order 2^10 and exponent 2.
 :::
 
 ## Degree $2d$ K3 lattices
@@ -65,7 +65,7 @@ Taking the orthogonal complement in the remaining two copies of $U$ and two copi
 ## K3-embeddable $2$-elementary building blocks
 
 ::: {.example #ex:2elementary-k3-building-blocks title="K3-embeddable $2$-elementary building blocks"}
-Nikulin's theory of even $2$-elementary hyperbolic lattices with primitive embeddings into $\lkt$ includes the basic summands
+Nikulin's theory of @{term:def:even-lattice/even} $2$-elementary hyperbolic lattices with primitive embeddings into $\lkt$ includes the basic summands
 $$
 A_1,\quad D_4,\quad D_6,\quad D_8,\quad E_7,\quad E_8,\quad E_8(2),\quad
 \generators{2},\quad U,\quad U(2).

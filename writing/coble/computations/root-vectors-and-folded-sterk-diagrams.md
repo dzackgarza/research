@@ -148,7 +148,7 @@ For example $(v_1,v_2)=1$ and $(v_{18},v_{22})=2$. The diagonal entries are $-2$
 
 The sixteen simple roots visible in the list generate both $E_8$ factors. Modulo these, $v_{17}$ gives $e'$, and $v_{21}=f'-e'$ then gives $f'$. Hence the vectors generate $L$ integrally.
 
-The Gram matrix agrees under $\alpha_i\leftrightarrow v_{i+1}$ with [@AEGS25, §3.4, Figure 5 and relation (3.4), pp. 591–592]. The source roots also generate that nondegenerate @{term:def:lattice/lattice}. For either generating family, a coefficient vector is an integral relation precisely when its linear combination pairs to zero with every generator. Both relation @{term:def:kernel-cokernel/kernels} therefore equal the @{term:def:kernel-cokernel} of their common Gram matrix. Their identified free-module quotients give an integral isometry carrying the published @{term:not:coxeter-polytope-faces} roots to the displayed vectors. Transporting the published chamber and its positive-cone component proves completeness.
+The Gram matrix agrees under $\alpha_i\leftrightarrow v_{i+1}$ with [@AEGS25, §3.4, Figure 5 and relation (3.4), pp. 591–592]. The source roots also generate that @{term:def:polarization/nondegenerate} @{term:def:lattice/lattice}. For either generating family, a coefficient vector is an integral relation precisely when its linear combination pairs to zero with every generator. Both relation @{term:def:kernel-cokernel/kernels} therefore equal the @{term:def:kernel-cokernel} of their common Gram matrix. Their identified free-module quotients give an integral isometry carrying the published @{term:not:coxeter-polytope-faces} roots to the displayed vectors. Transporting the published chamber and its positive-cone component proves completeness.
 :::
 
 | @{term:def:period-map/initial-period} problem | Hyperbolic cusp @{term:def:lattice/lattice} | @{term:def:rank-of-free-module/initial-rank} and discriminant group |
@@ -170,7 +170,7 @@ It is toroidal over the $0$-cusps $2$ and $4$, over the $1$-cusps adjacent to th
 ::: {.proof}
 By [@AEGS25, Theorem 5.9] the normalized compactification uses the five restricted semifans.
 The irrelevant @{term:def:reflection-in-a-vector/reflection} subgroup produces a fan exactly for $k=2,4$ by [@AEGS25, Lemma 5.6].
-At a one-dimensional cusp the criterion is that no connected component of the maximal parabolic diagram consist entirely of irrelevant vertices.
+At a one-dimensional cusp the criterion is that no connected component of the @{term:def:parabolic-subdiagram/maximal} parabolic diagram consist entirely of irrelevant vertices.
 The check in [@AEGS25, Lemma 5.7 and Figure 10] gives the incident cusps of $2$ and $4$ together with $35$.
 All remaining cusps fail the corresponding fan criterion.
 :::

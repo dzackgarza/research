@@ -55,7 +55,7 @@ Statement (3) follows from (1) and (2).
 
 ::: {.definition #def:local-system-of-lattices title="Local system of lattices" defines="local system of lattices; morphism of local systems of lattices; morphism"}
 
-A @{term:def:local-system-of-lattices} on $B$ is a pair $(\bL,\beta)$ in which $\bL$ is a local system on $B$ whose @{term:def:stalk/stalks} are finitely generated (@def:module-subcategories) free (@def:free-module) abelian @{term:def:group/groups} and
+A @{term:def:local-system-of-lattices} on $B$ is a pair $(\bL,\beta)$ in which $\bL$ is a local system on $B$ whose @{term:def:stalk/stalks} are finitely generated (@def:module-subcategories) @{term:def:free-module/free} abelian @{term:def:group/groups} and
 $$
 \beta\colon\bL\tensor_{\underline{\ZZ}_B}\bL\too\underline{\ZZ}_B
 $$
@@ -75,7 +75,7 @@ $$
 \rho\colon\pi_1(B,s)\too\Aut(\bL_s,\beta_s).
 $$
 2. All @{term:def:stalk/stalks} of $(\bL,\beta)$ are isometric.
-   Symmetry (@def:form-axioms), the alternating property (@def:alternating-form) and nondegeneracy of $\beta_b$ (@def:polarization), and the @{term:def:signature} of a @{term:def:polarization/nondegenerate} symmetric $\beta_b$ (@def:signature), are independent of $b$.
+   Symmetry (@def:form-axioms), the alternating property (@def:alternating-form) and nondegeneracy of $\beta_b$ (@def:polarization), and the @{term:def:signature} of a @{term:def:polarization/nondegenerate} @{term:def:form-axioms/symmetric} $\beta_b$ (@def:signature), are independent of $b$.
 3. Let $(L,\beta_L)$ be a $\ZZ$-lattice and choose $\tilde s\in\widetilde B$ over $s$, where $\pi\colon\widetilde B\to B$ is the universal cover.
    Every @{term:def:group/group} @{term:def:cells/morphism} $\rho\colon\pi_1(B,s)\to\Aut(L,\beta_L)$ is the @{term:def:transport-and-monodromy/monodromy-representation} of a @{term:def:local-system-of-lattices} $(\bL,\beta)$ on $B$, under an isometry $(\bL_s,\beta_s)\iso(L,\beta_L)$ determined by $\tilde s$.
 :::
@@ -100,7 +100,7 @@ For two such sections, the function $u\mapsto\beta_L(\sigma(u),\tau(u))$ on $\pi
 It is therefore the pullback of a unique locally constant function $O\to\ZZ$, and this defines $\beta$; evaluation at $\tilde s$ is an isometry by construction.
 :::
 
-When the stalks are symmetric, $\Aut(\bL_s,\beta_s)$ is the orthogonal group $\Orth(\bL_s)$ of @sec-isometry-groups; when they are alternating and nondegenerate, it is the symplectic @{term:def:group/group} $\Sp(\bL_s)$.
+When the stalks are @{term:def:form-axioms/symmetric}, $\Aut(\bL_s,\beta_s)$ is the orthogonal group $\Orth(\bL_s)$ of @sec-isometry-groups; when they are alternating and @{term:def:polarization/nondegenerate}, it is the symplectic @{term:def:group/group} $\Sp(\bL_s)$.
 
 ::: {.lemma #lem:sublocal-system-of-constant-sheaf title="A local system inside a constant sheaf is constant"}
 
@@ -188,7 +188,7 @@ The free-quotient corollary does not apply to the Coble cover stack $\mathcal K^
 
 ## The sheaves of orientation classes {#sec-orientation-sheaf}
 
-In this section $(\bL,\beta)$ is a @{term:def:local-system-of-lattices} on $B$ whose stalks are symmetric and nondegenerate.
+In this section $(\bL,\beta)$ is a @{term:def:local-system-of-lattices} on $B$ whose stalks are @{term:def:form-axioms/symmetric} and @{term:def:polarization/nondegenerate}.
 
 ::: {.definition #def:orientation-sheaf title="Sheaves of orientation classes of a local system of lattices" defines="$\operatorname{Or}^+_b$; sheaf of orientation classes of maximal positive-definite subspaces; or-plus-b-l|$\operatorname{Or}^+_{\bL}$; or-b-l|$\operatorname{Or}^-_{\bL}$"}
 
@@ -200,7 +200,7 @@ $$
 \definedas
 \theset{(o_b)_{b\in O}\st o_b\in\operatorname{Or}^+_b,\ \gamma^*o_{\gamma(0)}=o_{\gamma(1)}\text{ for every path }\gamma\text{ in }O}.
 $$
-The sheaf $\operatorname{Or}^-_{\bL}$ of @{term:def:free-module-orientation/orientation} (@def:orientation-sheaf) classes of maximal negative-definite subspaces (@def:negative-index) is $\operatorname{Or}^+$ of $(\bL,-\beta)$.
+The sheaf $\operatorname{Or}^-_{\bL}$ of @{term:def:free-module-orientation/orientation} (@def:orientation-sheaf) classes of @{term:def:maximal-positive-definite-subspace/maximal} negative-definite subspaces (@def:negative-index) is $\operatorname{Or}^+$ of $(\bL,-\beta)$.
 :::
 
 ::: {.proposition #prop:orientation-sheaf-section title="Monodromy lies in $\Orth^+$ exactly when $\operatorname{Or}^+_{\bL}$ has a global section"}
@@ -220,7 +220,7 @@ Since $B$ is arcwise connected, a global section $(o_b)$ is determined by $o_s$,
 A class $o_s\in\operatorname{Or}^+_s$ extends to a global section exactly when $\gamma^*o_s$ depends only on the endpoint of $\gamma$, that is, when every @{term:def:based-loop} $\gamma$ at $s$ has $\gamma^*o_s=o_s$.
 The transport along a loop of class $\gamma$ is $\rho(\gamma)\in\Orth(\bL_s)$, and it fixes $o_s$ exactly when $\rho(\gamma)\in\Orth^+(\bL_s)$, by @prop:spinor-norm-orientation-classes (4).
 The condition does not depend on which of the two classes $o_s$ is chosen.
-The sheaf $\operatorname{Or}^-_{\bL}$ is $\operatorname{Or}^+$ of $(\bL,-\beta)$, whose @{term:def:stalk/stalk} at $s$ is the twist $\bL_s(-1)$ of @def:form-twist.
+The sheaf $\operatorname{Or}^-_{\bL}$ is $\operatorname{Or}^+$ of $(\bL,-\beta)$, whose @{term:def:stalk/stalk} at $s$ is the @{term:def:form-twist} $\bL_s(-1)$ of @def:form-twist.
 :::
 
 ::: {.example #ex:monodromy-outside-orth-plus title="A local system of lattices with no global orientation class"}
@@ -235,7 +235,7 @@ Neither $\operatorname{Or}^+_{\bL}$ nor $\operatorname{Or}^-_{\bL}$ has a global
 
 ::: {.definition #def:polarized-integral-vhs title="Polarized integral variation of Hodge structure" defines="Hodge structure of weight $k$ on $L$ polarized by $Q$; h-p-q|$H^{p,q}$; Hodge numbers; h-p-q-2|$h^{p,q}$; polarization form; s|$S$; polarized-integral-variation-of-hodge-structure-of-weight-k|polarized integral variation of Hodge structure of weight $k$"}
 
-Let $k$ be an integer and let $(L,Q)$ be a $\ZZ$-lattice with $Q$ @{term:def:polarization/nondegenerate}, symmetric if $k$ is [even]{.other-sense} and @{term:def:alternating-form/alternating} if $k$ is odd.
+Let $k$ be an integer and let $(L,Q)$ be a $\ZZ$-lattice with $Q$ @{term:def:polarization/nondegenerate}, @{term:def:form-axioms/symmetric} if $k$ is [even]{.other-sense} and @{term:def:alternating-form/alternating} if $k$ is [odd]{.other-sense}.
 A @{term:def:polarized-integral-vhs} is a decreasing filtration $F^\bullet$ of $L_\CC$ by complex subspaces such that the subspaces
 $$
 H^{p,q}\definedas F^p\cap\overline{F^q},\qquad p+q=k,
@@ -273,11 +273,11 @@ of $L_\RR$, so that $R_0=H^{m,m}\cap L_\RR$; only finitely many are nonzero.
 $$
 W^{\mathrm{odd}}_F\definedas\bigoplus_{j\text{ odd}}R_j
 $$
-is a subspace of maximal dimension (@def:maximal-positive-definite-subspace) among those on which $\epsilon Q$ is @{term:def:definiteness/positive-definite}, and
+is a subspace of [maximal]{.other-sense} dimension (@def:maximal-positive-definite-subspace) among those on which $\epsilon Q$ is @{term:def:definiteness/positive-definite}, and
 $$
 W^{\mathrm{ev}}_F\definedas\bigoplus_{j\text{ even}}R_j
 $$
-is a subspace of maximal dimension among those on which $-\epsilon Q$ is @{term:def:definiteness/positive-definite}.
+is a subspace of [maximal]{.other-sense} dimension among those on which $-\epsilon Q$ is @{term:def:definiteness/positive-definite}.
 3. For $j>0$, the map $R_j\to H^{m+j,m-j}$ sending $x$ to its component in $H^{m+j,m-j}$ is an @{term:def:isomorphism-of-objects/isomorphism} of real vector spaces.
 :::
 
@@ -407,15 +407,15 @@ Then
 $$
 \rho\qty{\pi_1(B,s)}\iscontainedin\Stab_{G_\ZZ}(D^+).
 $$
-The subgroup $\Stab_{G_\ZZ}(D^+)$ of $G_\ZZ$ is the following, with $\epsilon=(-1)^{m+1}$ and $L(\epsilon)$ the twist of @def:form-twist.
+The subgroup $\Stab_{G_\ZZ}(D^+)$ of $G_\ZZ$ is the following, with $\epsilon=(-1)^{m+1}$ and $L(\epsilon)$ the @{term:def:form-twist} of @def:form-twist.
 
 | weight | Hodge numbers | $\Stab_{G_\ZZ}(D^+)$ |
 | --- | --- | --- |
-| $k=2m$ | $h^{m,m}>0$ | $\Orth^+(L(\epsilon))$: $\Orth^+(L)$ for $m$ odd, $\Orth^+(L(-1))$ for $m$ even |
+| $k=2m$ | $h^{m,m}>0$ | $\Orth^+(L(\epsilon))$: $\Orth^+(L)$ for $m$ [odd]{.other-sense}, $\Orth^+(L(-1))$ for $m$ [even]{.other-sense} |
 | $k=2m$ | $h^{m,m}=0$ | $\SO^+(L)$ |
-| $k$ odd | any | $\Sp(L)$ |
+| $k$ [odd]{.other-sense} | any | $\Sp(L)$ |
 
-For $k$ odd the [domain]{.other-sense} $D$ is connected, so $D^+=D$.
+For $k$ [odd]{.other-sense} the [domain]{.other-sense} $D$ is connected, so $D^+=D$.
 :::
 
 ::: {.proof}
@@ -423,10 +423,10 @@ For $k$ odd the [domain]{.other-sense} $D$ is connected, so $D^+=D$.
 The @{term:def:codomain-of-a-map/image} $\widetilde\Phi(\widetilde B)$ is connected and contains $F^\bullet_s$, so it lies in $D^+$.
 For $\gamma\in\pi_1(B,s)$, @eq-period-map-equivariance shows that $\rho(\gamma)$ maps a point of $D^+$ to a point of $D^+$.
 The homeomorphism $\rho(\gamma)$ of $D$ permutes the components, so $\rho(\gamma)D^+=D^+$.
-For $k$ even, the table is @thm:period-domain-component-stabilizer intersected with $G_\ZZ$.
+For $k$ [even]{.other-sense}, the table is @thm:period-domain-component-stabilizer intersected with $G_\ZZ$.
 If $h^{m,m}>0$, then $G_\ZZ=\Orth(L(\epsilon))$ and $G_\ZZ\cap\Theta_\RR(L_\RR,\epsilon Q)=\Orth^+(L(\epsilon))$ by @def:lattice-spinor-kernels.
 If $h^{m,m}=0$, then $G_\RR^\circ=\SO(L_\RR)\cap\Theta_\RR(L_\RR,Q)$ by @lem:spinor-determinant-identity-component, so $G_\ZZ\cap G_\RR^\circ=\SO^+(L)$ by @def:lattice-spinor-kernels and @conv:spinor-positive-subgroup.
-For $k$ odd, the form $Q$ is @{term:def:alternating-form/alternating} and $G_\RR=\Sp(L_\RR)$ is the @{term:def:group/group} of real points of a simply connected semisimple algebraic @{term:def:group-object/group} (see [@Mil17, Example 23.61]), so it is connected [@Mil17, Theorem 25.54].
+For $k$ [odd]{.other-sense}, the form $Q$ is @{term:def:alternating-form/alternating} and $G_\RR=\Sp(L_\RR)$ is the @{term:def:group/group} of real points of a simply connected semisimple algebraic @{term:def:group-object/group} (see [@Mil17, Example 23.61]), so it is connected [@Mil17, Theorem 25.54].
 It acts transitively on $D$, so $D$ is connected, and $\Stab_{G_\ZZ}(D)=G_\ZZ=\Sp(L)$.
 :::
 
@@ -545,12 +545,12 @@ Thus $T\in\Orth^+(L(\epsilon))$ and $T\notin\Orth^+(L(-\epsilon))$.
 
 A generic pencil of hyperplane sections of a smooth @{term:def:projective-variety} $Y\iscontainedin\PP^N$ of dimension $2m+1$ is a Lefschetz pencil [@Voi07, Corollary 2.10], and near each of its critical values it is a Lefschetz degeneration whose vanishing class is @{term:def:saturation/primitive} (see [@Voi07, Corollary 2.25, Lemma 2.26]).
 Such a $T$ is therefore a monodromy operator of the variation $\bV^{2m}_{\mathrm{prim}}$ of @prop:primitive-cohomology-vhs over the set of regular values of the pencil.
-For $m$ even, $\epsilon=-1$ and $T\notin\Orth^+(L)$, so the conclusion of @cor:middle-cohomology-monodromy (2) fails for $n=2m\ge4$ with $m$ even.
+For $m$ [even]{.other-sense}, $\epsilon=-1$ and $T\notin\Orth^+(L)$, so the conclusion of @cor:middle-cohomology-monodromy (2) fails for $n=2m\ge4$ with $m$ [even]{.other-sense}.
 :::
 
 ## Monodromy that fixes a primitive sublattice {#sec-monodromy-fixing-sublattice}
 
-In this section $\Lambda$ is a nondegenerate $\ZZ$-lattice with form $\beta$, also written $\beta$ on $\Lambda_\QQ$, and $\iota\colon S\injects\Lambda$ is a @{term:def:primitive-embedding/primitive-embedding} of a nondegenerate @{term:def:lattice/lattice}.
+In this section $\Lambda$ is a @{term:def:polarization/nondegenerate} $\ZZ$-lattice with form $\beta$, also written $\beta$ on $\Lambda_\QQ$, and $\iota\colon S\injects\Lambda$ is a @{term:def:primitive-embedding/primitive-embedding} of a @{term:def:polarization/nondegenerate} @{term:def:lattice/lattice}.
 The @{term:def:lattice/lattice} $S$ is identified with $\iota(S)$, and
 $$
 T\definedas S^{\perp\Lambda}.
@@ -566,9 +566,9 @@ The metric duals $S^\#\iscontainedin S_\QQ$ and $T^\#\iscontainedin T_\QQ$ are t
 
 ::: {.proof}
 
-For (1), $S$ is nondegenerate, so $\Lambda_\QQ=S_\QQ\perp S_\QQ^\perp$.
+For (1), $S$ is @{term:def:polarization/nondegenerate}, so $\Lambda_\QQ=S_\QQ\perp S_\QQ^\perp$.
 Every element of $S_\QQ^\perp$ has a nonzero integer multiple in $\Lambda\cap S_\QQ^\perp=T$, so $S_\QQ^\perp=T_\QQ$; this gives the decomposition and $T=\Lambda\cap T_\QQ$.
-The form on $\Lambda_\QQ$ is nondegenerate and is the @{term:def:orthogonal-sum} of its restrictions to $S_\QQ$ and $T_\QQ$, so its restriction to $T_\QQ$ is nondegenerate.
+The form on $\Lambda_\QQ$ is @{term:def:polarization/nondegenerate} and is the @{term:def:orthogonal-sum} of its restrictions to $S_\QQ$ and $T_\QQ$, so its restriction to $T_\QQ$ is @{term:def:polarization/nondegenerate}.
 Finally $T^{\perp\Lambda}=\Lambda\cap T_\QQ^\perp=\Lambda\cap S_\QQ$, and $\Lambda\cap S_\QQ=S$ because $\Lambda/S$ is torsion-free.
 
 For (2), let $t\in T$.
@@ -578,7 +578,7 @@ For (3), let $y\in T^\#$.
 By (1) the module $\Lambda/T$ is torsion-free; it is @{term:def:module-subcategories}, hence @{term:def:free-module/free}, and $T$ is a direct summand of the module $\Lambda$.
 The linear form $\beta(y,-)\colon T\to\ZZ$ therefore extends to a linear form $\lambda\colon\Lambda\to\ZZ$.
 Since $\Lambda$ is unimodular, $\lambda=\beta(x,-)$ for some $x\in\Lambda$.
-Then $\beta(x_T-y,t)=0$ for every $t\in T$, and $T$ is nondegenerate, so $x_T=y$.
+Then $\beta(x_T-y,t)=0$ for every $t\in T$, and $T$ is @{term:def:polarization/nondegenerate}, so $x_T=y$.
 :::
 
 ::: {.definition #def:pointwise-stabilizer-of-sublattice title="Pointwise stabilizer of a sublattice" defines="pointwise stabilizer; fix-orth-lambda-s|$\Fix_{\Orth(\Lambda)}(S)$"}
@@ -662,8 +662,8 @@ No hypothesis of the theorem concerns the isometry class of $S$.
 
 ::: {.proposition #prop:monodromy-fixing-sublattice title="Monodromy on the orthogonal complement of a sublattice of flat classes"}
 
-Let $(\bL,\beta)$ be a @{term:def:local-system-of-lattices} on $B$ with symmetric @{term:def:stalk/stalks}, let $s\in B$, and let $\rho$ be its @{term:def:transport-and-monodromy/monodromy-representation}.
-Suppose that the stalk $\Lambda\definedas\bL_s$ is unimodular, that $S\iscontainedin\Lambda$ is a @{term:def:saturation/primitive} nondegenerate (@def:polarization) sublattice with $T\definedas S^{\perp\Lambda}$, and that every element of $S$ is the value at $s$ of a global section of $\bL$.
+Let $(\bL,\beta)$ be a @{term:def:local-system-of-lattices} on $B$ with @{term:def:form-axioms/symmetric} @{term:def:stalk/stalks}, let $s\in B$, and let $\rho$ be its @{term:def:transport-and-monodromy/monodromy-representation}.
+Suppose that the stalk $\Lambda\definedas\bL_s$ is unimodular, that $S\iscontainedin\Lambda$ is a @{term:def:saturation/primitive} @{term:def:polarization/nondegenerate} sublattice with $T\definedas S^{\perp\Lambda}$, and that every element of $S$ is the value at $s$ of a global section of $\bL$.
 
 1. $\rho\qty{\pi_1(B,s)}\iscontainedin\Fix_{\Orth(\Lambda)}(S)$.
 2. The representation (@def:transport-and-monodromy) $\operatorname{res}_T\circ\rho$ on $T$ takes values in $\widetilde\Orth(T)$.
@@ -689,7 +689,7 @@ With (2), $\operatorname{res}_T(g)\in\widetilde\Orth^+(T)$ by @conv:spinor-posit
 ::: {.corollary #cor:lattice-polarized-k3-monodromy title="Monodromy of a family of K3 surfaces on the complement of a sublattice of flat classes"}
 
 In @cor:middle-cohomology-monodromy let $n=2$, let the @{term:def:base-scheme/fibres} be K3 surfaces, and let $\eta_s\colon H^2(X_s,\ZZ)\iso\lkt$ be an isometry.
-Let $S\iscontainedin\lkt$ be a @{term:def:saturation/primitive} nondegenerate (@def:polarization) sublattice with $T\definedas S^{\perp\lkt}$, and suppose that every element of $\eta_s^{-1}(S)$ is the value at $s$ of a global section of $R^2f_*\underline\ZZ_{\mcx}$.
+Let $S\iscontainedin\lkt$ be a @{term:def:saturation/primitive} @{term:def:polarization/nondegenerate} sublattice with $T\definedas S^{\perp\lkt}$, and suppose that every element of $\eta_s^{-1}(S)$ is the value at $s$ of a global section of $R^2f_*\underline\ZZ_{\mcx}$.
 Then the representation (@def:transport-and-monodromy) $\gamma\mapsto\eta_s\,\rho(\gamma)\,\eta_s^{-1}$ @{term:def:group-orbit/preserves} $T$, and its restriction to $T$ takes values in
 $$
 \widetilde\Orth^+(T).
@@ -701,7 +701,7 @@ $$
 The @{term:def:lattice/lattice} $\lkt$ is unimodular (@prop:k3-lattice).
 The @{term:def:group/group} $H^2(X_s,\ZZ)$ is torsion-free (@prop:k3-lattice), so $\rho$ takes values in $\Orth^+\qty{H^2(X_s,\ZZ)}$ by @cor:middle-cohomology-monodromy (2).
 The isometry $\eta_s$ conjugates $\Orth^+\qty{H^2(X_s,\ZZ)}$ onto $\Orth^+(\lkt)$ (@def:lattice-spinor-kernels), so the representation $\gamma\mapsto\eta_s\,\rho(\gamma)\,\eta_s^{-1}$ takes values in $\Orth^+(\lkt)$.
-The sheaf $R^2f_*\underline\ZZ_{\mcx}$ with the cup product is a @{term:def:local-system-of-lattices} with symmetric @{term:def:stalk/stalks} by @prop:primitive-cohomology-vhs (1).
+The sheaf $R^2f_*\underline\ZZ_{\mcx}$ with the cup product is a @{term:def:local-system-of-lattices} with @{term:def:form-axioms/symmetric} @{term:def:stalk/stalks} by @prop:primitive-cohomology-vhs (1).
 Apply @prop:monodromy-fixing-sublattice (3) to it, with the identification $\eta_s$ of its stalk at $s$ with $\lkt$.
 :::
 
@@ -712,7 +712,7 @@ In @cor:lattice-polarized-k3-monodromy, a line bundle $\mcl$ on $\mcx$ has a cla
 1. For $S=\ZZ h$ with $h$ the vector of @def:degree-2d-k3-period-data, the @{term:def:lattice/lattice} $T$ is $\lkttd$, and the @{term:def:group/group} is $\widetilde\Orth^+(\lkttd)$.
    It is a subgroup of $\Orth^+(\lkttd)$, the @{term:def:group/group} in which @prop:polarized-k3-monodromy-positive places the monodromy.
 2. If $S$ is unimodular, then $A_T=0$ by the isometry $A_T\iso A_S(-1)$ of @cor:lifting-unimodular, which applies because $S=T^{\perp\lkt}$ (@lem:components-in-a-primitive-splitting (1)), and $\widetilde\Orth(T)=\Orth(T)$, so the @{term:def:group/group} is $\Orth^+(T)$.
-3. For a primitive sublattice $S$ isometric to $E_{10}(2)$, for the @{term:def:lattice/lattice} $E_{10}$ of @def:enriques-lattice, the @{term:def:lattice/lattice} $S$ is nondegenerate because $E_{10}$ is, and the @{term:def:group/group} is again $\widetilde\Orth^+(T)$: the restricted monodromy acts as the identity on $A_T$, which is isometric to $A_S(-1)$ by @cor:lifting-unimodular.
+3. For a primitive sublattice $S$ isometric to $E_{10}(2)$, for the @{term:def:lattice/lattice} $E_{10}$ of @def:enriques-lattice, the @{term:def:lattice/lattice} $S$ is @{term:def:polarization/nondegenerate} because $E_{10}$ is, and the @{term:def:group/group} is again $\widetilde\Orth^+(T)$: the restricted monodromy acts as the identity on $A_T$, which is isometric to $A_S(-1)$ by @cor:lifting-unimodular.
 
 For $T$ of @{term:def:signature} $(2,n)$ with $n\ge1$, the @{term:def:group/group} $\widetilde\Orth^+(T)$ is the @{term:def:group/group} $\Orth^+(T)^*$ of @def:type-iv-period-domain, in which $\discriminantkernel{T}$ denotes $\widetilde\Orth(T)$.
 :::
@@ -771,10 +771,10 @@ Statement (2) is @eq-period-map-equivariance, and (3) follows from (1) and (2).
 
 Let $(X_t)_{t\in\PP^1}$ be a Lefschetz pencil of hyperplane sections of a smooth @{term:def:projective-variety} $Y\iscontainedin\PP^N$, let $T$ be the monodromy operator around a critical value on the @{term:def:primitive-cohomology/primitive} middle cohomology of the @{term:def:fiber-over-point/fibres}, and let $\delta$ be the vanishing class, which is @{term:def:saturation/primitive} (see [@Voi07, Corollary 2.25, Lemma 2.26]).
 
-If the @{term:def:fiber-over-point/fibres} have odd dimension and $\delta$ is not torsion, then $T$ has infinite order [@Voi07, Corollary 3.17].
+If the @{term:def:fiber-over-point/fibres} have [odd]{.other-sense} dimension and $\delta$ is not torsion, then $T$ has infinite order [@Voi07, Corollary 3.17].
 By @prop:monodromy-hodge-automorphism, $T$ is not an automorphism of the @{term:def:primitive-cohomology/primitive} Hodge structure of any @{term:def:fiber-over-point/fibre}.
 
-If the @{term:def:fiber-over-point/fibres} have even dimension $2m$, the operator $T=s_\delta$ of @ex:picard-lefschetz-orientation has order $2$ and its $(-1)$-eigenspace is $\CC\delta$.
+If the @{term:def:fiber-over-point/fibres} have [even]{.other-sense} dimension $2m$, the operator $T=s_\delta$ of @ex:picard-lefschetz-orientation has order $2$ and its $(-1)$-eigenspace is $\CC\delta$.
 It is an automorphism of the Hodge structure $\widetilde\Phi(\tilde t)$ exactly when $\delta\in H^{m,m}$ for that Hodge structure: a one-dimensional sub-Hodge structure of weight $2m$ has type $(m,m)$, and conversely $s_\delta$ @{term:def:group-orbit/preserves} each $H^{p,q}$ when $\delta\in H^{m,m}$, as in the proof of @thm:period-domain-component-stabilizer.
 :::
 
@@ -847,7 +847,7 @@ This proves (1).
 
 For (2), let $W\iscontainedin L_\QQ$ be a sub-Hodge structure of a Hodge structure $F$ polarized by $Q$, and put $W^{p,q}\definedas W_\CC\cap H^{p,q}_F$.
 By @def:polarized-integral-vhs the Hermitian form $(v,w)\mapsto Q(v,\bar w)$ is @{term:def:definiteness/definite} on each $H^{p,q}_F$, and $H^{p,q}_F$ and $H^{r,s}_F$ are @{term:def:orthogonal-complement/orthogonal} for it when $(p,q)\neq(r,s)$.
-It is therefore nondegenerate on $W_\CC=\bigoplus W^{p,q}$, so $Q$ is nondegenerate on $W$, and $W^\perp$ is a sub-Hodge structure with $L_\QQ=W\perp W^\perp$.
+It is therefore @{term:def:polarization/nondegenerate} on $W_\CC=\bigoplus W^{p,q}$, so $Q$ is @{term:def:polarization/nondegenerate} on $W$, and $W^\perp$ is a sub-Hodge structure with $L_\QQ=W\perp W^\perp$.
 Apply this to $W=L_\QQ^\rho$; the complement is $\pi_1(B,s)$-stable because $\rho$ takes values in $\Aut(L,Q)$.
 :::
 
@@ -885,7 +885,7 @@ This is the required complete reducibility.
 
 Let $T\in\Aut(L,Q)$ be unipotent with $T\neq\id$.
 The cyclic @{term:def:group/group} generated by $T$ is not the @{term:def:transport-and-monodromy/monodromy-group} of a polarized integral variation of Hodge structure on a base $B$ as above: the subspace $\ker(T-\id)\iscontainedin L_\CC$ is stable, nonzero and proper, and it has no stable complement, because $T$ would act on a complement with no fixed vector, whereas a unipotent operator on a nonzero space fixes a nonzero vector.
-For @{term:def:fiber-over-point/fibres} of odd dimension, the operator $T\neq\id$ of @ex:picard-lefschetz-not-hodge is unipotent: $\langle\delta,\delta\rangle=0$, so $(T-\id)^2=0$.
+For @{term:def:fiber-over-point/fibres} of [odd]{.other-sense} dimension, the operator $T\neq\id$ of @ex:picard-lefschetz-not-hodge is unipotent: $\langle\delta,\delta\rangle=0$, so $(T-\id)^2=0$.
 It is the monodromy operator of a variation on the punctured disc $\Delta^*$, which does not satisfy the hypothesis on $B$.
 The set of regular values of the pencil does satisfy it, so by @thm:monodromy-semisimple the @{term:def:transport-and-monodromy/monodromy-group} of the pencil is not generated by $T$.
 :::

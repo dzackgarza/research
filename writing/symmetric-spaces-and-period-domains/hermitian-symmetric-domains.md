@@ -8,13 +8,13 @@ The classical bounded [domains]{.other-sense}, their transitive @{term:def:group
 | $I_{p,q}$ | $Z\in\operatorname{Mat}_{p\times q}(\mathbb C),\ I_q-Z^*Z>0$ | $\operatorname{SU}(p,q)/S(\operatorname U(p)\times\operatorname U(q))$ | $\operatorname{Gr}_q(\mathbb C^{p+q})$ | $A_{p+q-1}$ |
 | $II_n$ | $Z^{\mathsf t}=-Z,\ I_n-Z^*Z>0$ | $\operatorname{SO}^*(2n)/\operatorname U(n)$ | One component of $\operatorname{OGr}_n(\mathbb C^{2n},D_n)$ | $D_n$ |
 | $III_n$ | $Z^{\mathsf t}=Z,\ I_n-Z^*Z>0$ | $\operatorname{Sp}(2n,\mathbb R)/\operatorname U(n)$ | $\operatorname{LGr}(\mathbb C^{2n},J_n)$ | $C_n$ |
-| $IV_n$ | $z\in\mathbb C^n,\ 2z^*z<1+|z^{\mathsf t}z|^2,\ z^*z<1$ | $\operatorname{SO}^0(2,n)/(\operatorname{SO}(2)\times\operatorname{SO}(n))$ | $Q^n\subset\mathbb P^{n+1}_{\mathbb C}$ | $D_{n/2+1}$ for even $n$; $B_{(n+1)/2}$ for odd $n$ |
+| $IV_n$ | $z\in\mathbb C^n,\ 2z^*z<1+|z^{\mathsf t}z|^2,\ z^*z<1$ | $\operatorname{SO}^0(2,n)/(\operatorname{SO}(2)\times\operatorname{SO}(n))$ | $Q^n\subset\mathbb P^{n+1}_{\mathbb C}$ | $D_{n/2+1}$ for [even]{.other-sense} $n$; $B_{(n+1)/2}$ for [odd]{.other-sense} $n$ |
 
 Here $Q^n=\{[z]:\sum_{j=0}^{n+1}z_j^2=0\}$. The correspondence $[x+iy]\mapsto\langle x,y\rangle$ with its ordered orientation gives $Q^n\cong\operatorname{Gr}^{\mathrm{or}}_2(\mathbb R^{n+2})$. Its compact @{term:def:group/group} is $\operatorname{SO}(n+2)$: indeed $g^{\mathsf t}g=g^*g=1$ implies $g=\bar g$.
 
 The Helgason labels are respectively AIII, DIII, CI, and BDI with a signature [index]{.other-sense} two. The exceptional [domains]{.other-sense} $V$ and $VI$ have labels EIII and EVII. Their explicit models use complexified octonionic constructions [@Viv14, §§3.5–3.6]. Low-rank coincidences are listed in [@Viv14, Table 7]; in particular $IV_2$ is a product of discs rather than an irreducible [domain]{.other-sense}.
 
-On each irreducible non-Euclidean symmetric factor, the invariant complex structure compatible with its symmetric metric has two choices, $J$ and $-J$. The corresponding Hermitian metrics have the same Riemannian part and conjugate complex structures. In a product, the sign can be chosen independently on each factor [@Viv14, Theorem 2.16 and Definition 2.15; @Hel01, §VIII.4].
+On each irreducible non-Euclidean @{term:def:form-axioms/symmetric} factor, the invariant complex structure compatible with its @{term:def:form-axioms/symmetric} metric has two choices, $J$ and $-J$. The corresponding Hermitian metrics have the same Riemannian part and conjugate complex structures. In a product, the sign can be chosen independently on each factor [@Viv14, Theorem 2.16 and Definition 2.15; @Hel01, §VIII.4].
 
 For $q=1$, $I_{p,1}$ is the unit ball in $\mathbb C^p$. For type IV, the real graph [domain]{.other-sense} in @rmk:hsd-positive-graphs is a real-analytic model of a component. Its real matrix entries are not the holomorphic Harish-Chandra coordinates $z$ in the table.
 :::
@@ -29,7 +29,7 @@ K_D&\cong(\det S)^{p+q}\otimes(\det V)^{-p}.
 
 Indeed, a first-order graph is a map $F\to V/F$, and $\det Q\otimes\det S\cong\det V$. Graph coordinates for positive $p$-planes are $q\times p$ matrices; transposition gives the $p\times q$ realization in the table. The line $\det S$ is the tautological automorphic line for this realization. After fixing a volume form on $V$, the canonical bundle is its $(p+q)$th power; for the ball $I_{1,q}$ the exponent is $q+1$, not the dimension $q$. The bounded graph realization and Grassmannian compact dual are those of [@Viv14, §3.1].
 
-The split real orthogonal group $\operatorname O(g,g)$ does not give type $II_g$ by selecting positive maximal complex @{term:def:isotropic-subspace/isotropics}: if $z=x+iy$ is complex @{term:def:isotropic-subspace/isotropic} and $\beta(z,\bar z)>0$, then $x,y$ span a positive real two-plane, and a positive complex $g$-plane would require a positive real $2g$-plane in @{term:def:signature} $(g,g)$. Type $II_g$ has real form $\operatorname{SO}^*(2g)$, as in the table [@Viv14, §3.2].
+The split real orthogonal group $\operatorname O(g,g)$ does not give type $II_g$ by selecting positive [maximal]{.other-sense} complex @{term:def:isotropic-subspace/isotropics}: if $z=x+iy$ is complex @{term:def:isotropic-subspace/isotropic} and $\beta(z,\bar z)>0$, then $x,y$ span a positive real two-plane, and a positive complex $g$-plane would require a positive real $2g$-plane in @{term:def:signature} $(g,g)$. Type $II_g$ has real form $\operatorname{SO}^*(2g)$, as in the table [@Viv14, §3.2].
 :::
 
 :::{.definition #def:hsd-tube-type title="Tube domains" defines="tube domain; tube type; of tube type"}
@@ -60,13 +60,13 @@ g\cdot Z&=(AZ+B)(CZ+D)^{-1},&
 \operatorname{Im}(g\cdot Z)&=(CZ+D)^{-*}(\operatorname{Im}Z)(CZ+D)^{-1}.
 \end{align*}
 
-The second formula shows that the action @{term:def:group-orbit/preserves} $\mathfrak H_n$; the symplectic equations show that $g\cdot Z$ is symmetric. The @{term:def:group-orbit/stabilizer} of $iI_n$ consists of
+The second formula shows that the action @{term:def:group-orbit/preserves} $\mathfrak H_n$; the symplectic equations show that $g\cdot Z$ is @{term:def:form-axioms/symmetric}. The @{term:def:group-orbit/stabilizer} of $iI_n$ consists of
 
 \begin{align*}
 \Bqty{\begin{pmatrix}A&B\\-B&A\end{pmatrix}:A+iB\in\operatorname U(n)}\cong\operatorname U(n).
 \end{align*}
 
-This also gives $\dim_{\mathbb C}\mathfrak H_n=n(n+1)/2$. The Cayley transform in @def:hsd-siegel is the bounded realization by complex symmetric matrices of operator norm less than one [@BL04, §8.1; @Viv14, §3.3].
+This also gives $\dim_{\mathbb C}\mathfrak H_n=n(n+1)/2$. The Cayley transform in @def:hsd-siegel is the bounded realization by complex @{term:def:form-axioms/symmetric} matrices of operator norm less than one [@BL04, §8.1; @Viv14, §3.3].
 :::
 
 :::{.remark #rmk:hsd-siegel-complex-structures title="Compatible complex structures"}
@@ -117,7 +117,7 @@ Use the cohomological realization $W=H^1(X,\mathbb R)$ of a marked polarized tor
 W_{\mathbb C}&=F\oplus\bar F,&F&=H^{1,0}(X),&Q_{\mathbb C}(F,F)&=0,&iQ_{\mathbb C}(v,\bar v)&>0\quad(v\in F\setminus0).
 \end{align*}
 
-Let $\mathcal F$ be the tautological rank-$n$ Hodge bundle and $\lambda=\det\mathcal F$ [@Huy05, §3.C, Definition 3.C.5 and Proposition 3.C.10]. The polarization identifies $W_{\mathbb C}/F\cong F^\vee$. A tangent vector to the Lagrangian Grassmannian is a map $F\to W_{\mathbb C}/F$ whose induced bilinear form is symmetric. Consequently
+Let $\mathcal F$ be the tautological rank-$n$ Hodge bundle and $\lambda=\det\mathcal F$ [@Huy05, §3.C, Definition 3.C.5 and Proposition 3.C.10]. The polarization identifies $W_{\mathbb C}/F\cong F^\vee$. A tangent vector to the Lagrangian Grassmannian is a map $F\to W_{\mathbb C}/F$ whose induced bilinear form is @{term:def:form-axioms/symmetric}. Consequently
 
 \begin{align*}
 T_{\mathfrak H_n}&\cong\operatorname{Sym}^2\mathcal F^\vee,&
@@ -147,11 +147,11 @@ A finite-dimensional real *Jordan algebra* is a commutative algebra $(J,\circ)$ 
 C_J&=\{x^2:x\in J\text{ invertible}\}\subset J,
 \end{align*}
 
-which is the component of the invertible elements containing the unit, is a homogeneous self-dual @{term:def:closed-cone/cone}. Conversely, a symmetric @{term:def:closed-cone/cone} together with a base point determines a Euclidean Jordan product. The correspondence respects products and irreducibility [@Viv14, Definition 4.20 and Theorem 4.26]. The associated tube is $J+iC_J\subset J_{\mathbb C}$. This realizes exactly the irreducible Hermitian symmetric [domains]{.other-sense} of tube type [@Viv14, §4.3 and Corollary 4.45].
+which is the component of the invertible elements containing the unit, is a homogeneous self-dual @{term:def:closed-cone/cone}. Conversely, a @{term:def:form-axioms/symmetric} @{term:def:closed-cone/cone} together with a base point determines a Euclidean Jordan product. The correspondence respects products and irreducibility [@Viv14, Definition 4.20 and Theorem 4.26]. The associated tube is $J+iC_J\subset J_{\mathbb C}$. This realizes exactly the irreducible Hermitian symmetric [domains]{.other-sense} of tube type [@Viv14, §4.3 and Corollary 4.45].
 
 | Euclidean Jordan algebra $J$ | @{term:def:closed-cone/initial-cone} $C_J$ | Tube-domain family |
 | --- | --- | --- |
-| $\operatorname{Sym}_n(\mathbb R)$ | Positive definite real symmetric matrices | $III_n$, the Siegel upper half-space |
+| $\operatorname{Sym}_n(\mathbb R)$ | Positive definite real @{term:def:form-axioms/symmetric} matrices | $III_n$, the Siegel upper half-space |
 | $\operatorname{Herm}_n(\mathbb C)$ | Positive definite complex Hermitian matrices | $I_{n,n}$ |
 | $\operatorname{Herm}_n(\mathbb H)$ | Positive definite quaternionic Hermitian matrices | $II_{2n}$ |
 | $\mathbb R\oplus\mathbb R^{n-1}$, the spin factor | A component of the Lorentz @{term:def:closed-cone/cone} | $IV_n$ |
@@ -161,12 +161,12 @@ In the Siegel case this recovers $\operatorname{Sym}_n(\mathbb R)+i\operatorname
 
 ## Marked Dynkin diagrams {#sec-hsd-marked-diagrams}
 
-A simple root is *cominuscule* if it occurs with coefficient one in the expansion of the highest positive root. Its maximal parabolic has abelian unipotent radical. Marking this root on a Dynkin diagram determines the compact dual as a cominuscule homogeneous variety. Its noncompact dual is the corresponding Hermitian symmetric [domain]{.other-sense} [@Viv14, Definition 2.33, Remark 2.34, and Table 5]. The marked roots are:
+A simple root is *cominuscule* if it occurs with coefficient one in the expansion of the highest positive root. Its [maximal]{.other-sense} parabolic has abelian unipotent [radical]{.other-sense}. Marking this root on a Dynkin diagram determines the compact dual as a cominuscule homogeneous variety. Its noncompact dual is the corresponding Hermitian symmetric [domain]{.other-sense} [@Viv14, Definition 2.33, Remark 2.34, and Table 5]. The marked roots are:
 
 | [Domain]{.other-sense} | Complex root diagram | Marked simple root | Compact dual |
 | --- | --- | --- | --- |
 | $I_{p,q}$ | $A_{p+q-1}$ | $\alpha_p$ (or $\alpha_q$ after reversing the chain) | $\operatorname{Gr}_p(\mathbb C^{p+q})$ |
-| $II_n$, $n\geq4$ | $D_n$ | Either fork endpoint, $\alpha_{n-1}$ or $\alpha_n$ | One component of the maximal @{term:def:lattice-isometries/orthogonal} Grassmannian |
+| $II_n$, $n\geq4$ | $D_n$ | Either fork endpoint, $\alpha_{n-1}$ or $\alpha_n$ | One component of the [maximal]{.other-sense} @{term:def:lattice-isometries/orthogonal} Grassmannian |
 | $III_n$, $n\geq2$ | $C_n$ | The long-root endpoint $\alpha_n$ | Lagrangian Grassmannian |
 | $IV_{2m-1}$, $m\geq2$ | $B_m$ | The long-root endpoint $\alpha_1$ | Smooth quadric |
 | $IV_{2m-2}$, $m\geq4$ | $D_m$ | The endpoint opposite the fork, $\alpha_1$ | Smooth quadric |

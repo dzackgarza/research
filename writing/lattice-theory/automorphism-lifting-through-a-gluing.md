@@ -7,7 +7,7 @@
 
 Let @{term:not:discriminant-representation} be the map $\rho_L\colon\Orth(L)\too\Orth(A_L)$, namely the @{term:def:discriminant-rep/bilinear-discriminant-representation} of @def:discriminant-rep.
 For $\varphi\in\Orth(L)$ write $\bar{\varphi}\definedas\rho_L(\varphi)$.
-If $L$ is even, write $\bar{\varphi}_q\definedas\rho_{L,q}(\varphi)\in\Orth(A_{L,q})$.
+If $L$ is @{term:def:even-lattice/even}, write $\bar{\varphi}_q\definedas\rho_{L,q}(\varphi)\in\Orth(A_{L,q})$.
 :::
 
 
@@ -34,13 +34,13 @@ H \arrow[r,hook,"U_{\mathrm{mod}}(h)"'] & A_{M\perp N}^\sharp
 
 The @{term:def:gluing-datum-of-a-pair} is the @{term:def:orthogonal-complement/isotropic} subobject $h$ of $A_{M\perp N}$, whose value module is $W_b(M\perp N)$ of @def:discriminant.
 
-If $L,M,N$ are even, $h$ refines to
+If $L,M,N$ are @{term:def:even-lattice/even}, $h$ refines to
 $h_q\colon(H,0)\injects A_{M\perp N,q}$
 by @thm:nikulin-gluing.
 Equivalently, $h$ is the graph subobject of an isometry
 $\gamma\colon H_M\isoto H_N(-1)$
 between subobjects $H_M\injects A_M$ and $H_N\injects A_N$.
-In the even case, $\gamma$ refines to an isometry of the induced quadratic subobjects after the $(-1)$-twist.
+In the @{term:def:even-lattice/even} case, $\gamma$ refines to an isometry of the induced quadratic subobjects after the $(-1)$-twist.
 :::
 
 ::: {.theorem #thm:automorphism-lifting-criterion title="When a pair of isometries lifts"}
@@ -114,7 +114,7 @@ The discriminant module $A_M^\sharp$ has finite length (@def:module-of-finite-le
 
 ::: {.corollary #cor:gluing-congruence-level title="A congruence level for isometries fixing a nonisotropic vector"}
 
-Let $L$ be a nondegenerate integral @{term:def:lattice/lattice}, $v\in L$ with $v^2\ne0$, and $K=v^{\perp L}$. Let $d$ be the exponent of $L/(\ZZ v\oplus K)$, with $d=1$ when the quotient is trivial. Every $F\in\Orth(K)$ acting identically on $K/dK$ extends uniquely to an isometry of $L$ fixing $v$.
+Let $L$ be a @{term:def:polarization/nondegenerate} integral @{term:def:lattice/lattice}, $v\in L$ with $v^2\ne0$, and $K=v^{\perp L}$. Let $d$ be the exponent of $L/(\ZZ v\oplus K)$, with $d=1$ when the quotient is trivial. Every $F\in\Orth(K)$ acting identically on $K/dK$ extends uniquely to an isometry of $L$ fixing $v$.
 :::
 
 ::: {.proof}
@@ -129,7 +129,7 @@ Both this matrix and the one obtained from $F^{-1}$ are integral, so the extensi
 
 ::: {.example #ex:hyperbolic-plane-gluing-extension title="A complement isometry that fails to extend over the hyperbolic plane"}
 
-In $L=U$ take a hyperbolic basis $p,q$ and put $v=p+2q$. Then $K=\ZZ(p-2q)$ and $L/(\ZZ v\oplus K)\cong\ZZ/4$. The rational isometry fixing $v$ and negating $p-2q$ sends $p$ to $2q$ and $q$ to $p/2$. Thus negation on $K$ fails to extend even though $L$ is unimodular.
+In $L=U$ take a hyperbolic basis $p,q$ and put $v=p+2q$. Then $K=\ZZ(p-2q)$ and $L/(\ZZ v\oplus K)\cong\ZZ/4$. The rational isometry fixing $v$ and negating $p-2q$ sends $p$ to $2q$ and $q$ to $p/2$. Thus negation on $K$ fails to extend [even]{.other-sense} though $L$ is unimodular.
 :::
 
 ::: {.proposition #prop:gluing-lifting-obstruction-sequence title="Exact sequence and obstruction set for gluing extensions"}
@@ -176,7 +176,7 @@ By the pullback in @cor:liftable-automorphisms, $\Stab_\Gamma(h)=\rho_M^{-1}(J_h
 Suppose in addition that $L$ is unimodular.
 Then $H$ is the graph of an isometry $\gamma\colon A_M\isoto A_N(-1)$ defined on all of $A_M$, and $\varphi_M\perp\varphi_N$ extends to $L$ if and only if
 $\bar{\varphi}_N\circ\gamma=\gamma\circ\bar{\varphi}_M$.
-If $L,M,N$ are even, $\gamma$ refines to an isometry $\gamma_q\colon A_{M,q}\isoto A_{N,q}(-1)$.
+If $L,M,N$ are @{term:def:even-lattice/even}, $\gamma$ refines to an isometry $\gamma_q\colon A_{M,q}\isoto A_{N,q}(-1)$.
 :::
 
 ::: {.proof}

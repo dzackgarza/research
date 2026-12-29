@@ -1,6 +1,6 @@
 # Orthogonal complements of lattice embeddings {#sec-lattice-orthogonal-complements}
 
-All @{term:def:lattice/lattices} in this section have symmetric pairing.
+All @{term:def:lattice/lattices} in this section have @{term:def:form-axioms/symmetric} pairing.
 
 For $\iota_v\colon\generators{v}_{\bZ}\injects L$, write $\kappa_v\colon v^{\perp_L}\injects L$ for its right orthogonal-complement @{term:def:kernel-cokernel}.
 When $v$ is @{term:def:isotropic-subspace/isotropic}, $v^{\perp_L}$ is degenerate with nondegenerate reduction $\qty{v^{\perp_L}}^{\mathrm{nd}}$.
@@ -134,7 +134,7 @@ Therefore $N_b(L)=\operatorname{lcm}_{1\leq i\leq n}N_b(L_i)$.
 For $x_i\in L_i^\#$ and $x_j\in L_j^\#$ with $i\ne j$, orthogonality gives $\beta_{L_\bQ}(x_i,x_j)=0$, while the form on the $i$th summand is $u_i\circ\bar{\beta}_{L_i}$.
 This gives the displayed isometry in $\mathcal B_{\bZ,W}$.
 
-If every $L_i$ is even, then for $x_i\in L_i^\#$,
+If every $L_i$ is @{term:def:even-lattice/even}, then for $x_i\in L_i^\#$,
 $$
 q_L\qty{\sum_i x_i}=\sum_i q_{L_i}(x_i)
 $$
@@ -265,8 +265,8 @@ $$
 where the $v$–$v$ block vanishes by isotropy, the $v$–$u$ block vanishes because $u\subseteq M=P^{\perp_L}$, and $G_Q$ is the Gram matrix of the @{term:def:based-module} $\bar u$ of $Q$.
 Since $\det G\neq0$, an element $x=\sum_i\lambda_i v_i$ with $B^{\mathsf T}\lambda=0$ satisfies $\beta_{L_{\bQ}}(x,w_j)=0$ for every $j$, while $\beta_{L_{\bQ}}(x,u)=0$ because $u\subseteq M=P^{\perp_L}$ and $\beta_{L_{\bQ}}(x,v)=0$ by isotropy; then $x$ is @{term:def:orthogonal-complement/orthogonal} to $L_{\bQ}$ and is zero by nondegeneracy, so $\lambda=0$ and $B$ is invertible.
 
-Over $\bQ$, first replace $w_j$ by $w_j-\sum_\ell\qty(G_Q^{-1}C_{\cdot j})_\ell u_\ell$, which is legitimate because $\det G_Q=\pm\disc Q\neq0$. Indeed, on the subspace $W$ the @{term:def:two-witnesses} of the restricted form is $W\cap W^{\perp_{L_{\bQ}}}=W\cap V=V$, since $V\subseteq W$ is totally @{term:def:orthogonal-complement/isotropic}, so the radical of the quotient $Q_{\bQ}=W/V$ is $V/V=0$ and the induced form on $Q_{\bQ}$ is @{term:def:polarization/nondegenerate}. This kills the $u$–$w$ block while preserving the $v$–$u$ and $v$–$v$ blocks.
-Then replace the new $w_j$ by $w_j-\tfrac12\sum_k\qty(B^{-\mathsf T}E'_{\cdot j})_k v_k$, where $E'$ is the resulting $w$–$w$ block; this is legitimate because $B$ is invertible, it kills $E'$ because $E'$ is symmetric, and it does not disturb the other blocks since $V$ is @{term:def:isotropic-subspace/totally-isotropic} and $\beta_{L_{\bQ}}(u,v)=0$.
+Over $\bQ$, first replace $w_j$ by $w_j-\sum_\ell\qty(G_Q^{-1}C_{\cdot j})_\ell u_\ell$, which is legitimate because $\det G_Q=\pm\disc Q\neq0$. Indeed, on the subspace $W$ the @{term:def:two-witnesses} of the restricted form is $W\cap W^{\perp_{L_{\bQ}}}=W\cap V=V$, since $V\subseteq W$ is totally @{term:def:orthogonal-complement/isotropic}, so the @{term:def:two-witnesses} of the quotient $Q_{\bQ}=W/V$ is $V/V=0$ and the induced form on $Q_{\bQ}$ is @{term:def:polarization/nondegenerate}. This kills the $u$–$w$ block while preserving the $v$–$u$ and $v$–$v$ blocks.
+Then replace the new $w_j$ by $w_j-\tfrac12\sum_k\qty(B^{-\mathsf T}E'_{\cdot j})_k v_k$, where $E'$ is the resulting $w$–$w$ block; this is legitimate because $B$ is invertible, it kills $E'$ because $E'$ is @{term:def:form-axioms/symmetric}, and it does not disturb the other blocks since $V$ is @{term:def:isotropic-subspace/totally-isotropic} and $\beta_{L_{\bQ}}(u,v)=0$.
 In the resulting $\bQ$-basis $(v,u,w'')$ the Gram matrix is $\begin{pmatrix}0&B&0\\B^{\mathsf T}&0&0\\0&0&G_Q\end{pmatrix}$ after reordering, so
 $$
 \abs{\det G}=\det(B)^2\,\abs{\det G_Q}.
@@ -323,7 +323,7 @@ $$
 \beta_{A_Q}(y,y')=\beta_{A_L}\qty(\varphi_P(y),\varphi_P(y'))
 \qquad\text{for all } y,y'\in A_Q,
 $$
-and when $L$ is @{term:def:even-lattice/even}, so that $Q$ is even,
+and when $L$ is @{term:def:even-lattice/even}, so that $Q$ is @{term:def:even-lattice/even},
 $$
 q_{A_Q}(y)=q_{A_L}\qty(\varphi_P(y))
 \qquad\text{for all } y\in A_Q .
@@ -383,7 +383,7 @@ $$
 the last equality because $\tilde y,\tilde y'$ represent $y,y'$ in $W/V\supseteq Q_{\bQ}$ and $\beta_{L_{\bQ}}$ vanishes on $V\times V$ and on $W\times V$.
 Passing to $\bQ/\bZ$ gives the displayed identity of discriminant forms.
 
-*The quadratic form.* Let $L$ be even; then $Q=M/P$ is even because the @{term:not:lattice-basic-invariants/norms} of $M$ are @{term:not:lattice-basic-invariants/norms} of $L$.
+*The quadratic form.* Let $L$ be @{term:def:even-lattice/even}; then $Q=M/P$ is @{term:def:even-lattice/even} because the @{term:not:lattice-basic-invariants/norms} of $M$ are @{term:not:lattice-basic-invariants/norms} of $L$.
 Since $\hat y-\tilde y\in V$ is @{term:def:isotropic-subspace/isotropic} and @{term:def:orthogonal-complement/orthogonal} to $\tilde y$, one has $\hat y^2=\tilde y^2$, and $\tilde y^2=y^2$ in $\bQ/2\bZ$ because a change of lift by $V$ leaves the square unchanged.
 Hence $q_{A_L}(\varphi_P(y))=\hat y^2\bmod2\bZ=y^2\bmod2\bZ=q_{A_Q}(y)$.
 
@@ -423,7 +423,7 @@ So the action in item 2 is faithful exactly when $\Stab_{\Orth(L)}(P)\cap\rho_L^
 
 ::: {.corollary #cor:isotropic-reduction-rank-one title="Isotropic reduction along a primitive isotropic vector"}
 
-Let $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$ be integral and let $v\in L$ be @{term:def:primitive-embedding/primitive} and @{term:def:orthogonal-complement/isotropic}, with divisibility $\divisibility_L(v)$ of @def:lattice-divisibility.
+Let $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$ be integral and let $v\in L$ be @{term:def:primitive-embedding/primitive} and @{term:def:orthogonal-complement/isotropic}, with @{term:def:lattice-divisibility/divisibility} $\divisibility_L(v)$ of @def:lattice-divisibility.
 Put $P=\generators{v}_{\bZ}$ and $c\definedas[v/\divisibility_L(v)]\in A_L$.
 Then $N_V=\bZ\,v/\divisibility_L(v)$, $[N_V:P]=\divisibility_L(v)$, $D(P)=\generators{c}$, and $\varphi_P$ of @thm:isotropic-reduction-discriminant is an isometry
 $$

@@ -9,7 +9,7 @@ Write @{term:conv:discriminant-lattice-notation} and $A_{L,q}$ for the bilinear 
 ::: {.definition #def:rank-of-free-module title="Rank of a free module" defines="rank of a free module; rank|rank; ranks; initial-rank|Rank; initial-ranks|Ranks"}
 
 Let $R$ be a nonzero commutative ring with identity.
-Any two @{term:def:based-module/bases} of a free $R$-module have the same cardinality [@Hun74, Ch. IV, Cor. 2.12].
+Any two @{term:def:based-module/bases} of a @{term:def:free-module/free} $R$-module have the same cardinality [@Hun74, Ch. IV, Cor. 2.12].
 This cardinality is the @{term:def:rank-of-free-module/rank} of the free module (@def:free-module) [@Hun74, Ch. IV, Def. 2.8].
 For the zero ring, $R^{(I)}=0$ for every set $I$, so the cardinality of a chosen @{term:def:based-module} is not an invariant of the underlying module.
 :::
@@ -35,7 +35,7 @@ In that case $B=\operatorname{Im}f\oplus\operatorname{Im}\varphi$ and $B\cong A\
 Equivalently, $B=f(A)\oplus C'$ for the submodule $C'=\operatorname{Im}\varphi\cong C$.
 :::
 
-::: {.definition #def:characteristic-of-field title="Characteristic of a field" defines="characteristic of a field; characteristic|characteristic"}
+::: {.definition #def:characteristic-of-field title="Characteristic of a field" defines="characteristic of a field; characteristic|characteristic; initial-characteristic|Characteristic"}
 
 Let $K$ be a field.
 The ring homomorphism $\mathbb Z\to K$, $n\mapsto n\cdot1$, has @{term:def:kernel-cokernel} $n_0\mathbb Z$ for a unique integer $n_0\ge0$.
@@ -62,7 +62,7 @@ For an extension field $E$ of a field $F$, the @{term:def:degree-of-field-extens
 
 Let $k$ be a field.
 An element $\zeta\in k$ with $\zeta^m=1$ for some integer $m\ge1$ is an $m$-th root of unity.
-If $m$ is not divisible by the characteristic of $k$ (@def:characteristic-of-field), the $m$-th roots of unity in an algebraic closure of $k$ form a cyclic @{term:def:group/group} of order $m$, and a generator of it is a @{term:def:primitive-root-of-unity/primitive-m--th-root-of-unity}, that is, an $m$-th root of unity of exact multiplicative order $m$ [@Lan05, Ch. VI, §3].
+If $m$ is not divisible by the @{term:def:characteristic-of-field/characteristic} of $k$ (@def:characteristic-of-field), the $m$-th roots of unity in an algebraic closure of $k$ form a cyclic @{term:def:group/group} of order $m$, and a generator of it is a @{term:def:primitive-root-of-unity/primitive-m--th-root-of-unity}, that is, an $m$-th root of unity of exact multiplicative order $m$ [@Lan05, Ch. VI, §3].
 :::
 
 ::: {.definition #def:maximal-real-subfield-cyclotomic title="Maximal real subfield of a cyclotomic field" defines="maximal real subfield of a cyclotomic field; maximal totally real subfield of a cyclotomic field; k-plus|$K^+$; maximal-real-subfield|maximal real subfield"}
@@ -106,7 +106,7 @@ The @{term:def:coble-discriminant-forms/discriminant-generator-length} of a @{te
 
 ::: {.proposition #prop:discriminant-nondegenerate title="Nondegeneracy and polarization of discriminant forms"}
 
-For a symmetric nondegenerate integral @{term:def:lattice/lattice} $L$, the @{term:def:discriminant/bilinear-discriminant-form} $A_L$ is @{term:def:polarization/nondegenerate}, by @prop:metric-mixed-biduality and @thm:metric-discriminant-perfect-linking.
+For a @{term:def:form-axioms/symmetric} @{term:def:polarization/nondegenerate} integral @{term:def:lattice/lattice} $L$, the @{term:def:discriminant/bilinear-discriminant-form} $A_L$ is @{term:def:polarization/nondegenerate}, by @prop:metric-mixed-biduality and @thm:metric-discriminant-perfect-linking.
 For @{term:def:even-lattice/even} $L$, the quadratic refinement $A_{L,q}$ has bilinearization given by postcomposition of $\bar{\beta}_L$ with
 $$
 d_L\colon
@@ -120,7 +120,7 @@ Thus $b_{q_L}=d_L\circ\bar{\beta}_L$.
 :::
 
 ::: {.proof}
-Nondegeneracy is discriminant-pairing duality for the nondegenerate form on $L_\QQ$ [@Nik80, §1.1].
+Nondegeneracy is discriminant-pairing duality for the @{term:def:polarization/nondegenerate} form on $L_\QQ$ [@Nik80, §1.1].
 For $x,y\in L^\#$,
 $$
 q_L\qty{\pi_L(x+y)}
@@ -149,7 +149,7 @@ $$
 :::
 
 ::: {.proof}
-The first two @{term:def:isomorphism-of-objects/isomorphisms} follow by applying the metric-dual @{term:def:pullback-square} of @def:metric-dual to the orthogonal-sum and twist functors of @def:form-twist.
+The first two @{term:def:isomorphism-of-objects/isomorphisms} follow by applying the metric-dual @{term:def:pullback-square} of @def:metric-dual to the orthogonal-sum and @{term:def:form-twist} functors of @def:form-twist.
 The determinant of the twisted adjoint (@def:polarization) is $m^{\rank L}$ times the determinant of the original adjoint, which gives the discriminant identity.
 :::
 
@@ -157,8 +157,8 @@ The determinant of the twisted adjoint (@def:polarization) is $m^{\rank L}$ time
 
 ::: {.definition #def:spinor-genus-partition title="Spinor genera" defines="$V$; a-k-f|$\mathbb A_{K,f}$; widehat-r|$\widehat R$; widehat-l|$\widehat L$; v-a-f|$V_{\mathbb A_f}$; spinornorm-a-f|$\spinornorm_{\mathbb A_f}$; adelic spinor kernel; theta-a-f-v|$\Theta_{\mathbb A_f}(V)$; spinor genus; spin-gen-l|$\operatorname{SpinGen}(L)$"}
 
-Let $R$ be the ring of integers of a global field $K$ of characteristic different from $2$, let
-$L\in\mathbf{Lat}_R^{\mathrm{nd}}$ have symmetric pairing, and put $V\definedas L\tensor_RK$.
+Let $R$ be the ring of integers of a global field $K$ of @{term:def:characteristic-of-field/characteristic} different from $2$, let
+$L\in\mathbf{Lat}_R^{\mathrm{nd}}$ have @{term:def:form-axioms/symmetric} pairing, and put $V\definedas L\tensor_RK$.
 Write $v\nmid\infty$ for places corresponding to primes of $R$ and $\mathbb A_{K,f}$ for the restricted product at these places.
 Write
 $$
@@ -181,7 +181,7 @@ $$
 \definedas
 \ker\qty{\spinornorm_{\mathbb A_f}\vert_{\SO(V_{\mathbb A_f})}}.
 $$
-Equivalently this is the @{term:def:kernel-cokernel} of the ordinary spinor @{term:def:spinor-norm/norm} on the special orthogonal group: a determinant-one local isometry is a product of an even number of @{term:def:reflection-in-a-vector/reflections} by Cartan--Dieudonné, so the factors $-1/2$ in the normalized @{term:def:reflection-in-a-vector/reflection} @{term:not:lattice-basic-invariants/norms} multiply to a square. In particular, $\Theta_{\mathbb A_f}(V)$ is normal in $\Orth(V_{\mathbb A_f})$, being the intersection of the @{term:def:kernel-cokernel/kernels} of two homomorphisms. The full normalized @{term:def:kernel-cokernel} of @def:spinor-norm need not lie in the special orthogonal group. For the classical rational case see [@Man15, Definition 1.1(3), p. 3].
+Equivalently this is the @{term:def:kernel-cokernel} of the [ordinary]{.other-sense} spinor @{term:def:spinor-norm/norm} on the special orthogonal group: a determinant-one local isometry is a product of an [even]{.other-sense} number of @{term:def:reflection-in-a-vector/reflections} by Cartan--Dieudonné, so the factors $-1/2$ in the normalized @{term:def:reflection-in-a-vector/reflection} @{term:not:lattice-basic-invariants/norms} multiply to a square. In particular, $\Theta_{\mathbb A_f}(V)$ is normal in $\Orth(V_{\mathbb A_f})$, being the intersection of the @{term:def:kernel-cokernel/kernels} of two homomorphisms. The full normalized @{term:def:kernel-cokernel} of @def:spinor-norm need not lie in the special orthogonal group. For the classical rational case see [@Man15, Definition 1.1(3), p. 3].
 For $M\in\operatorname{Gen}(L)$, the integral local isometries of @def:genus give isometries of the rational spaces at all places. By Hasse--Minkowski ([Yihang Zhu, Algebraic Number Theory (II), Theorem 3.3.1, p. 75](https://yhzhumath.github.io/ANT2.pdf)), identify $M\tensor_R K$ isometrically with $V$.
 Under this identification regard $M$ and $L$ as full @{term:def:lattice/lattices} in $V$. Clearing denominators in both inclusions gives $0\ne a\in R$ with $aL\subset M\subset a^{-1}L$. At primes not dividing $a$ their completions agree. At every remaining prime use the $R_v$-linear isometry of @def:genus and extend scalars to $K_v$; at other primes use the identity. These maps form a finite adelic isometry $\alpha\in\Orth(V_{\mathbb A_f})$ satisfying
 $\alpha(\widehat L)=\widehat M$.
@@ -194,7 +194,7 @@ $$
 \Theta_{\mathbb A_f}(V)\,
 \Orth(\widehat L).
 $$
-Since $\Theta_{\mathbb A_f}(V)$ is normal, $\Orth(V)\Theta_{\mathbb A_f}(V)$ is a subgroup of $\Orth(V_{\mathbb A_f})$. Its @{term:def:group-orbit/orbits} on @{term:def:lattice/lattices} in the genus give an @{term:def:equivalence-relation} containing integral isometry. Thus the ordinary spinor genera partition $\Cl(L)$; their set is denoted $\operatorname{SpinGen}(L)$. In the ordinary (rather than proper) class problem the two outer factors remain full orthogonal groups, even though the middle factor consists of determinant-one isometries at every finite place.
+Since $\Theta_{\mathbb A_f}(V)$ is normal, $\Orth(V)\Theta_{\mathbb A_f}(V)$ is a subgroup of $\Orth(V_{\mathbb A_f})$. Its @{term:def:group-orbit/orbits} on @{term:def:lattice/lattices} in the genus give an @{term:def:equivalence-relation} containing integral isometry. Thus the [ordinary]{.other-sense} spinor genera partition $\Cl(L)$; their set is denoted $\operatorname{SpinGen}(L)$. In the [ordinary]{.other-sense} (rather than proper) class problem the two outer factors remain full orthogonal groups, [even]{.other-sense} though the middle factor consists of determinant-one isometries at every finite place.
 :::
 
 ::: {.proposition #prop:spinor-genus-representative-independent title="The spinor genus does not depend on the adelic representative"}
@@ -217,11 +217,11 @@ Let $L$ and $M$ have Gram matrices $\operatorname{diag}(1,55)$ and $\operatornam
 
 ::: {.proof}
 
-For every odd prime $p$, the matrix
+For every [odd]{.other-sense} prime $p$, the matrix
 $$
 P=\frac14\begin{pmatrix}1&-11\\1&5\end{pmatrix}
 $$
-belongs to $\operatorname{SL}_2(\ZZ_p)$ and satisfies $P^{\mathsf T}\operatorname{diag}(5,11)P=\operatorname{diag}(1,55)$. For $p=2$, the unit $-43/5$ is congruent to $1$ modulo $8$ and hence is a square in $\ZZ_2$: starting with an odd square root modulo $8$, a root modulo $2^n$ for $n\ge3$ can be adjusted by $2^{n-1}$ to obtain a root modulo $2^{n+1}$, since the change in its square is $2^n$ modulo $2^{n+1}$. The resulting sequence converges in $\ZZ_2$. Choose $a\in\ZZ_2$ with $a^2=-43/5$. Then
+belongs to $\operatorname{SL}_2(\ZZ_p)$ and satisfies $P^{\mathsf T}\operatorname{diag}(5,11)P=\operatorname{diag}(1,55)$. For $p=2$, the unit $-43/5$ is congruent to $1$ modulo $8$ and hence is a square in $\ZZ_2$: starting with an [odd]{.other-sense} square root modulo $8$, a root modulo $2^n$ for $n\ge3$ can be adjusted by $2^{n-1}$ to obtain a root modulo $2^{n+1}$, since the change in its square is $2^n$ modulo $2^{n+1}$. The resulting sequence converges in $\ZZ_2$. Choose $a\in\ZZ_2$ with $a^2=-43/5$. Then
 $$
 Q=\begin{pmatrix}a&-22\\2&5a\end{pmatrix}
 $$
@@ -232,14 +232,14 @@ has determinant $5a^2+44=1$ and satisfies $Q^{\mathsf T}\operatorname{diag}(5,11
 ::: {.example #ex:rank16-genus-spinor-partition title="A rank-16 genus and its spinor partition"}
 
 Let $L_{16}\definedas E_8^{\perp2}$.
-Under @conv:root-sign, $L_{16}$ and $D_{16}^+$ are the two negative-definite even @{term:def:unimodular/unimodular-lattices} of @{term:def:rank-of-free-module/rank} $16$ up to isometry: this is the $(-1)$-twist of the classical rank-$16$ classification [@CS10, Table 2.2], with $D_{16}^+$ as in @def:plus-construction.
+Under @conv:root-sign, $L_{16}$ and $D_{16}^+$ are the two negative-definite @{term:def:even-lattice/even} @{term:def:unimodular/unimodular-lattices} of @{term:def:rank-of-free-module/rank} $16$ up to isometry: this is the $(-1)$-twist of the classical rank-$16$ classification [@CS10, Table 2.2], with $D_{16}^+$ as in @def:plus-construction.
 Hence
 $$
 \Cl(L_{16})
 =
 \theset{[E_8^{\perp2}],[D_{16}^+]}.
 $$
-The genus of an even unimodular $\bZ$-lattice is a single spinor genus [@CS10, Ch. 15], so
+The genus of an @{term:def:even-lattice/even} unimodular $\bZ$-lattice is a single spinor genus [@CS10, Ch. 15], so
 $$
 \operatorname{SpinGen}(L_{16})
 =
@@ -254,7 +254,7 @@ For $R=\bZ$, every @{term:def:spinor-genus-partition/spinor-genus} of an @{term:
 
 ::: {.proof}
 
-Apply Eichler's theorem for nondegenerate indefinite integral quadratic forms in at least three variables [@CS10, Ch. 15, Thm. 14]; see also [@Man15, §1.2, p. 4]. Its ordinary @{term:def:spinor-genus-partition/spinor-genus} is defined using the special-orthogonal spinor @{term:def:kernel-cokernel}, as in @def:spinor-genus-partition, and the conclusion concerns ordinary integral isometry classes. The normalization of the @{term:def:reflection-in-a-vector/reflection} @{term:not:lattice-basic-invariants/norms} does not change their restriction to determinant-one isometries, as proved in that definition.
+Apply Eichler's theorem for @{term:def:polarization/nondegenerate} indefinite integral quadratic forms in at least three variables [@CS10, Ch. 15, Thm. 14]; see also [@Man15, §1.2, p. 4]. Its [ordinary]{.other-sense} @{term:def:spinor-genus-partition/spinor-genus} is defined using the special-orthogonal spinor @{term:def:kernel-cokernel}, as in @def:spinor-genus-partition, and the conclusion concerns [ordinary]{.other-sense} integral isometry classes. The normalization of the @{term:def:reflection-in-a-vector/reflection} @{term:not:lattice-basic-invariants/norms} does not change their restriction to determinant-one isometries, as proved in that definition.
 :::
 ## Mass
 
@@ -287,7 +287,7 @@ $$
 
 ::: {.theorem #thm:milgram title="Milgram's formula"}
 
-Let $L$ be a nondegenerate (@def:polarization) even lattice (@def:even-lattice) of @{term:def:signature} $(n_+,n_-)$.
+Let $L$ be a @{term:def:polarization/nondegenerate} even lattice (@def:even-lattice) of @{term:def:signature} $(n_+,n_-)$.
 Then
 $$
 \operatorname{Br}(A_{L,q})
@@ -305,7 +305,7 @@ This is Milgram's theorem [@MH73, Ch. II §5, Rem. 2], proved in Appendix 4 of t
 
 ::: {.corollary #cor:primitive-complement-signature title="Signature congruence for primitive complements"}
 
-Let $\iota\colon S\injects\Lambda$ be a primitive embedding into an even @{term:def:unimodular/unimodular-lattice}, and let $\kappa\colon T\injects\Lambda$ represent its orthogonal complement.
+Let $\iota\colon S\injects\Lambda$ be a primitive embedding into an @{term:def:even-lattice/even} @{term:def:unimodular/unimodular-lattice}, and let $\kappa\colon T\injects\Lambda$ represent its orthogonal complement.
 The gluing construction of @cons:embedding-gluing-data gives an isometry $A_{S,q}\isoto A_{T,q}(-1)$.
 Hence
 $$
@@ -319,5 +319,5 @@ and @thm:milgram gives $\signature{S}+\signature{T}\equiv0\pmod8$.
 
 ::: {.proof}
 
-The restricted form on $S_{\bR}$ is nondegenerate, hence perfect. Applying @thm:orthogonal-decomposition after extension of scalars gives $\Lambda_{\bR}\cong S_{\bR}\perp T_{\bR}$, so @{term:def:signature/signatures} add by @def:signature. The discriminant-form anti-isometry from @cons:embedding-gluing-data and @thm:milgram give the stated congruence.
+The restricted form on $S_{\bR}$ is @{term:def:polarization/nondegenerate}, hence @{term:def:polarization/perfect}. Applying @thm:orthogonal-decomposition after extension of scalars gives $\Lambda_{\bR}\cong S_{\bR}\perp T_{\bR}$, so @{term:def:signature/signatures} add by @def:signature. The discriminant-form anti-isometry from @cons:embedding-gluing-data and @thm:milgram give the stated congruence.
 :::

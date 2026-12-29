@@ -45,7 +45,7 @@ and specified base points before the homotopy @{term:def:fiber-over-point/fibre}
 $$
 Q^0(C,D)=*\times_{Q(C,C)\times Q(D,D)}Q(C,D)
 $$
-can be formed. Composition by itself does not define those maps from a single $C\to D$ equivalence; inverse data, their action on @{term:def:cells/morphisms}, and coherent descent have to be supplied. Even after supplying them, a point of $Q^0(C,C)$ does not prove that this space is contractible.
+can be formed. Composition by itself does not define those maps from a single $C\to D$ equivalence; inverse data, their action on @{term:def:cells/morphisms}, and coherent descent have to be supplied. [Even]{.other-sense} after supplying them, a point of $Q^0(C,C)$ does not prove that this space is contractible.
 
 ::: {.proposition #prop:equality-double-quotient-inertia title="The double quotient retains an automorphism stabilizer"}
 For a nontrivial discrete @{term:def:group/group} $G$, acting on itself by $(b,a)\cdot f=bfa^{-1}$, the quotient $G\mathbin{/\mkern-6mu/}(G\times G)$ is equivalent to $BG$, not to a point.
@@ -58,7 +58,7 @@ For a discrete two-element category $C$, the equivalence functors form $G=S_2$. 
 :::
 
 ::: {.question #qst:equality-construction title="Can the intended canonical-identification predicate be constructed?"}
-For a fixed formal equality notion $\operatorname{Eq}$, which identification spaces, endpoint automorphism groups, quotient models and coherent endpoint maps make the predicate $Q^0(C,D)\simeq *$ reflexive, symmetric and transitive, with a comparison
+For a fixed formal equality notion $\operatorname{Eq}$, which identification spaces, endpoint automorphism groups, quotient models and coherent endpoint maps make the predicate $Q^0(C,D)\simeq *$ reflexive, @{term:def:form-axioms/symmetric} and transitive, with a comparison
 $$
 \qty{Q^0(C,D)\simeq *}\simeq\operatorname{Eq}(C,D)?
 $$
@@ -81,7 +81,7 @@ $$
 The predicate $P_W$ asserts existence of an equivalence over $W$; its comparison with the canonical-identification predicate is part of @qst:equality-construction.
 
 ::: {.proposition #prop:slice-equivalence-predicate title="The fixed-base existence predicate is an equivalence relation"}
-The proposition $P_W$ is reflexive, symmetric and transitive.
+The proposition $P_W$ is reflexive, @{term:def:form-axioms/symmetric} and transitive.
 :::
 
 ::: {.proof}

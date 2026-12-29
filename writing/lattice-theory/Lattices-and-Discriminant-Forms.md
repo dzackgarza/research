@@ -41,9 +41,9 @@ since $\bR$ is flat over $\bZ$.
 
 
 
-::: {.definition #def:even-lattice title="Even lattices" defines="even lattice; plural|even lattices; initial|Even lattice; symbol|$\mathbf{EvenLat}_R$; even|even"}
+::: {.definition #def:even-lattice title="Even lattices" defines="even lattice; plural|even lattices; initial|Even lattice; symbol|$\mathbf{EvenLat}_R$; even|even; initial-even|Even"}
 
-An $R$-lattice $L$ is an @term:def:even-lattice when $\beta_L$ is even in the sense of @def:even-bilinear-form.
+An $R$-lattice $L$ is an @term:def:even-lattice when $\beta_L$ is [even]{.other-sense} in the sense of @def:even-bilinear-form.
 Write $\mathbf{EvenLat}_R\hookrightarrow\mathbf{Lat}_R$ for the corresponding @{term:def:property-structure-stuff/replete-full-subcategory}.
 :::
 
@@ -53,7 +53,7 @@ Write $\mathbf{EvenLat}_R\hookrightarrow\mathbf{Lat}_R$ for the corresponding @{
 
 ::: {.definition #def:signature-subcategories title="Signature subcategories" defines="signature subcategory; lat-r-underline-s|$\mathbf{Lat}_R^{\underline s}$; def-b-z-plus|$\mathbf{Def}_{\bZ}^{+}$; def-b-z-2|$\mathbf{Def}_{\bZ}$; indef-b-z|$\mathbf{Indef}_{\bZ}$; hyp-b-z|$\mathbf{Hyp}_{\bZ}$; mathbf-def-bz|$\mathbf{Def}_{\bZ}^{-}$"}
 
-For a @{term:def:signature} tuple $\underline s=(s_\sigma)_{\sigma\in\Sigma_\infty(R)}$ of @def:signature, let the @{term:def:signature-subcategories} @{term:def:signature-subcategories/lat-r-underline-s} of $\mathbf{Lat}_R$ be the @{term:def:property-structure-stuff/replete-full-subcategory} of symmetric @{term:def:lattice/lattices} with @{term:def:signature} tuple $\underline s$.
+For a @{term:def:signature} tuple $\underline s=(s_\sigma)_{\sigma\in\Sigma_\infty(R)}$ of @def:signature, let the @{term:def:signature-subcategories} @{term:def:signature-subcategories/lat-r-underline-s} of $\mathbf{Lat}_R$ be the @{term:def:property-structure-stuff/replete-full-subcategory} of @{term:def:form-axioms/symmetric} @{term:def:lattice/lattices} with @{term:def:signature} tuple $\underline s$.
 
 For $R=\bZ$, define
 $$
@@ -82,7 +82,7 @@ $$
 \hookrightarrow
 \mathbf{Indef}_{\bZ}.
 $$
-The twist functor of @def:form-twist restricts to
+The @{term:def:form-twist} functor of @def:form-twist restricts to
 $$
 (-)(-1)\colon
 \mathbf{Def}_{\bZ}^{+}
@@ -164,7 +164,7 @@ For $R=\ZZ$ the quotient $A_L^\sharp=L^\#/L$ is the @{term:def:metric-dual/discr
 :::
 
 ::: {.proposition #prop:metric-mixed-biduality title="Left and right metric duals and their perfect linking pairing"}
-Let $(V,b)$ be a finite-dimensional nondegenerate bilinear space over $K$, and $P\subset V$ a full finite projective $R$-lattice, without an integrality assumption on the restriction. Define
+Let $(V,b)$ be a finite-dimensional @{term:def:polarization/nondegenerate} bilinear space over $K$, and $P\subset V$ a full finite projective $R$-lattice, without an integrality assumption on the restriction. Define
 $$
 D_\ell(P)=\{x:b(x,P)\subset R\},\qquad
 D_r(P)=\{y:b(P,y)\subset R\}.
@@ -178,20 +178,20 @@ $$
 (D_\ell(L)/L)\times(D_r(L)/L)\longrightarrow K/R,\qquad
 (\bar x,\bar y)\longmapsto b(x,y)+R.
 $$
-For symmetric $b$, the two duals agree, so $(L^\#)^\#=L$ and this is the usual discriminant self-pairing.
+For @{term:def:form-axioms/symmetric} $b$, the two duals agree, so $(L^\#)^\#=L$ and this is the usual discriminant self-pairing.
 :::
 
 ::: {.proof}
-The left adjoint identifies $D_\ell(P)$ with $P^*=\operatorname{Hom}_R(P,R)$. An element of $D_rD_\ell(P)$ gives an integral functional on $P^*$ by $f\mapsto f_K(x)$. Finite projectivity identifies $P^{**}$ with $P$ (prove this first for finite free modules and then take direct summands); these functionals separate points in $V$. This proves the first identity, and exchanging arguments proves the other. Both mixed terms in the pairing are integral by definition, so it descends. The two radicals vanish by these identities. Each quotient is finite length, and torsion duality [preserves]{.other-sense} its local lengths by @prop:torsion-duality-exact. The two injections into the opposite dual therefore force equal lengths and are @{term:def:isomorphism-of-objects/isomorphisms}. Symmetry identifies the two constructions. These are identities in the fixed rational space, not just abstract module @{term:def:isomorphism-of-objects/isomorphisms}.
+The left adjoint identifies $D_\ell(P)$ with $P^*=\operatorname{Hom}_R(P,R)$. An element of $D_rD_\ell(P)$ gives an integral functional on $P^*$ by $f\mapsto f_K(x)$. Finite projectivity identifies $P^{**}$ with $P$ (prove this first for finite free modules and then take direct summands); these functionals separate points in $V$. This proves the first identity, and exchanging arguments proves the other. Both mixed terms in the pairing are integral by definition, so it descends. The two @{term:def:two-witnesses/radicals} vanish by these identities. Each quotient is finite length, and torsion duality [preserves]{.other-sense} its local lengths by @prop:torsion-duality-exact. The two injections into the opposite dual therefore force equal lengths and are @{term:def:isomorphism-of-objects/isomorphisms}. Symmetry identifies the two constructions. These are identities in the fixed rational space, not just abstract module @{term:def:isomorphism-of-objects/isomorphisms}.
 :::
 
 ::: {.example #ex:nonsymmetric-discriminant-descent title="Evenness does not supply a discriminant self-pairing"}
 For $L=\mathbb Z^2$ and $b(x,y)=x^{\mathsf T}Gy$ with
-$G=\qty{\begin{smallmatrix}2&2\\0&4\end{smallmatrix}}$, the form is nondegenerate and has even diagonal on $L$. But
+$G=\qty{\begin{smallmatrix}2&2\\0&4\end{smallmatrix}}$, the form is @{term:def:polarization/nondegenerate} and has @{term:def:even-lattice/even} diagonal on $L$. But
 $$
 D_\ell(L)=\mathbb Z(1/2,-1/4)+\mathbb Z(0,1/4).
 $$
-Put $c=(0,1/4)$. Then $b(c,L)\subset\mathbb Z$ while $b(e_1,c)=1/2$. Thus the self-pairing on $D_\ell(L)/L$ does not descend modulo $\mathbb Z$. Its diagonal changes by $b(c+e_1,c+e_1)-b(c,c)=5/2$, so it does not descend modulo $2\mathbb Z$ either. The mixed pairing in @prop:metric-mixed-biduality remains perfect; the symmetric construction below has a different [domain]{.other-sense}.
+Put $c=(0,1/4)$. Then $b(c,L)\subset\mathbb Z$ while $b(e_1,c)=1/2$. Thus the self-pairing on $D_\ell(L)/L$ does not descend modulo $\mathbb Z$. Its diagonal changes by $b(c+e_1,c+e_1)-b(c,c)=5/2$, so it does not descend modulo $2\mathbb Z$ either. The mixed pairing in @prop:metric-mixed-biduality remains @{term:def:polarization/perfect}; the [symmetric]{.other-sense} construction below has a different [domain]{.other-sense}.
 :::
 
 ::: {.definition #def:unimodular title="$I$-modular and unimodular lattices" defines="$I$-modular lattice; mod-lat-r-i|$\mathbf{ModLat}_{R,I}$; unimodular lattice; unimod-r|$\mathbf{Unimod}_R$; unimodular-lattices|unimodular lattices; i--modular|$I$-modular"}
@@ -208,7 +208,7 @@ For $I=R$ set $\mathbf{Unimod}_R\definedas\mathbf{ModLat}_{R,R}$.
 
 ::: {.definition #def:discriminant title="Bilinear and quadratic discriminant forms" defines="$j_{b,L}$; iota-l|$\boldsymbol\iota_L$; bilinear discriminant form; a-l|$A_L$; bar-beta-l|$\bar{\beta}_L$; j-l|$J_L$; q-l|$q_L$; quadratic discriminant form; a-l-q|$A_{L,q}$; quadratic-discriminant-forms|quadratic discriminant forms; isotropic subgroup; isotropic; isotropic class; isotropic subgroups; totally isotropic"}
 
-Let $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$ be integral and symmetric. This is the classical [domain]{.other-sense} of [@Huy16, Chapter 14, §0.1]; the general bilinear [domain]{.other-sense} uses @prop:metric-mixed-biduality.
+Let $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$ be integral and @{term:def:form-axioms/symmetric}. This is the classical [domain]{.other-sense} of [@Huy16, Chapter 14, §0.1]; the general bilinear [domain]{.other-sense} uses @prop:metric-mixed-biduality.
 Let $N_b(L)=\exp\qty{A_L^\sharp}$ be the @{term:def:lattice-level/bilinear-denominator} of @def:lattice-level.
 The restricted pairing has value module $\tfrac1{N_b(L)}\bZ$:
 $$
@@ -279,7 +279,7 @@ A_{L,q}
 \definedas
 \qty{A_L^\sharp,\tfrac2{N_q(L)}\bZ/J_L,q_L}.
 $$
-Descent follows from $b(x+z,x+z)-b(x,x)=2b(x,z)+b(z,z)\in J_L$ for $z\in L$. If $L$ is even, $J_L=2\mathbb Z$, giving the usual even quadratic discriminant form [@Nik80, §1.1]. If $L$ is odd, $J_L=\mathbb Z$ and this diagonal modulo $\mathbb Z$ has polarization $2\bar b$, not $\bar b$. It is not a choice of quadratic refinement with polar form $\bar b$, and need not be nondegenerate as a quadratic object. The natural-refinement obstruction is @prop:odd-discriminant-refinement-obstruction.
+Descent follows from $b(x+z,x+z)-b(x,x)=2b(x,z)+b(z,z)\in J_L$ for $z\in L$. If $L$ is @{term:def:even-lattice/even}, $J_L=2\mathbb Z$, giving the usual @{term:def:even-bilinear-form/even} quadratic discriminant form [@Nik80, §1.1]. If $L$ is @{term:def:odd-lattice/odd}, $J_L=\mathbb Z$ and this diagonal modulo $\mathbb Z$ has polarization $2\bar b$, not $\bar b$. It is not a choice of quadratic refinement with polar form $\bar b$, and need not be @{term:def:polarization/nondegenerate} as a quadratic object. The natural-refinement obstruction is @prop:odd-discriminant-refinement-obstruction.
 
 For the quadratic discriminant form, an @{term:def:discriminant/isotropic-class} is a class $c$ with $q_L(c)=0$. A subgroup $H$ is an @{term:def:discriminant/isotropic-subgroup} if every class in it is @{term:def:discriminant/isotropic}. For the bilinear discriminant form alone, isotropy of $H$ means that the pairing vanishes on $H\times H$.
 :::
@@ -288,7 +288,7 @@ For the quadratic discriminant form, an @{term:def:discriminant/isotropic-class}
 
 The @{term:def:discbil/discriminant-bilinear-forms} are the objects of
 $\mathbf{BilMod}_{\bZ}$ isomorphic to $A_L$ for some
-symmetric integral $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$.
+@{term:def:form-axioms/symmetric} integral $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$.
 Write
 $$
 \mathbf{DiscBil}_{\bZ}^{\simeq}
@@ -301,12 +301,12 @@ for the full subgroupoid spanned by these @{term:def:kernel-cokernel/cokernels}.
 ::: {.definition #def:discquad title="Discriminant quadratic forms" defines="discriminant quadratic form; disc-quad-b-z-simeq|$\mathbf{DiscQuad}_{\bZ}^{\simeq}$; discriminant-quadratic-forms|discriminant quadratic forms"}
 
 The @{term:def:discquad/discriminant-quadratic-forms} are the objects isomorphic to
-$A_{L,q}$ for some symmetric integral $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$, with the even/odd coefficient and polarization conventions in @def:discriminant.
+$A_{L,q}$ for some @{term:def:form-axioms/symmetric} integral $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$, with the @{term:def:even-lattice/even}/@{term:def:odd-lattice/odd} coefficient and polarization conventions in @def:discriminant.
 Their bilinearizations are $\operatorname{polar}(A_{L,q})$ in the sense of @def:polarization-functors.
 Write $\mathbf{DiscQuad}_{\bZ}^{\simeq}$ for their full subgroupoid in the groupoid of quadratic modules fibred over their value modules.
 :::
 
-Write $\mathbf{Lat}_{\bZ,\mathrm{sym}}^{\mathrm{nd}}$ for the full subcategory of symmetric integral nondegenerate @{term:def:lattice/lattices}. The two constructions are functors on its core: an integral isometry transports the metric dual, the two denominator ideals and the descended forms, and this transport respects composition.
+Write $\mathbf{Lat}_{\bZ,\mathrm{sym}}^{\mathrm{nd}}$ for the full subcategory of @{term:def:form-axioms/symmetric} integral @{term:def:polarization/nondegenerate} @{term:def:lattice/lattices}. The two constructions are functors on its core: an integral isometry transports the metric dual, the two denominator ideals and the descended forms, and this transport respects composition.
 $$
 \begin{aligned}
 \qty{\mathbf{Lat}_{\bZ,\mathrm{sym}}^{\mathrm{nd}}}^{\simeq}
@@ -345,7 +345,7 @@ The condition defines a @{term:def:property-structure-stuff/replete-full-subcate
 :::
 
 ::: {.definition #def:lattice-coparity title="Coparity of an even 2-elementary lattice" defines="coparity; delta-l|$\delta(L)$"}
-Let $L$ be a symmetric even $2$-elementary @{term:def:lattice/lattice} (@def:p-elementary).
+Let $L$ be a @{term:def:form-axioms/symmetric} @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} (@def:p-elementary).
 Let $j_{q,L}\colon W_q(L)\injects\bQ/2\bZ$ be the coefficient inclusion of @def:discriminant. The @{term:def:lattice-coparity} is $\delta(L)=0$ when the @{term:def:codomain-of-a-map/image} of the composite $j_{q,L}\circ q_L$ lies in the canonical submodule $\bZ/2\bZ\injects\bQ/2\bZ$, and define $\delta(L)=1$ otherwise.
 Equivalently, $\delta(L)=0$ when the submodule generated by the values of $j_{q,L}\circ q_L$ is contained in $\bZ/2\bZ$: containment of the generators is equivalent to containment of their span.
 :::
@@ -372,7 +372,7 @@ Hence $A_{A_3}^\sharp$ has exponent $4$, whereas a $2$-elementary $\bZ$-module h
 
 ::: {.definition #def:two-witnesses title="Radical and coradical" defines="radical; radic-m|$\radic(M)$; coradical; corad-b-m|$\operatorname{corad}_b(M)$; coradicals|coradicals; radicals|radicals"}
 
-For a symmetric bilinear form $b$ on a @{term:def:finitely-generated-projective-module} $R$-module $M$, define its @{term:def:two-witnesses} and coradical by the @{term:def:exact-complex/exact} sequence in $R\text{-}\mathbf{Mod}$
+For a @{term:def:form-axioms/symmetric} bilinear form $b$ on a @{term:def:finitely-generated-projective-module} $R$-module $M$, define its @{term:def:two-witnesses} and @{term:def:two-witnesses/coradical} by the @{term:def:exact-complex/exact} sequence in $R\text{-}\mathbf{Mod}$
 $$
 0
 \too
@@ -390,13 +390,13 @@ $$
 
 ::: {.remark #rmk:radical-nondegenerate-perfect title="Radical, nondegeneracy and perfectness"}
 
-By @def:polarization, $b$ is nondegenerate exactly when $\radic(M)=0$, and perfect exactly when $\radic(M)=0=\operatorname{corad}_b(M)$.
+By @def:polarization, $b$ is @{term:def:polarization/nondegenerate} exactly when $\radic(M)=0$, and @{term:def:polarization/perfect} exactly when $\radic(M)=0=\operatorname{corad}_b(M)$.
 :::
 
 
 ::: {.theorem #thm:radical-splits title="The radical splits off"}
 
-Let $R$ be a Dedekind [domain]{.other-sense}, let $M$ be a @{term:def:finitely-generated-projective-module} $R$-module, and let $b$ be a symmetric $R$-valued bilinear form on $M$.
+Let $R$ be a Dedekind [domain]{.other-sense}, let $M$ be a @{term:def:finitely-generated-projective-module} $R$-module, and let $b$ be a @{term:def:form-axioms/symmetric} $R$-valued bilinear form on $M$.
 Let
 $$
 \rho_M\colon\radic(M)\injects M,
@@ -424,7 +424,7 @@ $$
 \isoto
 M
 $$
-is an @{term:def:isomorphism-of-objects/isomorphism} of $R$-valued bilinear modules, where the radical summand carries the zero $R$-valued form.
+is an @{term:def:isomorphism-of-objects/isomorphism} of $R$-valued bilinear modules, where the @{term:def:two-witnesses} summand carries the zero $R$-valued form.
 :::
 
 ::: {.proof}
@@ -558,7 +558,7 @@ C_L
 \isoto
 A_L^\sharp.
 $$
-When $b$ is symmetric, $C_L=\operatorname{corad}_b(L)$ by @def:two-witnesses. For $R=\bZ$ and symmetric $b$, this gives $U(A_L)=A_L^\sharp\isoto\operatorname{corad}_b(L)$.
+When $b$ is @{term:def:form-axioms/symmetric}, $C_L=\operatorname{corad}_b(L)$ by @def:two-witnesses. For $R=\bZ$ and @{term:def:form-axioms/symmetric} $b$, this gives $U(A_L)=A_L^\sharp\isoto\operatorname{corad}_b(L)$.
 :::
 
 ::: {.proof}

@@ -65,7 +65,7 @@ $$
 ::: {.definition #def:voronoi-perfect-lattice title="Voronoi-perfect lattices" defines="Voronoi-perfect"}
 
 Let $L$ be @{term:def:definiteness/definite}.
-For $v\in L_\bQ$, let $v^{\otimes2}\in\operatorname{Sym}^2_\bQ(L_\bQ)$ be the corresponding rank-one symmetric tensor.
+For $v\in L_\bQ$, let $v^{\otimes2}\in\operatorname{Sym}^2_\bQ(L_\bQ)$ be the corresponding rank-one [symmetric]{.other-sense} tensor.
 The @{term:def:lattice/lattice} is @{term:def:voronoi-perfect-lattice} when
 $$
 \spanof_\bQ

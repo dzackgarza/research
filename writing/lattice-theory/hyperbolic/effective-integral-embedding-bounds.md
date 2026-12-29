@@ -1,6 +1,6 @@
 # Effective bounds for integral embeddings {#sec-effective-integral-embedding-bounds}
 
-Let $A\in\operatorname{Sym}_m(\bZ)$ and $G\in\operatorname{Sym}_n(\bZ)$ be nondegenerate Gram matrices in *selected* bases. An embedding has column matrix $X$ with $X^TGX=A$. Write $\|C\|_\infty=\max_{ij}|C_{ij}|$. A bound containing one representative in every target-isometry @{term:def:group-orbit/orbit} suffices for the unconstrained existence problem. A bound containing every embedding also permits arbitrary decidable conditions on its coordinates.
+Let $A\in\operatorname{Sym}_m(\bZ)$ and $G\in\operatorname{Sym}_n(\bZ)$ be @{term:def:polarization/nondegenerate} Gram matrices in *selected* bases. An embedding has column matrix $X$ with $X^TGX=A$. Write $\|C\|_\infty=\max_{ij}|C_{ij}|$. A bound containing one representative in every target-isometry @{term:def:group-orbit/orbit} suffices for the unconstrained existence problem. A bound containing every embedding also permits arbitrary decidable conditions on its coordinates.
 
 ## Definite targets {#sec-definite-embedding-bound}
 
@@ -36,7 +36,7 @@ the shell is $\{\pm e_1,\pm e_2,\pm(e_1+e_2)\}$, the shell at $a=1$ is empty, an
 
 ## Rank at least three {#sec-higher-rank-embedding-bound}
 
-Li–Margulis [@LM16b, Theorem 4] prove that, if $A=X_0^TGX_0$ for nondegenerate integral forms and $n\ge3$, some integral solution satisfies
+Li–Margulis [@LM16b, Theorem 4] prove that, if $A=X_0^TGX_0$ for @{term:def:polarization/nondegenerate} integral forms and $n\ge3$, some integral solution satisfies
 $$
 \|X\|_\infty<C_n|\det A|^{n^4}|\det G|^{n^3}
 \|A\|_\infty^{n^3}\|G\|_\infty^{n^3}. \tag{1}
@@ -82,7 +82,7 @@ The sharper Li–Margulis representation constant in (1) remains a separate comp
 
 ::: {.proposition #prop:integral-completion-bound title="Completion preserving prescribed columns"}
 
-Suppose $0<m<n$, $\tau^TG\tau=A$, and $a=|\det A|$, $D=|\det G|$, $k=n-m$. Let $d$ be the gcd of the maximal minors of $\tau$. There is an integral completion $\gamma=(\tau\mid\tau_1)$ with
+Suppose $0<m<n$, $\tau^TG\tau=A$, and $a=|\det A|$, $D=|\det G|$, $k=n-m$. Let $d$ be the gcd of the [maximal]{.other-sense} minors of $\tau$. There is an integral completion $\gamma=(\tau\mid\tau_1)$ with
 $$
 |\det\gamma|=d,\qquad
 \|\gamma^TG\gamma\|_\infty
@@ -176,7 +176,7 @@ The bound (5) gives a finite box, whose size need not be polynomial in the input
 
 ::: {.proposition #prop:split-binary-all-embedding-bound title="All embeddings in a split binary target"}
 
-Let $G=\qty{\begin{smallmatrix}a&b\\b&c\end{smallmatrix}}$ be integral, @{term:def:definiteness/indefinite} and @{term:def:polarization/nondegenerate}, with $b^2-ac=s^2$ for an integer $s>0$. Let $A$ be a nondegenerate integral source (@def:globular-boundary) of @{term:def:rank-of-free-module/rank} one or two and $H_A=\max_{ij}|A_{ij}|$. Every integral $X$ with $X^TGX=A$ has entries bounded by $H_A$ when $a=c=0$, and by $2H_A\max(|a|,|b|,s)$ when $a\ne0$. If $a=0\ne c$, interchange target (@def:codomain-of-a-map) coordinates first.
+Let $G=\qty{\begin{smallmatrix}a&b\\b&c\end{smallmatrix}}$ be integral, @{term:def:definiteness/indefinite} and @{term:def:polarization/nondegenerate}, with $b^2-ac=s^2$ for an integer $s>0$. Let $A$ be a @{term:def:polarization/nondegenerate} integral source (@def:globular-boundary) of @{term:def:rank-of-free-module/rank} one or two and $H_A=\max_{ij}|A_{ij}|$. Every integral $X$ with $X^TGX=A$ has entries bounded by $H_A$ when $a=c=0$, and by $2H_A\max(|a|,|b|,s)$ when $a\ne0$. If $a=0\ne c$, interchange target (@def:codomain-of-a-map) coordinates first.
 :::
 
 ::: {.proof}
@@ -189,9 +189,9 @@ x_i=((b+s)v_i-(b-s)u_i)/(2as).$$
 These give the stated bound. If $a=c=0$, use $2bx_iy_i=A_{ii}$ and $b(x_iy_j+y_ix_j)=A_{ij}$ in the same way.
 :::
 
-The source must be nondegenerate: multiples of an @{term:def:isotropic-subspace/isotropic-vector} in $U$ make its zero-norm @{term:def:injective-map/fibre} unbounded. This binary bound contains every embedding, so a finite box also settles arbitrary decidable filters.
+The source must be @{term:def:polarization/nondegenerate}: multiples of an @{term:def:isotropic-subspace/isotropic-vector} in $U$ make its zero-norm @{term:def:injective-map/fibre} unbounded. This binary bound contains every embedding, so a finite box also settles arbitrary decidable filters.
 
-For $U(4)\to U$, the @{term:def:codomain-of-a-map/images} $e\mapsto4e$, $f\mapsto f$ give a nonprimitive embedding inside the box. The same factor equations apply after a shear of the target @{term:def:based-module}, even when its displayed diagonal entries become large; the bound uses those displayed entries.
+For $U(4)\to U$, the @{term:def:codomain-of-a-map/images} $e\mapsto4e$, $f\mapsto f$ give a nonprimitive embedding inside the box. The same factor equations apply after a shear of the target @{term:def:based-module}, [even]{.other-sense} when its displayed diagonal entries become large; the bound uses those displayed entries.
 
 ::: {.proposition #prop:nonsplit-binary-orbit-bound title="A norm-orbit bound in an anisotropic binary target"}
 
@@ -208,7 +208,7 @@ Since the determinants and $\alpha$ are nonzero integers, $|t|\le|\det A|$ and $
 
 The finite norm-orbit transversal can be computed by binary quadratic-form methods such as PARI's [qfbsolve](https://pari.math.u-bordeaux.fr/dochtml/html/Quadratic_number_fields_and_binary_quadratic_forms.html#qfbsolve), including imprimitive solutions. The theorem concerns @{term:def:group-orbit/orbit} representatives, so a coordinate filter changed by an isometry needs another argument.
 
-In $\langle1,-2\rangle$, the vectors $(1,0)$, $(0,1)$ and $(2,0)$ have squares $1,-2,4$. Square $3$ is impossible: modulo $8$, an even second coordinate would require $x^2\equiv3$, and an odd one would require $x^2\equiv5$. The identity is a rank-two embedding, while $U$ cannot embed because this target is anisotropic over $\bQ$.
+In $\langle1,-2\rangle$, the vectors $(1,0)$, $(0,1)$ and $(2,0)$ have squares $1,-2,4$. Square $3$ is impossible: modulo $8$, an [even]{.other-sense} second coordinate would require $x^2\equiv3$, and an [odd]{.other-sense} one would require $x^2\equiv5$. The identity is a rank-two embedding, while $U$ cannot embed because this target is anisotropic over $\bQ$.
 
 ## Conditions on embeddings {#sec-constrained-embedding-bounds}
 

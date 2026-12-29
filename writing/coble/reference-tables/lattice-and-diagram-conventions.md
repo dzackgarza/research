@@ -78,7 +78,7 @@ of [Explicit root vectors and the folded Sterk diagrams](#sec-root-vectors-and-f
 | --- | --- | --- |
 | Boundary strata | 1-cusps, curves $C_i$ | 0-cusps, points $p_j$ |
 | Sublattice type | @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} planes in $L$ | @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines in $L$ |
-| Subdiagram type | maximal parabolic | maximal elliptic |
+| Subdiagram type | [maximal]{.other-sense} parabolic | [maximal]{.other-sense} elliptic |
 
 ## $E_8$ Gram matrix
 

@@ -118,7 +118,7 @@ The three sign changes act on it as asserted.
 In particular the invariant form descends through the quotient by $\inik$ and extends without zeros on its crepant resolution.
 The resolution has irregularity zero since the singularities are rational and the quotient has no first cohomology of the structure sheaf.
 
-Finally $i+j$ must be even for $x^iy^j$ with $0\leq i,j\leq4$, leaving $3^2+2^2=13$ coefficients.
+Finally $i+j$ must be [even]{.other-sense} for $x^iy^j$ with $0\leq i,j\leq4$, leaving $3^2+2^2=13$ coefficients.
 The nonvanishing corner coefficients make the @{term:def:group-orbit/stabilizer} in the two-dimensional torus finite, as both scaling factors must be fourth roots of unity.
 The finite symmetries of the square leave the dimension unchanged, so the quotient has dimension $12-2=10$.
 :::
@@ -166,7 +166,7 @@ chosen trivialization gives an isomorphic cover.
 Normalization in the second formula is necessary. Near an $A_1$ point
 of $W$, the two local @{term:def:index-of-log-del-pezzo-surface/index} covers have a @{term:def:base-scheme/fiber-product} whose components
 meet over that point, whereas their normalization separates the sheets.
-On the open set where the quotient is free, the @{term:def:pullback-square/fiber-product} recovers
+On the open set where the quotient is @{term:def:free-module/free}, the @{term:def:pullback-square/fiber-product} recovers
 the Klein four-group cover; normalization extends it to the normal
 models. The @{term:def:endomorphism-monoid/involutions} and the third quotient $X/\iota_{\mathrm{Nik}}$
 are then recovered from the two covering transformations. If $X$ has
@@ -317,7 +317,7 @@ By @prop:involution_eigenspaces, $S_\star$ and $T_\star$ are @{term:def:orthogon
 
 ::: {.proposition #prop:k3-cover-eigenlattices title="Eigenlattices of the lattice involutions"}
 
-The invariant and @{term:not:invariant-coinvariant-sublattices/coinvariant-sublattices} of $\Idp$, $\Ien$ and $\Inik$ are even (@def:even-bilinear-form) and $2$-elementary.
+The invariant and @{term:not:invariant-coinvariant-sublattices/coinvariant-sublattices} of $\Idp$, $\Ien$ and $\Inik$ are @{term:def:even-bilinear-form/even} and $2$-elementary.
 Their isometry classes and their invariants $(r,a,\delta)_n$, where $n = n_+$ is the number of positive eigenvalues, are the following [@AEGS25, Sec. 2.3].
 
 | $L$ | Isometry class | $\rank_\ZZ(L)$ | $\operatorname{sig}(L)$ | $(r,a,\delta)_n$ | $A_L$ |
@@ -338,7 +338,7 @@ Thus $\Idp$ fixes a diagonal $U(2)$ and negates the antidiagonal, the first $U$ 
 For $\Ien$ the two $E_8$ summands instead contribute one $E_8(2)$ to each sign.
 For $\Inik$ all three hyperbolic planes are fixed and the negative exchange of the two $E_8$ summands again contributes one $E_8(2)$ to each sign.
 These descriptions give the @{term:def:rank-of-free-module/ranks} and @{term:def:signature/signatures}.
-For each even unimodular $M$, the discriminant group of $M(2)$ is $M/2M$, with squares $x^2/2$ integral.
+For each @{term:def:even-lattice/even} unimodular $M$, the discriminant group of $M(2)$ is $M/2M$, with squares $x^2/2$ integral.
 Hence $\delta=0$ and $a$ is the sum of the @{term:def:rank-of-free-module/ranks} of the doubled summands in each row.
 :::
 

@@ -18,9 +18,9 @@ Let $(X,\mathcal O_X)=(X,C^\infty(X,\mathbb R))$ be as in @conv:calculus-complex
 :::
 
 ::: {.proof}
-A section $f+ig$ of $\mathcal O_X\otimes_{\mathbb R}\mathbb C$ near $x$ with $(f(x),g(x))\neq(0,0)$ has the inverse $(f-ig)(f^2+g^2)^{-1}$. Hence each stalk $\mathcal O_{X,x}\otimes_{\mathbb R}\mathbb C$ is a local ring with maximal ideal $\mathfrak m_x\otimes_{\mathbb R}\mathbb C$, and $(X,\mathcal O_X\otimes_{\mathbb R}\mathbb C)$ is a locally ringed space over $\operatorname{Spec}\mathbb C$.
+A section $f+ig$ of $\mathcal O_X\otimes_{\mathbb R}\mathbb C$ near $x$ with $(f(x),g(x))\neq(0,0)$ has the inverse $(f-ig)(f^2+g^2)^{-1}$. Hence each stalk $\mathcal O_{X,x}\otimes_{\mathbb R}\mathbb C$ is a local ring with [maximal]{.other-sense} ideal $\mathfrak m_x\otimes_{\mathbb R}\mathbb C$, and $(X,\mathcal O_X\otimes_{\mathbb R}\mathbb C)$ is a locally ringed space over $\operatorname{Spec}\mathbb C$.
 
-Let $T$ be a locally ringed space. A @{term:def:cells/morphism} $T\to\operatorname{Spec}\mathbb C$ over $\operatorname{Spec}\mathbb R$ is a homomorphism of $\mathbb R$-algebras $\mathbb C\to\mathcal O_T(T)$ [@stacks-01I1]. Together with a @{term:def:cells/morphism} $(q,q^\#)\colon T\to X$ it gives a homomorphism $q^{-1}(\mathcal O_X\otimes_{\mathbb R}\mathbb C)\to\mathcal O_T$. On the stalk at $t$, the preimage of $\mathfrak m_t$ contains $\mathfrak m_{q(t)}\otimes_{\mathbb R}\mathbb C$, which is maximal, so the homomorphism is local. Conversely, a @{term:def:cells/morphism} $T\to(X,\mathcal O_X\otimes_{\mathbb R}\mathbb C)$ gives such a pair by composition. This is the universal property of the @{term:def:base-scheme/fiber-product}. $\square$
+Let $T$ be a locally ringed space. A @{term:def:cells/morphism} $T\to\operatorname{Spec}\mathbb C$ over $\operatorname{Spec}\mathbb R$ is a homomorphism of $\mathbb R$-algebras $\mathbb C\to\mathcal O_T(T)$ [@stacks-01I1]. Together with a @{term:def:cells/morphism} $(q,q^\#)\colon T\to X$ it gives a homomorphism $q^{-1}(\mathcal O_X\otimes_{\mathbb R}\mathbb C)\to\mathcal O_T$. On the stalk at $t$, the preimage of $\mathfrak m_t$ contains $\mathfrak m_{q(t)}\otimes_{\mathbb R}\mathbb C$, which is [maximal]{.other-sense}, so the homomorphism is local. Conversely, a @{term:def:cells/morphism} $T\to(X,\mathcal O_X\otimes_{\mathbb R}\mathbb C)$ gives such a pair by composition. This is the universal property of the @{term:def:base-scheme/fiber-product}. $\square$
 :::
 
 ## Complex structures {#sec-calculus-complex-structures}
@@ -153,7 +153,7 @@ Let $(X,J)$ be an almost complex scheme with $X$ as in @conv:calculus-complex-se
 :::
 
 ::: {.proof}
-The map $\bar\partial$ is a $\mathbb C$-linear derivation, so its @{term:def:kernel-cokernel} is a sheaf of $\mathbb C$-algebras. Let $f$ be a germ of $\mathcal O^h_{X_{\mathbb C}}$ at $x$ with $f(x)\neq0$. Then $f$ has an inverse in $\mathcal O_{X_{\mathbb C},x}$ (@prop:calculus-complexification-space), and $\bar\partial(f^{-1})=-f^{-2}\bar\partial(f)=0$. Hence the germs that vanish at $x$ form the unique maximal ideal of the stalk. If $J$ is integrable, the Newlander–Nirenberg theorem gives complex coordinate charts inducing $J$ [@Huy05, Theorem 2.6.19]. On each chart, $\ker\bar\partial$ is the sheaf of holomorphic functions [@Huy05, Proposition 2.6.11 with $p=0$]. $\square$
+The map $\bar\partial$ is a $\mathbb C$-linear derivation, so its @{term:def:kernel-cokernel} is a sheaf of $\mathbb C$-algebras. Let $f$ be a germ of $\mathcal O^h_{X_{\mathbb C}}$ at $x$ with $f(x)\neq0$. Then $f$ has an inverse in $\mathcal O_{X_{\mathbb C},x}$ (@prop:calculus-complexification-space), and $\bar\partial(f^{-1})=-f^{-2}\bar\partial(f)=0$. Hence the germs that vanish at $x$ form the unique [maximal]{.other-sense} ideal of the stalk. If $J$ is integrable, the Newlander–Nirenberg theorem gives complex coordinate charts inducing $J$ [@Huy05, Theorem 2.6.19]. On each chart, $\ker\bar\partial$ is the sheaf of holomorphic functions [@Huy05, Proposition 2.6.11 with $p=0$]. $\square$
 :::
 
 ## Integrability {#sec-calculus-integrability}

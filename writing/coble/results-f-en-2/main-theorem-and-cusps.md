@@ -82,7 +82,7 @@ Restricting $\Psi$ to its scheme-theoretic [image]{.other-sense} $X$ yields a fi
 \end{tikzpicture}
 
 The correspondence of Baily--Borel boundaries under $\Psi\colon \fentwo\to \fttz$: the $0$-cusps of $\bbcpt{\fentwo}$ (top) map to the $0$-cusps of $\bbcpt{\fttz}$ (bottom), and the $1$-cusps to $1$-cusps, by [@AEGS25 Lem. 3.2].
-The $0$-cusps of $\fttz$ are distinguished by the divisibility $\mathrm{div}(e)\in\theset{1,2}$ of the @{term:def:isotropic-subspace/isotropic-vector}, and the map is read off from the divisibilities of Sterk's $e_1,\dots,e_5$ taken in $\ten$ and in $\tdp$ separately; the Enriques $1$-cusps are labelled as in the Sterk cusp-label notation (@not:sterk-cusp-labels).
+The $0$-cusps of $\fttz$ are distinguished by the @{term:def:lattice-divisibility/divisibility} $\mathrm{div}(e)\in\theset{1,2}$ of the @{term:def:isotropic-subspace/isotropic-vector}, and the map is read off from the divisibilities of Sterk's $e_1,\dots,e_5$ taken in $\ten$ and in $\tdp$ separately; the Enriques $1$-cusps are labelled as in the Sterk cusp-label notation (@not:sterk-cusp-labels).
 
 ## The five $0$-cusps
 
@@ -173,7 +173,7 @@ The embedding-chain uniqueness of @lem:enriques-embedding-chain identifies this 
 Let $e$, $\overline{T}_{\mathrm{En}}\subset\overline{T}_{\mathrm{dP}}$ and $J$ be as in @cons:fen2-cusp-involutions.
 The folded diagram $G(\overline{T}_{\mathrm{dP}})^J$ of the @{term:def:coxeter-vinberg-diagram} $G(\overline{T}_{\mathrm{dP}})$ (@def:coxeter-vinberg-diagram) has as nodes the folded vectors $\beta_{[\alpha]}$ (@def:folded-root) of the simple roots $\alpha$ for which these vectors are roots of $\overline{T}_{\mathrm{En}}$ [@AEGS25, Def. 3.7].
 
-1. Let $\mathfrak{C}$ be a chamber (@cons:chamber-cone) of $W(\Gamma_{\mathrm{dP},e})$ in the @{term:not:reflection-groups-sign-convention/positive-cone} of $\overline{T}_{\mathrm{dP}}$ whose intersection with $\overline{T}_{\mathrm{En}}\otimes\RR$ has maximal dimension.
+1. Let $\mathfrak{C}$ be a chamber (@cons:chamber-cone) of $W(\Gamma_{\mathrm{dP},e})$ in the @{term:not:reflection-groups-sign-convention/positive-cone} of $\overline{T}_{\mathrm{dP}}$ whose intersection with $\overline{T}_{\mathrm{En}}\otimes\RR$ has [maximal]{.other-sense} dimension.
    Then $\mathfrak{C}^J = \mathfrak{C}\intersect\overline{T}_{\mathrm{En}}\otimes\RR$ is a fundamental chamber of $W(\Gamma_{\mathrm{En},2,e})$, and its @{term:def:coxeter-vinberg-diagram} is $G(\overline{T}_{\mathrm{dP}})^J$ [@AEGS25, Lem. 3.8].
 
 2. The five @{term:def:endomorphism-monoid/involutions} $J$ of @cons:fen2-cusp-involutions give the folded diagrams of the five $0$-cusps, in Sterk's numbering [@AEGS25, Lem. 3.9, Lem. 3.10].

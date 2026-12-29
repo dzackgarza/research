@@ -51,7 +51,7 @@ Then $\vol(C\intersect\HH^n_L) < \infty$ if and only if
 3. the lineality space of $C$ is trivial.
 
 Under these conditions $C \iscontainedin \overline{C_L^+}$ and the closure of $C\intersect\HH^n_L$ in the projective model is the convex hull of the points determined by the extremal rays, which is criterion (1) of @thm:coxeter-polytope-volume.
-The rays with $v^2 > 0$ are the ordinary vertices and the rays with $v^2 = 0$ the ideal vertices of @prop:polytope-vertex-subdiagram, so by @thm:coxeter-polytope-volume(2) the polytope is compact exactly when no extremal ray is @{term:def:orthogonal-complement/isotropic}.
+The rays with $v^2 > 0$ are the [ordinary]{.other-sense} vertices and the rays with $v^2 = 0$ the ideal vertices of @prop:polytope-vertex-subdiagram, so by @thm:coxeter-polytope-volume(2) the polytope is compact exactly when no extremal ray is @{term:def:orthogonal-complement/isotropic}.
 :::
 
 ::: {.proof}
@@ -94,7 +94,7 @@ In both cases $C$ is full-dimensional, closed and non-compact.
 
 ::: {.definition #def:bond-invariant title="The bond invariant of two roots" defines="bond invariant; t-v-w|$t(v,w)$"}
 
-For negative roots $v,w$ (@def:k-root) of a nondegenerate symmetric integral @{term:def:lattice/lattice} $L$, define the @{term:def:bond-invariant} @{term:def:bond-invariant/t-v-w} by
+For negative roots $v,w$ (@def:k-root) of a @{term:def:polarization/nondegenerate} @{term:def:form-axioms/symmetric} integral @{term:def:lattice/lattice} $L$, define the @{term:def:bond-invariant} @{term:def:bond-invariant/t-v-w} by
 $$
 g_{vw} \definedas \frac{\beta_L(v,w)}{\sqrt{v^2w^2}},
 \qquad
@@ -105,7 +105,7 @@ For inward normals to @{term:not:coxeter-polytope-faces/walls} of a hyperbolic C
 
 ::: {.proposition #prop:bond-invariant-rational title="Integral bond values and pairwise reflection orders"}
 
-Let $L$ be a nondegenerate symmetric integral @{term:def:lattice/lattice} and $v,w$ linearly independent negative roots (@def:k-root).
+Let $L$ be a @{term:def:polarization/nondegenerate} @{term:def:form-axioms/symmetric} integral @{term:def:lattice/lattice} and $v,w$ linearly independent negative roots (@def:k-root).
 Then $t=t(v,w)\in\ZZ_{\geq0}$ and the order $m=\operatorname{ord}(s_vs_w)$ is determined by $t$ as follows.
 For inward normals to distinct @{term:not:coxeter-polytope-faces/walls} of a hyperbolic Coxeter polytope, the last column gives the relative position of the @{term:not:hyperbolic-polytope-setting/mirrors}.
 
@@ -141,9 +141,9 @@ s_vs_w=\begin{pmatrix}t-1&a\\-b&-1\end{pmatrix}.
 $$
 The product has determinant $1$ and trace $t-2$.
 
-If $t<4$, the Gram determinant of the span is $v^2w^2(1-t/4)>0$, so the span is negative definite. Both @{term:def:reflection-in-a-vector/reflections} fix its orthogonal complement pointwise. For $t=0$, one has $a=b=0$ and the product on the span is $-I$, of order $2$. For $t=1,2,3$, the characteristic polynomials of the product are respectively $X^2+X+1$, $X^2+1$, and $X^2-X+1$. Each has distinct roots of unity of exact orders $3,4,6$, respectively, giving these orders on the span and hence on $L$.
+If $t<4$, the Gram determinant of the span is $v^2w^2(1-t/4)>0$, so the span is negative definite. Both @{term:def:reflection-in-a-vector/reflections} fix its orthogonal complement pointwise. For $t=0$, one has $a=b=0$ and the product on the span is $-I$, of order $2$. For $t=1,2,3$, the [characteristic]{.other-sense} polynomials of the product are respectively $X^2+X+1$, $X^2+1$, and $X^2-X+1$. Each has distinct roots of unity of exact orders $3,4,6$, respectively, giving these orders on the span and hence on $L$.
 
-If $t=4$, the product on the span is a nonidentity unipotent matrix: its characteristic polynomial is $(X-1)^2$ and $a,b\neq0$. Its order is infinite in characteristic zero. If $t>4$, the trace exceeds $2$ and the two real eigenvalues are reciprocal, one strictly greater than $1$, so the order is again infinite.
+If $t=4$, the product on the span is a nonidentity unipotent matrix: its [characteristic]{.other-sense} polynomial is $(X-1)^2$ and $a,b\neq0$. Its order is infinite in @{term:def:characteristic-of-field/characteristic} zero. If $t>4$, the trace exceeds $2$ and the two real eigenvalues are reciprocal, one strictly greater than $1$, so the order is again infinite.
 
 For the hyperbolic @{term:not:coxeter-polytope-faces} pair the relative position follows from $g_{vw}\geq0$, $t=4g_{vw}^2$, and @def:coxeter-vinberg-diagram.
 :::
@@ -152,7 +152,7 @@ If two negative roots are proportional, their @{term:def:reflection-in-a-vector/
 
 ::: {.proposition #prop:two-elementary-bond-values title="Bond values for even two-elementary lattices"}
 
-Let $L$ be a nondegenerate even $2$-elementary @{term:def:lattice/lattice} and $v,w$ linearly independent negative roots. Write $p=\beta_L(v,w)$.
+Let $L$ be a @{term:def:polarization/nondegenerate} @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} and $v,w$ linearly independent negative roots. Write $p=\beta_L(v,w)$.
 The possible numerical families for their bond invariant are
 
 | $(v^2,w^2)$ up to interchange | Pairing | $t$ |
@@ -167,21 +167,21 @@ In the hyperbolic case a mixed-length pair of distinct @{term:not:hyperbolic-pol
 
 ::: {.proof}
 
-By @thm:2elementary-roots-characterization, a negative root has square $-2$ or $-4$, with divisibility $2$ in the latter case. Thus whenever one of the roots is long, $p$ is even. Substitution into @def:bond-invariant gives the three families. In particular $t=1$ occurs only in the equal-square families, $t=2$ only in the mixed-square family, and $t=3$ in none of them. For mixed lengths, $t=4$ would require $k^2=2$. The order and geometric assertions follow from @prop:bond-invariant-rational.
+By @thm:2elementary-roots-characterization, a negative root has square $-2$ or $-4$, with @{term:def:lattice-divisibility/divisibility} $2$ in the latter case. Thus whenever one of the roots is long, $p$ is [even]{.other-sense}. Substitution into @def:bond-invariant gives the three families. In particular $t=1$ occurs only in the equal-square families, $t=2$ only in the mixed-square family, and $t=3$ in none of them. For mixed lengths, $t=4$ would require $k^2=2$. The order and geometric assertions follow from @prop:bond-invariant-rational.
 :::
 
 These are necessary pairwise conditions on the Gram matrices of the folded and cusp @{term:not:coxeter-polytope-faces} systems; they do not assert the existence of roots with a specified pairing in a given @{term:def:lattice/lattice}, nor that such roots bound a chamber of a specified @{term:def:reflection/reflection-group}.
 
 ::: {.example #ex:mixed-length-integral-bond title="An irrational normalized entry for integral roots"}
 
-Let $L=\langle2\rangle\perp\langle-2\rangle\perp\langle-2\rangle$, an even $2$-elementary hyperbolic lattice with $A_L\simeq(\ZZ/2)^3$. In its diagonal @{term:def:based-module} take $v=(0,1,0)$ and $w=(0,-1,1)$. Both vectors are @{term:def:saturation/primitive}, $v^2=-2$, $w^2=-4$, and $\beta_L(v,w)=2$. Since $\divisibility_L(w)=2$, both are roots by @thm:2elementary-roots-characterization.
+Let $L=\langle2\rangle\perp\langle-2\rangle\perp\langle-2\rangle$, an @{term:def:even-lattice/even} $2$-elementary hyperbolic lattice with $A_L\simeq(\ZZ/2)^3$. In its diagonal @{term:def:based-module} take $v=(0,1,0)$ and $w=(0,-1,1)$. Both vectors are @{term:def:saturation/primitive}, $v^2=-2$, $w^2=-4$, and $\beta_L(v,w)=2$. Since $\divisibility_L(w)=2$, both are roots by @thm:2elementary-roots-characterization.
 Their normalized Gram entry and bond invariant are
 $$
 g_{vw}=\frac{1}{\sqrt2},
 \qquad
 t(v,w)=2.
 $$
-The inward halfspaces of the two intersecting @{term:not:hyperbolic-polytope-setting/mirrors} bound a wedge of angle $\pi/4$. An odd pairing with the long root is impossible, by @prop:two-elementary-bond-values.
+The inward halfspaces of the two intersecting @{term:not:hyperbolic-polytope-setting/mirrors} bound a wedge of angle $\pi/4$. An [odd]{.other-sense} pairing with the long root is impossible, by @prop:two-elementary-bond-values.
 :::
 
 ::: {.example #ex:ultraparallel-integral-bond title="Infinite reflection order with bond value greater than four"}
@@ -193,5 +193,5 @@ The product on the span of $v,w$ has matrix
 $$
 \begin{pmatrix}8&-3\\3&-1\end{pmatrix}
 $$
-and characteristic polynomial $X^2-7X+1$, hence infinite order.
+and [characteristic]{.other-sense} polynomial $X^2-7X+1$, hence infinite order.
 :::

@@ -31,7 +31,7 @@ The stable K3 family and its Enriques involution are defined over the normalized
 The normalization $\normalize{B}$ is the semitoroidal compactification induced by $\semifan{F}_{\ram}$ (@prop:normalized-nl-closure-semitoroidal), with the collection $\semitorfan$ of @prop:enriques-semifan-coarsening [@AEGS25, Def. 5.3, Lem. 5.5].
 
 By @prop:enriques-semifan-coarsening(1,2), finiteness of the classifying @{term:def:cells/morphism} follows once the maximal cones (@def:maximal-cone-of-fan) of the coarsening $\semifan{G}_k$ are the maximal cones of $\semifan{F}_k$.
-If the coarsening were strict, a codimension-one @{term:def:closed-cone/cone} of some $\semifan{F}_k$ would parametrize a $1$-dimensional family of pairs $(X, \eps R)$ that are not @{term:def:maximally-degenerate-family/maximally-degenerate}, whose Enriques quotients $(Z, \eps R_Z)$ have the maximal number of double curves.
+If the coarsening were strict, a codimension-one @{term:def:closed-cone/cone} of some $\semifan{F}_k$ would parametrize a $1$-dimensional family of pairs $(X, \eps R)$ that are not @{term:def:maximally-degenerate-family/maximally-degenerate}, whose Enriques quotients $(Z, \eps R_Z)$ have the [maximal]{.other-sense} number of double curves.
 This contradicts @prop:enriques-semifan-coarsening(3).
 The toroidal and strictly semitoroidal cusps are given by [@AEGS25, Lem. 5.7].
 :::

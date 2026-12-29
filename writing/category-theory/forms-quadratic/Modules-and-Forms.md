@@ -107,7 +107,7 @@ An object of the @{term:def:fiber-over-point/fibre} is $((N,f),\varphi)$ with $\
 ::: {.definition #def:free-module-orientation title="Orientation of a free module" defines="$\det(M)$; orientation; orientation-modulo-u|orientation modulo $U$"}
 
 Let $R$ be a @{term:def:operation-axioms/commutative} ring and let $M$ be a @{term:def:free-module/free} $R$-module of finite @{term:def:rank-of-free-module/rank} $n$.
-The top exterior power $\det(M)\definedas\bigwedge^n M$ is a free $R$-module of @{term:def:rank-of-free-module/rank} $1$.
+The top exterior power $\det(M)\definedas\bigwedge^n M$ is a @{term:def:free-module/free} $R$-module of @{term:def:rank-of-free-module/rank} $1$.
 An @{term:def:free-module-orientation/orientation} of $M$ is an @{term:def:isomorphism-of-objects/isomorphism} of $R$-modules
 $$
 \omega\colon R\xrightarrow{\ \sim\ }\det(M).

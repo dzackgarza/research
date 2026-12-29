@@ -18,11 +18,11 @@ A single value is obtained only by naming a @{term:def:cells/morphism} out of th
 
 ## Hypotheses {#sec-hypotheses}
 
-A computed statement may hold under hypotheses — nonvanishing, convergence, finiteness, flatness, characteristic restrictions, existence of a limit:
+A computed statement may hold under hypotheses — nonvanishing, convergence, finiteness, flatness, @{term:def:characteristic-of-field/characteristic} restrictions, existence of a limit:
 $$
 \text{statement} \quad \text{provided} \quad C_1, \ldots, C_n.
 $$
-This is an ordinary implication whose hypotheses are formal propositions: discharged when they follow from memberships in scope (@sec-elements-containment), and stated as hypotheses of the statement when not.
+This is an [ordinary]{.other-sense} implication whose hypotheses are formal propositions: discharged when they follow from memberships in scope (@sec-elements-containment), and stated as hypotheses of the statement when not.
 
 A relational hypothesis among already-named objects — $g \circ f = \mathrm{id}$, an equation between named elements — is a formal proposition and may be stated as a hypothesis.
 When the relation is to be *consumed as data* rather than asserted — when later constructions depend on the retraction, not merely on its existence — the named objects are re-sited as a single object of the category of such diagrams (the retraction pair $(f, g, \, g \circ f = \mathrm{id})$ as an object of the category of retraction data), following the principle that a proposition becomes a @{term:def:cells/morphism} one level up.
@@ -30,7 +30,7 @@ When the relation is to be *consumed as data* rather than asserted — when late
 ## Case decomposition {#sec-case-decomposition}
 
 There is no categorical union of classifiers (@sec-join-meet), so "the $A$ case or the $B$ case" is not a membership statement about one object.
-Case analysis is a family of implications: a stated decomposition of a classifier (the prime $2$ and the odd primes; a stratification by @{term:def:rank-of-free-module/rank}), one conditional statement per case (@sec-hypotheses), and the exhaustiveness of the decomposition as a proposition of its own — discharged or stated like any other hypothesis.
+Case analysis is a family of implications: a stated decomposition of a classifier (the prime $2$ and the [odd]{.other-sense} primes; a stratification by @{term:def:rank-of-free-module/rank}), one conditional statement per case (@sec-hypotheses), and the exhaustiveness of the decomposition as a proposition of its own — discharged or stated like any other hypothesis.
 
 ## Localization {#sec-localization}
 

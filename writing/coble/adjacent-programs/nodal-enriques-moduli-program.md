@@ -59,7 +59,7 @@ where the primitive embedding is the Cayley-lattice embedding of [@CDL25, Defini
 ::: {.proof}
 The difference of the two disjoint lifts of a nodal curve has square $-4$.
 Its pairing with an anti-invariant vector is twice the pairing with either chosen lift, up to sign.
-It is @{term:def:saturation/primitive} by evenness, so its divisibility is two since the discriminant group has exponent two.
+It is @{term:def:saturation/primitive} by evenness, so its @{term:def:lattice-divisibility/divisibility} is two since the discriminant group has exponent two.
 Conversely [@Nam85, Proposition 6.2] gives a nodal Enriques surface on these @{term:not:hyperbolic-polytope-setting/mirrors} away from the root arrangement.
 The single @{term:def:group-orbit/orbit} in [@Nam85, Theorem 2.15] and the @{term:def:period-map/period} theorem [@CDL25, Theorem 5.6.2] give irreducibility and quasi-projectivity.
 Each @{term:not:hyperbolic-polytope-setting/mirror} cuts the ten-dimensional [domain]{.other-sense} by one dimension.
@@ -179,9 +179,9 @@ This supplies an [arithmetic]{.other-sense} method for the full-group nodal quot
 ::: {.proposition #prop:nodal-enriques-known-results title="Automorphisms, Reye congruences, derived categories and rationality"}
 
 1. Let $Q$ be the quadratic form of @{term:def:coxeter-subdiagram/rank} $10$ of the Dynkin diagram $T_{2,4,6}$, let $W$ be its @{term:def:weyl-group}, and let $\overline W(2)$ be the unique normal subgroup of $W$ that contains the $2$-congruence subgroup $W(2)$ and has $W/\overline W(2)\cong\mathrm{Sp}(8,\mathbb F_2)$.
-   Over an @{term:def:algebraically-closed-field} of characteristic $p\notin\theset{2,3,5,7,17}$, the @{term:def:endomorphism-monoid/automorphism-group} of a generic nodal (@def:nodal-enriques-surface) @{term:def:enriques-surface} is isomorphic to $\overline W(2)$, and any two nonsingular rational curves on a generic nodal Enriques surface differ by an automorphism of the surface [@CD85, Thms. 1 and 3].
+   Over an @{term:def:algebraically-closed-field} of @{term:def:characteristic-of-field/characteristic} $p\notin\theset{2,3,5,7,17}$, the @{term:def:endomorphism-monoid/automorphism-group} of a generic nodal (@def:nodal-enriques-surface) @{term:def:enriques-surface} is isomorphic to $\overline W(2)$, and any two nonsingular rational curves on a generic nodal Enriques surface differ by an automorphism of the surface [@CD85, Thms. 1 and 3].
 
-2. Every classical @{term:def:nodal-enriques-surface} $X$ is a Reye congruence: $X$ has a Fano polarization (@def:numerical-polarization) $H$ whose @{term:def:cells/morphism} $\varphi_H\colon X\to\PP^5$ maps $X$ onto a nondegenerate surface (@def:nondegenerate-projective-variety) of [degree]{.other-sense} $10$ and factors through a smooth quadric hypersurface [@MMV24, Def. 3.1 and Thm. 1.1].
+2. Every classical @{term:def:nodal-enriques-surface} $X$ is a Reye congruence: $X$ has a Fano polarization (@def:numerical-polarization) $H$ whose @{term:def:cells/morphism} $\varphi_H\colon X\to\PP^5$ maps $X$ onto a @{term:def:polarization/nondegenerate} surface (@def:nondegenerate-projective-variety) of [degree]{.other-sense} $10$ and factors through a smooth quadric hypersurface [@MMV24, Def. 3.1 and Thm. 1.1].
 
 3. Let $S$ be the @{term:def:nodal-enriques-surface} of a quartic symmetroid $D\subset\PP^3$, let $X$ be the nodal quartic double solid ramified in $D$, and let $X^+$ be a small resolution of $X$.
    Let $\mathcal A_S\subset D^b(S)$ be the @{term:def:orthogonal-complement/orthogonal} subcategory of the completely @{term:def:orthogonal-complement/orthogonal} exceptional collection $\theset{\mathcal O_S(-F_i^+)}_{i=1}^{10}$, where $F_i^+$ is the half-fibre of the $i$-th elliptic pencil on $S$ corresponding to $X^+$ as in [@IK15, Remark 4.4].
@@ -191,7 +191,7 @@ This supplies an [arithmetic]{.other-sense} method for the full-group nodal quot
 :::
 
 ::: {.proof}
-For the generic nodal case the characteristic exclusions are those of [@CD85, Theorems 1 and 3].
+For the generic nodal case the @{term:def:characteristic-of-field/characteristic} exclusions are those of [@CD85, Theorems 1 and 3].
 The first @{term:def:group/group} identification uses the inverse image of the indicated congruence quotient, and the @{term:def:group-orbit/orbit} assertion is transitivity on the nonsingular rational curves.
 For a classical nodal surface [@MMV24, Theorem 1.1] gives a Reye congruence.
 Its Fano system and the quadric factorization are the description in [@MMV24, Definition 3.1].

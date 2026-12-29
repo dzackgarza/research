@@ -10,7 +10,7 @@ Roots are negative-definite directions, so a @{term:not:hyperbolic-polytope-sett
 
 ::: {.definition #def:euclidean-structure title="Euclidean structure" defines="euclidean structure; euclidean space; initial-euclidean-space|Euclidean space; initial-euclidean-structure|Euclidean structure"}
 
-A @{term:def:euclidean-structure} on a finite-dimensional real vector space $V$ is a @{term:def:definiteness/positive-definite} symmetric bilinear form $(\lambda,\mu)$ on $V$.
+A @{term:def:euclidean-structure} on a finite-dimensional real vector space $V$ is a @{term:def:definiteness/positive-definite} @{term:def:form-axioms/symmetric} bilinear form $(\lambda,\mu)$ on $V$.
 The space $V$ together with it is a @{term:def:euclidean-structure/euclidean-space}&#32;[@Hum90, §1.1].
 :::
 
@@ -55,7 +55,7 @@ A closed set $D\subseteq X$ is a @{term:def:fundamental-domain/strict-fundamenta
 ::: {.definition #def:geometric-representation title="Geometric representation of a Coxeter group" defines="geometric representation of a Coxeter group; geometric representation"}
 
 Let $(W,S)$ be a @{term:def:coxeter-group/coxeter-system} with @{term:def:coxeter-matrix} $(m_{st})$ (@def:coxeter-matrix).
-Let $V$ be a real vector space with @{term:def:based-module} $\theset{\alpha_s}_{s\in S}$, and let $B$ be the symmetric bilinear form on $V$ with
+Let $V$ be a real vector space with @{term:def:based-module} $\theset{\alpha_s}_{s\in S}$, and let $B$ be the @{term:def:form-axioms/symmetric} bilinear form on $V$ with
 $$
 B(\alpha_s,\alpha_t)=-\cos\frac{\pi}{m_{st}},
 $$
@@ -75,7 +75,7 @@ Vertices with $m_{st}=2$ are not joined [@Hum90, §2.1].
 ::: {.definition #def:hyperbolic-volume title="Hyperbolic volume" defines="hyperbolic volume"}
 
 The hyperbolic space @{term:def:hyperbolic-model/hh-n-l} is an oriented Riemannian $n$-manifold, with Riemannian volume form $dV_g$.
-The @{term:def:hyperbolic-volume} of a region $\Omega\subseteq\HH^n_L$ with compact closure is $\vol(\Omega)=\int_\Omega dV_g$, the integral of the characteristic function of $\Omega$ against $dV_g$ [@Lee97, Chapter 2, "The Volume Form and Integration"].
+The @{term:def:hyperbolic-volume} of a region $\Omega\subseteq\HH^n_L$ with compact closure is $\vol(\Omega)=\int_\Omega dV_g$, the integral of the [characteristic]{.other-sense} function of $\Omega$ against $dV_g$ [@Lee97, Chapter 2, "The Volume Form and Integration"].
 :::
 
 ::: {.definition #def:hyperbolic-polyhedron title="Hyperbolic polyhedron" defines="hyperbolic polyhedron; hyperbolic polytope"}
@@ -170,7 +170,7 @@ Let $I\iscontainedin S$.
    $$
    \Intersect_{s\in I} H_s
    $$
-   is a single point of $\HH^n_L$, an ordinary vertex of $P$ when it lies in $\overline{P}$.
+   is a single point of $\HH^n_L$, an [ordinary]{.other-sense} vertex of $P$ when it lies in $\overline{P}$.
 
 2. If $\Sigma_I$ is parabolic (@def:definiteness) of @{term:def:coxeter-subdiagram/rank} $n-1$, then $\dim A_I = n$, the form $\restrictionof{\beta_L}{A_I}$ is negative semidefinite with @{term:def:two-witnesses} a line $\RR\eta$ spanned by an @{term:def:orthogonal-complement/isotropic} vector $\eta$, one has $A_I^{\perp L_\RR} = \RR\eta$, and
    $$
@@ -188,7 +188,7 @@ Now $\Intersect_{s\in I}H_s$ is the @{term:def:codomain-of-a-map/image} of $A_I^
 
 Suppose instead that $\Sigma_I$ is parabolic of @{term:def:coxeter-subdiagram/rank} $n-1$.
 Each connected component of $\Sigma_I$ has a one-dimensional @{term:def:kernel-cokernel} by @def:elliptic-subdiagram, so $\restrictionof{\beta_L}{A_I}$ is negative semidefinite and @{term:def:definiteness}.
-Its radical is $A_I\intersect A_I^{\perp}$, a @{term:def:isotropic-subspace/totally-isotropic-subspace} of $L_\RR$, hence of dimension at most $\min(n_+,n_-) = 1$; being nonzero it is a line $\RR\eta$ with $\eta^2 = 0$.
+Its @{term:def:two-witnesses} is $A_I\intersect A_I^{\perp}$, a @{term:def:isotropic-subspace/totally-isotropic-subspace} of $L_\RR$, hence of dimension at most $\min(n_+,n_-) = 1$; being nonzero it is a line $\RR\eta$ with $\eta^2 = 0$.
 Then $\dim A_I = \rank(\restrictionof{\beta_L}{A_I}) + 1 = n$, so $\dim A_I^{\perp} = (n+1) - n = 1$, and $\RR\eta\iscontainedin A_I^\perp$ forces $A_I^{\perp} = \RR\eta$.
 The intersection $\Intersect_{s\in I}\overline{H_s}$ is the @{term:def:codomain-of-a-map/image} of $A_I^\perp$ in $\PP(L_\RR)$, the single point $[\eta]$, which lies on $\del\HH^n_L$ because $\eta$ is @{term:def:isotropic-subspace/isotropic}.
 Since $\eta$ is @{term:def:isotropic-subspace/isotropic} and $L$ has @{term:def:signature} $(1,n)$, the form induced on $\eta^{\perp}/\eta$ is @{term:def:definiteness/negative-definite} of @{term:def:coxeter-group/rank} $n-1$; and $A_I\iscontainedin\eta^{\perp}$, with $A_I/\RR\eta$ of dimension $n-1$, so $W_I$ acts on $\eta^{\perp}/\eta$ as the @{term:def:reflection-group} of $\Sigma_I$, which is euclidean by @def:coxeter-system-type.
@@ -196,7 +196,7 @@ Since $\eta$ is @{term:def:isotropic-subspace/isotropic} and $L$ has @{term:def:
 
 ::: {.corollary #cor:ideal-vertices-are-parabolic title="Parabolic diagrams at ideal vertices"}
 
-Sending an ideal vertex $[\eta]$ of $P$ to the set $I$ of all @{term:not:coxeter-polytope-faces/walls} of $P$ through $[\eta]$ is a bijection from the ideal vertices of $P$ onto a set of @{term:def:elliptic-subdiagram/parabolic-subdiagrams} of $\Sigma$ of @{term:def:coxeter-subdiagram/rank} $n-1$, and each such $\Sigma_I$ is maximal (@def:parabolic-subdiagram) among the @{term:def:elliptic-subdiagram/parabolic-subdiagrams} of $\Sigma$, in the sense of @def:parabolic-subdiagram.
+Sending an ideal vertex $[\eta]$ of $P$ to the set $I$ of all @{term:not:coxeter-polytope-faces/walls} of $P$ through $[\eta]$ is a bijection from the ideal vertices of $P$ onto a set of @{term:def:elliptic-subdiagram/parabolic-subdiagrams} of $\Sigma$ of @{term:def:coxeter-subdiagram/rank} $n-1$, and each such $\Sigma_I$ is @{term:def:parabolic-subdiagram/maximal} among the @{term:def:elliptic-subdiagram/parabolic-subdiagrams} of $\Sigma$, in the sense of @def:parabolic-subdiagram.
 :::
 
 ::: {.proof}
@@ -220,9 +220,9 @@ If $\Gamma$ is generated by the @{term:def:reflection-in-a-vector/reflections} i
 
 Let $P\iscontainedin\HH^n_L$ be a @{term:def:coxeter-polytope} with finitely many @{term:not:coxeter-polytope-faces/walls} and @{term:def:coxeter-vinberg-diagram} $\Sigma$ (@def:coxeter-vinberg-diagram).
 
-1. $\vol(P) < \infty$ if and only if, in the projective (@def:hyperbolic-model) model of @def:hyperbolic-model, the closure of $P$ is the convex hull of finitely many points of $\overline{\HH^n_L}$ --- equivalently, of the ordinary and ideal vertices supplied by @prop:polytope-vertex-subdiagram.
+1. $\vol(P) < \infty$ if and only if, in the projective (@def:hyperbolic-model) model of @def:hyperbolic-model, the closure of $P$ is the convex hull of finitely many points of $\overline{\HH^n_L}$ --- equivalently, of the [ordinary]{.other-sense} and ideal vertices supplied by @prop:polytope-vertex-subdiagram.
 
-2. $P$ is compact if and only if $\vol(P)<\infty$ and $P$ has no ideal vertex; equivalently, if and only if the closure of $P$ in the projective model is the convex hull of finitely many ordinary vertices.
+2. $P$ is compact if and only if $\vol(P)<\infty$ and $P$ has no ideal vertex; equivalently, if and only if the closure of $P$ in the projective model is the convex hull of finitely many [ordinary]{.other-sense} vertices.
    By @cor:ideal-vertices-are-parabolic this is the condition that no @{term:def:elliptic-subdiagram/parabolic-subdiagram} of $\Sigma$ of @{term:def:coxeter-subdiagram/rank} $n-1$ is cut out by a set of @{term:not:coxeter-polytope-faces/walls} meeting in $\overline{P}$.
 
 3. $P$ has infinite volume if and only if its closure in the projective model has a vertex outside $\overline{\HH^n_L}$ [@Vin67, §3, (9); @Vin85, Ch. I §4, no. 1].
@@ -235,7 +235,7 @@ This is [@Vin67, §3, eqs. (8) and (9)] and [@Vin85, Ch. I, §4.1].
 
 ::: {.corollary #cor:coxeter-simplex-volume title="The simplex case"}
 
-Suppose $\abs{S} = n+1$ and $P$ is a simplex, so that its $n+1$ vertices are cut out by the $n+1$ maximal proper @{term:def:coxeter-subdiagram/subdiagrams} $\Sigma_{S\sm\theset{s}}$, $s\in S$.
+Suppose $\abs{S} = n+1$ and $P$ is a simplex, so that its $n+1$ vertices are cut out by the $n+1$ [maximal]{.other-sense} proper @{term:def:coxeter-subdiagram/subdiagrams} $\Sigma_{S\sm\theset{s}}$, $s\in S$.
 Then
 
 1. $P$ is compact if and only if every $\Sigma_{S\sm\theset{s}}$ is elliptic;

@@ -92,7 +92,7 @@ The classes of $\omega$ and $\eta$ form a @{term:def:based-module} of $H^1_{\mat
 
 Thus the connection matrix in @cons:integral-monodromy-by-periods is $\frac{1}{6t}\operatorname{diag}(-1,1)$ in this @{term:def:based-module}. The minimal operator for $\omega$ is $D_t+1/(6t)$. The @{term:def:period-map/periods} of $\omega$ are constant multiples of $t^{-1/6}$, and those of $\eta$ are constant multiples of $t^{1/6}$. The substitution $t=u^6$, $x=u^2X$, $y=u^3Y$ gives the same exponents geometrically. The curve becomes $Y^2=X^3-1$, and the two forms become $u^{-1}dX/Y$ and $uX\,dX/Y$.[^elliptic-period-implementations]
 
-Fix $t_0\ne0$ and write $\zeta=e^{2\pi i/6}$. Integration of $\omega$ identifies $H_1(E_{t_0},\ZZ)$ with its @{term:def:period-map/period} @{term:def:lattice/lattice} $\Lambda\subset\CC$ [@Sil09, VI, Prop. 5.2]. For a cycle with @{term:def:period-map/period} $p$, continuation of $t^{-1/6}$ around a positive loop gives the @{term:def:period-map/period} $\zeta^{-1}p$. Thus multiplication by $\zeta^{-1}$ acts on $\Lambda$ as the monodromy. The @{term:def:period-map/periods} of two @{term:def:based-module} cycles are independent over $\RR$ even though their @{term:def:period-map/period} functions are proportional over $\CC$.
+Fix $t_0\ne0$ and write $\zeta=e^{2\pi i/6}$. Integration of $\omega$ identifies $H_1(E_{t_0},\ZZ)$ with its @{term:def:period-map/period} @{term:def:lattice/lattice} $\Lambda\subset\CC$ [@Sil09, VI, Prop. 5.2]. For a cycle with @{term:def:period-map/period} $p$, continuation of $t^{-1/6}$ around a positive loop gives the @{term:def:period-map/period} $\zeta^{-1}p$. Thus multiplication by $\zeta^{-1}$ acts on $\Lambda$ as the monodromy. The @{term:def:period-map/periods} of two @{term:def:based-module} cycles are independent over $\RR$ [even]{.other-sense} though their @{term:def:period-map/period} functions are proportional over $\CC$.
 
 Choose a shortest nonzero @{term:def:period-map/period} $\lambda$. Then $\lambda,\zeta\lambda$ belong to $\Lambda$ and form a positively oriented @{term:def:based-module} over $\RR$ of $\CC$. They also generate $\Lambda$ over $\ZZ$. Indeed, express any @{term:def:period-map/period} in this real @{term:def:based-module} and round each coefficient to the nearest integer. The remainder is a @{term:def:period-map/period} of length at most $\sqrt{3}\,|\lambda|/2$, so it vanishes by minimality. Since $\zeta^{-1}=1-\zeta$, transport sends the cycle with @{term:def:period-map/period} $\lambda$ to the cycle with @{term:def:period-map/period} $\lambda-\zeta\lambda$, and the one with @{term:def:period-map/period} $\zeta\lambda$ to the one with @{term:def:period-map/period} $\lambda$. In that ordered integral @{term:def:based-module},
 $$
@@ -191,7 +191,7 @@ $$
 \langle a,b\mid b^{-1}a^{-1}b^{-1}aba=1\rangle
 =\langle a,b\mid aba=bab\rangle.
 $$
-The projective completion has complement @{term:def:group/group} cyclic of order three, as recorded in the linked Sage documentation. These are not isomorphic: abelianizing the affine presentation gives the single relation $a=b$ on two free abelian generators, hence $\ZZ$.
+The projective completion has complement @{term:def:group/group} cyclic of order three, as recorded in the linked Sage documentation. These are not isomorphic: abelianizing the affine presentation gives the single relation $a=b$ on two @{term:def:free-module/free} abelian generators, hence $\ZZ$.
 
 For a smooth compact connected complex curve $C$, integration defines an embedding
 $$

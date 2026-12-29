@@ -183,7 +183,7 @@ A chosen partial resolution @{term:def:module-subcategories} through @{term:def:
 ## Finite presentations over the integers: mixed modules and selected maps {#sec-integral-presentation-examples}
 
 ::: {.example #ex:mixed-integral-presentation title="A mixed free and torsion module"}
-Let $F=\bZ^3$, $T=\bZ/2\bZ$, and $M=F\oplus T$, presented by the single relation $2e_4$ in $\bZ^4$. The torsion submodule is the @{term:def:kernel-cokernel} of the projection $M\to F$, and has two elements. The free @{term:def:rank-of-free-module/rank} of $M$ is three. The nonunit, nonzero torsion invariant factor is $2$; a Smith presentation padded to four diagonal entries has one $2$ and three zeros, not three units. Indeed a unit diagonal relation kills its generator and a zero relation leaves it free.
+Let $F=\bZ^3$, $T=\bZ/2\bZ$, and $M=F\oplus T$, presented by the single relation $2e_4$ in $\bZ^4$. The torsion submodule is the @{term:def:kernel-cokernel} of the projection $M\to F$, and has two elements. The @{term:def:free-module/free} @{term:def:rank-of-free-module/rank} of $M$ is three. The nonunit, nonzero torsion invariant factor is $2$; a Smith presentation padded to four diagonal entries has one $2$ and three zeros, not three units. Indeed a unit diagonal relation kills its generator and a zero relation leaves it @{term:def:free-module/free}.
 
 The quotient $M/T$ is canonically identified with $F$ using the displayed projection. The choice of a section of the quotient is additional data: in general sections of $M\to M/T$ form a torsor under $\operatorname{Hom}_{\bZ}(M/T,T)$ when nonempty. In this example both $(x_1,x_2,x_3)\mapsto(x_1,x_2,x_3,0)$ and $(x_1,x_2,x_3)\mapsto(x_1,x_2,x_3,\bar x_1)$ are sections, since both are linear and compose with the quotient to the identity. Their @{term:def:codomain-of-a-map/images} differ.
 
@@ -202,7 +202,7 @@ $$
  \ker f=\bZ(a_2-2a_1),\qquad \im f=\bZ b_1,\qquad
  \operatorname{coker} f\simeq\bZ b_2.
 $$
-In contrast $g(a_1)=b_1$, $g(a_2)=2b_2$ has matrix $\operatorname{diag}(1,2)$, is injective, and has @{term:def:abelian-category/image} $\bZ b_1\oplus2\bZ b_2$. This @{term:def:abelian-category/image} is free of @{term:def:rank-of-free-module/rank} two. Its inclusion in $B$ has @{term:def:index} two, and its @{term:def:kernel-cokernel/cokernel} is $\bZ/2\bZ$, with quotient map $u b_1+v b_2\mapsto\bar v$. These statements follow from the coordinate formulas, which also supply the @{term:def:kernel-cokernel} inclusion, @{term:def:abelian-category/image} inclusion, and quotient maps.
+In contrast $g(a_1)=b_1$, $g(a_2)=2b_2$ has matrix $\operatorname{diag}(1,2)$, is injective, and has @{term:def:abelian-category/image} $\bZ b_1\oplus2\bZ b_2$. This @{term:def:abelian-category/image} is @{term:def:free-module/free} of @{term:def:rank-of-free-module/rank} two. Its inclusion in $B$ has @{term:def:index} two, and its @{term:def:kernel-cokernel/cokernel} is $\bZ/2\bZ$, with quotient map $u b_1+v b_2\mapsto\bar v$. These statements follow from the coordinate formulas, which also supply the @{term:def:kernel-cokernel} inclusion, @{term:def:abelian-category/image} inclusion, and quotient maps.
 
 For $A=B=\bZ$, multiplication by $2$ is an endomorphism but not an automorphism: its @{term:def:abelian-category/image} omits $1$.
 :::
@@ -232,7 +232,7 @@ If also $su=s'$, then $u=s^{-1}s'$, because $s$ is monic.
 ::: {.example #ex:frame-stabilizer-nontrivial title="A frame with a nontrivial stabilizer"}
 Let $R\neq0$, let $I=\{1,2\}$, let $M=R$ and let $s\colon R^2\to R$ be $s(a,b)=a$.
 The map $u(a,b)=(a,a+b)$ is an automorphism of $R^2$ with inverse $(a,b)\mapsto(a,b-a)$, and $u\neq\id$.
-Since $su(a,b)=a=s(a,b)$, the element $u$ fixes $(M,s)$, so the action of @prop:automorphisms-act-on-frames is not free.
+Since $su(a,b)=a=s(a,b)$, the element $u$ fixes $(M,s)$, so the action of @prop:automorphisms-act-on-frames is not @{term:def:free-module/free}.
 :::
 
 ## The free module functor {#sec-free-module-functor}

@@ -43,7 +43,7 @@ itself need not be smooth [@Muk88, Prop. 8.10].
 ::: {.notation #not:k3-automorphism-data title="Lattice data of a K3 surface" defines="$L$; neron-severi-lattice-2|Néron–Severi lattice; s|$S$; rho|$\rho$; transcendental lattice; t|$T$; c-x|$C_X$; amp-x|$\Amp(X)$; c-s|$\mathcal C_S$; Hodge isometry; g-x|$G_X$; p-s|$P_S$; orth-plus-s|$\Orth^+(S)$; w-s|$W(S)$; widetilde-orth-s|$\widetilde\Orth(S)$; widetilde-orth-plus-s|$\widetilde\Orth^+(S)$; bar-u-q|$\bar u_q$; gamma-q|$\gamma_q$; q|$Q$; a|$a$; b|$b$; neron-severi-lattice|Néron–Severi lattice"}
 
 Let $X$ be a $K3$ surface (@def:k3-surface).
-Put $L\definedas H^2(X;\ZZ)$ with its cup-product pairing; it is even and unimodular by @prop:k3-lattice.
+Put $L\definedas H^2(X;\ZZ)$ with its cup-product pairing; it is @{term:def:even-lattice/even} and unimodular by @prop:k3-lattice.
 Let $S\definedas\NS(X)$ be the @{term:not:k3-automorphism-data/neron-severi-lattice}, of @{term:def:rank-of-free-module/rank} $\rho=\rho(X)$, and let $T\definedas S^{\perp L}$ be the @{term:not:k3-automorphism-data/transcendental-lattice}.
 Let $C_X\iscontainedin H^{1,1}(X)\intersect H^2(X;\RR)$ be the positive cone and $\Amp(X)\iscontainedin S\tensor\RR$ the @{term:def:ample-cone} of [@PS24, §19.1] (@def:ample-cone).
 Put $\mathcal C_S\definedas C_X\intersect(S\tensor\RR)$.
@@ -76,7 +76,7 @@ $$
 In @not:k3-automorphism-data:
 
 1. $S=H^{1,1}(X)\intersect L$, and $S$ and $T$ are primitive sublattices of $L$ with $T=S^{\perp L}$ and $S=T^{\perp L}$.
-2. $S$ is even and @{term:def:polarization/nondegenerate} of @{term:def:signature} $(1,\rho-1)$.
+2. $S$ is @{term:def:even-lattice/even} and @{term:def:polarization/nondegenerate} of @{term:def:signature} $(1,\rho-1)$.
 3. $H^{2,0}(X)\iscontainedin T\tensor\CC$.
 4. An isometry of $L$ is a @{term:not:k3-automorphism-data/hodge-isometry} if and only if its complex extension @{term:def:group-orbit/preserves} each of $H^{2,0}(X)$, $H^{1,1}(X)$ and $H^{0,2}(X)$.
 :::
@@ -88,15 +88,15 @@ If $nx\in S$ with $x\in L$ and $n\neq0$, then $x$ has type $(1,1)$, so $x\in S$;
 An orthogonal complement is @{term:def:saturation/primitive}.
 Since $X$ is projective, $S$ and $T$ are orthogonal complements of each other in $L$ [@PS24, Lemma B.2.7].
 
-(2) $S$ is even because $L$ is even.
-It is nondegenerate [@PS24, Lemma B.2.7], so $S\perp S^{\perp L}=S\perp T$ has finite @{term:def:index} in $L$.
+(2) $S$ is @{term:def:even-lattice/even} because $L$ is @{term:def:even-lattice/even}.
+It is @{term:def:polarization/nondegenerate} (see [@PS24, Lemma B.2.7]), so $S\perp S^{\perp L}=S\perp T$ has finite @{term:def:index} in $L$.
 The @{term:def:lattice/lattice} $T$ has @{term:def:signature} $(2,20-\rho)$ [@PS24, proof of Theorem 20.1.1], and $L$ has @{term:def:signature} $(3,19)$, so $S$ has @{term:def:signature} $(1,\rho-1)$.
 
 (3) Classes of type $(2,0)$ and of type $(1,1)$ are @{term:def:orthogonal-complement/orthogonal}, because a $(3,1)$-form on a surface is zero.
 So $H^{2,0}(X)$ is @{term:def:orthogonal-complement/orthogonal} to $S\tensor\CC$, that is, $H^{2,0}(X)\iscontainedin(S^{\perp L})\tensor\CC=T\tensor\CC$.
 
 (4) Let $\sigma$ span $H^{2,0}(X)$.
-Then $\sigma^2=0$ and $\sigma\cdot\bar\sigma>0$ [@MS24, §2.2], so the pairing is nondegenerate on $H^{2,0}(X)\oplus H^{0,2}(X)$.
+Then $\sigma^2=0$ and $\sigma\cdot\bar\sigma>0$ [@MS24, §2.2], so the pairing is @{term:def:polarization/nondegenerate} on $H^{2,0}(X)\oplus H^{0,2}(X)$.
 By type, $H^{1,1}(X)$ is @{term:def:orthogonal-complement/orthogonal} to that sum, and the dimensions are $2$ and $20$ [@PS24, Proposition 19.1.1].
 Hence $H^{1,1}(X)=(H^{2,0}(X)\oplus H^{0,2}(X))^\perp$.
 An isometry $g$ of $L$ @{term:def:commutative-diagram/commutes} with complex conjugation on $L\tensor\CC$.
@@ -271,7 +271,7 @@ This identifies every map of the displayed sequence with the corresponding map o
 ::: {.definition #def:k3-mm-obstruction title="The signed Miranda–Morrison obstruction of a K3 surface" defines="signed Miranda–Morrison obstruction; a-2|$A_2$; operatorname-ob-x|$\operatorname{ob}_X$"}
 
 In @not:k3-automorphism-data, suppose $\rho\geq3$.
-Then $S$ is @{term:def:polarization/nondegenerate}, @{term:def:definiteness/indefinite}, even and of @{term:def:rank-of-free-module/rank} $\rho\geq3$ by @prop:k3-ns-transcendental, and its @{term:def:group/group} $\Orth^+(S)$ in @thm:signed-miranda-morrison is the @{term:def:group/group} $\Orth^+(S)$ of @not:k3-automorphism-data by @lem:k3-sign-structure.
+Then $S$ is @{term:def:polarization/nondegenerate}, @{term:def:definiteness/indefinite}, @{term:def:even-lattice/even} and of @{term:def:rank-of-free-module/rank} $\rho\geq3$ by @prop:k3-ns-transcendental, and its @{term:def:group/group} $\Orth^+(S)$ in @thm:signed-miranda-morrison is the @{term:def:group/group} $\Orth^+(S)$ of @not:k3-automorphism-data by @lem:k3-sign-structure.
 Define the @{term:def:k3-mm-obstruction} @{term:def:k3-mm-obstruction/operatorname-ob-x} by
 $$
 \operatorname{ob}_X\definedas e_S^+\circ b|_{G_X}\colon G_X\too\operatorname{MM}^+(S),
@@ -349,7 +349,7 @@ Then $a\colon P_S\to Q$ is @{term:def:injective-map/injective}, so $A_1=1$ and $
 The two boundary rays of the positive cone of $S$ are rational because one of them is generated by a @{term:def:base-scheme/fibre} and $S$ has @{term:def:rank-of-free-module/rank} two.
 An isometry preserving the ample cone either fixes both @{term:def:saturation/primitive} generators and is the identity, or interchanges them.
 In the second case both rays are nef.
-The calculation in [@MS24, Lemma 3.2 and proof of Proposition 3.10, equation (3.8)] shows that the two generators divided by their common divisibility give distinct discriminant classes in this case.
+The calculation in [@MS24, Lemma 3.2 and proof of Proposition 3.10, equation (3.8)] shows that the two generators divided by their common @{term:def:lattice-divisibility/divisibility} give distinct discriminant classes in this case.
 The interchange therefore acts nontrivially on the discriminant group of $S$.
 This proves $\ker a=1$.
 By @thm:k3-aut-fibre-product a given $t\in G_X$ extends exactly when $b(t)=a(s)$ for some $s\in P_S$.
@@ -361,7 +361,7 @@ Injectivity gives uniqueness, proving both assertions about the restriction.
 ::: {.construction #cons:k3-aut-group-generators title="Group generators of $\Aut(X)$ from the fibre product" defines="$H$; k|$K$; n|$N$; a-1|$A_1$; y-n|$Y_N$; r-h|$r_h$; s-i|$s_i$"}
 
 Take @not:k3-automorphism-data.
-Let $Y\iscontainedin P_S$ be a symmetric set of @{term:def:group/group} generators of $P_S$ and let $Z\iscontainedin G_X$ be a set of @{term:def:group/group} generators of $G_X$, given as isometries of $S$ and of $T$; let $\gamma_q$ be given.
+Let $Y\iscontainedin P_S$ be a [symmetric]{.other-sense} set of @{term:def:group/group} generators of $P_S$ and let $Z\iscontainedin G_X$ be a set of @{term:def:group/group} generators of $G_X$, given as isometries of $S$ and of $T$; let $\gamma_q$ be given.
 
 1. Put $H\definedas a(P_S)=\generators{a(Y)}\le Q$. It is finite because $A_{S,q}$ is finite.
 2. Let @{term:cons:k3-aut-group-generators/k} be the subgroup $b|_{G_X}^{-1}(H)\le G_X$. The @{term:def:group/group} $G_X$ is finite cyclic [@MS24, §2.2], so $K$ is finite cyclic.

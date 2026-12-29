@@ -52,7 +52,7 @@ Limits of $D$ are unique up to a unique @{term:def:isomorphism-of-objects/isomor
 
 Fix the diagram shape $J$. Two constructions of the homotopy colimit agree up to equivalence on each diagram. What compares these choices as the diagram varies?
 
-In an ordinary category, choose a universal cocone $\eta_D\colon D\to\Delta C_D$ for each $D$. A natural transformation $u\colon D\to E$ gives the cocone $\eta_Eu$. Universality gives a unique arrow $C_u\colon C_D\to C_E$ with $\Delta(C_u)\eta_D=\eta_Eu$. The identity and composition laws follow by applying the same uniqueness to $\eta_D$ and to $\eta_Fvu$. Two choices of universal cocones consequently give a unique natural @{term:def:isomorphism-of-objects/isomorphism} compatible with their legs.
+In an [ordinary]{.other-sense} category, choose a universal cocone $\eta_D\colon D\to\Delta C_D$ for each $D$. A natural transformation $u\colon D\to E$ gives the cocone $\eta_Eu$. Universality gives a unique arrow $C_u\colon C_D\to C_E$ with $\Delta(C_u)\eta_D=\eta_Eu$. The identity and composition laws follow by applying the same uniqueness to $\eta_D$ and to $\eta_Fvu$. Two choices of universal cocones consequently give a unique natural @{term:def:isomorphism-of-objects/isomorphism} compatible with their legs.
 
 In an $\infty$-category admitting $J$-shaped colimits, the corresponding structure is the adjunction
 $

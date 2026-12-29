@@ -11,7 +11,7 @@ A @{term:def:torsion-pairing/torsion-linking-pairing} is a bilinear form
 $$
 b\colon T\tensor_RT\longrightarrow K/R
 $$
-with $T$ of finite length; equivalently, it is an object of $\mathcal B_{R,K/R}^{\mathrm{fl}}$. The left and right adjoints and their complete radical–coradical exact sequences are the restrictions of @def:pairing-adjoints.
+with $T$ of finite length; equivalently, it is an object of $\mathcal B_{R,K/R}^{\mathrm{fl}}$. The left and right adjoints and their complete @{term:def:pairing-adjoints/radical}–@{term:def:pairing-adjoints/coradical} exact sequences are the restrictions of @def:pairing-adjoints.
 :::
 
 ::: {.definition #def:torsion-Pontryagin-dual title="The dual of a finite torsion module" defines="torsion dual; t-dagger|$T^\dagger$; evaluation morphism; eta-t|$\eta_T$"}
@@ -43,15 +43,15 @@ The module $K/R$ is injective. Indeed, every nonzero ideal $I$ is projective [@s
 
 A finite-length torsion module is the direct sum of its primary components at nonzero primes. Over the discrete valuation ring $R_{\mathfrak p}$, choose a uniformizer $\pi$. The dual of $R_{\mathfrak p}/\pi^eR_{\mathfrak p}$ is $\pi^{-e}R_{\mathfrak p}/R_{\mathfrak p}$, which has the same length. The evaluation pairing is $([x],[y/\pi^e])\mapsto xy/\pi^e+R_{\mathfrak p}$, and it identifies the cyclic module with its double dual. Finite direct sums give $\eta_T$ and the asserted local lengths.
 
-If $R$ is not a field, every maximal ideal is nonzero, so a composition series of a finite-length module has torsion factors and the module is torsion. If $R=K$, then $K/R=0$ and $\eta_T$ is the zero map $T\to0$, proving the remaining assertions.
+If $R$ is not a field, every [maximal]{.other-sense} ideal is nonzero, so a composition series of a finite-length module has torsion factors and the module is torsion. If $R=K$, then $K/R=0$ and $\eta_T$ is the zero map $T\to0$, proving the remaining assertions.
 :::
 
 ::: {.proposition #prop:torsion-perfectness title="Nondegenerate linking pairings are perfect"}
-Let $b\colon T\tensor_RT\too K/R$ be a symmetric pairing on a finite-length $R$-module $T$, with adjoint (@def:polarization)
+Let $b\colon T\tensor_RT\too K/R$ be a @{term:def:form-axioms/symmetric} pairing on a finite-length $R$-module $T$, with adjoint (@def:polarization)
 $$
 b^\sharp\colon T\longrightarrow T^\dagger.
 $$
-Then $\ker(b^\sharp)=0$ if and only if $b^\sharp$ is an @{term:def:isomorphism-of-objects/isomorphism}. If $T$ is torsion, these conditions are also equivalent to $\operatorname{coker}(b^\sharp)=0$. Hence a symmetric finite @{term:def:torsion-pairing/torsion-linking-pairing} is nondegenerate exactly when it is perfect.
+Then $\ker(b^\sharp)=0$ if and only if $b^\sharp$ is an @{term:def:isomorphism-of-objects/isomorphism}. If $T$ is torsion, these conditions are also equivalent to $\operatorname{coker}(b^\sharp)=0$. Hence a @{term:def:form-axioms/symmetric} finite @{term:def:torsion-pairing/torsion-linking-pairing} is @{term:def:pairing-adjoints/nondegenerate} exactly when it is @{term:def:pairing-adjoints/perfect}.
 
 The complete exact sequence is
 $$
@@ -67,7 +67,7 @@ For torsion $T$, the modules $T$ and $T^\dagger$ have identical finite lengths a
 ## Discriminant forms as categorical cokernels {#sec-torsion-discriminants}
 
 ::: {.theorem #thm:metric-discriminant-perfect-linking title="Metric-dual cokernels give perfect linking pairings"}
-Let $L\in\mathbf{Lat}_R^{\mathrm{nd}}$ be a symmetric integral @{term:def:lattice/lattice}. The metric dual $L^\#=L^{\#R}$ of @def:metric-dual and its embedding $\iota_L\colon L\injects L^\#$ have the finite-length module @{term:def:kernel-cokernel/cokernel} sequence
+Let $L\in\mathbf{Lat}_R^{\mathrm{nd}}$ be a @{term:def:form-axioms/symmetric} integral @{term:def:lattice/lattice}. The metric dual $L^\#=L^{\#R}$ of @def:metric-dual and its embedding $\iota_L\colon L\injects L^\#$ have the finite-length module @{term:def:kernel-cokernel/cokernel} sequence
 $$
 0\too L\xrightarrow{\iota_L}L^\#
 \xrightarrow{\pi_L}A_L^\sharp\too0.
@@ -80,7 +80,7 @@ $$
 (\pi_L(x),\pi_L(y))&\longmapsto\beta_{L_K}(x,y)+R.
 \end{aligned}
 $$
-This is a perfect symmetric @{term:def:torsion-pairing/torsion-linking-pairing}. For $R=\bZ$, it is the composite of the @{term:def:discriminant/bilinear-discriminant-form} $A_L$ of @def:discriminant with the canonical value-module inclusion $W_b(L)\injects\bQ/\bZ$.
+This is a @{term:def:pairing-adjoints/perfect} @{term:def:form-axioms/symmetric} @{term:def:torsion-pairing/torsion-linking-pairing}. For $R=\bZ$, it is the composite of the @{term:def:discriminant/bilinear-discriminant-form} $A_L$ of @def:discriminant with the canonical value-module inclusion $W_b(L)\injects\bQ/\bZ$.
 :::
 
 ::: {.proof}
@@ -88,10 +88,10 @@ The formula descends along $\pi_L$ in both entries: $\beta_{L_K}(L,L^\#)\subsete
 :::
 
 ::: {.example #ex:rank-one-discriminant-linking title="The linking form of a rank-one lattice"}
-For $R=\bZ$ and the integral rank-one @{term:def:lattice/lattice} $L=\generators{m}$ with $m>0$, the metric dual is $L^\#=\tfrac1m\bZ$. Its @{term:def:kernel-cokernel/cokernel} $A_L^\sharp\isoto\bZ/m\bZ$ has perfect linking pairing
+For $R=\bZ$ and the integral rank-one @{term:def:lattice/lattice} $L=\generators{m}$ with $m>0$, the metric dual is $L^\#=\tfrac1m\bZ$. Its @{term:def:kernel-cokernel/cokernel} $A_L^\sharp\isoto\bZ/m\bZ$ has @{term:def:pairing-adjoints/perfect} linking pairing
 $$
 \overline\beta_L(\bar a,\bar b)=\frac{ab}{m}+\bZ
 \quad\text{in }\bQ/\bZ.
 $$
-If $m$ is even, the corresponding quadratic discriminant refinement is $q_L(\bar a)=a^2/m+2\bZ$ in $\bQ/2\bZ$, with its natural value module as in @def:discriminant.
+If $m$ is [even]{.other-sense}, the corresponding quadratic discriminant refinement is $q_L(\bar a)=a^2/m+2\bZ$ in $\bQ/2\bZ$, with its natural value module as in @def:discriminant.
 :::

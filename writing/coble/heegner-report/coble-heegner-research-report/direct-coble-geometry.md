@@ -2,7 +2,7 @@
 
 ## The invariant linear system {#sec-invariant-system}
 
-The vector space $H^0\qty{Y,\mathcal O_Y(4,4)}^\tau$ has @{term:def:based-module} the monomials whose two affine exponents have even sum.
+The vector space $H^0\qty{Y,\mathcal O_Y(4,4)}^\tau$ has @{term:def:based-module} the monomials whose two affine exponents have [even]{.other-sense} sum.
 It has dimension $13$, so its projectivization is $\bP^{12}$.
 
 Fix a $\tau$-fixed point $p\in Y$.
@@ -24,8 +24,8 @@ The curve $B=(f=0)$ has an ordinary node at $p$ if and only if $a_{00}=0$ and $a
 ::: {.proof}
 The first condition says that $p\in B$.
 Invariance kills the linear part.
-The second condition says that the quadratic tangent [cone]{.other-sense} is nondegenerate.
-This is the analytic criterion for an ordinary plane node.
+The second condition says that the quadratic tangent [cone]{.other-sense} is @{term:def:polarization/nondegenerate}.
+This is the analytic criterion for an [ordinary]{.other-sense} plane node.
 :::
 
 ## Toric interpretation {#sec-coble-toric-model}
@@ -33,7 +33,7 @@ This is the analytic criterion for an ordinary plane node.
 Let $Q$ be the square polytope of $\mathcal O_Y(4,4)$.
 The quotient $W=Y/\tau$ is the toric surface defined by the same rational polygon but with character @{term:def:toric-lattice} $\bZ^2_{\mathrm{ev}} =\{(a,b)\in\bZ^2:a+b\in2\bZ\}$.
 
-The invariant monomials are precisely the @{term:def:lattice/lattice} points of $Q$ in this even sublattice.
+The invariant monomials are precisely the @{term:def:lattice/lattice} points of $Q$ in this @{term:def:even-lattice/even} sublattice.
 If $P$ is the pyramid over $Q$ with apex corresponding to $z^2$, the K3 hypersurface is defined in the toric threefold $V_P$.
 The quotient by the sign @{term:def:endomorphism-monoid/involution} uses the character @{term:def:toric-lattice}
 
@@ -79,14 +79,14 @@ The @{term:def:endomorphism-monoid/involution} $\iota_{\Co}$ acts by $(x,y,z)\ma
 Its two lifts to $\bA^2_{u,v}$ are $(u,v)\mapsto(iu,iv)$ and $(u,v)\mapsto(-iu,-iv)$. They differ by the @{term:def:kernel-cokernel} $\{\pm1\}$, and both send $(u^2,v^2,uv)$ to $(-u^2,-v^2,-uv)$.
 
 Composing the two quotients gives $\bA^2/\mu_4$ acting by $(u,v)\mapsto(\zeta u,\zeta v)$ for $\zeta^4=1$, which is the cyclic quotient singularity $\frac14(1,1)$.
-So the quotient has a $\frac14(1,1)$ point at the @{term:def:codomain-of-a-map/image} of the node, and that is the only singular point arising from the node because the action is free away from the origin of $\bA^2$.
+So the quotient has a $\frac14(1,1)$ point at the @{term:def:codomain-of-a-map/image} of the node, and that is the only singular point arising from the node because the action is @{term:def:free-group-action/free} away from the origin of $\bA^2$.
 :::
 
 ## Equivariant smoothing {#sec-equivariant-smoothing}
 
 Start with an invariant branch curve whose only singularity is an ordinary node at $p$ and which avoids the other three fixed points. Vary the coefficient $a_{00}$ in a one-parameter family near $0$.
 For $a_{00}\ne0$, the branch curve avoids the fixed point $p$, the K3 cover is smooth near the corresponding @{term:def:base-scheme/fiber}, and the @{term:def:endomorphism-monoid/involution} $\iota_{\Co}$ has no fixed point over $p$.
-If the branch curve avoids all four $\tau$-fixed points, then the same fixed-point calculation shows that $\iota_{\Co}$ is fixed-point free.
+If the branch curve avoids all four $\tau$-fixed points, then the same fixed-point calculation shows that $\iota_{\Co}$ is fixed-point [free]{.other-sense}.
 Its quotient is an Enriques surface.
 
 ::: {.proposition #prop:explicit-smoothing title="explicit Coble-to-Enriques smoothing"}
@@ -96,7 +96,7 @@ The invariant $(4,4)$ family obtained by varying $a_{00}$ gives an explicit equi
 ::: {.proof}
 
 By @prop:local-quarter the singular quotient is $\bA^2/\mu_4$ of type $\frac14(1,1)$ at the @{term:def:codomain-of-a-map/image} of the node, and the smoothing is the family obtained by restoring the constant term killed there.
-The nondegenerate quadratic part gives a smoothing of the node when $a_{00}\ne0$ is sufficiently small. Smoothness away from $p$ and avoidance of the other three fixed points are open conditions, so after shrinking the parameter neighbourhood the branch curve is smooth and avoids all four fixed points for every nonzero parameter. The K3 cover $X$ is then smooth and $\iota_{\Co}$ acts freely. For the étale quotient $\pi:X\to S$, the identity $\pi^*K_S=K_X\sim0$ and the @{term:not:lattice-basic-invariants} give $2K_S\sim0$. Trace splits $H^1(S,\OO_S)$ into $H^1(X,\OO_X)=0$, so $q(S)=0$. Moreover $H^0(S,K_S)=H^0(X,K_X)^{\iota_\Co}=0$, since the @{term:def:endomorphism-monoid/involution} is nonsymplectic. Thus $K_S\not\sim0$, and $S$ is Enriques.
+The @{term:def:polarization/nondegenerate} quadratic part gives a smoothing of the node when $a_{00}\ne0$ is sufficiently small. Smoothness away from $p$ and avoidance of the other three fixed points are open conditions, so after shrinking the parameter neighbourhood the branch curve is smooth and avoids all four fixed points for every nonzero parameter. The K3 cover $X$ is then smooth and $\iota_{\Co}$ acts freely. For the étale quotient $\pi:X\to S$, the identity $\pi^*K_S=K_X\sim0$ and the @{term:not:lattice-basic-invariants} give $2K_S\sim0$. Trace splits $H^1(S,\OO_S)$ into $H^1(X,\OO_X)=0$, so $q(S)=0$. Moreover $H^0(S,K_S)=H^0(X,K_X)^{\iota_\Co}=0$, since the @{term:def:endomorphism-monoid/involution} is nonsymplectic. Thus $K_S\not\sim0$, and $S$ is Enriques.
 The double-cover algebra is locally free of @{term:def:finite-locally-free-module/rank} two over the fixed smooth quotient surface, hence flat over the parameter disc. The @{term:def:endomorphism-monoid/involution} acts over that disc. Its invariant algebra is a direct summand by the Reynolds operator $\frac12(1+\iota_{\Co})$, so the quotient family is flat as well. Its central @{term:def:base-scheme/fibre} is the singular quotient of @prop:local-quarter and its nonzero @{term:def:base-scheme/fibres} are the Enriques quotients just identified.
 :::
 
@@ -133,7 +133,7 @@ is a $\mu_2$-gerbe. Consequently $[U/G]$ is the deck rigidification of the prese
 :::
 
 ::: {.proof}
-The cover algebra has even summand $\OO_{Y_T}$ and odd summand $L_T^{-1}$. An @{term:def:isomorphism-of-objects/isomorphism} over $g$ restricts to $g^*$ on the even summand. The canonical linearization identifies the two odd lines, so its odd component differs from that lift by a unit on $Y\times T$. Since the projection $Y\times T\to T$ has structure-sheaf direct [image]{.other-sense} $\OO_T$ universally, that unit belongs to $\Gamma(T,\OO_T^\times)$. Compatibility with multiplication gives precisely the relation in (2), in the action convention of (1). The action groupoid and its stackification give (3). The @{term:def:kernel-cokernel} of the isogeny acts trivially on $V^\circ$, while $V^\circ\to U$ is the scalar $\GG_m$-torsor; this proves (4), with the root-gerbe description of @prop:coble-cover-root-gerbe.
+The cover algebra has [even]{.other-sense} summand $\OO_{Y_T}$ and [odd]{.other-sense} summand $L_T^{-1}$. An @{term:def:isomorphism-of-objects/isomorphism} over $g$ restricts to $g^*$ on the [even]{.other-sense} summand. The canonical linearization identifies the two [odd]{.other-sense} lines, so its [odd]{.other-sense} component differs from that lift by a unit on $Y\times T$. Since the projection $Y\times T\to T$ has structure-sheaf direct [image]{.other-sense} $\OO_T$ universally, that unit belongs to $\Gamma(T,\OO_T^\times)$. Compatibility with multiplication gives precisely the relation in (2), in the action convention of (1). The action groupoid and its stackification give (3). The @{term:def:kernel-cokernel} of the isogeny acts trivially on $V^\circ$, while $V^\circ\to U$ is the scalar $\GG_m$-torsor; this proves (4), with the root-gerbe description of @prop:coble-cover-root-gerbe.
 
 For (5), an element of $C_{\operatorname{PGL}_2}([-1])$ has the form $z\mapsto sz$ or $z\mapsto s/z$. A @{term:def:group-orbit/stabilizer} of $[f]$ fixes its unique node. Hence, after placing the node at $(0,0)$, neither component can be an inversion. Without exchanging the factors, comparison of the coefficients at $(2,0),(1,1),(0,2),(4,0),(0,4)$ gives
 $$
@@ -301,9 +301,9 @@ as algebras, and the pulled-back $c_T$ is the Stein contraction. The covers, con
 :::
 
 ::: {.proof}
-Each @{term:def:base-scheme/fibre} section $f_s$ is nonzero on the integral surface $Y$. Its zero scheme is therefore Cartier, and the fibrewise Cartier criterion on the flat family $W\to V^\circ$ gives (1). The node condition makes its quadratic term in the two coordinates normal to $\Sigma$ nondegenerate. Thus its order along $\Sigma$ is exactly two. On $V_i^\circ$, the blow-up is $(\Bl_{p_i}Y)\times V_i^\circ$; it separates the two branches of the node. The strict transform is smooth over the base and has genus $(4-1)(4-1)-1=8$.
+Each @{term:def:base-scheme/fibre} section $f_s$ is nonzero on the integral surface $Y$. Its zero scheme is therefore Cartier, and the fibrewise Cartier criterion on the flat family $W\to V^\circ$ gives (1). The node condition makes its quadratic term in the two coordinates normal to $\Sigma$ @{term:def:polarization/nondegenerate}. Thus its order along $\Sigma$ is exactly two. On $V_i^\circ$, the blow-up is $(\Bl_{p_i}Y)\times V_i^\circ$; it separates the two branches of the node. The strict transform is smooth over the base and has genus $(4-1)(4-1)-1=8$.
 
-The section $\sigma^*f^{\mathrm{univ}}$ divided by the square of the exceptional equation defines the double cover with root line $L'=\sigma^*L(-\mathcal E)$. In particular its odd eigensheaf is explicitly
+The section $\sigma^*f^{\mathrm{univ}}$ divided by the square of the exceptional equation defines the double cover with root line $L'=\sigma^*L(-\mathcal E)$. In particular its [odd]{.other-sense} eigensheaf is explicitly
 $$
 \mathcal N'=(L')^{-1}=\sigma^*L^{-1}(\mathcal E).
 $$
@@ -320,7 +320,7 @@ g_{T*}\OO
  =\sigma_{T*}(\OO\oplus\sigma_T^*L_T^{-1}(\mathcal E_T))
  =\OO_{Y\times T}\oplus L_T^{-1}.
 $$
-The multiplication is $f_T^{\mathrm{univ}}$, by construction of $L'$ and the divided branch section. Equivalently it agrees off the node section, and restriction there is injective: in its local product coordinates the node ideal is $(x,y)$ and $x$ remains a nonzerodivisor after every complex base change. This proves the algebra identity even for nonreduced $T$, and its relative spectrum gives the claimed Stein factorization. On the complement of $E$ it is an @{term:def:isomorphism-of-objects/isomorphism}. Each $E_s$ is the double cover of the exceptional $\PP^1$ branched at its two distinct intersections with $\widetilde{\mathcal B}_s$; hence $E\to V^\circ$ is a smooth conic bundle and $E_s^2=2(-1)=-2$.
+The multiplication is $f_T^{\mathrm{univ}}$, by construction of $L'$ and the divided branch section. Equivalently it agrees off the node section, and restriction there is injective: in its local product coordinates the node ideal is $(x,y)$ and $x$ remains a nonzerodivisor after every complex base change. This proves the algebra identity [even]{.other-sense} for nonreduced $T$, and its relative spectrum gives the claimed Stein factorization. On the complement of $E$ it is an @{term:def:isomorphism-of-objects/isomorphism}. Each $E_s$ is the double cover of the exceptional $\PP^1$ branched at its two distinct intersections with $\widetilde{\mathcal B}_s$; hence $E\to V^\circ$ is a smooth conic bundle and $E_s^2=2(-1)=-2$.
 
 The singular double cover is finite locally free of degree two over $W$, hence flat and projective over $V^\circ$. The ordinary node of its branch gives an $A_1$ singularity. Locally at that node, the two lifts are
 $$
@@ -336,7 +336,7 @@ h^2=4,\quad \alpha^2=-2,\quad h\cdot\alpha=0,
 $$
 Since $\widetilde Y=\Bl_p(\PP^1\times\PP^1)$ is del Pezzo of degree seven, $-K_{\widetilde Y}$ is ample and its finite pullback is $A$. The identities defining $h,h_{\mathcal X}$ give the remaining assertions of (4).
 
-Finally, $g\in G$ permutes the node sections and acts on their blow-up; its canonical lift to $L$ and multiplication of the cover coordinate by $t$ carry the cover equation to $t^2(g\cdot f)$. On the odd eigensheaf the corresponding pullback is $s\mapsto t^{-1}(g^{-1})^*s$. These maps respect multiplication and compose according to the @{term:def:group/group} law, proving (6).
+Finally, $g\in G$ permutes the node sections and acts on their blow-up; its canonical lift to $L$ and multiplication of the cover coordinate by $t$ carry the cover equation to $t^2(g\cdot f)$. On the [odd]{.other-sense} eigensheaf the corresponding pullback is $s\mapsto t^{-1}(g^{-1})^*s$. These maps respect multiplication and compose according to the @{term:def:group/group} law, proving (6).
 :::
 
 ::: {.theorem #thm:presented-family-representability title="The presented quotient stack and its total families"}
@@ -365,7 +365,7 @@ for every $T'\to T$. In particular $\underline{\mathrm{Aut}}_{\mathcal P}(f)=\ma
 ::: {.proof}
 The quotient groupoid is $(V^\circ,\widetilde G\times V^\circ)$ with source the projection and target the action. Its arrow sheaves are those of (2). The @{term:def:group/group} $\widetilde G$ is smooth over $\bC$, so the source and target are smooth: the target is the projection composed with $(g,x)\mapsto(g,gx)$. The quotient-stack theorem [@stacks-06FI] gives (1) and (4), and equivariant descent gives the total families. The definition of $\mathfrak F_{\mathrm{cov}}$ uses this same action groupoid, so $\Phi$ is the asserted equivalence and (5) follows by base change.
 
-For (3), suppose a stabilizing pair $(g,t)$ acts trivially on a presented tuple over $T$. Its singular cover $\mathcal X_T\to Y\times T$ is finite locally free of @{term:def:finite-locally-free-module/rank} two and hence faithfully flat. Compatibility with this map forces $g=1$. On its odd invertible summand the action is multiplication by $t^{-1}$, so $t=1$. This argument is stable under every base change. In the @{term:def:base-scheme/fibre} over a specified object of $\mathfrak F_{\mathrm{cov}}$, automorphisms are the @{term:def:kernel-cokernel} just computed. In the self-fibre-product, an automorphism is a pair $(u_1,u_2)$ with $\Phi(u_1)=\Phi(u_2)$, hence $u_1=u_2$; this proves (6).
+For (3), suppose a stabilizing pair $(g,t)$ acts trivially on a presented tuple over $T$. Its singular cover $\mathcal X_T\to Y\times T$ is finite locally free of @{term:def:finite-locally-free-module/rank} two and hence faithfully flat. Compatibility with this map forces $g=1$. On its [odd]{.other-sense} invertible summand the action is multiplication by $t^{-1}$, so $t=1$. This argument is stable under every base change. In the @{term:def:base-scheme/fibre} over a specified object of $\mathfrak F_{\mathrm{cov}}$, automorphisms are the @{term:def:kernel-cokernel} just computed. In the self-fibre-product, an automorphism is a pair $(u_1,u_2)$ with $\Phi(u_1)=\Phi(u_2)$, hence $u_1=u_2$; this proves (6).
 
 For a $\widetilde G$-equivariant scheme family $\mathcal Z\to V^\circ$, the quotient $[\mathcal Z/\widetilde G]$ is algebraic by the same groupoid theorem, and its pullback to the atlas is $\mathcal Z$. Representability by algebraic spaces descends along the flat surjective atlas [@stacks-04ZP], giving (7). The lines $q^*L$ and $\OO(R)$ have their linearizations from @thm:presented-universal-family(6), and are relatively ample by its construction; their equivariant descent gives the stated lines.
 :::
@@ -395,7 +395,7 @@ $$
 :::
 
 ::: {.proof}
-Let an @{term:def:isomorphism-of-objects/isomorphism} have components $\sigma_X$ on the resolution, $\sigma^\sharp$ on the singular cover and $\sigma_S$ on the Coble quotient. Since $\sigma^\sharp$ intertwines $j$, it descends to an automorphism $g$ of $Y\times T$. Intertwining $\iota$ gives $g\tau=\tau g$, so $g\in G(T)$. The even and odd summands of the singular cover algebra are intrinsic to $j$. The eigensheaf calculation in @lem:direct-presented-quotient(2) therefore supplies a unique $t\in\Gamma(T,\OO_T^\times)$ with $f'=t^2(g\cdot f)$, and $\sigma^\sharp$ is the corresponding covering arrow.
+Let an @{term:def:isomorphism-of-objects/isomorphism} have components $\sigma_X$ on the resolution, $\sigma^\sharp$ on the singular cover and $\sigma_S$ on the Coble quotient. Since $\sigma^\sharp$ intertwines $j$, it descends to an automorphism $g$ of $Y\times T$. Intertwining $\iota$ gives $g\tau=\tau g$, so $g\in G(T)$. The [even]{.other-sense} and [odd]{.other-sense} summands of the singular cover algebra are intrinsic to $j$. The eigensheaf calculation in @lem:direct-presented-quotient(2) therefore supplies a unique $t\in\Gamma(T,\OO_T^\times)$ with $f'=t^2(g\cdot f)$, and $\sigma^\sharp$ is the corresponding covering arrow.
 
 The lifted canonical arrow and $\sigma_X$ agree off $E_T$, where the contraction is an @{term:def:isomorphism-of-objects/isomorphism}. The divisor $E_T$ is effective Cartier, being the finite flat pullback of $\mathcal E_T$. Its complement is schematically dense, also over nonreduced $T$; the target is separated. Thus the two resolved arrows agree. Their quotient arrows agree after the finite locally free surjection $q_\Co$ and hence agree on $S_f$. Conversely every $(g,t)$ induces such an @{term:def:isomorphism-of-objects/isomorphism} by @thm:presented-universal-family(6). The construction is compatible with all base changes, proving (1).
 
@@ -421,7 +421,7 @@ There is a relatively ample line $\mathfrak a$ on $X^\sharp$ with $L=c^*\mathfra
 :::
 
 ::: {.proof}
-For (1), the tuple conditions give $h=c^*A$ for a relatively ample class on the flat projective target, and the geometric fibres of $c$ are resolutions of a single $A_1$ point. On these @{term:def:base-scheme/fibres} $Rc_*\OO=\OO$: the exceptional curve is the $(-2)$-curve of a rational double point. The proper derived base-change and derived Nakayama argument in step 4 of the proof of @thm:coble-relative-degree-two-contraction applies to these flat families and gives $Rc_*\OO=\OO$ universally. Fppf locally on $B$, represent $A$ by an ample line and absorb a base twist so that its pullback is the canonical $L=q^*L_{h_S}$. The projection formula makes $c_*L$ that line locally, hence an invertible sheaf $\mathfrak a$ globally; its evaluation pulls back to $L$. Its relative ampleness is fppf local. Therefore
+For (1), the tuple conditions give $h=c^*A$ for a relatively ample class on the flat projective target, and the geometric fibres of $c$ are resolutions of a single $A_1$ point. On these @{term:def:base-scheme/fibres} $Rc_*\OO=\OO$: the exceptional curve is the $(-2)$-curve of a rational double point. The proper derived base-change and derived Nakayama argument in step 4 of the proof of @thm:coble-relative-degree-two-contraction applies to these flat families and gives $Rc_*\OO=\OO$ universally. Fppf locally on $B$, represent $A$ by an ample line and absorb a base [twist]{.other-sense} so that its pullback is the canonical $L=q^*L_{h_S}$. The projection formula makes $c_*L$ that line locally, hence an invertible sheaf $\mathfrak a$ globally; its evaluation pulls back to $L$. Its relative ampleness is fppf local. Therefore
 $$
 f_*L^m=(X^\sharp\to B)_*\mathfrak a^m
 $$
@@ -475,7 +475,7 @@ Let $a\in\mathrm{Pic}_{S/B}(B)$ with $q^*a=0$. Passing to an fppf cover $T\to B$
 
 The associated $\OO_{S_T}$-algebra $A=\OO_{S_T}\oplus\varepsilon$, with the multiplication $\varepsilon\otimes\varepsilon\to\OO_{S_T}$ given by that @{term:def:isomorphism-of-objects/isomorphism}, is finite étale of degree two over $S_T$; its Stein factorisation over $T$ is $\Spec p_{T*}A$, a finite étale $\OO_T$-algebra of degree two, because $p_{T*}\OO_{S_T}=\OO_T$ for the smooth proper family with geometrically connected @{term:def:base-scheme/fibres}.
 
-On every geometric fibre $S_b$ the @{term:def:group/group} $\mathrm{Pic}(S_b)$ is torsion-free --- $S_b$ is a smooth rational surface, so $H^1(S_b,\OO)=H^2(S_b,\OO)=0$ and the exponential sequence identifies $\mathrm{Pic}(S_b)$ with the free @{term:def:group/group} $H^2(S_b,\ZZ)$ --- hence $\varepsilon_b\cong\OO$ and $A_b\cong k_b\times k_b$, so the Stein algebra is split at every geometric point of $T$.
+On every geometric fibre $S_b$ the @{term:def:group/group} $\mathrm{Pic}(S_b)$ is torsion-free --- $S_b$ is a smooth rational surface, so $H^1(S_b,\OO)=H^2(S_b,\OO)=0$ and the exponential sequence identifies $\mathrm{Pic}(S_b)$ with the [free]{.other-sense} @{term:def:group/group} $H^2(S_b,\ZZ)$ --- hence $\varepsilon_b\cong\OO$ and $A_b\cong k_b\times k_b$, so the Stein algebra is split at every geometric point of $T$.
 
 A finite étale algebra of degree two that is split at every geometric point becomes split, hence acquires its idempotent, after an étale cover $T'\to T$; over $T'$ therefore $A\cong\OO\oplus\OO$ and $\varepsilon\cong\OO$, so $M\cong p_T^*N$ and $a_{T'}=0$.
 
@@ -512,7 +512,7 @@ $$K_{Z_k}^2=0.$$
 :::
 
 ::: {.proof}
-*1. The node and its boundary charts.* With $f_x=2x(1+2x^2+2x^2y^4)$ and $f_y=2y(1+2y^2+2x^4y^2)$, $(0,0)$ is a common zero of $f,f_x,f_y$, and $f_{xx}(0,0)=f_{yy}(0,0)=2$, $f_{xy}(0,0)=0$: the local equation starts $x^2+y^2$ with nonzero quadratic Hessian, hence is an ordinary node of $B$, and $z^2=f$ is an ordinary $A_1$ double point there. If $x=0\neq y$, then $f_y=0$ forces $y^2=-1/2$ while $f(0,y)=y^2+y^4=-1/4\ne0$; the argument for $y=0\neq x$ is identical. If $xy\ne0$, put $a=x^2,b=y^2$ to get
+*1. The node and its boundary charts.* With $f_x=2x(1+2x^2+2x^2y^4)$ and $f_y=2y(1+2y^2+2x^4y^2)$, $(0,0)$ is a common zero of $f,f_x,f_y$, and $f_{xx}(0,0)=f_{yy}(0,0)=2$, $f_{xy}(0,0)=0$: the local equation starts $x^2+y^2$ with nonzero quadratic Hessian, hence is an ordinary node of $B$, and $z^2=f$ is an [ordinary]{.other-sense} $A_1$ double point there. If $x=0\neq y$, then $f_y=0$ forces $y^2=-1/2$ while $f(0,y)=y^2+y^4=-1/4\ne0$; the argument for $y=0\neq x$ is identical. If $xy\ne0$, put $a=x^2,b=y^2$ to get
 $$a(1+b^2)=b(1+a^2)=-{1\over2},\qquad (a-b)(1-ab)=0.$$
 When $ab=1$, necessarily $a+b=-1/2$, and then
 $$f=a+b+a^2+b^2+a^2b^2=(a+b)+(a^2+b^2)+1=-{5\over4}\ne0.$$
@@ -520,7 +520,7 @@ When $a=b$, necessarily $a^3+a=-1/2$ and then $f=a(a+3/2)$, which is nonzero, be
 $$\begin{aligned}v^4f(v^{-1},y)&=1+y^4+v^2+v^4(y^2+y^4),\\w^4f(x,w^{-1})&=1+x^4+w^2+w^4(x^2+x^4),\\v^4w^4f(v^{-1},w^{-1})&=1+v^4+w^4+v^2w^4+v^4w^2.\end{aligned}$$
 and at $v=0$ or $w=0$ these become $1+y^4$ or $1+x^4$, with simple zeros by the nonzero fourth derivative. Both at once are away from the branch, since $v^4w^4f(v^{-1},w^{-1})=1+v^4+w^4+v^2w^4+v^4w^2$ takes value $1$ at $(0,0)$. The other sign-fixed corners are therefore off the branch.
 
-*2. The tuple and all its clauses.* The original presented member is the family with $q:X\to S$, deck @{term:def:endomorphism-monoid/involution} $\iota$, the relative class $h$ from @thm:presented-universal-family, and $h_S$ from @prop:relative-class-descends. In particular $h^2=4$, $h_S^2=h^2/2=2$, $h_S\cdot K_{S_b}=0$, and the class $h$ is the pullback of $\OO_W(1,1)$ up to the canonical base twist. The new map $k$ is an @{term:def:endomorphism-monoid/involution} of $X^\sharp$ preserving $f$, and it commutes with $\iota$ because both composites equal $(x,-y,-z)$. Since $k$ commutes with $\iota$ it @{term:def:group-orbit/preserves} $E=\Fix(\iota)$ and so descends through $c$; the same equivariant $A_1$ contraction and the same class $h=c^*A$ apply. On the presented model $h=(\pi c)^*\OO_W(1,1)$, possibly after the canonical base twist, and $k$ pulls this line bundle back to an isomorphic one, so $k^*h=h$. Injectivity of $c^*$ on relative Picard classes, from the projection formula and $c_*\OO_X=\OO_{X^\sharp}$, then gives $k^*A=A$; and injectivity of $q^*$ gives preservation of $h_S$. On $W$ the locus $x=0$, and likewise $x=\infty$, is a smooth embedded fixed curve of $(x,y)\mapsto(-x,y)$, so the resolved fixed divisor is nonempty. It is a smooth relative effective Cartier divisor away from finitely many points, with the ordinary double point resolved on $X$; at a generic fixed point the diagonalisable action has tangent eigenvalues $(1,-1)$, whose determinant is $-1$, so $k$ is antisymplectic. In particular it is not only an @{term:def:endomorphism-monoid/involution} with isolated fixed points. The Coble branch is the intrinsic ramification divisor of $q$, preserved because $k\iota=\iota k$, so clause 4 holds too. This proves $(Y,k,c)$ is an object of @def:resolved-coble-cover-tuple, independently of the presented del Pezzo @{term:def:endomorphism-monoid/involution}.
+*2. The tuple and all its clauses.* The original presented member is the family with $q:X\to S$, deck @{term:def:endomorphism-monoid/involution} $\iota$, the relative class $h$ from @thm:presented-universal-family, and $h_S$ from @prop:relative-class-descends. In particular $h^2=4$, $h_S^2=h^2/2=2$, $h_S\cdot K_{S_b}=0$, and the class $h$ is the pullback of $\OO_W(1,1)$ up to the canonical base [twist]{.other-sense}. The new map $k$ is an @{term:def:endomorphism-monoid/involution} of $X^\sharp$ preserving $f$, and it commutes with $\iota$ because both composites equal $(x,-y,-z)$. Since $k$ commutes with $\iota$ it @{term:def:group-orbit/preserves} $E=\Fix(\iota)$ and so descends through $c$; the same equivariant $A_1$ contraction and the same class $h=c^*A$ apply. On the presented model $h=(\pi c)^*\OO_W(1,1)$, possibly after the canonical base [twist]{.other-sense}, and $k$ pulls this line bundle back to an isomorphic one, so $k^*h=h$. Injectivity of $c^*$ on relative Picard classes, from the projection formula and $c_*\OO_X=\OO_{X^\sharp}$, then gives $k^*A=A$; and injectivity of $q^*$ gives preservation of $h_S$. On $W$ the locus $x=0$, and likewise $x=\infty$, is a smooth embedded fixed curve of $(x,y)\mapsto(-x,y)$, so the resolved fixed divisor is nonempty. It is a smooth relative effective Cartier divisor away from finitely many points, with the ordinary double point resolved on $X$; at a generic fixed point the diagonalisable action has tangent eigenvalues $(1,-1)$, whose determinant is $-1$, so $k$ is antisymplectic. In particular it is not only an @{term:def:endomorphism-monoid/involution} with isolated fixed points. The Coble branch is the intrinsic ramification divisor of $q$, preserved because $k\iota=\iota k$, so clause 4 holds too. This proves $(Y,k,c)$ is an object of @def:resolved-coble-cover-tuple, independently of the presented del Pezzo @{term:def:endomorphism-monoid/involution}.
 
 *3. The quotient algebra.* Put $u=x^2$ and $Q=\PP^1_u\times\PP^1_y$, and write $F=u+y^2+u^2+y^4+u^2y^4$. As an $\OO_Q$-module
 $$\OO_Q[x,z]/\qty{x^2-u,z^2-F}
@@ -532,7 +532,7 @@ $$K_{Z_k}=\pi^*(K_Q\otimes L)=\pi^*\OO_Q(-1,0),$$
 and $\OO_Q(-1,0)$ has zero self-intersection, hence $K_{Z_k}^2=0$.
 
 *4. Why that is a counterexample.* In the presented model the del Pezzo quotient is $\PP^1\times\PP^1$, with $K_Y=-B/2$ a degree-eight del Pezzo, hence $K_Y^2=8$. Complete-tuple @{term:def:isomorphism-of-objects/isomorphisms} preserve $X^\sharp$, $c$ and the retained @{term:def:endomorphism-monoid/involution}, so they induce @{term:def:isomorphism-of-objects/isomorphisms} of the quotient by that @{term:def:endomorphism-monoid/involution} and preserve $K^2$; here $0\ne8$. The fourth power in the algebra and the normalization computations above are unchanged by any base change, so no fppf cover repairs it.
- Over one and the same underlying polarized cover $Y$ there are therefore at least two nonisomorphic complete enhancements -- the presented del Pezzo enhancement and this $k$-enhancement -- with different retained-involution quotients. So the full @{term:def:base-scheme/fibre} $F^{-1}(Y)$ is not necessarily connected, even before one uses nonisomorphism to fail essential surjectivity.
+ Over one and the same underlying polarized cover $Y$ there are therefore at least two nonisomorphic complete enhancements -- the presented del Pezzo enhancement and this $k$-enhancement -- with different retained-involution quotients. So the full @{term:def:base-scheme/fibre} $F^{-1}(Y)$ is not necessarily connected, [even]{.other-sense} before one uses nonisomorphism to fail essential surjectivity.
 
 *5. Scope.* The accepted transfer produces a presented tuple and its descent but does not assert every enhancement carries it; @thm:B24 reconstructs the labelled one-node presentation on the @{term:def:period-map/period} open $O$, not arbitrary tuples with a second @{term:def:endomorphism-monoid/involution}. $T(Y)$ of @prop:second-involution-fibre is consequently that presented enhancement, while $(Y,k,c)$ is an additional enrichment admitted by @def:resolved-coble-cover-tuple without entering the presented @{term:def:codomain-of-a-map/image}.
 :::
@@ -548,12 +548,12 @@ The direct [image]{.other-sense} is $O/H$; @cor:direct-classical-coverage-fails 
 
 The one-node enhancement is unique on complex objects by @prop:second-involution-fibre. Over a finite type complex base admitting a finite étale lattice-marking cover with @{term:def:period-map/periods} in $O$, @prop:marked-tuple-algebraizes constructs its compatible algebraic family and descent. The corresponding descent and Isom equalizers are @thm:unmarked-essential-image-and-two-fibres. Without any marking hypothesis, @thm:larger-fppf-comparison constructs the canonical algebraic presentation over every locally Noetherian base, identifies the full finite-unramified enhancement scheme, its automorphism sheaves and the essential image, and proves the clopen-component assertion of @thm:atlas-inputs-for-the-presented-locus(3). The remaining broader problems are excluded-wall models, off-locus enhancement theory, further forgetful comparisons and any atlas for the whole of $\mathfrak F_{\mathrm{all}}$ (@prob:B21).
 
-The comparison with all double covers carrying a $\tau$-lift also requires the covering line, the lift and their fppf transitions. For a double cover with branch $C$, the odd eigensheaf $\mathcal M$ has multiplication $\mathcal M^{\otimes2}\to\OO$ and $\mathcal M^{\otimes2}\simeq\OO(-C)$. The relative presentation problem identifies this data, including its base twists and descent, with the fixed $L^{-1}$ presentation on charts. The further forgetful maps to polarized surfaces and contracted pairs are @prob:cover-singular-equivalence. A projective construction covering the excluded square-$(-4)$ @{term:def:period-map/periods}, with its divisors and relative comparisons, remains the problem of @cor:direct-classical-coverage-fails(5).
+The comparison with all double covers carrying a $\tau$-lift also requires the covering line, the lift and their fppf transitions. For a double cover with branch $C$, the [odd]{.other-sense} eigensheaf $\mathcal M$ has multiplication $\mathcal M^{\otimes2}\to\OO$ and $\mathcal M^{\otimes2}\simeq\OO(-C)$. The relative presentation problem identifies this data, including its base [twists]{.other-sense} and descent, with the fixed $L^{-1}$ presentation on charts. The further forgetful maps to polarized surfaces and contracted pairs are @prob:cover-singular-equivalence. A projective construction covering the excluded square-$(-4)$ @{term:def:period-map/periods}, with its divisors and relative comparisons, remains the problem of @cor:direct-classical-coverage-fails(5).
 :::
 
 ::: {.remark #rmk:nonpresentation-scope title="The boundary of the presented image is actual, not merely unproved"}
 
-@thm:presentation-fails-on-complex-points gives a second @{term:def:endomorphism-monoid/involution} $k$ whose quotient has $K_{Z_k}^2=0$, while the presented del Pezzo quotients have canonical square $8$. Therefore $\mathcal P=[V^\circ/\widetilde G]$ cannot cover $\mathfrak F_{\mathrm{all}}$ even on complex points. On the presented one-node locus, @thm:larger-fppf-comparison identifies its @{term:def:codomain-of-a-map/image} with the canonical clopen component, but this cannot be an atlas of the full target. Moreover, over one $Y$ there are at least two non-isomorphic enhancements whose quotient canonical squares differ ($0$ and $8$), so the *full fibre of enhancements of $Y$ need not be connected*. The same larger comparison gives the complete finite-unramified classification and centralizer sheaves of all those enhancements; it does not infer connectedness or identify the full @{term:def:base-scheme/fibre} with $T(Y)$. For clarity, $T(Y)$ in @prop:second-involution-fibre is the set of the presented one-node enhancements only and is not the set of all enrichments of $Y$ admitted by @def:resolved-coble-cover-tuple. The excluded square-$(-4)$ @{term:not:coxeter-polytope-faces/walls} and off-locus enhancement theory remain independent subsequent obligations.
+@thm:presentation-fails-on-complex-points gives a second @{term:def:endomorphism-monoid/involution} $k$ whose quotient has $K_{Z_k}^2=0$, while the presented del Pezzo quotients have canonical square $8$. Therefore $\mathcal P=[V^\circ/\widetilde G]$ cannot cover $\mathfrak F_{\mathrm{all}}$ [even]{.other-sense} on complex points. On the presented one-node locus, @thm:larger-fppf-comparison identifies its @{term:def:codomain-of-a-map/image} with the canonical clopen component, but this cannot be an atlas of the full target. Moreover, over one $Y$ there are at least two non-isomorphic enhancements whose quotient canonical squares differ ($0$ and $8$), so the *full fibre of enhancements of $Y$ need not be connected*. The same larger comparison gives the complete finite-unramified classification and centralizer sheaves of all those enhancements; it does not infer connectedness or identify the full @{term:def:base-scheme/fibre} with $T(Y)$. For clarity, $T(Y)$ in @prop:second-involution-fibre is the set of the presented one-node enhancements only and is not the set of all enrichments of $Y$ admitted by @def:resolved-coble-cover-tuple. The excluded square-$(-4)$ @{term:not:coxeter-polytope-faces/walls} and off-locus enhancement theory remain independent subsequent obligations.
 :::
 
 ::: {.theorem #thm:one-node-44-wider-coverage-fails title="The one-node $(4,4)$ presentation does not cover the wider smooth locus"}
@@ -620,7 +620,7 @@ f(x,y)={}&29x^4y^4+23x^4y^2+19x^4
 \end{aligned}
 $$
 
-Each monomial of $f$ has exponents at most $4$ in each variable and even total degree, so $f$ is a $\tau$-invariant section of $\mathcal O_Y(4,4)$.
+Each monomial of $f$ has exponents at most $4$ in each variable and [even]{.other-sense} total degree, so $f$ is a $\tau$-invariant section of $\mathcal O_Y(4,4)$.
 The constant term of $f$ is $0$, and its quadratic part $x^2+xy+2y^2$ has discriminant $1-8=-7\ne0$.
 So by @lem:node-condition the curve $B=(f=0)$ has an ordinary node at the $\tau$-fixed point $p=(0,0)$.
 

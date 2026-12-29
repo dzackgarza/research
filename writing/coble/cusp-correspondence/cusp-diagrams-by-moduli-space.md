@@ -41,13 +41,13 @@ The @{term:def:parabolic-subdiagram/maximal-parabolic-subdiagrams} for $\Enrique
 ::: {#fig-enriques-maximal-parabolics-10-10-0 .figure}
 \input{tikz/fig_Maximal_Parabolic_E8_2_En_10_10_0.tex}
 
-The unique maximal parabolic $\wE_8(2)$ in $\EnriquesInvariants_1$, corresponding to the one-cusp $(8, 8, 0)_0$ in $\fen$.
+The unique [maximal]{.other-sense} parabolic $\wE_8(2)$ in $\EnriquesInvariants_1$, corresponding to the one-cusp $(8, 8, 0)_0$ in $\fen$.
 :::
 
 ::: {#fig-enriques-maximal-parabolics-10-8-0 .figure}
 \input{tikz/fig_Maximal_Parabolics_E8_B8_En_10_8_0.tex}
 
-The two maximal parabolics $\wE_8(2)$, $\wB_8(2)$ in $(10, 8, 0)_1$ corresponding to the 1-cusps $(8, 8, 0)_0$ and $(8, 6, 0)_0$ respectively.
+The two [maximal]{.other-sense} parabolics $\wE_8(2)$, $\wB_8(2)$ in $(10, 8, 0)_1$ corresponding to the 1-cusps $(8, 8, 0)_0$ and $(8, 6, 0)_0$ respectively.
 :::
 
 ::: {.example #ex:enriques-10-8-0-parabolic-types title="The types of the maximal parabolics of $G_{(10,8,0)_1}$ and $G_{(9,9,1)_1}$"}
@@ -110,11 +110,11 @@ At cusp $2$ of $\fentwo$, the facet of the unique white node $r_{10}$ has the ni
 Sterk's cusp diagram for $\fentwo$.
 :::
 
-The one-cusps incident to a zero-cusp of $\fentwo$ are represented by @{term:def:parabolic-subdiagram/maximal-parabolic-subdiagrams} of the Vinberg diagram of $U\oplus E_8^2$ or $U(2)\oplus E_8^2$ that are invariant under the corresponding one of the five folding @{term:def:endomorphism-monoid/involutions}. At cusps $3$ and $5$, the diagram must also contain the roots in which the @{term:def:endomorphism-monoid/involution} includes @{term:def:reflection-in-a-vector/reflections}: $\alpha_{20}$ for cusp $3$, and $\alpha_1,\alpha_3,\ldots,\alpha_{15}$ for cusp $5$. Indeed, a one-cusp is an @{term:def:isotropic-subspace/isotropic} plane in the fixed @{term:def:lattice/lattice}, and an invariant maximal parabolic records its @{term:def:isotropic-subspace/isotropic} line in the boundary @{term:def:lattice/lattice} (see [@AEGS25, §3D]).
+The one-cusps incident to a zero-cusp of $\fentwo$ are represented by @{term:def:parabolic-subdiagram/maximal-parabolic-subdiagrams} of the Vinberg diagram of $U\oplus E_8^2$ or $U(2)\oplus E_8^2$ that are invariant under the corresponding one of the five folding @{term:def:endomorphism-monoid/involutions}. At cusps $3$ and $5$, the diagram must also contain the roots in which the @{term:def:endomorphism-monoid/involution} includes @{term:def:reflection-in-a-vector/reflections}: $\alpha_{20}$ for cusp $3$, and $\alpha_1,\alpha_3,\ldots,\alpha_{15}$ for cusp $5$. Indeed, a one-cusp is an @{term:def:isotropic-subspace/isotropic} plane in the fixed @{term:def:lattice/lattice}, and an invariant [maximal]{.other-sense} parabolic records its @{term:def:isotropic-subspace/isotropic} line in the boundary @{term:def:lattice/lattice} (see [@AEGS25, §3D]).
 
-The blue subdiagram in each published panel is the invariant maximal parabolic; the panel label identifies the incident one-cusp, and the adjacent folded diagram gives its Enriques parabolic type. Crosses mark @{term:def:reflection-in-a-vector/reflection} roots. The two degree-four K3 one-cusp types $E_8D_8$ and $D_{16}$ have no symmetric maximal parabolic under these @{term:def:endomorphism-monoid/involutions}, so they have no preimage one-cusp in $\fentwo$ [@AEGS25, §3D].
+The blue subdiagram in each published panel is the invariant [maximal]{.other-sense} parabolic; the panel label identifies the incident one-cusp, and the adjacent folded diagram gives its Enriques parabolic type. Crosses mark @{term:def:reflection-in-a-vector/reflection} roots. The two degree-four K3 one-cusp types $E_8D_8$ and $D_{16}$ have no @{term:def:form-axioms/symmetric} [maximal]{.other-sense} parabolic under these @{term:def:endomorphism-monoid/involutions}, so they have no preimage one-cusp in $\fentwo$ [@AEGS25, §3D].
 
-The invariant maximal parabolics and their folded types appear in [@AEGS25, Figure 7, p. 594] for cusp $2$ and Figure 8, p. 595 for cusps $1,3,4,5$. Their folded diagrams are computed from the root data in @prop:facet-angles-aegs.
+The invariant [maximal]{.other-sense} parabolics and their folded types appear in [@AEGS25, Figure 7, p. 594] for cusp $2$ and Figure 8, p. 595 for cusps $1,3,4,5$. Their folded diagrams are computed from the root data in @prop:facet-angles-aegs.
 
 ::: {#fig-k3-cusp-18-2-0-vinberg .figure}
 \begin{tikzpicture}
@@ -124,7 +124,7 @@ The invariant maximal parabolics and their folded types appear in [@AEGS25, Figu
 The $22$-node Vinberg diagram of $(18,2,0)_1$, with indices $1$ through $22$ used for its diagram automorphisms.
 :::
 
-In the source's root indexing $\alpha_0,\ldots,\alpha_{21}$, the $\widetilde E_7^2\widetilde C_2$ maximal parabolic supplies a relation between its two expressions for the same @{term:def:isotropic-subspace/isotropic-vector}:
+In the source's root indexing $\alpha_0,\ldots,\alpha_{21}$, the $\widetilde E_7^2\widetilde C_2$ [maximal]{.other-sense} parabolic supplies a relation between its two expressions for the same @{term:def:isotropic-subspace/isotropic-vector}:
 $$
 \alpha_{16}+\alpha_{20}+\alpha_{18}
 =\alpha_1+2\alpha_2+3\alpha_3+4\alpha_4

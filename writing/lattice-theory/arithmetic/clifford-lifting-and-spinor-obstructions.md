@@ -77,7 +77,7 @@ $$
 (L_g)_i=\{d\in C_i(M,q):g(x)d=(-1)^i d x\text{ for every }x\in M\},
 \qquad L_g=(L_g)_0\oplus(L_g)_1.
 $$
-Suppose $M$ is free of finite @{term:def:rank-of-free-module/rank} and $b_q$ is perfect. Then $L_g$ is invertible, and Clifford conjugation gives a perfect pairing
+Suppose $M$ is @{term:def:free-module/free} of finite @{term:def:rank-of-free-module/rank} and $b_q$ is @{term:def:polarization/perfect}. Then $L_g$ is invertible, and Clifford conjugation gives a perfect pairing
 $$
 f_g\colon L_g^{\otimes2}\longrightarrow R,\qquad
 d\otimes e\longmapsto d\bar e.
@@ -88,19 +88,19 @@ $$
 $$
 Multiplication of intertwiner lines proves that this is a homomorphism. Its torsor consists of local generators $u$ with $u\bar u=1$. A generator of @{term:not:lattice-basic-invariants} $a\in R^\times$ acquires @{term:not:lattice-basic-invariants} one after adjoining a square root of $a$ and rescaling [@HO89, §7.2C, pp. 418–421].
 
-Write $O_{\mathrm{rot}}(M)$ for the @{term:def:kernel-cokernel} of their Clifford residue, the locally constant parity of the intertwiner line. Their notation for this @{term:def:group/group} is $O^+(M)$. Restricting to even lifts gives
+Write $O_{\mathrm{rot}}(M)$ for the @{term:def:kernel-cokernel} of their Clifford residue, the locally constant parity of the intertwiner line. Their notation for this @{term:def:group/group} is $O^+(M)$. Restricting to [even]{.other-sense} lifts gives
 $$
 1\longrightarrow\mu_2(R)\longrightarrow\operatorname{Spin}(M)
 \longrightarrow O_{\mathrm{rot}}(M)
 \xrightarrow{\theta_R}\operatorname{Disc}(R).
 $$
-Exactness gives $\operatorname{im}\operatorname{Spin}(M)=O_{\mathrm{rot}}(M)\cap\ker\theta_R$. For $M$ free of finite @{term:def:rank-of-free-module/rank} with perfect polar form, $O_{\mathrm{rot}}(M)=SO(M)$ when $2$ is not a zero divisor [@HO89, 7.2.19 and Theorem 7.2.21].
+Exactness gives $\operatorname{im}\operatorname{Spin}(M)=O_{\mathrm{rot}}(M)\cap\ker\theta_R$. For $M$ @{term:def:free-module/free} of finite @{term:def:rank-of-free-module/rank} with @{term:def:polarization/perfect} polar form, $O_{\mathrm{rot}}(M)=SO(M)$ when $2$ is not a zero divisor [@HO89, 7.2.19 and Theorem 7.2.21].
 
 ## Square classes and change of base
 
 If $\operatorname{Pic}(R)[2]=0$, the Kummer exact sequence identifies $\operatorname{Disc}(R)$ with $R^\times/(R^\times)^2$. This holds for $R=\mathbb Z$ and for fields.
 
-Let $(V,q)$ be a finite-dimensional quadratic space over a field $F$ of characteristic different from $2$, with nondegenerate polar form. For an anisotropic vector $v$, the vector $v\in C(V,q)^\times$ lifts the @{term:def:reflection-in-a-vector/reflection} $s_v(x)=x-b_q(x,v)v/q(v)$. Consequently
+Let $(V,q)$ be a finite-dimensional quadratic space over a field $F$ of @{term:def:characteristic-of-field/characteristic} different from $2$, with @{term:def:polarization/nondegenerate} polar form. For an anisotropic vector $v$, the vector $v\in C(V,q)^\times$ lifts the @{term:def:reflection-in-a-vector/reflection} $s_v(x)=x-b_q(x,v)v/q(v)$. Consequently
 $$
 \theta_F(s_v)=[v\bar v]=[-q(v)],\qquad
 \theta_F(s_{v_1}\cdots s_{v_r})=
@@ -112,7 +112,7 @@ Base change sends $(L_g,f_g)$ to $(L_g\otimes_R A,f_g\otimes_R A)$. Whenever the
 $$
 \theta_A(g_A)=\operatorname{Disc}(R\to A)(\theta_R(g)).
 $$
-For a @{term:def:codomain-of-a-map/domain} $R$ with fraction field $F$, a generically nondegenerate form has the *generic* obstruction $\theta_F(g_F)$.
+For a @{term:def:codomain-of-a-map/domain} $R$ with fraction field $F$, a generically @{term:def:polarization/nondegenerate} form has the *generic* obstruction $\theta_F(g_F)$.
 
 Assume $\operatorname{char}F\ne2$ and put $V=M\otimes_R F$. Let $\operatorname{Pin}(V)$ denote the norm-one homogeneous Clifford @{term:def:group/group} defined by Clifford conjugation. Define $E_R^{\mathrm{gen}}$ by the Cartesian square of @{term:def:group/groups}
 
@@ -172,7 +172,7 @@ Thus the @{term:def:codomain-of-a-map/image} of $\operatorname{Spin}$ is the res
 
 ::: {.definition #def:generic-spinor-kernel title="Generic spinor kernel" defines="generic spinor kernel; theta-f-m|$\theta_F^M$; k-f-m|$K_F(M)$"}
 
-For a [domain]{.other-sense} $R$ with fraction field $F$ of characteristic different from $2$, assume only that $q_F$ is @{term:def:polarization/nondegenerate}. Define
+For a [domain]{.other-sense} $R$ with fraction field $F$ of @{term:def:characteristic-of-field/characteristic} different from $2$, assume only that $q_F$ is @{term:def:polarization/nondegenerate}. Define
 $$
 \theta_F^M\colon O(M,q)(R)\to F^\times/(F^\times)^2,\quad
 g\mapsto\theta_F(g_F),\qquad
@@ -182,7 +182,7 @@ Then @{term:def:generic-spinor-kernel/k-f-m} is the @{term:def:codomain-of-a-map
 $K_{\mathrm{lift},R}(M)\subseteq K_F(M)$.
 :::
 
-Over a field of characteristic different from $2$, reversion, the anti-involution fixing $V$, gives the alternative @{term:def:reflection-in-a-vector/reflection} value $[q(v)]$. Denote that character by $\theta_F^{\mathrm{rev}}$. If $\epsilon(g)\in\{0,1\}$ satisfies $\det(g)=(-1)^{\epsilon(g)}$, then
+Over a field of @{term:def:characteristic-of-field/characteristic} different from $2$, reversion, the anti-involution fixing $V$, gives the alternative @{term:def:reflection-in-a-vector/reflection} value $[q(v)]$. Denote that character by $\theta_F^{\mathrm{rev}}$. If $\epsilon(g)\in\{0,1\}$ satisfies $\det(g)=(-1)^{\epsilon(g)}$, then
 $$
 \theta_F(g)=[-1]^{\epsilon(g)}\theta_F^{\mathrm{rev}}(g).
 $$
@@ -208,13 +208,13 @@ $\operatorname{im}(\theta_R)\cap\ker(c)=\{1\}$.
 2. **Kernel.** The @{term:def:kernel-cokernel} of that restriction is $\ker\theta_R=K_R(M)$.
 :::
 
-For a nondegenerate integral @{term:def:lattice/lattice} $L$, set
+For a @{term:def:polarization/nondegenerate} integral @{term:def:lattice/lattice} $L$, set
 $$
 \theta_{\mathbb Q}^L(g)=\theta_{\mathbb Q}(g_{\mathbb Q}),\qquad
 \chi_{\mathrm{sp}}(g)=\operatorname{sgn}\qty{\theta_{\mathbb Q}^L(g)},
 \qquad K_{\mathbb R}(L)=\ker\chi_{\mathrm{sp}}.
 $$
-Here $\operatorname{sgn}\colon\mathbb Q^\times/(\mathbb Q^\times)^2\to\{+1,-1\}$ is induced by the real embedding; it identifies the real spinor @{term:def:spinor-norm/norm} with a sign. If $L$ is specified by a bilinear form $b$, use $q=b/2$ over $\mathbb Q$. This $q$ is integer-valued precisely when $L$ is even. The exact comparison is
+Here $\operatorname{sgn}\colon\mathbb Q^\times/(\mathbb Q^\times)^2\to\{+1,-1\}$ is induced by the real embedding; it identifies the real spinor @{term:def:spinor-norm/norm} with a sign. If $L$ is specified by a bilinear form $b$, use $q=b/2$ over $\mathbb Q$. This $q$ is integer-valued precisely when $L$ is @{term:def:even-lattice/even}. The exact comparison is
 $$
 1\longrightarrow K_{\mathbb Q}(L)
 \longrightarrow K_{\mathbb R}(L)
@@ -225,7 +225,7 @@ $$
 $$
 The proof is the image-and-kernel argument of @prop:spinor-kernel-base-change. Equality holds exactly when no nontrivial positive square class occurs in the rational spinor @{term:def:codomain-of-a-map/image}.
 
-If $L$ is even and its polar form is unimodular, the integral construction applies. Both maps
+If $L$ is @{term:def:even-lattice/even} and its polar form is unimodular, the integral construction applies. Both maps
 $$
 \operatorname{Disc}(\mathbb Z)=\{[1],[-1]\}
 \longrightarrow\operatorname{Disc}(\mathbb Q)
@@ -290,7 +290,7 @@ Assume @{term:def:signature} $(2,n)$.
 
 For @{term:def:signature} $(1,n)$ the analogous geometric character is the action on the two components of $\{x:b(x,x)>0\}$. The same @{term:def:reflection-in-a-vector/reflection} argument identifies it with $\chi_{\mathrm{sp}}$. The geometric spaces are the positive-cone components in @{term:def:signature} $(1,n)$ and the oriented-positive-two-plane components in @{term:def:signature} $(2,n)$.
 
-For an even @{term:def:unimodular/unimodular-lattice} $L$ of @{term:def:signature} $(2,n)$,
+For an @{term:def:even-lattice/even} @{term:def:unimodular/unimodular-lattice} $L$ of @{term:def:signature} $(2,n)$,
 $$
 O_{\mathrm{rot}}(L)=SO(L)=\ker\det,\qquad
 O_{\mathrm{sp}}^+(L)=\ker\chi_{\mathrm{sp}}.
@@ -311,7 +311,7 @@ Hence $\det r=-1$ and $\theta_{\mathbb Z}(r)=[1]$, so $r\in O_{\mathrm{sp}}^+(L)
 
 ## Discriminant kernels and spinor comparison
 
-For an even integral @{term:def:lattice/lattice} $L$ of @{term:def:signature} $(2,n)$, define
+For an @{term:def:even-lattice/even} integral @{term:def:lattice/lattice} $L$ of @{term:def:signature} $(2,n)$, define
 $$
 L^\vee=\{x\in L_{\mathbb Q}:b(x,L)\subseteq\mathbb Z\},
 \qquad A_L=L^\vee/L,\qquad
@@ -335,7 +335,7 @@ $$
 \qty{\mathbb Q_{>0}^\times/(\mathbb Q^\times)^2}
 \longrightarrow1.
 $$
-If $L$ is even unimodular, $A_L=0$, and
+If $L$ is @{term:def:even-lattice/even} unimodular, $A_L=0$, and
 $$
 \widetilde K_{\mathbb Q}(L)=\widetilde O_{\mathrm{sp}}^+(L)
 =K_{\mathbb Z}(L)=K_{\mathbb Q}(L)=K_{\mathbb R}(L).
@@ -343,7 +343,7 @@ $$
 
 ### Kneser's comparison theorem
 
-For a prime $p$, define $\operatorname{rank}_p(L)$ as the maximal @{term:def:rank-of-free-module/rank} of a sublattice whose Gram determinant is prime to $p$. Define the *rational spinorial kernel*
+For a prime $p$, define $\operatorname{rank}_p(L)$ as the [maximal]{.other-sense} @{term:def:rank-of-free-module/rank} of a sublattice whose Gram determinant is prime to $p$. Define the *rational spinorial kernel*
 $$
 O'(L)=SO(L)\cap K_{\mathbb Q}(L),\qquad
 \widetilde{SO}_{\mathrm{sp}}^+(L)=SO(L)\cap\widetilde O_{\mathrm{sp}}^+(L).
@@ -386,7 +386,7 @@ Assume the Kneser conditions and choose a root $a\in L$.
 2. **Even parts (@def:even-odd-part-reflection-group).** The determinant-one parts of $K_{\mathbb Q}(L)$ and $\widetilde O_{\mathrm{sp}}^+(L)$ coincide and are generated by pairs of root @{term:def:reflection-in-a-vector/reflections}, by @thm:kneser-spinor-comparison.
 3. **Odd parts (@def:even-odd-part-reflection-group).** Multiplication by $s_a$ identifies the determinant-minus-one part of each of these two @{term:def:group/groups} with its determinant-one part, by step 1.
 4. **Integral lifts.** The Clifford vector $a$ has $a^2=q(a)=-1$ and $a\bar a=1$. It is an integral norm-one lift of $s_a$. Products of these vectors lift the @{term:def:group/group} generated by the root @{term:def:reflection-in-a-vector/reflections}; products of pairs lie in $\operatorname{Spin}(L)(\mathbb Z)$.
-5. Steps 2–3 identify $K_{\mathbb Q}(L)$ with $\widetilde O_{\mathrm{sp}}^+(L)$ and give the stated generators. Step 4 and $K_{\mathrm{lift},\mathbb Z}(L)\subseteq K_{\mathbb Q}(L)$ identify the @{term:def:integral-clifford-lifting-subgroup}. For the even subgroup, step 4 gives surjectivity onto $O'(L)$; scalar extension places the @{term:def:codomain-of-a-map/image} of $\operatorname{Spin}(L)(\mathbb Z)$ in $O'(L)$.
+5. Steps 2–3 identify $K_{\mathbb Q}(L)$ with $\widetilde O_{\mathrm{sp}}^+(L)$ and give the stated generators. Step 4 and $K_{\mathrm{lift},\mathbb Z}(L)\subseteq K_{\mathbb Q}(L)$ identify the @{term:def:integral-clifford-lifting-subgroup}. For the [even]{.other-sense} subgroup, step 4 gives surjectivity onto $O'(L)$; scalar extension places the @{term:def:codomain-of-a-map/image} of $\operatorname{Spin}(L)(\mathbb Z)$ in $O'(L)$.
 :::
 
 ::: {.example #ex:polarized-k3-spinor-kernel title="The polarized K3 period lattice"}
@@ -425,10 +425,10 @@ Suppose $O_{M^\perp}(M,q)$ is generated by the $e$-reflections and Euler transfo
 Let $M=\mathbb Z^2$ with $q(x,y)=x^2-2y^2$. Its polar Gram matrix is $\operatorname{diag}(2,-4)$. The isometry $g(x,y)=(x,-y)$ is the @{term:def:reflection-in-a-vector/reflection} in $v=(0,1)$ over $\mathbb Q$.
 
 1. **Generic obstruction.** The @{term:def:reflection-in-a-vector/reflection} formula gives $\theta_{\mathbb Q}(g)=[-q(v)]=[2]$.
-2. **Integral discriminant classes.** Since $\operatorname{Pic}(\mathbb Z)=0$, the @{term:def:codomain-of-a-map/image} of $\operatorname{Disc}(\mathbb Z)$ in $\operatorname{Disc}(\mathbb Q)$ consists of $[1]$ and $[-1]$. Each has even $2$-adic valuation, whereas $[2]$ has odd valuation.
+2. **Integral discriminant classes.** Since $\operatorname{Pic}(\mathbb Z)=0$, the @{term:def:codomain-of-a-map/image} of $\operatorname{Disc}(\mathbb Z)$ in $\operatorname{Disc}(\mathbb Q)$ consists of $[1]$ and $[-1]$. Each has @{term:def:even-lattice/even} $2$-adic valuation, whereas $[2]$ has [odd]{.other-sense} valuation.
 3. No element of $\operatorname{Disc}(\mathbb Z)$ specializes to this generic spinor obstruction. In particular, a $\operatorname{Disc}(\mathbb Z)$-valued invariant on all integral isometries, compatible with the stated generic spinor @{term:def:spinor-norm/norm}, cannot exist for this quadratic module.
 
-After passage to $\mathbb Z[1/2]$, the polar form is perfect and $2$ is a unit. The class is then represented by the discriminant line with pairing $2$, or equivalently by the $\mu_2$-torsor $t^2=2$.
+After passage to $\mathbb Z[1/2]$, the polar form is @{term:def:polarization/perfect} and $2$ is a unit. The class is then represented by the discriminant line with pairing $2$, or equivalently by the $\mu_2$-torsor $t^2=2$.
 
 For $L=M\oplus\langle2\rangle$, where the last summand has bilinear Gram matrix $(2)$, extend $g$ by the identity. Then $L$ has @{term:def:signature} $(2,1)$ and $\theta_{\mathbb Q}^L(g)=[2]$. Thus $g\in O_{\mathrm{sp}}^+(L)\setminus K_{\mathbb Q}(L)$.
 :::
@@ -451,7 +451,7 @@ $$
 $$
 ### Lattice-polarized K3 periods
 
-Fix a primitive embedding $P\hookrightarrow\Lambda_{\mathrm{K3}}$ of an @{term:def:even-lattice} of @{term:def:signature} $(1,t)$, where $\Lambda_{\mathrm{K3}}$ is the even @{term:def:unimodular/unimodular-lattice} of @{term:def:signature} $(3,19)$. Put $T=P^\perp$. The @{term:def:group/group} of changes of marking fixing the polarization pointwise is
+Fix a primitive embedding $P\hookrightarrow\Lambda_{\mathrm{K3}}$ of an @{term:def:even-lattice} of @{term:def:signature} $(1,t)$, where $\Lambda_{\mathrm{K3}}$ is the @{term:def:even-lattice/even} @{term:def:unimodular/unimodular-lattice} of @{term:def:signature} $(3,19)$. Put $T=P^\perp$. The @{term:def:group/group} of changes of marking fixing the polarization pointwise is
 $$
 \Gamma(P)=\{\gamma\in O(\Lambda_{\mathrm{K3}}):\gamma|_P=1\}.
 $$
@@ -461,7 +461,7 @@ $$
 \qquad
 \operatorname{Stab}_{\Gamma_P}(\Omega_T^+)=\widetilde O_{\mathrm{sp}}^+(T).
 $$
-The first equality is [@Dol96, Proposition 3.3]; the second follows by intersecting with the period-component @{term:def:group-orbit/stabilizer}. Dolgachev's Corollary 3.2 rests on Theorem 3.1, whose assertion about the @{term:def:period-map/period} @{term:def:injective-map/fibres} is false for the original ample and pseudo-ample definitions (see [@AE25, Remarks 4.3, 4.10, 4.24]). In particular the ample condition of @def:lattice-polarization-k3, namely that the chosen Weyl chamber contain some ample class, does not in general determine a unique marked surface from its @{term:def:period-map/period}, even after excluding the root hyperplanes of $T$.
+The first equality is [@Dol96, Proposition 3.3]; the second follows by intersecting with the period-component @{term:def:group-orbit/stabilizer}. Dolgachev's Corollary 3.2 rests on Theorem 3.1, whose assertion about the @{term:def:period-map/period} @{term:def:injective-map/fibres} is false for the original ample and pseudo-ample definitions (see [@AE25, Remarks 4.3, 4.10, 4.24]). In particular the ample condition of @def:lattice-polarization-k3, namely that the chosen Weyl chamber contain some ample class, does not in general determine a unique marked surface from its @{term:def:period-map/period}, [even]{.other-sense} after excluding the root hyperplanes of $T$.
 
 For the corrected analytic moduli problem over $\mathbb C$, keep the primitive embedding fixed and choose a fixed very irrational positive vector $h\in P_{\mathbb R}$ (one lying in no proper rational subspace). Alexeev and Engel [@AE25, Definitions 4.1–4.2, Theorem 4.7 and Corollary 4.8] prove that the marked locus where the @{term:def:codomain-of-a-map/image} of $h$ is ample maps isomorphically to
 $$

@@ -20,7 +20,7 @@ Valery Alexeev, Philip Engel, D. Zack Garza, Luca Schaffler. *Compact moduli of 
 Valery Alexeev, Philip Engel, Alan Thompson. *Stable Pair compactification of moduli of K3 surfaces of Degree 2* (2023). [@AET23] [Source](../papers/AET23/1903.09742v3.pdf).
 
 - For degree-two K3 surfaces polarized by their ramification divisor, constructs the semifan coarsened from the Coxeter fan whose compactification normalizes KSBA moduli. Thm. 1.2.
-- Builds the stable boundary surfaces from involution pairs specified by elliptic or maximal parabolic Coxeter subdiagrams. Def. 7.3 lists the gluings and Thm. 7.5 proves they exhaust the limits.
+- Builds the stable boundary surfaces from involution pairs specified by elliptic or [maximal]{.other-sense} parabolic Coxeter subdiagrams. Def. 7.3 lists the gluings and Thm. 7.5 proves they exhaust the limits.
 
 ## AN06 {#sec-coble-extracted-an06}
 
@@ -82,7 +82,7 @@ Igor Dolgachev, Shigeyuki Kondō. *Enriques Surfaces II* (2025). [@DK25] [Source
 
 Igor Dolgachev, Dimitri Markushevich. *Lagrangian Tens of planes, Enriques surfaces and Holomorphic symplectic fourfolds* (2020). [@DM20] [Source](<file:///home/dzack/Zotero/storage/7F39RBI4/%5BDolgachev%202020%5D%20Lagrangian%20tens%20of%20planes%2C%20Enriques%20surfaces%20and%20holomorphic%20symplectic%20fourfolds.pdf>).
 
-- Tests ampleness of a Fano polarization via nondegeneracy of its canonical @{term:def:isotropic-subspace/isotropic} ten-sequence. Prop. 2.7. Thm. 2.8 constructs the ten half-fibers from a nondegenerate supermarking.
+- Tests ampleness of a Fano polarization via nondegeneracy of its canonical @{term:def:isotropic-subspace/isotropic} ten-sequence. Prop. 2.7. Thm. 2.8 constructs the ten half-fibers from a @{term:def:polarization/nondegenerate} supermarking.
 - In §5, “Coble surfaces,” takes a plane model of a terminal Coble surface of K3 type and identifies the @{term:def:codomain-of-a-map/image} of its anti-bicanonical divisor as a sextic. The one-component case gives a blowup of ten points.
 
 ## Dol12 {#sec-coble-extracted-dol12}
@@ -138,7 +138,7 @@ David R. Morrison. *Semistable degenerations of Enriques’ and Hyperelliptic su
 
 V. V. Nikulin. *Integral symmetric Bilinear forms and some of Their applications* (1980). [@Nik80] [Source](<file:///home/dzack/Zotero/storage/ZDV4WZ5M/%5BNikulin%201980%5D%20INTEGRAL%20SYMMETRIC%20BILINEAR%20FORMS%20AND%20SOME%20OF%20THEIR%20APPLICATIONS.pdf>).
 
-- Classifies finite-index even overlattices of $L$ by @{term:def:discriminant/isotropic-subgroups} of $A_L=L^\vee/L$. Props. 1.4.1–1.4.2 give the correspondence and its isometry criterion.
+- Classifies finite-index @{term:def:even-lattice/even} overlattices of $L$ by @{term:def:discriminant/isotropic-subgroups} of $A_L=L^\vee/L$. Props. 1.4.1–1.4.2 give the correspondence and its isometry criterion.
 - Classifies primitive embeddings into a specified even lattice using gluing data. Prop. 1.15.1. Thm. 1.14.2 gives local discriminant-form hypotheses for uniqueness in the indefinite genus and surjectivity of $O(L)\to O(q_L)$.
 
 ## Nue15 {#sec-coble-extracted-nue15}

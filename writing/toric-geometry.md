@@ -9,7 +9,7 @@ unit: method
 All @{term:def:closed-cone/cones} in a fan below are rational and strongly convex.
 
 ::: {.definition #def:toric-lattice title="Lattices in toric geometry" defines="lattice; dual lattice; dual; lattices"}
-In toric geometry a @{term:def:toric-lattice} is a free abelian @{term:def:group/group} $N\simeq\mathbb Z^n$ of finite @{term:def:rank-of-free-module/rank}. Its @{term:def:toric-lattice/dual-lattice} is $M=\operatorname{Hom}(N,\mathbb Z)$, with the pairing $\langle\ ,\ \rangle:M\times N\to\mathbb Z$.
+In toric geometry a @{term:def:toric-lattice} is a @{term:def:free-module/free} abelian @{term:def:group/group} $N\simeq\mathbb Z^n$ of finite @{term:def:rank-of-free-module/rank}. Its @{term:def:toric-lattice/dual-lattice} is $M=\operatorname{Hom}(N,\mathbb Z)$, with the pairing $\langle\ ,\ \rangle:M\times N\to\mathbb Z$.
 :::
 
 For a rational polyhedral @{term:def:closed-cone/cone} $\sigma\subset N_{\mathbb R}$, put
@@ -73,7 +73,7 @@ The torus-invariant prime divisors of a normal toric variety correspond to rays 
 $$
 P_D=\{m\in M_{\mathbb R}:\langle m,u_\rho\rangle\geq-a_\rho\text{ for all }\rho\}.
 $$
-Its @{term:def:toric-lattice} points @{term:def:index} a @{term:def:based-module} $\{\chi^m:m\in P_D\cap M\}$ of $H^0(X_\Sigma,\mathcal O(D))$ when $D$ is Cartier. A compatible integral linear function on each @{term:def:closed-cone/cone} is the Cartier condition. Set $\psi_D(u_\rho)=-a_\rho$. For a @{term:def:complete-toric-variety}, $D$ is basepoint free exactly when $\psi_D$ is the minimum of its linear pieces, and ample exactly when this minimum is strictly piecewise linear across every @{term:not:coxeter-polytope-faces}. This is concavity in the usual analytic convention; toric references call it *upper convexity*. Thus arbitrary facet coefficients do not by themselves make a divisor Cartier or ample [@CLS11, §§4.2, 6.1].
+Its @{term:def:toric-lattice} points @{term:def:index} a @{term:def:based-module} $\{\chi^m:m\in P_D\cap M\}$ of $H^0(X_\Sigma,\mathcal O(D))$ when $D$ is Cartier. A compatible integral linear function on each @{term:def:closed-cone/cone} is the Cartier condition. Set $\psi_D(u_\rho)=-a_\rho$. For a @{term:def:complete-toric-variety}, $D$ is basepoint [free]{.other-sense} exactly when $\psi_D$ is the minimum of its linear pieces, and ample exactly when this minimum is strictly piecewise linear across every @{term:not:coxeter-polytope-faces}. This is concavity in the usual analytic convention; toric references call it *upper convexity*. Thus arbitrary facet coefficients do not by themselves make a divisor Cartier or ample [@CLS11, §§4.2, 6.1].
 
 For any normal toric variety, the invariant divisors present its class @{term:def:group/group}:
 $$
@@ -97,7 +97,7 @@ $$
 $$
 For a full-dimensional polytope with this normal fan, its rays correspond to the *facets* of the polytope. The number of vertices need not equal the number of rays [@Ful93, §1.5 and §3.4; @CLS11, §4.2].
 
-A subdivision of a fan gives a proper toric birational @{term:def:cells/morphism}. In a smooth surface @{term:def:closed-cone/cone} $\operatorname{Cone}(u_1,u_2)$, inserting the ray through $u_1+u_2$ is the ordinary blowup of the torus-fixed point. Inserting the @{term:def:saturation/primitive} ray through a general $a u_1+b u_2$ instead gives a toric weighted blowup, possibly with quotient singularities; it is not generally the ordinary blowup of an ideal written $(x^a,y^b)$ [@CLS11, §3.3]. A @{term:def:complete-toric-variety} is polytopal exactly when it admits a strictly concave integral piecewise-linear support function. Completeness alone does not ensure projectivity in dimensions at least three [@CLS11, §6.1].
+A subdivision of a fan gives a proper toric birational @{term:def:cells/morphism}. In a smooth surface @{term:def:closed-cone/cone} $\operatorname{Cone}(u_1,u_2)$, inserting the ray through $u_1+u_2$ is the [ordinary]{.other-sense} blowup of the torus-fixed point. Inserting the @{term:def:saturation/primitive} ray through a general $a u_1+b u_2$ instead gives a toric weighted blowup, possibly with quotient singularities; it is not generally the [ordinary]{.other-sense} blowup of an ideal written $(x^a,y^b)$ [@CLS11, §3.3]. A @{term:def:complete-toric-variety} is polytopal exactly when it admits a strictly concave integral piecewise-linear support function. Completeness alone does not ensure projectivity in dimensions at least three [@CLS11, §6.1].
 
 For a smooth projective toric variety with a torus-invariant Kähler form whose cohomology class is integral, the moment-map @{term:def:codomain-of-a-map/image} is a polytope in $M_{\mathbb R}$; after fixing the moment-map translation and prequantum line bundle, this is the polytope of the associated ample line bundle. Its normal fan recovers the toric variety. This gives the symplectic reading of the same polytope used in the integral affine construction (@sec-lagrangian-affine) [@Ful93, §4.2; @CLS11, §12.3].
 
@@ -151,7 +151,7 @@ This is the dual of the @{term:def:closed-cone/cone} of directions from $F$ into
 ## Toric models of anticanonical pairs
 
 ::: {.definition #def:maximally-degenerate-family title="Maximally degenerate family" defines="maximally degenerate family; maximally degenerate; maximal degeneration"}
-Let $\pi:X\to\Delta$ be a degeneration of $d$-dimensional varieties with unipotent monodromy $T$ on the @{term:def:fiber-cofiber} cohomology $H^d(X_s;\mathbb Q)$, and put $N=\log T$. The monodromy weight filtration of $N$ is the weight filtration of the limit mixed Hodge structure, and $N^{d+1}=0$. The family is @{term:def:maximally-degenerate-family/maximally-degenerate} when this filtration has maximal length, that is, when $N^d\neq0$ [@CK99, §5.2, remarks after Def. 5.2.2]. For a degeneration of K3 surfaces ($d=2$), this is Type III: $N^2\neq0$ and $H^2=W_4\supset W_2\supset W_0$ with $W_0=\operatorname{Im}N^2$ of dimension one [@FS86, §1]. For a degeneration of principally polarized abelian varieties, it is the condition $W_{-2}=W_{-1}$ on the limit mixed Hodge structure [@EFS25, Def. 2.13].
+Let $\pi:X\to\Delta$ be a degeneration of $d$-dimensional varieties with unipotent monodromy $T$ on the @{term:def:fiber-cofiber} cohomology $H^d(X_s;\mathbb Q)$, and put $N=\log T$. The monodromy weight filtration of $N$ is the weight filtration of the limit mixed Hodge structure, and $N^{d+1}=0$. The family is @{term:def:maximally-degenerate-family/maximally-degenerate} when this filtration has [maximal]{.other-sense} length, that is, when $N^d\neq0$ [@CK99, §5.2, remarks after Def. 5.2.2]. For a degeneration of K3 surfaces ($d=2$), this is Type III: $N^2\neq0$ and $H^2=W_4\supset W_2\supset W_0$ with $W_0=\operatorname{Im}N^2$ of dimension one [@FS86, §1]. For a degeneration of principally polarized abelian varieties, it is the condition $W_{-2}=W_{-1}$ on the limit mixed Hodge structure [@EFS25, Def. 2.13].
 :::
 
 A Type III Kulikov component is an @{term:def:anticanonical-pair} $(V,D)$: $K_V+D\sim0$. A @{term:def:toric-model-anticanonical} is a span

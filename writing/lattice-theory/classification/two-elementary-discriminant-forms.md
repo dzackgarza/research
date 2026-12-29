@@ -94,7 +94,7 @@ If all the quadratic values lie in $\bZ/2\bZ$, the decomposition contains only $
 :::
 
 ::: {.corollary #cor:twoelementary-monoidal-k0 title="The monoidal Grothendieck group of $2$-elementary quadratic forms"}
-Let $\mathcal Q_{2,W}^{\simeq}$ be the symmetric monoidal groupoid whose objects are the nondegenerate finite $2$-elementary $W$-valued quadratic forms of @thm:2elementary-decomposition, whose @{term:def:cells/morphisms} are isometries, and whose monoidal product is @{term:def:orthogonal-sum}. Then the @{term:def:group/group} completion of its isometry-class monoid (@prop:k0-group-completion) is
+Let $\mathcal Q_{2,W}^{\simeq}$ be the @{term:def:braided-symmetric/symmetric} monoidal groupoid whose objects are the @{term:def:polarization/nondegenerate} finite $2$-elementary $W$-valued quadratic forms of @thm:2elementary-decomposition, whose @{term:def:cells/morphisms} are isometries, and whose monoidal product is @{term:def:orthogonal-sum}. Then the @{term:def:group/group} completion of its isometry-class monoid (@prop:k0-group-completion) is
 $$
 K_0(\mathcal Q_{2,W}^{\simeq})
 \cong\bZ\langle[q]\rangle\oplus
@@ -111,7 +111,7 @@ Writing these relations additively, $u+p=2p+q$ and $v+p=3q$ give $u=p+q$ and $v=
 
 
 ::: {.corollary #cor:twoelementary-monoid-numerical-invariants title="Discriminant blocks, coparity, and signature"}
-Let $L$ be an even $2$-elementary @{term:def:lattice/lattice} of @{term:def:signature} $(s_+,s_-)$ and write a decomposition of its @{term:def:discriminant/quadratic-discriminant-form}, using @thm:2elementary-decomposition, as
+Let $L$ be an @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} of @{term:def:signature} $(s_+,s_-)$ and write a decomposition of its @{term:def:discriminant/quadratic-discriminant-form}, using @thm:2elementary-decomposition, as
 $$
 A_{L,q}\isoto
 p^{\perp m_p}\perp q^{\perp m_q}\perp

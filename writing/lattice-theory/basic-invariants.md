@@ -10,17 +10,17 @@ For $a\in\bZ$ the @{term:not:lattice-basic-invariants/norm-shell} of $a$ is the 
 $$
 L[a]\definedas\theset{v\in L\st \beta_L(v,v)=a}\subseteq L.
 $$
-When $L$ is @{term:def:even-lattice/even} every @{term:not:lattice-basic-invariants} is even, so $L[a]$ is empty for odd $a$.
+When $L$ is @{term:def:even-lattice/even} every @{term:not:lattice-basic-invariants} is [even]{.other-sense}, so $L[a]$ is empty for [odd]{.other-sense} $a$.
 :::
 
-::: {.definition #def:odd-lattice title="Odd lattices" defines="odd lattice; plural|odd lattices; initial|Odd lattice; odd"}
+::: {.definition #def:odd-lattice title="Odd lattices" defines="odd lattice; plural|odd lattices; initial|Odd lattice; odd; initial-odd|Odd"}
 
-An integral @{term:def:lattice/lattice} $L$ is an @term:def:odd-lattice if it is not an @term:def:even-lattice, that is, if some $v\in L$ has odd @{term:not:lattice-basic-invariants} $\beta_L(v,v)$ [@Nik80, §1.1; @CS10, Ch. 2, §2].
+An integral @{term:def:lattice/lattice} $L$ is an @term:def:odd-lattice if it is not an @term:def:even-lattice, that is, if some $v\in L$ has [odd]{.other-sense} @{term:not:lattice-basic-invariants} $\beta_L(v,v)$ [@Nik80, §1.1; @CS10, Ch. 2, §2].
 :::
 
 ::: {.definition #def:induced-integral-lattice-structure title="Induced integral lattice structure" defines="induced integral lattice structure; induced integral lattice; induced-integral-lattice-structures|induced integral lattice structures; integral-lattice-structure-induced|integral lattice structure induced"}
 
-Let $L$ be a @{term:def:lattice/lattice}, with form $\beta_L$ extended bilinearly to $L\otimes\bQ$, and let $M\subseteq L\otimes\bQ$ be a subgroup that is free of finite @{term:def:rank-of-free-module/rank}.
+Let $L$ be a @{term:def:lattice/lattice}, with form $\beta_L$ extended bilinearly to $L\otimes\bQ$, and let $M\subseteq L\otimes\bQ$ be a subgroup that is @{term:def:free-module/free} of finite @{term:def:rank-of-free-module/rank}.
 If $\beta_L(M,M)\subseteq\bZ$, the restriction $\beta_L|_{M\times M}$ makes $M$ an integral @{term:def:lattice/lattice}, the @{term:def:induced-integral-lattice-structure/integral-lattice-structure-induced} on $M$ by $L$.
 :::
 
@@ -29,7 +29,7 @@ If $\beta_L(M,M)\subseteq\bZ$, the restriction $\beta_L|_{M\times M}$ makes $M$ 
 Two @{term:def:lattice/lattices} $L$ and $M$ are @{term:def:sign-twist-equivalence/sign-twist-equivalent} if $L\cong M$ or $L\cong M(-1)$, where $M(-1)$ is the @{term:def:form-twist} of $M$ by $-1$.
 :::
 
-::: {.definition #def:lattice-divisibility title="Divisibility of a vector" defines="divisibility ideal; i-v|$I_v$; divisibility; divisibility-l-v|$\divisibility_L(v)$; divisibility-ideals|divisibility ideals"}
+::: {.definition #def:lattice-divisibility title="Divisibility of a vector" defines="divisibility ideal; i-v|$I_v$; divisibility; divisibility-l-v|$\divisibility_L(v)$; divisibility-ideals|divisibility ideals; initial-divisibility|Divisibility"}
 
 Let $v\in L$.
 The @{term:def:lattice-divisibility} of $v$ is the @{term:def:codomain-of-a-map/image} of the functional $\beta_L(v,-)$,
@@ -79,24 +79,24 @@ For a @{term:def:definiteness/positive-definite} @{term:def:lattice/lattice} (@d
 
 ::: {.definition #def:isotropic-subspace title="Isotropic subspaces" defines="isotropic subspace; totally isotropic subspace; isotropic vector; isotropic-subspaces|isotropic subspaces; isotropic-vectors|isotropic vectors; initial-isotropic-vectors|Isotropic vectors; isotropic; totally isotropic; maximal; isotropics; initial-isotropic|Isotropic; isotropic classes; isotropic class"}
 
-Let $(V,b)$ be a finite-dimensional symmetric bilinear space over a field of characteristic not $2$ and set $q(v)=b(v,v)$.
+Let $(V,b)$ be a finite-dimensional @{term:def:form-axioms/symmetric} bilinear space over a field of @{term:def:characteristic-of-field/characteristic} not $2$ and set $q(v)=b(v,v)$.
 A nonzero vector $v$ is @{term:def:isotropic-subspace/isotropic} if $q(v)=0$.
 A subspace $W\subseteq V$ is @{term:def:isotropic-subspace/isotropic} (also @{term:def:isotropic-subspace/totally-isotropic}) if $q(w)=0$ for all $w\in W$, equivalently $b|_{W\times W}=0$ [@Ger08, Def. 2.3].
 The greatest dimension of an @{term:def:isotropic-subspace} of a regular space is its Witt index $i(V)$ (@def:witt-index) [@Ger08, Ch. 2, after Prop. 2.42].
 An @{term:def:isotropic-subspace} of this greatest dimension is @{term:def:isotropic-subspace/maximal}.
 :::
 
-::: {.definition #def:maximal-positive-definite-subspace title="Maximal positive definite subspaces" defines="maximal positive definite subspace; positive index; ind-plus-v|$\operatorname{ind}^{+}(V)$; maximal-positive-definite-subspace-dc8bdee|maximal positive-definite subspace; maximal-positive-definite-subspaces|maximal positive definite subspaces"}
+::: {.definition #def:maximal-positive-definite-subspace title="Maximal positive definite subspaces" defines="maximal positive definite subspace; positive index; ind-plus-v|$\operatorname{ind}^{+}(V)$; maximal-positive-definite-subspace-dc8bdee|maximal positive-definite subspace; maximal-positive-definite-subspaces|maximal positive definite subspaces; maximal"}
 
-Let $(V,b)$ be a finite-dimensional real symmetric bilinear space of @{term:def:signature} $(p,q,r)$.
-A subspace $P\subseteq V$ is a @{term:def:maximal-positive-definite-subspace} if $b|_P$ is @{term:def:definiteness/positive-definite} and $P$ is maximal under inclusion among such subspaces.
+Let $(V,b)$ be a finite-dimensional real @{term:def:form-axioms/symmetric} bilinear space of @{term:def:signature} $(p,q,r)$.
+A subspace $P\subseteq V$ is a @{term:def:maximal-positive-definite-subspace} if $b|_P$ is @{term:def:definiteness/positive-definite} and $P$ is [maximal]{.other-sense} under inclusion among such subspaces.
 All @{term:def:maximal-positive-definite-subspace/maximal-positive-definite-subspaces} have the same dimension $p$, the @{term:def:maximal-positive-definite-subspace/positive-index} $\operatorname{ind}^{+}(V)$ [@OM00, §61A; @Ger08, Def. 2.41].
 :::
 
 ::: {.definition #def:negative-index title="Negative index of a lattice" defines="negative index of a lattice; negative index; ind-l|$\operatorname{ind}^{-}(L)$"}
 
-Let $L$ be a symmetric integral @{term:def:lattice/lattice} and $L_{\bR}=L\otimes\bR$ its real quadratic space.
-The @{term:def:negative-index/negative-index} $\operatorname{ind}^{-}(L)$ is the dimension of a maximal @{term:def:definiteness/negative-definite} subspace of $L_{\bR}$, which is the entry $q$ of the @{term:def:signature} $(p,q,r)$ (@def:signature) of $L$ [@Ger08, Def. 2.41].
+Let $L$ be a @{term:def:form-axioms/symmetric} integral @{term:def:lattice/lattice} and $L_{\bR}=L\otimes\bR$ its real quadratic space.
+The @{term:def:negative-index/negative-index} $\operatorname{ind}^{-}(L)$ is the dimension of a @{term:def:maximal-positive-definite-subspace/maximal} @{term:def:definiteness/negative-definite} subspace of $L_{\bR}$, which is the entry $q$ of the @{term:def:signature} $(p,q,r)$ (@def:signature) of $L$ [@Ger08, Def. 2.41].
 :::
 
 ::: {.definition #def:isotropic-basis-hyperbolic-plane title="Isotropic basis of a hyperbolic plane" defines="isotropic basis of a hyperbolic plane; isotropic basis; hyperbolic pair; hyperbolic-pairs|hyperbolic pairs; isotropic-bases|isotropic bases; hyperbolic basis; hyperbolic bases"}
@@ -130,8 +130,8 @@ For $I_2(5)$, the product of the two simple @{term:def:reflection-in-a-vector/re
 ::: {.definition #def:even-odd-part-reflection-group title="Even and odd parts of a reflection group" defines="even part of a reflection group; odd part of a reflection group; even part; odd part"}
 
 Let $W$ be a finite @{term:def:reflection-group} acting on a real vector space.
-The @{term:def:even-odd-part-reflection-group/even-part} $W^{+}$ is the @{term:def:kernel-cokernel} of the determinant: the normal subgroup of elements of determinant $1$ (the rotation subgroup), which are the products of an even number of @{term:def:reflection-in-a-vector/reflections} (see [@Hum90, §2.12 and §5.2]).
-If $W$ is nontrivial, $W^+$ has @{term:def:index} $2$ and the @{term:def:even-odd-part-reflection-group/odd-part} is the complementary coset $W\setminus W^{+}$ of elements of determinant $-1$, the products of an odd number of @{term:def:reflection-in-a-vector/reflections}. If $W$ is trivial, its odd part is empty.
+The @{term:def:even-odd-part-reflection-group/even-part} $W^{+}$ is the @{term:def:kernel-cokernel} of the determinant: the normal subgroup of elements of determinant $1$ (the rotation subgroup), which are the products of an [even]{.other-sense} number of @{term:def:reflection-in-a-vector/reflections} (see [@Hum90, §2.12 and §5.2]).
+If $W$ is nontrivial, $W^+$ has @{term:def:index} $2$ and the @{term:def:even-odd-part-reflection-group/odd-part} is the complementary coset $W\setminus W^{+}$ of elements of determinant $-1$, the products of an [odd]{.other-sense} number of @{term:def:reflection-in-a-vector/reflections}. If $W$ is trivial, its odd part is empty.
 :::
 
 ::: {.definition #def:nef-cone title="Nef cone" defines="nef cone; nef-x|$\operatorname{Nef}(X)$; nef class; nef-classes|nef classes; nef-cones|nef cones; nef"}

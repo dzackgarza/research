@@ -24,7 +24,7 @@ $$
 satisfying $b=b'\circ(f\tensor_Rg)$. Pullback along the diagonal (@def:diagonal-morphism) $M\mapsto(M,M)$ gives the bilinear-form presheaf $\Bil_{R,W}$ of @def:form-presheaves. A pairing of two possibly different modules does not require symmetry or a choice of identification between them.
 :::
 
-::: {.definition #def:pairing-adjoints title="The adjoints and their exact sequences" defines="left adjoint; right adjoint; b-ell|$b^\ell$; b-r|$b^r$; left radical; right radical; radic-ell-b|$\radic_\ell(b)$; radic-r-b|$\radic_r(b)$; left coradical; right coradical; corad-ell-b|$\operatorname{corad}_\ell(b)$; corad-r-b|$\operatorname{corad}_r(b)$; left nondegenerate pairing; right nondegenerate pairing; nondegenerate pairing; perfect pairing"}
+::: {.definition #def:pairing-adjoints title="The adjoints and their exact sequences" defines="left adjoint; right adjoint; b-ell|$b^\ell$; b-r|$b^r$; left radical; right radical; radic-ell-b|$\radic_\ell(b)$; radic-r-b|$\radic_r(b)$; left coradical; right coradical; corad-ell-b|$\operatorname{corad}_\ell(b)$; corad-r-b|$\operatorname{corad}_r(b)$; left nondegenerate pairing; right nondegenerate pairing; nondegenerate pairing; perfect pairing; radicals; coradical; nondegenerate; perfect; radical"}
 For $b\colon A\tensor_RB\too W$, the tensor–Hom adjunction gives the @{term:def:pairing-adjoints} $b^\ell$ and the @{term:def:pairing-adjoints/right-adjoint} $b^r$
 $$
 \begin{aligned}
@@ -43,7 +43,7 @@ $$
 \twoheadrightarrow\operatorname{corad}_r(b)\too0.
 \end{aligned}
 $$
-The pairing is a @{term:def:pairing-adjoints/left-nondegenerate-pairing} when $\radic_\ell(b)=0$, a @{term:def:pairing-adjoints/right-nondegenerate-pairing} when $\radic_r(b)=0$, and a @{term:def:pairing-adjoints/nondegenerate-pairing} when both radicals vanish. It is a @{term:def:pairing-adjoints/perfect-pairing} when $b^\ell$ and $b^r$ are @{term:def:isomorphism-of-objects/isomorphisms}, equivalently when all four @{term:def:kernel-cokernel} and @{term:def:kernel-cokernel/cokernel} obstructions vanish.
+The pairing is a @{term:def:pairing-adjoints/left-nondegenerate-pairing} when $\radic_\ell(b)=0$, a @{term:def:pairing-adjoints/right-nondegenerate-pairing} when $\radic_r(b)=0$, and a @{term:def:pairing-adjoints/nondegenerate-pairing} when both @{term:def:pairing-adjoints/radicals} vanish. It is a @{term:def:pairing-adjoints/perfect-pairing} when $b^\ell$ and $b^r$ are @{term:def:isomorphism-of-objects/isomorphisms}, equivalently when all four @{term:def:kernel-cokernel} and @{term:def:kernel-cokernel/cokernel} obstructions vanish.
 :::
 
 ::: {.proposition #prop:perfect-pairing-projective title="Perfectness on finitely generated projective modules"}
@@ -85,7 +85,7 @@ S\subseteq{}^{\perp_A}T
 \quad\Longleftrightarrow\quad
 T\subseteq S^{\perp_B}.
 $$
-For $A=B=M$ and $b$ symmetric, the two constructions agree with the orthogonal-complement functor of @prop:orthogonal-galois-connection.
+For $A=B=M$ and $b$ @{term:def:form-axioms/symmetric}, the two constructions agree with the orthogonal-complement functor of @prop:orthogonal-galois-connection.
 :::
 
 ::: {.proposition #prop:pairing-duality-base-change title="Flat base change of adjoints and radicals"}
@@ -94,7 +94,7 @@ $$
 b_S\colon(S\tensor_RA)\tensor_S(S\tensor_RB)
 \longrightarrow S\tensor_RW
 $$
-has adjoints (@def:pairing-adjoints) canonically isomorphic to $S\tensor_Rb^\ell$ and $S\tensor_Rb^r$. If $S$ is flat over $R$, the two exact sequences of @def:pairing-adjoints remain exact after @{term:def:module-base-change/base-change}, so their @{term:def:kernel-cokernel/kernels} and @{term:def:kernel-cokernel/cokernels} commute with scalar extension. If $S$ is faithfully flat, $b$ is a nondegenerate pairing (@def:pairing-adjoints), respectively a perfect pairing (@def:pairing-adjoints), if and only if $b_S$ is.
+has adjoints (@def:pairing-adjoints) canonically isomorphic to $S\tensor_Rb^\ell$ and $S\tensor_Rb^r$. If $S$ is flat over $R$, the two exact sequences of @def:pairing-adjoints remain exact after @{term:def:module-base-change/base-change}, so their @{term:def:kernel-cokernel/kernels} and @{term:def:kernel-cokernel/cokernels} commute with scalar extension. If $S$ is faithfully flat, $b$ is a @{term:def:pairing-adjoints/nondegenerate-pairing}, respectively a perfect pairing (@def:pairing-adjoints), if and only if $b_S$ is.
 :::
 
 ::: {.proof}
@@ -143,7 +143,7 @@ Research question: [research#880](https://github.com/dzackgarza/research/issues/
 ## Perfectness depends on the value module {#sec-value-module-duality}
 
 ::: {.example #ex:pairing-nondegenerate-not-perfect title="Nondegenerate and perfect are distinct"}
-The pairing $b\colon\bZ\tensor_\bZ\bZ\too\bZ$ with $b(x,y)=2xy$ has zero left and right radicals. Each adjoint is multiplication by $2$, with nonzero coradical $\bZ/2\bZ$. Thus it is nondegenerate but not perfect.
+The pairing $b\colon\bZ\tensor_\bZ\bZ\too\bZ$ with $b(x,y)=2xy$ has zero left and right radicals. Each adjoint is multiplication by $2$, with nonzero @{term:def:pairing-adjoints/coradical} $\bZ/2\bZ$. Thus it is @{term:def:pairing-adjoints/nondegenerate} but not @{term:def:pairing-adjoints/perfect}.
 
 For the finite module $C_2\definedas\bZ/2\bZ$, the pairing
 $$
@@ -151,5 +151,5 @@ C_2\tensor_\bZ C_2\too\bQ/\bZ,
 \qquad
 (\bar a,\bar b)\longmapsto \tfrac{ab}{2}+\bZ
 $$
-is perfect: its adjoints are @{term:def:isomorphism-of-objects/isomorphisms} $C_2\xrightarrow{\sim}\Hom_\bZ(C_2,\bQ/\bZ)$. Hence perfectness is a condition on the two adjoints with their specified value module, not a freeness condition on the source modules.
+is @{term:def:pairing-adjoints/perfect}: its adjoints are @{term:def:isomorphism-of-objects/isomorphisms} $C_2\xrightarrow{\sim}\Hom_\bZ(C_2,\bQ/\bZ)$. Hence perfectness is a condition on the two adjoints with their specified value module, not a freeness condition on the source modules.
 :::

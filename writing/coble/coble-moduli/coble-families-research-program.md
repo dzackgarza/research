@@ -78,8 +78,8 @@ The @{term:def:lattice/lattices} of @tbl-coble-lattices form the $g=0$ row of Ni
 
 ::: {.notation #not:the-triangle-and-its-edge title="The triangle and its edge" defines="Nikulin triangle; r-a-delta|$(r, a, \delta)$; t-plus-t|$(t_+, t_-)$"}
 
-For an even $2$-elementary @{term:def:lattice/lattice} $S$ write @{term:not:the-triangle-and-its-edge/r-a-delta} for the @{term:def:rank-of-free-module/rank}, the @{term:def:coble-discriminant-forms} $a(S)$ of @def:p-elementary and the coparity $\delta_S$, and $(t_+, t_-)$ for its @{term:def:signature}; thus $r = t_+ + t_-$.
-Nikulin's Theorem 3.6.2 [@Nik80, Thm. 3.6.2, printed pp. 144--145] gives the conditions for the existence of an even $2$-elementary @{term:def:lattice/lattice} with prescribed $(\delta; t_+, t_-, a)$, and it determines the @{term:def:lattice/lattice} up to isometry once $t_+ > 0$ and $t_- > 0$.
+For an @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} $S$ write @{term:not:the-triangle-and-its-edge/r-a-delta} for the @{term:def:rank-of-free-module/rank}, the @{term:def:coble-discriminant-forms} $a(S)$ of @def:p-elementary and the coparity $\delta_S$, and $(t_+, t_-)$ for its @{term:def:signature}; thus $r = t_+ + t_-$.
+Nikulin's Theorem 3.6.2 [@Nik80, Thm. 3.6.2, printed pp. 144--145] gives the conditions for the existence of an @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} with prescribed $(\delta; t_+, t_-, a)$, and it determines the @{term:def:lattice/lattice} up to isometry once $t_+ > 0$ and $t_- > 0$.
 The two conditions used below read $a \leq t_+ + t_-$ and $t_+ + t_- + a \equiv 0 \pmod 2$.
 
 On the rows of @tbl-coble-lattices the @{term:def:lattice/lattice} $M$ is $\Pic(X)$ of the K3 cover, so it contains the ample class of @prop:nikulin-fixed-locus and lies in $H^{1,1}(X)$ of @{term:def:signature} $(1,19)$; hence $t_+ = 1$ and $t_- = r - 1$.
@@ -92,7 +92,7 @@ The region these bound in the $(r, a)$-plane is the triangle; its edge $r + a = 
 
 ::: {.theorem #thm:coble-row-is-g-zero title="The $g = 0$ row, and the rows of the Coble table"}
 
-Let $M$ be an even $2$-elementary @{term:def:lattice/lattice} of @{term:def:signature} $(1, r-1)$ with invariants $(r, a, \delta)$ and $r + a = 22$, and suppose $M = \Pic(X)$ for a K3 surface $X$ with a non-symplectic @{term:def:endomorphism-monoid/involution} acting as $-\id$ on $T(X)$ (@prop:nikulin-fixed-locus).
+Let $M$ be an @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} of @{term:def:signature} $(1, r-1)$ with invariants $(r, a, \delta)$ and $r + a = 22$, and suppose $M = \Pic(X)$ for a K3 surface $X$ with a non-symplectic @{term:def:endomorphism-monoid/involution} acting as $-\id$ on $T(X)$ (@prop:nikulin-fixed-locus).
 
 1. Then either $\delta = 1$ and $2 \leq a \leq 11$, or $\delta = 0$ and $a = 4$.
 2. The eleven triples so obtained are $(11,11,1)$, $(12,10,1)$, $(13,9,1)$, $(14,8,1)$, $(15,7,1)$, $(16,6,1)$, $(17,5,1)$, $(18,4,0)$, $(18,4,1)$, $(19,3,1)$ and $(20,2,1)$, and each is the invariant data of exactly one isometry class.
@@ -101,7 +101,7 @@ Let $M$ be an even $2$-elementary @{term:def:lattice/lattice} of @{term:def:sign
 
 ::: {.proof}
 
-$M$ is even and @{term:def:saturation/primitive} in $\lkt$ of @{term:def:rank-of-free-module/rank} $r$, so $N \definedas M^{\perp\lkt}$ is even of @{term:def:rank-of-free-module/rank} $22 - r = a$ and @{term:def:signature} $(2,\, 19 - (r-1)) = (2,\, a-2)$, and its discriminant form is $q_N \cong -q_M$ [@Nik80, Cor. 1.6.2, printed p. 112].
+$M$ is @{term:def:even-lattice/even} and @{term:def:saturation/primitive} in $\lkt$ of @{term:def:rank-of-free-module/rank} $r$, so $N \definedas M^{\perp\lkt}$ is @{term:def:even-lattice/even} of @{term:def:rank-of-free-module/rank} $22 - r = a$ and @{term:def:signature} $(2,\, 19 - (r-1)) = (2,\, a-2)$, and its discriminant form is $q_N \cong -q_M$ [@Nik80, Cor. 1.6.2, printed p. 112].
 So $N$ is $2$-elementary with $a(N) = a$ and $\delta(N) = \delta$, and two applications of @thm:two-elementary-classification are needed: one to $M$, with $(\delta; t_+, t_-, a) = (\delta; 1, 21-a, a)$, and one to $N$, with $(\delta; 2, a-2, a)$.
 
 *On $M$.* The condition $a \leq t_+ + t_-$ reads $a \leq 22 - a$, and the parity condition reads $22 \equiv 0$.
@@ -154,7 +154,7 @@ Consequently:
 ::: {.proof}
 
 The complement column of @tbl-coble-lattices is @prop:coble-table-invariants, namely $N_n = \latI_{2,10-n}(2)$ in the ten rows with $\delta = 1$, and $N_n = U(2)^{\oplus 2} = (U^{\oplus 2})(2)$ in the row $(18,4,0)$, whose @{term:def:negative-index/negative-index} is $10 - 8 = 2$.
-The @{term:def:lattice/lattice} $\latI_{2,10-n}$ is odd unimodular of @{term:def:signature} $(2, 10-n)$ and $U^{\oplus 2}$ is even (@def:even-bilinear-form) unimodular of @{term:def:signature} $(2,2)$, so in each row $N_n = B_n(2)$ with $B_n$ unimodular of that @{term:def:signature}.
+The @{term:def:lattice/lattice} $\latI_{2,10-n}$ is @{term:def:odd-lattice/odd} unimodular of @{term:def:signature} $(2, 10-n)$ and $U^{\oplus 2}$ is @{term:def:even-bilinear-form/even} unimodular of @{term:def:signature} $(2,2)$, so in each row $N_n = B_n(2)$ with $B_n$ unimodular of that @{term:def:signature}.
 
 (1) For a unimodular $B$ the dual of $T = B(2)$ is $\tfrac12 B$: the form of $T$ is $2b_B$, its inverse form is $\tfrac12 b_B^{-1}$, and in a @{term:def:based-module} of $B$ the matrix of $b_B^{-1}$ is unimodular; so
 $$

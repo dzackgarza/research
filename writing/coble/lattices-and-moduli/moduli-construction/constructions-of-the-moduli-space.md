@@ -98,7 +98,7 @@ The branch has class $-2K_Y$ and avoids the fixed points.
 The argument of @prop:k3-cover-p1xp1-involutions gives the two commuting sign changes and excludes fixed points of $\ien$.
 At an ADE point of the branch the double cover has a rational double point.
 Its crepant resolution still has trivial canonical bundle and irregularity zero.
-The branch singularities occur in pairs interchanged by $\tau$, so the lifted action is free on the resolution too.
+The branch singularities occur in pairs interchanged by $\tau$, so the lifted action is @{term:def:free-group-action/free} on the resolution too.
 Its smooth quotient is Enriques.
 
 Now let the branch have an ordinary node at one fixed point and be smooth elsewhere, avoiding the remaining three corners as in [@AEGS25, §2.1].
@@ -170,7 +170,7 @@ Then the type IV @{term:def:hsd-period-domain/domain} $\bD(T)$ has complex dimen
 ::: {.proof}
 
 The complexification $T_\CC$ has dimension $r$, so $\PP(T_\CC)$ has dimension $r-1$.
-The equation $v^2 = 0$ is a single nondegenerate quadratic equation and cuts out a smooth quadric hypersurface of dimension $r-2$ inside $\PP(T_\CC)$.
+The equation $v^2 = 0$ is a single @{term:def:polarization/nondegenerate} quadratic equation and cuts out a smooth quadric hypersurface of dimension $r-2$ inside $\PP(T_\CC)$.
 The condition $v\bar v > 0$ is open, so it selects an open subset of that quadric, and $\bD(T)$ is one of its connected components.
 :::
 
@@ -187,7 +187,7 @@ For the Coble @{term:def:lattice/lattices} $\rank(S_\Co) = 11$, so $\dim_\CC \bD
 
 ::: {.proof}
 
-The K3 @{term:def:lattice/lattice} has @{term:def:rank-of-free-module/rank} $22$ and @{term:def:signature} $(3,19)$. The embedding is @{term:def:primitive-embedding/primitive}, which gives a splitting over $\mathbb{Q}$ and not over $\mathbb{Z}$: $M$ and $T$ span $\lkt\otimes\QQ$ orthogonally, so their @{term:def:rank-of-free-module/ranks} and @{term:def:signature/signatures} add, while $M\oplus T$ has @{term:def:index} $|\det M| = |\det T|$ in $\lkt$ and the integral statement is the gluing $A_M\cong A_T$ rather than a direct sum. @{term:def:orthogonal-sum/initial-orthogonal} decomposition over $\mathbb{Z}$ needs the embedded form to be perfect (@def:polarization) (@thm:orthogonal-decomposition), which $M = S_\Co$ is not: its determinant is $2^{11}$.
+The K3 @{term:def:lattice/lattice} has @{term:def:rank-of-free-module/rank} $22$ and @{term:def:signature} $(3,19)$. The embedding is @{term:def:primitive-embedding/primitive}, which gives a splitting over $\mathbb{Q}$ and not over $\mathbb{Z}$: $M$ and $T$ span $\lkt\otimes\QQ$ orthogonally, so their @{term:def:rank-of-free-module/ranks} and @{term:def:signature/signatures} add, while $M\oplus T$ has @{term:def:index} $|\det M| = |\det T|$ in $\lkt$ and the integral statement is the gluing $A_M\cong A_T$ rather than a direct sum. @{term:def:orthogonal-sum/initial-orthogonal} decomposition over $\mathbb{Z}$ needs the embedded form to be @{term:def:polarization/perfect} (@thm:orthogonal-decomposition), which $M = S_\Co$ is not: its determinant is $2^{11}$.
 @{term:def:rank-of-free-module/initial-ranks} add, so $\rank(T)=22-\rank(M)$.
 @{term:def:signature/initial-signatures} add too, by @def:signature applied to the orthogonal sum (@def:orthogonal-sum) of the two real forms, so if $M$ has @{term:def:signature} $(1,\rank(M)-1)$ then $T$ has @{term:def:signature} $(3-1,\,19-(\rank(M)-1))=(2,\,20-\rank(M))$.
 The first @{term:def:index} is $2$, so $T$ is of type IV in the sense of @prop:type-iv-dimension, whose dimension for a type IV @{term:def:lattice/lattice} of @{term:def:signature} $(2,m)$ is $m$; with $m=20-\rank(M)$ that is the displayed dimension.
@@ -211,11 +211,11 @@ The @{term:def:group/group} $\Orth(\ten)$ is the @{term:def:group/group} $\Gamma
 
 1. The @{term:def:period-map/period-point} of the K3 cover of an Enriques surface does not lie in $\mch_{-2}$.
    The quotient $\bD(\ten)/\Orth(\ten)$ is a normal quasi-projective variety (@def:projective-variety) of dimension $10$, and $\qty{\bD(\ten)\sm\mch_{-2}}/\Orth(\ten)$ is the moduli space $\mcm_\En$ of Enriques surfaces [@DK13, §3].
-2. Namikawa (1985, Thm. 2.15 and Prop. 6.2), as recalled in [Gritsenko--Hulek, §3, p. 8](https://arxiv.org/pdf/1502.02723#page=8), distinguishes two $\Orth(\ten)$-orbits of $(-4)$-vectors in $\ten$ by divisibility.
-   The even @{term:def:group-orbit/orbit} consists of the vectors $\delta$ of divisibility two with $\delta^{\perp\ten}\cong T_\Nod = U\oplus\generators{4}\oplus E_8(2)$; let $\mch^{\mathrm{nod}}_{-4}\iscontainedin\mch_{-4}$ be the union of their hyperplanes.
+2. Namikawa (1985, Thm. 2.15 and Prop. 6.2), as recalled in [Gritsenko--Hulek, §3, p. 8](https://arxiv.org/pdf/1502.02723#page=8), distinguishes two $\Orth(\ten)$-orbits of $(-4)$-vectors in $\ten$ by @{term:def:lattice-divisibility/divisibility}.
+   The @{term:def:two-elementary-isotropic-types/even} @{term:def:group-orbit/orbit} consists of the vectors $\delta$ of @{term:def:lattice-divisibility/divisibility} two with $\delta^{\perp\ten}\cong T_\Nod = U\oplus\generators{4}\oplus E_8(2)$; let $\mch^{\mathrm{nod}}_{-4}\iscontainedin\mch_{-4}$ be the union of their hyperplanes.
    The divisor $\mcm^{\mathrm{nod}}_\En \definedas \qty{\mch^{\mathrm{nod}}_{-4}\sm\mch_{-2}}/\Orth(\ten)$ parametrizes nodal (@def:nodal-enriques-surface) Enriques surfaces by Namikawa's Prop. 6.2.
    The quotient $\bD(T_\Nod)/\Orth(T_\Nod)$ is a quasi-projective variety of dimension $9$, and $\mcm^{\mathrm{nod}}_\En$ is birationally isomorphic to it [@DK13, §3, Prop. 3.1].
-   The odd @{term:def:group-orbit/orbit} has divisibility one and complement $U(2)\oplus\generators{4}\oplus E_8(2)$; it does not describe the unigonal degree-two quadric-cone presentation. The latter lies over the even @{term:def:group-orbit/orbit}, on the polarization-null arrangement of Gritsenko--Hulek, §3, eqs. (9)--(11) and Remark 3.3, as explained in @prop:coble-and-unigonal-heegner-divisors. This corrects the @{term:def:group-orbit/orbit} identification in [@AEGS25, §2.3, after Def. 2.7]; the exact cone-family monodromy and stable-limit comparison remain separate questions.
+   The @{term:def:two-elementary-isotropic-types/odd} @{term:def:group-orbit/orbit} has @{term:def:lattice-divisibility/divisibility} one and complement $U(2)\oplus\generators{4}\oplus E_8(2)$; it does not describe the unigonal degree-two quadric-cone presentation. The latter lies over the @{term:def:two-elementary-isotropic-types/even} @{term:def:group-orbit/orbit}, on the polarization-null arrangement of Gritsenko--Hulek, §3, eqs. (9)--(11) and Remark 3.3, as explained in @prop:coble-and-unigonal-heegner-divisors. This corrects the @{term:def:group-orbit/orbit} identification in [@AEGS25, §2.3, after Def. 2.7]; the exact cone-family monodromy and stable-limit comparison remain separate questions.
 3. The quotient $\mch_{-2}/\Orth(\ten)$ is birationally isomorphic to the moduli space $\mcm_\Co$ of Coble surfaces (@def:coble-surface) (@prop:coble-moduli-heegner-divisor).
 :::
 
@@ -223,18 +223,18 @@ The @{term:def:group/group} $\Orth(\ten)$ is the @{term:def:group/group} $\Gamma
 The @{term:def:period-map/period} description and exclusion of the root @{term:not:hyperbolic-polytope-setting/mirrors} are @prop:enriques-period-domain.
 The dimension is $12-2$ by @prop:type-iv-dimension, and Baily--Borel gives normality and quasi-projectivity.
 The two @{term:def:group-orbit/orbits} and the nodal criterion are [@Nam85, Theorem 2.15 and Proposition 6.2].
-For the even @{term:def:group-orbit/orbit} take $e-f$ in the $U(2)$ summand, with $e\cdot f=2$.
+For the @{term:def:two-elementary-isotropic-types/even} @{term:def:group-orbit/orbit} take $e-f$ in the $U(2)$ summand, with $e\cdot f=2$.
 The perpendicular generator $e+f$ has square four and the original $U$ remains.
-For the odd @{term:def:group-orbit/orbit} take $u-2v$ in $U$ with $u\cdot v=1$.
+For the @{term:def:two-elementary-isotropic-types/odd} @{term:def:group-orbit/orbit} take $u-2v$ in $U$ with $u\cdot v=1$.
 Its perpendicular generator $u+2v$ has square four and $U(2)$ remains.
-This verifies the two complements and gives dimension $11-2$ for the even @{term:not:hyperbolic-polytope-setting/mirror} quotient.
+This verifies the two complements and gives dimension $11-2$ for the @{term:def:two-elementary-isotropic-types/even} @{term:not:hyperbolic-polytope-setting/mirror} quotient.
 The birational identification is [@DK13, Proposition 3.1].
 
 For the @{term:def:closed-cone/cone} model, the two disjoint lifts $C_1,C_2$ of the exceptional section are exchanged.
 Their difference has square $-4$ and pairs with every anti-invariant class $t$ by $2(C_1,t)$.
-It is @{term:def:saturation/primitive} by evenness, and the discriminant group has exponent two, so the divisibility is exactly two.
+It is @{term:def:saturation/primitive} by evenness, and the discriminant group has exponent two, so the @{term:def:lattice-divisibility/divisibility} is exactly two.
 The contracted curves are perpendicular to the polarization.
-This places that model on the indicated even arrangement.
+This places that model on the indicated @{term:def:two-elementary-isotropic-types/even} arrangement.
 The remaining divisor is identified in @prop:coble-moduli-heegner-divisor.
 :::
 
@@ -268,7 +268,7 @@ The proper transform of the sextic is a smooth rational member of $\abs{-2K_S}$.
 There is no cubic through the ten nodes by Bézout, and the negative square of the strict transform makes it the unique anti-bicanonical member.
 Thus @prop:coble-canonical-cover gives the K3 surface.
 Pullback doubles the diagonal intersection matrix of the line and the ten exceptional classes, so the discriminant group and @{term:def:signature} follow immediately.
-Before scaling, the characteristic vector $K_S$ has square $-1$ and splits off with even unimodular complement $E_{10}$.
+Before scaling, the characteristic vector $K_S$ has square $-1$ and splits off with @{term:def:even-lattice/even} unimodular complement $E_{10}$.
 
 The invariant integral @{term:def:lattice/lattice} of this @{term:def:endomorphism-monoid/involution} is @{term:def:saturation/primitive}.
 It is algebraic since the holomorphic two-form is anti-invariant.
@@ -454,7 +454,7 @@ More precisely, writing $\Delta=\{r_1,\dots,r_{10}\}$, the finite @{term:def:gro
 | $3+3$ | 2 | $2^9$ | $S_9$ |
 | $4+1+1$ | 4 | $2^7$ | $(S_4\times S_4)\rtimes C_2$ |
 
-In each two-component case there is a single nonzero glue word, with intersection support of size 5, 8, or 9. Its @{term:def:group-orbit/stabilizer} is precisely the product of symmetric @{term:def:group/groups} on the support and its complement. In the last case, the two line words have $H$-coordinate one, each with five node coordinates; their supports share the unique line–line node and otherwise are disjoint four-element sets (the two line–quartic intersections). Their sum is the even $H$-coordinate quartic word. An allowed permutation fixes or interchanges the two line words, so it fixes the line–line node and the sole quartic self-node, and independently permutes the two four-element sets with the option of exchanging them. This proves the final @{term:def:group/group}. These are the marked @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:group-orbit/stabilizers} on $P$.
+In each two-component case there is a single nonzero glue word, with intersection support of size 5, 8, or 9. Its @{term:def:group-orbit/stabilizer} is precisely the product of [symmetric]{.other-sense} @{term:def:group/groups} on the support and its complement. In the last case, the two line words have $H$-coordinate one, each with five node coordinates; their supports share the unique line–line node and otherwise are disjoint four-element sets (the two line–quartic intersections). Their sum is the [even]{.other-sense} $H$-coordinate quartic word. An allowed permutation fixes or interchanges the two line words, so it fixes the line–line node and the sole quartic self-node, and independently permutes the two four-element sets with the option of exchanging them. This proves the final @{term:def:group/group}. These are the marked @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:group-orbit/stabilizers} on $P$.
 
 
 :::
@@ -479,7 +479,7 @@ Its @{term:def:codomain-of-a-map/image} has finite @{term:def:index} in the inva
 On the exceptional root system the diagram @{term:def:endomorphism-monoid/involution} is the opposition @{term:def:endomorphism-monoid/involution} by [@YZZ25, Proposition 5.2], giving $-w_0(L)$.
 Removing the line summand leaves the extension in [@YZZ25, Lemma 5.3], with one independent order-two generator for each exceptional branch component.
 In the listed types the longest element acts by $-1$, so all of $L$ is fixed.
-For nodes a single blowup separates the branches and the exceptional curve has even multiplicity in the total transform.
+For nodes a single blowup separates the branches and the exceptional curve has [even]{.other-sense} multiplicity in the total transform.
 Thus $m=0$ and the extension is an equality [@YZZ25, Corollary 5.4].
 :::
 
@@ -507,7 +507,7 @@ This is [@YZZ25, Prop. 3.2, Thms. 3.3, 3.4 and 4.11, Prop. 6.6].
 ::: {.theorem #thm:git-equals-looijenga title="The GIT compactification is a Looijenga compactification"}
 
 Let $\Lambda_1 \definedas H^{\perp\lkt}$, of @{term:def:signature} $(2,19)$ with $A_{\Lambda_1}\cong\ZZ/2$, and let $\Gamma_1$ be the arithmetic group (@def:arithmetic-group) (@def:group) of the degree-$2$ K3 moduli space $\Gamma_1\backslash D(\Lambda_1)$.
-The roots of $\Lambda_1$ fall into two $\Gamma_1$-orbits, of divisibility (@def:lattice-divisibility) $1$ and $2$, cutting out arrangements $\mch_\Delta$ and $\mch_\infty$; the roots of $L$ all have divisibility $1$, so they contribute to $\mch_\Delta$ only [@YZZ25 §4.1, §4.2].
+The roots of $\Lambda_1$ fall into two $\Gamma_1$-orbits, of @{term:def:lattice-divisibility/divisibility} $1$ and $2$, cutting out arrangements $\mch_\Delta$ and $\mch_\infty$; the roots of $L$ all have @{term:def:lattice-divisibility/divisibility} $1$, so they contribute to $\mch_\Delta$ only [@YZZ25 §4.1, §4.2].
 Set
 $$
 \mch^{*}_T \definedas \mch_\infty \intersect D(Q) \iscontainedin \mch_T
@@ -589,7 +589,7 @@ For the specified resultant-square-root family over $B$, the equality of integra
 ::: {.proposition #prop:sextic-root-lattice-counts title="Root lattices of plane sextics"}
 
 The root @{term:def:lattice/lattices} $R$ that arise from a singular type of plane sextic with simple singularities have been classified [@Ura88; @Yan96].
-The maximal @{term:def:rank-of-free-module/rank} of such an $R$ is $19$, and the number of such $R$ of @{term:def:rank-of-free-module/rank} $19$, $18$, $17$, $16$ is $519$, $987$, $975$, $782$ respectively [@YZZ25, §1; @Yan96, Thm. 2.1].
+The [maximal]{.other-sense} @{term:def:rank-of-free-module/rank} of such an $R$ is $19$, and the number of such $R$ of @{term:def:rank-of-free-module/rank} $19$, $18$, $17$, $16$ is $519$, $987$, $975$, $782$ respectively [@YZZ25, §1; @Yan96, Thm. 2.1].
 :::
 
 ::: {.proof}

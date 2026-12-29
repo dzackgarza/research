@@ -13,7 +13,7 @@ with $g_1(s)=g(s\otimes-)$ and $g_2(t)=g(-\otimes t)$. Setting $E=E_1=E_2$, we s
 $$
 g\colon E\otimes_{\mathcal O_X}E\to\mathcal O_X
 $$
-is @{term:def:calculus-real-positivity/symmetric} if $g_1=g_2$. Letting $p\colon\operatorname{Spec}\mathbb R\to X$ be an $\mathbb R$-point of $X$, we say $g$ is @{term:def:calculus-real-positivity/positive-semi-definite-at-p} if the induced symmetric bilinear form on the finite-dimensional $\mathbb R$-module $p^*E$ is positive (semi)definite (@def:definiteness). We say $g$ is @{term:def:calculus-real-positivity/positive-semi-definite} if it is positive (semi)definite at every point $p$. We say that $g$ is @{term:def:calculus-real-positivity/nondegenerate-at-p} if the @{term:def:cells/morphism} $p^*E\to\operatorname{Hom}_{\mathbb R}(p^*E,p^*\mathcal O_X)$ induced by $p^*g$ is an @{term:def:isomorphism-of-objects/isomorphism}, and @{term:def:calculus-real-positivity/nondegenerate} if it is nondegenerate at every point $p$.
+is @{term:def:calculus-real-positivity/symmetric} if $g_1=g_2$. Letting $p\colon\operatorname{Spec}\mathbb R\to X$ be an $\mathbb R$-point of $X$, we say $g$ is @{term:def:calculus-real-positivity/positive-semi-definite-at-p} if the induced @{term:def:calculus-real-positivity/symmetric} bilinear form on the finite-dimensional $\mathbb R$-module $p^*E$ is positive (semi)definite (@def:definiteness). We say $g$ is @{term:def:calculus-real-positivity/positive-semi-definite} if it is positive (semi)definite at every point $p$. We say that $g$ is @{term:def:calculus-real-positivity/nondegenerate-at-p} if the @{term:def:cells/morphism} $p^*E\to\operatorname{Hom}_{\mathbb R}(p^*E,p^*\mathcal O_X)$ induced by $p^*g$ is an @{term:def:isomorphism-of-objects/isomorphism}, and @{term:def:calculus-real-positivity/nondegenerate} if it is @{term:def:calculus-real-positivity/nondegenerate} at every point $p$.
 :::
 
 ## Metrics and Riemannian schemes {#sec-calculus-riemannian-schemes}
@@ -23,7 +23,7 @@ Let $X$ be a smooth scheme over $k$ and $E$ an $\mathcal O_X$-module on $X$. A @
 $$
 g\in\operatorname{Hom}_{\mathcal O_X}(E\otimes_{\mathcal O_X}E,\mathcal O_X)=(E\otimes_{\mathcal O_X}E)^\vee
 $$
-which induces a nondegenerate bilinear form on @{term:def:finite-locally-free-module/fibers}
+which induces a @{term:def:calculus-real-positivity/nondegenerate} bilinear form on @{term:def:finite-locally-free-module/fibers}
 $$
 g_x\colon E(x)\otimes_{\kappa(x)}E(x)\to\kappa(x)
 $$
@@ -38,11 +38,11 @@ Let $X$ be a smooth scheme over $k$, or a smooth manifold regarded as a scheme (
 1. $g$ is a metric on $E$ (@def:calculus-metric-module);
 2. $g_1\colon E\to E^\vee$ is an @{term:def:isomorphism-of-objects/isomorphism};
 3. $g_2\colon E\to E^\vee$ is an @{term:def:isomorphism-of-objects/isomorphism};
-4. $g_x$ is nondegenerate at every point $x\in X$.
+4. $g_x$ is @{term:def:calculus-real-positivity/nondegenerate} at every point $x\in X$.
 :::
 
 ::: {.proof}
-The statements are local. Let $U\subseteq X$ be open with a frame $e_1,\ldots,e_r$ of $E|_U$, and let $G:=(g(e_i\otimes e_j))$. In the frame and its dual frame, the matrices of $g_1$ and $g_2$ are $G$ and its transpose, and the matrix of $g_x$ in the @{term:def:codomain-of-a-map/images} of the $e_i$ is the @{term:def:codomain-of-a-map/image} $G(x)$ of $G$ in $\kappa(x)$. Thus $g_x$ is nondegenerate if and only if $\det G(x)\neq0$. Each of $g_1|_U$, $g_2|_U$ is an @{term:def:isomorphism-of-objects/isomorphism} if and only if $\det G$ is a unit of $\mathcal O_X(U)$. A section of $\mathcal O_X$ is a unit if and only if its @{term:def:codomain-of-a-map/image} in each residue field is not zero, because the stalks are local rings. So (2), (3) and (4) are equivalent, and (4) gives (1).
+The statements are local. Let $U\subseteq X$ be open with a frame $e_1,\ldots,e_r$ of $E|_U$, and let $G:=(g(e_i\otimes e_j))$. In the frame and its dual frame, the matrices of $g_1$ and $g_2$ are $G$ and its transpose, and the matrix of $g_x$ in the @{term:def:codomain-of-a-map/images} of the $e_i$ is the @{term:def:codomain-of-a-map/image} $G(x)$ of $G$ in $\kappa(x)$. Thus $g_x$ is @{term:def:calculus-real-positivity/nondegenerate} if and only if $\det G(x)\neq0$. Each of $g_1|_U$, $g_2|_U$ is an @{term:def:isomorphism-of-objects/isomorphism} if and only if $\det G$ is a unit of $\mathcal O_X(U)$. A section of $\mathcal O_X$ is a unit if and only if its @{term:def:codomain-of-a-map/image} in each residue field is not zero, because the stalks are local rings. So (2), (3) and (4) are equivalent, and (4) gives (1).
 
 Assume (1), and let $Z\subseteq U$ be the closed subset where $\det G(x)=0$. On a manifold each point is closed, so $Z=\emptyset$. Let $X$ be a smooth scheme over $k$. It is locally of finite type over a field, so its underlying space is Jacobson [@stacks-02J6, Lemma 29.16.10]. Then $U$ is Jacobson, and a closed point of $U$ is closed in $X$ [@stacks-005X, Lemma 5.18.5]. If $Z\neq\emptyset$, then $Z$ contains a closed point of $U$ [@stacks-005U, Definition 5.18.1]. At this closed point of $X$ the form $g_x$ is degenerate, which contradicts (1). Hence $Z=\emptyset$, which is (4). $\square$
 :::
@@ -80,7 +80,7 @@ where $\tilde\nabla$ is the induced connection (@cons:calculus-induced-connectio
 ## The Levi-Civita connection of a Riemannian scheme {#sec-calculus-levi-civita}
 
 ::: {.theorem #thm:calculus-levi-civita title="Levi-Civita connection"}
-Let $(X,g)$ be a Riemannian scheme (@def:calculus-metric-module) over a field $k$ in which $2$ is invertible, or a smooth manifold regarded as a scheme (@conv:calculus-manifold-as-scheme) with a metric $g$ on $\mathcal T_{X/\mathbb R}$. Let $g$ be symmetric, $g_1=g_2$. There exists a unique connection $\nabla$ on $X$ (@def:calculus-connection-on-scheme) which is
+Let $(X,g)$ be a Riemannian scheme (@def:calculus-metric-module) over a field $k$ in which $2$ is invertible, or a smooth manifold regarded as a scheme (@conv:calculus-manifold-as-scheme) with a metric $g$ on $\mathcal T_{X/\mathbb R}$. Let $g$ be @{term:def:calculus-real-positivity/symmetric}, $g_1=g_2$. There exists a unique connection $\nabla$ on $X$ (@def:calculus-connection-on-scheme) which is
 
 1. torsion-free (@def:calculus-torsion):
 $$

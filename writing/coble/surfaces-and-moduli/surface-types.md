@@ -170,7 +170,7 @@ pluricanonical rational map $\varphi_{|mK_S|}$, or $-\infty$ if all
 $P_m$ vanish [@Bea96, Definition VII.1]. Equivalently it measures the
 growth of the nonzero plurigenera. The growth must be taken along
 sufficiently divisible degrees: on an @{term:def:enriques-surface} $P_m$ is zero
-for odd $m$ and one for even $m$.
+for [odd]{.other-sense} $m$ and one for [even]{.other-sense} $m$.
 
 The minimal @{term:def:smooth-projective-surface/smooth-projective-surfaces} fall into the following classes
 [@Bea96, Chapters III, VII–X].
@@ -249,16 +249,16 @@ $$
 ,
 $$
 the @{term:def:orthogonal-sum/orthogonal} direct sum of three @{term:def:hyperbolic-plane/hyperbolic-planes} and two copies of the negative-definite $E_8$ @{term:def:lattice/lattice} of @def:lattice-En.
-It is even, unimodular, of @{term:def:signature} $(3, 19)$ [@Huy16, Prop. 1.3.5].
+It is @{term:def:even-lattice/even}, unimodular, of @{term:def:signature} $(3, 19)$ [@Huy16, Prop. 1.3.5].
 :::
 
 ::: {.proof}
 Simple connectivity and the universal coefficient theorem give torsion-free $H^2(X;\ZZ)$, and Poincaré duality makes its pairing unimodular.
-The second Stiefel--Whitney class vanishes because $K_X$ is trivial, so Wu's formula makes the pairing even.
+The second Stiefel--Whitney class vanishes because $K_X$ is trivial, so Wu's formula makes the pairing @{term:def:even-bilinear-form/even}.
 Noether's formula gives $c_2(X)=12\chi(\OO_X)=24$, hence $b_2=22$.
 The real and imaginary parts of a holomorphic two-form and a Kähler class span the positive directions by the Hodge [index]{.other-sense} theorem.
 Thus there are three positive and nineteen negative directions.
-The classification of indefinite even unimodular lattices gives the displayed decomposition, as in [@Huy16, Proposition 1.3.5].
+The classification of indefinite @{term:def:even-lattice/even} unimodular lattices gives the displayed decomposition, as in [@Huy16, Proposition 1.3.5].
 :::
 
 ::: {#not:k3-lattice-e8-sign .notation title="Sign of $E_8$ in the K3 lattice" defines="$E_8(-1)$"}
@@ -443,7 +443,7 @@ big exactly when its square is positive. The @{term:def:ample-cone} is the
 interior of the @{term:def:nef-cone}; on a K3 it is the component of the positive
 cone cut out by positive intersection with every smooth rational
 $(-2)$-curve. Thus a nef and big class may lie on a @{term:not:coxeter-polytope-faces} and need not
-be ample. Even on a K3, $|L|$ itself need not be basepoint-free for a
+be ample. [Even]{.other-sense} on a K3, $|L|$ itself need not be basepoint-free for a
 nef and big $L$; the fixed-part alternatives are described by
 Saint-Donat [@Sai74; @Huy16, §2.3]. Kleiman's criterion concerns
 strict positivity on the *closed cone of curves*, rather than merely
@@ -454,14 +454,14 @@ coefficients. Its closure $\overline{\mathrm{NE}}(X)$ is the closed
 Mori @{term:def:closed-cone/cone}; the @{term:def:nef-cone} in $N^1(X)_{\mathbb R}$ is its dual under
 intersection.
 
-In characteristic zero, Kawamata–Viehweg vanishing on a smooth
+In @{term:def:characteristic-of-field/characteristic} zero, Kawamata–Viehweg vanishing on a smooth
 projective surface gives $H^i(X,K_X+L)=0$ for $i>0$ when $L$ is nef
-and big. This statement fails in general in positive characteristic.
+and big. This statement fails in general in positive @{term:def:characteristic-of-field/characteristic}.
 For K3 surfaces, the corresponding $H^1(X,L)=0$ for nef and big $L$
-holds in every characteristic by the surface argument in
+holds in every @{term:def:characteristic-of-field/characteristic} by the surface argument in
 [@Huy16, §3.1].
 The numerical bound $\rho(X)\leq22$ also holds in positive
-characteristic: for a prime $\ell$ different from the characteristic,
+@{term:def:characteristic-of-field/characteristic}: for a prime $\ell$ different from the @{term:def:characteristic-of-field/characteristic},
 the Kummer sequence injects $\mathrm{NS}(X)\otimes\mathbb Q_\ell$
 into $H^2_{\mathrm{\acute et}}(X,\mathbb Q_\ell(1))$, whose dimension is
 $22$ [@Huy16, §§1.3, 3.2]. In contrast, over $\mathbb C$ the Hodge
@@ -546,14 +546,14 @@ Connectedness and duality give the two outer Hodge numbers.
 As $K_Z$ is torsion, Noether's formula gives $e(Z)=12$, whence $b_2=h^{1,1}=10$.
 The universal cover has degree two and is simply connected by @prop:enriques-universal-cover.
 Thus $H_1(Z;\ZZ)=\ZZ/2\ZZ$, giving the torsion summand by universal coefficients.
-On the free quotient, Poincaré duality gives unimodularity and the Hodge [index]{.other-sense} theorem gives @{term:def:signature} $(1,9)$.
-Riemann--Roch makes every divisor square even since $K_Z$ is numerically trivial.
-The classification of indefinite even unimodular lattices gives $U\oplus E_8$, in agreement with [@BHPV04, Lemma VIII.15.1(iii)].
+On the @{term:def:free-module/free} quotient, Poincaré duality gives unimodularity and the Hodge [index]{.other-sense} theorem gives @{term:def:signature} $(1,9)$.
+Riemann--Roch makes every divisor square [even]{.other-sense} since $K_Z$ is numerically trivial.
+The classification of indefinite @{term:def:even-lattice/even} unimodular lattices gives $U\oplus E_8$, in agreement with [@BHPV04, Lemma VIII.15.1(iii)].
 :::
 
 ::: {.remark #rmk:enriques-even-lattice-not-spin title="An even free intersection lattice does not make an Enriques surface spin"}
-The free @{term:def:lattice/lattice} $H^2(Z,\ZZ)/\mathrm{tors}\cong U\oplus E_8$ is
-even, but $Z$ is not spin. For a complex surface,
+The @{term:def:free-module/free} @{term:def:lattice/lattice} $H^2(Z,\ZZ)/\mathrm{tors}\cong U\oplus E_8$ is
+@{term:def:even-lattice/even}, but $Z$ is not spin. For a complex surface,
 $w_2(TZ)$ is the reduction of $c_1(TZ)=-c_1(K_Z)$ modulo $2$.
 The canonical class is the nonzero element of the $\ZZ/2$ summand of
 $H^2(Z,\ZZ)$ in @prop:enriques-cohomology, and its reduction remains
@@ -713,7 +713,7 @@ of @{term:def:signature} $(2, 18)$.
 
 Write $\lkt = U_1\oplus U\oplus U\oplus E_8\oplus E_8$ as in @prop:k3-lattice.
 The summands are mutually @{term:def:orthogonal-complement/orthogonal} and $U_1$ is unimodular, so $U_1^{\perp\,\lkt} = U\oplus U\oplus E_8\oplus E_8$.
-Its @{term:def:signature} is $(3,19) - (1,1) = (2,18)$, and it is even and unimodular, so it is $\latII_{2,18}$.
+Its @{term:def:signature} is $(3,19) - (1,1) = (2,18)$, and it is @{term:def:even-lattice/even} and unimodular, so it is $\latII_{2,18}$.
 :::
 
 ::: {.theorem #thm:abe-elliptic-compactifications title="Two stable pair compactifications of $F_{\mathrm{ell}}$"}
@@ -741,21 +741,21 @@ Thus $H=s+2f$ has square two and contracts $s$ under $\abs{2H}$.
 In Weierstrass coordinates the equation of the nonzero two-torsion is $y=0$, of class $3s+6f$.
 The pencil of @{term:def:base-scheme/fibres} contributes the three sections of $2f$, and the fixed section accounts for the system $\abs H$ as in [@May72, Proposition 8].
 The quartic @{term:def:closed-cone/cone} and the contraction are given by [@Laz16, §4.3, equation (4.8)].
-At its vertex the scalar invariants of degree divisible by four form the base ring, and the covering ring consists of even series.
-Modulo the maximal ideal of the base, only $1,u^2,uv,v^2$ survive and every product of two quadratics vanishes.
+At its vertex the scalar invariants of degree divisible by four form the base ring, and the covering ring consists of [even]{.other-sense} series.
+Modulo the [maximal]{.other-sense} ideal of the base, only $1,u^2,uv,v^2$ survive and every product of two quadratics vanishes.
 This proves the @{term:def:base-scheme/fibre} and flatness assertions.
 
 The two choices of divisors now agree with those of [@ABE22, §2B].
 Apply [@ABE22, Theorem 1.1] to the @{term:def:codomain-of-a-map/image} of the trisection and [@ABE22, Theorem 1.2] to the section with the weighted singular @{term:def:base-scheme/fibres}.
 Their respective fans join four chambers and subdivide one into nine.
 The cusp description is [@ABE22, §2C].
-For a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} plane, splitting off two hyperbolic planes leaves a negative definite even unimodular lattice of @{term:def:rank-of-free-module/rank} $16$.
+For a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} plane, splitting off two hyperbolic planes leaves a negative definite @{term:def:even-lattice/even} unimodular lattice of @{term:def:rank-of-free-module/rank} $16$.
 The two isometry classes and their occurrence are given in [@ABE22, proof of Theorem 7.58].
 :::
 
 ### The unigonal quotient and its vertex
 
-On the general smooth Weierstrass locus the fiberwise inversion quotient $p:X\to\mathbb F_4$ has branch divisor $a+B$, where $a$ is the negative section, $b$ is a ruling @{term:def:base-scheme/fiber}, $a^2=-4$, $a\cdot b=1$, $b^2=0$, and $B\in\abs{3a+12b}$ is disjoint from $a$. Indeed the Weierstrass @{term:def:base-scheme/fiber} coordinate $x$ is a section of $L^2$, where $L=(R^1\pi_*\OO_X)^\vee\cong\OO_{\PP^1}(2)$ by relative duality and $K_X\sim0$. The quotient forgets $y$ in the Weierstrass equation $y^2=x^3+Ax+B'$ and compactifies the total space of $L^2$ by its section at infinity. The cubic has degree three on each ruling @{term:def:base-scheme/fiber} and misses the section at infinity, giving the class $3a+12b$. Conversely, $\abs{3a+12b}$ is base point free since $3a+12b=3(a+4b)$, and its general member is smooth and disjoint from $a$ by Bertini and $(3a+12b)\cdot a=0$. The branch class $a+B\sim -2K_{\mathbb F_4}$ gives $K_X\sim0$ and $p_*\OO_X=\OO_{\mathbb F_4}\oplus\OO_{\mathbb F_4}(K_{\mathbb F_4})$ by the double-cover formula. Rationality of $\mathbb F_4$ and Serre duality give $h^0(X,\OO_X)=1$ and $h^1(X,\OO_X)=0$. Thus the double cover is a smooth K3. A general ruling @{term:def:base-scheme/fiber} lifts to a double cover branched at four distinct points, with the ramification section as its origin. By genus-one Riemann--Roch the degree-one line bundle on a smooth elliptic @{term:def:base-scheme/fiber} with divisor its origin has a one-dimensional space of sections, whose nonzero sections vanish at the origin; hence every section of $\OO_X(H)$ vanishes along $s$. Removing that fixed component gives $H^0(X,\OO_X(H))\cong H^0(X,\OO_X(2f))\cong H^0(\PP^1,\OO_{\PP^1}(2))$, by connected @{term:def:base-scheme/fibers} and the projection formula. The moving system maps to a conic, not a surface.
+On the general smooth Weierstrass locus the fiberwise inversion quotient $p:X\to\mathbb F_4$ has branch divisor $a+B$, where $a$ is the negative section, $b$ is a ruling @{term:def:base-scheme/fiber}, $a^2=-4$, $a\cdot b=1$, $b^2=0$, and $B\in\abs{3a+12b}$ is disjoint from $a$. Indeed the Weierstrass @{term:def:base-scheme/fiber} coordinate $x$ is a section of $L^2$, where $L=(R^1\pi_*\OO_X)^\vee\cong\OO_{\PP^1}(2)$ by relative duality and $K_X\sim0$. The quotient forgets $y$ in the Weierstrass equation $y^2=x^3+Ax+B'$ and compactifies the total space of $L^2$ by its section at infinity. The cubic has degree three on each ruling @{term:def:base-scheme/fiber} and misses the section at infinity, giving the class $3a+12b$. Conversely, $\abs{3a+12b}$ is base point [free]{.other-sense} since $3a+12b=3(a+4b)$, and its general member is smooth and disjoint from $a$ by Bertini and $(3a+12b)\cdot a=0$. The branch class $a+B\sim -2K_{\mathbb F_4}$ gives $K_X\sim0$ and $p_*\OO_X=\OO_{\mathbb F_4}\oplus\OO_{\mathbb F_4}(K_{\mathbb F_4})$ by the double-cover formula. Rationality of $\mathbb F_4$ and Serre duality give $h^0(X,\OO_X)=1$ and $h^1(X,\OO_X)=0$. Thus the double cover is a smooth K3. A general ruling @{term:def:base-scheme/fiber} lifts to a double cover branched at four distinct points, with the ramification section as its origin. By genus-one Riemann--Roch the degree-one line bundle on a smooth elliptic @{term:def:base-scheme/fiber} with divisor its origin has a one-dimensional space of sections, whose nonzero sections vanish at the origin; hence every section of $\OO_X(H)$ vanishes along $s$. Removing that fixed component gives $H^0(X,\OO_X(H))\cong H^0(X,\OO_X(2f))\cong H^0(\PP^1,\OO_{\PP^1}(2))$, by connected @{term:def:base-scheme/fibers} and the projection formula. The moving system maps to a conic, not a surface.
 
 Since $p^*a=2s$, $p^*b=f$ and $K_{\mathbb F_4}=-2a-6b$, the full ramification is $s+C\sim p^*(-K_{\mathbb F_4})=4s+6f$. Thus $C\sim3H$, $C\cdot s=0$ and $(s+C)\cdot s=-2$. Also $2H=p^*(a+4b)$. The double-cover decomposition $p_*\OO_X=\OO_{\mathbb F_4}\oplus\OO_{\mathbb F_4}(K_{\mathbb F_4})$ shows that every section of $2H$ comes from $\abs{a+4b}$: the other summand is $H^0(\mathbb F_4,\OO(-a-2b))=0$ by its negative intersection with $b$. The latter system maps $\mathbb F_4$ to the quartic @{term:def:closed-cone/cone}, contracting $a$. Consequently the Stein factorization is
 $$
@@ -763,7 +763,7 @@ X\xrightarrow{c}\bar X\xrightarrow{\bar p}\PP(1,1,4)\subset\PP^5 .
 $$
 On this locus $c$ contracts precisely $s$ to an $A_1$ point. The @{term:def:codomain-of-a-map/image} of $H$ gives the degree-two ample polarization on $\bar X$, whereas $H^2=2$ and $H\cdot s=0$ on $X$. The polarizing divisor of the ramification compactification pulls back to $C$, not $s+C$. The rational-curve divisor compactification instead retains the section on the Weierstrass model. In particular the undoubled system in [@ABE22, Sec. 2B, arXiv:2002.07127v5, p. 9] must be replaced by $\abs{2H}$ as in [@Laz16, Sec. 1.3, p. 232].
 
-The quotient $\bar p$ is finite but not flat at the vertex. Over an algebraically closed field $k$ of characteristic zero use the normal form of [@Laz16, Sec. 4.3, Eq. (4.8), p. 253]:
+The quotient $\bar p$ is finite but not flat at the vertex. Over an algebraically closed field $k$ of @{term:def:characteristic-of-field/characteristic} zero use the normal form of [@Laz16, Sec. 4.3, Eq. (4.8), p. 253]:
 $$
 S=k[x_0,x_1,x_2,y]/(x_0x_2-x_1^2),\qquad
 \bar X=\operatorname{Proj}S[z]/(z^2-F_6),\qquad F_6=y^3+yg_4(x)+g_6(x),
@@ -775,6 +775,6 @@ $$
 A/\mathfrak m_D A=k[x_0,x_1,x_2]/(x_0,x_1,x_2)^2,\qquad
 \dim_k A/\mathfrak m_D A=4.
 $$
-The vertex @{term:def:base-scheme/fiber} is one geometric point of length four, whereas the generic degree is two. Finite flatness over this Noetherian base would imply local freeness of @{term:def:rank-of-free-module/rank} two [@stacks-02KB], a contradiction. The point is fixed by the descended @{term:def:endomorphism-monoid/involution} even though the divisorial branch curve avoids the vertex. The ring $D$ is normal as the invariant subring of a normal ring under a finite @{term:def:group/group}. The Cohen--Macaulay ring $A$ has depth two over $D$ (a system of parameters of $D$ is one for $A$ by finiteness), so its torsion-free direct summand $M$ is reflexive. Off the vertex $M$ is invertible with multiplication an @{term:def:isomorphism-of-objects/isomorphism}; thus $(M\otimes_D M)^{**}\cong D$ on this completed germ although $MM=\mathfrak m_D$.
+The vertex @{term:def:base-scheme/fiber} is one geometric point of length four, whereas the generic degree is two. Finite flatness over this Noetherian base would imply local freeness of @{term:def:rank-of-free-module/rank} two [@stacks-02KB], a contradiction. The point is fixed by the descended @{term:def:endomorphism-monoid/involution} [even]{.other-sense} though the divisorial branch curve avoids the vertex. The ring $D$ is normal as the invariant subring of a normal ring under a finite @{term:def:group/group}. The Cohen--Macaulay ring $A$ has depth two over $D$ (a system of parameters of $D$ is one for $A$ by finiteness), so its torsion-free direct summand $M$ is reflexive. Off the vertex $M$ is invertible with multiplication an @{term:def:isomorphism-of-objects/isomorphism}; thus $(M\otimes_D M)^{**}\cong D$ on this completed germ although $MM=\mathfrak m_D$.
 
-The same local obstruction occurs in the one-node Coble boundary of @thm:coble-equivariant-one-node-boundary. Over a complete Noetherian local base $T$ with $2$ invertible and $t\in\mathfrak m_T$, put $A_T=T[[x_0,x_1,x_2]]/(x_0x_2-x_1^2-t)$ and $D_T=A_T^j$ for the same sign action. The anti-invariant summand $M_T=\sum_i D_Tx_i$ has multiplication @{term:def:codomain-of-a-map/image} $J=(x_ix_l)_{0\le i\le l\le2}\subset D_T$, since odd monomials factor by a variable and positive even monomials by a quadratic. The fixed scheme is cut out by $(x_0,x_1,x_2)$ on the cover. The invariant projector gives $D_T/J\cong T/(t)$, so $V(J)$ is its scheme-theoretic [image]{.other-sense}. On $\operatorname{Spec}D_T\setminus V(J)$ some $x_i^2$ is invertible, so $M_T=D_Tx_i$ there and the cover is the étale square-root algebra of a unit. Indeed, $A_T/JA_T\cong (T/(t))[x_0,x_1,x_2]/(x_0,x_1,x_2)^2$, since the quadratic monomials vanish and the hypersurface relation then sets $t=0$. Over each geometric point of $V(J)$ this is the length-four algebra above. Hence the rank-two finite locally free locus is exactly the complement of $V(J)$ on this chart. The sign projectors $(1\pm j)/2$ exhibit both eigensummands as direct summands and hence commute with base change of the cover algebra; the base change need not be flat. A root line and a Cartier branch section on the smooth resolved quotient therefore do not supply the cover algebra on the contracted one-node quotient.
+The same local obstruction occurs in the one-node Coble boundary of @thm:coble-equivariant-one-node-boundary. Over a complete Noetherian local base $T$ with $2$ invertible and $t\in\mathfrak m_T$, put $A_T=T[[x_0,x_1,x_2]]/(x_0x_2-x_1^2-t)$ and $D_T=A_T^j$ for the same sign action. The anti-invariant summand $M_T=\sum_i D_Tx_i$ has multiplication @{term:def:codomain-of-a-map/image} $J=(x_ix_l)_{0\le i\le l\le2}\subset D_T$, since [odd]{.other-sense} monomials factor by a variable and positive [even]{.other-sense} monomials by a quadratic. The fixed scheme is cut out by $(x_0,x_1,x_2)$ on the cover. The invariant projector gives $D_T/J\cong T/(t)$, so $V(J)$ is its scheme-theoretic [image]{.other-sense}. On $\operatorname{Spec}D_T\setminus V(J)$ some $x_i^2$ is invertible, so $M_T=D_Tx_i$ there and the cover is the étale square-root algebra of a unit. Indeed, $A_T/JA_T\cong (T/(t))[x_0,x_1,x_2]/(x_0,x_1,x_2)^2$, since the quadratic monomials vanish and the hypersurface relation then sets $t=0$. Over each geometric point of $V(J)$ this is the length-four algebra above. Hence the rank-two finite locally free locus is exactly the complement of $V(J)$ on this chart. The sign projectors $(1\pm j)/2$ exhibit both eigensummands as direct summands and hence commute with base change of the cover algebra; the base change need not be flat. A root line and a Cartier branch section on the smooth resolved quotient therefore do not supply the cover algebra on the contracted one-node quotient.

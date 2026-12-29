@@ -37,7 +37,7 @@ T_{\Co}=\alpha^{\perp}_{T_{\mathrm{En}}}=\bZ\eta\oplus E(2)\cong\langle2\rangle\
 $$
 
 *Rank and signature.*
-$\langle2\rangle$ contributes $(1,0)$, $U(2)$ contributes $(1,1)$ because the @{term:def:isotropic-subspace/isotropic} @{term:def:based-module} $e,f$ of $U$ survives the twist (@def:form-twist), and $E_8(2)$ is negative definite (@def:definiteness) of @{term:def:rank-of-free-module/rank} $8$; by @def:signature @{term:def:signature/signatures} add over an orthogonal sum of nondegenerate (@def:polarization) summands, so $\signature(T_{\Co})=(2,1+8)=(2,9)$ and the @{term:def:rank-of-free-module/rank} is $1+2+8=11$.
+$\langle2\rangle$ contributes $(1,0)$, $U(2)$ contributes $(1,1)$ because the @{term:def:isotropic-subspace/isotropic} @{term:def:based-module} $e,f$ of $U$ survives the twist (@def:form-twist), and $E_8(2)$ is negative definite (@def:definiteness) of @{term:def:rank-of-free-module/rank} $8$; by @def:signature @{term:def:signature/signatures} add over an orthogonal sum of @{term:def:polarization/nondegenerate} summands, so $\signature(T_{\Co})=(2,1+8)=(2,9)$ and the @{term:def:rank-of-free-module/rank} is $1+2+8=11$.
 
 *Discriminant group.*
 Each summand has determinant a power of $2$, so $T_{\Co}$ is integral and its discriminant is a $2$-group; by @prop:discriminant-orthogonal-sum the discriminant of an orthogonal sum is the orthogonal sum of the discriminants, and here
@@ -55,7 +55,7 @@ q(\eta/2)=\tfrac{1}{4}\,\eta^2=\tfrac12.
 $$
 The class $[\tfrac12]$ lies outside $\bZ/2\bZ$, so $\delta(T_{\Co})=1$. In the $U(2)$ summand, by contrast, $q((e+f)/2)=1$ lies in $\bZ/2\bZ$.
 
-Finally $T_{\Co}$ is even: every vector of $\langle2\rangle\perp U(2)\perp E_8(2)$ has even square, $\eta^2 = 2$ being even in $\bZ$. An even $2$-elementary @{term:def:lattice/lattice} of @{term:def:signature} $(2,9)$ with $A=(\bZ/2)^{11}$ and $\delta=1$ is unique by @thm:two-elementary-classification, and this one is $I_{2,9}(2)$ in the notation of @sec-unimodular-lattice-classification.
+Finally $T_{\Co}$ is @{term:def:even-lattice/even}: every vector of $\langle2\rangle\perp U(2)\perp E_8(2)$ has [even]{.other-sense} square, $\eta^2 = 2$ being [even]{.other-sense} in $\bZ$. An @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} of @{term:def:signature} $(2,9)$ with $A=(\bZ/2)^{11}$ and $\delta=1$ is unique by @thm:two-elementary-classification, and this one is $I_{2,9}(2)$ in the notation of @sec-unimodular-lattice-classification.
 :::
 
 ## The invariant lattice and the composite involution $I_{\Co}=w_\alpha I_{\mathrm{En}}$ {#sec-coble-involution}
@@ -111,7 +111,7 @@ so $y = I_\Co y$ forces $2y_T = -(y_T\cdot\alpha)\alpha$. Writing $y_T = q\alpha
 $$L_{K3}^{I_\Co = 1} = S_\En\oplus\bZ\alpha,$$
 and the $(-1)$-eigenspace is $T_\Co$ by the same computation with the sign reversed.
 
-*The type.* The summands $S_\En\cong U(2)\oplus E_8(2)$ and $\bZ\alpha\cong\langle-2\rangle$ are @{term:def:orthogonal-complement/orthogonal}, so the invariant lattice is $U(2)\oplus E_8(2)\oplus\langle-2\rangle$, of @{term:def:signature} $(1,\ 1+8+1) = (1,10)$ (summing to the @{term:def:rank-of-free-module/rank} $11$), determinant $(-2)\det S_\En = 2048$ and discriminant group $(\bZ/2)^{11}$: the even (@def:even-lattice) $2$-elementary @{term:def:lattice/lattice} $I_{1,10}(2)$. The invariant lattice and $T_\Co$ are mutually orthogonal complements in $\lkt$ of @{term:def:rank-of-free-module/ranks} $11+11 = 22$, and $S_\Co\oplus T_\Co$ has @{term:def:index} $2^{11}$ there.
+*The type.* The summands $S_\En\cong U(2)\oplus E_8(2)$ and $\bZ\alpha\cong\langle-2\rangle$ are @{term:def:orthogonal-complement/orthogonal}, so the invariant lattice is $U(2)\oplus E_8(2)\oplus\langle-2\rangle$, of @{term:def:signature} $(1,\ 1+8+1) = (1,10)$ (summing to the @{term:def:rank-of-free-module/rank} $11$), determinant $(-2)\det S_\En = 2048$ and discriminant group $(\bZ/2)^{11}$: the @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} $I_{1,10}(2)$. The invariant lattice and $T_\Co$ are mutually orthogonal complements in $\lkt$ of @{term:def:rank-of-free-module/ranks} $11+11 = 22$, and $S_\Co\oplus T_\Co$ has @{term:def:index} $2^{11}$ there.
 
 :::
 
@@ -167,7 +167,7 @@ where
 - the product $I_{\Co}I_{\mathrm{dP}}$ has the required symplectic character.
 
 ::: {.remark #rmk:coble-rigidity title="Labelled lattice data and chambers"}
-On the one-node locus the chamber-free labels are conjugate by @thm:a21-labels, but @thm:chamber-clause-fails gives two one-node members for which no label-preserving isometry identifies their chambers. Independently, @prop:node-count-invariant proves that the invariant @{term:def:rank-of-free-module/rank} of $I_{\mathrm{dP}}$ is $k+2$, and exhibits both one-node and two-node members, so their tuples cannot be conjugate even after omitting the chamber. The uniform @{term:def:group/group} of @thm:B25 is the chamber-free labelled @{term:def:group/group}, not the varying memberwise chamber subgroup of @thm:chamber-subscript-image.
+On the one-node locus the chamber-free labels are conjugate by @thm:a21-labels, but @thm:chamber-clause-fails gives two one-node members for which no label-preserving isometry identifies their chambers. Independently, @prop:node-count-invariant proves that the invariant @{term:def:rank-of-free-module/rank} of $I_{\mathrm{dP}}$ is $k+2$, and exhibits both one-node and two-node members, so their tuples cannot be conjugate [even]{.other-sense} after omitting the chamber. The uniform @{term:def:group/group} of @thm:B25 is the chamber-free labelled @{term:def:group/group}, not the varying memberwise chamber subgroup of @thm:chamber-subscript-image.
 :::
 
 The direct projective construction gives the tuple of @prop:tuple-of-the-construction. The ambient isometry of @prop:coble-enriques-ambient-isometry compares the Coble-to-Enriques labels in the AEGS marking. For one-node members, @thm:reflected-pair-integral-gluing identifies the geometric @{term:def:endomorphism-monoid/involutions}, polarization and effective root with the reflected AEGS labels in the integral K3 @{term:def:lattice/lattice}. At the split-fibre member, however, the restriction @{term:def:codomain-of-a-map/image} of the chamber @{term:def:group-orbit/stabilizer} is strictly smaller than the Heegner @{term:def:codomain-of-a-map/image} by @thm:chamber-subscript-image.
@@ -177,7 +177,7 @@ Let $b$ be a one-node member of @prop:one-node-family.
 Then
 $$S_{\mathrm{dP},b}\subseteq S_{\Co,b}\subseteq\Pic(\widehat X_b),\qquad \rank S_{\mathrm{dP},b} = 3,\qquad \rank S_{\Co,b} = 11,$$
 and in particular $\rank\Pic(\widehat X_b)\ge11$.
-Moreover $S_{\Co,b}$ is an even $2$-elementary @{term:def:lattice/lattice} of @{term:def:signature} $(1,10)$ with invariants $(r,a,\delta) = (11,11,1)$, so $S_{\Co,b}\cong\latI_{1,10}(2)\cong S_\Co$.
+Moreover $S_{\Co,b}$ is an @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} of @{term:def:signature} $(1,10)$ with invariants $(r,a,\delta) = (11,11,1)$, so $S_{\Co,b}\cong\latI_{1,10}(2)\cong S_\Co$.
 :::
 
 ::: {.proof}
@@ -198,7 +198,7 @@ Its @{term:def:signature} is $(1,10)$, because it contains $H_b$ with $H_b^2 = 4
 The fixed locus of $\widehat\iota_{\Co,b}$ is the single $(-2)$-curve $D_b$ (proof of part (5) of @prop:tuple-of-the-construction, with $k = 1$).
 Since $r = 11$, the invariants are neither $(10,10,0)$ nor $(10,8,0)$, so @prop:nikulin-fixed-locus writes the fixed locus as $C^{(g)}+\Sum_{i=1}^{k'}R_i$; a single smooth rational curve forces $g = 0$ and $k' = 0$, that is $22-r-a = 0$ and $r = a$, so $a = 11$.
 The coparity is $\delta = 1$, because $\delta = 0$ requires $p-q\equiv0\pmod4$ and here $p-q = -9$ (@thm:two-elementary-classification).
-The @{term:def:lattice/lattice} $\latI_{1,10}(2) = S_\Co$ is even and $2$-elementary with the same @{term:def:signature} and invariants $(11,11,1)$ (@prop:coble-invariant-lattice), and both @{term:def:lattice/lattices} are indefinite (@def:definiteness), so @thm:two-elementary-classification gives $S_{\Co,b}\cong S_\Co$.
+The @{term:def:lattice/lattice} $\latI_{1,10}(2) = S_\Co$ is @{term:def:even-lattice/even} and $2$-elementary with the same @{term:def:signature} and invariants $(11,11,1)$ (@prop:coble-invariant-lattice), and both @{term:def:lattice/lattices} are indefinite (@def:definiteness), so @thm:two-elementary-classification gives $S_{\Co,b}\cong S_\Co$.
 :::
 
 ::: {.proposition #prop:one-node-period-image title="the period map of the one-node family"}
@@ -239,7 +239,7 @@ So $\dim G = 2$, and by (1) every @{term:def:base-scheme/fibre} of $\mathcal P$ 
 By @prop:one-node-connected, $B$ is a nonempty open subset of a projective space (@def:projective-morphism-of-schemes) of dimension $11$, so the closure of the @{term:def:codomain-of-a-map/image} of $\mathcal P$ has dimension at least $11-2 = 9$.
 The target has dimension $\rank T_\Co-2 = 9$, so the closure of the @{term:def:codomain-of-a-map/image} is a component of the target.
 By Chevalley's theorem the @{term:def:codomain-of-a-map/image} is constructible, so it contains a nonempty Zariski-open subset of that component.
-By generic smoothness in characteristic $0$, the differential of $\mathcal P$ has @{term:def:rank-of-free-module/rank} $9$ on a dense open subset of $B$.
+By generic smoothness in @{term:def:characteristic-of-field/characteristic} $0$, the differential of $\mathcal P$ has @{term:def:rank-of-free-module/rank} $9$ on a dense open subset of $B$.
 
 *The very general member.* Let $v\in T_\Co$ be nonzero.
 The set $\bD(T_\Co)\cap v^\perp$ is empty if $v^2\ge0$ and has dimension $8$ if $v^2<0$, so by (2) the set of $b\in B$ whose @{term:def:period-map/period} is @{term:def:orthogonal-complement/orthogonal} to a $\Gamma_{\mathrm{lab}}$-translate of $v$ is a proper closed analytic subset (@def:closed-analytic-subset) of the irreducible variety $B$.
@@ -273,7 +273,7 @@ So $\nu(b)$ is the number of components of $H_b$-degree $1$ in the reducible @{t
 Take
 $$f_0=5x^4y^4-2x^4y^2+3x^4+x^3y^3-4x^3y+2x^2y^4+x^2y^2+2x^2-3xy^3+7xy-y^4-5y^2,$$
 $$f_\star=8x^4y^4+7x^4y^2+6x^4+5x^3y^3+4x^3y+3x^2y^4+2x^2y^2+3x^2-13xy^3-28xy-10y^4+13y^2.$$
-Both are $\tau$-invariant, both vanish at $p$ with nondegenerate (@def:polarization) quadratic part, $2x^2+7xy-5y^2$ and $3x^2-28xy+13y^2$, and both branch curves are smooth away from $p$: the Jacobian ideal (@cons:pf-from-jacobian) is $\generators{x,y}$ in the chart at $p$ and the unit ideal in each of the other three charts of $\PP^1\times\PP^1$.
+Both are $\tau$-invariant, both vanish at $p$ with @{term:def:polarization/nondegenerate} quadratic part, $2x^2+7xy-5y^2$ and $3x^2-28xy+13y^2$, and both branch curves are smooth away from $p$: the Jacobian ideal (@cons:pf-from-jacobian) is $\generators{x,y}$ in the chart at $p$ and the unit ideal in each of the other three charts of $\PP^1\times\PP^1$.
 So both are members of @prop:one-node-family and the tuples attached to them by @prop:tuple-of-the-construction satisfy the five conditions.
 
 For $b_0$ the $y$-discriminant of $f_0$ is $x^2$ times a squarefree polynomial of degree $22$ coprime to $x^2-1$, the $x$-discriminant is $y^2$ times a squarefree polynomial of degree $22$, and the leading $x$-coefficient is the squarefree $5y^4-2y^2+3$.
@@ -291,7 +291,7 @@ The polynomial calculations are recorded in `computations/reports/coble_a21_cham
 :::
 
 ::: {.remark #rmk:the-reading-under-which-the-fourth-bullet-is-a-theorem-and-why-it-is-not-the-one-in-force title="Chambers in the labelled sublattice"}
-The chamber cut out by the root arrangement of the labelled sublattice $\generators{e_b,f_b,\alpha_b}$ is determined by $H$ and $\alpha$ and is transported by every label-preserving isometry. The chamber of @def:coble-kahler-chamber instead uses the effective roots in the full Picard @{term:def:lattice/lattice} of the member. These chambers need not be conjugate even when the labels are conjugate, by @thm:chamber-clause-fails.
+The chamber cut out by the root arrangement of the labelled sublattice $\generators{e_b,f_b,\alpha_b}$ is determined by $H$ and $\alpha$ and is transported by every label-preserving isometry. The chamber of @def:coble-kahler-chamber instead uses the effective roots in the full Picard @{term:def:lattice/lattice} of the member. These chambers need not be conjugate [even]{.other-sense} when the labels are conjugate, by @thm:chamber-clause-fails.
 :::
 
 ::: {.proposition #prop:del-pezzo-saturation-higher-k title="The del Pezzo invariant lattice for several fixed nodes"}

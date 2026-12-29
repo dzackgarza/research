@@ -1,7 +1,7 @@
 # Hyperbolic forms and Witt classes {#sec-hyperbolic-witt}
 
 Fix a commutative ring $R$ and take the value module $W=R$, so that the form category is $\mathcal B_{R,R}$ as in @def:form-categories, and its objects are pairs $(M,b)$ with $b\colon M\times M\to R$ bilinear.
-@{term:def:lattice/initial-lattices}, unimodularity, dual lattices, and discriminant modules are those of @sec-lattices-discriminant. The ambient bilinear category does not impose symmetry. The classical Witt ring $W(R)=W_{\mathrm{sym}}(R)$ defined in @def:witt-class uses only symmetric unimodular forms and symmetric metabolic summands. The separate @{term:def:group/group} $W_{\mathrm{bil}}(R)$ on the full bilinear @{term:def:codomain-of-a-map/domain} is defined in @def:bilinear-witt-group.
+@{term:def:lattice/initial-lattices}, unimodularity, dual lattices, and discriminant modules are those of @sec-lattices-discriminant. The ambient bilinear category does not impose symmetry. The classical Witt ring $W(R)=W_{\mathrm{sym}}(R)$ defined in @def:witt-class uses only @{term:def:form-axioms/symmetric} unimodular forms and @{term:def:form-axioms/symmetric} metabolic summands. The separate @{term:def:group/group} $W_{\mathrm{bil}}(R)$ on the full bilinear @{term:def:codomain-of-a-map/domain} is defined in @def:bilinear-witt-group.
 
 ## The hyperbolic form on a module and its dual {#sec-hyperbolic-form}
 
@@ -12,7 +12,7 @@ The @{term:def:hyperbolic-form/hyperbolic-form} on $M\oplus M^{*}$ is
 $$
 h_M\qty{(x,\varphi),(y,\psi)}=\psi(x)+\varphi(y).
 $$
-It is $R$-bilinear and symmetric, and
+It is $R$-bilinear and @{term:def:form-axioms/symmetric}, and
 $$
 H(M):=(M\oplus M^{*},h_M)
 $$
@@ -28,7 +28,7 @@ h_M^{\sharp}\colon M\oplus M^{*}\too M^{*}\oplus M^{**},
 \qquad
 h_M^{\sharp}(x,\varphi)=\qty{\varphi,\operatorname{can}_M(x)}.
 $$
-Hence $h_M$ is nondegenerate if and only if $\operatorname{can}_M$ is @{term:def:injective-map/injective}, and perfect if and only if $\operatorname{can}_M$ is an @{term:def:isomorphism-of-objects/isomorphism}.
+Hence $h_M$ is @{term:def:polarization/nondegenerate} if and only if $\operatorname{can}_M$ is @{term:def:injective-map/injective}, and @{term:def:polarization/perfect} if and only if $\operatorname{can}_M$ is an @{term:def:isomorphism-of-objects/isomorphism}.
 :::
 
 ::: {.proof}
@@ -50,7 +50,7 @@ For a @{term:def:finitely-generated-projective-module} $R$-module $M$, the bidua
 ::: {.proof}
 
 Evaluation commutes (@def:commutative-diagram) with finite biproducts (@def:preadditive): $\operatorname{can}_{M\oplus M'}=\operatorname{can}_M\oplus\operatorname{can}_{M'}$, since a functional on a biproduct is a pair of functionals and evaluation is componentwise.
-For a free (@def:free-module) module of finite @{term:def:rank-of-free-module/rank}, $\operatorname{can}_{R^{n}}\colon R^{n}\to(R^{n})^{**}\cong R^{n}$ is the identity, because a functional is determined by its values on a @{term:def:based-module} and evaluation against the dual @{term:def:based-module} returns those values.
+For a @{term:def:free-module/free} module of finite @{term:def:rank-of-free-module/rank}, $\operatorname{can}_{R^{n}}\colon R^{n}\to(R^{n})^{**}\cong R^{n}$ is the identity, because a functional is determined by its values on a @{term:def:based-module} and evaluation against the dual @{term:def:based-module} returns those values.
 
 A @{term:def:finitely-generated-projective-module} module is a summand of a finitely generated (@def:module-subcategories) free module, $M\oplus M'\cong R^{n}$.
 Then $\operatorname{can}_M\oplus\operatorname{can}_{M'}\cong\operatorname{can}_{R^{n}}\cong\id$, and a summand of an @{term:def:isomorphism-of-objects/isomorphism} is an @{term:def:isomorphism-of-objects/isomorphism}: if $f\oplus g$ is invertible, its inverse has components $f^{-1}$ and $g^{-1}$ under the same biproduct decomposition.
@@ -69,7 +69,7 @@ The dual $M^{*}=\Hom_R(M,R)$ of a finitely generated projective module is finite
 So $M\oplus M^{*}$ is @{term:def:finitely-generated-projective-module} and $H(M)$ is an $R$-lattice in the sense of @def:lattice.
 
 By @lem:double-dual-fg-projective the biduality map $\operatorname{can}_M$ is an @{term:def:isomorphism-of-objects/isomorphism}, so by @prop:hyperbolic-adjoint the adjoint (@def:polarization) $h_M^{\sharp}$ is an @{term:def:isomorphism-of-objects/isomorphism}.
-Vanishing of the radical and the coradical is then nondegeneracy and perfection by @def:polarization, so $h_M$ is perfect.
+Vanishing of the @{term:def:polarization/radical} and the @{term:def:polarization/coradical} is then nondegeneracy and perfection by @def:polarization, so $h_M$ is @{term:def:polarization/perfect}.
 
 By @thm:double-complex, $A_{H(M)}^\sharp\cong\operatorname{coker}h_M^\sharp=0$, which is unimodularity by @def:unimodular. For $R=\bZ$, the bilinear denominator is $1$, so the discriminant object of @def:discriminant is $(0,0,0)$.
 :::
@@ -116,11 +116,11 @@ $$
 N^{\perp}=\{x\in M\mid b(x,y)=0\text{ for all }y\in N\}.
 $$
 A @{term:def:lagrangian/lagrangian} of $(M,b)$ is a direct summand $N\iscontainedin M$ with $N=N^{\perp}$.
-The form $(M,b)$ is @{term:def:lagrangian/metabolic} if it admits a lagrangian. This definition is used here on the ambient bilinear category. Its symmetric specialization is the one in [@MH73, §I.6; @Ran98, Def. 20.1]; those references do not identify arbitrary nonsymmetric metabolic forms with symmetric hyperbolic forms.
+The form $(M,b)$ is @{term:def:lagrangian/metabolic} if it admits a lagrangian. This definition is used here on the ambient bilinear category. Its @{term:def:form-axioms/symmetric} specialization is the one in [@MH73, §I.6; @Ran98, Def. 20.1]; those references do not identify arbitrary nonsymmetric metabolic forms with @{term:def:form-axioms/symmetric} hyperbolic forms.
 :::
 
 ::: {#not:split-and-metabolic .notation title="Split and metabolic" defines="split form"}
-In the symmetric category, a @{term:def:lagrangian/metabolic-form} is called a @{term:not:split-and-metabolic} in [@MH73, Def. I.6.1] (compare @def:split-form). The term @{term:def:lagrangian/metabolic} is due to Knebusch [@MH73, §I.6].
+In the @{term:def:form-axioms/symmetric} category, a @{term:def:lagrangian/metabolic-form} is called a @{term:not:split-and-metabolic} in [@MH73, Def. I.6.1] (compare @def:split-form). The term @{term:def:lagrangian/metabolic} is due to Knebusch [@MH73, §I.6].
 :::
 
 ::: {.proposition #prop:hyperbolic-metabolic title="Hyperbolic forms are metabolic"}
@@ -142,7 +142,7 @@ Injectivity of $\operatorname{can}_M$ gives $x=0$, so $(0\oplus M^{*})^{\perp}=0
 
 ::: {.proposition #prop:metabolic-closure title="Closure of metabolic forms"}
 
-Let $(X,b_X)$ and $(Y,b_Y)$ be metabolic @{term:def:polarization/perfect} forms on finitely generated projective $R$-modules, with @{term:def:lagrangian/lagrangians} $N_X$ and $N_Y$, and let $(Z,b_Z)$ be perfect on a finitely generated projective module. Symmetry is not needed for the following closures.
+Let $(X,b_X)$ and $(Y,b_Y)$ be metabolic @{term:def:polarization/perfect} forms on finitely generated projective $R$-modules, with @{term:def:lagrangian/lagrangians} $N_X$ and $N_Y$, and let $(Z,b_Z)$ be @{term:def:polarization/perfect} on a finitely generated projective module. Symmetry is not needed for the following closures.
 Then $X\perp Y$ is metabolic, with lagrangian $N_X\perp N_Y$, and $X\otimes Z$, with the tensor product form of @def:form-tensor, is metabolic, with lagrangian $N_X\otimes Z$.
 :::
 
@@ -150,7 +150,7 @@ Then $X\perp Y$ is metabolic, with lagrangian $N_X\perp N_Y$, and $X\otimes Z$, 
 
 @{term:def:orthogonal-complement/initial-orthogonal} complementation in an orthogonal sum is componentwise, so $(N_X\oplus N_Y)^\perp=N_X\oplus N_Y$. It is a direct summand.
 
-For tensor product, restriction after the perfect adjoint gives a split exact sequence
+For tensor product, restriction after the @{term:def:polarization/perfect} adjoint gives a split exact sequence
 $$
 0\longrightarrow N_X\longrightarrow X
 \xrightarrow{x\mapsto b_X(x,-)|_{N_X}}N_X^*
@@ -160,13 +160,13 @@ Restriction is onto because $N_X$ is a direct summand, and its @{term:def:kernel
 $
 X\otimes Z\longrightarrow(N_X\otimes Z)^*.
 $
-Its @{term:def:kernel-cokernel} is $N_X\otimes Z$, which is a direct summand. This proves the tensor-product assertion on the full bilinear @{term:def:codomain-of-a-map/domain}; its symmetric case is [@MH73, Lem. I.7.2].
+Its @{term:def:kernel-cokernel} is $N_X\otimes Z$, which is a direct summand. This proves the tensor-product assertion on the full bilinear @{term:def:codomain-of-a-map/domain}; its @{term:def:form-axioms/symmetric} case is [@MH73, Lem. I.7.2].
 :::
 
 ::: {.proposition #prop:negation-is-metabolic title="A form orthogonally summed with its twist"}
 
 Let $(X,b_X)$ be a @{term:def:polarization/perfect} form over $R$.
-Then $X\perp X(-1)$, with the twist of @def:form-twist, is metabolic, and
+Then $X\perp X(-1)$, with the @{term:def:form-twist} of @def:form-twist, is metabolic, and
 $$
 N\definedas\theset{(x,x)\st x\in X}
 $$
@@ -205,7 +205,7 @@ For $R$ a Dedekind [domain]{.other-sense} and $M$ an $R$-lattice, $F_M$ restrict
 ::: {.proposition #prop:orthogonal-sum-unimodular title="Nondegeneracy and unimodularity of orthogonal sums"}
 
 Let $R$ be a ring and let $(L,b_L)$ and $(L',b_{L'})$ be forms over $R$ with @{term:def:finitely-generated-projective-module} underlying modules.
-If both are nondegenerate then $L\perp L'$ is nondegenerate, and if both are unimodular $R$-lattices then $L\perp L'$ is a unimodular $R$-lattice.
+If both are @{term:def:polarization/nondegenerate} then $L\perp L'$ is @{term:def:polarization/nondegenerate}, and if both are unimodular $R$-lattices then $L\perp L'$ is a unimodular $R$-lattice.
 :::
 
 ::: {.proof}
@@ -226,23 +226,23 @@ It induces an @{term:def:isomorphism-of-objects/isomorphism} of $R$-modules
 $$
 \operatorname{coker}b_{S(L)}^\sharp\cong\operatorname{coker}b_L^\sharp.
 $$
-If $L$ is nondegenerate, this is $A_{S(L)}^\sharp\cong A_L^\sharp$ under @thm:double-complex.
-For $R=\bZ$ and $L$ symmetric and nondegenerate, it is an @{term:def:isomorphism-of-objects/isomorphism} $A_{S(L)}\cong A_L$ in $\mathbf{DiscBil}_{\bZ}^{\simeq}$ (@def:discbil). If $L$ is also even, it gives $A_{S(L),q}\cong A_{L,q}$ in $\mathbf{DiscQuad}_{\bZ}^{\simeq}$ (@def:discquad).
+If $L$ is @{term:def:polarization/nondegenerate}, this is $A_{S(L)}^\sharp\cong A_L^\sharp$ under @thm:double-complex.
+For $R=\bZ$ and $L$ @{term:def:form-axioms/symmetric} and @{term:def:polarization/nondegenerate}, it is an @{term:def:isomorphism-of-objects/isomorphism} $A_{S(L)}\cong A_L$ in $\mathbf{DiscBil}_{\bZ}^{\simeq}$ (@def:discbil). If $L$ is also @{term:def:even-lattice/even}, it gives $A_{S(L),q}\cong A_{L,q}$ in $\mathbf{DiscQuad}_{\bZ}^{\simeq}$ (@def:discquad).
 :::
 
 ::: {.proof}
 
 The adjoint (@def:polarization) of an @{term:def:orthogonal-sum} is the @{term:def:orthogonal-sum} of the adjoints, as in @prop:orthogonal-sum-unimodular, and the canonical @{term:def:isomorphism-of-objects/isomorphism} of duals identifies $b_{S(L)}^{\sharp}$ with $b_L^{\sharp}\oplus h_R^{\sharp}$.
-By @prop:hyperbolic-lattice, $h_R^{\sharp}$ is an @{term:def:isomorphism-of-objects/isomorphism}. @{term:def:kernel-cokernel/initial-cokernels} in $R\text{-}\mathbf{Mod}$ satisfy $\operatorname{coker}(f\oplus g)\cong\operatorname{coker}f\oplus\operatorname{coker}g$, so the asserted module @{term:def:isomorphism-of-objects/isomorphism} follows from $\operatorname{coker}h_R^{\sharp}=0$. For nondegenerate $L$, @thm:double-complex identifies these @{term:def:kernel-cokernel/cokernels} with $A_{S(L)}^\sharp$ and $A_L^\sharp$.
+By @prop:hyperbolic-lattice, $h_R^{\sharp}$ is an @{term:def:isomorphism-of-objects/isomorphism}. @{term:def:kernel-cokernel/initial-cokernels} in $R\text{-}\mathbf{Mod}$ satisfy $\operatorname{coker}(f\oplus g)\cong\operatorname{coker}f\oplus\operatorname{coker}g$, so the asserted module @{term:def:isomorphism-of-objects/isomorphism} follows from $\operatorname{coker}h_R^{\sharp}=0$. For @{term:def:polarization/nondegenerate} $L$, @thm:double-complex identifies these @{term:def:kernel-cokernel/cokernels} with $A_{S(L)}^\sharp$ and $A_L^\sharp$.
 
-For the discriminant forms assume $R=\bZ$ and $L$ symmetric and nondegenerate. Then $H(R)$ is unimodular by @prop:hyperbolic-lattice, so $H(R)^{\#}=H(R)$ inside $H(R)\tensor_RK$ by @def:metric-dual, and
+For the discriminant forms assume $R=\bZ$ and $L$ @{term:def:form-axioms/symmetric} and @{term:def:polarization/nondegenerate}. Then $H(R)$ is unimodular by @prop:hyperbolic-lattice, so $H(R)^{\#}=H(R)$ inside $H(R)\tensor_RK$ by @def:metric-dual, and
 $$
 S(L)^{\#}=L^{\#}\oplus H(R),
 \qquad
 S(L)^{\#}/S(L)=L^{\#}/L .
 $$
 After its value-module inclusion into $K/R$, the discriminant pairing of @def:discriminant on an @{term:def:orthogonal-sum} restricts to the @{term:def:orthogonal-sum} of the pairings on the summands, because the mixed terms vanish, and it vanishes identically on the second summand, whose dual equals the summand itself.
-The bilinear denominator is unchanged, so this is an isometry $A_{S(L)}\cong A_L$ in $\mathbf{DiscBil}_{\bZ}^{\simeq}$. When $L$ is even, $H(\bZ)$ is even by @ex:hyperbolic-plane; its diagonal values are in $2\bZ$, so the quadratic level and the quadratic form on the quotient are unchanged. This gives $A_{S(L),q}\cong A_{L,q}$ in $\mathbf{DiscQuad}_{\bZ}^{\simeq}$.
+The bilinear denominator is unchanged, so this is an isometry $A_{S(L)}\cong A_L$ in $\mathbf{DiscBil}_{\bZ}^{\simeq}$. When $L$ is @{term:def:even-lattice/even}, $H(\bZ)$ is @{term:def:even-bilinear-form/even} by @ex:hyperbolic-plane; its diagonal values are in $2\bZ$, so the quadratic level and the quadratic form on the quotient are unchanged. This gives $A_{S(L),q}\cong A_{L,q}$ in $\mathbf{DiscQuad}_{\bZ}^{\simeq}$.
 :::
 
 ::: {.theorem #thm:stabilization-not-unimodular title="The discriminant along the stabilization tower"}
@@ -267,19 +267,19 @@ Then $b^{\sharp}\colon\bZ\to\bZ^{*}\cong\bZ$ is multiplication by $2$, so $A_L^\
 $$
 \bar b_L\qty{\overline{e/2},\overline{e/2}}=\tfrac12+\bZ .
 $$
-The @{term:def:lattice/lattice} $L$ is even, and $q_L(\overline{e/2})=\tfrac12+2\bZ$.
+The @{term:def:lattice/lattice} $L$ is @{term:def:even-lattice/even}, and $q_L(\overline{e/2})=\tfrac12+2\bZ$.
 By @prop:stabilization-discriminant, $A_{S^{n}(L)}^\sharp\cong\bZ/2\bZ$ for every $n\geq0$.
 :::
 
 ## Symmetric Witt classes {#sec-witt-classes}
 
-Throughout this section, $W(R)$ denotes the classical symmetric Witt ring. Both the forms being compared and the metabolic forms used in the comparison are symmetric; no passage from the broader bilinear category is implicit.
+Throughout this section, $W(R)$ denotes the classical @{term:def:form-axioms/symmetric} Witt ring. Both the forms being compared and the metabolic forms used in the comparison are @{term:def:form-axioms/symmetric}; no passage from the broader bilinear category is implicit.
 
 ::: {.example #ex:rank-one-forms title="Rank-one forms"}
 
 For $a\in R$ write $\langle a\rangle$ for the object $(R,b_a)$ of $\mathcal B_{R,R}$ with $b_a(x,y)=axy$.
 Under the @{term:def:isomorphism-of-objects/isomorphism} $R^{*}\cong R$, $f\mapsto f(1)$, the adjoint map of @def:polarization is multiplication by $a$.
-So $\langle a\rangle$ is nondegenerate exactly when $a$ is not a zero divisor, and unimodular exactly when $a$ is a unit.
+So $\langle a\rangle$ is @{term:def:polarization/nondegenerate} exactly when $a$ is not a zero divisor, and unimodular exactly when $a$ is a unit.
 In particular $\langle1\rangle$ is unimodular over every commutative ring.
 Over $R=\bZ/4\bZ$ the form $\langle2\rangle$ has $\ker b_2^{\sharp}=2\bZ/4\bZ$, so it is degenerate.
 :::
@@ -287,7 +287,7 @@ Over $R=\bZ/4\bZ$ the form $\langle2\rangle$ has $\ker b_2^{\sharp}=2\bZ/4\bZ$, 
 ::: {.definition #def:witt-class title="Witt equivalence" defines="Witt class; Witt equivalence; sim|$\sim$; witt-classes|Witt classes"}
 
 Let $R$ be a Dedekind [domain]{.other-sense}.
-Two symmetric unimodular $R$-lattices $X$ and $X'$ have the same @{term:def:witt-class}, written $X\sim X'$, if there are symmetric metabolic unimodular $R$-lattices $Y$ and $Y'$ with
+Two @{term:def:form-axioms/symmetric} unimodular $R$-lattices $X$ and $X'$ have the same @{term:def:witt-class}, written $X\sim X'$, if there are @{term:def:form-axioms/symmetric} metabolic unimodular $R$-lattices $Y$ and $Y'$ with
 $$
 X\perp Y\;\cong\;X'\perp Y'
 $$
@@ -297,7 +297,7 @@ $$
 ::: {.lemma #lem:witt-equivalence title="Witt equivalence is a congruence"}
 
 Let $R$ be a Dedekind [domain]{.other-sense}.
-@{term:def:witt-class/witt-equivalence} is an @{term:def:equivalence-relation} on isometry classes of symmetric unimodular $R$-lattices, and it is a congruence: if $X\sim X'$ and $Z\sim Z'$ then $X\perp Z\sim X'\perp Z'$ and $X\otimes Z\sim X'\otimes Z'$ [@MH73, Lem. I.7.2].
+@{term:def:witt-class/witt-equivalence} is an @{term:def:equivalence-relation} on isometry classes of @{term:def:form-axioms/symmetric} unimodular $R$-lattices, and it is a congruence: if $X\sim X'$ and $Z\sim Z'$ then $X\perp Z\sim X'\perp Z'$ and $X\otimes Z\sim X'\otimes Z'$ [@MH73, Lem. I.7.2].
 :::
 
 ::: {.proof}
@@ -308,7 +308,7 @@ Transitivity, and compatibility with @{term:def:orthogonal-sum} and tensor produ
 
 ::: {.theorem #thm:witt-ring title="The Witt ring"}
 
-The set $W(R)=W_{\mathrm{sym}}(R)$ of @{term:def:witt-class/witt-classes} of symmetric unimodular $R$-lattices is a @{term:def:operation-axioms/commutative} ring with $1$, with @{term:def:orthogonal-sum} as addition and tensor product as multiplication [@MH73, Thm. I.7.3].
+The set $W(R)=W_{\mathrm{sym}}(R)$ of @{term:def:witt-class/witt-classes} of @{term:def:form-axioms/symmetric} unimodular $R$-lattices is a @{term:def:operation-axioms/commutative} ring with $1$, with @{term:def:orthogonal-sum} as addition and tensor product as multiplication [@MH73, Thm. I.7.3].
 :::
 
 ::: {.proof}
@@ -320,7 +320,7 @@ The additive inverse of $[X]$ is $[X(-1)]$, by @prop:negation-is-metabolic.
 
 ::: {.proposition #prop:metabolic-witt-trivial title="Metabolic lattices have Witt class zero"}
 
-Let $X$ be a symmetric metabolic unimodular $R$-lattice.
+Let $X$ be a @{term:def:form-axioms/symmetric} metabolic unimodular $R$-lattice.
 Then $[X]=0$ in $W(R)$.
 In particular $[H(P)]=0$ for every @{term:def:finitely-generated-projective-module} $R$-module $P$.
 :::
@@ -328,15 +328,15 @@ In particular $[H(P)]=0$ for every @{term:def:finitely-generated-projective-modu
 ::: {.proof}
 
 The zero @{term:def:lattice/lattice} is metabolic, with lagrangian $0$.
-Taking $Y=0$ and $Y'=X$ in @def:witt-class, both metabolic by hypothesis, the isometry $X\perp0\cong0\perp X$ of the symmetric monoidal coherence exhibits $X\sim0$, so the class of $X$ is zero in $W(R)$ of @thm:witt-ring.
+Taking $Y=0$ and $Y'=X$ in @def:witt-class, both metabolic by hypothesis, the isometry $X\perp0\cong0\perp X$ of the @{term:def:braided-symmetric/symmetric} monoidal coherence exhibits $X\sim0$, so the class of $X$ is zero in $W(R)$ of @thm:witt-ring.
 
 The hyperbolic lattice $H(P)$ of @def:hyperbolic-form is metabolic by @prop:hyperbolic-metabolic, applied with the @{term:def:isomorphism-of-objects/isomorphism} $\operatorname{can}_P$ of @lem:double-dual-fg-projective.
 :::
 
 ::: {.theorem #thm:witt-shift-by-summand title="Which summand shifts the Witt class"}
 
-Let $M$ be a symmetric unimodular $R$-lattice.
-On symmetric @{term:def:unimodular/unimodular-lattices}, $F_M$ of @def:hyperbolic-stabilization acts on @{term:def:witt-class/witt-classes} by
+Let $M$ be a @{term:def:form-axioms/symmetric} unimodular $R$-lattice.
+On @{term:def:form-axioms/symmetric} @{term:def:unimodular/unimodular-lattices}, $F_M$ of @def:hyperbolic-stabilization acts on @{term:def:witt-class/witt-classes} by
 $$
 \bqty{F_M(X)}=[X]+[M],
 $$
@@ -354,12 +354,12 @@ The @{term:def:orthogonal-sum} of unimodular lattices is unimodular by @prop:ort
 On classes it is translation by $[M]$, because $[F_M(X)]=[X\perp M]=[X]+[M]$ by the definition of addition in @thm:witt-ring.
 
 In a @{term:def:group/group}, translation by an element is the identity exactly when the element is zero, so translation by $[M]$ is the identity if and only if $[M]=0$.
-For $M=H(R)$ the class is zero by @prop:metabolic-witt-trivial, so $[S(L)]=[L]$ for every symmetric unimodular $L$ and, iterating, $[S^{n}(L)]=[L]$; the class is therefore constant along the displayed tower.
+For $M=H(R)$ the class is zero by @prop:metabolic-witt-trivial, so $[S(L)]=[L]$ for every @{term:def:form-axioms/symmetric} unimodular $L$ and, iterating, $[S^{n}(L)]=[L]$; the class is therefore constant along the displayed tower.
 :::
 
 ::: {.theorem #thm:witt-group-of-z title="The Witt ring of $\mathbb Z$"}
 
-The @{term:def:signature} on symmetric unimodular forms is a ring @{term:def:isomorphism-of-objects/isomorphism}
+The @{term:def:signature} on @{term:def:form-axioms/symmetric} unimodular forms is a ring @{term:def:isomorphism-of-objects/isomorphism}
 $$
 \sigma\colon W(\bZ)\xrightarrow{\ \sim\ }\bZ,
 \qquad
@@ -373,7 +373,7 @@ with $\langle1\rangle$ as in @ex:rank-one-forms and [@MH73, Cor. II.4.4].
 The @{term:def:isomorphism-of-objects/isomorphism} is [@MH73, Cor. II.4.4].
 Alternatively, with $\sigma(L)=p-q$ the @{term:def:signature} of @def:signature, $\sigma$ is additive and multiplicative on representatives, because orthogonality concatenates diagonalizations and the tensor product of @{term:def:orthogonal-complement/orthogonal} bases is @{term:def:orthogonal-complement/orthogonal} (@prop:tensor-gram) (@thm:sylvester); it vanishes on @{term:def:lagrangian/metabolic-forms}, a @{term:def:lagrangian/lagrangian} having dimension $\tfrac12\dim$ and a totally @{term:def:orthogonal-complement/isotropic} subspace of a real form of @{term:def:signature} $(p,q)$ at most $\min(p,q)$; so it descends.
 Surjectivity is represented by $\langle1\rangle^{\perp n}$ for $n\geq0$ and by $\langle-1\rangle^{\perp(-m)}$ for $m<0$.
-For injectivity, a symmetric @{term:def:unimodular/unimodular-lattice} with $\sigma(L)=0$ has @{term:def:rank-of-free-module/rank} zero or is indefinite with $p=q>0$. In the latter case it is a sum of copies of $\langle1\rangle\perp\langle-1\rangle$ or of the @{term:def:hyperbolic-plane} by @thm:indefinite-unimodular-classification, both metabolic.
+For injectivity, a @{term:def:form-axioms/symmetric} @{term:def:unimodular/unimodular-lattice} with $\sigma(L)=0$ has @{term:def:rank-of-free-module/rank} zero or is indefinite with $p=q>0$. In the latter case it is a sum of copies of $\langle1\rangle\perp\langle-1\rangle$ or of the @{term:def:hyperbolic-plane} by @thm:indefinite-unimodular-classification, both metabolic.
 :::
 
 ::: {.example #ex:witt-classes-over-z title="Witt classes over $\mathbb Z$"}
@@ -386,7 +386,7 @@ By @thm:witt-shift-by-summand, $F_{\langle1\rangle}$ translates $W(\bZ)$ by $1$ 
 ::: {.theorem #thm:metabolic-is-hyperbolic title="Metabolic forms when $2$ is a unit"}
 
 Let $R$ be a ring over which every finitely generated projective (@def:finitely-generated-projective-module) module is @{term:def:free-module/free} and in which $2$ is a unit.
-Then every symmetric metabolic unimodular form over $R$ is isometric to an @{term:def:orthogonal-sum} of copies of $H(R)$ [@MH73, Lem. I.6.3].
+Then every @{term:def:form-axioms/symmetric} metabolic unimodular form over $R$ is isometric to an @{term:def:orthogonal-sum} of copies of $H(R)$ [@MH73, Lem. I.6.3].
 Conversely such an @{term:def:orthogonal-sum} is metabolic over any $R$, by @prop:hyperbolic-metabolic and the closure of @{term:def:lagrangian/metabolic-forms} under @{term:def:orthogonal-sum} (@prop:metabolic-closure) [@MH73, Lem. I.6.2].
 :::
 
@@ -394,12 +394,12 @@ Conversely such an @{term:def:orthogonal-sum} is metabolic over any $R$, by @pro
 
 This is [@MH73, Lem. I.6.3].
 
-Let $(M,b)$ be symmetric, metabolic and @{term:def:polarization/perfect}, with lagrangian $N$ and complement $W$. The restriction map $M\to N^*$ is onto with @{term:def:kernel-cokernel} $N$, so $W\simeq N^*$. All three modules are free by hypothesis, and $\rank N=\rank W=n$.
+Let $(M,b)$ be @{term:def:form-axioms/symmetric}, metabolic and @{term:def:polarization/perfect}, with lagrangian $N$ and complement $W$. The restriction map $M\to N^*$ is onto with @{term:def:kernel-cokernel} $N$, so $W\simeq N^*$. All three modules are @{term:def:free-module/free} by hypothesis, and $\rank N=\rank W=n$.
 In an adapted @{term:def:based-module} the Gram matrix is
 $$
 G=\begin{pmatrix}0&A\\A^{T}&B\end{pmatrix},
 $$
-$B$ is symmetric, and the cross-pairings give the transpose blocks $A,A^T$. Swapping the two block rows gives
+$B$ is @{term:def:form-axioms/symmetric}, and the cross-pairings give the transpose blocks $A,A^T$. Swapping the two block rows gives
 $
 \det G=(-1)^n\det(A)^2.
 $
@@ -419,7 +419,7 @@ b(e_1,e_1)=1,\qquad b(e_2,e_2)=-1,\qquad b(e_1,e_2)=0 .
 $$
 The submodule $N=\bZ(e_1+e_2)$ is a direct summand, and $b(ae_1+be_2,e_1+e_2)=a-b$, so $N^{\perp}=N$ and $X$ is metabolic.
 Both $X$ and $H(\bZ)$ are unimodular of @{term:def:signature} $(1,1)$.
-Since $b(e_1,e_1)=1$, the @{term:def:lattice/lattice} $X$ is odd, while $H(\bZ)$ is even, so $X$ and $H(\bZ)$ are not isometric.
+Since $b(e_1,e_1)=1$, the @{term:def:lattice/lattice} $X$ is @{term:def:odd-lattice/odd}, while $H(\bZ)$ is @{term:def:even-lattice/even}, so $X$ and $H(\bZ)$ are not isometric.
 In $\bZ$ the element $2$ is not a unit, and the hypothesis of @thm:metabolic-is-hyperbolic fails.
 :::
 
@@ -428,11 +428,11 @@ In $\bZ$ the element $2$ is not a unit, and the hypothesis of @thm:metabolic-is-
 
 ::: {.definition #def:bilinear-witt-group title="Bilinear metabolic equivalence" defines="$W_{\mathrm{bil}}(R)$"}
 
-For a Dedekind [domain]{.other-sense} $R$, let @{term:def:bilinear-witt-group} be isometry classes of perfect bilinear forms on finite projective $R$-modules, modulo the relation
+For a Dedekind [domain]{.other-sense} $R$, let @{term:def:bilinear-witt-group} be isometry classes of @{term:def:polarization/perfect} bilinear forms on finite projective $R$-modules, modulo the relation
 $$
 X\perp M\cong X'\perp M'
 $$
-for perfect metabolic bilinear forms $M,M'$. Neither the forms nor the metabolic summands are required to be symmetric. Orthogonal sum makes this an abelian @{term:def:group/group}: transitivity follows by adjoining the two metabolic witnesses, closure under sum is @prop:metabolic-closure, and $[X(-1)]$ is the inverse of $[X]$ by @prop:negation-is-metabolic. The same tensor-product closure makes this a commutative ring, but it is not the classical symmetric Witt ring. Inclusion of symmetric forms gives a natural homomorphism $W(R)\to W_{\mathrm{bil}}(R)$.
+for @{term:def:polarization/perfect} metabolic bilinear forms $M,M'$. Neither the forms nor the metabolic summands are required to be @{term:def:form-axioms/symmetric}. Orthogonal sum makes this an abelian @{term:def:group/group}: transitivity follows by adjoining the two metabolic witnesses, closure under sum is @prop:metabolic-closure, and $[X(-1)]$ is the inverse of $[X]$ by @prop:negation-is-metabolic. The same tensor-product closure makes this a commutative ring, but it is not the classical @{term:def:form-axioms/symmetric} Witt ring. Inclusion of symmetric forms gives a natural homomorphism $W(R)\to W_{\mathrm{bil}}(R)$.
 :::
 
 ::: {.proposition #prop:bilinear-witt-asymmetry-quotient title="An infinite quotient distinguishing bilinear and symmetric Witt theory"}
@@ -441,7 +441,7 @@ There is a surjective homomorphism
 $$
 W_{\mathrm{bil}}(\ZZ)\longrightarrow\bigoplus_{n\ge3}\ZZ/2
 $$
-which vanishes on the @{term:def:codomain-of-a-map/image} of $W(\ZZ)$. Consequently $W_{\mathrm{bil}}(\ZZ)$ is not finitely generated and the symmetric inclusion is not surjective.
+which vanishes on the @{term:def:codomain-of-a-map/image} of $W(\ZZ)$. Consequently $W_{\mathrm{bil}}(\ZZ)$ is not finitely generated and the @{term:def:form-axioms/symmetric} inclusion is not surjective.
 :::
 
 ::: {.proof}
@@ -452,13 +452,13 @@ T_G=G^{-1}G^{\mathsf T}.
 $$
 Congruence changes $T_G$ by similarity, and orthogonal sum changes it by direct sum. For a monic irreducible self-reciprocal polynomial $p\in\QQ[t]$ with nonzero constant term, let $\nu_p(G)\in\ZZ/2$ be its multiplicity in $\det(tI-T_G)$ modulo two. These invariants are additive and invariant under isometries.
 
-They vanish on every metabolic perfect bilinear form. Rationalize and choose a @{term:def:based-module} adapted to a lagrangian. The map to its dual is onto with @{term:def:kernel-cokernel} the lagrangian, so the latter has half the dimension. The Gram matrix and asymmetry have the block forms
+They vanish on every metabolic @{term:def:polarization/perfect} bilinear form. Rationalize and choose a @{term:def:based-module} adapted to a lagrangian. The map to its dual is onto with @{term:def:kernel-cokernel} the lagrangian, so the latter has half the dimension. The Gram matrix and asymmetry have the block forms
 $$
 G=\begin{pmatrix}0&A\\ C&D\end{pmatrix},
 \qquad
 T_G=\begin{pmatrix}C^{-1}A^{\mathsf T}&*\\0&A^{-1}C^{\mathsf T}\end{pmatrix},
 $$
-where $A,C$ are invertible. The second diagonal block is similar to the inverse transpose of the first. Their characteristic polynomials therefore have reciprocal irreducible factors with matching multiplicities; a self-reciprocal factor occurs with even total multiplicity. Thus $\nu_p$ is invariant under the actual stable metabolic relation of @def:bilinear-witt-group, without a cancellation assumption.
+where $A,C$ are invertible. The second diagonal block is similar to the inverse transpose of the first. Their [characteristic]{.other-sense} polynomials therefore have reciprocal irreducible factors with matching multiplicities; a self-reciprocal factor occurs with [even]{.other-sense} total multiplicity. Thus $\nu_p$ is invariant under the actual stable metabolic relation of @def:bilinear-witt-group, without a cancellation assumption.
 
 For $n\ge3$, take
 $$
@@ -481,7 +481,7 @@ The unimodular bilinear form
 $$
 J=\begin{pmatrix}0&1\\-1&1\end{pmatrix}
 $$
-on $\ZZ^2$ is metabolic: $N=\ZZ e_1$ is a direct summand, and $b((x,y),e_1)=-y$ gives $N^\perp=N$. Its class in $W_{\mathrm{bil}}(\ZZ)$ is zero. But its symmetrization $(J+J^{\mathsf T})/2=\operatorname{diag}(0,1)$ has @{term:not:signature-pair-and-integer/signature} difference one, even if a radical is allowed. @{term:def:signature/initial-signature} after symmetrization therefore does not descend to this metabolic quotient.
+on $\ZZ^2$ is metabolic: $N=\ZZ e_1$ is a direct summand, and $b((x,y),e_1)=-y$ gives $N^\perp=N$. Its class in $W_{\mathrm{bil}}(\ZZ)$ is zero. But its symmetrization $(J+J^{\mathsf T})/2=\operatorname{diag}(0,1)$ has @{term:not:signature-pair-and-integer/signature} difference one, [even]{.other-sense} if a @{term:def:polarization/radical} is allowed. @{term:def:signature/initial-signature} after symmetrization therefore does not descend to this metabolic quotient.
 
-The same form is metabolic over $\QQ$, where $2$ is a unit, but is not isometric to a symmetric hyperbolic form: symmetry is preserved by congruence. Thus the symmetry hypothesis in @thm:metabolic-is-hyperbolic is necessary.
+The same form is metabolic over $\QQ$, where $2$ is a unit, but is not isometric to a @{term:def:form-axioms/symmetric} hyperbolic form: symmetry is preserved by congruence. Thus the symmetry hypothesis in @thm:metabolic-is-hyperbolic is necessary.
 :::

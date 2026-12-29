@@ -19,7 +19,7 @@ The @{term:def:discriminant-rep/discriminant-kernel} and the @{term:def:kernel-c
 
 ::: {#rmk:normality-fails-enriques-side .remark title="The degree-two Enriques cusp stabilizers"}
 
-The @{term:def:group/group} $\gent\subset\Orth(T_\En)$ is a nonnormal level-two subgroup. The four divisibility-two Enriques cusps lie in four different $\gent$-orbits, and their class @{term:def:group-orbit/stabilizers} inside $M$ have orders $348\,364\,800$, $5\,806\,080$, $2\,580\,480$ and $5\,160\,960$ at cusps $2,3,4,5$ respectively (@thm:sterk-reflection-subgroups). Thus their cusp @{term:def:group-orbit/stabilizer} diagrams can differ even though their quotient @{term:def:lattice/lattices} are isometric.
+The @{term:def:group/group} $\gent\subset\Orth(T_\En)$ is a nonnormal level-two subgroup. The four divisibility-two Enriques cusps lie in four different $\gent$-orbits, and their class @{term:def:group-orbit/stabilizers} inside $M$ have orders $348\,364\,800$, $5\,806\,080$, $2\,580\,480$ and $5\,160\,960$ at cusps $2,3,4,5$ respectively (@thm:sterk-reflection-subgroups). Thus their cusp @{term:def:group-orbit/stabilizer} diagrams can differ [even]{.other-sense} though their quotient @{term:def:lattice/lattices} are isometric.
 :::
 
 
@@ -32,7 +32,7 @@ G \definedas \pi(\ker\rho_{T_\Co}\cap S),\qquad G^+ \definedas \pi\qty{\ker\rho_
 $$
 Then
 
-1. $\ker\pi = \set{E_B(e_1,w) : w\in\I_{1,8}^{\mathrm{ev}}}$, the transvections in the even sublattice, and $\rho(\ker\pi)\cong\I_{1,8}^{\mathrm{ev}}/2\I_{1,8}$ has order $256$;
+1. $\ker\pi = \set{E_B(e_1,w) : w\in\I_{1,8}^{\mathrm{ev}}}$, the transvections in the @{term:def:even-lattice/even} sublattice, and $\rho(\ker\pi)\cong\I_{1,8}^{\mathrm{ev}}/2\I_{1,8}$ has order $256$;
 
 2. $\abs{\rho(W)} = 348\,364\,800$, $\abs{\rho(S)} = \abs{\langle\rho(W),\rho(\ker\pi)\rangle} = 89\,181\,388\,800 = \abs{\Stab_{\Orth(q_{T_\Co})}([e_1/2])}$, hence $c = 1$;
 
@@ -54,12 +54,12 @@ is the count of @thm:coble-zero-cusp-count(2): the @{term:def:group-orbit/orbit}
 
 Coordinates as above: $B = U_1\oplus U_2\oplus\generators{-1}^{7}$, $v = e_1$, $K = U_2\oplus\generators{-1}^{7}$ with the $\I_{1,8}$-adapted @{term:def:based-module} $v_0 = e+f+g_1$, $v_1 = e+g_1$, $v_2 = f+g_1$, $v_3,\dots,v_8 = g_2,\dots,g_7$; the nine @{term:not:coxeter-polytope-faces/walls} of @thm:zero-cusp-chambers substituted through that dictionary have exactly the printed chamber Gram matrix.
 
-(1) An element of $\Orth(B)$ fixing $e_1$ and acting trivially on $K$ sends $f_1\mapsto f_1+\alpha e_1+w$ with $w\in\I_{1,8}$, and integrality of its @{term:not:lattice-basic-invariants} forces $\alpha = -w^2/2$; such elements exist exactly for $w^2$ even and are the transvections
+(1) An element of $\Orth(B)$ fixing $e_1$ and acting trivially on $K$ sends $f_1\mapsto f_1+\alpha e_1+w$ with $w\in\I_{1,8}$, and integrality of its @{term:not:lattice-basic-invariants} forces $\alpha = -w^2/2$; such elements exist exactly for $w^2$ [even]{.other-sense} and are the transvections
 $$
 E_B(e_1,w)(x) = x - \beta_B(w,x)e_1 + x_1w - \tfrac{w^2}{2}x_1e_1 ,
 $$
 where $x_1 = \beta_B(x,e_1)$.
-Modulo $2$ this is $x\mapsto x + \overline{\beta_B(w,x)}\,\overline{e_1} + x_1\overline{w} + \overline{\tfrac{w^2}{2}}\,x_1\overline{e_1}$: the $\tfrac{w^2}{2}$ term sits on $\overline{e_1}$ and not on $\overline{w}$, and the parity condition on $w$ is what keeps $\alpha$ integral; for odd $w^2$ the formula does not preserve $q$.
+Modulo $2$ this is $x\mapsto x + \overline{\beta_B(w,x)}\,\overline{e_1} + x_1\overline{w} + \overline{\tfrac{w^2}{2}}\,x_1\overline{e_1}$: the $\tfrac{w^2}{2}$ term sits on $\overline{e_1}$ and not on $\overline{w}$, and the parity condition on $w$ is what keeps $\alpha$ integral; for [odd]{.other-sense} $w^2$ the formula does not preserve $q$.
 The map $w\mapsto\rho(E_B(e_1,w))$ is a homomorphism on $\I_{1,8}^{\mathrm{ev}}$, and by the proof of @lem:cusp-vector-stabilizer-image(1) its @{term:def:kernel-cokernel} is $\I_{1,8}^{\mathrm{ev}}\cap(\ZZ e_1+2B) = 2\I_{1,8}$. Since $\I_{1,8}^{\mathrm{ev}}$ has @{term:def:index} $2$ in $\I_{1,8}$, the @{term:def:codomain-of-a-map/image} has order $2^9/2 = 256$.
 
 (2) Every isometry of $K$ extends by $\id_{U_1}$ to an element of $S$, so $\pi$ is split and $S = \Orth(K)\cdot\ker\pi$.
@@ -113,7 +113,7 @@ Each @{term:def:discriminant/isotropic-subgroup} $J$ of order $4$ of $A_{T_\Co}$
 :::
 
 ::: {.proof}
-Write $J = [P/2]$ with $P = \langle e_1,e_2\rangle$ a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} plane of $B$. By @prop:coble-planecusp-finite(1), the three nonzero elements of $J$ are the classes of $\tfrac12 e_1$, $\tfrac12 e_2$ and $\tfrac12(e_1+e_2)$, the classes of the @{term:def:saturation/primitive} isotropic vectors (@def:isotropic-subspace) $e_1$, $e_2$, $e_1+e_2$ of $T_\Co$, each of divisibility $2$.
+Write $J = [P/2]$ with $P = \langle e_1,e_2\rangle$ a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} plane of $B$. By @prop:coble-planecusp-finite(1), the three nonzero elements of $J$ are the classes of $\tfrac12 e_1$, $\tfrac12 e_2$ and $\tfrac12(e_1+e_2)$, the classes of the @{term:def:saturation/primitive} isotropic vectors (@def:isotropic-subspace) $e_1$, $e_2$, $e_1+e_2$ of $T_\Co$, each of @{term:def:lattice-divisibility/divisibility} $2$.
 By @thm:coble-zero-cusp-count, parts 1 and 2, the @{term:def:saturation/primitive} isotropic vectors of $T_\Co$ in one nonzero @{term:def:descent-class/isotropic-class} form one $\widetilde\Orth^+(T_\Co)$-orbit, so each of the three classes is one $0$-cusp.
 For a nonzero @{term:def:descent-class/isotropic-class} $u$, the subgroups $J$ that contain $u$ are the subgroups $\langle u,v\rangle$ with $v$ @{term:def:isotropic-subspace/isotropic} in $u^\perp\setminus\langle u\rangle$. By @prop:coble-planecusp-finite(3) there are $270$ such $v$, and each subgroup contains two of them, so $u$ lies in $135$ subgroups. This agrees with the double count $23\,715\cdot3/527 = 135$.
 :::
@@ -181,7 +181,7 @@ $$
 S=\Stab_F\qty{s(P)}=\Stab_Q(J)\intersect\Stab_Q(s(P))=F_{(J,s)} .
 $$
 The @{term:def:group/group} $F$ acts transitively on the eight stars (@lem:plane-stars(1)), so a star @{term:def:group-orbit/stabilizer} has order $\abs F/8=1\,981\,808\,640/8=247\,726\,080=\abs S$ (@prop:coble-planecusp-finite(4), @thm:coble-plane-stabilizer-image(3)). The @{term:def:codomain-of-a-map/image} $S$ comes from the integral plane @{term:def:group-orbit/stabilizer}, whose generating set consists of the $28$ matrices in `computations/reports/coble_complete_plane_parabolic_generators.json`. The finite-group calculation is given in `computations/reports/coble_proper_plane_stabilizer_image.py`.
-For flags, put $S_2=F_{(J,s)}=S_{(J,s)}$ by the plane case. Both $\Stab_Q(J,s,c)=\Stab_{S_2}(c)$ and $\rho\qty{\Stab_{\Orth(B)}(L\subset P)}$ lie in $S_2$, and the second is contained in the first because it fixes the line $L$ and hence the class $c=[L/2]$. By @thm:coble-plane-stabilizer-image(3) the @{term:def:codomain-of-a-map/image} of $\Stab_{\Orth(B)}(P)=L\ltimes U$ is $S_2=\rho(L)\rho(U)$ with $\rho(L)=S_3\times S_7$ and $\rho(U)$ the unipotent radical of order $2^{13}$. An element $\gamma\oplus(\gamma^{-1})^{T}\oplus\delta$ of the Levi @{term:def:group/group} (@thm:coble-plane-stabilizer-image(1)) @{term:def:group-orbit/preserves} the line $L=\ZZ e_2$ exactly when $\gamma$ @{term:def:group-orbit/preserves} $\ZZ e_2$ in $P=\generators{e_1,e_2}$. With column coordinates this is the lower triangular subgroup $\operatorname{B}(\ZZ)=\{\qty{\begin{smallmatrix}\varepsilon&0\\ b&\varepsilon'\end{smallmatrix}}:\varepsilon,\varepsilon'\in\{\pm1\},\ b\in\ZZ\}\subset GL_2(\ZZ)$, and $U$ fixes $P$ pointwise; so
+For flags, put $S_2=F_{(J,s)}=S_{(J,s)}$ by the plane case. Both $\Stab_Q(J,s,c)=\Stab_{S_2}(c)$ and $\rho\qty{\Stab_{\Orth(B)}(L\subset P)}$ lie in $S_2$, and the second is contained in the first because it fixes the line $L$ and hence the class $c=[L/2]$. By @thm:coble-plane-stabilizer-image(3) the @{term:def:codomain-of-a-map/image} of $\Stab_{\Orth(B)}(P)=L\ltimes U$ is $S_2=\rho(L)\rho(U)$ with $\rho(L)=S_3\times S_7$ and $\rho(U)$ the unipotent [radical]{.other-sense} of order $2^{13}$. An element $\gamma\oplus(\gamma^{-1})^{T}\oplus\delta$ of the Levi @{term:def:group/group} (@thm:coble-plane-stabilizer-image(1)) @{term:def:group-orbit/preserves} the line $L=\ZZ e_2$ exactly when $\gamma$ @{term:def:group-orbit/preserves} $\ZZ e_2$ in $P=\generators{e_1,e_2}$. With column coordinates this is the lower triangular subgroup $\operatorname{B}(\ZZ)=\{\qty{\begin{smallmatrix}\varepsilon&0\\ b&\varepsilon'\end{smallmatrix}}:\varepsilon,\varepsilon'\in\{\pm1\},\ b\in\ZZ\}\subset GL_2(\ZZ)$, and $U$ fixes $P$ pointwise; so
 $$
 \rho\qty{\Stab_{\Orth(B)}(L\subset P)}=\rho\qty{\operatorname{B}(\ZZ)\times\Orth(D)}\,\rho(U)
 $$
@@ -274,7 +274,7 @@ $$
 $$
 of sizes $1$, $2$, $135$, $270$ and $120$; the four nonzero @{term:def:group-orbit/orbits} total $527$.
 
-(3) The $0$-cusps of $\bD(T_\Co)/(R_{\gent}\intersect\Orth^+(T_\Co))$ are its @{term:def:group-orbit/orbits} on the @{term:def:saturation/primitive} isotropic vectors (@def:isotropic-subspace) of $T_\Co$. Every primitive vector of $T_\Co$ has divisibility $2$ (@lem:divisibilityAlwaysTwoTco), and $\rho(R_{\gent}\intersect\Orth^+(T_\Co)) = P$ (@prop:gamma-cong-eq-heegner(3)), so by @thm:cusp-lifting(1), (4) these @{term:def:group-orbit/orbits} correspond to the @{term:def:group-orbit/orbits} of $P$ on the $527$ nonzero @{term:def:descent-class/isotropic-classes}, which by (2) number four; the actual degree-two @{term:def:group/group} is precisely $R_{\gent}\cap\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy.
+(3) The $0$-cusps of $\bD(T_\Co)/(R_{\gent}\intersect\Orth^+(T_\Co))$ are its @{term:def:group-orbit/orbits} on the @{term:def:saturation/primitive} isotropic vectors (@def:isotropic-subspace) of $T_\Co$. Every primitive vector of $T_\Co$ has @{term:def:lattice-divisibility/divisibility} $2$ (@lem:divisibilityAlwaysTwoTco), and $\rho(R_{\gent}\intersect\Orth^+(T_\Co)) = P$ (@prop:gamma-cong-eq-heegner(3)), so by @thm:cusp-lifting(1), (4) these @{term:def:group-orbit/orbits} correspond to the @{term:def:group-orbit/orbits} of $P$ on the $527$ nonzero @{term:def:descent-class/isotropic-classes}, which by (2) number four; the actual degree-two @{term:def:group/group} is precisely $R_{\gent}\cap\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy.
 
 :::
 

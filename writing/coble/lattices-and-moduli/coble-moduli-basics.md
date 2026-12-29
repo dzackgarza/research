@@ -2,7 +2,7 @@
 
 ::: {.proposition #prop:coble-from-nodal-enriques-cover title="The resolved quotient of the specified nodal Enriques cover"}
 
-Work over $\CC$. Suppose a degeneration of the K3 cover of an Enriques surface has a normal central K3 surface with exactly one $A_1$ point, and its @{term:def:endomorphism-monoid/involution} is regular, nonsymplectic and free away from that point. Require the local quotient action of @prop:coble-quarter-singularity; thus the quotient $Z$ has exactly one $\frac14(1,1)$ point and is otherwise smooth. If $\mu:S\to Z$ is its minimal resolution and $C$ its exceptional curve, then $S$ is a smooth rational surface with
+Work over $\CC$. Suppose a degeneration of the K3 cover of an Enriques surface has a normal central K3 surface with exactly one $A_1$ point, and its @{term:def:endomorphism-monoid/involution} is regular, nonsymplectic and @{term:def:free-group-action/free} away from that point. Require the local quotient action of @prop:coble-quarter-singularity; thus the quotient $Z$ has exactly one $\frac14(1,1)$ point and is otherwise smooth. If $\mu:S\to Z$ is its minimal resolution and $C$ its exceptional curve, then $S$ is a smooth rational surface with
 $$
 C\simeq\PP^1,\quad C^2=-4,\quad
 \mathcal O_S(C)\simeq\omega_S^{-2},\quad

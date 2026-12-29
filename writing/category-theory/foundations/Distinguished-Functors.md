@@ -44,7 +44,7 @@ For parallel functors $F,G\colon C\to D$, a @{term:def:functor-comparison/compar
 :::
 
 ::: {.proposition #prop:pointwise-natural-isomorphism title="Invertible comparisons"}
-A natural transformation of ordinary categories is invertible if and only if every component is an @{term:def:isomorphism-of-objects/isomorphism}.
+A natural transformation of [ordinary]{.other-sense} categories is invertible if and only if every component is an @{term:def:isomorphism-of-objects/isomorphism}.
 :::
 
 ::: {.proof}
@@ -69,7 +69,7 @@ Let $F\colon C\to D$ be a functor and $i\colon D_P\hookrightarrow D$ a replete f
 :::
 
 ::: {.proposition #prop:landing-objectwise title="Objectwise criterion for landing"}
-For ordinary categories, if $F(X)$ belongs to the replete full subcategory $D_P$ for every object $X$ of $C$, then $F=i\circ\bar F$ for a unique functor $\bar F\colon C\to D_P$.
+For [ordinary]{.other-sense} categories, if $F(X)$ belongs to the replete full subcategory $D_P$ for every object $X$ of $C$, then $F=i\circ\bar F$ for a unique functor $\bar F\colon C\to D_P$.
 :::
 
 ::: {.proof}

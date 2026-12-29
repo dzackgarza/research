@@ -9,7 +9,7 @@ $$
 B \definedas \generators{1}\oplus E_{10} = \generators{1}\oplus U\oplus E_8
 .
 $$
-Then $B$ is odd and unimodular of @{term:def:signature} $(2,9)$, so $B\cong\latI_{2,9}$, and
+Then $B$ is @{term:def:odd-lattice/odd} and unimodular of @{term:def:signature} $(2,9)$, so $B\cong\latI_{2,9}$, and
 $$
 T_\Co = \generators{2}\oplus E_{10}(2) = B(2) \cong \latI_{2,9}(2)
 .
@@ -19,8 +19,8 @@ Consequently $\Orth(T_\Co) = \Orth(B)$ as subgroups of $\GL(B)$, and a vector of
 
 ::: {.proof}
 
-By @def:enriques-lattice, the @{term:def:lattice/lattice} $E_{10} = U\oplus E_8$ is even (@def:even-bilinear-form) and unimodular of @{term:def:signature} $(1,9)$, so $B = \generators{1}\oplus E_{10}$ is unimodular of @{term:def:signature} $(2,9)$ and is odd because the @{term:def:based-module} vector of $\generators{1}$ has @{term:not:lattice-basic-invariants} $1$.
-By @thm:indefinite-unimodular-classification, an odd @{term:def:unimodular/unimodular-lattice} of @{term:def:signature} $(2,9)$ is isometric to $\latI_{2,9}$.
+By @def:enriques-lattice, the @{term:def:lattice/lattice} $E_{10} = U\oplus E_8$ is @{term:def:even-bilinear-form/even} and unimodular of @{term:def:signature} $(1,9)$, so $B = \generators{1}\oplus E_{10}$ is unimodular of @{term:def:signature} $(2,9)$ and is @{term:def:odd-lattice/odd} because the @{term:def:based-module} vector of $\generators{1}$ has @{term:not:lattice-basic-invariants} $1$.
+By @thm:indefinite-unimodular-classification, an @{term:def:odd-lattice/odd} @{term:def:unimodular/unimodular-lattice} of @{term:def:signature} $(2,9)$ is isometric to $\latI_{2,9}$.
 Twisting distributes over @{term:def:orthogonal-sum/orthogonal} direct sums and $\generators{1}(2) = \generators{2}$, whence $B(2) = \generators{2}\oplus E_{10}(2) = T_\Co$.
 
 A @{term:def:form-twist} leaves the underlying $\ZZ$-module unchanged and multiplies the form by a nonzero scalar, so an automorphism of the module @{term:def:form-categories/preserves} $\beta_B$ if and only if it @{term:def:form-categories/preserves} $2\beta_B = \beta_{B(2)}$; this gives $\Orth(T_\Co) = \Orth(B)$.
@@ -48,9 +48,9 @@ $$
 ::: {.proof}
 
 $B$ is unimodular. Any integral overlattice $B'$ in $B_\QQ$ satisfies $B\subseteq B'\subseteq B^\vee=B$, since every element of $B'$ pairs integrally with $B$; hence $B'=B$.
-The @{term:def:lattice/lattice} $U\oplus U\oplus\latI_{0,7}$ is unimodular of @{term:def:signature} $(2,9)$ and odd, because $\latI_{0,7}$ is, so it is isometric to $\latI_{2,9}\cong B$ by @thm:indefinite-unimodular-classification.
+The @{term:def:lattice/lattice} $U\oplus U\oplus\latI_{0,7}$ is unimodular of @{term:def:signature} $(2,9)$ and @{term:def:odd-lattice/odd}, because $\latI_{0,7}$ is, so it is isometric to $\latI_{2,9}\cong B$ by @thm:indefinite-unimodular-classification.
 Twisting this isometry by $2$ gives the decomposition of $T_\Co = B(2)$, with $\latI_{0,7}(2) = \generators{-2}^{\oplus 7} = A_1^{\oplus 7}$.
-For the quotients, take $e$ to be an @{term:def:isotropic-basis-hyperbolic-plane/isotropic-basis} vector of the first hyperbolic summand of $B\cong U\oplus U\oplus\latI_{0,7}$; then $e^{\perp B} = \ZZ e\oplus U\oplus\latI_{0,7}$ and $e^{\perp}/e\cong U\oplus\latI_{0,7}\cong\latI_{1,8}$, which is odd unimodular of @{term:def:signature} $(1,8)$.
+For the quotients, take $e$ to be an @{term:def:isotropic-basis-hyperbolic-plane/isotropic-basis} vector of the first hyperbolic summand of $B\cong U\oplus U\oplus\latI_{0,7}$; then $e^{\perp B} = \ZZ e\oplus U\oplus\latI_{0,7}$ and $e^{\perp}/e\cong U\oplus\latI_{0,7}\cong\latI_{1,8}$, which is @{term:def:odd-lattice/odd} unimodular of @{term:def:signature} $(1,8)$.
 Taking $J$ to be spanned by @{term:def:isotropic-basis-hyperbolic-plane/isotropic-basis} vectors of the two hyperbolic summands gives $J^{\perp B} = J\oplus\latI_{0,7}$ and $J^{\perp}/J\cong\latI_{0,7}$.
 Twisting by $2$ and reading off invariants gives $\latI_{1,8}(2) = (9,9,1)$ of @{term:def:signature} $(1,8)$ and $\latI_{0,7}(2) = \generators{-2}^{\oplus 7} = (7,7,1)$ of @{term:def:signature} $(0,7)$.
 :::
@@ -110,7 +110,7 @@ and $\bar q$ is of plus type if and only if it has $2^{2m-1}+2^{m-1}$ zeros.
 ::: {.proof}
 
 Write $b$ for the polar form, $b(x,y) = \bar q(x+y)-\bar q(x)-\bar q(y)$.
-Let $W\subseteq V$ be a totally singular subspace of maximal dimension $k$, the @{term:def:witt-index}.
+Let $W\subseteq V$ be a totally singular subspace of [maximal]{.other-sense} dimension $k$, the @{term:def:witt-index}.
 For $x\in W^{\perp}$ and $w\in W$, $\bar q(x+w) = \bar q(x) + b(x,w) + \bar q(w) = \bar q(x)$, so $\bar q$ descends to a quadratic form on $W^{\perp}/W$.
 For $x\notin W^{\perp}$, the map $w\mapsto b(x,w)$ is a nonzero linear functional on $W$, and $\bar q(x+w) = \bar q(x)+b(x,w)$, so $\bar q$ takes each value on exactly half of the coset $x+W$ and the coset contributes $0$ to $\Sigma(\bar q)$.
 Hence
@@ -118,7 +118,7 @@ $$
 \Sigma(\bar q) = \sum_{x\in W^{\perp}}(-1)^{\bar q(x)} = \abs{W}\cdot\Sigma\qty{\bar q|_{W^{\perp}/W}}
 .
 $$
-Since $b$ is nondegenerate, $\dim W^{\perp} = 2m-k$, so $W^{\perp}/W$ has dimension $2m-2k$; the polar form it induces is nondegenerate, and by maximality of $W$ the induced form has no nonzero singular vector.
+Since $b$ is @{term:def:polarization/nondegenerate}, $\dim W^{\perp} = 2m-k$, so $W^{\perp}/W$ has dimension $2m-2k$; the polar form it induces is @{term:def:polarization/nondegenerate}, and by maximality of $W$ the induced form has no nonzero singular vector.
 So $2m-2k\leq2$: in dimension at least $3$, a nonzero $x$ and some $x'\in x^{\perp}\sm\generators{x}$ give $x+x'\neq0$ with $\bar q(x+x') = \bar q(x)+\bar q(x')+b(x,x') = 1+1+0 = 0$.
 If $k = m$ then $W^{\perp} = W$ and $\Sigma(\bar q) = 2^m$.
 If $k = m-1$ then $W^{\perp}/W$ is a plane on which $\bar q$ takes the value $1$ at its three nonzero vectors, so $\Sigma\qty{\bar q|_{W^{\perp}/W}} = 1-3 = -2$ and $\Sigma(\bar q) = -2^m$.
@@ -127,19 +127,19 @@ The zero count follows from $\#\inverseof{\bar q}(0)+\#\inverseof{\bar q}(1) = 2
 
 ::: {.lemma #lem:even-unimodular-mod-two-form title="The mod-$2$ form of an even unimodular lattice"}
 
-Let $M$ be an even (@def:even-lattice) unimodular lattice (@def:unimodular) of @{term:def:rank-of-free-module/rank} $2m$, and define $\bar q_M\colon M/2M\to\bF_2$ by $\bar q_M(x+2M) = \tfrac12\beta_M(x,x)\bmod 2$.
+Let $M$ be an @{term:def:even-lattice/even} unimodular lattice (@def:unimodular) of @{term:def:rank-of-free-module/rank} $2m$, and define $\bar q_M\colon M/2M\to\bF_2$ by $\bar q_M(x+2M) = \tfrac12\beta_M(x,x)\bmod 2$.
 Then $\bar q_M$ is a quadratic form with @{term:def:polarization/nondegenerate} polar form, it is of plus type, and it has $2^{2m-1}+2^{m-1}$ zeros.
 In particular $\bar q_{U}$, $\bar q_{E_8}$ and $\bar q_{E_{10}}$ have $3$, $136$ and $528$ zeros.
 :::
 
 ::: {.proof}
 
-By @prop:twisted-unimodular-discriminant, $x\mapsto\pi_{M(2)}(x/2)$ identifies $M/2M$ with $A_{M(2)}$, and $q_{M(2)}(\pi(x/2)) = \tfrac12\beta_M(x,x)+2\ZZ$, which lies in $\ZZ/2\ZZ$ because $M$ is even; so $q_{M(2)}$ is $\bar q_M$ under the identification $\ZZ/2\ZZ = \bF_2$.
-Its polar form is $\beta_M\bmod 2$, which is nondegenerate because the Gram matrix of $M$ has determinant $\pm1$.
+By @prop:twisted-unimodular-discriminant, $x\mapsto\pi_{M(2)}(x/2)$ identifies $M/2M$ with $A_{M(2)}$, and $q_{M(2)}(\pi(x/2)) = \tfrac12\beta_M(x,x)+2\ZZ$, which lies in $\ZZ/2\ZZ$ because $M$ is @{term:def:even-lattice/even}; so $q_{M(2)}$ is $\bar q_M$ under the identification $\ZZ/2\ZZ = \bF_2$.
+Its polar form is $\beta_M\bmod 2$, which is @{term:def:polarization/nondegenerate} because the Gram matrix of $M$ has determinant $\pm1$.
 
 Let $(n_+,n_-)$ be the @{term:def:signature} of $M$.
 The finite quadratic module $A_M$ is zero, so @thm:milgram applied to $M$ gives $n_+-n_-\equiv0\pmod 8$.
-The @{term:def:lattice/lattice} $M(2)$ is even of the same @{term:def:signature}, so @thm:milgram applied to $M(2)$ gives $\operatorname{Br}(A_{M(2)}) = 0$, that is, $\gamma(A_{M(2)}) = 1$ in @def:brown-invariant.
+The @{term:def:lattice/lattice} $M(2)$ is @{term:def:even-lattice/even} of the same @{term:def:signature}, so @thm:milgram applied to $M(2)$ gives $\operatorname{Br}(A_{M(2)}) = 0$, that is, $\gamma(A_{M(2)}) = 1$ in @def:brown-invariant.
 Since $\exp(\pi i\,q_{M(2)}) = (-1)^{\bar q_M}$ and $\#A_{M(2)} = 2^{2m}$, this says $\Sigma(\bar q_M) = 2^m$.
 By @lem:f2-quadratic-gauss-sum, $\bar q_M$ is of plus type with $2^{2m-1}+2^{m-1}$ zeros.
 For $U$, $E_8$ and $E_{10}$ the @{term:def:rank-of-free-module/rank} is $2$, $8$ and $10$, which gives $3$, $136$ and $528$.
@@ -157,7 +157,7 @@ An isometry $w$ of $E_8$ satisfies $\beta(wx,wx) = \beta(x,x)$ and $w(2E_8) = 2E
 The roots $e_1\pm e_2$, $e_3\pm e_4$, $e_5\pm e_6$, $e_7\pm e_8$ of @ex:E8-roots are pairwise @{term:def:orthogonal-complement/orthogonal} and span $E_8\tensor\QQ$, so the product of their @{term:def:reflection-in-a-vector/reflections} is $-\id_{E_8}$; it lies in $W(E_8)$ and reduces to the identity.
 
 Let $\bar w = \id$ and let $r$ be a root, so $r^2 = -2$ and $w(r)-r\in 2E_8$.
-A nonzero $x = 2y\in 2E_8$ has $x^2 = 4y^2\leq -8$, because $E_8$ is even and @{term:def:definiteness/negative-definite} (@thm:E8-characterization).
+A nonzero $x = 2y\in 2E_8$ has $x^2 = 4y^2\leq -8$, because $E_8$ is @{term:def:even-lattice/even} and @{term:def:definiteness/negative-definite} (@thm:E8-characterization).
 By the Cauchy--Schwarz inequality for the positive-definite form $-\beta$, $\abs{\beta(w(r),r)}\leq 2$, with $\beta(w(r),r) = 2$ only for $w(r) = -r$.
 So $(w(r)-r)^2 = -4-2\beta(w(r),r)\geq -8$, with equality only for $w(r) = -r$, and therefore $w(r) = \pm r$.
 If two simple roots $r_i$, $r_j$ are joined in the Dynkin diagram, then $r_i+r_j$ has square $-2$ and is a root, so $w(r_i+r_j) = \pm(r_i+r_j)$ forces the signs of $r_i$ and $r_j$ to agree.
@@ -175,8 +175,8 @@ Write $T_\Co = \generators{2}\perp U(2)\perp E_8(2)$ and let
 $$
 P = \Orth(A_{U(2)},q)\times\Orth(A_{E_8(2)},q)
 $$
-be the block-preserving subgroup of the orthogonal complement of the characteristic class, as in `computations/reports/coble_860-binary-models.py` (part E).
-Every $P$-class $C$ of odd order $n$ contains $\bar g\in C$ having a representative $\widehat g\in \Orth(T_\Co)$ such that $\widehat g^n = 1$ and $\rho_{T_\Co}(\widehat g) = \bar g$.
+be the block-preserving subgroup of the orthogonal complement of the @{term:def:characteristic-vector/characteristic} class, as in `computations/reports/coble_860-binary-models.py` (part E).
+Every $P$-class $C$ of [odd]{.other-sense} order $n$ contains $\bar g\in C$ having a representative $\widehat g\in \Orth(T_\Co)$ such that $\widehat g^n = 1$ and $\rho_{T_\Co}(\widehat g) = \bar g$.
 For $G = \Orth(A^0,q)$, each of the twelve odd-order $G$-conjugacy classes meeting $P$ likewise contains an element of $P$ having a same-order integral lift.
 :::
 
@@ -184,11 +184,11 @@ For $G = \Orth(A^0,q)$, each of the twelve odd-order $G$-conjugacy classes meeti
 
 In the two-dimensional hyperbolic plane $A_{U(2)}$, let $u,v$ be the two nonzero classes of $q$-value zero; then $u+v$ has $q$-value one.
 A nonidentity isometry must exchange $u$ and $v$ and fix $u+v$, so it has order two.
-Hence an odd block action is $\id_{A_{U(2)}}\perp\bar w$ for some $\bar w$ of odd order $n$ in $\operatorname{GO}^+_8(2)$.
+Hence an [odd]{.other-sense} block action is $\id_{A_{U(2)}}\perp\bar w$ for some $\bar w$ of [odd]{.other-sense} order $n$ in $\operatorname{GO}^+_8(2)$.
 
 By @lem:weyl-E8-mod-two, choose $w\in W(E_8)$ reducing to $\bar w$.
 Then $w^n = \pm\id_{E_8}$. Put $\widetilde w = w^{n+1}$.
-Because $n$ is odd, $n+1$ is even and
+Because $n$ is [odd]{.other-sense}, $n+1$ is [even]{.other-sense} and
 $$
 \widetilde w^n = (w^n)^{n+1} = \id_{E_8},
 \qquad
@@ -272,7 +272,7 @@ The @{term:def:group/group} $\Orth(A_{T_\Co}, q_{T_\Co})$ has exactly two @{term
 ::: {.proof}
 
 An @{term:def:descent-class/isotropic-class} lies in $A^0$, so by @prop:coble-discriminant-group the action is that of $\Orth(A_{E_{10}(2)}, q_{E_{10}(2)})$ on the singular vectors of the @{term:def:polarization/nondegenerate} quadratic form $\bar q_{E_{10}}$ on the $10$-dimensional $\bF_2$-space $E_{10}/2E_{10}$ (@lem:even-unimodular-mod-two-form).
-Witt's extension theorem for nondegenerate quadratic forms over a field states that an isometry between subspaces extends to the whole space; applied to the lines spanned by two nonzero singular vectors it shows that the orthogonal group is transitive on nonzero singular vectors.
+Witt's extension theorem for @{term:def:polarization/nondegenerate} quadratic forms over a field states that an isometry between subspaces extends to the whole space; applied to the lines spanned by two nonzero singular vectors it shows that the orthogonal group is transitive on nonzero singular vectors.
 The zero class is fixed, and by @prop:coble-q-fibers there are $528 - 1 = 527$ nonzero singular vectors.
 :::
 
@@ -289,7 +289,7 @@ m_G(C)=\min\{\operatorname{ord}(u):u\in G,\ \operatorname{ord}(u)<\infty,\ \rho(
 $$
 with the minimum of the empty set defined as infinity. In particular, determine when $m_G(C)=\operatorname{ord}(c)$ for $c\in C$, and give integral witnesses or impossibility proofs for the remaining cases. Conjugacy in $Q_G$ makes the minimum independent of the representative, since every conjugating element of $Q_G$ has a lift in $G$. For the degree-$2$ @{term:def:group/group}, distinguish conjugacy in the block subgroup from conjugacy in the full finite orthogonal group. Component preservation is an additional condition on even-order lifts.
 
-The odd-order block classes are covered by @prop:coble-odd-block-integral-lifts. The dimension-ten plus-type table in [the odd-order computation](https://github.com/dzackgarza/research/blob/ce4e620171f974bc373a79effd92a3c9819ac1c5/computations/reports/860-binary-table.md) has 24 rows; [the integral gluing report](https://github.com/dzackgarza/research/blob/ce4e620171f974bc373a79effd92a3c9819ac1c5/computations/reports/860-coble-nonblock-integral-lifts.md) records 17 exact-order constructions and seven exclusions, the latter by the following @{term:def:rank-of-free-module/rank} obstruction. If a prime $p$ divides the order $N$ of a finite-order rational linear automorphism, its $(N/p)$-th power has order $p$, so its minimal polynomial is divisible by the irreducible cyclotomic polynomial $\Phi_p$ of degree $p-1$. Here $\rank T=11$, which rules out orders divisible by $17$ or $31$ and in particular the seven indicated rows, even if a larger finite lifting order is allowed. The report supplies the explicit matrices and quadratic-refinement checks for the five non-block lifts; the mixed and even orders remain unclassified.
+The odd-order block classes are covered by @prop:coble-odd-block-integral-lifts. The dimension-ten plus-type table in [the odd-order computation](https://github.com/dzackgarza/research/blob/ce4e620171f974bc373a79effd92a3c9819ac1c5/computations/reports/860-binary-table.md) has 24 rows; [the integral gluing report](https://github.com/dzackgarza/research/blob/ce4e620171f974bc373a79effd92a3c9819ac1c5/computations/reports/860-coble-nonblock-integral-lifts.md) records 17 exact-order constructions and seven exclusions, the latter by the following @{term:def:rank-of-free-module/rank} obstruction. If a prime $p$ divides the order $N$ of a finite-order rational linear automorphism, its $(N/p)$-th power has order $p$, so its minimal polynomial is divisible by the irreducible cyclotomic polynomial $\Phi_p$ of degree $p-1$. Here $\rank T=11$, which rules out orders divisible by $17$ or $31$ and in particular the seven indicated rows, [even]{.other-sense} if a larger finite lifting order is allowed. The report supplies the explicit matrices and quadratic-refinement checks for the five non-block lifts; the mixed and [even]{.other-sense} orders remain unclassified.
 
 Surjectivity of $\rho$ neither ensures a finite-order preimage nor ensures one of the same order.
 :::
@@ -301,7 +301,7 @@ Research: [research#860](https://github.com/dzackgarza/research/issues/860).
 
 For the degree-$2$ family of covers of @thm:coble-chamber-stack-presentations, let $H$ be a finite @{term:def:group/group} with a specified representation $a:H\to\Orth(T_\Co)$. Determine whether there exist a member $(S,\pi:X\to S,\iota,h)$, a compatible marking, and a homomorphism $H\to\operatorname{Aut}(X,\iota,\pi^*h)$ inducing $a$ on $T_\Co$. For faithful geometric actions, determine the possible @{term:def:kernel-cokernel} of the action on $T_\Co$ as well. Specify whether the action is on the cover or on the quotient surface.
 
-The integral gluing must extend the action to the full K3 @{term:def:lattice/lattice} compatibly with the invariant-lattice action, the @{term:def:endomorphism-monoid/involution} and the polarization. The @{term:def:hsd-period-domain/period} line must be invariant under the extended action and lie in the actual @{term:def:period-map/period} @{term:def:codomain-of-a-map/image}, and the extensions must preserve an actual Kähler chamber. These are separate requirements of the strong Torelli theorem used in @thm:gamma-co-is-the-stack-monodromy. A lift of an individual discriminant action of exact order is an [arithmetic]{.other-sense} input to this question, not sufficient for a Hodge-theoretic realization, and a faithful action on $X$ need not be faithful on $T_\Co$. Even a collection of individual lifts need not define a homomorphism for a prescribed noncyclic @{term:def:group/group}.
+The integral gluing must extend the action to the full K3 @{term:def:lattice/lattice} compatibly with the invariant-lattice action, the @{term:def:endomorphism-monoid/involution} and the polarization. The @{term:def:hsd-period-domain/period} line must be invariant under the extended action and lie in the actual @{term:def:period-map/period} @{term:def:codomain-of-a-map/image}, and the extensions must preserve an actual Kähler chamber. These are separate requirements of the strong Torelli theorem used in @thm:gamma-co-is-the-stack-monodromy. A lift of an individual discriminant action of exact order is an [arithmetic]{.other-sense} input to this question, not sufficient for a Hodge-theoretic realization, and a faithful action on $X$ need not be faithful on $T_\Co$. [Even]{.other-sense} a collection of individual lifts need not define a homomorphism for a prescribed noncyclic @{term:def:group/group}.
 
 No reduction of @prob:component-classification or @prob:comparison-theorem to this finite-action classification is known.
 :::
@@ -320,7 +320,7 @@ By @thm:coble-isotropic-class-orbits, all such classes lie in the single nonzero
 
 ::: {.proof}
 
-By @lem:divisibilityAlwaysTwoTco, $\divisibility_{T_\Co}(v)=2$. By @def:coble-discriminant-forms and the divisibility conventions of the @{term:def:lattice/initial-lattice} Theory section, $v^*$ therefore has order $2$ in $A_{T_\Co}$, so $v^*\neq0$.
+By @lem:divisibilityAlwaysTwoTco, $\divisibility_{T_\Co}(v)=2$. By @def:coble-discriminant-forms and the @{term:def:lattice-divisibility/divisibility} conventions of the @{term:def:lattice/initial-lattice} Theory section, $v^*$ therefore has order $2$ in $A_{T_\Co}$, so $v^*\neq0$.
 Writing $v\in B$ and using $\beta_{T_\Co} = 2\beta_B$, isotropy of $v$ gives $\beta_B(v,v) = 0$, hence $q_{T_\Co}(v^*) = 0$ by @lem:coble-discriminant-form(1).
 By @thm:coble-isotropic-class-orbits, the nonzero @{term:def:descent-class/isotropic-classes} form a single @{term:def:group-orbit/orbit}.
 :::
@@ -377,7 +377,7 @@ Let $B=\latI_{2,9}$, $T_\Co=B(2)$, let $K=\discriminantkernel{T_\Co}$ be the @{t
 
 ::: {.proof}
 
-*The groups (@def:group) differ.* $B$ is odd, so it has a unit vector $v$ with $v^2=1$, and the @{term:def:reflection-in-a-vector/reflection} $s_v(x) = x-2(x,v)v$ is integral and @{term:def:orthogonal-complement/orthogonal}. Modulo $2B$ it is the identity, so $s_v\in K$; and by the @{term:def:reflection-in-a-vector/reflection} computation of @prop:period-spinor-character, $\chi_{\mathrm{per}}(s_v) = \operatorname{sgn}(-q(v)) = -1$, because $q(v) = \tfrac12 > 0$ and $v$ is a positive vector. So $\chi_{\mathrm{per}}$ is nontrivial on $K$, which is therefore not contained in $\Orth^+$, and $[K:\widetilde\Orth^+(T_\Co)]=2$ since $\chi_{\mathrm{per}}$ takes values in $\{\pm1\}$.
+*The groups (@def:group) differ.* $B$ is @{term:def:odd-lattice/odd}, so it has a unit vector $v$ with $v^2=1$, and the @{term:def:reflection-in-a-vector/reflection} $s_v(x) = x-2(x,v)v$ is integral and @{term:def:orthogonal-complement/orthogonal}. Modulo $2B$ it is the identity, so $s_v\in K$; and by the @{term:def:reflection-in-a-vector/reflection} computation of @prop:period-spinor-character, $\chi_{\mathrm{per}}(s_v) = \operatorname{sgn}(-q(v)) = -1$, because $q(v) = \tfrac12 > 0$ and $v$ is a positive vector. So $\chi_{\mathrm{per}}$ is nontrivial on $K$, which is therefore not contained in $\Orth^+$, and $[K:\widetilde\Orth^+(T_\Co)]=2$ since $\chi_{\mathrm{per}}$ takes values in $\{\pm1\}$.
 
 *The orbits agree.* By @lem:character-kernel-orbits, applied to the restriction of $\chi_{\mathrm{per}}$ to $K$, which is surjective by the first part, it is enough to find, for each @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} $x$, an element of $\Stab_K(x)$ with character $-1$.
 By @thm:unpolarized-cusps there is $g\in\Orth(B)$ with $g(\ZZ e) = \ZZ x$ for the vector $e$ of @prop:tco-split-maximal, and $e^{\perp B} = \ZZ e\oplus M_0$ with $M_0 = U\oplus\latI_{0,7}\cong\latI_{1,8}$; so $x^{\perp B} = \ZZ x\oplus M$ with $M = g(M_0)\cong\latI_{1,8}$.
@@ -391,12 +391,12 @@ Now $\latI_{1,8}$ has a unit vector $v$, and $v\perp x$, so $s_v$ fixes $x$ whil
 ::: {.proposition #prop:tco-no-hyperbolic-plane title="$T_\Co$ contains no copy of $U$"}
 
 For $x,y\in T_\Co$, the pairing $\beta_{T_\Co}(x,y)$ lies in $2\ZZ$. Hence $T_\Co$ contains no sublattice isometric to $U$, and
-@thm:eichler-criterion does not apply to $T_\Co$: the @{term:def:lattice/lattice} is even, so the evenness hypothesis of that criterion holds, and what fails is its splitting hypothesis.
+@thm:eichler-criterion does not apply to $T_\Co$: the @{term:def:lattice/lattice} is @{term:def:even-lattice/even}, so the evenness hypothesis of that criterion holds, and what fails is its splitting hypothesis.
 :::
 
 ::: {.proof}
 
-By @prop:tco-as-twist, $T_\Co=B(2)$, so $\beta_{T_\Co}=2\beta_B$ takes even values. A sublattice isometric
+By @prop:tco-as-twist, $T_\Co=B(2)$, so $\beta_{T_\Co}=2\beta_B$ takes [even]{.other-sense} values. A sublattice isometric
 to $U$ contains two vectors with pairing $1$.
 :::
 
@@ -407,7 +407,7 @@ There is no @{term:def:lattice-split} $\ten = U\perp U_1\perp L_0$ with $U_1$ is
 
 ::: {.proof}
 
-Write $\ten = U\oplus B_0(2)$ with $B_0(2) = U(2)\oplus E_8(2)$ [@AEGS25, Def. 2.3]. A vector of $\ten$ @{term:def:orthogonal-complement/orthogonal} to both @{term:def:based-module} vectors of the $U$ summand has zero components there, so $U^{\perp\ten} = B_0(2)$. Every value of $\beta_\ten$ on $B_0(2)$ is even, because that @{term:def:lattice/lattice} is doubled, and a sublattice isometric to $U$ needs two vectors with pairing $1$; so $B_0(2)$ contains no copy of $U$, and a second @{term:def:hyperbolic-plane} @{term:def:orthogonal-complement/orthogonal} to the first does not exist.
+Write $\ten = U\oplus B_0(2)$ with $B_0(2) = U(2)\oplus E_8(2)$ [@AEGS25, Def. 2.3]. A vector of $\ten$ @{term:def:orthogonal-complement/orthogonal} to both @{term:def:based-module} vectors of the $U$ summand has zero components there, so $U^{\perp\ten} = B_0(2)$. Every value of $\beta_\ten$ on $B_0(2)$ is @{term:def:even-lattice/even}, because that @{term:def:lattice/lattice} is doubled, and a sublattice isometric to $U$ needs two vectors with pairing $1$; so $B_0(2)$ contains no copy of $U$, and a second @{term:def:hyperbolic-plane} @{term:def:orthogonal-complement/orthogonal} to the first does not exist.
 
 
 :::
@@ -420,16 +420,16 @@ Let $T$ be $T_\En = U\perp U(2)\perp E_8(2)$ or $T_\Co = B(2)$ with $B = U\perp 
 Then the cusp @{term:def:lattice/lattice} $v^{\perp T}/\generators{v}$ is
 
 1. for $T_\En$, $U(2)\oplus E_8(2)$: @{term:def:rank-of-free-module/rank} $10$, determinant $-2^{10}$, @{term:def:signature} $(1,9)$, @{term:def:even-lattice/even} $2$-elementary with invariants $(r,a,\delta) = (10,10,0)$;
-2. for $T_\Co$, $U(2)\oplus\generators{-2}^{7} = \I_{1,8}(2)$: @{term:def:rank-of-free-module/rank} $9$, determinant $2^{9}$, @{term:def:signature} $(1,8)$, even $2$-elementary with invariants $(r,a,\delta) = (9,9,1)$.
+2. for $T_\Co$, $U(2)\oplus\generators{-2}^{7} = \I_{1,8}(2)$: @{term:def:rank-of-free-module/rank} $9$, determinant $2^{9}$, @{term:def:signature} $(1,8)$, @{term:def:even-lattice/even} $2$-elementary with invariants $(r,a,\delta) = (9,9,1)$.
 :::
 
 ::: {.proof}
 
-In both cases $v$ spans a hyperbolic summand and is @{term:def:orthogonal-complement/orthogonal} to the rest, so $v^{\perp T} = \generators{v}\perp (\text{the remaining summand})$ and the quotient by $\generators{v}$ drops the hyperbolic direction: for $T_\En = U\perp U(2)\perp E_8(2)$ this leaves $U(2)\oplus E_8(2)$, and for $T_\Co = U(2)\oplus U(2)\oplus\I_{0,7}(2)$ from the splitting of @prop:tco-split-maximal it leaves $U(2)\oplus\I_{0,7}(2) = U(2)\oplus\generators{-2}^{7}$, which is $\I_{1,8}(2)$ because $U\oplus\generators{-1}^{7}$ is the odd @{term:def:unimodular/unimodular-lattice} of @{term:def:signature} $(1,8)$.
+In both cases $v$ spans a hyperbolic summand and is @{term:def:orthogonal-complement/orthogonal} to the rest, so $v^{\perp T} = \generators{v}\perp (\text{the remaining summand})$ and the quotient by $\generators{v}$ drops the hyperbolic direction: for $T_\En = U\perp U(2)\perp E_8(2)$ this leaves $U(2)\oplus E_8(2)$, and for $T_\Co = U(2)\oplus U(2)\oplus\I_{0,7}(2)$ from the splitting of @prop:tco-split-maximal it leaves $U(2)\oplus\I_{0,7}(2) = U(2)\oplus\generators{-2}^{7}$, which is $\I_{1,8}(2)$ because $U\oplus\generators{-1}^{7}$ is the @{term:def:odd-lattice/odd} @{term:def:unimodular/unimodular-lattice} of @{term:def:signature} $(1,8)$.
 
-Both @{term:def:lattice/lattices} are twists $M(2)$ of a @{term:def:unimodular/unimodular-lattice} $M$: $U(2)\oplus E_8(2) = (U\oplus E_8)(2)$ with $M = U\oplus E_8$ even of @{term:def:rank-of-free-module/rank} $10$, and $\I_{1,8}(2)$ with $M = \I_{1,8}$ odd of @{term:def:rank-of-free-module/rank} $9$.
+Both @{term:def:lattice/lattices} are @{term:def:form-twist/twists} $M(2)$ of a @{term:def:unimodular/unimodular-lattice} $M$: $U(2)\oplus E_8(2) = (U\oplus E_8)(2)$ with $M = U\oplus E_8$ @{term:def:even-lattice/even} of @{term:def:rank-of-free-module/rank} $10$, and $\I_{1,8}(2)$ with $M = \I_{1,8}$ @{term:def:odd-lattice/odd} of @{term:def:rank-of-free-module/rank} $9$.
 Twisting @{term:def:group-orbit/preserves} the @{term:def:signature}, so the @{term:def:signature/signatures} are $(1,9)$ and $(1,8)$, and $\det M(2) = 2^{\rank M}\det M$ gives $2^{10}\cdot(-1) = -2^{10}$ and $2^{9}\cdot 1 = 2^9$.
-By @prop:twisted-unimodular-discriminant, $A_{M(2)}\cong(\ZZ/2\ZZ)^{\rank M}$, so both are $2$-elementary with $a = r$, that is $a = 10$ and $a = 9$, and the quadratic value module is $\ZZ/2\ZZ$ for $M$ even and $\tfrac12\ZZ/2\ZZ$ for $M$ odd.
+By @prop:twisted-unimodular-discriminant, $A_{M(2)}\cong(\ZZ/2\ZZ)^{\rank M}$, so both are $2$-elementary with $a = r$, that is $a = 10$ and $a = 9$, and the quadratic value module is $\ZZ/2\ZZ$ for $M$ @{term:def:even-lattice/even} and $\tfrac12\ZZ/2\ZZ$ for $M$ @{term:def:odd-lattice/odd}.
 So $q$ is integral on $A_{(U\oplus E_8)(2)}$, giving $\delta = 0$, and takes the non-integral value $\tfrac12$ on the class of $\tfrac12 u$ for a unit vector $u$ of $\I_{1,8}$, giving $\delta = 1$.
 :::
 

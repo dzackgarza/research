@@ -40,9 +40,9 @@ the entire [domain]{.other-sense}.
 
 A @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} cusp vector $e\in T$ is *odd* when
 $\operatorname{div}_T(e)=1$ and *even* when
-$\operatorname{div}_T(e)=2$. In the even case the class
-$e/2\in T^*/T$ can be characteristic or noncharacteristic; this
-distinction gives the two even @{term:def:mirror-move/mirror-moves} of [@AE22, §5A]. The
+$\operatorname{div}_T(e)=2$. In the @{term:def:two-elementary-isotropic-types/even} case the class
+$e/2\in T^*/T$ can be @{term:def:characteristic-of-field/characteristic} or noncharacteristic; this
+distinction gives the two @{term:def:two-elementary-isotropic-types/even} @{term:def:mirror-move/mirror-moves} of [@AE22, §5A]. The
 hyperbolic quotient $\bar T=e^\perp/\ZZ e$ determines the @{term:def:reflection-in-a-vector/reflection}
 chamber used to construct the degeneration.
 
@@ -99,21 +99,21 @@ is normal in codimension one, with the two poles identified
 
 For these constructed @{term:def:kulikov-model/kulikov-models}, [@AE22, Theorem 9.9] identifies
 the normalizations of the stable components with the @{term:def:ade-surfaces/ade-surfaces}
-with @{term:def:endomorphism-monoid/involution} of [@AT17, Table 2]. An odd cusp gives @{term:def:pumpkin-model};
-an even cusp gives smashed-pumpkin type. The assertion follows by
+with @{term:def:endomorphism-monoid/involution} of [@AT17, Table 2]. An @{term:def:two-elementary-isotropic-types/odd} cusp gives @{term:def:pumpkin-model};
+an @{term:def:two-elementary-isotropic-types/even} cusp gives smashed-pumpkin type. The assertion follows by
 applying the contraction defined by $C_{g,i}$ to the components in
-the construction: the odd case retains the cyclic sides, while the
-even case has a zero-length side and the contraction described above.
+the construction: the @{term:def:two-elementary-isotropic-types/odd} case retains the cyclic sides, while the
+@{term:def:two-elementary-isotropic-types/even} case has a zero-length side and the contraction described above.
 The ADE shapes with a contracted side are exactly the indicated
 double-prime or $+$ shapes in that table.
 
-In the @{term:def:maximally-degenerate-family/maximally-degenerate} odd model, the equatorial cycle has
+In the @{term:def:maximally-degenerate-family/maximally-degenerate} @{term:def:two-elementary-isotropic-types/odd} model, the equatorial cycle has
 $2\bar k$ edges. Its components are $2\bar k$ copies of
-$(\PP^2,\text{line}+\text{conic})$. Singly circled odd vertices record
-the lines and doubly circled even vertices the conics. The maximally
+$(\PP^2,\text{line}+\text{conic})$. Singly circled [odd]{.other-sense} vertices record
+the lines and doubly circled [even]{.other-sense} vertices the conics. The maximally
 degenerate smashed model, for $\bar k\ge2$, has $2\bar k-2$
 components: $2\bar k-4$
-ordinary line–conic pairs and two whose conic side is folded onto
+[ordinary]{.other-sense} line–conic pairs and two whose conic side is folded onto
 itself. For nongeneric monodromy $\lambda$, an equatorial vertex in
 $V_2(\lambda)$ smooths the corresponding side; an off-equator vertex
 connected to such an equatorial vertex changes the component type
@@ -145,13 +145,13 @@ A_1&\PP^2&\text{two coordinate lines}&\OO(2)
 \end{array}
 $$
 [@AT17, §3A, Table 1]. On these quotient surfaces a side is long
-when its $L$-degree is even and short when it is odd. A superscript
+when its $L$-degree is [even]{.other-sense} and short when it is [odd]{.other-sense}. A superscript
 $-$ marks the position of a short side. Euclidean length in a chosen
 drawing does not determine the label: $A_3$ has two long sides,
 whereas $A_2^-$ has a long left side and a short right side.
 
 Priming is the weighted blowup and contraction of @def:priming.
-Locally its ideal is $(y,x^2)$: it is resolved by two ordinary
+Locally its ideal is $(y,x^2)$: it is resolved by two [ordinary]{.other-sense}
 blowups followed by contraction of a $(-2)$-curve to an $A_1$
 singularity. For a pair, its centers lie at the transverse
 intersections $B\cap C$. A prime records priming on a long side;

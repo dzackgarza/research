@@ -71,9 +71,9 @@ For $q_L([x])=x^2\bmod2\ZZ$, the numbers of classes at the four possible values 
 | $S_\Co=I_{1,10}(2)$ | $528$ | $496$ | $496$ | $528$ |
 | $T_\Co=I_{2,9}(2)$ | $528$ | $528$ | $496$ | $496$ |
 
-These counts follow directly from parity vectors: a vector with $p$ odd positive coordinates and $q$ odd negative coordinates has value $(p-q)/2\bmod2$. Equivalently, reduce $(1+z)(1+z^3)^{10}$ and $(1+z)^2(1+z^3)^9$ modulo $z^4-1$ and read the coefficients of $1,z,z^2,z^3$. The explicit count $120+240+136=496$ at value one is proved in @thm:B24.
+These counts follow directly from parity vectors: a vector with $p$ [odd]{.other-sense} positive coordinates and $q$ [odd]{.other-sense} negative coordinates has value $(p-q)/2\bmod2$. Equivalently, reduce $(1+z)(1+z^3)^{10}$ and $(1+z)^2(1+z^3)^9$ modulo $z^4-1$ and read the coefficients of $1,z,z^2,z^3$. The explicit count $120+240+136=496$ at value one is proved in @thm:B24.
 
-The integral vector and its divided discriminant class must be distinguished. For a @{term:def:saturation/primitive} $v\in T_\Co$, divisibility is two and $q_T([v/2])=v^2/4\bmod2$; hence squares $-2,-4,-6,-8$ give values $\frac32,1,\frac12,0$, respectively. The class $[v]$ itself is zero. The $121$ classes in @thm:B24 are the @{term:def:codomain-of-a-map/images} of the $242$ roots of $A^{\perp I_{1,10}}=E_8(-1)\perp Q$, modulo sign, under the specified @{term:def:saturation/primitive} gluing. They are a proper subset of the $496$ value-one classes. Their geometric exclusion and the absence of further excluded divisors are proved by the ample-class reconstruction, not by identifying $121$ with a complete discriminant level.
+The integral vector and its divided discriminant class must be distinguished. For a @{term:def:saturation/primitive} $v\in T_\Co$, @{term:def:lattice-divisibility/divisibility} is two and $q_T([v/2])=v^2/4\bmod2$; hence squares $-2,-4,-6,-8$ give values $\frac32,1,\frac12,0$, respectively. The class $[v]$ itself is zero. The $121$ classes in @thm:B24 are the @{term:def:codomain-of-a-map/images} of the $242$ roots of $A^{\perp I_{1,10}}=E_8(-1)\perp Q$, modulo sign, under the specified @{term:def:saturation/primitive} gluing. They are a proper subset of the $496$ value-one classes. Their geometric exclusion and the absence of further excluded divisors are proved by the ample-class reconstruction, not by identifying $121$ with a complete discriminant level.
 :::
 
 ::: {.theorem #thm:direct-period-meets-minus-four title="the direct period image meets a $(-4)$-Heegner divisor"}
@@ -101,7 +101,7 @@ $$\widehat\iota_{\Co,b_\star}v=D_{-1,+}-D_{1,+}=-v,$$
 so $v\in T_{\Co,b_\star}$, and it is the class of a difference of curves, so $v\in\Pic(\widehat X_{b_\star})$.
 The two ruling @{term:def:base-scheme/fibres} are disjoint, so $D_{1,+}\cdot D_{-1,+}=0$, and with $D_{1,+}^2=D_{-1,+}^2=-2$ the class has
 $$v^2=-2-2-2\cdot0=-4.$$
-It is @{term:def:saturation/primitive}: $v=2w$ with $w\in T_{\Co,b_\star}$ would give $w^2=-1$, and $T_\Co$ is even (@prop:coble-transcendental).
+It is @{term:def:saturation/primitive}: $v=2w$ with $w\in T_{\Co,b_\star}$ would give $w^2=-1$, and $T_\Co$ is @{term:def:even-lattice/even} (@prop:coble-transcendental).
 So the @{term:def:period-map/period} of $b_\star$ is @{term:def:orthogonal-complement/orthogonal} to a @{term:def:saturation/primitive} class of square $-4$ of $T_{\Co,b_\star}$, that is, it lies on the corresponding $(-4)$-Heegner divisor of $T_\Co$; that divisor is not one of the root divisors of @thm:direct-period-misses-root-walls, which are the divisors of classes of square $-2$.
 :::
 

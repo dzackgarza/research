@@ -3,15 +3,15 @@
 ## General conventions {#sec-general-conventions}
 
 The ground field is $\bC$.
-In this chapter, @{term:def:lattice/lattices} are free abelian @{term:def:group/groups} of finite @{term:def:rank-of-free-module/rank} equipped with a nondegenerate symmetric bilinear form.
+In this chapter, @{term:def:lattice/lattices} are @{term:def:free-module/free} abelian @{term:def:group/groups} of finite @{term:def:rank-of-free-module/rank} equipped with a @{term:def:polarization/nondegenerate} @{term:def:form-axioms/symmetric} bilinear form.
 The K3 @{term:def:lattice/lattice} is $L_{K3}=II_{3,19}\cong U^3\oplus E_8^2$, where $E_8$ is negative definite.
 If $M$ is a @{term:def:lattice/lattice}, then $M(n)$ denotes the same abelian @{term:def:group/group} with its bilinear form multiplied by $n$.
 For a hyperbolic lattice $M$, $O^+(M)$ @{term:def:group-orbit/preserves} a chosen component of its positive cone. For @{term:def:signature} $(2,n)$, it @{term:def:group-orbit/preserves} a chosen component of the space of oriented positive two-planes, equivalently the type-IV @{term:def:hsd-period-domain/domain} $\bD(M)$ below.
 
 For an even lattice $M$, its discriminant group and discriminant quadratic form are $A_M=M^*/M$ and $q_M:A_M\too \bQ/2\bZ$.
 
-A primitive embedding is an embedding whose @{term:def:kernel-cokernel/cokernel} is torsion free.
-The classification and gluing theory of even $2$-elementary @{term:def:lattice/lattices} are used in the sense of Nikulin [@Nik80].
+A primitive embedding is an embedding whose @{term:def:kernel-cokernel/cokernel} is torsion [free]{.other-sense}.
+The classification and gluing theory of @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattices} are used in the sense of Nikulin [@Nik80].
 
 ## Surface singularities and covers {#sec-surface-terminology}
 
@@ -45,7 +45,7 @@ A K3 surface is a smooth projective surface $X$ with $K_X\sim0$ and $H^1(X,\math
 An Enriques surface is a smooth projective surface $Z$ with $2K_Z\sim0$, $K_Z\not\sim0$, and $q(Z)=0$; see [@CD89; @CDL25].
 
 ::: {.definition #def:singular-coble title="singular Coble quotient" defines="singular Coble quotient"}
-A @{term:def:singular-coble} is a normal rational surface $V^\sharp$ obtained as the quotient of a K3 surface $X^\sharp$ with one $A_1$-singularity by a nonsymplectic @{term:def:endomorphism-monoid/involution} that fixes the singular point and is otherwise free in codimension one.
+A @{term:def:singular-coble} is a normal rational surface $V^\sharp$ obtained as the quotient of a K3 surface $X^\sharp$ with one $A_1$-singularity by a nonsymplectic @{term:def:endomorphism-monoid/involution} that fixes the singular point and is otherwise @{term:def:free-module/free} in codimension one.
 The quotient has one singularity of type $\frac{1}{4}(1,1)$.
 :::
 

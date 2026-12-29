@@ -368,7 +368,7 @@ $\widehat S=(10,10,1)$ and $(10,10,0)$, respectively, the equator is a
 smooth integral affine circle and each hemisphere has twelve $I_1$
 singularities. In the Halphen case the boundary identification is the
 identity. In the Enriques case it is a half-twist; the resulting
-@{term:def:endomorphism-monoid/involution} is free and its quotient base is $\mathbb{RP}^2$.
+@{term:def:endomorphism-monoid/involution} is @{term:def:free-group-action/free} and its quotient base is $\mathbb{RP}^2$.
 
 The half-twist has an algebraic counterpart. Let $Y$ be an index-two
 Halphen surface with multiple @{term:def:base-scheme/fiber} $2D$, and put
@@ -388,8 +388,8 @@ $$
 \langle v+d,2d\rangle\cong U(2).
 $$
 The invariant Picard @{term:def:lattice/lattice} of a generic smoothing is therefore
-$E_8(2)\oplus U(2)$, and the free @{term:def:endomorphism-monoid/involution} extends to that smoothing.
-On the integral affine base, an even equatorial @{term:def:lattice/lattice} length permits
+$E_8(2)\oplus U(2)$, and the @{term:def:free-group-action/free} @{term:def:endomorphism-monoid/involution} extends to that smoothing.
+On the integral affine base, an [even]{.other-sense} equatorial @{term:def:lattice/lattice} length permits
 the half-twist to preserve the marking; replacing $L$ by $2L$ achieves
 this condition [@AE22, §8E].
 

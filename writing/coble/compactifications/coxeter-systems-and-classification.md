@@ -10,7 +10,7 @@ Simple roots are negative-definite directions of @{term:not:lattice-basic-invari
 ::: {.definition #def:coxeter-matrix title="Coxeter matrices" defines="Coxeter matrix; coxeter-matrices|Coxeter matrices"}
 
 Let $S$ be a finite set.
-A @{term:def:coxeter-matrix} on $S$ is a symmetric matrix $M = (m_{st})_{s,t\in S}$ with
+A @{term:def:coxeter-matrix} on $S$ is a @{term:def:form-axioms/symmetric} matrix $M = (m_{st})_{s,t\in S}$ with
 $$
 m_{ss} = 1,
 \qquad
@@ -54,7 +54,7 @@ For $m=3$, the roots of $A_2$ meet at angle $2\pi/3$, while their perpendicular 
 ::: {.definition #def:coxeter-gram-form title="The Gram form of a Coxeter matrix" defines="Gram form; g-m|$G(M)$; gram-forms|Gram forms"}
 
 Let $M$ be a @{term:def:coxeter-matrix} on $S$.
-The @{term:def:coxeter-gram-form} of $M$ is the symmetric bilinear form $G(M)$ on the real vector space $\RR^S$ with @{term:def:based-module} $\theset{\alpha_s}_{s\in S}$ determined by
+The @{term:def:coxeter-gram-form} of $M$ is the @{term:def:form-axioms/symmetric} bilinear form $G(M)$ on the real vector space $\RR^S$ with @{term:def:based-module} $\theset{\alpha_s}_{s\in S}$ determined by
 $$
 G(M)_{st} \definedas \beta(\alpha_s,\alpha_t) = 2\cos\!\qty{\frac{\pi}{m_{st}}}
 ,
@@ -114,12 +114,12 @@ An irreducible @{term:def:coxeter-group/coxeter-system} is @{term:def:coxeter-sy
 :::
 
 ::: {.definition #def:euclidean-coxeter-system title="Euclidean Coxeter systems" defines="euclidean Coxeter system; parabolic Coxeter system; euclidean|euclidean; parabolic|parabolic"}
-An irreducible @{term:def:coxeter-group/coxeter-system} is @{term:def:euclidean-coxeter-system/euclidean}, also called @{term:def:euclidean-coxeter-system/parabolic}, if its @{term:def:coxeter-gram-form} is negative semidefinite with one-dimensional radical.
+An irreducible @{term:def:coxeter-group/coxeter-system} is @{term:def:euclidean-coxeter-system/euclidean}, also called @{term:def:euclidean-coxeter-system/parabolic}, if its @{term:def:coxeter-gram-form} is negative semidefinite with one-dimensional @{term:def:two-witnesses}.
 :::
 
 The @{term:def:definiteness/lorentzian-signature} condition on an irreducible @{term:def:coxeter-group/coxeter-system} of @{term:def:coxeter-group/rank} $n$ is $\operatorname{sig}(\RR^S,G)=(1,n-1,0)$. The more restrictive definition of a @{term:def:hyperbolic-coxeter/hyperbolic-coxeter-system}, which imposes a condition on its chamber, is @def:hyperbolic-coxeter. A form with at least two positive directions satisfies none of the spherical, euclidean, or @{term:def:definiteness/lorentzian-signature} conditions.
 
-For subdiagrams, @def:elliptic-subdiagram specifies the terminology for the corresponding conditions. If a @{term:def:elliptic-subdiagram/parabolic-subdiagram} has $k$ vertices in $c$ connected components, its Gram matrix is the direct sum of the component matrices. The radical therefore has dimension $c$, and the @{term:def:coxeter-group/rank} is $k-c$.
+For subdiagrams, @def:elliptic-subdiagram specifies the terminology for the corresponding conditions. If a @{term:def:elliptic-subdiagram/parabolic-subdiagram} has $k$ vertices in $c$ connected components, its Gram matrix is the direct sum of the component matrices. The @{term:def:two-witnesses} therefore has dimension $c$, and the @{term:def:coxeter-group/rank} is $k-c$.
 
 ::: {.proposition #prop:coxeter-type-signature title="The three types by signature"}
 
@@ -195,7 +195,7 @@ Each $\Sigma_{I_j}$ is euclidean because $\Sigma_I$ is parabolic (@def:elliptic-
 
 ::: {.proposition #prop:signature-under-restriction title="Restriction cannot increase the positive index"}
 
-Let $\beta$ be a symmetric bilinear form on a finite-dimensional real vector space $V$, write $n_\pm(\beta)$ for its numbers of positive and negative squares, and let $V'\leq V$ be a subspace of codimension $c$.
+Let $\beta$ be a @{term:def:form-axioms/symmetric} bilinear form on a finite-dimensional real vector space $V$, write $n_\pm(\beta)$ for its numbers of positive and negative squares, and let $V'\leq V$ be a subspace of codimension $c$.
 Then
 $$
 n_+(\beta) - c \;\leq\; n_+\!\qty{\restrictionof{\beta}{V'}} \;\leq\; n_+(\beta)
@@ -330,7 +330,7 @@ A @{term:def:coxeter-matrix} $M$ on $S$ is @{term:def:crystallographic-coxeter/c
 
 Let $M$ be a @{term:def:coxeter-matrix} on $S$, and let $W(M)$ act on $\RR^S$ by the @{term:def:reflection-in-a-vector/reflections} $s_{\alpha_s}$ of @def:coxeter-gram-form.
 If the @{term:def:coxeter-diagram} $\Sigma(M)$ contains no circuit, then $W(M)$ @{term:def:group-orbit/preserves} a @{term:def:lattice/lattice} of full @{term:def:coxeter-group/rank} in $\RR^S$ if and only if $M$ is crystallographic.
-In general, $W(M)$ @{term:def:group-orbit/preserves} a @{term:def:lattice/lattice} of full @{term:def:coxeter-group/rank} in $\RR^S$ if and only if $M$ is crystallographic and every circuit in $\Sigma(M)$ has an even number of edges labelled $4$ and an even number of edges labelled $6$ [@Hum90, §6.6, Proposition].
+In general, $W(M)$ @{term:def:group-orbit/preserves} a @{term:def:lattice/lattice} of full @{term:def:coxeter-group/rank} in $\RR^S$ if and only if $M$ is crystallographic and every circuit in $\Sigma(M)$ has an [even]{.other-sense} number of edges labelled $4$ and an [even]{.other-sense} number of edges labelled $6$ [@Hum90, §6.6, Proposition].
 :::
 
 ::: {.proof}
@@ -368,7 +368,7 @@ the smallest field over which the @{term:def:coxeter-gram-form} $G(M)$ is define
 
 ::: {.proposition #prop:coxeter-base-field-degree title="Degree of the field of definition"}
 
-For an integer $m\geq 2$ one has $2\cos(\pi/m) = \zeta_{2m} + \inverseof{\zeta_{2m}}$ for $\zeta_{2m}=\exp(\pi i/m)$, so $\QQ(2\cos(\pi/m))$ is the maximal totally real subfield of $\QQ(\zeta_{2m})$ and
+For an integer $m\geq 2$ one has $2\cos(\pi/m) = \zeta_{2m} + \inverseof{\zeta_{2m}}$ for $\zeta_{2m}=\exp(\pi i/m)$, so $\QQ(2\cos(\pi/m))$ is the [maximal]{.other-sense} totally real subfield of $\QQ(\zeta_{2m})$ and
 $$
 \bqty{\QQ\!\qty{2\cos(\pi/m)} : \QQ} = \tfrac12\,\#\unitsof{(\ZZ/2m\ZZ)}
 .
@@ -382,9 +382,9 @@ Choose $\zeta=\zeta_{2m}=\exp(\pi i/m)$. Then $\zeta+\zeta^{-1}=2\cos(\pi/m)$. C
 $$
 T^2-(\zeta+\zeta^{-1})T+1=0
 $$
-over $\QQ(\zeta+\zeta^{-1})$. Since $m\ge2$, $\zeta$ is nonreal, whereas this latter field is real. The extension therefore has degree two, and $\QQ(\zeta+\zeta^{-1})$ is the fixed field of conjugation. Every conjugate of $\zeta+\zeta^{-1}$ has the form $\zeta^a+\zeta^{-a}$ and is real, so this is the maximal totally real subfield. Its degree is $\varphi(2m)/2$.
+over $\QQ(\zeta+\zeta^{-1})$. Since $m\ge2$, $\zeta$ is nonreal, whereas this latter field is real. The extension therefore has degree two, and $\QQ(\zeta+\zeta^{-1})$ is the fixed field of conjugation. Every conjugate of $\zeta+\zeta^{-1}$ has the form $\zeta^a+\zeta^{-a}$ and is real, so this is the [maximal]{.other-sense} totally real subfield. Its degree is $\varphi(2m)/2$.
 
-For even $n\ge4$, the equality $\varphi(n)=2$ holds exactly for $n=4,6$. Indeed, every prime $p\mid n$ has $p-1\mid\varphi(n)$, so $p\in\{2,3\}$. Writing $n=2^a3^b$ with $a\ge1$, Euler's formula gives $\varphi(n)=2^{a-1}$ if $b=0$, and $\varphi(n)=2^a3^{b-1}$ if $b\ge1$. These equal two only for $(a,b)=(2,0)$ and $(1,1)$. Thus the finite orders giving rational Gram entries are $m=2,3$, with entries $0,1$. The order $m=\infty$ contributes the entry $2$ of @def:coxeter-gram-form. This proves the criterion for $K(M)=\QQ$.
+For [even]{.other-sense} $n\ge4$, the equality $\varphi(n)=2$ holds exactly for $n=4,6$. Indeed, every prime $p\mid n$ has $p-1\mid\varphi(n)$, so $p\in\{2,3\}$. Writing $n=2^a3^b$ with $a\ge1$, Euler's formula gives $\varphi(n)=2^{a-1}$ if $b=0$, and $\varphi(n)=2^a3^{b-1}$ if $b\ge1$. These equal two only for $(a,b)=(2,0)$ and $(1,1)$. Thus the finite orders giving rational Gram entries are $m=2,3$, with entries $0,1$. The order $m=\infty$ contributes the entry $2$ of @def:coxeter-gram-form. This proves the criterion for $K(M)=\QQ$.
 :::
 
 ::: {.proposition #prop:gram-form-integrality title="When the Gram form is integral"}
@@ -417,7 +417,7 @@ For $m = 8$ the base field is $\QQ(\sqrt{2+\sqrt2})$, of degree $4$ over $\QQ$ b
 ::: {.example #ex:galois-conjugate-gram-form title="Galois conjugates of a Gram form"}
 
 Let $M$ be a @{term:def:coxeter-matrix} with base field $K = K(M)$, a totally real number field, and let $\sigma\in\gal(K/\QQ)$.
-Applying $\sigma$ entrywise to $G(M)$ produces a symmetric $K$-valued form $\sigma(G(M))$ with the same diagonal $-2$.
+Applying $\sigma$ entrywise to $G(M)$ produces a @{term:def:form-axioms/symmetric} $K$-valued form $\sigma(G(M))$ with the same diagonal $-2$.
 It has the same @{term:def:coxeter-group/rank} as $G(M)$, because $\sigma$ maps each minor of $G(M)$ to the corresponding minor of $\sigma(G(M))$ and maps only $0$ to $0$.
 Its @{term:def:signature} can differ from that of $G(M)$.
 Let $M$ be the rank-three @{term:def:coxeter-matrix} with $m_{12} = 2$, $m_{13} = 3$, $m_{23} = 8$, so that, with $c \definedas 2\cos(\pi/8) = \sqrt{2+\sqrt2}$,
@@ -428,7 +428,7 @@ G(M) = \begin{pmatrix} -2 & 0 & 1 \\ 0 & -2 & c \\ 1 & c & -2 \end{pmatrix},
 .
 $$
 The base field is $K = \QQ(\sqrt{2+\sqrt2})$, which contains $\sqrt2 = c^2 - 2$, and there is $\sigma\in\gal(K/\QQ)$ with $\sigma(c) = \sqrt{2-\sqrt2}$, so $\sigma(\sqrt2) = -\sqrt2$.
-Both forms are nondegenerate, and on the span of the first two @{term:def:based-module} vectors both restrict to $\operatorname{diag}(-2,-2)$, so each has a @{term:def:definiteness/negative-definite} subspace of dimension $2$.
+Both forms are @{term:def:polarization/nondegenerate}, and on the span of the first two @{term:def:based-module} vectors both restrict to $\operatorname{diag}(-2,-2)$, so each has a @{term:def:definiteness/negative-definite} subspace of dimension $2$.
 By @thm:sylvester each form has an @{term:def:orthogonal-complement/orthogonal} @{term:def:based-module}, in which its Gram matrix is $\operatorname{diag}(d_1,d_2,d_3)$, and $d_1d_2d_3$ differs from the determinant in the original @{term:def:based-module} by the square of a nonzero real number, so it has the same sign.
 Since $\det G(M) > 0$ and at least two of the $d_i$ are negative, exactly two are, and $G(M)$ has @{term:def:signature} $(1,2)$; its @{term:def:coxeter-gram-form} is Lorentzian in the sense of @def:definiteness.
 Since $\det\sigma(G(M)) = 2\sigma(c)^2 - 6 = -2 - 2\sqrt2 < 0$, all three $d_i$ are negative, and $\sigma(G(M))$ is @{term:def:definiteness/negative-definite}.

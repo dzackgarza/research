@@ -239,7 +239,7 @@ $$
 $$
 Then $\beta\mapsto\beta^{\sharp}$ is a bijection from the bilinear forms of degree $n$ on $C$ to the @{term:def:chain-complexes/chain-maps} $C\to C^{n-*}$.
 
-The nondegeneracy condition for this strict form is that $\beta^\sharp$ be a chain homotopy equivalence (@def:chain-homotopy-equivalence). A Poincaré complex in @def:poincare-complex additionally includes its specified symmetric or quadratic structure; the leading equivalence alone does not supply those coherence data.
+The nondegeneracy condition for this strict form is that $\beta^\sharp$ be a chain homotopy equivalence (@def:chain-homotopy-equivalence). A Poincaré complex in @def:poincare-complex additionally includes its specified @{term:def:complex-form/symmetric} or quadratic structure; the leading equivalence alone does not supply those coherence data.
 :::
 
 ::: {.proof}
@@ -314,7 +314,7 @@ Let $C\in\mathbf{Ch}(R\text{-}\mathbf{Mod})$ and let $n=2m$.
 $$
 \bar\beta_{m,m}(\eta,\xi)=(-1)^m\,\bar\beta_{m,m}(\xi,\eta),
 $$
-so that pairing is symmetric for even $m$ and @{term:def:skew-symmetric-form/skew-symmetric} for odd $m$.
+so that pairing is @{term:def:form-axioms/symmetric} for [even]{.other-sense} $m$ and @{term:def:skew-symmetric-form/skew-symmetric} for [odd]{.other-sense} $m$.
 :::
 
 ::: {.proof}
@@ -339,9 +339,9 @@ $$
 \xrightarrow{\ \epsilon\ }M\too0
 $$
 is @{term:def:exact-complex/exact}.
-It is a @{term:def:resolution/projective-resolution} if every $P_i$ is @{term:def:projective-module/projective} and a @{term:def:resolution/free-resolution} if every $P_i$ is free (@def:free-module) [@Wei94, Def. 2.2.4].
+It is a @{term:def:resolution/projective-resolution} if every $P_i$ is @{term:def:projective-module/projective} and a @{term:def:resolution/free-resolution} if every $P_i$ is @{term:def:free-module/free} (see [@Wei94, Def. 2.2.4]).
 Every $R$-module has a @{term:def:resolution/projective-resolution}, and every object of an @{term:def:abelian-category} with enough projectives has one [@Wei94, Lem. 2.2.5].
-A @{term:def:resolution/projective-resolution} of $M$ is a cofibrant replacement of $M$ in the projective model structure on bounded-below complexes. For modules, the free-on-sets cotriple of @def:comonad-resolution produces an ordinary free resolution [@Wei94, 8.6.14]; the relative bar cotriple of [@Wei94, 8.6.12] gives an exact resolution whose terms need not be projective.
+A @{term:def:resolution/projective-resolution} of $M$ is a cofibrant replacement of $M$ in the projective model structure on bounded-below complexes. For modules, the free-on-sets cotriple of @def:comonad-resolution produces an [ordinary]{.other-sense} free resolution [@Wei94, 8.6.14]; the relative bar cotriple of [@Wei94, 8.6.12] gives an exact resolution whose terms need not be projective.
 :::
 
 ::: {.theorem #thm:resolution-comparison title="Comparison of resolutions"}
@@ -367,13 +367,13 @@ $$
 be a @{term:def:resolution/free-resolution} of an $R$-module $M$, so that $\coker\varphi_1=M$.
 The @{term:def:syzygy} of $M$ is $\im\varphi_i$ [@Eis95, §1.10].
 
-A surjection $F_0\twoheadrightarrow M$ determines its @{term:def:kernel-cokernel}; a free (@def:free-module) module surjecting onto that @{term:def:kernel-cokernel} is a further choice, and the resolution records the whole sequence of such choices together with the chosen @{term:def:generating-frame/generating-family} of each syzygy module.
+A surjection $F_0\twoheadrightarrow M$ determines its @{term:def:kernel-cokernel}; a @{term:def:free-module/free} module surjecting onto that @{term:def:kernel-cokernel} is a further choice, and the resolution records the whole sequence of such choices together with the chosen @{term:def:generating-frame/generating-family} of each syzygy module.
 :::
 
 ::: {.theorem #thm:hilbert-syzygy title="The Hilbert syzygy theorem"}
 
 Let $k$ be a field and $R=k[x_1,\dots,x_r]$.
-Every @{term:def:module-subcategories} graded $R$-module has a graded @{term:def:resolution/free-resolution} of length at most $r$ by finitely generated free (@def:free-module) modules [@Eis95, Thm. 1.13].
+Every @{term:def:module-subcategories} graded $R$-module has a graded @{term:def:resolution/free-resolution} of length at most $r$ by finitely generated @{term:def:free-module/free} modules [@Eis95, Thm. 1.13].
 :::
 
 ::: {.proof}
@@ -392,21 +392,21 @@ A @{term:def:resolution/free-resolution} $F$ of $M$ is @{term:def:minimal-resolu
 
 ::: {.theorem #thm:minimal-free-resolution-existence-splitting title="Existence, uniqueness, and splitting of finite-term minimal free resolutions"}
 
-Let $(R,\mathfrak m)$ be a commutative Noetherian local ring and $M$ a @{term:def:module-subcategories} $R$-module. There exists a @{term:def:minimal-resolution} $F\to M$ with every $F_i$ finite free. More generally, the construction works over an arbitrary commutative local ring whenever $M$ and all successive @{term:def:kernel-cokernel/kernels} in the construction are @{term:def:module-subcategories}.
+Let $(R,\mathfrak m)$ be a commutative Noetherian local ring and $M$ a @{term:def:module-subcategories} $R$-module. There exists a @{term:def:minimal-resolution} $F\to M$ with every $F_i$ finite @{term:def:free-module/free}. More generally, the construction works over an arbitrary commutative local ring whenever $M$ and all successive @{term:def:kernel-cokernel/kernels} in the construction are @{term:def:module-subcategories}.
 
 The same existence statement holds in the graded category when $R$ is a Noetherian nonnegatively graded commutative $k$-algebra, $R_0=k$ is a field, $\mathfrak m=R_{>0}$, and $M$ is @{term:def:module-subcategories} as a graded module.
 
-In either the local or graded setting, if $M$ admits a degreewise finite free minimal resolution $F\to M$, then every @{term:def:resolution/free-resolution} $G\to M$ (with no finite-rank requirement on $G_i$) is isomorphic, as an augmented complex, to $F\oplus C$, where $C$ is a contractible complex of @{term:def:free-module/free-modules} resolving zero. Every @{term:def:minimal-resolution} is therefore isomorphic to $F$. This is the conditional splitting principle of [@Eis95, Thm. 20.2, p. 491]; the finiteness condition on $F_i$ is part of the argument.
+In either the local or graded setting, if $M$ admits a degreewise finite @{term:def:free-module/free} minimal resolution $F\to M$, then every @{term:def:resolution/free-resolution} $G\to M$ (with no finite-rank requirement on $G_i$) is isomorphic, as an augmented complex, to $F\oplus C$, where $C$ is a contractible complex of @{term:def:free-module/free-modules} resolving zero. Every @{term:def:minimal-resolution} is therefore isomorphic to $F$. This is the conditional splitting principle of [@Eis95, Thm. 20.2, p. 491]; the finiteness condition on $F_i$ is part of the argument.
 
 :::
 
 ::: {.proof}
 
-Write $K_0=M$. In the local case, choose lifts of a @{term:def:based-module} of the finite-dimensional residue vector space $K_i/\mathfrak m K_i$ and let $F_i\to K_i$ be the map from the @{term:def:free-module} on those lifts. Nakayama's lemma ([@stacks-00DV]) proves that the map is onto when $K_i$ is @{term:def:module-subcategories}. Since the induced residue-space map is an @{term:def:isomorphism-of-objects/isomorphism}, its @{term:def:kernel-cokernel} $K_{i+1}$ is contained in $\mathfrak m F_i$. Noetherianity ensures that $K_{i+1}$ is @{term:def:module-subcategories}. Iterating, and composing $F_{i+1}\to K_{i+1}$ with the inclusion in $F_i$, gives the required exact minimal complex. The same induction proves the stated more general sufficient condition. In the graded case choose homogeneous residue-space bases and give each free generator the degree of its lift. Each finite graded module over a nonnegatively graded ring is bounded below in internal degree; if a bounded-below graded module $N$ satisfies $N=R_{>0}N$, its least nonzero homogeneous degree would be strictly greater than itself. Thus $N=0$, giving graded Nakayama and the same induction in graded modules. Noetherianity again ensures that each @{term:def:kernel-cokernel} is finite.
+Write $K_0=M$. In the local case, choose lifts of a @{term:def:based-module} of the finite-dimensional residue vector space $K_i/\mathfrak m K_i$ and let $F_i\to K_i$ be the map from the @{term:def:free-module} on those lifts. Nakayama's lemma ([@stacks-00DV]) proves that the map is onto when $K_i$ is @{term:def:module-subcategories}. Since the induced residue-space map is an @{term:def:isomorphism-of-objects/isomorphism}, its @{term:def:kernel-cokernel} $K_{i+1}$ is contained in $\mathfrak m F_i$. Noetherianity ensures that $K_{i+1}$ is @{term:def:module-subcategories}. Iterating, and composing $F_{i+1}\to K_{i+1}$ with the inclusion in $F_i$, gives the required exact minimal complex. The same induction proves the stated more general sufficient condition. In the graded case choose homogeneous residue-space bases and give each [free]{.other-sense} generator the degree of its lift. Each finite graded module over a nonnegatively graded ring is bounded below in internal degree; if a bounded-below graded module $N$ satisfies $N=R_{>0}N$, its least nonzero homogeneous degree would be strictly greater than itself. Thus $N=0$, giving graded Nakayama and the same induction in graded modules. Noetherianity again ensures that each @{term:def:kernel-cokernel} is finite.
 
-For splitting, use @thm:resolution-comparison to choose @{term:def:chain-complexes/chain-maps} $a:F\to G$ and $b:G\to F$ lifting the identity of $M$, in the indicated category. Their composite $ba$ is chain homotopic to $\id_F$. Minimality implies $(ba)_i\equiv\id_{F_i}\pmod{\mathfrak m}$, since both terms of the homotopy formula contain a differential of $F$. In the local case the determinant of $(ba)_i$ is a unit (finite freeness is essential here). In the graded case its @{term:def:kernel-cokernel/cokernel} is a bounded-below graded module and is zero by graded Nakayama, so $(ba)_i$ is surjective; since $F_i$ is finite free, a right inverse gives a unit determinant and hence invertibility. Its inverse is graded since the map is graded and bijective. Thus $ba$ is a chain automorphism, and replacing $b$ by $(ba)^{-1}b$ makes $ba=\id_F$. In particular $a$ identifies $F$ with a direct summand complex of $G$, with complementary complex $C=\ker b$.
+For splitting, use @thm:resolution-comparison to choose @{term:def:chain-complexes/chain-maps} $a:F\to G$ and $b:G\to F$ lifting the identity of $M$, in the indicated category. Their composite $ba$ is chain homotopic to $\id_F$. Minimality implies $(ba)_i\equiv\id_{F_i}\pmod{\mathfrak m}$, since both terms of the homotopy formula contain a differential of $F$. In the local case the determinant of $(ba)_i$ is a unit (finite freeness is essential here). In the graded case its @{term:def:kernel-cokernel/cokernel} is a bounded-below graded module and is zero by graded Nakayama, so $(ba)_i$ is surjective; since $F_i$ is finite @{term:def:free-module/free}, a right inverse gives a unit determinant and hence invertibility. Its inverse is graded since the map is graded and bijective. Thus $ba$ is a chain automorphism, and replacing $b$ by $(ba)^{-1}b$ makes $ba=\id_F$. In particular $a$ identifies $F$ with a direct summand complex of $G$, with complementary complex $C=\ker b$.
 
-A split injection $F_i\to G_i$ remains injective modulo $\mathfrak m$. The @{term:def:abelian-category/images} of a finite @{term:def:based-module} of $F_i$ have finite support in a @{term:def:based-module} of $G_i$, and some square minor of size $\operatorname{rank}F_i$ is invertible modulo $\mathfrak m$. In the local case this minor has unit determinant. In the graded case choose the minor separately for each residue-space degree, with homogeneous coordinates of the same degrees as the source generators; the selected free summand then has the same multiset of generator degrees as $F_i$. Its projection matrix has determinant of degree zero, nonzero modulo $R_{>0}$, so its determinant is a unit in $k$. The projection of $a(F_i)$ to that selected free summand is therefore an @{term:def:isomorphism-of-objects/isomorphism}. In the decomposition of $G_i$ into the selected summand and the span of the remaining @{term:def:based-module} vectors, $a(F_i)$ is the graph of a linear map out of the selected summand. The quotient $G_i/a(F_i)$ is isomorphic to the span of the remaining @{term:def:based-module} vectors, so is free (graded free in the graded case). Since $C_i\simeq G_i/a(F_i)$, this proves freeness without a finite-rank assumption on $G_i$.
+A split injection $F_i\to G_i$ remains injective modulo $\mathfrak m$. The @{term:def:abelian-category/images} of a finite @{term:def:based-module} of $F_i$ have finite support in a @{term:def:based-module} of $G_i$, and some square minor of size $\operatorname{rank}F_i$ is invertible modulo $\mathfrak m$. In the local case this minor has unit determinant. In the graded case choose the minor separately for each residue-space degree, with homogeneous coordinates of the same degrees as the source generators; the selected @{term:def:free-module/free} summand then has the same multiset of generator degrees as $F_i$. Its projection matrix has determinant of degree zero, nonzero modulo $R_{>0}$, so its determinant is a unit in $k$. The projection of $a(F_i)$ to that selected @{term:def:free-module/free} summand is therefore an @{term:def:isomorphism-of-objects/isomorphism}. In the decomposition of $G_i$ into the selected summand and the span of the remaining @{term:def:based-module} vectors, $a(F_i)$ is the graph of a linear map out of the selected summand. The quotient $G_i/a(F_i)$ is isomorphic to the span of the remaining @{term:def:based-module} vectors, so is @{term:def:free-module/free} (graded @{term:def:free-module/free} in the graded case). Since $C_i\simeq G_i/a(F_i)$, this proves freeness without a finite-rank assumption on $G_i$.
 
 The augmentations of $F$ and $G$ agree under $a$, hence $C$ is exact, with zero augmentation. A bounded-below exact complex of @{term:def:projective-module/projective-modules} is contractible: writing $Z_i=\ker(d_i:C_i\to C_{i-1})$ with $C_{-1}=0$, the exact sequences $0\to Z_i\to C_i\to Z_{i-1}\to0$ split inductively starting at $Z_0=C_0$, since each previous $Z_{i-1}$ is projective and then $Z_i$ is a direct summand of $C_i$. The splittings provide the contracting homotopy; this argument also works in graded modules. Finally if $G$ is minimal, its direct summand $C$ is minimal. Exactness and minimality give $C_0=\mathfrak m C_0$, which forces $C_0=0$ because a nonzero @{term:def:free-module}, of any @{term:def:rank-of-free-module/rank}, has nonzero residue vector space. Inductively $C_{i-1}=0$ gives $C_i=\im d_{i+1}\subseteq\mathfrak m C_i$, so $C_i=0$. Thus $C=0$ and the minimal resolution is unique up to @{term:def:isomorphism-of-objects/isomorphism}.
 
@@ -419,13 +419,13 @@ $$
 R=\bigcup_{j\geq0}k[[t^{1/2^j}]],\qquad
 \mathfrak m=\bigcup_{j\geq0}t^{1/2^j}k[[t^{1/2^j}]]
 $$
-inside the union of the corresponding Laurent-series fields, with $t^{1/2^j}=(t^{1/2^{j+1}})^2$. Then $R$ is a local @{term:def:codomain-of-a-map/domain} with residue field $k$ and nonzero idempotent maximal ideal $\mathfrak m^2=\mathfrak m$. The @{term:def:cyclic-module} $k=R/\mathfrak m$ admits no minimal free resolution, even allowing infinite free @{term:def:rank-of-free-module/ranks}.
+inside the union of the corresponding Laurent-series fields, with $t^{1/2^j}=(t^{1/2^{j+1}})^2$. Then $R$ is a local @{term:def:codomain-of-a-map/domain} with residue field $k$ and nonzero idempotent [maximal]{.other-sense} ideal $\mathfrak m^2=\mathfrak m$. The @{term:def:cyclic-module} $k=R/\mathfrak m$ admits no minimal free resolution, [even]{.other-sense} allowing infinite @{term:def:free-module/free} @{term:def:rank-of-free-module/ranks}.
 
 Indeed the compatible constant-term maps have @{term:def:kernel-cokernel} $\mathfrak m$ and every element outside it is already a unit in one of the power-series rings. If $x=t^{1/2^j}u\in\mathfrak m$, it is the product of $t^{1/2^{j+1}}$ and $t^{1/2^{j+1}}u$, both in $\mathfrak m$; hence $\mathfrak m^2=\mathfrak m\ne0$. Suppose a @{term:def:minimal-resolution} $F\to k$ exists. Then
 $$
 \mathfrak m F_0\subseteq\ker\epsilon=\im d_1\subseteq\mathfrak m F_0,
 $$
-so $F_0/\mathfrak m F_0\cong k$. Since $F_0$ is free it has @{term:def:rank-of-free-module/rank} one, and under a @{term:def:based-module} whose @{term:def:abelian-category/image} in $k$ is $1$, $\epsilon:R\to k$ is the residue map. Now $d_1(F_1)=\mathfrak m$, and
+so $F_0/\mathfrak m F_0\cong k$. Since $F_0$ is @{term:def:free-module/free} it has @{term:def:rank-of-free-module/rank} one, and under a @{term:def:based-module} whose @{term:def:abelian-category/image} in $k$ is $1$, $\epsilon:R\to k$ is the residue map. Now $d_1(F_1)=\mathfrak m$, and
 $$ d_1(\mathfrak m F_1)=\mathfrak m d_1(F_1)=\mathfrak m^2=\mathfrak m. $$
 Given $x\in F_1$, choose $y\in\mathfrak m F_1$ with $d_1(y)=d_1(x)$. Then $x-y\in\ker d_1=\im d_2\subseteq\mathfrak m F_1$, so $F_1=\mathfrak m F_1$. A @{term:def:free-module} of arbitrary @{term:def:rank-of-free-module/rank} reduces to a direct sum of copies of the residue field, one per @{term:def:based-module} element; thus $F_1=0$, contrary to $d_1(F_1)=\mathfrak m\ne0$.
 

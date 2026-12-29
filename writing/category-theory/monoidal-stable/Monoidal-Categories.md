@@ -71,12 +71,12 @@ $$
 $$
 together with the hexagon [@Mac98, §VII.7 and §XI.1].
 Two composites of $\alpha,\lambda,\varrho,\gamma$, their inverses and tensor products agree when they have the same source and target and induce the same permutation of the labelled factor occurrences [@Mac98, §XI.1]. Repeated occurrences of one object retain separate labels in this condition.
-A cartesian or cocartesian monoidal structure is symmetric, with $\gamma$ the @{term:def:isomorphism-of-objects/isomorphism} commuting with the projections or injections.
+A cartesian or cocartesian monoidal structure is @{term:def:braided-symmetric/symmetric}, with $\gamma$ the @{term:def:isomorphism-of-objects/isomorphism} commuting with the projections or injections.
 :::
 
 ::: {.definition #def:closed-monoidal title="Closed structure and internal hom" defines="closed monoidal category; internal hom; dual object; internal-hom-ce95993|internal Hom; closed"}
 
-A @{term:def:monoidal-category} $V$ is @{term:def:closed-monoidal/closed} when it is symmetric and each functor $-\tensor b\colon V\to V$ has a specified right adjoint $[b,-]\colon V\to V$,
+A @{term:def:monoidal-category} $V$ is @{term:def:closed-monoidal/closed} when it is @{term:def:braided-symmetric/symmetric} and each functor $-\tensor b\colon V\to V$ has a specified right adjoint $[b,-]\colon V\to V$,
 $$
 \adj{V}{V}{-\tensor b}{[b,-]},
 \qquad
@@ -229,7 +229,7 @@ The component of $(y,x)$ is the inverse of that of $(x,y)$: their product is iso
 :::
 
 ::: {.corollary #cor:k0-multiplicative title="Multiplication on monoidal K-theory in degree zero"}
-If a second symmetric monoidal product on $S$ distributes over the first and induces a unital commutative semiring structure on $\pi_0(C)$, then $K_0(S)$ is a commutative ring under the induced multiplication.
+If a second @{term:def:braided-symmetric/symmetric} monoidal product on $S$ distributes over the first and induces a unital commutative semiring structure on $\pi_0(C)$, then $K_0(S)$ is a commutative ring under the induced multiplication.
 :::
 
 ::: {.proof}
