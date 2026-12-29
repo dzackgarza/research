@@ -60,8 +60,8 @@ For roots $h_i$, $h_j$ joined by an edge of weight $m$, $\abs{h_i\cdot h_j} = \s
 2. On the vertex set $\theset{2,\ldots,10}$ of $G_{(10,8,0)_1}$, minus the Gram matrix of the roots is $2$ times the Gram matrix of the simple roots $-(e_1+e_2), e_1-e_2, \ldots, e_7-e_8, e_8$ of $\wB_8$, whose short roots have square $1$ as in @def:root-system-Bn-Cn. So this parabolic is $\wB_8(2)$.
 3. On the vertex set $\theset{2,\ldots,9}$ of $G_{(9,9,1)_1}$, the same comparison with $\wB_7$ gives $\wB_7(2)$.
 
-Each of these matrices is positive semidefinite of rank $8$, $8$ and $7$ respectively.
-This is a computation in SageMath with exact rational arithmetic.
+Each of these matrices is positive semidefinite of @{term:def:rank-of-free-module/rank} $8$, $8$ and $7$ respectively.
+This is a computation in SageMath with exact rational [arithmetic]{.other-sense}.
 :::
 
 ## The Coble moduli space
@@ -95,7 +95,7 @@ The unique @{term:def:parabolic-subdiagram} $\wB_7(2)$ of $(9, 9, 1)_1$, corresp
 
 By @thm:coble-cusp-chamber, exactly one of the nine one-node deletions of the @{term:def:coxeter-diagram} $G_{(9, 9, 1)_1}$ is parabolic, and it has type $\tilde B_7(2)$ (@fig-coble-cusp-9-9-1-parabolics).
 So, for the @{term:def:group/group} $\Orth^+(T_\Co)$, the $0$-cusp represented by $v_0$ is incident to exactly one $1$-cusp, and its boundary @{term:def:lattice/lattice} is $(7,7,1)_0$.
-For the stable @{term:def:group/group} $\widetilde\Orth^+(T_\Co)$, the @{term:def:saturation/primitive} isotropic lines of $T_\Co$ form $527$ orbits, one for each nonzero isotropic class of $A_{T_\Co}$ (@thm:coble-zero-cusp-count(2), one orbit per class by @thm:coble-integral-lifting-fibre(1), (2)).
+For the stable @{term:def:group/group} $\widetilde\Orth^+(T_\Co)$, the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines of $T_\Co$ form $527$ @{term:def:group-orbit/orbits}, one for each nonzero @{term:def:descent-class/isotropic-class} of $A_{T_\Co}$ (@thm:coble-zero-cusp-count(2), one @{term:def:group-orbit/orbit} per class by @thm:coble-integral-lifting-fibre(1), (2)).
 At cusp $2$ of $\fentwo$, the facet of the unique white node $r_{10}$ has the nine-wall diagram $G_{(9,9,1)_1}$ with the induced bond $8-9$ double (@prop:facet-angles-aegs), and all nine white candidates of [@AEGS25, Fig. 7; @AEGS25, Fig. 8], have perpendicular @{term:def:lattice/lattice} $T_\Co$ (@prop:cusp-white-root-complements).
 
 :::
@@ -110,9 +110,9 @@ At cusp $2$ of $\fentwo$, the facet of the unique white node $r_{10}$ has the ni
 Sterk's cusp diagram for $\fentwo$.
 :::
 
-The one-cusps incident to a zero-cusp of $\fentwo$ are represented by @{term:def:parabolic-subdiagram/maximal-parabolic-subdiagrams} of the Vinberg diagram of $U\oplus E_8^2$ or $U(2)\oplus E_8^2$ that are invariant under the corresponding one of the five folding @{term:def:endomorphism-monoid/involutions}. At cusps $3$ and $5$, the diagram must also contain the roots in which the @{term:def:endomorphism-monoid/involution} includes reflections: $\alpha_{20}$ for cusp $3$, and $\alpha_1,\alpha_3,\ldots,\alpha_{15}$ for cusp $5$. Indeed, a one-cusp is an isotropic plane in the fixed @{term:def:lattice/lattice}, and an invariant maximal parabolic records its isotropic line in the boundary @{term:def:lattice/lattice} (see [@AEGS25, §3D]).
+The one-cusps incident to a zero-cusp of $\fentwo$ are represented by @{term:def:parabolic-subdiagram/maximal-parabolic-subdiagrams} of the Vinberg diagram of $U\oplus E_8^2$ or $U(2)\oplus E_8^2$ that are invariant under the corresponding one of the five folding @{term:def:endomorphism-monoid/involutions}. At cusps $3$ and $5$, the diagram must also contain the roots in which the @{term:def:endomorphism-monoid/involution} includes @{term:def:reflection-in-a-vector/reflections}: $\alpha_{20}$ for cusp $3$, and $\alpha_1,\alpha_3,\ldots,\alpha_{15}$ for cusp $5$. Indeed, a one-cusp is an @{term:def:isotropic-subspace/isotropic} plane in the fixed @{term:def:lattice/lattice}, and an invariant maximal parabolic records its @{term:def:isotropic-subspace/isotropic} line in the boundary @{term:def:lattice/lattice} (see [@AEGS25, §3D]).
 
-The blue subdiagram in each published panel is the invariant maximal parabolic; the panel label identifies the incident one-cusp, and the adjacent folded diagram gives its Enriques parabolic type. Crosses mark reflection roots. The two degree-four K3 one-cusp types $E_8D_8$ and $D_{16}$ have no symmetric maximal parabolic under these @{term:def:endomorphism-monoid/involutions}, so they have no preimage one-cusp in $\fentwo$ [@AEGS25, §3D].
+The blue subdiagram in each published panel is the invariant maximal parabolic; the panel label identifies the incident one-cusp, and the adjacent folded diagram gives its Enriques parabolic type. Crosses mark @{term:def:reflection-in-a-vector/reflection} roots. The two degree-four K3 one-cusp types $E_8D_8$ and $D_{16}$ have no symmetric maximal parabolic under these @{term:def:endomorphism-monoid/involutions}, so they have no preimage one-cusp in $\fentwo$ [@AEGS25, §3D].
 
 The invariant maximal parabolics and their folded types appear in [@AEGS25, Figure 7, p. 594] for cusp $2$ and Figure 8, p. 595 for cusps $1,3,4,5$. Their folded diagrams are computed from the root data in @prop:facet-angles-aegs.
 
@@ -174,7 +174,7 @@ with $y_3 = -(2\alpha_1+3\alpha_2+4\alpha_3+6\alpha_4+5\alpha_5+4\alpha_6+3\alph
 
 : @{term:def:isotropic-subspace/initial-isotropic-vectors} in $\fentwo$ and their divisibilities.
 
-The table represents the five classes of [@Ste91, Proposition 4.2.3, p. 16] in the basis $(a_1,\dots,a_8,e,e',f,f')$ of $\ten$, with the choices $y_3,y_4$ above. In $E_8$, these vectors have squares $-2$ and $-4$; their squares in $E_8(2)$ are therefore $-4$ and $-8$. Since $(e'+f')^2=4$ and $(2e'+f')^2=(2e+2f)^2=8$, the four vectors in rows $2$--$5$ are isotropic. For cusp $4$, Proposition 4.2.3 uses the form $e'+2f'+y_4$, whereas §4.3.8 uses $2e'+f'+y_4$. Exchanging $e'$ and $f'$ in the $U(2)$ summand identifies these representatives and their reductions. The two divisibilities and the reduction at each cusp are computed in `computations/reports/coble_672-zero-cusp-sterk-two-run.txt`.
+The table represents the five classes of [@Ste91, Proposition 4.2.3, p. 16] in the @{term:def:based-module} $(a_1,\dots,a_8,e,e',f,f')$ of $\ten$, with the choices $y_3,y_4$ above. In $E_8$, these vectors have squares $-2$ and $-4$; their squares in $E_8(2)$ are therefore $-4$ and $-8$. Since $(e'+f')^2=4$ and $(2e'+f')^2=(2e+2f)^2=8$, the four vectors in rows $2$--$5$ are @{term:def:isotropic-subspace/isotropic}. For cusp $4$, Proposition 4.2.3 uses the form $e'+2f'+y_4$, whereas §4.3.8 uses $2e'+f'+y_4$. Exchanging $e'$ and $f'$ in the $U(2)$ summand identifies these representatives and their reductions. The two divisibilities and the reduction at each cusp are computed in `computations/reports/coble_672-zero-cusp-sterk-two-run.txt`.
 :::
 
 ::: {#fig-220-cusp-diagram .figure}
@@ -185,7 +185,7 @@ The table represents the five classes of [@Ste91, Proposition 4.2.3, p. 16] in t
 Cusp diagram for $\fttz$.
 :::
 
-In @fig-220-cusp-diagram, a single arrow from a zero-cusp $[\ZZ e]$ to a one-cusp $[\Pi]$ means that the $2$-elementary discriminant ranks of $e^\perp/e$ and $\Pi^\perp/\Pi$ agree. A double arrow means that the rank drops by $2$ on passage to $\Pi^\perp/\Pi$ [@AE22, §§5C–5D]. This arrow convention records a discriminant change; Scattone's incidence multiplicity $\mu$ is defined separately in @sec-scattone-cusp-method.
+In @fig-220-cusp-diagram, a single arrow from a zero-cusp $[\ZZ e]$ to a one-cusp $[\Pi]$ means that the $2$-elementary discriminant @{term:def:rank-of-free-module/ranks} of $e^\perp/e$ and $\Pi^\perp/\Pi$ agree. A double arrow means that the @{term:def:rank-of-free-module/rank} drops by $2$ on passage to $\Pi^\perp/\Pi$ [@AE22, §§5C–5D]. This arrow convention records a discriminant change; Scattone's incidence multiplicity $\mu$ is defined separately in @sec-scattone-cusp-method.
 
 Under $\fentwo\to\fen$, cusp $1$ maps to the $E_{10}(2)$ boundary @{term:def:lattice/lattice} and cusps $2$--$5$ map to $U\oplus E_8(2)$. Under $\fentwo\to\fttz$, cusp $2$ maps to $U\oplus E_8^2$ and cusps $1,3,4,5$ map to $U(2)\oplus E_8^2$ (@cons:fen2-cusp-involutions; @ex:sterk-isotropic-divisibilities).
 
@@ -220,5 +220,5 @@ The nine one-cusps incident to the zero-cusp of the degree-four K3 moduli space.
 :::
 
 ::: {.remark #rmk:diagrams-use-the-mechanism title="Isotropic planes through a cusp"}
-For a @{term:def:saturation/primitive} isotropic line $I$, @{term:def:saturation/primitive} isotropic planes containing $I$ correspond to @{term:def:saturation/primitive} isotropic lines in $K_I=I^\perp/I$. Their $\Stab_\Gamma(I)$-equivalence classes are the orbits under the @{term:def:codomain-of-a-map/image} of $\Stab_\Gamma(I)$ in $\Orth(K_I)$. Passing to the $\Gamma$-orbit of the plane gives the map from these flag classes to the incident $1$-cusps. The cusp @{term:def:codomain-of-a-map/images} and their reflection subgroups are given in @sec-reflection-data-and-replacements.
+For a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} line $I$, @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} planes containing $I$ correspond to @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines in $K_I=I^\perp/I$. Their $\Stab_\Gamma(I)$-equivalence classes are the @{term:def:group-orbit/orbits} under the @{term:def:codomain-of-a-map/image} of $\Stab_\Gamma(I)$ in $\Orth(K_I)$. Passing to the $\Gamma$-orbit of the plane gives the map from these flag classes to the incident $1$-cusps. The cusp @{term:def:codomain-of-a-map/images} and their @{term:def:reflection-in-a-vector/reflection} subgroups are given in @sec-reflection-data-and-replacements.
 :::

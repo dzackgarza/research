@@ -4,13 +4,13 @@
 
 ::: {.definition #def:eichler-siegel title="Eichler--Siegel transvection" defines="Eichler--Siegel transvection; eichler--siegel-transvections|Eichler--Siegel transvections"}
 
-Let $L$ be a nondegenerate symmetric @{term:def:lattice/lattice}, let $e\in L_\QQ$ be an @{term:def:orthogonal-complement/isotropic} vector, and let $a\in \generators{e}^{\perp L_\QQ}$ be a vector orthogonal to $e$, i.e. $ae = 0$.
+Let $L$ be a nondegenerate symmetric @{term:def:lattice/lattice}, let $e\in L_\QQ$ be an @{term:def:orthogonal-complement/isotropic} vector, and let $a\in \generators{e}^{\perp L_\QQ}$ be a vector @{term:def:orthogonal-complement/orthogonal} to $e$, i.e. $ae = 0$.
 The @{term:def:eichler-siegel} associated to the pair $(e, a)$ is the isometry $E_{e, a}\in\Orth(L_\QQ)$ defined by
 $$
 E_{e, a}(v) = v + (ev)\,a - \qty{av + \tfrac{1}{2}(aa)(ev)}e
 .
 $$
-If $a$ is itself isotropic this simplifies to
+If $a$ is itself @{term:def:isotropic-subspace/isotropic} this simplifies to
 $$
 E_{e, a}(v) = v + (ev)\,a - (av)\,e
 .
@@ -38,7 +38,7 @@ On an @{term:def:even-lattice} every $a\in L$ has even square (@def:even-lattice
 
 ::: {.proposition #prop:eichler-integrality-criterion title="When an Eichler--Siegel transvection is integral"}
 
-Let $L$ be a nondegenerate symmetric integral @{term:def:lattice/lattice}, $e\in L$ isotropic, and $a\in L\cap\generators{e}^{\perp L}$. If $a^2\in2\ZZ$, then $E_{e,a}\in\Orth(L)$. If additionally $e$ is @{term:def:saturation/primitive} with $\divisibility_L(e)=1$, then
+Let $L$ be a nondegenerate symmetric integral @{term:def:lattice/lattice}, $e\in L$ @{term:def:isotropic-subspace/isotropic}, and $a\in L\cap\generators{e}^{\perp L}$. If $a^2\in2\ZZ$, then $E_{e,a}\in\Orth(L)$. If additionally $e$ is @{term:def:saturation/primitive} with $\divisibility_L(e)=1$, then
 $$
 E_{e,a}\in\Orth(L)
 \iff
@@ -90,16 +90,16 @@ $$
 \widetilde{\SO}^+(L)
 $$
 with $\tau(v_1)=v_2$.
-The converse follows because every element of $\widetilde{\SO}^+(L)$ preserves the @{term:not:lattice-basic-invariants} and acts trivially on $A_L$.
+The converse follows because every element of $\widetilde{\SO}^+(L)$ @{term:def:group-orbit/preserves} the @{term:not:lattice-basic-invariants} and acts trivially on $A_L$.
 :::
 
 ::: {.example #ex:eichler-criterion-fails-odd title="The Eichler criterion fails on an odd unimodular lattice"}
 
-Let $L = U\perp U_1\perp\ZZ a$ with $a^2 = -1$, of signature $(2,3)$, let $e,f$ be the hyperbolic basis of the first plane $U$, and let $e_1,f_1$ be that of $U_1$.
+Let $L = U\perp U_1\perp\ZZ a$ with $a^2 = -1$, of @{term:def:signature} $(2,3)$, let $e,f$ be the hyperbolic basis of the first plane $U$, and let $e_1,f_1$ be that of $U_1$.
 Put $v \definedas a$ and $w \definedas a+e$.
-Both are @{term:def:saturation/primitive} of norm $-1$ and of divisibility $1$, and $L$ is unimodular, so $A_L = 0$ and $v^* = w^*$: the two vectors satisfy the hypotheses of @thm:eichler-criterion other than evenness.
+Both are @{term:def:saturation/primitive} of @{term:not:lattice-basic-invariants} $-1$ and of divisibility $1$, and $L$ is unimodular, so $A_L = 0$ and $v^* = w^*$: the two vectors satisfy the hypotheses of @thm:eichler-criterion other than evenness.
 Nevertheless no isometry of $L$ carries $v$ to $w$.
-An isometry preserves the *characteristic* property $(x,y)\equiv y^2\pmod 2$ for all $y\in L$.
+An isometry @{term:def:group-orbit/preserves} the *characteristic* property $(x,y)\equiv y^2\pmod 2$ for all $y\in L$.
 For $y = me+nf+m'e_1+n'f_1+ta$ one has $(v,y) = -t\equiv -t^2 = y^2\pmod 2$, so $v$ is characteristic, while $(w,f) = 1$ and $f^2 = 0$, so $w$ is not.
 Hence $v$ and $w$ lie in different $\Orth(L)$-orbits.
 :::
@@ -160,6 +160,6 @@ and all remaining pairings of distinct @{term:def:based-module} vectors vanish, 
 Moreover $b_{\det}(X,X)=2\det X$, hence the matrix @{term:def:lattice/lattice} is even (@def:even-bilinear-form).
 
 For $A,B\in\SL_2(\bZ)$,
-$\det(AXB^{-1})=\det X$, so this action preserves $b_{\det}$.
+$\det(AXB^{-1})=\det X$, so this action @{term:def:group-orbit/preserves} $b_{\det}$.
 Under $\phi$, the @{term:def:eichler-siegel/eichler--siegel-transvections} generate exactly this @{term:def:codomain-of-a-map/image} (see [@GHS08, Lem. 3.2]).
 :::

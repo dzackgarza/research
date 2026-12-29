@@ -38,7 +38,7 @@ $$
 \mu(e,x)=x=\mu(x,e)
 $$
 for every $x\in X$.
-A @{term:def:semigroup-monoid/monoid-homomorphism} preserves both $\mu$ and $e$.
+A @{term:def:semigroup-monoid/monoid-homomorphism} [preserves]{.other-sense} both $\mu$ and $e$.
 
 The functor $\mathbf{Mon}\to\mathbf{Semigrp}$ is faithful and is not full: a semigroup homomorphism between monoids need not preserve the unit.
 :::
@@ -63,7 +63,7 @@ $$
 (R,0,1,+,-,\cdot)
 $$
 such that $(R,0,+,-)$ is an abelian @{term:def:group/group}, $(R,1,\cdot)$ is a monoid, and multiplication distributes over addition.
-A ring homomorphism preserves $0$, $1$, addition, negation, and multiplication.
+A ring homomorphism [preserves]{.other-sense} $0$, $1$, addition, negation, and multiplication.
 A commutative ring also satisfies $xy=yx$.
 :::
 

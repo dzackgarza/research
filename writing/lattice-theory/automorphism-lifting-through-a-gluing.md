@@ -32,7 +32,7 @@ L \arrow[r] \arrow[d,two heads,"c"'] & (M\perp N)^\# \arrow[d,two heads,"\pi_{M\
 H \arrow[r,hook,"U_{\mathrm{mod}}(h)"'] & A_{M\perp N}^\sharp
 \end{tikzcd}
 
-The @{term:def:gluing-datum-of-a-pair} is the isotropic subobject $h$ of $A_{M\perp N}$, whose value module is $W_b(M\perp N)$ of @def:discriminant.
+The @{term:def:gluing-datum-of-a-pair} is the @{term:def:orthogonal-complement/isotropic} subobject $h$ of $A_{M\perp N}$, whose value module is $W_b(M\perp N)$ of @def:discriminant.
 
 If $L,M,N$ are even, $h$ refines to
 $h_q\colon(H,0)\injects A_{M\perp N,q}$
@@ -72,7 +72,7 @@ $$
 be the discriminant quotient @{term:def:cells/morphism}.
 By @def:gluing-datum-of-a-pair, $L$ is the inverse image under $\pi$ of the subobject $h\colon(H,0)\injects A_{M\perp N}$.
 The automorphism induced by $\psi_\QQ$ on the @{term:def:codomain-of-a-map/target} of $\pi$ is $U_{\mathrm{mod}}(\bar\psi)$.
-Hence $\psi_\QQ$ preserves $L$ exactly when $\bar\psi$ preserves the subobject $h$, which is equivalent to the existence of the automorphism $u$ in the commuting square above.
+Hence $\psi_\QQ$ @{term:def:group-orbit/preserves} $L$ exactly when $\bar\psi$ @{term:def:group-orbit/preserves} the subobject $h$, which is equivalent to the existence of the automorphism $u$ in the commuting square above.
 In that case $\restrictionof{\psi_\QQ}{L}$ is the required isometry.
 :::
 
@@ -82,7 +82,7 @@ With the notation of @thm:automorphism-lifting-criterion, fix $\varphi_N=\id_N$ 
 $\Gamma\injects\Orth(M)$ be a subgroup @{term:def:cells/morphism}.
 Let $\Stab_{\Orth(A_M)}(h)\injects\Orth(A_M)$ be the @{term:def:group-orbit/stabilizer} of the bilinear gluing subobject
 $h\colon(H,0)\injects A_{M\perp N}$ under the action through the first summand of the common-value isometry of @prop:discriminant-orthogonal-sum.
-The stabilizer $\Stab_\Gamma(h)$ is the pullback in $\mathbf{Grp}$
+The @{term:def:group-orbit/stabilizer} $\Stab_\Gamma(h)$ is the pullback in $\mathbf{Grp}$
 
 \begin{tikzcd}
 \Stab_\Gamma(h) \arrow[r] \arrow[d] & \Gamma \arrow[d,"\rho_M|_\Gamma"] \\
@@ -119,12 +119,12 @@ Let $L$ be a nondegenerate integral @{term:def:lattice/lattice}, $v\in L$ with $
 
 ::: {.proof}
 
-Choose a basis of $L$ and let $P$ have columns $v$ followed by a basis of $K$. The orthogonal decomposition $L_\QQ=\QQ v\perp K_\QQ$ makes $P$ invertible over $\QQ$. The inclusion $dL\subseteq\ZZ v\oplus K$ is equivalent to integrality of $dP^{-1}$. The unique rational extension has matrix
+Choose a @{term:def:based-module} of $L$ and let $P$ have columns $v$ followed by a @{term:def:based-module} of $K$. The @{term:def:orthogonal-sum/orthogonal} decomposition $L_\QQ=\QQ v\perp K_\QQ$ makes $P$ invertible over $\QQ$. The inclusion $dL\subseteq\ZZ v\oplus K$ is equivalent to integrality of $dP^{-1}$. The unique rational extension has matrix
 $$
 P\operatorname{diag}(1,F)P^{-1}
 =I+P\operatorname{diag}\!\qty{0,\frac{F-I}{d}}(dP^{-1}).
 $$
-Both this matrix and the one obtained from $F^{-1}$ are integral, so the extension preserves $L$. The level can be read from the largest invariant factor of $P$.
+Both this matrix and the one obtained from $F^{-1}$ are integral, so the extension @{term:def:group-orbit/preserves} $L$. The level can be read from the largest invariant factor of $P$.
 :::
 
 ::: {.example #ex:hyperbolic-plane-gluing-extension title="A complement isometry that fails to extend over the hyperbolic plane"}
@@ -182,5 +182,5 @@ If $L,M,N$ are even, $\gamma$ refines to an isometry $\gamma_q\colon A_{M,q}\iso
 ::: {.proof}
 
 Unimodularity of $L$ forces $H_M = A_M$ and $H_N = A_N$ in @cons:embedding-gluing-data, so $H$ is the graph $\theset{(x, \gamma x) \mid x\in A_M}$ of the isometry $\gamma\colon A_M\isoto A_N(-1)$.
-A pair preserves that graph exactly when $\bar{\varphi}_N(\gamma x)=\gamma(\bar{\varphi}_M x)$ for every $x$, which is the displayed identity.
+A pair @{term:def:group-orbit/preserves} that graph exactly when $\bar{\varphi}_N(\gamma x)=\gamma(\bar{\varphi}_M x)$ for every $x$, which is the displayed identity.
 :::

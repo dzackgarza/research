@@ -2,7 +2,7 @@
 
 ::: {#rmk:coxeter-sign-convention .remark title="Sign convention"}
 
-Simple roots are negative-definite directions of norm $-2$, following the algebraic-geometry convention of @def:root-lattice, so a spherical @{term:def:coxeter-group/coxeter-system} has a negative definite Gram form (@def:coxeter-gram-form).
+Simple roots are negative-definite directions of @{term:not:lattice-basic-invariants} $-2$, following the algebraic-geometry convention of @def:root-lattice, so a spherical @{term:def:coxeter-group/coxeter-system} has a negative definite Gram form (@def:coxeter-gram-form).
 :::
 
 ## Coxeter matrices and their Gram forms
@@ -47,7 +47,7 @@ The rank-two case is visible in the elementary chamber of angle $\pi/m$:
 
 ![Two reflecting lines bound a chamber of angle $\pi/m$.](/rendered/chamber_pi_m.png){#fig-coxeter-rank-two-chamber}
 
-For $m=3$, the roots of $A_2$ meet at angle $2\pi/3$, while their perpendicular mirrors bound a chamber of angle $\pi/3$:
+For $m=3$, the roots of $A_2$ meet at angle $2\pi/3$, while their perpendicular @{term:not:hyperbolic-polytope-setting/mirrors} bound a chamber of angle $\pi/3$:
 
 ![The simple roots and reflecting mirrors of $A_2$.](/rendered/A2RootSystem.png){#fig-coxeter-a2-roots-mirrors}
 
@@ -63,17 +63,17 @@ read on the diagonal as $G(M)_{ss} = 2\cos\pi = -2$, and as $G(M)_{st} = 2$ when
 :::
 
 ::: {.theorem #thm:coxeter-geometric-representation title="The faithful geometric representation"}
-For a @{term:def:coxeter-matrix} $M$, the reflections $s_{\alpha_s}(x)=x+G(M)(x,\alpha_s)\alpha_s$ preserve $G(M)$, and $s\mapsto s_{\alpha_s}$ extends to an @{term:def:injective-map/injective} homomorphism from the @{term:def:coxeter-group} $W(M)$ of @def:coxeter-group to $\Orth(\RR^S, G(M))$ [@Bou08, Ch. V §4 no. 3, Prop. 3, and no. 4, Cor. 2 of Th. 1; @Hum90, §5.3, Proposition, and §5.4, Corollary].
+For a @{term:def:coxeter-matrix} $M$, the @{term:def:reflection-in-a-vector/reflections} $s_{\alpha_s}(x)=x+G(M)(x,\alpha_s)\alpha_s$ preserve $G(M)$, and $s\mapsto s_{\alpha_s}$ extends to an @{term:def:injective-map/injective} homomorphism from the @{term:def:coxeter-group} $W(M)$ of @def:coxeter-group to $\Orth(\RR^S, G(M))$ [@Bou08, Ch. V §4 no. 3, Prop. 3, and no. 4, Cor. 2 of Th. 1; @Hum90, §5.3, Proposition, and §5.4, Corollary].
 :::
 
 ::: {.proof}
-The cited @{term:def:geometric-representation/geometric-representation} theorem applies to the real vector space with basis indexed by $S$, without an assumption of integrality on its Gram matrix. The cited authors use the form $B_M(\alpha_s,\alpha_t)=-\cos(\pi/m_{st})$, so $G(M)=-2B_M$, and their reflection $\sigma_s(x)=x-2B_M(\alpha_s,x)\alpha_s$ is the reflection $s_{\alpha_s}(x)=x+\beta(x,\alpha_s)\alpha_s$.
+The cited @{term:def:geometric-representation/geometric-representation} theorem applies to the real vector space with @{term:def:based-module} indexed by $S$, without an assumption of integrality on its Gram matrix. The cited authors use the form $B_M(\alpha_s,\alpha_t)=-\cos(\pi/m_{st})$, so $G(M)=-2B_M$, and their @{term:def:reflection-in-a-vector/reflection} $\sigma_s(x)=x-2B_M(\alpha_s,x)\alpha_s$ is the @{term:def:reflection-in-a-vector/reflection} $s_{\alpha_s}(x)=x+\beta(x,\alpha_s)\alpha_s$.
 :::
 
 ::: {.proposition #prop:coxeter-normalized-pairing title="Normalized pairings of a Coxeter matrix"}
 
 Let $M$ be a @{term:def:coxeter-matrix} on $S$ and $s\neq t$ in $S$.
-The normalized pairing in the canonical Gram form of @def:coxeter-gram-form, for its basis vectors $\alpha_s,\alpha_t$, is
+The normalized pairing in the canonical Gram form of @def:coxeter-gram-form, for its @{term:def:based-module} vectors $\alpha_s,\alpha_t$, is
 $$
 g_{st} = \frac{\beta(\alpha_s,\alpha_t)}{\sqrt{\alpha_s^2\,\alpha_t^2}}
 = \frac{G(M)_{st}}{2}
@@ -82,12 +82,12 @@ g_{st} = \frac{\beta(\alpha_s,\alpha_t)}{\sqrt{\alpha_s^2\,\alpha_t^2}}
 $$
 read as $g_{st} = 1$ when $m_{st} = \infty$.
 In particular $g_{st}\leq 1$.
-For actual walls of a hyperbolic Coxeter polytope (@def:coxeter-vinberg-diagram), the normalized Gram entry equals this canonical value when the mirrors intersect or are asymptotically parallel; for ultraparallel mirrors the actual entry is $\cosh d>1$, where $d$ is their distance.
+For actual @{term:not:coxeter-polytope-faces/walls} of a hyperbolic Coxeter polytope (@def:coxeter-vinberg-diagram), the normalized Gram entry equals this canonical value when the @{term:not:hyperbolic-polytope-setting/mirrors} intersect or are asymptotically parallel; for ultraparallel @{term:not:hyperbolic-polytope-setting/mirrors} the actual entry is $\cosh d>1$, where $d$ is their distance.
 :::
 
 ::: {.proof}
 
-By @def:coxeter-gram-form, $\alpha_s^2 = \alpha_t^2 = -2$, so $\sqrt{\alpha_s^2\,\alpha_t^2} = 2$, and $\beta(\alpha_s,\alpha_t) = G(M)_{st}$ is $2\cos(\pi/m_{st})$ for $m_{st} < \infty$ and $2$ for $m_{st} = \infty$. The comparison with actual walls follows from @def:coxeter-vinberg-diagram.
+By @def:coxeter-gram-form, $\alpha_s^2 = \alpha_t^2 = -2$, so $\sqrt{\alpha_s^2\,\alpha_t^2} = 2$, and $\beta(\alpha_s,\alpha_t) = G(M)_{st}$ is $2\cos(\pi/m_{st})$ for $m_{st} < \infty$ and $2$ for $m_{st} = \infty$. The comparison with actual @{term:not:coxeter-polytope-faces/walls} follows from @def:coxeter-vinberg-diagram.
 :::
 
 ::: {.example #ex:coxeter-form-values title="The values at small orders"}
@@ -117,13 +117,13 @@ An irreducible @{term:def:coxeter-group/coxeter-system} is @{term:def:coxeter-sy
 An irreducible @{term:def:coxeter-group/coxeter-system} is @{term:def:euclidean-coxeter-system/euclidean}, also called @{term:def:euclidean-coxeter-system/parabolic}, if its @{term:def:coxeter-gram-form} is negative semidefinite with one-dimensional radical.
 :::
 
-The @{term:def:definiteness/lorentzian-signature} condition on an irreducible @{term:def:coxeter-group/coxeter-system} of rank $n$ is $\operatorname{sig}(\RR^S,G)=(1,n-1,0)$. The more restrictive definition of a @{term:def:hyperbolic-coxeter/hyperbolic-coxeter-system}, which imposes a condition on its chamber, is @def:hyperbolic-coxeter. A form with at least two positive directions satisfies none of the spherical, euclidean, or @{term:def:definiteness/lorentzian-signature} conditions.
+The @{term:def:definiteness/lorentzian-signature} condition on an irreducible @{term:def:coxeter-group/coxeter-system} of @{term:def:coxeter-group/rank} $n$ is $\operatorname{sig}(\RR^S,G)=(1,n-1,0)$. The more restrictive definition of a @{term:def:hyperbolic-coxeter/hyperbolic-coxeter-system}, which imposes a condition on its chamber, is @def:hyperbolic-coxeter. A form with at least two positive directions satisfies none of the spherical, euclidean, or @{term:def:definiteness/lorentzian-signature} conditions.
 
-For subdiagrams, @def:elliptic-subdiagram specifies the terminology for the corresponding conditions. If a @{term:def:elliptic-subdiagram/parabolic-subdiagram} has $k$ vertices in $c$ connected components, its Gram matrix is the direct sum of the component matrices. The radical therefore has dimension $c$, and the rank is $k-c$.
+For subdiagrams, @def:elliptic-subdiagram specifies the terminology for the corresponding conditions. If a @{term:def:elliptic-subdiagram/parabolic-subdiagram} has $k$ vertices in $c$ connected components, its Gram matrix is the direct sum of the component matrices. The radical therefore has dimension $c$, and the @{term:def:coxeter-group/rank} is $k-c$.
 
 ::: {.proposition #prop:coxeter-type-signature title="The three types by signature"}
 
-Let $(W,S)$ be an irreducible Coxeter system (@def:coxeter-group) of rank $n$ with @{term:def:coxeter-gram-form} $G$, and let $\operatorname{sig}(\RR^S, G) = (p,q,r)$ be the signature of @def:signature.
+Let $(W,S)$ be an irreducible Coxeter system (@def:coxeter-group) of @{term:def:coxeter-group/rank} $n$ with @{term:def:coxeter-gram-form} $G$, and let $\operatorname{sig}(\RR^S, G) = (p,q,r)$ be the @{term:def:signature} of @def:signature.
 Then $(W,S)$ is spherical if and only if $(p,q,r) = (0,n,0)$, euclidean if and only if $(p,q,r) = (0,n-1,1)$, and its form is @{term:def:definiteness/lorentzian} if and only if $(p,q,r) = (1,n-1,0)$.
 :::
 
@@ -131,20 +131,20 @@ Then $(W,S)$ is spherical if and only if $(p,q,r) = (0,n,0)$, euclidean if and o
 
 By @thm:sylvester, $p+q+r = n$.
 The form $G$ is @{term:def:definiteness/negative-definite} exactly when $q = n$.
-It is negative semidefinite exactly when $p = 0$, and then $\ker G$ has rank $1$ exactly when $r = 1$, that is $q = n-1$.
-It is @{term:def:polarization/nondegenerate} of signature $(1,n-1)$ exactly when $r = 0$, $p = 1$ and $q = n-1$.
+It is negative semidefinite exactly when $p = 0$, and then $\ker G$ has @{term:def:coxeter-group/rank} $1$ exactly when $r = 1$, that is $q = n-1$.
+It is @{term:def:polarization/nondegenerate} of @{term:def:signature} $(1,n-1)$ exactly when $r = 0$, $p = 1$ and $q = n-1$.
 :::
 
 ::: {.theorem #thm:coxeter-type-and-geometry title="The geometry of the three types"}
 
-Let $(W,S)$ be an irreducible Coxeter system (@def:coxeter-group) of rank $n$ with @{term:def:coxeter-gram-form} $G$.
+Let $(W,S)$ be an irreducible Coxeter system (@def:coxeter-group) of @{term:def:coxeter-group/rank} $n$ with @{term:def:coxeter-gram-form} $G$.
 
 1. $(W,S)$ is spherical if and only if $W$ is finite.
    In that case $W$ acts on the unit @{term:def:spheres} of the positive definite (@def:definiteness) space $(\RR^S, -G)$ as a finite @{term:def:reflection-group} (@def:group) whose @{term:def:fundamental-domain} is a spherical simplex [@Bou08, Ch. V §4 no. 8, Th. 2 and Prop. 9].
 
-2. $(W,S)$ is euclidean if and only if $W$ is infinite and admits a faithful action on a @{term:def:euclidean-structure/euclidean-space} $\EE^{\,n-1}$ as a discrete @{term:def:group/group} generated by $n$ affine reflections, with @{term:def:fundamental-domain} a euclidean simplex [@Bou08, Ch. V §4 no. 9, Lemma 2 and Props. 10 and 11].
+2. $(W,S)$ is euclidean if and only if $W$ is infinite and admits a faithful action on a @{term:def:euclidean-structure/euclidean-space} $\EE^{\,n-1}$ as a discrete @{term:def:group/group} generated by $n$ affine @{term:def:reflection-group/reflections}, with @{term:def:fundamental-domain} a euclidean simplex [@Bou08, Ch. V §4 no. 9, Lemma 2 and Props. 10 and 11].
 
-3. If the @{term:def:coxeter-gram-form} is @{term:def:definiteness/lorentzian}, then $\RR^S$ with the form $G$ is a model of hyperbolic $(n-1)$-space in the sense of @def:hyperbolic-model, and the reflections $s_{\alpha_s}$ generate a discrete subgroup of its isometry @{term:def:group/group} whose @{term:def:fundamental-domain} is the Coxeter polytope
+3. If the @{term:def:coxeter-gram-form} is @{term:def:definiteness/lorentzian}, then $\RR^S$ with the form $G$ is a model of hyperbolic $(n-1)$-space in the sense of @def:hyperbolic-model, and the @{term:def:reflection-in-a-vector/reflections} $s_{\alpha_s}$ generate a discrete subgroup of its isometry @{term:def:group/group} whose @{term:def:fundamental-domain} is the Coxeter polytope
    $$
    P \definedas \theset{\, [v] \in \HH^{\,n-1} \mid \beta(v,\alpha_s)\geq 0 \text{ for all } s\in S \,}
    $$
@@ -155,18 +155,18 @@ Let $(W,S)$ be an irreducible Coxeter system (@def:coxeter-group) of rank $n$ wi
 
 All three follow from [@Hum90, §§6.4, 6.5 and 6.8] and the cited results of Bourbaki, with $G=-2B$ for their invariant form $B$. Thus positive definiteness for $B$ corresponds to negative definiteness for $G$.
 
-In (1), since $-G=2B$, the homothety $v\mapsto v/\sqrt2$ identifies the $B$-unit sphere with the $(-G)$-unit sphere and commutes with every reflection. The closed @{term:def:closed-cone/cone} $\overline{C}_0$ on which every $B(\alpha_s,-)$ is nonnegative is a fundamental domain [@Bou08, Ch. V §4 no. 8, Prop. 9]. It is a simplicial cone because the $\alpha_s$ form a @{term:def:based-module}, so it meets the sphere in a spherical simplex.
-In (2) the @{term:def:euclidean-structure/euclidean-space} is the affine hyperplane $A$ of [@Bou08, Ch. V §4 no. 9, Prop. 10]. Its translation space is dual to $\RR^S/\ker G$, and $G$ identifies it with $\RR^S/\ker G$, of dimension $n-1$. The affine reflections are the restrictions of the contragredient reflections of the $s_{\alpha_s}$ to $A$, and discreteness is properness of the action.
+In (1), since $-G=2B$, the homothety $v\mapsto v/\sqrt2$ identifies the $B$-unit sphere with the $(-G)$-unit sphere and commutes with every @{term:def:reflection-in-a-vector/reflection}. The closed @{term:def:closed-cone/cone} $\overline{C}_0$ on which every $B(\alpha_s,-)$ is nonnegative is a fundamental domain [@Bou08, Ch. V §4 no. 8, Prop. 9]. It is a simplicial @{term:def:closed-cone/cone} because the $\alpha_s$ form a @{term:def:based-module}, so it meets the sphere in a spherical simplex.
+In (2) the @{term:def:euclidean-structure/euclidean-space} is the affine hyperplane $A$ of [@Bou08, Ch. V §4 no. 9, Prop. 10]. Its translation space is dual to $\RR^S/\ker G$, and $G$ identifies it with $\RR^S/\ker G$, of dimension $n-1$. The affine [reflections]{.other-sense} are the restrictions of the contragredient @{term:def:reflection-in-a-vector/reflections} of the $s_{\alpha_s}$ to $A$, and discreteness is properness of the action.
 In (3) the hyperboloid inside the @{term:def:polarization/nondegenerate} space $(\RR^S,G)$ is the model of $\HH^{n-1}$ of @def:hyperbolic-model, and $P$ is the chamber of @def:coxeter-polytope.
 :::
 
 ## Subdiagrams and the inheritance of signature
 
-::: {.definition #def:coxeter-subdiagram defines="subdiagram; sigma-i|$\Sigma_I$; rank of a subdiagram; w-i|$W_I$; standard parabolic subgroup; subdiagrams|subdiagrams; standard-parabolic-subgroups|standard parabolic subgroups; rank" title="Subdiagrams of a Coxeter diagram"}
+::: {.definition #def:coxeter-subdiagram defines="subdiagram; sigma-i|$\Sigma_I$; rank of a subdiagram; w-i|$W_I$; standard parabolic subgroup; subdiagrams|subdiagrams; standard-parabolic-subgroups|standard parabolic subgroups; rank; ranks" title="Subdiagrams of a Coxeter diagram"}
 
 Let $\Sigma$ be the @{term:def:coxeter-diagram} of the @{term:def:coxeter-group/coxeter-system} $(W,S)$ and let $I\iscontainedin S$.
 The @{term:def:coxeter-subdiagram} $\Sigma_I$ is the induced diagram on $I$, with @{term:def:coxeter-matrix} $M[I,I]$ and @{term:def:coxeter-gram-form} the principal submatrix $G[I,I]$.
-The @{term:def:coxeter-subdiagram/rank} of $\Sigma_I$ is the rank of $G[I,I]$.
+The @{term:def:coxeter-subdiagram/rank} of $\Sigma_I$ is the @{term:def:coxeter-subdiagram/rank} of $G[I,I]$.
 The subgroup
 $$
 W_I \definedas \generators{\, s \mid s\in I \,} \leq W
@@ -281,13 +281,13 @@ $$
 \tilde G_2
 ,
 $$
-each of rank $n+1$ [@Bou08, Ch. VI §4 no. 2, Th. 4; @Hum90, §2.5, Figure 2].
+each of @{term:def:coxeter-group/rank} $n+1$ [@Bou08, Ch. VI §4 no. 2, Th. 4; @Hum90, §2.5, Figure 2].
 The diagram $\tilde A_1$ has two vertices joined by a bond with $m_{12} = \infty$, and $\tilde A_n$ for $n\geq 2$ is the cycle on $n+1$ vertices with all bonds $m_{ij} = 3$.
 :::
 
 ::: {.proof}
 
-This is the classification of the connected @{term:def:coxeter-diagram/coxeter-graphs} with $B$ @{term:def:calculus-real-positivity} and degenerate (@def:definiteness) [@Bou08, Ch. VI §4 no. 2, Th. 4; @Hum90, §2.5, Figure 2, §2.7, Theorem, and §6.5]. The graph that Bourbaki calls $\tilde B_2$ is $\tilde C_2$ here. For a connected graph with $B$ positive semidefinite and degenerate, $\ker B$ has rank $1$ [@Hum90, §2.6, Proposition (a)], so these are the euclidean diagrams.
+This is the classification of the connected @{term:def:coxeter-diagram/coxeter-graphs} with $B$ @{term:def:calculus-real-positivity} and degenerate (@def:definiteness) [@Bou08, Ch. VI §4 no. 2, Th. 4; @Hum90, §2.5, Figure 2, §2.7, Theorem, and §6.5]. The graph that Bourbaki calls $\tilde B_2$ is $\tilde C_2$ here. For a connected graph with $B$ positive semidefinite and degenerate, $\ker B$ has @{term:def:coxeter-group/rank} $1$ [@Hum90, §2.6, Proposition (a)], so these are the euclidean diagrams.
 :::
 
 ::: {.proposition #prop:euclidean-radical title="The radical of a euclidean diagram"}
@@ -328,14 +328,14 @@ A @{term:def:coxeter-matrix} $M$ on $S$ is @{term:def:crystallographic-coxeter/c
 
 ::: {.theorem #thm:crystallographic-lattice title="A lattice preserved by the reflection group"}
 
-Let $M$ be a @{term:def:coxeter-matrix} on $S$, and let $W(M)$ act on $\RR^S$ by the reflections $s_{\alpha_s}$ of @def:coxeter-gram-form.
-If the @{term:def:coxeter-diagram} $\Sigma(M)$ contains no circuit, then $W(M)$ preserves a @{term:def:lattice/lattice} of full rank in $\RR^S$ if and only if $M$ is crystallographic.
-In general, $W(M)$ preserves a @{term:def:lattice/lattice} of full rank in $\RR^S$ if and only if $M$ is crystallographic and every circuit in $\Sigma(M)$ has an even number of edges labelled $4$ and an even number of edges labelled $6$ [@Hum90, §6.6, Proposition].
+Let $M$ be a @{term:def:coxeter-matrix} on $S$, and let $W(M)$ act on $\RR^S$ by the @{term:def:reflection-in-a-vector/reflections} $s_{\alpha_s}$ of @def:coxeter-gram-form.
+If the @{term:def:coxeter-diagram} $\Sigma(M)$ contains no circuit, then $W(M)$ @{term:def:group-orbit/preserves} a @{term:def:lattice/lattice} of full @{term:def:coxeter-group/rank} in $\RR^S$ if and only if $M$ is crystallographic.
+In general, $W(M)$ @{term:def:group-orbit/preserves} a @{term:def:lattice/lattice} of full @{term:def:coxeter-group/rank} in $\RR^S$ if and only if $M$ is crystallographic and every circuit in $\Sigma(M)$ has an even number of edges labelled $4$ and an even number of edges labelled $6$ [@Hum90, §6.6, Proposition].
 :::
 
 ::: {.proof}
 
-This is [@Hum90, §6.6, Proposition], stated there for the @{term:def:geometric-representation/geometric-representation} with form $B$; the reflections of @def:coxeter-gram-form are those of $B$, since $G = -2B$.
+This is [@Hum90, §6.6, Proposition], stated there for the @{term:def:geometric-representation/geometric-representation} with form $B$; the @{term:def:reflection-in-a-vector/reflections} of @def:coxeter-gram-form are those of $B$, since $G = -2B$.
 :::
 
 ::: {.example #ex:crystallographic-rescaling title="Rescaling to an integral form"}
@@ -351,7 +351,7 @@ $$
 ,
 $$
 a @{term:def:2elementary-roots} and a @{term:def:2elementary-long-root}.
-For $m_{st} = 6$ the same rescaling by $\sqrt3$ gives norms $-2$ and $-6$ with pairing $3$, which is the ratio occurring in $G_2$.
+For $m_{st} = 6$ the same rescaling by $\sqrt3$ gives @{term:not:lattice-basic-invariants/norms} $-2$ and $-6$ with pairing $3$, which is the ratio occurring in $G_2$.
 For $m_{st}\in\theset{2,3}$ the entries $0$ and $1$ are already integral, and the simply-laced diagrams need no rescaling.
 :::
 
@@ -418,8 +418,8 @@ For $m = 8$ the base field is $\QQ(\sqrt{2+\sqrt2})$, of degree $4$ over $\QQ$ b
 
 Let $M$ be a @{term:def:coxeter-matrix} with base field $K = K(M)$, a totally real number field, and let $\sigma\in\gal(K/\QQ)$.
 Applying $\sigma$ entrywise to $G(M)$ produces a symmetric $K$-valued form $\sigma(G(M))$ with the same diagonal $-2$.
-It has the same rank as $G(M)$, because $\sigma$ maps each minor of $G(M)$ to the corresponding minor of $\sigma(G(M))$ and maps only $0$ to $0$.
-Its signature can differ from that of $G(M)$.
+It has the same @{term:def:coxeter-group/rank} as $G(M)$, because $\sigma$ maps each minor of $G(M)$ to the corresponding minor of $\sigma(G(M))$ and maps only $0$ to $0$.
+Its @{term:def:signature} can differ from that of $G(M)$.
 Let $M$ be the rank-three @{term:def:coxeter-matrix} with $m_{12} = 2$, $m_{13} = 3$, $m_{23} = 8$, so that, with $c \definedas 2\cos(\pi/8) = \sqrt{2+\sqrt2}$,
 $$
 G(M) = \begin{pmatrix} -2 & 0 & 1 \\ 0 & -2 & c \\ 1 & c & -2 \end{pmatrix},
@@ -428,8 +428,8 @@ G(M) = \begin{pmatrix} -2 & 0 & 1 \\ 0 & -2 & c \\ 1 & c & -2 \end{pmatrix},
 .
 $$
 The base field is $K = \QQ(\sqrt{2+\sqrt2})$, which contains $\sqrt2 = c^2 - 2$, and there is $\sigma\in\gal(K/\QQ)$ with $\sigma(c) = \sqrt{2-\sqrt2}$, so $\sigma(\sqrt2) = -\sqrt2$.
-Both forms are nondegenerate, and on the span of the first two basis vectors both restrict to $\operatorname{diag}(-2,-2)$, so each has a @{term:def:definiteness/negative-definite} subspace of dimension $2$.
-By @thm:sylvester each form has an orthogonal basis, in which its Gram matrix is $\operatorname{diag}(d_1,d_2,d_3)$, and $d_1d_2d_3$ differs from the determinant in the original basis by the square of a nonzero real number, so it has the same sign.
-Since $\det G(M) > 0$ and at least two of the $d_i$ are negative, exactly two are, and $G(M)$ has signature $(1,2)$; its @{term:def:coxeter-gram-form} is Lorentzian in the sense of @def:definiteness.
+Both forms are nondegenerate, and on the span of the first two @{term:def:based-module} vectors both restrict to $\operatorname{diag}(-2,-2)$, so each has a @{term:def:definiteness/negative-definite} subspace of dimension $2$.
+By @thm:sylvester each form has an @{term:def:orthogonal-complement/orthogonal} @{term:def:based-module}, in which its Gram matrix is $\operatorname{diag}(d_1,d_2,d_3)$, and $d_1d_2d_3$ differs from the determinant in the original @{term:def:based-module} by the square of a nonzero real number, so it has the same sign.
+Since $\det G(M) > 0$ and at least two of the $d_i$ are negative, exactly two are, and $G(M)$ has @{term:def:signature} $(1,2)$; its @{term:def:coxeter-gram-form} is Lorentzian in the sense of @def:definiteness.
 Since $\det\sigma(G(M)) = 2\sigma(c)^2 - 6 = -2 - 2\sqrt2 < 0$, all three $d_i$ are negative, and $\sigma(G(M))$ is @{term:def:definiteness/negative-definite}.
 :::

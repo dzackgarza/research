@@ -9,8 +9,8 @@ $$
 E_{10} \definedas U\oplus E_8 \iso \latII_{1, 9}
 ,
 $$
-the orthogonal direct sum of the @{term:def:hyperbolic-plane} and the negative-definite $E_8$ @{term:def:lattice/lattice}.
-It is even (@def:even-bilinear-form), unimodular, of @{term:def:signature} $(1,9)$, and is the unique even @{term:def:unimodular/unimodular-lattice} of that signature up to isometry.
+the @{term:def:orthogonal-sum/orthogonal} direct sum of the @{term:def:hyperbolic-plane} and the negative-definite $E_8$ @{term:def:lattice/lattice}.
+It is even (@def:even-bilinear-form), unimodular, of @{term:def:signature} $(1,9)$, and is the unique even @{term:def:unimodular/unimodular-lattice} of that @{term:def:signature} up to isometry.
 :::
 
 ::: {.proposition #prop:doubled-enriques-lattice title="The doubled Enriques lattice"}
@@ -19,7 +19,7 @@ Its twist
 $$
 E_{10}(2)=U(2)\oplus E_8(2)
 $$
-is even (@def:even-bilinear-form) of @{term:def:signature} $(1,9)$ and, because $E_{10}$ is unimodular of rank $10$, the scaled-discriminant exact sequence (@prop:scaled-discriminant-ses) gives
+is even (@def:even-bilinear-form) of @{term:def:signature} $(1,9)$ and, because $E_{10}$ is unimodular of @{term:def:rank-of-free-module/rank} $10$, the scaled-discriminant exact sequence (@prop:scaled-discriminant-ses) gives
 $$
 A_{E_{10}(2)}\cong E_{10}/2E_{10}\cong(\ZZ/2\ZZ)^{10}.
 $$

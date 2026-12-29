@@ -21,7 +21,7 @@ Let $(E,J_E,\bar\partial_E)$ be a holomorphic $\mathcal O_X$-module (@def:calcul
 $$
 (\bar\partial\bar\partial f)\otimes s=0\qquad\forall f\in\mathcal O_{X_{\mathbb C}},\ s\in E_J.
 $$
-If $E_J$ is finite locally free (@def:finite-locally-free-module) of positive rank on an open subset $U\subseteq X$, with $X$ as in @conv:calculus-complex-setting, then $J_X$ is integrable (@def:calculus-integrable) on $U$.
+If $E_J$ is finite locally free (@def:finite-locally-free-module) of positive @{term:def:finite-locally-free-module/rank} on an open subset $U\subseteq X$, with $X$ as in @conv:calculus-complex-setting, then $J_X$ is integrable (@def:calculus-integrable) on $U$.
 :::
 
 ::: {.proof}
@@ -41,7 +41,7 @@ the splitting of $\Omega_{X_{\mathbb C}}$ (@rmk:calculus-types) gives
 $$
 \nabla=\nabla^{1,0}+\nabla^{0,1},\qquad\nabla^{1,0}\colon E_J\to\Omega^{1,0}_{X_{\mathbb C}}(E_J),\quad\nabla^{0,1}\colon E_J\to\Omega^{0,1}_{X_{\mathbb C}}(E_J).
 $$
-These projections are maps of sheaves of real vector spaces. They are the two complex-linear differential operators of a complex connection precisely when $\nabla$ preserves $J_E$:
+These projections are maps of sheaves of real vector spaces. They are the two complex-linear differential operators of a complex connection precisely when $\nabla$ [preserves]{.other-sense} $J_E$:
 $$
 \nabla\circ J_E=(1\otimes J_E)\circ\nabla.
 $$
@@ -50,9 +50,9 @@ $$
 \nabla((a+ib)s)=da\otimes s+db\otimes J_Es+a\nabla s+b(1\otimes J_E)\nabla s
 =d_{\mathbb C}(a+ib)\otimes s+(a+ib)\nabla s.
 $$
-Conversely the complex Leibniz rule applied to the constant $i$ gives preservation of $J_E$. Both projections commute with multiplication by $i$ on the target, so projecting the complex Leibniz rule gives the Leibniz rules with $\partial$ and $\bar\partial$, respectively. If both projections are complex-linear, their sum preserves $J_E$. This is the usual notion of a connection on a complex vector bundle [@Kob14, Section 1.1, equation (1.1.1)].
+Conversely the complex Leibniz rule applied to the constant $i$ gives preservation of $J_E$. Both projections commute with multiplication by $i$ on the target, so projecting the complex Leibniz rule gives the Leibniz rules with $\partial$ and $\bar\partial$, respectively. If both projections are complex-linear, their sum [preserves]{.other-sense} $J_E$. This is the usual notion of a connection on a complex vector bundle [@Kob14, Section 1.1, equation (1.1.1)].
 
-A connection $\nabla$ is *compatible with the holomorphic structure on $E$* (@def:calculus-holomorphic-module) if it preserves $J_E$ and
+A connection $\nabla$ is *compatible with the holomorphic structure on $E$* (@def:calculus-holomorphic-module) if it [preserves]{.other-sense} $J_E$ and
 $$
 \nabla^{0,1}=\bar\partial_E.
 $$

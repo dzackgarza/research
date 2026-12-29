@@ -32,7 +32,7 @@ Consequently the extended @{term:def:period-map/period} lies on the correspondin
 
 In the weakly projective case a semistable model with numerically trivial twice-canonical divisor would have smooth Enriques central @{term:def:base-scheme/fibre}, by the zero-monodromy argument of [@Mor81, Corollary 7.2].
 Its @{term:def:period-map/period} would extend with value in the smooth Enriques locus.
-This contradicts the first assertion, since that locus omits the root mirrors by @prop:enriques-period-domain.
+This contradicts the first assertion, since that locus omits the root @{term:not:hyperbolic-polytope-setting/mirrors} by @prop:enriques-period-domain.
 :::
 
 ::: {.proposition #prop:morrison-dlt-correspondence title="Morrison's degenerations and dlt models"}

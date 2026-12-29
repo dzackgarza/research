@@ -38,12 +38,12 @@ restriction of $\Gamma_\rho$ [@AE22, §2]. The roots excluded here lie
 in $T$, not in $S$: every vector in $S$ is already perpendicular to
 the entire [domain]{.other-sense}.
 
-A @{term:def:saturation/primitive} isotropic cusp vector $e\in T$ is *odd* when
+A @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} cusp vector $e\in T$ is *odd* when
 $\operatorname{div}_T(e)=1$ and *even* when
 $\operatorname{div}_T(e)=2$. In the even case the class
 $e/2\in T^*/T$ can be characteristic or noncharacteristic; this
 distinction gives the two even @{term:def:mirror-move/mirror-moves} of [@AE22, §5A]. The
-hyperbolic quotient $\bar T=e^\perp/\ZZ e$ determines the reflection
+hyperbolic quotient $\bar T=e^\perp/\ZZ e$ determines the @{term:def:reflection-in-a-vector/reflection}
 chamber used to construct the degeneration.
 
 ## Pumpkin and smashed-pumpkin surfaces

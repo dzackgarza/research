@@ -94,25 +94,25 @@ If $R\ne0$ and $I\ne\varnothing$, it is not full: the endomorphism set of $(R^{(
 
 The @{term:def:fiber-over-point/fibre} of $U_{\mathrm{bas}}$ over $M$ is equivalent to the discrete category on $\operatorname{Bas}_I(M)$.
 
-By @def:property-structure-stuff a faithful functor with discrete @{term:def:fiber-over-point/fibres} presents structure: a basis is a chosen object of the @{term:def:fiber-over-point/fibre}, while freeness of @def:free-module is the property that the @{term:def:fiber-over-point/fibre} be nonempty for some $I$.
+By @def:property-structure-stuff a faithful functor with discrete @{term:def:fiber-over-point/fibres} presents structure: a @{term:def:based-module} is a chosen object of the @{term:def:fiber-over-point/fibre}, while freeness of @def:free-module is the property that the @{term:def:fiber-over-point/fibre} be nonempty for some $I$.
 
-A generating frame (@def:generating-frame) requires $e$ to be surjective; a basis requires it to be an @{term:def:isomorphism-of-objects/isomorphism}.
+A generating frame (@def:generating-frame) requires $e$ to be surjective; a @{term:def:based-module} requires it to be an @{term:def:isomorphism-of-objects/isomorphism}.
 :::
 
 ::: {.proof}
 
-An object of the @{term:def:fiber-over-point/fibre} is $((N,f),\varphi)$ with $\varphi:N\xrightarrow{\sim}M$. A @{term:def:cells/morphism} to $((N',f'),\varphi')$ is a basis-preserving map $u$ satisfying $\varphi'u=\varphi$. The map to $\operatorname{Bas}_I(M)$ sends this object to $\varphi f$. Each basis $e$ is the @{term:def:codomain-of-a-map/image} of $((M,e),\id_M)$. Since $u=f'f^{-1}$, the @{term:def:fiber-over-point/fibre} condition is equivalent to $\varphi'f'=\varphi f$. Two objects have the same @{term:def:codomain-of-a-map/image} exactly when there is a unique @{term:def:cells/morphism} between them, so this map is an equivalence with the discrete category on $\operatorname{Bas}_I(M)$.
+An object of the @{term:def:fiber-over-point/fibre} is $((N,f),\varphi)$ with $\varphi:N\xrightarrow{\sim}M$. A @{term:def:cells/morphism} to $((N',f'),\varphi')$ is a basis-preserving map $u$ satisfying $\varphi'u=\varphi$. The map to $\operatorname{Bas}_I(M)$ sends this object to $\varphi f$. Each @{term:def:based-module} $e$ is the @{term:def:codomain-of-a-map/image} of $((M,e),\id_M)$. Since $u=f'f^{-1}$, the @{term:def:fiber-over-point/fibre} condition is equivalent to $\varphi'f'=\varphi f$. Two objects have the same @{term:def:codomain-of-a-map/image} exactly when there is a unique @{term:def:cells/morphism} between them, so this map is an equivalence with the discrete category on $\operatorname{Bas}_I(M)$.
 :::
 
 ::: {.definition #def:free-module-orientation title="Orientation of a free module" defines="$\det(M)$; orientation; orientation-modulo-u|orientation modulo $U$"}
 
-Let $R$ be a @{term:def:operation-axioms/commutative} ring and let $M$ be a @{term:def:free-module/free} $R$-module of finite rank $n$.
-The top exterior power $\det(M)\definedas\bigwedge^n M$ is a free $R$-module of rank $1$.
+Let $R$ be a @{term:def:operation-axioms/commutative} ring and let $M$ be a @{term:def:free-module/free} $R$-module of finite @{term:def:rank-of-free-module/rank} $n$.
+The top exterior power $\det(M)\definedas\bigwedge^n M$ is a free $R$-module of @{term:def:rank-of-free-module/rank} $1$.
 An @{term:def:free-module-orientation/orientation} of $M$ is an @{term:def:isomorphism-of-objects/isomorphism} of $R$-modules
 $$
 \omega\colon R\xrightarrow{\ \sim\ }\det(M).
 $$
 Fix a subgroup of units $U\le R^\times$.
-An @{term:def:free-module-orientation/orientation-modulo-u} is an orbit (@def:group-orbit) of such @{term:def:isomorphism-of-objects/isomorphisms} under the action of $U$ by scalar multiplication.
+An @{term:def:free-module-orientation/orientation-modulo-u} is an @{term:def:group-orbit/orbit} of such @{term:def:isomorphism-of-objects/isomorphisms} under the action of $U$ by scalar multiplication.
 Two ordered @{term:def:based-module/bases} $(e_1,\dots,e_n)$ and $(f_1,\dots,f_n)$ of $M$ determine the same orientation modulo $U$ if and only if the change-of-basis matrix $A\in\GL_n(R)$, defined by $f_j=\Sum_{i=1}^n A_{ij}e_i$, satisfies $\det(A)\in U$.
 :::

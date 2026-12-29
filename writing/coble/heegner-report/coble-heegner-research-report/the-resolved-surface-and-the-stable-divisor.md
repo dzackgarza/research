@@ -101,7 +101,7 @@ Riemann--Hurwitz gives $\psi^*K_{\wV}\sim-E$, so
 $$
 \psi^*(2L+K_{\wV})\sim2H-E\sim\wR=\psi^*R_{\wV}.
 $$
-Pullback on $\Pic(\wV)$ is injective: its @{term:def:kernel-cokernel} is killed by the degree-two norm, and the Picard @{term:def:group/group} of the smooth rational surface $\wV$ is torsion free. Thus $R_{\wV}\sim2L+K_{\wV}$. The pushforward identity is $\psi_*\wR=2R_{\wV}$.
+Pullback on $\Pic(\wV)$ is injective: its @{term:def:kernel-cokernel} is killed by the degree-two @{term:not:lattice-basic-invariants}, and the Picard @{term:def:group/group} of the smooth rational surface $\wV$ is torsion free. Thus $R_{\wV}\sim2L+K_{\wV}$. The pushforward identity is $\psi_*\wR=2R_{\wV}$.
 
 Using $H^2=4$, $H\cdot E=0$, $E^2=-2$ and $C\sim-2K_{\wV}$ gives
 $$

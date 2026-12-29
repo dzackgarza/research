@@ -20,7 +20,7 @@ L_G=\ker(\nu_G)=\Sat_L(I_G L),
 \qquad
 nL_G\subseteq I_G L\subseteq L_G.
 $$
-Both $L^G$ and $L_G$ are @{term:def:primitive-embedding/primitive} and @{term:def:polarization/nondegenerate}. Writing $\kappa_G\colon I_G L\injects L_G$, the norm induces the complete @{term:def:exact-complex/exact} sequence in $\bZ\text{-}\mathbf{Mod}$
+Both $L^G$ and $L_G$ are @{term:def:primitive-embedding/primitive} and @{term:def:polarization/nondegenerate}. Writing $\kappa_G\colon I_G L\injects L_G$, the @{term:not:lattice-basic-invariants} induces the complete @{term:def:exact-complex/exact} sequence in $\bZ\text{-}\mathbf{Mod}$
 $$
 0\too\coker(\kappa_G)\too L_G^{\mathrm{mod}}
 \xrightarrow{\bar\nu_G}L^G
@@ -39,18 +39,18 @@ The modules $\coker(\kappa_G)$, $\coker(\nu_G)$ and $C_G$ are finite and annihil
 :::
 
 ::: {.proof}
-For $y\in L^G$, invariance of the pairing gives $\beta_L(N_Gx,y)=n\beta_L(x,y)$. This proves both nondegeneracy of the restriction to $L^G$ and $\ker\nu_G=(L^G)^{\perp_L}=L_G$. The norm annihilates $I_G L$, while
+For $y\in L^G$, invariance of the pairing gives $\beta_L(N_Gx,y)=n\beta_L(x,y)$. This proves both nondegeneracy of the restriction to $L^G$ and $\ker\nu_G=(L^G)^{\perp_L}=L_G$. The @{term:not:lattice-basic-invariants} annihilates $I_G L$, while
 $$
 n\id_L-N_G=\sum_{g\in G}(\id_L-\rho(g)).
 $$
 Thus $nL_G\subseteq I_G L\subseteq L_G$, proving the @{term:def:saturation} identity and primitivity of $L_G$. The invariant lattice is @{term:def:saturation/primitive} because it is the common @{term:def:kernel-cokernel} of the maps $\rho(g)-\id_L$. Its orthogonal complement $L_G$ is nondegenerate because $L^G_\bQ$ is nondegenerate in $L_\bQ$.
 
-Passing the norm through $L/I_G L$ gives $\ker\bar\nu_G=L_G/I_G L=\coker(\kappa_G)$ and $\coker\bar\nu_G=\coker(\nu_G)$. The displayed identity also yields $nL\subseteq L^G+L_G$, so $C_G$ is finite and $n$-torsion. Finally $\nu_G(s)=ns$ for $s\in L^G$, establishing the same annihilator for $\coker(\nu_G)$; that for $\coker(\kappa_G)$ follows from $nL_G\subseteq I_G L$.
+Passing the @{term:not:lattice-basic-invariants} through $L/I_G L$ gives $\ker\bar\nu_G=L_G/I_G L=\coker(\kappa_G)$ and $\coker\bar\nu_G=\coker(\nu_G)$. The displayed identity also yields $nL\subseteq L^G+L_G$, so $C_G$ is finite and $n$-torsion. Finally $\nu_G(s)=ns$ for $s\in L^G$, establishing the same annihilator for $\coker(\nu_G)$; that for $\coker(\kappa_G)$ follows from $nL_G\subseteq I_G L$.
 :::
 
 ::: {.example #ex:coinvariant-sign-action title="The augmentation image, the quotient, and the orthogonal lattice"}
 
-Let the @{term:def:group/group} $G=\{1,\sigma\}$ act on the rank-one @{term:def:lattice/lattice} $L=\langle1\rangle$ by $\sigma x=-x$. The map $\sigma-1$ has @{term:def:codomain-of-a-map/image} $I_GL=2L$. The @{term:def:invariant_coinvariant_lattices/module-coinvariants} are the quotient $L_G^{\mathrm{mod}}=L/2L\cong\ZZ/2$. Here $L^G=0$, so its orthogonal complement in $L$ is the whole @{term:def:lattice/lattice} $L_G=L$. The norm $1+\sigma$ vanishes. In @thm:invariants-coinvariants-integral the map $\kappa_G$ is the inclusion $2L\hookrightarrow L$, and its @{term:def:kernel-cokernel/cokernel} maps isomorphically to $L_G^{\mathrm{mod}}$. Saturating the augmentation @{term:def:codomain-of-a-map/image} recovers the orthogonal coinvariant @{term:def:lattice/lattice}, while quotienting $L$ by that @{term:def:codomain-of-a-map/image} retains the @{term:def:index}.
+Let the @{term:def:group/group} $G=\{1,\sigma\}$ act on the rank-one @{term:def:lattice/lattice} $L=\langle1\rangle$ by $\sigma x=-x$. The map $\sigma-1$ has @{term:def:codomain-of-a-map/image} $I_GL=2L$. The @{term:def:invariant_coinvariant_lattices/module-coinvariants} are the quotient $L_G^{\mathrm{mod}}=L/2L\cong\ZZ/2$. Here $L^G=0$, so its orthogonal complement in $L$ is the whole @{term:def:lattice/lattice} $L_G=L$. The @{term:not:lattice-basic-invariants} $1+\sigma$ vanishes. In @thm:invariants-coinvariants-integral the map $\kappa_G$ is the inclusion $2L\hookrightarrow L$, and its @{term:def:kernel-cokernel/cokernel} maps isomorphically to $L_G^{\mathrm{mod}}$. Saturating the augmentation @{term:def:codomain-of-a-map/image} recovers the @{term:def:orthogonal-complement/orthogonal} coinvariant @{term:def:lattice/lattice}, while quotienting $L$ by that @{term:def:codomain-of-a-map/image} retains the @{term:def:index}.
 :::
 
 ::: {.proposition #prop:group-augmentation-exact title="Derived augmentation sequences"}
@@ -108,7 +108,7 @@ $$
 :::
 
 ::: {.theorem #thm:integral-isotypic-decomposition title="Integral isotypic decomposition and its conductor"}
-Every nonzero $L_{\mathfrak p}$ is @{term:def:primitive-embedding/primitive}, @{term:def:polarization/nondegenerate}, and stable under $\bZ[G]$, and distinct components are orthogonal. Their orthogonal-sum map $j_\rho\colon\mathop{\perp}_{\mathfrak p\in\mathcal P_G}L_{\mathfrak p}\injects L$ has finite module-component @{term:def:kernel-cokernel/cokernel}, with
+Every nonzero $L_{\mathfrak p}$ is @{term:def:primitive-embedding/primitive}, @{term:def:polarization/nondegenerate}, and stable under $\bZ[G]$, and distinct components are @{term:def:orthogonal-complement/orthogonal}. Their orthogonal-sum map $j_\rho\colon\mathop{\perp}_{\mathfrak p\in\mathcal P_G}L_{\mathfrak p}\injects L$ has finite module-component @{term:def:kernel-cokernel/cokernel}, with
 $$
 \operatorname{Ann}_{\bZ}(\coker\Delta_G)
 \subseteq\operatorname{Ann}_{\bZ}\qty{\coker(U_{\mathrm{mod}}(j_\rho))}.
@@ -126,11 +126,11 @@ The integral @{term:def:group/group} ring is an order in the semisimple rational
 
 Every simple rational $G$-module admits a $G$-invariant positive-definite rational @{term:def:form-axioms} and hence is self-dual. Thus the group-ring @{term:def:endomorphism-monoid/involution} $g\mapsto g^{-1}$ fixes each minimal prime, making $a_{\mathfrak p}$ self-adjoint. For $x\in L_{\mathfrak p}$ and $y\in L_{\mathfrak q}$ with $\mathfrak p\ne\mathfrak q$, $a_{\mathfrak p}x=dx$ while $a_{\mathfrak p}y=0$, so $d\beta_L(x,y)=\beta_L(x,a_{\mathfrak p}y)=0$. This gives orthogonality; nondegeneracy follows because the components span $L_\bQ$.
 
-The quotient $\bZ[G]/J_G=\bZ$ identifies $L_{J_G}=L^G$. The other components lie in $L_G$. For $x\in L_G$, self-adjointness makes $a_{J_G}x\in L^G$ orthogonal to $L^G$, hence zero by @thm:invariants-coinvariants-integral. Thus $dx=\sum_{\mathfrak p\ne J_G}a_{\mathfrak p}x$, proving the asserted saturation equality.
+The quotient $\bZ[G]/J_G=\bZ$ identifies $L_{J_G}=L^G$. The other components lie in $L_G$. For $x\in L_G$, self-adjointness makes $a_{J_G}x\in L^G$ @{term:def:orthogonal-complement/orthogonal} to $L^G$, hence zero by @thm:invariants-coinvariants-integral. Thus $dx=\sum_{\mathfrak p\ne J_G}a_{\mathfrak p}x$, proving the asserted saturation equality.
 :::
 
 ::: {.example #ex:integral-cyclic-three-isotypic title="The regular lattice of a cyclic group of order three"}
-Let $G=C_3=\generators{g}$ and let $L=\bZ[G]$ carry the orthonormal integral bilinear form on the basis $(1,g,g^2)$. The regular left action preserves this form. The @{term:def:minimal-prime-ideal/minimal-prime-ideals} of $\bZ[C_3]\isoto\bZ[t]/(t^3-1)$ are $(t-1)$ and $(t^2+t+1)$. Their integral isotypic @{term:def:lattice/lattices} are
+Let $G=C_3=\generators{g}$ and let $L=\bZ[G]$ carry the orthonormal integral bilinear form on the @{term:def:based-module} $(1,g,g^2)$. The regular left action @{term:def:form-categories/preserves} this form. The @{term:def:minimal-prime-ideal/minimal-prime-ideals} of $\bZ[C_3]\isoto\bZ[t]/(t^3-1)$ are $(t-1)$ and $(t^2+t+1)$. Their integral isotypic @{term:def:lattice/lattices} are
 $$
 L_{(t-1)}=\bZ(1+g+g^2),\qquad
 L_{(t^2+t+1)}=(g-1)\bZ[C_3]
@@ -140,9 +140,9 @@ The first has Gram matrix $(3)$ and the second has Gram matrix
 $$
 \begin{pmatrix}2&-1\\-1&2\end{pmatrix}
 $$
-in the basis $(g-1,g^2-g)$; their sum embeds into $L$ with @{term:def:index} $3$. The conductor @{term:def:kernel-cokernel/cokernel} $\coker(\Delta_G)$ and the geometric orthogonal-splitting @{term:def:kernel-cokernel/cokernel} $C_G$ are both isomorphic to $\bZ/3\bZ$.
+in the @{term:def:based-module} $(g-1,g^2-g)$; their sum embeds into $L$ with @{term:def:index} $3$. The conductor @{term:def:kernel-cokernel/cokernel} $\coker(\Delta_G)$ and the geometric orthogonal-splitting @{term:def:kernel-cokernel/cokernel} $C_G$ are both isomorphic to $\bZ/3\bZ$.
 
-Here $I_G L=L_G$, and the norm maps $L$ onto $L^G$, so
+Here $I_G L=L_G$, and the [norm]{.other-sense} maps $L$ onto $L^G$, so
 $$
 \widehat H^{-1}(G,L)=0,\qquad
 \widehat H^0(G,L)=0,\qquad
@@ -198,9 +198,9 @@ is the trivial homomorphism.
 :::
 
 ::: {.proof}
-The fixed and orthogonal coinvariant @{term:def:lattice/lattices} are @{term:def:saturation/primitive}, @{term:def:polarization/nondegenerate}, mutually orthogonal, and have finite-index sum by @thm:invariants-coinvariants-integral. The unimodular gluing correspondence identifies their discriminant modules anti-isometrically and with the gluing @{term:def:kernel-cokernel/cokernel} $C_G$. The integral @{term:not:lattice-basic-invariants} identity gives $nC_G=0$, hence the annihilator and length assertions.
+The fixed and @{term:def:orthogonal-complement/orthogonal} coinvariant @{term:def:lattice/lattices} are @{term:def:saturation/primitive}, @{term:def:polarization/nondegenerate}, mutually @{term:def:orthogonal-complement/orthogonal}, and have finite-index sum by @thm:invariants-coinvariants-integral. The unimodular gluing correspondence identifies their discriminant modules anti-isometrically and with the gluing @{term:def:kernel-cokernel/cokernel} $C_G$. The integral @{term:not:lattice-basic-invariants} identity gives $nC_G=0$, hence the annihilator and length assertions.
 
-The gluing graph is invariant under $G$ because $G$ preserves $L$. Its first projection identifies it with $A_{S,q}$, on which $G$ acts trivially because it fixes $S$ pointwise. Its other projection identifies it with $A_{T,q}$, so equivariance of the graph forces the action on that module to be trivial as well.
+The gluing graph is invariant under $G$ because $G$ @{term:def:group-orbit/preserves} $L$. Its first projection identifies it with $A_{S,q}$, on which $G$ acts trivially because it fixes $S$ pointwise. Its other projection identifies it with $A_{T,q}$, so equivariance of the graph forces the action on that module to be trivial as well.
 :::
 
 
@@ -236,7 +236,7 @@ Equality of dimensions gives $\lambda_-\colon V_-\isoto V_+^{\perp}$, and $V_+^{
 ::: {.proposition #prop:involution_decomposition title="The eigensublattices and their gluing"}
 
 Let $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$ and let $G=\generators{I}$ for an isometry $I\in\Orth(L)$ satisfying $I^2=\id_L$.
-The invariant and @{term:not:invariant-coinvariant-sublattices/coinvariant-sublattices} $L^G$ and $L_G$ are @{term:def:primitive-embedding/primitive} and mutually orthogonal.
+The invariant and @{term:not:invariant-coinvariant-sublattices/coinvariant-sublattices} $L^G$ and $L_G$ are @{term:def:primitive-embedding/primitive} and mutually @{term:def:orthogonal-complement/orthogonal}.
 Moreover, each $v\in L$ decomposes orthogonally, up to a factor of $2$, as
 $$
 2\cdot v = v_+ + v_-,
@@ -250,7 +250,7 @@ $$
 
 ::: {.proof}
 
-By @thm:invariants-coinvariants-integral, $L^G$ and $L_G$ are @{term:def:saturation/primitive}; by definition, $L_G = (L^G)^{\perp L}$, so they are orthogonal.
+By @thm:invariants-coinvariants-integral, $L^G$ and $L_G$ are @{term:def:saturation/primitive}; by definition, $L_G = (L^G)^{\perp L}$, so they are @{term:def:orthogonal-complement/orthogonal}.
 For the decomposition, fix $v\in L$ and set $v_+ \definedas v + I(v)$ and $v_- \definedas v - I(v)$, both of which lie in $L$.
 Applying $I$ and using $I^2 = \id$,
 $$
@@ -268,7 +268,7 @@ L_G
 L\mathbin{\times}_{L_\QQ}(L_G)_\QQ.
 $$
 Because $v_-\in L\cap(L_G)_\QQ$, this pullback (@def:pullback-square) @{term:def:isomorphism-of-objects/isomorphism} gives $v_-\in L_G$.
-Adding the two expressions gives $v_+ + v_- = 2v$, and the summands are orthogonal since $v_+\in L^G$ and $v_-\in L_G = (L^G)^{\perp L}$.
+Adding the two expressions gives $v_+ + v_- = 2v$, and the summands are @{term:def:orthogonal-complement/orthogonal} since $v_+\in L^G$ and $v_-\in L_G = (L^G)^{\perp L}$.
 :::
 
 ::: {.proposition #prop:coinvariant_involution_2elementary title="The discriminant of the coinvariant lattice"}
@@ -351,7 +351,7 @@ U(2)&\xrightarrow{\sim}L_{\generators{I}},
 &x&\longmapsto(x,-x).
 \end{aligned}
 $$
-Their orthogonal-sum embedding has @{term:def:kernel-cokernel/cokernel} $C_{\generators{I}}\isoto U/2U\isoto(\bZ/2\bZ)^2$. On the other hand, the augmentation @{term:def:invariant_coinvariant_lattices/translation-submodule} equals the @{term:def:invariant_coinvariant_lattices/geometric-coinvariant-lattice}, and the norm $L\too L^{\generators{I}}$ is surjective. Therefore
+Their orthogonal-sum embedding has @{term:def:kernel-cokernel/cokernel} $C_{\generators{I}}\isoto U/2U\isoto(\bZ/2\bZ)^2$. On the other hand, the augmentation @{term:def:invariant_coinvariant_lattices/translation-submodule} equals the @{term:def:invariant_coinvariant_lattices/geometric-coinvariant-lattice}, and the @{term:not:lattice-basic-invariants} $L\too L^{\generators{I}}$ is surjective. Therefore
 $$
 \widehat H^{-1}(\generators{I},L)=0,\qquad
 \widehat H^0(\generators{I},L)=0,\qquad

@@ -38,7 +38,7 @@ is an @{term:def:singular-integral-affine-surface/integral-affine-sphere} with t
 ![The paired triangulations on the integral affine sphere.](/rendered/IASdoubletriang.jpg){#fig-k3-doubled-triangulation}
 :::
 
-When length coordinates reach zero, the singularities of $B(\lambda)$ can collide: a vertex of larger charge then corresponds to an anticanonical component with several interior blowups. On isotropic boundary rays the sphere can collapse to an interval. The Coxeter fan divides the positive cone by the combinatorial type of $(B(\lambda),R_{\mathrm{IA}})$ [@AET23, Intro. and §§6A–6B]. This construction supplies the combinatorial type of a Kulikov central @{term:def:base-scheme/fiber}. Its stable pair is obtained by the subsequent contraction in [@AET23, §7].
+When length coordinates reach zero, the singularities of $B(\lambda)$ can collide: a vertex of larger charge then corresponds to an anticanonical component with several interior blowups. On @{term:def:isotropic-subspace/isotropic} boundary rays the sphere can collapse to an interval. The Coxeter fan divides the positive cone by the combinatorial type of $(B(\lambda),R_{\mathrm{IA}})$ [@AET23, Intro. and §§6A–6B]. This construction supplies the combinatorial type of a Kulikov central @{term:def:base-scheme/fiber}. Its stable pair is obtained by the subsequent contraction in [@AET23, §7].
 
 The @{term:def:endomorphism-monoid/involution} determines the ramification divisor in the generic equatorial components, but the flat limit $R_0$ need not equal the scheme-theoretic fixed locus $\operatorname{Fix}(\iota_0)$ on a nongeneric Kulikov central @{term:def:base-scheme/fiber}. It is the Cartier divisor obtained by pulling back the fixed divisors from the stable equatorial models. Even when the @{term:def:endomorphism-monoid/involution} extends only birationally across the total family, [@AET23, Remark 6.22, Lemma 6.34, and Theorem 6.35] proves that this $R_0$ is the flat limit of the ramification divisors. This is the precise recognizability statement used to identify the ramification semifan.
 
@@ -48,11 +48,11 @@ For the $2$-elementary @{term:def:lattice/lattices} $T=(10+k,10-k,\delta)$ with 
 
 The unique limit asserted by separatedness of the stable-pair moduli problem is the stable pair after contraction, not a unique normal-crossings central @{term:def:base-scheme/fiber} or smoothing family. The same integral affine triangulation permits different @{term:cons:embedding-gluing-data}, and @{term:def:kulikov-model/kulikov-models} of a given punctured degeneration may differ by flops [@AE22, §6.2; @AET23, §§6–7]. The @{term:def:recognizable-divisor} controls the stable contraction across these choices.
 
-For Enriques degenerations the quotient complexes are $\RP^2$ and a disc in Type III, and a segment in Type II (@prop:enriques-quotient-dual-complex). The degree-two Enriques stable-limit components are read from the folded @{term:def:coxeter-diagram/coxeter-diagrams} (@prop:fen2-stable-limit-strata). The arithmetic test for marked Coble roots is @thm:coble-cusp-admissibility.
+For Enriques degenerations the quotient complexes are $\RP^2$ and a disc in Type III, and a segment in Type II (@prop:enriques-quotient-dual-complex). The degree-two Enriques stable-limit components are read from the folded @{term:def:coxeter-diagram/coxeter-diagrams} (@prop:fen2-stable-limit-strata). The @{term:def:hsd-arithmetic-subgroup/arithmetic} test for marked Coble roots is @thm:coble-cusp-admissibility.
 
-For a K3 quotient $\pi\colon X\to Y$ by a nonsymplectic @{term:def:endomorphism-monoid/involution}, the exceptional curves on $Y$ (irreducible curves of negative self-intersection) have square $-4$, $-2$, or $-1$. A $(-4)$-curve is the @{term:def:codomain-of-a-map/image} of a pointwise fixed $(-2)$-curve on $X$ and lies in the branch divisor. A $(-2)$-curve lifts to two disjoint $(-2)$-curves exchanged by the @{term:def:endomorphism-monoid/involution} and misses the branch divisor. A $(-1)$-curve has two possible lifts: one invariant curve meeting the ramification divisor twice, or two exchanged curves meeting once [@AE22, Lemma 4.2]. This distinction matters when a wall of the K3 @{term:def:nef-cone} descends to a wall of a quotient stable model.
+For a K3 quotient $\pi\colon X\to Y$ by a nonsymplectic @{term:def:endomorphism-monoid/involution}, the exceptional curves on $Y$ (irreducible curves of negative self-intersection) have square $-4$, $-2$, or $-1$. A $(-4)$-curve is the @{term:def:codomain-of-a-map/image} of a pointwise fixed $(-2)$-curve on $X$ and lies in the branch divisor. A $(-2)$-curve lifts to two disjoint $(-2)$-curves exchanged by the @{term:def:endomorphism-monoid/involution} and misses the branch divisor. A $(-1)$-curve has two possible lifts: one invariant curve meeting the ramification divisor twice, or two exchanged curves meeting once [@AE22, Lemma 4.2]. This distinction matters when a @{term:not:coxeter-polytope-faces} of the K3 @{term:def:nef-cone} descends to a @{term:not:coxeter-polytope-faces} of a quotient stable model.
 
-The degree-two K3 model also gives concrete boundary questions for the Enriques and Coble loci. At each Enriques cusp, which folded Coxeter walls survive the quotient by the @{term:def:enriques-surface/enriques-involution}? Can the K3 integral affine sphere be quotiented to an integral affine $\RP^2$ while keeping the divisor that determines its stable pair? For the Coble locus, how do the commuting Enriques and covering @{term:def:endomorphism-monoid/involutions} act on the affine complex, and how does the intersection of their ramification data mark the Coble root? Which collisions of affine singularities and equator edges change the stable surface, and which are changes of @{term:def:kulikov-model} by flops? The folded Coxeter strata below answer the component question for degree-two @{term:def:enriques-surface/enriques-surfaces}, and @thm:coble-cusp-admissibility supplies the arithmetic marking test. The geometric contraction question for a specified stable-pair family remains part of @prob:restricted-semifan, rather than of the now-proved normalized arithmetic restriction. A triangulated affine complex alone does not determine a unique smoothing or stable contraction, by @def:d-semistability and [@AET23, §§6–7].
+The degree-two K3 model also gives concrete boundary questions for the Enriques and Coble loci. At each Enriques cusp, which folded Coxeter @{term:not:coxeter-polytope-faces/walls} survive the quotient by the @{term:def:enriques-surface/enriques-involution}? Can the K3 integral affine sphere be quotiented to an integral affine $\RP^2$ while keeping the divisor that determines its stable pair? For the Coble locus, how do the commuting Enriques and covering @{term:def:endomorphism-monoid/involutions} act on the affine complex, and how does the intersection of their ramification data mark the Coble root? Which collisions of affine singularities and equator edges change the stable surface, and which are changes of @{term:def:kulikov-model} by flops? The folded Coxeter strata below answer the component question for degree-two @{term:def:enriques-surface/enriques-surfaces}, and @thm:coble-cusp-admissibility supplies the @{term:def:hsd-arithmetic-subgroup/arithmetic} marking test. The geometric contraction question for a specified stable-pair family remains part of @prob:restricted-semifan, rather than of the now-proved normalized @{term:def:hsd-arithmetic-subgroup/arithmetic} restriction. A triangulated affine complex alone does not determine a unique smoothing or stable contraction, by @def:d-semistability and [@AET23, §§6–7].
 
 ::: {.proposition #prop:fen2-limits-are-k3-quotients title="Enriques stable limits are quotients of K3 stable limits"}
 
@@ -83,10 +83,10 @@ For $k = 1, \dots, 5$ let $G_k$ be the folded @{term:def:coxeter-vinberg-diagram
 :::
 
 ::: {.proof}
-The restriction to the invariant subspace identifies the mirrors in a folding orbit.
-By [@AEGS25, Definition 5.4 and Lemma 5.5] the mirrors crossed in joining the resulting chambers are precisely those from the irrelevant orbits.
+The restriction to the invariant subspace identifies the @{term:not:hyperbolic-polytope-setting/mirrors} in a folding @{term:def:group-orbit/orbit}.
+By [@AEGS25, Definition 5.4 and Lemma 5.5] the @{term:not:hyperbolic-polytope-setting/mirrors} crossed in joining the resulting chambers are precisely those from the irrelevant @{term:def:group-orbit/orbits}.
 This gives the first assertion.
-For a Coxeter chamber, a face meeting the positive cone has negative definite normal root system, and an isotropic ray has maximal parabolic normal diagram [@AEGS25, §5.1].
+For a Coxeter chamber, a face meeting the positive cone has negative definite normal root system, and an @{term:def:isotropic-subspace/isotropic} ray has maximal parabolic normal diagram [@AEGS25, §5.1].
 This gives the second assertion on a fundamental chamber and its translates.
 
 In the Type III construction of [@AEGS25, §7.3] the maximal elliptic pieces give the largest components.
@@ -193,8 +193,7 @@ The successive vectors $(0,1),(-2,0),(0,-1)$ are closed by a
 horizontal base of vector $(2,0)$; no positive-size Symington
 surgery is needed. The central horizontal segment is fixed by
 the del Pezzo affine @{term:def:endomorphism-monoid/involution} but is outside the support of
-$R_{\IA}$, as required by the non-simple mirror
-[@AEGS25, §4.2 and Ex. 4.15].
+$R_{\IA}$, as required by the non-simple @{term:not:hyperbolic-polytope-setting/mirror} (see [@AEGS25, §4.2 and Ex. 4.15]).
 
 ![The cusp-two integral affine sphere, Kulikov central fiber, and Enriques dlt quotient [@AEGS25, Fig. 15].](/rendered/fig_ias_sterk2_models.png){#fig-ias-stk2-three-models}
 
@@ -251,23 +250,23 @@ $$
 \;\containing\; \Stab_{\Orth(\ten)}(\delta) ,
 $$
 and the inclusion has @{term:def:index} $2$.
-The @{term:def:group/group} $\Gamma_{\Co,2}$ is not this full @{term:def:group-orbit/stabilizer}: it is the @{term:def:transport-and-monodromy/monodromy-group} of the family of @def:coble-family-degree-two (@def:gamma-co-groups(5)), and @thm:gamma-co-is-the-stack-monodromy identifies it exactly with the positive part $R_{\gent}\cap\Orth^+(T_\Co)$. The full two-component stabilizer is not the monodromy group.
+The @{term:def:group/group} $\Gamma_{\Co,2}$ is not this full @{term:def:group-orbit/stabilizer}: it is the @{term:def:transport-and-monodromy/monodromy-group} of the family of @def:coble-family-degree-two (@def:gamma-co-groups(5)), and @thm:gamma-co-is-the-stack-monodromy identifies it exactly with the positive part $R_{\gent}\cap\Orth^+(T_\Co)$. The full two-component @{term:def:group-orbit/stabilizer} is not the monodromy group.
 :::
 
 ::: {.proof}
 
 Write $\ten = U \oplus U(2) \oplus E_8(2)$ with $U = \ZZ u \oplus \ZZ w$ as in @lem:coble-heegner-vector, so $\delta = u - w$ and $T_\Co = \ZZ\zeta \oplus U(2) \oplus E_8(2)$ with $\zeta = u + w$.
-A vector $x = au + bw + y$ with $y \in U(2) \oplus E_8(2)$ is orthogonal to $T_\Co$ exactly when $x \cdot \zeta = a + b = 0$ and $y$ is orthogonal to $U(2) \oplus E_8(2)$.
+A vector $x = au + bw + y$ with $y \in U(2) \oplus E_8(2)$ is @{term:def:orthogonal-complement/orthogonal} to $T_\Co$ exactly when $x \cdot \zeta = a + b = 0$ and $y$ is @{term:def:orthogonal-complement/orthogonal} to $U(2) \oplus E_8(2)$.
 That @{term:def:lattice/lattice} is nondegenerate, so $y = 0$ and $x = a\delta$.
 Hence $T_\Co^{\perp \ten} = \ZZ\delta$.
 
-An isometry $g$ of $\ten$ with $g(\ZZ\delta) = \ZZ\delta$ preserves $\delta^{\perp \ten} = T_\Co$.
-Conversely, if $g$ preserves $T_\Co$, then it preserves $T_\Co^{\perp \ten} = \ZZ\delta$.
+An isometry $g$ of $\ten$ with $g(\ZZ\delta) = \ZZ\delta$ @{term:def:group-orbit/preserves} $\delta^{\perp \ten} = T_\Co$.
+Conversely, if $g$ @{term:def:group-orbit/preserves} $T_\Co$, then it @{term:def:group-orbit/preserves} $T_\Co^{\perp \ten} = \ZZ\delta$.
 So $\Stab_{\Orth(\ten)}(T_\Co) = \Stab_{\Orth(\ten)}(\ZZ\delta)$.
 
 For $g$ in this @{term:def:group/group}, $g(\delta) \in \ZZ\delta$ and $g(\delta)^2 = -2$, so $g(\delta) = \epsilon(g)\,\delta$ with $\epsilon(g) \in \theset{\pm 1}$.
 The map $\epsilon$ is a homomorphism with @{term:def:kernel-cokernel} $\Stab_{\Orth(\ten)}(\delta)$.
-It is surjective, since $-\id_{\ten}$ preserves $\ZZ\delta$ and $\epsilon(-\id_{\ten}) = -1$.
+It is surjective, since $-\id_{\ten}$ @{term:def:group-orbit/preserves} $\ZZ\delta$ and $\epsilon(-\id_{\ten}) = -1$.
 So the @{term:def:index} is $2$.
 :::
 
@@ -284,11 +283,11 @@ Let $\delta \in \ten$ be the $(-2)$ vector of @lem:coble-heegner-vector.
 
 (1) Let $\alpha \in \ten$ have $\alpha^2 = -2$.
 By @thm:coble-heegner-line-unique there is $g \in \gent$ with $g(\ZZ\delta) = \ZZ\alpha$, so $g(\delta) = \pm\alpha$.
-The isometry $-\id$ of $\lkt$ preserves $\ten$ and $\tdp$. Its restriction $-\id_{\ten}$ lies in $\gent$ as defined in @def:gamma-co-groups: the discriminant group of $\ten$ has exponent $2$, so the induced discriminant action is the identity.
+The isometry $-\id$ of $\lkt$ @{term:def:group-orbit/preserves} $\ten$ and $\tdp$. Its restriction $-\id_{\ten}$ lies in $\gent$ as defined in @def:gamma-co-groups: the discriminant group of $\ten$ has exponent $2$, so the induced discriminant action is the identity.
 Replacing $g$ by $-g$ when $g(\delta) = -\alpha$ gives an element of $\gent$ that sends $\delta$ to $\alpha$.
 
 (2) By (1), for each $\alpha$ there is $g \in \gent$ with $g(\bD(\delta^{\perp})) = \bD(\alpha^{\perp})$, so the two hyperplane sections have the same @{term:def:codomain-of-a-map/image} in the quotient by $\gent$.
-An element of $\Stab_{\gent}(\ZZ\delta)$ preserves $\delta^{\perp}$ and hence $\bD(\delta^{\perp})$, and it identifies points of $\bD(\delta^{\perp})$ that already have the same @{term:def:codomain-of-a-map/image} in $\fentwo$.
+An element of $\Stab_{\gent}(\ZZ\delta)$ @{term:def:group-orbit/preserves} $\delta^{\perp}$ and hence $\bD(\delta^{\perp})$, and it identifies points of $\bD(\delta^{\perp})$ that already have the same @{term:def:codomain-of-a-map/image} in $\fentwo$.
 So the map factors through the quotient by $\Stab_{\gent}(\ZZ\delta)$.
 :::
 
@@ -828,14 +827,14 @@ $$
 $$
 Each of $\eta_2 = e'$, $\eta_3 = e'+f'+\bar\alpha_8$ and $\eta_4 = 2e'+f'+\bar\alpha_1$ lies in the $U(2)\oplus E_8(2)$ summand, on which $\delta$ vanishes, and $\eta_5 = 2e+2f+\bar\alpha_1$ has $U$-part $2u+2w$ with $\delta\cdot(2u+2w) = -2+2 = 0$ and $E_8(2)$-part on which $\delta$ vanishes.
 So $\delta\perp\eta_j$ for $j = 2,\dots,5$, the @{term:def:codomain-of-a-map/image} of $\delta$ in $K_{\eta_j}$ is a root of square $-2$, and $\delta$ itself marks the cusp; cusp $1$ is excluded by the @{term:def:lattice/lattice} type just given, so the marked cusps are exactly $2,3,4,5$ [@Ste91, Prop. 4.2.3, printed p. 16].
-The inventory of the admissible printed roots, with the identifications of the white nodes with $\pm\delta$, is the first half of `computations/reports/coble_cusp-admissibility-run.txt`, which also verifies that the reflection in every lift $r + k\eta_j$, $-6\leq k\leq 6$, of every white node lies in $\gent$.
+The inventory of the admissible printed roots, with the identifications of the white nodes with $\pm\delta$, is the first half of `computations/reports/coble_cusp-admissibility-run.txt`, which also verifies that the @{term:def:reflection-in-a-vector/reflection} in every lift $r + k\eta_j$, $-6\leq k\leq 6$, of every white node lies in $\gent$.
 
 **(3).** The first equivalence repeats the argument of (2) at a plane: a marking exists exactly when some root of $K_J$ has square $-2$, and the classes of square $-2$ of $K_J$ are exactly the @{term:def:codomain-of-a-map/images} of the $(-2)$ vectors of $\ten$ in $J^{\perp\ten}$, because every lift of such a class lies in $J^{\perp\ten}$ with the same square.
-For the second equivalence, if $[J]$ carries a marking with lift $\alpha = g(\delta)$, then $\delta\perp g^{-1}(J)$, so the translate $g^{-1}(J)$ lies in $\delta^{\perp\ten} = T_\Co$; conversely a translate contained in $T_\Co$ is orthogonal to $\delta$, and $\delta$ is a $(-2)$ vector.
-For the exclusion of the four types containing $1$: if some translate $g(J)$ lies in $T_\Co$, then every @{term:def:saturation/primitive} isotropic line of $g(J)$ lies in $T_\Co$ and has even divisibility in $\ten$ by @prop:coble-isotropic-even-in-ten, so no line of the plane represents cusp $1$, and the type of the plane in the notation of [@Ste91, §4.3.15, printed p. 26] avoids $1$.
+For the second equivalence, if $[J]$ carries a marking with lift $\alpha = g(\delta)$, then $\delta\perp g^{-1}(J)$, so the translate $g^{-1}(J)$ lies in $\delta^{\perp\ten} = T_\Co$; conversely a translate contained in $T_\Co$ is @{term:def:orthogonal-complement/orthogonal} to $\delta$, and $\delta$ is a $(-2)$ vector.
+For the exclusion of the four types containing $1$: if some translate $g(J)$ lies in $T_\Co$, then every @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} line of $g(J)$ lies in $T_\Co$ and has even divisibility in $\ten$ by @prop:coble-isotropic-even-in-ten, so no line of the plane represents cusp $1$, and the type of the plane in the notation of [@Ste91, §4.3.15, printed p. 26] avoids $1$.
 The four $1$-cusps whose closures contain cusp $1$ are exactly the four of Sterk's first kind, built from two inequivalent isotropic vectors [@Ste91, §4.3.16, printed p. 27], and they are of types $\{1,2\}$, $\{1,3\}$, $\{1,4\}$, $\{1,5\}$: cusp $1$ is incident with four $1$-cusps [@AEGS25, Lemma 5.2, printed p. 610], all of the first kind, since none of the five remaining types listed at [@Ste91, §4.3.17, printed p. 28] contains $1$, and the four first-kind types are then forced by the incidence counts $4,2,3,4,5$.
 The verdicts, the counts of $16$ classes of square $-2$, and explicit $(-2)$ vectors in $J^{\perp\ten}$ witnessing them, are the second half of `computations/reports/coble_cusp-admissibility-run.txt`: the @{term:def:parabolic-subdiagram/maximal-parabolic-subdiagrams} of Sterk's five printed diagrams, with their radicals saturated to planes, realize exactly the nine $1$-cusps of the diagram of [@Ste91, §4.4, Fig. 14, printed p. 28], with the incidences that figure shows, and the count of square-$(-2)$ classes is the same for every representative of a given type.
-At each of the five second-kind types the transcript exhibits a printed @{term:def:elliptic-subdiagram/parabolic-subdiagram} whose radical is orthogonal to $\delta$, so that the plane of Sterk's representative and that radical lies in $T_\Co$ and is marked by $\delta$ itself.
+At each of the five second-kind types the transcript exhibits a printed @{term:def:elliptic-subdiagram/parabolic-subdiagram} whose radical is @{term:def:orthogonal-complement/orthogonal} to $\delta$, so that the plane of Sterk's representative and that radical lies in $T_\Co$ and is marked by $\delta$ itself.
 
 **(4).** If $(I, r)$ is incident to $(J, r)$ with common lift $\alpha$, then $(I, r)$ is admissible exactly when $r^2 = -2$ exactly when $(J, r)$ is, by (1).
 For the extension statement, let $[I]$ be a marked $0$-cusp, so that after applying an element of $\gent$ the line is spanned by an @{term:def:isotropic-subspace/isotropic-vector} $e$ of $T_\Co$ and the marking is by $\delta$; let $[J]$ be incident to $[I]$.
@@ -847,7 +846,7 @@ The four failures are read off the cusp diagram: each marked cusp $x\in\{2,3,4,5
 
 ::: {.remark #rmk:cusp-admissibility-reflection title="Reflections in admissible cusp roots"}
 
-At Sterk's cusps $3$ and $5$, the folding @{term:def:endomorphism-monoid/involutions} are composed with @{term:def:lattice/lattice} reflections [@AEGS25, Lemma 3.10, p. 594]. For admissible roots, by @thm:coble-cusp-admissibility(1) the reflection in every lift of a square-$(-2)$ root lies in $\gent$ unconditionally, the discriminant @{term:def:codomain-of-a-map/image} of a $(-2)$ reflection being trivial, so the lift-dependence that @lem:sterk-reflection-lift-criterion(3) records for the printed $(-4)$ roots at cusps $2$, $3$ and $4$ cannot arise for the marking.
+At Sterk's cusps $3$ and $5$, the folding @{term:def:endomorphism-monoid/involutions} are composed with @{term:def:lattice/lattice} @{term:def:reflection-in-a-vector/reflections} (see [@AEGS25, Lemma 3.10, p. 594]). For admissible roots, by @thm:coble-cusp-admissibility(1) the @{term:def:reflection-in-a-vector/reflection} in every lift of a square-$(-2)$ root lies in $\gent$ unconditionally, the discriminant @{term:def:codomain-of-a-map/image} of a $(-2)$ @{term:def:reflection-in-a-vector/reflection} being trivial, so the lift-dependence that @lem:sterk-reflection-lift-criterion(3) records for the printed $(-4)$ roots at cusps $2$, $3$ and $4$ cannot arise for the marking.
 What fails at cusps $3$ and $5$ --- as at cusps $2$ and $4$ --- is the cusp-level extension along the incidence to the $1$-cusp of type $\{1,3\}$, respectively $\{1,5\}$, which carries no marking at all.
-The transcript `computations/reports/coble_cusp-admissibility-run.txt` also records, for every printed @{term:def:elliptic-subdiagram/parabolic-subdiagram}, which white nodes descend along it; that datum is a datum of Sterk's frame rather than of the $\gent$-class, since it says only that the printed root is orthogonal to the printed radical.
+The transcript `computations/reports/coble_cusp-admissibility-run.txt` also records, for every printed @{term:def:elliptic-subdiagram/parabolic-subdiagram}, which white nodes descend along it; that datum is a datum of Sterk's frame rather than of the $\gent$-class, since it says only that the printed root is @{term:def:orthogonal-complement/orthogonal} to the printed radical.
 :::

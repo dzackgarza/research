@@ -128,13 +128,13 @@ $$
 a finite sum by the support condition on $\mu$.
 So the Gram matrix is determined by the family $\eps(e_k)_{k\in I}$, and $\eps$ is determined by that family because $E$ is a @{term:def:based-module}.
 
-The displayed identity is associativity evaluated on a triple of basis vectors: with $z=e_l$,
+The displayed identity is associativity evaluated on a triple of @{term:def:based-module} vectors: with $z=e_l$,
 $$
 B(e_ie_j,e_l)=\Sum_k\mu^k_{ij}B(e_k,e_l)=\Sum_k\mu^k_{ij}G_{kl},
 \qquad
 B(e_i,e_je_l)=\Sum_k\mu^k_{jl}B(e_i,e_k)=\Sum_k\mu^k_{jl}G_{ik},
 $$
-and $B(xy,z)=B(x,yz)$ for all $x,y,z$ is equivalent to its holding on the basis, since both sides are trilinear.
+and $B(xy,z)=B(x,yz)$ for all $x,y,z$ is equivalent to its holding on the @{term:def:based-module}, since both sides are trilinear.
 :::
 
 ## Restriction to algebra generators {#sec-generators-do-not-determine}
@@ -158,7 +158,7 @@ For $R\ne0$, the values of $B$ on pairs drawn from a finite @{term:def:algebra-g
 
 ::: {.proof}
 
-If $R=0$, there is only the zero bilinear form. Assume $R\ne0$. A @{term:def:module-subcategories} submodule of a @{term:def:free-module} is contained in the span of a finite subset $E_0\subseteq E$, since each of finitely many generators involves finitely many basis vectors; so it suffices to treat $M\subseteq\operatorname{Span}_R E_0$.
+If $R=0$, there is only the zero bilinear form. Assume $R\ne0$. A @{term:def:module-subcategories} submodule of a @{term:def:free-module} is contained in the span of a finite subset $E_0\subseteq E$, since each of finitely many generators involves finitely many @{term:def:based-module} vectors; so it suffices to treat $M\subseteq\operatorname{Span}_R E_0$.
 Choose $e\in E\setminus E_0$.
 The forms
 $$
@@ -166,10 +166,10 @@ B_1\definedas0,
 \qquad
 B_2(e,e)\definedas1,\quad B_2\text{ zero on every other pair of basis vectors},
 $$
-are distinct and both vanish on $M\times M$, because every element of $M$ is a combination of basis vectors in $E_0$ and the cross terms $B_2(e,\text{-})$ and $B_2(\text{-},e)$ vanish off $e$.
+are distinct and both vanish on $M\times M$, because every element of $M$ is a combination of @{term:def:based-module} vectors in $E_0$ and the cross terms $B_2(e,\text{-})$ and $B_2(\text{-},e)$ vanish off $e$.
 Both are bilinear by @prop:gram-matrix-free-module, applied to their Gram matrices.
 
-A finite @{term:def:algebra-generating-set/algebra-generating-set} spans only finitely many basis vectors, so the same construction applies to the submodule it spans.
+A finite @{term:def:algebra-generating-set/algebra-generating-set} spans only finitely many @{term:def:based-module} vectors, so the same construction applies to the submodule it spans.
 The hypothesis that $E$ is not finite supplies $e\notin E_0$.
 :::
 
@@ -273,7 +273,7 @@ If $A$ is generated as a unital $R$-algebra by a finite set $S$, each of $\chi_L
 ::: {.proof}
 
 The first sentence is @prop:characters-pair evaluated on a pair of @{term:def:based-module} vectors: $G_{ij}=U(\phi)(e_i,e_j)=\phi(e_i\tensor_Re_j)=\chi_L(e_i)\chi_R(e_j)$.
-So the Gram matrix of $U(\phi)$ is the rank-one matrix $\chi_L\chi_R^{\mathsf T}$ over the basis $E$, and in particular it has rank at most one whatever the size of $E$.
+So the Gram matrix of $U(\phi)$ is the rank-one matrix $\chi_L\chi_R^{\mathsf T}$ over the @{term:def:based-module} $E$, and in particular it has @{term:def:rank-of-free-module/rank} at most one whatever the size of $E$.
 
 For the second, a unital $R$-algebra homomorphism $\chi\colon A\to R$ out of a generated algebra is determined by its restriction to the generators, since $\chi$ is $R$-linear and multiplicative and every element of $A$ is a polynomial in $S$.
 Not every assignment extends: $\chi$ must kill the relations, and by the universal property of $R\langle S\rangle$ in @def:algebra-generating-set the assignments that extend are the homomorphisms $R\langle S\rangle/(\text{relations})\to R$.

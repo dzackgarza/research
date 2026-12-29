@@ -35,7 +35,7 @@ The Coble $0$-cusp maps to the $0$-cusp $(18,0,0)_1$ of $\fttz$ (@lem:cusp_map_d
 Research: [research#785](https://github.com/dzackgarza/research/issues/785).
 
 Let $R=(r_i)_{i\in I}$ be the specified ordered ambient root family and let
-$c:\QQ^I\to V$ send the $i$th basis vector to $r_i$, where $V$ is the actual rational cusp @{term:def:lattice/lattice}. For an @{term:def:endomorphism-monoid/involution} $\sigma$ of $V$ and an action $P$ on the coefficient space, first prove $cP=\sigma c$. An @{term:def:endomorphism-monoid/involution} which is composed with a root reflection need not act as a permutation of the displayed simple roots.
+$c:\QQ^I\to V$ send the $i$th @{term:def:based-module} vector to $r_i$, where $V$ is the actual rational cusp @{term:def:lattice/lattice}. For an @{term:def:endomorphism-monoid/involution} $\sigma$ of $V$ and an action $P$ on the coefficient space, first prove $cP=\sigma c$. An @{term:def:endomorphism-monoid/involution} which is composed with a root @{term:def:reflection-in-a-vector/reflection} need not act as a permutation of the displayed simple roots.
 
 When $c$ is surjective and $cP=\sigma c$, taking invariants over $\QQ$ gives
 $$
@@ -44,9 +44,9 @@ $$
 $$
 Indeed, average any preimage of a fixed vector by $(1+P)/2$. Therefore
 $\dim V^\sigma=\dim(\QQ^I)^P-\dim(\ker c)^P$.
-The five actual fixed cusp @{term:def:lattice/lattices} in [@AEGS25, §3.7, Lemmas 3.9--3.11 and Corollary 3.12] have rank $10$. An @{term:def:codomain-of-a-map/image} in one of those rational spaces cannot have rank $11$. The archived figures $12,12,12,14$ and the reported rank $11$ must therefore be reconciled with the exact coefficient spaces, relation subspaces, @{term:def:endomorphism-monoid/involutions} and maps used.
+The five actual fixed cusp @{term:def:lattice/lattices} in [@AEGS25, §3.7, Lemmas 3.9--3.11 and Corollary 3.12] have @{term:def:rank-of-free-module/rank} $10$. An @{term:def:codomain-of-a-map/image} in one of those rational spaces cannot have @{term:def:rank-of-free-module/rank} $11$. The archived figures $12,12,12,14$ and the reported @{term:def:rank-of-free-module/rank} $11$ must therefore be reconciled with the exact coefficient spaces, relation subspaces, @{term:def:endomorphism-monoid/involutions} and maps used.
 
-Determine these maps and their integral saturation for all five cases, and prove the correspondence between the admissible polygon/surgery cone and the invariant monodromy cone, including its dimensions, @{term:def:lattice/lattice}, boundary faces and nonnegativity conditions.
+Determine these maps and their integral saturation for all five cases, and prove the correspondence between the admissible polygon/surgery @{term:def:closed-cone/cone} and the invariant monodromy @{term:def:closed-cone/cone}, including its dimensions, @{term:def:lattice/lattice}, boundary faces and nonnegativity conditions.
 :::
 
 ## Constructing the polygon

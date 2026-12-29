@@ -1,15 +1,15 @@
 # Determinant and spinor norm {#sec-lattice-spinor-norm}
 
-::: {.definition #def:spinor-norm title="Determinant and spinor-norm exact sequences" defines="$s_w$; normalized spinor norm; spinornorm-f|$\spinornorm_F$; so-v|$\SO(V)$; theta-f-v|$\Theta_F(V)$; normalized-spinor-norms|normalized spinor norms"}
+::: {.definition #def:spinor-norm title="Determinant and spinor-norm exact sequences" defines="$s_w$; normalized spinor norm; spinornorm-f|$\spinornorm_F$; so-v|$\SO(V)$; theta-f-v|$\Theta_F(V)$; normalized-spinor-norms|normalized spinor norms; norm; norms; reflection; reflections; initial-reflection|Reflection; initial-reflections|Reflections"}
 
 Let $F$ be a field of characteristic different from $2$, and let $(V,\beta)$ be a finite-dimensional @{term:def:polarization/nondegenerate} symmetric $F$-bilinear space.
-For anisotropic $w\in V$, define the reflection
+For anisotropic $w\in V$, define the @{term:def:spinor-norm/reflection}
 $$
 s_w(x)
 \definedas
 x-2\frac{\beta(x,w)}{\beta(w,w)}w.
 $$
-By the Cartan--Dieudonné theorem, these reflections generate the @{term:def:group/group} $\Orth(V)$ [@Mei13, Theorem 1.1].
+By the Cartan--Dieudonné theorem, these @{term:def:spinor-norm/reflections} generate the @{term:def:group/group} $\Orth(V)$ [@Mei13, Theorem 1.1].
 
 The @{term:def:spinor-norm/normalized-spinor-norm} is
 $$
@@ -61,7 +61,7 @@ $$
 $$
 Each character gives the short exact sequence from its @{term:def:kernel-cokernel} to $\Orth(L)$ to its @{term:def:codomain-of-a-map/image}. For an integral Gram matrix $B$, the spinor hypotheses hold in characteristic zero and at an odd prime $p$ exactly when $p\nmid\det B$.
 
-Define $\Orth^+(L)=\Theta_{\RR}(L)$. At a bad odd prime the local character on $\Orth(L\otimes\ZZ_p)$ is evaluated after extension to $\QQ_p$, as below; it is not the ordinary field spinor norm of the degenerate reduction. Characteristic two requires a separate construction.
+Define $\Orth^+(L)=\Theta_{\RR}(L)$. At a bad odd prime the local character on $\Orth(L\otimes\ZZ_p)$ is evaluated after extension to $\QQ_p$, as below; it is not the ordinary field spinor @{term:def:spinor-norm/norm} of the degenerate reduction. Characteristic two requires a separate construction.
 :::
 
 ::: {.proposition #prop:odd-prime-graded-spinor-character title="Intrinsic odd-prime determinant and spinor characters"}
@@ -72,7 +72,7 @@ L(i)=\{x\in L:b(x,L)\subset p^iR\},\qquad
 F_i=(L(i)+pL)/pL,\qquad
 V_i=F_i/F_{i+1}.
 $$
-These are the intrinsic Jordan graded spaces of Simon Brandhorst and Davide Cesare Veniani, [*Hensel lifting algorithms for quadratic forms*, arXiv:2303.11981v2, Definition 5.2 and Remark 5.3, p. 20](https://arxiv.org/pdf/2303.11981#page=20): their $H_i=L(i)+pL$ gives $\rho_i(L)=V_i$. They prove surjectivity of the graded action in Proposition 5.4. The character identities below are obtained from this structure and reflection parity in the normalization of @def:spinor-norm.
+These are the intrinsic Jordan graded spaces of Simon Brandhorst and Davide Cesare Veniani, [*Hensel lifting algorithms for quadratic forms*, arXiv:2303.11981v2, Definition 5.2 and Remark 5.3, p. 20](https://arxiv.org/pdf/2303.11981#page=20): their $H_i=L(i)+pL$ gives $\rho_i(L)=V_i$. They prove surjectivity of the graded action in Proposition 5.4. The character identities below are obtained from this structure and @{term:def:spinor-norm/reflection} parity in the normalization of @def:spinor-norm.
 
 For representatives in $L(i)$ the formula $b_i=p^{-i}b\bmod p$ induces a nondegenerate symmetric form on $V_i$. Every $g\in\Orth(L)$ induces $g_i\in\Orth(V_i,b_i)$. Write $\epsilon_i=0$ or $1$ according as $\det g_i=1$ or $-1$, and let $\iota:k^\times/k^{\times2}\to R^\times/R^{\times2}$ be the map given by any unit lift. With the normalized spinor norms of @def:spinor-norm,
 $$
@@ -83,23 +83,23 @@ $$
 :::
 
 ::: {.proof}
-Orthogonal elimination gives a Jordan decomposition
-$L=\perp_jU_j(p^j)$ with $U_j$ unimodular: choose a vector of minimum norm valuation; if the minimum pairing valuation occurs off the diagonal, a sum of the two vectors realizes it because $2$ is a unit. Split off its rank-one summand and iterate. In this decomposition,
+@{term:def:orthogonal-complement/initial-orthogonal} elimination gives a Jordan decomposition
+$L=\perp_jU_j(p^j)$ with $U_j$ unimodular: choose a vector of minimum @{term:not:lattice-basic-invariants} valuation; if the minimum pairing valuation occurs off the diagonal, a sum of the two vectors realizes it because $2$ is a unit. Split off its rank-one summand and iterate. In this decomposition,
 $$
 L(i)=\bigoplus_jp^{\max(i-j,0)}U_j,\qquad
 F_i=\bigoplus_{j\ge i}U_j/pU_j,\qquad
 (V_i,b_i)\cong(U_i/pU_i,\overline b_{U_i}).
 $$
-These formulas also prove that changes of representatives by $L(i+1)$ or $pL\cap L(i)$ do not affect the scaled pairing. The filtration itself is defined by $b$, so every isometry preserves it.
+These formulas also prove that changes of representatives by $L(i+1)$ or $pL\cap L(i)$ do not affect the scaled pairing. The filtration itself is defined by $b$, so every isometry @{term:def:group-orbit/preserves} it.
 
-By Cartan--Dieudonne, each $g_i$ is a product of anisotropic reflections. Lift the reflecting vectors to $U_i$; they have unit norm. Their reflections extend integrally by the identity on the other Jordan constituents. Thus $\Orth(L)\to\prod_i\Orth(V_i)$ is onto. A reflection lifted at scale $i$ has local spinor class $[p]^i$ times the lift of its normalized residue spinor class. Unit lifts define the same square class because $1+pR$ consists of squares by Hensel's lemma. Reflection parity is $\epsilon_i$.
+By Cartan--Dieudonne, each $g_i$ is a product of anisotropic @{term:def:spinor-norm/reflections}. Lift the reflecting vectors to $U_i$; they have unit @{term:not:lattice-basic-invariants}. Their @{term:def:spinor-norm/reflections} extend integrally by the identity on the other Jordan constituents. Thus $\Orth(L)\to\prod_i\Orth(V_i)$ is onto. A @{term:def:spinor-norm/reflection} lifted at scale $i$ has local spinor class $[p]^i$ times the lift of its normalized residue spinor class. Unit lifts define the same square class because $1+pR$ consists of squares by Hensel's lemma. @{term:def:spinor-norm/initial-reflection} parity is $\epsilon_i$.
 
-Brandhorst and Veniani describe the graded-action @{term:def:kernel-cokernel} and its congruence filtration in the same paper, pp. 23–24. At odd $p$ this @{term:def:kernel-cokernel} $N$ is pro-$p$. Its reduction modulo $p$ is block-unitriangular for the filtration, and successive congruence @{term:def:kernel-cokernel/kernels} are subgroups of additive matrix @{term:def:group/groups} over $k$. Every element of $N$ has a square root in $N$: in the closure of its cyclic subgroup, the compatible cyclic finite $p$-group quotients have unique square roots. Both the determinant and spinor characters have exponent-two targets, so they vanish on $N$. Comparing $g$ with a product of the lifted reflections gives both formulas.
+Brandhorst and Veniani describe the graded-action @{term:def:kernel-cokernel} and its congruence filtration in the same paper, pp. 23–24. At odd $p$ this @{term:def:kernel-cokernel} $N$ is pro-$p$. Its reduction modulo $p$ is block-unitriangular for the filtration, and successive congruence @{term:def:kernel-cokernel/kernels} are subgroups of additive matrix @{term:def:group/groups} over $k$. Every element of $N$ has a square root in $N$: in the closure of its cyclic subgroup, the compatible cyclic finite $p$-group quotients have unique square roots. Both the determinant and spinor characters have exponent-two targets, so they vanish on $N$. Comparing $g$ with a product of the lifted @{term:def:spinor-norm/reflections} gives both formulas.
 :::
 
 ::: {.corollary #cor:odd-prime-discriminant-kernel-character title="Character image of the local discriminant kernel"}
 
-Let $A=L^\#/L$ and $\widetilde\Orth(L)=\ker(\Orth(L)\to\Aut(A))$. Rick Miranda and David R. Morrison [@MM09, Ch. VII, Theorem 9.3, p. 170] compute its determinant--spinor @{term:def:codomain-of-a-map/image} in all three cases of the rank of the unimodular constituent. In their convention a reflection has spinor class $[b(w,w)/2]$; to use @def:spinor-norm multiply the spinor class by $[-1]$ when the determinant is $-1$. In the notation of @prop:odd-prime-graded-spinor-character, their classification reads
+Let $A=L^\#/L$ and $\widetilde\Orth(L)=\ker(\Orth(L)\to\Aut(A))$. Rick Miranda and David R. Morrison [@MM09, Ch. VII, Theorem 9.3, p. 170] compute its determinant--spinor @{term:def:codomain-of-a-map/image} in all three cases of the @{term:def:rank-of-free-module/rank} of the unimodular constituent. In their convention a @{term:def:spinor-norm/reflection} has spinor class $[b(w,w)/2]$; to use @def:spinor-norm multiply the spinor class by $[-1]$ when the determinant is $-1$. In the notation of @prop:odd-prime-graded-spinor-character, their classification reads
 $$
 \{(\det u,\iota(\spinornorm_k(u))):u\in\Orth(V_0,b_0)\}.
 $$
@@ -110,7 +110,7 @@ $\{\pm1\}\times R^\times/R^{\times2}$ when $\dim V_0\ge2$.
 ::: {.proof}
 If $g$ acts trivially on $A$ and $x\in L(i)$, then $p^{-i}x\in L^\#$ and $g(x)-x\in p^iL$. Therefore $g_i=1$ for $i>0$. The graded formula gives the indicated containment. Conversely any $u\in\Orth(V_0)$ lifts to an isometry of $U_0$, extended by identity on all other constituents; the unimodular constituent contributes no discriminant, so the lift is discriminant-trivial. This proves equality.
 
-In dimension at least two a nondegenerate binary diagonal subform $ax^2+by^2$ over $k$ represents every nonzero value $t$: the two sets of values $ax^2$ and $t-by^2$ have size $(p+1)/2$ and intersect. Reflections therefore realize both unit square classes at determinant $-1$, and products realize the determinant-$1$ classes. Dimensions zero and one follow directly.
+In dimension at least two a nondegenerate binary diagonal subform $ax^2+by^2$ over $k$ represents every nonzero value $t$: the two sets of values $ax^2$ and $t-by^2$ have size $(p+1)/2$ and intersect. @{term:def:spinor-norm/initial-reflections} therefore realize both unit square classes at determinant $-1$, and products realize the determinant-$1$ classes. Dimensions zero and one follow directly.
 :::
 
 The bad-reduction distinction is visible in
@@ -148,7 +148,7 @@ and consequently $-\id_L\in\Orth^+(L)$ exactly when $p$ is even.
 ::: {.proof}
 
 Since $\bR^*/(\bR^*)^2=\theset{\pm1}$ and $2>0$, the class $[(-1)^p/2^{p+q}]$ is $[(-1)^p]$.
-Diagonalising $L_\bR$ presents it as $\generators{1}^p\perp\generators{-1}^q$ with orthogonal @{term:def:based-module} $f_1,\dots,f_{p+q}$, and $-\id_L=s_{f_1}\circ\cdots\circ s_{f_{p+q}}$.
+Diagonalising $L_\bR$ presents it as $\generators{1}^p\perp\generators{-1}^q$ with @{term:def:orthogonal-complement/orthogonal} @{term:def:based-module} $f_1,\dots,f_{p+q}$, and $-\id_L=s_{f_1}\circ\cdots\circ s_{f_{p+q}}$.
 Multiplicativity of $\spinornorm_\bR$ over the composition and $\spinornorm_\bR(s_w)=[-\beta(w,w)/2]$ give
 $$
 \spinornorm_\bR(-\id_L)
@@ -173,14 +173,14 @@ Then $\Orth^+(L)=\Theta_\bR(L)$ is the subgroup of $\Orth(L)$ preserving each co
 Write $\chi\colon\Orth(L)\to\theset{\pm1}$ for the action on the two components of $C(L)$; it is a homomorphism because composition of linear maps is composition of permutations of a two-element set.
 Restriction of $\spinornorm_\bR$ to $\Orth(L)$ also takes values in $\theset{\pm1}\subset\bR^*/(\bR^*)^2$, since $\bR^*/(\bR^*)^2=\theset{\pm1}$, so $\chi$ and $\spinornorm_\bR$ are two homomorphisms $\Orth(L)\to\theset{\pm1}$.
 
-They agree on every reflection. For $w$ with $w^2<0$ one has $\spinornorm_\bR(s_w)=[-\tfrac12 w^2]=[1/2]=1$, and $s_w$ preserves $C(L)$ and each of its components: for $x\in C(L)$ the identity $s_w(x)^2=x^2>0$ keeps $x$ inside $C(L)$, and for a timelike $e$ one computes $\beta(e,s_we)=e^2-2\beta(e,w)^2/w^2>e^2>0$, so $s_we$ stays in the component of $e$. For $w$ with $w^2>0$ one has $\spinornorm_\bR(s_w)=[-\tfrac12 w^2]=[-1/2]=-1$, and $s_w(w)=-w$ carries the component containing $w$ to the other one, so $s_w$ exchanges the two components.
+They agree on every @{term:def:spinor-norm/reflection}. For $w$ with $w^2<0$ one has $\spinornorm_\bR(s_w)=[-\tfrac12 w^2]=[1/2]=1$, and $s_w$ @{term:def:group-orbit/preserves} $C(L)$ and each of its components: for $x\in C(L)$ the identity $s_w(x)^2=x^2>0$ keeps $x$ inside $C(L)$, and for a timelike $e$ one computes $\beta(e,s_we)=e^2-2\beta(e,w)^2/w^2>e^2>0$, so $s_we$ stays in the component of $e$. For $w$ with $w^2>0$ one has $\spinornorm_\bR(s_w)=[-\tfrac12 w^2]=[-1/2]=-1$, and $s_w(w)=-w$ carries the component containing $w$ to the other one, so $s_w$ exchanges the two components.
 
-By the Cartan--Dieudonné theorem [@Mei13, Theorem 1.1] the reflections generate $\Orth(L_\bR)$, so the two homomorphisms agree on $\Orth(L_\bR)$ and hence on $\Orth(L)$: $\chi=\spinornorm_\bR$ there, and $\Orth^+(L)=\Theta_\bR(L)=\ker\spinornorm_\bR=\ker\chi$ preserves each component.
+By the Cartan--Dieudonné theorem [@Mei13, Theorem 1.1] the @{term:def:spinor-norm/reflections} generate $\Orth(L_\bR)$, so the two homomorphisms agree on $\Orth(L_\bR)$ and hence on $\Orth(L)$: $\chi=\spinornorm_\bR$ there, and $\Orth^+(L)=\Theta_\bR(L)=\ker\spinornorm_\bR=\ker\chi$ @{term:def:group-orbit/preserves} each component.
 :::
 
 ## Orientation classes of a real quadratic space {#sec-orientation-classes}
 
-Throughout this section $(V,\beta)$ is a finite-dimensional nondegenerate symmetric $\bR$-bilinear space of signature $(p,q)$ in the sense of @def:signature.
+Throughout this section $(V,\beta)$ is a finite-dimensional nondegenerate symmetric $\bR$-bilinear space of @{term:def:signature} $(p,q)$ in the sense of @def:signature.
 Write $\Gr^+(V)$ for the set of $p$-dimensional subspaces of $V$ on which $\beta$ is @{term:def:definiteness/positive-definite}, topologized as a subset of the Grassmannian of $p$-planes in $V$, and write
 $$
 \widetilde\Gr^+(V)\too\Gr^+(V)
@@ -210,7 +210,7 @@ $$
 -\beta(\phi x,\phi x)<\beta(x,x)
 \qquad\text{for all }0\neq x\in W_0,
 $$
-which says that $\phi$ has @{term:def:operator-norm} (@not:lattice-basic-invariants) less than $1$ for the Euclidean norms $\beta|_{W_0}$ and $-\beta|_{W_0^\perp}$.
+which says that $\phi$ has @{term:def:operator-norm} (@not:lattice-basic-invariants) less than $1$ for the Euclidean [norms]{.other-sense} $\beta|_{W_0}$ and $-\beta|_{W_0^\perp}$.
 The map $W\mapsto\phi_W$ is therefore a homeomorphism from $\Gr^+(V)$ onto an open ball of $\Hom_\bR(W_0,W_0^\perp)$.
 A covering of a contractible space is trivial, so $\widetilde\Gr^+(V)$ has two components, and they are exchanged by $(W,o)\mapsto(W,-o)$.
 
@@ -230,12 +230,12 @@ The @{term:def:orientation-classes/negative-orientation-classes} of $V$ are the 
 
 ::: {.lemma #lem:orientation-classes-action title="The action of $\Orth(V)$ on the positive orientation classes"}
 
-1. For every $W\in\Gr^+(V)$, an isometry $g\in\Orth(V)$ preserves the @{term:def:orientation-classes/positive-orientation-classes} exactly when
+1. For every $W\in\Gr^+(V)$, an isometry $g\in\Orth(V)$ @{term:def:group-orbit/preserves} the @{term:def:orientation-classes/positive-orientation-classes} exactly when
 $$
 \det\qty{\pi_W\circ g|_W\colon W\too W}>0.
 $$
 2. The isometries that preserve the @{term:def:orientation-classes/positive-orientation-classes} form a subgroup of $\Orth(V)$ of @{term:def:index} at most $2$, and this subgroup contains $\Orth(V)^\circ$.
-3. If $p=0$, then every $g\in\Orth(V)$ preserves the @{term:def:orientation-classes/positive-orientation-classes}.
+3. If $p=0$, then every $g\in\Orth(V)$ @{term:def:group-orbit/preserves} the @{term:def:orientation-classes/positive-orientation-classes}.
 :::
 
 ::: {.proof}
@@ -244,8 +244,8 @@ An isometry $g$ maps a @{term:def:maximal-positive-definite-subspace/maximal-pos
 This is an action of $\Orth(V)$ on $\widetilde\Gr^+(V)$ by homeomorphisms, so $\Orth(V)$ acts on the two-element set of components.
 
 For (1), let $o$ be an orientation of $W$.
-By @lem:positive-grassmannian (3), the points $(gW,g_*o)$ and $(W,o)$ lie in the same component exactly when $\pi_W|_{gW}$ carries $g_*o$ to $o$, that is, when the automorphism $\pi_W\circ g|_W$ of $W$ preserves $o$.
-An automorphism of a real vector space preserves an orientation exactly when its determinant is positive.
+By @lem:positive-grassmannian (3), the points $(gW,g_*o)$ and $(W,o)$ lie in the same component exactly when $\pi_W|_{gW}$ carries $g_*o$ to $o$, that is, when the automorphism $\pi_W\circ g|_W$ of $W$ @{term:def:group-orbit/preserves} $o$.
+An automorphism of a real vector space @{term:def:group-orbit/preserves} an orientation exactly when its determinant is positive.
 
 For (2), the subgroup is the @{term:def:kernel-cokernel} of the action on the two-element set of components, so its @{term:def:index} is at most $2$.
 For fixed $W$, the determinant in (1) is a continuous function of $g$, so the subgroup is open and closed in $\Orth(V)$; it contains $\id$, and hence it contains the connected component $\Orth(V)^\circ$.
@@ -257,8 +257,8 @@ For (3), if $p=0$ then $W=0$ is the only point of $\Gr^+(V)$, and $\pi_W\circ g|
 
 Identify $\bR^\times/(\bR^\times)^2$ with $\theset{\pm1}$.
 
-1. An isometry $g\in\Orth(V)$ satisfies $\spinornorm_\bR(g)=+1$ exactly when $g$ preserves the @{term:def:orientation-classes/positive-orientation-classes} of $V$.
-2. For $g\in\Orth(V)=\Orth(V(-1))$, the real spinor @{term:not:lattice-basic-invariants} (@def:spinor-norm) of $g$ as an isometry of $V(-1)$ is $\det(g)\,\spinornorm_\bR(g)$. It is $+1$ exactly when $g$ preserves the @{term:def:orientation-classes/negative-orientation-classes} of $V$.
+1. An isometry $g\in\Orth(V)$ satisfies $\spinornorm_\bR(g)=+1$ exactly when $g$ @{term:def:group-orbit/preserves} the @{term:def:orientation-classes/positive-orientation-classes} of $V$.
+2. For $g\in\Orth(V)=\Orth(V(-1))$, the real spinor @{term:not:lattice-basic-invariants} (@def:spinor-norm) of $g$ as an isometry of $V(-1)$ is $\det(g)\,\spinornorm_\bR(g)$. It is $+1$ exactly when $g$ @{term:def:group-orbit/preserves} the @{term:def:orientation-classes/negative-orientation-classes} of $V$.
 3. If $V=V_1\perp V_2$ and $g_i\in\Orth(V_i)$, then $\spinornorm_\bR(g_1\oplus g_2)=\spinornorm_\bR(g_1)\,\spinornorm_\bR(g_2)$.
 4. If $L$ is a @{term:def:lattice/lattice} with $L_\bR=V$, then $\Orth^+(L)$ is the subgroup of $\Orth(L)$ of isometries that preserve the @{term:def:orientation-classes/positive-orientation-classes} of $V$, and $\Orth^+(L(-1))$ is the subgroup of isometries that preserve the @{term:def:orientation-classes/negative-orientation-classes} of $V$.
 :::
@@ -266,25 +266,25 @@ Identify $\bR^\times/(\bR^\times)^2$ with $\theset{\pm1}$.
 ::: {.proof}
 
 For (1), the action on the two @{term:def:orientation-classes/positive-orientation-classes} is a @{term:def:group/group} @{term:def:cells/morphism} $\Orth(V)\to\theset{\pm1}$ (@lem:orientation-classes-action (2)), and so is $\spinornorm_\bR$.
-The reflections generate $\Orth(V)$ [@Mei13, Theorem 1.1], so it suffices to compare the two @{term:def:cells/morphisms} on a reflection $s_w$.
+The @{term:def:spinor-norm/reflections} generate $\Orth(V)$ [@Mei13, Theorem 1.1], so it suffices to compare the two @{term:def:cells/morphisms} on a @{term:def:spinor-norm/reflection} $s_w$.
 If $\beta(w,w)>0$, choose $W\in\Gr^+(V)$ containing $w$.
-Then $s_w$ preserves $W$ and acts on it with determinant $-1$, so $s_w(W,o)=(W,-o)$ and $s_w$ exchanges the two classes; also $\spinornorm_\bR(s_w)=[-\beta(w,w)/2]=-1$ (@def:spinor-norm).
-If $\beta(w,w)<0$, the space $w^\perp$ has signature $(p,q-1)$; choose $W\in\Gr^+(V)$ inside $w^\perp$.
-Then $s_w$ fixes $W$ pointwise, so it preserves the two classes; also $\spinornorm_\bR(s_w)=+1$.
+Then $s_w$ @{term:def:group-orbit/preserves} $W$ and acts on it with determinant $-1$, so $s_w(W,o)=(W,-o)$ and $s_w$ exchanges the two classes; also $\spinornorm_\bR(s_w)=[-\beta(w,w)/2]=-1$ (@def:spinor-norm).
+If $\beta(w,w)<0$, the space $w^\perp$ has @{term:def:signature} $(p,q-1)$; choose $W\in\Gr^+(V)$ inside $w^\perp$.
+Then $s_w$ fixes $W$ pointwise, so it @{term:def:group-orbit/preserves} the two classes; also $\spinornorm_\bR(s_w)=+1$.
 
-For (2), the reflection in an anisotropic vector $w$ is the same isometry for $\beta$ and for $-\beta$, and its real spinor norm for $-\beta$ is $[\beta(w,w)/2]=-\spinornorm_\bR(s_w)=\det(s_w)\,\spinornorm_\bR(s_w)$.
-Both sides of the stated equality are @{term:def:group/group} @{term:def:cells/morphisms} that agree on the reflections, which generate $\Orth(V)$.
+For (2), the @{term:def:spinor-norm/reflection} in an anisotropic vector $w$ is the same isometry for $\beta$ and for $-\beta$, and its real spinor @{term:def:spinor-norm/norm} for $-\beta$ is $[\beta(w,w)/2]=-\spinornorm_\bR(s_w)=\det(s_w)\,\spinornorm_\bR(s_w)$.
+Both sides of the stated equality are @{term:def:group/group} @{term:def:cells/morphisms} that agree on the @{term:def:spinor-norm/reflections}, which generate $\Orth(V)$.
 The second statement is (1) for $V(-1)$.
 
-For (3), write each $g_i$ as a composite of reflections of $V_i$.
-For $w\in V_1$, the isometry $s_w\oplus\id_{V_2}$ is the reflection of $V$ in $w$, and the value $\beta(w,w)$ is the same in $V_1$ and in $V$; the same holds for $w\in V_2$.
+For (3), write each $g_i$ as a composite of @{term:def:spinor-norm/reflections} of $V_i$.
+For $w\in V_1$, the isometry $s_w\oplus\id_{V_2}$ is the @{term:def:spinor-norm/reflection} of $V$ in $w$, and the value $\beta(w,w)$ is the same in $V_1$ and in $V$; the same holds for $w\in V_2$.
 
 Statement (4) is (1) and (2) together with $\Orth^+(L)=\Theta_\bR(L)$ and $\Orth^+(L(-1))=\Theta_\bR(L(-1))$ from @def:lattice-spinor-kernels.
 :::
 
 ::: {.proposition #prop:orth-plus-definite title="$\Orth^+$ of a definite lattice"}
 
-Let $L$ be a @{term:def:lattice/lattice} of signature $(p,q)$.
+Let $L$ be a @{term:def:lattice/lattice} of @{term:def:signature} $(p,q)$.
 
 1. If $p=0$, then
 $$
@@ -300,9 +300,9 @@ $$
 
 Put $V\definedas L_\bR$.
 
-(1) If $p=0$, then every $g\in\Orth(V)$ preserves the @{term:def:orientation-classes/positive-orientation-classes} by @lem:orientation-classes-action (3), so $\Orth^+(L)=\Orth(L)$ by @prop:spinor-norm-orientation-classes (4).
+(1) If $p=0$, then every $g\in\Orth(V)$ @{term:def:group-orbit/preserves} the @{term:def:orientation-classes/positive-orientation-classes} by @lem:orientation-classes-action (3), so $\Orth^+(L)=\Orth(L)$ by @prop:spinor-norm-orientation-classes (4).
 
-(2) If $q=0$, then $V(-1)$ has signature $(0,p)$, and @lem:orientation-classes-action (3) for $V(-1)$ shows that every $g\in\Orth(V)$ preserves the @{term:def:orientation-classes/negative-orientation-classes} of $V$.
+(2) If $q=0$, then $V(-1)$ has @{term:def:signature} $(0,p)$, and @lem:orientation-classes-action (3) for $V(-1)$ shows that every $g\in\Orth(V)$ @{term:def:group-orbit/preserves} the @{term:def:orientation-classes/negative-orientation-classes} of $V$.
 By @prop:spinor-norm-orientation-classes (2), $\det(g)\,\spinornorm_\bR(g)=+1$, so $\spinornorm_\bR(g)=\det(g)$ for every $g\in\Orth(V)$.
 The @{term:def:kernel-cokernel} of $\det$ on $\Orth(L)$ is $\SO_\bR(L)$ (@def:lattice-spinor-kernels).
 :::
@@ -316,7 +316,7 @@ $$
 
 ::: {.proof}
 
-By @prop:spinor-norm-orientation-classes (1) and (2), an isometry lies in $\SO(V)\cap\Theta_\bR(V)$ exactly when it preserves both the positive and the @{term:def:orientation-classes/negative-orientation-classes} of $V$.
+By @prop:spinor-norm-orientation-classes (1) and (2), an isometry lies in $\SO(V)\cap\Theta_\bR(V)$ exactly when it @{term:def:group-orbit/preserves} both the positive and the @{term:def:orientation-classes/negative-orientation-classes} of $V$.
 The inclusion $\supseteq$ is therefore @lem:orientation-classes-action (2) for $V$ and for $V(-1)$.
 Let $g\in\SO(V)\cap\Theta_\bR(V)$, fix $W\in\Gr^+(V)$, and let $\phi\colon W\to W^\perp$ be the linear map whose graph is $gW$ (@lem:positive-grassmannian).
 For $t\in[0,1]$ let $W_t$ be the graph of $t\phi$; it lies in $\Gr^+(V)$, and $W_t^\perp$ is the graph of $t\phi^*\colon W^\perp\to W$, where $\beta(\phi x,y)=-\beta(x,\phi^*y)$.
@@ -325,9 +325,9 @@ Applying the Gram--Schmidt process to their @{term:def:codomain-of-a-map/images}
 Let $h_t\in\Orth(V)$ carry the chosen bases to these.
 Then $h_0=\id$, so $h_1\in\Orth(V)^\circ$, and $h_1W=gW$.
 
-The isometry $h_1^{-1}g$ lies in $\SO(V)\cap\Theta_\bR(V)$ and preserves $W$ and $W^\perp$; write it as $a\oplus b$ with $a\in\Orth(W)$ and $b\in\Orth(W^\perp)$.
-On the positive-definite space $W$ every reflection has real spinor @{term:not:lattice-basic-invariants} (@def:spinor-norm) $-1$ and determinant $-1$, so $\spinornorm_\bR(a)=\det a$.
-On the negative-definite space $W^\perp$ every reflection has real spinor norm $+1$, so $\spinornorm_\bR(b)=+1$.
+The isometry $h_1^{-1}g$ lies in $\SO(V)\cap\Theta_\bR(V)$ and @{term:def:group-orbit/preserves} $W$ and $W^\perp$; write it as $a\oplus b$ with $a\in\Orth(W)$ and $b\in\Orth(W^\perp)$.
+On the positive-definite space $W$ every @{term:def:spinor-norm/reflection} has real spinor @{term:not:lattice-basic-invariants} (@def:spinor-norm) $-1$ and determinant $-1$, so $\spinornorm_\bR(a)=\det a$.
+On the negative-definite space $W^\perp$ every @{term:def:spinor-norm/reflection} has real spinor @{term:def:spinor-norm/norm} $+1$, so $\spinornorm_\bR(b)=+1$.
 By @prop:spinor-norm-orientation-classes (3),
 $$
 \det a=\spinornorm_\bR(a)\,\spinornorm_\bR(b)=\spinornorm_\bR(h_1^{-1}g)=1,

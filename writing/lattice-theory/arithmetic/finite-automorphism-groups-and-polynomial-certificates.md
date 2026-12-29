@@ -24,7 +24,7 @@ At a common zero of the $f_i$, the displayed right side would be zero. The
 left side is one. Thus the identity excludes common zeros over every extension
 field of the coefficient field.
 
-For exact arithmetic, checking the identity is finite polynomial arithmetic.
+For exact [arithmetic]{.other-sense}, checking the identity is finite polynomial [arithmetic]{.other-sense}.
 Constructing it may be much harder. The existence of a certificate does not
 bound its size or make its production efficient.
 

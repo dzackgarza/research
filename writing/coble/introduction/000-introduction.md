@@ -12,7 +12,7 @@ There are finitely many automorphic forms of one weight whose map $V^*\to\PP^N$ 
 ::: {.proof}
 Apply [@BB66, §10.1] to $X$ and $\Gamma$, including $X$ itself among the rational boundary components.
 There are finitely many $\Gamma$-orbits of components.
-Two points of the same representative $F_i$ become identified precisely under its stabilizer, whose effective action on $F_i$ is $\Gamma(F_i)$.
+Two points of the same representative $F_i$ become identified precisely under its @{term:def:group-orbit/stabilizer}, whose effective action on $F_i$ is $\Gamma(F_i)$.
 This gives the stated disjoint union.
 The extension sheaf of [@BB66, §10.2] gives this Satake space its normal irreducible analytic structure and the indicated locally closed strata by [@BB66, Theorem 10.4].
 The common-weight forms of [@BB66, Theorem 10.11] then identify this analytic space with their normally projective @{term:def:codomain-of-a-map/image}.
@@ -27,7 +27,7 @@ The Baily--Borel compactification of $F_{2d} = D_{L_{2d}}/\Gamma_{L_{2d}}$.
 ::: {#fig-coxeter-fan-cone .figure}
 \input{tikz/hyperbolic_cone_fundamental_domain.tikz}
 
-A fundamental polyhedron $P$ for the @{term:def:weyl-group} of a hyperbolic lattice acting on the positive cone $\mcc$, together with its @{term:def:codomain-of-a-map/images} under the reflections in the walls of $P$; the Coxeter fan is the resulting decomposition of $\mcc$.
+A fundamental polyhedron $P$ for the @{term:def:weyl-group} of a hyperbolic lattice acting on the positive cone $\mcc$, together with its @{term:def:codomain-of-a-map/images} under the @{term:def:reflection-in-a-vector/reflections} in the @{term:not:coxeter-polytope-faces/walls} of $P$; the Coxeter fan is the resulting decomposition of $\mcc$.
 Such a polyhedron is computed by Vinberg's algorithm [@Vin75, §1.4].
 :::
 
@@ -35,9 +35,9 @@ Such a polyhedron is computed by Vinberg's algorithm [@Vin75, §1.4].
 
 Research: [research#650](https://github.com/dzackgarza/research/issues/650), [research#671](https://github.com/dzackgarza/research/issues/671).
 
-Construct a geometric compactification of the intrinsic Coble surface moduli, with its objects, @{term:def:isomorphism-of-objects/isomorphisms} and stable limits, and compare it with the arithmetic @{term:def:hsd-period-domain/period} quotient $F_\Co$. For a KSBA realization, the pair functor, divisor and coefficients, and the independence or descent of any auxiliary polarization are part of @qst:coble-unpolarized-compactification.
+Construct a geometric compactification of the intrinsic Coble surface moduli, with its objects, @{term:def:isomorphism-of-objects/isomorphisms} and stable limits, and compare it with the @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:hsd-period-domain/period} quotient $F_\Co$. For a KSBA realization, the pair functor, divisor and coefficients, and the independence or descent of any auxiliary polarization are part of @qst:coble-unpolarized-compactification.
 
-For that specified geometric compactification, the conjectural comparison is a @{term:def:cells/morphism} from its normalization to a semitoroidal compactification $\overline F_\Co^{\{\mathcal F_I\}}$, for a compatible collection of semifans at the zero-dimensional cusps. At a cusp represented by $v_1$, the relevant Coxeter fan is the fan in the hyperbolic cusp @{term:def:lattice/lattice} $v_1^\perp/\ZZ v_1\cong I_{1,8}(2)$, not a hyperbolic fan of the signature-$(2,9)$ @{term:def:lattice/lattice} $T_\Co$. Determine the refinement or coarsening relation and wall relevance for the geometric stable divisor, and the boundary strata as stable component pairs with their conductor and gluing, constructed from the corresponding integral-affine and sub-Dynkin data.
+For that specified geometric compactification, the conjectural comparison is a @{term:def:cells/morphism} from its normalization to a semitoroidal compactification $\overline F_\Co^{\{\mathcal F_I\}}$, for a compatible collection of semifans at the zero-dimensional cusps. At a cusp represented by $v_1$, the relevant Coxeter fan is the fan in the hyperbolic cusp @{term:def:lattice/lattice} $v_1^\perp/\ZZ v_1\cong I_{1,8}(2)$, not a hyperbolic fan of the signature-$(2,9)$ @{term:def:lattice/lattice} $T_\Co$. Determine the refinement or coarsening relation and @{term:not:coxeter-polytope-faces} relevance for the geometric stable divisor, and the boundary strata as stable component pairs with their conductor and gluing, constructed from the corresponding integral-affine and sub-Dynkin data.
 
 The degree-two and plane-presentation closures satisfy @cor:coble-polarized-semitoroidal-closures. Their comparison with the unpolarized compactification includes the forgetful @{term:def:cells/morphisms} and boundary @{term:def:base-scheme/fibres} of @qst:coble-unpolarized-compactification.
 :::

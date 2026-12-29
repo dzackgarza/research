@@ -4,7 +4,7 @@
 
 ::: {.definition #def:dlt-model title="dlt models and half-divisor models" defines="dlt model; half-divisor model; mcz|$\mcz$; mcz-mcr-mcz|$(\mcz,\mcr_{\mcz})$; half-divisor-models|half-divisor models; dlt-models|dlt models; initial-dlt-models|Dlt models"}
 
-Let $\mcx \to (C,0)$, resp. $(\mcx,\mcr)\to(C,0)$, be a @{term:def:kulikov-model}, resp. a @{term:def:coble-divisor-model}, of Enriques K3 surfaces on which the @{term:def:enriques-surface/enriques-involution} $\iota_\En$ is a regular @{term:def:endomorphism-monoid/involution} of $\mcx$, resp. a regular @{term:def:endomorphism-monoid/involution} that preserves $\mcr$.
+Let $\mcx \to (C,0)$, resp. $(\mcx,\mcr)\to(C,0)$, be a @{term:def:kulikov-model}, resp. a @{term:def:coble-divisor-model}, of Enriques K3 surfaces on which the @{term:def:enriques-surface/enriques-involution} $\iota_\En$ is a regular @{term:def:endomorphism-monoid/involution} of $\mcx$, resp. a regular @{term:def:endomorphism-monoid/involution} that @{term:def:group-orbit/preserves} $\mcr$.
 The @{term:def:dlt-model}, resp. the @{term:def:dlt-model/half-divisor-model}, is the quotient by the @{term:def:enriques-surface/enriques-involution}:
 $$
 \mcz \definedas \mcx/\iota_\En,
@@ -72,8 +72,8 @@ In Type $\latII$, $\Gamma(\mcz_0)$ is a segment [@AEGS25, Prop. 4.8].
 ::: {.proof}
 The cusp and @{term:def:endomorphism-monoid/involution} classification in [@AEGS25, §3.2] gives the two sphere actions in Type III and the two actions on the interval in Type II.
 The antipodal action identifies opposite points and hence gives the projective plane.
-A reflection exchanging the hemispheres leaves a closed hemisphere as fundamental domain, with the equator fixed, giving a disc.
-For an interval both the identity and reflection have an interval as quotient.
+A @{term:def:reflection-in-a-vector/reflection} exchanging the hemispheres leaves a closed hemisphere as fundamental domain, with the equator fixed, giving a disc.
+For an interval both the identity and @{term:def:reflection-in-a-vector/reflection} have an interval as quotient.
 For the indicated half-divisor models [@AEGS25, Proposition 4.8] identifies these quotients with the dual complexes downstairs and assigns the antipodal case to cusp $1$ and the hemisphere case to cusps $2$ through $5$.
 :::
 
@@ -113,8 +113,8 @@ and Corollary 8.13].
 
 The loci of monodromy invariants giving a fixed stable combinatorial
 type determine the semifan. Cones [index]{.other-sense} boundary strata, with the
-arithmetic identifications of the compactification; a stratum is a
-moduli space, not the cone itself [@AE23, §5C and Theorem 9.3;
+@{term:def:hsd-arithmetic-subgroup/arithmetic} identifications of the compactification; a stratum is a
+moduli space, not the @{term:def:closed-cone/cone} itself [@AE23, §5C and Theorem 9.3;
 @AEGS25, Theorem 5.9]. Fixing the Picard--Lefschetz transformation and
 these combinatorial data does not determine the @{term:def:isomorphism-of-objects/isomorphism} class of
 the stable limit: nonuniqueness already occurs in Type II.
@@ -153,7 +153,7 @@ $j$-values. The constancy statement supplies divisor models with the
 same combinatorial data for those degenerations. Their stable limits
 are non-isomorphic because their recovered $j$-invariants differ.
 This argument uses only transformations of actual degenerations;
-it requires no assertion that every isotropic @{term:def:lattice/lattice} vector is
+it requires no assertion that every @{term:def:isotropic-subspace/isotropic} @{term:def:lattice/lattice} vector is
 geometrically admissible.
 :::
 

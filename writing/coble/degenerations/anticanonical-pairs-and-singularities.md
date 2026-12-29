@@ -80,7 +80,7 @@ For any @{term:def:toric-model-anticanonical} of $(V,D)$, the number of interior
 
 ::: {.proof}
 
-The toric pair $(\bar V,\bar D)$ has @{term:def:charge} $0$ by @prop:charge-under-blowup. Each interior blowup raises charge by $1$, and each corner blowup preserves it. Thus the charge of $(V',D')$ is the number of interior blowups and equals the charge of $(V,D)$ [@AE22, §6.1].
+The toric pair $(\bar V,\bar D)$ has @{term:def:charge} $0$ by @prop:charge-under-blowup. Each interior blowup raises charge by $1$, and each corner blowup [preserves]{.other-sense} it. Thus the charge of $(V',D')$ is the number of interior blowups and equals the charge of $(V,D)$ [@AE22, §6.1].
 :::
 
 ::: {.example #ex:nine-interior-blowups title="Nine interior blowups of $\PP^1\times\PP^1$"}

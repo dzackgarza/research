@@ -24,9 +24,9 @@ $$
 \chi(E)=r\chi(\OO_X)+\frac12c_1(E)\cdot(c_1(E)-K_X)-c_2(E).
 $$
 On an @{term:def:enriques-surface} $K_X$ is numerically trivial and
-$\chi(\OO_X)=1$. For rank two this becomes
+$\chi(\OO_X)=1$. For @{term:def:rank-of-free-module/rank} two this becomes
 $\chi(E)=2+\tfrac12c_1(E)^2-c_2(E)$.
-On a K3 surface $\chi(\OO_X)=2$ and $K_X=0$, so for any rank $r$
+On a K3 surface $\chi(\OO_X)=2$ and $K_X=0$, so for any @{term:def:rank-of-free-module/rank} $r$
 the formula is
 $$
 \chi(E)=2r+\frac12c_1(E)^2-c_2(E).

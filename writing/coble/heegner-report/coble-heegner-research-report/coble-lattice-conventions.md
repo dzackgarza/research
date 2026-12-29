@@ -4,7 +4,7 @@
 
 Write $T_{\mathrm{En}} \cong U\oplus E(2)$ and $E=U\oplus E_8$.
 
-Choose a standard basis $e,f$ of the first copy of $U$, and define $\alpha=e-f$ and $\eta=e+f$.
+Choose a standard @{term:def:based-module} $e,f$ of the first copy of $U$, and define $\alpha=e-f$ and $\eta=e+f$.
 
 Then $\alpha^2=-2$, $\eta^2=2$, and $(\alpha,\eta)=0$.
 
@@ -17,7 +17,7 @@ T_{\Co}
  \cong \langle2\rangle\oplus U(2)\oplus E_8(2).
 $$
 
-It has signature $(2,9)$, rank $11$, discriminant group $(\bZ/2)^{11}$, and $2$-elementary invariant $\delta=1$.
+It has @{term:def:signature} $(2,9)$, @{term:def:rank-of-free-module/rank} $11$, discriminant group $(\bZ/2)^{11}$, and $2$-elementary invariant $\delta=1$.
 Equivalently, $T_{\Co}\cong I_{2,9}(2)$.
 :::
 
@@ -31,20 +31,20 @@ $$
 $$
 and $e=\tfrac12(\eta+\alpha)$, $f=\tfrac12(\eta-\alpha)$, so $\bZ\alpha\oplus\bZ\eta$ is the sublattice of $U$ of @{term:def:index} $2$ with Gram matrix $\operatorname{diag}(-2,2)$.
 An element $x=ae+bf$ satisfies $x\cdot\alpha=(ae+bf)\cdot(e-f)=-a+b$, so $x\in\alpha^{\perp}$ exactly when $a=b$, that is $\alpha^{\perp}\cap U=\bZ\eta=\langle2\rangle$.
-Since $E(2)$ is orthogonal to $U$, the complement is
+Since $E(2)$ is @{term:def:orthogonal-complement/orthogonal} to $U$, the complement is
 $$
 T_{\Co}=\alpha^{\perp}_{T_{\mathrm{En}}}=\bZ\eta\oplus E(2)\cong\langle2\rangle\oplus U(2)\oplus E_8(2).
 $$
 
 *Rank and signature.*
-$\langle2\rangle$ contributes $(1,0)$, $U(2)$ contributes $(1,1)$ because the isotropic (@def:orthogonal-complement) basis (@def:based-module) $e,f$ of $U$ survives the twist (@def:form-twist), and $E_8(2)$ is negative definite (@def:definiteness) of rank $8$; by @def:signature signatures add over an orthogonal sum of nondegenerate (@def:polarization) summands, so $\signature(T_{\Co})=(2,1+8)=(2,9)$ and the rank is $1+2+8=11$.
+$\langle2\rangle$ contributes $(1,0)$, $U(2)$ contributes $(1,1)$ because the @{term:def:isotropic-subspace/isotropic} @{term:def:based-module} $e,f$ of $U$ survives the twist (@def:form-twist), and $E_8(2)$ is negative definite (@def:definiteness) of @{term:def:rank-of-free-module/rank} $8$; by @def:signature @{term:def:signature/signatures} add over an orthogonal sum of nondegenerate (@def:polarization) summands, so $\signature(T_{\Co})=(2,1+8)=(2,9)$ and the @{term:def:rank-of-free-module/rank} is $1+2+8=11$.
 
 *Discriminant group.*
 Each summand has determinant a power of $2$, so $T_{\Co}$ is integral and its discriminant is a $2$-group; by @prop:discriminant-orthogonal-sum the discriminant of an orthogonal sum is the orthogonal sum of the discriminants, and here
 $$
 \abs{A_{\langle2\rangle}}=2,\qquad \abs{A_{U(2)}}=4=2^2,\qquad \abs{A_{E_8(2)}}=2^8,
 $$
-the first because $\langle2\rangle$ is rank one with Gram $(2)$, the second because $\det U(2)=-4$, the third because $\det E_8=1$ makes $\det E_8(2)=2^8$.
+the first because $\langle2\rangle$ is @{term:def:rank-of-free-module/rank} one with Gram $(2)$, the second because $\det U(2)=-4$, the third because $\det E_8=1$ makes $\det E_8(2)=2^8$.
 So $\abs{A_{T_{\Co}}}=2^{1+2+8}=2^{11}$, and since $2T_{\Co}^{\#}\subseteq T_{\Co}$ the @{term:def:group/group} is $(\bZ/2)^{11}$.
 
 *The invariant $\delta$.*
@@ -55,13 +55,13 @@ q(\eta/2)=\tfrac{1}{4}\,\eta^2=\tfrac12.
 $$
 The class $[\tfrac12]$ lies outside $\bZ/2\bZ$, so $\delta(T_{\Co})=1$. In the $U(2)$ summand, by contrast, $q((e+f)/2)=1$ lies in $\bZ/2\bZ$.
 
-Finally $T_{\Co}$ is even: every vector of $\langle2\rangle\perp U(2)\perp E_8(2)$ has even square, $\eta^2 = 2$ being even in $\bZ$. An even $2$-elementary @{term:def:lattice/lattice} of signature $(2,9)$ with $A=(\bZ/2)^{11}$ and $\delta=1$ is unique by @thm:two-elementary-classification, and this one is $I_{2,9}(2)$ in the notation of @sec-unimodular-lattice-classification.
+Finally $T_{\Co}$ is even: every vector of $\langle2\rangle\perp U(2)\perp E_8(2)$ has even square, $\eta^2 = 2$ being even in $\bZ$. An even $2$-elementary @{term:def:lattice/lattice} of @{term:def:signature} $(2,9)$ with $A=(\bZ/2)^{11}$ and $\delta=1$ is unique by @thm:two-elementary-classification, and this one is $I_{2,9}(2)$ in the notation of @sec-unimodular-lattice-classification.
 :::
 
 ## The invariant lattice and the composite involution $I_{\Co}=w_\alpha I_{\mathrm{En}}$ {#sec-coble-involution}
 
 Let $I_{\mathrm{En}}$ be the Enriques involution on the K3 @{term:def:lattice/lattice}, acting as $+1$ on $S_{\mathrm{En}}$ and as $-1$ on $T_{\mathrm{En}}$.
-Let $w_\alpha$ be the reflection in the root $\alpha$.
+Let $w_\alpha$ be the @{term:def:reflection-in-a-vector/reflection} in the root $\alpha$.
 
 ::: {.construction #cons:coble-involution title="The composite involution $I_{\Co}=w_\alpha I_{\mathrm{En}}$" defines="$I_{\Co}$"}
 Define the @{term:def:endomorphism-monoid/involution} @{term:cons:coble-involution} by
@@ -111,7 +111,7 @@ so $y = I_\Co y$ forces $2y_T = -(y_T\cdot\alpha)\alpha$. Writing $y_T = q\alpha
 $$L_{K3}^{I_\Co = 1} = S_\En\oplus\bZ\alpha,$$
 and the $(-1)$-eigenspace is $T_\Co$ by the same computation with the sign reversed.
 
-*The type.* The summands $S_\En\cong U(2)\oplus E_8(2)$ and $\bZ\alpha\cong\langle-2\rangle$ are orthogonal, so the invariant lattice is $U(2)\oplus E_8(2)\oplus\langle-2\rangle$, of signature (@def:signature) $(1,\ 1+8+1) = (1,10)$ (summing to the rank $11$), determinant $(-2)\det S_\En = 2048$ and discriminant group $(\bZ/2)^{11}$: the even (@def:even-lattice) $2$-elementary @{term:def:lattice/lattice} $I_{1,10}(2)$. The invariant lattice and $T_\Co$ are mutually orthogonal complements in $\lkt$ of ranks $11+11 = 22$, and $S_\Co\oplus T_\Co$ has @{term:def:index} $2^{11}$ there.
+*The type.* The summands $S_\En\cong U(2)\oplus E_8(2)$ and $\bZ\alpha\cong\langle-2\rangle$ are @{term:def:orthogonal-complement/orthogonal}, so the invariant lattice is $U(2)\oplus E_8(2)\oplus\langle-2\rangle$, of @{term:def:signature} $(1,\ 1+8+1) = (1,10)$ (summing to the @{term:def:rank-of-free-module/rank} $11$), determinant $(-2)\det S_\En = 2048$ and discriminant group $(\bZ/2)^{11}$: the even (@def:even-lattice) $2$-elementary @{term:def:lattice/lattice} $I_{1,10}(2)$. The invariant lattice and $T_\Co$ are mutually orthogonal complements in $\lkt$ of @{term:def:rank-of-free-module/ranks} $11+11 = 22$, and $S_\Co\oplus T_\Co$ has @{term:def:index} $2^{11}$ there.
 
 :::
 
@@ -127,7 +127,7 @@ For every $\beta\in T_\En$ with $\beta^2=-2$, the pair $(I_\En,w_\beta I_\En)$ i
 :::
 
 ::: {.proof}
-By @thm:coble-root-orbit-uniqueness-published, there is $g\in\gent$ carrying $\beta$ to $\alpha$. By the definition of $\gent$ as the restriction @{term:def:codomain-of-a-map/image} of the degree-two K3-lattice centralizer, verified in @prop:sterk-group-identification, lift $g$ to $\widetilde g\in\Orth(\lkt)$ commuting with $I_\En$. Reflections commute with transport by an isometry: $\widetilde g w_\beta\widetilde g^{-1}=w_{\widetilde g\beta}=w_\alpha$. Consequently $\widetilde g(w_\beta I_\En)\widetilde g^{-1}=w_\alpha I_\En$, while $\widetilde gI_\En\widetilde g^{-1}=I_\En$.
+By @thm:coble-root-orbit-uniqueness-published, there is $g\in\gent$ carrying $\beta$ to $\alpha$. By the definition of $\gent$ as the restriction @{term:def:codomain-of-a-map/image} of the degree-two K3-lattice centralizer, verified in @prop:sterk-group-identification, lift $g$ to $\widetilde g\in\Orth(\lkt)$ commuting with $I_\En$. @{term:def:reflection-in-a-vector/initial-reflections} commute with transport by an isometry: $\widetilde g w_\beta\widetilde g^{-1}=w_{\widetilde g\beta}=w_\alpha$. Consequently $\widetilde g(w_\beta I_\En)\widetilde g^{-1}=w_\alpha I_\En$, while $\widetilde gI_\En\widetilde g^{-1}=I_\En$.
 :::
 
 ## The local geometric meaning of the root {#sec-root-geometry}
@@ -167,23 +167,23 @@ where
 - the product $I_{\Co}I_{\mathrm{dP}}$ has the required symplectic character.
 
 ::: {.remark #rmk:coble-rigidity title="Labelled lattice data and chambers"}
-On the one-node locus the chamber-free labels are conjugate by @thm:a21-labels, but @thm:chamber-clause-fails gives two one-node members for which no label-preserving isometry identifies their chambers. Independently, @prop:node-count-invariant proves that the invariant rank of $I_{\mathrm{dP}}$ is $k+2$, and exhibits both one-node and two-node members, so their tuples cannot be conjugate even after omitting the chamber. The uniform @{term:def:group/group} of @thm:B25 is the chamber-free labelled @{term:def:group/group}, not the varying memberwise chamber subgroup of @thm:chamber-subscript-image.
+On the one-node locus the chamber-free labels are conjugate by @thm:a21-labels, but @thm:chamber-clause-fails gives two one-node members for which no label-preserving isometry identifies their chambers. Independently, @prop:node-count-invariant proves that the invariant @{term:def:rank-of-free-module/rank} of $I_{\mathrm{dP}}$ is $k+2$, and exhibits both one-node and two-node members, so their tuples cannot be conjugate even after omitting the chamber. The uniform @{term:def:group/group} of @thm:B25 is the chamber-free labelled @{term:def:group/group}, not the varying memberwise chamber subgroup of @thm:chamber-subscript-image.
 :::
 
-The direct projective construction gives the tuple of @prop:tuple-of-the-construction. The ambient isometry of @prop:coble-enriques-ambient-isometry compares the Coble-to-Enriques labels in the AEGS marking. For one-node members, @thm:reflected-pair-integral-gluing identifies the geometric @{term:def:endomorphism-monoid/involutions}, polarization and effective root with the reflected AEGS labels in the integral K3 @{term:def:lattice/lattice}. At the split-fibre member, however, the restriction @{term:def:codomain-of-a-map/image} of the chamber stabilizer is strictly smaller than the Heegner @{term:def:codomain-of-a-map/image} by @thm:chamber-subscript-image.
+The direct projective construction gives the tuple of @prop:tuple-of-the-construction. The ambient isometry of @prop:coble-enriques-ambient-isometry compares the Coble-to-Enriques labels in the AEGS marking. For one-node members, @thm:reflected-pair-integral-gluing identifies the geometric @{term:def:endomorphism-monoid/involutions}, polarization and effective root with the reflected AEGS labels in the integral K3 @{term:def:lattice/lattice}. At the split-fibre member, however, the restriction @{term:def:codomain-of-a-map/image} of the chamber @{term:def:group-orbit/stabilizer} is strictly smaller than the Heegner @{term:def:codomain-of-a-map/image} by @thm:chamber-subscript-image.
 
 ::: {.lemma #lem:one-node-picard-rank title="the invariant lattices of a one-node member"}
 Let $b$ be a one-node member of @prop:one-node-family.
 Then
 $$S_{\mathrm{dP},b}\subseteq S_{\Co,b}\subseteq\Pic(\widehat X_b),\qquad \rank S_{\mathrm{dP},b} = 3,\qquad \rank S_{\Co,b} = 11,$$
 and in particular $\rank\Pic(\widehat X_b)\ge11$.
-Moreover $S_{\Co,b}$ is an even $2$-elementary @{term:def:lattice/lattice} of signature (@def:signature) $(1,10)$ with invariants $(r,a,\delta) = (11,11,1)$, so $S_{\Co,b}\cong\latI_{1,10}(2)\cong S_\Co$.
+Moreover $S_{\Co,b}$ is an even $2$-elementary @{term:def:lattice/lattice} of @{term:def:signature} $(1,10)$ with invariants $(r,a,\delta) = (11,11,1)$, so $S_{\Co,b}\cong\latI_{1,10}(2)\cong S_\Co$.
 :::
 
 ::: {.proof}
-The ranks are part (5) of @prop:tuple-of-the-construction with $k=1$.
+The @{term:def:rank-of-free-module/ranks} are part (5) of @prop:tuple-of-the-construction with $k=1$.
 By part (4) of the same proposition $I_{\Co,b}$ is nonsymplectic, so it acts by $-1$ on $H^{2,0}(\widehat X_b)$ and on $H^{0,2}(\widehat X_b)$.
-An $I_{\Co,b}$-invariant integral class is therefore orthogonal to $H^{2,0}\oplus H^{0,2}$, hence of type $(1,1)$, hence in $\Pic(\widehat X_b)$ by the Lefschetz $(1,1)$ theorem.
+An $I_{\Co,b}$-invariant integral class is therefore @{term:def:orthogonal-complement/orthogonal} to $H^{2,0}\oplus H^{0,2}$, hence of type $(1,1)$, hence in $\Pic(\widehat X_b)$ by the Lefschetz $(1,1)$ theorem.
 This gives $S_{\Co,b}\subseteq\Pic(\widehat X_b)$.
 
 By @prop:det-saturation-del-pezzo, $S_{\mathrm{dP},b} = \langle e_b,f_b,[D_b]\rangle$, where $e_b$ and $f_b$ are the pullbacks of the two ruling classes of $Y=\PP^1\times\PP^1$.
@@ -194,31 +194,31 @@ Hence $S_{\mathrm{dP},b}\subseteq S_{\Co,b}$.
 *The isometry class.*
 $T(\widehat X_b) = \Pic(\widehat X_b)^\perp$ lies in $S_{\Co,b}^\perp$, on which $I_{\Co,b}$ acts by $-1$, and $\Pic(\widehat X_b)^{I_{\Co,b}} = S_{\Co,b}$ because $S_{\Co,b}\subseteq\Pic(\widehat X_b)$.
 So @prop:nikulin-fixed-locus applies to $\widehat\iota_{\Co,b}$ with $M = S_{\Co,b}$: this @{term:def:lattice/lattice} is $2$-elementary, and $r = 11$.
-Its signature is $(1,10)$, because it contains $H_b$ with $H_b^2 = 4$ and lies in $\Pic(\widehat X_b)$, which is hyperbolic (@def:definiteness) by the Hodge [index]{.other-sense} theorem.
+Its @{term:def:signature} is $(1,10)$, because it contains $H_b$ with $H_b^2 = 4$ and lies in $\Pic(\widehat X_b)$, which is hyperbolic (@def:definiteness) by the Hodge [index]{.other-sense} theorem.
 The fixed locus of $\widehat\iota_{\Co,b}$ is the single $(-2)$-curve $D_b$ (proof of part (5) of @prop:tuple-of-the-construction, with $k = 1$).
 Since $r = 11$, the invariants are neither $(10,10,0)$ nor $(10,8,0)$, so @prop:nikulin-fixed-locus writes the fixed locus as $C^{(g)}+\Sum_{i=1}^{k'}R_i$; a single smooth rational curve forces $g = 0$ and $k' = 0$, that is $22-r-a = 0$ and $r = a$, so $a = 11$.
 The coparity is $\delta = 1$, because $\delta = 0$ requires $p-q\equiv0\pmod4$ and here $p-q = -9$ (@thm:two-elementary-classification).
-The @{term:def:lattice/lattice} $\latI_{1,10}(2) = S_\Co$ is even and $2$-elementary with the same signature and invariants $(11,11,1)$ (@prop:coble-invariant-lattice), and both @{term:def:lattice/lattices} are indefinite (@def:definiteness), so @thm:two-elementary-classification gives $S_{\Co,b}\cong S_\Co$.
+The @{term:def:lattice/lattice} $\latI_{1,10}(2) = S_\Co$ is even and $2$-elementary with the same @{term:def:signature} and invariants $(11,11,1)$ (@prop:coble-invariant-lattice), and both @{term:def:lattice/lattices} are indefinite (@def:definiteness), so @thm:two-elementary-classification gives $S_{\Co,b}\cong S_\Co$.
 :::
 
 ::: {.proposition #prop:one-node-period-image title="the period map of the one-node family"}
 Let $B$ be the one-node locus of @prop:one-node-family.
-Let $\Gamma_{\mathrm{lab}}\subseteq\Orth(T_\Co)$ be the @{term:def:codomain-of-a-map/image} of the stabilizer (@def:group-orbit) in $\Orth(\lkt)$ of the labels $(S_\Co,S_{\mathrm{dP}},H,\alpha)$, and let
+Let $\Gamma_{\mathrm{lab}}\subseteq\Orth(T_\Co)$ be the @{term:def:codomain-of-a-map/image} of the @{term:def:group-orbit/stabilizer} in $\Orth(\lkt)$ of the labels $(S_\Co,S_{\mathrm{dP}},H,\alpha)$, and let
 $$\mathcal P\colon B\too\Gamma_{\mathrm{lab}}\backslash\bD(T_\Co)$$
 be the @{term:def:period-map/period-map} of the family.
-Let $G$ be the stabilizer of the point $p$ of @prop:one-node-family in the centralizer of $\tau$ in $\Aut(Y)$.
+Let $G$ be the @{term:def:group-orbit/stabilizer} of the point $p$ of @prop:one-node-family in the centralizer of $\tau$ in $\Aut(Y)$.
 Then:
 
 1. the @{term:def:injective-map/fibres} of $\mathcal P$ are the $G$-orbits in $B$;
-2. the @{term:def:codomain-of-a-map/image} of $\mathcal P$ contains a nonempty Zariski-open subset of a component of $\Gamma_{\mathrm{lab}}\backslash\bD(T_\Co)$, and the differential of $\mathcal P$ has rank $9$ on a dense open subset of $B$;
+2. the @{term:def:codomain-of-a-map/image} of $\mathcal P$ contains a nonempty Zariski-open subset of a component of $\Gamma_{\mathrm{lab}}\backslash\bD(T_\Co)$, and the differential of $\mathcal P$ has @{term:def:rank-of-free-module/rank} $9$ on a dense open subset of $B$;
 3. $\Pic(\widehat X_b) = S_{\Co,b}$ for a very general $b\in B$.
 :::
 
 ::: {.proof}
 *The map.* By part (4) of @prop:tuple-of-the-construction, $I_{\Co,b}$ is nonsymplectic, so $H^{2,0}(\widehat X_b)\subseteq T_{\Co,b}\otimes\bC$.
-By @cor:construction-monodromy the monodromy of the family preserves the labels, so a marking that carries the labels of $\widehat X_b$ to $(S_\Co,S_{\mathrm{dP}},H,\alpha)$ is defined up to the stabilizer of the labels, and the @{term:def:period-map/period} of $\widehat X_b$ is a point of $\bD(T_\Co)$ defined up to $\Gamma_{\mathrm{lab}}$.
+By @cor:construction-monodromy the monodromy of the family @{term:def:group-orbit/preserves} the labels, so a marking that carries the labels of $\widehat X_b$ to $(S_\Co,S_{\mathrm{dP}},H,\alpha)$ is defined up to the @{term:def:group-orbit/stabilizer} of the labels, and the @{term:def:period-map/period} of $\widehat X_b$ is a point of $\bD(T_\Co)$ defined up to $\Gamma_{\mathrm{lab}}$.
 The family is smooth and proper over the smooth quasi-projective variety (@def:projective-variety) $B$, so $\mathcal P$ is holomorphic and lifts locally to $\bD(T_\Co)$.
-The @{term:def:group/group} $\Gamma_{\mathrm{lab}}$ is arithmetic, being the @{term:def:codomain-of-a-map/image} of the stabilizer of @{term:def:lattice/lattice} data, so $\Gamma_{\mathrm{lab}}\backslash\bD(T_\Co)$ is quasi-projective.
+The @{term:def:group/group} $\Gamma_{\mathrm{lab}}$ is @{term:def:hsd-arithmetic-subgroup/arithmetic}, being the @{term:def:codomain-of-a-map/image} of the @{term:def:group-orbit/stabilizer} of @{term:def:lattice/lattice} data, so $\Gamma_{\mathrm{lab}}\backslash\bD(T_\Co)$ is quasi-projective.
 After passage to a neat subgroup of finite @{term:def:index} and the corresponding finite étale cover of $B$, Borel's extension theorem [@Bor72, Thm. 3.10] makes $\mathcal P$ algebraic.
 
 *The fibres.* Let $b,b'\in B$ with $\mathcal P(b) = \mathcal P(b')$.
@@ -230,22 +230,22 @@ $$2H_b-\alpha_b = \widehat\pi_b^*\qty{\sigma^*\OO_Y(2,2)-e} = \widehat\pi_b^*(-K
 The surface $\widehat Y$ is a del Pezzo surface (@def:degree-of-del-pezzo-surface) of degree $7$, so $-K_{\widehat Y}$ is ample, and $\widehat\pi_b$ is finite, so $2H_b-\alpha_b$ is ample.
 The isometry $g$ carries $2H_b-\alpha_b$ to the ample class $2H_{b'}-\alpha_{b'}$, so by the strong Torelli theorem [@BHPV04, Ch. VIII, Thm. 11.1] $g = \varphi^*$ for an @{term:def:isomorphism-of-objects/isomorphism} $\varphi\colon\widehat X_{b'}\to\widehat X_b$.
 The action of the automorphism group (@def:endomorphism-monoid) of a K3 surface on its second cohomology is faithful, so $\varphi$ conjugates $\widehat\iota_{\mathrm{dP},b'}$ to $\widehat\iota_{\mathrm{dP},b}$ and $\widehat\iota_{\Co,b'}$ to $\widehat\iota_{\Co,b}$.
-So $\varphi$ descends to an automorphism of $\widehat X_b/\widehat\iota_{\mathrm{dP},b} = \widehat Y$ that commutes (@def:commutative-diagram) with $\tau$, carries the branch curve of $b'$ to the branch curve of $b$, and preserves $e$ because $g(\alpha_b)=\alpha_{b'}$.
+So $\varphi$ descends to an automorphism of $\widehat X_b/\widehat\iota_{\mathrm{dP},b} = \widehat Y$ that commutes (@def:commutative-diagram) with $\tau$, carries the branch curve of $b'$ to the branch curve of $b$, and @{term:def:group-orbit/preserves} $e$ because $g(\alpha_b)=\alpha_{b'}$.
 It therefore descends to an element of $G$ that carries $b'$ to $b$.
-Conversely, an element of $G$ that carries $b'$ to $b$ lifts to an @{term:def:isomorphism-of-objects/isomorphism} $\widehat X_{b'}\to\widehat X_b$ that commutes with both @{term:def:endomorphism-monoid/involutions} and preserves $H$ and $\alpha$, so $\mathcal P(b) = \mathcal P(b')$.
+Conversely, an element of $G$ that carries $b'$ to $b$ lifts to an @{term:def:isomorphism-of-objects/isomorphism} $\widehat X_{b'}\to\widehat X_b$ that commutes with both @{term:def:endomorphism-monoid/involutions} and @{term:def:group-orbit/preserves} $H$ and $\alpha$, so $\mathcal P(b) = \mathcal P(b')$.
 
 *The image.* The identity component of the centralizer of $\tau$ in $\Aut(Y)$ is the product of the diagonal tori of the two factors $\mathrm{PGL}_2$, which fixes each $\tau$-fixed point.
 So $\dim G = 2$, and by (1) every @{term:def:base-scheme/fibre} of $\mathcal P$ has dimension at most $2$.
 By @prop:one-node-connected, $B$ is a nonempty open subset of a projective space (@def:projective-morphism-of-schemes) of dimension $11$, so the closure of the @{term:def:codomain-of-a-map/image} of $\mathcal P$ has dimension at least $11-2 = 9$.
 The target has dimension $\rank T_\Co-2 = 9$, so the closure of the @{term:def:codomain-of-a-map/image} is a component of the target.
 By Chevalley's theorem the @{term:def:codomain-of-a-map/image} is constructible, so it contains a nonempty Zariski-open subset of that component.
-By generic smoothness in characteristic $0$, the differential of $\mathcal P$ has rank $9$ on a dense open subset of $B$.
+By generic smoothness in characteristic $0$, the differential of $\mathcal P$ has @{term:def:rank-of-free-module/rank} $9$ on a dense open subset of $B$.
 
 *The very general member.* Let $v\in T_\Co$ be nonzero.
-The set $\bD(T_\Co)\cap v^\perp$ is empty if $v^2\ge0$ and has dimension $8$ if $v^2<0$, so by (2) the set of $b\in B$ whose @{term:def:period-map/period} is orthogonal to a $\Gamma_{\mathrm{lab}}$-translate of $v$ is a proper closed analytic subset (@def:closed-analytic-subset) of the irreducible variety $B$.
-There are countably many $v$, so a very general $b$ lies in none of these subsets, and for such $b$ no nonzero class of $T_{\Co,b}$ is orthogonal to $H^{2,0}(\widehat X_b)$, that is, $T_{\Co,b}\cap\Pic(\widehat X_b) = 0$.
+The set $\bD(T_\Co)\cap v^\perp$ is empty if $v^2\ge0$ and has dimension $8$ if $v^2<0$, so by (2) the set of $b\in B$ whose @{term:def:period-map/period} is @{term:def:orthogonal-complement/orthogonal} to a $\Gamma_{\mathrm{lab}}$-translate of $v$ is a proper closed analytic subset (@def:closed-analytic-subset) of the irreducible variety $B$.
+There are countably many $v$, so a very general $b$ lies in none of these subsets, and for such $b$ no nonzero class of $T_{\Co,b}$ is @{term:def:orthogonal-complement/orthogonal} to $H^{2,0}(\widehat X_b)$, that is, $T_{\Co,b}\cap\Pic(\widehat X_b) = 0$.
 Let $x\in\Pic(\widehat X_b)$.
-The automorphism $\widehat\iota_{\Co,b}$ preserves $\Pic(\widehat X_b)$, so $x-I_{\Co,b}x$ lies in $T_{\Co,b}\cap\Pic(\widehat X_b) = 0$, and $x\in S_{\Co,b}$.
+The automorphism $\widehat\iota_{\Co,b}$ @{term:def:group-orbit/preserves} $\Pic(\widehat X_b)$, so $x-I_{\Co,b}x$ lies in $T_{\Co,b}\cap\Pic(\widehat X_b) = 0$, and $x\in S_{\Co,b}$.
 With @lem:one-node-picard-rank this gives $\Pic(\widehat X_b) = S_{\Co,b}$.
 :::
 
@@ -306,9 +306,9 @@ where the $D_i$ are the exceptional $(-2)$-curves. In particular this displayed 
 ::: {.proof}
 There are four fixed corners, so $k\le4$. If $B$ were reducible, choose a nonempty proper union of components of bidegree $(a,b)$; its complementary union has bidegree $(4-a,4-b)$. Their total intersection is $4a+4b-2ab$. Every such intersection is one of the ordinary nodes, with multiplicity one and no triple branch. For integral $0\le a,b\le4$, excluding $(0,0),(4,4)$, the intersection is at least four, with equality only at $(1,0),(0,1),(3,4),(4,3)$. This follows by minimizing the linear expression in $a$ for each $b=0,1,2,3,4$. Reducibility would therefore force $k=4$ and a ruling component meeting the complement at four distinct fixed corners. A ruling contains at most two fixed corners, a contradiction. Thus $B$ is integral and its normalization has genus $(4-1)(4-1)-k=9-k$.
 
-Blow up the $k$ nodes of $Y$. The smooth branch strict transform is anti-bicanonical on the blown-up surface, so its double cover is the minimal K3 resolution $X$. The exceptional curve of each blowup meets the branch in two distinct points; its inverse image $D_i$ is a smooth rational double cover branched at those two points. The deck @{term:def:endomorphism-monoid/involution} preserves $D_i$ but does not fix it pointwise. Its entire fixed locus is therefore the genus-$(9-k)$ ramification curve. The fixed-locus formula @prop:nikulin-fixed-locus gives $r-a=0$ and $r+a=22-2(9-k)$, hence $r=a=k+2$ and $|\det S_{\mathrm{dP}}|=2^{k+2}$.
+Blow up the $k$ nodes of $Y$. The smooth branch strict transform is anti-bicanonical on the blown-up surface, so its double cover is the minimal K3 resolution $X$. The exceptional curve of each blowup meets the branch in two distinct points; its inverse image $D_i$ is a smooth rational double cover branched at those two points. The deck @{term:def:endomorphism-monoid/involution} @{term:def:group-orbit/preserves} $D_i$ but does not fix it pointwise. Its entire fixed locus is therefore the genus-$(9-k)$ ramification curve. The fixed-locus formula @prop:nikulin-fixed-locus gives $r-a=0$ and $r+a=22-2(9-k)$, hence $r=a=k+2$ and $|\det S_{\mathrm{dP}}|=2^{k+2}$.
 
-The two pullback ruling classes have intersection matrix $U(2)$, each $D_i$ has square $-2$, and they are mutually orthogonal because the $D_i$ are contracted to distinct points of $Y$. All these classes are invariant. Their direct sum has full rank $k+2$ and determinant of absolute value $4\cdot2^k=2^{k+2}$. The square of its @{term:def:index} in $S_{\mathrm{dP}}$ is the ratio of the two determinants, namely one.
+The two pullback ruling classes have intersection matrix $U(2)$, each $D_i$ has square $-2$, and they are mutually @{term:def:orthogonal-complement/orthogonal} because the $D_i$ are contracted to distinct points of $Y$. All these classes are invariant. Their direct sum has full @{term:def:rank-of-free-module/rank} $k+2$ and determinant of absolute value $4\cdot2^k=2^{k+2}$. The square of its @{term:def:index} in $S_{\mathrm{dP}}$ is the ratio of the two determinants, namely one.
 :::
 
 ::: {.proposition #prop:twist-pair-not-construction-pair title="the pair $\{I_\En,I_\Co\}$ is not the pair of a one-node member"}
@@ -317,9 +317,9 @@ No isometry of $\lkt$ conjugates the set $\{I_\En,I_\Co\}$ of @cons:coble-involu
 :::
 
 ::: {.proof}
-For commuting @{term:def:endomorphism-monoid/involutions} $A,A'$ of $\lkt$ and signs $\epsilon,\epsilon'\in\{\pm1\}$, let $r_{\epsilon\epsilon'}(A,A')$ be the rank of the subspace of $\lkt\otimes\bQ$ on which $A$ acts by $\epsilon$ and $A'$ acts by $\epsilon'$.
-A conjugation preserves these four ranks, and exchanging $A$ and $A'$ exchanges $r_{+-}$ and $r_{-+}$.
-So the multiset of the four ranks is an invariant of the set $\{A,A'\}$ under conjugation.
+For commuting @{term:def:endomorphism-monoid/involutions} $A,A'$ of $\lkt$ and signs $\epsilon,\epsilon'\in\{\pm1\}$, let $r_{\epsilon\epsilon'}(A,A')$ be the @{term:def:rank-of-free-module/rank} of the subspace of $\lkt\otimes\bQ$ on which $A$ acts by $\epsilon$ and $A'$ acts by $\epsilon'$.
+A conjugation @{term:def:group-orbit/preserves} these four @{term:def:rank-of-free-module/ranks}, and exchanging $A$ and $A'$ exchanges $r_{+-}$ and $r_{-+}$.
+So the multiset of the four @{term:def:rank-of-free-module/ranks} is an invariant of the set $\{A,A'\}$ under conjugation.
 
 The @{term:def:endomorphism-monoid/involutions} $I_\Co$ and $I_\En$ commute, because $I_\En(\alpha) = -\alpha$.
 By @prop:coble-eigenspaces, over $\bQ$ the @{term:def:endomorphism-monoid/involution} $I_\Co$ acts by $+1$ on $S_\En\oplus\bZ\alpha$ and by $-1$ on $T_\Co$, and $I_\En$ acts by $+1$ on $S_\En$ and by $-1$ on $\bZ\alpha\oplus T_\Co\subseteq T_\En$.
@@ -335,7 +335,7 @@ The multisets $\{10,1,0,11\}$ and $\{3,8,0,11\}$ differ.
 ::: {.proposition #prop:reflected-pair-conjugacy title="The reflected pair is integrally conjugate, including the effective root"}
 Let $I_{\mathrm{dP}}$ and $I_\En$ be the AEGS @{term:def:endomorphism-monoid/involutions} (see [@AEGS25, Def. 2.3, p. 586]). For every one-node member $b$ there is $g\in\Orth(\lkt)$ with
 $$g\,(w_\alpha I_\En)\,g^{-1} = I_{\Co,b},\qquad g\,(w_\alpha I_{\mathrm{dP}})\,g^{-1} = I_{\mathrm{dP},b},\qquad g(H) = H_b,\qquad g(\alpha) = \alpha_b.$$
-The two reflected @{term:def:endomorphism-monoid/involutions} commute. This is @thm:reflected-pair-integral-gluing, applied in the inverse direction. The unreflected pair has different invariant ranks by @prop:twist-pair-not-construction-pair, and the chamber comparison fails by @thm:chamber-clause-fails.
+The two reflected @{term:def:endomorphism-monoid/involutions} commute. This is @thm:reflected-pair-integral-gluing, applied in the inverse direction. The unreflected pair has different invariant @{term:def:rank-of-free-module/ranks} by @prop:twist-pair-not-construction-pair, and the chamber comparison fails by @thm:chamber-clause-fails.
 :::
 
 ::: {.proof}

@@ -70,7 +70,7 @@ For $t=0$ the @{term:def:base-scheme/fiber} is the union of the four coordinate 
 
 For a proper variety $X$ and an effective $\QQ$-divisor $D$, a *log Calabi–Yau pair* has log canonical singularities and $K_X+D\sim_{\QQ}0$ [@KX16, Introduction]. If a $K$-trivial degeneration has a dlt pair $(\mcx,\mcx_0)$, adjunction gives $K_{V_i}+D_i\sim_{\QQ}0$ on the normalization of each central-fiber component $V_i$, where $D_i$ is its conductor. Thus the @{term:def:anticanonical-pair/anticanonical-pairs} below are the surface components of a log Calabi–Yau degeneration. The definition of a @{term:def:kulikov-model} above is the smooth-total-space, normal-crossings case.
 
-The dimension of the dual complex distinguishes the three Kulikov types: it is $0$ in Type I, $1$ in Type II, and $2$ in Type III. In particular, only Type III has the maximal-dimensional dual complex $S^2$. For a simply connected strict Calabi–Yau general @{term:def:base-scheme/fiber} of dimension $n$, Kollár and Xu call a dlt Calabi–Yau degeneration *maximal* when its dual complex has dimension $n$; they prove that this dual complex is a simply connected rational homology sphere and is homeomorphic to $S^n$ for $n\leq3$, as well as for $n=4$ with simple normal crossings central @{term:def:base-scheme/fiber} (see [@KX16, §4, Question 7 and Proposition 8]). Their question asks whether the sphere conclusion holds in general. The proposed mirror-symmetry relation is that this dual complex supplies the base of a limiting torus fibration, whose dual torus fibration produces a mirror; the integral affine structures and their discrete Legendre transform make that relation more precise [@GS03]. This relation is a mirror-symmetry proposal, rather than an identification supplied by the Kulikov classification.
+The dimension of the dual complex distinguishes the three Kulikov types: it is $0$ in Type I, $1$ in Type II, and $2$ in Type III. In particular, only Type III has the maximal-dimensional dual complex $S^2$. For a simply connected strict Calabi–Yau general @{term:def:base-scheme/fiber} of dimension $n$, Kollár and Xu call a dlt Calabi–Yau degeneration *maximal* when its dual complex has dimension $n$; they prove that this dual complex is a simply connected rational homology sphere and is homeomorphic to $S^n$ for $n\leq3$, as well as for $n=4$ with simple normal crossings central @{term:def:base-scheme/fiber} (see [@KX16, §4, Question 7 and Proposition 8]). Their question asks whether the sphere conclusion holds in general. The proposed mirror-symmetry relation is that this dual complex supplies the base of a limiting torus fibration, whose dual torus fibration produces a @{term:not:hyperbolic-polytope-setting/mirror}; the integral affine structures and their discrete Legendre transform make that relation more precise [@GS03]. This relation is a mirror-symmetry proposal, rather than an identification supplied by the Kulikov classification.
 
 ::: {.question #qst:monodromy-recovery-dual-complex title="What does integral local monodromy recover about a Kulikov dual complex?"}
 
@@ -98,7 +98,7 @@ The structure extends across the vertex exactly when $Q(V_i,D_i)=0$, equivalentl
 The displayed relation fixes the transition between adjacent unit triangles. In the simple normal crossings @{term:def:kulikov-model}, each $D_{ij}$ is a smooth rational curve. The relations from its two sides agree precisely when the triple point formula $D_{ij}^2+D_{ji}^2=-2$ holds [@AE22, §6.2, citing Engel, Prop. 2.2]. At a vertex, the pseudofan is a toric fan precisely when the @{term:def:anticanonical-pair} has @{term:def:charge} zero by @prop:charge-under-blowup. Thus positive charge is the obstruction to extending the affine chart over that vertex [@AE22, §6.2].
 :::
 
-For a general anticanonical pseudofan with an irreducible nodal rational boundary component $D_j$, the local coefficient is $-D_j^2+2$ rather than $-D_j^2$ [@AE22, §6.2]. The proposition applies to the smooth double curves of a simple normal crossings Kulikov central @{term:def:base-scheme/fiber}. The more general double-curve relation is $D_{ij}^2+D_{ji}^2=-2+2g$ for arithmetic genus $g$ [@AE23, Prop. 3.3].
+For a general anticanonical pseudofan with an irreducible nodal rational boundary component $D_j$, the local coefficient is $-D_j^2+2$ rather than $-D_j^2$ [@AE22, §6.2]. The proposition applies to the smooth double curves of a simple normal crossings Kulikov central @{term:def:base-scheme/fiber}. The more general double-curve relation is $D_{ij}^2+D_{ji}^2=-2+2g$ for [arithmetic]{.other-sense} genus $g$ [@AE23, Prop. 3.3].
 
 The triangulation specifies which component pairs meet along double curves and which triples meet at triple points. It does not select the gluing @{term:def:isomorphism-of-objects/isomorphisms} or a smoothing: for a fixed triangulated sphere, the $d$-semistable central @{term:def:base-scheme/fibers} form a torus described in [@AE22, §6.2].
 
@@ -172,14 +172,14 @@ Then $N(W_3) = W_1$ and $N(W_2) = 0$.
 The map $N\colon V/\operatorname{Ker}N\to\operatorname{Im}N$ is an @{term:def:isomorphism-of-objects/isomorphism}, and $\Gr^W_0 = \Gr^W_4 = 0$.
 Since $N\neq0$, $\Gr^W_1 = \operatorname{Im}N\neq0$, and so $\Gr^W_3\cong\Gr^W_1\neq0$.
 The operator $N$ is skew-symmetric for the cup product, because it is the logarithm of the isometry $T$ [@FS86, proof of Lem. 1.1].
-So $(Nx\cdot Ny) = -(x\cdot N^2y) = 0$ for all $x, y$, and $\operatorname{Im}N$ is totally isotropic.
+So $(Nx\cdot Ny) = -(x\cdot N^2y) = 0$ for all $x, y$, and $\operatorname{Im}N$ is @{term:def:isotropic-subspace/totally-isotropic}.
 By @prop:k3-lattice the cup product on $V\tensor\RR$ has @{term:def:signature} $(3,19)$, so a @{term:def:isotropic-subspace/totally-isotropic-subspace} has dimension at most $3$.
 Thus $\dim\Gr^W_2 = \dim\operatorname{Ker}N - \dim\operatorname{Im}N = 22 - 2\dim\operatorname{Im}N\geq16$.
 
 Type $\mathrm{III}$: $\dim W_0 = 1$ and $W_2 = W_0^\perp$ has dimension $21$, so $\Gr^W_0$, $\Gr^W_2$ and $\Gr^W_4$ have dimensions $1$, $20$ and $1$.
 :::
 
-The limiting mixed Hodge structure of a degeneration is the subject of the nilpotent orbit theorem and of the Clemens–Schmid sequence [@Sch73; @Cle77]; the existence of @{term:def:kulikov-model/kulikov-models} without the projectivity hypothesis is [@PP81] (@thm:kulikov-existence).
+The limiting mixed Hodge structure of a degeneration is the subject of the nilpotent @{term:def:group-orbit/orbit} theorem and of the Clemens–Schmid sequence [@Sch73; @Cle77]; the existence of @{term:def:kulikov-model/kulikov-models} without the projectivity hypothesis is [@PP81] (@thm:kulikov-existence).
 
 ::: {.theorem #thm:lmhs title="Limiting mixed Hodge structure and degenerations"}
 
@@ -200,7 +200,7 @@ The boundary components of $\bbcpt{\ftd}$ are classified by the @{term:def:nilpo
 The limiting mixed Hodge structure is constructed by the nilpotent @{term:def:group-orbit/orbit} theorem [@Sch73, Thm. 4.9], and the @{term:def:nilpotency-index} of $N$ determines the type of the degeneration by Kulikov's classification [@Kul77, Thm. II].
 
 For a degeneration of type II the monodromy is unipotent with $N\neq0$, $N^2=0$, so the weight filtration has the three steps $0\subset W_1\subset W_2\subset W_3$ with $\Gr^W_i=0$ otherwise; the @{term:def:primitive-embedding/primitive} part of $H^2$ contributing to $\Gr^W_2$ is annihilated by $N$ and by its transpose, hence is the orthogonal complement of the @{term:def:isotropic-subspace} $I$ of the special @{term:def:base-scheme/fibre}, quotiented by $I$ itself, which is $\overline{T}_I$ of the boundary @{term:def:lattice/lattice}.
-So the pure Hodge structure of weight $2$ on $\Gr^W_2$ is the one on $\overline{T}_I$, and by @def:signature its signature is $(2-k,n-k)$ for $\rank I=k$.
+So the pure Hodge structure of weight $2$ on $\Gr^W_2$ is the one on $\overline{T}_I$, and by @def:signature its @{term:def:signature} is $(2-k,n-k)$ for $\rank I=k$.
 For type III the @{term:def:nilpotency-index/index} is $3$ and the weight filtration has the maximal length (@prop:weight-filtration-by-type).
 The dual complex of the central @{term:def:base-scheme/fibre} is a triangulation of $S^2$ [@Kul77, Thm. II].
 :::

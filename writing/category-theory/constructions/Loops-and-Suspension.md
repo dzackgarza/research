@@ -123,7 +123,7 @@ $$
 
 ::: {.question #qst:loops-derived-endomorphisms title="Which object is being looped when endomorphisms appear?"}
 
-In a stable $\infty$-category $\mathcal C$, the loop object $\Omega B=0\times_B0$ belongs to $\mathcal C$. The mapping spectrum $\operatorname{map}_{\mathcal C}(A,-)$ preserves this pullback. Hence
+In a stable $\infty$-category $\mathcal C$, the loop object $\Omega B=0\times_B0$ belongs to $\mathcal C$. The mapping spectrum $\operatorname{map}_{\mathcal C}(A,-)$ @{term:def:preserve-reflect-create/preserves} this pullback. Hence
 $$
 \operatorname{map}_{\mathcal C}(A,\Omega B)\simeq\Omega\operatorname{map}_{\mathcal C}(A,B).
 $$

@@ -104,7 +104,7 @@ S\tensor_R\Hom_R(A,W)
 \xrightarrow{\sim}
 \Hom_S(S\tensor_RA,S\tensor_RW)
 $$
-and the corresponding @{term:def:isomorphism-of-objects/isomorphisms} with $B$. They identify the adjoints after @{term:def:extension-of-scalars} with the stated tensor products. Flatness preserves @{term:def:kernel-cokernel/kernels} and @{term:def:kernel-cokernel/cokernels} of the two complete exact sequences. Faithfully flat scalar extension also reflects zero modules, yielding the last equivalences.
+and the corresponding @{term:def:isomorphism-of-objects/isomorphisms} with $B$. They identify the adjoints after @{term:def:extension-of-scalars} with the stated tensor products. Flatness @{term:def:preserve-reflect-create/preserves} @{term:def:kernel-cokernel/kernels} and @{term:def:kernel-cokernel/cokernels} of the two complete exact sequences. Faithfully flat scalar extension also [reflects]{.other-sense} zero modules, yielding the last equivalences.
 :::
 
 ## Distributional kernels and pairings {#sec-distributional-kernel-pairings}

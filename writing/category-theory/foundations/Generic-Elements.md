@@ -30,7 +30,7 @@ When the relation is to be *consumed as data* rather than asserted — when late
 ## Case decomposition {#sec-case-decomposition}
 
 There is no categorical union of classifiers (@sec-join-meet), so "the $A$ case or the $B$ case" is not a membership statement about one object.
-Case analysis is a family of implications: a stated decomposition of a classifier (the prime $2$ and the odd primes; a stratification by rank), one conditional statement per case (@sec-hypotheses), and the exhaustiveness of the decomposition as a proposition of its own — discharged or stated like any other hypothesis.
+Case analysis is a family of implications: a stated decomposition of a classifier (the prime $2$ and the odd primes; a stratification by @{term:def:rank-of-free-module/rank}), one conditional statement per case (@sec-hypotheses), and the exhaustiveness of the decomposition as a proposition of its own — discharged or stated like any other hypothesis.
 
 ## Localization {#sec-localization}
 

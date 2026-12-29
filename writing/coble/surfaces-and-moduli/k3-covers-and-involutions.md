@@ -25,7 +25,7 @@ Substituting $\mcl = -K_Y$ gives $K_X = \pi^*(K_Y - K_Y) = \OO_X$.
 Let $S$ be a terminal (@def:terminal-coble-surface) Coble surface of K3 type (@def:terminal-coble-k3-type) over $\CC$, with $\abs{-2K_S} = \theset{C}$ and $C = C_1+\cdots+C_n$ a disjoint union of $n$ smooth rational curves of square $-4$.
 Let $\mcl = \OO_S(-K_S)$, let $s\in H^0(\mcl^{\tensor_{\OO_S} 2})$ be a section with zero locus $C$, and let $f\colon X\to S$ be the double cover defined by $(\mcl, s)$.
 Then $X$ is a smooth K3 surface [@DK25, Prop. 9.1.1].
-For a very general such $S$, $\Pic(X)$ is a $2$-elementary @{term:def:lattice/lattice} of rank $10+n$ whose discriminant @{term:def:group/group} has rank $12-n$ over $\bF_2$ [@CDL25, Sec. 5.4].
+For a very general such $S$, $\Pic(X)$ is a $2$-elementary @{term:def:lattice/lattice} of @{term:def:rank-of-free-module/rank} $10+n$ whose discriminant @{term:def:group/group} has @{term:def:rank-of-free-module/rank} $12-n$ over $\bF_2$ [@CDL25, Sec. 5.4].
 :::
 
 ::: {.proof}
@@ -42,7 +42,7 @@ Thus $X$ is a K3 surface.
 
 The fixed curves of the deck transformation are the $n$ ramification curves.
 In the notation of [@CDL25, equation (5.3.1) and §5.4 following Definition 5.4.3], take $g=0$ and $k=n-1$.
-The invariant lattice has rank $11-g+k=10+n$ and discriminant length $11-g-k=12-n$.
+The invariant lattice has @{term:def:rank-of-free-module/rank} $11-g+k=10+n$ and discriminant length $11-g-k=12-n$.
 For a very general @{term:def:period-map/period} this is the whole Picard @{term:def:lattice/lattice}, since each additional integral class imposes a proper @{term:def:hsd-period-domain/period} hyperplane in the corresponding lattice-polarized family [@CDL25, Table 5.1 and the discussion following Proposition 5.4.6].
 :::
 
@@ -119,7 +119,7 @@ In particular the invariant form descends through the quotient by $\inik$ and ex
 The resolution has irregularity zero since the singularities are rational and the quotient has no first cohomology of the structure sheaf.
 
 Finally $i+j$ must be even for $x^iy^j$ with $0\leq i,j\leq4$, leaving $3^2+2^2=13$ coefficients.
-The nonvanishing corner coefficients make the stabilizer in the two-dimensional torus finite, as both scaling factors must be fourth roots of unity.
+The nonvanishing corner coefficients make the @{term:def:group-orbit/stabilizer} in the two-dimensional torus finite, as both scaling factors must be fourth roots of unity.
 The finite symmetries of the square leave the dimension unchanged, so the quotient has dimension $12-2=10$.
 :::
 
@@ -215,7 +215,7 @@ quotient of $U$ by $G$ has dimension $10$.
 ::: {.proof}
 The @{term:def:endomorphism-monoid/involution} acts on the displayed monomial by $(-1)^{a+b}$, which gives
 the two sets of exponent pairs. A projective transformation of $\PP^1$
-commuting with $x\mapsto-x$ preserves its fixed set $\{0,\infty\}$,
+commuting with $x\mapsto-x$ @{term:def:group-orbit/preserves} its fixed set $\{0,\infty\}$,
 so it is $x\mapsto ax$ or $x\mapsto a/x$. Applying this to each factor,
 and adjoining their interchange, gives $G$. A general branch curve has
 finite @{term:def:group-orbit/stabilizer}, so the quotient dimension is $12-2=10$, as in
@@ -275,7 +275,7 @@ is developed in @sec-abcde-surfaces and the classifying map in
 ::: {.definition #def:lattice-involutions-k3 title="Lattice involutions for K3 covers" defines="lattice involution; ien|$\Ien$; inik|$\Inik$; lattice-involutions|lattice involutions; idp|$\Idp$"}
 
 Fix a @{term:def:based-module} of the K3 @{term:def:lattice/lattice} $\lkt$ corresponding to the decomposition $U^3 \oplus E_8^2$, and write a general vector as $(u_1, u_2, u_3, \alpha_1, \alpha_2)$ with $u_i \in U$ and $\alpha_j \in E_8$.
-The three geometric @{term:def:endomorphism-monoid/involutions} $\idp$, $\ien$, and $\inik$ of @prop:k3-cover-p1xp1-involutions induce isometries of $\lkt$, denoted @{term:def:lattice-involutions-k3/idp}, $\Ien$, and $\Inik$ respectively, given in this basis by
+The three geometric @{term:def:endomorphism-monoid/involutions} $\idp$, $\ien$, and $\inik$ of @prop:k3-cover-p1xp1-involutions induce isometries of $\lkt$, denoted @{term:def:lattice-involutions-k3/idp}, $\Ien$, and $\Inik$ respectively, given in this @{term:def:based-module} by
 $$
 \begin{aligned}
     \Idp(u_1, u_2, u_3, \alpha_1, \alpha_2)        &= (-u_1,\, u_3,\, u_2,\, -\alpha_1,\, -\alpha_2), \\
@@ -312,7 +312,7 @@ A @{term:def:group/group} of order $4$ in which every element has order at most 
 
 For $\star\in\theset{\dP, \En, \Nik}$, write $S_\star \definedas \lkt^{I_\star = 1}$ for the @{term:not:invariant-coinvariant-sublattices} and $T_\star \definedas \lkt^{I_\star = -1}$ for the @{term:not:invariant-coinvariant-sublattices/coinvariant-sublattice} of $I_\star$, in the sense of @def:invariant_coinvariant_lattices.
 For the Nikulin @{term:def:endomorphism-monoid/involution} these are also written $L_{\Nik}^{+} = S_{\Nik}$ and $L_{\Nik}^{-} = T_{\Nik}$.
-By @prop:involution_eigenspaces, $S_\star$ and $T_\star$ are orthogonal and rationally span $\lkt_\QQ$.
+By @prop:involution_eigenspaces, $S_\star$ and $T_\star$ are @{term:def:orthogonal-complement/orthogonal} and rationally span $\lkt_\QQ$.
 :::
 
 ::: {.proposition #prop:k3-cover-eigenlattices title="Eigenlattices of the lattice involutions"}
@@ -337,9 +337,9 @@ A negative exchange reverses their roles.
 Thus $\Idp$ fixes a diagonal $U(2)$ and negates the antidiagonal, the first $U$ and both $E_8$ summands.
 For $\Ien$ the two $E_8$ summands instead contribute one $E_8(2)$ to each sign.
 For $\Inik$ all three hyperbolic planes are fixed and the negative exchange of the two $E_8$ summands again contributes one $E_8(2)$ to each sign.
-These descriptions give the ranks and signatures.
+These descriptions give the @{term:def:rank-of-free-module/ranks} and @{term:def:signature/signatures}.
 For each even unimodular $M$, the discriminant group of $M(2)$ is $M/2M$, with squares $x^2/2$ integral.
-Hence $\delta=0$ and $a$ is the sum of the ranks of the doubled summands in each row.
+Hence $\delta=0$ and $a$ is the sum of the @{term:def:rank-of-free-module/ranks} of the doubled summands in each row.
 :::
 
 ## Two constraints on involutions of a K3

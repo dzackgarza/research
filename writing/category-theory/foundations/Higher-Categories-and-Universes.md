@@ -58,7 +58,7 @@ $$
 \qquad
 \operatorname{Dec}_{\mcu}(h_A)=A,
 $$
-which preserves the base-change squares used below.
+which @{term:def:preserve-reflect-create/preserves} the base-change squares used below.
 An object of the internal category $\mcu$ is specified by a point $b\colon *\to\mcu$; below the same symbol $b$ denotes that internal object, while $\operatorname{Dec}_{\mcu}(b)$ denotes its external decoding in $\mck$.
 A point of $A$ is a $1$-cell $a\colon *\to A$ in $\mck$.
 
@@ -510,7 +510,7 @@ Since the @{term:def:pullback-square/pushout} of $*\from\varnothing\to*$ is the 
 
 ::: {.example #ex:initial-terminal-cat title="The initial and terminal higher categories"}
 
-Closedness makes $-\times C$ a left adjoint, so it preserves colimits and in particular the initial object:
+Closedness makes $-\times C$ a left adjoint, so it @{term:def:preserve-reflect-create/preserves} colimits and in particular the initial object:
 $$
 \varnothing\times C\simeq\varnothing,
 \qquad
@@ -649,7 +649,7 @@ A @{term:def:higher-category} is @{term:def:initial-terminal/contractible} when 
 
 ::: {.question #qst:detecting-contractibility title="Which notion of contractibility can be detected from points?"}
 
-Must one test $\operatorname{Map}_{\mathcal C}(Y,X)$ for every $Y$ to recognize a @{term:def:initial-terminal} $X$? If $\mathcal C$ has a @{term:def:initial-terminal} $1$, global points test just $Y=1$. This suffices when $\operatorname{Map}_{\mathcal C}(1,-)$ reflects equivalences of maps $X\to1$. Indeed, a contractible space of points then makes the @{term:def:codomain-of-a-map/image} of $X\to1$ an equivalence, and reflection makes $X$ terminal. More generally, a family of test objects suffices if their mapping-space functors jointly detect these equivalences.
+Must one test $\operatorname{Map}_{\mathcal C}(Y,X)$ for every $Y$ to recognize a @{term:def:initial-terminal} $X$? If $\mathcal C$ has a @{term:def:initial-terminal} $1$, global points test just $Y=1$. This suffices when $\operatorname{Map}_{\mathcal C}(1,-)$ [reflects]{.other-sense} equivalences of maps $X\to1$. Indeed, a contractible space of points then makes the @{term:def:codomain-of-a-map/image} of $X\to1$ an equivalence, and @{term:def:preserve-reflect-create/reflection} makes $X$ terminal. More generally, a family of test objects suffices if their mapping-space functors jointly detect these equivalences.
 
 For categories, what does the chosen functor to spaces retain? The walking arrow $[1]$ has contractible geometric realization: its nerve realizes to an interval. Its endpoints are inequivalent objects, so $[1]$ is inequivalent to the terminal category. The category with one object and @{term:def:endomorphism-monoid} $(\mathbb N,+)$ has terminal core, since only $0$ is invertible. Its endomorphism set prevents the category itself from being terminal up to equivalence. In $\mathrm{Cat}_\infty$ the global-points space $\operatorname{Map}(*,C)$ is the core of $C$. Passing instead to the realization of the nerve inverts all arrows.
 :::

@@ -52,7 +52,7 @@ For a nontrivial discrete @{term:def:group/group} $G$, acting on itself by $(b,a
 :::
 
 ::: {.proof}
-The action is transitive. The stabilizer of $1$ consists exactly of $(a,a)$ with $a\in G$. The full subgroupoid on $1$ is therefore the one-object groupoid with automorphism group $G$, and its inclusion into the action groupoid is fully faithful and essentially surjective. Its nerve is $BG$, with fundamental @{term:def:group/group} $G$, so it is not contractible.
+The action is transitive. The @{term:def:group-orbit/stabilizer} of $1$ consists exactly of $(a,a)$ with $a\in G$. The full subgroupoid on $1$ is therefore the one-object groupoid with automorphism group $G$, and its inclusion into the action groupoid is fully faithful and essentially surjective. Its nerve is $BG$, with fundamental @{term:def:group/group} $G$, so it is not contractible.
 
 For a discrete two-element category $C$, the equivalence functors form $G=S_2$. In the natural choice in which both endpoint maps identify this $BG$ with itself, the remaining homotopy @{term:def:fiber-over-point/fibre} is the @{term:def:fiber-over-point/fibre} of the diagonal $BG\to BG\times BG$, namely $\Omega BG\simeq G$, also noncontractible.
 :::

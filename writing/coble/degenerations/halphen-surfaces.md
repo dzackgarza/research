@@ -54,7 +54,7 @@ The only such torsion class is $K_Z$ by @prop:enriques-cohomology.
 ## Singular fibres and local monodromy {#sec-kodaira-fibres-monodromy}
 
 For a relatively minimal complex elliptic surface with section, choose a
-basis of the first homology of a nearby smooth @{term:def:base-scheme/fibre}. The local monodromy
+@{term:def:based-module} of the first homology of a nearby smooth @{term:def:base-scheme/fibre}. The local monodromy
 around a singular @{term:def:base-scheme/fibre} is then an $\mathrm{SL}_2(\bZ)$ conjugacy class.
 Representatives and the corresponding affine Dynkin types of reducible
 @{term:def:base-scheme/fibres} are as follows [@Mir89, Lecture II, Table (II.3.1), and Lecture VI,
@@ -76,14 +76,14 @@ The $I_1$ @{term:def:base-scheme/fibre} is an irreducible nodal curve; $I_n$ for
 cycle of $n$ rational curves, with $I_2$ having two intersection points.
 The $III$ @{term:def:injective-map/fibre} has two tangent components and the $IV$ @{term:def:base-scheme/fibre} has three
 components meeting at one point [@Mir89, Lecture II, Table (II.3.1)].
-Changing the homology basis conjugates every displayed matrix.
+Changing the homology @{term:def:based-module} conjugates every displayed matrix.
 
 ::: {.question #qst:genus-one-monodromy-types title="How does the genus-one degeneration classification read directly from $M\in\mathrm{SL}_2(\ZZ)$?"}
 Let $M\in\mathrm{SL}_2(\ZZ)$ be the local monodromy around the puncture. After a base change $t=u^e$ making $M^e$ unipotent, what is the @{term:def:nilpotency-index} of $N=\log(M^e)$? Within each resulting type, which powers of the modular generators $S$, $ST$, or $T$, with which central sign, represent the integral conjugacy class of the original $M$?
 :::
 
 ::: {.example #ex:genus-one-monodromy-powers title="The Kodaira matrices as powers of modular generators"}
-Use the homology basis and loop orientation of the Kodaira table above. Put
+Use the homology @{term:def:based-module} and loop orientation of the Kodaira table above. Put
 $$
 S=\begin{pmatrix}0&-1\\1&0\end{pmatrix},\qquad
 T=\begin{pmatrix}1&1\\0&1\end{pmatrix},\qquad
@@ -99,7 +99,7 @@ Multiplication gives $S^2=R^3=-I$ and $R^{-1}=\qty{\begin{smallmatrix}1&1\\-1&0\
 | $1$ | $R^{-2},\ R^2$ | $IV,\ IV^*$ |
 | $2$ | $T^n,\ -T^n$ for $n>0$ | $I_n,\ I_n^*$ |
 
-For finite-order $M$, take $e$ equal to its order. Then $N=0$ has @{term:def:nilpotency-index} one. For $M=\pm T^n$, write $E=T-I$. Since $E^2=0$, one has $\log(T^n)=nE$ and $\log((-T^n)^2)=2nE$. Both have @{term:def:nilpotency-index} two. Before base change, the trace distinguishes the signs. The @{term:def:index} of $(M\mp I)\ZZ^2$ in its saturation is $n$ for $M=\pm T^n$, so integral conjugacy also preserves the shear parameter.
+For finite-order $M$, take $e$ equal to its order. Then $N=0$ has @{term:def:nilpotency-index} one. For $M=\pm T^n$, write $E=T-I$. Since $E^2=0$, one has $\log(T^n)=nE$ and $\log((-T^n)^2)=2nE$. Both have @{term:def:nilpotency-index} two. Before base change, the trace distinguishes the signs. The @{term:def:index} of $(M\mp I)\ZZ^2$ in its saturation is $n$ for $M=\pm T^n$, so integral conjugacy also @{term:def:group-orbit/preserves} the shear parameter.
 :::
 
 ::: {.proposition #prop:terminal-coble-halphen-blowup title="Terminal Coble surfaces as blowups of Halphen surfaces"}
@@ -123,7 +123,7 @@ At an ordinary triple point the exceptional divisor occurs once in the transform
 It meets the three separated branches at distinct points, requiring three further blowups.
 This explains the counts two and four.
 The fibre-component root @{term:def:lattice/lattices} lie in the rank-eight negative definite quotient of the @{term:def:base-scheme/fibre} perpendicular by the @{term:def:base-scheme/fibre} direction.
-The bounds on their total rank and the allowed @{term:def:base-scheme/fibre} types are those in [@DK25, proof of Corollary 9.1.5].
+The bounds on their total @{term:def:rank-of-free-module/rank} and the allowed @{term:def:base-scheme/fibre} types are those in [@DK25, proof of Corollary 9.1.5].
 :::
 
 ::: {.proposition #prop:coble-sextic-halphen-pencil title="The Halphen pencil of a Coble sextic"}

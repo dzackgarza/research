@@ -54,7 +54,7 @@ The orthogonal-sum @{term:def:cells/morphism} $\mathsf F\too\mathsf Q_{2,W}$ ind
 $$
 \mathsf F/\sim_{\mathcal R}\xrightarrow{\sim}\mathsf Q_{2,W}.
 $$
-An isometry class in $\mathsf Q_{2,W}$ is therefore determined by the rank of its underlying $\bF_2$-vector space, whether its quadratic values lie in $\bZ/2\bZ\injects W$, and its @{term:def:brown-invariant/brown-invariant} of @def:brown-invariant; see [@Nik80, §1.8]. In particular, the @{term:def:discriminant/quadratic-discriminant-form} of every @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} belongs to this monoid.
+An isometry class in $\mathsf Q_{2,W}$ is therefore determined by the @{term:def:rank-of-free-module/rank} of its underlying $\bF_2$-vector space, whether its quadratic values lie in $\bZ/2\bZ\injects W$, and its @{term:def:brown-invariant/brown-invariant} of @def:brown-invariant; see [@Nik80, §1.8]. In particular, the @{term:def:discriminant/quadratic-discriminant-form} of every @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} belongs to this monoid.
 :::
 
 ::: {.proof}
@@ -62,7 +62,7 @@ For a finite quadratic form $q$ on a $2$-elementary @{term:def:group/group} $A$,
 $$
 Q(x+y)=Q(x)+Q(y)+2B(x,y).
 $$
-Therefore $Q$ is determined by its values on an ordered basis (@def:based-module) and on all pairwise sums of basis vectors.
+Therefore $Q$ is determined by its values on an ordered @{term:def:based-module} and on all pairwise sums of @{term:def:based-module} vectors.
 
 The six displayed relations are actual isometries. Relative to the ordered standard @{term:def:based-module/bases} of their two sides, explicit matrices in $\operatorname{GL}_r(\bF_2)$ witnessing the first two relations and the four rank-three relations are, respectively,
 $$
@@ -78,9 +78,9 @@ u+q\to p+2q,\quad v+p\to3q,\quad v+q\to3p&
 \begin{pmatrix}1&1&1\\1&0&1\\0&1&1\end{pmatrix}
 \end{array}
 $$
-Each preserves $Q$, as is verified from the four defining block values on the standard basis vectors and their pairwise sums. Thus the relations hold in the isometry-class monoid.
+Each @{term:def:group-orbit/preserves} $Q$, as is verified from the four defining block values on the standard @{term:def:based-module} vectors and their pairwise sums. Thus the relations hold in the isometry-class monoid.
 
-The decomposition theorem for finite @{term:def:twoelementary-finite-quadratic-generators/elementary-quadratic-forms} gives the four blocks as generators [@Nik80, §1.8]. To prove completeness of the relations, consider an @{term:def:orthogonal-sum} of these blocks. If it has a $p$ or $q$ summand, each $u$ or $v$ can be eliminated using one of the last four relations. The resulting normal form is $a p+(n-a)q$, with $n$ its rank. Direct evaluation of @{term:def:brown-invariant/normalized-gauss-sums} yields
+The decomposition theorem for finite @{term:def:twoelementary-finite-quadratic-generators/elementary-quadratic-forms} gives the four blocks as generators [@Nik80, §1.8]. To prove completeness of the relations, consider an @{term:def:orthogonal-sum} of these blocks. If it has a $p$ or $q$ summand, each $u$ or $v$ can be eliminated using one of the last four relations. The resulting normal form is $a p+(n-a)q$, with $n$ its @{term:def:rank-of-free-module/rank}. Direct evaluation of @{term:def:brown-invariant/normalized-gauss-sums} yields
 $$
 \operatorname{Br}(p)=1,\quad
 \operatorname{Br}(q)=-1,\quad
@@ -88,9 +88,9 @@ $$
 \operatorname{Br}(v)=4
 \quad\text{in }\bZ/8\bZ.
 $$
-The @{term:def:brown-invariant/brown-invariant} of $a p+(n-a)q$ is $2a-n$ modulo $8$. Two such normal forms of the same rank and @{term:def:brown-invariant/brown-invariant} have $a\equiv a'\pmod4$ and are related by $4p\cong4q$.
+The @{term:def:brown-invariant/brown-invariant} of $a p+(n-a)q$ is $2a-n$ modulo $8$. Two such normal forms of the same @{term:def:rank-of-free-module/rank} and @{term:def:brown-invariant/brown-invariant} have $a\equiv a'\pmod4$ and are related by $4p\cong4q$.
 
-If all the quadratic values lie in $\bZ/2\bZ$, the decomposition contains only $u,v$. Its rank is $2m$; $2u\cong2v$ reduces it to either $m u$ or $(m-1)u+v$ for $m\ge1$. Their @{term:def:brown-invariant/brown-invariants} are respectively $0$ and $4$, so they are inequivalent. The zero-rank form is unique. Hence the stated relations give a unique normal form for each possible triple of rank, integral-valuedness, and Brown invariant. As these three quantities are invariant under isometry, no additional relations hold.
+If all the quadratic values lie in $\bZ/2\bZ$, the decomposition contains only $u,v$. Its @{term:def:rank-of-free-module/rank} is $2m$; $2u\cong2v$ reduces it to either $m u$ or $(m-1)u+v$ for $m\ge1$. Their @{term:def:brown-invariant/brown-invariants} are respectively $0$ and $4$, so they are inequivalent. The zero-rank form is unique. Hence the stated relations give a unique normal form for each possible triple of @{term:def:rank-of-free-module/rank}, integral-valuedness, and Brown invariant. As these three quantities are invariant under isometry, no additional relations hold.
 :::
 
 ::: {.corollary #cor:twoelementary-monoidal-k0 title="The monoidal Grothendieck group of $2$-elementary quadratic forms"}
@@ -117,7 +117,7 @@ A_{L,q}\isoto
 p^{\perp m_p}\perp q^{\perp m_q}\perp
 u^{\perp m_u}\perp v^{\perp m_v}.
 $$
-Its discriminant length (@def:coble-discriminant-forms) $a$, @{term:def:lattice-coparity} $\delta$ and scalar signature satisfy
+Its discriminant length (@def:coble-discriminant-forms) $a$, @{term:def:lattice-coparity} $\delta$ and scalar @{term:def:signature} satisfy
 $$
 \begin{aligned}
 a&=m_p+m_q+2m_u+2m_v,\\

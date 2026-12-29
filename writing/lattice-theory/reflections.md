@@ -2,7 +2,7 @@
 
 Let $R$ be a Dedekind [domain]{.other-sense} with fraction field $K$.
 
-::: {.definition #def:reflection-in-a-vector title="Reflection in an anisotropic vector" defines="reflection in $v$; s-v|$s_v$"}
+::: {.definition #def:reflection-in-a-vector title="Reflection in an anisotropic vector" defines="reflection in $v$; s-v|$s_v$; reflection; reflections; initial-reflection|Reflection; initial-reflections|Reflections"}
 
 Let $L\in\mathbf{Lat}_R$ and let $v\in L$ satisfy $\beta_L(v,v)\ne0$. The @{term:def:reflection-in-a-vector} is the $K$-linear @{term:def:cells/morphism}
 $$
@@ -16,7 +16,7 @@ where $L_K$ is the scalar extension of @def:module-base-change.
 
 ::: {.proposition #prop:reflection-rational-isometry title="The reflection is an involutive isometry"}
 
-Suppose that $\beta_L$ is symmetric. The reflection $s_v$ is an @{term:def:endomorphism-monoid/involution} in $\Orth(L_K)$, sends $v$ to $-v$, and restricts to the identity on the orthogonal-complement @{term:def:kernel-cokernel} $v^{\perp L_K}\hookrightarrow L_K$ of @def:orthogonal-complement.
+Suppose that $\beta_L$ is symmetric. The @{term:def:reflection-in-a-vector/reflection} $s_v$ is an @{term:def:endomorphism-monoid/involution} in $\Orth(L_K)$, sends $v$ to $-v$, and restricts to the identity on the orthogonal-complement @{term:def:kernel-cokernel} $v^{\perp L_K}\hookrightarrow L_K$ of @def:orthogonal-complement.
 :::
 
 ::: {.proof}
@@ -46,7 +46,7 @@ $$
 0\too U(L)\xrightarrow{\iota_L}L_K
 \longrightarrow\operatorname{coker}(\iota_L)\too0.
 $$
-The reflection $s_v\in\Orth(L_K)$ is induced by a unique integral isometry $\widetilde s_v\in\Orth(L)$ if and only if the composite
+The @{term:def:reflection-in-a-vector/reflection} $s_v\in\Orth(L_K)$ is induced by a unique integral isometry $\widetilde s_v\in\Orth(L)$ if and only if the composite
 $$
 U(L)\xrightarrow{\;s_v\circ\iota_L\;}L_K\longrightarrow\operatorname{coker}(\iota_L)
 $$

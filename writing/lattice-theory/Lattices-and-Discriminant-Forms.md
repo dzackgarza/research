@@ -53,7 +53,7 @@ Write $\mathbf{EvenLat}_R\hookrightarrow\mathbf{Lat}_R$ for the corresponding @{
 
 ::: {.definition #def:signature-subcategories title="Signature subcategories" defines="signature subcategory; lat-r-underline-s|$\mathbf{Lat}_R^{\underline s}$; def-b-z-plus|$\mathbf{Def}_{\bZ}^{+}$; def-b-z-2|$\mathbf{Def}_{\bZ}$; indef-b-z|$\mathbf{Indef}_{\bZ}$; hyp-b-z|$\mathbf{Hyp}_{\bZ}$; mathbf-def-bz|$\mathbf{Def}_{\bZ}^{-}$"}
 
-For a signature tuple $\underline s=(s_\sigma)_{\sigma\in\Sigma_\infty(R)}$ of @def:signature, let the @{term:def:signature-subcategories} @{term:def:signature-subcategories/lat-r-underline-s} of $\mathbf{Lat}_R$ be the @{term:def:property-structure-stuff/replete-full-subcategory} of symmetric @{term:def:lattice/lattices} with signature tuple $\underline s$.
+For a @{term:def:signature} tuple $\underline s=(s_\sigma)_{\sigma\in\Sigma_\infty(R)}$ of @def:signature, let the @{term:def:signature-subcategories} @{term:def:signature-subcategories/lat-r-underline-s} of $\mathbf{Lat}_R$ be the @{term:def:property-structure-stuff/replete-full-subcategory} of symmetric @{term:def:lattice/lattices} with @{term:def:signature} tuple $\underline s$.
 
 For $R=\bZ$, define
 $$
@@ -182,7 +182,7 @@ For symmetric $b$, the two duals agree, so $(L^\#)^\#=L$ and this is the usual d
 :::
 
 ::: {.proof}
-The left adjoint identifies $D_\ell(P)$ with $P^*=\operatorname{Hom}_R(P,R)$. An element of $D_rD_\ell(P)$ gives an integral functional on $P^*$ by $f\mapsto f_K(x)$. Finite projectivity identifies $P^{**}$ with $P$ (prove this first for finite free modules and then take direct summands); these functionals separate points in $V$. This proves the first identity, and exchanging arguments proves the other. Both mixed terms in the pairing are integral by definition, so it descends. The two radicals vanish by these identities. Each quotient is finite length, and torsion duality preserves its local lengths by @prop:torsion-duality-exact. The two injections into the opposite dual therefore force equal lengths and are @{term:def:isomorphism-of-objects/isomorphisms}. Symmetry identifies the two constructions. These are identities in the fixed rational space, not just abstract module @{term:def:isomorphism-of-objects/isomorphisms}.
+The left adjoint identifies $D_\ell(P)$ with $P^*=\operatorname{Hom}_R(P,R)$. An element of $D_rD_\ell(P)$ gives an integral functional on $P^*$ by $f\mapsto f_K(x)$. Finite projectivity identifies $P^{**}$ with $P$ (prove this first for finite free modules and then take direct summands); these functionals separate points in $V$. This proves the first identity, and exchanging arguments proves the other. Both mixed terms in the pairing are integral by definition, so it descends. The two radicals vanish by these identities. Each quotient is finite length, and torsion duality [preserves]{.other-sense} its local lengths by @prop:torsion-duality-exact. The two injections into the opposite dual therefore force equal lengths and are @{term:def:isomorphism-of-objects/isomorphisms}. Symmetry identifies the two constructions. These are identities in the fixed rational space, not just abstract module @{term:def:isomorphism-of-objects/isomorphisms}.
 :::
 
 ::: {.example #ex:nonsymmetric-discriminant-descent title="Evenness does not supply a discriminant self-pairing"}
@@ -206,7 +206,7 @@ For $I=R$ set $\mathbf{Unimod}_R\definedas\mathbf{ModLat}_{R,R}$.
 :::
 
 
-::: {.definition #def:discriminant title="Bilinear and quadratic discriminant forms" defines="$j_{b,L}$; iota-l|$\boldsymbol\iota_L$; bilinear discriminant form; a-l|$A_L$; bar-beta-l|$\bar{\beta}_L$; j-l|$J_L$; q-l|$q_L$; quadratic discriminant form; a-l-q|$A_{L,q}$; quadratic-discriminant-forms|quadratic discriminant forms"}
+::: {.definition #def:discriminant title="Bilinear and quadratic discriminant forms" defines="$j_{b,L}$; iota-l|$\boldsymbol\iota_L$; bilinear discriminant form; a-l|$A_L$; bar-beta-l|$\bar{\beta}_L$; j-l|$J_L$; q-l|$q_L$; quadratic discriminant form; a-l-q|$A_{L,q}$; quadratic-discriminant-forms|quadratic discriminant forms; isotropic subgroup; isotropic; isotropic class; isotropic subgroups; totally isotropic"}
 
 Let $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$ be integral and symmetric. This is the classical [domain]{.other-sense} of [@Huy16, Chapter 14, §0.1]; the general bilinear [domain]{.other-sense} uses @prop:metric-mixed-biduality.
 Let $N_b(L)=\exp\qty{A_L^\sharp}$ be the @{term:def:lattice-level/bilinear-denominator} of @def:lattice-level.
@@ -280,6 +280,8 @@ A_{L,q}
 \qty{A_L^\sharp,\tfrac2{N_q(L)}\bZ/J_L,q_L}.
 $$
 Descent follows from $b(x+z,x+z)-b(x,x)=2b(x,z)+b(z,z)\in J_L$ for $z\in L$. If $L$ is even, $J_L=2\mathbb Z$, giving the usual even quadratic discriminant form [@Nik80, §1.1]. If $L$ is odd, $J_L=\mathbb Z$ and this diagonal modulo $\mathbb Z$ has polarization $2\bar b$, not $\bar b$. It is not a choice of quadratic refinement with polar form $\bar b$, and need not be nondegenerate as a quadratic object. The natural-refinement obstruction is @prop:odd-discriminant-refinement-obstruction.
+
+For the quadratic discriminant form, an @{term:def:discriminant/isotropic-class} is a class $c$ with $q_L(c)=0$. A subgroup $H$ is an @{term:def:discriminant/isotropic-subgroup} if every class in it is @{term:def:discriminant/isotropic}. For the bilinear discriminant form alone, isotropy of $H$ means that the pairing vanishes on $H\times H$.
 :::
 
 ::: {.definition #def:discbil title="Discriminant bilinear forms" defines="discriminant bilinear form; disc-bil-b-z-simeq|$\mathbf{DiscBil}_{\bZ}^{\simeq}$; discriminant-bilinear-forms|discriminant bilinear forms"}

@@ -19,11 +19,11 @@ T_{\Co} = \generators{2} \oplus E_{10}(2) = \generators{2}\oplus U(2)\oplus E_8(
 \qquad
 S_{\Co} = \generators{-2} \oplus E_{10}(2),
 $$
-of rank 11, with $T_{\Co} = (11,11,1)_2$ and $S_{\Co} = (11,11,1)_1$.
+of @{term:def:rank-of-free-module/rank} 11, with $T_{\Co} = (11,11,1)_2$ and $S_{\Co} = (11,11,1)_1$.
 
 ## The 17 candidate vectors
 
-In the basis $h,\, e',\, f',\, a_1,\ldots,a_8$ of $T_{\Co}$, the candidates are
+In the @{term:def:based-module} $h,\, e',\, f',\, a_1,\ldots,a_8$ of $T_{\Co}$, the candidates are
 
 $$
 \begin{aligned}
@@ -52,11 +52,11 @@ A @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vecto
 
 ## Sterk's five representatives
 
-In $\ten = U \oplus E_{10}(2)$ with $\omega = 2w_8$ (norm 4) and $\alpha = 2w_1$ (norm 8):
+In $\ten = U \oplus E_{10}(2)$ with $\omega = 2w_8$ (@{term:not:lattice-basic-invariants} 4) and $\alpha = 2w_1$ (@{term:not:lattice-basic-invariants} 8):
 $$
 \eta_1 = e,\quad \eta_2 = e',\quad \eta_3 = e'+f'+\omega,\quad \eta_4 = e'+2f'+\alpha,\quad \eta_5 = 2e+2f+\alpha,
 $$
 with the invariants $\divisibility(e)=1$ and $e^\perp/e \cong E_{10}(2) = \EnriquesInvariants$; $\divisibility(e')=2$ and $e'^\perp/e' \cong U\oplus E_8(2) = (10,8,0)$; $\generators{e,e'}^\perp/\generators{e,e'} \cong E_8(2) = (8,8,0)$; and for $v' = 2e+2f+2w_1$, $\generators{e',v'}^\perp \cong (8,6,0)$.
 
 The $(r,a,\delta)$ invariants of further @{term:def:lattice/lattices} are $U(2)\to(2,2,0)$, $U(2)\oplus E_8(2)\to\EnriquesInvariants$, $U^3\oplus E_8(2)\to(14,8,0)$, $U\oplus U(2)\oplus E_8^{\oplus2}\to(20,2,0)$, $U\oplus U(2)\oplus E_8(2)\to(12,10,0)$, $E_8(2)\to(8,8,0)$.
-Here $\delta = 1$ when some diagonal entry of the @{term:def:discquad}, in a basis of $A_L$, is non-integral, and $\delta = 0$ otherwise [@AE22, Def. 2.3].
+Here $\delta = 1$ when some diagonal entry of the @{term:def:discquad}, in a @{term:def:based-module} of $A_L$, is non-integral, and $\delta = 0$ otherwise [@AE22, Def. 2.3].

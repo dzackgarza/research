@@ -77,7 +77,7 @@ of [Explicit root vectors and the folded Sterk diagrams](#sec-root-vectors-and-f
 |  | Type II | Type III |
 | --- | --- | --- |
 | Boundary strata | 1-cusps, curves $C_i$ | 0-cusps, points $p_j$ |
-| Sublattice type | @{term:def:saturation/primitive} isotropic planes in $L$ | @{term:def:saturation/primitive} isotropic lines in $L$ |
+| Sublattice type | @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} planes in $L$ | @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines in $L$ |
 | Subdiagram type | maximal parabolic | maximal elliptic |
 
 ## $E_8$ Gram matrix
@@ -106,7 +106,7 @@ G_{E_8}^{-1} = \begin{pmatrix}
 -2&-3&-4&-6&-5&-4&-3&-2
 \end{pmatrix}.
 $$
-The rows of $G_{E_8}^{-1}$ are the highest-root expansions used in the folded Sterk 3 rank check.
+The rows of $G_{E_8}^{-1}$ are the highest-root expansions used in the folded Sterk 3 @{term:def:rank-of-free-module/rank} check.
 
 ## Discriminant group cardinalities and orders
 
@@ -141,4 +141,4 @@ The four period-domain @{term:def:group/groups} are defined in @def:gamma-co-gro
 | $\widetilde\Orth^+(T_\Co)$ | the stable subgroup $\Orth^+(T_\Co)\intersect\ker\bar\rho$, equal to the @{term:def:codomain-of-a-map/image} of $\Stab_{\Gamma_\En}(\delta)$ (@prop:gamma-co-images(1)) | [@DK13, (2.1)] |
 
 The stable positive @{term:def:group/group} is the monodromy @{term:def:codomain-of-a-map/image} of the invariant-marked cover stack, by @cor:coble-invariant-marking-monodromy, and not of the unmarked stack. The chosen labelled plane presentation still has its own monodromy question (@qst:gamma-co-sign-is-realised).
-The integral orbit counts are as follows: the full @{term:def:group/group} and its component-preserving subgroup (the actual unpolarized monodromy) have one line orbit, one plane orbit and one flag orbit; the @{term:def:mm-integral-spinor-data} and its positive subgroup have $527$ line orbits, $189\,720$ plane orbits and $569\,160$ flag orbits; the full restricted stabilizer and its positive subgroup (the actual degree-two monodromy) have four line orbits, seven plane orbits and thirteen flag orbits, with thirteen incidence edges. The line, plane and flag theorems are @thm:coble-integral-lifting-fibre and @cor:coble-flag-counts-per-group, and the positive-group agreement is @rmk:coble-monodromy-counts. These counts describe the arithmetic Baily--Borel boundary.
+The integral @{term:def:group-orbit/orbit} counts are as follows: the full @{term:def:group/group} and its component-preserving subgroup (the actual unpolarized monodromy) have one line @{term:def:group-orbit/orbit}, one plane @{term:def:group-orbit/orbit} and one flag @{term:def:group-orbit/orbit}; the @{term:def:mm-integral-spinor-data} and its positive subgroup have $527$ line @{term:def:group-orbit/orbits}, $189\,720$ plane @{term:def:group-orbit/orbits} and $569\,160$ flag @{term:def:group-orbit/orbits}; the full restricted @{term:def:group-orbit/stabilizer} and its positive subgroup (the actual degree-two monodromy) have four line @{term:def:group-orbit/orbits}, seven plane @{term:def:group-orbit/orbits} and thirteen flag @{term:def:group-orbit/orbits}, with thirteen incidence edges. The line, plane and flag theorems are @thm:coble-integral-lifting-fibre and @cor:coble-flag-counts-per-group, and the positive-group agreement is @rmk:coble-monodromy-counts. These counts describe the @{term:def:hsd-arithmetic-subgroup/arithmetic} Baily--Borel boundary.

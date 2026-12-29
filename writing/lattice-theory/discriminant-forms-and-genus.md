@@ -6,12 +6,12 @@ Throughout, $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$.
 Write @{term:conv:discriminant-lattice-notation} and $A_{L,q}$ for the bilinear and quadratic discriminant objects of @def:discriminant.
 :::
 
-::: {.definition #def:rank-of-free-module title="Rank of a free module" defines="rank of a free module; rank|rank"}
+::: {.definition #def:rank-of-free-module title="Rank of a free module" defines="rank of a free module; rank|rank; ranks; initial-rank|Rank; initial-ranks|Ranks"}
 
 Let $R$ be a nonzero commutative ring with identity.
 Any two @{term:def:based-module/bases} of a free $R$-module have the same cardinality [@Hun74, Ch. IV, Cor. 2.12].
 This cardinality is the @{term:def:rank-of-free-module/rank} of the free module (@def:free-module) [@Hun74, Ch. IV, Def. 2.8].
-For the zero ring, $R^{(I)}=0$ for every set $I$, so the cardinality of a chosen basis is not an invariant of the underlying module.
+For the zero ring, $R^{(I)}=0$ for every set $I$, so the cardinality of a chosen @{term:def:based-module} is not an invariant of the underlying module.
 :::
 
 ::: {.definition #def:module-of-finite-length title="Module of finite length" defines="module of finite length; length of a module; of-finite-length|of finite length; length|length"}
@@ -181,7 +181,7 @@ $$
 \definedas
 \ker\qty{\spinornorm_{\mathbb A_f}\vert_{\SO(V_{\mathbb A_f})}}.
 $$
-Equivalently this is the @{term:def:kernel-cokernel} of the ordinary spinor norm on the special orthogonal group: a determinant-one local isometry is a product of an even number of reflections by Cartan--Dieudonné, so the factors $-1/2$ in the normalized reflection norms multiply to a square. In particular, $\Theta_{\mathbb A_f}(V)$ is normal in $\Orth(V_{\mathbb A_f})$, being the intersection of the @{term:def:kernel-cokernel/kernels} of two homomorphisms. The full normalized @{term:def:kernel-cokernel} of @def:spinor-norm need not lie in the special orthogonal group. For the classical rational case see [@Man15, Definition 1.1(3), p. 3].
+Equivalently this is the @{term:def:kernel-cokernel} of the ordinary spinor @{term:def:spinor-norm/norm} on the special orthogonal group: a determinant-one local isometry is a product of an even number of @{term:def:reflection-in-a-vector/reflections} by Cartan--Dieudonné, so the factors $-1/2$ in the normalized @{term:def:reflection-in-a-vector/reflection} @{term:not:lattice-basic-invariants/norms} multiply to a square. In particular, $\Theta_{\mathbb A_f}(V)$ is normal in $\Orth(V_{\mathbb A_f})$, being the intersection of the @{term:def:kernel-cokernel/kernels} of two homomorphisms. The full normalized @{term:def:kernel-cokernel} of @def:spinor-norm need not lie in the special orthogonal group. For the classical rational case see [@Man15, Definition 1.1(3), p. 3].
 For $M\in\operatorname{Gen}(L)$, the integral local isometries of @def:genus give isometries of the rational spaces at all places. By Hasse--Minkowski ([Yihang Zhu, Algebraic Number Theory (II), Theorem 3.3.1, p. 75](https://yhzhumath.github.io/ANT2.pdf)), identify $M\tensor_R K$ isometrically with $V$.
 Under this identification regard $M$ and $L$ as full @{term:def:lattice/lattices} in $V$. Clearing denominators in both inclusions gives $0\ne a\in R$ with $aL\subset M\subset a^{-1}L$. At primes not dividing $a$ their completions agree. At every remaining prime use the $R_v$-linear isometry of @def:genus and extend scalars to $K_v$; at other primes use the identity. These maps form a finite adelic isometry $\alpha\in\Orth(V_{\mathbb A_f})$ satisfying
 $\alpha(\widehat L)=\widehat M$.
@@ -194,7 +194,7 @@ $$
 \Theta_{\mathbb A_f}(V)\,
 \Orth(\widehat L).
 $$
-Since $\Theta_{\mathbb A_f}(V)$ is normal, $\Orth(V)\Theta_{\mathbb A_f}(V)$ is a subgroup of $\Orth(V_{\mathbb A_f})$. Its orbits on @{term:def:lattice/lattices} in the genus give an @{term:def:equivalence-relation} containing integral isometry. Thus the ordinary spinor genera partition $\Cl(L)$; their set is denoted $\operatorname{SpinGen}(L)$. In the ordinary (rather than proper) class problem the two outer factors remain full orthogonal groups, even though the middle factor consists of determinant-one isometries at every finite place.
+Since $\Theta_{\mathbb A_f}(V)$ is normal, $\Orth(V)\Theta_{\mathbb A_f}(V)$ is a subgroup of $\Orth(V_{\mathbb A_f})$. Its @{term:def:group-orbit/orbits} on @{term:def:lattice/lattices} in the genus give an @{term:def:equivalence-relation} containing integral isometry. Thus the ordinary spinor genera partition $\Cl(L)$; their set is denoted $\operatorname{SpinGen}(L)$. In the ordinary (rather than proper) class problem the two outer factors remain full orthogonal groups, even though the middle factor consists of determinant-one isometries at every finite place.
 :::
 
 ::: {.proposition #prop:spinor-genus-representative-independent title="The spinor genus does not depend on the adelic representative"}
@@ -225,14 +225,14 @@ belongs to $\operatorname{SL}_2(\ZZ_p)$ and satisfies $P^{\mathsf T}\operatornam
 $$
 Q=\begin{pmatrix}a&-22\\2&5a\end{pmatrix}
 $$
-has determinant $5a^2+44=1$ and satisfies $Q^{\mathsf T}\operatorname{diag}(5,11)Q=\operatorname{diag}(1,55)$. Both real forms are @{term:def:definiteness/positive-definite}. Thus $L$ and $M$ are locally isometric at all places. But $L$ represents $1$ and every nonzero integral vector of $M$ has norm at least $5$, so no integral isometry exists.
+has determinant $5a^2+44=1$ and satisfies $Q^{\mathsf T}\operatorname{diag}(5,11)Q=\operatorname{diag}(1,55)$. Both real forms are @{term:def:definiteness/positive-definite}. Thus $L$ and $M$ are locally isometric at all places. But $L$ represents $1$ and every nonzero integral vector of $M$ has @{term:not:lattice-basic-invariants} at least $5$, so no integral isometry exists.
 
 :::
 
 ::: {.example #ex:rank16-genus-spinor-partition title="A rank-16 genus and its spinor partition"}
 
 Let $L_{16}\definedas E_8^{\perp2}$.
-Under @conv:root-sign, $L_{16}$ and $D_{16}^+$ are the two negative-definite even @{term:def:unimodular/unimodular-lattices} of rank $16$ up to isometry: this is the $(-1)$-twist of the classical rank-$16$ classification [@CS10, Table 2.2], with $D_{16}^+$ as in @def:plus-construction.
+Under @conv:root-sign, $L_{16}$ and $D_{16}^+$ are the two negative-definite even @{term:def:unimodular/unimodular-lattices} of @{term:def:rank-of-free-module/rank} $16$ up to isometry: this is the $(-1)$-twist of the classical rank-$16$ classification [@CS10, Table 2.2], with $D_{16}^+$ as in @def:plus-construction.
 Hence
 $$
 \Cl(L_{16})
@@ -249,12 +249,12 @@ $$
 
 ::: {.proposition #prop:eichler-spinor-class title="Eichler's theorem on indefinite spinor genera"}
 
-For $R=\bZ$, every @{term:def:spinor-genus-partition/spinor-genus} of an @{term:def:definiteness/indefinite} @{term:def:lattice/lattice} of rank at least $3$ contains one integral isometry class [@CS10, Ch. 15, Thm. 14].
+For $R=\bZ$, every @{term:def:spinor-genus-partition/spinor-genus} of an @{term:def:definiteness/indefinite} @{term:def:lattice/lattice} of @{term:def:rank-of-free-module/rank} at least $3$ contains one integral isometry class [@CS10, Ch. 15, Thm. 14].
 :::
 
 ::: {.proof}
 
-Apply Eichler's theorem for nondegenerate indefinite integral quadratic forms in at least three variables [@CS10, Ch. 15, Thm. 14]; see also [@Man15, §1.2, p. 4]. Its ordinary @{term:def:spinor-genus-partition/spinor-genus} is defined using the special-orthogonal spinor @{term:def:kernel-cokernel}, as in @def:spinor-genus-partition, and the conclusion concerns ordinary integral isometry classes. The normalization of the reflection norms does not change their restriction to determinant-one isometries, as proved in that definition.
+Apply Eichler's theorem for nondegenerate indefinite integral quadratic forms in at least three variables [@CS10, Ch. 15, Thm. 14]; see also [@Man15, §1.2, p. 4]. Its ordinary @{term:def:spinor-genus-partition/spinor-genus} is defined using the special-orthogonal spinor @{term:def:kernel-cokernel}, as in @def:spinor-genus-partition, and the conclusion concerns ordinary integral isometry classes. The normalization of the @{term:def:reflection-in-a-vector/reflection} @{term:not:lattice-basic-invariants/norms} does not change their restriction to determinant-one isometries, as proved in that definition.
 :::
 ## Mass
 
@@ -319,5 +319,5 @@ and @thm:milgram gives $\signature{S}+\signature{T}\equiv0\pmod8$.
 
 ::: {.proof}
 
-The restricted form on $S_{\bR}$ is nondegenerate, hence perfect. Applying @thm:orthogonal-decomposition after extension of scalars gives $\Lambda_{\bR}\cong S_{\bR}\perp T_{\bR}$, so signatures add by @def:signature. The discriminant-form anti-isometry from @cons:embedding-gluing-data and @thm:milgram give the stated congruence.
+The restricted form on $S_{\bR}$ is nondegenerate, hence perfect. Applying @thm:orthogonal-decomposition after extension of scalars gives $\Lambda_{\bR}\cong S_{\bR}\perp T_{\bR}$, so @{term:def:signature/signatures} add by @def:signature. The discriminant-form anti-isometry from @cons:embedding-gluing-data and @thm:milgram give the stated congruence.
 :::

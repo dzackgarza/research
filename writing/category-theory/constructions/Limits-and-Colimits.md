@@ -15,7 +15,7 @@ $$
 [@Rie16, Definition 3.1.1].
 :::
 
-::: {.definition #def:cone title="Cones and cocones" defines="cone over $D$ with apex $c$; legs; cocone-under-d-with-nadir-c|cocone under $D$ with nadir $c$; category-of-cones-over-d|category of cones over $D$"}
+::: {.definition #def:cone title="Cones and cocones" defines="cone over $D$ with apex $c$; legs; cocone-under-d-with-nadir-c|cocone under $D$ with nadir $c$; category-of-cones-over-d|category of cones over $D$; cone; cones"}
 
 A @{term:def:cone} is a natural transformation $\lambda\colon\Delta c\Rightarrow D$.
 Its components $\lambda_j\colon c\to D(j)$ are its @{term:def:cone/legs}, and naturality says that
@@ -25,24 +25,24 @@ D(u)\circ\lambda_j=\lambda_k
 $$
 A @{term:def:cone/cocone-under-d-with-nadir-c} is a natural transformation $\mu\colon D\Rightarrow\Delta c$, so that $\mu_k\circ D(u)=\mu_j$ for every $u\colon j\to k$ [@Rie16, Definition 3.1.2; @Mac98, §III.4].
 
-Precomposition with $h\colon c'\to c$ sends a cone with apex $c$ to one with apex $c'$, so the cones over $D$ assemble into a presheaf
+Precomposition with $h\colon c'\to c$ sends a @{term:def:cone/cone} with apex $c$ to one with apex $c'$, so the @{term:def:cone/cones} over $D$ assemble into a presheaf
 $$
 \operatorname{Cone}(-,D)\colon\mcc^{\opop}\too\mathbf{Set},
 $$
 and dually the cocones under $D$ into a covariant functor $\operatorname{Cone}(D,-)$.
-The @{term:def:category-of-elements} $\int_{\mcc}\operatorname{Cone}(-,D)$ of @def:category-of-elements is the @{term:def:cone/category-of-cones-over-d}: its objects are the cones, and a @{term:def:cells/morphism} from $\lambda$ with apex $c$ to $\lambda'$ with apex $c'$ is a @{term:def:cells/morphism} $h\colon c\to c'$ with $\lambda'_j\circ h=\lambda_j$ for every $j$.
+The @{term:def:category-of-elements} $\int_{\mcc}\operatorname{Cone}(-,D)$ of @def:category-of-elements is the @{term:def:cone/category-of-cones-over-d}: its objects are the @{term:def:cone/cones}, and a @{term:def:cells/morphism} from $\lambda$ with apex $c$ to $\lambda'$ with apex $c'$ is a @{term:def:cells/morphism} $h\colon c\to c'$ with $\lambda'_j\circ h=\lambda_j$ for every $j$.
 :::
 
 ## Limits {#sec-limits}
 
 ::: {.definition #def:limit title="Limits and colimits" defines="limit of $D$; limit cone; colimit; colimits|colimits; limit-cones|limit cones"}
 
-A @{term:def:limit} is a representation of $\operatorname{Cone}(-,D)$ (@def:representable-presheaf): an object $\lim D$ together with a cone (@def:cone) $\lambda\colon\Delta\lim D\Rightarrow D$ inducing a natural @{term:def:isomorphism-of-objects/isomorphism}
+A @{term:def:limit} is a representation of $\operatorname{Cone}(-,D)$ (@def:representable-presheaf): an object $\lim D$ together with a @{term:def:cone/cone} $\lambda\colon\Delta\lim D\Rightarrow D$ inducing a natural @{term:def:isomorphism-of-objects/isomorphism}
 $$
 \Hom_{\mcc}(-,\lim D)\;\cong\;\operatorname{Cone}(-,D).
 $$
-The cone $\lambda$ is the @{term:def:limit/limit-cone}, and it is the universal element of the representation.
-Equivalently, $\lambda$ is a @{term:def:initial-terminal} of the category of cones over $D$.
+The @{term:def:cone/cone} $\lambda$ is the @{term:def:limit/limit-cone}, and it is the universal element of the representation.
+Equivalently, $\lambda$ is a @{term:def:initial-terminal} of the category of @{term:def:cone/cones} over $D$.
 Dually, a @{term:def:limit/colimit} of $D$ is a representation of $\operatorname{Cone}(D,-)$, equivalently an @{term:def:initial-terminal/initial-object} of the category of cocones under $D$ [@Rie16, Definitions 3.1.5 and 3.1.6].
 
 Limits of $D$ are unique up to a unique @{term:def:isomorphism-of-objects/isomorphism} compatible with the @{term:def:limit/limit-cones}, since @{term:def:initial-terminal/terminal-objects} are.
@@ -75,8 +75,8 @@ Each standard construction is the limit or colimit of a diagram of a specific sh
 | $\omega^{\opop}$ | inverse limit of a tower | — |
 | $\omega$ | — | colimit of a sequence |
 
-A cone over the empty diagram is an object with no further data, so the category of such cones is $\mcc$ itself and the limit is a @{term:def:initial-terminal} of $\mcc$ [@Mac98, §III.4].
-A cone over a parallel pair $f,g\colon A\to B$ is determined by a single @{term:def:cells/morphism} $a\colon C\to A$ with $fa=ga$, its leg at $B$ being the common composite [@Rie16, Definition 3.1.13].
+A @{term:def:cone/cone} over the empty diagram is an object with no further data, so the category of such @{term:def:cone/cones} is $\mcc$ itself and the limit is a @{term:def:initial-terminal} of $\mcc$ [@Mac98, §III.4].
+A @{term:def:cone/cone} over a parallel pair $f,g\colon A\to B$ is determined by a single @{term:def:cells/morphism} $a\colon C\to A$ with $fa=ga$, its leg at $B$ being the common composite [@Rie16, Definition 3.1.13].
 
 ::: {.definition #def:pullback-square title="Pullbacks" defines="pullback; x-times-z-y|$X\times_Z Y$; pushout; x-amalg-z-y|$X\amalg_Z Y$; pullbacks|pullbacks; initial-pullback|Pullback; fibre product; fiber product"}
 
@@ -91,7 +91,7 @@ Y \arrow[d,"g"]\\
 X \arrow[r,"f"'] & Z
 \end{tikzcd}
 
-The leg at $Z$ is the common composite $fp=gq$, so a cone (@def:cone) with apex $W$ is a pair $(h\colon W\to X,\;k\colon W\to Y)$ with $fh=gk$, and the universal property is the bijection
+The leg at $Z$ is the common composite $fp=gq$, so a @{term:def:cone/cone} with apex $W$ is a pair $(h\colon W\to X,\;k\colon W\to Y)$ with $fh=gk$, and the universal property is the bijection
 $$
 \Hom_{\mcc}(W,X\times_ZY)
 \;\cong\;
@@ -191,15 +191,15 @@ Completeness is a stronger hypothesis than finite completeness, and a small cate
 
 ## Preservation, reflection, and creation {#sec-preservation}
 
-::: {.definition #def:preserve-reflect-create title="Preservation, reflection, and creation of limits" defines="preservation of limits; reflection of limits; creation of limits; preserves|preserves; reflects|reflects; creates|creates"}
+::: {.definition #def:preserve-reflect-create title="Preservation, reflection, and creation of limits" defines="preservation of limits; reflection of limits; creation of limits; preserves|preserves; reflects|reflects; creates|creates; reflection"}
 
 Let $F\colon\mcc\to\mcd$ and fix a class of diagrams in $\mcc$.
 $F$ @{term:def:preserve-reflect-create/preserves} those limits when the [image]{.other-sense} of a @{term:def:limit/limit-cone} over $K$ is a @{term:def:limit/limit-cone} over $FK$.
-$F$ @{term:def:preserve-reflect-create/reflects} them when a cone (@def:cone) over $K$ whose [image]{.other-sense} is a @{term:def:limit/limit-cone} over $FK$ is already a @{term:def:limit/limit-cone}.
-$F$ @{term:def:preserve-reflect-create/creates} them when, whenever $FK$ has a limit in $\mcd$, some @{term:def:limit/limit-cone} over $FK$ lifts to a @{term:def:limit/limit-cone} over $K$, and $F$ reflects those limits.
-The dual conditions define preservation, reflection, and creation of colimits (@def:limit) [@Rie16, Definition 3.3.1].
+$F$ @{term:def:preserve-reflect-create/reflects} them when a @{term:def:cone/cone} over $K$ whose [image]{.other-sense} is a @{term:def:limit/limit-cone} over $FK$ is already a @{term:def:limit/limit-cone}.
+$F$ @{term:def:preserve-reflect-create/creates} them when, whenever $FK$ has a limit in $\mcd$, some @{term:def:limit/limit-cone} over $FK$ lifts to a @{term:def:limit/limit-cone} over $K$, and $F$ @{term:def:preserve-reflect-create/reflects} those limits.
+The dual conditions define preservation, @{term:def:preserve-reflect-create/reflection}, and creation of colimits (@def:limit) [@Rie16, Definition 3.3.1].
 
-If $F$ creates limits of a class of diagrams and $\mcd$ has those limits, then $\mcc$ has them and $F$ preserves them [@Rie16, Proposition 3.3.3].
+If $F$ @{term:def:preserve-reflect-create/creates} limits of a class of diagrams and $\mcd$ has those limits, then $\mcc$ has them and $F$ @{term:def:preserve-reflect-create/preserves} them [@Rie16, Proposition 3.3.3].
 :::
 
 ## Kan extensions {#sec-kan}

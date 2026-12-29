@@ -135,7 +135,7 @@ Taking orthogonal complements turns this into the chain $U(2)\hookrightarrow U(2
 
 ::: {.construction #cons:fen2-cusp-involutions title="The five cusp folding involutions" defines="cusp folding involution; overline-t-en|$\overline{T}_{\mathrm{En}}$; overline-t-d-p|$\overline{T}_{\mathrm{dP}}$; j|$J$"}
 
-Let $e\in\ten$ be a @{term:def:saturation/primitive} isotropic (@def:orthogonal-complement) vector.
+Let $e\in\ten$ be a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} vector.
 Let $\overline{T}_{\mathrm{En}} = e^\perp/e$ in $\ten$ and $\overline{T}_{\mathrm{dP}} = e^\perp/e$ in $\tdp$, so that $\overline{T}_{\mathrm{En}}\subset\overline{T}_{\mathrm{dP}}$.
 Let $J = -\overline{I}_{\mathrm{En}}$ be the @{term:def:endomorphism-monoid/involution} of @{term:cons:fen2-cusp-involutions/overline-t-d-p} induced by $-\Ien$, whose $(+1)$-eigenspace is $\overline{T}_{\mathrm{En}}$ [@AEGS25, Def. 3.5].
 The five @{term:def:endomorphism-monoid/involutions} $J$ below are numbered by the $0$-cusps in Sterk's numbering, and the simple roots $\alpha_k$ of the @{term:def:coxeter-vinberg-diagram} $G(\overline{T}_{\mathrm{dP}})$ (@def:coxeter-vinberg-diagram) are numbered as in [@AEGS25, Fig. 5].
@@ -143,10 +143,10 @@ The five @{term:def:endomorphism-monoid/involutions} $J$ below are numbered by t
 | Cusp | $\overline{T}_{\mathrm{dP}}$ | @{term:def:endomorphism-monoid/initial-involution} $J$ | $\overline{T}_{\mathrm{dP}}^{J=1}$ |
 | --- | --- | --- | --- |
 | $1$ | $(18,2,0)_1$ | rotation of the diagram by $180^\circ$ | $U(2)\oplus E_8(2)$ |
-| $2$ | $(18,0,0)_1$ | reflection $\alpha_k\mapsto\alpha_{20-k}$ of the diagram about the vertical line | $U\oplus E_8(2)$ |
-| $3$ | $(18,2,0)_1$ | reflection of the diagram about the diagonal, followed by the reflection in the root $\alpha_{20}$ | $U\oplus E_8(2)$ |
-| $4$ | $(18,2,0)_1$ | reflection of the diagram about a horizontal line | $U\oplus E_8(2)$ |
-| $5$ | $(18,2,0)_1$ | composition of the $8$ commuting reflections in the roots $\alpha_1,\alpha_3,\dots,\alpha_{15}$ | $U\oplus E_8(2)$ |
+| $2$ | $(18,0,0)_1$ | @{term:def:reflection-in-a-vector/reflection} $\alpha_k\mapsto\alpha_{20-k}$ of the diagram about the vertical line | $U\oplus E_8(2)$ |
+| $3$ | $(18,2,0)_1$ | [reflection]{.other-sense} of the diagram about the diagonal, followed by the @{term:def:reflection-in-a-vector/reflection} in the root $\alpha_{20}$ | $U\oplus E_8(2)$ |
+| $4$ | $(18,2,0)_1$ | [reflection]{.other-sense} of the diagram about a horizontal line | $U\oplus E_8(2)$ |
+| $5$ | $(18,2,0)_1$ | composition of the $8$ commuting @{term:def:reflection-in-a-vector/reflections} in the roots $\alpha_1,\alpha_3,\dots,\alpha_{15}$ | $U\oplus E_8(2)$ |
 
 [@AEGS25, Lem. 3.9, Lem. 3.10].
 :::
@@ -160,7 +160,7 @@ For each of the five @{term:def:endomorphism-monoid/involutions} $J$ of $\overli
 
 At cusp $2$, decompose $\tdp=U(2)\oplus\overline T_{\mathrm{dP}}$ and act trivially on the first factor. At cusp $1$, use $\tdp=U\oplus\overline T_{\mathrm{dP}}$ in the same way. At cusps $3$, $4$, and $5$, $\overline T_{\mathrm{dP}}=U(2)\oplus E_8^2$ has fixed @{term:def:lattice/lattice} $U\oplus E_8(2)$, and the trivial extension does not have the required fixed @{term:def:lattice/lattice}.
 
-Write $U=\langle e,f\rangle$, with $e^2=f^2=0$ and $e\cdot f=1$. A section of $\overline T_{\mathrm{dP}}$ into $\ZZ e\oplus\overline T_{\mathrm{dP}}$ is given by $a\in\overline T_{\mathrm{dP}}^*$, sending $x$ to $x+a(x)e$. Its perpendicular in $\tdp$ is $\langle e,2f-2a\rangle$ when $a\notin\overline T_{\mathrm{dP}}$; here $(2f-2a)^2=4a^2$. Choose $a=e'/2$ for a standard isotropic (@def:orthogonal-complement) basis (@def:based-module) vector $e'$ of the $U(2)$ summand of $\overline T_{\mathrm{dP}}$. Its discriminant value is integral, so this perpendicular is $U(2)$. Act by $J$ on the chosen section and trivially on its perpendicular. The resulting fixed @{term:def:lattice/lattice} is
+Write $U=\langle e,f\rangle$, with $e^2=f^2=0$ and $e\cdot f=1$. A section of $\overline T_{\mathrm{dP}}$ into $\ZZ e\oplus\overline T_{\mathrm{dP}}$ is given by $a\in\overline T_{\mathrm{dP}}^*$, sending $x$ to $x+a(x)e$. Its perpendicular in $\tdp$ is $\langle e,2f-2a\rangle$ when $a\notin\overline T_{\mathrm{dP}}$; here $(2f-2a)^2=4a^2$. Choose $a=e'/2$ for a standard @{term:def:isotropic-subspace/isotropic} @{term:def:based-module} vector $e'$ of the $U(2)$ summand of $\overline T_{\mathrm{dP}}$. Its discriminant value is integral, so this perpendicular is $U(2)$. Act by $J$ on the chosen section and trivially on its perpendicular. The resulting fixed @{term:def:lattice/lattice} is
 $$
 \tdp^{I=1}\cong U(2)\oplus\overline T_{\mathrm{dP}}^{J=1}
 \cong U\oplus U(2)\oplus E_8(2)=\ten.
@@ -183,7 +183,7 @@ The folded diagram $G(\overline{T}_{\mathrm{dP}})^J$ of the @{term:def:coxeter-v
 
 ::: {.proof}
 
-The root-folding criterion @lem:root-folding-tdp identifies the folded @{term:not:coxeter-polytope-faces/walls} with root hyperplanes of $\overline T_{\mathrm{En}}$. Intersecting a chamber of the ambient @{term:def:reflection-group} with $\overline T_{\mathrm{En}}\otimes\RR$ gives the chamber in (1): the hyperplane of $\alpha$ restricts to that of $\alpha+J\alpha$ when $J\alpha\ne\alpha$, and a nonempty wall has negative folded norm. At cusp $2$, the @{term:def:group-orbit/orbit} sums $\alpha_k+\alpha_{20-k}$, $1\le k\le8$, span $E_8(2)$, while $\alpha_{10}$ and the @{term:def:isotropic-subspace/isotropic-vector} of the diagram relation span an orthogonal $U$ [@AEGS25, proof of Lem. 3.9]. For cusp $1$, the folded diagram contains $\widetilde E_8(2)$: half its null root and the disjoint simple root span $U(2)$ orthogonal to $E_8(2)$. At cusp $3$, the $E_7A_1(2)$ subsystem has @{term:def:index} $2$ in $E_8(2)$, while half the null root of $\widetilde A_1(2)$ and its disjoint root span $U$. The diagrams at cusps $4$ and $5$ start from $\widetilde D_8(2)$ and $\widetilde A_7\widetilde A_1(2)$, respectively [@AEGS25, proofs of Lems. 3.9–3.10, printed pp. 594–595].
+The root-folding criterion @lem:root-folding-tdp identifies the folded @{term:not:coxeter-polytope-faces/walls} with root hyperplanes of $\overline T_{\mathrm{En}}$. Intersecting a chamber of the ambient @{term:def:reflection-group} with $\overline T_{\mathrm{En}}\otimes\RR$ gives the chamber in (1): the hyperplane of $\alpha$ restricts to that of $\alpha+J\alpha$ when $J\alpha\ne\alpha$, and a nonempty @{term:not:coxeter-polytope-faces} has negative folded @{term:not:lattice-basic-invariants}. At cusp $2$, the @{term:def:group-orbit/orbit} sums $\alpha_k+\alpha_{20-k}$, $1\le k\le8$, span $E_8(2)$, while $\alpha_{10}$ and the @{term:def:isotropic-subspace/isotropic-vector} of the diagram relation span an @{term:def:orthogonal-complement/orthogonal} $U$ [@AEGS25, proof of Lem. 3.9]. For cusp $1$, the folded diagram contains $\widetilde E_8(2)$: half its null root and the disjoint simple root span $U(2)$ @{term:def:orthogonal-complement/orthogonal} to $E_8(2)$. At cusp $3$, the $E_7A_1(2)$ subsystem has @{term:def:index} $2$ in $E_8(2)$, while half the null root of $\widetilde A_1(2)$ and its disjoint root span $U$. The diagrams at cusps $4$ and $5$ start from $\widetilde D_8(2)$ and $\widetilde A_7\widetilde A_1(2)$, respectively [@AEGS25, proofs of Lems. 3.9–3.10, printed pp. 594–595].
 
 Each $J$ lifts to $\tdp$ by @lem:enriques-folding-lifts, so the five chambers correspond to Enriques cusp @{term:def:reflection-group/reflection-groups}. Sterk's classification gives exactly five $0$-cusps [@Ste91, §4.3]; hence the list is exhaustive [@AEGS25, proof of Cor. 3.12].
 :::
@@ -206,12 +206,12 @@ d={}&(1,9)(2,8)(3,7)(4,6)(10,16)(11,15)(12,14)(17,19),\\
 h={}&(1,5)(2,4)(6,16)(7,15)(8,14)(9,13)(10,12)(17,18)(19,20)(21,22).
 \end{aligned}
 $$
-The generators preserve the norm marks and all $25$ weighted edges of the diagram. The cusp foldings use the @{term:def:lattice-involutions-k3/lattice-involutions} of [@AEGS25, Lemmas 3.9--3.10].
+The generators preserve the @{term:not:lattice-basic-invariants} marks and all $25$ weighted edges of the diagram. The cusp foldings use the @{term:def:lattice-involutions-k3/lattice-involutions} of [@AEGS25, Lemmas 3.9--3.10].
 :::
 
 ### Root coordinates behind the cusp diagrams
 
-Use the @{term:def:definiteness/negative-definite} $E_8$ root basis
+Use the @{term:def:definiteness/negative-definite} $E_8$ root @{term:def:based-module}
 $\alpha_1,\ldots,\alpha_8$ and a second copy $\alpha'_1,\ldots,\alpha'_8$.
 Write $\bar\alpha_i$ and $\bar\alpha'_i$ for their pairing-dual bases,
 and let $e\cdot f=1$ in $U$ and $e'\cdot f'=2$ in $U(2)$.
@@ -269,7 +269,7 @@ incidences are those of @sec-cusp-diagrams-by-moduli-space.
 
 ::: {#rmk:nagoya-completeness-calculation .remark title="Enumeration of cusp involutions"}
 
-Can the five cusp @{term:def:endomorphism-monoid/involutions} of @prop:fen2-folded-coxeter be enumerated directly from the boundary @{term:def:lattice/lattices}, without using Sterk's cusp count? Classify the @{term:def:endomorphism-monoid/involutions} $J$ of $L=U\oplus E_8^2$ and $L=U(2)\oplus E_8^2$ whose fixed @{term:def:lattice/lattice} has rank $10$ and type $U(2)\oplus E_8(2)$ or $U\oplus E_8(2)$, up to conjugacy in $\Orth(L)$, and compare them with [@AEGS25, Lemmas 3.9--3.10].
+Can the five cusp @{term:def:endomorphism-monoid/involutions} of @prop:fen2-folded-coxeter be enumerated directly from the boundary @{term:def:lattice/lattices}, without using Sterk's cusp count? Classify the @{term:def:endomorphism-monoid/involutions} $J$ of $L=U\oplus E_8^2$ and $L=U(2)\oplus E_8^2$ whose fixed @{term:def:lattice/lattice} has @{term:def:rank-of-free-module/rank} $10$ and type $U(2)\oplus E_8(2)$ or $U\oplus E_8(2)$, up to conjugacy in $\Orth(L)$, and compare them with [@AEGS25, Lemmas 3.9--3.10].
 
-For the configurations outside the displayed constructions, determine the fixed @{term:def:lattice/lattices} of products of eight commuting root reflections in either $L$, and of the diagonal symmetry of $U(2)\oplus E_8^2$ composed with reflection in one of $\alpha_0,\alpha_8,\alpha_{16},\alpha_{18},\alpha_{20},\alpha_{21}$. Do the fixed-lattice conditions exclude the first @{term:def:lattice/lattice}'s eight-reflection case, retain only $\alpha_{20}$ in the diagonal case, and retain only $\{\alpha_1,\alpha_3,\ldots,\alpha_{15}\}$ in the second @{term:def:lattice/lattice}'s eight-reflection case? Prove that these configurations exhaust the remaining possibilities.
+For the configurations outside the displayed constructions, determine the fixed @{term:def:lattice/lattices} of products of eight commuting root @{term:def:reflection-in-a-vector/reflections} in either $L$, and of the diagonal symmetry of $U(2)\oplus E_8^2$ composed with @{term:def:reflection-in-a-vector/reflection} in one of $\alpha_0,\alpha_8,\alpha_{16},\alpha_{18},\alpha_{20},\alpha_{21}$. Do the fixed-lattice conditions exclude the first @{term:def:lattice/lattice}'s eight-reflection case, retain only $\alpha_{20}$ in the diagonal case, and retain only $\{\alpha_1,\alpha_3,\ldots,\alpha_{15}\}$ in the second @{term:def:lattice/lattice}'s eight-reflection case? Prove that these configurations exhaust the remaining possibilities.
 :::

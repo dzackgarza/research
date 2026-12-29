@@ -17,13 +17,13 @@ notes: |-
 
 ::: {#not:coordinates-on-l-20-2-0 .notation title="Coordinates on $L_{20,2,0}$" defines="$L_{20,2,0}$; e-f|$e,f$; e-prime-f-prime|$e',f'$; alpha-i|$\alpha_i$; tilde-alpha-i|$\tilde\alpha_i$; w-i|$w_i$; tilde-w-i|$\tilde w_i$"}
 
-Work in $L_{20,2,0} = U \oplus U(2) \oplus E_8 \oplus E_8$, with @{term:not:coordinates-on-l-20-2-0/e-f} the $U$ @{term:def:based-module}, $e',f'$ the $U(2)$ basis, $\alpha_i$ and $\tilde\alpha_i$ the simple roots of the two $E_8$ summands, and $w_i, \tilde w_i$ the @{term:def:root-system-base/bases} of the dual lattices $E_8^\# = E_8$ dual to them.
+Work in $L_{20,2,0} = U \oplus U(2) \oplus E_8 \oplus E_8$, with @{term:not:coordinates-on-l-20-2-0/e-f} the $U$ @{term:def:based-module}, $e',f'$ the $U(2)$ @{term:def:based-module}, $\alpha_i$ and $\tilde\alpha_i$ the simple roots of the two $E_8$ summands, and $w_i, \tilde w_i$ the @{term:def:root-system-base/bases} of the dual lattices $E_8^\# = E_8$ dual to them.
 :::
 
 ## The $(18,2,0)_1$ diagram: 22 roots
 
 $\Phi_{(18,2,0)}$, in $U(2)\oplus E_8^{\oplus2}$.
-Norms are $-2$ for $v_1 \ldots v_{20}$ and $-4$ for $v_{21}, v_{22}$.
+@{term:not:lattice-basic-invariants/initial-norms} are $-2$ for $v_1 \ldots v_{20}$ and $-4$ for $v_{21}, v_{22}$.
 
 | Node | Root | Node | Root |
 | --- | --- | --- | --- |
@@ -42,7 +42,7 @@ Norms are $-2$ for $v_1 \ldots v_{20}$ and $-4$ for $v_{21}, v_{22}$.
 ## The $(18,0,0)_1$ diagram: 19 roots
 
 $\Phi_{(18,0,0)}$, in $U \oplus E_8^{\oplus2}$.
-All 19 roots have norm $-2$.
+All 19 roots have @{term:not:lattice-basic-invariants} $-2$.
 
 | Node | Root | Node | Root |
 | --- | --- | --- | --- |
@@ -65,9 +65,9 @@ Folding is performed by summing a root with its @{term:def:codomain-of-a-map/ima
 
 ::: {#cons:sterk-1-root-vectors .construction title="Sterk 1: 12 nodes, all of norm -4" defines="$s^1_k$"}
 
-The @{term:def:endomorphism-monoid/involution} is $v_k\leftrightarrow v_{k+8}$ for $1\le k\le 8$, $v_{17}\leftrightarrow v_{19}$, $v_{18}\leftrightarrow v_{20}$, with $v_{21}$ and $v_{22}$ fixed; it preserves the products of @prop:eighteen-two-zero-vinberg-diagram.
+The @{term:def:endomorphism-monoid/involution} is $v_k\leftrightarrow v_{k+8}$ for $1\le k\le 8$, $v_{17}\leftrightarrow v_{19}$, $v_{18}\leftrightarrow v_{20}$, with $v_{21}$ and $v_{22}$ fixed; it @{term:def:group-orbit/preserves} the products of @prop:eighteen-two-zero-vinberg-diagram.
 The folded roots @{term:cons:sterk-1-root-vectors} are $s^1_k = v_k + v_{k+8}$ for $1\le k\le 8$, $s^1_9 = v_{17}+v_{19}$, $s^1_{10} = v_{18}+v_{20}$, $s^1_{11} = v_{21}$ and $s^1_{12} = v_{22}$.
-Their Gram matrix has rank $10$.
+Their Gram matrix has @{term:def:rank-of-free-module/rank} $10$.
 :::
 
 ::: {#cons:sterk-2-root-vectors .construction title="Sterk 2: 10 nodes, norms $(-4^{\times 8}, -2, -4)$" defines="$s^2_k$"}
@@ -112,26 +112,26 @@ For $j = 1,\dots,5$, the multiset of squares of the nodes of the folded Sterk $j
 
 ## Eigenspace ranks of the Sterk involution
 
-On the 22-dimensional root space, the $+1$-eigenspace ranks are 12, 12, 12, 14 for Sterk 1, 3, 4, 5 respectively.
+On the 22-dimensional root space, the $+1$-eigenspace @{term:def:rank-of-free-module/ranks} are 12, 12, 12, 14 for Sterk 1, 3, 4, 5 respectively.
 
 ## Ranks of the root Gram matrices
 
 ::: {.example #ex:gram-ranks-of-root-systems title="Ranks of Gram matrices"}
 
-| Root set | Squares | Rank of the Gram matrix |
+| Root set | Squares | @{term:def:rank-of-free-module/initial-rank} of the Gram matrix |
 | --- | --- | --- |
 | $v_1,\dots,v_{22}$ of $\Phi_{(18,2,0)}$ | $(-2^{\times20}, -4, -4)$ | 18 |
 | roots of Sterk's diagram of $W_{\eta_j}$, $j = 1,2,3,4$ [@Ste91, §§4.3.5--4.3.8] | as in @ex:folded-sterk-norm-multisets | 10 |
 
 The Gram matrix of $v_1,\dots,v_{22}$ is the one given by the products in the proof of @prop:eighteen-two-zero-vinberg-diagram.
-The vectors $v_1,\dots,v_{22}$ span a sublattice of rank $18$ of $U(2)\oplus E_8^{\oplus2}$.
+The vectors $v_1,\dots,v_{22}$ span a sublattice of @{term:def:rank-of-free-module/rank} $18$ of $U(2)\oplus E_8^{\oplus2}$.
 :::
 
 ## Comparison with the published $(18,2,0)$ diagram
 
 ::: {.proposition #prop:eighteen-two-zero-vinberg-diagram title="The 22 roots give the Vinberg diagram of $(18,2,0)$"}
 
-The displayed vectors $v_1,\ldots,v_{22}$, with their displayed signs, integrally generate $L=U(2)\oplus E_8^{\oplus2}$. Under $\alpha_i\leftrightarrow v_{i+1}$ they are the simple roots of the full integral-root reflection chamber in [@AEGS25, §3.4 and Figure 5, pp. 591–592]. All their distinct pairings are nonnegative.
+The displayed vectors $v_1,\ldots,v_{22}$, with their displayed signs, integrally generate $L=U(2)\oplus E_8^{\oplus2}$. Under $\alpha_i\leftrightarrow v_{i+1}$ they are the simple roots of the full integral-root @{term:def:reflection-in-a-vector/reflection} chamber in [@AEGS25, §3.4 and Figure 5, pp. 591–592]. All their distinct pairings are nonnegative.
 :::
 
 ::: {.proof}
@@ -148,16 +148,16 @@ For example $(v_1,v_2)=1$ and $(v_{18},v_{22})=2$. The diagonal entries are $-2$
 
 The sixteen simple roots visible in the list generate both $E_8$ factors. Modulo these, $v_{17}$ gives $e'$, and $v_{21}=f'-e'$ then gives $f'$. Hence the vectors generate $L$ integrally.
 
-The Gram matrix agrees under $\alpha_i\leftrightarrow v_{i+1}$ with [@AEGS25, §3.4, Figure 5 and relation (3.4), pp. 591–592]. The source roots also generate that nondegenerate @{term:def:lattice/lattice}. For either generating family, a coefficient vector is an integral relation precisely when its linear combination pairs to zero with every generator. Both relation @{term:def:kernel-cokernel/kernels} therefore equal the @{term:def:kernel-cokernel} of their common Gram matrix. Their identified free-module quotients give an integral isometry carrying the published wall roots to the displayed vectors. Transporting the published chamber and its positive-cone component proves completeness.
+The Gram matrix agrees under $\alpha_i\leftrightarrow v_{i+1}$ with [@AEGS25, §3.4, Figure 5 and relation (3.4), pp. 591–592]. The source roots also generate that nondegenerate @{term:def:lattice/lattice}. For either generating family, a coefficient vector is an integral relation precisely when its linear combination pairs to zero with every generator. Both relation @{term:def:kernel-cokernel/kernels} therefore equal the @{term:def:kernel-cokernel} of their common Gram matrix. Their identified free-module quotients give an integral isometry carrying the published @{term:not:coxeter-polytope-faces} roots to the displayed vectors. Transporting the published chamber and its positive-cone component proves completeness.
 :::
 
-| @{term:def:period-map/initial-period} problem | Hyperbolic cusp @{term:def:lattice/lattice} | Rank and discriminant group |
+| @{term:def:period-map/initial-period} problem | Hyperbolic cusp @{term:def:lattice/lattice} | @{term:def:rank-of-free-module/initial-rank} and discriminant group |
 | --- | --- | --- |
 | The divisibility-one cusp of $F_{(2,2,0)}$ | $U(2)\oplus E_8^2$ | $18$, $(\mathbb Z/2)^2$ |
 | Degree-two polarized K3 surfaces, AET | $U\oplus E_8^2\oplus\langle-2\rangle$ | $19$, $\mathbb Z/2$ |
 | Quartic K3 surfaces, Scattone | $U\oplus E_8^2\oplus\langle-4\rangle$ | $19$, $\mathbb Z/4$ |
 
-The first chamber has the $22$ walls above. The degree-two AET chamber has $24$ walls [@AET23, arXiv:1903.09742v3, §4A, Figure 1, p. 22]. Scattone Figure 6.3.1 instead concerns the quartic @{term:def:lattice/lattice} and its square-$-2$ reflection group. Thus the latter two diagrams are not alternative Gram diagrams for $(18,2,0)$: rank and discriminant already distinguish the @{term:def:lattice/lattices}. Scattone then asserts a finite-volume six-root completion for all integral reflections, whereas [@AEGS25, Remark 3.15, p. 598] calls that quartic @{term:def:lattice/lattice} nonreflective. The actual @{term:def:group/group} meant by the latter remark and the six-root completion must be reconciled at @qst:scattone-quartic-reflection-comparison. The stable and full reflection subgroups are different by @lem:quartic-stable-reflections; their effective projective cusp actions must also be specified.
+The first chamber has the $22$ @{term:not:coxeter-polytope-faces/walls} above. The degree-two AET chamber has $24$ @{term:not:coxeter-polytope-faces/walls} (see [@AET23, arXiv:1903.09742v3, §4A, Figure 1, p. 22]). Scattone Figure 6.3.1 instead concerns the quartic @{term:def:lattice/lattice} and its square-$-2$ @{term:def:reflection/reflection-group}. Thus the latter two diagrams are not alternative Gram diagrams for $(18,2,0)$: @{term:def:coxeter-subdiagram/rank} and discriminant already distinguish the @{term:def:lattice/lattices}. Scattone then asserts a finite-volume six-root completion for all integral @{term:def:reflection-in-a-vector/reflections}, whereas [@AEGS25, Remark 3.15, p. 598] calls that quartic @{term:def:lattice/lattice} nonreflective. The actual @{term:def:group/group} meant by the latter remark and the six-root completion must be reconciled at @qst:scattone-quartic-reflection-comparison. The stable and full @{term:def:reflection-in-a-vector/reflection} subgroups are different by @lem:quartic-stable-reflections; their effective projective cusp actions must also be specified.
 
 The source graphs themselves also differ. The AET figure has an outer $18$-cycle, six internal vertices and a dotted triangle on vertices $21,22,23$ whose root pairings are $6$ (§4A). Scattone Figure 6.3.1 has an outer $16$-cycle, eight internal vertices and no dotted edges. Their equal total of $24$ vertices does not identify the decorated diagrams.
 
@@ -169,7 +169,7 @@ It is toroidal over the $0$-cusps $2$ and $4$, over the $1$-cusps adjacent to th
 
 ::: {.proof}
 By [@AEGS25, Theorem 5.9] the normalized compactification uses the five restricted semifans.
-The irrelevant reflection subgroup produces a fan exactly for $k=2,4$ by [@AEGS25, Lemma 5.6].
+The irrelevant @{term:def:reflection-in-a-vector/reflection} subgroup produces a fan exactly for $k=2,4$ by [@AEGS25, Lemma 5.6].
 At a one-dimensional cusp the criterion is that no connected component of the maximal parabolic diagram consist entirely of irrelevant vertices.
 The check in [@AEGS25, Lemma 5.7 and Figure 10] gives the incident cusps of $2$ and $4$ together with $35$.
 All remaining cusps fail the corresponding fan criterion.

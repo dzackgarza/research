@@ -75,7 +75,7 @@ The @{term:def:cells/morphism} $\pi$ is the blowup of $N = 9 + n$ double points 
 
 ::: {.proof}
 Squaring $C\sim-2K_S$ and using @lem:coble-boundary-disjoint and @lem:coble-boundary-self-intersection gives $4K_S^2=-4n$.
-Since $S$ is rational, Noether's formula gives $e(S)=12-K_S^2$ and the divisor classes span second cohomology, of rank $e(S)-2$.
+Since $S$ is rational, Noether's formula gives $e(S)=12-K_S^2$ and the divisor classes span second cohomology, of @{term:def:rank-of-free-module/rank} $e(S)-2$.
 The bound on $n$ is [@DK25, Corollary 9.1.5].
 By [@DK25, Proposition 9.1.3] there is a plane contraction with the asserted double-point centres.
 Pushing forward the anti-bicanonical class gives degree six.
@@ -112,7 +112,7 @@ Rationality gives $H^1(X_0,\OO_{X_0})=0$, proving the K3 assertion [@DK25, Propo
 
 For the degeneration contract the disjoint ramification curves $R_i$ of square $-2$ to obtain a nodal surface $Y$.
 Locally the @{term:def:endomorphism-monoid/involution} on $xy=z^2$ negates all three coordinates.
-It preserves the smoothing $xy=z^2+t$ and has no fixed point there for $t\neq0$.
+It @{term:def:group-orbit/preserves} the smoothing $xy=z^2+t$ and has no fixed point there for $t\neq0$.
 We explain why the nodes can be smoothed together.
 Write $c:X_0\to Y$ and $R=\sum R_i$.
 Then $c_*\Theta_{X_0}(-\log R)=\Theta_Y$, since derivations at a node preserve its maximal ideal and lift to its blowup.
@@ -154,7 +154,7 @@ The deck transformation of $\phi_{ij}$ is a biregular automorphism of $S$ [@Dol1
 
 ::: {.proof}
 The vector $K_S=-3e_0+\sum e_i$ is characteristic of square $-1$ in the odd unimodular plane blowup @{term:def:lattice/lattice}.
-Its orthogonal complement is therefore even unimodular of signature $(1,9)$, hence isometric to $E_{10}$.
+Its orthogonal complement is therefore even unimodular of @{term:def:signature} $(1,9)$, hence isometric to $E_{10}$.
 The displayed classes are $f_i=-K_S+e_i$.
 They satisfy $f_i^2=f_i\cdot K_S=0$ and $f_i\cdot f_j=1$ for $i\neq j$.
 The nine-point cubic exists by the dimension count and cannot pass through the remaining node since $\abs{-K_S}$ is empty.

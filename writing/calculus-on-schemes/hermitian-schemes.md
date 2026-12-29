@@ -126,11 +126,11 @@ for all closed points $x\in X_{\mathbb C}$.
 ## Hermitian connections {#sec-calculus-hermitian-connections}
 
 ::: {.definition #def:calculus-hermitian-connection title="Hermitian connections" defines="Hermitian connection"}
-Let $(E,J^E,h)$ be a Hermitian $\mathcal O_X$-module (@def:calculus-hermitian-module) over an almost complex scheme $(X,J)$. A real connection (@def:calculus-connection) $\nabla$ on $E$ is a @{term:def:calculus-hermitian-connection} if it preserves both the complex structure and the real metric (@def:calculus-metric-connection):
+Let $(E,J^E,h)$ be a Hermitian $\mathcal O_X$-module (@def:calculus-hermitian-module) over an almost complex scheme $(X,J)$. A real connection (@def:calculus-connection) $\nabla$ on $E$ is a @{term:def:calculus-hermitian-connection} if it [preserves]{.other-sense} both the complex structure and the real metric (@def:calculus-metric-connection):
 $$
 \nabla\circ J^E=(1\otimes J^E)\circ\nabla,\qquad\tilde\nabla(h)=0.
 $$
-Equivalently, in the setting of @conv:calculus-complex-setting it is a complex connection on $E_J$ preserving the complex Hermitian metric of @prop:calculus-hermitian-complexification [@Kob14, Sections 1.1 and 1.4]. Indeed, the first equality is equivalent to the complex Leibniz rule (@rmk:calculus-compatible-holomorphic). For such a connection, preservation of $h$ implies preservation of the form $(s,t)\mapsto h(s,J^Et)$ by the Leibniz rule and preservation of $J^E$. Therefore it preserves $\tfrac12(h(s,t)+i.h(s,J^Et))$. Conversely, taking the real part of the metric compatibility equation for this complex metric gives compatibility with $\tfrac12h$, hence with $h$.
+Equivalently, in the setting of @conv:calculus-complex-setting it is a complex connection on $E_J$ preserving the complex Hermitian metric of @prop:calculus-hermitian-complexification [@Kob14, Sections 1.1 and 1.4]. Indeed, the first equality is equivalent to the complex Leibniz rule (@rmk:calculus-compatible-holomorphic). For such a connection, preservation of $h$ implies preservation of the form $(s,t)\mapsto h(s,J^Et)$ by the Leibniz rule and preservation of $J^E$. Therefore it [preserves]{.other-sense} $\tfrac12(h(s,t)+i.h(s,J^Et))$. Conversely, taking the real part of the metric compatibility equation for this complex metric gives compatibility with $\tfrac12h$, hence with $h$.
 :::
 
 ::: {.remark #rmk:calculus-chern-connection title="The Chern connection" defines="Chern connection; nabla-ch|$\nabla_{Ch}$"}
@@ -144,7 +144,7 @@ It is the *Chern connection*: by @def:calculus-hermitian-connection and @rmk:cal
 :::
 
 ::: {.example #ex:calculus-real-metric-not-chern title="Real metric connections with the same $(0,1)$ projection"}
-On a complex disc with $z=x+iy$, let $E$ be the trivial holomorphic bundle of rank two, $J^E(s)=is$, and $h(s,t)=\operatorname{Re}(s_1\overline{t_1}+s_2\overline{t_2})$. Define the real-linear endomorphism $B(s_1,s_2)=(\overline{s_2},-\overline{s_1})$. It satisfies $BJ^E=-J^EB$ and $B^2=-1$. It preserves the Euclidean norm, so $B^t=B^{-1}=-B$, and $(J^EB)^t=BJ^E=-J^EB$. Thus the distinct real connections
+On a complex disc with $z=x+iy$, let $E$ be the trivial holomorphic bundle of @{term:def:finite-locally-free-module/rank} two, $J^E(s)=is$, and $h(s,t)=\operatorname{Re}(s_1\overline{t_1}+s_2\overline{t_2})$. Define the real-linear endomorphism $B(s_1,s_2)=(\overline{s_2},-\overline{s_1})$. It satisfies $BJ^E=-J^EB$ and $B^2=-1$. It [preserves]{.other-sense} the Euclidean [norm]{.other-sense}, so $B^t=B^{-1}=-B$, and $(J^EB)^t=BJ^E=-J^EB$. Thus the distinct real connections
 $$
 \nabla_0=d,\qquad \nabla_1=d+dx\otimes B+dy\otimes J^EB
 $$

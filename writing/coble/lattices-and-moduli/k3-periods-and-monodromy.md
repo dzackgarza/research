@@ -5,7 +5,7 @@
 The local deformation space of a smooth K3 surface is smooth of dimension
 $20$; this local assertion does not provide a separated coarse moduli
 space of all unpolarized projective K3 surfaces. For a @{term:def:saturation/primitive}
-hyperbolic polarization @{term:def:lattice/lattice} $M\hookrightarrow\lkt$ of rank $r$,
+hyperbolic polarization @{term:def:lattice/lattice} $M\hookrightarrow\lkt$ of @{term:def:rank-of-free-module/rank} $r$,
 fix the positive chamber and quasi-polarization data of
 [@AE23, Definition 2.6]. The marked quasi-polarized moduli space
 $\mathcal M_M$ is a possibly non-Hausdorff complex manifold of dimension
@@ -19,14 +19,14 @@ $$
 
 Let $\Gamma=\{\gamma\in O(\lkt):\gamma|_M=\mathrm{id}\}$.
 The stack of unmarked quasi-polarized K3 surfaces is
-$[\mathcal M_M/\Gamma]$. Contracting the curves orthogonal to the
+$[\mathcal M_M/\Gamma]$. Contracting the curves @{term:def:orthogonal-complement/orthogonal} to the
 quasi-polarization gives its separated ADE moduli stack, whose coarse
 space is $\Omega_{M^\perp}/\Gamma$. The ADE stack is not the quotient
-stack $[\Omega_{M^\perp}/\Gamma]$: its stabilizer at $x$ is
+stack $[\Omega_{M^\perp}/\Gamma]$: its @{term:def:group-orbit/stabilizer} at $x$ is
 $\Gamma_x/W_x$, not $\Gamma_x$
 [@AE23, Corollary 2.9, Theorem 2.11 and Remark 2.12].
 
-For $M=\ZZ h$ with $h^2=2d$, the changes of marking are the stabilizer
+For $M=\ZZ h$ with $h^2=2d$, the changes of marking are the @{term:def:group-orbit/stabilizer}
 of $h$ in $O(\lkt)$, and the @{term:def:saturation/primitive} @{term:def:period-map/period} @{term:def:lattice/lattice} is
 $h^\perp\cong U^2\oplus E_8^2\oplus\langle-2d\rangle$.
 This gives the degree-$2d$ quasi-polarized and ADE coarse @{term:def:hsd-period-domain/period} space
@@ -185,7 +185,7 @@ W_s
 H^2(X_s,\RR)
 $$
 is @{term:def:definiteness/positive-definite} for the cup-product form.
-The @{term:def:lattice/lattice} $\lkt$ has signature $(3,19)$, so $W_s$ is a @{term:def:maximal-positive-definite-subspace/maximal-positive-definite-subspace-dc8bdee}, and the ordered basis (@def:based-module)
+The @{term:def:lattice/lattice} $\lkt$ has @{term:def:signature} $(3,19)$, so $W_s$ is a @{term:def:maximal-positive-definite-subspace/maximal-positive-definite-subspace-dc8bdee}, and the ordered @{term:def:based-module}
 $$
 \qty{\Re\omega_s,\Im\omega_s,H_s}
 $$

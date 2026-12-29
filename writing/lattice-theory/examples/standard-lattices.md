@@ -49,7 +49,7 @@ Then $i_a,j_b\in\Orth(U_\QQ)$.
 
 An isometry of $U$ permutes $U^{\mathrm{prim}}[0]=\theset{\pm e,\pm f}$ and is determined by its action on the ordered @{term:def:orthogonal-complement/isotropic} frame $(e,f)$.
 Preservation of $ef = 1$ forces the @{term:def:codomain-of-a-map/image} frame to be one of $(e, f), (-e, -f), (f, e), (-f, -e)$, giving the four listed matrices.
-Over $\QQ$ the vectors $ae$ and $\inverseof{a} f$ are again isotropic with $(ae)(\inverseof{a} f) = ef = 1$, so $i_a\in\Orth(U_\QQ)$, and likewise $j_b(e) = \inverseof{b} f$, $j_b(f) = be$ satisfy $(\inverseof{b} f)(be) = fe = 1$, so $j_b\in\Orth(U_\QQ)$.
+Over $\QQ$ the vectors $ae$ and $\inverseof{a} f$ are again @{term:def:isotropic-subspace/isotropic} with $(ae)(\inverseof{a} f) = ef = 1$, so $i_a\in\Orth(U_\QQ)$, and likewise $j_b(e) = \inverseof{b} f$, $j_b(f) = be$ satisfy $(\inverseof{b} f)(be) = fe = 1$, so $j_b\in\Orth(U_\QQ)$.
 :::
 
 ## The scaled hyperbolic plane $U(2)$
@@ -133,8 +133,8 @@ Since $E_8$ is even (@def:even-bilinear-form), $A_{E_8(2),q}$ has value module $
 
 ::: {.proof}
 
-For any @{term:def:lattice/lattice} $L$ of rank $r$ and any positive integer $m$ one has $\disc{L(m)}=m^r\disc{L}$, since the Gram matrix of $L(m)$ is $m$ times that of $L$.
-Taking $L=E_8$, which is unimodular of rank $8$ with $\disc{E_8}=1$, gives $\disc{E_8(2)}=2^8$.
+For any @{term:def:lattice/lattice} $L$ of @{term:def:rank-of-free-module/rank} $r$ and any positive integer $m$ one has $\disc{L(m)}=m^r\disc{L}$, since the Gram matrix of $L(m)$ is $m$ times that of $L$.
+Taking $L=E_8$, which is unimodular of @{term:def:rank-of-free-module/rank} $8$ with $\disc{E_8}=1$, gives $\disc{E_8(2)}=2^8$.
 By @prop:dual-properties,
 $$
 (E_8(2))^\#\isoto\tfrac12E_8.
@@ -155,7 +155,7 @@ $$
 
 ::: {.proposition #prop:twisted-unimodular-discriminant title="Discriminant forms of $M(2)$ for $M$ unimodular"}
 
-Let $M$ be a unimodular integral @{term:def:lattice/lattice} of rank $r$. Then
+Let $M$ be a unimodular integral @{term:def:lattice/lattice} of @{term:def:rank-of-free-module/rank} $r$. Then
 $$
 (M(2))^\#\isoto\tfrac12M,
 \qquad

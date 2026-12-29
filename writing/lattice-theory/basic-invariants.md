@@ -2,15 +2,15 @@
 
 Throughout, $R$ is a Dedekind [domain]{.other-sense} with fraction field $K$, the main case being $R=\bZ$ and $K=\bQ$, and $L\in\mathbf{Lat}_R$ is a @{term:def:lattice/lattice} as in @def:lattice.
 
-::: {.notation #not:lattice-basic-invariants title="Norm and norm shells" defines="norm; norm shell; l-a|$L[a]$; norms"}
+::: {.notation #not:lattice-basic-invariants title="Norm and norm shells" defines="norm; norm shell; l-a|$L[a]$; norms; initial-norms|Norms; initial-norm|Norm"}
 
 Let $L$ be an integral @{term:def:lattice/lattice}.
 The @{term:not:lattice-basic-invariants} of $v\in L$ is the value of the form at the diagonal (@def:polarization-functors), $\beta_L(v,v)$; the notation $q_L$ is reserved for the @{term:def:discriminant/quadratic-discriminant-form} of @def:discriminant.
-For $a\in\bZ$ the @{term:not:lattice-basic-invariants/norm-shell} of $a$ is the set of vectors of that norm,
+For $a\in\bZ$ the @{term:not:lattice-basic-invariants/norm-shell} of $a$ is the set of vectors of that @{term:not:lattice-basic-invariants},
 $$
 L[a]\definedas\theset{v\in L\st \beta_L(v,v)=a}\subseteq L.
 $$
-When $L$ is @{term:def:even-lattice/even} every norm is even, so $L[a]$ is empty for odd $a$.
+When $L$ is @{term:def:even-lattice/even} every @{term:not:lattice-basic-invariants} is even, so $L[a]$ is empty for odd $a$.
 :::
 
 ::: {.definition #def:odd-lattice title="Odd lattices" defines="odd lattice; plural|odd lattices; initial|Odd lattice; odd"}
@@ -20,7 +20,7 @@ An integral @{term:def:lattice/lattice} $L$ is an @term:def:odd-lattice if it is
 
 ::: {.definition #def:induced-integral-lattice-structure title="Induced integral lattice structure" defines="induced integral lattice structure; induced integral lattice; induced-integral-lattice-structures|induced integral lattice structures; integral-lattice-structure-induced|integral lattice structure induced"}
 
-Let $L$ be a @{term:def:lattice/lattice}, with form $\beta_L$ extended bilinearly to $L\otimes\bQ$, and let $M\subseteq L\otimes\bQ$ be a subgroup that is free of finite rank.
+Let $L$ be a @{term:def:lattice/lattice}, with form $\beta_L$ extended bilinearly to $L\otimes\bQ$, and let $M\subseteq L\otimes\bQ$ be a subgroup that is free of finite @{term:def:rank-of-free-module/rank}.
 If $\beta_L(M,M)\subseteq\bZ$, the restriction $\beta_L|_{M\times M}$ makes $M$ an integral @{term:def:lattice/lattice}, the @{term:def:induced-integral-lattice-structure/integral-lattice-structure-induced} on $M$ by $L$.
 :::
 
@@ -74,10 +74,10 @@ $$
 \|T\|\definedas\sup_{x\in X,\ x\ne0}\frac{\|Tx\|}{\|x\|},
 $$
 which is the smallest $c$ with $\|Tx\|\le c\|x\|$ for all $x\in X$; it is finite exactly when $T$ is bounded [@Kre78, §2.7, (2)].
-For a @{term:def:definiteness/positive-definite} @{term:def:lattice/lattice} (@def:definiteness) the norm on its real span is $\|x\|=\sqrt{\beta(x,x)}$, the Euclidean norm of @not:lattice-basic-invariants.
+For a @{term:def:definiteness/positive-definite} @{term:def:lattice/lattice} (@def:definiteness) the @{term:not:lattice-basic-invariants} on its real span is $\|x\|=\sqrt{\beta(x,x)}$, the Euclidean [norm]{.other-sense} of @not:lattice-basic-invariants.
 :::
 
-::: {.definition #def:isotropic-subspace title="Isotropic subspaces" defines="isotropic subspace; totally isotropic subspace; isotropic vector; isotropic-subspaces|isotropic subspaces; isotropic-vectors|isotropic vectors; initial-isotropic-vectors|Isotropic vectors; isotropic; totally isotropic; maximal"}
+::: {.definition #def:isotropic-subspace title="Isotropic subspaces" defines="isotropic subspace; totally isotropic subspace; isotropic vector; isotropic-subspaces|isotropic subspaces; isotropic-vectors|isotropic vectors; initial-isotropic-vectors|Isotropic vectors; isotropic; totally isotropic; maximal; isotropics; initial-isotropic|Isotropic; isotropic classes; isotropic class"}
 
 Let $(V,b)$ be a finite-dimensional symmetric bilinear space over a field of characteristic not $2$ and set $q(v)=b(v,v)$.
 A nonzero vector $v$ is @{term:def:isotropic-subspace/isotropic} if $q(v)=0$.
@@ -96,18 +96,18 @@ All @{term:def:maximal-positive-definite-subspace/maximal-positive-definite-subs
 ::: {.definition #def:negative-index title="Negative index of a lattice" defines="negative index of a lattice; negative index; ind-l|$\operatorname{ind}^{-}(L)$"}
 
 Let $L$ be a symmetric integral @{term:def:lattice/lattice} and $L_{\bR}=L\otimes\bR$ its real quadratic space.
-The @{term:def:negative-index/negative-index} $\operatorname{ind}^{-}(L)$ is the dimension of a maximal @{term:def:definiteness/negative-definite} subspace of $L_{\bR}$, which is the entry $q$ of the signature $(p,q,r)$ (@def:signature) of $L$ [@Ger08, Def. 2.41].
+The @{term:def:negative-index/negative-index} $\operatorname{ind}^{-}(L)$ is the dimension of a maximal @{term:def:definiteness/negative-definite} subspace of $L_{\bR}$, which is the entry $q$ of the @{term:def:signature} $(p,q,r)$ (@def:signature) of $L$ [@Ger08, Def. 2.41].
 :::
 
-::: {.definition #def:isotropic-basis-hyperbolic-plane title="Isotropic basis of a hyperbolic plane" defines="isotropic basis of a hyperbolic plane; isotropic basis; hyperbolic pair; hyperbolic-pairs|hyperbolic pairs; isotropic-bases|isotropic bases"}
+::: {.definition #def:isotropic-basis-hyperbolic-plane title="Isotropic basis of a hyperbolic plane" defines="isotropic basis of a hyperbolic plane; isotropic basis; hyperbolic pair; hyperbolic-pairs|hyperbolic pairs; isotropic-bases|isotropic bases; hyperbolic basis; hyperbolic bases"}
 
 Let $H$ be a @{term:def:hyperbolic-plane} over a field.
-An @{term:def:isotropic-basis-hyperbolic-plane/isotropic-basis} of $H$ is a basis $e,f$ with
+An @{term:def:isotropic-basis-hyperbolic-plane/isotropic-basis} of $H$ is a @{term:def:based-module} $e,f$ with
 $$
 b(e,e)=b(f,f)=0,\qquad b(e,f)=1,
 $$
-also called a @{term:def:isotropic-basis-hyperbolic-plane/hyperbolic-pair}, as in [@Cas78, Ch. 2, §2, (2.1)].
-The defining basis $e,f$ of the @{term:def:lattice/lattice} $U$ in @def:hyperbolic-plane is an @{term:def:isotropic-basis-hyperbolic-plane/isotropic-basis}.
+also called a @{term:def:isotropic-basis-hyperbolic-plane/hyperbolic-basis} or a @{term:def:isotropic-basis-hyperbolic-plane/hyperbolic-pair}, as in [@Cas78, Ch. 2, §2, (2.1)].
+The defining @{term:def:based-module} $e,f$ of the @{term:def:lattice/lattice} $U$ in @def:hyperbolic-plane is an @{term:def:isotropic-basis-hyperbolic-plane/isotropic-basis}.
 :::
 
 ::: {.definition #def:connection-index title="Connection index of a root system" defines="connection index; connection index of a root lattice"}
@@ -119,19 +119,19 @@ For a root @{term:def:lattice/lattice} $L$ it is the @{term:def:connection-index
 
 ::: {.definition #def:coxeter-exponent title="Coxeter elements and exponents" defines="Coxeter element; Coxeter number; Coxeter exponent; exponents of a finite reflection group; coxeter-elements|Coxeter elements; coxeter-numbers|Coxeter numbers; exponents"}
 
-Let $W$ be an irreducible essential finite @{term:def:reflection-group} (@def:coxeter-group) with simple reflections $s_1,\ldots,s_n$.
+Let $W$ be an irreducible essential finite @{term:def:reflection-group} (@def:coxeter-group) with simple @{term:def:reflection-in-a-vector/reflections} $s_1,\ldots,s_n$.
 A @{term:def:coxeter-exponent} is a product $s_1\cdots s_n$ in some order; all @{term:def:coxeter-exponent/coxeter-elements} are conjugate, and their common order is the @{term:def:coxeter-exponent/coxeter-number} $h$.
 Set $\zeta_h=\exp(2\pi i/h)$. The eigenvalues of a @{term:def:coxeter-exponent} are $\zeta_h^{m_1},\ldots,\zeta_h^{m_n}$ with $1\le m_1\le\cdots\le m_n<h$.
 The integers $m_i$ are the @{term:def:coxeter-exponent/exponents} of $W$ [@Hum90, §3.16, p. 75, as corrected in the second-printing errata; @Bou08, Ch. V, §6, no. 2, Def. 2].
 For another @{term:def:primitive-root-of-unity/primitive} root $\eta=\zeta_h^a$ with $\gcd(a,h)=1$, the eigenvalue labels $r_i\in\{1,\ldots,h-1\}$ satisfying $\eta^{r_i}=\zeta_h^{m_i}$ obey $ar_i\equiv m_i\pmod h$; they need not be the exponents. Convert the labels to the displayed normalization before using them as Coxeter exponents or invariant degrees.
-For $I_2(5)$, the product of the two simple reflections in lines meeting at angle $\pi/5$ is a rotation through $\pm 2\pi/5$, with eigenvalues $\zeta_5,\zeta_5^{-1}$. Its exponents are $(1,4)$, whereas the increasing labels relative to $\zeta_5^2$ are $(2,3)$.
+For $I_2(5)$, the product of the two simple @{term:def:reflection-in-a-vector/reflections} in lines meeting at angle $\pi/5$ is a rotation through $\pm 2\pi/5$, with eigenvalues $\zeta_5,\zeta_5^{-1}$. Its exponents are $(1,4)$, whereas the increasing labels relative to $\zeta_5^2$ are $(2,3)$.
 :::
 
 ::: {.definition #def:even-odd-part-reflection-group title="Even and odd parts of a reflection group" defines="even part of a reflection group; odd part of a reflection group; even part; odd part"}
 
 Let $W$ be a finite @{term:def:reflection-group} acting on a real vector space.
-The @{term:def:even-odd-part-reflection-group/even-part} $W^{+}$ is the @{term:def:kernel-cokernel} of the determinant: the normal subgroup of elements of determinant $1$ (the rotation subgroup), which are the products of an even number of reflections [@Hum90, §2.12 and §5.2].
-If $W$ is nontrivial, $W^+$ has @{term:def:index} $2$ and the @{term:def:even-odd-part-reflection-group/odd-part} is the complementary coset $W\setminus W^{+}$ of elements of determinant $-1$, the products of an odd number of reflections. If $W$ is trivial, its odd part is empty.
+The @{term:def:even-odd-part-reflection-group/even-part} $W^{+}$ is the @{term:def:kernel-cokernel} of the determinant: the normal subgroup of elements of determinant $1$ (the rotation subgroup), which are the products of an even number of @{term:def:reflection-in-a-vector/reflections} (see [@Hum90, §2.12 and §5.2]).
+If $W$ is nontrivial, $W^+$ has @{term:def:index} $2$ and the @{term:def:even-odd-part-reflection-group/odd-part} is the complementary coset $W\setminus W^{+}$ of elements of determinant $-1$, the products of an odd number of @{term:def:reflection-in-a-vector/reflections}. If $W$ is trivial, its odd part is empty.
 :::
 
 ::: {.definition #def:nef-cone title="Nef cone" defines="nef cone; nef-x|$\operatorname{Nef}(X)$; nef class; nef-classes|nef classes; nef-cones|nef cones; nef"}
@@ -154,5 +154,5 @@ The polarization is @{term:def:lattice-polarization-k3/ample} when $j(C(M)^{+})$
 
 Let $X$ be a @{term:def:k3-surface/k3-surface} with a polarization $L$, an ample line bundle that is @{term:def:saturation/primitive} in $\operatorname{Pic}(X)$ and has degree $2d=(L)^2$ [@Huy16, Ch. 2, Def. 4.1].
 The @{term:def:polarization-vector} is the class $h=c_1(L)\in\operatorname{Pic}(X)$, a vector of @{term:not:lattice-basic-invariants} $2d$ in the @{term:def:lattice/lattice} $\operatorname{Pic}(X)$.
-For a rank one @{term:def:lattice-polarization-k3/lattice-polarization} $j\colon\bZ\,h_0\hookrightarrow\operatorname{Pic}(X)$ (@def:lattice-polarization-k3) it is $j(h_0)$ [@Dol96, §1].
+For a @{term:def:rank-of-free-module/rank} one @{term:def:lattice-polarization-k3/lattice-polarization} $j\colon\bZ\,h_0\hookrightarrow\operatorname{Pic}(X)$ (@def:lattice-polarization-k3) it is $j(h_0)$ [@Dol96, §1].
 :::

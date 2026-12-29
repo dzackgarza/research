@@ -3,10 +3,10 @@
 ## General conventions {#sec-general-conventions}
 
 The ground field is $\bC$.
-In this chapter, @{term:def:lattice/lattices} are free abelian @{term:def:group/groups} of finite rank equipped with a nondegenerate symmetric bilinear form.
+In this chapter, @{term:def:lattice/lattices} are free abelian @{term:def:group/groups} of finite @{term:def:rank-of-free-module/rank} equipped with a nondegenerate symmetric bilinear form.
 The K3 @{term:def:lattice/lattice} is $L_{K3}=II_{3,19}\cong U^3\oplus E_8^2$, where $E_8$ is negative definite.
 If $M$ is a @{term:def:lattice/lattice}, then $M(n)$ denotes the same abelian @{term:def:group/group} with its bilinear form multiplied by $n$.
-For a hyperbolic lattice $M$, $O^+(M)$ preserves a chosen component of its positive cone. For signature $(2,n)$, it preserves a chosen component of the space of oriented positive two-planes, equivalently the type-IV @{term:def:hsd-period-domain/domain} $\bD(M)$ below.
+For a hyperbolic lattice $M$, $O^+(M)$ @{term:def:group-orbit/preserves} a chosen component of its positive cone. For @{term:def:signature} $(2,n)$, it @{term:def:group-orbit/preserves} a chosen component of the space of oriented positive two-planes, equivalently the type-IV @{term:def:hsd-period-domain/domain} $\bD(M)$ below.
 
 For an even lattice $M$, its discriminant group and discriminant quadratic form are $A_M=M^*/M$ and $q_M:A_M\too \bQ/2\bZ$.
 
@@ -69,12 +69,12 @@ On the specified one-node locus, the curve $C$ of @sec-anti-bicanonical is the e
 
 A quasipolarization is a nef and big line bundle.
 A polarization is ample.
-In the Coble setting, the natural class on $\wV$ is orthogonal to the anti-bicanonical $(-4)$-curve and is therefore not ample.
+In the Coble setting, the natural class on $\wV$ is @{term:def:orthogonal-complement/orthogonal} to the anti-bicanonical $(-4)$-curve and is therefore not ample.
 It becomes ample after contracting the complete null locus.
 
 ## Period domains and Heegner divisors {#sec-period-terminology}
 
-For a @{term:def:lattice/lattice} $T$ of signature $(2,n)$, a connected type-IV @{term:def:hsd-period-domain/domain} is
+For a @{term:def:lattice/lattice} $T$ of @{term:def:signature} $(2,n)$, a connected type-IV @{term:def:hsd-period-domain/domain} is
 
 $$
 \bD(T)
@@ -85,27 +85,27 @@ $$
  }^{+}.
 $$
 
-If $\Gamma\subset O^+(T)$ is arithmetic, the quotient $\Gamma\backslash\bD(T)$ is a quasi-projective orthogonal modular variety.
+If $\Gamma\subset O^+(T)$ is @{term:def:hsd-arithmetic-subgroup/arithmetic}, the quotient $\Gamma\backslash\bD(T)$ is a quasi-projective @{term:def:hsd-orthogonal-modular-form/orthogonal} modular variety.
 For a negative vector $r\in T$, the @{term:def:codomain-of-a-map/image} of $\bD(T)\intersect r^\perp$ is a Heegner divisor or arrangement divisor.
 See [@BB66; @Loo02] for the compactification theory and [@Nik80; @Nam85] for the relevant Enriques lattice geometry.
 
-A @{term:def:saturation/primitive} isotropic line in $T$ determines a zero-dimensional Baily--Borel boundary component, called a $0$-cusp. A @{term:def:saturation/primitive} isotropic plane determines a one-dimensional boundary component, called a $1$-cusp. The arithmetic orbit, not merely the rational isotropic subspace, is part of the cusp datum.
+A @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} line in $T$ determines a zero-dimensional Baily--Borel boundary component, called a $0$-cusp. A @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} plane determines a one-dimensional boundary component, called a $1$-cusp. The @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:group-orbit/orbit}, not merely the rational isotropic subspace, is part of the cusp datum.
 
 ## Reflection theory {#sec-reflection-terminology}
 
 Let $M$ be hyperbolic.
-For a negative vector $r\in M$, the reflection is
+For a negative vector $r\in M$, the @{term:def:reflection-in-a-vector/reflection} is
 
 $$
 w_r(x)=x-\frac{2(x,r)}{r^2}r.
 $$
 
-The vector $r$ is a root if $w_r\in O(M)$. For @{term:def:saturation/primitive} $r$, this is equivalent to $2\divisibility(r)\in r^2\bZ$: primitivity makes $\bQ r\cap M=\bZ r$, so the displayed reflection is integral exactly when $2(x,r)/r^2$ is an integer for every $x\in M$.
+The vector $r$ is a root if $w_r\in O(M)$. For @{term:def:saturation/primitive} $r$, this is equivalent to $2\divisibility(r)\in r^2\bZ$: primitivity makes $\bQ r\cap M=\bZ r$, so the displayed @{term:def:reflection-in-a-vector/reflection} is integral exactly when $2(x,r)/r^2$ is an integer for every $x\in M$.
 
-A Coxeter chamber is a fundamental chamber for a reflection group acting on the positive cone.
-Its codimension-one walls are perpendicular to simple roots.
-A maximal parabolic subdiagram determines an isotropic ray and hence a Type II direction.
-An elliptic subdiagram determines a Type III cone.
+A Coxeter chamber is a fundamental chamber for a @{term:def:reflection/reflection-group} acting on the positive cone.
+Its codimension-one @{term:not:coxeter-polytope-faces/walls} are perpendicular to simple roots.
+A maximal parabolic subdiagram determines an @{term:def:isotropic-subspace/isotropic} ray and hence a Type II direction.
+An elliptic subdiagram determines a Type III @{term:def:closed-cone/cone}.
 The terminology and algorithms are those of Vinberg [@Vin72; @Vin75].
 
 ## Degenerations and integral-affine structures {#sec-degeneration-terminology}
@@ -125,5 +125,5 @@ A KSBA stable pair $(X,B)$ is a projective deminormal pair such that $(X,B)$ is 
 For small-coefficient polarized Calabi--Yau pairs, boundedness and independence of sufficiently small $\epsilon$ are used in the form of [@KX20; @Bir23].
 
 A toroidal compactification is defined by compatible rational polyhedral fans at the rational boundary components.
-A semitoroidal compactification is defined by compatible semifans; cones may have infinitely many rational generators [@Loo02; @AE23].
-A generalized Coxeter semifan is obtained from a Coxeter fan by removing the walls generated entirely by roots that do not occur in the stable-pair combinatorics [@AET23; @AEGS25].
+A semitoroidal compactification is defined by compatible semifans; @{term:def:closed-cone/cones} may have infinitely many rational generators [@Loo02; @AE23].
+A generalized Coxeter semifan is obtained from a Coxeter fan by removing the @{term:not:coxeter-polytope-faces/walls} generated entirely by roots that do not occur in the stable-pair combinatorics [@AET23; @AEGS25].

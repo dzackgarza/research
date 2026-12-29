@@ -2,8 +2,8 @@
 
 ## Cusps and positive-definite lattices
 
-Let $L=II_{n,2}$, with $n>2$, and let $\Gamma$ be its integral orthogonal
-or special orthogonal group. The arithmetic quotient
+Let $L=II_{n,2}$, with $n>2$, and let $\Gamma$ be its integral @{term:def:orthogonal-complement/orthogonal}
+or special orthogonal group. The @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient
 
 $$
 X_\Gamma=\Gamma\backslash\operatorname{O}_{n,2}(\mathbb R)
@@ -13,17 +13,17 @@ $$
 
 is noncompact. Its Baily–Borel compactification adds finitely many boundary
 components of complex dimension zero or one. These cusps correspond to
-$\Gamma$-orbits of rational isotropic lines and planes, respectively.
+$\Gamma$-orbits of rational @{term:def:isotropic-subspace/isotropic} lines and planes, respectively.
 
-For a rational isotropic plane $U\subset L\otimes\mathbb Q$, put
-$I=U\cap L$. This is a @{term:def:saturation/primitive} isotropic sublattice of rank two. The
+For a rational @{term:def:isotropic-subspace/isotropic} plane $U\subset L\otimes\mathbb Q$, put
+$I=U\cap L$. This is a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} sublattice of @{term:def:rank-of-free-module/rank} two. The
 induced form on
 
 $$
 D_I=I^\perp/I
 $$
 
-is @{term:def:definiteness/positive-definite}, even, and unimodular, of rank $n-2$. For the orthogonal
+is @{term:def:definiteness/positive-definite}, even, and unimodular, of @{term:def:rank-of-free-module/rank} $n-2$. For the orthogonal
 group, the isometry classes in the genus $II_{n-2,0}$ parameterize the
 one-dimensional cusps. The genus here means the collection of classes,
 not a single positive-definite @{term:def:lattice/lattice}. For the special orthogonal group,
@@ -49,7 +49,7 @@ It does not imply that the positive-definite genus $II_{n-2,0}$ has one class.
 Distinct positive-definite complements can give the same indefinite @{term:def:lattice/lattice}
 after adjoining two @{term:def:hyperbolic-plane/hyperbolic-planes}.
 
-For an indefinite @{term:def:lattice/lattice} of rank at least three, each improper spinor genus consists of one isometry class by @prop:eichler-spinor-class. For a positive-definite @{term:def:lattice/lattice} $D$, the genus mass is the weighted sum
+For an indefinite @{term:def:lattice/lattice} of @{term:def:rank-of-free-module/rank} at least three, each improper spinor genus consists of one isometry class by @prop:eichler-spinor-class. For a positive-definite @{term:def:lattice/lattice} $D$, the genus mass is the weighted sum
 $$
 m(D)=\sum_{[D']\in\operatorname{Cl}(D)}\frac1{|O(D')|}
 $$
@@ -57,7 +57,7 @@ of @def:mass. It need not equal the class number.
 
 ## The eigenvalue identity
 
-Let $II_{n,2}$ be an even @{term:def:unimodular/unimodular-lattice} of signature $(n,2)$, with
+Let $II_{n,2}$ be an even @{term:def:unimodular/unimodular-lattice} of @{term:def:signature} $(n,2)$, with
 $n>2$ and $n\equiv2\pmod8$. Put $k=n/2-1$ and
 $\Gamma_n=\operatorname{O}^{+}(II_{n,2})$. Use the character
 $\chi\in\{1,\det\}$ and the corresponding space
@@ -90,7 +90,7 @@ this relation into a finite counting operator in the positive-definite setting
 used here. Multiplicities matter: distinct neighbors can belong to the same
 isometry class.
 
-For a basis indexed by the relevant classes, fix the convention
+For a @{term:def:based-module} indexed by the relevant classes, fix the convention
 $(Nv)_i=\sum_jN_{ij}v_j$. The theorem then prescribes the equation
 
 $$

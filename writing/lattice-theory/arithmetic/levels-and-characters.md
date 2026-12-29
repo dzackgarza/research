@@ -54,7 +54,7 @@ is nondegenerate.
 
 ::: {.definition #def:lattice-discriminant-character title="The discriminant quadratic character" defines="discriminant quadratic character; delta-l|$\Delta_L$; chi-l|$\chi_L$; d-l|$d_L$"}
 
-Let $L$ be a @{term:def:polarization/nondegenerate} integral @{term:def:lattice/lattice} of rank $2m$.
+Let $L$ be a @{term:def:polarization/nondegenerate} integral @{term:def:lattice/lattice} of @{term:def:rank-of-free-module/rank} $2m$.
 Set
 $$
 \Delta_L\definedas(-1)^m\disc{L}.
@@ -97,7 +97,7 @@ The quotient $\Delta_L/d_L$ is a rational square and $p\nmid d_L$, so this holds
 
 ::: {.proposition #prop:positive-lattice-theta-modularity title="Theta series of an even positive-definite lattice"}
 
-Let $L$ be an @{term:def:even-lattice/even} positive-definite @{term:def:lattice/lattice} of rank $2m$ and quadratic
+Let $L$ be an @{term:def:even-lattice/even} positive-definite @{term:def:lattice/lattice} of @{term:def:rank-of-free-module/rank} $2m$ and quadratic
 level (@def:lattice-level) $N=N_q(L)$. Its theta series is
 $$
 \Theta_L(\tau)
@@ -122,8 +122,8 @@ Evenness makes $Q$ integer-valued, and @def:lattice-level gives exactly the leas
 The positive definite ellipsoids $Q(x)\leq n$ are compact, hence contain finitely many @{term:def:lattice/lattice} points.
 Gaussian decay gives locally uniform convergence on the upper half-plane.
 Apply Hanke's [Corollary 2.3.2](https://swc-math.github.io/aws/2009/09HankeNotes.pdf#page=29) to $Q$.
-The even rank $2m$ gives weight $m$ and trivial multiplier.
+The even @{term:def:rank-of-free-module/rank} $2m$ gives weight $m$ and trivial multiplier.
 The character of the signed determinant $(-1)^m\det(\beta)$ is induced by the fundamental discriminant $d_L$, giving $\chi_L$ on the units modulo $N$.
-For an indefinite form the negative cone contains a rational vector and hence a nonzero @{term:def:lattice/lattice} vector $v$.
+For an indefinite form the negative @{term:def:closed-cone/cone} contains a rational vector and hence a nonzero @{term:def:lattice/lattice} vector $v$.
 Along the multiples of $v$ the summands grow in absolute value, so the series fails to converge.
 :::

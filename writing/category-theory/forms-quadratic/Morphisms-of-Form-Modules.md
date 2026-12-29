@@ -92,7 +92,7 @@ For $R$ a Dedekind [domain]{.other-sense} and $M$ an $R$-lattice the same holds 
 By @prop:form-initial-object the pair $(0,0)$ is initial in $\mathcal B_{R,W}$, and it is an $R$-lattice, so it is initial in the @{term:def:subcategory} $\mathbf{Lat}_R$ as well: the unique @{term:def:cells/morphism} out of it is the same map.
 Now $0\perp M\cong M$, and $\Hom\qty{M,(0,0)}$ is empty by @prop:form-initial-object, since $b_M\neq0$; an @{term:def:initial-terminal/initial-object} admits a @{term:def:cells/morphism} to every object, so $M$ is not initial, and $F_M$ carries an @{term:def:initial-terminal/initial-object} to a non-initial one.
 
-A left adjoint preserves @{term:def:limit/colimits}, and the @{term:def:initial-terminal/initial-object} is the colimit of the empty diagram, so a left adjoint preserves @{term:def:initial-terminal/initial-objects}; an equivalence does too, being part of an adjoint equivalence.
+A left adjoint @{term:def:preserve-reflect-create/preserves} @{term:def:limit/colimits}, and the @{term:def:initial-terminal/initial-object} is the colimit of the empty diagram, so a left adjoint @{term:def:preserve-reflect-create/preserves} @{term:def:initial-terminal/initial-objects}; an equivalence does too, being part of an adjoint equivalence.
 Hence $F_M$ is neither.
 A functor admits a right adjoint exactly when it is a left adjoint, so $F_M$ has no right adjoint either.
 For $S=F_{H(R)}$ the hypothesis is $h_R\neq0$, which holds by @ex:hyperbolic-plane, so $S$ has no right adjoint.

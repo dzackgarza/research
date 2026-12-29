@@ -61,7 +61,7 @@ Start with a smooth index-two Halphen surface $Y$ (@def:halphen-surface-index) a
 ::: {.proof}
 A pencil of plane cubics is a two-plane in the ten-dimensional space of cubics.
 This gives $2(10-2)=16$ dimensions before dividing by $\PGL_3$ of dimension eight.
-A general pencil has finite stabilizer, since its nine base points include a projective frame.
+A general pencil has finite @{term:def:group-orbit/stabilizer}, since its nine base points include a projective frame.
 In higher @{term:def:halphen-surface-index/index} one chooses the @{term:def:base-scheme/fibre} supporting the multiple fibre and a torsion datum of fixed order, the latter a finite choice [@MZ21, §1 and Theorem 1.1].
 
 In the Weierstrass presentation the changes of scale and base coordinates give the stated action.
@@ -99,7 +99,7 @@ In the Halphen case of [@AE22, Theorem 4.1(3)] this is the ramification @{term:d
 Its @{term:def:codomain-of-a-map/image} is simple, so the distinct double @{term:def:base-scheme/fibre} is unramified.
 
 For the other triples the @{term:def:lattice/lattice} construction in [@AE22, §4C] replaces the hyperbolic summand of the Jacobian model by $U(2)$.
-The isotropic direction gives the genus-one pencil without section.
+The @{term:def:isotropic-subspace/isotropic} direction gives the genus-one pencil without section.
 On its $I_{2k}$ @{term:def:base-scheme/fibre} the fixed rational curves alternate with the other components.
 The latter descend to the exceptional curves in the quotient, and their contraction leaves the $k$-cycle of the $I_k$ @{term:def:base-scheme/fibre}, with the nodal convention for $k=1$.
 This is the index-two quotient pencil of that construction.
@@ -136,7 +136,7 @@ For each selected lattice-polarized component of $\mathcal K_{H,2,k}$, determine
 
 Research: [research#874](https://github.com/dzackgarza/research/issues/874), [research#872](https://github.com/dzackgarza/research/issues/872).
 
-After @qst:halphen-family-period-comparison fixes the moduli problem and its @{term:def:group/group}, classify @{term:def:saturation/primitive} isotropic lines, planes, and flags in its @{term:def:period-map/period} @{term:def:lattice/lattice}, with integral representatives, stabilizers, and all boundary incidences. For every line $I$, compute $I^\perp/I$ and the appropriate reflection chamber or semifan.
+After @qst:halphen-family-period-comparison fixes the moduli problem and its @{term:def:group/group}, classify @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines, planes, and flags in its @{term:def:period-map/period} @{term:def:lattice/lattice}, with integral representatives, @{term:def:group-orbit/stabilizers}, and all boundary incidences. For every line $I$, compute $I^\perp/I$ and the appropriate @{term:def:reflection-in-a-vector/reflection} chamber or semifan.
 
 Construct an effective relative pair divisor on the specified polarized or marked family, establish the hypotheses for recognizability on its K3 cover, and determine its descent to the Halphen model. Use the integral-affine, Symington-surgery, Kulikov, and dlt constructions of [@AE22, §§6--8] to compute stable limits and the regions of monodromy invariants with constant stable combinatorial type. Prove the claimed normalized KSBA/semitoroidal comparison, including compatibility at one-dimensional cusps, and compare it with the existing toric and plane-pencil compactifications.
 :::
@@ -168,13 +168,13 @@ the failure of the multiple @{term:def:base-scheme/fiber} itself to be big.
 Let $Y$ be a complex Halphen surface of @{term:def:halphen-surface-index/index} $m$, with relatively
 minimal genus-one fibration $f:Y\to\PP^1$ and @{term:def:base-scheme/fiber} class $F$.
 Set $K=\mathbb C(\PP^1)$, $C=Y_\eta$ and
-$J=\operatorname{Pic}^0_{C/K}$. If $J(K)$ has positive rank, then:
+$J=\operatorname{Pic}^0_{C/K}$. If $J(K)$ has positive @{term:def:rank-of-free-module/rank}, then:
 
-1. Every effective divisor with finite orbit under
+1. Every effective divisor with finite @{term:def:group-orbit/orbit} under
    $\operatorname{Aut}_{\PP^1}(Y)$ is vertical.
-2. Every integral divisor class of finite orbit under this @{term:def:group/group}
+2. Every integral divisor class of finite @{term:def:group-orbit/orbit} under this @{term:def:group/group}
    has intersection zero with $F$. No big rational divisor class
-   has finite orbit.
+   has finite @{term:def:group-orbit/orbit}.
 3. The same statements hold after marking any finite collection of
    @{term:def:base-scheme/fibers}, including the multiple @{term:def:base-scheme/fiber}, and their components.
    They also hold for a functorial polarization on a finite
@@ -188,7 +188,7 @@ to an automorphism over the base [@DM22, §1.1, p. 2].
 Choose a nontorsion point $a\in J(K)$. Over an algebraic closure of
 $K$, choose an origin on $C$ to identify it with $J$.
 
-If an effective divisor $R$ has finite orbit, some power $t_{na}$
+If an effective divisor $R$ has finite @{term:def:group-orbit/orbit}, some power $t_{na}$
 ($n>0$) of translation fixes $R$. A horizontal component of $R$
 would give a nonempty finite support on the geometric generic
 @{term:def:base-scheme/fiber}. The induced permutation of this support would have finite
@@ -196,7 +196,7 @@ order, giving a fixed point of a translation by a nonzero multiple
 of $a$. A translation has a fixed point only when its translating
 point is zero, a contradiction.
 
-If a line bundle $\mathcal O_Y(D)$ has finite orbit, choose $n>0$
+If a line bundle $\mathcal O_Y(D)$ has finite @{term:def:group-orbit/orbit}, choose $n>0$
 with $t_{na}^*\mathcal O_Y(D)\simeq\mathcal O_Y(D)$. Represent its
 restriction to the geometric generic @{term:def:base-scheme/fiber} by $\sum_i d_i[P_i]$.
 Its degree is $d=\sum_i d_i=D\cdot F$. Pullback replaces $P_i$ by
@@ -205,20 +205,20 @@ to $-dna$ in the degree-zero Picard @{term:def:group/group}, by the degree-and-s
 criterion [@Sil09, III, Cor. 3.5, p. 63]. Thus $dna=0$, forcing
 $d=0$. On the rational surface, numerical equivalence of integral
 divisor classes is equality in the Picard @{term:def:group/group}: the total-transform
-basis for the blowup of the nine basepoints has intersection form
+@{term:def:based-module} for the blowup of the nine basepoints has intersection form
 $\operatorname{diag}(1,-1^9)$. Clearing denominators proves the
 rational-class assertion. A big class has positive degree on the
 generic @{term:def:base-scheme/fiber} by the birational-map argument above.
 
 All translations fix the base pointwise. The induced permutation of
 the finite sets of marked @{term:def:base-scheme/fiber} components has finite order, so a
-positive power of $t_a$ preserves all the markings and is still
+positive power of $t_a$ @{term:def:group-orbit/preserves} all the markings and is still
 nontorsion. For a finite representable cover of the stack, the
 automorphisms of an object act on the finite set of geometric
-points of the @{term:def:base-scheme/fiber} of the cover. The @{term:def:codomain-of-a-map/image} of the stabilizer of a
-lift is the stabilizer of its @{term:def:injective-map/fiber} point and has finite @{term:def:index}.
+points of the @{term:def:base-scheme/fiber} of the cover. The @{term:def:codomain-of-a-map/image} of the @{term:def:group-orbit/stabilizer} of a
+lift is the @{term:def:group-orbit/stabilizer} of its @{term:def:injective-map/fiber} point and has finite @{term:def:index}.
 It therefore contains a positive power of $t_a$. Functorial divisor
-classes are fixed by that stabilizer, so the same degree argument
+classes are fixed by that @{term:def:group-orbit/stabilizer}, so the same degree argument
 applies.
 :::
 
@@ -227,20 +227,20 @@ The locus on which this obstruction applies is determined by the
 irreducible components of the @{term:def:base-scheme/fiber} at $v$. Dolgachev--Martin [@DM22, Lemma 5.1, p. 20] identify $J(K)$ with $E_8/T$, where $T$ is generated by the
 @{term:def:base-scheme/fiber} components modulo the reduced @{term:def:base-scheme/fiber} class in
 $(-K_Y)^\perp/\mathbb Z(-K_Y)$. Each reducible @{term:def:base-scheme/fiber} contributes a
-root @{term:def:lattice/lattice} of rank $b_v-1$ (the intersection form has precisely
-the @{term:def:base-scheme/fiber} relation); distinct @{term:def:base-scheme/fibers} are orthogonal in this
+root @{term:def:lattice/lattice} of @{term:def:rank-of-free-module/rank} $b_v-1$ (the intersection form has precisely
+the @{term:def:base-scheme/fiber} relation); distinct @{term:def:base-scheme/fibers} are @{term:def:orthogonal-complement/orthogonal} in this
 @{term:def:definiteness/negative-definite} quotient. Thus
 $$
 \operatorname{rk} J(K)=8-\sum_v(b_v-1).
 $$
 Their §2.2, p. 9, identifies the zero-rank case with extremality.
 If one @{term:def:base-scheme/fiber} has type $I_k$ and all other @{term:def:base-scheme/fibers} have irreducible
-support, the rank is $9-k$, so the obstruction applies for
+support, the @{term:def:rank-of-free-module/rank} is $9-k$, so the obstruction applies for
 $1\leq k\leq8$. Additional reducible @{term:def:base-scheme/fibers} must be included in
-the sum. For $k=9$ in this configuration the rank is zero, and
+the sum. For $k=9$ in this configuration the @{term:def:rank-of-free-module/rank} is zero, and
 this argument does not decide existence of a canonical polarization.
 General unnodal Halphen surfaces of @{term:def:halphen-surface-index/index} two have no reducible
-@{term:def:base-scheme/fibers} and rank eight; see [@CD12, Prop. 2.5, Rem. 2.9 and
+@{term:def:base-scheme/fibers} and @{term:def:rank-of-free-module/rank} eight; see [@CD12, Prop. 2.5, Rem. 2.9 and
 Thm. 2.10] (published pp. 871--873).
 
 ::: {.corollary #cor:halphen-double-base-change-polarization-obstruction title="The obstruction on the double-base-change K3 cover"}
@@ -248,7 +248,7 @@ Thm. 2.10] (published pp. 871--873).
 Suppose $X$ is the smooth relatively minimal K3 model of a connected
 double base change of a Halphen fibration as in
 @prop:halphen-translation-polarization-obstruction. No big class on
-$X$ has finite orbit under automorphisms preserving the fibration
+$X$ has finite @{term:def:group-orbit/orbit} under automorphisms preserving the fibration
 and commuting with the deck @{term:def:endomorphism-monoid/involution}.
 :::
 
@@ -293,8 +293,8 @@ Here $\rank S=10$, so the K3 period domain has dimension $20-\rank S=10$ by @pro
 :::
 
 1. Identify the family problem parametrized by the chosen component of $\mathcal K_{H,2,0}$ and its relation to $\mathcal H_2$, including the branch @{term:def:base-scheme/fibre} and the comparison with the smooth marked pairs of @def:halphen-marked-res.
-2. Determine its universal monodromy and @{term:def:period-map/period} open set. Only then specify $F_S=\bD(T)/\Gamma$ and distinguish the arithmetic quotient from that open moduli space.
-3. Classify $\Gamma$-orbits of @{term:def:saturation/primitive} isotropic lines, planes, and flags, determine every stabilizer and incidence, and compute $I^\perp/I$ and its reflection decomposition at each zero-cusp.
+2. Determine its universal monodromy and @{term:def:period-map/period} open set. Only then specify $F_S=\bD(T)/\Gamma$ and distinguish the @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient from that open moduli space.
+3. Classify $\Gamma$-orbits of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines, planes, and flags, determine every @{term:def:group-orbit/stabilizer} and incidence, and compute $I^\perp/I$ and its @{term:def:reflection-in-a-vector/reflection} decomposition at each zero-cusp.
 4. Construct the polarizing pair data on the chosen family problem and resolve @qst:halphen-multiple-fiber-divisor with the scope of the translation obstruction stated above.
 5. Construct the dlt models and polarized integral-affine structures and determine all stable limits using [@AE22, §§6--8].
 6. Prove the normalized KSBA/semitoroidal comparison and its compatibility with the forgetful and Coble--Halphen maps, as required in @qst:halphen-cusps-and-stable-models.

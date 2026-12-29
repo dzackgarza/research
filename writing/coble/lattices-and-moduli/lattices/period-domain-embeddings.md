@@ -18,7 +18,7 @@ $$
 
 :::
 
-The geometric @{term:def:lattice/lattice} $S_\Co$ and its complement $T_\Co$ occur on the explicit double plane of @ex:explicit-ten-nodal-sextic, with a basis of $S_\Co$ supplied by the eleven geometric pullbacks.
+The geometric @{term:def:lattice/lattice} $S_\Co$ and its complement $T_\Co$ occur on the explicit double plane of @ex:explicit-ten-nodal-sextic, with a @{term:def:based-module} of $S_\Co$ supplied by the eleven geometric pullbacks.
 
 ::: {.lemma #lem:primitive_embedding_eta title="The primitive embedding into the Enriques period lattice"}
 
@@ -40,13 +40,13 @@ $$
 \end{aligned}
 $$
 
-which sends the basis vector $h$ of $\generators{2}$ to $\tilde e+\tilde f\in U$ and is the identity on the $E_{10}(2)$ summand.
+which sends the @{term:def:based-module} vector $h$ of $\generators{2}$ to $\tilde e+\tilde f\in U$ and is the identity on the $E_{10}(2)$ summand.
 Since $\coker \eta$ is torsionfree, $\eta$ is a primitive embedding.
 :::
 
 ::: {.proof}
 
-The map is well defined and isometric: $h$ has square $2$ and $\tilde e+\tilde f$ has square $2$, since $\tilde e,\tilde f$ are the isotropic (@def:orthogonal-complement) basis of $U$ with $\tilde e\cdot\tilde f=1$; and $\eta$ is the identity on $E_{10}(2)$, which is an orthogonal summand of both sides.
+The map is well defined and isometric: $h$ has square $2$ and $\tilde e+\tilde f$ has square $2$, since $\tilde e,\tilde f$ are the @{term:def:isotropic-subspace/isotropic} @{term:def:based-module} of $U$ with $\tilde e\cdot\tilde f=1$; and $\eta$ is the identity on $E_{10}(2)$, which is an @{term:def:orthogonal-sum/orthogonal} summand of both sides.
 So $\eta$ is a @{term:def:cells/morphism} of @{term:def:lattice/lattices} of $\mathbf{Lat}_{\bZ}$, and it is injective (@def:injective-map) because it is injective on each summand.
 
 For primitivity, $\eta(T_{\Co})=\bZ(\tilde e+\tilde f)\oplus E_{10}(2)$, so
@@ -75,7 +75,7 @@ $$
 $$
 
 and thus an inclusion of type IV period domains $\bD(T_\Co)\injects\bD(\tdp)$.
-The three matrices, in the standard basis of the marking of @thm:theta-co-coordinates, are displayed later in the book.
+The three matrices, in the standard @{term:def:based-module} of the marking of @thm:theta-co-coordinates, are displayed later in the book.
 :::
 
 ::: {.proof}
@@ -122,7 +122,7 @@ The map on quotients has a holomorphic lift, namely the given inclusion of [doma
 Use $T_\Co=\generators{h}\perp E_{10}(2)$ and $T_\En=U\perp E_{10}(2)$ from @lem:primitive_embedding_eta. Put $\delta=\tilde e-\tilde f$, so $\delta^{\perp T_\En}=\eta(T_\Co)$ and
 $T_\En=(T_\Co\perp\ZZ\delta)_H$ with
 $H=\generators{(h/2,\delta/2)}$.
-For either @{term:def:lattice/lattice} $T$, let $\Omega_T$ be the full type-IV @{term:def:hsd-period-domain/domain} and $D_T^+=\bD(T)$ the chosen component. The @{term:def:group/group} $\Orth^+(T)$ is its stabilizer in $\Orth(T)$; $\widetilde\Orth(T)=\ker(\Orth(T)\to\Orth(q_T))$, and
+For either @{term:def:lattice/lattice} $T$, let $\Omega_T$ be the full type-IV @{term:def:hsd-period-domain/domain} and $D_T^+=\bD(T)$ the chosen component. The @{term:def:group/group} $\Orth^+(T)$ is its @{term:def:group-orbit/stabilizer} in $\Orth(T)$; $\widetilde\Orth(T)=\ker(\Orth(T)\to\Orth(q_T))$, and
 $\widetilde\Orth^+(T)=\widetilde\Orth(T)\cap\Orth^+(T)$.
 
 The Enriques arithmetic groups used here are
@@ -189,7 +189,7 @@ Fixing an invariant marking instead means requiring $g|_M=\id_M$. These are @{te
 
 ::: {.remark #rmk:gamma-co-groups-comparisons title="Arithmetic restrictions and universal VHS groups"}
 
-The Enriques root embedding induces the arithmetic mirror restriction of @prop:coble-enriques-maps-and-the-vhs. It does not restrict the universal smooth Enriques family to a boundary of smooth Coble covers. The universal integral anti-invariant VHS is defined on the cover stack $\mathcal K^{\mathrm{an}}$, and its unmarked @{term:def:codomain-of-a-map/image} is $\Orth^+(T_\Co)$; the relative-Picard degree-two cover stack has @{term:def:codomain-of-a-map/image} $R_{\gent}\cap\Orth^+(T_\Co)$ (@thm:gamma-co-is-the-stack-monodromy). Only the projective @{term:def:period-map/period} data descend to the bare surface stacks, since the deck @{term:def:endomorphism-monoid/involution} acts as $-\id$ on this integral local system (@prop:coble-cover-vhs-rigidification). The stable positive @{term:def:group/group} is the @{term:def:codomain-of-a-map/image} with an invariant-lattice marking in the stated component of @cor:coble-invariant-marking-monodromy. The projective @{term:def:codomain-of-a-map/images} of the chosen plane-model families and their independent integral sign question are @thm:gamma-co-is-stable.
+The Enriques root embedding induces the @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:not:hyperbolic-polytope-setting/mirror} restriction of @prop:coble-enriques-maps-and-the-vhs. It does not restrict the universal smooth Enriques family to a boundary of smooth Coble covers. The universal integral anti-invariant VHS is defined on the cover stack $\mathcal K^{\mathrm{an}}$, and its unmarked @{term:def:codomain-of-a-map/image} is $\Orth^+(T_\Co)$; the relative-Picard degree-two cover stack has @{term:def:codomain-of-a-map/image} $R_{\gent}\cap\Orth^+(T_\Co)$ (@thm:gamma-co-is-the-stack-monodromy). Only the projective @{term:def:period-map/period} data descend to the bare surface stacks, since the deck @{term:def:endomorphism-monoid/involution} acts as $-\id$ on this integral local system (@prop:coble-cover-vhs-rigidification). The stable positive @{term:def:group/group} is the @{term:def:codomain-of-a-map/image} with an invariant-lattice marking in the stated component of @cor:coble-invariant-marking-monodromy. The projective @{term:def:codomain-of-a-map/images} of the chosen plane-model families and their independent integral sign question are @thm:gamma-co-is-stable.
 
 Full and component-preserving arithmetic groups are related by their [domain]{.other-sense} actions:
 $$
@@ -205,11 +205,11 @@ The universal anti-invariant local system on the cover stack has monodromy $\Gam
 
 ::: {.remark #rmk:gamma-co-nodal-pair-proposal title="Nodal-pair reflections and local meridians"}
 
-If a two-node degeneration has commuting Picard--Lefschetz reflections $w_\delta,w_{\delta'}$ whose product restricts to $s_e$ for $e=\delta-\delta'$ of square $-4$, then its transport on $T_\Co$ is an integral component-preserving reflection with nontrivial discriminant action (@prop:gamma-co-reflective-set(3); `computations/reports/smwo_direct-period.md`, Theorem E). It therefore cannot be monodromy of the labelled plane family, whose @{term:def:codomain-of-a-map/image} acts trivially on the discriminant (@thm:gamma-co-is-stable).
+If a two-node degeneration has commuting Picard--Lefschetz @{term:def:reflection-in-a-vector/reflections} $w_\delta,w_{\delta'}$ whose product restricts to $s_e$ for $e=\delta-\delta'$ of square $-4$, then its transport on $T_\Co$ is an integral component-preserving @{term:def:reflection-in-a-vector/reflection} with nontrivial discriminant action (@prop:gamma-co-reflective-set(3); `computations/reports/smwo_direct-period.md`, Theorem E). It therefore cannot be monodromy of the labelled plane family, whose @{term:def:codomain-of-a-map/image} acts trivially on the discriminant (@thm:gamma-co-is-stable).
 
-The identification of this @{term:def:lattice/lattice} isometry with a local meridian requires a family of Coble covers, the two smoothing parameters, and a comparison of its integral transport with the product of reflections. A singular one-node quotient and its resolved smooth Coble surface are related by @thm:coble-equivariant-one-node-boundary; the classical ten-node coarse @{term:def:period-map/period} assignment of [@DK13, Proposition 3.2] alone supplies neither the family nor its local transport. Once a @{term:def:cells/morphism} from the family to the cover stack is given, its monodromy is contained in the universal monodromy by functoriality.
+The identification of this @{term:def:lattice/lattice} isometry with a local meridian requires a family of Coble covers, the two smoothing parameters, and a comparison of its integral transport with the product of @{term:def:reflection-in-a-vector/reflections}. A singular one-node quotient and its resolved smooth Coble surface are related by @thm:coble-equivariant-one-node-boundary; the classical ten-node coarse @{term:def:period-map/period} assignment of [@DK13, Proposition 3.2] alone supplies neither the family nor its local transport. Once a @{term:def:cells/morphism} from the family to the cover stack is given, its monodromy is contained in the universal monodromy by functoriality.
 
-In the classical model the algebraic classes $e_0,\dots,e_{10}$ span the invariant lattice $M_X$, and their reflections restrict to the identity on $T_\Co=M_X^\perp$ (@prop:coble-transcendental). Vanishing classes in a degeneration preserving these labels are perpendicular to $M_X$ and lie in $T_\Co$; they are not the persistent classes $e_i$.
+In the classical model the algebraic classes $e_0,\dots,e_{10}$ span the invariant lattice $M_X$, and their @{term:def:reflection-in-a-vector/reflections} restrict to the identity on $T_\Co=M_X^\perp$ (@prop:coble-transcendental). Vanishing classes in a degeneration preserving these labels are perpendicular to $M_X$ and lie in $T_\Co$; they are not the persistent classes $e_i$.
 
-Every integral negative-norm reflection of $T_\Co$ belongs to the universal @{term:def:group/group} $\Orth^+(T_\Co)$ and is realized by a stack loop (@thm:gamma-co-is-the-stack-monodromy). Whether a specified such loop is the local meridian of a specified degeneration, with its integral central sign, is the separate comparison in @lem:d2-vanishing-reflections and @qst:gamma-co-sign-is-realised. For a specified ordinary-double-point smoothing, the transport is given by [@Voi07, Theorem 3.16].
+Every integral negative-norm @{term:def:reflection-in-a-vector/reflection} of $T_\Co$ belongs to the universal @{term:def:group/group} $\Orth^+(T_\Co)$ and is realized by a stack loop (@thm:gamma-co-is-the-stack-monodromy). Whether a specified such loop is the local meridian of a specified degeneration, with its integral central sign, is the separate comparison in @lem:d2-vanishing-reflections and @qst:gamma-co-sign-is-realised. For a specified ordinary-double-point smoothing, the transport is given by [@Voi07, Theorem 3.16].
 :::

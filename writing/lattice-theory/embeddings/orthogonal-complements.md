@@ -3,7 +3,7 @@
 All @{term:def:lattice/lattices} in this section have symmetric pairing.
 
 For $\iota_v\colon\generators{v}_{\bZ}\injects L$, write $\kappa_v\colon v^{\perp_L}\injects L$ for its right orthogonal-complement @{term:def:kernel-cokernel}.
-When $v$ is isotropic, $v^{\perp_L}$ is degenerate with nondegenerate reduction $\qty{v^{\perp_L}}^{\mathrm{nd}}$.
+When $v$ is @{term:def:isotropic-subspace/isotropic}, $v^{\perp_L}$ is degenerate with nondegenerate reduction $\qty{v^{\perp_L}}^{\mathrm{nd}}$.
 
 ::: {.proposition #prop:primitive-isotropic-complement title="Primitive isotropic complements"}
 
@@ -66,7 +66,7 @@ $$
 \beta_L\qty{x-\epsilon_v(x)v,\,y-\epsilon_v(y)v}=\beta_L(x,y),
 $$
 because $v$ lies in $\radic(v^{\perp_L})$.
-Thus $s_{\epsilon_v}$ preserves the induced bilinear form, and
+Thus $s_{\epsilon_v}$ @{term:def:group-orbit/preserves} the induced bilinear form, and
 $$
 j_{\epsilon_v}\definedas
 \kappa_v\circ s_{\epsilon_v}\colon
@@ -144,11 +144,11 @@ Hence $N_q(L)=\operatorname{lcm}_{1\leq i\leq n}N_q(L_i)$, and the quadratic dis
 
 ## Isotropic reduction and the cusp quotient {#sec-isotropic-reduction}
 
-A @{term:def:saturation/primitive} totally isotropic sublattice $P\leq L$ determines the cusp @{term:def:lattice/lattice} $Q=P^{\perp_L}/P$.
+A @{term:def:saturation/primitive} @{term:def:isotropic-subspace/totally-isotropic} sublattice $P\leq L$ determines the cusp @{term:def:lattice/lattice} $Q=P^{\perp_L}/P$.
 
 ::: {.notation #not:isotropic-reduction-setup title="The data of an isotropic reduction" defines="data of an isotropic reduction; v|$V$; w|$W$; m|$M$; q|$Q$; n|$N$; n-v|$N_V$; d-p|$D(P)$; h|$H$"}
 
-Let $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$ be integral and let $P\leq L$ be a @{term:def:primitive-embedding/primitive} totally @{term:def:orthogonal-complement/isotropic} sublattice of rank $r\geq1$.
+Let $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$ be integral and let $P\leq L$ be a @{term:def:primitive-embedding/primitive} totally @{term:def:orthogonal-complement/isotropic} sublattice of @{term:def:rank-of-free-module/rank} $r\geq1$.
 Use the following @{term:not:isotropic-reduction-setup}.
 $$
 V\definedas P_{\bQ},
@@ -159,7 +159,7 @@ M\definedas P^{\perp_L}=L\cap W,
 \qquad
 Q\definedas M/P .
 $$
-Because $V$ is totally isotropic one has $V\subseteq W$, and because both are $\bQ$-subspaces of $L_{\bQ}$ the sublattices $P=L\cap V$ and $M=L\cap W$ are @{term:def:saturation/saturated} in $L$.
+Because $V$ is @{term:def:isotropic-subspace/totally-isotropic} one has $V\subseteq W$, and because both are $\bQ$-subspaces of $L_{\bQ}$ the sublattices $P=L\cap V$ and $M=L\cap W$ are @{term:def:saturation/saturated} in $L$.
 Primitivity of $P$ is exactly the statement $L\cap V=P$, so $P\subseteq M$ and $Q$ is a @{term:def:lattice/lattice}.
 Write $N\definedas L^{\#}$ for the metric dual of @def:metric-dual and set
 $$
@@ -183,7 +183,7 @@ D(P)=\frac{N_V+L}{L}\cong\frac{N_V}{N_V\cap L}=\frac{N_V}{P},
 \cardinality{D(P)}=[N_V:P],
 $$
 the middle @{term:def:isomorphism-of-objects/isomorphism} being Noether's, with $N_V\cap L=N\cap V\cap L=P$ because $L\cap V=P$.
-The subgroup is determined by $V$ alone, and it is totally isotropic: every class of $D(P)$ has a representative in the @{term:def:isotropic-subspace/totally-isotropic-subspace} $V$, so $\beta_{L_{\bQ}}$ vanishes on $V\times V$ and, when $L$ is @{term:def:even-lattice/even}, $q_{A_L}$ vanishes there as well.
+The subgroup is determined by $V$ alone, and it is @{term:def:isotropic-subspace/totally-isotropic}: every class of $D(P)$ has a representative in the @{term:def:isotropic-subspace/totally-isotropic-subspace} $V$, so $\beta_{L_{\bQ}}$ vanishes on $V\times V$ and, when $L$ is @{term:def:even-lattice/even}, $q_{A_L}$ vanishes there as well.
 
 :::
 
@@ -203,9 +203,9 @@ and the composite $V\too\Hom_{\bZ\text{-}\mathbf{Mod}}(L/M,\bQ)\too\Hom_{\bZ\tex
 
 For $v\in V\subseteq W$ one has $\beta_{L_{\bQ}}(v,M)=0$, so $\theta(v)$ is defined on classes and $\theta$ is $\bQ$-linear.
 If $\theta(v)=0$ then $v$ pairs trivially with $L$, hence with $L_{\bQ}$, so $v=0$ by nondegeneracy of $L_{\bQ}$; thus $\theta$ is @{term:def:injective-map/injective}.
-Both sides have rank $r$, so $\theta$ is an @{term:def:isomorphism-of-objects/isomorphism}.
+Both sides have @{term:def:rank-of-free-module/rank} $r$, so $\theta$ is an @{term:def:isomorphism-of-objects/isomorphism}.
 
-The coefficient @{term:def:cells/morphism} $\bQ\too\bQ/\bZ$ is surjective and $L/M$ is @{term:def:free-module/free} of rank $r$ by @prop:primitive-characterization, so a functional $L/M\too\bQ/\bZ$ lifts along a @{term:def:based-module} of $L/M$ to a functional $L/M\too\bQ$; the composite is therefore surjective.
+The coefficient @{term:def:cells/morphism} $\bQ\too\bQ/\bZ$ is surjective and $L/M$ is @{term:def:free-module/free} of @{term:def:rank-of-free-module/rank} $r$ by @prop:primitive-characterization, so a functional $L/M\too\bQ/\bZ$ lifts along a @{term:def:based-module} of $L/M$ to a functional $L/M\too\bQ$; the composite is therefore surjective.
 Its @{term:def:kernel-cokernel} consists of those $v\in V$ with $\beta_{L_{\bQ}}(v,L)\subseteq\bZ$, that is of $N\cap V=N_V$.
 :::
 
@@ -226,7 +226,7 @@ Then:
 
 *Item 2.* By item 1 the functional $\ell\mapsto\beta_{L_{\bQ}}(\tilde y,\ell)$ is integral on $M$, so its reduction modulo $\bZ$ vanishes on $M$ and it descends to a functional $\bar\lambda\colon L/M\too\bQ/\bZ$.
 By @lem:isotropic-reduction-pairing choose $u\in V$ with $\theta(u)\equiv-\bar\lambda$, that is $\beta_{L_{\bQ}}(u,\ell)\equiv-\beta_{L_{\bQ}}(\tilde y,\ell)\pmod{\bZ}$ for all $\ell\in L$; then $\tilde y+u\in N$.
-If $u,u'$ both have this property, then $\beta_{L_{\bQ}}(u-u',L)\subseteq\bZ$, so $u-u'\in N\cap V=N_V$; conversely adding an element of $N_V$ preserves the property because $\beta_{L_{\bQ}}(N_V,L)\subseteq\bZ$.
+If $u,u'$ both have this property, then $\beta_{L_{\bQ}}(u-u',L)\subseteq\bZ$, so $u-u'\in N\cap V=N_V$; conversely adding an element of $N_V$ @{term:def:group-orbit/preserves} the property because $\beta_{L_{\bQ}}(N_V,L)\subseteq\bZ$.
 
 *Item 3.* Since $\tilde y\in W=V^{\perp}$ and $N_V\subseteq V$ one has $\beta_{L_{\bQ}}(\tilde y,N_V)=0$, and since $V$ is totally @{term:def:orthogonal-complement/isotropic} one has $\beta_{L_{\bQ}}(u,N_V)=0$.
 Together with $\tilde y+u\in N$ this states $\tilde y+u\in H$.
@@ -250,9 +250,9 @@ $$
 
 ::: {.proof}
 
-By @prop:primitive-characterization the quotient $L/P$ is @{term:def:free-module/free}, and $M/P$ is saturated in it because $M$ is saturated in $L$; choose a $\bZ$-basis (@def:based-module) $v_1,\dots,v_r$ of $P$, a $\bZ$-basis $\bar u_1,\dots,\bar u_s$ of $M/P$ with lifts $u_1,\dots,u_s\in M$, and lifts $w_1,\dots,w_r\in L$ completing to a basis of $L/P$.
+By @prop:primitive-characterization the quotient $L/P$ is @{term:def:free-module/free}, and $M/P$ is saturated in it because $M$ is saturated in $L$; choose a $\bZ$-basis (@def:based-module) $v_1,\dots,v_r$ of $P$, a $\bZ$-basis $\bar u_1,\dots,\bar u_s$ of $M/P$ with lifts $u_1,\dots,u_s\in M$, and lifts $w_1,\dots,w_r\in L$ completing to a @{term:def:based-module} of $L/P$.
 Then $(v,u,w)$ is a $\bZ$-basis of $L$, the pair $(v,u)$ is a $\bZ$-basis of $M$, and $s=\rank Q=\rank L-2r$.
-In this basis the Gram matrix of $L$ is
+In this @{term:def:based-module} the Gram matrix of $L$ is
 $$
 G=\begin{pmatrix}
 0 & 0 & B\\
@@ -262,11 +262,11 @@ B^{\mathsf T} & C^{\mathsf T} & E
 \qquad
 B_{ij}=\beta_{L_{\bQ}}(v_i,w_j),
 $$
-where the $v$–$v$ block vanishes by isotropy, the $v$–$u$ block vanishes because $u\subseteq M=P^{\perp_L}$, and $G_Q$ is the Gram matrix of the basis $\bar u$ of $Q$.
-Since $\det G\neq0$, an element $x=\sum_i\lambda_i v_i$ with $B^{\mathsf T}\lambda=0$ satisfies $\beta_{L_{\bQ}}(x,w_j)=0$ for every $j$, while $\beta_{L_{\bQ}}(x,u)=0$ because $u\subseteq M=P^{\perp_L}$ and $\beta_{L_{\bQ}}(x,v)=0$ by isotropy; then $x$ is orthogonal to $L_{\bQ}$ and is zero by nondegeneracy, so $\lambda=0$ and $B$ is invertible.
+where the $v$–$v$ block vanishes by isotropy, the $v$–$u$ block vanishes because $u\subseteq M=P^{\perp_L}$, and $G_Q$ is the Gram matrix of the @{term:def:based-module} $\bar u$ of $Q$.
+Since $\det G\neq0$, an element $x=\sum_i\lambda_i v_i$ with $B^{\mathsf T}\lambda=0$ satisfies $\beta_{L_{\bQ}}(x,w_j)=0$ for every $j$, while $\beta_{L_{\bQ}}(x,u)=0$ because $u\subseteq M=P^{\perp_L}$ and $\beta_{L_{\bQ}}(x,v)=0$ by isotropy; then $x$ is @{term:def:orthogonal-complement/orthogonal} to $L_{\bQ}$ and is zero by nondegeneracy, so $\lambda=0$ and $B$ is invertible.
 
 Over $\bQ$, first replace $w_j$ by $w_j-\sum_\ell\qty(G_Q^{-1}C_{\cdot j})_\ell u_\ell$, which is legitimate because $\det G_Q=\pm\disc Q\neq0$. Indeed, on the subspace $W$ the @{term:def:two-witnesses} of the restricted form is $W\cap W^{\perp_{L_{\bQ}}}=W\cap V=V$, since $V\subseteq W$ is totally @{term:def:orthogonal-complement/isotropic}, so the radical of the quotient $Q_{\bQ}=W/V$ is $V/V=0$ and the induced form on $Q_{\bQ}$ is @{term:def:polarization/nondegenerate}. This kills the $u$–$w$ block while preserving the $v$–$u$ and $v$–$v$ blocks.
-Then replace the new $w_j$ by $w_j-\tfrac12\sum_k\qty(B^{-\mathsf T}E'_{\cdot j})_k v_k$, where $E'$ is the resulting $w$–$w$ block; this is legitimate because $B$ is invertible, it kills $E'$ because $E'$ is symmetric, and it does not disturb the other blocks since $V$ is totally isotropic and $\beta_{L_{\bQ}}(u,v)=0$.
+Then replace the new $w_j$ by $w_j-\tfrac12\sum_k\qty(B^{-\mathsf T}E'_{\cdot j})_k v_k$, where $E'$ is the resulting $w$–$w$ block; this is legitimate because $B$ is invertible, it kills $E'$ because $E'$ is symmetric, and it does not disturb the other blocks since $V$ is @{term:def:isotropic-subspace/totally-isotropic} and $\beta_{L_{\bQ}}(u,v)=0$.
 In the resulting $\bQ$-basis $(v,u,w'')$ the Gram matrix is $\begin{pmatrix}0&B&0\\B^{\mathsf T}&0&0\\0&0&G_Q\end{pmatrix}$ after reordering, so
 $$
 \abs{\det G}=\det(B)^2\,\abs{\det G_Q}.
@@ -309,7 +309,7 @@ $$
 
 ::: {.theorem #thm:isotropic-reduction-discriminant title="The discriminant form of an isotropic reduction: $A_Q\isoto D(P)^{\perp}/D(P)$"}
 
-Let $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$ be integral, let $P\leq L$ be @{term:def:primitive-embedding/primitive} totally @{term:def:orthogonal-complement/isotropic} of rank $r\geq1$, and adopt @not:isotropic-reduction-setup.
+Let $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$ be integral, let $P\leq L$ be @{term:def:primitive-embedding/primitive} totally @{term:def:orthogonal-complement/isotropic} of @{term:def:rank-of-free-module/rank} $r\geq1$, and adopt @not:isotropic-reduction-setup.
 By @lem:isotropic-reduction-extension the prescription
 $$
 \varphi_P\colon
@@ -318,7 +318,7 @@ A_Q\longrightarrow D(P)^{\perp}/D(P),
 [y]\longmapsto[\tilde y+u]+D(P),
 $$
 with $\tilde y\in W$ any lift of $y$ and $u\in V$ the correction of @lem:isotropic-reduction-extension, is well defined and additive, hence a @{term:def:cells/morphism} of finite abelian @{term:def:group/groups}.
-It is an @{term:def:isomorphism-of-objects/isomorphism}, and it preserves both forms:
+It is an @{term:def:isomorphism-of-objects/isomorphism}, and it @{term:def:form-categories/preserves} both forms:
 $$
 \beta_{A_Q}(y,y')=\beta_{A_L}\qty(\varphi_P(y),\varphi_P(y'))
 \qquad\text{for all } y,y'\in A_Q,
@@ -348,7 +348,7 @@ $$
 \qquad
 \bar g_D\qty(c+D(P))=\rho_L(g)(c)+D(gP),
 $$
-which is well defined because $\rho_L(g)$ preserves $\beta_{A_L}$ and carries $D(P)$ onto $D(gP)$; for $g\in\Stab_{\Orth(L)}(P)$ it is an automorphism of $D(P)^{\perp}/D(P)$.
+which is well defined because $\rho_L(g)$ @{term:def:form-categories/preserves} $\beta_{A_L}$ and carries $D(P)$ onto $D(gP)$; for $g\in\Stab_{\Orth(L)}(P)$ it is an automorphism of $D(P)^{\perp}/D(P)$.
 Setting $Q_0\definedas\rho_L(\Orth(L))$, naturality gives the containment
 $$
 \rho_L\qty(\Stab_{\Orth(L)}(P))\subseteq\Stab_{Q_0}\qty(D(P)),
@@ -367,15 +367,15 @@ Since $u\in V$ and $n_V\in V$ we get $\tilde y-\ell=\hat y-u-\ell=n_V-u\in V$, s
 $$
 \beta_{L_{\bQ}}(\ell,P)=\beta_{L_{\bQ}}(\tilde y,P)-\beta_{L_{\bQ}}(n_V-u,P)=0
 $$
-because $\tilde y\in W=V^{\perp}$ and $V$ is totally isotropic.
+because $\tilde y\in W=V^{\perp}$ and $V$ is @{term:def:isotropic-subspace/totally-isotropic}.
 Hence $\ell\in P^{\perp_L}=M$, and $y=[\tilde y]=[\ell]\in M/P=Q$, that is $y=0$ in $A_Q$.
 
-*Surjectivity.* The @{term:def:codomain-of-a-map/target} has $\cardinality{D(P)^{\perp}/D(P)}=\cardinality{A_L}/\cardinality{D(P)}^2$ by @lem:isotropic-subgroup-quotient-order, applied to the @{term:def:polarization/nondegenerate} form of $A_L$ of @prop:discriminant-nondegenerate and the isotropic subgroup $D(P)$ of @not:isotropic-reduction-setup.
+*Surjectivity.* The @{term:def:codomain-of-a-map/target} has $\cardinality{D(P)^{\perp}/D(P)}=\cardinality{A_L}/\cardinality{D(P)}^2$ by @lem:isotropic-subgroup-quotient-order, applied to the @{term:def:polarization/nondegenerate} form of $A_L$ of @prop:discriminant-nondegenerate and the @{term:def:discriminant/isotropic-subgroup} $D(P)$ of @not:isotropic-reduction-setup.
 With $\cardinality{D(P)}=[N_V:P]$ and @lem:isotropic-reduction-index this equals $\cardinality{A_Q}$.
 An @{term:def:injective-map/injective} @{term:def:cells/morphism} between finite @{term:def:group/groups} of the same order is bijective.
 
 *The bilinear form.* Write $\hat y=\tilde y+u$ and $\hat y'=\tilde y'+u'$ as above, so $\hat y-\tilde y\in V$ and $\hat y'-\tilde y'\in V$.
-Here $u,u'\in V=W^{\perp_{L_{\bQ}}}$, so $\beta_{L_{\bQ}}(\tilde y,u')=0$ and $\beta_{L_{\bQ}}(u,\tilde y')=0$; and $V$ is totally isotropic, so $\beta_{L_{\bQ}}(u,u')=0$.
+Here $u,u'\in V=W^{\perp_{L_{\bQ}}}$, so $\beta_{L_{\bQ}}(\tilde y,u')=0$ and $\beta_{L_{\bQ}}(u,\tilde y')=0$; and $V$ is @{term:def:isotropic-subspace/totally-isotropic}, so $\beta_{L_{\bQ}}(u,u')=0$.
 Hence
 $$
 \beta_{L_{\bQ}}(\hat y,\hat y')=\beta_{L_{\bQ}}(\tilde y,\tilde y')=\beta_{Q_{\bQ}}(y,y'),
@@ -383,12 +383,12 @@ $$
 the last equality because $\tilde y,\tilde y'$ represent $y,y'$ in $W/V\supseteq Q_{\bQ}$ and $\beta_{L_{\bQ}}$ vanishes on $V\times V$ and on $W\times V$.
 Passing to $\bQ/\bZ$ gives the displayed identity of discriminant forms.
 
-*The quadratic form.* Let $L$ be even; then $Q=M/P$ is even because the @{term:not:lattice-basic-invariants/norms} of $M$ are norms of $L$.
-Since $\hat y-\tilde y\in V$ is isotropic and orthogonal to $\tilde y$, one has $\hat y^2=\tilde y^2$, and $\tilde y^2=y^2$ in $\bQ/2\bZ$ because a change of lift by $V$ leaves the square unchanged.
+*The quadratic form.* Let $L$ be even; then $Q=M/P$ is even because the @{term:not:lattice-basic-invariants/norms} of $M$ are @{term:not:lattice-basic-invariants/norms} of $L$.
+Since $\hat y-\tilde y\in V$ is @{term:def:isotropic-subspace/isotropic} and @{term:def:orthogonal-complement/orthogonal} to $\tilde y$, one has $\hat y^2=\tilde y^2$, and $\tilde y^2=y^2$ in $\bQ/2\bZ$ because a change of lift by $V$ leaves the square unchanged.
 Hence $q_{A_L}(\varphi_P(y))=\hat y^2\bmod2\bZ=y^2\bmod2\bZ=q_{A_Q}(y)$.
 
 *Naturality.* Let $g\in\Orth(L)$ and let $\hat y\in H$ represent $\varphi_P(y)$. Then $g\hat y\in L^{\#}$, and $g\hat y-g\tilde y=gu\in gV$, while $g\tilde y\in gW$ lifts $\bar g_Q y$; by the choice independence of @lem:isotropic-reduction-extension the class of $g\hat y$ is $\varphi_{gP}(\bar g_Qy)$.
-Its @{term:def:codomain-of-a-map/image} modulo $D(gP)$ is $\rho_L(g)\qty(\hat y+D(P))$, because $g$ preserves $N$ and carries $V=P_{\bQ}$ to $(gP)_{\bQ}$, so $g(N_V)=L^{\#}\cap(gP)_{\bQ}$ and $\rho_L(g)D(P)=D(gP)$.
+Its @{term:def:codomain-of-a-map/image} modulo $D(gP)$ is $\rho_L(g)\qty(\hat y+D(P))$, because $g$ @{term:def:group-orbit/preserves} $N$ and carries $V=P_{\bQ}$ to $(gP)_{\bQ}$, so $g(N_V)=L^{\#}\cap(gP)_{\bQ}$ and $\rho_L(g)D(P)=D(gP)$.
 The commutativity of the square follows, and restricting to $g\in\Stab_{\Orth(L)}(P)$ gives the @{term:def:group-orbit/stabilizer} statement.
 :::
 
@@ -405,7 +405,7 @@ Then:
    $$
    \bar g_D\qty(c+D(P))=\rho_L(g)(c)+D(P),
    $$
-   which is well defined because $\rho_L(g)$ carries $D(P)$ to $D(gP)=D(P)$ and preserves $\beta_{A_L}$, hence preserves $D(P)^{\perp}$; then the isometry of $A\definedas A_Q$ induced by $g$ is
+   which is well defined because $\rho_L(g)$ carries $D(P)$ to $D(gP)=D(P)$ and @{term:def:form-categories/preserves} $\beta_{A_L}$, hence @{term:def:form-categories/preserves} $D(P)^{\perp}$; then the isometry of $A\definedas A_Q$ induced by $g$ is
    $$
    \bar g_Q=\varphi_P^{-1}\circ\bar g_D\circ\varphi_P,
    $$

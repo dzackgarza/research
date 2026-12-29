@@ -55,6 +55,6 @@ is $-D$. The summation [domain]{.other-sense} includes nonfundamental order disc
 
 Ordinary field class @{term:def:group/groups} also identify principal ideals using a different
 positivity convention from narrow class @{term:def:group/groups}. Their orders cannot be
-substituted for $h^+(D)$ without the corresponding arithmetic relation.
+substituted for $h^+(D)$ without the corresponding @{term:def:hsd-arithmetic-subgroup/arithmetic} relation.
 
 See [Computational integral lattices](#sec-computational-integral-lattices).

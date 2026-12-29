@@ -1,6 +1,6 @@
 # Hyperbolic index and integral splitting {#sec-integral-hyperbolic-index}
 
-Let $R$ be $\bZ$, $\bQ$, or $\bR$, and let $(L,b)$ be a finite free symmetric bilinear $R$-module. Write $q(x)=b(x,x)$. The @{term:def:hyperbolic-plane} $U_R$ has a basis $e,f$ with
+Let $R$ be $\bZ$, $\bQ$, or $\bR$, and let $(L,b)$ be a finite free symmetric bilinear $R$-module. Write $q(x)=b(x,x)$. The @{term:def:hyperbolic-plane} $U_R$ has a @{term:def:based-module} $e,f$ with
 $$
 q(e)=q(f)=0,\qquad b(e,f)=1,\qquad
 H=\begin{pmatrix}0&1\\1&0\end{pmatrix}.
@@ -15,7 +15,7 @@ h_{\bZ}(L)=\max\{r\geq0:U_{\bZ}^{\perp r}\perp M\cong L\text{ for some }M\}.
 $$
 :::
 
-Over $\bQ$ and $\bR$ the same formula defines $h_R(L)$; for a nondegenerate form it is the @{term:def:witt-index} [Knebusch, *Specialization of Quadratic and Symmetric Bilinear Forms*, §2, Theorem 1](https://homepages.uni-regensburg.de/~knm22087/book.pdf). If $G$ is the Gram matrix in a selected basis, a constructive splitting is a Gram matrix $G_M$ and a matrix $P\in\mathrm{GL}_n(R)$ such that
+Over $\bQ$ and $\bR$ the same formula defines $h_R(L)$; for a nondegenerate form it is the @{term:def:witt-index} [Knebusch, *Specialization of Quadratic and Symmetric Bilinear Forms*, §2, Theorem 1](https://homepages.uni-regensburg.de/~knm22087/book.pdf). If $G$ is the Gram matrix in a selected @{term:def:based-module}, a constructive splitting is a Gram matrix $G_M$ and a matrix $P\in\mathrm{GL}_n(R)$ such that
 $$
 P^TGP=H^{\oplus h_R(L)}\oplus G_M. \tag{1}
 $$
@@ -35,7 +35,7 @@ $$
 
 ::: {.proof}
 
-Tensor an @{term:def:lattice-split} with $\bQ$ and then $\bR$. The rational span of one @{term:def:orthogonal-complement/isotropic} vector in each integral @{term:def:hyperbolic-plane} is totally isotropic. A @{term:def:isotropic-subspace/totally-isotropic-subspace} of $L_{\bR}=V^+\perp V^-$ meets (@def:replete-full-meet) either @{term:def:definiteness/definite} summand trivially, so both projections from it are @{term:def:injective-map/injective}. Its dimension is at most $n_+$ and $n_-$. Nondegeneracy matters: a @{term:def:two-witnesses} is totally isotropic but contributes no sign to the signature.
+Tensor an @{term:def:lattice-split} with $\bQ$ and then $\bR$. The rational span of one @{term:def:orthogonal-complement/isotropic} vector in each integral @{term:def:hyperbolic-plane} is @{term:def:isotropic-subspace/totally-isotropic}. A @{term:def:isotropic-subspace/totally-isotropic-subspace} of $L_{\bR}=V^+\perp V^-$ meets (@def:replete-full-meet) either @{term:def:definiteness/definite} summand trivially, so both projections from it are @{term:def:injective-map/injective}. Its dimension is at most $n_+$ and $n_-$. Nondegeneracy matters: a @{term:def:two-witnesses} is @{term:def:isotropic-subspace/totally-isotropic} but contributes no sign to the @{term:def:signature}.
 :::
 
 ## Radical reduction {#sec-hyperbolic-radical}
@@ -52,7 +52,7 @@ A splitting of $L/N$ lifts to a splitting of $L$ whose complement contains $N$.
 If $ax\in N$ for nonzero $a\in R$, then $ab(x,y)=0$ for every $y$, hence $x\in N$. The quotient is free because $R$ is a field or $\bZ$; choose a linear section. The @{term:def:two-witnesses} is perpendicular to the section, proving the first decomposition. Its quotient form has zero radical. A hyperbolic (@def:definiteness) summand of $L/N$ lifts along the section, and @prop:hyperbolic-summand-splits splits (@def:hyperbolic-plane) it in $L$. Conversely, the @{term:def:codomain-of-a-map/image} of a hyperbolic summand in $L/N$ remains hyperbolic.
 :::
 
-The zero module has @{term:def:index} zero; the empty basis change has determinant one.
+The zero module has @{term:def:index} zero; the empty @{term:def:based-module} change has determinant one.
 
 ## A specified summand and its complement {#sec-hyperbolic-summand}
 
@@ -70,9 +70,9 @@ In particular an isometric integral embedding $U_{\bZ}^{\perp r}\to L$ has @{ter
 Pairing (2) with any $e_j$ or $f_j$ gives zero. The difference $x-\pi_{S^\perp}(x)$ lies in $S$, and pairing an element of $S\cap S^\perp$ with $f_j$ and $e_j$ kills every coefficient. Thus $L=S\oplus S^\perp$, with vanishing cross pairing. The integral formula makes this a direct sum of integral modules, so the quotient by $S$ is @{term:def:free-module/free}.
 :::
 
-In selected bases, let $X$ have the hyperbolic columns, $X^TGX=H^{\oplus r}$. A *full* basis $Y$ of $\ker_R(X^TG)$ gives
+In selected bases, let $X$ have the hyperbolic columns, $X^TGX=H^{\oplus r}$. A *full* @{term:def:based-module} $Y$ of $\ker_R(X^TG)$ gives
 $$P=(X\mid Y),\qquad G_M=Y^TGY,\qquad P^TGP=H^{\oplus r}\oplus G_M. \tag{3}$$
-Over $\bZ$, a Smith decomposition $W(X^TG)V=D$ provides the full integer @{term:def:kernel-cokernel} from the columns of unimodular $V$ corresponding to zero columns of $D$. Clearing denominators of a rational @{term:def:kernel-cokernel} basis may yield a proper sublattice. @prop:hyperbolic-summand-splits proves that $P$ is unimodular.
+Over $\bZ$, a Smith decomposition $W(X^TG)V=D$ provides the full integer @{term:def:kernel-cokernel} from the columns of unimodular $V$ corresponding to zero columns of $D$. Clearing denominators of a rational @{term:def:kernel-cokernel} @{term:def:based-module} may yield a proper sublattice. @prop:hyperbolic-summand-splits proves that $P$ is unimodular.
 
 The specified inclusion $\iota_S:S\to L$ and complementary inclusion $\iota_M:M\to L$ induce the forward isometry. Its inverse is $x\mapsto(x-\pi_M(x),\pi_M(x))$. A chosen @{term:def:saturation/primitive} integral embedding alone does not imply such a decomposition: $(1,1)$ in $\langle1,1\rangle$ is @{term:def:saturation/primitive}, while it and its perpendicular $(1,-1)$ span @{term:def:index} two.
 
@@ -82,19 +82,19 @@ For $e\in L$, the *divisibility* $\operatorname{div}(e)$ is the positive generat
 $$f=v-\frac{q(v)}2e,\qquad b(e,f)=1,\quad q(f)=0. \tag{4}$$
 This is integral precisely when $q(v)$ is even. In an @{term:def:even-lattice} every such $e$ has a partner.
 
-In an @{term:def:odd-lattice}, choose one Bézout solution $v_0$ and an integer basis $k_i$ of $\ker b(e,-)$. Every solution is $v_0+k$, and
+In an @{term:def:odd-lattice}, choose one Bézout solution $v_0$ and an integer @{term:def:based-module} $k_i$ of $\ker b(e,-)$. Every solution is $v_0+k$, and
 $$q(v_0+k)\equiv q(v_0)+q(k)\pmod2.$$
-The norm modulo two is additive, so an even-norm solution exists precisely when $q(v_0)$ is even or one of the $k_i$ has odd norm. The same calculation gives a partner of a supplied vector. It does not decide whether an unsupplied suitable $e$ exists.
+The @{term:not:lattice-basic-invariants} modulo two is additive, so an even-norm solution exists precisely when $q(v_0)$ is even or one of the $k_i$ has odd @{term:not:lattice-basic-invariants}. The same calculation gives a partner of a supplied vector. It does not decide whether an unsupplied suitable $e$ exists.
 
 ## Maximality over the integers {#sec-integral-hyperbolic-algorithm}
 
-The bounded searches of @sec-effective-integral-embedding-bounds give a finite existence decision for each $\operatorname{Emb}_{\bZ}(U^{\perp r},L)$ when the nondegenerate quotient has rank at least three. Search $r$ from the rational @{term:def:index} down to one. At the first nonempty embedding space, take its map $j$, then form (3) from its @{term:def:codomain-of-a-map/images}. If every space is empty, return the identity $L\to L$ as the index-zero splitting. Each search is finite, and @prop:hyperbolic-summand-splits turns a successful embedding into the required integral isometry. Searching in $L$ for every $r$ avoids an integral cancellation premise: a complement with no further $U$ need not certify that the first choice was maximal.
+The bounded searches of @sec-effective-integral-embedding-bounds give a finite existence decision for each $\operatorname{Emb}_{\bZ}(U^{\perp r},L)$ when the nondegenerate quotient has @{term:def:rank-of-free-module/rank} at least three. Search $r$ from the rational @{term:def:index} down to one. At the first nonempty embedding space, take its map $j$, then form (3) from its @{term:def:codomain-of-a-map/images}. If every space is empty, return the identity $L\to L$ as the index-zero splitting. Each search is finite, and @prop:hyperbolic-summand-splits turns a successful embedding into the required integral isometry. Searching in $L$ for every $r$ avoids an integral cancellation premise: a complement with no further $U$ need not certify that the first choice was maximal.
 
-Rank zero and one have @{term:def:index} zero. A nondegenerate rank-two integral form has @{term:def:index} one exactly when it is even and has determinant $-1$. Necessity follows from $H$. Conversely, the determinant makes the binary form indefinite and rationally isotropic. Clear denominators of a rational zero and divide by its coordinate gcd to get a @{term:def:saturation/primitive} integral isotropic $e$. Unimodularity makes $Ge$ @{term:def:saturation/primitive}, and (4) supplies an integral partner.
+@{term:def:rank-of-free-module/initial-rank} zero and one have @{term:def:index} zero. A nondegenerate rank-two integral form has @{term:def:index} one exactly when it is even and has determinant $-1$. Necessity follows from $H$. Conversely, the determinant makes the binary form indefinite and rationally @{term:def:isotropic-subspace/isotropic}. Clear denominators of a rational zero and divide by its coordinate gcd to get a @{term:def:saturation/primitive} integral @{term:def:isotropic-subspace/isotropic} $e$. Unimodularity makes $Ge$ @{term:def:saturation/primitive}, and (4) supplies an integral partner.
 
 For $L\cong U^{\perp r}\perp M$, the discriminant group of $L$ is that of $M$, so its minimum number of generators is at most $\operatorname{rank}(L)-2r$. If $2r=\operatorname{rank}(L)$, then $L$ is even.
 
-Genus equality is not a general isometry decision. Peters's [*Primitive lattices*, Theorem 2.3](https://www-fourier.ujf-grenoble.fr/~peters/Articles/PrimLats.pdf) gives a uniqueness range for an indefinite @{term:def:lattice/lattice} of rank $n$: discriminant length at most $n-2$ for @{term:def:even-lattice/plural} and at most $n-3$ for @{term:def:odd-lattice/plural}. Since $U^r$ is unimodular, a comparison with $U^r\perp M$ lies in that range when the @{term:def:lattice/lattice} is even and $r\ge1$, or odd and $r\ge2$. The odd $r=1$ case requires an actual embedding or isometry decision.
+Genus equality is not a general isometry decision. Peters's [*Primitive lattices*, Theorem 2.3](https://www-fourier.ujf-grenoble.fr/~peters/Articles/PrimLats.pdf) gives a uniqueness range for an indefinite @{term:def:lattice/lattice} of @{term:def:rank-of-free-module/rank} $n$: discriminant length at most $n-2$ for @{term:def:even-lattice/plural} and at most $n-3$ for @{term:def:odd-lattice/plural}. Since $U^r$ is unimodular, a comparison with $U^r\perp M$ lies in that range when the @{term:def:lattice/lattice} is even and $r\ge1$, or odd and $r\ge2$. The odd $r=1$ case requires an actual embedding or isometry decision.
 
 ::: {.example #ex:hyperbolic-indices title="Three base rings"}
 

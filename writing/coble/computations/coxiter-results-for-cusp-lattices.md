@@ -19,7 +19,7 @@ notes: |-
 
 For the folded @{term:def:coxeter-diagram} of each of the five Sterk cusps of $\fentwo$, CoxIter returns dimension $9$, non-cocompact with finite covolume, Euler characteristic $0$, and the following data.
 
-| Cusp | Nodes | Gram field | Vertices at $\infty$ | Signature line | $f$-vector |
+| Cusp | Nodes | Gram field | Vertices at $\infty$ | @{term:def:signature/initial-signature} line | $f$-vector |
 | --- | --- | --- | --- | --- | --- |
 | Sterk 1 | 12 | $\QQ$ | 9 | $9,1,2$ | $(23,114,288,462,504,378,192,63,12,1)$ |
 | Sterk 2 | 10 | $\QQ[\sqrt2]$ | 2 | $9,1,0$ | $(10,45,120,210,252,210,120,45,10,1)$ |
@@ -35,7 +35,7 @@ $$
 2.6246613781819533651112379994955986218 ,
 $$
 a Perron number that is neither a Pisot number nor a Salem number.
-At rank $9$ the Sterk 1 diagram has $4$ spherical subdiagrams of type $A_1 \oplus E_8$, each with @{term:def:weyl-group} of order $1393459200$.
+At @{term:def:coxeter-subdiagram/rank} $9$ the Sterk 1 diagram has $4$ spherical subdiagrams of type $A_1 \oplus E_8$, each with @{term:def:weyl-group} of order $1393459200$.
 :::
 
 ::: {.proposition #prop:aegs-coxeter-ray-counts title="Rays of the Coxeter fans and of the semifans"}
@@ -47,12 +47,12 @@ After removal of every @{term:def:coxeter-subdiagram} with a connected component
 :::
 
 ::: {.proof}
-Work in a fundamental chamber for $W(G^k)$ and then take diagram automorphism orbits.
-A ray on the isotropic boundary is cut out by a maximal parabolic diagram.
-For a positive ray the incident walls span a negative definite root system of corank one in the ambient @{term:def:lattice/lattice}.
+Work in a fundamental chamber for $W(G^k)$ and then take diagram automorphism @{term:def:group-orbit/orbits}.
+A ray on the @{term:def:isotropic-subspace/isotropic} boundary is cut out by a maximal parabolic diagram.
+For a positive ray the incident @{term:not:coxeter-polytope-faces/walls} span a negative definite root system of corank one in the ambient @{term:def:lattice/lattice}.
 These are the two parts of the enumeration of [@AEGS25, Lemma 5.2].
-On replacing the fan by the generalized Coxeter semifan, crossing irrelevant walls removes the rays whose diagram contains a whole connected component of irrelevant vertices.
-Applying [@AEGS25, Lemma 5.8] to these same orbit lists removes respectively
+On replacing the fan by the generalized Coxeter semifan, crossing irrelevant @{term:not:coxeter-polytope-faces/walls} removes the rays whose diagram contains a whole connected component of irrelevant vertices.
+Applying [@AEGS25, Lemma 5.8] to these same @{term:def:group-orbit/orbit} lists removes respectively
 $$
 (2,4),\quad(0,1),\quad(1,8),\quad(0,5),\quad(2,17)
 $$
@@ -63,7 +63,7 @@ Subtraction gives the stated pairs.
 ::: {.example #ex:sterk-one-ideal-vertex-orbits title="Ideal vertices of Sterk 1 modulo diagram symmetries"}
 
 An ideal vertex of the @{term:def:coxeter-polytope} of $G^1$ is a @{term:def:parabolic-subdiagram} (@cor:ideal-vertices-are-parabolic).
-The polytope has nine ideal vertices (@ex:coxiter-sterk-cusp-invariants), and by @prop:aegs-coxeter-ray-counts they form four orbits under $\operatorname{Aut}(G^1)$.
+The polytope has nine ideal vertices (@ex:coxiter-sterk-cusp-invariants), and by @prop:aegs-coxeter-ray-counts they form four @{term:def:group-orbit/orbits} under $\operatorname{Aut}(G^1)$.
 :::
 
 ## The 0-cusp lattices
@@ -85,9 +85,9 @@ The first is the Coble $0$-cusp @{term:def:lattice/lattice} and the other two ar
 
 ::: {.proof}
 
-By @thm:two-elementary-classification an @{term:def:definiteness/indefinite} even $2$-elementary @{term:def:lattice/lattice} is determined by its signature, $a$ and $\delta$, so it suffices to compute these invariants.
+By @thm:two-elementary-classification an @{term:def:definiteness/indefinite} even $2$-elementary @{term:def:lattice/lattice} is determined by its @{term:def:signature}, $a$ and $\delta$, so it suffices to compute these invariants.
 The types of $U(2)\oplus E_8(2)$ and $U\oplus E_8(2)$ are computed in @prop:sterk-cusp-quotients.
-The @{term:def:lattice/lattice} $\I_{1,8}$ is odd unimodular of rank $9$, so $\I_{1,8}(2)$ is even with discriminant group (@def:discriminant) $\tfrac12\I_{1,8}(2)/\I_{1,8}(2)\cong(\ZZ/2)^9$, and $a = 9$.
+The @{term:def:lattice/lattice} $\I_{1,8}$ is odd unimodular of @{term:def:rank-of-free-module/rank} $9$, so $\I_{1,8}(2)$ is even with discriminant group (@def:discriminant) $\tfrac12\I_{1,8}(2)/\I_{1,8}(2)\cong(\ZZ/2)^9$, and $a = 9$.
 Its quadratic form takes the value $\tfrac12 y^2$ on the class of $\tfrac12 y$, which is not in $\ZZ$ when $y^2$ is odd, so $\delta = 1$.
 The identification with the $0$-cusp @{term:def:lattice/lattices} is @thm:zero-cusp-chambers.
 :::
@@ -98,7 +98,7 @@ The identification with the $0$-cusp @{term:def:lattice/lattices} is @thm:zero-c
 
 The numbers of connected @{term:def:elliptic-subdiagram/elliptic-subdiagrams} of the folded Sterk diagrams, counted without any quotient by diagram symmetries, are:
 
-| Cusp | Elliptic subdiagrams | Node/rank range |
+| Cusp | Elliptic subdiagrams | Node/@{term:def:coxeter-subdiagram/rank} range |
 | --- | --- | --- |
 | Sterk 1 | 121 | 0-8 |
 | Sterk 2 | 65 | 0-9 |
@@ -107,5 +107,5 @@ The numbers of connected @{term:def:elliptic-subdiagram/elliptic-subdiagrams} of
 | Sterk 5 | 119 | 0-8 |
 
 The types that occur are the mixed-norm systems $A_n(2)$, $B_n(2)$, $D_n(2)$, $E_n(2)$ and $G_2$.
-At rank $8$ the Sterk 1 diagram has $4$ subdiagrams of type $A_8(2)$, $4$ of type $E_8(2)$ and $8$ of type $D_8(2)$.
+At @{term:def:coxeter-subdiagram/rank} $8$ the Sterk 1 diagram has $4$ subdiagrams of type $A_8(2)$, $4$ of type $E_8(2)$ and $8$ of type $D_8(2)$.
 :::

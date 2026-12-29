@@ -2,13 +2,13 @@
 
 ## Genus and integral gluing
 
-For a nondegenerate even symmetric $\ZZ$-lattice $L$, the finite quadratic form $q_L$ and ordered real signature determine its genus [@Nik80, Corollary 1.9.4]. They need not determine an individual isometry class. In the indefinite case, Nikulin's uniqueness and isometry-lifting criteria use rank, the lengths of the primary discriminant groups and the stated local conditions [@Nik80, Theorem 1.14.2]. Two-elementarity is not a hypothesis of that general theorem. In particular, adding $U$ to two even lattices of one genus gives the stable isometry proved in @lem:even-genus-hyperbolic-stability.
+For a nondegenerate even symmetric $\ZZ$-lattice $L$, the finite quadratic form $q_L$ and ordered real @{term:def:signature} determine its genus [@Nik80, Corollary 1.9.4]. They need not determine an individual isometry class. In the indefinite case, Nikulin's uniqueness and isometry-lifting criteria use @{term:def:rank-of-free-module/rank}, the lengths of the primary discriminant groups and the stated local conditions [@Nik80, Theorem 1.14.2]. Two-elementarity is not a hypothesis of that general theorem. In particular, adding $U$ to two even lattices of one genus gives the stable isometry proved in @lem:even-genus-hyperbolic-stability.
 
-For an even overlattice $P\subset L\subset P^\#$ the gluing datum is the embedded isotropic subgroup $H=L/P\subset A_P$ and
+For an even overlattice $P\subset L\subset P^\#$ the gluing datum is the embedded @{term:def:discriminant/isotropic-subgroup} $H=L/P\subset A_P$ and
 $$
 q_L=H^\perp/H.
 $$
-This is @thm:nikulin-gluing [@Nik80, Proposition 1.4.1]. Its automorphism consequence also depends on the embedding: an isometry of $P$ extends to $L$ precisely when its induced action preserves $H$. Indeed it acts on $P^\#$, and $L$ is the inverse image of $H$ under $P^\#\to A_P$. This proves both implications. For $P=S\perp T$, restrictions to $S,T$ must preserve the graph of the glue; merely knowing that the two abstract discriminant groups are isomorphic does not prove extension.
+This is @thm:nikulin-gluing [@Nik80, Proposition 1.4.1]. Its automorphism consequence also depends on the embedding: an isometry of $P$ extends to $L$ precisely when its induced action @{term:def:group-orbit/preserves} $H$. Indeed it acts on $P^\#$, and $L$ is the inverse image of $H$ under $P^\#\to A_P$. This proves both implications. For $P=S\perp T$, restrictions to $S,T$ must preserve the graph of the glue; merely knowing that the two abstract discriminant groups are isomorphic does not prove extension.
 
 The two primitive embeddings with their orthogonal complements in @ex:primitive-glue-discriminant-loss have the same pieces and abstract glue @{term:def:group/group} but nonisomorphic glued discriminant groups.
 
@@ -16,32 +16,32 @@ The nonsymmetric [domain]{.other-sense} requires a separate construction. Its le
 
 ## Orbit reduction and the group acting
 
-For a fixed subgroup of an integral orthogonal group, a root vector, its unoriented line, an isotropic plane, a line-plane flag and a chamber can have different stabilizers. Reduction to a finite discriminant action requires both an integral lifting theorem and control of the @{term:def:injective-map/fibres} of reduction. A finite orbit count alone supplies neither.
+For a fixed subgroup of an integral orthogonal group, a root vector, its unoriented line, an @{term:def:isotropic-subspace/isotropic} plane, a line-plane flag and a chamber can have different @{term:def:group-orbit/stabilizers}. Reduction to a finite discriminant action requires both an integral lifting theorem and control of the @{term:def:injective-map/fibres} of reduction. A finite @{term:def:group-orbit/orbit} count alone supplies neither.
 
 ::: {.lemma #lem:orbit-transport-under-integral-identification title="Transport by an integral similarity"}
 Let $\phi:L\to L'$ be an @{term:def:isomorphism-of-objects/isomorphism} of free integral modules, with pairings related by a fixed nonzero rational scalar:
 $$
 b'(\phi x,\phi y)=c\,b(x,y).
 $$
-Then conjugation by $\phi$ identifies $O(L)$ with $O(L')$ and transports @{term:def:saturation/primitive} isotropic lines, planes and flags, their incidence and stabilizers. For a chosen subgroup $\Gamma\le O(L)$ the transported @{term:def:group/group} is exactly $\phi\Gamma\phi^{-1}$.
+Then conjugation by $\phi$ identifies $O(L)$ with $O(L')$ and transports @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines, planes and flags, their incidence and @{term:def:group-orbit/stabilizers}. For a chosen subgroup $\Gamma\le O(L)$ the transported @{term:def:group/group} is exactly $\phi\Gamma\phi^{-1}$.
 :::
 
 ::: {.proof}
-The scalar cancels in the isometry equation, so conjugation and its inverse give the @{term:def:group/group} @{term:def:isomorphism-of-objects/isomorphism}. An integral module @{term:def:isomorphism-of-objects/isomorphism} preserves saturation and therefore primitivity; the scalar preserves the zero-pairing equations and incidence. The equality of stabilizers follows by applying $\phi$ to the equation defining each fixed submodule or flag.
+The scalar cancels in the isometry equation, so conjugation and its inverse give the @{term:def:group/group} @{term:def:isomorphism-of-objects/isomorphism}. An integral module @{term:def:isomorphism-of-objects/isomorphism} [preserves]{.other-sense} saturation and therefore primitivity; the scalar @{term:def:group-orbit/preserves} the zero-pairing equations and incidence. The equality of @{term:def:group-orbit/stabilizers} follows by applying $\phi$ to the equation defining each fixed submodule or flag.
 :::
 
 The nodal Enriques application is @prop:nodal-two-elementary-arithmetic-model. Although $T_\Nod$ has discriminant group $\ZZ/4\oplus(\ZZ/2)^8$ and is not two-elementary, the exact scaled dual model identifies its full integral orthogonal group with that of the specified two-elementary @{term:def:lattice/lattice}. The integral intertwiner between the two displayed embeddings is @prop:nodal-embedding-forms. The corresponding universal monodromy and stable-boundary comparisons are @qst:nodal-family-period-comparison and @qst:nodal-ksba-comparison.
 
-The Coble cusp calculations distinguish the finite discriminant @{term:def:codomain-of-a-map/image}, its integral linear parabolic preimage, and the integral unipotent @{term:def:kernel-cokernel}. The exact stable parabolic @{term:def:codomain-of-a-map/image} is @prop:stable-parabolic-image. The chamber and root-orbit counts depend on which of these @{term:def:group/groups} acts. The effectiveness of the corresponding walls in stable limits is a geometric comparison.
+The Coble cusp calculations distinguish the finite discriminant @{term:def:codomain-of-a-map/image}, its integral linear parabolic preimage, and the integral unipotent @{term:def:kernel-cokernel}. The exact stable parabolic @{term:def:codomain-of-a-map/image} is @prop:stable-parabolic-image. The chamber and root-orbit counts depend on which of these @{term:def:group/groups} acts. The effectiveness of the corresponding @{term:not:coxeter-polytope-faces/walls} in stable limits is a geometric comparison.
 
 ## Isometry classes, Grothendieck groups and higher forms
 
 | Construction | What it retains | Comparison |
 |:---|:---|:---|
-| Isometry groupoid of one integral genus | Every class and its automorphism group | @cons:adelic-gluing-genus gives the double-coset groupoid and stabilizers. Its mass is not a group-completed class. |
+| Isometry groupoid of one integral genus | Every class and its automorphism group | @cons:adelic-gluing-genus gives the double-coset groupoid and @{term:def:group-orbit/stabilizers}. Its mass is not a group-completed class. |
 | Orthogonal-sum @{term:def:group/group} completion | Stable additive classes | @prop:integral-form-monoidal-k0 gives the integral even @{term:def:group/group}. Local genera can merge after stabilization by @ex:integral-form-group-completion-loses-genus. |
-| Rational orthogonal squares | Rational symmetric forms under orthogonal sum | @prop:lattice-squares-rationalization-index computes the @{term:def:group/group} and integral @{term:def:index} defect. |
-| Integral orthogonal squares, with either arbitrary or @{term:def:saturation/primitive} arrows | Rational form class and exact determinant valuations | @thm:integral-lattice-squares-k0 computes the zeroth @{term:def:group/group}. Primitive embeddings with embedded discriminant glue are the subject of @qst:lattice-scissors-squares. |
+| Rational @{term:def:orthogonal-complement/orthogonal} squares | Rational symmetric forms under orthogonal sum | @prop:lattice-squares-rationalization-index computes the @{term:def:group/group} and integral @{term:def:index} defect. |
+| Integral @{term:def:orthogonal-complement/orthogonal} squares, with either arbitrary or @{term:def:saturation/primitive} arrows | Rational form class and exact determinant valuations | @thm:integral-lattice-squares-k0 computes the zeroth @{term:def:group/group}. Primitive embeddings with embedded discriminant glue are the subject of @qst:lattice-scissors-squares. |
 | Local Jordan data | Intrinsic graded forms; a chosen splitting is extra data | @prop:canonical-jordan-graded-functor and @thm:jordan-finite-congruence-higher prove the finite-congruence comparison. The discrete integral higher comparison is @qst:jordan-higher-gw. |
 | Adelic form descent | Compatible rational and completed integral forms | @thm:adelic-form-groupoid-descent proves groupoid descent. @thm:adelic-form-spectral-pi0 proves the nonpositive spectral comparison over $\ZZ$; the positive-degree and general-number-ring comparisons are @qst:adelic-descent-nonunimodular-forms. |
 | Witt quotient | The specified metabolic equivalence relation | @thm:witt-group-of-z concerns symmetric unimodular forms. The nonsymmetric @{term:def:group/group} retains the infinite elementary-two quotient of @prop:bilinear-witt-asymmetry-quotient. |
@@ -59,6 +59,6 @@ The zero functor gives a functor from @{term:def:lattice/lattice} groupoids to a
 | Mapping and truncation | @prop:completion-is-not-mapping-core distinguishes groupoid completion from the core. @qst:higher-arrow-and-truncation-model asks for the unbounded arrow construction and truncation adjunctions. |
 | Higher family classification | @prop:no-full-slice-cocartesian-classifier excludes the full slice; @thm:strong-cocartesian-classifier gives the finite-dimensional strong classifier. @qst:unbounded-higher-family-classifier asks for a compatible unbounded universal family. |
 | Minimal resolutions | @thm:minimal-free-resolution-existence-splitting gives the Noetherian finite-generation result. @ex:minimal-resolution-nonexistence-idempotent-maximal-ideal disproves existence over an arbitrary local ring. |
-| Nonsymmetric Witt theory | @prop:bilinear-witt-asymmetry-quotient distinguishes the nonsymmetric @{term:def:group/group} from symmetric signature theory. |
-| Mixed free and torsion isotropic objects | @qst:mixed-isotropic-lines asks for formed-module flags and their discriminant-reduction maps with specified value modules, sources and decorations. |
+| Nonsymmetric Witt theory | @prop:bilinear-witt-asymmetry-quotient distinguishes the nonsymmetric @{term:def:group/group} from symmetric @{term:def:signature} theory. |
+| Mixed free and torsion @{term:def:isotropic-subspace/isotropic} objects | @qst:mixed-isotropic-lines asks for formed-module flags and their discriminant-reduction maps with specified value modules, sources and decorations. |
 | Dolgachev–Zhang classification | @qst:coble-negative-curves-finite states the finite-automorphism negative-curve theorem for reduced-boundary K3-type Coble surfaces and the classification questions for the other Coble [domains]{.other-sense}. |

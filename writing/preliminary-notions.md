@@ -28,7 +28,7 @@ For $s\in S$ take $S'=\Spec\kappa(s)$ to obtain the @{term:def:base-scheme/fibre
 :::
 
 ::: {.definition #def:flat-morphism title="Flatness over a base" defines="flat morphism; flat"}
-Let $f\colon X\to S$ be a @{term:def:cells/morphism} of schemes. A quasi-coherent sheaf $\mathcal F$ on $X$ is @{term:def:flat-morphism/flat} over $S$ if, for each $x\in X$, tensoring with $\mathcal F_x$ over $\mathcal O_{S,f(x)}$ preserves injections. The map $f$ is a @{term:def:flat-morphism} if $\mathcal O_X$ has this property [@stacks-01U3]. For a @{term:def:cells/morphism} of algebraic spaces, test flatness on étale charts of the source and target [@stacks-03MK].
+Let $f\colon X\to S$ be a @{term:def:cells/morphism} of schemes. A quasi-coherent sheaf $\mathcal F$ on $X$ is @{term:def:flat-morphism/flat} over $S$ if, for each $x\in X$, tensoring with $\mathcal F_x$ over $\mathcal O_{S,f(x)}$ [preserves]{.other-sense} injections. The map $f$ is a @{term:def:flat-morphism} if $\mathcal O_X$ has this property [@stacks-01U3]. For a @{term:def:cells/morphism} of algebraic spaces, test flatness on étale charts of the source and target [@stacks-03MK].
 :::
 
 ::: {.definition #def:finite-presentation-of-morphism title="Finite presentation over a base" defines="finite presentation; locally of finite presentation; finitely presented"}
@@ -47,9 +47,9 @@ Let $k$ be an algebraically closed field (@def:algebraically-closed-field). A @{
 If $X$ is a quasi-projective variety (@def:projective-variety) and $Y\subset X$ is an irreducible locally closed subset (@def:locally-closed-subset), then $Y$ with the induced structure is a @{term:def:closed-subvariety/subvariety} of $X$ [@Har77, Chapter I, Ex. 3.10]. It is a @{term:def:closed-subvariety} if $Y$ is a closed subset (@def:closed-subset) of $X$. For a closed subset $Y$ of a scheme $X$, the smallest of the closed subscheme (@def:closed-subscheme) structures on $Y$ is the @{term:def:closed-subvariety/reduced-induced-closed-subscheme-structure}, as in [@Har77, Chapter II, Example 3.2.6].
 :::
 
-::: {.definition #def:finite-locally-free-module title="Locally free and finite locally free module" defines="finite locally free module; finite locally free; locally free module; locally free sheaf; locally free; invertible sheaf; invertible; rank; fiber; fibers; fibre"}
+::: {.definition #def:finite-locally-free-module title="Locally free and finite locally free module" defines="finite locally free module; finite locally free; locally free module; locally free sheaf; locally free; invertible sheaf; invertible; rank; fiber; fibers; fibre; ranks"}
 Let $(X,\mathcal O_X)$ be a ringed space and let $\mathcal F$ be a sheaf of $\mathcal O_X$-modules. Then $\mathcal F$ is @{term:def:finite-locally-free-module/locally-free} if for every point $x\in X$ there exist a set $I$ and an open neighbourhood $x\in U\subset X$ such that $\mathcal F|_U$ is isomorphic to $\bigoplus_{i\in I}\mathcal O_X|_U$ as an $\mathcal O_X|_U$-module. It is @{term:def:finite-locally-free-module/finite-locally-free} if the [index]{.other-sense} sets $I$ can be chosen finite [@The25, Definition 17.14.1, Tag 01C6].
-For a locally free $\mathcal O_X$-module on a scheme, the @{term:def:finite-locally-free-module/rank} at $x$ is the dimension of its @{term:def:base-scheme/fibre} over $\kappa(x)$. This is the size of a local basis at $x$. A locally free module of rank one is an @{term:def:finite-locally-free-module/invertible-sheaf} or line bundle.
+For a locally free $\mathcal O_X$-module on a scheme, the @{term:def:finite-locally-free-module/rank} at $x$ is the dimension of its @{term:def:base-scheme/fibre} over $\kappa(x)$. This is the size of a local @{term:def:based-module} at $x$. A locally free module of @{term:def:finite-locally-free-module/rank} one is an @{term:def:finite-locally-free-module/invertible-sheaf} or line bundle.
 :::
 
 ::: {.definition #def:ample-line-bundle title="Ample and relatively ample line bundles" defines="ample; relatively ample; very ample; ample line bundle; ample class"}

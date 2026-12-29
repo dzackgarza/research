@@ -29,7 +29,7 @@ Here $*$ on quaternionic matrices is quaternionic conjugate transpose. Under the
 \operatorname{Sp}(2(p+q),\mathbb C)\cap\operatorname U(2p,2q),
 \end{align*}
 
-with the Hermitian form represented by $\operatorname{diag}(I_{p,q},I_{p,q})$ in the corresponding basis. The compact @{term:def:group/group} $\operatorname{Sp}(n)$ is also denoted $\operatorname{USp}(2n)$; the notation $\operatorname{USp}_n$ counts quaternionic dimension.
+with the Hermitian form represented by $\operatorname{diag}(I_{p,q},I_{p,q})$ in the corresponding @{term:def:based-module}. The compact @{term:def:group/group} $\operatorname{Sp}(n)$ is also denoted $\operatorname{USp}(2n)$; the notation $\operatorname{USp}_n$ counts quaternionic dimension.
 
 :::{.definition #def:hsd-quaternionic-real-forms title="Quaternionic real forms" defines="$\operatorname{SU}^*(2n)$; so-star-2n|$\operatorname{SO}^*(2n)$"}
 Let $\jmath(z)=J_n\bar z$ on $\mathbb C^{2n}$. Define the @{term:def:group/groups} @{term:def:hsd-quaternionic-real-forms} and @{term:def:hsd-quaternionic-real-forms/so-star-2n} by
@@ -39,7 +39,7 @@ Let $\jmath(z)=J_n\bar z$ on $\mathbb C^{2n}$. Define the @{term:def:group/group
 \operatorname{SO}^*(2n)&=\{g\in\operatorname{SL}(2n,\mathbb C):g^{\mathsf t}g=I_{2n},\ g^*J_ng=J_n\}.
 \end{align*}
 
-The first @{term:def:group/group} is $\operatorname{SL}(n,\mathbb H)$, with determinant understood via its complex representation. The second preserves a complex symmetric form (@def:form-axioms) and a skew-Hermitian form [@Hel01, §X.2].
+The first @{term:def:group/group} is $\operatorname{SL}(n,\mathbb H)$, with determinant understood via its complex representation. The second @{term:def:form-categories/preserves} a complex symmetric form (@def:form-axioms) and a skew-Hermitian form [@Hel01, §X.2].
 :::
 
 :::{.remark #rmk:hsd-quaternionic-orthogonal title="Quaternionic orthogonal notation"}
@@ -52,7 +52,7 @@ $\tau(a+bi+cj+dk)=a+bi-cj+dk$ is an anti-involution. It satisfies $\tau(q)=j^{-1
 g^*(jI_n)g=jI_n.
 \end{align*}
 
-This is the quaternionic skew-Hermitian description of $\operatorname{SO}^*(2n)$, sometimes written $\operatorname{SO}(n,\mathbb H)$. It is distinct from $\operatorname{Sp}(n)$, which preserves a quaternionic Hermitian form.
+This is the quaternionic skew-Hermitian description of $\operatorname{SO}^*(2n)$, sometimes written $\operatorname{SO}(n,\mathbb H)$. It is distinct from $\operatorname{Sp}(n)$, which @{term:def:group-orbit/preserves} a quaternionic Hermitian form.
 :::
 
 Write $G^0$ for the identity component of a real Lie group. For block diagonal @{term:def:group/groups}, $S(G_1\times G_2)$ means the subgroup with product of determinants equal to one.
@@ -123,7 +123,7 @@ Adding an orientation (@def:free-module-orientation) gives $\operatorname{Gr}_k^
 &\cong\frac{\operatorname O(p,q)}{\operatorname{SO}(k)\times\operatorname O(p-k,q)}.
 \end{align*}
 
-In particular, the stabilizer (@def:group-orbit) of the standard maximal positive subspace $\mathbb R^p\oplus0$ is $\operatorname O(p)\times\operatorname O(q)$. For $p,q>0$, the oriented maximal positive Grassmannian has two components, each isomorphic to
+In particular, the @{term:def:group-orbit/stabilizer} of the standard maximal positive subspace $\mathbb R^p\oplus0$ is $\operatorname O(p)\times\operatorname O(q)$. For $p,q>0$, the oriented maximal positive Grassmannian has two components, each isomorphic to
 
 \begin{align*}
 \frac{\operatorname{SO}^0(p,q)}{\operatorname{SO}(p)\times\operatorname{SO}(q)}.
@@ -151,7 +151,7 @@ For a nondegenerate (@def:polarization) symmetric form (@def:form-axioms) $b$ on
 :::
 
 :::{.example #ex:hsd-isotropic-models title="Compact models for isotropic Grassmannians"}
-Choose a positive compatible complex structure on $(\mathbb R^{2n},\omega)$. A real isotropic $k$-frame is unitary after orthonormalization, and its stabilizer gives
+Choose a positive compatible complex structure on $(\mathbb R^{2n},\omega)$. A real @{term:def:isotropic-subspace/isotropic} $k$-frame is unitary after orthonormalization, and its @{term:def:group-orbit/stabilizer} gives
 
 \begin{align*}
 \operatorname{SGr}_k(\mathbb R^{2n},\omega)
@@ -161,9 +161,9 @@ Choose a positive compatible complex structure on $(\mathbb R^{2n},\omega)$. A r
 &\cong\operatorname{Sp}(n)/\operatorname U(n).
 \end{align*}
 
-In the complex case, extend an orthonormal basis of a Lagrangian using the standard quaternionic structure to obtain a symplectic unitary basis; its stabilizer is $\operatorname U(n)$.
+In the complex case, extend an orthonormal basis of a Lagrangian using the standard quaternionic structure to obtain a symplectic unitary @{term:def:based-module}; its @{term:def:group-orbit/stabilizer} is $\operatorname U(n)$.
 
-For real signature $(p,q)$ and $k\leq\min(p,q)$, an isotropic plane is the graph of an isometry between $k$-planes in the positive and negative factors. Consequently
+For real @{term:def:signature} $(p,q)$ and $k\leq\min(p,q)$, an @{term:def:isotropic-subspace/isotropic} plane is the graph of an isometry between $k$-planes in the positive and negative factors. Consequently
 
 \begin{align*}
 \operatorname{OGr}_k(\mathbb R^{p,q})
@@ -178,17 +178,17 @@ For the complexification of a positive real quadratic space,
 &\cong\frac{\operatorname O(N)}{\operatorname U(k)\times\operatorname O(N-2k)}.
 \end{align*}
 
-Indeed, a complex isotropic $k$-plane determines an orthogonal complex structure on its underlying real $2k$-plane, and conversely its $i$-eigenspace recovers the isotropic plane. For $N=2n$, this gives $\operatorname O(2n)/\operatorname U(n)$, with two components $\operatorname{SO}(2n)/\operatorname U(n)$. Changing the complex quadratic form to the split matrix $D_n$ gives an isomorphic variety.
+Indeed, a complex @{term:def:isotropic-subspace/isotropic} $k$-plane determines an @{term:def:orthogonal-complement/orthogonal} complex structure on its underlying real $2k$-plane, and conversely its $i$-eigenspace recovers the @{term:def:isotropic-subspace/isotropic} plane. For $N=2n$, this gives $\operatorname O(2n)/\operatorname U(n)$, with two components $\operatorname{SO}(2n)/\operatorname U(n)$. Changing the complex quadratic form to the split matrix $D_n$ gives an isomorphic variety.
 :::
 
 :::{.remark #rmk:hsd-structures-versus-subspaces title="Spaces of compatible structures"}
-- Orthogonal complex structures on $\mathbb R^{2n}$ form $\operatorname O(2n)/\operatorname U(n)$.
-- Quaternionic-linear orthogonal complex structures on $\mathbb H^n$ form $\operatorname{Sp}(n)/\operatorname U(n)$: conjugate left multiplication by $i$, whose centralizer is $\operatorname U(n)$.
+- @{term:def:orthogonal-complement/initial-orthogonal} complex structures on $\mathbb R^{2n}$ form $\operatorname O(2n)/\operatorname U(n)$.
+- Quaternionic-linear @{term:def:orthogonal-complement/orthogonal} complex structures on $\mathbb H^n$ form $\operatorname{Sp}(n)/\operatorname U(n)$: conjugate left multiplication by $i$, whose centralizer is $\operatorname U(n)$.
 - Conjugate-linear isometric @{term:def:endomorphism-monoid/involutions} on $\mathbb C^n$ form $\operatorname U(n)/\operatorname O(n)$. Their fixed real subspaces are Lagrangian for the imaginary part of the Hermitian form.
 - Conjugate-linear isometries $Q$ on $\mathbb C^{2n}$ with $Q^2=-1$ form $\operatorname U(2n)/\operatorname{Sp}(n)$; these are compatible quaternionic structures.
 - Positive $\omega$-compatible complex structures on $\mathbb R^{2n}$ form $\operatorname{Sp}(2n,\mathbb R)/\operatorname U(n)$, as in @sec-hsd-siegel.
 
-Each quotient follows by taking an orthonormal basis adapted to the structure and computing its stabilizer. In particular, a quaternionic Hermitian vector space needs a specified additional form before an isotropic Grassmannian is defined.
+Each quotient follows by taking an orthonormal basis adapted to the structure and computing its @{term:def:group-orbit/stabilizer}. In particular, a quaternionic Hermitian vector space needs a specified additional form before an @{term:def:isotropic-subspace/isotropic} Grassmannian is defined.
 :::
 
 :::{.example #ex:hsd-split-isotropics title="Split Hermitian and skew-Hermitian forms"}
@@ -200,12 +200,12 @@ For $k=\mathbb R,\mathbb C,\mathbb H$, put $U_k(n)=\operatorname O(n),\operatorn
 
 After diagonalizing the form to $I_{n,n}$, every such subspace is the graph of an isometry $k^n\to k^n$.
 
-The maximal quaternionic isotropic $n$-planes for the skew-Hermitian form $b(x,y)=x^*J_ny$ on $\mathbb H^{2n}$ form $\operatorname U(2n)/\operatorname{Sp}(n)$. To see the stabilizer, regard $J_n$ as an orthogonal quaternionic-linear complex structure. An isotropic plane $W$ has $J_nW=W^\perp$. Orthonormal bases of $W$ and $J_nW$ identify any two such decompositions; transformations commuting with $J_n$ form $\operatorname U(2n)$, and those fixing $W$ form $\operatorname{Sp}(n)$.
+The maximal quaternionic @{term:def:isotropic-subspace/isotropic} $n$-planes for the skew-Hermitian form $b(x,y)=x^*J_ny$ on $\mathbb H^{2n}$ form $\operatorname U(2n)/\operatorname{Sp}(n)$. To see the @{term:def:group-orbit/stabilizer}, regard $J_n$ as an @{term:def:orthogonal-complement/orthogonal} quaternionic-linear complex structure. An @{term:def:isotropic-subspace/isotropic} plane $W$ has $J_nW=W^\perp$. Orthonormal bases of $W$ and $J_nW$ identify any two such decompositions; transformations commuting with $J_n$ form $\operatorname U(2n)$, and those fixing $W$ form $\operatorname{Sp}(n)$.
 :::
 
 ## Matrix spaces and symmetric pairs {#sec-hsd-matrices}
 
-Let $\operatorname{Sym}_n(\mathbb R)=\{A:A^{\mathsf t}=A\}$ and $\operatorname{Herm}_n(\mathbb C)=\{A:A^*=A\}$. A superscript $+$ denotes the positive-definite cone, and a subscript $1$ imposes determinant one. These cones parametrize positive inner products in a chosen basis. The maps $g\mapsto gg^{\mathsf t}$ and $g\mapsto gg^*$ give
+Let $\operatorname{Sym}_n(\mathbb R)=\{A:A^{\mathsf t}=A\}$ and $\operatorname{Herm}_n(\mathbb C)=\{A:A^*=A\}$. A superscript $+$ denotes the positive-definite @{term:def:closed-cone/cone}, and a subscript $1$ imposes determinant one. These @{term:def:closed-cone/cones} parametrize positive inner products in a chosen @{term:def:based-module}. The maps $g\mapsto gg^{\mathsf t}$ and $g\mapsto gg^*$ give
 
 \begin{align*}
 \operatorname{Sym}_n^+(\mathbb R)&\cong\operatorname{GL}(n,\mathbb R)/\operatorname O(n),&
@@ -214,7 +214,7 @@ Let $\operatorname{Sym}_n(\mathbb R)=\{A:A^{\mathsf t}=A\}$ and $\operatorname{H
 \operatorname{Herm}_{n,1}^+(\mathbb C)&\cong\operatorname{SL}(n,\mathbb C)/\operatorname{SU}(n).
 \end{align*}
 
-Surjectivity follows from the positive square root; the displayed compact @{term:def:group/groups} are the stabilizers of $I_n$. Here positivity includes symmetry or Hermitian symmetry. The real dimension of $\operatorname{Sym}_{n,1}^+(\mathbb R)$ is $n(n+1)/2-1$: symmetric matrices have $n(n+1)/2$ independent entries, and the derivative of determinant at $I_n$ is the nonzero trace functional.
+Surjectivity follows from the positive square root; the displayed compact @{term:def:group/groups} are the @{term:def:group-orbit/stabilizers} of $I_n$. Here positivity includes symmetry or Hermitian symmetry. The real dimension of $\operatorname{Sym}_{n,1}^+(\mathbb R)$ is $n(n+1)/2-1$: symmetric matrices have $n(n+1)/2$ independent entries, and the derivative of determinant at $I_n$ is the nonzero trace functional.
 
 :::{.example #ex:hsd-classical-pairs title="Classical symmetric pairs"}
 The classical compact/noncompact pairs are [@Hel01, §X.6, Table V]:
@@ -250,13 +250,13 @@ The positive orthogonal complement identifies negative lines with maximal positi
 \mathbb H_{\mathbb H}^n&\cong\operatorname{Sp}(n,1)/(\operatorname{Sp}(n)\times\operatorname{Sp}(1)).
 \end{align*}
 
-The real model also identifies with either component of $\operatorname{Gr}^{+,\mathrm{or}}_n(\mathbb R^{n,1})$. The group action is transitive by an orthonormal basis calculation, with the displayed stabilizers.
+The real model also identifies with either component of $\operatorname{Gr}^{+,\mathrm{or}}_n(\mathbb R^{n,1})$. The group action is transitive by an orthonormal basis calculation, with the displayed @{term:def:group-orbit/stabilizers}.
 :::
 
 :::{.remark #rmk:hsd-hyperboloid title="The hyperboloid"}
 Start instead with $\mathbb R^{1,n}$ and $q(x)=x_0^2-\sum_{j=1}^nx_j^2$. The locus $q(x)=1$ is $H^+\sqcup H^-$, where $H^+$ is the sheet $x_0>0$. At $x\in H^+$, $T_xH^+=x^\perp$ is negative definite, so the hyperbolic metric is $-q|_{T_xH^+}$. Sending $x$ to its positive line identifies $H^+$ with $\mathbb H_{\mathbb R}^n$ after reversing the sign of the form.
 
-The full isometry @{term:def:group/group} is the sheet-preserving subgroup $\operatorname O^{\mathrm{sheet}}(1,n)$, isomorphic to $\operatorname{PO}(1,n)$: in each pair $\{g,-g\}$ exactly one preserves $H^+$. Thus the hyperboloid has dimension $n$.
+The full isometry @{term:def:group/group} is the sheet-preserving subgroup $\operatorname O^{\mathrm{sheet}}(1,n)$, isomorphic to $\operatorname{PO}(1,n)$: in each pair $\{g,-g\}$ exactly one @{term:def:group-orbit/preserves} $H^+$. Thus the hyperboloid has dimension $n$.
 
 ![The two sheets of the hyperboloid $q=-1$ in the opposite-sign convention of $\mathbb R^{2,1}$.](/rendered/fig_hyperbolic_quadric.png){#fig-hyperbolic-two-sheets}
 
@@ -271,7 +271,7 @@ $$
 $$
 The hyperboloid equation gives $\lVert\phi(x)\rVert<1$ and verifies the
 inverse formula. In this model geodesics are diameters or circular arcs
-orthogonal to $\partial B^n$. Central projection $x\mapsto(x_1,\ldots,x_n)/x_0$
+@{term:def:orthogonal-complement/orthogonal} to $\partial B^n$. Central projection $x\mapsto(x_1,\ldots,x_n)/x_0$
 instead gives the projective (Klein) ball model; it is not the Poincaré
 projection.
 :::

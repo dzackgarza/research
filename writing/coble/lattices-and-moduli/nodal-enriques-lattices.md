@@ -14,11 +14,11 @@ $$
 S_{\En}=U(2)\perp E_8(2)\longrightarrow
 U\perp\langle-4\rangle\perp E_8(2),
 $$
-take bases $e,f$ of $U(2)$, $\widetilde e,\widetilde f$ of $U$, and $h^2=-4$ orthogonal to $U$. One presentation sends
+take bases $e,f$ of $U(2)$, $\widetilde e,\widetilde f$ of $U$, and $h^2=-4$ @{term:def:orthogonal-complement/orthogonal} to $U$. One presentation sends
 $$
 e\longmapsto2\widetilde f+\widetilde e+h,\qquad
 f\longmapsto\widetilde e
 $$
-and fixes $E_8(2)$. Both @{term:def:codomain-of-a-map/images} are isotropic and their pairing is two. Their coordinate matrix in the basis $(\widetilde e,\widetilde f,h)$ has a $2\times2$ minor equal to $-1$, so its @{term:def:codomain-of-a-map/image} is @{term:def:saturation/primitive}. Exchanging $e,f$ in the source and $\widetilde e,\widetilde f$ in the target gives the second presentation; this is the explicit intertwiner of @prop:nodal-embedding-forms [@CDL25, Definition 5.6.3, p. 561].
+and fixes $E_8(2)$. Both @{term:def:codomain-of-a-map/images} are @{term:def:isotropic-subspace/isotropic} and their pairing is two. Their coordinate matrix in the @{term:def:based-module} $(\widetilde e,\widetilde f,h)$ has a $2\times2$ minor equal to $-1$, so its @{term:def:codomain-of-a-map/image} is @{term:def:saturation/primitive}. Exchanging $e,f$ in the source and $\widetilde e,\widetilde f$ in the target gives the second presentation; this is the explicit intertwiner of @prop:nodal-embedding-forms [@CDL25, Definition 5.6.3, p. 561].
 
 For the corresponding nodal-surface, chosen-curve and polarized functors, the injectivity of the geometric @{term:def:cells/morphisms} and the equivalence of their stacks remain open (@qst:nodal-family-period-comparison).

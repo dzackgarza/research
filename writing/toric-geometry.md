@@ -6,13 +6,13 @@ unit: method
 
 ## Affine semigroup charts
 
-All cones in a fan below are rational and strongly convex.
+All @{term:def:closed-cone/cones} in a fan below are rational and strongly convex.
 
 ::: {.definition #def:toric-lattice title="Lattices in toric geometry" defines="lattice; dual lattice; dual; lattices"}
-In toric geometry a @{term:def:toric-lattice} is a free abelian @{term:def:group/group} $N\simeq\mathbb Z^n$ of finite rank. Its @{term:def:toric-lattice/dual-lattice} is $M=\operatorname{Hom}(N,\mathbb Z)$, with the pairing $\langle\ ,\ \rangle:M\times N\to\mathbb Z$.
+In toric geometry a @{term:def:toric-lattice} is a free abelian @{term:def:group/group} $N\simeq\mathbb Z^n$ of finite @{term:def:rank-of-free-module/rank}. Its @{term:def:toric-lattice/dual-lattice} is $M=\operatorname{Hom}(N,\mathbb Z)$, with the pairing $\langle\ ,\ \rangle:M\times N\to\mathbb Z$.
 :::
 
-For a rational polyhedral cone $\sigma\subset N_{\mathbb R}$, put
+For a rational polyhedral @{term:def:closed-cone/cone} $\sigma\subset N_{\mathbb R}$, put
 $$
 \sigma^\vee=\{m\in M_{\mathbb R}:\langle m,u\rangle\geq0\text{ for all }u\in\sigma\},
 \qquad S_\sigma=\sigma^\vee\cap M,
@@ -21,20 +21,20 @@ $$
 Gordan's lemma makes $S_\sigma$ @{term:def:module-subcategories}. The monomial $\chi^m$ corresponds to $m\in S_\sigma$, with $\chi^m\chi^{m'}=\chi^{m+m'}$ [@Ful93, §1.2, Prop. 1; @CLS11, Prop. 1.2.17 and Thm. 1.2.18]. A face $\tau=\sigma\cap m^\perp$, with $m\in S_\sigma$, gives the open immersion $U_\tau\simeq (U_\sigma)_{\chi^m}\hookrightarrow U_\sigma$. For a fan $\Sigma$, glue its $U_\sigma$ along these face opens. The result $X_\Sigma$ is a normal toric variety, and its dense torus is $\operatorname{Spec}\mathbb C[M]$ [@Ful93, §1.4 and §2.1].
 
 ::: {.definition #def:maximal-cone-of-fan title="Maximal cone of a fan" defines="maximal cone of a fan; maximal cone; maximal-cones|maximal cones"}
-Let $\Sigma$ be a fan in $N_{\mathbb R}$. A @{term:def:closed-cone/cone} $\sigma\in\Sigma$ is a @{term:def:maximal-cone-of-fan/maximal-cone} of $\Sigma$ when it is not a proper subset of another cone of $\Sigma$. Equivalently, $\sigma$ is not a face of another cone of $\Sigma$, because every face of a cone of $\Sigma$ is a cone of $\Sigma$ and a cone contained in another cone of $\Sigma$ is a face of it [@CLS11, §4.2, before Prop. 4.2.2].
+Let $\Sigma$ be a fan in $N_{\mathbb R}$. A @{term:def:closed-cone/cone} $\sigma\in\Sigma$ is a @{term:def:maximal-cone-of-fan/maximal-cone} of $\Sigma$ when it is not a proper subset of another @{term:def:closed-cone/cone} of $\Sigma$. Equivalently, $\sigma$ is not a face of another @{term:def:closed-cone/cone} of $\Sigma$, because every face of a @{term:def:closed-cone/cone} of $\Sigma$ is a @{term:def:closed-cone/cone} of $\Sigma$ and a @{term:def:closed-cone/cone} contained in another @{term:def:closed-cone/cone} of $\Sigma$ is a face of it [@CLS11, §4.2, before Prop. 4.2.2].
 :::
 
 ::: {.definition #def:refinement-coarsening-of-fan title="Refinement and coarsening of a fan" defines="refinement of a fan; coarsening of a fan; strict coarsening; refines|refines; coarsening|coarsening; strict|strict"}
-Let $\Sigma$ be a fan in $N_{\mathbb R}$. A fan $\Sigma'$ @{term:def:refinement-coarsening-of-fan/refines} $\Sigma$ when every @{term:def:closed-cone/cone} of $\Sigma'$ is contained in a cone of $\Sigma$ and $|\Sigma'|=|\Sigma|$. Then every cone of $\Sigma$ is a union of cones of $\Sigma'$, and $\Sigma$ is a @{term:def:refinement-coarsening-of-fan/coarsening} of $\Sigma'$; the coarsening is @{term:def:refinement-coarsening-of-fan/strict} when $\Sigma\neq\Sigma'$ [@CLS11, §3.3, "Refinements of Fans and Blowups"].
+Let $\Sigma$ be a fan in $N_{\mathbb R}$. A fan $\Sigma'$ @{term:def:refinement-coarsening-of-fan/refines} $\Sigma$ when every @{term:def:closed-cone/cone} of $\Sigma'$ is contained in a @{term:def:closed-cone/cone} of $\Sigma$ and $|\Sigma'|=|\Sigma|$. Then every @{term:def:closed-cone/cone} of $\Sigma$ is a union of @{term:def:closed-cone/cones} of $\Sigma'$, and $\Sigma$ is a @{term:def:refinement-coarsening-of-fan/coarsening} of $\Sigma'$; the coarsening is @{term:def:refinement-coarsening-of-fan/strict} when $\Sigma\neq\Sigma'$ [@CLS11, §3.3, "Refinements of Fans and Blowups"].
 :::
 
 ::: {.definition #def:complete-toric-variety title="Complete fan and complete toric variety" defines="complete fan; complete toric variety; complete-toric-varieties|complete toric varieties; complete"}
 A fan $\Sigma$ in $N_{\mathbb R}$ is @{term:def:complete-toric-variety/complete} when its support $|\Sigma|=\bigcup_{\sigma\in\Sigma}\sigma$ is all of $N_{\mathbb R}$. A @{term:def:complete-toric-variety/complete-toric-variety} is a toric variety $X_\Sigma$ whose fan $\Sigma$ is complete. Completeness of $\Sigma$ is equivalent to compactness of $X_\Sigma$ in the classical topology [@CLS11, Def. 3.1.18(c) and Thm. 3.1.19(c); @Ful93, §2.4].
 :::
 
-A cone is *strongly convex* when $\sigma\cap(-\sigma)=\{0\}$. This condition makes $\sigma^\vee$ full dimensional. A cone is *simplicial* when its rays are linearly independent. It is *regular* when its @{term:def:saturation/primitive} ray generators extend to a basis of $N$; the affine toric chart is smooth exactly in this case. Thus full dimension of the dual tests strong convexity, while regularity tests smoothness [@CLS11, §§1.2, 3.1].
+A @{term:def:closed-cone/cone} is *strongly convex* when $\sigma\cap(-\sigma)=\{0\}$. This condition makes $\sigma^\vee$ full dimensional. A @{term:def:closed-cone/cone} is *simplicial* when its rays are linearly independent. It is *regular* when its @{term:def:saturation/primitive} ray generators extend to a @{term:def:based-module} of $N$; the affine toric chart is smooth exactly in this case. Thus full dimension of the dual tests strong convexity, while regularity tests smoothness [@CLS11, §§1.2, 3.1].
 
-For a full-dimensional two-dimensional cone $\sigma=\operatorname{Cone}(v_1,v_2)$, the rows of the inverse of the matrix with columns $v_1,v_2$ give real generators of $\sigma^\vee$ up to positive scale. One must clear denominators and divide each generator to its @{term:def:saturation/primitive} @{term:def:toric-lattice} vector. For example,
+For a full-dimensional two-dimensional @{term:def:closed-cone/cone} $\sigma=\operatorname{Cone}(v_1,v_2)$, the rows of the inverse of the matrix with columns $v_1,v_2$ give real generators of $\sigma^\vee$ up to positive scale. One must clear denominators and divide each generator to its @{term:def:saturation/primitive} @{term:def:toric-lattice} vector. For example,
 $$
 \sigma=\operatorname{Cone}((0,1),(2,-1)),\qquad
 \sigma^\vee=\operatorname{Cone}((1,2),(1,0)).
@@ -45,11 +45,11 @@ $$
 $$
 The surface has an $A_1$ singularity. The dual rays alone do not generate this semigroup: the interior @{term:def:toric-lattice} point $(1,1)$ is essential. In higher dimension the semigroup generators must likewise be found in $\sigma^\vee\cap M$, rather than read only from its extremal rays.
 
-The zero cone gives the torus $\operatorname{Spec}\mathbb C[M]$. If $\sigma$ is generated by the first $r$ members of a basis of $N$, then $U_\sigma\simeq\mathbb A^r\times(\mathbb G_m)^{n-r}$. The open torus of $\mathbb A^1$ is $\operatorname{Spec}\mathbb C[t,t^{-1}]$. The formal disc and its punctured generic @{term:def:base-scheme/fiber} instead use $\operatorname{Spf}\mathbb C[[t]]$ and $\operatorname{Spec}\mathbb C((t))$; these are formal analogues of the affine line and its open torus, with different local geometry.
+The zero @{term:def:closed-cone/cone} gives the torus $\operatorname{Spec}\mathbb C[M]$. If $\sigma$ is generated by the first $r$ members of a @{term:def:based-module} of $N$, then $U_\sigma\simeq\mathbb A^r\times(\mathbb G_m)^{n-r}$. The open torus of $\mathbb A^1$ is $\operatorname{Spec}\mathbb C[t,t^{-1}]$. The formal disc and its punctured generic @{term:def:base-scheme/fiber} instead use $\operatorname{Spf}\mathbb C[[t]]$ and $\operatorname{Spec}\mathbb C((t))$; these are formal analogues of the affine line and its open torus, with different local geometry.
 
-The ray through $(1,0)$ subdivides the $A_1$ cone into two regular cones. Its toric @{term:def:cells/morphism} is the minimal resolution.
+The ray through $(1,0)$ subdivides the $A_1$ @{term:def:closed-cone/cone} into two regular @{term:def:closed-cone/cones}. Its toric @{term:def:cells/morphism} is the minimal resolution.
 
-The three-dimensional cone
+The three-dimensional @{term:def:closed-cone/cone}
 $$
 \operatorname{Cone}(e_1,e_2,e_3,e_1+e_2-e_3)
 $$
@@ -57,9 +57,9 @@ has dual semigroup generated by $(1,0,0)$, $(0,1,0)$, $(1,0,1)$, and $(0,1,1)$. 
 $$
 U_\sigma\simeq\operatorname{Spec}\mathbb C[x,y,z,w]/(xw-yz).
 $$
-This cone is not simplicial: it has four extremal rays in dimension three. By contrast, every strongly convex two-dimensional cone is simplicial, though it need not be regular; the resulting affine toric surface singularity is a cyclic quotient singularity [@CLS11, §§1.3, 3.1].
+This @{term:def:closed-cone/cone} is not simplicial: it has four extremal rays in dimension three. By contrast, every strongly convex two-dimensional @{term:def:closed-cone/cone} is simplicial, though it need not be regular; the resulting affine toric surface singularity is a cyclic quotient singularity [@CLS11, §§1.3, 3.1].
 
-The semigroup of $C=\operatorname{Cone}((1,0),(1,4))\subset M_{\mathbb R}$ has @{term:cons:chamber-integral-data/hilbert-basis} $(1,k)$ for $0\leq k\leq4$. Its algebra therefore needs the five monomials $x,xy,xy^2,xy^3,xy^4$. For $C'=\operatorname{Cone}((-2,3),(1,0))$, the @{term:cons:chamber-integral-data/hilbert-basis} is $(-2,3),(-1,2),(0,1),(1,0)$. Consecutive vectors in this list have determinant of absolute value $1$, giving a regular subdivision of the cone. These examples show why extremal rays alone can miss semigroup generators.
+The semigroup of $C=\operatorname{Cone}((1,0),(1,4))\subset M_{\mathbb R}$ has @{term:cons:chamber-integral-data/hilbert-basis} $(1,k)$ for $0\leq k\leq4$. Its algebra therefore needs the five monomials $x,xy,xy^2,xy^3,xy^4$. For $C'=\operatorname{Cone}((-2,3),(1,0))$, the @{term:cons:chamber-integral-data/hilbert-basis} is $(-2,3),(-1,2),(0,1),(1,0)$. Consecutive vectors in this list have determinant of absolute value $1$, giving a regular subdivision of the @{term:def:closed-cone/cone}. These examples show why extremal rays alone can miss semigroup generators.
 
 ## Normalization and finite maps
 
@@ -73,7 +73,7 @@ The torus-invariant prime divisors of a normal toric variety correspond to rays 
 $$
 P_D=\{m\in M_{\mathbb R}:\langle m,u_\rho\rangle\geq-a_\rho\text{ for all }\rho\}.
 $$
-Its @{term:def:toric-lattice} points @{term:def:index} a basis $\{\chi^m:m\in P_D\cap M\}$ of $H^0(X_\Sigma,\mathcal O(D))$ when $D$ is Cartier. A compatible integral linear function on each cone is the Cartier condition. Set $\psi_D(u_\rho)=-a_\rho$. For a @{term:def:complete-toric-variety}, $D$ is basepoint free exactly when $\psi_D$ is the minimum of its linear pieces, and ample exactly when this minimum is strictly piecewise linear across every wall. This is concavity in the usual analytic convention; toric references call it *upper convexity*. Thus arbitrary facet coefficients do not by themselves make a divisor Cartier or ample [@CLS11, §§4.2, 6.1].
+Its @{term:def:toric-lattice} points @{term:def:index} a @{term:def:based-module} $\{\chi^m:m\in P_D\cap M\}$ of $H^0(X_\Sigma,\mathcal O(D))$ when $D$ is Cartier. A compatible integral linear function on each @{term:def:closed-cone/cone} is the Cartier condition. Set $\psi_D(u_\rho)=-a_\rho$. For a @{term:def:complete-toric-variety}, $D$ is basepoint free exactly when $\psi_D$ is the minimum of its linear pieces, and ample exactly when this minimum is strictly piecewise linear across every @{term:not:coxeter-polytope-faces}. This is concavity in the usual analytic convention; toric references call it *upper convexity*. Thus arbitrary facet coefficients do not by themselves make a divisor Cartier or ample [@CLS11, §§4.2, 6.1].
 
 For any normal toric variety, the invariant divisors present its class @{term:def:group/group}:
 $$
@@ -97,13 +97,13 @@ $$
 $$
 For a full-dimensional polytope with this normal fan, its rays correspond to the *facets* of the polytope. The number of vertices need not equal the number of rays [@Ful93, §1.5 and §3.4; @CLS11, §4.2].
 
-A subdivision of a fan gives a proper toric birational @{term:def:cells/morphism}. In a smooth surface cone $\operatorname{Cone}(u_1,u_2)$, inserting the ray through $u_1+u_2$ is the ordinary blowup of the torus-fixed point. Inserting the @{term:def:saturation/primitive} ray through a general $a u_1+b u_2$ instead gives a toric weighted blowup, possibly with quotient singularities; it is not generally the ordinary blowup of an ideal written $(x^a,y^b)$ [@CLS11, §3.3]. A @{term:def:complete-toric-variety} is polytopal exactly when it admits a strictly concave integral piecewise-linear support function. Completeness alone does not ensure projectivity in dimensions at least three [@CLS11, §6.1].
+A subdivision of a fan gives a proper toric birational @{term:def:cells/morphism}. In a smooth surface @{term:def:closed-cone/cone} $\operatorname{Cone}(u_1,u_2)$, inserting the ray through $u_1+u_2$ is the ordinary blowup of the torus-fixed point. Inserting the @{term:def:saturation/primitive} ray through a general $a u_1+b u_2$ instead gives a toric weighted blowup, possibly with quotient singularities; it is not generally the ordinary blowup of an ideal written $(x^a,y^b)$ [@CLS11, §3.3]. A @{term:def:complete-toric-variety} is polytopal exactly when it admits a strictly concave integral piecewise-linear support function. Completeness alone does not ensure projectivity in dimensions at least three [@CLS11, §6.1].
 
 For a smooth projective toric variety with a torus-invariant Kähler form whose cohomology class is integral, the moment-map @{term:def:codomain-of-a-map/image} is a polytope in $M_{\mathbb R}$; after fixing the moment-map translation and prequantum line bundle, this is the polytope of the associated ample line bundle. Its normal fan recovers the toric variety. This gives the symplectic reading of the same polytope used in the integral affine construction (@sec-lagrangian-affine) [@Ful93, §4.2; @CLS11, §12.3].
 
 ## Polytopes and polar duality
 
-Let $P\subset M_{\mathbb R}$ be a full-dimensional @{term:def:toric-lattice} polytope. Its *inward* normal cone at a face $F$ consists of $u\in N_{\mathbb R}$ for which $\langle m,u\rangle$ is minimized on $F$. These cones form the complete normal fan $\Sigma_P$. When $0$ lies in the interior, the normal fan is also the fan of cones over faces of the polar $P^\circ$ defined below. The construction $P\mapsto(X_{\Sigma_P},L_P)$ produces a projective toric variety with an ample line bundle. Conversely, an ample invariant Cartier divisor determines a @{term:def:toric-lattice} polytope up to translation [@Ful93, §1.5 and §3.4; @CLS11, Prop. 6.1.10].
+Let $P\subset M_{\mathbb R}$ be a full-dimensional @{term:def:toric-lattice} polytope. Its *inward* normal @{term:def:closed-cone/cone} at a face $F$ consists of $u\in N_{\mathbb R}$ for which $\langle m,u\rangle$ is minimized on $F$. These @{term:def:closed-cone/cones} form the complete normal fan $\Sigma_P$. When $0$ lies in the interior, the normal fan is also the fan of @{term:def:closed-cone/cones} over faces of the polar $P^\circ$ defined below. The construction $P\mapsto(X_{\Sigma_P},L_P)$ produces a projective toric variety with an ample line bundle. Conversely, an ample invariant Cartier divisor determines a @{term:def:toric-lattice} polytope up to translation [@Ful93, §1.5 and §3.4; @CLS11, Prop. 6.1.10].
 
 The *normalized lattice volume* is $\operatorname{Vol}_M(P)=n!\operatorname{vol}_{\mathrm{Eucl}}(P)$, where a fundamental @{term:def:toric-lattice} parallelepiped has Euclidean volume $1$. The intersection number is $L_P^n=\operatorname{Vol}_M(P)$ [@Ful93, §5.3]. For $\mathbb P^2$, the standard simplex $\Delta_2=\operatorname{Conv}(0,e_1,e_2)$ has normalized area $1$ and gives $\mathcal O(1)$. Its dilation $3\Delta_2$ has normalized area $9$ and gives $\mathcal O(3)=-K_{\mathbb P^2}$.
 
@@ -126,7 +126,7 @@ The Batyrev–Borisov construction extends reflexive-polytope duality
 from anticanonical hypersurfaces to certain Calabi–Yau complete
 intersections in Gorenstein toric Fano varieties. A *nef partition*
 decomposes the anticanonical divisor into nef summands; the dual
-partition defines the mirror family. The mirror relation exchanges
+partition defines the [mirror]{.other-sense} family. The [mirror]{.other-sense} relation exchanges
 appropriate @{term:def:polarized-integral-vhs/hodge-numbers}, with stringy @{term:def:polarized-integral-vhs/hodge-numbers} used when the
 ambient or complete-intersection models are singular. In Calabi–Yau
 dimension $d$ the expected smooth relation is
@@ -142,11 +142,11 @@ The anticanonical polytope of $\mathbb P^2$ and its reflexive polar are the tria
 
 A normal toric variety is *Gorenstein* exactly when its canonical divisor $K_X$ is Cartier. A Fano variety has ample $-K_X$. A smooth Fano curve is $\mathbb P^1$. In dimension three there are eighteen smooth toric Fano varieties up to @{term:def:isomorphism-of-objects/isomorphism}, as classified by [@Bat82]. The Mori program studies the contractions and flips detected by $K_X$ and its intersections with curves; in the toric setting, these operations can be read from changes to the fan [@CLS11, Ch. 15].
 
-For the reflexive square $P=[-1,1]^2$, the polar is the diamond $P^\circ=\operatorname{Conv}((1,0),(0,1),(-1,0),(0,-1))$. More generally, for a face $F\subset P$ its inward normal cone is
+For the reflexive square $P=[-1,1]^2$, the polar is the diamond $P^\circ=\operatorname{Conv}((1,0),(0,1),(-1,0),(0,-1))$. More generally, for a face $F\subset P$ its inward normal @{term:def:closed-cone/cone} is
 $$
 \sigma_F=\operatorname{Cone}\{p-f:p\in P,\ f\in F\}^{\vee}.
 $$
-This is the dual of the cone of directions from $F$ into $P$.
+This is the dual of the @{term:def:closed-cone/cone} of directions from $F$ into $P$.
 
 ## Toric models of anticanonical pairs
 
@@ -158,6 +158,6 @@ A Type III Kulikov component is an @{term:def:anticanonical-pair} $(V,D)$: $K_V+
 $$
 (V,D)\longleftarrow(V',D')\longrightarrow(\bar V,\bar D),
 $$
-with corner blowups on the left and interior blowups from a toric boundary on the right (@def:toric-model-anticanonical). A corner blowup at a boundary node has $K_{V'}=\pi^*K_V+E$ and reduced boundary $D'=\pi^*D-E$, since the strict transform is $\pi^*D-2E$ and the exceptional curve joins the cycle. An interior blowup at a smooth boundary point has the same canonical formula and strict boundary $D'=\pi^*D-E$. In both cases $K_{V'}+D'=\pi^*(K_V+D)$. The interior blowup adds one unit of charge; the corner blowup preserves it (@prop:charge-under-blowup). These operations supply the local pieces of the @{term:def:singular-integral-affine-surface/integral-affine-sphere} in @sec-integral-affine-geometry.
+with corner blowups on the left and interior blowups from a toric boundary on the right (@def:toric-model-anticanonical). A corner blowup at a boundary node has $K_{V'}=\pi^*K_V+E$ and reduced boundary $D'=\pi^*D-E$, since the strict transform is $\pi^*D-2E$ and the exceptional curve joins the cycle. An interior blowup at a smooth boundary point has the same canonical formula and strict boundary $D'=\pi^*D-E$. In both cases $K_{V'}+D'=\pi^*(K_V+D)$. The interior blowup adds one unit of charge; the corner blowup [preserves]{.other-sense} it (@prop:charge-under-blowup). These operations supply the local pieces of the @{term:def:singular-integral-affine-surface/integral-affine-sphere} in @sec-integral-affine-geometry.
 
-A regular Lagrangian @{term:def:base-scheme/fiber} of the corresponding almost toric fibration is a two-torus; a simple focus-focus @{term:def:base-scheme/fiber} is a pinched torus (@sec-lagrangian-affine). On the mirror side, the dual complex of a Type III Kulikov @{term:def:base-scheme/fiber} is an @{term:def:singular-integral-affine-surface/integral-affine-sphere} of total charge $24$ (@sec-type-iii-ias). The affine sphere also records the global gluing of the anticanonical components.
+A regular Lagrangian @{term:def:base-scheme/fiber} of the corresponding almost toric fibration is a two-torus; a simple focus-focus @{term:def:base-scheme/fiber} is a pinched torus (@sec-lagrangian-affine). On the [mirror]{.other-sense} side, the dual complex of a Type III Kulikov @{term:def:base-scheme/fiber} is an @{term:def:singular-integral-affine-surface/integral-affine-sphere} of total charge $24$ (@sec-type-iii-ias). The affine sphere also records the global gluing of the anticanonical components.

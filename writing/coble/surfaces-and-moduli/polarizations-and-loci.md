@@ -10,7 +10,7 @@ The @{term:def:numerical-polarization/degree-of-the-numerical-polarization} is i
 
 An ample numerical polarization differs from a *numerical
 quasi-polarization*, for which the representative is big and nef.
-The latter permits curves orthogonal to the class. For K3 surfaces the
+The latter permits curves @{term:def:orthogonal-complement/orthogonal} to the class. For K3 surfaces the
 semiample contraction gives a polarized ADE surface; its behavior in
 families is part of the distinction between smooth quasipolarized and
 ADE polarized moduli [@AE25, §2 and Theorem 5.5]. A contraction of a
@@ -64,7 +64,7 @@ is irreducible: the numerical degree-two component is irreducible,
 and a class of square $2$ cannot be twice an integral class, so
 [@Knu20, Theorem 1.1] applies.
 
-The @{term:def:group/group} $\Aut(Z,[L]_{\operatorname{Pic}})$ of surface automorphisms $g$ with $g^*L\simeq L$ is finite. For sufficiently large $m$, $L^m$ embeds $Z$ in projective space, so this @{term:def:group/group} is an algebraic @{term:def:group-object/group} of finite type. Its tangent space is $H^0(Z,T_Z)=0$: a @{term:def:calculus-tangent/vector-field} would lift to the étale K3 cover, where contraction with a nonzero holomorphic two-form identifies it with a holomorphic one-form, and $h^{1,0}=0$. Thus the @{term:def:group/group} is zero-dimensional and finite in characteristic zero. An automorphism preserving the numerical class $[L]$ permutes $L$ and $L\otimes\omega_Z$, so $\Aut(Z,[L])$ is finite as well. If the moduli object instead retains a line bundle and the arrows include a chosen line-bundle @{term:def:isomorphism-of-objects/isomorphism}, its stabilizer also contains the scalar $\mathbb G_m$: every nonzero scalar acts on $L$ over the identity of $Z$. The finite @{term:def:group/group} just proved is the @{term:def:group/group} after removing those scalar automorphisms. This distinguishes both polarized moduli problems from the unpolarized one, whose surfaces can have infinite automorphism groups [@Ste91, §2]. The unpolarized arithmetic @{term:def:hsd-period-domain/period} quotient parametrizes @{term:def:isomorphism-of-objects/isomorphism} classes set-theoretically [@AEH24, Thm. 2.9].
+The @{term:def:group/group} $\Aut(Z,[L]_{\operatorname{Pic}})$ of surface automorphisms $g$ with $g^*L\simeq L$ is finite. For sufficiently large $m$, $L^m$ embeds $Z$ in projective space, so this @{term:def:group/group} is an algebraic @{term:def:group-object/group} of finite type. Its tangent space is $H^0(Z,T_Z)=0$: a @{term:def:calculus-tangent/vector-field} would lift to the étale K3 cover, where contraction with a nonzero holomorphic two-form identifies it with a holomorphic one-form, and $h^{1,0}=0$. Thus the @{term:def:group/group} is zero-dimensional and finite in characteristic zero. An automorphism preserving the numerical class $[L]$ permutes $L$ and $L\otimes\omega_Z$, so $\Aut(Z,[L])$ is finite as well. If the moduli object instead retains a line bundle and the arrows include a chosen line-bundle @{term:def:isomorphism-of-objects/isomorphism}, its @{term:def:group-orbit/stabilizer} also contains the scalar $\mathbb G_m$: every nonzero scalar acts on $L$ over the identity of $Z$. The finite @{term:def:group/group} just proved is the @{term:def:group/group} after removing those scalar automorphisms. This distinguishes both polarized moduli problems from the unpolarized one, whose surfaces can have infinite automorphism groups [@Ste91, §2]. The unpolarized @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:hsd-period-domain/period} quotient parametrizes @{term:def:isomorphism-of-objects/isomorphism} classes set-theoretically [@AEH24, Thm. 2.9].
 
 For a normal compactification $\overline F^{\mathrm{num}}_{\En,2}$,
 the polarized compactification is its normalization in the finite
@@ -88,7 +88,7 @@ the complete linear system has the following forms
 | Case | Linear system and @{term:def:codomain-of-a-map/image} |
 | --- | --- |
 | Very ample | $X\hookrightarrow\PP^3$ is a quartic surface. |
-| Hyperelliptic | $|H|$ is base-point-free and maps two-to-one onto a smooth quadric or a quadric cone. |
+| Hyperelliptic | $|H|$ is base-point-free and maps two-to-one onto a smooth quadric or a quadric @{term:def:closed-cone/cone}. |
 | Unigonal | $H\sim3E+\Gamma$, with $|E|$ an elliptic pencil and $\Gamma$ a section; after removing the fixed component $\Gamma$, the @{term:def:codomain-of-a-map/image} is a twisted cubic. |
 
 In the last row $E^2=0$, $E\cdot\Gamma=1$, and $\Gamma^2=-2$, so
@@ -97,7 +97,7 @@ $\pi\colon X\to\PP^1\times\PP^1$ branched in bidegree $(4,4)$,
 $H=\pi^*\OO(1,1)$ has square $4$. The smooth quartic locus is
 open in the degree-four moduli space of dimension $19$, whereas
 the hyperelliptic locus has dimension $18$: its general member is
-polarized by $U(2)$, of rank two, and
+polarized by $U(2)$, of @{term:def:rank-of-free-module/rank} two, and
 @cor:m-polarized-k3-dimension gives $20-2=18$.
 
 ## The Noether–Lefschetz locus for Enriques surfaces
@@ -148,7 +148,7 @@ $$
 \Sum_{i=1}^{10} b_i = 3a
 .
 $$
-The sublattice $K_S^{\perp}$ is even (@def:even-bilinear-form) and unimodular of signature $(1, 9)$, hence
+The sublattice $K_S^{\perp}$ is even (@def:even-bilinear-form) and unimodular of @{term:def:signature} $(1, 9)$, hence
 $$
 K_S^{\perp} \cong E_{10} = U\oplus E_8
 ,
@@ -164,7 +164,7 @@ $$
 ::: {.proof}
 
 The expression for $K_S$ is the blowup formula, and $D\cdot K_S = -3a + \Sum_i b_i$, which vanishes if and only if $\Sum_i b_i = 3a$.
-Since $K_S^2 = 9 - 10 = -1$, the rank-one sublattice $\generators{K_S}\cong\generators{-1}$ is unimodular, so by the unimodular-splitting proposition (@prop:unimodular-splits) it splits (@def:lattice-split) $\Pic(S)$ and its complement $K_S^{\perp}$ is unimodular of signature $(1, 9)$.
+Since $K_S^2 = 9 - 10 = -1$, the rank-one sublattice $\generators{K_S}\cong\generators{-1}$ is unimodular, so by the unimodular-splitting proposition (@prop:unimodular-splits) it splits (@def:lattice-split) $\Pic(S)$ and its complement $K_S^{\perp}$ is unimodular of @{term:def:signature} $(1, 9)$.
 That complement is even: for $D = aH - \Sum_i b_iE_i$ with $\Sum_i b_i = 3a$,
 $$
 D^2 = a^2 - \Sum_i b_i^2 \equiv a^2 - \Sum_i b_i = a^2 - 3a \equiv a(a-1) \equiv 0
@@ -172,7 +172,7 @@ D^2 = a^2 - \Sum_i b_i^2 \equiv a^2 - \Sum_i b_i = a^2 - 3a \equiv a(a-1) \equiv
 ,
 $$
 using $b^2\equiv b\bmod 2$.
-An even @{term:def:unimodular/unimodular-lattice} of signature $(1,9)$ is isometric to $E_{10}$ by the @{term:def:definiteness/indefinite} unimodular classification (@thm:indefinite-unimodular-classification).
+An even @{term:def:unimodular/unimodular-lattice} of @{term:def:signature} $(1,9)$ is isometric to $E_{10}$ by the @{term:def:definiteness/indefinite} unimodular classification (@thm:indefinite-unimodular-classification).
 Finally $C = -2K_S = 6H - 2\Sum_i E_i$ by the description of $K_S$.
 :::
 
@@ -199,7 +199,7 @@ section is additional data.
 
 The orthogonality condition is the degree-two Coble construction of
 [@DK13, §8, p. 522], where on an unnodal surface
-$h_\Co=F_1+F_2$ for nef isotropic classes with $F_1\cdot F_2=1$.
+$h_\Co=F_1+F_2$ for nef @{term:def:isotropic-subspace/isotropic-classes} with $F_1\cdot F_2=1$.
 It selects the quasi-polarizations used in the contraction and
 Enriques comparison. An ordinary ample polarization on $S$ is the
 different family datum of @def:coble-ample-family. The correspondence

@@ -50,7 +50,7 @@ For a @{term:def:finitely-generated-projective-module} $R$-module $M$, the bidua
 ::: {.proof}
 
 Evaluation commutes (@def:commutative-diagram) with finite biproducts (@def:preadditive): $\operatorname{can}_{M\oplus M'}=\operatorname{can}_M\oplus\operatorname{can}_{M'}$, since a functional on a biproduct is a pair of functionals and evaluation is componentwise.
-For a free (@def:free-module) module of finite rank, $\operatorname{can}_{R^{n}}\colon R^{n}\to(R^{n})^{**}\cong R^{n}$ is the identity, because a functional is determined by its values on a basis (@def:based-module) and evaluation against the dual basis returns those values.
+For a free (@def:free-module) module of finite @{term:def:rank-of-free-module/rank}, $\operatorname{can}_{R^{n}}\colon R^{n}\to(R^{n})^{**}\cong R^{n}$ is the identity, because a functional is determined by its values on a @{term:def:based-module} and evaluation against the dual @{term:def:based-module} returns those values.
 
 A @{term:def:finitely-generated-projective-module} module is a summand of a finitely generated (@def:module-subcategories) free module, $M\oplus M'\cong R^{n}$.
 Then $\operatorname{can}_M\oplus\operatorname{can}_{M'}\cong\operatorname{can}_{R^{n}}\cong\id$, and a summand of an @{term:def:isomorphism-of-objects/isomorphism} is an @{term:def:isomorphism-of-objects/isomorphism}: if $f\oplus g$ is invertible, its inverse has components $f^{-1}$ and $g^{-1}$ under the same biproduct decomposition.
@@ -76,7 +76,7 @@ By @thm:double-complex, $A_{H(M)}^\sharp\cong\operatorname{coker}h_M^\sharp=0$, 
 
 ::: {.example #ex:hyperbolic-plane title="The hyperbolic plane"}
 
-Take $M=R$ and the basis $e=(1,0)$, $f=(0,\id_R)$ of $R\oplus R^{*}$.
+Take $M=R$ and the @{term:def:based-module} $e=(1,0)$, $f=(0,\id_R)$ of $R\oplus R^{*}$.
 Then
 $$
 h_R(e,e)=0,\qquad h_R(f,f)=0,\qquad h_R(e,f)=1,
@@ -85,7 +85,7 @@ so $H(R)$ has Gram matrix
 $$
 \begin{pmatrix}0&1\\1&0\end{pmatrix}.
 $$
-For $R=\bZ$ the @{term:def:lattice/lattice} $H(\bZ)$ is @{term:def:even-lattice/even}, unimodular, and of signature $(1,1)$.
+For $R=\bZ$ the @{term:def:lattice/lattice} $H(\bZ)$ is @{term:def:even-lattice/even}, unimodular, and of @{term:def:signature} $(1,1)$.
 :::
 
 ::: {.definition #def:hyperbolic-functor title="The hyperbolic functor" defines="$H(u)$; hyperbolic functor; h|$H$"}
@@ -148,7 +148,7 @@ Then $X\perp Y$ is metabolic, with lagrangian $N_X\perp N_Y$, and $X\otimes Z$, 
 
 ::: {.proof}
 
-Orthogonal complementation in an orthogonal sum is componentwise, so $(N_X\oplus N_Y)^\perp=N_X\oplus N_Y$. It is a direct summand.
+@{term:def:orthogonal-complement/initial-orthogonal} complementation in an orthogonal sum is componentwise, so $(N_X\oplus N_Y)^\perp=N_X\oplus N_Y$. It is a direct summand.
 
 For tensor product, restriction after the perfect adjoint gives a split exact sequence
 $$
@@ -359,7 +359,7 @@ For $M=H(R)$ the class is zero by @prop:metabolic-witt-trivial, so $[S(L)]=[L]$ 
 
 ::: {.theorem #thm:witt-group-of-z title="The Witt ring of $\mathbb Z$"}
 
-The signature on symmetric unimodular forms is a ring @{term:def:isomorphism-of-objects/isomorphism}
+The @{term:def:signature} on symmetric unimodular forms is a ring @{term:def:isomorphism-of-objects/isomorphism}
 $$
 \sigma\colon W(\bZ)\xrightarrow{\ \sim\ }\bZ,
 \qquad
@@ -371,15 +371,15 @@ with $\langle1\rangle$ as in @ex:rank-one-forms and [@MH73, Cor. II.4.4].
 ::: {.proof}
 
 The @{term:def:isomorphism-of-objects/isomorphism} is [@MH73, Cor. II.4.4].
-Alternatively, with $\sigma(L)=p-q$ the signature of @def:signature, $\sigma$ is additive and multiplicative on representatives, because orthogonality concatenates diagonalizations and the tensor product of orthogonal bases is orthogonal (@prop:tensor-gram) (@thm:sylvester); it vanishes on @{term:def:lagrangian/metabolic-forms}, a @{term:def:lagrangian/lagrangian} having dimension $\tfrac12\dim$ and a totally @{term:def:orthogonal-complement/isotropic} subspace of a real form of signature $(p,q)$ at most $\min(p,q)$; so it descends.
+Alternatively, with $\sigma(L)=p-q$ the @{term:def:signature} of @def:signature, $\sigma$ is additive and multiplicative on representatives, because orthogonality concatenates diagonalizations and the tensor product of @{term:def:orthogonal-complement/orthogonal} bases is @{term:def:orthogonal-complement/orthogonal} (@prop:tensor-gram) (@thm:sylvester); it vanishes on @{term:def:lagrangian/metabolic-forms}, a @{term:def:lagrangian/lagrangian} having dimension $\tfrac12\dim$ and a totally @{term:def:orthogonal-complement/isotropic} subspace of a real form of @{term:def:signature} $(p,q)$ at most $\min(p,q)$; so it descends.
 Surjectivity is represented by $\langle1\rangle^{\perp n}$ for $n\geq0$ and by $\langle-1\rangle^{\perp(-m)}$ for $m<0$.
-For injectivity, a symmetric @{term:def:unimodular/unimodular-lattice} with $\sigma(L)=0$ has rank zero or is indefinite with $p=q>0$. In the latter case it is a sum of copies of $\langle1\rangle\perp\langle-1\rangle$ or of the @{term:def:hyperbolic-plane} by @thm:indefinite-unimodular-classification, both metabolic.
+For injectivity, a symmetric @{term:def:unimodular/unimodular-lattice} with $\sigma(L)=0$ has @{term:def:rank-of-free-module/rank} zero or is indefinite with $p=q>0$. In the latter case it is a sum of copies of $\langle1\rangle\perp\langle-1\rangle$ or of the @{term:def:hyperbolic-plane} by @thm:indefinite-unimodular-classification, both metabolic.
 :::
 
 ::: {.example #ex:witt-classes-over-z title="Witt classes over $\mathbb Z$"}
 
 By @thm:witt-group-of-z the class $[\langle1\rangle]$ has infinite order in $W(\bZ)$, and $\sigma[\langle-1\rangle]=-1$, so $[\langle-1\rangle]=-[\langle1\rangle]$.
-The @{term:def:lattice/lattice} $H(\bZ)$ has signature $(1,1)$, so $\sigma[H(\bZ)]=0$, in agreement with @prop:metabolic-witt-trivial.
+The @{term:def:lattice/lattice} $H(\bZ)$ has @{term:def:signature} $(1,1)$, so $\sigma[H(\bZ)]=0$, in agreement with @prop:metabolic-witt-trivial.
 By @thm:witt-shift-by-summand, $F_{\langle1\rangle}$ translates $W(\bZ)$ by $1$ and $F_{H(\bZ)}$ acts as the identity.
 :::
 
@@ -418,7 +418,7 @@ $$
 b(e_1,e_1)=1,\qquad b(e_2,e_2)=-1,\qquad b(e_1,e_2)=0 .
 $$
 The submodule $N=\bZ(e_1+e_2)$ is a direct summand, and $b(ae_1+be_2,e_1+e_2)=a-b$, so $N^{\perp}=N$ and $X$ is metabolic.
-Both $X$ and $H(\bZ)$ are unimodular of signature $(1,1)$.
+Both $X$ and $H(\bZ)$ are unimodular of @{term:def:signature} $(1,1)$.
 Since $b(e_1,e_1)=1$, the @{term:def:lattice/lattice} $X$ is odd, while $H(\bZ)$ is even, so $X$ and $H(\bZ)$ are not isometric.
 In $\bZ$ the element $2$ is not a unit, and the hypothesis of @thm:metabolic-is-hyperbolic fails.
 :::
@@ -452,7 +452,7 @@ T_G=G^{-1}G^{\mathsf T}.
 $$
 Congruence changes $T_G$ by similarity, and orthogonal sum changes it by direct sum. For a monic irreducible self-reciprocal polynomial $p\in\QQ[t]$ with nonzero constant term, let $\nu_p(G)\in\ZZ/2$ be its multiplicity in $\det(tI-T_G)$ modulo two. These invariants are additive and invariant under isometries.
 
-They vanish on every metabolic perfect bilinear form. Rationalize and choose a basis adapted to a lagrangian. The map to its dual is onto with @{term:def:kernel-cokernel} the lagrangian, so the latter has half the dimension. The Gram matrix and asymmetry have the block forms
+They vanish on every metabolic perfect bilinear form. Rationalize and choose a @{term:def:based-module} adapted to a lagrangian. The map to its dual is onto with @{term:def:kernel-cokernel} the lagrangian, so the latter has half the dimension. The Gram matrix and asymmetry have the block forms
 $$
 G=\begin{pmatrix}0&A\\ C&D\end{pmatrix},
 \qquad
@@ -470,7 +470,7 @@ T_{G_n}=\begin{pmatrix}1-n^2&-n\\ n&1\end{pmatrix},
 \qquad
 p_n(t)=\det(tI-T_{G_n})=t^2+(n^2-2)t+1.
 $$
-The discriminant $n^2(n^2-4)$ is not a rational square, since $(n-1)^2<n^2-4<n^2$. Hence the $p_n$ are distinct monic irreducible self-reciprocal polynomials. The homomorphism $[G]\mapsto(\nu_{p_n}(G))_{n\ge3}$ has finite support for each finite-rank form, and $[G_n]$ maps to the $n$th standard basis vector. This proves surjectivity. For a symmetric form $G$, $T_G=I$, so every displayed invariant vanishes.
+The discriminant $n^2(n^2-4)$ is not a rational square, since $(n-1)^2<n^2-4<n^2$. Hence the $p_n$ are distinct monic irreducible self-reciprocal polynomials. The homomorphism $[G]\mapsto(\nu_{p_n}(G))_{n\ge3}$ has finite support for each finite-rank form, and $[G_n]$ maps to the $n$th standard @{term:def:based-module} vector. This proves surjectivity. For a symmetric form $G$, $T_G=I$, so every displayed invariant vanishes.
 
 The asymmetry and reciprocal-primary decomposition are also the starting point in @CW01 [§1].
 :::
@@ -481,7 +481,7 @@ The unimodular bilinear form
 $$
 J=\begin{pmatrix}0&1\\-1&1\end{pmatrix}
 $$
-on $\ZZ^2$ is metabolic: $N=\ZZ e_1$ is a direct summand, and $b((x,y),e_1)=-y$ gives $N^\perp=N$. Its class in $W_{\mathrm{bil}}(\ZZ)$ is zero. But its symmetrization $(J+J^{\mathsf T})/2=\operatorname{diag}(0,1)$ has signature difference one, even if a radical is allowed. Signature after symmetrization therefore does not descend to this metabolic quotient.
+on $\ZZ^2$ is metabolic: $N=\ZZ e_1$ is a direct summand, and $b((x,y),e_1)=-y$ gives $N^\perp=N$. Its class in $W_{\mathrm{bil}}(\ZZ)$ is zero. But its symmetrization $(J+J^{\mathsf T})/2=\operatorname{diag}(0,1)$ has @{term:not:signature-pair-and-integer/signature} difference one, even if a radical is allowed. @{term:def:signature/initial-signature} after symmetrization therefore does not descend to this metabolic quotient.
 
 The same form is metabolic over $\QQ$, where $2$ is a unit, but is not isometric to a symmetric hyperbolic form: symmetry is preserved by congruence. Thus the symmetry hypothesis in @thm:metabolic-is-hyperbolic is necessary.
 :::

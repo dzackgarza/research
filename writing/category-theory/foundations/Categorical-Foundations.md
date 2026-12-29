@@ -30,17 +30,17 @@ A class $S$ of @{term:def:cells/morphisms} of $\mathcal C$ is @{term:def:closed-
 It is the instance, for the partial operation of composition, of the condition on a subset $H$ of a set with a binary operation $*$ that $a*b\in H$ for all $a,b\in H$ [@DF04, §1.1].
 :::
 
-::: {.definition #def:group-orbit title="Group actions, orbits and stabilizers" defines="group action; orbit of a group action; orbit; stabilizer; orbits|orbits; stabilizers|stabilizers; initial-orbits|Orbits; preserves"}
+::: {.definition #def:group-orbit title="Group actions, orbits and stabilizers" defines="group action; orbit of a group action; orbit; stabilizer; orbits|orbits; stabilizers|stabilizers; initial-orbits|Orbits; preserves; initial-stabilizer|Stabilizer; initial-orbit|Orbit"}
 
 A @{term:def:group-orbit} of a @{term:def:group/group} $G$ on a set $A$ is a map $G\times A\to A$, written $(g,a)\mapsto g\cdot a$, with $g_1\cdot(g_2\cdot a)=(g_1g_2)\cdot a$ and $1\cdot a=a$ for all $g_1,g_2\in G$ and $a\in A$ [@DF04, §1.7].
-The @{term:def:group-orbit/orbit} of $G$ containing $a$ is $\{g\cdot a\mid g\in G\}$; the orbits partition $A$ [@DF04, §1.7].
+The @{term:def:group-orbit/orbit} of $G$ containing $a$ is $\{g\cdot a\mid g\in G\}$; the @{term:def:group-orbit/orbits} partition $A$ [@DF04, §1.7].
 The @{term:def:group-orbit/stabilizer} of $a$ in $G$ is the subgroup $\{g\in G\mid g\cdot a=a\}$ [@DF04, §1.7].
-The action on the power set sends $B\subseteq A$ to $gB=\{g\cdot b\mid b\in B\}$. We say that $g$ @{term:def:group-orbit/preserves} $B$ when $gB=B$, that is, when $g$ belongs to the stabilizer of $B$ for this action.
+The action on the power set sends $B\subseteq A$ to $gB=\{g\cdot b\mid b\in B\}$. We say that $g$ @{term:def:group-orbit/preserves} $B$ when $gB=B$, that is, when $g$ belongs to the @{term:def:group-orbit/stabilizer} of $B$ for this action.
 :::
 
 ::: {.definition #def:free-group-action title="Free actions" defines="free action of a group; free action; free|free"}
 
-An action of $G$ on $A$ (@def:group-orbit) is @{term:def:free-group-action/free} if every stabilizer is trivial [@Rie16, Example 2.3.6], that is, if $g\cdot a=a$ for some $a\in A$ implies $g=1$.
+An action of $G$ on $A$ (@def:group-orbit) is @{term:def:free-group-action/free} if every @{term:def:group-orbit/stabilizer} is trivial [@Rie16, Example 2.3.6], that is, if $g\cdot a=a$ for some $a\in A$ implies $g=1$.
 :::
 
 ::: {.definition #def:permutation-representation title="Permutation representations" defines="permutation representation of a group; permutation representation"}
@@ -89,7 +89,7 @@ A sheaf, and in particular a local system, has a stalk at each point by this def
 
 A @{term:def:algebraic-signature/signature} is a pair $\Omega=(|\Omega|,\operatorname{ari})$ where $|\Omega|$ is a set of @{term:def:algebraic-signature/operation-symbols} and $\operatorname{ari}$ assigns to each $\alpha\in|\Omega|$ a nonnegative integer, the arity of $\alpha$.
 An $\Omega$-algebra is a set $|A|$ with, for each $\alpha\in|\Omega|$, an $\operatorname{ari}(\alpha)$-ary operation $\alpha_A$ on $|A|$ [@Ber15, §2.7].
-The signature is @{term:def:algebraic-signature/one-sorted} because all operations act on a single set.
+The @{term:def:algebraic-signature/signature} is @{term:def:algebraic-signature/one-sorted} because all operations act on a single set.
 :::
 
 ::: {.definition #def:groupoid-cardinality title="Groupoid cardinality" defines="essentially finite; groupoid cardinality"}
@@ -436,7 +436,7 @@ The two inclusions $X\rightrightarrows Y$ agree after composition with $p$ but d
 
 Thus the Zariski atlas of @def:scheme-as-lrs is equivalent to an affine open covering, and the smooth atlas of @def:smooth-manifold is equivalent to an open covering by smooth local models.
 Hausdorffness and second countability do not follow from this atlas condition: the line with two origins, obtained by gluing two copies of $M_1$ along $\bR\setminus\{0\}$, admits such an atlas but its two origins have no disjoint neighborhoods.
-An uncountable disjoint union of copies of $M_1$ is Hausdorff and admits such an atlas, but a countable basis cannot meet every nonempty open component with a basis element contained in that component.
+An uncountable disjoint union of copies of $M_1$ is Hausdorff and admits such an atlas, but a countable @{term:def:based-module} cannot meet every nonempty open component with a @{term:def:based-module} element contained in that component.
 
 ::: {.definition #def:grothendieck-topology-generalization title="Generalization by Grothendieck topology" defines="admissible morphism; mca--atlas|$\mca$-atlas"}
 

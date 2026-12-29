@@ -8,14 +8,14 @@ belong to $\operatorname{SL}_2(\bZ)\ltimes\RR^2$
 
 ::: {.definition #def:singular_ias title="Integral-affine singularity" defines="integral-affine singularity"}
 
-An @{term:def:singular_ias} is an integral-affine cone germ modeled
+An @{term:def:singular_ias} is an integral-affine @{term:def:closed-cone/cone} germ modeled
 by the pseudofan $\mathcal F(V,D)$ of an anticanonical pair
 (@def:ias-pseudofan), together with the following ray data. Choose a
 representative after corner blow-ups and a sequence of successively
 contractible $(-1)$-curves outside its boundary whose contraction gives
 a toric pair. Record, with multiplicity, the rays corresponding to the
 boundary components meeting those exceptional curves. An @{term:def:isomorphism-of-objects/isomorphism}
-of two such singularities is an affine @{term:def:isomorphism-of-objects/isomorphism} of the cone germs
+of two such singularities is an affine @{term:def:isomorphism-of-objects/isomorphism} of the @{term:def:closed-cone/cone} germs
 for which the transported and target multisets of rays determine the
 same deformation type of anticanonical pair after corner blow-ups
 [@ABE22, Definitions 5.8--5.10].
@@ -106,7 +106,7 @@ Near a Type III cusp, [@AET23, Proposition 3.2] says that the @{term:def:period-
 translate of the cocharacter $t\mapsto t^\lambda$ in the boundary
 torus $(I^\perp/I)\otimes\CC^*$. In torus coordinates this means a
 leading term $c\,t^\lambda$ with a holomorphic correction tending to
-the identity as $t\to0$. This is the nilpotent orbit approximation;
+the identity as $t\to0$. This is the nilpotent @{term:def:group-orbit/orbit} approximation;
 the translate $c$ records limiting @{term:def:period-map/period} data, and the cocharacter
 $\lambda$ records the monodromy direction.
 
@@ -150,10 +150,10 @@ parameters are treated by the singularity-collision constructions of
 data at a collision are the resulting integral-affine singularity
 of @def:singular_ias, rather than a list of distinct $I_1$ points.
 
-In the specific mirror construction of [@AEGS25, §4.2], the chosen
-mirror @{term:def:lattice/lattice} and roots $\alpha_i$ give intersection coordinates
+In the specific [mirror]{.other-sense} construction of [@AEGS25, §4.2], the chosen
+[mirror]{.other-sense} @{term:def:lattice/lattice} and roots $\alpha_i$ give intersection coordinates
 $\ell_i=\lambda\cdot\alpha_i$. The notation $P(\lambda)$ refers to
-the Symington polytope made from that mirror surface and its chosen
+the Symington polytope made from that [mirror]{.other-sense} surface and its chosen
 toric model. The associated sphere is obtained by the prescribed
 boundary gluing
 $$
@@ -240,14 +240,14 @@ The $16$-gon with its boundary lines $\ell_1, \ell_{16}, \dots, \ell_{21}$ label
 ## Symmetric parameters at the five Sterk cusps
 
 The labels $\ell_i'$ on the integral affine polygons for the five Sterk cusps identify
-orbits of the indicated symmetry on the marked vertices. They are parameter
+@{term:def:group-orbit/orbits} of the indicated symmetry on the marked vertices. They are parameter
 counts before any closure or realizability condition.
 
 ::: {#fig-ias-v3-st-1 .figure}
 \input{tikz/fig_ias_v3_sterk_1.tex}
 
-The rotational assignment for $(18,2,0)_1$: eight boundary orbits and two
-interior orbits give ten labels. Central symmetry makes the vector closure
+The rotational assignment for $(18,2,0)_1$: eight boundary @{term:def:group-orbit/orbits} and two
+interior @{term:def:group-orbit/orbits} give ten labels. Central symmetry makes the vector closure
 sum vanish.
 :::
 
@@ -267,7 +267,7 @@ The diagonal assignment for $(18,2,0)_1$ has twelve labels.
 ::: {#fig-ias-v3-st-4 .figure}
 \input{tikz/fig_ias_v3_sterk_4.tex}
 
-The horizontal assignment for $(18,2,0)_1$ has eleven orbits: nine on the
+The horizontal assignment for $(18,2,0)_1$ has eleven @{term:def:group-orbit/orbits}: nine on the
 outer cycle and two in the interior. Requiring the half-polygon's vector
 sum to lie on the symmetry axis imposes one linear condition, giving a
 ten-dimensional space of formal length assignments. The drawing
@@ -321,7 +321,7 @@ dictionary; the gluing @{term:def:period-map/periods} and changes of model must 
 ::: {.definition #def:admissible-mirror-cusp title="An admissible isotropic vector" defines="$m$-admissible"}
 Let $M\hookrightarrow\lkt$ be a @{term:def:saturation/primitive} hyperbolic lattice (@not:reflection-groups-sign-convention) and put
 $N=M^\perp$. A @{term:def:saturation/primitive} @{term:def:orthogonal-complement/isotropic} vector $f\in N$ is @{term:def:admissible-mirror-cusp}
-if $\operatorname{div}_N(f)=m$ and there is a @{term:def:saturation/primitive} isotropic
+if $\operatorname{div}_N(f)=m$ and there is a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic}
 $g\in N$ with $(f,g)=m$ and $\operatorname{div}_N(g)=m$
 [@Dol96, §5, Definition preceding Lemma 5.4].
 :::
@@ -334,8 +334,8 @@ N=\langle f,g\rangle\oplus\check M
 \qquad
 \check M\cong f^\perp_N/\ZZ f.
 $$
-If $M$ has rank $r$, then $\check M$ has @{term:def:signature} $(1,19-r)$ and
-rank $20-r$.
+If $M$ has @{term:def:rank-of-free-module/rank} $r$, then $\check M$ has @{term:def:signature} $(1,19-r)$ and
+@{term:def:rank-of-free-module/rank} $20-r$.
 :::
 
 ::: {.proof}
@@ -346,17 +346,16 @@ x-\frac{(x,g)}m f-\frac{(x,f)}m g
 \in\langle f,g\rangle^\perp.
 $$
 Thus $\langle f,g\rangle$ splits (@def:hyperbolic-plane) off integrally. In this decomposition,
-$f^\perp_N=\ZZ f\oplus\check M$. Subtracting signatures from
-$\operatorname{sig}(\lkt)=(3,19)$ gives the stated signature and rank
-[@Dol96, Lemma 5.4 and §6].
+$f^\perp_N=\ZZ f\oplus\check M$. Subtracting @{term:def:signature/signatures} from
+$\operatorname{sig}(\lkt)=(3,19)$ gives the stated @{term:def:signature} and @{term:def:rank-of-free-module/rank} (see [@Dol96, Lemma 5.4 and §6]).
 :::
 
-After fixing this embedding and a positive chamber, Dolgachev's mirror
+After fixing this embedding and a positive chamber, Dolgachev's [mirror]{.other-sense}
 moduli space is the moduli of $\check M$-polarized K3 surfaces
 [@Dol96, §6]. The summand is the scaled @{term:def:hyperbolic-plane} $U(m)$.
 
 For K3 surfaces with a nonsymplectic @{term:def:endomorphism-monoid/involution}, the equivariant
-Lagrangian torus fibrations of [@AE22, Theorem 7.4] use a mirror invariant
+Lagrangian torus fibrations of [@AE22, Theorem 7.4] use a [mirror]{.other-sense} invariant
 lattice
 $$
 \widehat S=(r,a,\delta)
@@ -398,10 +397,10 @@ this condition [@AE22, §8E].
 
 Research: [research#885](https://github.com/dzackgarza/research/issues/885).
 
-How does the lattice-polarized K3 mirror construction above compare with
-SYZ dual torus fibrations, homological mirror symmetry, Batyrev's toric
-hypersurface construction, and Landau–Ginzburg mirrors? In explicit toric
-examples, beginning with $\PP^2$, what is the mirror space and what
+How does the lattice-polarized K3 [mirror]{.other-sense} construction above compare with
+SYZ dual torus fibrations, homological [mirror]{.other-sense} symmetry, Batyrev's toric
+hypersurface construction, and Landau–Ginzburg [mirrors]{.other-sense}? In explicit toric
+examples, beginning with $\PP^2$, what is the @{term:not:hyperbolic-polytope-setting/mirror} space and what
 superpotential or categorical equivalence forms part of the answer?
 :::
 
@@ -411,25 +410,25 @@ superpotential or categorical equivalence forms part of the answer?
 
 Research: [research#655](https://github.com/dzackgarza/research/issues/655).
 
-Fix the polarized moduli functor and the @{term:def:group/group} $\Gamma\leq\Orth^+(T)$ used for its @{term:def:period-map/period} problem. A geometric assertion uses its universal monodromy group; replacing that @{term:def:group/group} by an arithmetic candidate requires the comparison in @prob:group-identification. For a @{term:def:saturation/primitive} isotropic vector $e\in T$, put
+Fix the polarized moduli functor and the @{term:def:group/group} $\Gamma\leq\Orth^+(T)$ used for its @{term:def:period-map/period} problem. A geometric assertion uses its universal monodromy group; replacing that @{term:def:group/group} by an @{term:def:hsd-arithmetic-subgroup/arithmetic} candidate requires the comparison in @prob:group-identification. For a @{term:def:saturation/primitive} isotropic vector $e\in T$, put
 $$
 L_e=e^\perp/\ZZ e,\qquad
 G_e=\operatorname{im}\qty{\operatorname{Stab}_\Gamma(e)\to\Orth(L_e)}.
 $$
-The polarization and level conditions are already part of $\Gamma$. Fix the integral monodromy invariant $\lambda\in L_e$ and the additional marked root $r\in L_e$, with $\lambda\cdot r=0$, and define the full stabilizer of these marked cusp data by
+The polarization and level conditions are already part of $\Gamma$. Fix the integral monodromy invariant $\lambda\in L_e$ and the additional marked root $r\in L_e$, with $\lambda\cdot r=0$, and define the full @{term:def:group-orbit/stabilizer} of these marked cusp data by
 $$
 G_{e,\lambda,r}=\{g\in G_e:g\lambda=\lambda,\ gr=r\}.
 $$
-These are vector stabilizers. If a moduli problem forgets either sign or retains only a ray, state and compare its larger setwise stabilizer explicitly.
+These are vector @{term:def:group-orbit/stabilizers}. If a moduli problem forgets either sign or retains only a ray, state and compare its larger setwise @{term:def:group-orbit/stabilizer} explicitly.
 
 For the Coble integral-affine model $B$ sought in @qst:ias-sterk-symmetry-realization, construct the action
 $$
 G_{e,\lambda,r}\longrightarrow
 \operatorname{Aut}_{\mathrm{IA}}(B,R_{\mathrm{IA}},\mathcal G_r),
 $$
-where $R_{\mathrm{IA}}$ is the full divisor of @def:integral-affine-divisor and $\mathcal G_r$ is the support of the local-system-valued cycle in @def:coble-integral-affine-tuple, with its integer vector coefficients. The action must preserve the component line bundles, singularity charts and cycle coefficients, and transport its quotient marking and selected full lift compatibly with the prescribed @{term:def:lattice/lattice} action. At a collision, use the specified regularization and its cycle transport. Prove that the resulting action agrees with the full stabilizer action under the mirror and specialization comparisons. Determine its @{term:def:kernel-cokernel} and whether its @{term:def:codomain-of-a-map/image} is finite.
+where $R_{\mathrm{IA}}$ is the full divisor of @def:integral-affine-divisor and $\mathcal G_r$ is the support of the local-system-valued cycle in @def:coble-integral-affine-tuple, with its integer vector coefficients. The action must preserve the component line bundles, singularity charts and cycle coefficients, and transport its quotient marking and selected full lift compatibly with the prescribed @{term:def:lattice/lattice} action. At a collision, use the specified regularization and its cycle transport. Prove that the resulting action agrees with the full @{term:def:group-orbit/stabilizer} action under the [mirror]{.other-sense} and specialization comparisons. Determine its @{term:def:kernel-cokernel} and whether its @{term:def:codomain-of-a-map/image} is finite.
 
 For every model in the stated Coble family, construct a unimodular triangulation invariant under this full action after the allowed integral dilation, finite base change and compatible refinements. Require $\mathcal G_r$ and the weighted divisor graph to be subcomplexes; retain the component line bundles and describe the action and triangulation at every singular vertex, including nonsimple singularities. Prove the hypotheses of the particular Kulikov/divisor-model realization theorem used in @qst:ias-model-correspondence.
 
-An action preserving a finite triangulation permutes its finitely many vertices; an integral-affine automorphism in the @{term:def:kernel-cokernel} fixes each regular triangle pointwise, hence fixes $B$ by continuity. Thus such an action has finite @{term:def:codomain-of-a-map/image}. If the proposed stabilizer action has infinite @{term:def:codomain-of-a-map/image}, identify the obstruction and determine the appropriate model or precise equivariant replacement; restricting to an arbitrary finite subgroup does not answer this question.
+An action preserving a finite triangulation permutes its finitely many vertices; an integral-affine automorphism in the @{term:def:kernel-cokernel} fixes each regular triangle pointwise, hence fixes $B$ by continuity. Thus such an action has finite @{term:def:codomain-of-a-map/image}. If the proposed @{term:def:group-orbit/stabilizer} action has infinite @{term:def:codomain-of-a-map/image}, identify the obstruction and determine the appropriate model or precise equivariant replacement; restricting to an arbitrary finite subgroup does not answer this question.
 :::

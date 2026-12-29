@@ -34,12 +34,12 @@ transcendental lattice is
 $T(X)=\operatorname{NS}(X)^\perp\subset H^2(X,\ZZ)$.
 It is an integral Hodge substructure; after tensoring with $\QQ$,
 the polarization splits $H^2(X,\QQ)$ into its algebraic and
-transcendental parts. Integral orthogonal direct-sum splitting need
+transcendental parts. Integral @{term:def:orthogonal-complement/orthogonal} direct-sum splitting need
 not hold because the two primitive sublattices can be glued through
 their discriminant groups [@Huy16, §§1.2–1.3].
-For a nonprojective compact complex K3 surface, the same orthogonal
+For a nonprojective compact complex K3 surface, the same @{term:def:orthogonal-complement/orthogonal}
 definition of $T(X)$ is available, but $\operatorname{NS}(X)$ need not
-have hyperbolic signature. Consequently its orthogonal complement
+have hyperbolic @{term:def:signature}. Consequently its orthogonal complement
 need not be a polarizable, irreducible Hodge structure
 [@Huy16, Ch. 3, §2].
 
@@ -65,9 +65,9 @@ H^k(X,\mathbb R)=
 \bigoplus_{j\geq0}L^jP^{k-2j}.
 $$
 The summands respect the Hodge decomposition. On a compact Kähler
-surface the real cup-product form has signature
+surface the real cup-product form has @{term:def:signature}
 $(2h^{2,0}+1,h^{1,1}-1)$ and its restriction to real $(1,1)$ classes
-has signature $(1,h^{1,1}-1)$. In particular, the orthogonal
+has @{term:def:signature} $(1,h^{1,1}-1)$. In particular, the orthogonal
 complement of a Kähler class in $H^{1,1}(X,\mathbb R)$ is negative
 definite [@Voi07; @Huy05, Ch. 3]. The corresponding statement for
 the Néron–Severi @{term:def:group/group} is the algebraic Hodge [index]{.other-sense} theorem.
@@ -75,7 +75,7 @@ the Néron–Severi @{term:def:group/group} is the algebraic Hodge [index]{.othe
 ## Orthogonal period domains {#sec-hsd-period-domains}
 
 :::{.definition #def:hsd-period-domain title="The type IV period domain" defines="type IV period domain; omega-l|$\Omega_L$; omega-l-plus|$\Omega_L^+$; omega-l-2|$\Omega_L^-$; period domain; period domains; period; domain; domains"}
-Let $L$ be a nondegenerate (@def:polarization) integral @{term:def:lattice/lattice} of signature (@def:signature) $(2,n)$, with $n\geq1$. Extend its pairing complex-bilinearly. The @{term:def:hsd-period-domain} of $L$ is
+Let $L$ be a nondegenerate (@def:polarization) integral @{term:def:lattice/lattice} of @{term:def:signature} $(2,n)$, with $n\geq1$. Extend its pairing complex-bilinearly. The @{term:def:hsd-period-domain} of $L$ is
 
 \begin{align*}
 \Omega_L&=\{[z]\in\mathbb P(L_{\mathbb C}):(z,z)=0,\ (z,\bar z)>0\}
@@ -92,7 +92,7 @@ Write $z=x+iy$. The @{term:def:period-map/period} conditions say
 x^2&=y^2>0,&(x,y)&=0.
 \end{align*}
 
-Thus $(x,y)$ is an oriented orthogonal basis of a positive plane. Multiplication by $a+ib\ne0$ changes this basis by a matrix of determinant $a^2+b^2>0$. Conversely, an oriented positive plane admits an oriented orthogonal basis of equal length, unique up to rotation and positive rescaling. We obtain
+Thus $(x,y)$ is an oriented @{term:def:orthogonal-complement/orthogonal} @{term:def:based-module} of a positive plane. Multiplication by $a+ib\ne0$ changes this @{term:def:based-module} by a matrix of determinant $a^2+b^2>0$. Conversely, an oriented positive plane admits an oriented @{term:def:orthogonal-complement/orthogonal} @{term:def:based-module} of equal length, unique up to rotation and positive rescaling. We obtain
 
 \begin{align*}
 \Omega_L&\xrightarrow{\sim}\operatorname{Gr}^{+,\mathrm{or}}_2(L_{\mathbb R}),&
@@ -100,18 +100,18 @@ Thus $(x,y)$ is an oriented orthogonal basis of a positive plane. Multiplication
 \Omega_L^+&\cong\operatorname{SO}^0(2,n)/(\operatorname{SO}(2)\times\operatorname{SO}(n)).
 \end{align*}
 
-Complex conjugation reverses the orientation and exchanges the components. The connected stabilizer contains $\operatorname{SO}(2)\cong\operatorname U(1)$, which supplies the invariant complex structure.
+Complex conjugation reverses the orientation and exchanges the components. The connected @{term:def:group-orbit/stabilizer} contains $\operatorname{SO}(2)\cong\operatorname U(1)$, which supplies the invariant complex structure.
 :::
 
 :::{.remark #rmk:hsd-spinor-conventions title="Components and the real spinor norm"}
-Use the real spinor norm $\theta(r_v)=\operatorname{sign}(v^2)$ for the reflection
-$r_v(x)=x-2(x,v)v/(v,v)$. For signature $(p,q)$, let $\varepsilon_+(g)$ be the character describing whether $g$ preserves the orientation component of maximal positive planes. Then
+Use the real spinor @{term:def:spinor-norm/norm} $\theta(r_v)=\operatorname{sign}(v^2)$ for the @{term:def:reflection-in-a-vector/reflection}
+$r_v(x)=x-2(x,v)v/(v,v)$. For @{term:def:signature} $(p,q)$, let $\varepsilon_+(g)$ be the character describing whether $g$ @{term:def:group-orbit/preserves} the orientation component of maximal positive planes. Then
 
 \begin{align*}
 \varepsilon_+(g)&=\det(g)\theta(g).
 \end{align*}
 
-Indeed, reflection in a positive vector has $(\det,\theta,\varepsilon_+)=(-1,+1,-1)$, while reflection in a negative vector has $(-1,-1,+1)$. The Cartan–Dieudonné theorem extends the identity to every isometry. Hence
+Indeed, @{term:def:reflection-in-a-vector/reflection} in a positive vector has $(\det,\theta,\varepsilon_+)=(-1,+1,-1)$, while @{term:def:reflection-in-a-vector/reflection} in a negative vector has $(-1,-1,+1)$. The Cartan–Dieudonné theorem extends the identity to every isometry. Hence
 
 \begin{align*}
 \operatorname O^+(p,q)&=\ker(\det\cdot\theta),&
@@ -119,11 +119,11 @@ Indeed, reflection in a positive vector has $(\det,\theta,\varepsilon_+)=(-1,+1,
 \Omega_L^+&\cong\operatorname O^+(2,n)/(\operatorname{SO}(2)\times\operatorname O(n)).
 \end{align*}
 
-Some references normalize the spinor norm by $\theta'(r_v)=-\operatorname{sign}(v^2)$; then $\theta'=\det\cdot\theta$, and $\operatorname O^+$ is its @{term:def:kernel-cokernel}. With the first convention, the sheet-preserving @{term:def:group/group} in signature $(1,n)$ satisfies $\theta(g)=\det(g)$.
+Some references normalize the spinor @{term:def:spinor-norm/norm} by $\theta'(r_v)=-\operatorname{sign}(v^2)$; then $\theta'=\det\cdot\theta$, and $\operatorname O^+$ is its @{term:def:kernel-cokernel}. With the first convention, the sheet-preserving @{term:def:group/group} in @{term:def:signature} $(1,n)$ satisfies $\theta(g)=\det(g)$.
 :::
 
 :::{.construction #cons:hsd-tube-coordinates title="Tube coordinates for the orthogonal domain" defines="tube coordinates; v|$V$; w-z|$w(z)$"}
-Choose real isotropic (@def:orthogonal-complement) vectors $e,f$ with $(e,f)=1$, and put $V=\langle e,f\rangle^\perp$, of signature (@def:signature) $(1,n-1)$. In @{term:cons:hsd-tube-coordinates}, @{term:cons:hsd-tube-coordinates/w-z} is given, for $z\in V_{\mathbb C}$, by
+Choose real @{term:def:isotropic-subspace/isotropic} vectors $e,f$ with $(e,f)=1$, and put $V=\langle e,f\rangle^\perp$, of @{term:def:signature} $(1,n-1)$. In @{term:cons:hsd-tube-coordinates}, @{term:cons:hsd-tube-coordinates/w-z} is given, for $z\in V_{\mathbb C}$, by
 
 \begin{align*}
 w(z)&=f+z-\tfrac12(z,z)e.
@@ -140,18 +140,18 @@ For $n=1$, this is the ordinary upper half-plane. Rational choices of $e,f$ are 
 :::
 
 :::{.example #ex:hsd-conic-half-plane title="The conic and the upper half-plane"}
-Take coordinates $(a,b,c)$ with quadratic form $a^2+2bc$, of signature $(2,1)$. The preceding construction becomes
+Take coordinates $(a,b,c)$ with quadratic form $a^2+2bc$, of @{term:def:signature} $(2,1)$. The preceding construction becomes
 
 \begin{align*}
 \mathbb H&\longrightarrow\{[a:b:c]\in\mathbb P^2_{\mathbb C}:a^2+2bc=0\},&
 z&\longmapsto[z:-z^2/2:1].
 \end{align*}
 
-The Hermitian square of this representative is $|z|^2-\operatorname{Re}(z^2)=2(\operatorname{Im}z)^2$. Positivity therefore selects the upper and lower half-planes; choose the component $\operatorname{Im}z>0$. Projection from the isotropic point $[0:1:0]$ gives the inverse $[a:b:c]\mapsto a/c$. The denominator cannot vanish at a positive @{term:def:period-map/period}: the conic equation would then force $a=0$, leaving that isotropic point, whose Hermitian square is zero.
+The Hermitian square of this representative is $|z|^2-\operatorname{Re}(z^2)=2(\operatorname{Im}z)^2$. Positivity therefore selects the upper and lower half-planes; choose the component $\operatorname{Im}z>0$. Projection from the @{term:def:isotropic-subspace/isotropic} point $[0:1:0]$ gives the inverse $[a:b:c]\mapsto a/c$. The denominator cannot vanish at a positive @{term:def:period-map/period}: the conic equation would then force $a=0$, leaving that @{term:def:isotropic-subspace/isotropic} point, whose Hermitian square is zero.
 :::
 
 :::{.remark #rmk:hsd-discriminant-arrangements title="Discriminant arrangements"}
-For a @{term:def:lattice/lattice} $L$ of signature $(2,n)$, put
+For a @{term:def:lattice/lattice} $L$ of @{term:def:signature} $(2,n)$, put
 
 \begin{align*}
 R_{-2}(L)&=\{\delta\in L:(\delta,\delta)=-2\},&
@@ -160,12 +160,12 @@ R_{-2}(L)&=\{\delta\in L:(\delta,\delta)=-2\},&
 
 This is the root hyperplane arrangement, or *discriminant arrangement*. For polarized K3 surfaces the ample @{term:def:period-map/periods} form its complement in the appropriate [domain]{.other-sense}; the quasi-polarized @{term:def:period-map/periods} permit these hyperplanes [@GHS13, Thm. 2.9]. In other @{term:def:period-map/period} problems the excluded arrangement depends on the moduli problem and its Torelli theorem.
 
-The orthogonal @{term:def:period-map/period} @{term:def:lattice/lattices} have the following signatures [@GHS13, Proposition 3.2 and §5.1]:
+The @{term:def:lattice-isometries/orthogonal} @{term:def:period-map/period} @{term:def:lattice/lattices} have the following @{term:def:signature/signatures} (see [@GHS13, Proposition 3.2 and §5.1]):
 
-| @{term:def:period-map/initial-period} problem | Signature of the orthogonal @{term:def:period-map/period} @{term:def:lattice/lattice} |
+| @{term:def:period-map/initial-period} problem | @{term:def:signature/initial-signature} of the @{term:def:lattice-isometries/orthogonal} @{term:def:period-map/period} @{term:def:lattice/lattice} |
 | --- | --- |
 | Polarized K3 surfaces | $(2,19)$ |
-| K3 surfaces polarized by a @{term:def:lattice/lattice} of signature $(1,r-1)$ | $(2,20-r)$ |
+| K3 surfaces polarized by a @{term:def:lattice/lattice} of @{term:def:signature} $(1,r-1)$ | $(2,20-r)$ |
 | Polarized abelian surfaces and their Kummer surfaces | $(2,3)$ |
 | Enriques surfaces | $(2,10)$ |
 | Polarized generalized Kummer varieties | $(2,4)$ |
@@ -173,7 +173,7 @@ The orthogonal @{term:def:period-map/period} @{term:def:lattice/lattices} have t
 | Polarized manifolds of K3$^{[m]}$ type, $m\geq2$ | $(2,20)$ |
 | Polarized O'Grady tenfolds | $(2,21)$ |
 
-For lattice-polarized K3 surfaces the @{term:def:period-map/period} @{term:def:lattice/lattice} is the orthogonal complement of the prescribed polarization @{term:def:lattice/lattice} in $\Lambda_{\mathrm{K3}}$. For the irreducible symplectic examples, it is the orthogonal complement of a positive polarization class in the Beauville @{term:def:lattice/lattice}. Removing a positive direction explains the signatures in the table. These [domains]{.other-sense} supply arithmetic @{term:def:hsd-period-domain/period} quotients; the actual moduli @{term:def:codomain-of-a-map/image} and arithmetic group still depend on the marking and polarization data. In particular, the abelian and Kummer moduli problems need not have the same arithmetic quotient [@GHS13, §3.2].
+For lattice-polarized K3 surfaces the @{term:def:period-map/period} @{term:def:lattice/lattice} is the orthogonal complement of the prescribed polarization @{term:def:lattice/lattice} in $\Lambda_{\mathrm{K3}}$. For the irreducible symplectic examples, it is the orthogonal complement of a positive polarization class in the Beauville @{term:def:lattice/lattice}. Removing a positive direction explains the @{term:def:signature/signatures} in the table. These [domains]{.other-sense} supply @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:hsd-period-domain/period} quotients; the actual moduli @{term:def:codomain-of-a-map/image} and arithmetic group still depend on the marking and polarization data. In particular, the abelian and Kummer moduli problems need not have the same @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient [@GHS13, §3.2].
 
 The marked complex K3 period domain has complex dimension $20$.
 Fixing a @{term:def:saturation/primitive} positive class $h$ of square $2d$ imposes the

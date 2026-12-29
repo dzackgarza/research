@@ -48,7 +48,7 @@ $$
 is a presheaf.
 :::
 
-::: {.definition #def:form-categories title="Form categories" defines="$\mathcal B_{R,W}$; mcq-r-w|$\mcq_{R,W}$; variable-value category; bil-mod-r|$\mathbf{BilMod}_R$; p-bil|$p_{\mathrm{Bil}}$; quad-mod-r|$\mathbf{QuadMod}_R$; p-quad|$p_{\mathrm{Quad}}$"}
+::: {.definition #def:form-categories title="Form categories" defines="$\mathcal B_{R,W}$; mcq-r-w|$\mcq_{R,W}$; variable-value category; bil-mod-r|$\mathbf{BilMod}_R$; p-bil|$p_{\mathrm{Bil}}$; quad-mod-r|$\mathbf{QuadMod}_R$; p-quad|$p_{\mathrm{Quad}}$; preserves"}
 
 For fixed value module $W$, define $\mathcal B_{R,W}$ to have pairs $(M,b)$ with $b\in\Bil_{R,W}(M)$ and @{term:def:cells/morphisms}
 $$
@@ -184,7 +184,7 @@ If $b$ is symmetric, $b^\sharp={}^\sharp b$, so the two exact sequences are the 
 If $b$ is @{term:def:skew-symmetric-form/skew-symmetric}, ${}^\sharp b=-b^\sharp$; multiplication by $-1$ on $\Hom_R(M,W)$ induces the unique @{term:def:isomorphism-of-objects/isomorphisms} between the corresponding @{term:def:kernel-cokernel/kernels} and @{term:def:kernel-cokernel/cokernels}.
 :::
 
-::: {.definition #def:orthogonal-sum title="Orthogonal sum" defines="orthogonal sum; orthogonal-sums|orthogonal sums"}
+::: {.definition #def:orthogonal-sum title="Orthogonal sum" defines="orthogonal sum; orthogonal-sums|orthogonal sums; orthogonal; initial-orthogonal|Orthogonal"}
 
 Let $\iota_M\colon M\to M\oplus N$ and $\iota_N\colon N\to M\oplus N$ be the @{term:def:preadditive/biproduct} injections.
 The @{term:def:orthogonal-sum} $(M,b_M)\perp(N,b_N)$ is the unique bilinear module $(M\oplus N,b_{M\perp N})$ satisfying
@@ -215,7 +215,7 @@ The quadratic form category has the analogous @{term:def:orthogonal-sum}.
 
 ## Orthogonality {#sec-orthogonality}
 
-::: {.definition #def:orthogonal-complement title="Left and right orthogonal complements" defines="left orthogonal complement; right orthogonal complement; lambda-iota-l|$\lambda_{\iota}^{\mathrm L}$; lambda-iota-r|$\lambda_{\iota}^{\mathrm R}$; perp-b-t|${}^{\perp_b}T$; t-perp-b|$T^{\perp_b}$; isotropic; orthogonal; orthogonal complement"}
+::: {.definition #def:orthogonal-complement title="Left and right orthogonal complements" defines="left orthogonal complement; right orthogonal complement; lambda-iota-l|$\lambda_{\iota}^{\mathrm L}$; lambda-iota-r|$\lambda_{\iota}^{\mathrm R}$; perp-b-t|${}^{\perp_b}T$; t-perp-b|$T^{\perp_b}$; isotropic; orthogonal; orthogonal complement; totally isotropic; initial-orthogonal|Orthogonal"}
 
 Let $(M,W,b)$ be a bilinear module and let $\iota\colon T\injects M$ be a monomorphism of $R$-modules.
 Define
@@ -326,7 +326,7 @@ $$
 \{x\in M : b(y,x)=0\text{ for all }y\in\iota(S)\},
 $$
 which depends only on $\iota(S)$, so $S^\perp$ depends only on the subobject $S$.
-If $\iota(S)\subseteq\iota'(T)$, every $x$ orthogonal to $\iota'(T)$ is orthogonal to $\iota(S)$, so $T^\perp\subseteq S^\perp$.
+If $\iota(S)\subseteq\iota'(T)$, every $x$ @{term:def:orthogonal-complement/orthogonal} to $\iota'(T)$ is @{term:def:orthogonal-complement/orthogonal} to $\iota(S)$, so $T^\perp\subseteq S^\perp$.
 
 Both $S\subseteq T^\perp$ and $T\subseteq S^\perp$ state that $b(y,z)=0$ for all $y$ in the @{term:def:codomain-of-a-map/image} of $T$ and $z$ in the @{term:def:codomain-of-a-map/image} of $S$, the second after the symmetry $b(y,z)=b(z,y)$.
 So the two conditions are equivalent.
@@ -437,8 +437,8 @@ This is the standard bijection between forms and matrices on a free module [@MH7
 ::: {.proposition #prop:gram-congruence title="Congruence"}
 
 Let $M$ be @{term:def:free-module/free} with @{term:def:based-module} $e_1,\dots,e_n$ and Gram matrix $G=\qty{b(e_i,e_j)}$ as in @prop:gram-matrix-free-module.
-Let $e'_1,\dots,e'_n$ be a second basis and let $P$ be the invertible matrix whose $j$-th column holds the coordinates of $e'_j$ in the basis $e$.
-Then the Gram matrix in the basis $e'$ is
+Let $e'_1,\dots,e'_n$ be a second @{term:def:based-module} and let $P$ be the invertible matrix whose $j$-th column holds the coordinates of $e'_j$ in the @{term:def:based-module} $e$.
+Then the Gram matrix in the @{term:def:based-module} $e'$ is
 $$
 G'=P^{\mathsf T}GP,
 $$
@@ -451,7 +451,7 @@ If $e'_j=\Sum_iP_{ij}e_i$ then
 $$
 G'_{ij}=b(e'_i,e'_j)=\Sum_{k,l}P_{ki}\,G_{kl}\,P_{lj}=(P^{\mathsf T}GP)_{ij}
 $$
-by bilinearity; and conversely an invertible $P$ defines a second basis $e'$ of the same form, so congruent matrices are the Gram matrices of one form in two bases (@prop:gram-matrix-free-module) [@MH73, I §2.3].
+by bilinearity; and conversely an invertible $P$ defines a second @{term:def:based-module} $e'$ of the same form, so congruent matrices are the Gram matrices of one form in two bases (@prop:gram-matrix-free-module) [@MH73, I §2.3].
 :::
 
 ::: {.definition #def:cartan-matrix title="The Cartan matrix" defines="Cartan matrix; Cartan integer; d-j|$d_j$; cartan-integers|Cartan integers"}
@@ -489,13 +489,13 @@ Unequal diagonal weights alone do not force nonsymmetry: $G=\operatorname{diag}(
 
 ::: {.definition #def:determinant-class title="The determinant" defines="$R^{\bullet}$; r-bullet-2|$(R^{\bullet})^{2}$; determinant class"}
 
-Let the underlying free module have finite rank. Write @{term:def:determinant-class} for the @{term:def:group/group} of units of $R$ and $(R^{\bullet})^{2}$ for the subgroup of squares of units.
-By @prop:gram-congruence the determinant of a Gram matrix changes by the square of a unit under change of basis (@def:based-module), so a perfect (@def:polarization) form on a free (@def:free-module) module has a well-defined
+Let the underlying free module have finite @{term:def:rank-of-free-module/rank}. Write @{term:def:determinant-class} for the @{term:def:group/group} of units of $R$ and $(R^{\bullet})^{2}$ for the subgroup of squares of units.
+By @prop:gram-congruence the determinant of a Gram matrix changes by the square of a unit under change of @{term:def:based-module}, so a perfect (@def:polarization) form on a free (@def:free-module) module has a well-defined
 $$
 \det(b)\in R^{\bullet}/(R^{\bullet})^{2},
 $$
 and a general form on a @{term:def:free-module} has a well-defined class in the quotient @{term:def:semigroup-monoid/monoid} $R/(R^{\bullet})^{2}$ [@MH73, I §2.5].
-Under @{term:def:orthogonal-sum} the rank adds and the determinant multiplies [@MH73, I §3, display before (3.1)].
+Under @{term:def:orthogonal-sum} the @{term:def:rank-of-free-module/rank} adds and the determinant multiplies [@MH73, I §3, display before (3.1)].
 :::
 
 ::: {.proposition #prop:alternating-gram title="Alternating forms in a basis"}
@@ -519,7 +519,7 @@ If every $b(e_i,e_i)$ vanishes then $b(x,x)=0$ for every $x$; conversely $b(e_i,
 
 ::: {.example #ex:symmetric-zero-diagonal-not-alternating title="A symmetric form with vanishing diagonal that is not alternating"}
 
-Let $b$ be the @{term:def:form-axioms} on $\bZ^{2}$ with Gram matrix $\qty{\begin{smallmatrix}0&1\\1&0\end{smallmatrix}}$ in the standard basis $e_1,e_2$.
+Let $b$ be the @{term:def:form-axioms} on $\bZ^{2}$ with Gram matrix $\qty{\begin{smallmatrix}0&1\\1&0\end{smallmatrix}}$ in the standard @{term:def:based-module} $e_1,e_2$.
 Then $b(e_1,e_1)=b(e_2,e_2)=0$, and
 $$
 b(e_1+e_2,e_1+e_2)=b(e_1,e_1)+2\,b(e_1,e_2)+b(e_2,e_2)=2\neq0,
@@ -562,7 +562,7 @@ If both forms are perfect (@def:polarization) and both modules are finitely gene
 
 ::: {.proposition #prop:tensor-gram title="Gram matrix and determinant of a tensor product"}
 
-If $M$ and $N$ are @{term:def:free-module/free} of ranks $m$ and $n$ with Gram matrices $G_M$ and $G_N$, the Gram matrix of $b_M\tensor_R b_N$ in the product @{term:def:based-module} is the Kronecker product $G_M\tensor_R G_N$, and
+If $M$ and $N$ are @{term:def:free-module/free} of @{term:def:rank-of-free-module/ranks} $m$ and $n$ with Gram matrices $G_M$ and $G_N$, the Gram matrix of $b_M\tensor_R b_N$ in the product @{term:def:based-module} is the Kronecker product $G_M\tensor_R G_N$, and
 $$
 \det(b_M\tensor_R b_N)=\det(b_M)^{\,n}\det(b_N)^{\,m}.
 $$
@@ -576,7 +576,7 @@ The Gram matrix is the Kronecker product because $(b_M\tensor b_N)(e_i\tensor f_
 ::: {.definition #def:form-twist title="Twisting" defines="twist; b-lambda|$b(\lambda)$; m-lambda|$M(\lambda)$; twists|twists"}
 
 For $\lambda\in R$ the @{term:def:form-twist} $b(\lambda)$ of $(M,b)$ is the form $\lambda b$ on the same module, written $M(\lambda)$.
-Its Gram matrix in a @{term:def:based-module} is $\lambda G$, its adjoint (@def:polarization) maps are $\lambda\,b^{\sharp}$ and $\lambda\,{}^{\sharp}b$, and on a free (@def:free-module) module of rank $n$
+Its Gram matrix in a @{term:def:based-module} is $\lambda G$, its adjoint (@def:polarization) maps are $\lambda\,b^{\sharp}$ and $\lambda\,{}^{\sharp}b$, and on a free (@def:free-module) module of @{term:def:rank-of-free-module/rank} $n$
 $$
 \det\qty{b(\lambda)}=\lambda^{\,n}\det(b).
 $$
@@ -587,7 +587,7 @@ For $\lambda$ a unit it is an @{term:def:isomorphism-of-objects/isomorphism} of 
 
 ## Signatures at real places {#sec-signature}
 
-::: {.definition #def:signature title="Signature" defines="signature; sig-v-b|$\operatorname{sig}(V,b)$; r|$r$; set of real places; sigma-infty-r|$\Sigma_\infty(R)$; sig-sigma-m-b|$\operatorname{sig}_\sigma(M,b)$; sig-r-m-b|$\operatorname{sig}_R(M,b)$; signatures|signatures; initial-signature|Signature"}
+::: {.definition #def:signature title="Signature" defines="signature; sig-v-b|$\operatorname{sig}(V,b)$; r|$r$; set of real places; sigma-infty-r|$\Sigma_\infty(R)$; sig-sigma-m-b|$\operatorname{sig}_\sigma(M,b)$; sig-r-m-b|$\operatorname{sig}_R(M,b)$; signatures|signatures; initial-signature|Signature; initial-signatures|Signatures"}
 
 Let $F$ be an ordered field and let $b$ be a symmetric bilinear form on a finite-dimensional $F$-vector space $V$.
 Define
@@ -609,8 +609,8 @@ Let $b$ be an $R$-valued symmetric form on an $R$-module $M$ such that $M\tensor
 $$
 \operatorname{sig}_\sigma(M,b)
 $$
-be the signature of the scalar extension along $\sigma$ from @def:module-base-change.
-The signature over $R$ is the tuple
+be the @{term:def:signature} of the scalar extension along $\sigma$ from @def:module-base-change.
+The @{term:def:signature} over $R$ is the tuple
 $$
 \operatorname{sig}_R(M,b)
 \definedas
@@ -641,7 +641,7 @@ Hence $\operatorname{sig}_\sigma(M,b)=(0,0,1)$.
 
 Let $F$ be an ordered field and let $b$ be a @{term:def:polarization/perfect} symmetric bilinear form on a finite-dimensional $F$-vector space $V$.
 Then $V\cong V^{+}\perp V^{-}$ with $b$ @{term:def:definiteness/positive-definite} on $V^{+}$ and @{term:def:definiteness/negative-definite} on $V^{-}$, and the two dimensions depend only on the @{term:def:isomorphism-of-objects/isomorphism} class of $(V,b)$: $\dim V^{+}$ is the greatest dimension of a @{term:def:definiteness/positive-definite} subspace of $V$ [@MH73, III §2.5].
-So the signature of @def:signature is $(\dim V^{+},\dim V^{-},0)$ and $p+q=\dim V$.
+So the @{term:def:signature} of @def:signature is $(\dim V^{+},\dim V^{-},0)$ and $p+q=\dim V$.
 For a @{term:def:definiteness} $b$ the same conclusions hold with $r=\dim\radic(V)$ nonzero, and $p+q+r=\dim V$.
 :::
 
@@ -652,8 +652,8 @@ An ordered field has characteristic $0$, hence $2$ is a unit and
 $$
 2\,b(u,v)=b(u+v,u+v)-b(u,u)-b(v,v).
 $$
-That identity gives a vector of nonzero square and hence, by @thm:orthogonal-decomposition, an orthogonal @{term:def:based-module}.
-Given an orthogonal basis, $V=V^{+}\perp V^{-}$ with the two summands @{term:def:definiteness/definite}, and $\dim V^{+}$ is maximal among @{term:def:definiteness/positive-definite} subspaces because such a subspace meets (@def:replete-full-meet) $V^{-}$ only at $0$.
+That identity gives a vector of nonzero square and hence, by @thm:orthogonal-decomposition, an @{term:def:orthogonal-complement/orthogonal} @{term:def:based-module}.
+Given an @{term:def:orthogonal-complement/orthogonal} @{term:def:based-module}, $V=V^{+}\perp V^{-}$ with the two summands @{term:def:definiteness/definite}, and $\dim V^{+}$ is maximal among @{term:def:definiteness/positive-definite} subspaces because such a subspace meets (@def:replete-full-meet) $V^{-}$ only at $0$.
 
 For degenerate $b$, let $N$ be a complement of $\radic(V)$.
 Every pairing with $\radic(V)$ vanishes, so $V\cong\radic(V)\perp N$; the restriction $b|_N$ is perfect, because an element of $N$ pairing to zero with $N$ pairs to zero with all of $V$; and the perfect case applied to $N$ gives $V\cong V^{+}\perp V^{-}\perp\radic(V)$ and $p+q+r=\dim V$.
@@ -678,13 +678,13 @@ Then $b$ is
 :::
 
 ::: {#conv:negative-definite-root-lattices .convention defines="negative definite root lattice; negative definite root lattices" title="Sign of the root lattices"}
-We use @{term:conv:negative-definite-root-lattices/negative-definite-root-lattices} (@def:definiteness) here, so the forms on $A_n$, $D_n$ and $E_n$ are negative definite and the hyperbolic (@def:definiteness) signature (@def:signature) is $(1,n-1,0)$.
+We use @{term:conv:negative-definite-root-lattices/negative-definite-root-lattices} (@def:definiteness) here, so the forms on $A_n$, $D_n$ and $E_n$ are negative definite and the hyperbolic (@def:definiteness) @{term:def:signature} is $(1,n-1,0)$.
 :::
 
 ## Isotropy and Witt decomposition {#sec-witt}
 
 ::: {.notation #not:rank-one-form title="Rank-one forms" defines="$\langle u\rangle$"}
-For a unit $u\in R^\times$, write @{term:not:rank-one-form} for the @{term:def:free-module} of rank $1$ with basis $e$ and bilinear form $b(e,e)=u$.
+For a unit $u\in R^\times$, write @{term:not:rank-one-form} for the @{term:def:free-module} of @{term:def:rank-of-free-module/rank} $1$ with @{term:def:based-module} $e$ and bilinear form $b(e,e)=u$.
 :::
 
 ::: {.proposition #prop:rank-one-isometries title="Isometry of rank-one forms"}
@@ -692,7 +692,7 @@ For units $u,u'\in R^\times$, $\langle u\rangle\cong\langle u'\rangle$ if and on
 :::
 
 ::: {.proof}
-An @{term:def:isomorphism-of-objects/isomorphism} of the underlying rank-one @{term:def:free-module/free-modules} sends the basis of the second to $\alpha e$ in the first for a unit $\alpha$. It preserves the form precisely when $u'=b(\alpha e,\alpha e)=\alpha^2u$.
+An @{term:def:isomorphism-of-objects/isomorphism} of the underlying rank-one @{term:def:free-module/free-modules} sends the @{term:def:based-module} of the second to $\alpha e$ in the first for a unit $\alpha$. It @{term:def:form-categories/preserves} the form precisely when $u'=b(\alpha e,\alpha e)=\alpha^2u$.
 :::
 
 ::: {.definition #def:hyperbolic-plane title="The hyperbolic plane" defines="hyperbolic plane; u|$U$; hyperbolic-planes|hyperbolic planes"}
@@ -702,7 +702,7 @@ b(e,e)=b(f,f)=0,\qquad b(e,f)=b(f,e)=1.
 $$
 :::
 
-Its Gram matrix $\qty{\begin{smallmatrix}0&1\\1&0\end{smallmatrix}}$ has determinant $-1$, so the form is @{term:def:polarization/perfect}. It is even (@def:even-bilinear-form), since $b(xe+yf,xe+yf)=2xy$. Over an ordered field its eigenvalues are $1,-1$, giving signature $(1,1,0)$.
+Its Gram matrix $\qty{\begin{smallmatrix}0&1\\1&0\end{smallmatrix}}$ has determinant $-1$, so the form is @{term:def:polarization/perfect}. It is even (@def:even-bilinear-form), since $b(xe+yf,xe+yf)=2xy$. Over an ordered field its eigenvalues are $1,-1$, giving @{term:def:signature} $(1,1,0)$.
 
 ::: {.definition #def:split-form title="Split forms" defines="split form; split|split"}
 A perfect @{term:def:form-axioms} $b$ on $M$ is @{term:def:split-form/split} if $M$ has a direct summand $N$ with $N=N^{\perp_b}$ [@MH73, I §6.1].
@@ -738,23 +738,23 @@ Existence does not need $2$ to be a unit: if $v$ is @{term:def:orthogonal-comple
 So the induction produces $S\perp A$ with $A$ anisotropic over any field.
 
 Since $A$ is anisotropic, $i(S\perp A)+i(S)\leq\dim S=2i(S)$ [@MH73, III Lem. 1.3 and the paragraph following its proof].
-Every totally isotropic subspace of $S$ is also totally isotropic in $S\perp A$, so the reverse inequality gives $i(V)=i(S)$.
+Every totally isotropic subspace of $S$ is also @{term:def:orthogonal-complement/totally-isotropic} in $S\perp A$, so the reverse inequality gives $i(V)=i(S)$.
 The anisotropic representative of a @{term:def:witt-class} is unique up to @{term:def:isomorphism-of-objects/isomorphism} over every field, including characteristic $2$ [@MH73, III Thm. 1.7].
-For $S=0$ and $A=H(F)$ (@def:hyperbolic-form), the standard isotropic line in $A$ has dimension $1=\tfrac12\dim A$, so $i(S\perp A)=1$ whereas $i(S)=0$.
+For $S=0$ and $A=H(F)$ (@def:hyperbolic-form), the standard @{term:def:orthogonal-complement/isotropic} line in $A$ has dimension $1=\tfrac12\dim A$, so $i(S\perp A)=1$ whereas $i(S)=0$.
 :::
 
 ::: {.example #ex:witt-index-over-Q title="Witt index and signature"}
 
-Over a real closed field every positive element is a square, so by @thm:sylvester a perfect @{term:def:form-axioms} of signature $(p,q,0)$ is $p\langle1\rangle\perp q\langle-1\rangle$.
+Over a real closed field every positive element is a square, so by @thm:sylvester a perfect @{term:def:form-axioms} of @{term:def:signature} $(p,q,0)$ is $p\langle1\rangle\perp q\langle-1\rangle$.
 Each summand $\langle1\rangle\perp\langle-1\rangle$ is split [@MH73, I §6.1], so the @{term:def:witt-index} is $\min(p,q)$.
 
 Over $\bQ$ the @{term:def:witt-index} can be strictly smaller.
-The form $x^{2}+y^{2}-3z^{2}$ has signature $(2,1,0)$, so $\min(p,q)=1$, and it is anisotropic over $\bQ$, so its @{term:def:witt-index} is $0$.
+The form $x^{2}+y^{2}-3z^{2}$ has @{term:def:signature} $(2,1,0)$, so $\min(p,q)=1$, and it is anisotropic over $\bQ$, so its @{term:def:witt-index} is $0$.
 For a @{term:def:saturation/primitive} integral solution of $x^{2}+y^{2}=3z^{2}$, reduction modulo $3$ forces $3\mid x$ and $3\mid y$ because $-1$ is not a square modulo $3$; then $9\mid3z^{2}$ gives $3\mid z$, contradicting primitivity.
 :::
 
-::: {#not:signature-pair-and-integer .notation title="The signature as a pair and as an integer" defines="signature at the ordering"}
-For a @{term:def:polarization/nondegenerate} symmetric form (@def:form-axioms) over an ordered field $F$, the signature is the pair $(p,q)$ of @def:signature.
+::: {#not:signature-pair-and-integer .notation title="The signature as a pair and as an integer" defines="signature at the ordering; signature"}
+For a @{term:def:polarization/nondegenerate} symmetric form (@def:form-axioms) over an ordered field $F$, the @{term:def:signature} is the pair $(p,q)$ of @def:signature.
 [@MH73, III §2.5] calls the integer $p-q$ the @{term:not:signature-pair-and-integer}. This integer depends only on the @{term:def:witt-class}. It is additive over @{term:def:orthogonal-sum/orthogonal-sums} and multiplicative over tensor products, and so defines a ring homomorphism $W(F)\to\bZ$ [@MH73, III Lem. 2.6].
 :::
 

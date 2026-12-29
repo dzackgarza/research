@@ -124,7 +124,7 @@ is an @{term:def:isomorphism-of-objects/isomorphism} by [@Lam99, (2.9) and (2.11
 
 ::: {.proof}
 
-By the dual basis (@def:based-module) lemma for a finitely generated projective module [@Lam99, (2.9) and (2.11)], there are $a_1,\dots,a_n\in A$ and $f_1,\dots,f_n\in A^\vee$ with
+By the dual @{term:def:based-module} lemma for a finitely generated projective module [@Lam99, (2.9) and (2.11)], there are $a_1,\dots,a_n\in A$ and $f_1,\dots,f_n\in A^\vee$ with
 $$
 a=\sum_{i=1}^n a_i\,f_i(a)
 \qquad\text{for all }a\in A.

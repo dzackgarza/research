@@ -75,7 +75,7 @@ $$
 \rho\colon\pi_1(B,s)\too\Aut(\bL_s,\beta_s).
 $$
 2. All @{term:def:stalk/stalks} of $(\bL,\beta)$ are isometric.
-   Symmetry (@def:form-axioms), the alternating property (@def:alternating-form) and nondegeneracy of $\beta_b$ (@def:polarization), and the signature of a @{term:def:polarization/nondegenerate} symmetric $\beta_b$ (@def:signature), are independent of $b$.
+   Symmetry (@def:form-axioms), the alternating property (@def:alternating-form) and nondegeneracy of $\beta_b$ (@def:polarization), and the @{term:def:signature} of a @{term:def:polarization/nondegenerate} symmetric $\beta_b$ (@def:signature), are independent of $b$.
 3. Let $(L,\beta_L)$ be a $\ZZ$-lattice and choose $\tilde s\in\widetilde B$ over $s$, where $\pi\colon\widetilde B\to B$ is the universal cover.
    Every @{term:def:group/group} @{term:def:cells/morphism} $\rho\colon\pi_1(B,s)\to\Aut(L,\beta_L)$ is the @{term:def:transport-and-monodromy/monodromy-representation} of a @{term:def:local-system-of-lattices} $(\bL,\beta)$ on $B$, under an isometry $(\bL_s,\beta_s)\iso(L,\beta_L)$ determined by $\tilde s$.
 :::
@@ -183,7 +183,7 @@ Then $X$ is the space $\CC/\ZZ$; the descended system is the constant local syst
 :::
 
 ::: {.remark #rmk:monodromy-of-the-coble-lattice title="Application to the universal Coble local system"}
-The free-quotient corollary does not apply to the Coble cover stack $\mathcal K^{\mathrm{an}}$ of @def:coble-moduli-functor. The @{term:def:endomorphism-monoid/involution} moduli has a fine space of full K3 markings with its Kähler chambers, by [@AEH24, Definition 2.2 and Lemma 2.8]; its quotient by changes of marking is @thm:coble-chamber-stack-presentations. By @thm:coble-vhs-marking-cover the universal integral anti-invariant local system on this cover stack is the pullback of the tautological one on the arithmetic quotient stack, and its monodromy-kernel covering is the quotient of the full marked space by the @{term:def:kernel-cokernel} of restriction to $T_\Co$. It retains nontrivial fundamental @{term:def:group/group}. The marked-path theorem @thm:gamma-co-is-the-stack-monodromy yields $\Gamma_\Co=\Orth^+(T_\Co)$ and the polarized @{term:def:codomain-of-a-map/image} $R_{\gent}\cap\Orth^+(T_\Co)$ for the universal cover families of @def:gamma-co-groups(1) and @def:gamma-co-groups(5), without equating the moduli and @{term:def:period-map/period} stacks.
+The free-quotient corollary does not apply to the Coble cover stack $\mathcal K^{\mathrm{an}}$ of @def:coble-moduli-functor. The @{term:def:endomorphism-monoid/involution} moduli has a fine space of full K3 markings with its Kähler chambers, by [@AEH24, Definition 2.2 and Lemma 2.8]; its quotient by changes of marking is @thm:coble-chamber-stack-presentations. By @thm:coble-vhs-marking-cover the universal integral anti-invariant local system on this cover stack is the pullback of the tautological one on the @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient stack, and its monodromy-kernel covering is the quotient of the full marked space by the @{term:def:kernel-cokernel} of restriction to $T_\Co$. It retains nontrivial fundamental @{term:def:group/group}. The marked-path theorem @thm:gamma-co-is-the-stack-monodromy yields $\Gamma_\Co=\Orth^+(T_\Co)$ and the polarized @{term:def:codomain-of-a-map/image} $R_{\gent}\cap\Orth^+(T_\Co)$ for the universal cover families of @def:gamma-co-groups(1) and @def:gamma-co-groups(5), without equating the moduli and @{term:def:period-map/period} stacks.
 :::
 
 ## The sheaves of orientation classes {#sec-orientation-sheaf}
@@ -227,7 +227,7 @@ The sheaf $\operatorname{Or}^-_{\bL}$ is $\operatorname{Or}^+$ of $(\bL,-\beta)$
 
 Let $B=\CC^\times$, let $c\in\pi_1(B,1)\cong\ZZ$ be the class of the loop $\theta\mapsto e^{2\pi i\theta}$, which generates this @{term:def:group/group}, and let $U$ be the @{term:def:hyperbolic-plane}.
 By @prop:local-system-of-lattices-monodromy (3) there is a @{term:def:local-system-of-lattices} $(\bL,\beta)$ on $B$ with stalk $U$ and $\rho(c)=-\id_U$.
-Both $U$ and $U(-1)$ have signature $(1,1)$, so $-\id_U$ lies in neither $\Orth^+(U)$ nor $\Orth^+(U(-1))$ by @lem:minus-identity-spinor-norm.
+Both $U$ and $U(-1)$ have @{term:def:signature} $(1,1)$, so $-\id_U$ lies in neither $\Orth^+(U)$ nor $\Orth^+(U(-1))$ by @lem:minus-identity-spinor-norm.
 Neither $\operatorname{Or}^+_{\bL}$ nor $\operatorname{Or}^-_{\bL}$ has a global section (@prop:orientation-sheaf-section).
 :::
 
@@ -268,7 +268,7 @@ R_j\definedas\qty{H^{m+j,m-j}\oplus H^{m-j,m+j}}\cap L_\RR
 $$
 of $L_\RR$, so that $R_0=H^{m,m}\cap L_\RR$; only finitely many are nonzero.
 
-1. $L_\RR=\bigoplus_{j\ge0}R_j$, the summands are pairwise orthogonal for $Q$, and $(-1)^{m+j}Q$ is @{term:def:definiteness/positive-definite} on $R_j$.
+1. $L_\RR=\bigoplus_{j\ge0}R_j$, the summands are pairwise @{term:def:orthogonal-complement/orthogonal} for $Q$, and $(-1)^{m+j}Q$ is @{term:def:definiteness/positive-definite} on $R_j$.
 2. The subspace
 $$
 W^{\mathrm{odd}}_F\definedas\bigoplus_{j\text{ odd}}R_j
@@ -294,7 +294,7 @@ Q(x,x)=2Q(v,\bar v),
 $$
 and the positivity condition of @def:polarized-integral-vhs gives $(-1)^{m+j}Q(x,x)>0$ for $x\neq0$.
 For $j=0$ the same condition applied to $v=x\in R_0$ gives $(-1)^mQ(x,x)>0$.
-Statement (2) follows: $L_\RR=W^{\mathrm{odd}}_F\perp W^{\mathrm{ev}}_F$ with $\epsilon Q$ @{term:def:definiteness/positive-definite} on the first summand and @{term:def:definiteness/negative-definite} on the second, so their dimensions are the two indices of the signature of $Q$ (@thm:sylvester).
+Statement (2) follows: $L_\RR=W^{\mathrm{odd}}_F\perp W^{\mathrm{ev}}_F$ with $\epsilon Q$ @{term:def:definiteness/positive-definite} on the first summand and @{term:def:definiteness/negative-definite} on the second, so their dimensions are the two indices of the @{term:def:signature} of $Q$ (@thm:sylvester).
 :::
 
 ## Period domains and their components {#sec-period-domain-components}
@@ -307,13 +307,13 @@ G_\RR\definedas\Aut(L_\RR,Q),
 \qquad
 G_\ZZ\definedas\Aut(L,Q)\iscontainedin G_\RR,
 $$
-and for $F\in D$ let $V_F\iscontainedin G_\RR$ be the stabilizer of $F$ for the action $g\cdot F^\bullet\definedas g_\CC F^\bullet$.
+and for $F\in D$ let $V_F\iscontainedin G_\RR$ be the @{term:def:group-orbit/stabilizer} of $F$ for the action $g\cdot F^\bullet\definedas g_\CC F^\bullet$.
 
 ::: {.theorem #thm:period-domain-homogeneous title="The period domain is a homogeneous complex manifold"}
 
 1. The set $D$ is a complex manifold, and $G_\RR$ acts transitively on it [@Sch73, §3].
 2. For every $F\in D$ the @{term:def:group/group} $V_F$ is compact, and $G_\ZZ$ is a discrete subgroup of $G_\RR$ [@Sch73, §3, (3.7), (3.8)].
-3. Every $g\in V_F$ preserves each subspace $H^{p,q}_F=F^p\cap\overline{F^q}$ of $L_\CC$.
+3. Every $g\in V_F$ @{term:def:group-orbit/preserves} each subspace $H^{p,q}_F=F^p\cap\overline{F^q}$ of $L_\CC$.
 :::
 
 ::: {.proof}
@@ -369,10 +369,10 @@ This proves (2).
 For (1), let $g\in\Theta_\RR(L_\RR,\epsilon Q)$.
 If $g\in\Theta_\RR(L_\RR,-\epsilon Q)$, then $g\in G_\RR^\circ$ by @eq-identity-component-two-spinor-kernels.
 Otherwise choose $0\neq w\in R_0$.
-By @lem:hodge-real-pieces, $Q(w,w)$ has sign $-\epsilon$ and $w$ is orthogonal to $H^{p,q}_F$ for $(p,q)\neq(m,m)$.
-The reflection $s_w$ therefore fixes those subspaces pointwise and preserves $H^{m,m}_F$, so $s_w\in V_F$.
+By @lem:hodge-real-pieces, $Q(w,w)$ has sign $-\epsilon$ and $w$ is @{term:def:orthogonal-complement/orthogonal} to $H^{p,q}_F$ for $(p,q)\neq(m,m)$.
+The @{term:def:reflection-in-a-vector/reflection} $s_w$ therefore fixes those subspaces pointwise and @{term:def:group-orbit/preserves} $H^{m,m}_F$, so $s_w\in V_F$.
 By @def:spinor-norm, the real spinor @{term:not:lattice-basic-invariants} (@def:spinor-norm) of $s_w$ is $[-\epsilon Q(w,w)/2]=+1$ for the form $\epsilon Q$ and $[\epsilon Q(w,w)/2]=-1$ for the form $-\epsilon Q$.
-Both $g$ and $s_w$ lie in $\Theta_\RR(L_\RR,\epsilon Q)$ and neither lies in $\Theta_\RR(L_\RR,-\epsilon Q)$, and the real spinor norm is a @{term:def:group/group} @{term:def:cells/morphism} for each form, so $gs_w$ lies in both $\Theta_\RR(L_\RR,\epsilon Q)$ and $\Theta_\RR(L_\RR,-\epsilon Q)$.
+Both $g$ and $s_w$ lie in $\Theta_\RR(L_\RR,\epsilon Q)$ and neither lies in $\Theta_\RR(L_\RR,-\epsilon Q)$, and the real spinor @{term:def:spinor-norm/norm} is a @{term:def:group/group} @{term:def:cells/morphism} for each form, so $gs_w$ lies in both $\Theta_\RR(L_\RR,\epsilon Q)$ and $\Theta_\RR(L_\RR,-\epsilon Q)$.
 Hence $gs_w\in G_\RR^\circ$ by @eq-identity-component-two-spinor-kernels, and $g\in G_\RR^\circ\cdot V_F$.
 :::
 
@@ -397,7 +397,7 @@ $$ {#eq-period-map-equivariance}
 
 Statements (1), (3) and (4) are cited.
 For (2), the @{term:def:isomorphism-of-objects/isomorphism} of (1) is an isometry for $Q$, because $Q$ is a @{term:def:cells/morphism} of sheaves, so it carries a Hodge structure (@def:polarized-integral-vhs) polarized by $Q_{\pi(\tilde t)}$ to one polarized by $Q_s$.
-The @{term:def:polarized-integral-vhs/hodge-numbers} of $F^\bullet_b$ are the ranks of the bundles $F^p$ and their conjugates, which are constant on the connected manifold $B$.
+The @{term:def:polarized-integral-vhs/hodge-numbers} of $F^\bullet_b$ are the @{term:def:finite-locally-free-module/ranks} of the bundles $F^p$ and their conjugates, which are constant on the connected manifold $B$.
 :::
 
 ::: {.corollary #cor:vhs-monodromy-stabilizes-component title="Monodromy stabilizes the component of the period domain"}
@@ -455,7 +455,7 @@ Let $B=\CC^\times$ and $c\in\pi_1(B,1)$ be as in @ex:monodromy-outside-orth-plus
 With $F^0=\bL\tensor\OO_B$ and $F^1=0$, the triple $(\bL,Q,F^\bullet)$ is a polarized integral variation of Hodge structure of weight $0$ with $h^{0,0}=1$.
 Here $m=0$ and $\epsilon=-1$.
 Put $L\definedas(\ZZ,xy)$.
-The monodromy $-1$ is the reflection $s_1$ in the vector $1$ of square $1$, so its real spinor norm is $[-\tfrac12]=-1$ for $L$ and $[\tfrac12]=+1$ for $L(-1)$ (@def:spinor-norm).
+The monodromy $-1$ is the @{term:def:reflection-in-a-vector/reflection} $s_1$ in the vector $1$ of square $1$, so its real spinor @{term:def:spinor-norm/norm} is $[-\tfrac12]=-1$ for $L$ and $[\tfrac12]=+1$ for $L(-1)$ (@def:spinor-norm).
 The @{term:def:transport-and-monodromy/monodromy-group} therefore lies in $\Orth^+(L(\epsilon))=\Orth^+(L(-1))$, as @cor:vhs-monodromy-stabilizes-component requires, and not in $\Orth^+(L)$.
 :::
 
@@ -493,12 +493,12 @@ The Hodge filtrations of the @{term:def:fiber-over-point/fibres} form a filtrati
 The operator $L_\omega^{n-k+1}$ is a flat morphism $\mathcal H^k\to\mathcal H^{2n-k+2}$ that maps $F^p\mathcal H^k$ to $F^{p+n-k+1}\mathcal H^{2n-k+2}$, because $\omega|_{X_b}$ has type $(1,1)$.
 On each @{term:def:base-scheme/fibre} the Lefschetz decomposition is a decomposition of Hodge structures [@Voi07a, §6.2.3, §7.1.2], so the @{term:def:kernel-cokernel} of $L_\omega^{n-k+1}$ on $F^pH^k(X_b,\CC)$ is $F^p\cap H^k(X_b,\CC)_{\mathrm{prim}}$, and its dimension is a sum of @{term:def:saturation/primitive} @{term:def:polarized-integral-vhs/hodge-numbers}.
 The @{term:def:polarized-integral-vhs/hodge-numbers} of the @{term:def:fiber-over-point/fibres} are locally constant [@Voi07a, Proposition 9.20], and so are the @{term:def:saturation/primitive} @{term:def:polarized-integral-vhs/hodge-numbers}, which are differences of @{term:def:polarized-integral-vhs/hodge-numbers} by the Lefschetz decomposition.
-A @{term:def:cells/morphism} of holomorphic vector bundles of constant rank has a holomorphic subbundle as @{term:def:kernel-cokernel}, so
+A @{term:def:cells/morphism} of holomorphic vector bundles of constant @{term:def:finite-locally-free-module/rank} has a holomorphic subbundle as @{term:def:kernel-cokernel}, so
 $$
 F^p\mathcal H^k_{\mathrm{prim}}\definedas F^p\mathcal H^k\cap\qty{\bV^k_{\mathrm{prim}}\tensor_\ZZ\OO_B}
 $$
 is a holomorphic subbundle of $\bV^k_{\mathrm{prim}}\tensor_\ZZ\OO_B$.
-The @{term:def:calculus-connection} $\nabla$ preserves the flat subbundle $\bV^k_{\mathrm{prim}}\tensor_\ZZ\OO_B$, so condition (2) of @def:polarized-integral-vhs for $F^\bullet\mathcal H^k_{\mathrm{prim}}$ follows from the inclusion $\nabla F^p\mathcal H^k\iscontainedin F^{p-1}\mathcal H^k\tensor\Omega_B$.
+The @{term:def:calculus-connection} $\nabla$ @{term:def:group-orbit/preserves} the flat subbundle $\bV^k_{\mathrm{prim}}\tensor_\ZZ\OO_B$, so condition (2) of @def:polarized-integral-vhs for $F^\bullet\mathcal H^k_{\mathrm{prim}}$ follows from the inclusion $\nabla F^p\mathcal H^k\iscontainedin F^{p-1}\mathcal H^k\tensor\Omega_B$.
 Condition (1) is the pair of Hodge--Riemann bilinear relations for the @{term:def:primitive-cohomology} of each @{term:def:fiber-over-point/fibre} (see [@Voi07a, Theorem 6.32, §7.1.2]).
 :::
 
@@ -518,7 +518,7 @@ For (2), put $\kappa\definedas\omega|_{X_s}$.
 Then $Q(\kappa,\kappa)=\int_{X_s}\omega^2>0$, the class $\kappa$ is fixed by $\rho$, and $\bV^2_{\mathrm{prim},s}=\kappa^\perp$.
 Each $\rho(\gamma)$ is therefore $\id_{\RR\kappa}\oplus g$ on $\RR\kappa\perp\qty{\kappa^\perp}_\RR$, with $g$ the monodromy of the @{term:def:primitive-embedding/primitive} part.
 By (1) with $m=1$ and $\epsilon=+1$, the real spinor @{term:not:lattice-basic-invariants} (@def:spinor-norm) of $g$ is $+1$, and so is that of $\id_{\RR\kappa}$.
-By @prop:spinor-norm-orientation-classes (3), the real spinor norm of $\rho(\gamma)$ is $+1$, so $\rho(\gamma)\in\Orth^+\qty{H^2(X_s,\ZZ)/\text{torsion}}$ by @def:lattice-spinor-kernels.
+By @prop:spinor-norm-orientation-classes (3), the real spinor @{term:def:spinor-norm/norm} of $\rho(\gamma)$ is $+1$, so $\rho(\gamma)\in\Orth^+\qty{H^2(X_s,\ZZ)/\text{torsion}}$ by @def:lattice-spinor-kernels.
 :::
 
 ::: {.example #ex:picard-lefschetz-orientation title="Picard--Lefschetz reflections"}
@@ -534,9 +534,9 @@ T(\alpha)=\alpha+\epsilon_{2m+1}\langle\alpha,\delta\rangle\delta,
 \langle\delta,\delta\rangle=2(-1)^m
 $$
 [@Voi07, Theorem 3.16, Remark 3.18, Remark 3.21]; here $\epsilon_{2m+1}$ is the sign of [@Voi07, Theorem 3.16] for the dimension $2m+1$ of $X$.
-Hence $T$ is the reflection $s_\delta$.
+Hence $T$ is the @{term:def:reflection-in-a-vector/reflection} $s_\delta$.
 Put $L\definedas H^{2m}(X_t,\ZZ)$ and $\epsilon\definedas(-1)^{m+1}$.
-By @def:spinor-norm, the real spinor norm of $T$ is
+By @def:spinor-norm, the real spinor @{term:def:spinor-norm/norm} of $T$ is
 $$
 \qty[-\tfrac12\langle\delta,\delta\rangle]=\qty[(-1)^{m+1}]=\epsilon
 $$
@@ -690,7 +690,7 @@ With (2), $\operatorname{res}_T(g)\in\widetilde\Orth^+(T)$ by @conv:spinor-posit
 
 In @cor:middle-cohomology-monodromy let $n=2$, let the @{term:def:base-scheme/fibres} be K3 surfaces, and let $\eta_s\colon H^2(X_s,\ZZ)\iso\lkt$ be an isometry.
 Let $S\iscontainedin\lkt$ be a @{term:def:saturation/primitive} nondegenerate (@def:polarization) sublattice with $T\definedas S^{\perp\lkt}$, and suppose that every element of $\eta_s^{-1}(S)$ is the value at $s$ of a global section of $R^2f_*\underline\ZZ_{\mcx}$.
-Then the representation (@def:transport-and-monodromy) $\gamma\mapsto\eta_s\,\rho(\gamma)\,\eta_s^{-1}$ preserves $T$, and its restriction to $T$ takes values in
+Then the representation (@def:transport-and-monodromy) $\gamma\mapsto\eta_s\,\rho(\gamma)\,\eta_s^{-1}$ @{term:def:group-orbit/preserves} $T$, and its restriction to $T$ takes values in
 $$
 \widetilde\Orth^+(T).
 $$
@@ -714,7 +714,7 @@ In @cor:lattice-polarized-k3-monodromy, a line bundle $\mcl$ on $\mcx$ has a cla
 2. If $S$ is unimodular, then $A_T=0$ by the isometry $A_T\iso A_S(-1)$ of @cor:lifting-unimodular, which applies because $S=T^{\perp\lkt}$ (@lem:components-in-a-primitive-splitting (1)), and $\widetilde\Orth(T)=\Orth(T)$, so the @{term:def:group/group} is $\Orth^+(T)$.
 3. For a primitive sublattice $S$ isometric to $E_{10}(2)$, for the @{term:def:lattice/lattice} $E_{10}$ of @def:enriques-lattice, the @{term:def:lattice/lattice} $S$ is nondegenerate because $E_{10}$ is, and the @{term:def:group/group} is again $\widetilde\Orth^+(T)$: the restricted monodromy acts as the identity on $A_T$, which is isometric to $A_S(-1)$ by @cor:lifting-unimodular.
 
-For $T$ of signature $(2,n)$ with $n\ge1$, the @{term:def:group/group} $\widetilde\Orth^+(T)$ is the @{term:def:group/group} $\Orth^+(T)^*$ of @def:type-iv-period-domain, in which $\discriminantkernel{T}$ denotes $\widetilde\Orth(T)$.
+For $T$ of @{term:def:signature} $(2,n)$ with $n\ge1$, the @{term:def:group/group} $\widetilde\Orth^+(T)$ is the @{term:def:group/group} $\Orth^+(T)^*$ of @def:type-iv-period-domain, in which $\discriminantkernel{T}$ denotes $\widetilde\Orth(T)$.
 :::
 
 ## Monodromy and automorphisms of Hodge structures {#sec-monodromy-hodge-automorphisms}
@@ -728,16 +728,16 @@ Let $X$ be a K3 surface, let $h\in H^2(X,\ZZ)$ be a @{term:def:saturation/primit
 Give $h^\perp$ the Hodge structure (@def:polarized-integral-vhs) with $(p,q)$-part $H^{p,q}(X)\cap h^\perp_\CC$.
 
 1. Restriction to $h^\perp$ is an @{term:def:injective-map/injective} @{term:def:group/group} @{term:def:cells/morphism} from $G_h$ to the @{term:def:group/group} of isometries of $h^\perp$ that preserve this Hodge structure.
-2. The isometry $-\id_{h^\perp}$ preserves this Hodge structure, and it is the restriction of an element of $G_h$ exactly when $d=1$.
+2. The isometry $-\id_{h^\perp}$ @{term:def:group-orbit/preserves} this Hodge structure, and it is the restriction of an element of $G_h$ exactly when $d=1$.
 :::
 
 ::: {.proof}
 
-An element $g\in G_h$ preserves $h^\perp$ and each $H^{p,q}(X)$, so its restriction preserves each $H^{p,q}(X)\cap h^\perp_\CC$.
+An element $g\in G_h$ @{term:def:group-orbit/preserves} $h^\perp$ and each $H^{p,q}(X)$, so its restriction [preserves]{.other-sense} each $H^{p,q}(X)\cap h^\perp_\CC$.
 Since $h^2\neq0$, $H^2(X,\QQ)=\QQ h\perp h^\perp_\QQ$, so $g$ is determined by $g(h)=h$ and $g|_{h^\perp}$.
 This proves (1).
 
-The map $-\id_{h^\perp}$ is an isometry that preserves every subspace of $h^\perp_\CC$.
+The map $-\id_{h^\perp}$ is an isometry that @{term:def:group-orbit/preserves} every subspace of $h^\perp_\CC$.
 Let $g$ be an isometry of $H^2(X,\ZZ)$ with $g(h)=h$ and $g|_{h^\perp}=-\id$.
 For $x\in H^2(X,\ZZ)$ the vector $2dx-(x,h)h$ lies in $h^\perp$, so
 $$
@@ -747,7 +747,7 @@ d\,g(x)=(x,h)h-dx.
 $$
 Hence $(x,h)h\in d\,H^2(X,\ZZ)$, and $d$ divides $(x,h)$ because $h$ is @{term:def:saturation/primitive}.
 The @{term:def:lattice/lattice} $H^2(X,\ZZ)$ is unimodular (@prop:k3-lattice) and $h$ is @{term:def:saturation/primitive}, so $(x,h)=1$ for some $x$; hence $d=1$.
-Conversely, if $d=1$ then $g(x)\definedas(x,h)h-x$ is the negative of the reflection $s_h$, so it is an isometry of $H^2(X,\ZZ)$; it fixes $h$, and it is $-\id$ on $h^\perp$.
+Conversely, if $d=1$ then $g(x)\definedas(x,h)h-x$ is the negative of the @{term:def:reflection-in-a-vector/reflection} $s_h$, so it is an isometry of $H^2(X,\ZZ)$; it fixes $h$, and it is $-\id$ on $h^\perp$.
 It maps $H^{2,0}(X)\iscontainedin h^\perp_\CC$ to itself, so it is a @{term:not:k3-automorphism-data/hodge-isometry}.
 :::
 
@@ -775,7 +775,7 @@ If the @{term:def:fiber-over-point/fibres} have odd dimension and $\delta$ is no
 By @prop:monodromy-hodge-automorphism, $T$ is not an automorphism of the @{term:def:primitive-cohomology/primitive} Hodge structure of any @{term:def:fiber-over-point/fibre}.
 
 If the @{term:def:fiber-over-point/fibres} have even dimension $2m$, the operator $T=s_\delta$ of @ex:picard-lefschetz-orientation has order $2$ and its $(-1)$-eigenspace is $\CC\delta$.
-It is an automorphism of the Hodge structure $\widetilde\Phi(\tilde t)$ exactly when $\delta\in H^{m,m}$ for that Hodge structure: a one-dimensional sub-Hodge structure of weight $2m$ has type $(m,m)$, and conversely $s_\delta$ preserves each $H^{p,q}$ when $\delta\in H^{m,m}$, as in the proof of @thm:period-domain-component-stabilizer.
+It is an automorphism of the Hodge structure $\widetilde\Phi(\tilde t)$ exactly when $\delta\in H^{m,m}$ for that Hodge structure: a one-dimensional sub-Hodge structure of weight $2m$ has type $(m,m)$, and conversely $s_\delta$ @{term:def:group-orbit/preserves} each $H^{p,q}$ when $\delta\in H^{m,m}$, as in the proof of @thm:period-domain-component-stabilizer.
 :::
 
 ## Global constraints on the monodromy group {#sec-global-monodromy-constraints}
@@ -846,7 +846,7 @@ Hence $L_\CC^\rho=\bigoplus_{p+q=k}\qty{L_\CC^\rho\cap H^{p,q}_{\widetilde\Phi(\
 This proves (1).
 
 For (2), let $W\iscontainedin L_\QQ$ be a sub-Hodge structure of a Hodge structure $F$ polarized by $Q$, and put $W^{p,q}\definedas W_\CC\cap H^{p,q}_F$.
-By @def:polarized-integral-vhs the Hermitian form $(v,w)\mapsto Q(v,\bar w)$ is @{term:def:definiteness/definite} on each $H^{p,q}_F$, and $H^{p,q}_F$ and $H^{r,s}_F$ are orthogonal for it when $(p,q)\neq(r,s)$.
+By @def:polarized-integral-vhs the Hermitian form $(v,w)\mapsto Q(v,\bar w)$ is @{term:def:definiteness/definite} on each $H^{p,q}_F$, and $H^{p,q}_F$ and $H^{r,s}_F$ are @{term:def:orthogonal-complement/orthogonal} for it when $(p,q)\neq(r,s)$.
 It is therefore nondegenerate on $W_\CC=\bigoplus W^{p,q}$, so $Q$ is nondegenerate on $W$, and $W^\perp$ is a sub-Hodge structure with $L_\QQ=W\perp W^\perp$.
 Apply this to $W=L_\QQ^\rho$; the complement is $\pi_1(B,s)$-stable because $\rho$ takes values in $\Aut(L,Q)$.
 :::
@@ -897,14 +897,14 @@ The *Mumford--Tate group* $\MT(V)$ is the smallest algebraic subgroup of $\GL(V)
 
 ::: {.proposition #prop:mumford-tate-sub-hodge-structures title="The Mumford--Tate group and sub-Hodge structures"}
 
-A rational subspace of a tensor space $\bigoplus_iV^{\tensor n_i}\tensor(V^*)^{\tensor m_i}$ is a sub-Hodge structure (@def:polarized-integral-vhs) exactly when $\MT(V)$ preserves it [@Huy16, Ch. 3, §3.4].
+A rational subspace of a tensor space $\bigoplus_iV^{\tensor n_i}\tensor(V^*)^{\tensor m_i}$ is a sub-Hodge structure (@def:polarized-integral-vhs) exactly when $\MT(V)$ @{term:def:group-orbit/preserves} it [@Huy16, Ch. 3, §3.4].
 :::
 
 ::: {.proof}
 Let $W$ be the rational subspace in question.
 The real action of $h$ complexifies on each tensor space with joint character spaces the $(p,q)$ summands.
-Thus $W$ is a sub-Hodge structure precisely when $h(\CC^\times)$ preserves $W_\RR$.
-The stabilizer of $W$ in $\GL(V)$ for this tensor action is a closed algebraic subgroup defined over $\QQ$.
+Thus $W$ is a sub-Hodge structure precisely when $h(\CC^\times)$ @{term:def:group-orbit/preserves} $W_\RR$.
+The @{term:def:group-orbit/stabilizer} of $W$ in $\GL(V)$ for this tensor action is a closed algebraic subgroup defined over $\QQ$.
 If it contains the @{term:def:codomain-of-a-map/image} of $h$ on real points, it contains $\MT(V)$ by minimality.
 The converse follows from $h(\CC^\times)\subseteq\MT(V)(\RR)$.
 :::
@@ -935,7 +935,7 @@ $$
 $$
 
 1. The subgroup $\Gamma'$ has finite @{term:def:index} in $\Gamma$.
-2. Every element of $\Gamma'$ preserves every sub-Hodge structure (@def:polarized-integral-vhs) of every tensor space $\bigoplus_iV^{\tensor n_i}\tensor(V^*)^{\tensor m_i}$.
+2. Every element of $\Gamma'$ @{term:def:group-orbit/preserves} every sub-Hodge structure (@def:polarized-integral-vhs) of every tensor space $\bigoplus_iV^{\tensor n_i}\tensor(V^*)^{\tensor m_i}$.
 3. The set of $g\in\Gamma$ with $g_\CC H^{2,0}(X_t)=H^{2,0}(X_t)$ is a finite subgroup of $\Gamma$; it contains no element of infinite order.
 :::
 
@@ -947,6 +947,6 @@ This proves (1), and (2) is @prop:mumford-tate-sub-hodge-structures.
 
 For (3), let $h\in H^2(X_t,\ZZ)$ be the class of the polarization (@def:numerical-polarization).
 It is the value of a flat section, so every $g\in\Gamma$ is an isometry of $H^2(X_t,\ZZ)$ with $g(h)=h$, and $g$ is determined by its restriction to $h^\perp$.
-An isometry $g$ of $H^2(X_t,\ZZ)$ with $g_\CC H^{2,0}(X_t)=H^{2,0}(X_t)$ preserves $H^{0,2}(X_t)=\overline{H^{2,0}(X_t)}$ and $H^{1,1}(X_t)=\qty{H^{2,0}(X_t)\oplus H^{0,2}(X_t)}^\perp$.
+An isometry $g$ of $H^2(X_t,\ZZ)$ with $g_\CC H^{2,0}(X_t)=H^{2,0}(X_t)$ @{term:def:group-orbit/preserves} $H^{0,2}(X_t)=\overline{H^{2,0}(X_t)}$ and $H^{1,1}(X_t)=\qty{H^{2,0}(X_t)\oplus H^{0,2}(X_t)}^\perp$.
 The restrictions to $h^\perp$ of the elements $g$ in (3) therefore lie in the @{term:def:group/group} $G_\ZZ\cap V_F$ for the polarized Hodge structure $F$ on $h^\perp$, which is finite by @prop:monodromy-hodge-automorphism (1).
 :::

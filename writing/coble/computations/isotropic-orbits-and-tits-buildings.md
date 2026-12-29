@@ -32,9 +32,9 @@ Hence $\dim W\leq\dim(T\tensor\RR)-\dim N = 2$.
 ::: {.definition #def:signature-two-tits-building title="The Tits building of a lattice of signature $(2,n)$" defines="Tits building"}
 
 Let $T$ be a nondegenerate (@def:polarization) @{term:def:lattice/lattice} of @{term:def:signature} $(2,n)$.
-The @{term:def:signature-two-tits-building} of $T$ is the bipartite graph whose vertices are the @{term:def:saturation/primitive} isotropic (@def:orthogonal-complement) lines and the @{term:def:saturation/primitive} totally isotropic planes of $T$, with an edge from a line $I$ to a plane $J$ when $I\subset J$.
+The @{term:def:signature-two-tits-building} of $T$ is the bipartite graph whose vertices are the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines and the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/totally-isotropic} planes of $T$, with an edge from a line $I$ to a plane $J$ when $I\subset J$.
 A subgroup $\Gamma\leq\Orth(T)$ acts on it by graph automorphisms.
-By @lem:signature-two-isotropic-dimension these are all the nonzero @{term:def:saturation/primitive} totally isotropic sublattices of $T$.
+By @lem:signature-two-isotropic-dimension these are all the nonzero @{term:def:saturation/primitive} @{term:def:isotropic-subspace/totally-isotropic} sublattices of $T$.
 :::
 
 ## Deciding orbit equivalence of two vectors
@@ -53,10 +53,10 @@ Then
 
 ::: {.proof}
 
-(1) $\phi$ preserves the form, so $v_2^2=\phi(v_1)^2=v_1^2$.
+(1) $\phi$ @{term:def:form-categories/preserves} the form, so $v_2^2=\phi(v_1)^2=v_1^2$.
 
 (2) $\phi$ induces an @{term:def:isomorphism-of-objects/isomorphism} of the dual lattices, so $\beta_{L}(\phi v_1,\phi x)=\beta_L(v_1,x)$ shows that the @{term:def:lattice-divisibility/divisibility-ideals} of @def:lattice-divisibility agree, hence $\divisibility_L(v_1)=\divisibility_L(v_2)$ as positive generators of the same ideal.
-For the classes: $\phi$ carries $v_1/\divisibility_L(v_1)$ to $v_2/\divisibility_L(v_2)$ because it is linear and preserves the divisibility, and it passes to the quotient $A_L=L^\#/L$ because it maps $L$ to $L$; so the induced automorphism of $A_L$ sends $[v_1^*]$ to $[v_2^*]$ by @def:lattice-discriminant-class.
+For the classes: $\phi$ carries $v_1/\divisibility_L(v_1)$ to $v_2/\divisibility_L(v_2)$ because it is linear and [preserves]{.other-sense} the divisibility, and it passes to the quotient $A_L=L^\#/L$ because it maps $L$ to $L$; so the induced automorphism of $A_L$ sends $[v_1^*]$ to $[v_2^*]$ by @def:lattice-discriminant-class.
 
 (3) $\phi(v_1)=v_2$ gives $\phi(v_1^{\perp L})=v_2^{\perp L}$: if $x\perp v_1$ then $\beta(\phi x,v_2)=\beta(x,v_1)=0$, and conversely by applying $\phi^{-1}$.
 The restriction is an isometry onto, hence an isometry of @{term:def:lattice/lattices}, so the complements are isometric and by @def:discriminant they have the same discriminant form.
@@ -97,15 +97,15 @@ Whether $g(v_1) = v_2$ for some $g\in\Gamma$ is decidable in each of the followi
 :::
 
 ::: {.proof}
-Clear the common denominator, compare norms and contents, and pass to @{term:def:saturation/primitive} generators with the signs determined by the given vectors.
+Clear the common denominator, compare @{term:not:lattice-basic-invariants/norms} and contents, and pass to @{term:def:saturation/primitive} generators with the signs determined by the given vectors.
 An isometry taking the first vector to the second must identify their orthogonal complements.
 Conversely the isometry of the two rational lines together with such a complement isometry determines the only possible rational extension.
 If the complements are definite, there are only finitely many integral isometries between them.
 Enumerate them and test integrality of the extension and membership in $\Gamma$, as in [@Daw22, Algorithm 2.1].
 
-In the second case $\Gamma$ is explicitly arithmetic in the rational orthogonal group.
+In the second case $\Gamma$ is explicitly [arithmetic]{.other-sense} in the rational orthogonal group.
 Indeed the Gram matrix gives the rational defining equations, the @{term:def:index} in the integral @{term:def:group/group} is bounded by $\abs{\Orth(q_L)}$, and integral membership is decided by the action on the finite @{term:def:group/group} $L^\sharp/L$.
-Apply the Grunewald–Segal orbit algorithm in the natural rational representation [Theorem 7.29](https://arxiv.org/pdf/1311.3937#page=70).
+Apply the Grunewald–Segal @{term:def:group-orbit/orbit} algorithm in the natural rational representation [Theorem 7.29](https://arxiv.org/pdf/1311.3937#page=70).
 This proves decidability independently of the choice of complement lifts in the discriminant calculation of [@Daw22, Algorithms 2.2 and 2.3].
 :::
 
@@ -129,7 +129,7 @@ G_U = \begin{pmatrix}0&1\\1&0\end{pmatrix},
 \qquad
 G_{A_3} = \begin{pmatrix}-2&-1&0\\-1&-2&-1\\0&-1&-2\end{pmatrix},
 $$
-in the chosen basis.
+in the chosen @{term:def:based-module}.
 
 For [@Daw22, Ex. 2.2], $v_1 = (4,4,1,2,-1)$ and $v_2 = (36,144,5,-30,83)$, and both have $v^2 = 20$: the $U$-part contributes $32$ and $10368$, the $A_3$-part $-12$ and $-10348$.
 The paper's conclusion is $v_1\sim v_2$ under the @{term:def:group/group} it denotes $\wh{\Orth}^+(L)$.
@@ -168,7 +168,7 @@ Then $v_1\mapsto v_2$ together with $h$ is an isometry $\generators{v_1}\oplus N
 The @{term:def:group/group} $A_L\iso A_{A_3}\iso\ZZ/4$ has $q$ equal to $5/4$ on its two generators and $1$ on its element of order $2$.
 The class of $v_1/4$ has $q = 20/16 = 5/4$, so it generates $A_L$.
 Since $v_2 - v_1 = 4\,(8,35,1,-8,21)\in 4L$, the classes of $v_1/4$ and $v_2/4$ in $A_L$ are equal, so $g$ fixes a generator of $A_L$ and acts trivially on $A_L$.
-Since $(v_1, v_2) = 820 > 0$, the vectors $v_1$ and $v_2$ of positive square lie in the same component of $\set{x^2>0}$, and $g$ preserves each component.
+Since $(v_1, v_2) = 820 > 0$, the vectors $v_1$ and $v_2$ of positive square lie in the same component of $\set{x^2>0}$, and $g$ @{term:def:group-orbit/preserves} each component.
 So $g\in\wh{\Orth}^+(L)$.
 :::
 
@@ -176,7 +176,7 @@ So $g\in\wh{\Orth}^+(L)$.
 
 Let $T$ be an even (@def:even-lattice) nondegenerate (@def:polarization) @{term:def:lattice/lattice} of @{term:def:signature} $(2,n)$, and for a subgroup $G\leq\Orth^+(T\tensor\QQ)$ let $G\backslash\mathcal B(T)$ be the quotient by $G$ of the @{term:def:signature-two-tits-building} of @def:signature-two-tits-building.
 
-1. If $G_1\leq G_2\leq\Orth^+(T\tensor\QQ)$ with $[G_2:G_1]<\infty$, then $G_1\backslash\mathcal B(T)$ is computable from $G_2\backslash\mathcal B(T)$ and a transversal of $G_2/G_1$, with representatives and effective stabilizer actions on the cosets [@Daw22, Alg. 3.1].
+1. If $G_1\leq G_2\leq\Orth^+(T\tensor\QQ)$ with $[G_2:G_1]<\infty$, then $G_1\backslash\mathcal B(T)$ is computable from $G_2\backslash\mathcal B(T)$ and a transversal of $G_2/G_1$, with representatives and effective @{term:def:group-orbit/stabilizer} actions on the cosets [@Daw22, Alg. 3.1].
 
 2. If $T$ is maximal (@def:maximal-lattice) and $T\iso U\oplus U\oplus T_0$ for a @{term:def:lattice/lattice} $T_0$, and $n\geq2$, then $\Orth^+(T)\backslash\mathcal B(T)$ is computable [@Daw22, Alg. 3.2].
 :::
@@ -186,13 +186,13 @@ For a representative $x$ of a vertex or a flag, the $G_1$-orbits inside $G_2x$ a
 $$
 G_1\backslash G_2/\Stab_{G_2}(x).
 $$
-Indeed two translates agree up to $G_1$ exactly when their translating elements differ by left multiplication by $G_1$ and right multiplication by the stabilizer.
-Compute the stabilizer orbits on the finite coset set using the given action, inverting the transversal if needed.
+Indeed two translates agree up to $G_1$ exactly when their translating elements differ by left multiplication by $G_1$ and right multiplication by the @{term:def:group-orbit/stabilizer}.
+Compute the @{term:def:group-orbit/stabilizer} @{term:def:group-orbit/orbits} on the finite coset set using the given action, inverting the transversal if needed.
 Projecting each resulting flag representative to its two vertices computes the incidence maps.
 For the graph of incident endpoint pairs take their @{term:def:codomain-of-a-map/image}, as in [@Daw22, Algorithm 3.1].
 
-For a maximal lattice split by two hyperbolic planes, [@Daw22, Algorithm 3.2] gives one line orbit and enumerates the plane orbits by the definite genus of the residual rank $n-2$ @{term:def:lattice/lattice}.
-Each plane contains a @{term:def:saturation/primitive} line and is therefore incident to the unique line orbit.
+For a maximal lattice split by two hyperbolic planes, [@Daw22, Algorithm 3.2] gives one line @{term:def:group-orbit/orbit} and enumerates the plane @{term:def:group-orbit/orbits} by the definite genus of the residual @{term:def:rank-of-free-module/rank} $n-2$ @{term:def:lattice/lattice}.
+Each plane contains a @{term:def:saturation/primitive} line and is therefore incident to the unique line @{term:def:group-orbit/orbit}.
 :::
 
 ## The polarized Enriques computation
@@ -206,22 +206,22 @@ For a polarization (@def:numerical-polarization) $h$ of an @{term:def:enriques-s
 
 2. Every moduli space $\mathcal M_{\En,h}$ is dominated by a moduli space of polarized @{term:def:enriques-surface/enriques-surfaces} (@def:numerical-polarization) of degree $1240$ [@SH23, §3.4].
 
-3. The $0$- and $1$-dimensional cusps of $\mathcal M_{\En,h}$ are the $\Gamma_h^+$-orbits of @{term:def:saturation/primitive} isotropic (@def:orthogonal-complement) lines and planes of $\ten$, and $\Gamma_h^+\backslash\mathcal B(\ten)$ is computed for every $h$ [@SH23, §3.6, Tables 1 and 2].
+3. The $0$- and $1$-dimensional cusps of $\mathcal M_{\En,h}$ are the $\Gamma_h^+$-orbits of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines and planes of $\ten$, and $\Gamma_h^+\backslash\mathcal B(\ten)$ is computed for every $h$ [@SH23, §3.6, Tables 1 and 2].
 :::
 
 ::: {.proof}
-Reduction on the discriminant group identifies the possible @{term:def:group/groups} with the inverse images of the finite stabilizer @{term:def:codomain-of-a-map/images} of polarizations [@SH23, equation (5)].
-The orbit and conjugacy calculation of [@SH23, Theorems 3.3 and 3.5] gives the $87$ classes.
+Reduction on the discriminant group identifies the possible @{term:def:group/groups} with the inverse images of the finite @{term:def:group-orbit/stabilizer} @{term:def:codomain-of-a-map/images} of polarizations [@SH23, equation (5)].
+The @{term:def:group-orbit/orbit} and conjugacy calculation of [@SH23, Theorems 3.3 and 3.5] gives the $87$ classes.
 By [@SH23, Theorem 3.1] a vector of square $1240$ realizes the stable @{term:def:group/group}.
-This @{term:def:group/group} lies in every $\Gamma_h^+$, so the map on arithmetic quotients gives the asserted domination.
-Finally the rational boundary components are indexed by isotropic lines and planes.
+This @{term:def:group/group} lies in every $\Gamma_h^+$, so the map on @{term:def:hsd-arithmetic-subgroup/arithmetic} quotients gives the asserted domination.
+Finally the rational boundary components are indexed by @{term:def:isotropic-subspace/isotropic} lines and planes.
 Intersecting with $\ten$ gives their @{term:def:saturation/primitive} representatives.
 The resulting quotient calculations for the @{term:def:group/groups} just classified are [@SH23, §3.6, Tables 1 and 2].
 :::
 
 ::: {.corollary #cor:sh23-full-preimage-positive-comparison title="Full discriminant preimages compute the polarized Enriques cusp orbits"}
 
-For each polarization (@def:numerical-polarization) $h$ in the families of @thm:sh23-enriques-moduli-groups, let $M_h\leq\Orth(A_{\ten},q_{\ten})$ denote the finite discriminant @{term:def:codomain-of-a-map/image} defining the associated full arithmetic preimage $\Gamma_h=\rho^{-1}(M_h)$, and put $\Gamma_h^+=\Gamma_h\intersect\Orth^+(\ten)$. Then the natural maps
+For each polarization (@def:numerical-polarization) $h$ in the families of @thm:sh23-enriques-moduli-groups, let $M_h\leq\Orth(A_{\ten},q_{\ten})$ denote the finite discriminant @{term:def:codomain-of-a-map/image} defining the associated full @{term:def:hsd-arithmetic-subgroup/arithmetic} preimage $\Gamma_h=\rho^{-1}(M_h)$, and put $\Gamma_h^+=\Gamma_h\intersect\Orth^+(\ten)$. Then the natural maps
 $$
 \Gamma_h^+\backslash\mathcal I_k(\ten)\longrightarrow\Gamma_h\backslash\mathcal I_k(\ten),\qquad k=1,2,
 $$
@@ -229,12 +229,12 @@ and
 $$
 \Gamma_h^+\backslash\mathcal F_{1,2}(\ten)\longrightarrow\Gamma_h\backslash\mathcal F_{1,2}(\ten)
 $$
-are bijections, where $\mathcal I_k$ denotes @{term:def:saturation/primitive} totally isotropic rank-$k$ sublattices and $\mathcal F_{1,2}$ their incident flags. Moreover $\rho(\Gamma_h^+)=\rho(\Gamma_h)=M_h$. The cusp tables of [@SH23, §3.6] therefore also give the $\Gamma_h$-orbits for this polarization-family @{term:def:codomain-of-a-map/image} $M_h$.
+are bijections, where $\mathcal I_k$ denotes @{term:def:saturation/primitive} @{term:def:isotropic-subspace/totally-isotropic} rank-$k$ sublattices and $\mathcal F_{1,2}$ their incident flags. Moreover $\rho(\Gamma_h^+)=\rho(\Gamma_h)=M_h$. The cusp tables of [@SH23, §3.6] therefore also give the $\Gamma_h$-orbits for this polarization-family @{term:def:codomain-of-a-map/image} $M_h$.
 
 :::
 
 ::: {.proof}
 
-Apply @cor:enriques-preimage-vs-positive with $N=\ten$ and $M=M_h$. Its first item gives the equality of finite @{term:def:codomain-of-a-map/images}; its second gives the two @{term:def:group-orbit/orbit} bijections for lines and planes and, by @thm:enriques-flag-witnesses, for flags. The argument uses the spinor-negative elements of $\ker\rho$ in every object stabilizer. An arbitrary proper subgroup of $\rho^{-1}(M_h)$ with the same finite @{term:def:codomain-of-a-map/image} need not contain these elements. The finite @{term:def:codomain-of-a-map/image} $M_h$ is determined by the polarization family in [@SH23, §2, (5)].
+Apply @cor:enriques-preimage-vs-positive with $N=\ten$ and $M=M_h$. Its first item gives the equality of finite @{term:def:codomain-of-a-map/images}; its second gives the two @{term:def:group-orbit/orbit} bijections for lines and planes and, by @thm:enriques-flag-witnesses, for flags. The argument uses the spinor-negative elements of $\ker\rho$ in every object @{term:def:group-orbit/stabilizer}. An arbitrary proper subgroup of $\rho^{-1}(M_h)$ with the same finite @{term:def:codomain-of-a-map/image} need not contain these elements. The finite @{term:def:codomain-of-a-map/image} $M_h$ is determined by the polarization family in [@SH23, §2, (5)].
 
 :::
