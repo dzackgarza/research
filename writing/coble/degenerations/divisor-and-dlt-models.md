@@ -4,7 +4,7 @@
 
 ::: {.definition #def:dlt-model title="dlt models and half-divisor models" defines="dlt model; half-divisor model; mcz|$\mcz$; mcz-mcr-mcz|$(\mcz,\mcr_{\mcz})$; half-divisor-models|half-divisor models; dlt-models|dlt models; initial-dlt-models|Dlt models"}
 
-Let $\mcx \to (C,0)$, resp. $(\mcx,\mcr)\to(C,0)$, be a @{term:def:kulikov-model}, resp. a @{term:def:coble-divisor-model}, of Enriques K3 surfaces on which the @{term:def:enriques-surface/enriques-involution} $\iota_\En$ is a regular involution of $\mcx$, resp. a regular involution that preserves $\mcr$.
+Let $\mcx \to (C,0)$, resp. $(\mcx,\mcr)\to(C,0)$, be a @{term:def:kulikov-model}, resp. a @{term:def:coble-divisor-model}, of Enriques K3 surfaces on which the @{term:def:enriques-surface/enriques-involution} $\iota_\En$ is a regular @{term:def:endomorphism-monoid/involution} of $\mcx$, resp. a regular @{term:def:endomorphism-monoid/involution} that preserves $\mcr$.
 The @{term:def:dlt-model}, resp. the @{term:def:dlt-model/half-divisor-model}, is the quotient by the @{term:def:enriques-surface/enriques-involution}:
 $$
 \mcz \definedas \mcx/\iota_\En,
@@ -18,8 +18,8 @@ For a fixed Picard–Lefschetz transform $\lambda$, the construction of
 [@AEGS25, Remark 4.11] establishes @{term:def:dlt-model/half-divisor-models} for generic
 degenerations. On a nongeneric @{term:def:kulikov-model} the @{term:def:enriques-surface/enriques-involution} may
 extend only birationally; this can happen already in Type I when the
-central fiber acquires a $(-2)$-curve. Contracting the $ADE$
-configurations that form its indeterminacy locus makes the involution
+central @{term:def:base-scheme/fiber} acquires a $(-2)$-curve. Contracting the $ADE$
+configurations that form its indeterminacy locus makes the @{term:def:endomorphism-monoid/involution}
 regular on the resulting model. Its quotient is generally dlt rather
 than a Kulikov-type normal crossings model.
 
@@ -27,7 +27,7 @@ than a Kulikov-type normal crossings model.
 
 A @{term:def:dlt-involution-pair} $(X,D,\iota)$ consists
 of a normal projective surface $X$, a reduced effective divisor $D$,
-and an involution preserving $D$, subject to three conditions:
+and an @{term:def:endomorphism-monoid/involution} preserving $D$, subject to three conditions:
 
 1. $K_X+D$ is Cartier and linearly equivalent to zero.
 2. The fixed locus consists of an ample Cartier divisor $R$ and
@@ -38,14 +38,14 @@ These are the conditions of [@AT17, Definition 2.1].
 :::
 
 For such a pair, put $\pi\colon X\to Y=X/\iota$, $C=\pi(D)$, and
-$B=\pi(R)$. Then $(Y,C)$ is log del Pezzo of index at most two,
+$B=\pi(R)$. Then $(Y,C)$ is log del Pezzo of @{term:def:index} at most two,
 $B\in|-2(K_Y+C)|$ is ample Cartier, and the Hurwitz identity is
 $$
 K_X+D+\eps R
 =\pi^*\qty{K_Y+C+\frac{1+\eps}{2}B}
 $$
 [@AT17, Lemma 2.3]. In the AEGS component construction this ramified
-involution is $\iota_{\mathrm{dP}}$. The second involution
+@{term:def:endomorphism-monoid/involution} is $\iota_{\mathrm{dP}}$. The second @{term:def:endomorphism-monoid/involution}
 $\iota_\En$ gives the Enriques quotient used in @def:dlt-model;
 its relation to the component covers is described in
 [ADE and folded components](#sec-abcde-surfaces)
@@ -53,14 +53,14 @@ its relation to the component covers is described in
 
 ::: {.proposition #prop:enriques-quotient-dual-complex title="Dual complexes of Enriques quotients"}
 
-Let $\mcx \to (C,0)$ be a @{term:def:kulikov-model} of Enriques K3 surfaces, and assume that the Enriques involution (@def:enriques-surface) of the general fiber (@def:fiber-cofiber) extends to an involution $\iota_{\En,0}$ of the central fiber.
+Let $\mcx \to (C,0)$ be a @{term:def:kulikov-model} of Enriques K3 surfaces, and assume that the Enriques involution (@def:enriques-surface) of the general @{term:def:base-scheme/fiber} extends to an @{term:def:endomorphism-monoid/involution} $\iota_{\En,0}$ of the central @{term:def:base-scheme/fiber}.
 
 1. If $0\in C$ maps to a $0$-cusp of $\overline{F}^{BB}_{(10,10,0)}$, then $\Gamma(\mcx_0)$ is a $2$-sphere.
-   At the $0$-cusp $(10,10,0)_1$ the action of $\iota_{\En,0}$ on $\Gamma(\mcx_0)$ is an antipodal involution, and the quotient is $\RP^2$.
-   At the $0$-cusp $(10,8,0)_1$ the action is a hemispherical involution, and the quotient is a disc $\Dc^2$.
+   At the $0$-cusp $(10,10,0)_1$ the action of $\iota_{\En,0}$ on $\Gamma(\mcx_0)$ is an antipodal @{term:def:endomorphism-monoid/involution}, and the quotient is $\RP^2$.
+   At the $0$-cusp $(10,8,0)_1$ the action is a hemispherical @{term:def:endomorphism-monoid/involution}, and the quotient is a disc $\Dc^2$.
 
 2. In Type $\latII$, $\Gamma(\mcx_0)$ is a segment.
-   At the cusp $(8,8,0)_0$ the involution flips the segment, and at the cusp $(8,6,0)_0$ it fixes the segment
+   At the cusp $(8,8,0)_0$ the @{term:def:endomorphism-monoid/involution} flips the segment, and at the cusp $(8,6,0)_0$ it fixes the segment
 
 [@AEGS25, Sec. 3.2].
 
@@ -70,7 +70,7 @@ In Type $\latII$, $\Gamma(\mcz_0)$ is a segment [@AEGS25, Prop. 4.8].
 :::
 
 ::: {.proof}
-The cusp and involution classification in [@AEGS25, §3.2] gives the two sphere actions in Type III and the two actions on the interval in Type II.
+The cusp and @{term:def:endomorphism-monoid/involution} classification in [@AEGS25, §3.2] gives the two sphere actions in Type III and the two actions on the interval in Type II.
 The antipodal action identifies opposite points and hence gives the projective plane.
 A reflection exchanging the hemispheres leaves a closed hemisphere as fundamental domain, with the equator fixed, giving a disc.
 For an interval both the identity and reflection have an interval as quotient.
@@ -112,11 +112,11 @@ type of the KSBA stable limit [@AE23, Theorem 8.11(5), Definition 8.12,
 and Corollary 8.13].
 
 The loci of monodromy invariants giving a fixed stable combinatorial
-type determine the semifan. Cones index boundary strata, with the
+type determine the semifan. Cones [index]{.other-sense} boundary strata, with the
 arithmetic identifications of the compactification; a stratum is a
 moduli space, not the cone itself [@AE23, §5C and Theorem 9.3;
 @AEGS25, Theorem 5.9]. Fixing the Picard--Lefschetz transformation and
-these combinatorial data does not determine the isomorphism class of
+these combinatorial data does not determine the @{term:def:isomorphism-of-objects/isomorphism} class of
 the stable limit: nonuniqueness already occurs in Type II.
 :::
 
@@ -126,7 +126,7 @@ The constancy and determination of stable combinatorial type are the
 consequences of recognizability stated in [@AEGS25, §4.1], using
 [@AE23, Theorem 8.11(5) and Corollary 8.13]. The semifan is recovered
 from these loci by [@AE23, Theorem 9.3]. Its moduli strata retain
-period parameters: [@AE23, Theorem 9.12] describes the polarized ADE
+@{term:def:period-map/period} parameters: [@AE23, Theorem 9.12] describes the polarized ADE
 component triples, and Remark 9.15 records component and gluing data.
 Theorem 5.9 of [@AEGS25] identifies the Enriques
 semitoroidal compactification with the normalization of its KSBA
@@ -144,20 +144,20 @@ construction of the stable-pair closure [@AEGS25, §5.3].
 
 For each such value choose a degeneration and, after finite base
 change, a divisor model and an identification of the integral
-cohomology of its general K3 fiber with the K3 lattice. The
+cohomology of its general K3 @{term:def:base-scheme/fiber} with the K3 @{term:def:lattice/lattice}. The
 Picard--Lefschetz transformation is then an integral matrix on a
-fixed finite-rank lattice. There are only countably many such
+fixed finite-rank @{term:def:lattice/lattice}. There are only countably many such
 matrices, since they form a subset of a finite Cartesian power of
 $\bZ$. Thus one transformation occurs for at least two distinct
 $j$-values. The constancy statement supplies divisor models with the
 same combinatorial data for those degenerations. Their stable limits
 are non-isomorphic because their recovered $j$-invariants differ.
 This argument uses only transformations of actual degenerations;
-it requires no assertion that every isotropic lattice vector is
+it requires no assertion that every isotropic @{term:def:lattice/lattice} vector is
 geometrically admissible.
 :::
 
-The construction of the central fiber therefore includes its period
+The construction of the central @{term:def:base-scheme/fiber} therefore includes its @{term:def:period-map/period}
 and gluing parameters as well as its combinatorial data. For Type III
 these gluings appear in [@AE22, Construction 6.15]; the corresponding
 Type II geometry is described in [@AET23, §6F]. The relative Proj in
@@ -183,9 +183,9 @@ These are pairs $(Z, \eps R_Z)$ with slc singularities and $K_Z\equiv 0$, in whi
 
 ::: {.proof}
 The divisor models of [@AEGS25, Proposition 4.5] satisfy precisely the hypotheses of [@AEGS25, Proposition 4.8].
-The latter gives the slc fibres, the relative bigness and nefness and the avoidance of log canonical centres.
+The latter gives the slc @{term:def:base-scheme/fibres}, the relative bigness and nefness and the avoidance of log canonical centres.
 Their relative log canonical contraction is therefore the relative Proj in [@AEGS25, Corollary 4.9].
 Replacing the section algebra by a positive Veronese to clear denominators leaves its Proj unchanged.
-The resulting divisor is ample on the contracted fibre, and the pair is the stable extension of the given punctured family.
+The resulting divisor is ample on the contracted @{term:def:base-scheme/fibre}, and the pair is the stable extension of the given punctured family.
 It thus belongs to the closure defining $\ksbacpt{\fentwo}$.
 :::

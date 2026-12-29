@@ -28,10 +28,10 @@ $$
 which depends on its class in $\operatorname{NS}(A)$ rather than on
 the representative line bundle.
 
-For a primitive positive class $h\in\operatorname{Num}(Z)\cong E_{10}$,
-the arithmetic group of the numerically polarized period space is the
-image on $\ten$ of the isometries of $\lkt$ that commute with the
-@{term:def:enriques-surface/enriques-involution} and fix the pullback of $h$. Write this image as $\Gamma_h^+$
+For a @{term:def:saturation/primitive} positive class $h\in\operatorname{Num}(Z)\cong E_{10}$,
+the arithmetic group of the numerically polarized @{term:def:hsd-period-domain/period} space is the
+@{term:def:codomain-of-a-map/image} on $\ten$ of the isometries of $\lkt$ that commute with the
+@{term:def:enriques-surface/enriques-involution} and fix the pullback of $h$. Write this @{term:def:codomain-of-a-map/image} as $\Gamma_h^+$
 after restriction to the chosen component of the period domain. By
 discriminant gluing it contains the stable orthogonal group
 $\widetilde\Orth^+(\ten)$ and lies in $\Orth^+(\ten)$, so there are
@@ -41,12 +41,12 @@ $$
 \longrightarrow \bD(\ten)/\Gamma_h^+
 \longrightarrow \bD(\ten)/\Orth^+(\ten).
 $$
-For degree two, this middle group is $\gent^{+}$, described explicitly in
-@prop:gamma-en-two-gluing. The possible middle groups are controlled
+For degree two, this middle @{term:def:group/group} is $\gent^{+}$, described explicitly in
+@prop:gamma-en-two-gluing. The possible middle @{term:def:group/groups} are controlled
 by subgroups of the finite orthogonal group of the discriminant form;
 their inclusions form a finite partially ordered set. Gritsenko and
 Hulek prove that, as $h$ varies, there are only finitely many
-isomorphism classes of the numerically polarized Enriques moduli spaces
+@{term:def:isomorphism-of-objects/isomorphism} classes of the numerically polarized Enriques moduli spaces
 [@GH15, §3 and Cor. 3.5]. The open moduli loci also depend on which
 nodal divisors are removed for $h$.
 
@@ -64,7 +64,7 @@ is irreducible: the numerical degree-two component is irreducible,
 and a class of square $2$ cannot be twice an integral class, so
 [@Knu20, Theorem 1.1] applies.
 
-The group $\Aut(Z,[L]_{\operatorname{Pic}})$ of surface automorphisms $g$ with $g^*L\simeq L$ is finite. For sufficiently large $m$, $L^m$ embeds $Z$ in projective space, so this group is an algebraic group of finite type. Its tangent space is $H^0(Z,T_Z)=0$: a @{term:def:calculus-tangent/vector-field} would lift to the étale K3 cover, where contraction with a nonzero holomorphic two-form identifies it with a holomorphic one-form, and $h^{1,0}=0$. Thus the group is zero-dimensional and finite in characteristic zero. An automorphism preserving the numerical class $[L]$ permutes $L$ and $L\otimes\omega_Z$, so $\Aut(Z,[L])$ is finite as well. If the moduli object instead retains a line bundle and the arrows include a chosen line-bundle isomorphism, its stabilizer also contains the scalar $\mathbb G_m$: every nonzero scalar acts on $L$ over the identity of $Z$. The finite group just proved is the group after removing those scalar automorphisms. This distinguishes both polarized moduli problems from the unpolarized one, whose surfaces can have infinite automorphism groups [@Ste91, §2]. The unpolarized arithmetic period quotient parametrizes isomorphism classes set-theoretically [@AEH24, Thm. 2.9].
+The @{term:def:group/group} $\Aut(Z,[L]_{\operatorname{Pic}})$ of surface automorphisms $g$ with $g^*L\simeq L$ is finite. For sufficiently large $m$, $L^m$ embeds $Z$ in projective space, so this @{term:def:group/group} is an algebraic @{term:def:group-object/group} of finite type. Its tangent space is $H^0(Z,T_Z)=0$: a @{term:def:calculus-tangent/vector-field} would lift to the étale K3 cover, where contraction with a nonzero holomorphic two-form identifies it with a holomorphic one-form, and $h^{1,0}=0$. Thus the @{term:def:group/group} is zero-dimensional and finite in characteristic zero. An automorphism preserving the numerical class $[L]$ permutes $L$ and $L\otimes\omega_Z$, so $\Aut(Z,[L])$ is finite as well. If the moduli object instead retains a line bundle and the arrows include a chosen line-bundle @{term:def:isomorphism-of-objects/isomorphism}, its stabilizer also contains the scalar $\mathbb G_m$: every nonzero scalar acts on $L$ over the identity of $Z$. The finite @{term:def:group/group} just proved is the @{term:def:group/group} after removing those scalar automorphisms. This distinguishes both polarized moduli problems from the unpolarized one, whose surfaces can have infinite automorphism groups [@Ste91, §2]. The unpolarized arithmetic @{term:def:hsd-period-domain/period} quotient parametrizes @{term:def:isomorphism-of-objects/isomorphism} classes set-theoretically [@AEH24, Thm. 2.9].
 
 For a normal compactification $\overline F^{\mathrm{num}}_{\En,2}$,
 the polarized compactification is its normalization in the finite
@@ -85,11 +85,11 @@ For an ample line bundle $H$ with $H^2=4$ on a smooth K3 surface,
 the complete linear system has the following forms
 [@Sha81, introduction, pp. 271–272]:
 
-| Case | Linear system and image |
+| Case | Linear system and @{term:def:codomain-of-a-map/image} |
 | --- | --- |
 | Very ample | $X\hookrightarrow\PP^3$ is a quartic surface. |
 | Hyperelliptic | $|H|$ is base-point-free and maps two-to-one onto a smooth quadric or a quadric cone. |
-| Unigonal | $H\sim3E+\Gamma$, with $|E|$ an elliptic pencil and $\Gamma$ a section; after removing the fixed component $\Gamma$, the image is a twisted cubic. |
+| Unigonal | $H\sim3E+\Gamma$, with $|E|$ an elliptic pencil and $\Gamma$ a section; after removing the fixed component $\Gamma$, the @{term:def:codomain-of-a-map/image} is a twisted cubic. |
 
 In the last row $E^2=0$, $E\cdot\Gamma=1$, and $\Gamma^2=-2$, so
 $(3E+\Gamma)^2=4$. For a double cover
@@ -105,28 +105,28 @@ polarized by $U(2)$, of rank two, and
 ::: {.proposition #prop:enriques-cover-two-involutions title="The two involutions on the K3 cover of a degree-$2$ polarized Enriques surface"}
 
 Let $Z$ be an @{term:def:enriques-surface} with a numerical polarization $[\mcl_Z]$ of degree $2$ (@def:numerical-polarization), and let $\pi\colon X\to Z$ be its canonical double cover.
-Then the K3 surface $X$ has two commuting involutions: the fixed-point-free Enriques involution $\ien$, which is the deck transformation of $\pi$, and the del Pezzo involution $\idp$.
-The surface $X$ and both involutions are determined by the pair $(Z,[\mcl_Z])$ [@AEGS25, §2.1, Rem. 2.2].
+Then the K3 surface $X$ has two commuting @{term:def:endomorphism-monoid/involutions}: the fixed-point-free Enriques involution $\ien$, which is the deck transformation of $\pi$, and the del Pezzo @{term:def:endomorphism-monoid/involution} $\idp$.
+The surface $X$ and both @{term:def:endomorphism-monoid/involutions} are determined by the pair $(Z,[\mcl_Z])$ [@AEGS25, §2.1, Rem. 2.2].
 :::
 
 ::: {.proof}
 The two line bundles representing the numerical class differ by $K_Z$, so they determine the same doubled linear system.
-Its image $W$ and the double cover $Z\to W$ are intrinsic.
+Its @{term:def:codomain-of-a-map/image} $W$ and the double cover $Z\to W$ are intrinsic.
 The nonzero torsion class of $\operatorname{Cl}(W)$ determines a second double cover $Y\to W$.
 By [@AEGS25, Remark 2.2], in both the general and special models the covering diagram is recovered from these two maps.
-On the common unramified locus their two deck transformations act independently on the two factors of the fibre product.
+On the common unramified locus their two deck transformations act independently on the two factors of the @{term:def:base-scheme/fibre-product}.
 They therefore commute, and their actions extend to the K3 cover by that diagram.
 The quotient maps to $Z$ and $Y$ distinguish $\ien$ and $\idp$, respectively, without a choice of representative of the polarization.
 :::
 
 ::: {.definition #def:nl-locus-enriques title="Noether–Lefschetz locus \\mathrm{NL}_{S_{\\mathrm{En}}}" defines="Noether–Lefschetz locus; nl-s-en|$\mathrm{NL}_{S_{\mathrm{En}}}$; sen|$\sen$; b|$B$; noether-lefschetz-closure|Noether–Lefschetz closure"}
 
-The moduli space $\fentwo$ of degree-$2$ numerically polarized @{term:def:enriques-surface/enriques-surfaces} maps to the K3 moduli space $\fttz$ via the canonical morphism $j$ of @lem:fen2_normalization. Its map to the scheme-theoretic image is the normalization. The image lies in the @{term:def:nl-locus-enriques} $\mathrm{NL}_{S_{\mathrm{En}}}$ defined by the @{term:def:primitive-embedding/primitive-embedding} of the invariant (algebraic) lattice of $\ien$,
+The moduli space $\fentwo$ of degree-$2$ numerically polarized @{term:def:enriques-surface/enriques-surfaces} maps to the K3 moduli space $\fttz$ via the canonical @{term:def:cells/morphism} $j$ of @lem:fen2_normalization. Its map to the scheme-theoretic [image]{.other-sense} is the normalization. The [image]{.other-sense} lies in the @{term:def:nl-locus-enriques} $\mathrm{NL}_{S_{\mathrm{En}}}$ defined by the @{term:def:primitive-embedding/primitive-embedding} of the invariant (algebraic) @{term:def:lattice/lattice} of $\ien$,
 $$
 \sen = E_{10}(2) = U(2)\oplus E_8(2)
 ,
 $$
-the rank-$10$, $2$-elementary, signature-$(1,9)$ lattice of type $(10,10,0)$ (see the Enriques-lattice definition (@def:enriques-lattice) and the Special Lattices section).
+the rank-$10$, $2$-elementary, signature-$(1,9)$ @{term:def:lattice/lattice} of type $(10,10,0)$ (see the Enriques-lattice definition (@def:enriques-lattice) and the Special @{term:def:lattice/initial-lattices} section).
 The @{term:def:nl-locus-enriques/noether-lefschetz-closure} is the Zariski closure
 $$
 B \definedas \overline{j(\fentwo)}\iscontainedin \ksbacpt{\fttz}
@@ -138,7 +138,7 @@ $$
 
 ::: {.notation #not:coble-ten-point-blowup title="The ten-point blowup and its K3 double cover" defines="ten-point blowup; s|$S$; pic-s|$\Pic(S)$; f|$f$; K3 double cover; x|$X$"}
 
-In this section, $S = \Bl_{p_1,\dots,p_{10}}\PP^2$ is the @{term:not:coble-ten-point-blowup}, $\Pic(S) = \generators{H, E_1,\dots,E_{10}}\cong\latI_{1,10}$ is its Picard lattice with $H^2 = 1$, $E_i^2 = -1$ and $H\cdot E_i = E_i\cdot E_j = 0$ for $i\neq j$, and $f\colon X\to S$ is the @{term:not:coble-ten-point-blowup/k3-double-cover}.
+In this section, $S = \Bl_{p_1,\dots,p_{10}}\PP^2$ is the @{term:not:coble-ten-point-blowup}, $\Pic(S) = \generators{H, E_1,\dots,E_{10}}\cong\latI_{1,10}$ is its Picard @{term:def:lattice/lattice} with $H^2 = 1$, $E_i^2 = -1$ and $H\cdot E_i = E_i\cdot E_j = 0$ for $i\neq j$, and $f\colon X\to S$ is the @{term:not:coble-ten-point-blowup/k3-double-cover}.
 :::
 
 ::: {.proposition #prop:canonical-perp-is-e10 title="The canonical complement is the Enriques lattice"}

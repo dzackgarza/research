@@ -14,7 +14,7 @@ $$
 \eta\colon R\too A
 $$
 satisfying the associativity and unitality diagrams [@nlab:associative_algebra].
-Equivalently, $A$ is a ring equipped with a ring homomorphism $R\to A$ whose image lies in the centre of $A$.
+Equivalently, $A$ is a ring equipped with a ring homomorphism $R\to A$ whose @{term:def:codomain-of-a-map/image} lies in the centre of $A$.
 A homomorphism of associative unital $R$-algebras is an $R$-linear map preserving $\mu$ and $\eta$.
 Write $R\text{-}\mathbf{Alg}$ for the resulting category, and
 $$
@@ -104,7 +104,7 @@ From (2) to (1): if $B(x,y)=\eps(xy)$ then $B(xy,z)=\eps((xy)z)=\eps(x(yz))=B(x,
 :::
 
 ::: {.definition #def:frobenius-form title="Frobenius forms" defines="Frobenius form"}
-A linear form $\eps\colon A\to R$ is a @{term:def:frobenius-form} when $(x,y)\mapsto\eps(xy)$ is perfect in the sense of @def:polarization: both adjoint (@def:pairing-adjoints) maps $A\to\Hom_R(A,R)$ are isomorphisms [@nlab:frobenius_algebra].
+A linear form $\eps\colon A\to R$ is a @{term:def:frobenius-form} when $(x,y)\mapsto\eps(xy)$ is perfect in the sense of @def:polarization: both adjoint (@def:pairing-adjoints) maps $A\to\Hom_R(A,R)$ are @{term:def:isomorphism-of-objects/isomorphisms} (see [@nlab:frobenius_algebra]).
 :::
 
 ::: {.proposition #prop:structure-constants title="Structure constants"}
@@ -262,7 +262,7 @@ Let $R\ne0$, let $A=R[x]$, and define $\phi(f\tensor_R g)=f(0)\,g(1)$.
 Multiplicativity is $\phi(fh\tensor_R gk)=f(0)h(0)\,g(1)k(1)=\phi(f\tensor_R g)\phi(h\tensor_R k)$, so $\phi$ is an @{term:def:algebra-bilinear-form} on $A$.
 Here $\chi_L(f)=f(0)$ and $\chi_R(g)=g(1)$.
 These characters are distinct: $\chi_L(x)=0$ and $\chi_R(x)=1$.
-Each is determined by the image of the algebra generator $x$.
+Each is determined by the @{term:def:codomain-of-a-map/image} of the algebra generator $x$.
 :::
 
 ::: {.proposition #prop:character-gram title="Gram matrices from characters"}

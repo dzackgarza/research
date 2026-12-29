@@ -29,7 +29,7 @@ $$
 $$
 Thus $L^2=2$, while $L\cdot C=0$ excludes ampleness.
 
-The class $H$ is nef because it is pulled back from $\mathcal O_Y(1,1)$, and nefness descends through the finite surjection $\psi$. Hence $L$ is nef; its positive square makes it big. On a general one-node member, the morphism $\wX\to Y$ contracts only $E$, so the only $L$-null curve is $C$. The descent of $L$ to its contraction has positive square and positive degree on every curve, hence is ample by Nakai--Moishezon.
+The class $H$ is nef because it is pulled back from $\mathcal O_Y(1,1)$, and nefness descends through the finite surjection $\psi$. Hence $L$ is nef; its positive square makes it big. On a general one-node member, the @{term:def:cells/morphism} $\wX\to Y$ contracts only $E$, so the only $L$-null curve is $C$. The descent of $L$ to its contraction has positive square and positive degree on every curve, hence is ample by Nakai--Moishezon.
 :::
 
 At intersections with other Heegner divisors, additional curves can become $L$-trivial.
@@ -101,7 +101,7 @@ Riemann--Hurwitz gives $\psi^*K_{\wV}\sim-E$, so
 $$
 \psi^*(2L+K_{\wV})\sim2H-E\sim\wR=\psi^*R_{\wV}.
 $$
-Pullback on $\Pic(\wV)$ is injective: its kernel is killed by the degree-two norm, and the Picard group of the smooth rational surface $\wV$ is torsion free. Thus $R_{\wV}\sim2L+K_{\wV}$. The pushforward identity is $\psi_*\wR=2R_{\wV}$.
+Pullback on $\Pic(\wV)$ is injective: its @{term:def:kernel-cokernel} is killed by the degree-two norm, and the Picard @{term:def:group/group} of the smooth rational surface $\wV$ is torsion free. Thus $R_{\wV}\sim2L+K_{\wV}$. The pushforward identity is $\psi_*\wR=2R_{\wV}$.
 
 Using $H^2=4$, $H\cdot E=0$, $E^2=-2$ and $C\sim-2K_{\wV}$ gives
 $$
@@ -134,7 +134,7 @@ K_{\wV}
  =\mu^*K_{V^\sharp}-\frac12C.
 $$
 
-Consequently $2K_{V^\sharp}\sim0$, with exact global canonical index two. This uses contraction of the entire anti-bicanonical curve $C$, not merely the local $1/4(1,1)$ type. In particular $\wV$ is a terminal Coble surface whose full boundary is $\mu$-exceptional; contracting only part of a boundary in general gives a different canonical class relation.
+Consequently $2K_{V^\sharp}\sim0$, with exact global canonical @{term:def:index} two. This uses contraction of the entire anti-bicanonical curve $C$, not merely the local $1/4(1,1)$ type. In particular $\wV$ is a terminal Coble surface whose full boundary is $\mu$-exceptional; contracting only part of a boundary in general gives a different canonical class relation.
 
 Let $R^\sharp=\mu_*R_{\wV}$.
 Then
@@ -147,8 +147,8 @@ $$
 
 It follows that $(R^\sharp)^2=8$.
 
-Locally, $R^\sharp$ is the image of the union of the coordinate axes $(uv=0)$ in the quotient singularity $\frac{1}{4}(1,1)$.
-Its local class is $2$ in $\operatorname{Cl}(\frac{1}{4}(1,1))\cong\bZ/4$, so it is $\bQ$-Cartier of index $2$.
+Locally, $R^\sharp$ is the @{term:def:codomain-of-a-map/image} of the union of the coordinate axes $(uv=0)$ in the quotient singularity $\frac{1}{4}(1,1)$.
+Its local class is $2$ in $\operatorname{Cl}(\frac{1}{4}(1,1))\cong\bZ/4$, so it is $\bQ$-Cartier of @{term:def:index} $2$.
 
 ::: {.definition #def:open-stable-coble-pair title="open stable Coble pair" defines="open degree-$2$ stable Coble pair"}
 An @{term:def:open-stable-coble-pair} is
@@ -159,7 +159,7 @@ $$
 0<\epsilon\ll1,
 $$
 
-where $V^\sharp$ is the singular canonical contraction and $R^\sharp$ is the divisorial ramification of the descended del Pezzo involution.
+where $V^\sharp$ is the singular canonical contraction and $R^\sharp$ is the divisorial ramification of the descended del Pezzo @{term:def:endomorphism-monoid/involution}.
 :::
 
 The log-crepant pullback is

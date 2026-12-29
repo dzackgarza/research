@@ -1,6 +1,6 @@
 # Local systems of lattices and monodromy {#sec-local-systems-of-lattices}
 
-Let $B$ be an arcwise connected, locally simply connected topological space. A *local system* on $B$ is a sheaf of abelian groups that is locally isomorphic to a constant sheaf [@Voi07a, Definition 9.8].
+Let $B$ be an arcwise connected, locally simply connected topological space. A *local system* on $B$ is a sheaf of abelian @{term:def:group/groups} that is locally isomorphic to a constant sheaf [@Voi07a, Definition 9.8].
 
 ::: {.lemma #lem:local-system-on-interval title="A local system on an interval is constant"}
 
@@ -17,7 +17,7 @@ are @{term:def:isomorphism-of-objects/isomorphisms}.
 
 ::: {.proof}
 
-The inverse image local system is locally constant on $[0,1]$. Choose a finite chain of overlapping open intervals on each of which it is constant, refining so that consecutive intersections are connected and no nonconsecutive intervals intersect. A section on the first interval extends uniquely across each consecutive overlap because restriction of sections of a constant sheaf to a nonempty connected subinterval is an isomorphism. Starting at either endpoint gives mutually inverse identifications of the global sections with the endpoint stalk. The same construction starting at any point identifies the local system with the constant sheaf of its global sections.
+The inverse image local system is locally constant on $[0,1]$. Choose a finite chain of overlapping open intervals on each of which it is constant, refining so that consecutive intersections are connected and no nonconsecutive intervals intersect. A section on the first interval extends uniquely across each consecutive overlap because restriction of sections of a constant sheaf to a nonempty connected subinterval is an @{term:def:isomorphism-of-objects/isomorphism}. Starting at either endpoint gives mutually inverse identifications of the global sections with the endpoint stalk. The same construction starting at any point identifies the local system with the constant sheaf of its global sections.
 :::
 
 ::: {.definition #def:transport-and-monodromy title="Transport and the monodromy representation" defines="transport along $\gamma$; gamma-star|$\gamma^*$; monodromy representation; rho|$\rho$; monodromy group; monodromy-groups|monodromy groups; monodromy-representations|monodromy representations; parallel transport; initial-parallel-transport|Parallel transport"}
@@ -26,13 +26,13 @@ The @{term:def:transport-and-monodromy} is the composite
 $$
 \gamma^*\colon\bL_{\gamma(0)}\iso\bL_{\gamma(1)}
 $$
-of the inverse of the first isomorphism (@def:isomorphism-of-objects) of @lem:local-system-on-interval with the second.
+of the inverse of the first @{term:def:isomorphism-of-objects/isomorphism} of @lem:local-system-on-interval with the second.
 For $s\in B$, the @{term:def:transport-and-monodromy/monodromy-representation}
 $$
 \rho\colon\pi_1(B,s)\too\Aut(\bL_s)
 $$
 of $\bL$ sends the class of a loop $\gamma$ based (@def:based-loop) at $s$ to $\gamma^*$ [@Voi07, Corollary 3.10, Definition 3.13].
-Its image $\rho\qty{\pi_1(B,s)}\leq\Aut(\bL_s)$ is the @{term:def:transport-and-monodromy/monodromy-group} of $\bL$ at $s$ [@Voi07, §3.1.3].
+Its @{term:def:codomain-of-a-map/image} $\rho\qty{\pi_1(B,s)}\leq\Aut(\bL_s)$ is the @{term:def:transport-and-monodromy/monodromy-group} of $\bL$ at $s$ [@Voi07, §3.1.3].
 The product on $\pi_1(B,s)$ is the one in which $\gamma\delta$ is the loop $\delta$ followed by the loop $\gamma$.
 :::
 
@@ -40,7 +40,7 @@ The product on $\pi_1(B,s)$ is the one in which $\gamma\delta$ is the loop $\del
 
 1. The transport $\gamma^*$ depends only on the homotopy class of $\gamma$ relative to its endpoints [@Voi07, proof of Proposition 3.9].
 2. If the @{term:def:path-connectedness} $\delta$ ends where the path $\gamma$ begins, the transport along $\delta$ followed by $\gamma$ is $\gamma^*\circ\delta^*$.
-3. The @{term:def:transport-and-monodromy/monodromy-representation} $\rho$ is a well-defined @{term:def:group/group} morphism.
+3. The @{term:def:transport-and-monodromy/monodromy-representation} $\rho$ is a well-defined @{term:def:group/group} @{term:def:cells/morphism}.
 :::
 
 ::: {.proof}
@@ -59,8 +59,8 @@ A @{term:def:local-system-of-lattices} on $B$ is a pair $(\bL,\beta)$ in which $
 $$
 \beta\colon\bL\tensor_{\underline{\ZZ}_B}\bL\too\underline{\ZZ}_B
 $$
-is a morphism of sheaves of abelian groups.
-A @{term:def:local-system-of-lattices/morphism} $(\bL,\beta)\to(\bL',\beta')$ is a morphism of sheaves $\phi\colon\bL\to\bL'$ with $\beta'\circ(\phi\tensor\phi)=\beta$.
+is a @{term:def:cells/morphism} of sheaves of abelian @{term:def:group/groups}.
+A @{term:def:local-system-of-lattices/morphism} $(\bL,\beta)\to(\bL',\beta')$ is a @{term:def:cells/morphism} of sheaves $\phi\colon\bL\to\bL'$ with $\beta'\circ(\phi\tensor\phi)=\beta$.
 :::
 
 Each stalk $(\bL_b,\beta_b)$ of a @{term:def:local-system-of-lattices} is a $\ZZ$-lattice in the sense of @def:lattice.
@@ -70,20 +70,20 @@ Each stalk $(\bL_b,\beta_b)$ of a @{term:def:local-system-of-lattices} is a $\ZZ
 Let $(\bL,\beta)$ be a @{term:def:local-system-of-lattices} on $B$ and let $s\in B$.
 
 1. For every @{term:def:path-connectedness} $\gamma$ in $B$, the transport $\gamma^*\colon\bL_{\gamma(0)}\to\bL_{\gamma(1)}$ is an isometry for $\beta_{\gamma(0)}$ and $\beta_{\gamma(1)}$.
-   The @{term:def:transport-and-monodromy/monodromy-representation} is therefore a @{term:def:group/group} morphism
+   The @{term:def:transport-and-monodromy/monodromy-representation} is therefore a @{term:def:group/group} @{term:def:cells/morphism}
 $$
 \rho\colon\pi_1(B,s)\too\Aut(\bL_s,\beta_s).
 $$
 2. All @{term:def:stalk/stalks} of $(\bL,\beta)$ are isometric.
    Symmetry (@def:form-axioms), the alternating property (@def:alternating-form) and nondegeneracy of $\beta_b$ (@def:polarization), and the signature of a @{term:def:polarization/nondegenerate} symmetric $\beta_b$ (@def:signature), are independent of $b$.
 3. Let $(L,\beta_L)$ be a $\ZZ$-lattice and choose $\tilde s\in\widetilde B$ over $s$, where $\pi\colon\widetilde B\to B$ is the universal cover.
-   Every group morphism $\rho\colon\pi_1(B,s)\to\Aut(L,\beta_L)$ is the @{term:def:transport-and-monodromy/monodromy-representation} of a @{term:def:local-system-of-lattices} $(\bL,\beta)$ on $B$, under an isometry $(\bL_s,\beta_s)\iso(L,\beta_L)$ determined by $\tilde s$.
+   Every @{term:def:group/group} @{term:def:cells/morphism} $\rho\colon\pi_1(B,s)\to\Aut(L,\beta_L)$ is the @{term:def:transport-and-monodromy/monodromy-representation} of a @{term:def:local-system-of-lattices} $(\bL,\beta)$ on $B$, under an isometry $(\bL_s,\beta_s)\iso(L,\beta_L)$ determined by $\tilde s$.
 :::
 
 ::: {.proof}
 
 For (1), let $x,y\in\Gamma\qty{[0,1],\gamma^{-1}\bL}$.
-The @{term:def:pullback-square} $\gamma^{-1}\beta$ is a morphism of sheaves $\gamma^{-1}\bL\tensor\gamma^{-1}\bL\to\underline{\ZZ}_{[0,1]}$, so $(\gamma^{-1}\beta)(x\tensor y)$ is a section of $\underline{\ZZ}_{[0,1]}$: a locally constant function $[0,1]\to\ZZ$ whose value at $u$ is $\beta_{\gamma(u)}(x_u,y_u)$.
+The @{term:def:pullback-square} $\gamma^{-1}\beta$ is a @{term:def:cells/morphism} of sheaves $\gamma^{-1}\bL\tensor\gamma^{-1}\bL\to\underline{\ZZ}_{[0,1]}$, so $(\gamma^{-1}\beta)(x\tensor y)$ is a section of $\underline{\ZZ}_{[0,1]}$: a locally constant function $[0,1]\to\ZZ$ whose value at $u$ is $\beta_{\gamma(u)}(x_u,y_u)$.
 The interval is connected, so the values at $u=0$ and $u=1$ are equal:
 $$
 \beta_{\gamma(0)}(x_0,y_0)=\beta_{\gamma(1)}(x_1,y_1)=\beta_{\gamma(1)}(\gamma^*x_0,\gamma^*y_0).
@@ -100,7 +100,7 @@ For two such sections, the function $u\mapsto\beta_L(\sigma(u),\tau(u))$ on $\pi
 It is therefore the pullback of a unique locally constant function $O\to\ZZ$, and this defines $\beta$; evaluation at $\tilde s$ is an isometry by construction.
 :::
 
-When the stalks are symmetric, $\Aut(\bL_s,\beta_s)$ is the orthogonal group $\Orth(\bL_s)$ of @sec-isometry-groups; when they are alternating and nondegenerate, it is the symplectic group $\Sp(\bL_s)$.
+When the stalks are symmetric, $\Aut(\bL_s,\beta_s)$ is the orthogonal group $\Orth(\bL_s)$ of @sec-isometry-groups; when they are alternating and nondegenerate, it is the symplectic @{term:def:group/group} $\Sp(\bL_s)$.
 
 ::: {.lemma #lem:sublocal-system-of-constant-sheaf title="A local system inside a constant sheaf is constant"}
 
@@ -117,10 +117,10 @@ A local system with trivial @{term:def:transport-and-monodromy/monodromy-represe
 
 ## Local systems on a free quotient {#sec-local-systems-of-a-free-quotient}
 
-In this section $U$ is a connected and locally simply connected topological space, the standing hypothesis on $B$ of this chapter, hence locally @{term:def:path-connectedness/path-connected} and semilocally $1$-connected; $G$ is a discrete group acting freely and properly discontinuously on $U$, by which we mean that every point of $U$ has a neighbourhood whose translates are pairwise disjoint; $X\definedas U/G$; and $\pi\colon U\to X$ is the quotient map.
-Then $\pi$ is a covering map with fibre $G$: for such a neighbourhood $W$ of $u$ the restriction of $\pi$ to $W$ is injective with open image, and $\pi^{-1}\pi(W)$ is the disjoint union of the translates of $W$.
-$X$ is @{term:def:path-connectedness/path-connected}, being the image of the @{term:def:path-connectedness/path-connected} space $U$, and an automorphism of the covering $\pi$ carries $u'\in U$ to $g(u')u'$ for a unique $g(u')\in G$, the function $u'\mapsto g(u')$ being locally constant, hence constant as $U$ is connected; so the @{term:def:endomorphism-monoid/automorphism-group} of $\pi$ is $G$ acting on $U$.
-Local systems of lattices on $X$, their transport and their @{term:def:transport-and-monodromy/monodromy-representation} are those of @def:local-system-of-lattices, @def:transport-and-monodromy and @prop:local-system-of-lattices-monodromy, and the *monodromy group* of one is the image of its @{term:def:transport-and-monodromy/monodromy-representation}, the reading of @def:gamma-co-groups(1).
+In this section $U$ is a connected and locally simply connected topological space, the standing hypothesis on $B$ of this chapter, hence locally @{term:def:path-connectedness/path-connected} and semilocally $1$-connected; $G$ is a discrete @{term:def:group/group} acting freely and properly discontinuously on $U$, by which we mean that every point of $U$ has a neighbourhood whose translates are pairwise disjoint; $X\definedas U/G$; and $\pi\colon U\to X$ is the quotient map.
+Then $\pi$ is a covering map with @{term:def:fiber-over-point/fibre} $G$: for such a neighbourhood $W$ of $u$ the restriction of $\pi$ to $W$ is injective with open @{term:def:codomain-of-a-map/image}, and $\pi^{-1}\pi(W)$ is the disjoint union of the translates of $W$.
+$X$ is @{term:def:path-connectedness/path-connected}, being the @{term:def:codomain-of-a-map/image} of the @{term:def:path-connectedness/path-connected} space $U$, and an automorphism of the covering $\pi$ carries $u'\in U$ to $g(u')u'$ for a unique $g(u')\in G$, the function $u'\mapsto g(u')$ being locally constant, hence constant as $U$ is connected; so the @{term:def:endomorphism-monoid/automorphism-group} of $\pi$ is $G$ acting on $U$.
+Local systems of @{term:def:lattice/lattices} on $X$, their transport and their @{term:def:transport-and-monodromy/monodromy-representation} are those of @def:local-system-of-lattices, @def:transport-and-monodromy and @prop:local-system-of-lattices-monodromy, and the *monodromy group* of one is the @{term:def:codomain-of-a-map/image} of its @{term:def:transport-and-monodromy/monodromy-representation}, the reading of @def:gamma-co-groups(1).
 
 ::: {.lemma #lem:monodromy-of-a-descended-local-system title="The monodromy of a local system on a free quotient that descends the constant system on $U$"}
 
@@ -129,7 +129,7 @@ Fix $u\in U$, put $x\definedas\pi(u)$, and let $\pi_*\colon\pi_1(U,u)\to\pi_1(X,
 1. Let $\psi$ send a loop $\gamma$ at $x$ to the unique $g\in G$ for which the lift $s$ of $\gamma$ with $s(0)=u$ has $s(1)=gu$; the lift exists and is unique (Noohi, Definition 18.13 and Lemma 18.12), and freeness makes $g$ unique.
    For the product convention of @def:transport-and-monodromy, in which $\gamma\delta$ is $\delta$ followed by $\gamma$, the lift of $\gamma\delta$ from $u$ is the lift of $\delta$ followed by the translate by $\psi(\delta)$ of the lift of $\gamma$, so
 $$\psi(\gamma\delta)=\psi(\delta)\psi(\gamma).$$
-   Thus $\psi$ is an anti-homomorphism and $\psi^{-1}\colon\gamma\mapsto\psi(\gamma)^{-1}$ is a homomorphism; it is onto, because $U$ is @{term:def:path-connectedness/path-connected}, and its kernel is $\pi_*\pi_1(U,u)$, because $\psi(\gamma)=1$ exactly when $\gamma$ lifts to a loop at $u$ (Noohi, Lemma 18.14, (ii) $\Leftrightarrow$ (iii)), so that with $\pi_*$ injective (Noohi, Proposition 18.15)
+   Thus $\psi$ is an anti-homomorphism and $\psi^{-1}\colon\gamma\mapsto\psi(\gamma)^{-1}$ is a homomorphism; it is onto, because $U$ is @{term:def:path-connectedness/path-connected}, and its @{term:def:kernel-cokernel} is $\pi_*\pi_1(U,u)$, because $\psi(\gamma)=1$ exactly when $\gamma$ lifts to a loop at $u$ (Noohi, Lemma 18.14, (ii) $\Leftrightarrow$ (iii)), so that with $\pi_*$ injective (Noohi, Proposition 18.15)
 $$1\longrightarrow\pi_1(U,u)\longrightarrow\pi_1(X,x)\longrightarrow G\longrightarrow1$$
    is exact.
 
@@ -148,19 +148,19 @@ $$\rho(\pi_1(X,x))=\theset{\tau_{gu}\tau_u^{-1}\st g\in G}.$$
 
 For (1), let $\gamma$ be a loop at $x$ and let $s$ be its lift with $s(0)=u$ (Noohi, Definition 18.13 for existence, Lemma 18.12 for uniqueness), so that $\psi(\gamma)=g$ means $s(1)=gu$; freeness makes $g$ unique and Lemma 18.12 makes $\psi(\gamma)$ depend only on the class of $\gamma$.
 Let $\delta$ be another loop at $x$, with lift $s'$ from $u$ ending at $h u$, $h=\psi(\delta)$; the lift of the composite $\gamma\delta$ from $u$ is $s'$ followed by the translate by $h$ of $s$, which ends at $h g u$. Hence $\psi(\gamma\delta)=hg=\psi(\delta)\psi(\gamma)$, and $\psi^{-1}$, the map $\gamma\mapsto\psi(\gamma)^{-1}$, is a homomorphism.
-It is onto: $u$ and $gu$ are joined by a path of $U$, whose image is a loop at $x$ lifted by that path.
-Its kernel is $\pi_*\pi_1(U,u)$: $\psi(\gamma)=1$ exactly when the lift of $\gamma$ from $u$ is a loop at $u$, which by Noohi's Lemma 18.14 ((ii) $\Leftrightarrow$ (iii)) is exactly $\gamma\in\pi_*\pi_1(U,u)$; injectivity of $\pi_*$ is Noohi's Proposition 18.15.
+It is onto: $u$ and $gu$ are joined by a path of $U$, whose @{term:def:codomain-of-a-map/image} is a loop at $x$ lifted by that path.
+Its @{term:def:kernel-cokernel} is $\pi_*\pi_1(U,u)$: $\psi(\gamma)=1$ exactly when the lift of $\gamma$ from $u$ is a loop at $u$, which by Noohi's Lemma 18.14 ((ii) $\Leftrightarrow$ (iii)) is exactly $\gamma\in\pi_*\pi_1(U,u)$; injectivity of $\pi_*$ is Noohi's Proposition 18.15.
 
 For (2), the transport of $\pi^{-1}\bL$ along a path $s$ of $U$ is the transport of $\bL$ along $\pi\circ s$, by @def:transport-and-monodromy, since $(\pi\circ s)^{-1}\bL=s^{-1}\pi^{-1}\bL$; so $\rho\circ\pi_*$ is the @{term:def:transport-and-monodromy/monodromy-representation} of $\pi^{-1}\bL$.
 If $\pi^{-1}\bL$ is constant, its transport along every loop of $U$ is the identity and $\rho$ kills $\pi_*\pi_1(U,u)$; conversely, if $\rho$ kills $\pi_*\pi_1(U,u)$, then $\pi^{-1}\bL$ has trivial monodromy and is constant by [@Voi07, Corollary 3.10 and Remark 3.11] — the hypotheses there, $U$ arcwise connected and locally simply connected, are those of this section — and [@Voi07, Remark 3.12] supplies the case of local systems of $\ZZ$-modules.
 Along the lift $s$ the sheaf $\pi^{-1}\bL$ is the constant sheaf $\underline\Lambda_{[0,1]}$ in the trivialisation $\tau$, whose transport is the identity, so the transport along $\gamma$, referred to the two ends through $\tau_{s(0)}=\id_\Lambda$ and $\tau_{s(1)}$, is $\tau_{s(1)}\tau_u^{-1}$.
-Every $w\in U$ with $\pi(w)=x$ is the endpoint of a path $s$ from $u$, whose image is a loop at $x$, so every $\tau_w\tau_u^{-1}$ occurs as a value of $\rho$, and the points over $x$ are the points $gu$; this gives the displayed description of the @{term:def:transport-and-monodromy/monodromy-group}.
+Every $w\in U$ with $\pi(w)=x$ is the endpoint of a path $s$ from $u$, whose @{term:def:codomain-of-a-map/image} is a loop at $x$, so every $\tau_w\tau_u^{-1}$ occurs as a value of $\rho$, and the points over $x$ are the points $gu$; this gives the displayed description of the @{term:def:transport-and-monodromy/monodromy-group}.
 
 For (3), let the trivialisation of $\pi^{-1}\bL$ be $\tau_w(\lambda)=[w,\lambda]$ for $w\in U$ and $\lambda\in\Lambda$, normalised at $u$ by $\tau_u=\id_\Lambda$. Then
 $$\tau_u^{-1}\tau_{gu}(\lambda)=\tau_u^{-1}[gu,\lambda]=\tau_u^{-1}[u,\varphi(g)^{-1}\lambda]=\varphi(g)^{-1}\lambda,$$
 because $g\cdot(u,\varphi(g)^{-1}\lambda)=(gu,\lambda)$, so $\tau_{gu}\tau_u^{-1}=\varphi(g)^{-1}$; by (2) the transport is therefore
 $$\rho(\gamma)=\tau_{s(1)}\tau_u^{-1}=\varphi(\psi(\gamma))^{-1}=\varphi(\psi^{-1}(\gamma)),$$
-a homomorphism because $\psi^{-1}$ is one. Hence the set of (2) is $\varphi(G)=\theset{\varphi(g)^{-1}\st g\in G}$, as this clause assumes, and the @{term:def:transport-and-monodromy/monodromy-group} is $\varphi(G)\cong G/\ker\varphi$ by the first isomorphism theorem for $\varphi$; $\varphi$ has trivial kernel exactly when it is the inclusion of a subgroup $G\subseteq\Orth(\Lambda)$ in its defining action.
+a homomorphism because $\psi^{-1}$ is one. Hence the set of (2) is $\varphi(G)=\theset{\varphi(g)^{-1}\st g\in G}$, as this clause assumes, and the @{term:def:transport-and-monodromy/monodromy-group} is $\varphi(G)\cong G/\ker\varphi$ by the first @{term:def:isomorphism-of-objects/isomorphism} theorem for $\varphi$; $\varphi$ has trivial @{term:def:kernel-cokernel} exactly when it is the inclusion of a subgroup $G\subseteq\Orth(\Lambda)$ in its defining action.
 :::
 
 ::: {.corollary #cor:monodromy-of-the-descended-local-system title="The descended local system $(U\times\Lambda)/G$ on a free quotient has monodromy group $G$"}
@@ -171,7 +171,7 @@ Then $\rho(\pi_1(X,x))=G$.
 
 ::: {.proof}
 
-This is @lem:monodromy-of-a-descended-local-system(3) with $\varphi$ the inclusion $G\iscontainedin\Orth(\Lambda)$, whose kernel is trivial.
+This is @lem:monodromy-of-a-descended-local-system(3) with $\varphi$ the inclusion $G\iscontainedin\Orth(\Lambda)$, whose @{term:def:kernel-cokernel} is trivial.
 :::
 
 ::: {.remark #rmk:descent-datum-of-a-quotient-stack title="The constant system on $U$ alone does not determine the monodromy group"}
@@ -183,7 +183,7 @@ Then $X$ is the space $\CC/\ZZ$; the descended system is the constant local syst
 :::
 
 ::: {.remark #rmk:monodromy-of-the-coble-lattice title="Application to the universal Coble local system"}
-The free-quotient corollary does not apply to the Coble cover stack $\mathcal K^{\mathrm{an}}$ of @def:coble-moduli-functor. The involution moduli has a fine space of full K3 markings with its Kähler chambers, by [@AEH24, Definition 2.2 and Lemma 2.8]; its quotient by changes of marking is @thm:coble-chamber-stack-presentations. By @thm:coble-vhs-marking-cover the universal integral anti-invariant local system on this cover stack is the pullback of the tautological one on the arithmetic quotient stack, and its monodromy-kernel covering is the quotient of the full marked space by the kernel of restriction to $T_\Co$. It retains nontrivial fundamental group. The marked-path theorem @thm:gamma-co-is-the-stack-monodromy yields $\Gamma_\Co=\Orth^+(T_\Co)$ and the polarized image $R_{\gent}\cap\Orth^+(T_\Co)$ for the universal cover families of @def:gamma-co-groups(1) and @def:gamma-co-groups(5), without equating the moduli and period stacks.
+The free-quotient corollary does not apply to the Coble cover stack $\mathcal K^{\mathrm{an}}$ of @def:coble-moduli-functor. The @{term:def:endomorphism-monoid/involution} moduli has a fine space of full K3 markings with its Kähler chambers, by [@AEH24, Definition 2.2 and Lemma 2.8]; its quotient by changes of marking is @thm:coble-chamber-stack-presentations. By @thm:coble-vhs-marking-cover the universal integral anti-invariant local system on this cover stack is the pullback of the tautological one on the arithmetic quotient stack, and its monodromy-kernel covering is the quotient of the full marked space by the @{term:def:kernel-cokernel} of restriction to $T_\Co$. It retains nontrivial fundamental @{term:def:group/group}. The marked-path theorem @thm:gamma-co-is-the-stack-monodromy yields $\Gamma_\Co=\Orth^+(T_\Co)$ and the polarized @{term:def:codomain-of-a-map/image} $R_{\gent}\cap\Orth^+(T_\Co)$ for the universal cover families of @def:gamma-co-groups(1) and @def:gamma-co-groups(5), without equating the moduli and @{term:def:period-map/period} stacks.
 :::
 
 ## The sheaves of orientation classes {#sec-orientation-sheaf}
@@ -225,7 +225,7 @@ The sheaf $\operatorname{Or}^-_{\bL}$ is $\operatorname{Or}^+$ of $(\bL,-\beta)$
 
 ::: {.example #ex:monodromy-outside-orth-plus title="A local system of lattices with no global orientation class"}
 
-Let $B=\CC^\times$, let $c\in\pi_1(B,1)\cong\ZZ$ be the class of the loop $\theta\mapsto e^{2\pi i\theta}$, which generates this group, and let $U$ be the @{term:def:hyperbolic-plane}.
+Let $B=\CC^\times$, let $c\in\pi_1(B,1)\cong\ZZ$ be the class of the loop $\theta\mapsto e^{2\pi i\theta}$, which generates this @{term:def:group/group}, and let $U$ be the @{term:def:hyperbolic-plane}.
 By @prop:local-system-of-lattices-monodromy (3) there is a @{term:def:local-system-of-lattices} $(\bL,\beta)$ on $B$ with stalk $U$ and $\rho(c)=-\id_U$.
 Both $U$ and $U(-1)$ have signature $(1,1)$, so $-\id_U$ lies in neither $\Orth^+(U)$ nor $\Orth^+(U(-1))$ by @lem:minus-identity-spinor-norm.
 Neither $\operatorname{Or}^+_{\bL}$ nor $\operatorname{Or}^-_{\bL}$ has a global section (@prop:orientation-sheaf-section).
@@ -252,7 +252,7 @@ Its @{term:def:polarized-integral-vhs/hodge-numbers} are $h^{p,q}\definedas\dim_
 Let $B$ be a connected complex manifold.
 A @{term:def:polarized-integral-vhs/polarized-integral-variation-of-hodge-structure-of-weight-k} on $B$ is a triple $(\bL,Q,F^\bullet)$ in which $(\bL,Q)$ is a @{term:def:local-system-of-lattices} on $B$ and $F^\bullet$ is a decreasing filtration of the holomorphic vector bundle $\bL\tensor_\ZZ\OO_B$ by holomorphic subbundles, such that
 
-1. for every $b\in B$, the fibre $F^\bullet_b$ is a Hodge structure of weight $k$ on $\bL_b$ polarized by $Q_b$;
+1. for every $b\in B$, the @{term:def:fiber-over-point/fibre} $F^\bullet_b$ is a Hodge structure of weight $k$ on $\bL_b$ polarized by $Q_b$;
 2. $\nabla F^p\iscontainedin F^{p-1}\tensor\Omega^1_B$ for every $p$, where $\nabla$ is the @{term:def:calculus-flat} on $\bL\tensor_\ZZ\OO_B$ with $\ker\nabla=\bL\tensor_\ZZ\underline{\CC}_B$
 
 [@Sch73, §2].
@@ -278,13 +278,13 @@ $$
 W^{\mathrm{ev}}_F\definedas\bigoplus_{j\text{ even}}R_j
 $$
 is a subspace of maximal dimension among those on which $-\epsilon Q$ is @{term:def:definiteness/positive-definite}.
-3. For $j>0$, the map $R_j\to H^{m+j,m-j}$ sending $x$ to its component in $H^{m+j,m-j}$ is an isomorphism (@def:isomorphism-of-objects) of real vector spaces.
+3. For $j>0$, the map $R_j\to H^{m+j,m-j}$ sending $x$ to its component in $H^{m+j,m-j}$ is an @{term:def:isomorphism-of-objects/isomorphism} of real vector spaces.
 :::
 
 ::: {.proof}
 
 Complex conjugation exchanges $H^{p,q}$ and $H^{q,p}$, so the components $x^{p,q}$ of a real vector $x$ satisfy $\overline{x^{p,q}}=x^{q,p}$.
-This gives the decomposition in (1) and the isomorphism in (3), whose inverse is $v\mapsto v+\bar v$.
+This gives the decomposition in (1) and the @{term:def:isomorphism-of-objects/isomorphism} in (3), whose inverse is $v\mapsto v+\bar v$.
 Orthogonality holds because $Q$ pairs $H^{p,q}$ nontrivially only with $H^{q,p}$.
 For $j>0$ and $x=v+\bar v$ with $v\in H^{m+j,m-j}$, one has $Q(v,v)=Q(\bar v,\bar v)=0$, so
 $$
@@ -361,7 +361,7 @@ If $h^{m,m}=0$, then $W^{\mathrm{ev}}_F=\bigoplus_{j>0\text{ even}}R_j$ carries 
 This proves the inclusions $\iscontainedin$.
 
 For the reverse inclusions, fix $F\in D^+$.
-The connected group $G_\RR^\circ$ maps $D^+$ to itself, and $V_F$ fixes the point $F$ and permutes the components of $D$, so
+The connected @{term:def:group/group} $G_\RR^\circ$ maps $D^+$ to itself, and $V_F$ fixes the point $F$ and permutes the components of $D$, so
 $$
 G_\RR^\circ\cdot V_F\iscontainedin\Stab_{G_\RR}(D^+).
 $$
@@ -372,18 +372,18 @@ Otherwise choose $0\neq w\in R_0$.
 By @lem:hodge-real-pieces, $Q(w,w)$ has sign $-\epsilon$ and $w$ is orthogonal to $H^{p,q}_F$ for $(p,q)\neq(m,m)$.
 The reflection $s_w$ therefore fixes those subspaces pointwise and preserves $H^{m,m}_F$, so $s_w\in V_F$.
 By @def:spinor-norm, the real spinor @{term:not:lattice-basic-invariants} (@def:spinor-norm) of $s_w$ is $[-\epsilon Q(w,w)/2]=+1$ for the form $\epsilon Q$ and $[\epsilon Q(w,w)/2]=-1$ for the form $-\epsilon Q$.
-Both $g$ and $s_w$ lie in $\Theta_\RR(L_\RR,\epsilon Q)$ and neither lies in $\Theta_\RR(L_\RR,-\epsilon Q)$, and the real spinor norm is a group morphism for each form, so $gs_w$ lies in both $\Theta_\RR(L_\RR,\epsilon Q)$ and $\Theta_\RR(L_\RR,-\epsilon Q)$.
+Both $g$ and $s_w$ lie in $\Theta_\RR(L_\RR,\epsilon Q)$ and neither lies in $\Theta_\RR(L_\RR,-\epsilon Q)$, and the real spinor norm is a @{term:def:group/group} @{term:def:cells/morphism} for each form, so $gs_w$ lies in both $\Theta_\RR(L_\RR,\epsilon Q)$ and $\Theta_\RR(L_\RR,-\epsilon Q)$.
 Hence $gs_w\in G_\RR^\circ$ by @eq-identity-component-two-spinor-kernels, and $g\in G_\RR^\circ\cdot V_F$.
 :::
 
 Let $(\bL,Q,F^\bullet)$ be a polarized integral variation of Hodge structure of weight $k$ on a connected complex manifold $B$, let $s\in B$, and let $D$ be the period domain of $(\bL_s,Q_s)$ for the @{term:def:polarized-integral-vhs/hodge-numbers} of $F^\bullet_s$.
 Let $\pi\colon\widetilde B\to B$ be the universal cover and choose $\tilde s\in\widetilde B$ over $s$.
-The group $\pi_1(B,s)$ acts on $\widetilde B$ by the deck transformations used in the proof of @prop:local-system-of-lattices-monodromy (3).
+The @{term:def:group/group} $\pi_1(B,s)$ acts on $\widetilde B$ by the deck transformations used in the proof of @prop:local-system-of-lattices-monodromy (3).
 
 ::: {.proposition #prop:lifted-period-map title="The lifted period map"}
 
-1. The sheaf $\pi^{-1}\bL$ is constant, and the restriction $\Gamma\qty{\widetilde B,\pi^{-1}\bL}\to\bL_s$ to the @{term:def:stalk/stalk} at $\tilde s$ is an isomorphism (@def:isomorphism-of-objects) [@Voi07, proof of Corollary 3.10].
-2. For $\tilde t\in\widetilde B$, let $\widetilde\Phi(\tilde t)$ be the image of the filtration $F^\bullet_{\pi(\tilde t)}$ under the isomorphism $\bL_{\pi(\tilde t)}\iso\bL_s$ of (1). Then $\widetilde\Phi(\tilde t)\in D$ and $\widetilde\Phi(\tilde s)=F^\bullet_s$.
+1. The sheaf $\pi^{-1}\bL$ is constant, and the restriction $\Gamma\qty{\widetilde B,\pi^{-1}\bL}\to\bL_s$ to the @{term:def:stalk/stalk} at $\tilde s$ is an @{term:def:isomorphism-of-objects/isomorphism} (see [@Voi07, proof of Corollary 3.10]).
+2. For $\tilde t\in\widetilde B$, let $\widetilde\Phi(\tilde t)$ be the @{term:def:codomain-of-a-map/image} of the filtration $F^\bullet_{\pi(\tilde t)}$ under the @{term:def:isomorphism-of-objects/isomorphism} $\bL_{\pi(\tilde t)}\iso\bL_s$ of (1). Then $\widetilde\Phi(\tilde t)\in D$ and $\widetilde\Phi(\tilde s)=F^\bullet_s$.
 3. The map $\widetilde\Phi\colon\widetilde B\to D$ satisfies
 $$
 \widetilde\Phi(\gamma\tilde t)=\rho(\gamma)\,\widetilde\Phi(\tilde t)
@@ -396,7 +396,7 @@ $$ {#eq-period-map-equivariance}
 ::: {.proof}
 
 Statements (1), (3) and (4) are cited.
-For (2), the isomorphism of (1) is an isometry for $Q$, because $Q$ is a morphism of sheaves, so it carries a Hodge structure (@def:polarized-integral-vhs) polarized by $Q_{\pi(\tilde t)}$ to one polarized by $Q_s$.
+For (2), the @{term:def:isomorphism-of-objects/isomorphism} of (1) is an isometry for $Q$, because $Q$ is a @{term:def:cells/morphism} of sheaves, so it carries a Hodge structure (@def:polarized-integral-vhs) polarized by $Q_{\pi(\tilde t)}$ to one polarized by $Q_s$.
 The @{term:def:polarized-integral-vhs/hodge-numbers} of $F^\bullet_b$ are the ranks of the bundles $F^p$ and their conjugates, which are constant on the connected manifold $B$.
 :::
 
@@ -415,18 +415,18 @@ The subgroup $\Stab_{G_\ZZ}(D^+)$ of $G_\ZZ$ is the following, with $\epsilon=(-
 | $k=2m$ | $h^{m,m}=0$ | $\SO^+(L)$ |
 | $k$ odd | any | $\Sp(L)$ |
 
-For $k$ odd the domain $D$ is connected, so $D^+=D$.
+For $k$ odd the [domain]{.other-sense} $D$ is connected, so $D^+=D$.
 :::
 
 ::: {.proof}
 
-The image $\widetilde\Phi(\widetilde B)$ is connected and contains $F^\bullet_s$, so it lies in $D^+$.
+The @{term:def:codomain-of-a-map/image} $\widetilde\Phi(\widetilde B)$ is connected and contains $F^\bullet_s$, so it lies in $D^+$.
 For $\gamma\in\pi_1(B,s)$, @eq-period-map-equivariance shows that $\rho(\gamma)$ maps a point of $D^+$ to a point of $D^+$.
 The homeomorphism $\rho(\gamma)$ of $D$ permutes the components, so $\rho(\gamma)D^+=D^+$.
 For $k$ even, the table is @thm:period-domain-component-stabilizer intersected with $G_\ZZ$.
 If $h^{m,m}>0$, then $G_\ZZ=\Orth(L(\epsilon))$ and $G_\ZZ\cap\Theta_\RR(L_\RR,\epsilon Q)=\Orth^+(L(\epsilon))$ by @def:lattice-spinor-kernels.
 If $h^{m,m}=0$, then $G_\RR^\circ=\SO(L_\RR)\cap\Theta_\RR(L_\RR,Q)$ by @lem:spinor-determinant-identity-component, so $G_\ZZ\cap G_\RR^\circ=\SO^+(L)$ by @def:lattice-spinor-kernels and @conv:spinor-positive-subgroup.
-For $k$ odd, the form $Q$ is @{term:def:alternating-form/alternating} and $G_\RR=\Sp(L_\RR)$ is the group (@def:group) of real points of a simply connected semisimple algebraic group [@Mil17, Example 23.61], so it is connected [@Mil17, Theorem 25.54].
+For $k$ odd, the form $Q$ is @{term:def:alternating-form/alternating} and $G_\RR=\Sp(L_\RR)$ is the @{term:def:group/group} of real points of a simply connected semisimple algebraic @{term:def:group-object/group} (see [@Mil17, Example 23.61]), so it is connected [@Mil17, Theorem 25.54].
 It acts transitively on $D$, so $D$ is connected, and $\Stab_{G_\ZZ}(D)=G_\ZZ=\Sp(L)$.
 :::
 
@@ -445,7 +445,7 @@ is a subspace of $L_\RR$ of real dimension $2h^{2,0}$ on which $Q$ is @{term:def
 ::: {.proof}
 
 Here $m=1$, so $\epsilon=(-1)^{m+1}=+1$, and $R_j=0$ for $j\ge2$, so $W^{\mathrm{odd}}_F=R_1$.
-By @lem:hodge-real-pieces (3) and its proof, $v\mapsto v+\bar v$ is an isomorphism (@def:isomorphism-of-objects) of real vector spaces $H^{2,0}_F\to R_1$, and $H^{2,0}_F$ has real dimension $2h^{2,0}$.
+By @lem:hodge-real-pieces (3) and its proof, $v\mapsto v+\bar v$ is an @{term:def:isomorphism-of-objects/isomorphism} of real vector spaces $H^{2,0}_F\to R_1$, and $H^{2,0}_F$ has real dimension $2h^{2,0}$.
 By @lem:hodge-real-pieces (1), $(-1)^{m+1}Q=Q$ is @{term:def:definiteness/positive-definite} on $R_1$.
 :::
 
@@ -461,7 +461,7 @@ The @{term:def:transport-and-monodromy/monodromy-group} therefore lies in $\Orth
 
 ## Cohomology of families {#sec-cohomology-of-families-monodromy}
 
-Let $f\colon\mcx\to B$ be a proper holomorphic submersion of complex manifolds with $B$ connected and with fibres $X_b$ of dimension $n$, and let $\omega\in H^2(\mcx,\ZZ)$ be a class whose restriction to every fibre is a Kähler class.
+Let $f\colon\mcx\to B$ be a proper holomorphic submersion of complex manifolds with $B$ connected and with @{term:def:fiber-over-point/fibres} $X_b$ of dimension $n$, and let $\omega\in H^2(\mcx,\ZZ)$ be a class whose restriction to every @{term:def:fiber-over-point/fibre} is a Kähler class.
 For $0\le k\le2n$ put
 $$
 \bV^k\definedas R^kf_*\underline{\ZZ}_{\mcx}/\text{torsion},
@@ -479,8 +479,8 @@ $$
 
 ::: {.proposition #prop:primitive-cohomology-vhs title="Primitive cohomology of a polarized family"}
 
-1. $(\bV^k,Q)$ is a @{term:def:local-system-of-lattices} on $B$, and $L_\omega$ is a morphism of local systems.
-2. $\qty{\bV^k_{\mathrm{prim}},Q}$ with the Hodge filtration of the fibres is a polarized integral variation of Hodge structure (@def:polarized-integral-vhs) of weight $k$.
+1. $(\bV^k,Q)$ is a @{term:def:local-system-of-lattices} on $B$, and $L_\omega$ is a @{term:def:cells/morphism} of local systems.
+2. $\qty{\bV^k_{\mathrm{prim}},Q}$ with the Hodge filtration of the @{term:def:fiber-over-point/fibres} is a polarized integral variation of Hodge structure (@def:polarized-integral-vhs) of weight $k$.
 :::
 
 ::: {.proof}
@@ -489,17 +489,17 @@ The local system $R^kf_*\underline\ZZ$ carries the cup product, and the @{term:d
 This proves (1).
 
 For (2), put $\mathcal H^j\definedas\bV^j\tensor_\ZZ\OO_B$, with its @{term:def:calculus-flat} $\nabla$.
-The Hodge filtrations of the fibres form a filtration of $\mathcal H^j$ by holomorphic subbundles $F^p\mathcal H^j$ with $\nabla F^p\mathcal H^j\iscontainedin F^{p-1}\mathcal H^j\tensor\Omega_B$ [@Voi07a, Theorem 10.3].
+The Hodge filtrations of the @{term:def:fiber-over-point/fibres} form a filtration of $\mathcal H^j$ by holomorphic subbundles $F^p\mathcal H^j$ with $\nabla F^p\mathcal H^j\iscontainedin F^{p-1}\mathcal H^j\tensor\Omega_B$ [@Voi07a, Theorem 10.3].
 The operator $L_\omega^{n-k+1}$ is a flat morphism $\mathcal H^k\to\mathcal H^{2n-k+2}$ that maps $F^p\mathcal H^k$ to $F^{p+n-k+1}\mathcal H^{2n-k+2}$, because $\omega|_{X_b}$ has type $(1,1)$.
-On each fibre the Lefschetz decomposition is a decomposition of Hodge structures [@Voi07a, §6.2.3, §7.1.2], so the @{term:def:kernel-cokernel} of $L_\omega^{n-k+1}$ on $F^pH^k(X_b,\CC)$ is $F^p\cap H^k(X_b,\CC)_{\mathrm{prim}}$, and its dimension is a sum of primitive @{term:def:polarized-integral-vhs/hodge-numbers}.
-The @{term:def:polarized-integral-vhs/hodge-numbers} of the fibres are locally constant [@Voi07a, Proposition 9.20], and so are the primitive @{term:def:polarized-integral-vhs/hodge-numbers}, which are differences of @{term:def:polarized-integral-vhs/hodge-numbers} by the Lefschetz decomposition.
-A morphism of holomorphic vector bundles of constant rank has a holomorphic subbundle as kernel, so
+On each @{term:def:base-scheme/fibre} the Lefschetz decomposition is a decomposition of Hodge structures [@Voi07a, §6.2.3, §7.1.2], so the @{term:def:kernel-cokernel} of $L_\omega^{n-k+1}$ on $F^pH^k(X_b,\CC)$ is $F^p\cap H^k(X_b,\CC)_{\mathrm{prim}}$, and its dimension is a sum of @{term:def:saturation/primitive} @{term:def:polarized-integral-vhs/hodge-numbers}.
+The @{term:def:polarized-integral-vhs/hodge-numbers} of the @{term:def:fiber-over-point/fibres} are locally constant [@Voi07a, Proposition 9.20], and so are the @{term:def:saturation/primitive} @{term:def:polarized-integral-vhs/hodge-numbers}, which are differences of @{term:def:polarized-integral-vhs/hodge-numbers} by the Lefschetz decomposition.
+A @{term:def:cells/morphism} of holomorphic vector bundles of constant rank has a holomorphic subbundle as @{term:def:kernel-cokernel}, so
 $$
 F^p\mathcal H^k_{\mathrm{prim}}\definedas F^p\mathcal H^k\cap\qty{\bV^k_{\mathrm{prim}}\tensor_\ZZ\OO_B}
 $$
 is a holomorphic subbundle of $\bV^k_{\mathrm{prim}}\tensor_\ZZ\OO_B$.
 The @{term:def:calculus-connection} $\nabla$ preserves the flat subbundle $\bV^k_{\mathrm{prim}}\tensor_\ZZ\OO_B$, so condition (2) of @def:polarized-integral-vhs for $F^\bullet\mathcal H^k_{\mathrm{prim}}$ follows from the inclusion $\nabla F^p\mathcal H^k\iscontainedin F^{p-1}\mathcal H^k\tensor\Omega_B$.
-Condition (1) is the pair of Hodge--Riemann bilinear relations for the @{term:def:primitive-cohomology} of each fibre [@Voi07a, Theorem 6.32, §7.1.2].
+Condition (1) is the pair of Hodge--Riemann bilinear relations for the @{term:def:primitive-cohomology} of each @{term:def:fiber-over-point/fibre} (see [@Voi07a, Theorem 6.32, §7.1.2]).
 :::
 
 ::: {.corollary #cor:middle-cohomology-monodromy title="Monodromy of even-dimensional middle cohomology"}
@@ -523,7 +523,7 @@ By @prop:spinor-norm-orientation-classes (3), the real spinor norm of $\rho(\gam
 
 ::: {.example #ex:picard-lefschetz-orientation title="Picard--Lefschetz reflections"}
 
-Let $f\colon X\to\Delta$ be a Lefschetz degeneration with $X$ smooth of dimension $2m+1$, let $t\in\Delta^*$, and let $T$ be the monodromy of the class of the positively oriented loop, which generates the group $\pi_1(\Delta^*,t)$, on $H^{2m}(X_t,\ZZ)$ with its intersection form $\langle\ ,\ \rangle$.
+Let $f\colon X\to\Delta$ be a Lefschetz degeneration with $X$ smooth of dimension $2m+1$, let $t\in\Delta^*$, and let $T$ be the monodromy of the class of the positively oriented loop, which generates the @{term:def:group/group} $\pi_1(\Delta^*,t)$, on $H^{2m}(X_t,\ZZ)$ with its intersection form $\langle\ ,\ \rangle$.
 Let $\delta$ be the class of a vanishing sphere.
 The Picard--Lefschetz formula is
 $$
@@ -543,23 +543,23 @@ $$
 for $L$, and it is $\epsilon\cdot\epsilon=+1$ for $L(\epsilon)$ and $-1$ for $L(-\epsilon)$.
 Thus $T\in\Orth^+(L(\epsilon))$ and $T\notin\Orth^+(L(-\epsilon))$.
 
-A generic pencil of hyperplane sections of a smooth @{term:def:projective-variety} $Y\iscontainedin\PP^N$ of dimension $2m+1$ is a Lefschetz pencil [@Voi07, Corollary 2.10], and near each of its critical values it is a Lefschetz degeneration whose vanishing class is primitive [@Voi07, Corollary 2.25, Lemma 2.26].
+A generic pencil of hyperplane sections of a smooth @{term:def:projective-variety} $Y\iscontainedin\PP^N$ of dimension $2m+1$ is a Lefschetz pencil [@Voi07, Corollary 2.10], and near each of its critical values it is a Lefschetz degeneration whose vanishing class is @{term:def:saturation/primitive} (see [@Voi07, Corollary 2.25, Lemma 2.26]).
 Such a $T$ is therefore a monodromy operator of the variation $\bV^{2m}_{\mathrm{prim}}$ of @prop:primitive-cohomology-vhs over the set of regular values of the pencil.
 For $m$ even, $\epsilon=-1$ and $T\notin\Orth^+(L)$, so the conclusion of @cor:middle-cohomology-monodromy (2) fails for $n=2m\ge4$ with $m$ even.
 :::
 
 ## Monodromy that fixes a primitive sublattice {#sec-monodromy-fixing-sublattice}
 
-In this section $\Lambda$ is a nondegenerate $\ZZ$-lattice with form $\beta$, also written $\beta$ on $\Lambda_\QQ$, and $\iota\colon S\injects\Lambda$ is a @{term:def:primitive-embedding/primitive-embedding} of a nondegenerate lattice.
-The lattice $S$ is identified with $\iota(S)$, and
+In this section $\Lambda$ is a nondegenerate $\ZZ$-lattice with form $\beta$, also written $\beta$ on $\Lambda_\QQ$, and $\iota\colon S\injects\Lambda$ is a @{term:def:primitive-embedding/primitive-embedding} of a nondegenerate @{term:def:lattice/lattice}.
+The @{term:def:lattice/lattice} $S$ is identified with $\iota(S)$, and
 $$
 T\definedas S^{\perp\Lambda}.
 $$
-The metric duals $S^\#\iscontainedin S_\QQ$ and $T^\#\iscontainedin T_\QQ$ are those of @def:metric-dual, and $\rho_T\colon\Orth(T)\to\Orth(A_T)$ is the discriminant representation with kernel $\widetilde\Orth(T)$ (@def:discriminant-rep).
+The metric duals $S^\#\iscontainedin S_\QQ$ and $T^\#\iscontainedin T_\QQ$ are those of @def:metric-dual, and $\rho_T\colon\Orth(T)\to\Orth(A_T)$ is the discriminant representation with @{term:def:kernel-cokernel} $\widetilde\Orth(T)$ (@def:discriminant-rep).
 
 ::: {.lemma #lem:components-in-a-primitive-splitting title="The components of an element of $\Lambda$ along $S$ and $T$"}
 
-1. $\Lambda_\QQ=S_\QQ\perp T_\QQ$, the lattice $T$ is @{term:def:polarization/nondegenerate}, $T=\Lambda\cap T_\QQ$ and $S=T^{\perp\Lambda}$.
+1. $\Lambda_\QQ=S_\QQ\perp T_\QQ$, the @{term:def:lattice/lattice} $T$ is @{term:def:polarization/nondegenerate}, $T=\Lambda\cap T_\QQ$ and $S=T^{\perp\Lambda}$.
 2. For $x\in\Lambda$, write $x=x_S+x_T$ with $x_S\in S_\QQ$ and $x_T\in T_\QQ$. Then $x_S\in S^\#$ and $x_T\in T^\#$.
 3. If $\Lambda$ is unimodular (@def:unimodular), the map $\Lambda\to T^\#$, $x\mapsto x_T$, is surjective.
 :::
@@ -597,7 +597,7 @@ $$
 \qquad
 g\longmapsto g|_T,
 $$
-is an injective (@def:injective-map) group (@def:group) morphism.
+is an injective (@def:injective-map) @{term:def:group/group} @{term:def:cells/morphism}.
 :::
 
 ::: {.proof}
@@ -611,7 +611,7 @@ An element $g$ with $g|_S=\id_S$ and $g|_T=\id_T$ is the identity on $S_\QQ+T_\Q
 ::: {.theorem #thm:pointwise-stabilizer-is-discriminant-kernel title="For unimodular $\Lambda$, the pointwise stabilizer of $S$ is $\widetilde\Orth(T)$"}
 
 Let $\Lambda$ be unimodular.
-The image of the morphism $\operatorname{res}_T$ of @lem:restriction-from-pointwise-stabilizer is $\widetilde\Orth(T)$:
+The @{term:def:codomain-of-a-map/image} of the @{term:def:cells/morphism} $\operatorname{res}_T$ of @lem:restriction-from-pointwise-stabilizer is $\widetilde\Orth(T)$:
 $$
 \operatorname{res}_T\colon\Fix_{\Orth(\Lambda)}(S)\iso\widetilde\Orth(T).
 $$
@@ -641,7 +641,7 @@ Injectivity is @lem:restriction-from-pointwise-stabilizer.
 ::: {.proposition #prop:pointwise-stabilizer-gluing-stabilizer title="The image of $\operatorname{res}_T$ for a nondegenerate $\Lambda$"}
 
 Let $h\colon(H,0)\injects A_{T\perp S}$ be the @{term:def:gluing-datum-of-a-pair} of @def:gluing-datum-of-a-pair for $M=T$, $N=S$ and $L=\Lambda$.
-The image of $\operatorname{res}_T$ is the @{term:def:group/group} $\Stab_{\Orth(T)}(h)$ of @cor:liftable-automorphisms for $\Gamma=\Orth(T)$, and
+The @{term:def:codomain-of-a-map/image} of $\operatorname{res}_T$ is the @{term:def:group/group} $\Stab_{\Orth(T)}(h)$ of @cor:liftable-automorphisms for $\Gamma=\Orth(T)$, and
 $$
 \widetilde\Orth(T)\iscontainedin\Stab_{\Orth(T)}(h)\iscontainedin\Orth(T).
 $$
@@ -650,7 +650,7 @@ $$
 ::: {.proof}
 
 The inclusions $T\injects\Lambda$ and $S\injects\Lambda$ are @{term:def:primitive-embedding/primitive} with $S=T^{\perp\Lambda}$ by @lem:components-in-a-primitive-splitting (1), so @def:gluing-datum-of-a-pair applies.
-By @cor:liftable-automorphisms, the elements of $\Stab_{\Orth(T)}(h)$ are exactly the isometries of $T$ that extend to an isometry of $\Lambda$ fixing $S$ pointwise, that is, the elements of the image of $\operatorname{res}_T$; the same corollary gives the two inclusions.
+By @cor:liftable-automorphisms, the elements of $\Stab_{\Orth(T)}(h)$ are exactly the isometries of $T$ that extend to an isometry of $\Lambda$ fixing $S$ pointwise, that is, the elements of the @{term:def:codomain-of-a-map/image} of $\operatorname{res}_T$; the same corollary gives the two inclusions.
 :::
 
 ::: {.remark #rmk:pointwise-stabilizer-mechanism title="Unimodularity and the pointwise stabilizer"}
@@ -663,7 +663,7 @@ No hypothesis of the theorem concerns the isometry class of $S$.
 ::: {.proposition #prop:monodromy-fixing-sublattice title="Monodromy on the orthogonal complement of a sublattice of flat classes"}
 
 Let $(\bL,\beta)$ be a @{term:def:local-system-of-lattices} on $B$ with symmetric @{term:def:stalk/stalks}, let $s\in B$, and let $\rho$ be its @{term:def:transport-and-monodromy/monodromy-representation}.
-Suppose that the stalk $\Lambda\definedas\bL_s$ is unimodular, that $S\iscontainedin\Lambda$ is a primitive (@def:primitive-embedding) nondegenerate (@def:polarization) sublattice with $T\definedas S^{\perp\Lambda}$, and that every element of $S$ is the value at $s$ of a global section of $\bL$.
+Suppose that the stalk $\Lambda\definedas\bL_s$ is unimodular, that $S\iscontainedin\Lambda$ is a @{term:def:saturation/primitive} nondegenerate (@def:polarization) sublattice with $T\definedas S^{\perp\Lambda}$, and that every element of $S$ is the value at $s$ of a global section of $\bL$.
 
 1. $\rho\qty{\pi_1(B,s)}\iscontainedin\Fix_{\Orth(\Lambda)}(S)$.
 2. The representation (@def:transport-and-monodromy) $\operatorname{res}_T\circ\rho$ on $T$ takes values in $\widetilde\Orth(T)$.
@@ -688,8 +688,8 @@ With (2), $\operatorname{res}_T(g)\in\widetilde\Orth^+(T)$ by @conv:spinor-posit
 
 ::: {.corollary #cor:lattice-polarized-k3-monodromy title="Monodromy of a family of K3 surfaces on the complement of a sublattice of flat classes"}
 
-In @cor:middle-cohomology-monodromy let $n=2$, let the fibres be K3 surfaces, and let $\eta_s\colon H^2(X_s,\ZZ)\iso\lkt$ be an isometry.
-Let $S\iscontainedin\lkt$ be a primitive (@def:primitive-embedding) nondegenerate (@def:polarization) sublattice with $T\definedas S^{\perp\lkt}$, and suppose that every element of $\eta_s^{-1}(S)$ is the value at $s$ of a global section of $R^2f_*\underline\ZZ_{\mcx}$.
+In @cor:middle-cohomology-monodromy let $n=2$, let the @{term:def:base-scheme/fibres} be K3 surfaces, and let $\eta_s\colon H^2(X_s,\ZZ)\iso\lkt$ be an isometry.
+Let $S\iscontainedin\lkt$ be a @{term:def:saturation/primitive} nondegenerate (@def:polarization) sublattice with $T\definedas S^{\perp\lkt}$, and suppose that every element of $\eta_s^{-1}(S)$ is the value at $s$ of a global section of $R^2f_*\underline\ZZ_{\mcx}$.
 Then the representation (@def:transport-and-monodromy) $\gamma\mapsto\eta_s\,\rho(\gamma)\,\eta_s^{-1}$ preserves $T$, and its restriction to $T$ takes values in
 $$
 \widetilde\Orth^+(T).
@@ -698,7 +698,7 @@ $$
 
 ::: {.proof}
 
-The lattice $\lkt$ is unimodular (@prop:k3-lattice).
+The @{term:def:lattice/lattice} $\lkt$ is unimodular (@prop:k3-lattice).
 The @{term:def:group/group} $H^2(X_s,\ZZ)$ is torsion-free (@prop:k3-lattice), so $\rho$ takes values in $\Orth^+\qty{H^2(X_s,\ZZ)}$ by @cor:middle-cohomology-monodromy (2).
 The isometry $\eta_s$ conjugates $\Orth^+\qty{H^2(X_s,\ZZ)}$ onto $\Orth^+(\lkt)$ (@def:lattice-spinor-kernels), so the representation $\gamma\mapsto\eta_s\,\rho(\gamma)\,\eta_s^{-1}$ takes values in $\Orth^+(\lkt)$.
 The sheaf $R^2f_*\underline\ZZ_{\mcx}$ with the cup product is a @{term:def:local-system-of-lattices} with symmetric @{term:def:stalk/stalks} by @prop:primitive-cohomology-vhs (1).
@@ -707,27 +707,27 @@ Apply @prop:monodromy-fixing-sublattice (3) to it, with the identification $\eta
 
 ::: {.example #ex:lattice-polarized-k3-monodromy-groups title="The group $\widetilde\Orth^+(T)$ for three sublattices"}
 
-In @cor:lattice-polarized-k3-monodromy, a line bundle $\mcl$ on $\mcx$ has a class $c_1(\mcl)\in H^2(\mcx,\ZZ)$, and the image of $c_1(\mcl)$ under $H^2(\mcx,\ZZ)\to\Gamma\qty{B,R^2f_*\underline\ZZ_{\mcx}}$ is a global section with value $c_1(\mcl|_{X_s})$ at $s$.
+In @cor:lattice-polarized-k3-monodromy, a line bundle $\mcl$ on $\mcx$ has a class $c_1(\mcl)\in H^2(\mcx,\ZZ)$, and the @{term:def:codomain-of-a-map/image} of $c_1(\mcl)$ under $H^2(\mcx,\ZZ)\to\Gamma\qty{B,R^2f_*\underline\ZZ_{\mcx}}$ is a global section with value $c_1(\mcl|_{X_s})$ at $s$.
 
-1. For $S=\ZZ h$ with $h$ the vector of @def:degree-2d-k3-period-data, the lattice $T$ is $\lkttd$, and the group is $\widetilde\Orth^+(\lkttd)$.
-   It is a subgroup of $\Orth^+(\lkttd)$, the group in which @prop:polarized-k3-monodromy-positive places the monodromy.
-2. If $S$ is unimodular, then $A_T=0$ by the isometry $A_T\iso A_S(-1)$ of @cor:lifting-unimodular, which applies because $S=T^{\perp\lkt}$ (@lem:components-in-a-primitive-splitting (1)), and $\widetilde\Orth(T)=\Orth(T)$, so the group is $\Orth^+(T)$.
-3. For a primitive sublattice $S$ isometric to $E_{10}(2)$, for the lattice $E_{10}$ of @def:enriques-lattice, the lattice $S$ is nondegenerate because $E_{10}$ is, and the group is again $\widetilde\Orth^+(T)$: the restricted monodromy acts as the identity on $A_T$, which is isometric to $A_S(-1)$ by @cor:lifting-unimodular.
+1. For $S=\ZZ h$ with $h$ the vector of @def:degree-2d-k3-period-data, the @{term:def:lattice/lattice} $T$ is $\lkttd$, and the @{term:def:group/group} is $\widetilde\Orth^+(\lkttd)$.
+   It is a subgroup of $\Orth^+(\lkttd)$, the @{term:def:group/group} in which @prop:polarized-k3-monodromy-positive places the monodromy.
+2. If $S$ is unimodular, then $A_T=0$ by the isometry $A_T\iso A_S(-1)$ of @cor:lifting-unimodular, which applies because $S=T^{\perp\lkt}$ (@lem:components-in-a-primitive-splitting (1)), and $\widetilde\Orth(T)=\Orth(T)$, so the @{term:def:group/group} is $\Orth^+(T)$.
+3. For a primitive sublattice $S$ isometric to $E_{10}(2)$, for the @{term:def:lattice/lattice} $E_{10}$ of @def:enriques-lattice, the @{term:def:lattice/lattice} $S$ is nondegenerate because $E_{10}$ is, and the @{term:def:group/group} is again $\widetilde\Orth^+(T)$: the restricted monodromy acts as the identity on $A_T$, which is isometric to $A_S(-1)$ by @cor:lifting-unimodular.
 
-For $T$ of signature $(2,n)$ with $n\ge1$, the group $\widetilde\Orth^+(T)$ is the group $\Orth^+(T)^*$ of @def:type-iv-period-domain, in which $\discriminantkernel{T}$ denotes $\widetilde\Orth(T)$.
+For $T$ of signature $(2,n)$ with $n\ge1$, the @{term:def:group/group} $\widetilde\Orth^+(T)$ is the @{term:def:group/group} $\Orth^+(T)^*$ of @def:type-iv-period-domain, in which $\discriminantkernel{T}$ denotes $\widetilde\Orth(T)$.
 :::
 
 ## Monodromy and automorphisms of Hodge structures {#sec-monodromy-hodge-automorphisms}
 
 Let $(\bL,Q,F^\bullet)$, $s$, $D$ and $\widetilde\Phi$ be as in @sec-period-domain-components.
-For $F\in D$, an *automorphism of the polarized Hodge structure* $F$ is an element $g\in G_\ZZ$ with $gF^p=F^p$ for all $p$; these form the group $G_\ZZ\cap V_F$.
+For $F\in D$, an *automorphism of the polarized Hodge structure* $F$ is an element $g\in G_\ZZ$ with $gF^p=F^p$ for all $p$; these form the @{term:def:group/group} $G_\ZZ\cap V_F$.
 
 ::: {.proposition #prop:k3-primitive-hodge-automorphisms title="Automorphisms of the primitive Hodge structure of a polarized K3 surface"}
 
-Let $X$ be a K3 surface, let $h\in H^2(X,\ZZ)$ be a primitive ample class with $h^2=2d$, and let $G_h$ be the @{term:def:group/group} of Hodge isometries of $H^2(X,\ZZ)$ (@sec-k3-automorphisms) that fix $h$.
+Let $X$ be a K3 surface, let $h\in H^2(X,\ZZ)$ be a @{term:def:saturation/primitive} ample class with $h^2=2d$, and let $G_h$ be the @{term:def:group/group} of Hodge isometries of $H^2(X,\ZZ)$ (@sec-k3-automorphisms) that fix $h$.
 Give $h^\perp$ the Hodge structure (@def:polarized-integral-vhs) with $(p,q)$-part $H^{p,q}(X)\cap h^\perp_\CC$.
 
-1. Restriction to $h^\perp$ is an @{term:def:injective-map/injective} group morphism from $G_h$ to the group of isometries of $h^\perp$ that preserve this Hodge structure.
+1. Restriction to $h^\perp$ is an @{term:def:injective-map/injective} @{term:def:group/group} @{term:def:cells/morphism} from $G_h$ to the @{term:def:group/group} of isometries of $h^\perp$ that preserve this Hodge structure.
 2. The isometry $-\id_{h^\perp}$ preserves this Hodge structure, and it is the restriction of an element of $G_h$ exactly when $d=1$.
 :::
 
@@ -745,8 +745,8 @@ $$
 \qquad
 d\,g(x)=(x,h)h-dx.
 $$
-Hence $(x,h)h\in d\,H^2(X,\ZZ)$, and $d$ divides $(x,h)$ because $h$ is primitive.
-The lattice $H^2(X,\ZZ)$ is unimodular (@prop:k3-lattice) and $h$ is primitive, so $(x,h)=1$ for some $x$; hence $d=1$.
+Hence $(x,h)h\in d\,H^2(X,\ZZ)$, and $d$ divides $(x,h)$ because $h$ is @{term:def:saturation/primitive}.
+The @{term:def:lattice/lattice} $H^2(X,\ZZ)$ is unimodular (@prop:k3-lattice) and $h$ is @{term:def:saturation/primitive}, so $(x,h)=1$ for some $x$; hence $d=1$.
 Conversely, if $d=1$ then $g(x)\definedas(x,h)h-x$ is the negative of the reflection $s_h$, so it is an isometry of $H^2(X,\ZZ)$; it fixes $h$, and it is $-\id$ on $h^\perp$.
 It maps $H^{2,0}(X)\iscontainedin h^\perp_\CC$ to itself, so it is a @{term:not:k3-automorphism-data/hodge-isometry}.
 :::
@@ -763,18 +763,18 @@ $$
 
 ::: {.proof}
 
-The group $G_\ZZ\cap V_F$ is a discrete subgroup of the compact group $V_F$, so it is finite.
+The @{term:def:group/group} $G_\ZZ\cap V_F$ is a discrete subgroup of the compact @{term:def:group/group} $V_F$, so it is finite.
 Statement (2) is @eq-period-map-equivariance, and (3) follows from (1) and (2).
 :::
 
 ::: {.example #ex:picard-lefschetz-not-hodge title="Picard--Lefschetz operators"}
 
-Let $(X_t)_{t\in\PP^1}$ be a Lefschetz pencil of hyperplane sections of a smooth @{term:def:projective-variety} $Y\iscontainedin\PP^N$, let $T$ be the monodromy operator around a critical value on the primitive middle cohomology of the fibres, and let $\delta$ be the vanishing class, which is primitive [@Voi07, Corollary 2.25, Lemma 2.26].
+Let $(X_t)_{t\in\PP^1}$ be a Lefschetz pencil of hyperplane sections of a smooth @{term:def:projective-variety} $Y\iscontainedin\PP^N$, let $T$ be the monodromy operator around a critical value on the @{term:def:primitive-cohomology/primitive} middle cohomology of the @{term:def:fiber-over-point/fibres}, and let $\delta$ be the vanishing class, which is @{term:def:saturation/primitive} (see [@Voi07, Corollary 2.25, Lemma 2.26]).
 
-If the fibres have odd dimension and $\delta$ is not torsion, then $T$ has infinite order [@Voi07, Corollary 3.17].
-By @prop:monodromy-hodge-automorphism, $T$ is not an automorphism of the primitive Hodge structure of any fibre.
+If the @{term:def:fiber-over-point/fibres} have odd dimension and $\delta$ is not torsion, then $T$ has infinite order [@Voi07, Corollary 3.17].
+By @prop:monodromy-hodge-automorphism, $T$ is not an automorphism of the @{term:def:primitive-cohomology/primitive} Hodge structure of any @{term:def:fiber-over-point/fibre}.
 
-If the fibres have even dimension $2m$, the operator $T=s_\delta$ of @ex:picard-lefschetz-orientation has order $2$ and its $(-1)$-eigenspace is $\CC\delta$.
+If the @{term:def:fiber-over-point/fibres} have even dimension $2m$, the operator $T=s_\delta$ of @ex:picard-lefschetz-orientation has order $2$ and its $(-1)$-eigenspace is $\CC\delta$.
 It is an automorphism of the Hodge structure $\widetilde\Phi(\tilde t)$ exactly when $\delta\in H^{m,m}$ for that Hodge structure: a one-dimensional sub-Hodge structure of weight $2m$ has type $(m,m)$, and conversely $s_\delta$ preserves each $H^{p,q}$ when $\delta\in H^{m,m}$, as in the proof of @thm:period-domain-component-stabilizer.
 :::
 
@@ -808,8 +808,8 @@ Conversely, for $v\in L_\CC^\rho$ the vector $\gamma^*v\in\bL_b\tensor\CC$ does 
 This proves (1).
 
 For (2), choose a set $\Sigma$ of @{term:def:group/group} generators of $\pi_1(B,s)$.
-The space $L_\QQ^\rho$ is the @{term:def:kernel-cokernel} of the $\QQ$-linear map $L_\QQ\to\prod_{\gamma\in\Sigma}L_\QQ$ with components $\rho(\gamma)-\id$, and $L_\CC^\rho$ is the kernel of its complexification.
-The functor $-\tensor_\QQ\CC$ is @{term:def:exact-complex/exact}, and the intersection of the kernels of a family of linear maps on the finite-dimensional space $L_\QQ$ is the intersection of finitely many of them.
+The space $L_\QQ^\rho$ is the @{term:def:kernel-cokernel} of the $\QQ$-linear map $L_\QQ\to\prod_{\gamma\in\Sigma}L_\QQ$ with components $\rho(\gamma)-\id$, and $L_\CC^\rho$ is the @{term:def:kernel-cokernel} of its complexification.
+The functor $-\tensor_\QQ\CC$ is @{term:def:exact-complex/exact}, and the intersection of the @{term:def:kernel-cokernel/kernels} of a family of linear maps on the finite-dimensional space $L_\QQ$ is the intersection of finitely many of them.
 :::
 
 ::: {.theorem #thm:fixed-part title="Theorem of the fixed part"}
@@ -855,17 +855,17 @@ Apply this to $W=L_\QQ^\rho$; the complement is $\pi_1(B,s)$-stable because $\rh
 
 Let $f\colon\mcx\to B$ be a smooth projective morphism (@def:projective-morphism-of-schemes) of smooth @{term:def:projective-variety/quasi-projective-varieties}, let $s\in B$, and let $\overline{\mcx}$ be a smooth projective compactification of $\mcx$.
 
-1. The space $H^k(X_s,\QQ)^\rho$ of monodromy invariants is the image of the restriction map $H^k\qty{\overline{\mcx},\QQ}\to H^k(X_s,\QQ)$ [@Voi07, Proposition 4.23, Theorem 4.24 and its proof].
+1. The space $H^k(X_s,\QQ)^\rho$ of monodromy invariants is the @{term:def:codomain-of-a-map/image} of the restriction map $H^k\qty{\overline{\mcx},\QQ}\to H^k(X_s,\QQ)$ [@Voi07, Proposition 4.23, Theorem 4.24 and its proof].
 2. The space $H^k(X_s,\QQ)^\rho$ is a sub-Hodge structure (@def:polarized-integral-vhs) of $H^k(X_s,\QQ)$ [@Voi07, Proposition 3.14, Corollary 4.25].
 :::
 
 ::: {.proof}
-The Leray edge map takes a class on $\mcx$ to the flat section of $R^kf_*\QQ$ given by its fibre restrictions.
+The Leray edge map takes a class on $\mcx$ to the flat section of $R^kf_*\QQ$ given by its @{term:def:fiber-over-point/fibre} restrictions.
 For a smooth projective morphism this map is onto by degeneration of the Leray spectral sequence [@Voi07, Proposition 4.23].
 Evaluation at $s$ identifies its target with the monodromy invariants by @lem:flat-sections-invariants.
-The compactification step of [@Voi07, Theorem 4.24] identifies the image on the fibre with the image from $\overline{\mcx}$.
-The inclusion $X_s\to\overline{\mcx}$ is a morphism of smooth projective varieties.
-Its pullback respects the Hodge decompositions, so its rational image is a sub-Hodge structure.
+The compactification step of [@Voi07, Theorem 4.24] identifies the @{term:def:codomain-of-a-map/image} on the @{term:def:fiber-over-point/fibre} with the @{term:def:codomain-of-a-map/image} from $\overline{\mcx}$.
+The inclusion $X_s\to\overline{\mcx}$ is a @{term:def:cells/morphism} of smooth projective varieties.
+Its pullback respects the Hodge decompositions, so its rational @{term:def:codomain-of-a-map/image} is a sub-Hodge structure.
 :::
 
 ::: {.theorem #thm:monodromy-semisimple title="Deligne's semisimplicity theorem"}
@@ -877,15 +877,15 @@ The representation (@def:transport-and-monodromy) $\rho$ of $\pi_1(B,s)$ on $L_\
 The given integral variation complexifies to a polarizable complex local system on $B$.
 The compact analytic ambient space for $B$ ensures the base hypothesis of Deligne's theorem in [@Sch73, Theorem (7.25)].
 It gives a direct sum decomposition into irreducible local systems.
-Taking the fibre at $s$ takes each summand to an irreducible representation, since invariant subspaces extend by transport to sub-local systems.
+Taking the @{term:def:stalk/fibre} at $s$ takes each summand to an irreducible representation, since invariant subspaces extend by transport to sub-local systems.
 This is the required complete reducibility.
 :::
 
 ::: {.example #ex:unipotent-monodromy-not-global title="No unipotent global monodromy group"}
 
 Let $T\in\Aut(L,Q)$ be unipotent with $T\neq\id$.
-The cyclic group generated by $T$ is not the @{term:def:transport-and-monodromy/monodromy-group} of a polarized integral variation of Hodge structure on a base $B$ as above: the subspace $\ker(T-\id)\iscontainedin L_\CC$ is stable, nonzero and proper, and it has no stable complement, because $T$ would act on a complement with no fixed vector, whereas a unipotent operator on a nonzero space fixes a nonzero vector.
-For fibres of odd dimension, the operator $T\neq\id$ of @ex:picard-lefschetz-not-hodge is unipotent: $\langle\delta,\delta\rangle=0$, so $(T-\id)^2=0$.
+The cyclic @{term:def:group/group} generated by $T$ is not the @{term:def:transport-and-monodromy/monodromy-group} of a polarized integral variation of Hodge structure on a base $B$ as above: the subspace $\ker(T-\id)\iscontainedin L_\CC$ is stable, nonzero and proper, and it has no stable complement, because $T$ would act on a complement with no fixed vector, whereas a unipotent operator on a nonzero space fixes a nonzero vector.
+For @{term:def:fiber-over-point/fibres} of odd dimension, the operator $T\neq\id$ of @ex:picard-lefschetz-not-hodge is unipotent: $\langle\delta,\delta\rangle=0$, so $(T-\id)^2=0$.
 It is the monodromy operator of a variation on the punctured disc $\Delta^*$, which does not satisfy the hypothesis on $B$.
 The set of regular values of the pencil does satisfy it, so by @thm:monodromy-semisimple the @{term:def:transport-and-monodromy/monodromy-group} of the pencil is not generated by $T$.
 :::
@@ -893,7 +893,7 @@ The set of regular values of the pencil does satisfy it, so by @thm:monodromy-se
 ### The Mumford--Tate group of a very general fibre {#sec-mumford-tate-monodromy}
 
 Let $V$ be a rational vector space with a polarizable Hodge structure, and let $h\colon\CC^\times\to\GL(V_\RR)$ be the representation in which $z$ acts on $V^{p,q}$ by $z^p\bar z^q$ [@Huy16, Ch. 3, Remark 1.8].
-The *Mumford--Tate group* $\MT(V)$ is the smallest algebraic subgroup of $\GL(V)$ over $\QQ$ whose group of real points contains $h(\CC^\times)$ [@Huy16, Ch. 3, §3.4].
+The *Mumford--Tate group* $\MT(V)$ is the smallest algebraic subgroup of $\GL(V)$ over $\QQ$ whose @{term:def:group/group} of real points contains $h(\CC^\times)$ [@Huy16, Ch. 3, §3.4].
 
 ::: {.proposition #prop:mumford-tate-sub-hodge-structures title="The Mumford--Tate group and sub-Hodge structures"}
 
@@ -905,7 +905,7 @@ Let $W$ be the rational subspace in question.
 The real action of $h$ complexifies on each tensor space with joint character spaces the $(p,q)$ summands.
 Thus $W$ is a sub-Hodge structure precisely when $h(\CC^\times)$ preserves $W_\RR$.
 The stabilizer of $W$ in $\GL(V)$ for this tensor action is a closed algebraic subgroup defined over $\QQ$.
-If it contains the image of $h$ on real points, it contains $\MT(V)$ by minimality.
+If it contains the @{term:def:codomain-of-a-map/image} of $h$ on real points, it contains $\MT(V)$ by minimality.
 The converse follows from $h(\CC^\times)\subseteq\MT(V)(\RR)$.
 :::
 
@@ -921,9 +921,9 @@ There is a countable union $S'\subsetneq S$ of proper closed subvarieties such t
 The smooth polarized family gives the variation $R^2 f_*\QQ$ to which [@Huy16, Chapter 6, Theorem 4.9] applies.
 The exceptional sets in its proof are the proper Hodge loci for the tensor powers.
 There are countably many of them, and their complement is nonempty since $S$ is a connected smooth complex variety.
-On that complement the Hodge tensors are constant under local flat identification, hence so is their Mumford--Tate group.
-The theorem places a finite-index subgroup of the algebraic monodromy group in this group.
-Taking the Zariski closure of that subgroup still gives a subgroup of the Mumford--Tate group.
+On that complement the Hodge tensors are constant under local flat identification, hence so is their Mumford--Tate @{term:def:group/group}.
+The theorem places a finite-index subgroup of the algebraic monodromy group in this @{term:def:group/group}.
+Taking the Zariski closure of that subgroup still gives a subgroup of the Mumford--Tate @{term:def:group/group}.
 Its finitely many cosets are closed and open in the algebraic monodromy group, so the coset of the identity contains the entire identity component.
 :::
 
@@ -941,8 +941,8 @@ $$
 
 ::: {.proof}
 
-Let $M$ be the @{term:def:algebraic-monodromy-group} (@def:k3-moduli-functors) and let $H\iscontainedin M\cap\MT(V)$ be an algebraic subgroup of finite index in $M$, which exists by @thm:mumford-tate-contains-monodromy.
-The map $\Gamma/\qty{\Gamma\cap H(\QQ)}\to M(\overline\QQ)/H(\overline\QQ)$ is @{term:def:injective-map/injective} and its @{term:def:codomain-of-a-map/target} is finite, so $\Gamma\cap H(\QQ)$ has finite index in $\Gamma$; it is contained in $\Gamma'$.
+Let $M$ be the @{term:def:algebraic-monodromy-group} (@def:k3-moduli-functors) and let $H\iscontainedin M\cap\MT(V)$ be an algebraic subgroup of finite @{term:def:index} in $M$, which exists by @thm:mumford-tate-contains-monodromy.
+The map $\Gamma/\qty{\Gamma\cap H(\QQ)}\to M(\overline\QQ)/H(\overline\QQ)$ is @{term:def:injective-map/injective} and its @{term:def:codomain-of-a-map/target} is finite, so $\Gamma\cap H(\QQ)$ has finite @{term:def:index} in $\Gamma$; it is contained in $\Gamma'$.
 This proves (1), and (2) is @prop:mumford-tate-sub-hodge-structures.
 
 For (3), let $h\in H^2(X_t,\ZZ)$ be the class of the polarization (@def:numerical-polarization).

@@ -1,12 +1,12 @@
 # Embeddings, overlattices, and gluing {#sec-embeddings-overlattices}
 
-Throughout, $S$, $T$, and $L$ denote symmetric nondegenerate integral lattices. Unqualified exact sequences of their underlying abelian groups are taken in $\mathbb Z$-modules. Cokernels in the variable-value form category are those of @prop:bilmod-cokernels. The notation $A_L$ always denotes the @{term:def:discriminant/bilinear-discriminant-form} of @def:discriminant; when $L$ is even, $A_{L,q}$ denotes its quadratic discriminant refinement.
+Throughout, $S$, $T$, and $L$ denote symmetric nondegenerate integral @{term:def:lattice/lattices}. Unqualified exact sequences of their underlying abelian @{term:def:group/groups} are taken in $\mathbb Z$-modules. @{term:def:kernel-cokernel/initial-cokernels} in the variable-value form category are those of @prop:bilmod-cokernels. The notation $A_L$ always denotes the @{term:def:discriminant/bilinear-discriminant-form} of @def:discriminant; when $L$ is even, $A_{L,q}$ denotes its quadratic discriminant refinement.
 
 ## Primitive and saturated sublattices
 
-::: {.definition #def:saturation title="Saturation" defines="saturation; saturated; sat-l-iota|$\Sat_L(\iota)$; saturations|saturations; primitive; primitive vector; primitive sublattice"}
+::: {.definition #def:saturation title="Saturation" defines="saturation; saturated; sat-l-iota|$\Sat_L(\iota)$; saturations|saturations; primitive; primitive vector; primitive sublattice; initial-primitive|Primitive"}
 
-Let $\iota\colon S\injects L$ be a morphism of lattices, let
+Let $\iota\colon S\injects L$ be a @{term:def:cells/morphism} of @{term:def:lattice/lattices}, let
 $\iota_\QQ\colon S_\QQ\injects L_\QQ$ be its @{term:def:module-base-change/base-change} along $\ZZ\to\QQ$, and let
 $j_L\colon L\to L_\QQ$ be the canonical map.
 The @{term:def:saturation} of $\iota$ is the @{term:def:pullback-square} in $\ZZ\text{-}\mathbf{Mod}$
@@ -16,18 +16,18 @@ The @{term:def:saturation} of $\iota$ is the @{term:def:pullback-square} in $\ZZ
 L \arrow[r,"j_L"'] & L_\QQ
 \end{tikzcd}
 
-The maps $S\to S_\QQ$ and $\iota\colon S\to L$ induce a canonical morphism
+The maps $S\to S_\QQ$ and $\iota\colon S\to L$ induce a canonical @{term:def:cells/morphism}
 $S\to\Sat_L(\iota)$.
-The embedding $\iota$ is @{term:def:saturation/saturated} when this morphism is an @{term:def:isomorphism-of-objects/isomorphism}.
+The embedding $\iota$ is @{term:def:saturation/saturated} when this @{term:def:cells/morphism} is an @{term:def:isomorphism-of-objects/isomorphism}.
 
-For integral lattices this condition says that $L/\iota S$ is torsion-free.
+For integral @{term:def:lattice/lattices} this condition says that $L/\iota S$ is torsion-free.
 Indeed, a class in this quotient is torsion exactly when a nonzero integer multiple of a representative belongs to $\iota S$, or equivalently when the representative belongs to $L\cap\iota_\QQ S_\QQ$ in $L_\QQ$.
 We call $\iota S$ a @{term:def:saturation/primitive-sublattice} in this case. A @{term:def:saturation/primitive-vector} is a nonzero $v\in L$ for which $\ZZ v$ is @{term:def:saturation/primitive}. These definitions apply also when the restricted form vanishes.
 :::
 
 ::: {.proposition #prop:primitive-characterization title="Characterization of primitive embeddings"}
 
-Let $\iota\colon S\injects L$ be a morphism of lattices, and let
+Let $\iota\colon S\injects L$ be a @{term:def:cells/morphism} of @{term:def:lattice/lattices}, and let
 $$
 0\too S\xrightarrow{\iota}L\xrightarrow{q}Q_\iota\too0
 $$
@@ -42,16 +42,16 @@ The following conditions are equivalent.
 
 4. Every @{term:def:based-module} of $S$ over $\ZZ$ extends along $\iota$ to a @{term:def:based-module} of $L$ over $\ZZ$.
 
-5. The restriction morphism $\iota^\vee\colon\Hom_\ZZ(L,\ZZ)\twoheadrightarrow\Hom_\ZZ(S,\ZZ)$ is an epimorphism in $\bZ\text{-}\mathbf{Mod}$.
+5. The restriction @{term:def:cells/morphism} $\iota^\vee\colon\Hom_\ZZ(L,\ZZ)\twoheadrightarrow\Hom_\ZZ(S,\ZZ)$ is an epimorphism in $\bZ\text{-}\mathbf{Mod}$.
 
-6. The canonical morphism $S\to(S^{\perp L})^{\perp L}$ is an isomorphism.
+6. The canonical @{term:def:cells/morphism} $S\to(S^{\perp L})^{\perp L}$ is an @{term:def:isomorphism-of-objects/isomorphism}.
 
-A morphism satisfying these conditions is a @{term:def:primitive-embedding/primitive-embedding}.
+A @{term:def:cells/morphism} satisfying these conditions is a @{term:def:primitive-embedding/primitive-embedding}.
 :::
 
 ::: {.proof}
 
-Tensor the cokernel sequence with $\QQ$.
+Tensor the @{term:def:kernel-cokernel/cokernel} sequence with $\QQ$.
 The universal property of @def:saturation gives
 $\Sat_L(\iota)\isoto\ker\qty{L\too L_\QQ\too(Q_\iota)_\QQ}$.
 The induced sequence
@@ -64,7 +64,7 @@ is @{term:def:exact-complex/exact}.
 The last term is the torsion subgroup of the @{term:def:module-subcategories} $\ZZ$-module $Q_\iota$, proving $(1)\Longleftrightarrow(2)$.
 
 A @{term:def:module-subcategories} torsion-free $\ZZ$-module is free.
-Hence $(1)$ implies that the cokernel sequence splits, producing the retraction in $(3)$.
+Hence $(1)$ implies that the @{term:def:kernel-cokernel/cokernel} sequence splits, producing the retraction in $(3)$.
 Conversely, a retraction gives $L\cong S\oplus\ker r$, so $Q_\iota\cong\ker r$ is free.
 Thus $(1)\Longleftrightarrow(3)$.
 
@@ -75,7 +75,7 @@ Hence $Q_\iota$ is torsion-free.
 
 Over $\QQ$, nondegeneracy gives
 $\qty{(S_\QQ)^{\perp L_\QQ}}^{\perp L_\QQ}=S_\QQ$.
-Pulling this identity back along $L\to L_\QQ$ gives the canonical isomorphism
+Pulling this identity back along $L\to L_\QQ$ gives the canonical @{term:def:isomorphism-of-objects/isomorphism}
 $(S^{\perp L})^{\perp L}\isoto\Sat_L(\iota)$.
 Hence $(2)\Longleftrightarrow(6)$.
 :::
@@ -84,10 +84,10 @@ Hence $(2)\Longleftrightarrow(6)$.
 
 ::: {.definition #def:coble-embedding-equivalence title="The groupoid of primitive embeddings" defines="groupoid of primitive embeddings; emb-s-l|$\Emb(S,L)$; fixed-target isomorphism classes; primitive-subobject orbit set; mathbf-primemb-s|$\mathbf{PrimEmb}_S$"}
 
-Fix a lattice $S$.
+Fix a @{term:def:lattice/lattice} $S$.
 Let @{term:def:coble-embedding-equivalence/mathbf-primemb-s} be the @{term:def:core/core} of the @{term:def:subcategory} of the undercategory
-$S/\mathbf{Lat}_\ZZ$ on @{term:def:primitive-embedding/primitive} morphisms.
-Thus its objects are @{term:def:primitive-embedding/primitive-embeddings} $\iota\colon S\injects M$, and a morphism
+$S/\mathbf{Lat}_\ZZ$ on @{term:def:primitive-embedding/primitive} @{term:def:cells/morphisms}.
+Thus its objects are @{term:def:primitive-embedding/primitive-embeddings} $\iota\colon S\injects M$, and a @{term:def:cells/morphism}
 from $\iota_1\colon S\injects M_1$ to $\iota_2\colon S\injects M_2$ is an isometry
 $\varphi\colon M_1\isoto M_2$ for which the triangle
 
@@ -99,15 +99,15 @@ M_1 \arrow[rr,"\varphi"'] && M_2
 commutes.
 
 For a fixed @{term:def:codomain-of-a-map/target} $L$, write
-$\Emb(S,L)\definedas\operatorname{PrimEmb}(S,L)$ for the set of primitive embedding morphisms.
+$\Emb(S,L)\definedas\operatorname{PrimEmb}(S,L)$ for the set of primitive embedding @{term:def:cells/morphisms}.
 Postcomposition by $\Orth(L)$ gives the fixed-target @{term:def:isomorphism-of-objects/isomorphism} classes
 $\Orth(L)\backslash\Emb(S,L)$.
 The commuting right action of $\Orth(S)$ gives the primitive-subobject (@def:subobject-relation) @{term:def:group-orbit/orbit} set
 $\Orth(L)\backslash\Emb(S,L)/\Orth(S)$.
 
 Nikulin's primitive-embedding classification [@Nik80 Prop. 1.15.1] classifies the
-fixed-source isomorphism classes $\Orth(L)\backslash\Emb(S,L)$ by the corresponding
-@{term:cons:embedding-gluing-data}; passing to primitive subobjects introduces the additional right
+fixed-source @{term:def:isomorphism-of-objects/isomorphism} classes $\Orth(L)\backslash\Emb(S,L)$ by the corresponding
+@{term:cons:embedding-gluing-data}; passing to @{term:def:saturation/primitive} subobjects introduces the additional right
 $\Orth(S)$-action.
 :::
 
@@ -115,22 +115,22 @@ $\Orth(S)$-action.
 
 ::: {.definition #def:overlattice title="Overlattices and their discriminant subobjects" defines="overlattice; h-iota|$H_\iota$"}
 
-An @{term:def:overlattice} of a lattice $S$ is a lattice morphism
+An @{term:def:overlattice} of a @{term:def:lattice/lattice} $S$ is a @{term:def:lattice/lattice} @{term:def:cells/morphism}
 $\iota\colon S\injects L$ whose @{term:def:kernel-cokernel/cokernel} $H_\iota$ is finite length, with @{term:def:exact-complex/exact} sequence
 $$
 0\too S\xrightarrow{\iota}L\xrightarrow{c_\iota}H_\iota\too0.
 $$
 Since $\iota_\QQ\colon S_\QQ\isoto L_\QQ$, its inverse induces
 $\lambda_\iota\colon L\injects S^\#$ with $\lambda_\iota\circ\iota=\iota_S$.
-The inclusion $L\subset S^\#$ gives the module injection $H_\iota=L/S\hookrightarrow A_S^\sharp$. Its pairing is zero modulo $\mathbb Z$ because $L$ is integral, so it defines the form morphism $\bar\lambda_\iota:(H_\iota,0,0)\hookrightarrow A_S$.
+The inclusion $L\subset S^\#$ gives the module injection $H_\iota=L/S\hookrightarrow A_S^\sharp$. Its pairing is zero modulo $\mathbb Z$ because $L$ is integral, so it defines the form @{term:def:cells/morphism} $\bar\lambda_\iota:(H_\iota,0,0)\hookrightarrow A_S$.
 If $S$ is @{term:def:even-lattice/even}, $L$ is even exactly when this refines to
 $\bar{\lambda}_{\iota,q}\colon(H_\iota,0)\injects A_{S,q}$.
 :::
 
 ::: {.theorem #thm:nikulin-gluing title="Nikulin's gluing correspondence"}
 
-Let $S$ be an @{term:def:even-lattice/even} lattice.
-Let $\operatorname{Over}^{\mathrm{ev}}(S)$ be the @{term:def:preorder-category/poset} of even @{term:def:overlattice} morphisms $S\injects L$, ordered by morphisms over $S$.
+Let $S$ be an @{term:def:even-lattice/even} @{term:def:lattice/lattice}.
+Let $\operatorname{Over}^{\mathrm{ev}}(S)$ be the @{term:def:preorder-category/poset} of even @{term:def:overlattice} @{term:def:cells/morphisms} $S\injects L$, ordered by @{term:def:cells/morphisms} over $S$.
 Let $\operatorname{IsoSub}(A_{S,q})$ be the poset of @{term:def:orthogonal-complement/isotropic} quadratic @{term:def:subobject-relation/subobjects}
 $h_q\colon(H,0)\injects A_{S,q}$, ordered by factorization.
 Then
@@ -142,7 +142,7 @@ $$
 as posets [@Nik80, §1.4].
 
 For $h_q$ with bilinear monomorphism $h\colon H\injects A_S^\sharp$, let
-$\pi_S\colon S^\#\twoheadrightarrow A_S^\sharp$ be the @{term:def:kernel-cokernel/cokernel} morphism.
+$\pi_S\colon S^\#\twoheadrightarrow A_S^\sharp$ be the @{term:def:kernel-cokernel/cokernel} @{term:def:cells/morphism}.
 The corresponding overlattice is the @{term:def:pullback-square} in $\bZ\text{-}\mathbf{Mod}$
 
 \begin{tikzcd}
@@ -163,7 +163,7 @@ H^{\perp_{A_S}}
 A_S
 $$
 be the right orthogonal-complement @{term:def:kernel-cokernel} of the underlying isotropic bilinear subobject $h\colon(H,0)\injects A_S$.
-Since $h$ is isotropic, the universal property of the orthogonal-complement kernel gives the unique monomorphism
+Since $h$ is isotropic, the universal property of the orthogonal-complement @{term:def:kernel-cokernel} gives the unique monomorphism
 $$
 \lambda_h\colon(H,0)\injects H^{\perp_{A_S}},
 \qquad
@@ -187,19 +187,19 @@ The natural $\Orth(S)$-actions on the two posets are intertwined by this corresp
 
 ::: {.proof}
 
-For an overlattice $\iota\colon S\injects L$, the morphism $\bar{\lambda}_\iota\colon H_\iota\injects A_S$ is isotropic precisely because the rational extension of the form on $S$ restricts to an even integral form on $L$.
-If $S\xrightarrow{\iota_1}L_1\xrightarrow{f}L_2$ is a morphism of overlattices, functoriality of cokernels gives the unique morphism
+For an overlattice $\iota\colon S\injects L$, the @{term:def:cells/morphism} $\bar{\lambda}_\iota\colon H_\iota\injects A_S$ is isotropic precisely because the rational extension of the form on $S$ restricts to an even integral form on $L$.
+If $S\xrightarrow{\iota_1}L_1\xrightarrow{f}L_2$ is a @{term:def:cells/morphism} of overlattices, functoriality of @{term:def:kernel-cokernel/cokernels} gives the unique @{term:def:cells/morphism}
 $\bar{f}\colon H_{\iota_1}\too H_{\iota_2}$ satisfying
 $\bar{\lambda}_{\iota_2}\circ\bar{f}=\bar{\lambda}_{\iota_1}$.
 Thus the construction is order-preserving.
 
-Conversely, the displayed pullback defining $L_h$ has kernel $S$ and cokernel $H$.
+Conversely, the displayed pullback defining $L_h$ has @{term:def:kernel-cokernel} $S$ and @{term:def:kernel-cokernel/cokernel} $H$.
 Isotropy of $h$ is exactly the condition that the rational extension of the form on $S$ restrict to an even integral form on $L_h$.
-The two constructions are inverse by the universal properties of the cokernel and pullback.
+The two constructions are inverse by the universal properties of the @{term:def:kernel-cokernel/cokernel} and pullback.
 
-The preimage of $H^\perp$ in $S^\#$ is exactly $L_h^\#$: pairing integrally with $L_h$ is the annihilator condition on $H=L_h/S$. Therefore $H^\perp/H=L_h^\#/L_h$ with the same rational pairing modulo $\mathbb Z$. The mixed pairings of $H$ with $H^\perp$ vanish, so @prop:bilmod-cokernels gives the cokernel with unchanged value module $W_b(S)$, namely $j_*A_{L_h}$. The projection has module kernel $H$ and zero value kernel; hence $(H,0,0)$ is its categorical kernel. Perfectness of $A_{L_h}$ shows its pairing values generate $W_b(L_h)$: the annihilator of their subgroup would otherwise annihilate a nonzero element of the dual. Equivalently, a finite perfect pairing has value denominator equal to the exponent of its group. The quadratic quotient descends because $q(H)=0$ and the mixed polar terms vanish. A quadratic morphism killing $H$ factors uniquely through $H^\perp/H$, which is the corresponding universal property with the stated coefficient module.
+The preimage of $H^\perp$ in $S^\#$ is exactly $L_h^\#$: pairing integrally with $L_h$ is the annihilator condition on $H=L_h/S$. Therefore $H^\perp/H=L_h^\#/L_h$ with the same rational pairing modulo $\mathbb Z$. The mixed pairings of $H$ with $H^\perp$ vanish, so @prop:bilmod-cokernels gives the @{term:def:kernel-cokernel/cokernel} with unchanged value module $W_b(S)$, namely $j_*A_{L_h}$. The projection has module @{term:def:kernel-cokernel} $H$ and zero value @{term:def:kernel-cokernel}; hence $(H,0,0)$ is its categorical @{term:def:kernel-cokernel}. Perfectness of $A_{L_h}$ shows its pairing values generate $W_b(L_h)$: the annihilator of their subgroup would otherwise annihilate a nonzero element of the dual. Equivalently, a finite perfect pairing has value denominator equal to the exponent of its @{term:def:group/group}. The quadratic quotient descends because $q(H)=0$ and the mixed polar terms vanish. A quadratic @{term:def:cells/morphism} killing $H$ factors uniquely through $H^\perp/H$, which is the corresponding universal property with the stated coefficient module.
 
-For example, an even unimodular overlattice of a lattice with nonzero discriminant has $A_{L_h}=(0,0,0)$, whereas the inherited-value cokernel is $(0,W_b(S),0)$.
+For example, an even unimodular overlattice of a @{term:def:lattice/lattice} with nonzero discriminant has $A_{L_h}=(0,0,0)$, whereas the inherited-value @{term:def:kernel-cokernel/cokernel} is $(0,W_b(S),0)$.
 The @{term:def:index} equality follows from the @{term:def:exact-complex/exact} sequence
 $$
 0\to S\to L_h\to H\to0,
@@ -211,7 +211,7 @@ Equivariance under $\Orth(S)$ follows from functoriality of $S\mapsto(S^\#,A_S,q
 
 ::: {.construction #cons:embedding-gluing-data title="Gluing data of a primitive embedding" defines="gluing data; h-s-q|$h_{S,q}$; h-t-q|$h_{T,q}$; gamma-q|$\gamma_q$"}
 
-Let $\iota_S\colon S\injects L$ be a @{term:def:primitive-embedding/primitive-embedding} of @{term:def:even-lattice/even} lattices with $L$ even, and let
+Let $\iota_S\colon S\injects L$ be a @{term:def:primitive-embedding/primitive-embedding} of @{term:def:even-lattice/even} @{term:def:lattice/lattices} with $L$ even, and let
 $\iota_T\colon T\injects L$ represent its orthogonal complement.
 Then $j\definedas\iota_S\perp\iota_T\colon S\perp T\injects L$ is an even @{term:def:overlattice}, with @{term:def:kernel-cokernel/cokernel} sequence
 $$
@@ -243,7 +243,7 @@ This is the primitive-embedding gluing construction of [@Nik80, §1.4--1.5].
 
 ::: {.proposition #prop:sublattice-gluing-character-pairing title="The characters and the gluing subgroup of a finite-index inclusion"}
 
-Let $S\subset T$ have finite index, where $T$ is a nondegenerate integral lattice and $S$ has the restricted form. Put $H=T/S$. With $T$ fixed, $S$ determines the finite subgroup of $\operatorname{Hom}(T,\QQ/\ZZ)$ consisting of characters vanishing on $S$. With $S$ fixed, $T$ determines the subgroup $H\subset A_S=S^\sharp/S$ by @def:overlattice. It is isotropic for the @{term:def:discbil} and, if $T$ is even, for the quadratic refinement. The two classifying subgroups are in perfect duality by
+Let $S\subset T$ have finite @{term:def:index}, where $T$ is a nondegenerate integral @{term:def:lattice/lattice} and $S$ has the restricted form. Put $H=T/S$. With $T$ fixed, $S$ determines the finite subgroup of $\operatorname{Hom}(T,\QQ/\ZZ)$ consisting of characters vanishing on $S$. With $S$ fixed, $T$ determines the subgroup $H\subset A_S=S^\sharp/S$ by @def:overlattice. It is isotropic for the @{term:def:discbil} and, if $T$ is even, for the quadratic refinement. The two classifying subgroups are in perfect duality by
 $$
 (S^\sharp/T^\sharp)\times(T/S)\longrightarrow\QQ/\ZZ,
 \qquad ([x],[t])\longmapsto (x,t)\bmod\ZZ.
@@ -252,15 +252,15 @@ $$
 
 ::: {.proof}
 
-Pullback along $T\to H$ identifies $H^\dagger=\operatorname{Hom}(H,\QQ/\ZZ)$ with the characters of $T$ that vanish on $S$. Evaluation recovers $S$ as their common kernel by finite biduality (@prop:torsion-duality-exact). Conversely a finite subgroup $D\subset\operatorname{Hom}(T,\QQ/\ZZ)$ is the full character subgroup of its common kernel: choose $n$ annihilating $D$ and apply finite biduality and exactness to $D\subset(T/nT)^\dagger$. This gives an inclusion-reversing correspondence and uses only the additive group of $T$.
+Pullback along $T\to H$ identifies $H^\dagger=\operatorname{Hom}(H,\QQ/\ZZ)$ with the characters of $T$ that vanish on $S$. Evaluation recovers $S$ as their common @{term:def:kernel-cokernel} by finite biduality (@prop:torsion-duality-exact). Conversely a finite subgroup $D\subset\operatorname{Hom}(T,\QQ/\ZZ)$ is the full character subgroup of its common @{term:def:kernel-cokernel}: choose $n$ annihilating $D$ and apply finite biduality and exactness to $D\subset(T/nT)^\dagger$. This gives an inclusion-reversing correspondence and uses only the additive @{term:def:group/group} of $T$.
 
-The rational pairing identifies $T_\QQ$ with its linear dual. Every character of $H$ pulls back to a character of $T$ and lifts, on a basis of $T$, to a rational linear functional. Its representing vector belongs to $S^\sharp$ because the character vanishes on $S$. Two such vectors represent the same character precisely when their difference belongs to $T^\sharp$. Thus $[x]$ represents the character $[t]\mapsto(x,t)\bmod\ZZ$. Under an isometry $u\colon(T,S)\to(T',S')$, its image $[u(x)]$ represents the character carried to $T'/S'$ by composition with the inverse of the induced isomorphism $T/S\to T'/S'$. This follows from $(u(x),u(t))=(x,t)$. On the gluing side, it is the discriminant pairing of $A_S$ against $H$: its annihilator in $A_S$ is $H^\perp=T^\sharp/S$. Thus $A_S/H^\perp\cong H^\dagger$ while $H^\perp/H\cong A_T$ by the gluing correspondence (@thm:nikulin-gluing in the even case).
+The rational pairing identifies $T_\QQ$ with its linear dual. Every character of $H$ pulls back to a character of $T$ and lifts, on a basis of $T$, to a rational linear functional. Its representing vector belongs to $S^\sharp$ because the character vanishes on $S$. Two such vectors represent the same character precisely when their difference belongs to $T^\sharp$. Thus $[x]$ represents the character $[t]\mapsto(x,t)\bmod\ZZ$. Under an isometry $u\colon(T,S)\to(T',S')$, its @{term:def:codomain-of-a-map/image} $[u(x)]$ represents the character carried to $T'/S'$ by composition with the inverse of the induced @{term:def:isomorphism-of-objects/isomorphism} $T/S\to T'/S'$. This follows from $(u(x),u(t))=(x,t)$. On the gluing side, it is the discriminant pairing of $A_S$ against $H$: its annihilator in $A_S$ is $H^\perp=T^\sharp/S$. Thus $A_S/H^\perp\cong H^\dagger$ while $H^\perp/H\cong A_T$ by the gluing correspondence (@thm:nikulin-gluing in the even case).
 
-For a chain $S\subset T\subset L$ of finite-index inclusions of integral lattices, $T/S\subset L/S\subset A_S$ is a flag of bilinearly isotropic subgroups. Dualizing $0\to T/S\to L/S\to L/T\to0$ gives
+For a chain $S\subset T\subset L$ of finite-index inclusions of integral @{term:def:lattice/lattices}, $T/S\subset L/S\subset A_S$ is a flag of bilinearly isotropic subgroups. Dualizing $0\to T/S\to L/S\to L/T\to0$ gives
 $$
 0\to T^\sharp/L^\sharp\to S^\sharp/L^\sharp\to S^\sharp/T^\sharp\to0.
 $$
-The last arrow restricts characters from $L/S$ to $T/S$. In particular the two descriptions commute with passage to an intermediate lattice.
+The last arrow restricts characters from $L/S$ to $T/S$. In particular the two descriptions commute with passage to an intermediate @{term:def:lattice/lattice}.
 :::
 
 ## Integral lattice squares and their zeroth groups
@@ -277,15 +277,15 @@ A&\longrightarrow&B\\
 C&\longrightarrow&D,
 \end{matrix}
 $$
-identify the images in $D_{\QQ}$. In the @{term:def:lattice-square-models} the distinguished squares satisfy
+identify the @{term:def:codomain-of-a-map/images} in $D_{\QQ}$. In the @{term:def:lattice-square-models} the distinguished squares satisfy
 $$
 D_{\QQ}=A_{\QQ}\perp(B_{\QQ}\ominus A_{\QQ})
                   \perp(C_{\QQ}\ominus A_{\QQ}),
 $$
-where $\ominus$ means the orthogonal complement of the indicated nondegenerate subspace. The @{term:def:lattice-square-models/integral-orthogonal-pushout-model} additionally requires $B\cap C=A$ and $B+C=D$ as abelian groups. Both directions of arrows may be arbitrary isometric embeddings; the @{term:def:lattice-square-models/primitive-integral-model} restricts every arrow to a primitive isometric embedding. Denote their zeroth squares groups by $K_0^{\square,\mathrm{rat}}$, $K_0^{\square,\mathrm{int}}$ and $K_0^{\square,\mathrm{prim}}$.
+where $\ominus$ means the orthogonal complement of the indicated nondegenerate subspace. The @{term:def:lattice-square-models/integral-orthogonal-pushout-model} additionally requires $B\cap C=A$ and $B+C=D$ as abelian @{term:def:group/groups}. Both directions of arrows may be arbitrary isometric embeddings; the @{term:def:lattice-square-models/primitive-integral-model} restricts every arrow to a @{term:def:primitive-embedding/primitive} isometric embedding. Denote their zeroth squares @{term:def:group/groups} by $K_0^{\square,\mathrm{rat}}$, $K_0^{\square,\mathrm{int}}$ and $K_0^{\square,\mathrm{prim}}$.
 :::
 
-These are squares categories in the sense of [@CKMZ26, Definitions 1.1 and 1.3]. For example, pasting along $A\subset B\subset E$ successively adds the orthogonal complements $B_{\QQ}\ominus A_{\QQ}$ and $E_{\QQ}\ominus B_{\QQ}$; their sum is $E_{\QQ}\ominus A_{\QQ}$. The other direction is identical. Integral pushouts are closed under pasting, primitive embeddings under composition, and all three conditions under orthogonal sum. Zero is initial in both arrow categories. The two ordinary orthogonal-sum squares with bottom-right corner $X\perp Y$ satisfy the additional hypothesis of that paper's Theorem 3.1. Thus these groups have generators $[L]$ and relations
+These are squares categories in the sense of [@CKMZ26, Definitions 1.1 and 1.3]. For example, pasting along $A\subset B\subset E$ successively adds the orthogonal complements $B_{\QQ}\ominus A_{\QQ}$ and $E_{\QQ}\ominus B_{\QQ}$; their sum is $E_{\QQ}\ominus A_{\QQ}$. The other direction is identical. Integral pushouts are closed under pasting, primitive embeddings under composition, and all three conditions under orthogonal sum. Zero is initial in both arrow categories. The two ordinary orthogonal-sum squares with bottom-right corner $X\perp Y$ satisfy the additional hypothesis of that paper's Theorem 3.1. Thus these @{term:def:group/groups} have generators $[L]$ and relations
 $$
 [0]=0,\qquad [A]+[D]=[B]+[C].
 $$
@@ -293,7 +293,7 @@ In particular $[X\perp Y]=[X]+[Y]$.
 
 ::: {.proposition #prop:lattice-squares-rationalization-index title="Rationalization and the exact integral index defect"}
 
-Let $\operatorname{GW}_{\perp}(\QQ)$ denote the group completion of rational nondegenerate symmetric forms under orthogonal sum, before taking the Witt quotient. Then
+Let $\operatorname{GW}_{\perp}(\QQ)$ denote the @{term:def:group/group} completion of rational nondegenerate symmetric forms under orthogonal sum, before taking the Witt quotient. Then
 $$
 K_0^{\square,\mathrm{rat}}\cong\operatorname{GW}_{\perp}(\QQ).
 $$
@@ -308,14 +308,14 @@ where $\ell_p(F)=v_p(|F|)$. Thus $\delta_p$ is additive on the integral models.
 
 ::: {.proof}
 
-Rationalization respects the displayed square relation by orthogonal decomposition. A finite-index inclusion $P\subset L$ occurs in the rational distinguished square $(0,P,0,L)$, so $[P]=[L]$. Two even lattices in one rational formed space have a common finite-index sublattice, their intersection. Every rational formed space admits an even lattice, by multiplying a rational basis by a sufficiently divisible even integer. Choosing any such lattice gives a well-defined additive inverse to rationalization.
+Rationalization respects the displayed square relation by orthogonal decomposition. A finite-index inclusion $P\subset L$ occurs in the rational distinguished square $(0,P,0,L)$, so $[P]=[L]$. Two even lattices in one rational formed space have a common finite-index sublattice, their intersection. Every rational formed space admits an even lattice, by multiplying a rational basis by a sufficiently divisible even integer. Choosing any such @{term:def:lattice/lattice} gives a well-defined additive inverse to rationalization.
 
 For the defect formula, the sequence
 $$
 0\longrightarrow A'\xrightarrow{(i,-j)}B\oplus C
 \longrightarrow D'\longrightarrow0
 $$
-is exact in free abelian groups. In rational bases $a,b,c$ for the three orthogonal pieces, the determinant-line isomorphism uses kernel basis $(a,-a)$ and target lifts $(a,0),(b,0),(0,c)$. Its determinant is $\pm1$; the Gram products on both sides have the $a$-block twice and the other two blocks once. Passing to integral bases preserves this equality, because the exact sequence splits as abelian groups. Hence
+is exact in free abelian @{term:def:group/groups}. In rational bases $a,b,c$ for the three orthogonal pieces, the determinant-line @{term:def:isomorphism-of-objects/isomorphism} uses @{term:def:kernel-cokernel} basis $(a,-a)$ and target lifts $(a,0),(b,0),(0,c)$. Its determinant is $\pm1$; the Gram products on both sides have the $a$-block twice and the other two blocks once. Passing to integral bases preserves this equality, because the exact sequence splits as abelian @{term:def:group/groups}. Hence
 $$
 |\det B|\,|\det C|=|\det A'|\,|\det D'|.
 $$
@@ -331,7 +331,7 @@ $$
 L_1=P+\ZZ(e_1+e_3)/2,\qquad
 L_2=P+\ZZ(e_2+e_3)/2
 $$
-have the same abstract glue group $\ZZ/2$. In both, $S,T$ are primitive mutual orthogonal complements: the two projections of the glue subgroup to $A_S,A_T$ are injective.
+have the same abstract glue @{term:def:group/group} $\ZZ/2$. In both, $S,T$ are @{term:def:saturation/primitive} mutual orthogonal complements: the two projections of the glue subgroup to $A_S,A_T$ are injective.
 
 In the four affected coordinates the cross-pairing matrix is
 $\qty{\begin{smallmatrix}a/2&2\\0&4\end{smallmatrix}}$, for $a=4,2$ respectively. Its Smith factors are $(2,4)$ and $(1,4)$; independent changes of the two isotropic bases therefore give
@@ -339,24 +339,24 @@ $$
 L_1\cong U(2)\perp U(4)\perp U(2),\qquad
 L_2\cong U\perp U(4)\perp U(4).
 $$
-Their discriminant groups are $(\ZZ/2)^4\oplus(\ZZ/4)^2$ and $(\ZZ/4)^4$, although both determinants are $-256$. Thus the embedded isotropic subgroup $H\hookrightarrow q_S\perp q_T$, whose reduction is $H^\perp/H$, is necessary to recover the glued discriminant form; the abstract group $H$ is insufficient. This uses the even symmetric gluing convention of [@Nik80, Prop. 1.4.1 and §1.5].
+Their discriminant groups are $(\ZZ/2)^4\oplus(\ZZ/4)^2$ and $(\ZZ/4)^4$, although both determinants are $-256$. Thus the embedded isotropic subgroup $H\hookrightarrow q_S\perp q_T$, whose reduction is $H^\perp/H$, is necessary to recover the glued discriminant form; the abstract @{term:def:group/group} $H$ is insufficient. This uses the even symmetric gluing convention of [@Nik80, Prop. 1.4.1 and §1.5].
 :::
 
 ::: {.lemma #lem:even-genus-hyperbolic-stability title="One hyperbolic plane removes an even genus ambiguity"}
 
-If two even integral lattices have equal ordered signatures and isomorphic discriminant quadratic forms, then their orthogonal sums with $U$ are integrally isometric.
+If two even integral @{term:def:lattice/lattices} have equal ordered signatures and isomorphic discriminant quadratic forms, then their orthogonal sums with $U$ are integrally isometric.
 :::
 
 ::: {.proof}
 
-The hypotheses determine the genus [@Nik80, Cor. 1.9.4]. If the common rank is $r$, each primary discriminant group has at most $r$ generators, being a cokernel of an $r$-by-$r$ Gram matrix. Adding $U$ makes the lattices indefinite of rank $r+2$ without changing their discriminant form. Nikulin's Theorem 1.14.2 applies: the odd-prime rank bounds hold and its exceptional rank-equals-length case at two does not occur. The genus is therefore a single isometry class. This also covers lattices already known to be in the same genus.
+The hypotheses determine the genus [@Nik80, Cor. 1.9.4]. If the common rank is $r$, each primary discriminant group has at most $r$ generators, being a @{term:def:kernel-cokernel/cokernel} of an $r$-by-$r$ Gram matrix. Adding $U$ makes the @{term:def:lattice/lattices} indefinite of rank $r+2$ without changing their discriminant form. Nikulin's Theorem 1.14.2 applies: the odd-prime rank bounds hold and its exceptional rank-equals-length case at two does not occur. The genus is therefore a single isometry class. This also covers @{term:def:lattice/lattices} already known to be in the same genus.
 :::
 
 ::: {.theorem #thm:integral-lattice-squares-k0 title="The full global group, for arbitrary and primitive arrows"}
 
 Put $\mathcal V=\bigoplus_{p\ \mathrm{prime}}\ZZ$, let
 $d(L)=(\delta_p(L))_p$, and let
-$\bar d:\operatorname{GW}_{\perp}(\QQ)\to\mathcal V/2\mathcal V$ be determinant-valuation parity. Then rationalization and exact determinant valuations induce canonical isomorphisms
+$\bar d:\operatorname{GW}_{\perp}(\QQ)\to\mathcal V/2\mathcal V$ be determinant-valuation parity. Then rationalization and exact determinant valuations induce canonical @{term:def:isomorphism-of-objects/isomorphisms}
 $$
 K_0^{\square,\mathrm{prim}}
 \cong K_0^{\square,\mathrm{int}}
@@ -367,13 +367,13 @@ $$
 
 ::: {.proof}
 
-First work in the primitive model. For a pair $X=(L,\phi)$ with $\phi:L\twoheadrightarrow\mathbf F_p$, set
-$f(X)=[\ker\phi]-[L]$, and write $X+Y$ for orthogonal sum with the sum of the characters. For three pairs $X,Y,Z$, the coordinate inclusions form a distinguished primitive square with corners
+First work in the @{term:def:saturation/primitive} model. For a pair $X=(L,\phi)$ with $\phi:L\twoheadrightarrow\mathbf F_p$, set
+$f(X)=[\ker\phi]-[L]$, and write $X+Y$ for orthogonal sum with the sum of the characters. For three pairs $X,Y,Z$, the coordinate inclusions form a distinguished @{term:def:saturation/primitive} square with corners
 $$
 \ker\phi,\quad\ker(\phi+\psi),\quad
 \ker(\phi+\chi),\quad\ker(\phi+\psi+\chi).
 $$
-Every inclusion is primitive as the kernel of a coordinate projection onto a free group. The intersection is $\ker\phi$. For a vector $(l,m,n)$ in the last kernel, choose $l_1$ with $\phi(l_1)=-\psi(m)$ and write it as $(l_1,m,0)+(l-l_1,0,n)$; this proves the pushout condition. Rationally the orthogonal complements are the separate coordinate spaces. Subtracting the ambient orthogonal-sum relations gives
+Every inclusion is @{term:def:saturation/primitive} as the @{term:def:kernel-cokernel} of a coordinate projection onto a free @{term:def:group/group}. The intersection is $\ker\phi$. For a vector $(l,m,n)$ in the last @{term:def:kernel-cokernel}, choose $l_1$ with $\phi(l_1)=-\psi(m)$ and write it as $(l_1,m,0)+(l-l_1,0,n)$; this proves the pushout condition. Rationally the orthogonal complements are the separate coordinate spaces. Subtracting the ambient orthogonal-sum relations gives
 $$
 f(X+Y+Z)+f(X)=f(X+Y)+f(X+Z). \tag{*}
 $$
@@ -386,7 +386,7 @@ one has $w\equiv e\pmod p$, $u\equiv1\pmod p$, and $w^2=au$. Reflection in $w$ s
 $$
 r_w(e)=e-\frac2u w,\qquad r_w(y)=y+\frac{\lambda(y)}u w.
 $$
-These formulas and $r_w^2=1$ show it is integral, including at $p=2$. The isometry $r_wr_e$ sends $e$ to $e$ and $y$ to $y+\lambda(y)e$ modulo $p$. It identifies the completed kernels of $\phi+\psi$ and $\phi$. Hence $\ker(\phi+\psi)$ and $(\ker\phi)\perp M$ are in the same global genus: at all other primes their index-$p$ kernels are the full modules, and their real spaces agree. By @lem:even-genus-hyperbolic-stability they become integrally isometric after adding $U$, proving the claim. One sufficiently large $N$ works simultaneously for finitely many pairs.
+These formulas and $r_w^2=1$ show it is integral, including at $p=2$. The isometry $r_wr_e$ sends $e$ to $e$ and $y$ to $y+\lambda(y)e$ modulo $p$. It identifies the completed @{term:def:kernel-cokernel/kernels} of $\phi+\psi$ and $\phi$. Hence $\ker(\phi+\psi)$ and $(\ker\phi)\perp M$ are in the same global genus: at all other primes their index-$p$ @{term:def:kernel-cokernel/kernels} are the full modules, and their real spaces agree. By @lem:even-genus-hyperbolic-stability they become integrally isometric after adding $U$, proving the claim. One sufficiently large $N$ works simultaneously for finitely many pairs.
 
 Choose such $X$ for $Y$ and $2Y$. Applying (*) with base $Y$ and other terms $X,Y$ gives $f(2Y)=f(Y)$. Applying (*) next with bases $X$ and $Y$ gives
 $$
@@ -401,23 +401,23 @@ A composition series of $L/P$ now gives, for every finite-index inclusion,
 $$
 [P]-[L]=\sum_p v_p([L:P])\eta_p. \tag{**}
 $$
-This is an equality of object classes derived using primitive squares; the finite-index inclusions themselves are not being called primitive arrows.
+This is an equality of object classes derived using @{term:def:saturation/primitive} squares; the finite-index inclusions themselves are not being called @{term:def:saturation/primitive} arrows.
 
-The displayed map in the theorem is well-defined by @prop:lattice-squares-rationalization-index, with $\eta_p\mapsto(0,2e_p)$. If $[L]-[M]$ maps to zero, equality in rational group completion permits a common rational orthogonal stabilizer. Choose an even lattice in it, add that lattice to both sides, and transport the resulting lattices into one rational formed space. Their intersection $P$ has finite index in both. Equal determinant valuations give equal prime valuations of these indices by the index-squared formula; (**) proves equality of their classes. This proves injectivity in the primitive model. Surjectivity follows by choosing even lattices for a difference of rational forms and correcting its determinant vector by a finite sum of the $\eta_p$; parity makes the correction integral.
+The displayed map in the theorem is well-defined by @prop:lattice-squares-rationalization-index, with $\eta_p\mapsto(0,2e_p)$. If $[L]-[M]$ maps to zero, equality in rational @{term:def:group/group} completion permits a common rational orthogonal stabilizer. Choose an even lattice in it, add that @{term:def:lattice/lattice} to both sides, and transport the resulting @{term:def:lattice/lattices} into one rational formed space. Their intersection $P$ has finite @{term:def:index} in both. Equal determinant valuations give equal prime valuations of these indices by the index-squared formula; (**) proves equality of their classes. This proves injectivity in the @{term:def:saturation/primitive} model. Surjectivity follows by choosing even lattices for a difference of rational forms and correcting its determinant vector by a finite sum of the $\eta_p$; parity makes the correction integral.
 
-All primitive distinguished squares are also distinguished in the arbitrary-arrow model. The same invariant is defined there, and the preceding isomorphism factors through its natural surjective map on zeroth groups. Both maps must therefore be isomorphisms.
+All @{term:def:saturation/primitive} distinguished squares are also distinguished in the arbitrary-arrow model. The same invariant is defined there, and the preceding @{term:def:isomorphism-of-objects/isomorphism} factors through its natural surjective map on zeroth @{term:def:group/groups}. Both maps must therefore be @{term:def:isomorphism-of-objects/isomorphisms}.
 :::
 
-In particular lattices in one genus have the same squares class, and the two lattices of @ex:primitive-glue-discriminant-loss coincide in both integral models. The loss of their discriminant groups is not removed by restricting the arrows to primitive embeddings.
+In particular @{term:def:lattice/lattices} in one genus have the same squares class, and the two @{term:def:lattice/lattices} of @ex:primitive-glue-discriminant-loss coincide in both integral models. The loss of their discriminant groups is not removed by restricting the arrows to primitive embeddings.
 
 ::: {.question #qst:lattice-scissors-squares title="Which square relations retain embedded integral glue?"}
 
 
 Research: [research#850](https://github.com/dzackgarza/research/issues/850).
 
-The two square constructions, their index defect and their full zeroth groups are determined in @prop:lattice-squares-rationalization-index and @thm:integral-lattice-squares-k0. For a primitive embedding $S\subset L$, the inclusion $S\perp S^\perp\subset L$ can still have a nontrivial finite cokernel; retaining only its index or abstract glue group cannot recover the discriminant form by @ex:primitive-glue-discriminant-loss.
+The two square constructions, their @{term:def:index} defect and their full zeroth @{term:def:group/groups} are determined in @prop:lattice-squares-rationalization-index and @thm:integral-lattice-squares-k0. For a primitive embedding $S\subset L$, the inclusion $S\perp S^\perp\subset L$ can still have a nontrivial finite @{term:def:kernel-cokernel/cokernel}; retaining only its @{term:def:index} or abstract glue @{term:def:group/group} cannot recover the discriminant form by @ex:primitive-glue-discriminant-loss.
 
-Which square or correspondence category records the embedded isotropic discriminant subgroup compatibly with successive primitive embeddings? What are its objects, horizontal and vertical maps, distinguished squares, and pullbacks expressing common refinements? How does it compare with isotropic reduction of linking forms and with local Jordan data? Which data survive its relations and group completion? The unweighted integral square relations do not preserve the full constituent polynomial, and orthogonal-sum stabilization has the additional identifications of @prop:integral-form-monoidal-k0.
+Which square or correspondence category records the embedded isotropic discriminant subgroup compatibly with successive primitive embeddings? What are its objects, horizontal and vertical maps, distinguished squares, and pullbacks expressing common refinements? How does it compare with isotropic reduction of linking forms and with local Jordan data? Which data survive its relations and @{term:def:group/group} completion? The unweighted integral square relations do not preserve the full constituent polynomial, and orthogonal-sum stabilization has the additional identifications of @prop:integral-form-monoidal-k0.
 :::
 
 ## Jordan constituents and higher Grothendieck--Witt groups {#sec-jordan-higher-gw}
@@ -428,7 +428,7 @@ For an odd prime $p$, write a Jordan decomposition of a nondegenerate integral s
 $$
 L\cong\mathop{\perp}_{j\ge0}U_j(p^j).
 $$
-The exponent $j$ of each nonzero constituent is its @{term:not:jordan-scales}. Only finitely many unimodular constituents $U_j$ are nonzero. Put $r_j=\operatorname{rk}U_j$ and $(-1)^{e_j}=(\det U_j/p)$, with $e_j=0$ if $r_j=0$. The local isometry class is determined by $(r_j,e_j)_j$ [@CS10, Chapter 15, §7, Theorem 9]. Its orthogonal-sum group completion is
+The exponent $j$ of each nonzero constituent is its @{term:not:jordan-scales}. Only finitely many unimodular constituents $U_j$ are nonzero. Put $r_j=\operatorname{rk}U_j$ and $(-1)^{e_j}=(\det U_j/p)$, with $e_j=0$ if $r_j=0$. The local isometry class is determined by $(r_j,e_j)_j$ [@CS10, Chapter 15, §7, Theorem 9]. Its orthogonal-sum @{term:def:group/group} completion is
 $$
 \ZZ[t]\oplus\mathbf F_2[t],\qquad
 L\longmapsto(R(t),E(t))=\qty{\sum r_jt^j,\sum e_jt^j}.
@@ -452,14 +452,14 @@ $\ZZ[t]/(t-1)^2\cong\ZZ^2$, detected by rank and determinant valuation.
 
 ::: {.proof}
 
-Every local class is realized by global even rank-one summands with unit coefficients representing the two residue square classes. Thus the asserted local group completion is generated by actual global classes. The division by four is integral since $p^j\equiv1+j(p-1)\pmod4$. The first two coordinates are additive on integral squares. The third is the unit determinant square class. The last follows from the additive rational invariant
+Every local class is realized by global even rank-one summands with unit coefficients representing the two residue square classes. Thus the asserted local @{term:def:group/group} completion is generated by actual global classes. The division by four is integral since $p^j\equiv1+j(p-1)\pmod4$. The first two coordinates are additive on integral squares. The third is the unit determinant square class. The last follows from the additive rational invariant
 $$
 \operatorname{excess}_p(L)
 =R(p)-R(1)+4\sum_{j\ \mathrm{odd}}e_j\pmod8
 $$
 [@CS10, Chapter 15, §§5.1--6.2], together with additivity of $(p-1)R'(1)$. Rational square relations give the required rational isometry.
 
-To prove that these are all surviving invariants, use the primitive coordinate square $A=\ZZ a$, $B=\ZZ a+\ZZ b$, $C=\ZZ a+\ZZ c$, with ambient Gram matrix
+To prove that these are all surviving invariants, use the @{term:def:saturation/primitive} coordinate square $A=\ZZ a$, $B=\ZZ a+\ZZ b$, $C=\ZZ a+\ZZ c$, with ambient Gram matrix
 $$
 G_p=\begin{pmatrix}
 2p^2&2p&2p\\
@@ -467,13 +467,13 @@ G_p=\begin{pmatrix}
 2p&2&2(p-1)
 \end{pmatrix}.
 $$
-In the rational basis $a,b-a/p,c-a/p$ it is $\operatorname{diag}(2p^2,2(p-2),2(p-2))$, so the square is positive definite and rationally orthogonal; its coordinate modules give the primitive integral pushout. Its Jordan rank polynomials are
+In the rational basis $a,b-a/p,c-a/p$ it is $\operatorname{diag}(2p^2,2(p-2),2(p-2))$, so the square is positive definite and rationally orthogonal; its coordinate modules give the @{term:def:saturation/primitive} integral pushout. Its Jordan rank polynomials are
 $$
 R_A=t^2,\quad R_B=R_C=1+t^2,\quad R_D=1+2t.
 $$
 Indeed $B,C$ have determinant valuation two and rank one modulo $p$; $D$ has determinant $8p^2(p-2)^2$ and rank one modulo $p$, so the remaining two valuations are one each. Hence its full difference is $h=(-(t-1)^2,F)$ for a sign polynomial $F$.
 
-Scaling the square by $p^m$ gives $t^mh$. Scaling it by a nonsquare unit changes $(R,E)$ to $(R,E+\bar R)$; subtracting gives $(0,1+t^2)$, and all its shifts. Every element in the kernel of the displayed quotient map has $R=(t-1)^2g$. Subtract shifts of $h$ to reduce it to $(0,E')$. The remaining conditions say that the sums of the even and odd coefficients of $E'$ both vanish, exactly divisibility by $1+t^2$. The shifts just constructed therefore generate the full kernel. The quotient map is onto using $(1,0),(t-1,0),(0,1),(0,t)$. For ranks alone the same square and its shifts generate $(t-1)^2\ZZ[t]$, while rank and determinant valuation show no larger relation subgroup is possible.
+Scaling the square by $p^m$ gives $t^mh$. Scaling it by a nonsquare unit changes $(R,E)$ to $(R,E+\bar R)$; subtracting gives $(0,1+t^2)$, and all its shifts. Every element in the @{term:def:kernel-cokernel} of the displayed quotient map has $R=(t-1)^2g$. Subtract shifts of $h$ to reduce it to $(0,E')$. The remaining conditions say that the sums of the even and odd coefficients of $E'$ both vanish, exactly divisibility by $1+t^2$. The shifts just constructed therefore generate the full @{term:def:kernel-cokernel}. The quotient map is onto using $(1,0),(t-1,0),(0,1),(0,t)$. For ranks alone the same square and its shifts generate $(t-1)^2\ZZ[t]$, while rank and determinant valuation show no larger relation subgroup is possible.
 :::
 
 ::: {.example #ex:dyadic-jordan-symbol-isometry title="A scale-wise constituent polynomial is not invariant at two"}
@@ -500,7 +500,7 @@ It is detected by rank, exact determinant valuation, the unit determinant modulo
 ::: {.proof}
 
 Write $H=U$, $V_2=\qty{\begin{smallmatrix}2&1\\1&2\end{smallmatrix}}$ and
-$x_{j,u}=[\langle2^ju\rangle]$, $x_j=x_{j,1}$, for $j\ge1$ and $u=1,3,5,7$ modulo eight. Dyadic block decomposition and adjoining an odd rank-one block to diagonalize a positive-scale even unimodular block show that $[H],[V_2],x_{j,u}$ generate the local group completion [@AGM20, Lemmas 3.1 and 4.1].
+$x_{j,u}=[\langle2^ju\rangle]$, $x_j=x_{j,1}$, for $j\ge1$ and $u=1,3,5,7$ modulo eight. Dyadic block decomposition and adjoining an odd rank-one block to diagonalize a positive-scale even unimodular block show that $[H],[V_2],x_{j,u}$ generate the local @{term:def:group/group} completion [@AGM20, Lemmas 3.1 and 4.1].
 
 Put $a_j=x_{j,3}-x_j$, $b_j=x_{j,5}-x_j$, $c_j=x_{j,7}-x_j$. Splitting the unit vector $e+2f$ in $\langle u,v\rangle$ gives the unit classes $u+4,v+4$ modulo eight, hence $2b_j=0$ and $c_j=a_j+b_j$. Unimodular classification gives $\langle1,1,1,1\rangle\cong\langle3,3,3,3\rangle$ (equal rank, type, determinant and oddity), so $4a_j=0$. The integral dyadic basis
 $$
@@ -513,7 +513,7 @@ a_{j+1}=-a_j,\qquad b_{j+1}=b_j+2a_j.
 $$
 Thus all unit differences are generated by $a=a_1$, $b=b_1$, with $4a=2b=0$.
 
-Use the primitive coordinate squares with ambient matrices
+Use the @{term:def:saturation/primitive} coordinate squares with ambient matrices
 $$
 G_1=\begin{pmatrix}4&2&2\\2&2&1\\2&1&2\end{pmatrix},
 \qquad
@@ -545,23 +545,23 @@ $$
 $$
 Thus $6i=0\pmod8$ forces the coefficient of $a$ to vanish modulo four, and $5^j=1\pmod8$ forces that of $b$ to vanish modulo two. The surjection is injective.
 
-For the rank-only assertion, the realizable rank-polynomial group is
+For the rank-only assertion, the realizable rank-polynomial @{term:def:group/group} is
 $P_2=2\ZZ\oplus t\ZZ[t]$: the scale-zero constituent of an even lattice is even unimodular. The relations just displayed and their shifts generate
-$(t-1)^2P_2$, exactly the kernel of $f\mapsto(f(1),f'(1))$. This map is onto using $2t-t^2$ and $t^2-t$. Types add no further group-valued invariant: adding an odd rank-one constituent at every occupied positive scale makes both lattices with a fixed rank polynomial type I at those scales; scale zero is already type II. Cancellation in the target group therefore removes dependence on type. Every square used here has primitive arrows, whereas the detecting invariants hold for all integral squares, proving the assertion for both conventions.
+$(t-1)^2P_2$, exactly the @{term:def:kernel-cokernel} of $f\mapsto(f(1),f'(1))$. This map is onto using $2t-t^2$ and $t^2-t$. Types add no further group-valued invariant: adding an odd rank-one constituent at every occupied positive scale makes both @{term:def:lattice/lattices} with a fixed rank polynomial type I at those scales; scale zero is already type II. Cancellation in the target @{term:def:group/group} therefore removes dependence on type. Every square used here has @{term:def:saturation/primitive} arrows, whereas the detecting invariants hold for all integral squares, proving the assertion for both conventions.
 :::
 
 ### A canonical graded functor and a finite-congruence higher theorem
 
 ::: {.definition #def:orthogonal-sum-spectrum title="The orthogonal-sum group-completion spectrum" defines="$E^\perp(\mathcal C)$; orthogonal-sum group-completion spectrum"}
 
-For a symmetric monoidal isometry groupoid $\mathcal C$, let @{term:def:orthogonal-sum-spectrum} be the connective spectrum associated to the group completion of the $E_\infty$-space $B\mathcal C$ under orthogonal sum.
+For a symmetric monoidal isometry groupoid $\mathcal C$, let @{term:def:orthogonal-sum-spectrum} be the connective spectrum associated to the @{term:def:group/group} completion of the $E_\infty$-space $B\mathcal C$ under orthogonal sum.
 :::
 
 For odd $p$, let $\mathcal C$ be the groupoid of finite free $\ZZ_p$-modules with integral symmetric form nonsingular over $\QQ_p$ and all integral isometries. Let $\mathcal D$ be the groupoid of finite-support sequences of nondegenerate symmetric $\mathbf F_p$-spaces, with componentwise isometries.
 
 ::: {.proposition #prop:canonical-jordan-graded-functor title="Intrinsic Jordan graded spaces and the exact congruence kernels"}
 
-The intrinsic graded spaces are those of Simon Brandhorst and Davide Cesare Veniani, [*Hensel lifting algorithms for quadratic forms*, arXiv:2303.11981v2, Definition 5.2 and Remark 5.3, p. 20](https://arxiv.org/pdf/2303.11981v2#page=20). In their notation $H_i=(p^iL^\vee\cap L)+pL=L(i)+pL$ and $\rho_i(L)=H_i/H_{i+1}=V_i$. Their Proposition 5.4 establishes surjectivity of the graded orthogonal action; the congruence filtration on pp. 23–24 gives the finite $p$-group kernels below. We use these constructions in the symmetric monoidal groupoid setting.
+The intrinsic graded spaces are those of Simon Brandhorst and Davide Cesare Veniani, [*Hensel lifting algorithms for quadratic forms*, arXiv:2303.11981v2, Definition 5.2 and Remark 5.3, p. 20](https://arxiv.org/pdf/2303.11981v2#page=20). In their notation $H_i=(p^iL^\vee\cap L)+pL=L(i)+pL$ and $\rho_i(L)=H_i/H_{i+1}=V_i$. Their Proposition 5.4 establishes surjectivity of the graded orthogonal action; the congruence filtration on pp. 23–24 gives the finite $p$-group @{term:def:kernel-cokernel/kernels} below. We use these constructions in the symmetric monoidal groupoid setting.
 
 The formulas
 $$
@@ -596,9 +596,9 @@ Thus the forms are nonsingular. The construction uses only the pairing, so is na
 The lifting argument is the odd-prime unimodular Hensel correction of Brandhorst–Veniani, [Algorithm 1 and its proof, pp. 13–14](https://arxiv.org/pdf/2303.11981v2#page=13), here written with column vectors and a one-step precision increase. Every residue isometry of a unimodular Gram matrix lifts integrally. Indeed, if $P_m^{\mathsf T}AP_m=A+p^mE$, replace $P_m$ by $P_m(I+p^mX)$ with
 $X=-\tfrac12A^{-1}E\bmod p$; this corrects the error modulo $p^{m+1}$. The compatible corrections converge in $\ZZ_p$. Apply this blockwise in a chosen Jordan decomposition to prove surjectivity on automorphism groups.
 
-The following is the odd-prime specialization of the congruence filtration of Brandhorst–Veniani, [pp. 23–24](https://arxiv.org/pdf/2303.11981v2#page=23): their $K_0$ is the kernel of the graded action and their $K_n$ the kernel of reduction modulo $p^n$, so $N_n(L)=K_0/K_n$.
+The following is the odd-prime specialization of the congruence filtration of Brandhorst–Veniani, [pp. 23–24](https://arxiv.org/pdf/2303.11981v2#page=23): their $K_0$ is the @{term:def:kernel-cokernel} of the graded action and their $K_n$ the @{term:def:kernel-cokernel} of reduction modulo $p^n$, so $N_n(L)=K_0/K_n$.
 
-At level one, an isometry in the kernel preserves $F_\bullet$ and acts identically on every graded quotient. In a filtration-adapted basis it belongs to a finite unitriangular $p$-group. For general $n$, the kernel of $GL(L/p^nL)\to GL(L/pL)$ has a filtration by additive matrix groups over $\mathbf F_p$. Combining the two observations gives the asserted finite $p$-kernel. The full integral kernel is their inverse limit as a profinite group, because the integral isometry group is closed in $GL(L)$.
+At level one, an isometry in the @{term:def:kernel-cokernel} preserves $F_\bullet$ and acts identically on every graded quotient. In a filtration-adapted basis it belongs to a finite unitriangular $p$-group. For general $n$, the @{term:def:kernel-cokernel} of $GL(L/p^nL)\to GL(L/pL)$ has a filtration by additive matrix @{term:def:group/groups} over $\mathbf F_p$. Combining the two observations gives the asserted finite $p$-kernel. The full integral @{term:def:kernel-cokernel} is their inverse limit as a profinite @{term:def:group/group}, because the integral isometry @{term:def:group/group} is closed in $GL(L)$.
 :::
 
 ::: {.example #ex:jordan-summands-not-functorial title="An isometry moves every choice of a Jordan complement"}
@@ -613,7 +613,7 @@ It is trivial on the two graded forms but sends the line spanned by $e_1+ce_2$ m
 
 ::: {.theorem #thm:jordan-finite-congruence-higher title="All degrees away from $p$ for each finite congruence model"}
 
-Let $\mathcal C_n$ have the same objects as $\mathcal C$ and morphisms given by reductions modulo $p^n$ of actual isometries. For every $n\ge1$,
+Let $\mathcal C_n$ have the same objects as $\mathcal C$ and @{term:def:cells/morphisms} given by reductions modulo $p^n$ of actual isometries. For every $n\ge1$,
 $$
 E^\perp(\mathcal C_n)[1/p]\simeq
 \bigoplus_{i\ge0}
@@ -627,7 +627,7 @@ The localization inverts multiplication by $p$; it is not $p$-completion.
 Apply the finite-kernel result of Brandhorst–Veniani in @prop:canonical-jordan-graded-functor to the group-completion comparison. On each component, @prop:canonical-jordan-graded-functor gives
 $BN_n\to BG_n\to B\prod_iO(V_i)$. For a finite $p$-group, positive-degree homology over $\ZZ[1/p]$ vanishes: averaging by $|N_n|^{-1}\sum_{g\in N_n}g$ splits the augmentation, making the trivial group-ring module projective. The group-extension homology spectral sequence therefore shows that $BJ_n$ is a $\ZZ[1/p]$-homology equivalence. It is also a bijection on components.
 
-The group-completion theorem localizes homology at the component monoid; its centrality condition holds for symmetric monoidal groupoids [@MS76, Proposition 1]. Thus the group-completed spaces still have the same $\ZZ[1/p]$-homology. Their iterated bar deloopings do as well, by Künneth and the realization spectral sequence. The associated connective spectra therefore have identical stable ordinary homology after inverting $p$. A nonzero connective cofiber would have a first nonzero homotopy group, detected by stable Hurewicz in that degree, a contradiction. This proves the equivalence with $E^\perp(\mathcal D)[1/p]$. Finally $\mathcal D$ is the filtered union of finite products of the residue-form groupoid. Group completion commutes with these filtered colimits and finite products, giving the displayed coproduct of spectra.
+The group-completion theorem localizes homology at the component monoid; its centrality condition holds for symmetric monoidal groupoids [@MS76, Proposition 1]. Thus the group-completed spaces still have the same $\ZZ[1/p]$-homology. Their iterated bar deloopings do as well, by Künneth and the realization spectral sequence. The associated connective spectra therefore have identical stable ordinary homology after inverting $p$. A nonzero connective cofiber would have a first nonzero homotopy group, detected by stable Hurewicz in that degree, a contradiction. This proves the equivalence with $E^\perp(\mathcal D)[1/p]$. Finally $\mathcal D$ is the filtered union of finite products of the residue-form groupoid. @{term:def:group/initial-group} completion commutes with these filtered colimits and finite products, giving the displayed coproduct of spectra.
 :::
 
 ::: {.question #qst:jordan-higher-gw title="The integral higher comparison beyond finite congruence quotients"}
@@ -635,16 +635,16 @@ The group-completion theorem localizes homology at the component monoid; its cen
 
 Research: [research#850](https://github.com/dzackgarza/research/issues/850).
 
-The canonical functor, its exact finite kernels and the all-degrees comparison after inverting $p$ at each finite congruence level are proved in @prop:canonical-jordan-graded-functor and @thm:jordan-finite-congruence-higher. The full constituent polynomial is $\pi_0E^\perp(\mathcal C)$, whereas imposing the integral square relations gives the smaller quotient in @thm:odd-jordan-square-quotient.
+The canonical functor, its exact finite @{term:def:kernel-cokernel/kernels} and the all-degrees comparison after inverting $p$ at each finite congruence level are proved in @prop:canonical-jordan-graded-functor and @thm:jordan-finite-congruence-higher. The full constituent polynomial is $\pi_0E^\perp(\mathcal C)$, whereas imposing the integral square relations gives the smaller quotient in @thm:odd-jordan-square-quotient.
 
-What are the positive-degree groups of $E^\perp(\mathcal C)$ when integral isometry groups are treated as discrete? How do they compare with full unimodular $\ZZ_p$ Grothendieck--Witt spectra indexed by scale? What is the $p$-primary congruence contribution? Does a valuation filtration split, or does it have nontrivial extension data? Does group completion commute with the inverse limit of the finite congruence groupoids? The underlying discrete inverse-limit group need not satisfy the finite-group homology argument. How do the moving-summand isometries of @ex:jordan-summands-not-functorial affect a splitting, and how do the relations of a square category or a category retaining embedded glue affect the comparison?
+What are the positive-degree @{term:def:group/groups} of $E^\perp(\mathcal C)$ when integral isometry @{term:def:group/groups} are treated as discrete? How do they compare with full unimodular $\ZZ_p$ Grothendieck--Witt spectra indexed by scale? What is the $p$-primary congruence contribution? Does a valuation filtration split, or does it have nontrivial extension data? Does @{term:def:group/group} completion commute with the inverse limit of the finite congruence groupoids? The underlying discrete inverse-limit @{term:def:group/group} need not satisfy the finite-group homology argument. How do the moving-summand isometries of @ex:jordan-summands-not-functorial affect a splitting, and how do the relations of a square category or a category retaining embedded glue affect the comparison?
 :::
 
 ### Orthogonal-sum group completion over the integers
 
 ::: {.proposition #prop:integral-form-monoidal-k0 title="The exact integral orthogonal-sum group completion"}
 
-Let $\mathcal M_{\rm ev}$ be the monoid of isometry classes of nondegenerate even integral lattices of arbitrary signature, and $\mathcal Q_{\rm fin}$ the monoid of nondegenerate finite homogeneous quadratic forms with values in $\QQ/2\ZZ$. Write $\mathcal Q_{\rm fin}^{\rm gp}$ for its monoidal group completion and $\operatorname{Br}$ for the additive Brown invariant. There is a canonical isomorphism
+Let $\mathcal M_{\rm ev}$ be the monoid of isometry classes of nondegenerate even integral @{term:def:lattice/lattices} of arbitrary signature, and $\mathcal Q_{\rm fin}$ the monoid of nondegenerate finite homogeneous quadratic forms with values in $\QQ/2\ZZ$. Write $\mathcal Q_{\rm fin}^{\rm gp}$ for its monoidal @{term:def:group/group} completion and $\operatorname{Br}$ for the additive Brown invariant. There is a canonical @{term:def:isomorphism-of-objects/isomorphism}
 $$
 \mathcal M_{\rm ev}^{\rm gp}\cong
 \{(a,b,d)\in\ZZ^2\times\mathcal Q_{\rm fin}^{\rm gp}:
@@ -652,15 +652,15 @@ a-b\equiv\operatorname{Br}(d)\pmod8\},
 $$
 sending $L$ to $(n_+(L),n_-(L),[q_L])$.
 
-This computes $\pi_0$ of the integral orthogonal-sum spectrum before imposing nonsplit square relations. Equality of the discriminant forms after group completion suffices; equality of the actual discriminant forms is not necessary.
+This computes $\pi_0$ of the integral orthogonal-sum spectrum before imposing nonsplit square relations. Equality of the discriminant forms after @{term:def:group/group} completion suffices; equality of the actual discriminant forms is not necessary.
 :::
 
 ::: {.proof}
 
-Additivity and the signature congruence make the map well-defined. For injectivity, suppose $L,M$ have equal ordered signatures and $[q_L]=[q_M]$ in $\mathcal Q_{\rm fin}^{\rm gp}$. By the definition of monoid group completion, some finite form $q$ satisfies $q_L\perp q\cong q_M\perp q$. Realize $q$ by an even integral lattice $N$: choose a sufficiently large nonnegative signature with difference $\operatorname{Br}(q)$ modulo eight and apply Nikulin's existence Corollary 1.10.2. Then @lem:even-genus-hyperbolic-stability gives
-$L\perp N\perp U\cong M\perp N\perp U$, proving equality in the group completion.
+Additivity and the signature congruence make the map well-defined. For injectivity, suppose $L,M$ have equal ordered signatures and $[q_L]=[q_M]$ in $\mathcal Q_{\rm fin}^{\rm gp}$. By the definition of monoid @{term:def:group/group} completion, some finite form $q$ satisfies $q_L\perp q\cong q_M\perp q$. Realize $q$ by an even integral @{term:def:lattice/lattice} $N$: choose a sufficiently large nonnegative signature with difference $\operatorname{Br}(q)$ modulo eight and apply Nikulin's existence Corollary 1.10.2. Then @lem:even-genus-hyperbolic-stability gives
+$L\perp N\perp U\cong M\perp N\perp U$, proving equality in the @{term:def:group/group} completion.
 
-For surjectivity write $d=[q_1]-[q_2]$. Choose $s_+,s_-\ge0$ with difference $\operatorname{Br}(q_2)$ modulo eight, then increase both enough that $(s_++a,s_-+b)$ is nonnegative and both total ranks exceed the lengths of the corresponding finite forms. The displayed congruence supplies the condition for $q_1$. The same existence theorem gives lattices of these two signatures and discriminant forms; their difference maps to $(a,b,d)$. The required signature congruence and existence statements are [@Nik80, Thm. 1.3.3 and Cor. 1.10.2].
+For surjectivity write $d=[q_1]-[q_2]$. Choose $s_+,s_-\ge0$ with difference $\operatorname{Br}(q_2)$ modulo eight, then increase both enough that $(s_++a,s_-+b)$ is nonnegative and both total ranks exceed the lengths of the corresponding finite forms. The displayed congruence supplies the condition for $q_1$. The same existence theorem gives @{term:def:lattice/lattices} of these two signatures and discriminant forms; their difference maps to $(a,b,d)$. The required signature congruence and existence statements are [@Nik80, Thm. 1.3.3 and Cor. 1.10.2].
 :::
 
 ::: {.example #ex:integral-form-group-completion-loses-genus title="Even local genera can merge under orthogonal-sum stabilization"}
@@ -687,19 +687,19 @@ R \arrow[r] \arrow[d] \arrow[dr,phantom,very near start,"\lrcorner"] & \widehat 
 K \arrow[r] & \mathbb A_{K,f}
 \end{tikzcd}
 
-is a pullback of commutative rings (@def:pullback-square). Indeed an element of $K$ is integral at every finite place exactly when it lies in $R$. For an integral lattice $L$ whose pairing is nonsingular over $K$, put $V=L\otimes_R K$ and $\widehat L=L\otimes_R\widehat R$. Write $G$ for the orthogonal group of $V$ over $K$. By @{term:cons:adelic-gluing-genus}, each $g\in G(\mathbb A_{K,f})$ gives the integral lattice
+is a pullback of commutative rings (@def:pullback-square). Indeed an element of $K$ is integral at every finite place exactly when it lies in $R$. For an integral @{term:def:lattice/lattice} $L$ whose pairing is nonsingular over $K$, put $V=L\otimes_R K$ and $\widehat L=L\otimes_R\widehat R$. Write $G$ for the orthogonal group of $V$ over $K$. By @{term:cons:adelic-gluing-genus}, each $g\in G(\mathbb A_{K,f})$ gives the integral @{term:def:lattice/lattice}
 $$
 L_g=V\cap g\widehat L\ \subset V\otimes_K\mathbb A_{K,f}.
 $$
 Its completion is $g\widehat L$. To see this, choose $0\ne a\in R$ such that $a\widehat L\subset g\widehat L\subset a^{-1}\widehat L$. The finite module $a^{-1}L/aL$ is the product of its localizations at the primes dividing $a$. The submodule specified by $g\widehat L/a\widehat L$ therefore lifts uniquely between $aL$ and $a^{-1}L$. This lift is $L_g$.
 
-A change of integral frames multiplies $g$ on the right by $\Orth(\widehat L)$. A rational isometry multiplies it on the left by an element of $G(K)$. Conversely, an integral isometry between two glued lattices extends over $K$ and identifies their completions. Thus the isometry classes in the genus in $V$ are the double cosets
+A change of integral frames multiplies $g$ on the right by $\Orth(\widehat L)$. A rational isometry multiplies it on the left by an element of $G(K)$. Conversely, an integral isometry between two glued @{term:def:lattice/lattices} extends over $K$ and identifies their completions. Thus the isometry classes in the genus in $V$ are the double cosets
 $$
 G(K)\backslash G(\mathbb A_{K,f})/\Orth(\widehat L),
 \qquad
 \Orth(L_g)=G(K)\cap g\Orth(\widehat L)g^{-1}.
 $$
-These double cosets describe precisely the classes of @def:genus whose fraction-field pairing is isometric to $V$: the converse follows by identifying the rational spaces, using the local integral isometries at the finitely many places where the lattices differ, and using the identity elsewhere. For nonsingular symmetric pairings the local isometries at all places imply the rational isometry by Hasse--Minkowski, as in @def:spinor-genus-partition, so in that case their number is the @{term:def:genus/class-number}. When this @{term:def:genus/class-set} is finite and its stabilizers are finite, their reciprocal orders sum to the mass (@def:mass). For instance $E_8^{\perp2}$ and $D_{16}^+$ are different global classes with the same local isometry types (@ex:rank16-genus-spinor-partition).
+These double cosets describe precisely the classes of @def:genus whose fraction-field pairing is isometric to $V$: the converse follows by identifying the rational spaces, using the local integral isometries at the finitely many places where the @{term:def:lattice/lattices} differ, and using the identity elsewhere. For nonsingular symmetric pairings the local isometries at all places imply the rational isometry by Hasse--Minkowski, as in @def:spinor-genus-partition, so in that case their number is the @{term:def:genus/class-number}. When this @{term:def:genus/class-set} is finite and its stabilizers are finite, their reciprocal orders sum to the mass (@def:mass). For instance $E_8^{\perp2}$ and $D_{16}^+$ are different global classes with the same local isometry types (@ex:rank16-genus-spinor-partition).
 :::
 
 ::: {.definition #def:adelic-form-groupoids title="Adelic form groupoids" defines="$\mathcal F(C)$; adelic form groupoids"}
@@ -717,14 +717,14 @@ $$
 \mathcal F(R)\simeq
 \mathcal F(K)\times^h_{\mathcal F(A)}\mathcal F(B).
 $$
-It gives a homotopy pullback on classifying spaces. A common-rank family of local integral nonsingular forms belongs to the $B$-corner precisely when it is unimodular at almost every finite place. For the descended lattice, the actual discriminant module and its linking pairing are the direct sums of their local primary counterparts.
+It gives a homotopy pullback on classifying spaces. A common-rank family of local integral nonsingular forms belongs to the $B$-corner precisely when it is unimodular at almost every finite place. For the descended @{term:def:lattice/lattice}, the actual discriminant module and its linking pairing are the direct sums of their local primary counterparts.
 :::
 
 ::: {.proof}
 
-An object on the right consists of a rational formed space $V$, a formed finite projective $B$-module $P$, and an adelic isometry $\alpha:P_A\to V_A$. The module $P$ is free of rank $\dim_KV$: present it by an idempotent in $M_m(B)$, choose bases for its image and complementary image at each place, and take the product of those invertible local matrices. The adelic identification forces the same image rank everywhere.
+An object on the right consists of a rational formed space $V$, a formed finite projective $B$-module $P$, and an adelic isometry $\alpha:P_A\to V_A$. The module $P$ is free of rank $\dim_KV$: present it by an idempotent in $M_m(B)$, choose bases for its @{term:def:codomain-of-a-map/image} and complementary @{term:def:codomain-of-a-map/image} at each place, and take the product of those invertible local matrices. The adelic identification forces the same @{term:def:codomain-of-a-map/image} rank everywhere.
 
-Choose a full reference lattice $L_0\subset V$. Clearing the denominators of matrices of $\alpha$ and $\alpha^{-1}$ gives $0\ne a\in R$ with
+Choose a full reference @{term:def:lattice/lattice} $L_0\subset V$. Clearing the denominators of matrices of $\alpha$ and $\alpha^{-1}$ gives $0\ne a\in R$ with
 $$
 a\widehat L_0\subset\alpha P\subset a^{-1}\widehat L_0.
 $$
@@ -732,13 +732,13 @@ The finite module $a^{-1}L_0/aL_0$ is the product of its local primary modules a
 $$
 L=V\cap\alpha P.
 $$
-It is a finite torsion-free module over the Dedekind ring $R$, hence projective, with generic fiber $V$ and completion $\alpha P$. Pairing values belong to $K\cap B=R$; for evenness apply the same statement to $b(x,x)/2$. The rational adjoint is invertible.
+It is a finite torsion-free module over the Dedekind ring $R$, hence projective, with generic @{term:def:base-scheme/fiber} $V$ and completion $\alpha P$. Pairing values belong to $K\cap B=R$; for evenness apply the same statement to $b(x,x)/2$. The rational adjoint is invertible.
 
-A compatible rational and integral-adelic isometry preserves these intersections, and its inverse does also. Conversely an integral isometry extends uniquely to the compatible pair. The construction recovers every original lattice and commutes with orthogonal sums. This proves the equivalence on objects and all morphisms.
+A compatible rational and integral-adelic isometry preserves these intersections, and its inverse does also. Conversely an integral isometry extends uniquely to the compatible pair. The construction recovers every original @{term:def:lattice/lattice} and commutes with orthogonal sums. This proves the equivalence on objects and all @{term:def:cells/morphisms}.
 
 For a common-rank local family with Gram matrix in $M_n(B)$, its inverse belongs to $M_n(A)$ exactly when the local inverse is integral almost everywhere. This is equivalent to local unimodularity almost everywhere. For example, the family $\langle p\rangle$ at every rational prime is nonsingular at each $\QQ_p$, but its inverse tuple $(1/p)_p$ is not an adele, so it is not an object of the required $B$-corner.
 
-Finally the cokernel of $L\to L^\vee$ is finite torsion. Duals of finite projectives commute with completion, so its localizations are the local discriminant modules. Its description as $L^\#/L$ identifies the pairings. The value-module isomorphism
+Finally the @{term:def:kernel-cokernel/cokernel} of $L\to L^\vee$ is finite torsion. Duals of finite projectives commute with completion, so its localizations are the local discriminant modules. Its description as $L^\#/L$ identifies the pairings. The value-module @{term:def:isomorphism-of-objects/isomorphism}
 $$
 K/R\cong\bigoplus_{v<\infty}K_v/R_v
 $$
@@ -761,25 +761,25 @@ For either the even or unrestricted symmetric convention:
    \pi_0P_E=\pi_0E(K)\times_{\pi_0E(A)}\pi_0E(B),
    $$
    and $\pi_0E(R)\to\pi_0P_E$ is surjective.
-3. For $R=\ZZ$, that comparison is an isomorphism.
+3. For $R=\ZZ$, that comparison is an @{term:def:isomorphism-of-objects/isomorphism}.
 :::
 
 ::: {.proof}
 
-**Integralization and loops.** Every formed finite projective over $A$ has a formed $B$-lattice. Present the module by an idempotent in $M_m(A)$. Outside finitely many places the idempotent, pairing and inverse pairing are integral, giving unimodular local lattices. At the other places choose full lattices in the local formed spaces. Their product is finite projective over $B$: the bounded local ranks define a diagonal idempotent in $M_m(B)$. A single nonzero scalar in $R$ clears the finitely many pairing denominators; an additional factor of two enforces evenness. This proves surjectivity on components.
+**Integralization and loops.** Every formed finite projective over $A$ has a formed $B$-lattice. Present the module by an idempotent in $M_m(A)$. Outside finitely many places the idempotent, pairing and inverse pairing are integral, giving unimodular local @{term:def:lattice/lattices}. At the other places choose full @{term:def:lattice/lattices} in the local formed spaces. Their product is finite projective over $B$: the bounded local ranks define a diagonal idempotent in $M_m(B)$. A single nonzero scalar in $R$ clears the finitely many pairing denominators; an additional factor of two enforces evenness. This proves surjectivity on components.
 
 An adelic isometry $g$ is a product of a uniformly bounded number of involutive adelic isometries, each integral outside a finite set. To see this, at a good place of odd residue characteristic use a vector $e$ of unit norm in the unimodular lattice and put $w=g(e)$. Since
 $$
 (w-e)^2+(w+e)^2=4e^2
 $$
-is a unit, reflection in $w-e$, or reflection in $w+e$ followed by reflection in $e$, sends $w$ to $e$ integrally. Restrict to $e^\perp$ and induct. At the finitely many other places use the same argument over the field, choosing nonzero norms. At most $2m$ reflections suffice; pad with identities and assemble the factors across places. Each factor is an adelic involution.
+is a unit, reflection in $w-e$, or reflection in $w+e$ followed by reflection in $e$, sends $w$ to $e$ integrally. Restrict to $e^\perp$ and induct. At the finitely many other places use the same argument over the field, choosing nonzero norms. At most $2m$ reflections suffice; pad with identities and assemble the factors across places. Each factor is an adelic @{term:def:endomorphism-monoid/involution}.
 
-Each such involution $h$ preserves a $B$-lattice: start with $Q$ and take $Q+hQ$, which differs from it at only finitely many places. Scale it to make the pairing integral and, if required, even. No common lattice for all involutions or for $g$ itself is asserted. The group-completion homology theorem says that degree-one homology is generated by translated automorphism classes of actual objects: before completion the space is a disjoint union of classifying spaces, and completion localizes at its components. The identity component is an infinite loop space, so its $\pi_1$ is abelian and equals $H_1$. A product of automorphisms gives the sum of its loop classes. The involution factorization therefore lifts every generator of $\pi_1E(A)$ to $\pi_1E(B)$. The homology theorem used here is [@MS76, Proposition 1].
+Each such @{term:def:endomorphism-monoid/involution} $h$ preserves a $B$-lattice: start with $Q$ and take $Q+hQ$, which differs from it at only finitely many places. Scale it to make the pairing integral and, if required, even. No common @{term:def:lattice/lattice} for all @{term:def:endomorphism-monoid/involutions} or for $g$ itself is asserted. The group-completion homology theorem says that degree-one homology is generated by translated automorphism classes of actual objects: before completion the space is a disjoint union of classifying spaces, and completion localizes at its components. The identity component is an infinite loop space, so its $\pi_1$ is abelian and equals $H_1$. A product of automorphisms gives the sum of its loop classes. The @{term:def:endomorphism-monoid/involution} factorization therefore lifts every generator of $\pi_1E(A)$ to $\pi_1E(B)$. The homology theorem used here is [@MS76, Proposition 1].
 
 The fiber sequence
 $P_E\to E(K)\oplus E(B)\to E(A)$ now proves connectivity and the stated formula for $\pi_0P_E$.
 
-**Surjectivity from the number ring.** Let $x=[V]-[W]$ and $y=[Q]-[T]$ have equal images over $A$. For a formed projective $T$ over $B$, choose a complement of local ranks $n-\operatorname{rk}T_v$, with Gram matrix $2I$ on each local summand. It is finite projective and nonsingular after localization. Thus $T'=T\perp C$ has constant rank and is free over $B$. Its generic extension satisfies
+**Surjectivity from the number ring.** Let $x=[V]-[W]$ and $y=[Q]-[T]$ have equal @{term:def:codomain-of-a-map/images} over $A$. For a formed projective $T$ over $B$, choose a complement of local ranks $n-\operatorname{rk}T_v$, with Gram matrix $2I$ on each local summand. It is finite projective and nonsingular after localization. Thus $T'=T\perp C$ has constant rank and is free over $B$. Its generic extension satisfies
 $$
 T'_A\perp(-T'_A)\cong H_A^n,
 $$
@@ -787,9 +787,9 @@ by the complementary diagonal and antidiagonal isotropic summands; two is invert
 
 First add $C$ and then $-T'$ to both numerator and denominator of $y$. Its denominator is now hyperbolic over $A$. Add $-W$ to both terms of $x$ and add hyperbolic planes to both terms on whichever side has smaller denominator rank. The denominators now match by an actual adelic isometry. Equality of the two virtual numerator classes implies an actual common formed $A$-stabilizer $Z$. Enlarge it by the preceding device to a hyperbolic formed space, so the same stabilizer is available over both $K$ and $B$. After adding it to both numerators and denominators, there are actual adelic identifications of both pairs. Apply @thm:adelic-form-groupoid-descent separately to these two pairs. The difference of their descended $R$-lattices maps to $(x,y)$.
 
-**Injectivity over $\ZZ$.** If $[L]-[M]$ maps to zero, its rational vanishing gives equal ordered real signatures. Its vanishing over $B$ gives an actual formed $B$-stabilizer $T$ with $L_B\perp T\cong M_B\perp T$. Enlarge $T$ to a formed $T''$ whose generic extension is hyperbolic, and descend the compatible rational hyperbolic space and $T''$ to a global lattice $N$. Then $L\perp N$ and $M\perp N$ are in the same genus.
+**Injectivity over $\ZZ$.** If $[L]-[M]$ maps to zero, its rational vanishing gives equal ordered real signatures. Its vanishing over $B$ gives an actual formed $B$-stabilizer $T$ with $L_B\perp T\cong M_B\perp T$. Enlarge $T$ to a formed $T''$ whose generic extension is hyperbolic, and descend the compatible rational hyperbolic space and $T''$ to a global @{term:def:lattice/lattice} $N$. Then $L\perp N$ and $M\perp N$ are in the same genus.
 
-In the even convention, adding $U$ gives an integral isometry by @lem:even-genus-hyperbolic-stability. In the unrestricted symmetric convention, add $\langle1\rangle\perp U$ to both. They become odd indefinite, with rank at least two greater than each odd-primary discriminant length and at least three greater than the dyadic length. [@Nik80, Thm. 1.16.10, p. 132] gives uniqueness in that genus, hence an integral isometry. Cancelling the common summands in group completion proves injectivity in both conventions.
+In the even convention, adding $U$ gives an integral isometry by @lem:even-genus-hyperbolic-stability. In the unrestricted symmetric convention, add $\langle1\rangle\perp U$ to both. They become odd indefinite, with rank at least two greater than each odd-primary discriminant length and at least three greater than the dyadic length. [@Nik80, Thm. 1.16.10, p. 132] gives uniqueness in that genus, hence an integral isometry. Cancelling the common summands in @{term:def:group/group} completion proves injectivity in both conventions.
 :::
 
 ::: {.question #qst:adelic-descent-nonunimodular-forms title="Higher adelic descent for a specified non-unimodular form spectrum"}
@@ -803,7 +803,7 @@ Is
 $$
 E(R)\longrightarrow E(K)\times^h_{E(\mathbb A_{K,f})}E(\widehat R)
 $$
-an equivalence in positive degrees for the even or unrestricted symmetric groupoid model of @def:adelic-form-groupoids? Is it injective on $\pi_0$ over general number rings? What are the higher connecting maps, beginning with $\pi_2E(\mathbb A_{K,f})$? For a square or form spectrum with additional data and relations, when does group completion preserve the adelic pullback?
+an equivalence in positive degrees for the even or unrestricted symmetric groupoid model of @def:adelic-form-groupoids? Is it injective on $\pi_0$ over general number rings? What are the higher connecting maps, beginning with $\pi_2E(\mathbb A_{K,f})$? For a square or form spectrum with additional data and relations, when does @{term:def:group/group} completion preserve the adelic pullback?
 
 The individual genus classes and stabilizers of @cons:adelic-gluing-genus are retained by its groupoid. Their separate mass contributions cannot be recovered from the group-completed component alone: @prop:integral-form-monoidal-k0 and @ex:integral-form-group-completion-loses-genus give the precise failure already over $\ZZ$. How does a higher or enriched form construction compare with that groupoid and its stabilizers?
 :::
@@ -829,7 +829,7 @@ Hence only finitely many $\Orth(L)$-orbits of @{term:def:primitive-embedding/pri
 
 ::: {.proposition #prop:fixed-norm-orbit-finiteness title="Finiteness of fixed-square vector orbits"}
 
-Let $L$ be a nondegenerate integral lattice and let $n\in\bZ$.
+Let $L$ be a nondegenerate integral @{term:def:lattice/lattice} and let $n\in\bZ$.
 There are finitely many $\Orth(L)$-orbits of primitive vectors of square $n$.
 If $n\ne0$, there are also finitely many orbits of all vectors of square $n$.
 If $L$ contains a nonzero @{term:def:isotropic-subspace/isotropic-vector}, the set of all vectors of square zero has infinitely many orbits.
@@ -837,16 +837,16 @@ If $L$ contains a nonzero @{term:def:isotropic-subspace/isotropic-vector}, the s
 
 ::: {.proof}
 
-Use the classical finiteness of integral isometry classes of nondegenerate forms of fixed rank and determinant (for example, *Quantitative Reduction Theory and Unlikely Intersections*, IMRN 2022, [Lemma 2.4](https://academic.oup.com/imrn/article/2022/20/16138/6322312)). The determinant of a rank-zero lattice is taken to be one.
+Use the classical finiteness of integral isometry classes of nondegenerate forms of fixed rank and determinant (for example, *Quantitative Reduction Theory and Unlikely Intersections*, IMRN 2022, [Lemma 2.4](https://academic.oup.com/imrn/article/2022/20/16138/6322312)). The determinant of a rank-zero @{term:def:lattice/lattice} is taken to be one.
 
-First suppose $v$ is primitive and $v^2=n\ne0$. Write $d>0$ for the positive generator of $(v,L)$ and set $K=v^{\perp_L}$. The homomorphism $(v,-)/d\colon L\to\bZ$ is onto, has kernel $K$, and maps $\bZ v$ onto $(n/d)\bZ$. Therefore
+First suppose $v$ is @{term:def:saturation/primitive} and $v^2=n\ne0$. Write $d>0$ for the positive generator of $(v,L)$ and set $K=v^{\perp_L}$. The homomorphism $(v,-)/d\colon L\to\bZ$ is onto, has @{term:def:kernel-cokernel} $K$, and maps $\bZ v$ onto $(n/d)\bZ$. Therefore
 $$
 [L:\bZ v\perp K]=|n|/d,\qquad
 |\det K|=\frac{|n|}{d^2}|\det L|.
 $$
-The number of possible $d$ is finite since $d\mid n$. For each $d$ the rank and absolute determinant of $K$ are fixed, so there are finitely many possibilities for its isometry class. Fix one representative $K$ and a generator $e$ of the rank-one lattice $[n]$ of square $n$. Every such marked pair $(L,v)$ arises from an integral overlattice of $M=\bZ e\perp K$ inside $M^\vee$, with $v$ identified with $e$. There are finitely many intermediate lattices since $M^\vee/M$ is finite. Equal intermediate lattices give isometric marked pairs, hence one $\Orth(L)$-orbit when the underlying lattice is $L$.
+The number of possible $d$ is finite since $d\mid n$. For each $d$ the rank and absolute determinant of $K$ are fixed, so there are finitely many possibilities for its isometry class. Fix one representative $K$ and a generator $e$ of the rank-one @{term:def:lattice/lattice} $[n]$ of square $n$. Every such marked pair $(L,v)$ arises from an integral overlattice of $M=\bZ e\perp K$ inside $M^\vee$, with $v$ identified with $e$. There are finitely many intermediate @{term:def:lattice/lattices} since $M^\vee/M$ is finite. Equal intermediate @{term:def:lattice/lattices} give isometric marked pairs, hence one $\Orth(L)$-orbit when the underlying @{term:def:lattice/lattice} is $L$.
 
-Now suppose $v$ is primitive and isotropic. The class of $v/d$ in $L^\vee/L$ has order $d$, by primitivity, so $d\mid|\det L|$. Choose $w\in L$ with $(v,w)=d$. The map $(v,-)/d$ exhibits $L=v^\perp\oplus\bZ w$ as abelian groups. The quotient $K=v^\perp/\bZ v$ is free (because $v$ is primitive) and nondegenerate: over $\bQ$, the radical of $v^\perp$ is precisely $\bQ v$. Lifting a basis of $K$ gives an integral basis of $L$ together with $v,w$. In this ordered basis the Gram matrix is
+Now suppose $v$ is @{term:def:saturation/primitive} and isotropic. The class of $v/d$ in $L^\vee/L$ has order $d$, by primitivity, so $d\mid|\det L|$. Choose $w\in L$ with $(v,w)=d$. The map $(v,-)/d$ exhibits $L=v^\perp\oplus\bZ w$ as abelian @{term:def:group/groups}. The quotient $K=v^\perp/\bZ v$ is free (because $v$ is @{term:def:saturation/primitive}) and nondegenerate: over $\bQ$, the radical of $v^\perp$ is precisely $\bQ v$. Lifting a basis of $K$ gives an integral basis of $L$ together with $v,w$. In this ordered basis the Gram matrix is
 $$
 \begin{pmatrix}
 0&0&d\\
@@ -856,21 +856,21 @@ d&b^\mathsf{T}&c
 \qquad
 \det L=-d^2\det K.
 $$
-Again there are finitely many $d$ and possible isometry classes of $K$. Choose one basis for each class. Adding multiples of $v$ to its lifted basis vectors changes the entries of $b$ by arbitrary multiples of $d$ without changing $G_K$; replacing $w$ by $w+kv$ changes $c$ by $2kd$ and leaves $b$ unchanged. Thus all marked Gram matrices have representatives with $0\le b_i<d$ and $0\le c<2d$. There are only finitely many such matrices. Equality of two marked Gram matrices gives an integral isometry mapping their first basis vector to the other, proving the primitive assertion.
+Again there are finitely many $d$ and possible isometry classes of $K$. Choose one basis for each class. Adding multiples of $v$ to its lifted basis vectors changes the entries of $b$ by arbitrary multiples of $d$ without changing $G_K$; replacing $w$ by $w+kv$ changes $c$ by $2kd$ and leaves $b$ unchanged. Thus all marked Gram matrices have representatives with $0\le b_i<d$ and $0\le c<2d$. There are only finitely many such matrices. Equality of two marked Gram matrices gives an integral isometry mapping their first basis vector to the other, proving the @{term:def:saturation/primitive} assertion.
 
-For nonzero square $n$, each nonprimitive vector is $m v$ with $v$ primitive and $m>0$ satisfying $m^2\mid n$. This is a finite union of images of finite primitive orbit sets. For square zero, choose any nonzero primitive isotropic $v$; the multiples $mv$ for positive integers $m$ have distinct contents in the underlying free abelian group, which are invariant under every integral automorphism. They are therefore in distinct orbits.
+For nonzero square $n$, each nonprimitive vector is $m v$ with $v$ @{term:def:saturation/primitive} and $m>0$ satisfying $m^2\mid n$. This is a finite union of @{term:def:codomain-of-a-map/images} of finite @{term:def:saturation/primitive} orbit sets. For square zero, choose any nonzero @{term:def:saturation/primitive} isotropic $v$; the multiples $mv$ for positive integers $m$ have distinct contents in the underlying free abelian @{term:def:group/group}, which are invariant under every integral automorphism. They are therefore in distinct orbits.
 :::
 
 Ratcliffe–Tschantz [@RT97] counts nonzero-square representations in a Euclidean ball. Lauret,
 [@Lau13], treats a fixed negative
 value for forms of signature $(n,1)$. Gorodnik–Nevo,
 [@GN09], concerns
-quantitative counting in lattice orbits under stated regularity and
+quantitative counting in @{term:def:lattice/lattice} orbits under stated regularity and
 ergodic hypotheses.
 
 ::: {.proposition #prop:scaled-discriminant-ses title="Bilinear discriminant form of a scaled lattice"}
 
-Let $L$ be an integral lattice and let $m>0$.
+Let $L$ be an integral @{term:def:lattice/lattice} and let $m>0$.
 Define the finite-length value module
 $$
 W_m(L)
@@ -891,7 +891,7 @@ W_m(L),
 =
 \frac{\beta_L(x,y)}{m}+\bZ.
 $$
-Then the following is a kernel–cokernel sequence in $\mathbf{BilMod}_{\bZ}$, and its underlying module sequence is short exact:
+Then the following is a @{term:def:kernel-cokernel}–@{term:def:kernel-cokernel/cokernel} sequence in $\mathbf{BilMod}_{\bZ}$, and its underlying module sequence is short exact:
 $$
 0
 \too
@@ -928,13 +928,13 @@ $$
 m\,\bar{\beta}_{L(m)}(x,y).
 $$
 
-The module kernel of $F_m$ is $(\frac1mL)/L\simeq L/mL$ and its value kernel is precisely $W_m(L)$; restricting the pairing gives $\kappa_m$. Thus @prop:bilmod-cokernels gives $\ker F_m=K_m(L)$. Both components of $F_m$ are onto. For the value map, the Smith factors of a nonzero-rank Gram matrix are multiplied by $m$ on twisting, so $N_b(L(m))=|m|N_b(L)$; in rank zero both value modules vanish. The mixed pairings with the module kernel lie in the value kernel because $F_m$ preserves the form. Applying the cokernel formula therefore recovers $A_L$, proving the full kernel–cokernel assertion. If $L$ is unimodular, its discriminant object is zero and this yields $A_{L(m)}\simeq K_m(L)$.
+The module @{term:def:kernel-cokernel} of $F_m$ is $(\frac1mL)/L\simeq L/mL$ and its value @{term:def:kernel-cokernel} is precisely $W_m(L)$; restricting the pairing gives $\kappa_m$. Thus @prop:bilmod-cokernels gives $\ker F_m=K_m(L)$. Both components of $F_m$ are onto. For the value map, the Smith factors of a nonzero-rank Gram matrix are multiplied by $m$ on twisting, so $N_b(L(m))=|m|N_b(L)$; in rank zero both value modules vanish. The mixed pairings with the module @{term:def:kernel-cokernel} lie in the value @{term:def:kernel-cokernel} because $F_m$ preserves the form. Applying the @{term:def:kernel-cokernel/cokernel} formula therefore recovers $A_L$, proving the full @{term:def:kernel-cokernel}–@{term:def:kernel-cokernel/cokernel} assertion. If $L$ is unimodular, its discriminant object is zero and this yields $A_{L(m)}\simeq K_m(L)$.
 
-The value kernel cannot be replaced by the image of $\kappa_m$. For $L=\langle2\rangle$ and $m=2$, the latter image is zero while $W_m(L)=\frac12\mathbb Z/\mathbb Z$. The category retains the entire value module even when the restricted form does not generate it.
+The value @{term:def:kernel-cokernel} cannot be replaced by the @{term:def:codomain-of-a-map/image} of $\kappa_m$. For $L=\langle2\rangle$ and $m=2$, the latter @{term:def:codomain-of-a-map/image} is zero while $W_m(L)=\frac12\mathbb Z/\mathbb Z$. The category retains the entire value module even when the restricted form does not generate it.
 :::
 
 ::: {.definition #def:simultaneous-discriminant-spinor-kernel title="Simultaneous discriminant and spinor kernel" defines="simultaneous discriminant and spinor kernel; widetilde-orth-l|$\widetilde\Orth^+(L)$"}
-Let $\Orth^+(L)\injects\Orth(L)$ be the spinor kernel of @def:lattice-spinor-kernels. Define @{term:def:simultaneous-discriminant-spinor-kernel/widetilde-orth-l} by the pullback (@def:pullback-square)
+Let $\Orth^+(L)\injects\Orth(L)$ be the spinor @{term:def:kernel-cokernel} of @def:lattice-spinor-kernels. Define @{term:def:simultaneous-discriminant-spinor-kernel/widetilde-orth-l} by the pullback (@def:pullback-square)
 
 \begin{tikzcd}
 \widetilde\Orth^+(L) \arrow[r] \arrow[d] & \widetilde\Orth(L) \arrow[d] \\

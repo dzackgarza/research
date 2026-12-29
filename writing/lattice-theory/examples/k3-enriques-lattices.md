@@ -9,7 +9,7 @@ $$
 E_{10} \definedas U\oplus E_8 \iso \latII_{1, 9}
 ,
 $$
-the orthogonal direct sum of the @{term:def:hyperbolic-plane} and the negative-definite $E_8$ lattice.
+the orthogonal direct sum of the @{term:def:hyperbolic-plane} and the negative-definite $E_8$ @{term:def:lattice/lattice}.
 It is even (@def:even-bilinear-form), unimodular, of @{term:def:signature} $(1,9)$, and is the unique even @{term:def:unimodular/unimodular-lattice} of that signature up to isometry.
 :::
 
@@ -28,7 +28,7 @@ Thus $E_{10}(2)$ is $2$-elementary of type $(r,a,\delta)=\EnriquesInvariants$.
 
 ::: {.proof}
 
-The invariants of the twist E_10(2) follow from the scaled-discriminant sequence of @prop:scaled-discriminant-ses applied to the unimodular rank-10 lattice E_10: its discriminant @{term:def:group/group} is 0, so the discriminant of the twist is E_10/2E_10, of order 2^10 and exponent 2.
+The invariants of the twist E_10(2) follow from the scaled-discriminant sequence of @prop:scaled-discriminant-ses applied to the unimodular rank-10 @{term:def:lattice/lattice} E_10: its discriminant @{term:def:group/group} is 0, so the discriminant of the twist is E_10/2E_10, of order 2^10 and exponent 2.
 :::
 
 ## Degree $2d$ K3 lattices

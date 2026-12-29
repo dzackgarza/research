@@ -24,7 +24,7 @@ By the Jordan–Hölder theorem the number of simple factors in such a filtratio
 
 Let $A$ be an abelian @{term:def:group/group}, written additively.
 A positive integer $m$ is an exponent of $A$ if $mx=0$ for every $x\in A$ [@Lan05, Ch. I, §4].
-For a finite abelian group $A$, the @{term:def:exponent-of-abelian-group/exponent} of $A$ is the least positive integer $n$ with $na=0$ for every $a\in A$.
+For a finite abelian @{term:def:group/group} $A$, the @{term:def:exponent-of-abelian-group/exponent} of $A$ is the least positive integer $n$ with $na=0$ for every $a\in A$.
 :::
 
 ::: {.definition #def:split-short-exact-sequence title="Split short exact sequence" defines="split short exact sequence; split exact sequence; split|split"}
@@ -58,7 +58,7 @@ For a nonzero polynomial $f=\sum_{i=0}^{n}a_iX^i$ with $a_n\ne0$, the @{term:def
 For an extension field $E$ of a field $F$, the @{term:def:degree-of-field-extension/degree} $[E:F]$ is the dimension of $E$ as a vector space over $F$, possibly infinite [@Lan05, Ch. V, §1].
 :::
 
-::: {.definition #def:primitive-root-of-unity title="Primitive root of unity" defines="primitive root of unity; m-th-root-of-unity|$m$-th root of unity; primitive-m--th-root-of-unity|primitive $m$-th root of unity"}
+::: {.definition #def:primitive-root-of-unity title="Primitive root of unity" defines="primitive root of unity; m-th-root-of-unity|$m$-th root of unity; primitive-m--th-root-of-unity|primitive $m$-th root of unity; primitive"}
 
 Let $k$ be a field.
 An element $\zeta\in k$ with $\zeta^m=1$ for some integer $m\ge1$ is an $m$-th root of unity.
@@ -67,19 +67,19 @@ If $m$ is not divisible by the characteristic of $k$ (@def:characteristic-of-fie
 
 ::: {.definition #def:maximal-real-subfield-cyclotomic title="Maximal real subfield of a cyclotomic field" defines="maximal real subfield of a cyclotomic field; maximal totally real subfield of a cyclotomic field; k-plus|$K^+$; maximal-real-subfield|maximal real subfield"}
 
-Let $\zeta_n$ be a primitive $n$-th root of unity (@def:primitive-root-of-unity) in $\bC$ and let $K=\bQ(\zeta_n)$ be the cyclotomic field of $n$-th roots of unity.
+Let $\zeta_n$ be a @{term:def:primitive-root-of-unity/primitive} $n$-th root of unity (@def:primitive-root-of-unity) in $\bC$ and let $K=\bQ(\zeta_n)$ be the cyclotomic field of $n$-th roots of unity.
 Complex conjugation restricts to the automorphism $\zeta_n\mapsto\zeta_n^{-1}$ of $K$.
 The subfield of real elements of $K$ is $K^+=\bQ(\zeta_n+\zeta_n^{-1})$, the @{term:def:maximal-real-subfield-cyclotomic/maximal-real-subfield} of $K$ [@DF04, §14.5, Exercise 7].
 :::
 
 ::: {.definition #def:norm-element title="Norm element of a group ring" defines="norm element of a group ring; norm element"}
 
-Let $G$ be a finite group (@def:group).
-The @{term:def:norm-element/norm-element} of the group ring $\bZ G$ is the sum $N=\sum_{g\in G}g$.
+Let $G$ be a finite @{term:def:group/group}.
+The @{term:def:norm-element/norm-element} of the @{term:def:group/group} ring $\bZ G$ is the sum $N=\sum_{g\in G}g$.
 It is central in $\bZ G$ and satisfies $hN=N=Nh$ for every $h\in G$ [@Wei94, 6.1.8].
 :::
 
-::: {.definition #def:nilpotency-index title="Index of nilpotency" defines="nilpotency index; index of nilpotency; nilpotent element; nilpotency-indices|nilpotency indices; nilpotent"}
+::: {.definition #def:nilpotency-index title="Index of nilpotency" defines="nilpotency index; index of nilpotency; nilpotent element; nilpotency-indices|nilpotency indices; nilpotent; index"}
 
 An element $z$ of a ring is @{term:def:nilpotency-index/nilpotent} if $z^t=0$ for some $t\ge1$.
 The @{term:def:nilpotency-index/index-of-nilpotency} of nilpotency* of $z$ is the smallest $t$ with $z^t=0$, so that $z^{t-1}\neq0$ [@Jac85, §4.4, exercises].
@@ -94,19 +94,19 @@ If $A\ne0$, this set has minimal elements [@AM18, Ch. 1, Ex. 8].
 
 ::: {.definition #def:integrally-closed-ring title="Integrally closed domain" defines="integrally closed ring; integrally closed domain; integrally-closed|integrally closed"}
 
-An element of the field of fractions $K$ of an integral domain $A$ is integral over $A$ if it satisfies a monic polynomial with coefficients in $A$.
-The domain $A$ is @{term:def:integrally-closed-ring/integrally-closed} if every element of $K$ integral over $A$ lies in $A$ [@AM18, Ch. 5].
+An element of the field of fractions $K$ of an integral [domain]{.other-sense} $A$ is integral over $A$ if it satisfies a monic polynomial with coefficients in $A$.
+The [domain]{.other-sense} $A$ is @{term:def:integrally-closed-ring/integrally-closed} if every element of $K$ integral over $A$ lies in $A$ [@AM18, Ch. 5].
 :::
 
 ::: {.definition #def:coble-discriminant-forms title="Discriminant generator length" defines="generator length; minimal number of generators of a finite abelian group; ell-a|$\ell(A)$; discriminant generator length; ell-l|$\ell(L)$; generator-lengths|generator lengths"}
 
 For a finite $\bZ$-module $A$, its @{term:def:coble-discriminant-forms} $\ell(A)$ is the minimal cardinality of a set of module generators of $A$ [@Nik80, §1.9].
-The @{term:def:coble-discriminant-forms/discriminant-generator-length} of a lattice $L$ is $\ell(L)\definedas\ell(A_L)$. It is not the composition length of $A_L$ (@def:module-of-finite-length): for example, $\bZ/4\bZ$ has @{term:def:coble-discriminant-forms} $1$ and composition length $2$.
+The @{term:def:coble-discriminant-forms/discriminant-generator-length} of a @{term:def:lattice/lattice} $L$ is $\ell(L)\definedas\ell(A_L)$. It is not the composition length of $A_L$ (@def:module-of-finite-length): for example, $\bZ/4\bZ$ has @{term:def:coble-discriminant-forms} $1$ and composition length $2$.
 :::
 
 ::: {.proposition #prop:discriminant-nondegenerate title="Nondegeneracy and polarization of discriminant forms"}
 
-For a symmetric nondegenerate integral lattice $L$, the @{term:def:discriminant/bilinear-discriminant-form} $A_L$ is @{term:def:polarization/nondegenerate}, by @prop:metric-mixed-biduality and @thm:metric-discriminant-perfect-linking.
+For a symmetric nondegenerate integral @{term:def:lattice/lattice} $L$, the @{term:def:discriminant/bilinear-discriminant-form} $A_L$ is @{term:def:polarization/nondegenerate}, by @prop:metric-mixed-biduality and @thm:metric-discriminant-perfect-linking.
 For @{term:def:even-lattice/even} $L$, the quadratic refinement $A_{L,q}$ has bilinearization given by postcomposition of $\bar{\beta}_L$ with
 $$
 d_L\colon
@@ -175,18 +175,18 @@ $$
 \too
 \mathbb A_{K,f}^{\times}/(\mathbb A_{K,f}^{\times})^2.
 $$
-For spinor genera the adelic spinor kernel is the kernel on the special orthogonal group, i.e. the intersection of the determinant-one subgroup with the full normalized spinor kernel:
+For spinor genera the adelic spinor kernel is the @{term:def:kernel-cokernel} on the special orthogonal group, i.e. the intersection of the determinant-one subgroup with the full normalized spinor @{term:def:kernel-cokernel}:
 $$
 \Theta_{\mathbb A_f}(V)
 \definedas
 \ker\qty{\spinornorm_{\mathbb A_f}\vert_{\SO(V_{\mathbb A_f})}}.
 $$
-Equivalently this is the kernel of the ordinary spinor norm on the special orthogonal group: a determinant-one local isometry is a product of an even number of reflections by Cartan--Dieudonné, so the factors $-1/2$ in the normalized reflection norms multiply to a square. In particular, $\Theta_{\mathbb A_f}(V)$ is normal in $\Orth(V_{\mathbb A_f})$, being the intersection of the kernels of two homomorphisms. The full normalized kernel of @def:spinor-norm need not lie in the special orthogonal group. For the classical rational case see [@Man15, Definition 1.1(3), p. 3].
+Equivalently this is the @{term:def:kernel-cokernel} of the ordinary spinor norm on the special orthogonal group: a determinant-one local isometry is a product of an even number of reflections by Cartan--Dieudonné, so the factors $-1/2$ in the normalized reflection norms multiply to a square. In particular, $\Theta_{\mathbb A_f}(V)$ is normal in $\Orth(V_{\mathbb A_f})$, being the intersection of the @{term:def:kernel-cokernel/kernels} of two homomorphisms. The full normalized @{term:def:kernel-cokernel} of @def:spinor-norm need not lie in the special orthogonal group. For the classical rational case see [@Man15, Definition 1.1(3), p. 3].
 For $M\in\operatorname{Gen}(L)$, the integral local isometries of @def:genus give isometries of the rational spaces at all places. By Hasse--Minkowski ([Yihang Zhu, Algebraic Number Theory (II), Theorem 3.3.1, p. 75](https://yhzhumath.github.io/ANT2.pdf)), identify $M\tensor_R K$ isometrically with $V$.
-Under this identification regard $M$ and $L$ as full lattices in $V$. Clearing denominators in both inclusions gives $0\ne a\in R$ with $aL\subset M\subset a^{-1}L$. At primes not dividing $a$ their completions agree. At every remaining prime use the $R_v$-linear isometry of @def:genus and extend scalars to $K_v$; at other primes use the identity. These maps form a finite adelic isometry $\alpha\in\Orth(V_{\mathbb A_f})$ satisfying
+Under this identification regard $M$ and $L$ as full @{term:def:lattice/lattices} in $V$. Clearing denominators in both inclusions gives $0\ne a\in R$ with $aL\subset M\subset a^{-1}L$. At primes not dividing $a$ their completions agree. At every remaining prime use the $R_v$-linear isometry of @def:genus and extend scalars to $K_v$; at other primes use the identity. These maps form a finite adelic isometry $\alpha\in\Orth(V_{\mathbb A_f})$ satisfying
 $\alpha(\widehat L)=\widehat M$.
 Changing the rational identification of $M\tensor_RK$ with $V$ changes $\alpha$ on the left by an element of $\Orth(V)$.
-The lattices $L$ and $M$ lie in the same @{term:def:spinor-genus-partition/spinor-genus} exactly when
+The @{term:def:lattice/lattices} $L$ and $M$ lie in the same @{term:def:spinor-genus-partition/spinor-genus} exactly when
 $$
 \alpha
 \in
@@ -194,7 +194,7 @@ $$
 \Theta_{\mathbb A_f}(V)\,
 \Orth(\widehat L).
 $$
-Since $\Theta_{\mathbb A_f}(V)$ is normal, $\Orth(V)\Theta_{\mathbb A_f}(V)$ is a subgroup of $\Orth(V_{\mathbb A_f})$. Its orbits on lattices in the genus give an @{term:def:equivalence-relation} containing integral isometry. Thus the ordinary spinor genera partition $\Cl(L)$; their set is denoted $\operatorname{SpinGen}(L)$. In the ordinary (rather than proper) class problem the two outer factors remain full orthogonal groups, even though the middle factor consists of determinant-one isometries at every finite place.
+Since $\Theta_{\mathbb A_f}(V)$ is normal, $\Orth(V)\Theta_{\mathbb A_f}(V)$ is a subgroup of $\Orth(V_{\mathbb A_f})$. Its orbits on @{term:def:lattice/lattices} in the genus give an @{term:def:equivalence-relation} containing integral isometry. Thus the ordinary spinor genera partition $\Cl(L)$; their set is denoted $\operatorname{SpinGen}(L)$. In the ordinary (rather than proper) class problem the two outer factors remain full orthogonal groups, even though the middle factor consists of determinant-one isometries at every finite place.
 :::
 
 ::: {.proposition #prop:spinor-genus-representative-independent title="The spinor genus does not depend on the adelic representative"}
@@ -249,12 +249,12 @@ $$
 
 ::: {.proposition #prop:eichler-spinor-class title="Eichler's theorem on indefinite spinor genera"}
 
-For $R=\bZ$, every @{term:def:spinor-genus-partition/spinor-genus} of an @{term:def:definiteness/indefinite} lattice of rank at least $3$ contains one integral isometry class [@CS10, Ch. 15, Thm. 14].
+For $R=\bZ$, every @{term:def:spinor-genus-partition/spinor-genus} of an @{term:def:definiteness/indefinite} @{term:def:lattice/lattice} of rank at least $3$ contains one integral isometry class [@CS10, Ch. 15, Thm. 14].
 :::
 
 ::: {.proof}
 
-Apply Eichler's theorem for nondegenerate indefinite integral quadratic forms in at least three variables [@CS10, Ch. 15, Thm. 14]; see also [@Man15, §1.2, p. 4]. Its ordinary @{term:def:spinor-genus-partition/spinor-genus} is defined using the special-orthogonal spinor kernel, as in @def:spinor-genus-partition, and the conclusion concerns ordinary integral isometry classes. The normalization of the reflection norms does not change their restriction to determinant-one isometries, as proved in that definition.
+Apply Eichler's theorem for nondegenerate indefinite integral quadratic forms in at least three variables [@CS10, Ch. 15, Thm. 14]; see also [@Man15, §1.2, p. 4]. Its ordinary @{term:def:spinor-genus-partition/spinor-genus} is defined using the special-orthogonal spinor @{term:def:kernel-cokernel}, as in @def:spinor-genus-partition, and the conclusion concerns ordinary integral isometry classes. The normalization of the reflection norms does not change their restriction to determinant-one isometries, as proved in that definition.
 :::
 ## Mass
 

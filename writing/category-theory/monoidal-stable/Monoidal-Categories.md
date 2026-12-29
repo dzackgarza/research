@@ -4,7 +4,7 @@
 
 ::: {.definition #def:monoidal-category title="Monoidal categories" defines="monoidal category; strict monoidal category; strict"}
 
-A @{term:def:monoidal-category} is a tuple $\langle B,\otimes,e,\alpha,\lambda,\varrho\rangle$ consisting of a category $B$, a bifunctor $\tensor\colon B\times B\to B$, an object $e\in B$, and natural isomorphisms (@def:isomorphism-of-objects)
+A @{term:def:monoidal-category} is a tuple $\langle B,\otimes,e,\alpha,\lambda,\varrho\rangle$ consisting of a category $B$, a bifunctor $\tensor\colon B\times B\to B$, an object $e\in B$, and natural @{term:def:isomorphism-of-objects/isomorphisms}
 $$
 \alpha_{a,b,c}\colon a\tensor(b\tensor c)\;\cong\;(a\tensor b)\tensor c,
 \qquad
@@ -36,11 +36,11 @@ By @thm:coherence, write $a_1\tensor\cdots\tensor a_n$ without parentheses.
 
 ::: {.example #ex:cartesian-monoidal title="Cartesian and cocartesian structures"}
 
-Let $B$ have finite products. Choose a product $a\times b$ for each pair of objects and a terminal object $e$. For morphisms $f\colon a\to a'$ and $g\colon b\to b'$, define
+Let $B$ have finite products. Choose a product $a\times b$ for each pair of objects and a terminal object $e$. For @{term:def:cells/morphisms} $f\colon a\to a'$ and $g\colon b\to b'$, define
 $$
 f\times g=\langle f\pi_1,g\pi_2\rangle\colon a\times b\longrightarrow a'\times b',
 $$
-where $\pi_1,\pi_2$ denote the projections of the product in their domain. Uniqueness in the product universal property gives
+where $\pi_1,\pi_2$ denote the projections of the product in their @{term:def:codomain-of-a-map/domain}. Uniqueness in the product universal property gives
 $(f'\times g')(f\times g)=(f'f)\times(g'g)$ and $1_a\times1_b=1_{a\times b}$, so these assignments define a bifunctor.
 
 The unit is $e$, and the constraint maps are
@@ -71,7 +71,7 @@ $$
 $$
 together with the hexagon [@Mac98, §VII.7 and §XI.1].
 Two composites of $\alpha,\lambda,\varrho,\gamma$, their inverses and tensor products agree when they have the same source and target and induce the same permutation of the labelled factor occurrences [@Mac98, §XI.1]. Repeated occurrences of one object retain separate labels in this condition.
-A cartesian or cocartesian monoidal structure is symmetric, with $\gamma$ the isomorphism commuting with the projections or injections.
+A cartesian or cocartesian monoidal structure is symmetric, with $\gamma$ the @{term:def:isomorphism-of-objects/isomorphism} commuting with the projections or injections.
 :::
 
 ::: {.definition #def:closed-monoidal title="Closed structure and internal hom" defines="closed monoidal category; internal hom; dual object; internal-hom-ce95993|internal Hom; closed"}
@@ -88,13 +88,13 @@ $$
 $$
 natural in $a$ and $c$.
 The value $[b,c]$ is the @{term:def:closed-monoidal/internal-hom}. For a @{term:def:operation-axioms/commutative} ring $R$, $(R\text{-}\mathbf{Mod},\tensor_R,R)$ is closed with $[B,A]=\Hom_R(B,A)$, and $\mathbf{Set}$ and $\mathbf{Cat}$ are closed for their cartesian structures [@Mac98, §VII.7].
-The @{term:def:closed-monoidal/dual-object} of $a$ in a @{term:def:closed-monoidal} is $[a,e]$. The canonical morphism $a\to[[a,e],e]$ need not be an isomorphism (@def:isomorphism-of-objects).
+The @{term:def:closed-monoidal/dual-object} of $a$ in a @{term:def:closed-monoidal} is $[a,e]$. The canonical @{term:def:cells/morphism} $a\to[[a,e],e]$ need not be an @{term:def:isomorphism-of-objects/isomorphism}.
 :::
 
 ::: {.definition #def:dualizable-object title="Dualizable objects" defines="dualizable; coevaluation; evaluation; initial-evaluation|Evaluation; dual"}
 
 Let $\langle V,\tensor,e\rangle$ be a @{term:def:braided-symmetric/symmetric-monoidal-category}, with $\alpha,\lambda,\varrho$ suppressed from the notation by @thm:coherence.
-An object $a\in V$ is @{term:def:dualizable-object} when there exist an object $a^\vee$, the @{term:def:dualizable-object/dual} of $a$, and morphisms
+An object $a\in V$ is @{term:def:dualizable-object} when there exist an object $a^\vee$, the @{term:def:dualizable-object/dual} of $a$, and @{term:def:cells/morphisms}
 $$
 \operatorname{coev}_a\colon e\too a\tensor a^\vee,
 \qquad
@@ -113,7 +113,7 @@ $$
 
 Let $R$ be a @{term:def:operation-axioms/commutative} ring, let $A$ be a @{term:def:finitely-generated-projective-module} $R$-module, and put $A^\vee\definedas\Hom_R(A,R)$.
 Then $A$ is @{term:def:dualizable-object} in $(R\text{-}\mathbf{Mod},\tensor_R,R)$ with dual $A^\vee$ and @{term:def:dualizable-object/evaluation} $\operatorname{ev}_A(f\tensor a)=f(a)$.
-The biduality morphism
+The biduality @{term:def:cells/morphism}
 $$
 \varepsilon_A\colon A\too A^{\vee\vee},
 \qquad
@@ -147,14 +147,14 @@ $$
 \varepsilon_A(a)(f)=\sum_{i=1}^n f(a_i)\,\varphi(f_i)=\varphi\qty{\sum_{i=1}^n f(a_i)f_i}=\varphi(f),
 $$
 so $\varepsilon_A(a)=\varphi$.
-Hence the $R$-linear map $\varepsilon_A$ is bijective, and so an isomorphism.
+Hence the $R$-linear map $\varepsilon_A$ is bijective, and so an @{term:def:isomorphism-of-objects/isomorphism}.
 :::
 
 ## Internal algebraic objects {#sec-internal-objects}
 
 ::: {.definition #def:monoid-object title="Monoid objects" defines="monoid in a monoidal category"}
 
-A @{term:def:monoid-object} $\langle B,\otimes,e\rangle$ is a triple $\langle c,\mu,\eta\rangle$ consisting of an object $c\in B$ and morphisms
+A @{term:def:monoid-object} $\langle B,\otimes,e\rangle$ is a triple $\langle c,\mu,\eta\rangle$ consisting of an object $c\in B$ and @{term:def:cells/morphisms}
 $$
 \mu\colon c\tensor c\too c,
 \qquad
@@ -172,7 +172,7 @@ $$
 \mu\circ(1\tensor\eta)=\varrho_c\colon c\tensor e\to c
 $$
 commute.
-A morphism of @{term:def:semigroup-monoid/monoids} is a morphism of $B$ commuting with $\mu$ and $\eta$ [@Mac98, §VII.3].
+A @{term:def:cells/morphism} of @{term:def:semigroup-monoid/monoids} is a @{term:def:cells/morphism} of $B$ commuting with $\mu$ and $\eta$ [@Mac98, §VII.3].
 :::
 
 ::: {.example #ex:monoid-object-instances title="Instances"}
@@ -183,10 +183,10 @@ For a commutative ring $R$, a monoid in $(R\text{-}\mathbf{Mod},\tensor_R,R)$ is
 A monoid in the @{term:def:monoidal-category/strict-monoidal-category} of endofunctors of a category, with $\tensor$ composition, is a monad [@Mac98, §VII.3 and §VI.1].
 :::
 
-::: {.definition #def:group-object title="Group objects" defines="group object"}
+::: {.definition #def:group-object title="Group objects" defines="group object; group; groups"}
 
 Let $\mcc$ have finite products and a @{term:def:initial-terminal} $1$.
-A @{term:def:group-object} of $\mcc$ is a @{term:def:semigroup-monoid/monoid} $\langle c,\mu,\eta\rangle$ for the cartesian structure together with a morphism $\zeta\colon c\to c$ such that
+A @{term:def:group-object} of $\mcc$ is a @{term:def:semigroup-monoid/monoid} $\langle c,\mu,\eta\rangle$ for the cartesian structure together with a @{term:def:cells/morphism} $\zeta\colon c\to c$ such that
 $$
 \mu\circ(1\times\zeta)\circ\delta=\eta\circ{!}_c
 \qquad\text{and}\qquad
@@ -197,7 +197,7 @@ where $\delta\colon c\to c\times c$ is the diagonal (@def:diagonal-morphism) and
 
 ::: {.remark #rmk:group-objects-of-set-top-man title="Classical, topological and Lie groups"}
 
-Group objects of $\mathbf{Set}$, of $\mathbf{Top}$, and of the category of @{term:def:smooth-manifold/smooth-manifolds} are @{term:def:group/classical-groups}, topological groups, and Lie groups; in particular $\mathbf{Grp}=\operatorname{Grp}(\mathbf{Set})$.
+Group objects of $\mathbf{Set}$, of $\mathbf{Top}$, and of the category of @{term:def:smooth-manifold/smooth-manifolds} are @{term:def:group/classical-groups}, topological @{term:def:group/groups}, and Lie @{term:def:real-lie-group/groups}; in particular $\mathbf{Grp}=\operatorname{Grp}(\mathbf{Set})$.
 :::
 
 The inverse axiom uses the diagonal, which the cartesian structure supplies; group objects are therefore defined for a cartesian monoidal structure, while monoid objects need only the data of @def:monoidal-category.
@@ -205,11 +205,11 @@ The inverse axiom uses the diagonal, which the cartesian structure supplies; gro
 ## The Grothendieck group of a monoidal structure {#sec-k0}
 
 ::: {.construction #cons:monoidal-localization title="Quillen's symmetric monoidal localization" defines="$C^{-1}C$"}
-Let $S$ be a @{term:def:braided-symmetric/symmetric-monoidal-category} with small core $C=S^{\simeq}$ (@def:core), and write $e$ for its monoidal unit. In a strict monoidal model of $C$, Quillen's localization @{term:cons:monoidal-localization} has objects $(x,y)$ with $x,y\in C$. A morphism $(x,y)\to(x',y')$ is represented by an object $t\in C$ and isomorphisms
+Let $S$ be a @{term:def:braided-symmetric/symmetric-monoidal-category} with small core $C=S^{\simeq}$ (@def:core), and write $e$ for its monoidal unit. In a strict monoidal model of $C$, Quillen's localization @{term:cons:monoidal-localization} has objects $(x,y)$ with $x,y\in C$. A @{term:def:cells/morphism} $(x,y)\to(x',y')$ is represented by an object $t\in C$ and @{term:def:isomorphism-of-objects/isomorphisms}
 $$
 f\colon t\tensor x\isoto x',\qquad g\colon t\tensor y\isoto y'.
 $$
-Representatives $(t,f,g)$ and $(u,f',g')$ are equivalent if an isomorphism $a\colon t\isoto u$ satisfies $f=f'\circ(a\tensor\id_x)$ and $g=g'\circ(a\tensor\id_y)$. Composition uses the tensor product of the stabilizing objects and composition of the respective isomorphisms. The monoidal operation on pairs is componentwise, using the symmetry to compose the stabilizations [@Wei13, Ch. IV, Definition 4.2 and Remark 4.2.2].
+Representatives $(t,f,g)$ and $(u,f',g')$ are equivalent if an @{term:def:isomorphism-of-objects/isomorphism} $a\colon t\isoto u$ satisfies $f=f'\circ(a\tensor\id_x)$ and $g=g'\circ(a\tensor\id_y)$. Composition uses the tensor product of the stabilizing objects and composition of the respective @{term:def:isomorphism-of-objects/isomorphisms}. The monoidal operation on pairs is componentwise, using the symmetry to compose the stabilizations [@Wei13, Ch. IV, Definition 4.2 and Remark 4.2.2].
 :::
 
 ::: {.definition #def:monoidal-k-space title="Monoidal K-theory space" defines="$K(S)$; monoidal-k-theory-space|monoidal K-theory space"}
@@ -221,11 +221,11 @@ The @{term:def:k0-monoidal} of $S$ is $K_0(S)=\pi_0K(S)$ (@def:monoidal-k-space)
 :::
 
 ::: {.proposition #prop:k0-group-completion title="The group-completion property of monoidal K-theory"}
-The canonical map $\pi_0(C)\to K_0(S)$, $[x]\mapsto[(x,e)]$, exhibits $K_0(S)$ as the universal abelian group completion of the commutative monoid $\pi_0(C)$ [@Wei13, Ch. IV, Lemma 4.3.1].
+The canonical map $\pi_0(C)\to K_0(S)$, $[x]\mapsto[(x,e)]$, exhibits $K_0(S)$ as the universal abelian @{term:def:group/group} completion of the commutative monoid $\pi_0(C)$ [@Wei13, Ch. IV, Lemma 4.3.1].
 :::
 
 ::: {.proof}
-The component of $(y,x)$ is the inverse of that of $(x,y)$: their product is isomorphic to $(x\tensor y,x\tensor y)$, to which $(e,e)$ has a stabilization morphism. Thus $K_0(S)$ is an abelian group, and the indicated map is a @{term:def:semigroup-monoid/monoid-homomorphism}. For any @{term:def:semigroup-monoid/monoid-homomorphism} $\varphi\colon\pi_0(C)\to A$ to an abelian group, set $\widetilde\varphi([(x,y)])=\varphi([x])-\varphi([y])$. A morphism represented by $t$ identifies $[x']=[t]+[x]$ and $[y']=[t]+[y]$, so this difference is invariant along each edge of the nerve. It therefore descends to components and is additive. It extends $\varphi$, and uniqueness follows since every component $[(x,y)]$ is the difference of $[(x,e)]$ and $[(y,e)]$.
+The component of $(y,x)$ is the inverse of that of $(x,y)$: their product is isomorphic to $(x\tensor y,x\tensor y)$, to which $(e,e)$ has a stabilization @{term:def:cells/morphism}. Thus $K_0(S)$ is an abelian @{term:def:group/group}, and the indicated map is a @{term:def:semigroup-monoid/monoid-homomorphism}. For any @{term:def:semigroup-monoid/monoid-homomorphism} $\varphi\colon\pi_0(C)\to A$ to an abelian @{term:def:group/group}, set $\widetilde\varphi([(x,y)])=\varphi([x])-\varphi([y])$. A @{term:def:cells/morphism} represented by $t$ identifies $[x']=[t]+[x]$ and $[y']=[t]+[y]$, so this difference is invariant along each edge of the nerve. It therefore descends to components and is additive. It extends $\varphi$, and uniqueness follows since every component $[(x,y)]$ is the difference of $[(x,e)]$ and $[(y,e)]$.
 :::
 
 ::: {.corollary #cor:k0-multiplicative title="Multiplication on monoidal K-theory in degree zero"}
@@ -233,7 +233,7 @@ If a second symmetric monoidal product on $S$ distributes over the first and ind
 :::
 
 ::: {.proof}
-Distributivity makes the second product additive in each variable. By @prop:k0-group-completion it extends uniquely in each variable to a bilinear map on $K_0(S)$. Associativity, commutativity, and the unit identity hold on the generating images of objects and hence on the whole group by additivity.
+Distributivity makes the second product additive in each variable. By @prop:k0-group-completion it extends uniquely in each variable to a bilinear map on $K_0(S)$. Associativity, commutativity, and the unit identity hold on the generating [images]{.other-sense} of objects and hence on the whole @{term:def:group/group} by additivity.
 :::
 
 ::: {.example #ex:k0-projective-modules title="The Grothendieck ring of a commutative ring"}

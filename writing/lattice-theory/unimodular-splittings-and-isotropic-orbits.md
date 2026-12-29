@@ -4,22 +4,22 @@
 
 ::: {.definition #def:lattice-split title="Orthogonal splitting" defines="orthogonal splitting"}
 
-Let $\iota_S:S\hookrightarrow L$ and $\iota_T:T\hookrightarrow L$ be embeddings of bilinear lattices. They give an $R$-linear map
+Let $\iota_S:S\hookrightarrow L$ and $\iota_T:T\hookrightarrow L$ be embeddings of bilinear @{term:def:lattice/lattices}. They give an $R$-linear map
 $$
 j:S\oplus T\longrightarrow L,\qquad (s,t)\longmapsto\iota_S(s)+\iota_T(t).
 $$
-They give an @{term:def:lattice-split} when this map is an isometry $S\perp T\simeq L$. Equivalently, $j$ is an isomorphism of modules and both mixed pairings $\beta_L(\iota_S S,\iota_T T)$ and $\beta_L(\iota_T T,\iota_S S)$ vanish.
+They give an @{term:def:lattice-split} when this map is an isometry $S\perp T\simeq L$. Equivalently, $j$ is an @{term:def:isomorphism-of-objects/isomorphism} of modules and both mixed pairings $\beta_L(\iota_S S,\iota_T T)$ and $\beta_L(\iota_T T,\iota_S S)$ vanish.
 :::
 
 ::: {.proposition #prop:unimodular-splits title="Unimodular sublattices and their two orthogonal complements"}
 
-Let $R$ be a Dedekind domain and $\iota:S\hookrightarrow L$ an isometric embedding of $R$-lattices with $S$ unimodular. With the two adjoints and restriction maps of @def:polarization and @def:orthogonal-complement, put
+Let $R$ be a Dedekind [domain]{.other-sense} and $\iota:S\hookrightarrow L$ an isometric embedding of $R$-lattices with $S$ unimodular. With the two adjoints and restriction maps of @def:polarization and @def:orthogonal-complement, put
 $$
 r_{\mathrm L}=(\beta_S^\sharp)^{-1}\lambda_\iota^{\mathrm L},
 \qquad
 r_{\mathrm R}=({}^\sharp\beta_S)^{-1}\lambda_\iota^{\mathrm R}.
 $$
-Both are retractions of $\iota$. Their kernels are respectively ${}^{\perp_{\beta_L}}S$ and $S^{\perp_{\beta_L}}$, and each gives a direct-sum decomposition of the underlying module of $L$. In particular $\iota$ is primitive.
+Both are retractions of $\iota$. Their @{term:def:kernel-cokernel/kernels} are respectively ${}^{\perp_{\beta_L}}S$ and $S^{\perp_{\beta_L}}$, and each gives a direct-sum decomposition of the underlying module of $L$. In particular $\iota$ is @{term:def:saturation/primitive}.
 
 The following conditions are equivalent:
 $$
@@ -30,26 +30,26 @@ r_{\mathrm L}=r_{\mathrm R}
 S\perp{}^{\perp_{\beta_L}}S\xrightarrow{\ \iota+\mathrm{incl}\ }L
 \text{ is an isometry}.
 $$
-They hold whenever $\beta_L$ is symmetric. If $L$ is nondegenerate, the restricted forms on both kernels are nondegenerate. If $L$ is unimodular, both kernels are unimodular, including in the nonsymmetric case.
+They hold whenever $\beta_L$ is symmetric. If $L$ is nondegenerate, the restricted forms on both @{term:def:kernel-cokernel/kernels} are nondegenerate. If $L$ is unimodular, both @{term:def:kernel-cokernel/kernels} are unimodular, including in the nonsymmetric case.
 :::
 
 ::: {.proof}
-The two adjoints of the finite projective unimodular module $S$ are isomorphisms: locally they are represented by an invertible matrix and its transpose. Preservation of the restricted form gives
+The two adjoints of the finite projective unimodular module $S$ are @{term:def:isomorphism-of-objects/isomorphisms}: locally they are represented by an invertible matrix and its transpose. Preservation of the restricted form gives
 $r_{\mathrm L}\iota=r_{\mathrm R}\iota=\mathrm{id}_S$.
-Their kernels are the stated annihilators by definition, so each sequence
+Their @{term:def:kernel-cokernel/kernels} are the stated annihilators by definition, so each sequence
 $$
 0\longrightarrow\ker r_\bullet\longrightarrow L
 \xrightarrow{r_\bullet}S\longrightarrow0
 $$
-splits by $\iota$. The kernels are finite projective; hence $L/\iota S$ is torsion-free.
+splits by $\iota$. The @{term:def:kernel-cokernel/kernels} are finite projective; hence $L/\iota S$ is torsion-free.
 
-Two retractions with this common section are equal exactly when their kernels agree. If they agree, both mixed pairings between $\iota S$ and their common kernel vanish, so the module decomposition is orthogonal. Conversely, an orthogonal decomposition with the left kernel makes every vector of that kernel right-orthogonal too. If $x=\iota s+k$ is right-orthogonal, with $k$ in the left kernel, then $\beta_S(S,s)=0$ and unimodularity gives $s=0$. Thus the two kernels agree. Symmetry identifies the two adjoints and restriction maps, proving that special case.
+Two retractions with this common section are equal exactly when their @{term:def:kernel-cokernel/kernels} agree. If they agree, both mixed pairings between $\iota S$ and their common @{term:def:kernel-cokernel} vanish, so the module decomposition is orthogonal. Conversely, an orthogonal decomposition with the left @{term:def:kernel-cokernel} makes every vector of that @{term:def:kernel-cokernel} right-orthogonal too. If $x=\iota s+k$ is right-orthogonal, with $k$ in the left @{term:def:kernel-cokernel}, then $\beta_S(S,s)=0$ and unimodularity gives $s=0$. Thus the two @{term:def:kernel-cokernel/kernels} agree. Symmetry identifies the two adjoints and restriction maps, proving that special case.
 
-Locally on $\operatorname{Spec}R$, the module decomposition by the left kernel writes the Gram matrix as
+Locally on $\operatorname{Spec}R$, the module decomposition by the left @{term:def:kernel-cokernel} writes the Gram matrix as
 $$
 \begin{pmatrix}A&B\\0&C\end{pmatrix},
 $$
-where $A$ is invertible over $R$. Its determinant is $\det A\det C$. Nondegeneracy over the fraction field, or unimodularity over $R$, therefore passes from $L$ to the restricted form $C$. The right kernel gives the transposed block pattern and the same conclusion.
+where $A$ is invertible over $R$. Its determinant is $\det A\det C$. Nondegeneracy over the fraction field, or unimodularity over $R$, therefore passes from $L$ to the restricted form $C$. The right @{term:def:kernel-cokernel} gives the transposed block pattern and the same conclusion.
 :::
 
 ::: {.example #ex:nonsymmetric-unimodular-splitting title="Unimodularity does not force a two-sided splitting"}
@@ -63,21 +63,21 @@ Both $L$ and $S$ are unimodular. Here $r_{\mathrm L}(a,b)=a$ and $r_{\mathrm R}(
 
 ::: {.lemma #lem:unimodular-divisibility title="Divisibility of isotropic vectors in unimodular lattices"}
 
-Let $L$ be a nondegenerate unimodular $\ZZ$-lattice and let $v\in L$ be a primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) vector.
+Let $L$ be a nondegenerate unimodular $\ZZ$-lattice and let $v\in L$ be a @{term:def:saturation/primitive} isotropic (@def:orthogonal-complement) vector.
 Then there exists $w\in L$ with $\beta_L(v, w) = 1$.
 In particular $\divisibility_L(v) = 1$ for every primitive vector $v\in L$.
 :::
 
 ::: {.proof}
 
-The isomorphism $\beta_L^\sharp:L\simeq L^\vee$ sends the primitive vector $v$ to a primitive integral functional. In a $\ZZ$-basis, primitivity of a functional means that its coefficients have greatest common divisor one, equivalently that its image is $\ZZ$. Therefore some $w\in L$ satisfies $\beta_L(v,w)=1$, and $\beta_L(v,L)=\ZZ$. This argument uses no symmetry and does not require $v$ to be isotropic.
+The @{term:def:isomorphism-of-objects/isomorphism} $\beta_L^\sharp:L\simeq L^\vee$ sends the primitive vector $v$ to a @{term:def:saturation/primitive} integral functional. In a $\ZZ$-basis, primitivity of a functional means that its coefficients have greatest common divisor one, equivalently that its @{term:def:codomain-of-a-map/image} is $\ZZ$. Therefore some $w\in L$ satisfies $\beta_L(v,w)=1$, and $\beta_L(v,L)=\ZZ$. This argument uses no symmetry and does not require $v$ to be isotropic.
 :::
 
-Assume henceforth that the integral lattices have symmetric pairing.
+Assume henceforth that the integral @{term:def:lattice/lattices} have symmetric pairing.
 
 ::: {.corollary #cor:hyperbolic-splitting title="Hyperbolic splitting of unimodular lattices"}
 
-Let $L$ be a nondegenerate (@def:polarization) unimodular lattice (@def:unimodular) containing a primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) vector.
+Let $L$ be a nondegenerate (@def:polarization) unimodular lattice (@def:unimodular) containing a @{term:def:saturation/primitive} isotropic (@def:orthogonal-complement) vector.
 Then $L$ splits (@def:hyperbolic-plane) off a rank-$2$ unimodular hyperbolic plane (@def:hyperbolic-plane):
 $$
 L \cong P\oplus P^{\perp L},
@@ -92,9 +92,9 @@ $$
 
 ::: {.proof}
 
-Let $e\in L$ be a primitive isotropic vector (@def:isotropic-subspace).
+Let $e\in L$ be a @{term:def:saturation/primitive} isotropic vector (@def:isotropic-subspace).
 By @lem:unimodular-divisibility choose $w\in L$ with $\beta_L(e, w) = 1$, and set $k\definedas w^2$.
-The sublattice $P\definedas\generators{e, w}$ has Gram matrix $\begin{bmatrix}0 & 1\\ 1 & k\end{bmatrix}$ of determinant $-1$, hence $P$ is a rank-$2$ unimodular sublattice, and it is primitive since a unimodular sublattice is saturated by the primitive-sublattice characterization (@prop:primitive-characterization).
+The sublattice $P\definedas\generators{e, w}$ has Gram matrix $\begin{bmatrix}0 & 1\\ 1 & k\end{bmatrix}$ of determinant $-1$, hence $P$ is a rank-$2$ unimodular sublattice, and it is @{term:def:saturation/primitive} since a unimodular sublattice is saturated by the primitive-sublattice characterization (@prop:primitive-characterization).
 The isometry type of $P$ is governed by the parity of $k = w^2$: the Gram matrix $\begin{bmatrix}0 & 1\\ 1 & k\end{bmatrix}$ gives $P\cong U$ when $k$ is even and $P\cong\latI_{1, 1}$ (the odd rank-$2$ unimodular hyperbolic lattice (@not:reflection-groups-sign-convention)) when $k$ is odd.
 We adjust $w$ within its coset to realize the parity dictated by $L$; note that adding to $w$ any vector of $\generators{e}^{\perp L}$ preserves $\beta_L(e, w) = 1$.
 
@@ -113,15 +113,15 @@ Since $P$ is unimodular, @prop:unimodular-splits gives $L\cong P\oplus P^{\perp 
 
 ::: {.definition #def:maximal-lattice title="Maximal lattices" defines="maximal lattice; maximal overlattice; maximal"}
 
-An even (@def:even-lattice) lattice $L'$ is @{term:def:maximal-lattice/maximal} if $A_{L',q}$ has no nonzero isotropic (@def:orthogonal-complement) quadratic subobject (@def:subobject-relation)
+An even (@def:even-lattice) @{term:def:lattice/lattice} $L'$ is @{term:def:maximal-lattice/maximal} if $A_{L',q}$ has no nonzero isotropic (@def:orthogonal-complement) quadratic subobject (@def:subobject-relation)
 $(H,0)\injects A_{L',q}$.
-A maximal overlattice (@def:overlattice) of $L$ is an even overlattice morphism
+A maximal overlattice (@def:overlattice) of $L$ is an even overlattice @{term:def:cells/morphism}
 $\iota\colon L\injects L'$ whose target (@def:codomain-of-a-map) is maximal.
 :::
 
 ::: {.lemma #lem:maximal-overlattice-exists title="Existence of maximal overlattices"}
 
-Every even (@def:even-lattice) lattice admits a maximal (@def:maximal-lattice) overlattice (@def:overlattice).
+Every even (@def:even-lattice) @{term:def:lattice/lattice} admits a maximal (@def:maximal-lattice) overlattice (@def:overlattice).
 A unimodular lattice (@def:unimodular) is maximal.
 :::
 
@@ -133,7 +133,7 @@ $$
 \isoto
 \operatorname{IsoSub}(A_{L,q})
 $$
-as posets (@def:preorder-category), with overlattices ordered by morphisms over $L$ and isotropic (@def:orthogonal-complement) quadratic subobjects (@def:subobject-relation) ordered by factorization.
+as posets (@def:preorder-category), with overlattices ordered by @{term:def:cells/morphisms} over $L$ and isotropic (@def:orthogonal-complement) quadratic subobjects (@def:subobject-relation) ordered by factorization.
 The discriminant module $A_L^\sharp$ has finite length, so $\operatorname{IsoSub}(A_{L,q})$ is a finite poset and has a maximal element.
 Its corresponding even overlattice admits no proper even overlattice, hence is maximal.
 For a unimodular lattice $A_{L,q}=0$, so the zero subobject is maximal.
@@ -141,14 +141,14 @@ For a unimodular lattice $A_{L,q}=0$, so the zero subobject is maximal.
 
 ::: {.definition #def:split-maximal title="Maximal lattices with two hyperbolic summands" defines="split maximal; u-oplus2-decomposable|$U^{\oplus2}$-decomposable"}
 
-A maximal (@def:maximal-lattice) lattice $L'$ of signature (@def:signature) $(2,n)$ is @{term:def:split-maximal/u-oplus2-decomposable} if
-$U^{\oplus2}\oplus L_0\isoto L'$ for some lattice $L_0$.
+A maximal (@def:maximal-lattice) @{term:def:lattice/lattice} $L'$ of signature (@def:signature) $(2,n)$ is @{term:def:split-maximal/u-oplus2-decomposable} if
+$U^{\oplus2}\oplus L_0\isoto L'$ for some @{term:def:lattice/lattice} $L_0$.
 Dawes uses the term @{term:def:split-maximal} for this decomposition hypothesis [@Daw22 §3.1].
 :::
 
 ::: {.theorem #thm:maximal-splits-for-large-n title="Maximal lattices of signature $(2,n)$ are $U^{\oplus2}$-decomposable for $n\geq5$"}
 
-Every maximal (@def:maximal-lattice) lattice of signature (@def:signature) $(2,n)$ with $n\geq5$ is $U^{\oplus2}$-decomposable.
+Every maximal (@def:maximal-lattice) @{term:def:lattice/lattice} of signature (@def:signature) $(2,n)$ with $n\geq5$ is $U^{\oplus2}$-decomposable.
 :::
 
 ::: {.proof}
@@ -159,13 +159,13 @@ Attwell-Duval; for smaller $n$, see also [@Nik80 Cor. 1.13.5].
 
 ::: {.theorem #thm:split-maximal-isotropic-transitivity title="Isotropic transitivity for an even maximal $U^{\oplus2}$-decomposable lattice"}
 
-Let $L'$ be an *even* (@def:form-axioms) maximal (@def:maximal-lattice) $U^{\oplus2}$-decomposable lattice of signature (@def:signature) $(2,n)$.
+Let $L'$ be an *even* (@def:form-axioms) maximal (@def:maximal-lattice) $U^{\oplus2}$-decomposable @{term:def:lattice/lattice} of signature (@def:signature) $(2,n)$.
 
 1. For any $x,y\in L'^{\mathrm{prim}}[0]$ there exists
    $\tau(x,y)\in\Orth^+(L')$ with $\tau(x,y)x=y$; hence $\Orth^+(L')$ acts
    transitively on $L'^{\mathrm{prim}}[0]$.
 
-2. Two primitive (@def:primitive-embedding) totally isotropic (@def:orthogonal-complement) embeddings
+2. Two @{term:def:saturation/primitive} totally isotropic (@def:orthogonal-complement) embeddings
    $\iota_i\colon E_i\injects L'$ lie in the same $\Orth^+(L')$-orbit if and only if
    $E_1^{\perp L'}/E_1\cong E_2^{\perp L'}/E_2$.
 :::
@@ -203,7 +203,7 @@ not characteristic when $p-q\not\equiv0\pmod 8$.
 
 ::: {.proposition #prop:odd-unimodular-rank-one-transitivity title="The odd lattice $B = \latI_{2,9}$: primitive isotropic vectors, full orthogonal group"}
 
-$\Orth(\latI_{2,9})$ acts transitively on the primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) vectors of $\latI_{2,9}$.
+$\Orth(\latI_{2,9})$ acts transitively on the @{term:def:saturation/primitive} isotropic (@def:orthogonal-complement) vectors of $\latI_{2,9}$.
 :::
 
 ::: {.proof}
@@ -211,8 +211,8 @@ $\Orth(\latI_{2,9})$ acts transitively on the primitive (@def:primitive-embeddin
 James' integral Witt theorem [@Jam68, Theorem, p. 303]: for $L$ unimodular, an isometry between primitive
 sublattices $J$, $K$ with $r(L)-\abs{\fs(L)}\geq2(r(J)+1)$ extends to an isometry of $L$ if and only
 if it carries characteristic vectors (@def:characteristic-vector) to characteristic vectors. For $B=\latI_{2,9}$ one has
-$r-\abs{\fs}=11-7=4=2(1+1)$, so the inequality holds for a primitive rank-one $J$ with equality, and
-it is the only hypothesis besides the characteristic clause. Given two primitive isotropic vectors (@def:isotropic-subspace) $v$,
+$r-\abs{\fs}=11-7=4=2(1+1)$, so the inequality holds for a @{term:def:saturation/primitive} rank-one $J$ with equality, and
+it is the only hypothesis besides the characteristic clause. Given two @{term:def:saturation/primitive} isotropic vectors (@def:isotropic-subspace) $v$,
 $w$, the isometry $\langle v\rangle\to\langle w\rangle$, $v\mapsto w$, therefore extends provided
 neither line is characteristic. Neither is, by @lem:characteristic-vectors-of-Ipq, since
 $2-9=-7\not\equiv0\pmod 8$; so the clause is vacuous and the isometry extends.
@@ -220,16 +220,16 @@ $2-9=-7\not\equiv0\pmod 8$; so the clause is vacuous and the isometry extends.
 
 ::: {.example #ex:I22-two-isotropic-orbits title="Two orbits of primitive isotropic vectors of $\latI_{2,2}$"}
 
-The lattice $\latI_{2,2}$ has $r-\abs{\fs}=4-0=4$, and $2-2\equiv0\pmod 8$. The vectors $c=(1,1,1,1)$ and
-$v=(1,0,1,0)$ are primitive and isotropic. The vector $c$ is characteristic, since
+The @{term:def:lattice/lattice} $\latI_{2,2}$ has $r-\abs{\fs}=4-0=4$, and $2-2\equiv0\pmod 8$. The vectors $c=(1,1,1,1)$ and
+$v=(1,0,1,0)$ are @{term:def:saturation/primitive} and isotropic. The vector $c$ is characteristic, since
 $c\cdot x=x_1+x_2-x_3-x_4\equiv x^2\pmod 2$ for every $x$; the vector $v$ is not, since $v\cdot e_2=0$
 and $e_2^2=1$. An isometry preserves the characteristic condition, so no isometry carries $c$ to $v$, and
-$\Orth(\latI_{2,2})$ is not transitive on primitive isotropic vectors.
+$\Orth(\latI_{2,2})$ is not transitive on @{term:def:saturation/primitive} isotropic vectors.
 :::
 
 ::: {.theorem #thm:stable-roots-of-doubled-unimodular-summand title="Root stabilizers and stable transitivity in $U\perp E(2)$"}
 
-Let $E$ be even unimodular of signature $(p,q)$ with $q>0$, and let $L=U\perp E(2)$. Write $\widetilde\Orth$ for the kernel of the quadratic discriminant representation. For every $r\in L$ with $r^2=-2$, put $N_r=r^{\perp L}$. Then
+Let $E$ be even unimodular of signature $(p,q)$ with $q>0$, and let $L=U\perp E(2)$. Write $\widetilde\Orth$ for the @{term:def:kernel-cokernel} of the quadratic discriminant representation. For every $r\in L$ with $r^2=-2$, put $N_r=r^{\perp L}$. Then
 $$
 \begin{gathered}
 N_r\cong\langle2\rangle\perp E(2)\cong I_{p+1,q}(2),\\
@@ -237,7 +237,7 @@ N_r\cong\langle2\rangle\perp E(2)\cong I_{p+1,q}(2),\\
 \Stab_{\widetilde\Orth(L)}(r)\xrightarrow[\sim]{\ \mathrm{res}\ }\widetilde\Orth(N_r).
 \end{gathered}
 $$
-The group $\widetilde\Orth(L)$ is transitive on the vectors of square $-2$.
+The @{term:def:group/group} $\widetilde\Orth(L)$ is transitive on the vectors of square $-2$.
 
 :::
 
@@ -255,15 +255,15 @@ It suffices therefore to compute the root stabilizer at $r_0=e-f$. Its perpendic
 $$
 b_N(x,k)=q_N(x)\pmod{\ZZ}\quad (x\in A_N).
 $$
-Indeed $A_N=\langle k\rangle\perp A_{E(2)}$, $b_N(k,k)=q_N(k)=1/2$ modulo $\ZZ$, and $q_{E(2)}$ takes integral values by evenness and unimodularity of $E$. Nondegeneracy makes $k$ unique. Therefore every isometry of $N$ fixes $k$ on the discriminant group, and the gluing criterion [@Nik80, Prop. 1.4.1, Cor. 1.5.2] extends it, with the identity on $r_0$, uniquely to $L$. This gives the first restriction isomorphism.
+Indeed $A_N=\langle k\rangle\perp A_{E(2)}$, $b_N(k,k)=q_N(k)=1/2$ modulo $\ZZ$, and $q_{E(2)}$ takes integral values by evenness and unimodularity of $E$. Nondegeneracy makes $k$ unique. Therefore every isometry of $N$ fixes $k$ on the discriminant group, and the gluing criterion [@Nik80, Prop. 1.4.1, Cor. 1.5.2] extends it, with the identity on $r_0$, uniquely to $L$. This gives the first restriction @{term:def:isomorphism-of-objects/isomorphism}.
 
-The isotropic gluing subgroup has perpendicular quotient canonically isometric to $k^\perp=A_{E(2)}$ in $A_N$: each class of the perpendicular modulo the gluing subgroup has a unique representative of the form $(0,x)$ with $x\in k^\perp$. Thus its discriminant action is precisely the restriction of the action on $A_N$ to $k^\perp$. Every isometry of $A_N$ fixes $k$, so restriction induces $\Orth(A_N)\cong\Orth(A_L)$, with inverse extension by the identity on $\langle k\rangle$. Since $N$ is even, indefinite and $2$-elementary, Nikulin's Theorem 3.6.3 [@Nik80, printed pp. 144--145] gives surjectivity of $\Orth(N)\to\Orth(A_N)$. Consequently the root stabilizer surjects onto $\Orth(A_L)$, and its discriminant kernel is exactly the inverse image of $\widetilde\Orth(N)$ under restriction. Given a transporter $g$ with $gr_0=r$, choose $h_0\in\Stab_{\Orth(L)}(r_0)$ of the same discriminant action; then $gh_0^{-1}\in\widetilde\Orth(L)$ sends $r_0$ to $r$. Conjugating the two stabilizer isomorphisms by a transporter gives the result at every root.
+The isotropic gluing subgroup has perpendicular quotient canonically isometric to $k^\perp=A_{E(2)}$ in $A_N$: each class of the perpendicular modulo the gluing subgroup has a unique representative of the form $(0,x)$ with $x\in k^\perp$. Thus its discriminant action is precisely the restriction of the action on $A_N$ to $k^\perp$. Every isometry of $A_N$ fixes $k$, so restriction induces $\Orth(A_N)\cong\Orth(A_L)$, with inverse extension by the identity on $\langle k\rangle$. Since $N$ is even, indefinite and $2$-elementary, Nikulin's Theorem 3.6.3 [@Nik80, printed pp. 144--145] gives surjectivity of $\Orth(N)\to\Orth(A_N)$. Consequently the root stabilizer surjects onto $\Orth(A_L)$, and its @{term:def:discriminant-rep/discriminant-kernel} is exactly the inverse image of $\widetilde\Orth(N)$ under restriction. Given a transporter $g$ with $gr_0=r$, choose $h_0\in\Stab_{\Orth(L)}(r_0)$ of the same discriminant action; then $gh_0^{-1}\in\widetilde\Orth(L)$ sends $r_0$ to $r$. Conjugating the two stabilizer @{term:def:isomorphism-of-objects/isomorphisms} by a transporter gives the result at every root.
 
 :::
 
 ::: {.lemma #lem:odd-unimodular-isotropic-splitting title="Splitting an odd unimodular lattice at a primitive isotropic line"}
 
-Let $L$ be an odd unimodular lattice (@def:unimodular) of signature $(p,q)$ and let $l$ be a primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) line of $L$.
+Let $L$ be an odd unimodular lattice (@def:unimodular) of signature $(p,q)$ and let $l$ be a @{term:def:saturation/primitive} isotropic (@def:orthogonal-complement) line of $L$.
 Then $L=P\perp M$ with $l\subset P\cong\latI_{1,1}$ and $M$ unimodular of signature $(p-1,q-1)$, and
 $l^{\perp L}=l\perp M$, so $l^{\perp L}/l\cong M$. Moreover:
 
@@ -275,14 +275,14 @@ $l^{\perp L}=l\perp M$, so $l^{\perp L}/l\cong M$. Moreover:
 
 By @cor:hyperbolic-splitting, $L$ being odd, $L=P\perp M$ with $l\subset P\cong\latI_{1,1}$, and $M$ is
 unimodular of signature $(p-1,q-1)$ because $P$ is unimodular of signature $(1,1)$. Let $e,f$ be an
-orthogonal basis (@def:based-module) of $P$ with $e^2=1$, $f^2=-1$. The primitive isotropic vectors (@def:isotropic-subspace) of $P$ are $\pm(e\pm f)$,
+orthogonal basis (@def:based-module) of $P$ with $e^2=1$, $f^2=-1$. The @{term:def:saturation/primitive} isotropic vectors (@def:isotropic-subspace) of $P$ are $\pm(e\pm f)$,
 so after replacing $f$ by $-f$ one has $l=\ZZ(e+f)$. An element $ae+bf+m$ with $m\in M$ is orthogonal to
 $l$ exactly when $a=b$, so $l^{\perp L}=l\perp M$.
 
 (1) An even (@def:even-lattice) unimodular lattice has signature $\equiv0\pmod 8$, and $1-8\not\equiv0\pmod 8$, so $M$ is odd
 and indefinite (@def:definiteness) of signature $(1,8)$, and $M\cong\latI_{1,8}$ by @thm:indefinite-unimodular-classification.
 
-(2) An even unimodular definite (@def:definiteness) lattice has rank divisible by $8$, so $M$, of rank $7$, is odd. The odd
+(2) An even unimodular definite (@def:definiteness) @{term:def:lattice/lattice} has rank divisible by $8$, so $M$, of rank $7$, is odd. The odd
 definite unimodular lattice of rank $7$ is unique by @thm:definite-unimodular-class-numbers and the first
 row of @tbl-unimodular-definite-class-numbers, for the negative-definite sign by the sign twist (@def:sign-twist-equivalence) that theorem
 records. So $M\cong\latI_{0,7}$.
@@ -290,15 +290,15 @@ records. So $M\cong\latI_{0,7}$.
 
 ::: {.lemma #lem:odd-rank-scaled-unimodular-line-transitivity title="Primitive isotropic lines of odd-rank scaled unimodular lattices"}
 
-Let $B$ be a nondegenerate integral unimodular lattice of odd rank and signature $(p,q)$, with $p,q\geq2$, and let $L=B(d)$ for a positive integer $d$. Then $\Orth(L)$ is transitive on its primitive isotropic vectors, hence on its primitive isotropic lines. In particular the set of $\Orth(L)$-orbits of primitive isotropic lines has exactly one element.
+Let $B$ be a nondegenerate integral unimodular lattice of odd rank and signature $(p,q)$, with $p,q\geq2$, and let $L=B(d)$ for a positive integer $d$. Then $\Orth(L)$ is transitive on its @{term:def:saturation/primitive} isotropic vectors, hence on its @{term:def:saturation/primitive} isotropic lines. In particular the set of $\Orth(L)$-orbits of @{term:def:saturation/primitive} isotropic lines has exactly one element.
 
 :::
 
 ::: {.proof}
 
-The form of $B$ is odd because an even unimodular integral lattice has even rank (its reduction modulo $2$ is nondegenerate alternating). By the indefinite unimodular classification, $B\cong\latI_{p,q}$ [@PS24, Theorem 2.3.1, p. 62]. In particular $B$ has a primitive isotropic vector, the sum of a positive and a negative unit vector. In that diagonal model every characteristic vector has all coordinates odd, and its square is congruent to $p-q$ modulo $8$ by @lem:characteristic-vectors-of-Ipq. Since the rank is odd, $p-q$ is odd; no isotropic vector is characteristic.
+The form of $B$ is odd because an even unimodular integral @{term:def:lattice/lattice} has even rank (its reduction modulo $2$ is nondegenerate alternating). By the indefinite unimodular classification, $B\cong\latI_{p,q}$ [@PS24, Theorem 2.3.1, p. 62]. In particular $B$ has a @{term:def:saturation/primitive} isotropic vector, the sum of a positive and a negative unit vector. In that diagonal model every characteristic vector has all coordinates odd, and its square is congruent to $p-q$ modulo $8$ by @lem:characteristic-vectors-of-Ipq. Since the rank is odd, $p-q$ is odd; no isotropic vector is characteristic.
 
-For an arbitrary primitive isotropic $v$, choose $w$ with $(v,w)=1$ using unimodularity. If $w^2$ is odd, there is an element $z\in v^\perp$ of odd square: otherwise, writing every $x\in B$ as $(v,x)w+z_x$ with $z_x\in v^\perp$ gives $x^2\equiv (v,x)\pmod 2$ and makes $v$ characteristic. Replace $w$ by $w+z$ in this case, so in either case $w$ has even square and $(v,w)=1$. Then $f=w-(w^2/2)v$ satisfies $f^2=0$, $(v,f)=1$. The span $\ZZ v+\ZZ f$ is unimodular, hence splits off orthogonally. Its complement is unimodular of signature $(p-1,q-1)$, of odd rank, hence odd and indefinite. Again the indefinite unimodular classification identifies the complement with $\latI_{p-1,q-1}$. For two primitive isotropic vectors choose these splittings; mapping the marked hyperbolic bases and any isometry between the two complements gives an integral isometry carrying the first vector to the second.
+For an arbitrary @{term:def:saturation/primitive} isotropic $v$, choose $w$ with $(v,w)=1$ using unimodularity. If $w^2$ is odd, there is an element $z\in v^\perp$ of odd square: otherwise, writing every $x\in B$ as $(v,x)w+z_x$ with $z_x\in v^\perp$ gives $x^2\equiv (v,x)\pmod 2$ and makes $v$ characteristic. Replace $w$ by $w+z$ in this case, so in either case $w$ has even square and $(v,w)=1$. Then $f=w-(w^2/2)v$ satisfies $f^2=0$, $(v,f)=1$. The span $\ZZ v+\ZZ f$ is unimodular, hence splits off orthogonally. Its complement is unimodular of signature $(p-1,q-1)$, of odd rank, hence odd and indefinite. Again the indefinite unimodular classification identifies the complement with $\latI_{p-1,q-1}$. For two @{term:def:saturation/primitive} isotropic vectors choose these splittings; mapping the marked hyperbolic bases and any isometry between the two complements gives an integral isometry carrying the first vector to the second.
 
 Scaling the form by $d$ does not change its integral orthogonal group, primitive vectors, or isotropic vectors, so the result follows for $L$.
 
@@ -307,32 +307,32 @@ Scaling the form by $d$ does not change its integral orthogonal group, primitive
 ::: {.proposition #prop:rank-nine-line-transitivity title="Primitive isotropic lines of $\latI_{1,8}$ and of its twist"}
 
 Let $L$ be $\latI_{1,8}$ or its twist $\latI_{1,8}(2)$, of rank $9$ and signature $(1,8)$. Then $\Orth(L)$
-and $\Orth^+(L)$ both act transitively on the primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) lines of $L$.
+and $\Orth^+(L)$ both act transitively on the @{term:def:saturation/primitive} isotropic (@def:orthogonal-complement) lines of $L$.
 :::
 
 ::: {.proof}
 
-Twisting by $2$ preserves the module, the isometry group (@def:group) as a subgroup of $\GL_9(\ZZ)$ and isotropy, so it
+Twisting by $2$ preserves the module, the isometry @{term:def:group/group} as a subgroup of $\GL_9(\ZZ)$ and isotropy, so it
 suffices to treat $L=\latI_{1,8}$.
 
-Let $\ZZ v$ and $\ZZ v'$ be primitive isotropic lines. By @lem:odd-unimodular-isotropic-splitting(2),
+Let $\ZZ v$ and $\ZZ v'$ be @{term:def:saturation/primitive} isotropic lines. By @lem:odd-unimodular-isotropic-splitting(2),
 $L=P\perp M=P'\perp M'$ with $v\in P$, $v'\in P'$, $P\cong P'\cong\latI_{1,1}$ and $M\cong M'\cong\latI_{0,7}$,
 and $v=\pm(e+f)$, $v'=\pm(e'+f')$ in orthogonal bases of $P$ and $P'$ as there. The isometry $P\to P'$ with
 $e\mapsto e'$, $f\mapsto f'$ and an isometry $M\to M'$ together give $g\in\Orth(L)$ with $g(\ZZ v)=\ZZ v'$.
 So $\Orth(L)$ is transitive on lines.
 
 By @lem:minus-identity-spinor-norm, $-\id_L\notin\Orth^+(L)$, since the positive index (@def:maximal-positive-definite-subspace) is $1$, and
-$\Orth^+(L)$ has index (@def:index) $2$ in $\Orth(L)$. Hence for $g$ carrying $\ZZ v$ to $\ZZ v'$, either $g$ or $-g$ lies
+$\Orth^+(L)$ has @{term:def:index} $2$ in $\Orth(L)$. Hence for $g$ carrying $\ZZ v$ to $\ZZ v'$, either $g$ or $-g$ lies
 in $\Orth^+(L)$, and $-g$ also carries $\ZZ v$ to $\ZZ v'$. So $\Orth^+(L)$ is transitive on lines too.
 :::
 
 ::: {.proposition #prop:rank-nine-vector-transitivity title="Primitive isotropic vectors of $\latI_{1,8}$ and of its twist"}
 
 Let $L$ be $\latI_{1,8}$ or $\latI_{1,8}(2)$, of signature $(1,8)$, and fix a component $C^+$ of the positive cone (@not:reflection-groups-sign-convention) $\theset{x\in L\otimes\bR\st x^2>0}$.
-For a primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) $v\in L$ the sign of $\beta_\bR(v,e)$ is independent of the choice of $e\in C^+$, because $\beta_\bR(v,-)$ has no zero on $C^+$ --- a zero would put the isotropic $v$ in the negative definite (@def:definiteness) hyperplane $e^{\perp}$ --- and $C^+$ is connected; call that sign the side of $v$.
+For a @{term:def:saturation/primitive} isotropic (@def:orthogonal-complement) $v\in L$ the sign of $\beta_\bR(v,e)$ is independent of the choice of $e\in C^+$, because $\beta_\bR(v,-)$ has no zero on $C^+$ --- a zero would put the isotropic $v$ in the negative definite (@def:definiteness) hyperplane $e^{\perp}$ --- and $C^+$ is connected; call that sign the side of $v$.
 Then
 
-1. $\Orth(L)$ acts transitively on the primitive isotropic vectors (@def:isotropic-subspace) of $L$;
+1. $\Orth(L)$ acts transitively on the @{term:def:saturation/primitive} isotropic vectors (@def:isotropic-subspace) of $L$;
 
 2. $\Orth^+(L)$ has exactly two orbits (@def:group-orbit) on them, the vectors of side $+1$ and the vectors of side $-1$; $-\id_L$ lies in $\Orth(L)\setminus\Orth^+(L)$ and exchanges the two;
 
@@ -342,7 +342,7 @@ Then
 
 ::: {.proof}
 
-Twisting by $2$ preserves the module, the isometry group (@def:group) as a subgroup of $\GL_9(\bZ)$ and isotropy, as in @prop:rank-nine-line-transitivity, so it suffices to treat $L=\latI_{1,8}$.
+Twisting by $2$ preserves the module, the isometry @{term:def:group/group} as a subgroup of $\GL_9(\bZ)$ and isotropy, as in @prop:rank-nine-line-transitivity, so it suffices to treat $L=\latI_{1,8}$.
 
 (1) By @prop:rank-nine-line-transitivity there is $g\in\Orth(L)$ with $g(\bZ v)=\bZ v'$, that is $g(v)=\pm v'$; composing with $-\id_L$, which lies in $\Orth(L)$, gives the sign.
 
@@ -360,7 +360,7 @@ So the two orbits are the two sides.
 
 ::: {.lemma #lem:split-isometry-spinor-norm title="Spinor norm of an isometry fixing a summand"}
 
-Let $B=P\perp M$ be an orthogonal splitting (@def:lattice-split) of a nondegenerate (@def:polarization) lattice and let $\varphi\in\Orth(M)$. Then
+Let $B=P\perp M$ be an orthogonal splitting (@def:lattice-split) of a nondegenerate (@def:polarization) @{term:def:lattice/lattice} and let $\varphi\in\Orth(M)$. Then
 $\spinornorm_\bR(\id_P\perp\varphi)=\spinornorm_\bR(\varphi)$, so $\id_P\perp\varphi\in\Orth^+(B)$ exactly
 when $\varphi\in\Orth^+(M)$.
 :::
@@ -370,47 +370,47 @@ when $\varphi\in\Orth^+(M)$.
 By the Cartan--Dieudonné theorem write $\varphi\otimes\bR=s_{u_1}\cdots s_{u_k}$ with anisotropic
 $u_i\in M\otimes\bR$. Each reflection $s_{u_i}$ of $B\otimes\bR$ fixes $P\otimes\bR$ pointwise and restricts
 to the reflection $s_{u_i}$ of $M\otimes\bR$, so $\id_P\perp\varphi=s_{u_1}\cdots s_{u_k}$ in
-$\Orth(B\otimes\bR)$, and the two spinor norms (@not:lattice-basic-invariants) agree by @def:spinor-norm. The group (@def:group) $\Orth^+$ is the kernel (@def:kernel-cokernel)
+$\Orth(B\otimes\bR)$, and the two spinor norms (@not:lattice-basic-invariants) agree by @def:spinor-norm. The @{term:def:group/group} $\Orth^+$ is the @{term:def:kernel-cokernel}
 of the real spinor norm.
 :::
 
 ::: {.lemma #lem:I29-plus-line-transitivity title="$\Orth^+(\latI_{2,9})$ on primitive isotropic lines and vectors"}
 
-$\Orth^+(\latI_{2,9})$ acts transitively on the primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) lines and on the primitive isotropic
+$\Orth^+(\latI_{2,9})$ acts transitively on the @{term:def:saturation/primitive} isotropic (@def:orthogonal-complement) lines and on the @{term:def:saturation/primitive} isotropic
 vectors of $\latI_{2,9}$.
 :::
 
 ::: {.proof}
 
-Let $B=\latI_{2,9}$ and let $l,l'$ be primitive isotropic lines. By
+Let $B=\latI_{2,9}$ and let $l,l'$ be @{term:def:saturation/primitive} isotropic lines. By
 @lem:odd-unimodular-isotropic-splitting(1), $B=P\perp M=P'\perp M'$ with $l=\ZZ(e+f)\subset P$,
 $l'=\ZZ(e'+f')\subset P'$ and $M\cong M'\cong\latI_{1,8}$. The isometry $\psi\colon P\to P'$ with
 $e\mapsto e'$, $f\mapsto f'$ and an isometry $\vartheta\colon M\to M'$ give $g=\psi\perp\vartheta\in\Orth(B)$
 with $g(l)=l'$. Put $\sigma'=\id_{P'}\perp(-\id_{M'})$. It fixes $l'$, and $\sigma'\notin\Orth^+(B)$ by
 @lem:split-isometry-spinor-norm, since $-\id_{M'}\notin\Orth^+(M')$ by @lem:minus-identity-spinor-norm.
-As $\Orth^+(B)$ has index (@def:index) $2$ in $\Orth(B)$, one of $g$ and $\sigma'g$ lies in $\Orth^+(B)$ and carries $l$
+As $\Orth^+(B)$ has @{term:def:index} $2$ in $\Orth(B)$, one of $g$ and $\sigma'g$ lies in $\Orth^+(B)$ and carries $l$
 to $l'$.
 
-For primitive isotropic vectors (@def:isotropic-subspace) $v,v'$, an element $g\in\Orth^+(B)$ with $g(\ZZ v)=\ZZ v'$ has $g(v)=\pm v'$,
+For @{term:def:saturation/primitive} isotropic vectors (@def:isotropic-subspace) $v,v'$, an element $g\in\Orth^+(B)$ with $g(\ZZ v)=\ZZ v'$ has $g(v)=\pm v'$,
 and $-\id_B\in\Orth^+(B)$ by @lem:minus-identity-spinor-norm, since the positive index (@def:maximal-positive-definite-subspace) is $2$.
 :::
 
 ::: {.theorem #thm:plane-transitivity-tco title="Primitive isotropic planes of $T_\Co$"}
 
-$\Orth^+(T_\Co)$ acts transitively on the primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) planes of $T_\Co$.
+$\Orth^+(T_\Co)$ acts transitively on the @{term:def:saturation/primitive} isotropic (@def:orthogonal-complement) planes of $T_\Co$.
 :::
 
 ::: {.proof}
 
 By @prop:tco-as-twist $T_\Co=B(2)$ with $B=\latI_{2,9}$. Twisting by $2$ preserves the module, isometries,
-orthogonality and isotropy, so $\Orth^+(T_\Co)=\Orth^+(B)$ as subgroups of $\GL(B)$, and the primitive
-isotropic planes of the two lattices are the same set.
+orthogonality and isotropy, so $\Orth^+(T_\Co)=\Orth^+(B)$ as subgroups of $\GL(B)$, and the @{term:def:saturation/primitive}
+isotropic planes of the two @{term:def:lattice/lattices} are the same set.
 
-Let $J,J'$ be primitive isotropic planes of $B$, and choose primitive isotropic lines $l\subset J$ and
-$l'\subset J'$; a primitive vector of a primitive sublattice is primitive in $B$. By
+Let $J,J'$ be @{term:def:saturation/primitive} isotropic planes of $B$, and choose @{term:def:saturation/primitive} isotropic lines $l\subset J$ and
+$l'\subset J'$; a primitive vector of a primitive sublattice is @{term:def:saturation/primitive} in $B$. By
 @lem:I29-plus-line-transitivity some $g\in\Orth^+(B)$ carries $l$ to $l'$. Split $B=P'\perp M'$ at $l'$ by
 @lem:odd-unimodular-isotropic-splitting(1), so $l'^{\perp B}=l'\perp M'$ with $M'\cong\latI_{1,8}$. An
-isotropic plane $K\supset l'$ lies in $l'^{\perp B}$, and $K=l'\oplus(K\cap M')$ with $K\cap M'$ a primitive
+isotropic plane $K\supset l'$ lies in $l'^{\perp B}$, and $K=l'\oplus(K\cap M')$ with $K\cap M'$ a @{term:def:saturation/primitive}
 isotropic line of $M'$, because the $M'$-component of an element of $K$ lies in $K$. Apply this to $K=g(J)$
 and $K=J'$. By @prop:rank-nine-line-transitivity some $\varphi\in\Orth^+(M')$ carries $g(J)\cap M'$ to
 $J'\cap M'$. Then $\id_{P'}\perp\varphi\in\Orth^+(B)$ by @lem:split-isometry-spinor-norm, it fixes $l'$, and it
@@ -419,7 +419,7 @@ carries $g(J)$ to $J'$. So $(\id_{P'}\perp\varphi)\circ g\in\Orth^+(B)$ carries 
 
 ::: {.corollary #cor:tco-isotropic-splitting title="Isotropic quotients of $T_\Co$"}
 
-Let $l$ be a primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) line and $J$ a primitive isotropic plane of $T_\Co$. Then
+Let $l$ be a @{term:def:saturation/primitive} isotropic (@def:orthogonal-complement) line and $J$ a @{term:def:saturation/primitive} isotropic plane of $T_\Co$. Then
 $T_\Co=\latI_{1,1}(2)\perp\latI_{1,8}(2)$ with $l\subset\latI_{1,1}(2)$, and
 $$
 l^{\perp T_\Co}/l\cong\latI_{1,8}(2),\qquad J^{\perp T_\Co}/J\cong\latI_{0,7}(2).
@@ -433,12 +433,12 @@ By @prop:tco-as-twist, $T_\Co=B(2)$ with $B=\latI_{2,9}$. Twisting by $2$ preser
 orthogonality and isotropy, so it suffices to prove the untwisted statements for $B$ and twist the result.
 The splitting and $l^{\perp B}/l\cong\latI_{1,8}$ are @lem:odd-unimodular-isotropic-splitting(1).
 
-For $J$, choose a primitive isotropic line $l\subset J$ and split (@def:split-form) $B=P\perp M$ at $l$. As in the proof of
-@thm:plane-transitivity-tco, $J=l\oplus\ZZ m$ with $\ZZ m$ a primitive isotropic line of
+For $J$, choose a @{term:def:saturation/primitive} isotropic line $l\subset J$ and split (@def:split-form) $B=P\perp M$ at $l$. As in the proof of
+@thm:plane-transitivity-tco, $J=l\oplus\ZZ m$ with $\ZZ m$ a @{term:def:saturation/primitive} isotropic line of
 $M\cong\latI_{1,8}$. Then $J^{\perp B}=\theset{x\in l\perp M\st x\cdot m=0}=l\perp m^{\perp M}$, and
 $m^{\perp M}=\ZZ m\perp N$ with $N\cong\latI_{0,7}$ by @lem:odd-unimodular-isotropic-splitting(2). Hence
 $J^{\perp B}=J\perp N$ and $J^{\perp B}/J\cong\latI_{0,7}$.
 
-The lattice $U\perp U\perp\latI_{0,7}$ is odd, unimodular and indefinite (@def:definiteness) of signature $(2,9)$, so it is
+The @{term:def:lattice/lattice} $U\perp U\perp\latI_{0,7}$ is odd, unimodular and indefinite (@def:definiteness) of signature $(2,9)$, so it is
 isometric to $B$ by @thm:indefinite-unimodular-classification.
 :::

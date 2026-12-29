@@ -17,7 +17,7 @@ notes: |-
 
 ::: {.proposition #prop:vectors-of-given-square title="Vectors of a given square"}
 
-1. Let $L$ be a @{term:def:definiteness/definite} lattice of rank $n$ with Gram matrix $G$ in a @{term:def:based-module}, let $\varepsilon = 1$ if $L$ is @{term:def:definiteness/positive-definite} and $\varepsilon = -1$ if it is @{term:def:definiteness/negative-definite}, and let $\lambda > 0$ be the smallest eigenvalue of $\varepsilon G$.
+1. Let $L$ be a @{term:def:definiteness/definite} @{term:def:lattice/lattice} of rank $n$ with Gram matrix $G$ in a @{term:def:based-module}, let $\varepsilon = 1$ if $L$ is @{term:def:definiteness/positive-definite} and $\varepsilon = -1$ if it is @{term:def:definiteness/negative-definite}, and let $\lambda > 0$ be the smallest eigenvalue of $\varepsilon G$.
    Then for every $c\geq 0$
    $$
    \#\theset{v\in L : \varepsilon v^2 \leq c} \leq \qty{2\sqrt{c/\lambda}+1}^{n} ,
@@ -72,7 +72,7 @@ So $(g(e),g(f))$ is one of $(e,f)$, $(f,e)$, $(-e,-f)$, $(-f,-e)$, and each of t
 
 | Question | Definite $L$ | Indefinite $L$ |
 | --- | --- | --- |
-| Vectors of square $c$ | finite list | orbit representatives and group generators |
+| Vectors of square $c$ | finite list | orbit representatives and @{term:def:group/group} generators |
 | Theta series | convergent for $\lvert q\rvert<1$ | coefficient of $q^0$ infinite for $U$ |
 | $\Orth(L)$ | finite, by action on the vectors of a fixed square | order $4$ for $U$ (@prop:orthogonal-group-of-definite-lattice) |
 | $W(L)$ | finite Weyl group | simple roots by Vinberg's algorithm |
@@ -84,7 +84,7 @@ So $(g(e),g(f))$ is one of $(e,f)$, $(f,e)$, $(-e,-f)$, $(-f,-e)$, and each of t
 
 ::: {.lemma #lem:subdiagram-type-integer-gram title="The type of a subdiagram is the signature of an integer matrix"}
 
-Let $L$ be an integral lattice, let $\theset{r_i}_{i\in I}$ be simple roots of a @{term:def:coxeter-polytope} with $r_i^2<0$, and suppose that $g_{ij}\leq 1$ for all $i\neq j$ in $I$, so that $\Sigma_I$ has a @{term:def:coxeter-matrix} $M[I,I]$ with $g_{ij} = \cos(\pi/m_{ij})$ (@def:coxeter-vinberg-diagram).
+Let $L$ be an integral @{term:def:lattice/lattice}, let $\theset{r_i}_{i\in I}$ be simple roots of a @{term:def:coxeter-polytope} with $r_i^2<0$, and suppose that $g_{ij}\leq 1$ for all $i\neq j$ in $I$, so that $\Sigma_I$ has a @{term:def:coxeter-matrix} $M[I,I]$ with $g_{ij} = \cos(\pi/m_{ij})$ (@def:coxeter-vinberg-diagram).
 Let $R_I = (r_i\cdot r_j)_{i,j\in I}$, an integer matrix.
 Then $\operatorname{sig}(\RR^I, G[I,I]) = \operatorname{sig}(\QQ^I, R_I)$, and $G[I,I]$ and $R_I$ have the same connected components.
 Hence the type of $\Sigma_I$ in @def:coxeter-system-type, and the type of the @{term:def:coxeter-subdiagram} in @def:elliptic-subdiagram, are determined by the signature over $\QQ$ of the integer matrix $R_I$, componentwise.

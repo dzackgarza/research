@@ -3,7 +3,7 @@
 ## The lattice and its invariants
 
 For a number field $K/\mathbb Q$, its ring of integers $\mathcal O_K$ is a free
-abelian group. The trace pairing defines the integral lattice
+abelian @{term:def:group/group}. The trace pairing defines the integral @{term:def:lattice/lattice}
 
 $$
 T_K=(\mathcal O_K,B_K),\qquad
@@ -28,8 +28,8 @@ T_K\cong T_L
 $$
 
 The theorem permits wild ramification. For finite abelian extensions, the paper
-also gives a sufficient condition: an isomorphism between their Dirichlet
-character groups that preserves the conductor and parity of each character
+also gives a sufficient condition: an @{term:def:isomorphism-of-objects/isomorphism} between their Dirichlet
+character @{term:def:group/groups} that preserves the conductor and parity of each character
 induces an integral trace-lattice isometry [@Zha26, Theorem 7.1]. Parity means the value at $-1$.
 
 ## Real signature
@@ -39,7 +39,7 @@ $2\operatorname{Re}(zw)$. In real coordinates this has matrix
 $\operatorname{diag}(2,-2)$. Each real place contributes a positive square.
 Consequently the trace pairing has signature $(r_1+r_2,r_2)$.
 
-Thus the trace lattice is indefinite when $r_2>0$. The sign of its determinant
+Thus the trace @{term:def:lattice/lattice} is indefinite when $r_2>0$. The sign of its determinant
 only records the parity of the negative index; the full signature records the
 negative index itself.
 
@@ -47,9 +47,9 @@ negative index itself.
 
 A power basis of a defining polynomial need not be an integral
 basis of the maximal order. Its trace determinant can therefore describe a
-different lattice. If $\mathbb Z[\alpha]\subseteq\mathcal O_K$ has index $m$,
+different @{term:def:lattice/lattice}. If $\mathbb Z[\alpha]\subseteq\mathcal O_K$ has @{term:def:index} $m$,
 the two trace determinants differ by the factor $m^2$, from the determinant
-rule for a change of lattice basis.
+rule for a change of @{term:def:lattice/lattice} basis.
 
 For cyclic extensions, degree, signature and field discriminant therefore decide integral trace-lattice isometry.
 
@@ -61,5 +61,5 @@ $$
 
 Agreement of the invariant tuples answers existence under the theorem's
 hypotheses; it does not itself specify $P$. For general abelian fields, preserving
-the group law and the conductor and parity functions is stronger than matching
+the @{term:def:group/group} law and the conductor and parity functions is stronger than matching
 an unordered list of conductor values.

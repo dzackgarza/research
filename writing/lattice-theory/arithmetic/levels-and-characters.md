@@ -2,7 +2,7 @@
 
 ::: {.definition #def:lattice-level title="Arithmetic level" defines="quadratic level; bilinear denominator; n-q-l|$N_q(L)$; n-b-l|$N_b(L)$"}
 
-Let $L$ be a @{term:def:polarization/nondegenerate} integral lattice.
+Let $L$ be a @{term:def:polarization/nondegenerate} integral @{term:def:lattice/lattice}.
 Its @{term:def:lattice-level} is
 $$
 N_q(L)
@@ -28,8 +28,8 @@ $$
 
 ::: {.definition #def:modular-lattice-global title="$N$-modular lattices" defines="$N$-modular lattice; n--modular|$N$-modular"}
 
-Let $L$ be a @{term:def:polarization/nondegenerate} integral lattice and $N>0$.
-The lattice is @{term:def:modular-lattice-global/n--modular} when there exists an isometry
+Let $L$ be a @{term:def:polarization/nondegenerate} integral @{term:def:lattice/lattice} and $N>0$.
+The @{term:def:lattice/lattice} is @{term:def:modular-lattice-global/n--modular} when there exists an isometry
 $$
 \phi\colon L^\#(N)\isoto L.
 $$
@@ -39,7 +39,7 @@ For $N=1$ this is unimodularity.
 
 ::: {.definition #def:lattice-bad-primes title="Bad primes of an integral lattice" defines="bad prime; l-b-f-p|$L_{\bF_p}$; bad-primes|bad primes; sigma-l|$\Sigma_L$"}
 
-For a @{term:def:polarization/nondegenerate} integral lattice $L$, define the set @{term:def:lattice-bad-primes/sigma-l} of @{term:def:lattice-bad-primes/bad-primes} by
+For a @{term:def:polarization/nondegenerate} integral @{term:def:lattice/lattice} $L$, define the set @{term:def:lattice-bad-primes/sigma-l} of @{term:def:lattice-bad-primes/bad-primes} by
 $$
 \Sigma_L
 \definedas
@@ -54,7 +54,7 @@ is nondegenerate.
 
 ::: {.definition #def:lattice-discriminant-character title="The discriminant quadratic character" defines="discriminant quadratic character; delta-l|$\Delta_L$; chi-l|$\chi_L$; d-l|$d_L$"}
 
-Let $L$ be a @{term:def:polarization/nondegenerate} integral lattice of rank $2m$.
+Let $L$ be a @{term:def:polarization/nondegenerate} integral @{term:def:lattice/lattice} of rank $2m$.
 Set
 $$
 \Delta_L\definedas(-1)^m\disc{L}.
@@ -97,7 +97,7 @@ The quotient $\Delta_L/d_L$ is a rational square and $p\nmid d_L$, so this holds
 
 ::: {.proposition #prop:positive-lattice-theta-modularity title="Theta series of an even positive-definite lattice"}
 
-Let $L$ be an @{term:def:even-lattice/even} positive-definite lattice of rank $2m$ and quadratic
+Let $L$ be an @{term:def:even-lattice/even} positive-definite @{term:def:lattice/lattice} of rank $2m$ and quadratic
 level (@def:lattice-level) $N=N_q(L)$. Its theta series is
 $$
 \Theta_L(\tau)
@@ -112,18 +112,18 @@ It is a holomorphic modular form of weight $m$ on $\Gamma_0(N)$
 with discriminant character $\chi_L$ of
 @def:lattice-discriminant-character [@Han13, section on theta series].
 The positive-definiteness assumption makes each coefficient finite.
-For an @{term:def:definiteness/indefinite} lattice, this unregularized series does not define
+For an @{term:def:definiteness/indefinite} @{term:def:lattice/lattice}, this unregularized series does not define
 the same holomorphic modular form.
 :::
 
 ::: {.proof}
 Set $Q(x)=\beta(x,x)/2$.
 Evenness makes $Q$ integer-valued, and @def:lattice-level gives exactly the least $N$ for which $NQ$ is integral on the dual lattice.
-The positive definite ellipsoids $Q(x)\leq n$ are compact, hence contain finitely many lattice points.
+The positive definite ellipsoids $Q(x)\leq n$ are compact, hence contain finitely many @{term:def:lattice/lattice} points.
 Gaussian decay gives locally uniform convergence on the upper half-plane.
 Apply Hanke's [Corollary 2.3.2](https://swc-math.github.io/aws/2009/09HankeNotes.pdf#page=29) to $Q$.
 The even rank $2m$ gives weight $m$ and trivial multiplier.
 The character of the signed determinant $(-1)^m\det(\beta)$ is induced by the fundamental discriminant $d_L$, giving $\chi_L$ on the units modulo $N$.
-For an indefinite form the negative cone contains a rational vector and hence a nonzero lattice vector $v$.
+For an indefinite form the negative cone contains a rational vector and hence a nonzero @{term:def:lattice/lattice} vector $v$.
 Along the multiples of $v$ the summands grow in absolute value, so the series fails to converge.
 :::

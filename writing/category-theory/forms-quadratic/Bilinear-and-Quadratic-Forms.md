@@ -41,7 +41,7 @@ $$
 \definedas
 \Hom_{R\text{-}\mathbf{Mod}}\qty{\Gamma_R^2(M),W}.
 $$
-For $f\colon M\to N$, the morphism $\Gamma_R^2(f)[x]=[f(x)]$ gives pullback by precomposition, so
+For $f\colon M\to N$, the @{term:def:cells/morphism} $\Gamma_R^2(f)[x]=[f(x)]$ gives pullback by precomposition, so
 $$
 \operatorname{Quad}_{R,W}\colon(R\text{-}\mathbf{Mod})^{\opop}\too R\text{-}\mathbf{Mod}
 $$
@@ -50,7 +50,7 @@ is a presheaf.
 
 ::: {.definition #def:form-categories title="Form categories" defines="$\mathcal B_{R,W}$; mcq-r-w|$\mcq_{R,W}$; variable-value category; bil-mod-r|$\mathbf{BilMod}_R$; p-bil|$p_{\mathrm{Bil}}$; quad-mod-r|$\mathbf{QuadMod}_R$; p-quad|$p_{\mathrm{Quad}}$"}
 
-For fixed value module $W$, define $\mathcal B_{R,W}$ to have pairs $(M,b)$ with $b\in\Bil_{R,W}(M)$ and morphisms
+For fixed value module $W$, define $\mathcal B_{R,W}$ to have pairs $(M,b)$ with $b\in\Bil_{R,W}(M)$ and @{term:def:cells/morphisms}
 $$
 f\in\Hom_{R\text{-}\mathbf{Mod}}(M,N)
 $$
@@ -60,7 +60,7 @@ b_M=b_N\circ(f\tensor_Rf).
 $$
 Define $\mcq_{R,W}$ similarly from $\operatorname{Quad}_{R,W}$.
 
-Define the @{term:def:form-categories/variable-value-category} $\mathbf{BilMod}_R$ to have triples $(M,W,b)$ and morphisms
+Define the @{term:def:form-categories/variable-value-category} $\mathbf{BilMod}_R$ to have triples $(M,W,b)$ and @{term:def:cells/morphisms}
 $$
 (f,u)\colon(M,W,b_M)\too(N,V,b_N)
 $$
@@ -74,26 +74,26 @@ p_{\mathrm{Bil}}\colon\mathbf{BilMod}_R\too R\text{-}\mathbf{Mod},
 \qquad
 (M,W,b)\longmapsto W
 $$
-has fibre $p_{\mathrm{Bil}}^{-1}(W)=\mathcal B_{R,W}$.
-Define $\mathbf{QuadMod}_R$ and $p_{\mathrm{Quad}}$ analogously using $\Gamma_R^2(M)$; its fibre over $W$ is $\mcq_{R,W}$.
+has @{term:def:fiber-over-point/fibre} $p_{\mathrm{Bil}}^{-1}(W)=\mathcal B_{R,W}$.
+Define $\mathbf{QuadMod}_R$ and $p_{\mathrm{Quad}}$ analogously using $\Gamma_R^2(M)$; its @{term:def:fiber-over-point/fibre} over $W$ is $\mcq_{R,W}$.
 :::
 
 ::: {.proposition #prop:bilmod-cokernels title="Cokernels in the variable-value form category"}
-The category $\mathbf{BilMod}_R$ has zero object $(0,0,0)$. For a morphism
+The category $\mathbf{BilMod}_R$ has zero object $(0,0,0)$. For a @{term:def:cells/morphism}
 $(f,u):(M,W,b)\to(N,V,c)$, put
 $$
 J=\operatorname{im}u+
  \langle c(f(M),N),\,c(N,f(M))\rangle_R\subseteq V.
 $$
-Its cokernel is $(N/f(M),V/J,\bar c)$ with the quotient maps. Its kernel is
+Its @{term:def:kernel-cokernel/cokernel} is $(N/f(M),V/J,\bar c)$ with the quotient maps. Its @{term:def:kernel-cokernel} is
 $(\ker f,\ker u,b|_{\ker f})$. These constructions do not make this category abelian: $\mathbf{BilMod}_{\mathbb Z}$ is not additive.
 :::
 
 ::: {.proof}
-Bilinearity makes the form descend to $V/J$ in both arguments. If a form morphism $(g,v)$ kills $(f,u)$, then $g f=0$ and $v u=0$, and
-$v c(fm,n)=c'(gfm,gn)=0$, with the analogous equality in the other argument. Thus both components factor uniquely through the displayed quotients, and the factored maps still preserve the form. This is the cokernel universal property. The kernel follows because $u b(x,y)=c(fx,fy)=0$ on $\ker f$; every morphism killed by $(f,u)$ factors through both module kernels.
+Bilinearity makes the form descend to $V/J$ in both arguments. If a form @{term:def:cells/morphism} $(g,v)$ kills $(f,u)$, then $g f=0$ and $v u=0$, and
+$v c(fm,n)=c'(gfm,gn)=0$, with the analogous equality in the other argument. Thus both components factor uniquely through the displayed quotients, and the factored maps still preserve the form. This is the @{term:def:kernel-cokernel/cokernel} universal property. The @{term:def:kernel-cokernel} follows because $u b(x,y)=c(fx,fy)=0$ on $\ker f$; every @{term:def:cells/morphism} killed by $(f,u)$ factors through both module @{term:def:kernel-cokernel/kernels}.
 
-For nonadditivity, let $A=(\mathbb Z,0,0)$ and $P=(\mathbb Z^2,0,0)$. Maps from any object to $A$ are arbitrary maps of its module to $\mathbb Z$, so $P=A\times A$. Let $H=(\mathbb Z^2,\mathbb Z,c)$, with $c(x,y)=x_1y_2+x_2y_1$. The two coordinate inclusions $A\to H$ are form morphisms, but no map $P\to H$ restricts to both: its module map would be identity and its value map zero, contradicting $c(e_1,e_2)=1$. The product with its canonical inclusions is therefore not a biproduct. In particular the cokernel of $A\to H$, $1\mapsto e_1$, has value module zero, not $\mathbb Z$. Componentwise quotients are valid only when the mixed pairings already lie in $\operatorname{im}u$.
+For nonadditivity, let $A=(\mathbb Z,0,0)$ and $P=(\mathbb Z^2,0,0)$. Maps from any object to $A$ are arbitrary maps of its module to $\mathbb Z$, so $P=A\times A$. Let $H=(\mathbb Z^2,\mathbb Z,c)$, with $c(x,y)=x_1y_2+x_2y_1$. The two coordinate inclusions $A\to H$ are form @{term:def:cells/morphisms}, but no map $P\to H$ restricts to both: its module map would be identity and its value map zero, contradicting $c(e_1,e_2)=1$. The product with its canonical inclusions is therefore not a biproduct. In particular the @{term:def:kernel-cokernel/cokernel} of $A\to H$, $1\mapsto e_1$, has value module zero, not $\mathbb Z$. Componentwise quotients are valid only when the mixed pairings already lie in $\operatorname{im}u$.
 :::
 
 ::: {.notation #not:form-diagonal title="Diagonal and switch of a bilinear form" defines="$U$; delta-m|$\Delta_M$; q-b|$q_b$; tau|$\tau$"}
@@ -124,7 +124,7 @@ The form $b$ is @{term:def:alternating-form/alternating} if $q_b=0$ (@not:form-d
 :::
 
 ::: {.definition #def:even-bilinear-form title="Even bilinear forms" defines="even bilinear form; even|even"}
-Let $2W$ be the image of multiplication by $2$ on $W$. The form $b$ is @{term:def:even-bilinear-form/even} if $q_b$ (@not:form-diagonal) factors through a quadratic map $\widetilde q_b\in\operatorname{Quad}_{R,2W}(M)$:
+Let $2W$ be the @{term:def:codomain-of-a-map/image} of multiplication by $2$ on $W$. The form $b$ is @{term:def:even-bilinear-form/even} if $q_b$ (@not:form-diagonal) factors through a quadratic map $\widetilde q_b\in\operatorname{Quad}_{R,2W}(M)$:
 $$
 q_b=U(2W\injects W)\circ U(\widetilde q_b).
 $$
@@ -181,7 +181,7 @@ $$
 $$
 
 If $b$ is symmetric, $b^\sharp={}^\sharp b$, so the two exact sequences are the same and the common radical and coradical are written $\radic(M)$ and $\operatorname{corad}(M)$.
-If $b$ is @{term:def:skew-symmetric-form/skew-symmetric}, ${}^\sharp b=-b^\sharp$; multiplication by $-1$ on $\Hom_R(M,W)$ induces the unique isomorphisms between the corresponding kernels and cokernels.
+If $b$ is @{term:def:skew-symmetric-form/skew-symmetric}, ${}^\sharp b=-b^\sharp$; multiplication by $-1$ on $\Hom_R(M,W)$ induces the unique @{term:def:isomorphism-of-objects/isomorphisms} between the corresponding @{term:def:kernel-cokernel/kernels} and @{term:def:kernel-cokernel/cokernels}.
 :::
 
 ::: {.definition #def:orthogonal-sum title="Orthogonal sum" defines="orthogonal sum; orthogonal-sums|orthogonal sums"}
@@ -198,7 +198,7 @@ b_{M\perp N}\circ(\iota_M\tensor\iota_N)&=0,
 b_{M\perp N}\circ(\iota_N\tensor\iota_M)&=0.
 \end{aligned}
 $$
-The biproduct coherence morphisms of $R\text{-}\mathbf{Mod}$ are form-preserving for these forms, giving the symmetric monoidal category (@def:braided-symmetric)
+The biproduct coherence @{term:def:cells/morphisms} of $R\text{-}\mathbf{Mod}$ are form-preserving for these forms, giving the symmetric monoidal category (@def:braided-symmetric)
 $$
 \qty{
 \mathcal B_{R,W},
@@ -264,13 +264,13 @@ M
 \too\operatorname{corad}_{\mathrm R}(\iota)
 \too0.
 $$
-If $b$ is symmetric, then $\lambda_{\iota}^{\mathrm L}=\lambda_{\iota}^{\mathrm R}$; the universal properties of @{term:def:kernel-cokernel} and @{term:def:kernel-cokernel/cokernel} give unique isomorphisms (@def:isomorphism-of-objects)
+If $b$ is symmetric, then $\lambda_{\iota}^{\mathrm L}=\lambda_{\iota}^{\mathrm R}$; the universal properties of @{term:def:kernel-cokernel} and @{term:def:kernel-cokernel/cokernel} give unique @{term:def:isomorphism-of-objects/isomorphisms}
 $$
 {}^{\perp_b}T\isoto T^{\perp_b},
 \qquad
 \operatorname{corad}_{\mathrm L}(\iota)\isoto\operatorname{corad}_{\mathrm R}(\iota)
 $$
-commuting with the four structure morphisms above.
+commuting with the four structure @{term:def:cells/morphisms} above.
 
 The subobject $\iota$ is @{term:def:orthogonal-complement/isotropic} when
 $$
@@ -320,15 +320,15 @@ $$
 
 ::: {.proof}
 
-In $R\text{-}\mathbf{Mod}$ a subobject of $M$ is determined by the image of any representative, and $S\subseteq T$ holds exactly when the image of $S$ is contained in the image of $T$.
-By the @{term:def:exact-complex/exact} sequence that defines $S^{\perp_b}$, the image of $\kappa_\iota^{\mathrm R}$ is
+In $R\text{-}\mathbf{Mod}$ a subobject of $M$ is determined by the @{term:def:codomain-of-a-map/image} of any representative, and $S\subseteq T$ holds exactly when the @{term:def:abelian-category/image} of $S$ is contained in the @{term:def:abelian-category/image} of $T$.
+By the @{term:def:exact-complex/exact} sequence that defines $S^{\perp_b}$, the @{term:def:abelian-category/image} of $\kappa_\iota^{\mathrm R}$ is
 $$
 \{x\in M : b(y,x)=0\text{ for all }y\in\iota(S)\},
 $$
 which depends only on $\iota(S)$, so $S^\perp$ depends only on the subobject $S$.
 If $\iota(S)\subseteq\iota'(T)$, every $x$ orthogonal to $\iota'(T)$ is orthogonal to $\iota(S)$, so $T^\perp\subseteq S^\perp$.
 
-Both $S\subseteq T^\perp$ and $T\subseteq S^\perp$ state that $b(y,z)=0$ for all $y$ in the image of $T$ and $z$ in the image of $S$, the second after the symmetry $b(y,z)=b(z,y)$.
+Both $S\subseteq T^\perp$ and $T\subseteq S^\perp$ state that $b(y,z)=0$ for all $y$ in the @{term:def:codomain-of-a-map/image} of $T$ and $z$ in the @{term:def:codomain-of-a-map/image} of $S$, the second after the symmetry $b(y,z)=b(z,y)$.
 So the two conditions are equivalent.
 
 Regard $(-)^\perp$ as two order-preserving maps $F\colon\operatorname{Sub}(M)\too\operatorname{Sub}(M)^{\mathrm{op}}$ and $G\colon\operatorname{Sub}(M)^{\mathrm{op}}\too\operatorname{Sub}(M)$.
@@ -340,8 +340,8 @@ Hence $S^\perp=S^{\perp\perp\perp}$.
 
 ::: {.definition #def:nondegenerate-reduction title="Nondegenerate reduction" defines="$B^{\mathrm{nd}}$; nondegenerate reduction; t-perp|$T^\perp$"}
 
-Let $B=(M,W,b)$ be a symmetric bilinear module, and let $\iota\colon\radic(B)\injects M$ be the kernel of $b^\sharp$ (@def:polarization).
-The radical inclusion defines the morphism
+Let $B=(M,W,b)$ be a symmetric bilinear module, and let $\iota\colon\radic(B)\injects M$ be the @{term:def:kernel-cokernel} of $b^\sharp$ (@def:polarization).
+The radical inclusion defines the @{term:def:cells/morphism}
 $$
 \rho_B=(\iota,0)\colon(\radic(B),0,0)\too(M,W,b)
 $$
@@ -368,28 +368,28 @@ $$
 ::: {.proposition #prop:radical-quotient-descent title="Morphisms induced on radical quotients"}
 
 For a symmetric bilinear module $B=(M,W,b)$, the object $B^{\mathrm{nd}}$ is $(M/\radic(B),W,\bar b)$, where $\bar b([x],[y])=b(x,y)$, and its form is nondegenerate.
-Let $(f,u)\colon B\to C=(N,V,c)$ be a morphism of $\mathbf{BilMod}_R$ between symmetric bilinear modules.
-It induces a morphism $(\bar f,u)\colon B^{\mathrm{nd}}\to C^{\mathrm{nd}}$ commuting with the quotient maps if and only if
+Let $(f,u)\colon B\to C=(N,V,c)$ be a @{term:def:cells/morphism} of $\mathbf{BilMod}_R$ between symmetric bilinear modules.
+It induces a @{term:def:cells/morphism} $(\bar f,u)\colon B^{\mathrm{nd}}\to C^{\mathrm{nd}}$ commuting with the quotient maps if and only if
 $$
 f(\radic(B))\subseteq\radic(C).
 $$
-The induced morphism is unique, with $\bar f([x])=[f(x)]$.
-These induced maps preserve identities and composition; in particular, every isomorphism of symmetric bilinear modules induces an isomorphism of their nondegenerate reductions.
+The induced @{term:def:cells/morphism} is unique, with $\bar f([x])=[f(x)]$.
+These induced maps preserve identities and composition; in particular, every @{term:def:isomorphism-of-objects/isomorphism} of symmetric bilinear modules induces an @{term:def:isomorphism-of-objects/isomorphism} of their nondegenerate reductions.
 :::
 
 ::: {.proof}
 
-Symmetry gives $b(\radic(B),M)=0=b(M,\radic(B))$. The cokernel formula of @prop:bilmod-cokernels therefore leaves the value module $W$ unchanged and gives the asserted quotient form. If $[x]$ lies in its radical, then $b(x,y)=0$ for every $y\in M$, so $x\in\radic(B)$ and $[x]=0$.
+Symmetry gives $b(\radic(B),M)=0=b(M,\radic(B))$. The @{term:def:kernel-cokernel/cokernel} formula of @prop:bilmod-cokernels therefore leaves the value module $W$ unchanged and gives the asserted quotient form. If $[x]$ lies in its radical, then $b(x,y)=0$ for every $y\in M$, so $x\in\radic(B)$ and $[x]=0$.
 
-The universal property of the module quotient gives $\bar f$ exactly under the displayed containment. The equation $c(fx,fy)=u(b(x,y))$ then descends to $\bar c(\bar f[x],\bar f[y])=u(\bar b([x],[y]))$, proving that $(\bar f,u)$ is a form morphism. Uniqueness gives the assertions about identities and composition. If $(f,u)$ is an isomorphism, then for $x\in\radic(B)$ and $n=f(y)\in N$ one has $c(fx,n)=u(b(x,y))=0$. Applying the same argument to the inverse gives $f(\radic(B))=\radic(C)$, so the two induced maps are inverse.
+The universal property of the module quotient gives $\bar f$ exactly under the displayed containment. The equation $c(fx,fy)=u(b(x,y))$ then descends to $\bar c(\bar f[x],\bar f[y])=u(\bar b([x],[y]))$, proving that $(\bar f,u)$ is a form @{term:def:cells/morphism}. Uniqueness gives the assertions about identities and composition. If $(f,u)$ is an @{term:def:isomorphism-of-objects/isomorphism}, then for $x\in\radic(B)$ and $n=f(y)\in N$ one has $c(fx,n)=u(b(x,y))=0$. Applying the same argument to the inverse gives $f(\radic(B))=\radic(C)$, so the two induced maps are inverse.
 :::
 
 ::: {.example #ex:radical-quotient-not-functor title="A form morphism that does not descend"}
 
 Let $B=(\bZ,\bZ,0)$ and $C=(\bZ^2,\bZ,h)$, where $h((x_1,x_2),(y_1,y_2))=x_1y_2+x_2y_1$.
-The map $(f,\id_\bZ)$ with $f(x)=(x,0)$ is a bilinear-module morphism, since $h(fx,fy)=0$.
+The map $(f,\id_\bZ)$ with $f(x)=(x,0)$ is a bilinear-module @{term:def:cells/morphism}, since $h(fx,fy)=0$.
 But $\radic(B)=\bZ$ and $\radic(C)=0$, whereas $f(\bZ)\ne0$.
-Thus this morphism does not induce a map on radical quotients, and the objectwise construction of @def:nondegenerate-reduction does not define an endofunctor on all morphisms of $\mathbf{BilMod}_R$.
+Thus this @{term:def:cells/morphism} does not induce a map on radical quotients, and the objectwise construction of @def:nondegenerate-reduction does not define an endofunctor on all @{term:def:cells/morphisms} of $\mathbf{BilMod}_R$.
 :::
 
 ::: {.theorem #thm:orthogonal-decomposition title="Orthogonal decomposition"}
@@ -399,19 +399,19 @@ $$
 \iota\colon T\injects M
 $$
 be a bilinear submodule on which the restricted form is @{term:def:polarization/perfect}.
-Then the canonical orthogonal-sum morphism
+Then the canonical orthogonal-sum @{term:def:cells/morphism}
 $$
 T\perp T^{\perp_b}
 \too
 M
 $$
-is an isomorphism (@def:isomorphism-of-objects).
+is an @{term:def:isomorphism-of-objects/isomorphism}.
 :::
 
 ::: {.proof}
 
 When $W=R$, $M\cong T\perp T^{\perp_b}$ [@MH73, I §3.1].
-For arbitrary $W$ and each $m\in M$, the functional $t\mapsto b(m,\iota(t))$ equals $b(\iota(t_0),\iota(t))$ for a unique $t_0\in T$ by perfectness of $b|_T$, and then $m-\iota(t_0)\in T^{\perp_b}$ by symmetry. The kernel of the sum map is zero because $T\cap T^{\perp_b}$ is the @{term:def:kernel-cokernel} of the perfect form $b_T$. Here $T^{\perp_b}$ is the orthogonal complement of @def:orthogonal-complement with its restricted form.
+For arbitrary $W$ and each $m\in M$, the functional $t\mapsto b(m,\iota(t))$ equals $b(\iota(t_0),\iota(t))$ for a unique $t_0\in T$ by perfectness of $b|_T$, and then $m-\iota(t_0)\in T^{\perp_b}$ by symmetry. The @{term:def:kernel-cokernel} of the sum map is zero because $T\cap T^{\perp_b}$ is the @{term:def:kernel-cokernel} of the perfect form $b_T$. Here $T^{\perp_b}$ is the orthogonal complement of @def:orthogonal-complement with its restricted form.
 :::
 
 ## Gram matrices and the determinant {#sec-gram-determinant}
@@ -461,7 +461,7 @@ The @{term:def:cartan-matrix} of the family is
 $$
 A_{ij}=\frac{2\,b(\alpha_i,\alpha_j)}{b(\alpha_j,\alpha_j)} ,
 $$
-normalized by the second index.
+normalized by the second [index]{.other-sense}.
 For the simple roots of a @{term:def:root-system-base/root-system} these entries are the @{term:def:cartan-matrix/cartan-integers}, as in [@Hum72, §11.1].
 
 Write $G=(b(\alpha_i,\alpha_j))_{i,j}$ for the Gram matrix of the family, obtained by pulling $b$ back to $R^\ell$ along $e_i\mapsto\alpha_i$ as in @prop:gram-matrix-free-module. Then
@@ -473,7 +473,7 @@ $$
 G_{ij}=d_j\,A_{ij}.
 $$
 
-Normalizing by the first index instead produces $A^{\mathsf T}$, and when $2$ is a unit the recovery identity is $G_{ij}=d_i(A^{\mathsf T})_{ij}$.
+Normalizing by the first [index]{.other-sense} instead produces $A^{\mathsf T}$, and when $2$ is a unit the recovery identity is $G_{ij}=d_i(A^{\mathsf T})_{ij}$.
 
 $G$ is symmetric, while $A$ need not be. A nonsymmetric $A$ cannot be the Gram matrix of a symmetric form. For $R=\bQ$ and $\ell=2$, take
 $$
@@ -483,7 +483,7 @@ d=(-1,-2),
 \qquad
 A=\begin{pmatrix}2&-1\\-2&2\end{pmatrix}.
 $$
-Here $d_2A_{12}=(-2)(-1)=2=G_{12}$, whereas $d_1A_{12}=(-1)(-1)=1$, so only the second index recovers $G$ from $A$.
+Here $d_2A_{12}=(-2)(-1)=2=G_{12}$, whereas $d_1A_{12}=(-1)(-1)=1$, so only the second [index]{.other-sense} recovers $G$ from $A$.
 Unequal diagonal weights alone do not force nonsymmetry: $G=\operatorname{diag}(2,4)$ gives $d=(1,2)$ and $A=2I_2$.
 :::
 
@@ -542,7 +542,7 @@ with
 $$
 (b_M\tensor_R b_N)(x\tensor_R u,\;y\tensor_R v)=b_M(x,y)\tensor_R b_N(u,v),
 $$
-induced by the morphism
+induced by the @{term:def:cells/morphism}
 $$
 M\tensor_RN\tensor_RM\tensor_RN
 \too
@@ -581,8 +581,8 @@ $$
 \det\qty{b(\lambda)}=\lambda^{\,n}\det(b).
 $$
 
-A morphism $f$ of @def:form-categories satisfies $f^{*}b_N=b_M$ and hence $f^{*}(\lambda b_N)=\lambda b_M$, so $(-)(\lambda)$ is an endofunctor of $\mathcal B_{R,W}$ which is the identity on underlying maps.
-For $\lambda$ a unit it is an isomorphism (@def:isomorphism-of-objects) of categories with inverse $(-)(\lambda^{-1})$, and $(-)(-1)$ is an involution.
+A @{term:def:cells/morphism} $f$ of @def:form-categories satisfies $f^{*}b_N=b_M$ and hence $f^{*}(\lambda b_N)=\lambda b_M$, so $(-)(\lambda)$ is an endofunctor of $\mathcal B_{R,W}$ which is the identity on underlying maps.
+For $\lambda$ a unit it is an @{term:def:isomorphism-of-objects/isomorphism} of categories with inverse $(-)(\lambda^{-1})$, and $(-)(-1)$ is an @{term:def:endomorphism-monoid/involution}.
 :::
 
 ## Signatures at real places {#sec-signature}
@@ -627,12 +627,12 @@ Then every component of $\operatorname{sig}_R(M,b)$ has radical dimension $0$.
 :::
 
 ::: {.proof}
-By @prop:pairing-duality-base-change, the adjoint after scalar extension along $\sigma$ is the scalar extension of $b^\sharp$. It remains an isomorphism, so its kernel is zero.
+By @prop:pairing-duality-base-change, the adjoint after scalar extension along $\sigma$ is the scalar extension of $b^\sharp$. It remains an @{term:def:isomorphism-of-objects/isomorphism}, so its @{term:def:kernel-cokernel} is zero.
 :::
 
 ::: {.example #ex:nondegenerate-real-specialization title="An injective adjoint with a degenerate real specialization"}
 Take $R=\bR[t]$, $M=R$ and $b(x,y)=txy$.
-Both adjoints are multiplication by $t$, which is injective because $R$ is an integral domain, so $b$ is nondegenerate.
+Both adjoints are multiplication by $t$, which is injective because $R$ is an integral [domain]{.other-sense}, so $b$ is nondegenerate.
 For $\sigma\colon R\to\bR$, $p(t)\mapsto p(0)$, the scalar-extended form is zero on the one-dimensional space $M\tensor_{R,\sigma}\bR$.
 Hence $\operatorname{sig}_\sigma(M,b)=(0,0,1)$.
 :::
@@ -640,7 +640,7 @@ Hence $\operatorname{sig}_\sigma(M,b)=(0,0,1)$.
 ::: {.theorem #thm:sylvester title="Sylvester's law of inertia"}
 
 Let $F$ be an ordered field and let $b$ be a @{term:def:polarization/perfect} symmetric bilinear form on a finite-dimensional $F$-vector space $V$.
-Then $V\cong V^{+}\perp V^{-}$ with $b$ @{term:def:definiteness/positive-definite} on $V^{+}$ and @{term:def:definiteness/negative-definite} on $V^{-}$, and the two dimensions depend only on the isomorphism (@def:isomorphism-of-objects) class of $(V,b)$: $\dim V^{+}$ is the greatest dimension of a @{term:def:definiteness/positive-definite} subspace of $V$ [@MH73, III §2.5].
+Then $V\cong V^{+}\perp V^{-}$ with $b$ @{term:def:definiteness/positive-definite} on $V^{+}$ and @{term:def:definiteness/negative-definite} on $V^{-}$, and the two dimensions depend only on the @{term:def:isomorphism-of-objects/isomorphism} class of $(V,b)$: $\dim V^{+}$ is the greatest dimension of a @{term:def:definiteness/positive-definite} subspace of $V$ [@MH73, III §2.5].
 So the signature of @def:signature is $(\dim V^{+},\dim V^{-},0)$ and $p+q=\dim V$.
 For a @{term:def:definiteness} $b$ the same conclusions hold with $r=\dim\radic(V)$ nonzero, and $p+q+r=\dim V$.
 :::
@@ -692,7 +692,7 @@ For units $u,u'\in R^\times$, $\langle u\rangle\cong\langle u'\rangle$ if and on
 :::
 
 ::: {.proof}
-An isomorphism of the underlying rank-one @{term:def:free-module/free-modules} sends the basis of the second to $\alpha e$ in the first for a unit $\alpha$. It preserves the form precisely when $u'=b(\alpha e,\alpha e)=\alpha^2u$.
+An @{term:def:isomorphism-of-objects/isomorphism} of the underlying rank-one @{term:def:free-module/free-modules} sends the basis of the second to $\alpha e$ in the first for a unit $\alpha$. It preserves the form precisely when $u'=b(\alpha e,\alpha e)=\alpha^2u$.
 :::
 
 ::: {.definition #def:hyperbolic-plane title="The hyperbolic plane" defines="hyperbolic plane; u|$U$; hyperbolic-planes|hyperbolic planes"}
@@ -726,7 +726,7 @@ Every perfect (@def:polarization) symmetric form (@def:form-axioms) on a finite-
 $$
 V\cong S\perp A
 $$
-with $S$ split (@def:split-form) and $A$ anisotropic [@MH73, III §1.1], and $A$ is determined up to isomorphism (@def:isomorphism-of-objects) by the Witt class (@def:witt-class) of $V$ [@MH73, III §1.7].
+with $S$ split (@def:split-form) and $A$ anisotropic [@MH73, III §1.1], and $A$ is determined up to @{term:def:isomorphism-of-objects/isomorphism} by the Witt class (@def:witt-class) of $V$ [@MH73, III §1.7].
 Here $\dim S=2\,i(V)$ and $\dim A=\dim V-2\,i(V)$.
 :::
 
@@ -739,7 +739,7 @@ So the induction produces $S\perp A$ with $A$ anisotropic over any field.
 
 Since $A$ is anisotropic, $i(S\perp A)+i(S)\leq\dim S=2i(S)$ [@MH73, III Lem. 1.3 and the paragraph following its proof].
 Every totally isotropic subspace of $S$ is also totally isotropic in $S\perp A$, so the reverse inequality gives $i(V)=i(S)$.
-The anisotropic representative of a @{term:def:witt-class} is unique up to isomorphism over every field, including characteristic $2$ [@MH73, III Thm. 1.7].
+The anisotropic representative of a @{term:def:witt-class} is unique up to @{term:def:isomorphism-of-objects/isomorphism} over every field, including characteristic $2$ [@MH73, III Thm. 1.7].
 For $S=0$ and $A=H(F)$ (@def:hyperbolic-form), the standard isotropic line in $A$ has dimension $1=\tfrac12\dim A$, so $i(S\perp A)=1$ whereas $i(S)=0$.
 :::
 
@@ -750,7 +750,7 @@ Each summand $\langle1\rangle\perp\langle-1\rangle$ is split [@MH73, I §6.1], s
 
 Over $\bQ$ the @{term:def:witt-index} can be strictly smaller.
 The form $x^{2}+y^{2}-3z^{2}$ has signature $(2,1,0)$, so $\min(p,q)=1$, and it is anisotropic over $\bQ$, so its @{term:def:witt-index} is $0$.
-For a primitive integral solution of $x^{2}+y^{2}=3z^{2}$, reduction modulo $3$ forces $3\mid x$ and $3\mid y$ because $-1$ is not a square modulo $3$; then $9\mid3z^{2}$ gives $3\mid z$, contradicting primitivity.
+For a @{term:def:saturation/primitive} integral solution of $x^{2}+y^{2}=3z^{2}$, reduction modulo $3$ forces $3\mid x$ and $3\mid y$ because $-1$ is not a square modulo $3$; then $9\mid3z^{2}$ gives $3\mid z$, contradicting primitivity.
 :::
 
 ::: {#not:signature-pair-and-integer .notation title="The signature as a pair and as an integer" defines="signature at the ordering"}
@@ -785,7 +785,7 @@ $$
 If $2$ is invertible on $W$, division by $2$ gives inverse @{term:def:equivalence-of-objects/equivalences} between symmetric bilinear forms and quadratic forms.
 For a general value module, they define parallel functors whose composites are multiplication by $2$.
 
-For discriminant forms, the isomorphism (@def:isomorphism-of-objects)
+For discriminant forms, the @{term:def:isomorphism-of-objects/isomorphism}
 $$
 \bQ/2\bZ\too\bQ/\bZ,
 \qquad w\longmapsto w/2,

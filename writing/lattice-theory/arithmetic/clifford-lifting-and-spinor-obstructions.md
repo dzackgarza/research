@@ -4,7 +4,7 @@ An identification
 $$
 \operatorname{Mon}(\mathcal L)=\widetilde O^+(L)
 $$
-is a theorem about a specified moduli problem and its integral variation $\mathcal L$. The algebraic group on the right is constructed from the lattice: it is the common kernel of the discriminant action and the real spinor character.
+is a theorem about a specified moduli problem and its integral variation $\mathcal L$. The algebraic @{term:def:group-object/group} on the right is constructed from the @{term:def:lattice/lattice}: it is the common @{term:def:kernel-cokernel} of the discriminant action and the real spinor character.
 
 ## Quadratic modules and Clifford lifts
 
@@ -13,19 +13,19 @@ $$
 b_q(x,y)=q(x+y)-q(x)-q(y),\qquad
 b_q^\sharp\colon M\longrightarrow M^\vee.
 $$
-The polar form is *perfect* if $b_q^\sharp$ is an isomorphism. For a @{term:def:free-module} of finite rank, perfectness is equivalent to the polar Gram determinant being a unit. Over an integral domain, injectivity of $b_q^\sharp$ is equivalent to nondegeneracy over the fraction field.
+The polar form is *perfect* if $b_q^\sharp$ is an @{term:def:isomorphism-of-objects/isomorphism}. For a @{term:def:free-module} of finite rank, perfectness is equivalent to the polar Gram determinant being a unit. Over an integral [domain]{.other-sense}, injectivity of $b_q^\sharp$ is equivalent to nondegeneracy over the fraction field.
 
-Hahn–O'Meara call the quadratic module *nonsingular* when its associated bilinear form is nonsingular; their bilinear definition requires an isomorphism to the dual. This is the hypothesis in their ring-valued spinor-norm construction, together with freeness of finite rank [@HO89, §5.1A, Proposition 5.1.5, §5.1D, and §7.2C, pp. 418–419].
+Hahn–O'Meara call the quadratic module *nonsingular* when its associated bilinear form is nonsingular; their bilinear definition requires an @{term:def:isomorphism-of-objects/isomorphism} to the dual. This is the hypothesis in their ring-valued spinor-norm construction, together with freeness of finite rank [@HO89, §5.1A, Proposition 5.1.5, §5.1D, and §7.2C, pp. 418–419].
 
 The Clifford algebra is
 $$
 C(M,q)=T_R(M)/(v\otimes v-q(v)1\mid v\in M).
 $$
-It has a parity involution $c\mapsto c'$ and a Clifford conjugation $c\mapsto\bar c$, the anti-involution with $\bar v=-v$ for $v\in M$. Put $N(c)=c\bar c$. A homogeneous unit $c$ acts by the twisted adjoint formula
+It has a parity @{term:def:endomorphism-monoid/involution} $c\mapsto c'$ and a Clifford conjugation $c\mapsto\bar c$, the anti-involution with $\bar v=-v$ for $v\in M$. Put $N(c)=c\bar c$. A homogeneous unit $c$ acts by the twisted adjoint formula
 $$
 v\longmapsto c v(c')^{-1}.
 $$
-For an $R$-algebra $A$, put $M_A=M\otimes_R A$ and $C_A=C(M_A,q_A)$. Define the group functor
+For an $R$-algebra $A$, put $M_A=M\otimes_R A$ and $C_A=C(M_A,q_A)$. Define the [group]{.other-sense} functor
 $$
 G(A)=\{c\in C_A^\times:
 c\text{ is locally homogeneous},\quad
@@ -35,11 +35,11 @@ Locally homogeneous means homogeneous on an open cover of $\operatorname{Spec}A$
 
 ## Lifting torsors
 
-Let $S=\operatorname{Spec}R$. The phrase *fppf locally* means after a faithfully flat cover locally of finite presentation. A torsor under a group sheaf $K$ is a sheaf with a $K$-action which is locally isomorphic to $K$ acting on itself. Its class lies in the pointed set $H^1_{\mathrm{fppf}}(S,K)$; the distinguished class is the trivial torsor.
+Let $S=\operatorname{Spec}R$. The phrase *fppf locally* means after a faithfully flat cover locally of finite presentation. A torsor under a @{term:def:group/group} sheaf $K$ is a sheaf with a $K$-action which is locally isomorphic to $K$ acting on itself. Its class lies in the pointed set $H^1_{\mathrm{fppf}}(S,K)$; the distinguished class is the trivial torsor.
 
 ::: {.proposition #prop:clifford-lift-obstruction title="Local existence and global lifting"}
 
-Let $p\colon G\to H$ be a homomorphism of fppf sheaves of @{term:def:group/groups}. Put $K=\ker p$ and let $I\subseteq H$ be its sheaf image. Then
+Let $p\colon G\to H$ be a homomorphism of fppf sheaves of @{term:def:group/groups}. Put $K=\ker p$ and let $I\subseteq H$ be its sheaf @{term:def:codomain-of-a-map/image}. Then
 $$
 1\longrightarrow K\longrightarrow G\longrightarrow I\longrightarrow1
 $$
@@ -49,13 +49,13 @@ $$
 \xrightarrow{\delta}H^1_{\mathrm{fppf}}(S,K),\qquad
 \delta(g)=[P_g].
 $$
-Thus $g$ lifts globally if and only if $\delta(g)$ is trivial. Membership in $I(S)$ is the preceding, separate condition that $g$ lifts locally. If $K$ is central in $G$, then $\delta$ is a homomorphism to the abelian group $H^1_{\mathrm{fppf}}(S,K)$.
+Thus $g$ lifts globally if and only if $\delta(g)$ is trivial. Membership in $I(S)$ is the preceding, separate condition that $g$ lifts locally. If $K$ is central in $G$, then $\delta$ is a homomorphism to the abelian @{term:def:group/group} $H^1_{\mathrm{fppf}}(S,K)$.
 :::
 
 ::: {.proof}
 
-1. **Local trivialization.** Membership in the sheaf image means that a cover admits lifts $u_i$ of $g$. On each member of this cover, $k\mapsto u_i k$ identifies $K$ with $P_g$: two lifts differ by a unique element of $\ker p$.
-2. **Exactness.** The fiber has a global section precisely when $g\in p(G(S))$. A torsor has a global section precisely when it is trivial. This proves exactness at $I(S)$; the preceding terms follow from $K=\ker p$.
+1. **Local trivialization.** Membership in the sheaf @{term:def:codomain-of-a-map/image} means that a cover admits lifts $u_i$ of $g$. On each member of this cover, $k\mapsto u_i k$ identifies $K$ with $P_g$: two lifts differ by a unique element of $\ker p$.
+2. **Exactness.** The @{term:def:injective-map/fiber} has a global section precisely when $g\in p(G(S))$. A torsor has a global section precisely when it is trivial. This proves exactness at $I(S)$; the preceding terms follow from $K=\ker p$.
 3. **Central case.** For local lifts $u_i$ of $g$ and $v_i$ of $h$, write $u_j=u_i k_{ij}$ and $v_j=v_i\ell_{ij}$. Centrality gives $u_jv_j=u_iv_i k_{ij}\ell_{ij}$. The cocycle of the product is therefore the product of the cocycles.
 :::
 
@@ -63,7 +63,7 @@ For the Clifford map $p\colon G\to O(q)$, the sheaf $I$ consists of isometries w
 
 ## Discriminant modules and the classical exact sequence
 
-A *discriminant module* over $R$ is a pair $(P,f)$ consisting of an invertible $R$-module and an isomorphism $f\colon P^{\otimes2}\simeq R$. Tensor product defines the group $\operatorname{Disc}(R)$ of their isomorphism classes. There are canonical identifications and an exact sequence
+A *discriminant module* over $R$ is a pair $(P,f)$ consisting of an invertible $R$-module and an @{term:def:isomorphism-of-objects/isomorphism} $f\colon P^{\otimes2}\simeq R$. Tensor product defines the @{term:def:group/group} $\operatorname{Disc}(R)$ of their @{term:def:isomorphism-of-objects/isomorphism} classes. There are canonical identifications and an exact sequence
 $$
 \operatorname{Disc}(R)\simeq H^1_{\mathrm{fppf}}(R,\mu_2),\qquad
 1\longrightarrow R^\times/(R^\times)^2
@@ -88,7 +88,7 @@ $$
 $$
 Multiplication of intertwiner lines proves that this is a homomorphism. Its torsor consists of local generators $u$ with $u\bar u=1$. A generator of norm $a\in R^\times$ acquires norm one after adjoining a square root of $a$ and rescaling [@HO89, §7.2C, pp. 418–421].
 
-Write $O_{\mathrm{rot}}(M)$ for the kernel of their Clifford residue, the locally constant parity of the intertwiner line. Their notation for this group is $O^+(M)$. Restricting to even lifts gives
+Write $O_{\mathrm{rot}}(M)$ for the @{term:def:kernel-cokernel} of their Clifford residue, the locally constant parity of the intertwiner line. Their notation for this @{term:def:group/group} is $O^+(M)$. Restricting to even lifts gives
 $$
 1\longrightarrow\mu_2(R)\longrightarrow\operatorname{Spin}(M)
 \longrightarrow O_{\mathrm{rot}}(M)
@@ -112,9 +112,9 @@ Base change sends $(L_g,f_g)$ to $(L_g\otimes_R A,f_g\otimes_R A)$. Whenever the
 $$
 \theta_A(g_A)=\operatorname{Disc}(R\to A)(\theta_R(g)).
 $$
-For a domain $R$ with fraction field $F$, a generically nondegenerate form has the *generic* obstruction $\theta_F(g_F)$.
+For a @{term:def:codomain-of-a-map/domain} $R$ with fraction field $F$, a generically nondegenerate form has the *generic* obstruction $\theta_F(g_F)$.
 
-Assume $\operatorname{char}F\ne2$ and put $V=M\otimes_R F$. Let $\operatorname{Pin}(V)$ denote the norm-one homogeneous Clifford group defined by Clifford conjugation. Define $E_R^{\mathrm{gen}}$ by the Cartesian square of groups
+Assume $\operatorname{char}F\ne2$ and put $V=M\otimes_R F$. Let $\operatorname{Pin}(V)$ denote the norm-one homogeneous Clifford @{term:def:group/group} defined by Clifford conjugation. Define $E_R^{\mathrm{gen}}$ by the Cartesian square of @{term:def:group/groups}
 
 \begin{tikzcd}
 E_R^{\mathrm{gen}} \arrow[r] \arrow[d] \arrow[dr, phantom, "\lrcorner", very near start]
@@ -134,7 +134,7 @@ $$
 \longrightarrow O(M,q)(R)
 \xrightarrow{\,g\mapsto\theta_F(g_F)\,}F^\times/(F^\times)^2.
 $$
-Indeed, projection from the pullback has the same kernel as the field Clifford map, and its image consists precisely of isometries admitting a norm-one Clifford lift over $F$.
+Indeed, projection from the pullback has the same @{term:def:kernel-cokernel} as the field Clifford map, and its @{term:def:codomain-of-a-map/image} consists precisely of isometries admitting a norm-one Clifford lift over $F$.
 
 ## Algebraic spinor morphisms and their kernels
 
@@ -144,7 +144,7 @@ For the norm-one Clifford map $p\colon G\to O(q)$ over an arbitrary ring, define
 $$
 K_{\mathrm{lift},R}(M)=\operatorname{im}\qty{G(R)\xrightarrow{p}O(M,q)(R)}.
 $$
-With $I$ and $K$ as in @prop:clifford-lift-obstruction, this is the inverse image of the trivial torsor under the pointed-set map $\delta\colon I(R)\to H^1_{\mathrm{fppf}}(R,K)$. Its domain consists of the isometries admitting fppf-local lifts.
+With $I$ and $K$ as in @prop:clifford-lift-obstruction, this is the inverse image of the trivial torsor under the pointed-set map $\delta\colon I(R)\to H^1_{\mathrm{fppf}}(R,K)$. Its [domain]{.other-sense} consists of the isometries admitting fppf-local lifts.
 :::
 
 ::: {.definition #def:algebraic-spinor-kernels title="Full algebraic spinor kernel" defines="full algebraic spinor kernel; k-r-m|$K_R(M)$"}
@@ -168,17 +168,17 @@ $$
 K_R(M)=K_{\mathrm{lift},R}(M),\qquad
 K_R^{\mathrm{ev}}(M)=\operatorname{im}\qty{\operatorname{Spin}(M)(R)\to O(M,q)(R)}.
 $$
-Thus the image of $\operatorname{Spin}$ is the residue-zero subgroup of the full spinor kernel.
+Thus the @{term:def:codomain-of-a-map/image} of $\operatorname{Spin}$ is the residue-zero subgroup of the full spinor @{term:def:kernel-cokernel}.
 
 ::: {.definition #def:generic-spinor-kernel title="Generic spinor kernel" defines="generic spinor kernel; theta-f-m|$\theta_F^M$; k-f-m|$K_F(M)$"}
 
-For a domain $R$ with fraction field $F$ of characteristic different from $2$, assume only that $q_F$ is @{term:def:polarization/nondegenerate}. Define
+For a [domain]{.other-sense} $R$ with fraction field $F$ of characteristic different from $2$, assume only that $q_F$ is @{term:def:polarization/nondegenerate}. Define
 $$
 \theta_F^M\colon O(M,q)(R)\to F^\times/(F^\times)^2,\quad
 g\mapsto\theta_F(g_F),\qquad
 K_F(M)=\ker\theta_F^M.
 $$
-Then @{term:def:generic-spinor-kernel/k-f-m} is the image of $E_R^{\mathrm{gen}}$, and @{term:def:module-base-change/base-change} of lifts gives
+Then @{term:def:generic-spinor-kernel/k-f-m} is the @{term:def:codomain-of-a-map/image} of $E_R^{\mathrm{gen}}$, and @{term:def:module-base-change/base-change} of lifts gives
 $K_{\mathrm{lift},R}(M)\subseteq K_F(M)$.
 :::
 
@@ -205,10 +205,10 @@ $\operatorname{im}(\theta_R)\cap\ker(c)=\{1\}$.
 ::: {.proof}
 
 1. **Image.** The identity $\theta_A(j(g))=c(\theta_R(g))$ says that $j(g)\in K_A(M_A)$ exactly when $\theta_R(g)\in\ker c$. Thus the indicated restriction of $\theta_R$ maps onto $\operatorname{im}(\theta_R)\cap\ker c$.
-2. **Kernel.** The kernel of that restriction is $\ker\theta_R=K_R(M)$.
+2. **Kernel.** The @{term:def:kernel-cokernel} of that restriction is $\ker\theta_R=K_R(M)$.
 :::
 
-For a nondegenerate integral lattice $L$, set
+For a nondegenerate integral @{term:def:lattice/lattice} $L$, set
 $$
 \theta_{\mathbb Q}^L(g)=\theta_{\mathbb Q}(g_{\mathbb Q}),\qquad
 \chi_{\mathrm{sp}}(g)=\operatorname{sgn}\qty{\theta_{\mathbb Q}^L(g)},
@@ -223,7 +223,7 @@ $$
 \qty{\mathbb Q_{>0}^\times/(\mathbb Q^\times)^2}
 \longrightarrow1.
 $$
-The proof is the image-and-kernel argument of @prop:spinor-kernel-base-change. Equality holds exactly when no nontrivial positive square class occurs in the rational spinor image.
+The proof is the image-and-kernel argument of @prop:spinor-kernel-base-change. Equality holds exactly when no nontrivial positive square class occurs in the rational spinor @{term:def:codomain-of-a-map/image}.
 
 If $L$ is even and its polar form is unimodular, the integral construction applies. Both maps
 $$
@@ -231,23 +231,23 @@ $$
 \longrightarrow\operatorname{Disc}(\mathbb Q)
 \longrightarrow\operatorname{Disc}(\mathbb R)=\{+1,-1\}
 $$
-are injective on the image of $\operatorname{Disc}(\mathbb Z)$. Therefore
+are injective on the @{term:def:codomain-of-a-map/image} of $\operatorname{Disc}(\mathbb Z)$. Therefore
 $$
 K_{\mathbb Z}(L)=K_{\mathbb Q}(L)=K_{\mathbb R}(L),
 \qquad
 \operatorname{im}\operatorname{Spin}(L)(\mathbb Z)
 =SO(L)\cap K_{\mathbb R}(L).
 $$
-For a nonunimodular lattice, the rational-to-real equality criterion still applies. The @{term:def:integral-clifford-lifting-subgroup} is @def:integral-clifford-lifting-subgroup.
+For a nonunimodular @{term:def:lattice/lattice}, the rational-to-real equality criterion still applies. The @{term:def:integral-clifford-lifting-subgroup} is @def:integral-clifford-lifting-subgroup.
 
 ## The real spinor kernel and its period interpretation
 
-For an integral lattice of signature $(2,n)$, write
+For an integral @{term:def:lattice/lattice} of signature $(2,n)$, write
 $$
 O_{\mathrm{sp}}^+(L)=K_{\mathbb R}(L)
 =\ker\qty{\operatorname{sgn}\circ\theta_{\mathbb Q}^L}.
 $$
-This is the group denoted $O^+(L)$ in [@Daw22, §1.3]. The subscript distinguishes it from Hahn–O'Meara's rotation group $O_{\mathrm{rot}}(L)$.
+This is the @{term:def:group/group} denoted $O^+(L)$ in [@Daw22, §1.3]. The subscript distinguishes it from Hahn–O'Meara's rotation @{term:def:group/group} $O_{\mathrm{rot}}(L)$.
 
 ::: {.definition #def:period-component-character title="Period-component character" defines="period-component character; type-IV period domain; omega-l|$\Omega_L$; chi-per|$\chi_{\mathrm{per}}$"}
 
@@ -296,7 +296,7 @@ O_{\mathrm{rot}}(L)=SO(L)=\ker\det,\qquad
 O_{\mathrm{sp}}^+(L)=\ker\chi_{\mathrm{sp}}.
 $$
 On a subgroup $\Gamma\subseteq O(L)$ their intersections agree exactly when
-$\det|_\Gamma=\chi_{\mathrm{sp}}|_\Gamma$: two sign characters with the same kernel are equal. Their common intersection without this hypothesis is
+$\det|_\Gamma=\chi_{\mathrm{sp}}|_\Gamma$: two sign characters with the same @{term:def:kernel-cokernel} are equal. Their common intersection without this hypothesis is
 $\ker(\det,\chi_{\mathrm{sp}})$.
 
 ::: {.example #ex:rotation-versus-period title="Distinct determinant and spinor kernels"}
@@ -306,12 +306,12 @@ $$
 r(e)=f,\quad r(f)=e,\qquad
 s(e)=-f,\quad s(f)=-e.
 $$
-Hence $\det r=-1$ and $\theta_{\mathbb Z}(r)=[1]$, so $r\in O_{\mathrm{sp}}^+(L)\setminus SO(L)$. Conversely, $\det(rs)=+1$ and $\theta_{\mathbb Z}(rs)=[-1]$, so $rs\in SO(L)\setminus O_{\mathrm{sp}}^+(L)$. The integral, rational, and real spinor kernels coincide here, but neither inclusion between the rotation and real spinor groups holds.
+Hence $\det r=-1$ and $\theta_{\mathbb Z}(r)=[1]$, so $r\in O_{\mathrm{sp}}^+(L)\setminus SO(L)$. Conversely, $\det(rs)=+1$ and $\theta_{\mathbb Z}(rs)=[-1]$, so $rs\in SO(L)\setminus O_{\mathrm{sp}}^+(L)$. The integral, rational, and real spinor @{term:def:kernel-cokernel/kernels} coincide here, but neither inclusion between the rotation and real spinor @{term:def:group/groups} holds.
 :::
 
 ## Discriminant kernels and spinor comparison
 
-For an even integral lattice $L$ of signature $(2,n)$, define
+For an even integral @{term:def:lattice/lattice} $L$ of signature $(2,n)$, define
 $$
 L^\vee=\{x\in L_{\mathbb Q}:b(x,L)\subseteq\mathbb Z\},
 \qquad A_L=L^\vee/L,\qquad
@@ -326,7 +326,7 @@ $$
 $$
 The notation $\widetilde O^+(L)$ denotes $\widetilde O_{\mathrm{sp}}^+(L)$ in [@Daw22, §§1.2–1.4], with discriminant form normalized as $b(x,x)\bmod2\mathbb Z$.
 
-There is also a stable rational spinor kernel $\widetilde K_{\mathbb Q}(L)=\ker\rho_L\cap K_{\mathbb Q}(L)$. Their precise comparison is
+There is also a stable rational spinor @{term:def:kernel-cokernel} $\widetilde K_{\mathbb Q}(L)=\ker\rho_L\cap K_{\mathbb Q}(L)$. Their precise comparison is
 $$
 1\longrightarrow\widetilde K_{\mathbb Q}(L)
 \longrightarrow\widetilde O_{\mathrm{sp}}^+(L)
@@ -385,13 +385,13 @@ Assume the Kneser conditions and choose a root $a\in L$.
 1. **Root reflection.** The formula $s_a(x)=x+b(x,a)a$ gives an integral isometry. For $x\in L^\vee$, its difference from $x$ lies in $L$, so $\rho_L(s_a)=1$. Also $\det(s_a)=-1$ and $\theta_{\mathbb Q}(s_a)=[1]$.
 2. **Even parts (@def:even-odd-part-reflection-group).** The determinant-one parts of $K_{\mathbb Q}(L)$ and $\widetilde O_{\mathrm{sp}}^+(L)$ coincide and are generated by pairs of root reflections, by @thm:kneser-spinor-comparison.
 3. **Odd parts (@def:even-odd-part-reflection-group).** Multiplication by $s_a$ identifies the determinant-minus-one part of each of these two @{term:def:group/groups} with its determinant-one part, by step 1.
-4. **Integral lifts.** The Clifford vector $a$ has $a^2=q(a)=-1$ and $a\bar a=1$. It is an integral norm-one lift of $s_a$. Products of these vectors lift the group generated by the root reflections; products of pairs lie in $\operatorname{Spin}(L)(\mathbb Z)$.
-5. Steps 2–3 identify $K_{\mathbb Q}(L)$ with $\widetilde O_{\mathrm{sp}}^+(L)$ and give the stated generators. Step 4 and $K_{\mathrm{lift},\mathbb Z}(L)\subseteq K_{\mathbb Q}(L)$ identify the @{term:def:integral-clifford-lifting-subgroup}. For the even subgroup, step 4 gives surjectivity onto $O'(L)$; scalar extension places the image of $\operatorname{Spin}(L)(\mathbb Z)$ in $O'(L)$.
+4. **Integral lifts.** The Clifford vector $a$ has $a^2=q(a)=-1$ and $a\bar a=1$. It is an integral norm-one lift of $s_a$. Products of these vectors lift the @{term:def:group/group} generated by the root reflections; products of pairs lie in $\operatorname{Spin}(L)(\mathbb Z)$.
+5. Steps 2–3 identify $K_{\mathbb Q}(L)$ with $\widetilde O_{\mathrm{sp}}^+(L)$ and give the stated generators. Step 4 and $K_{\mathrm{lift},\mathbb Z}(L)\subseteq K_{\mathbb Q}(L)$ identify the @{term:def:integral-clifford-lifting-subgroup}. For the even subgroup, step 4 gives surjectivity onto $O'(L)$; scalar extension places the @{term:def:codomain-of-a-map/image} of $\operatorname{Spin}(L)(\mathbb Z)$ in $O'(L)$.
 :::
 
 ::: {.example #ex:polarized-k3-spinor-kernel title="The polarized K3 period lattice"}
 
-For a primitive polarization of degree $2d$, $d>0$, the orthogonal complement in $\Lambda_{\mathrm{K3}}$ is
+For a @{term:def:saturation/primitive} polarization of degree $2d$, $d>0$, the orthogonal complement in $\Lambda_{\mathrm{K3}}$ is
 $$
 L_{2d}=2U\oplus2E_8(-1)\oplus\langle-2d\rangle
 $$
@@ -400,12 +400,12 @@ $$
 K_{\mathrm{lift},\mathbb Z}(L_{2d})
 =K_{\mathbb Q}(L_{2d})=\widetilde O_{\mathrm{sp}}^+(L_{2d}).
 $$
-By [@Dol96, Proposition 3.3], this is the component-preserving period group for the fixed primitive polarization embedding.
+By [@Dol96, Proposition 3.3], this is the component-preserving @{term:def:period-map/period} @{term:def:group/group} for the fixed @{term:def:saturation/primitive} polarization embedding.
 :::
 
 ## Clifford groups for nonperfect forms
 
-Let $M^\perp=\ker b_q^\sharp$, and let $O_{M^\perp}(M,q)$ denote the subgroup fixing $M^\perp$ pointwise. Zemel's Clifford group and twisted center are
+Let $M^\perp=\ker b_q^\sharp$, and let $O_{M^\perp}(M,q)$ denote the subgroup fixing $M^\perp$ pointwise. Zemel's Clifford @{term:def:group/group} and twisted center are
 $$
 \Gamma(M,q)=\{c\in C(M,q)^\times:cM(c')^{-1}=M\},
 \qquad
@@ -425,7 +425,7 @@ Suppose $O_{M^\perp}(M,q)$ is generated by the $e$-reflections and Euler transfo
 Let $M=\mathbb Z^2$ with $q(x,y)=x^2-2y^2$. Its polar Gram matrix is $\operatorname{diag}(2,-4)$. The isometry $g(x,y)=(x,-y)$ is the reflection in $v=(0,1)$ over $\mathbb Q$.
 
 1. **Generic obstruction.** The reflection formula gives $\theta_{\mathbb Q}(g)=[-q(v)]=[2]$.
-2. **Integral discriminant classes.** Since $\operatorname{Pic}(\mathbb Z)=0$, the image of $\operatorname{Disc}(\mathbb Z)$ in $\operatorname{Disc}(\mathbb Q)$ consists of $[1]$ and $[-1]$. Each has even $2$-adic valuation, whereas $[2]$ has odd valuation.
+2. **Integral discriminant classes.** Since $\operatorname{Pic}(\mathbb Z)=0$, the @{term:def:codomain-of-a-map/image} of $\operatorname{Disc}(\mathbb Z)$ in $\operatorname{Disc}(\mathbb Q)$ consists of $[1]$ and $[-1]$. Each has even $2$-adic valuation, whereas $[2]$ has odd valuation.
 3. No element of $\operatorname{Disc}(\mathbb Z)$ specializes to this generic spinor obstruction. In particular, a $\operatorname{Disc}(\mathbb Z)$-valued invariant on all integral isometries, compatible with the stated generic spinor norm, cannot exist for this quadratic module.
 
 After passage to $\mathbb Z[1/2]$, the polar form is perfect and $2$ is a unit. The class is then represented by the discriminant line with pairing $2$, or equivalently by the $\mu_2$-torsor $t^2=2$.
@@ -437,7 +437,7 @@ For $L=M\oplus\langle2\rangle$, where the last summand has bilinear Gram matrix 
 
 ::: {.definition #def:vhs-monodromy title="Monodromy of a lattice-valued variation" defines="monodromy of a lattice-valued variation; m-v|$m_{\mathbb V}$; gamma-mathbb-v|$\Gamma_{\mathbb V}$"}
 
-Let $\mathbb V_{\mathbb Z}$ be a polarized integral variation of Hodge structure (@def:polarized-integral-vhs) of weight two on a connected complex manifold $B$, with a base point $b$ and an isometry $\mathbb V_{\mathbb Z,b}\simeq L$. Its parallel transport (@rmk:calculus-flat-analytic) defines the representation @{term:def:vhs-monodromy/m-v} and its image @{term:def:vhs-monodromy/gamma-mathbb-v} by
+Let $\mathbb V_{\mathbb Z}$ be a polarized integral variation of Hodge structure (@def:polarized-integral-vhs) of weight two on a connected complex manifold $B$, with a base point $b$ and an isometry $\mathbb V_{\mathbb Z,b}\simeq L$. Its parallel transport (@rmk:calculus-flat-analytic) defines the representation @{term:def:vhs-monodromy/m-v} and its @{term:def:codomain-of-a-map/image} @{term:def:vhs-monodromy/gamma-mathbb-v} by
 $$
 m_{\mathbb V}\colon\pi_1(B,b)\longrightarrow O(L),\qquad
 \Gamma_{\mathbb V}=\operatorname{im}m_{\mathbb V}.
@@ -451,20 +451,20 @@ $$
 $$
 ### Lattice-polarized K3 periods
 
-Fix a primitive embedding $P\hookrightarrow\Lambda_{\mathrm{K3}}$ of an @{term:def:even-lattice} of signature $(1,t)$, where $\Lambda_{\mathrm{K3}}$ is the even @{term:def:unimodular/unimodular-lattice} of signature $(3,19)$. Put $T=P^\perp$. The group of changes of marking fixing the polarization pointwise is
+Fix a primitive embedding $P\hookrightarrow\Lambda_{\mathrm{K3}}$ of an @{term:def:even-lattice} of signature $(1,t)$, where $\Lambda_{\mathrm{K3}}$ is the even @{term:def:unimodular/unimodular-lattice} of signature $(3,19)$. Put $T=P^\perp$. The @{term:def:group/group} of changes of marking fixing the polarization pointwise is
 $$
 \Gamma(P)=\{\gamma\in O(\Lambda_{\mathrm{K3}}):\gamma|_P=1\}.
 $$
-Restriction to $T$ is injective. Its image $\Gamma_P$ is
+Restriction to $T$ is injective. Its @{term:def:codomain-of-a-map/image} $\Gamma_P$ is
 $$
 \Gamma_P=\ker\qty{O(T)\to O(A_T,q_{A_T})}=\widetilde O(T),
 \qquad
 \operatorname{Stab}_{\Gamma_P}(\Omega_T^+)=\widetilde O_{\mathrm{sp}}^+(T).
 $$
-The first equality is [@Dol96, Proposition 3.3]; the second follows by intersecting with the period-component stabilizer. Dolgachev's Corollary 3.2 rests on Theorem 3.1, whose assertion about the period fibres is false for the original ample and pseudo-ample definitions (see [@AE25, Remarks 4.3, 4.10, 4.24]). In particular the ample condition of @def:lattice-polarization-k3, namely that the chosen Weyl chamber contain some ample class, does not in general determine a unique marked surface from its period, even after excluding the root hyperplanes of $T$.
+The first equality is [@Dol96, Proposition 3.3]; the second follows by intersecting with the period-component stabilizer. Dolgachev's Corollary 3.2 rests on Theorem 3.1, whose assertion about the @{term:def:period-map/period} @{term:def:injective-map/fibres} is false for the original ample and pseudo-ample definitions (see [@AE25, Remarks 4.3, 4.10, 4.24]). In particular the ample condition of @def:lattice-polarization-k3, namely that the chosen Weyl chamber contain some ample class, does not in general determine a unique marked surface from its @{term:def:period-map/period}, even after excluding the root hyperplanes of $T$.
 
-For the corrected analytic moduli problem over $\mathbb C$, keep the primitive embedding fixed and choose a fixed very irrational positive vector $h\in P_{\mathbb R}$ (one lying in no proper rational subspace). Alexeev and Engel [@AE25, Definitions 4.1–4.2, Theorem 4.7 and Corollary 4.8] prove that the marked locus where the image of $h$ is ample maps isomorphically to
+For the corrected analytic moduli problem over $\mathbb C$, keep the primitive embedding fixed and choose a fixed very irrational positive vector $h\in P_{\mathbb R}$ (one lying in no proper rational subspace). Alexeev and Engel [@AE25, Definitions 4.1–4.2, Theorem 4.7 and Corollary 4.8] prove that the marked locus where the @{term:def:codomain-of-a-map/image} of $h$ is ample maps isomorphically to
 $$
 \Omega_T^\circ=\Omega_T\setminus\bigcup_{\substack{r\in T\\r^2=-2}}r^\perp.
 $$
-Their Theorem 4.22 identifies the change-of-marking stack with the quotient of the corrected marked quasipolarized space by $\Gamma(P)$; restricting to the ample locus gives $[\Omega_T^\circ/\Gamma_P]$, with coarse space $\Omega_T^\circ/\Gamma_P$. If one fixes a period component, use its stabilizer as above. See @prop:quotient-stack-of-periods. The original ample predicate is a different moduli problem and must retain the possible additional chamber choices; the displayed quotient is not a general identification for that predicate.
+Their Theorem 4.22 identifies the change-of-marking stack with the quotient of the corrected marked quasipolarized space by $\Gamma(P)$; restricting to the ample locus gives $[\Omega_T^\circ/\Gamma_P]$, with coarse space $\Omega_T^\circ/\Gamma_P$. If one fixes a @{term:def:hsd-period-domain/period} component, use its stabilizer as above. See @prop:quotient-stack-of-periods. The original ample predicate is a different moduli problem and must retain the possible additional chamber choices; the displayed quotient is not a general identification for that predicate.

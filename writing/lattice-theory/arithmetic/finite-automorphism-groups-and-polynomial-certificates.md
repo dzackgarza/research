@@ -39,11 +39,11 @@ $$
 \ker\rho=1,\qquad \rho(J)=\operatorname{Aut}(G).
 $$
 
-Indeed, any $g\in\operatorname{O}(L)$ then has the same image as some
+Indeed, any $g\in\operatorname{O}(L)$ then has the same @{term:def:codomain-of-a-map/image} as some
 $j\in J$, so $gj^{-1}\in\ker\rho$ and $g=j$.
 
-If $\rho$ has a kernel, image completeness leaves that kernel unresolved. If
-$\operatorname{O}(L)$ is infinite, it cannot inject into the finite group
+If $\rho$ has a @{term:def:kernel-cokernel}, @{term:def:codomain-of-a-map/image} completeness leaves that @{term:def:kernel-cokernel} unresolved. If
+$\operatorname{O}(L)$ is infinite, it cannot inject into the finite @{term:def:group/group}
 $\operatorname{Aut}(G)$. In that case a finite configuration can describe a
-finite image or a restricted subgroup, not faithfully represent the entire
+finite @{term:def:codomain-of-a-map/image} or a restricted subgroup, not faithfully represent the entire
 infinite orthogonal group.

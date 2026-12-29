@@ -1,6 +1,6 @@
 # Torsion pairings and linking forms {#sec-torsion-linking-forms}
 
-Let $R$ be a Dedekind domain with fraction field $K$.
+Let $R$ be a Dedekind [domain]{.other-sense} with fraction field $K$.
 
 ## Torsion-valued pairings {#sec-torsion-pairings}
 
@@ -21,11 +21,11 @@ T^\dagger\definedas\Hom_R(T,K/R),
 \qquad
 \eta_T\colon T\longrightarrow T^{\dagger\dagger}.
 $$
-The morphism $\eta_T$ is induced by evaluation $T\tensor_RT^\dagger\too K/R$, $x\tensor\varphi\mapsto\varphi(x)$, under the tensor–Hom adjunction of @def:closed-monoidal.
+The @{term:def:cells/morphism} $\eta_T$ is induced by evaluation $T\tensor_RT^\dagger\too K/R$, $x\tensor\varphi\mapsto\varphi(x)$, under the tensor–Hom adjunction of @def:closed-monoidal.
 :::
 
 ::: {.proposition #prop:torsion-duality-exact title="Exact self-duality of finite torsion modules"}
-The contravariant functor $(-)^\dagger$ is @{term:def:exact-complex/exact} on the category of finite-length $R$-modules. The map $\eta_T$ is an @{term:def:isomorphism-of-objects/isomorphism} for every finite-length torsion module $T$. If $R$ is not a field, every finite-length module is torsion; if $R=K$ is a field, then $T^\dagger=0$ and $\eta_T$ is an isomorphism exactly when $T=0$.
+The contravariant functor $(-)^\dagger$ is @{term:def:exact-complex/exact} on the category of finite-length $R$-modules. The map $\eta_T$ is an @{term:def:isomorphism-of-objects/isomorphism} for every finite-length torsion module $T$. If $R$ is not a field, every finite-length module is torsion; if $R=K$ is a field, then $T^\dagger=0$ and $\eta_T$ is an @{term:def:isomorphism-of-objects/isomorphism} exactly when $T=0$.
 
 For a short exact sequence (@def:exact-complex)
 $$
@@ -51,7 +51,7 @@ Let $b\colon T\tensor_RT\too K/R$ be a symmetric pairing on a finite-length $R$-
 $$
 b^\sharp\colon T\longrightarrow T^\dagger.
 $$
-Then $\ker(b^\sharp)=0$ if and only if $b^\sharp$ is an isomorphism. If $T$ is torsion, these conditions are also equivalent to $\operatorname{coker}(b^\sharp)=0$. Hence a symmetric finite @{term:def:torsion-pairing/torsion-linking-pairing} is nondegenerate exactly when it is perfect.
+Then $\ker(b^\sharp)=0$ if and only if $b^\sharp$ is an @{term:def:isomorphism-of-objects/isomorphism}. If $T$ is torsion, these conditions are also equivalent to $\operatorname{coker}(b^\sharp)=0$. Hence a symmetric finite @{term:def:torsion-pairing/torsion-linking-pairing} is nondegenerate exactly when it is perfect.
 
 The complete exact sequence is
 $$
@@ -61,13 +61,13 @@ $$
 :::
 
 ::: {.proof}
-For torsion $T$, the modules $T$ and $T^\dagger$ have identical finite lengths at every prime by @prop:torsion-duality-exact. An @{term:def:injective-map/injective} morphism between them must have zero cokernel, and a surjective morphism must have zero kernel. Symmetry identifies the two adjoints of @def:pairing-adjoints, proving the equivalence with nondegeneracy. The remaining case is $R=K$, when $b^\sharp\colon T\to0$ is injective exactly when $T=0$, equivalently when it is an isomorphism. Its cokernel is zero for every $T$, so cokernel vanishing alone is insufficient in this case.
+For torsion $T$, the modules $T$ and $T^\dagger$ have identical finite lengths at every prime by @prop:torsion-duality-exact. An @{term:def:injective-map/injective} @{term:def:cells/morphism} between them must have zero @{term:def:kernel-cokernel/cokernel}, and a surjective @{term:def:cells/morphism} must have zero @{term:def:kernel-cokernel}. Symmetry identifies the two adjoints of @def:pairing-adjoints, proving the equivalence with nondegeneracy. The remaining case is $R=K$, when $b^\sharp\colon T\to0$ is injective exactly when $T=0$, equivalently when it is an @{term:def:isomorphism-of-objects/isomorphism}. Its @{term:def:kernel-cokernel/cokernel} is zero for every $T$, so @{term:def:kernel-cokernel/cokernel} vanishing alone is insufficient in this case.
 :::
 
 ## Discriminant forms as categorical cokernels {#sec-torsion-discriminants}
 
 ::: {.theorem #thm:metric-discriminant-perfect-linking title="Metric-dual cokernels give perfect linking pairings"}
-Let $L\in\mathbf{Lat}_R^{\mathrm{nd}}$ be a symmetric integral lattice. The metric dual $L^\#=L^{\#R}$ of @def:metric-dual and its embedding $\iota_L\colon L\injects L^\#$ have the finite-length module cokernel sequence
+Let $L\in\mathbf{Lat}_R^{\mathrm{nd}}$ be a symmetric integral @{term:def:lattice/lattice}. The metric dual $L^\#=L^{\#R}$ of @def:metric-dual and its embedding $\iota_L\colon L\injects L^\#$ have the finite-length module @{term:def:kernel-cokernel/cokernel} sequence
 $$
 0\too L\xrightarrow{\iota_L}L^\#
 \xrightarrow{\pi_L}A_L^\sharp\too0.
@@ -84,11 +84,11 @@ This is a perfect symmetric @{term:def:torsion-pairing/torsion-linking-pairing}.
 :::
 
 ::: {.proof}
-The formula descends along $\pi_L$ in both entries: $\beta_{L_K}(L,L^\#)\subseteq R$ by the metric-dual @{term:def:pullback-square}. If $x\in L^\#$ pairs integrally with every $y\in L^\#$, then $x\in(L^\#)^\#=L$ by @prop:metric-mixed-biduality, so the adjoint (@def:polarization) of $\overline\beta_L$ has zero kernel. By @prop:torsion-perfectness it is an isomorphism. The value-module comparison for $R=\bZ$ is the universal property of the bilinear-module cokernel of @def:discriminant and the canonical embedding of its value module in $\bQ/\bZ$.
+The formula descends along $\pi_L$ in both entries: $\beta_{L_K}(L,L^\#)\subseteq R$ by the metric-dual @{term:def:pullback-square}. If $x\in L^\#$ pairs integrally with every $y\in L^\#$, then $x\in(L^\#)^\#=L$ by @prop:metric-mixed-biduality, so the adjoint (@def:polarization) of $\overline\beta_L$ has zero @{term:def:kernel-cokernel}. By @prop:torsion-perfectness it is an @{term:def:isomorphism-of-objects/isomorphism}. The value-module comparison for $R=\bZ$ is the universal property of the bilinear-module @{term:def:kernel-cokernel/cokernel} of @def:discriminant and the canonical embedding of its value module in $\bQ/\bZ$.
 :::
 
 ::: {.example #ex:rank-one-discriminant-linking title="The linking form of a rank-one lattice"}
-For $R=\bZ$ and the integral rank-one lattice $L=\generators{m}$ with $m>0$, the metric dual is $L^\#=\tfrac1m\bZ$. Its cokernel $A_L^\sharp\isoto\bZ/m\bZ$ has perfect linking pairing
+For $R=\bZ$ and the integral rank-one @{term:def:lattice/lattice} $L=\generators{m}$ with $m>0$, the metric dual is $L^\#=\tfrac1m\bZ$. Its @{term:def:kernel-cokernel/cokernel} $A_L^\sharp\isoto\bZ/m\bZ$ has perfect linking pairing
 $$
 \overline\beta_L(\bar a,\bar b)=\frac{ab}{m}+\bZ
 \quad\text{in }\bQ/\bZ.

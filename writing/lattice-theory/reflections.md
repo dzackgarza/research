@@ -1,10 +1,10 @@
 # Reflections and integral isometries {#sec-reflections}
 
-Let $R$ be a Dedekind domain with fraction field $K$.
+Let $R$ be a Dedekind [domain]{.other-sense} with fraction field $K$.
 
 ::: {.definition #def:reflection-in-a-vector title="Reflection in an anisotropic vector" defines="reflection in $v$; s-v|$s_v$"}
 
-Let $L\in\mathbf{Lat}_R$ and let $v\in L$ satisfy $\beta_L(v,v)\ne0$. The @{term:def:reflection-in-a-vector} is the $K$-linear morphism
+Let $L\in\mathbf{Lat}_R$ and let $v\in L$ satisfy $\beta_L(v,v)\ne0$. The @{term:def:reflection-in-a-vector} is the $K$-linear @{term:def:cells/morphism}
 $$
 \begin{aligned}
 s_v\colon L_K&\longrightarrow L_K,\\
@@ -16,7 +16,7 @@ where $L_K$ is the scalar extension of @def:module-base-change.
 
 ::: {.proposition #prop:reflection-rational-isometry title="The reflection is an involutive isometry"}
 
-Suppose that $\beta_L$ is symmetric. The reflection $s_v$ is an involution in $\Orth(L_K)$, sends $v$ to $-v$, and restricts to the identity on the orthogonal-complement @{term:def:kernel-cokernel} $v^{\perp L_K}\hookrightarrow L_K$ of @def:orthogonal-complement.
+Suppose that $\beta_L$ is symmetric. The reflection $s_v$ is an @{term:def:endomorphism-monoid/involution} in $\Orth(L_K)$, sends $v$ to $-v$, and restricts to the identity on the orthogonal-complement @{term:def:kernel-cokernel} $v^{\perp L_K}\hookrightarrow L_K$ of @def:orthogonal-complement.
 :::
 
 ::: {.proof}
@@ -51,7 +51,7 @@ $$
 U(L)\xrightarrow{\;s_v\circ\iota_L\;}L_K\longrightarrow\operatorname{coker}(\iota_L)
 $$
 is zero.
-If the rank-one morphism $R\to U(L)$ determined by $1\mapsto v$ is @{term:def:primitive-embedding/primitive}, this condition is equivalent to the ideal monomorphism
+If the rank-one @{term:def:cells/morphism} $R\to U(L)$ determined by $1\mapsto v$ is @{term:def:primitive-embedding/primitive}, this condition is equivalent to the ideal monomorphism
 $$
 2I_v\hookrightarrow\beta_L(v,v)R
 $$
@@ -69,5 +69,5 @@ L_K \arrow[r,"s_v"'] & L_K.
 
 Faithfulness of @{term:def:extension-of-scalars}, together with $s_v^2=\id_{L_K}$ and the isometry identity of @prop:reflection-rational-isometry, gives $\widetilde s_v^2=\id_{U(L)}$ and preservation of $\beta_L$.
 
-Suppose the rank-one embedding $R\to U(L)$ is primitive. Its @{term:def:kernel-cokernel/cokernel} is @{term:def:module-subcategories} torsion-free, hence @{term:def:projective-module/projective} over the Dedekind domain $R$. Thus the sequence splits, and there is an $R$-linear retraction $r\colon U(L)\to R$ with $r(v)=1$. For $x\in U(L)$ put $c_x=2\beta_L(x,v)/\beta_L(v,v)\in K$. The formula $s_v(x)=x-c_xv$ lies in $U(L)$ exactly when $c_xv\in U(L)$. Applying the retraction proves that this is equivalent to $c_x\in R$. Requiring this for every $x$ is precisely $2I_v\hookrightarrow\beta_L(v,v)R$.
+Suppose the rank-one embedding $R\to U(L)$ is @{term:def:saturation/primitive}. Its @{term:def:kernel-cokernel/cokernel} is @{term:def:module-subcategories} torsion-free, hence @{term:def:projective-module/projective} over the Dedekind [domain]{.other-sense} $R$. Thus the sequence splits, and there is an $R$-linear retraction $r\colon U(L)\to R$ with $r(v)=1$. For $x\in U(L)$ put $c_x=2\beta_L(x,v)/\beta_L(v,v)\in K$. The formula $s_v(x)=x-c_xv$ lies in $U(L)$ exactly when $c_xv\in U(L)$. Applying the retraction proves that this is equivalent to $c_x\in R$. Requiring this for every $x$ is precisely $2I_v\hookrightarrow\beta_L(v,v)R$.
 :::

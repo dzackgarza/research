@@ -37,7 +37,7 @@ Distinct @{term:def:coble-boundary-component/boundary-components} of a Coble sur
 :::
 
 ::: {.proof}
-The divisor of @lem:coble-boundary-unique is smooth by @def:terminal-coble-k3-type. Its local rings are regular local rings, hence domains [@stacks-00NP]. Thus no point lies on two irreducible components.
+The divisor of @lem:coble-boundary-unique is smooth by @def:terminal-coble-k3-type. Its local rings are regular local rings, hence [domains]{.other-sense} [@stacks-00NP]. Thus no point lies on two irreducible components.
 :::
 
 ::: {.lemma #lem:coble-boundary-rational title="Rationality of the boundary curves"}
@@ -68,9 +68,9 @@ $$
 K_S^2 = -n, \qquad e(S) = 12 + n, \qquad \rho(S) = b_2(S) = 10 + n, \qquad n \le 10
 $$
 [@DK25, Sec. 9.1 and Cor. 9.1.5].
-The surface $S$ admits a birational morphism $\pi\colon S\to\PP^2$.
-The image $\pi(C)$ is a plane sextic with only double points, possibly infinitely near, and each irreducible component of $\pi(C)$ is rational [@DK25, Prop. 9.1.3].
-The morphism $\pi$ is the blowup of $N = 9 + n$ double points of $\pi(C)$, some possibly infinitely near [@Dol17, Sec. 5.1].
+The surface $S$ admits a birational @{term:def:cells/morphism} $\pi\colon S\to\PP^2$.
+The @{term:def:codomain-of-a-map/image} $\pi(C)$ is a plane sextic with only double points, possibly infinitely near, and each irreducible component of $\pi(C)$ is rational [@DK25, Prop. 9.1.3].
+The @{term:def:cells/morphism} $\pi$ is the blowup of $N = 9 + n$ double points of $\pi(C)$, some possibly infinitely near [@Dol17, Sec. 5.1].
 :::
 
 ::: {.proof}
@@ -92,7 +92,7 @@ The double points of $B$ are ordinary nodes or cusps, possibly infinitely near [
 
 ::: {.proof}
 Apply @prop:terminal-coble-basic-rational with $n=1$.
-The boundary is irreducible, so its positive-degree image is an irreducible rational sextic.
+The boundary is irreducible, so its positive-degree @{term:def:codomain-of-a-map/image} is an irreducible rational sextic.
 There are $9+1$ successive double centres.
 The genus defect is $(6-1)(6-2)/2=10$ and each multiplicity-two centre accounts for one.
 The node and cusp description with infinitely near centres is that of [@DK25, Example 9.1.7].
@@ -101,35 +101,35 @@ The node and cusp description with infinitely near centres is that of [@DK25, Ex
 ::: {.proposition #prop:coble-enriques-degeneration title="Coble surfaces as degenerations of Enriques quotients"}
 
 Let $S$ be a terminal (@def:terminal-coble-surface) Coble surface of K3 type (@def:terminal-coble-k3-type) over an @{term:def:algebraically-closed-field} of characteristic $p\neq2$, with anti-bicanonical divisor $C$.
-The double cover $X_0\to S$ branched along $C$ is separable and $X_0$ is a smooth K3 surface, with covering involution $\tau_0$ [@DK25, Proposition 9.1.1 and the $p\neq2$ case of its proof; @KK21, Introduction].
-After contracting the fixed curves, the resulting nodal pair is a degeneration of a pair $(X, \tau)$ of a K3 surface $X$ and a fixed-point-free involution $\tau$ [@Dol17, §5.1]. The original pair is the equivariant resolution of the special fibre.
+The double cover $X_0\to S$ branched along $C$ is separable and $X_0$ is a smooth K3 surface, with covering @{term:def:endomorphism-monoid/involution} $\tau_0$ [@DK25, Proposition 9.1.1 and the $p\neq2$ case of its proof; @KK21, Introduction].
+After contracting the fixed curves, the resulting nodal pair is a degeneration of a pair $(X, \tau)$ of a K3 surface $X$ and a fixed-point-free @{term:def:endomorphism-monoid/involution} $\tau$ [@Dol17, §5.1]. The original pair is the equivariant resolution of the special @{term:def:base-scheme/fibre}.
 :::
 
 ::: {.proof}
 Since two is invertible, the cover is separable and smooth along its smooth branch.
-The double-cover formulas give $\omega_{X_0}=\OO_{X_0}$ and the direct image $\OO_S\oplus\omega_S$ of its structure sheaf.
+The double-cover formulas give $\omega_{X_0}=\OO_{X_0}$ and the direct [image]{.other-sense} $\OO_S\oplus\omega_S$ of its structure sheaf.
 Rationality gives $H^1(X_0,\OO_{X_0})=0$, proving the K3 assertion [@DK25, Proposition 9.1.1].
 
 For the degeneration contract the disjoint ramification curves $R_i$ of square $-2$ to obtain a nodal surface $Y$.
-Locally the involution on $xy=z^2$ negates all three coordinates.
+Locally the @{term:def:endomorphism-monoid/involution} on $xy=z^2$ negates all three coordinates.
 It preserves the smoothing $xy=z^2+t$ and has no fixed point there for $t\neq0$.
 We explain why the nodes can be smoothed together.
 Write $c:X_0\to Y$ and $R=\sum R_i$.
 Then $c_*\Theta_{X_0}(-\log R)=\Theta_Y$, since derivations at a node preserve its maximal ideal and lift to its blowup.
-The higher direct images vanish by formal functions [@stacks-020C].
+The higher direct [images]{.other-sense} vanish by formal functions [@stacks-020C].
 Indeed the restriction to each $R_i$ is an extension of $T_{R_i}$ by $\OO_{R_i}$, and the successive twists on the thickenings are by $\OO_{\PP^1}(2a)$ with $a\geq0$.
 All have vanishing first cohomology.
 Serre duality now identifies $H^2(Y,\Theta_Y)^*$ with $H^0(X_0,\Omega^1_{X_0}(\log R))$.
 There are no regular one-forms on a K3 surface, and the residue connecting map is injective since the classes of $R_i$ restrict with matrix $-2I$ on the curves.
-Thus the obstruction group vanishes.
+Thus the obstruction @{term:def:group/group} vanishes.
 
-The local-to-global Ext sequence for these hypersurface singularities consequently maps first-order deformations onto all the local smoothing parameters and has vanishing second Ext group [@stacks-08UZ].
+The local-to-global Ext sequence for these hypersurface singularities consequently maps first-order deformations onto all the local smoothing parameters and has vanishing second Ext @{term:def:group/group} (see [@stacks-08UZ]).
 Taking invariants is exact and all the local parameters are invariant.
 The equivariant smoothing is projective: an invariant ample bundle, obtained by tensoring one with its translate, extends since $H^2(Y,\OO_Y)^{\tau_0}=0$ by the negative action on the two-form.
 Formal existence for the polarized deformation gives an algebraic family over a complete trait.
-The general fibre is smooth with irregularity zero and trivial canonical bundle by semicontinuity and invariance of $\chi(\OO)$, since a nonzero canonical section has degree zero against the relative ample bundle.
-The local equations and properness exclude fixed points on that fibre.
-Resolving the central fibre equivariantly recovers $(X_0,\tau_0)$, which is the resolved limit in [@Dol17, §5.1].
+The general @{term:def:base-scheme/fibre} is smooth with irregularity zero and trivial canonical bundle by semicontinuity and invariance of $\chi(\OO)$, since a nonzero canonical section has degree zero against the relative ample bundle.
+The local equations and properness exclude fixed points on that @{term:def:base-scheme/fibre}.
+Resolving the central @{term:def:base-scheme/fibre} equivariantly recovers $(X_0,\tau_0)$, which is the resolved limit in [@Dol17, §5.1].
 :::
 
 ::: {.proposition #prop:coble-bielliptic-map title="The bielliptic maps of a Coble surface with one boundary component"}
@@ -153,14 +153,14 @@ The deck transformation of $\phi_{ij}$ is a biregular automorphism of $S$ [@Dol1
 :::
 
 ::: {.proof}
-The vector $K_S=-3e_0+\sum e_i$ is characteristic of square $-1$ in the odd unimodular plane blowup lattice.
+The vector $K_S=-3e_0+\sum e_i$ is characteristic of square $-1$ in the odd unimodular plane blowup @{term:def:lattice/lattice}.
 Its orthogonal complement is therefore even unimodular of signature $(1,9)$, hence isometric to $E_{10}$.
 The displayed classes are $f_i=-K_S+e_i$.
 They satisfy $f_i^2=f_i\cdot K_S=0$ and $f_i\cdot f_j=1$ for $i\neq j$.
 The nine-point cubic exists by the dimension count and cannot pass through the remaining node since $\abs{-K_S}$ is empty.
 These are exactly the classes defining Dolgachev's bielliptic map [@Dol17, §5.1].
 The construction there gives the four-nodal quartic and the regular deck transformation.
-The polarization has square eight, twice the degree of the image, and pairs trivially with $C\sim-2K_S$.
+The polarization has square eight, twice the degree of the @{term:def:codomain-of-a-map/image}, and pairs trivially with $C\sim-2K_S$.
 Thus $C$ is contracted, to the node in the branch construction.
 :::
 
@@ -185,14 +185,14 @@ This proves the assertion for sufficiently small positive $\eps$.
 
 ::: {.definition #def:ade-surfaces title="ADE surfaces" defines="ADE surface; ade-surfaces|ADE surfaces"}
 
-The @{term:def:ade-surfaces/ade-surfaces} are the irreducible components of the KSBA stable degenerations of K3 surfaces with a nonsymplectic involution.
-A Type III component is labelled by a Dynkin diagram $A_n$, $D_n$ or $E_n$, and a Type II component by an affine diagram $\wA_n$, $\wD_n$ or $\wE_n$, matching the elliptic and @{term:def:elliptic-subdiagram/parabolic-subdiagrams} of the @{term:def:coxeter-vinberg-diagram} (@def:elliptic-subdiagram). Each @{term:def:ade-surfaces} $(X, D + \eps R)$ comes with a double cover $\pi\colon X\to Y$ onto a del Pezzo @{term:def:ade-surfaces} $\qty{Y,\ C + \tfrac{1+\eps}{2}B}$ of index $2$ [@AEGS25 §6].
+The @{term:def:ade-surfaces/ade-surfaces} are the irreducible components of the KSBA stable degenerations of K3 surfaces with a nonsymplectic @{term:def:endomorphism-monoid/involution}.
+A Type III component is labelled by a Dynkin diagram $A_n$, $D_n$ or $E_n$, and a Type II component by an affine diagram $\wA_n$, $\wD_n$ or $\wE_n$, matching the elliptic and @{term:def:elliptic-subdiagram/parabolic-subdiagrams} of the @{term:def:coxeter-vinberg-diagram} (@def:elliptic-subdiagram). Each @{term:def:ade-surfaces} $(X, D + \eps R)$ comes with a double cover $\pi\colon X\to Y$ onto a del Pezzo @{term:def:ade-surfaces} $\qty{Y,\ C + \tfrac{1+\eps}{2}B}$ of [index]{.other-sense} $2$ [@AEGS25 §6].
 :::
 
 ::: {.definition #def:bcde-surfaces title="BCDE surfaces and the folding labels" defines="BCDE surface; folding label; type B component; type C component; bcde-surfaces|BCDE surfaces; type-b-components|Type B components; type-c-components|type C components"}
 
-The @{term:def:bcde-surfaces/bcde-surfaces} are the quotients of @{term:def:ade-surfaces/ade-surfaces} by involutions, and they correspond to the @{term:def:folding-bc/foldings} of the ADE Dynkin diagrams.
-@{term:def:bcde-surfaces/type-b-components} are the quotients by an @{term:def:enriques-surface/enriques-involution} $\ien$, acting in suitable coordinates as $(x, y, z)\mapsto (\inverseof{x}, -y, -z)$; @{term:def:bcde-surfaces/type-c-components} are the quotients by the symplectic involution $\inik$.
+The @{term:def:bcde-surfaces/bcde-surfaces} are the quotients of @{term:def:ade-surfaces/ade-surfaces} by @{term:def:endomorphism-monoid/involutions}, and they correspond to the @{term:def:folding-bc/foldings} of the ADE Dynkin diagrams.
+@{term:def:bcde-surfaces/type-b-components} are the quotients by an @{term:def:enriques-surface/enriques-involution} $\ien$, acting in suitable coordinates as $(x, y, z)\mapsto (\inverseof{x}, -y, -z)$; @{term:def:bcde-surfaces/type-c-components} are the quotients by the symplectic @{term:def:endomorphism-monoid/involution} $\inik$.
 The label
 $$
 \alpha : 2 = {}_2\beta \subset \gamma

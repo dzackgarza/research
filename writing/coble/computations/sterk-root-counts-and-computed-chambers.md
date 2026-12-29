@@ -18,7 +18,7 @@ notes: |-
 ::: {.proposition #prop:sterk-cusp-quotients title="The five cusps and their hyperbolic quotients"}
 
 Let $\Gamma$ be Sterk's @{term:def:group/group}, identified with $\gent$ in @prop:sterk-group-identification.
-Every primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) vector of $\ten = U\oplus E_{10}(2)$ lies in the $\Gamma$-orbit of exactly one of
+Every @{term:def:saturation/primitive} isotropic (@def:orthogonal-complement) vector of $\ten = U\oplus E_{10}(2)$ lies in the $\Gamma$-orbit of exactly one of
 $$
 \eta_1 = e,\quad
 \eta_2 = e',\quad
@@ -34,20 +34,20 @@ $$
 \eta_j^{\perp}/\eta_j \cong U\oplus E_8(2) \quad (j = 2,3,4,5)
 $$
 [@Ste91, Lem. 4.3.4, printed p. 18].
-These lattices are even and $2$-elementary (@def:p-elementary) of types $(10,10,0)$ and $(10,8,0)$ respectively.
+These @{term:def:lattice/lattices} are even and $2$-elementary (@def:p-elementary) of types $(10,10,0)$ and $(10,8,0)$ respectively.
 :::
 
 ::: {.proof}
 
 The @{term:def:group-orbit/orbit} statement and the two isometries are the cited results.
 For an even @{term:def:unimodular/unimodular-lattice} $N$, the discriminant group of $N(2)$ is $\tfrac12 N(2)/N(2)\cong(\ZZ/2)^{\rank N}$, and its quadratic form takes the value $\tfrac12 y^2_N\in\ZZ$ on the class of $\tfrac12 y$, because $N$ is even.
-The lattice $U$ is unimodular, and $U(2)$ and $E_8(2)$ are of the form $N(2)$, so $A_{U(2)\oplus E_8(2)}\cong(\ZZ/2)^{10}$ and $A_{U\oplus E_8(2)}\cong(\ZZ/2)^{8}$, both with quadratic values in $\ZZ/2\ZZ\subseteq\QQ/2\ZZ$.
+The @{term:def:lattice/lattice} $U$ is unimodular, and $U(2)$ and $E_8(2)$ are of the form $N(2)$, so $A_{U(2)\oplus E_8(2)}\cong(\ZZ/2)^{10}$ and $A_{U\oplus E_8(2)}\cong(\ZZ/2)^{8}$, both with quadratic values in $\ZZ/2\ZZ\subseteq\QQ/2\ZZ$.
 By the definition of the coparity in @thm:two-elementary-classification, $\delta = 0$ in both cases.
 :::
 
 ::: {.proposition #prop:sterk-reflection-subgroup-diagrams title="Sterk's diagrams of the reflection subgroups"}
 
-For $v = \eta_j$, let $G_v$ be the image in $\Orth(v^{\perp}/\ZZ v)$ of the @{term:def:group-orbit/stabilizer} of $v$ in $\Gamma$, and let $W_v\leq G_v$ be its reflection subgroup.
+For $v = \eta_j$, let $G_v$ be the @{term:def:codomain-of-a-map/image} in $\Orth(v^{\perp}/\ZZ v)$ of the @{term:def:group-orbit/stabilizer} of $v$ in $\Gamma$, and let $W_v\leq G_v$ be its reflection subgroup.
 The @{term:def:coxeter-vinberg-diagram} of $W_{\eta_j}$ has $12, 10, 12, 11, 14$ nodes for $j = 1,\dots,5$.
 The squares of the corresponding roots are, in the same order,
 $12\times(-4)$; $9\times(-4)$ and $1\times(-2)$; $10\times(-4)$ and $2\times(-2)$; $9\times(-4)$ and $2\times(-2)$; and $10\times(-4)$ and $4\times(-2)$
@@ -78,7 +78,7 @@ Let $P\iscontainedin\HH^n_L$ be a @{term:def:coxeter-polytope} of finite volume.
 
 ::: {.proof}
 
-Fix $v_0\in C_L^+$ and use the affine chart $A\definedas\theset{v\in L_\RR \mid \beta_L(v,v_0) = 1}\cong\RR^n$ of $\PP(L_\RR)$. It meets every line of the closed @{term:not:reflection-groups-sign-convention/positive-cone} in one point, so the projective model $\BB^n_L$ of @def:hyperbolic-model is an open ball $B\iscontainedin A$ with boundary @{term:def:spheres} $\partial B$, the image of the isotropic (@def:orthogonal-complement) cone (@def:closed-cone). Let $\alpha_1,\dots,\alpha_k$ be the roots of the walls of $P$ and $\ell_i\definedas\beta_L(\cdot,\alpha_i)$, affine functions on $A$, signed so that $P = B\intersect Q$ with $Q\definedas\theset{x\in A \mid \ell_i(x)\geq0 \text{ for all } i}$.
+Fix $v_0\in C_L^+$ and use the affine chart $A\definedas\theset{v\in L_\RR \mid \beta_L(v,v_0) = 1}\cong\RR^n$ of $\PP(L_\RR)$. It meets every line of the closed @{term:not:reflection-groups-sign-convention/positive-cone} in one point, so the projective model $\BB^n_L$ of @def:hyperbolic-model is an open ball $B\iscontainedin A$ with boundary @{term:def:spheres} $\partial B$, the @{term:def:codomain-of-a-map/image} of the isotropic (@def:orthogonal-complement) cone (@def:closed-cone). Let $\alpha_1,\dots,\alpha_k$ be the roots of the walls of $P$ and $\ell_i\definedas\beta_L(\cdot,\alpha_i)$, affine functions on $A$, signed so that $P = B\intersect Q$ with $Q\definedas\theset{x\in A \mid \ell_i(x)\geq0 \text{ for all } i}$.
 
 *The closure is a polytope.* By @thm:coxeter-polytope-volume(1) the closure $\overline P$ of $P$ in $A$ is the convex hull of finitely many points, so it is a polytope [@Zie95, Thm. 2.15]. It is $n$-dimensional, because $P$ is a @{term:def:fundamental-domain} of a properly discontinuous action and so has nonempty interior.
 
@@ -160,7 +160,7 @@ $$
 \end{pmatrix},
 $$
 and in $N_2$ it is the same matrix with the entry in position $(9,9)$ replaced by $-2$.
-The matrix expressing the ten vectors in the basis $\eps_1,\dots,\eps_{10}$ has determinant $1$ for $c=1$ and $2$ for $c=2$, which gives the $\ZZ$-basis in (1) and the index in (2).
+The matrix expressing the ten vectors in the basis $\eps_1,\dots,\eps_{10}$ has determinant $1$ for $c=1$ and $2$ for $c=2$, which gives the $\ZZ$-basis in (1) and the @{term:def:index} in (2).
 
 Every pairing of two vectors of $N_1 = (U\oplus E_8)(2)$ lies in $2\ZZ$. Since $U\oplus E_8$ is unimodular, every primitive vector of $N_1$ has divisibility $2$, including the ten displayed vectors.
 In $N_2$ the vectors $-\eps_{2+i}$ are orthogonal to $U$ and pair evenly with $E_8(2)$, and $r_2$ has $r_2\cdot\eps_1 = 2$, $r_2\cdot\eps_2 = 0$ and pairs evenly with $E_8(2)$; so these nine vectors have divisibility $2$.
@@ -181,10 +181,10 @@ For $\eta_2$ the squares are $9\times(-4)$ and $1\times(-2)$, the same as for St
 
 ::: {.theorem #thm:sterk-reflection-subgroup-index title="Each published domain is a union of chambers, and its index"}
 
-Let $\eta_j$ be Sterk's representative of the $j$-th cusp ([@Ste91, (4.2.3), printed p. 16]) --- except at $j = 4$, where the paper prints a second vector, $2e'+f'+\bar\alpha_1$ ([@Ste91, (4.3.8), printed p. 23]), the one Fig. 10 is drawn at and the only one its eleven @{term:not:coxeter-polytope-faces/walls} are orthogonal to --- and put $K_j = \eta_j^\perp/\ZZ\eta_j$, $W(K_j)$ the @{term:def:reflection-group} (@def:group) of the lattice $K_j$, generated by the reflections in its roots (@def:reflection; @def:k-root), $W_j \leq W(K_j)$ the reflection subgroup of $G_v$ whose @{term:def:coxeter-vinberg-diagram} is the one Sterk prints, and $P_j$ the domain that diagram bounds. Then
+Let $\eta_j$ be Sterk's representative of the $j$-th cusp ([@Ste91, (4.2.3), printed p. 16]) --- except at $j = 4$, where the paper prints a second vector, $2e'+f'+\bar\alpha_1$ ([@Ste91, (4.3.8), printed p. 23]), the one Fig. 10 is drawn at and the only one its eleven @{term:not:coxeter-polytope-faces/walls} are orthogonal to --- and put $K_j = \eta_j^\perp/\ZZ\eta_j$, $W(K_j)$ the @{term:def:reflection-group} (@def:group) of the @{term:def:lattice/lattice} $K_j$, generated by the reflections in its roots (@def:reflection; @def:k-root), $W_j \leq W(K_j)$ the reflection subgroup of $G_v$ whose @{term:def:coxeter-vinberg-diagram} is the one Sterk prints, and $P_j$ the [domain]{.other-sense} that diagram bounds. Then
 
 1. $P_j$ is a @{term:def:coxeter-polytope} and a union of chambers (@not:reflective-fundamental-polytope) of $W(K_j)$, and the number of those chambers is the @{term:def:index} of $W_j$ in $W(K_j)$;
-2. that index and the ideal vertices are:
+2. that @{term:def:index} and the ideal vertices are:
 
 | $j$ | Sterk's figure | $[W(K_j) : W_j]$ | ideal vertices of $P_j$ | constituent chambers through them | ideal vertices of chambers that are not vertices of $P_j$ | dimension of the face of $P_j$ holding them |
 |:--|:--|--:|--:|:--|--:|:--|
@@ -194,14 +194,14 @@ Let $\eta_j$ be Sterk's representative of the $j$-th cusp ([@Ste91, (4.2.3), pri
 | 4 | 4.3.8, p. 23 | 270 | 5 | $[1,1,128,140,270]$ | 0 | --- |
 | 5 | 4.3.9, p. 24 | 34560 | 13 | $[128^{4},1792^{4},4480^{2},8960^{2},34560]$ | 0 | --- |
 
-3. at $j = 2$ the index is $1$, which is Sterk's own statement $O(H\oplus E_8(-2)) = \set{\pm1}W_{e'}$ ([@Ste91, (4.3.6), printed p. 21]).
+3. at $j = 2$ the @{term:def:index} is $1$, which is Sterk's own statement $O(H\oplus E_8(-2)) = \set{\pm1}W_{e'}$ ([@Ste91, (4.3.6), printed p. 21]).
 
 The five rows correspond to [@Ste91, (4.3.5)--(4.3.9), pp. 19, 21, 22, 23 and 24, Figs. 4, 6, 8, 10 and 12].
 
 :::
 
 ::: {.proof}
-The wall sets of $P_j$ are the complete sets in the cited figures. Their squares, Gram matrices and $f$-vectors are computed in `computations/reports/coble_sterk-reflection-subgroup-index.py` and its transcript `coble_sterk-reflection-subgroup-index-run.txt`; the $f$-vectors agree with @sec-coxiter-results-for-cusp-lattices. For walls of squares $q,q'$ and pairing $b$, the bond invariant is $4b^2/(qq')$ (@def:bond-invariant). The finite labels at these cusps are $2$, $3$ and $4$, giving dihedral angles $\pi/2$, $\pi/3$ and $\pi/4$. For a pair of walls with infinite reflection order, the Gram data distinguish the asymptotically parallel case ($t=4$) from the ultraparallel case ($t>4$), by @prop:bond-invariant-rational. Thus $P_j$ is a Coxeter polytope and a @{term:def:fundamental-domain/strict-fundamental-domain} for its wall-reflection group $W_j$.
+The wall sets of $P_j$ are the complete sets in the cited figures. Their squares, Gram matrices and $f$-vectors are computed in `computations/reports/coble_sterk-reflection-subgroup-index.py` and its transcript `coble_sterk-reflection-subgroup-index-run.txt`; the $f$-vectors agree with @sec-coxiter-results-for-cusp-lattices. For walls of squares $q,q'$ and pairing $b$, the bond invariant is $4b^2/(qq')$ (@def:bond-invariant). The finite labels at these cusps are $2$, $3$ and $4$, giving dihedral angles $\pi/2$, $\pi/3$ and $\pi/4$. For a pair of walls with infinite reflection order, the Gram data distinguish the asymptotically parallel case ($t=4$) from the ultraparallel case ($t>4$), by @prop:bond-invariant-rational. Thus $P_j$ is a Coxeter polytope and a @{term:def:fundamental-domain/strict-fundamental-domain} for its wall-reflection @{term:def:group/group} $W_j$.
 
 
 Every wall of $P_j$ is a root mirror of $K_j$, with reflection in $G_v$. Hence $P_j$ is a union of chambers of $W(K_j)$: each chamber is a connected component of the complement of the mirror arrangement and lies either inside $P_j$ or outside its interior. The @{term:def:closed-cone/cones} of $P_j$ and of the constituent chambers are pointed. Convexity makes the constituent chambers connected through shared @{term:def:facet-maximal-face/facets}. Starting with a chamber containing an interior point of $P_j$, cross its facets and retain precisely those chambers satisfying every wall inequality of $P_j$. This finite enumeration gives the displayed counts. Containment is determined both from the chamber's extreme rays and from the coefficients of the walls of $P_j$ in its wall basis (@def:based-module); the two calculations agree.
@@ -209,9 +209,9 @@ Every wall of $P_j$ is a root mirror of $K_j$, with reflection in $G_v$. Hence $
 To find the initial point, let $r_i$ be the extreme rays of $P_j$ and maximize $t$ subject to $\sum_i\lambda_i b(r_i,w)+t\le0$ for every wall $w$, $\lambda_i\ge0$ and $\sum_i\lambda_i=1$. The optimum is positive exactly when a nonnegative combination of the rays is strictly inside every wall: a feasible point proves one implication, and rescaling a strictly interior combination proves the other. The computation uses exact rational arithmetic.
 
 
-The index is the covolume ratio $\vol(P_j)/\vol(C_j)$ of @def:covolume, and the count of chambers determines this ratio. In odd dimension the Euler characteristic vanishes, so it cannot determine the covolume.
+The @{term:def:index} is the covolume ratio $\vol(P_j)/\vol(C_j)$ of @def:covolume, and the count of chambers determines this ratio. In odd dimension the Euler characteristic vanishes, so it cannot determine the covolume.
 
-An ideal vertex of $P_j$ is a primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) ray of $P_j$ and the walls of $P_j$ through it form a @{term:def:elliptic-subdiagram/parabolic-subdiagram} of rank $n-1$ (@cor:ideal-vertices-are-parabolic); an ideal ray of a constituent chamber either is such a vertex of $P_j$, and then the column counts the chambers having it, or lies in the relative interior of a proper face of $P_j$. That face is the intersection of $P_j$ with the orthogonal complement of the walls of $P_j$ through the ray, so its dimension is $9$ minus the *rank* of those walls and not minus their number (@prop:polytope-vertex-subdiagram); the displayed dimensions use these ranks.
+An ideal vertex of $P_j$ is a @{term:def:saturation/primitive} isotropic (@def:orthogonal-complement) ray of $P_j$ and the walls of $P_j$ through it form a @{term:def:elliptic-subdiagram/parabolic-subdiagram} of rank $n-1$ (@cor:ideal-vertices-are-parabolic); an ideal ray of a constituent chamber either is such a vertex of $P_j$, and then the column counts the chambers having it, or lies in the relative interior of a proper face of $P_j$. That face is the intersection of $P_j$ with the orthogonal complement of the walls of $P_j$ through the ray, so its dimension is $9$ minus the *rank* of those walls and not minus their number (@prop:polytope-vertex-subdiagram); the displayed dimensions use these ranks.
 :::
 
 ::: {.example #ex:gram-fields-of-sterk-diagrams title="Gram fields of the folded Sterk diagrams"}
@@ -222,24 +222,24 @@ Here $\sqrt2 = 2\cos(\pi/4)$ comes from the label-$4$ bonds of these diagrams.
 
 ## Reflection subgroups at the five cusps
 
-Sterk describes each of his five diagrams as the diagram of the reflection subgroup of $G_v$ (4.3.5--4.3.9, pp. 19--24), with $G_v = \rho(\Stab_\Gamma(v))$ for $\Gamma = \gent$ and $v$ his isotropic representative. In the notation of [@AEGS25] that group is $\Gamma_{\En,2,v}$: with $\Gamma^K_\En = \Orth(T_\En)$ the group that [@AEGS25, Def. 2.6, printed p. 587] writes $\Gamma_\En$, $\Gamma_\dP = \Orth(T_\dP)$ and $\gent = \Gamma^K_\En\cap\Gamma_\dP$ (Definition 2.6), the stabilizer of a primitive isotropic $v$ fits into
+Sterk describes each of his five diagrams as the diagram of the reflection subgroup of $G_v$ (4.3.5--4.3.9, pp. 19--24), with $G_v = \rho(\Stab_\Gamma(v))$ for $\Gamma = \gent$ and $v$ his isotropic representative. In the notation of [@AEGS25] that @{term:def:group/group} is $\Gamma_{\En,2,v}$: with $\Gamma^K_\En = \Orth(T_\En)$ the @{term:def:group/group} that [@AEGS25, Def. 2.6, printed p. 587] writes $\Gamma_\En$, $\Gamma_\dP = \Orth(T_\dP)$ and $\gent = \Gamma^K_\En\cap\Gamma_\dP$ (Definition 2.6), the stabilizer of a @{term:def:saturation/primitive} isotropic $v$ fits into
 $$
 0 \to U_v \to \Stab_{\gent}(v) \to \Gamma_{\En,2,v} \to 0,
 $$
 where $U_v$ acts trivially on $\bar T_\En = v^\perp(\text{in } T_\En)/\ZZ v$ (Definition 3.6).
 
 ::: {.lemma #lem:sterk-reflection-lift-criterion title="The reflection subgroup at a cusp, after [@AEGS25]"}
-Let $v$ be a primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) vector of $T_\En$, put $K = v^\perp/\ZZ v$ and $G_v = \Gamma_{\En,2,v}$. Then
+Let $v$ be a @{term:def:saturation/primitive} isotropic (@def:orthogonal-complement) vector of $T_\En$, put $K = v^\perp/\ZZ v$ and $G_v = \Gamma_{\En,2,v}$. Then
 
 1. $W(G_v)$ is generated by the reflections $s_\alpha$ in the roots $\alpha\in T_\En$ with $(\alpha,v) = 0$ [@AEGS25, Def. 3.6]. Each $s_\alpha$ is an isometry of $T_\En$ fixing $v$, hence acts on $K$.
 2. The roots that occur are of the three types of [@AEGS25, Lem. 3.4]: a $(-2)$-root of $T_\dP$ lying in $T_\En$; a $(-4)$-root of $T_\dP$ lying in $T_\En$; and the folded vector $\alpha + I(\alpha)$ of a $(-2)$-root $\alpha$ of $T_\dP$ with $\alpha\cdot I(\alpha) = 0$, of square $-4$ in $T_\En$, which is a root of $T_\En$ and not of $T_\dP$.
-3. The lifts in $v^\perp$ of a root $r$ of $K$ are $r + kv$, $k\in\ZZ$, and every one of them induces $s_r$ on $K$. Whether a lift is certified to lie in $\gent$ by the discriminant test --- that $\rho$ of it preserve both summands of $A_{T_\En} = \frac12U(2)/U(2)\oplus\frac12E_8(2)/E_8(2)$, which is Sterk's Proposition 2.7 --- need not be independent of $k$: at cusps $2$, $3$, $4$ and $5$ the record finds printed roots whose verdict changes with the lift, and at each of those cusps an element $u = s_{\alpha+kv}s_\alpha^{-1}$ which fixes $v$, acts trivially on $K$ and moves classes of $A_{T_\En}$, so that the @{term:def:kernel-cokernel} of $\Stab_{\Orth(T_\En)}(v)\to\Orth(K)$ has nontrivial image in $\Orth(A_{T_\En})$. This $u$ fails the discriminant test, so membership in the full kernel does not imply membership in $U_v$; the image of $U_v$ remains to be determined. The discriminant verdict is therefore a property of a lift and not of the class.
+3. The lifts in $v^\perp$ of a root $r$ of $K$ are $r + kv$, $k\in\ZZ$, and every one of them induces $s_r$ on $K$. Whether a lift is certified to lie in $\gent$ by the discriminant test --- that $\rho$ of it preserve both summands of $A_{T_\En} = \frac12U(2)/U(2)\oplus\frac12E_8(2)/E_8(2)$, which is Sterk's Proposition 2.7 --- need not be independent of $k$: at cusps $2$, $3$, $4$ and $5$ the record finds printed roots whose verdict changes with the lift, and at each of those cusps an element $u = s_{\alpha+kv}s_\alpha^{-1}$ which fixes $v$, acts trivially on $K$ and moves classes of $A_{T_\En}$, so that the @{term:def:kernel-cokernel} of $\Stab_{\Orth(T_\En)}(v)\to\Orth(K)$ has nontrivial @{term:def:codomain-of-a-map/image} in $\Orth(A_{T_\En})$. This $u$ fails the discriminant test, so membership in the full @{term:def:kernel-cokernel} does not imply membership in $U_v$; the @{term:def:codomain-of-a-map/image} of $U_v$ remains to be determined. The discriminant verdict is therefore a property of a lift and not of the class.
 :::
 
 ::: {.proof}
 For (1) and (2), [@AEGS25, Definition 3.6] defines $W(\Gamma_{\En,2,v})$ as the @{term:def:group/group} generated by the reflections in the roots of $T_\En$ orthogonal to $v$, and Lemma 3.4 classifies those roots. That $G_v$ is $\Gamma_{\En,2,v}$ is Sterk's identification of his $\Gamma$ with the level-two subgroup [@Ste91, Prop. 2.7].
 
-For (3), with $v = \eta_j$, the transcript `coble_sterk-root-lifts-run.txt` prints for each cusp and each of Sterk's printed roots the set of $k$ at which $r+kv$ is a root of $T_\En$, the set at which it is a root of $T_\dP$, and the set at which the discriminant test passes. The verdict on a printed root changes with the lift at the roots numbered $1$ to $9$ of cusp $2$, the roots $1$ to $7$ and $11$ of cusp $3$, the roots $1$ to $7$, $9$ and $11$ of cusp $4$ and the roots $7$ and $9$ of cusp $5$; at cusp $3$ the roots $6$, $7$ and $11$, and at cusp $4$ the roots $2$, $7$ and $11$, pass exactly at the lifts of odd $k$ and fail at $k = 0$. Every condition involved is a parity condition in $k$ --- the reflection in a vector of square $q<0$ is an integral isometry of a lattice exactly when $(-q/2)$ divides all its pairings with that lattice --- and the $E_8(2)$ coordinates shift by $k$ times those of $v$, so the set of admissible $k$ is empty, one parity class or all of $\ZZ$, and the swept range $[-6,6]$ decides it for every $k$. For the last clause the transcript verifies $uv = v$ and $ub - b\in\ZZ v$ for the ten @{term:def:based-module} vectors of $K$, then prints $\rho(u)$ on the ten classes of $A_{T_\En}$: at cusp $3$ the images are $\{334,333,4,8,347,32,64,128,256,847\}$ against $\{1,2,4,8,16,32,64,128,256,512\}$ for the identity, which is nontrivial and does not preserve the two summands.
+For (3), with $v = \eta_j$, the transcript `coble_sterk-root-lifts-run.txt` prints for each cusp and each of Sterk's printed roots the set of $k$ at which $r+kv$ is a root of $T_\En$, the set at which it is a root of $T_\dP$, and the set at which the discriminant test passes. The verdict on a printed root changes with the lift at the roots numbered $1$ to $9$ of cusp $2$, the roots $1$ to $7$ and $11$ of cusp $3$, the roots $1$ to $7$, $9$ and $11$ of cusp $4$ and the roots $7$ and $9$ of cusp $5$; at cusp $3$ the roots $6$, $7$ and $11$, and at cusp $4$ the roots $2$, $7$ and $11$, pass exactly at the lifts of odd $k$ and fail at $k = 0$. Every condition involved is a parity condition in $k$ --- the reflection in a vector of square $q<0$ is an integral isometry of a @{term:def:lattice/lattice} exactly when $(-q/2)$ divides all its pairings with that @{term:def:lattice/lattice} --- and the $E_8(2)$ coordinates shift by $k$ times those of $v$, so the set of admissible $k$ is empty, one parity class or all of $\ZZ$, and the swept range $[-6,6]$ decides it for every $k$. For the last clause the transcript verifies $uv = v$ and $ub - b\in\ZZ v$ for the ten @{term:def:based-module} vectors of $K$, then prints $\rho(u)$ on the ten classes of $A_{T_\En}$: at cusp $3$ the @{term:def:codomain-of-a-map/images} are $\{334,333,4,8,347,32,64,128,256,847\}$ against $\{1,2,4,8,16,32,64,128,256,512\}$ for the identity, which is nontrivial and does not preserve the two summands.
 :::
 
 ::: {.theorem #thm:sterk-reflection-subgroups title="The five published diagrams are the five Enriques folded diagrams"}
@@ -247,7 +247,7 @@ Let $\eta_1,\dots,\eta_5$ be the representatives Sterk uses in 4.3.5--4.3.9, put
 
 - the five cusps are the five $M$-orbits of @{term:def:descent-class/isotropic-classes} of $A_{T_\En}$, of sizes $1,\,2,\,120,\,270,\,135$ for $j = 1,\dots,5$; his representative and the representative written on this page lie in the same @{term:def:group-orbit/orbit} at every $j$; and the class @{term:def:group-orbit/stabilizers} have orders $696\,729\,600$, $348\,364\,800$, $5\,806\,080$, $2\,580\,480$, $5\,160\,960$;
 - every vector of every $R_j$ lies in $\eta_j^\perp$ and has square in $\set{-2,-4}$, and its reflection is an integral isometry of $T_\En$ --- the @{term:def:lattice-divisibility/divisibility} in $T_\En$ of a $(-4)$-root is $2$ and that of a $(-2)$-root $1$ --- so it is a root of $T_\En$ and a member of the generating set of @lem:sterk-reflection-lift-criterion(1) at its own cusp;
-- the @{term:def:coxeter-vinberg-diagram} of $W(G_v)$ at cusp $j$ is the folded diagram $G(\bar T_\dP)^{J_j}$ of [@AEGS25, Cor. 3.12], folded from the two diagrams $G(\bar T_\dP)$ of their Fig. 5, printed p. 592: $J_2$ is the reflection $J\colon\alpha_k\mapsto\alpha_{20-k}$ on the diagram of $(18,0,0)_1$ in their Lemma 3.9, printed p. 594, with the folded diagram in their Fig. 7, printed p. 594, and $J_1, J_3, J_4, J_5$ are the four involutions of the diagram of $(18,2,0)_1$ in their Lemma 3.10, printed p. 594, with the folded diagrams in their Fig. 8, printed p. 595; their Corollary 3.12, printed p. 595, states that these five folded diagrams are exactly the diagrams of the five @{term:def:group/groups} $W(\Gamma_{\En,2,e})$, and §3.8, printed p. 594, states that they are the diagrams Sterk computed;
+- the @{term:def:coxeter-vinberg-diagram} of $W(G_v)$ at cusp $j$ is the folded diagram $G(\bar T_\dP)^{J_j}$ of [@AEGS25, Cor. 3.12], folded from the two diagrams $G(\bar T_\dP)$ of their Fig. 5, printed p. 592: $J_2$ is the reflection $J\colon\alpha_k\mapsto\alpha_{20-k}$ on the diagram of $(18,0,0)_1$ in their Lemma 3.9, printed p. 594, with the folded diagram in their Fig. 7, printed p. 594, and $J_1, J_3, J_4, J_5$ are the four @{term:def:endomorphism-monoid/involutions} of the diagram of $(18,2,0)_1$ in their Lemma 3.10, printed p. 594, with the folded diagrams in their Fig. 8, printed p. 595; their Corollary 3.12, printed p. 595, states that these five folded diagrams are exactly the diagrams of the five @{term:def:group/groups} $W(\Gamma_{\En,2,e})$, and §3.8, printed p. 594, states that they are the diagrams Sterk computed;
 - against his printed roots the identification holds in every invariant the record computes:
 
 | $j$ | Sterk's figure | $\abs{R_j}$ | certified at $k = 0$ | certified only at $k\neq0$ | weights | finite $+$ ideal vertices | $f_0$ of the recorded CoxIter run |
@@ -279,6 +279,6 @@ Sterk's wall sets, their Gram matrices and the vertex counts determine the polyh
 :::
 
 ::: {#rmk:sterk-index-consequences .remark title="Reflection-subgroup and full cusp-image indices"}
-The index $[W(K_j):W_j]$ counts the chambers of $W(K_j)$ contained in $P_j$. The full cusp-image indices $[\Orth K_j:G_v]$ and $[G_v:W_j]$, for $G_v=\Gamma_{\En,2,\eta_j}$, remain to be determined.
+The @{term:def:index} $[W(K_j):W_j]$ counts the chambers of $W(K_j)$ contained in $P_j$. The full cusp-image indices $[\Orth K_j:G_v]$ and $[G_v:W_j]$, for $G_v=\Gamma_{\En,2,\eta_j}$, remain to be determined.
 
 :::

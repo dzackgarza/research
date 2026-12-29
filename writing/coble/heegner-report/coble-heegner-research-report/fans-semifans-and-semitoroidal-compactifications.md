@@ -2,7 +2,7 @@
 
 ## Coxeter fans and generalized Coxeter semifans {#sec-generalized-coxeter}
 
-Let $M$ be a hyperbolic cusp lattice, $W$ a reflection group, and $C$ a fundamental chamber.
+Let $M$ be a hyperbolic cusp @{term:def:lattice/lattice}, $W$ a reflection group, and $C$ a fundamental chamber.
 The Coxeter fan consists of the $W$-translates of $C$ in the rational closure of the positive cone.
 If the chamber has finite volume, this is a rational polyhedral fan.
 
@@ -20,7 +20,7 @@ Geometrically, a root is relevant only if crossing its wall changes the stable p
 
 ## Direct Coble semifans {#sec-direct-semifans}
 
-Assume that the direct cusp groups and Coxeter chambers have been computed.
+Assume that the direct cusp @{term:def:group/groups} and Coxeter chambers have been computed.
 For each direct Coble $0$-cusp, define a root to be relevant if a general crossing of its wall changes at least one of the following stable data:
 
 1. the support or degree distribution of $R^\sharp$;
@@ -31,7 +31,7 @@ For each direct Coble $0$-cusp, define a root to be relevant if a general crossi
 
 4. the number of surviving double curves or components; or
 
-5. the isomorphism class of the relative Proj.
+5. the @{term:def:isomorphism-of-objects/isomorphism} class of the relative Proj.
 
 ::: {.problem #prob:direct-semifan title="Direct Coble semifan"}
 
@@ -49,13 +49,13 @@ At the unpolarized arithmetic cusp, @thm:coble-coxeter-semifan supplies the Coxe
 ## Normalized closure of a subtorus {#sec-subtorus-lemma}
 
 ::: {.lemma #lem:subtorus-normalization title="normalization of a subtorus closure"}
-Let $N\subset M$ be a saturated (@def:saturation) sublattice of cocharacter lattices, let $T_N\subset T_M$ be the corresponding subtorus, and let $X_\torfan$ be a toric variety for a fan $\torfan\subset M_\bR$.
-The normalization of the closure of $T_N$ in $X_\torfan$ is the toric variety associated with the induced fan $\torfan|_{N_\bR} =\{\sigma\intersect N_\bR:\sigma\in\torfan\}$, with the induced lattices saturated.
+Let $N\subset M$ be a saturated (@def:saturation) sublattice of cocharacter @{term:def:toric-lattice/lattices}, let $T_N\subset T_M$ be the corresponding subtorus, and let $X_\torfan$ be a toric variety for a fan $\torfan\subset M_\bR$.
+The normalization of the closure of $T_N$ in $X_\torfan$ is the toric variety associated with the induced fan $\torfan|_{N_\bR} =\{\sigma\intersect N_\bR:\sigma\in\torfan\}$, with the induced @{term:def:lattice/lattices} saturated.
 :::
 
 ::: {.proof}
 
-Let $M^\vee$ and $N^\vee$ be the character lattices. Saturation makes the restriction $\rho:M^\vee\to N^\vee$ surjective. On the affine chart
+Let $M^\vee$ and $N^\vee$ be the character @{term:def:toric-lattice/lattices}. Saturation makes the restriction $\rho:M^\vee\to N^\vee$ surjective. On the affine chart
 $$
 U_\sigma=\operatorname{Spec}\bC[\sigma^\vee\cap M^\vee],
 $$
@@ -63,15 +63,15 @@ the scheme-theoretic closure of $T_N$ has coordinate ring $\bC[S_\sigma]$, where
 $$
 S_\sigma=\rho(\sigma^\vee\cap M^\vee)\subset N^\vee.
 $$
-Indeed, this is the image of the character-ring map to $\bC[N^\vee]$. Since $\sigma$ is strongly convex, $\sigma^\vee\cap M^\vee$ generates $M^\vee$ as a group, so $S_\sigma$ generates $N^\vee$. Its real cone is
+Indeed, this is the @{term:def:codomain-of-a-map/image} of the character-ring map to $\bC[N^\vee]$. Since $\sigma$ is strongly convex, $\sigma^\vee\cap M^\vee$ generates $M^\vee$ as a @{term:def:group/group}, so $S_\sigma$ generates $N^\vee$. Its real cone is
 $$
 \rho_{\bR}(\sigma^\vee)=(\sigma\cap N_\bR)^\vee.
 $$
-The normalization of a finitely generated monoid algebra is the algebra of its saturation in the generated group [@CLS11, Prop. 1.3.8]. Thus the normalized chart is
+The normalization of a finitely generated monoid algebra is the algebra of its saturation in the generated @{term:def:group/group} (see [@CLS11, Prop. 1.3.8]). Thus the normalized chart is
 $$
 \operatorname{Spec}\bC[(\sigma\cap N_\bR)^\vee\cap N^\vee].
 $$
-These charts agree on the face localizations and glue to the toric variety of the induced fan. Saturation of $N\subset M$ identifies the character group; normalization saturates each $S_\sigma$, which need not itself be saturated.
+These charts agree on the face localizations and glue to the toric variety of the induced fan. Saturation of $N\subset M$ identifies the character @{term:def:group/group}; normalization saturates each $S_\sigma$, which need not itself be saturated.
 
 :::
 
@@ -80,13 +80,13 @@ These charts agree on the face localizations and glue to the toric variety of th
 The normalized arithmetic Heegner closure is identified by @thm:coble-semitoroidal-normalized-closure and @cor:coble-polarized-semitoroidal-closures. Its cone complexes are computed in @thm:coble-restricted-semifan and @thm:coble-pair-semifan.
 
 ::: {.remark #rmk:coble-arithmetic-restriction-normalization title="Hypotheses and normal form of the arithmetic Heegner restriction"}
-1. Let $V\subset V'$ be a rational nondegenerate quadratic subspace of signature $(2,n)$, $n\ge3$, in signature $(2,n')$, let $G'$ be an integral congruence arithmetic group on $V'$, and let $H$ be the full image on $V$ of its setwise subdomain stabilizer. Use compatible connected domain components and assume $X=\bD(V)/H\to Y=\bD(V')/G'$ is generically injective. At a Coble root $\delta$, $V=\delta^\perp$ and $V'=T_\En\otimes\QQ$. The discriminant kernel supplies the congruence property, and reflection in $\delta$ makes the full setwise stabilizer image $R_\gent$ (@cor:coble-polarized-semitoroidal-closures).
-2. Let $Z$ be the normalization of the reduced closure. Using the AEGS normalization $(\overline{F}_{\En,2}^{\mathcal F}\to\overline{F}_{\En,2}$) and @cor:coble-degree-two-ksba-normalization, the same $Z$ is obtained from either the closure $W_\Delta$ in the AEGS semitoroidal compactification or its image $\bar\Delta$ in the KSBA compactification. This follows from finiteness of the normalization map.
+1. Let $V\subset V'$ be a rational nondegenerate quadratic subspace of signature $(2,n)$, $n\ge3$, in signature $(2,n')$, let $G'$ be an integral congruence arithmetic group on $V'$, and let $H$ be the full @{term:def:codomain-of-a-map/image} on $V$ of its setwise subdomain stabilizer. Use compatible connected [domain]{.other-sense} components and assume $X=\bD(V)/H\to Y=\bD(V')/G'$ is generically injective. At a Coble root $\delta$, $V=\delta^\perp$ and $V'=T_\En\otimes\QQ$. The @{term:def:discriminant-rep/discriminant-kernel} supplies the congruence property, and reflection in $\delta$ makes the full setwise stabilizer @{term:def:codomain-of-a-map/image} $R_\gent$ (@cor:coble-polarized-semitoroidal-closures).
+2. Let $Z$ be the normalization of the reduced closure. Using the AEGS normalization $(\overline{F}_{\En,2}^{\mathcal F}\to\overline{F}_{\En,2}$) and @cor:coble-degree-two-ksba-normalization, the same $Z$ is obtained from either the closure $W_\Delta$ in the AEGS semitoroidal compactification or its @{term:def:codomain-of-a-map/image} $\bar\Delta$ in the KSBA compactification. This follows from finiteness of the normalization map.
 3. The maximal cones are precisely the full-dimensional intersections of the ambient semifan cones with the Coble cusp subspaces, after saturated intersection; faces and rank-two collapsing data are induced as well. Merging across a codimension-one face of a common toroidal refinement is detected by contraction of the corresponding torus orbit. At the Coble instance these are $\mathcal F^k\cap\delta^\perp$ for $k=2,3,4,5$, with the effective relevance markings and rank-two contraction subgroups computed in @thm:coble-pair-semifan. The resulting collection is toroidal at the first three and strictly semitoroidal at the fourth.
-4. The degree-two monodromy group is $H^{+}=R_\gent\cap\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy. By @thm:o2-positive-parabolic-families, the four zero-cusp line orbits do not split. Thus the compactification just described also applies to the arithmetic quotient for the degree-two group on the chosen component. The smooth and classical period loci are identified in @lem:d2-degree-two-base.
+4. The degree-two monodromy group is $H^{+}=R_\gent\cap\Orth^+(T_\Co)$ by @thm:gamma-co-is-the-stack-monodromy. By @thm:o2-positive-parabolic-families, the four zero-cusp line orbits do not split. Thus the compactification just described also applies to the arithmetic quotient for the degree-two @{term:def:group/group} on the chosen component. The smooth and classical @{term:def:period-map/period} loci are identified in @lem:d2-degree-two-base.
 :::
 
-At cusp $3$ the projected wall coming from the ambient irrelevant node $11$ is relevant: deleting that wall alone does not join the two opposite half-rays of the normal slice. The effective marking is given by the dihedral rule @thm:semifan-restriction(3), followed by the explicit effective marks in @thm:coble-pair-semifan. This is why the restricted Enriques group can be infinite while the effective cusp-$3$ group is finite. The restricted cones are intersections with the semifan, including faces containing the subspace.
+At cusp $3$ the projected wall coming from the ambient irrelevant node $11$ is relevant: deleting that wall alone does not join the two opposite half-rays of the normal slice. The effective marking is given by the dihedral rule @thm:semifan-restriction(3), followed by the explicit effective marks in @thm:coble-pair-semifan. This is why the restricted Enriques @{term:def:group/group} can be infinite while the effective cusp-$3$ @{term:def:group/group} is finite. The restricted cones are intersections with the semifan, including faces containing the subspace.
 
 ::: {.problem #prob:restricted-semifan title="Residual stable-pair constancy after arithmetic restriction"}
 

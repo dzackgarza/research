@@ -41,20 +41,20 @@ A proposed further construction would require specified equivariant endpoint map
 $$
 (\bar s,\bar t):Q(C,D)\longrightarrow Q(C,C)\times Q(D,D)
 $$
-and specified base points before the homotopy fibre
+and specified base points before the homotopy @{term:def:fiber-over-point/fibre}
 $$
 Q^0(C,D)=*\times_{Q(C,C)\times Q(D,D)}Q(C,D)
 $$
-can be formed. Composition by itself does not define those maps from a single $C\to D$ equivalence; inverse data, their action on morphisms, and coherent descent have to be supplied. Even after supplying them, a point of $Q^0(C,C)$ does not prove that this space is contractible.
+can be formed. Composition by itself does not define those maps from a single $C\to D$ equivalence; inverse data, their action on @{term:def:cells/morphisms}, and coherent descent have to be supplied. Even after supplying them, a point of $Q^0(C,C)$ does not prove that this space is contractible.
 
 ::: {.proposition #prop:equality-double-quotient-inertia title="The double quotient retains an automorphism stabilizer"}
-For a nontrivial discrete group $G$, acting on itself by $(b,a)\cdot f=bfa^{-1}$, the quotient $G\mathbin{/\mkern-6mu/}(G\times G)$ is equivalent to $BG$, not to a point.
+For a nontrivial discrete @{term:def:group/group} $G$, acting on itself by $(b,a)\cdot f=bfa^{-1}$, the quotient $G\mathbin{/\mkern-6mu/}(G\times G)$ is equivalent to $BG$, not to a point.
 :::
 
 ::: {.proof}
-The action is transitive. The stabilizer of $1$ consists exactly of $(a,a)$ with $a\in G$. The full subgroupoid on $1$ is therefore the one-object groupoid with automorphism group $G$, and its inclusion into the action groupoid is fully faithful and essentially surjective. Its nerve is $BG$, with fundamental group $G$, so it is not contractible.
+The action is transitive. The stabilizer of $1$ consists exactly of $(a,a)$ with $a\in G$. The full subgroupoid on $1$ is therefore the one-object groupoid with automorphism group $G$, and its inclusion into the action groupoid is fully faithful and essentially surjective. Its nerve is $BG$, with fundamental @{term:def:group/group} $G$, so it is not contractible.
 
-For a discrete two-element category $C$, the equivalence functors form $G=S_2$. In the natural choice in which both endpoint maps identify this $BG$ with itself, the remaining homotopy fibre is the fibre of the diagonal $BG\to BG\times BG$, namely $\Omega BG\simeq G$, also noncontractible.
+For a discrete two-element category $C$, the equivalence functors form $G=S_2$. In the natural choice in which both endpoint maps identify this $BG$ with itself, the remaining homotopy @{term:def:fiber-over-point/fibre} is the @{term:def:fiber-over-point/fibre} of the diagonal $BG\to BG\times BG$, namely $\Omega BG\simeq G$, also noncontractible.
 :::
 
 ::: {.question #qst:equality-construction title="Can the intended canonical-identification predicate be constructed?"}

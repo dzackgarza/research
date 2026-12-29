@@ -10,7 +10,7 @@ J_n&=\begin{pmatrix}0&I_n\\-I_n&0\end{pmatrix},&
 D_n&=\begin{pmatrix}0&I_n\\I_n&0\end{pmatrix}.
 \end{align*}
 
-The subscript in $\operatorname{Sp}(2n,k)$ is the dimension of its defining vector space. We use $\operatorname{Sp}(n)$ for the compact quaternionic unitary group. Thus
+The subscript in $\operatorname{Sp}(2n,k)$ is the dimension of its defining vector space. We use $\operatorname{Sp}(n)$ for the compact quaternionic unitary @{term:def:group/group}. Thus
 
 \begin{align*}
 \operatorname O(p,q)&=\{g\in\operatorname{GL}(p+q,\mathbb R):g^{\mathsf t}I_{p,q}g=I_{p,q}\},\\
@@ -23,23 +23,23 @@ The subscript in $\operatorname{Sp}(2n,k)$ is the dimension of its defining vect
 \operatorname{Sp}(p,q)&=\{g\in\operatorname{GL}(p+q,\mathbb H):g^*I_{p,q}g=I_{p,q}\}.
 \end{align*}
 
-Here $*$ on quaternionic matrices is quaternionic conjugate transpose. Under the complex representation of $\mathbb H^{p+q}$, the last group is
+Here $*$ on quaternionic matrices is quaternionic conjugate transpose. Under the complex representation of $\mathbb H^{p+q}$, the last @{term:def:group/group} is
 
 \begin{align*}
 \operatorname{Sp}(2(p+q),\mathbb C)\cap\operatorname U(2p,2q),
 \end{align*}
 
-with the Hermitian form represented by $\operatorname{diag}(I_{p,q},I_{p,q})$ in the corresponding basis. The compact group $\operatorname{Sp}(n)$ is also denoted $\operatorname{USp}(2n)$; the notation $\operatorname{USp}_n$ counts quaternionic dimension.
+with the Hermitian form represented by $\operatorname{diag}(I_{p,q},I_{p,q})$ in the corresponding basis. The compact @{term:def:group/group} $\operatorname{Sp}(n)$ is also denoted $\operatorname{USp}(2n)$; the notation $\operatorname{USp}_n$ counts quaternionic dimension.
 
 :::{.definition #def:hsd-quaternionic-real-forms title="Quaternionic real forms" defines="$\operatorname{SU}^*(2n)$; so-star-2n|$\operatorname{SO}^*(2n)$"}
-Let $\jmath(z)=J_n\bar z$ on $\mathbb C^{2n}$. Define the groups @{term:def:hsd-quaternionic-real-forms} and @{term:def:hsd-quaternionic-real-forms/so-star-2n} by
+Let $\jmath(z)=J_n\bar z$ on $\mathbb C^{2n}$. Define the @{term:def:group/groups} @{term:def:hsd-quaternionic-real-forms} and @{term:def:hsd-quaternionic-real-forms/so-star-2n} by
 
 \begin{align*}
 \operatorname{SU}^*(2n)&=\{g\in\operatorname{SL}(2n,\mathbb C):g\jmath=\jmath g\},\\
 \operatorname{SO}^*(2n)&=\{g\in\operatorname{SL}(2n,\mathbb C):g^{\mathsf t}g=I_{2n},\ g^*J_ng=J_n\}.
 \end{align*}
 
-The first group (@def:group) is $\operatorname{SL}(n,\mathbb H)$, with determinant understood via its complex representation. The second preserves a complex symmetric form (@def:form-axioms) and a skew-Hermitian form [@Hel01, §X.2].
+The first @{term:def:group/group} is $\operatorname{SL}(n,\mathbb H)$, with determinant understood via its complex representation. The second preserves a complex symmetric form (@def:form-axioms) and a skew-Hermitian form [@Hel01, §X.2].
 :::
 
 :::{.remark #rmk:hsd-quaternionic-orthogonal title="Quaternionic orthogonal notation"}
@@ -55,7 +55,7 @@ g^*(jI_n)g=jI_n.
 This is the quaternionic skew-Hermitian description of $\operatorname{SO}^*(2n)$, sometimes written $\operatorname{SO}(n,\mathbb H)$. It is distinct from $\operatorname{Sp}(n)$, which preserves a quaternionic Hermitian form.
 :::
 
-Write $G^0$ for the identity component of a real Lie group. For block diagonal groups, $S(G_1\times G_2)$ means the subgroup with product of determinants equal to one.
+Write $G^0$ for the identity component of a real Lie group. For block diagonal @{term:def:group/groups}, $S(G_1\times G_2)$ means the subgroup with product of determinants equal to one.
 
 ## Homogeneous spaces and Grassmannians {#sec-hsd-grassmannians}
 
@@ -66,13 +66,13 @@ A connected Riemannian manifold is @{term:def:hsd-symmetric-space/symmetric} if 
 :::{.remark #rmk:hsd-local-symmetry title="Local and global symmetries"}
 In normal coordinates the geodesic symmetry at $x$ is $s_x(\exp_xv)=\exp_x(-v)$. For the Levi-Civita connection it is a local isometry at every point precisely when $\nabla R=0$ [@Hel01, Chapter IV, §1, Theorems 1.1 and 1.3]. If also $\nabla J=0$, the local symmetries preserve $J$: they preserve the connection, and their differentials commute with $J$ at $x$ and hence throughout a normal neighborhood by parallel transport. The latter equation is the Kähler criterion of @thm:calculus-kahler-equivalences. A global symmetry is a holomorphic isometry defined on all of $M$; the local condition alone does not give one on a quotient of $M$.
 
-An involutive holomorphic isometry fixing $x$ with $x$ isolated in its fixed locus has $(ds_x)_x=-1$. Indeed, the differential of an involution has eigenvalues $\pm1$, and the $+1$ eigenspace is tangent to its local fixed locus. This is the isolated-fixed-point formulation in [@Viv14, Definition 2.4 and Remark 2.5].
+An involutive holomorphic isometry fixing $x$ with $x$ isolated in its fixed locus has $(ds_x)_x=-1$. Indeed, the differential of an @{term:def:endomorphism-monoid/involution} has eigenvalues $\pm1$, and the $+1$ eigenspace is tangent to its local fixed locus. This is the isolated-fixed-point formulation in [@Viv14, Definition 2.4 and Remark 2.5].
 :::
 
 :::{.remark #rmk:hsd-types title="Euclidean, compact, and noncompact types"}
 A Hermitian symmetric manifold of *Euclidean type* is $\mathbb C^m/\Lambda$ with its flat metric, for a discrete additive subgroup $\Lambda\subset\mathbb C^m$. A non-Euclidean one is *irreducible* if it has no nontrivial product decomposition. Every Hermitian symmetric manifold has a unique product decomposition into a Euclidean factor, a product of compact irreducible factors, and a product of noncompact irreducible factors [@Viv14, Definition 2.7 and Theorem 2.9]. The last factors are *Hermitian symmetric domains*. Their Borel embeddings are open embeddings into the corresponding compact duals [@Viv14, §2.4].
 
-A *bounded symmetric domain* is a connected bounded open set $D\subset\mathbb C^N$ with an involutive biholomorphism fixing each chosen point in isolation. Its Bergman metric makes it a Hermitian symmetric manifold of noncompact type; conversely, the Harish-Chandra embedding realizes each manifold of noncompact type as such a domain [@Viv14, Theorems 2.25 and 2.27].
+A *bounded symmetric domain* is a connected bounded open set $D\subset\mathbb C^N$ with an involutive biholomorphism fixing each chosen point in isolation. Its Bergman metric makes it a Hermitian symmetric manifold of noncompact type; conversely, the Harish-Chandra embedding realizes each manifold of noncompact type as such a [domain]{.other-sense} [@Viv14, Theorems 2.25 and 2.27].
 :::
 
 The quotients below are diffeomorphisms of homogeneous manifolds. Their invariant metrics have a choice of scale. For a transitive action, the map $G/G_x\to Gx$, $gG_x\mapsto gx$, gives the identification.
@@ -103,7 +103,7 @@ S^n&\cong\operatorname{SO}(n+1)/\operatorname{SO}(n)
 \mathbb P^n(\mathbb H)&\cong\operatorname{Sp}(n+1)/(\operatorname{Sp}(n)\times\operatorname{Sp}(1)).
 \end{align*}
 
-The sphere has isometry group $\operatorname O(n+1)$; its antipodal quotient has isometry group $\operatorname{PO}(n+1)$. Euclidean space has the homogeneous description $\mathbb R^n\cong(\mathbb R^n\rtimes\operatorname O(n))/\operatorname O(n)$.
+The sphere has isometry @{term:def:group/group} $\operatorname O(n+1)$; its antipodal quotient has isometry @{term:def:group/group} $\operatorname{PO}(n+1)$. Euclidean space has the homogeneous description $\mathbb R^n\cong(\mathbb R^n\rtimes\operatorname O(n))/\operatorname O(n)$.
 :::
 
 :::{.definition #def:hsd-positive-grassmannians title="Positive Grassmannians" defines="positive Grassmannian; gr-k-plus-r-p-q|$\operatorname{Gr}_k^+(\mathbb R^{p,q})$; oriented positive Grassmannian; gr-k-plus-or-r-p-q|$\operatorname{Gr}_k^{+,\mathrm{or}}(\mathbb R^{p,q})$"}
@@ -184,7 +184,7 @@ Indeed, a complex isotropic $k$-plane determines an orthogonal complex structure
 :::{.remark #rmk:hsd-structures-versus-subspaces title="Spaces of compatible structures"}
 - Orthogonal complex structures on $\mathbb R^{2n}$ form $\operatorname O(2n)/\operatorname U(n)$.
 - Quaternionic-linear orthogonal complex structures on $\mathbb H^n$ form $\operatorname{Sp}(n)/\operatorname U(n)$: conjugate left multiplication by $i$, whose centralizer is $\operatorname U(n)$.
-- Conjugate-linear isometric involutions on $\mathbb C^n$ form $\operatorname U(n)/\operatorname O(n)$. Their fixed real subspaces are Lagrangian for the imaginary part of the Hermitian form.
+- Conjugate-linear isometric @{term:def:endomorphism-monoid/involutions} on $\mathbb C^n$ form $\operatorname U(n)/\operatorname O(n)$. Their fixed real subspaces are Lagrangian for the imaginary part of the Hermitian form.
 - Conjugate-linear isometries $Q$ on $\mathbb C^{2n}$ with $Q^2=-1$ form $\operatorname U(2n)/\operatorname{Sp}(n)$; these are compatible quaternionic structures.
 - Positive $\omega$-compatible complex structures on $\mathbb R^{2n}$ form $\operatorname{Sp}(2n,\mathbb R)/\operatorname U(n)$, as in @sec-hsd-siegel.
 
@@ -214,7 +214,7 @@ Let $\operatorname{Sym}_n(\mathbb R)=\{A:A^{\mathsf t}=A\}$ and $\operatorname{H
 \operatorname{Herm}_{n,1}^+(\mathbb C)&\cong\operatorname{SL}(n,\mathbb C)/\operatorname{SU}(n).
 \end{align*}
 
-Surjectivity follows from the positive square root; the displayed compact groups are the stabilizers of $I_n$. Here positivity includes symmetry or Hermitian symmetry. The real dimension of $\operatorname{Sym}_{n,1}^+(\mathbb R)$ is $n(n+1)/2-1$: symmetric matrices have $n(n+1)/2$ independent entries, and the derivative of determinant at $I_n$ is the nonzero trace functional.
+Surjectivity follows from the positive square root; the displayed compact @{term:def:group/groups} are the stabilizers of $I_n$. Here positivity includes symmetry or Hermitian symmetry. The real dimension of $\operatorname{Sym}_{n,1}^+(\mathbb R)$ is $n(n+1)/2-1$: symmetric matrices have $n(n+1)/2$ independent entries, and the derivative of determinant at $I_n$ is the nonzero trace functional.
 
 :::{.example #ex:hsd-classical-pairs title="Classical symmetric pairs"}
 The classical compact/noncompact pairs are [@Hel01, §X.6, Table V]:
@@ -229,7 +229,7 @@ The classical compact/noncompact pairs are [@Hel01, §X.6, Table V]:
 | CI | $\operatorname{Sp}(2n,\mathbb R)/\operatorname U(n)$ | $\operatorname{Sp}(n)/\operatorname U(n)$ |
 | CII | $\operatorname{Sp}(p,q)/(\operatorname{Sp}(p)\times\operatorname{Sp}(q))$ | $\operatorname{Sp}(p+q)/(\operatorname{Sp}(p)\times\operatorname{Sp}(q))$ |
 
-The Hermitian families are AIII, DIII, CI, and BDI when one signature index is two, together with EIII and EVII. The exceptional EIII space has complex dimension $16$ and group locally $E_{6(-14)}$ with maximal compact locally $\operatorname{Spin}(10)\times\operatorname U(1)$; EVII has complex dimension $27$ and group locally $E_{7(-25)}$ with maximal compact locally $E_6\times\operatorname U(1)$. Their compact duals use the compact real forms of $E_6$ and $E_7$ [@Viv14, §§3.5–3.6].
+The Hermitian families are AIII, DIII, CI, and BDI when one signature [index]{.other-sense} is two, together with EIII and EVII. The exceptional EIII space has complex dimension $16$ and @{term:def:group/group} locally $E_{6(-14)}$ with maximal compact locally $\operatorname{Spin}(10)\times\operatorname U(1)$; EVII has complex dimension $27$ and @{term:def:group/group} locally $E_{7(-25)}$ with maximal compact locally $E_6\times\operatorname U(1)$. Their compact duals use the compact real forms of $E_6$ and $E_7$ [@Viv14, §§3.5–3.6].
 :::
 
 ## Hyperbolic models {#sec-hsd-hyperbolic}
@@ -256,7 +256,7 @@ The real model also identifies with either component of $\operatorname{Gr}^{+,\m
 :::{.remark #rmk:hsd-hyperboloid title="The hyperboloid"}
 Start instead with $\mathbb R^{1,n}$ and $q(x)=x_0^2-\sum_{j=1}^nx_j^2$. The locus $q(x)=1$ is $H^+\sqcup H^-$, where $H^+$ is the sheet $x_0>0$. At $x\in H^+$, $T_xH^+=x^\perp$ is negative definite, so the hyperbolic metric is $-q|_{T_xH^+}$. Sending $x$ to its positive line identifies $H^+$ with $\mathbb H_{\mathbb R}^n$ after reversing the sign of the form.
 
-The full isometry group is the sheet-preserving subgroup $\operatorname O^{\mathrm{sheet}}(1,n)$, isomorphic to $\operatorname{PO}(1,n)$: in each pair $\{g,-g\}$ exactly one preserves $H^+$. Thus the hyperboloid has dimension $n$.
+The full isometry @{term:def:group/group} is the sheet-preserving subgroup $\operatorname O^{\mathrm{sheet}}(1,n)$, isomorphic to $\operatorname{PO}(1,n)$: in each pair $\{g,-g\}$ exactly one preserves $H^+$. Thus the hyperboloid has dimension $n$.
 
 ![The two sheets of the hyperboloid $q=-1$ in the opposite-sign convention of $\mathbb R^{2,1}$.](/rendered/fig_hyperbolic_quadric.png){#fig-hyperbolic-two-sheets}
 

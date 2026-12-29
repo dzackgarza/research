@@ -38,7 +38,7 @@ $$
 These formulas follow from the reduction map and the successive quotients
 $\Gamma_1(N)/\Gamma(N)\cong\mathbb Z/N\mathbb Z$ and
 $\Gamma_0(N)/\Gamma_1(N)\cong(\mathbb Z/N\mathbb Z)^\times$
-[@DS05, §1.2]. Finite index also permits the Schreier construction of generators:
+[@DS05, §1.2]. Finite @{term:def:index} also permits the Schreier construction of generators:
 choose representatives $t$ for right cosets $\Gamma t$, including $1$.
 For an ambient generator $s$, write $ts=ht'$ with $h\in\Gamma$ and $t'$
 the representative of $\Gamma ts$. The elements $h=ts(t')^{-1}$ generate
@@ -62,7 +62,7 @@ g(X(\Gamma))=1+\frac{\mu}{12}-\frac{e_2}{4}
 -\frac{e_3}{3}-\frac{c}{2}.
 $$
 
-Here the index is in the effective projective group; the index in
+Here the @{term:def:index} is in the effective projective @{term:def:group/group}; the @{term:def:index} in
 $\operatorname{SL}_2(\mathbb Z)$ can differ when $-I\notin\Gamma$.
 The formula is Riemann–Hurwitz for $X(\Gamma)\to X(1)$
 [@DS05, Theorem 3.1.1].
@@ -128,7 +128,7 @@ L(f,s)=\sum_{n\geq1}\frac{a_n}{n^s}
 $$
 
 At a @{term:def:lattice-bad-primes} the quadratic term vanishes. For a newform these are the
-primitive local factors; an oldform or a chosen stabilization requires its
+@{term:def:saturation/primitive} local factors; an oldform or a chosen stabilization requires its
 own level and operator conventions [@DS05, Theorem 5.9.2].
 
 Analytic continuation requires hypotheses beyond the existence of a formal
@@ -174,9 +174,9 @@ weight-two newform, with dimension governed by its coefficient field. For
 the rational-coefficient form attached to $E$, this gives an elliptic curve
 in its isogeny class [@DS05, §§6.6 and 8.8].
 
-An *isogeny* of elliptic curves is a surjective group morphism with finite
-kernel. A finite subgroup determines a quotient $E\to E/K$; for a separable
-kernel, Vélu's formulas give explicit equations for this quotient. An isogeny
+An *isogeny* of elliptic curves is a surjective @{term:def:group/group} @{term:def:cells/morphism} with finite
+@{term:def:kernel-cokernel}. A finite subgroup determines a quotient $E\to E/K$; for a separable
+@{term:def:kernel-cokernel}, Vélu's formulas give explicit equations for this quotient. An isogeny
 $\phi:E\to E'$ of degree $d$ has a dual $\widehat\phi:E'\to E$ with
 $\widehat\phi\phi=[d]$ and $\phi\widehat\phi=[d]$. Curves isogenous over
 $\mathbb Q$ have equal $a_p$ at their good primes [@Sil09, Prop. III.4.12, Thm. III.6.1 and Ex. V.5.4].

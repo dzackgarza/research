@@ -51,10 +51,10 @@ Allowing changes of variables of determinant $-1$ enlarges proper equivalence an
 
 The associated even bilinear Gram matrix is
 $\qty{\begin{smallmatrix}2a&b\\b&2c\end{smallmatrix}}$, whose determinant
-is $-D$. The summation domain includes nonfundamental order discriminants.
+is $-D$. The summation [domain]{.other-sense} includes nonfundamental order discriminants.
 
-Ordinary field class groups also identify principal ideals using a different
-positivity convention from narrow class groups. Their orders cannot be
+Ordinary field class @{term:def:group/groups} also identify principal ideals using a different
+positivity convention from narrow class @{term:def:group/groups}. Their orders cannot be
 substituted for $h^+(D)$ without the corresponding arithmetic relation.
 
 See [Computational integral lattices](#sec-computational-integral-lattices).

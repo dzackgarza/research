@@ -17,11 +17,11 @@ If $L$ is even, write $\bar{\varphi}_q\definedas\rho_{L,q}(\varphi)\in\Orth(A_{L
 
 Let $\iota_M\colon M\injects L$ and $\iota_N\colon N\injects L$ be @{term:def:primitive-embedding/primitive-embeddings} with
 $\iota_N(N)=\iota_M(M)^{\perp L}$.
-Set $j\definedas\iota_M\perp\iota_N\colon M\perp N\injects L$. Its module-component cokernel sequence in $\bZ\text{-}\mathbf{Mod}$ is
+Set $j\definedas\iota_M\perp\iota_N\colon M\perp N\injects L$. Its module-component @{term:def:kernel-cokernel/cokernel} sequence in $\bZ\text{-}\mathbf{Mod}$ is
 $$
 0\too M\oplus N\xrightarrow{U_{\mathrm{mod}}(j)}L\xrightarrow{c}H\too0.
 $$
-The cokernel morphism
+The @{term:def:kernel-cokernel/cokernel} @{term:def:cells/morphism}
 $\pi_{M\perp N}\colon(M\perp N)^\#\twoheadrightarrow A_{M\perp N}^\sharp$
 of @def:metric-dual induces
 $h\colon(H,0)\injects A_{M\perp N}$
@@ -69,7 +69,7 @@ Let
 $$
 \pi\colon(M\oplus N)^\#\twoheadrightarrow A_{M\perp N}^\sharp\isoto A_M^\sharp\oplus A_N^\sharp
 $$
-be the discriminant quotient morphism.
+be the discriminant quotient @{term:def:cells/morphism}.
 By @def:gluing-datum-of-a-pair, $L$ is the inverse image under $\pi$ of the subobject $h\colon(H,0)\injects A_{M\perp N}$.
 The automorphism induced by $\psi_\QQ$ on the @{term:def:codomain-of-a-map/target} of $\pi$ is $U_{\mathrm{mod}}(\bar\psi)$.
 Hence $\psi_\QQ$ preserves $L$ exactly when $\bar\psi$ preserves the subobject $h$, which is equivalent to the existence of the automorphism $u$ in the commuting square above.
@@ -79,7 +79,7 @@ In that case $\restrictionof{\psi_\QQ}{L}$ is the required isometry.
 ::: {.corollary #cor:liftable-automorphisms title="Stabilizer criterion for a fixed complementary action"}
 
 With the notation of @thm:automorphism-lifting-criterion, fix $\varphi_N=\id_N$ and let
-$\Gamma\injects\Orth(M)$ be a subgroup morphism.
+$\Gamma\injects\Orth(M)$ be a subgroup @{term:def:cells/morphism}.
 Let $\Stab_{\Orth(A_M)}(h)\injects\Orth(A_M)$ be the @{term:def:group-orbit/stabilizer} of the bilinear gluing subobject
 $h\colon(H,0)\injects A_{M\perp N}$ under the action through the first summand of the common-value isometry of @prop:discriminant-orthogonal-sum.
 The stabilizer $\Stab_\Gamma(h)$ is the pullback in $\mathbf{Grp}$
@@ -98,7 +98,7 @@ $$
 \injects
 \Gamma,
 $$
-and the second has finite index.
+and the second has finite @{term:def:index}.
 :::
 
 ::: {.proof}
@@ -106,15 +106,15 @@ and the second has finite index.
 By @thm:automorphism-lifting-criterion, an element $\varphi_M\in\Gamma$ lifts with
 $\varphi_N=\id_N$ exactly when $\rho_M(\varphi_M)$ lies in $\Stab_{\Orth(A_M)}(h)$.
 This is precisely the universal property of the displayed pullback.
-The identity morphism of $A_M$ gives the induced monomorphism
+The identity @{term:def:cells/morphism} of $A_M$ gives the induced monomorphism
 $\widetilde\Orth(M)\mathbin{\times}_{\Orth(M)}\Gamma\injects\Stab_\Gamma(h)$.
-The discriminant module $A_M^\sharp$ has finite length (@def:module-of-finite-length) over $\bZ$, hence finite cardinality; therefore $\Orth(A_M)$ is finite and $\Stab_\Gamma(h)\injects\Gamma$ has finite index.
+The discriminant module $A_M^\sharp$ has finite length (@def:module-of-finite-length) over $\bZ$, hence finite cardinality; therefore $\Orth(A_M)$ is finite and $\Stab_\Gamma(h)\injects\Gamma$ has finite @{term:def:index}.
 :::
 
 
 ::: {.corollary #cor:gluing-congruence-level title="A congruence level for isometries fixing a nonisotropic vector"}
 
-Let $L$ be a nondegenerate integral lattice, $v\in L$ with $v^2\ne0$, and $K=v^{\perp L}$. Let $d$ be the exponent of $L/(\ZZ v\oplus K)$, with $d=1$ when the quotient is trivial. Every $F\in\Orth(K)$ acting identically on $K/dK$ extends uniquely to an isometry of $L$ fixing $v$.
+Let $L$ be a nondegenerate integral @{term:def:lattice/lattice}, $v\in L$ with $v^2\ne0$, and $K=v^{\perp L}$. Let $d$ be the exponent of $L/(\ZZ v\oplus K)$, with $d=1$ when the quotient is trivial. Every $F\in\Orth(K)$ acting identically on $K/dK$ extends uniquely to an isometry of $L$ fixing $v$.
 :::
 
 ::: {.proof}
@@ -161,11 +161,11 @@ $$
 [\Gamma:\Stab_\Gamma(h)]
 =[I_\Gamma:I_\Gamma\cap J_h]<\infty.
 $$
-The displayed coset sets are groups only when the corresponding @{term:def:group-orbit/stabilizers} are normal.
+The displayed coset sets are @{term:def:group/groups} only when the corresponding @{term:def:group-orbit/stabilizers} are normal.
 :::
 
 ::: {.proof}
-By the pullback in @cor:liftable-automorphisms, $\Stab_\Gamma(h)=\rho_M^{-1}(J_h)\cap\Gamma$. The restriction of $\rho_M$ therefore has image $I_\Gamma\cap J_h$ and kernel $\Gamma\cap\ker\rho_M=\Gamma\cap\widetilde\Orth(M)$, proving exactness. The coset bijection and index equality follow by the same pullback and the first @{term:def:isomorphism-of-objects/isomorphism} theorem applied to the image of $\Gamma$.
+By the pullback in @cor:liftable-automorphisms, $\Stab_\Gamma(h)=\rho_M^{-1}(J_h)\cap\Gamma$. The restriction of $\rho_M$ therefore has @{term:def:codomain-of-a-map/image} $I_\Gamma\cap J_h$ and @{term:def:kernel-cokernel} $\Gamma\cap\ker\rho_M=\Gamma\cap\widetilde\Orth(M)$, proving exactness. The coset bijection and @{term:def:index} equality follow by the same pullback and the first @{term:def:isomorphism-of-objects/isomorphism} theorem applied to the @{term:def:codomain-of-a-map/image} of $\Gamma$.
 :::
 
 

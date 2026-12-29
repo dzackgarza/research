@@ -59,7 +59,7 @@ $$
 \Theta_F(L)=\ker\qty{\Orth(L)\longrightarrow
 \Orth(L_F)\xrightarrow{\spinornorm_F}F^\times/(F^\times)^2}.
 $$
-Each character gives the short exact sequence from its kernel to $\Orth(L)$ to its image. For an integral Gram matrix $B$, the spinor hypotheses hold in characteristic zero and at an odd prime $p$ exactly when $p\nmid\det B$.
+Each character gives the short exact sequence from its @{term:def:kernel-cokernel} to $\Orth(L)$ to its @{term:def:codomain-of-a-map/image}. For an integral Gram matrix $B$, the spinor hypotheses hold in characteristic zero and at an odd prime $p$ exactly when $p\nmid\det B$.
 
 Define $\Orth^+(L)=\Theta_{\RR}(L)$. At a bad odd prime the local character on $\Orth(L\otimes\ZZ_p)$ is evaluated after extension to $\QQ_p$, as below; it is not the ordinary field spinor norm of the degenerate reduction. Characteristic two requires a separate construction.
 :::
@@ -94,12 +94,12 @@ These formulas also prove that changes of representatives by $L(i+1)$ or $pL\cap
 
 By Cartan--Dieudonne, each $g_i$ is a product of anisotropic reflections. Lift the reflecting vectors to $U_i$; they have unit norm. Their reflections extend integrally by the identity on the other Jordan constituents. Thus $\Orth(L)\to\prod_i\Orth(V_i)$ is onto. A reflection lifted at scale $i$ has local spinor class $[p]^i$ times the lift of its normalized residue spinor class. Unit lifts define the same square class because $1+pR$ consists of squares by Hensel's lemma. Reflection parity is $\epsilon_i$.
 
-Brandhorst and Veniani describe the graded-action kernel and its congruence filtration in the same paper, pp. 23–24. At odd $p$ this kernel $N$ is pro-$p$. Its reduction modulo $p$ is block-unitriangular for the filtration, and successive congruence kernels are subgroups of additive matrix groups over $k$. Every element of $N$ has a square root in $N$: in the closure of its cyclic subgroup, the compatible cyclic finite $p$-group quotients have unique square roots. Both the determinant and spinor characters have exponent-two targets, so they vanish on $N$. Comparing $g$ with a product of the lifted reflections gives both formulas.
+Brandhorst and Veniani describe the graded-action @{term:def:kernel-cokernel} and its congruence filtration in the same paper, pp. 23–24. At odd $p$ this @{term:def:kernel-cokernel} $N$ is pro-$p$. Its reduction modulo $p$ is block-unitriangular for the filtration, and successive congruence @{term:def:kernel-cokernel/kernels} are subgroups of additive matrix @{term:def:group/groups} over $k$. Every element of $N$ has a square root in $N$: in the closure of its cyclic subgroup, the compatible cyclic finite $p$-group quotients have unique square roots. Both the determinant and spinor characters have exponent-two targets, so they vanish on $N$. Comparing $g$ with a product of the lifted reflections gives both formulas.
 :::
 
 ::: {.corollary #cor:odd-prime-discriminant-kernel-character title="Character image of the local discriminant kernel"}
 
-Let $A=L^\#/L$ and $\widetilde\Orth(L)=\ker(\Orth(L)\to\Aut(A))$. Rick Miranda and David R. Morrison [@MM09, Ch. VII, Theorem 9.3, p. 170] compute its determinant--spinor image in all three cases of the rank of the unimodular constituent. In their convention a reflection has spinor class $[b(w,w)/2]$; to use @def:spinor-norm multiply the spinor class by $[-1]$ when the determinant is $-1$. In the notation of @prop:odd-prime-graded-spinor-character, their classification reads
+Let $A=L^\#/L$ and $\widetilde\Orth(L)=\ker(\Orth(L)\to\Aut(A))$. Rick Miranda and David R. Morrison [@MM09, Ch. VII, Theorem 9.3, p. 170] compute its determinant--spinor @{term:def:codomain-of-a-map/image} in all three cases of the rank of the unimodular constituent. In their convention a reflection has spinor class $[b(w,w)/2]$; to use @def:spinor-norm multiply the spinor class by $[-1]$ when the determinant is $-1$. In the notation of @prop:odd-prime-graded-spinor-character, their classification reads
 $$
 \{(\det u,\iota(\spinornorm_k(u))):u\in\Orth(V_0,b_0)\}.
 $$
@@ -127,7 +127,7 @@ G^+ \arrow[r] \arrow[d] \arrow[dr,phantom,very near start,"\lrcorner"] & G \arro
 \end{tikzcd}
 
 [@GHS08, eq. (2)].
-For $G=\SO_\bR(L)$ this defines $\SO^+(L)$, and for $G=\widetilde\Orth(L)$ it defines the simultaneous discriminant-and-spinor kernel (@def:simultaneous-discriminant-spinor-kernel)
+For $G=\SO_\bR(L)$ this defines $\SO^+(L)$, and for $G=\widetilde\Orth(L)$ it defines the simultaneous discriminant-and-spinor @{term:def:kernel-cokernel} (@def:simultaneous-discriminant-spinor-kernel)
 $$
 \widetilde\Orth^+(L)
 \definedas
@@ -138,7 +138,7 @@ which is also the case $G=\Orth^+(L)$ of @conv:stable-subgroup.
 
 ::: {.lemma #lem:minus-identity-spinor-norm title="The spinor norm of $-\id$"}
 
-Let $L$ be a lattice of @{term:def:signature} $(p,q)$. Then
+Let $L$ be a @{term:def:lattice/lattice} of @{term:def:signature} $(p,q)$. Then
 $$
 \spinornorm_\bR(-\id_L) = [(-1)^p],
 $$
@@ -160,7 +160,7 @@ which is $[(-1)^p]$.
 
 ::: {.proposition #prop:spinor-plus-cone-components title="$\Orth^+$ in signature $(1,n)$ preserves each component of the positive cone"}
 
-Let $L$ be a lattice of @{term:def:signature} $(1,n)$ and let
+Let $L$ be a @{term:def:lattice/lattice} of @{term:def:signature} $(1,n)$ and let
 $$
 C(L)\definedas\theset{x\in L\otimes\bR \st x^2>0}
 $$
@@ -185,9 +185,9 @@ Write $\Gr^+(V)$ for the set of $p$-dimensional subspaces of $V$ on which $\beta
 $$
 \widetilde\Gr^+(V)\too\Gr^+(V)
 $$
-for the restriction to $\Gr^+(V)$ of the two-sheeted covering of that Grassmannian by the Grassmannian of oriented $p$-planes; its fibre over $W$ is the set of the two orientations of $W$ modulo $\bR_{>0}$ (@def:free-module-orientation).
+for the restriction to $\Gr^+(V)$ of the two-sheeted covering of that Grassmannian by the Grassmannian of oriented $p$-planes; its @{term:def:injective-map/fibre} over $W$ is the set of the two orientations of $W$ modulo $\bR_{>0}$ (@def:free-module-orientation).
 The zero space has $\det(0)=\bR$ and hence the two orientation classes of $\pm1$, so the covering is defined for $p=0$ too.
-The group $\Orth(V)$ acts continuously on both spaces, by $g\cdot(W,o)=(gW,g_*o)$.
+The @{term:def:group/group} $\Orth(V)$ acts continuously on both spaces, by $g\cdot(W,o)=(gW,g_*o)$.
 When the form must be named, these spaces are written $\Gr^+(V,\beta)$ and $\widetilde\Gr^+(V,\beta)$.
 
 ::: {.lemma #lem:positive-grassmannian title="Maximal positive-definite subspaces form a contractible space"}
@@ -216,7 +216,7 @@ A covering of a contractible space is trivial, so $\widetilde\Gr^+(V)$ has two c
 
 For (3), define $c\qty{(W,o),(W',o')}\in\theset{\pm1}$ to be $+1$ when $\pi_W|_{W'}$ carries $o'$ to $o$ and $-1$ otherwise.
 By (1) this function is defined on all of $\widetilde\Gr^+(V)\times\widetilde\Gr^+(V)$.
-The isomorphism $\pi_W|_{W'}$ depends continuously on $(W,W')$, so $c$ is locally constant, and it is constant on each of the four components of the product.
+The @{term:def:isomorphism-of-objects/isomorphism} $\pi_W|_{W'}$ depends continuously on $(W,W')$, so $c$ is locally constant, and it is constant on each of the four components of the product.
 It equals $+1$ on the diagonal and changes sign when $o'$ is replaced by $-o'$.
 Hence $c=+1$ exactly on the two components of the product that meet the diagonal.
 :::
@@ -247,7 +247,7 @@ For (1), let $o$ be an orientation of $W$.
 By @lem:positive-grassmannian (3), the points $(gW,g_*o)$ and $(W,o)$ lie in the same component exactly when $\pi_W|_{gW}$ carries $g_*o$ to $o$, that is, when the automorphism $\pi_W\circ g|_W$ of $W$ preserves $o$.
 An automorphism of a real vector space preserves an orientation exactly when its determinant is positive.
 
-For (2), the subgroup is the @{term:def:kernel-cokernel} of the action on the two-element set of components, so its index is at most $2$.
+For (2), the subgroup is the @{term:def:kernel-cokernel} of the action on the two-element set of components, so its @{term:def:index} is at most $2$.
 For fixed $W$, the determinant in (1) is a continuous function of $g$, so the subgroup is open and closed in $\Orth(V)$; it contains $\id$, and hence it contains the connected component $\Orth(V)^\circ$.
 
 For (3), if $p=0$ then $W=0$ is the only point of $\Gr^+(V)$, and $\pi_W\circ g|_W$ is the identity of the zero space, of determinant $1$.
@@ -260,20 +260,20 @@ Identify $\bR^\times/(\bR^\times)^2$ with $\theset{\pm1}$.
 1. An isometry $g\in\Orth(V)$ satisfies $\spinornorm_\bR(g)=+1$ exactly when $g$ preserves the @{term:def:orientation-classes/positive-orientation-classes} of $V$.
 2. For $g\in\Orth(V)=\Orth(V(-1))$, the real spinor @{term:not:lattice-basic-invariants} (@def:spinor-norm) of $g$ as an isometry of $V(-1)$ is $\det(g)\,\spinornorm_\bR(g)$. It is $+1$ exactly when $g$ preserves the @{term:def:orientation-classes/negative-orientation-classes} of $V$.
 3. If $V=V_1\perp V_2$ and $g_i\in\Orth(V_i)$, then $\spinornorm_\bR(g_1\oplus g_2)=\spinornorm_\bR(g_1)\,\spinornorm_\bR(g_2)$.
-4. If $L$ is a lattice with $L_\bR=V$, then $\Orth^+(L)$ is the subgroup of $\Orth(L)$ of isometries that preserve the @{term:def:orientation-classes/positive-orientation-classes} of $V$, and $\Orth^+(L(-1))$ is the subgroup of isometries that preserve the @{term:def:orientation-classes/negative-orientation-classes} of $V$.
+4. If $L$ is a @{term:def:lattice/lattice} with $L_\bR=V$, then $\Orth^+(L)$ is the subgroup of $\Orth(L)$ of isometries that preserve the @{term:def:orientation-classes/positive-orientation-classes} of $V$, and $\Orth^+(L(-1))$ is the subgroup of isometries that preserve the @{term:def:orientation-classes/negative-orientation-classes} of $V$.
 :::
 
 ::: {.proof}
 
-For (1), the action on the two @{term:def:orientation-classes/positive-orientation-classes} is a @{term:def:group/group} morphism $\Orth(V)\to\theset{\pm1}$ (@lem:orientation-classes-action (2)), and so is $\spinornorm_\bR$.
-The reflections generate $\Orth(V)$ [@Mei13, Theorem 1.1], so it suffices to compare the two morphisms on a reflection $s_w$.
+For (1), the action on the two @{term:def:orientation-classes/positive-orientation-classes} is a @{term:def:group/group} @{term:def:cells/morphism} $\Orth(V)\to\theset{\pm1}$ (@lem:orientation-classes-action (2)), and so is $\spinornorm_\bR$.
+The reflections generate $\Orth(V)$ [@Mei13, Theorem 1.1], so it suffices to compare the two @{term:def:cells/morphisms} on a reflection $s_w$.
 If $\beta(w,w)>0$, choose $W\in\Gr^+(V)$ containing $w$.
 Then $s_w$ preserves $W$ and acts on it with determinant $-1$, so $s_w(W,o)=(W,-o)$ and $s_w$ exchanges the two classes; also $\spinornorm_\bR(s_w)=[-\beta(w,w)/2]=-1$ (@def:spinor-norm).
 If $\beta(w,w)<0$, the space $w^\perp$ has signature $(p,q-1)$; choose $W\in\Gr^+(V)$ inside $w^\perp$.
 Then $s_w$ fixes $W$ pointwise, so it preserves the two classes; also $\spinornorm_\bR(s_w)=+1$.
 
 For (2), the reflection in an anisotropic vector $w$ is the same isometry for $\beta$ and for $-\beta$, and its real spinor norm for $-\beta$ is $[\beta(w,w)/2]=-\spinornorm_\bR(s_w)=\det(s_w)\,\spinornorm_\bR(s_w)$.
-Both sides of the stated equality are group morphisms that agree on the reflections, which generate $\Orth(V)$.
+Both sides of the stated equality are @{term:def:group/group} @{term:def:cells/morphisms} that agree on the reflections, which generate $\Orth(V)$.
 The second statement is (1) for $V(-1)$.
 
 For (3), write each $g_i$ as a composite of reflections of $V_i$.
@@ -284,7 +284,7 @@ Statement (4) is (1) and (2) together with $\Orth^+(L)=\Theta_\bR(L)$ and $\Orth
 
 ::: {.proposition #prop:orth-plus-definite title="$\Orth^+$ of a definite lattice"}
 
-Let $L$ be a lattice of signature $(p,q)$.
+Let $L$ be a @{term:def:lattice/lattice} of signature $(p,q)$.
 
 1. If $p=0$, then
 $$
@@ -321,7 +321,7 @@ The inclusion $\supseteq$ is therefore @lem:orientation-classes-action (2) for $
 Let $g\in\SO(V)\cap\Theta_\bR(V)$, fix $W\in\Gr^+(V)$, and let $\phi\colon W\to W^\perp$ be the linear map whose graph is $gW$ (@lem:positive-grassmannian).
 For $t\in[0,1]$ let $W_t$ be the graph of $t\phi$; it lies in $\Gr^+(V)$, and $W_t^\perp$ is the graph of $t\phi^*\colon W^\perp\to W$, where $\beta(\phi x,y)=-\beta(x,\phi^*y)$.
 Choose @{term:def:based-module/bases} of $W$ and of $W^\perp$ that are orthonormal for $\beta$ and for $-\beta$.
-Applying the Gram--Schmidt process to their images under $x\mapsto x+t\phi x$ and $y\mapsto y+t\phi^*y$ gives bases of $W_t$ and of $W_t^\perp$, orthonormal for $\beta$ and for $-\beta$, that depend continuously on $t$.
+Applying the Gram--Schmidt process to their @{term:def:codomain-of-a-map/images} under $x\mapsto x+t\phi x$ and $y\mapsto y+t\phi^*y$ gives bases of $W_t$ and of $W_t^\perp$, orthonormal for $\beta$ and for $-\beta$, that depend continuously on $t$.
 Let $h_t\in\Orth(V)$ carry the chosen bases to these.
 Then $h_0=\id$, so $h_1\in\Orth(V)^\circ$, and $h_1W=gW$.
 

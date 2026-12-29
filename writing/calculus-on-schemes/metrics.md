@@ -5,7 +5,7 @@ The scheme $X$, its tangent sheaf $\mathcal T_{X/k}$ and its differentials are a
 ## Pairings and positivity {#sec-calculus-pairings}
 
 ::: {.definition #def:calculus-real-positivity title="Symmetric, positive and nondegenerate pairings" defines="positive semidefinite; positive-definite-at-p|positive definite at $p$; nondegenerate-at-p|nondegenerate at $p$; symmetric; positive-semi-definite-at-p|positive (semi)definite at $p$; positive-semi-definite|positive (semi)definite; nondegenerate"}
-Let $X/\operatorname{Spec}\mathbb R$ be a scheme and let $E_1,E_2$ be $\mathcal O_X$-modules. A pairing $g\colon E_1\otimes_{\mathcal O_X}E_2\to\mathcal O_X$ induces two morphisms [@HK24, Definitions 3.1, 7.1 and 7.3]
+Let $X/\operatorname{Spec}\mathbb R$ be a scheme and let $E_1,E_2$ be $\mathcal O_X$-modules. A pairing $g\colon E_1\otimes_{\mathcal O_X}E_2\to\mathcal O_X$ induces two @{term:def:cells/morphisms} (see [@HK24, Definitions 3.1, 7.1 and 7.3])
 $$
 g_1\colon E_1\to\operatorname{Hom}_{\mathcal O_X}(E_2,\mathcal O_X),\qquad g_2\colon E_2\to\operatorname{Hom}_{\mathcal O_X}(E_1,\mathcal O_X),
 $$
@@ -13,17 +13,17 @@ with $g_1(s)=g(s\otimes-)$ and $g_2(t)=g(-\otimes t)$. Setting $E=E_1=E_2$, we s
 $$
 g\colon E\otimes_{\mathcal O_X}E\to\mathcal O_X
 $$
-is @{term:def:calculus-real-positivity/symmetric} if $g_1=g_2$. Letting $p\colon\operatorname{Spec}\mathbb R\to X$ be an $\mathbb R$-point of $X$, we say $g$ is @{term:def:calculus-real-positivity/positive-semi-definite-at-p} if the induced symmetric bilinear form on the finite-dimensional $\mathbb R$-module $p^*E$ is positive (semi)definite (@def:definiteness). We say $g$ is @{term:def:calculus-real-positivity/positive-semi-definite} if it is positive (semi)definite at every point $p$. We say that $g$ is @{term:def:calculus-real-positivity/nondegenerate-at-p} if the morphism $p^*E\to\operatorname{Hom}_{\mathbb R}(p^*E,p^*\mathcal O_X)$ induced by $p^*g$ is an isomorphism (@def:isomorphism-of-objects), and @{term:def:calculus-real-positivity/nondegenerate} if it is nondegenerate at every point $p$.
+is @{term:def:calculus-real-positivity/symmetric} if $g_1=g_2$. Letting $p\colon\operatorname{Spec}\mathbb R\to X$ be an $\mathbb R$-point of $X$, we say $g$ is @{term:def:calculus-real-positivity/positive-semi-definite-at-p} if the induced symmetric bilinear form on the finite-dimensional $\mathbb R$-module $p^*E$ is positive (semi)definite (@def:definiteness). We say $g$ is @{term:def:calculus-real-positivity/positive-semi-definite} if it is positive (semi)definite at every point $p$. We say that $g$ is @{term:def:calculus-real-positivity/nondegenerate-at-p} if the @{term:def:cells/morphism} $p^*E\to\operatorname{Hom}_{\mathbb R}(p^*E,p^*\mathcal O_X)$ induced by $p^*g$ is an @{term:def:isomorphism-of-objects/isomorphism}, and @{term:def:calculus-real-positivity/nondegenerate} if it is nondegenerate at every point $p$.
 :::
 
 ## Metrics and Riemannian schemes {#sec-calculus-riemannian-schemes}
 
 ::: {.definition #def:calculus-metric-module title="Metrics on $\mathcal O_X$-modules" defines="metric on an $\mathcal O_X$-module; metric-o-x-module|metric $\mathcal O_X$-module; Riemannian metric on a scheme; Riemannian scheme; riemannian-metric-on-e|(Riemannian) metric on $E$; riemannian-metric|(Riemannian) metric"}
-Let $X$ be a smooth scheme over $k$ and $E$ an $\mathcal O_X$-module on $X$. A @{term:def:calculus-metric-module/riemannian-metric-on-e} is a morphism of $\mathcal O_X$-modules
+Let $X$ be a smooth scheme over $k$ and $E$ an $\mathcal O_X$-module on $X$. A @{term:def:calculus-metric-module/riemannian-metric-on-e} is a @{term:def:cells/morphism} of $\mathcal O_X$-modules
 $$
 g\in\operatorname{Hom}_{\mathcal O_X}(E\otimes_{\mathcal O_X}E,\mathcal O_X)=(E\otimes_{\mathcal O_X}E)^\vee
 $$
-which induces a nondegenerate bilinear form on fibers
+which induces a nondegenerate bilinear form on @{term:def:finite-locally-free-module/fibers}
 $$
 g_x\colon E(x)\otimes_{\kappa(x)}E(x)\to\kappa(x)
 $$
@@ -36,13 +36,13 @@ A @{term:def:calculus-metric-module/riemannian-metric} on a smooth scheme $X/k$ 
 Let $X$ be a smooth scheme over $k$, or a smooth manifold regarded as a scheme (@conv:calculus-manifold-as-scheme). Let $E$ be a finite locally free (@def:finite-locally-free-module) $\mathcal O_X$-module and let $g\colon E\otimes_{\mathcal O_X}E\to\mathcal O_X$ be a pairing. The following are equivalent:
 
 1. $g$ is a metric on $E$ (@def:calculus-metric-module);
-2. $g_1\colon E\to E^\vee$ is an isomorphism (@def:isomorphism-of-objects);
-3. $g_2\colon E\to E^\vee$ is an isomorphism;
+2. $g_1\colon E\to E^\vee$ is an @{term:def:isomorphism-of-objects/isomorphism};
+3. $g_2\colon E\to E^\vee$ is an @{term:def:isomorphism-of-objects/isomorphism};
 4. $g_x$ is nondegenerate at every point $x\in X$.
 :::
 
 ::: {.proof}
-The statements are local. Let $U\subseteq X$ be open with a frame $e_1,\ldots,e_r$ of $E|_U$, and let $G:=(g(e_i\otimes e_j))$. In the frame and its dual frame, the matrices of $g_1$ and $g_2$ are $G$ and its transpose, and the matrix of $g_x$ in the images of the $e_i$ is the image $G(x)$ of $G$ in $\kappa(x)$. Thus $g_x$ is nondegenerate if and only if $\det G(x)\neq0$. Each of $g_1|_U$, $g_2|_U$ is an isomorphism if and only if $\det G$ is a unit of $\mathcal O_X(U)$. A section of $\mathcal O_X$ is a unit if and only if its image in each residue field is not zero, because the stalks are local rings. So (2), (3) and (4) are equivalent, and (4) gives (1).
+The statements are local. Let $U\subseteq X$ be open with a frame $e_1,\ldots,e_r$ of $E|_U$, and let $G:=(g(e_i\otimes e_j))$. In the frame and its dual frame, the matrices of $g_1$ and $g_2$ are $G$ and its transpose, and the matrix of $g_x$ in the @{term:def:codomain-of-a-map/images} of the $e_i$ is the @{term:def:codomain-of-a-map/image} $G(x)$ of $G$ in $\kappa(x)$. Thus $g_x$ is nondegenerate if and only if $\det G(x)\neq0$. Each of $g_1|_U$, $g_2|_U$ is an @{term:def:isomorphism-of-objects/isomorphism} if and only if $\det G$ is a unit of $\mathcal O_X(U)$. A section of $\mathcal O_X$ is a unit if and only if its @{term:def:codomain-of-a-map/image} in each residue field is not zero, because the stalks are local rings. So (2), (3) and (4) are equivalent, and (4) gives (1).
 
 Assume (1), and let $Z\subseteq U$ be the closed subset where $\det G(x)=0$. On a manifold each point is closed, so $Z=\emptyset$. Let $X$ be a smooth scheme over $k$. It is locally of finite type over a field, so its underlying space is Jacobson [@stacks-02J6, Lemma 29.16.10]. Then $U$ is Jacobson, and a closed point of $U$ is closed in $X$ [@stacks-005X, Lemma 5.18.5]. If $Z\neq\emptyset$, then $Z$ contains a closed point of $U$ [@stacks-005U, Definition 5.18.1]. At this closed point of $X$ the form $g_x$ is degenerate, which contradicts (1). Hence $Z=\emptyset$, which is (4). $\square$
 :::
@@ -52,7 +52,7 @@ Let $X$ be a scheme and $F\in\operatorname{End}_{\mathcal O_X}(E)$ for $(E,g)$ a
 $$
 g(F(s),F(t))=g(s,t)\qquad\forall s,t\in E,
 $$
-i.e. $F$ induces isometries on all fibers. When $X$ is a smooth scheme over $k$ or a smooth manifold and $E$ is finite locally free (@def:finite-locally-free-module), the two conditions are equivalent: for a local frame $e_i$, the functions $g(F(e_i),F(e_j))-g(e_i,e_j)$ are zero in each residue field, and a section of $\mathcal O_X$ with this property is zero because $X$ is reduced.
+i.e. $F$ induces isometries on all @{term:def:finite-locally-free-module/fibers}. When $X$ is a smooth scheme over $k$ or a smooth manifold and $E$ is finite locally free (@def:finite-locally-free-module), the two conditions are equivalent: for a local frame $e_i$, the functions $g(F(e_i),F(e_j))-g(e_i,e_j)$ are zero in each residue field, and a section of $\mathcal O_X$ with this property is zero because $X$ is reduced.
 :::
 
 ## Metric connections {#sec-calculus-metric-connections}
@@ -111,7 +111,7 @@ K(f.u,v,w)&=f.K(u,v,w),\\
 K(u,f.v,w)&=f.K(u,v,w)+2\partial_u(f)g(v,w).
 \end{align*}
 
-Thus $K(u,v,-)/2$ is a section of $\mathcal T_{X/k}^\vee$. The map $g_1\colon\mathcal T_{X/k}\to\mathcal T_{X/k}^\vee$ is an isomorphism (@prop:calculus-metric-perfect), because $\mathcal T_{X/k}$ is finite locally free (@prop:calculus-universal-differentials). Apply $g_1^{-1}$ to define $\nabla_uv$. The other two identities are the identities of @prop:calculus-covariant, so $\nabla$ is a connection.
+Thus $K(u,v,-)/2$ is a section of $\mathcal T_{X/k}^\vee$. The map $g_1\colon\mathcal T_{X/k}\to\mathcal T_{X/k}^\vee$ is an @{term:def:isomorphism-of-objects/isomorphism} (@prop:calculus-metric-perfect), because $\mathcal T_{X/k}$ is finite locally free (@prop:calculus-universal-differentials). Apply $g_1^{-1}$ to define $\nabla_uv$. The other two identities are the identities of @prop:calculus-covariant, so $\nabla$ is a connection.
 
 Subtracting $K(v,u,w)$ from $K(u,v,w)$ yields $2g([u,v],w)$. Adding $K(u,w,v)$ to $K(u,v,w)$ yields $2\partial_u(g(v,w))$. Since $g_1$ is injective, these give torsion-freeness and compatibility.
 

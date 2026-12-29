@@ -1,14 +1,14 @@
 # Categorical constructions {#sec-constructions}
 
-::: {.definition #def:injective-map title="Injective maps and fibres" defines="injective map; injective; fibre of a map; injective-maps|injective maps; injectives|injectives; fibre"}
+::: {.definition #def:injective-map title="Injective maps and fibres" defines="injective map; injective; fibre of a map; injective-maps|injective maps; injectives|injectives; fibre; fiber; fibers; fibres; initial-fibres|Fibres"}
 
 Let $f\colon A\to B$ be a map of sets.
 The @{term:def:injective-map/fibre} of $f$ over $b\in B$ is the preimage $f^{-1}(\{b\})$ [@DF04, §0.1].
-The map $f$ is @{term:def:injective-map/injective} if $f(a_1)\neq f(a_2)$ whenever $a_1\neq a_2$ [@DF04, §0.1]; equivalently, every fibre of $f$ has at most one element.
+The map $f$ is @{term:def:injective-map/injective} if $f(a_1)\neq f(a_2)$ whenever $a_1\neq a_2$ [@DF04, §0.1]; equivalently, every @{term:def:injective-map/fibre} of $f$ has at most one element.
 The @{term:def:injective-map/injective-maps} are exactly the monomorphisms of $\mathbf{Set}$ [@Rie16, Example 1.2.8].
 :::
 
-::: {.definition #def:codomain-of-a-map title="Domain, codomain and image of a map" defines="codomain of a map; codomain; domain of a map; source|source; target|target; domain; image"}
+::: {.definition #def:codomain-of-a-map title="Domain, codomain and image of a map" defines="codomain of a map; codomain; domain of a map; source|source; target|target; domain; image; images; domains; initial-image|Image; initial-images|Images"}
 
 A map $f\colon A\to B$ has a @{term:def:codomain-of-a-map/domain} $A$ and a @{term:def:codomain-of-a-map/codomain} $B$, both specified as part of the data of $f$ [@Rie16, Definition 1.1.1; @DF04, §0.1].
 The @{term:def:codomain-of-a-map/image} of $f$ is the subset $f(A)=\{b\in B\mid b=f(a)\text{ for some }a\in A\}$ of the codomain [@DF04, §0.1].
@@ -26,7 +26,7 @@ It is the @{term:def:equivalence-relation/equivalence-relation-generated-by} $R$
 ::: {.definition #def:closed-under-composition title="Subsets closed under composition" defines="subset closed under composition; closed under composition"}
 
 Let $\mathcal C$ be a category (@def:subcategory).
-A class $S$ of morphisms of $\mathcal C$ is @{term:def:closed-under-composition/closed-under-composition} if $g\circ f\in S$ for every composable pair $f,g\in S$; this is the condition that a subcategory contain the composite of each pair of composable arrows [@Mac98, §I.3].
+A class $S$ of @{term:def:cells/morphisms} of $\mathcal C$ is @{term:def:closed-under-composition/closed-under-composition} if $g\circ f\in S$ for every composable pair $f,g\in S$; this is the condition that a subcategory contain the composite of each pair of composable arrows [@Mac98, §I.3].
 It is the instance, for the partial operation of composition, of the condition on a subset $H$ of a set with a binary operation $*$ that $a*b\in H$ for all $a,b\in H$ [@DF04, §1.1].
 :::
 
@@ -51,30 +51,30 @@ Conversely, a homomorphism $\varphi\colon G\to S_A$ defines the action $g\cdot a
 
 ::: {.definition #def:commutative-diagram title="Commutative diagrams" defines="commutative diagram; commutes; commutative-diagrams|commutative diagrams"}
 
-A diagram (@def:diagram) presented as a directed graph (@def:free-category) of morphisms in a category @{term:def:commutative-diagram/commutes} if any two paths (@def:path-connectedness) of composable arrows in the graph with the same source (@def:globular-boundary) and the same target (@def:globular-boundary) have the same composite; the diagram is then a @{term:def:commutative-diagram}, as in [@Rie16, §1.6].
+A diagram (@def:diagram) presented as a directed graph (@def:free-category) of @{term:def:cells/morphisms} in a category @{term:def:commutative-diagram/commutes} if any two paths (@def:path-connectedness) of composable arrows in the graph with the same source (@def:globular-boundary) and the same target (@def:globular-boundary) have the same composite; the diagram is then a @{term:def:commutative-diagram}, as in [@Rie16, §1.6].
 :::
 
 ::: {.definition #def:diagonal-morphism title="The diagonal morphism" defines="diagonal morphism; diagonal map; diagonal-maps|diagonal maps"}
 
 Let $X$ be an object of a category in which the product $X\times X$ exists.
 The @{term:def:diagonal-morphism} $\delta_X\colon X\to X\times X$ is defined by $p_1\delta_X=1_X=p_2\delta_X$ for the two projections $p_1,p_2$ [@Mac98, §III.5].
-In $\mathbf{Set}$ it is the map $x\mapsto(x,x)$, and precomposition with $\delta_X$ restricts a morphism $X\times X\to Y$ to the diagonal.
+In $\mathbf{Set}$ it is the map $x\mapsto(x,x)$, and precomposition with $\delta_X$ restricts a @{term:def:cells/morphism} $X\times X\to Y$ to the diagonal.
 :::
 
 ::: {.definition #def:terminal-category title="The terminal category" defines="terminal category"}
 
-The @{term:def:terminal-category} $\mathbf 1$ has one object and only its identity morphism.
+The @{term:def:terminal-category} $\mathbf 1$ has one object and only its identity @{term:def:cells/morphism}.
 It is the @{term:def:initial-terminal} of $\mathbf{Cat}$ [@Rie16, Example 3.1.12].
 :::
 
 ::: {.definition #def:graded-object title="Graded objects" defines="graded object; degree; graded-objects|graded objects; degrees|degrees"}
 
 Let $\mathcal A$ be an @{term:def:preadditive/additive-category}.
-A @{term:def:graded-object} of $\mathcal A$ is a family $A=(A^i)_{i\in\bZ}$ of objects of $\mathcal A$; the index $i$ is the @{term:def:graded-object/degree} of the component $A^i$.
-A morphism $A\to B$ of @{term:def:graded-object/graded-objects} is a family of morphisms $f^i\colon A^i\to B^i$ of $\mathcal A$ [@The25, Tag 0125].
+A @{term:def:graded-object} of $\mathcal A$ is a family $A=(A^i)_{i\in\bZ}$ of objects of $\mathcal A$; the [index]{.other-sense} $i$ is the @{term:def:graded-object/degree} of the component $A^i$.
+A @{term:def:cells/morphism} $A\to B$ of @{term:def:graded-object/graded-objects} is a family of @{term:def:cells/morphisms} $f^i\colon A^i\to B^i$ of $\mathcal A$ [@The25, Tag 0125].
 :::
 
-::: {.definition #def:stalk title="Stalks" defines="stalk of a sheaf; stalk; stalks|stalks"}
+::: {.definition #def:stalk title="Stalks" defines="stalk of a sheaf; stalk; stalks|stalks; fibre; fibres"}
 
 Let $X$ be a topological space, $x\in X$, and $\mathcal F$ a presheaf of sets on $X$.
 The @{term:def:stalk/stalk} of $\mathcal F$ at $x$ is
@@ -82,7 +82,7 @@ $$
 \mathcal F_x=\operatorname{colim}_{x\in U}\mathcal F(U),
 $$
 where the @{term:def:limit/colimit} is over the open neighbourhoods $U$ of $x$, partially ordered by reverse inclusion, with transition maps the restriction maps of $\mathcal F$ [@The25, Tag 0078].
-A sheaf, and in particular a local system, has a stalk at each point by this definition.
+A sheaf, and in particular a local system, has a stalk at each point by this definition. For a local system we also call this stalk its @{term:def:stalk/fibre} at $x$.
 :::
 
 ::: {.definition #def:algebraic-signature title="Signatures of one-sorted algebraic theories" defines="algebraic signature; signature of an algebraic theory; operation symbol; operation-symbols|operation symbols; signature; one-sorted"}
@@ -109,7 +109,7 @@ $$
 
 Let $F\colon C^{\opop}\to\mathbf{Set}$ be a presheaf.
 Its @{term:def:category-of-elements} $\int_C F$ has objects $(c,x)$ with $x\in F(c)$.
-A morphism $(c,x)\to(d,y)$ is a morphism $f\colon c\to d$ satisfying $F(f)(y)=x$.
+A @{term:def:cells/morphism} $(c,x)\to(d,y)$ is a @{term:def:cells/morphism} $f\colon c\to d$ satisfying $F(f)(y)=x$.
 The projection
 $$
 p_F\colon\int_C F\too C,\qquad(c,x)\longmapsto c,
@@ -125,14 +125,14 @@ The @{term:def:category-of-elements} is its $\mathbf{Set}$-valued special case [
 A general forgetful functor need not arise from a @{term:def:category-of-elements}.
 
 ::: {.proposition #prop:subobject-in-slice title="Representatives of subobjects as subterminal objects"}
-A representative $m\colon X\to Y$ of a @{term:def:subobject-relation} is a subterminal object of the slice $C_{/Y}$. Conversely each subterminal object in the slice represents a subobject. If the pullback $X\times_YX$ exists, this condition is equivalent to the diagonal $X\to X\times_YX$ being an isomorphism.
+A representative $m\colon X\to Y$ of a @{term:def:subobject-relation} is a subterminal object of the slice $C_{/Y}$. Conversely each subterminal object in the slice represents a subobject. If the pullback $X\times_YX$ exists, this condition is equivalent to the diagonal $X\to X\times_YX$ being an @{term:def:isomorphism-of-objects/isomorphism}.
 :::
 
 ::: {.proof}
-For each $t\colon T\to Y$, two maps from $t$ to $m$ are maps $u,v$ satisfying $mu=t=mv$. Thus there is at most one such map from each object of the slice exactly when $m$ is monic. For the pullback, monicity of $m$ implies equality of its projections, which makes the diagonal and either projection inverse by the pullback property. Conversely, if the diagonal is an isomorphism then the projections agree, so every pair $u,v$ with $mu=mv$ factors through equal projections and $u=v$.
+For each $t\colon T\to Y$, two maps from $t$ to $m$ are maps $u,v$ satisfying $mu=t=mv$. Thus there is at most one such map from each object of the slice exactly when $m$ is monic. For the pullback, monicity of $m$ implies equality of its projections, which makes the diagonal and either projection inverse by the pullback property. Conversely, if the diagonal is an @{term:def:isomorphism-of-objects/isomorphism} then the projections agree, so every pair $u,v$ with $mu=mv$ factors through equal projections and $u=v$.
 :::
 
-In ordinary $\mathbf{Cat}$, a monic functor is injective on objects and faithful: cancellation against functors out of the @{term:def:terminal-category} tests injectivity, and cancellation against functors out of the walking arrow tests faithfulness. Conversely these two properties imply cancellation of arbitrary functors. In $\operatorname{Cat}_{\infty,\infty}$ the condition is the diagonal equivalence; the corresponding full equivalences between image objects must be present.
+In ordinary $\mathbf{Cat}$, a monic functor is injective on objects and faithful: cancellation against functors out of the @{term:def:terminal-category} tests injectivity, and cancellation against functors out of the walking arrow tests faithfulness. Conversely these two properties imply cancellation of arbitrary functors. In $\operatorname{Cat}_{\infty,\infty}$ the condition is the diagonal equivalence; the corresponding full equivalences between [image]{.other-sense} objects must be present.
 
 ::: {.definition #def:subcategory title="Full subcategories" defines="full subcategory; full-subcategories|full subcategories"}
 
@@ -154,7 +154,7 @@ A @{term:def:concrete-category} is a category $C$ equipped with a faithful funct
 The set $U(X)$ is the underlying set of $X$.
 :::
 
-For a @{term:def:concrete-category}, a morphism whose underlying function is injective is monic, and one whose underlying function is surjective is epic.
+For a @{term:def:concrete-category}, a @{term:def:cells/morphism} whose underlying function is injective is monic, and one whose underlying function is surjective is epic.
 When $U$ is corepresented by an object $P$ as in @def:element-functor, $U(f)=\Hom_C(P,f)$ and $f$ is monic exactly when $U(f)$ is injective: one direction applies the definition of a monomorphism to $P$, the other uses faithfulness.
 The corresponding claim for epimorphisms fails: the inclusion $\bZ\hookrightarrow\bQ$ is monic and epic in $\mathbf{Ring}$, and it is neither surjective nor invertible [@Rie16, Example 1.2.10].
 
@@ -163,13 +163,13 @@ The corresponding claim for epimorphisms fails: the inclusion $\bZ\hookrightarro
 ::: {.definition #def:comma-category title="Comma categories" defines="comma category"}
 
 Let $T\colon\mathcal E\to\mcc$ and $S\colon\mcd\to\mcc$ be functors.
-The @{term:def:comma-category} $(T\downarrow S)$ has as objects the triples $\langle e,d,f\rangle$ with $e\in\mathcal E$, $d\in\mcd$, and $f\colon Te\to Sd$ in $\mcc$, and as morphisms $\langle e,d,f\rangle\to\langle e',d',f'\rangle$ the pairs $\langle k\colon e\to e',\,h\colon d\to d'\rangle$ with
+The @{term:def:comma-category} $(T\downarrow S)$ has as objects the triples $\langle e,d,f\rangle$ with $e\in\mathcal E$, $d\in\mcd$, and $f\colon Te\to Sd$ in $\mcc$, and as @{term:def:cells/morphisms} $\langle e,d,f\rangle\to\langle e',d',f'\rangle$ the pairs $\langle k\colon e\to e',\,h\colon d\to d'\rangle$ with
 $$
 f'\circ Tk=Sh\circ f.
 $$
 The two projections send $\langle e,d,f\rangle$ to $e$ and to $d$ [@Mac98, §II.6].
 
-Taking $T$ or $S$ to be a functor $\mathbf 1\to\mcc$, that is an object of $\mcc$, gives the coslice $(b\downarrow S)$ and the slice $(T\downarrow a)$; taking both to be $\id_{\mcc}$ gives the arrow category $(\mcc\downarrow\mcc)$, whose objects are the morphisms of $\mcc$; taking both to be objects $a,b$ gives the discrete category $\Hom_{\mcc}(b,a)$.
+Taking $T$ or $S$ to be a functor $\mathbf 1\to\mcc$, that is an object of $\mcc$, gives the coslice $(b\downarrow S)$ and the slice $(T\downarrow a)$; taking both to be $\id_{\mcc}$ gives the arrow category $(\mcc\downarrow\mcc)$, whose objects are the @{term:def:cells/morphisms} of $\mcc$; taking both to be objects $a,b$ gives the discrete category $\Hom_{\mcc}(b,a)$.
 :::
 
 For a $1$-category $C$, the arrow category is also $[[1],C]$, and evaluation at the source and target gives a functor to $C\times C$.
@@ -177,9 +177,9 @@ For a $1$-category $C$, the arrow category is also $[[1],C]$, and evaluation at 
 ::: {.definition #def:universal-arrow title="Universal arrows" defines="universal from $c$ to $S$; couniversal-from-s-to-c|couniversal from $S$ to $c$"}
 
 Let $S\colon\mcd\to\mcc$ and $c\in\mcc$.
-A morphism $u\colon c\to Sr$ is @{term:def:universal-arrow} when, for every $d\in\mcd$ and every $f\colon c\to Sd$, there is a unique $g\colon r\to d$ with $Sg\circ u=f$.
-Equivalently, $\langle r,u\rangle$ is an @{term:def:initial-terminal/initial-object} of the @{term:def:comma-category} $(c\downarrow S)$, so it is unique up to a unique isomorphism (@def:isomorphism-of-objects) of $(c\downarrow S)$ and $r$ is unique up to isomorphism in $\mcd$ [@Mac98, §III.1].
-Dually, a morphism $v\colon Sr\to c$ is couniversal when $\langle r,v\rangle$ is terminal (@def:initial-terminal) in $(S\downarrow c)$.
+A @{term:def:cells/morphism} $u\colon c\to Sr$ is @{term:def:universal-arrow} when, for every $d\in\mcd$ and every $f\colon c\to Sd$, there is a unique $g\colon r\to d$ with $Sg\circ u=f$.
+Equivalently, $\langle r,u\rangle$ is an @{term:def:initial-terminal/initial-object} of the @{term:def:comma-category} $(c\downarrow S)$, so it is unique up to a unique @{term:def:isomorphism-of-objects/isomorphism} of $(c\downarrow S)$ and $r$ is unique up to @{term:def:isomorphism-of-objects/isomorphism} in $\mcd$ [@Mac98, §III.1].
+Dually, a @{term:def:cells/morphism} $v\colon Sr\to c$ is couniversal when $\langle r,v\rangle$ is terminal (@def:initial-terminal) in $(S\downarrow c)$.
 :::
 
 Free constructions are of this form: the insertion of a graph into the underlying graph of the free category on it is universal from the graph to the forgetful functor $U\colon\mathbf{Cat}\to\mathbf{Grph}$ (@def:free-category).
@@ -190,11 +190,11 @@ The @{term:def:element-functor/corepresenting-objects} listed in @def:element-fu
 ::: {.definition #def:preadditive title="Preadditive and additive categories" defines="preadditive category; zero morphisms; zero object; biproduct diagram; biproduct; a-oplus-b|$a\oplus b$; additive category; biproducts|biproducts; zero-objects|zero objects"}
 
 A @{term:def:preadditive}, or $\mathbf{Ab}$-category, is a category $\mca$ in which each $\Hom_{\mca}(b,c)$ is an abelian @{term:def:group/group} and composition is bilinear.
-Its zero elements are the @{term:def:preadditive/zero-morphisms} $0\colon b\to c$, and a composite with a zero morphism is zero.
+Its zero elements are the @{term:def:preadditive/zero-morphisms} $0\colon b\to c$, and a composite with a zero @{term:def:cells/morphism} is zero.
 
-In a @{term:def:preadditive} an object $z$ is initial exactly when it is terminal (@def:initial-terminal), exactly when $1_z=0$, and exactly when $\Hom_{\mca}(z,z)$ is the zero group; such a $z$ is a @{term:def:preadditive/zero-object}, as in [@Mac98, §VIII.2, Proposition 1].
+In a @{term:def:preadditive} an object $z$ is initial exactly when it is terminal (@def:initial-terminal), exactly when $1_z=0$, and exactly when $\Hom_{\mca}(z,z)$ is the zero @{term:def:group/group}; such a $z$ is a @{term:def:preadditive/zero-object}, as in [@Mac98, §VIII.2, Proposition 1].
 
-A @{term:def:preadditive/biproduct-diagram} for $a,b\in\mca$ consists of an object $c$ and morphisms
+A @{term:def:preadditive/biproduct-diagram} for $a,b\in\mca$ consists of an object $c$ and @{term:def:cells/morphisms}
 $$
 i_1\colon a\to c,\quad i_2\colon b\to c,\quad p_1\colon c\to a,\quad p_2\colon c\to b
 $$
@@ -207,36 +207,37 @@ Two objects of $\mca$ have a product exactly when they have a biproduct, exactly
 An @{term:def:preadditive/additive-category} is a @{term:def:preadditive} with a zero object and a biproduct for each pair of objects [@Mac98, §VIII.2].
 :::
 
-::: {.definition #def:kernel-cokernel title="Kernels and cokernels" defines="kernel; cokernel; initial-kernel|Kernel; kernels|kernels; cokernels|cokernels"}
+::: {.definition #def:kernel-cokernel title="Kernels and cokernels" defines="kernel; cokernel; initial-kernel|Kernel; kernels|kernels; cokernels|cokernels; initial-kernels|Kernels; initial-cokernels|Cokernels"}
 
-In a category with a @{term:def:preadditive/zero-object}, the @{term:def:kernel-cokernel} of $f\colon a\to b$ is the equalizer of the pair $f,0\colon a\to b$: a morphism $k\colon s\to a$ with $fk=0$ through which every $h$ with $fh=0$ factors uniquely.
+In a category with a @{term:def:preadditive/zero-object}, the @{term:def:kernel-cokernel} of $f\colon a\to b$ is the equalizer of the pair $f,0\colon a\to b$: a @{term:def:cells/morphism} $k\colon s\to a$ with $fk=0$ through which every $h$ with $fh=0$ factors uniquely.
 The @{term:def:kernel-cokernel/cokernel} is the coequalizer of the same pair [@Mac98, §VIII.1].
+For a homomorphism of @{term:def:group/groups} the equalizer consists of the elements sent to the identity. In a module category it is the submodule sent to zero.
 :::
 
-::: {.definition #def:abelian-category title="Abelian categories" defines="abelian category; abelian-categories|abelian categories; image"}
+::: {.definition #def:abelian-category title="Abelian categories" defines="abelian category; abelian-categories|abelian categories; image; images"}
 
-An @{term:def:abelian-category} is an @{term:def:preadditive/additive-category} in which every morphism has a @{term:def:kernel-cokernel} and a @{term:def:kernel-cokernel/cokernel} and, for every morphism $f$, the canonical map
+An @{term:def:abelian-category} is an @{term:def:preadditive/additive-category} in which every @{term:def:cells/morphism} has a @{term:def:kernel-cokernel} and a @{term:def:kernel-cokernel/cokernel} and, for every @{term:def:cells/morphism} $f$, the canonical map
 $$
 \operatorname{Coim}(f)\too\operatorname{Im}(f)
 $$
-is an isomorphism (@def:isomorphism-of-objects) [@The25, Tag 0109].
+is an @{term:def:isomorphism-of-objects/isomorphism} (see [@The25, Tag 0109]).
 Here the @{term:def:abelian-category/image} of $f$ is $\ker(\operatorname{coker} f)$, and its coimage is $\operatorname{coker}(\ker f)$.
-In an @{term:def:abelian-category}, a morphism is monic exactly when its kernel is zero and epic exactly when its cokernel is zero.
+In an @{term:def:abelian-category}, a @{term:def:cells/morphism} is monic exactly when its @{term:def:kernel-cokernel} is zero and epic exactly when its @{term:def:kernel-cokernel/cokernel} is zero.
 
-An equivalent axiomatization asks for a @{term:def:preadditive/zero-object}, binary @{term:def:preadditive/biproducts}, kernels and cokernels of every morphism, and that every monomorphism be a kernel and every epimorphism a cokernel [@Mac98, §VIII.3].
-Kernels and cokernels then supply the remaining finite limits and @{term:def:limit/colimits}: the equalizer of $f,g$ is the kernel of $f-g$, and biproducts are the finite products, so an @{term:def:abelian-category} is @{term:def:complete/finitely-complete} and finitely cocomplete (@def:complete) [@Mac98, §VIII.3].
+An equivalent axiomatization asks for a @{term:def:preadditive/zero-object}, binary @{term:def:preadditive/biproducts}, @{term:def:kernel-cokernel/kernels} and @{term:def:kernel-cokernel/cokernels} of every @{term:def:cells/morphism}, and that every monomorphism be a @{term:def:kernel-cokernel} and every epimorphism a @{term:def:kernel-cokernel/cokernel} (see [@Mac98, §VIII.3]).
+@{term:def:kernel-cokernel/initial-kernels} and @{term:def:kernel-cokernel/cokernels} then supply the remaining finite limits and @{term:def:limit/colimits}: the equalizer of $f,g$ is the @{term:def:kernel-cokernel} of $f-g$, and biproducts are the finite products, so an @{term:def:abelian-category} is @{term:def:complete/finitely-complete} and finitely cocomplete (@def:complete) [@Mac98, §VIII.3].
 :::
 
 ::: {.theorem #thm:canonical-factorization title="The canonical factorization"}
 
-In an @{term:def:abelian-category} every morphism $f$ factors as $f=me$ with $m$ monic and $e$ epic, where
+In an @{term:def:abelian-category} every @{term:def:cells/morphism} $f$ factors as $f=me$ with $m$ monic and $e$ epic, where
 $$
 m=\ker(\coker f),
 \qquad
 e=\coker(\ker f),
 $$
-and the factorization is functorial: a commutative square from $f$ to $f'$ induces a unique morphism between the two factorizations commuting with both halves.
-The object $\operatorname{Im}(f)$ is the domain of $m$ and $\operatorname{Coim}(f)$ the codomain (@def:codomain-of-a-map) of $e$ [@Mac98, §VIII.3, Proposition 1].
+and the factorization is functorial: a commutative square from $f$ to $f'$ induces a unique @{term:def:cells/morphism} between the two factorizations commuting with both halves.
+The object $\operatorname{Im}(f)$ is the @{term:def:codomain-of-a-map/domain} of $m$ and $\operatorname{Coim}(f)$ the codomain (@def:codomain-of-a-map) of $e$ [@Mac98, §VIII.3, Proposition 1].
 :::
 
 ::: {.proof}
@@ -247,14 +248,14 @@ This is [@Mac98, §VIII.3, Proposition 1].
 ::: {.theorem #thm:diagram-lemmas title="Diagram lemmas"}
 
 Let $\mca$ be abelian.
-For a morphism $\langle f,g,h\rangle$ of @{term:def:exact-complex/short-exact-sequences}: if $f$ and $h$ are monic then $g$ is monic, and if $f$ and $h$ are epic then $g$ is epic (short five lemma); there is a connecting morphism $\delta\colon\ker h\to\coker f$ making
+For a @{term:def:cells/morphism} $\langle f,g,h\rangle$ of @{term:def:exact-complex/short-exact-sequences}: if $f$ and $h$ are monic then $g$ is monic, and if $f$ and $h$ are epic then $g$ is epic (short five lemma); there is a connecting @{term:def:cells/morphism} $\delta\colon\ker h\to\coker f$ making
 $$
 \ker f\to\ker g\to\ker h
 \xrightarrow{\;\delta\;}
 \coker f\to\coker g\to\coker h
 $$
 @{term:def:exact-complex/exact} (snake lemma).
-In a @{term:def:operation-axioms/commutative} diagram with exact rows and five vertical morphisms, if the four outer ones are @{term:def:isomorphism-of-objects/isomorphisms} then so is the middle one (five lemma) [@Mac98, §VIII.4, Lemmas 1, 4, and 5].
+In a @{term:def:operation-axioms/commutative} diagram with exact rows and five vertical @{term:def:cells/morphisms}, if the four outer ones are @{term:def:isomorphism-of-objects/isomorphisms} then so is the middle one (five lemma) [@Mac98, §VIII.4, Lemmas 1, 4, and 5].
 :::
 
 ::: {.proof}
@@ -262,23 +263,23 @@ In a @{term:def:operation-axioms/commutative} diagram with exact rows and five v
 This is [@Mac98, §VIII.4, Lemmas 1, 4 and 5].
 :::
 
-Exactness is a property of a composable pair: $a\xrightarrow{f}b\xrightarrow{g}c$ with $gf=0$ is exact at $b$ when the monomorphism $\operatorname{Im}(f)\to b$ and the kernel of $g$ represent the same subobject of $b$ (@def:subobject-relation).
+Exactness is a property of a composable pair: $a\xrightarrow{f}b\xrightarrow{g}c$ with $gf=0$ is exact at $b$ when the monomorphism $\operatorname{Im}(f)\to b$ and the @{term:def:kernel-cokernel} of $g$ represent the same subobject of $b$ (@def:subobject-relation).
 
 ## Endomorphisms and automorphisms {#sec-endomorphisms}
 
-::: {.definition #def:endomorphism-monoid title="The endomorphism monoid and the automorphism group" defines="endomorphism monoid; automorphism group; automorphism-groups|automorphism groups; involution; involutions"}
+::: {.definition #def:endomorphism-monoid title="The endomorphism monoid and the automorphism group" defines="endomorphism monoid; automorphism group; automorphism-groups|automorphism groups; involution; involutions; initial-involution|Involution"}
 
 For an object $X$ of a category $\mcc$, composition makes $\Hom_{\mcc}(X,X)$ a @{term:def:semigroup-monoid/monoid} with unit $\id_X$.
 Its @{term:def:group/group} of invertible elements is $\Aut_{\mcc}(X)$, the @{term:def:endomorphism-monoid/automorphism-group} of $X$, which is $\operatorname{Isom}_{\mcc}(X,X)$ in the notation of @sec-equivalence-spaces.
 An @{term:def:endomorphism-monoid/involution} of $X$ is an element $\iota\in\Aut_{\mcc}(X)$ with $\iota^2=\id_X$.
-When $\mcc$ is preadditive, $\Hom_{\mcc}(X,X)$ is a ring under composition and the group addition, and $\Aut_{\mcc}(X)$ is its group of units.
+When $\mcc$ is preadditive, $\Hom_{\mcc}(X,X)$ is a ring under composition and the @{term:def:group/group} addition, and $\Aut_{\mcc}(X)$ is its @{term:def:group/group} of units.
 :::
 
 The arity-$1$ term of the endomorphism operad of @sec-operations is this monoid; the higher arities record the operations $X^{\times n}\to X$ and are not composition.
 
 ## Pseudo-pullbacks {#sec-pullback-cat}
 
-Given functors $F\colon A\to C$ and $G\colon B\to C$, their pseudo-pullback has objects $(a,b,\alpha)$ with $\alpha\colon F(a)\isoto G(b)$ and the evident compatible morphisms.
+Given functors $F\colon A\to C$ and $G\colon B\to C$, their pseudo-pullback has objects $(a,b,\alpha)$ with $\alpha\colon F(a)\isoto G(b)$ and the evident compatible @{term:def:cells/morphisms}.
 It is the 2-categorical pullback up to equivalence [@nlab:2-pullback].
 
 If one leg is an isofibration, its strict pullback presents the pseudo-pullback up to equivalence.
@@ -294,11 +295,11 @@ $$
 \pi_1(B,b)\too\pi_0(F)\too\pi_0(E)
 \too\pi_0(B).
 $$
-Consequently, the fiber of $\pi_0(E)\to\pi_0(B)$ need not equal $\pi_0(F)$ [@May99, Ch. 9 §3, last display].
+Consequently, the @{term:def:injective-map/fiber} of $\pi_0(E)\to\pi_0(B)$ need not equal $\pi_0(F)$ [@May99, Ch. 9 §3, last display].
 
 ::: {.definition #def:generalized-element title="Generalized elements" defines="generalized element"}
 
-A @{term:def:generalized-element} of $X\in C$ with domain $T$ is a morphism $T\to X$.
+A @{term:def:generalized-element} of $X\in C$ with @{term:def:codomain-of-a-map/domain} $T$ is a @{term:def:cells/morphism} $T\to X$.
 For a presheaf $F\colon C^{\opop}\to\mathbf{Set}$, an element $x\in F(T)$ is an object $(T,x)$ of $\int_C F$.
 :::
 
@@ -333,7 +334,7 @@ C\hookrightarrow\mathbf{Set}^{C^{\opop}},
 \qquad
 C^{\opop}\hookrightarrow\mathbf{Set}^{C}
 $$
-are fully faithful: natural transformations between @{term:def:classifying-object/represented-functors} correspond to morphisms between the representing objects [@Rie16, Corollary 2.2.8].
+are fully faithful: natural transformations between @{term:def:classifying-object/represented-functors} correspond to @{term:def:cells/morphisms} between the representing objects [@Rie16, Corollary 2.2.8].
 :::
 
 ::: {.proof}
@@ -347,7 +348,7 @@ Let $F\colon C^{\opop}\to\mathbf{Set}$ be a presheaf. For any two @{term:def:rep
 :::
 
 ::: {.proof}
-The natural isomorphism $(\theta^v)^{-1}\circ\theta^u\colon\Hom_C(-,X)\isoto\Hom_C(-,Y)$ corresponds by @thm:yoneda to a unique isomorphism $\varphi\colon X\isoto Y$.
+The natural @{term:def:isomorphism-of-objects/isomorphism} $(\theta^v)^{-1}\circ\theta^u\colon\Hom_C(-,X)\isoto\Hom_C(-,Y)$ corresponds by @thm:yoneda to a unique @{term:def:isomorphism-of-objects/isomorphism} $\varphi\colon X\isoto Y$.
 Evaluating at $\id_X$ gives $F(\varphi)(v)=u$.
 :::
 
@@ -366,13 +367,13 @@ M_n := (\bR^n,\, C^\infty_{\bR^n}),
 $$
 the @{term:def:euclidean-structure/initial-euclidean-space} with its sheaf of smooth real-valued functions.
 
-A @{term:def:smooth-manifold/smooth-atlas} for an object $X \in \mathsf{LRS}_{\bR}$ is a morphism $p\colon U \to X$ such that:
+A @{term:def:smooth-manifold/smooth-atlas} for an object $X \in \mathsf{LRS}_{\bR}$ is a @{term:def:cells/morphism} $p\colon U \to X$ such that:
 
 1. $U$ is isomorphic to a coproduct of local models: $U \cong \coprod_{i \in I} M_{n_i}$.
 
 2. For every component inclusion $\iota_i\colon M_{n_i} \hookrightarrow U$, the composite $p \circ \iota_i\colon M_{n_i} \to X$ is an open immersion.
 
-3. $p$ is an effective epimorphism: it is the coequalizer of its kernel pair
+3. $p$ is an effective epimorphism: it is the coequalizer of its @{term:def:kernel-cokernel} pair
    $$
    U \times_X U \;\rightrightarrows\; U \;\xrightarrow{p}\; X.
    $$
@@ -392,13 +393,13 @@ The local models are affine schemes: for a commutative (@def:operation-axioms) r
 $$
 M_A := (\Spec(A),\, \mathcal{O}_{\Spec(A)}).
 $$
-A @{term:def:scheme-as-lrs/zariski-atlas} for an object $X \in \mathsf{LRS}$ is a morphism $p\colon U \to X$ such that:
+A @{term:def:scheme-as-lrs/zariski-atlas} for an object $X \in \mathsf{LRS}$ is a @{term:def:cells/morphism} $p\colon U \to X$ such that:
 
 1. $U$ is isomorphic to a coproduct of affine schemes: $U \cong \coprod_{i \in I} M_{A_i}$.
 
 2. For every component inclusion $\iota_i\colon M_{A_i} \hookrightarrow U$, the composite $p \circ \iota_i\colon M_{A_i} \to X$ is an open immersion.
 
-3. $p$ is an effective epimorphism: it is the coequalizer of its kernel pair
+3. $p$ is an effective epimorphism: it is the coequalizer of its @{term:def:kernel-cokernel} pair
    $$
    U \times_X U \;\rightrightarrows\; U \;\xrightarrow{p}\; X.
    $$
@@ -414,17 +415,17 @@ The fibered product $U \times_X U$ encodes the scheme-theoretic intersections of
 Let $X$ be a locally ringed space (respectively a locally $\bR$-ringed space), and let $p\colon U=\coprod_i U_i\to X$ have open-immersion components $U_i\to X$.
 The following are equivalent:
 
-1. The images of the $U_i$ cover $X$.
+1. The @{term:def:codomain-of-a-map/images} of the $U_i$ cover $X$.
 2. $p$ is an effective epimorphism.
 3. $p$ is an epimorphism.
 :::
 
 ::: {.proof}
 
-If the images cover, a morphism $U\to Y$ equalizing the projections of $U\times_X U$ is a family of morphisms $U_i\to Y$ agreeing on $U_i\times_X U_j$.
+If the @{term:def:codomain-of-a-map/images} cover, a @{term:def:cells/morphism} $U\to Y$ equalizing the projections of $U\times_X U$ is a family of @{term:def:cells/morphisms} $U_i\to Y$ agreeing on $U_i\times_X U_j$.
 The continuous maps and the homomorphisms of structure sheaves glue uniquely on the open cover.
 The homomorphism on each stalk is local because it is local on a chart containing that point.
-This gives the unique morphism $X\to Y$ factoring the family, hence (1) implies (2).
+This gives the unique @{term:def:cells/morphism} $X\to Y$ factoring the family, hence (1) implies (2).
 Every coequalizer is an epimorphism, so (2) implies (3).
 
 For (3) implies (1), write $V=\bigcup_i p(U_i)$ and suppose $V\ne X$.
@@ -444,7 +445,7 @@ A @{term:def:grothendieck-topology-generalization/mca--atlas} for $X \in \mcc$ i
 The smooth atlas uses $\mcl = \{M_n\}_{n \geq 0}$ and $\mca =$ open immersions in $\mathsf{LRS}_{\bR}$.
 :::
 
-A Grothendieck pretopology requires a choice of covering families satisfying the isomorphism, base-change and composition axioms [@stacks-03NH], not just a class of admissible morphisms.
+A Grothendieck pretopology requires a choice of covering families satisfying the @{term:def:isomorphism-of-objects/isomorphism}, base-change and composition axioms [@stacks-03NH], not just a class of admissible morphisms.
 For algebraic spaces and stacks, the ambient category and the reconstruction of the object from its atlas also change.
 
 Fix a base scheme $S$. Write $\mathrm{Sch}/S$ for the category of schemes over $S$ and use the fppf topology for the descent of algebraic spaces and algebraic stacks.
@@ -458,22 +459,22 @@ The scheme, algebraic-space and stack atlas conditions are:
 | Algebraic (Artin) stack over $S$ | fppf stacks in groupoids on $\mathrm{Sch}/S$ | Representable by algebraic spaces | Representable by algebraic spaces, surjective smooth map from a scheme |
 
 The last three rows use the definitions in [@stacks-025X; @stacks-03YO; @stacks-026O].
-Representability of a diagonal is tested by pullback along maps from schemes into its target; the stated properties of atlas morphisms are tested after base change by schemes.
-An fpqc sheaf, by contrast, means a sheaf on the fpqc site, whose coverings include single faithfully flat quasi-compact morphisms [@stacks-022B]; the sheaf condition does not impose an atlas or a representable diagonal.
+Representability of a diagonal is tested by pullback along maps from schemes into its target; the stated properties of atlas @{term:def:cells/morphisms} are tested after base change by schemes.
+An fpqc sheaf, by contrast, means a sheaf on the fpqc site, whose coverings include single faithfully flat quasi-compact @{term:def:cells/morphisms} (see [@stacks-022B]); the sheaf condition does not impose an atlas or a representable diagonal.
 
 ::: {.proposition #prop:etale-equivalence-relation-atlas title="Reconstruction of algebraic spaces"}
 
-For an algebraic space $X$ over $S$ with surjective étale atlas $U\to X$ from a scheme, the fibre product $R=U\times_X U$ is a scheme and
+For an algebraic space $X$ over $S$ with surjective étale atlas $U\to X$ from a scheme, the @{term:def:pullback-square/fibre-product} $R=U\times_X U$ is a scheme and
 $$
 (s,t)\colon R \hookrightarrow U\times_S U
 $$
-is an étale equivalence relation. The comparison $U/R\to X$ from the quotient sheaf is an isomorphism.
+is an étale equivalence relation. The comparison $U/R\to X$ from the quotient sheaf is an @{term:def:isomorphism-of-objects/isomorphism}.
 Conversely, every étale equivalence relation $R\rightrightarrows U$ in schemes over $S$ presents an algebraic space $U/R$ with surjective étale atlas $U\to U/R$.
 :::
 
 ::: {.proof}
 
-Representability of the diagonal makes $R$ a scheme, and since $X$ is a sheaf of sets the relation on $U(T)$ is equality of the images in $X(T)$ for every test scheme $T$.
+Representability of the diagonal makes $R$ a scheme, and since $X$ is a sheaf of sets the relation on $U(T)$ is equality of the @{term:def:codomain-of-a-map/images} in $X(T)$ for every test scheme $T$.
 Both projections are étale by base change.
 Every section of $X$ admits local lifts to $U$ for the fppf topology, and two lifts of a section are related by $R$.
 Therefore the fppf sheafification of the presheaf $T\mapsto U(T)/R(T)$, where the quotient is by this equivalence relation, maps bijectively onto $X$: local surjectivity gives surjectivity as a sheaf, and equality of local lifts modulo $R$ gives injectivity as a sheaf.
@@ -499,16 +500,16 @@ Conversely, a groupoid $R\rightrightarrows U$ in algebraic spaces over $S$ with 
 ::: {.proof}
 
 Representability of the diagonal gives the algebraic space $R$.
-For a scheme $T$, an element of $R(T)$ consists of $a,b\colon T\to U$ and an isomorphism between their images in $\mathcal X(T)$; composition, identities and inverses are those of the isomorphisms.
+For a scheme $T$, an element of $R(T)$ consists of $a,b\colon T\to U$ and an @{term:def:isomorphism-of-objects/isomorphism} between their @{term:def:codomain-of-a-map/images} in $\mathcal X(T)$; composition, identities and inverses are those of the @{term:def:isomorphism-of-objects/isomorphisms}.
 Base change of the atlas gives the stated properties of $s,t$.
-In contrast to the sheaf-of-sets case, the morphism $(s,t)\colon R\to U\times_S U$ need not be a monomorphism.
+In contrast to the sheaf-of-sets case, the @{term:def:cells/morphism} $(s,t)\colon R\to U\times_S U$ need not be a monomorphism.
 
 The quotient stack is the fppf stackification of the groupoid-valued prestack with objects $U(T)$ and arrows $R(T)$.
 Every object of $\mathcal X(T)$ lifts fppf-locally to $U$, by surjectivity and smoothness of the atlas.
-The isomorphisms identifying the lifts on overlaps are arrows of $R$, and their cocycle identity is exactly the composition law of the groupoid.
+The @{term:def:isomorphism-of-objects/isomorphisms} identifying the lifts on overlaps are arrows of $R$, and their cocycle identity is exactly the composition law of the groupoid.
 Effectivity of descent for objects in a stack yields a global object from such local data.
-Moreover, the isomorphisms between two local lifts are precisely the arrows of $R$ with their prescribed endpoints; these satisfy sheaf descent, so compatible local isomorphisms glue uniquely.
-It follows that the comparison is essentially surjective and fully faithful on each fibre groupoid.
+Moreover, the @{term:def:isomorphism-of-objects/isomorphisms} between two local lifts are precisely the arrows of $R$ with their prescribed endpoints; these satisfy sheaf descent, so compatible local @{term:def:isomorphism-of-objects/isomorphisms} glue uniquely.
+It follows that the comparison is essentially surjective and fully faithful on each @{term:def:fiber-over-point/fibre} groupoid.
 
 For the converse, the diagonal of $[U/R]$ is representable by algebraic spaces and $U\to[U/R]$ is representable, smooth and surjective by [@stacks-04TJ].
 When $s,t$ are étale, the atlas is étale as well: after the surjective smooth base change by the atlas itself its pullback is a projection $R\to U$, and étaleness is local on the target for the fppf topology.
@@ -520,8 +521,8 @@ This is a theorem about the fppf quotient stack; it does not assert an ordinary 
 
 ::: {.example #ex:classifying-stack-atlas title="An étale atlas whose ordinary coequalizer loses automorphisms"}
 
-Over $k=\bC$, let $G$ be the constant group scheme associated to $C_2$, and let $BG$ denote the stack of $G$-torsors and equivariant isomorphisms, equivalently $[\Spec k/G]$ [@stacks-04UV].
-The map $U=\Spec k\to BG$ classifying the trivial torsor is a surjective étale atlas: its base change along a morphism $T\to BG$ classifying a torsor $P$ is the scheme of trivializations of $P$, itself a $G$-torsor and hence finite étale and surjective over $T$.
+Over $k=\bC$, let $G$ be the constant @{term:def:group-object/group} scheme associated to $C_2$, and let $BG$ denote the stack of $G$-torsors and equivariant @{term:def:isomorphism-of-objects/isomorphisms}, equivalently $[\Spec k/G]$ [@stacks-04UV].
+The map $U=\Spec k\to BG$ classifying the trivial torsor is a surjective étale atlas: its base change along a @{term:def:cells/morphism} $T\to BG$ classifying a torsor $P$ is the scheme of trivializations of $P$, itself a $G$-torsor and hence finite étale and surjective over $T$.
 Its Čech groupoid is
 $$
 U\times_{BG}U\cong G \;\rightrightarrows\; \Spec k.

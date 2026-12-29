@@ -90,7 +90,7 @@ Let $D$ be the four toric boundary curves on $\PP^1\times\PP^1$. Blow up nine di
 
 ::: {.theorem #thm:friedman-miranda-charge title="Friedman--Miranda charge theorem"}
 
-Let $\mcx \to (C, 0)$ be a Type III Kulikov degeneration of $K3$ surfaces with central fiber (@def:fiber-cofiber)
+Let $\mcx \to (C, 0)$ be a Type III Kulikov degeneration of $K3$ surfaces with central @{term:def:base-scheme/fiber}
 $$
 \mcx_0 = \Union_{i=1}^n V_i
 .
@@ -107,7 +107,7 @@ $$
 Noether's formula on the rational surface $\tilde V_i$ gives $e(\tilde V_i)=12-\tilde D_i^2$.
 A cycle of $r$ rational curves has Euler characteristic $2r-r=r$, also for an irreducible nodal rational curve.
 Thus $Q(\tilde V_i,\tilde D_i)=e(\tilde V_i\setminus\tilde D_i)$.
-In a reduced normal crossing degeneration the nearby fibre over a stratum where $j$ branches meet has local homotopy fibre $(S^1)^{j-1}$.
+In a reduced normal crossing degeneration the nearby @{term:def:base-scheme/fibre} over a stratum where $j$ branches meet has local homotopy @{term:def:fiber-over-point/fibre} $(S^1)^{j-1}$.
 Only the open component strata have nonzero Euler contribution.
 The sum therefore equals the Euler characteristic of the nearby K3 surface, namely $24$ [@FM83, Proposition 3.7].
 :::
@@ -116,7 +116,7 @@ The sum therefore equals the Euler characteristic of the nearby K3 surface, name
 
 ::: {.definition #def:discrepancy defines="discrepancy; a-e-x-d|$a(E, X, D)$; discrep-x-d|$\operatorname{discrep}(X, D)$" title="Discrepancies"}
 
-Let $(X, D)$ be a normal pair with $K_X + D$ $\QQ$-Cartier, and let $f\colon Y \to X$ be a birational morphism from a normal variety $Y$.
+Let $(X, D)$ be a normal pair with $K_X + D$ $\QQ$-Cartier, and let $f\colon Y \to X$ be a birational @{term:def:cells/morphism} from a normal variety $Y$.
 The @{term:def:discrepancy} $a(E, X, D)$ of an $f$-exceptional prime divisor $E$ is defined by
 $$
 K_Y + D_Y = f^*(K_X + D) + \Sum_E a(E, X, D)\, E

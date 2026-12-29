@@ -1,13 +1,13 @@
 # Nodal Enriques surfaces {#sec-nodal-enriques-lattices}
 
-Use the negative-definite convention for $E_8$. The lattices of a general nodal Enriques K3 cover are
+Use the negative-definite convention for $E_8$. The @{term:def:lattice/lattices} of a general nodal Enriques K3 cover are
 $$
 S_{\Nod}=\langle-4\rangle\perp U\perp E_8(2),
 \qquad
 T_{\Nod}=\langle4\rangle\perp U\perp E_8(2).
 $$
-These are the lattices of [@DK13, Prop. 3.1] and @prop:nodal-enriques-period-locus. Their discriminant groups are both
-$\ZZ/4\ZZ\oplus(\ZZ/2\ZZ)^8$; the rank-one summand contributes the element of order four. Consequently neither lattice has a $2$-elementary $(r,a,\delta)$ classification label. In particular $S_{\Nod}$ is not $\langle-4\rangle\perp E_{10}(2)$.
+These are the @{term:def:lattice/lattices} of [@DK13, Prop. 3.1] and @prop:nodal-enriques-period-locus. Their discriminant groups are both
+$\ZZ/4\ZZ\oplus(\ZZ/2\ZZ)^8$; the rank-one summand contributes the element of order four. Consequently neither @{term:def:lattice/lattice} has a $2$-elementary $(r,a,\delta)$ classification label. In particular $S_{\Nod}$ is not $\langle-4\rangle\perp E_{10}(2)$.
 
 For the primitive embedding
 $$
@@ -19,6 +19,6 @@ $$
 e\longmapsto2\widetilde f+\widetilde e+h,\qquad
 f\longmapsto\widetilde e
 $$
-and fixes $E_8(2)$. Both images are isotropic and their pairing is two. Their coordinate matrix in the basis $(\widetilde e,\widetilde f,h)$ has a $2\times2$ minor equal to $-1$, so its image is primitive. Exchanging $e,f$ in the source and $\widetilde e,\widetilde f$ in the target gives the second presentation; this is the explicit intertwiner of @prop:nodal-embedding-forms [@CDL25, Definition 5.6.3, p. 561].
+and fixes $E_8(2)$. Both @{term:def:codomain-of-a-map/images} are isotropic and their pairing is two. Their coordinate matrix in the basis $(\widetilde e,\widetilde f,h)$ has a $2\times2$ minor equal to $-1$, so its @{term:def:codomain-of-a-map/image} is @{term:def:saturation/primitive}. Exchanging $e,f$ in the source and $\widetilde e,\widetilde f$ in the target gives the second presentation; this is the explicit intertwiner of @prop:nodal-embedding-forms [@CDL25, Definition 5.6.3, p. 561].
 
-For the corresponding nodal-surface, chosen-curve and polarized functors, the injectivity of the geometric morphisms and the equivalence of their stacks remain open (@qst:nodal-family-period-comparison).
+For the corresponding nodal-surface, chosen-curve and polarized functors, the injectivity of the geometric @{term:def:cells/morphisms} and the equivalence of their stacks remain open (@qst:nodal-family-period-comparison).

@@ -3,11 +3,11 @@
 
 ## A general generating family for the orthogonal group
 
-Throughout this section $M$ is a nondegenerate even integral lattice and $B$ is its Gram matrix in a selected $\ZZ$-basis.
+Throughout this section $M$ is a nondegenerate even integral @{term:def:lattice/lattice} and $B$ is its Gram matrix in a selected $\ZZ$-basis.
 
 ::: {.lemma #lem:definite-orthogonal-enumeration title="Exact enumeration in the definite case"}
 
-If $M$ is definite of rank $r$, then $\Orth(M)$ is finite and its elements can be enumerated exactly. More precisely, replace $B$ by $-B$ if necessary so that $B$ is @{term:def:definiteness/positive-definite}. The image of the $j$-th basis vector under an isometry satisfies
+If $M$ is definite of rank $r$, then $\Orth(M)$ is finite and its elements can be enumerated exactly. More precisely, replace $B$ by $-B$ if necessary so that $B$ is @{term:def:definiteness/positive-definite}. The @{term:def:codomain-of-a-map/image} of the $j$-th basis vector under an isometry satisfies
 $$
 |x_i|\le \floor{\sqrt{B_{jj}(B^{-1})_{ii}}} .
 $$
@@ -16,7 +16,7 @@ Enumerating these integral boxes and retaining the matrices $g$ with $g^TBg=B$ t
 
 ::: {.proof}
 
-The displayed bounds are @prop:definite-coordinate-bound. There are finitely many candidate images of the selected basis. Every isometry occurs among them, and the matrix equation selects exactly the isometries; it also implies $\det(g)^2=1$. Thus the returned set is $\Orth(M)$.
+The displayed bounds are @prop:definite-coordinate-bound. There are finitely many candidate @{term:def:codomain-of-a-map/images} of the selected basis. Every isometry occurs among them, and the matrix equation selects exactly the isometries; it also implies $\det(g)^2=1$. Thus the returned set is $\Orth(M)$.
 :::
 
 ::: {.lemma #lem:indefinite-binary-orthogonal-generators title="An explicit binary indefinite generating family"}
@@ -53,9 +53,9 @@ In both cases $S_{\mathrm{bin}}(M)$ generates $\Orth(M)$.
 
 ::: {.proof}
 
-Scaling by $k$ does not change the isometry group. In the square-discriminant case, primitive integral @{term:def:isotropic-subspace/isotropic-vectors} exist, and extending one to a basis gives the displayed factorization. Gauss's lemma says that $y$ and $\ell$ are primitive irreducible linear polynomials. An integral automorphism must permute these two factors up to signs, and preservation of their product forces the same sign on both. The four systems therefore exhaust the group; in particular it is finite.
+Scaling by $k$ does not change the isometry @{term:def:group/group}. In the square-discriminant case, @{term:def:saturation/primitive} integral @{term:def:isotropic-subspace/isotropic-vectors} exist, and extending one to a basis gives the displayed factorization. Gauss's lemma says that $y$ and $\ell$ are @{term:def:saturation/primitive} irreducible linear polynomials. An integral automorphism must permute these two factors up to signs, and preservation of their product forces the same sign on both. The four systems therefore exhaust the @{term:def:group/group}; in particular it is finite.
 
-In the non-square case, $q_0$ is primitive, as required by the cited Pell parametrization. Its proper @{term:def:endomorphism-monoid/automorphism-group} is infinite cyclic modulo $\pm\id$, and the cited proposition selects a generator by the least positive Pell second coordinate. Every automorphism of determinant $+1$ is taken care of by $-\id$ and $A(t,u)$. If $g$ has determinant $-1$, then $H=gJ$ has determinant $+1$ and $H^TB_0H=J^TB_0J$, so the cycle comparison finds an $H$. Conversely, such an $H$ gives $R^TB_0R=B_0$ for $R=HJ$, with $\det R=-1$. Thus the improper elements are either empty or the single coset $R\langle-\id,A(t,u)\rangle$. The cycle theorem applies because $\det B_0=-D$ is nonzero and not a square, and its tracked steps are integral unimodular transformations.
+In the non-square case, $q_0$ is @{term:def:saturation/primitive}, as required by the cited Pell parametrization. Its proper @{term:def:endomorphism-monoid/automorphism-group} is infinite cyclic modulo $\pm\id$, and the cited proposition selects a generator by the least positive Pell second coordinate. Every automorphism of determinant $+1$ is taken care of by $-\id$ and $A(t,u)$. If $g$ has determinant $-1$, then $H=gJ$ has determinant $+1$ and $H^TB_0H=J^TB_0J$, so the cycle comparison finds an $H$. Conversely, such an $H$ gives $R^TB_0R=B_0$ for $R=HJ$, with $\det R=-1$. Thus the improper elements are either empty or the single coset $R\langle-\id,A(t,u)\rangle$. The cycle theorem applies because $\det B_0=-D$ is nonzero and not a square, and its tracked steps are integral unimodular transformations.
 :::
 
 ::: {.lemma #lem:li-margulis-generating-box title="The Li–Margulis generating box"}
@@ -88,7 +88,7 @@ A nondegenerate form of positive rank is definite or indefinite. Rank one is def
 
 ::: {.lemma #lem:finite-image-schreier-transversal title="A computable Schreier transversal in a finite quotient"}
 
-Let $G$ be generated by a finite set $S$, let $\varrho:G\to F$ be a homomorphism to a finite group, and let $H=\varrho^{-1}(D)$ for a subgroup $D\le F$. Put $X=S\cup S^{-1}$, $F_0=\im\varrho$ and $D_0=D\cap F_0$. Enumerate $F_0$ from $\varrho(X)$ and breadth-first traverse the right-coset graph $D_0\backslash F_0$, with an edge $C\mapsto C\varrho(x)$ for $x\in X$. Store a word $t_C$ in $X$ lifting a representative of each reached coset, with $t_{D_0}=1$. Then $T=\{t_C:C\in D_0\backslash F_0\}$ is a right transversal for $H$ in $G$, and
+Let $G$ be generated by a finite set $S$, let $\varrho:G\to F$ be a homomorphism to a finite @{term:def:group/group}, and let $H=\varrho^{-1}(D)$ for a subgroup $D\le F$. Put $X=S\cup S^{-1}$, $F_0=\im\varrho$ and $D_0=D\cap F_0$. Enumerate $F_0$ from $\varrho(X)$ and breadth-first traverse the right-coset graph $D_0\backslash F_0$, with an edge $C\mapsto C\varrho(x)$ for $x\in X$. Store a word $t_C$ in $X$ lifting a representative of each reached coset, with $t_{D_0}=1$. Then $T=\{t_C:C\in D_0\backslash F_0\}$ is a right transversal for $H$ in $G$, and
 $$
 H=\bracket{ t_Cx\,t_{C\varrho(x)}^{-1}\ \middle|\ C\in D_0\backslash F_0,\ x\in X} .
 $$
@@ -103,7 +103,7 @@ Because $S$ generates $G$, $\varrho(X)$ generates $F_0$, so the traversal reache
 
 ::: {.notation #not:primitive-vector-stabilizer-data title="Data of a primitive isotropic vector" defines="$d$; m-v|$M_v$; k-v|$K_v$; rho-v|$\rho_v$; u-v|$U_v$; overline-g-v|$\overline G_v$"}
 
-Let $L$ be a nondegenerate (@def:metric-dual) even integral lattice (@def:even-lattice) of rank $n$, and let $v\in L$ be @{term:def:primitive-embedding/primitive} and @{term:def:orthogonal-complement/isotropic}, $v^2=0$.
+Let $L$ be a nondegenerate (@def:metric-dual) even integral @{term:def:lattice/lattice} (@def:even-lattice) of rank $n$, and let $v\in L$ be @{term:def:primitive-embedding/primitive} and @{term:def:orthogonal-complement/isotropic}, $v^2=0$.
 Put
 $$
 d\definedas\divisibility_L(v),\qquad M_v\definedas v^{\perp L},\qquad K_v\definedas M_v/\ZZ v .
@@ -112,7 +112,7 @@ By @def:lattice-divisibility there is $f\in L$ with $(v,f)=d$, and then
 $$
 L=M_v\oplus\ZZ f
 $$ {#eq-isotropic-complement-splitting}
-as abelian groups: $M_v\cap\ZZ f=0$ because $(v,f)=d\ne0$, and $x-(v,x)f/d\in M_v$ for every $x\in L$.
+as abelian @{term:def:group/groups}: $M_v\cap\ZZ f=0$ because $(v,f)=d\ne0$, and $x-(v,x)f/d\in M_v$ for every $x\in L$.
 Write
 $$
 \rho_v\colon\Stab_{\Orth(L)}(v)\too\Orth(K_v),\qquad
@@ -121,7 +121,7 @@ U_v\definedas\ker\rho_v,\qquad
 $$
 An element of $\Stab_{\Orth(L)}(v)$ preserves @{term:not:primitive-vector-stabilizer-data/m-v} and the line $\ZZ v\subseteq M_v$, so $\rho_v$ is a well-defined homomorphism of @{term:def:group/groups}.
 Write $\pi_v\colon M_v\too K_v$ for the projection.
-Since $v$ is primitive in $L$, the quotient $M_v/\ZZ v$ embeds into the free abelian group $L/\ZZ v$. It is therefore free abelian. Lifting a basis of this quotient and adjoining $v$ gives $M_v$ a $\ZZ$-basis
+Since $v$ is @{term:def:saturation/primitive} in $L$, the quotient $M_v/\ZZ v$ embeds into the free abelian @{term:def:group/group} $L/\ZZ v$. It is therefore free abelian. Lifting a basis of this quotient and adjoining $v$ gives $M_v$ a $\ZZ$-basis
 $$
 m_1\definedas v,\ m_2,\ \dots,\ m_{n-1},
 $$ {#eq-isotropic-complement-basis}
@@ -131,15 +131,15 @@ Every section differs from $s$ by a homomorphism $\lambda\colon K_v\too\ZZ$, the
 
 ::: {.lemma #lem:isotropic-complement-structure title="The orthogonal complement of a primitive isotropic vector"}
 
-With the notation of @not:primitive-vector-stabilizer-data, $M_v$ is primitive of rank $n-1$ in $L$, its @{term:def:two-witnesses} is $\ZZ v$, and $K_v$ is an even integral lattice of rank $n-2$ with nondegenerate polarization, so $A_{K_v}=K_v^\#/K_v$ (@def:metric-dual) is finite.
-Moreover $\ZZ v$ is primitive in $M_v$.
+With the notation of @not:primitive-vector-stabilizer-data, $M_v$ is @{term:def:saturation/primitive} of rank $n-1$ in $L$, its @{term:def:two-witnesses} is $\ZZ v$, and $K_v$ is an even integral @{term:def:lattice/lattice} of rank $n-2$ with nondegenerate polarization, so $A_{K_v}=K_v^\#/K_v$ (@def:metric-dual) is finite.
+Moreover $\ZZ v$ is @{term:def:saturation/primitive} in $M_v$.
 :::
 
 ::: {.proof}
 
-The functional $\beta_L(v,-)\colon L\to\ZZ$ has image $d\ZZ$, so its kernel $M_v$ has rank $n-1$ and $L/M_v\cong d\ZZ$; in particular $M_v$ is primitive in $L$.
+The functional $\beta_L(v,-)\colon L\to\ZZ$ has @{term:def:codomain-of-a-map/image} $d\ZZ$, so its @{term:def:kernel-cokernel} $M_v$ has rank $n-1$ and $L/M_v\cong d\ZZ$; in particular $M_v$ is @{term:def:saturation/primitive} in $L$.
 The radical of the restriction of $\beta_L$ to $M_v$ is $(M_{v,\QQ})^{\perp}\cap M_v$, and the orthogonal complement of $M_{v,\QQ}$ in $L_\QQ$ is $\QQ v$ because $M_v$ has rank $n-1$ and $L$ is nondegenerate; so the radical is $\QQ v\cap L=\ZZ v$, by primitivity of $v$.
-Again by primitivity, $\QQ v\cap M_v=\ZZ v$, so $\ZZ v$ is primitive in $M_v$ and $K_v$ is torsion-free of rank $n-2$.
+Again by primitivity, $\QQ v\cap M_v=\ZZ v$, so $\ZZ v$ is @{term:def:saturation/primitive} in $M_v$ and $K_v$ is torsion-free of rank $n-2$.
 The polarization of $K_v$ is the restriction of $\beta_L$ to $M_v$ modulo its radical, hence integral and nondegenerate, and its values are even because $L$ is even and $v^2=0$.
 
 :::
@@ -157,7 +157,7 @@ The subgroup fixing $v$ is $\Hom(K_v,\ZZ v)\rtimes\Orth(K_v)$.
 ::: {.proof}
 
 This is @prop:orthogonal-group-degenerate applied to $M_v$, whose radical is $\ZZ v$ and whose nondegenerate quotient is $K_v$ by @lem:isotropic-complement-structure.
-The subgroup fixing $v$ is the preimage of $\{\id_{\ZZ v}\}\times\Orth(K_v)$ under the displayed isomorphism.
+The subgroup fixing $v$ is the preimage of $\{\id_{\ZZ v}\}\times\Orth(K_v)$ under the displayed @{term:def:isomorphism-of-objects/isomorphism}.
 
 :::
 
@@ -168,7 +168,7 @@ Then
 $$
 \ker\qty{\Stab_{\Orth(V)}(e)\too\Orth(K_{v,\QQ})}=\theset{t(e,a)\mid a\in K_{v,\QQ}},
 $$
-and $a\mapsto t(e,a)$ is an isomorphism of $K_{v,\QQ}$ onto that kernel.
+and $a\mapsto t(e,a)$ is an @{term:def:isomorphism-of-objects/isomorphism} of $K_{v,\QQ}$ onto that @{term:def:kernel-cokernel}.
 Its inverse sends $g$ to the unique class $a\in e^{\perp V}/\QQ e$ whose transvection agrees with $g$ on $e^{\perp V}$.
 :::
 
@@ -186,13 +186,13 @@ Multiplicativity $t(e,a)t(e,b)=t(e,a+b)$ is [@GHS08, §3.1, eq. (5)].
 Conversely let $g$ fix $e$ and act as the identity on $e^{\perp V}/\QQ e$.
 Then $g(x)-x\in\QQ e$ for $x\in e^{\perp V}$, and $c(x)$ defined by $g(x)=x+c(x)e$ is a $\QQ$-linear functional on $e^{\perp V}$ with $c(e)=0$.
 The restriction of the form to $e^{\perp V}$ has radical exactly $\QQ e$ and $V$ is nondegenerate, so the induced pairing identifies $e^{\perp V}/\QQ e$ with its dual; hence there is a unique $a\in e^{\perp V}/\QQ e$ with $c(x)=-(a,x)$ for all $x\in e^{\perp V}$.
-Then $g$ and $t(e,a)$ agree on $e$ and on $e^{\perp V}$, and an isometry of $V$ is determined by its restriction to $e^{\perp V}$ together with the image of $e$, as in the first step of the proof of [@GHS08, §3.1, Lem. 3.1].
+Then $g$ and $t(e,a)$ agree on $e$ and on $e^{\perp V}$, and an isometry of $V$ is determined by its restriction to $e^{\perp V}$ together with the @{term:def:codomain-of-a-map/image} of $e$, as in the first step of the proof of [@GHS08, §3.1, Lem. 3.1].
 
 :::
 
 ::: {.theorem #thm:isotropic-stabilizer-kernel title="The kernel of the isotropic stabilizer is an explicitly computed transvection lattice"}
 
-Let $v\in L$ be primitive isotropic, let $d=\divisibility_L(v)$, let $f\in L$ satisfy $(v,f)=d$, and let $a\in K_{v,\QQ}=M_{v,\QQ}/\QQ v$.
+Let $v\in L$ be @{term:def:saturation/primitive} isotropic, let $d=\divisibility_L(v)$, let $f\in L$ satisfy $(v,f)=d$, and let $a\in K_{v,\QQ}=M_{v,\QQ}/\QQ v$.
 Then $t(v,a)\in\Orth(L)$ if and only if $a$ has a representative $\tilde a\in M_{v,\QQ}$ with
 $$
 (\tilde a,M_v)\subseteq\ZZ,\qquad d\tilde a-\bqty{(\tilde a,f)+\tfrac12d(\tilde a,\tilde a)}v\in L .
@@ -205,7 +205,7 @@ Moreover $\tilde P_v$ is a subgroup of $M_v$ containing $dM_v$ and $\ZZ v$, with
 $$
 P_v\definedas\theset{\tfrac1dm+\QQ v\mid m\in\tilde P_v}\subseteq K_{v,\QQ}=M_{v,\QQ}/\QQ v
 $$ {#eq-isotropic-kernel-lattice}
-is a free abelian group of rank $n-2$ containing $K_v=M_v/\ZZ v$, and
+is a free abelian @{term:def:group/group} of rank $n-2$ containing $K_v=M_v/\ZZ v$, and
 $$
 U_v=\ker\rho_v=\theset{t(v,a)\mid a\in P_v}\cong P_v
 $$
@@ -228,7 +228,7 @@ The right-hand side does not depend on the representative: replacing $\tilde a$ 
 It suffices to evaluate it on $M_v$ and on $f$, because $M_v\cup\{f\}$ generates $L$ over $\ZZ$ by @eq-isotropic-complement-splitting and $t(v,a)$ is $\QQ$-linear.
 
 *On $M_v$.* Here $(v,x)=0$, so @eq-isotropic-transvection-formula reads $t(v,a)(x)=x-(\tilde a,x)v$, and $(\tilde a,x)$ is independent of the representative.
-Since $v$ is primitive, $\QQ v\cap L=\ZZ v$, so $x-(\tilde a,x)v\in L$ for every $x\in M_v$ exactly when $(\tilde a,M_v)\subseteq\ZZ$.
+Since $v$ is @{term:def:saturation/primitive}, $\QQ v\cap L=\ZZ v$, so $x-(\tilde a,x)v\in L$ for every $x\in M_v$ exactly when $(\tilde a,M_v)\subseteq\ZZ$.
 
 *On $f$.* Here $(v,f)=d$, so @eq-isotropic-transvection-formula reads
 $$
@@ -264,9 +264,9 @@ shows closure under addition. Closure under negation follows from $(-m,f)+\tfrac
 It contains $dM_v$: for $m\in M_v$ one has $(dm,M_v)\subseteq d\ZZ$, and $(dm,f)+\tfrac12(dm)^2=d\bqty{(m,f)+\tfrac12dm^2}\in d\ZZ$ because $(m,f)\in\ZZ$ and $\tfrac12dm^2\in\ZZ$ as $m^2$ is even.
 It contains $\ZZ v$: $(v,M_v)=0$ and $(v,f)+\tfrac12v^2=d$.
 Hence $\tilde P_v$ has rank $n-1$, and $\tilde P_v\cap\QQ v=\ZZ v$: an element of the intersection is $\lambda v$ with $(\lambda v,f)+\tfrac12(\lambda v)^2=\lambda d\in d\ZZ$, so $\lambda\in\ZZ$.
-So the image of $\tfrac1d\tilde P_v$ in $K_{v,\QQ}$ is free of rank $n-2$: the kernel of $\tfrac1d\tilde P_v\too K_{v,\QQ}$ is $\tfrac1d\tilde P_v\cap\QQ v=\tfrac1d\ZZ v$, since $\tilde P_v\cap\QQ v=\ZZ v$.
+So the @{term:def:codomain-of-a-map/image} of $\tfrac1d\tilde P_v$ in $K_{v,\QQ}$ is free of rank $n-2$: the @{term:def:kernel-cokernel} of $\tfrac1d\tilde P_v\too K_{v,\QQ}$ is $\tfrac1d\tilde P_v\cap\QQ v=\tfrac1d\ZZ v$, since $\tilde P_v\cap\QQ v=\ZZ v$.
 The inclusion $K_v\subseteq P_v$ holds because $dM_v\subseteq\tilde P_v$: every $y\in M_v$ is $\tfrac1d(dy)$ modulo $\QQ v$.
-The two lattices $K_v$ and $P_v$ both have rank $n-2$ in $K_{v,\QQ}$, so the quotient in @eq-isotropic-kernel-index is finite.
+The two @{term:def:lattice/lattices} $K_v$ and $P_v$ both have rank $n-2$ in $K_{v,\QQ}$, so the quotient in @eq-isotropic-kernel-index is finite.
 On $\tilde P_v/\ZZ v$ define
 $$
 p_{\mathrm{unscaled}}(m+\ZZ v)=m+\QQ v,\qquad
@@ -274,27 +274,27 @@ p_{\mathrm{scaled}}(m+\ZZ v)=\tfrac1dm+\QQ v.
 $$
 Both maps take values in $K_{v,\QQ}$ and satisfy
 $p_{\mathrm{unscaled}}=d\,p_{\mathrm{scaled}}$.
-Their images are $dP_v\subseteq K_v$ and $P_v$, respectively, and the scaled map is an isomorphism $\tilde P_v/\ZZ v\simeq P_v$.
-The index identity @eq-isotropic-kernel-index gives $[K_v:dP_v]\mid d^{n-2}$.
+Their @{term:def:codomain-of-a-map/images} are $dP_v\subseteq K_v$ and $P_v$, respectively, and the scaled map is an @{term:def:isomorphism-of-objects/isomorphism} $\tilde P_v/\ZZ v\simeq P_v$.
+The @{term:def:index} identity @eq-isotropic-kernel-index gives $[K_v:dP_v]\mid d^{n-2}$.
 
 *The isomorphism.* By @lem:isotropic-kernel-rational the map $a\mapsto t(v,a)$ is injective on $K_{v,\QQ}$, hence on $P_v$.
 An element $t(v,a)$ with $a\in P_v$ is integral by the equivalence above and acts as $x\mapsto x-(\tilde a,x)v$ on $M_v$, hence trivially on $K_v$; so it lies in $U_v$.
 Conversely an element of $U_v$ is $t(v,a)$ for a unique $a\in K_{v,\QQ}$ by @lem:isotropic-kernel-rational, and it is integral, so $a\in P_v$.
 Therefore $U_v=\{t(v,a)\mid a\in P_v\}\cong P_v$.
 
-*The index.* The composite $\tilde P_v\to P_v\to P_v/K_v$ sends $m$ to the class of $\tfrac1dm$ modulo $M_v+\QQ v$, and its kernel is $\tilde P_v\cap(dM_v+\QQ v)=dM_v+\ZZ v$: the inclusion $\supseteq$ is clear, and an element of $\tilde P_v$ lying in $dM_v+\QQ v$ differs from an element of $dM_v$ by an element of $\tilde P_v\cap\QQ v=\ZZ v$.
+*The index.* The composite $\tilde P_v\to P_v\to P_v/K_v$ sends $m$ to the class of $\tfrac1dm$ modulo $M_v+\QQ v$, and its @{term:def:kernel-cokernel} is $\tilde P_v\cap(dM_v+\QQ v)=dM_v+\ZZ v$: the inclusion $\supseteq$ is clear, and an element of $\tilde P_v$ lying in $dM_v+\QQ v$ differs from an element of $dM_v$ by an element of $\tilde P_v\cap\QQ v=\ZZ v$.
 This proves @eq-isotropic-kernel-index. The right-hand quotient is a subquotient of $M_v/(dM_v+\ZZ v)$, whose order is $d^{n-1}/d=d^{n-2}$; so $[P_v:K_v]$ divides $d^{n-2}$, and the multiplied identity
 $$
 [M_v:\tilde P_v]\cdot[P_v:K_v]=d^{n-2}
 $$
-shows the same for the index of $\tilde P_v/\ZZ v$ in $K_v$.
+shows the same for the @{term:def:index} of $\tilde P_v/\ZZ v$ in $K_v$.
 For $d=1$ we have $dM_v+\ZZ v=M_v$, so $P_v=K_v$; in general $P_v=K_v$ exactly when $\tilde P_v=dM_v+\ZZ v$.
 
 :::
 
 ::: {.corollary #cor:isotropic-kernel-basis title="A basis of the isotropic unipotent kernel"}
 
-Let $m_1=v,m_2,\dots,m_{n-1}$ be a $\ZZ$-basis of $\tilde P_v$ with $m_1=v$, which exists because $v$ is primitive in $\tilde P_v$ (@def:primitive-embedding).
+Let $m_1=v,m_2,\dots,m_{n-1}$ be a $\ZZ$-basis of $\tilde P_v$ with $m_1=v$, which exists because $v$ is @{term:def:saturation/primitive} in $\tilde P_v$ (@def:primitive-embedding).
 Then
 $$
 t\qty{v,\tfrac1dm_2},\ \dots,\ t\qty{v,\tfrac1dm_{n-1}}
@@ -304,23 +304,23 @@ is a $\ZZ$-basis of $U_v=\ker\rho_v$.
 
 ::: {.proof}
 
-The vectors $\tfrac1dm_1,\dots,\tfrac1dm_{n-1}$ form a $\ZZ$-basis of $\tfrac1d\tilde P_v$, and the image of $\tfrac1dm_1=\tfrac1dv$ in $K_{v,\QQ}$ is zero.
+The vectors $\tfrac1dm_1,\dots,\tfrac1dm_{n-1}$ form a $\ZZ$-basis of $\tfrac1d\tilde P_v$, and the @{term:def:codomain-of-a-map/image} of $\tfrac1dm_1=\tfrac1dv$ in $K_{v,\QQ}$ is zero.
 So the classes of $\tfrac1dm_2,\dots,\tfrac1dm_{n-1}$ form a $\ZZ$-basis of $P_v$, by @eq-isotropic-kernel-lattice.
-The map $a\mapsto t(v,a)$ is an isomorphism $P_v\iso U_v$ by @thm:isotropic-stabilizer-kernel, so the displayed transvections form a $\ZZ$-basis of $U_v$.
+The map $a\mapsto t(v,a)$ is an @{term:def:isomorphism-of-objects/isomorphism} $P_v\iso U_v$ by @thm:isotropic-stabilizer-kernel, so the displayed transvections form a $\ZZ$-basis of $U_v$.
 In particular $t(v,\tfrac1dv)=\id$: the parameter $v$ is the class of $\ZZ v$ in $K_{v,\QQ}$, and it is exactly the basis vector that is dropped.
 
 :::
 
 ::: {.remark #rmk:isotropic-kernel-classical-case title="The divisibility-one case, and the exact condition for growth"}
 
-For $d=1$ the lattice $\tilde P_v$ is all of $M_v$: $(m,M_v)\subseteq\ZZ$ holds for every $m\in M_v$ because $L$ is integral, and $(m,f)+\tfrac12m^2\in\ZZ$ because $(m,f)\in\ZZ$ and $m^2$ is even.
-So @thm:isotropic-stabilizer-kernel reduces to the classical statement that the kernel is $\{t(v,a)\mid a\in K_v\}\cong K_v$, generated by the Eichler transvections of @def:eichler-group.
+For $d=1$ the @{term:def:lattice/lattice} $\tilde P_v$ is all of $M_v$: $(m,M_v)\subseteq\ZZ$ holds for every $m\in M_v$ because $L$ is integral, and $(m,f)+\tfrac12m^2\in\ZZ$ because $(m,f)\in\ZZ$ and $m^2$ is even.
+So @thm:isotropic-stabilizer-kernel reduces to the classical statement that the @{term:def:kernel-cokernel} is $\{t(v,a)\mid a\in K_v\}\cong K_v$, generated by the Eichler transvections of @def:eichler-group.
 For $d>1$ the transvections with $a\in K_v$ are still integral, since $K_v\subseteq P_v$, and by @eq-isotropic-kernel-index they generate a proper subgroup of $U_v$ exactly when
 $$
 dM_v+\ZZ v\subsetneq\tilde P_v ,
 $$ {#eq-isotropic-kernel-growth}
 with quotient of order $[P_v:K_v]$ dividing $d^{n-2}$.
-The weaker-looking condition $dM_v+\ZZ v\ne M_v$ does not force growth: @ex:isotropic-kernel-does-not-grow is a lattice with $dM_v+\ZZ v\subsetneq M_v$ and yet $\tilde P_v=dM_v+\ZZ v$, so $P_v=K_v$ there.
+The weaker-looking condition $dM_v+\ZZ v\ne M_v$ does not force growth: @ex:isotropic-kernel-does-not-grow is a @{term:def:lattice/lattice} with $dM_v+\ZZ v\subsetneq M_v$ and yet $\tilde P_v=dM_v+\ZZ v$, so $P_v=K_v$ there.
 In @ex:isotropic-integrality-pairing, $n=3$, $d=2$ and $[P_v:K_v]=2$, with $t(v,\tfrac12e_3)$ integral although $\tfrac12e_3\notin K_v$. Conversely, @ex:isotropic-naive-conditions-not-sufficient has $(a,L)\subseteq\ZZ$, $da\in L+\QQ v$ and $\tfrac12d(a,a)\in\ZZ$, but $t(v,a)$ is not integral.
 :::
 
@@ -391,8 +391,8 @@ $$
 $$ {#eq-isotropic-nu-is-psi-eta}
 Hence $p=\bar\nu_{\psi,s}-d\psi\hat\lambda$, and as $\lambda$ runs over $\Hom(K_v,\ZZ)$ the element $\hat\lambda$ runs over $K_v^\#$, so $d\psi\hat\lambda$ runs over $dK_v^\#$ modulo $dK_v$.
 For those $\lambda$ with $p\in K_v$, the classes $p+dK_v$ therefore run over $\Sigma_\psi$. Uniqueness in $K_{v,\QQ}$ follows from nondegeneracy of its pairing.
-Finally, if nonempty, $\Sigma_\psi$ is a coset of $(dK_v^\#\cap K_v)/dK_v\subseteq K_v/dK_v$, a finite group of order dividing $|K_v/dK_v|=d^{n-2}$.
-Note that the set $\{\bar\nu_{\psi,s}+x\mid x\in dK_v^\#\}\cap K_v$, whose image in $K_v/dK_v$ is $\Sigma_\psi$, is *not* in general finite as a set: in @ex:isotropic-kernel-grows, $\kappa_s=0$ and $dK_v^\#\supseteq K_v$, so it is all of $K_v$. It is its image $\Sigma_\psi$ in $K_v/dK_v$ that is finite, and by item 3 the value of $\bar\Phi_s$ is constant on the fibres, so testing the whole intersection and testing $\Sigma_\psi$ give the same answer.
+Finally, if nonempty, $\Sigma_\psi$ is a coset of $(dK_v^\#\cap K_v)/dK_v\subseteq K_v/dK_v$, a finite @{term:def:group/group} of order dividing $|K_v/dK_v|=d^{n-2}$.
+Note that the set $\{\bar\nu_{\psi,s}+x\mid x\in dK_v^\#\}\cap K_v$, whose @{term:def:codomain-of-a-map/image} in $K_v/dK_v$ is $\Sigma_\psi$, is *not* in general finite as a set: in @ex:isotropic-kernel-grows, $\kappa_s=0$ and $dK_v^\#\supseteq K_v$, so it is all of $K_v$. It is its @{term:def:codomain-of-a-map/image} $\Sigma_\psi$ in $K_v/dK_v$ that is finite, and by item 3 the value of $\bar\Phi_s$ is constant on the @{term:def:injective-map/fibres}, so testing the whole intersection and testing $\Sigma_\psi$ give the same answer.
 
 *Item 3.* For $k\in K_v$,
 $$
@@ -465,7 +465,7 @@ The class $p_c$ depends on $c$ only modulo $2$: $p_{c+2}-p_c=2k\in dK_v$, in agr
 
 Let $R$ be a positive integer and let $\Gamma_v(R)\definedas\ker\qty{\Orth(K_v)\too\Orth(K_v/RK_v)}$ be the principal congruence subgroup (@def:discriminant-rep) of level $R$ of $\Orth(K_v)$.
 Then $\Gamma_v(d)\subseteq\overline G_v$.
-Consequently $\overline G_v$ has finite index in $\Orth(K_v)$, bounded by
+Consequently $\overline G_v$ has finite @{term:def:index} in $\Orth(K_v)$, bounded by
 $$
 [\Orth(K_v):\overline G_v]\le\abs{\Orth(K_v/dK_v)},
 $$
@@ -480,7 +480,7 @@ $$
 $$
 and $\bar\nu_{\psi,s}\in dK_v^\#$.
 Hence $0\in\bar\nu_{\psi,s}+dK_v^\#$, so the class of $0$ lies in $\Sigma_\psi$, and $\bar\Phi_s(0)=0$; so $\psi\in\overline G_v$ by @prop:isotropic-stabilizer-image.
-The index bound follows because $\Gamma_v(d)$ is the kernel of a homomorphism into the finite group $\Orth(K_v/dK_v)$.
+The @{term:def:index} bound follows because $\Gamma_v(d)$ is the @{term:def:kernel-cokernel} of a homomorphism into the finite @{term:def:group/group} $\Orth(K_v/dK_v)$.
 For $d=1$ this gives $\overline G_v=\Orth(K_v)$.
 
 :::
@@ -500,7 +500,7 @@ If moreover $d=1$ then $L\cong U\perp K_v$ and $\Stab_{\Orth(L)}(v)\cong K_v\rti
 
 Put $k_0=\kappa_s^*\in K_v$. Then $f'\definedas f-s(k_0)$ satisfies $(f',s(z))=\kappa_s(z)-(k_0,z)=0$ for all $z\in K_v$, and $(v,f')=d$.
 With $(v,K_v)=(f',K_v)=0$ the module $L=\ZZ v\oplus\ZZ f'\oplus K_v$ is an orthogonal direct sum of $\langle v,f'\rangle$ and $K_v$, so the map fixing $v$ and $f'$ and acting as $\psi$ on $K_v$ is an isometry of $L$; it is a homomorphism splitting $\rho_v$.
-A splitting identifies the stabilizer with the semidirect product of the kernel $U_v$ and the image (@def:group).
+A splitting identifies the stabilizer with the semidirect product of the @{term:def:kernel-cokernel} $U_v$ and the @{term:def:codomain-of-a-map/image} (@def:group).
 For $d=1$ we have $P_v=K_v$ by @thm:isotropic-stabilizer-kernel, and $\ZZ v\oplus\ZZ f'$ with $(v,f')=1$ and $v^2=0$ is a @{term:def:hyperbolic-plane} after replacing $f'$ by $f'-\tfrac12f'^2v$, which changes neither $(v,f')$ nor the hypothesis $(f',K_v)=0$.
 
 :::
@@ -512,7 +512,7 @@ Let $r_d\colon\Orth(K_v)\too\Orth(K_v/dK_v)$ be reduction modulo $d$, put $F_v\d
 $$
 D_v\definedas\theset{\bar\psi\in F_v:\ \text{some }\bar p\in\Sigma_{\bar\psi}\text{ has }\bar\Phi_s(\bar p)=0}
 $$
-be the set of classes whose test of @prop:isotropic-stabilizer-image passes; $D_v$ is a computable subgroup of the finite group $F_v$, and $\overline G_v=r_d^{-1}(D_v)$.
+be the set of classes whose test of @prop:isotropic-stabilizer-image passes; $D_v$ is a computable subgroup of the finite @{term:def:group/group} $F_v$, and $\overline G_v=r_d^{-1}(D_v)$.
 Let $T$ and the Schreier elements $\sigma_{t,x}\definedas tx\,\overline{tx}^{-1}$ be the output of @lem:finite-image-schreier-transversal for the triple $(S,r_d,D_v)$.
 For each of them choose a class $\bar p\in\Sigma_{\sigma_{t,x}}$ with $\bar\Phi_s(\bar p)=0$ and let $g_{t,x}\in\Stab_{\Orth(L)}(v)$ be the element constructed in @prop:isotropic-stabilizer-image from it, with explicit matrix $\begin{pmatrix}h_\lambda&p+\mu e_1\\0&1\end{pmatrix}$.
 Then
@@ -521,12 +521,12 @@ $$
 \qquad
 \Stab_{\Orth(L)}(\ZZ v)=\bracket{\Stab_{\Orth(L)}(v),\ -\id_L} ,
 $$
-$U_v$ has the explicit $\ZZ$-basis of @cor:isotropic-kernel-basis, and the second subgroup contains the first with index $2$.
+$U_v$ has the explicit $\ZZ$-basis of @cor:isotropic-kernel-basis, and the second subgroup contains the first with @{term:def:index} $2$.
 :::
 
 ::: {.proof}
 
-Membership in $\overline G_v$ depends only on $r_d(\psi)$ by @lem:isotropic-image-well-defined(4), so $\overline G_v=r_d^{-1}(D_v)$; the set $D_v$ is computed by applying the finite test of @prop:isotropic-stabilizer-image to each element of the finite group $F_v$, and it is a subgroup because $\overline G_v$ is one.
+Membership in $\overline G_v$ depends only on $r_d(\psi)$ by @lem:isotropic-image-well-defined(4), so $\overline G_v=r_d^{-1}(D_v)$; the set $D_v$ is computed by applying the finite test of @prop:isotropic-stabilizer-image to each element of the finite @{term:def:group/group} $F_v$, and it is a subgroup because $\overline G_v$ is one.
 The elements $\sigma_{t,x}$ generate $\overline G_v$ by @lem:finite-image-schreier-transversal, since $S$ generates $\Orth(K_v)$ and $T$ is its computed transversal.
 Each $\sigma_{t,x}$ lies in $\overline G_v$, so by definition of $D_v$ its test passes and the lift $g_{t,x}$ exists by @prop:isotropic-stabilizer-image; it fixes $v$ and maps to $\sigma_{t,x}$ under $\rho_v$.
 So the displayed subgroup maps onto $\langle\sigma_{t,x}\rangle=\overline G_v$ under $\rho_v$ and contains $\ker\rho_v=U_v$; hence it equals the full preimage of $\overline G_v$, which is $\Stab_{\Orth(L)}(v)$.
@@ -558,11 +558,11 @@ Multiplying, the factors $\bar g_i^{-1}\bar g_i$ telescope and $\bar g_k=\id$, s
 
 ::: {.notation #not:anisotropic-vector-stabilizer-data title="Data of a primitive anisotropic vector" defines="$M_v$; h-v|$H_v$; g-v-glue|$G_{v,\mathrm{glue}}$"}
 
-Let $v\in L$ be primitive with $v^2\ne0$, put $M_v\definedas v^{\perp L}$, and let
+Let $v\in L$ be @{term:def:saturation/primitive} with $v^2\ne0$, put $M_v\definedas v^{\perp L}$, and let
 $$
 H_v\definedas L/(\ZZ v\oplus M_v)
 $$
-be the gluing subobject of $A_{\ZZ v}\oplus A_{M_v}$ (@def:gluing-datum-of-a-pair), that is, the cokernel of the inclusion $\ZZ v\perp M_v\injects L$; it has finite length.
+be the gluing subobject of $A_{\ZZ v}\oplus A_{M_v}$ (@def:gluing-datum-of-a-pair), that is, the @{term:def:kernel-cokernel/cokernel} of the inclusion $\ZZ v\perp M_v\injects L$; it has finite length.
 Since $v^2\ne0$, @{term:not:anisotropic-vector-stabilizer-data} is nondegenerate of rank $n-1$ and $L_\QQ=\QQ v\perp M_{v,\QQ}$.
 Put
 $$
@@ -577,12 +577,12 @@ With the notation of @not:anisotropic-vector-stabilizer-data, the restriction
 $$
 \rho_v\colon\Stab_{\Orth(L)}(v)\too\Orth(M_v),\qquad g\longmapsto\restrictionof{g}{M_v},
 $$
-is injective with image $G_{v,\mathrm{glue}}$, and its inverse sends $\psi$ to the unique isometry of $L$ acting as $\psi$ on $M_v$ and as the identity on $\QQ v$.
+is injective with @{term:def:codomain-of-a-map/image} $G_{v,\mathrm{glue}}$, and its inverse sends $\psi$ to the unique isometry of $L$ acting as $\psi$ on $M_v$ and as the identity on $\QQ v$.
 Moreover
 $$
 G_{v,\mathrm{glue}}=\rho_{M_v}^{-1}\qty{\Stab_{\Orth(A_{M_v})}(H_v)}
 $$
-is the preimage of a finite subgroup of $\Orth(A_{M_v})$ under $\Orth(M_v)\too\Orth(A_{M_v})$, hence has finite index in $\Orth(M_v)$.
+is the preimage of a finite subgroup of $\Orth(A_{M_v})$ under $\Orth(M_v)\too\Orth(A_{M_v})$, hence has finite @{term:def:index} in $\Orth(M_v)$.
 :::
 
 ::: {.proof}
@@ -593,7 +593,7 @@ is the preimage of a finite subgroup of $\Orth(A_{M_v})$ under $\Orth(M_v)\too\O
 That theorem states that $\id_{\ZZ v}\perp\psi$ extends to an isometry of $L$ if and only if the induced discriminant automorphism $\id_{A_{\ZZ v}}\oplus\bar\psi$ preserves the subobject $H_v$, which is the defining condition of $G_{v,\mathrm{glue}}$; the extension is then unique, and it is $\id_{\QQ v}\perp\psi$.
 This is Nikulin's criterion [@Nik80, Cor. 1.5.2] in the form used by @thm:automorphism-lifting-criterion.
 
-*Finite index.* The subgroup $H_v$ of the finite group $A_{\ZZ v}\oplus A_{M_v}$ has finitely many images under the finite group $\Orth(A_{M_v})$, so its stabilizer has finite index; the preimage of a finite-index subgroup has finite index.
+*Finite index.* The subgroup $H_v$ of the finite @{term:def:group/group} $A_{\ZZ v}\oplus A_{M_v}$ has finitely many @{term:def:codomain-of-a-map/images} under the finite @{term:def:group/group} $\Orth(A_{M_v})$, so its stabilizer has finite @{term:def:index}; the preimage of a finite-index subgroup has finite @{term:def:index}.
 
 :::
 
@@ -606,7 +606,7 @@ $$
 \qquad
 \Stab_{\Orth(L)}(\ZZ v)=\bracket{\Stab_{\Orth(L)}(v),\ -\id_L} ,
 $$
-and the second subgroup contains the first with index $2$.
+and the second subgroup contains the first with @{term:def:index} $2$.
 :::
 
 ::: {.proof}
@@ -620,9 +620,9 @@ The last sentence is the argument of @thm:isotropic-stabilizer-generators.
 
 ::: {.remark #rmk:primitive-stabilizer-quantifiers title="Unipotent, Levi, gluing and spinor roles"}
 
-The family of @thm:even-orthogonal-group-generators generates the full group $\Orth(M)$, without a discriminant-kernel or spinor-norm restriction. In the isotropic theorem, $U_v$ is the full unipotent kernel of @thm:isotropic-stabilizer-kernel, generated by the explicit basis of @cor:isotropic-kernel-basis; it is not only the subgroup with integral Eichler parameters in $K_v$, and by @eq-isotropic-kernel-growth it is strictly larger than that subgroup for some $L$ and $v$. The Schreier lifts need not form a Levi subgroup. The semidirect-product statement is used only under the separate hypothesis of @cor:isotropic-stabilizer-split. In the anisotropic theorem, the generators lie in exactly the discriminant-gluing preimage of @thm:anisotropic-stabilizer-image.
+The family of @thm:even-orthogonal-group-generators generates the full @{term:def:group/group} $\Orth(M)$, without a discriminant-kernel or spinor-norm restriction. In the isotropic theorem, $U_v$ is the full unipotent @{term:def:kernel-cokernel} of @thm:isotropic-stabilizer-kernel, generated by the explicit basis of @cor:isotropic-kernel-basis; it is not only the subgroup with integral Eichler parameters in $K_v$, and by @eq-isotropic-kernel-growth it is strictly larger than that subgroup for some $L$ and $v$. The Schreier lifts need not form a Levi subgroup. The semidirect-product statement is used only under the separate hypothesis of @cor:isotropic-stabilizer-split. In the anisotropic theorem, the generators lie in exactly the discriminant-gluing preimage of @thm:anisotropic-stabilizer-image.
 
-For any finite representation of $\Orth(M)$, @lem:finite-image-schreier-transversal also gives generators for the preimage of a specified subgroup of its image.
+For any finite representation of $\Orth(M)$, @lem:finite-image-schreier-transversal also gives generators for the preimage of a specified subgroup of its @{term:def:codomain-of-a-map/image}.
 :::
 
 ## Examples
@@ -630,12 +630,12 @@ For any finite representation of $\Orth(M)$, @lem:finite-image-schreier-transver
 ::: {.example #ex:isotropic-kernel-grows title="The kernel is strictly larger than the transvections of a complement class"}
 
 Let $L=\langle 2\rangle\oplus\langle 2\rangle\oplus\langle -2\rangle\oplus\langle -2\rangle$ with coordinate basis $g_1,g_2,h_1,h_2$ of squares $2,2,-2,-2$, and let $v\definedas(1,0,1,0)$.
-Then $v^2=2-2=0$, $(v,g_2)=(v,h_2)=0$, $(v,g_1)=2$ and $(v,h_1)=-2$, so $v$ is primitive isotropic with $d=2$, and
+Then $v^2=2-2=0$, $(v,g_2)=(v,h_2)=0$, $(v,g_1)=2$ and $(v,h_1)=-2$, so $v$ is @{term:def:saturation/primitive} isotropic with $d=2$, and
 $$
 M_v=\theset{\lambda v+xg_2+yh_2},\qquad K_v=\langle 2\rangle\oplus\langle -2\rangle .
 $$
 The vector $f\definedas g_1$ satisfies $(v,f)=2=d$ and $(f,K_v)=0$.
-The lattice $\tilde P_v$ consists of the $m=\lambda v+xg_2+yh_2$ with $(m,M_v)\subseteq2\ZZ$, which is automatic, and
+The @{term:def:lattice/lattice} $\tilde P_v$ consists of the $m=\lambda v+xg_2+yh_2$ with $(m,M_v)\subseteq2\ZZ$, which is automatic, and
 $$
 (m,f)+\tfrac12m^2=2\lambda+x^2-y^2\in2\ZZ ,
 $$
@@ -645,7 +645,7 @@ $$
 $$
 which strictly contains $dM_v+\ZZ v$ since $g_2+h_2\in\tilde P_v$ but $g_2+h_2\notin2M_v+\ZZ v$; hence $P_v$ strictly contains $K_v$, with $[P_v:K_v]=2$ by @eq-isotropic-kernel-index.
 Concretely $P_v$ is generated by the class of $\tfrac12(g_2+h_2)$ together with the classes of $g_2$ and $h_2$, which are those of $K_v$; the parameters $\tfrac12g_2$ and $\tfrac12h_2$ are not in $P_v$.
-Accordingly $t\qty{v,\tfrac12(g_2+h_2)}$ is an isometry of $L$ in the kernel of $\rho_v$, with matrix in the basis $(g_1,g_2,h_1,h_2)$
+Accordingly $t\qty{v,\tfrac12(g_2+h_2)}$ is an isometry of $L$ in the @{term:def:kernel-cokernel} of $\rho_v$, with matrix in the basis $(g_1,g_2,h_1,h_2)$
 $$
 \begin{pmatrix}
 1&-1&0&1\\
@@ -661,11 +661,11 @@ Since $\kappa_s=0$ for the section with $s(g_2)=g_2$, $s(h_2)=h_2$ here, $\overl
 
 ::: {.example #ex:isotropic-integrality-pairing title="The two terms of the integrality condition cancel"}
 
-Let $L$ be the rank-three lattice with basis $e_1,e_2,e_3$ and Gram matrix
+Let $L$ be the rank-three @{term:def:lattice/lattice} with basis $e_1,e_2,e_3$ and Gram matrix
 $$
 \begin{pmatrix}0&2&0\\2&0&1\\0&1&2\end{pmatrix},
 $$
-which is even of determinant $-8$; let $v\definedas e_1$ and $f\definedas e_2$, so that $v$ is primitive isotropic with $d=2$ and $(v,f)=2$.
+which is even of determinant $-8$; let $v\definedas e_1$ and $f\definedas e_2$, so that $v$ is @{term:def:saturation/primitive} isotropic with $d=2$ and $(v,f)=2$.
 Then $M_v=\langle e_1,e_3\rangle$ and $K_v=\langle e_3\rangle\cong\langle 2\rangle$.
 The class $a=\tfrac12e_3$ satisfies $(a,L)\not\subseteq\ZZ$, since $(a,e_2)=\tfrac12$, and $\tfrac12d(a,a)=\tfrac12$, and $a\notin K_v$.
 Nevertheless $t(v,a)\in\Orth(L)$: it fixes $e_1$, sends $e_2$ to $e_2+e_3-e_1$ and $e_3$ to $e_3-e_1$, so its matrix in the basis $(e_1,e_2,e_3)$ is
@@ -679,11 +679,11 @@ Correspondingly $m\definedas e_3$ lies in $\tilde P_v$, because $(e_3,M_v)\subse
 
 ::: {.example #ex:isotropic-naive-conditions-not-sufficient title="The separate conditions are not sufficient either"}
 
-Let $L$ be the lattice with basis $e_1,e_2,e_3,e_4$ and Gram matrix
+Let $L$ be the @{term:def:lattice/lattice} with basis $e_1,e_2,e_3,e_4$ and Gram matrix
 $$
 \begin{pmatrix}0&2&0&0\\2&0&1&0\\0&1&2&0\\0&0&0&2\end{pmatrix},
 $$
-which is even of determinant $-16$; let $v\definedas e_1$ and $f\definedas e_2$, so that $v$ is primitive isotropic with $d=2$, $M_v=\langle e_1,e_3,e_4\rangle$, $K_v=\langle e_3,e_4\rangle\cong\langle2\rangle\oplus\langle2\rangle$ and $(v,f)=2$.
+which is even of determinant $-16$; let $v\definedas e_1$ and $f\definedas e_2$, so that $v$ is @{term:def:saturation/primitive} isotropic with $d=2$, $M_v=\langle e_1,e_3,e_4\rangle$, $K_v=\langle e_3,e_4\rangle\cong\langle2\rangle\oplus\langle2\rangle$ and $(v,f)=2$.
 Put $a\definedas\tfrac14e_1+\tfrac12e_3+\tfrac12e_4$. Then
 $$
 (a,L)=(0,1,1,1)\subseteq\ZZ,\qquad
@@ -701,7 +701,7 @@ $$
 \begin{pmatrix}0&2&0\\2&0&0\\0&0&2\end{pmatrix},
 $$
 and put $v\definedas e$.
-Then $v$ is primitive isotropic with $d=2$, $M_v=\langle e,k\rangle$, $K_v=\langle k\rangle\cong\langle 2\rangle$, $(v,f)=2$ and $(f,K_v)=0$.
+Then $v$ is @{term:def:saturation/primitive} isotropic with $d=2$, $M_v=\langle e,k\rangle$, $K_v=\langle k\rangle\cong\langle 2\rangle$, $(v,f)=2$ and $(f,K_v)=0$.
 For $m=\lambda e+yk$ the condition $(m,M_v)\subseteq2\ZZ$ is automatic, and
 $$
 (m,f)+\tfrac12m^2=2\lambda+y^2\in2\ZZ
@@ -714,12 +714,12 @@ Here $U_v=K_v=\ZZ k$ is generated by $t(v,k)$, and $\kappa_s=0$ for the section 
 
 ::: {.example #ex:isotropic-image-trivial title="A purely unipotent stabilizer"}
 
-Let $L$ be the rank-three lattice with basis $v,f,w$ and Gram matrix
+Let $L$ be the rank-three @{term:def:lattice/lattice} with basis $v,f,w$ and Gram matrix
 $$
 \begin{pmatrix}0&3&0\\3&2&1\\0&1&6\end{pmatrix},
 $$
 which is even of determinant $-54$, and put $v\definedas(1,0,0)$.
-Then $v$ is primitive isotropic with $d=3$, $M_v=\langle v,w\rangle$, $K_v=\langle 6\rangle$, and $\kappa_s(w)=1$ for the section with $s(w)=w$, so $\kappa_s^*$ is the class of $\tfrac16w$ in $A_{K_v}\cong\ZZ/6\ZZ$.
+Then $v$ is @{term:def:saturation/primitive} isotropic with $d=3$, $M_v=\langle v,w\rangle$, $K_v=\langle 6\rangle$, and $\kappa_s(w)=1$ for the section with $s(w)=w$, so $\kappa_s^*$ is the class of $\tfrac16w$ in $A_{K_v}\cong\ZZ/6\ZZ$.
 Here $\Orth(K_v)=\{\pm\id\}$.
 For $\psi=\id$ the class $\bar\nu_{\psi,s}$ is $0$, and $\Sigma_\psi=K_v/dK_v\cong\ZZ/3\ZZ$ has the three classes $0,w,2w$, on which
 $$
@@ -737,16 +737,16 @@ This is also the smallest specimen in which the test set $\Sigma_\psi$ has three
 
 ::: {.example #ex:isotropic-image-proper title="A proper finite-index image"}
 
-Let $L$ be the rank-four lattice with basis $v,f,w_1,w_2$ and Gram matrix
+Let $L$ be the rank-four @{term:def:lattice/lattice} with basis $v,f,w_1,w_2$ and Gram matrix
 $$
 \begin{pmatrix}0&2&0&0\\2&0&1&0\\0&1&2&0\\0&0&0&2\end{pmatrix},
 $$
 which is even of signature $(3,1)$, and put $v\definedas(1,0,0,0)$.
 Then $d=2$, $M_v=\langle v,w_1,w_2\rangle$, $K_v=\langle 2\rangle\oplus\langle 2\rangle$, and $\kappa_s$ is $(f,s(-))$ with $\kappa_s(w_1)=1$ and $\kappa_s(w_2)=0$ for the section with $s(w_i)=w_i$, so $\kappa_s^*$ is the class of $\tfrac12w_1$.
-The group $\Orth(K_v)$ is the group of signed coordinate permutations, of order $8$, and $\Gamma_v(2)$ is its subgroup of diagonal sign changes, of order $4$.
+The @{term:def:group/group} $\Orth(K_v)$ is the @{term:def:group/group} of signed coordinate permutations, of order $8$, and $\Gamma_v(2)$ is its subgroup of diagonal sign changes, of order $4$.
 The transposition $\psi$ of $w_1,w_2$ has $\bar\nu_{\psi,s}=\tfrac12w_2-\tfrac12w_1$, and $dK_v^\#=2K_v^\#=K_v$, so $\bar\nu_{\psi,s}+dK_v^\#$ meets $K_v$ in no element and $\Sigma_\psi$ is empty; thus $\psi\notin\overline G_v$, and the signed transposition is excluded in the same way.
 The identity, $\mathrm{diag}(1,-1)$, $\mathrm{diag}(-1,1)$ and $-\id$ do lie in $\overline G_v$.
-Hence $\overline G_v=\Gamma_v(2)$ has index $2$ in $\Orth(K_v)$: the congruence subgroup of @thm:isotropic-stabilizer-image-level is attained here, while the crude bound $\abs{\Orth(K_v/dK_v)}$ is not sharp.
+Hence $\overline G_v=\Gamma_v(2)$ has @{term:def:index} $2$ in $\Orth(K_v)$: the congruence subgroup of @thm:isotropic-stabilizer-image-level is attained here, while the crude bound $\abs{\Orth(K_v/dK_v)}$ is not sharp.
 :::
 
 ::: {.example #ex:isotropic-image-weyl title="The image can be the Weyl group of a root lattice"}
@@ -756,8 +756,8 @@ $$
 \begin{pmatrix}2&1&1&0\\1&2&0&0\\1&0&0&3\\0&0&3&0\end{pmatrix},
 $$
 which is even of determinant $-27$ and signature $(3,1)$; let $v$ be the fourth basis vector and $f$ the third.
-Then $v$ is primitive isotropic with $d=3$, $M_v=\langle k_1,k_2,v\rangle$, and $K_v=\langle k_1,k_2\rangle$ is the root lattice $A_2$ with Gram matrix $\begin{pmatrix}2&1\\1&2\end{pmatrix}$, so $\Orth(K_v)\cong D_6$ has order $12$.
-Here $\kappa_s(k_1)=1$ and $\kappa_s(k_2)=0$ for the section with $s(k_i)=k_i$, so $\kappa_s^*=\tfrac23k_1-\tfrac13k_2$, and $\overline G_v$ is the @{term:def:weyl-group} $W(A_2)\cong S_3$, of index $2$: the six elements
+Then $v$ is @{term:def:saturation/primitive} isotropic with $d=3$, $M_v=\langle k_1,k_2,v\rangle$, and $K_v=\langle k_1,k_2\rangle$ is the root @{term:def:lattice/lattice} $A_2$ with Gram matrix $\begin{pmatrix}2&1\\1&2\end{pmatrix}$, so $\Orth(K_v)\cong D_6$ has order $12$.
+Here $\kappa_s(k_1)=1$ and $\kappa_s(k_2)=0$ for the section with $s(k_i)=k_i$, so $\kappa_s^*=\tfrac23k_1-\tfrac13k_2$, and $\overline G_v$ is the @{term:def:weyl-group} $W(A_2)\cong S_3$, of @{term:def:index} $2$: the six elements
 $$
 \id,\quad \begin{pmatrix}-1&-1\\0&1\end{pmatrix},\quad \begin{pmatrix}-1&-1\\1&0\end{pmatrix},\quad
 \begin{pmatrix}0&1\\-1&-1\end{pmatrix},\quad \begin{pmatrix}0&1\\1&0\end{pmatrix},\quad \begin{pmatrix}1&0\\-1&-1\end{pmatrix}
@@ -777,12 +777,12 @@ $$
 \begin{pmatrix}1&0&0&0\\-1&-1&0&0\\0&0&1&0\\0&0&0&1\end{pmatrix},
 $$
 each of which is a $\ZZ$-linear isometry of $L$ fixing $v$ and inducing the corresponding element above.
-So the image is neither all of $\Orth(K_v)$ nor of diagonal type: it is one of the three index-two subgroups of $D_6$, namely the @{term:def:weyl-group} $W(A_2)$, and the excluded coset is $-\id\cdot W(A_2)$.
+So the @{term:def:codomain-of-a-map/image} is neither all of $\Orth(K_v)$ nor of diagonal type: it is one of the three index-two subgroups of $D_6$, namely the @{term:def:weyl-group} $W(A_2)$, and the excluded coset is $-\id\cdot W(A_2)$.
 :::
 
 ::: {.example #ex:isotropic-image-all title="Divisibility one and the choice of section"}
 
-Let $L$ be the rank-three lattice with basis $v,f,w$ and Gram matrix
+Let $L$ be the rank-three @{term:def:lattice/lattice} with basis $v,f,w$ and Gram matrix
 $$
 \begin{pmatrix}0&1&0\\1&0&1\\0&1&2\end{pmatrix},
 $$
@@ -790,7 +790,7 @@ which is even of determinant $-2$, and put $v\definedas(1,0,0)$.
 Then $d=1$, $M_v=\langle v,w\rangle$, $K_v=\langle 2\rangle$, and $\kappa_s^*$ is the class of $\tfrac12w\ne0$ for the section with $s(w)=w$.
 By @thm:isotropic-stabilizer-image-level we have $\overline G_v=\Orth(K_v)=\{\pm\id\}$, and both elements lift.
 The lift of $-\id$ fixes $v$ and $f$ and sends $w$ to $-w+2v$.
-Since it fixes the other two basis vectors, it is an isometry exactly when the three pairings of the image of $w$ with $v$, $f$ and itself agree with $(v,w)=0$, $(f,w)=1$, $(w,w)=2$; and they do:
+Since it fixes the other two basis vectors, it is an isometry exactly when the three pairings of the @{term:def:codomain-of-a-map/image} of $w$ with $v$, $f$ and itself agree with $(v,w)=0$, $(f,w)=1$, $(w,w)=2$; and they do:
 $$
 (-w+2v,v)=0,\qquad(-w+2v,f)=-1+2\cdot1=1,\qquad(-w+2v,-w+2v)=2-0+0=2 .
 $$

@@ -1,6 +1,6 @@
 # Miranda–Morrison obstructions {#sec-miranda-morrison}
 
-Let $L$ be a nondegenerate indefinite even integral lattice of rank at least $3$, with @{term:def:discriminant/quadratic-discriminant-form} $A_{L,q}$ from @def:discriminant. Put $V\definedas L_\bQ$, $\widehat{\bZ}\definedas\prod_p\bZ_p$, and $\widehat L\definedas L\tensor_\bZ\widehat{\bZ}$.
+Let $L$ be a nondegenerate indefinite even integral @{term:def:lattice/lattice} of rank at least $3$, with @{term:def:discriminant/quadratic-discriminant-form} $A_{L,q}$ from @def:discriminant. Put $V\definedas L_\bQ$, $\widehat{\bZ}\definedas\prod_p\bZ_p$, and $\widehat L\definedas L\tensor_\bZ\widehat{\bZ}$.
 
 ## Adelic determinant and spinor data
 
@@ -24,7 +24,7 @@ $$
 \sigma_{\mathbb A_f}\colon\Orth(V_{\mathbb A_f})
 \longrightarrow\Gamma_{\mathbb A_f}.
 $$
-Write $\Gamma_\bQ\hookrightarrow\Gamma_{\mathbb A_f}$ for the diagonal image of
+Write $\Gamma_\bQ\hookrightarrow\Gamma_{\mathbb A_f}$ for the diagonal @{term:def:codomain-of-a-map/image} of
 $\Gamma_\bQ:=\theset{\pm1}\times\bQ^\times/(\bQ^\times)^2$.
 :::
 
@@ -35,7 +35,7 @@ $$
 \widetilde\Orth(\widehat L)\definedas
 \ker\qty{\Orth(\widehat L)\longrightarrow\Orth(A_{L,q})}.
 $$
-Define the two subgroups of $\Gamma_{\mathbb A_f}$ by the image factorizations
+Define the two subgroups of $\Gamma_{\mathbb A_f}$ by the @{term:def:abelian-category/image} factorizations
 $$
 \Sigma(L)\hookrightarrow\Gamma_{\mathbb A_f},
 \qquad
@@ -100,7 +100,7 @@ $$
 =
 \pi_{\operatorname{MM}(L)}\qty{\sigma_{\mathbb A_f}(h)},
 $$
-where $\pi_{\operatorname{MM}(L)}$ is the @{term:def:kernel-cokernel/cokernel} morphism of @def:mm-obstruction-group. The value is independent of the choice of $h$.
+where $\pi_{\operatorname{MM}(L)}$ is the @{term:def:kernel-cokernel/cokernel} @{term:def:cells/morphism} of @def:mm-obstruction-group. The value is independent of the choice of $h$.
 
 Moreover, the subgroup $K_L\Sigma^\sharp(L)\hookrightarrow\Sigma(L)$ gives the exact sequence
 $$
@@ -108,13 +108,13 @@ $$
 \twoheadrightarrow\ker\qty{\operatorname{MM}(L)\to g(L)}
 \too1.
 $$
-In particular, the final quotient here is the kernel (@def:kernel-cokernel) of the genus morphism, not $\operatorname{MM}(L)$ in general [@MM09, Ch. VIII, Thm. 5.1].
+In particular, the final quotient here is the @{term:def:kernel-cokernel} of the genus @{term:def:cells/morphism}, not $\operatorname{MM}(L)$ in general [@MM09, Ch. VIII, Thm. 5.1].
 :::
 
 ::: {.proof}
-The local lifting theorem and strong approximation for the spin @{term:def:group/group} give the displayed sequence by [@MM09, Ch. VIII, Thms. 2.3 and 5.1]. Two adelic lifts of $\varphi$ differ by an element of $\widetilde\Orth(\widehat L)$, whose determinant–spinor image belongs to $\Sigma^\sharp(L)$, proving independence of the lift.
+The local lifting theorem and strong approximation for the spin @{term:def:group/group} give the displayed sequence by [@MM09, Ch. VIII, Thms. 2.3 and 5.1]. Two adelic lifts of $\varphi$ differ by an element of $\widetilde\Orth(\widehat L)$, whose determinant–spinor @{term:def:codomain-of-a-map/image} belongs to $\Sigma^\sharp(L)$, proving independence of the lift.
 
-For the final sequence, the kernel of the canonical epimorphism $\operatorname{MM}(L)\to g(L)$ is the image of $\Sigma(L)$ under the cokernel projection. Its kernel on $\Sigma(L)$ is
+For the final sequence, the @{term:def:kernel-cokernel} of the canonical epimorphism $\operatorname{MM}(L)\to g(L)$ is the @{term:def:codomain-of-a-map/image} of $\Sigma(L)$ under the @{term:def:kernel-cokernel/cokernel} projection. Its @{term:def:kernel-cokernel} on $\Sigma(L)$ is
 $$
 \Sigma(L)\cap\qty{\Gamma_\bQ\Sigma^\sharp(L)}
 =
@@ -135,7 +135,7 @@ $$
 
 ::: {.corollary #cor:nikulin-mm-vanishing title="Nikulin's criterion for vanishing obstructions"}
 
-Let $L$ be an even (@def:even-lattice) indefinite (@def:definiteness) integral lattice of rank at least $3$. Write $\ell_p(A_L)$ for the length (@def:coble-discriminant-forms) of its $p$-primary discriminant module and $q_{L,2}$ for its $2$-primary @{term:def:discriminant/quadratic-discriminant-form}. Assume
+Let $L$ be an even (@def:even-lattice) indefinite (@def:definiteness) integral @{term:def:lattice/lattice} of rank at least $3$. Write $\ell_p(A_L)$ for the length (@def:coble-discriminant-forms) of its $p$-primary discriminant module and $q_{L,2}$ for its $2$-primary @{term:def:discriminant/quadratic-discriminant-form}. Assume
 1. $\rank L\geq\ell_p(A_L)+2$ for every odd prime $p$;
 2. if $\rank L=\ell_2(A_L)$, then $q_{L,2}$ has an orthogonal summand isometric to the rank-two form $u$ or $v$ of @thm:2elementary-decomposition.
 

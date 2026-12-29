@@ -25,7 +25,7 @@ For each signature $(p,q)$ with $p,q>0$, there is exactly one odd unimodular iso
 :::
 
 ::: {.proof}
-The formulas for $\latI_{p,q}$ and $\latII_{p,q}$ exhibit unimodular integral lattices of the indicated signature and parity. Their uniqueness is the indefinite unimodular classification of [@Ser73, Ch. V, Thm. 6]. In the even case unimodularity gives $A_{L,q}=0$ by @def:discriminant, hence $\operatorname{Br}(A_{L,q})=0$ by @def:brown-invariant; applying @thm:milgram gives the asserted congruence. The displayed models realize every permitted signature.
+The formulas for $\latI_{p,q}$ and $\latII_{p,q}$ exhibit unimodular integral @{term:def:lattice/lattices} of the indicated signature and parity. Their uniqueness is the indefinite unimodular classification of [@Ser73, Ch. V, Thm. 6]. In the even case unimodularity gives $A_{L,q}=0$ by @def:discriminant, hence $\operatorname{Br}(A_{L,q})=0$ by @def:brown-invariant; applying @thm:milgram gives the asserted congruence. The displayed models realize every permitted signature.
 :::
 
 ## Definite unimodular lattices {#sec-definite-unimodular-classification}
@@ -34,7 +34,7 @@ The formulas for $\latI_{p,q}$ and $\latII_{p,q}$ exhibit unimodular integral la
 For each $n\ge1$, the isometry classes of positive-definite unimodular @term:def:odd-lattice/plural of rank $n$ form the @{term:def:genus/class-set} $\Cl(\latI_{n,0})$ of @def:genus. Positive-definite unimodular @term:def:even-lattice/plural exist exactly when $8\mid n$; in rank $n=8k$ their isometry classes form $\Cl(E_8(-1)^{\perp k})$. The @{term:def:genus/class-numbers} in ranks at most $24$ are recorded in @tbl-unimodular-definite-class-numbers. The odd, even, and total sequences are respectively [OEIS A054911](https://oeis.org/A054911), [OEIS A054909](https://oeis.org/A054909), and [OEIS A005134](https://oeis.org/A005134), in agreement with [@CS10, Table 2.2].
 
 
-The rank-$8$ @term:def:even-lattice is $E_8(-1)$. In rank $16$ the @term:def:even-lattice/plural are $E_8(-1)^{\perp2}$ and $D_{16}^+(-1)$. In rank $24$ the @term:def:even-lattice/plural are the $24$ Niemeier lattices, distinguished by their root lattices, including the rootless Leech lattice [@CS10, Table 2.2; @CS10, Ch. 16, Thm. 4].
+The rank-$8$ @term:def:even-lattice is $E_8(-1)$. In rank $16$ the @term:def:even-lattice/plural are $E_8(-1)^{\perp2}$ and $D_{16}^+(-1)$. In rank $24$ the @term:def:even-lattice/plural are the $24$ Niemeier @{term:def:lattice/lattices}, distinguished by their root @{term:def:lattice/lattices}, including the rootless Leech @{term:def:lattice/lattice} (see [@CS10, Table 2.2; @CS10, Ch. 16, Thm. 4]).
 
 Twisting by $(-1)$ identifies the positive- and negative-definite isometry classes, so the table gives the counts in either @{term:def:definiteness/definite} sign by the @{term:def:sign-twist-equivalence/sign-twist-equivalence} of @def:form-twist.
 :::
@@ -47,8 +47,8 @@ The class-set formulation is that of @def:genus: all positive-definite odd @{ter
 
 For an even positive-definite @{term:def:unimodular/unimodular-lattice} $N$ of rank $24$, let $R(N)$
 be its norm-$2$ @{term:def:root-system-base/root-system}. The $23$ nonempty possibilities below classify
-the rooted Niemeier lattices; $R(N)=\varnothing$ characterizes the Leech
-lattice. In the negative-definite convention of @def:root-lattice, replace
+the rooted Niemeier @{term:def:lattice/lattices}; $R(N)=\varnothing$ characterizes the Leech
+@{term:def:lattice/lattice}. In the negative-definite convention of @def:root-lattice, replace
 $N$ by $N(-1)$ and read the same list as its norm-$(-2)$ @{term:def:root-system-base/root-systems}&#32;
 [@CS10, Ch. 16, Table 16.1].
 
@@ -62,8 +62,8 @@ $N$ by $N(-1)$ and read the same list as its norm-$(-2)$ @{term:def:root-system-
 | $D_{12}^2$ | $D_6A_9^2$ | $D_4A_5^4$ | — |
 
 Juxtaposition denotes an @{term:def:orthogonal-sum} of @{term:def:root-system-base/root-systems}, not a direct-sum
-decomposition of $N$: the roots generate a sublattice of finite index in
-$N$. The Leech lattice is the remaining class and has no roots.
+decomposition of $N$: the roots generate a sublattice of finite @{term:def:index} in
+$N$. The Leech @{term:def:lattice/lattice} is the remaining class and has no roots.
 
 ::: {#tbl-unimodular-definite-class-numbers}
 

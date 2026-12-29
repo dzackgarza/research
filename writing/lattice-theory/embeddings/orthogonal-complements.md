@@ -1,15 +1,15 @@
 # Orthogonal complements of lattice embeddings {#sec-lattice-orthogonal-complements}
 
-All lattices in this section have symmetric pairing.
+All @{term:def:lattice/lattices} in this section have symmetric pairing.
 
-For $\iota_v\colon\generators{v}_{\bZ}\injects L$, write $\kappa_v\colon v^{\perp_L}\injects L$ for its right orthogonal-complement kernel.
+For $\iota_v\colon\generators{v}_{\bZ}\injects L$, write $\kappa_v\colon v^{\perp_L}\injects L$ for its right orthogonal-complement @{term:def:kernel-cokernel}.
 When $v$ is isotropic, $v^{\perp_L}$ is degenerate with nondegenerate reduction $\qty{v^{\perp_L}}^{\mathrm{nd}}$.
 
 ::: {.proposition #prop:primitive-isotropic-complement title="Primitive isotropic complements"}
 
-Let $L$ be a @{term:def:polarization/nondegenerate} integral lattice and let $v\in L^{\mathrm{prim}}[0]$.
+Let $L$ be a @{term:def:polarization/nondegenerate} integral @{term:def:lattice/lattice} and let $v\in L^{\mathrm{prim}}[0]$.
 Isotropy gives a unique monomorphism $\lambda_v\colon\generators{v}_{\bZ}\injects v^{\perp_L}$ with $\kappa_v\circ\lambda_v=\iota_v$.
-For the @{term:def:two-witnesses} monomorphism $\rho_v\colon\radic(v^{\perp_L})\injects v^{\perp_L}$, there is a unique isomorphism (@def:isomorphism-of-objects)
+For the @{term:def:two-witnesses} monomorphism $\rho_v\colon\radic(v^{\perp_L})\injects v^{\perp_L}$, there is a unique @{term:def:isomorphism-of-objects/isomorphism}
 $\bar{\lambda}_v\colon\generators{v}_{\bZ}\isoto\radic(v^{\perp_L})$ with $\rho_v\circ\bar{\lambda}_v=\lambda_v$.
 Consequently
 $$
@@ -23,11 +23,11 @@ v^{\perp_L}
 \too
 0
 $$
-is exact in $\mathbb Z$-modules and its quotient carries the induced integral bilinear form. In $\mathbf{BilMod}_{\mathbb Z}$ the corresponding kernel–cokernel sequence uses $(\mathbb Z v,0,0)$ as its first object and the identity on the value module $\mathbb Z$ for the quotient map; a zero-pairing lattice with value module $\mathbb Z$ is a different object.
+is exact in $\mathbb Z$-modules and its quotient carries the induced integral bilinear form. In $\mathbf{BilMod}_{\mathbb Z}$ the corresponding @{term:def:kernel-cokernel}–@{term:def:kernel-cokernel/cokernel} sequence uses $(\mathbb Z v,0,0)$ as its first object and the identity on the value module $\mathbb Z$ for the quotient map; a zero-pairing @{term:def:lattice/lattice} with value module $\mathbb Z$ is a different object.
 :::
 
 ::: {.proof}
-Flat @{term:def:module-base-change/base-change} along $\bZ\to\bQ$ sends the @{term:def:kernel-cokernel} defining $v^{\perp_L}$ to the kernel defining $v^{\perp_{L_\bQ}}$.
+Flat @{term:def:module-base-change/base-change} along $\bZ\to\bQ$ sends the @{term:def:kernel-cokernel} defining $v^{\perp_L}$ to the @{term:def:kernel-cokernel} defining $v^{\perp_{L_\bQ}}$.
 Nondegeneracy of $L_\bQ$ and isotropy of $v$ give $\radic\qty{v^{\perp_{L_\bQ}}}=\bQ v$.
 Primitivity of $\iota_v$ gives the Cartesian square
 
@@ -38,8 +38,8 @@ L \arrow[d,hook] \\
 L_\bQ .
 \end{tikzcd}
 
-Hence $\radic(v^{\perp_L})$ is the @{term:def:pullback-square} of $\bQ v\injects v^{\perp_{L_\bQ}}$ along $v^{\perp_L}\injects v^{\perp_{L_\bQ}}$, so $\bar{\lambda}_v$ is an isomorphism.
-The form descends because $\mathbb Z v$ pairs to zero in both arguments. With value module $\mathbb Z$ retained, @prop:bilmod-cokernels gives its categorical quotient by $(\mathbb Z v,0,0)$, whose module is the displayed nondegenerate reduction. Its kernel is that same zero-value object.
+Hence $\radic(v^{\perp_L})$ is the @{term:def:pullback-square} of $\bQ v\injects v^{\perp_{L_\bQ}}$ along $v^{\perp_L}\injects v^{\perp_{L_\bQ}}$, so $\bar{\lambda}_v$ is an @{term:def:isomorphism-of-objects/isomorphism}.
+The form descends because $\mathbb Z v$ pairs to zero in both arguments. With value module $\mathbb Z$ retained, @prop:bilmod-cokernels gives its categorical quotient by $(\mathbb Z v,0,0)$, whose module is the displayed nondegenerate reduction. Its @{term:def:kernel-cokernel} is that same zero-value object.
 :::
 
 ::: {.proposition #prop:isotropic-complement-embedding title="Splitting an isotropic orthogonal complement"}
@@ -79,7 +79,7 @@ is an embedding in $\mathbf{Lat}_{\bZ}$.
 
 ::: {.proposition #prop:discriminant-orthogonal-sum title="Discriminants of orthogonal sums"}
 
-Let $L_1,\dots,L_n$ be integral lattices with $n\geq1$, and set $L\definedas L_1\perp\cdots\perp L_n$.
+Let $L_1,\dots,L_n$ be integral @{term:def:lattice/lattices} with $n\geq1$, and set $L\definedas L_1\perp\cdots\perp L_n$.
 Let $N_b$ denote the @{term:def:lattice-level/bilinear-denominator} of @def:discriminant, and set
 $$
 N\definedas\operatorname{lcm}_{1\leq i\leq n}N_b(L_i),
@@ -144,7 +144,7 @@ Hence $N_q(L)=\operatorname{lcm}_{1\leq i\leq n}N_q(L_i)$, and the quadratic dis
 
 ## Isotropic reduction and the cusp quotient {#sec-isotropic-reduction}
 
-A primitive totally isotropic sublattice $P\leq L$ determines the cusp lattice $Q=P^{\perp_L}/P$.
+A @{term:def:saturation/primitive} totally isotropic sublattice $P\leq L$ determines the cusp @{term:def:lattice/lattice} $Q=P^{\perp_L}/P$.
 
 ::: {.notation #not:isotropic-reduction-setup title="The data of an isotropic reduction" defines="data of an isotropic reduction; v|$V$; w|$W$; m|$M$; q|$Q$; n|$N$; n-v|$N_V$; d-p|$D(P)$; h|$H$"}
 
@@ -160,7 +160,7 @@ M\definedas P^{\perp_L}=L\cap W,
 Q\definedas M/P .
 $$
 Because $V$ is totally isotropic one has $V\subseteq W$, and because both are $\bQ$-subspaces of $L_{\bQ}$ the sublattices $P=L\cap V$ and $M=L\cap W$ are @{term:def:saturation/saturated} in $L$.
-Primitivity of $P$ is exactly the statement $L\cap V=P$, so $P\subseteq M$ and $Q$ is a lattice.
+Primitivity of $P$ is exactly the statement $L\cap V=P$, so $P\subseteq M$ and $Q$ is a @{term:def:lattice/lattice}.
 Write $N\definedas L^{\#}$ for the metric dual of @def:metric-dual and set
 $$
 N_V\definedas N\cap V,
@@ -176,7 +176,7 @@ $$
 D(P)^{\perp}/D(P)=H/(L+N_V).
 $$
 
-The subgroup $D(P)$ is the image of $N_V$ in $A_L=N/L$, so it is the subquotient
+The subgroup $D(P)$ is the @{term:def:codomain-of-a-map/image} of $N_V$ in $A_L=N/L$, so it is the subquotient
 $$
 D(P)=\frac{N_V+L}{L}\cong\frac{N_V}{N_V\cap L}=\frac{N_V}{P},
 \qquad
@@ -189,7 +189,7 @@ The subgroup is determined by $V$ alone, and it is totally isotropic: every clas
 
 ::: {.lemma #lem:isotropic-reduction-pairing title="The pairing of the isotropic subspace with $L/M$, and the metric dual it computes"}
 
-With the data of @not:isotropic-reduction-setup, the pairing with $L$ induces an isomorphism (@def:isomorphism-of-objects) of $\bQ$-vector spaces
+With the data of @not:isotropic-reduction-setup, the pairing with $L$ induces an @{term:def:isomorphism-of-objects/isomorphism} of $\bQ$-vector spaces
 $$
 \theta\colon
 V\isoto\Hom_{\bZ\text{-}\mathbf{Mod}}(L/M,\bQ),
@@ -203,10 +203,10 @@ and the composite $V\too\Hom_{\bZ\text{-}\mathbf{Mod}}(L/M,\bQ)\too\Hom_{\bZ\tex
 
 For $v\in V\subseteq W$ one has $\beta_{L_{\bQ}}(v,M)=0$, so $\theta(v)$ is defined on classes and $\theta$ is $\bQ$-linear.
 If $\theta(v)=0$ then $v$ pairs trivially with $L$, hence with $L_{\bQ}$, so $v=0$ by nondegeneracy of $L_{\bQ}$; thus $\theta$ is @{term:def:injective-map/injective}.
-Both sides have rank $r$, so $\theta$ is an isomorphism.
+Both sides have rank $r$, so $\theta$ is an @{term:def:isomorphism-of-objects/isomorphism}.
 
-The coefficient morphism $\bQ\too\bQ/\bZ$ is surjective and $L/M$ is @{term:def:free-module/free} of rank $r$ by @prop:primitive-characterization, so a functional $L/M\too\bQ/\bZ$ lifts along a @{term:def:based-module} of $L/M$ to a functional $L/M\too\bQ$; the composite is therefore surjective.
-Its kernel consists of those $v\in V$ with $\beta_{L_{\bQ}}(v,L)\subseteq\bZ$, that is of $N\cap V=N_V$.
+The coefficient @{term:def:cells/morphism} $\bQ\too\bQ/\bZ$ is surjective and $L/M$ is @{term:def:free-module/free} of rank $r$ by @prop:primitive-characterization, so a functional $L/M\too\bQ/\bZ$ lifts along a @{term:def:based-module} of $L/M$ to a functional $L/M\too\bQ$; the composite is therefore surjective.
+Its @{term:def:kernel-cokernel} consists of those $v\in V$ with $\beta_{L_{\bQ}}(v,L)\subseteq\bZ$, that is of $N\cap V=N_V$.
 :::
 
 ::: {.lemma #lem:isotropic-reduction-extension title="Dual extension along the isotropic subspace, and choice independence"}
@@ -295,8 +295,8 @@ $$
 \Psi(a)=\beta(a,\cdot)|_D,
 $$
 is additive, and its @{term:def:kernel-cokernel} is $D^{\perp}$ by the definition of $D^{\perp}$; write $\Phi\colon A/D^{\perp}\to\Hom(D,\bQ/\bZ)$ for the induced map on the quotient, which is therefore well defined and @{term:def:injective-map/injective}.
-For surjectivity, let $\lambda\colon D\too\bQ/\bZ$ be a homomorphism; since $\bQ/\bZ$ is a divisible group, $\lambda$ extends to a homomorphism $\Lambda\colon A\too\bQ/\bZ$, and nondegeneracy of $\beta$ on the finite group $A$ provides $a\in A$ with $\Lambda=\beta(a,\cdot)$, that is $\Phi(\bar a)=\lambda$.
-Hence $\Phi$ is an isomorphism and $\cardinality{A/D^{\perp}}=\cardinality{D^{\vee}}=\cardinality{D}$.
+For surjectivity, let $\lambda\colon D\too\bQ/\bZ$ be a homomorphism; since $\bQ/\bZ$ is a divisible @{term:def:group/group}, $\lambda$ extends to a homomorphism $\Lambda\colon A\too\bQ/\bZ$, and nondegeneracy of $\beta$ on the finite @{term:def:group/group} $A$ provides $a\in A$ with $\Lambda=\beta(a,\cdot)$, that is $\Phi(\bar a)=\lambda$.
+Hence $\Phi$ is an @{term:def:isomorphism-of-objects/isomorphism} and $\cardinality{A/D^{\perp}}=\cardinality{D^{\vee}}=\cardinality{D}$.
 
 Since $D\subseteq D^{\perp}$, the quotient $D^{\perp}/D$ is defined and
 $$
@@ -317,7 +317,7 @@ A_Q\longrightarrow D(P)^{\perp}/D(P),
 \qquad
 [y]\longmapsto[\tilde y+u]+D(P),
 $$
-with $\tilde y\in W$ any lift of $y$ and $u\in V$ the correction of @lem:isotropic-reduction-extension, is well defined and additive, hence a morphism of finite abelian @{term:def:group/groups}.
+with $\tilde y\in W$ any lift of $y$ and $u\in V$ the correction of @lem:isotropic-reduction-extension, is well defined and additive, hence a @{term:def:cells/morphism} of finite abelian @{term:def:group/groups}.
 It is an @{term:def:isomorphism-of-objects/isomorphism}, and it preserves both forms:
 $$
 \beta_{A_Q}(y,y')=\beta_{A_L}\qty(\varphi_P(y),\varphi_P(y'))
@@ -372,7 +372,7 @@ Hence $\ell\in P^{\perp_L}=M$, and $y=[\tilde y]=[\ell]\in M/P=Q$, that is $y=0$
 
 *Surjectivity.* The @{term:def:codomain-of-a-map/target} has $\cardinality{D(P)^{\perp}/D(P)}=\cardinality{A_L}/\cardinality{D(P)}^2$ by @lem:isotropic-subgroup-quotient-order, applied to the @{term:def:polarization/nondegenerate} form of $A_L$ of @prop:discriminant-nondegenerate and the isotropic subgroup $D(P)$ of @not:isotropic-reduction-setup.
 With $\cardinality{D(P)}=[N_V:P]$ and @lem:isotropic-reduction-index this equals $\cardinality{A_Q}$.
-An @{term:def:injective-map/injective} morphism between finite groups of the same order is bijective.
+An @{term:def:injective-map/injective} @{term:def:cells/morphism} between finite @{term:def:group/groups} of the same order is bijective.
 
 *The bilinear form.* Write $\hat y=\tilde y+u$ and $\hat y'=\tilde y'+u'$ as above, so $\hat y-\tilde y\in V$ and $\hat y'-\tilde y'\in V$.
 Here $u,u'\in V=W^{\perp_{L_{\bQ}}}$, so $\beta_{L_{\bQ}}(\tilde y,u')=0$ and $\beta_{L_{\bQ}}(u,\tilde y')=0$; and $V$ is totally isotropic, so $\beta_{L_{\bQ}}(u,u')=0$.
@@ -388,7 +388,7 @@ Since $\hat y-\tilde y\in V$ is isotropic and orthogonal to $\tilde y$, one has 
 Hence $q_{A_L}(\varphi_P(y))=\hat y^2\bmod2\bZ=y^2\bmod2\bZ=q_{A_Q}(y)$.
 
 *Naturality.* Let $g\in\Orth(L)$ and let $\hat y\in H$ represent $\varphi_P(y)$. Then $g\hat y\in L^{\#}$, and $g\hat y-g\tilde y=gu\in gV$, while $g\tilde y\in gW$ lifts $\bar g_Q y$; by the choice independence of @lem:isotropic-reduction-extension the class of $g\hat y$ is $\varphi_{gP}(\bar g_Qy)$.
-Its image modulo $D(gP)$ is $\rho_L(g)\qty(\hat y+D(P))$, because $g$ preserves $N$ and carries $V=P_{\bQ}$ to $(gP)_{\bQ}$, so $g(N_V)=L^{\#}\cap(gP)_{\bQ}$ and $\rho_L(g)D(P)=D(gP)$.
+Its @{term:def:codomain-of-a-map/image} modulo $D(gP)$ is $\rho_L(g)\qty(\hat y+D(P))$, because $g$ preserves $N$ and carries $V=P_{\bQ}$ to $(gP)_{\bQ}$, so $g(N_V)=L^{\#}\cap(gP)_{\bQ}$ and $\rho_L(g)D(P)=D(gP)$.
 The commutativity of the square follows, and restricting to $g\in\Stab_{\Orth(L)}(P)$ gives the @{term:def:group-orbit/stabilizer} statement.
 :::
 
@@ -410,14 +410,14 @@ Then:
    \bar g_Q=\varphi_P^{-1}\circ\bar g_D\circ\varphi_P,
    $$
    so $\Stab_{\Orth(L)}(P)\too\Orth(A_Q)$ has the same @{term:def:kernel-cokernel} as $\Stab_{\Orth(L)}(P)\too\Aut(D(P)^{\perp}/D(P))$, namely $\Stab_{\Orth(L)}(P)\cap\rho_L^{-1}(C)$;
-3. the kernel of $\Stab_{\Orth(L)}(P)\too\Orth(A_Q)$ contains $\Stab_{\Orth(L)}(P)\cap\widetilde\Orth(L)$, where $\widetilde\Orth(L)=\ker\rho_L$ is the @{term:def:mm-integral-spinor-data} of @def:discriminant-rep; so the map of item 2 is @{term:def:injective-map/injective} exactly when $\Stab_{\Orth(L)}(P)\cap\rho_L^{-1}(C)=1$, and it is not injective when $\Stab_{\Orth(L)}(P)\cap\widetilde\Orth(L)\neq1$.
+3. the @{term:def:kernel-cokernel} of $\Stab_{\Orth(L)}(P)\too\Orth(A_Q)$ contains $\Stab_{\Orth(L)}(P)\cap\widetilde\Orth(L)$, where $\widetilde\Orth(L)=\ker\rho_L$ is the @{term:def:mm-integral-spinor-data} of @def:discriminant-rep; so the map of item 2 is @{term:def:injective-map/injective} exactly when $\Stab_{\Orth(L)}(P)\cap\rho_L^{-1}(C)=1$, and it is not injective when $\Stab_{\Orth(L)}(P)\cap\widetilde\Orth(L)\neq1$.
 :::
 
 ::: {.proof}
 
 For item 1, naturality in @thm:isotropic-reduction-discriminant gives $\rho_L(g)D(P)=D(gP)=D(P)$ whenever $gP=P$.
-For item 2, the commuting square of @thm:isotropic-reduction-discriminant states $\bar g_D\circ\varphi_P=\varphi_{gP}\circ\bar g_Q$; when $g\in\Stab_{\Orth(L)}(P)$ one has $gP=P$ and $gQ=Q$, so it reads $\bar g_D\circ\varphi_P=\varphi_P\circ\bar g_Q$, that is the displayed formula, and composing with $\varphi_P$ identifies the two kernels.
-For item 3, the kernel of $\Stab_{\Orth(L)}(P)\too\Orth(A_Q)$ is $\Stab_{\Orth(L)}(P)\cap\rho_L^{-1}(C)$ by item 2, and it contains $\Stab_{\Orth(L)}(P)\cap\widetilde\Orth(L)$, where $\widetilde\Orth(L)=\ker\rho_L$ is the @{term:def:mm-integral-spinor-data} of @def:discriminant-rep: those isometries act trivially on $A_L$, hence on every subgroup and subquotient of it, and hence on $A_Q$ by item 2.
+For item 2, the commuting square of @thm:isotropic-reduction-discriminant states $\bar g_D\circ\varphi_P=\varphi_{gP}\circ\bar g_Q$; when $g\in\Stab_{\Orth(L)}(P)$ one has $gP=P$ and $gQ=Q$, so it reads $\bar g_D\circ\varphi_P=\varphi_P\circ\bar g_Q$, that is the displayed formula, and composing with $\varphi_P$ identifies the two @{term:def:kernel-cokernel/kernels}.
+For item 3, the @{term:def:kernel-cokernel} of $\Stab_{\Orth(L)}(P)\too\Orth(A_Q)$ is $\Stab_{\Orth(L)}(P)\cap\rho_L^{-1}(C)$ by item 2, and it contains $\Stab_{\Orth(L)}(P)\cap\widetilde\Orth(L)$, where $\widetilde\Orth(L)=\ker\rho_L$ is the @{term:def:mm-integral-spinor-data} of @def:discriminant-rep: those isometries act trivially on $A_L$, hence on every subgroup and subquotient of it, and hence on $A_Q$ by item 2.
 So the action in item 2 is faithful exactly when $\Stab_{\Orth(L)}(P)\cap\rho_L^{-1}(C)=1$, and in particular it fails to be faithful whenever $\Stab_{\Orth(L)}(P)\cap\widetilde\Orth(L)\neq1$.
 :::
 
@@ -436,6 +436,6 @@ $$
 Here $r=1$ and $V=\bQ v$ in @not:isotropic-reduction-setup.
 An element $tv$ with $t\in\bQ$ lies in $N=L^{\#}$ exactly when $t\,\beta_L(v,x)\in\bZ$ for every $x\in L$.
 By @def:lattice-divisibility the values $\beta_L(v,x)$ for $x\in L$ form the ideal $\divisibility_L(v)\bZ$, so the condition is $t\,\divisibility_L(v)\in\bZ$, and $N_V=N\cap V=\bZ\,v/\divisibility_L(v)$.
-Hence $[N_V:P]=\divisibility_L(v)$, and $D(P)$, the image of $N_V$ in $A_L$, is the cyclic @{term:def:group/group} $\generators{c}$.
+Hence $[N_V:P]=\divisibility_L(v)$, and $D(P)$, the @{term:def:codomain-of-a-map/image} of $N_V$ in $A_L$, is the cyclic @{term:def:group/group} $\generators{c}$.
 Since $M=P^{\perp_L}=v^{\perp_L}$ and $Q=M/P=v^{\perp_L}/v$, the isometry is @thm:isotropic-reduction-discriminant.
 :::

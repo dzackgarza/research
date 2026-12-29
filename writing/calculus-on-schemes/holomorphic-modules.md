@@ -3,7 +3,7 @@
 The scheme $X$, its complexification $X_{\mathbb C}$ and the sheaves $\mathcal O_{X_{\mathbb C}}$, $\mathcal O^h_{X_{\mathbb C}}$ are as in @conv:calculus-complex-setting.
 
 ::: {.definition #def:calculus-holomorphic-module title="Holomorphic modules and sections" defines="holomorphic structure on a complex $\mathcal O_X$-module; holomorphic-o-x-module|holomorphic $\mathcal O_X$-module; holomorphic section; e-h|$E^h$; bar-partial-e|$\bar\partial_E$; holomorphic-structure-on-e|holomorphic structure on $E$; sheaf-of-holomorphic-sections-of-e|sheaf of holomorphic sections of $E$"}
-Let $(X,J_X)$ be an almost complex scheme and let $(E,J_E)$ be a complex $\mathcal O_X$-module (@def:calculus-module-complex-structure). A @{term:def:calculus-holomorphic-module/holomorphic-structure-on-e} is a $\mathbb C$-linear morphism of sheaves between $\mathcal O_{X_{\mathbb C}}$-modules
+Let $(X,J_X)$ be an almost complex scheme and let $(E,J_E)$ be a complex $\mathcal O_X$-module (@def:calculus-module-complex-structure). A @{term:def:calculus-holomorphic-module/holomorphic-structure-on-e} is a $\mathbb C$-linear @{term:def:cells/morphism} of sheaves between $\mathcal O_{X_{\mathbb C}}$-modules
 $$
 \bar\partial_E\colon E_J\to\Omega^{0,1}_{X_{\mathbb C}}(E_J):=\Omega^{0,1}_{X_{\mathbb C}}\otimes_{\mathcal O_{X_{\mathbb C}}}E_J
 $$
@@ -60,7 +60,7 @@ For complex connections the second condition alone is the condition of [@Huy05, 
 :::
 
 ::: {.definition #def:calculus-holomorphic-connection title="Holomorphic connections" defines="holomorphic connection; partial-e|$\partial_E$"}
-Let $(E,J_E,\bar\partial_E)$ be a holomorphic $\mathcal O_X$-module (@def:calculus-holomorphic-module) over an almost complex scheme $(X,J_X)$. A @{term:def:calculus-holomorphic-connection} on $E$ is a $\mathbb C$-linear morphism of sheaves between $\mathcal O^h_{X_{\mathbb C}}$-modules
+Let $(E,J_E,\bar\partial_E)$ be a holomorphic $\mathcal O_X$-module (@def:calculus-holomorphic-module) over an almost complex scheme $(X,J_X)$. A @{term:def:calculus-holomorphic-connection} on $E$ is a $\mathbb C$-linear @{term:def:cells/morphism} of sheaves between $\mathcal O^h_{X_{\mathbb C}}$-modules
 $$
 \partial_E\colon E^h\to\Omega^{1,0}_{X_{\mathbb C}}(E^h):=\Omega^{1,0}_{X_{\mathbb C}}\otimes_{\mathcal O^h_{X_{\mathbb C}}}E^h
 $$
@@ -72,7 +72,7 @@ We write this as a tuple $(E,J_E,\partial_E,\bar\partial_E)$.
 :::
 
 ::: {.remark #rmk:calculus-holomorphic-and-smooth-connections title="Holomorphic connections and $C^\infty_X$ connections"}
-Given a holomorphic $\mathcal O_X$-module with connection $(E,J_E,\bar\partial_E,\partial_E)$ (@def:calculus-holomorphic-connection), one can construct a $C^\infty_X$ connection (@def:calculus-connection) on $E$ by setting $\nabla:=\partial_E\oplus\bar\partial_E$. Here $\partial_E$ is extended to $\mathcal O_{X_{\mathbb C}}\otimes_{\mathcal O^h_{X_{\mathbb C}}}E^h$ by $\partial_E(f\otimes s):=\partial(f)\otimes s+f.\partial_E(s)$, and $\nabla$ is defined on $E_J$ when the multiplication $\mathcal O_{X_{\mathbb C}}\otimes_{\mathcal O^h_{X_{\mathbb C}}}E^h\to E_J$ is an isomorphism (@def:isomorphism-of-objects). For a complex vector bundle on a complex manifold it is one [@Huy05, Theorem 2.6.26].
+Given a holomorphic $\mathcal O_X$-module with connection $(E,J_E,\bar\partial_E,\partial_E)$ (@def:calculus-holomorphic-connection), one can construct a $C^\infty_X$ connection (@def:calculus-connection) on $E$ by setting $\nabla:=\partial_E\oplus\bar\partial_E$. Here $\partial_E$ is extended to $\mathcal O_{X_{\mathbb C}}\otimes_{\mathcal O^h_{X_{\mathbb C}}}E^h$ by $\partial_E(f\otimes s):=\partial(f)\otimes s+f.\partial_E(s)$, and $\nabla$ is defined on $E_J$ when the multiplication $\mathcal O_{X_{\mathbb C}}\otimes_{\mathcal O^h_{X_{\mathbb C}}}E^h\to E_J$ is an @{term:def:isomorphism-of-objects/isomorphism}. For a complex vector bundle on a complex manifold it is one [@Huy05, Theorem 2.6.26].
 
 Suppose $X$ is as in @conv:calculus-complex-setting, $J_X$ is integrable, and $E_J$ is finite locally free. The subcase of [@Huy05, Definition 4.2.17] is characterized by
 $$
@@ -90,5 +90,5 @@ Let $(E,J_E,\bar\partial_E)$ be a holomorphic $\mathcal O_X$-module (@def:calcul
 $$
 \mathcal O_{X_{\mathbb C}}\otimes_{\mathcal O^h_{X_{\mathbb C}}}E^h\to E_J
 $$
-an isomorphism? It is one for a finite locally free $E_J$ on a complex manifold [@Huy05, Theorem 2.6.26]. The construction $\nabla:=\partial_E\oplus\bar\partial_E$ of @rmk:calculus-holomorphic-and-smooth-connections uses it. What is the criterion for a quasicoherent $E_J$ that is not finite locally free? [research#884](https://github.com/dzackgarza/research/issues/884).
+an @{term:def:isomorphism-of-objects/isomorphism}? It is one for a finite locally free $E_J$ on a complex manifold [@Huy05, Theorem 2.6.26]. The construction $\nabla:=\partial_E\oplus\bar\partial_E$ of @rmk:calculus-holomorphic-and-smooth-connections uses it. What is the criterion for a quasicoherent $E_J$ that is not finite locally free? [research#884](https://github.com/dzackgarza/research/issues/884).
 :::

@@ -6,8 +6,8 @@ Write $d^C_n\colon C_n\to C_{n-1}$ for the differentials of $C$.
 
 ## The category of chain complexes {#sec-chain-complex-category}
 
-The object $C_n$ is the domain of $d^C_n$ and the codomain of $d^C_{n+1}$, so the differentials determine the objects.
-A @{term:def:chain-complexes} is therefore the same datum as a family of morphisms $(d_n)_{n\in\bZ}$ of $\mca$ in which the codomain of $d_{n+1}$ is the domain of $d_n$ and every composite $d_nd_{n+1}$ vanishes.
+The object $C_n$ is the @{term:def:codomain-of-a-map/domain} of $d^C_n$ and the codomain of $d^C_{n+1}$, so the differentials determine the objects.
+A @{term:def:chain-complexes} is therefore the same datum as a family of @{term:def:cells/morphisms} $(d_n)_{n\in\bZ}$ of $\mca$ in which the codomain of $d_{n+1}$ is the @{term:def:codomain-of-a-map/domain} of $d_n$ and every composite $d_nd_{n+1}$ vanishes.
 
 An additive functor $F\colon\mca\to\mathcal B$ induces $\mathbf{Ch}(F)\colon\mathbf{Ch}(\mca)\to\mathbf{Ch}(\mathcal B)$ with $\mathbf{Ch}(F)(C)_n=F(C_n)$ and differentials $F(d^C_n)$, and this assignment respects composition of additive functors.
 
@@ -27,8 +27,8 @@ is exact in $\mca$ [@Wei94, Thm. 1.2.3, Ex. 1.2.4].
 ::: {.proof}
 
 This is [@Wei94, Thm. 1.2.3 and Ex. 1.2.4].
-Kernels (@def:kernel-cokernel) and @{term:def:kernel-cokernel/cokernels} of a @{term:def:chain-complexes/chain-map} are taken in each @{term:def:graded-object/degree} with the restricted differentials, which are well defined because $f$ intertwines them, and $\operatorname{Coim}\to\operatorname{Im}$ is degreewise the isomorphism (@def:isomorphism-of-objects) of the abelian base (@def:abelian-category) and hence, by the degreewise criterion for a @{term:def:chain-complexes/chain-map} to be an isomorphism, one of complexes.
-Since kernels and cokernels are degreewise, monic, epic and exactness are checked in each degree, which is the second assertion.
+@{term:def:kernel-cokernel/initial-kernels} and @{term:def:kernel-cokernel/cokernels} of a @{term:def:chain-complexes/chain-map} are taken in each @{term:def:graded-object/degree} with the restricted differentials, which are well defined because $f$ intertwines them, and $\operatorname{Coim}\to\operatorname{Im}$ is degreewise the @{term:def:isomorphism-of-objects/isomorphism} of the abelian base (@def:abelian-category) and hence, by the degreewise criterion for a @{term:def:chain-complexes/chain-map} to be an @{term:def:isomorphism-of-objects/isomorphism}, one of complexes.
+Since @{term:def:kernel-cokernel/kernels} and @{term:def:kernel-cokernel/cokernels} are degreewise, monic, epic and exactness are checked in each degree, which is the second assertion.
 :::
 
 ## Homology and exactness {#sec-homology-and-exactness}
@@ -76,7 +76,7 @@ $$
 0\to A\xrightarrow{\,f\,}B\xrightarrow{\,g\,}C\to0
 $$
 be a @{term:def:exact-complex/short-exact-sequence} in $\mathbf{Ch}(\mca)$.
-There are natural connecting morphisms $\del\colon H_n(C)\to H_{n-1}(A)$ for which
+There are natural connecting @{term:def:cells/morphisms} $\del\colon H_n(C)\to H_{n-1}(A)$ for which
 $$
 \cdots\too H_n(A)\xrightarrow{\,H_n(f)\,}H_n(B)\xrightarrow{\,H_n(g)\,}H_n(C)
 \xrightarrow{\ \del\ }H_{n-1}(A)\too\cdots
@@ -97,9 +97,9 @@ Z_{n-1}(B) \arrow[r] &
 Z_{n-1}(C) & {}
 \end{tikzcd}
 
-The top row is right exact, and the bottom row becomes left exact after inserting $0\to Z_{n-1}(A)$; neither is asserted short exact. To check the top middle term for modules, if $b$ maps to a boundary $d_Cc'$, lift $c'$ to $b'$ and replace $b$ by $b-d_Bb'$; it then lies in the image of $A_n$. Surjectivity at the final top term follows from degreewise surjectivity. The bottom assertion follows from left exactness of kernels applied to the degreewise exact sequence. These statements and the snake-lemma diagram hold in any abelian category, as in [@Wei94, proof of Thm. 1.3.1, pp. 13–14].
+The top row is right exact, and the bottom row becomes left exact after inserting $0\to Z_{n-1}(A)$; neither is asserted short exact. To check the top middle term for modules, if $b$ maps to a boundary $d_Cc'$, lift $c'$ to $b'$ and replace $b$ by $b-d_Bb'$; it then lies in the @{term:def:abelian-category/image} of $A_n$. Surjectivity at the final top term follows from degreewise surjectivity. The bottom assertion follows from left exactness of @{term:def:kernel-cokernel/kernels} applied to the degreewise exact sequence. These statements and the snake-lemma diagram hold in any abelian category, as in [@Wei94, proof of Thm. 1.3.1, pp. 13–14].
 
-The vertical kernels are $H_n(A),H_n(B),H_n(C)$ and their cokernels are $H_{n-1}(A),H_{n-1}(B),H_{n-1}(C)$. The snake lemma in its right-exact-top/left-exact-bottom form gives those six terms. For modules the connecting map sends a cycle $c$ to the class of $a$ with $f(a)=d_Bb$, where $g(b)=c$; different choices change $a$ by a boundary. Applying the construction in each degree gives the full long exact sequence, with naturality inherited from the snake lemma.
+The vertical @{term:def:kernel-cokernel/kernels} are $H_n(A),H_n(B),H_n(C)$ and their @{term:def:kernel-cokernel/cokernels} are $H_{n-1}(A),H_{n-1}(B),H_{n-1}(C)$. The snake lemma in its right-exact-top/left-exact-bottom form gives those six terms. For modules the connecting map sends a cycle $c$ to the class of $a$ with $f(a)=d_Bb$, where $g(b)=c$; different choices change $a$ by a boundary. Applying the construction in each degree gives the full long exact sequence, with naturality inherited from the snake lemma.
 :::
 
 ::: {.definition #def:chain-homotopy-equivalence title="Chain homotopies and chain equivalences" defines="chain homotopy; chain homotopy equivalence; chain equivalence; contractible complex; contractible"}
@@ -125,7 +125,7 @@ $$
 0\to\ZZ/2\xrightarrow{\,1\mapsto2\,}\ZZ/4
  \xrightarrow{\ \mathrm{mod}\,2\ }\ZZ/2\to0
 $$
-is acyclic. A contracting homotopy would give a section of its final quotient map, but every homomorphism $\ZZ/2\to\ZZ/4$ has image in $\{0,2\}$ and composes with that quotient to zero. Therefore its map to the zero complex is a quasi-isomorphism but not a chain equivalence. The two-term complex $\ZZ/4\xrightarrow{2}\ZZ/4$ is not acyclic: it has $\ZZ/2$ homology at both ends.
+is acyclic. A contracting homotopy would give a section of its final quotient map, but every homomorphism $\ZZ/2\to\ZZ/4$ has @{term:def:abelian-category/image} in $\{0,2\}$ and composes with that quotient to zero. Therefore its map to the zero complex is a quasi-isomorphism but not a chain equivalence. The two-term complex $\ZZ/4\xrightarrow{2}\ZZ/4$ is not acyclic: it has $\ZZ/2$ homology at both ends.
 :::
 
 ## Translation, truncation, and the mapping cone {#sec-translation-cone}
@@ -133,7 +133,7 @@ is acyclic. A contracting homotopy would give a section of its final quotient ma
 ::: {.definition #def:translation title="Translation" defines="$p$th translate; c-p|$C[p]$"}
 
 For $p\in\bZ$ the @{term:def:translation} $C[p]$ of $C$ has $C[p]_n=C_{n+p}$ with differential $(-1)^pd^C$.
-Setting $f[p]_n=f_{n+p}$ on @{term:def:chain-complexes/chain-maps} makes $[p]$ an isomorphism (@def:isomorphism-of-objects) of categories $\mathbf{Ch}(\mca)\to\mathbf{Ch}(\mca)$ with inverse $[-p]$, and
+Setting $f[p]_n=f_{n+p}$ on @{term:def:chain-complexes/chain-maps} makes $[p]$ an @{term:def:isomorphism-of-objects/isomorphism} of categories $\mathbf{Ch}(\mca)\to\mathbf{Ch}(\mca)$ with inverse $[-p]$, and
 $$
 H_n(C[p])=H_{n+p}(C)
 $$
@@ -193,7 +193,7 @@ $$
 \qquad
 \tau(x\tensor_R y)=(-1)^{pq}\,y\tensor_R x,
 $$
-@{term:def:commutative-diagram/commutes} with the two differentials and is an isomorphism (@def:isomorphism-of-objects) of complexes; it is the symmetry of @def:braided-symmetric for this tensor product.
+@{term:def:commutative-diagram/commutes} with the two differentials and is an @{term:def:isomorphism-of-objects/isomorphism} of complexes; it is the symmetry of @def:braided-symmetric for this tensor product.
 :::
 
 ::: {.definition #def:value-complex title="Value complexes" defines="value complex; w-langle-n-rangle|$W\langle n\rangle$"}
@@ -230,7 +230,7 @@ $$
 
 ::: {.proposition #prop:complex-form-adjoint title="The adjoint chain map and the $n$-dual"}
 
-Let $W=R$ with the identity involution, and let $C^{n-*}$ be the $n$-dual complex of @def:n-dual-complex, so that $(C^{n-*})_r=\Hom_R(C_{n-r},R)$ with differential $(-1)^r(d^C)^{*}$.
+Let $W=R$ with the identity @{term:def:ring-with-involution/involution}, and let $C^{n-*}$ be the $n$-dual complex of @def:n-dual-complex, so that $(C^{n-*})_r=\Hom_R(C_{n-r},R)$ with differential $(-1)^r(d^C)^{*}$.
 For a bilinear form $\beta$ of @{term:def:graded-object/degree} (@def:complex-form) $n$ on $C$ set
 $$
 \beta^{\sharp}_r\colon C_r\too(C^{n-*})_r,
@@ -333,7 +333,7 @@ For cycles $x,y$ with $\xi=[x]$ and $\eta=[y]$, this is the displayed identity.
 ::: {.definition #def:resolution title="Augmented complexes and resolutions" defines="left resolution; projective resolution; free resolution; projective-resolutions|projective resolutions"}
 
 Let $M$ be an object of $\mca$.
-A @{term:def:resolution} of $M$ is a complex $P$ with $P_i=0$ for $i<0$ together with a morphism $\epsilon\colon P_0\to M$ for which the augmented complex
+A @{term:def:resolution} of $M$ is a complex $P$ with $P_i=0$ for $i<0$ together with a @{term:def:cells/morphism} $\epsilon\colon P_0\to M$ for which the augmented complex
 $$
 \cdots\too P_2\xrightarrow{\ d_2\ }P_1\xrightarrow{\ d_1\ }P_0
 \xrightarrow{\ \epsilon\ }M\too0
@@ -347,7 +347,7 @@ A @{term:def:resolution/projective-resolution} of $M$ is a cofibrant replacement
 ::: {.theorem #thm:resolution-comparison title="Comparison of resolutions"}
 
 Let $\epsilon\colon P\to M$ be a @{term:def:resolution/projective-resolution} and let $\eta\colon Q\to N$ be a resolution.
-Every morphism $f'\colon M\to N$ lifts to a @{term:def:chain-complexes/chain-map} $f\colon P\to Q$ with $\eta f_0=f'\epsilon$, and any two such lifts are chain homotopic [@Wei94, Thm. 2.2.6].
+Every @{term:def:cells/morphism} $f'\colon M\to N$ lifts to a @{term:def:chain-complexes/chain-map} $f\colon P\to Q$ with $\eta f_0=f'\epsilon$, and any two such lifts are chain homotopic [@Wei94, Thm. 2.2.6].
 :::
 
 ::: {.proof}
@@ -367,7 +367,7 @@ $$
 be a @{term:def:resolution/free-resolution} of an $R$-module $M$, so that $\coker\varphi_1=M$.
 The @{term:def:syzygy} of $M$ is $\im\varphi_i$ [@Eis95, §1.10].
 
-A surjection $F_0\twoheadrightarrow M$ determines its kernel (@def:kernel-cokernel); a free (@def:free-module) module surjecting onto that kernel is a further choice, and the resolution records the whole sequence of such choices together with the chosen @{term:def:generating-frame/generating-family} of each syzygy module.
+A surjection $F_0\twoheadrightarrow M$ determines its @{term:def:kernel-cokernel}; a free (@def:free-module) module surjecting onto that @{term:def:kernel-cokernel} is a further choice, and the resolution records the whole sequence of such choices together with the chosen @{term:def:generating-frame/generating-family} of each syzygy module.
 :::
 
 ::: {.theorem #thm:hilbert-syzygy title="The Hilbert syzygy theorem"}
@@ -392,7 +392,7 @@ A @{term:def:resolution/free-resolution} $F$ of $M$ is @{term:def:minimal-resolu
 
 ::: {.theorem #thm:minimal-free-resolution-existence-splitting title="Existence, uniqueness, and splitting of finite-term minimal free resolutions"}
 
-Let $(R,\mathfrak m)$ be a commutative Noetherian local ring and $M$ a @{term:def:module-subcategories} $R$-module. There exists a @{term:def:minimal-resolution} $F\to M$ with every $F_i$ finite free. More generally, the construction works over an arbitrary commutative local ring whenever $M$ and all successive kernels in the construction are @{term:def:module-subcategories}.
+Let $(R,\mathfrak m)$ be a commutative Noetherian local ring and $M$ a @{term:def:module-subcategories} $R$-module. There exists a @{term:def:minimal-resolution} $F\to M$ with every $F_i$ finite free. More generally, the construction works over an arbitrary commutative local ring whenever $M$ and all successive @{term:def:kernel-cokernel/kernels} in the construction are @{term:def:module-subcategories}.
 
 The same existence statement holds in the graded category when $R$ is a Noetherian nonnegatively graded commutative $k$-algebra, $R_0=k$ is a field, $\mathfrak m=R_{>0}$, and $M$ is @{term:def:module-subcategories} as a graded module.
 
@@ -402,13 +402,13 @@ In either the local or graded setting, if $M$ admits a degreewise finite free mi
 
 ::: {.proof}
 
-Write $K_0=M$. In the local case, choose lifts of a basis of the finite-dimensional residue vector space $K_i/\mathfrak m K_i$ and let $F_i\to K_i$ be the map from the @{term:def:free-module} on those lifts. Nakayama's lemma ([@stacks-00DV]) proves that the map is onto when $K_i$ is @{term:def:module-subcategories}. Since the induced residue-space map is an isomorphism, its kernel $K_{i+1}$ is contained in $\mathfrak m F_i$. Noetherianity ensures that $K_{i+1}$ is @{term:def:module-subcategories}. Iterating, and composing $F_{i+1}\to K_{i+1}$ with the inclusion in $F_i$, gives the required exact minimal complex. The same induction proves the stated more general sufficient condition. In the graded case choose homogeneous residue-space bases and give each free generator the degree of its lift. Each finite graded module over a nonnegatively graded ring is bounded below in internal degree; if a bounded-below graded module $N$ satisfies $N=R_{>0}N$, its least nonzero homogeneous degree would be strictly greater than itself. Thus $N=0$, giving graded Nakayama and the same induction in graded modules. Noetherianity again ensures that each kernel is finite.
+Write $K_0=M$. In the local case, choose lifts of a basis of the finite-dimensional residue vector space $K_i/\mathfrak m K_i$ and let $F_i\to K_i$ be the map from the @{term:def:free-module} on those lifts. Nakayama's lemma ([@stacks-00DV]) proves that the map is onto when $K_i$ is @{term:def:module-subcategories}. Since the induced residue-space map is an @{term:def:isomorphism-of-objects/isomorphism}, its @{term:def:kernel-cokernel} $K_{i+1}$ is contained in $\mathfrak m F_i$. Noetherianity ensures that $K_{i+1}$ is @{term:def:module-subcategories}. Iterating, and composing $F_{i+1}\to K_{i+1}$ with the inclusion in $F_i$, gives the required exact minimal complex. The same induction proves the stated more general sufficient condition. In the graded case choose homogeneous residue-space bases and give each free generator the degree of its lift. Each finite graded module over a nonnegatively graded ring is bounded below in internal degree; if a bounded-below graded module $N$ satisfies $N=R_{>0}N$, its least nonzero homogeneous degree would be strictly greater than itself. Thus $N=0$, giving graded Nakayama and the same induction in graded modules. Noetherianity again ensures that each @{term:def:kernel-cokernel} is finite.
 
-For splitting, use @thm:resolution-comparison to choose @{term:def:chain-complexes/chain-maps} $a:F\to G$ and $b:G\to F$ lifting the identity of $M$, in the indicated category. Their composite $ba$ is chain homotopic to $\id_F$. Minimality implies $(ba)_i\equiv\id_{F_i}\pmod{\mathfrak m}$, since both terms of the homotopy formula contain a differential of $F$. In the local case the determinant of $(ba)_i$ is a unit (finite freeness is essential here). In the graded case its cokernel is a bounded-below graded module and is zero by graded Nakayama, so $(ba)_i$ is surjective; since $F_i$ is finite free, a right inverse gives a unit determinant and hence invertibility. Its inverse is graded since the map is graded and bijective. Thus $ba$ is a chain automorphism, and replacing $b$ by $(ba)^{-1}b$ makes $ba=\id_F$. In particular $a$ identifies $F$ with a direct summand complex of $G$, with complementary complex $C=\ker b$.
+For splitting, use @thm:resolution-comparison to choose @{term:def:chain-complexes/chain-maps} $a:F\to G$ and $b:G\to F$ lifting the identity of $M$, in the indicated category. Their composite $ba$ is chain homotopic to $\id_F$. Minimality implies $(ba)_i\equiv\id_{F_i}\pmod{\mathfrak m}$, since both terms of the homotopy formula contain a differential of $F$. In the local case the determinant of $(ba)_i$ is a unit (finite freeness is essential here). In the graded case its @{term:def:kernel-cokernel/cokernel} is a bounded-below graded module and is zero by graded Nakayama, so $(ba)_i$ is surjective; since $F_i$ is finite free, a right inverse gives a unit determinant and hence invertibility. Its inverse is graded since the map is graded and bijective. Thus $ba$ is a chain automorphism, and replacing $b$ by $(ba)^{-1}b$ makes $ba=\id_F$. In particular $a$ identifies $F$ with a direct summand complex of $G$, with complementary complex $C=\ker b$.
 
-A split injection $F_i\to G_i$ remains injective modulo $\mathfrak m$. The images of a finite basis of $F_i$ have finite support in a basis of $G_i$, and some square minor of size $\operatorname{rank}F_i$ is invertible modulo $\mathfrak m$. In the local case this minor has unit determinant. In the graded case choose the minor separately for each residue-space degree, with homogeneous coordinates of the same degrees as the source generators; the selected free summand then has the same multiset of generator degrees as $F_i$. Its projection matrix has determinant of degree zero, nonzero modulo $R_{>0}$, so its determinant is a unit in $k$. The projection of $a(F_i)$ to that selected free summand is therefore an isomorphism. In the decomposition of $G_i$ into the selected summand and the span of the remaining basis vectors, $a(F_i)$ is the graph of a linear map out of the selected summand. The quotient $G_i/a(F_i)$ is isomorphic to the span of the remaining basis vectors, so is free (graded free in the graded case). Since $C_i\simeq G_i/a(F_i)$, this proves freeness without a finite-rank assumption on $G_i$.
+A split injection $F_i\to G_i$ remains injective modulo $\mathfrak m$. The @{term:def:abelian-category/images} of a finite basis of $F_i$ have finite support in a basis of $G_i$, and some square minor of size $\operatorname{rank}F_i$ is invertible modulo $\mathfrak m$. In the local case this minor has unit determinant. In the graded case choose the minor separately for each residue-space degree, with homogeneous coordinates of the same degrees as the source generators; the selected free summand then has the same multiset of generator degrees as $F_i$. Its projection matrix has determinant of degree zero, nonzero modulo $R_{>0}$, so its determinant is a unit in $k$. The projection of $a(F_i)$ to that selected free summand is therefore an @{term:def:isomorphism-of-objects/isomorphism}. In the decomposition of $G_i$ into the selected summand and the span of the remaining basis vectors, $a(F_i)$ is the graph of a linear map out of the selected summand. The quotient $G_i/a(F_i)$ is isomorphic to the span of the remaining basis vectors, so is free (graded free in the graded case). Since $C_i\simeq G_i/a(F_i)$, this proves freeness without a finite-rank assumption on $G_i$.
 
-The augmentations of $F$ and $G$ agree under $a$, hence $C$ is exact, with zero augmentation. A bounded-below exact complex of @{term:def:projective-module/projective-modules} is contractible: writing $Z_i=\ker(d_i:C_i\to C_{i-1})$ with $C_{-1}=0$, the exact sequences $0\to Z_i\to C_i\to Z_{i-1}\to0$ split inductively starting at $Z_0=C_0$, since each previous $Z_{i-1}$ is projective and then $Z_i$ is a direct summand of $C_i$. The splittings provide the contracting homotopy; this argument also works in graded modules. Finally if $G$ is minimal, its direct summand $C$ is minimal. Exactness and minimality give $C_0=\mathfrak m C_0$, which forces $C_0=0$ because a nonzero @{term:def:free-module}, of any rank, has nonzero residue vector space. Inductively $C_{i-1}=0$ gives $C_i=\im d_{i+1}\subseteq\mathfrak m C_i$, so $C_i=0$. Thus $C=0$ and the minimal resolution is unique up to isomorphism.
+The augmentations of $F$ and $G$ agree under $a$, hence $C$ is exact, with zero augmentation. A bounded-below exact complex of @{term:def:projective-module/projective-modules} is contractible: writing $Z_i=\ker(d_i:C_i\to C_{i-1})$ with $C_{-1}=0$, the exact sequences $0\to Z_i\to C_i\to Z_{i-1}\to0$ split inductively starting at $Z_0=C_0$, since each previous $Z_{i-1}$ is projective and then $Z_i$ is a direct summand of $C_i$. The splittings provide the contracting homotopy; this argument also works in graded modules. Finally if $G$ is minimal, its direct summand $C$ is minimal. Exactness and minimality give $C_0=\mathfrak m C_0$, which forces $C_0=0$ because a nonzero @{term:def:free-module}, of any rank, has nonzero residue vector space. Inductively $C_{i-1}=0$ gives $C_i=\im d_{i+1}\subseteq\mathfrak m C_i$, so $C_i=0$. Thus $C=0$ and the minimal resolution is unique up to @{term:def:isomorphism-of-objects/isomorphism}.
 
 :::
 
@@ -419,13 +419,13 @@ $$
 R=\bigcup_{j\geq0}k[[t^{1/2^j}]],\qquad
 \mathfrak m=\bigcup_{j\geq0}t^{1/2^j}k[[t^{1/2^j}]]
 $$
-inside the union of the corresponding Laurent-series fields, with $t^{1/2^j}=(t^{1/2^{j+1}})^2$. Then $R$ is a local domain with residue field $k$ and nonzero idempotent maximal ideal $\mathfrak m^2=\mathfrak m$. The @{term:def:cyclic-module} $k=R/\mathfrak m$ admits no minimal free resolution, even allowing infinite free ranks.
+inside the union of the corresponding Laurent-series fields, with $t^{1/2^j}=(t^{1/2^{j+1}})^2$. Then $R$ is a local @{term:def:codomain-of-a-map/domain} with residue field $k$ and nonzero idempotent maximal ideal $\mathfrak m^2=\mathfrak m$. The @{term:def:cyclic-module} $k=R/\mathfrak m$ admits no minimal free resolution, even allowing infinite free ranks.
 
-Indeed the compatible constant-term maps have kernel $\mathfrak m$ and every element outside it is already a unit in one of the power-series rings. If $x=t^{1/2^j}u\in\mathfrak m$, it is the product of $t^{1/2^{j+1}}$ and $t^{1/2^{j+1}}u$, both in $\mathfrak m$; hence $\mathfrak m^2=\mathfrak m\ne0$. Suppose a @{term:def:minimal-resolution} $F\to k$ exists. Then
+Indeed the compatible constant-term maps have @{term:def:kernel-cokernel} $\mathfrak m$ and every element outside it is already a unit in one of the power-series rings. If $x=t^{1/2^j}u\in\mathfrak m$, it is the product of $t^{1/2^{j+1}}$ and $t^{1/2^{j+1}}u$, both in $\mathfrak m$; hence $\mathfrak m^2=\mathfrak m\ne0$. Suppose a @{term:def:minimal-resolution} $F\to k$ exists. Then
 $$
 \mathfrak m F_0\subseteq\ker\epsilon=\im d_1\subseteq\mathfrak m F_0,
 $$
-so $F_0/\mathfrak m F_0\cong k$. Since $F_0$ is free it has rank one, and under a basis whose image in $k$ is $1$, $\epsilon:R\to k$ is the residue map. Now $d_1(F_1)=\mathfrak m$, and
+so $F_0/\mathfrak m F_0\cong k$. Since $F_0$ is free it has rank one, and under a basis whose @{term:def:abelian-category/image} in $k$ is $1$, $\epsilon:R\to k$ is the residue map. Now $d_1(F_1)=\mathfrak m$, and
 $$ d_1(\mathfrak m F_1)=\mathfrak m d_1(F_1)=\mathfrak m^2=\mathfrak m. $$
 Given $x\in F_1$, choose $y\in\mathfrak m F_1$ with $d_1(y)=d_1(x)$. Then $x-y\in\ker d_1=\im d_2\subseteq\mathfrak m F_1$, so $F_1=\mathfrak m F_1$. A @{term:def:free-module} of arbitrary rank reduces to a direct sum of copies of the residue field, one per basis element; thus $F_1=0$, contrary to $d_1(F_1)=\mathfrak m\ne0$.
 
@@ -461,7 +461,7 @@ $$
 [@Wei94, §2.7].
 For @{term:def:projective-module/projective} $A$, $\Tor^R_n(A,B)=0$ for $n\ne0$ [@Wei94, §2.6] and $\Ext^i_R(A,B)=0$ for $i\ne0$ [@Wei94, §2.5].
 
-For a lattice $L$, projectivity kills $\Tor^R_1(L,K/R)$ and keeps $\Hom_R(L,-)$ @{term:def:exact-complex/exact} on the coefficient sequence
+For a @{term:def:lattice/lattice} $L$, projectivity kills $\Tor^R_1(L,K/R)$ and keeps $\Hom_R(L,-)$ @{term:def:exact-complex/exact} on the coefficient sequence
 $$
 0\to R\to K\to K/R\to0.
 $$

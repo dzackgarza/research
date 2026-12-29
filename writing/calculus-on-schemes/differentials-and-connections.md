@@ -3,11 +3,11 @@
 ## The setting {#sec-calculus-setting}
 
 ::: {.convention #conv:calculus-setting title="The scheme $X$, its tangent sheaf and its differentials" defines="relative tangent sheaf; t-x-k|$\mathcal T_{X/k}$; sheaf of relative differentials; omega-x-k|$\Omega_{X/k}$"}
-Let $X$ be a smooth scheme over $k$ with structure morphism $\pi\colon X\to\operatorname{Spec}k$. Typically we take $k=\mathbb C$. Let $E\in\mathsf{QCoh}(X)$ be a quasicoherent sheaf of $\mathcal O_X$-modules on $X$, e.g. the sheaf of sections of a vector bundle $E\to X$. Similarly, $\mathcal T_X:=\mathcal T_{X/k}$ denotes the @{term:conv:calculus-setting}, and
+Let $X$ be a smooth scheme over $k$ with structure @{term:def:cells/morphism} $\pi\colon X\to\operatorname{Spec}k$. Typically we take $k=\mathbb C$. Let $E\in\mathsf{QCoh}(X)$ be a quasicoherent sheaf of $\mathcal O_X$-modules on $X$, e.g. the sheaf of sections of a vector bundle $E\to X$. Similarly, $\mathcal T_X:=\mathcal T_{X/k}$ denotes the @{term:conv:calculus-setting}, and
 $$
 \Omega_X:=\Omega_{X/k}:=\mathcal T_{X/k}^\vee:=\operatorname{Hom}_{\mathcal O_X}(\mathcal T_{X/k},\mathcal O_X)
 $$
-the @{term:conv:calculus-setting/sheaf-of-relative-differentials}. For an $\mathcal O_X$-module $F$, we let $F_x$ denote its stalk at $x$, and $F(x):=F\otimes_{\mathcal O_{X,x}}\kappa(x)$ its fiber over $x$, where $\kappa(x):=\mathcal O_{X,x}/\mathfrak m_x$ is the residue field at $x$.
+the @{term:conv:calculus-setting/sheaf-of-relative-differentials}. For an $\mathcal O_X$-module $F$, we let $F_x$ denote its stalk at $x$, and $F(x):=F\otimes_{\mathcal O_{X,x}}\kappa(x)$ its @{term:def:finite-locally-free-module/fiber} over $x$, where $\kappa(x):=\mathcal O_{X,x}/\mathfrak m_x$ is the residue field at $x$.
 
 Between sheaves, $\operatorname{Hom}$, $\operatorname{End}$ and $\operatorname{Der}$ denote the sheaves of homomorphisms, of endomorphisms and of derivations, and $F^\vee:=\operatorname{Hom}_{\mathcal O_X}(F,\mathcal O_X)$. A formula in sections $f\in\mathcal O_X$, $s\in E$, $v\in\mathcal T_{X/k}$ is a formula for sections over a common open subset of $X$.
 :::
@@ -15,16 +15,16 @@ Between sheaves, $\operatorname{Hom}$, $\operatorname{End}$ and $\operatorname{D
 ::: {.convention #conv:calculus-manifold-as-scheme title="Schemes and their local models" defines="smooth manifold regarded as a scheme"}
 A scheme of this part is a locally ringed space $X$ that admits an atlas $\coprod_{i\in I}L_i\to X$ by local models $L_i$, with open immersions as the admissible morphisms (@def:grothendieck-topology-generalization). The local models $(\operatorname{Spec}A,\mathcal O_{\operatorname{Spec}A})$, for $A$ a commutative ring, give the schemes of algebraic geometry (@def:scheme-as-lrs). The local models $(\mathbb R^n,C^\infty_{\mathbb R^n})$, with Hausdorffness and second countability imposed on $X$, give the smooth manifolds (@def:smooth-manifold).
 
-A @{term:conv:calculus-manifold-as-scheme} is the locally ringed space $(X,\mathcal O_X):=(X,C^\infty(X,\mathbb R))$ over $k=\mathbb R$: it is a scheme in this sense, with the second class of local models. The map $\pi\colon X\to\operatorname{Spec}\mathbb R$ is the morphism of locally ringed spaces that corresponds to the $\mathbb R$-algebra structure of $\mathcal O_X(X)$ [@stacks-01I1]. For this pair, $\mathcal T_{X/\mathbb R}:=\operatorname{Der}_{\pi^{-1}\mathcal O_{\mathbb R}}(\mathcal O_X,\mathcal O_X)$ is the sheaf of smooth vector fields [@Ram04, Chapter 2, Proposition 1.3 and Definition 1.4], $\Omega_{X/\mathbb R}:=\mathcal T_{X/\mathbb R}^\vee$ is the sheaf of smooth $1$-forms, and the exterior derivative is that of smooth forms [@Ram04, Chapter 2, Definition 6.1]. Each definition of this part that is stated for a smooth scheme $X$ over $k$ applies to this pair with these sheaves.
+A @{term:conv:calculus-manifold-as-scheme} is the locally ringed space $(X,\mathcal O_X):=(X,C^\infty(X,\mathbb R))$ over $k=\mathbb R$: it is a scheme in this sense, with the second class of local models. The map $\pi\colon X\to\operatorname{Spec}\mathbb R$ is the @{term:def:cells/morphism} of locally ringed spaces that corresponds to the $\mathbb R$-algebra structure of $\mathcal O_X(X)$ [@stacks-01I1]. For this pair, $\mathcal T_{X/\mathbb R}:=\operatorname{Der}_{\pi^{-1}\mathcal O_{\mathbb R}}(\mathcal O_X,\mathcal O_X)$ is the sheaf of smooth vector fields [@Ram04, Chapter 2, Proposition 1.3 and Definition 1.4], $\Omega_{X/\mathbb R}:=\mathcal T_{X/\mathbb R}^\vee$ is the sheaf of smooth $1$-forms, and the exterior derivative is that of smooth forms [@Ram04, Chapter 2, Definition 6.1]. Each definition of this part that is stated for a smooth scheme $X$ over $k$ applies to this pair with these sheaves.
 :::
 
 ## Derivations and differentials {#sec-calculus-derivations}
 
 ::: {.definition #def:calculus-derivation title="Derivations" defines="derivation"}
-Let $\pi\colon X\to\operatorname{Spec}k$ be a $k$-scheme and let $E$ be an $\mathcal O_X$-module. A @{term:def:calculus-derivation} into $E$ is a morphism of $\pi^{-1}\mathcal O_k$-modules $D\colon\mathcal O_X\to E$ which
+Let $\pi\colon X\to\operatorname{Spec}k$ be a $k$-scheme and let $E$ be an $\mathcal O_X$-module. A @{term:def:calculus-derivation} into $E$ is a @{term:def:cells/morphism} of $\pi^{-1}\mathcal O_k$-modules $D\colon\mathcal O_X\to E$ which
 
 - is additive,
-- annihilates the image of the structure map $\pi^{-1}\mathcal O_k\to\mathcal O_X$, and
+- annihilates the @{term:def:codomain-of-a-map/image} of the structure map $\pi^{-1}\mathcal O_k\to\mathcal O_X$, and
 - satisfies the Leibniz rule
 $$
 D(f\cdot g)=f\cdot D(g)+D(f)\cdot g
@@ -43,13 +43,13 @@ Let $X$ be a smooth scheme over $k$ (@conv:calculus-setting), or a smooth manifo
 $$
 \operatorname{Der}_{\pi^{-1}\mathcal O_k}(\mathcal O_X,F)\cong\operatorname{Hom}_{\mathcal O_X}(\Omega_{X/k},F),\qquad\varphi\circ d\longleftrightarrow\varphi.
 $$
-When $X$ is a smooth manifold, the same map is an isomorphism (@def:isomorphism-of-objects) for each finite locally free $\mathcal O_X$-module $F$.
+When $X$ is a smooth manifold, the same map is an @{term:def:isomorphism-of-objects/isomorphism} for each finite locally free $\mathcal O_X$-module $F$.
 :::
 
 ::: {.proof}
-Let $X$ be a smooth scheme. Let $\Omega'$ be the module of differentials of $\mathcal O_X$ over $\pi^{-1}\mathcal O_k$, with its universal derivation $d'$ [@stacks-08RL, Definition 17.28.10]. By its definition, $\varphi\mapsto\varphi\circ d'$ is a bijection from $\operatorname{Hom}_{\mathcal O_X}(\Omega',F)$ to the derivations into $F$, for each $\mathcal O_X$-module $F$ [@stacks-08RL, Lemma 17.28.2]. The relative tangent sheaf is $\operatorname{Hom}_{\mathcal O_X}(\Omega',\mathcal O_X)$, so the case $F=\mathcal O_X$ is the first statement of (1). The module $\Omega'$ is finite locally free [@stacks-02G1, Lemma 29.35.12]. Hence $\mathcal T_{X/k}$ is finite locally free, and the evaluation map $\Omega'\to\mathcal T_{X/k}^\vee=\Omega_{X/k}$ is an isomorphism. It sends $d'f$ to $v\mapsto v(d'f)$, and the derivation that corresponds to $v$ is $v\circ d'$, so it sends $d'f$ to $df$. Thus $(\Omega_{X/k},d)\cong(\Omega',d')$, which gives (3) and the first statement of (2). Let $G\subseteq\Omega'$ be the submodule that the sections $d'g$ generate, and let $q\colon\Omega'\to\Omega'/G$ be the quotient map. Then $q\circ d'=0=0\circ d'$, so $q=0$ by uniqueness, and $G=\Omega'$.
+Let $X$ be a smooth scheme. Let $\Omega'$ be the module of differentials of $\mathcal O_X$ over $\pi^{-1}\mathcal O_k$, with its universal derivation $d'$ [@stacks-08RL, Definition 17.28.10]. By its definition, $\varphi\mapsto\varphi\circ d'$ is a bijection from $\operatorname{Hom}_{\mathcal O_X}(\Omega',F)$ to the derivations into $F$, for each $\mathcal O_X$-module $F$ [@stacks-08RL, Lemma 17.28.2]. The relative tangent sheaf is $\operatorname{Hom}_{\mathcal O_X}(\Omega',\mathcal O_X)$, so the case $F=\mathcal O_X$ is the first statement of (1). The module $\Omega'$ is finite locally free [@stacks-02G1, Lemma 29.35.12]. Hence $\mathcal T_{X/k}$ is finite locally free, and the evaluation map $\Omega'\to\mathcal T_{X/k}^\vee=\Omega_{X/k}$ is an @{term:def:isomorphism-of-objects/isomorphism}. It sends $d'f$ to $v\mapsto v(d'f)$, and the derivation that corresponds to $v$ is $v\circ d'$, so it sends $d'f$ to $df$. Thus $(\Omega_{X/k},d)\cong(\Omega',d')$, which gives (3) and the first statement of (2). Let $G\subseteq\Omega'$ be the submodule that the sections $d'g$ generate, and let $q\colon\Omega'\to\Omega'/G$ be the quotient map. Then $q\circ d'=0=0\circ d'$, so $q=0$ by uniqueness, and $G=\Omega'$.
 
-Let $X$ be a smooth manifold. The first statement of (1) is the definition in @conv:calculus-manifold-as-scheme. On a chart $U$ with coordinates $x_1,\ldots,x_n$, each derivation of $\mathcal O_U$ is $\sum_i\varphi_i\,\partial/\partial x_i$ for unique functions $\varphi_i$ [@Ram04, Chapter 2, Proposition 1.3]. So $\mathcal T_{X/\mathbb R}|_U$ is free on the $\partial/\partial x_i$, and $\Omega_{X/\mathbb R}|_U$ is free on the dual basis. The map $d$ is additive and is zero on constants, and $d(fg)(v)=v(fg)=f\,v(g)+g\,v(f)$. Since $dx_i(\partial/\partial x_j)=\delta_{ij}$, the $dx_i$ are the dual basis, which gives (2). For (3), both sides commute with finite direct sums, so let $F=\mathcal O_X$. The map $v\mapsto\operatorname{ev}_v$ from $\mathcal T_{X/\mathbb R}$ to $\operatorname{Hom}_{\mathcal O_X}(\Omega_{X/\mathbb R},\mathcal O_X)$ is an isomorphism, because $\mathcal T_{X/\mathbb R}$ is finite locally free. Its inverse is $\varphi\mapsto\varphi\circ d$, because $(\operatorname{ev}_v\circ d)(f)=df(v)=v(f)$. $\square$
+Let $X$ be a smooth manifold. The first statement of (1) is the definition in @conv:calculus-manifold-as-scheme. On a chart $U$ with coordinates $x_1,\ldots,x_n$, each derivation of $\mathcal O_U$ is $\sum_i\varphi_i\,\partial/\partial x_i$ for unique functions $\varphi_i$ [@Ram04, Chapter 2, Proposition 1.3]. So $\mathcal T_{X/\mathbb R}|_U$ is free on the $\partial/\partial x_i$, and $\Omega_{X/\mathbb R}|_U$ is free on the dual basis. The map $d$ is additive and is zero on constants, and $d(fg)(v)=v(fg)=f\,v(g)+g\,v(f)$. Since $dx_i(\partial/\partial x_j)=\delta_{ij}$, the $dx_i$ are the dual basis, which gives (2). For (3), both sides commute with finite direct sums, so let $F=\mathcal O_X$. The map $v\mapsto\operatorname{ev}_v$ from $\mathcal T_{X/\mathbb R}$ to $\operatorname{Hom}_{\mathcal O_X}(\Omega_{X/\mathbb R},\mathcal O_X)$ is an @{term:def:isomorphism-of-objects/isomorphism}, because $\mathcal T_{X/\mathbb R}$ is finite locally free. Its inverse is $\varphi\mapsto\varphi\circ d$, because $(\operatorname{ev}_v\circ d)(f)=df(v)=v(f)$. $\square$
 :::
 
 ::: {.definition #def:calculus-tangent title="Vector fields on schemes" defines="vector field; partial-v|$\partial_v$; vector fields; vector-field-v-of-x|vector field $v$ of $X$"}
@@ -136,7 +136,7 @@ and in general
 $$
 \Omega^p_{X/k}(E)\cong\textstyle\bigwedge^p\mathcal T_{X/k}^\vee\otimes_{\mathcal O_X}E\cong\operatorname{Hom}_{\mathcal O_X}(\bigwedge^p\mathcal T_{X/k},E).
 $$
-The isomorphisms (@def:isomorphism-of-objects) send $\lambda\otimes s$ to $u\mapsto\lambda(u)s$; in a local basis of $\mathcal T_{X/k}$ they send dual basis tensors to coordinate maps.
+The @{term:def:isomorphism-of-objects/isomorphisms} send $\lambda\otimes s$ to $u\mapsto\lambda(u)s$; in a local basis of $\mathcal T_{X/k}$ they send dual basis tensors to coordinate maps.
 :::
 
 ::: {.remark #rmk:calculus-duality title="Properties of duals"}
@@ -152,7 +152,7 @@ The map $\lambda\otimes t\mapsto(s\mapsto\lambda(s)t)$ gives the first identific
 ## Connections {#sec-calculus-connections}
 
 ::: {.definition #def:calculus-connection title="Connections on quasicoherent sheaves" defines="connection; connection-on-e|connection on $E$"}
-Let $X/k$ be a scheme and let $E$ be an $\mathcal O_X$-module. Let $d\colon\Omega^p_{X/k}\to\Omega^{p+1}_{X/k}$ be the exterior derivative (@def:calculus-de-rham), so in particular $d\colon\mathcal O_X\to\Omega_{X/k}$. A @{term:def:calculus-connection/connection-on-e} (relative to $k$) is a morphism
+Let $X/k$ be a scheme and let $E$ be an $\mathcal O_X$-module. Let $d\colon\Omega^p_{X/k}\to\Omega^{p+1}_{X/k}$ be the exterior derivative (@def:calculus-de-rham), so in particular $d\colon\mathcal O_X\to\Omega_{X/k}$. A @{term:def:calculus-connection/connection-on-e} (relative to $k$) is a @{term:def:cells/morphism}
 $$
 \nabla\in\operatorname{Hom}_{\pi^{-1}\mathcal O_k}(\Omega^0_{X/k}(E),\Omega^1_{X/k}(E)),
 $$
@@ -183,7 +183,7 @@ We call $\nabla_v(s)$ the @{term:def:calculus-covariant-derivative/covariant-der
 :::
 
 ::: {.proposition #prop:calculus-covariant title="Covariant derivatives"}
-The map $v\mapsto\nabla_v$ of @def:calculus-covariant-derivative is a morphism of $\mathcal O_X$-modules $\nabla\in\operatorname{Hom}_{\mathcal O_X}(\mathcal T_{X/k},\operatorname{End}_{\pi^{-1}\mathcal O_k}(E))$ which satisfies
+The map $v\mapsto\nabla_v$ of @def:calculus-covariant-derivative is a @{term:def:cells/morphism} of $\mathcal O_X$-modules $\nabla\in\operatorname{Hom}_{\mathcal O_X}(\mathcal T_{X/k},\operatorname{End}_{\pi^{-1}\mathcal O_k}(E))$ which satisfies
 
 1. $\mathcal O_X$-linearity of $\nabla$:
 $$
@@ -201,11 +201,11 @@ where here we identify $v\in\mathcal T_{X/k}$ with $\partial_v\in\operatorname{D
 ::: {.proof}
 Contracting the Leibniz identity of @def:calculus-connection with $v$ gives the second identity, because $df(v)=\partial_v(f)$. Linearity of contraction gives the first.
 
-Conversely, $v\mapsto\nabla_v(s)$ is $\mathcal O_X$-linear by the first identity. The isomorphism (@def:isomorphism-of-objects) $\Omega_{X/k}\otimes_{\mathcal O_X}E\cong\operatorname{Hom}_{\mathcal O_X}(\mathcal T_{X/k},E)$ of @def:calculus-valued-forms therefore recovers a unique section $\nabla(s)$. Contraction with all $v$ detects equality under this isomorphism, so the second identity gives the Leibniz rule for $\nabla$. $\square$
+Conversely, $v\mapsto\nabla_v(s)$ is $\mathcal O_X$-linear by the first identity. The @{term:def:isomorphism-of-objects/isomorphism} $\Omega_{X/k}\otimes_{\mathcal O_X}E\cong\operatorname{Hom}_{\mathcal O_X}(\mathcal T_{X/k},E)$ of @def:calculus-valued-forms therefore recovers a unique section $\nabla(s)$. Contraction with all $v$ detects equality under this @{term:def:isomorphism-of-objects/isomorphism}, so the second identity gives the Leibniz rule for $\nabla$. $\square$
 :::
 
 ::: {.definition #def:calculus-horizontal-section title="Flat sections" defines="horizontal section; flat section; covariantly constant section; e-nabla|$E^\nabla$; flat; covariantly constant; horizontal; parallel"}
-Let $X/k$ be a scheme and let $E$ be an $\mathcal O_X$-module with connection (@def:calculus-connection) $\nabla$. Any section $s\in E$ satisfying $\nabla(s)=0$ is said to be @{term:def:calculus-horizontal-section/flat}, @{term:def:calculus-horizontal-section/covariantly-constant}, @{term:def:calculus-horizontal-section/horizontal}, or @{term:def:calculus-horizontal-section/parallel}. Equivalently, by the isomorphism in @def:calculus-covariant-derivative, this holds if $\nabla_v(s)=0$ for all $v\in\mathcal T_{X/k}$. We write $E^\nabla:=\ker(\nabla)$ for the sheaf of flat sections. It is a module over the sheaf of rings $\ker(d\colon\mathcal O_X\to\Omega_{X/k})$, since $\nabla(f.s)=0$ whenever $df=0$ and $\nabla(s)=0$.
+Let $X/k$ be a scheme and let $E$ be an $\mathcal O_X$-module with connection (@def:calculus-connection) $\nabla$. Any section $s\in E$ satisfying $\nabla(s)=0$ is said to be @{term:def:calculus-horizontal-section/flat}, @{term:def:calculus-horizontal-section/covariantly-constant}, @{term:def:calculus-horizontal-section/horizontal}, or @{term:def:calculus-horizontal-section/parallel}. Equivalently, by the @{term:def:isomorphism-of-objects/isomorphism} in @def:calculus-covariant-derivative, this holds if $\nabla_v(s)=0$ for all $v\in\mathcal T_{X/k}$. We write $E^\nabla:=\ker(\nabla)$ for the sheaf of flat sections. It is a module over the sheaf of rings $\ker(d\colon\mathcal O_X\to\Omega_{X/k})$, since $\nabla(f.s)=0$ whenever $df=0$ and $\nabla(s)=0$.
 :::
 
 ::: {.definition #def:calculus-connection-on-scheme title="Connections on schemes" defines="connection on a scheme; connection-on-x|connection on $X$"}
@@ -224,7 +224,7 @@ For $\mathcal O_X$-modules $E$ and $F$ with connections (@def:calculus-connectio
 &=\nabla^F_v(u(s))-u(\nabla^E_v(s)).
 \end{align*}
 
-The second and third lines define operators that satisfy the two identities of @prop:calculus-covariant, and so define connections. An induced connection on a module built from $E$ by these operations is written $\tilde\nabla$. For a morphism $q\colon Y\to X$ of smooth schemes over $k$, or a smooth map of manifolds, use $dq\colon q^*\Omega_X\to\Omega_Y$ to define
+The second and third lines define operators that satisfy the two identities of @prop:calculus-covariant, and so define connections. An induced connection on a module built from $E$ by these operations is written $\tilde\nabla$. For a @{term:def:cells/morphism} $q\colon Y\to X$ of smooth schemes over $k$, or a smooth map of manifolds, use $dq\colon q^*\Omega_X\to\Omega_Y$ to define
 
 \begin{align*}
 (q^*\nabla)(a\otimes s)&=da\otimes s+a\,(dq\otimes1)(q^*(\nabla(s))).
@@ -236,14 +236,14 @@ Here $q^*E=\mathcal O_Y\otimes_{q^{-1}\mathcal O_X}q^{-1}E$. These formulas desc
 ## Curvature and flatness {#sec-calculus-curvature}
 
 ::: {.definition #def:calculus-exterior-connection title="Exterior covariant derivative on a scheme" defines="exterior covariant derivative; nabla-n|$\nabla^n$; exterior-covariant-derivative-on-e-relative-to-nabla|exterior covariant derivative on $E$ relative to $\nabla$"}
-Let $\nabla\colon E\to\Omega_{X/k}\otimes_{\mathcal O_X}E$ be a connection (@def:calculus-connection) on $E$. Note that $\nabla$ can be extended to morphisms
+Let $\nabla\colon E\to\Omega_{X/k}\otimes_{\mathcal O_X}E$ be a connection (@def:calculus-connection) on $E$. Note that $\nabla$ can be extended to @{term:def:cells/morphisms}
 
 \begin{align*}
 \nabla^n\colon\Omega^n_{X/k}\otimes_{\mathcal O_X}E&\to\Omega^{n+1}_{X/k}\otimes_{\mathcal O_X}E\\
 \alpha\otimes\beta&\mapsto(d\alpha\otimes\beta)+(-1)^n(\alpha\wedge\nabla(\beta)),
 \end{align*}
 
-the @{term:def:calculus-exterior-connection/exterior-covariant-derivative-on-e-relative-to-nabla}, where $\alpha\wedge\nabla(\beta)$ is defined to be the image of $\alpha\otimes\nabla(\beta)$ under the map
+the @{term:def:calculus-exterior-connection/exterior-covariant-derivative-on-e-relative-to-nabla}, where $\alpha\wedge\nabla(\beta)$ is defined to be the @{term:def:codomain-of-a-map/image} of $\alpha\otimes\nabla(\beta)$ under the map
 
 \begin{align*}
 \Omega^n_{X/k}\otimes_{\mathcal O_X}\qty{\Omega_{X/k}\otimes_{\mathcal O_X}E}&\to\Omega^{n+1}_{X/k}\otimes_{\mathcal O_X}E\\
@@ -260,7 +260,7 @@ Expand $d(f\alpha)=df\wedge\alpha+f\,d\alpha$ and $\nabla(f\beta)=df\otimes\beta
 :::
 
 ::: {.definition #def:calculus-curvature title="Curvature of a connection on a scheme" defines="curvature; r-nabla|$R_\nabla$; curvature-of-nabla|curvature of $\nabla$"}
-The @{term:def:calculus-curvature/curvature-of-nabla} is the composite morphism
+The @{term:def:calculus-curvature/curvature-of-nabla} is the composite @{term:def:cells/morphism}
 $$
 R_\nabla\colon E\xrightarrow{\ \nabla\ }\Omega_{X/k}\otimes_{\mathcal O_X}E\xrightarrow{\ \nabla^1\ }\Omega^2_{X/k}\otimes_{\mathcal O_X}E,
 $$
@@ -289,7 +289,7 @@ For $\alpha\in\Omega_{X/k}$ and $t\in E$, the definition gives $\nabla^1(f.(\alp
 R_\nabla(f.s)=\nabla^1(df\otimes s)+\nabla^1(f.\nabla(s))=-df\wedge\nabla(s)+df\wedge\nabla(s)+f.R_\nabla(s)=f.R_\nabla(s).
 \end{align*}
 
-Since $\Omega^2_{X/k}$ is finite locally free, $\operatorname{Hom}_{\mathcal O_X}(E,\Omega^2_{X/k}\otimes E)\cong\operatorname{Hom}_{\mathcal O_X}(E,\operatorname{Hom}(\bigwedge^2\mathcal T_{X/k},E))$ by @def:calculus-valued-forms. The tensor–Hom adjunction identifies the last module with $\operatorname{Hom}_{\mathcal O_X}(\bigwedge^2\mathcal T_{X/k}\otimes E,E)$ and with $\operatorname{Hom}_{\mathcal O_X}(\bigwedge^2\mathcal T_{X/k},\operatorname{End}_{\mathcal O_X}(E))$, and @def:calculus-valued-forms identifies this with $\Omega^2_{X/k}(\operatorname{End}_{\mathcal O_X}(E))$. The isomorphism $E\otimes E^\vee\cong\operatorname{End}_{\mathcal O_X}(E)$ for finite locally free $E$ is in @rmk:calculus-duality. $\square$
+Since $\Omega^2_{X/k}$ is finite locally free, $\operatorname{Hom}_{\mathcal O_X}(E,\Omega^2_{X/k}\otimes E)\cong\operatorname{Hom}_{\mathcal O_X}(E,\operatorname{Hom}(\bigwedge^2\mathcal T_{X/k},E))$ by @def:calculus-valued-forms. The tensor–Hom adjunction identifies the last module with $\operatorname{Hom}_{\mathcal O_X}(\bigwedge^2\mathcal T_{X/k}\otimes E,E)$ and with $\operatorname{Hom}_{\mathcal O_X}(\bigwedge^2\mathcal T_{X/k},\operatorname{End}_{\mathcal O_X}(E))$, and @def:calculus-valued-forms identifies this with $\Omega^2_{X/k}(\operatorname{End}_{\mathcal O_X}(E))$. The @{term:def:isomorphism-of-objects/isomorphism} $E\otimes E^\vee\cong\operatorname{End}_{\mathcal O_X}(E)$ for finite locally free $E$ is in @rmk:calculus-duality. $\square$
 :::
 
 ::: {.definition #def:calculus-flat title="Flat connections" defines="flat connection; integrable connection; flat; integrable"}

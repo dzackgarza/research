@@ -4,7 +4,7 @@
 
 Valery Alexeev, Adrian Brunyate, Philip Engel. *Compactifications of moduli of elliptic K3 surfaces: Stable Pair and toroidal* (2022). [@ABE22] [Source](<file:///home/dzack/Zotero/storage/ZUT7F5F3/%5BAlexeev%202022%5D%20Compactifications%20of%20moduli%20of%20elliptic%20K3%20surfaces%20-%20Stable%20pair%20and%20toroidal.pdf>).
 
-- Cuts the Coxeter chamber of elliptic K3 periods into nine maximal cones for the rational-curve fan, three choices at each end. Interchanging the ends leaves six orbits. §4C, “The rational curve fan.”
+- Cuts the Coxeter chamber of elliptic K3 @{term:def:period-map/periods} into nine maximal cones for the rational-curve fan, three choices at each end. Interchanging the ends leaves six orbits. §4C, “The rational curve fan.”
 - Lists the allowed end and interior symbols of the integral-affine sphere in §7A, table “All allowable combinatorial types.” For the resulting divisor model, §7B, table “Divisors on each anticanonical pair,” gives the actual curve on each component: an outer $Y_2$ carries $2f_1+2f_2$.
 
 ## AEGS25 {#sec-coble-extracted-aegs25}
@@ -26,8 +26,8 @@ Valery Alexeev, Philip Engel, Alan Thompson. *Stable Pair compactification of mo
 
 Valery Alexeev, Viačeslav Valentinovič Nikulin. *Del Pezzo and K3 surfaces* (2006). [@AN06] [Source](<file:///home/dzack/Zotero/storage/NSGWX3VG/Del%20Pezzo%20and%20K3%20Surfaces%20-%20Valery%20Alexeev.pdf>).
 
-- Passes from a log del Pezzo surface of index at most two to its resolving DPN surface and associated K3 double cover. §§1.4–1.5, smooth divisor theorem and reduction to DPN surfaces.
-- Recovers fixed-locus data from the invariant lattice of the involution. §2.3 relates $(r,a,\delta)$ to the genus and number of fixed curves. Chapter 3 and Table 1 record the reflection diagrams for the elliptic cases.
+- Passes from a log del Pezzo surface of @{term:def:index} at most two to its resolving DPN surface and associated K3 double cover. §§1.4–1.5, smooth divisor theorem and reduction to DPN surfaces.
+- Recovers fixed-locus data from the invariant lattice of the @{term:def:endomorphism-monoid/involution}. §2.3 relates $(r,a,\delta)$ to the genus and number of fixed curves. Chapter 3 and Table 1 record the reflection diagrams for the elliptic cases.
 
 ## AS15 {#sec-coble-extracted-as15}
 
@@ -47,7 +47,7 @@ Grigoriy Blekherman, Jonathan Hauenstein, John Christian Ottem, Kristian Ranesta
 
 Serge Cantat, Igor Dolgachev. *Rational surfaces with a Large group of automorphisms* (2012). [@CD12] [Source](<file:///home/dzack/Zotero/storage/NHGMTEJQ/%5BCantat%202012%5D%20Rational%20surfaces%20with%20a%20large%20group%20of%20automorphisms.pdf>).
 
-- Relates contraction of a $(-1)$-curve on a Coble surface, in the paper's convention, to a Halphen surface of index two. Conversely, the blowup at a singular point of an irreducible nonmultiple fiber gives a Coble surface. Prop. 3.1.
+- Relates contraction of a $(-1)$-curve on a Coble surface, in the paper's convention, to a Halphen surface of @{term:def:halphen-surface-index/index} two. Conversely, the blowup at a singular point of an irreducible nonmultiple @{term:def:base-scheme/fiber} gives a Coble surface. Prop. 3.1.
 - Characterizes the configurations of nine Cremona-special points by their Halphen pencils. §4, especially §4.3 on sets of nine points.
 
 ## CDL25 {#sec-coble-extracted-cdl25}
@@ -55,7 +55,7 @@ Serge Cantat, Igor Dolgachev. *Rational surfaces with a Large group of automorph
 François Cossec, Igor Dolgachev, Christian Liedtke. *Enriques Surfaces I* (2025). [@CDL25] [Source](<file:///home/dzack/Zotero/storage/IPZVZIB4/%5BCossec%202024%5D%20Enriques%20surfaces%20I.pdf>).
 
 - Defines @{term:def:terminal-coble-surface/terminal-coble-surfaces} of K3 type by their disjoint boundary curves $C_i^2=-4$ in $\lvert-2K_V\rvert$. Def. 5.4.3 and the paragraphs following it. Table 5.1 gives the invariant lattices by boundary count $n$, including both parities at $n=8$.
-- For the first lattice $M_1$ of Table 5.1, constructs the open embedding of ample $M_1$-polarized K3 moduli into the $E_{10}(2)$-polarized locus, with period image open in Coble moduli. Prop. 5.4.6.
+- For the first @{term:def:lattice/lattice} $M_1$ of Table 5.1, constructs the open embedding of ample $M_1$-polarized K3 moduli into the $E_{10}(2)$-polarized locus, with @{term:def:period-map/period} @{term:def:codomain-of-a-map/image} open in Coble moduli. Prop. 5.4.6.
 
 ## Cob19 {#sec-coble-extracted-cob19}
 
@@ -76,14 +76,14 @@ Arthur Coble. *Algebraic geometry and Theta functions* (1929). [@Cob29] [Source]
 Igor Dolgachev, Shigeyuki Kondō. *Enriques Surfaces II* (2025). [@DK25] [Source](<file:///home/dzack/Zotero/storage/V3WS4ENC/%5BDolgachev%202024%5D%20Enriques%20Surfaces%20II.pdf>).
 
 - Constructs the canonical double cover of a terminal Coble surface of K3 type and gives the plane-sextic and Halphen models. Props. 9.1.1, 9.1.3 and 9.1.4. Cor. 9.1.5 bounds the number of boundary components.
-- For an unnodal Coble surface $V$, proves that $\operatorname{Aut}(V)$ acts faithfully on the Coble–Mukai lattice and its image contains $W(E_{10})(2)$. Thm. 9.6.1.
+- For an unnodal Coble surface $V$, proves that $\operatorname{Aut}(V)$ acts faithfully on the Coble–Mukai @{term:def:lattice/lattice} and its @{term:def:codomain-of-a-map/image} contains $W(E_{10})(2)$. Thm. 9.6.1.
 
 ## DM20 {#sec-coble-extracted-dm20}
 
 Igor Dolgachev, Dimitri Markushevich. *Lagrangian Tens of planes, Enriques surfaces and Holomorphic symplectic fourfolds* (2020). [@DM20] [Source](<file:///home/dzack/Zotero/storage/7F39RBI4/%5BDolgachev%202020%5D%20Lagrangian%20tens%20of%20planes%2C%20Enriques%20surfaces%20and%20holomorphic%20symplectic%20fourfolds.pdf>).
 
 - Tests ampleness of a Fano polarization via nondegeneracy of its canonical isotropic ten-sequence. Prop. 2.7. Thm. 2.8 constructs the ten half-fibers from a nondegenerate supermarking.
-- In §5, “Coble surfaces,” takes a plane model of a terminal Coble surface of K3 type and identifies the image of its anti-bicanonical divisor as a sextic. The one-component case gives a blowup of ten points.
+- In §5, “Coble surfaces,” takes a plane model of a terminal Coble surface of K3 type and identifies the @{term:def:codomain-of-a-map/image} of its anti-bicanonical divisor as a sextic. The one-component case gives a blowup of ten points.
 
 ## Dol12 {#sec-coble-extracted-dol12}
 
@@ -96,14 +96,14 @@ Igor V. Dolgachev. *Classical algebraic geometry: A Modern View* (2012). [@Dol12
 
 Igor Dolgachev. *Salem numbers and Enriques surfaces* (2017). [@Dol17] [Source](<file:///home/dzack/Zotero/storage/7XDQ2H42/%5BDolgachev%202017%5D%20Salem%20numbers%20and%20Enriques%20surfaces.pdf>).
 
-- Computes dynamical degrees for products of double-plane involutions on Enriques surfaces. §§2.2 and 3.1–3.2 specify the involutions and the products used in the computations.
-- Constructs Coble surfaces of Hessian type by specializing a Hessian quartic to acquire an additional singular point fixed by the involution. §5.2 treats the Cayley cubic at $t=1/4$.
+- Computes dynamical degrees for products of double-plane @{term:def:endomorphism-monoid/involutions} on Enriques surfaces. §§2.2 and 3.1–3.2 specify the @{term:def:endomorphism-monoid/involutions} and the products used in the computations.
+- Constructs Coble surfaces of Hessian type by specializing a Hessian quartic to acquire an additional singular point fixed by the @{term:def:endomorphism-monoid/involution}. §5.2 treats the Cayley cubic at $t=1/4$.
 
 ## DZ99 {#sec-coble-extracted-dz99}
 
 I. Dolgachev, D. -Q. Zhang. *Coble Rational Surfaces* (1999). [@DZ99] [Source](<file:///home/dzack/Zotero/storage/JJQ3M4P9/%5BDolgachev%201999%5D%20Coble%20rational%20surfaces.pdf>).
 
-- Classifies the construction from a chosen exceptional curve $E$ on a minimal Coble surface $X$ by the mobile part $\lvert M\rvert$ of $\lvert-2K_X+2E\rvert$. When $p_a(M)=1$ and $M^2=0$, Thm. 2.5 recovers $X$ by blowing up a singular point of a nonmultiple fiber of an index-two Halphen surface.
+- Classifies the construction from a chosen exceptional curve $E$ on a minimal Coble surface $X$ by the mobile part $\lvert M\rvert$ of $\lvert-2K_X+2E\rvert$. When $p_a(M)=1$ and $M^2=0$, Thm. 2.5 recovers $X$ by blowing up a singular point of a nonmultiple @{term:def:base-scheme/fiber} of an index-two Halphen surface.
 - Lists plane-sextic configurations for basic surfaces of rational type. §5, Thm. 5.4.
 
 ## GK20 {#sec-coble-extracted-gk20}
@@ -117,21 +117,21 @@ Marco Golla, Fabien Kütle. *Symplectic Isotopy of rational Cuspidal Sextics and
 
 Eiji Horikawa. *On the Periods of Enriques surfaces, II* (1977). [@Hor77] [Source](<file:///home/dzack/Zotero/storage/9XGAFJ7Z/%5BHorikawa%201977%5D%20On%20the%20periods%20of%20enriques%20surfaces%2C%20II.pdf>).
 
-- Identifies the image of the Enriques period map with the complement of the root hypersurfaces in the arithmetic quotient and proves uniqueness of the surface at each point of the complement. Main Theorem.
-- In the construction following the Main Theorem, realizes the surface birationally as a double cover of $\mathbf P^1\times\mathbf P^1$ and specifies the branch fibers for projection to the second factor.
+- Identifies the @{term:def:codomain-of-a-map/image} of the Enriques @{term:def:period-map/period-map} with the complement of the root hypersurfaces in the arithmetic quotient and proves uniqueness of the surface at each point of the complement. Main Theorem.
+- In the construction following the Main Theorem, realizes the surface birationally as a double cover of $\mathbf P^1\times\mathbf P^1$ and specifies the branch @{term:def:base-scheme/fibers} for projection to the second factor.
 
 ## KK72 {#sec-coble-extracted-kk72}
 
 Peter Kiernan, Shoshichi Kobayashi. *Satake compactification and Extension of Holomorphic Mappings* (1972). [@KK72] [Source](<file:///home/dzack/Zotero/storage/RJTDSW4G/%5BKiernan%201972%5D%20Satake%20compactification%20and%20extension%20of%20holomorphic%20mappings.pdf>).
 
-- For an arithmetic quotient $D/\Gamma$ of a bounded symmetric domain, extends a holomorphic map into a hyperbolically embedded complex subspace $M\subset Y$ to the Satake compactification with target $Y$. §5, Thm. 1.
-- Establishes the distance estimate for nested cylindrical sets in a Siegel domain used to control approach to a boundary component. §4, Lem. 4.5.
+- For an arithmetic quotient $D/\Gamma$ of a bounded symmetric [domain]{.other-sense}, extends a holomorphic map into a hyperbolically embedded complex subspace $M\subset Y$ to the Satake compactification with target $Y$. §5, Thm. 1.
+- Establishes the distance estimate for nested cylindrical sets in a Siegel [domain]{.other-sense} used to control approach to a boundary component. §4, Lem. 4.5.
 
 ## Mor81 {#sec-coble-extracted-mor81}
 
 David R. Morrison. *Semistable degenerations of Enriques’ and Hyperelliptic surfaces* (1981). [@Mor81] [Source](<file:///home/dzack/Zotero/storage/I3UT2AJN/%5BMorrison%201981%5D%20Semistable%20degenerations%20of%20Enriques%E2%80%99%20and%20hyperelliptic%20surfaces.pdf>).
 
-- Uses the triple-point, normal-bundle, and canonical-bundle formulas to constrain the components and double curves of a semistable fiber. §§1.1–1.4.
+- Uses the triple-point, normal-bundle, and canonical-bundle formulas to constrain the components and double curves of a semistable @{term:def:base-scheme/fiber}. §§1.1–1.4.
 - Classifies the configurations for degenerations of surfaces with $2K\sim0$; the double cover distinguishes the disk and real-projective-plane cases. §§5–6.
 
 ## Nik80 {#sec-coble-extracted-nik80}
@@ -153,14 +153,14 @@ Howard Nuer. *Unirationality of moduli spaces of special Cubic fourfolds and K3 
 Martin C Olsson. *Semistable degenerations and Period spaces for polarized K3 surfaces* (2004). [@Ols04] [Source](<file:///home/dzack/Zotero/storage/J4UA3DYD/local-write-api-1782469131861-B99KVK3J.pdf>).
 
 - Represents the functor of semistable log structures by a log scheme with a finite-type monomorphism to the base. Thm. 2.5. Rem. 2.6 identifies nonemptiness over an algebraically closed field with $d$-semistability.
-- For a special log semistable morphism cohomologically flat in dimension zero in the sense of §4, the sheaf of isomorphism classes of log line bundles is an algebraic space. Def. 4.5 and Cor. 4.6.
+- For a special log semistable @{term:def:cells/morphism} cohomologically flat in dimension zero in the sense of §4, the sheaf of @{term:def:isomorphism-of-objects/isomorphism} classes of log line bundles is an algebraic space. Def. 4.5 and Cor. 4.6.
 
 ## PS71 {#sec-coble-extracted-ps71}
 
 I. I. Piatetski-Shapiro, I. R. Shafarevich. *Torelli’s theorem for algebraic surfaces of Type K3* (1971). [@PS71] [Source](<file:///home/dzack/Zotero/storage/CW6S8CWJ/local-write-api-1795123889400-PS71_MathUSSRIzv5_547-588.pdf>).
 
-- Proves global Torelli for algebraic K3 surfaces by first treating special Kummer surfaces with elliptic pencils (§§4–5), then passing to general periods (§6).
-- Shows that an automorphism acting trivially on $H^2(X,\mathbf Z)$ is the identity. §2, Prop. 2. The corollary to Thm. 1 in that section gives the local period isomorphism for the marked family.
+- Proves global Torelli for algebraic K3 surfaces by first treating special Kummer surfaces with elliptic pencils (§§4–5), then passing to general @{term:def:period-map/periods} (§6).
+- Shows that an automorphism acting trivially on $H^2(X,\mathbf Z)$ is the identity. §2, Prop. 2. The corollary to Thm. 1 in that section gives the local @{term:def:period-map/period} @{term:def:isomorphism-of-objects/isomorphism} for the marked family.
 
 ## Sha81a {#sec-coble-extracted-sha81a}
 
@@ -171,7 +171,7 @@ Jayant Shah. *Projective degenerations of Enriques’ surfaces* (1981). [@Sha81a
 
 ## Ste91 {#sec-coble-extracted-ste91}
 
-Hans Sterk. Compactifications of the period space of @{term:def:enriques-surface/enriques-surfaces}. I (1991). [@Ste91] [Source](<file:///home/dzack/Zotero/storage/USRNMNIP/%5BSterk%201991%5D%20Compactifications%20of%20the%20period%20space%20of%20Enriques%20surfaces.%20I.pdf>).
+Hans Sterk. Compactifications of the @{term:def:hsd-period-domain/period} space of @{term:def:enriques-surface/enriques-surfaces}. I (1991). [@Ste91] [Source](<file:///home/dzack/Zotero/storage/USRNMNIP/%5BSterk%201991%5D%20Compactifications%20of%20the%20period%20space%20of%20Enriques%20surfaces.%20I.pdf>).
 
-- Classifies primitive isotropic vectors for the arithmetic group of the degree-two Enriques period space. Prop. 4.2.3 gives representatives; Rem. 4.2.4 counts five zero-dimensional boundary components.
-- Classifies the one-dimensional boundary components by primitive isotropic planes. Equations (4.3.16)–(4.3.17) describe the components, and diagram (4.4) gives their incidence with the zero-cusps. The later comparison with Coble cusps is @thm:coble-zero-cusp-sterk-two.
+- Classifies @{term:def:saturation/primitive} isotropic vectors for the arithmetic group of the degree-two Enriques @{term:def:hsd-period-domain/period} space. Prop. 4.2.3 gives representatives; Rem. 4.2.4 counts five zero-dimensional boundary components.
+- Classifies the one-dimensional boundary components by @{term:def:saturation/primitive} isotropic planes. Equations (4.3.16)–(4.3.17) describe the components, and diagram (4.4) gives their incidence with the zero-cusps. The later comparison with Coble cusps is @thm:coble-zero-cusp-sterk-two.

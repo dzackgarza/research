@@ -12,7 +12,7 @@ tags:
 
 ## Length table
 
-$\ell(L)$ is the minimal cardinality of a set of group generators of the discriminant group $A_L$.
+$\ell(L)$ is the minimal cardinality of a set of @{term:def:group/group} generators of the discriminant group $A_L$.
 
 | $L$ | $A_L$ | $\ell(L)$ |
 | --- | --- | --- |
@@ -77,7 +77,7 @@ of [Explicit root vectors and the folded Sterk diagrams](#sec-root-vectors-and-f
 |  | Type II | Type III |
 | --- | --- | --- |
 | Boundary strata | 1-cusps, curves $C_i$ | 0-cusps, points $p_j$ |
-| Sublattice type | primitive isotropic planes in $L$ | primitive isotropic lines in $L$ |
+| Sublattice type | @{term:def:saturation/primitive} isotropic planes in $L$ | @{term:def:saturation/primitive} isotropic lines in $L$ |
 | Subdiagram type | maximal parabolic | maximal elliptic |
 
 ## $E_8$ Gram matrix
@@ -131,14 +131,14 @@ The covering $F_{\En,2}\to F_{K3,\En}$ is finite of degree $2^7\cdot17\cdot31$.
 
 ## The four Coble groups
 
-The four period-domain groups are defined in @def:gamma-co-groups and compared in @rmk:gamma-co-stable and @prop:gamma-co-images.
+The four period-domain @{term:def:group/groups} are defined in @def:gamma-co-groups and compared in @rmk:gamma-co-stable and @prop:gamma-co-images.
 
-| group | what defines it | source |
+| @{term:def:group/group} | what defines it | source |
 | --- | --- | --- |
 | $\Gamma^{\mathrm{un}}_\Co = \Orth(T_\Co)$ | the moduli space of Coble surfaces is an open subset of $\bD(N)/\Orth(N)$, $N = \generators{2}\oplus E(2) = T_\Co$ | [@DK13, (3.6), Prop. 3.2, p. 513] |
 | $\Gamma_\Co=\Orth^+(T_\Co)$ | integral anti-invariant monodromy of the universal K3 family over the unmarked cover stack $\mathcal K^{\mathrm{an}}$ | @thm:gamma-co-is-the-stack-monodromy, @def:gamma-co-groups(1) |
 | $\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T_\Co)$ | integral anti-invariant monodromy of the universal K3 family over the classical degree-two cover stack $\mathcal K_2^{\mathrm{an},\mathrm{cl}}$ | @thm:gamma-co-is-the-stack-monodromy, @def:gamma-co-groups(5), @prop:gamma-co-images(3) |
-| $\widetilde\Orth^+(T_\Co)$ | the stable subgroup $\Orth^+(T_\Co)\intersect\ker\bar\rho$, equal to the image of $\Stab_{\Gamma_\En}(\delta)$ (@prop:gamma-co-images(1)) | [@DK13, (2.1)] |
+| $\widetilde\Orth^+(T_\Co)$ | the stable subgroup $\Orth^+(T_\Co)\intersect\ker\bar\rho$, equal to the @{term:def:codomain-of-a-map/image} of $\Stab_{\Gamma_\En}(\delta)$ (@prop:gamma-co-images(1)) | [@DK13, (2.1)] |
 
-The stable positive group is the monodromy image of the invariant-marked cover stack, by @cor:coble-invariant-marking-monodromy, and not of the unmarked stack. The chosen labelled plane presentation still has its own monodromy question (@qst:gamma-co-sign-is-realised).
-The integral orbit counts are as follows: the full group and its component-preserving subgroup (the actual unpolarized monodromy) have one line orbit, one plane orbit and one flag orbit; the @{term:def:mm-integral-spinor-data} and its positive subgroup have $527$ line orbits, $189\,720$ plane orbits and $569\,160$ flag orbits; the full restricted stabilizer and its positive subgroup (the actual degree-two monodromy) have four line orbits, seven plane orbits and thirteen flag orbits, with thirteen incidence edges. The line, plane and flag theorems are @thm:coble-integral-lifting-fibre and @cor:coble-flag-counts-per-group, and the positive-group agreement is @rmk:coble-monodromy-counts. These counts describe the arithmetic Baily--Borel boundary.
+The stable positive @{term:def:group/group} is the monodromy @{term:def:codomain-of-a-map/image} of the invariant-marked cover stack, by @cor:coble-invariant-marking-monodromy, and not of the unmarked stack. The chosen labelled plane presentation still has its own monodromy question (@qst:gamma-co-sign-is-realised).
+The integral orbit counts are as follows: the full @{term:def:group/group} and its component-preserving subgroup (the actual unpolarized monodromy) have one line orbit, one plane orbit and one flag orbit; the @{term:def:mm-integral-spinor-data} and its positive subgroup have $527$ line orbits, $189\,720$ plane orbits and $569\,160$ flag orbits; the full restricted stabilizer and its positive subgroup (the actual degree-two monodromy) have four line orbits, seven plane orbits and thirteen flag orbits, with thirteen incidence edges. The line, plane and flag theorems are @thm:coble-integral-lifting-fibre and @cor:coble-flag-counts-per-group, and the positive-group agreement is @rmk:coble-monodromy-counts. These counts describe the arithmetic Baily--Borel boundary.

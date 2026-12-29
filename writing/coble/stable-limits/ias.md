@@ -14,8 +14,8 @@ by the pseudofan $\mathcal F(V,D)$ of an anticanonical pair
 representative after corner blow-ups and a sequence of successively
 contractible $(-1)$-curves outside its boundary whose contraction gives
 a toric pair. Record, with multiplicity, the rays corresponding to the
-boundary components meeting those exceptional curves. An isomorphism
-of two such singularities is an affine isomorphism of the cone germs
+boundary components meeting those exceptional curves. An @{term:def:isomorphism-of-objects/isomorphism}
+of two such singularities is an affine @{term:def:isomorphism-of-objects/isomorphism} of the cone germs
 for which the transported and target multisets of rays determine the
 same deformation type of anticanonical pair after corner blow-ups
 [@ABE22, Definitions 5.8--5.10].
@@ -24,9 +24,9 @@ same deformation type of anticanonical pair after corner blow-ups
 Thus an integral-affine sphere in this chapter has both the underlying
 structure of @def:singular-integral-affine-surface and the local
 singularity data of @def:singular_ias [@ABE22, Definition 5.11]. A Type
-III Kulikov central fiber supplies these data through its component
+III Kulikov central @{term:def:base-scheme/fiber} supplies these data through its component
 anticanonical pairs. Conversely, a unit-lattice-triangulated sphere
-determines the central fiber only up to topologically trivial
+determines the central @{term:def:base-scheme/fiber} only up to topologically trivial
 deformations; the gluing parameters remain to be specified
 [@ABE22, Theorem 5.16; @AE22, Construction 6.15]. The total singularity
 charge is $24$, independently of the number of singular points
@@ -59,7 +59,7 @@ nef and at least one $L_i$ is big [@ABE22, Definition 5.18].
 
 The weighted graph alone describes the divisor when $B$ is generic,
 meaning that its singularities are $24$ distinct $I_1$ points. The
-conditions on its primitive incident vectors $e_{ij}$ are
+conditions on its @{term:def:saturation/primitive} incident vectors $e_{ij}$ are
 $\sum_j n_{ij}e_{ij}=0$ at a smooth vertex and
 $\sum_j n_{ij}e_{ij}\in\bZ e$ at an $I_1$ vertex whose monodromy-invariant
 direction is $e$. In that case the weights determine the line bundles;
@@ -68,16 +68,16 @@ at general singularities the definition retains the $L_i$
 
 ## Monodromy, fiber class, and affine volume {#sec-ias-monodromy-volume}
 
-Let $B$ be a generic @{term:def:singular-integral-affine-surface/integral-affine-sphere} triangulated into lattice
+Let $B$ be a generic @{term:def:singular-integral-affine-surface/integral-affine-sphere} triangulated into @{term:def:lattice/lattice}
 triangles of normalized volume $1$, and let
 $\mu\colon(S,\omega)\to B$ be its Lagrangian torus fibration. The
-class $f=[\mu^{-1}(p)]$ for a regular point $p\in B$ is the fiber class.
-It is also represented by a nodal $I_1$ fiber, whose class is the
-specialization of the nearby smooth fibers. For a Type III Kulikov
+class $f=[\mu^{-1}(p)]$ for a regular point $p\in B$ is the @{term:def:base-scheme/fiber} class.
+It is also represented by a nodal $I_1$ @{term:def:base-scheme/fiber}, whose class is the
+specialization of the nearby smooth @{term:def:base-scheme/fibers}. For a Type III Kulikov
 degeneration with dual complex $B$, the diffeomorphism of
 [@AET23, Theorem 2.43] carries $f$ to the @{term:cons:lefschetz-periods} $\delta$
 and $[\omega]$ to the monodromy invariant $\lambda$ in
-$\delta^\perp/\bZ\delta\otimes\RR$. Thus the fiber class does not
+$\delta^\perp/\bZ\delta\otimes\RR$. Thus the @{term:def:base-scheme/fiber} class does not
 depend on which $I_1$ point is used to represent it.
 
 In this normalization,
@@ -102,16 +102,15 @@ induces $R_{\mathrm{IA}}$, the same diffeomorphism identifies this
 visible-surface class with $c_1(\mathcal L_t)$ in
 $\delta^\perp/\bZ\delta$ [@AET23, Definitions 2.40--2.42 and Theorem 2.43].
 
-Near a Type III cusp, [@AET23, Proposition 3.2] says that the period
-map, after quotient by the cusp's unipotent group, is asymptotic to a
+Near a Type III cusp, [@AET23, Proposition 3.2] says that the @{term:def:period-map/period-map}, after quotient by the cusp's unipotent @{term:def:group/group}, is asymptotic to a
 translate of the cocharacter $t\mapsto t^\lambda$ in the boundary
 torus $(I^\perp/I)\otimes\CC^*$. In torus coordinates this means a
 leading term $c\,t^\lambda$ with a holomorphic correction tending to
 the identity as $t\to0$. This is the nilpotent orbit approximation;
-the translate $c$ records limiting period data, and the cocharacter
+the translate $c$ records limiting @{term:def:period-map/period} data, and the cocharacter
 $\lambda$ records the monodromy direction.
 
-At Sterk cusp $1$, the @{term:def:enriques-surface/enriques-involution} acts freely on the Type III @{term:def:singular-integral-affine-surface/integral-affine-sphere} by the antipodal map [@AEGS25, Prop. 4.8]. Its quotient is an integral affine $\RP^2$. Each singularity downstairs has two lifts of the same charge upstairs, so the quotient has total charge $12$. This gives the charge-$12$ model sought by viewing an Enriques degeneration as the quotient of its charge-$24$ K3 cover. The equivariant divisor-model construction and smoothing, including its period condition, are given in [@AEGS25, Thm. 4.6]; the stable pair follows by the descended ramification contraction [@AEGS25, Cor. 4.9].
+At Sterk cusp $1$, the @{term:def:enriques-surface/enriques-involution} acts freely on the Type III @{term:def:singular-integral-affine-surface/integral-affine-sphere} by the antipodal map [@AEGS25, Prop. 4.8]. Its quotient is an integral affine $\RP^2$. Each singularity downstairs has two lifts of the same charge upstairs, so the quotient has total charge $12$. This gives the charge-$12$ model sought by viewing an Enriques degeneration as the quotient of its charge-$24$ K3 cover. The equivariant divisor-model construction and smoothing, including its @{term:def:period-map/period} condition, are given in [@AEGS25, Thm. 4.6]; the stable pair follows by the descended ramification contraction [@AEGS25, Cor. 4.9].
 
 ## Symington polytopes and the mirror construction {#sec-symington-polytopes}
 
@@ -145,14 +144,14 @@ The existence of suitable toric models and surgeries is addressed in
 of the construction uses a degeneration to a nodal boundary followed
 by node-smoothing surgery [@AE22, Construction 6.16].
 
-For the degree-two and involution constructions, zero-length boundary
+For the degree-two and @{term:def:endomorphism-monoid/involution} constructions, zero-length boundary
 parameters are treated by the singularity-collision constructions of
 [@AET23, §§6B--6D, especially Theorem 6.29; @AE22, §8D]. The local
 data at a collision are the resulting integral-affine singularity
 of @def:singular_ias, rather than a list of distinct $I_1$ points.
 
 In the specific mirror construction of [@AEGS25, §4.2], the chosen
-mirror lattice and roots $\alpha_i$ give intersection coordinates
+mirror @{term:def:lattice/lattice} and roots $\alpha_i$ give intersection coordinates
 $\ell_i=\lambda\cdot\alpha_i$. The notation $P(\lambda)$ refers to
 the Symington polytope made from that mirror surface and its chosen
 toric model. The associated sphere is obtained by the prescribed
@@ -165,7 +164,7 @@ both it and the divisor data $R_{\IA}$ must be specified. In the
 ramification construction the equator supports the divisor, with
 weights supplied by the polarization [@AE22, §7; @AEGS25, §4.2].
 The equivariant Kulikov and divisor models realizing these spheres
-use the realization and period arguments of [@AE22, Theorem 8.3] and
+use the realization and @{term:def:period-map/period} arguments of [@AE22, Theorem 8.3] and
 [@AEGS25, Theorems 4.4 and 4.6]. The
 [mirror-lattice comparison](#sec-mirror-lattices-half-twist) below
 records the additional half-twist in the Enriques construction.
@@ -173,7 +172,7 @@ records the additional half-twist in the Enriques construction.
 ::: {#fig-moduli-degeneration .figure}
 \input{tikz/moduli_space_degeneration.tikz}
 
-A one-parameter family $\mcx \to C$ of surfaces over a curve $C \iscontainedin \mcm$ in the moduli space, with fibers $\mcx_0$ and $\mcx_t$ over interior points and the limit $\mcx_\infty$ over the boundary point $\infty$.
+A one-parameter family $\mcx \to C$ of surfaces over a curve $C \iscontainedin \mcm$ in the moduli space, with @{term:def:base-scheme/fibers} $\mcx_0$ and $\mcx_t$ over interior points and the limit $\mcx_\infty$ over the boundary point $\infty$.
 :::
 
 ::: {#fig-typeiikdg .figure}
@@ -203,7 +202,7 @@ A combinatorial @{term:def:kulikov-model} whose dual complex is $B_3(\ell)$ at S
 \pic {object=ias/sterk3-ias};
 \end{tikzpicture}
 
-The integral affine structure $B_3(\ell)$ at Sterk cusp $3$, $\ell = (2, 0^{15}, 2, 4, 6, 4, 0, 4)$ [@AEGS25, Ex. 4.13, Fig. 13], drawn in the plane: five integral affine singularities are marked with their charges, solid segments are the edges of the triangulation of the shaded region, and dashed segments are the lattice lines outside it.
+The integral affine structure $B_3(\ell)$ at Sterk cusp $3$, $\ell = (2, 0^{15}, 2, 4, 6, 4, 0, 4)$ [@AEGS25, Ex. 4.13, Fig. 13], drawn in the plane: five integral affine singularities are marked with their charges, solid segments are the edges of the triangulation of the shaded region, and dashed segments are the @{term:def:lattice/lattice} lines outside it.
 :::
 
 ::: {#fig-ias2-disc-slice .figure}
@@ -292,7 +291,7 @@ Which closure and integrality conditions turn these formal assignments
 into @{term:def:singular-integral-affine-surface/integral-affine-spheres} with an @{term:def:enriques-surface/enriques-involution}?
 
 For cusp $2$, which choices of the additional vector $w$ from the
-Heegner move close the polygon and satisfy the lattice conditions?
+Heegner move close the polygon and satisfy the @{term:def:lattice/lattice} conditions?
 For cusp $3$, what are the closure equations and the dimension of the
 resulting family? For cusp $4$, are the alternating edge weights
 compatible with polygon closure and the Enriques involution, and
@@ -311,18 +310,18 @@ Research: [research#740](https://github.com/dzackgarza/research/issues/740).
 
 Given a Vinberg chamber at an Enriques zero-cusp and an invariant
 monodromy vector, which additional affine, triangulation, and @{term:cons:embedding-gluing-data}
-recover its Type III @{term:def:kulikov-model/kulikov-models} with both commuting involutions?
+recover its Type III @{term:def:kulikov-model/kulikov-models} with both commuting @{term:def:endomorphism-monoid/involutions}?
 Conversely, how does a chosen equivariant @{term:def:kulikov-model} determine the
 chamber data? The constructions in @sec-type-iii-ias give the local
-dictionary; the gluing periods and changes of model must also be tracked.
+dictionary; the gluing @{term:def:period-map/periods} and changes of model must also be tracked.
 :::
 
 ## Mirror lattices and the Enriques half-twist {#sec-mirror-lattices-half-twist}
 
 ::: {.definition #def:admissible-mirror-cusp title="An admissible isotropic vector" defines="$m$-admissible"}
-Let $M\hookrightarrow\lkt$ be a primitive (@def:primitive-embedding) hyperbolic lattice (@not:reflection-groups-sign-convention) and put
-$N=M^\perp$. A primitive @{term:def:orthogonal-complement/isotropic} vector $f\in N$ is @{term:def:admissible-mirror-cusp}
-if $\operatorname{div}_N(f)=m$ and there is a primitive isotropic
+Let $M\hookrightarrow\lkt$ be a @{term:def:saturation/primitive} hyperbolic lattice (@not:reflection-groups-sign-convention) and put
+$N=M^\perp$. A @{term:def:saturation/primitive} @{term:def:orthogonal-complement/isotropic} vector $f\in N$ is @{term:def:admissible-mirror-cusp}
+if $\operatorname{div}_N(f)=m$ and there is a @{term:def:saturation/primitive} isotropic
 $g\in N$ with $(f,g)=m$ and $\operatorname{div}_N(g)=m$
 [@Dol96, §5, Definition preceding Lemma 5.4].
 :::
@@ -356,7 +355,7 @@ After fixing this embedding and a positive chamber, Dolgachev's mirror
 moduli space is the moduli of $\check M$-polarized K3 surfaces
 [@Dol96, §6]. The summand is the scaled @{term:def:hyperbolic-plane} $U(m)$.
 
-For K3 surfaces with a nonsymplectic involution, the equivariant
+For K3 surfaces with a nonsymplectic @{term:def:endomorphism-monoid/involution}, the equivariant
 Lagrangian torus fibrations of [@AE22, Theorem 7.4] use a mirror invariant
 lattice
 $$
@@ -370,10 +369,10 @@ $\widehat S=(10,10,1)$ and $(10,10,0)$, respectively, the equator is a
 smooth integral affine circle and each hemisphere has twelve $I_1$
 singularities. In the Halphen case the boundary identification is the
 identity. In the Enriques case it is a half-twist; the resulting
-involution is free and its quotient base is $\mathbb{RP}^2$.
+@{term:def:endomorphism-monoid/involution} is free and its quotient base is $\mathbb{RP}^2$.
 
 The half-twist has an algebraic counterpart. Let $Y$ be an index-two
-Halphen surface with multiple fiber $2D$, and put
+Halphen surface with multiple @{term:def:base-scheme/fiber} $2D$, and put
 $a=\OO_D(D)\in\Pic^0(D)[2]$. This is nontrivial. Glue two copies of
 $Y$ along $D$ by translation by $a$. Exchanging the two components then
 acts on their common elliptic curve by the fixed-point-free translation
@@ -382,16 +381,16 @@ $$
 \OO_D(D)\otimes t_a^*\OO_D(D)\cong\OO_D,
 $$
 so the glued surface is $d$-semistable. In the smoothing construction
-of [@AE22, Lemma 7.1], the invariant numerical lattice before imposing
-the period is $E_8(2)\oplus\langle v,d\rangle$, with
-$v^2=-2$, $d^2=0$, $(v,d)=1$. The period sends both $v$ and $d$ to $a$,
-so its kernel on this summand is
+of [@AE22, Lemma 7.1], the invariant numerical @{term:def:lattice/lattice} before imposing
+the @{term:def:period-map/period} is $E_8(2)\oplus\langle v,d\rangle$, with
+$v^2=-2$, $d^2=0$, $(v,d)=1$. The @{term:def:period-map/period} sends both $v$ and $d$ to $a$,
+so its @{term:def:kernel-cokernel} on this summand is
 $$
 \langle v+d,2d\rangle\cong U(2).
 $$
-The invariant Picard lattice of a generic smoothing is therefore
-$E_8(2)\oplus U(2)$, and the free involution extends to that smoothing.
-On the integral affine base, an even equatorial lattice length permits
+The invariant Picard @{term:def:lattice/lattice} of a generic smoothing is therefore
+$E_8(2)\oplus U(2)$, and the free @{term:def:endomorphism-monoid/involution} extends to that smoothing.
+On the integral affine base, an even equatorial @{term:def:lattice/lattice} length permits
 the half-twist to preserve the marking; replacing $L$ by $2L$ achieves
 this condition [@AE22, §8E].
 
@@ -412,7 +411,7 @@ superpotential or categorical equivalence forms part of the answer?
 
 Research: [research#655](https://github.com/dzackgarza/research/issues/655).
 
-Fix the polarized moduli functor and the group $\Gamma\leq\Orth^+(T)$ used for its period problem. A geometric assertion uses its universal monodromy group; replacing that group by an arithmetic candidate requires the comparison in @prob:group-identification. For a primitive isotropic vector $e\in T$, put
+Fix the polarized moduli functor and the @{term:def:group/group} $\Gamma\leq\Orth^+(T)$ used for its @{term:def:period-map/period} problem. A geometric assertion uses its universal monodromy group; replacing that @{term:def:group/group} by an arithmetic candidate requires the comparison in @prob:group-identification. For a @{term:def:saturation/primitive} isotropic vector $e\in T$, put
 $$
 L_e=e^\perp/\ZZ e,\qquad
 G_e=\operatorname{im}\qty{\operatorname{Stab}_\Gamma(e)\to\Orth(L_e)}.
@@ -428,9 +427,9 @@ $$
 G_{e,\lambda,r}\longrightarrow
 \operatorname{Aut}_{\mathrm{IA}}(B,R_{\mathrm{IA}},\mathcal G_r),
 $$
-where $R_{\mathrm{IA}}$ is the full divisor of @def:integral-affine-divisor and $\mathcal G_r$ is the support of the local-system-valued cycle in @def:coble-integral-affine-tuple, with its integer vector coefficients. The action must preserve the component line bundles, singularity charts and cycle coefficients, and transport its quotient marking and selected full lift compatibly with the prescribed lattice action. At a collision, use the specified regularization and its cycle transport. Prove that the resulting action agrees with the full stabilizer action under the mirror and specialization comparisons. Determine its kernel and whether its image is finite.
+where $R_{\mathrm{IA}}$ is the full divisor of @def:integral-affine-divisor and $\mathcal G_r$ is the support of the local-system-valued cycle in @def:coble-integral-affine-tuple, with its integer vector coefficients. The action must preserve the component line bundles, singularity charts and cycle coefficients, and transport its quotient marking and selected full lift compatibly with the prescribed @{term:def:lattice/lattice} action. At a collision, use the specified regularization and its cycle transport. Prove that the resulting action agrees with the full stabilizer action under the mirror and specialization comparisons. Determine its @{term:def:kernel-cokernel} and whether its @{term:def:codomain-of-a-map/image} is finite.
 
 For every model in the stated Coble family, construct a unimodular triangulation invariant under this full action after the allowed integral dilation, finite base change and compatible refinements. Require $\mathcal G_r$ and the weighted divisor graph to be subcomplexes; retain the component line bundles and describe the action and triangulation at every singular vertex, including nonsimple singularities. Prove the hypotheses of the particular Kulikov/divisor-model realization theorem used in @qst:ias-model-correspondence.
 
-An action preserving a finite triangulation permutes its finitely many vertices; an integral-affine automorphism in the kernel fixes each regular triangle pointwise, hence fixes $B$ by continuity. Thus such an action has finite image. If the proposed stabilizer action has infinite image, identify the obstruction and determine the appropriate model or precise equivariant replacement; restricting to an arbitrary finite subgroup does not answer this question.
+An action preserving a finite triangulation permutes its finitely many vertices; an integral-affine automorphism in the @{term:def:kernel-cokernel} fixes each regular triangle pointwise, hence fixes $B$ by continuity. Thus such an action has finite @{term:def:codomain-of-a-map/image}. If the proposed stabilizer action has infinite @{term:def:codomain-of-a-map/image}, identify the obstruction and determine the appropriate model or precise equivariant replacement; restricting to an arbitrary finite subgroup does not answer this question.
 :::

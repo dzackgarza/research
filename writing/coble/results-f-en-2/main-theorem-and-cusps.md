@@ -2,7 +2,7 @@
 
 ## The main theorem
 
-The degree-six polarized Enriques model arising from Enriques' original construction has a stable-pair compactification described for a four-dimensional subfamily [@Sch22]. The full family has dimension ten. Numerical degree two is the smallest positive degree for an Enriques polarization. Its universal K3 cover also has a nonsymplectic involution whose fixed locus contains a curve, so the stable-pair theory of K3 surfaces with such involutions applies [@AE22].
+The degree-six polarized Enriques model arising from Enriques' original construction has a stable-pair compactification described for a four-dimensional subfamily [@Sch22]. The full family has dimension ten. Numerical degree two is the smallest positive degree for an Enriques polarization. Its universal K3 cover also has a nonsymplectic @{term:def:endomorphism-monoid/involution} whose fixed locus contains a curve, so the stable-pair theory of K3 surfaces with such @{term:def:endomorphism-monoid/involutions} applies [@AE22].
 
 ::: {.theorem #thm:fen2_main title="Compactification of $\fentwo$"}
 
@@ -13,16 +13,16 @@ Let $\semitorfan = \theset{\semifan{F}_k}_{k=1}^5$ be the collection of folded s
 
 2. This compactification is toroidal over the $0$-cusps $2$ and $4$, their adjacent $1$-cusps, and the $1$-cusp $35$, and strictly semitoroidal over all other cusps [@AEGS25, Lem. 5.7].
 
-3. Let $B$ be the closure of the image of $\fentwo$ in $\ksbacpt{\fttz}$.
-   There is a classifying morphism $\normalize{B}\to\ksbacpt{\fentwo}$, and it is finite [@AEGS25, proof of Thm. 5.9].
+3. Let $B$ be the closure of the @{term:def:codomain-of-a-map/image} of $\fentwo$ in $\ksbacpt{\fttz}$.
+   There is a classifying @{term:def:cells/morphism} $\normalize{B}\to\ksbacpt{\fentwo}$, and it is finite [@AEGS25, proof of Thm. 5.9].
 :::
 
 ::: {.proof}
 By [@AEGS25, Definition 5.3 and Lemma 5.5] the restriction of the K3 ramification semifan is the collection of folded semifans in the statement.
-The normalized image $B^\nu$ has this semitoroidal structure.
-The coarse classifying morphism in [@AEGS25, proof of Theorem 5.9] is an isomorphism on the common dense interior.
+The normalized @{term:def:codomain-of-a-map/image} $B^\nu$ has this semitoroidal structure.
+The coarse classifying @{term:def:cells/morphism} in [@AEGS25, proof of Theorem 5.9] is an @{term:def:isomorphism-of-objects/isomorphism} on the common dense interior.
 The double-curve comparison there excludes a strictly coarser semifan, so this proper map is finite.
-It is thus the normalization of its image, which is the Enriques stable-pair closure.
+It is thus the normalization of its @{term:def:codomain-of-a-map/image}, which is the Enriques stable-pair closure.
 The toroidal loci are the fan cases of [@AEGS25, Lemmas 5.6 and 5.7].
 :::
 
@@ -44,15 +44,15 @@ There exists a @{term:def:closed-subscheme} $X \subset \fttz$ such that $\fentwo
 
 ::: {.proof}
 
-This is established via an algebraic morphism of period domains
+This is established via an algebraic @{term:def:cells/morphism} of period domains
 $$
 \Psi : \fentwo \to \fttz
 $$
-induced by the distinguished lattice embedding $\tilde\Psi : \ten \injects \tdp$ defined by
+induced by the distinguished @{term:def:lattice/lattice} embedding $\tilde\Psi : \ten \injects \tdp$ defined by
 $$
 \tilde\Psi(u_1, u_2, v) \definedas (u_1, u_2, v, v).
 $$
-Restricting $\Psi$ to its scheme-theoretic image $X$ yields a finite, birational map from the normal variety $\fentwo$ to $X$, which by Zariski's Main Theorem exhibits $\fentwo$ as the normalization of $X$.
+Restricting $\Psi$ to its scheme-theoretic [image]{.other-sense} $X$ yields a finite, birational map from the normal variety $\fentwo$ to $X$, which by Zariski's Main Theorem exhibits $\fentwo$ as the normalization of $X$.
 :::
 
 \begin{tikzpicture}[>={Stealth[round]}, thick, every node/.style={font=\small}]
@@ -91,28 +91,28 @@ The $0$-cusps of $\fttz$ are distinguished by the divisibility $\mathrm{div}(e)\
 The boundary of the @{term:def:ksba-compactification/ksba-compactification} $\ksbacpt{\fentwo}$ has $27$ divisors across five $0$-cusps: $6$ of Type II and $21$ of Type III [@AEGS25 Lem. 5.8].
 The per-cusp counts below are counts of *rays*. A Type II divisor contributes one ray at each $0$-cusp it meets, so the per-cusp Type II counts sum to $13$, not to $6$.
 These counts are obtained from the numbers $4+4$, $2+8$, $3+15$, $4+12$, $5+17$ of Type II and Type III rays of the Coxeter fans [@AEGS25, Lem. 5.2] by removing the subgraphs that contain a connected component of irrelevant vertices [@AEGS25, proof of Lem. 5.8].
-Each item gives the topological type of the reduced dual complex $\Gamma(\mcz_0)$ [@AEGS25, Prop. 4.8], the numbers of Type II and Type III rays, and the integral-affine-structure (IAS) involution $\iota_{\En,\IA}$ [@AEGS25, Prop. 4.5].
+Each item gives the topological type of the reduced dual complex $\Gamma(\mcz_0)$ [@AEGS25, Prop. 4.8], the numbers of Type II and Type III rays, and the integral-affine-structure (IAS) @{term:def:endomorphism-monoid/involution} $\iota_{\En,\IA}$ [@AEGS25, Prop. 4.5].
 The toroidal and semitoroidal cusps are those of @thm:fen2_main(2).
 
 1. Cusp 1: Semitoroidal.
    $\Gamma(\mcz_0) = \RP^2$.
-   $2$ Type II rays, $0$ Type III. IAS involution: $180^\circ$ rotation $+$ flip hemispheres.
+   $2$ Type II rays, $0$ Type III. IAS @{term:def:endomorphism-monoid/involution}: $180^\circ$ rotation $+$ flip hemispheres.
 
 2. Cusp 2: Toroidal.
    $\Gamma(\mcz_0) = \Dc^2$.
-   $2$ Type II rays, $7$ Type III. IAS involution: vertical flip of both hemispheres.
+   $2$ Type II rays, $7$ Type III. IAS @{term:def:endomorphism-monoid/involution}: vertical flip of both hemispheres.
 
 3. Cusp 3: Semitoroidal.
    $\Gamma(\mcz_0) = \Dc^2$.
-   $2$ Type II rays, $7$ Type III. IAS involution: diagonal flip.
+   $2$ Type II rays, $7$ Type III. IAS @{term:def:endomorphism-monoid/involution}: diagonal flip.
 
 4. Cusp 4: Toroidal.
    $\Gamma(\mcz_0) = \Dc^2$.
-   $4$ Type II rays, $7$ Type III. IAS involution: horizontal flip.
+   $4$ Type II rays, $7$ Type III. IAS @{term:def:endomorphism-monoid/involution}: horizontal flip.
 
 5. Cusp 5: Semitoroidal.
    $\Gamma(\mcz_0) = \Dc^2$.
-   $3$ Type II rays, $0$ Type III. IAS involution: flip hemispheres.
+   $3$ Type II rays, $0$ Type III. IAS @{term:def:endomorphism-monoid/involution}: flip hemispheres.
 :::
 
 ## Folded Coxeter diagrams of the five cusps
@@ -135,12 +135,12 @@ Taking orthogonal complements turns this into the chain $U(2)\hookrightarrow U(2
 
 ::: {.construction #cons:fen2-cusp-involutions title="The five cusp folding involutions" defines="cusp folding involution; overline-t-en|$\overline{T}_{\mathrm{En}}$; overline-t-d-p|$\overline{T}_{\mathrm{dP}}$; j|$J$"}
 
-Let $e\in\ten$ be a primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) vector.
+Let $e\in\ten$ be a @{term:def:saturation/primitive} isotropic (@def:orthogonal-complement) vector.
 Let $\overline{T}_{\mathrm{En}} = e^\perp/e$ in $\ten$ and $\overline{T}_{\mathrm{dP}} = e^\perp/e$ in $\tdp$, so that $\overline{T}_{\mathrm{En}}\subset\overline{T}_{\mathrm{dP}}$.
-Let $J = -\overline{I}_{\mathrm{En}}$ be the involution of @{term:cons:fen2-cusp-involutions/overline-t-d-p} induced by $-\Ien$, whose $(+1)$-eigenspace is $\overline{T}_{\mathrm{En}}$ [@AEGS25, Def. 3.5].
-The five involutions $J$ below are numbered by the $0$-cusps in Sterk's numbering, and the simple roots $\alpha_k$ of the @{term:def:coxeter-vinberg-diagram} $G(\overline{T}_{\mathrm{dP}})$ (@def:coxeter-vinberg-diagram) are numbered as in [@AEGS25, Fig. 5].
+Let $J = -\overline{I}_{\mathrm{En}}$ be the @{term:def:endomorphism-monoid/involution} of @{term:cons:fen2-cusp-involutions/overline-t-d-p} induced by $-\Ien$, whose $(+1)$-eigenspace is $\overline{T}_{\mathrm{En}}$ [@AEGS25, Def. 3.5].
+The five @{term:def:endomorphism-monoid/involutions} $J$ below are numbered by the $0$-cusps in Sterk's numbering, and the simple roots $\alpha_k$ of the @{term:def:coxeter-vinberg-diagram} $G(\overline{T}_{\mathrm{dP}})$ (@def:coxeter-vinberg-diagram) are numbered as in [@AEGS25, Fig. 5].
 
-| Cusp | $\overline{T}_{\mathrm{dP}}$ | Involution $J$ | $\overline{T}_{\mathrm{dP}}^{J=1}$ |
+| Cusp | $\overline{T}_{\mathrm{dP}}$ | @{term:def:endomorphism-monoid/initial-involution} $J$ | $\overline{T}_{\mathrm{dP}}^{J=1}$ |
 | --- | --- | --- | --- |
 | $1$ | $(18,2,0)_1$ | rotation of the diagram by $180^\circ$ | $U(2)\oplus E_8(2)$ |
 | $2$ | $(18,0,0)_1$ | reflection $\alpha_k\mapsto\alpha_{20-k}$ of the diagram about the vertical line | $U\oplus E_8(2)$ |
@@ -153,19 +153,19 @@ The five involutions $J$ below are numbered by the $0$-cusps in Sterk's numberin
 
 ::: {.lemma #lem:enriques-folding-lifts title="Lifting a cusp folding involution"}
 
-For each of the five involutions $J$ of $\overline T_{\mathrm{dP}}$ in @cons:fen2-cusp-involutions, $J$ lifts to an involution $I$ of $\tdp$ whose fixed lattice is $\ten$ [@AEGS25, Lem. 3.11].
+For each of the five @{term:def:endomorphism-monoid/involutions} $J$ of $\overline T_{\mathrm{dP}}$ in @cons:fen2-cusp-involutions, $J$ lifts to an @{term:def:endomorphism-monoid/involution} $I$ of $\tdp$ whose fixed @{term:def:lattice/lattice} is $\ten$ [@AEGS25, Lem. 3.11].
 :::
 
 ::: {.proof}
 
-At cusp $2$, decompose $\tdp=U(2)\oplus\overline T_{\mathrm{dP}}$ and act trivially on the first factor. At cusp $1$, use $\tdp=U\oplus\overline T_{\mathrm{dP}}$ in the same way. At cusps $3$, $4$, and $5$, $\overline T_{\mathrm{dP}}=U(2)\oplus E_8^2$ has fixed lattice $U\oplus E_8(2)$, and the trivial extension does not have the required fixed lattice.
+At cusp $2$, decompose $\tdp=U(2)\oplus\overline T_{\mathrm{dP}}$ and act trivially on the first factor. At cusp $1$, use $\tdp=U\oplus\overline T_{\mathrm{dP}}$ in the same way. At cusps $3$, $4$, and $5$, $\overline T_{\mathrm{dP}}=U(2)\oplus E_8^2$ has fixed @{term:def:lattice/lattice} $U\oplus E_8(2)$, and the trivial extension does not have the required fixed @{term:def:lattice/lattice}.
 
-Write $U=\langle e,f\rangle$, with $e^2=f^2=0$ and $e\cdot f=1$. A section of $\overline T_{\mathrm{dP}}$ into $\ZZ e\oplus\overline T_{\mathrm{dP}}$ is given by $a\in\overline T_{\mathrm{dP}}^*$, sending $x$ to $x+a(x)e$. Its perpendicular in $\tdp$ is $\langle e,2f-2a\rangle$ when $a\notin\overline T_{\mathrm{dP}}$; here $(2f-2a)^2=4a^2$. Choose $a=e'/2$ for a standard isotropic (@def:orthogonal-complement) basis (@def:based-module) vector $e'$ of the $U(2)$ summand of $\overline T_{\mathrm{dP}}$. Its discriminant value is integral, so this perpendicular is $U(2)$. Act by $J$ on the chosen section and trivially on its perpendicular. The resulting fixed lattice is
+Write $U=\langle e,f\rangle$, with $e^2=f^2=0$ and $e\cdot f=1$. A section of $\overline T_{\mathrm{dP}}$ into $\ZZ e\oplus\overline T_{\mathrm{dP}}$ is given by $a\in\overline T_{\mathrm{dP}}^*$, sending $x$ to $x+a(x)e$. Its perpendicular in $\tdp$ is $\langle e,2f-2a\rangle$ when $a\notin\overline T_{\mathrm{dP}}$; here $(2f-2a)^2=4a^2$. Choose $a=e'/2$ for a standard isotropic (@def:orthogonal-complement) basis (@def:based-module) vector $e'$ of the $U(2)$ summand of $\overline T_{\mathrm{dP}}$. Its discriminant value is integral, so this perpendicular is $U(2)$. Act by $J$ on the chosen section and trivially on its perpendicular. The resulting fixed @{term:def:lattice/lattice} is
 $$
 \tdp^{I=1}\cong U(2)\oplus\overline T_{\mathrm{dP}}^{J=1}
 \cong U\oplus U(2)\oplus E_8(2)=\ten.
 $$
-The embedding-chain uniqueness of @lem:enriques-embedding-chain identifies this lift with the required involution on the period lattice [@AEGS25, proof of Lem. 3.11].
+The embedding-chain uniqueness of @lem:enriques-embedding-chain identifies this lift with the required @{term:def:endomorphism-monoid/involution} on the @{term:def:period-map/period} @{term:def:lattice/lattice} (see [@AEGS25, proof of Lem. 3.11]).
 :::
 
 ::: {.proposition #prop:fen2-folded-coxeter title="Folded Coxeter diagrams of $\fentwo$"}
@@ -176,7 +176,7 @@ The folded diagram $G(\overline{T}_{\mathrm{dP}})^J$ of the @{term:def:coxeter-v
 1. Let $\mathfrak{C}$ be a chamber (@cons:chamber-cone) of $W(\Gamma_{\mathrm{dP},e})$ in the @{term:not:reflection-groups-sign-convention/positive-cone} of $\overline{T}_{\mathrm{dP}}$ whose intersection with $\overline{T}_{\mathrm{En}}\otimes\RR$ has maximal dimension.
    Then $\mathfrak{C}^J = \mathfrak{C}\intersect\overline{T}_{\mathrm{En}}\otimes\RR$ is a fundamental chamber of $W(\Gamma_{\mathrm{En},2,e})$, and its @{term:def:coxeter-vinberg-diagram} is $G(\overline{T}_{\mathrm{dP}})^J$ [@AEGS25, Lem. 3.8].
 
-2. The five involutions $J$ of @cons:fen2-cusp-involutions give the folded diagrams of the five $0$-cusps, in Sterk's numbering [@AEGS25, Lem. 3.9, Lem. 3.10].
+2. The five @{term:def:endomorphism-monoid/involutions} $J$ of @cons:fen2-cusp-involutions give the folded diagrams of the five $0$-cusps, in Sterk's numbering [@AEGS25, Lem. 3.9, Lem. 3.10].
 
 3. These five folded diagrams are precisely the @{term:def:coxeter-vinberg-diagram/coxeter--vinberg-diagrams} of the @{term:def:reflection-group/reflection-groups} $W(\Gamma_{\mathrm{En},2,e})$, for the @{term:def:isotropic-subspace/isotropic-vectors} $e\in\ten$ up to $\Gamma_{\mathrm{En},2}$ [@AEGS25, Cor. 3.12].
 :::
@@ -190,7 +190,7 @@ Each $J$ lifts to $\tdp$ by @lem:enriques-folding-lifts, so the five chambers co
 
 ::: {#rmk:archived-diagram-symmetries .remark title="Diagram symmetries"}
 
-The $22$ nodes of the $(18,2,0)_1$ diagram in @fig-k3-cusp-18-2-0-vinberg are numbered $v_1,\ldots,v_{22}$, where $v_i=\alpha_{i-1}$ in the canonical root coordinates. Its diagram automorphism group is the dihedral group $D_4$, generated by the following permutations:
+The $22$ nodes of the $(18,2,0)_1$ diagram in @fig-k3-cusp-18-2-0-vinberg are numbered $v_1,\ldots,v_{22}$, where $v_i=\alpha_{i-1}$ in the canonical root coordinates. Its diagram automorphism group is the dihedral @{term:def:group/group} $D_4$, generated by the following permutations:
 $$
 \begin{aligned}
 \rho={}&(5,9,13,1)(6,10,14,2)(7,11,15,3)\\
@@ -198,7 +198,7 @@ $$
 s={}&(1,9)(2,8)(3,7)(4,6)(10,16)(11,15)(12,14)(17,19).
 \end{aligned}
 $$
-Three involutions are $r=\rho^2$, $d=s$, and $h=s\rho$, with permutation products read from right to left. Their cycle decompositions are
+Three @{term:def:endomorphism-monoid/involutions} are $r=\rho^2$, $d=s$, and $h=s\rho$, with permutation products read from right to left. Their cycle decompositions are
 $$
 \begin{aligned}
 r={}&(1,9)(2,10)(3,11)(4,12)(5,13)(6,14)(7,15)(8,16)(17,19)(18,20),\\
@@ -215,7 +215,7 @@ Use the @{term:def:definiteness/negative-definite} $E_8$ root basis
 $\alpha_1,\ldots,\alpha_8$ and a second copy $\alpha'_1,\ldots,\alpha'_8$.
 Write $\bar\alpha_i$ and $\bar\alpha'_i$ for their pairing-dual bases,
 and let $e\cdot f=1$ in $U$ and $e'\cdot f'=2$ in $U(2)$.
-The following roots lie in the boundary lattice
+The following roots lie in the boundary @{term:def:lattice/lattice}
 $U(2)\oplus E_8\oplus E_8\subset U\oplus U(2)\oplus E_8\oplus E_8$.
 Here $v_i$ is the vertex $i$ of @fig-k3-cusp-18-2-0-vinberg, or
 $\alpha_{i-1}$ in the numbering of [@AEGS25, Fig. 5].
@@ -234,7 +234,7 @@ $\alpha_{i-1}$ in the numbering of [@AEGS25, Fig. 5].
 | $v_{10}$ | $e'+f'+\bar\alpha_8+\bar\alpha'_1$ | $v_{21}$ | $f'-e'$ |
 | $v_{11}$ | $\alpha'_1$ | $v_{22}$ | $5e'+3f'+2\bar\alpha_2+2\bar\alpha'_2$ |
 
-The $19$ roots of the other K3 cusp, with boundary lattice
+The $19$ roots of the other K3 cusp, with boundary @{term:def:lattice/lattice}
 $U\oplus E_8\oplus E_8$, have a parallel coordinate list:
 
 | Roots | Vectors |
@@ -250,7 +250,7 @@ $$
 v'=e'+f+\bar\alpha_8+\alpha'_1,\qquad
 (v')^2=-4,\qquad (v',e)=1,
 $$
-so $v'$ does not lie in the boundary lattice $e^\perp/\ZZ e$.
+so $v'$ does not lie in the boundary @{term:def:lattice/lattice} $e^\perp/\ZZ e$.
 The root lists agree with the construction in
 `sage_extensions.sterk.Sterk` and with all $231$ pairings of the
 $22$-root diagram and all $171$ pairings of the $19$-root diagram
@@ -269,7 +269,7 @@ incidences are those of @sec-cusp-diagrams-by-moduli-space.
 
 ::: {#rmk:nagoya-completeness-calculation .remark title="Enumeration of cusp involutions"}
 
-Can the five cusp involutions of @prop:fen2-folded-coxeter be enumerated directly from the boundary lattices, without using Sterk's cusp count? Classify the involutions $J$ of $L=U\oplus E_8^2$ and $L=U(2)\oplus E_8^2$ whose fixed lattice has rank $10$ and type $U(2)\oplus E_8(2)$ or $U\oplus E_8(2)$, up to conjugacy in $\Orth(L)$, and compare them with [@AEGS25, Lemmas 3.9--3.10].
+Can the five cusp @{term:def:endomorphism-monoid/involutions} of @prop:fen2-folded-coxeter be enumerated directly from the boundary @{term:def:lattice/lattices}, without using Sterk's cusp count? Classify the @{term:def:endomorphism-monoid/involutions} $J$ of $L=U\oplus E_8^2$ and $L=U(2)\oplus E_8^2$ whose fixed @{term:def:lattice/lattice} has rank $10$ and type $U(2)\oplus E_8(2)$ or $U\oplus E_8(2)$, up to conjugacy in $\Orth(L)$, and compare them with [@AEGS25, Lemmas 3.9--3.10].
 
-For the configurations outside the displayed constructions, determine the fixed lattices of products of eight commuting root reflections in either $L$, and of the diagonal symmetry of $U(2)\oplus E_8^2$ composed with reflection in one of $\alpha_0,\alpha_8,\alpha_{16},\alpha_{18},\alpha_{20},\alpha_{21}$. Do the fixed-lattice conditions exclude the first lattice's eight-reflection case, retain only $\alpha_{20}$ in the diagonal case, and retain only $\{\alpha_1,\alpha_3,\ldots,\alpha_{15}\}$ in the second lattice's eight-reflection case? Prove that these configurations exhaust the remaining possibilities.
+For the configurations outside the displayed constructions, determine the fixed @{term:def:lattice/lattices} of products of eight commuting root reflections in either $L$, and of the diagonal symmetry of $U(2)\oplus E_8^2$ composed with reflection in one of $\alpha_0,\alpha_8,\alpha_{16},\alpha_{18},\alpha_{20},\alpha_{21}$. Do the fixed-lattice conditions exclude the first @{term:def:lattice/lattice}'s eight-reflection case, retain only $\alpha_{20}$ in the diagonal case, and retain only $\{\alpha_1,\alpha_3,\ldots,\alpha_{15}\}$ in the second @{term:def:lattice/lattice}'s eight-reflection case? Prove that these configurations exhaust the remaining possibilities.
 :::

@@ -25,7 +25,7 @@ Substituting $\mcl = -K_Y$ gives $K_X = \pi^*(K_Y - K_Y) = \OO_X$.
 Let $S$ be a terminal (@def:terminal-coble-surface) Coble surface of K3 type (@def:terminal-coble-k3-type) over $\CC$, with $\abs{-2K_S} = \theset{C}$ and $C = C_1+\cdots+C_n$ a disjoint union of $n$ smooth rational curves of square $-4$.
 Let $\mcl = \OO_S(-K_S)$, let $s\in H^0(\mcl^{\tensor_{\OO_S} 2})$ be a section with zero locus $C$, and let $f\colon X\to S$ be the double cover defined by $(\mcl, s)$.
 Then $X$ is a smooth K3 surface [@DK25, Prop. 9.1.1].
-For a very general such $S$, $\Pic(X)$ is a $2$-elementary lattice of rank $10+n$ whose discriminant @{term:def:group/group} has rank $12-n$ over $\bF_2$ [@CDL25, Sec. 5.4].
+For a very general such $S$, $\Pic(X)$ is a $2$-elementary @{term:def:lattice/lattice} of rank $10+n$ whose discriminant @{term:def:group/group} has rank $12-n$ over $\bF_2$ [@CDL25, Sec. 5.4].
 :::
 
 ::: {.proof}
@@ -43,7 +43,7 @@ Thus $X$ is a K3 surface.
 The fixed curves of the deck transformation are the $n$ ramification curves.
 In the notation of [@CDL25, equation (5.3.1) and §5.4 following Definition 5.4.3], take $g=0$ and $k=n-1$.
 The invariant lattice has rank $11-g+k=10+n$ and discriminant length $11-g-k=12-n$.
-For a very general period this is the whole Picard lattice, since each additional integral class imposes a proper period hyperplane in the corresponding lattice-polarized family [@CDL25, Table 5.1 and the discussion following Proposition 5.4.6].
+For a very general @{term:def:period-map/period} this is the whole Picard @{term:def:lattice/lattice}, since each additional integral class imposes a proper @{term:def:hsd-period-domain/period} hyperplane in the corresponding lattice-polarized family [@CDL25, Table 5.1 and the discussion following Proposition 5.4.6].
 :::
 
 ## Geometric involutions on the double cover
@@ -73,12 +73,12 @@ $$
 $$
 Its invariant lattice is the diagonal copy
 $\{(m,m,0):m\in M\}\cong M(2)$, since
-$(m,m,0)^2=2m^2$. Its anti-invariant lattice is
+$(m,m,0)^2=2m^2$. Its anti-invariant @{term:def:lattice/lattice} is
 $\{(m,-m,u):m\in M,\ u\in U\}\cong M(2)\oplus U$.
 
 ::: {.proposition #prop:k3-cover-p1xp1-involutions title="The K3 double cover of $\PP^1\times\PP^1$ and its involutions"}
 
-Let $Y = \PP^1\times\PP^1$ and let $\tau$ be the involution
+Let $Y = \PP^1\times\PP^1$ and let $\tau$ be the @{term:def:endomorphism-monoid/involution}
 $$
 \tau(x, y) = (-x, -y)
 $$
@@ -88,13 +88,13 @@ Let $B\in\abs{-2K_Y} = \abs{\OO_Y(4,4)}$ be a smooth $\tau$-invariant divisor th
 Write $X$ as the hypersurface $z^2 + f(x,y) = 0$, where $f$ is the $\tau$-invariant polynomial of bidegree $(4,4)$ that defines $B$.
 Then the following hold [@AEGS25, Sec. 2.1].
 
-1. $X$ is a K3 surface. The deck involution of $\pi$ is the del Pezzo involution $\idp(x,y,z) = (x,y,-z)$, and $X/\idp = Y$.
+1. $X$ is a K3 surface. The deck @{term:def:endomorphism-monoid/involution} of $\pi$ is the del Pezzo @{term:def:endomorphism-monoid/involution} $\idp(x,y,z) = (x,y,-z)$, and $X/\idp = Y$.
 
-2. The involution $\tau$ has two lifts to $X$:
+2. The @{term:def:endomorphism-monoid/involution} $\tau$ has two lifts to $X$:
    - the Enriques involution $\ien(x,y,z) = (-x,-y,-z)$, which is fixed-point-free, and whose quotient $Z = X/\ien$ is an Enriques surface (@def:enriques-surface);
-   - the Nikulin involution $\inik(x,y,z) = (-x,-y,z)$, whose quotient $Z' = X/\inik$ has eight $A_1$ singularities and a K3 @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution}.
+   - the Nikulin @{term:def:endomorphism-monoid/involution} $\inik(x,y,z) = (-x,-y,z)$, whose quotient $Z' = X/\inik$ has eight $A_1$ singularities and a K3 @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution}.
 
-3. The involutions $\idp$, $\ien$ and $\inik$ commute, and with the identity they form a Klein four-group in $\Aut(X)$.
+3. The @{term:def:endomorphism-monoid/involutions} $\idp$, $\ien$ and $\inik$ commute, and with the identity they form a Klein four-group in $\Aut(X)$.
 
 4. Let $\omega$ be a nonvanishing $2$-form on $X$. Then $\idp^*\omega = \ien^*\omega = -\omega$ and $\inik^*\omega = \omega$. So $\idp$ and $\ien$ are nonsymplectic, and $\inik$ is symplectic.
 
@@ -106,7 +106,7 @@ The smooth branch divisor gives a smooth connected cover.
 As $\OO_Y(2,2)=\omega_Y^{-1}$, adjunction gives $\omega_X=\OO_X$ and $\pi_*\OO_X=\OO_Y\oplus\omega_Y$ gives $h^1(\OO_X)=0$.
 Changing the sign of $z$ is the deck transformation.
 Invariance of $f$ gives the lift fixing $z$, and composition with the deck transformation gives the only other lift.
-These sign changes commute and their product is the third involution.
+These sign changes commute and their product is the third @{term:def:endomorphism-monoid/involution}.
 
 A fixed point of either lift lies over a fixed point of $\tau$.
 The linearization of $\OO_Y(2,2)$ acts trivially over each of the four corners, where $f$ is nonzero.
@@ -127,14 +127,14 @@ The finite symmetries of the square leave the dimension unchanged, so the quotie
 
 The double-cover diagram is related to the projective models of
 [@Cos83, §6.3.1; @CD89, Corollary 4.7.2] and to Horikawa's explicit
-period construction [@Hor78]. Its double-plane antecedent is Enriques'
+@{term:def:period-map/period} construction [@Hor78]. Its double-plane antecedent is Enriques'
 construction [@Enr07]; [@CDL25] gives the broader historical account.
 
 Horikawa starts with a birational double-cover model of the Enriques
 surface over $\PP^1\times\PP^1$. Its branch divisor consists of two
-fibres $\Gamma_1,\Gamma_2$ of one projection and a bidegree-$(4,4)$
+@{term:def:base-scheme/fibres} $\Gamma_1,\Gamma_2$ of one projection and a bidegree-$(4,4)$
 curve $B_E^0$ with prescribed singularities and tangencies on those
-fibres. Thus the total branch class is $(4,6)$ in Horikawa's bidegree
+@{term:def:base-scheme/fibres}. Thus the total branch class is $(4,6)$ in Horikawa's bidegree
 convention. To construct the K3 cover, he
 pulls $B_E^0$ back under the degree-two map of the base ramified at
 $\Gamma_1,\Gamma_2$ and applies two elementary transformations. The
@@ -164,18 +164,18 @@ $M\otimes M\to M^{[2]}\cong\OO_W$. Over $\CC$, rescaling the
 chosen trivialization gives an isomorphic cover.
 
 Normalization in the second formula is necessary. Near an $A_1$ point
-of $W$, the two local index covers have a fiber product whose components
+of $W$, the two local @{term:def:index-of-log-del-pezzo-surface/index} covers have a @{term:def:base-scheme/fiber-product} whose components
 meet over that point, whereas their normalization separates the sheets.
-On the open set where the quotient is free, the fiber product recovers
+On the open set where the quotient is free, the @{term:def:pullback-square/fiber-product} recovers
 the Klein four-group cover; normalization extends it to the normal
-models. The involutions and the third quotient $X/\iota_{\mathrm{Nik}}$
+models. The @{term:def:endomorphism-monoid/involutions} and the third quotient $X/\iota_{\mathrm{Nik}}$
 are then recovered from the two covering transformations. If $X$ has
 ADE singularities, its minimal resolution gives the smooth K3 surface.
 
 ## The Horikawa parameter space {#sec-horikawa-parameters}
 
 If the branch divisor has ADE singularities, the double cover can be singular:
-its minimal resolution is a smooth K3 surface. The involutions lift to that
+its minimal resolution is a smooth K3 surface. The @{term:def:endomorphism-monoid/involutions} lift to that
 resolution. The quotient by the Enriques involution is then a smooth Enriques
 surface, while the quotient of the unresolved cover is its ADE model
 [@AEGS25, Sec. 2.1].
@@ -213,7 +213,7 @@ quotient of $U$ by $G$ has dimension $10$.
 :::
 
 ::: {.proof}
-The involution acts on the displayed monomial by $(-1)^{a+b}$, which gives
+The @{term:def:endomorphism-monoid/involution} acts on the displayed monomial by $(-1)^{a+b}$, which gives
 the two sets of exponent pairs. A projective transformation of $\PP^1$
 commuting with $x\mapsto-x$ preserves its fixed set $\{0,\infty\}$,
 so it is $x\mapsto ax$ or $x\mapsto a/x$. Applying this to each factor,
@@ -249,7 +249,7 @@ Pullback of divisors (@def:pullback-of-divisor) multiplies intersections by the 
 gives the remaining equalities.
 :::
 
-Let $\mathfrak U$ be the parameter stack on which the square-root line bundle of the universal branch divisor is chosen. Write $\mathcal X$, $\mathcal T$, and $\mathcal S$ for the branch-surface, K3-cover, and Enriques-quotient families over $\mathfrak U$. If $\mathcal B$ is the branch divisor, $\mathcal R$ its ramification preimage, and $\mathcal R_{\mathcal S}$ the reduced image on the Enriques family, the covering square is:
+Let $\mathfrak U$ be the parameter stack on which the square-root line bundle of the universal branch divisor is chosen. Write $\mathcal X$, $\mathcal T$, and $\mathcal S$ for the branch-surface, K3-cover, and Enriques-quotient families over $\mathfrak U$. If $\mathcal B$ is the branch divisor, $\mathcal R$ its ramification preimage, and $\mathcal R_{\mathcal S}$ the reduced @{term:def:codomain-of-a-map/image} on the Enriques family, the covering square is:
 
 ::: {#fig-horikawa-family-cover-square .figure}
 \input{tikz/dissertation/horikawa-family-cover-square.tex}
@@ -257,7 +257,7 @@ Let $\mathfrak U$ be the parameter stack on which the square-root line bundle of
 The double cover and Enriques quotient over the square-root parameter stack; the coefficients agree with @prop:horikawa-pair-volumes.
 :::
 
-The branch family defines a morphism from $U$ to the stack of stable
+The branch family defines a @{term:def:cells/morphism} from $U$ to the stack of stable
 surface pairs with coefficient $(1+\epsilon)/2$ and volume
 $8\epsilon^2$. The K3 and Enriques families define the corresponding
 maps with coefficients $\epsilon$ and volumes $16\epsilon^2$ and
@@ -265,7 +265,7 @@ $8\epsilon^2$. For families of double covers these maps are taken on
 the parameter stack where the square-root line bundle is part of the
 data; the universal branch equation over projective coefficient space
 alone does not choose that square root. Taking the closure of each
-image in the coarse KSBA moduli space, then normalizing, gives the
+@{term:def:codomain-of-a-map/image} in the coarse KSBA moduli space, then normalizing, gives the
 branch, K3, and Enriques compactifications. The finite-cover comparison
 is developed in @sec-abcde-surfaces and the classifying map in
 @prop:enriques-involution-extends.
@@ -274,8 +274,8 @@ is developed in @sec-abcde-surfaces and the classifying map in
 
 ::: {.definition #def:lattice-involutions-k3 title="Lattice involutions for K3 covers" defines="lattice involution; ien|$\Ien$; inik|$\Inik$; lattice-involutions|lattice involutions; idp|$\Idp$"}
 
-Fix a @{term:def:based-module} of the K3 lattice $\lkt$ corresponding to the decomposition $U^3 \oplus E_8^2$, and write a general vector as $(u_1, u_2, u_3, \alpha_1, \alpha_2)$ with $u_i \in U$ and $\alpha_j \in E_8$.
-The three geometric involutions $\idp$, $\ien$, and $\inik$ of @prop:k3-cover-p1xp1-involutions induce isometries of $\lkt$, denoted @{term:def:lattice-involutions-k3/idp}, $\Ien$, and $\Inik$ respectively, given in this basis by
+Fix a @{term:def:based-module} of the K3 @{term:def:lattice/lattice} $\lkt$ corresponding to the decomposition $U^3 \oplus E_8^2$, and write a general vector as $(u_1, u_2, u_3, \alpha_1, \alpha_2)$ with $u_i \in U$ and $\alpha_j \in E_8$.
+The three geometric @{term:def:endomorphism-monoid/involutions} $\idp$, $\ien$, and $\inik$ of @prop:k3-cover-p1xp1-involutions induce isometries of $\lkt$, denoted @{term:def:lattice-involutions-k3/idp}, $\Ien$, and $\Inik$ respectively, given in this basis by
 $$
 \begin{aligned}
     \Idp(u_1, u_2, u_3, \alpha_1, \alpha_2)        &= (-u_1,\, u_3,\, u_2,\, -\alpha_1,\, -\alpha_2), \\
@@ -288,7 +288,7 @@ $$
 
 ::: {.proposition #prop:k3-cover-lattice-involutions-klein title="The lattice involutions form a Klein four-group"}
 
-The isometries $\Idp$, $\Ien$ and $\Inik$ of @def:lattice-involutions-k3 are involutions that commute pairwise, and $\Ien\circ\Idp = \Idp\circ\Ien = \Inik$.
+The isometries $\Idp$, $\Ien$ and $\Inik$ of @def:lattice-involutions-k3 are @{term:def:endomorphism-monoid/involutions} that commute pairwise, and $\Ien\circ\Idp = \Idp\circ\Ien = \Inik$.
 So $\theset{\id, \Idp, \Ien, \Inik}$ is a subgroup of $\Orth(\lkt)$ isomorphic to $\ZZ_2^2$.
 :::
 
@@ -302,16 +302,16 @@ $$
 \Idp(\Ien v) &= \Idp(-u_1, u_3, u_2, \alpha_2, \alpha_1) = (u_1, u_2, u_3, -\alpha_2, -\alpha_1) = \Inik v.
 \end{aligned}
 $$
-Because $\Idp$ and $\Ien$ are involutions, $\Idp\circ\Inik = \Ien = \Inik\circ\Idp$ and $\Ien\circ\Inik = \Idp = \Inik\circ\Ien$.
+Because $\Idp$ and $\Ien$ are @{term:def:endomorphism-monoid/involutions}, $\Idp\circ\Inik = \Ien = \Inik\circ\Idp$ and $\Ien\circ\Inik = \Idp = \Inik\circ\Ien$.
 So the four elements are @{term:def:closed-under-composition/closed-under-composition}, they commute, and every element has order at most $2$.
-The three involutions are distinct and nontrivial: $\Idp$ and $\Ien$ send $(u_1, 0, 0, 0, 0)$ to $(-u_1, 0, 0, 0, 0)$ and $\Inik$ fixes it, and $\Idp$ sends $(0, 0, 0, \alpha_1, 0)$ to $(0, 0, 0, -\alpha_1, 0)$ while $\Ien$ sends it to $(0, 0, 0, 0, \alpha_1)$.
+The three @{term:def:endomorphism-monoid/involutions} are distinct and nontrivial: $\Idp$ and $\Ien$ send $(u_1, 0, 0, 0, 0)$ to $(-u_1, 0, 0, 0, 0)$ and $\Inik$ fixes it, and $\Idp$ sends $(0, 0, 0, \alpha_1, 0)$ to $(0, 0, 0, -\alpha_1, 0)$ while $\Ien$ sends it to $(0, 0, 0, 0, \alpha_1)$.
 A @{term:def:group/group} of order $4$ in which every element has order at most $2$ is isomorphic to $\ZZ_2^2$.
 :::
 
 ::: {#not:invariant-coinvariant-sublattices .notation title="Invariant and coinvariant sublattices of the lattice involutions" defines="invariant sublattice; coinvariant sublattice; s-star|$S_\star$; t-star|$T_\star$; l-nik-plus|$L_{\Nik}^{+}$; l-nik|$L_{\Nik}^{-}$; coinvariant sublattices"}
 
 For $\star\in\theset{\dP, \En, \Nik}$, write $S_\star \definedas \lkt^{I_\star = 1}$ for the @{term:not:invariant-coinvariant-sublattices} and $T_\star \definedas \lkt^{I_\star = -1}$ for the @{term:not:invariant-coinvariant-sublattices/coinvariant-sublattice} of $I_\star$, in the sense of @def:invariant_coinvariant_lattices.
-For the Nikulin involution these are also written $L_{\Nik}^{+} = S_{\Nik}$ and $L_{\Nik}^{-} = T_{\Nik}$.
+For the Nikulin @{term:def:endomorphism-monoid/involution} these are also written $L_{\Nik}^{+} = S_{\Nik}$ and $L_{\Nik}^{-} = T_{\Nik}$.
 By @prop:involution_eigenspaces, $S_\star$ and $T_\star$ are orthogonal and rationally span $\lkt_\QQ$.
 :::
 
@@ -346,7 +346,7 @@ Hence $\delta=0$ and $a$ is the sum of the ranks of the doubled summands in each
 
 ::: {.proposition #prop:del-pezzo-invariant-has-no-roots title="The del Pezzo invariant lattice contains no class of square $-2$"}
 
-Let $X$ be a K3 surface and let $\iota\in\Aut(X)$ be an involution whose @{term:def:invariant_coinvariant_lattices/invariant-lattice} is $H^2(X,\ZZ)^{\iota}\cong\sdp = U(2)$.
+Let $X$ be a K3 surface and let $\iota\in\Aut(X)$ be an @{term:def:endomorphism-monoid/involution} whose @{term:def:invariant_coinvariant_lattices/invariant-lattice} is $H^2(X,\ZZ)^{\iota}\cong\sdp = U(2)$.
 Then $H^2(X,\ZZ)^{\iota}$ contains no class of square $-2$, and consequently $\iota$ fixes no smooth rational curve on $X$.
 :::
 
@@ -359,19 +359,19 @@ With an @{term:def:isotropic-basis-hyperbolic-plane/isotropic-basis} (@def:based
 
 Let $E,F$ be a hyperbolic basis of $U$ and $a,b$ an @{term:def:isotropic-basis-hyperbolic-plane/isotropic-basis} of $U(2)$ with $a\cdot b=2$.
 In $\tdp=U\oplus U(2)\oplus E_8^2$ the class $E+F+a-b$ has square $2-4=-2$.
-So the anti-invariant lattice of an involution as in @prop:del-pezzo-invariant-has-no-roots can contain classes of square $-2$.
+So the anti-invariant @{term:def:lattice/lattice} of an @{term:def:endomorphism-monoid/involution} as in @prop:del-pezzo-invariant-has-no-roots can contain classes of square $-2$.
 :::
 
 ::: {.proposition #prop:product-of-involutions title="When a product of involutions is an involution"}
 
-Let $X$ be a K3 surface and let $\iota,\iota'\in\Aut(X)$ be involutions.
-Then $\iota\iota'$ is an involution if and only if $\iota$ and $\iota'$ commute.
-If a generator $\sigma$ of $H^{2,0}(X)$ satisfies $\iota^*\sigma = \iota'^*\sigma = -\sigma$, then $(\iota\iota')^*\sigma = +\sigma$; with commutation as well, $\iota\iota'$ is therefore a symplectic involution.
+Let $X$ be a K3 surface and let $\iota,\iota'\in\Aut(X)$ be @{term:def:endomorphism-monoid/involutions}.
+Then $\iota\iota'$ is an @{term:def:endomorphism-monoid/involution} if and only if $\iota$ and $\iota'$ commute.
+If a generator $\sigma$ of $H^{2,0}(X)$ satisfies $\iota^*\sigma = \iota'^*\sigma = -\sigma$, then $(\iota\iota')^*\sigma = +\sigma$; with commutation as well, $\iota\iota'$ is therefore a symplectic @{term:def:endomorphism-monoid/involution}.
 :::
 
 ::: {.proof}
 
-If $\iota\iota'$ is an involution then $\iota\iota'\iota\iota' = \id$, and multiplying on the left by $\iota$ and on the right by $\iota'$, both of which are their own inverses, gives $\iota'\iota = \iota\iota'$.
+If $\iota\iota'$ is an @{term:def:endomorphism-monoid/involution} then $\iota\iota'\iota\iota' = \id$, and multiplying on the left by $\iota$ and on the right by $\iota'$, both of which are their own inverses, gives $\iota'\iota = \iota\iota'$.
 Conversely $(\iota\iota')^2 = \iota\iota'\iota\iota' = \iota^2\iota'^2 = \id$ whenever the two commute, the middle step being the only place commutation is used.
-Independently of commutation, $(\iota\iota')^* = \iota'^*\circ\iota^*$, so $(\iota\iota')^*\sigma = \iota'^*(\iota^*\sigma) = \iota'^*(-\sigma) = \sigma$: the factor $H^{2,0}(X)$ is one dimensional and each involution acts on it by a scalar, so the product acts by $(-1)(-1) = +1$ whatever the order of composition.
+Independently of commutation, $(\iota\iota')^* = \iota'^*\circ\iota^*$, so $(\iota\iota')^*\sigma = \iota'^*(\iota^*\sigma) = \iota'^*(-\sigma) = \sigma$: the factor $H^{2,0}(X)$ is one dimensional and each @{term:def:endomorphism-monoid/involution} acts on it by a scalar, so the product acts by $(-1)(-1) = +1$ whatever the order of composition.
 :::

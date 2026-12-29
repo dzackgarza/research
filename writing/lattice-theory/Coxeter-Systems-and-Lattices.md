@@ -86,7 +86,7 @@ $$
 C=\{\lambda\in V\mid b(\lambda,\alpha_s)<0\ \text{for all}\ s\in S\}.
 $$
 
-- The signature (@def:signature) condition. The form $b$ is hyperbolic, equivalently of Lorentzian signature, when its signature is $(1,n-1,0)$; this is @def:definiteness, and it is the condition under which a lattice is called hyperbolic.
+- The signature (@def:signature) condition. The form $b$ is hyperbolic, equivalently of Lorentzian signature, when its signature is $(1,n-1,0)$; this is @def:definiteness, and it is the condition under which a @{term:def:lattice/lattice} is called hyperbolic.
   The term @{term:def:hyperbolic-coxeter/lorentzian} for a form with exactly one positive square is the usage of [@CS10, Ch. 27].
 
 - The condition of [@Hum90, §6.8]. The system $(W,S)$ is a @{term:def:hyperbolic-coxeter/hyperbolic-coxeter-system} when $b$ has signature $(1,n-1,0)$ and, in addition, $b(\lambda,\lambda)>0$ for every $\lambda\in C$.
@@ -121,13 +121,13 @@ Let $R$ be a subring of $\mathbb R$ containing the entries $2\cos(\pi/m(s,t))$ o
 
 A @{term:def:coxeter-system-in-lattice} (@def:coxeter-group) over $R$ is a triple $(\Phi,L,\iota)$ consisting of
 
-- a finite set $\Phi=\{\alpha_s\}_{s\in S}$ of simple roots spanning a lattice $\langle\Phi\rangle$ over $R$ with the form of @def:coxeter-form,
+- a finite set $\Phi=\{\alpha_s\}_{s\in S}$ of simple roots spanning a @{term:def:lattice/lattice} $\langle\Phi\rangle$ over $R$ with the form of @def:coxeter-form,
 
-- a lattice $L$ over $R$, and
+- a @{term:def:lattice/lattice} $L$ over $R$, and
 
 - a primitive embedding $\iota\colon\langle\Phi\rangle\hookrightarrow L$ in the sense of @def:primitive-embedding.
 
-A morphism $(\Phi_1,L_1,\iota_1)\to(\Phi_2,L_2,\iota_2)$ is a pair $(u,g)$ consisting of a morphism $u\colon\langle\Phi_1\rangle\to\langle\Phi_2\rangle$ of $\mathbf{Lat}_R$ sending $\Phi_1$ into $\Phi_2$ and a morphism $g\colon L_1\to L_2$ of $\mathbf{Lat}_R$, such that the square
+A @{term:def:cells/morphism} $(\Phi_1,L_1,\iota_1)\to(\Phi_2,L_2,\iota_2)$ is a pair $(u,g)$ consisting of a @{term:def:cells/morphism} $u\colon\langle\Phi_1\rangle\to\langle\Phi_2\rangle$ of $\mathbf{Lat}_R$ sending $\Phi_1$ into $\Phi_2$ and a @{term:def:cells/morphism} $g\colon L_1\to L_2$ of $\mathbf{Lat}_R$, such that the square
 
 \begin{tikzcd}
 \langle\Phi_1\rangle \arrow[r,"u"] \arrow[d,hook,"\iota_1"'] &
@@ -147,19 +147,19 @@ are functors to $\mathbf{Lat}_R$.
 
 ::: {.proposition #prop:coxeter-embedding-index title="The index of the root embedding"}
 
-Let $\iota\colon\langle\Phi\rangle\to L$ be a morphism of $\mathbf{Lat}_R$ whose underlying module map is injective, with $R=\mathbb Z$ and with the two lattices of equal rank.
-Its index $[L:\iota(\langle\Phi\rangle)]$ of @def:index satisfies
+Let $\iota\colon\langle\Phi\rangle\to L$ be a @{term:def:cells/morphism} of $\mathbf{Lat}_R$ whose underlying module map is injective, with $R=\mathbb Z$ and with the two @{term:def:lattice/lattices} of equal rank.
+Its @{term:def:index} $[L:\iota(\langle\Phi\rangle)]$ of @def:index satisfies
 $$
 \det\qty{b_{\langle\Phi\rangle}}=[L:\iota(\langle\Phi\rangle)]^{2}\det(b_L)
 $$
-by @prop:embedding-index, and equals $1$ exactly when $\iota$ is an isometry. If $\iota$ is primitive, its index is $1$.
+by @prop:embedding-index, and equals $1$ exactly when $\iota$ is an isometry. If $\iota$ is @{term:def:saturation/primitive}, its @{term:def:index} is $1$.
 :::
 
 ::: {.proof}
 
 The determinant formula and the criterion are @prop:embedding-index applied to $f=\iota$, with its injectivity and equal-rank hypotheses.
 
-For primitive $\iota$, let $Q\definedas L/\iota(\langle\Phi\rangle)$.
-Primitivity of $\iota$ in the sense of @def:primitive-embedding is exactly that $Q$ is torsion-free, and equal ranks give $\rank Q=\rank L-\rank\langle\Phi\rangle=0$, the ranks being additive in a @{term:def:exact-complex/short-exact-sequence} of @{term:def:cyclic-module/finitely-generated-modules} over the domain $\ZZ$.
+For @{term:def:saturation/primitive} $\iota$, let $Q\definedas L/\iota(\langle\Phi\rangle)$.
+Primitivity of $\iota$ in the sense of @def:primitive-embedding is exactly that $Q$ is torsion-free, and equal ranks give $\rank Q=\rank L-\rank\langle\Phi\rangle=0$, the ranks being additive in a @{term:def:exact-complex/short-exact-sequence} of @{term:def:cyclic-module/finitely-generated-modules} over the [domain]{.other-sense} $\ZZ$.
 A finitely generated torsion-free module of rank $0$ is $0$, hence $Q=0$ and $\iota$ is surjective, so it is an isometry by the criterion above.
 :::

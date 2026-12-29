@@ -2,7 +2,7 @@
 
 ::: {.definition #def:two-elementary-isotropic-types title="Primitive isotropic-vector types" defines="$j_L$; r-l|$r_L$; characteristic isotropic vector; ordinary isotropic vector; odd isotropic vector; even ordinary; even characteristic; characteristic-isotropic-vectors|characteristic isotropic vectors; characteristic; ordinary; odd"}
 
-Let $L$ be an @{term:def:even-lattice/even} $2$-elementary lattice.
+Let $L$ be an @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice}.
 For every @{term:def:primitive-embedding/primitive} vector, $\divisibility_L(v)\in\theset{1,2}$.
 Since multiplication by $2$ annihilates $A_L^\sharp$, one has $N_b(L)\mid2$.
 Hence the bilinear value module admits the canonical monomorphism
@@ -41,7 +41,7 @@ For $e\in L^{\mathrm{prim}}[0]$, define its type by
 :::
 
 ::: {.theorem #thm:two-elementary-genus title="Genus of an even 2-elementary lattice"}
-Let $L$ be an even $2$-elementary lattice (@def:p-elementary, @def:even-lattice). Its genus is determined by its signature $(p,q)$, the @{term:def:coble-discriminant-forms} $a$ of its discriminant group, and its coparity @{term:def:lattice-coparity/delta-l}.
+Let $L$ be an even $2$-elementary @{term:def:lattice/lattice} (@def:p-elementary, @def:even-lattice). Its genus is determined by its signature $(p,q)$, the @{term:def:coble-discriminant-forms} $a$ of its discriminant group, and its coparity @{term:def:lattice-coparity/delta-l}.
 :::
 
 ::: {.proof}
@@ -50,11 +50,11 @@ The four invariants agree with those in [@Nik80, Thm. 3.6.2, p. 144]. In particu
 
 ::: {.theorem #thm:two-elementary-classification title="Nikulin's classification of indefinite even $2$-elementary lattices"}
 
-Let $L$ be an @{term:def:definiteness/indefinite} even $2$-elementary lattice.
+Let $L$ be an @{term:def:definiteness/indefinite} even $2$-elementary @{term:def:lattice/lattice}.
 Set $r\definedas\rank_\bZ L$ and $a\definedas\dim_{\bF_2}(A_L^\sharp)$.
 Write $\delta(L)$ for the @{term:def:lattice-coparity}.
 
-The integral isometry class of $L$ is determined by its @{term:def:signature} $(p,q)$, generator length (@def:p-elementary) $a$, and @{term:def:lattice-coparity} $\delta(L)$. Conversely, for integers $p,q\ge1$, $a\ge0$, and $\delta\in\{0,1\}$, an indefinite even $2$-elementary lattice with these invariants exists exactly when
+The integral isometry class of $L$ is determined by its @{term:def:signature} $(p,q)$, generator length (@def:p-elementary) $a$, and @{term:def:lattice-coparity} $\delta(L)$. Conversely, for integers $p,q\ge1$, $a\ge0$, and $\delta\in\{0,1\}$, an indefinite even $2$-elementary @{term:def:lattice/lattice} with these invariants exists exactly when
 $$
 \begin{aligned}
 &a\le p+q,\qquad p+q+a\equiv0\pmod2,\\
@@ -74,7 +74,7 @@ This is [@Nik80, Thm. 3.6.2].
 :::
 
 ::: {.theorem #thm:two-elementary-surjectivity title="Nikulin's surjectivity theorem"}
-Let $L$ be an @{term:def:even-lattice/even} @{term:def:definiteness/indefinite} @{term:def:polarization/nondegenerate} $2$-elementary lattice. Its @{term:def:discriminant-rep/quadratic-discriminant-representation} is surjective; thus its @{term:def:mm-integral-spinor-data} fits into the @{term:def:exact-complex/exact} sequence of @{term:def:group/groups}
+Let $L$ be an @{term:def:even-lattice/even} @{term:def:definiteness/indefinite} @{term:def:polarization/nondegenerate} $2$-elementary @{term:def:lattice/lattice}. Its @{term:def:discriminant-rep/quadratic-discriminant-representation} is surjective; thus its @{term:def:mm-integral-spinor-data} fits into the @{term:def:exact-complex/exact} sequence of @{term:def:group/groups}
 $$
 1\too\widetilde\Orth(L)\too\Orth(L)
 \xrightarrow{\rho_{L,q}}\Orth(A_{L,q})\too1.
@@ -88,9 +88,9 @@ This is [@Nik80, Thm. 3.6.3].
 :::
 
 ::: {.corollary #cor:twoelementary-complement-lifting title="Extension of isometries across a $2$-elementary complement"}
-Let $L$ be even unimodular, let $\iota_S\colon S\injects L$ be a primitive embedding of @{term:def:polarization/nondegenerate} lattices, and let $T=S^{\perp_L}$ be @{term:def:definiteness/indefinite} and $2$-elementary. Every $\varphi\in\Orth(S)$ extends to an isometry of $L$ preserving the embedded sublattice $S$.
+Let $L$ be even unimodular, let $\iota_S\colon S\injects L$ be a primitive embedding of @{term:def:polarization/nondegenerate} @{term:def:lattice/lattices}, and let $T=S^{\perp_L}$ be @{term:def:definiteness/indefinite} and $2$-elementary. Every $\varphi\in\Orth(S)$ extends to an isometry of $L$ preserving the embedded sublattice $S$.
 
-Writing $\Stab_{\Orth(L)}(S)$ for the @{term:def:group-orbit/stabilizer} of $\iota_S(S)$, the restriction and extension morphisms give the exact @{term:def:group/group} sequence
+Writing $\Stab_{\Orth(L)}(S)$ for the @{term:def:group-orbit/stabilizer} of $\iota_S(S)$, the restriction and extension @{term:def:cells/morphisms} give the exact @{term:def:group/group} sequence
 $$
 1\too\widetilde\Orth(T)
 \longrightarrow\Stab_{\Orth(L)}(S)
@@ -99,11 +99,11 @@ $$
 :::
 
 ::: {.proof}
-Let $\gamma_q\colon A_{S,q}\xrightarrow{\sim}A_{T,q}(-1)$ be the discriminant anti-isometry of @thm:nikulin-gluing. For $\varphi\in\Orth(S)$, the discriminant isometry $\gamma_q\circ\rho_{S,q}(\varphi)\circ\gamma_q^{-1}$ is realized by some $\psi\in\Orth(T)$, by surjectivity in @thm:two-elementary-surjectivity. The compatibility equation of @cor:lifting-unimodular then extends $\varphi\perp\psi$ to $L$. The kernel of the restriction consists of those $\psi\in\Orth(T)$ inducing the identity on $A_{T,q}$, namely $\widetilde\Orth(T)$; its extension to $L$ fixes $S$ pointwise.
+Let $\gamma_q\colon A_{S,q}\xrightarrow{\sim}A_{T,q}(-1)$ be the discriminant anti-isometry of @thm:nikulin-gluing. For $\varphi\in\Orth(S)$, the discriminant isometry $\gamma_q\circ\rho_{S,q}(\varphi)\circ\gamma_q^{-1}$ is realized by some $\psi\in\Orth(T)$, by surjectivity in @thm:two-elementary-surjectivity. The compatibility equation of @cor:lifting-unimodular then extends $\varphi\perp\psi$ to $L$. The @{term:def:kernel-cokernel} of the restriction consists of those $\psi\in\Orth(T)$ inducing the identity on $A_{T,q}$, namely $\widetilde\Orth(T)$; its extension to $L$ fixes $S$ pointwise.
 :::
 
 ::: {.corollary #cor:twoelementary-mm-obstructions title="Vanishing of the Miranda–Morrison obstruction"}
-For an even @{term:def:definiteness/indefinite} $2$-elementary lattice $L$ of rank at least $3$, the Miranda–Morrison obstruction and @{term:def:mm-genus-group/genus-groups} of @def:mm-obstruction-group and @def:mm-genus-group are trivial:
+For an even @{term:def:definiteness/indefinite} $2$-elementary @{term:def:lattice/lattice} $L$ of rank at least $3$, the Miranda–Morrison obstruction and @{term:def:mm-genus-group/genus-groups} of @def:mm-obstruction-group and @def:mm-genus-group are trivial:
 $$
 \operatorname{MM}(L)=0,\qquad g(L)=1.
 $$
@@ -116,8 +116,8 @@ Nikulin's indefinite classification @thm:two-elementary-classification makes the
 
 ::: {.theorem #thm:isotropic-trichotomy title="Primitive isotropic vectors in an indefinite $2$-elementary lattice"}
 
-Let $S$ be an even @{term:def:definiteness/indefinite} $2$-elementary lattice of @{term:def:signature} $(n_+,n_-)$ with invariants $(r,a,\delta)$, and let $v\in S^{\mathrm{prim}}[0]$.
-Let $\kappa_v\colon v^{\perp_S}\injects S$ be the right orthogonal-complement kernel of $\iota_v\colon\generators{v}_{\bZ}\injects S$ from @def:orthogonal-complement. By @prop:primitive-isotropic-complement its nondegenerate reduction is $\qty{v^{\perp_S}}^{\mathrm{nd}}$.
+Let $S$ be an even @{term:def:definiteness/indefinite} $2$-elementary @{term:def:lattice/lattice} of @{term:def:signature} $(n_+,n_-)$ with invariants $(r,a,\delta)$, and let $v\in S^{\mathrm{prim}}[0]$.
+Let $\kappa_v\colon v^{\perp_S}\injects S$ be the right orthogonal-complement @{term:def:kernel-cokernel} of $\iota_v\colon\generators{v}_{\bZ}\injects S$ from @def:orthogonal-complement. By @prop:primitive-isotropic-complement its nondegenerate reduction is $\qty{v^{\perp_S}}^{\mathrm{nd}}$.
 
 Then exactly one of the following holds [@AE22, Prop. 5.5]:
 
@@ -127,8 +127,8 @@ Then exactly one of the following holds [@AE22, Prop. 5.5]:
 
 3. If $v$ is @{term:def:two-elementary-isotropic-types/even-characteristic}, $S\isoto\latI_{1,1}(2)\perp\qty{v^{\perp_S}}^{\mathrm{nd}}$, necessarily $\delta=1$, and $\qty{v^{\perp_S}}^{\mathrm{nd}}$ has invariants $(r-2,a-2,0)$.
 
-Conversely, a @{term:def:primitive-embedding/primitive} @{term:def:isotropic-subspace/isotropic-vector} of a given one of the three types exists in $S$ if and only if an even $2$-elementary lattice with the corresponding invariants and signature $(n_+-1,n_--1)$ exists [@AE22, Prop. 5.5].
-Two primitive @{term:def:isotropic-subspace/isotropic-vectors} $v_1,v_2$ of the same type lie in one $\Orth(S)$-orbit if and only if $\qty{v_1^{\perp_S}}^{\mathrm{nd}}\cong\qty{v_2^{\perp_S}}^{\mathrm{nd}}$.
+Conversely, a @{term:def:primitive-embedding/primitive} @{term:def:isotropic-subspace/isotropic-vector} of a given one of the three types exists in $S$ if and only if an even $2$-elementary @{term:def:lattice/lattice} with the corresponding invariants and signature $(n_+-1,n_--1)$ exists [@AE22, Prop. 5.5].
+Two @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} $v_1,v_2$ of the same type lie in one $\Orth(S)$-orbit if and only if $\qty{v_1^{\perp_S}}^{\mathrm{nd}}\cong\qty{v_2^{\perp_S}}^{\mathrm{nd}}$.
 If $n_+\geq2$ and $n_-\geq2$, the vectors of each type form a single $\Orth(S)$-orbit.
 
 In every case $\qty{v^{\perp_S}}^{\mathrm{nd}}$ is even of rank $r-2$ and signature $(n_+-1,n_--1)$, in particular @{term:def:definiteness/negative-definite} when $S$ is hyperbolic (@def:definiteness).
@@ -139,6 +139,6 @@ In every case $\qty{v^{\perp_S}}^{\mathrm{nd}}$ is even of rank $r-2$ and signat
 The splittings and the existence statement are [@AE22, Prop. 5.5].
 If $g\in\Orth(S)$ maps $v_1$ to $v_2$, then $g$ maps $v_1^{\perp_S}$ onto $v_2^{\perp_S}$ and $\generators{v_1}_{\bZ}$ onto $\generators{v_2}_{\bZ}$, so it induces an isometry of the nondegenerate reductions.
 Conversely, write $S=H_i\perp K_i$ with $v_i\in H_i$ and $K_i\cong\qty{v_i^{\perp_S}}^{\mathrm{nd}}$, where $H_1\cong H_2$ is $U$, $U(2)$ or $\latI_{1,1}(2)$ according to the common type.
-The primitive @{term:def:isotropic-subspace/isotropic-vectors} of each of these three rank-$2$ lattices form one @{term:def:group-orbit/orbit} under its orthogonal @{term:def:group/group}, so an isometry $H_1\to H_2$ mapping $v_1$ to $v_2$ and an isometry $K_1\to K_2$ combine to an element of $\Orth(S)$ mapping $v_1$ to $v_2$ [@AE22, proof of Prop. 5.5].
-If $n_+\geq2$ and $n_-\geq2$, the two reductions are indefinite even $2$-elementary lattices with the same signature and invariants, so they are isometric by @thm:two-elementary-classification.
+The @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} of each of these three rank-$2$ @{term:def:lattice/lattices} form one @{term:def:group-orbit/orbit} under its orthogonal @{term:def:group/group}, so an isometry $H_1\to H_2$ mapping $v_1$ to $v_2$ and an isometry $K_1\to K_2$ combine to an element of $\Orth(S)$ mapping $v_1$ to $v_2$ [@AE22, proof of Prop. 5.5].
+If $n_+\geq2$ and $n_-\geq2$, the two reductions are indefinite even $2$-elementary @{term:def:lattice/lattices} with the same signature and invariants, so they are isometric by @thm:two-elementary-classification.
 :::

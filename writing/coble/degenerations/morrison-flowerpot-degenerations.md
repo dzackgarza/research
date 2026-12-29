@@ -15,7 +15,7 @@ A @{term:def:flower-pot-degeneration} $(V, D)$ is an algebraic surface $V$ with 
 
 ::: {.proposition #prop:flower-pot-periods title="Periods of flower pot degenerations"}
 
-Let $\Lambda$ be the $(-1)$-eigenlattice of the covering involution on the second @{term:def:homology/homology} of the K3 cover of an @{term:def:enriques-surface}, and for $\lambda\in\Lambda$ with $\lambda^2 = -2$ let $H_\lambda\subset\Gamma\backslash D$ be the hypersurface of periods of K3 surfaces on which $\lambda$ is of type $(1,1)$.
+Let $\Lambda$ be the $(-1)$-eigenlattice of the covering @{term:def:endomorphism-monoid/involution} on the second @{term:def:homology/homology} of the K3 cover of an @{term:def:enriques-surface}, and for $\lambda\in\Lambda$ with $\lambda^2 = -2$ let $H_\lambda\subset\Gamma\backslash D$ be the hypersurface of @{term:def:period-map/periods} of K3 surfaces on which $\lambda$ is of type $(1,1)$.
 
 1. Let $X\to\Delta$ be a @{term:def:flower-pot-degeneration/flower-pot-degeneration}, with @{term:def:period-map/period-map} $\Phi\colon\Delta^*\to\Gamma\backslash D$.
    If $\Phi$ extends to $\Phi\colon\Delta\to\Gamma\backslash D$, then $\Phi(0)\in H_\lambda$ for some $\lambda$ [@Mor81, Lemma 7.1].
@@ -28,10 +28,10 @@ Let $\Lambda$ be the $(-1)$-eigenlattice of the covering involution on the secon
 In the normalized double cover after the possible quadratic base change, Morrison constructs a limiting root for each flower [@Mor81, Lemma 7.1].
 The two rulings of the lifted flower are exchanged, so their difference gives the anti-invariant sign.
 The limiting class has square $-2$ and is algebraic on the limiting K3 surface.
-Consequently the extended period lies on the corresponding hyperplane.
+Consequently the extended @{term:def:period-map/period} lies on the corresponding hyperplane.
 
-In the weakly projective case a semistable model with numerically trivial twice-canonical divisor would have smooth Enriques central fibre, by the zero-monodromy argument of [@Mor81, Corollary 7.2].
-Its period would extend with value in the smooth Enriques locus.
+In the weakly projective case a semistable model with numerically trivial twice-canonical divisor would have smooth Enriques central @{term:def:base-scheme/fibre}, by the zero-monodromy argument of [@Mor81, Corollary 7.2].
+Its @{term:def:period-map/period} would extend with value in the smooth Enriques locus.
 This contradicts the first assertion, since that locus omits the root mirrors by @prop:enriques-period-domain.
 :::
 

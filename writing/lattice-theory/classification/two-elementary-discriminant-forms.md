@@ -17,7 +17,7 @@ v&1&1&1
 \end{array}
 \qquad \text{in }W.
 $$
-Both have bilinear discriminant pairing $\bar\beta(e_1,e_2)=\tfrac12+\bZ$ and $\bar\beta(e_i,e_i)=0$. The form $u$ is the @{term:def:discriminant/quadratic-discriminant-form} of $U(2)$ and $v$ that of the negative-definite root lattice $D_4$ [@Nik80, §1.8].
+Both have bilinear discriminant pairing $\bar\beta(e_1,e_2)=\tfrac12+\bZ$ and $\bar\beta(e_i,e_i)=0$. The form $u$ is the @{term:def:discriminant/quadratic-discriminant-form} of $U(2)$ and $v$ that of the negative-definite root @{term:def:lattice/lattice} $D_4$ [@Nik80, §1.8].
 :::
 
 ::: {.example #ex:A1-coparity title="The coparity of $A_1$"}
@@ -50,11 +50,11 @@ v+p&\sim_{\mathcal R}3q,&
 v+q&\sim_{\mathcal R}3p.
 \end{aligned}
 $$
-The orthogonal-sum morphism $\mathsf F\too\mathsf Q_{2,W}$ induces an isomorphism (@def:isomorphism-of-objects) of commutative monoids
+The orthogonal-sum @{term:def:cells/morphism} $\mathsf F\too\mathsf Q_{2,W}$ induces an @{term:def:isomorphism-of-objects/isomorphism} of commutative monoids
 $$
 \mathsf F/\sim_{\mathcal R}\xrightarrow{\sim}\mathsf Q_{2,W}.
 $$
-An isometry class in $\mathsf Q_{2,W}$ is therefore determined by the rank of its underlying $\bF_2$-vector space, whether its quadratic values lie in $\bZ/2\bZ\injects W$, and its @{term:def:brown-invariant/brown-invariant} of @def:brown-invariant; see [@Nik80, §1.8]. In particular, the @{term:def:discriminant/quadratic-discriminant-form} of every @{term:def:even-lattice/even} $2$-elementary lattice belongs to this monoid.
+An isometry class in $\mathsf Q_{2,W}$ is therefore determined by the rank of its underlying $\bF_2$-vector space, whether its quadratic values lie in $\bZ/2\bZ\injects W$, and its @{term:def:brown-invariant/brown-invariant} of @def:brown-invariant; see [@Nik80, §1.8]. In particular, the @{term:def:discriminant/quadratic-discriminant-form} of every @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} belongs to this monoid.
 :::
 
 ::: {.proof}
@@ -94,7 +94,7 @@ If all the quadratic values lie in $\bZ/2\bZ$, the decomposition contains only $
 :::
 
 ::: {.corollary #cor:twoelementary-monoidal-k0 title="The monoidal Grothendieck group of $2$-elementary quadratic forms"}
-Let $\mathcal Q_{2,W}^{\simeq}$ be the symmetric monoidal groupoid whose objects are the nondegenerate finite $2$-elementary $W$-valued quadratic forms of @thm:2elementary-decomposition, whose morphisms are isometries, and whose monoidal product is @{term:def:orthogonal-sum}. Then the group completion of its isometry-class monoid (@prop:k0-group-completion) is
+Let $\mathcal Q_{2,W}^{\simeq}$ be the symmetric monoidal groupoid whose objects are the nondegenerate finite $2$-elementary $W$-valued quadratic forms of @thm:2elementary-decomposition, whose @{term:def:cells/morphisms} are isometries, and whose monoidal product is @{term:def:orthogonal-sum}. Then the @{term:def:group/group} completion of its isometry-class monoid (@prop:k0-group-completion) is
 $$
 K_0(\mathcal Q_{2,W}^{\simeq})
 \cong\bZ\langle[q]\rangle\oplus
@@ -104,14 +104,14 @@ In particular, $[q]$ has infinite order and $[p]-[q]$ has exact order $4$.
 :::
 
 ::: {.proof}
-By @thm:2elementary-decomposition the monoid of isometry classes has the complete presentation on $p,q,u,v$ with the six stated relations. Group completion is left adjoint to forgetting inverses, so its abelian-group presentation has exactly the same generators and relations (@prop:k0-group-completion).
+By @thm:2elementary-decomposition the monoid of isometry classes has the complete presentation on $p,q,u,v$ with the six stated relations. @{term:def:group/initial-group} completion is left adjoint to forgetting inverses, so its abelian-group presentation has exactly the same generators and relations (@prop:k0-group-completion).
 
-Writing these relations additively, $u+p=2p+q$ and $v+p=3q$ give $u=p+q$ and $v=3q-p$. The relation $v+q=3p$ then gives $4(p-q)=0$. Substitution into $u+q=p+2q$, $2u=2v$, and $4p=4q$ produces identities or the same relation; hence the group is presented by independent generators $q$ and $t=p-q$ with the single relation $4t=0$. Its universal presentation is $\bZ\langle q\rangle\oplus(\bZ/4\bZ)\langle t\rangle$. No further relation can arise because the cited monoid presentation is an isomorphism rather than merely a list of known isometries.
+Writing these relations additively, $u+p=2p+q$ and $v+p=3q$ give $u=p+q$ and $v=3q-p$. The relation $v+q=3p$ then gives $4(p-q)=0$. Substitution into $u+q=p+2q$, $2u=2v$, and $4p=4q$ produces identities or the same relation; hence the @{term:def:group/group} is presented by independent generators $q$ and $t=p-q$ with the single relation $4t=0$. Its universal presentation is $\bZ\langle q\rangle\oplus(\bZ/4\bZ)\langle t\rangle$. No further relation can arise because the cited monoid presentation is an @{term:def:isomorphism-of-objects/isomorphism} rather than merely a list of known isometries.
 :::
 
 
 ::: {.corollary #cor:twoelementary-monoid-numerical-invariants title="Discriminant blocks, coparity, and signature"}
-Let $L$ be an even $2$-elementary lattice of @{term:def:signature} $(s_+,s_-)$ and write a decomposition of its @{term:def:discriminant/quadratic-discriminant-form}, using @thm:2elementary-decomposition, as
+Let $L$ be an even $2$-elementary @{term:def:lattice/lattice} of @{term:def:signature} $(s_+,s_-)$ and write a decomposition of its @{term:def:discriminant/quadratic-discriminant-form}, using @thm:2elementary-decomposition, as
 $$
 A_{L,q}\isoto
 p^{\perp m_p}\perp q^{\perp m_q}\perp

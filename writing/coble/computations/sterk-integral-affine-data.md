@@ -13,7 +13,7 @@ notes: |-
 
 ## Edge-length vectors and polygon symmetry
 
-For each cusp, $\ell$ is the ordered vector of integral-affine edge lengths of the boundary polygon $P$, obtained by solving $\Sum_i \ell_i v_i = 0$ over the ordered primitive boundary directions $v_i \in \ZZ^2$.
+For each cusp, $\ell$ is the ordered vector of integral-affine edge lengths of the boundary polygon $P$, obtained by solving $\Sum_i \ell_i v_i = 0$ over the ordered @{term:def:saturation/primitive} boundary directions $v_i \in \ZZ^2$.
 
 | Cusp | $\ell$ | $\Aut(P)$ | Generator |
 | --- | --- | --- | --- |
@@ -23,7 +23,7 @@ For each cusp, $\ell$ is the ordered vector of integral-affine edge lengths of t
 
 ## Boundary direction vectors
 
-- For $(18,2,0)$: 16 primitive directions running from $(1,-1)$ around to $(1,-2)$, plus 4 surgery directions.
+- For $(18,2,0)$: 16 @{term:def:saturation/primitive} directions running from $(1,-1)$ around to $(1,-2)$, plus 4 surgery directions.
 
 - For $(18,0,0)$: 17 directions, including $(-1,4), (-2,5), (-2,3), (-2,1), (-2,-1), (-2,-3), (-2,-5), (-1,-4)$.
 
@@ -35,7 +35,7 @@ The Coble $0$-cusp maps to the $0$-cusp $(18,0,0)_1$ of $\fttz$ (@lem:cusp_map_d
 Research: [research#785](https://github.com/dzackgarza/research/issues/785).
 
 Let $R=(r_i)_{i\in I}$ be the specified ordered ambient root family and let
-$c:\QQ^I\to V$ send the $i$th basis vector to $r_i$, where $V$ is the actual rational cusp lattice. For an involution $\sigma$ of $V$ and an action $P$ on the coefficient space, first prove $cP=\sigma c$. An involution which is composed with a root reflection need not act as a permutation of the displayed simple roots.
+$c:\QQ^I\to V$ send the $i$th basis vector to $r_i$, where $V$ is the actual rational cusp @{term:def:lattice/lattice}. For an @{term:def:endomorphism-monoid/involution} $\sigma$ of $V$ and an action $P$ on the coefficient space, first prove $cP=\sigma c$. An @{term:def:endomorphism-monoid/involution} which is composed with a root reflection need not act as a permutation of the displayed simple roots.
 
 When $c$ is surjective and $cP=\sigma c$, taking invariants over $\QQ$ gives
 $$
@@ -44,9 +44,9 @@ $$
 $$
 Indeed, average any preimage of a fixed vector by $(1+P)/2$. Therefore
 $\dim V^\sigma=\dim(\QQ^I)^P-\dim(\ker c)^P$.
-The five actual fixed cusp lattices in [@AEGS25, §3.7, Lemmas 3.9--3.11 and Corollary 3.12] have rank $10$. An image in one of those rational spaces cannot have rank $11$. The archived figures $12,12,12,14$ and the reported rank $11$ must therefore be reconciled with the exact coefficient spaces, relation subspaces, involutions and maps used.
+The five actual fixed cusp @{term:def:lattice/lattices} in [@AEGS25, §3.7, Lemmas 3.9--3.11 and Corollary 3.12] have rank $10$. An @{term:def:codomain-of-a-map/image} in one of those rational spaces cannot have rank $11$. The archived figures $12,12,12,14$ and the reported rank $11$ must therefore be reconciled with the exact coefficient spaces, relation subspaces, @{term:def:endomorphism-monoid/involutions} and maps used.
 
-Determine these maps and their integral saturation for all five cases, and prove the correspondence between the admissible polygon/surgery cone and the invariant monodromy cone, including its dimensions, lattice, boundary faces and nonnegativity conditions.
+Determine these maps and their integral saturation for all five cases, and prove the correspondence between the admissible polygon/surgery cone and the invariant monodromy cone, including its dimensions, @{term:def:lattice/lattice}, boundary faces and nonnegativity conditions.
 :::
 
 ## Constructing the polygon

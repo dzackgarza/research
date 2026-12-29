@@ -61,11 +61,11 @@ Under $\tilde\eta$ the Coble $0$-cusp maps to the $0$-cusp $(18,0,0)_1 = U\oplus
 
 ## The folded diagrams
 
-Folding is performed by summing a root with its image under the relevant involution, $s = v + \sigma(v)$.
+Folding is performed by summing a root with its @{term:def:codomain-of-a-map/image} under the relevant @{term:def:endomorphism-monoid/involution}, $s = v + \sigma(v)$.
 
 ::: {#cons:sterk-1-root-vectors .construction title="Sterk 1: 12 nodes, all of norm -4" defines="$s^1_k$"}
 
-The involution is $v_k\leftrightarrow v_{k+8}$ for $1\le k\le 8$, $v_{17}\leftrightarrow v_{19}$, $v_{18}\leftrightarrow v_{20}$, with $v_{21}$ and $v_{22}$ fixed; it preserves the products of @prop:eighteen-two-zero-vinberg-diagram.
+The @{term:def:endomorphism-monoid/involution} is $v_k\leftrightarrow v_{k+8}$ for $1\le k\le 8$, $v_{17}\leftrightarrow v_{19}$, $v_{18}\leftrightarrow v_{20}$, with $v_{21}$ and $v_{22}$ fixed; it preserves the products of @prop:eighteen-two-zero-vinberg-diagram.
 The folded roots @{term:cons:sterk-1-root-vectors} are $s^1_k = v_k + v_{k+8}$ for $1\le k\le 8$, $s^1_9 = v_{17}+v_{19}$, $s^1_{10} = v_{18}+v_{20}$, $s^1_{11} = v_{21}$ and $s^1_{12} = v_{22}$.
 Their Gram matrix has rank $10$.
 :::
@@ -88,7 +88,7 @@ so that $s^3_{11} = I(v_{20})$ and $s^3_{12} = I(v_{18})$.
 
 ::: {#cons:sterk-4-root-vectors .construction title="Sterk 4: 11 nodes, norms $(-2,-4,-4,-4,-4,-4,-4,-4,-2,-4,-4)$" defines="$s^4_{12}$"}
 
-The vector @{term:cons:sterk-4-root-vectors} given by $v_{22}+v_{21}$ is invariant under the involution.
+The vector @{term:cons:sterk-4-root-vectors} given by $v_{22}+v_{21}$ is invariant under the @{term:def:endomorphism-monoid/involution}.
 It has square $v_{21}^2 + v_{22}^2 + 2(v_{21},v_{22}) = -4-4+8 = 0$ (@prop:eighteen-two-zero-vinberg-diagram), so it is not a root and is dropped.
 :::
 
@@ -148,16 +148,16 @@ For example $(v_1,v_2)=1$ and $(v_{18},v_{22})=2$. The diagonal entries are $-2$
 
 The sixteen simple roots visible in the list generate both $E_8$ factors. Modulo these, $v_{17}$ gives $e'$, and $v_{21}=f'-e'$ then gives $f'$. Hence the vectors generate $L$ integrally.
 
-The Gram matrix agrees under $\alpha_i\leftrightarrow v_{i+1}$ with [@AEGS25, §3.4, Figure 5 and relation (3.4), pp. 591–592]. The source roots also generate that nondegenerate lattice. For either generating family, a coefficient vector is an integral relation precisely when its linear combination pairs to zero with every generator. Both relation kernels therefore equal the kernel of their common Gram matrix. Their identified free-module quotients give an integral isometry carrying the published wall roots to the displayed vectors. Transporting the published chamber and its positive-cone component proves completeness.
+The Gram matrix agrees under $\alpha_i\leftrightarrow v_{i+1}$ with [@AEGS25, §3.4, Figure 5 and relation (3.4), pp. 591–592]. The source roots also generate that nondegenerate @{term:def:lattice/lattice}. For either generating family, a coefficient vector is an integral relation precisely when its linear combination pairs to zero with every generator. Both relation @{term:def:kernel-cokernel/kernels} therefore equal the @{term:def:kernel-cokernel} of their common Gram matrix. Their identified free-module quotients give an integral isometry carrying the published wall roots to the displayed vectors. Transporting the published chamber and its positive-cone component proves completeness.
 :::
 
-| Period problem | Hyperbolic cusp lattice | Rank and discriminant group |
+| @{term:def:period-map/initial-period} problem | Hyperbolic cusp @{term:def:lattice/lattice} | Rank and discriminant group |
 | --- | --- | --- |
 | The divisibility-one cusp of $F_{(2,2,0)}$ | $U(2)\oplus E_8^2$ | $18$, $(\mathbb Z/2)^2$ |
 | Degree-two polarized K3 surfaces, AET | $U\oplus E_8^2\oplus\langle-2\rangle$ | $19$, $\mathbb Z/2$ |
 | Quartic K3 surfaces, Scattone | $U\oplus E_8^2\oplus\langle-4\rangle$ | $19$, $\mathbb Z/4$ |
 
-The first chamber has the $22$ walls above. The degree-two AET chamber has $24$ walls [@AET23, arXiv:1903.09742v3, §4A, Figure 1, p. 22]. Scattone Figure 6.3.1 instead concerns the quartic lattice and its square-$-2$ reflection group. Thus the latter two diagrams are not alternative Gram diagrams for $(18,2,0)$: rank and discriminant already distinguish the lattices. Scattone then asserts a finite-volume six-root completion for all integral reflections, whereas [@AEGS25, Remark 3.15, p. 598] calls that quartic lattice nonreflective. The actual group meant by the latter remark and the six-root completion must be reconciled at @qst:scattone-quartic-reflection-comparison. The stable and full reflection subgroups are different by @lem:quartic-stable-reflections; their effective projective cusp actions must also be specified.
+The first chamber has the $22$ walls above. The degree-two AET chamber has $24$ walls [@AET23, arXiv:1903.09742v3, §4A, Figure 1, p. 22]. Scattone Figure 6.3.1 instead concerns the quartic @{term:def:lattice/lattice} and its square-$-2$ reflection group. Thus the latter two diagrams are not alternative Gram diagrams for $(18,2,0)$: rank and discriminant already distinguish the @{term:def:lattice/lattices}. Scattone then asserts a finite-volume six-root completion for all integral reflections, whereas [@AEGS25, Remark 3.15, p. 598] calls that quartic @{term:def:lattice/lattice} nonreflective. The actual @{term:def:group/group} meant by the latter remark and the six-root completion must be reconciled at @qst:scattone-quartic-reflection-comparison. The stable and full reflection subgroups are different by @lem:quartic-stable-reflections; their effective projective cusp actions must also be specified.
 
 The source graphs themselves also differ. The AET figure has an outer $18$-cycle, six internal vertices and a dotted triangle on vertices $21,22,23$ whose root pairings are $6$ (§4A). Scattone Figure 6.3.1 has an outer $16$-cycle, eight internal vertices and no dotted edges. Their equal total of $24$ vertices does not identify the decorated diagrams.
 

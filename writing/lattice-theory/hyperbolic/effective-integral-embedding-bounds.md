@@ -6,7 +6,7 @@ Let $A\in\operatorname{Sym}_m(\bZ)$ and $G\in\operatorname{Sym}_n(\bZ)$ be nonde
 
 ::: {.proposition #prop:definite-coordinate-bound title="Definite square-fibre bound"}
 
-Let $G$ be @{term:def:definiteness/definite} of positive rank, choose $\sigma\in\{\pm1\}$ such that $P=\sigma G$ is @{term:def:definiteness/positive-definite}, and put $t=\sigma a$. If $t<0$, the square-$a$ fibre is empty. If $t\ge0$, every $x\in\bZ^n$ with $x^TGx=a$ satisfies
+Let $G$ be @{term:def:definiteness/definite} of positive rank, choose $\sigma\in\{\pm1\}$ such that $P=\sigma G$ is @{term:def:definiteness/positive-definite}, and put $t=\sigma a$. If $t<0$, the square-$a$ @{term:def:injective-map/fibre} is empty. If $t\ge0$, every $x\in\bZ^n$ with $x^TGx=a$ satisfies
 $$
 |x_i|\le\floor{\sqrt{t(P^{-1})_{ii}}}
 \le b_G(a):=\floor{\sqrt{t\max_i(P^{-1})_{ii}}}.
@@ -69,11 +69,11 @@ For a @{term:def:definiteness/definite} form, negate if necessary and choose an 
 $$\prod_i\|b_i\|^2\le2^{n(n-1)/2}D.$$
 Every squared length is a positive integer, hence at least one; each is at most the product. Cauchy–Schwarz bounds every Gram entry by $F(n,D)$.
 
-For an @{term:def:definiteness/indefinite} form of rank at least three, Li–Margulis [@LM16b, §2.3, Lemma 13 and Appendix] give an explicit compact subset of unimodular Euclidean lattice space with @{term:def:definite-minimum-shell} at least $E_n^{-1}$ meeting the relevant closed orthogonal @{term:def:group-orbit/orbit}. Minkowski's second theorem gives independent vectors of lengths less than $L_n$ [@Hen02, Theorem 1.3]. To see the bound, if the successive minima are $\lambda_i$, the unit-ball volume estimate gives $\prod\lambda_i\le n^{n/2}$, while every $\lambda_i\ge E_n^{-1}$.
+For an @{term:def:definiteness/indefinite} form of rank at least three, Li–Margulis [@LM16b, §2.3, Lemma 13 and Appendix] give an explicit compact subset of unimodular Euclidean @{term:def:lattice/lattice} space with @{term:def:definite-minimum-shell} at least $E_n^{-1}$ meeting the relevant closed orthogonal @{term:def:group-orbit/orbit}. Minkowski's second theorem gives independent vectors of lengths less than $L_n$ [@Hen02, Theorem 1.3]. To see the bound, if the successive minima are $\lambda_i$, the unit-ball volume estimate gives $\prod\lambda_i\le n^{n/2}$, while every $\lambda_i\ge E_n^{-1}$.
 
-The independent vectors generate a sublattice of @{term:def:index} $d\le L_n^n$ by Hadamard. If $d>1$, reduce a vector from a nonzero quotient coset to $w=\sum c_iv_i$ with $|c_i|\le1/2$. Replace a $v_j$ for which $c_j\ne0$ by $w$. The new index is $|c_j|d\le d/2$, and the largest length grows by at most a factor $n$. After at most $\log_2d$ replacements these vectors form a basis. Since $n\le2^n$, their lengths are at most $L_nn^{\log_2d}\le L_nd^n\le L_n^{n^2+1}<R_n$. A column sign adjusts the determinant. In the normalized expression $G=D^{1/n}g^TJg$, each Gram coefficient at that orbit point is bounded by $nR_n^2D^{1/n}\le I(n,D)$.
+The independent vectors generate a sublattice of @{term:def:index} $d\le L_n^n$ by Hadamard. If $d>1$, reduce a vector from a nonzero quotient coset to $w=\sum c_iv_i$ with $|c_i|\le1/2$. Replace a $v_j$ for which $c_j\ne0$ by $w$. The new @{term:def:index} is $|c_j|d\le d/2$, and the largest length grows by at most a factor $n$. After at most $\log_2d$ replacements these vectors form a basis. Since $n\le2^n$, their lengths are at most $L_nn^{\log_2d}\le L_nd^n\le L_n^{n^2+1}<R_n$. A column sign adjusts the determinant. In the normalized expression $G=D^{1/n}g^TJg$, each Gram coefficient at that orbit point is bounded by $nR_n^2D^{1/n}\le I(n,D)$.
 
-For an indefinite binary @{term:def:orthogonal-complement/isotropic} form, complete a @{term:def:primitive-embedding/primitive} zero to a basis and reduce the other diagonal coefficient modulo twice the cross coefficient; its determinant is minus the cross coefficient squared, giving bound $D$. For an anisotropic binary form, choose a primitive $v$ minimizing $|q(v)|=|a|>0$, complete it to a basis and shift the other vector until $|b|\le|a|/2$. Minimality gives $|c|\ge|a|$. Since $ac=b^2-D$, the inequalities force $ac<0$, $a^2\le D-b^2$ and $|c|\le D$. Rank one has coefficient of absolute value $D$.
+For an indefinite binary @{term:def:orthogonal-complement/isotropic} form, complete a @{term:def:primitive-embedding/primitive} zero to a basis and reduce the other diagonal coefficient modulo twice the cross coefficient; its determinant is minus the cross coefficient squared, giving bound $D$. For an anisotropic binary form, choose a @{term:def:saturation/primitive} $v$ minimizing $|q(v)|=|a|>0$, complete it to a basis and shift the other vector until $|b|\le|a|/2$. Minimality gives $|c|\ge|a|$. Since $ac=b^2-D$, the inequalities force $ac<0$, $a^2\le D-b^2$ and $|c|\le D$. Rank one has coefficient of absolute value $D$.
 :::
 
 The bound of @prop:integral-representative-bound controls the equivalent Gram matrix, rather than the change-of-basis matrix.
@@ -160,12 +160,12 @@ Let $0<m\le n$, $n\ge3$, $a=|\det A|$, $h=\|G\|_\infty$, and let $C$ be (2) when
 $$
 \|gX\|_\infty\le n a(n-1)!F_n(h,n^2C). \tag{5}
 $$
-The image of $X$ need not be @{term:def:primitive-embedding/primitive}.
+The @{term:def:codomain-of-a-map/image} of $X$ need not be @{term:def:primitive-embedding/primitive}.
 :::
 
 ::: {.proof}
 
-Complete $X$ to $\gamma$ as in @prop:integral-completion-bound; for $m=n$ take $\gamma=X$. Put $H=\gamma^TG\gamma$, $d=|\det\gamma|\le a$, and $P=\gamma^{-1}\bZ^n$. The lattice $dP$ has a column Hermite @{term:def:based-module} $B$ with entries at most $d$; $\beta=B/d$ is a basis of $P$ with $\|\beta\|_\infty\le1$ and $\beta^{-1}$ integral with entries bounded by $d(n-1)!$. Since $V=\gamma\beta$ is unimodular,
+Complete $X$ to $\gamma$ as in @prop:integral-completion-bound; for $m=n$ take $\gamma=X$. Put $H=\gamma^TG\gamma$, $d=|\det\gamma|\le a$, and $P=\gamma^{-1}\bZ^n$. The @{term:def:lattice/lattice} $dP$ has a column Hermite @{term:def:based-module} $B$ with entries at most $d$; $\beta=B/d$ is a basis of $P$ with $\|\beta\|_\infty\le1$ and $\beta^{-1}$ integral with entries bounded by $d(n-1)!$. Since $V=\gamma\beta$ is unimodular,
 $$J=\beta^TH\beta=V^TGV,\qquad \|J\|_\infty\le n^2C.$$
 Choose $U$ from @prop:calderon-equivalence-bound with $U^TGU=J$. If $E$ selects the first $m$ columns, $X'=U\beta^{-1}E$ is integral, has Gram matrix $A$, and obeys (5). Moreover $g=UV^{-1}\in O(G,\bZ)$ and $gX=X'$.
 :::
@@ -189,9 +189,9 @@ x_i=((b+s)v_i-(b-s)u_i)/(2as).$$
 These give the stated bound. If $a=c=0$, use $2bx_iy_i=A_{ii}$ and $b(x_iy_j+y_ix_j)=A_{ij}$ in the same way.
 :::
 
-The source must be nondegenerate: multiples of an @{term:def:isotropic-subspace/isotropic-vector} in $U$ make its zero-norm fibre unbounded. This binary bound contains every embedding, so a finite box also settles arbitrary decidable filters.
+The source must be nondegenerate: multiples of an @{term:def:isotropic-subspace/isotropic-vector} in $U$ make its zero-norm @{term:def:injective-map/fibre} unbounded. This binary bound contains every embedding, so a finite box also settles arbitrary decidable filters.
 
-For $U(4)\to U$, the images $e\mapsto4e$, $f\mapsto f$ give a nonprimitive embedding inside the box. The same factor equations apply after a shear of the target basis, even when its displayed diagonal entries become large; the bound uses those displayed entries.
+For $U(4)\to U$, the @{term:def:codomain-of-a-map/images} $e\mapsto4e$, $f\mapsto f$ give a nonprimitive embedding inside the box. The same factor equations apply after a shear of the target basis, even when its displayed diagonal entries become large; the bound uses those displayed entries.
 
 ::: {.proposition #prop:nonsplit-binary-orbit-bound title="A norm-orbit bound in an anisotropic binary target"}
 
@@ -222,6 +222,6 @@ Let $P$ be a decidable predicate on $\operatorname{Emb}_{\bZ}(T,L)$ such that $P
 An embedding satisfying $P$ moves into the box by a @{term:def:codomain-of-a-map/target} isometry. Invariance preserves $P$. The reverse implication is immediate. All entries in the box are integers, and the Gram equation and $P$ can be tested finitely.
 :::
 
-Primitivity is invariant: postcomposition by $g$ identifies the quotient modules $L/j(T)$ and $L/(g\circ j)(T)$. For $U(2)\to U$, the map $e\mapsto2e$, $f\mapsto f$ is an embedding of index two. Every embedding has index two because $(\det j)^2=\det U(2)/\det U=4$; hence the embedding space is nonempty but its primitive subspace is empty. A fixed-coordinate sign condition need not be invariant under $O(L,\bZ)$. Its emptiness does not follow from an orbit box.
+Primitivity is invariant: postcomposition by $g$ identifies the quotient modules $L/j(T)$ and $L/(g\circ j)(T)$. For $U(2)\to U$, the map $e\mapsto2e$, $f\mapsto f$ is an embedding of @{term:def:index} two. Every embedding has @{term:def:index} two because $(\det j)^2=\det U(2)/\det U=4$; hence the embedding space is nonempty but its @{term:def:saturation/primitive} subspace is empty. A fixed-coordinate sign condition need not be invariant under $O(L,\bZ)$. Its emptiness does not follow from an orbit box.
 
 An alternative finite procedure enumerates bounded Gram matrices for complements of ranks $n-2r$, determinant $(-1)^r\det G$, and signature $(p-r,q-r)$, then tests integral equivalence to $H^{\oplus r}\oplus K$. An isometry $H^{\oplus r}\oplus K\to G$ restricts to the required embedding. Rank-one complements are fixed by their determinant and rank zero is empty.

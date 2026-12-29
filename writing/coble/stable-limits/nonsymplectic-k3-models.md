@@ -2,7 +2,7 @@
 
 ## The fixed-locus trichotomy
 
-Let $(X,\iota)$ be a K3 surface with a nonsymplectic involution, and
+Let $(X,\iota)$ be a K3 surface with a nonsymplectic @{term:def:endomorphism-monoid/involution}, and
 write $(r,a,\delta)$ for the invariants of $H^2(X,\ZZ)^{\iota^*=1}$.
 Alexeev and Nikulin divide these pairs by the geometry of $X^\iota$
 [@AN06, §2.8]:
@@ -22,23 +22,23 @@ limits.
 
 ## Equivariant periods and cusp parity
 
-Fix an involution $\rho\in O(\lkt)$ with hyperbolic invariant lattice
+Fix an @{term:def:endomorphism-monoid/involution} $\rho\in O(\lkt)$ with hyperbolic invariant lattice
 $S=\lkt^\rho$ and orthogonal complement $T=S^\perp$. A *$\rho$-marking*
 of $(X,\iota)$ is an isometry $\phi\colon H^2(X,\ZZ)\to\lkt$ such that
-$\phi\iota^*=\rho\phi$. The corresponding period space is
+$\phi\iota^*=\rho\phi$. The corresponding @{term:def:hsd-period-domain/period} space is
 $$
 \Omega_T=\{[\omega]\in\PP(T_\CC):
  (\omega,\omega)=0,\ (\omega,\bar\omega)>0\},
 \qquad
 \Gamma_\rho=\{\gamma\in O(\lkt):\gamma\rho=\rho\gamma\}.
 $$
-The smooth involution locus is obtained by removing the relevant
+The smooth @{term:def:endomorphism-monoid/involution} locus is obtained by removing the relevant
 root hyperplanes from $\Omega_T$ and taking the quotient by the
 restriction of $\Gamma_\rho$ [@AE22, §2]. The roots excluded here lie
 in $T$, not in $S$: every vector in $S$ is already perpendicular to
-the entire domain.
+the entire [domain]{.other-sense}.
 
-A primitive isotropic cusp vector $e\in T$ is *odd* when
+A @{term:def:saturation/primitive} isotropic cusp vector $e\in T$ is *odd* when
 $\operatorname{div}_T(e)=1$ and *even* when
 $\operatorname{div}_T(e)=2$. In the even case the class
 $e/2\in T^*/T$ can be characteristic or noncharacteristic; this
@@ -48,14 +48,14 @@ chamber used to construct the degeneration.
 
 ## Pumpkin and smashed-pumpkin surfaces
 
-Consider the Type III @{term:def:kulikov-model/kulikov-models} with nonsymplectic involution
+Consider the Type III @{term:def:kulikov-model/kulikov-models} with nonsymplectic @{term:def:endomorphism-monoid/involution}
 constructed in [@AE22, §8], and suppose the ramification divisor has
 a component $C_g$ of genus $g\ge2$. Write
 $C_{g,i}=C_g|_{V_i}$ on each normalized component. The stable model
 contracts by this nef divisor after the modifications making it nef.
 
 In the doubled @{term:def:singular-integral-affine-surface/integral-affine-sphere} $B=P\cup P^{\mathrm{op}}$ of the
-construction, the component $V_i$ corresponds to a lattice point $i$.
+construction, the component $V_i$ corresponds to a @{term:def:lattice/lattice} point $i$.
 The contraction has three cases: a point in the interior of either
 hemisphere gives a component contracted to a point; an equatorial point
 that is not a vertex of $P$ gives a component contracted to $\PP^1$;
@@ -90,7 +90,7 @@ $$
 V_i=\mathbb F_1,\qquad D_1\sim f,\qquad
 D_2\sim2s+2f,\qquad C_{g,i}\sim f,
 $$
-where $s^2=-1$ and $f$ is a ruling fiber, the whole component contracts
+where $s^2=-1$ and $f$ is a ruling @{term:def:base-scheme/fiber}, the whole component contracts
 by $V_i\to\PP^1$. The adjacent component's long side is then folded
 two-to-one onto itself, giving a nonnormal double curve. When
 $C_{g,i}^2\ge2$, only the short side contracts; the resulting component
@@ -99,7 +99,7 @@ is normal in codimension one, with the two poles identified
 
 For these constructed @{term:def:kulikov-model/kulikov-models}, [@AE22, Theorem 9.9] identifies
 the normalizations of the stable components with the @{term:def:ade-surfaces/ade-surfaces}
-with involution of [@AT17, Table 2]. An odd cusp gives @{term:def:pumpkin-model};
+with @{term:def:endomorphism-monoid/involution} of [@AT17, Table 2]. An odd cusp gives @{term:def:pumpkin-model};
 an even cusp gives smashed-pumpkin type. The assertion follows by
 applying the contraction defined by $C_{g,i}$ to the components in
 the construction: the odd case retains the cyclic sides, while the
@@ -135,7 +135,7 @@ one in @sec-abcde-surfaces. The boundary $C$ is not an extra arbitrary
 choice of branch divisor; the cover and its boundary obey that
 construction.
 
-The pure shapes are polarized toric surfaces with lattice polytopes
+The pure shapes are polarized toric surfaces with @{term:def:lattice/lattice} polytopes
 in $M_\RR$. For example,
 $$
 \begin{array}{c|c|c|c}

@@ -22,20 +22,20 @@ A monadic functor $U\colon\mca\to\mcc$ creates limits (@def:preserve-reflect-cre
 :::
 
 ::: {.proof}
-Use the comparison with the category of algebras for $T$. Let $(L,p_i)$ be a limit of the underlying diagram of algebras $(X_i,a_i)$. The maps $a_i\circ T(p_i)$ form a cone with vertex $TL$, so there is a unique $a\colon TL\to L$ with $p_i a=a_iT(p_i)$. Composing the unit and multiplication identities for $a$ with each $p_i$ reduces them to the corresponding identities for $a_i$; the limit property gives the identities for $a$. If a cone of algebras induces $h\colon Y\to L$, the equalities $p_i h a_Y=p_i aT(h)$ for every $i$ prove that $h$ is an algebra morphism. This proves @{term:def:preserve-reflect-create/creation-of-limits}.
+Use the comparison with the category of algebras for $T$. Let $(L,p_i)$ be a limit of the underlying diagram of algebras $(X_i,a_i)$. The maps $a_i\circ T(p_i)$ form a cone with vertex $TL$, so there is a unique $a\colon TL\to L$ with $p_i a=a_iT(p_i)$. Composing the unit and multiplication identities for $a$ with each $p_i$ reduces them to the corresponding identities for $a_i$; the limit property gives the identities for $a$. If a cone of algebras induces $h\colon Y\to L$, the equalities $p_i h a_Y=p_i aT(h)$ for every $i$ prove that $h$ is an algebra @{term:def:cells/morphism}. This proves @{term:def:preserve-reflect-create/creation-of-limits}.
 
-For a colimit $(Q,q_i)$ preserved by $T$ and $T^2$, the maps $q_i a_i$ form a cocone on the diagram $TX_i$. Hence there is a unique $a\colon TQ\to Q$ with $aT(q_i)=q_i a_i$. The unit identity follows after precomposing with every $q_i$, and the multiplication identity follows after precomposing with every $T^2(q_i)$. These families are jointly epimorphic by the respective colimit properties. The induced map from $Q$ to any algebra cocone is an algebra morphism by precomposition with the maps $T(q_i)$. This proves the colimit assertion.
+For a colimit $(Q,q_i)$ preserved by $T$ and $T^2$, the maps $q_i a_i$ form a cocone on the diagram $TX_i$. Hence there is a unique $a\colon TQ\to Q$ with $aT(q_i)=q_i a_i$. The unit identity follows after precomposing with every $q_i$, and the multiplication identity follows after precomposing with every $T^2(q_i)$. These families are jointly epimorphic by the respective colimit properties. The induced map from $Q$ to any algebra cocone is an algebra @{term:def:cells/morphism} by precomposition with the maps $T(q_i)$. This proves the colimit assertion.
 :::
 
 ::: {.corollary #cor:module-limits-created title="Limits of modules on their underlying sets"}
-The forgetful functor from $R\text{-}\mathbf{Mod}$ to $\mathbf{Set}$ creates limits. The kernel of an $R$-linear morphism $f$ is its set-theoretic zero fibre with the restricted module operations.
+The forgetful functor from $R\text{-}\mathbf{Mod}$ to $\mathbf{Set}$ creates limits. The @{term:def:kernel-cokernel} of an $R$-linear @{term:def:cells/morphism} $f$ is its set-theoretic zero @{term:def:injective-map/fibre} with the restricted module operations.
 :::
 
 ::: {.proof}
-The module forgetful functor is monadic by [@Rie16, Corollary 5.5.3]. Apply @thm:monadic-creation to the equalizer of $f$ and the zero morphism (@def:kernel-cokernel); the module operations on the zero fibre are restrictions because $f$ preserves them. The same monadicity assertion applies to monoids, groups, abelian groups, rings and vector spaces over a fixed field [@Rie16, Corollary 5.5.3].
+The module forgetful functor is monadic by [@Rie16, Corollary 5.5.3]. Apply @thm:monadic-creation to the equalizer of $f$ and the zero @{term:def:cells/morphism} (@def:kernel-cokernel); the module operations on the zero @{term:def:injective-map/fibre} are restrictions because $f$ preserves them. The same monadicity assertion applies to monoids, @{term:def:group/groups}, abelian @{term:def:group/groups}, rings and vector spaces over a fixed field [@Rie16, Corollary 5.5.3].
 :::
 
-Creation is a statement about @{term:def:limit/limit-cones}: a subgroup of the underlying abelian group of an $R$-module need not be a submodule, while the underlying set of a kernel admits exactly one module structure making it the kernel in $R\text{-}\mathbf{Mod}$.
+Creation is a statement about @{term:def:limit/limit-cones}: a subgroup of the underlying abelian @{term:def:group/group} of an $R$-module need not be a submodule, while the underlying set of a @{term:def:kernel-cokernel} admits exactly one module structure making it the @{term:def:kernel-cokernel} in $R\text{-}\mathbf{Mod}$.
 
 ## Parallel functors {#sec-parallel-functors}
 
@@ -73,7 +73,7 @@ For ordinary categories, if $F(X)$ belongs to the replete full subcategory $D_P$
 :::
 
 ::: {.proof}
-Set $\bar F(X)=F(X)$. Fullness gives a unique lift of each morphism $F(f)$ between these objects. Faithfulness of the inclusion implies the lifted morphisms preserve identities and composition, and proves uniqueness.
+Set $\bar F(X)=F(X)$. Fullness gives a unique lift of each @{term:def:cells/morphism} $F(f)$ between these objects. Faithfulness of the inclusion implies the lifted @{term:def:cells/morphisms} preserve identities and composition, and proves uniqueness.
 :::
 
 Pulling back a property or a family along $F$ uses the square in @sec-pullback-general.

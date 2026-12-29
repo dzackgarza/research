@@ -5,7 +5,7 @@ Fix a commutative ring $R$. The tensor product, @{term:def:closed-monoidal/inter
 ## Pairings of two modules {#sec-general-pairings}
 
 ::: {.definition #def:module-pairing title="Bilinear pairings with general source and value modules" defines="$R$-bilinear pairing; pair-r-w-a-b|$\operatorname{Pair}_{R,W}(A,B)$; category of pairings; pair-r-w|$\mathbf{Pair}_{R,W}$"}
-For $A,B,W\in R\text{-}\mathbf{Mod}$, an @{term:def:module-pairing} of $A$ and $B$ with values in $W$ is a morphism
+For $A,B,W\in R\text{-}\mathbf{Mod}$, an @{term:def:module-pairing} of $A$ and $B$ with values in $W$ is a @{term:def:cells/morphism}
 $$
 b\colon A\tensor_R B\longrightarrow W
 $$
@@ -17,7 +17,7 @@ $$
 $$
 Precomposition with $f\tensor_Rg$ for $f\colon A'\too A$ and $g\colon B'\too B$ makes $\operatorname{Pair}_{R,W}$ a contravariant functor on $R\text{-}\mathbf{Mod}\times R\text{-}\mathbf{Mod}$.
 
-The fixed-value @{term:def:module-pairing/category-of-pairings} $\mathbf{Pair}_{R,W}$ has objects $(A,B,b)$ and morphisms
+The fixed-value @{term:def:module-pairing/category-of-pairings} $\mathbf{Pair}_{R,W}$ has objects $(A,B,b)$ and @{term:def:cells/morphisms}
 $$
 (f,g)\colon(A,B,b)\too(A',B',b')
 $$
@@ -43,11 +43,11 @@ $$
 \twoheadrightarrow\operatorname{corad}_r(b)\too0.
 \end{aligned}
 $$
-The pairing is a @{term:def:pairing-adjoints/left-nondegenerate-pairing} when $\radic_\ell(b)=0$, a @{term:def:pairing-adjoints/right-nondegenerate-pairing} when $\radic_r(b)=0$, and a @{term:def:pairing-adjoints/nondegenerate-pairing} when both radicals vanish. It is a @{term:def:pairing-adjoints/perfect-pairing} when $b^\ell$ and $b^r$ are @{term:def:isomorphism-of-objects/isomorphisms}, equivalently when all four kernel and cokernel obstructions vanish.
+The pairing is a @{term:def:pairing-adjoints/left-nondegenerate-pairing} when $\radic_\ell(b)=0$, a @{term:def:pairing-adjoints/right-nondegenerate-pairing} when $\radic_r(b)=0$, and a @{term:def:pairing-adjoints/nondegenerate-pairing} when both radicals vanish. It is a @{term:def:pairing-adjoints/perfect-pairing} when $b^\ell$ and $b^r$ are @{term:def:isomorphism-of-objects/isomorphisms}, equivalently when all four @{term:def:kernel-cokernel} and @{term:def:kernel-cokernel/cokernel} obstructions vanish.
 :::
 
 ::: {.proposition #prop:perfect-pairing-projective title="Perfectness on finitely generated projective modules"}
-Suppose $A$ and $B$ are @{term:def:finitely-generated-projective-module} and $W=R$. Then $b^\ell$ is an @{term:def:isomorphism-of-objects/isomorphism} if and only if $b^r$ is an isomorphism; either condition is equivalent to perfectness.
+Suppose $A$ and $B$ are @{term:def:finitely-generated-projective-module} and $W=R$. Then $b^\ell$ is an @{term:def:isomorphism-of-objects/isomorphism} if and only if $b^r$ is an @{term:def:isomorphism-of-objects/isomorphism}; either condition is equivalent to perfectness.
 
 The evaluation pairing
 $$
@@ -58,12 +58,12 @@ is a perfect pairing (@def:pairing-adjoints) for every @{term:def:finitely-gener
 :::
 
 ::: {.proof}
-@{term:def:finitely-generated-projective-module/initial-finitely-generated-projective} modules are @{term:def:dualizable-object}, and the biduality morphism $B\longrightarrow B^{\vee\vee}$ is an isomorphism by @prop:projective-dualizable. The @{term:def:pairing-adjoints/right-adjoint} is the composite
+@{term:def:finitely-generated-projective-module/initial-finitely-generated-projective} modules are @{term:def:dualizable-object}, and the biduality @{term:def:cells/morphism} $B\longrightarrow B^{\vee\vee}$ is an @{term:def:isomorphism-of-objects/isomorphism} by @prop:projective-dualizable. The @{term:def:pairing-adjoints/right-adjoint} is the composite
 $$
 B\xrightarrow{\sim}B^{\vee\vee}
 \xrightarrow{(b^\ell)^\vee}A^\vee.
 $$
-Thus $b^\ell$ is invertible precisely when $b^r$ is. For $b=\operatorname{ev}_A$, the left adjoint is $\id_{A^\vee}$ and the right adjoint (@def:pairing-adjoints) is the biduality isomorphism $A\xrightarrow{\sim}A^{\vee\vee}$.
+Thus $b^\ell$ is invertible precisely when $b^r$ is. For $b=\operatorname{ev}_A$, the left adjoint is $\id_{A^\vee}$ and the right adjoint (@def:pairing-adjoints) is the biduality @{term:def:isomorphism-of-objects/isomorphism} $A\xrightarrow{\sim}A^{\vee\vee}$.
 :::
 
 ## Orthogonality for pairings {#sec-pairing-orthogonality}
@@ -74,7 +74,7 @@ $$
 B\xrightarrow{b^r}\Hom_R(A,W)
 \xrightarrow{\Hom_R(i,W)}\Hom_R(S,W).
 $$
-For a monomorphism $j\colon T\injects B$, the @{term:def:general-pairing-orthogonals/left-orthogonal-complement} is the kernel of
+For a monomorphism $j\colon T\injects B$, the @{term:def:general-pairing-orthogonals/left-orthogonal-complement} is the @{term:def:kernel-cokernel} of
 $$
 A\xrightarrow{b^\ell}\Hom_R(B,W)
 \xrightarrow{\Hom_R(j,W)}\Hom_R(T,W).
@@ -94,17 +94,17 @@ $$
 b_S\colon(S\tensor_RA)\tensor_S(S\tensor_RB)
 \longrightarrow S\tensor_RW
 $$
-has adjoints (@def:pairing-adjoints) canonically isomorphic to $S\tensor_Rb^\ell$ and $S\tensor_Rb^r$. If $S$ is flat over $R$, the two exact sequences of @def:pairing-adjoints remain exact after @{term:def:module-base-change/base-change}, so their kernels and cokernels commute with scalar extension. If $S$ is faithfully flat, $b$ is a nondegenerate pairing (@def:pairing-adjoints), respectively a perfect pairing (@def:pairing-adjoints), if and only if $b_S$ is.
+has adjoints (@def:pairing-adjoints) canonically isomorphic to $S\tensor_Rb^\ell$ and $S\tensor_Rb^r$. If $S$ is flat over $R$, the two exact sequences of @def:pairing-adjoints remain exact after @{term:def:module-base-change/base-change}, so their @{term:def:kernel-cokernel/kernels} and @{term:def:kernel-cokernel/cokernels} commute with scalar extension. If $S$ is faithfully flat, $b$ is a nondegenerate pairing (@def:pairing-adjoints), respectively a perfect pairing (@def:pairing-adjoints), if and only if $b_S$ is.
 :::
 
 ::: {.proof}
-Dualizability gives natural isomorphisms (@def:isomorphism-of-objects)
+Dualizability gives natural @{term:def:isomorphism-of-objects/isomorphisms}
 $$
 S\tensor_R\Hom_R(A,W)
 \xrightarrow{\sim}
 \Hom_S(S\tensor_RA,S\tensor_RW)
 $$
-and the corresponding isomorphisms with $B$. They identify the adjoints after @{term:def:extension-of-scalars} with the stated tensor products. Flatness preserves kernels and cokernels of the two complete exact sequences. Faithfully flat scalar extension also reflects zero modules, yielding the last equivalences.
+and the corresponding @{term:def:isomorphism-of-objects/isomorphisms} with $B$. They identify the adjoints after @{term:def:extension-of-scalars} with the stated tensor products. Flatness preserves @{term:def:kernel-cokernel/kernels} and @{term:def:kernel-cokernel/cokernels} of the two complete exact sequences. Faithfully flat scalar extension also reflects zero modules, yielding the last equivalences.
 :::
 
 ## Distributional kernels and pairings {#sec-distributional-kernel-pairings}
@@ -134,9 +134,9 @@ With $(f,h)_{L^2}=\int_U\mu_\RR(f(x),h(x))\,dx$, the distributional operator of 
 :::
 
 ::: {.question #qst:gram-operator-kernel title="How does a Gram operator generalize to a distributional or algebra-valued kernel?"}
-In @cons:kernel-pairing, where does a reference pairing enter if the kernel is to act on functions? Let $\mathcal D(U)$ embed continuously and densely in a real Hilbert space $H$, and let $J\colon H\to H'$ be the Riesz map $Jg(f)=(f,g)_H$. For which $g\in\mathcal D(U)$ is $T_Kg$ continuous for the $H$-norm, and hence the restriction of a unique $Ju$ with $u\in H$?
+In @cons:kernel-pairing, where does a reference pairing enter if the @{term:def:kernel-cokernel} is to act on functions? Let $\mathcal D(U)$ embed continuously and densely in a real Hilbert space $H$, and let $J\colon H\to H'$ be the Riesz map $Jg(f)=(f,g)_H$. For which $g\in\mathcal D(U)$ is $T_Kg$ continuous for the $H$-norm, and hence the restriction of a unique $Ju$ with $u\in H$?
 
-For an associative real algebra $A$ with multiplication $\mu_A$, fixing $a\in A$ gives two operators on $A$, $L_a=\mu_A(a,-)$ and $R_a=\mu_A(-,a)$. For test functions with values in modules over $A$, what replaces the integrand $\mu_\RR(f(x),M_{K(x,y)}(g(y)))$ of @ex:scalar-kernel-multiplication? For $K(x,y)\in A$, which pairing lets the left action on the input move across as a right action on the output test function? If the kernel takes values in a bimodule instead, which map sends its value to an operator between the coefficient modules? Which transpose or involution enters the integral adjoint?
+For an associative real algebra $A$ with multiplication $\mu_A$, fixing $a\in A$ gives two operators on $A$, $L_a=\mu_A(a,-)$ and $R_a=\mu_A(-,a)$. For test functions with values in modules over $A$, what replaces the integrand $\mu_\RR(f(x),M_{K(x,y)}(g(y)))$ of @ex:scalar-kernel-multiplication? For $K(x,y)\in A$, which pairing lets the left action on the input move across as a right action on the output test function? If the @{term:def:kernel-cokernel} takes values in a bimodule instead, which map sends its value to an operator between the coefficient modules? Which transpose or @{term:def:ring-with-involution/involution} enters the integral adjoint?
 
 Research question: [research#880](https://github.com/dzackgarza/research/issues/880).
 :::
@@ -151,5 +151,5 @@ C_2\tensor_\bZ C_2\too\bQ/\bZ,
 \qquad
 (\bar a,\bar b)\longmapsto \tfrac{ab}{2}+\bZ
 $$
-is perfect: its adjoints are isomorphisms $C_2\xrightarrow{\sim}\Hom_\bZ(C_2,\bQ/\bZ)$. Hence perfectness is a condition on the two adjoints with their specified value module, not a freeness condition on the source modules.
+is perfect: its adjoints are @{term:def:isomorphism-of-objects/isomorphisms} $C_2\xrightarrow{\sim}\Hom_\bZ(C_2,\bQ/\bZ)$. Hence perfectness is a condition on the two adjoints with their specified value module, not a freeness condition on the source modules.
 :::

@@ -21,7 +21,7 @@ An isomorphism-invariant property $P$ of objects of $\mcc$ defines the replete f
 
 ::: {.proposition #prop:forgetful-homotopy-fibers title="Forgetfulness read from homotopy fibers"}
 Let $U\colon\mcs\to\mcc$ be a functor between groupoids.
-For $x\in\mcc$, the homotopy @{term:def:fiber-cofiber} $U^{-1}(x)$ is the groupoid of objects $e\in\mcs$ with an @{term:def:isomorphism-of-objects/isomorphism} $U(e)\cong x$, and of morphisms of $\mcs$ compatible with these isomorphisms.
+For $x\in\mcc$, the homotopy @{term:def:fiber-cofiber} $U^{-1}(x)$ is the groupoid of objects $e\in\mcs$ with an @{term:def:isomorphism-of-objects/isomorphism} $U(e)\cong x$, and of @{term:def:cells/morphisms} of $\mcs$ compatible with these @{term:def:isomorphism-of-objects/isomorphisms}.
 
 - If every $U^{-1}(x)$ is a $(-1)$-groupoid, that is, empty or equivalent to a point, then $U$ forgets at most properties.
 - If every $U^{-1}(x)$ is a $0$-groupoid, that is, equivalent to a set, then $U$ forgets at most structure.
@@ -39,7 +39,7 @@ This is [@BS07, §2, Fact 3].
 ::: {.definition #def:chosen-structure title="Chosen structure as a homotopy fiber" defines="chosen structure; chosen-structures|chosen structures"}
 A structure on $X\in\mcc$ is a chosen object of the homotopy @{term:def:fiber-cofiber} of $U\colon\mcs\to\mcc$ over $X$.
 Several nonisomorphic choices may lie over the same $X$.
-A morphism in $\mcs$ must preserve the @{term:def:chosen-structure}.
+A @{term:def:cells/morphism} in $\mcs$ must preserve the @{term:def:chosen-structure}.
 
 For example, the unit of a @{term:def:semigroup-monoid/monoid} is part of its structure.
 Although a two-sided unit is unique when it exists, a @{term:def:semigroup-monoid} homomorphism between unital semigroups need not preserve it.
@@ -85,21 +85,21 @@ Naturality identifies @{term:def:pullback-square} of $p$ along $f\colon X\to B$ 
 ## Operations and endomorphism operads {#sec-operations}
 
 Let $\mcc$ have finite products.
-An $n$-ary operation on $X\in\mcc$ is a morphism
+An $n$-ary operation on $X\in\mcc$ is a @{term:def:cells/morphism}
 $$
 \mu\colon X^{\times n}\too X.
 $$
-For fixed $X$, these morphisms form the arity-$n$ term of the cartesian endomorphism operad $\Endo_{\mcc}(X)$.
+For fixed $X$, these @{term:def:cells/morphisms} form the arity-$n$ term of the cartesian endomorphism operad $\Endo_{\mcc}(X)$.
 Composition is substitution of operations, and the symmetric-group action permutes the factors.
 
-For an arbitrary morphism $X\to Y$, neither precomposition nor postcomposition defines a map $\Hom(X^n,X)\to\Hom(Y^n,Y)$.
+For an arbitrary @{term:def:cells/morphism} $X\to Y$, neither precomposition nor postcomposition defines a map $\Hom(X^n,X)\to\Hom(Y^n,Y)$.
 Consequently the assignment $X\mapsto\Hom(X^n,X)$ is not a presheaf on $\mcc$.
-Categories of algebras instead use operations and structure-preserving morphisms, as in @sec-named-categories.
+Categories of algebras instead use operations and structure-preserving @{term:def:cells/morphisms}, as in @sec-named-categories.
 
 ## Equations and coherence {#sec-filled-diagrams}
 
-An equation between terms is equality of two parallel morphisms obtained by composing the specified operations.
+An equation between terms is equality of two parallel @{term:def:cells/morphisms} obtained by composing the specified operations.
 In a 2-category, a weak version may instead include a chosen invertible 2-cell between the composites; its coherence laws are further equations between 2-cells.
 
 An operad $\mathcal O$ specifies operations, symmetric-group actions, units, and composition.
-An $\mathcal O$-algebra is defined by a morphism of operads $\mathcal O\to\Endo_{\mcc}(X)$.
+An $\mathcal O$-algebra is defined by a @{term:def:cells/morphism} of operads $\mathcal O\to\Endo_{\mcc}(X)$.

@@ -40,7 +40,7 @@ At rank $9$ the Sterk 1 diagram has $4$ spherical subdiagrams of type $A_1 \oplu
 
 ::: {.proposition #prop:aegs-coxeter-ray-counts title="Rays of the Coxeter fans and of the semifans"}
 
-For $k = 1,\dots,5$ let $G^k$ be the folded @{term:def:coxeter-vinberg-diagram} of the $0$-cusp $k$ of $\fentwo$, and let $\Gamma_k = \operatorname{Aut}(G^k)\ltimes W(G^k)$ be the group induced on $e^{\perp}/e$.
+For $k = 1,\dots,5$ let $G^k$ be the folded @{term:def:coxeter-vinberg-diagram} of the $0$-cusp $k$ of $\fentwo$, and let $\Gamma_k = \operatorname{Aut}(G^k)\ltimes W(G^k)$ be the @{term:def:group/group} induced on $e^{\perp}/e$.
 The Type II rays of the Coxeter fan correspond to the @{term:def:parabolic-subdiagram/maximal-parabolic-subdiagrams} of $G^k$, and the Type III @{term:def:closed-cone/cones} to its elliptic subdiagrams (@def:elliptic-subdiagram) [@AEGS25, §5.1].
 The numbers of Type II and Type III rays modulo $\Gamma_k$ are $4+4$, $2+8$, $3+15$, $4+12$, $5+17$ for $k = 1,\dots,5$ [@AEGS25, Lem. 5.2].
 After removal of every @{term:def:coxeter-subdiagram} with a connected component of @{term:def:generalized-coxeter-semifan/irrelevant-roots}, the numbers of Type II and Type III divisors at the cusps of the @{term:def:semitoroidal-compactification} are $2+0$, $2+7$, $2+7$, $4+7$, $3+0$ [@AEGS25, Lem. 5.8].
@@ -49,7 +49,7 @@ After removal of every @{term:def:coxeter-subdiagram} with a connected component
 ::: {.proof}
 Work in a fundamental chamber for $W(G^k)$ and then take diagram automorphism orbits.
 A ray on the isotropic boundary is cut out by a maximal parabolic diagram.
-For a positive ray the incident walls span a negative definite root system of corank one in the ambient lattice.
+For a positive ray the incident walls span a negative definite root system of corank one in the ambient @{term:def:lattice/lattice}.
 These are the two parts of the enumeration of [@AEGS25, Lemma 5.2].
 On replacing the fan by the generalized Coxeter semifan, crossing irrelevant walls removes the rays whose diagram contains a whole connected component of irrelevant vertices.
 Applying [@AEGS25, Lemma 5.8] to these same orbit lists removes respectively
@@ -70,7 +70,7 @@ The polytope has nine ideal vertices (@ex:coxiter-sterk-cusp-invariants), and by
 
 ::: {.example #ex:coxiter-zero-cusp-lattices title="CoxIter invariants of the $0$-cusp lattices"}
 
-| Lattice $(r,a,\delta)$ | Diagram | Field | Dim | Vertices at $\infty$ | $f$-vector | $\chi$ |
+| @{term:def:lattice/initial-lattice} $(r,a,\delta)$ | Diagram | Field | Dim | Vertices at $\infty$ | $f$-vector | $\chi$ |
 | --- | --- | --- | --- | --- | --- | --- |
 | $(9,9,1)_1$ | nine nodes, arms of lengths $1,2,5$ at a branch node, label 4 on the last edge of the long arm | $\QQ[\sqrt2]$ | 8 | 1 | $(9,36,84,126,126,84,36,9,1)$ | $17/1393459200$ |
 | $(10,8,0)_1$ | ten nodes, arms of lengths $1,2,6$ at a branch node, label 4 on the last edge of the long arm | $\QQ[\sqrt2]$ | 9 | 2 | $(10,45,120,210,252,210,120,45,10,1)$ | $0$ |
@@ -80,16 +80,16 @@ The polytope has nine ideal vertices (@ex:coxiter-sterk-cusp-invariants), and by
 ::: {.proposition #prop:zero-cusp-lattice-types title="The $0$-cusp lattices by type"}
 
 The even $2$-elementary hyperbolic lattices of types $(9,9,1)$, $(10,10,0)$ and $(10,8,0)$ are $\I_{1,8}(2)$, $U(2)\oplus E_8(2)$ and $U\oplus E_8(2)$.
-The first is the Coble $0$-cusp lattice and the other two are the two Enriques $0$-cusp lattices (@thm:zero-cusp-chambers).
+The first is the Coble $0$-cusp @{term:def:lattice/lattice} and the other two are the two Enriques $0$-cusp @{term:def:lattice/lattices} (@thm:zero-cusp-chambers).
 :::
 
 ::: {.proof}
 
-By @thm:two-elementary-classification an @{term:def:definiteness/indefinite} even $2$-elementary lattice is determined by its signature, $a$ and $\delta$, so it suffices to compute these invariants.
+By @thm:two-elementary-classification an @{term:def:definiteness/indefinite} even $2$-elementary @{term:def:lattice/lattice} is determined by its signature, $a$ and $\delta$, so it suffices to compute these invariants.
 The types of $U(2)\oplus E_8(2)$ and $U\oplus E_8(2)$ are computed in @prop:sterk-cusp-quotients.
-The lattice $\I_{1,8}$ is odd unimodular of rank $9$, so $\I_{1,8}(2)$ is even with discriminant group (@def:discriminant) $\tfrac12\I_{1,8}(2)/\I_{1,8}(2)\cong(\ZZ/2)^9$, and $a = 9$.
+The @{term:def:lattice/lattice} $\I_{1,8}$ is odd unimodular of rank $9$, so $\I_{1,8}(2)$ is even with discriminant group (@def:discriminant) $\tfrac12\I_{1,8}(2)/\I_{1,8}(2)\cong(\ZZ/2)^9$, and $a = 9$.
 Its quadratic form takes the value $\tfrac12 y^2$ on the class of $\tfrac12 y$, which is not in $\ZZ$ when $y^2$ is odd, so $\delta = 1$.
-The identification with the $0$-cusp lattices is @thm:zero-cusp-chambers.
+The identification with the $0$-cusp @{term:def:lattice/lattices} is @thm:zero-cusp-chambers.
 :::
 
 ## Elliptic subdiagram enumerations

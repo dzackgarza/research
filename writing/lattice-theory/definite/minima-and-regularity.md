@@ -66,7 +66,7 @@ $$
 
 Let $L$ be @{term:def:definiteness/definite}.
 For $v\in L_\bQ$, let $v^{\otimes2}\in\operatorname{Sym}^2_\bQ(L_\bQ)$ be the corresponding rank-one symmetric tensor.
-The lattice is @{term:def:voronoi-perfect-lattice} when
+The @{term:def:lattice/lattice} is @{term:def:voronoi-perfect-lattice} when
 $$
 \spanof_\bQ
 \theset{v^{\otimes2}\st v\in\operatorname{Min}(L)}
@@ -78,8 +78,8 @@ Equivalently, the values of the quadratic form on the @{term:def:definite-minimu
 
 ::: {.definition #def:regular-ternary-lattice title="Regular and spinor-regular ternary lattices" defines="regular ternary lattice; spinor regular; regular"}
 
-Let $L$ be a positive-definite integral ternary lattice, and let $\mathfrak s_L$ be the @{term:def:spinor-genus-partition/spinor-genus} containing $[L]$ in the partition of @def:spinor-genus-partition.
-The lattice $L$ is @{term:def:regular-ternary-lattice/regular} when
+Let $L$ be a positive-definite integral ternary @{term:def:lattice/lattice}, and let $\mathfrak s_L$ be the @{term:def:spinor-genus-partition/spinor-genus} containing $[L]$ in the partition of @def:spinor-genus-partition.
+The @{term:def:lattice/lattice} $L$ is @{term:def:regular-ternary-lattice/regular} when
 $$
 \bigcup_{[M]\in\operatorname{Gen}(L)}
 \theset{n\in\bZ_{>0}\st M[n]\neq\varnothing}

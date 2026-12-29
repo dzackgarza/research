@@ -43,7 +43,7 @@ A @{term:def:semigroup-monoid/monoid-homomorphism} preserves both $\mu$ and $e$.
 The functor $\mathbf{Mon}\to\mathbf{Semigrp}$ is faithful and is not full: a semigroup homomorphism between monoids need not preserve the unit.
 :::
 
-::: {.definition #def:group title="Classical groups" defines="classical group; group; classical-groups|classical groups; groups|groups; initial-group|Group"}
+::: {.definition #def:group title="Classical groups" defines="classical group; group; classical-groups|classical groups; groups|groups; initial-group|Group; initial-groups|Groups"}
 
 A @{term:def:group} (a @{term:def:group/group}) is a @{term:def:group-object} of $\mathbf{Set}$ for its cartesian structure: a @{term:def:semigroup-monoid/monoid} $(G,\mu,e)$ in $\mathbf{Set}$ with a map $\zeta\colon G\to G$ that satisfies the inverse axiom of @def:group-object.
 The inverse is unique and is preserved by every @{term:def:semigroup-monoid/monoid-homomorphism}.
@@ -52,9 +52,9 @@ Therefore $\mathbf{Grp}\to\mathbf{Mon}$ is fully faithful, with @{term:def:reple
 
 ## Commutative algebraic categories
 
-Commutative semigroups, commutative monoids, and abelian groups are obtained by imposing commutativity on semigroups, monoids, and groups.
+Commutative semigroups, commutative monoids, and abelian @{term:def:group/groups} are obtained by imposing commutativity on semigroups, monoids, and @{term:def:group/groups}.
 Their inclusions are replete and full.
-The category of abelian groups is equivalent to $\bZ\text{-}\mathbf{Mod}$.
+The category of abelian @{term:def:group/groups} is equivalent to $\bZ\text{-}\mathbf{Mod}$.
 
 ::: {.example #ex:ring title="Rings"}
 
@@ -62,7 +62,7 @@ A ring is a tuple
 $$
 (R,0,1,+,-,\cdot)
 $$
-such that $(R,0,+,-)$ is an abelian group, $(R,1,\cdot)$ is a monoid, and multiplication distributes over addition.
+such that $(R,0,+,-)$ is an abelian @{term:def:group/group}, $(R,1,\cdot)$ is a monoid, and multiplication distributes over addition.
 A ring homomorphism preserves $0$, $1$, addition, negation, and multiplication.
 A commutative ring also satisfies $xy=yx$.
 :::
@@ -108,6 +108,6 @@ $$
 so a homomorphism out of $F(X)$ is an assignment of a value in $A$ to each variable.
 :::
 
-Each category of @def:tower is a category of $\Sigma$-algebras satisfying equations, so each of its forgetful functors to $\mathbf{Set}$ has such a left adjoint: the free magma, free semigroup, free monoid, free group, free abelian group, and free ring on a set.
-The free abelian group on $X$ is $\bZ^{(X)}$ and the free commutative ring on $X$ is the polynomial ring $\bZ[X]$.
+Each category of @def:tower is a category of $\Sigma$-algebras satisfying equations, so each of its forgetful functors to $\mathbf{Set}$ has such a left adjoint: the free magma, free semigroup, free monoid, free @{term:def:group/group}, free abelian @{term:def:group/group}, and free ring on a set.
+The free abelian @{term:def:group/group} on $X$ is $\bZ^{(X)}$ and the free commutative ring on $X$ is the polynomial ring $\bZ[X]$.
 Their values on a one-element set, $\bZ$ and $\bZ[x]$, are the @{term:def:element-functor/corepresenting-objects} named in @def:element-functor.

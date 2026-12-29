@@ -5,7 +5,7 @@ The scheme $X$, its complexification $X_{\mathbb C}$ and the maps $\pi$, $\tau$ 
 ## Sesquilinear pairings {#sec-calculus-sesquilinear}
 
 ::: {.definition #def:calculus-sesquilinear title="Sesquilinear pairings" defines="sesquilinear pairing"}
-Let $(X,J)$ be an almost complex scheme (@def:calculus-module-complex-structure) and let $H$ be an $\mathcal O_X$-module. A @{term:def:calculus-sesquilinear} on $H$ is a morphism
+Let $(X,J)$ be an almost complex scheme (@def:calculus-module-complex-structure) and let $H$ be an $\mathcal O_X$-module. A @{term:def:calculus-sesquilinear} on $H$ is a @{term:def:cells/morphism}
 $$
 h\in\operatorname{Hom}_{\mathcal O_X}(H\otimes_{\mathcal O_X}\overline H,\mathcal O_X).
 $$
@@ -92,7 +92,7 @@ $$
 $$
 Compatibility gives $h(J(s),J(t))=h(s,t)$ and $h(J(s),t)=h(J^2(s),J(t))=-h(s,J(t))$, which is the stated value.
 
-The map $\overline b\mapsto\tau^*b$ is an isomorphism (@def:isomorphism-of-objects) of $\mathcal O_{X_{\mathbb C}}$-modules $\overline{E^{1,0}}\to E^{0,1}$, so $h_{\mathbb C}$ is linear over $\mathcal O_{X_{\mathbb C}}$. Since $\pi^*h$ is the $\mathbb C$-bilinear extension of the symmetric form $h$, $\overline{\pi^*h(b,\tau^*a)}=\pi^*h(\tau^*b,a)=\pi^*h(a,\tau^*b)$, which is the condition $h_1=\tau^*h_2$ (@rmk:calculus-hermitian-pullback). For $s\in E$, $h(s,J(s))=h(J(s),J^2(s))=-h(s,J(s))$, so $h_{\mathbb C}(\eta(s)\otimes\overline{\eta(s)})=\tfrac12h(s,s)$, which is positive at each point where $s$ is not zero in the fiber. $\square$
+The map $\overline b\mapsto\tau^*b$ is an @{term:def:isomorphism-of-objects/isomorphism} of $\mathcal O_{X_{\mathbb C}}$-modules $\overline{E^{1,0}}\to E^{0,1}$, so $h_{\mathbb C}$ is linear over $\mathcal O_{X_{\mathbb C}}$. Since $\pi^*h$ is the $\mathbb C$-bilinear extension of the symmetric form $h$, $\overline{\pi^*h(b,\tau^*a)}=\pi^*h(\tau^*b,a)=\pi^*h(a,\tau^*b)$, which is the condition $h_1=\tau^*h_2$ (@rmk:calculus-hermitian-pullback). For $s\in E$, $h(s,J(s))=h(J(s),J^2(s))=-h(s,J(s))$, so $h_{\mathbb C}(\eta(s)\otimes\overline{\eta(s)})=\tfrac12h(s,s)$, which is positive at each point where $s$ is not zero in the @{term:def:finite-locally-free-module/fiber}. $\square$
 :::
 
 ::: {.remark #rmk:calculus-hermitian-pullback title="The pullback of $h_2$ along $\tau$"}
@@ -112,11 +112,11 @@ Concretely, the condition $h_1=\tau^*h_2$ enforces
 $$
 h(s\otimes t)=\tau_{\mathcal O_{X_{\mathbb C}}}(h(\tau_E^{-1}(t)\otimes\tau_E(s)))\qquad\forall s\in E_J,\ t\in\overline{E_J},
 $$
-with $\tau_E$ as in @def:calculus-conjugate, which on fibers reduces to the identity for Hermitian forms
+with $\tau_E$ as in @def:calculus-conjugate, which on @{term:def:finite-locally-free-module/fibers} reduces to the identity for Hermitian forms
 $$
 h(s,\overline t)=\overline{h(t,\overline s)}\qquad\forall s\in E,\ \overline t\in\overline E.
 $$
-Similarly, the positive definite condition enforces $h(s,\overline s)>0$ for all nonzero $s$ in a fiber of $E_J$. Thus $h$ induces a Hermitian form on each fiber
+Similarly, the positive definite condition enforces $h(s,\overline s)>0$ for all nonzero $s$ in a @{term:def:finite-locally-free-module/fiber} of $E_J$. Thus $h$ induces a Hermitian form on each @{term:def:finite-locally-free-module/fiber}
 $$
 h_x\colon E(x)\otimes_{\kappa(x)}\overline{E(x)}\to\kappa(x)
 $$
@@ -162,19 +162,19 @@ Let $E$ be an $\mathcal O_X$-module. A @{term:def:calculus-symplectic/symplectic
 $$
 \omega\in\operatorname{Hom}_{\mathcal O_X}(E\wedge E,\mathcal O_X)
 $$
-which induces a nondegenerate form on the fiber $E(x)$ for all closed points $x\in X$, as in @def:calculus-metric-module.
+which induces a nondegenerate form on the @{term:def:finite-locally-free-module/fiber} $E(x)$ for all closed points $x\in X$, as in @def:calculus-metric-module.
 
 A @{term:def:calculus-symplectic/closed-2-form-on-x} is a class
 $$
 \omega\in H^2(X,\sigma_{\geq2}\Omega^\bullet_X),
 $$
-where $\sigma_{\geq2}\Omega^\bullet_X$ is the truncation $\Omega^2_X\xrightarrow{d}\Omega^3_X\xrightarrow{d}\cdots$ of the de Rham complex (@def:calculus-de-rham), with $\Omega^2_X$ in degree $2$ [@stacks-0118, Section 12.15; @stacks-0FM8, Definition 50.7.1]. The @{term:def:calculus-symplectic/underlying-2-form} of $\omega$ is its image under the map
+where $\sigma_{\geq2}\Omega^\bullet_X$ is the truncation $\Omega^2_X\xrightarrow{d}\Omega^3_X\xrightarrow{d}\cdots$ of the de Rham complex (@def:calculus-de-rham), with $\Omega^2_X$ in degree $2$ [@stacks-0118, Section 12.15; @stacks-0FM8, Definition 50.7.1]. The @{term:def:calculus-symplectic/underlying-2-form} of $\omega$ is its @{term:def:codomain-of-a-map/image} under the map
 $$
 H^2(X,\sigma_{\geq2}\Omega^\bullet_X)\to H^0(X,\Omega^2_X)
 $$
 induced by the quotient $\sigma_{\geq2}\Omega^\bullet_X\to\Omega^2_X[-2]$ by $\sigma_{\geq3}\Omega^\bullet_X$.
 
-A @{term:def:calculus-symplectic/symplectic-form-on-x} is a closed $2$-form $\omega$ on $X$ whose underlying $2$-form is nondegenerate: the map $\omega_1\colon\mathcal T_X\to\Omega_X$, $v\mapsto\omega(v,-)$, is an isomorphism (@def:isomorphism-of-objects). Then $(X,\omega)$ is a @{term:def:calculus-symplectic/symplectic-scheme}. This is the case $n=0$ of an $n$-shifted symplectic structure [@PTVV11, Definition 1.18]; the classical form of the definition is in @rmk:calculus-symplectic-classical.
+A @{term:def:calculus-symplectic/symplectic-form-on-x} is a closed $2$-form $\omega$ on $X$ whose underlying $2$-form is nondegenerate: the map $\omega_1\colon\mathcal T_X\to\Omega_X$, $v\mapsto\omega(v,-)$, is an @{term:def:isomorphism-of-objects/isomorphism}. Then $(X,\omega)$ is a @{term:def:calculus-symplectic/symplectic-scheme}. This is the case $n=0$ of an $n$-shifted symplectic structure [@PTVV11, Definition 1.18]; the classical form of the definition is in @rmk:calculus-symplectic-classical.
 :::
 
 ::: {.remark #rmk:calculus-symplectic-classical title="Closed $2$-forms, the condition $d\omega=0$, and shifted symplectic structures"}
@@ -185,15 +185,15 @@ $$
 and the map to the underlying $2$-form is the inclusion of the $2$-forms $\omega\in\Omega^2_X$ with $d\omega=0$. A symplectic form on $X$ (@def:calculus-symplectic) is thus a $2$-form $\omega$ such that
 
 1. $d\omega=0$, and
-2. $\omega_1\colon\mathcal T_X\to\Omega_X$ is an isomorphism.
+2. $\omega_1\colon\mathcal T_X\to\Omega_X$ is an @{term:def:isomorphism-of-objects/isomorphism}.
 
 Condition (2) holds if and only if $\omega$ is a symplectic form on the $\mathcal O_X$-module $\mathcal T_X$ (@prop:calculus-metric-perfect). For a smooth scheme this is the symplectic form of [@PTVV11, Introduction], and for a smooth manifold it is the symplectic form of [@Huy05, Exercise 3.1.13].
 
-Let $k$ be a noetherian ring of residual characteristic zero, let $F$ be a derived Artin stack that is locally of finite presentation over $k$, and let $n\in\mathbb Z$. There is a space $\mathcal A^{2,cl}(F,n)$ of closed $2$-forms of degree $n$ on $F$, with a map to the space $\mathcal A^2(F,n)$ of $2$-forms of degree $n$ [@PTVV11, Definitions 1.8 and 1.12]. For $F=\operatorname{Spec}A$ affine, the homotopy fiber of this map at a $2$-form is its space of keys [@PTVV11, Definition 1.10]. The map is in general not the inclusion of a union of connected components, so a closed $2$-form is a $2$-form together with a key, and "closed" is not a property of a $2$-form. An *$n$-shifted symplectic structure* on $F$ is a closed $2$-form of degree $n$ whose underlying $2$-form induces an isomorphism $T_F\to L_F[n]$ from the dual of the cotangent complex $L_F$ to its shift [@PTVV11, Definition 1.18]. For a smooth scheme $X$ over $k$,
+Let $k$ be a noetherian ring of residual characteristic zero, let $F$ be a derived Artin stack that is locally of finite presentation over $k$, and let $n\in\mathbb Z$. There is a space $\mathcal A^{2,cl}(F,n)$ of closed $2$-forms of degree $n$ on $F$, with a map to the space $\mathcal A^2(F,n)$ of $2$-forms of degree $n$ [@PTVV11, Definitions 1.8 and 1.12]. For $F=\operatorname{Spec}A$ affine, the homotopy @{term:def:finite-locally-free-module/fiber} of this map at a $2$-form is its space of keys [@PTVV11, Definition 1.10]. The map is in general not the inclusion of a union of connected components, so a closed $2$-form is a $2$-form together with a key, and "closed" is not a property of a $2$-form. An *$n$-shifted symplectic structure* on $F$ is a closed $2$-form of degree $n$ whose underlying $2$-form induces an @{term:def:isomorphism-of-objects/isomorphism} $T_F\to L_F[n]$ from the dual of the cotangent complex $L_F$ to its shift [@PTVV11, Definition 1.18]. For a smooth scheme $X$ over $k$,
 $$
 \mathcal A^{2,cl}(X,n)\simeq|R\Gamma(X,\Omega^{\geq2}_{X/k})[n]|,
 $$
-with $\Omega^2_{X/k}$ in degree $0$. So $\mathcal A^{2,cl}(X,0)$ is the discrete set $H^0(X,\Omega^{2,cl}_{X/k})$, and the key of a $2$-form with $d\omega=0$ is unique [@PTVV11, §1.2, "Smooth schemes"]. For this $X$, $L_X=\Omega_{X/k}$ and $T_X=\mathcal T_{X/k}$ are finite locally free sheaves in degree $0$, so an isomorphism $T_X\to L_X[n]$ with $n\neq0$ exists only where both are zero. Hence a smooth scheme of positive dimension at each point has no $n$-shifted symplectic structure for $n\neq0$ [@PTVV11, Introduction].
+with $\Omega^2_{X/k}$ in degree $0$. So $\mathcal A^{2,cl}(X,0)$ is the discrete set $H^0(X,\Omega^{2,cl}_{X/k})$, and the key of a $2$-form with $d\omega=0$ is unique [@PTVV11, §1.2, "Smooth schemes"]. For this $X$, $L_X=\Omega_{X/k}$ and $T_X=\mathcal T_{X/k}$ are finite locally free sheaves in degree $0$, so an @{term:def:isomorphism-of-objects/isomorphism} $T_X\to L_X[n]$ with $n\neq0$ exists only where both are zero. Hence a smooth scheme of positive dimension at each point has no $n$-shifted symplectic structure for $n\neq0$ [@PTVV11, Introduction].
 :::
 
 ::: {.remark #rmk:calculus-hermitian-riemannian-symplectic title="The Riemannian metric and the Kähler form of an almost Hermitian scheme" defines="Kähler form; omega-of-an-almost-hermitian-scheme|$\omega$ of an almost Hermitian scheme"}

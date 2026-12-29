@@ -4,7 +4,7 @@
 
 ::: {.theorem #thm:real-hyperbolic-index title="Real hyperbolic index"}
 
-A real symmetric bilinear space of @{term:def:signature} $(p,q)$ has hyperbolic index (@def:witt-index) $\min(p,q)$. Its remaining @{term:def:polarization/nondegenerate} summand is @{term:def:definiteness/definite}.
+A real symmetric bilinear space of @{term:def:signature} $(p,q)$ has hyperbolic @{term:def:index} (@def:witt-index) $\min(p,q)$. Its remaining @{term:def:polarization/nondegenerate} summand is @{term:def:definiteness/definite}.
 :::
 
 ::: {.proof}
@@ -63,7 +63,7 @@ For $\langle\pi,-1\rangle$, the vectors $p=\pi^{-1/2}e_1$ and $n=e_2$ have unit 
 
 A prescribed nonzero norm $a$ is represented by $v_i\sqrt{a/d_i}$ when a diagonal square has its sign. If $a=0$, opposite signs give a nonzero @{term:def:isotropic-subspace/isotropic-vector}. A definite form has no nonzero @{term:def:isotropic-subspace/isotropic-vector}. The zero status of the requested $a$ is a separate hypothesis: equality to zero is not uniformly decidable from a computable-real presentation. This distinction also applies to real embedding decisions. For nonsingular source and target, an embedding exists exactly when the source positive and negative indices do not exceed the target indices. Match diagonal basis vectors by sign and scale each by $\sqrt{a_i/b_{\sigma(i)}}$. For equal dimensions retain the reverse scaling and the two diagonalization maps to obtain the inverse isometry.
 
-If singular computable forms were given a uniform index decision, it would decide whether a nonnegative computable real $a$ is zero: $\langle a,-1\rangle$ has index zero for $a=0$ and one for $a>0$.
+If singular computable forms were given a uniform @{term:def:index} decision, it would decide whether a nonnegative computable real $a$ is zero: $\langle a,-1\rangle$ has @{term:def:index} zero for $a=0$ and one for $a>0$.
 
 ## Rational forms {#sec-rational-hyperbolic-splitting}
 
@@ -88,7 +88,7 @@ Let $\ell$ be prime, $c=v_\ell(\det A)+v_\ell(2)$ and $N=2c+1$. The form $x^TAx$
 
 ::: {.proof}
 
-A nonzero $\ell$-adic zero scales to a @{term:def:primitive-embedding/primitive} integral one. Conversely let $x$ be a primitive residue solution. Some coordinate of $Ax$ has valuation at most $v_\ell(\det A)$: otherwise $\operatorname{adj}(A)Ax=(\det A)x$ contradicts primitivity. The corresponding derivative $2(Ax)_j$ has valuation $s\le c$. Since the value of the one-variable polynomial obtained by varying $x_j$ has valuation at least $N>2s$, the strong Hensel criterion gives a root congruent to $x_j$ modulo $\ell$. The vector stays primitive [Conrad, *Hensel's Lemma*, §4](https://kconrad.math.uconn.edu/blurbs/gradnumthy/hensel.pdf).
+A nonzero $\ell$-adic zero scales to a @{term:def:primitive-embedding/primitive} integral one. Conversely let $x$ be a @{term:def:saturation/primitive} residue solution. Some coordinate of $Ax$ has valuation at most $v_\ell(\det A)$: otherwise $\operatorname{adj}(A)Ax=(\det A)x$ contradicts primitivity. The corresponding derivative $2(Ax)_j$ has valuation $s\le c$. Since the value of the one-variable polynomial obtained by varying $x_j$ has valuation at least $N>2s$, the strong Hensel criterion gives a root congruent to $x_j$ modulo $\ell$. The vector stays primitive [Conrad, *Hensel's Lemma*, §4](https://kconrad.math.uconn.edu/blurbs/gradnumthy/hensel.pdf).
 :::
 
 Each residue search is finite. After a positive decision, enumerate nonzero integral vectors by increasing maximum coordinate size; clearing denominators of a rational @{term:def:isotropic-subspace/isotropic-vector} ensures this search eventually returns one.

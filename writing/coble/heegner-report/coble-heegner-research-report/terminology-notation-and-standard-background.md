@@ -3,15 +3,15 @@
 ## General conventions {#sec-general-conventions}
 
 The ground field is $\bC$.
-In this chapter, lattices are free abelian groups of finite rank equipped with a nondegenerate symmetric bilinear form.
-The K3 lattice is $L_{K3}=II_{3,19}\cong U^3\oplus E_8^2$, where $E_8$ is negative definite.
-If $M$ is a lattice, then $M(n)$ denotes the same abelian group with its bilinear form multiplied by $n$.
-For a hyperbolic lattice $M$, $O^+(M)$ preserves a chosen component of its positive cone. For signature $(2,n)$, it preserves a chosen component of the space of oriented positive two-planes, equivalently the type-IV domain $\bD(M)$ below.
+In this chapter, @{term:def:lattice/lattices} are free abelian @{term:def:group/groups} of finite rank equipped with a nondegenerate symmetric bilinear form.
+The K3 @{term:def:lattice/lattice} is $L_{K3}=II_{3,19}\cong U^3\oplus E_8^2$, where $E_8$ is negative definite.
+If $M$ is a @{term:def:lattice/lattice}, then $M(n)$ denotes the same abelian @{term:def:group/group} with its bilinear form multiplied by $n$.
+For a hyperbolic lattice $M$, $O^+(M)$ preserves a chosen component of its positive cone. For signature $(2,n)$, it preserves a chosen component of the space of oriented positive two-planes, equivalently the type-IV @{term:def:hsd-period-domain/domain} $\bD(M)$ below.
 
 For an even lattice $M$, its discriminant group and discriminant quadratic form are $A_M=M^*/M$ and $q_M:A_M\too \bQ/2\bZ$.
 
-A primitive embedding is an embedding whose cokernel is torsion free.
-The classification and gluing theory of even $2$-elementary lattices are used in the sense of Nikulin [@Nik80].
+A primitive embedding is an embedding whose @{term:def:kernel-cokernel/cokernel} is torsion free.
+The classification and gluing theory of even $2$-elementary @{term:def:lattice/lattices} are used in the sense of Nikulin [@Nik80].
 
 ## Surface singularities and covers {#sec-surface-terminology}
 
@@ -27,9 +27,9 @@ $$
 \zeta\cdot(u,v)=(\zeta u,\zeta v),
 $$
 
-has quotient group of order $4$ and canonical index $2$.
+has quotient @{term:def:group/group} of order $4$ and canonical @{term:def:index} $2$.
 Its canonical index-one cover is the $A_1$-singularity $\bA^2/\{\pm1\}$.
-The index-one map $\bA^2/\{\pm1\}\to\bA^2/\mu_4$ has residual involution $(u,v)\mapsto(iu,iv)$; on $A_1=\{ac-b^2=0\}$ with $(a,b,c)=(u^2,uv,v^2)$ this is $(a,b,c)\mapsto(-a,-b,-c)$, fixing the vertex and acting freely elsewhere. It is étale away from the vertex.
+The index-one map $\bA^2/\{\pm1\}\to\bA^2/\mu_4$ has residual @{term:def:endomorphism-monoid/involution} $(u,v)\mapsto(iu,iv)$; on $A_1=\{ac-b^2=0\}$ with $(a,b,c)=(u^2,uv,v^2)$ this is $(a,b,c)\mapsto(-a,-b,-c)$, fixing the vertex and acting freely elsewhere. It is étale away from the vertex.
 The smooth plane is instead the total space of the degree-$4$ quotient $\bA^2\to\bA^2/\mu_4$. Its fixed locus is the origin.
 
 A normal surface is $R_1$ and $S_2$.
@@ -45,7 +45,7 @@ A K3 surface is a smooth projective surface $X$ with $K_X\sim0$ and $H^1(X,\math
 An Enriques surface is a smooth projective surface $Z$ with $2K_Z\sim0$, $K_Z\not\sim0$, and $q(Z)=0$; see [@CD89; @CDL25].
 
 ::: {.definition #def:singular-coble title="singular Coble quotient" defines="singular Coble quotient"}
-A @{term:def:singular-coble} is a normal rational surface $V^\sharp$ obtained as the quotient of a K3 surface $X^\sharp$ with one $A_1$-singularity by a nonsymplectic involution that fixes the singular point and is otherwise free in codimension one.
+A @{term:def:singular-coble} is a normal rational surface $V^\sharp$ obtained as the quotient of a K3 surface $X^\sharp$ with one $A_1$-singularity by a nonsymplectic @{term:def:endomorphism-monoid/involution} that fixes the singular point and is otherwise free in codimension one.
 The quotient has one singularity of type $\frac{1}{4}(1,1)$.
 :::
 
@@ -74,7 +74,7 @@ It becomes ample after contracting the complete null locus.
 
 ## Period domains and Heegner divisors {#sec-period-terminology}
 
-For a lattice $T$ of signature $(2,n)$, a connected type-IV domain is
+For a @{term:def:lattice/lattice} $T$ of signature $(2,n)$, a connected type-IV @{term:def:hsd-period-domain/domain} is
 
 $$
 \bD(T)
@@ -86,10 +86,10 @@ $$
 $$
 
 If $\Gamma\subset O^+(T)$ is arithmetic, the quotient $\Gamma\backslash\bD(T)$ is a quasi-projective orthogonal modular variety.
-For a negative vector $r\in T$, the image of $\bD(T)\intersect r^\perp$ is a Heegner divisor or arrangement divisor.
+For a negative vector $r\in T$, the @{term:def:codomain-of-a-map/image} of $\bD(T)\intersect r^\perp$ is a Heegner divisor or arrangement divisor.
 See [@BB66; @Loo02] for the compactification theory and [@Nik80; @Nam85] for the relevant Enriques lattice geometry.
 
-A primitive isotropic line in $T$ determines a zero-dimensional Baily--Borel boundary component, called a $0$-cusp. A primitive isotropic plane determines a one-dimensional boundary component, called a $1$-cusp. The arithmetic orbit, not merely the rational isotropic subspace, is part of the cusp datum.
+A @{term:def:saturation/primitive} isotropic line in $T$ determines a zero-dimensional Baily--Borel boundary component, called a $0$-cusp. A @{term:def:saturation/primitive} isotropic plane determines a one-dimensional boundary component, called a $1$-cusp. The arithmetic orbit, not merely the rational isotropic subspace, is part of the cusp datum.
 
 ## Reflection theory {#sec-reflection-terminology}
 
@@ -100,7 +100,7 @@ $$
 w_r(x)=x-\frac{2(x,r)}{r^2}r.
 $$
 
-The vector $r$ is a root if $w_r\in O(M)$. For primitive $r$, this is equivalent to $2\divisibility(r)\in r^2\bZ$: primitivity makes $\bQ r\cap M=\bZ r$, so the displayed reflection is integral exactly when $2(x,r)/r^2$ is an integer for every $x\in M$.
+The vector $r$ is a root if $w_r\in O(M)$. For @{term:def:saturation/primitive} $r$, this is equivalent to $2\divisibility(r)\in r^2\bZ$: primitivity makes $\bQ r\cap M=\bZ r$, so the displayed reflection is integral exactly when $2(x,r)/r^2$ is an integer for every $x\in M$.
 
 A Coxeter chamber is a fundamental chamber for a reflection group acting on the positive cone.
 Its codimension-one walls are perpendicular to simple roots.

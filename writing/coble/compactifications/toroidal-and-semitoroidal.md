@@ -9,11 +9,11 @@ A @{term:def:toroidal-compactification} $\torcpt{\FG}$ refines the singular cusp
 Locally, the boundary is modeled on toric varieties $X_{\torfan_I}$.
 :::
 
-For the degree-two K3 period space $F_2$ of dimension $19$, the Baily–Borel boundary has one $0$-cusp and four $1$-cusp curves, all incident to that point. The four curves have root-lattice labels $A_{17}$, $D_{10}\oplus E_7$, $E_8^2\oplus A_1$, and $D_{16}\oplus A_1$. Hence the boundary has codimension $18$. The toroidal fan supplies divisorial boundary above the $0$-cusp; its choice changes the compactification [@AET23, §3B–3C].
+For the degree-two K3 @{term:def:hsd-period-domain/period} space $F_2$ of dimension $19$, the Baily–Borel boundary has one $0$-cusp and four $1$-cusp curves, all incident to that point. The four curves have root-lattice labels $A_{17}$, $D_{10}\oplus E_7$, $E_8^2\oplus A_1$, and $D_{16}\oplus A_1$. Hence the boundary has codimension $18$. The toroidal fan supplies divisorial boundary above the $0$-cusp; its choice changes the compactification [@AET23, §3B–3C].
 
-More generally, for primitive degree $2d$ polarizations, Scattone's cusp classification gives one orbit of $0$-cusps when $d$ is squarefree [@Sca87, §4]. A $0$-cusp $I$ determines the hyperbolic lattice $I^\perp/I$ and its positive cone, on whose rational closure the admissible fan is supported. The explicit Coxeter construction below concerns the degree-two lattice; uniqueness of a cusp by itself does not select a Coxeter fan.
+More generally, for @{term:def:saturation/primitive} degree $2d$ polarizations, Scattone's cusp classification gives one orbit of $0$-cusps when $d$ is squarefree [@Sca87, §4]. A $0$-cusp $I$ determines the hyperbolic lattice $I^\perp/I$ and its positive cone, on whose rational closure the admissible fan is supported. The explicit Coxeter construction below concerns the degree-two @{term:def:lattice/lattice}; uniqueness of a cusp by itself does not select a Coxeter fan.
 
-At the degree-two cusp $I=\ZZ\delta$, the lattice $I^\perp/I$ has signature $(1,18)$ and rank $19$. In a tube realization, quotienting by the integral cusp translations turns its complex coordinates $z_i$ into torus coordinates $q_i=e^{2\pi i z_i}$. Along a one-parameter degeneration these have leading terms $q_i\sim c_i t^{\lambda_i}$; the exponent vector $\lambda\in I^\perp/I$ is the monodromy cocharacter that picks a ray in the positive cone. A fan decides which such rays have a limit in the toroidal chart [@AET23, §3C; @AE23, §5]. The logarithmic monodromy and the triple-point invariant of a Type III central fiber are related by @prop:type-iii-monodromy-triple-points.
+At the degree-two cusp $I=\ZZ\delta$, the @{term:def:lattice/lattice} $I^\perp/I$ has signature $(1,18)$ and rank $19$. In a tube realization, quotienting by the integral cusp translations turns its complex coordinates $z_i$ into torus coordinates $q_i=e^{2\pi i z_i}$. Along a one-parameter degeneration these have leading terms $q_i\sim c_i t^{\lambda_i}$; the exponent vector $\lambda\in I^\perp/I$ is the monodromy cocharacter that picks a ray in the positive cone. A fan decides which such rays have a limit in the toroidal chart [@AET23, §3C; @AE23, §5]. The logarithmic monodromy and the triple-point invariant of a Type III central @{term:def:base-scheme/fiber} are related by @prop:type-iii-monodromy-triple-points.
 
 ::: {.example #ex:second-voronoi-semiabelic title="The second Voronoi compactification of $\mathcal A_g$"}
 
@@ -25,25 +25,25 @@ $$
 =\qty{N_\RR,\,\ell+f_Q(\operatorname{Vor}Q)}/f_Q(M),
 \qquad X_{\mathrm{trop}}=N_\RR/f_Q(M),
 $$
-where $\ell$ is the shift of the tiling. The cell decomposition of the tropical torus induced by the divisor is the dual complex of the central fiber. At each vertex of the tropical divisor, the local fan gives the normalization of a toric component of that fiber; shared cells give the gluing [@AET23, Intro., pp. 3–4].
+where $\ell$ is the shift of the tiling. The cell decomposition of the tropical torus induced by the divisor is the dual complex of the central @{term:def:base-scheme/fiber}. At each vertex of the tropical divisor, the local fan gives the normalization of a toric component of that @{term:def:base-scheme/fiber}; shared cells give the gluing [@AET23, Intro., pp. 3–4].
 
-The height projection $\RR\oplus N_\RR\to\RR$ defines a toric morphism from the infinite toric variety to $\AA^1$. Its generic fiber is a torus; after the $M$-quotient it recovers the punctured abelian family. The height-one cells describe the boundary components in the central fiber [@Mum72; @AN99, §1.8]. Dually, the theta-function construction forms a graded algebra from the polarization's piecewise-linear function and takes its $\operatorname{Proj}$; the domains where this function is linear give the Delaunay decomposition. The Voronoi and Delaunay decompositions are dual descriptions of the same degeneration, and the second Voronoi fan records when their combinatorial type changes [@AN99; @AET23, Intro., p. 4].
+The height projection $\RR\oplus N_\RR\to\RR$ defines a toric @{term:def:cells/morphism} from the infinite toric variety to $\AA^1$. Its generic @{term:def:base-scheme/fiber} is a torus; after the $M$-quotient it recovers the punctured abelian family. The height-one cells describe the boundary components in the central @{term:def:base-scheme/fiber} (see [@Mum72; @AN99, §1.8]). Dually, the theta-function construction forms a graded algebra from the polarization's piecewise-linear function and takes its $\operatorname{Proj}$; the @{term:def:codomain-of-a-map/domains} where this function is linear give the Delaunay decomposition. The Voronoi and Delaunay decompositions are dual descriptions of the same degeneration, and the second Voronoi fan records when their combinatorial type changes [@AN99; @AET23, Intro., p. 4].
 
 Alexeev's compactification by stable semiabelic pairs $(P,\Theta)$ has a main irreducible component containing $\mathcal A_g$, whose normalization is the @{term:def:toroidal-compactification} for this fan [@Ale02, Introduction]. The theta divisor is part of the boundary object, not just a numerical polarization.
 :::
 
 ::: {.example #ex:nodal-elliptic-period title="A nodal elliptic period"}
 
-In the family $E_t\colon y^2=x^3+x^2+t$, the fiber $E_0$ is the nodal cubic $y^2=x^2(x+1)$. Choose a @{term:cons:lefschetz-periods} $\alpha$, a cycle $\beta$ with $\alpha\cdot\beta=1$, and normalize the holomorphic differential by $\int_\alpha\omega_t=1$. Picard–Lefschetz monodromy sends $\beta$ to $\beta+\alpha$, so the remaining period $\tau_t=\int_\beta\omega_t$ changes by an integer on continuation around $t=0$. Consequently $q_t=\exp(2\pi i\tau_t)$ is single valued. This is the rank-one torus coordinate that the toroidal construction extends across the cusp.
+In the family $E_t\colon y^2=x^3+x^2+t$, the @{term:def:base-scheme/fiber} $E_0$ is the nodal cubic $y^2=x^2(x+1)$. Choose a @{term:cons:lefschetz-periods} $\alpha$, a cycle $\beta$ with $\alpha\cdot\beta=1$, and normalize the holomorphic differential by $\int_\alpha\omega_t=1$. Picard–Lefschetz monodromy sends $\beta$ to $\beta+\alpha$, so the remaining @{term:def:period-map/period} $\tau_t=\int_\beta\omega_t$ changes by an integer on continuation around $t=0$. Consequently $q_t=\exp(2\pi i\tau_t)$ is single valued. This is the rank-one torus coordinate that the toroidal construction extends across the cusp.
 :::
 
 For genus two, write $Q(x,y)=ax^2+by^2+c(x+y)^2$. The triangular reflection chamber and the cone over that chamber are schematic views of the fan. The Voronoi picture and its two hexagons show the cell decomposition that descends to the tropical torus; setting one of $a,b,c$ to zero changes the polygonal type along a wall [@AET23, Intro., pp. 3–4].
 
-In the pictured honeycomb cellulation of the tropical torus, there are two vertices joined by three edges. The corresponding central fiber has two toric components, each with the fan of $\PP^2$, glued along three boundary curves. The Delaunay triangulation is dual to this cellulation. This describes that particular cell type; it does not assert the same component count for every positive form. When one of $a,b,c$ reaches zero, its hexagons collapse to quadrilaterals and the form reaches a wall of this three-coordinate chamber. Setting two to zero reaches a boundary ray; crossing a wall changes the Delaunay triangulation [@AN99, §1.8].
+In the pictured honeycomb cellulation of the tropical torus, there are two vertices joined by three edges. The corresponding central @{term:def:base-scheme/fiber} has two toric components, each with the fan of $\PP^2$, glued along three boundary curves. The Delaunay triangulation is dual to this cellulation. This describes that particular cell type; it does not assert the same component count for every positive form. When one of $a,b,c$ reaches zero, its hexagons collapse to quadrilaterals and the form reaches a wall of this three-coordinate chamber. Setting two to zero reaches a boundary ray; crossing a wall changes the Delaunay triangulation [@AN99, §1.8].
 
-In period coordinates, a symplectic marking writes an abelian variety as $\CC^g/(\ZZ^g+\tau\ZZ^g)$ with $\tau\in\mathfrak H_g$. At a maximal-rank cusp, the unipotent translations act by $\tau\mapsto\tau+S$ for $S\in\operatorname{Sym}_g(\ZZ)$, so $q_{ij}=\exp(2\pi i\tau_{ij})$ are coordinates on the corresponding torus quotient. A one-parameter degeneration has a monodromy quadratic form $Q=(n_{ij})$; the exponents in $q_{ij}\sim c_{ij}t^{n_{ij}}$ record its cocharacter. The Voronoi construction above uses this same $Q$ [@AET23, Intro., pp. 3–4].
+In @{term:def:hsd-period-domain/period} coordinates, a symplectic marking writes an abelian variety as $\CC^g/(\ZZ^g+\tau\ZZ^g)$ with $\tau\in\mathfrak H_g$. At a maximal-rank cusp, the unipotent translations act by $\tau\mapsto\tau+S$ for $S\in\operatorname{Sym}_g(\ZZ)$, so $q_{ij}=\exp(2\pi i\tau_{ij})$ are coordinates on the corresponding torus quotient. A one-parameter degeneration has a monodromy quadratic form $Q=(n_{ij})$; the exponents in $q_{ij}\sim c_{ij}t^{n_{ij}}$ record its cocharacter. The Voronoi construction above uses this same $Q$ [@AET23, Intro., pp. 3–4].
 
-For example, $Q=\qty{\begin{smallmatrix}2&1\\1&3\end{smallmatrix}}$ is @{term:def:definiteness/positive-definite} and $Q(\ZZ^2)$ has index $5$ in $\ZZ^2$. The real torus $\RR^2/Q(\ZZ^2)$ carries the periodic Voronoi tiling associated with $Q$. Coning a lattice-compatible shift of that tiling at height $1$ gives the infinite toric fan; the quotient by $\ZZ^2$ produces the degeneration. The chosen tiling controls its central fiber, while $Q$ fixes the monodromy [@AET23, Intro., pp. 3–4].
+For example, $Q=\qty{\begin{smallmatrix}2&1\\1&3\end{smallmatrix}}$ is @{term:def:definiteness/positive-definite} and $Q(\ZZ^2)$ has @{term:def:index} $5$ in $\ZZ^2$. The real torus $\RR^2/Q(\ZZ^2)$ carries the periodic Voronoi tiling associated with $Q$. Coning a lattice-compatible shift of that tiling at height $1$ gives the infinite toric fan; the quotient by $\ZZ^2$ produces the degeneration. The chosen tiling controls its central @{term:def:base-scheme/fiber}, while $Q$ fixes the monodromy [@AET23, Intro., pp. 3–4].
 
 ![Schematic triangular reflection chamber in the hyperbolic disc.](/rendered/tesselate_disc.jpg){#fig-ppav-reflection-chamber}
 
@@ -55,11 +55,11 @@ For example, $Q=\qty{\begin{smallmatrix}2&1\\1&3\end{smallmatrix}}$ is @{term:de
 
 ::: {.question #qst:genus-two-boundary-chamber title="Does a period map explain the genus-two specialization poset?"}
 
-A stratum of the Deligne--Mumford boundary of $\overline{\mathcal M}_2$ has a stable dual graph: vertices record the genera of the components, and edges record nodes. Smoothing nodes contracts the corresponding edges, with the genus of the vertex increasing when the edge is a loop. On the period side, specialization of strata is read from faces of cones, modulo the arithmetic group and with any prescribed roots declared irrelevant (@def:generalized-coxeter-semifan).
+A stratum of the Deligne--Mumford boundary of $\overline{\mathcal M}_2$ has a stable dual graph: vertices record the genera of the components, and edges record nodes. Smoothing nodes contracts the corresponding edges, with the genus of the vertex increasing when the edge is a loop. On the @{term:def:period-map/period} side, specialization of strata is read from faces of cones, modulo the arithmetic group and with any prescribed roots declared irrelevant (@def:generalized-coxeter-semifan).
 
 For an unmarked stable graph of genus two, the vertex contributions $2g_v-2+\operatorname{val}(v)$ are positive integers with sum $2$. Hence there are at most two vertices. With one vertex, its genus and its number of loops sum to two. With two, each contribution is one, so each vertex is elliptic of valence one or rational of valence three. Connectedness now gives the following list. Order the strata by specialization from the smooth stratum. Label the smooth graph by $24$, the irreducible one-node graph by $12$, and the two elliptic vertices joined by a bridge by $8$. In codimension two, label the rational vertex with two loops by $6$, and the rational vertex with a loop joined to an elliptic vertex by $4$. The trivalent graphs have two rational vertices. Label the graph with three parallel edges by $3$ and the graph with a loop at each end of a bridge by $2$. Contracting an edge gives precisely the covers for divisibility on these labels, with $24$ at the smooth end. For instance the bridge in the last graph contracts to give $6$, and either loop contracts to give $4$. The graph labelled $3$ contracts only to $6$. Thus the comparison with the divisors of $24$ other than $1$ includes the smooth stratum; the proper boundary omits $24$.
 
-Does a period model induce this correspondence? What lattice, cusp and @{term:def:reflection-group} would produce the proposed $D_4$-shaped diagram, with which edge labels? Which graph contraction corresponds to each face specialization, and how do the respective stabilizers act? The abstract poset calculation leaves open whether a morphism of compactifications induces it.
+Does a @{term:def:period-map/period} model induce this correspondence? What @{term:def:lattice/lattice}, cusp and @{term:def:reflection-group} would produce the proposed $D_4$-shaped diagram, with which edge labels? Which graph contraction corresponds to each face specialization, and how do the respective stabilizers act? The abstract poset calculation leaves open whether a @{term:def:cells/morphism} of compactifications induces it.
 :
 
 Research question: [research#883](https://github.com/dzackgarza/research/issues/883).
@@ -68,15 +68,15 @@ Research question: [research#883](https://github.com/dzackgarza/research/issues/
 
 ::: {.definition #def:semitoroidal-compactification defines="semitoroidal compactification; semitorcpt-fg|$\semitorcpt{\FG}$; semifan; semifans|semifans; semitoroidal-compactifications|semitoroidal compactifications" title="Semitoroidal compactifications"}
 
-Fix an even lattice $T$ of signature $(2,n)$, a Type IV domain component, and an arithmetic group $\Gamma\leq O^+(T)$. At a primitive isotropic line $\ZZ\delta$, let $K_\delta=\delta^\perp/\ZZ\delta$, with the chosen positive cone $C_\delta$ and rational closure $C_\delta^+$. A semifan decomposes $C_\delta^+$ into rational convex cones, is closed under faces and intersections, and is locally finite and locally polyhedral inside $C_\delta$. Individual cones may have infinitely many walls.
+Fix an even lattice $T$ of signature $(2,n)$, a Type IV @{term:def:hsd-period-domain/domain} component, and an arithmetic group $\Gamma\leq O^+(T)$. At a @{term:def:saturation/primitive} isotropic line $\ZZ\delta$, let $K_\delta=\delta^\perp/\ZZ\delta$, with the chosen positive cone $C_\delta$ and rational closure $C_\delta^+$. A semifan decomposes $C_\delta^+$ into rational convex cones, is closed under faces and intersections, and is locally finite and locally polyhedral inside $C_\delta$. Individual cones may have infinitely many walls.
 
-An admissible system is $\Gamma$-equivariant with finitely many arithmetic orbits and satisfies the isotropic-plane compatibility condition. For an isotropic plane $I\supset\ZZ\delta$, the induced horospherical tiling in $(I^\perp/I)_\RR$ has cells $B\times(H_I\otimes\RR)$ with $B$ bounded and $H_I\subset I^\perp/I$ primitive; $H_I$ is independent of the choice of $\delta\in I$. The corresponding normal compactification is the @{term:def:semitoroidal-compactification}. These are [@AE23, Definitions 5.9 and 5.11; @Loo02, Definition 6.1 and Theorem 6.7]. Rational polyhedral systems give the toroidal case. General nonpolyhedral cones require the semitoroidal construction, not an ordinary toric embedding of each cone.
+An admissible system is $\Gamma$-equivariant with finitely many arithmetic orbits and satisfies the isotropic-plane compatibility condition. For an isotropic plane $I\supset\ZZ\delta$, the induced horospherical tiling in $(I^\perp/I)_\RR$ has cells $B\times(H_I\otimes\RR)$ with $B$ bounded and $H_I\subset I^\perp/I$ @{term:def:saturation/primitive}; $H_I$ is independent of the choice of $\delta\in I$. The corresponding normal compactification is the @{term:def:semitoroidal-compactification}. These are [@AE23, Definitions 5.9 and 5.11; @Loo02, Definition 6.1 and Theorem 6.7]. Rational polyhedral systems give the toroidal case. General nonpolyhedral cones require the semitoroidal construction, not an ordinary toric embedding of each cone.
 :::
 
 ::: {.proposition #prop:semifan-refinement-morphism title="Morphisms from refinements"}
 
 Let $\mcf$ and $\mathfrak{G}$ be @{term:def:semitoroidal-compactification/semifans} for $\FG$ such that $\mathfrak{G}$ refines $\mcf$.
-Then there is a morphism $\overline{F}^{\mathfrak{G}} \to \overline{F}^{\mcf}$ that maps strata to strata [@AE23, Thm. 5.13; @Loo02, Lem. 6.6].
+Then there is a @{term:def:cells/morphism} $\overline{F}^{\mathfrak{G}} \to \overline{F}^{\mcf}$ that maps strata to strata [@AE23, Thm. 5.13; @Loo02, Lem. 6.6].
 :::
 
 ::: {.proof}
@@ -87,7 +87,7 @@ This is [@AE23, Thm. 5.13], which cites [@Loo02, Lem. 6.6].
 ::: {.corollary #cor:toroidal-to-baily-borel title="The tower over the Baily--Borel compactification"}
 
 Let $\torfan$ be a fan and $\mcf$ a @{term:def:semitoroidal-compactification/semifan} for $\FG$ such that $\torfan$ refines $\mcf$.
-Then there are morphisms
+Then there are @{term:def:cells/morphisms}
 $$
 \torcpt{\FG} \too
 \semitorcpt{\FG} \too
@@ -112,7 +112,7 @@ $$
 \overline F \too
 \bbcpt{\FG}
 $$
-of morphisms over $\bbcpt{\FG}$ [@AE23, Thm. 5.14].
+of @{term:def:cells/morphisms} over $\bbcpt{\FG}$ [@AE23, Thm. 5.14].
 :::
 
 ::: {.proof}
@@ -138,9 +138,9 @@ $$
 W_J=\langle s_j:j\in J\rangle,
 \qquad L_J=\bigcup_{h\in W_J}h\mathfrak C.
 $$
-In the generalized Coxeter construction of [@AET23, Definition 4.16 and Proposition 4.17(1)--(3), pp. 26--27], the maximal cones are $wL_J$, $w\in W$. The remaining cones are their actual faces, with equal faces identified. Arithmetic equivariance and the compatibility at isotropic planes must additionally be checked to obtain a semitoroidal compactification for a specified period quotient.
+In the generalized Coxeter construction of [@AET23, Definition 4.16 and Proposition 4.17(1)--(3), pp. 26--27], the maximal cones are $wL_J$, $w\in W$. The remaining cones are their actual faces, with equal faces identified. Arithmetic equivariance and the compatibility at isotropic planes must additionally be checked to obtain a semitoroidal compactification for a specified @{term:def:hsd-period-domain/period} quotient.
 
-For a Coxeter cone $F$, its image under coarsening is the smallest generalized cone $\tau(F)$ whose relative interior contains $\operatorname{relint}F$. Equivalently, it is the intersection of the generalized cones containing $F$. Thus $F\subseteq\tau(F)$; equality need not hold. Deleting an irrelevant wall can enlarge neighbouring lower-dimensional faces as well as merge maximal chambers.
+For a Coxeter cone $F$, its @{term:def:codomain-of-a-map/image} under coarsening is the smallest generalized cone $\tau(F)$ whose relative interior contains $\operatorname{relint}F$. Equivalently, it is the intersection of the generalized cones containing $F$. Thus $F\subseteq\tau(F)$; equality need not hold. Deleting an irrelevant wall can enlarge neighbouring lower-dimensional faces as well as merge maximal chambers.
 
 For example, in the cone $t>\sqrt{x^2+y^2}$ let the two commuting reflections change the signs of $x$ and $y$, and choose the chamber $x,y\ge0$. Declaring the $x$-wall irrelevant gives the half-cone $y\ge0$. Its $y$-facet contains both signs of $x$, while the original chamber's $y$-facet contained only $x\ge0$.
 
@@ -159,12 +159,12 @@ The cone $L_J$ is convex by the half-space formula in @thm:semifan-recognizable-
 
 ::: {.theorem #thm:degree-two-k3-semifan title="The ramification semifan for degree-two K3 surfaces"}
 
-Let $F_2$ be the moduli space of degree-two polarized K3 surfaces $(X,L)$. The covering involution of $X\to\PP^2$ has ramification divisor $R\in|3L|$. The normalization of the @{term:def:ksba-compactification/ksba-compactification} of pairs $(X,\eps R)$ is a @{term:def:semitoroidal-compactification} of $F_2$. Its semifan is a coarsening of the Coxeter fan of the @{term:not:reflection-groups-sign-convention} $N=U\oplus E_8(-1)^2\oplus A_1(-1)$: equivalently, the Coxeter fan refines the ramification semifan [@AET23, Thm. 1.2].
+Let $F_2$ be the moduli space of degree-two polarized K3 surfaces $(X,L)$. The covering @{term:def:endomorphism-monoid/involution} of $X\to\PP^2$ has ramification divisor $R\in|3L|$. The normalization of the @{term:def:ksba-compactification/ksba-compactification} of pairs $(X,\eps R)$ is a @{term:def:semitoroidal-compactification} of $F_2$. Its semifan is a coarsening of the Coxeter fan of the @{term:not:reflection-groups-sign-convention} $N=U\oplus E_8(-1)^2\oplus A_1(-1)$: equivalently, the Coxeter fan refines the ramification semifan [@AET23, Thm. 1.2].
 :::
 
 ::: {.proof}
 
-The normalization and refinement are [@AET23, Thm. 1.2]. The morphism from the Coxeter @{term:def:toroidal-compactification} to this @{term:def:semitoroidal-compactification} follows from @prop:semifan-refinement-morphism.
+The normalization and refinement are [@AET23, Thm. 1.2]. The @{term:def:cells/morphism} from the Coxeter @{term:def:toroidal-compactification} to this @{term:def:semitoroidal-compactification} follows from @prop:semifan-refinement-morphism.
 :::
 
 ![Schematic reflection chamber with an ideal vertex.](/rendered/F2HyperbolicReflection.jpg){#fig-k3-ideal-reflection-chamber}
@@ -195,7 +195,7 @@ $$
 $$
 Thus a rational component needs at least three distinguished branches and an elliptic component needs at least one. The stable curves of [@DM69] are precisely these one-dimensional stable varieties.
 
-For a one-parameter family of smooth curves, stable reduction first makes the family semistable after finite base change. Passing to the relative minimal model contracts exceptional curves in the total space; the relative canonical model then contracts central-fiber components on which the dualizing sheaf has degree zero. In the nodal central fiber these are rational components with two distinguished branches. The final stable curve is unique after the chosen base change, although semistable models can differ [@DM69]. The ample dualizing sheaf is the part of this construction that extends to the KSBA condition $K_X+D$ ample in higher dimensions.
+For a one-parameter family of smooth curves, stable reduction first makes the family semistable after finite base change. Passing to the relative minimal model contracts exceptional curves in the total space; the relative canonical model then contracts central-fiber components on which the dualizing sheaf has degree zero. In the nodal central @{term:def:base-scheme/fiber} these are rational components with two distinguished branches. The final stable curve is unique after the chosen base change, although semistable models can differ [@DM69]. The ample dualizing sheaf is the part of this construction that extends to the KSBA condition $K_X+D$ ample in higher dimensions.
 :::
 
 ::: {.example #ex:degree-two-k3-branch-pair title="The sextic branch pair"}

@@ -86,7 +86,7 @@ From the presentation of @cons:chamber-cone one reads off:
 
 ::: {#ex:chamber-of-phi-18-2-0 .example title="The chamber of the $22$ roots of $\Phi_{(18,2,0)}$"}
 
-Let $C$ be the cone cut out by the $22$ roots of $\Phi_{(18,2,0)}$ in $U(2)\oplus E_8^{\oplus 2}$ ([root vectors and folded Sterk diagrams](#sec-root-vectors-and-folded-sterk-diagrams)), or by their restriction to the rank-$10$ @{term:not:invariant-coinvariant-sublattices} of the block-exchange involution.
+Let $C$ be the cone cut out by the $22$ roots of $\Phi_{(18,2,0)}$ in $U(2)\oplus E_8^{\oplus 2}$ ([root vectors and folded Sterk diagrams](#sec-root-vectors-and-folded-sterk-diagrams)), or by their restriction to the rank-$10$ @{term:not:invariant-coinvariant-sublattices} of the block-exchange @{term:def:endomorphism-monoid/involution}.
 In both cases $C$ is full-dimensional, closed and non-compact.
 :::
 
@@ -94,7 +94,7 @@ In both cases $C$ is full-dimensional, closed and non-compact.
 
 ::: {.definition #def:bond-invariant title="The bond invariant of two roots" defines="bond invariant; t-v-w|$t(v,w)$"}
 
-For negative roots $v,w$ (@def:k-root) of a nondegenerate symmetric integral lattice $L$, define the @{term:def:bond-invariant} @{term:def:bond-invariant/t-v-w} by
+For negative roots $v,w$ (@def:k-root) of a nondegenerate symmetric integral @{term:def:lattice/lattice} $L$, define the @{term:def:bond-invariant} @{term:def:bond-invariant/t-v-w} by
 $$
 g_{vw} \definedas \frac{\beta_L(v,w)}{\sqrt{v^2w^2}},
 \qquad
@@ -105,7 +105,7 @@ For inward normals to walls of a hyperbolic Coxeter polytope (@def:coxeter-vinbe
 
 ::: {.proposition #prop:bond-invariant-rational title="Integral bond values and pairwise reflection orders"}
 
-Let $L$ be a nondegenerate symmetric integral lattice and $v,w$ linearly independent negative roots (@def:k-root).
+Let $L$ be a nondegenerate symmetric integral @{term:def:lattice/lattice} and $v,w$ linearly independent negative roots (@def:k-root).
 Then $t=t(v,w)\in\ZZ_{\geq0}$ and the order $m=\operatorname{ord}(s_vs_w)$ is determined by $t$ as follows.
 For inward normals to distinct walls of a hyperbolic Coxeter polytope, the last column gives the relative position of the mirrors.
 
@@ -152,7 +152,7 @@ If two negative roots are proportional, their reflections coincide and their pro
 
 ::: {.proposition #prop:two-elementary-bond-values title="Bond values for even two-elementary lattices"}
 
-Let $L$ be a nondegenerate even $2$-elementary lattice and $v,w$ linearly independent negative roots. Write $p=\beta_L(v,w)$.
+Let $L$ be a nondegenerate even $2$-elementary @{term:def:lattice/lattice} and $v,w$ linearly independent negative roots. Write $p=\beta_L(v,w)$.
 The possible numerical families for their bond invariant are
 
 | $(v^2,w^2)$ up to interchange | Pairing | $t$ |
@@ -170,11 +170,11 @@ In the hyperbolic case a mixed-length pair of distinct mirrors cannot be asympto
 By @thm:2elementary-roots-characterization, a negative root has square $-2$ or $-4$, with divisibility $2$ in the latter case. Thus whenever one of the roots is long, $p$ is even. Substitution into @def:bond-invariant gives the three families. In particular $t=1$ occurs only in the equal-square families, $t=2$ only in the mixed-square family, and $t=3$ in none of them. For mixed lengths, $t=4$ would require $k^2=2$. The order and geometric assertions follow from @prop:bond-invariant-rational.
 :::
 
-These are necessary pairwise conditions on the Gram matrices of the folded and cusp wall systems; they do not assert the existence of roots with a specified pairing in a given lattice, nor that such roots bound a chamber of a specified reflection group.
+These are necessary pairwise conditions on the Gram matrices of the folded and cusp wall systems; they do not assert the existence of roots with a specified pairing in a given @{term:def:lattice/lattice}, nor that such roots bound a chamber of a specified reflection group.
 
 ::: {.example #ex:mixed-length-integral-bond title="An irrational normalized entry for integral roots"}
 
-Let $L=\langle2\rangle\perp\langle-2\rangle\perp\langle-2\rangle$, an even $2$-elementary hyperbolic lattice with $A_L\simeq(\ZZ/2)^3$. In its diagonal basis take $v=(0,1,0)$ and $w=(0,-1,1)$. Both vectors are primitive, $v^2=-2$, $w^2=-4$, and $\beta_L(v,w)=2$. Since $\divisibility_L(w)=2$, both are roots by @thm:2elementary-roots-characterization.
+Let $L=\langle2\rangle\perp\langle-2\rangle\perp\langle-2\rangle$, an even $2$-elementary hyperbolic lattice with $A_L\simeq(\ZZ/2)^3$. In its diagonal basis take $v=(0,1,0)$ and $w=(0,-1,1)$. Both vectors are @{term:def:saturation/primitive}, $v^2=-2$, $w^2=-4$, and $\beta_L(v,w)=2$. Since $\divisibility_L(w)=2$, both are roots by @thm:2elementary-roots-characterization.
 Their normalized Gram entry and bond invariant are
 $$
 g_{vw}=\frac{1}{\sqrt2},

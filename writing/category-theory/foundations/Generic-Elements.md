@@ -7,14 +7,14 @@
 A defining equation denotes its @{term:def:generic-solution}: the distinguished element of the object the equation presents.
 The generic cube root of $2$ is the class of $x$ in $\mathbb Q[x]/(x^3 - 2)$; the generic root of a monic separable polynomial is an element of its étale algebra.
 Because the @{term:def:generic-solution} is a single element, its occurrences are correlated: for $z$ the generic cube root, $z \cdot z^{-1} = 1$ and $z^3 = 2$ identically.
-The three embeddings $\mathbb Q[x]/(x^3-2)\to\mathbb C$ send the generic root to the three complex cube roots of $2$. The set of values is the set of these images.
+The three embeddings $\mathbb Q[x]/(x^3-2)\to\mathbb C$ send the generic root to the three complex cube roots of $2$. The set of values is the set of these @{term:def:codomain-of-a-map/images}.
 :::
 
-A single value is obtained only by naming a morphism out of the presented object:
+A single value is obtained only by naming a @{term:def:cells/morphism} out of the presented object:
 
-- Stated membership selects the unique compatible image where one exists — the real cube root is the image of the generic root under the unique embedding into $\mathbb R$.
+- Stated membership selects the unique compatible @{term:def:codomain-of-a-map/image} where one exists — the real cube root is the @{term:def:codomain-of-a-map/image} of the generic root under the unique embedding into $\mathbb R$.
 
-- A convention such as a principal branch or a sign normalization selects a morphism out of the presented object.
+- A convention such as a principal branch or a sign normalization selects a @{term:def:cells/morphism} out of the presented object.
 
 ## Hypotheses {#sec-hypotheses}
 
@@ -25,7 +25,7 @@ $$
 This is an ordinary implication whose hypotheses are formal propositions: discharged when they follow from memberships in scope (@sec-elements-containment), and stated as hypotheses of the statement when not.
 
 A relational hypothesis among already-named objects — $g \circ f = \mathrm{id}$, an equation between named elements — is a formal proposition and may be stated as a hypothesis.
-When the relation is to be *consumed as data* rather than asserted — when later constructions depend on the retraction, not merely on its existence — the named objects are re-sited as a single object of the category of such diagrams (the retraction pair $(f, g, \, g \circ f = \mathrm{id})$ as an object of the category of retraction data), following the principle that a proposition becomes a morphism one level up.
+When the relation is to be *consumed as data* rather than asserted — when later constructions depend on the retraction, not merely on its existence — the named objects are re-sited as a single object of the category of such diagrams (the retraction pair $(f, g, \, g \circ f = \mathrm{id})$ as an object of the category of retraction data), following the principle that a proposition becomes a @{term:def:cells/morphism} one level up.
 
 ## Case decomposition {#sec-case-decomposition}
 

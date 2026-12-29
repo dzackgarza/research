@@ -62,26 +62,26 @@ An $R$-module is @{term:def:finitely-generated-projective-module} if it is @{ter
 :::
 
 ::: {.definition #def:torsion-module title="Torsion modules over an integral domain" defines="torsion module; torsion|torsion"}
-Suppose $R$ is an integral domain. An $R$-module is @{term:def:torsion-module/torsion} if each of its elements is annihilated by some nonzero element of $R$.
+Suppose $R$ is an integral [domain]{.other-sense}. An $R$-module is @{term:def:torsion-module/torsion} if each of its elements is annihilated by some nonzero element of $R$.
 :::
 
 ::: {.definition #def:torsion-free-module title="Torsion-free modules over an integral domain" defines="torsion-free module; torsion-free|torsion-free"}
-Suppose $R$ is an integral domain. An $R$-module is @{term:def:torsion-free-module/torsion-free} if multiplication by each nonzero element of $R$ is @{term:def:injective-map/injective}.
+Suppose $R$ is an integral [domain]{.other-sense}. An $R$-module is @{term:def:torsion-free-module/torsion-free} if multiplication by each nonzero element of $R$ is @{term:def:injective-map/injective}.
 :::
 
-Each property is invariant under module isomorphisms and hence specifies a replete @{term:def:subcategory}. For a general ring, a torsion subcategory requires a specified torsion theory.
+Each property is invariant under module @{term:def:isomorphism-of-objects/isomorphisms} and hence specifies a replete @{term:def:subcategory}. For a general ring, a torsion subcategory requires a specified torsion theory.
 
 ::: {.definition #def:based-module title="Bases" defines="basis; based module; bas-i-m|$\operatorname{Bas}_I(M)$; r-mod-bas-i|$R\text{-}\mathbf{Mod}^{\mathrm{bas}}_I$; u-bas|$U_{\mathrm{bas}}$; based-modules|based modules; bases|bases; based"}
 
 Fix a set $I$.
 A @{term:def:based-module} of an $R$-module $M$ indexed by $I$ is an @{term:def:isomorphism-of-objects/isomorphism} $e\colon R^{(I)}\xrightarrow{\ \sim\ }M$, and a @{term:def:based-module/based} module is a pair $(M,e)$.
-Write $\operatorname{Bas}_I(M)$ for the set of such isomorphisms.
+Write $\operatorname{Bas}_I(M)$ for the set of such @{term:def:isomorphism-of-objects/isomorphisms}.
 
 The @{term:def:group/group} $\Aut_R(R^{(I)})$ acts on $\operatorname{Bas}_I(M)$ by precomposition, and the action is simply transitive whenever the set is nonempty: for $e,e'\in\operatorname{Bas}_I(M)$ the automorphism $e^{-1}e'$ is the unique one taking $e$ to $e'$.
 So $\operatorname{Bas}_I(M)$ is either empty or a torsor under $\Aut_R(R^{(I)})$, and it is nonempty exactly when $M\cong R^{(I)}$.
 
-Let $R\text{-}\mathbf{Mod}^{\mathrm{bas}}_I$ be the category whose objects are @{term:def:based-module/based-modules} $(M,e)$ with index set $I$ and whose morphisms $(M,e)\to(N,f)$ are the $R$-linear maps $u\colon M\to N$ satisfying $ue=f$.
-Since $e$ and $f$ are isomorphisms, such a $u$ both exists and is forced to be $fe^{-1}$, so every hom-set is a singleton and the category is equivalent to the terminal (@def:initial-terminal) category.
+Let $R\text{-}\mathbf{Mod}^{\mathrm{bas}}_I$ be the category whose objects are @{term:def:based-module/based-modules} $(M,e)$ with [index]{.other-sense} set $I$ and whose @{term:def:cells/morphisms} $(M,e)\to(N,f)$ are the $R$-linear maps $u\colon M\to N$ satisfying $ue=f$.
+Since $e$ and $f$ are @{term:def:isomorphism-of-objects/isomorphisms}, such a $u$ both exists and is forced to be $fe^{-1}$, so every hom-set is a singleton and the category is equivalent to the terminal (@def:initial-terminal) category.
 The forgetful functor
 $$
 U_{\mathrm{bas}}\colon R\text{-}\mathbf{Mod}^{\mathrm{bas}}_I\too R\text{-}\mathbf{Mod}
@@ -92,27 +92,27 @@ If $R\ne0$ and $I\ne\varnothing$, it is not full: the endomorphism set of $(R^{(
 
 ::: {.proposition #prop:basis-is-structure title="A basis is structure"}
 
-The fibre of $U_{\mathrm{bas}}$ over $M$ is equivalent to the discrete category on $\operatorname{Bas}_I(M)$.
+The @{term:def:fiber-over-point/fibre} of $U_{\mathrm{bas}}$ over $M$ is equivalent to the discrete category on $\operatorname{Bas}_I(M)$.
 
-By @def:property-structure-stuff a faithful functor with discrete fibres presents structure: a basis is a chosen object of the fibre, while freeness of @def:free-module is the property that the fibre be nonempty for some $I$.
+By @def:property-structure-stuff a faithful functor with discrete @{term:def:fiber-over-point/fibres} presents structure: a basis is a chosen object of the @{term:def:fiber-over-point/fibre}, while freeness of @def:free-module is the property that the @{term:def:fiber-over-point/fibre} be nonempty for some $I$.
 
-A generating frame (@def:generating-frame) requires $e$ to be surjective; a basis requires it to be an isomorphism.
+A generating frame (@def:generating-frame) requires $e$ to be surjective; a basis requires it to be an @{term:def:isomorphism-of-objects/isomorphism}.
 :::
 
 ::: {.proof}
 
-An object of the fibre is $((N,f),\varphi)$ with $\varphi:N\xrightarrow{\sim}M$. A morphism to $((N',f'),\varphi')$ is a basis-preserving map $u$ satisfying $\varphi'u=\varphi$. The map to $\operatorname{Bas}_I(M)$ sends this object to $\varphi f$. Each basis $e$ is the image of $((M,e),\id_M)$. Since $u=f'f^{-1}$, the fibre condition is equivalent to $\varphi'f'=\varphi f$. Two objects have the same image exactly when there is a unique morphism between them, so this map is an equivalence with the discrete category on $\operatorname{Bas}_I(M)$.
+An object of the @{term:def:fiber-over-point/fibre} is $((N,f),\varphi)$ with $\varphi:N\xrightarrow{\sim}M$. A @{term:def:cells/morphism} to $((N',f'),\varphi')$ is a basis-preserving map $u$ satisfying $\varphi'u=\varphi$. The map to $\operatorname{Bas}_I(M)$ sends this object to $\varphi f$. Each basis $e$ is the @{term:def:codomain-of-a-map/image} of $((M,e),\id_M)$. Since $u=f'f^{-1}$, the @{term:def:fiber-over-point/fibre} condition is equivalent to $\varphi'f'=\varphi f$. Two objects have the same @{term:def:codomain-of-a-map/image} exactly when there is a unique @{term:def:cells/morphism} between them, so this map is an equivalence with the discrete category on $\operatorname{Bas}_I(M)$.
 :::
 
 ::: {.definition #def:free-module-orientation title="Orientation of a free module" defines="$\det(M)$; orientation; orientation-modulo-u|orientation modulo $U$"}
 
 Let $R$ be a @{term:def:operation-axioms/commutative} ring and let $M$ be a @{term:def:free-module/free} $R$-module of finite rank $n$.
 The top exterior power $\det(M)\definedas\bigwedge^n M$ is a free $R$-module of rank $1$.
-An @{term:def:free-module-orientation/orientation} of $M$ is an isomorphism (@def:isomorphism-of-objects) of $R$-modules
+An @{term:def:free-module-orientation/orientation} of $M$ is an @{term:def:isomorphism-of-objects/isomorphism} of $R$-modules
 $$
 \omega\colon R\xrightarrow{\ \sim\ }\det(M).
 $$
 Fix a subgroup of units $U\le R^\times$.
-An @{term:def:free-module-orientation/orientation-modulo-u} is an orbit (@def:group-orbit) of such isomorphisms under the action of $U$ by scalar multiplication.
+An @{term:def:free-module-orientation/orientation-modulo-u} is an orbit (@def:group-orbit) of such @{term:def:isomorphism-of-objects/isomorphisms} under the action of $U$ by scalar multiplication.
 Two ordered @{term:def:based-module/bases} $(e_1,\dots,e_n)$ and $(f_1,\dots,f_n)$ of $M$ determine the same orientation modulo $U$ if and only if the change-of-basis matrix $A\in\GL_n(R)$, defined by $f_j=\Sum_{i=1}^n A_{ij}e_i$, satisfies $\det(A)\in U$.
 :::

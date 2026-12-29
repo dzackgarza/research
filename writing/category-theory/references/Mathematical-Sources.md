@@ -11,7 +11,7 @@ The ordinary categorical specialization uses [@MM12].
 The variance convention and the discrete-fibration projection in @def:category-of-elements follow [@Rie16, §2.4] and [@nlab:category_of_elements].
 The Grothendieck construction is described in [@nlab:grothendieck_construction].
 
-The definition of an @{term:def:abelian-category} in @def:abelian-category and its kernel and cokernel criteria follow [@The25, Tag 0109].
+The definition of an @{term:def:abelian-category} in @def:abelian-category and its @{term:def:kernel-cokernel} and @{term:def:kernel-cokernel/cokernel} criteria follow [@The25, Tag 0109].
 
 ## Properties and chosen structure
 
@@ -20,9 +20,9 @@ Pseudo-pullbacks and their relation to strict pullbacks along isofibrations are 
 
 ## Forms, lattices, and arithmetic invariants
 
-Integral lattices and their discriminant forms are treated in [@Nik80].
+Integral @{term:def:lattice/lattices} and their discriminant forms are treated in [@Nik80].
 The exact sequence in @thm:miranda-morrison follows [@MM09, Thm. V.5.1].
-The pointed-set sequence used to distinguish a fiber after $\pi_0$ from the components of a homotopy fiber is in [@May99].
+The pointed-set sequence used to distinguish a @{term:def:fiber-over-point/fiber} after $\pi_0$ from the components of a homotopy @{term:def:fiber-over-point/fiber} is in [@May99].
 
 Associative unital $R$-algebras as monoids in $R\text{-}\mathbf{Mod}$ follow [@nlab:associative_algebra], which also supplies the full subcategory $R\text{-}\mathbf{CAlg}$ of commutative objects.
 A @{term:def:frobenius-form} is a linear form $\varepsilon$ for which $\varepsilon\circ\mu$ is a @{term:def:pairing-adjoints/perfect-pairing}&#32;[@nlab:frobenius_algebra].

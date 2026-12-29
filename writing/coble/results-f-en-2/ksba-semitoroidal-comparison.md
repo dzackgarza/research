@@ -5,7 +5,7 @@
 ::: {.theorem #thm:ksba_semitoroidal_En2 title="Isomorphism between KSBA and semitoroidal compactifications of $\fentwo$"}
 
 Let $\fentwo$ be the moduli space of degree-$2$ numerically polarized @{term:def:enriques-surface/enriques-surfaces}, and let $\ksbacpt{\fentwo}$ be its @{term:def:ksba-compactification/ksba-compactification}.
-There is an isomorphism (@def:isomorphism-of-objects)
+There is an @{term:def:isomorphism-of-objects/isomorphism}
 $$
 \normalize{\semifancpt{\fentwo}{\semitorfan}}
 \xrightarrow{\ \sim\ }
@@ -23,14 +23,14 @@ of semifans, one for each $0$-cusp of the Baily--Borel compactification $\bbcpt{
 
 The proof is [@AEGS25, proof of Thm. 5.9].
 For a @{term:def:recognizable-divisor} $R$, the normalization of the @{term:def:ksba-compactification/ksba-compactification} of K3 pairs $(X, \eps R)$ is semitoroidal (@thm:recognizable-semitoroidal).
-The ramification divisor of a nonsymplectic involution is recognizable (@ex:recognizable-divisors; [@AEH24, Thm. 3.24]).
+The ramification divisor of a nonsymplectic @{term:def:endomorphism-monoid/involution} is recognizable (@ex:recognizable-divisors; [@AEH24, Thm. 3.24]).
 For $\fttz$ the semifan of this compactification is the ramification semifan $\semifan{F}_{\ram}$ [@AE22, Thm. 9.10].
 
-Let $B$ be the closure of the image of $\fentwo$ in $\ksbacpt{\fttz}$.
-The stable K3 family and its Enriques involution are defined over the normalized stack $\mathfrak E$ with coarse space $B^\nu$ in @prop:enriques-involution-extends. The same proposition gives the coarse classifying morphism $\normalize{B}\to\ksbacpt{\fentwo}$.
+Let $B$ be the closure of the @{term:def:codomain-of-a-map/image} of $\fentwo$ in $\ksbacpt{\fttz}$.
+The stable K3 family and its Enriques involution are defined over the normalized stack $\mathfrak E$ with coarse space $B^\nu$ in @prop:enriques-involution-extends. The same proposition gives the coarse classifying @{term:def:cells/morphism} $\normalize{B}\to\ksbacpt{\fentwo}$.
 The normalization $\normalize{B}$ is the semitoroidal compactification induced by $\semifan{F}_{\ram}$ (@prop:normalized-nl-closure-semitoroidal), with the collection $\semitorfan$ of @prop:enriques-semifan-coarsening [@AEGS25, Def. 5.3, Lem. 5.5].
 
-By @prop:enriques-semifan-coarsening(1,2), finiteness of the classifying morphism follows once the maximal cones (@def:maximal-cone-of-fan) of the coarsening $\semifan{G}_k$ are the maximal cones of $\semifan{F}_k$.
+By @prop:enriques-semifan-coarsening(1,2), finiteness of the classifying @{term:def:cells/morphism} follows once the maximal cones (@def:maximal-cone-of-fan) of the coarsening $\semifan{G}_k$ are the maximal cones of $\semifan{F}_k$.
 If the coarsening were strict, a codimension-one @{term:def:closed-cone/cone} of some $\semifan{F}_k$ would parametrize a $1$-dimensional family of pairs $(X, \eps R)$ that are not @{term:def:maximally-degenerate-family/maximally-degenerate}, whose Enriques quotients $(Z, \eps R_Z)$ have the maximal number of double curves.
 This contradicts @prop:enriques-semifan-coarsening(3).
 The toroidal and strictly semitoroidal cusps are given by [@AEGS25, Lem. 5.7].
@@ -40,22 +40,22 @@ The toroidal and strictly semitoroidal cusps are given by [@AEGS25, Lem. 5.7].
 
 ::: {.proposition #prop:normalized-nl-closure-semitoroidal title="Descent of semifans to $\normalize{B}$"}
 
-Let $B$ be the closure of the image of $\fentwo$ in $\ksbacpt{\fttz}$ (@prop:enriques-involution-extends).
+Let $B$ be the closure of the @{term:def:codomain-of-a-map/image} of $\fentwo$ in $\ksbacpt{\fttz}$ (@prop:enriques-involution-extends).
 
 1. The normalization $\normalize{B}$ is the @{term:def:semitoroidal-compactification} of the Noether--Lefschetz locus (@def:nl-locus-enriques) $B$ induced by the ramification semifan $\semifan{F}_{\ram}$, which gives the normalization $\normksbacpt{\fttz}$ [@AEGS25, proof of Thm. 5.9].
 
 2. For each $0$-cusp of $\fentwo$, the semifan $\semifan{F}_k$ is the intersection of the semifan $\semifan{F}_{\ram}(\overline{T}_{\mathrm{dP}})$, for $\overline{T}_{\mathrm{dP}} = (18,0,0)_1$ or $(18,2,0)_1$, with the subspace $\overline{T}_{\mathrm{En}} = (10,10,0)_1$ or $(10,8,0)_1$ [@AEGS25, Def. 5.3].
-   The subspace $\overline{T}_{\mathrm{En}}$ is the $(+1)$-eigenspace of the involution $J$ of $\overline{T}_{\mathrm{dP}}$ in @cons:fen2-cusp-involutions [@AEGS25, Def. 3.5].
+   The subspace $\overline{T}_{\mathrm{En}}$ is the $(+1)$-eigenspace of the @{term:def:endomorphism-monoid/involution} $J$ of $\overline{T}_{\mathrm{dP}}$ in @cons:fen2-cusp-involutions [@AEGS25, Def. 3.5].
 
 3. The semifans $\semifan{F}_k$ are the @{term:def:generalized-coxeter-semifan/generalized-coxeter-semifans} of the folded @{term:def:coxeter-vinberg-diagram/coxeter--vinberg-diagrams} of @prop:fen2-folded-coxeter, in which the @{term:def:generalized-coxeter-semifan/irrelevant-roots} are the @{term:def:folding-bc/foldings} of the @{term:def:generalized-coxeter-semifan/irrelevant-roots} of $\semifan{F}_{\ram}$ [@AEGS25, Sec. 5.2, Def. 5.4, Lem. 5.5].
 
-4. The published coarse classifying morphism from $\normalize{B}$ identifies it with the normalization of the Enriques KSBA closure, namely $\semifancpt{\fentwo}{\semitorfan}$ for $\semitorfan=\{\semifan{F}_k\}_{k=1}^5$ [@AEGS25, proof of Thm. 5.9]. The actual tautological families are on the corresponding stacks; the comparison question and inertia are discussed in [qst:enriques-nl-classifying-descent](https://github.com/dzackgarza/research/blob/main/writing/dissertation/sections/3-part-main-theorem/6-chapter/500-descent-semitor.md#qst:enriques-nl-classifying-descent).
+4. The published coarse classifying @{term:def:cells/morphism} from $\normalize{B}$ identifies it with the normalization of the Enriques KSBA closure, namely $\semifancpt{\fentwo}{\semitorfan}$ for $\semitorfan=\{\semifan{F}_k\}_{k=1}^5$ [@AEGS25, proof of Thm. 5.9]. The actual tautological families are on the corresponding stacks; the comparison question and inertia are discussed in [qst:enriques-nl-classifying-descent](https://github.com/dzackgarza/research/blob/main/writing/dissertation/sections/3-part-main-theorem/6-chapter/500-descent-semitor.md#qst:enriques-nl-classifying-descent).
 :::
 
 ::: {.proof}
 Use the finite generically injective map of [@AEGS25, Lemma 2.8].
 After normalization its interior is the Enriques modular variety.
-Restriction of the K3 compactification to this period subdomain gives the cones cut out on the invariant subspaces [@AEGS25, proof of Theorem 5.9].
+Restriction of the K3 compactification to this @{term:def:period-map/period} subdomain gives the cones cut out on the invariant subspaces [@AEGS25, proof of Theorem 5.9].
 At a cusp, [@AEGS25, Definition 3.5] identifies the subspace as the $+1$ eigenspace of $J$.
 Intersecting the ramification cones with it gives exactly the construction of [@AEGS25, Definition 5.3].
 The walls that disappear are the folded irrelevant walls by [@AEGS25, Definition 5.4 and Lemma 5.5].

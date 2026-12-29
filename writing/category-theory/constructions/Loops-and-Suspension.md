@@ -5,7 +5,7 @@ Let $\mcc$ be a pointed $\infty$-category, with zero object $*$, and suppose tha
 ::: {.definition #def:fiber-cofiber title="Fibers and cofibers" defines="fiber; cofiber; fib-f|$\operatorname{Fib}(f)$; cof-f|$\operatorname{Cof}(f)$; fibers|fibers"}
 []{#sec-cobase-changes}
 
-For $f\colon X\to Y$, its fiber over the zero morphism $0\colon *\to Y$ is defined by the cartesian square
+For $f\colon X\to Y$, its @{term:def:fiber-cofiber} over the zero @{term:def:cells/morphism} $0\colon *\to Y$ is defined by the cartesian square
 
 \begin{tikzcd}
 \operatorname{Fib}(f)
@@ -73,14 +73,14 @@ In pointed spaces these are the usual loop-space and reduced-suspension construc
 
 ## Evaluation with a variable point {#sec-evaluation-variable-point}
 
-Let $\mathcal C$ be a cartesian closed category with pullbacks and @{term:def:initial-terminal} $1$. The identity of $B^A$ corresponds under the exponential adjunction (@def:closed-monoidal) to $\mathrm{ev}\colon B^A\times A\to B$. Equivalently, internal composition gives $B^A\times A^1\to B^1$ under the canonical isomorphisms $A^1\cong A$ and $B^1\cong B$. For any test object $U$, evaluation sends a pair $f\colon U\times A\to B$, $a\colon U\to A$ to $f\circ(\mathrm{id}_U,a)\colon U\to B$. This formula commutes with precomposition in $U$.
+Let $\mathcal C$ be a cartesian closed category with pullbacks and @{term:def:initial-terminal} $1$. The identity of $B^A$ corresponds under the exponential adjunction (@def:closed-monoidal) to $\mathrm{ev}\colon B^A\times A\to B$. Equivalently, internal composition gives $B^A\times A^1\to B^1$ under the canonical @{term:def:isomorphism-of-objects/isomorphisms} $A^1\cong A$ and $B^1\cong B$. For any test object $U$, evaluation sends a pair $f\colon U\times A\to B$, $a\colon U\to A$ to $f\circ(\mathrm{id}_U,a)\colon U\to B$. This formula commutes with precomposition in $U$.
 
 A point $a\colon1\to A$ alone gives $\mathrm{ev}_a\colon B^A\to B$ by restriction along $(\mathrm{id},a\circ !)$. A point $b\colon1\to B$ alone gives a pullback with two projections:
 $$
 B^A\xleftarrow{\ \mathrm{pr}_1\ } E_b=(B^A\times A)\times_B1
 \xrightarrow{\ \mathrm{pr}_2\ } A.
 $$
-Over a point $f\colon1\to B^A$ corresponding to $\bar f\colon A\to B$, the fibre of $E_b\to B^A$ is $A\times_{B}1$ along $\bar f$ and $b$. Over $a\colon1\to A$, the fibre of $E_b\to A$ is $B^A\times_{B}1$ along $\mathrm{ev}_a$ and $b$. These identifications follow by pasting @{term:def:pullback-square/pullbacks}. In sets, the first projection sends $(f,a)$ with $f(a)=b$ to $f$. Its image consists of the maps that hit $b$, whereas its fibre over $f$ retains every choice of preimage. The second projection has as its fibre over $a$ the maps $(A,a)\to(B,b)$.
+Over a point $f\colon1\to B^A$ corresponding to $\bar f\colon A\to B$, the @{term:def:fiber-over-point/fibre} of $E_b\to B^A$ is $A\times_{B}1$ along $\bar f$ and $b$. Over $a\colon1\to A$, the @{term:def:fiber-over-point/fibre} of $E_b\to A$ is $B^A\times_{B}1$ along $\mathrm{ev}_a$ and $b$. These identifications follow by pasting @{term:def:pullback-square/pullbacks}. In sets, the first projection sends $(f,a)$ with $f(a)=b$ to $f$. Its @{term:def:codomain-of-a-map/image} consists of the maps that hit $b$, whereas its @{term:def:fiber-over-point/fibre} over $f$ retains every choice of preimage. The second projection has as its @{term:def:fiber-over-point/fibre} over $a$ the maps $(A,a)\to(B,b)$.
 
 External global points $\Gamma=\operatorname{Hom}_{\mathcal C}(1,-)$ preserve pullbacks. Applied to the defining square of $E_b$, this gives
 $$
@@ -88,7 +88,7 @@ $$
 \qty{\operatorname{Hom}_{\mathcal C}(A,B)\times\Gamma(A)}
 \times_{\Gamma(B)}\Gamma(1).
 $$
-Here $\Gamma(B^A)\cong\operatorname{Hom}_{\mathcal C}(A,B)$ by adjunction. The two maps to $\Gamma(B)$ send $(f,a)$ to $f\circ a$ and the unique element of $\Gamma(1)$ to $b$, respectively. In a cartesian closed $\infty$-category with pullbacks, external points form mapping spaces and the displayed pullback is a homotopy pullback. A point of this fibre includes a path from $f\circ a$ to $b$.
+Here $\Gamma(B^A)\cong\operatorname{Hom}_{\mathcal C}(A,B)$ by adjunction. The two maps to $\Gamma(B)$ send $(f,a)$ to $f\circ a$ and the unique element of $\Gamma(1)$ to $b$, respectively. In a cartesian closed $\infty$-category with pullbacks, external points form mapping spaces and the displayed pullback is a homotopy pullback. A point of this @{term:def:fiber-over-point/fibre} includes a path from $f\circ a$ to $b$.
 
 For an interval presented by a factorization $1\amalg1\xrightarrow{j}I\to1$, its endpoints are $a_i=j\circ\iota_i$ for the coprojections $\iota_i\colon1\to1\amalg1$. Hence a path starting at $b$ is represented by the pullback of $\mathrm{ev}_{a_0}\colon B^I\to B$ along $b$. Letting the point of $I$ vary instead gives paths equipped with a point at which they take the value $b$.
 
@@ -99,13 +99,13 @@ $$
 [[1],C]\too C\times C.
 $$
 
-For ordinary categories the strict endpoint fibre is the discrete Hom-set. In a higher model, identifying an endpoint fibre with the full local hom-category requires the specified arrow object and its transformations; this is @qst:higher-arrow-and-truncation-model. Once the local hom-object is supplied, its core gives $\operatorname{Map}_C(x,y)$; its groupoid completion is a different homotopy type (@prop:completion-is-not-mapping-core). The analogous local object $[x,x]_C$ is the endomorphism category, and its full subcategory on equivalence $1$-cells retains higher transformations; the core of that subcategory is the equivalence space.
+For ordinary categories the strict endpoint @{term:def:fiber-over-point/fibre} is the discrete Hom-set. In a higher model, identifying an endpoint @{term:def:fiber-over-point/fibre} with the full local hom-category requires the specified arrow object and its transformations; this is @qst:higher-arrow-and-truncation-model. Once the local hom-object is supplied, its core gives $\operatorname{Map}_C(x,y)$; its groupoid completion is a different homotopy type (@prop:completion-is-not-mapping-core). The analogous local object $[x,x]_C$ is the endomorphism category, and its full subcategory on equivalence $1$-cells retains higher transformations; the core of that subcategory is the equivalence space.
 
 ::: {.question #qst:arrow-fibre-fullness title="In what sense does the arrow category contain a hom-category?"}
 
-For an ordinary category $C$, the endpoint functor $\operatorname{Fun}([1],C)\to C\times C$ sends a commutative square to its two vertical maps. Its strict fibre over $(x,y)$ contains the arrows $x\to y$. A square in that fibre must have vertical maps $\id_x,\id_y$, so its two horizontal arrows agree. The fibre is the discrete category on $\Hom_C(x,y)$.
+For an ordinary category $C$, the endpoint functor $\operatorname{Fun}([1],C)\to C\times C$ sends a commutative square to its two vertical maps. Its strict @{term:def:fiber-over-point/fibre} over $(x,y)$ contains the arrows $x\to y$. A square in that @{term:def:fiber-over-point/fibre} must have vertical maps $\id_x,\id_y$, so its two horizontal arrows agree. The @{term:def:fiber-over-point/fibre} is the discrete category on $\Hom_C(x,y)$.
 
-Is it full on those objects? In vector spaces the square from $\id_V$ to itself with both vertical maps zero commutes. For $V\ne0$, the square lies outside the endpoint fibre. In a strict $2$-category there is a further choice. Strictly commuting squares with identity endpoints still impose equality of the horizontal arrows. A lax square with the same endpoints can carry a specified $2$-cell between them; reversing the lax convention reverses its direction. Which arrow construction and which cells over the identities recover the intended hom-category? This choice is part of interpreting the endpoint square in @def:mapping-spaces.
+Is it full on those objects? In vector spaces the square from $\id_V$ to itself with both vertical maps zero commutes. For $V\ne0$, the square lies outside the endpoint @{term:def:fiber-over-point/fibre}. In a strict $2$-category there is a further choice. Strictly commuting squares with identity endpoints still impose equality of the horizontal arrows. A lax square with the same endpoints can carry a specified $2$-cell between them; reversing the lax convention reverses its direction. Which arrow construction and which cells over the identities recover the intended hom-category? This choice is part of interpreting the endpoint square in @def:mapping-spaces.
 :::
 
 ## The suspension-loop adjunction {#sec-adjunctions}
@@ -158,20 +158,20 @@ $$
 \pi_{n+k}(QS^n)\cong\operatorname*{colim}_r\pi_{n+k+r}(S^{n+r})
 =\pi_k^{\mathrm s}(S^0).
 $$
-For which $k$ can one compute the left side from a geometric model of $QS^n$ (@def:q-construction)? In a model by configurations of points labelled in $S^n$, which attaching maps or operations determine a homotopy class and its order? For $n=0$, which positive stems can one obtain from the ordinary homotopy of the degree-zero component $Q_0S^0$ after group completion?
+For which $k$ can one compute the left side from a geometric model of $QS^n$ (@def:q-construction)? In a model by configurations of points labelled in $S^n$, which attaching maps or operations determine a homotopy class and its order? For $n=0$, which positive stems can one obtain from the ordinary homotopy of the degree-zero component $Q_0S^0$ after @{term:def:group/group} completion?
 
 Research question: [research#879](https://github.com/dzackgarza/research/issues/879).
 :::
 
 ::: {.example #ex:qs-zero-first-stem title="The first stable stem from permutations"}
-Under disjoint union, the groupoid of finite sets and bijections has classifying space $\coprod_{m\geq0}B\mathfrak S_m$. The Barratt–Priddy–Quillen theorem identifies its group completion with $QS^0$ [@Seg74, Prop. 3.5 and §4]. On components, group completion sends cardinality in $\mathbb N$ to degree in $\ZZ$. In degree zero it gives a homology isomorphism $B\mathfrak S_\infty\to Q_0S^0$, where $\mathfrak S_\infty=\bigcup_m\mathfrak S_m$ under the inclusions fixing the new letter.
+Under disjoint union, the groupoid of finite sets and bijections has classifying space $\coprod_{m\geq0}B\mathfrak S_m$. The Barratt–Priddy–Quillen theorem identifies its @{term:def:group/group} completion with $QS^0$ [@Seg74, Prop. 3.5 and §4]. On components, @{term:def:group/group} completion sends cardinality in $\mathbb N$ to degree in $\ZZ$. In degree zero it gives a homology @{term:def:isomorphism-of-objects/isomorphism} $B\mathfrak S_\infty\to Q_0S^0$, where $\mathfrak S_\infty=\bigcup_m\mathfrak S_m$ under the inclusions fixing the new letter.
 
-The transpositions generate $\mathfrak S_\infty$, are conjugate, and have order two. The sign map detects their common class in the abelianization. Hence $H_1(B\mathfrak S_\infty;\ZZ)=\ZZ/2$. The fundamental group of the infinite loop space $Q_0S^0$ is abelian, so its degree-one Hurewicz map is an isomorphism. This computes $\pi_1(Q_0S^0)=\ZZ/2$ from permutations and gives $\pi_1^{\mathrm s}(S^0)=\ZZ/2$ by @qst:stable-stem-from-qs.
+The transpositions generate $\mathfrak S_\infty$, are conjugate, and have order two. The sign map detects their common class in the abelianization. Hence $H_1(B\mathfrak S_\infty;\ZZ)=\ZZ/2$. The fundamental @{term:def:group/group} of the infinite loop space $Q_0S^0$ is abelian, so its degree-one Hurewicz map is an @{term:def:isomorphism-of-objects/isomorphism}. This computes $\pi_1(Q_0S^0)=\ZZ/2$ from permutations and gives $\pi_1^{\mathrm s}(S^0)=\ZZ/2$ by @qst:stable-stem-from-qs.
 :::
 
 ## Extending the sequences {#sec-extended-sequences}
 
-For $f\colon X\to Y$ the fiber square of @def:fiber-cofiber may be extended to the left, since the fiber of $\operatorname{Fib}(f)\to X$ is computed by a pasted pullback square and is $\Omega Y$:
+For $f\colon X\to Y$ the @{term:def:fiber-cofiber} square of @def:fiber-cofiber may be extended to the left, since the @{term:def:fiber-cofiber} of $\operatorname{Fib}(f)\to X$ is computed by a pasted pullback square and is $\Omega Y$:
 $$
 \cdots\too
 \Omega X\too
@@ -186,7 +186,7 @@ X\xrightarrow{\;f\;}Y\too
 \Sigma X\too
 \Sigma Y\too\cdots,
 $$
-each stage being the fiber or cofiber of the preceding morphism [@nlab:fiber_sequence].
+each stage being the @{term:def:fiber-cofiber} or cofiber of the preceding @{term:def:cells/morphism} (see [@nlab:fiber_sequence]).
 
 ::: {.definition #def:homotopy-groups title="Homotopy groups of a pointed space" defines="homotopy group; pi-n-x-x|$\pi_n(X,x)$; omega-n-x-x|$\Omega^n_xX$; homotopy-groups|homotopy groups"}
 
@@ -196,6 +196,6 @@ $$
 \pi_n(X,x):=\pi_0\qty{\Omega^n_xX},
 $$
 where $\Omega^0_xX:=X$ and $\Omega^{n}_xX:=\Omega_x\Omega^{n-1}_xX$, each @{term:def:bicomplete-cat-infinity} taken at the basepoint supplied by the previous stage.
-For $n\geq1$ the composition of @{term:def:based-loop/loops} (@def:loops-suspension) makes $\pi_n(X,x)$ a @{term:def:group/group}, and for $n\geq2$ an abelian group.
-These are the groups appearing in the truncation conditions of @def:truncated and in the long @{term:def:exact-complex/exact} sequence of @{term:def:homotopy-groups/homotopy-groups}.
+For $n\geq1$ the composition of @{term:def:based-loop/loops} (@def:loops-suspension) makes $\pi_n(X,x)$ a @{term:def:group/group}, and for $n\geq2$ an abelian @{term:def:group/group}.
+These are the @{term:def:group/groups} appearing in the truncation conditions of @def:truncated and in the long @{term:def:exact-complex/exact} sequence of @{term:def:homotopy-groups/homotopy-groups}.
 :::
