@@ -48,10 +48,10 @@ Start with a smooth index-two Halphen surface $Y$ (@def:halphen-surface-index) a
    Marked @{term:def:halphen-surface-index/rational-elliptic-surfaces} of @{term:def:halphen-surface-index/index} at least $2$ depend on $9$ parameters; the additional parameter is the choice of the multiple @{term:def:base-scheme/fiber} (@def:multiple-fibre) [@MZ21, §1].
 
 2. A rational Weierstrass fibration $X\to\PP^1$ is defined by a pair of forms $(A,B)$, up to the action of $k^*\times\SL(V_1)$.
-   The point of the GIT quotient of [@Mir81, §4] represented by $(A,B)$ is [stable]{.other-sense} if and only if $X$ has a smooth generic @{term:def:base-scheme/fibre} and the associated [elliptic]{.other-sense} surface has only reduced @{term:def:base-scheme/fibres} (see [@Mir81, Thm. 6.2]).
+   The point of the GIT quotient of [@Mir81, §4] [represented]{.other-sense} by $(A,B)$ is [stable]{.other-sense} if and only if $X$ has a smooth generic @{term:def:base-scheme/fibre} and the associated [elliptic]{.other-sense} surface has only reduced @{term:def:base-scheme/fibres} (see [@Mir81, Thm. 6.2]).
    The [stable]{.other-sense} locus $W_1$ is a coarse moduli space for [stable]{.other-sense} rational Weierstrass fibrations, and the GIT quotient of [@Mir81, §4] is a compactification $\overline W_1$ of it [@Mir81, Thm. 7.2 and §7].
 
-3. Miranda--Zanardini construct a moduli space for the contracted marked pairs $(\bar Y,\theta)$ of @{term:def:halphen-surface-index/index} $2$ in @def:halphen-marked-res as a noncomplete toric variety of dimension $9$, the quotient of an affine toric variety by an action of $\mathbb G_m$. Their Theorem 2.3 gives a correspondence of geometric @{term:def:isomorphism-of-objects/isomorphism} classes with the specified $(4,3)$ branch curves, not a relative stack equivalence or a simultaneous resolution [@MZ21, Thm. 2.3].
+3. Miranda--Zanardini construct a moduli space for the contracted marked pairs $(\bar Y,\theta)$ of @{term:def:halphen-surface-index/index} $2$ in @def:halphen-marked-res as a noncomplete toric variety of dimension $9$, the quotient of an affine toric variety by an action of $\mathbb G_m$. Their Theorem 2.3 gives a correspondence of geometric @{term:def:isomorphism-of-objects/isomorphism} classes with the specified $(4,3)$ branch curves, not a relative stack @{term:def:equivalence-of-objects} or a simultaneous resolution [@MZ21, Thm. 2.3].
    It has compactifications that are @{term:def:complete-toric-variety/complete-toric-varieties}, the quotients of $\mathbb A^{12}$ by actions of $\mathbb G_m^3$ [@MZ21, Thm. 1.1].
 
 4. Let $V = H^0(\PP^2,\mathcal O_{\PP^2}(1))$.
@@ -90,7 +90,7 @@ Let $X$ be a complex @{term:def:k3-surface/k3-surface} with a nonsymplectic @{te
 
 1. If $S = \HalphenInvariants$, then $Y$ is a Halphen surface of @{term:def:halphen-surface-index/index} two (@def:halphen-surface-index), and the fixed locus $X^\iota$ is a smooth [elliptic]{.other-sense} @{term:def:base-scheme/fibre}. The quotient map is branched along the corresponding simple @{term:def:base-scheme/fibre} of $Y$ and is unramified over its unique @{term:def:multiple-fibre} (see [@AE22, Thm. 4.1(3)]).
 
-2. If $S = (10+k,\, 12-k,\, \delta)$ with $1\leq k\leq 9$, then $X$ has the genus-one fibration with an $I_{2k}$ @{term:def:base-scheme/fibre} described in [@AE22, §4C]; contracting the $(-1)$-curves in the special @{term:def:base-scheme/fibre} of $Y$ gives a rational index-two Halphen surface with an $I_k$ @{term:def:base-scheme/fibre}. The phrase "@{term:def:halphen-surface-index/index} $2$ Halphen @{term:def:k3-surface/k3-surface}" in that source refers to this K3 fibration.
+2. If $S = (10+k,\, 12-k,\, \delta)$ with $1\leq k\leq 9$, then $X$ has the genus-one fibration with an $I_{2k}$ @{term:def:base-scheme/fibre} described in [@AE22, §4C]; contracting the $(-1)$-curves in the special @{term:def:base-scheme/fibre} of $Y$ gives a rational index-two Halphen surface with an $I_k$ @{term:def:base-scheme/fibre}. The phrase "@{term:def:halphen-surface-index/index} $2$ Halphen @{term:def:k3-surface/k3-surface}" in that [source]{.other-sense} refers to this K3 fibration.
 :::
 
 ::: {.proof}
@@ -112,7 +112,7 @@ The remaining row is $n = 10$, the @{term:def:lattice/lattice} $(20,2,1)$.
 
 ::: {#qst:halphen-index-2-period-domains .question title="Period domains and KSBA compactifications for $M_{H,2,k}$"}
 
-Construct the moduli spaces $M_{H,2,k}$ of the Halphen surface problem $\mathcal H_{2,k}$, compare them with the @{term:def:hsd-period-domain/period} spaces furnished by the K3 construction, and construct stable-pair compactifications whose normalizations admit a semitoroidal description. Specify the pair divisor and the data on which it depends; compare every enhancement with $\mathcal H_{2,k}$ after forgetting it. The full target includes the geometric Coble--Halphen correspondence, the Baily--Borel boundary and incidence, and the dlt and integral-affine descriptions of all @{term:def:ksba-compactification/stable} limits. The obstruction below excludes a functorial big divisor on the indicated unmarked locus, so a compactification of an enhanced problem must come with its actual comparison to this target.
+Construct the moduli spaces $M_{H,2,k}$ of the Halphen surface problem $\mathcal H_{2,k}$, compare them with the @{term:def:hsd-period-domain/period} spaces furnished by the K3 construction, and construct stable-pair compactifications whose normalizations admit a semitoroidal description. Specify the pair divisor and the data on which it depends; compare every enhancement with $\mathcal H_{2,k}$ after forgetting it. The full @{term:def:codomain-of-a-map/target} includes the geometric Coble--Halphen correspondence, the Baily--Borel boundary and incidence, and the dlt and integral-affine descriptions of all @{term:def:ksba-compactification/stable} limits. The obstruction below excludes a functorial big divisor on the indicated unmarked locus, so a compactification of an enhanced problem must come with its actual [comparison]{.other-sense} to this @{term:def:codomain-of-a-map/target}.
 :::
 
 ::: {.question #qst:halphen-family-period-comparison title="Halphen surfaces, branch fibres, K3 covers, and Coble quotients"}
@@ -128,7 +128,7 @@ $$
 $$
 and the quotient-and-contraction correspondence with @{term:def:terminal-coble-surface/terminal} Coble families. Compare these family constructions with the branched covers of [@Kim20, §3.1] and the quotients and contractions of [@AE22, §4C]. Determine the extra choices, inertia, and @{term:def:base-scheme/geometric-fibres} of each map, including multiple eligible @{term:def:base-scheme/fibres}, bisections, contractions, square-root data, and simultaneous resolutions. Establish the branch construction and existence of simultaneous resolutions over a given @{term:def:base-scheme/base}, and their behavior under @{term:def:base-scheme/base-change}. Determine the locus on which the @{term:def:period-map/period} has each proposed @{term:def:lattice/lattice} type. For $k=8$, determine which objects yield each of the two coparities in @tbl-coble-lattices and compare the two loci.
 
-For each selected lattice-polarized component of $\mathcal K_{H,2,k}$, determine the open @{term:def:hsd-period-domain/period-domain}, universal monodromy, @{term:def:arithmetic-group}, and exact Torelli statement, distinguishing the cover from its Halphen quotient. Compare the @{term:def:codomain-of-a-map/image} and any normalization with the coarse space $M_{H,2,k}$ when it exists. Compare also the smooth bisection-marked pairs $(Y,\theta)$ with the contracted marked moduli space of @prop:known-halphen-moduli(3), by relative contraction and simultaneous resolution, and with the plane-pencil GIT space of item (4). Their retained data differ from those of $\mathcal H_{2,k}$.
+For each selected lattice-polarized component of $\mathcal K_{H,2,k}$, determine the open @{term:def:hsd-period-domain/period-domain}, universal monodromy, @{term:def:arithmetic-group}, and [exact]{.other-sense} Torelli statement, distinguishing the cover from its Halphen quotient. Compare the @{term:def:codomain-of-a-map/image} and any normalization with the coarse space $M_{H,2,k}$ when it exists. Compare also the smooth bisection-marked pairs $(Y,\theta)$ with the contracted marked moduli space of @prop:known-halphen-moduli(3), by relative contraction and simultaneous resolution, and with the plane-pencil GIT space of item (4). Their retained data differ from those of $\mathcal H_{2,k}$.
 :::
 
 ::: {.question #qst:halphen-cusps-and-stable-models title="Cusp incidence and the geometric compactification theorem"}
@@ -138,7 +138,7 @@ Research: [research#874](https://github.com/dzackgarza/research/issues/874), [re
 
 After @qst:halphen-family-period-comparison fixes the moduli problem and its @{term:def:group/group}, classify @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines, planes, and flags in its @{term:def:period-map/period} @{term:def:lattice/lattice}, with integral representatives, @{term:def:group-orbit/stabilizers}, and all boundary incidences. For every line $I$, compute $I^\perp/I$ and the appropriate @{term:def:reflection-in-a-vector/reflection} chamber or @{term:def:semitoroidal-compactification/semifan}.
 
-Construct an effective relative pair divisor on the specified polarized or marked family, establish the hypotheses for recognizability on its K3 cover, and determine its descent to the Halphen model. Use the integral-affine, Symington-surgery, Kulikov, and dlt constructions of [@AE22, §§6--8] to compute @{term:def:ksba-compactification/stable} limits and the regions of monodromy invariants with constant @{term:def:ksba-compactification/stable} combinatorial type. Prove the claimed normalized KSBA/semitoroidal comparison, including compatibility at one-dimensional cusps, and compare it with the existing toric and plane-pencil compactifications.
+Construct an effective relative pair divisor on the specified polarized or marked family, establish the hypotheses for recognizability on its K3 cover, and determine its descent to the Halphen model. Use the integral-affine, Symington-surgery, Kulikov, and dlt constructions of [@AE22, §§6--8] to compute @{term:def:ksba-compactification/stable} limits and the regions of monodromy invariants with constant @{term:def:ksba-compactification/stable} combinatorial type. Prove the claimed normalized KSBA/semitoroidal [comparison]{.other-sense}, including compatibility at one-dimensional cusps, and compare it with the existing toric and plane-pencil compactifications.
 :::
 
 ::: {#qst:halphen-multiple-fiber-divisor .question title="A divisor constructed from the multiple fiber"}
@@ -177,7 +177,7 @@ $J=\operatorname{Pic}^0_{C/K}$. If $J(K)$ has positive @{term:def:rank-of-free-m
 3. The same statements hold after marking any finite collection of
    @{term:def:base-scheme/fibers}, including the multiple @{term:def:base-scheme/fiber}, and their components.
    They also hold for a functorial @{term:def:numerical-polarization/polarization} on a finite
-   representable marking cover of the unmarked moduli stack.
+   @{term:def:representable-morphism/representable} marking cover of the unmarked moduli stack.
 :::
 
 ::: {.proof}
@@ -202,7 +202,7 @@ Its @{term:def:degree-of-finite-morphism/degree} is $d=\sum_i d_i=D\cdot F$. @{t
 $P_i-na$, so the difference of the two divisor classes corresponds
 to $-dna$ in the degree-zero Picard @{term:def:group/group}, by the degree-and-sum
 criterion [@Sil09, III, Cor. 3.5, p. 63]. Thus $dna=0$, forcing
-$d=0$. On the rational surface, numerical equivalence of integral
+$d=0$. On the rational surface, numerical [equivalence]{.other-sense} of integral
 divisor classes is equality in the Picard @{term:def:group/group}: the total-transform
 @{term:def:based-module} for the blowup of the nine basepoints has intersection form
 $\operatorname{diag}(1,-1^9)$. Clearing denominators proves the
@@ -212,7 +212,7 @@ generic @{term:def:base-scheme/fiber} by the birational-map argument above.
 All translations fix the @{term:def:base-scheme/base} pointwise. The induced permutation of
 the finite sets of marked @{term:def:base-scheme/fiber} components has finite order, so a
 positive power of $t_a$ @{term:def:group-orbit/preserves} all the markings and is still
-nontorsion. For a finite representable cover of the stack, the
+nontorsion. For a finite @{term:def:representable-morphism/representable} cover of the stack, the
 automorphisms of an object act on the finite set of geometric
 points of the @{term:def:base-scheme/fiber} of the cover. The @{term:def:codomain-of-a-map/image} of the @{term:def:group-orbit/stabilizer} of a
 lift is the @{term:def:group-orbit/stabilizer} of its @{term:def:injective-map/fiber} point and has finite @{term:def:index}.
@@ -257,10 +257,10 @@ nontorsion, and the translation by its @{term:def:base-scheme/base-change} exten
 the @{term:def:relatively-minimal-fibration/relatively-minimal} @{term:def:regular-scheme/regular} model. Uniqueness of the [minimal]{.other-sense}
 @{term:def:regular-scheme/regular} model for a smooth curve of genus one gives this
 extension [@Liu10, Theorem 9.3.21 and Corollary 9.3.24]. On the generic @{term:def:base-scheme/fiber} the translation
-commutes with the deck action because it is defined over $K$;
+@{term:def:commutative-diagram/commutes} with the deck action because it is defined over $K$;
 hence their extensions commute. The degree-and-sum argument of
 @prop:halphen-translation-polarization-obstruction applies to
-the base-changed generic @{term:def:base-scheme/fiber}. Numerical and linear equivalence
+the base-changed generic @{term:def:base-scheme/fiber}. Numerical and linear [equivalence]{.other-sense}
 agree for integral line bundles on a @{term:def:k3-surface/k3-surface}: if a numerically
 trivial line bundle is not trivial, neither it nor its inverse
 can have a nonzero section (an effective nonzero divisor has
@@ -291,11 +291,11 @@ $T=S^{\perp\lkt}$ for a chosen @{term:def:primitive-embedding}.
 Here $\rank S=10$, so the K3 @{term:def:hsd-period-domain/period-domain} has dimension $20-\rank S=10$ by @prop:type-iv-dimension. The space of smooth marked pairs $(Y,\theta)$ in @prop:known-halphen-moduli(3) has dimension nine. The cover construction of @prop:halphen-k3-lattices(1) retains a smooth branch @{term:def:base-scheme/fibre}. The maps forgetting this @{term:def:base-scheme/fibre} and the bisection belong to @qst:halphen-family-period-comparison, with $k=0$ on the cover side.
 :::
 
-1. Identify the family problem parametrized by the chosen component of $\mathcal K_{H,2,0}$ and its relation to $\mathcal H_2$, including the branch @{term:def:base-scheme/fibre} and the comparison with the smooth marked pairs of @def:halphen-marked-res.
+1. Identify the family problem parametrized by the chosen component of $\mathcal K_{H,2,0}$ and its relation to $\mathcal H_2$, including the branch @{term:def:base-scheme/fibre} and the [comparison]{.other-sense} with the smooth marked pairs of @def:halphen-marked-res.
 2. Determine its universal monodromy and @{term:def:period-map/period} open set. Only then specify $F_S=\bD(T)/\Gamma$ and distinguish the @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient from that open moduli space.
 3. Classify $\Gamma$-orbits of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines, planes, and flags, determine every @{term:def:group-orbit/stabilizer} and incidence, and compute $I^\perp/I$ and its @{term:def:reflection-in-a-vector/reflection} decomposition at each zero-cusp.
 4. Construct the polarizing pair data on the chosen family problem and resolve @qst:halphen-multiple-fiber-divisor with the scope of the translation obstruction stated above.
 5. Construct the @{term:def:dlt-model/dlt-models} and polarized integral-affine structures and determine all @{term:def:ksba-compactification/stable} limits using [@AE22, §§6--8].
-6. Prove the normalized KSBA/semitoroidal comparison and its compatibility with the forgetful and Coble--Halphen maps, as required in @qst:halphen-cusps-and-stable-models.
+6. Prove the normalized KSBA/semitoroidal [comparison]{.other-sense} and its compatibility with the forgetful and Coble--Halphen maps, as required in @qst:halphen-cusps-and-stable-models.
 
 Related: [Coble families research program](#sec-coble-families-research-program), [nodal Enriques moduli program](#sec-nodal-enriques-moduli-program), [computational toolchain and recipe](#sec-computational-toolchain-and-recipe).

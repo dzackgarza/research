@@ -8,9 +8,9 @@ The map $f$ is @{term:def:injective-map/injective} if $f(a_1)\neq f(a_2)$ whenev
 The @{term:def:injective-map/injective-maps} are exactly the monomorphisms of $\mathbf{Set}$ [@Rie16, Example 1.2.8].
 :::
 
-::: {.definition #def:codomain-of-a-map title="Domain, codomain and image of a map" defines="codomain of a map; codomain; domain of a map; source|source; target|target; domain; image; images; domains; initial-image|Image; initial-images|Images"}
+::: {.definition #def:codomain-of-a-map title="Domain, codomain and image of a map" defines="codomain of a map; codomain; domain of a map; source|source; target|target; domain; image; images; domains; initial-image|Image; initial-images|Images; targets; sources; initial-target|Target; initial-source|Source"}
 
-A map $f\colon A\to B$ has a @{term:def:codomain-of-a-map/domain} $A$ and a @{term:def:codomain-of-a-map/codomain} $B$, both specified as part of the data of $f$ [@Rie16, Definition 1.1.1; @DF04, §0.1].
+A map $f\colon A\to B$ has a @{term:def:codomain-of-a-map/domain} $A$ and a @{term:def:codomain-of-a-map/codomain} $B$, also called its @{term:def:codomain-of-a-map/source} and @{term:def:codomain-of-a-map/target}. Both are part of the data of $f$ [@Rie16, Definition 1.1.1; @DF04, §0.1].
 The @{term:def:codomain-of-a-map/image} of $f$ is the subset $f(A)=\{b\in B\mid b=f(a)\text{ for some }a\in A\}$ of the @{term:def:codomain-of-a-map/codomain} (see [@DF04, §0.1]).
 Whether $f$ is surjective depends on the @{term:def:codomain-of-a-map/codomain}: $f$ is surjective when $f(A)=B$ [@DF04, §0.1].
 :::
@@ -43,15 +43,37 @@ The action on the power set sends $B\subseteq A$ to $gB=\{g\cdot b\mid b\in B\}$
 An action of $G$ on $A$ (@def:group-orbit) is @{term:def:free-group-action/free} if every @{term:def:group-orbit/stabilizer} is trivial [@Rie16, Example 2.3.6], that is, if $g\cdot a=a$ for some $a\in A$ implies $g=1$.
 :::
 
-::: {.definition #def:permutation-representation title="Permutation representations" defines="permutation representation of a group; permutation representation"}
+::: {.definition #def:permutation-representation title="Permutation representations" defines="permutation representation of a group; permutation representation; representation; faithful; representations"}
 
 The action of $G$ on $A$ (@def:group-orbit) defines a homomorphism from $G$ to the [symmetric]{.other-sense} @{term:def:group/group} $S_A$ of $A$, the @{term:def:permutation-representation/permutation-representation} associated to the action.
 Conversely, a homomorphism $\varphi\colon G\to S_A$ defines the action $g\cdot a=\varphi(g)(a)$, and the two constructions are inverse bijections between actions of $G$ on $A$ and homomorphisms $G\to S_A$ [@DF04, §1.7].
+
+More generally a @{term:def:permutation-representation/representation} of $G$ on an object $X$ is a homomorphism $G\to\Aut(X)$. This gives a @{term:def:permutation-representation/permutation-representation} for sets and a linear @{term:def:permutation-representation/representation} for modules. It is @{term:def:permutation-representation/faithful} when the only element acting as the identity is $1$ (see [@DF04, §4.1]).
 :::
 
-::: {.definition #def:commutative-diagram title="Commutative diagrams" defines="commutative diagram; commutes; commutative-diagrams|commutative diagrams"}
+::: {.definition #def:faithful-functor title="Faithful and fully faithful functors" defines="faithful functor; faithful; fully faithful"}
 
-A diagram (@def:diagram) presented as a @{term:def:free-category} of @{term:def:cells/morphisms} in a category @{term:def:commutative-diagram/commutes} if any two paths (@def:path-connectedness) of composable arrows in the graph with the same source (@def:globular-boundary) and the same target (@def:globular-boundary) have the same composite; the diagram is then a @{term:def:commutative-diagram}, as in [@Rie16, §1.6].
+An [ordinary]{.other-sense} functor $F\colon C\to D$ is a @{term:def:faithful-functor} if
+$$
+\Hom_C(x,y)\longrightarrow\Hom_D(Fx,Fy)
+$$
+is @{term:def:injective-map/injective} for every $x,y$. The functor is full if these maps are surjective, and @{term:def:faithful-functor/fully-faithful} if they are bijections [@Rie16, Definition 1.5.7]. For $(\infty,1)$-categories, full faithfulness means that the maps of mapping spaces are @{term:def:equivalence-of-objects/equivalences}.
+:::
+
+::: {.definition #def:adjunction title="Adjoint functors" defines="adjunction; left adjoint; right adjoint; adjoint; adjunctions; right adjoints; adjoints"}
+
+For functors $F\colon C\to D$ and $G\colon D\to C$, an @{term:def:adjunction} $F\dashv G$ is a natural @{term:def:equivalence-of-objects}
+$$
+\operatorname{Map}_D(Fx,y)\simeq\operatorname{Map}_C(x,Gy)
+$$
+in $x\in C$ and $y\in D$. We call $F$ the @{term:def:adjunction/left-adjoint} and $G$ the @{term:def:adjunction/right-adjoint}. For [ordinary]{.other-sense} categories this is a family of natural bijections of hom-sets [@Rie16, Definition 4.1.1].
+:::
+
+::: {.definition #def:commutative-diagram title="Commutative diagrams" defines="commutative diagram; commutes; commutative; commutative-diagrams|commutative diagrams"}
+
+A diagram (@def:diagram) presented as a @{term:def:free-category} of @{term:def:cells/morphisms} in a category @{term:def:commutative-diagram/commutes} if any two paths (@def:free-category) of composable arrows in the graph with the same @{term:def:globular-boundary} and the same @{term:def:globular-boundary/target} have the same composite; the diagram is then a @{term:def:commutative-diagram}, as in [@Rie16, §1.6].
+
+For @{term:def:cells/morphisms} $f\colon X\to Y$, $u\colon X\to X$ and $v\colon Y\to Y$, we say that $f$ @{term:def:commutative-diagram/commutes} with the given endomorphisms when $fu=vf$. In particular, two endomorphisms $f,u$ of the same object commute if $fu=uf$.
 :::
 
 ::: {.definition #def:diagonal-morphism title="The diagonal morphism" defines="diagonal morphism; diagonal map; diagonal-maps|diagonal maps"}
@@ -132,11 +154,11 @@ A representative $m\colon X\to Y$ of a @{term:def:subobject-relation} is a subte
 For each $t\colon T\to Y$, two maps from $t$ to $m$ are maps $u,v$ satisfying $mu=t=mv$. Thus there is at most one such map from each object of the slice exactly when $m$ is monic. For the @{term:def:pullback-square}, monicity of $m$ implies equality of its projections, which makes the diagonal and either projection inverse by the @{term:def:pullback-square} property. Conversely, if the diagonal is an @{term:def:isomorphism-of-objects/isomorphism} then the projections agree, so every pair $u,v$ with $mu=mv$ factors through equal projections and $u=v$.
 :::
 
-In [ordinary]{.other-sense} $\mathbf{Cat}$, a monic functor is injective on objects and faithful: cancellation against functors out of the @{term:def:terminal-category} tests injectivity, and cancellation against functors out of the walking arrow tests faithfulness. Conversely these two properties imply cancellation of arbitrary functors. In $\operatorname{Cat}_{\infty,\infty}$ the condition is the diagonal equivalence; the corresponding full equivalences between [image]{.other-sense} objects must be present.
+In [ordinary]{.other-sense} $\mathbf{Cat}$, a monic functor is @{term:def:injective-map/injective} on objects and @{term:def:faithful-functor/faithful}: cancellation against functors out of the @{term:def:terminal-category} tests injectivity, and cancellation against functors out of the walking arrow tests faithfulness. Conversely these two properties imply cancellation of arbitrary functors. In $\operatorname{Cat}_{\infty,\infty}$ the condition is the diagonal @{term:def:equivalence-of-objects}; the corresponding full @{term:def:equivalence-of-objects/equivalences} between [image]{.other-sense} objects must be present.
 
 ::: {.definition #def:subcategory title="Full subcategories" defines="full subcategory; full-subcategories|full subcategories"}
 
-A @{term:def:subcategory} $\mcd\iscontainedin\mcc$ is a subcategory whose inclusion is fully faithful: a collection of objects of $\mcc$ with mapping spaces inherited from $\mcc$,
+A @{term:def:subcategory} $\mcd\iscontainedin\mcc$ is a subcategory whose inclusion is @{term:def:faithful-functor/fully-faithful}: a collection of objects of $\mcc$ with mapping spaces inherited from $\mcc$,
 $$
 \operatorname{Map}_{\mcd}(x,y)\simeq\operatorname{Map}_{\mcc}(x,y).
 $$
@@ -145,17 +167,17 @@ $$
 ::: {.definition #def:replete-subcategory title="Replete subcategories" defines="replete subcategory; replete; essential image; essential images"}
 A @{term:def:subcategory} is @{term:def:replete-subcategory/replete} if every object of $\mcc$ equivalent to an object of $\mcd$ also belongs to $\mcd$.
 The objects of $\mcc$ satisfying an isomorphism-invariant condition span a @{term:def:subcategory} that is @{term:def:replete-subcategory/replete} (see [@The25, Tag 001D; @nlab:replete_subcategory]).
-The @{term:def:replete-subcategory/essential-image} of a functor $F\colon\mcd\to\mcc$ is the @{term:def:subcategory} on the objects equivalent to some $F(d)$. It is @{term:def:replete-subcategory/replete} by transitivity of equivalence.
+The @{term:def:replete-subcategory/essential-image} of a functor $F\colon\mcd\to\mcc$ is the @{term:def:subcategory} on the objects equivalent to some $F(d)$. It is @{term:def:replete-subcategory/replete} by transitivity of @{term:def:equivalence-of-objects}.
 :::
 
 ::: {.definition #def:concrete-category title="Concrete categories" defines="concrete category; underlying set; underlying-sets|underlying sets"}
 
-A @{term:def:concrete-category} is a category $C$ equipped with a faithful functor $U\colon C\to\mathbf{Set}$.
+A @{term:def:concrete-category} is a category $C$ equipped with a @{term:def:faithful-functor} $U\colon C\to\mathbf{Set}$.
 The set $U(X)$ is the @{term:def:concrete-category/underlying-set} of $X$.
 :::
 
-For a @{term:def:concrete-category}, a @{term:def:cells/morphism} whose underlying function is injective is monic, and one whose underlying function is surjective is epic.
-When $U$ is corepresented by an object $P$ as in @def:element-functor, $U(f)=\Hom_C(P,f)$ and $f$ is monic exactly when $U(f)$ is injective: one direction applies the definition of a monomorphism to $P$, the other uses faithfulness.
+For a @{term:def:concrete-category}, a @{term:def:cells/morphism} whose underlying function is @{term:def:injective-map/injective} is monic, and one whose underlying function is surjective is epic.
+When $U$ is corepresented by an object $P$ as in @def:element-functor, $U(f)=\Hom_C(P,f)$ and $f$ is monic exactly when $U(f)$ is @{term:def:injective-map/injective}: one direction applies the definition of a monomorphism to $P$, the other uses faithfulness.
 The corresponding claim for epimorphisms fails: the inclusion $\bZ\hookrightarrow\bQ$ is monic and epic in $\mathbf{Ring}$, and it is neither surjective nor @{term:def:equivalence-of-categories/invertible} (see [@Rie16, Example 1.2.10]).
 
 ## Comma categories and universal arrows {#sec-comma}
@@ -172,7 +194,7 @@ The two projections send $\langle e,d,f\rangle$ to $e$ and to $d$ [@Mac98, §II.
 Taking $T$ or $S$ to be a functor $\mathbf 1\to\mcc$, that is an object of $\mcc$, gives the coslice $(b\downarrow S)$ and the slice $(T\downarrow a)$; taking both to be $\id_{\mcc}$ gives the arrow category $(\mcc\downarrow\mcc)$, whose objects are the @{term:def:cells/morphisms} of $\mcc$; taking both to be objects $a,b$ gives the discrete category $\Hom_{\mcc}(b,a)$.
 :::
 
-For a $1$-category $C$, the arrow category is also $[[1],C]$, and evaluation at the source and target gives a functor to $C\times C$.
+For a $1$-category $C$, the arrow category is also $[[1],C]$, and [evaluation]{.other-sense} at the @{term:def:globular-boundary} and @{term:def:globular-boundary/target} gives a functor to $C\times C$.
 
 ::: {.definition #def:universal-arrow title="Universal arrows" defines="universal from $c$ to $S$; couniversal-from-s-to-c|couniversal from $S$ to $c$"}
 
@@ -245,25 +267,32 @@ The object $\operatorname{Im}(f)$ is the @{term:def:codomain-of-a-map/domain} of
 This is [@Mac98, §VIII.3, Proposition 1].
 :::
 
+::: {.definition #def:exact-pair title="Exactness of a sequence" defines="exact sequence; exact; short exact sequence; left exact; right exact; short-exact-sequences|short exact sequences; exact sequences"}
+
+In an @{term:def:abelian-category}, $A\xrightarrow{f}B\xrightarrow{g}C$ is @{term:def:exact-pair/exact} at $B$ when $gf=0$ and the monomorphisms $\operatorname{Im}(f)\to B$ and $\ker(g)\to B$ represent the same @{term:def:subobject-relation} of $B$. An @{term:def:exact-pair} has this property at each term between two arrows. If $0\to A\xrightarrow{f}B\xrightarrow{g}C\to0$ is @{term:def:exact-pair/exact}, we call it a @{term:def:exact-pair/short-exact-sequence}. For modules these conditions say that $f$ is @{term:def:injective-map/injective}, $g$ is surjective and $f(A)=\ker(g)$ [@DF04, §10.5].
+
+A sequence $A\to B\to C$ is @{term:def:exact-pair/left-exact} if prefixing $0\to A$ gives an @{term:def:exact-pair}. It is @{term:def:exact-pair/right-exact} if appending $C\to0$ does so. An additive functor is @{term:def:exact-pair/left-exact}, @{term:def:exact-pair/right-exact} or @{term:def:exact-pair/exact} if it sends every @{term:def:exact-pair/short-exact-sequence} to a sequence with the corresponding exactness, retaining respectively the first zero, the last zero or both.
+
+For @{term:def:group/groups} we use $1$ for the trivial @{term:def:group/group} and impose $\operatorname{im}(f)=\ker(g)$ at each intermediate term. The same definition works for pointed sets by taking $\ker(g)$ to be the preimage of the @{term:def:base-point-linear-system/base-point}.
+:::
+
 ::: {.theorem #thm:diagram-lemmas title="Diagram lemmas"}
 
 Let $\mca$ be abelian.
-For a @{term:def:cells/morphism} $\langle f,g,h\rangle$ of @{term:def:exact-complex/short-exact-sequences}: if $f$ and $h$ are monic then $g$ is monic, and if $f$ and $h$ are epic then $g$ is epic (short five lemma); there is a connecting @{term:def:cells/morphism} $\delta\colon\ker h\to\coker f$ making
+For a @{term:def:cells/morphism} $\langle f,g,h\rangle$ of @{term:def:exact-pair/short-exact-sequences}: if $f$ and $h$ are monic then $g$ is monic, and if $f$ and $h$ are epic then $g$ is epic (short five lemma); there is a connecting @{term:def:cells/morphism} $\delta\colon\ker h\to\coker f$ making
 $$
 \ker f\to\ker g\to\ker h
 \xrightarrow{\;\delta\;}
 \coker f\to\coker g\to\coker h
 $$
-@{term:def:exact-complex/exact} (snake lemma).
-In a @{term:def:operation-axioms/commutative} diagram with exact rows and five vertical @{term:def:cells/morphisms}, if the four outer ones are @{term:def:isomorphism-of-objects/isomorphisms} then so is the middle one (five lemma) [@Mac98, §VIII.4, Lemmas 1, 4, and 5].
+@{term:def:exact-pair/exact} (snake lemma).
+In a @{term:def:commutative-diagram} with @{term:def:exact-pair/exact} rows and five vertical @{term:def:cells/morphisms}, if the four outer ones are @{term:def:isomorphism-of-objects/isomorphisms} then so is the middle one (five lemma) [@Mac98, §VIII.4, Lemmas 1, 4, and 5].
 :::
 
 ::: {.proof}
 
 This is [@Mac98, §VIII.4, Lemmas 1, 4 and 5].
 :::
-
-Exactness is a property of a composable pair: $a\xrightarrow{f}b\xrightarrow{g}c$ with $gf=0$ is exact at $b$ when the monomorphism $\operatorname{Im}(f)\to b$ and the @{term:def:kernel-cokernel} of $g$ represent the same @{term:def:subobject-relation} of $b$ (@def:subobject-relation).
 
 ## Endomorphisms and automorphisms {#sec-endomorphisms}
 
@@ -280,9 +309,9 @@ The arity-$1$ term of the endomorphism operad of @sec-operations is this @{term:
 ## Pseudo-pullbacks {#sec-pullback-cat}
 
 Given functors $F\colon A\to C$ and $G\colon B\to C$, their pseudo-pullback has objects $(a,b,\alpha)$ with $\alpha\colon F(a)\isoto G(b)$ and the evident compatible @{term:def:cells/morphisms}.
-It is the 2-categorical @{term:def:pullback-square} up to equivalence [@nlab:2-pullback].
+It is the 2-categorical @{term:def:pullback-square} up to @{term:def:equivalence-of-objects} (see [@nlab:2-pullback]).
 
-If one leg is an isofibration, its strict @{term:def:pullback-square} presents the pseudo-pullback up to equivalence.
+If one leg is an isofibration, its strict @{term:def:pullback-square} presents the pseudo-pullback up to @{term:def:equivalence-of-objects}.
 A @{term:def:replete-subcategory/replete} full inclusion is an isofibration [@nlab:isofibration].
 Thus strict @{term:def:pullback-square/pullbacks} suffice for @{term:def:replete-subcategory/replete} @{term:def:subcategory/full-subcategories}, while forgetful functors from @{term:def:chosen-structure/chosen-structures} generally require pseudo-pullbacks.
 
@@ -290,7 +319,7 @@ Thus strict @{term:def:pullback-square/pullbacks} suffice for @{term:def:replete
 
 The functor $\pi_0\colon\mcs\to\mathbf{Set}$ sends a space to its set of components.
 It does not preserve arbitrary homotopy @{term:def:pullback-square/pullbacks}.
-For a @{term:def:fiber-sequence} $F\to E\to B$, the associated exact sequence of pointed sets contains
+For a @{term:def:fiber-sequence} $F\to E\to B$, the associated @{term:def:exact-pair} of pointed sets contains
 $$
 \pi_1(B,b)\too\pi_0(F)\too\pi_0(E)
 \too\pi_0(B).
@@ -311,15 +340,15 @@ $$
 \theta^u_T\colon\Hom_C(T,X)\too F(T),\qquad f\longmapsto F(f)(u)
 $$
 are bijections for every $T\in C$; equivalently, $\theta^u\colon\Hom_C(-,X)\isoto F$ is a natural @{term:def:isomorphism-of-objects/isomorphism}.
-The element $u$ is the @{term:def:representable-presheaf/universal-element} of the representation.
-The presheaf $F$ is @{term:def:representable-presheaf/representable} if it admits a representation.
+The element $u$ is the @{term:def:representable-presheaf/universal-element} of the @{term:def:representable-presheaf}.
+The presheaf $F$ is @{term:def:representable-presheaf/representable} if it admits a @{term:def:representable-presheaf}.
 The [dual]{.other-sense} convention applies to corepresentable covariant functors.
 :::
 
 ::: {.theorem #thm:yoneda title="The Yoneda lemma"}
 
 Let $C$ be locally small, $F\colon C\to\mathbf{Set}$ a functor, and $c\in C$.
-Evaluation of a natural transformation at $\id_c$ is a bijection
+[Evaluation]{.other-sense} of a natural transformation at $\id_c$ is a bijection
 $$
 \operatorname{Nat}\qty{\Hom_C(c,-),\,F}
 \;\cong\;
@@ -334,7 +363,7 @@ C\hookrightarrow\mathbf{Set}^{C^{\opop}},
 \qquad
 C^{\opop}\hookrightarrow\mathbf{Set}^{C}
 $$
-are fully faithful: natural transformations between @{term:def:classifying-object/represented-functors} correspond to @{term:def:cells/morphisms} between the representing objects [@Rie16, Corollary 2.2.8].
+are @{term:def:faithful-functor/fully-faithful}: natural transformations between @{term:def:classifying-object/represented-functors} correspond to @{term:def:cells/morphisms} between the representing objects [@Rie16, Corollary 2.2.8].
 :::
 
 ::: {.proof}
@@ -438,6 +467,11 @@ Thus the @{term:def:scheme-as-lrs/zariski-atlas} of @def:scheme-as-lrs is equiva
 Hausdorffness and second countability do not follow from this atlas condition: the line with two origins, obtained by gluing two copies of $M_1$ along $\bR\setminus\{0\}$, admits such an atlas but its two origins have no disjoint neighborhoods.
 An uncountable disjoint union of copies of $M_1$ is Hausdorff and admits such an atlas, but a countable @{term:def:based-module} cannot meet every nonempty open component with a @{term:def:based-module} element contained in that component.
 
+::: {.definition #def:representable-morphism title="Representable morphisms of stacks" defines="representable morphism; representable; initial-representable|Representable"}
+
+A @{term:def:cells/morphism} of stacks $\mathcal X\to\mathcal Y$ is @{term:def:representable-morphism/representable} by spaces of a specified kind if for each test space $T$ and object $T\to\mathcal Y$, the $2$-fibre product $T\times_{\mathcal Y}\mathcal X$ is equivalent over $T$ to such a space. For algebraic stacks, $T$ ranges over @{term:def:scheme-as-lrs/schemes} and the spaces are algebraic spaces unless @{term:def:scheme-as-lrs/schemes} are specified [@stacks-04SX]. For topological stacks both are topological spaces [@Noo05, Definition 4.2]. The analytic version uses analytic spaces.
+:::
+
 ::: {.definition #def:grothendieck-topology-generalization title="Generalization by Grothendieck topology" defines="admissible morphism; mca--atlas|$\mca$-atlas"}
 
 Fix a category $\mcc$ of locally ringed spaces, a class $\mcl$ of local models, and a class $\mca$ of admissible morphisms.
@@ -454,13 +488,13 @@ The @{term:def:scheme-as-lrs/scheme}, algebraic-space and stack atlas conditions
 | Geometric object | Ambient category | Diagonal | Atlas |
 | --- | --- | --- | --- |
 | @{term:def:scheme-as-lrs/initial-scheme} | Locally ringed spaces | — | @{term:def:scheme-as-lrs/zariski-atlas} by affine @{term:def:scheme-as-lrs/schemes} |
-| Algebraic space over $S$ | fppf sheaves of sets on $\mathrm{Sch}/S$ | Representable by @{term:def:scheme-as-lrs/schemes} | Representable, surjective étale map from a @{term:def:scheme-as-lrs/scheme} |
-| Deligne–Mumford stack over $S$ | fppf stacks in groupoids on $\mathrm{Sch}/S$ | Representable by algebraic spaces | Representable by algebraic spaces, surjective étale map from a @{term:def:scheme-as-lrs/scheme} |
-| Algebraic (Artin) stack over $S$ | fppf stacks in groupoids on $\mathrm{Sch}/S$ | Representable by algebraic spaces | Representable by algebraic spaces, surjective smooth map from a @{term:def:scheme-as-lrs/scheme} |
+| Algebraic space over $S$ | fppf sheaves of sets on $\mathrm{Sch}/S$ | @{term:def:representable-morphism/initial-representable} by @{term:def:scheme-as-lrs/schemes} | @{term:def:representable-morphism/initial-representable}, surjective étale map from a @{term:def:scheme-as-lrs/scheme} |
+| Deligne–Mumford stack over $S$ | fppf stacks in groupoids on $\mathrm{Sch}/S$ | @{term:def:representable-morphism/initial-representable} by algebraic spaces | @{term:def:representable-morphism/initial-representable} by algebraic spaces, surjective étale map from a @{term:def:scheme-as-lrs/scheme} |
+| Algebraic (Artin) stack over $S$ | fppf stacks in groupoids on $\mathrm{Sch}/S$ | @{term:def:representable-morphism/initial-representable} by algebraic spaces | @{term:def:representable-morphism/initial-representable} by algebraic spaces, surjective smooth map from a @{term:def:scheme-as-lrs/scheme} |
 
 The last three rows use the definitions in [@stacks-025X; @stacks-03YO; @stacks-026O].
-Representability of a diagonal is tested by @{term:def:pullback-square} along maps from @{term:def:scheme-as-lrs/schemes} into its target; the stated properties of atlas @{term:def:cells/morphisms} are tested after @{term:def:pullback-square/base-change} by @{term:def:scheme-as-lrs/schemes}.
-An fpqc sheaf, by contrast, means a sheaf on the fpqc site, whose coverings include single faithfully [flat]{.other-sense} quasi-compact @{term:def:cells/morphisms} (see [@stacks-022B]); the sheaf condition does not impose an atlas or a representable diagonal.
+Representability of a diagonal is tested by @{term:def:pullback-square} along maps from @{term:def:scheme-as-lrs/schemes} into its @{term:def:globular-boundary/target}; the stated properties of atlas @{term:def:cells/morphisms} are tested after @{term:def:pullback-square/base-change} by @{term:def:scheme-as-lrs/schemes}.
+An fpqc sheaf, by contrast, means a sheaf on the fpqc site, whose coverings include single faithfully [flat]{.other-sense} quasi-compact @{term:def:cells/morphisms} (see [@stacks-022B]); the sheaf condition does not impose an atlas or a @{term:def:representable-morphism/representable} diagonal.
 
 ::: {.proposition #prop:etale-equivalence-relation-atlas title="Reconstruction of algebraic spaces"}
 
@@ -468,7 +502,7 @@ For an algebraic space $X$ over $S$ with surjective étale atlas $U\to X$ from a
 $$
 (s,t)\colon R \hookrightarrow U\times_S U
 $$
-is an étale @{term:def:equivalence-relation}. The comparison $U/R\to X$ from the quotient sheaf is an @{term:def:isomorphism-of-objects/isomorphism}.
+is an étale @{term:def:equivalence-relation}. The [comparison]{.other-sense} $U/R\to X$ from the quotient sheaf is an @{term:def:isomorphism-of-objects/isomorphism}.
 Conversely, every étale @{term:def:equivalence-relation} $R\rightrightarrows U$ in @{term:def:scheme-as-lrs/schemes} over $S$ presents an algebraic space $U/R$ with surjective étale atlas $U\to U/R$.
 :::
 
@@ -489,11 +523,11 @@ $$
 R=U\times_{\mathcal X}U
 $$
 is an algebraic space, and $R\rightrightarrows U$ is a smooth (respectively étale) groupoid in algebraic spaces over $S$.
-The comparison from the quotient stack
+The [comparison]{.other-sense} from the quotient stack
 $$
 [U/R]\longrightarrow\mathcal X
 $$
-is an equivalence.
+is an @{term:def:equivalence-of-objects}.
 Conversely, a groupoid $R\rightrightarrows U$ in algebraic spaces over $S$ with $U$ a @{term:def:scheme-as-lrs/scheme} and with both projections smooth (respectively étale) presents an algebraic stack (respectively Deligne–Mumford stack) with atlas $U\to[U/R]$.
 :::
 
@@ -509,10 +543,10 @@ Every object of $\mathcal X(T)$ lifts fppf-locally to $U$, by surjectivity and s
 The @{term:def:isomorphism-of-objects/isomorphisms} identifying the lifts on overlaps are arrows of $R$, and their cocycle identity is exactly the composition law of the groupoid.
 Effectivity of descent for objects in a stack yields a global object from such local data.
 Moreover, the @{term:def:isomorphism-of-objects/isomorphisms} between two local lifts are precisely the arrows of $R$ with their prescribed endpoints; these satisfy sheaf descent, so compatible local @{term:def:isomorphism-of-objects/isomorphisms} glue uniquely.
-It follows that the comparison is essentially surjective and fully faithful on each @{term:def:fiber-over-point/fibre} groupoid.
+It follows that the [comparison]{.other-sense} is essentially surjective and @{term:def:faithful-functor/fully-faithful} on each @{term:def:fiber-over-point/fibre} groupoid.
 
-For the converse, the diagonal of $[U/R]$ is representable by algebraic spaces and $U\to[U/R]$ is representable, smooth and surjective by [@stacks-04TJ].
-When $s,t$ are étale, the atlas is étale as well: after the surjective smooth @{term:def:pullback-square/base-change} by the atlas itself its @{term:def:pullback-square} is a projection $R\to U$, and étaleness is local on the target for the fppf topology.
+For the converse, the diagonal of $[U/R]$ is @{term:def:representable-morphism/representable} by algebraic spaces and $U\to[U/R]$ is @{term:def:representable-morphism/representable}, smooth and surjective by [@stacks-04TJ].
+When $s,t$ are étale, the atlas is étale as well: after the surjective smooth @{term:def:pullback-square/base-change} by the atlas itself its @{term:def:pullback-square} is a projection $R\to U$, and étaleness is local on the @{term:def:globular-boundary/target} for the fppf topology.
 This gives the Deligne–Mumford case.
 :::
 
@@ -529,7 +563,7 @@ U\times_{BG}U\cong G \;\rightrightarrows\; \Spec k.
 $$
 Both structure maps are the same, so their [ordinary]{.other-sense} coequalizer in locally ringed spaces is $\Spec k$, with coequalizer map the identity.
 But the trivial torsor has @{term:def:endomorphism-monoid/automorphism-group} $G(k)\cong C_2$ in $BG(k)$.
-Any functor represented by a locally ringed space is set-valued, and its values regarded as groupoids have only identity automorphisms.
-Since equivalences of groupoids preserve @{term:def:endomorphism-monoid/automorphism-groups}, $BG$ is not represented by any locally ringed space.
+Any functor @{term:def:classifying-object/represented} by a locally ringed space is set-valued, and its values regarded as groupoids have only identity automorphisms.
+Since @{term:def:equivalence-of-objects/equivalences} of groupoids preserve @{term:def:endomorphism-monoid/automorphism-groups}, $BG$ is not @{term:def:classifying-object/represented} by any locally ringed space.
 The quotient stack of this groupoid is $BG$, not the [ordinary]{.other-sense} coequalizer.
 :::

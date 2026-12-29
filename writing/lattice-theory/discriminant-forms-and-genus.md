@@ -63,7 +63,7 @@ For an extension field $E$ of a field $F$, the @{term:def:degree-of-field-extens
 
 Let $k$ be a field.
 An element $\zeta\in k$ with $\zeta^m=1$ for some integer $m\ge1$ is an $m$-th root of unity.
-If $m$ is not divisible by the @{term:def:characteristic-of-field/characteristic} of $k$ (@def:characteristic-of-field), the $m$-th roots of unity in an algebraic closure of $k$ form a cyclic @{term:def:group/group} of order $m$, and a generator of it is a @{term:def:primitive-root-of-unity/primitive-m--th-root-of-unity}, that is, an $m$-th root of unity of exact multiplicative order $m$ [@Lan05, Ch. VI, §3].
+If $m$ is not divisible by the @{term:def:characteristic-of-field/characteristic} of $k$ (@def:characteristic-of-field), the $m$-th roots of unity in an algebraic closure of $k$ form a cyclic @{term:def:group/group} of order $m$, and a generator of it is a @{term:def:primitive-root-of-unity/primitive-m--th-root-of-unity}, that is, an $m$-th root of unity of [exact]{.other-sense} multiplicative order $m$ [@Lan05, Ch. VI, §3].
 :::
 
 ::: {.definition #def:maximal-real-subfield-cyclotomic title="Maximal real subfield of a cyclotomic field" defines="maximal real subfield of a cyclotomic field; maximal totally real subfield of a cyclotomic field; k-plus|$K^+$; maximal-real-subfield|maximal real subfield"}
@@ -151,7 +151,7 @@ $$
 
 ::: {.proof}
 The first two @{term:def:isomorphism-of-objects/isomorphisms} follow by applying the metric-dual @{term:def:pullback-square} of @def:metric-dual to the orthogonal-sum and @{term:def:form-twist} functors of @def:form-twist.
-The determinant of the twisted adjoint (@def:polarization) is $m^{\rank L}$ times the determinant of the original adjoint, which gives the discriminant identity.
+The determinant of the twisted [adjoint]{.other-sense} (@def:polarization) is $m^{\rank L}$ times the determinant of the original @{term:def:pairing-adjoints/adjoint}, which gives the discriminant identity.
 :::
 
 ## The genus, class set, and spinor genera

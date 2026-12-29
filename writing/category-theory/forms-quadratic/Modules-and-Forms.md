@@ -21,7 +21,7 @@ Let $\varphi\colon A\to B$ be a homomorphism of @{term:def:operation-axioms/comm
 :::
 
 ::: {.proposition #prop:extension-restriction-adjunction title="Extension and restriction of scalars"}
-@{term:def:extension-of-scalars/initial-extension-of-scalars} is left adjoint to restriction of scalars:
+@{term:def:extension-of-scalars/initial-extension-of-scalars} is @{term:def:adjunction/left-adjoint} to restriction of scalars:
 $$
 \adj{A\text{-}\mathbf{Mod}}{B\text{-}\mathbf{Mod}}{B\tensor_A-}{\Res_{\varphi}}.
 $$
@@ -38,10 +38,10 @@ $$
 \xrightarrow{\ \sim\ }B\tensor_A(M\tensor_A M)
 \xrightarrow{B\tensor_A b}B\tensor_A W.
 $$
-The first map is the [canonical]{.other-sense} tensor comparison for @{term:def:extension-of-scalars}.
+The first map is the [canonical]{.other-sense} tensor @{term:def:functor-comparison/comparison} for @{term:def:extension-of-scalars}.
 :::
 
-On pure tensors the comparison sends $(c\tensor_A x)\tensor_B(d\tensor_A y)$ to $cd\tensor_A(x\tensor_A y)$. Thus $b_B(c\tensor_A x,d\tensor_A y)=cd\tensor_A b(x,y)$. For $W=A$, the @{term:def:isomorphism-of-objects/isomorphism} $B\tensor_AA\cong B$ gives $cd\,\varphi(b(x,y))$.
+On pure tensors the @{term:def:functor-comparison/comparison} sends $(c\tensor_A x)\tensor_B(d\tensor_A y)$ to $cd\tensor_A(x\tensor_A y)$. Thus $b_B(c\tensor_A x,d\tensor_A y)=cd\tensor_A b(x,y)$. For $W=A$, the @{term:def:isomorphism-of-objects/isomorphism} $B\tensor_AA\cong B$ gives $cd\,\varphi(b(x,y))$.
 
 ## Module properties {#sec-module-properties}
 
@@ -86,7 +86,7 @@ The forgetful functor
 $$
 U_{\mathrm{bas}}\colon R\text{-}\mathbf{Mod}^{\mathrm{bas}}_I\too R\text{-}\mathbf{Mod}
 $$
-is faithful.
+is @{term:def:faithful-functor/faithful}.
 If $R\ne0$ and $I\ne\varnothing$, it is not full: the endomorphism set of $(R^{(I)},\id)$ consists only of the identity, while the module also has a distinct zero endomorphism. If $R=0$ or $I=\varnothing$, every @{term:def:based-module/based-module} is zero and $U_{\mathrm{bas}}$ is full.
 :::
 
@@ -94,14 +94,14 @@ If $R\ne0$ and $I\ne\varnothing$, it is not full: the endomorphism set of $(R^{(
 
 The @{term:def:fiber-over-point/fibre} of $U_{\mathrm{bas}}$ over $M$ is equivalent to the discrete category on $\operatorname{Bas}_I(M)$.
 
-By @def:property-structure-stuff a faithful functor with discrete @{term:def:fiber-over-point/fibres} presents structure: a @{term:def:based-module} is a chosen object of the @{term:def:fiber-over-point/fibre}, while freeness of @def:free-module is the property that the @{term:def:fiber-over-point/fibre} be nonempty for some $I$.
+By @def:property-structure-stuff a @{term:def:faithful-functor} with discrete @{term:def:fiber-over-point/fibres} presents structure: a @{term:def:based-module} is a chosen object of the @{term:def:fiber-over-point/fibre}, while freeness of @def:free-module is the property that the @{term:def:fiber-over-point/fibre} be nonempty for some $I$.
 
 A @{term:def:generating-frame/generating-frame} requires $e$ to be surjective; a @{term:def:based-module} requires it to be an @{term:def:isomorphism-of-objects/isomorphism}.
 :::
 
 ::: {.proof}
 
-An object of the @{term:def:fiber-over-point/fibre} is $((N,f),\varphi)$ with $\varphi:N\xrightarrow{\sim}M$. A @{term:def:cells/morphism} to $((N',f'),\varphi')$ is a basis-preserving map $u$ satisfying $\varphi'u=\varphi$. The map to $\operatorname{Bas}_I(M)$ sends this object to $\varphi f$. Each @{term:def:based-module} $e$ is the @{term:def:codomain-of-a-map/image} of $((M,e),\id_M)$. Since $u=f'f^{-1}$, the @{term:def:fiber-over-point/fibre} condition is equivalent to $\varphi'f'=\varphi f$. Two objects have the same @{term:def:codomain-of-a-map/image} exactly when there is a unique @{term:def:cells/morphism} between them, so this map is an equivalence with the discrete category on $\operatorname{Bas}_I(M)$.
+An object of the @{term:def:fiber-over-point/fibre} is $((N,f),\varphi)$ with $\varphi:N\xrightarrow{\sim}M$. A @{term:def:cells/morphism} to $((N',f'),\varphi')$ is a basis-preserving map $u$ satisfying $\varphi'u=\varphi$. The map to $\operatorname{Bas}_I(M)$ sends this object to $\varphi f$. Each @{term:def:based-module} $e$ is the @{term:def:codomain-of-a-map/image} of $((M,e),\id_M)$. Since $u=f'f^{-1}$, the @{term:def:fiber-over-point/fibre} condition is equivalent to $\varphi'f'=\varphi f$. Two objects have the same @{term:def:codomain-of-a-map/image} exactly when there is a unique @{term:def:cells/morphism} between them, so this map is an @{term:def:equivalence-of-objects} with the discrete category on $\operatorname{Bas}_I(M)$.
 :::
 
 ::: {.definition #def:free-module-orientation title="Orientation of a free module" defines="$\det(M)$; orientation; orientation-modulo-u|orientation modulo $U$"}

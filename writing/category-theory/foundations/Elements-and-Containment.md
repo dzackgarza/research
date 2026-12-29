@@ -20,13 +20,13 @@ Categories of objects with @{term:def:chosen-structure} are instead described by
 
 ## Subobjects {#sec-containment}
 
-::: {.definition #def:subobject-relation title="Subobjects as monomorphisms up to isomorphism" defines="subobject; subobjects|subobjects"}
+::: {.definition #def:subobject-relation title="Subobjects as monomorphisms up to isomorphism" defines="subobject; subobjects|subobjects; represented"}
 A @{term:def:subobject-relation} of $M\in C$ is an @{term:def:isomorphism-of-objects/isomorphism} class of monomorphisms $i\colon N\hookrightarrow M$.
 A representative of the @{term:def:subobject-relation} is a specific monomorphism.
 Two representatives $i\colon N\hookrightarrow M$ and $i'\colon N'\hookrightarrow M$ define the same @{term:def:subobject-relation} when there is an @{term:def:isomorphism-of-objects/isomorphism} $u\colon N\isoto N'$ with $i=i'\circ u$ [@MM12, I.5].
 :::
 
-A factorization from the @{term:def:subobject-relation} represented by $i\colon N\hookrightarrow M$ to the one represented by $j\colon P\hookrightarrow M$ is a @{term:def:cells/morphism} $f\colon N\to P$ with $i=j\circ f$.
+A factorization from the @{term:def:subobject-relation} @{term:def:subobject-relation/represented} by $i\colon N\hookrightarrow M$ to the one @{term:def:subobject-relation/represented} by $j\colon P\hookrightarrow M$ is a @{term:def:cells/morphism} $f\colon N\to P$ with $i=j\circ f$.
 
 ::: {.example #ex:real-subsets-ambient-and-components title="A real subset and its interval components"}
 
@@ -36,7 +36,7 @@ $$
 $$
 Indeed a neighborhood of $x\in X$ in $X$ is the intersection with $X$ of an ambient neighborhood of $x$, and since $A\subseteq X$, either neighborhood meets $A$ exactly when its intersection with $X$ meets $A$. In particular $[0,1]$ is open in itself and has empty boundary there, whereas its boundary in $\mathbb R$ is $\{0,1\}$.
 
-For a subset represented as a finite union of intervals, its [maximal]{.other-sense} connected intervals form a finite set of components; these components are not the points of the subset. The subset $(0,1)\cup(2,3)$ has two interval components, but infinitely many points. In the absolute real-line topology the boundary of the normalized union is the union of the component boundaries: the finite union of their closures is the closure, and a shared finite endpoint at which the union is a neighborhood would join the intervals into a single connected component.
+For a subset [represented]{.other-sense} as a finite union of intervals, its [maximal]{.other-sense} connected intervals form a finite set of components; these components are not the points of the subset. The subset $(0,1)\cup(2,3)$ has two interval components, but infinitely many points. In the absolute real-line topology the boundary of the normalized union is the union of the component boundaries: the finite union of their closures is the closure, and a shared finite endpoint at which the union is a neighborhood would join the intervals into a single connected component.
 
 The measure of a measurable subset is evaluated using a specified measure, here Lebesgue measure on $\mathbb R$; a sigma-algebra alone does not select such a measure.
 :::
@@ -80,14 +80,14 @@ Thus the underlying @{term:def:injective-map/fiber} is the set of sections of $q
 
 In the category of left modules over a unital ring $R$, the @{term:def:initial-terminal} is $0$, so the only global point of $Y$ is zero and its categorical @{term:def:fiber-over-point/fiber} is $\ker f$, whose @{term:def:concrete-category/underlying-set} contains zero. In contrast, $P=R$ corepresents the underlying-set functor. For example, multiplication by $2$ on $\bZ$ has an empty underlying @{term:def:injective-map/fiber} over $1$, whereas its global-zero @{term:def:injective-map/fiber} is the zero module.
 
-For $y\in Y$ represented by $r\mapsto ry$, the @{term:def:pullback-square} above is
+For $y\in Y$ [represented]{.other-sense} by $r\mapsto ry$, the @{term:def:pullback-square} above is
 $$
 E_y=\{(x,r)\in X\oplus R:f(x)=ry\},
 \qquad q(x,r)=r.
 $$
 A section is determined by its value at $1$, and has the form $s(r)=(rx_0,r)$ for a unique $x_0$ with $f(x_0)=y$. Hence the underlying @{term:def:injective-map/fiber} is nonempty precisely when $y\in\operatorname{im} f$, equivalently when $q$ is surjective: surjectivity gives a preimage $(x_0,1)$, and such a preimage defines a section by the displayed formula.
 
-The inclusion $k\mapsto(k,0)$ identifies $\ker f$ with $\ker q$. When a section exists, the sequence $0\to\ker f\to E_y\xrightarrow{q}R\to0$ is @{term:def:split-short-exact-sequence/split} exact. Its sections form a torsor under $\Hom_R(R,\ker f)\cong\ker f$: the difference of two sections takes values in $\ker q$, and adding any such kernel-valued map to a section gives another section. On the underlying @{term:def:injective-map/fiber} this is the translation action of $\ker f$, which is @{term:def:free-group-action/free} by cancellation and transitive since $f(x'-x)=0$ for any two preimages of $y$ [@nlab:torsor]. Choosing a preimage $x_0$ gives the affine bijection
+The inclusion $k\mapsto(k,0)$ identifies $\ker f$ with $\ker q$. When a section exists, the sequence $0\to\ker f\to E_y\xrightarrow{q}R\to0$ is @{term:def:split-short-exact-sequence/split} @{term:def:exact-pair/exact}. Its sections form a torsor under $\Hom_R(R,\ker f)\cong\ker f$: the difference of two sections takes values in $\ker q$, and adding any such kernel-valued map to a section gives another section. On the underlying @{term:def:injective-map/fiber} this is the translation action of $\ker f$, which is @{term:def:free-group-action/free} by cancellation and transitive since $f(x'-x)=0$ for any two preimages of $y$ [@nlab:torsor]. Choosing a preimage $x_0$ gives the affine bijection
 $$
 \ker f\;\xrightarrow{\ \sim\ }\;U(f)^{-1}(y),
 \qquad k\longmapsto x_0+k.
@@ -97,8 +97,8 @@ For $y=0$ the @{term:def:fiber-over-point/fiber} is the @{term:def:concrete-cate
 ## Comparison after a named functor
 
 Let $F\colon C\to E$ and $G\colon D\to E$.
-A comparison between $X\in C$ and $Y\in D$ is made between $F(X)$ and $G(Y)$ in $E$.
-A relation or @{term:def:cells/morphism} involving the @{term:def:codomain-of-a-map/images} is formed in $E$ and does not identify either source object with its [image]{.other-sense}.
+A [comparison]{.other-sense} between $X\in C$ and $Y\in D$ is made between $F(X)$ and $G(Y)$ in $E$.
+A relation or @{term:def:cells/morphism} involving the @{term:def:codomain-of-a-map/images} is formed in $E$ and does not identify either @{term:def:globular-boundary} object with its [image]{.other-sense}.
 
 ## Solution functors {#sec-solution-functors}
 

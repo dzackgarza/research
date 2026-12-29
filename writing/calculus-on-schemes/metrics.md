@@ -113,7 +113,7 @@ K(u,f.v,w)&=f.K(u,v,w)+2\partial_u(f)g(v,w).
 
 Thus $K(u,v,-)/2$ is a section of $\mathcal T_{X/k}^\vee$. The map $g_1\colon\mathcal T_{X/k}\to\mathcal T_{X/k}^\vee$ is an @{term:def:isomorphism-of-objects/isomorphism} (@prop:calculus-metric-perfect), because $\mathcal T_{X/k}$ is @{term:def:finite-locally-free-module/finite-locally-free} (@prop:calculus-universal-differentials). Apply $g_1^{-1}$ to define $\nabla_uv$. The other two identities are the identities of @prop:calculus-covariant, so $\nabla$ is a connection.
 
-Subtracting $K(v,u,w)$ from $K(u,v,w)$ yields $2g([u,v],w)$. Adding $K(u,w,v)$ to $K(u,v,w)$ yields $2\partial_u(g(v,w))$. Since $g_1$ is injective, these give torsion-freeness and compatibility.
+Subtracting $K(v,u,w)$ from $K(u,v,w)$ yields $2g([u,v],w)$. Adding $K(u,w,v)$ to $K(u,v,w)$ yields $2\partial_u(g(v,w))$. Since $g_1$ is @{term:def:injective-map/injective}, these give torsion-freeness and compatibility.
 
-Conversely, let $\nabla$ be torsion-free and compatible with $g$. Write compatibility for the triples $(u,v,w)$, $(v,w,u)$, and $(w,u,v)$. Add the first two equations and subtract the third; replacing differences of @{term:def:calculus-covariant-derivative/covariant-derivatives} by brackets gives the displayed formula. Since $g_1$ is injective, the formula determines $\nabla_uv$. The local solutions therefore agree on overlaps. $\square$
+Conversely, let $\nabla$ be torsion-free and compatible with $g$. Write compatibility for the triples $(u,v,w)$, $(v,w,u)$, and $(w,u,v)$. Add the first two equations and subtract the third; replacing differences of @{term:def:calculus-covariant-derivative/covariant-derivatives} by brackets gives the displayed formula. Since $g_1$ is @{term:def:injective-map/injective}, the formula determines $\nabla_uv$. The local solutions therefore agree on overlaps. $\square$
 :::

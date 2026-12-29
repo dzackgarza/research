@@ -424,7 +424,7 @@ $\ker\rho$ is normal in $\Orth(N)$, being the @{term:def:kernel-cokernel} of a h
 So for $g\in\Orth(N)$ the conjugate $gkg^{-1}$ of a witness $k$ is again a witness, and it stabilizes the objects $k$ stabilizes, transported by $g$; it lies in $\Gamma$ because $\ker\rho\subseteq\Gamma$.
 
 *The primitive isotropic lines.*
-By [@Ste91, 4.5] the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} of $L_-\cong\ten$ form exactly two $\Orth$-orbits, represented by $e$ on the vectors of @{term:def:lattice-divisibility/divisibility} one and by $e'$ on those of @{term:def:lattice-divisibility/divisibility} two, and $-\id_N$ carries $v$ to $-v$; so the same holds for @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} *lines*.
+By [@Ste91, 4.5] the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} of $L_-\cong\ten$ form exactly two $\Orth$-orbits, [represented]{.other-sense} by $e$ on the vectors of @{term:def:lattice-divisibility/divisibility} one and by $e'$ on those of @{term:def:lattice-divisibility/divisibility} two, and $-\id_N$ carries $v$ to $-v$; so the same holds for @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} *lines*.
 Let $\ell$ be such a line.
 If $\operatorname{div}(\ell)=1$, choose $g\in\Orth(N)$ with $g\ZZ e=\ell$ and put $k\definedas g\sigma_Ug^{-1}$; if $\operatorname{div}(\ell)=2$, choose $g$ with $g\ZZ e'=\ell$ and put $k\definedas g\tau g^{-1}$.
 In both cases $k\in\ker\rho\setminus\Orth^+(N)$, $k\ell=\ell$, and $k\in\Gamma$.
@@ -492,7 +492,7 @@ Passing to lines changes nothing, since $-\id$ acts trivially on $\PP^1(\bZ)$; a
 $\mu\equiv\begin{pmatrix}1&0\\1&1\end{pmatrix}\not\equiv\id\pmod 2$, and $\mu(a,c)=(a,\,a+c)$.
 For $a$ [odd]{.other-sense} the second coordinate changes parity. On integral @{term:def:saturation/primitive} lines $\mu[1:0]=[1:1]$ and $\mu[1:1]=[1:2]$; modulo $2$ these exchange the two odd-first-coordinate classes. For $a$ [even]{.other-sense} the second coordinate keeps its parity, and $\mu$ fixes the representative $[0:1]$.
 Hence $\mu$ @{term:def:group-orbit/preserves} the parity of the first coordinate, and so do $A$, $B$ and $-\id$, so every element of $\generators{\Lambda,\mu}$ does.
-Within the odd part (@def:even-odd-part-reflection-group), $\Lambda$ is transitive on each of the parity classes represented by $[1:0]$ and $[1:1]$ by item 2; the element $\mu$ carries the first representative to the second, so the two classes form one @{term:def:group-orbit/orbit} under the enlarged @{term:def:group/group}. Within the even part (@def:even-odd-part-reflection-group), $\Lambda$ is transitive on the class represented by $[0:1]$. The first-coordinate parity is invariant, so these two sets are exactly the @{term:def:group-orbit/orbits}.
+Within the odd part (@def:even-odd-part-reflection-group), $\Lambda$ is transitive on each of the parity classes [represented]{.other-sense} by $[1:0]$ and $[1:1]$ by item 2; the element $\mu$ carries the first representative to the second, so the two classes form one @{term:def:group-orbit/orbit} under the enlarged @{term:def:group/group}. Within the even part (@def:even-odd-part-reflection-group), $\Lambda$ is transitive on the class [represented]{.other-sense} by $[0:1]$. The first-coordinate parity is invariant, so these two sets are exactly the @{term:def:group-orbit/orbits}.
 
 :::
 
@@ -678,7 +678,7 @@ So every @{term:def:saturation/primitive} line of $P_2$ is the @{term:def:codoma
 
 *Every flag.*
 Let $\ell\subset P$ be a flag.
-By [@Ste91, 4.6] there are exactly two $\Orth(N)$-classes of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} planes, represented by $P_1$ and $P_2$ (@prop:ten-plane-classes(1)), so there is $g\in\Orth(N)$ with $gP_1=P$ or with $gP_2=P$.
+By [@Ste91, 4.6] there are exactly two $\Orth(N)$-classes of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} planes, [represented]{.other-sense} by $P_1$ and $P_2$ (@prop:ten-plane-classes(1)), so there is $g\in\Orth(N)$ with $gP_1=P$ or with $gP_2=P$.
 Then $g^{-1}\ell$ is a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} line of that representative plane, hence has a witness $k$ by the two paragraphs above, and $gkg^{-1}\in\ker\rho$ has spinor @{term:def:spinor-norm/norm} $-1$ and fixes $P$ and $\ell$.
 Since every witness lies in $\ker\rho\subseteq\Gamma$, the @{term:def:group-orbit/stabilizer} inside $\Gamma$ of each of these objects meets $\Gamma\setminus\Orth^+(N)$.
 
@@ -742,14 +742,14 @@ A @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} $v$ 
 By [@AEGS25, §3.2], $\Orth(\ten)$ has two @{term:def:group-orbit/orbits} of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors}, distinguished by @{term:def:lattice-divisibility/divisibility} $1$ or $2$, and $\Orth(A_{\ten},q_{\ten})$ is transitive on the $527$ nonzero @{term:def:descent-class/isotropic-classes}.
 
 A $0$-cusp is a @{term:def:saturation/primitive} @{term:def:discriminant/isotropic} line $\ZZ v$, whose @{term:def:saturation/primitive} generators are $v$ and $-v$.
-The two counts agree because $-\id_{\ten}\in\Orth(\ten)$ sends $v$ to $-v$, so a line's $\Orth(\ten)$-orbit is the @{term:def:codomain-of-a-map/image} of a single vector @{term:def:group-orbit/orbit} and the map $\text{vector orbits}\to\text{line orbits}$ is bijective: it is onto by definition of the action on @{term:def:subobject-relation/subobjects}, and injective because the two generators of a line lie in one vector @{term:def:group-orbit/orbit}.
+The two counts agree because $-\id_{\ten}\in\Orth(\ten)$ sends $v$ to $-v$, so a line's $\Orth(\ten)$-orbit is the @{term:def:codomain-of-a-map/image} of a single vector @{term:def:group-orbit/orbit} and the map $\text{vector orbits}\to\text{line orbits}$ is bijective: it is onto by definition of the action on @{term:def:subobject-relation/subobjects}, and @{term:def:injective-map/injective} because the two generators of a line lie in one vector @{term:def:group-orbit/orbit}.
 The same argument makes the class $[v/\operatorname{div}(v)]$ an invariant of the line, since $v$ and $-v$ have the same class in $A_{\ten}$. So the @{term:def:codomain-of-a-map/image} of the $\operatorname{div}=2$ class is a single $\Orth(q)$-orbit, and it is nonempty: every one of the $527$ classes is $[v/2]$ for some @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} $v$ with $\operatorname{div}(v)=2$. The @{term:def:lattice-divisibility/divisibility} map is therefore surjective onto the classes, and $\gent$-orbits map onto $\rho(\gent)$-orbits.
 
 *Fibres of the discriminant-class map.*
-Surjectivity on point sets does not make the map on @{term:def:group-orbit/orbits} injective, and the correct criterion is not transitivity of the @{term:def:kernel-cokernel}.
+Surjectivity on point sets does not make the map on @{term:def:group-orbit/orbits} @{term:def:injective-map/injective}, and the correct criterion is not transitivity of the @{term:def:kernel-cokernel}.
 Let $X$ be a $\Gamma^K_\En$-orbit of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines, $x\in X$, $H = \Stab_{\Gamma^K_\En}(x)$, $c = \varphi(x)$ its class, $M_c = \Stab_M(c)$ for $M = \rho(\gent)$, and $\Gamma_c = \Stab_{\Gamma^K_\En}(c)$, $\gent_c = \rho^{-1}(M_c)$.
 The $\gent$-orbits on $X$ are the double cosets $\gent\backslash\Gamma^K_\En/H$, the @{term:def:group-orbit/orbit} of $gx$ has size $[\gent : \gent\cap gHg^{-1}]$, and the $\gent$-orbits lying over one $M$-orbit of classes are the double cosets $\gent_c\backslash\Gamma_c/H$.
-There is exactly one of those --- that is, the finite count below is exact on that class --- if and only if
+There is exactly one of those --- that is, the finite count below is [exact]{.other-sense} on that class --- if and only if
 $$
 \Gamma_c = \gent_c\cdot H
 \quad\Longleftrightarrow\quad

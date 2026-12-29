@@ -136,7 +136,7 @@ Let $\wX\too X^\sharp$ be the @{term:def:minimal-resolution-of-surface-singulari
 In the explicit local model, the lift of $\iota_{\Co}$ fixes $E$ pointwise, while the lift of $\iota_{\mathrm{dP}}$ acts nontrivially on $E$ with two fixed points.
 The cohomology class $[E]$ is the geometric realization of $\alpha$ after a choice of marking.
 
-The comparison in families, including simultaneous-resolution data, is the problem in @prob:cover-singular-equivalence.
+The [comparison]{.other-sense} in families, including simultaneous-resolution data, is the problem in @prob:cover-singular-equivalence.
 
 ## Labeled lattice data {#sec-labeled-lattice-data}
 
@@ -229,15 +229,15 @@ By part (1) of @lem:face-at-H, $\alpha_b = \widehat\pi_b^*e$, and $H_b = \wideha
 $$2H_b-\alpha_b = \widehat\pi_b^*\qty{\sigma^*\OO_Y(2,2)-e} = \widehat\pi_b^*(-K_{\widehat Y}).$$
 The surface $\widehat Y$ is a @{term:def:degree-of-del-pezzo-surface/del-pezzo-surface} of @{term:def:degree-of-del-pezzo-surface/degree} $7$, so $-K_{\widehat Y}$ is @{term:def:ample-line-bundle}, and $\widehat\pi_b$ is finite, so $2H_b-\alpha_b$ is @{term:def:ample-line-bundle}.
 The isometry $g$ carries $2H_b-\alpha_b$ to the @{term:def:ample-line-bundle/ample-class} $2H_{b'}-\alpha_{b'}$, so by the strong Torelli theorem [@BHPV04, Ch. VIII, Thm. 11.1] $g = \varphi^*$ for an @{term:def:isomorphism-of-objects/isomorphism} $\varphi\colon\widehat X_{b'}\to\widehat X_b$.
-The action of the @{term:def:endomorphism-monoid/automorphism-group} of a @{term:def:k3-surface/k3-surface} on its second cohomology is faithful, so $\varphi$ conjugates $\widehat\iota_{\mathrm{dP},b'}$ to $\widehat\iota_{\mathrm{dP},b}$ and $\widehat\iota_{\Co,b'}$ to $\widehat\iota_{\Co,b}$.
-So $\varphi$ descends to an automorphism of $\widehat X_b/\widehat\iota_{\mathrm{dP},b} = \widehat Y$ that commutes (@def:commutative-diagram) with $\tau$, carries the branch curve of $b'$ to the branch curve of $b$, and @{term:def:group-orbit/preserves} $e$ because $g(\alpha_b)=\alpha_{b'}$.
+The action of the @{term:def:endomorphism-monoid/automorphism-group} of a @{term:def:k3-surface/k3-surface} on its second cohomology is @{term:def:permutation-representation/faithful}, so $\varphi$ conjugates $\widehat\iota_{\mathrm{dP},b'}$ to $\widehat\iota_{\mathrm{dP},b}$ and $\widehat\iota_{\Co,b'}$ to $\widehat\iota_{\Co,b}$.
+So $\varphi$ descends to an automorphism of $\widehat X_b/\widehat\iota_{\mathrm{dP},b} = \widehat Y$ that @{term:def:commutative-diagram/commutes} with $\tau$, carries the branch curve of $b'$ to the branch curve of $b$, and @{term:def:group-orbit/preserves} $e$ because $g(\alpha_b)=\alpha_{b'}$.
 It therefore descends to an element of $G$ that carries $b'$ to $b$.
-Conversely, an element of $G$ that carries $b'$ to $b$ lifts to an @{term:def:isomorphism-of-objects/isomorphism} $\widehat X_{b'}\to\widehat X_b$ that commutes with both @{term:def:endomorphism-monoid/involutions} and @{term:def:group-orbit/preserves} $H$ and $\alpha$, so $\mathcal P(b) = \mathcal P(b')$.
+Conversely, an element of $G$ that carries $b'$ to $b$ lifts to an @{term:def:isomorphism-of-objects/isomorphism} $\widehat X_{b'}\to\widehat X_b$ that @{term:def:commutative-diagram/commutes} with both @{term:def:endomorphism-monoid/involutions} and @{term:def:group-orbit/preserves} $H$ and $\alpha$, so $\mathcal P(b) = \mathcal P(b')$.
 
 *The image.* The identity component of the centralizer of $\tau$ in $\Aut(Y)$ is the product of the diagonal tori of the two factors $\mathrm{PGL}_2$, which fixes each $\tau$-fixed point.
 So $\dim G = 2$, and by (1) every @{term:def:base-scheme/fibre} of $\mathcal P$ has dimension at most $2$.
 By @prop:one-node-connected, $B$ is a nonempty open subset of a @{term:def:projective-morphism-of-schemes} of dimension $11$, so the closure of the @{term:def:codomain-of-a-map/image} of $\mathcal P$ has dimension at least $11-2 = 9$.
-The target has dimension $\rank T_\Co-2 = 9$, so the closure of the @{term:def:codomain-of-a-map/image} is a component of the target.
+The @{term:def:codomain-of-a-map/target} has dimension $\rank T_\Co-2 = 9$, so the closure of the @{term:def:codomain-of-a-map/image} is a component of the @{term:def:codomain-of-a-map/target}.
 By Chevalley's theorem the @{term:def:codomain-of-a-map/image} is constructible, so it contains a nonempty Zariski-open subset of that component.
 By generic smoothness in @{term:def:characteristic-of-field/characteristic} $0$, the differential of $\mathcal P$ has @{term:def:rank-of-free-module/rank} $9$ on a dense open subset of $B$.
 
@@ -335,7 +335,7 @@ The multisets $\{10,1,0,11\}$ and $\{3,8,0,11\}$ differ.
 ::: {.proposition #prop:reflected-pair-conjugacy title="The reflected pair is integrally conjugate, including the effective root"}
 Let $I_{\mathrm{dP}}$ and $I_\En$ be the AEGS @{term:def:endomorphism-monoid/involutions} (see [@AEGS25, Def. 2.3, p. 586]). For every one-node member $b$ there is $g\in\Orth(\lkt)$ with
 $$g\,(w_\alpha I_\En)\,g^{-1} = I_{\Co,b},\qquad g\,(w_\alpha I_{\mathrm{dP}})\,g^{-1} = I_{\mathrm{dP},b},\qquad g(H) = H_b,\qquad g(\alpha) = \alpha_b.$$
-The two reflected @{term:def:endomorphism-monoid/involutions} commute. This is @thm:reflected-pair-integral-gluing, applied in the inverse direction. The unreflected pair has different invariant @{term:def:rank-of-free-module/ranks} by @prop:twist-pair-not-construction-pair, and the chamber comparison fails by @thm:chamber-clause-fails.
+The two reflected @{term:def:endomorphism-monoid/involutions} commute. This is @thm:reflected-pair-integral-gluing, applied in the inverse direction. The unreflected pair has different invariant @{term:def:rank-of-free-module/ranks} by @prop:twist-pair-not-construction-pair, and the chamber [comparison]{.other-sense} fails by @thm:chamber-clause-fails.
 :::
 
 ::: {.proof}
@@ -343,8 +343,8 @@ Let $m_b$ be the integral marking of @thm:reflected-pair-integral-gluing.
 It intertwines the actual pair with the reflected pair and carries $(H_b,\alpha_b)$ to $(H,\alpha)$, including the sign of the effective root.
 Set $g=m_b^{-1}$ in the chosen @{term:def:lattice/lattice} coordinates.
 Inverting the two intertwining identities gives both displayed conjugations, and inverting the last two equalities gives the labelled classes.
-The actual pair commutes, hence so does its conjugate.
-The comparisons for the unreflected pair and for the chamber are respectively @prop:twist-pair-not-construction-pair and @thm:chamber-clause-fails.
+The actual pair @{term:def:commutative-diagram/commutes}, hence so does its conjugate.
+The [comparisons]{.other-sense} for the unreflected pair and for the chamber are respectively @prop:twist-pair-not-construction-pair and @thm:chamber-clause-fails.
 :::
 
 ## The embedded comparison chain {#sec-embedded-chain}

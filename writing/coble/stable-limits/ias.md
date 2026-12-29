@@ -16,7 +16,7 @@ contractible $(-1)$-curves outside its boundary whose contraction gives
 a toric pair. Record, with multiplicity, the rays corresponding to the
 @{term:def:anticanonical-pair/boundary-components} meeting those exceptional curves. An @{term:def:isomorphism-of-objects/isomorphism}
 of two such singularities is an affine @{term:def:isomorphism-of-objects/isomorphism} of the @{term:def:closed-cone/cone} germs
-for which the transported and target multisets of rays determine the
+for which the transported and @{term:def:codomain-of-a-map/target} multisets of rays determine the
 same deformation type of @{term:def:anticanonical-pair} after corner blow-ups
 [@ABE22, Definitions 5.8--5.10].
 :::
@@ -72,7 +72,7 @@ Let $B$ be a generic @{term:def:singular-integral-affine-surface/integral-affine
 triangles of normalized volume $1$, and let
 $\mu\colon(S,\omega)\to B$ be its Lagrangian [torus]{.other-sense} fibration. The
 class $f=[\mu^{-1}(p)]$ for a [regular]{.other-sense} point $p\in B$ is the @{term:def:base-scheme/fiber} class.
-It is also represented by a @{term:def:nodal-curve/nodal} $I_1$ @{term:def:base-scheme/fiber}, whose class is the
+It is also [represented]{.other-sense} by a @{term:def:nodal-curve/nodal} $I_1$ @{term:def:base-scheme/fiber}, whose class is the
 specialization of the nearby smooth @{term:def:base-scheme/fibers}. For a Type III Kulikov
 degeneration with @{term:def:dual-complex} $B$, the diffeomorphism of
 [@AET23, Theorem 2.43] carries $f$ to the @{term:cons:lefschetz-periods} $\delta$
@@ -399,7 +399,7 @@ How does the lattice-polarized K3 [mirror]{.other-sense} construction above comp
 SYZ [dual]{.other-sense} [torus]{.other-sense} fibrations, homological [mirror]{.other-sense} symmetry, Batyrev's toric
 hypersurface construction, and Landau–Ginzburg [mirrors]{.other-sense}? In explicit toric
 examples, beginning with $\PP^2$, what is the @{term:not:hyperbolic-polytope-setting/mirror} space and what
-superpotential or categorical equivalence forms part of the answer?
+superpotential or categorical @{term:def:equivalence-of-objects} forms part of the answer?
 :::
 
 ## Marked-root structures for the Coble locus
@@ -408,7 +408,7 @@ superpotential or categorical equivalence forms part of the answer?
 
 Research: [research#655](https://github.com/dzackgarza/research/issues/655).
 
-Fix the polarized moduli functor and the @{term:def:group/group} $\Gamma\leq\Orth^+(T)$ used for its @{term:def:period-map/period} problem. A geometric assertion uses its universal @{term:def:transport-and-monodromy/monodromy-group}; replacing that @{term:def:group/group} by an @{term:def:hsd-arithmetic-subgroup/arithmetic} candidate requires the comparison in @prob:group-identification. For a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vector} $e\in T$, put
+Fix the polarized moduli functor and the @{term:def:group/group} $\Gamma\leq\Orth^+(T)$ used for its @{term:def:period-map/period} problem. A geometric assertion uses its universal @{term:def:transport-and-monodromy/monodromy-group}; replacing that @{term:def:group/group} by an @{term:def:hsd-arithmetic-subgroup/arithmetic} candidate requires the [comparison]{.other-sense} in @prob:group-identification. For a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vector} $e\in T$, put
 $$
 L_e=e^\perp/\ZZ e,\qquad
 G_e=\operatorname{im}\qty{\operatorname{Stab}_\Gamma(e)\to\Orth(L_e)}.
@@ -424,7 +424,7 @@ $$
 G_{e,\lambda,r}\longrightarrow
 \operatorname{Aut}_{\mathrm{IA}}(B,R_{\mathrm{IA}},\mathcal G_r),
 $$
-where $R_{\mathrm{IA}}$ is the full divisor of @def:integral-affine-divisor and $\mathcal G_r$ is the support of the local-system-valued cycle in @def:coble-integral-affine-tuple, with its integer vector coefficients. The action must preserve the component line bundles, singularity charts and cycle coefficients, and transport its quotient marking and selected full lift compatibly with the prescribed @{term:def:lattice/lattice} action. At a collision, use the specified regularization and its cycle transport. Prove that the resulting action agrees with the full @{term:def:group-orbit/stabilizer} action under the [mirror]{.other-sense} and specialization comparisons. Determine its @{term:def:kernel-cokernel} and whether its @{term:def:codomain-of-a-map/image} is finite.
+where $R_{\mathrm{IA}}$ is the full divisor of @def:integral-affine-divisor and $\mathcal G_r$ is the support of the local-system-valued cycle in @def:coble-integral-affine-tuple, with its integer vector coefficients. The action must preserve the component line bundles, singularity charts and cycle coefficients, and transport its quotient marking and selected full lift compatibly with the prescribed @{term:def:lattice/lattice} action. At a collision, use the specified regularization and its cycle transport. Prove that the resulting action agrees with the full @{term:def:group-orbit/stabilizer} action under the [mirror]{.other-sense} and specialization [comparisons]{.other-sense}. Determine its @{term:def:kernel-cokernel} and whether its @{term:def:codomain-of-a-map/image} is finite.
 
 For every model in the stated Coble family, construct a unimodular triangulation invariant under this full action after the allowed integral dilation, finite @{term:def:base-scheme/base-change} and compatible refinements. Require $\mathcal G_r$ and the weighted divisor graph to be subcomplexes; retain the component line bundles and describe the action and triangulation at every singular vertex, including nonsimple singularities. Prove the hypotheses of the particular Kulikov/divisor-model realization theorem used in @qst:ias-model-correspondence.
 

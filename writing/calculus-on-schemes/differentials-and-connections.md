@@ -39,7 +39,7 @@ Let $X$ be a smooth @{term:def:scheme-as-lrs/scheme} over $k$ (@conv:calculus-se
 
 1. $\mathcal T_{X/k}=\operatorname{Der}_{\pi^{-1}\mathcal O_k}(\mathcal O_X,\mathcal O_X)$, and $\mathcal T_{X/k}$ and $\Omega_{X/k}$ are @{term:def:finite-locally-free-module/finite-locally-free}.
 2. The map $d\colon\mathcal O_X\to\Omega_{X/k}$ with $df(v):=v(f)$ is a derivation (@def:calculus-derivation), and each section of $\Omega_{X/k}$ is locally a finite sum $\sum_if_i\,dg_i$.
-3. When $X$ is a smooth @{term:def:scheme-as-lrs/scheme}, the functor $F\mapsto\operatorname{Der}_{\pi^{-1}\mathcal O_k}(\mathcal O_X,F)$ is representable by the $\mathcal O_X$-module $\Omega_{X/k}$, and thus
+3. When $X$ is a smooth @{term:def:scheme-as-lrs/scheme}, the functor $F\mapsto\operatorname{Der}_{\pi^{-1}\mathcal O_k}(\mathcal O_X,F)$ is @{term:def:representable-morphism/representable} by the $\mathcal O_X$-module $\Omega_{X/k}$, and thus
 $$
 \operatorname{Der}_{\pi^{-1}\mathcal O_k}(\mathcal O_X,F)\cong\operatorname{Hom}_{\mathcal O_X}(\Omega_{X/k},F),\qquad\varphi\circ d\longleftrightarrow\varphi.
 $$
@@ -47,7 +47,7 @@ When $X$ is a @{term:def:smooth-manifold/smooth-manifold}, the same map is an @{
 :::
 
 ::: {.proof}
-Let $X$ be a smooth @{term:def:scheme-as-lrs/scheme}. Let $\Omega'$ be the module of differentials of $\mathcal O_X$ over $\pi^{-1}\mathcal O_k$, with its universal derivation $d'$ [@stacks-08RL, Definition 17.28.10]. By its definition, $\varphi\mapsto\varphi\circ d'$ is a bijection from $\operatorname{Hom}_{\mathcal O_X}(\Omega',F)$ to the derivations into $F$, for each $\mathcal O_X$-module $F$ [@stacks-08RL, Lemma 17.28.2]. The @{term:conv:calculus-setting} is $\operatorname{Hom}_{\mathcal O_X}(\Omega',\mathcal O_X)$, so the case $F=\mathcal O_X$ is the first statement of (1). The module $\Omega'$ is @{term:def:finite-locally-free-module/finite-locally-free} (see [@stacks-02G1, Lemma 29.35.12]). Hence $\mathcal T_{X/k}$ is @{term:def:finite-locally-free-module/finite-locally-free}, and the evaluation map $\Omega'\to\mathcal T_{X/k}^\vee=\Omega_{X/k}$ is an @{term:def:isomorphism-of-objects/isomorphism}. It sends $d'f$ to $v\mapsto v(d'f)$, and the derivation that corresponds to $v$ is $v\circ d'$, so it sends $d'f$ to $df$. Thus $(\Omega_{X/k},d)\cong(\Omega',d')$, which gives (3) and the first statement of (2). Let $G\subseteq\Omega'$ be the submodule that the sections $d'g$ generate, and let $q\colon\Omega'\to\Omega'/G$ be the quotient map. Then $q\circ d'=0=0\circ d'$, so $q=0$ by uniqueness, and $G=\Omega'$.
+Let $X$ be a smooth @{term:def:scheme-as-lrs/scheme}. Let $\Omega'$ be the module of differentials of $\mathcal O_X$ over $\pi^{-1}\mathcal O_k$, with its universal derivation $d'$ [@stacks-08RL, Definition 17.28.10]. By its definition, $\varphi\mapsto\varphi\circ d'$ is a bijection from $\operatorname{Hom}_{\mathcal O_X}(\Omega',F)$ to the derivations into $F$, for each $\mathcal O_X$-module $F$ [@stacks-08RL, Lemma 17.28.2]. The @{term:conv:calculus-setting} is $\operatorname{Hom}_{\mathcal O_X}(\Omega',\mathcal O_X)$, so the case $F=\mathcal O_X$ is the first statement of (1). The module $\Omega'$ is @{term:def:finite-locally-free-module/finite-locally-free} (see [@stacks-02G1, Lemma 29.35.12]). Hence $\mathcal T_{X/k}$ is @{term:def:finite-locally-free-module/finite-locally-free}, and the @{term:def:dualizable-object/evaluation-map} $\Omega'\to\mathcal T_{X/k}^\vee=\Omega_{X/k}$ is an @{term:def:isomorphism-of-objects/isomorphism}. It sends $d'f$ to $v\mapsto v(d'f)$, and the derivation that corresponds to $v$ is $v\circ d'$, so it sends $d'f$ to $df$. Thus $(\Omega_{X/k},d)\cong(\Omega',d')$, which gives (3) and the first statement of (2). Let $G\subseteq\Omega'$ be the submodule that the sections $d'g$ generate, and let $q\colon\Omega'\to\Omega'/G$ be the quotient map. Then $q\circ d'=0=0\circ d'$, so $q=0$ by uniqueness, and $G=\Omega'$.
 
 Let $X$ be a @{term:def:smooth-manifold/smooth-manifold}. The first statement of (1) is the definition in @conv:calculus-manifold-as-scheme. On a chart $U$ with coordinates $x_1,\ldots,x_n$, each derivation of $\mathcal O_U$ is $\sum_i\varphi_i\,\partial/\partial x_i$ for unique functions $\varphi_i$ [@Ram04, Chapter 2, Proposition 1.3]. So $\mathcal T_{X/\mathbb R}|_U$ is @{term:def:free-group-action/free} on the $\partial/\partial x_i$, and $\Omega_{X/\mathbb R}|_U$ is @{term:def:free-module/free} on the @{term:def:dualizable-object/dual} @{term:def:based-module}. The map $d$ is additive and is zero on constants, and $d(fg)(v)=v(fg)=f\,v(g)+g\,v(f)$. Since $dx_i(\partial/\partial x_j)=\delta_{ij}$, the $dx_i$ are the @{term:def:dualizable-object/dual} @{term:def:based-module}, which gives (2). For (3), both sides commute with finite direct sums, so let $F=\mathcal O_X$. The map $v\mapsto\operatorname{ev}_v$ from $\mathcal T_{X/\mathbb R}$ to $\operatorname{Hom}_{\mathcal O_X}(\Omega_{X/\mathbb R},\mathcal O_X)$ is an @{term:def:isomorphism-of-objects/isomorphism}, because $\mathcal T_{X/\mathbb R}$ is @{term:def:finite-locally-free-module/finite-locally-free}. Its inverse is $\varphi\mapsto\varphi\circ d$, because $(\operatorname{ev}_v\circ d)(f)=df(v)=v(f)$. $\square$
 :::
@@ -195,7 +195,7 @@ $$
 \nabla_v(f.s)=\partial_v(f).s+f.\nabla_v(s)\qquad\forall f\in\mathcal O_X,\ v\in\mathcal T_{X/k},\ s\in E,
 $$
 
-where here we identify $v\in\mathcal T_{X/k}$ with $\partial_v\in\operatorname{Der}_{\pi^{-1}\mathcal O_k}(\mathcal O_X,\mathcal O_X)$. Conversely, a family of $\pi^{-1}\mathcal O_k$-linear operators $\nabla_v$ that satisfies these identities and commutes with restriction determines a unique connection (@def:calculus-connection).
+where here we identify $v\in\mathcal T_{X/k}$ with $\partial_v\in\operatorname{Der}_{\pi^{-1}\mathcal O_k}(\mathcal O_X,\mathcal O_X)$. Conversely, a family of $\pi^{-1}\mathcal O_k$-linear operators $\nabla_v$ that satisfies these identities and @{term:def:commutative-diagram/commutes} with restriction determines a unique connection (@def:calculus-connection).
 :::
 
 ::: {.proof}
@@ -289,7 +289,7 @@ For $\alpha\in\Omega_{X/k}$ and $t\in E$, the definition gives $\nabla^1(f.(\alp
 R_\nabla(f.s)=\nabla^1(df\otimes s)+\nabla^1(f.\nabla(s))=-df\wedge\nabla(s)+df\wedge\nabla(s)+f.R_\nabla(s)=f.R_\nabla(s).
 \end{align*}
 
-Since $\Omega^2_{X/k}$ is @{term:def:finite-locally-free-module/finite-locally-free}, $\operatorname{Hom}_{\mathcal O_X}(E,\Omega^2_{X/k}\otimes E)\cong\operatorname{Hom}_{\mathcal O_X}(E,\operatorname{Hom}(\bigwedge^2\mathcal T_{X/k},E))$ by @def:calculus-valued-forms. The tensor–Hom adjunction identifies the last module with $\operatorname{Hom}_{\mathcal O_X}(\bigwedge^2\mathcal T_{X/k}\otimes E,E)$ and with $\operatorname{Hom}_{\mathcal O_X}(\bigwedge^2\mathcal T_{X/k},\operatorname{End}_{\mathcal O_X}(E))$, and @def:calculus-valued-forms identifies this with $\Omega^2_{X/k}(\operatorname{End}_{\mathcal O_X}(E))$. The @{term:def:isomorphism-of-objects/isomorphism} $E\otimes E^\vee\cong\operatorname{End}_{\mathcal O_X}(E)$ for @{term:def:finite-locally-free-module/finite-locally-free} $E$ is in @rmk:calculus-duality. $\square$
+Since $\Omega^2_{X/k}$ is @{term:def:finite-locally-free-module/finite-locally-free}, $\operatorname{Hom}_{\mathcal O_X}(E,\Omega^2_{X/k}\otimes E)\cong\operatorname{Hom}_{\mathcal O_X}(E,\operatorname{Hom}(\bigwedge^2\mathcal T_{X/k},E))$ by @def:calculus-valued-forms. The tensor–Hom @{term:def:adjunction} identifies the last module with $\operatorname{Hom}_{\mathcal O_X}(\bigwedge^2\mathcal T_{X/k}\otimes E,E)$ and with $\operatorname{Hom}_{\mathcal O_X}(\bigwedge^2\mathcal T_{X/k},\operatorname{End}_{\mathcal O_X}(E))$, and @def:calculus-valued-forms identifies this with $\Omega^2_{X/k}(\operatorname{End}_{\mathcal O_X}(E))$. The @{term:def:isomorphism-of-objects/isomorphism} $E\otimes E^\vee\cong\operatorname{End}_{\mathcal O_X}(E)$ for @{term:def:finite-locally-free-module/finite-locally-free} $E$ is in @rmk:calculus-duality. $\square$
 :::
 
 ::: {.definition #def:calculus-flat title="Flat connections" defines="flat connection; integrable connection; flat; integrable"}
@@ -303,9 +303,9 @@ In the analytic category, the following are equivalent:
 2. $R_\nabla=0$,
 3. @{term:def:transport-and-monodromy/parallel-transport} along small loops in $X$ is the identity,
 4. @{term:def:transport-and-monodromy/parallel-transport} along loops depends only on their homotopy class,
-5. for each $x\in X$, @{term:def:transport-and-monodromy/parallel-transport} induces a representation $\rho\colon\pi_1(X,x)\to\operatorname{GL}(E(x))$.
+5. for each $x\in X$, @{term:def:transport-and-monodromy/parallel-transport} induces a @{term:def:permutation-representation/representation} $\rho\colon\pi_1(X,x)\to\operatorname{GL}(E(x))$.
 
-@{term:def:transport-and-monodromy/initial-parallel-transport} is the transport along horizontal paths of [@Ram04, Ch. 5, §7], and the representation is that of [@Ram04, Ch. 5, Thm. 5.12].
+@{term:def:transport-and-monodromy/initial-parallel-transport} is the transport along horizontal paths of [@Ram04, Ch. 5, §7], and the @{term:def:permutation-representation/representation} is that of [@Ram04, Ch. 5, Thm. 5.12].
 :::
 
 ## Brackets and torsion {#sec-calculus-torsion}

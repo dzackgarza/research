@@ -18,7 +18,7 @@ general rational surface need not have ADE singularities. In the Coble
 problem the anti-bicanonical curve instead leads to the
 $\frac14(1,1)$ singularity of @prop:coble-quarter-singularity.
 On a smooth complex @{term:def:enriques-surface}, the two line bundles with a given numerical class differ by
-$K_Z$. @{term:def:numerical-polarization/initial-numerical-polarization} forgets this choice. For comparison,
+$K_Z$. @{term:def:numerical-polarization/initial-numerical-polarization} forgets this choice. For [comparison]{.other-sense},
 on an abelian variety $A$ an @{term:def:ample-line-bundle/ample-line-bundle} $L$ induces
 $$
 \lambda_L\colon A\longrightarrow A^\vee,\qquad
@@ -200,9 +200,9 @@ The orthogonality condition is the degree-two Coble construction of
 [@DK13, §8, p. 522], where on an @{term:def:unnodal-coble-point-set/unnodal} surface
 $h_\Co=F_1+F_2$ for @{term:def:nef-cone/nef} @{term:def:isotropic-subspace/isotropic-classes} with $F_1\cdot F_2=1$.
 It selects the quasi-polarizations used in the contraction and
-Enriques comparison. An [ordinary]{.other-sense} @{term:def:ample-line-bundle} @{term:def:numerical-polarization/polarization} on $S$ is the
+Enriques [comparison]{.other-sense}. An [ordinary]{.other-sense} @{term:def:ample-line-bundle} @{term:def:numerical-polarization/polarization} on $S$ is the
 different family datum of @def:coble-ample-family. The correspondence
-retaining both classes, and its comparison questions, are
+retaining both classes, and its [comparison]{.other-sense} questions, are
 @qst:coble-ample-quasipolarized-comparison.
 
 ::: {.proposition #prop:coble-polarization-degrees title="The degrees and null curve of the Coble quasi-polarization"}

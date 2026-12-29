@@ -21,7 +21,7 @@ The Clifford algebra is
 $$
 C(M,q)=T_R(M)/(v\otimes v-q(v)1\mid v\in M).
 $$
-It has a parity @{term:def:endomorphism-monoid/involution} $c\mapsto c'$ and a Clifford conjugation $c\mapsto\bar c$, the anti-involution with $\bar v=-v$ for $v\in M$. Put $N(c)=c\bar c$. A homogeneous unit $c$ acts by the twisted adjoint formula
+It has a parity @{term:def:endomorphism-monoid/involution} $c\mapsto c'$ and a Clifford conjugation $c\mapsto\bar c$, the anti-involution with $\bar v=-v$ for $v\in M$. Put $N(c)=c\bar c$. A homogeneous unit $c$ acts by the twisted [adjoint]{.other-sense} formula
 $$
 v\longmapsto c v(c')^{-1}.
 $$
@@ -31,7 +31,7 @@ G(A)=\{c\in C_A^\times:
 c\text{ is locally homogeneous},\quad
 cM_A(c')^{-1}=M_A,\ c\bar c=1\}.
 $$
-Locally homogeneous means homogeneous on an open cover of $\operatorname{Spec}A$, with the [degree]{.other-sense} allowed to vary between components. The twisted adjoint action defines $p\colon G\to O(q)$. A *norm-one Clifford lift* of $g\in O(q)(A)$ is an element of $p^{-1}(g)(A)$. Define $\operatorname{Spin}(M,q)(A)=G(A)\cap C_{A,0}$. Both functors are fppf sheaves.
+Locally homogeneous means homogeneous on an open cover of $\operatorname{Spec}A$, with the [degree]{.other-sense} allowed to vary between components. The twisted [adjoint]{.other-sense} action defines $p\colon G\to O(q)$. A *norm-one Clifford lift* of $g\in O(q)(A)$ is an element of $p^{-1}(g)(A)$. Define $\operatorname{Spin}(M,q)(A)=G(A)\cap C_{A,0}$. Both functors are fppf sheaves.
 
 ## Lifting torsors
 
@@ -43,7 +43,7 @@ Let $p\colon G\to H$ be a homomorphism of fppf sheaves of @{term:def:group/group
 $$
 1\longrightarrow K\longrightarrow G\longrightarrow I\longrightarrow1
 $$
-is @{term:def:exact-complex/exact}. For $g\in I(S)$, the @{term:def:fiber-cofiber} $P_g=p^{-1}(g)$ is a right $K$-torsor. There is an exact sequence of pointed sets
+is @{term:def:exact-complex/exact}. For $g\in I(S)$, the @{term:def:fiber-cofiber} $P_g=p^{-1}(g)$ is a right $K$-torsor. There is an @{term:def:exact-pair} of pointed sets
 $$
 1\longrightarrow K(S)\longrightarrow G(S)\longrightarrow I(S)
 \xrightarrow{\delta}H^1_{\mathrm{fppf}}(S,K),\qquad
@@ -63,7 +63,7 @@ For the Clifford map $p\colon G\to O(q)$, the sheaf $I$ consists of isometries w
 
 ## Discriminant modules and the classical exact sequence
 
-A *discriminant module* over $R$ is a pair $(P,f)$ consisting of an @{term:def:equivalence-of-categories/invertible} $R$-module and an @{term:def:isomorphism-of-objects/isomorphism} $f\colon P^{\otimes2}\simeq R$. Tensor product defines the @{term:def:group/group} $\operatorname{Disc}(R)$ of their @{term:def:isomorphism-of-objects/isomorphism} classes. There are [canonical]{.other-sense} identifications and an exact sequence
+A *discriminant module* over $R$ is a pair $(P,f)$ consisting of an @{term:def:equivalence-of-categories/invertible} $R$-module and an @{term:def:isomorphism-of-objects/isomorphism} $f\colon P^{\otimes2}\simeq R$. Tensor product defines the @{term:def:group/group} $\operatorname{Disc}(R)$ of their @{term:def:isomorphism-of-objects/isomorphism} classes. There are [canonical]{.other-sense} identifications and an @{term:def:exact-pair}
 $$
 \operatorname{Disc}(R)\simeq H^1_{\mathrm{fppf}}(R,\mu_2),\qquad
 1\longrightarrow R^\times/(R^\times)^2
@@ -98,7 +98,7 @@ Exactness gives $\operatorname{im}\operatorname{Spin}(M)=O_{\mathrm{rot}}(M)\cap
 
 ## Square classes and change of base
 
-If $\operatorname{Pic}(R)[2]=0$, the Kummer exact sequence identifies $\operatorname{Disc}(R)$ with $R^\times/(R^\times)^2$. This holds for $R=\mathbb Z$ and for fields.
+If $\operatorname{Pic}(R)[2]=0$, the Kummer @{term:def:exact-pair} identifies $\operatorname{Disc}(R)$ with $R^\times/(R^\times)^2$. This holds for $R=\mathbb Z$ and for fields.
 
 Let $(V,q)$ be a finite-dimensional quadratic space over a field $F$ of @{term:def:characteristic-of-field/characteristic} different from $2$, with @{term:def:polarization/nondegenerate} polar form. For an anisotropic vector $v$, the vector $v\in C(V,q)^\times$ lifts the @{term:def:reflection-in-a-vector/reflection} $s_v(x)=x-b_q(x,v)v/q(v)$. Consequently
 $$
@@ -128,7 +128,7 @@ $$
 E_R^{\mathrm{gen}}
 =O(M,q)(R)\mathbin{\times}_{O(V,q_F)(F)}\operatorname{Pin}(V)(F).
 $$
-There is an exact sequence
+There is an @{term:def:exact-pair}
 $$
 1\longrightarrow\mu_2(F)\longrightarrow E_R^{\mathrm{gen}}
 \longrightarrow O(M,q)(R)
@@ -214,7 +214,7 @@ $$
 \chi_{\mathrm{sp}}(g)=\operatorname{sgn}\qty{\theta_{\mathbb Q}^L(g)},
 \qquad K_{\mathbb R}(L)=\ker\chi_{\mathrm{sp}}.
 $$
-Here $\operatorname{sgn}\colon\mathbb Q^\times/(\mathbb Q^\times)^2\to\{+1,-1\}$ is induced by the real embedding; it identifies the real spinor @{term:def:spinor-norm/norm} with a sign. If $L$ is specified by a bilinear form $b$, use $q=b/2$ over $\mathbb Q$. This $q$ is integer-valued precisely when $L$ is @{term:def:even-lattice/even}. The exact comparison is
+Here $\operatorname{sgn}\colon\mathbb Q^\times/(\mathbb Q^\times)^2\to\{+1,-1\}$ is induced by the real embedding; it identifies the real spinor @{term:def:spinor-norm/norm} with a sign. If $L$ is specified by a bilinear form $b$, use $q=b/2$ over $\mathbb Q$. This $q$ is integer-valued precisely when $L$ is @{term:def:even-lattice/even}. The [exact]{.other-sense} [comparison]{.other-sense} is
 $$
 1\longrightarrow K_{\mathbb Q}(L)
 \longrightarrow K_{\mathbb R}(L)
@@ -231,7 +231,7 @@ $$
 \longrightarrow\operatorname{Disc}(\mathbb Q)
 \longrightarrow\operatorname{Disc}(\mathbb R)=\{+1,-1\}
 $$
-are injective on the @{term:def:codomain-of-a-map/image} of $\operatorname{Disc}(\mathbb Z)$. Therefore
+are @{term:def:injective-map/injective} on the @{term:def:codomain-of-a-map/image} of $\operatorname{Disc}(\mathbb Z)$. Therefore
 $$
 K_{\mathbb Z}(L)=K_{\mathbb Q}(L)=K_{\mathbb R}(L),
 \qquad
@@ -326,7 +326,7 @@ $$
 $$
 The notation $\widetilde O^+(L)$ denotes $\widetilde O_{\mathrm{sp}}^+(L)$ in [@Daw22, §§1.2–1.4], with discriminant form normalized as $b(x,x)\bmod2\mathbb Z$.
 
-There is also a @{term:conv:stable-subgroup/stable} rational spinor @{term:def:kernel-cokernel} $\widetilde K_{\mathbb Q}(L)=\ker\rho_L\cap K_{\mathbb Q}(L)$. Their precise comparison is
+There is also a @{term:conv:stable-subgroup/stable} rational spinor @{term:def:kernel-cokernel} $\widetilde K_{\mathbb Q}(L)=\ker\rho_L\cap K_{\mathbb Q}(L)$. Their precise [comparison]{.other-sense} is
 $$
 1\longrightarrow\widetilde K_{\mathbb Q}(L)
 \longrightarrow\widetilde O_{\mathrm{sp}}^+(L)
@@ -411,7 +411,7 @@ $$
 \qquad
 \widetilde Z(C)=\{c\in C:cx=xc'\text{ for every }x\in M\}.
 $$
-Twisted adjoint action gives
+Twisted [adjoint]{.other-sense} action gives
 $$
 1\longrightarrow\widetilde Z(C)^\times
 \longrightarrow\Gamma(M,q)
@@ -428,7 +428,7 @@ Let $M=\mathbb Z^2$ with $q(x,y)=x^2-2y^2$. Its polar Gram matrix is $\operatorn
 2. **Integral discriminant classes.** Since $\operatorname{Pic}(\mathbb Z)=0$, the @{term:def:codomain-of-a-map/image} of $\operatorname{Disc}(\mathbb Z)$ in $\operatorname{Disc}(\mathbb Q)$ consists of $[1]$ and $[-1]$. Each has @{term:def:even-lattice/even} $2$-adic valuation, whereas $[2]$ has [odd]{.other-sense} valuation.
 3. No element of $\operatorname{Disc}(\mathbb Z)$ specializes to this generic spinor obstruction. In particular, a $\operatorname{Disc}(\mathbb Z)$-valued invariant on all integral isometries, compatible with the stated generic spinor @{term:def:spinor-norm/norm}, cannot exist for this quadratic module.
 
-After passage to $\mathbb Z[1/2]$, the polar form is @{term:def:polarization/perfect} and $2$ is a unit. The class is then represented by the discriminant line with pairing $2$, or equivalently by the $\mu_2$-torsor $t^2=2$.
+After passage to $\mathbb Z[1/2]$, the polar form is @{term:def:polarization/perfect} and $2$ is a unit. The class is then [represented]{.other-sense} by the discriminant line with pairing $2$, or equivalently by the $\mu_2$-torsor $t^2=2$.
 
 For $L=M\oplus\langle2\rangle$, where the last summand has bilinear Gram matrix $(2)$, extend $g$ by the identity. Then $L$ has @{term:def:signature} $(2,1)$ and $\theta_{\mathbb Q}^L(g)=[2]$. Thus $g\in O_{\mathrm{sp}}^+(L)\setminus K_{\mathbb Q}(L)$.
 :::
@@ -437,7 +437,7 @@ For $L=M\oplus\langle2\rangle$, where the last summand has bilinear Gram matrix 
 
 ::: {.definition #def:vhs-monodromy title="Monodromy of a lattice-valued variation" defines="monodromy of a lattice-valued variation; m-v|$m_{\mathbb V}$; gamma-mathbb-v|$\Gamma_{\mathbb V}$"}
 
-Let $\mathbb V_{\mathbb Z}$ be a polarized integral variation of Hodge structure (@def:polarized-integral-vhs) of weight two on a connected complex manifold $B$, with a @{term:def:base-point-linear-system/base-point} $b$ and an isometry $\mathbb V_{\mathbb Z,b}\simeq L$. Its @{term:def:transport-and-monodromy/parallel-transport} (@rmk:calculus-flat-analytic) defines the representation @{term:def:vhs-monodromy/m-v} and its @{term:def:codomain-of-a-map/image} @{term:def:vhs-monodromy/gamma-mathbb-v} by
+Let $\mathbb V_{\mathbb Z}$ be a polarized integral variation of Hodge structure (@def:polarized-integral-vhs) of weight two on a connected complex manifold $B$, with a @{term:def:base-point-linear-system/base-point} $b$ and an isometry $\mathbb V_{\mathbb Z,b}\simeq L$. Its @{term:def:transport-and-monodromy/parallel-transport} (@rmk:calculus-flat-analytic) defines the @{term:def:permutation-representation/representation} @{term:def:vhs-monodromy/m-v} and its @{term:def:codomain-of-a-map/image} @{term:def:vhs-monodromy/gamma-mathbb-v} by
 $$
 m_{\mathbb V}\colon\pi_1(B,b)\longrightarrow O(L),\qquad
 \Gamma_{\mathbb V}=\operatorname{im}m_{\mathbb V}.
@@ -455,7 +455,7 @@ Fix a @{term:def:primitive-embedding} $P\hookrightarrow\Lambda_{\mathrm{K3}}$ of
 $$
 \Gamma(P)=\{\gamma\in O(\Lambda_{\mathrm{K3}}):\gamma|_P=1\}.
 $$
-Restriction to $T$ is injective. Its @{term:def:codomain-of-a-map/image} $\Gamma_P$ is
+Restriction to $T$ is @{term:def:injective-map/injective}. Its @{term:def:codomain-of-a-map/image} $\Gamma_P$ is
 $$
 \Gamma_P=\ker\qty{O(T)\to O(A_T,q_{A_T})}=\widetilde O(T),
 \qquad

@@ -1,7 +1,7 @@
 # Bilinear forms on the underlying module of an algebra {#sec-algebra-module-forms}
 
 Fix a commutative ring $R$.
-The tensor-hom adjunction of $R\text{-}\mathbf{Mod}$ identifies $R$-bilinear maps $M\times M\to R$ with $R$-module homomorphisms $M\tensor_R M\to R$ [@MM12]; the former are $\Bil_{R,R}(M)$ in @def:form-presheaves.
+The tensor-hom @{term:def:adjunction} of $R\text{-}\mathbf{Mod}$ identifies $R$-bilinear maps $M\times M\to R$ with $R$-module homomorphisms $M\tensor_R M\to R$ [@MM12]; the former are $\Bil_{R,R}(M)$ in @def:form-presheaves.
 
 ## Associative unital $R$-algebras {#sec-r-algebras}
 
@@ -33,7 +33,7 @@ $$
 \Hom_{R\text{-}\mathbf{Mod}}(M\tensor_R M,R).
 $$
 The tensor product is the tensor product of $R$-modules.
-By the tensor-hom adjunction this Hom-module is $\Bil_{R,R}(M)$ (@def:form-presheaves).
+By the tensor-hom @{term:def:adjunction} this Hom-module is $\Bil_{R,R}(M)$ (@def:form-presheaves).
 :::
 
 ::: {.definition #def:algebra-bilinear-form title="Algebra bilinear forms" defines="algebra bilinear form; algebra-bilinear-forms|algebra bilinear forms"}
@@ -104,7 +104,7 @@ From (2) to (1): if $B(x,y)=\eps(xy)$ then $B(xy,z)=\eps((xy)z)=\eps(x(yz))=B(x,
 :::
 
 ::: {.definition #def:frobenius-form title="Frobenius forms" defines="Frobenius form"}
-A linear form $\eps\colon A\to R$ is a @{term:def:frobenius-form} when $(x,y)\mapsto\eps(xy)$ is @{term:def:polarization/perfect} in the sense of @def:polarization: both adjoint (@def:pairing-adjoints) maps $A\to\Hom_R(A,R)$ are @{term:def:isomorphism-of-objects/isomorphisms} (see [@nlab:frobenius_algebra]).
+A linear form $\eps\colon A\to R$ is a @{term:def:frobenius-form} when $(x,y)\mapsto\eps(xy)$ is @{term:def:polarization/perfect} in the sense of @def:polarization: both @{term:def:pairing-adjoints/adjoint} maps $A\to\Hom_R(A,R)$ are @{term:def:isomorphism-of-objects/isomorphisms} (see [@nlab:frobenius_algebra]).
 :::
 
 ::: {.proposition #prop:structure-constants title="Structure constants"}

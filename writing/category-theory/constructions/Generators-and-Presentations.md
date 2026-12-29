@@ -32,23 +32,23 @@ For emptiness take $R=\bZ$, $I=\{1,2\}$, $M=N=\bZ$, $s(a,b)=a$ and $t(a,b)=b$: b
 
 ::: {.proposition #prop:generating-frame-is-structure title="A generating frame is chosen structure"}
 Write $U_I\colon\operatorname{GenFrame}_I(R)\to R\text{-}\mathbf{Mod}$ for the comma-category projection $(M,s)\mapsto M$.
-Then $U_I$ is faithful, and its homotopy @{term:def:fiber-over-point/fibre} over $M$ is equivalent to the discrete category on the set of surjections $R^{(I)}\twoheadrightarrow M$.
+Then $U_I$ is @{term:def:faithful-functor/faithful}, and its homotopy @{term:def:fiber-over-point/fibre} over $M$ is equivalent to the discrete category on the set of surjections $R^{(I)}\twoheadrightarrow M$.
 Moreover, $U_I$ is not full if $I\neq\varnothing$ and $R\neq0$; it is full if $I=\varnothing$ or $R=0$.
 Hence a @{term:def:generating-frame/generating-frame} is a chosen object of a @{term:def:fiber-over-point/fibre} of $U_I$, and $M$ admits one exactly when that set is nonempty.
 :::
 
 ::: {.proof}
-A @{term:def:cells/morphism} of $\operatorname{GenFrame}_I(R)$ is an $R$-linear map subject to a condition, so $U_I$ is @{term:def:injective-map/injective} on @{term:def:cells/morphisms} and faithful.
+A @{term:def:cells/morphism} of $\operatorname{GenFrame}_I(R)$ is an $R$-linear map subject to a condition, so $U_I$ is @{term:def:injective-map/injective} on @{term:def:cells/morphisms} and @{term:def:faithful-functor/faithful}.
 Suppose $I\neq\varnothing$ and $R\neq0$. Choose $i\in I$ and let $s=t\colon R^{(I)}\twoheadrightarrow R$ be projection onto the $i$th coordinate. The zero $R$-linear endomorphism of $R$ is not a @{term:def:cells/morphism} $(R,s)\to(R,t)$, since $0\circ s\neq t$; hence $U_I$ is not full.
 If $I=\varnothing$, any surjection $R^{(I)}=0\twoheadrightarrow M$ forces $M=0$. If $R=0$, every $R$-module is zero. In either case all @{term:def:cells/morphisms} between the available framed objects are the unique zero-module @{term:def:cells/morphisms}, so $U_I$ is full.
-An object of the homotopy @{term:def:fiber-over-point/fibre} is $((N,t),\varphi)$ with $\varphi\colon N\xrightarrow{\sim}M$. Send it to the surjection $\varphi t\colon R^{(I)}\twoheadrightarrow M$. A @{term:def:cells/morphism} to $((N',t'),\varphi')$ is a map $f$ with $ft=t'$ and $\varphi'f=\varphi$. The second equality forces $f=(\varphi')^{-1}\varphi$, and the first then holds exactly when $\varphi t=\varphi't'$. Every surjection $s$ is the @{term:def:codomain-of-a-map/image} of $((M,s),\id_M)$, so this is an equivalence with the discrete category of surjections. The strict @{term:def:fiber-over-point/fibre} consists of these representatives and their identity @{term:def:cells/morphisms}.
+An object of the homotopy @{term:def:fiber-over-point/fibre} is $((N,t),\varphi)$ with $\varphi\colon N\xrightarrow{\sim}M$. Send it to the surjection $\varphi t\colon R^{(I)}\twoheadrightarrow M$. A @{term:def:cells/morphism} to $((N',t'),\varphi')$ is a map $f$ with $ft=t'$ and $\varphi'f=\varphi$. The second equality forces $f=(\varphi')^{-1}\varphi$, and the first then holds exactly when $\varphi t=\varphi't'$. Every surjection $s$ is the @{term:def:codomain-of-a-map/image} of $((M,s),\id_M)$, so this is an @{term:def:equivalence-of-objects} with the discrete category of surjections. The strict @{term:def:fiber-over-point/fibre} consists of these representatives and their identity @{term:def:cells/morphisms}.
 :::
 
 ::: {.definition #def:coordinatized-module title="The two morphism conventions" defines="$\operatorname{Coord}_I(R)$"}
 
 Let @{term:def:coordinatized-module} be the category with the same objects as $\operatorname{GenFrame}_I(R)$ in which a @{term:def:cells/morphism} $(M,s)\to(N,t)$ is an arbitrary $R$-linear map $M\to N$.
-Its projection to $R\text{-}\mathbf{Mod}$ is fully faithful, so it is an equivalence (@def:equivalence-of-objects) onto the @{term:def:property-structure-stuff/replete-full-subcategory} of modules admitting an $I$-indexed @{term:def:generating-frame/generating-frame}, and by @def:property-structure-stuff it describes a property.
-The identity on objects and the inclusion on @{term:def:cells/morphisms} give a faithful functor
+Its projection to $R\text{-}\mathbf{Mod}$ is @{term:def:faithful-functor/fully-faithful}, so it is an @{term:def:equivalence-of-objects} onto the @{term:def:property-structure-stuff/replete-full-subcategory} of modules admitting an $I$-indexed @{term:def:generating-frame/generating-frame}, and by @def:property-structure-stuff it describes a property.
+The identity on objects and the inclusion on @{term:def:cells/morphisms} give a @{term:def:faithful-functor}
 $$
 \operatorname{GenFrame}_I(R)\too\operatorname{Coord}_I(R).
 $$
@@ -142,9 +142,9 @@ Then $q_NA_0d_M=fq_Md_M=0$, so $A_0d_M$ lands in $\ker q_N=\im d_N$; since $R^{m
 ::: {.example #ex:presentation-lift-not-unique title="Lifts to presentations are not unique"}
 
 Let $R\neq0$.
-Take the @{term:def:finite-presentation} $R\xrightarrow{\ \id\ }R\too0\too0$ of the zero module, with $m=n=1$, as both source and target, and let $f=0$.
+Take the @{term:def:finite-presentation} $R\xrightarrow{\ \id\ }R\too0\too0$ of the zero module, with $m=n=1$, as both @{term:def:globular-boundary} and @{term:def:globular-boundary/target}, and let $f=0$.
 For every $r\in R$ the pair $(A_1,A_0)=(r,r)$ is a @{term:def:cells/morphism} of $\operatorname{FinPres}(R)$ over $f$.
-The left square commutes because $\id\circ r=r\circ\id$, and the right square commutes because both composites $R\to0$ are zero.
+The left square @{term:def:commutative-diagram/commutes} because $\id\circ r=r\circ\id$, and the right square @{term:def:commutative-diagram/commutes} because both composites $R\to0$ are zero.
 Since $0\neq1$ in $R$, the pairs $(0,0)$ and $(1,1)$ are two different lifts of $f$.
 So the pair $(A_1,A_0)$ of @prop:presentation-lift is not determined by $f$.
 :::
@@ -193,16 +193,16 @@ $$
  M\otimes_{\bZ}M\simeq\bZ^9\oplus k^7,\qquad
  \operatorname{Hom}_{\bZ}(M,\bZ)\simeq\bZ^3.
 $$
-For the first identity, tensor the displayed direct sum with $k$ and use $k\otimes_{\bZ}k\simeq k$ by multiplication, whose inverse sends $\bar a$ to $\bar a\otimes1$. For the second, distribute tensor over both direct sums: the four terms have @{term:def:rank-of-free-module/ranks} or $k$-dimensions $9,3,3,1$. For the last, a map from $T$ to $\bZ$ vanishes since the @{term:def:codomain-of-a-map/image} of every element is annihilated by $2$. Evaluation of the three @{term:def:dualizable-object/dual} coordinate maps on the four generators consequently has matrix $[I_3\mid0]$.
+For the first identity, tensor the displayed direct sum with $k$ and use $k\otimes_{\bZ}k\simeq k$ by multiplication, whose inverse sends $\bar a$ to $\bar a\otimes1$. For the second, distribute tensor over both direct sums: the four terms have @{term:def:rank-of-free-module/ranks} or $k$-dimensions $9,3,3,1$. For the last, a map from $T$ to $\bZ$ vanishes since the @{term:def:codomain-of-a-map/image} of every element is annihilated by $2$. [Evaluation]{.other-sense} of the three @{term:def:dualizable-object/dual} coordinate maps on the four generators consequently has matrix $[I_3\mid0]$.
 :::
 
 ::: {.example #ex:integral-morphism-two-choices title="Two distinct integral maps and their subquotients"}
-Let $A=\bZ a_1\oplus\bZ a_2$ and $B=\bZ b_1\oplus\bZ b_2$ be separately specified @{term:def:based-module/based-modules}. The assignment $f(a_1)=b_1$, $f(a_2)=2b_1$ has matrix $\qty{\begin{smallmatrix}1&2\\0&0\end{smallmatrix}}$ in these @{term:def:based-module/bases}. Direct evaluation gives
+Let $A=\bZ a_1\oplus\bZ a_2$ and $B=\bZ b_1\oplus\bZ b_2$ be separately specified @{term:def:based-module/based-modules}. The assignment $f(a_1)=b_1$, $f(a_2)=2b_1$ has matrix $\qty{\begin{smallmatrix}1&2\\0&0\end{smallmatrix}}$ in these @{term:def:based-module/bases}. Direct [evaluation]{.other-sense} gives
 $$
  \ker f=\bZ(a_2-2a_1),\qquad \im f=\bZ b_1,\qquad
  \operatorname{coker} f\simeq\bZ b_2.
 $$
-In contrast $g(a_1)=b_1$, $g(a_2)=2b_2$ has matrix $\operatorname{diag}(1,2)$, is injective, and has @{term:def:abelian-category/image} $\bZ b_1\oplus2\bZ b_2$. This @{term:def:abelian-category/image} is @{term:def:free-module/free} of @{term:def:rank-of-free-module/rank} two. Its inclusion in $B$ has @{term:def:index} two, and its @{term:def:kernel-cokernel/cokernel} is $\bZ/2\bZ$, with quotient map $u b_1+v b_2\mapsto\bar v$. These statements follow from the coordinate formulas, which also supply the @{term:def:kernel-cokernel} inclusion, @{term:def:abelian-category/image} inclusion, and quotient maps.
+In contrast $g(a_1)=b_1$, $g(a_2)=2b_2$ has matrix $\operatorname{diag}(1,2)$, is @{term:def:injective-map/injective}, and has @{term:def:abelian-category/image} $\bZ b_1\oplus2\bZ b_2$. This @{term:def:abelian-category/image} is @{term:def:free-module/free} of @{term:def:rank-of-free-module/rank} two. Its inclusion in $B$ has @{term:def:index} two, and its @{term:def:kernel-cokernel/cokernel} is $\bZ/2\bZ$, with quotient map $u b_1+v b_2\mapsto\bar v$. These statements follow from the coordinate formulas, which also supply the @{term:def:kernel-cokernel} inclusion, @{term:def:abelian-category/image} inclusion, and quotient maps.
 
 For $A=B=\bZ$, multiplication by $2$ is an endomorphism but not an automorphism: its @{term:def:abelian-category/image} omits $1$.
 :::
@@ -239,13 +239,13 @@ Since $su(a,b)=a=s(a,b)$, the element $u$ fixes $(M,s)$, so the action of @prop:
 
 ::: {.definition #def:free-module-functor title="Free modules on a set" defines="$R^{(-)}$; eta-i|$\eta_I$"}
 
-Sending a set $I$ to $R^{(I)}$ and a function $\varphi\colon I\to J$ to the $R$-linear map $e_i\mapsto e_{\varphi(i)}$ defines the functor @{term:def:free-module-functor} from $\mathbf{Set}$ to $R\text{-}\mathbf{Mod}$. It is left adjoint to the underlying-set functor $U$.
+Sending a set $I$ to $R^{(I)}$ and a function $\varphi\colon I\to J$ to the $R$-linear map $e_i\mapsto e_{\varphi(i)}$ defines the functor @{term:def:free-module-functor} from $\mathbf{Set}$ to $R\text{-}\mathbf{Mod}$. It is @{term:def:adjunction/left-adjoint} to the underlying-set functor $U$.
 $$
 \adj{\mathbf{Set}}{R\text{-}\mathbf{Mod}}{R^{(-)}}{U},
 \qquad
 R^{(-)}\dashv U.
 $$
-The unit $\eta_I\colon I\to U\qty{R^{(I)}}$ sends $i$ to $e_i$, and the adjunction states that composition with $\eta_I$ is a bijection
+The unit $\eta_I\colon I\to U\qty{R^{(I)}}$ sends $i$ to $e_i$, and the @{term:def:adjunction} states that composition with $\eta_I$ is a bijection
 $$
 \Hom_{R\text{-}\mathbf{Mod}}\qty{R^{(I)},M}
 \xrightarrow{\ \sim\ }

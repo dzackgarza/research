@@ -102,7 +102,7 @@ $$
 $$
 where $\pi_{\operatorname{MM}(L)}$ is the @{term:def:kernel-cokernel/cokernel} @{term:def:cells/morphism} of @def:mm-obstruction-group. The value is independent of the choice of $h$.
 
-Moreover, the subgroup $K_L\Sigma^\sharp(L)\hookrightarrow\Sigma(L)$ gives the exact sequence
+Moreover, the subgroup $K_L\Sigma^\sharp(L)\hookrightarrow\Sigma(L)$ gives the @{term:def:exact-pair}
 $$
 1\too K_L\Sigma^\sharp(L)\too\Sigma(L)
 \twoheadrightarrow\ker\qty{\operatorname{MM}(L)\to g(L)}

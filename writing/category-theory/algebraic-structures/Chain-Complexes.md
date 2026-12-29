@@ -21,7 +21,7 @@ in $\mathbf{Ch}(\mca)$ is @{term:def:exact-complex/exact} if and only if, for ev
 $$
 0\to A_n\to B_n\to C_n\to0
 $$
-is exact in $\mca$ [@Wei94, Thm. 1.2.3, Ex. 1.2.4].
+is @{term:def:exact-pair/exact} in $\mca$ [@Wei94, Thm. 1.2.3, Ex. 1.2.4].
 :::
 
 ::: {.proof}
@@ -53,20 +53,20 @@ $$
 
 ::: {.definition #def:exact-complex title="Exactness" defines="exact at $n$; exact; short exact sequence; short-exact-sequences|short exact sequences"}
 
-A complex $C$ is @{term:def:exact-complex} if $H_n(C)=0$, and @{term:def:exact-complex/exact} if it is exact at every @{term:def:graded-object/degree}.
+A complex $C$ is @{term:def:exact-complex} if $H_n(C)=0$, and @{term:def:exact-complex/exact} if it is @{term:def:exact-complex/exact} at every @{term:def:graded-object/degree}.
 Exactness at $n$ and exactness are isomorphism-invariant properties of objects of $\mathbf{Ch}(\mca)$ and therefore define @{term:def:replete-subcategory/replete} @{term:def:subcategory/full-subcategories}, the second being the intersection over $n\in\bZ$ of the first.
 
 A @{term:def:exact-complex/short-exact-sequence}
 $$
 0\to A\xrightarrow{\,i\,}B\xrightarrow{\,p\,}C\to0
 $$
-is the complex concentrated in @{term:def:graded-object/degrees} $2,1,0$ with $d_2=i$ and $d_1=p$, together with the assertion that this complex is exact: exactness at $2$ says $i$ is monic, exactness at $1$ says $\im i$ and $\ker p$ are the same @{term:def:subobject-relation} of $B$, and exactness at $0$ says $p$ is epic.
+is the complex concentrated in @{term:def:graded-object/degrees} $2,1,0$ with $d_2=i$ and $d_1=p$, together with the assertion that this complex is @{term:def:exact-complex/exact}: exactness at $2$ says $i$ is monic, exactness at $1$ says $\im i$ and $\ker p$ are the same @{term:def:subobject-relation} of $B$, and exactness at $0$ says $p$ is epic.
 :::
 
 ::: {.definition #def:quasi-isomorphism title="Quasi-isomorphisms" defines="quasi-isomorphism; quasi-isomorphisms"}
 
 A @{term:def:chain-complexes/chain-map} $u\colon C\to D$ is a @{term:def:quasi-isomorphism} if $H_n(u)$ is an @{term:def:isomorphism-of-objects/isomorphism} for every $n$ [@Wei94, Def. 1.1.2].
-These are the weak equivalences (@def:quasi-isomorphism) of the model structure of @thm:projective-model-structure.
+These are the @{term:def:model-category/weak-equivalences} (@def:quasi-isomorphism) of the model structure of @thm:projective-model-structure.
 :::
 
 ::: {.theorem #thm:homology-les title="The long exact homology sequence"}
@@ -81,7 +81,7 @@ $$
 \cdots\too H_n(A)\xrightarrow{\,H_n(f)\,}H_n(B)\xrightarrow{\,H_n(g)\,}H_n(C)
 \xrightarrow{\ \del\ }H_{n-1}(A)\too\cdots
 $$
-is exact (@def:exact-complex) [@Wei94, Thm. 1.3.1].
+is @{term:def:exact-pair/exact} (see [@Wei94, Thm. 1.3.1]).
 :::
 
 ::: {.proof}
@@ -97,9 +97,9 @@ Z_{n-1}(B) \arrow[r] &
 Z_{n-1}(C) & {}
 \end{tikzcd}
 
-The top row is right exact, and the bottom row becomes left exact after inserting $0\to Z_{n-1}(A)$; neither is asserted short exact. To check the top middle term for modules, if $b$ maps to a boundary $d_Cc'$, lift $c'$ to $b'$ and replace $b$ by $b-d_Bb'$; it then lies in the @{term:def:abelian-category/image} of $A_n$. Surjectivity at the final top term follows from degreewise surjectivity. The bottom assertion follows from left exactness of @{term:def:kernel-cokernel/kernels} applied to the degreewise exact sequence. These statements and the snake-lemma diagram hold in any @{term:def:abelian-category}, as in [@Wei94, proof of Thm. 1.3.1, pp. 13–14].
+The top row is @{term:def:exact-pair/right-exact}, and the bottom row becomes @{term:def:exact-pair/left-exact} after inserting $0\to Z_{n-1}(A)$; neither is asserted short @{term:def:exact-pair/exact}. To check the top middle term for modules, if $b$ maps to a boundary $d_Cc'$, lift $c'$ to $b'$ and replace $b$ by $b-d_Bb'$; it then lies in the @{term:def:abelian-category/image} of $A_n$. Surjectivity at the final top term follows from degreewise surjectivity. The bottom assertion follows from left exactness of @{term:def:kernel-cokernel/kernels} applied to the degreewise @{term:def:exact-pair}. These statements and the snake-lemma diagram hold in any @{term:def:abelian-category}, as in [@Wei94, proof of Thm. 1.3.1, pp. 13–14].
 
-The vertical @{term:def:kernel-cokernel/kernels} are $H_n(A),H_n(B),H_n(C)$ and their @{term:def:kernel-cokernel/cokernels} are $H_{n-1}(A),H_{n-1}(B),H_{n-1}(C)$. The snake lemma in its right-exact-top/left-exact-bottom form gives those six terms. For modules the connecting map sends a cycle $c$ to the class of $a$ with $f(a)=d_Bb$, where $g(b)=c$; different choices change $a$ by a boundary. Applying the construction in each @{term:def:graded-object/degree} gives the full long exact sequence, with naturality inherited from the snake lemma.
+The vertical @{term:def:kernel-cokernel/kernels} are $H_n(A),H_n(B),H_n(C)$ and their @{term:def:kernel-cokernel/cokernels} are $H_{n-1}(A),H_{n-1}(B),H_{n-1}(C)$. The snake lemma in its right-exact-top/left-exact-bottom form gives those six terms. For modules the connecting map sends a cycle $c$ to the class of $a$ with $f(a)=d_Bb$, where $g(b)=c$; different choices change $a$ by a boundary. Applying the construction in each @{term:def:graded-object/degree} gives the full long @{term:def:exact-pair}, with naturality inherited from the snake lemma.
 :::
 
 ::: {.definition #def:chain-homotopy-equivalence title="Chain homotopies and chain equivalences" defines="chain homotopy; chain homotopy equivalence; chain equivalence; contractible complex; contractible; chain equivalences"}
@@ -169,7 +169,7 @@ The inclusion of $C$ and the projection onto $B[-1]$ form a @{term:def:exact-com
 $$
 0\too C\too\cone(f)\too B[-1]\too0,
 $$
-and $f$ is a @{term:def:quasi-isomorphism} if and only if $\cone(f)$ is exact (@def:exact-complex) [@Wei94, Cor. 1.5.4].
+and $f$ is a @{term:def:quasi-isomorphism} if and only if $\cone(f)$ is @{term:def:exact-complex/exact} (see [@Wei94, Cor. 1.5.4]).
 :::
 
 ## Forms on a chain complex {#sec-complex-forms}
@@ -239,7 +239,7 @@ $$
 $$
 Then $\beta\mapsto\beta^{\sharp}$ is a bijection from the bilinear forms of @{term:def:graded-object/degree} $n$ on $C$ to the @{term:def:chain-complexes/chain-maps} $C\to C^{n-*}$.
 
-The nondegeneracy condition for this strict form is that $\beta^\sharp$ be a @{term:def:chain-homotopy-equivalence/chain-homotopy-equivalence}. A Poincaré complex in @def:poincare-complex additionally includes its specified @{term:def:complex-form/symmetric} or quadratic structure; the leading equivalence alone does not supply those coherence data.
+The nondegeneracy condition for this strict form is that $\beta^\sharp$ be a @{term:def:chain-homotopy-equivalence/chain-homotopy-equivalence}. A Poincaré complex in @def:poincare-complex additionally includes its specified @{term:def:complex-form/symmetric} or quadratic structure; the leading [equivalence]{.other-sense} alone does not supply those coherence data.
 :::
 
 ::: {.proof}
@@ -341,7 +341,7 @@ $$
 is @{term:def:exact-complex/exact}.
 It is a @{term:def:resolution/projective-resolution} if every $P_i$ is @{term:def:projective-module/projective} and a @{term:def:resolution/free-resolution} if every $P_i$ is @{term:def:free-module/free} (see [@Wei94, Def. 2.2.4]).
 Every $R$-module has a @{term:def:resolution/projective-resolution}, and every object of an @{term:def:abelian-category} with enough @{term:def:projective-module/projectives} has one [@Wei94, Lem. 2.2.5].
-A @{term:def:resolution/projective-resolution} of $M$ is a cofibrant replacement of $M$ in the @{term:def:projective-module/projective} model structure on bounded-below complexes. For modules, the free-on-sets cotriple of @def:comonad-resolution produces an [ordinary]{.other-sense} @{term:def:resolution/free-resolution} (see [@Wei94, 8.6.14]); the relative bar cotriple of [@Wei94, 8.6.12] gives an exact resolution whose terms need not be @{term:def:projective-module/projective}.
+A @{term:def:resolution/projective-resolution} of $M$ is a cofibrant replacement of $M$ in the @{term:def:projective-module/projective} model structure on bounded-below complexes. For modules, the free-on-sets cotriple of @def:comonad-resolution produces an [ordinary]{.other-sense} @{term:def:resolution/free-resolution} (see [@Wei94, 8.6.14]); the relative bar cotriple of [@Wei94, 8.6.12] gives an @{term:def:exact-complex/exact} resolution whose terms need not be @{term:def:projective-module/projective}.
 :::
 
 ::: {.theorem #thm:resolution-comparison title="Comparison of resolutions"}
@@ -402,13 +402,13 @@ In either the local or graded setting, if $M$ admits a degreewise finite @{term:
 
 ::: {.proof}
 
-Write $K_0=M$. In the local case, choose lifts of a @{term:def:based-module} of the finite-dimensional residue vector space $K_i/\mathfrak m K_i$ and let $F_i\to K_i$ be the map from the @{term:def:free-module} on those lifts. Nakayama's lemma ([@stacks-00DV]) proves that the map is onto when $K_i$ is @{term:def:module-subcategories}. Since the induced residue-space map is an @{term:def:isomorphism-of-objects/isomorphism}, its @{term:def:kernel-cokernel} $K_{i+1}$ is contained in $\mathfrak m F_i$. Noetherianity ensures that $K_{i+1}$ is @{term:def:module-subcategories}. Iterating, and composing $F_{i+1}\to K_{i+1}$ with the inclusion in $F_i$, gives the required exact @{term:def:minimal-resolution/minimal} complex. The same induction proves the stated more general sufficient condition. In the graded case choose homogeneous residue-space @{term:def:based-module/bases} and give each [free]{.other-sense} generator the @{term:def:graded-object/degree} of its lift. Each finite graded module over a nonnegatively graded ring is bounded below in internal @{term:def:graded-object/degree}; if a bounded-below graded module $N$ satisfies $N=R_{>0}N$, its least nonzero homogeneous @{term:def:degree-of-polynomial/degree} would be strictly greater than itself. Thus $N=0$, giving graded Nakayama and the same induction in graded modules. Noetherianity again ensures that each @{term:def:kernel-cokernel} is finite.
+Write $K_0=M$. In the local case, choose lifts of a @{term:def:based-module} of the finite-dimensional residue vector space $K_i/\mathfrak m K_i$ and let $F_i\to K_i$ be the map from the @{term:def:free-module} on those lifts. Nakayama's lemma ([@stacks-00DV]) proves that the map is onto when $K_i$ is @{term:def:module-subcategories}. Since the induced residue-space map is an @{term:def:isomorphism-of-objects/isomorphism}, its @{term:def:kernel-cokernel} $K_{i+1}$ is contained in $\mathfrak m F_i$. Noetherianity ensures that $K_{i+1}$ is @{term:def:module-subcategories}. Iterating, and composing $F_{i+1}\to K_{i+1}$ with the inclusion in $F_i$, gives the required @{term:def:exact-complex/exact} @{term:def:minimal-resolution/minimal} complex. The same induction proves the stated more general sufficient condition. In the graded case choose homogeneous residue-space @{term:def:based-module/bases} and give each [free]{.other-sense} generator the @{term:def:graded-object/degree} of its lift. Each finite graded module over a nonnegatively graded ring is bounded below in internal @{term:def:graded-object/degree}; if a bounded-below graded module $N$ satisfies $N=R_{>0}N$, its least nonzero homogeneous @{term:def:degree-of-polynomial/degree} would be strictly greater than itself. Thus $N=0$, giving graded Nakayama and the same induction in graded modules. Noetherianity again ensures that each @{term:def:kernel-cokernel} is finite.
 
 For splitting, use @thm:resolution-comparison to choose @{term:def:chain-complexes/chain-maps} $a:F\to G$ and $b:G\to F$ lifting the identity of $M$, in the indicated category. Their composite $ba$ is chain homotopic to $\id_F$. Minimality implies $(ba)_i\equiv\id_{F_i}\pmod{\mathfrak m}$, since both terms of the homotopy formula contain a differential of $F$. In the local case the determinant of $(ba)_i$ is a unit (finite freeness is essential here). In the graded case its @{term:def:kernel-cokernel/cokernel} is a bounded-below graded module and is zero by graded Nakayama, so $(ba)_i$ is surjective; since $F_i$ is finite @{term:def:free-module/free}, a right inverse gives a unit determinant and hence invertibility. Its inverse is graded since the map is graded and bijective. Thus $ba$ is a chain automorphism, and replacing $b$ by $(ba)^{-1}b$ makes $ba=\id_F$. In particular $a$ identifies $F$ with a direct summand complex of $G$, with complementary complex $C=\ker b$.
 
-A @{term:def:split-short-exact-sequence/split} injection $F_i\to G_i$ remains injective modulo $\mathfrak m$. The @{term:def:abelian-category/images} of a finite @{term:def:based-module} of $F_i$ have finite support in a @{term:def:based-module} of $G_i$, and some square minor of size $\operatorname{rank}F_i$ is @{term:def:equivalence-of-categories/invertible} modulo $\mathfrak m$. In the local case this minor has unit determinant. In the graded case choose the minor separately for each residue-space @{term:def:degree-of-polynomial/degree}, with homogeneous coordinates of the same @{term:def:degree-of-polynomial/degrees} as the source generators; the selected @{term:def:free-module/free} summand then has the same multiset of generator @{term:def:graded-object/degrees} as $F_i$. Its projection matrix has determinant of @{term:def:graded-object/degree} zero, nonzero modulo $R_{>0}$, so its determinant is a unit in $k$. The projection of $a(F_i)$ to that selected @{term:def:free-module/free} summand is therefore an @{term:def:isomorphism-of-objects/isomorphism}. In the decomposition of $G_i$ into the selected summand and the span of the remaining @{term:def:based-module} vectors, $a(F_i)$ is the graph of a linear map out of the selected summand. The quotient $G_i/a(F_i)$ is isomorphic to the span of the remaining @{term:def:based-module} vectors, so is @{term:def:free-module/free} (graded @{term:def:free-module/free} in the graded case). Since $C_i\simeq G_i/a(F_i)$, this proves freeness without a finite-rank assumption on $G_i$.
+A @{term:def:split-short-exact-sequence/split} injection $F_i\to G_i$ remains @{term:def:injective-map/injective} modulo $\mathfrak m$. The @{term:def:abelian-category/images} of a finite @{term:def:based-module} of $F_i$ have finite support in a @{term:def:based-module} of $G_i$, and some square minor of size $\operatorname{rank}F_i$ is @{term:def:equivalence-of-categories/invertible} modulo $\mathfrak m$. In the local case this minor has unit determinant. In the graded case choose the minor separately for each residue-space @{term:def:degree-of-polynomial/degree}, with homogeneous coordinates of the same @{term:def:degree-of-polynomial/degrees} as the @{term:def:globular-boundary} generators; the selected @{term:def:free-module/free} summand then has the same multiset of generator @{term:def:graded-object/degrees} as $F_i$. Its projection matrix has determinant of @{term:def:graded-object/degree} zero, nonzero modulo $R_{>0}$, so its determinant is a unit in $k$. The projection of $a(F_i)$ to that selected @{term:def:free-module/free} summand is therefore an @{term:def:isomorphism-of-objects/isomorphism}. In the decomposition of $G_i$ into the selected summand and the span of the remaining @{term:def:based-module} vectors, $a(F_i)$ is the graph of a linear map out of the selected summand. The quotient $G_i/a(F_i)$ is isomorphic to the span of the remaining @{term:def:based-module} vectors, so is @{term:def:free-module/free} (graded @{term:def:free-module/free} in the graded case). Since $C_i\simeq G_i/a(F_i)$, this proves freeness without a finite-rank assumption on $G_i$.
 
-The augmentations of $F$ and $G$ agree under $a$, hence $C$ is exact, with zero augmentation. A bounded-below exact complex of @{term:def:projective-module/projective-modules} is contractible: writing $Z_i=\ker(d_i:C_i\to C_{i-1})$ with $C_{-1}=0$, the exact sequences $0\to Z_i\to C_i\to Z_{i-1}\to0$ @{term:def:split-short-exact-sequence/split} inductively starting at $Z_0=C_0$, since each previous $Z_{i-1}$ is @{term:def:projective-module/projective} and then $Z_i$ is a direct summand of $C_i$. The splittings provide the contracting homotopy; this argument also works in graded modules. Finally if $G$ is [minimal]{.other-sense}, its direct summand $C$ is [minimal]{.other-sense}. Exactness and minimality give $C_0=\mathfrak m C_0$, which forces $C_0=0$ because a nonzero @{term:def:free-module}, of any @{term:def:rank-of-free-module/rank}, has nonzero residue vector space. Inductively $C_{i-1}=0$ gives $C_i=\im d_{i+1}\subseteq\mathfrak m C_i$, so $C_i=0$. Thus $C=0$ and the @{term:def:minimal-resolution/minimal-resolution} is unique up to @{term:def:isomorphism-of-objects/isomorphism}.
+The augmentations of $F$ and $G$ agree under $a$, hence $C$ is @{term:def:exact-complex/exact}, with zero augmentation. A bounded-below @{term:def:exact-complex/exact} complex of @{term:def:projective-module/projective-modules} is contractible: writing $Z_i=\ker(d_i:C_i\to C_{i-1})$ with $C_{-1}=0$, the @{term:def:exact-pair/exact-sequences} $0\to Z_i\to C_i\to Z_{i-1}\to0$ @{term:def:split-short-exact-sequence/split} inductively starting at $Z_0=C_0$, since each previous $Z_{i-1}$ is @{term:def:projective-module/projective} and then $Z_i$ is a direct summand of $C_i$. The splittings provide the contracting homotopy; this argument also works in graded modules. Finally if $G$ is [minimal]{.other-sense}, its direct summand $C$ is [minimal]{.other-sense}. Exactness and minimality give $C_0=\mathfrak m C_0$, which forces $C_0=0$ because a nonzero @{term:def:free-module}, of any @{term:def:rank-of-free-module/rank}, has nonzero residue vector space. Inductively $C_{i-1}=0$ gives $C_i=\im d_{i+1}\subseteq\mathfrak m C_i$, so $C_i=0$. Thus $C=0$ and the @{term:def:minimal-resolution/minimal-resolution} is unique up to @{term:def:isomorphism-of-objects/isomorphism}.
 
 :::
 
@@ -435,13 +435,13 @@ Given $x\in F_1$, choose $y\in\mathfrak m F_1$ with $d_1(y)=d_1(x)$. Then $x-y\i
 
 ::: {.definition #def:derived-functor title="Left and right derived functors" defines="left derived functors; l-i-f|$L_iF$; right derived functors; r-i-f|$R^iF$"}
 
-Let $F\colon\mca\to\mathcal B$ be a right exact functor of @{term:def:abelian-category/abelian-categories} and let $\mca$ have enough @{term:def:projective-module/projectives} (@def:module-subcategories).
+Let $F\colon\mca\to\mathcal B$ be a @{term:def:exact-pair/right-exact} functor of @{term:def:abelian-category/abelian-categories} and let $\mca$ have enough @{term:def:projective-module/projectives} (@def:module-subcategories).
 For $A\in\mca$ choose a @{term:def:resolution/projective-resolution} $P\to A$ and set
 $$
 L_iF(A)=H_i\qty{F(P)}.
 $$
 A second @{term:def:resolution/projective-resolution} gives a canonically isomorphic object, and the lift of @thm:resolution-comparison makes each $L_iF$ a functor $\mca\to\mathcal B$ [@Wei94, §2.4, Lem. 2.4.1, Lem. 2.4.4].
-For a left exact $F$ and an $\mca$ with enough @{term:def:injective-map/injectives}, the @{term:def:derived-functor/right-derived-functors} $R^iF$ are defined dually from injective resolutions [@Wei94, §2.5].
+For a @{term:def:exact-pair/left-exact} $F$ and an $\mca$ with enough @{term:def:injective-map/injectives}, the @{term:def:derived-functor/right-derived-functors} $R^iF$ are defined dually from [injective]{.other-sense} resolutions [@Wei94, §2.5].
 :::
 
 ::: {.definition #def:ext-tor title="Ext and Tor" defines="Ext; ext-i-r|$\Ext^i_R$; Tor; tor-r-n|$\Tor^R_n$"}

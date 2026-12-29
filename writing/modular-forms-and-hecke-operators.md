@@ -49,7 +49,7 @@ The analytic modular curve is $Y(\Gamma)=\Gamma\backslash\mathfrak H$.
 Adding the $\Gamma$-orbits in $\mathbb P^1(\mathbb Q)$ gives its compactification
 $X(\Gamma)$. Write $Y_0(N),Y_1(N),Y(N)$, and similarly $X_0(N),X_1(N),X(N)$.
 Their moduli descriptions use [elliptic]{.other-sense} curves with, respectively, a cyclic
-subgroup of order $N$, a point of exact order $N$, or a full level-$N$ @{term:def:based-module}
+subgroup of order $N$, a point of [exact]{.other-sense} order $N$, or a full level-$N$ @{term:def:based-module}
 (with the Weil-pairing convention fixing a connected component). Coarse curves
 retain the quotient points; the moduli stack also retains their automorphisms
 [@DS05, §§1.5 and 2.1–2.4].
@@ -189,7 +189,7 @@ E[n]=\frac{\frac1n\Lambda}{\Lambda}
 \cong(\mathbb Z/n\mathbb Z)^2.
 $$
 
-Its points are represented by $(a+b\tau)/n$, $0\leq a,b<n$: the points of
+Its points are [represented]{.other-sense} by $(a+b\tau)/n$, $0\leq a,b<n$: the points of
 $\frac1n\Lambda$ in the half-open fundamental parallelogram. For
 $\mathbb C^g/\Lambda$, the same calculation gives
 $(\mathbb Z/n\mathbb Z)^{2g}$ and $n^{2g}$ points. This is complex torsion;
@@ -202,7 +202,7 @@ Let $\mathbb A_{\mathbb Q}$ be the adele ring of $\mathbb Q$. A weight-$k$
 modular form $f$ of level $\Gamma_0(N)$ and character $\chi$ adelizes to an
 automorphic form on $\operatorname{GL}_2(\mathbb A_{\mathbb Q})$. If $f$ is
 nonzero, cuspidal, and a Hecke eigenform, its adelization generates an
-@{term:def:irreducible-closed-subset/irreducible} cuspidal automorphic representation $\pi_f$
+@{term:def:irreducible-closed-subset/irreducible} cuspidal automorphic [representation]{.other-sense} $\pi_f$
 [@Bum97, §3.6, Eq. (6.3) and Theorem 3.6.1]. At a prime $p\nmid N$, the spherical Hecke
 character of $\pi_f$ is determined by the classical Hecke eigenvalues and
 $\chi(p)$ [@Bum97, proof of Theorem 3.6.1]. In the unitary normalization,

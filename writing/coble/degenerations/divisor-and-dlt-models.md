@@ -103,7 +103,7 @@ $n_{ij}=L_i\cdot D_{ij}$ [@ABE22, Definition 5.19]. Quotients by the
 Consider the ramification divisor and the Enriques K3 degenerations
 of [@AEGS25, §4.1]. The combinatorial data of their @{term:def:coble-divisor-model/divisor-models} can
 be chosen constant for a fixed Picard--Lefschetz transformation. In
-Type III these data are represented by
+Type III these data are [represented]{.other-sense} by
 $(\Gamma(\mcx_0),R_{\IA})$: the triangulated integral-affine sphere,
 its component-pair deformation types, and the @{term:def:numerical-polarization/polarization} classes
 under topological identifications. They determine the combinatorial

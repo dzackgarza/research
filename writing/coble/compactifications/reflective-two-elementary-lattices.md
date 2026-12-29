@@ -152,8 +152,8 @@ A @{term:def:coxeter-vinberg-diagram} $\Gamma$ is @{term:def:built-on-top-of} a 
 
 ::: {.theorem #thm:coxeter-built-on-complete-graphs title="Coxeter--Vinberg diagrams on the line $r + a = 22$"}
 
-For $n = 3, 4, 5, 6$ the @{term:def:coxeter-vinberg-diagram} $\Gamma_r$ (@def:coxeter-vinberg-diagram) of the @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} $(10 + n,\, 12 - n,\, 1)$ is @{term:def:built-on-top-of} $K_n^{(2)}$ (@def:built-on-top-of), where $K_n$ is the complete graph on $n$ vertices.
-The diagram of $(18, 4, 0)$ is @{term:def:built-on-top-of} $K_{4,4}^{(2)}$, the complete bipartite graph on $4 + 4$ vertices, and that of $(14, 8, 0)$ on top of $D_4^{(2)}$.
+For $n = 3, 4, 5, 6$ the @{term:def:coxeter-vinberg-diagram} $\Gamma_r$ (@def:coxeter-vinberg-diagram) of the @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} $(10 + n,\, 12 - n,\, 1)$ is @{term:def:built-on-top-of} $K_n^{(2)}$ (@def:built-on-top-of), where $K_n$ is the [complete]{.other-sense} graph on $n$ vertices.
+The diagram of $(18, 4, 0)$ is @{term:def:built-on-top-of} $K_{4,4}^{(2)}$, the [complete]{.other-sense} bipartite graph on $4 + 4$ vertices, and that of $(14, 8, 0)$ on top of $D_4^{(2)}$.
 In each case a main root $\alpha$ and an additional root $\beta$ are joined exactly when $\alpha\cdot\beta = 2$.
 In every case
 $$
@@ -415,9 +415,9 @@ Each @{term:def:lattice/lattice} $U(2)\oplus K_i$ has @{term:def:signature} $(1,
 Let $M$ be a @{term:def:lattice/lattice} of @tbl-coble-lattices with invariants $(10+n,\, 12-n,\, \delta)$, let $N = M^{\perp\lkt}$ be its @{term:def:orthogonal-complement/orthogonal-complement} (@prop:coble-table-invariants), and let $\Orth(N)$ act on the @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} of $N$.
 Then:
 
-1. The @{term:def:two-elementary-isotropic-types/odd} @{term:def:mirror-move} of @def:mirror-move from $M$ has no target, since the @{term:def:lattice/lattice} $(10-n,\, 12-n,\, \delta)$ violates the condition $a \leq p+q$ of @thm:two-elementary-classification.
-2. The @{term:def:two-elementary-isotropic-types/even-ordinary} move has the target $(10-n,\, 10-n,\, \delta)$ of @{term:def:signature} $(1,\, 9-n)$, which exists for every row with $n \leqslant 9$; for $n = 10$ the complement $N$ is @{term:def:definiteness/positive-definite} and admits no @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vector}, so no move at all.
-3. The @{term:def:two-elementary-isotropic-types/even-characteristic} move, possible only from the rows with $\delta = 1$ --- the @{term:def:lattice-coparity} of $N = M^{\perp\lkt}$ equals that of $M$, their discriminant forms differing by the sign of @thm:nikulin-gluing --- has the target $(10-n,\, 10-n,\, 0)$; by the condition $\delta = 0$, $a = p+q$ of @thm:two-elementary-classification, this @{term:def:lattice/lattice} exists only for $n \equiv 0 \pmod 8$, that is for the row $n = 8$ with $\delta = 1$.
+1. The @{term:def:two-elementary-isotropic-types/odd} @{term:def:mirror-move} of @def:mirror-move from $M$ has no @{term:def:mirror-move/target}, since the @{term:def:lattice/lattice} $(10-n,\, 12-n,\, \delta)$ violates the condition $a \leq p+q$ of @thm:two-elementary-classification.
+2. The @{term:def:two-elementary-isotropic-types/even-ordinary} move has the @{term:def:mirror-move/target} $(10-n,\, 10-n,\, \delta)$ of @{term:def:signature} $(1,\, 9-n)$, which exists for every row with $n \leqslant 9$; for $n = 10$ the complement $N$ is @{term:def:definiteness/positive-definite} and admits no @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vector}, so no move at all.
+3. The @{term:def:two-elementary-isotropic-types/even-characteristic} move, possible only from the rows with $\delta = 1$ --- the @{term:def:lattice-coparity} of $N = M^{\perp\lkt}$ equals that of $M$, their discriminant forms differing by the sign of @thm:nikulin-gluing --- has the @{term:def:mirror-move/target} $(10-n,\, 10-n,\, 0)$; by the condition $\delta = 0$, $a = p+q$ of @thm:two-elementary-classification, this @{term:def:lattice/lattice} exists only for $n \equiv 0 \pmod 8$, that is for the row $n = 8$ with $\delta = 1$.
 
 For the three non-reflective rows of @cor:coble-table-reflectivity the boundary @{term:def:lattice/lattices} of the $0$-cusps of $\bD(N)/\Orth(N)$ are therefore:
 
@@ -435,15 +435,15 @@ For $n = 10$ the complement $N = \latI_{2,0}(2)$ is @{term:def:definiteness/posi
 
 ::: {.proof}
 
-By @def:mirror-move, equivalently [@AE22, Def. 5.6 and Thm. 5.8, printed p. 23], the $\Orth(N)$-orbits of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} of $N$ correspond to the @{term:def:mirror-move/mirror-moves} from $M$, and a move is possible exactly when its target exists as an @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} with the target's @{term:def:signature} and invariants (@thm:two-elementary-classification).
-The move replaces $N$ with $\overline{T}_\eta = \eta^{\perp N}/\eta$ for a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} $\eta \in N$ of the specified type, and the target invariants are $(20 - \rank M,\, a(M) - 2\varepsilon,\, \delta')$ for the @{term:def:two-elementary-isotropic-types/even} moves and $(20 - \rank M,\, a(M),\, \delta)$ for the @{term:def:two-elementary-isotropic-types/odd} move.
-Substituting $\rank M = 10+n$ and $a(M) = 12-n$ gives targets of @{term:def:rank-of-free-module/ranks} $10-n$ and @{term:def:signature/signatures} $(1,\, 9-n)$, empty for $n = 10$, where $N$ is @{term:def:definiteness/positive-definite}.
+By @def:mirror-move, equivalently [@AE22, Def. 5.6 and Thm. 5.8, printed p. 23], the $\Orth(N)$-orbits of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} of $N$ correspond to the @{term:def:mirror-move/mirror-moves} from $M$, and a move is possible exactly when its @{term:def:mirror-move/target} exists as an @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} with the @{term:def:mirror-move/target}'s @{term:def:signature} and invariants (@thm:two-elementary-classification).
+The move replaces $N$ with $\overline{T}_\eta = \eta^{\perp N}/\eta$ for a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} $\eta \in N$ of the specified type, and the @{term:def:mirror-move/target} invariants are $(20 - \rank M,\, a(M) - 2\varepsilon,\, \delta')$ for the @{term:def:two-elementary-isotropic-types/even} moves and $(20 - \rank M,\, a(M),\, \delta)$ for the @{term:def:two-elementary-isotropic-types/odd} move.
+Substituting $\rank M = 10+n$ and $a(M) = 12-n$ gives @{term:def:mirror-move/targets} of @{term:def:rank-of-free-module/ranks} $10-n$ and @{term:def:signature/signatures} $(1,\, 9-n)$, empty for $n = 10$, where $N$ is @{term:def:definiteness/positive-definite}.
 
-(1) The @{term:def:two-elementary-isotropic-types/odd} target $(10-n,\, 12-n,\, \delta)$ has $a = 12-n > 10-n = p+q$, so no such @{term:def:lattice/lattice} exists.
-(2) The @{term:def:two-elementary-isotropic-types/even-ordinary} target $(10-n,\, 10-n,\, \delta)$ satisfies $a = p+q$ and $p + q + a = 2(10-n)$, with $p - q = n - 8$.
+(1) The @{term:def:two-elementary-isotropic-types/odd} @{term:def:mirror-move/target} $(10-n,\, 12-n,\, \delta)$ has $a = 12-n > 10-n = p+q$, so no such @{term:def:lattice/lattice} exists.
+(2) The @{term:def:two-elementary-isotropic-types/even-ordinary} @{term:def:mirror-move/target} $(10-n,\, 10-n,\, \delta)$ satisfies $a = p+q$ and $p + q + a = 2(10-n)$, with $p - q = n - 8$.
 For $\delta = 1$ the implications of @thm:two-elementary-classification with antecedent $\delta = 0$ are vacuous, and the implications for $a = 1$ and $a = 2$ hold for the rows $n = 9$ and $n = 8$, since $p - q = 1 \equiv \pm 1 \pmod 8$ and $p - q = 0 \not\equiv 4 \pmod 8$; for $\delta = 0$, which occurs for the single row $n = 8$ of the table, the theorem requires $p - q \equiv 0 \pmod 8$, which holds.
-So the target exists for every row with $n \leqslant 9$.
-(3) The @{term:def:two-elementary-isotropic-types/even-characteristic} target $(10-n,\, 10-n,\, 0)$ has $\delta = 0$ and $a = p+q$, so @thm:two-elementary-classification forces $p - q = n - 8 \equiv 0 \pmod 8$, which within $1 \leq n \leq 10$ holds only for $n = 8$.
+So the @{term:def:mirror-move/target} exists for every row with $n \leqslant 9$.
+(3) The @{term:def:two-elementary-isotropic-types/even-characteristic} @{term:def:mirror-move/target} $(10-n,\, 10-n,\, 0)$ has $\delta = 0$ and $a = p+q$, so @thm:two-elementary-classification forces $p - q = n - 8 \equiv 0 \pmod 8$, which within $1 \leq n \leq 10$ holds only for $n = 8$.
 
 The boundary @{term:def:lattice/lattices} of the three non-reflective rows follow by substitution, and their @{term:def:rank-of-free-module/ranks} plus @{term:def:coble-discriminant-forms/generator-lengths} are $2(10-n) \leqslant 18$.
 For $n = 1$ the @{term:def:lattice/lattice} $(9,9,1)$ differs from both exceptions of [@Nik79b, Thm. 0.2.3], having invariants distinct from $U \oplus E_8(2) = (10,8,0)$ and from $U \oplus E_8^{\oplus 2} \oplus A_1 = (19,1,1)$, so it is @{term:def:reflective-lattice/two-reflective}.
@@ -460,7 +460,7 @@ The trichotomy gives @{term:def:lattice-divisibility/divisibility} and discrimin
 | $(18,4,1)$ | $E_8\oplus D_6\oplus A_1^{\oplus2}$ | $D_{14}\oplus A_1^{\oplus2}$ | $304$, $368$ |
 | $(19,3,1)$ | $E_8\oplus D_8\oplus A_1$ | $D_{16}\oplus A_1$ | $354$, $482$ |
 
-The @{term:def:metric-dual/discriminant-groups} follow from $A_{E_8}=0$, $A_{D_{2m}}\simeq(\ZZ/2)^2$ and $A_{A_1}\simeq\ZZ/2$; the $A_1$ factors give $\delta=1$. The root counts are $240$ for $E_8$, $2n(n-1)$ for $D_n$, and $2$ for $A_1$, and add under negative @{term:def:orthogonal-sum}. Hence each pair is nonisometric. In each displayed decomposition the first @{term:def:based-module} vector of $U$ is @{term:def:saturation/primitive} of @{term:def:lattice-divisibility/divisibility} one, so all six examples have the same @{term:def:two-elementary-isotropic-types/odd} type within their row. An isometry taking one vector to another induces an isometry of the reductions, which the root counts exclude. Thus [even]{.other-sense} the @{term:def:two-elementary-isotropic-types/odd} type already contains multiple $\Orth(M)$-orbits in each row. A complete fibration classification requires @{term:def:definiteness/definite} reductions and embedding/@{term:def:group-orbit/orbit} data, beyond these examples; it is distinct from the cusp classification for the signature-$(2,\ast)$ @{term:def:period-map/period} complement $N$ in @prop:coble-table-cusp-boundary-lattices.
+The @{term:def:metric-dual/discriminant-groups} follow from $A_{E_8}=0$, $A_{D_{2m}}\simeq(\ZZ/2)^2$ and $A_{A_1}\simeq\ZZ/2$; the $A_1$ factors give $\delta=1$. The root counts are $240$ for $E_8$, $2n(n-1)$ for $D_n$, and $2$ for $A_1$, and add under negative @{term:def:orthogonal-sum}. Hence each pair is nonisometric. In each displayed decomposition the first @{term:def:based-module} vector of $U$ is @{term:def:saturation/primitive} of @{term:def:lattice-divisibility/divisibility} one, so all six examples have the same @{term:def:two-elementary-isotropic-types/odd} type within their row. An isometry taking one vector to another induces an isometry of the reductions, which the root counts exclude. Thus [even]{.other-sense} the @{term:def:two-elementary-isotropic-types/odd} type already contains multiple $\Orth(M)$-orbits in each row. A [complete]{.other-sense} fibration classification requires @{term:def:definiteness/definite} reductions and embedding/@{term:def:group-orbit/orbit} data, beyond these examples; it is distinct from the cusp classification for the signature-$(2,\ast)$ @{term:def:period-map/period} complement $N$ in @prop:coble-table-cusp-boundary-lattices.
 :::
 
 ::: {.question #qst:coble-nonreflective-semifans title="Stable-pair semifans for the families with non-reflective generic Picard lattice"}
@@ -472,9 +472,9 @@ For $n=7$, $n=8$ with $\delta=1$, and $n=9$, the generic invariant/Picard @{term
 
 The cusp @{term:def:lattice/lattice} is a different object. Put $N=M^{\perp\lkt}$ and, for a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vector} $\eta\in N$, put $K_\eta=\eta^{\perp N}/\ZZ\eta$. By @prop:coble-table-cusp-boundary-lattices the actual cusp @{term:def:lattice/lattices} are $(3,3,1)$; $(2,2,1)$ and $(2,2,0)$; and $\langle2\rangle$, respectively. They are reflective, with finite Coxeter data; $\langle2\rangle$ is rootless and its positive ray gives the cusp fan. Non-reflectivity of $M$ does not imply non-reflectivity of $K_\eta$ or refute a compactification theorem for the @{term:def:hsd-period-domain/period} space.
 
-For each of these three families, fix the actual family functor, the @{term:def:numerical-polarization/polarization} or added structure, and the relative @{term:def:ksba-compactification/stable} divisor. Construct its stable-pair compactification, prove the required recognizability and semitoroidal comparison, and determine its compatible @{term:def:semitoroidal-compactification/semifans} at every actual cusp, under the actual @{term:def:hsd-parabolic-subgroup/parabolic} @{term:def:codomain-of-a-map/images}. Decide by proof whether each is described by a generalized Coxeter construction or a folding of specified ambient diagrams. The @{term:def:hsd-arithmetic-subgroup/arithmetic} chamber alone does not specify the @{term:def:ksba-compactification/stable} divisor or its relevance marking.
+For each of these three families, fix the actual family functor, the @{term:def:numerical-polarization/polarization} or added structure, and the relative @{term:def:ksba-compactification/stable} divisor. Construct its stable-pair compactification, prove the required recognizability and semitoroidal [comparison]{.other-sense}, and determine its compatible @{term:def:semitoroidal-compactification/semifans} at every actual cusp, under the actual @{term:def:hsd-parabolic-subgroup/parabolic} @{term:def:codomain-of-a-map/images}. Decide by proof whether each is described by a generalized Coxeter construction or a folding of specified ambient diagrams. The @{term:def:hsd-arithmetic-subgroup/arithmetic} chamber alone does not specify the @{term:def:ksba-compactification/stable} divisor or its relevance marking.
 
-The raw fixed rational-curve divisor does not satisfy the positive-genus hypothesis of [@AE22, Theorem 9.10, printed p. 56]; its positivity obstruction is @thm:coble-n-recognizable-verdict. This does not disprove the target for another specified @{term:def:ksba-compactification/stable} divisor.
+The raw fixed rational-curve divisor does not satisfy the positive-genus hypothesis of [@AE22, Theorem 9.10, printed p. 56]; its positivity obstruction is @thm:coble-n-recognizable-verdict. This does not disprove the [target]{.other-sense} for another specified @{term:def:ksba-compactification/stable} divisor.
 :::
 
 ## Reflection groups and automorphisms of the K3 cover
@@ -534,7 +534,7 @@ This is [@Ale22 Table 1].
 ::: {.corollary #cor:coble-picard-automorphisms title="Automorphisms of a K3 surface with Picard lattice $S_\Co$"}
 
 The @{term:def:lattice/lattice} $S_\Co = (11,11,1)$ is @{term:def:reflective-lattice/reflective} and not @{term:def:reflective-lattice/two-reflective}.
-For a @{term:def:k3-surface/k3-surface} $X$ with $S_X = S_\Co$, in the notation of @thm:k3-automorphism-sequence, there is an exact sequence
+For a @{term:def:k3-surface/k3-surface} $X$ with $S_X = S_\Co$, in the notation of @thm:k3-automorphism-sequence, there is an @{term:def:exact-pair}
 $$
 0 \to \generators{\iota}\times\Aut'(Y, B) \to \Aut(X) \to W(T_{2,3,7}) \to 0
 ,
@@ -546,7 +546,7 @@ and $\Aut(X)$ is infinite.
 
 $S_\Co$ is reflective by @thm:nonreflective-r-plus-a-22.
 The @{term:def:lattice/lattice} $S_\Co$ is not $\EnriquesInvariants$, and it embeds primitively in $\lkt$ with the @{term:def:orthogonal-complement/orthogonal-complement} $N$ of @tbl-coble-lattices (@prop:coble-table-invariants), so @thm:k3-automorphism-sequence applies.
-By @thm:long-root-subdiagrams, $\Aut\Gamma_r = 1$ and $\Gamma_4 = T_{2,3,7}$, so $\Sym(P_r) = 1$ by @prop:reflective-semidirect(2), which gives the exact sequence.
+By @thm:long-root-subdiagrams, $\Aut\Gamma_r = 1$ and $\Gamma_4 = T_{2,3,7}$, so $\Sym(P_r) = 1$ by @prop:reflective-semidirect(2), which gives the @{term:def:exact-pair}.
 The connected diagram $T_{2,3,7}$ has a vertex of valence $3$ and is none of $D_n$, $E_6$, $E_7$, $E_8$, the diagrams of @thm:spherical-classification with such a vertex; so $W(T_{2,3,7})$ is infinite by @thm:coxeter-type-and-geometry (1), and so is $\Aut(X)$.
 By @thm:reflection-group-quotient, $W_r(S_\Co)/W_2(S_\Co)\cong W(T_{2,3,7})$ is infinite, so $W_2(S_\Co)$ has infinite @{term:def:index} in $\Orth(S_\Co)$.
 :::

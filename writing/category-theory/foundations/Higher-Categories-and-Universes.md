@@ -27,13 +27,13 @@ B
 \mathcal U.
 \end{tikzcd}
 
-The universe fibration classifies these @{term:def:cells/morphisms}: @{term:def:module-base-change/base-change} induces an equivalence (@def:equivalence-of-objects) of @{term:def:higher-category/higher-categories}
+The universe fibration classifies these @{term:def:cells/morphisms}: @{term:def:module-base-change/base-change} induces an @{term:def:equivalence-of-objects} of @{term:def:higher-category/higher-categories}
 $$
 [B,\mcu]_{\mck}
 \simeq
 \mck^{\mcu\text{-small}}_{/B},
 $$
-where the right-hand side is the specified @{term:def:higher-category} of $\mcu$-small arrows over $B$ and their allowed @{term:def:cells/morphisms} and @{term:def:cells/higher-cells}. These @{term:def:cells/morphisms} and cells are part of the universe data, are preserved by @{term:def:pullback-square/base-change}, and agree with those transported by the displayed equivalence. The inclusion into the slice is not assumed full. For categorical families the allowed maps preserve the cocartesian structure, as in @def:family-classifier.
+where the right-hand side is the specified @{term:def:higher-category} of $\mcu$-small arrows over $B$ and their allowed @{term:def:cells/morphisms} and @{term:def:cells/higher-cells}. These @{term:def:cells/morphisms} and cells are part of the universe data, are preserved by @{term:def:pullback-square/base-change}, and agree with those transported by the displayed @{term:def:equivalence-of-objects}. The inclusion into the slice is not assumed full. For categorical families the allowed maps preserve the cocartesian structure, as in @def:family-classifier.
 
 For a point $h_A\colon *\to\mcu$, define its @{term:def:universe/decoded-object} by the cartesian square
 
@@ -106,7 +106,7 @@ A @{term:def:family-classifier/classifier-for-mathcal-m} is a $1$-cell
 $$
 p_{\mathcal M}\colon e_{\mathcal M}\too b_{\mathcal M}
 $$
-for which @{term:def:pullback-square/base-change} induces an equivalence (@def:equivalence-of-objects)
+for which @{term:def:pullback-square/base-change} induces an @{term:def:equivalence-of-objects}
 $$
 [b,b_{\mathcal M}]_{\mcu}
 \simeq
@@ -138,7 +138,7 @@ Already for $(\infty,1)$-categories, the functor taking a [base]{.other-sense} $
 ::: {.proof}
 Let $B=D=[1]$. Over a point, the mapping space from $*\to *$ to $D\to *$ is the discrete two-point core of $D$. Their @{term:def:pullback-square/pullbacks} over $B$ are $p=\mathrm{id}_B$ and $q:B\times D\to B$. In the full slice the mapping space from $p$ to $q$ is $\operatorname{Fun}(B,D)^\simeq$, the discrete three-point space consisting of the two @{term:def:diagram/constant-functors} and the identity. These functors have no nonidentity natural @{term:def:isomorphism-of-objects/isomorphisms}.
 
-If a natural representation by $K$ existed, @{term:def:pullback-square} along $B\to *$ would correspond to the constant-diagram functor $K\to\operatorname{Fun}(B,K)$. This functor is fully faithful: a constant diagram on $[1]$ has its value as @{term:def:limit/colimit}, so the @{term:def:limit/colimit} adjunction identifies the mapping spaces between constant diagrams with those in $K$. It cannot change the above two-point space into a three-point space. This contradiction proves the claim.
+If a natural @{term:def:representable-presheaf} by $K$ existed, @{term:def:pullback-square} along $B\to *$ would correspond to the constant-diagram functor $K\to\operatorname{Fun}(B,K)$. This functor is @{term:def:faithful-functor/fully-faithful}: a constant diagram on $[1]$ has its value as @{term:def:limit/colimit}, so the @{term:def:limit/colimit} @{term:def:adjunction} identifies the mapping spaces between constant diagrams with those in $K$. It cannot change the above two-point space into a three-point space. This contradiction proves the claim.
 
 The extra full-slice map is the diagonal section $i\mapsto(i,i)$. An arrow $(u,v)$ in $B\times D$ is cocartesian over $B$ exactly when $v$ is @{term:def:equivalence-of-categories/invertible}: compare it with the available cocartesian arrow $(u,\mathrm{id})$ using the universal property. The diagonal does not preserve this structure.
 :::
@@ -153,9 +153,9 @@ In the usual $(\infty,1)$ specialization this is $\operatorname{Fun}(B,\mathrm{C
 
 ::: {.proof}
 By [@Nui23, Definition 5.10(b),(d)], the strong maps are precisely the maps used in forming Nuiten's functor $\operatorname{Cocart}_d$.
-Evaluate the natural equivalence of functors of the [base]{.other-sense} in [@Nui23, Theorem 6.20] at $B$.
+Evaluate the natural @{term:def:equivalence-of-objects} of functors of the [base]{.other-sense} in [@Nui23, Theorem 6.20] at $B$.
 On objects this sends a fibration to its @{term:def:fiber-over-point/fibres} with transport along arrows of $B$.
-Since the equivalence is natural in $B$, @{term:def:pullback-square} of a fibration corresponds to precomposition.
+Since the @{term:def:equivalence-of-objects} is natural in $B$, @{term:def:pullback-square} of a fibration corresponds to precomposition.
 Restricting the sizes of the @{term:def:fiber-over-point/fibres} gives the version in [@Nui23, Theorem 6.25].
 For $d=1$ and a [base]{.other-sense} with @{term:def:equivalence-of-categories/invertible} @{term:def:cells/higher-cells} above dimension one, strong maps preserve cocartesian [edges]{.other-sense}, giving the asserted specialization.
 :::
@@ -403,18 +403,18 @@ Iterating the same point and @{term:def:internal-hom} constructions defines all 
 
 Write $[x,y]^{(1)}_C:=[x,y]_C$ and, for a choice of parallel $k$-cells $u,v$ of $C$, write $[u,v]^{(k+1)}_C$ for the @{term:def:internal-hom} formed at the $k$-th stage of @def:cells.
 By construction the $n$-cells of $[u,v]^{(k)}_C$ are the $(n+k)$-cells of $C$ that are parallel over the chosen $u,v$; in particular its $0$-cells are the $k$-cells of $C$ between them.
-Passing from $C$ to a @{term:def:internal-hom} therefore lowers the dimension of every cell by one, and its adjoint direction is $B_{01}\dashv\Omega_{01}$ (@def:B01-construction).
+Passing from $C$ to a @{term:def:internal-hom} therefore lowers the dimension of every cell by one, and its @{term:def:adjunction/adjoint} direction is $B_{01}\dashv\Omega_{01}$ (@def:B01-construction).
 :::
 
 ::: {.proof}
 
-Apply the adjunction characterizing the @{term:def:closed-monoidal/internal-hom} (@def:internal-hom) twice and the universal property (@def:universal-arrow) of the coproduct.
+Apply the @{term:def:adjunction} characterizing the @{term:def:closed-monoidal/internal-hom} (@def:internal-hom) twice and the universal property (@def:universal-arrow) of the coproduct.
 :::
 
-::: {.definition #def:globular-boundary title="Sources and targets" defines="source; target; sources|sources"}
+::: {.definition #def:globular-boundary title="Sources and targets" defines="source; target; sources|sources; initial-source|Source; targets"}
 
-A $1$-cell $f\colon *\to[x,y]_C$ has @{term:def:globular-boundary} $x$ and @{term:def:globular-boundary/target} $y$; an $(n+1)$-cell, being a $1$-cell of an iterated hom-object $[u,v]^{(n)}_C$, has source $u$ and target $v$.
-Source and target are defined for cells of positive dimension only, and $0$-cells have neither.
+A $1$-cell $f\colon *\to[x,y]_C$ has @{term:def:globular-boundary} $x$ and @{term:def:globular-boundary/target} $y$; an $(n+1)$-cell, being a $1$-cell of an iterated hom-object $[u,v]^{(n)}_C$, has @{term:def:globular-boundary} $u$ and @{term:def:globular-boundary/target} $v$.
+@{term:def:globular-boundary/initial-source} and @{term:def:globular-boundary/target} are defined for cells of positive dimension only, and $0$-cells have neither.
 For every cell of dimension at least $2$,
 $$
 s(s(\xi))=s(t(\xi)),
@@ -458,16 +458,16 @@ $$
 i\colon\mcs\hookrightarrow\mathbf{Cat}_{\infty,\infty}
 $$
 be the full inclusion of groupoidal @{term:def:higher-category/higher-categories}.
-Assume the adjunctions
+Assume the @{term:def:adjunction/adjunctions}
 $$
 \Pi_\infty\dashv i\dashv(-)^\simeq.
 $$
-The left adjoint
+The @{term:def:adjunction/left-adjoint}
 $$
 \Pi_\infty\colon\mathbf{Cat}_{\infty,\infty}\too\mcs
 $$
 is the @{term:def:core} obtained by inverting every @{term:def:cells/morphism}.
-The right adjoint $C\mapsto C^\simeq$ is the core obtained by retaining every object and only the equivalences (@def:equivalence-of-objects) [@Lur18c, Tags 01DQ and 02F5].
+The @{term:def:adjunction/right-adjoint} $C\mapsto C^\simeq$ is the core obtained by retaining every object and only the @{term:def:equivalence-of-objects/equivalences} (see [@Lur18c, Tags 01DQ and 02F5]).
 :::
 
 ::: {.definition #def:bicomplete-cat-infinity title="Limits, loops, and suspensions" defines="loop object; omega-x-x|$\Omega_xX$; sigma-a|$\Sigma A$"}
@@ -510,7 +510,7 @@ Since the @{term:def:pullback-square/pushout} of $*\from\varnothing\to*$ is the 
 
 ::: {.example #ex:initial-terminal-cat title="The initial and terminal higher categories"}
 
-Closedness makes $-\times C$ a left adjoint, so it @{term:def:preserve-reflect-create/preserves} @{term:def:limit/colimits} and in particular the @{term:def:initial-terminal/initial-object}:
+Closedness makes $-\times C$ a @{term:def:adjunction/left-adjoint}, so it @{term:def:preserve-reflect-create/preserves} @{term:def:limit/colimits} and in particular the @{term:def:initial-terminal/initial-object}:
 $$
 \varnothing\times C\simeq\varnothing,
 \qquad
@@ -540,7 +540,7 @@ $$
 \qquad
 (X;x_0,x_1)\longmapsto[x_0,x_1]_X.
 $$
-Assume that $\Omega_{01}$ has a left adjoint
+Assume that $\Omega_{01}$ has a @{term:def:adjunction/left-adjoint}
 $$
 B_{01}\dashv\Omega_{01}.
 $$
@@ -558,7 +558,7 @@ For a @{term:def:higher-category} $A=\int_*h_A$, the @{term:def:B01-construction
 
 Composition is given by the identity actions on $A$ and the unique @{term:def:cells/morphisms} from $\varnothing$.
 The suspension (@def:loops-suspension) $\Sigma A$ is the @{term:def:pullback-square/pushout} in @def:bicomplete-cat-infinity.
-The object $B_{01}A$ is characterized by the adjunction $B_{01}\dashv\Omega_{01}$.
+The object $B_{01}A$ is characterized by the @{term:def:adjunction} $B_{01}\dashv\Omega_{01}$.
 :::
 
 ::: {.definition #def:walking-arrow title="Walking arrows and ordinal categories" defines="$[0]$; value-1|$[1]$; s|$s$; t|$t$; ordinal-category-n|ordinal category $[n]$; walking chain"}
@@ -575,7 +575,7 @@ $$
 [n]:=
 \underbrace{[1]\amalg_{[0]}[1]\amalg_{[0]}\cdots\amalg_{[0]}[1]}_{n\text{ copies}},
 $$
-where each @{term:def:pullback-square/pushout} identifies the target (@def:globular-boundary) of one copy with the source (@def:globular-boundary) of the next.
+where each @{term:def:pullback-square/pushout} identifies the @{term:def:globular-boundary/target} of one copy with the @{term:def:globular-boundary} of the next.
 For a @{term:def:higher-category} $C$, the hom-object
 $$
 [[n],C]_{\mathbf{Cat}_{\infty,\infty}}
@@ -596,7 +596,7 @@ $$
 \simeq
 C\times C.
 $$
-For points $x,y\colon*\to C$, the @{term:def:internal-hom} is the specified object of @def:internal-hom. Its presentation by an endpoint @{term:def:fiber-over-point/fibre} requires an arrow object with the correct transformations: in an [ordinary]{.other-sense} category the strict @{term:def:fiber-over-point/fibre} of the functor category is its discrete Hom-set; in a @{term:def:higher-category} an [ordinary]{.other-sense} cartesian internal functor object need not retain the noninvertible @{term:def:cells/higher-cells} of the local hom. The following square is a required comparison to be constructed in the chosen higher model, not a consequence of cartesian closedness alone:
+For points $x,y\colon*\to C$, the @{term:def:internal-hom} is the specified object of @def:internal-hom. Its presentation by an endpoint @{term:def:fiber-over-point/fibre} requires an arrow object with the correct transformations: in an [ordinary]{.other-sense} category the strict @{term:def:fiber-over-point/fibre} of the functor category is its discrete Hom-set; in a @{term:def:higher-category} an [ordinary]{.other-sense} cartesian internal functor object need not retain the noninvertible @{term:def:cells/higher-cells} of the local hom. The following square is a required [comparison]{.other-sense} to be constructed in the chosen higher model, not a consequence of cartesian closedness alone:
 
 \begin{tikzcd}
 {[x,y]_C}
@@ -629,15 +629,15 @@ The @{term:def:mapping-spaces/homotopy-category} of the underlying $(\infty,1)$-
 :::
 
 ::: {.proposition #prop:completion-is-not-mapping-core title="Completion changes equivalence components"}
-The core and groupoid completion of a functor category can have different components, and completion can connect an equivalence to a non-equivalence.
+The core and groupoid completion of a functor category can have different components, and completion can connect an @{term:def:equivalence-of-objects} to a non-equivalence.
 :::
 
 ::: {.proof}
-For $D=[1]$, the natural transformation $\mathrm{id}_D\to c_1$ connects the identity to the @{term:def:initial-terminal/terminal} @{term:def:diagram/constant-functor}. The latter is not fully faithful, since it sends $\operatorname{Hom}_D(1,0)=\varnothing$ to a singleton. Completion makes this transformation a path, whereas the core does not: the two functors are not naturally isomorphic. Moreover $\operatorname{Fun}(*,D)^\simeq$ has two points, while $\Pi_\infty D$ is contractible. For every [ordinary]{.other-sense} $A$, $c_1$ is @{term:def:initial-terminal/terminal} in $\operatorname{Fun}(A,D)$, so all its groupoid completions are contractible; those completions would falsely pass the terminal-object test for $D$.
+For $D=[1]$, the natural transformation $\mathrm{id}_D\to c_1$ connects the identity to the @{term:def:initial-terminal/terminal} @{term:def:diagram/constant-functor}. The latter is not @{term:def:faithful-functor/fully-faithful}, since it sends $\operatorname{Hom}_D(1,0)=\varnothing$ to a singleton. Completion makes this transformation a path, whereas the core does not: the two functors are not naturally isomorphic. Moreover $\operatorname{Fun}(*,D)^\simeq$ has two points, while $\Pi_\infty D$ is contractible. For every [ordinary]{.other-sense} $A$, $c_1$ is @{term:def:initial-terminal/terminal} in $\operatorname{Fun}(A,D)$, so all its groupoid completions are contractible; those completions would falsely pass the terminal-object test for $D$.
 :::
 
 ::: {.question #qst:higher-arrow-and-truncation-model title="Compare the arrow presentation and truncation tower in the chosen higher model"}
-Which arrow object and which transformations over identity endpoints recover every specified @{term:def:internal-hom}? How do the answers differ for strict, pseudonatural and lax squares? Do the truncation adjunctions of @def:infinity-category-universe exist compatibly with the finite-dimensional core construction, and how do they relate local cell dimension to mapping-space truncation? The unbounded model is the one sought in @qst:unbounded-higher-family-classifier. [Research #843](https://github.com/dzackgarza/research/issues/843).
+Which arrow object and which transformations over identity endpoints recover every specified @{term:def:internal-hom}? How do the answers differ for strict, pseudonatural and lax squares? Do the truncation @{term:def:adjunction/adjunctions} of @def:infinity-category-universe exist compatibly with the finite-dimensional core construction, and how do they relate local cell dimension to mapping-space truncation? The unbounded model is the one sought in @qst:unbounded-higher-family-classifier. [Research #843](https://github.com/dzackgarza/research/issues/843).
 :::
 
 ::: {.definition #def:initial-terminal title="Initial, terminal, and contractible objects" defines="terminal object; initial object; contractible higher category; terminal-objects|terminal objects; initial-objects|initial objects; contractible|contractible; terminal"}
@@ -651,9 +651,9 @@ A @{term:def:higher-category} is @{term:def:initial-terminal/contractible} when 
 
 ::: {.question #qst:detecting-contractibility title="Which notion of contractibility can be detected from points?"}
 
-Must one test $\operatorname{Map}_{\mathcal C}(Y,X)$ for every $Y$ to recognize a @{term:def:initial-terminal} $X$? If $\mathcal C$ has a @{term:def:initial-terminal} $1$, global points test just $Y=1$. This suffices when $\operatorname{Map}_{\mathcal C}(1,-)$ [reflects]{.other-sense} equivalences of maps $X\to1$. Indeed, a contractible space of points then makes the @{term:def:codomain-of-a-map/image} of $X\to1$ an equivalence, and @{term:def:preserve-reflect-create/reflection} makes $X$ @{term:def:initial-terminal/terminal}. More generally, a family of test objects suffices if their mapping-space functors jointly detect these equivalences.
+Must one test $\operatorname{Map}_{\mathcal C}(Y,X)$ for every $Y$ to recognize a @{term:def:initial-terminal} $X$? If $\mathcal C$ has a @{term:def:initial-terminal} $1$, global points test just $Y=1$. This suffices when $\operatorname{Map}_{\mathcal C}(1,-)$ [reflects]{.other-sense} @{term:def:equivalence-of-objects/equivalences} of maps $X\to1$. Indeed, a contractible space of points then makes the @{term:def:codomain-of-a-map/image} of $X\to1$ an @{term:def:equivalence-of-objects}, and @{term:def:preserve-reflect-create/reflection} makes $X$ @{term:def:initial-terminal/terminal}. More generally, a family of test objects suffices if their mapping-space functors jointly detect these @{term:def:equivalence-of-objects/equivalences}.
 
-For categories, what does the chosen functor to spaces retain? The walking arrow $[1]$ has contractible geometric realization: its nerve realizes to an interval. Its endpoints are inequivalent objects, so $[1]$ is inequivalent to the @{term:def:terminal-category}. The category with one object and @{term:def:endomorphism-monoid} $(\mathbb N,+)$ has @{term:def:initial-terminal/terminal} core, since only $0$ is @{term:def:equivalence-of-categories/invertible}. Its endomorphism set prevents the category itself from being @{term:def:initial-terminal/terminal} up to equivalence. In $\mathrm{Cat}_\infty$ the global-points space $\operatorname{Map}(*,C)$ is the core of $C$. Passing instead to the realization of the nerve inverts all arrows.
+For categories, what does the chosen functor to spaces retain? The walking arrow $[1]$ has contractible geometric realization: its nerve realizes to an interval. Its endpoints are inequivalent objects, so $[1]$ is inequivalent to the @{term:def:terminal-category}. The category with one object and @{term:def:endomorphism-monoid} $(\mathbb N,+)$ has @{term:def:initial-terminal/terminal} core, since only $0$ is @{term:def:equivalence-of-categories/invertible}. Its endomorphism set prevents the category itself from being @{term:def:initial-terminal/terminal} up to @{term:def:equivalence-of-objects}. In $\mathrm{Cat}_\infty$ the global-points space $\operatorname{Map}(*,C)$ is the core of $C$. Passing instead to the realization of the nerve inverts all arrows.
 :::
 
 ::: {.definition #def:truncated title="Truncated objects and morphisms" defines="$n$-truncated object; c-y|$C_{/Y}$; n-truncated-morphism|$n$-truncated morphism; n-truncated-type|$n$-truncated type; tau-leq-n-c|$\tau_{\leq n}^C$; n--truncated|$n$-truncated"}
@@ -683,7 +683,7 @@ $$
 
 For $n\geq0$ and a type $S$, $n$-truncation means $\pi_k(S,s)=0$ for every point $s$ and every $k>n$.
 A $(-2)$-truncated type is contractible, a $(-1)$-truncated type is empty or contractible, and a $0$-truncated type is a set.
-When the inclusion of $n$-truncated objects of $C$ admits a left adjoint, write its reflector as $\tau_{\leq n}^C$.
+When the inclusion of $n$-truncated objects of $C$ admits a @{term:def:adjunction/left-adjoint}, write its reflector as $\tau_{\leq n}^C$.
 :::
 
 ::: {.definition #def:infinity-category-universe title="The truncation tower" defines="$T_{\leq n}$; cat-n|$\mathbf{Cat}_n$; iota-n|$\iota_n$; tau-leq-n|$\tau_{\leq n}$; tau-leq-n-r|$\tau_{\leq n}^{\mathrm R}$; cat-n-loc|$\mathbf{Cat}_n^{\mathrm{loc}}$; c-d-cat-infty-infty-leq-n|$[C,D]_{\mathbf{Cat}_{\infty,\infty}}^{\leq n}$; n--category-structure|$n$-category structure"}
@@ -720,7 +720,7 @@ Assume
 $$
 \tau_{\leq n}\dashv\iota_n.
 $$
-If $\iota_n$ also has a right adjoint, write
+If $\iota_n$ also has a @{term:def:adjunction/right-adjoint}, write
 $$
 \iota_n\dashv\tau_{\leq n}^{\mathrm R}.
 $$
@@ -756,10 +756,10 @@ $$
 \mathbf{Cat}_{\infty,\infty}
 $$
 on the locally $(n-1)$-truncated @{term:def:higher-category/higher-categories} (see [@Lur18c, Tag 05EA]).
-Its inclusion supplies $\iota_n$ after an equivalence $\mathbf{Cat}_n^{\mathrm{loc}}\simeq\mathbf{Cat}_n$ has been established.
-Its left and right adjoints, when they exist, supply $\tau_{\leq n}$ and $\tau_{\leq n}^{\mathrm R}$.
+Its inclusion supplies $\iota_n$ after an @{term:def:equivalence-of-objects} $\mathbf{Cat}_n^{\mathrm{loc}}\simeq\mathbf{Cat}_n$ has been established.
+Its left and @{term:def:adjunction/right-adjoints}, when they exist, supply $\tau_{\leq n}$ and $\tau_{\leq n}^{\mathrm R}$.
 
-This local-dimension construction is not the subcategory of categorically $n$-truncated objects from @def:truncated. [Even]{.other-sense} for $\mathrm{Cat}_\infty$, the exact criterion is local $n$-truncation and an $n$-truncated core [Kerodon, Corollary 5.5.3.19](https://kerodon.net/tag/0208). The relation to the unbounded truncation tower is @qst:higher-arrow-and-truncation-model.
+This local-dimension construction is not the subcategory of categorically $n$-truncated objects from @def:truncated. [Even]{.other-sense} for $\mathrm{Cat}_\infty$, the [exact]{.other-sense} criterion is local $n$-truncation and an $n$-truncated core [Kerodon, Corollary 5.5.3.19](https://kerodon.net/tag/0208). The relation to the unbounded truncation tower is @qst:higher-arrow-and-truncation-model.
 
 For @{term:def:higher-category/higher-categories} $C,D$, define
 $$
@@ -773,7 +773,7 @@ These are the $n$-truncated objects of the functor category. They are not, by th
 
 ::: {.example #ex:low-levels title="The bottom of the tower"}
 
-In the established underlying category $\mathrm{Cat}_\infty$, the $(-2)$-truncated objects are precisely its @{term:def:initial-terminal/terminal-objects} by @def:truncated. Thus their @{term:def:subcategory} is contractible and is spanned by $*$. This identifies the proposed $\mathbf{Cat}_{-2}$ only after the truncation-tower comparison has been proved.
+In the established underlying category $\mathrm{Cat}_\infty$, the $(-2)$-truncated objects are precisely its @{term:def:initial-terminal/terminal-objects} by @def:truncated. Thus their @{term:def:subcategory} is contractible and is spanned by $*$. This identifies the proposed $\mathbf{Cat}_{-2}$ only after the truncation-tower [comparison]{.other-sense} has been proved.
 Both $\varnothing$ and $*$ are $(-1)$-truncated: $\operatorname{Map}(Y,*)$ is contractible for every $Y$, and $\operatorname{Map}(Y,\varnothing)$ is empty unless $Y\simeq\varnothing$, in which case it is contractible.
 Thus the categorically $(-1)$-truncated subcategory contains $\varnothing$ and $*$. Its identification with the proposed level $\mathbf{Cat}_{-1}$ is a separate requirement of the tower. The walking arrow is excluded [even]{.other-sense} from categorical $(-1)$-truncation, because its mapping space from $*$ consists of two points.
 :::
@@ -786,20 +786,20 @@ Let
 $$
 \operatorname{Equiv}_C(X,Y)\subseteq\operatorname{Map}_C(X,Y)
 $$
-be the union of components containing equivalences. This is well-defined for the specified reversible-cell core: a reversible $2$-cell from $f$ to $f'$ transports an inverse and its reversible unit and counit by composition and whiskering. Thus $f$ is an equivalence if and only if $f'$ is. The argument applies successively along a path in the core; it fails for arbitrary noninvertible transformations, as @prop:completion-is-not-mapping-core shows.
+be the union of components containing @{term:def:equivalence-of-objects/equivalences}. This is well-defined for the specified reversible-cell core: a reversible $2$-cell from $f$ to $f'$ transports an inverse and its reversible unit and counit by composition and whiskering. Thus $f$ is an @{term:def:equivalence-of-objects} if and only if $f'$ is. The argument applies successively along a path in the core; it fails for arbitrary noninvertible transformations, as @prop:completion-is-not-mapping-core shows.
 Write $X\simeq Y$ for the claim that $\operatorname{Equiv}_C(X,Y)$ is nonempty.
 :::
 
 ::: {.remark #rmk:equivalence-of-higher-categories title="Equivalences of higher categories" defines="equivalence of higher categories; c-simeq-d|$C\simeq D$"}
 
-An equivalence of @{term:def:higher-category/higher-categories} $C$ and $D$ is an equivalence (@def:equivalence-of-objects) in $\mathbf{Cat}_{\infty,\infty}$ (@def:cat-infty): an @{term:def:equivalence-of-categories/invertible} point
+An @{term:def:equivalence-of-objects} of @{term:def:higher-category/higher-categories} $C$ and $D$ is an @{term:def:equivalence-of-objects} in $\mathbf{Cat}_{\infty,\infty}$ (@def:cat-infty): an @{term:def:equivalence-of-categories/invertible} point
 $$
 F\colon
 *
 \too
 [C,D]_{\mathbf{Cat}_{\infty,\infty}}.
 $$
-Write $C\simeq D$ when such an equivalence has been chosen.
+Write $C\simeq D$ when such an @{term:def:equivalence-of-objects} has been chosen.
 :::
 
 ::: {.definition #def:isomorphism-of-objects title="Isomorphisms and $n$-equivalences" defines="$0$-equivalence; isomorphism; equiv-c-n-x-y|$\operatorname{Equiv}_{C,n}(X,Y)$; isom-c-x-y|$\operatorname{Isom}_C(X,Y)$; x-simeq-n-y|$X\simeq_n Y$; x-cong-y|$X\cong Y$; n--equivalence|$n$-equivalence; isomorphisms|isomorphisms; initial-isomorphisms|Isomorphisms"}
@@ -819,7 +819,7 @@ The cell $f$ is an @{term:def:isomorphism-of-objects/isomorphism} if there is a 
 
 For objects $X,Y$, $\operatorname{Equiv}_{C,n}(X,Y)$ denotes the specified data $(f,g,\eta,\epsilon,\ldots)$ satisfying this finite recursive condition in the chosen presentation; $\operatorname{Isom}_C(X,Y)$ denotes strict inverse data. Their forgetful maps to $\operatorname{Map}_C(X,Y)$ are not asserted to be inclusions of unions of components. Write $X\simeq_nY$ or $X\cong Y$ when the respective data exist.
 
-Strict invertibility is not invariant under a path in the functor core. For the groupoid $D$ with two objects and exactly one @{term:def:cells/morphism} between each ordered pair, $\mathrm{id}_D$ is strictly @{term:def:equivalence-of-categories/invertible} and is naturally isomorphic to a @{term:def:diagram/constant-functor}, which is not bijective on objects and hence has no strict inverse. The unbounded equivalence space of @def:equivalence-of-objects remains the component-invariant construction.
+Strict invertibility is not invariant under a path in the functor core. For the groupoid $D$ with two objects and exactly one @{term:def:cells/morphism} between each ordered pair, $\mathrm{id}_D$ is strictly @{term:def:equivalence-of-categories/invertible} and is naturally isomorphic to a @{term:def:diagram/constant-functor}, which is not bijective on objects and hence has no strict inverse. The unbounded @{term:def:equivalence-of-objects} space of @def:equivalence-of-objects remains the component-invariant construction.
 :::
 
 ::: {.definition #def:equality-of-objects title="Equality" defines="definitional equality; eq-x-y|$\operatorname{Eq}(X,Y)$; x-y|$X=Y$; initial-definitional-equality|Definitional equality"}

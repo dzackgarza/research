@@ -40,7 +40,7 @@ If $A\neq0$, then $X$ is a rational surface, $A^2=-2$, and its isolated singular
 ::: {.proof}
 
 *From strong to terminal.* By hypothesis $\abs{-2K_S}$ has the single member $D=B_1+\cdots+B_n$, which is reduced because the $B_i$ are distinct prime divisors and they are pairwise disjoint.
-Intersecting $D\sim-2K_S$ with $B_i$ gives $-2K_S\cdot B_i=B_i^2$, that is $B_i\cdot K_S=-\tfrac12B_i^2$; adjunction on the smooth rational curve $B_i$ gives $-2=B_i^2+B_i\cdot K_S$, and the two together give $B_i^2=-4$ and $B_i\cdot K_S=2$.
+Intersecting $D\sim-2K_S$ with $B_i$ gives $-2K_S\cdot B_i=B_i^2$, that is $B_i\cdot K_S=-\tfrac12B_i^2$; @{term:not:divisor-adjunction/adjunction} on the smooth rational curve $B_i$ gives $-2=B_i^2+B_i\cdot K_S$, and the two together give $B_i^2=-4$ and $B_i\cdot K_S=2$.
 So $D$ is the only member of $\abs{-2K_S}$ and is a disjoint union of $(-4)$-curves, so it is smooth as required by @def:terminal-coble-k3-type.
 
 *From terminal to strong.* Conversely, @lem:coble-boundary-unique gives the unique smooth member $D$. Its components are disjoint by @lem:coble-boundary-disjoint and smooth rational by @lem:coble-boundary-rational. Thus they give the data of @def:strong-coble-surface.
@@ -68,9 +68,9 @@ For $n=1$ the @{term:def:lattice/lattice} $\CM(S)$ is $K_S^{\perp}$ inside $\Pic
 For one @{term:def:coble-boundary-component/boundary-component} $B$ we have $B/2=-K_S$ in $\Pic(S)_{\QQ}$.
 Adjoining this half-class does not enlarge $\Pic(S)$, so the orthogonality condition in @def:coble-mukai-lattice gives $K_S^\perp$.
 Here $K_S^2=-1$ and $K_S$ is @{term:def:characteristic-of-field/characteristic}, so its complement is @{term:def:even-lattice/even} unimodular of @{term:def:signature} $(1,9)$.
-For any $(-2)$-curve $D$, adjunction gives $K_S\cdot D=0$, hence $B\cdot D=0$ and $D$ is disjoint from $B$.
+For any $(-2)$-curve $D$, @{term:not:divisor-adjunction/adjunction} gives $K_S\cdot D=0$, hence $B\cdot D=0$ and $D$ is disjoint from $B$.
 For two components use [@Kon21, Proposition 3.1(1)], which allows both half-classes in the construction.
-Over $\CC$ the comparison for arbitrary $n$ is [@Kon21, Proposition 3.1(2)].
+Over $\CC$ the [comparison]{.other-sense} for arbitrary $n$ is [@Kon21, Proposition 3.1(2)].
 :::
 
 ::: {.definition #def:effective-irreducible-root title="Effective roots and irreducible effective roots" defines="effective irreducible root; effective-irreducible-roots|effective irreducible roots; effective root; irreducible; dual graph"}
@@ -128,7 +128,7 @@ The hypothesis $p\neq2$ is essential to this K3-cover formulation. In @{term:def
 $$
 (\tau(z)-z)^2=\tau(z^2)-z^2=0.
 $$
-Since $k(X)$ is a field, $\tau(z)=z$ for every $z$, whence $\tau=\id$. Thus there is no nontrivial geometric deck @{term:def:endomorphism-monoid/involution} in @{term:def:characteristic-of-field/characteristic} $2$; the infinitesimal @{term:def:group-object/group} @{term:def:scheme-as-lrs/scheme} $\mu_2$ is not an order-two automorphism on geometric points, since $\mu_2(k)=\{1\}$. The source [@Kon21, §3], which assumes @{term:def:characteristic-of-field/characteristic} different from $2$, therefore does not define the displayed $R$-invariant through a covering @{term:def:endomorphism-monoid/involution} on an arbitrary characteristic-two @{term:def:coble-surface}. A characteristic-two analogue would require a separate definition and proof involving the $\mu_2$ action and the potentially singular cover.
+Since $k(X)$ is a field, $\tau(z)=z$ for every $z$, whence $\tau=\id$. Thus there is no nontrivial geometric deck @{term:def:endomorphism-monoid/involution} in @{term:def:characteristic-of-field/characteristic} $2$; the infinitesimal @{term:def:group-object/group} @{term:def:scheme-as-lrs/scheme} $\mu_2$ is not an order-two automorphism on geometric points, since $\mu_2(k)=\{1\}$. The [source]{.other-sense} [@Kon21, §3], which assumes @{term:def:characteristic-of-field/characteristic} different from $2$, therefore does not define the displayed $R$-invariant through a covering @{term:def:endomorphism-monoid/involution} on an arbitrary characteristic-two @{term:def:coble-surface}. A characteristic-two analogue would require a separate definition and proof involving the $\mu_2$ action and the potentially singular cover.
 
 Under the hypotheses of @def:coble-r-invariant, a $(-2)$-curve $C$ contributes $\delta^\pm=\tilde C^+\pm\tilde C^-$, and a $(-1)$-root $2e+\tfrac12\beta_i+\tfrac12\beta_j$ contributes $\delta^+=2\tilde E+\tilde B_i+\tilde B_j$ and $\delta^-=\tilde B_i\pm\tilde B_j$, so both kinds of @{term:def:effective-irreducible-root} are visible in $h^\pm$ [@Kon21, §3].
 The boundary vectors of [@Kon21, §3] are the individual $\tilde B_i$ under the embedding $K_H(2)\hookrightarrow L^-$: they have square $-2$ there and square $-1$ with the unscaled form on $K_H$. The half-sum $(\tilde B_i+\tilde B_j)/2$ has square $-1$ in the K3 rational Picard space, so cannot belong to the @{term:def:even-lattice/even} K3 Picard @{term:def:lattice/lattice}; its square after dividing the pairing by two would instead be $-1/2$. For complex @{term:def:coble-surface/coble-surfaces}, $\CM(S)\simeq E_{10}$ for every number of @{term:def:coble-boundary-component/boundary-components} by @prop:kondo-coble-mukai-is-e10. The three geometric examples below are in @{term:def:characteristic-of-field/characteristic} three [@Kon21, Table 2].
@@ -244,7 +244,7 @@ The two kinds of root of @lem:effective-root-dichotomy are exactly the two ways 
 Let $S$ be a @{term:def:strong-coble-surface} in @{term:def:characteristic-of-field/characteristic} $p\neq2$ with $\Aut(S)$ finite.
 Then:
 
-1. every genus one fibration on $S$ has extremal Jacobian [@Kon21, Proposition 3.10]; each of the extremal fibrations of [@Kon21, §2, Table 3] that [@Kon21, §6] allows has a reducible @{term:def:base-scheme/fibre}, whose vertices are represented by $(-1)$- and $(-2)$-roots [@Kon21, Remark 3.14], so $S$ carries an @{term:def:effective-irreducible-root};
+1. every genus one fibration on $S$ has extremal Jacobian [@Kon21, Proposition 3.10]; each of the extremal fibrations of [@Kon21, §2, Table 3] that [@Kon21, §6] allows has a reducible @{term:def:base-scheme/fibre}, whose vertices are [represented]{.other-sense} by $(-1)$- and $(-2)$-roots [@Kon21, Remark 3.14], so $S$ carries an @{term:def:effective-irreducible-root};
 2. some genus one fibration on $S$ is special;
 3. let $\Gamma$ be the graph of @{term:def:effective-irreducible-root/effective-irreducible-roots} obtained from a special fibration by iterating (2) on the new fibrations produced by a special bi-section, and assume that $\Gamma$ has no $m$-tuple lines with $m\ge3$; then $W(\Gamma)$ has finite @{term:def:index} in $\Orth(\CM(S))$ if and only if every connected @{term:def:elliptic-subdiagram/parabolic-subdiagram} of $\Gamma$ is a component of a @{term:def:elliptic-subdiagram/parabolic-subdiagram} of $\Gamma$ of @{term:def:rank-of-free-module/rank} $\rank\CM(S)-2=8$, and in that case $\Gamma$ is the whole set of @{term:def:effective-irreducible-root/effective-irreducible-roots}.
 
@@ -257,8 +257,8 @@ Then:
 
 (2) is [@Kon21, Lemma 3.13] applied to the root of (1).
 
-(3) The graph $\Gamma$ is a finite set of $(-2)$-vectors in the @{term:def:even-lattice} $\CM(S)$ of @{term:def:signature} $(1,9)$. Vinberg's criterion [@Kon21, Theorem 2.3] requires that set to be finite, $\Gamma$ to be non-degenerate, and the absence of $m$-tuple lines assumed in the statement, and it then gives the stated equivalence. For a @{term:def:lattice/lattice} of @{term:def:signature} $(1,n)$ the [maximal]{.other-sense} @{term:def:hsd-parabolic-subgroup/parabolic} @{term:def:rank-of-free-module/rank} is $n-1$; here $n=9$, hence the threshold is $\rank\CM(S)-2=8$.
-The non-degeneracy hypothesis of that criterion is automatic here: the roots of the reducible @{term:def:base-scheme/fibres} of an extremal fibration together with a special bi-section generate $\CM(S)\tensor\QQ$, so the @{term:def:closed-cone/cone} $K(\Gamma)$ is strictly convex [@Kon21, Remark 3.6]. Moreover $W(\Gamma)\subseteq W(S)$, so finite @{term:def:index} of $W(\Gamma)$ implies finite @{term:def:index} of $W(S)$, to which @prop:coble-mukai-nef-and-completeness(2) applies. With the finite @{term:def:index} in hand, $\Gamma$ is complete by @prop:coble-mukai-nef-and-completeness(3).
+(3) The graph $\Gamma$ is a finite set of $(-2)$-vectors in the @{term:def:even-lattice} $\CM(S)$ of @{term:def:signature} $(1,9)$. Vinberg's criterion [@Kon21, Theorem 2.3] requires that set to be finite, $\Gamma$ to be non-degenerate, and the absence of $m$-tuple lines assumed in the statement, and it then gives the stated [equivalence]{.other-sense}. For a @{term:def:lattice/lattice} of @{term:def:signature} $(1,n)$ the [maximal]{.other-sense} @{term:def:hsd-parabolic-subgroup/parabolic} @{term:def:rank-of-free-module/rank} is $n-1$; here $n=9$, hence the threshold is $\rank\CM(S)-2=8$.
+The non-degeneracy hypothesis of that criterion is automatic here: the roots of the reducible @{term:def:base-scheme/fibres} of an extremal fibration together with a special bi-section generate $\CM(S)\tensor\QQ$, so the @{term:def:closed-cone/cone} $K(\Gamma)$ is strictly convex [@Kon21, Remark 3.6]. Moreover $W(\Gamma)\subseteq W(S)$, so finite @{term:def:index} of $W(\Gamma)$ implies finite @{term:def:index} of $W(S)$, to which @prop:coble-mukai-nef-and-completeness(2) applies. With the finite @{term:def:index} in hand, $\Gamma$ is [complete]{.other-sense} by @prop:coble-mukai-nef-and-completeness(3).
 
 The graph-finiteness sentence is [@Kon21, Theorem 5.1, §5]: the finite-index condition constrains the graph alone, with $\rank\CM(S)=10$ bounding the possible @{term:def:elliptic-subdiagram/parabolic} configurations. The subsequent deduction of the surface classification is [@Kon21, Theorem 1.1, §6, §7].
 
@@ -285,18 +285,18 @@ The steps [@Kon21, §5, (4.18), (4.23.2), (4.24.3), (4.24.4), (4.26)] are the on
 
 ::: {.lemma #lem:kondo-exhibited-graph-finiteness title="Finite automorphism groups from the exhibited root graphs"}
 Let $S$ be one of the @{term:def:strong-coble-surface/strong-coble-surfaces} exhibited in [@Kon21, Example 4.1, Example 4.3, Example 4.5, Example 4.7, Example 4.9, Example 4.12, Example 4.15, Example 4.17, Example 4.20], and let $\Gamma$ be its displayed graph of @{term:def:effective-irreducible-root/effective-irreducible-roots}.
-Then $W(\Gamma)$ has finite @{term:def:index} in $\Orth(\CM(S))$, $\Aut(S)$ is finite, and $\Gamma$ is the complete graph of @{term:def:effective-irreducible-root/effective-irreducible-roots} on $S$.
+Then $W(\Gamma)$ has finite @{term:def:index} in $\Orth(\CM(S))$, $\Aut(S)$ is finite, and $\Gamma$ is the [complete]{.other-sense} graph of @{term:def:effective-irreducible-root/effective-irreducible-roots} on $S$.
 :::
 
 ::: {.proof}
 
 The Coble--Mukai @{term:def:lattice/lattice} has @{term:def:signature} $(1,9)$ [@KK21, Introduction]. Vinberg's criterion [@Kon21, Theorem 2.3] therefore applies to a finite set $\Delta$ of $(-2)$-vectors precisely when $\Gamma$ is non-degenerate, contains no $m$-tuple lines with $m\ge3$, and every connected @{term:def:elliptic-subdiagram/parabolic-subdiagram} of $\Gamma$ is a connected component of a @{term:def:elliptic-subdiagram/parabolic-subdiagram} of @{term:def:rank-of-free-module/rank} $n-1=8$; then $W(\Gamma)$ has finite @{term:def:index} in $\Orth(\CM(S))$.
 Here $\Delta$ has $12$, $20$ or $40$ elements in the cited examples. Figures 2--6 have only single and double lines, and the definitions of the remaining two graphs likewise give only these two multiplicities [@Kon21, Figures 2--6, Example 4.17, Example 4.20], so no $m$-tuple line with $m\ge3$ occurs.
-For the graph types of Examples 4.1, 4.5, 4.7, 4.9 and 4.15, non-degeneracy is part of Kondō's graphwise assertion quoted below, whose fibration @{term:def:based-module} is [@Kon21, Remark 3.6]: the reducible @{term:def:base-scheme/fibres} of an extremal genus-one fibration together with a special bi-section generate $\CM(S)\tensor\QQ$, hence $K(\Gamma)$ is strictly convex. For $\mathrm{MI}$ and $\mathrm{MII}$, [@Kon21, Lemma 4.18, Lemma 4.21] say explicitly that every @{term:def:parabolic-subdiagram/maximal} @{term:def:elliptic-subdiagram/parabolic} diagram defines a special genus-one fibration, so the same remark applies without assuming that the displayed roots are already complete. The two transferred cases are handled below by graph and @{term:def:lattice/lattice} identification, not by assuming completeness.
+For the graph types of Examples 4.1, 4.5, 4.7, 4.9 and 4.15, non-degeneracy is part of Kondō's graphwise assertion quoted below, whose fibration @{term:def:based-module} is [@Kon21, Remark 3.6]: the reducible @{term:def:base-scheme/fibres} of an extremal genus-one fibration together with a special bi-section generate $\CM(S)\tensor\QQ$, hence $K(\Gamma)$ is strictly convex. For $\mathrm{MI}$ and $\mathrm{MII}$, [@Kon21, Lemma 4.18, Lemma 4.21] say explicitly that every @{term:def:parabolic-subdiagram/maximal} @{term:def:elliptic-subdiagram/parabolic} diagram defines a special genus-one fibration, so the same remark applies without assuming that the displayed roots are already [complete]{.other-sense}. The two transferred cases are handled below by graph and @{term:def:lattice/lattice} identification, not by assuming completeness.
 
-| graph | Vinberg's rank-$8$ condition and its source |
+| graph | Vinberg's rank-$8$ condition and its [source]{.other-sense} |
 |---|---|
-| $\Gamma_{\mathrm I}$ | [@Kon21, Example 4.1] states that the complete graph satisfies Theorem 2.3. The rank-$8$ completions recorded in [@Kon21, §6, case (1)] are $\tilde E_8$, $\tilde E_7+\tilde A_1$ and $\tilde A_7+\tilde A_1$, of @{term:def:rank-of-free-module/ranks} $8$, $7+1$ and $7+1$. Example 4.3 uses this same abstract graph for the one-boundary surface. |
+| $\Gamma_{\mathrm I}$ | [@Kon21, Example 4.1] states that the [complete]{.other-sense} graph satisfies Theorem 2.3. The rank-$8$ completions recorded in [@Kon21, §6, case (1)] are $\tilde E_8$, $\tilde E_7+\tilde A_1$ and $\tilde A_7+\tilde A_1$, of @{term:def:rank-of-free-module/ranks} $8$, $7+1$ and $7+1$. Example 4.3 uses this same abstract graph for the one-boundary surface. |
 | $\Gamma_{\mathrm{II}}$ | [@Kon21, Example 4.5] states the condition; [@Kon21, §6, case (2)] records $\tilde D_8$ and $\tilde D_5+\tilde A_3$, of @{term:def:rank-of-free-module/ranks} $8$ and $5+3$. |
 | $\Gamma_{\mathrm V}$ | [@Kon21, Example 4.7] states the condition; [@Kon21, §6, case (4)] records $\tilde D_6+\tilde A_1+\tilde A_1$, $\tilde E_7+\tilde A_1$ and $\tilde E_6+\tilde A_2$, of @{term:def:rank-of-free-module/ranks} $6+1+1$, $7+1$ and $6+2$. |
 | $\Gamma_{\mathrm{VI}}$ | [@Kon21, Example 4.9] states the condition; [@Kon21, §6, case (5)] records $\tilde E_6+\tilde A_2$, $\tilde A_4+\tilde A_4$, $\tilde A_5+\tilde A_2+\tilde A_1$ and $\tilde D_5+\tilde A_3$, of @{term:def:rank-of-free-module/ranks} $6+2$, $4+4$, $5+2+1$ and $5+3$. Example 4.12 uses this same abstract graph in @{term:def:characteristic-of-field/characteristic} $5$. |
@@ -304,7 +304,7 @@ For the graph types of Examples 4.1, 4.5, 4.7, 4.9 and 4.15, non-degeneracy is p
 | $\Gamma_{\mathrm{MI}}$ | [@Kon21, Lemma 4.18] proves directly that every connected @{term:def:elliptic-subdiagram/parabolic-subdiagram} is a component of one of its @{term:def:parabolic-subdiagram/maximal} diagrams; their component-rank multisets are $\{5,2,1\}$, $\{4,4\}$, $\{3,3,1,1\}$ and $\{2,2,2,2\}$, each summing to $8$. |
 | $\Gamma_{\mathrm{MII}}$ | [@Kon21, Lemma 4.21] proves the same statement, with component-rank multisets $\{7,1\}$, $\{5,2,1\}$, $\{3,3,1,1\}$ and $\{2,2,2,2\}$. |
 
-For the one-boundary type $\mathrm I$ example and the characteristic-$5$ type $\mathrm{VI}$ example, the two transfers asserted in the table are legitimate: the graphs are respectively the same abstract $\Gamma_{\mathrm I}$ and $\Gamma_{\mathrm{VI}}$, and the ambient @{term:def:lattice/lattice} is $E_{10}$ for each one-boundary surface by [@Kon21, Proposition 3.1(1)], as it is for the type $\mathrm I$--$\mathrm{VII}$ companion graphs by [@Kon21, Lemma 6.1]. Vinberg's criterion therefore transfers together with the abstract graph and the ambient $E_{10}$. So every exhibited graph satisfies the complete hypothesis of that criterion and $W(\Gamma)$ has finite @{term:def:index}.
+For the one-boundary type $\mathrm I$ example and the characteristic-$5$ type $\mathrm{VI}$ example, the two transfers asserted in the table are legitimate: the graphs are respectively the same abstract $\Gamma_{\mathrm I}$ and $\Gamma_{\mathrm{VI}}$, and the ambient @{term:def:lattice/lattice} is $E_{10}$ for each one-boundary surface by [@Kon21, Proposition 3.1(1)], as it is for the type $\mathrm I$--$\mathrm{VII}$ companion graphs by [@Kon21, Lemma 6.1]. Vinberg's criterion therefore transfers together with the abstract graph and the ambient $E_{10}$. So every exhibited graph satisfies the [complete]{.other-sense} hypothesis of that criterion and $W(\Gamma)$ has finite @{term:def:index}.
 Since $W(\Gamma)\subseteq W(S)$, $W(S)$ has finite @{term:def:index} in $\Orth(\CM(S))$ as well, and $\Aut(S)$ is finite by [@Kon21, Proposition 3.5]. Only with this finiteness established does [@Kon21, Proposition 3.7] apply, proving that the displayed $\Gamma$ is the whole set of @{term:def:effective-irreducible-root/effective-irreducible-roots}.
 
 :::
@@ -324,7 +324,7 @@ Where a type has two rows, the number of @{term:def:coble-boundary-component/bou
 Restricting to the rows with the given @{term:def:characteristic-of-field/characteristic} therefore gives existence and uniqueness as asserted.
 :::
 
-| type | $p$ | $n$ | $k$ | $(-2)$-roots | $(-1)$-roots | $\Aut(S)$ | $R$-invariant | source |
+| type | $p$ | $n$ | $k$ | $(-2)$-roots | $(-1)$-roots | $\Aut(S)$ | $R$-invariant | [source]{.other-sense} |
 |---|---|---|---|---|---|---|---|---|
 | $\mathrm{I}$ | any $p\neq2$ | $1$ | $12$ | $12$ | $0$ | $\mathrm{D}_8$ | $(E_8\oplus A_1,\theset{0})$ | [@Kon21, Example 4.3, Proposition 4.4; §6, case (1)] |
 | $\mathrm{I}$ | any $p\neq2$ | $2$ | $12$ | $10$ | $2$ | $\mathrm{D}_8$ | $(E_8\oplus A_1^{\oplus2},\ZZ/2\ZZ)$ | [@Kon21, Example 4.1, Proposition 4.2; §6, case (1)] |
@@ -401,7 +401,7 @@ The characteristic-five rows follow from the Picard-rank and discriminant argume
 
 For type $\mathrm V$, the fibrations attached to $\tilde D_6+\tilde A_1+\tilde A_1$ and $\tilde E_7+\tilde A_1$ first give $n\in\theset{2,4}$ and $n\in\theset{1,2,3}$, hence $n=2$. The @{term:def:coxeter-subdiagram} $\tilde E_6+\tilde A_2$ then leaves only the characteristic-$3$ quasi-elliptic alternative: blowing up two @{term:def:base-scheme/fibres} of type $\II$ produces the required two @{term:def:coble-boundary-component/boundary-components}. Thus $p=3$ [@Kon21, §6, case (4)].
 
-For type $\mathrm{VI}$ with $p\neq3$, the fibrations attached to $\tilde E_6+\tilde A_2$ and $\tilde A_4+\tilde A_4$ give $n=1$, and the graph determines $K=E_6\oplus A_4$ [@Kon21, §6, case (5), p. 38]. The anti-invariant argument below proves supersingularity and $p=5$ from these inputs. If $p=3$, the alternative fibrations and further @{term:def:coxeter-subdiagram/subdiagrams} $\tilde A_5+\tilde A_2+\tilde A_1$ and $\tilde D_5+\tilde A_3$ give $n=5$ by the same case of the source.
+For type $\mathrm{VI}$ with $p\neq3$, the fibrations attached to $\tilde E_6+\tilde A_2$ and $\tilde A_4+\tilde A_4$ give $n=1$, and the graph determines $K=E_6\oplus A_4$ [@Kon21, §6, case (5), p. 38]. The anti-invariant argument below proves supersingularity and $p=5$ from these inputs. If $p=3$, the alternative fibrations and further @{term:def:coxeter-subdiagram/subdiagrams} $\tilde A_5+\tilde A_2+\tilde A_1$ and $\tilde D_5+\tilde A_3$ give $n=5$ by the same case of the [source]{.other-sense}.
 
 For type $\mathrm{VII}$, [@Kon21, §6, case (6), p. 39] first gives $n\in\theset{1,2}$ and proves that the fifteen vertices joined by single @{term:def:free-category/edges} represent genuine $(-2)$-curves. The proof below uses these inputs to force $p=5$ before excluding the two-boundary case; it does not use the already classified characteristic-$5$ example.
 
@@ -450,13 +450,13 @@ p\mid|\det R|=2^{10}\cdot3\cdot5.
 $$
 Since $p\neq2,3$, necessarily $p=5$.
 
-**Type VII.** The preliminary deductions of [@Kon21, §6, case (6), p. 39] give $n=1$ or $2$, and the fifteen vertices in the single-edge subgraph are genuine $(-2)$-curves. The abstract graph of type VII is described in [@MO15Mathieu, §1.2, pp. 6--7 and Remark 1.4]: these fifteen vertices form the line graph of the Petersen graph, and five further vertices each have intersection $0$ or $2$ with them. Only these graph incidences are used, not the Enriques-surface geometry of that source. In the realization of the Petersen graph by the two-element subsets of $\theset{1,2,3,4,5}$, with disjoint pairs adjacent, the path
+**Type VII.** The preliminary deductions of [@Kon21, §6, case (6), p. 39] give $n=1$ or $2$, and the fifteen vertices in the single-edge subgraph are genuine $(-2)$-curves. The abstract graph of type VII is described in [@MO15Mathieu, §1.2, pp. 6--7 and Remark 1.4]: these fifteen vertices form the line graph of the Petersen graph, and five further vertices each have intersection $0$ or $2$ with them. Only these graph incidences are used, not the Enriques-surface geometry of that [source]{.other-sense}. In the realization of the Petersen graph by the two-element subsets of $\theset{1,2,3,4,5}$, with disjoint pairs adjacent, the path
 $$
 12,\ 34,\ 15,\ 23,\ 45,\ 13,\ 24,\ 35,\ 14,\ 25
 $$
 has ten distinct vertices and consecutive pairs are disjoint. Its nine @{term:def:free-category/edges} induce a path in the line graph.
 
-For a genuine $(-2)$-curve $C$ on $S$, adjunction gives $K_S\cdot C=0$, so $B\cdot C=-2K_S\cdot C=0$ and $C$ misses the branch. Its inverse image consists of two disjoint rational curves $C^+,C^-$: the restriction is an étale double cover of $\PP^1$, which is trivial by Riemann--Hurwitz. Then $d_C=C^+-C^-\in N$ has square $-4$. For two such curves put $a=C^+\cdot D^+$ and $b=C^+\cdot D^-$. The deck @{term:def:endomorphism-monoid/involution} and the projection formula give $a+b=C\cdot D$ and $d_C\cdot d_D=2(a-b)$. Thus the nine curves corresponding to the chosen path have difference classes with squares $-4$, pairings $\pm2$ along its @{term:def:free-category/edges}, and zero elsewhere. Choosing signs successively along the path gives $A_9(2)\subset N$ (@{term:def:definiteness/negative-definite} convention).
+For a genuine $(-2)$-curve $C$ on $S$, @{term:not:divisor-adjunction/adjunction} gives $K_S\cdot C=0$, so $B\cdot C=-2K_S\cdot C=0$ and $C$ misses the branch. Its inverse image consists of two disjoint rational curves $C^+,C^-$: the restriction is an étale double cover of $\PP^1$, which is trivial by Riemann--Hurwitz. Then $d_C=C^+-C^-\in N$ has square $-4$. For two such curves put $a=C^+\cdot D^+$ and $b=C^+\cdot D^-$. The deck @{term:def:endomorphism-monoid/involution} and the projection formula give $a+b=C\cdot D$ and $d_C\cdot d_D=2(a-b)$. Thus the nine curves corresponding to the chosen path have difference classes with squares $-4$, pairings $\pm2$ along its @{term:def:free-category/edges}, and zero elsewhere. Choosing signs successively along the path gives $A_9(2)\subset N$ (@{term:def:definiteness/negative-definite} convention).
 
 If $n=2$, this rank-nine @{term:def:lattice/lattice} and the rank-twelve @{term:def:invariant_coinvariant_lattices/invariant-lattice} give $\rho\ge21$. Hence $\rho=22$ and $\rank N=10$. Applying the corank-one obstruction to $R=A_9(2)$ gives $p\mid2^9\cdot10$, so $p=5$.
 
@@ -501,7 +501,7 @@ which acts on the set of pairs of skew lines; so the action is transitive and th
 ::: {.proof}
 
 The numbers are those of [@Kon21, §7], including $\abs{\mathrm{Aut}(S)}=\abs{\Aut(S_6)}=1440$ [@Kon21, Proposition 4.19] and $\abs{\mathrm{PGU}_4(\FF_9)}=2^9\cdot3^6\cdot5\cdot7$.
-The @{term:def:hsd-arithmetic-subgroup/arithmetic} is exact: $112\cdot81/2=56\cdot81=4536$; $4536\cdot2880=13\,063\,680$; and $2^9\cdot3^6\cdot5\cdot7=512\cdot729\cdot35=13\,063\,680$.
+The @{term:def:hsd-arithmetic-subgroup/arithmetic} is [exact]{.other-sense}: $112\cdot81/2=56\cdot81=4536$; $4536\cdot2880=13\,063\,680$; and $2^9\cdot3^6\cdot5\cdot7=512\cdot729\cdot35=13\,063\,680$.
 The factor $2$ is the covering @{term:def:endomorphism-monoid/involution}, which acts on the pair of skew lines cutting out the branch divisor, as $\pi^*(B_i)=2\tilde B_i$ records.
 
 :::
@@ -547,7 +547,7 @@ The one-boundary members at $\alpha=\tfrac12,\tfrac32$ are exchanged by the fact
 $$
 F_\alpha(u,v)=(2-2\alpha)(u_0^2v_0^2+u_1^2v_1^2)+(2\alpha-3)u_0^2v_1^2+(2\alpha-1)u_1^2v_0^2,
 $$
-hence $F_{2-\alpha}(v,u)=-F_\alpha(u,v)$. The remaining four branch @{term:def:base-scheme/fibres} are exchanged by $s$. On the double cover given by $w^2=(u_0^2-u_1^2)(v_0^2-v_1^2)F_\alpha$, in the total space of $\OO(2,2)$, the factor interchange of this line bundle followed by multiplication by $i$ with $i^2=-1$ induces $(u,v,w)\mapsto(v,u,iw)$ to the cover for $2-\alpha$. It lifts to the @{term:def:minimal-resolution-of-surface-singularity/minimal-resolutions}. On the chart $u_0v_0\neq0$, the Enriques-type lift acts by $(u_1/u_0,v_1/v_0,w)\mapsto(-u_1/u_0,-v_1/v_0,-w)$: the sign exchanges the two sheets over the off-branch fixed @{term:def:base-point-linear-system/base-point} $(1:0,1:0)$. The displayed @{term:def:isomorphism-of-objects/isomorphism} commutes with this lift on the dense chart, hence everywhere, and descends to the Coble quotients. The two models are therefore equivalent when the rulings are not labelled.
+hence $F_{2-\alpha}(v,u)=-F_\alpha(u,v)$. The remaining four branch @{term:def:base-scheme/fibres} are exchanged by $s$. On the double cover given by $w^2=(u_0^2-u_1^2)(v_0^2-v_1^2)F_\alpha$, in the total space of $\OO(2,2)$, the factor interchange of this line bundle followed by multiplication by $i$ with $i^2=-1$ induces $(u,v,w)\mapsto(v,u,iw)$ to the cover for $2-\alpha$. It lifts to the @{term:def:minimal-resolution-of-surface-singularity/minimal-resolutions}. On the chart $u_0v_0\neq0$, the Enriques-type lift acts by $(u_1/u_0,v_1/v_0,w)\mapsto(-u_1/u_0,-v_1/v_0,-w)$: the sign exchanges the two sheets over the off-branch fixed @{term:def:base-point-linear-system/base-point} $(1:0,1:0)$. The displayed @{term:def:isomorphism-of-objects/isomorphism} @{term:def:commutative-diagram/commutes} with this lift on the dense chart, hence everywhere, and descends to the Coble quotients. The two models are therefore equivalent when the rulings are not labelled.
 
 ::: {.proposition #prop:type-i-e8-summand title="The $E_8$ configuration on the one-boundary surface is a unimodular summand of the Coble--Mukai lattice"}
 
@@ -589,7 +589,7 @@ That proposition gives the absence of ten pairwise disjoint $(-1)$-curves; the e
 
 ::: {.remark #rmk:kondo-what-the-classification-does-not-decide title="Comparison with the sextics having an $A_{15}$ point"}
 
-The one-boundary type $\mathrm I$ surface and the surfaces $S_{Z_8}$ and $S_{Z_{64}}$ of @ex:coble-sextics-with-an-a15-point are non-classical. Whether any are isomorphic remains undetermined. The comparison requires the twelve-root configuration of @prop:kondo-type-i-one-boundary(4) and the corresponding configurations on the two sextic surfaces.
+The one-boundary type $\mathrm I$ surface and the surfaces $S_{Z_8}$ and $S_{Z_{64}}$ of @ex:coble-sextics-with-an-a15-point are non-classical. Whether any are isomorphic remains undetermined. The [comparison]{.other-sense} requires the twelve-root configuration of @prop:kondo-type-i-one-boundary(4) and the corresponding configurations on the two sextic surfaces.
 
 The @{term:def:endomorphism-monoid/automorphism-groups} in @thm:kondo-finite-aut-classification are @{term:def:group-orbit/stabilizers} of individual surfaces. The universal cover-stack @{term:def:transport-and-monodromy/monodromy-groups} are defined in @def:gamma-co-groups and computed in @thm:gamma-co-is-the-stack-monodromy.
 :::

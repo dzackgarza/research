@@ -127,7 +127,7 @@ G_{\mathrm{slice}}^5.
 $$
 
 The chosen roots are $\alpha_{10}$, $\alpha_0$, $\alpha_6$, and $\alpha_{16}$, respectively.
-These @{term:not:coxeter-polytope-faces/walls} form complete @{term:def:weyl-chamber/simple-systems} by @prop:coble-recorded-facets-are-arithmetic-chambers.
+These @{term:not:coxeter-polytope-faces/walls} form [complete]{.other-sense} @{term:def:weyl-chamber/simple-systems} by @prop:coble-recorded-facets-are-arithmetic-chambers.
 
 ::: {.theorem #thm:one-cusp-lattice title="one cusp lattice for every $0$-cusp of $\bD(T_\Co)$"}
 Let $\Gamma\le\Orth(T_\Co)$ be any @{term:def:hsd-arithmetic-subgroup/arithmetic-subgroup} and let $e$ be a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vector} of $T_\Co$ whose line is a $0$-cusp of $\bD(T_\Co)/\Gamma$.
@@ -144,7 +144,7 @@ So there is an isometry $g$ of $T_\Co$ with $g(e)=e_0$ for the representative $e
 ::: {.remark #rmk:what-this-fixes-in-prob-coxeter-completeness-and-what-it-leaves title="The lattice, parabolic image and chamber are different inputs"}
 All four @{term:def:hsd-arithmetic-subgroup/arithmetic} cusps have the @{term:def:lattice/lattice} $K_v=v^\perp/\bZ v\cong I_{1,8}(2)$ by @thm:one-cusp-lattice. Their @{term:def:group-orbit/stabilizer} @{term:def:codomain-of-a-map/images} need not coincide. The finite datum to reduce is the entire decomposition $A_{T_\Co}=\langle c\rangle\perp H\perp V$ preserved by $P=O(H)\times O(V)$, where $c=[h/2]$, $H=A_{U(2)}$ and $V=A_{E_8(-2)}$. The [characteristic]{.other-sense} class $c$ alone cannot distinguish the four @{term:def:codomain-of-a-map/images}: every discriminant isometry fixes it.
 
-Let $R=\rho_{T_\Co}^{-1}(P)$ be the full @{term:def:congruence-group/congruence-group}. For the connected type-IV @{term:def:hsd-period-domain/domain} the fixed @{term:def:group/group} is $\Gamma^{\mathrm{lab}}_{\Co,2}=R\cap O^+(T_\Co)$ of @thm:B25; this concerns that theorem's cover-tuple stack, with the comparison to other surface functors stated separately. It is not the member-dependent chamber @{term:def:group/group} $\Gamma^{\mathrm{dir}}_{\Co,2,b}$.
+Let $R=\rho_{T_\Co}^{-1}(P)$ be the full @{term:def:congruence-group/congruence-group}. For the connected type-IV @{term:def:hsd-period-domain/domain} the fixed @{term:def:group/group} is $\Gamma^{\mathrm{lab}}_{\Co,2}=R\cap O^+(T_\Co)$ of @thm:B25; this concerns that theorem's cover-tuple stack, with the [comparison]{.other-sense} to other surface functors stated separately. It is not the member-dependent chamber @{term:def:group/group} $\Gamma^{\mathrm{dir}}_{\Co,2,b}$.
 :::
 
 ::: {.lemma #lem:cusp-image-is-finite title="Exact integral parabolic image from the finite quadratic datum"}
@@ -229,7 +229,7 @@ All four chambers have finite hyperbolic volume. For the full @{term:def:group/g
 $$
 G_v=\{\pm1_K\}\times G_v^+.
 $$
-The action of $S_v^+$ on inward @{term:def:facet-maximal-face/facet} normals is faithful. The full @{term:def:group/group}'s @{term:def:projective-action} factors through its quotient by the central sign.
+The action of $S_v^+$ on inward @{term:def:facet-maximal-face/facet} normals is @{term:def:permutation-representation/faithful}. The full @{term:def:group/group}'s @{term:def:projective-action} factors through its quotient by the central sign.
 :::
 
 ::: {.proof}
@@ -242,7 +242,7 @@ W(E_8)\twoheadrightarrow O(Q),\quad\ker=\{\pm1_{E_8}\}.
 $$
 Short @{term:def:reflection-in-a-vector/reflections} act trivially on the discriminant, so the inverse-image formula gives $G_v^+=N\rtimes\widetilde D_x$. The long @{term:def:reflection-in-a-vector/reflections} are the $N$-conjugates of finite $E_8$ root @{term:def:reflection-in-a-vector/reflections}. Those lying in $G_v^+$ are exactly the ones whose anisotropic transvections belong to $D_x$.
 
-These finite root subsystems can be checked in the unscaled positive $E_8$. Opposite root pairs represent the $120$ anisotropic classes bijectively: two distinct nonopposite congruent roots would have a half-difference of positive [even]{.other-sense} @{term:not:lattice-basic-invariants} less than $2$. Fixing an anisotropic class gives its perpendicular $E_7$ and its own $A_1$. For the singular class represented by $2e_1$, exactly the integral roots $\pm e_i\pm e_j$ pair evenly, giving $D_8$. For a @{term:def:hyperbolic-plane} choose the singular classes represented by
+These finite root subsystems can be checked in the unscaled positive $E_8$. Opposite root pairs represent the $120$ anisotropic classes bijectively: two distinct nonopposite congruent roots would have a half-difference of positive [even]{.other-sense} @{term:not:lattice-basic-invariants} less than $2$. Fixing an anisotropic class gives its perpendicular $E_7$ and its own $A_1$. For the singular class [represented]{.other-sense} by $2e_1$, exactly the integral roots $\pm e_i\pm e_j$ pair evenly, giving $D_8$. For a @{term:def:hyperbolic-plane} choose the singular classes [represented]{.other-sense} by
 $$
 X=2e_1,\qquad Y=(3/2,-1/2,1/2,\ldots,1/2).
 $$
@@ -256,7 +256,7 @@ For the four embeddings and root lists used in @thm:coble-pair-semifan, the dist
 :::
 
 ::: {.proof}
-Use $p=\alpha+(\alpha,\delta)\delta/2$ for each listed @{term:not:coxeter-polytope-faces} root $\alpha$ other than $\delta$. The integral vectors are those in \texttt{computations/reports/coble\_enriques-white-root-facets.py}; the complete square, integrality and proportional-hyperplane tests are also the inputs to @thm:coble-pair-semifan. There are $9,11,10,13$ distinct @{term:def:saturation/primitive} normals, all integral in $K_v$, with squares $-2$ or $-4$.
+Use $p=\alpha+(\alpha,\delta)\delta/2$ for each listed @{term:not:coxeter-polytope-faces} root $\alpha$ other than $\delta$. The integral vectors are those in \texttt{computations/reports/coble\_enriques-white-root-facets.py}; the [complete]{.other-sense} square, integrality and proportional-hyperplane tests are also the inputs to @thm:coble-pair-semifan. There are $9,11,10,13$ distinct @{term:def:saturation/primitive} normals, all integral in $K_v$, with squares $-2$ or $-4$.
 
 Number the input roots by the one-based \texttt{ROOTS} lists in that file. Let $i$ denote the $i$th simple-root class in $V$, and put $I=2+5+7$ in the binary space. In every row the $h$ coordinate of $p$ is [even]{.other-sense}.
 
@@ -269,7 +269,7 @@ Number the input roots by the one-based \texttt{ROOTS} lists in that file. Let $
 
 The formula for a long @{term:def:reflection-in-a-vector/reflection} induces the @{term:def:orthogonal-complement/orthogonal} transvection in $[p/2]$. Each displayed class lies entirely in $H$ or $V$, so that transvection @{term:def:group-orbit/preserves} the decomposition and belongs to $P$. Short @{term:def:reflection-in-a-vector/reflections} have trivial discriminant action. The integral @{term:def:reflection-in-a-vector/reflections} therefore belong to $R$, fix $v$ and preserve the positive sheet. This proves $W_{\mathrm{facet}}\subseteq W_v$.
 
-For the exact Gram comparison, the AN normal order in [@AN06, §9.4.5] maps to these original facet-node labels:
+For the [exact]{.other-sense} Gram [comparison]{.other-sense}, the AN normal order in [@AN06, §9.4.5] maps to these original facet-node labels:
 
 | Cusp | AN order mapped to the @{term:def:facet-maximal-face/facet} labels | AN @{term:def:based-module} indices of Gram determinant absolute value $512$ |
 |---|---|---|
@@ -321,7 +321,7 @@ Root @{term:def:group-orbit/orbits} whose @{term:def:reflection-in-a-vector/refl
 :::
 
 ::: {.problem #prob:coxeter-completeness title="Cusp subdiagrams and arithmetic group actions"}
-For the degree-two cover-tuple @{term:def:group/group} $\Gamma^{\mathrm{lab}}_{\Co,2}$, @thm:one-cusp-lattice gives the cusp @{term:def:lattice/lattice}, @thm:coble-four-arithmetic-cusp-groups gives the @{term:def:group-orbit/stabilizer} @{term:def:codomain-of-a-map/images} and chamber @{term:def:group/groups}, and @prop:coble-recorded-facets-are-arithmetic-chambers identifies their complete @{term:def:weyl-chamber/simple-systems}.
+For the degree-two cover-tuple @{term:def:group/group} $\Gamma^{\mathrm{lab}}_{\Co,2}$, @thm:one-cusp-lattice gives the cusp @{term:def:lattice/lattice}, @thm:coble-four-arithmetic-cusp-groups gives the @{term:def:group-orbit/stabilizer} @{term:def:codomain-of-a-map/images} and chamber @{term:def:group/groups}, and @prop:coble-recorded-facets-are-arithmetic-chambers identifies their [complete]{.other-sense} @{term:def:weyl-chamber/simple-systems}.
 
 What are all [maximal]{.other-sense} @{term:def:elliptic-subdiagram/parabolic} and @{term:def:elliptic-subdiagram/elliptic-subdiagrams} modulo each full @{term:def:hsd-arithmetic-subgroup/arithmetic} cusp @{term:def:group/group}?
 

@@ -8,14 +8,14 @@ Each category of structured objects comes with a specified forgetful functor.
 ::: {.definition #def:property-structure-stuff title="Property, structure, and stuff" defines="property of objects; structure on objects; stuff; replete full subcategory; mcc-p|$\mcc_P$"}
 Let $U\colon\mcs\to\mcc$ be a forgetful functor.
 
-- If $U$ is fully faithful, it describes at most a @{term:def:property-structure-stuff} of objects of $\mcc$.
+- If $U$ is @{term:def:faithful-functor/fully-faithful}, it describes at most a @{term:def:property-structure-stuff} of objects of $\mcc$.
 
-- If $U$ is faithful, it describes at most @{term:def:property-structure-stuff/structure-on-objects} of $\mcc$.
+- If $U$ is @{term:def:faithful-functor/faithful}, it describes at most @{term:def:property-structure-stuff/structure-on-objects} of $\mcc$.
 
 - A general $U$ may forget stuff [@BS07, §2; @nlab:stuff_structure_property].
 
 Repleteness is separate from these conditions.
-If $U$ is fully faithful, then it induces an @{term:def:equivalence-of-objects} from $\mcs$ to its @{term:def:replete-subcategory/replete} full @{term:def:replete-subcategory/essential-image} in $\mcc$.
+If $U$ is @{term:def:faithful-functor/fully-faithful}, then it induces an @{term:def:equivalence-of-objects} from $\mcs$ to its @{term:def:replete-subcategory/replete} full @{term:def:replete-subcategory/essential-image} in $\mcc$.
 An isomorphism-invariant property $P$ of objects of $\mcc$ defines the @{term:def:property-structure-stuff/replete-full-subcategory} $\mcc_P$ spanned by the objects satisfying $P$.
 :::
 
@@ -43,7 +43,7 @@ A @{term:def:cells/morphism} in $\mcs$ must preserve the @{term:def:chosen-struc
 
 For example, the unit of a @{term:def:semigroup-monoid/monoid} is part of its structure.
 Although a two-sided unit is unique when it exists, a @{term:def:semigroup-monoid} homomorphism between unital @{term:def:semigroup-monoid/semigroups} need not preserve it.
-Hence $\mathbf{Mon}\to\mathbf{Semigrp}$ is faithful and is not full.
+Hence $\mathbf{Mon}\to\mathbf{Semigrp}$ is @{term:def:faithful-functor/faithful} and is not full.
 :::
 
 ## Pullback of a family {#sec-pullback-general}
@@ -71,7 +71,7 @@ Its objects are exactly the $D\in\mcd$ for which $F(D)$ satisfies the stated pro
 ## Classifying objects and families {#sec-axiom-classifiers-general}
 
 ::: {.definition #def:classifying-object title="Classifying objects and universal families" defines="represented functor; classifying object; universal family; represented-functors|represented functors; represented"}
-A functor $H\colon\mcc^{\opop}\to\mcs$ is @{term:def:classifying-object/represented} by $B\in\mcc$ when there is a natural equivalence (@def:equivalence-of-objects)
+A functor $H\colon\mcc^{\opop}\to\mcs$ is @{term:def:classifying-object/represented} by $B\in\mcc$ when there is a natural @{term:def:equivalence-of-objects}
 $$
 \eta\colon H(-)\simeq\operatorname{Map}_{\mcc}(-,B).
 $$

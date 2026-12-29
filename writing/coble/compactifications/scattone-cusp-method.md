@@ -173,7 +173,7 @@ E_7\iscontainedin E_7^{2}\oplus D_{10},
 \qquad
 E_7\iscontainedin E_7\oplus A_{17},
 $$
-each unique up to equivalence, and the four complements are distinguished by their root sublattices
+each unique up to [equivalence]{.other-sense}, and the four complements are distinguished by their root sublattices
 $$
 A_1\oplus E_8^{\oplus 2},
 \qquad
@@ -279,9 +279,9 @@ $O_r(L_4)$ and $\widehat O_r(L_4)$; $O'(L_4)$ @{term:def:group-orbit/preserves} 
 In the 1985 dissertation microfilm attached to the Sca87 record, §6.3, printed p. 101 (PDF p. 116), Figure 6.3.1 gives the $24$-vertex diagram for $W_{-2}(L_4)$, and the text asserts its infinite @{term:def:index}. The following Figure 6.3.2 adds six vertices $v_1,\ldots,v_4,w_1,w_2$. Scattone asserts that the resulting chamber for $W_{\mathrm{int}}(L_4)$ has finite volume and
 $O'(L_4)=W_{\mathrm{int}}(L_4)\rtimes D_4$.
 
-By contrast, [@AEGS25, Remark 3.15, p. 598] calls the quartic cusp @{term:def:lattice/lattice} nonreflective, without explicitly naming the @{term:def:group/group} in that sentence. Definition 3.6 of that paper uses @{term:def:reflection-in-a-vector/reflection} subgroups of actual cusp-stabilizer @{term:def:codomain-of-a-map/images}. Consequently the comparison must first determine whether the remark concerns the full integral @{term:def:lattice-isometries}, a @{term:def:discriminant-rep/discriminant-kernel}, or the effective action of the chosen @{term:def:hsd-arithmetic-subgroup/arithmetic} cusp @{term:def:group-orbit/stabilizer}. Those choices need not have the same @{term:def:reflection-in-a-vector/reflections}. The source figure also omits the six vectors' integral coordinates, @{term:not:lattice-basic-invariants/norms}, divisibilities and some numerical Gram weights. Neither an asserted contradiction between the sources nor an asserted reconciliation follows from their @{term:def:lattice/lattice} name alone.
+By contrast, [@AEGS25, Remark 3.15, p. 598] calls the quartic cusp @{term:def:lattice/lattice} nonreflective, without explicitly naming the @{term:def:group/group} in that sentence. Definition 3.6 of that paper uses @{term:def:reflection-in-a-vector/reflection} subgroups of actual cusp-stabilizer @{term:def:codomain-of-a-map/images}. Consequently the [comparison]{.other-sense} must first determine whether the remark concerns the full integral @{term:def:lattice-isometries}, a @{term:def:discriminant-rep/discriminant-kernel}, or the effective action of the chosen @{term:def:hsd-arithmetic-subgroup/arithmetic} cusp @{term:def:group-orbit/stabilizer}. Those choices need not have the same @{term:def:reflection-in-a-vector/reflections}. The [source]{.other-sense} figure also omits the six vectors' integral coordinates, @{term:not:lattice-basic-invariants/norms}, divisibilities and some numerical Gram weights. Neither an asserted contradiction between the [sources]{.other-sense} nor an asserted reconciliation follows from their @{term:def:lattice/lattice} name alone.
 
-The degree-four @{term:def:lattice/lattice} is also distinct from both the degree-two $(19,1,1)$ cusp @{term:def:lattice/lattice} and the hyperelliptic $(18,2,0)$ cusp @{term:def:lattice/lattice}; see the @{term:def:coxeter-subdiagram/rank} and discriminant comparison following @prop:eighteen-two-zero-vinberg-diagram. That distinction resolves their proposed identification, while the following question retains the source conflict.
+The degree-four @{term:def:lattice/lattice} is also distinct from both the degree-two $(19,1,1)$ cusp @{term:def:lattice/lattice} and the hyperelliptic $(18,2,0)$ cusp @{term:def:lattice/lattice}; see the @{term:def:coxeter-subdiagram/rank} and discriminant [comparison]{.other-sense} following @prop:eighteen-two-zero-vinberg-diagram. That distinction resolves their proposed identification, while the following question retains the [source]{.other-sense} conflict.
 
 ::: {#fig-scattone-degree-four-preliminary .figure}
 \begin{tikzpicture}[scale=0.65,every node/.style={transform shape}]
@@ -346,7 +346,7 @@ Give the actual proposed root vectors in one integral @{term:def:based-module}, 
 $$
 v^2\mid 2\operatorname{div}(v):
 $$
-indeed $s_v(x)\in L_4$ for all $x\in L_4$ exactly when the coefficient of the @{term:def:saturation/primitive} $v$ is integral for every $x$. Then establish completeness and finite volume, or exhibit the precise obstruction. Explain the differing @{term:def:group/group} conventions if they reconcile the sources; otherwise identify and correct the applicable assertion. A graph without its integral realization or a citation to one of the assertions does not decide the question.
+indeed $s_v(x)\in L_4$ for all $x\in L_4$ exactly when the coefficient of the @{term:def:saturation/primitive} $v$ is integral for every $x$. Then establish completeness and finite volume, or exhibit the precise obstruction. Explain the differing @{term:def:group/group} conventions if they reconcile the [sources]{.other-sense}; otherwise identify and correct the applicable assertion. A graph without its integral realization or a citation to one of the assertions does not decide the question.
 
-Retain the comparison with the actual $(18,2,0)$ chamber and with the degree-two AET diagram: identify each @{term:def:lattice/lattice}, @{term:def:group/group}, @{term:not:coxeter-polytope-faces} family and source figure before comparing them. The proved $22$-root chamber in @prop:eighteen-two-zero-vinberg-diagram can be used independently; it does not settle the quartic question.
+Retain the [comparison]{.other-sense} with the actual $(18,2,0)$ chamber and with the degree-two AET diagram: identify each @{term:def:lattice/lattice}, @{term:def:group/group}, @{term:not:coxeter-polytope-faces} family and [source]{.other-sense} figure before comparing them. The proved $22$-root chamber in @prop:eighteen-two-zero-vinberg-diagram can be used independently; it does not settle the quartic question.
 :::

@@ -139,7 +139,7 @@ I_\Gamma\definedas\rho_M(\Gamma)\injects\Orth(A_M),
 \qquad
 J_h\definedas\Stab_{\Orth(A_M)}(h)\injects\Orth(A_M).
 $$
-The restriction of the @{term:def:discriminant-rep/discriminant-representation} gives the exact sequence of @{term:def:group/groups}
+The restriction of the @{term:def:discriminant-rep/discriminant-representation} gives the @{term:def:exact-pair} of @{term:def:group/groups}
 $$
 1\too\Gamma\cap\widetilde\Orth(M)
 \too\Stab_\Gamma(h)

@@ -15,7 +15,7 @@ $$
 f\circ\mu_X=\mu_Y\circ(f\times f).
 $$
 The resulting category is denoted $\mathbf{Mag}$.
-The forgetful functor $\mathbf{Mag}\to\mathbf{Set}$ is faithful and is not full.
+The forgetful functor $\mathbf{Mag}\to\mathbf{Set}$ is @{term:def:faithful-functor/faithful} and is not full.
 :::
 
 ::: {.definition #def:operation-axioms title="Associativity and commutativity" defines="associative; commutative"}
@@ -40,14 +40,14 @@ $$
 for every $x\in X$.
 A @{term:def:semigroup-monoid/monoid-homomorphism} [preserves]{.other-sense} both $\mu$ and $e$.
 
-The functor $\mathbf{Mon}\to\mathbf{Semigrp}$ is faithful and is not full: a @{term:def:semigroup-monoid} homomorphism between @{term:def:semigroup-monoid/monoids} need not preserve the unit.
+The functor $\mathbf{Mon}\to\mathbf{Semigrp}$ is @{term:def:faithful-functor/faithful} and is not full: a @{term:def:semigroup-monoid} homomorphism between @{term:def:semigroup-monoid/monoids} need not preserve the unit.
 :::
 
 ::: {.definition #def:group title="Classical groups" defines="classical group; group; classical-groups|classical groups; groups|groups; initial-group|Group; initial-groups|Groups"}
 
 A @{term:def:group} (a @{term:def:group/group}) is a @{term:def:group-object} of $\mathbf{Set}$ for its cartesian structure: a @{term:def:semigroup-monoid/monoid} $(G,\mu,e)$ in $\mathbf{Set}$ with a map $\zeta\colon G\to G$ that satisfies the inverse axiom of @def:group-object.
 The inverse is unique and is preserved by every @{term:def:semigroup-monoid/monoid-homomorphism}.
-Therefore $\mathbf{Grp}\to\mathbf{Mon}$ is fully faithful, with @{term:def:replete-subcategory/replete} @{term:def:replete-subcategory/essential-image} the @{term:def:semigroup-monoid/monoids} in which every element is @{term:def:equivalence-of-categories/invertible}.
+Therefore $\mathbf{Grp}\to\mathbf{Mon}$ is @{term:def:faithful-functor/fully-faithful}, with @{term:def:replete-subcategory/replete} @{term:def:replete-subcategory/essential-image} the @{term:def:semigroup-monoid/monoids} in which every element is @{term:def:equivalence-of-categories/invertible}.
 :::
 
 ## Commutative algebraic categories
@@ -99,7 +99,7 @@ $$
 \qquad
 F\dashv U.
 $$
-The unit $\eta_X\colon X\to U(F(X))$ sends a variable to its class, and the adjunction states that composition with $\eta_X$ is a bijection
+The unit $\eta_X\colon X\to U(F(X))$ sends a variable to its class, and the @{term:def:adjunction} states that composition with $\eta_X$ is a bijection
 $$
 \Hom_{\Sigma\text{-}\mathbf{Alg}_E}(F(X),A)
 \xrightarrow{\ \sim\ }
@@ -108,6 +108,6 @@ $$
 so a homomorphism out of $F(X)$ is an assignment of a value in $A$ to each variable.
 :::
 
-Each category of @def:tower is a category of $\Sigma$-algebras satisfying equations, so each of its forgetful functors to $\mathbf{Set}$ has such a left adjoint: the @{term:def:free-module/free} @{term:def:operation-categories}, @{term:def:free-module/free} @{term:def:semigroup-monoid}, [free]{.other-sense} @{term:def:semigroup-monoid/monoid}, [free]{.other-sense} @{term:def:group/group}, @{term:def:free-module/free} abelian @{term:def:group/group}, and @{term:def:free-module/free} ring on a set.
+Each category of @def:tower is a category of $\Sigma$-algebras satisfying equations, so each of its forgetful functors to $\mathbf{Set}$ has such a @{term:def:adjunction/left-adjoint}: the @{term:def:free-module/free} @{term:def:operation-categories}, @{term:def:free-module/free} @{term:def:semigroup-monoid}, [free]{.other-sense} @{term:def:semigroup-monoid/monoid}, [free]{.other-sense} @{term:def:group/group}, @{term:def:free-module/free} abelian @{term:def:group/group}, and @{term:def:free-module/free} ring on a set.
 The @{term:def:free-module/free} abelian @{term:def:group/group} on $X$ is $\bZ^{(X)}$ and the @{term:def:free-module/free} commutative ring on $X$ is the polynomial ring $\bZ[X]$.
 Their values on a one-element set, $\bZ$ and $\bZ[x]$, are the @{term:def:element-functor/corepresenting-objects} named in @def:element-functor.

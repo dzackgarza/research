@@ -90,7 +90,7 @@ This is [@Nik80, Thm. 3.6.3].
 ::: {.corollary #cor:twoelementary-complement-lifting title="Extension of isometries across a $2$-elementary complement"}
 Let $L$ be @{term:def:even-lattice/even} unimodular, let $\iota_S\colon S\injects L$ be a @{term:def:primitive-embedding} of @{term:def:polarization/nondegenerate} @{term:def:lattice/lattices}, and let $T=S^{\perp_L}$ be @{term:def:definiteness/indefinite} and $2$-elementary. Every $\varphi\in\Orth(S)$ extends to an isometry of $L$ preserving the embedded sublattice $S$.
 
-Writing $\Stab_{\Orth(L)}(S)$ for the @{term:def:group-orbit/stabilizer} of $\iota_S(S)$, the restriction and extension @{term:def:cells/morphisms} give the exact @{term:def:group/group} sequence
+Writing $\Stab_{\Orth(L)}(S)$ for the @{term:def:group-orbit/stabilizer} of $\iota_S(S)$, the restriction and extension @{term:def:cells/morphisms} give the @{term:def:exact-pair/exact} @{term:def:group/group} sequence
 $$
 1\too\widetilde\Orth(T)
 \longrightarrow\Stab_{\Orth(L)}(S)

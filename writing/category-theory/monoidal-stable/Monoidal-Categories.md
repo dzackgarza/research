@@ -18,13 +18,13 @@ $$
 =1_a\tensor\lambda_c
 \colon a\tensor(e\tensor c)\too a\tensor c
 $$
-commutes for all $a,c$, and $\lambda_e=\varrho_e$.
+@{term:def:commutative-diagram/commutes} for all $a,c$, and $\lambda_e=\varrho_e$.
 The category is @{term:def:monoidal-category/strict} when $\tensor$ is @{term:def:operation-axioms} and unital on the nose and $\alpha,\lambda,\varrho$ are identities [@Mac98, §VII.1].
 :::
 
 ::: {.theorem #thm:coherence title="Coherence"}
 
-In a @{term:def:monoidal-category}, every diagram built from instances of $\alpha$, $\lambda$, $\varrho$, identities, and $\tensor$ commutes (@def:commutative-diagram); equivalently, every @{term:def:monoidal-category} is monoidally equivalent to a strict (@def:monoidal-category) one [@Mac98, §VII.2].
+In a @{term:def:monoidal-category}, every diagram built from instances of $\alpha$, $\lambda$, $\varrho$, identities, and $\tensor$ @{term:def:commutative-diagram/commutes}; equivalently, every @{term:def:monoidal-category} is monoidally equivalent to a strict (@def:monoidal-category) one [@Mac98, §VII.2].
 :::
 
 ::: {.proof}
@@ -70,13 +70,13 @@ $$
 \varrho_b=\lambda_b\circ\gamma_{b,e},
 $$
 together with the hexagon [@Mac98, §VII.7 and §XI.1].
-Two composites of $\alpha,\lambda,\varrho,\gamma$, their inverses and tensor products agree when they have the same source and target and induce the same permutation of the labelled factor occurrences [@Mac98, §XI.1]. Repeated occurrences of one object retain separate labels in this condition.
+Two composites of $\alpha,\lambda,\varrho,\gamma$, their inverses and tensor products agree when they have the same @{term:def:globular-boundary} and @{term:def:globular-boundary/target} and induce the same permutation of the labelled factor occurrences [@Mac98, §XI.1]. Repeated occurrences of one object retain separate labels in this condition.
 A cartesian or cocartesian monoidal structure is @{term:def:braided-symmetric/symmetric}, with $\gamma$ the @{term:def:isomorphism-of-objects/isomorphism} commuting with the projections or injections.
 :::
 
 ::: {.definition #def:closed-monoidal title="Closed structure and internal hom" defines="closed monoidal category; internal hom; dual object; internal-hom-ce95993|internal Hom; closed"}
 
-A @{term:def:monoidal-category} $V$ is @{term:def:closed-monoidal/closed} when it is @{term:def:braided-symmetric/symmetric} and each functor $-\tensor b\colon V\to V$ has a specified right adjoint $[b,-]\colon V\to V$,
+A @{term:def:monoidal-category} $V$ is @{term:def:closed-monoidal/closed} when it is @{term:def:braided-symmetric/symmetric} and each functor $-\tensor b\colon V\to V$ has a specified @{term:def:adjunction/right-adjoint} $[b,-]\colon V\to V$,
 $$
 \adj{V}{V}{-\tensor b}{[b,-]},
 \qquad
@@ -91,7 +91,7 @@ The value $[b,c]$ is the @{term:def:closed-monoidal/internal-hom}. For a @{term:
 The @{term:def:closed-monoidal/dual-object} of $a$ in a @{term:def:closed-monoidal} is $[a,e]$. The [canonical]{.other-sense} @{term:def:cells/morphism} $a\to[[a,e],e]$ need not be an @{term:def:isomorphism-of-objects/isomorphism}.
 :::
 
-::: {.definition #def:dualizable-object title="Dualizable objects" defines="dualizable; coevaluation; evaluation; initial-evaluation|Evaluation; dual; duals"}
+::: {.definition #def:dualizable-object title="Dualizable objects" defines="dualizable; coevaluation; evaluation; initial-evaluation|Evaluation; dual; duals; evaluation map"}
 
 Let $\langle V,\tensor,e\rangle$ be a @{term:def:braided-symmetric/symmetric-monoidal-category}, with $\alpha,\lambda,\varrho$ suppressed from the notation by @thm:coherence.
 An object $a\in V$ is @{term:def:dualizable-object} when there exist an object $a^\vee$, the @{term:def:dualizable-object/dual} of $a$, and @{term:def:cells/morphisms}
@@ -205,7 +205,7 @@ The inverse axiom uses the diagonal, which the cartesian structure supplies; @{t
 ## The Grothendieck group of a monoidal structure {#sec-k0}
 
 ::: {.construction #cons:monoidal-localization title="Quillen's symmetric monoidal localization" defines="$C^{-1}C$"}
-Let $S$ be a @{term:def:braided-symmetric/symmetric-monoidal-category} with small core $C=S^{\simeq}$ (@def:core), and write $e$ for its monoidal unit. In a strict monoidal model of $C$, Quillen's localization @{term:cons:monoidal-localization} has objects $(x,y)$ with $x,y\in C$. A @{term:def:cells/morphism} $(x,y)\to(x',y')$ is represented by an object $t\in C$ and @{term:def:isomorphism-of-objects/isomorphisms}
+Let $S$ be a @{term:def:braided-symmetric/symmetric-monoidal-category} with small core $C=S^{\simeq}$ (@def:core), and write $e$ for its monoidal unit. In a strict monoidal model of $C$, Quillen's localization @{term:cons:monoidal-localization} has objects $(x,y)$ with $x,y\in C$. A @{term:def:cells/morphism} $(x,y)\to(x',y')$ is @{term:def:classifying-object/represented} by an object $t\in C$ and @{term:def:isomorphism-of-objects/isomorphisms}
 $$
 f\colon t\tensor x\isoto x',\qquad g\colon t\tensor y\isoto y'.
 $$
@@ -225,7 +225,7 @@ The [canonical]{.other-sense} map $\pi_0(C)\to K_0(S)$, $[x]\mapsto[(x,e)]$, exh
 :::
 
 ::: {.proof}
-The component of $(y,x)$ is the inverse of that of $(x,y)$: their product is isomorphic to $(x\tensor y,x\tensor y)$, to which $(e,e)$ has a stabilization @{term:def:cells/morphism}. Thus $K_0(S)$ is an abelian @{term:def:group/group}, and the indicated map is a @{term:def:semigroup-monoid/monoid-homomorphism}. For any @{term:def:semigroup-monoid/monoid-homomorphism} $\varphi\colon\pi_0(C)\to A$ to an abelian @{term:def:group/group}, set $\widetilde\varphi([(x,y)])=\varphi([x])-\varphi([y])$. A @{term:def:cells/morphism} represented by $t$ identifies $[x']=[t]+[x]$ and $[y']=[t]+[y]$, so this difference is invariant along each [edge]{.other-sense} of the nerve. It therefore descends to components and is additive. It extends $\varphi$, and uniqueness follows since every component $[(x,y)]$ is the difference of $[(x,e)]$ and $[(y,e)]$.
+The component of $(y,x)$ is the inverse of that of $(x,y)$: their product is isomorphic to $(x\tensor y,x\tensor y)$, to which $(e,e)$ has a stabilization @{term:def:cells/morphism}. Thus $K_0(S)$ is an abelian @{term:def:group/group}, and the indicated map is a @{term:def:semigroup-monoid/monoid-homomorphism}. For any @{term:def:semigroup-monoid/monoid-homomorphism} $\varphi\colon\pi_0(C)\to A$ to an abelian @{term:def:group/group}, set $\widetilde\varphi([(x,y)])=\varphi([x])-\varphi([y])$. A @{term:def:cells/morphism} [represented]{.other-sense} by $t$ identifies $[x']=[t]+[x]$ and $[y']=[t]+[y]$, so this difference is invariant along each [edge]{.other-sense} of the nerve. It therefore descends to components and is additive. It extends $\varphi$, and uniqueness follows since every component $[(x,y)]$ is the difference of $[(x,e)]$ and $[(y,e)]$.
 :::
 
 ::: {.corollary #cor:k0-multiplicative title="Multiplication on monoidal K-theory in degree zero"}

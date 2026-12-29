@@ -11,7 +11,7 @@ Valery Alexeev, Adrian Brunyate, Philip Engel. *Compactifications of moduli of e
 
 Valery Alexeev, Philip Engel, D. Zack Garza, Luca Schaffler. *Compact moduli of Enriques surfaces of degree 2* (2025). [@AEGS25] [Source](../papers/AEGS23.pdf).
 
-- Folds a del Pezzo cusp diagram by retaining folded vectors that are roots in the @{term:def:invariant_coinvariant_lattices/invariant-lattice}. A maximal-dimensional intersection of a chamber with the invariant subspace is a fundamental chamber of the Enriques cusp @{term:def:reflection/reflection-group}. Def. 3.7 and Lem. 3.8. Cor. 3.12 identifies the five folded diagrams as the complete list.
+- Folds a del Pezzo cusp diagram by retaining folded vectors that are roots in the @{term:def:invariant_coinvariant_lattices/invariant-lattice}. A maximal-dimensional intersection of a chamber with the invariant subspace is a fundamental chamber of the Enriques cusp @{term:def:reflection/reflection-group}. Def. 3.7 and Lem. 3.8. Cor. 3.12 identifies the five folded diagrams as the [complete]{.other-sense} list.
 - At the two zero-cusps of $F_{(2,2,0)}$, evaluates the [length]{.other-sense} coordinates $\ell_i=\lambda\cdot\alpha_i$ on the roots drawn in Fig. 5. Def. 4.1. Prop. 4.5 describes the folding symmetry on the polarized integral-affine sphere.
 - Deletes @{term:def:coxeter-subdiagram/subdiagrams} having a connected component made entirely of irrelevant vertices. This gives six Type II and twenty-one Type III boundary divisors of the semitoroidal model. Lems. 5.2 and 5.8. Thm. 5.9 identifies that model with the normalization of stable-pair moduli.
 
@@ -124,7 +124,7 @@ Eiji Horikawa. *On the Periods of Enriques surfaces, II* (1977). [@Hor77] [Sourc
 
 Peter Kiernan, Shoshichi Kobayashi. *Satake compactification and Extension of Holomorphic Mappings* (1972). [@KK72] [Source](<file:///home/dzack/Zotero/storage/RJTDSW4G/%5BKiernan%201972%5D%20Satake%20compactification%20and%20extension%20of%20holomorphic%20mappings.pdf>).
 
-- For an @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient $D/\Gamma$ of a bounded symmetric [domain]{.other-sense}, extends a @{term:def:calculus-holomorphic-map/holomorphic-map} into a hyperbolically embedded complex subspace $M\subset Y$ to the Satake compactification with target $Y$. §5, Thm. 1.
+- For an @{term:def:hsd-arithmetic-subgroup/arithmetic} quotient $D/\Gamma$ of a bounded symmetric [domain]{.other-sense}, extends a @{term:def:calculus-holomorphic-map/holomorphic-map} into a hyperbolically embedded complex subspace $M\subset Y$ to the Satake compactification with @{term:def:codomain-of-a-map/target} $Y$. §5, Thm. 1.
 - Establishes the distance estimate for nested cylindrical sets in a Siegel [domain]{.other-sense} used to control approach to a @{term:def:hsd-boundary-component}. §4, Lem. 4.5.
 
 ## Mor81 {#sec-coble-extracted-mor81}
@@ -174,4 +174,4 @@ Jayant Shah. *Projective degenerations of Enriques’ surfaces* (1981). [@Sha81a
 Hans Sterk. Compactifications of the @{term:def:hsd-period-domain/period} space of @{term:def:enriques-surface/enriques-surfaces}. I (1991). [@Ste91] [Source](<file:///home/dzack/Zotero/storage/USRNMNIP/%5BSterk%201991%5D%20Compactifications%20of%20the%20period%20space%20of%20Enriques%20surfaces.%20I.pdf>).
 
 - Classifies @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vectors} for the @{term:def:arithmetic-group} of the degree-two Enriques @{term:def:hsd-period-domain/period} space. Prop. 4.2.3 gives representatives; Rem. 4.2.4 counts five zero-dimensional @{term:def:hsd-boundary-component/boundary-components}.
-- Classifies the one-dimensional @{term:def:hsd-boundary-component/boundary-components} by @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} planes. Equations (4.3.16)–(4.3.17) describe the components, and diagram (4.4) gives their incidence with the zero-cusps. The later comparison with Coble cusps is @thm:coble-zero-cusp-sterk-two.
+- Classifies the one-dimensional @{term:def:hsd-boundary-component/boundary-components} by @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} planes. Equations (4.3.16)–(4.3.17) describe the components, and diagram (4.4) gives their incidence with the zero-cusps. The later [comparison]{.other-sense} with Coble cusps is @thm:coble-zero-cusp-sterk-two.

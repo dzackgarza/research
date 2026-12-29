@@ -28,7 +28,7 @@ For $s\in S$ take $S'=\Spec\kappa(s)$ to obtain the @{term:def:base-scheme/fibre
 :::
 
 ::: {.definition #def:flat-morphism title="Flatness over a base" defines="flat morphism; flat; initial-flat|Flat"}
-Let $f\colon X\to S$ be a @{term:def:cells/morphism} of @{term:def:scheme-as-lrs/schemes}. A quasi-coherent sheaf $\mathcal F$ on $X$ is @{term:def:flat-morphism/flat} over $S$ if, for each $x\in X$, tensoring with $\mathcal F_x$ over $\mathcal O_{S,f(x)}$ [preserves]{.other-sense} injections. The map $f$ is a @{term:def:flat-morphism} if $\mathcal O_X$ has this property [@stacks-01U3]. For a @{term:def:cells/morphism} of algebraic spaces, test flatness on étale charts of the source and target [@stacks-03MK].
+Let $f\colon X\to S$ be a @{term:def:cells/morphism} of @{term:def:scheme-as-lrs/schemes}. A quasi-coherent sheaf $\mathcal F$ on $X$ is @{term:def:flat-morphism/flat} over $S$ if, for each $x\in X$, tensoring with $\mathcal F_x$ over $\mathcal O_{S,f(x)}$ [preserves]{.other-sense} injections. The map $f$ is a @{term:def:flat-morphism} if $\mathcal O_X$ has this property [@stacks-01U3]. For a @{term:def:cells/morphism} of algebraic spaces, test flatness on étale charts of the @{term:def:codomain-of-a-map/source} and @{term:def:codomain-of-a-map/target} (see [@stacks-03MK]).
 :::
 
 ::: {.definition #def:finite-presentation-of-morphism title="Finite presentation over a base" defines="finite presentation; locally of finite presentation; finitely presented; initial-finite-presentation|Finite presentation"}
@@ -47,6 +47,21 @@ Let $k$ be an @{term:def:algebraically-closed-field}. A @{term:def:projective-va
 If $X$ is a @{term:def:projective-variety/quasi-projective-variety} and $Y\subset X$ is an @{term:def:irreducible-closed-subset/irreducible} @{term:def:locally-closed-subset}, then $Y$ with the induced structure is a @{term:def:closed-subvariety/subvariety} of $X$ [@Har77, Chapter I, Ex. 3.10]. It is a @{term:def:closed-subvariety} if $Y$ is a @{term:def:closed-subset} of $X$. For a @{term:def:closed-subset} $Y$ of a @{term:def:scheme-as-lrs/scheme} $X$, the smallest of the @{term:def:closed-subscheme} structures on $Y$ is the @{term:def:closed-subvariety/reduced-induced-closed-subscheme-structure}, as in [@Har77, Chapter II, Example 3.2.6].
 :::
 
+::: {.definition #def:relative-evaluation title="Evaluation and base change of sections" defines="evaluation map; evaluation; commutes; initial-evaluation|Evaluation"}
+
+For a @{term:def:cells/morphism} $f\colon X\to S$ of ringed spaces and an $\mathcal O_X$-module $\mathcal F$, the @{term:def:relative-evaluation} is the counit
+$$
+f^*f_*\mathcal F\longrightarrow\mathcal F
+$$
+of the @{term:def:adjunction} $f^*\dashv f_*$. It sends $a\otimes s$ locally to $a\,s$. On a variety over a field this evaluates global sections.
+
+For a @{term:def:base-scheme/base-change} $g\colon S'\to S$ write $X'=X\times_S S'$ with projections $g'\colon X'\to X$ and $f'\colon X'\to S'$. Pulling back @{term:def:relative-evaluation/evaluation} along $g'$ and taking its @{term:def:adjunction/adjoint} gives
+$$
+g^* f_*\mathcal F\longrightarrow f'_*g'^*\mathcal F.
+$$
+We say that formation of $f_*\mathcal F$ @{term:def:relative-evaluation/commutes} with this @{term:def:base-scheme/base-change} if the displayed map is an @{term:def:isomorphism-of-objects/isomorphism}. For other constructions the same phrase means that the natural map comparing the two orders of construction and @{term:def:base-scheme/base-change} is an @{term:def:isomorphism-of-objects/isomorphism}.
+:::
+
 ::: {.definition #def:finite-locally-free-module title="Locally free and finite locally free module" defines="finite locally free module; finite locally free; locally free module; locally free sheaf; locally free; invertible sheaf; invertible; rank; fiber; fibers; fibre; ranks"}
 Let $(X,\mathcal O_X)$ be a ringed space and let $\mathcal F$ be a sheaf of $\mathcal O_X$-modules. Then $\mathcal F$ is @{term:def:finite-locally-free-module/locally-free} if for every point $x\in X$ there exist a set $I$ and an open neighbourhood $x\in U\subset X$ such that $\mathcal F|_U$ is isomorphic to $\bigoplus_{i\in I}\mathcal O_X|_U$ as an $\mathcal O_X|_U$-module. It is @{term:def:finite-locally-free-module/finite-locally-free} if the [index]{.other-sense} sets $I$ can be chosen finite [@The25, Definition 17.14.1, Tag 01C6].
 For a @{term:def:finite-locally-free-module/locally-free} $\mathcal O_X$-module on a @{term:def:scheme-as-lrs/scheme}, the @{term:def:finite-locally-free-module/rank} at $x$ is the dimension of its @{term:def:base-scheme/fibre} over $\kappa(x)$. This is the size of a local @{term:def:based-module} at $x$. A @{term:def:finite-locally-free-module/locally-free-module} of @{term:def:finite-locally-free-module/rank} one is an @{term:def:finite-locally-free-module/invertible-sheaf} or line bundle.
@@ -55,7 +70,7 @@ For a @{term:def:finite-locally-free-module/locally-free} $\mathcal O_X$-module 
 ::: {.definition #def:ample-line-bundle title="Ample and relatively ample line bundles" defines="ample; relatively ample; very ample; ample line bundle; ample class; initial-very-ample|Very ample; ample classes; initial-ample|Ample"}
 A line bundle $L$ on a @{term:def:scheme-as-lrs/scheme} $X$ is @{term:def:ample-line-bundle} if $X$ is quasi-compact and admits a cover by affine opens $X_s$ on which a section $s$ of some $L^{\otimes n}$, $n>0$, does not vanish. Here $X_s$ is the entire nonvanishing locus of $s\in\Gamma(X,L^{\otimes n})$ [@stacks-01PS]. A Cartier divisor is @{term:def:ample-line-bundle} when its associated line bundle is @{term:def:ample-line-bundle}. Its numerical class is then an @{term:def:ample-line-bundle/ample-class}.
 
-For $f\colon X\to S$, call $L$ @{term:def:ample-line-bundle/relatively-ample} if $f$ is quasi-compact and $L$ is @{term:def:ample-line-bundle} over every affine open of $S$. It is @{term:def:ample-line-bundle/very-ample} over $S$ if an immersion $i\colon X\to\mathbf P_S(\mathcal E)$ over $S$ for some quasi-coherent $\mathcal E$ gives $L\simeq i^*\mathcal O(1)$ [@stacks-01VH; @stacks-01VM]. For algebraic spaces, relative ampleness requires that $f$ be representable by @{term:def:scheme-as-lrs/schemes} and that the line bundle be @{term:def:ample-line-bundle/relatively-ample} after every @{term:def:base-scheme/base-change} by a @{term:def:scheme-as-lrs/scheme} (see [@stacks-0D30]).
+For $f\colon X\to S$, call $L$ @{term:def:ample-line-bundle/relatively-ample} if $f$ is quasi-compact and $L$ is @{term:def:ample-line-bundle} over every affine open of $S$. It is @{term:def:ample-line-bundle/very-ample} over $S$ if an immersion $i\colon X\to\mathbf P_S(\mathcal E)$ over $S$ for some quasi-coherent $\mathcal E$ gives $L\simeq i^*\mathcal O(1)$ [@stacks-01VH; @stacks-01VM]. For algebraic spaces, relative ampleness requires that $f$ be @{term:def:representable-morphism/representable} by @{term:def:scheme-as-lrs/schemes} and that the line bundle be @{term:def:ample-line-bundle/relatively-ample} after every @{term:def:base-scheme/base-change} by a @{term:def:scheme-as-lrs/scheme} (see [@stacks-0D30]).
 :::
 
 ::: {.definition #def:orbifold-quotient-structure title="Quotient orbifold structure" defines="orbifold quotient structure; quotient orbifold structure; quotient orbifold"}
@@ -75,7 +90,7 @@ For a @{term:def:scheme-as-lrs/scheme} $Y$, @{term:def:projective-morphism-of-sc
 :::
 
 ::: {.definition #def:projective-action title="The projective action of a linear group" defines="projective action; projective image; projective kernel; projective monodromy; projective"}
-A linear representation $\rho\colon G\to\GL(V)$ on a nonzero finite-dimensional vector space induces a @{term:def:projective-action} on $\PP(V)$ by $g[v]=[\rho(g)v]$. Its @{term:def:projective-action/projective-image} and @{term:def:projective-action/projective-kernel} are the @{term:def:codomain-of-a-map/image} and @{term:def:kernel-cokernel} of the composite $G\to\GL(V)\to\PGL(V)$. The @{term:def:kernel-cokernel} consists of those $g$ for which $\rho(g)$ is scalar. For a @{term:def:transport-and-monodromy/monodromy-representation} the induced action is its @{term:def:projective-action/projective-monodromy}.
+A linear @{term:def:permutation-representation/representation} $\rho\colon G\to\GL(V)$ on a nonzero finite-dimensional vector space induces a @{term:def:projective-action} on $\PP(V)$ by $g[v]=[\rho(g)v]$. Its @{term:def:projective-action/projective-image} and @{term:def:projective-action/projective-kernel} are the @{term:def:codomain-of-a-map/image} and @{term:def:kernel-cokernel} of the composite $G\to\GL(V)\to\PGL(V)$. The @{term:def:kernel-cokernel} consists of those $g$ for which $\rho(g)$ is scalar. For a @{term:def:transport-and-monodromy/monodromy-representation} the induced action is its @{term:def:projective-action/projective-monodromy}.
 :::
 
 ::: {.definition #def:degree-of-finite-morphism title="Degree of a finite morphism of curves" defines="degree of a finite morphism; degree of a finite morphism of curves; degree; degrees; initial-degree|Degree"}

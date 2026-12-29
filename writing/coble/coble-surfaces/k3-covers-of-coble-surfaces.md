@@ -31,7 +31,7 @@ This kills the @{term:def:metric-dual/discriminant-group} by two.
 The action on the holomorphic two-form is negative, so the fixed-locus formula for a nonsymplectic @{term:def:endomorphism-monoid/involution} applies [@CDL25, Lemma 5.3.3 and equation (5.3.1)].
 It gives the empty and the two-elliptic-curve cases for the first two triples, respectively.
 In all other cases its relations $r=11-g+k$ and $a=11-g-k$ give the displayed $g,k$.
-Adjunction on the @{term:def:k3-surface/k3-surface} gives square $-2$ for each rational component.
+@{term:not:divisor-adjunction/initial-adjunction} on the @{term:def:k3-surface/k3-surface} gives square $-2$ for each rational component.
 :::
 
 ::: {.proposition #prop:coble-k3-cover title="The K3 cover of a terminal Coble surface"}
@@ -82,7 +82,7 @@ For a general $S$ the second inclusion is an equality.
 
 ::: {.proof}
 
-By @prop:blowup-geometric-basis (3), $f^*$ is injective (@def:injective-map) with @{term:def:codomain-of-a-map/image} $f^*\Pic(S)\cong\latI_{1,N}(2)$.
+By @prop:blowup-geometric-basis (3), $f^*$ is @{term:def:injective-map/injective} with @{term:def:codomain-of-a-map/image} $f^*\Pic(S)\cong\latI_{1,N}(2)$.
 By @prop:coble-k3-cover (2), $\rank\Pic(S) = \rho(S) = 10+n$, so $\rank f^*\Pic(S) = 10+n$.
 By @prop:coble-k3-cover (5), $f^*\Pic(S)$ has finite @{term:def:index} in $M$, so $\rank M = 10+n$.
 Since $\latI_{1,N}$ is unimodular, @prop:scaled-discriminant-ses gives $A_{\latI_{1,N}(2)}\cong(\bZ/2)^{N+1}$, so $\abs{\det f^*\Pic(S)} = 2^{N+1}$.
@@ -159,7 +159,7 @@ $$
 
 ::: {.proof}
 
-If $f^*D = 0$ then $2D = f_* f^* D = 0$, and $\Pic(S)\cong\latI_{1, 10}$ is torsion-free, so $D = 0$; thus $f^*$ is injective.
+If $f^*D = 0$ then $2D = f_* f^* D = 0$, and $\Pic(S)\cong\latI_{1, 10}$ is torsion-free, so $D = 0$; thus $f^*$ is @{term:def:injective-map/injective}.
 As $f$ has @{term:def:graded-object/degree} $2$, one has $f_* f^* = 2$, and the projection formula gives, for all $D, D'\in\Pic(S)$,
 $$
 \qty{f^*D \cdot f^*D'} = D \cdot f_* f^* D' = D\cdot 2D' = 2\qty(D\cdot D')
@@ -215,7 +215,7 @@ Let $e_0\in\Pic(S)$ be the @{term:def:pullback-of-divisor/pullback} of the class
 
 1. The classes $e_0, e_1, \ldots, e_N$ form a @{term:def:based-module} of $\Pic(S)$ with $e_0^2 = 1$, $e_i^2 = -1$ for $i\geq 1$, and $e_i\cdot e_j = 0$ for $i\neq j$. So $\Pic(S)\cong\latI_{1,N}$, and $\rho(S) = N+1$.
 2. $K_S = -3e_0 + e_1 + \cdots + e_N$.
-3. If $S$ is a @{term:def:terminal-coble-surface/terminal} @{term:def:coble-surface} of K3 type (@def:terminal-coble-k3-type) and $f\colon X\to S$ is the double cover of @prop:coble-k3-cover, then $f^*$ is injective (@def:injective-map) and $f^*\Pic(S)\cong\latI_{1,N}(2)$, with @{term:def:based-module} $f^*e_0,\dots,f^*e_N$.
+3. If $S$ is a @{term:def:terminal-coble-surface/terminal} @{term:def:coble-surface} of K3 type (@def:terminal-coble-k3-type) and $f\colon X\to S$ is the double cover of @prop:coble-k3-cover, then $f^*$ is @{term:def:injective-map/injective} and $f^*\Pic(S)\cong\latI_{1,N}(2)$, with @{term:def:based-module} $f^*e_0,\dots,f^*e_N$.
 
 A choice of such a @{term:def:based-module} is a marking of $S$, and it defines an @{term:def:isomorphism-of-objects/isomorphism} of @{term:def:lattice/lattices} $\Pic(S)\to\latI_{1,N}$ [@CDL25, §5.4, p. 552].
 
@@ -232,6 +232,6 @@ By [@Har77, V.3.3], $K_{S_N} = \pi_N^*K_{S_{N-1}} + E_N = -3e_0 + e_1 + \cdots +
 For (3), the divisor $C\in\abs{-2K_S}$ is the disjoint union of the smooth curves $C_i$, so it is smooth, and $S$ is a smooth rational surface.
 So @prop:double-cover-is-k3 applies to $f$ and gives $f^*D\cdot f^*D' = 2(D\cdot D')$ for all $D, D'\in\Pic(S)$.
 If $f^*D = 0$ then $2D = f_*f^*D = 0$, and $\Pic(S)$ is torsion-free by (1), so $D = 0$.
-Thus $f^*$ is injective, and by (1) the Gram matrix of $f^*e_0, \ldots, f^*e_N$ is $\diag(2, -2, \ldots, -2)$, which is the Gram matrix of $\latI_{1,N}(2)$.
+Thus $f^*$ is @{term:def:injective-map/injective}, and by (1) the Gram matrix of $f^*e_0, \ldots, f^*e_N$ is $\diag(2, -2, \ldots, -2)$, which is the Gram matrix of $\latI_{1,N}(2)$.
 
 :::

@@ -24,7 +24,7 @@ and if $E^2 = -4$ then $E$ is an @{term:def:irreducible-closed-subset/irreducibl
 
 ::: {.proof}
 
-Adjunction on the smooth rational curve $E$ gives $E^2 = -2 - E\cdot K_S$.
+@{term:not:divisor-adjunction/initial-adjunction} on the smooth rational curve $E$ gives $E^2 = -2 - E\cdot K_S$.
 Since $C\sim -2K_S$, this is $E^2 = -2 + \tfrac12\,E\cdot C$.
 If $E$ is not a component of $C$, then $E\cdot C\geq 0$, and $E\cdot C = -2E\cdot K_S$ is [even]{.other-sense}.
 The values $E\cdot C = 0$ and $E\cdot C = 2$ give $E^2 = -2$ and $E^2 = -1$, and $E\cdot C\geq 4$ gives $E^2\geq 0$, which is excluded.
@@ -37,7 +37,7 @@ If $E$ is a component of $C$, then $E$ is a @{term:def:coble-boundary-component/
 
 Let $S$ be the blowup of $\PP^2$ at the ten nodes of an @{term:def:irreducible-closed-subset/irreducible} rational plane sextic whose singular points are @{term:def:nodal-curve/ordinary-nodes}, and let $M_S \definedas K_S^{\perp\, \Pic(S)}$.
 The @{term:def:cremona-equivalence-of-sextics/cremona-equivalence-class} (@def:equivalence-relation) of such a sextic is the union of finitely many @{term:def:projective-action/projective} @{term:def:equivalence-relation/equivalence-classes}.
-The action of $\Aut(S)$ on $M_S$ is faithful. Its @{term:def:codomain-of-a-map/image} has finite @{term:def:index} in $\Orth(M_S)$ if and only if $S$ is @{term:def:unnodal-coble-point-set/unnodal}.
+The action of $\Aut(S)$ on $M_S$ is @{term:def:permutation-representation/faithful}. Its @{term:def:codomain-of-a-map/image} has finite @{term:def:index} in $\Orth(M_S)$ if and only if $S$ is @{term:def:unnodal-coble-point-set/unnodal}.
 For a general such sextic, this subgroup is isomorphic to the congruence subgroup of level $2$ of $\Orth(M_S)/\theset{\pm1}$, and $\Orth(M_S)/\theset{\pm1}$ is isomorphic to the @{term:def:weyl-group} $W(E_{10})$ [@DZ99, Introduction].
 :::
 
@@ -52,14 +52,14 @@ Only the ten @{term:def:nodal-curve/ordinary-nodes} can occur.
 Resolving these centres on both sides and blowing up the remaining nodes identifies the two smooth pairs.
 Equivalently, the covering @{term:def:k3-surface/k3-surfaces} are birational, hence isomorphic, with their deck @{term:def:endomorphism-monoid/involutions} identified.
 
-Each plane contraction determines a face of the effective @{term:def:nef-cone} of $(S,C/2)$, and the face determines the contracted curves and hence the plane model up to @{term:def:projective-action/projective} equivalence.
+Each plane contraction determines a face of the effective @{term:def:nef-cone} of $(S,C/2)$, and the face determines the contracted curves and hence the plane model up to @{term:def:projective-action/projective} [equivalence]{.other-sense}.
 The pair is klt and $K_S+C/2\sim_{\QQ}0$.
 Totaro's [Theorem 4.1](https://www.math.ucla.edu/~totaro/papers/public_html/cone.pdf#page=8) gives finitely many @{term:def:group-orbit/orbits} of those faces, proving the first assertion.
 
 Since $K_S^2=-1$, the Picard @{term:def:lattice/lattice} @{term:def:lattice-split/splits} as $\ZZ K_S\perp M_S$.
 An automorphism acting trivially on $M_S$ fixes the exceptional classes and the line class, so it descends to a projectivity fixing the ten nodes.
 These contain a @{term:def:projective-action/projective} frame, since no line contains more than three of them by Bézout.
-The action is therefore faithful.
+The action is therefore @{term:def:permutation-representation/faithful}.
 The @{term:def:characteristic-vector} $K_S$ has @{term:def:even-lattice/even} unimodular complement of @{term:def:signature} $(1,9)$.
 Thus $M_S\cong E_{10}$, and the @{term:def:reflection-in-a-vector/reflections} of @def:cremona-special generate the component-preserving subgroup by [@Dol07, equation (5.12)].
 Since $-\id$ exchanges the components, this subgroup maps isomorphically to $\Orth(M_S)/\theset{\pm1}$.
@@ -80,7 +80,7 @@ $$
 L=H+\frac{H\cdot C}{-C^2}C.
 $$
 Then $L\cdot C=0$, $L\cdot C'>0$ for every other @{term:def:irreducible-closed-subset/irreducible} curve $C'$, and
-$L^2=H^2+(H\cdot C)^2/(-C^2)>0$. Hence $L$ is a @{term:def:nef-cone/nef} effective rational divisor. Totaro's Lemma 3.2 makes it semiample. After clearing denominators and Stein factorization it defines a birational contraction whose unique contracted curve is $C$. The face is $\operatorname{Nef}^e(S)\cap C^\perp$. An automorphism taking this face to the analogous face for $C'$ takes its unique contracted curve to $C'$. The assignment is consequently injective on @{term:def:group-orbit/orbits}. Totaro's finiteness proves the claim.
+$L^2=H^2+(H\cdot C)^2/(-C^2)>0$. Hence $L$ is a @{term:def:nef-cone/nef} effective rational divisor. Totaro's Lemma 3.2 makes it semiample. After clearing denominators and Stein factorization it defines a birational contraction whose unique contracted curve is $C$. The face is $\operatorname{Nef}^e(S)\cap C^\perp$. An automorphism taking this face to the analogous face for $C'$ takes its unique contracted curve to $C'$. The assignment is consequently @{term:def:injective-map/injective} on @{term:def:group-orbit/orbits}. Totaro's finiteness proves the claim.
 :::
 
 The hypothesis cannot be dropped: [@DZ99, Example 6.10] constructs a @{term:def:minimal-coble-surface} of Halphen type with infinitely many automorphism @{term:def:group-orbit/orbits} of $(-1)$-curves. The rational-type question below concerns finiteness of the curves themselves, a different property from finiteness of their @{term:def:group-orbit/orbits}.
@@ -156,7 +156,7 @@ and the sole binary relation among the generators of $Q/P$ is $\sum_i d_i=-K_S$.
 
 ::: {.remark #rmk:coble-mukai-source-comparison title="Exact definition and the characteristic-independent argument"}
 
-The @{term:def:group/group} $Q$ here is precisely the span of $\Pic(S)$ and the individual half-boundary classes in [@DK25, §9.2, (9.2.1), printed p. 288]; it is not a different saturation. That source states the general isometry as Conjecture 9.2.13 and proves it over $\CC$ in Theorem 9.2.14. The dual-and-projection argument proves the assertion in every @{term:def:characteristic-of-field/characteristic} for disjoint $(-4)$-boundaries.
+The @{term:def:group/group} $Q$ here is precisely the span of $\Pic(S)$ and the individual half-boundary classes in [@DK25, §9.2, (9.2.1), printed p. 288]; it is not a different saturation. That [source]{.other-sense} states the general isometry as Conjecture 9.2.13 and proves it over $\CC$ in Theorem 9.2.14. The dual-and-projection argument proves the assertion in every @{term:def:characteristic-of-field/characteristic} for disjoint $(-4)$-boundaries.
 :::
 
 ### The boundary isotropic subgroup and the Picard extension group
@@ -192,7 +192,7 @@ Set $T_0=t(B)$.
 
 A vector $p\in P=P^*$ pairs integrally with every $d_i$ precisely when its $D_{\QQ}$-projection lies in $D$. Its other projection then lies in $Q\cap D_{\QQ}^\perp=M$, proving $Q^*=P\cap R$. The functional-extension argument in @prop:coble-mukai-lattice also proves that projection $J\to M$ is onto. Since $D\subset R\subset Q$, one has $Q=P+R$ and $[R:J]=[Q:P]=2^{n-1}$. Unimodularity of $P$ and $R$ gives the same @{term:def:index} $[P:J]$. The identities $2Q\subset P$ and $Q(2)$ integral give $2Q\subset Q^*=J$; indeed for generators $p,d_i$ of $Q$ all doubled pairings are integral. In particular $2R,2P\subset J$.
 
-The inclusion $2Q/2R\subset(J/2R)^\perp$ follows by pairing with $Q^*=J$, and dimensions agree by the @{term:def:index} calculation. Projection $W\to F$ is injective because $J\to M$ is onto. Its @{term:def:codomain-of-a-map/image} annihilates $\sum d_i=-K_S\in J$, hence is contained in $B$; both dimensions are $n-1$, so the @{term:def:codomain-of-a-map/image} is $B$. For $w=2p$ representing $(t(c),c)$, use $w^2\in4\ZZ$ and $(2p,2p')\in4\ZZ$. Its $D$-coordinate has square $-\operatorname{wt}(c)$ modulo four. These give the two identities.
+The inclusion $2Q/2R\subset(J/2R)^\perp$ follows by pairing with $Q^*=J$, and dimensions agree by the @{term:def:index} calculation. Projection $W\to F$ is @{term:def:injective-map/injective} because $J\to M$ is onto. Its @{term:def:codomain-of-a-map/image} annihilates $\sum d_i=-K_S\in J$, hence is contained in $B$; both dimensions are $n-1$, so the @{term:def:codomain-of-a-map/image} is $B$. For $w=2p$ representing $(t(c),c)$, use $w^2\in4\ZZ$ and $(2p,2p')\in4\ZZ$. Its $D$-coordinate has square $-\operatorname{wt}(c)$ modulo four. These give the two identities.
 :::
 
 ::: {.proposition #prop:coble-labelled-picard-extension title="Necessary and sufficient labelled Picard extension criterion"}
@@ -212,7 +212,7 @@ Then $\Delta:G_{T_0}\to\operatorname{Alt}^2(T_0,\mathbf F_2)$ is a well-defined 
 $$
 G_\partial=\ker\Delta.
 $$
-The restriction of the boundary-fixing subgroup of $O(P)$ to $M$ is injective. In particular $\ker(O(M)\to O(M/4M))\subset G_\partial$.
+The restriction of the boundary-fixing subgroup of $O(P)$ to $M$ is @{term:def:injective-map/injective}. In particular $\ker(O(M)\to O(M/4M))\subset G_\partial$.
 
 For $n=1$, $G_\partial=O(M)$. For $n=2$, $T_0=\mathbf F_2a$ with $q_V(a)=1$, and
 $$
@@ -271,7 +271,7 @@ $$
 $$
 Equality of @{term:def:rank-of-free-module/rank} and determinant proves $I=Q(2)$, including special @{term:def:period-map/periods}.
 
-The discriminant form of $R(2)$ is $q_V(x)-\operatorname{wt}(d)/2$ on $V\oplus F$. The inclusion $R(2)\subset Q(2)$ has @{term:def:discriminant/isotropic-subgroup} $W$, so its @{term:def:orthogonal-complement/orthogonal} reduction is $A_I$; this also follows directly from $Q(2)^\vee=\tfrac12Q^*$. Integer-valuedness on $W^\perp/W$ says that every $d$ occurring in $W^\perp$ has [even]{.other-sense} weight. By nondegeneracy, this is equivalent to $(0,\mathbf1)\in W$. The graph description and $\sum d_i=-K_S$ give the next two equivalences; multiplying by two gives the final one. The pairing identity in @prop:coble-boundary-code puts $\ker t$ in the @{term:def:polarization/radical} of $B$. This @{term:def:polarization/radical} is zero for [odd]{.other-sense} $n$ and is $\mathbf F_2\mathbf1$ for [even]{.other-sense} $n$, proving the @{term:def:kernel-cokernel} assertions.
+The discriminant form of $R(2)$ is $q_V(x)-\operatorname{wt}(d)/2$ on $V\oplus F$. The inclusion $R(2)\subset Q(2)$ has @{term:def:discriminant/isotropic-subgroup} $W$, so its @{term:def:orthogonal-complement/orthogonal} reduction is $A_I$; this also follows directly from $Q(2)^\vee=\tfrac12Q^*$. Integer-valuedness on $W^\perp/W$ says that every $d$ occurring in $W^\perp$ has [even]{.other-sense} weight. By nondegeneracy, this is equivalent to $(0,\mathbf1)\in W$. The graph description and $\sum d_i=-K_S$ give the next two [equivalences]{.other-sense}; multiplying by two gives the final one. The pairing identity in @prop:coble-boundary-code puts $\ker t$ in the @{term:def:polarization/radical} of $B$. This @{term:def:polarization/radical} is zero for [odd]{.other-sense} $n$ and is $\mathbf F_2\mathbf1$ for [even]{.other-sense} $n$, proving the @{term:def:kernel-cokernel} assertions.
 :::
 
 ::: {.theorem #thm:coble-finite-boundary-group title="Exact finite discriminant and boundary-permutation comparison"}
@@ -306,7 +306,7 @@ $$
 both terms are $\operatorname{wt}(d_x)-|\operatorname{supp}(d_x)\cap
 \operatorname{supp}(\sigma d_x)|$ modulo two. Nondegeneracy makes $g_\sigma$ [invertible]{.other-sense}. On $W^\perp$ the difference under $(g_\sigma,\sigma)$ is $(t(\sigma d+d),\sigma d+d)\in W$, so this pair belongs to $\ker\pi$.
 
-Conversely, every $x\in V$ occurs in $W^\perp$, and the graph condition forces this same formula whenever $(h,\sigma)$ acts trivially on $W^\perp/W$. Thus the @{term:def:kernel-cokernel} is exactly this copy of $S_n$. Uniqueness makes $\sigma\mapsto(g_\sigma,\sigma)$ a homomorphism. Each compatible pair has a unique factorization $(h,1)(g_\sigma,\sigma)$ with $h\in H$. These factors commute because $h$ fixes $t(B)$ and $d_{hx}=d_x\bmod\mathbf1$. Hence $G=H\times S_n$, and $\pi|_H$ is injective.
+Conversely, every $x\in V$ occurs in $W^\perp$, and the graph condition forces this same formula whenever $(h,\sigma)$ acts trivially on $W^\perp/W$. Thus the @{term:def:kernel-cokernel} is exactly this copy of $S_n$. Uniqueness makes $\sigma\mapsto(g_\sigma,\sigma)$ a homomorphism. Each compatible pair has a unique factorization $(h,1)(g_\sigma,\sigma)$ with $h\in H$. These factors commute because $h$ fixes $t(B)$ and $d_{hx}=d_x\bmod\mathbf1$. Hence $G=H\times S_n$, and $\pi|_H$ is @{term:def:injective-map/injective}.
 
 To prove its surjectivity, choose a @{term:def:polarization/nondegenerate} subspace $U\subset B$: take $U=B$ for [odd]{.other-sense} $n$, and a complement of $\mathbf F_2\mathbf1$ for [even]{.other-sense} $n$. Write
 $$
@@ -332,7 +332,7 @@ g_{(ij)}x=x+b_V(x,t(e_i+e_j))t(e_i+e_j),
 $$
 a nontrivial quadratic transvection since $q_V(t(e_i+e_j))=1$. Thus the invariant-lattice discriminant alone loses boundary-permutation information.
 
-The @{term:def:saturation/primitive} complementary gluing in the unimodular K3 @{term:def:lattice/lattice} gives a natural anti-isometry $A_I\cong A_T$. Consequently, for representations $\rho_M,\rho_T$ of the same family or stack fundamental @{term:def:group/group}, the pair consisting of the action of $\rho_T$ on $A_T$ and the boundary permutation determines $\rho_M\bmod2$ by @thm:coble-finite-boundary-group. With labelled boundaries, $\ker\rho_T\subset\ker(\rho_M\bmod2)$. This is a comparison of actual representations; it asserts no surjectivity of their @{term:def:codomain-of-a-map/images} onto $G$.
+The @{term:def:saturation/primitive} complementary gluing in the unimodular K3 @{term:def:lattice/lattice} gives a natural anti-isometry $A_I\cong A_T$. Consequently, for @{term:def:permutation-representation/representations} $\rho_M,\rho_T$ of the same family or stack fundamental @{term:def:group/group}, the pair consisting of the action of $\rho_T$ on $A_T$ and the boundary permutation determines $\rho_M\bmod2$ by @thm:coble-finite-boundary-group. With labelled boundaries, $\ker\rho_T\subset\ker(\rho_M\bmod2)$. This is a [comparison]{.other-sense} of actual @{term:def:permutation-representation/representations}; it asserts no surjectivity of their @{term:def:codomain-of-a-map/images} onto $G$.
 
 ### The genuine mod-four and boundary-permutation obstructions
 
@@ -386,7 +386,7 @@ The same @{term:def:index} formula holds without the @{term:def:closed-cone/cone
 
 ::: {.proof}
 
-Restriction $\ker\kappa\to\operatorname{Alt}^2(T_0,\mathbf F_2)$ is onto. Indeed extend an @{term:def:alternating-form} to $V$; if its contraction is one, choose $0\ne u\in T_0^\perp$ and $v$ with $b_V(u,v)=1$. Adding $u\wedge v$ changes the contraction and vanishes on $T_0\times T_0$. @prop:enriques-level-two-four realizes the correction by an element of $K_2^\uparrow$. Thus $\Delta|_{K_2^\uparrow}$ is onto. Lift any $h\in H$ to $O^\uparrow(M)$ and multiply by a level-two element with the same defect; its corrected lift lies in $G_\partial^\uparrow$. The exact sequence given by $\Delta$ now gives the @{term:def:index}. The same proof with $K_2$ gives the unrestricted @{term:def:index}.
+Restriction $\ker\kappa\to\operatorname{Alt}^2(T_0,\mathbf F_2)$ is onto. Indeed extend an @{term:def:alternating-form} to $V$; if its contraction is one, choose $0\ne u\in T_0^\perp$ and $v$ with $b_V(u,v)=1$. Adding $u\wedge v$ changes the contraction and vanishes on $T_0\times T_0$. @prop:enriques-level-two-four realizes the correction by an element of $K_2^\uparrow$. Thus $\Delta|_{K_2^\uparrow}$ is onto. Lift any $h\in H$ to $O^\uparrow(M)$ and multiply by a level-two element with the same defect; its corrected lift lies in $G_\partial^\uparrow$. The @{term:def:exact-pair} given by $\Delta$ now gives the @{term:def:index}. The same proof with $K_2$ gives the unrestricted @{term:def:index}.
 :::
 
 ::: {.proposition #prop:coble-setwise-picard-extension title="Setwise Picard lifting and the eight-boundary bipartition"}
@@ -400,7 +400,7 @@ This is a well-defined @{term:def:alternating-form} on $W$. Some level-two corre
 $$
 F_A\qty{\ker(W\to T_0),W}=0.
 $$
-Thus every compatible pair lifts when $t$ is injective. When $\ker t=\mathbf F_2\mathbf1$, put $q_0=\tfrac12\sum d_i\in Q$ and choose $d\in D$ with $q_0-d\in P$. A compatible pair lifts precisely when
+Thus every compatible pair lifts when $t$ is @{term:def:injective-map/injective}. When $\ker t=\mathbf F_2\mathbf1$, put $q_0=\tfrac12\sum d_i\in Q$ and choose $d\in D$ with $q_0-d\in P$. A compatible pair lifts precisely when
 $$
 \sigma\bar d=\bar d
 \quad\text{in }D/(2D+\ZZ\sum d_i).
@@ -447,7 +447,7 @@ Then
 $$
 \operatorname{im}\qty{\ker(J_S\to O(T))\to O(M)}=G_S\cap K_2.
 $$
-On its @{term:def:unnodal-coble-point-set/unnodal} locus the natural integral representation on $M$ does not factor through the @{term:def:codomain-of-a-map/image} of the representation on $T$. The representation on $T$ does not factor through the @{term:def:codomain-of-a-map/image} on $M$ either. The mod-two factorization stated after @thm:coble-finite-boundary-group does hold.
+On its @{term:def:unnodal-coble-point-set/unnodal} locus the natural integral @{term:def:permutation-representation/representation} on $M$ does not factor through the @{term:def:codomain-of-a-map/image} of the @{term:def:permutation-representation/representation} on $T$. The @{term:def:permutation-representation/representation} on $T$ does not factor through the @{term:def:codomain-of-a-map/image} on $M$ either. The mod-two factorization stated after @thm:coble-finite-boundary-group does hold.
 :::
 
 ::: {.proof}
@@ -458,7 +458,7 @@ A_I=\langle r/2\rangle\perp M/2M.
 $$
 The discriminant anti-isometry $A_I\cong A_T$ is preserved by every cover automorphism. Trivial action on $T$ therefore forces trivial mod-two action on $M$, proving one inclusion.
 
-For the reverse inclusion, let $a\in\Aut(S)$ have action $w\in G_S\cap K_2$. The isometry $1_{\ZZ r}\perp w(2)$ on $I$ is discriminant-trivial and glues with $1_T$ to an integral isometry of $H^2(X,\ZZ)$. It is Hodge since $I$ is algebraic. It takes $f^*H$ to $f^*(a^*H)$ for an @{term:def:ample-line-bundle} $H$ on $S$, so it takes a Kähler class to a Kähler class. Effective global Torelli gives a unique automorphism of $X$ with this action [@Huy16, Chapter 7, Theorem 5.3]. Its cohomological action commutes with that of $\iota$, so uniqueness makes it commute with $\iota$ and descend to a cover automorphism. Its $T$-action is trivial and its $M$-action is $w$.
+For the reverse inclusion, let $a\in\Aut(S)$ have action $w\in G_S\cap K_2$. The isometry $1_{\ZZ r}\perp w(2)$ on $I$ is discriminant-trivial and glues with $1_T$ to an integral isometry of $H^2(X,\ZZ)$. It is Hodge since $I$ is algebraic. It takes $f^*H$ to $f^*(a^*H)$ for an @{term:def:ample-line-bundle} $H$ on $S$, so it takes a Kähler class to a Kähler class. Effective global Torelli gives a unique automorphism of $X$ with this action [@Huy16, Chapter 7, Theorem 5.3]. Its cohomological action @{term:def:commutative-diagram/commutes} with that of $\iota$, so uniqueness makes it commute with $\iota$ and descend to a cover automorphism. Its $T$-action is trivial and its $M$-action is $w$.
 
 For an @{term:def:unnodal-coble-point-set/unnodal-coble-surface}, $G_S$ contains the infinite level-two subgroup $W_{10}(2)$ [@CD12, Theorem 3.5 and Remark 3.6]. Thus inertia contains elements trivial on $T$ but nontrivial on $M$, obstructing the first integral factorization. The deck @{term:def:endomorphism-monoid/involution} is trivial on $M$ and equals $-1_T$ on $T$, obstructing the reverse factorization. These are statements about the same unpolarized cover stack. Passing to a polarized enhancement requires its own @{term:def:group-orbit/stabilizers} and @{term:def:kernel-cokernel} calculation.
 :::
@@ -468,13 +468,13 @@ For an @{term:def:unnodal-coble-point-set/unnodal-coble-surface}, $G_S$ contains
 
 Research: [research#673](https://github.com/dzackgarza/research/issues/673).
 
-For a @{term:def:terminal-coble-surface/terminal} K3-type @{term:def:coble-surface} use the exact @{term:def:lattice/lattices} $P=\Pic(S)$, $Q=P+\sum_i\ZZ\,\beta_i/2$ and $M=\CM(S)$ of @def:coble-mukai-lattice. The abstract @{term:def:lattice/lattice} is $E_{10}$ in every @{term:def:characteristic-of-field/characteristic} by @prop:coble-mukai-lattice, so its discriminant is zero.
+For a @{term:def:terminal-coble-surface/terminal} K3-type @{term:def:coble-surface} use the [exact]{.other-sense} @{term:def:lattice/lattices} $P=\Pic(S)$, $Q=P+\sum_i\ZZ\,\beta_i/2$ and $M=\CM(S)$ of @def:coble-mukai-lattice. The abstract @{term:def:lattice/lattice} is $E_{10}$ in every @{term:def:characteristic-of-field/characteristic} by @prop:coble-mukai-lattice, so its discriminant is zero.
 
 Over $\CC$, @prop:coble-labelled-picard-extension, @cor:coble-labelled-picard-index and @prop:coble-setwise-picard-extension determine the @{term:def:codomain-of-a-map/images} in $O(M)$ of Picard isometries fixing or permuting the boundary, including the genuine mod-four test and the eight-boundary bipartition. The invariant K3 @{term:def:lattice/lattice} is $Q(2)$ at every @{term:def:period-map/period}, and its finite compatible @{term:def:group/group} is $O(A_I)\times S_n$ by @prop:coble-invariant-boundary-code and @thm:coble-finite-boundary-group.
 
-For each connected family problem fixed in @qst:coble-n-moduli-comparison, determine the corresponding geometric [images]{.other-sense} inside these @{term:def:arithmetic-group/arithmetic-groups}. Construct the Coble--Mukai local system, specify the same @{term:def:base-scheme/base} stack for its representation and the invariant and anti-invariant K3 representations, and determine their @{term:def:kernel-cokernel/kernels} and forgetting maps for labelled and unlabelled boundaries and each chosen polarized enhancement. A factorization through another representation's @{term:def:codomain-of-a-map/image} requires the corresponding containment of @{term:def:kernel-cokernel/kernels}.
+For each connected family problem fixed in @qst:coble-n-moduli-comparison, determine the corresponding geometric [images]{.other-sense} inside these @{term:def:arithmetic-group/arithmetic-groups}. Construct the Coble--Mukai local system, specify the same @{term:def:base-scheme/base} stack for its @{term:def:permutation-representation/representation} and the invariant and anti-invariant K3 @{term:def:permutation-representation/representations}, and determine their @{term:def:kernel-cokernel/kernels} and forgetting maps for labelled and unlabelled boundaries and each chosen polarized enhancement. A factorization through another @{term:def:permutation-representation/representation}'s @{term:def:codomain-of-a-map/image} requires the corresponding containment of @{term:def:kernel-cokernel/kernels}.
 
-The universal integral factorization already fails on the unpolarized one-boundary cover stack by @prop:coble-unpolarized-inertia-comparison, while the labelled mod-two factorization holds by @thm:coble-finite-boundary-group. Determine the remaining comparisons on the actual polarized and multi-boundary family objects, including the relation to the @{term:def:group/groups} in @def:gamma-co-groups. A surface automorphism @{term:def:codomain-of-a-map/image}, a Picard extension @{term:def:group/group} and universal monodromy are separate representations [even]{.other-sense} when they act on isometric @{term:def:lattice/lattices}.
+The universal integral factorization already fails on the unpolarized one-boundary cover stack by @prop:coble-unpolarized-inertia-comparison, while the labelled mod-two factorization holds by @thm:coble-finite-boundary-group. Determine the remaining [comparisons]{.other-sense} on the actual polarized and multi-boundary family objects, including the relation to the @{term:def:group/groups} in @def:gamma-co-groups. A surface automorphism @{term:def:codomain-of-a-map/image}, a Picard extension @{term:def:group/group} and universal monodromy are separate representations [even]{.other-sense} when they act on isometric @{term:def:lattice/lattices}.
 :::
 
 The @{term:def:coble-surface/coble-surfaces} with finite @{term:def:endomorphism-monoid/automorphism-group} are classified, in nine @{term:def:isomorphism-of-objects/isomorphism} classes in @{term:def:characteristic-of-field/characteristic} $p\neq2$, by their dual graph of @{term:def:effective-irreducible-root/effective-irreducible-roots}: [Coble surfaces with finite automorphism group](#sec-coble-finite-automorphism).
@@ -552,7 +552,7 @@ The local equation over a crossing is $z^2=xy$, giving an @{term:def:ordinary-do
 The @{term:def:canonical-bundle/canonical-sheaf} is trivial and $H^1(\OO_{\tilde X})=H^1(\OO_X)\oplus H^1(\omega_X)=0$.
 Resolution @{term:def:group-orbit/preserves} these properties because the singularities are rational double points.
 
-Conversely a normal double cover of the smooth surface is @{term:def:flat-morphism/flat}, since the source is Cohen--Macaulay.
+Conversely a normal double cover of the smooth surface is @{term:def:flat-morphism/flat}, since the @{term:def:codomain-of-a-map/source} is Cohen--Macaulay.
 Its trace splitting has the form $\OO_X\oplus L^{-1}$, and normality makes the branch member of $\abs{2L}$ reduced.
 Triviality of the @{term:def:canonical-bundle/canonical-sheaf} makes the @{term:def:pullback-of-divisor/pullback} of $K_X+L$ trivial.
 Taking the @{term:not:lattice-basic-invariants} gives $2(K_X+L)\sim0$, so the branch member lies in $\abs{-2K_X}$, as in [@DZ99, Lemma 6.2].
@@ -572,10 +572,10 @@ Thus two is the least positive integer $m$ for which the reflexive power $\omega
 
 ::: {.theorem #thm:coble-log-enriques-resolution title="The log Enriques resolution criterion"}
 
-Work over $\CC$. The @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} of every rational @{term:def:projective-variety/projective} log @{term:def:enriques-surface} of exact global @{term:def:rational-log-enriques/index} two is a @{term:def:coble-surface} with a unique nonzero reduced anti-bicanonical divisor. For a @{term:def:coble-surface} $X$ with a nonzero reduced divisor $D\in\abs{-2K_X}$, the following more precise assertions hold.
+Work over $\CC$. The @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} of every rational @{term:def:projective-variety/projective} log @{term:def:enriques-surface} of [exact]{.other-sense} global @{term:def:rational-log-enriques/index} two is a @{term:def:coble-surface} with a unique nonzero reduced anti-bicanonical divisor. For a @{term:def:coble-surface} $X$ with a nonzero reduced divisor $D\in\abs{-2K_X}$, the following more precise assertions hold.
 
 1. The following are equivalent:
-   * $X$ is the @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} of a rational @{term:def:projective-variety/projective} log @{term:def:enriques-surface} (@def:rational-log-enriques) of exact global @{term:def:rational-log-enriques/index} $2$ (additional Du Val singularities permitted);
+   * $X$ is the @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} of a rational @{term:def:projective-variety/projective} log @{term:def:enriques-surface} (@def:rational-log-enriques) of [exact]{.other-sense} global @{term:def:rational-log-enriques/index} $2$ (additional Du Val singularities permitted);
    * the intersection matrix of the components of $D$ is @{term:def:definiteness/negative-definite};
    * every connected component of $D$ is either one $(-4)$-curve or a chain with two $(-3)$-ends and only $(-2)$-curves between them.
 When these conditions hold, $D$ is the unique member of $\abs{-2K_X}$, and a @{term:def:projective-variety/projective} birational contraction $\pi:X\to Y$ of exactly its components exists. When $X$ is the given @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution}, every exceptional graph outside $D$ is an [ordinary]{.other-sense} crepant Du Val ADE configuration; contracting those additional graphs is optional, not part of the anti-bicanonical contraction.
@@ -588,7 +588,7 @@ The first three assertions are the corrected form of [@DZ99, Prop. 6.4], retaini
 
 ::: {.proof}
 
-*Negative definiteness is the path criterion.* By [@DZ99, Lem. 1.4], $D$ is simple normal crossing with smooth rational components; the proof of that lemma excludes cycles, so the dual graph is a forest. If $C_i$ has valency $d_i$, then $D\cdot C_i=C_i^2+d_i$. Adjunction and $D\sim-2K_X$ give
+*Negative definiteness is the path criterion.* By [@DZ99, Lem. 1.4], $D$ is simple normal crossing with smooth rational components; the proof of that lemma excludes cycles, so the dual graph is a forest. If $C_i$ has valency $d_i$, then $D\cdot C_i=C_i^2+d_i$. @{term:not:divisor-adjunction/initial-adjunction} and $D\sim-2K_X$ give
 $$
 C_i^2+d_i=D\cdot C_i=-2K_X\cdot C_i=4+2C_i^2,
 \qquad\text{hence } C_i^2=d_i-4.
@@ -599,7 +599,7 @@ Q(x)
  =-\!\!\sum_{i-j\text{ an edge}}\!\!(x_i-x_j)^2
   -\sum_i(4-2d_i)x_i^2 .
 $$
-On a path, vanishing forces all coefficients to agree and the endpoint coefficients to vanish, so $Q$ is @{term:def:definiteness/negative-definite}. On a cycle all valencies are two, and $Q(1,\ldots,1)=-2n+2n=0$, so it is not @{term:def:definiteness/negative-definite}. If a vertex has valency at least three, put coefficient $3$ there, coefficient $1$ on three distinct neighbours, and zero elsewhere. Since $C_i^2=d_i-4$, the central diagonal contribution is at least $-9$ and those of the three neighbours total at least $-9$, while the three chosen @{term:def:free-category/edge} contributions total $18$ and every remaining contribution is nonnegative. Hence $Q(x)\ge-9-9+18=0$, so negative definiteness excludes a fork. This proves the equivalence of the two descriptions in (1), and also uniqueness: if $F$ is the componentwise common part of $D$ and an effective $E\sim D$, put $A=D-F$ and $B=E-F$. Then $A$ is supported on $D$, and $A\sim B$ with no common component between $A$ and $B$. If $A\ne0$, then $A^2<0$ by negative definiteness, whereas $A^2=A\cdot B\ge0$; hence $A=0$. Then $B\sim0$, and projectivity forces $B=0$, so $E=D$.
+On a path, vanishing forces all coefficients to agree and the endpoint coefficients to vanish, so $Q$ is @{term:def:definiteness/negative-definite}. On a cycle all valencies are two, and $Q(1,\ldots,1)=-2n+2n=0$, so it is not @{term:def:definiteness/negative-definite}. If a vertex has valency at least three, put coefficient $3$ there, coefficient $1$ on three distinct neighbours, and zero elsewhere. Since $C_i^2=d_i-4$, the central diagonal contribution is at least $-9$ and those of the three neighbours total at least $-9$, while the three chosen @{term:def:free-category/edge} contributions total $18$ and every remaining contribution is nonnegative. Hence $Q(x)\ge-9-9+18=0$, so negative definiteness excludes a fork. This proves the [equivalence]{.other-sense} of the two descriptions in (1), and also uniqueness: if $F$ is the componentwise common part of $D$ and an effective $E\sim D$, put $A=D-F$ and $B=E-F$. Then $A$ is supported on $D$, and $A\sim B$ with no common component between $A$ and $B$. If $A\ne0$, then $A^2<0$ by negative definiteness, whereas $A^2=A\cdot B\ge0$; hence $A=0$. Then $B\sim0$, and projectivity forces $B=0$, so $E=D$.
 
 *Projectivity.* Let $H$ be @{term:def:ample-line-bundle} and solve $Ma=-(H\cdot C_i)_i$. [Split]{.other-sense} $a$ into positive and negative parts. If the nonpositive part $a_-$ is nonzero, then
 $$
@@ -615,9 +615,9 @@ so $L$ is @{term:def:nef-cone/nef} and big. Also $(X,D/2)$ is klt and $K_X+D/2\s
 $$
 K_X=\pi^*K_Y-\tfrac12D.
 $$
-The displayed crepant identity and the klt property of $(X,D/2)$ imply that $Y$ is klt, hence has quotient surface singularities [@KM98, Prop. 4.18]. More explicitly, the Hirzebruch–Jung calculation in (2) identifies the @{term:def:codomain-of-a-map/image} of a length-$r$ component of $D$ as $\frac1{4r}(1,2r-1)$, and $Y$ is smooth elsewhere. At the @{term:def:codomain-of-a-map/image} of each component of $D$, the nonintegral discrepancy means that $K_Y$ is not Cartier; together with $2K_Y\sim0$, this gives exact global @{term:def:rational-log-enriques/index} two. This proves sufficiency in (1).
+The displayed crepant identity and the klt property of $(X,D/2)$ imply that $Y$ is klt, hence has quotient surface singularities [@KM98, Prop. 4.18]. More explicitly, the Hirzebruch–Jung calculation in (2) identifies the @{term:def:codomain-of-a-map/image} of a length-$r$ component of $D$ as $\frac1{4r}(1,2r-1)$, and $Y$ is smooth elsewhere. At the @{term:def:codomain-of-a-map/image} of each component of $D$, the nonintegral discrepancy means that $K_Y$ is not Cartier; together with $2K_Y\sim0$, this gives [exact]{.other-sense} global @{term:def:rational-log-enriques/index} two. This proves sufficiency in (1).
 
-*Necessity and the crepant distinction.* Let $\pi:X\to Y$ be the @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} of any rational @{term:def:projective-variety/projective} log @{term:def:enriques-surface} of exact global @{term:def:rational-log-enriques/index} two, without assuming in advance that $X$ is Coble, with full exceptional set $\{E_i\}$, where $K_X=\pi^*K_Y+\sum b_iE_i$. The matrix $N=(E_i\cdot E_j)$ is @{term:def:definiteness/negative-definite}, $E_i^2\le-2$, and $b_i\in\frac12\ZZ$ because $2K_Y$ is Cartier. Klt gives $b_i>-1$, while adjunction gives $K_X\cdot E_i\ge0$, equivalently $Nb\ge0$. If the positive part $b_+$ were nonzero, then
+*Necessity and the crepant distinction.* Let $\pi:X\to Y$ be the @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution} of any rational @{term:def:projective-variety/projective} log @{term:def:enriques-surface} of [exact]{.other-sense} global @{term:def:rational-log-enriques/index} two, without assuming in advance that $X$ is Coble, with full exceptional set $\{E_i\}$, where $K_X=\pi^*K_Y+\sum b_iE_i$. The matrix $N=(E_i\cdot E_j)$ is @{term:def:definiteness/negative-definite}, $E_i^2\le-2$, and $b_i\in\frac12\ZZ$ because $2K_Y$ is Cartier. Klt gives $b_i>-1$, while @{term:not:divisor-adjunction/adjunction} gives $K_X\cdot E_i\ge0$, equivalently $Nb\ge0$. If the positive part $b_+$ were nonzero, then
 $$
 0\le b_+^{T}Nb=b_+^{T}Nb_++b_+^{T}Nb_-<0.
 $$
@@ -627,7 +627,7 @@ $$
 $$
 If $A\in\abs{-K_X}$, then $2A=D_0$ by this uniqueness, contradicting the nonzero reduced divisor $D_0$. Thus $X$ is Coble, proving the unconditional minimal-resolution assertion; any given reduced anti-bicanonical divisor $D$ equals $D_0$. Moreover, if $K_Y$ were Cartier, all discrepancies would be integral and hence zero, giving the already excluded case $D_0=0$. This proves the non-Cartier assertion in the definition on this rational locus.
 
-If $E_i$ is crepant, so that $b_i=0$, the same equation $Nb\ge0$ gives $K_X\cdot E_i=\sum_{j\ne i}b_jN_{ij}\le0$. Adjunction gives $K_X\cdot E_i\ge0$, hence $K_X\cdot E_i=0$. Therefore $E_i^2=-2$ and $D\cdot E_i=0$, so the additional exceptional graphs form [ordinary]{.other-sense} Du Val ADE configurations disjoint from $D$, rather than components of it.
+If $E_i$ is crepant, so that $b_i=0$, the same equation $Nb\ge0$ gives $K_X\cdot E_i=\sum_{j\ne i}b_jN_{ij}\le0$. @{term:not:divisor-adjunction/initial-adjunction} gives $K_X\cdot E_i\ge0$, hence $K_X\cdot E_i=0$. Therefore $E_i^2=-2$ and $D\cdot E_i=0$, so the additional exceptional graphs form [ordinary]{.other-sense} Du Val ADE configurations disjoint from $D$, rather than components of it.
 
 *The local cover.* For $r=1$ the quotient is $1/4(1,1)$. For $r\ge2$, the negative continued fraction satisfies, inductively,
 $$
@@ -640,7 +640,7 @@ $$
 $$
 so are generated by $A=u^{2r}$, $B=v^{2r}$, $C=uv$, subject to $AB=C^{2r}$. This is the $A_{2r-1}$ singularity. The residual @{term:def:endomorphism-monoid/involution} sends $(A,B,C)$ to $(-A,-B,-C)$, fixes only $(0,0,0)$ on this hypersurface, and is @{term:def:free-group-action/free} away from it. Therefore the [canonical]{.other-sense} cover is quasi-étale, not étale; the $A_1$ case is included at $r=1$.
 
-*Terminal specialization and partial contractions.* The forward implication of [@DZ99, Prop. 6.4(2)] gives the unique reduced disjoint $(-4)$ configuration. Conversely, that configuration rules out a nontrivial blowdown of a @{term:def:coble-surface}: if $X'\to X$ were a composition of blowups with $X'$ Coble, any nonzero anti-bicanonical $D'$ on $X'$ would push forward to a singular member of $\abs{-2K_X}$ by [@DZ99, Lem. 1.9(1)], contradicting uniqueness of the smooth $D$. For the converse in (3), let $\pi:X\to Y$ be the @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution}, with reduced exceptional divisor $E=\sum_iE_i$. Each local model has one disjoint smooth rational $(-4)$-curve, so adjunction gives $K_X\cdot E_i=2$. Write $K_X=\pi^*K_Y+\sum_i a_iE_i$. Then $-4a_i=2$, hence $a_i=-1/2$ and $2K_X+E=\pi^*(2K_Y)\sim0$. If $A\in\abs{-2K_X}$, each intersection $A\cdot E_i=-4$ is negative, so $A-E$ is effective and linearly equivalent to zero; projectivity gives $A=E$. If $A\in\abs{-K_X}$, then $2A=E$ because $\abs{-2K_X}=\{E\}$; this contradicts reducedness of $E$. Thus $X$ is a smooth @{term:def:projective-variety/projective} rational @{term:def:coble-surface}, with unique reduced disjoint $(-4)$-anti-bicanonical divisor $E$, and is @{term:def:terminal-coble-surface/terminal} by the blowdown argument just given; the whole of $E$ is exceptional. Finally, let a @{term:def:terminal-coble-surface} undergo a contraction $\rho$ of only part of $D$. Since $2K_X+D\sim0$, pushforward gives $2K_{\rho(X)}\sim-\rho_*D$. If any component remains, $\rho_*D$ is a nonzero effective divisor, so this class is not trivial. The global relation arises precisely when the entire anti-bicanonical divisor is contracted.
+*Terminal specialization and partial contractions.* The forward implication of [@DZ99, Prop. 6.4(2)] gives the unique reduced disjoint $(-4)$ configuration. Conversely, that configuration rules out a nontrivial blowdown of a @{term:def:coble-surface}: if $X'\to X$ were a composition of blowups with $X'$ Coble, any nonzero anti-bicanonical $D'$ on $X'$ would push forward to a singular member of $\abs{-2K_X}$ by [@DZ99, Lem. 1.9(1)], contradicting uniqueness of the smooth $D$. For the converse in (3), let $\pi:X\to Y$ be the @{term:def:minimal-resolution-of-surface-singularity/minimal-resolution}, with reduced exceptional divisor $E=\sum_iE_i$. Each local model has one disjoint smooth rational $(-4)$-curve, so @{term:not:divisor-adjunction/adjunction} gives $K_X\cdot E_i=2$. Write $K_X=\pi^*K_Y+\sum_i a_iE_i$. Then $-4a_i=2$, hence $a_i=-1/2$ and $2K_X+E=\pi^*(2K_Y)\sim0$. If $A\in\abs{-2K_X}$, each intersection $A\cdot E_i=-4$ is negative, so $A-E$ is effective and linearly equivalent to zero; projectivity gives $A=E$. If $A\in\abs{-K_X}$, then $2A=E$ because $\abs{-2K_X}=\{E\}$; this contradicts reducedness of $E$. Thus $X$ is a smooth @{term:def:projective-variety/projective} rational @{term:def:coble-surface}, with unique reduced disjoint $(-4)$-anti-bicanonical divisor $E$, and is @{term:def:terminal-coble-surface/terminal} by the blowdown argument just given; the whole of $E$ is exceptional. Finally, let a @{term:def:terminal-coble-surface} undergo a contraction $\rho$ of only part of $D$. Since $2K_X+D\sim0$, pushforward gives $2K_{\rho(X)}\sim-\rho_*D$. If any component remains, $\rho_*D$ is a nonzero effective divisor, so this class is not trivial. The global relation arises precisely when the entire anti-bicanonical divisor is contracted.
 
 *Numerical bound.* Blow up every node of $D$ to obtain $\tau:X'\to X$. Then $D'=\tau^*D-\sum_j2F_j\sim-2K_{X'}$, where $F_j$ ranges over the new exceptional curves. Every component of $D'$ has square $-4$, and the components are disjoint, so $X'$ is @{term:def:terminal-coble-surface/terminal} (see [@DZ99, Prop. 6.4(4)]) and
 $$
@@ -660,7 +660,7 @@ The exceptional discrepancy is $-1/2$, but $-K_{\mathbb F_4}=2s+6f$ is effective
 
 ::: {.proof}
 
-The scalar $\mu_4$ chart has invariants $\CC[u^4,u^3v,u^2v^2,uv^3,v^4]$, the @{term:def:closed-cone/cone} over the degree-four rational normal curve. Its resolution is $\mathcal O_{\mathbb P^1}(-4)$, giving $s^2=-4$. Adjunction gives $K\cdot f=-2$ and $K\cdot s=2$, hence $K=-2s-6f$. Adjunction on $s$ gives $K\cdot s=2$, and comparison with $K=\pi^*K_Y+as$ gives $-4a=2$, the stated discrepancy. The scalar action multiplies a two-form by $\zeta^2$, so $2K_Y$ is Cartier; it is not trivial in the weighted-projective class @{term:def:group/group}. A @{term:def:terminal-coble-surface} with one @{term:def:coble-boundary-component/boundary-component} instead has $K^2=-1$.
+The scalar $\mu_4$ chart has invariants $\CC[u^4,u^3v,u^2v^2,uv^3,v^4]$, the @{term:def:closed-cone/cone} over the degree-four rational normal curve. Its resolution is $\mathcal O_{\mathbb P^1}(-4)$, giving $s^2=-4$. @{term:not:divisor-adjunction/initial-adjunction} gives $K\cdot f=-2$ and $K\cdot s=2$, hence $K=-2s-6f$. @{term:not:divisor-adjunction/initial-adjunction} on $s$ gives $K\cdot s=2$, and [comparison]{.other-sense} with $K=\pi^*K_Y+as$ gives $-4a=2$, the stated discrepancy. The scalar action multiplies a two-form by $\zeta^2$, so $2K_Y$ is Cartier; it is not trivial in the weighted-projective class @{term:def:group/group}. A @{term:def:terminal-coble-surface} with one @{term:def:coble-boundary-component/boundary-component} instead has $K^2=-1$.
 :::
 
 
@@ -687,7 +687,7 @@ In the branch description of Dolgachev and Kondō cited above, the contracted po
 Over the other three the @{term:def:endomorphism-monoid/involution} has isolated fixed points.
 Over $q$ the two branches meet the exceptional curve in distinct points, so the fixed curve on $S$ is the normalization of $W$.
 The quartic is the intersection of two quadrics, and its branch section is cut by a third.
-Adjunction for this $(2,2,2)$ @{term:def:complete-intersection-variety} gives $\omega_W=\OO_W(1)$ of @{term:def:degree-line-bundle-curve/degree} eight, hence $p_a(W)=5$.
+@{term:not:divisor-adjunction/initial-adjunction} for this $(2,2,2)$ @{term:def:complete-intersection-variety} gives $\omega_W=\OO_W(1)$ of @{term:def:degree-line-bundle-curve/degree} eight, hence $p_a(W)=5$.
 Normalization at its one node lowers the genus to four.
 Moving the third quadric off $q$ gives the Enriques branch model, since the branch now avoids the four singular points.
 :::

@@ -17,7 +17,7 @@ Every @{term:def:relatively-minimal-fibration/relatively-minimal} rational ellip
 
 ::: {.proof}
 The @{term:def:canonical-bundle} formula for a @{term:def:relatively-minimal-fibration/relatively-minimal} rational genus-one fibration gives the Halphen description and the multiple-fibre alternatives of [@DZ99, §2.4].
-If $n=1$, a $(-1)$-curve meets $-K_V$ once by adjunction, hence is a section.
+If $n=1$, a $(-1)$-curve meets $-K_V$ once by @{term:not:divisor-adjunction/adjunction}, hence is a section.
 A section precludes a @{term:def:multiple-fibre} since the @{term:def:intersection-number-divisor-curve/intersection-number} with a @{term:def:multiple-fibre} is divisible by its multiplicity.
 For $n>1$ the unique @{term:def:multiple-fibre} is $nF_1'$ with $F_1'\sim-K_V$.
 For $0<i<n$ multiplication by the section of $(n-i)F_1'$ embeds the sections of $-iK_V$ into the pencil of $-nK_V$.
@@ -42,7 +42,7 @@ after interchanging the half-fibres if necessary [@CD89].
 :::
 
 ::: {.proof}
-Adjunction and numerical triviality of $K_Z$ give $E^2=0$.
+@{term:not:divisor-adjunction/initial-adjunction} and numerical triviality of $K_Z$ give $E^2=0$.
 Distinct smooth integral members have no common component, so their zero @{term:def:intersection-number-divisor-curve/intersection-number} rules out @{term:def:base-point-linear-system/base-points}.
 The general member is connected, hence the pencil gives a genus-one fibration.
 Over $\CC$ the surface is classical and [@CDL25, Proposition 2.2.8 and Corollary 2.2.9] give exactly two double @{term:def:base-scheme/fibres}.
@@ -89,7 +89,7 @@ S=\begin{pmatrix}0&-1\\1&0\end{pmatrix},\qquad
 T=\begin{pmatrix}1&1\\0&1\end{pmatrix},\qquad
 R=ST=\begin{pmatrix}0&-1\\1&1\end{pmatrix}.
 $$
-Multiplication gives $S^2=R^3=-I$ and $R^{-1}=\qty{\begin{smallmatrix}1&1\\-1&0\end{smallmatrix}}$. Substitution in the Kodaira table gives the following representatives on the first homology of the [elliptic]{.other-sense} @{term:def:base-scheme/fibre}. For comparison, in a Kulikov degeneration of @{term:def:k3-surface/k3-surfaces} the @{term:def:nilpotency-index/nilpotency-indices} one and two on second cohomology characterize Types I and II, respectively (@def:kulikov-types).
+Multiplication gives $S^2=R^3=-I$ and $R^{-1}=\qty{\begin{smallmatrix}1&1\\-1&0\end{smallmatrix}}$. Substitution in the Kodaira table gives the following representatives on the first homology of the [elliptic]{.other-sense} @{term:def:base-scheme/fibre}. For [comparison]{.other-sense}, in a Kulikov degeneration of @{term:def:k3-surface/k3-surfaces} the @{term:def:nilpotency-index/nilpotency-indices} one and two on second cohomology characterize Types I and II, respectively (@def:kulikov-types).
 
 | @{term:def:nilpotency-index/initial-nilpotency-index} of $N$ | Representative of $M$ | Kodaira @{term:def:base-scheme/fibre}, in the same order |
 | --- | --- | --- |
@@ -182,7 +182,7 @@ $$
 The first term is the invariant direct [image]{.other-sense} of the tangent sheaf of the smooth K3 cover, as seen from the equation $z^2=x$.
 Its second cohomology vanishes by the vanishing on the K3 cover and the splitting into eigensheaves in @{term:def:characteristic-of-field/characteristic} different from two.
 Each normal bundle is $\OO_{\PP^1}(-4)$ with $h^0=0$ and $h^1=3$.
-The long exact sequence therefore subtracts $3n$ from $10+2n$, leaving $10-n$ as in [@DK25, Remark 9.1.9].
+The long @{term:def:exact-pair} therefore subtracts $3n$ from $10+2n$, leaving $10-n$ as in [@DK25, Remark 9.1.9].
 For one component this is nine.
 :::
 
@@ -205,7 +205,7 @@ Conversely, the blow-up of a singular point of an @{term:def:irreducible-closed-
 
 The proof follows [@CD12, §3.1 and proof of Prop. 3.1].
 
-By adjunction, $p_a(C) = 1 + \tfrac12(C^2 + C\cdot K_X) = 1 + K_X^2 = 0$.
+By @{term:not:divisor-adjunction/adjunction}, $p_a(C) = 1 + \tfrac12(C^2 + C\cdot K_X) = 1 + K_X^2 = 0$.
 So $C$ is a smooth rational curve with $C^2 = 4K_X^2 = -4$.
 
 Since $K_X^2 = -1$, $K_Y^2 = 0$.

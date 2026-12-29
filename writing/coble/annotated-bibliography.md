@@ -10,17 +10,17 @@ Suppose $P\subset L\subset P^\#$ is an @{term:def:even-lattice/even} @{term:def:
 
 An integral module @{term:def:isomorphism-of-objects/isomorphism} $\phi:L\to L'$ with $b'(\phi x,\phi y)=c\,b(x,y)$ for a fixed $c\ne0$ transports @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines, planes, incidence and @{term:def:group-orbit/stabilizers}. The acting subgroup transports to exactly $\phi\Gamma\phi^{-1}$; a separately defined @{term:def:discriminant-rep/discriminant-kernel} requires a further proof. This is @lem:orbit-transport-under-integral-identification. If the positive @{term:def:hsd-period-domain/period} component is fixed, that condition is part of the @{term:def:group/group} throughout. An @{term:def:group-orbit/orbit} computation is exhaustive only after a theorem identifies the integral @{term:def:group-orbit/orbits} with the finite calculation being performed.
 
-| Cited input | Integral comparison |
+| Cited input | Integral [comparison]{.other-sense} |
 |:---|:---|
-| Dawes' Example 2.2 and the @{term:def:group-orbit/orbit} method | @prop:dawes-example-22 proves the stated equivalence in the specified $U\oplus A_3$ and @{term:conv:stable-subgroup/stable} positive @{term:def:group/group} with the actual signs and integral data. @prop:dawes-orbit-decision distinguishes the definite-complement algorithm from the @{term:def:definiteness/indefinite} algorithm with its discriminant-surjectivity hypothesis; @cor:dawes-orbit-decision-two-elementary verifies that hypothesis for the Coble application. @prop:dawes-building-descent proves the subsequent finite-index building descent. |
-| Scattone versus AET | @prop:eighteen-two-zero-vinberg-diagram proves the full $22$-root chamber for $(18,2,0)$. Its @{term:def:lattice/lattice}, the degree-two $(19,1,1)$ @{term:def:lattice/lattice} and the quartic @{term:def:lattice/lattice} $L_4=\langle-4\rangle\oplus U\oplus E_8^2$ have different integral forms. Scattone §6.3 distinguishes the square-$-2$ @{term:def:group/group} from all integral @{term:def:reflection-in-a-vector/reflections} and asserts a finite-volume six-root completion for the latter, while [@AEGS25, Remark 3.15, p. 598] calls $L_4$ nonreflective without naming the @{term:def:group/group} in that sentence. @lem:quartic-stable-reflections proves the @{term:conv:stable-subgroup/stable} and full @{term:def:reflection-in-a-vector/reflection} subgroups differ. @qst:scattone-quartic-reflection-comparison retains the actual cusp-group/projective-action comparison and the integral root realization and completeness test. |
-| Enriques cusp classification | The @{term:def:metric-dual/discriminant-group} is $A_{T_\En}\cong(\ZZ/2)^{10}$. By [the classification of its 0-cusps](https://github.com/dzackgarza/research/blob/main/writing/dissertation/sections/1-part-combinatorial/3-chapter-enriques-k3/450-scattone.md#prop:fen-two-zero-cusps), the full Enriques quotient has two zero-dimensional cusps, represented by divisibility-one and divisibility-two @{term:def:saturation/primitive-vectors}, with quotients $U(2)\oplus E_8(2)$ and $U\oplus E_8(2)$ respectively. |
-| The two @{term:def:nodal-enriques-surface/nodal} Enriques embeddings | @prop:nodal-embedding-forms gives $j_2=\tau j_1\sigma$, where $\sigma$ swaps the @{term:def:based-module} of $U(2)$ and $\tau$ swaps the @{term:def:based-module} of $U$; the displayed integral minor also proves primitivity. This proves equivalence of the two embeddings. @prop:nodal-two-elementary-arithmetic-model separately transports the full integral @{term:def:lattice-isometries} through the scaled @{term:def:metric-dual/dual}. The discriminant of $T_\Nod$ retains a $\ZZ/4$ factor. |
-| The nine $D_{17}$-genus @{term:def:lattice/lattices} | [The explicit gluing theorem](https://github.com/dzackgarza/research/blob/main/writing/dissertation/sections/1-part-combinatorial/3-chapter-enriques-k3/450-scattone.md#thm:d17-genus-explicit-gluings) constructs every row, including the extra rank-one factors when the root part has @{term:def:rank-of-free-module/rank} $16$. For each embedded @{term:def:isotropic-subspace/isotropic} glue it computes the actual @{term:def:index}, the @{term:def:discquad} and the complete root part. The exhaustion is the nine-class genus classification of [@LO21, Appendix A, Theorem A.6(9) and Remark A.8]; the cusp interpretation uses the primitive-embedding results in that appendix. |
+| Dawes' Example 2.2 and the @{term:def:group-orbit/orbit} method | @prop:dawes-example-22 proves the stated [equivalence]{.other-sense} in the specified $U\oplus A_3$ and @{term:conv:stable-subgroup/stable} positive @{term:def:group/group} with the actual signs and integral data. @prop:dawes-orbit-decision distinguishes the definite-complement algorithm from the @{term:def:definiteness/indefinite} algorithm with its discriminant-surjectivity hypothesis; @cor:dawes-orbit-decision-two-elementary verifies that hypothesis for the Coble application. @prop:dawes-building-descent proves the subsequent finite-index building descent. |
+| Scattone versus AET | @prop:eighteen-two-zero-vinberg-diagram proves the full $22$-root chamber for $(18,2,0)$. Its @{term:def:lattice/lattice}, the degree-two $(19,1,1)$ @{term:def:lattice/lattice} and the quartic @{term:def:lattice/lattice} $L_4=\langle-4\rangle\oplus U\oplus E_8^2$ have different integral forms. Scattone §6.3 distinguishes the square-$-2$ @{term:def:group/group} from all integral @{term:def:reflection-in-a-vector/reflections} and asserts a finite-volume six-root completion for the latter, while [@AEGS25, Remark 3.15, p. 598] calls $L_4$ nonreflective without naming the @{term:def:group/group} in that sentence. @lem:quartic-stable-reflections proves the @{term:conv:stable-subgroup/stable} and full @{term:def:reflection-in-a-vector/reflection} subgroups differ. @qst:scattone-quartic-reflection-comparison retains the actual cusp-group/projective-action [comparison]{.other-sense} and the integral root realization and completeness test. |
+| Enriques cusp classification | The @{term:def:metric-dual/discriminant-group} is $A_{T_\En}\cong(\ZZ/2)^{10}$. By [the classification of its 0-cusps](https://github.com/dzackgarza/research/blob/main/writing/dissertation/sections/1-part-combinatorial/3-chapter-enriques-k3/450-scattone.md#prop:fen-two-zero-cusps), the full Enriques quotient has two zero-dimensional cusps, [represented]{.other-sense} by divisibility-one and divisibility-two @{term:def:saturation/primitive-vectors}, with quotients $U(2)\oplus E_8(2)$ and $U\oplus E_8(2)$ respectively. |
+| The two @{term:def:nodal-enriques-surface/nodal} Enriques embeddings | @prop:nodal-embedding-forms gives $j_2=\tau j_1\sigma$, where $\sigma$ swaps the @{term:def:based-module} of $U(2)$ and $\tau$ swaps the @{term:def:based-module} of $U$; the displayed integral minor also proves primitivity. This proves [equivalence]{.other-sense} of the two embeddings. @prop:nodal-two-elementary-arithmetic-model separately transports the full integral @{term:def:lattice-isometries} through the scaled @{term:def:metric-dual/dual}. The discriminant of $T_\Nod$ retains a $\ZZ/4$ factor. |
+| The nine $D_{17}$-genus @{term:def:lattice/lattices} | [The explicit gluing theorem](https://github.com/dzackgarza/research/blob/main/writing/dissertation/sections/1-part-combinatorial/3-chapter-enriques-k3/450-scattone.md#thm:d17-genus-explicit-gluings) constructs every row, including the extra rank-one factors when the root part has @{term:def:rank-of-free-module/rank} $16$. For each embedded @{term:def:isotropic-subspace/isotropic} glue it computes the actual @{term:def:index}, the @{term:def:discquad} and the [complete]{.other-sense} root part. The exhaustion is the nine-class genus classification of [@LO21, Appendix A, Theorem A.6(9) and Remark A.8]; the cusp interpretation uses the primitive-embedding results in that appendix. |
 
 ### Exactness, degree conventions, and categories of forms
 
-* **Connecting maps.** For a @{term:def:exact-complex/short-exact-sequence} of @{term:def:chain-complexes/chain-complexes} in an @{term:def:abelian-category}, @thm:homology-les constructs the natural long exact homology sequence [@Wei94, Theorem 1.3.1]. In the module case a cycle in the quotient is lifted, its differential is lifted through the subcomplex, and the resulting homology class is independent of both choices: changing the first lift adds a differential from the subcomplex, and changing the representative adds a boundary. The proof uses the right-exact quotient row and left-exact cycle row.
+* **Connecting maps.** For a @{term:def:exact-complex/short-exact-sequence} of @{term:def:chain-complexes/chain-complexes} in an @{term:def:abelian-category}, @thm:homology-les constructs the natural long @{term:def:exact-pair/exact} homology sequence [@Wei94, Theorem 1.3.1]. In the module case a cycle in the quotient is lifted, its differential is lifted through the subcomplex, and the resulting homology class is independent of both choices: changing the first lift adds a differential from the subcomplex, and changing the representative adds a boundary. The proof uses the right-exact quotient row and left-exact cycle row.
 
 * **A form of degree $n$.** With $C[p]_i=C_{i+p}$ and differential $(-1)^p d$, a value module in homological @{term:def:graded-object/degree} $n$ is $W\langle n\rangle=W[-n]$, not $W[n]$ (@def:translation and @def:value-complex). A form is a @{term:def:chain-complexes/chain-map} $\beta:C\otimes C\to W\langle n\rangle$ (@def:complex-form). Its only nonzero components have $p+q=n$, and the chain-map equation is
   $$
@@ -29,9 +29,9 @@ An integral module @{term:def:isomorphism-of-objects/isomorphism} $\phi:L\to L'$
   $$
   Consequently boundaries pair trivially with cycles, so the form descends to $H_p(C)\otimes H_q(C)\to W$; @prop:form-on-homology proves this and the vanishing of a null-homotopic form.
 
-* **Cotriple resolutions.** An adjunction $F\dashv U$ produces an augmented simplicial object from $G=FU$, but does not by itself give an exact or @{term:def:resolution/projective-resolution} (@def:comonad-resolution). The augmentation is contractible after $U$ under the stated cotriple construction [@Wei94, Proposition 8.6.10], and the applicable relative projectivity and exactness hypotheses must be checked [@Wei94, Proposition 8.6.8]. For $F=(\ZZ/2)\otimes-$ and $U=\operatorname{Hom}(\ZZ/2,-)$ on abelian @{term:def:group/groups}, $G(\ZZ)=0$, so the augmentation to $\ZZ$ is not exact. The @{term:def:comonad-resolution/relative-bar-resolution} is [split]{.other-sense} over the [base]{.other-sense} ring; its terms need not be @{term:def:projective-morphism-of-schemes/projective} over the target ring [@Wei94, §8.6.12]. The free-on-sets example has the additional freeness required for an [ordinary]{.other-sense} @{term:def:resolution/free-resolution} (see [@Wei94, §8.6.14]).
+* **Cotriple resolutions.** An @{term:def:adjunction} $F\dashv U$ produces an augmented simplicial object from $G=FU$, but does not by itself give an [exact]{.other-sense} or @{term:def:resolution/projective-resolution} (@def:comonad-resolution). The augmentation is contractible after $U$ under the stated cotriple construction [@Wei94, Proposition 8.6.10], and the applicable relative projectivity and exactness hypotheses must be checked [@Wei94, Proposition 8.6.8]. For $F=(\ZZ/2)\otimes-$ and $U=\operatorname{Hom}(\ZZ/2,-)$ on abelian @{term:def:group/groups}, $G(\ZZ)=0$, so the augmentation to $\ZZ$ is not [exact]{.other-sense}. The @{term:def:comonad-resolution/relative-bar-resolution} is [split]{.other-sense} over the [base]{.other-sense} ring; its terms need not be @{term:def:projective-morphism-of-schemes/projective} over the @{term:def:codomain-of-a-map/target} ring [@Wei94, §8.6.12]. The free-on-sets example has the additional freeness required for an [ordinary]{.other-sense} @{term:def:resolution/free-resolution} (see [@Wei94, §8.6.14]).
 
-* **Stabilization.** If $\mcc$ has finite limits and $\mca$ is pointed with finite @{term:def:limit/colimits}, evaluation induces the stated equivalence between excisive functors $\mca\to\operatorname{Stab}(\mcc)$ and $\mca\to\mcc$ (@thm:stabilization-universal; [@Lur09, Proposition 10.12]). Spectra are formed from pointed spaces; the equivalence with the stabilization of spaces is supplied by the pointed-object construction [@Lur09, Definition 9.1 and Corollary 15.6].
+* **Stabilization.** If $\mcc$ has finite limits and $\mca$ is pointed with finite @{term:def:limit/colimits}, [evaluation]{.other-sense} induces the stated @{term:def:equivalence-of-objects} between excisive functors $\mca\to\operatorname{Stab}(\mcc)$ and $\mca\to\mcc$ (@thm:stabilization-universal; [@Lur09, Proposition 10.12]). Spectra are formed from pointed spaces; the [equivalence]{.other-sense} with the stabilization of spaces is supplied by the pointed-object construction [@Lur09, Definition 9.1 and Corollary 15.6].
 
 * **Variable-value forms.** For $(f,u):(M,W,b)\to(N,V,c)$, @prop:bilmod-cokernels proves the @{term:def:kernel-cokernel/cokernel} is
   $$
@@ -41,7 +41,7 @@ An integral module @{term:def:isomorphism-of-objects/isomorphism} $\phi:L\to L'$
   $$
   Every @{term:def:cells/morphism} annihilating $(f,u)$ kills both mixed-pairing submodules, so it factors uniquely through this quotient; conversely the displayed quotient annihilates the @{term:def:cells/morphism} and its form is well defined. The category is not additive or abelian. The embedding, discriminant, [twist]{.other-sense} and orthogonal-complement arguments therefore use their actual universal properties. In particular a [twist]{.other-sense} retains the whole @{term:def:kernel-cokernel} of multiplication on the value module, rather than replacing it by the @{term:def:codomain-of-a-map/image} of the displayed pairings.
 
-The affine realization and stable-pair comparisons are @qst:ias-model-correspondence and @qst:coble-stable-pair. The general root-transfer and geometric-lifting problems are @prob:C2 and @prob:C4.
+The affine realization and stable-pair [comparisons]{.other-sense} are @qst:ias-model-correspondence and @qst:coble-stable-pair. The general root-transfer and geometric-lifting problems are @prob:C2 and @prob:C4.
 
 ## AD18
 
@@ -64,7 +64,7 @@ Valery Alexeev, Philip Engel. *Compactifications of moduli spaces of K3 surfaces
 - [Def. 5.6 and Theorem 5.8, PDF p. 23](<file:///home/dzack/Zotero/storage/94VRWP8H/%5BAlexeev%202022%5D%20Compactifications%20of%20moduli%20spaces%20of%20K3%20surfaces%20with%20a%20nonsymplectic%20involution.pdf#page=23>) — Encodes the passage from $S$ to $e^\perp/e$ by a @{term:def:mirror-move} and proves uniqueness of the zero-cusp of each allowed type in the full @{term:def:lattice-isometries/orthogonal} quotient.
 - [Thm. 5.11, PDF p. 25](<file:///home/dzack/Zotero/storage/94VRWP8H/%5BAlexeev%202022%5D%20Compactifications%20of%20moduli%20spaces%20of%20K3%20surfaces%20with%20a%20nonsymplectic%20involution.pdf#page=25>) — Lists the negative-definite 2-elementary @{term:def:lattice/lattices} that can occur as $J^\perp/J$ at one-cusps; see Table 2 with Thm. 5.11.
 - [Prop. 5.13, PDF p. 25](<file:///home/dzack/Zotero/storage/94VRWP8H/%5BAlexeev%202022%5D%20Compactifications%20of%20moduli%20spaces%20of%20K3%20surfaces%20with%20a%20nonsymplectic%20involution.pdf#page=25>) — Identifies the one-cusp modular curve as $\mathbb H/\mathrm{SL}_2(\mathbf Z)$ or $\mathbb H/\Gamma_0(2)$ according as it meets one or two zero-cusps.
-- [Thm. 5.16, PDF p. 27](<file:///home/dzack/Zotero/storage/94VRWP8H/%5BAlexeev%202022%5D%20Compactifications%20of%20moduli%20spaces%20of%20K3%20surfaces%20with%20a%20nonsymplectic%20involution.pdf#page=27>) — Index-one or index-two sublattices of the integral-affine @{term:def:lattice/lattice} classify mirror-move sources.
+- [Thm. 5.16, PDF p. 27](<file:///home/dzack/Zotero/storage/94VRWP8H/%5BAlexeev%202022%5D%20Compactifications%20of%20moduli%20spaces%20of%20K3%20surfaces%20with%20a%20nonsymplectic%20involution.pdf#page=27>) — Index-one or index-two sublattices of the integral-affine @{term:def:lattice/lattice} classify mirror-move [sources]{.other-sense}.
 - [§8, PDF p. 41](<file:///home/dzack/Zotero/storage/94VRWP8H/%5BAlexeev%202022%5D%20Compactifications%20of%20moduli%20spaces%20of%20K3%20surfaces%20with%20a%20nonsymplectic%20involution.pdf#page=41>) — Constructs Type III Kulikov surfaces with @{term:def:endomorphism-monoid/involution} realizing the prescribed monodromy ray at a zero-cusp.
 - [§9, opening paragraph, PDF p. 53](<file:///home/dzack/Zotero/storage/94VRWP8H/%5BAlexeev%202022%5D%20Compactifications%20of%20moduli%20spaces%20of%20K3%20surfaces%20with%20a%20nonsymplectic%20involution.pdf#page=53>) — The system $\lvert m C_g\rvert$ contracts curves @{term:def:orthogonal-complement/orthogonal} to the positive-genus component. Its @{term:def:codomain-of-a-map/image} is an @{term:def:ample-line-bundle} Cartier divisor on the contracted @{term:def:k3-surface/k3-surface} and gives a @{term:def:ksba-compactification/stable-pair} for $0<\epsilon\ll1$.
 - Thm. 9.10, p. 56 (arXiv:2208.10383v2) — In the 50 cases with $g\geq 2$ the normalization of $\overline{F_S}$ is semitoroidal, its ramification @{term:def:semitoroidal-compactification/semifan} a coarsening of the Coxeter fan of $W_2$, which coarsens that of $W_r$.
@@ -103,7 +103,7 @@ Valery Alexeev, Philip Engel, D. Zack Garza, Luca Schaffler. *Compact moduli of 
 - [Def. 2.3, PDF p. 6](<file:///home/dzack/Zotero/storage/JB2YRBN3/Alexeev%20et%20al.%20-%202025%20-%20Compact%20moduli%20of%20Enriques%20surfaces%20of%20degree%202.pdf#page=6>) — Writes the del Pezzo and Enriques actions explicitly on the summands of the K3 @{term:def:lattice/lattice} and defines the Nikulin action as their product.
 - [Lem. 2.4, PDF p. 6](<file:///home/dzack/Zotero/storage/JB2YRBN3/Alexeev%20et%20al.%20-%202025%20-%20Compact%20moduli%20of%20Enriques%20surfaces%20of%20degree%202.pdf#page=6>) — Proves uniqueness up to $O(L)$ of the @{term:def:primitive-embedding} chain from the Enriques @{term:not:k3-automorphism-data/transcendental-lattice} through the del Pezzo @{term:not:k3-automorphism-data/transcendental-lattice} into the K3 @{term:def:lattice/lattice} $L$.
 - [Defs. 2.6–2.7, PDF p. 7](<file:///home/dzack/Zotero/storage/JB2YRBN3/Alexeev%20et%20al.%20-%202025%20-%20Compact%20moduli%20of%20Enriques%20surfaces%20of%20degree%202.pdf#page=7>) — $\Gamma_{\mathrm{En},2}=\Gamma_{\mathrm{En}}\cap\Gamma_{\mathrm{dP}}$.
-- [Lem. 3.2 and Figure 4, PDF p. 10](<file:///home/dzack/Zotero/storage/JB2YRBN3/Alexeev%20et%20al.%20-%202025%20-%20Compact%20moduli%20of%20Enriques%20surfaces%20of%20degree%202.pdf#page=10>) — Extends the two maps out of $F_{\mathrm{En},2}$ over the Baily–Borel boundary. Fig. 4 gives the @{term:def:codomain-of-a-map/image} of every zero- and one-cusp in both target spaces.
+- [Lem. 3.2 and Figure 4, PDF p. 10](<file:///home/dzack/Zotero/storage/JB2YRBN3/Alexeev%20et%20al.%20-%202025%20-%20Compact%20moduli%20of%20Enriques%20surfaces%20of%20degree%202.pdf#page=10>) — Extends the two maps out of $F_{\mathrm{En},2}$ over the Baily–Borel boundary. Fig. 4 gives the @{term:def:codomain-of-a-map/image} of every zero- and one-cusp in both @{term:def:codomain-of-a-map/target} spaces.
 - [Def. 3.3 and Lemma 3.4, PDF p. 12](<file:///home/dzack/Zotero/storage/JB2YRBN3/Alexeev%20et%20al.%20-%202025%20-%20Compact%20moduli%20of%20Enriques%20surfaces%20of%20degree%202.pdf#page=12>) — Folds a root fixed by $I$ to itself and a nonfixed root to $\alpha+I\alpha$; tests when the folded vector defines a root in the @{term:def:invariant_coinvariant_lattices/invariant-lattice}.
 - [Def. 3.7 and Lemma 3.8, PDF p. 13](<file:///home/dzack/Zotero/storage/JB2YRBN3/Alexeev%20et%20al.%20-%202025%20-%20Compact%20moduli%20of%20Enriques%20surfaces%20of%20degree%202.pdf#page=13>) — Retains folded vectors that are roots of the @{term:def:invariant_coinvariant_lattices/invariant-lattice}. A maximal-dimensional chamber intersection with the invariant subspace is a fundamental chamber of the Enriques cusp @{term:def:reflection/reflection-group}.
 - [Lemmas 3.9–3.10, PDF p. 14](<file:///home/dzack/Zotero/storage/JB2YRBN3/Alexeev%20et%20al.%20-%202025%20-%20Compact%20moduli%20of%20Enriques%20surfaces%20of%20degree%202.pdf#page=14>) — Lists the diagram @{term:def:endomorphism-monoid/involutions} used at the five Enriques zero-cusps, including the vertical @{term:def:reflection-in-a-vector/reflection} $\alpha_k\mapsto\alpha_{20-k}$ at $(18,0,0)_1$.
@@ -154,7 +154,7 @@ Valery Alexeev, Philip Engel, Alan Thompson. *Stable Pair compactification of mo
 Valery Alexeev. *Reflective hyperbolic 2-Elementary Lattices, K3 surfaces and Hyperkahler varieties* (2022). [@Ale22] [Open in Zotero](zotero://select/library/items/A93AVF5X).
 
 - [§2, PDF p. 6](<file:///home/dzack/Zotero/storage/7F7RU87H/%5BAlexeev%202022%5D%20Reflective%20hyperbolic%202-elementary%20lattices,%20K3%20surfaces%20and%20hyperkahler%20varieties.pdf#page=6>) — For a @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vector} $e$ in a @{term:def:hyperbolic-model/hyperbolic} $2$-elementary @{term:def:lattice/lattice}, distinguishes the @{term:def:two-elementary-isotropic-types/odd}, @{term:def:two-elementary-isotropic-types/even-ordinary} and @{term:def:two-elementary-isotropic-types/even-characteristic} splittings and gives the invariants of $e^\perp/\mathbf Ze$ in each case.
-- Proves nonreflectivity for $(17,5,1),(18,4,1),(19,3,1)$. For $n=3,4,5,6$, constructs the @{term:def:coxeter-diagram} for $(10+n,12-n,1)$ from the complete graph on $n$ vertices. Thms. 1.1 and 1.4.
+- Proves nonreflectivity for $(17,5,1),(18,4,1),(19,3,1)$. For $n=3,4,5,6$, constructs the @{term:def:coxeter-diagram} for $(10+n,12-n,1)$ from the [complete]{.other-sense} graph on $n$ vertices. Thms. 1.1 and 1.4.
 
 ## AMRT10
 
@@ -207,7 +207,7 @@ François Cossec, Igor Dolgachev, Christian Liedtke. *Enriques Surfaces I* (2025
 - [Def. 5.4.3, PDF p. 568](<file:///home/dzack/Zotero/storage/IPZVZIB4/%5BCossec%202024%5D%20Enriques%20surfaces%20I.pdf#page=568>) — Defines a @{term:def:coble-surface} by $\lvert-K_V\rvert=\varnothing$ and $\lvert-2K_V\rvert\ne\varnothing$; the discussion after the definition describes the branched cover in @{term:def:characteristic-of-field/characteristic} different from two.
 - [Table 5.1, PDF p. 569](<file:///home/dzack/Zotero/storage/IPZVZIB4/%5BCossec%202024%5D%20Enriques%20surfaces%20I.pdf#page=569>) — Tabulates the @{term:def:invariant_coinvariant_lattices/invariant-lattice} of the K3 cover by the number $n$ of @{term:def:coble-boundary-component/coble-boundary-components}, with two parities when $n=8$.
 - [Prop. 5.4.6, PDF p. 570](<file:///home/dzack/Zotero/storage/IPZVZIB4/%5BCossec%202024%5D%20Enriques%20surfaces%20I.pdf#page=570>) — Embeds the @{term:def:ample-line-bundle} $M_1$-polarized locus for the first @{term:def:lattice/lattice} of Table 5.1 in the $E_{10}(2)$-polarized locus, with @{term:def:period-map/period} @{term:def:codomain-of-a-map/image} open in Coble moduli.
-- Constructs explicit Coble examples starting on the degree-five @{term:def:degree-of-del-pezzo-surface/del-pezzo-surface}, where $\lvert-2K\rvert$ is represented by plane sextics with assigned double points at four blowup centers. Ex. 5.4.4, following Table 5.1.
+- Constructs explicit Coble examples starting on the degree-five @{term:def:degree-of-del-pezzo-surface/del-pezzo-surface}, where $\lvert-2K\rvert$ is [represented]{.other-sense} by plane sextics with assigned double points at four blowup centers. Ex. 5.4.4, following Table 5.1.
 
 ## Daw22
 
@@ -227,7 +227,7 @@ I. Dolgachev, S. Kondo. *The Rationality of the moduli spaces of Coble surfaces 
 - [Thm. 4.1, PDF p. 5](<file:///home/dzack/Zotero/storage/SQFRQXB8/%5BDolgachev%202013%5D%20The%20rationality%20of%20the%20moduli%20spaces%20of%20Coble%20surfaces%20and%20of%20nodal%20Enriques%20surfaces.pdf#page=5>) — Proves rationality and dimension nine for the two marked cuspidal-quintic spaces $\mathcal M_{5,\mathrm{cusp}}^\prime,\mathcal M_{5,\mathrm{cusp}}^{\prime\prime}$.
 - [Thm. 5.2, PDF p. 8](<file:///home/dzack/Zotero/storage/SQFRQXB8/%5BDolgachev%202013%5D%20The%20rationality%20of%20the%20moduli%20spaces%20of%20Coble%20surfaces%20and%20of%20nodal%20Enriques%20surfaces.pdf#page=8>) — Realizes $\mathcal M'_{5,\mathrm{cusp}}$ as an open subset of the @{term:def:hsd-period-domain/period} quotient for $\langle4\rangle\oplus U\oplus E_8$.
 - [Thm. 5.4, PDF p. 9](<file:///home/dzack/Zotero/storage/SQFRQXB8/%5BDolgachev%202013%5D%20The%20rationality%20of%20the%20moduli%20spaces%20of%20Coble%20surfaces%20and%20of%20nodal%20Enriques%20surfaces.pdf#page=9>) — Realizes $\mathcal M''_{5,\mathrm{cusp}}$ as an open subset of the @{term:def:hsd-period-domain/period} quotient for $\langle2\rangle\oplus U(2)\oplus E_8$.
-- [Thm. 6.3, PDF p. 10](<file:///home/dzack/Zotero/storage/SQFRQXB8/%5BDolgachev%202013%5D%20The%20rationality%20of%20the%20moduli%20spaces%20of%20Coble%20surfaces%20and%20of%20nodal%20Enriques%20surfaces.pdf#page=10>) — Birational comparison of Coble and @{term:def:nodal-enriques-surface/nodal} Enriques moduli with quintic spaces.
+- [Thm. 6.3, PDF p. 10](<file:///home/dzack/Zotero/storage/SQFRQXB8/%5BDolgachev%202013%5D%20The%20rationality%20of%20the%20moduli%20spaces%20of%20Coble%20surfaces%20and%20of%20nodal%20Enriques%20surfaces.pdf#page=10>) — Birational [comparison]{.other-sense} of Coble and @{term:def:nodal-enriques-surface/nodal} Enriques moduli with quintic spaces.
 - [Thm. 6.4, PDF p. 10](<file:///home/dzack/Zotero/storage/SQFRQXB8/%5BDolgachev%202013%5D%20The%20rationality%20of%20the%20moduli%20spaces%20of%20Coble%20surfaces%20and%20of%20nodal%20Enriques%20surfaces.pdf#page=10>) — Rationality of Coble and @{term:def:nodal-enriques-surface/nodal} Enriques moduli.
 - [§8, PDF p. 13](<file:///home/dzack/Zotero/storage/SQFRQXB8/%5BDolgachev%202013%5D%20The%20rationality%20of%20the%20moduli%20spaces%20of%20Coble%20surfaces%20and%20of%20nodal%20Enriques%20surfaces.pdf#page=13>) — For an @{term:def:unnodal-coble-point-set/unnodal-coble-surface} with degree-two @{term:def:numerical-polarization/polarization} $h=[F_1+F_2]$, maps the surface by $\lvert 2h\rvert$ to a four-nodal quartic @{term:def:degree-of-del-pezzo-surface/del-pezzo-surface} in $\mathbf P^4$. The deck @{term:def:endomorphism-monoid/involution} fixes a genus-four curve and three isolated points.
 - Constructs the birational correspondence with cuspidal plane quintics via their associated @{term:def:k3-surface/k3-surfaces}. Thm. 6.3 distinguishes the three quintic spaces for Enriques, Coble, and @{term:def:nodal-enriques-surface/nodal-enriques-surfaces}; §8 gives the geometric map in the Coble case.
@@ -247,7 +247,7 @@ Igor Dolgachev, Shigeyuki Kondō. *Enriques Surfaces II* (2025). [@DK25] [Open i
 - [Prop. 9.2.3, PDF p. 304](<file:///home/dzack/Zotero/storage/V3WS4ENC/%5BDolgachev%202024%5D%20Enriques%20Surfaces%20II.pdf#page=304>) — Proves unnodality for a surface of K3 type is equivalent to having a single @{term:def:coble-boundary-component/boundary-component} and no $(-2)$-curves.
 - [Prop. 9.2.2, PDF p. 304](<file:///home/dzack/Zotero/storage/V3WS4ENC/%5BDolgachev%202024%5D%20Enriques%20Surfaces%20II.pdf#page=304>) — For $x$ in the @{term:not:reflection-groups-sign-convention/positive-cone} of the Coble–Mukai @{term:def:lattice/lattice}, characterizes nefness by $x\cdot r\ge0$ for every effective root.
 - [Thm. 9.2.14, PDF p. 312](<file:///home/dzack/Zotero/storage/V3WS4ENC/%5BDolgachev%202024%5D%20Enriques%20Surfaces%20II.pdf#page=312>) — Proves $\mathrm{CM}(V)\cong E_{10}$ for a complex @{term:def:coble-surface} $V$.
-- [Thm. 9.6.1, PDF p. 343](<file:///home/dzack/Zotero/storage/V3WS4ENC/%5BDolgachev%202024%5D%20Enriques%20Surfaces%20II.pdf#page=343>) — For @{term:def:nodal-enriques-surface/unnodal} $V$, the action on $\mathrm{CM}(V)$ is faithful and its @{term:def:codomain-of-a-map/image} contains $W(E_{10})(2)$.
+- [Thm. 9.6.1, PDF p. 343](<file:///home/dzack/Zotero/storage/V3WS4ENC/%5BDolgachev%202024%5D%20Enriques%20Surfaces%20II.pdf#page=343>) — For @{term:def:nodal-enriques-surface/unnodal} $V$, the action on $\mathrm{CM}(V)$ is @{term:def:permutation-representation/faithful} and its @{term:def:codomain-of-a-map/image} contains $W(E_{10})(2)$.
 - Thm. 10.1.6 classifies @{term:def:even-lattice/even} @{term:def:definiteness/hyperbolic} $p$-elementary @{term:def:lattice/lattices} by @{term:def:rank-of-free-module/rank} and @{term:def:metric-dual/discriminant-group} for [odd]{.other-sense} $p$ and @{term:def:rank-of-free-module/rank} $n>2$. For $p=2$ and $n>4$, the type of the @{term:def:discquad} is the additional invariant.
 
 ## Dol96
@@ -314,7 +314,7 @@ D. Zack Garza. *Complete moduli spaces of Coble surfaces* (2024). [@Gar24] [Open
 - [Rem. 2.2, PDF p. 5](<file:///home/dzack/Zotero/storage/9UWFSMEY/local-write-api-1782660084230-9YBRZ6AU-CoblePaper_v2024-07-18.pdf#page=5>) — $S_{\mathrm{Co}}\cong I_{1,10}(2)$; $\operatorname{sig}T_{\mathrm{Co}}=(2,9)$.
 - [§4A, PDF p. 11](<file:///home/dzack/Zotero/storage/9UWFSMEY/local-write-api-1782660084230-9YBRZ6AU-CoblePaper_v2024-07-18.pdf#page=11>) — @{term:def:mirror-move/initial-mirror-moves} on the Coble 2-elementary @{term:def:lattice/lattice} classify its zero- and one-dimensional cusps.
 - [Lem. 4.14, PDF p. 18](<file:///home/dzack/Zotero/storage/9UWFSMEY/local-write-api-1782660084230-9YBRZ6AU-CoblePaper_v2024-07-18.pdf#page=18>) — The Coble one-cusp $(7,7,1)_0$ maps to the Enriques one-cusp $(8,6,0)_0$.
-- Computes the @{term:def:codomain-of-a-map/image} of the Coble zero-cusp $(9,9,1)_1$ in unpolarized Enriques moduli by taking the @{term:def:lattice-isometries/orthogonal} quotient of its @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vector} in the target @{term:def:lattice/lattice}. Lem. 4.13 gives $(10,8,0)_1$.
+- Computes the @{term:def:codomain-of-a-map/image} of the Coble zero-cusp $(9,9,1)_1$ in unpolarized Enriques moduli by taking the @{term:def:lattice-isometries/orthogonal} quotient of its @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic-vector} in the @{term:def:codomain-of-a-map/target} @{term:def:lattice/lattice}. Lem. 4.13 gives $(10,8,0)_1$.
 
 ## GH15
 
@@ -399,7 +399,7 @@ V. V. Nikulin. *Integral symmetric Bilinear forms and some of Their applications
 - [Thm. 1.9.5, PDF p. 15](<file:///home/dzack/Zotero/storage/ZDV4WZ5M/%5BNikulin%201980%5D%20INTEGRAL%20SYMMETRIC%20BILINEAR%20FORMS%20AND%20SOME%20OF%20THEIR%20APPLICATIONS.pdf#page=15>) — For isomorphic $p$-adic @{term:def:lattice/lattices}, [even]{.other-sense} at $p=2$, lifts a prescribed @{term:def:isomorphism-of-objects/isomorphism} of their discriminant forms to a @{term:def:lattice/lattice} isometry.
 - [§1, 14°, PDF p. 23](<file:///home/dzack/Zotero/storage/ZDV4WZ5M/%5BNikulin%201980%5D%20INTEGRAL%20SYMMETRIC%20BILINEAR%20FORMS%20AND%20SOME%20OF%20THEIR%20APPLICATIONS.pdf#page=23>) — Thm. 1.14.4 gives local @{term:def:rank-of-free-module/rank} and discriminant-form conditions under which an @{term:def:even-lattice} has a unique @{term:def:primitive-embedding} in a specified @{term:def:even-lattice/even} @{term:def:unimodular/unimodular-lattice}.
 - [Prop. 1.15.1, PDF p. 27](<file:///home/dzack/Zotero/storage/ZDV4WZ5M/%5BNikulin%201980%5D%20INTEGRAL%20SYMMETRIC%20BILINEAR%20FORMS%20AND%20SOME%20OF%20THEIR%20APPLICATIONS.pdf#page=27>) — Classifies @{term:def:primitive-embedding/primitive-embeddings} into @{term:def:even-lattice/plural} with prescribed @{term:def:signature} and discriminant form $q$ by the gluing data $(H_S,H_q,\gamma)$, a complement $K$, and the identification of its discriminant form.
-- [Cor. 1.15.2, PDF p. 28](<file:///home/dzack/Zotero/storage/ZDV4WZ5M/%5BNikulin%201980%5D%20INTEGRAL%20SYMMETRIC%20BILINEAR%20FORMS%20AND%20SOME%20OF%20THEIR%20APPLICATIONS.pdf#page=28>) — For a fixed target @{term:def:signature} and discriminant form $q$, the $O(q)$-orbit of $(H_S,H_q,\gamma)$ specifies the genus of the @{term:def:primitive-embedding}. Allowing $O(q_S)$ on the source gives the genus of the @{term:def:saturation/primitive-sublattice}.
+- [Cor. 1.15.2, PDF p. 28](<file:///home/dzack/Zotero/storage/ZDV4WZ5M/%5BNikulin%201980%5D%20INTEGRAL%20SYMMETRIC%20BILINEAR%20FORMS%20AND%20SOME%20OF%20THEIR%20APPLICATIONS.pdf#page=28>) — For a fixed @{term:def:codomain-of-a-map/target} @{term:def:signature} and discriminant form $q$, the $O(q)$-orbit of $(H_S,H_q,\gamma)$ specifies the genus of the @{term:def:primitive-embedding}. Allowing $O(q_S)$ on the @{term:def:codomain-of-a-map/source} gives the genus of the @{term:def:saturation/primitive-sublattice}.
 - [§3, 6°, PDF p. 42](<file:///home/dzack/Zotero/storage/ZDV4WZ5M/%5BNikulin%201980%5D%20INTEGRAL%20SYMMETRIC%20BILINEAR%20FORMS%20AND%20SOME%20OF%20THEIR%20APPLICATIONS.pdf#page=42>) — Thm. 3.6.2 gives the existence conditions for an @{term:def:even-lattice/even} $2$-elementary @{term:def:lattice/lattice} of @{term:def:signature} $(t_+,t_-)$, discriminant @{term:def:coble-discriminant-forms/length} $a$, and parity $\delta$. These invariants determine its genus and, when $t_+t_->0$, its isometry class.
 - Under the local @{term:def:rank-of-free-module/rank} and discriminant-form hypotheses of Thm. 1.14.2, proves that an @{term:def:even-lattice/even} @{term:def:definiteness/indefinite} @{term:def:lattice/lattice} is unique in its genus and $O(T)\to O(q_T)$ is surjective.
 
@@ -440,7 +440,7 @@ Francesco Scattone. *On the compactification of moduli spaces for algebraic K3 s
 - [Lem. 5.2.1, PDF p. 84](<file:///home/dzack/Zotero/storage/D7P5WW7M/local-write-api-1782660352223-RXX9TQMQ-ON_THE_COMPACTIFICATION_OF_MOD_microfilm.pdf#page=84>) — When $\gcd(e,2k/e^2)=1$, gives a @{term:def:based-module} adapted to $E\subset E^\perp\subset L_k$ and a block Gram matrix in that @{term:def:based-module}.
 - [Prop. 5.4.7, PDF p. 93](<file:///home/dzack/Zotero/storage/D7P5WW7M/local-write-api-1782660352223-RXX9TQMQ-ON_THE_COMPACTIFICATION_OF_MOD_microfilm.pdf#page=93>) — For planes of type $e=1$, proves that $E\mapsto E^\perp/E$ induces a bijection from $O(L_k)$-orbits to classes in $G(k)$.
 - [Prop. 5.5.3, PDF p. 96](<file:///home/dzack/Zotero/storage/D7P5WW7M/local-write-api-1782660352223-RXX9TQMQ-ON_THE_COMPACTIFICATION_OF_MOD_microfilm.pdf#page=96>) — For a plane of type $e$ with $\gcd(e,2k/e^2)=1$, computes the induced action of the @{term:conv:stable-subgroup/stable} @{term:def:lattice-isometries/orthogonal} @{term:def:group-orbit/stabilizer} on the plane as $\Gamma^1(e)$. Its boundary curve is $Y_1(e)$.
-- §6.3, Figures 6.3.1–6.3.2, dissertation microfilm printed p. 101 (PDF p. 116) — Distinguishes the square-$-2$ and full integral-reflection @{term:def:group/groups} of the quartic cusp @{term:def:lattice/lattice}. The asserted six-root finite-volume completion must be compared with the actual @{term:def:group/group} intended by AEGS Remark 3.15; @qst:scattone-quartic-reflection-comparison records the exact unresolved comparison. These page locators refer to the attached dissertation version, not the pagination of the published memoir.
+- §6.3, Figures 6.3.1–6.3.2, dissertation microfilm printed p. 101 (PDF p. 116) — Distinguishes the square-$-2$ and full integral-reflection @{term:def:group/groups} of the quartic cusp @{term:def:lattice/lattice}. The asserted six-root finite-volume completion must be compared with the actual @{term:def:group/group} intended by AEGS Remark 3.15; @qst:scattone-quartic-reflection-comparison records the [exact]{.other-sense} unresolved [comparison]{.other-sense}. These page locators refer to the attached dissertation version, not the pagination of the published memoir.
 - Works out the Baily–Borel compactifications in @{term:def:numerical-polarization/degrees} two and four. In each case one cusp point lies on all boundary curves; the curves are indexed by isometry classes in the boundary-lattice genus. §6, applying Thms. 4.0.1 and 5.0.2.
 
 ## SH23
@@ -449,7 +449,7 @@ Mathieu Dutour Sikirić, Klaus Hulek. *Moduli of polarized Enriques surfaces –
 
 - [§3.6, PDF p. 22](<file:///home/dzack/Zotero/storage/ZQ6EXCC6/%5BSikiri%C4%87%202023%5D%20Moduli%20of%20polarized%20Enriques%20surfaces%20%E2%80%93%20computational%20aspects.pdf#page=22>) — @{term:def:signature-two-tits-building} = @{term:def:isotropic-subspace/isotropic} line–plane incidence.
 - [§3.7.1, PDF p. 23](<file:///home/dzack/Zotero/storage/ZQ6EXCC6/%5BSikiri%C4%87%202023%5D%20Moduli%20of%20polarized%20Enriques%20surfaces%20%E2%80%93%20computational%20aspects.pdf#page=23>) — A finite orthogonal-group quotient reduces degree-two cusp-orbit splitting to double cosets.
-- [§4, PDF p. 26](<file:///home/dzack/Zotero/storage/ZQ6EXCC6/%5BSikiri%C4%87%202023%5D%20Moduli%20of%20polarized%20Enriques%20surfaces%20%E2%80%93%20computational%20aspects.pdf#page=26>) — Compute $O(A)$, form equivalence, and fixed-norm vector @{term:def:group-orbit/orbits}.
+- [§4, PDF p. 26](<file:///home/dzack/Zotero/storage/ZQ6EXCC6/%5BSikiri%C4%87%202023%5D%20Moduli%20of%20polarized%20Enriques%20surfaces%20%E2%80%93%20computational%20aspects.pdf#page=26>) — Compute $O(A)$, form [equivalence]{.other-sense}, and fixed-norm vector @{term:def:group-orbit/orbits}.
 - Tabulates, for each @{term:def:numerical-polarization/polarization} @{term:def:group/group} $\Gamma_h$, the @{term:def:group-orbit/orbits} of @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} lines, planes, and incident flags, together with the smallest realizing [degree]{.other-sense}. Table 1.
 
 ## Ste91
@@ -522,7 +522,7 @@ stable-pair compactification of numerically degree-two polarized
   and the degree-two construction of [@AET23, §6].
   - The singularity and divisor data are developed in [@ABE22, §5];
     Symington surgery comes from [@Sym03], with algebraic realization
-    and monodromy comparisons in [@Eng18; @EF21].
+    and monodromy [comparisons]{.other-sense} in [@Eng18; @EF21].
   - The underlying Kulikov and @{term:def:coble-divisor-model/divisor-models} use [@Kul77; @PP81;
     @She83; @FS86], through [@AE23, §§3--4] and
     [@AET23, §3]. Their Enriques quotients are the
@@ -538,7 +538,7 @@ stable-pair compactification of numerically degree-two polarized
     geometry of [@AN06].
 - **[Periods, gluings, and geometric monodromy](#sec-coble-literature-pairs).**
   The anticanonical component pairs are governed by [@GHK12; @Fri15];
-  their @{term:def:toric-model-anticanonical/toric-models} also enter [@GHK15]. These sources separate
+  their @{term:def:toric-model-anticanonical/toric-models} also enter [@GHK15]. These [sources]{.other-sense} separate
   lattice-admissible isometries, geometric monodromy, marked moduli,
   and family @{term:def:isomorphism-of-objects/isomorphisms}.
 - **[Foundations and adjacent Alexeev developments](#sec-coble-literature-foundations).**
@@ -546,7 +546,7 @@ stable-pair compactification of numerically degree-two polarized
   The related semiabelian, cover, polarizing-divisor, higher-order
   automorphism, and log Calabi--Yau constructions are recorded below
   with their own hypotheses [@Ale02; @AP12; @AP13; @AE23a; @ADH24;
-  @AAB24a]. They provide additional methods and comparisons, rather
+  @AAB24a]. They provide additional methods and [comparisons]{.other-sense}, rather
   than unnamed replacements for the AEGS construction.
 
 ### Source versions and theorem numbers
@@ -554,9 +554,9 @@ stable-pair compactification of numerically degree-two polarized
 The annotations use the published AEGS numbering. For the following
 papers, the numbered statements were checked in the indicated
 versions. A citation number inside an older paper need not agree with
-the current source.
+the current [source]{.other-sense}.
 
-| Source | Version used for locators | Relevant distinction |
+| [Source]{.other-sense} | Version used for locators | Relevant distinction |
 |---|---|---|
 | [@AEGS25] | Published Nagoya Mathematical Journal article, 2025 | The proof of Theorem 5.9 includes recovery of the Type II [elliptic]{.other-sense} $j$-invariant; this paragraph is absent from 2312.03638v2. |
 | [@AE23] | 2101.12186v3 | The intermediate-compactification theorem is Theorem 5.14; older references to Theorem 7.18 refer to an earlier numbering. |
@@ -592,7 +592,7 @@ and the ADE contraction [@AE25, Propositions 4.17--4.18, Definition
 Weyl-group quotient of Theorem 5.5; @{term:not:coxeter-polytope-faces} @{term:def:numerical-polarization/polarizations} require the
 partial-resolution data of Definition 5.8 and Theorem 5.9. Remark
 5.11 expressly corrects the earlier stack claim in *Compact moduli of
-K3 surfaces*. This is the source for distinguishing a coarse [domain]{.other-sense}
+K3 surfaces*. This is the [source]{.other-sense} for distinguishing a coarse [domain]{.other-sense}
 quotient from the stack that carries the @{term:def:classifying-object/universal-family}; see
 [K3 periods and monodromy](#sec-k3-periods-monodromy) and
 [marked Coble covers](#sec-marked-coble-period).
@@ -694,7 +694,7 @@ semitoric type-IV construction [@Loo02, §6, Lemma 6.6, and Theorem
 Coxeter decomposition. The proof of its Theorem 5.9 uses recovery of
 the Type II [elliptic]{.other-sense} parameter and the @{term:def:ksba-compactification/stable} component geometry to
 exclude an additional coarsening [@AEGS25]. The
-[KSBA discussion](#sec-ksba) uses this comparison after the models
+[KSBA discussion](#sec-ksba) uses this [comparison]{.other-sense} after the models
 have been constructed.
 
 ## Component surfaces and reflection data {#sec-coble-literature-components}
@@ -736,7 +736,7 @@ in that @{term:def:group/group} and its realization as the monodromy of an analy
 family with smooth @{term:def:base-scheme/base}. Theorem 6.1 separately describes marked,
 unmarked, and rigidified moduli presentations. These are distinct
 statements with geometric hypotheses. Their role here is a model
-for the comparisons required in
+for the [comparisons]{.other-sense} required in
 [global monodromy constraints](#sec-global-monodromy-constraints);
 they do not identify a Coble @{term:def:transport-and-monodromy/monodromy-group} without a Coble-specific
 argument.
@@ -758,9 +758,9 @@ its hypotheses. These distinctions enter
 |---|---|
 | Alexeev, *Boundedness and $K^2$ for log surfaces* [@Ale94] | Boundedness results for log surfaces; part of the foundation for algebraic stable-pair moduli. |
 | Alexeev, *Log canonical singularities and complete moduli of stable pairs* [@Ale96], and *Limits of stable pairs* [@Ale08] | Stable-pair moduli and limiting-pair constructions, underlying the [KSBA setup](#sec-ksba). |
-| Alexeev, *Complete moduli in the presence of semiabelian group action* [@Ale02] | Complete moduli of varieties with semiabelian action; a related toric and semiabelic compactification framework. |
+| Alexeev, *Complete moduli in the presence of semiabelian group action* [@Ale02] | [Complete]{.other-sense} moduli of varieties with semiabelian action; a related toric and semiabelic compactification framework. |
 | Alexeev--Pardini, *Non-normal abelian covers* [@AP12] | Cover data and singularities for nonnormal covers; relevant to extending [cover constructions](#sec-k3-covers-involutions) across the boundary. |
-| Alexeev--Pardini, *On the existence of ramified abelian covers* [@AP13] | Existence conditions for prescribed ramification data; use the corrected version 1210.6174v3. This supplies a cover-existence input, with family descent still a separate comparison. |
+| Alexeev--Pardini, *On the existence of ramified abelian covers* [@AP13] | Existence conditions for prescribed ramification data; use the corrected version 1210.6174v3. This supplies a cover-existence input, with family descent still a separate [comparison]{.other-sense}. |
 | Alexeev--Engel, *The flex divisor of a K3 surface* [@AE23a] | A geometric construction of a canonically chosen polarizing divisor on @{term:def:k3-surface/k3-surfaces}, relevant to the [choice of polarizing divisor](#sec-coble-polarizing-divisors). |
 | Alexeev--Deopurkar--Han, *Compactifications of moduli spaces of K3 surfaces with a higher-order nonsymplectic automorphism* [@ADH24] | An extension to higher-order automorphisms, alongside the @{term:def:endomorphism-monoid/involution} branch developed here. |
 | Alexeev--Argüz--Bousseau, *The KSBA moduli space of stable log Calabi--Yau surfaces* [@AAB24a] | @{term:def:symington_polytope/symington-polytopes}, open @{term:def:kulikov-model/kulikov-models}, @{term:not:hyperbolic-polytope-setting/mirror} families, and the secondary-fan construction; Theorem 8.13 gives the toric finite-cover result in the setting of the paper. |
@@ -769,7 +769,7 @@ For the last row, §1.1 of version 2402.15117v3 assumes a [maximal]{.other-sense
 log Calabi--Yau pair with reduced, nonempty singular
 anticanonical boundary $D$ and an @{term:def:ample-line-bundle/ample-line-bundle} $L$; its @{term:def:ksba-compactification/stable-pairs} have boundary $D+\epsilon C$ with $C\in|L|$. A proposed Coble
 pair with fractional boundary $\tfrac12 C$ does not satisfy that
-stated hypothesis. An application therefore requires a comparison with that pair type [@AAB24a, §1.1 and Theorem 8.13].
+stated hypothesis. An application therefore requires a [comparison]{.other-sense} with that pair type [@AAB24a, §1.1 and Theorem 8.13].
 
 ## Application to the Coble comparisons {#sec-coble-literature-coble-comparisons}
 
@@ -777,7 +777,7 @@ The [research goals](#sec-coble-goals-and-dependencies) begin with the
 objects and their @{term:def:cells/morphisms}: the family-theoretic Coble stack, the
 cover-with-involution stack, the contracted quotient surfaces, and
 their @{term:def:numerical-polarization/polarization} data. The literature branches above supply inputs
-to these comparisons in the following order.
+to these [comparisons]{.other-sense} in the following order.
 
 1. The [moduli functor](#sec-coble-moduli-functor) and
    [marked-cover period construction](#sec-marked-coble-period)
@@ -798,7 +798,7 @@ to these comparisons in the following order.
    identifies which regions of monodromy space have constant @{term:def:ksba-compactification/stable}
    type and then compares their moduli strata. A @{term:def:lattice/lattice} calculation
    contributes to this argument through a specified @{term:def:group/group}, chamber,
-   realization, or stratum comparison.
+   realization, or stratum [comparison]{.other-sense}.
 
 - []{#sec-coble-bibliography-geometry}Coble geometry and moduli — [DK25](#dk25), [CD12](#cd12), [Gar24](#gar24), [CDL25](#cdl25), [DZ99](#dz99), [AD18](#ad18), [DK13](#dk13), [PS20](#ps20), [GH15](#gh15).
 - []{#sec-coble-bibliography-lattices}@{term:def:lattice/initial-lattices}, @{term:def:period-map/periods}, and @{term:def:endomorphism-monoid/involutions} — [Nik80](#nik80), [AN06](#an06), [AE25](#ae25), [AE22](#ae22), [Dol96](#dol96), [Gar24](#gar24), [PS20](#ps20), [GHS08](#ghs08).

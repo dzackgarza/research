@@ -23,7 +23,7 @@ Q_v
 \too
 0.
 $$
-Applying the exact functor $(-)\tensor_{\bZ}\bR$ gives
+Applying the @{term:def:exact-pair/exact} functor $(-)\tensor_{\bZ}\bR$ gives
 $$
 0
 \too
@@ -99,7 +99,7 @@ The coefficient @{term:def:exact-complex/exact} sequence is
 $$
 0\too I\too K\too K/I\too0
 $$ {#eq-metric-dual-coefficients}
-Applying the exact functor $\Hom_R(L,-)$ to @eq-metric-dual-coefficients gives
+Applying the @{term:def:exact-pair/exact} functor $\Hom_R(L,-)$ to @eq-metric-dual-coefficients gives
 $$
 0
 \too
@@ -140,7 +140,7 @@ L \arrow[ur,"\eta_{L,I}"] \arrow[r] & L_K
 \end{tikzcd}
 
 commute; $L$ is @{term:def:metric-dual/i-integral} when this lift exists.
-For an $I$-integral @{term:def:lattice/lattice} define $A_L^{\# I}$ by the exact sequence
+For an $I$-integral @{term:def:lattice/lattice} define $A_L^{\# I}$ by the @{term:def:exact-pair}
 $$
 0
 \too
@@ -182,7 +182,7 @@ For @{term:def:form-axioms/symmetric} $b$, the two @{term:def:metric-dual/duals}
 :::
 
 ::: {.proof}
-The left adjoint identifies $D_\ell(P)$ with $P^*=\operatorname{Hom}_R(P,R)$. An element of $D_rD_\ell(P)$ gives an integral functional on $P^*$ by $f\mapsto f_K(x)$. Finite projectivity identifies $P^{**}$ with $P$ (prove this first for finite @{term:def:free-module/free-modules} and then take direct summands); these functionals separate points in $V$. This proves the first identity, and exchanging arguments proves the other. Both mixed terms in the pairing are integral by definition, so it descends. The two @{term:def:two-witnesses/radicals} vanish by these identities. Each quotient is finite @{term:def:module-of-finite-length/length}, and torsion duality [preserves]{.other-sense} its local @{term:def:module-of-finite-length/lengths} by @prop:torsion-duality-exact. The two injections into the opposite @{term:def:metric-dual/dual} therefore force equal [lengths]{.other-sense} and are @{term:def:isomorphism-of-objects/isomorphisms}. Symmetry identifies the two constructions. These are identities in the fixed rational space, not just abstract module @{term:def:isomorphism-of-objects/isomorphisms}.
+The @{term:def:pairing-adjoints} identifies $D_\ell(P)$ with $P^*=\operatorname{Hom}_R(P,R)$. An element of $D_rD_\ell(P)$ gives an integral functional on $P^*$ by $f\mapsto f_K(x)$. Finite projectivity identifies $P^{**}$ with $P$ (prove this first for finite @{term:def:free-module/free-modules} and then take direct summands); these functionals separate points in $V$. This proves the first identity, and exchanging arguments proves the other. Both mixed terms in the pairing are integral by definition, so it descends. The two @{term:def:two-witnesses/radicals} vanish by these identities. Each quotient is finite @{term:def:module-of-finite-length/length}, and torsion duality [preserves]{.other-sense} its local @{term:def:module-of-finite-length/lengths} by @prop:torsion-duality-exact. The two injections into the opposite @{term:def:metric-dual/dual} therefore force equal [lengths]{.other-sense} and are @{term:def:isomorphism-of-objects/isomorphisms}. Symmetry identifies the two constructions. These are identities in the fixed rational space, not just abstract module @{term:def:isomorphism-of-objects/isomorphisms}.
 :::
 
 ::: {.example #ex:nonsymmetric-discriminant-descent title="Evenness does not supply a discriminant self-pairing"}
@@ -407,7 +407,7 @@ be the @{term:def:two-witnesses} inclusion and quotient map of $R$-modules. Equi
 $$
 0\too\radic(M)\xrightarrow{\rho_M}M\xrightarrow{q_M}M^{\mathrm{nd}}\too0
 $$
-is exact in $R\text{-}\mathbf{Mod}$. In $\mathbf{BilMod}_R$, the form @{term:def:cells/morphism} $(q_M,\id_R)$ is the @{term:def:kernel-cokernel/cokernel} of
+is @{term:def:exact-pair/exact} in $R\text{-}\mathbf{Mod}$. In $\mathbf{BilMod}_R$, the form @{term:def:cells/morphism} $(q_M,\id_R)$ is the @{term:def:kernel-cokernel/cokernel} of
 $$
 (\rho_M,0)\colon(\radic(M),0,0)\too(M,R,b).
 $$
@@ -428,7 +428,7 @@ is an @{term:def:isomorphism-of-objects/isomorphism} of $R$-valued bilinear modu
 :::
 
 ::: {.proof}
-The adjoint (@def:polarization) factors uniquely through $q_M$:
+The @{term:def:pairing-adjoints/adjoint} (@def:polarization) factors uniquely through $q_M$:
 $$
 M\xrightarrow{q_M}M^{\mathrm{nd}}
 \xrightarrow{\overline b^{\sharp}}
@@ -521,11 +521,11 @@ again because $L$ is @{term:def:projective-module/projective}.
 
 ::: {.proof}
 
-Apply the long exact Tor sequence to $0\to R\to K\to K/R\to0$. Localization is @{term:def:flat-morphism/flat}, so $\Tor_1^R(M,K)=0$; the resulting segment is @eq-module-localization. If $M=L$ is @{term:def:projective-module/projective}, then $\Tor_1^R(L,K/R)=0$ by @def:ext-tor, giving @eq-lattice-localization. Projectivity also makes $\Hom_R(L,-)$ exact, which gives @eq-dual-localization.
+Apply the long @{term:def:exact-pair/exact} Tor sequence to $0\to R\to K\to K/R\to0$. Localization is @{term:def:flat-morphism/flat}, so $\Tor_1^R(M,K)=0$; the resulting segment is @eq-module-localization. If $M=L$ is @{term:def:projective-module/projective}, then $\Tor_1^R(L,K/R)=0$ by @def:ext-tor, giving @eq-lattice-localization. Projectivity also makes $\Hom_R(L,-)$ [exact]{.other-sense}, which gives @eq-dual-localization.
 :::
 
 ::: {.theorem #thm:double-complex title="Discriminant comparison via localization"}
-Let $L\in\mathbf{Lat}_R^{\mathrm{nd}}$ and put $C_L:=\operatorname{coker}(b^\sharp\colon L\to L^*)$. The left adjoint $b^\sharp$ of @def:polarization and its scalar extension give the commutative (@def:commutative-diagram) diagram
+Let $L\in\mathbf{Lat}_R^{\mathrm{nd}}$ and put $C_L:=\operatorname{coker}(b^\sharp\colon L\to L^*)$. The @{term:def:pairing-adjoints} $b^\sharp$ of @def:polarization and its scalar extension give the commutative (@def:commutative-diagram) diagram
 
 \begin{tikzcd}
 0 \arrow[r] &
@@ -563,5 +563,5 @@ When $b$ is @{term:def:form-axioms/symmetric}, $C_L=\operatorname{corad}_b(L)$ b
 
 ::: {.proof}
 
-Both rows are exact by @thm:localization-les. Nondegeneracy makes $b^\sharp$ injective and $b_K^\sharp$ an @{term:def:isomorphism-of-objects/isomorphism}. The snake lemma (@thm:diagram-lemmas) therefore identifies $\ker\bar b$ with $C_L$ and gives $\operatorname{coker}\bar b=0$, yielding the displayed exact sequence. By the @{term:def:pullback-square} definition of $L^\#$ (@def:metric-dual), $b_K^\sharp$ restricts to an @{term:def:isomorphism-of-objects/isomorphism} $L^\#\to L^*$ carrying $L$ to $b^\sharp(L)$. It induces $A_L^\sharp=L^\#/L\cong L^*/b^\sharp(L)=C_L$. The inverse sends the class of $\varphi\in L^*$ to the class of $(b_K^\sharp)^{-1}(\varphi)$ modulo $L$.
+Both rows are @{term:def:exact-pair/exact} by @thm:localization-les. Nondegeneracy makes $b^\sharp$ @{term:def:injective-map/injective} and $b_K^\sharp$ an @{term:def:isomorphism-of-objects/isomorphism}. The snake lemma (@thm:diagram-lemmas) therefore identifies $\ker\bar b$ with $C_L$ and gives $\operatorname{coker}\bar b=0$, yielding the displayed @{term:def:exact-pair}. By the @{term:def:pullback-square} definition of $L^\#$ (@def:metric-dual), $b_K^\sharp$ restricts to an @{term:def:isomorphism-of-objects/isomorphism} $L^\#\to L^*$ carrying $L$ to $b^\sharp(L)$. It induces $A_L^\sharp=L^\#/L\cong L^*/b^\sharp(L)=C_L$. The inverse sends the class of $\varphi\in L^*$ to the class of $(b_K^\sharp)^{-1}(\varphi)$ modulo $L$.
 :::

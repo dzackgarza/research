@@ -58,7 +58,7 @@ Work locally in smooth coordinates $x_1,\ldots,x_n$ with $V$ defined by $x_1=\cd
 
 ::: {.proposition #prop:ramification-formula-curves title="Canonical divisors under a finite separable morphism of curves"}
 
-Let $k$ be an @{term:def:algebraically-closed-field}, and let $f\colon Y\to X$ be a finite separable @{term:def:cells/morphism} of complete @{term:def:regular-scheme/nonsingular} curves over $k$.
+Let $k$ be an @{term:def:algebraically-closed-field}, and let $f\colon Y\to X$ be a finite separable @{term:def:cells/morphism} of [complete]{.other-sense} @{term:def:regular-scheme/nonsingular} curves over $k$.
 The ramification divisor of $f$ is
 $$
 R \definedas \Sum_{p\in Y} \mathrm{len}\qty{\Omega_{Y/X, p}}\, p
@@ -69,9 +69,9 @@ Then $K_Y \sim f^* K_X + R$ [@Har77, IV.2.3 and the definition before it].
 
 ::: {.proof}
 
-The exact sequence of differentials is
+The @{term:def:exact-pair} of differentials is
 $$
 f^*\Omega^1_{X/k}\longrightarrow\Omega^1_{Y/k}\longrightarrow\Omega^1_{Y/X}\longrightarrow0.
 $$
-The first map is a nonzero map of line bundles because $f$ is separable, hence injective. At a point $p$, the local ring is a discrete valuation ring; in local generators the map is multiplication by a nonzero element with order equal to the [length]{.other-sense} of its @{term:def:kernel-cokernel/cokernel}. Thus its vanishing divisor is precisely $R$, so $\Omega^1_{Y/k}\simeq f^*\Omega^1_{X/k}\otimes\mathcal O_Y(R)$. Taking divisor classes proves the formula. This argument includes wild ramification, since it uses the [length]{.other-sense} of relative differentials rather than $e_p-1$.
+The first map is a nonzero map of line bundles because $f$ is separable, hence @{term:def:injective-map/injective}. At a point $p$, the local ring is a discrete valuation ring; in local generators the map is multiplication by a nonzero element with order equal to the [length]{.other-sense} of its @{term:def:kernel-cokernel/cokernel}. Thus its vanishing divisor is precisely $R$, so $\Omega^1_{Y/k}\simeq f^*\Omega^1_{X/k}\otimes\mathcal O_Y(R)$. Taking divisor classes proves the formula. This argument includes wild ramification, since it uses the [length]{.other-sense} of relative differentials rather than $e_p-1$.
 :::

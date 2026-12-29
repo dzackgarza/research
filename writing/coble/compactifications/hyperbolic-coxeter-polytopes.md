@@ -86,7 +86,7 @@ A @{term:def:hyperbolic-polyhedron} has finite @{term:def:hyperbolic-volume} if 
 
 ::: {.definition #def:arithmetic-group title="Arithmetic group" defines="arithmetic group; commensurable; arithmetic groups"}
 
-An @{term:def:arithmetic-group} is a @{term:def:group/group} $\Gamma$ that is an @{term:def:hsd-arithmetic-subgroup/arithmetic-subgroup} of $G(\mathbb Q)$ for a linear algebraic @{term:def:group-object/group} $G$ over $\mathbb Q$ with a fixed faithful @{term:def:faithful-rational-representation/rational-representation}: $\Gamma$ is @{term:def:arithmetic-group/commensurable} with $G(\mathbb Z)$.
+An @{term:def:arithmetic-group} is a @{term:def:group/group} $\Gamma$ that is an @{term:def:hsd-arithmetic-subgroup/arithmetic-subgroup} of $G(\mathbb Q)$ for a linear algebraic @{term:def:group-object/group} $G$ over $\mathbb Q$ with a fixed @{term:def:faithful-rational-representation/faithful} @{term:def:faithful-rational-representation/rational-representation}: $\Gamma$ is @{term:def:arithmetic-group/commensurable} with $G(\mathbb Z)$.
 Two subgroups of a @{term:def:group/group} are @{term:def:arithmetic-group/commensurable} when their intersection has finite @{term:def:index} in both [@BH62, §6.1; @Vin67, §5].
 :::
 
@@ -372,11 +372,11 @@ Let $G$ be a @{term:def:real-lie-group}, for instance $\operatorname{SL}(n,\math
 A @{term:def:complex-representation-of-lie-group/complex-representation} of $G$ is a Lie @{term:def:real-lie-group/group} homomorphism $\rho\colon G\to\operatorname{GL}(V)$ into the general linear @{term:def:group/group} of a finite-dimensional complex vector space $V$ [@FH91, §7.2].
 :::
 
-::: {.definition #def:faithful-rational-representation title="Faithful rational representation" defines="faithful rational representation of an algebraic group; rational representation; faithful"}
+::: {.definition #def:faithful-rational-representation title="Faithful rational representation" defines="faithful rational representation of an algebraic group; rational representation; faithful; representation"}
 
 Let $G$ be an algebraic @{term:def:group/group} defined over $\mathbb Q$.
 A @{term:def:faithful-rational-representation/rational-representation} of $G$ is a @{term:def:cells/morphism} of algebraic @{term:def:group-object/groups} $\alpha\colon G\to\operatorname{GL}_V$, and it is defined over $\mathbb Q$ when it is a $\mathbb Q$-morphism [@Bor91, §1.6].
-It is @{term:def:faithful-rational-representation/faithful} when it is @{term:def:injective-map/injective}, so that $G$ is identified with its @{term:def:codomain-of-a-map/image} in $\operatorname{GL}_n$ by a rational injective homomorphism defined over $\mathbb Q$ [@BH62, §6.1].
+It is @{term:def:faithful-rational-representation/faithful} when it is @{term:def:injective-map/injective}, so that $G$ is identified with its @{term:def:codomain-of-a-map/image} in $\operatorname{GL}_n$ by a rational @{term:def:injective-map/injective} homomorphism defined over $\mathbb Q$ [@BH62, §6.1].
 :::
 
 ::: {.definition #def:block-diagonal-matrix title="Block diagonal matrix" defines="block diagonal matrix"}
@@ -390,7 +390,7 @@ in which each block $A_i$ is a square matrix and all entries outside the blocks 
 
 ::: {.definition #def:maximal-clique title="Maximal clique" defines="clique; maximal clique of a graph; maximal clique"}
 
-A @{term:def:maximal-clique} of a graph is a complete subgraph [@Bon06, §13.1].
+A @{term:def:maximal-clique} of a graph is a [complete]{.other-sense} subgraph [@Bon06, §13.1].
 A @{term:def:maximal-clique/maximal-clique} is a @{term:def:maximal-clique} that is not contained in a larger @{term:def:maximal-clique}.
 :::
 

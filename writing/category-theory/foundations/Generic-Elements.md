@@ -36,4 +36,4 @@ Case analysis is a family of implications: a stated decomposition of a classifie
 
 A hypothesis is membership; there is no assumption form to localize.
 The base-change functor $-\otimes_\ZZ\mathbb Z_p$ sends $L$ to $L\otimes_\ZZ\mathbb Z_p$; its local invariants are invariants of that object (@sec-distinguished-functors).
-For the genus construction, local profiles are invariants of the @{term:def:pullback-square/base-changes}, and the global-to-local comparison uses the $\pi_0$ @{term:def:fiber-sequence} of @sec-pi0-fiber.
+For the genus construction, local profiles are invariants of the @{term:def:pullback-square/base-changes}, and the global-to-local [comparison]{.other-sense} uses the $\pi_0$ @{term:def:fiber-sequence} of @sec-pi0-fiber.

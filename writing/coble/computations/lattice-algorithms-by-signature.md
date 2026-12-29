@@ -117,5 +117,5 @@ Fixing a catalogue @{term:cons:decomposition-search/b} of standard blocks, a dec
 
 The catalogue $\mathcal B$ is $A_n$, $D_n$ and $E_n$ up to @{term:def:rank-of-free-module/rank} $20$, the @{term:def:odd-lattice/odd} and @{term:def:even-lattice/even} @{term:def:unimodular/unimodular-lattices} $I_{p,q}$ and $II_{p,q}$, and the $2$-twists of all of these.
 The @{term:def:even-lattice/even} @{term:def:unimodular/unimodular-lattices} are indexed by the @{term:def:signature/signatures} with $p\equiv q \bmod 8$.
-When $L$ and the sum are @{term:def:definiteness/indefinite}, @{term:def:even-lattice/even} and $2$-elementary, step 4 is the comparison of @{term:def:signature}, $a$ and $\delta$, by @thm:two-elementary-classification.
+When $L$ and the sum are @{term:def:definiteness/indefinite}, @{term:def:even-lattice/even} and $2$-elementary, step 4 is the [comparison]{.other-sense} of @{term:def:signature}, $a$ and $\delta$, by @thm:two-elementary-classification.
 :::

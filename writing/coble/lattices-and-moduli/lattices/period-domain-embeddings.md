@@ -47,7 +47,7 @@ Since $\coker \eta$ is torsionfree, $\eta$ is a @{term:def:primitive-embedding}.
 ::: {.proof}
 
 The map is well defined and isometric: $h$ has square $2$ and $\tilde e+\tilde f$ has square $2$, since $\tilde e,\tilde f$ are the @{term:def:isotropic-subspace/isotropic} @{term:def:based-module} of $U$ with $\tilde e\cdot\tilde f=1$; and $\eta$ is the identity on $E_{10}(2)$, which is an @{term:def:orthogonal-sum/orthogonal} summand of both sides.
-So $\eta$ is a @{term:def:cells/morphism} of @{term:def:lattice/lattices} of $\mathbf{Lat}_{\bZ}$, and it is injective (@def:injective-map) because it is injective on each summand.
+So $\eta$ is a @{term:def:cells/morphism} of @{term:def:lattice/lattices} of $\mathbf{Lat}_{\bZ}$, and it is @{term:def:injective-map/injective} because it is @{term:def:injective-map/injective} on each summand.
 
 For primitivity, $\eta(T_{\Co})=\bZ(\tilde e+\tilde f)\oplus E_{10}(2)$, so
 $$
@@ -131,7 +131,7 @@ $$
 \Gamma^K_\En=\Orth(T_\En),\qquad
 \gent=\rho_{T_\En}^{-1}\qty{\Orth(q_{U(2)})\times\Orth(q_{E_8(2)})},
 $$
-where the two factors preserve the displayed discriminant summands of $T_\En$. The first notation is the book's stable-group convention. The second is the @{term:def:group/group} denoted @{term:def:gamma-co-groups/gamma-en} in [@AEGS25, Definition 2.6]; the third is that source's degree-two @{term:def:group/group}, with its description in [@Ste91, Proposition 2.7]. On a single @{term:def:hsd-period-domain/period} component their acting @{term:def:group/groups} are $\Gamma_\En$, $\Orth^+(T_\En)$ and $\gent^+=\gent\cap\Orth^+(T_\En)$, respectively.
+where the two factors preserve the displayed discriminant summands of $T_\En$. The first notation is the book's stable-group convention. The second is the @{term:def:group/group} denoted @{term:def:gamma-co-groups/gamma-en} in [@AEGS25, Definition 2.6]; the third is that [source]{.other-sense}'s degree-two @{term:def:group/group}, with its description in [@Ste91, Proposition 2.7]. On a single @{term:def:hsd-period-domain/period} component their acting @{term:def:group/groups} are $\Gamma_\En$, $\Orth^+(T_\En)$ and $\gent^+=\gent\cap\Orth^+(T_\En)$, respectively.
 
 1. Let $p:\mathcal X\to\mathcal K^{\mathrm{an}}$ be the universal K3 family of @def:coble-moduli-functor, with its universal deck @{term:def:endomorphism-monoid/involution} $\iota$. Set
    $$
@@ -142,7 +142,7 @@ where the two factors preserve the displayed discriminant summands of $T_\En$. T
    \Gamma_\Co=\operatorname{im}\qty{\pi_1(\mathcal K^{\mathrm{an}})
    \longrightarrow\Orth(T_\Co)}.
    $$
-   A change of @{term:def:base-scheme/base} marking conjugates this subgroup. For a specified family $B\to\mathcal K^{\mathrm{an}}$, $\Gamma_\Co(B)$ is the @{term:def:codomain-of-a-map/image} of $\pi_1(B)$ under the induced representation. The symbols $B,\bar B$ in the plane-model computations refer to the presentations of @def:coble-family-unpolarized. Put $F_\Co=\fco=D_{T_\Co}^+/\Gamma_\Co$.
+   A change of @{term:def:base-scheme/base} marking conjugates this subgroup. For a specified family $B\to\mathcal K^{\mathrm{an}}$, $\Gamma_\Co(B)$ is the @{term:def:codomain-of-a-map/image} of $\pi_1(B)$ under the induced @{term:def:permutation-representation/representation}. The symbols $B,\bar B$ in the plane-model computations refer to the presentations of @def:coble-family-unpolarized. Put $F_\Co=\fco=D_{T_\Co}^+/\Gamma_\Co$.
 2. Put $\Gamma_\Co^{\mathrm{un}}=\Orth(T_\Co)$ and
    $$
    F_\Co^{\mathrm{un}}=\Omega_{T_\Co}/\Orth(T_\Co).
@@ -207,9 +207,9 @@ The universal anti-invariant local system on the cover stack has monodromy $\Gam
 
 If a two-node degeneration has commuting Picard--Lefschetz @{term:def:reflection-in-a-vector/reflections} $w_\delta,w_{\delta'}$ whose product restricts to $s_e$ for $e=\delta-\delta'$ of square $-4$, then its transport on $T_\Co$ is an integral component-preserving @{term:def:reflection-in-a-vector/reflection} with nontrivial discriminant action (@prop:gamma-co-reflective-set(3); `computations/reports/smwo_direct-period.md`, Theorem E). It therefore cannot be monodromy of the labelled plane family, whose @{term:def:codomain-of-a-map/image} acts trivially on the discriminant (@thm:gamma-co-is-stable).
 
-The identification of this @{term:def:lattice/lattice} isometry with a local meridian requires a family of Coble covers, the two smoothing parameters, and a comparison of its integral transport with the product of @{term:def:reflection-in-a-vector/reflections}. A singular one-node quotient and its resolved smooth @{term:def:coble-surface} are related by @thm:coble-equivariant-one-node-boundary; the classical ten-node coarse @{term:def:period-map/period} assignment of [@DK13, Proposition 3.2] alone supplies neither the family nor its local transport. Once a @{term:def:cells/morphism} from the family to the cover stack is given, its monodromy is contained in the universal monodromy by functoriality.
+The identification of this @{term:def:lattice/lattice} isometry with a local meridian requires a family of Coble covers, the two smoothing parameters, and a [comparison]{.other-sense} of its integral transport with the product of @{term:def:reflection-in-a-vector/reflections}. A singular one-node quotient and its resolved smooth @{term:def:coble-surface} are related by @thm:coble-equivariant-one-node-boundary; the classical ten-node coarse @{term:def:period-map/period} assignment of [@DK13, Proposition 3.2] alone supplies neither the family nor its local transport. Once a @{term:def:cells/morphism} from the family to the cover stack is given, its monodromy is contained in the universal monodromy by functoriality.
 
 In the classical model the algebraic classes $e_0,\dots,e_{10}$ span the @{term:def:invariant_coinvariant_lattices/invariant-lattice} $M_X$, and their @{term:def:reflection-in-a-vector/reflections} restrict to the identity on $T_\Co=M_X^\perp$ (@prop:coble-transcendental). @{term:def:coble-marked-root/vanishing-classes} in a degeneration preserving these labels are perpendicular to $M_X$ and lie in $T_\Co$; they are not the persistent classes $e_i$.
 
-Every integral negative-norm @{term:def:reflection-in-a-vector/reflection} of $T_\Co$ belongs to the universal @{term:def:group/group} $\Orth^+(T_\Co)$ and is realized by a stack loop (@thm:gamma-co-is-the-stack-monodromy). Whether a specified such loop is the local meridian of a specified degeneration, with its integral central sign, is the separate comparison in @lem:d2-vanishing-reflections and @qst:gamma-co-sign-is-realised. For a specified ordinary-double-point smoothing, the transport is given by [@Voi07, Theorem 3.16].
+Every integral negative-norm @{term:def:reflection-in-a-vector/reflection} of $T_\Co$ belongs to the universal @{term:def:group/group} $\Orth^+(T_\Co)$ and is realized by a stack loop (@thm:gamma-co-is-the-stack-monodromy). Whether a specified such loop is the local meridian of a specified degeneration, with its integral central sign, is the separate [comparison]{.other-sense} in @lem:d2-vanishing-reflections and @qst:gamma-co-sign-is-realised. For a specified ordinary-double-point smoothing, the transport is given by [@Voi07, Theorem 3.16].
 :::

@@ -99,7 +99,7 @@ $$
 $$
 over an open set $O\iscontainedin B$, and @{term:def:dualizable-object/evaluation} at $\tilde s$ is an @{term:def:isomorphism-of-objects/isomorphism} $\bL_s\iso L$ [@Voi07, proof of Corollary 3.10, (3.1)].
 For two such sections, the function $u\mapsto\beta_L(\sigma(u),\tau(u))$ on $\pi^{-1}(O)$ is locally constant, and it is invariant under $\pi_1(B,s)$ because each $\rho(\gamma)$ is an isometry.
-It is therefore the @{term:def:pullback-square} of a unique locally constant function $O\to\ZZ$, and this defines $\beta$; evaluation at $\tilde s$ is an isometry by construction.
+It is therefore the @{term:def:pullback-square} of a unique locally constant function $O\to\ZZ$, and this defines $\beta$; [evaluation]{.other-sense} at $\tilde s$ is an isometry by construction.
 :::
 
 When the @{term:def:stalk/stalks} are @{term:def:form-axioms/symmetric}, $\Aut(\bL_s,\beta_s)$ is the @{term:def:lattice-isometries} $\Orth(\bL_s)$ of @sec-isometry-groups; when they are alternating and @{term:def:polarization/nondegenerate}, it is the symplectic @{term:def:group/group} $\Sp(\bL_s)$.
@@ -120,7 +120,7 @@ A local system with trivial @{term:def:transport-and-monodromy/monodromy-represe
 ## Local systems on a free quotient {#sec-local-systems-of-a-free-quotient}
 
 In this section $U$ is a connected and locally simply connected topological space, the standing hypothesis on $B$ of this chapter, hence locally @{term:def:path-connectedness/path-connected} and semilocally $1$-connected; $G$ is a discrete @{term:def:group/group} acting freely and properly discontinuously on $U$, by which we mean that every point of $U$ has a neighbourhood whose translates are pairwise disjoint; $X\definedas U/G$; and $\pi\colon U\to X$ is the quotient map.
-Then $\pi$ is a covering map with @{term:def:fiber-over-point/fibre} $G$: for such a neighbourhood $W$ of $u$ the restriction of $\pi$ to $W$ is injective with open @{term:def:codomain-of-a-map/image}, and $\pi^{-1}\pi(W)$ is the disjoint union of the translates of $W$.
+Then $\pi$ is a covering map with @{term:def:fiber-over-point/fibre} $G$: for such a neighbourhood $W$ of $u$ the restriction of $\pi$ to $W$ is @{term:def:injective-map/injective} with open @{term:def:codomain-of-a-map/image}, and $\pi^{-1}\pi(W)$ is the disjoint union of the translates of $W$.
 $X$ is @{term:def:path-connectedness/path-connected}, being the @{term:def:codomain-of-a-map/image} of the @{term:def:path-connectedness/path-connected} space $U$, and an automorphism of the covering $\pi$ carries $u'\in U$ to $g(u')u'$ for a unique $g(u')\in G$, the function $u'\mapsto g(u')$ being locally constant, hence constant as $U$ is connected; so the @{term:def:endomorphism-monoid/automorphism-group} of $\pi$ is $G$ acting on $U$.
 Local systems of @{term:def:lattice/lattices} on $X$, their transport and their @{term:def:transport-and-monodromy/monodromy-representation} are those of @def:local-system-of-lattices, @def:transport-and-monodromy and @prop:local-system-of-lattices-monodromy, and the *monodromy group* of one is the @{term:def:codomain-of-a-map/image} of its @{term:def:transport-and-monodromy/monodromy-representation}, the reading of @def:gamma-co-groups(1).
 
@@ -131,9 +131,9 @@ Fix $u\in U$, put $x\definedas\pi(u)$, and let $\pi_*\colon\pi_1(U,u)\to\pi_1(X,
 1. Let $\psi$ send a loop $\gamma$ at $x$ to the unique $g\in G$ for which the lift $s$ of $\gamma$ with $s(0)=u$ has $s(1)=gu$; the lift exists and is unique (Noohi, Definition 18.13 and Lemma 18.12), and freeness makes $g$ unique.
    For the product convention of @def:transport-and-monodromy, in which $\gamma\delta$ is $\delta$ followed by $\gamma$, the lift of $\gamma\delta$ from $u$ is the lift of $\delta$ followed by the translate by $\psi(\delta)$ of the lift of $\gamma$, so
 $$\psi(\gamma\delta)=\psi(\delta)\psi(\gamma).$$
-   Thus $\psi$ is an anti-homomorphism and $\psi^{-1}\colon\gamma\mapsto\psi(\gamma)^{-1}$ is a homomorphism; it is onto, because $U$ is @{term:def:path-connectedness/path-connected}, and its @{term:def:kernel-cokernel} is $\pi_*\pi_1(U,u)$, because $\psi(\gamma)=1$ exactly when $\gamma$ lifts to a loop at $u$ (Noohi, Lemma 18.14, (ii) $\Leftrightarrow$ (iii)), so that with $\pi_*$ injective (Noohi, Proposition 18.15)
+   Thus $\psi$ is an anti-homomorphism and $\psi^{-1}\colon\gamma\mapsto\psi(\gamma)^{-1}$ is a homomorphism; it is onto, because $U$ is @{term:def:path-connectedness/path-connected}, and its @{term:def:kernel-cokernel} is $\pi_*\pi_1(U,u)$, because $\psi(\gamma)=1$ exactly when $\gamma$ lifts to a loop at $u$ (Noohi, Lemma 18.14, (ii) $\Leftrightarrow$ (iii)), so that with $\pi_*$ @{term:def:injective-map/injective} (Noohi, Proposition 18.15)
 $$1\longrightarrow\pi_1(U,u)\longrightarrow\pi_1(X,x)\longrightarrow G\longrightarrow1$$
-   is exact.
+   is @{term:def:exact-pair/exact}.
 
 2. Let $\bL$ be a @{term:def:local-system-of-lattices} on $X$ with @{term:def:stalk/stalk} $\Lambda\definedas\bL_x$, @{term:def:transport-and-monodromy/monodromy-representation} $\rho\colon\pi_1(X,x)\to\Orth(\Lambda)$ (@def:transport-and-monodromy), and @{term:def:pullback-of-local-system/pullback} $\pi^{-1}\bL$ to $U$.
    Then $\pi^{-1}\bL$ is constant if and only if $\rho$ kills $\pi_*\pi_1(U,u)$.
@@ -178,7 +178,7 @@ This is @lem:monodromy-of-a-descended-local-system(3) with $\varphi$ the inclusi
 
 ::: {.remark #rmk:descent-datum-of-a-quotient-stack title="The constant system on $U$ alone does not determine the monodromy group"}
 
-The phrase "the local system on $X$ that descends the constant system on $U$" names a local system only together with its equivariant structure, and by @lem:monodromy-of-a-descended-local-system(3) its @{term:def:transport-and-monodromy/monodromy-group} is $G$ only when that structure is faithful.
+The phrase "the local system on $X$ that descends the constant system on $U$" names a local system only together with its equivariant structure, and by @lem:monodromy-of-a-descended-local-system(3) its @{term:def:transport-and-monodromy/monodromy-group} is $G$ only when that structure is @{term:def:permutation-representation/faithful}.
 Take $U=\CC$, let $G=\ZZ$ act by translations, and take the trivial equivariant structure $g\cdot(u,\lambda)=(gu,\lambda)$ on $\underline\Lambda_U$.
 Then $X$ is the space $\CC/\ZZ$; the descended system is the constant local system on it, and its @{term:def:transport-and-monodromy/monodromy-group} is trivial rather than $\ZZ$, which is @lem:monodromy-of-a-descended-local-system(3) with $\varphi$ the trivial homomorphism.
 
@@ -599,7 +599,7 @@ $$
 \qquad
 g\longmapsto g|_T,
 $$
-is an injective (@def:injective-map) @{term:def:group/group} @{term:def:cells/morphism}.
+is an @{term:def:injective-map/injective} @{term:def:group/group} @{term:def:cells/morphism}.
 :::
 
 ::: {.proof}
@@ -668,7 +668,7 @@ Let $(\bL,\beta)$ be a @{term:def:local-system-of-lattices} on $B$ with @{term:d
 Suppose that the @{term:def:stalk/stalk} $\Lambda\definedas\bL_s$ is unimodular, that $S\iscontainedin\Lambda$ is a @{term:def:saturation/primitive} @{term:def:polarization/nondegenerate} sublattice with $T\definedas S^{\perp\Lambda}$, and that every element of $S$ is the value at $s$ of a global section of $\bL$.
 
 1. $\rho\qty{\pi_1(B,s)}\iscontainedin\Fix_{\Orth(\Lambda)}(S)$.
-2. The representation (@def:transport-and-monodromy) $\operatorname{res}_T\circ\rho$ on $T$ takes values in $\widetilde\Orth(T)$.
+2. The @{term:def:permutation-representation/representation} (@def:transport-and-monodromy) $\operatorname{res}_T\circ\rho$ on $T$ takes values in $\widetilde\Orth(T)$.
 3. If $\rho$ takes values in $\Orth^+(\Lambda)$, then $\operatorname{res}_T\circ\rho$ takes values in
 $$
 \widetilde\Orth^+(T).
@@ -692,7 +692,7 @@ With (2), $\operatorname{res}_T(g)\in\widetilde\Orth^+(T)$ by @conv:spinor-posit
 
 In @cor:middle-cohomology-monodromy let $n=2$, let the @{term:def:base-scheme/fibres} be @{term:def:k3-surface/k3-surfaces}, and let $\eta_s\colon H^2(X_s,\ZZ)\iso\lkt$ be an isometry.
 Let $S\iscontainedin\lkt$ be a @{term:def:saturation/primitive} @{term:def:polarization/nondegenerate} sublattice with $T\definedas S^{\perp\lkt}$, and suppose that every element of $\eta_s^{-1}(S)$ is the value at $s$ of a global section of $R^2f_*\underline\ZZ_{\mcx}$.
-Then the representation (@def:transport-and-monodromy) $\gamma\mapsto\eta_s\,\rho(\gamma)\,\eta_s^{-1}$ @{term:def:group-orbit/preserves} $T$, and its restriction to $T$ takes values in
+Then the @{term:def:permutation-representation/representation} (@def:transport-and-monodromy) $\gamma\mapsto\eta_s\,\rho(\gamma)\,\eta_s^{-1}$ @{term:def:group-orbit/preserves} $T$, and its restriction to $T$ takes values in
 $$
 \widetilde\Orth^+(T).
 $$
@@ -702,7 +702,7 @@ $$
 
 The @{term:def:lattice/lattice} $\lkt$ is unimodular (@prop:k3-lattice).
 The @{term:def:group/group} $H^2(X_s,\ZZ)$ is torsion-free (@prop:k3-lattice), so $\rho$ takes values in $\Orth^+\qty{H^2(X_s,\ZZ)}$ by @cor:middle-cohomology-monodromy (2).
-The isometry $\eta_s$ conjugates $\Orth^+\qty{H^2(X_s,\ZZ)}$ onto $\Orth^+(\lkt)$ (@def:lattice-spinor-kernels), so the representation $\gamma\mapsto\eta_s\,\rho(\gamma)\,\eta_s^{-1}$ takes values in $\Orth^+(\lkt)$.
+The isometry $\eta_s$ conjugates $\Orth^+\qty{H^2(X_s,\ZZ)}$ onto $\Orth^+(\lkt)$ (@def:lattice-spinor-kernels), so the @{term:def:permutation-representation/representation} $\gamma\mapsto\eta_s\,\rho(\gamma)\,\eta_s^{-1}$ takes values in $\Orth^+(\lkt)$.
 The sheaf $R^2f_*\underline\ZZ_{\mcx}$ with the cup product is a @{term:def:local-system-of-lattices} with @{term:def:form-axioms/symmetric} @{term:def:stalk/stalks} by @prop:primitive-cohomology-vhs (1).
 Apply @prop:monodromy-fixing-sublattice (3) to it, with the identification $\eta_s$ of its @{term:def:stalk/stalk} at $s$ with $\lkt$.
 :::
@@ -864,7 +864,7 @@ Let $f\colon\mcx\to B$ be a smooth @{term:def:projective-morphism-of-schemes/pro
 ::: {.proof}
 The Leray [edge]{.other-sense} map takes a class on $\mcx$ to the @{term:def:transport-and-monodromy/flat-section} of $R^kf_*\QQ$ given by its @{term:def:fiber-over-point/fibre} restrictions.
 For a smooth @{term:def:projective-morphism-of-schemes/projective-morphism} this map is onto by degeneration of the Leray spectral sequence [@Voi07, Proposition 4.23].
-Evaluation at $s$ identifies its target with the monodromy invariants by @lem:flat-sections-invariants.
+[Evaluation]{.other-sense} at $s$ identifies its @{term:def:codomain-of-a-map/target} with the monodromy invariants by @lem:flat-sections-invariants.
 The compactification step of [@Voi07, Theorem 4.24] identifies the @{term:def:codomain-of-a-map/image} on the @{term:def:fiber-over-point/fibre} with the @{term:def:codomain-of-a-map/image} from $\overline{\mcx}$.
 The inclusion $X_s\to\overline{\mcx}$ is a @{term:def:cells/morphism} of smooth @{term:def:projective-variety/projective} varieties.
 Its @{term:def:pullback-square} respects the Hodge decompositions, so its rational @{term:def:codomain-of-a-map/image} is a sub-Hodge structure.
@@ -872,15 +872,15 @@ Its @{term:def:pullback-square} respects the Hodge decompositions, so its ration
 
 ::: {.theorem #thm:monodromy-semisimple title="Deligne's semisimplicity theorem"}
 
-The representation (@def:transport-and-monodromy) $\rho$ of $\pi_1(B,s)$ on $L_\CC$ is completely reducible [@Sch73, Theorem (7.25)].
+The @{term:def:permutation-representation/representation} (@def:transport-and-monodromy) $\rho$ of $\pi_1(B,s)$ on $L_\CC$ is completely reducible [@Sch73, Theorem (7.25)].
 :::
 
 ::: {.proof}
 The given integral variation complexifies to a polarizable complex local system on $B$.
 The compact analytic ambient space for $B$ ensures the [base]{.other-sense} hypothesis of Deligne's theorem in [@Sch73, Theorem (7.25)].
 It gives a direct sum decomposition into @{term:def:irreducible-closed-subset/irreducible} local systems.
-Taking the @{term:def:stalk/fibre} at $s$ takes each summand to an [irreducible]{.other-sense} representation, since invariant subspaces extend by transport to sub-local systems.
-This is the required complete reducibility.
+Taking the @{term:def:stalk/fibre} at $s$ takes each summand to an [irreducible]{.other-sense} @{term:def:permutation-representation/representation}, since invariant subspaces extend by transport to sub-local systems.
+This is the required [complete]{.other-sense} reducibility.
 :::
 
 ::: {.example #ex:unipotent-monodromy-not-global title="No unipotent global monodromy group"}
@@ -894,7 +894,7 @@ The set of [regular]{.other-sense} values of the pencil does satisfy it, so by @
 
 ### The Mumford--Tate group of a very general fibre {#sec-mumford-tate-monodromy}
 
-Let $V$ be a rational vector space with a polarizable Hodge structure, and let $h\colon\CC^\times\to\GL(V_\RR)$ be the representation in which $z$ acts on $V^{p,q}$ by $z^p\bar z^q$ [@Huy16, Ch. 3, Remark 1.8].
+Let $V$ be a rational vector space with a polarizable Hodge structure, and let $h\colon\CC^\times\to\GL(V_\RR)$ be the @{term:def:permutation-representation/representation} in which $z$ acts on $V^{p,q}$ by $z^p\bar z^q$ [@Huy16, Ch. 3, Remark 1.8].
 The *Mumford--Tate group* $\MT(V)$ is the smallest algebraic subgroup of $\GL(V)$ over $\QQ$ whose @{term:def:group/group} of real points contains $h(\CC^\times)$ [@Huy16, Ch. 3, §3.4].
 
 ::: {.proposition #prop:mumford-tate-sub-hodge-structures title="The Mumford--Tate group and sub-Hodge structures"}

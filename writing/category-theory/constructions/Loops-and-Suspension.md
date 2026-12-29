@@ -73,7 +73,7 @@ In pointed spaces these are the usual loop-space and reduced-suspension construc
 
 ## Evaluation with a variable point {#sec-evaluation-variable-point}
 
-Let $\mathcal C$ be a cartesian @{term:def:closed-monoidal/closed} category with @{term:def:pullback-square/pullbacks} and @{term:def:initial-terminal} $1$. The identity of $B^A$ corresponds under the exponential adjunction (@def:closed-monoidal) to $\mathrm{ev}\colon B^A\times A\to B$. Equivalently, internal composition gives $B^A\times A^1\to B^1$ under the [canonical]{.other-sense} @{term:def:isomorphism-of-objects/isomorphisms} $A^1\cong A$ and $B^1\cong B$. For any test object $U$, evaluation sends a pair $f\colon U\times A\to B$, $a\colon U\to A$ to $f\circ(\mathrm{id}_U,a)\colon U\to B$. This formula commutes with precomposition in $U$.
+Let $\mathcal C$ be a cartesian @{term:def:closed-monoidal/closed} category with @{term:def:pullback-square/pullbacks} and @{term:def:initial-terminal} $1$. The identity of $B^A$ corresponds under the exponential @{term:def:adjunction} (@def:closed-monoidal) to $\mathrm{ev}\colon B^A\times A\to B$. Equivalently, internal composition gives $B^A\times A^1\to B^1$ under the [canonical]{.other-sense} @{term:def:isomorphism-of-objects/isomorphisms} $A^1\cong A$ and $B^1\cong B$. For any test object $U$, [evaluation]{.other-sense} sends a pair $f\colon U\times A\to B$, $a\colon U\to A$ to $f\circ(\mathrm{id}_U,a)\colon U\to B$. This formula @{term:def:commutative-diagram/commutes} with precomposition in $U$.
 
 A point $a\colon1\to A$ alone gives $\mathrm{ev}_a\colon B^A\to B$ by restriction along $(\mathrm{id},a\circ !)$. A point $b\colon1\to B$ alone gives a @{term:def:pullback-square} with two projections:
 $$
@@ -88,34 +88,34 @@ $$
 \qty{\operatorname{Hom}_{\mathcal C}(A,B)\times\Gamma(A)}
 \times_{\Gamma(B)}\Gamma(1).
 $$
-Here $\Gamma(B^A)\cong\operatorname{Hom}_{\mathcal C}(A,B)$ by adjunction. The two maps to $\Gamma(B)$ send $(f,a)$ to $f\circ a$ and the unique element of $\Gamma(1)$ to $b$, respectively. In a cartesian @{term:def:closed-monoidal/closed} $\infty$-category with @{term:def:pullback-square/pullbacks}, external points form mapping spaces and the displayed @{term:def:pullback-square} is a homotopy @{term:def:pullback-square}. A point of this @{term:def:fiber-over-point/fibre} includes a path from $f\circ a$ to $b$.
+Here $\Gamma(B^A)\cong\operatorname{Hom}_{\mathcal C}(A,B)$ by @{term:def:adjunction}. The two maps to $\Gamma(B)$ send $(f,a)$ to $f\circ a$ and the unique element of $\Gamma(1)$ to $b$, respectively. In a cartesian @{term:def:closed-monoidal/closed} $\infty$-category with @{term:def:pullback-square/pullbacks}, external points form mapping spaces and the displayed @{term:def:pullback-square} is a homotopy @{term:def:pullback-square}. A point of this @{term:def:fiber-over-point/fibre} includes a path from $f\circ a$ to $b$.
 
-For an interval presented by a factorization $1\amalg1\xrightarrow{j}I\to1$, its endpoints are $a_i=j\circ\iota_i$ for the coprojections $\iota_i\colon1\to1\amalg1$. Hence a path starting at $b$ is represented by the @{term:def:pullback-square} of $\mathrm{ev}_{a_0}\colon B^I\to B$ along $b$. Letting the point of $I$ vary instead gives paths equipped with a point at which they take the value $b$.
+For an interval presented by a factorization $1\amalg1\xrightarrow{j}I\to1$, its endpoints are $a_i=j\circ\iota_i$ for the coprojections $\iota_i\colon1\to1\amalg1$. Hence a path starting at $b$ is [represented]{.other-sense} by the @{term:def:pullback-square} of $\mathrm{ev}_{a_0}\colon B^I\to B$ along $b$. Letting the point of $I$ vary instead gives paths equipped with a point at which they take the value $b$.
 
 ## Arrow categories and path spaces {#sec-interval-presentations}
 
-For a @{term:def:higher-category} $C$, evaluation at the endpoints of the constructed walking arrow gives
+For a @{term:def:higher-category} $C$, [evaluation]{.other-sense} at the endpoints of the constructed walking arrow gives
 $$
 [[1],C]\too C\times C.
 $$
 
-For [ordinary]{.other-sense} categories the strict endpoint @{term:def:fiber-over-point/fibre} is the discrete Hom-set. In a higher model, identifying an endpoint @{term:def:fiber-over-point/fibre} with the full local hom-category requires the specified arrow object and its transformations; this is @qst:higher-arrow-and-truncation-model. Once the @{term:def:internal-hom} is supplied, its core gives $\operatorname{Map}_C(x,y)$; its groupoid completion is a different homotopy type (@prop:completion-is-not-mapping-core). The analogous local object $[x,x]_C$ is the endomorphism category, and its @{term:def:subcategory} on equivalence $1$-cells retains higher transformations; the core of that subcategory is the equivalence space.
+For [ordinary]{.other-sense} categories the strict endpoint @{term:def:fiber-over-point/fibre} is the discrete Hom-set. In a higher model, identifying an endpoint @{term:def:fiber-over-point/fibre} with the full local hom-category requires the specified arrow object and its transformations; this is @qst:higher-arrow-and-truncation-model. Once the @{term:def:internal-hom} is supplied, its core gives $\operatorname{Map}_C(x,y)$; its groupoid completion is a different homotopy type (@prop:completion-is-not-mapping-core). The analogous local object $[x,x]_C$ is the endomorphism category, and its @{term:def:subcategory} on @{term:def:equivalence-of-objects} $1$-cells retains higher transformations; the core of that subcategory is the @{term:def:equivalence-of-objects} space.
 
 ::: {.question #qst:arrow-fibre-fullness title="In what sense does the arrow category contain a hom-category?"}
 
 For an [ordinary]{.other-sense} category $C$, the endpoint functor $\operatorname{Fun}([1],C)\to C\times C$ sends a commutative square to its two vertical maps. Its strict @{term:def:fiber-over-point/fibre} over $(x,y)$ contains the arrows $x\to y$. A square in that @{term:def:fiber-over-point/fibre} must have vertical maps $\id_x,\id_y$, so its two horizontal arrows agree. The @{term:def:fiber-over-point/fibre} is the discrete category on $\Hom_C(x,y)$.
 
-Is it full on those objects? In vector spaces the square from $\id_V$ to itself with both vertical maps zero commutes. For $V\ne0$, the square lies outside the endpoint @{term:def:fiber-over-point/fibre}. In a strict $2$-category there is a further choice. Strictly commuting squares with identity endpoints still impose equality of the horizontal arrows. A lax square with the same endpoints can carry a specified $2$-cell between them; reversing the lax convention reverses its direction. Which arrow construction and which cells over the identities recover the intended hom-category? This choice is part of interpreting the endpoint square in @def:mapping-spaces.
+Is it full on those objects? In vector spaces the square from $\id_V$ to itself with both vertical maps zero @{term:def:commutative-diagram/commutes}. For $V\ne0$, the square lies outside the endpoint @{term:def:fiber-over-point/fibre}. In a strict $2$-category there is a further choice. Strictly commuting squares with identity endpoints still impose equality of the horizontal arrows. A lax square with the same endpoints can carry a specified $2$-cell between them; reversing the lax convention reverses its direction. Which arrow construction and which cells over the identities recover the intended hom-category? This choice is part of interpreting the endpoint square in @def:mapping-spaces.
 :::
 
 ## The suspension-loop adjunction {#sec-adjunctions}
 
-When $\mcc$ is pointed and has finite limits and @{term:def:limit/colimits}, suspension is left adjoint to loops:
+When $\mcc$ is pointed and has finite limits and @{term:def:limit/colimits}, suspension is @{term:def:adjunction/left-adjoint} to loops:
 $$
 \adj{\mcc}{\mcc}{\Sigma}{\Omega},
 \qquad \Sigma\dashv\Omega.
 $$
-For $\mcc=\mcs_*$, the $\infty$-category of pointed spaces, this recovers the classical adjunction
+For $\mcc=\mcs_*$, the $\infty$-category of pointed spaces, this recovers the classical @{term:def:adjunction}
 $$
 \operatorname{Map}_*(\Sigma X,Y)\simeq
 \operatorname{Map}_*(X,\Omega Y).
@@ -132,7 +132,7 @@ $$
 \pi_{-n}\operatorname{map}(A,A)=\Hom_{D(R)}(A,A[n])=\operatorname{Ext}^n_R(A,A),\qquad n\ge0 .
 $$
 
-What does a loop *at* $A$ in the space of objects give? The core $\mathcal C^\simeq$ retains only equivalences, so $\Omega_A(\mathcal C^\simeq)\simeq\operatorname{Aut}_{\mathcal C}(A)$. Inside $\Omega^\infty\operatorname{map}(A,A)$ this is the union of components @{term:def:equivalence-of-categories/invertible} under composition.
+What does a loop *at* $A$ in the space of objects give? The core $\mathcal C^\simeq$ retains only @{term:def:equivalence-of-objects/equivalences}, so $\Omega_A(\mathcal C^\simeq)\simeq\operatorname{Aut}_{\mathcal C}(A)$. Inside $\Omega^\infty\operatorname{map}(A,A)$ this is the union of components @{term:def:equivalence-of-categories/invertible} under composition.
 :::
 
 ::: {.definition #def:fiber-sequence title="Fiber sequences" defines="fiber sequence"}
@@ -149,7 +149,7 @@ For a based CW complex $X$, define @{term:def:q-construction} by
 $$
 QX=\operatorname*{colim}_{r\geq 0}\Omega^r\Sigma^r X .
 $$
-The transition map at stage $r$ is $\Omega^r$ applied to the unit $\Sigma^r X\to\Omega\Sigma(\Sigma^r X)$ of the suspension-loop adjunction (@sec-adjunctions) [@May99, p. 233].
+The transition map at stage $r$ is $\Omega^r$ applied to the unit $\Sigma^r X\to\Omega\Sigma(\Sigma^r X)$ of the suspension-loop @{term:def:adjunction} (@sec-adjunctions) [@May99, p. 233].
 :::
 
 ::: {.question #qst:stable-stem-from-qs title="Can the geometry of $QS^n$ compute a stable stem independently?"}

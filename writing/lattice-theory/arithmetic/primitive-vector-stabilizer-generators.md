@@ -55,7 +55,7 @@ In both cases $S_{\mathrm{bin}}(M)$ generates $\Orth(M)$.
 
 Scaling by $k$ does not change the isometry @{term:def:group/group}. In the square-discriminant case, @{term:def:saturation/primitive} integral @{term:def:isotropic-subspace/isotropic-vectors} exist, and extending one to a @{term:def:based-module} gives the displayed factorization. Gauss's lemma says that $y$ and $\ell$ are @{term:def:saturation/primitive} [irreducible]{.other-sense} linear polynomials. An integral automorphism must permute these two factors up to signs, and preservation of their product forces the same sign on both. The four systems therefore exhaust the @{term:def:group/group}; in particular it is finite.
 
-In the non-square case, $q_0$ is @{term:def:saturation/primitive}, as required by the cited Pell parametrization. Its proper @{term:def:endomorphism-monoid/automorphism-group} is infinite cyclic modulo $\pm\id$, and the cited proposition selects a generator by the least positive Pell second coordinate. Every automorphism of determinant $+1$ is taken care of by $-\id$ and $A(t,u)$. If $g$ has determinant $-1$, then $H=gJ$ has determinant $+1$ and $H^TB_0H=J^TB_0J$, so the cycle comparison finds an $H$. Conversely, such an $H$ gives $R^TB_0R=B_0$ for $R=HJ$, with $\det R=-1$. Thus the improper elements are either empty or the single coset $R\langle-\id,A(t,u)\rangle$. The cycle theorem applies because $\det B_0=-D$ is nonzero and not a square, and its tracked steps are integral unimodular transformations.
+In the non-square case, $q_0$ is @{term:def:saturation/primitive}, as required by the cited Pell parametrization. Its proper @{term:def:endomorphism-monoid/automorphism-group} is infinite cyclic modulo $\pm\id$, and the cited proposition selects a generator by the least positive Pell second coordinate. Every automorphism of determinant $+1$ is taken care of by $-\id$ and $A(t,u)$. If $g$ has determinant $-1$, then $H=gJ$ has determinant $+1$ and $H^TB_0H=J^TB_0J$, so the cycle [comparison]{.other-sense} finds an $H$. Conversely, such an $H$ gives $R^TB_0R=B_0$ for $R=HJ$, with $\det R=-1$. Thus the improper elements are either empty or the single coset $R\langle-\id,A(t,u)\rangle$. The cycle theorem applies because $\det B_0=-D$ is nonzero and not a square, and its tracked steps are integral unimodular transformations.
 :::
 
 ::: {.lemma #lem:li-margulis-generating-box title="The Li–Margulis generating box"}
@@ -70,7 +70,7 @@ is finite and generates $\Orth(M)$.
 
 ::: {.proof}
 
-Since $B$ is integral, @{term:def:form-axioms/symmetric} and @{term:def:polarization/nondegenerate}, Li–Margulis [@LM16b, Theorem 2] applies with $n=r$. It asserts precisely that this set generates. Their §1.7 states that the dimensional constants can be evaluated from the argument, and their appendix supplies the compact set needed for the one constant singled out there. Hence the bound can be evaluated algorithmically from $r$. The set is finite because it is contained in a finite matrix box, and the congruence test is exact. Neither isotropy nor an integral @{term:def:lattice-split/split-2} @{term:def:hyperbolic-plane} is a hypothesis of their theorem.
+Since $B$ is integral, @{term:def:form-axioms/symmetric} and @{term:def:polarization/nondegenerate}, Li–Margulis [@LM16b, Theorem 2] applies with $n=r$. It asserts precisely that this set generates. Their §1.7 states that the dimensional constants can be evaluated from the argument, and their appendix supplies the compact set needed for the one constant singled out there. Hence the bound can be evaluated algorithmically from $r$. The set is finite because it is contained in a finite matrix box, and the congruence test is [exact]{.other-sense}. Neither isotropy nor an integral @{term:def:lattice-split/split-2} @{term:def:hyperbolic-plane} is a hypothesis of their theorem.
 :::
 
 ::: {.theorem #thm:even-orthogonal-group-generators title="A computable finite generating family for every even orthogonal group"}
@@ -277,8 +277,8 @@ $p_{\mathrm{unscaled}}=d\,p_{\mathrm{scaled}}$.
 Their @{term:def:codomain-of-a-map/images} are $dP_v\subseteq K_v$ and $P_v$, respectively, and the scaled map is an @{term:def:isomorphism-of-objects/isomorphism} $\tilde P_v/\ZZ v\simeq P_v$.
 The @{term:def:index} identity @eq-isotropic-kernel-index gives $[K_v:dP_v]\mid d^{n-2}$.
 
-*The isomorphism.* By @lem:isotropic-kernel-rational the map $a\mapsto t(v,a)$ is injective on $K_{v,\QQ}$, hence on $P_v$.
-An element $t(v,a)$ with $a\in P_v$ is integral by the equivalence above and acts as $x\mapsto x-(\tilde a,x)v$ on $M_v$, hence trivially on $K_v$; so it lies in $U_v$.
+*The isomorphism.* By @lem:isotropic-kernel-rational the map $a\mapsto t(v,a)$ is @{term:def:injective-map/injective} on $K_{v,\QQ}$, hence on $P_v$.
+An element $t(v,a)$ with $a\in P_v$ is integral by the [equivalence]{.other-sense} above and acts as $x\mapsto x-(\tilde a,x)v$ on $M_v$, hence trivially on $K_v$; so it lies in $U_v$.
 Conversely an element of $U_v$ is $t(v,a)$ for a unique $a\in K_{v,\QQ}$ by @lem:isotropic-kernel-rational, and it is integral, so $a\in P_v$.
 Therefore $U_v=\{t(v,a)\mid a\in P_v\}\cong P_v$.
 
@@ -577,7 +577,7 @@ With the notation of @not:anisotropic-vector-stabilizer-data, the restriction
 $$
 \rho_v\colon\Stab_{\Orth(L)}(v)\too\Orth(M_v),\qquad g\longmapsto\restrictionof{g}{M_v},
 $$
-is injective with @{term:def:codomain-of-a-map/image} $G_{v,\mathrm{glue}}$, and its inverse sends $\psi$ to the unique isometry of $L$ acting as $\psi$ on $M_v$ and as the identity on $\QQ v$.
+is @{term:def:injective-map/injective} with @{term:def:codomain-of-a-map/image} $G_{v,\mathrm{glue}}$, and its inverse sends $\psi$ to the unique isometry of $L$ acting as $\psi$ on $M_v$ and as the identity on $\QQ v$.
 Moreover
 $$
 G_{v,\mathrm{glue}}=\rho_{M_v}^{-1}\qty{\Stab_{\Orth(A_{M_v})}(H_v)}
@@ -622,7 +622,7 @@ The last sentence is the argument of @thm:isotropic-stabilizer-generators.
 
 The family of @thm:even-orthogonal-group-generators generates the full @{term:def:group/group} $\Orth(M)$, without a discriminant-kernel or spinor-norm restriction. In the @{term:def:isotropic-subspace/isotropic} theorem, $U_v$ is the full unipotent @{term:def:kernel-cokernel} of @thm:isotropic-stabilizer-kernel, generated by the explicit @{term:def:based-module} of @cor:isotropic-kernel-basis; it is not only the subgroup with integral Eichler parameters in $K_v$, and by @eq-isotropic-kernel-growth it is strictly larger than that subgroup for some $L$ and $v$. The Schreier lifts need not form a Levi subgroup. The semidirect-product statement is used only under the separate hypothesis of @cor:isotropic-stabilizer-split. In the anisotropic theorem, the generators lie in exactly the discriminant-gluing preimage of @thm:anisotropic-stabilizer-image.
 
-For any finite representation of $\Orth(M)$, @lem:finite-image-schreier-transversal also gives generators for the preimage of a specified subgroup of its @{term:def:codomain-of-a-map/image}.
+For any finite @{term:def:permutation-representation/representation} of $\Orth(M)$, @lem:finite-image-schreier-transversal also gives generators for the preimage of a specified subgroup of its @{term:def:codomain-of-a-map/image}.
 :::
 
 ## Examples

@@ -141,7 +141,7 @@ s_vs_w=\begin{pmatrix}t-1&a\\-b&-1\end{pmatrix}.
 $$
 The product has determinant $1$ and trace $t-2$.
 
-If $t<4$, the Gram determinant of the span is $v^2w^2(1-t/4)>0$, so the span is @{term:def:definiteness/negative-definite}. Both @{term:def:reflection-in-a-vector/reflections} fix its @{term:def:orthogonal-complement/orthogonal-complement} pointwise. For $t=0$, one has $a=b=0$ and the product on the span is $-I$, of order $2$. For $t=1,2,3$, the [characteristic]{.other-sense} polynomials of the product are respectively $X^2+X+1$, $X^2+1$, and $X^2-X+1$. Each has distinct roots of unity of exact orders $3,4,6$, respectively, giving these orders on the span and hence on $L$.
+If $t<4$, the Gram determinant of the span is $v^2w^2(1-t/4)>0$, so the span is @{term:def:definiteness/negative-definite}. Both @{term:def:reflection-in-a-vector/reflections} fix its @{term:def:orthogonal-complement/orthogonal-complement} pointwise. For $t=0$, one has $a=b=0$ and the product on the span is $-I$, of order $2$. For $t=1,2,3$, the [characteristic]{.other-sense} polynomials of the product are respectively $X^2+X+1$, $X^2+1$, and $X^2-X+1$. Each has distinct roots of unity of [exact]{.other-sense} orders $3,4,6$, respectively, giving these orders on the span and hence on $L$.
 
 If $t=4$, the product on the span is a nonidentity unipotent matrix: its [characteristic]{.other-sense} polynomial is $(X-1)^2$ and $a,b\neq0$. Its order is infinite in @{term:def:characteristic-of-field/characteristic} zero. If $t>4$, the trace exceeds $2$ and the two real eigenvalues are reciprocal, one strictly greater than $1$, so the order is again infinite.
 

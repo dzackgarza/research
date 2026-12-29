@@ -133,7 +133,7 @@ The covering $F_{\En,2}\to F_{K3,\En}$ is finite of @{term:def:degree-of-finite-
 
 The four period-domain @{term:def:group/groups} are defined in @def:gamma-co-groups and compared in @rmk:gamma-co-stable and @prop:gamma-co-images.
 
-| @{term:def:group/group} | what defines it | source |
+| @{term:def:group/group} | what defines it | [source]{.other-sense} |
 | --- | --- | --- |
 | $\Gamma^{\mathrm{un}}_\Co = \Orth(T_\Co)$ | the moduli space of @{term:def:coble-surface/coble-surfaces} is an open subset of $\bD(N)/\Orth(N)$, $N = \generators{2}\oplus E(2) = T_\Co$ | [@DK13, (3.6), Prop. 3.2, p. 513] |
 | $\Gamma_\Co=\Orth^+(T_\Co)$ | integral anti-invariant monodromy of the universal K3 family over the unmarked cover stack $\mathcal K^{\mathrm{an}}$ | @thm:gamma-co-is-the-stack-monodromy, @def:gamma-co-groups(1) |

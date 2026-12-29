@@ -19,6 +19,6 @@ $$
 e\longmapsto2\widetilde f+\widetilde e+h,\qquad
 f\longmapsto\widetilde e
 $$
-and fixes $E_8(2)$. Both @{term:def:codomain-of-a-map/images} are @{term:def:isotropic-subspace/isotropic} and their pairing is two. Their coordinate matrix in the @{term:def:based-module} $(\widetilde e,\widetilde f,h)$ has a $2\times2$ minor equal to $-1$, so its @{term:def:codomain-of-a-map/image} is @{term:def:saturation/primitive}. Exchanging $e,f$ in the source and $\widetilde e,\widetilde f$ in the target gives the second presentation; this is the explicit intertwiner of @prop:nodal-embedding-forms [@CDL25, Definition 5.6.3, p. 561].
+and fixes $E_8(2)$. Both @{term:def:codomain-of-a-map/images} are @{term:def:isotropic-subspace/isotropic} and their pairing is two. Their coordinate matrix in the @{term:def:based-module} $(\widetilde e,\widetilde f,h)$ has a $2\times2$ minor equal to $-1$, so its @{term:def:codomain-of-a-map/image} is @{term:def:saturation/primitive}. Exchanging $e,f$ in the @{term:def:codomain-of-a-map/source} and $\widetilde e,\widetilde f$ in the @{term:def:codomain-of-a-map/target} gives the second presentation; this is the explicit intertwiner of @prop:nodal-embedding-forms [@CDL25, Definition 5.6.3, p. 561].
 
-For the corresponding nodal-surface, chosen-curve and polarized functors, the injectivity of the geometric @{term:def:cells/morphisms} and the equivalence of their stacks remain open (@qst:nodal-family-period-comparison).
+For the corresponding nodal-surface, chosen-curve and polarized functors, the injectivity of the geometric @{term:def:cells/morphisms} and the @{term:def:equivalence-of-objects} of their stacks remain open (@qst:nodal-family-period-comparison).

@@ -50,7 +50,7 @@ $$
 \nabla((a+ib)s)=da\otimes s+db\otimes J_Es+a\nabla s+b(1\otimes J_E)\nabla s
 =d_{\mathbb C}(a+ib)\otimes s+(a+ib)\nabla s.
 $$
-Conversely the complex Leibniz rule applied to the constant $i$ gives preservation of $J_E$. Both projections commute with multiplication by $i$ on the target, so projecting the complex Leibniz rule gives the Leibniz rules with $\partial$ and $\bar\partial$, respectively. If both projections are complex-linear, their sum [preserves]{.other-sense} $J_E$. This is the usual notion of a connection on a complex vector bundle [@Kob14, Section 1.1, equation (1.1.1)].
+Conversely the complex Leibniz rule applied to the constant $i$ gives preservation of $J_E$. Both projections commute with multiplication by $i$ on the @{term:def:codomain-of-a-map/target}, so projecting the complex Leibniz rule gives the Leibniz rules with $\partial$ and $\bar\partial$, respectively. If both projections are complex-linear, their sum [preserves]{.other-sense} $J_E$. This is the usual notion of a connection on a complex vector bundle [@Kob14, Section 1.1, equation (1.1.1)].
 
 A connection $\nabla$ is *compatible with the holomorphic structure on $E$* (@def:calculus-holomorphic-module) if it [preserves]{.other-sense} $J_E$ and
 $$

@@ -187,7 +187,7 @@ R_{E_2}-Q_{E_2,L_{23}}-R_{L_{23}}-Q_{E_3,L_{23}}-R_{E_3}-Q_{E_3,L_{34}}-R_{L_{34
 $$
 with short arms $Q_{E_2,L_{12}},Q_{E_2,L_{24}}$. In plane coordinates
 $$p_1=[1:0:0],\quad p_2=[0:1:0],\quad p_3=[0:0:1],\quad p_4=[1:1:1],$$
-let $\ell$ be $z=x+y$, joining $p=L_{13}\cap L_{24}$ and $q=L_{14}\cap L_{23}$. The @{term:def:strict-transform} of $\ell$ has class $H-e_p-e_q$ and is branched only at its two distinct transverse intersections with $L_{12},L_{34}$. Its inverse image $Z$ is a rational $(-2)$-curve meeting only $R_{L_{34}}$ among the displayed roots. This completes affine $D_{10}$. The resulting weighted divisor is $F$: this follows by substituting
+let $\ell$ be $z=x+y$, joining $p=L_{13}\cap L_{24}$ and $q=L_{14}\cap L_{23}$. The @{term:def:strict-transform} of $\ell$ has class $H-e_p-e_q$ and is branched only at its two distinct transverse intersections with $L_{12},L_{34}$. Its inverse image $Z$ is a rational $(-2)$-curve meeting only $R_{L_{34}}$ among the displayed roots. This [completes]{.other-sense} affine $D_{10}$. The resulting weighted divisor is $F$: this follows by substituting
 $$R_A=\tfrac12 f^*\qty{[A]-\sum_{b\in A\cap\operatorname{Sing}(C)}e_b},\qquad Q_{A,B}=f^*e_{A\cap B}.$$
 The multiplicities are two on the chain between the two forks, one on its four arms. The remaining class after subtracting the weighted ten roots from $F$ is exactly $f^*(H-e_p-e_q)=Z$. Thus this is an actual $I_6^*$ @{term:def:base-scheme/fibre}.
 

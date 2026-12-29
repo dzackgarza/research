@@ -283,7 +283,7 @@ The zero class is fixed, and by @prop:coble-q-fibers there are $528 - 1 = 527$ n
 
 Research: [research#860](https://github.com/dzackgarza/research/issues/860).
 
-Let $T=T_\Co$ and $\rho=\rho_{T_\Co}\colon\Orth(T)\to\Orth(q_T)$, with the finite target identified in @prop:coble-discriminant-group. For $G=\Orth(T)$ or $\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T)$, write $Q_G=\rho(G)$. For each conjugacy class $C$ in $Q_G$, determine
+Let $T=T_\Co$ and $\rho=\rho_{T_\Co}\colon\Orth(T)\to\Orth(q_T)$, with the finite @{term:def:codomain-of-a-map/target} identified in @prop:coble-discriminant-group. For $G=\Orth(T)$ or $\Gamma_{\Co,2}=R_{\gent}\cap\Orth^+(T)$, write $Q_G=\rho(G)$. For each conjugacy class $C$ in $Q_G$, determine
 $$
 m_G(C)=\min\{\operatorname{ord}(u):u\in G,\ \operatorname{ord}(u)<\infty,\ \rho(u)\in C\},
 $$
@@ -299,9 +299,9 @@ Surjectivity of $\rho$ neither ensures a finite-order preimage nor ensures one o
 
 Research: [research#860](https://github.com/dzackgarza/research/issues/860).
 
-For the degree-$2$ family of covers of @thm:coble-chamber-stack-presentations, let $H$ be a finite @{term:def:group/group} with a specified representation $a:H\to\Orth(T_\Co)$. Determine whether there exist a member $(S,\pi:X\to S,\iota,h)$, a compatible marking, and a homomorphism $H\to\operatorname{Aut}(X,\iota,\pi^*h)$ inducing $a$ on $T_\Co$. For faithful geometric actions, determine the possible @{term:def:kernel-cokernel} of the action on $T_\Co$ as well. Specify whether the action is on the cover or on the quotient surface.
+For the degree-$2$ family of covers of @thm:coble-chamber-stack-presentations, let $H$ be a finite @{term:def:group/group} with a specified @{term:def:permutation-representation/representation} $a:H\to\Orth(T_\Co)$. Determine whether there exist a member $(S,\pi:X\to S,\iota,h)$, a compatible marking, and a homomorphism $H\to\operatorname{Aut}(X,\iota,\pi^*h)$ inducing $a$ on $T_\Co$. For @{term:def:permutation-representation/faithful} geometric actions, determine the possible @{term:def:kernel-cokernel} of the action on $T_\Co$ as well. Specify whether the action is on the cover or on the quotient surface.
 
-The integral gluing must extend the action to the full K3 @{term:def:lattice/lattice} compatibly with the invariant-lattice action, the @{term:def:endomorphism-monoid/involution} and the @{term:def:numerical-polarization/polarization}. The @{term:def:hsd-period-domain/period} line must be invariant under the extended action and lie in the actual @{term:def:period-map/period} @{term:def:codomain-of-a-map/image}, and the extensions must preserve an actual Kähler chamber. These are separate requirements of the strong Torelli theorem used in @thm:gamma-co-is-the-stack-monodromy. A lift of an individual discriminant action of exact order is an [arithmetic]{.other-sense} input to this question, not sufficient for a Hodge-theoretic realization, and a faithful action on $X$ need not be faithful on $T_\Co$. [Even]{.other-sense} a collection of individual lifts need not define a homomorphism for a prescribed noncyclic @{term:def:group/group}.
+The integral gluing must extend the action to the full K3 @{term:def:lattice/lattice} compatibly with the invariant-lattice action, the @{term:def:endomorphism-monoid/involution} and the @{term:def:numerical-polarization/polarization}. The @{term:def:hsd-period-domain/period} line must be invariant under the extended action and lie in the actual @{term:def:period-map/period} @{term:def:codomain-of-a-map/image}, and the extensions must preserve an actual Kähler chamber. These are separate requirements of the strong Torelli theorem used in @thm:gamma-co-is-the-stack-monodromy. A lift of an individual discriminant action of [exact]{.other-sense} order is an [arithmetic]{.other-sense} input to this question, not sufficient for a Hodge-theoretic realization, and a @{term:def:permutation-representation/faithful} action on $X$ need not be @{term:def:permutation-representation/faithful} on $T_\Co$. [Even]{.other-sense} a collection of individual lifts need not define a homomorphism for a prescribed noncyclic @{term:def:group/group}.
 
 No reduction of @prob:component-classification or @prob:comparison-theorem to this finite-action classification is known.
 :::
@@ -359,7 +359,7 @@ the added term counting the $G$-orbits that are unions of exactly two $H$-orbits
 
 ::: {.proof}
 
-The target (@def:codomain-of-a-map) of $\chi$ is abelian, so $\chi$ is constant on conjugacy classes, conjugates of $\Stab_G(x)$ have the same @{term:def:codomain-of-a-map/image}, and "$\Stab_G(x)\subseteq H$" is a property of the @{term:def:group-orbit/orbit}.
+The @{term:def:codomain-of-a-map/target} of $\chi$ is abelian, so $\chi$ is constant on conjugacy classes, conjugates of $\Stab_G(x)$ have the same @{term:def:codomain-of-a-map/image}, and "$\Stab_G(x)\subseteq H$" is a property of the @{term:def:group-orbit/orbit}.
 
 Since $\chi$ is surjective, choose $\sigma\in G$ with $\chi(\sigma)=-1$; then $G = H\cup\sigma H$.
 Suppose first that $s\in\Stab_G(x)$ has $\chi(s)=-1$; then $\chi(\sigma s^{-1}) = (-1)(-1) = +1$, so $\sigma s^{-1}\in H$ and $\sigma x = (\sigma s^{-1})sx = (\sigma s^{-1})x\in Hx$, whence $Gx = Hx\cup H\sigma x = Hx$. Conversely if $Gx = Hx$ then $\sigma x\in Hx$, say $\sigma x = hx$ with $h\in H$, and $h^{-1}\sigma\in\Stab_G(x)$ has $\chi = (+1)(-1) = -1$.

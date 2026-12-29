@@ -17,7 +17,7 @@ For a @{term:def:form-axioms/symmetric} @{term:def:lattice/lattice} $L$, $O(L)$ 
 
 When nonempty, $\operatorname{Iso}(L,M)$ is an $(O(M),O(L))$-bitorsor: $O(M)$ acts on the left by postcomposition and $O(L)$ acts on the right by precomposition.
 
-::: {.definition #def:discriminant-rep title="Bilinear and quadratic discriminant representations" defines="$\bar\varphi$; bilinear discriminant representation; rho-l|$\rho_L$; widetilde-orth-l|$\widetilde\Orth(L)$; i-l|$I_L$; quadratic discriminant representation; rho-l-q|$\rho_{L,q}$; j-q|$j_q$; i-l-q|$I_{L,q}$; discriminant-representation|discriminant representation; discriminant kernel; discriminant representations"}
+::: {.definition #def:discriminant-rep title="Bilinear and quadratic discriminant representations" defines="$\bar\varphi$; bilinear discriminant representation; rho-l|$\rho_L$; widetilde-orth-l|$\widetilde\Orth(L)$; i-l|$I_L$; quadratic discriminant representation; rho-l-q|$\rho_{L,q}$; j-q|$j_q$; i-l-q|$I_{L,q}$; discriminant-representation|discriminant representation; discriminant kernel; discriminant representations; representation"}
 
 Let $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$ and $\varphi\in\Orth(L)$.
 Scalar extension gives $\varphi_\QQ\in\Orth(L_\QQ)$.
@@ -65,7 +65,7 @@ I_{L,q}
 \too
 1
 $$
-is exact.
+is @{term:def:exact-pair/exact}.
 :::
 
 ::: {.convention #conv:stable-subgroup title="Stable subgroups" defines="stable subgroup; widetilde-g|$\widetilde G$; stable subgroups; stable; initial-stable|Stable"}
@@ -178,7 +178,7 @@ N \arrow[r,"f^*"] \arrow[d,"b_N^\sharp"'] & M \arrow[d,"b_M^\sharp"] \\
 \end{tikzcd}
 
 commute.
-If $b_M$ is @{term:def:polarization/nondegenerate}, such an adjoint is unique when it exists.
+If $b_M$ is @{term:def:polarization/nondegenerate}, such an @{term:def:adjoint-morphism/adjoint} is unique when it exists.
 If $b_M$ is @{term:def:polarization/perfect}, it exists and equals $(b_M^\sharp)^{-1}\circ f^\vee\circ b_N^\sharp$.
 :::
 
@@ -220,7 +220,7 @@ If $M$ and $N$ have equal @{term:def:rank-of-free-module/rank} $n$, then $\det(A
 
 ::: {.proposition #prop:embedding-index title="The index of an embedding"}
 
-Let $f\colon L\to M$ be a @{term:def:cells/morphism} of $\mathbf{Lat}_{\bZ}$ with injective underlying module map, between @{term:def:lattice/lattices} of the same @{term:def:rank-of-free-module/rank} $n$.
+Let $f\colon L\to M$ be a @{term:def:cells/morphism} of $\mathbf{Lat}_{\bZ}$ with @{term:def:injective-map/injective} underlying module map, between @{term:def:lattice/lattices} of the same @{term:def:rank-of-free-module/rank} $n$.
 Then its @{term:def:kernel-cokernel/cokernel} sequence
 $$
 0\too L\xrightarrow{f}M\too Q_f\too0
@@ -254,7 +254,7 @@ O(L)\isoto\theset{A\in\operatorname{GL}_n(R)\st A^{\mathsf T}G_LA=G_L}.
 $$
 Changing the @{term:def:based-module} conjugates this subgroup.
 For a @{term:def:module-subcategories} torsion $\bZ$-module $A$, choose an invariant-factor decomposition $A\isoto\bigoplus_{i=1}^r\bZ/d_i\bZ$.
-An element of $\operatorname{End}_{\bZ\text{-}\mathbf{Mod}}(A)$ is represented by a matrix $(a_{ij})$ whose entry $a_{ij}$ represents a @{term:def:cells/morphism} $\bZ/d_j\bZ\to\bZ/d_i\bZ$, equivalently $d_j a_{ij}=0$ in $\bZ/d_i\bZ$; the automorphisms are the units of this endomorphism ring.
+An element of $\operatorname{End}_{\bZ\text{-}\mathbf{Mod}}(A)$ is [represented]{.other-sense} by a matrix $(a_{ij})$ whose entry $a_{ij}$ represents a @{term:def:cells/morphism} $\bZ/d_j\bZ\to\bZ/d_i\bZ$, equivalently $d_j a_{ij}=0$ in $\bZ/d_i\bZ$; the automorphisms are the units of this endomorphism ring.
 In the homocyclic case this gives
 $$
 \Aut\qty{(\bZ/d\bZ)^n}
@@ -359,7 +359,7 @@ Let $G,H$ be [nonsingular]{.other-sense} integral Hermitian Gram matrices of equ
 $$
 N=\max(b+2a+1,b+a+k).
 $$
-The @{term:def:codomain-of-a-map/image} modulo $I^k$ of the exact integral transporter is the projection of
+The @{term:def:codomain-of-a-map/image} modulo $I^k$ of the [exact]{.other-sense} integral transporter is the projection of
 $$
 \{P\in\operatorname{GL}_n(B/I^N):P^*GP=H\bmod I^N\}.
 $$
@@ -371,7 +371,7 @@ $$
 (1+Z)^*A(1+Z)-H=Z^*AZ
 =\sigma(t)tDA^{-1}D\in I^{2N-b-2a}\operatorname{Mat}_n(B).
 $$
-Iterating at error depths $N_{j+1}=2N_j-b-2a$ gives depths tending to infinity; the inverse bound remains $b$ because all matrices $P$ remain integral @{term:def:equivalence-of-categories/invertible}. Completeness gives the required limit, still @{term:def:equivalence-of-categories/invertible} modulo $I$. Conversely an exact transporter reduces to a solution at depth $N$. The [split]{.other-sense} case uses the same calculation componentwise.
+Iterating at error depths $N_{j+1}=2N_j-b-2a$ gives depths tending to infinity; the inverse bound remains $b$ because all matrices $P$ remain integral @{term:def:equivalence-of-categories/invertible}. Completeness gives the required limit, still @{term:def:equivalence-of-categories/invertible} modulo $I$. Conversely an [exact]{.other-sense} transporter reduces to a solution at depth $N$. The [split]{.other-sense} case uses the same calculation componentwise.
 :::
 
 The choice $t=1/2$ always exists. At an unramified field place the residue trace is surjective, so the trace of an integral element can be a unit; dividing by that trace gives $a=0$. The same bound holds at a nondyadic place, and at a [split]{.other-sense} place use $t=(1,0)$. Thus for a unimodular Gram matrix at these places every @{term:def:equivalence-of-categories/invertible} Gram solution lifts at its original positive depth.
@@ -413,7 +413,7 @@ X_{ij}\equiv G_i^{-1}(Y_{ji})^*H_j\pmod{I^{k+j-i}},
 $$
 using any integral lift of $Y_{ji}$; reject if the resulting block does not reduce to $U_{ij}$ modulo $I^k$. In the absence of rejection, put $D=X^*GX-H$.
 
-Then $U$ is the reduction of an exact integral transporter if and only if, for every block and every individual diagonal entry,
+Then $U$ is the reduction of an [exact]{.other-sense} integral transporter if and only if, for every block and every individual diagonal entry,
 $$
 D_{ij}\in I^{k+\max(i,j)}\operatorname{Mat}_{n_i,n_j}(B),
 \qquad
@@ -427,7 +427,7 @@ Define the order $\mathcal A$ of block matrices $Z$ with $Z_{ij}$ in $I^{\max(0,
 
 For any $l\geq0$, let $\mathcal M_l=H I^l\mathcal A=G I^l\mathcal A$. These equalities follow from the modular block bounds: $\mathcal M_l$ consists precisely of matrices with block $(i,j)$ in $I^{l+\max(i,j)}$. In particular it is [stable]{.other-sense} under [star]{.other-sense}. Multiplication on the right by $I^s\mathcal A$ or on the left by $(I^s\mathcal A)^*$ takes $\mathcal M_l$ into $\mathcal M_{l+s}$. The ideal $I^l\mathcal A$ is defined entrywise, so no choice of generator of $I$ enters these assertions.
 
-An exact transporter $P$ satisfies $P=G^{-1}(P^{-1})^*H$. Since $P^{-1}$ is integral, $P\in\mathcal A$ and the formula determines its upper blocks modulo $I^{k+j-i}$ from its [ordinary]{.other-sense} residue inverse. Thus reconstruction does not reject and $X-P\in I^k\mathcal A$. Conversely the reconstruction, whenever it does not reject, produces an element $X\in\mathcal A\cap\operatorname{GL}_n(B)$, since its upper blocks have the required @{term:def:lattice-divisibility/divisibility} and $X\bmod I=U\bmod I$ is @{term:def:equivalence-of-categories/invertible}.
+An [exact]{.other-sense} transporter $P$ satisfies $P=G^{-1}(P^{-1})^*H$. Since $P^{-1}$ is integral, $P\in\mathcal A$ and the formula determines its upper blocks modulo $I^{k+j-i}$ from its [ordinary]{.other-sense} residue inverse. Thus reconstruction does not reject and $X-P\in I^k\mathcal A$. Conversely the reconstruction, whenever it does not reject, produces an element $X\in\mathcal A\cap\operatorname{GL}_n(B)$, since its upper blocks have the required @{term:def:lattice-divisibility/divisibility} and $X\bmod I=U\bmod I$ is @{term:def:equivalence-of-categories/invertible}.
 
 Let $\mathcal W_l$ be the Hermitian elements of $\mathcal M_l$ with each individual diagonal entry in block $i$ belonging to $T_{l+i}$. The linear map
 $$
@@ -442,19 +442,19 @@ For sufficiency start with $D\in\mathcal W_k$ and solve $HZ+Z^*H=-D$ with $Z\in 
 $$
 DZ+Z^*D+Z^*(H+D)Z.
 $$
-This is Hermitian and belongs to $\mathcal M_{2k}$. Its individual diagonal entry in block $i$ lies in $K\cap I^{2k+i}\subseteq T_{2k-c+i}$, so the entire error belongs to $\mathcal W_{2k-c}$. Repeat at depths $k_{t+1}=2k_t-c$. Since $k>c$, the depths tend to infinity and every correction is in $I^k\mathcal A$. Completeness and the polynomial Gram equation give the exact integral transporter in the prescribed residue. Necessity and sufficiency for arbitrary choices of representatives also prove that the verdict is independent of those choices.
+This is Hermitian and belongs to $\mathcal M_{2k}$. Its individual diagonal entry in block $i$ lies in $K\cap I^{2k+i}\subseteq T_{2k-c+i}$, so the entire error belongs to $\mathcal W_{2k-c}$. Repeat at depths $k_{t+1}=2k_t-c$. Since $k>c$, the depths tend to infinity and every correction is in $I^k\mathcal A$. Completeness and the polynomial Gram equation give the [exact]{.other-sense} integral transporter in the prescribed residue. Necessity and sufficiency for arbitrary choices of representatives also prove that the verdict is independent of those choices.
 :::
 
 ::: {.corollary #cor:hermitian-arbitrary-depth-image title="Finite local images and discriminant actions"}
-To compute the full @{term:def:codomain-of-a-map/image} of the integral transporter at any depth $k\geq1$, use @thm:hermitian-direct-residue-lifting at depth $\max(k,c+1)$ and project the accepted [ordinary]{.other-sense} residues modulo $I^k$. In particular nonemptiness decides integral local isometry after comparison of the Jordan types. This computes a matrix @{term:def:codomain-of-a-map/image}, not merely the determinant @{term:def:group/group}. The construction remains valid for a transporter between different @{term:def:lattice/lattices}; matching scale multiplicities alone does not assert that such a transporter exists.
+To compute the full @{term:def:codomain-of-a-map/image} of the integral transporter at any depth $k\geq1$, use @thm:hermitian-direct-residue-lifting at depth $\max(k,c+1)$ and project the accepted [ordinary]{.other-sense} residues modulo $I^k$. In particular nonemptiness decides integral local isometry after [comparison]{.other-sense} of the Jordan types. This computes a matrix @{term:def:codomain-of-a-map/image}, not merely the determinant @{term:def:group/group}. The construction remains valid for a transporter between different @{term:def:lattice/lattices}; matching scale multiplicities alone does not assert that such a transporter exists.
 
-For $G=H$, choose $b$ with $I^b H^{-1}$ integral. Then $L^\#\subseteq I^{-b}L$, where $L^\#$ is the Hermitian @{term:def:metric-dual/dual-lattice}. At depth $k\geq\max(1,b)$, two exact automorphisms with the same [ordinary]{.other-sense} residue differ on $L^\#$ by a map into $L$, hence act identically on $L^\#/L$. The accepted residues therefore determine the full local @{term:def:codomain-of-a-map/image} on this quotient. For finite congruence markings on a global Hermitian @{term:def:lattice/lattice} one must still impose the simultaneous global determinant obstruction; local @{term:def:codomain-of-a-map/images} alone need not be the global @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:codomain-of-a-map/image}.
+For $G=H$, choose $b$ with $I^b H^{-1}$ integral. Then $L^\#\subseteq I^{-b}L$, where $L^\#$ is the Hermitian @{term:def:metric-dual/dual-lattice}. At depth $k\geq\max(1,b)$, two [exact]{.other-sense} automorphisms with the same [ordinary]{.other-sense} residue differ on $L^\#$ by a map into $L$, hence act identically on $L^\#/L$. The accepted residues therefore determine the full local @{term:def:codomain-of-a-map/image} on this quotient. For finite congruence markings on a global Hermitian @{term:def:lattice/lattice} one must still impose the simultaneous global determinant obstruction; local @{term:def:codomain-of-a-map/images} alone need not be the global @{term:def:hsd-arithmetic-subgroup/arithmetic} @{term:def:codomain-of-a-map/image}.
 :::
 
 ::: {.proof}
 Write $d=\max(k,c+1)$.
-For each exact transporter its reduction at $d$ passes the criterion of @thm:hermitian-direct-residue-lifting.
-Conversely that theorem lifts every accepted residue at $d$ to an exact transporter.
+For each [exact]{.other-sense} transporter its reduction at $d$ passes the criterion of @thm:hermitian-direct-residue-lifting.
+Conversely that theorem lifts every accepted residue at $d$ to an [exact]{.other-sense} transporter.
 Reduction from $d$ to $k$ therefore gives both inclusions in the claimed @{term:def:codomain-of-a-map/image}, [even]{.other-sense} when $k\leq c$.
 This argument uses both forms and never identifies their @{term:def:lattice/lattices} in advance.
 
@@ -482,28 +482,28 @@ For [split]{.other-sense} or unramified $E/K$ this is $q^{n^2}$ at every positiv
 :::
 
 ::: {.proof}
-Use the order and modules $\mathcal A$, $\mathcal M_l$, $\mathcal W_l$ from the proof of @thm:hermitian-direct-residue-lifting. The inverse reconstruction identity for an exact isometry implies
+Use the order and modules $\mathcal A$, $\mathcal M_l$, $\mathcal W_l$ from the proof of @thm:hermitian-direct-residue-lifting. The inverse reconstruction identity for an [exact]{.other-sense} isometry implies
 $$
 P_k=U(H)\cap(1+I^k\mathcal A)
 $$
 for every positive $k$: if its [ordinary]{.other-sense} residue is $1$, so is the residue of its inverse, which forces the additional upper-block @{term:def:lattice-divisibility/divisibility}. Conversely weighted congruence implies [ordinary]{.other-sense} congruence.
 
-The quotient of $1+I^k\mathcal A$ by $1+I^{k+1}\mathcal A$ is additive, identified with $I^k\mathcal A/I^{k+1}\mathcal A$, since $2k\geq k+1$. A class $Z$ in the latter quotient has an exact isometry representative $1+Z\bmod I^{k+1}\mathcal A$ precisely when the linear defect $HZ+Z^*H$ vanishes in $\mathcal W_k/\mathcal W_{k+1}$. For necessity expand around an exact isometry. For sufficiency the quadratic defect $Z^*HZ$ belongs to $\mathcal W_{2k-c}\subseteq\mathcal W_{k+1}$ by the trace inclusion and $k>c$; apply the correction argument at depth $k+1$ to $1+Z$. The @{term:def:kernel-cokernel} of the surjective linear defect map on these quotients therefore identifies with $P_k/P_{k+1}$.
+The quotient of $1+I^k\mathcal A$ by $1+I^{k+1}\mathcal A$ is additive, identified with $I^k\mathcal A/I^{k+1}\mathcal A$, since $2k\geq k+1$. A class $Z$ in the latter quotient has an [exact]{.other-sense} isometry representative $1+Z\bmod I^{k+1}\mathcal A$ precisely when the linear defect $HZ+Z^*H$ vanishes in $\mathcal W_k/\mathcal W_{k+1}$. For necessity expand around an [exact]{.other-sense} isometry. For sufficiency the quadratic defect $Z^*HZ$ belongs to $\mathcal W_{2k-c}\subseteq\mathcal W_{k+1}$ by the trace inclusion and $k>c$; apply the correction argument at depth $k+1$ to $1+Z$. The @{term:def:kernel-cokernel} of the surjective linear defect map on these quotients therefore identifies with $P_k/P_{k+1}$.
 
-The source has order $Q^{n^2}$. In the target each unordered pair of different individual coordinates contributes one copy of $B/I$, and each individual diagonal coordinate in block $i$ contributes $T_{k+i}/T_{k+i+1}$ of order $q^{\delta_i(k)}$, by @lem:hermitian-trace-ideal. Dividing gives the formula. When $e=1$ we have $d=0$, $Q=q^2$ and every $\delta_i(k)=1$. When $e=2$, $Q=q$ and $\delta_i(k)+\delta_i(k+1)=1$, giving the two-step formula.
+The @{term:def:codomain-of-a-map/source} has order $Q^{n^2}$. In the @{term:def:codomain-of-a-map/target} each unordered pair of different individual coordinates contributes one copy of $B/I$, and each individual diagonal coordinate in block $i$ contributes $T_{k+i}/T_{k+i+1}$ of order $q^{\delta_i(k)}$, by @lem:hermitian-trace-ideal. Dividing gives the formula. When $e=1$ we have $d=0$, $Q=q^2$ and every $\delta_i(k)=1$. When $e=2$, $Q=q$ and $\delta_i(k)+\delta_i(k+1)=1$, giving the two-step formula.
 :::
 
 ::: {.example #ex:hermitian-separated-jordan-scales title="Ramified dyadic congruence images at separated scales"}
 Take $E=\mathbb Q_2(\pi)$ with $\pi^2=-2$ and $H=\operatorname{diag}(1,2^m)$ for any $m\geq1$. The polynomial is Eisenstein, the [maximal]{.other-sense} order is $\mathbb Z_2[\pi]$, and its relative different is $(2\pi)=I^3$ (Kirschmer, Lemma 3.1). Thus $e=2$, $d=3$, $c=2$, with occupied scales $0,2m$. The successive indices at [odd]{.other-sense} $k\geq3$ and [even]{.other-sense} $k\geq4$ are respectively $8$ and $2$, and the two-step @{term:def:index} is $16$. For @{term:def:rank-of-free-module/rank} one with $H=[1]$ the corresponding one-step indices are $2$ and $1$. In an unramified quadratic rank-two example the one-step @{term:def:index} is $16$ at every positive depth over $\mathbb Q_2$.
 
-There is an independent finite calculation for this family using the unweighted cutoff @prop:hermitian-unweighted-lift. Put $\lambda=2^m$. Every exact isometry has the form
+There is an independent finite calculation for this family using the unweighted cutoff @prop:hermitian-unweighted-lift. Put $\lambda=2^m$. Every [exact]{.other-sense} isometry has the form
 $$
 P=\begin{pmatrix}a&-\lambda\sigma(z)u\\ z&\sigma(a)u\end{pmatrix},
 \quad a\sigma(a)+\lambda z\sigma(z)=1,\quad u\sigma(u)=1.
 $$
 Indeed $u=\det P$ has @{term:not:lattice-basic-invariants} one, and comparing the adjugate formula for $P^{-1}$ with $H^{-1}P^*H$ gives the second column. Conversely the two scalar [norm]{.other-sense} equations give $P^*HP=H$ directly.
 
-To enumerate the exact @{term:def:codomain-of-a-map/image} modulo $I^k$, take $N=\max(2m+5,2m+2+k)$, enumerate $a,z,u$ in $B/I^N$ satisfying these scalar equations modulo $I^N$, form $P$, and project modulo $I^k$. Every such matrix has unit determinant and satisfies the raw Gram equation modulo $I^N$, hence lifts by @prop:hermitian-unweighted-lift; every exact matrix occurs. This gives a distinct finite oracle for the direct criterion. Represent an element of $B/I^r$ by $a+b\pi$ with $0\leq a<2^{\lceil r/2\rceil}$ and $0\leq b<2^{\lfloor r/2\rfloor}$, multiplying by $\pi^2=-2$ and taking the @{term:not:lattice-basic-invariants} $a^2+2b^2$. For the direct test enumerate the [ordinary]{.other-sense} @{term:def:equivalence-of-categories/invertible} residues at depth $k$, reconstruct their upper block using the inverse, and check the weighted entry and trace ideals. Exact integer enumeration of the two sets, not just their cardinalities, gives the same @{term:def:codomain-of-a-map/images} for the following parameters:
+To enumerate the [exact]{.other-sense} @{term:def:codomain-of-a-map/image} modulo $I^k$, take $N=\max(2m+5,2m+2+k)$, enumerate $a,z,u$ in $B/I^N$ satisfying these scalar equations modulo $I^N$, form $P$, and project modulo $I^k$. Every such matrix has unit determinant and satisfies the raw Gram equation modulo $I^N$, hence lifts by @prop:hermitian-unweighted-lift; every [exact]{.other-sense} matrix occurs. This gives a distinct finite oracle for the direct criterion. Represent an element of $B/I^r$ by $a+b\pi$ with $0\leq a<2^{\lceil r/2\rceil}$ and $0\leq b<2^{\lfloor r/2\rfloor}$, multiplying by $\pi^2=-2$ and taking the @{term:not:lattice-basic-invariants} $a^2+2b^2$. For the direct test enumerate the [ordinary]{.other-sense} @{term:def:equivalence-of-categories/invertible} residues at depth $k$, reconstruct their upper block using the inverse, and check the weighted entry and trace ideals. [Exact]{.other-sense} integer enumeration of the two sets, not just their cardinalities, gives the same @{term:def:codomain-of-a-map/images} for the following parameters:
 
 | $m$ | Depth $3$ | Depth $4$ | Depth $5$ |
 | ---: | ---: | ---: | ---: |

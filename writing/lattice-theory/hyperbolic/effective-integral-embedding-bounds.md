@@ -24,13 +24,13 @@ Take square roots and use the integrality of $x_i$.
 
 This dual-norm estimate sharpens the bounded-region argument for @{term:def:definiteness/definite} forms in [@Cas78, Chapter 9, §1].
 
-For $m>0$ put $B=\max_j b_G(A_{jj})$. Every column of every embedding lies in $[-B,B]^n$, so the finite matrix box contains every embedding. Exact rational inversion and integer square root evaluate this bound. In the sheared form
+For $m>0$ put $B=\max_j b_G(A_{jj})$. Every column of every embedding lies in $[-B,B]^n$, so the finite matrix box contains every embedding. [Exact]{.other-sense} rational inversion and integer square root evaluate this bound. In the sheared form
 $$G=\begin{pmatrix}1&N\\N&N^2+1\end{pmatrix},\quad N>0,$$
-the vector $(-N,1)$ has square one and $b_G(1)=N$: a small bound after changing @{term:def:based-module} does not bound coordinates in the selected @{term:def:based-module}. For the zero source, the empty column family is the only candidate.
+the vector $(-N,1)$ has square one and $b_G(1)=N$: a small bound after changing @{term:def:based-module} does not bound coordinates in the selected @{term:def:based-module}. For the zero @{term:def:codomain-of-a-map/source}, the empty column family is the only candidate.
 
-The same inequality proves finiteness of a @{term:def:definiteness/definite} @{term:not:lattice-basic-invariants/norm-shell}. The nonzero minimum of a @{term:def:definiteness/positive-definite} integral form lies between one and the least diagonal Gram entry; the finite bound therefore allows exact minimization. For a @{term:def:definiteness/negative-definite} form, negating the corresponding positive minimum gives the nonzero square closest to zero.
+The same inequality proves finiteness of a @{term:def:definiteness/definite} @{term:not:lattice-basic-invariants/norm-shell}. The nonzero minimum of a @{term:def:definiteness/positive-definite} integral form lies between one and the least diagonal Gram entry; the finite bound therefore allows [exact]{.other-sense} minimization. For a @{term:def:definiteness/negative-definite} form, negating the corresponding positive minimum gives the nonzero square closest to zero.
 
-For $G=\qty{\begin{smallmatrix}2&1\\1&2\end{smallmatrix}}$, the square-two shell is $\{\pm e_1,\pm e_2,\pm(e_1-e_2)\}$. Thus $\operatorname{Emb}_{\bZ}(\langle2\rangle,L)$ has six elements. Requiring a positive first target coordinate keeps $e_1$ and $e_1-e_2$, exactly two. This condition depends on the selected @{term:def:based-module}, so the example uses a box containing every embedding. For
+For $G=\qty{\begin{smallmatrix}2&1\\1&2\end{smallmatrix}}$, the square-two shell is $\{\pm e_1,\pm e_2,\pm(e_1-e_2)\}$. Thus $\operatorname{Emb}_{\bZ}(\langle2\rangle,L)$ has six elements. Requiring a positive first @{term:def:codomain-of-a-map/target} coordinate keeps $e_1$ and $e_1-e_2$, exactly two. This condition depends on the selected @{term:def:based-module}, so the example uses a box containing every embedding. For
 $$G=2^{34}\begin{pmatrix}2&-1\\-1&2\end{pmatrix},\qquad a=2^{35},$$
 the shell is $\{\pm e_1,\pm e_2,\pm(e_1+e_2)\}$, the shell at $a=1$ is empty, and the positive minimum is $2^{35}$. Negating $G$ gives closest-to-zero nonzero square $-2^{35}$.
 
@@ -73,12 +73,12 @@ For an @{term:def:definiteness/indefinite} form of @{term:def:rank-of-free-modul
 
 The independent vectors generate a sublattice of @{term:def:index} $d\le L_n^n$ by Hadamard. If $d>1$, reduce a vector from a nonzero quotient coset to $w=\sum c_iv_i$ with $|c_i|\le1/2$. Replace a $v_j$ for which $c_j\ne0$ by $w$. The new @{term:def:index} is $|c_j|d\le d/2$, and the largest [length]{.other-sense} grows by at most a factor $n$. After at most $\log_2d$ replacements these vectors form a @{term:def:based-module}. Since $n\le2^n$, their [lengths]{.other-sense} are at most $L_nn^{\log_2d}\le L_nd^n\le L_n^{n^2+1}<R_n$. A column sign adjusts the determinant. In the normalized expression $G=D^{1/n}g^TJg$, each Gram coefficient at that @{term:def:group-orbit/orbit} point is bounded by $nR_n^2D^{1/n}\le I(n,D)$.
 
-For an @{term:def:definiteness/indefinite} binary @{term:def:orthogonal-complement/isotropic} form, complete a @{term:def:primitive-embedding/primitive} zero to a @{term:def:based-module} and reduce the other diagonal coefficient modulo twice the cross coefficient; its determinant is minus the cross coefficient squared, giving bound $D$. For an anisotropic binary form, choose a @{term:def:saturation/primitive} $v$ minimizing $|q(v)|=|a|>0$, complete it to a @{term:def:based-module} and shift the other vector until $|b|\le|a|/2$. Minimality gives $|c|\ge|a|$. Since $ac=b^2-D$, the inequalities force $ac<0$, $a^2\le D-b^2$ and $|c|\le D$. @{term:def:rank-of-free-module/initial-rank} one has coefficient of absolute value $D$.
+For an @{term:def:definiteness/indefinite} binary @{term:def:orthogonal-complement/isotropic} form, [complete]{.other-sense} a @{term:def:primitive-embedding/primitive} zero to a @{term:def:based-module} and reduce the other diagonal coefficient modulo twice the cross coefficient; its determinant is minus the cross coefficient squared, giving bound $D$. For an anisotropic binary form, choose a @{term:def:saturation/primitive} $v$ minimizing $|q(v)|=|a|>0$, [complete]{.other-sense} it to a @{term:def:based-module} and shift the other vector until $|b|\le|a|/2$. Minimality gives $|c|\ge|a|$. Since $ac=b^2-D$, the inequalities force $ac<0$, $a^2\le D-b^2$ and $|c|\le D$. @{term:def:rank-of-free-module/initial-rank} one has coefficient of absolute value $D$.
 :::
 
 The bound of @prop:integral-representative-bound controls the equivalent Gram matrix, rather than the change-of-basis matrix.
 
-The sharper Li–Margulis representation constant in (1) remains a separate computation. Their §8.5 reduces Theorem 4 to Theorem 1 and Lemma 20; @prop:integral-completion-bound evaluates the latter's completion step. Their §6 reduces Theorem 1 to Theorems 5 and 6 and Lemma 1. Numerical values for Theorem 5 still require its injectivity-radius and bump-function estimates and Lemma 3(2)'s matrix-coefficient estimate, for which the paper points to Shalom, Theorem 2.1, and Kontorovich–Oh, Proposition 3.2 [@LM16b].
+The sharper Li–Margulis [representation]{.other-sense} constant in (1) remains a separate computation. Their §8.5 reduces Theorem 4 to Theorem 1 and Lemma 20; @prop:integral-completion-bound evaluates the latter's completion step. Their §6 reduces Theorem 1 to Theorems 5 and 6 and Lemma 1. Numerical values for Theorem 5 still require its injectivity-radius and bump-function estimates and Lemma 3(2)'s matrix-coefficient estimate, for which the paper points to Shalom, Theorem 2.1, and Kontorovich–Oh, Proposition 3.2 [@LM16b].
 
 ::: {.proposition #prop:integral-completion-bound title="Completion preserving prescribed columns"}
 
@@ -94,7 +94,7 @@ It is unimodular exactly when $\tau(\bZ^m)$ is @{term:def:primitive-embedding/pr
 
 ::: {.proof}
 
-Hermite normal form completes $\tau$ to $\gamma_0$ with determinant of absolute value $d$. Cauchy–Binet shows $d\mid\det A$, so $d\le a$. Write
+Hermite normal form [completes]{.other-sense} $\tau$ to $\gamma_0$ with determinant of absolute value $d$. Cauchy–Binet shows $d\mid\det A$, so $d\le a$. Write
 $$\gamma_0^TG\gamma_0=
 \begin{pmatrix}A&c^T\\c&C_0\end{pmatrix},\qquad
 E=C_0-cA^{-1}c^T,\qquad \lambda=\det A.$$
@@ -111,7 +111,7 @@ For $m=0<n$, use $B(n,D)$ and a unimodular completion. The example $\tau=(2,0)^T
 
 ### An evaluated equivalence bound {#sec-calderon-equivalence-bound}
 
-Calderón's equivalence estimate [@Cal23, Theorem 5.1 and Appendix F] contains a spherical-function constant and a quotient-volume factor. The following explicit majorants use his Haar normalization:
+Calderón's [equivalence]{.other-sense} estimate [@Cal23, Theorem 5.1 and Appendix F] contains a spherical-function constant and a quotient-volume factor. The following explicit majorants use his Haar normalization:
 $$\mathcal D_1\le9,\qquad \mathcal D\le15,\qquad
 \operatorname{vol}X^1_{n,\infty}\le2^{2n^3+1}\quad(n\ge3). \tag{3}$$
 For the first, his Appendix A integral becomes
@@ -165,18 +165,18 @@ The @{term:def:codomain-of-a-map/image} of $X$ need not be @{term:def:primitive-
 
 ::: {.proof}
 
-Complete $X$ to $\gamma$ as in @prop:integral-completion-bound; for $m=n$ take $\gamma=X$. Put $H=\gamma^TG\gamma$, $d=|\det\gamma|\le a$, and $P=\gamma^{-1}\bZ^n$. The @{term:def:lattice/lattice} $dP$ has a column Hermite @{term:def:based-module} $B$ with entries at most $d$; $\beta=B/d$ is a @{term:def:based-module} of $P$ with $\|\beta\|_\infty\le1$ and $\beta^{-1}$ integral with entries bounded by $d(n-1)!$. Since $V=\gamma\beta$ is unimodular,
+[Complete]{.other-sense} $X$ to $\gamma$ as in @prop:integral-completion-bound; for $m=n$ take $\gamma=X$. Put $H=\gamma^TG\gamma$, $d=|\det\gamma|\le a$, and $P=\gamma^{-1}\bZ^n$. The @{term:def:lattice/lattice} $dP$ has a column Hermite @{term:def:based-module} $B$ with entries at most $d$; $\beta=B/d$ is a @{term:def:based-module} of $P$ with $\|\beta\|_\infty\le1$ and $\beta^{-1}$ integral with entries bounded by $d(n-1)!$. Since $V=\gamma\beta$ is unimodular,
 $$J=\beta^TH\beta=V^TGV,\qquad \|J\|_\infty\le n^2C.$$
 Choose $U$ from @prop:calderon-equivalence-bound with $U^TGU=J$. If $E$ selects the first $m$ columns, $X'=U\beta^{-1}E$ is integral, has Gram matrix $A$, and obeys (5). Moreover $g=UV^{-1}\in O(G,\bZ)$ and $gX=X'$.
 :::
 
-The bound (5) gives a finite box, whose size need not be polynomial in the input bit [length]{.other-sense}. For $A=H^{\oplus r}$ it gives a complete integral hyperbolic-summand decision when combined with @prop:hyperbolic-summand-splits.
+The bound (5) gives a finite box, whose size need not be polynomial in the input bit [length]{.other-sense}. For $A=H^{\oplus r}$ it gives a [complete]{.other-sense} integral hyperbolic-summand decision when combined with @prop:hyperbolic-summand-splits.
 
 ## Binary indefinite targets {#sec-binary-indefinite-embedding-bounds}
 
 ::: {.proposition #prop:split-binary-all-embedding-bound title="All embeddings in a split binary target"}
 
-Let $G=\qty{\begin{smallmatrix}a&b\\b&c\end{smallmatrix}}$ be integral, @{term:def:definiteness/indefinite} and @{term:def:polarization/nondegenerate}, with $b^2-ac=s^2$ for an integer $s>0$. Let $A$ be a @{term:def:polarization/nondegenerate} integral source (@def:globular-boundary) of @{term:def:rank-of-free-module/rank} one or two and $H_A=\max_{ij}|A_{ij}|$. Every integral $X$ with $X^TGX=A$ has entries bounded by $H_A$ when $a=c=0$, and by $2H_A\max(|a|,|b|,s)$ when $a\ne0$. If $a=0\ne c$, interchange target (@def:codomain-of-a-map) coordinates first.
+Let $G=\qty{\begin{smallmatrix}a&b\\b&c\end{smallmatrix}}$ be integral, @{term:def:definiteness/indefinite} and @{term:def:polarization/nondegenerate}, with $b^2-ac=s^2$ for an integer $s>0$. Let $A$ be a @{term:def:polarization/nondegenerate} integral @{term:def:codomain-of-a-map/source} of @{term:def:rank-of-free-module/rank} one or two and $H_A=\max_{ij}|A_{ij}|$. Every integral $X$ with $X^TGX=A$ has entries bounded by $H_A$ when $a=c=0$, and by $2H_A\max(|a|,|b|,s)$ when $a\ne0$. If $a=0\ne c$, interchange @{term:def:codomain-of-a-map/target} coordinates first.
 :::
 
 ::: {.proof}
@@ -189,9 +189,9 @@ x_i=((b+s)v_i-(b-s)u_i)/(2as).$$
 These give the stated bound. If $a=c=0$, use $2bx_iy_i=A_{ii}$ and $b(x_iy_j+y_ix_j)=A_{ij}$ in the same way.
 :::
 
-The source must be @{term:def:polarization/nondegenerate}: multiples of an @{term:def:isotropic-subspace/isotropic-vector} in $U$ make its zero-norm @{term:def:injective-map/fibre} unbounded. This binary bound contains every embedding, so a finite box also settles arbitrary decidable filters.
+The @{term:def:codomain-of-a-map/source} must be @{term:def:polarization/nondegenerate}: multiples of an @{term:def:isotropic-subspace/isotropic-vector} in $U$ make its zero-norm @{term:def:injective-map/fibre} unbounded. This binary bound contains every embedding, so a finite box also settles arbitrary decidable filters.
 
-For $U(4)\to U$, the @{term:def:codomain-of-a-map/images} $e\mapsto4e$, $f\mapsto f$ give a nonprimitive embedding inside the box. The same factor equations apply after a shear of the target @{term:def:based-module}, [even]{.other-sense} when its displayed diagonal entries become large; the bound uses those displayed entries.
+For $U(4)\to U$, the @{term:def:codomain-of-a-map/images} $e\mapsto4e$, $f\mapsto f$ give a nonprimitive embedding inside the box. The same factor equations apply after a shear of the @{term:def:codomain-of-a-map/target} @{term:def:based-module}, [even]{.other-sense} when its displayed diagonal entries become large; the bound uses those displayed entries.
 
 ::: {.proposition #prop:nonsplit-binary-orbit-bound title="A norm-orbit bound in an anisotropic binary target"}
 
@@ -208,7 +208,7 @@ Since the determinants and $\alpha$ are nonzero integers, $|t|\le|\det A|$ and $
 
 The finite norm-orbit transversal can be computed by binary quadratic-form methods such as PARI's [qfbsolve](https://pari.math.u-bordeaux.fr/dochtml/html/Quadratic_number_fields_and_binary_quadratic_forms.html#qfbsolve), including imprimitive solutions. The theorem concerns @{term:def:group-orbit/orbit} representatives, so a coordinate filter changed by an isometry needs another argument.
 
-In $\langle1,-2\rangle$, the vectors $(1,0)$, $(0,1)$ and $(2,0)$ have squares $1,-2,4$. Square $3$ is impossible: modulo $8$, an [even]{.other-sense} second coordinate would require $x^2\equiv3$, and an [odd]{.other-sense} one would require $x^2\equiv5$. The identity is a rank-two embedding, while $U$ cannot embed because this target is anisotropic over $\bQ$.
+In $\langle1,-2\rangle$, the vectors $(1,0)$, $(0,1)$ and $(2,0)$ have squares $1,-2,4$. Square $3$ is impossible: modulo $8$, an [even]{.other-sense} second coordinate would require $x^2\equiv3$, and an [odd]{.other-sense} one would require $x^2\equiv5$. The identity is a rank-two embedding, while $U$ cannot embed because this @{term:def:codomain-of-a-map/target} is anisotropic over $\bQ$.
 
 ## Conditions on embeddings {#sec-constrained-embedding-bounds}
 
@@ -224,4 +224,4 @@ An embedding satisfying $P$ moves into the box by a @{term:def:codomain-of-a-map
 
 Primitivity is invariant: postcomposition by $g$ identifies the quotient modules $L/j(T)$ and $L/(g\circ j)(T)$. For $U(2)\to U$, the map $e\mapsto2e$, $f\mapsto f$ is an embedding of @{term:def:index} two. Every embedding has @{term:def:index} two because $(\det j)^2=\det U(2)/\det U=4$; hence the embedding space is nonempty but its @{term:def:saturation/primitive} subspace is empty. A fixed-coordinate sign condition need not be invariant under $O(L,\bZ)$. Its emptiness does not follow from an @{term:def:group-orbit/orbit} box.
 
-An alternative finite procedure enumerates bounded Gram matrices for complements of @{term:def:rank-of-free-module/ranks} $n-2r$, determinant $(-1)^r\det G$, and @{term:def:signature} $(p-r,q-r)$, then tests integral equivalence to $H^{\oplus r}\oplus K$. An isometry $H^{\oplus r}\oplus K\to G$ restricts to the required embedding. Rank-one complements are fixed by their determinant and @{term:def:rank-of-free-module/rank} zero is empty.
+An alternative finite procedure enumerates bounded Gram matrices for complements of @{term:def:rank-of-free-module/ranks} $n-2r$, determinant $(-1)^r\det G$, and @{term:def:signature} $(p-r,q-r)$, then tests integral [equivalence]{.other-sense} to $H^{\oplus r}\oplus K$. An isometry $H^{\oplus r}\oplus K\to G$ restricts to the required embedding. Rank-one complements are fixed by their determinant and @{term:def:rank-of-free-module/rank} zero is empty.

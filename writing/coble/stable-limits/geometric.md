@@ -15,7 +15,7 @@ If $S$ is @{term:def:terminal-coble-k3-type}, then $\abs{-2K_S}$ consists of a s
 
 ::: {.proof}
 Choose a smooth member $C$ by @def:terminal-coble-k3-type.
-Adjunction gives the sequence
+@{term:not:divisor-adjunction/initial-adjunction} gives the sequence
 $$
 0\longrightarrow\omega_S\longrightarrow\OO_S(-K_S)
 \longrightarrow\omega_C\longrightarrow0.
@@ -23,7 +23,7 @@ $$
 The middle sheaf has no sections and $H^1(S,\omega_S)=0$ by rationality and duality, so $H^0(C,\omega_C)=0$.
 Each connected component $C_i$ is therefore a smooth curve of genus zero.
 Disjointness and $C\sim-2K_S$ give $K_S\cdot C_i=-C_i^2/2$.
-Adjunction on $C_i$ now gives $C_i^2=-4$.
+@{term:not:divisor-adjunction/initial-adjunction} on $C_i$ now gives $C_i^2=-4$.
 Every member of the same system has negative intersection with each $C_i$, hence contains all of $C$.
 The residual effective divisor is linearly trivial and must vanish.
 :::
@@ -45,7 +45,7 @@ Each @{term:def:coble-boundary-component/boundary-component} of a @{term:def:cob
 :::
 
 ::: {.proof}
-In the adjunction sequence of @lem:coble-boundary-unique the space $H^0(C,\omega_C)$ vanishes.
+In the @{term:not:divisor-adjunction/adjunction} sequence of @lem:coble-boundary-unique the space $H^0(C,\omega_C)$ vanishes.
 By @lem:coble-boundary-disjoint each smooth component is open and @{term:def:closed-subset/closed} in $C$.
 Its [regular]{.other-sense} differentials therefore vanish too.
 Over the @{term:def:algebraically-closed-field/algebraically-closed} ground field this smooth @{term:def:projective-variety/projective} curve of genus zero is rational.
@@ -120,13 +120,13 @@ The higher direct [images]{.other-sense} vanish by formal functions [@stacks-020
 Indeed the restriction to each $R_i$ is an extension of $T_{R_i}$ by $\OO_{R_i}$, and the successive [twists]{.other-sense} on the thickenings are by $\OO_{\PP^1}(2a)$ with $a\geq0$.
 All have vanishing first cohomology.
 Serre duality now identifies $H^2(Y,\Theta_Y)^*$ with $H^0(X_0,\Omega^1_{X_0}(\log R))$.
-There are no [regular]{.other-sense} one-forms on a @{term:def:k3-surface/k3-surface}, and the residue connecting map is injective since the classes of $R_i$ restrict with matrix $-2I$ on the curves.
+There are no [regular]{.other-sense} one-forms on a @{term:def:k3-surface/k3-surface}, and the residue connecting map is @{term:def:injective-map/injective} since the classes of $R_i$ restrict with matrix $-2I$ on the curves.
 Thus the obstruction @{term:def:group/group} vanishes.
 
 The local-to-global Ext sequence for these hypersurface singularities consequently maps first-order deformations onto all the local smoothing parameters and has vanishing second Ext @{term:def:group/group} (see [@stacks-08UZ]).
-Taking invariants is exact and all the local parameters are invariant.
+Taking invariants is @{term:def:exact-pair/exact} and all the local parameters are invariant.
 The equivariant smoothing is @{term:def:projective-variety/projective}: an invariant @{term:def:ample-line-bundle} bundle, obtained by tensoring one with its translate, extends since $H^2(Y,\OO_Y)^{\tau_0}=0$ by the negative action on the two-form.
-Formal existence for the polarized deformation gives an algebraic family over a complete trait.
+Formal existence for the polarized deformation gives an algebraic family over a [complete]{.other-sense} trait.
 The general @{term:def:base-scheme/fibre} is smooth with irregularity zero and trivial @{term:def:canonical-bundle} by semicontinuity and invariance of $\chi(\OO)$, since a nonzero [canonical]{.other-sense} section has @{term:def:degree-line-bundle-curve/degree} zero against the relative @{term:def:ample-line-bundle} bundle.
 The local equations and properness exclude fixed points on that @{term:def:base-scheme/fibre}.
 Resolving the central @{term:def:base-scheme/fibre} equivariantly recovers $(X_0,\tau_0)$, which is the resolved limit in [@Dol17, §5.1].
@@ -174,7 +174,7 @@ The ramification divisor $R_Z\in\abs{\mathcal{M}}$ of $\rho$ is @{term:def:ample
 
 ::: {.proof}
 Replacing $\mcl_Z$ by its [canonical]{.other-sense} [twist]{.other-sense} leaves $\mathcal M$ unchanged, and its square as a numerical class is $4\cdot2=8$.
-The general and special models of [@AEGS25, §§2.1 and 2.2] realize the complete system as the map to the quartic quotient, with the two singularity configurations indicated.
+The general and special models of [@AEGS25, §§2.1 and 2.2] realize the [complete]{.other-sense} system as the map to the quartic quotient, with the two singularity configurations indicated.
 Its @{term:def:pullback-of-divisor/pullback} of a hyperplane is @{term:def:ample-line-bundle}, so it contracts no curves and its @{term:def:degree-line-bundle-curve/degree} is $8/4=2$.
 The branch construction identifies the ramification with a member of the doubled system, hence with an @{term:def:ample-line-bundle} divisor.
 Since the @{term:def:ade-surfaces} is klt and this divisor is Cartier, a log resolution gives a positive log @{term:def:mmp-singularities/canonical} threshold.

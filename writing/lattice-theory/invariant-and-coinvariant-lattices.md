@@ -3,7 +3,7 @@
 ::: {.definition #def:invariant_coinvariant_lattices title="Invariants and coinvariants of integral group actions" defines="$\epsilon_G$; augmentation-ideal-j-g|augmentation ideal $J_G$; invariant lattice; l-g|$L^G$; geometric coinvariant lattice; l-g-2|$L_G$; translation submodule; i-g-l|$I_G L$; module coinvariants; l-g-mod|$L_G^{\mathrm{mod}}$; invariant-lattices|invariant lattices"}
 Let $L\in\mathbf{Lat}_{\bZ}^{\mathrm{nd}}$ and let $\rho\colon G\too\Orth(L)$ be an action of a finite @{term:def:group/group}. The homomorphism $\rho$ makes $L$ a left module over the integral @{term:def:group/group} ring $\bZ[G]$, with augmentation $\epsilon_G\colon\bZ[G]\too\bZ$ and augmentation ideal $J_G\definedas\ker(\epsilon_G)$.
 
-The @{term:def:invariant_coinvariant_lattices/invariant-lattice} is the sublattice $L^G\isoto\Hom_{\bZ[G]}(\bZ,L)\injects L$, where the inclusion is evaluation $\varphi\mapsto\varphi(1)$ and $\bZ$ carries the trivial action. Its @{term:def:invariant_coinvariant_lattices/geometric-coinvariant-lattice} is $L_G\definedas(L^G)^{\perp_L}$, the @{term:def:orthogonal-complement/orthogonal-complement} of @def:orthogonal-complement.
+The @{term:def:invariant_coinvariant_lattices/invariant-lattice} is the sublattice $L^G\isoto\Hom_{\bZ[G]}(\bZ,L)\injects L$, where the inclusion is @{term:def:dualizable-object/evaluation} $\varphi\mapsto\varphi(1)$ and $\bZ$ carries the trivial action. Its @{term:def:invariant_coinvariant_lattices/geometric-coinvariant-lattice} is $L_G\definedas(L^G)^{\perp_L}$, the @{term:def:orthogonal-complement/orthogonal-complement} of @def:orthogonal-complement.
 
 The @{term:def:invariant_coinvariant_lattices/translation-submodule} is $I_G L\definedas J_G L\injects L$, the @{term:def:codomain-of-a-map/image} of the group-ring multiplication $J_G\tensor_{\bZ[G]}L\too L$. The @{term:def:invariant_coinvariant_lattices/module-coinvariants} are $L_G^{\mathrm{mod}}\definedas\bZ\tensor_{\bZ[G]}L$, with their defining @{term:def:kernel-cokernel/cokernel} sequence in $\bZ\text{-}\mathbf{Mod}$
 $$
@@ -20,14 +20,14 @@ L_G=\ker(\nu_G)=\Sat_L(I_G L),
 \qquad
 nL_G\subseteq I_G L\subseteq L_G.
 $$
-Both $L^G$ and $L_G$ are @{term:def:primitive-embedding/primitive} and @{term:def:polarization/nondegenerate}. Writing $\kappa_G\colon I_G L\injects L_G$, the @{term:not:lattice-basic-invariants} induces the complete @{term:def:exact-complex/exact} sequence in $\bZ\text{-}\mathbf{Mod}$
+Both $L^G$ and $L_G$ are @{term:def:primitive-embedding/primitive} and @{term:def:polarization/nondegenerate}. Writing $\kappa_G\colon I_G L\injects L_G$, the @{term:not:lattice-basic-invariants} induces the [complete]{.other-sense} @{term:def:exact-complex/exact} sequence in $\bZ\text{-}\mathbf{Mod}$
 $$
 0\too\coker(\kappa_G)\too L_G^{\mathrm{mod}}
 \xrightarrow{\bar\nu_G}L^G
 \twoheadrightarrow\coker(\nu_G)\too0.
 $$ {#eq-integral-coinvariant-norm}
 
-The orthogonal-sum @{term:def:cells/morphism} $j_G\colon L^G\perp L_G\injects L$ has the module-component exact sequence
+The orthogonal-sum @{term:def:cells/morphism} $j_G\colon L^G\perp L_G\injects L$ has the module-component @{term:def:exact-pair}
 $$
 0\too L^G\oplus L_G
 \xrightarrow{U_{\mathrm{mod}}(j_G)}L
@@ -54,7 +54,7 @@ Let the @{term:def:group/group} $G=\{1,\sigma\}$ act on the rank-one @{term:def:
 :::
 
 ::: {.proposition #prop:group-augmentation-exact title="Derived augmentation sequences"}
-The augmentation sequence $0\too J_G\too\bZ[G]\xrightarrow{\epsilon_G}\bZ\too0$ is @{term:def:exact-complex/exact} as a sequence of both left and right $\bZ[G]$-modules. It gives the complete exact sequences in $\bZ\text{-}\mathbf{Mod}$
+The augmentation sequence $0\too J_G\too\bZ[G]\xrightarrow{\epsilon_G}\bZ\too0$ is @{term:def:exact-complex/exact} as a sequence of both left and right $\bZ[G]$-modules. It gives the [complete]{.other-sense} @{term:def:exact-pair/exact-sequences} in $\bZ\text{-}\mathbf{Mod}$
 $$
 0\too\operatorname{Tor}_1^{\bZ[G]}(\bZ,L)
 \too J_G\tensor_{\bZ[G]}L\xrightarrow{\mu_G}L
@@ -91,7 +91,7 @@ In particular the ideal $(n)$ is contained in the annihilators over $\bZ$ of all
 :::
 
 ::: {.proof}
-The first two modules are the @{term:def:kernel-cokernel} and @{term:def:kernel-cokernel/cokernel} of the @{term:not:lattice-basic-invariants} on @{term:def:invariant_coinvariant_lattices/module-coinvariants}. The surjection $L\too\nu_G(L)/nL^G$ has @{term:def:kernel-cokernel} $L^G+L_G$: if $\nu_G(x)=ns$, then $x-s\in\ker\nu_G=L_G$, and the converse is immediate. This gives the @{term:def:isomorphism-of-objects/isomorphism} with $C_G$. The inclusions $nL^G\subseteq\nu_G(L)\subseteq L^G$ yield the remaining exact sequence and annihilator containments.
+The first two modules are the @{term:def:kernel-cokernel} and @{term:def:kernel-cokernel/cokernel} of the @{term:not:lattice-basic-invariants} on @{term:def:invariant_coinvariant_lattices/module-coinvariants}. The surjection $L\too\nu_G(L)/nL^G$ has @{term:def:kernel-cokernel} $L^G+L_G$: if $\nu_G(x)=ns$, then $x-s\in\ker\nu_G=L_G$, and the converse is immediate. This gives the @{term:def:isomorphism-of-objects/isomorphism} with $C_G$. The inclusions $nL^G\subseteq\nu_G(L)\subseteq L^G$ yield the remaining @{term:def:exact-pair} and annihilator containments.
 :::
 
 ## Integral isotypic sublattices {#sec-integral-isotypic-sublattices}
@@ -122,7 +122,7 @@ Thus @{term:def:invariant_coinvariant_lattices/invariant-lattices} are trivial i
 :::
 
 ::: {.proof}
-The integral @{term:def:group/group} ring is an order in the semisimple rational algebra $\bQ[G]$, so $\Delta_G$ is @{term:def:injective-map/injective} with finite @{term:def:kernel-cokernel/cokernel}. Let $d>0$ annihilate this @{term:def:kernel-cokernel/cokernel}. For each $\mathfrak p$, choose $a_{\mathfrak p}\in\bZ[G]$ mapping to $d$ in its factor and zero in all others. Since $\Delta_G$ is injective, $\sum_{\mathfrak p}a_{\mathfrak p}=d$ and $\mathfrak p\,a_{\mathfrak p}=0$. Consequently $a_{\mathfrak p}L\subseteq L_{\mathfrak p}$ and $dL\subseteq\sum L_{\mathfrak p}$, proving finite @{term:def:index} and the annihilator containment. Each $L_{\mathfrak p}$ is @{term:def:saturation/saturated} as an intersection of @{term:def:kernel-cokernel/kernels} on the @{term:def:torsion-free-module} (@def:free-module) $L$.
+The integral @{term:def:group/group} ring is an order in the semisimple rational algebra $\bQ[G]$, so $\Delta_G$ is @{term:def:injective-map/injective} with finite @{term:def:kernel-cokernel/cokernel}. Let $d>0$ annihilate this @{term:def:kernel-cokernel/cokernel}. For each $\mathfrak p$, choose $a_{\mathfrak p}\in\bZ[G]$ mapping to $d$ in its factor and zero in all others. Since $\Delta_G$ is @{term:def:injective-map/injective}, $\sum_{\mathfrak p}a_{\mathfrak p}=d$ and $\mathfrak p\,a_{\mathfrak p}=0$. Consequently $a_{\mathfrak p}L\subseteq L_{\mathfrak p}$ and $dL\subseteq\sum L_{\mathfrak p}$, proving finite @{term:def:index} and the annihilator containment. Each $L_{\mathfrak p}$ is @{term:def:saturation/saturated} as an intersection of @{term:def:kernel-cokernel/kernels} on the @{term:def:torsion-free-module} (@def:free-module) $L$.
 
 Every simple rational $G$-module admits a $G$-invariant positive-definite rational @{term:def:form-axioms} and hence is self-dual. Thus the group-ring @{term:def:endomorphism-monoid/involution} $g\mapsto g^{-1}$ fixes each [minimal]{.other-sense} prime, making $a_{\mathfrak p}$ self-adjoint. For $x\in L_{\mathfrak p}$ and $y\in L_{\mathfrak q}$ with $\mathfrak p\ne\mathfrak q$, $a_{\mathfrak p}x=dx$ while $a_{\mathfrak p}y=0$, so $d\beta_L(x,y)=\beta_L(x,a_{\mathfrak p}y)=0$. This gives orthogonality; nondegeneracy follows because the components span $L_\bQ$.
 

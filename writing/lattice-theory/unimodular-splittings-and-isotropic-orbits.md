@@ -13,7 +13,7 @@ They give an @{term:def:lattice-split} when this map is an isometry $S\perp T\si
 
 ::: {.proposition #prop:unimodular-splits title="Unimodular sublattices and their two orthogonal complements"}
 
-Let $R$ be a Dedekind [domain]{.other-sense} and $\iota:S\hookrightarrow L$ an isometric embedding of $R$-lattices with $S$ unimodular. With the two adjoints and restriction maps of @def:polarization and @def:orthogonal-complement, put
+Let $R$ be a Dedekind [domain]{.other-sense} and $\iota:S\hookrightarrow L$ an isometric embedding of $R$-lattices with $S$ unimodular. With the two @{term:def:pairing-adjoints/adjoints} and restriction maps of @def:polarization and @def:orthogonal-complement, put
 $$
 r_{\mathrm L}=(\beta_S^\sharp)^{-1}\lambda_\iota^{\mathrm L},
 \qquad
@@ -34,7 +34,7 @@ They hold whenever $\beta_L$ is @{term:def:form-axioms/symmetric}. If $L$ is @{t
 :::
 
 ::: {.proof}
-The two adjoints of the finite @{term:def:projective-module/projective} unimodular module $S$ are @{term:def:isomorphism-of-objects/isomorphisms}: locally they are represented by an @{term:def:equivalence-of-categories/invertible} matrix and its transpose. Preservation of the restricted form gives
+The two @{term:def:pairing-adjoints/adjoints} of the finite @{term:def:projective-module/projective} unimodular module $S$ are @{term:def:isomorphism-of-objects/isomorphisms}: locally they are [represented]{.other-sense} by an @{term:def:equivalence-of-categories/invertible} matrix and its transpose. Preservation of the restricted form gives
 $r_{\mathrm L}\iota=r_{\mathrm R}\iota=\mathrm{id}_S$.
 Their @{term:def:kernel-cokernel/kernels} are the stated annihilators by definition, so each sequence
 $$
@@ -43,7 +43,7 @@ $$
 $$
 @{term:def:lattice-split/splits} by $\iota$. The @{term:def:kernel-cokernel/kernels} are finite @{term:def:projective-module/projective}; hence $L/\iota S$ is torsion-free.
 
-Two retractions with this common section are equal exactly when their @{term:def:kernel-cokernel/kernels} agree. If they agree, both mixed pairings between $\iota S$ and their common @{term:def:kernel-cokernel} vanish, so the module decomposition is @{term:def:orthogonal-complement/orthogonal}. Conversely, an @{term:def:orthogonal-sum/orthogonal} decomposition with the left @{term:def:kernel-cokernel} makes every vector of that @{term:def:kernel-cokernel} right-orthogonal too. If $x=\iota s+k$ is right-orthogonal, with $k$ in the left @{term:def:kernel-cokernel}, then $\beta_S(S,s)=0$ and unimodularity gives $s=0$. Thus the two @{term:def:kernel-cokernel/kernels} agree. Symmetry identifies the two adjoints and restriction maps, proving that special case.
+Two retractions with this common section are equal exactly when their @{term:def:kernel-cokernel/kernels} agree. If they agree, both mixed pairings between $\iota S$ and their common @{term:def:kernel-cokernel} vanish, so the module decomposition is @{term:def:orthogonal-complement/orthogonal}. Conversely, an @{term:def:orthogonal-sum/orthogonal} decomposition with the left @{term:def:kernel-cokernel} makes every vector of that @{term:def:kernel-cokernel} right-orthogonal too. If $x=\iota s+k$ is right-orthogonal, with $k$ in the left @{term:def:kernel-cokernel}, then $\beta_S(S,s)=0$ and unimodularity gives $s=0$. Thus the two @{term:def:kernel-cokernel/kernels} agree. Symmetry identifies the two @{term:def:pairing-adjoints/adjoints} and restriction maps, proving that special case.
 
 Locally on $\operatorname{Spec}R$, the module decomposition by the left @{term:def:kernel-cokernel} writes the Gram matrix as
 $$
@@ -116,7 +116,7 @@ Since $P$ is unimodular, @prop:unimodular-splits gives $L\cong P\oplus P^{\perp 
 An @{term:def:even-lattice/even} @{term:def:lattice/lattice} $L'$ is @{term:def:maximal-lattice/maximal} if $A_{L',q}$ has no nonzero @{term:def:isotropic-subspace/isotropic} quadratic @{term:def:subobject-relation}
 $(H,0)\injects A_{L',q}$.
 A @{term:def:maximal-lattice/maximal-overlattice} (@def:overlattice) of $L$ is an @{term:def:even-lattice/even} @{term:def:overlattice} @{term:def:cells/morphism}
-$\iota\colon L\injects L'$ whose target (@def:codomain-of-a-map) is [maximal]{.other-sense}.
+$\iota\colon L\injects L'$ whose @{term:def:codomain-of-a-map/target} is [maximal]{.other-sense}.
 :::
 
 ::: {.lemma #lem:maximal-overlattice-exists title="Existence of maximal overlattices"}

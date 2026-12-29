@@ -129,7 +129,7 @@ The determinant identity follows by diagonalizing a transition matrix of $\mathc
 
 ## The circle action and Shimura data {#sec-hsd-shimura-circle}
 
-For an [irreducible]{.other-sense} Hermitian symmetric [domain]{.other-sense} $D$ and a point $o\in D$, let $H$ be its associated adjoint real algebraic @{term:def:group-object/group}, so that $H(\mathbb R)^+=\operatorname{Hol}(D)^+$. The symmetry at $o$ belongs to the compact @{term:def:group-orbit/stabilizer} $K_o$. More precisely, there is a homomorphism
+For an [irreducible]{.other-sense} Hermitian symmetric [domain]{.other-sense} $D$ and a point $o\in D$, let $H$ be its associated [adjoint]{.other-sense} real algebraic @{term:def:group-object/group}, so that $H(\mathbb R)^+=\operatorname{Hol}(D)^+$. The symmetry at $o$ belongs to the compact @{term:def:group-orbit/stabilizer} $K_o$. More precisely, there is a homomorphism
 
 \begin{align*}
 u_o:U(1)&\longrightarrow H(\mathbb R),&u_o(z)(o)&=o,&(du_o(z))_o&=z\,\operatorname{id}_{T_oD}.

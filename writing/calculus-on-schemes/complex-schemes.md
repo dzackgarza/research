@@ -70,9 +70,9 @@ In general, the quotient of $V$ as an fppf sheaf over $\mathbb R$ by the descent
 
 In contrast, for $X_{\mathbb C}$ in @conv:calculus-complex-setting, the real locally ringed space recovered by coefficient invariants is $(X,\mathcal O_{X_{\mathbb C}}^{\tau_X})=(X,\mathcal O_X)$ (@prop:calculus-complexification-space).
 
-For an algebraic $\mathbb R$-scheme $Y$, let $p\colon Y_{\mathbb C}\to Y$ be the projection and $\tau_Y=\operatorname{id}_Y\times\sigma$. Galois descent gives an equivalence between quasi-coherent $\mathcal O_Y$-modules and quasi-coherent $\mathcal O_{Y_{\mathbb C}}$-modules $E$ with a real structure, namely an @{term:def:isomorphism-of-objects/isomorphism} $\eta\colon E\to\tau_Y^*E$ satisfying $(\tau_Y^*\eta)\circ\eta=\operatorname{id}_E$ under the [canonical]{.other-sense} identification $(\tau_Y^*)^2E\cong E$ [@stacks-0CDR]. The corresponding semilinear operation sends sections over $U$ to sections over $\tau_Y^{-1}(U)$, with scalars transported by $\tau_Y^\#$. The descended module is the invariant subsheaf of $p_*E$; its inverse construction is [pullback]{.other-sense} along $p$. In particular the fixed-section decomposition is a same-open formula on invariant opens, not an identification of the Zariski spaces of $Y$ and $Y_{\mathbb C}$.
+For an algebraic $\mathbb R$-scheme $Y$, let $p\colon Y_{\mathbb C}\to Y$ be the projection and $\tau_Y=\operatorname{id}_Y\times\sigma$. Galois descent gives an @{term:def:equivalence-of-objects} between quasi-coherent $\mathcal O_Y$-modules and quasi-coherent $\mathcal O_{Y_{\mathbb C}}$-modules $E$ with a real structure, namely an @{term:def:isomorphism-of-objects/isomorphism} $\eta\colon E\to\tau_Y^*E$ satisfying $(\tau_Y^*\eta)\circ\eta=\operatorname{id}_E$ under the [canonical]{.other-sense} identification $(\tau_Y^*)^2E\cong E$ [@stacks-0CDR]. The corresponding semilinear operation sends sections over $U$ to sections over $\tau_Y^{-1}(U)$, with scalars transported by $\tau_Y^\#$. The descended module is the invariant subsheaf of $p_*E$; its inverse construction is [pullback]{.other-sense} along $p$. In particular the fixed-section decomposition is a same-open formula on invariant opens, not an identification of the Zariski spaces of $Y$ and $Y_{\mathbb C}$.
 
-In the smooth setting of @conv:calculus-complex-setting the same cocycle condition on an arbitrary $\mathcal O_{X_{\mathbb C}}$-module identifies with the additive semilinear @{term:def:endomorphism-monoid/involution} on the common underlying space: $\tau_X^*E$ is identified with the sections of $E$ with scalar action $f.s:=\bar f.s$. The fixed-section decomposition gives the equivalence with $\mathcal O_X$-modules, by $E\mapsto\operatorname{Re}(E)$ and complexification as inverse. Indeed, the displayed decomposition and its inverse commute with restriction; for a real module the invariants of its complexification identify with the original module.
+In the smooth setting of @conv:calculus-complex-setting the same cocycle condition on an arbitrary $\mathcal O_{X_{\mathbb C}}$-module identifies with the additive semilinear @{term:def:endomorphism-monoid/involution} on the common underlying space: $\tau_X^*E$ is identified with the sections of $E$ with scalar action $f.s:=\bar f.s$. The fixed-section decomposition gives the @{term:def:equivalence-of-objects} with $\mathcal O_X$-modules, by $E\mapsto\operatorname{Re}(E)$ and complexification as inverse. Indeed, the displayed decomposition and its inverse commute with restriction; for a real module the invariants of its complexification identify with the original module.
 
 In this smooth setting, given an $\mathcal O_{X_{\mathbb C}}$-module $E$, set $F:=E\oplus\tau_X^*E$ and let $\eta\colon F\to\tau_X^*F$ be the @{term:def:isomorphism-of-objects/isomorphism}
 $$
@@ -106,7 +106,7 @@ and
 s&\mapsto\tfrac12(s+i.J(s)).
 \end{align*}
 
-The second map is complex-linear because $\bar\eta(-J(s))=i.\bar\eta(s)$; both target eigensheaves have the scalar multiplication induced from $\mathcal O_{X_{\mathbb C}}$ [@Huy05, Lemma 1.2.5 and the following paragraph].
+The second map is complex-linear because $\bar\eta(-J(s))=i.\bar\eta(s)$; both @{term:def:codomain-of-a-map/target} eigensheaves have the scalar multiplication induced from $\mathcal O_{X_{\mathbb C}}$ [@Huy05, Lemma 1.2.5 and the following paragraph].
 
 Moreover, $\tau\colon X_{\mathbb C}\to X_{\mathbb C}$ induces an $\mathcal O_X$-linear endomorphism $\tau^*\colon\pi^*E\to\pi^*E$, "conjugation", which restricts to an $\mathcal O_X$-linear @{term:def:isomorphism-of-objects/isomorphism} $\tau^*\colon E^{1,0}\to E^{0,1}$.
 :::
@@ -139,7 +139,7 @@ d\colon\Omega^{p,q}_{X_{\mathbb C}}\to\textstyle\bigwedge^{p+q+1}\Omega_{X_{\mat
 $$
 has projections to $\Omega^{p+1,q}_{X_{\mathbb C}}$ and $\Omega^{p,q+1}_{X_{\mathbb C}}$, which we call $\partial$ and $\bar\partial$ respectively [@Huy05, Definition 2.6.9]. When $J$ is integrable, $d$ has no other component (@prop:calculus-integrable-criteria).
 
-We define a subsheaf $\mathcal O^h_{X_{\mathbb C}}:=\ker(\bar\partial)$, the sheaf of *holomorphic functions on $X$*, and refer to the $\mathbb C$-scheme $(X_{\mathbb C},\mathcal O^h_{X_{\mathbb C}})$ as an *almost complex manifold*. For a complex $\mathcal O_X$-module $(E,J_E)$, the splitting into types induces the target decomposition $\nabla=\nabla^{1,0}+\nabla^{0,1}$ of any real connection. Its two components are complex-linear connection operators when $\nabla$ [preserves]{.other-sense} $J_E$ (@rmk:calculus-compatible-holomorphic); the decomposition does not imply this preservation.
+We define a subsheaf $\mathcal O^h_{X_{\mathbb C}}:=\ker(\bar\partial)$, the sheaf of *holomorphic functions on $X$*, and refer to the $\mathbb C$-scheme $(X_{\mathbb C},\mathcal O^h_{X_{\mathbb C}})$ as an *almost complex manifold*. For a complex $\mathcal O_X$-module $(E,J_E)$, the splitting into types induces the @{term:def:codomain-of-a-map/target} decomposition $\nabla=\nabla^{1,0}+\nabla^{0,1}$ of any real connection. Its two components are complex-linear connection operators when $\nabla$ [preserves]{.other-sense} $J_E$ (@rmk:calculus-compatible-holomorphic); the decomposition does not imply this preservation.
 
 For $X$ as in @conv:calculus-complex-setting and $J$ integrable (@def:calculus-integrable), a smooth section $\sum_j a_j\partial/\partial z_j$ of $\mathcal T^{1,0}_{X_{\mathbb C}}$ is a @def:calculus-holomorphic-module exactly when every $a_j$ is holomorphic in local holomorphic coordinates $z_1,\ldots,z_n$ [@Huy05, Definition 2.2.14, Example 2.2.20 and Proposition 2.6.4]. The sheaf of holomorphic $1$-forms is
 $$
@@ -163,7 +163,7 @@ Let $(X,J)$ be an @{term:def:calculus-module-complex-structure/almost-complex-sc
 $$
 [\mathcal T^{1,0}_{X_{\mathbb C}},\mathcal T^{1,0}_{X_{\mathbb C}}]_{\mathcal T_{X_{\mathbb C}}}\subseteq\mathcal T^{1,0}_{X_{\mathbb C}}.
 $$
-The bracket on $\mathcal T_{X_{\mathbb C}}=\mathcal T_X\otimes_{\mathbb R}\mathbb C$ is the $\mathbb C$-bilinear extension. It commutes with conjugation, and conjugation exchanges $\mathcal T^{1,0}_{X_{\mathbb C}}$ and $\mathcal T^{0,1}_{X_{\mathbb C}}$, so the two conditions are the same.
+The bracket on $\mathcal T_{X_{\mathbb C}}=\mathcal T_X\otimes_{\mathbb R}\mathbb C$ is the $\mathbb C$-bilinear extension. It @{term:def:commutative-diagram/commutes} with conjugation, and conjugation exchanges $\mathcal T^{1,0}_{X_{\mathbb C}}$ and $\mathcal T^{0,1}_{X_{\mathbb C}}$, so the two conditions are the same.
 
 We say that $(X,J)$ is a @{term:def:calculus-integrable/complex-scheme} if $J$ is integrable, and write it as a pair $(X_{\mathbb C},\mathcal O^h_{X_{\mathbb C}})$.
 :::
@@ -182,7 +182,7 @@ $$
 :::
 
 ::: {.proof}
-The equivalences are [@Huy05, Proposition 2.6.15, Proposition 2.6.17 and Corollary 2.6.18]. For the formula, $\bar\partial f(v)=df(v)=\partial_v(f)$ for $v\in\mathcal T^{0,1}_{X_{\mathbb C}}$, because $\partial f$ is zero on $\mathcal T^{0,1}_{X_{\mathbb C}}$. The formula for $d\alpha(u,v)$ in @lem:calculus-bracket-lie, extended $\mathbb C$-linearly, gives
+The [equivalences]{.other-sense} are [@Huy05, Proposition 2.6.15, Proposition 2.6.17 and Corollary 2.6.18]. For the formula, $\bar\partial f(v)=df(v)=\partial_v(f)$ for $v\in\mathcal T^{0,1}_{X_{\mathbb C}}$, because $\partial f$ is zero on $\mathcal T^{0,1}_{X_{\mathbb C}}$. The formula for $d\alpha(u,v)$ in @lem:calculus-bracket-lie, extended $\mathbb C$-linearly, gives
 $$
 d(\bar\partial f)(u,v)=\partial_u\partial_v(f)-\partial_v\partial_u(f)-\bar\partial f([u,v])=df([u,v])-\bar\partial f([u,v])=\partial f([u,v]),
 $$

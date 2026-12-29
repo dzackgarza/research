@@ -135,7 +135,7 @@ Every @{term:def:alternating-form} is @{term:def:skew-symmetric-form/skew-symmet
 :::
 
 ::: {.proof}
-For an @{term:def:alternating-form}, $0=q_b(x+y)-q_b(x)-q_b(y)=b(x,y)+b(y,x)$ by bilinearity. If $b$ is @{term:def:skew-symmetric-form/skew-symmetric}, then $2b(x,x)=0$, hence $b(x,x)=0$ when multiplication by $2$ is injective. If $2W=W$, take $\widetilde q_b=q_b$; the diagonal of a bilinear form is quadratic since $q_b(rx)=r^2q_b(x)$ and its @{term:def:polarization-functors/polarization} is bilinear.
+For an @{term:def:alternating-form}, $0=q_b(x+y)-q_b(x)-q_b(y)=b(x,y)+b(y,x)$ by bilinearity. If $b$ is @{term:def:skew-symmetric-form/skew-symmetric}, then $2b(x,x)=0$, hence $b(x,x)=0$ when multiplication by $2$ is @{term:def:injective-map/injective}. If $2W=W$, take $\widetilde q_b=q_b$; the diagonal of a bilinear form is quadratic since $q_b(rx)=r^2q_b(x)$ and its @{term:def:polarization-functors/polarization} is bilinear.
 :::
 
 ::: {.definition #def:polarization title="Adjoints, radicals, and nondegeneracy" defines="$b^\sharp$; sharp-b|${}^\sharp b$; nondegenerate; perfect; coradicals; radical; coradical; initial-perfect|Perfect"}
@@ -152,7 +152,7 @@ b^\sharp(x)(y)=b(x,y),
 \qquad
 {}^\sharp b(y)(x)=b(x,y).
 $$
-Define the left and @{term:def:pairing-adjoints/right-radicals} and @{term:def:polarization/coradicals} (@def:pairing-adjoints) by the exact sequences
+Define the left and @{term:def:pairing-adjoints/right-radicals} and @{term:def:polarization/coradicals} (@def:pairing-adjoints) by the @{term:def:exact-pair/exact-sequences}
 $$
 0\too\radic_{\mathrm L}(M)
 \too M
@@ -180,7 +180,7 @@ $$
 =\operatorname{corad}_{\mathrm L}(M)=\operatorname{corad}_{\mathrm R}(M)=0.
 $$
 
-If $b$ is @{term:def:form-axioms/symmetric}, $b^\sharp={}^\sharp b$, so the two exact sequences are the same and the common @{term:def:polarization/radical} and @{term:def:polarization/coradical} are written $\radic(M)$ and $\operatorname{corad}(M)$.
+If $b$ is @{term:def:form-axioms/symmetric}, $b^\sharp={}^\sharp b$, so the two @{term:def:exact-pair/exact-sequences} are the same and the common @{term:def:polarization/radical} and @{term:def:polarization/coradical} are written $\radic(M)$ and $\operatorname{corad}(M)$.
 If $b$ is @{term:def:skew-symmetric-form/skew-symmetric}, ${}^\sharp b=-b^\sharp$; multiplication by $-1$ on $\Hom_R(M,W)$ induces the unique @{term:def:isomorphism-of-objects/isomorphisms} between the corresponding @{term:def:kernel-cokernel/kernels} and @{term:def:kernel-cokernel/cokernels}.
 :::
 
@@ -302,7 +302,7 @@ For a @{term:def:form-axioms} the two complements coincide. We call their common
 ::: {.proposition #prop:orthogonal-galois-connection title="The orthogonal complement is an antitone Galois connection"}
 
 Let $(M,W,b)$ be a @{term:def:form-axioms/symmetric} bilinear module, and let $\operatorname{Sub}(M)$ be the @{term:def:preorder-category/poset} of @{term:def:subobject-relation/subobjects} of $M$ in $R\text{-}\mathbf{Mod}$ (@def:subobject-relation), with $S\subseteq T$ when $S$ factors through $T$.
-For a @{term:def:subobject-relation} $S$ represented by $\iota\colon S\injects M$, let $S^\perp$ be the @{term:def:subobject-relation} represented by $\kappa_\iota^{\mathrm R}\colon S^{\perp_b}\injects M$ of @def:orthogonal-complement.
+For a @{term:def:subobject-relation} $S$ @{term:def:subobject-relation/represented} by $\iota\colon S\injects M$, let $S^\perp$ be the @{term:def:subobject-relation} @{term:def:subobject-relation/represented} by $\kappa_\iota^{\mathrm R}\colon S^{\perp_b}\injects M$ of @def:orthogonal-complement.
 Then $S\mapsto S^\perp$ is a well-defined order-reversing map $\operatorname{Sub}(M)\too\operatorname{Sub}(M)$, and for all $S,T\in\operatorname{Sub}(M)$
 $$
 S\subseteq T^\perp
@@ -332,7 +332,7 @@ Both $S\subseteq T^\perp$ and $T\subseteq S^\perp$ state that $b(y,z)=0$ for all
 So the two conditions are equivalent.
 
 Regard $(-)^\perp$ as two order-preserving maps $F\colon\operatorname{Sub}(M)\too\operatorname{Sub}(M)^{\mathrm{op}}$ and $G\colon\operatorname{Sub}(M)^{\mathrm{op}}\too\operatorname{Sub}(M)$.
-The displayed equivalence states that $FS\supseteq T$ in $\operatorname{Sub}(M)$ if and only if $S\subseteq GT$, so $F$ is left adjoint to $G$ and the pair is a @{term:def:galois-connection/galois-connection} (see [@Mac98, §IV.5, Thm. 1]).
+The displayed [equivalence]{.other-sense} states that $FS\supseteq T$ in $\operatorname{Sub}(M)$ if and only if $S\subseteq GT$, so $F$ is @{term:def:adjunction/left-adjoint} to $G$ and the pair is a @{term:def:galois-connection/galois-connection} (see [@Mac98, §IV.5, Thm. 1]).
 Taking $T=S^\perp$ gives $S\subseteq S^{\perp\perp}$.
 Applying the order-reversing map to $S\subseteq S^{\perp\perp}$ gives $S^{\perp\perp\perp}\subseteq S^\perp$, and $S^\perp\subseteq(S^\perp)^{\perp\perp}$ is the previous inclusion for $S^\perp$.
 Hence $S^\perp=S^{\perp\perp\perp}$.
@@ -576,7 +576,7 @@ The Gram matrix is the Kronecker product because $(b_M\tensor b_N)(e_i\tensor f_
 ::: {.definition #def:form-twist title="Twisting" defines="twist; b-lambda|$b(\lambda)$; m-lambda|$M(\lambda)$; twists|twists"}
 
 For $\lambda\in R$ the @{term:def:form-twist} $b(\lambda)$ of $(M,b)$ is the form $\lambda b$ on the same module, written $M(\lambda)$.
-Its Gram matrix in a @{term:def:based-module} is $\lambda G$, its adjoint (@def:polarization) maps are $\lambda\,b^{\sharp}$ and $\lambda\,{}^{\sharp}b$, and on a @{term:def:free-module/free} module of @{term:def:rank-of-free-module/rank} $n$
+Its Gram matrix in a @{term:def:based-module} is $\lambda G$, its @{term:def:pairing-adjoints/adjoint} (@def:polarization) maps are $\lambda\,b^{\sharp}$ and $\lambda\,{}^{\sharp}b$, and on a @{term:def:free-module/free} module of @{term:def:rank-of-free-module/rank} $n$
 $$
 \det\qty{b(\lambda)}=\lambda^{\,n}\det(b).
 $$
@@ -627,12 +627,12 @@ Then every component of $\operatorname{sig}_R(M,b)$ has @{term:def:polarization/
 :::
 
 ::: {.proof}
-By @prop:pairing-duality-base-change, the adjoint after scalar extension along $\sigma$ is the scalar extension of $b^\sharp$. It remains an @{term:def:isomorphism-of-objects/isomorphism}, so its @{term:def:kernel-cokernel} is zero.
+By @prop:pairing-duality-base-change, the @{term:def:pairing-adjoints/adjoint} after scalar extension along $\sigma$ is the scalar extension of $b^\sharp$. It remains an @{term:def:isomorphism-of-objects/isomorphism}, so its @{term:def:kernel-cokernel} is zero.
 :::
 
 ::: {.example #ex:nondegenerate-real-specialization title="An injective adjoint with a degenerate real specialization"}
 Take $R=\bR[t]$, $M=R$ and $b(x,y)=txy$.
-Both adjoints are multiplication by $t$, which is injective because $R$ is an integral [domain]{.other-sense}, so $b$ is @{term:def:polarization/nondegenerate}.
+Both @{term:def:pairing-adjoints/adjoints} are multiplication by $t$, which is @{term:def:injective-map/injective} because $R$ is an integral [domain]{.other-sense}, so $b$ is @{term:def:polarization/nondegenerate}.
 For $\sigma\colon R\to\bR$, $p(t)\mapsto p(0)$, the scalar-extended form is zero on the one-dimensional space $M\tensor_{R,\sigma}\bR$.
 Hence $\operatorname{sig}_\sigma(M,b)=(0,0,1)$.
 :::

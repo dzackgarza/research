@@ -21,7 +21,7 @@ Let $\semitorfan = \theset{\semifan{F}_k}_{k=1}^5$ be the collection of folded @
 By [@AEGS25, Definition 5.3 and Lemma 5.5] the restriction of the K3 ramification @{term:def:semitoroidal-compactification/semifan} is the collection of folded @{term:def:semitoroidal-compactification/semifans} in the statement.
 The normalized @{term:def:codomain-of-a-map/image} $B^\nu$ has this semitoroidal structure.
 The coarse classifying @{term:def:cells/morphism} in [@AEGS25, proof of Theorem 5.9] is an @{term:def:isomorphism-of-objects/isomorphism} on the common dense interior.
-The double-curve comparison there excludes a strictly coarser @{term:def:semitoroidal-compactification/semifan}, so this proper map is finite.
+The double-curve [comparison]{.other-sense} there excludes a strictly coarser @{term:def:semitoroidal-compactification/semifan}, so this proper map is finite.
 It is thus the normalization of its @{term:def:codomain-of-a-map/image}, which is the Enriques stable-pair closure.
 The toroidal loci are the fan cases of [@AEGS25, Lemmas 5.6 and 5.7].
 :::

@@ -29,7 +29,7 @@ Let $E$ be @{term:def:finite-locally-free-module/finite-locally-free} and let $\
 $$
 (\tilde\nabla^E_v\omega)(s,t)=g((\tilde\nabla^E_vJ^E)(s),t),
 $$
-and $g_1\colon E\to E^\vee$ is injective (@prop:calculus-metric-perfect).
+and $g_1\colon E\to E^\vee$ is @{term:def:injective-map/injective} (@prop:calculus-metric-perfect).
 :::
 
 ## Kähler schemes {#sec-calculus-kahler-definition}
@@ -74,7 +74,7 @@ Set $A(u,v,w):=g((\tilde\nabla_uJ)(v),w)$. Since $\nabla$ is compatible with $g$
 $$
 (\tilde\nabla_u\omega)(v,w)=A(u,v,w).
 $$
-The map $g_1\colon\mathcal T_X\to\mathcal T_X^\vee$ is injective (@prop:calculus-metric-perfect), so (2) and (3) are equivalent, and (2) and (4) are equivalent by the formula for $\tilde\nabla$ on $\operatorname{End}_{\mathcal O_X}(\mathcal T_X)$.
+The map $g_1\colon\mathcal T_X\to\mathcal T_X^\vee$ is @{term:def:injective-map/injective} (@prop:calculus-metric-perfect), so (2) and (3) are equivalent, and (2) and (4) are equivalent by the formula for $\tilde\nabla$ on $\operatorname{End}_{\mathcal O_X}(\mathcal T_X)$.
 
 The form $\tilde\nabla_u\omega$ is @{term:def:skew-symmetric-form/skew-symmetric}, so $A(u,v,w)=-A(u,w,v)$. Applying $\tilde\nabla_u$ to $J^2=-\operatorname{id}$ gives $(\tilde\nabla_uJ)\circ J=-J\circ(\tilde\nabla_uJ)$, and $g(J(x),J(y))=g(x,y)$, so $A(u,J(v),J(w))=-A(u,v,w)$ and $A(u,v,J(w))=A(u,J(v),w)$. By @lem:calculus-closed-form-torsion-free,
 $$
@@ -94,9 +94,9 @@ d\omega(u,v,w)-d\omega(u,J(v),J(w))=2A(u,v,w)+A(v,w,u)+A(w,u,v)-A(J(v),J(w),u)-A
 $$
 The sum of the last two displays is $2A(u,v,w)$, which is the stated identity.
 
-If (2) holds, then $A=0$, so $d\omega=0$ and $N_J=0$; then $J$ is integrable (@lem:calculus-nijenhuis), which is (1). If (1) holds, then $d\omega=0$ and $N_J=0$, so $2A=0$ by the identity. Since $2$ is [invertible]{.other-sense} in $\mathcal O_X$ and $g_1$ is injective, $\tilde\nabla_uJ=0$, which is (2). $\square$
+If (2) holds, then $A=0$, so $d\omega=0$ and $N_J=0$; then $J$ is integrable (@lem:calculus-nijenhuis), which is (1). If (1) holds, then $d\omega=0$ and $N_J=0$, so $2A=0$ by the identity. Since $2$ is [invertible]{.other-sense} in $\mathcal O_X$ and $g_1$ is @{term:def:injective-map/injective}, $\tilde\nabla_uJ=0$, which is (2). $\square$
 :::
 
 ::: {.remark #rmk:calculus-kahler-scope title="The setting of the equivalence"}
-The proof of @thm:calculus-kahler-equivalences does not use that $g$ is @{term:def:calculus-real-positivity/positive-definite}. For a Kähler manifold, the equivalence of (1), (2) and (3) is [@Huy05, Proposition 4.A.8 and the four conditions after Proposition 4.A.9].
+The proof of @thm:calculus-kahler-equivalences does not use that $g$ is @{term:def:calculus-real-positivity/positive-definite}. For a Kähler manifold, the [equivalence]{.other-sense} of (1), (2) and (3) is [@Huy05, Proposition 4.A.8 and the four conditions after Proposition 4.A.9].
 :::

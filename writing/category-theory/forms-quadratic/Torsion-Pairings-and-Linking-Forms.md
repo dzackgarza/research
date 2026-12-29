@@ -11,17 +11,17 @@ A @{term:def:torsion-pairing/torsion-linking-pairing} is a bilinear form
 $$
 b\colon T\tensor_RT\longrightarrow K/R
 $$
-with $T$ @{term:def:module-of-finite-length/of-finite-length}; equivalently, it is an object of $\mathcal B_{R,K/R}^{\mathrm{fl}}$. The left and right adjoints and their complete @{term:def:pairing-adjoints/radical}–@{term:def:pairing-adjoints/coradical} exact sequences are the restrictions of @def:pairing-adjoints.
+with $T$ @{term:def:module-of-finite-length/of-finite-length}; equivalently, it is an object of $\mathcal B_{R,K/R}^{\mathrm{fl}}$. The left and @{term:def:pairing-adjoints/right-adjoints} and their [complete]{.other-sense} @{term:def:pairing-adjoints/radical}–@{term:def:pairing-adjoints/coradical} @{term:def:exact-pair/exact-sequences} are the restrictions of @def:pairing-adjoints.
 :::
 
-::: {.definition #def:torsion-Pontryagin-dual title="The dual of a finite torsion module" defines="torsion dual; t-dagger|$T^\dagger$; evaluation morphism; eta-t|$\eta_T$; dual"}
+::: {.definition #def:torsion-Pontryagin-dual title="The dual of a finite torsion module" defines="torsion dual; t-dagger|$T^\dagger$; evaluation morphism; eta-t|$\eta_T$; dual; evaluation"}
 For a finite-length $R$-module $T$, define the @{term:def:torsion-Pontryagin-dual} and its @{term:def:torsion-Pontryagin-dual/evaluation-morphism} by
 $$
 T^\dagger\definedas\Hom_R(T,K/R),
 \qquad
 \eta_T\colon T\longrightarrow T^{\dagger\dagger}.
 $$
-The @{term:def:cells/morphism} $\eta_T$ is induced by evaluation $T\tensor_RT^\dagger\too K/R$, $x\tensor\varphi\mapsto\varphi(x)$, under the tensor–Hom adjunction of @def:closed-monoidal.
+The @{term:def:cells/morphism} $\eta_T$ is induced by @{term:def:torsion-Pontryagin-dual/evaluation} $T\tensor_RT^\dagger\too K/R$, $x\tensor\varphi\mapsto\varphi(x)$, under the tensor–Hom @{term:def:adjunction} of @def:closed-monoidal.
 :::
 
 ::: {.proposition #prop:torsion-duality-exact title="Exact self-duality of finite torsion modules"}
@@ -35,25 +35,25 @@ the @{term:def:torsion-Pontryagin-dual/dual} sequence
 $$
 0\too T_3^\dagger\too T_2^\dagger\too T_1^\dagger\too0
 $$
-is exact, and $T^\dagger$ has the same finite @{term:def:module-of-finite-length/length} as $T$ at each nonzero prime of $R$.
+is @{term:def:exact-pair/exact}, and $T^\dagger$ has the same finite @{term:def:module-of-finite-length/length} as $T$ at each nonzero prime of $R$.
 :::
 
 ::: {.proof}
-The module $K/R$ is injective. Indeed, every nonzero ideal $I$ is @{term:def:projective-module/projective} (see [@stacks-0AUW]), so a map $I\to K/R$ lifts to a map $g\colon I\to K$. Choose $0\ne a\in I$; linearity gives $a g(x)=x g(a)$ for $x\in I$, so $g(x)=cx$ with $c=g(a)/a\in K$. Multiplication by $c$ extends $g$ to $R$, and composition with $K\to K/R$ extends the original map. Baer's criterion [@stacks-0AVF] gives injectivity, hence exactness of $\Hom_R(-,K/R)$.
+The module $K/R$ is @{term:def:injective-map/injective}. Indeed, every nonzero ideal $I$ is @{term:def:projective-module/projective} (see [@stacks-0AUW]), so a map $I\to K/R$ lifts to a map $g\colon I\to K$. Choose $0\ne a\in I$; linearity gives $a g(x)=x g(a)$ for $x\in I$, so $g(x)=cx$ with $c=g(a)/a\in K$. Multiplication by $c$ extends $g$ to $R$, and composition with $K\to K/R$ extends the original map. Baer's criterion [@stacks-0AVF] gives injectivity, hence exactness of $\Hom_R(-,K/R)$.
 
-A finite-length @{term:def:torsion-module} is the direct sum of its primary components at nonzero primes. Over the discrete valuation ring $R_{\mathfrak p}$, choose a uniformizer $\pi$. The @{term:def:torsion-Pontryagin-dual/dual} of $R_{\mathfrak p}/\pi^eR_{\mathfrak p}$ is $\pi^{-e}R_{\mathfrak p}/R_{\mathfrak p}$, which has the same @{term:def:module-of-finite-length/length}. The evaluation pairing is $([x],[y/\pi^e])\mapsto xy/\pi^e+R_{\mathfrak p}$, and it identifies the @{term:def:cyclic-module} with its double @{term:def:torsion-Pontryagin-dual/dual}. Finite direct sums give $\eta_T$ and the asserted local @{term:def:module-of-finite-length/lengths}.
+A finite-length @{term:def:torsion-module} is the direct sum of its primary components at nonzero primes. Over the discrete valuation ring $R_{\mathfrak p}$, choose a uniformizer $\pi$. The @{term:def:torsion-Pontryagin-dual/dual} of $R_{\mathfrak p}/\pi^eR_{\mathfrak p}$ is $\pi^{-e}R_{\mathfrak p}/R_{\mathfrak p}$, which has the same @{term:def:module-of-finite-length/length}. The @{term:def:torsion-Pontryagin-dual/evaluation} pairing is $([x],[y/\pi^e])\mapsto xy/\pi^e+R_{\mathfrak p}$, and it identifies the @{term:def:cyclic-module} with its double @{term:def:torsion-Pontryagin-dual/dual}. Finite direct sums give $\eta_T$ and the asserted local @{term:def:module-of-finite-length/lengths}.
 
 If $R$ is not a field, every [maximal]{.other-sense} ideal is nonzero, so a composition series of a finite-length module has torsion factors and the module is torsion. If $R=K$, then $K/R=0$ and $\eta_T$ is the zero map $T\to0$, proving the remaining assertions.
 :::
 
 ::: {.proposition #prop:torsion-perfectness title="Nondegenerate linking pairings are perfect"}
-Let $b\colon T\tensor_RT\too K/R$ be a @{term:def:form-axioms/symmetric} pairing on a finite-length $R$-module $T$, with adjoint (@def:polarization)
+Let $b\colon T\tensor_RT\too K/R$ be a @{term:def:form-axioms/symmetric} pairing on a finite-length $R$-module $T$, with @{term:def:pairing-adjoints/adjoint} (@def:polarization)
 $$
 b^\sharp\colon T\longrightarrow T^\dagger.
 $$
 Then $\ker(b^\sharp)=0$ if and only if $b^\sharp$ is an @{term:def:isomorphism-of-objects/isomorphism}. If $T$ is torsion, these conditions are also equivalent to $\operatorname{coker}(b^\sharp)=0$. Hence a @{term:def:form-axioms/symmetric} finite @{term:def:torsion-pairing/torsion-linking-pairing} is @{term:def:pairing-adjoints/nondegenerate} exactly when it is @{term:def:pairing-adjoints/perfect}.
 
-The complete exact sequence is
+The [complete]{.other-sense} @{term:def:exact-pair} is
 $$
 0\too\radic(b)\too T\xrightarrow{b^\sharp}T^\dagger
 \twoheadrightarrow\operatorname{corad}(b)\too0.
@@ -61,7 +61,7 @@ $$
 :::
 
 ::: {.proof}
-For torsion $T$, the modules $T$ and $T^\dagger$ have identical finite @{term:def:module-of-finite-length/lengths} at every prime by @prop:torsion-duality-exact. An @{term:def:injective-map/injective} @{term:def:cells/morphism} between them must have zero @{term:def:kernel-cokernel/cokernel}, and a surjective @{term:def:cells/morphism} must have zero @{term:def:kernel-cokernel}. Symmetry identifies the two adjoints of @def:pairing-adjoints, proving the equivalence with nondegeneracy. The remaining case is $R=K$, when $b^\sharp\colon T\to0$ is injective exactly when $T=0$, equivalently when it is an @{term:def:isomorphism-of-objects/isomorphism}. Its @{term:def:kernel-cokernel/cokernel} is zero for every $T$, so @{term:def:kernel-cokernel/cokernel} vanishing alone is insufficient in this case.
+For torsion $T$, the modules $T$ and $T^\dagger$ have identical finite @{term:def:module-of-finite-length/lengths} at every prime by @prop:torsion-duality-exact. An @{term:def:injective-map/injective} @{term:def:cells/morphism} between them must have zero @{term:def:kernel-cokernel/cokernel}, and a surjective @{term:def:cells/morphism} must have zero @{term:def:kernel-cokernel}. Symmetry identifies the two @{term:def:pairing-adjoints/adjoints} of @def:pairing-adjoints, proving the [equivalence]{.other-sense} with nondegeneracy. The remaining case is $R=K$, when $b^\sharp\colon T\to0$ is @{term:def:injective-map/injective} exactly when $T=0$, equivalently when it is an @{term:def:isomorphism-of-objects/isomorphism}. Its @{term:def:kernel-cokernel/cokernel} is zero for every $T$, so @{term:def:kernel-cokernel/cokernel} vanishing alone is insufficient in this case.
 :::
 
 ## Discriminant forms as categorical cokernels {#sec-torsion-discriminants}
@@ -84,7 +84,7 @@ This is a @{term:def:pairing-adjoints/perfect} @{term:def:form-axioms/symmetric}
 :::
 
 ::: {.proof}
-The formula descends along $\pi_L$ in both entries: $\beta_{L_K}(L,L^\#)\subseteq R$ by the metric-dual @{term:def:pullback-square}. If $x\in L^\#$ pairs integrally with every $y\in L^\#$, then $x\in(L^\#)^\#=L$ by @prop:metric-mixed-biduality, so the adjoint (@def:polarization) of $\overline\beta_L$ has zero @{term:def:kernel-cokernel}. By @prop:torsion-perfectness it is an @{term:def:isomorphism-of-objects/isomorphism}. The value-module comparison for $R=\bZ$ is the universal property of the bilinear-module @{term:def:kernel-cokernel/cokernel} of @def:discriminant and the [canonical]{.other-sense} embedding of its value module in $\bQ/\bZ$.
+The formula descends along $\pi_L$ in both entries: $\beta_{L_K}(L,L^\#)\subseteq R$ by the metric-dual @{term:def:pullback-square}. If $x\in L^\#$ pairs integrally with every $y\in L^\#$, then $x\in(L^\#)^\#=L$ by @prop:metric-mixed-biduality, so the @{term:def:pairing-adjoints/adjoint} (@def:polarization) of $\overline\beta_L$ has zero @{term:def:kernel-cokernel}. By @prop:torsion-perfectness it is an @{term:def:isomorphism-of-objects/isomorphism}. The value-module [comparison]{.other-sense} for $R=\bZ$ is the universal property of the bilinear-module @{term:def:kernel-cokernel/cokernel} of @def:discriminant and the [canonical]{.other-sense} embedding of its value module in $\bQ/\bZ$.
 :::
 
 ::: {.example #ex:rank-one-discriminant-linking title="The linking form of a rank-one lattice"}

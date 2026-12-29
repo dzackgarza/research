@@ -80,7 +80,7 @@ u+q\to p+2q,\quad v+p\to3q,\quad v+q\to3p&
 $$
 Each @{term:def:group-orbit/preserves} $Q$, as is verified from the four defining block values on the standard @{term:def:based-module} vectors and their pairwise sums. Thus the relations hold in the isometry-class @{term:def:semigroup-monoid/monoid}.
 
-The decomposition theorem for finite @{term:def:twoelementary-finite-quadratic-generators/elementary-quadratic-forms} gives the four blocks as generators [@Nik80, §1.8]. To prove completeness of the relations, consider an @{term:def:orthogonal-sum} of these blocks. If it has a $p$ or $q$ summand, each $u$ or $v$ can be eliminated using one of the last four relations. The resulting normal form is $a p+(n-a)q$, with $n$ its @{term:def:rank-of-free-module/rank}. Direct evaluation of @{term:def:brown-invariant/normalized-gauss-sums} yields
+The decomposition theorem for finite @{term:def:twoelementary-finite-quadratic-generators/elementary-quadratic-forms} gives the four blocks as generators [@Nik80, §1.8]. To prove completeness of the relations, consider an @{term:def:orthogonal-sum} of these blocks. If it has a $p$ or $q$ summand, each $u$ or $v$ can be eliminated using one of the last four relations. The resulting normal form is $a p+(n-a)q$, with $n$ its @{term:def:rank-of-free-module/rank}. Direct [evaluation]{.other-sense} of @{term:def:brown-invariant/normalized-gauss-sums} yields
 $$
 \operatorname{Br}(p)=1,\quad
 \operatorname{Br}(q)=-1,\quad
@@ -100,11 +100,11 @@ K_0(\mathcal Q_{2,W}^{\simeq})
 \cong\bZ\langle[q]\rangle\oplus
 (\bZ/4\bZ)\langle[p]-[q]\rangle.
 $$
-In particular, $[q]$ has infinite order and $[p]-[q]$ has exact order $4$.
+In particular, $[q]$ has infinite order and $[p]-[q]$ has [exact]{.other-sense} order $4$.
 :::
 
 ::: {.proof}
-By @thm:2elementary-decomposition the @{term:def:semigroup-monoid/monoid} of isometry classes has the complete presentation on $p,q,u,v$ with the six stated relations. @{term:def:group/initial-group} completion is left adjoint to forgetting inverses, so its abelian-group presentation has exactly the same generators and relations (@prop:k0-group-completion).
+By @thm:2elementary-decomposition the @{term:def:semigroup-monoid/monoid} of isometry classes has the [complete]{.other-sense} presentation on $p,q,u,v$ with the six stated relations. @{term:def:group/initial-group} completion is @{term:def:adjunction/left-adjoint} to forgetting inverses, so its abelian-group presentation has exactly the same generators and relations (@prop:k0-group-completion).
 
 Writing these relations additively, $u+p=2p+q$ and $v+p=3q$ give $u=p+q$ and $v=3q-p$. The relation $v+q=3p$ then gives $4(p-q)=0$. Substitution into $u+q=p+2q$, $2u=2v$, and $4p=4q$ produces identities or the same relation; hence the @{term:def:group/group} is presented by independent generators $q$ and $t=p-q$ with the single relation $4t=0$. Its universal presentation is $\bZ\langle q\rangle\oplus(\bZ/4\bZ)\langle t\rangle$. No further relation can arise because the cited @{term:def:semigroup-monoid/monoid} presentation is an @{term:def:isomorphism-of-objects/isomorphism} rather than merely a list of known isometries.
 :::

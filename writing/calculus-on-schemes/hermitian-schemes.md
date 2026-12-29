@@ -148,7 +148,7 @@ On a complex disc with $z=x+iy$, let $E$ be the trivial holomorphic bundle of @{
 $$
 \nabla_0=d,\qquad \nabla_1=d+dx\otimes B+dy\otimes J^EB
 $$
-both preserve $h$. Under the identification of targets in @rmk:calculus-compatible-holomorphic, $(\nabla_1-\nabla_0)(s)=dz\otimes Bs$, so both $(0,1)$ projections equal $\bar\partial_E$ on every smooth section. But $\nabla_1$ does not preserve $J^E$, since $B$ anticommutes with it and is nonzero. Therefore only $\nabla_0$ is a @{term:def:calculus-hermitian-connection}. Likewise the $(0,1)$ projection of $d+dx\otimes B$ is $\bar\partial_E+\tfrac12d\bar z\otimes B$, which is not complex-linear.
+both preserve $h$. Under the identification of @{term:def:codomain-of-a-map/targets} in @rmk:calculus-compatible-holomorphic, $(\nabla_1-\nabla_0)(s)=dz\otimes Bs$, so both $(0,1)$ projections equal $\bar\partial_E$ on every smooth section. But $\nabla_1$ does not preserve $J^E$, since $B$ anticommutes with it and is nonzero. Therefore only $\nabla_0$ is a @{term:def:calculus-hermitian-connection}. Likewise the $(0,1)$ projection of $d+dx\otimes B$ is $\bar\partial_E+\tfrac12d\bar z\otimes B$, which is not complex-linear.
 :::
 
 ## Hermitian schemes {#sec-calculus-hermitian-metrics-on-schemes}

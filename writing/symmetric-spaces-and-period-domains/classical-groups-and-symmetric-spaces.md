@@ -29,7 +29,7 @@ Here $*$ on quaternionic matrices is quaternionic conjugate transpose. Under the
 \operatorname{Sp}(2(p+q),\mathbb C)\cap\operatorname U(2p,2q),
 \end{align*}
 
-with the Hermitian form represented by $\operatorname{diag}(I_{p,q},I_{p,q})$ in the corresponding @{term:def:based-module}. The compact @{term:def:group/group} $\operatorname{Sp}(n)$ is also denoted $\operatorname{USp}(2n)$; the notation $\operatorname{USp}_n$ counts quaternionic dimension.
+with the Hermitian form [represented]{.other-sense} by $\operatorname{diag}(I_{p,q},I_{p,q})$ in the corresponding @{term:def:based-module}. The compact @{term:def:group/group} $\operatorname{Sp}(n)$ is also denoted $\operatorname{USp}(2n)$; the notation $\operatorname{USp}_n$ counts quaternionic dimension.
 
 :::{.definition #def:hsd-quaternionic-real-forms title="Quaternionic real forms" defines="$\operatorname{SU}^*(2n)$; so-star-2n|$\operatorname{SO}^*(2n)$"}
 Let $\jmath(z)=J_n\bar z$ on $\mathbb C^{2n}$. Define the @{term:def:group/groups} @{term:def:hsd-quaternionic-real-forms} and @{term:def:hsd-quaternionic-real-forms/so-star-2n} by

@@ -19,7 +19,7 @@ Its @{term:def:form-twist}
 $$
 E_{10}(2)=U(2)\oplus E_8(2)
 $$
-is @{term:def:even-bilinear-form/even} of @{term:def:signature} $(1,9)$ and, because $E_{10}$ is unimodular of @{term:def:rank-of-free-module/rank} $10$, the scaled-discriminant exact sequence (@prop:scaled-discriminant-ses) gives
+is @{term:def:even-bilinear-form/even} of @{term:def:signature} $(1,9)$ and, because $E_{10}$ is unimodular of @{term:def:rank-of-free-module/rank} $10$, the scaled-discriminant @{term:def:exact-pair} (@prop:scaled-discriminant-ses) gives
 $$
 A_{E_{10}(2)}\cong E_{10}/2E_{10}\cong(\ZZ/2\ZZ)^{10}.
 $$

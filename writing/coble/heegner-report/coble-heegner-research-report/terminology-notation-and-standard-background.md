@@ -70,7 +70,7 @@ On the specified one-node locus, the curve $C$ of @sec-anti-bicanonical is the e
 A quasipolarization is a @{term:def:nef-cone/nef} and big line bundle.
 A @{term:def:numerical-polarization/polarization} is @{term:def:ample-line-bundle}.
 In the Coble setting, the natural class on $\wV$ is @{term:def:orthogonal-complement/orthogonal} to the anti-bicanonical $(-4)$-curve and is therefore not @{term:def:ample-line-bundle}.
-It becomes @{term:def:ample-line-bundle} after contracting the complete null locus.
+It becomes @{term:def:ample-line-bundle} after contracting the [complete]{.other-sense} null locus.
 
 ## Period domains and Heegner divisors {#sec-period-terminology}
 
@@ -116,7 +116,7 @@ Type III @{term:def:dual-complex/dual-complexes} carry [canonical]{.other-sense}
 
 A @{term:def:coble-divisor-model} is a Kulikov or @{term:def:dlt-model} carrying a @{term:def:nef-cone/nef} extension of the distinguished divisor.
 Its integral-affine @{term:def:numerical-polarization/polarization} is a weighted balanced graph on the @{term:def:dual-complex} (see [@ABE22; @AE22]).
-A visible curve is a curve class represented by a path joining affine singularities with parallel monodromy.
+A visible curve is a curve class [represented]{.other-sense} by a path joining affine singularities with parallel monodromy.
 Collapsing such a path can merge two $I_1$ affine singularities into an $I_2$ singularity.
 
 ## KSBA and semitoroidal compactifications {#sec-compactification-terminology}

@@ -21,7 +21,7 @@ infinite.
 ::: {.proof}
 Take the character on $H^0(X,\omega_X)$.
 Its @{term:def:kernel-cokernel} is the symplectic subgroup, to which [@Muk88, Theorem 0.6] applies, and [@Muk88, Example 0.4] supplies the equality case.
-For the whole faithful action apply [@Kon99, §0, Theorem (1)–(2), p. 1245].
+For the whole @{term:def:permutation-representation/faithful} action apply [@Kon99, §0, Theorem (1)–(2), p. 1245].
 In the equality case its extension has normal subgroup $M_{20}$ and quotient $\ZZ/4\ZZ$, giving the asserted @{term:def:index}.
 :::
 
@@ -287,7 +287,7 @@ Then the sequence
 $$
 1\too A_1\too\Aut(X)\xrightarrow{f\mapsto f_*|_T}G_X\xrightarrow{\operatorname{ob}_X}A_2\too1
 $$
-is exact, with $A_1$ as in @cor:k3-aut-projection-kernels and $\operatorname{ob}_X$, $A_2$ as in @def:k3-mm-obstruction.
+is @{term:def:exact-pair/exact}, with $A_1$ as in @cor:k3-aut-projection-kernels and $\operatorname{ob}_X$, $A_2$ as in @def:k3-mm-obstruction.
 :::
 
 ::: {.proof}
@@ -382,7 +382,7 @@ In @cons:k3-aut-group-generators:
    $$
    1\too N\xrightarrow{n\mapsto(n,1)}P_S\times_Q G_X\xrightarrow{(s,t)\mapsto t}K\too1
    $$
-   is exact.
+   is @{term:def:exact-pair/exact}.
 3. The pairs returned in step 5 generate $P_S\times_Q G_X\cong\Aut(X)$.
 :::
 

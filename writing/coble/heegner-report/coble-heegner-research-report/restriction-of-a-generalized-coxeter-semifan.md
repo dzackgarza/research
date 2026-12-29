@@ -75,7 +75,7 @@ $$
 5&9,10,11,12&r_{14},r_{12},r_{11},r_{13}.
 \end{array}
 $$
-Cusp $1$ has no white node. The node order at each cusp, the coloured bond lists, the exact integral root representatives, and the resulting integral @{term:not:coxeter-polytope-faces} Gram matrices are printed in `computations/reports/coble_enriques-white-root-facets-run.txt`; the coloured graph match to Figures 7--8 is checked entry by entry in `computations/reports/coble_enriques-white-root-facets.py`.
+Cusp $1$ has no white node. The node order at each cusp, the coloured bond lists, the [exact]{.other-sense} integral root representatives, and the resulting integral @{term:not:coxeter-polytope-faces} Gram matrices are printed in `computations/reports/coble_enriques-white-root-facets-run.txt`; the coloured graph match to Figures 7--8 is checked entry by entry in `computations/reports/coble_enriques-white-root-facets.py`.
 
 Let $\delta$ be a white node and let $i,j$ range over every pair of distinct @{term:not:coxeter-polytope-faces/walls} other than $\delta^\perp$, including @{term:not:coxeter-polytope-faces/walls} @{term:def:orthogonal-complement/orthogonal} to $\delta$. Put $\theta_{ij}=\arccos g_{ij}$ and define $\phi_{ij}$ by
 $$
@@ -83,7 +83,7 @@ $$
  =\frac{g_{ij}+g_{\delta i}g_{\delta j}}
  {\sqrt{(1-g_{\delta i}^2)(1-g_{\delta j}^2)}}.
 $$
-The value $1$ denotes a parallel pair and a value $>1$ a pair that does not meet. The complete tables of these values have the following multisets.
+The value $1$ denotes a parallel pair and a value $>1$ a pair that does not meet. The [complete]{.other-sense} tables of these values have the following multisets.
 $$
 \begin{array}{c|c|c|r|r|r|r|r}
 \text{cusp}&\delta&\text{remaining walls}&\pi/2&\pi/3&\pi/4&
@@ -151,7 +151,7 @@ with values in $\QQ/2\ZZ$.
 :::
 
 ::: {.proof}
-The exact representatives of the nine roots satisfy $\delta^2=-2$ and $\gcd((\delta,\eta^\perp))=1$, as the transcript prints next to each candidate. By @lem:cusp-root-lift-independence it therefore suffices to compute on those representatives.
+The [exact]{.other-sense} representatives of the nine roots satisfy $\delta^2=-2$ and $\gcd((\delta,\eta^\perp))=1$, as the transcript prints next to each candidate. By @lem:cusp-root-lift-independence it therefore suffices to compute on those representatives.
 
 For each representative, an integral @{term:def:based-module} $B$ of $\delta^\perp$ gives the Gram matrix $H_\delta=BGB^{\mathit T}$, of @{term:def:rank-of-free-module/rank} $11$ and determinant $-2048$. The quadratic and @{term:def:discriminant/bilinear-discriminant-forms} of all nine matrices agree with those of $T_{\Co}$ and have the stated normal form (`computations/reports/coble_enriques-white-root-facets-run.txt`).
 
@@ -179,11 +179,11 @@ Cusp $2$ is the one cusp of $\fentwo$ at which this chamber occurs: at cusps $3$
 :::
 
 ::: {.proof}
-The exact representatives give $\bar S=\ZZ(e+f)\oplus E_8(2)$ in the @{term:def:based-module} used for Figure 7. For $i<10$, the projected normals are $w_i=r_i+\tfrac12(r_i,\delta)\delta$, integral vectors of $\bar S$; only $w_9=r_9+\delta$ differs from $r_i$. The record `computations/reports/coble_cusp2-restricted-semifan.py` and its transcript print these coordinates and verify $w_9^2=-2$, $w_i^2=-4$ for $i<9$, and the @{term:def:lattice-divisibility/divisibility} required for each @{term:def:reflection-in-a-vector/reflection} to be integral (@{term:def:lattice-divisibility/divisibility} $2$ at $w_9$ and at the eight $(-4)$-vectors). The nine hyperplanes are distinct because their Gram matrix is [nonsingular]{.other-sense}.
+The [exact]{.other-sense} representatives give $\bar S=\ZZ(e+f)\oplus E_8(2)$ in the @{term:def:based-module} used for Figure 7. For $i<10$, the projected normals are $w_i=r_i+\tfrac12(r_i,\delta)\delta$, integral vectors of $\bar S$; only $w_9=r_9+\delta$ differs from $r_i$. The record `computations/reports/coble_cusp2-restricted-semifan.py` and its transcript print these coordinates and verify $w_9^2=-2$, $w_i^2=-4$ for $i<9$, and the @{term:def:lattice-divisibility/divisibility} required for each @{term:def:reflection-in-a-vector/reflection} to be integral (@{term:def:lattice-divisibility/divisibility} $2$ at $w_9$ and at the eight $(-4)$-vectors). The nine hyperplanes are distinct because their Gram matrix is [nonsingular]{.other-sense}.
 
 All hypotheses of Case B of @thm:semifan-restriction hold. The @{term:not:hyperbolic-polytope-setting/mirror} $r_{10}$ is on the boundary of AEGS Figure 7's folded triangle, hence relevant by Definition 5.4. Its only nonorthogonal incidence is the double bond $9-10$, which has the [even]{.other-sense} label $4$. The projected roots are reflective (@def:reflective-lattice) by the preceding paragraph. @prop:facet-angles-aegs gives only $\pi/2,\pi/3,\pi/4$ as intersecting induced angles, with no parallel pair at this candidate. Relevance is collision-free because the nine restricted hyperplanes are distinct, and the sole irrelevant @{term:not:coxeter-polytope-faces} (the spur) is @{term:def:orthogonal-complement/orthogonal} to the cut @{term:not:hyperbolic-polytope-setting/mirror}, so the effective marking is the literal inherited one by part 3. Therefore $C_\delta$ is a fundamental chamber of $W_\delta$, and intersection is the @{term:def:generalized-coxeter-semifan/generalized-coxeter-semifan} with the inherited marking.
 
-Now let $W_\delta$ be generated by these nine projected @{term:def:reflection-in-a-vector/reflections}. Their Gram matrix in the displayed AN order is exactly that of @thm:coble-cusp-chamber, namely a chain $v_1-\cdots-v_8$ with $v_7-v_8$ double and $v_8$ open, and the additional $v_9$ attached to $v_3$. Mapping the nine projected normals to the corresponding normals of the AN chamber @{term:def:group-orbit/preserves} all pairings; it therefore induces an isometry between their real spans and identifies the two simplicial chamber @{term:def:closed-cone/cones}. In particular, $C_\delta$ and the AN chamber have the same finite hyperbolic volume (@def:hyperbolic-volume), the AN chamber being of finite volume by @thm:coble-cusp-chamber's source in [@AN06, Table 1]. Also $W_\delta\subseteq W^{(2,4)}(\bar S)$ by the checked squares and divisibilities. The fundamental-covolumes of the two @{term:def:group/groups} are the volumes of these chambers, so
+Now let $W_\delta$ be generated by these nine projected @{term:def:reflection-in-a-vector/reflections}. Their Gram matrix in the displayed AN order is exactly that of @thm:coble-cusp-chamber, namely a chain $v_1-\cdots-v_8$ with $v_7-v_8$ double and $v_8$ open, and the additional $v_9$ attached to $v_3$. Mapping the nine projected normals to the corresponding normals of the AN chamber @{term:def:group-orbit/preserves} all pairings; it therefore induces an isometry between their real spans and identifies the two simplicial chamber @{term:def:closed-cone/cones}. In particular, $C_\delta$ and the AN chamber have the same finite hyperbolic volume (@def:hyperbolic-volume), the AN chamber being of finite volume by @thm:coble-cusp-chamber's [source]{.other-sense} in [@AN06, Table 1]. Also $W_\delta\subseteq W^{(2,4)}(\bar S)$ by the checked squares and divisibilities. The fundamental-covolumes of the two @{term:def:group/groups} are the volumes of these chambers, so
 $$
 [W^{(2,4)}(\bar S):W_\delta]
  =\frac{\operatorname{vol}(C_\delta)}

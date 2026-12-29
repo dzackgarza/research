@@ -103,7 +103,7 @@ Then the following hold [@AEGS25, Sec. 2.1].
 
 ::: {.proof}
 The smooth branch divisor gives a smooth connected cover.
-As $\OO_Y(2,2)=\omega_Y^{-1}$, adjunction gives $\omega_X=\OO_X$ and $\pi_*\OO_X=\OO_Y\oplus\omega_Y$ gives $h^1(\OO_X)=0$.
+As $\OO_Y(2,2)=\omega_Y^{-1}$, @{term:not:divisor-adjunction/adjunction} gives $\omega_X=\OO_X$ and $\pi_*\OO_X=\OO_Y\oplus\omega_Y$ gives $h^1(\OO_X)=0$.
 Changing the sign of $z$ is the deck transformation.
 Invariance of $f$ gives the lift fixing $z$, and composition with the deck transformation gives the only other lift.
 These sign changes commute and their product is the third @{term:def:endomorphism-monoid/involution}.
@@ -264,7 +264,7 @@ the parameter stack where the square-root line bundle is part of the
 data; the universal branch equation over [projective]{.other-sense} coefficient space
 alone does not choose that square root. Taking the closure of each
 @{term:def:codomain-of-a-map/image} in the coarse KSBA moduli space, then normalizing, gives the
-branch, K3, and Enriques compactifications. The finite-cover comparison
+branch, K3, and Enriques compactifications. The finite-cover [comparison]{.other-sense}
 is developed in @sec-abcde-surfaces and the classifying map in
 @prop:enriques-involution-extends.
 

@@ -101,7 +101,7 @@ Riemann--Hurwitz gives $\psi^*K_{\wV}\sim-E$, so
 $$
 \psi^*(2L+K_{\wV})\sim2H-E\sim\wR=\psi^*R_{\wV}.
 $$
-@{term:def:pullback-of-divisor/initial-pullback} on $\Pic(\wV)$ is injective: its @{term:def:kernel-cokernel} is killed by the degree-two @{term:not:lattice-basic-invariants}, and the Picard @{term:def:group/group} of the smooth rational surface $\wV$ is torsion [free]{.other-sense}. Thus $R_{\wV}\sim2L+K_{\wV}$. The pushforward identity is $\psi_*\wR=2R_{\wV}$.
+@{term:def:pullback-of-divisor/initial-pullback} on $\Pic(\wV)$ is @{term:def:injective-map/injective}: its @{term:def:kernel-cokernel} is killed by the degree-two @{term:not:lattice-basic-invariants}, and the Picard @{term:def:group/group} of the smooth rational surface $\wV$ is torsion [free]{.other-sense}. Thus $R_{\wV}\sim2L+K_{\wV}$. The pushforward identity is $\psi_*\wR=2R_{\wV}$.
 
 Using $H^2=4$, $H\cdot E=0$, $E^2=-2$ and $C\sim-2K_{\wV}$ gives
 $$
@@ -109,7 +109,7 @@ R_{\wV}^2=\frac{(2H-E)^2}{2}=7,\qquad
 R_{\wV}\cdot C=(2H-E)\cdot E=2,\qquad
 K_{\wV}\cdot R_{\wV}=-1.
 $$
-Adjunction then yields
+@{term:not:divisor-adjunction/initial-adjunction} then yields
 $$
 2p_a(R_{\wV})-2=R_{\wV}^2+K_{\wV}\cdot R_{\wV}=6.
 $$
@@ -134,7 +134,7 @@ K_{\wV}
  =\mu^*K_{V^\sharp}-\frac12C.
 $$
 
-Consequently $2K_{V^\sharp}\sim0$, with exact global [canonical]{.other-sense} @{term:def:index} two. This uses contraction of the entire anti-bicanonical curve $C$, not merely the local $1/4(1,1)$ type. In particular $\wV$ is a @{term:def:terminal-coble-surface} whose full boundary is $\mu$-exceptional; contracting only part of a boundary in general gives a different @{term:def:canonical-bundle/canonical-class} relation.
+Consequently $2K_{V^\sharp}\sim0$, with [exact]{.other-sense} global [canonical]{.other-sense} @{term:def:index} two. This uses contraction of the entire anti-bicanonical curve $C$, not merely the local $1/4(1,1)$ type. In particular $\wV$ is a @{term:def:terminal-coble-surface} whose full boundary is $\mu$-exceptional; contracting only part of a boundary in general gives a different @{term:def:canonical-bundle/canonical-class} relation.
 
 Let $R^\sharp=\mu_*R_{\wV}$.
 Then

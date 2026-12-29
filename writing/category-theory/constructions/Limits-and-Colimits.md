@@ -37,28 +37,28 @@ The @{term:def:category-of-elements} $\int_{\mcc}\operatorname{Cone}(-,D)$ of @d
 
 ::: {.definition #def:limit title="Limits and colimits" defines="limit of $D$; limit cone; colimit; colimits|colimits; limit-cones|limit cones; initial-colimit|Colimit"}
 
-A @{term:def:limit} is a representation of $\operatorname{Cone}(-,D)$ (@def:representable-presheaf): an object $\lim D$ together with a @{term:def:cone/cone} $\lambda\colon\Delta\lim D\Rightarrow D$ inducing a natural @{term:def:isomorphism-of-objects/isomorphism}
+A @{term:def:limit} is a @{term:def:representable-presheaf} of $\operatorname{Cone}(-,D)$ (@def:representable-presheaf): an object $\lim D$ together with a @{term:def:cone/cone} $\lambda\colon\Delta\lim D\Rightarrow D$ inducing a natural @{term:def:isomorphism-of-objects/isomorphism}
 $$
 \Hom_{\mcc}(-,\lim D)\;\cong\;\operatorname{Cone}(-,D).
 $$
-The @{term:def:cone/cone} $\lambda$ is the @{term:def:limit/limit-cone}, and it is the @{term:def:representable-presheaf/universal-element} of the representation.
+The @{term:def:cone/cone} $\lambda$ is the @{term:def:limit/limit-cone}, and it is the @{term:def:representable-presheaf/universal-element} of the @{term:def:representable-presheaf}.
 Equivalently, $\lambda$ is a @{term:def:initial-terminal} of the category of @{term:def:cone/cones} over $D$.
-Dually, a @{term:def:limit/colimit} of $D$ is a representation of $\operatorname{Cone}(D,-)$, equivalently an @{term:def:initial-terminal/initial-object} of the category of cocones under $D$ [@Rie16, Definitions 3.1.5 and 3.1.6].
+Dually, a @{term:def:limit/colimit} of $D$ is a @{term:def:representable-presheaf} of $\operatorname{Cone}(D,-)$, equivalently an @{term:def:initial-terminal/initial-object} of the category of cocones under $D$ [@Rie16, Definitions 3.1.5 and 3.1.6].
 
 Limits of $D$ are unique up to a unique @{term:def:isomorphism-of-objects/isomorphism} compatible with the @{term:def:limit/limit-cones}, since @{term:def:initial-terminal/terminal-objects} are.
 :::
 
 ::: {.question #qst:colimit-functor-model title="What turns objectwise universal constructions into one functor?"}
 
-Fix the diagram shape $J$. Two constructions of the homotopy @{term:def:limit/colimit} agree up to equivalence on each diagram. What compares these choices as the diagram varies?
+Fix the diagram shape $J$. Two constructions of the homotopy @{term:def:limit/colimit} agree up to @{term:def:equivalence-of-objects} on each diagram. What compares these choices as the diagram varies?
 
 In an [ordinary]{.other-sense} category, choose a universal cocone $\eta_D\colon D\to\Delta C_D$ for each $D$. A natural transformation $u\colon D\to E$ gives the cocone $\eta_Eu$. Universality gives a unique arrow $C_u\colon C_D\to C_E$ with $\Delta(C_u)\eta_D=\eta_Eu$. The identity and composition laws follow by applying the same uniqueness to $\eta_D$ and to $\eta_Fvu$. Two choices of universal cocones consequently give a unique natural @{term:def:isomorphism-of-objects/isomorphism} compatible with their legs.
 
-In an $\infty$-category admitting $J$-shaped @{term:def:limit/colimits}, the corresponding structure is the adjunction
+In an $\infty$-category admitting $J$-shaped @{term:def:limit/colimits}, the corresponding structure is the @{term:def:adjunction}
 $
 \adj{\operatorname{Fun}(J,\mcc)}{\mcc}{\operatorname{colim}_J}{\Delta}.
 $
-Its mapping-space equivalence is natural in both the diagram and the target [@Lur18c, Definition 7.1.1.18, Tag 05Q9]. The @{term:def:subcategory} of universal cocones is contractible: its objects are @{term:def:initial-terminal/initial-objects} of the $\infty$-category of cocones under the fixed diagram, so [@Lur18c, Corollary 4.7.3.14, Tag 02HM] applies. To obtain a strict functor between specified categories presenting the homotopy theory, which representative of the induced map does the construction give for each arrow? How does it preserve composition on the nose, and how does its localization compare with the left adjoint?
+Its mapping-space @{term:def:equivalence-of-objects} is natural in both the diagram and the @{term:def:globular-boundary/target} (see [@Lur18c, Definition 7.1.1.18, Tag 05Q9]). The @{term:def:subcategory} of universal cocones is contractible: its objects are @{term:def:initial-terminal/initial-objects} of the $\infty$-category of cocones under the fixed diagram, so [@Lur18c, Corollary 4.7.3.14, Tag 02HM] applies. To obtain a strict functor between specified categories presenting the homotopy theory, which representative of the induced map does the construction give for each arrow? How does it preserve composition on the nose, and how does its localization compare with the @{term:def:adjunction/left-adjoint}?
 :::
 
 ## Named shapes {#sec-named-shapes}
@@ -126,18 +126,18 @@ For @{term:def:preorder-category/posets} $P,Q$, an @{term:def:galois-connection}
 $$
 q\leq F(p)\quad\Longleftrightarrow\quad p\leq G(q).
 $$
-Equivalently $F\colon P\to Q^{\opop}$ is left adjoint to $G\colon Q^{\opop}\to P$ [@Mac98, §IV.5, Thm. 1].
+Equivalently $F\colon P\to Q^{\opop}$ is @{term:def:adjunction/left-adjoint} to $G\colon Q^{\opop}\to P$ [@Mac98, §IV.5, Thm. 1].
 :::
 
 The shapes for products, @{term:def:pullback-square/pullbacks}, @{term:def:pullback-square/pushouts}, and towers are @{term:def:preorder-category/posets}.
 The parallel pair is not a @{term:def:preorder-category}, since it has two distinct @{term:def:cells/morphisms} between the same pair of objects; it is the @{term:def:free-category/free-category} on a graph with two parallel @{term:def:free-category/edges}.
 
-::: {.definition #def:free-category title="Free categories on graphs" defines="directed graph; underlying graph; free category; insertion; path; paths; edge; undirected graph; loop; edges"}
+::: {.definition #def:free-category title="Free categories on graphs" defines="directed graph; underlying graph; free category; insertion; path; paths; edge; undirected graph; loop; edges; source; target"}
 
-A @{term:def:free-category} $G$ consists of a set $O$ of vertices, a set $A$ of @{term:def:free-category/edges}, and functions $\del_0,\del_1\colon A\to O$ assigning to each @{term:def:free-category/edge} its source and target; a @{term:def:cells/morphism} of graphs is a pair of functions commuting with $\del_0$ and $\del_1$.
+A @{term:def:free-category} $G$ consists of a set $O$ of vertices, a set $A$ of @{term:def:free-category/edges}, and functions $\del_0,\del_1\colon A\to O$ assigning to each @{term:def:free-category/edge} its @{term:def:free-category/source} and @{term:def:free-category/target}; a @{term:def:cells/morphism} of graphs is a pair of functions commuting with $\del_0$ and $\del_1$.
 Every category $\mcc$ has an @{term:def:free-category/underlying-graph} $U\mcc$ with the same objects and @{term:def:cells/morphisms}, and this defines $U\colon\mathbf{Cat}\to\mathbf{Grph}$.
 
-A directed @{term:def:free-category/path} is a finite sequence of @{term:def:free-category/edges} in which the target of each @{term:def:free-category/edge} is the source of the next. At each vertex we also allow the empty sequence.
+A directed @{term:def:free-category/path} is a finite sequence of @{term:def:free-category/edges} in which the @{term:def:free-category/target} of each @{term:def:free-category/edge} is the @{term:def:free-category/source} of the next. At each vertex we also allow the empty sequence.
 
 The @{term:def:free-category/free-category} $F(G)$ on a graph $G$ has the vertices of $G$ as objects and finite directed @{term:def:free-category/paths} in $G$ as @{term:def:cells/morphisms}, with composition given by concatenation and the empty path at a vertex as its identity.
 The insertion $\eta\colon G\to UF(G)$ is universal: every @{term:def:cells/morphism} of graphs $G\to U\mcc$ extends along $\eta$ to a unique functor $F(G)\to\mcc$, so that
@@ -181,7 +181,7 @@ p_uf=p_{\operatorname{cod}u},
 p_ug=D(u)\circ p_{\dom u},
 $$
 with @{term:def:limit/limit-cone} $\lambda_j=p_j\circ e$ for the equalizer $e$.
-Consequently a category with equalizers and all small products is complete (@def:complete), and a category with a @{term:def:initial-terminal}, binary products, and equalizers is @{term:def:complete/finitely-complete} (see [@Mac98, §V.2, Theorem 1 and Corollaries 1–2]).
+Consequently a category with equalizers and all small products is @{term:def:complete/complete}, and a category with a @{term:def:initial-terminal}, binary products, and equalizers is @{term:def:complete/finitely-complete} (see [@Mac98, §V.2, Theorem 1 and Corollaries 1–2]).
 :::
 
 ::: {.proof}
@@ -190,7 +190,7 @@ This is [@Mac98, §V.2, Theorem 1 and Corollaries 1-2].
 :::
 
 A @{term:def:initial-terminal} and @{term:def:pullback-square/pullbacks} also suffice for finite completeness: the product $X\times Y$ is the @{term:def:pullback-square} of $X\to *\from Y$, and the equalizer of $f,g\colon X\to Y$ is the @{term:def:pullback-square} of $(\id,f)$ and $(\id,g)\colon X\to X\times Y$.
-Completeness is a stronger hypothesis than finite completeness, and a small category that is complete is a @{term:def:preorder-category} with all small meets [@Mac98, §V.2, Proposition 3].
+Completeness is a stronger hypothesis than finite completeness, and a small category that is @{term:def:complete/complete} is a @{term:def:preorder-category} with all small meets [@Mac98, §V.2, Proposition 3].
 
 ## Preservation, reflection, and creation {#sec-preservation}
 
@@ -217,7 +217,7 @@ $$
 $$
 that is universal among arrows from $\mca^{K}$ to $T$: every pair $(S,\sigma\colon S\circ K\Rightarrow T)$ factors as $\sigma=\eps\cdot(\alpha K)$ for a unique $\alpha\colon S\Rightarrow\operatorname{Ran}_KT$.
 Dually, a @{term:def:kan-extension/left-kan-extension} is a pair $(\operatorname{Lan}_KT,\;\eta\colon T\Rightarrow(\operatorname{Lan}_KT)\circ K)$ universal among arrows from $T$ to $\mca^{K}$ [@Mac98, §X.3].
-When these exist for every $T$, they are the adjoints of precomposition:
+When these exist for every $T$, they are the @{term:def:adjunction/adjoints} of precomposition:
 $$
 \adj{\mca^{M}}{\mca^{\mcc}}{\operatorname{Lan}_K}{\mca^{K}},
 \qquad

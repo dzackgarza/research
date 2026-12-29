@@ -22,7 +22,7 @@ is an object of $\mathcal B_{R,R}$.
 ::: {.proposition #prop:hyperbolic-adjoint title="The adjoint map of a hyperbolic form"}
 
 Let $\operatorname{can}_M\colon M\to M^{**}$ be the biduality map of @def:closed-monoidal, $\operatorname{can}_M(x)(\psi)=\psi(x)$.
-Under the [canonical]{.other-sense} @{term:def:isomorphism-of-objects/isomorphism} $(M\oplus M^{*})^{*}\cong M^{*}\oplus M^{**}$, the adjoint map of @def:polarization is
+Under the [canonical]{.other-sense} @{term:def:isomorphism-of-objects/isomorphism} $(M\oplus M^{*})^{*}\cong M^{*}\oplus M^{**}$, the @{term:def:pairing-adjoints/adjoint} map of @def:polarization is
 $$
 h_M^{\sharp}\colon M\oplus M^{*}\too M^{*}\oplus M^{**},
 \qquad
@@ -37,8 +37,8 @@ A functional on a @{term:def:preadditive/biproduct} restricts to its two summand
 Apply it to $\lambda=h_M^{\sharp}(x,\varphi)$, whose value on $(y,\psi)$ is $\psi(x)+\varphi(y)$: the restriction to $M\oplus0$ is $y\mapsto\varphi(y)$, which is $\varphi$, and the restriction to $0\oplus M^{*}$ is $\psi\mapsto\psi(x)$, which is $\operatorname{can}_M(x)$.
 So $h_M^{\sharp}$ is the @{term:def:cells/morphism} displayed, and its two components are $\varphi$ and $\operatorname{can}_M(x)$.
 
-After interchanging the source summands, $h_M^{\sharp}$ is $\id_{M^{*}}\oplus\operatorname{can}_M$.
-In the original order its @{term:def:kernel-cokernel} is $\ker\operatorname{can}_M\oplus0\subseteq M\oplus M^*$, so it is injective exactly when $\operatorname{can}_M$ is. The displayed direct-sum map is an @{term:def:isomorphism-of-objects/isomorphism} exactly when $\operatorname{can}_M$ is, since its other component is $\id_{M^{*}}$.
+After interchanging the @{term:def:globular-boundary} summands, $h_M^{\sharp}$ is $\id_{M^{*}}\oplus\operatorname{can}_M$.
+In the original order its @{term:def:kernel-cokernel} is $\ker\operatorname{can}_M\oplus0\subseteq M\oplus M^*$, so it is @{term:def:injective-map/injective} exactly when $\operatorname{can}_M$ is. The displayed direct-sum map is an @{term:def:isomorphism-of-objects/isomorphism} exactly when $\operatorname{can}_M$ is, since its other component is $\id_{M^{*}}$.
 By @def:polarization, nondegeneracy of $h_M$ is vanishing of $\ker h_M^{\sharp}$ and perfection is vanishing of $\ker h_M^{\sharp}$ and $\operatorname{coker}h_M^{\sharp}$, so the two @{term:def:equivalence-of-objects/equivalences} asserted follow.
 :::
 
@@ -49,8 +49,8 @@ For a @{term:def:finitely-generated-projective-module} $R$-module $M$, the bidua
 
 ::: {.proof}
 
-Evaluation commutes (@def:commutative-diagram) with finite @{term:def:preadditive/biproducts}: $\operatorname{can}_{M\oplus M'}=\operatorname{can}_M\oplus\operatorname{can}_{M'}$, since a functional on a @{term:def:preadditive/biproduct} is a pair of functionals and evaluation is componentwise.
-For a @{term:def:free-module/free} module of finite @{term:def:rank-of-free-module/rank}, $\operatorname{can}_{R^{n}}\colon R^{n}\to(R^{n})^{**}\cong R^{n}$ is the identity, because a functional is determined by its values on a @{term:def:based-module} and evaluation against the @{term:def:dualizable-object/dual} @{term:def:based-module} returns those values.
+@{term:def:dualizable-object/initial-evaluation} commutes (@def:commutative-diagram) with finite @{term:def:preadditive/biproducts}: $\operatorname{can}_{M\oplus M'}=\operatorname{can}_M\oplus\operatorname{can}_{M'}$, since a functional on a @{term:def:preadditive/biproduct} is a pair of functionals and @{term:def:dualizable-object/evaluation} is componentwise.
+For a @{term:def:free-module/free} module of finite @{term:def:rank-of-free-module/rank}, $\operatorname{can}_{R^{n}}\colon R^{n}\to(R^{n})^{**}\cong R^{n}$ is the identity, because a functional is determined by its values on a @{term:def:based-module} and @{term:def:dualizable-object/evaluation} against the @{term:def:dualizable-object/dual} @{term:def:based-module} returns those values.
 
 A @{term:def:finitely-generated-projective-module} module is a summand of a finitely generated (@def:module-subcategories) @{term:def:free-module}, $M\oplus M'\cong R^{n}$.
 Then $\operatorname{can}_M\oplus\operatorname{can}_{M'}\cong\operatorname{can}_{R^{n}}\cong\id$, and a summand of an @{term:def:isomorphism-of-objects/isomorphism} is an @{term:def:isomorphism-of-objects/isomorphism}: if $f\oplus g$ is @{term:def:equivalence-of-categories/invertible}, its inverse has components $f^{-1}$ and $g^{-1}$ under the same @{term:def:preadditive/biproduct} decomposition.
@@ -68,7 +68,7 @@ Then $H(M)$ is a unimodular $R$-lattice in the sense of @def:lattice and @def:un
 The @{term:def:dualizable-object/dual} $M^{*}=\Hom_R(M,R)$ of a @{term:def:finitely-generated-projective-module} module is @{term:def:finitely-generated-projective-module}: a decomposition $M\oplus M'\cong R^{n}$ gives $M^{*}\oplus M'^{*}\cong(R^{n})^{*}\cong R^{n}$, because $\Hom_R(-,R)$ carries finite @{term:def:preadditive/biproducts} to finite @{term:def:preadditive/biproducts}.
 So $M\oplus M^{*}$ is @{term:def:finitely-generated-projective-module} and $H(M)$ is an $R$-lattice in the sense of @def:lattice.
 
-By @lem:double-dual-fg-projective the biduality map $\operatorname{can}_M$ is an @{term:def:isomorphism-of-objects/isomorphism}, so by @prop:hyperbolic-adjoint the adjoint (@def:polarization) $h_M^{\sharp}$ is an @{term:def:isomorphism-of-objects/isomorphism}.
+By @lem:double-dual-fg-projective the biduality map $\operatorname{can}_M$ is an @{term:def:isomorphism-of-objects/isomorphism}, so by @prop:hyperbolic-adjoint the @{term:def:pairing-adjoints/adjoint} (@def:polarization) $h_M^{\sharp}$ is an @{term:def:isomorphism-of-objects/isomorphism}.
 Vanishing of the @{term:def:polarization/radical} and the @{term:def:polarization/coradical} is then nondegeneracy and perfection by @def:polarization, so $h_M$ is @{term:def:polarization/perfect}.
 
 By @thm:double-complex, $A_{H(M)}^\sharp\cong\operatorname{coker}h_M^\sharp=0$, which is unimodularity by @def:unimodular. For $R=\bZ$, the @{term:def:lattice-level/bilinear-denominator} is $1$, so the discriminant object of @def:discriminant is $(0,0,0)$.
@@ -150,7 +150,7 @@ Then $X\perp Y$ is @{term:def:lagrangian/metabolic}, with lagrangian $N_X\perp N
 
 @{term:def:orthogonal-complement/initial-orthogonal} complementation in an @{term:def:orthogonal-sum} is componentwise, so $(N_X\oplus N_Y)^\perp=N_X\oplus N_Y$. It is a direct summand.
 
-For tensor product, restriction after the @{term:def:polarization/perfect} adjoint gives a @{term:def:split-short-exact-sequence/split-exact-sequence}
+For tensor product, restriction after the @{term:def:polarization/perfect} @{term:def:pairing-adjoints/adjoint} gives a @{term:def:split-short-exact-sequence/split-exact-sequence}
 $$
 0\longrightarrow N_X\longrightarrow X
 \xrightarrow{x\mapsto b_X(x,-)|_{N_X}}N_X^*
@@ -210,7 +210,7 @@ If both are @{term:def:polarization/nondegenerate} then $L\perp L'$ is @{term:de
 
 ::: {.proof}
 
-Under $(L\oplus L')^{*}\cong L^{*}\oplus L'^{*}$ the adjoint (@def:polarization) of the @{term:def:orthogonal-sum} is $b_{L\perp L'}^{\sharp}=b_L^{\sharp}\oplus b_{L'}^{\sharp}$, by @def:orthogonal-sum: the mixed terms vanish, so the components of $b_{L\perp L'}^{\sharp}(x,x')$ are $b_L^{\sharp}(x)$ and $b_{L'}^{\sharp}(x')$.
+Under $(L\oplus L')^{*}\cong L^{*}\oplus L'^{*}$ the @{term:def:pairing-adjoints/adjoint} (@def:polarization) of the @{term:def:orthogonal-sum} is $b_{L\perp L'}^{\sharp}=b_L^{\sharp}\oplus b_{L'}^{\sharp}$, by @def:orthogonal-sum: the mixed terms vanish, so the components of $b_{L\perp L'}^{\sharp}(x,x')$ are $b_L^{\sharp}(x)$ and $b_{L'}^{\sharp}(x')$.
 A @{term:def:preadditive/biproduct} @{term:def:cells/morphism} has zero @{term:def:kernel-cokernel} exactly when both components do, and is an @{term:def:isomorphism-of-objects/isomorphism} exactly when both components are, so the two assertions follow from @def:polarization and @def:unimodular.
 The underlying module of an @{term:def:orthogonal-sum} of @{term:def:lattice/lattices} is @{term:def:finitely-generated-projective-module}, being a @{term:def:preadditive/biproduct} of such.
 :::
@@ -232,7 +232,7 @@ For $R=\bZ$ and $L$ @{term:def:form-axioms/symmetric} and @{term:def:polarizatio
 
 ::: {.proof}
 
-The adjoint (@def:polarization) of an @{term:def:orthogonal-sum} is the @{term:def:orthogonal-sum} of the adjoints, as in @prop:orthogonal-sum-unimodular, and the [canonical]{.other-sense} @{term:def:isomorphism-of-objects/isomorphism} of @{term:def:metric-dual/duals} identifies $b_{S(L)}^{\sharp}$ with $b_L^{\sharp}\oplus h_R^{\sharp}$.
+The @{term:def:pairing-adjoints/adjoint} (@def:polarization) of an @{term:def:orthogonal-sum} is the @{term:def:orthogonal-sum} of the @{term:def:pairing-adjoints/adjoints}, as in @prop:orthogonal-sum-unimodular, and the [canonical]{.other-sense} @{term:def:isomorphism-of-objects/isomorphism} of @{term:def:metric-dual/duals} identifies $b_{S(L)}^{\sharp}$ with $b_L^{\sharp}\oplus h_R^{\sharp}$.
 By @prop:hyperbolic-lattice, $h_R^{\sharp}$ is an @{term:def:isomorphism-of-objects/isomorphism}. @{term:def:kernel-cokernel/initial-cokernels} in $R\text{-}\mathbf{Mod}$ satisfy $\operatorname{coker}(f\oplus g)\cong\operatorname{coker}f\oplus\operatorname{coker}g$, so the asserted module @{term:def:isomorphism-of-objects/isomorphism} follows from $\operatorname{coker}h_R^{\sharp}=0$. For @{term:def:polarization/nondegenerate} $L$, @thm:double-complex identifies these @{term:def:kernel-cokernel/cokernels} with $A_{S(L)}^\sharp$ and $A_L^\sharp$.
 
 For the discriminant forms assume $R=\bZ$ and $L$ @{term:def:form-axioms/symmetric} and @{term:def:polarization/nondegenerate}. Then $H(R)$ is unimodular by @prop:hyperbolic-lattice, so $H(R)^{\#}=H(R)$ inside $H(R)\tensor_RK$ by @def:metric-dual, and
@@ -255,9 +255,9 @@ Consequently $S^{n}(L)$ is not unimodular, and $S^{n}(L)$ is not isometric to $H
 ::: {.proof}
 
 Iterating @prop:stabilization-discriminant identifies every $\operatorname{coker}b_{S^{n}(L)}^\sharp$ with the nonzero module $\operatorname{coker}b_L^\sharp$.
-A @{term:def:unimodular/unimodular-lattice} has @{term:def:equivalence-of-categories/invertible} adjoint by @def:unimodular and @thm:double-complex, so $S^{n}(L)$ is not unimodular.
-An isometry $f\colon L\to L'$ satisfies $b_L^\sharp=f^*b_{L'}^\sharp f$, where $f^*\colon (L')^*\to L^*$ is precomposition with $f$. Both $f$ and $f^*$ are @{term:def:isomorphism-of-objects/isomorphisms}, so they induce an @{term:def:isomorphism-of-objects/isomorphism} of the adjoint @{term:def:kernel-cokernel/cokernels}.
-If $S^{n}(L)$ were isometric to $H(P)$ for a @{term:def:finitely-generated-projective-module} $P$, its adjoint @{term:def:kernel-cokernel/cokernel} would therefore vanish by @prop:hyperbolic-lattice, a contradiction.
+A @{term:def:unimodular/unimodular-lattice} has @{term:def:equivalence-of-categories/invertible} @{term:def:pairing-adjoints/adjoint} by @def:unimodular and @thm:double-complex, so $S^{n}(L)$ is not unimodular.
+An isometry $f\colon L\to L'$ satisfies $b_L^\sharp=f^*b_{L'}^\sharp f$, where $f^*\colon (L')^*\to L^*$ is precomposition with $f$. Both $f$ and $f^*$ are @{term:def:isomorphism-of-objects/isomorphisms}, so they induce an @{term:def:isomorphism-of-objects/isomorphism} of the @{term:def:pairing-adjoints/adjoint} @{term:def:kernel-cokernel/cokernels}.
+If $S^{n}(L)$ were isometric to $H(P)$ for a @{term:def:finitely-generated-projective-module} $P$, its @{term:def:pairing-adjoints/adjoint} @{term:def:kernel-cokernel/cokernel} would therefore vanish by @prop:hyperbolic-lattice, a contradiction.
 :::
 
 ::: {.example #ex:stabilizing-rank-one title="Stabilizing a rank-one lattice"}
@@ -273,12 +273,12 @@ By @prop:stabilization-discriminant, $A_{S^{n}(L)}^\sharp\cong\bZ/2\bZ$ for ever
 
 ## Symmetric Witt classes {#sec-witt-classes}
 
-Throughout this section, $W(R)$ denotes the classical @{term:def:form-axioms/symmetric} Witt ring. Both the forms being compared and the @{term:def:lagrangian/metabolic-forms} used in the comparison are @{term:def:form-axioms/symmetric}; no passage from the broader bilinear category is implicit.
+Throughout this section, $W(R)$ denotes the classical @{term:def:form-axioms/symmetric} Witt ring. Both the forms being compared and the @{term:def:lagrangian/metabolic-forms} used in the [comparison]{.other-sense} are @{term:def:form-axioms/symmetric}; no passage from the broader bilinear category is implicit.
 
 ::: {.example #ex:rank-one-forms title="Rank-one forms"}
 
 For $a\in R$ write $\langle a\rangle$ for the object $(R,b_a)$ of $\mathcal B_{R,R}$ with $b_a(x,y)=axy$.
-Under the @{term:def:isomorphism-of-objects/isomorphism} $R^{*}\cong R$, $f\mapsto f(1)$, the adjoint map of @def:polarization is multiplication by $a$.
+Under the @{term:def:isomorphism-of-objects/isomorphism} $R^{*}\cong R$, $f\mapsto f(1)$, the @{term:def:pairing-adjoints/adjoint} map of @def:polarization is multiplication by $a$.
 So $\langle a\rangle$ is @{term:def:polarization/nondegenerate} exactly when $a$ is not a zero divisor, and unimodular exactly when $a$ is a unit.
 In particular $\langle1\rangle$ is unimodular over every commutative ring.
 Over $R=\bZ/4\bZ$ the form $\langle2\rangle$ has $\ker b_2^{\sharp}=2\bZ/4\bZ$, so it is @{term:def:definiteness}.
@@ -372,7 +372,7 @@ with $\langle1\rangle$ as in @ex:rank-one-forms and [@MH73, Cor. II.4.4].
 
 The @{term:def:isomorphism-of-objects/isomorphism} is [@MH73, Cor. II.4.4].
 Alternatively, with $\sigma(L)=p-q$ the @{term:def:signature} of @def:signature, $\sigma$ is additive and multiplicative on representatives, because orthogonality concatenates diagonalizations and the tensor product of @{term:def:orthogonal-complement/orthogonal} @{term:def:based-module/bases} is @{term:def:orthogonal-complement/orthogonal} (@prop:tensor-gram) (@thm:sylvester); it vanishes on @{term:def:lagrangian/metabolic-forms}, a @{term:def:lagrangian/lagrangian} having dimension $\tfrac12\dim$ and a totally @{term:def:orthogonal-complement/isotropic} subspace of a real form of @{term:def:signature} $(p,q)$ at most $\min(p,q)$; so it descends.
-Surjectivity is represented by $\langle1\rangle^{\perp n}$ for $n\geq0$ and by $\langle-1\rangle^{\perp(-m)}$ for $m<0$.
+Surjectivity is [represented]{.other-sense} by $\langle1\rangle^{\perp n}$ for $n\geq0$ and by $\langle-1\rangle^{\perp(-m)}$ for $m<0$.
 For injectivity, a @{term:def:form-axioms/symmetric} @{term:def:unimodular/unimodular-lattice} with $\sigma(L)=0$ has @{term:def:rank-of-free-module/rank} zero or is @{term:def:definiteness/indefinite} with $p=q>0$. In the latter case it is a sum of copies of $\langle1\rangle\perp\langle-1\rangle$ or of the @{term:def:hyperbolic-plane} by @thm:indefinite-unimodular-classification, both @{term:def:lagrangian/metabolic}.
 :::
 

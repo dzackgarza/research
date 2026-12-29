@@ -2,8 +2,8 @@
 
 ## Higher categories
 
-The category tower, @{term:def:closed-monoidal/internal-hom}, and adjunctions in @def:infinity-category-universe, @def:internal-hom, and @def:core are axioms of the framework.
-Kerodon [@Lur18c] supplies model-specific comparison results for quasicategories, cores, groupoid completion, equivalences, and truncated objects.
+The category tower, @{term:def:closed-monoidal/internal-hom}, and @{term:def:adjunction/adjunctions} in @def:infinity-category-universe, @def:internal-hom, and @def:core are axioms of the framework.
+Kerodon [@Lur18c] supplies model-specific [comparison]{.other-sense} results for quasicategories, cores, groupoid completion, @{term:def:equivalence-of-objects/equivalences}, and truncated objects.
 The [ordinary]{.other-sense} categorical specialization uses [@MM12].
 
 ## Categories of elements
@@ -21,7 +21,7 @@ Pseudo-pullbacks and their relation to strict @{term:def:pullback-square/pullbac
 ## Forms, lattices, and arithmetic invariants
 
 Integral @{term:def:lattice/lattices} and their discriminant forms are treated in [@Nik80].
-The exact sequence in @thm:miranda-morrison follows [@MM09, Thm. V.5.1].
+The @{term:def:exact-pair} in @thm:miranda-morrison follows [@MM09, Thm. V.5.1].
 The pointed-set sequence used to distinguish a @{term:def:fiber-over-point/fiber} after $\pi_0$ from the components of a homotopy @{term:def:fiber-over-point/fiber} is in [@May99].
 
 Associative unital $R$-algebras as @{term:def:monoid-object/monoids} in $R\text{-}\mathbf{Mod}$ follow [@nlab:associative_algebra], which also supplies the @{term:def:subcategory} $R\text{-}\mathbf{CAlg}$ of commutative objects.

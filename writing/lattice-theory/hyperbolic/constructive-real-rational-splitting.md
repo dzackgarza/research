@@ -36,7 +36,7 @@ $$A_n+t(G-A_n)=A_n\qty{I+tA_n^{-1}(G-A_n)}$$
 is [invertible]{.other-sense} by the geometric series. Its inertia is constant along the @{term:def:path-connectedness}, so the rational inertia of $A_n$ is that of $G$. Since $G^{-1}$ exists, for large $n$ one has $\|A_n^{-1}\|_\infty\le2\|G^{-1}\|_\infty$, and $K_ne_n\to0$. Every stage uses rational decisions. @{term:def:rank-of-free-module/initial-rank} zero gives $(0,0)$.
 :::
 
-The same argument works with measured row-sum errors from outward-rounded ball endpoints. If midpoint and half-width are rational, take the maximum row sum of half-widths for $e$. The matrix and its inverse remain exact rational data. A fixed precision cutoff is not a singularity test.
+The same argument works with measured row-sum errors from outward-rounded ball endpoints. If midpoint and half-width are rational, take the maximum row sum of half-widths for $e$. The matrix and its inverse remain [exact]{.other-sense} rational data. A fixed precision cutoff is not a singularity test.
 
 For $x=\lim_n(1+2^{-n})=1$, the form $\operatorname{diag}(x,-1)$ has @{term:def:signature} $(1,1)$. The positive matrix
 $$\begin{pmatrix}1&\pi\\\pi&\pi^2+2^{-512}\end{pmatrix}$$
@@ -59,9 +59,9 @@ Thus they form a @{term:def:based-module}, the perpendicular remains [nonsingula
 
 For each nonzero diagonal square $d_i$, enclosure refinement eventually decides its sign. Put $r_i=\sqrt{|d_i|}$ and normalize $v_i/r_i$. Pair opposite signs as in the proof of @thm:real-hyperbolic-index. The inverse first applies the retained diagonalization inverse, then multiplies coordinates by $r_i$, then uses the displayed two-coordinate change. The forward map evaluates on the selected generators of the @{term:def:orthogonal-sum}. The coordinate identities prove both inverse composites.
 
-For $\langle\pi,-1\rangle$, the vectors $p=\pi^{-1/2}e_1$ and $n=e_2$ have unit squares of opposite sign. Their @{term:def:definiteness/hyperbolic} combinations give a Witt isometry and inverse in the original real space. The positive square $\pi$ is represented by $e_1$; $\langle\pi\rangle$ embeds in $\langle1\rangle$ by multiplication by $\sqrt\pi$, and it cannot embed in $\langle-1\rangle$.
+For $\langle\pi,-1\rangle$, the vectors $p=\pi^{-1/2}e_1$ and $n=e_2$ have unit squares of opposite sign. Their @{term:def:definiteness/hyperbolic} combinations give a Witt isometry and inverse in the original real space. The positive square $\pi$ is [represented]{.other-sense} by $e_1$; $\langle\pi\rangle$ embeds in $\langle1\rangle$ by multiplication by $\sqrt\pi$, and it cannot embed in $\langle-1\rangle$.
 
-A prescribed nonzero @{term:not:lattice-basic-invariants} $a$ is represented by $v_i\sqrt{a/d_i}$ when a diagonal square has its sign. If $a=0$, opposite signs give a nonzero @{term:def:isotropic-subspace/isotropic-vector}. A @{term:def:definiteness/definite} form has no nonzero @{term:def:isotropic-subspace/isotropic-vector}. The zero status of the requested $a$ is a separate hypothesis: equality to zero is not uniformly decidable from a computable-real presentation. This distinction also applies to real embedding decisions. For [nonsingular]{.other-sense} source and target, an embedding exists exactly when the source positive and negative indices do not exceed the target indices. Match diagonal @{term:def:based-module} vectors by sign and scale each by $\sqrt{a_i/b_{\sigma(i)}}$. For equal dimensions retain the reverse scaling and the two diagonalization maps to obtain the inverse isometry.
+A prescribed nonzero @{term:not:lattice-basic-invariants} $a$ is [represented]{.other-sense} by $v_i\sqrt{a/d_i}$ when a diagonal square has its sign. If $a=0$, opposite signs give a nonzero @{term:def:isotropic-subspace/isotropic-vector}. A @{term:def:definiteness/definite} form has no nonzero @{term:def:isotropic-subspace/isotropic-vector}. The zero status of the requested $a$ is a separate hypothesis: equality to zero is not uniformly decidable from a computable-real presentation. This distinction also applies to real embedding decisions. For [nonsingular]{.other-sense} @{term:def:codomain-of-a-map/source} and @{term:def:codomain-of-a-map/target}, an embedding exists exactly when the @{term:def:codomain-of-a-map/source} positive and negative indices do not exceed the @{term:def:codomain-of-a-map/target} indices. Match diagonal @{term:def:based-module} vectors by sign and scale each by $\sqrt{a_i/b_{\sigma(i)}}$. For equal dimensions retain the reverse scaling and the two diagonalization maps to obtain the inverse isometry.
 
 If singular computable forms were given a uniform @{term:def:index} decision, it would decide whether a nonnegative computable real $a$ is zero: $\langle a,-1\rangle$ has @{term:def:index} zero for $a=0$ and one for $a>0$.
 
@@ -69,14 +69,14 @@ If singular computable forms were given a uniform @{term:def:index} decision, it
 
 ::: {.theorem #thm:rational-hyperbolic-splitting title="Rational hyperbolic splitting"}
 
-Exact isotropy decision and rational linear algebra construct an isometry
+[Exact]{.other-sense} isotropy decision and rational linear algebra construct an isometry
 $$U_{\bQ}^{\perp w}\perp A\xrightarrow{\sim}L,$$
 where $A$ is anisotropic and $w=h_{\bQ}(L)$.
 :::
 
 ::: {.proof}
 
-Work on the @{term:def:polarization/nondegenerate} quotient if necessary. Decide whether the current complement has a nonzero @{term:def:orthogonal-complement/isotropic} vector $e$. If so, solve $b(e,v)=1$ and put $f=v-q(v)e/2$. Then $q(f)=0$ and $b(e,f)=1$. [Split]{.other-sense} the pair by @prop:hyperbolic-summand-splits and repeat on its @{term:def:polarization/nondegenerate} complement. Each step removes two dimensions. The final complement is anisotropic by the exact stopping decision, and Witt decomposition makes the number of @{term:def:hyperbolic-plane/hyperbolic-planes} [maximal]{.other-sense} [Knebusch, *Specialization of Quadratic and Symmetric Bilinear Forms*, §2, Theorem 1](https://homepages.uni-regensburg.de/~knm22087/book.pdf). Compose the retained @{term:def:based-module} maps to express the isometry in the original space.
+Work on the @{term:def:polarization/nondegenerate} quotient if necessary. Decide whether the current complement has a nonzero @{term:def:orthogonal-complement/isotropic} vector $e$. If so, solve $b(e,v)=1$ and put $f=v-q(v)e/2$. Then $q(f)=0$ and $b(e,f)=1$. [Split]{.other-sense} the pair by @prop:hyperbolic-summand-splits and repeat on its @{term:def:polarization/nondegenerate} complement. Each step removes two dimensions. The final complement is anisotropic by the [exact]{.other-sense} stopping decision, and Witt decomposition makes the number of @{term:def:hyperbolic-plane/hyperbolic-planes} [maximal]{.other-sense} [Knebusch, *Specialization of Quadratic and Symmetric Bilinear Forms*, §2, Theorem 1](https://homepages.uni-regensburg.de/~knm22087/book.pdf). Compose the retained @{term:def:based-module} maps to express the isometry in the original space.
 :::
 
 Hasse–Minkowski supplies a finite isotropy decision over $\bQ$ [Conrad, *The Local–Global Principle*, Theorem 3.3](https://kconrad.math.uconn.edu/blurbs/gradnumthy/localglobal.pdf). In dimension two, diagonalize and test whether $-b/a$ is a rational square. In dimension at least three, clear denominators to a [nonsingular]{.other-sense} integral matrix $A$. The real test is indefiniteness. At primes not dividing $2\det A$, a nonzero zero modulo the prime exists in at least three variables and lifts. The remaining primes have the following finite test.
