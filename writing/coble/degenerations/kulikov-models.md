@@ -38,7 +38,7 @@ Both are given.
 The theorem produces a @{term:def:kulikov-model/semistable} modification with trivial total @{term:def:canonical-bundle/canonical-divisor}, and the modification is an @{term:def:isomorphism-of-objects/isomorphism} over the punctured disc.
 :::
 
-**Correction (2026-12-13).** The Enriques case ($m=2$) of Kulikov's original Theorem I is false, as the translator's note on p. 958 of [@Kul77] explicitly records, citing Persson's flower-pot counterexamples (1977, §3.3 and Appendix 2). The erroneous Enriques conclusion cannot be used to infer the existence of a @{term:def:kulikov-model/semistable} modification with trivial bicanonical bundle. Alexeev–Engel–Garza–Schaffler [@AEGS25, Proposition 4.8 and Remarks 4.11–4.12] instead treat dlt quotient models. See the [source and provenance correction](https://github.com/dzackgarza/research/issues/950#issuecomment-7673769562) for the distinction and the outstanding Enriques question.
+**Correction (2026-12-13).** The Enriques case ($m=2$) of Kulikov's original Theorem I is false, as the translator's note on p. 958 of [@Kul77] explicitly records, citing Persson's flower-pot counterexamples (1977, §3.3 and Appendix 2). The erroneous Enriques conclusion cannot be used to infer the existence of a @{term:def:kulikov-model/semistable} modification with trivial bicanonical bundle. Alexeev–Engel–Garza–Schaffler [@AEGS25, Proposition 4.8 and Remarks 4.11–4.12] instead treat dlt quotient models. See the [[source]{.other-sense} and provenance correction](https://github.com/dzackgarza/research/issues/950#issuecomment-7673769562) for the distinction and the outstanding Enriques question.
 
 ::: {.definition #def:dual-complex title="Dual complex of a simple normal crossings divisor" defines="dual complex; dual complexes; edge; edges; initial-dual-complexes|Dual complexes"}
 Let $D=\bigcup_i D_i$ be a simple normal crossings divisor. Its @{term:def:dual-complex} has a vertex for each @{term:def:irreducible-closed-subset/irreducible} component $D_i$. For each connected component of an intersection of $p+1$ distinct components, attach a $p$-simplex on the corresponding vertices. The face obtained by omitting $D_i$ belongs to the component of the intersection of the remaining divisors containing the given stratum. In particular, each connected component of $D_i\cap D_j$ for $i\ne j$ gives one @{term:def:dual-complex/edge}. For the central @{term:def:base-scheme/fibre} of a Type III @{term:def:kulikov-model} the vertices, @{term:def:dual-complex/edges} and triangles correspond respectively to components, double curves and triple points [@AE22, §6, between Definitions 6.1 and 6.2].
@@ -70,7 +70,11 @@ $$
 For $t=0$ the @{term:def:base-scheme/fiber} is the union of the four coordinate planes, with tetrahedral @{term:def:dual-complex}. The total space is singular at the points where two coordinates vanish and the sum of the fourth powers of the other two vanishes. Each of the six coordinate lines contains four such points, giving $24$ @{term:def:ordinary-double-point/ordinary-double-points}. At one of these points, two vanishing coordinates and a local coordinate for the residual quartic put the equation in the node form $uv=tw$ to first order. A choice of small resolutions yields a smooth @{term:def:kulikov-model/semistable} model; different choices can be related by flops. With a @{term:def:form-axioms/symmetric} [distribution]{.other-sense} of the resolutions, each plane component is blown up at six points, two on each of its three boundary lines. Its @{term:def:dual-complex} remains the tetrahedron, while the anticanonical components acquire the blowups needed for the triple-point formula. The general @{term:def:base-scheme/fibre} has @{term:def:degree-of-finite-morphism/degree} four.
 :::
 
-![The four planes $H_i$ give the vertices of the tetrahedral dual complex; their pairwise lines $L_{ij}$ give its edges and their triple points give its triangular faces.](/rendered/dual_complex.jpg){#fig-tetrahedral-quartic-dual-complex}
+::: {#fig-tetrahedral-quartic-dual-complex .figure}
+![](/rendered/dual_complex.jpg){fig-alt="Tetrahedron with a plane assigned to each vertex and pairwise intersections on the sides"}
+
+The four planes $H_i$ give the vertices of the tetrahedral @{term:def:dual-complex}; their pairwise lines $L_{ij}$ give its @{term:def:dual-complex/edges} and their triple points give its triangular faces.
+:::
 
 For a proper variety $X$ and an effective $\QQ$-divisor $D$, a log @{term:def:index-of-calabi-yau-pair/calabi-yau-pair} has log @{term:def:mmp-singularities/canonical} singularities and $K_X+D\sim_{\QQ}0$ [@KX16, Introduction]. If a $K$-trivial degeneration has a dlt pair $(\mcx,\mcx_0)$, @{term:not:divisor-adjunction/adjunction} gives $K_{V_i}+D_i\sim_{\QQ}0$ on the normalization of each central-fiber component $V_i$, where $D_i$ is its conductor. Thus the @{term:def:anticanonical-pair/anticanonical-pairs} below are the surface components of a log Calabi–Yau degeneration. The definition of a @{term:def:kulikov-model} above is the smooth-total-space, normal-crossings case.
 
@@ -110,9 +114,17 @@ The *intersection complex* draws a polygonal tile for each component $V_i$ and l
 
 At a positive-charge vertex the @{term:def:ias-pseudofan} needs a monodromy direction in addition to the visible @{term:def:dual-complex/edges}. Two adjacent vertices give components that meet along the curve [represented]{.other-sense} by their common @{term:def:dual-complex/edge}. A triangle records a triple point [@AE22, §6.2].
 
-![The monodromy direction at a singular vertex of a pseudofan.](/rendered/IASmonodromy.jpg){#fig-kulikov-monodromy-direction}
+::: {#fig-kulikov-monodromy-direction .figure}
+![](/rendered/IASmonodromy.jpg){fig-alt="Local diagram of a singularity with its monodromy direction"}
 
-![Stars of two adjacent vertices, giving surfaces glued along one double curve.](/rendered/IASgluing.jpg){#fig-kulikov-adjacent-stars}
+The monodromy direction at a singular vertex of a @{term:def:ias-pseudofan}.
+:::
+
+::: {#fig-kulikov-adjacent-stars .figure}
+![](/rendered/IASgluing.jpg){fig-alt="Neighbouring vertices and their common double curve"}
+
+[Stars]{.other-sense} of two adjacent vertices, giving surfaces glued along one double curve.
+:::
 
 ::: {.definition #def:d-semistability title="$d$-semistability of a Type III surface" defines="$d$-semistable"}
 

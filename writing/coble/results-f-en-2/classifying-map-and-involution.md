@@ -32,7 +32,7 @@ The classifying @{term:def:cells/morphism}
 $$
 \phi\colon \normalize{B} \to \ksbacpt{\fentwo}
 $$
-of @prop:enriques-involution-extends, from the normalization $\normalize{B}$ of the Noether--Lefschetz closure (@def:nl-locus-enriques), is finite [@AEGS25, proof of Thm. 5.9].
+of @prop:enriques-involution-extends, from the normalization $\normalize{B}$ of the @{term:def:nl-locus-enriques/noether-lefschetz-closure}, is finite [@AEGS25, proof of Thm. 5.9].
 :::
 
 ::: {.proof}

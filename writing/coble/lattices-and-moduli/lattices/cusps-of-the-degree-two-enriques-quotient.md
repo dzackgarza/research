@@ -467,7 +467,7 @@ $$
 while $-\id$ acts by $(a,c)\mapsto(-a,-c)$.
 All three carry @{term:def:saturation/primitive-vectors} to @{term:def:saturation/primitive-vectors}, because $\gcd(a+2kc,c)=\gcd(a,c)$ and $\gcd(a,c+2ka)=\gcd(a,c)$; and all three preserve the parity type of the pair, that is each of the three alternatives of item 1.
 
-*Odd--odd.*
+*[Odd]{.other-sense}–[odd]{.other-sense}.*
 Let $a$ and $c$ be [odd]{.other-sense}.
 If $\abs a>\abs c$, choose $k$ with $\abs{a+2kc}\leq\abs{c}$ and apply $A^k$; if $\abs c>\abs a$, choose $k$ with $\abs{c+2ka}\leq\abs{a}$ and apply $B^k$.
 In either case both entries remain [odd]{.other-sense}, so neither becomes $0$, and the maximum of the absolute values strictly decreases. If the absolute values are equal, the reduction terminates.
@@ -475,12 +475,12 @@ Iterating, we reach a pair on which no move reduces the maximum; such a pair has
 So the [terminal pair]{.other-sense} is one of $(1,1)$, $(1,-1)$, $(-1,1)$, $(-1,-1)$.
 Of these, $(-1,-1)=-\id(1,1)$ and $(-1,1)=-\id(1,-1)$ are reached from $(1,1)$ and $(1,-1)$ by $-\id$, and $B(1,-1)=(1,-1+2)=(1,1)$; so all four lie in the $\Lambda$-orbit of $(1,1)$, and no sign is left unaccounted for.
 
-*Odd--even.*
+*[Odd]{.other-sense}–[even]{.other-sense}.*
 Let $a$ be [odd]{.other-sense} and $c$ [even]{.other-sense}.
 Reducing the larger absolute value by a multiple of twice the smaller keeps $a$ [odd]{.other-sense} and $c$ [even]{.other-sense}, and strictly decreases the maximum until no move reduces it; then either $\abs a=\abs c$, which the parities forbid, or an entry is $0$, which cannot be $a$.
 So $c=0$ and $\abs a=1$ by primitivity, the [terminal pair]{.other-sense} is $\pm(1,0)$, and $-\id$ settles the sign.
 
-*Even--odd.*
+*[Even]{.other-sense}–[odd]{.other-sense}.*
 Symmetrically, a @{term:def:saturation/primitive} pair with $a$ [even]{.other-sense} and $c$ [odd]{.other-sense} is carried to $\pm(0,1)$.
 
 *Item 2.*
@@ -702,7 +702,7 @@ So exactly one of $g$ and $g\tau_0$ lies in $\Gamma^+$, which gives $\Gamma=\Gam
 
 Application to the @{term:def:numerical-polarization/polarization} tables of Dutour Sikirić--Hulek. In [@SH23, arXiv v2, pp. 6--7, equation (5)], the invariant and coinvariant @{term:def:lattice/lattices} are $M=U(2)\oplus E_8(2)$ and $N=U\oplus M$, and the @{term:def:group/group} before taking the component-preserving half is $\Gamma_h=\pi_N^{-1}(\pi_M(\Orth(M,h)))$, with the discriminant actions identified through the gluing anti-isometry. This is a full preimage: since the @{term:def:saturation/primitive} @{term:def:orthogonal-sum/orthogonal} summands are glued along their entire discriminant forms in the unimodular K3 @{term:def:lattice/lattice}, a pair of isometries extends precisely when their discriminant actions agree under that anti-isometry ([@Nik80, Cor. 1.5.2], @thm:automorphism-lifting-criterion). Thus the restriction of the centralizer of the @{term:def:enriques-surface/enriques-involution} fixing $h$ is exactly $\Gamma_h$, and contains $\ker\pi_N$. The scaling of the invariant form by two does not change its isometry @{term:def:group/group} or its @{term:def:numerical-polarization/polarization} @{term:def:group-orbit/stabilizer}.
 
-The counts on pp. 12--14 (Tables 1--2) are stated for $\Gamma_h^+$, whereas Section 3.6, pp. 22--23, uses the full preimage in computing the @{term:def:group-orbit/orbits}. For any @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} flag $x=(\ell\subset P)$, @thm:enriques-flag-witnesses gives $k\in\ker\pi_N$ fixing $x$ with negative real spinor sign. In particular this includes the odd--odd @{term:def:saturation/primitive} lines in the second plane class: the witness there is $E_1\tau_0$ transported by the level-two shears. If $g\in\Gamma_h$ takes $x$ to $y$, either $g$ or $gk$ belongs to $\Gamma_h^+$ and takes $x$ to $y$. The same argument applies to lines and planes by @thm:enriques-spinor-orbit-agreement. Consequently the two @{term:def:group/groups} have identical @{term:def:group-orbit/orbit} partitions on each of the three sets, for every $h$. This justifies using the full polarization-stabilizer preimage in the computation. For Table 4 (p. 17), the conjugacy classes counted are those of the finite discriminant @{term:def:codomain-of-a-map/images}; equality of these @{term:def:codomain-of-a-map/images} for $\Gamma_h$ and $\Gamma_h^+$ follows from (1).
+The counts on pp. 12--14 (Tables 1--2) are stated for $\Gamma_h^+$, whereas Section 3.6, pp. 22--23, uses the full preimage in computing the @{term:def:group-orbit/orbits}. For any @{term:def:saturation/primitive} @{term:def:isotropic-subspace/isotropic} flag $x=(\ell\subset P)$, @thm:enriques-flag-witnesses gives $k\in\ker\pi_N$ fixing $x$ with negative real spinor sign. In particular this includes the [odd]{.other-sense}–[odd]{.other-sense} @{term:def:saturation/primitive} lines in the second plane class: the witness there is $E_1\tau_0$ transported by the level-two shears. If $g\in\Gamma_h$ takes $x$ to $y$, either $g$ or $gk$ belongs to $\Gamma_h^+$ and takes $x$ to $y$. The same argument applies to lines and planes by @thm:enriques-spinor-orbit-agreement. Consequently the two @{term:def:group/groups} have identical @{term:def:group-orbit/orbit} partitions on each of the three sets, for every $h$. This justifies using the full polarization-stabilizer preimage in the computation. For Table 4 (p. 17), the conjugacy classes counted are those of the finite discriminant @{term:def:codomain-of-a-map/images}; equality of these @{term:def:codomain-of-a-map/images} for $\Gamma_h$ and $\Gamma_h^+$ follows from (1).
 :::
 
 ## The gluing anti-isometry for $\gent$

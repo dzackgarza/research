@@ -105,7 +105,7 @@ The latter descend to the exceptional curves in the quotient, and their contract
 This is the index-two quotient pencil of that construction.
 :::
 
-The @{term:def:lattice/lattices} of @prop:halphen-k3-lattices(2) are the rows with $n = 1, \dots, 9$ of [the Coble lattice table](#sec-coble-lattice-table), both rows with $n = 8$ included.
+The @{term:def:lattice/lattices} of @prop:halphen-k3-lattices(2) are the rows with $n = 1, \dots, 9$ of the Coble @{term:def:lattice/lattice} table (@sec-coble-lattice-table), both rows with $n = 8$ included.
 The remaining row is $n = 10$, the @{term:def:lattice/lattice} $(20,2,1)$.
 
 ## The program
@@ -298,4 +298,4 @@ Here $\rank S=10$, so the K3 @{term:def:hsd-period-domain/period-domain} has dim
 5. Construct the @{term:def:dlt-model/dlt-models} and polarized integral-affine structures and determine all @{term:def:ksba-compactification/stable} limits using [@AE22, §§6--8].
 6. Prove the normalized KSBA/semitoroidal [comparison]{.other-sense} and its compatibility with the forgetful and Coble--Halphen maps, as required in @qst:halphen-cusps-and-stable-models.
 
-Related: [Coble families research program](#sec-coble-families-research-program), [nodal Enriques moduli program](#sec-nodal-enriques-moduli-program), [computational toolchain and recipe](#sec-computational-toolchain-and-recipe).
+Related: [Coble families research program](#sec-coble-families-research-program), @{term:def:nodal-enriques-surface/nodal} Enriques moduli program (@sec-nodal-enriques-moduli-program), [computational toolchain and recipe](#sec-computational-toolchain-and-recipe).

@@ -73,7 +73,7 @@ Let $S$ be a smooth @{term:def:projective-variety/projective} complex @{term:def
 :::
 
 ::: {.proof}
-By [@DZ99, Lemmas 1.4 and 6.2], $D$ has simple normal crossings and existence of a reduced such $D$ is the K3-type condition. Thus $(S,D/2)$ is a @{term:def:projective-variety/projective} klt Calabi--Yau pair. Totaro's [Theorem 4.1](https://www.math.ucla.edu/~totaro/papers/public_html/cone.pdf#page=8) gives finitely many $\Aut(S,D)$-orbits of faces of its effective @{term:def:nef-cone} corresponding to birational contractions.
+By [@DZ99, Lemmas 1.4 and 6.2], $D$ has simple normal crossings and existence of a reduced such $D$ is the K3-type condition. Thus $(S,D/2)$ is a @{term:def:projective-variety/projective} klt @{term:def:index-of-calabi-yau-pair/calabi-yau-pair}. Totaro's [Theorem 4.1](https://www.math.ucla.edu/~totaro/papers/public_html/cone.pdf#page=8) gives finitely many $\Aut(S,D)$-orbits of faces of its effective @{term:def:nef-cone} corresponding to birational contractions.
 
 Every negative @{term:def:irreducible-closed-subset/irreducible} curve $C$ determines such a face and is recoverable from it. Indeed, choose an effective @{term:def:ample-line-bundle/very-ample} divisor $H$ and put
 $$
@@ -477,7 +477,7 @@ For each connected family problem fixed in @qst:coble-n-moduli-comparison, deter
 The universal integral factorization already fails on the unpolarized one-boundary cover stack by @prop:coble-unpolarized-inertia-comparison, while the labelled mod-two factorization holds by @thm:coble-finite-boundary-group. Determine the remaining [comparisons]{.other-sense} on the actual polarized and multi-boundary family objects, including the relation to the @{term:def:group/groups} in @def:gamma-co-groups. A surface automorphism @{term:def:codomain-of-a-map/image}, a Picard extension @{term:def:group/group} and universal monodromy are separate @{term:def:permutation-representation/representations} [even]{.other-sense} when they act on isometric @{term:def:lattice/lattices}.
 :::
 
-The @{term:def:coble-surface/coble-surfaces} with finite @{term:def:endomorphism-monoid/automorphism-group} are classified, in nine @{term:def:isomorphism-of-objects/isomorphism} classes in @{term:def:characteristic-of-field/characteristic} $p\neq2$, by their @{term:def:effective-irreducible-root/dual-graph} of @{term:def:effective-irreducible-root/effective-irreducible-roots}: [Coble surfaces with finite automorphism group](#sec-coble-finite-automorphism).
+The @{term:def:coble-surface/coble-surfaces} with finite @{term:def:endomorphism-monoid/automorphism-group} are classified, in nine @{term:def:isomorphism-of-objects/isomorphism} classes in @{term:def:characteristic-of-field/characteristic} $p\neq2$, by their @{term:def:effective-irreducible-root/dual-graph} of @{term:def:effective-irreducible-root/effective-irreducible-roots}: @{term:def:coble-surface/coble-surfaces} with finite @{term:def:endomorphism-monoid/automorphism-group} (@sec-coble-finite-automorphism).
 
 ## The Dolgachev-Zhang classification
 
@@ -706,4 +706,4 @@ That correspondence identifies the rational quintic moduli space birationally wi
 Requiring a second tangency at a smooth point is Case 1 of the same section, so [@DK13, Theorem 4.1] gives rationality and dimension nine for the indicated locus.
 :::
 
-Related: [The research program for $F_{\Co,n}$, $2 \leq n \leq 10$](#sec-coble-families-research-program), [Moduli of index 2 Halphen and rational elliptic surfaces](#sec-halphen-index-2-moduli-program), [The Coble cusp correspondence and the morphism chain](#sec-cusp-correspondence-morphism-chain).
+Related: [The research program for $F_{\Co,n}$, $2 \leq n \leq 10$](#sec-coble-families-research-program), Moduli of @{term:def:halphen-surface-index/index} 2 Halphen and @{term:def:halphen-surface-index/rational-elliptic-surfaces} (@sec-halphen-index-2-moduli-program), The Coble cusp correspondence and the @{term:def:cells/morphism} chain (@sec-cusp-correspondence-morphism-chain).

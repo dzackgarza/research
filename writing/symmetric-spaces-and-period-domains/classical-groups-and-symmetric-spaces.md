@@ -260,7 +260,11 @@ The full isometry @{term:def:group/group} is the sheet-preserving subgroup $\ope
 
 ![The two sheets of the hyperboloid $q=-1$ in the opposite-sign convention of $\mathbb R^{2,1}$.](/rendered/fig_hyperbolic_quadric.png){#fig-hyperbolic-two-sheets}
 
-![A positive cone and one normalized sheet in $\mathbb R^{1,2}$.](/rendered/fig_hyperboloid_sheet.png){#fig-hyperboloid-cone-sheet}
+::: {#fig-hyperboloid-cone-sheet .figure}
+![](/rendered/fig_hyperboloid_sheet.png){fig-alt="Cone in three-dimensional Minkowski space cut by a level surface"}
+
+A @{term:not:reflection-groups-sign-convention/positive-cone} and one normalized sheet in $\mathbb R^{1,2}$.
+:::
 
 Stereographic projection from $(-1,0,\ldots,0)$ gives the [Poincaré]{.other-sense} ball
 model. With $x=(x_0,x_1,\ldots,x_n)\in H^+$, its map and inverse are

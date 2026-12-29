@@ -512,7 +512,7 @@ stable-pair compactification of numerically degree-two polarized
 @{term:def:period-map/periods}, integral-affine geometry, equivariant degenerations, and
 @{term:def:recognizable-divisor/recognizable-divisors}.
 
-- **[Objects, markings, and period quotients](#sec-coble-literature-objects).**
+- Objects, markings, and @{term:def:period-map/period} quotients (@sec-coble-literature-objects).
   AEGS §2 uses the Enriques @{term:def:period-map/period} and @{term:def:numerical-polarization/polarization} framework of
   [@Ste91; @GH15]. The later [@AE25] supplies the corrected
   lattice-quasipolarized and ADE stack constructions needed when
@@ -526,8 +526,8 @@ stable-pair compactification of numerically degree-two polarized
   - The underlying Kulikov and @{term:def:coble-divisor-model/divisor-models} use [@Kul77; @PP81;
     @She83; @FS86], through [@AE23, §§3--4] and
     [@AET23, §3]. Their Enriques quotients are the
-    [dlt and half-divisor models](#sec-divisor-dlt-models).
-- **[Stable combinatorial types and semifans](#sec-coble-literature-semifans).**
+    dlt and @{term:def:dlt-model/half-divisor-models} (@sec-divisor-dlt-models).
+- @{term:def:ksba-compactification/initial-stable} combinatorial types and @{term:def:semitoroidal-compactification/semifans} (@sec-coble-literature-semifans).
   AEGS §4.1 invokes recognizability from [@AEH24] and the
   compactification and combinatorial-type theorems of [@AE23].
   - The @{term:def:hsd-arithmetic-subgroup/arithmetic} compactification is the type-IV construction of
@@ -536,7 +536,7 @@ stable-pair compactification of numerically degree-two polarized
   - The [local component models](#sec-coble-literature-components)
     in AEGS §§6--7 use [@AT17], building on the index-two surface
     geometry of [@AN06].
-- **[Periods, gluings, and geometric monodromy](#sec-coble-literature-pairs).**
+- @{term:def:period-map/initial-periods}, gluings, and geometric monodromy (@sec-coble-literature-pairs).
   The anticanonical component pairs are governed by [@GHK12; @Fri15];
   their @{term:def:toric-model-anticanonical/toric-models} also enter [@GHK15]. These [sources]{.other-sense} separate
   lattice-admissible isometries, geometric monodromy, marked moduli,
@@ -594,8 +594,8 @@ partial-resolution data of Definition 5.8 and Theorem 5.9. Remark
 5.11 expressly corrects the earlier stack claim in “Compact moduli of
 @{term:def:k3-surface/k3-surfaces}”. This is the [source]{.other-sense} for distinguishing a coarse [domain]{.other-sense}
 quotient from the stack that carries the @{term:def:classifying-object/universal-family}; see
-[K3 periods and monodromy](#sec-k3-periods-monodromy) and
-[marked Coble covers](#sec-marked-coble-period).
+K3 @{term:def:period-map/periods} and monodromy (@sec-k3-periods-monodromy) and
+@{term:def:marked-coble-cover/marked-coble-covers} (@sec-marked-coble-period).
 
 ## Integral-affine geometry and equivariant degeneration {#sec-coble-literature-affine}
 
@@ -619,7 +619,7 @@ invariant and proves realization results under the generic-ample-cone
 hypotheses [@EF21, Proposition 3.14 and Theorems 5.4 and 5.9]. These
 are the algebraic inputs to the
 [Type III construction](#sec-type-iii-ias) and
-[monodromy comparison](#sec-ias-monodromy-volume).
+[monodromy [comparison]{.other-sense}](#sec-ias-monodromy-volume).
 
 The local data carried by the @{term:def:path-connectedness/sphere}. Alexeev--Brunyate--Engel,
 “Compactifications of moduli of [elliptic]{.other-sense} @{term:def:k3-surface/k3-surfaces}: @{term:def:ksba-compactification/stable-pair} and
@@ -640,7 +640,7 @@ monodromy, Theorems 6.27 and 6.29 control the monodromy calculation
 and nongeneric collisions, and Theorem 6.35 supplies the realization
 of degenerations after @{term:def:base-scheme/base-change} (see [@AET23]). These results connect
 [monodromy](#sec-ias-monodromy-volume) to the
-[stable models](#sec-ksba).
+@{term:def:ksba-compactification/stable} models (@sec-ksba).
 
 @{term:def:endomorphism-monoid/initial-involutions} and pumpkin models. Alexeev--Engel,
 “Compactifications of moduli spaces of @{term:def:k3-surface/k3-surfaces} with a
@@ -651,7 +651,7 @@ builds equivariant @{term:def:kulikov-model/kulikov-models} (see [@AE22, Constru
 organize the pumpkin and smashed-pumpkin @{term:def:ksba-compactification/stable} models. The book
 uses this branch in the
 [mirror-lattice and half-twist discussion](#sec-mirror-lattices-half-twist)
-and [nonsymplectic K3 stable models](#sec-nonsymplectic-k3-models).
+and nonsymplectic K3 @{term:def:ksba-compactification/stable} models (@sec-nonsymplectic-k3-models).
 
 **The Enriques quotient.** AEGS Theorem 4.6 extends the second
 @{term:def:endomorphism-monoid/involution} on the general @{term:def:coble-divisor-model}; Definition 4.7 forms the
@@ -659,7 +659,7 @@ dlt and half-divisor quotients. Proposition 4.8 proves the required
 singularity and positivity properties, and Corollary 4.9 takes the
 @{term:def:ksba-compactification/stable} contraction [@AEGS25]. The regularity issue on nongeneric
 models is treated in Remark 4.11. This is the construction used in
-[Divisor models and dlt degenerations](#sec-divisor-dlt-models).
+@{term:def:coble-divisor-model/initial-divisor-models} and dlt degenerations (@sec-divisor-dlt-models).
 
 ## Recognizability, hyperbolic regions, and KSBA strata {#sec-coble-literature-semifans}
 
@@ -675,7 +675,7 @@ triples, and Remark 9.15 records the remaining component and [gluing data]{.othe
 monodromy space [index]{.other-sense} geometric strata while gluing and @{term:def:period-map/period}
 parameters describe points within them; see
 @thm:ia-data-verdict and
-[Toroidal and semitoroidal compactifications](#sec-toroidal-and-semitoroidal).
+Toroidal and @{term:def:semitoroidal-compactification/semitoroidal-compactifications} (@sec-toroidal-and-semitoroidal).
 
 The @{term:def:recognizable-divisor} used for @{term:def:endomorphism-monoid/involutions}.
 Alexeev--Engel--Han, “Compact moduli of @{term:def:k3-surface/k3-surfaces} with a
@@ -705,8 +705,8 @@ Pezzo classification through K3 covers, @{term:def:endomorphism-monoid/involutio
 2-elementary @{term:def:lattice/lattices}, @{term:def:k3-surface/k3-surfaces} and hyperkähler varieties”
 provides the reflective-lattice and Coxeter-diagram classification
 [@Ale22]. These feed
-[reflective two-elementary lattices](#sec-reflective-two-elementary)
-and [K3 covers and involutions](#sec-k3-covers-involutions).
+@{term:def:reflective-lattice/reflective} two-elementary @{term:def:lattice/lattices} (@sec-reflective-two-elementary)
+and K3 covers and @{term:def:endomorphism-monoid/involutions} (@sec-k3-covers-involutions).
 
 Local @{term:def:ksba-compactification/stable-pairs}. Alexeev--Thompson, “@{term:def:ade-surfaces/ade-surfaces} and their
 moduli”, classifies the specified log @{term:def:mmp-singularities/canonical}, non-klt index-at-most-two
@@ -716,7 +716,7 @@ branch data; the name does not designate every surface with ADE
 singularities. AEGS §6 uses these pairs and their quotients to give
 its component dictionary. This branch is developed in
 [ADE and folded components](#sec-abcde-surfaces), then assembled in
-[nonsymplectic K3 stable models](#sec-nonsymplectic-k3-models).
+nonsymplectic K3 @{term:def:ksba-compactification/stable} models (@sec-nonsymplectic-k3-models).
 
 ## Anticanonical pairs, families, and monodromy {#sec-coble-literature-pairs}
 
@@ -760,12 +760,12 @@ its hypotheses. These distinctions enter
 | Alexeev, “[Complete]{.other-sense} moduli in the presence of semiabelian @{term:def:group-orbit}” [@Ale02] | [Complete]{.other-sense} moduli of varieties with semiabelian action; a related toric and semiabelic compactification framework. |
 | Alexeev--Pardini, *Non-normal abelian covers* [@AP12] | Cover data and singularities for nonnormal covers; relevant to extending [cover constructions](#sec-k3-covers-involutions) across the boundary. |
 | Alexeev--Pardini, *On the existence of ramified abelian covers* [@AP13] | Existence conditions for prescribed ramification data; use the corrected version 1210.6174v3. This supplies a cover-existence input, with family descent still a separate [comparison]{.other-sense}. |
-| Alexeev--Engel, “The flex divisor of a @{term:def:k3-surface/k3-surface}” [@AE23a] | A geometric construction of a canonically chosen @{term:def:numerical-polarization/polarizing} divisor on @{term:def:k3-surface/k3-surfaces}, relevant to the [choice of polarizing divisor](#sec-coble-polarizing-divisors). |
+| Alexeev--Engel, “The flex divisor of a @{term:def:k3-surface/k3-surface}” [@AE23a] | A geometric construction of a canonically chosen @{term:def:numerical-polarization/polarizing} divisor on @{term:def:k3-surface/k3-surfaces}, relevant to the choice of @{term:def:numerical-polarization/polarizing} divisor (@sec-coble-polarizing-divisors). |
 | Alexeev--Deopurkar--Han, “Compactifications of moduli spaces of @{term:def:k3-surface/k3-surfaces} with a higher-order nonsymplectic automorphism” [@ADH24] | An extension to higher-order automorphisms, alongside the @{term:def:endomorphism-monoid/involution} branch developed here. |
 | Alexeev--Argüz--Bousseau, “The KSBA moduli space of @{term:def:ksba-compactification/stable} log Calabi--Yau surfaces” [@AAB24a] | @{term:def:symington_polytope/symington-polytopes}, open @{term:def:kulikov-model/kulikov-models}, @{term:not:hyperbolic-polytope-setting/mirror} families, and the secondary-fan construction; Theorem 8.13 gives the toric finite-cover result in the setting of the paper. |
 
 For the last row, §1.1 of version 2402.15117v3 assumes a [maximal]{.other-sense}
-log Calabi--Yau pair with reduced, nonempty singular
+log @{term:def:index-of-calabi-yau-pair/calabi-yau-pair} with reduced, nonempty singular
 anticanonical boundary $D$ and an @{term:def:ample-line-bundle/ample-line-bundle} $L$; its @{term:def:ksba-compactification/stable-pairs} have boundary $D+\epsilon C$ with $C\in|L|$. A proposed Coble
 pair with fractional boundary $\tfrac12 C$ does not satisfy that
 stated hypothesis. An application therefore requires a [comparison]{.other-sense} with that pair type [@AAB24a, §1.1 and Theorem 8.13].
@@ -779,11 +779,11 @@ their @{term:def:numerical-polarization/polarization} data. The literature branc
 to these [comparisons]{.other-sense} in the following order.
 
 1. The [moduli functor](#sec-coble-moduli-functor) and
-   [marked-cover period construction](#sec-marked-coble-period)
+   marked-cover @{term:def:period-map/period} construction (@sec-marked-coble-period)
    specify the objects before a quotient denominator is identified.
    The AE25 and GHK distinctions above separate the stack, its coarse
    quotient, the @{term:def:hsd-arithmetic-subgroup/arithmetic} candidate, and geometric monodromy.
-2. A [polarizing divisor](#sec-coble-polarizing-divisors) is chosen on
+2. A @{term:def:numerical-polarization/polarizing} divisor (@sec-coble-polarizing-divisors) is chosen on
    that fixed moduli problem. A [canonical]{.other-sense} choice of @{term:def:numerical-polarization/polarizing} divisor in the sense of
    [@AE23, Definition 6.1] is attached to polarized objects; this
    does not impose invariance under every automorphism of an
@@ -793,7 +793,7 @@ to these [comparisons]{.other-sense} in the following order.
    build components and gluings. Equivariance and the @{term:def:period-map/period} condition
    enter the [dlt quotient](#sec-divisor-dlt-models), before its @{term:def:ksba-compactification/stable}
    contraction.
-4. The [compactification comparison](#sec-toroidal-and-semitoroidal)
+4. The [compactification [comparison]{.other-sense}](#sec-toroidal-and-semitoroidal)
    identifies which regions of monodromy space have constant @{term:def:ksba-compactification/stable}
    type and then compares their moduli strata. A @{term:def:lattice/lattice} calculation
    contributes to this argument through a specified @{term:def:group/group}, chamber,

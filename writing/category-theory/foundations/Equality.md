@@ -66,6 +66,7 @@ The equality notion and retained structure are part of the question. Full endpoi
 
 Research question: [research#878](https://github.com/dzackgarza/research/issues/878).
 :::
+
 ## Presentation by the walking equivalence {#sec-walking-equivalence}
 
 In an established $(\infty,1)$ model the space of @{term:def:equivalence-of-objects} functors can be presented by @{term:def:equivalence-of-objects} data and then forgetting their inverse and coherences; the space of such coherent inverse data is @{term:def:initial-terminal/contractible} for an @{term:def:equivalence-of-objects} (@sec-inverse-data). The construction applies to the @{term:def:core/core} with fully coherent inverse data. The [comparison]{.other-sense} for an unbounded @{term:def:higher-category} retaining noninvertible transformations is @qst:unbounded-higher-family-classifier.
@@ -99,6 +100,7 @@ Which [base]{.other-sense} $W$ and functor $C\mapsto(p_C:C\to W)$ classify the r
 
 Research question: [research#878](https://github.com/dzackgarza/research/issues/878).
 :::
+
 ## Truncation to propositional equality {#sec-equality-reduction}
 
 The functors $(-)^\simeq$, $\Pi_\infty$ and $\tau_{\le-1}$ perform different operations: retain only reversible cells, invert all cells, and retain only inhabitedness. A [comparison]{.other-sense} with judgmental equality is relative to a syntax, an interpretation and equality rules. In particular, two distinct singleton sets are isomorphic but are not equal as sets; an equivalence-invariant predicate on abstract objects cannot recover that presentation-sensitive equality.

@@ -49,7 +49,11 @@ The rank-two case is visible in the elementary chamber of angle $\pi/m$:
 
 For $m=3$, the roots of $A_2$ meet at angle $2\pi/3$, while their perpendicular @{term:not:hyperbolic-polytope-setting/mirrors} bound a chamber of angle $\pi/3$:
 
-![The simple roots and reflecting mirrors of $A_2$.](/rendered/A2RootSystem.png){#fig-coxeter-a2-roots-mirrors}
+::: {#fig-coxeter-a2-roots-mirrors .figure}
+![](/rendered/A2RootSystem.png){fig-alt="The six A₂ roots and three mirror lines"}
+
+The simple roots and reflecting @{term:not:hyperbolic-polytope-setting/mirrors} of $A_2$.
+:::
 
 ::: {.definition #def:coxeter-gram-form title="The Gram form of a Coxeter matrix" defines="Gram form; g-m|$G(M)$; gram-forms|Gram forms"}
 

@@ -45,7 +45,7 @@ $S_\Co\cong\generators{-2}\oplus E_{10}(2)$, whose @{term:def:orthogonal-complem
 
 ::: {.proof}
 
-First work over $\bZ_{(101)}$. The following [exact]{.other-sense} computations, reproduced by [the arithmetic verification script](../scripts/certificates/rational_sextic_example.py), use only polynomial substitution, polynomial gcd, linear algebra and Gröbner @{term:def:base-scheme/bases}.
+First work over $\bZ_{(101)}$. The following [exact]{.other-sense} computations, reproduced by [the [arithmetic]{.other-sense} verification script](../scripts/certificates/rational_sextic_example.py), use only polynomial substitution, polynomial gcd, linear algebra and Gröbner @{term:def:base-scheme/bases}.
 
 1. Substitution gives $F(f_0,f_1,f_2)=0$ in $\bZ[s,t]$.
 2. Over $\bF_{101}$, the gcd of $f_i(u,1)$ is $1$, and the forms do not vanish simultaneously at $[1:0]$. Thus the common-zero subscheme in the @{term:def:projective-morphism-of-schemes/projective} line has empty special @{term:def:base-scheme/fibre}. By properness over $\bZ_{(101)}$, its generic @{term:def:base-scheme/fibre} is empty as well: the @{term:def:closed-subset/closed} [image]{.other-sense} of a nonempty generic @{term:def:base-scheme/fibre} would contain the @{term:def:closed-subset/closed} point. The characteristic-zero forms are base-point [free]{.other-sense}.
@@ -89,7 +89,7 @@ Each @{term:def:codomain-of-a-map/image} is an @{term:def:irreducible-closed-sub
 :::
 
 ::: {.proof}
-The equation for each was recovered independently by finding the one-dimensional @{term:def:kernel-cokernel} of degree-six substitution over $\bQ$ and clearing denominators; both [exact]{.other-sense} equations are recorded in [the arithmetic script](../scripts/certificates/rational_sextic_example.py). For each, direct substitution gives zero over $\bZ$; at the same prime $101$ the base-point gcd is $1$, at least one leading coefficient is nonzero, the degree-five substitution matrix has @{term:def:rank-of-free-module/rank} $21$, and the bad singularity ideals have Gröbner [basis]{.other-sense} $[1]$ in all three affine charts. The proof of @ex:explicit-ten-nodal-sextic applies without change. Whether the three parametrizations give distinct moduli points remains undetermined.
+The equation for each was recovered independently by finding the one-dimensional @{term:def:kernel-cokernel} of degree-six substitution over $\bQ$ and clearing denominators; both [exact]{.other-sense} equations are recorded in [the [arithmetic]{.other-sense} script](../scripts/certificates/rational_sextic_example.py). For each, direct substitution gives zero over $\bZ$; at the same prime $101$ the base-point gcd is $1$, at least one leading coefficient is nonzero, the degree-five substitution matrix has @{term:def:rank-of-free-module/rank} $21$, and the bad singularity ideals have Gröbner [basis]{.other-sense} $[1]$ in all three affine charts. The proof of @ex:explicit-ten-nodal-sextic applies without change. Whether the three parametrizations give distinct moduli points remains undetermined.
 :::
 
 
@@ -143,7 +143,7 @@ Let $S$ be the blowup of these points and $B$ the @{term:def:strict-transform} o
 
 ::: {.proof}
 
-The [exact arithmetic script](../scripts/certificates/desargues_sextic.py) verifies that the parametrization is base-point [free]{.other-sense}: the three affine polynomials have gcd one and the leading coefficient of $X$ is nonzero. Substitution into the displayed sextic gives zero, and the degree-five substitution matrix has @{term:def:rank-of-free-module/rank} $21$. Thus there is no relation of @{term:def:degree-of-plane-pencil/degree} five or lower. As in @ex:explicit-ten-nodal-sextic, the @{term:def:codomain-of-a-map/image} @{term:def:degree-of-plane-pencil/degree} times the generic mapping @{term:def:degree-of-plane-pencil/degree} is six, forcing the @{term:def:codomain-of-a-map/image} @{term:def:degree-of-plane-pencil/degree} to be six and the map to be birational.
+The [[exact]{.other-sense} [arithmetic]{.other-sense} script](../scripts/certificates/desargues_sextic.py) verifies that the parametrization is base-point [free]{.other-sense}: the three affine polynomials have gcd one and the leading coefficient of $X$ is nonzero. Substitution into the displayed sextic gives zero, and the degree-five substitution matrix has @{term:def:rank-of-free-module/rank} $21$. Thus there is no relation of @{term:def:degree-of-plane-pencil/degree} five or lower. As in @ex:explicit-ten-nodal-sextic, the @{term:def:codomain-of-a-map/image} @{term:def:degree-of-plane-pencil/degree} times the generic mapping @{term:def:degree-of-plane-pencil/degree} is six, forcing the @{term:def:codomain-of-a-map/image} @{term:def:degree-of-plane-pencil/degree} to be six and the map to be birational.
 
 The script verifies pairwise @{term:def:projective-variety/projective} distinctness of the ten points, vanishing of the equation and all first derivatives, and homogeneous Hessian @{term:def:rank-of-free-module/rank} two at every point. The Hessian argument of @ex:explicit-ten-nodal-sextic identifies each as an @{term:def:nodal-curve}; the genus formula excludes any further singularities. Checking all $\binom{10}{3}=120$ determinants gives exactly the ten triples displayed above. No four points are collinear, and every point belongs to three lines.
 

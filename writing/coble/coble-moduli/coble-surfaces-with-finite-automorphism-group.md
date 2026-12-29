@@ -12,6 +12,7 @@ tags:
 
 Kondō classifies the @{term:def:coble-surface/coble-surfaces} whose @{term:def:endomorphism-monoid/automorphism-group} is finite in @{term:def:characteristic-of-field/characteristic} $p\neq 2$: there are exactly nine of them up to @{term:def:isomorphism-of-objects/isomorphism}, and the nine are distinguished by the @{term:def:effective-irreducible-root/dual-graph} of their @{term:def:effective-irreducible-root/effective-irreducible-roots} (see [@Kon21, Theorem 1.1]).
 This is the Coble analogue of the classification of complex @{term:def:enriques-surface/enriques-surfaces} with finite @{term:def:endomorphism-monoid/automorphism-group} by Nikulin and Kondō, and it replaces the @{term:def:enriques-lattice} $\Num(Y)\iso E_{10}$ and the $(-2)$-curves on $Y$ by the Coble--Mukai @{term:def:lattice/lattice} $\CM(S)$ of @def:coble-mukai-lattice and by @{term:def:effective-irreducible-root/effective-irreducible-roots}.
+
 ## The classified objects
 
 ::: {.definition #def:strong-coble-surface title="Coble surface in the strong sense" defines="strong Coble surface; strong-coble-surfaces|strong Coble surfaces"}
@@ -507,6 +508,7 @@ The factor $2$ is the covering @{term:def:endomorphism-monoid/involution}, which
 :::
 
 A second, independent check on the same row is [@Kon21, Example 4.17]: the order of $\Aut(\Gamma_{\mathrm{MI}})$ is $\abs{\Aut(S_6)}=1440$ and $\Aut(S)$ injects into it, so the two @{term:def:group/groups} have order $1440$ and are equal.
+
 ## The one-boundary type I surface
 
 ::: {.proposition #prop:kondo-type-i-one-boundary title="The type $\mathrm{I}$ pencil on $\PP^1\times\PP^1$, and its three Coble members"}
@@ -594,4 +596,4 @@ The one-boundary type $\mathrm I$ surface and the surfaces $S_{Z_8}$ and $S_{Z_{
 The @{term:def:endomorphism-monoid/automorphism-groups} in @thm:kondo-finite-aut-classification are @{term:def:group-orbit/stabilizers} of individual surfaces. The universal cover-stack @{term:def:transport-and-monodromy/monodromy-groups} are defined in @def:gamma-co-groups and computed in @thm:gamma-co-is-the-stack-monodromy.
 :::
 
-Related: [Constructions of the moduli space](#sec-moduli-construction), [The research program for $F_{\Co,n}$](#sec-coble-families-research-program), [The Coble cusp correspondence and the morphism chain](#sec-cusp-correspondence-morphism-chain).
+Related: [Constructions of the moduli space](#sec-moduli-construction), [The research program for $F_{\Co,n}$](#sec-coble-families-research-program), The Coble cusp correspondence and the @{term:def:cells/morphism} chain (@sec-cusp-correspondence-morphism-chain).

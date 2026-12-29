@@ -32,6 +32,7 @@ For a fixed @{term:def:codomain-of-a-map/target} $M$, two monomorphisms $i\colon
 
 Research question: [research#881](https://github.com/dzackgarza/research/issues/881).
 :::
+
 ## Local genera of primitive representations {#sec-primitive-representation-genera}
 
 ::: {.definition #def:primitive-representation-genus title="Genus of a primitive representation" defines="genus of a primitive representation"}

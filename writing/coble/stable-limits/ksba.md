@@ -35,7 +35,11 @@ is an @{term:def:singular-integral-affine-surface/integral-affine-sphere} with t
 
 ![A schematic unit triangulation of one hemisphere.](/rendered/IAScompletetriang.jpg){#fig-k3-hemisphere-triangulation}
 
-![The paired triangulations on the integral affine sphere.](/rendered/IASdoubletriang.jpg){#fig-k3-doubled-triangulation}
+::: {#fig-k3-doubled-triangulation .figure}
+![](/rendered/IASdoubletriang.jpg){fig-alt="Matching triangulations of two discs glued at their equator"}
+
+The paired triangulations on the @{term:def:singular-integral-affine-surface/integral-affine-sphere}.
+:::
 :::
 
 When [length]{.other-sense} coordinates reach zero, the singularities of $B(\lambda)$ can collide: a vertex of larger @{term:def:charge} then corresponds to an anticanonical component with several interior blowups. On @{term:def:isotropic-subspace/isotropic} boundary rays the @{term:def:singular-integral-affine-surface/sphere} can collapse to an interval. The Coxeter fan divides the @{term:not:reflection-groups-sign-convention/positive-cone} by the combinatorial type of $(B(\lambda),R_{\mathrm{IA}})$ [@AET23, Intro. and §§6A–6B]. This construction supplies the combinatorial type of a Kulikov central @{term:def:base-scheme/fiber}. Its @{term:def:ksba-compactification/stable-pair} is obtained by the subsequent contraction in [@AET23, §7].
@@ -116,7 +120,11 @@ and the two @{term:def:endomorphism-monoid/involution} equators are shown in @fi
 The del Pezzo equator has weight $2$ and gives $R_{\IA}$
 [@AEGS25, Ex. 4.13].
 
-![The cusp-three integral affine sphere, Kulikov central fiber, and Enriques dlt quotient [@AEGS25, Fig. 13].](/rendered/fig_ias_sterk3_models.png){#fig-ias-stk3-three-models}
+::: {#fig-ias-stk3-three-models .figure}
+![](/rendered/fig_ias_sterk3_models.png){fig-alt="Cusp three with its Kulikov and Enriques models"}
+
+The cusp-three @{term:def:singular-integral-affine-surface/integral-affine-sphere}, Kulikov central @{term:def:base-scheme/fiber}, and Enriques dlt quotient [@AEGS25, Fig. 13].
+:::
 
 The dlt quotient has eight components. In [cyclic]{.other-sense} order along the
 Enriques equator they are
@@ -164,7 +172,11 @@ whose sum is zero. A surgery of size $1$ on the $(-1,1)$ @{term:def:facet-maxima
 gives $P(\ell)$ and hence $B_5(\ell)$. All four components of the
 Kulikov central @{term:def:base-scheme/fiber} are preserved by the @{term:def:enriques-surface/enriques-involution}.
 
-![The cusp-five integral affine sphere, Kulikov central fiber, and Enriques dlt quotient [@AEGS25, Fig. 14].](/rendered/fig_ias_sterk5_models.png){#fig-ias-stk5-three-models}
+::: {#fig-ias-stk5-three-models .figure}
+![](/rendered/fig_ias_sterk5_models.png){fig-alt="Cusp five with its Kulikov and Enriques models"}
+
+The cusp-five @{term:def:singular-integral-affine-surface/integral-affine-sphere}, Kulikov central @{term:def:base-scheme/fiber}, and Enriques dlt quotient [@AEGS25, Fig. 14].
+:::
 
 The pairs $(\widetilde V_3,\widetilde D_3)$ and
 $(\widetilde V_4,\widetilde D_4)$ are corner blowups of $D_4$
@@ -195,7 +207,11 @@ surgery is needed. The central [horizontal]{.other-sense} segment is fixed by
 the del Pezzo affine @{term:def:endomorphism-monoid/involution} but is outside the support of
 $R_{\IA}$, as required by the non-simple @{term:not:hyperbolic-polytope-setting/mirror} (see [@AEGS25, §4.2 and Ex. 4.15]).
 
-![The cusp-two integral affine sphere, Kulikov central fiber, and Enriques dlt quotient [@AEGS25, Fig. 15].](/rendered/fig_ias_sterk2_models.png){#fig-ias-stk2-three-models}
+::: {#fig-ias-stk2-three-models .figure}
+![](/rendered/fig_ias_sterk2_models.png){fig-alt="Cusp two with its Kulikov and Enriques models"}
+
+The cusp-two @{term:def:singular-integral-affine-surface/integral-affine-sphere}, Kulikov central @{term:def:base-scheme/fiber}, and Enriques dlt quotient [@AEGS25, Fig. 15].
+:::
 
 The K3 preimages of $V_2$ and $V_3$ each have two components
 exchanged by the @{term:def:enriques-surface/enriques-involution}, so their @{term:def:period-map/periods} have no

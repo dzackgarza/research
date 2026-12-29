@@ -111,7 +111,7 @@ $$
 $$
 :::
 
-::: {.definition #def:form-axioms title="Symmetric bilinear forms" defines="symmetric form; symmetric-forms|symmetric forms; symmetric|symmetric"}
+::: {.definition #def:form-axioms title="Symmetric bilinear forms" defines="symmetric form; symmetric-forms|symmetric forms; symmetric|symmetric; initial-symmetric|Symmetric"}
 The form $b$ is @{term:def:form-axioms/symmetric} if $b\circ\tau=b$, with $\tau$ as in @not:form-diagonal.
 :::
 

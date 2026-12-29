@@ -42,7 +42,7 @@ The toroidal and strictly semitoroidal cusps are given by [@AEGS25, Lem. 5.7].
 
 Let $B$ be the closure of the @{term:def:codomain-of-a-map/image} of $\fentwo$ in $\ksbacpt{\fttz}$ (@prop:enriques-involution-extends).
 
-1. The normalization $\normalize{B}$ is the @{term:def:semitoroidal-compactification} of the Noether--Lefschetz locus (@def:nl-locus-enriques) $B$ induced by the ramification @{term:def:semitoroidal-compactification/semifan} $\semifan{F}_{\ram}$, which gives the normalization $\normksbacpt{\fttz}$ [@AEGS25, proof of Thm. 5.9].
+1. The normalization $\normalize{B}$ is the @{term:def:semitoroidal-compactification} of the @{term:def:nl-locus-enriques} $B$ induced by the ramification @{term:def:semitoroidal-compactification/semifan} $\semifan{F}_{\ram}$, which gives the normalization $\normksbacpt{\fttz}$ [@AEGS25, proof of Thm. 5.9].
 
 2. For each $0$-cusp of $\fentwo$, the @{term:def:semitoroidal-compactification/semifan} $\semifan{F}_k$ is the intersection of the @{term:def:semitoroidal-compactification/semifan} $\semifan{F}_{\ram}(\overline{T}_{\mathrm{dP}})$, for $\overline{T}_{\mathrm{dP}} = (18,0,0)_1$ or $(18,2,0)_1$, with the subspace $\overline{T}_{\mathrm{En}} = (10,10,0)_1$ or $(10,8,0)_1$ [@AEGS25, Def. 5.3].
    The subspace $\overline{T}_{\mathrm{En}}$ is the $(+1)$-eigenspace of the @{term:def:endomorphism-monoid/involution} $J$ of $\overline{T}_{\mathrm{dP}}$ in @cons:fen2-cusp-involutions [@AEGS25, Def. 3.5].
@@ -65,7 +65,7 @@ This identifies the coarse spaces independently of the separate [comparison]{.ot
 :::
 
 ::: {.corollary #cor:descent_semitoroidal_data_En2 title="Projectivity of the normalized Noether--Lefschetz closure"}
-The normalization $B^\nu$ of the reduced Noether--Lefschetz closure $B$ is @{term:def:projective-variety/projective}.
+The normalization $B^\nu$ of the reduced @{term:def:nl-locus-enriques/noether-lefschetz-closure} $B$ is @{term:def:projective-variety/projective}.
 :::
 
 ::: {.proof}

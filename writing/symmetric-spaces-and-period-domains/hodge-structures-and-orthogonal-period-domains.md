@@ -148,6 +148,11 @@ z&\longmapsto[z:-z^2/2:1].
 The @{term:def:ring-with-involution/hermitian} square of this representative is $|z|^2-\operatorname{Re}(z^2)=2(\operatorname{Im}z)^2$. Positivity therefore selects the upper and lower half-planes; choose the component $\operatorname{Im}z>0$. Projection from the @{term:def:isotropic-subspace/isotropic} point $[0:1:0]$ gives the inverse $[a:b:c]\mapsto a/c$. The denominator cannot vanish at a positive @{term:def:period-map/period}: the conic equation would then force $a=0$, leaving that @{term:def:isotropic-subspace/isotropic} point, whose @{term:def:ring-with-involution/hermitian} square is zero.
 :::
 
+::: {.definition #def:noether-lefschetz-k3 title="Noether–Lefschetz loci for polarized K3 surfaces" defines="Noether–Lefschetz locus"}
+
+Fix a polarized @{term:def:k3-surface/k3-surface} moduli space with @{term:def:numerical-polarization/polarization} class $h$. A @{term:def:noether-lefschetz-k3} imposes that an additional integral class independent of $h$ become algebraic. Its members have $\rho(X)\geq2$. The inequality $\rho(X)\geq1$ already follows from the presence of $h$.
+:::
+
 :::{.remark #rmk:hsd-discriminant-arrangements title="Discriminant arrangements"}
 For a @{term:def:lattice/lattice} $L$ of @{term:def:signature} $(2,n)$, put
 
@@ -178,10 +183,6 @@ Fixing a @{term:def:saturation/primitive} positive class $h$ of square $2d$ impo
 single @{term:def:period-map/period} equation $(\omega,h)=0$ and gives a type IV @{term:def:hsd-period-domain/domain} of
 dimension $19$. Its @{term:def:ample-line-bundle} open locus modulo the appropriate @{term:def:arithmetic-group} is the quasiprojective moduli space of primitively polarized @{term:def:k3-surface/k3-surfaces} of @{term:def:numerical-polarization/degree} $2d$. Varying over all possible @{term:def:polarized-integral-vhs/polarizations} does
 not give one $19$-dimensional moduli space of *all* @{term:def:projective-variety/projective} @{term:def:k3-surface/k3-surfaces} (see [@Huy16, Chs. 6--7]).
-Inside a fixed polarized moduli space, a Noether--Lefschetz locus
-records @{term:def:period-map/periods} with an algebraic class independent of $h$; its
-members have $\rho(X)\geq2$. The condition $\rho(X)\geq1$ is automatic
-for a polarized @{term:def:k3-surface/k3-surface}.
 The moduli stack retains automorphisms of each polarized pair;
 its coarse space retains only @{term:def:isomorphism-of-objects/isomorphism} classes. In @{term:def:characteristic-of-field/characteristic}
 zero the stack of primitively polarized @{term:def:k3-surface/k3-surfaces} of fixed @{term:def:numerical-polarization/degree} is

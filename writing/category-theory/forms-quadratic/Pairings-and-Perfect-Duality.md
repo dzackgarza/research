@@ -140,6 +140,7 @@ For an @{term:def:operation-axioms} real algebra $A$ with multiplication $\mu_A$
 
 Research question: [research#880](https://github.com/dzackgarza/research/issues/880).
 :::
+
 ## Perfectness depends on the value module {#sec-value-module-duality}
 
 ::: {.example #ex:pairing-nondegenerate-not-perfect title="Nondegenerate and perfect are distinct"}

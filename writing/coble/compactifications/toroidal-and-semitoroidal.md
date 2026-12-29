@@ -45,13 +45,25 @@ In @{term:def:hsd-period-domain/period} coordinates, a symplectic marking writes
 
 For example, $Q=\qty{\begin{smallmatrix}2&1\\1&3\end{smallmatrix}}$ is @{term:def:definiteness/positive-definite} and $Q(\ZZ^2)$ has @{term:def:index} $5$ in $\ZZ^2$. The real [torus]{.other-sense} $\RR^2/Q(\ZZ^2)$ carries the periodic Voronoi tiling associated with $Q$. Coning a lattice-compatible shift of that tiling at height $1$ gives the infinite toric fan; the quotient by $\ZZ^2$ produces the degeneration. The chosen tiling controls its central @{term:def:base-scheme/fiber}, while $Q$ fixes the monodromy [@AET23, Intro., pp. 3–4].
 
-![Schematic triangular reflection chamber in the hyperbolic disc.](/rendered/tesselate_disc.jpg){#fig-ppav-reflection-chamber}
+::: {#fig-ppav-reflection-chamber .figure}
+![](/rendered/tesselate_disc.jpg){fig-alt="Triangle in the disc bounded by mirror lines"}
 
-![Cone over the schematic chamber tiling.](/rendered/tesselate_disc2.jpg){#fig-ppav-coned-chambers}
+Schematic triangular @{term:def:reflection-in-a-vector/reflection} chamber in the @{term:def:hyperbolic-model/hyperbolic} disc.
+:::
+
+::: {#fig-ppav-coned-chambers .figure}
+![](/rendered/tesselate_disc2.jpg){fig-alt="Rays through a tessellated disc"}
+
+@{term:def:closed-cone/initial-cone} over the schematic chamber tiling.
+:::
 
 ![Voronoi cells in the genus-two illustration.](/rendered/Vor_tess.jpg){#fig-ppav-voronoi-cells}
 
-![Two hexagonal cells with edge lengths $a,b,c$.](/rendered/honeycomb_sidelengths.jpg){#fig-ppav-hexagons}
+::: {#fig-ppav-hexagons .figure}
+![](/rendered/honeycomb_sidelengths.jpg){fig-alt="Two hexagons with side parameters a, b and c"}
+
+Two hexagonal cells with @{term:def:facet-maximal-face/edge} [lengths]{.other-sense} $a,b,c$.
+:::
 
 ::: {.question #qst:genus-two-boundary-chamber title="Does a period map explain the genus-two specialization poset?"}
 
@@ -64,6 +76,7 @@ Does a @{term:def:period-map/period} model induce this correspondence? What @{te
 
 Research question: [research#883](https://github.com/dzackgarza/research/issues/883).
 :::
+
 ## Semitoroidal compactifications
 
 ::: {.definition #def:semitoroidal-compactification defines="semitoroidal compactification; semitorcpt-fg|$\semitorcpt{\FG}$; semifan; semifans|semifans; semitoroidal-compactifications|semitoroidal compactifications; initial-semifan|Semifan" title="Semitoroidal compactifications"}
@@ -167,7 +180,11 @@ Let $F_2$ be the moduli space of degree-two polarized @{term:def:k3-surface/k3-s
 The normalization and refinement are [@AET23, Thm. 1.2]. The @{term:def:cells/morphism} from the Coxeter @{term:def:toroidal-compactification} to this @{term:def:semitoroidal-compactification} follows from @prop:semifan-refinement-morphism.
 :::
 
-![Schematic reflection chamber with an ideal vertex.](/rendered/F2HyperbolicReflection.jpg){#fig-k3-ideal-reflection-chamber}
+::: {#fig-k3-ideal-reflection-chamber .figure}
+![](/rendered/F2HyperbolicReflection.jpg){fig-alt="Chamber extending to a point on the circle at infinity"}
+
+Schematic @{term:def:reflection-in-a-vector/reflection} chamber with an ideal vertex.
+:::
 
 ## KSBA compactifications
 

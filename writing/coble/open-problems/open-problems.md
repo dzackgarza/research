@@ -228,7 +228,7 @@ Use $m$ for the number of @{term:not:coxeter-polytope-faces/walls} and $d\ge2$ f
 2. @{term:def:parabolic-subdiagram/initial-maximal-parabolic-subdiagrams} can be enumerated using these connected subsets, with a number of [exact]{.other-sense} field operations and sign tests polynomial in $m$ for fixed $d$.
 3. Finite @{term:def:covolume} can be decided without first enumerating @{term:def:parabolic-subdiagram/maximal-parabolic-subdiagrams}. This is polynomial in $m$ in the [exact]{.other-sense} ordered-field @{term:def:hsd-arithmetic-subgroup/arithmetic} model uniformly over genuine Coxeter-polytopal inputs; for rational Gram entries it also has polynomial bit complexity.
 
-The universal polynomial bound uses the published dimension bound $d\le995$ for finite-volume @{term:def:reflection-in-a-vector/reflection} polytopes: [Khovanskii, *Combinatorics of sections of polytopes and Coxeter groups in Lobachevsky spaces*, Theorem 0.1, first page](https://www.math.toronto.edu/askold/2006%20Coxeter%20Legacy.pdf), combining his and Prokhorov's results.
+The universal polynomial bound uses the published dimension bound $d\le995$ for finite-volume @{term:def:reflection-in-a-vector/reflection} polytopes: Khovanskii, “Combinatorics of sections of polytopes and @{term:def:coxeter-group/coxeter-groups} in Lobachevsky spaces”, [Theorem 0.1, first page](https://www.math.toronto.edu/askold/2006%20Coxeter%20Legacy.pdf), combining his and Prokhorov's results.
 :::
 
 ::: {.proof}

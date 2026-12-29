@@ -15,7 +15,7 @@ h_{\bZ}(L)=\max\{r\geq0:U_{\bZ}^{\perp r}\perp M\cong L\text{ for some }M\}.
 $$
 :::
 
-Over $\bQ$ and $\bR$ the same formula defines $h_R(L)$; for a @{term:def:polarization/nondegenerate} form it is the @{term:def:witt-index} [Knebusch, *Specialization of Quadratic and Symmetric Bilinear Forms*, §2, Theorem 1](https://homepages.uni-regensburg.de/~knm22087/book.pdf). If $G$ is the Gram matrix in a selected @{term:def:based-module}, a constructive splitting is a Gram matrix $G_M$ and a matrix $P\in\mathrm{GL}_n(R)$ such that
+Over $\bQ$ and $\bR$ the same formula defines $h_R(L)$; for a @{term:def:polarization/nondegenerate} form it is the @{term:def:witt-index} Knebusch, “Specialization of Quadratic and @{term:def:form-axioms/initial-symmetric} Bilinear Forms”, [§2, Theorem 1](https://homepages.uni-regensburg.de/~knm22087/book.pdf). If $G$ is the Gram matrix in a selected @{term:def:based-module}, a constructive splitting is a Gram matrix $G_M$ and a matrix $P\in\mathrm{GL}_n(R)$ such that
 $$
 P^TGP=H^{\oplus h_R(L)}\oplus G_M. \tag{1}
 $$
@@ -94,7 +94,7 @@ The bounded searches of @sec-effective-integral-embedding-bounds give a finite e
 
 For $L\cong U^{\perp r}\perp M$, the @{term:def:metric-dual/discriminant-group} of $L$ is that of $M$, so its [minimum]{.other-sense} number of generators is at most $\operatorname{rank}(L)-2r$. If $2r=\operatorname{rank}(L)$, then $L$ is @{term:def:even-lattice/even}.
 
-Genus equality is not a general isometry decision. Peters's [*Primitive lattices*, Theorem 2.3](https://www-fourier.ujf-grenoble.fr/~peters/Articles/PrimLats.pdf) gives a uniqueness range for an @{term:def:definiteness/indefinite} @{term:def:lattice/lattice} of @{term:def:rank-of-free-module/rank} $n$: discriminant @{term:def:coble-discriminant-forms/length} at most $n-2$ for @{term:def:even-lattice/plural} and at most $n-3$ for @{term:def:odd-lattice/plural}. Since $U^r$ is unimodular, a [comparison]{.other-sense} with $U^r\perp M$ lies in that range when the @{term:def:lattice/lattice} is @{term:def:even-lattice/even} and $r\ge1$, or @{term:def:odd-lattice/odd} and $r\ge2$. The [odd]{.other-sense} $r=1$ case requires an actual embedding or isometry decision.
+Genus equality is not a general isometry decision. Peters's “[Primitive]{.other-sense} @{term:def:lattice/lattices}”, [Theorem 2.3](https://www-fourier.ujf-grenoble.fr/~peters/Articles/PrimLats.pdf) gives a uniqueness range for an @{term:def:definiteness/indefinite} @{term:def:lattice/lattice} of @{term:def:rank-of-free-module/rank} $n$: discriminant @{term:def:coble-discriminant-forms/length} at most $n-2$ for @{term:def:even-lattice/plural} and at most $n-3$ for @{term:def:odd-lattice/plural}. Since $U^r$ is unimodular, a [comparison]{.other-sense} with $U^r\perp M$ lies in that range when the @{term:def:lattice/lattice} is @{term:def:even-lattice/even} and $r\ge1$, or @{term:def:odd-lattice/odd} and $r\ge2$. The [odd]{.other-sense} $r=1$ case requires an actual embedding or isometry decision.
 
 ::: {.example #ex:hyperbolic-indices title="Three base rings"}
 

@@ -449,6 +449,7 @@ For a weight-two variation of K3 type, with @{term:def:polarized-integral-vhs/ho
 $$
 \Gamma_{\mathbb V}\subseteq\widetilde O_{\mathrm{sp}}^+(L).
 $$
+
 ### Lattice-polarized K3 periods
 
 Fix a @{term:def:primitive-embedding} $P\hookrightarrow\Lambda_{\mathrm{K3}}$ of an @{term:def:even-lattice} of @{term:def:signature} $(1,t)$, where $\Lambda_{\mathrm{K3}}$ is the @{term:def:even-lattice/even} @{term:def:unimodular/unimodular-lattice} of @{term:def:signature} $(3,19)$. Put $T=P^\perp$. The @{term:def:group/group} of changes of marking fixing the @{term:def:numerical-polarization/polarization} pointwise is

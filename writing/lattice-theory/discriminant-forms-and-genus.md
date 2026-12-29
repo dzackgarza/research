@@ -258,6 +258,7 @@ For $R=\bZ$, every @{term:def:spinor-genus-partition/spinor-genus} of an @{term:
 
 Apply Eichler's theorem for @{term:def:polarization/nondegenerate} [indefinite]{.other-sense} integral quadratic forms in at least three variables [@CS10, Ch. 15, Thm. 14]; see also [@Man15, §1.2, p. 4]. Its [ordinary]{.other-sense} @{term:def:spinor-genus-partition/spinor-genus} is defined using the special-orthogonal spinor @{term:def:kernel-cokernel}, as in @def:spinor-genus-partition, and the conclusion concerns [ordinary]{.other-sense} integral isometry classes. The normalization of the @{term:def:reflection-in-a-vector/reflection} @{term:not:lattice-basic-invariants/norms} does not change their restriction to determinant-one isometries, as proved in that definition.
 :::
+
 ## Mass
 
 ::: {.definition #def:mass title="Mass of a lattice genus" defines="mass of a lattice genus; m-l|$m(L)$; mass|mass"}
@@ -265,6 +266,7 @@ Apply Eichler's theorem for @{term:def:polarization/nondegenerate} [indefinite]{
 When the @{term:def:genus} $\operatorname{Gen}(L)$ is @{term:def:groupoid-cardinality} in the sense of @def:groupoid-cardinality, its @{term:def:mass/mass} is the @{term:def:groupoid-cardinality/groupoid-cardinality}
 $m(L)\definedas\cardinality{\operatorname{Gen}(L)}$.
 :::
+
 ## Brown invariant and Milgram's formula
 
 ::: {.definition #def:brown-invariant title="Brown invariant" defines="normalized Gauss sum; gamma-a-q|$\gamma(A,q)$; Brown invariant; br-a-q|$\operatorname{Br}(A,q)$; normalized-gauss-sums|normalized Gauss sums; brown-invariants|Brown invariants"}

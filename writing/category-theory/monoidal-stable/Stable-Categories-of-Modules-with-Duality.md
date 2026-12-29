@@ -2,7 +2,7 @@
 
 ## Rings with involution and duality {#sec-ring-with-involution}
 
-::: {.definition #def:ring-with-involution title="Involutions and the duality functor" defines="ring with involution; bar-a|$\bar a$; duality functor; star|$(-)^{*}$; f-star|$f^{*}$; can-m|$\operatorname{can}_M$; involution; Hermitian"}
+::: {.definition #def:ring-with-involution title="Involutions and the duality functor" defines="ring with involution; bar-a|$\bar a$; duality functor; star|$(-)^{*}$; f-star|$f^{*}$; can-m|$\operatorname{can}_M$; involution; Hermitian; hermitian-2|hermitian"}
 
 An @{term:def:ring-with-involution/involution} on a ring $A$ is a ring @{term:def:isomorphism-of-objects/isomorphism} $A\to A^{\opop}$, written $a\mapsto\bar a$, with $\overline{\bar a}=a$ for every $a\in A$.
 It defines the @{term:def:ring-with-involution/duality-functor}

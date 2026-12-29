@@ -26,7 +26,7 @@ $$
 \eta_4 = e'+2f'+\alpha,\quad
 \eta_5 = 2e+2f+\alpha,
 $$
-with $\omega = 2w_8$ and $\alpha = 2w_1$ in the @{term:def:dualizable-object/dual} @{term:def:based-module} ([Coble lattice isotropic candidates](#sec-coble-lattice-isotropic-candidates)) [@Ste91, Prop. 4.2.3, printed p. 16].
+with $\omega = 2w_8$ and $\alpha = 2w_1$ in the @{term:def:dualizable-object/dual} @{term:def:based-module} (Coble @{term:def:lattice/lattice} @{term:def:isotropic-subspace/isotropic} candidates (@sec-coble-lattice-isotropic-candidates)) [@Ste91, Prop. 4.2.3, printed p. 16].
 Each quotient $\eta_j^{\perp}/\eta_j$ is a @{term:not:reflection-groups-sign-convention} of @{term:def:rank-of-free-module/rank} $10$, so it determines a copy of $\HH^9$ (@def:hyperbolic-model), and
 $$
 \eta_1^{\perp}/\eta_1 \cong U(2)\oplus E_8(2) = E_{10}(2),
@@ -108,7 +108,7 @@ The $k$-faces of a $9$-simplex correspond to the $(k+1)$-element subsets of its 
 
 ::: {.example #ex:coxiter-f-vectors-of-sterk-diagrams title="Face numbers of the folded Sterk diagrams"}
 
-CoxIter returns the simplex $f$-vector of @cor:ten-walls-is-simplex for the folded Sterk 2 diagram and for both rank-$10$ $0$-cusp diagrams $(10,8,0)_1$ and $(10,10,0)_1$ ([CoxIter results for cusp lattices](#sec-coxiter-results-for-cusp-lattices)).
+CoxIter returns the simplex $f$-vector of @cor:ten-walls-is-simplex for the folded Sterk 2 diagram and for both rank-$10$ $0$-cusp diagrams $(10,8,0)_1$ and $(10,10,0)_1$ (CoxIter results for cusp @{term:def:lattice/lattices} (@sec-coxiter-results-for-cusp-lattices)).
 For the Sterk 1, 3, 4 and 5 diagrams it returns $f_0 = 23, 33, 26, 115$, so those four polyhedra have more vertices than a simplex.
 :::
 

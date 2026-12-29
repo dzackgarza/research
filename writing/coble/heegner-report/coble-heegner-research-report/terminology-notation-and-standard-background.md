@@ -122,7 +122,7 @@ Collapsing such a @{term:def:free-category/path} can merge two $I_1$ affine sing
 ## KSBA and semitoroidal compactifications {#sec-compactification-terminology}
 
 A KSBA @{term:def:ksba-compactification/stable-pair} $(X,B)$ is a @{term:def:projective-variety/projective} deminormal pair such that $(X,B)$ is slc and $K_X+B$ is @{term:def:ample-line-bundle} and $\bQ$-Cartier [@Kol23a].
-For small-coefficient polarized Calabi--Yau pairs, boundedness and independence of sufficiently small $\epsilon$ are used in the form of [@KX20; @Bir23].
+For small-coefficient polarized @{term:def:index-of-calabi-yau-pair/calabi-yau-pairs}, boundedness and independence of sufficiently small $\epsilon$ are used in the form of [@KX20; @Bir23].
 
 A @{term:def:toroidal-compactification} is defined by compatible rational polyhedral fans at the @{term:def:hsd-boundary-component/rational-boundary-components}.
 A @{term:def:semitoroidal-compactification} is defined by compatible @{term:def:semitoroidal-compactification/semifans}; @{term:def:closed-cone/cones} may have infinitely many rational generators [@Loo02; @AE23].

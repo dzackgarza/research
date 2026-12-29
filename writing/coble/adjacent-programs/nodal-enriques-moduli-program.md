@@ -203,4 +203,4 @@ Finally the @{term:def:nodal-enriques-surface/nodal} case of [@DK13, Theorem 6.3
 This gives rationality over $\CC$.
 :::
 
-Related: [Nodal Enriques lattices](#sec-nodal-enriques-lattices), [Coble families research program](#sec-coble-families-research-program), [Halphen index-2 moduli program](#sec-halphen-index-2-moduli-program).
+Related: @{term:def:nodal-enriques-surface/initial-nodal} @{term:def:enriques-lattice/enriques-lattices} (@sec-nodal-enriques-lattices), [Coble families research program](#sec-coble-families-research-program), [Halphen index-2 moduli program](#sec-halphen-index-2-moduli-program).

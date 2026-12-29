@@ -30,7 +30,7 @@ determines the central @{term:def:base-scheme/fiber} only up to topologically tr
 deformations; the gluing parameters remain to be specified
 [@ABE22, Theorem 5.16; @AE22, Construction 6.15]. The total singularity
 @{term:def:charge} is $24$, independently of the number of singular points
-[@AE23, Proposition 3.8]; see [Type III spheres](#sec-type-iii-ias).
+[@AE23, Proposition 3.8]; see Type III @{term:def:singular-integral-affine-surface/spheres} (@sec-type-iii-ias).
 
 ::: {.definition #def:integral-affine-divisor title="Integral-affine divisor" defines="integral-affine divisor; unhyphenated|integral affine divisor; r-ia|$R_{\IA}$"}
 
@@ -166,7 +166,7 @@ weights supplied by the @{term:def:numerical-polarization/polarization} (see [@A
 The equivariant Kulikov and @{term:def:coble-divisor-model/divisor-models} realizing these @{term:def:singular-integral-affine-surface/spheres}
 use the realization and @{term:def:period-map/period} arguments of [@AE22, Theorem 8.3] and
 [@AEGS25, Theorems 4.4 and 4.6]. The
-[mirror-lattice comparison](#sec-mirror-lattices-half-twist) below
+[mirror-lattice [comparison]{.other-sense}](#sec-mirror-lattices-half-twist) below
 records the additional half-twist in the Enriques construction.
 
 ::: {#fig-moduli-degeneration .figure}

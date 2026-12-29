@@ -57,4 +57,4 @@ is $-D$. The summation [domain]{.other-sense} includes nonfundamental order disc
 positivity convention from narrow class @{term:def:group/groups}. Their orders cannot be
 substituted for $h^+(D)$ without the corresponding @{term:def:hsd-arithmetic-subgroup/arithmetic} relation.
 
-See [Computational integral lattices](#sec-computational-integral-lattices).
+See Computational integral @{term:def:lattice/lattices} (@sec-computational-integral-lattices).

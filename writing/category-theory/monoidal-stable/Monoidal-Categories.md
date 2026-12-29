@@ -183,7 +183,7 @@ For a @{term:def:operation-axioms/commutative} ring $R$, a @{term:def:monoid-obj
 A @{term:def:monoid-object/monoid} in the @{term:def:monoidal-category/strict-monoidal-category} of endofunctors of a category, with $\tensor$ composition, is a monad [@Mac98, §VII.3 and §VI.1].
 :::
 
-::: {.definition #def:group-object title="Group objects" defines="group object; group; groups; Group objects; group-objects-2|group objects"}
+::: {.definition #def:group-object title="Group objects" defines="group object; group; groups; Group objects; group-objects-2|group objects; initial-group|Group"}
 
 Let $\mcc$ have finite products and a @{term:def:initial-terminal} $1$.
 A @{term:def:group-object} of $\mcc$ is a @{term:def:semigroup-monoid/monoid} $\langle c,\mu,\eta\rangle$ for the cartesian structure together with a @{term:def:cells/morphism} $\zeta\colon c\to c$ such that

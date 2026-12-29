@@ -34,10 +34,10 @@ The @{term:cons:lattice-to-cusps-recipe} constructs the cusp data from the integ
    Check that each $s$ is actually a root: see the Sterk 4 case in [root vectors and folded Sterk diagrams](#sec-root-vectors-and-folded-sterk-diagrams), where an invariant vector is not a root and must be dropped.
 
 5. Enumerate [maximal]{.other-sense} @{term:def:elliptic-subdiagram/elliptic-subdiagrams} up to symmetry. All vertex subsets, filtered to connected with @{term:def:definiteness/definite} Gram; [maximal]{.other-sense} under inclusion via `Poset(subgraphs, subset).maximal_elements()`; then `Aut(Gamma).orbit(vertices, action="OnSets")`, canonicalizing each @{term:def:group-orbit/orbit} as a sorted tuple of tuples in a set; label the representative by `M.is_similar(M_type)` against `get_all_rank_n_types(n)`, joining components with direct sums.
-   The definiteness tests that decide each type, and the monotonicity that prunes the subset search, are in [lattice algorithms by signature (@def:signature)](#sec-lattice-algorithms-by-signature).
+   The definiteness tests that decide each type, and the monotonicity that prunes the subset search, are in @{term:def:lattice/lattice} algorithms by @{term:def:signature} (@sec-lattice-algorithms-by-signature).
 
 6. Enumerate @{term:def:isotropic-subspace/isotropic} @{term:def:group-orbit/orbits} with the function `vector_orbit_representatives` of `sage-indefinite-port`, using $\divisibility(v)$ and $v^\perp/v$ as separating invariants, matched against the table of $2$-elementary @{term:def:lattice/lattices} keyed by $(r,a,\delta)$ [@Nik79b].
-   The algorithm this invokes, its hypotheses, and the @{term:def:signature-two-tits-building} it computes are in [isotropic orbits and Tits buildings](#sec-isotropic-orbits-and-tits-buildings).
+   The algorithm this invokes, its hypotheses, and the @{term:def:signature-two-tits-building} it computes are in @{term:def:isotropic-subspace/isotropic} @{term:def:group-orbit/orbits} and @{term:def:signature-two-tits-building/tits-buildings} (@sec-isotropic-orbits-and-tits-buildings).
 
 7. Build the integral-affine structure by the polygon-walking procedure in [Sterk integral-affine data](#sec-sterk-integral-affine-data).
 :::

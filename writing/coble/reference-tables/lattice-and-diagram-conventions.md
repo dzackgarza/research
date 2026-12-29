@@ -66,7 +66,7 @@ $|h_1 h_2| = \sqrt{h_1^2 h_2^2}\, w_{12}$ with $w_{12}$ from the table above.
 | @{term:def:coxeter-vinberg-diagram/black}, @{term:def:coxeter-vinberg-diagram/black}, thick | $-4$ | $-4$ | 4 |
 | @{term:def:coxeter-vinberg-diagram/black}, @{term:def:coxeter-vinberg-diagram/black}, @{term:def:coxeter-vinberg-diagram/dotted} | $-4$ | $-4$ | $>4$ |
 
-The tables above give the numerical conventions for the diagrams of [Reflection groups and Vinberg](#sec-reflection-groups-and-vinberg), and the reconstruction formula
+The tables above give the numerical conventions for the diagrams of @{term:def:reflection/initial-reflection-groups} and Vinberg (@sec-reflection-groups-and-vinberg), and the reconstruction formula
 $$
 \langle v_i, v_j\rangle = \sqrt{\abs{v_i^2}\,\abs{v_j^2}}\,\cos\!\qty{\frac{\pi}{m_{ij}}}
 $$

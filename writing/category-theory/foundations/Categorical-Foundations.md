@@ -417,7 +417,7 @@ The two projections $\pi_1, \pi_2\colon U \times_X U \to U$ encode the transitio
 The coequalizer condition forces $X$ to be the @{term:def:limit/colimit} obtained from charts glued along their transitions.
 :::
 
-::: {.definition #def:scheme-as-lrs title="Schemes as locally ringed spaces" defines="$\mathsf{LRS}$; m-a|$M_A$; Zariski atlas; scheme; schemes|schemes; initial-scheme|Scheme"}
+::: {.definition #def:scheme-as-lrs title="Schemes as locally ringed spaces" defines="$\mathsf{LRS}$; m-a|$M_A$; Zariski atlas; scheme; schemes|schemes; initial-scheme|Scheme; initial-schemes|Schemes"}
 
 Let $\mathsf{LRS}$ denote the category of all locally ringed spaces.
 The local models are affine @{term:def:scheme-as-lrs/schemes}: for a @{term:def:operation-axioms/commutative} ring $A$, write

@@ -79,7 +79,7 @@ For the indicated @{term:def:dlt-model/half-divisor-models} (see [@AEGS25, Propo
 
 ## Divisor models
 
-::: {.definition #def:coble-divisor-model title="Divisor model" defines="divisor model; divisor-models|divisor models"}
+::: {.definition #def:coble-divisor-model title="Divisor model" defines="divisor model; divisor-models|divisor models; initial-divisor-models|Divisor models"}
 
 Let $\mcx^*\to C^*=C\setminus\{0\}$ be a family of smooth @{term:def:k3-surface/k3-surfaces}, let $L^*$ be a relatively big and @{term:def:nef-cone/nef} line bundle on
 $\mcx^*$, and let $\mcr^*\in|L^*|$ have no vertical components.

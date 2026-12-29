@@ -76,7 +76,11 @@ contracting a short side, thereby identifying the two poles
 [@AE22, Definition 9.8].
 :::
 
-![Pumpkin and smashed-pumpkin surfaces in the deposited source.](/rendered/fig-pumpkin.png){#fig-k3-pumpkin-models}
+::: {#fig-k3-pumpkin-models .figure}
+![](/rendered/fig-pumpkin.png){fig-alt="Pumpkin and smashed-pumpkin models"}
+
+Pumpkin and smashed-pumpkin surfaces in the deposited [source]{.other-sense}.
+:::
 
 ![Arrows in the deposited picture indicate the contraction that identifies the poles in the smashed-pumpkin model.](/rendered/fig-pumpkin2.png){#fig-k3-smashed-pumpkin-contraction}
 

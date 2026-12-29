@@ -140,7 +140,7 @@ $$
 \longmapsto(0,1,1,1,0)
 \longmapsto(1,1,1,1,1,1).
 $$
-Each cycle has @{term:def:charge} zero. The final boundary consists of six $(-1)$-curves. The [source]{.other-sense} diagrams of these three steps remain in the [native TikZ figure sources](#sec-ias-native-figures).
+Each cycle has @{term:def:charge} zero. The final boundary consists of six $(-1)$-curves. The [source]{.other-sense} diagrams of these three steps remain in the [native TikZ figure [sources]{.other-sense}](#sec-ias-native-figures).
 
 ::: {#fig-ias-corner-sequence .figure layout-ncol=2}
 ![](/rendered/fig_ias_p2-figure-01-01.svg){width=45%}

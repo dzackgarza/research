@@ -13,7 +13,7 @@ Fixing one component $C_L^+$ identifies $L_\RR$ with a model of @{term:def:hyper
 
 ## Reflections and the Weyl group
 
-::: {.definition #def:reflection title="The full integral reflection group" defines="full reflection group; w-r-l|$W_r(L)$; reflection group; reflection groups; full reflection groups"}
+::: {.definition #def:reflection title="The full integral reflection group" defines="full reflection group; w-r-l|$W_r(L)$; reflection group; reflection groups; full reflection groups; initial-reflection-groups|Reflection groups"}
 For a @{term:def:polarization/nondegenerate} @{term:def:form-axioms/symmetric} integral @{term:def:lattice/lattice} $L$, its @{term:def:reflection} is
 $$
 W_r(L)\definedas\generators{ s_v\mid v\in L,\ v^2<0,\ s_v\in\Orth(L)}\leq\Orth(L),
@@ -106,7 +106,7 @@ since then $(\omega_i, \alpha_k^\vee) = \Sum_{j} (G^{-1})_{ij}\,G_{jk} = \delta_
 
 ## Hyperbolic lattices and their polytopes
 
-::: {.definition #def:hyperbolic-model defines="unit hyperboloid model; bb-n-l|$\BB^n_L$; h-v|$H_v$; v-cdot-w|$v\cdot w$; projective-klein-model|projective (Klein) model; hh-n-l|$\HH^n_L$; projective; hyperbolic; initial-hyperbolic|Hyperbolic" title="The hyperboloid model"}
+::: {.definition #def:hyperbolic-model defines="unit hyperboloid model; bb-n-l|$\BB^n_L$; h-v|$H_v$; v-cdot-w|$v\cdot w$; projective-klein-model|projective (Klein) model; hh-n-l|$\HH^n_L$; projective; hyperbolic; initial-hyperbolic|Hyperbolic; hyperbolic plane" title="The hyperboloid model"}
 
 Let $L$ be a @{term:not:reflection-groups-sign-convention} and $C_L^+$ one connected component of its @{term:not:reflection-groups-sign-convention/positive-cone} $C_L$ (@not:reflection-groups-sign-convention).
 The intersection pairing induces a @{term:def:definiteness/hyperbolic} metric on $L_\RR$, and the associated @{term:def:hyperbolic-model/hyperbolic} $n$-space $\HH^n_L$ admits two standard models:
@@ -144,7 +144,11 @@ For linearly independent unit normals $v,w$ (so $v^2=w^2=-1$), put $v\cdot w \de
 - $|v\cdot w| > 1$: the hyperplanes are ultraparallel (divergent), at distance $d$ with $\cosh d=|v\cdot w|$.
 :::
 
-![Ultraparallel geodesics have a common perpendicular in the hyperbolic plane; asymptotically parallel geodesics meet only at an ideal point. The original sketch shows both in the disc and half-plane models.](/rendered/ultraparallel.jpg){#fig-hyperbolic-parallelism-sketch}
+::: {#fig-hyperbolic-parallelism-sketch .figure}
+![](/rendered/ultraparallel.jpg){fig-alt="Two configurations of disjoint geodesics in the disc"}
+
+Ultraparallel geodesics have a common perpendicular in the @{term:def:hyperbolic-model/hyperbolic-plane}; asymptotically @{term:def:coxeter-vinberg-diagram/parallel} geodesics meet only at an ideal point. The original sketch shows both in the disc and half-plane models.
+:::
 
 ## Coxeter groups and Coxeter polytopes
 

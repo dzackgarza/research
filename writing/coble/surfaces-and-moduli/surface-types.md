@@ -168,7 +168,7 @@ A [complete]{.other-sense} algebraic surface $Z$ with log @{term:def:mmp-singula
 Let $Y$ be a normal @{term:def:projective-variety/projective} surface and $C$ a reduced effective Weil divisor. The pair $(Y,C)$ is a @term:def:log-del-pezzo-pair-index-two if it is log @{term:def:mmp-singularities/canonical} and $-2(K_Y+C)$ is an @{term:def:ample-line-bundle} Cartier divisor [@AT17, Lem. 2.3 and Def. 3.1]. The phrase @{term:def:index-of-log-del-pezzo-surface/index} two in [@AT17, Def. 3.1] uses this convention; the least Cartier @{term:def:index-of-log-del-pezzo-surface/index} of $K_Y+C$ may be one. The absolute surface @{term:def:index-of-log-del-pezzo-surface/index} of @def:index-of-log-del-pezzo-surface concerns $K_Y$ alone.
 :::
 
-::: {.definition #def:index-of-calabi-yau-pair title="Index of a Calabi–Yau pair" defines="index of a Calabi–Yau pair; index of a CY pair; index of an anticanonical pair; calabi-yau-pair|Calabi–Yau pair; CY pair; CY; index"}
+::: {.definition #def:index-of-calabi-yau-pair title="Index of a Calabi–Yau pair" defines="index of a Calabi–Yau pair; index of a CY pair; index of an anticanonical pair; calabi-yau-pair|Calabi–Yau pair; CY pair; CY; index; calabi-yau-pairs|Calabi–Yau pairs"}
 
 A @{term:def:projective-variety/projective} slc pair (@def:demi-normal-slc) $(X,\Delta)$ is @{term:def:index-of-calabi-yau-pair/cy} if $K_X+\Delta\sim_{\mathbb Q}0$. The @{term:def:index-of-calabi-yau-pair/index} of a @{term:def:index-of-calabi-yau-pair/cy-pair} $(X,\Delta)$ is the smallest positive integer $N$ such that $N(K_X+\Delta)\sim0$ [@ABB+23, Def. 2.1].
 :::
