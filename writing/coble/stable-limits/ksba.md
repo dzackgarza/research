@@ -60,6 +60,15 @@ Let $(Z, \eps R_Z)$, $0 < \eps \ll 1$, be the pair of a degree-$2$ numerically p
 Every KSBA stable limit of such pairs is the quotient of a KSBA stable limit of K3 pairs $(X, \eps R)$, $X \in \fttz$, by an Enriques involution [@AEGS25, §7.3].
 :::
 
+::: {.proof}
+Choose a one-parameter degeneration realizing the limit.
+After finite base change take the covering family with the two labelled involutions.
+The equivariant divisor models of [@AEGS25, Proposition 4.5 and Theorem 4.6] supply the involution on the limiting K3 model.
+By [@AEGS25, Proposition 4.8 and Corollary 4.9] the half-divisor contraction gives the Enriques stable model.
+The contraction commutes with the quotient because the section algebra downstairs is obtained by invariants after passing to a divisible Veronese.
+The quotient of the K3 stable limit is therefore the given limit by separatedness of stable pairs.
+:::
+
 ::: {.proposition #prop:fen2-stable-limit-strata title="Boundary strata of $\ksbacpt{\fentwo}$ from folded Coxeter--Vinberg diagrams"}
 
 For $k = 1, \dots, 5$ let $G_k$ be the folded @{term:def:coxeter-vinberg-diagram} of the $0$-cusp $k$ of $\fentwo$.
@@ -71,6 +80,19 @@ For $k = 1, \dots, 5$ let $G_k$ be the folded @{term:def:coxeter-vinberg-diagram
 3. For a Type III stable limit $Z = X/\ien$ at the $0$-cusp $k$, the largest irreducible components of $X$ and of $Z$ are described by the maximal connected @{term:def:elliptic-subdiagram/elliptic-subdiagrams} of the @{term:def:coxeter-vinberg-diagram} at that cusp. Every other irreducible component corresponds to a @{term:def:coxeter-subdiagram} of one of these that is preserved by the folding symmetry, and the components are glued according to the Coxeter--Vinberg diagram [@AEGS25, §7.3].
 
 4. The irreducible components of a Type II stable limit are described by the relevant connected components of the @{term:def:parabolic-subdiagram/maximal-parabolic-subdiagrams} of $G_k$ [@AEGS25, §7.4].
+:::
+
+::: {.proof}
+The restriction to the invariant subspace identifies the mirrors in a folding orbit.
+By [@AEGS25, Definition 5.4 and Lemma 5.5] the mirrors crossed in joining the resulting chambers are precisely those from the irrelevant orbits.
+This gives the first assertion.
+For a Coxeter chamber, a face meeting the positive cone has negative definite normal root system, and an isotropic ray has maximal parabolic normal diagram [@AEGS25, §5.1].
+This gives the second assertion on a fundamental chamber and its translates.
+
+In the Type III construction of [@AEGS25, §7.3] the maximal elliptic pieces give the largest components.
+Passing to a face retains the specified subdiagrams, and the involution identifies the pieces and their attaching curves by the same folding.
+For a Type II ray the diagram is parabolic instead.
+The contraction retains its relevant connected components, exactly as in [@AEGS25, §7.4].
 :::
 
 ## Three Type III quotient models
@@ -278,6 +300,13 @@ Let $Z$ be an @{term:def:enriques-surface} with ADE singularities and $[\mcl_Z] 
 The linear system $\abs{M}$ is base-point-free (@def:complete-linear-system) and defines a double cover $\rho \colon Z \to W$ of a quartic @{term:def:degree-of-del-pezzo-surface/del-pezzo-surface} with $4A_1$ or $A_3 + 2A_1$ singularities.
 The ramification divisor $R_Z \in \abs{M}$ of $\rho$ is ample, and the pair $(Z, \eps R_Z)$ is log canonical for $0 < \eps \ll 1$.
 Hence $\fentwo$ has a compactification $\ksbacpt{\fentwo}$ in the KSBA moduli space of pairs $(Z, \eps R_Z)$ with semi log canonical singularities, $K_Z \equiv 0$ and $R_Z$ an ample $\QQ$-Cartier divisor [@AEGS25, Def. 2.10].
+:::
+
+::: {.proof}
+The system and branch assertions are @prop:polarized-enriques-double-cover.
+Since $K_Z$ is numerically trivial, $K_Z+\eps R_Z$ is ample for every positive rational $\eps$.
+The log canonical pair is therefore stable for the stated small coefficients.
+Taking the closure of the resulting locus of stable pairs gives the KSBA compactification of [@AEGS25, Definition 2.10].
 :::
 
 ::: {.definition #def:coble-descended-ramification title="The boundary divisor in a specified stable-pair family" defines="$R_{\bar S}$; r-bar-s|$R_{\bar S}$"}

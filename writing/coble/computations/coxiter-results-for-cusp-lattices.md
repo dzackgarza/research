@@ -46,6 +46,20 @@ The numbers of Type II and Type III rays modulo $\Gamma_k$ are $4+4$, $2+8$, $3+
 After removal of every @{term:def:coxeter-subdiagram} with a connected component of @{term:def:generalized-coxeter-semifan/irrelevant-roots}, the numbers of Type II and Type III divisors at the cusps of the @{term:def:semitoroidal-compactification} are $2+0$, $2+7$, $2+7$, $4+7$, $3+0$ [@AEGS25, Lem. 5.8].
 :::
 
+::: {.proof}
+Work in a fundamental chamber for $W(G^k)$ and then take diagram automorphism orbits.
+A ray on the isotropic boundary is cut out by a maximal parabolic diagram.
+For a positive ray the incident walls span a negative definite root system of corank one in the ambient lattice.
+These are the two parts of the enumeration of [@AEGS25, Lemma 5.2].
+On replacing the fan by the generalized Coxeter semifan, crossing irrelevant walls removes the rays whose diagram contains a whole connected component of irrelevant vertices.
+Applying [@AEGS25, Lemma 5.8] to these same orbit lists removes respectively
+$$
+(2,4),\quad(0,1),\quad(1,8),\quad(0,5),\quad(2,17)
+$$
+from the Type II and Type III counts.
+Subtraction gives the stated pairs.
+:::
+
 ::: {.example #ex:sterk-one-ideal-vertex-orbits title="Ideal vertices of Sterk 1 modulo diagram symmetries"}
 
 An ideal vertex of the @{term:def:coxeter-polytope} of $G^1$ is a @{term:def:parabolic-subdiagram} (@cor:ideal-vertices-are-parabolic).

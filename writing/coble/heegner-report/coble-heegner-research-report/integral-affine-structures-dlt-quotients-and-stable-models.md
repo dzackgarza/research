@@ -622,3 +622,10 @@ The fixed curve of the resolved Coble involution contributes the branch boundary
 The $0$-cusp $(18,0,0)_1$ of $\mcf_{(2,2,0)}$ corresponds to a non-simple mirror (@not:hyperbolic-polytope-setting) of $\mcf_{(2,2,0)}$.
 At this cusp the integral-affine polarization $R_{\IA}\subset B(\ell)$ has no support on the bottom edge of the Symington polytope (@def:symington_polytope) $P(\ell)$, and the ramification divisor $R_0$ is empty on the corresponding components of the central fiber (@def:fiber-cofiber) $X_0$ [@AEGS25, §4.2].
 :::
+
+::: {.proof}
+For $(18,0,0)_1$ use the $U\oplus E_8^{\oplus2}$ mirror and the toric model on the right of [@AEGS25, Figure 17].
+The non-simple mirror construction in [@AEGS25, §4.2] places no polarization segment on the bottom edge.
+The ramification support on a component is given by the polarization pieces over its cell.
+Thus the cells along that edge give no ramification component, as asserted.
+:::

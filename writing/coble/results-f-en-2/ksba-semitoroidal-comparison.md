@@ -49,7 +49,19 @@ Let $B$ be the closure of the image of $\fentwo$ in $\ksbacpt{\fttz}$ (@prop:enr
 
 3. The semifans $\semifan{F}_k$ are the @{term:def:generalized-coxeter-semifan/generalized-coxeter-semifans} of the folded @{term:def:coxeter-vinberg-diagram/coxeter--vinberg-diagrams} of @prop:fen2-folded-coxeter, in which the @{term:def:generalized-coxeter-semifan/irrelevant-roots} are the @{term:def:folding-bc/foldings} of the @{term:def:generalized-coxeter-semifan/irrelevant-roots} of $\semifan{F}_{\ram}$ [@AEGS25, Sec. 5.2, Def. 5.4, Lem. 5.5].
 
-4. The published coarse classifying morphism from $\normalize{B}$ identifies it with the normalization of the Enriques KSBA closure, namely $\semifancpt{\fentwo}{\semitorfan}$ for $\semitorfan=\{\semifan{F}_k\}_{k=1}^5$ [@AEGS25, proof of Thm. 5.9]. The actual tautological families are on the corresponding stacks; their comparison and inertia are [qst:enriques-nl-classifying-descent](https://github.com/dzackgarza/research/blob/main/writing/dissertation/sections/3-part-main-theorem/6-chapter/500-descent-semitor.md#qst:enriques-nl-classifying-descent).
+4. The published coarse classifying morphism from $\normalize{B}$ identifies it with the normalization of the Enriques KSBA closure, namely $\semifancpt{\fentwo}{\semitorfan}$ for $\semitorfan=\{\semifan{F}_k\}_{k=1}^5$ [@AEGS25, proof of Thm. 5.9]. The actual tautological families are on the corresponding stacks; the comparison question and inertia are discussed in [qst:enriques-nl-classifying-descent](https://github.com/dzackgarza/research/blob/main/writing/dissertation/sections/3-part-main-theorem/6-chapter/500-descent-semitor.md#qst:enriques-nl-classifying-descent).
+:::
+
+::: {.proof}
+Use the finite generically injective map of [@AEGS25, Lemma 2.8].
+After normalization its interior is the Enriques modular variety.
+Restriction of the K3 compactification to this period subdomain gives the cones cut out on the invariant subspaces [@AEGS25, proof of Theorem 5.9].
+At a cusp, [@AEGS25, Definition 3.5] identifies the subspace as the $+1$ eigenspace of $J$.
+Intersecting the ramification cones with it gives exactly the construction of [@AEGS25, Definition 5.3].
+The walls that disappear are the folded irrelevant walls by [@AEGS25, Definition 5.4 and Lemma 5.5].
+The resulting normal space maps finitely and birationally to the Enriques closure by [@AEGS25, Theorem 5.9 and its proof].
+Thus it is that closure's normalization.
+This identifies the coarse spaces independently of the separate comparison of families.
 :::
 
 ::: {.corollary #cor:descent_semitoroidal_data_En2 title="Projectivity of the normalized Noether--Lefschetz closure"}

@@ -338,6 +338,15 @@ $$g\,(w_\alpha I_\En)\,g^{-1} = I_{\Co,b},\qquad g\,(w_\alpha I_{\mathrm{dP}})\,
 The two reflected involutions commute. This is @thm:reflected-pair-integral-gluing, applied in the inverse direction. The unreflected pair has different invariant ranks by @prop:twist-pair-not-construction-pair, and the chamber comparison fails by @thm:chamber-clause-fails.
 :::
 
+::: {.proof}
+Let $m_b$ be the integral marking of @thm:reflected-pair-integral-gluing.
+It intertwines the actual pair with the reflected pair and carries $(H_b,\alpha_b)$ to $(H,\alpha)$, including the sign of the effective root.
+Set $g=m_b^{-1}$ in the chosen lattice coordinates.
+Inverting the two intertwining identities gives both displayed conjugations, and inverting the last two equalities gives the labelled classes.
+The actual pair commutes, hence so does its conjugate.
+The comparisons for the unreflected pair and for the chamber are respectively @prop:twist-pair-not-construction-pair and @thm:chamber-clause-fails.
+:::
+
 ## The embedded comparison chain {#sec-embedded-chain}
 
 The root $\alpha$ determines the embedded chain

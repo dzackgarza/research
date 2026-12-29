@@ -166,3 +166,11 @@ The source graphs themselves also differ. The AET figure has an outer $18$-cycle
 The normalization of $\ofentwo$ is semitoroidal for the @{term:def:semitoroidal-compactification/semifans} $\mathfrak F^k$, $k = 1,\dots,5$, of [@AEGS25, §5.2].
 It is toroidal over the $0$-cusps $2$ and $4$, over the $1$-cusps adjacent to them and over the $1$-cusp $35$, and strictly semitoroidal over the remaining cusps [@AEGS25, Thm. 5.9].
 :::
+
+::: {.proof}
+By [@AEGS25, Theorem 5.9] the normalized compactification uses the five restricted semifans.
+The irrelevant reflection subgroup produces a fan exactly for $k=2,4$ by [@AEGS25, Lemma 5.6].
+At a one-dimensional cusp the criterion is that no connected component of the maximal parabolic diagram consist entirely of irrelevant vertices.
+The check in [@AEGS25, Lemma 5.7 and Figure 10] gives the incident cusps of $2$ and $4$ together with $35$.
+All remaining cusps fail the corresponding fan criterion.
+:::

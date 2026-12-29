@@ -58,6 +58,21 @@ Start with a smooth index-two Halphen surface $Y$ (@def:halphen-surface-index) a
    A Halphen pencil of index $2$ is a point of $\Gr(2, S^6V^*)$, and [@Zan23, Thms. 1.4--1.6] give the criteria for its stability and semistability under $\SL(V)$ by the types of the singular fibers of its @{term:def:halphen-surface-index}.
 :::
 
+::: {.proof}
+A pencil of plane cubics is a two-plane in the ten-dimensional space of cubics.
+This gives $2(10-2)=16$ dimensions before dividing by $\PGL_3$ of dimension eight.
+A general pencil has finite stabilizer, since its nine base points include a projective frame.
+In higher index one chooses the fibre supporting the multiple fibre and a torsion datum of fixed order, the latter a finite choice [@MZ21, §1 and Theorem 1.1].
+
+In the Weierstrass presentation the changes of scale and base coordinates give the stated action.
+The reduced-fibre criterion is [@Mir81, Theorem 6.2].
+The universal property on the stable locus follows from [@Mir81, Theorem 7.2], and taking its closure in the projective quotient gives the indicated compactification.
+For index two apply [@MZ21, Theorem 2.3] to the contracted marked model, then [@MZ21, Theorem 1.1] to the toric quotient.
+The dimension of the compactifications is $12-3=9$.
+Finally an index-two pencil is spanned by two sextics, hence defines the stated Grassmannian point.
+The stability criteria for this action are [@Zan23, Theorems 1.4–1.6].
+:::
+
 ## The lattice matching
 
 ::: {.definition #def:halphen-double-cover-family title="A chosen double cover and its simultaneous resolution" defines="Halphen double-cover family; k-h-2-k|$\mathcal K_{H,2,k}$"}
@@ -71,11 +86,23 @@ has multiplication determined by the section cutting out $F$ and $\varphi$. Requ
 
 ::: {.proposition #prop:halphen-k3-lattices title="The $2$-elementary lattices of Halphen K3 surfaces"}
 
-Let $X$ be a K3 surface with a nonsymplectic involution $\iota$ and $2$-elementary Picard lattice $S$, and let $Y \definedas X/\iota$.
+Let $X$ be a complex K3 surface with a nonsymplectic involution $\iota$ whose invariant lattice is the entire $2$-elementary Picard lattice $S$, and let $Y \definedas X/\iota$.
 
 1. If $S = \HalphenInvariants$, then $Y$ is a Halphen surface of index two (@def:halphen-surface-index), and the fixed locus $X^\iota$ is a smooth elliptic fibre. The quotient map is branched along the corresponding simple fibre of $Y$ and is unramified over its unique multiple fibre [@AE22, Thm. 4.1(3)].
 
 2. If $S = (10+k,\, 12-k,\, \delta)$ with $1\leq k\leq 9$, then $X$ has the genus-one fibration with an $I_{2k}$ fibre described in [@AE22, §4C]; contracting the $(-1)$-curves in the special fibre of $Y$ gives a rational index-two Halphen surface with an $I_k$ fibre. The phrase "index $2$ Halphen K3 surface" in that source refers to this K3 fibration.
+:::
+
+::: {.proof}
+For $(10,10,1)$ the nonsymplectic fixed-locus formula gives one genus-one curve and no rational curves.
+In the Halphen case of [@AE22, Theorem 4.1(3)] this is the ramification fibre.
+Its image is simple, so the distinct double fibre is unramified.
+
+For the other triples the lattice construction in [@AE22, §4C] replaces the hyperbolic summand of the Jacobian model by $U(2)$.
+The isotropic direction gives the genus-one pencil without section.
+On its $I_{2k}$ fibre the fixed rational curves alternate with the other components.
+The latter descend to the exceptional curves in the quotient, and their contraction leaves the $k$-cycle of the $I_k$ fibre, with the nodal convention for $k=1$.
+This is the index-two quotient pencil of that construction.
 :::
 
 The lattices of @prop:halphen-k3-lattices(2) are the rows with $n = 1, \dots, 9$ of [the Coble lattice table](#sec-coble-lattice-table), both rows with $n = 8$ included.

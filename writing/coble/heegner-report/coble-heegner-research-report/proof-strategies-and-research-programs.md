@@ -80,6 +80,15 @@ At a neat level the torus map and induced cones are those of the cited propositi
 For the normalized arithmetic Coble Heegner closure, the local toroidal closures of @cor:A6 glue with the rank-two (Type II) boundary data and the AEGS semitoroidal contractions. Their resulting semifan has the full-dimensional intersections of the ambient semifan with the Coble cusp subspaces as its maximal cones. This is @thm:coble-semitoroidal-normalized-closure and its application @cor:coble-polarized-semitoroidal-closures, using [@AE23, Theorem 5.14] and [@AEGS25, Theorem 5.9]. The separate comparison with the independently defined direct Coble stable families remains @qst:ksba_semitoroidal_comparison_residual and research#650.
 :::
 
+::: {.proof}
+Apply @thm:coble-semitoroidal-normalized-closure with the stabilizer images checked in @cor:coble-polarized-semitoroidal-closures.
+By @cor:A6 the normalized toroidal charts have the induced action on the saturated monoids.
+Restriction to a common face localizes those monoids, so the charts agree there.
+The rank-two compatibility and the contraction in the cited theorem give the same gluing along Type II strata.
+The full-dimensional intersections therefore give the maximal cones of the induced semifan.
+This establishes the arithmetic closure statement.
+:::
+
 ::: {.problem #prob:A8 title="A8. No-further-coarsening theorem"}
 
 Research: [research#650](https://github.com/dzackgarza/research/issues/650), [research#768](https://github.com/dzackgarza/research/issues/768).

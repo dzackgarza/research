@@ -54,6 +54,13 @@ $12\times(-4)$; $9\times(-4)$ and $1\times(-2)$; $10\times(-4)$ and $2\times(-2)
 [@Ste91, §§4.3.5--4.3.9, Figs. 4, 6, 8, 10, 12].
 :::
 
+::: {.proof}
+For $j=1,\ldots,5$ use respectively the wall roots in [@Ste91, §§4.3.5–4.3.9, Figures 4, 6, 8, 10 and 12].
+Each wall contributes one simple reflection, independently of any further symmetries of the chamber in $G_v$.
+Separating the listed roots by square, the numbers of square $-2$ are $0,1,2,2,4$ and the numbers of square $-4$ are $12,9,10,9,10$.
+Adding within each diagram gives the five node counts.
+:::
+
 | Cusp | Nodes of the Sterk diagram | Vinberg walls | Ideal vertices of the Vinberg chamber |
 | --- | --- | --- | --- |
 | 1 | 12 | 10 | 1 |

@@ -45,7 +45,15 @@ By @prop:coble-table-invariants, $r = 10+n$ and $a = 12-n$, so $22-r-a = 0$ and 
 ::: {.proposition #prop:coble-families-in-enriques-moduli title="The lattice-polarized Coble loci in Enriques period space"}
 
 In the notation of [@CDL25, §5.4], the ample lattice-polarized K3 functor $\mathrm{K3}_{M_1}^{a}$ for $M_1=E_{10}(2)\oplus A_1$ embeds into $\mathrm{K3}_{E_{10}(2)}$; its period image is open in $\mcm_{\mathrm{Coble}}$, and its coarse space parametrizes marked @{term:def:coble-surface/coble-surfaces} with $n=1$ [@CDL25, Proposition 5.4.6]. The following paragraph records the analogous period loci for every row $M$ of rank $10+n$: they are open in irreducible closed subsets of codimension $n-1$ in $\Gamma^\sharp_{\mathrm{Enr}}\backslash\mch(-2)$.
+:::
 
+::: {.proof}
+For the first row the extra $A_1$ imposes a single root hyperplane in the $E_{10}(2)$ period domain.
+Restricting to the ample locus gives the open period image and the marked interpretation of [@CDL25, Proposition 5.4.6].
+For the remaining rows apply the extension immediately after that proposition to the lattices in [@CDL25, Table 5.1].
+The period dimension of a primitive rank $10+n$ polarization is $20-(10+n)=10-n$.
+The enclosing root divisor has dimension nine, giving codimension $9-(10-n)=n-1$ there.
+The irreducibility and openness refer to each row separately.
 :::
 
 ::: {.question #qst:coble-n-moduli-comparison title="Surface families, K3 covers, and period quotients for every row"}

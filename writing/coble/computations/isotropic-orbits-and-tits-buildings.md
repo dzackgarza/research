@@ -91,9 +91,22 @@ On the other hand $\det(\ZZ v\oplus v^{\perp L}) = q(v)\cdot\det(v^{\perp L})$ a
 Let $L$ be an even (@def:even-lattice) nondegenerate (@def:polarization) lattice, let $\Gamma\leq\Orth(L)$, and let $v_1, v_2\in L\tensor\QQ$ with $v_1$ non-isotropic.
 Whether $g(v_1) = v_2$ for some $g\in\Gamma$ is decidable in each of the following cases:
 
-1. $v_1^{\perp}$ is definite (@def:definiteness) [@Daw22, Alg. 2.1];
+1. $v_1^{\perp}$ is definite (@def:definiteness) and membership in $\Gamma$ is decidable [@Daw22, Alg. 2.1];
 
 2. $v_1^{\perp}$ is @{term:def:definiteness/indefinite}, $\Gamma$ is the preimage in $\Orth(L)$ of a subgroup $\mathcal A\leq\Orth(q_L)$, and $\Orth(L)\too\Orth(q_L)$ is surjective [@Daw22, Alg. 2.2, Alg. 2.3].
+:::
+
+::: {.proof}
+Clear the common denominator, compare norms and contents, and pass to primitive generators with the signs determined by the given vectors.
+An isometry taking the first vector to the second must identify their orthogonal complements.
+Conversely the isometry of the two rational lines together with such a complement isometry determines the only possible rational extension.
+If the complements are definite, there are only finitely many integral isometries between them.
+Enumerate them and test integrality of the extension and membership in $\Gamma$, as in [@Daw22, Algorithm 2.1].
+
+In the second case $\Gamma$ is explicitly arithmetic in the rational orthogonal group.
+Indeed the Gram matrix gives the rational defining equations, the index in the integral group is bounded by $\abs{\Orth(q_L)}$, and integral membership is decided by the action on the finite group $L^\sharp/L$.
+Apply the Grunewald–Segal orbit algorithm in the natural rational representation [Theorem 7.29](https://arxiv.org/pdf/1311.3937#page=70).
+This proves decidability independently of the choice of complement lifts in the discriminant calculation of [@Daw22, Algorithms 2.2 and 2.3].
 :::
 
 ::: {.corollary #cor:dawes-orbit-decision-two-elementary title="The surjectivity hypothesis for $2$-elementary lattices"}
@@ -163,9 +176,23 @@ So $g\in\wh{\Orth}^+(L)$.
 
 Let $T$ be an even (@def:even-lattice) nondegenerate (@def:polarization) lattice of @{term:def:signature} $(2,n)$, and for a subgroup $G\leq\Orth^+(T\tensor\QQ)$ let $G\backslash\mathcal B(T)$ be the quotient by $G$ of the @{term:def:signature-two-tits-building} of @def:signature-two-tits-building.
 
-1. If $G_1\leq G_2\leq\Orth^+(T\tensor\QQ)$ with $[G_2:G_1]<\infty$, then $G_1\backslash\mathcal B(T)$ is computable from $G_2\backslash\mathcal B(T)$ and a transversal of $G_2/G_1$ [@Daw22, Alg. 3.1].
+1. If $G_1\leq G_2\leq\Orth^+(T\tensor\QQ)$ with $[G_2:G_1]<\infty$, then $G_1\backslash\mathcal B(T)$ is computable from $G_2\backslash\mathcal B(T)$ and a transversal of $G_2/G_1$, with representatives and effective stabilizer actions on the cosets [@Daw22, Alg. 3.1].
 
 2. If $T$ is maximal (@def:maximal-lattice) and $T\iso U\oplus U\oplus T_0$ for a lattice $T_0$, and $n\geq2$, then $\Orth^+(T)\backslash\mathcal B(T)$ is computable [@Daw22, Alg. 3.2].
+:::
+
+::: {.proof}
+For a representative $x$ of a vertex or a flag, the $G_1$-orbits inside $G_2x$ are
+$$
+G_1\backslash G_2/\Stab_{G_2}(x).
+$$
+Indeed two translates agree up to $G_1$ exactly when their translating elements differ by left multiplication by $G_1$ and right multiplication by the stabilizer.
+Compute the stabilizer orbits on the finite coset set using the given action, inverting the transversal if needed.
+Projecting each resulting flag representative to its two vertices computes the incidence maps.
+For the graph of incident endpoint pairs take their image, as in [@Daw22, Algorithm 3.1].
+
+For a maximal lattice split by two hyperbolic planes, [@Daw22, Algorithm 3.2] gives one line orbit and enumerates the plane orbits by the definite genus of the residual rank $n-2$ lattice.
+Each plane contains a primitive line and is therefore incident to the unique line orbit.
 :::
 
 ## The polarized Enriques computation
@@ -180,6 +207,16 @@ For a polarization (@def:numerical-polarization) $h$ of an @{term:def:enriques-s
 2. Every moduli space $\mathcal M_{\En,h}$ is dominated by a moduli space of polarized @{term:def:enriques-surface/enriques-surfaces} (@def:numerical-polarization) of degree $1240$ [@SH23, §3.4].
 
 3. The $0$- and $1$-dimensional cusps of $\mathcal M_{\En,h}$ are the $\Gamma_h^+$-orbits of primitive (@def:primitive-embedding) isotropic (@def:orthogonal-complement) lines and planes of $\ten$, and $\Gamma_h^+\backslash\mathcal B(\ten)$ is computed for every $h$ [@SH23, §3.6, Tables 1 and 2].
+:::
+
+::: {.proof}
+Reduction on the discriminant group identifies the possible groups with the inverse images of the finite stabilizer images of polarizations [@SH23, equation (5)].
+The orbit and conjugacy calculation of [@SH23, Theorems 3.3 and 3.5] gives the $87$ classes.
+By [@SH23, Theorem 3.1] a vector of square $1240$ realizes the stable group.
+This group lies in every $\Gamma_h^+$, so the map on arithmetic quotients gives the asserted domination.
+Finally the rational boundary components are indexed by isotropic lines and planes.
+Intersecting with $\ten$ gives their primitive representatives.
+The resulting quotient calculations for the groups just classified are [@SH23, §3.6, Tables 1 and 2].
 :::
 
 ::: {.corollary #cor:sh23-full-preimage-positive-comparison title="Full discriminant preimages compute the polarized Enriques cusp orbits"}

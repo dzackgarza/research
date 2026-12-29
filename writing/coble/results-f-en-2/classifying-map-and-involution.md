@@ -3,11 +3,25 @@
 ## Global extension of the Enriques involution
 
 ::: {.proposition #prop:enriques-involution-extends title="The retained involution and the induced coarse classifying morphism"}
-Let $B$ be the reduced closure of the Enriques image in the coarse K3 stable-pair compactification. The normalized stack $\mathfrak E$ of [prop:existence-uniqueness-universal-family](https://github.com/dzackgarza/research/blob/main/writing/dissertation/sections/3-part-main-theorem/6-chapter/300-extend-univ-family.md#prop:existence-uniqueness-universal-family) has coarse space $B^\nu$ and carries the stable K3 family with its two commuting labelled involutions. The Enriques action is global on this stack by [thm:global-extension-enriques-involution](https://github.com/dzackgarza/research/blob/main/writing/dissertation/sections/3-part-main-theorem/6-chapter/300-extend-univ-family.md#thm:global-extension-enriques-involution). Its quotient gives the specified Enriques stable models on the divisor-model charts in [@AEGS25, Prop. 4.8 and Cor. 4.9]. The relative comparison with the stable Enriques stack, including the canonical-power conditions, is [qst:enriques-nl-classifying-descent](https://github.com/dzackgarza/research/blob/main/writing/dissertation/sections/3-part-main-theorem/6-chapter/500-descent-semitor.md#qst:enriques-nl-classifying-descent).
+Let $B$ be the reduced closure of the Enriques image in the coarse K3 stable-pair compactification. The normalized stack $\mathfrak E$ of [prop:existence-uniqueness-universal-family](https://github.com/dzackgarza/research/blob/main/writing/dissertation/sections/3-part-main-theorem/6-chapter/300-extend-univ-family.md#prop:existence-uniqueness-universal-family) has coarse space $B^\nu$ and carries the stable K3 family with its two commuting labelled involutions. The Enriques action is global on this stack by [thm:global-extension-enriques-involution](https://github.com/dzackgarza/research/blob/main/writing/dissertation/sections/3-part-main-theorem/6-chapter/300-extend-univ-family.md#thm:global-extension-enriques-involution). Its quotient gives the specified Enriques stable models on the divisor-model charts in [@AEGS25, Prop. 4.8 and Cor. 4.9]. The question of relative comparison with the stable Enriques stack, including the canonical-power conditions, is posed in [qst:enriques-nl-classifying-descent](https://github.com/dzackgarza/research/blob/main/writing/dissertation/sections/3-part-main-theorem/6-chapter/500-descent-semitor.md#qst:enriques-nl-classifying-descent).
 
 The coarse classifying morphism
 $$\phi:B^\nu\longrightarrow\ksbacpt{\fentwo}$$
 is the morphism constructed in [@AEGS25, proof of Thm. 5.9]. It agrees with the polarized Enriques identification on the interior. The tautological family on $\mathfrak E$ does not descend to $B^\nu$ by [prop:enriques-tautological-coarse-nondescent](https://github.com/dzackgarza/research/blob/main/writing/dissertation/sections/3-part-main-theorem/6-chapter/300-extend-univ-family.md#prop:enriques-tautological-coarse-nondescent).
+:::
+
+::: {.proof}
+The automorphism space over a separated Deligne--Mumford stable-pair stack has finite fibres and proper diagonal data, so its inertia is finite.
+The commuting pair is retained in the product of two inertia stacks.
+Consequently normalization of the indicated component carries both automorphisms on the pulled-back family, and their identities persist by separatedness.
+Its coarse map to $B$ is finite and generically one-to-one by [@AEGS25, Lemma 2.8] and the stack construction cited in the statement.
+The coarse space is normal since locally its rings are finite-group invariants of normal rings.
+This identifies it with $B^\nu$.
+
+The quotient and contraction on the divisor-model charts are [@AEGS25, Proposition 4.8 and Corollary 4.9].
+The coarse morphism obtained in [@AEGS25, proof of Theorem 5.9] agrees with the Enriques identification on the dense interior, hence is determined there by separatedness.
+Inertia acts trivially on a pullback from a coarse space, whereas the retained involution acts nontrivially on the K3 fibre.
+This proves the asserted failure of tautological descent.
 :::
 
 ## Finiteness of the classifying map
@@ -39,6 +53,15 @@ Let $\semitorfan = \theset{\semifan{F}_k}_{k=1}^5$ be the @{term:def:generalized
 3. A degeneration of $(\mcz, \eps\mcr_\mcz)$ has the maximal number of double curves if and only if the corresponding degeneration of $(\mcx, \eps\mcr)$ does.
 
 [@AEGS25, proof of Thm. 5.9].
+:::
+
+::: {.proof}
+For a Type II limit one recovers the elliptic modulus from the double curve, either directly or from the double cover of the rational double curve branched at its four distinguished points.
+This gives the map to Baily--Borel by the criterion used in [@AEGS25, proof of Theorem 5.9].
+The intermediate compactification theorem [@AE23, Theorem 7.18] then gives semifans coarsening the original ones.
+If the maximal cones coincide, all their faces coincide and there is no contraction between the two normalized spaces.
+The remaining map to the stable-pair closure is the finite normalization map.
+Finally the quotient and contraction in [@AEGS25, Proposition 4.8 and Corollary 4.9] preserve the condition of having the maximal number of double curves, as verified in the proof of [@AEGS25, Theorem 5.9].
 :::
 
 ## Zariski's Main Theorem and the classifying isomorphism

@@ -17,6 +17,15 @@ Let $\semitorfan = \theset{\semifan{F}_k}_{k=1}^5$ be the collection of folded s
    There is a classifying morphism $\normalize{B}\to\ksbacpt{\fentwo}$, and it is finite [@AEGS25, proof of Thm. 5.9].
 :::
 
+::: {.proof}
+By [@AEGS25, Definition 5.3 and Lemma 5.5] the restriction of the K3 ramification semifan is the collection of folded semifans in the statement.
+The normalized image $B^\nu$ has this semitoroidal structure.
+The coarse classifying morphism in [@AEGS25, proof of Theorem 5.9] is an isomorphism on the common dense interior.
+The double-curve comparison there excludes a strictly coarser semifan, so this proper map is finite.
+It is thus the normalization of its image, which is the Enriques stable-pair closure.
+The toroidal loci are the fan cases of [@AEGS25, Lemmas 5.6 and 5.7].
+:::
+
 ::: {.notation #not:sterk-cusp-labels title="Two indexings of the boundary" defines="$i_1\dots i_k$"}
 
 The $0$-cusps carry Sterk's numbering $1,\dots,5$, as in the five-cusp example (@ex:fen2_five_cusps). A $1$-cusp is denoted $i_1\dots i_k$ when its closure contains the $0$-cusps $i_1,\dots,i_k$ [@AEGS25 Not. 3.1]; there are nine of them,
